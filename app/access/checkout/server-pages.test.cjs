@@ -143,12 +143,12 @@ test('free access already running continues first: the plan keeps courses open a
   assert.match(words, /Your free access continues until Wed, 25 Nov 2026\. Your plan then keeps your courses open until Mon, 8 Mar 2027\./)
   assert.doesNotMatch(words, /Early Access/)
   assert.doesNotMatch(html, /<free-month-instead/, 'a student who has free access is not offered it again')
-  // Free access to the end of 30 December in Lagos ends at the instant 31 December begins there: the note names the
+  // Free access to the end of 20 December in Lagos ends at the instant 21 December begins there: the note names the
   // last day it covers.
   const december = text((await confirm('standard_semester', { entitlement: { tier: 'full', now: '2026-12-01T08:00:00+00:00',
-    access: { source: 'early_access', ends_at: '2026-12-30T23:00:00+00:00' } } })).html)
-  assert.match(december, /Your free access continues until Wed, 30 Dec 2026\. Your plan then keeps your courses open until Mon, 8 Mar 2027\./)
-  assert.doesNotMatch(december, /\b31\b/, 'never Thu, 31 Dec')
+    access: { source: 'early_access', ends_at: '2026-12-20T23:00:00+00:00' } } })).html)
+  assert.match(december, /Your free access continues until Sun, 20 Dec 2026\. Your plan then keeps your courses open until Mon, 8 Mar 2027\./)
+  assert.doesNotMatch(december, /\b21\b/, 'never Mon, 21 Dec')
 })
 
 test('a student who can claim free access is offered it in one line above Pay; paying stays possible', async () => {
@@ -161,11 +161,11 @@ test('a student who can claim free access is offered it in one line above Pay; p
   assert.ok(html.indexOf('<free-month-instead') < html.indexOf('<checkout-form'), 'above Pay')
   assert.ok(html.indexOf('<free-month-instead') > html.indexOf('You can’t change your department'), 'the last thing above it')
   assert.match(html, /<checkout-form/, 'paying stays possible')
-  // Offered from the launch (09:00 Lagos on 1 December): a claim's end, the end of 30 December, reads 30 December.
+  // Offered from the launch (09:00 Lagos on 1 December): a claim's end, the end of 20 December, reads 20 December.
   const december = await confirm('standard_semester', { entitlement: { now: '2026-12-01T08:00:00+00:00' },
-    freeMonth: { endsAt: '2026-12-30T23:00:00+00:00', closesAt: '2026-12-30T23:00:00+00:00' } })
-  assert.match(december.html, /<free-month-instead data-token="page-token" data-revision="7" data-ends-on="30 December">You can get free access until 30 December instead\.<\/free-month-instead>/)
-  assert.doesNotMatch(text(december.html), /\b31\b/, 'never 31 December')
+    freeMonth: { endsAt: '2026-12-20T23:00:00+00:00', closesAt: '2026-12-20T23:00:00+00:00' } })
+  assert.match(december.html, /<free-month-instead data-token="page-token" data-revision="7" data-ends-on="20 December">You can get free access until 20 December instead\.<\/free-month-instead>/)
+  assert.doesNotMatch(text(december.html), /\b21\b/, 'never 21 December')
   // Nobody else sees it: not while the read says no, and not without the revision the claim would be bound to.
   assert.doesNotMatch((await confirm('standard_semester', {})).html, /free-month-instead/)
   assert.doesNotMatch((await confirm('standard_semester', { freeMonth: { endsAt: '2026-12-16T13:30:00+00:00', closesAt: '2026-11-12T12:00:00+00:00' }, revision: null })).html,

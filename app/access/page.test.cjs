@@ -28,11 +28,11 @@ const preDiscoveryDatabase = { now: NOW, planned_launch_at: '2026-10-24T23:00:00
 // lib/ai-practice/campus-bot-usage.ts; `reads` collects what the page asked the entitlement read for.
 const myCourses = { status: 'ok', courses: [{ isFree: true }, { isFree: false }, { isFree: false }, { isFree: false }] }
 const MONTH = { endsAt: '2026-12-16T13:30:00+00:00', closesAt: '2026-11-08T12:00:00+00:00' }
-// The end every claim gets, and the instant the claim closes: the end of 30 December in Lagos, which is the instant
-// 31 December begins there (an exclusive end).
-const DECEMBER_END = '2026-12-30T23:00:00+00:00'
+// The end every claim gets, and the instant the claim closes: the end of 20 December in Lagos, which is the instant
+// 21 December begins there (an exclusive end; 20261128200100).
+const DECEMBER_END = '2026-12-20T23:00:00+00:00'
 async function render(wire, eligible = true, { revision = 4, current = myCourses, usage = { state: 'units' },
-  freeMonth = null, reads = [] } = {}) {
+  freeMonth = null, reads = [], allowance = null } = {}) {
   return withTsx(async () => {
     const original = Module._load
     function StudentAccessGate() { return null }
@@ -54,7 +54,7 @@ async function render(wire, eligible = true, { revision = 4, current = myCourses
           return { status: 'ok', entitlement: { ...entitlementSummarySchema.parse(wire), discovery_eligible: eligible,
             free_month: freeMonth } }
         } }
-        if (name === '@/lib/ai-practice/supabase-env') return { readAllowance: async () => null }
+        if (name === '@/lib/ai-practice/supabase-env') return { readAllowance: async () => allowance }
         if (name === '@/lib/ai-practice/campus-bot-usage') return { readCampusBotUsage: async () => {
           if (usage === 'fails') throw new Error('read failed')
           return usage } }
@@ -191,21 +191,21 @@ test('running free access is the plan card: "Free until {day}", the last day the
   const lateNight = { ...monthRunning, access: { source: 'early_access', ends_at: '2026-11-20T23:30:00+00:00' } }
   assert.match(strip(await render(lateNight, false)), /Free until 21 November/)
   // An end at a Lagos midnight names the day before it: claimed from the launch and read by the database at 11:00 Lagos
-  // on 30 December, free access to the end of that day reads 30 December, never 31.
-  const december = { ...monthRunning, now: '2026-12-30T10:00:00+00:00', actual_launch_at: '2026-12-01T08:00:00+00:00',
+  // on 20 December, free access to the end of that day reads 20 December, never 21.
+  const december = { ...monthRunning, now: '2026-12-20T10:00:00+00:00', actual_launch_at: '2026-12-01T08:00:00+00:00',
     access: { source: 'early_access', ends_at: DECEMBER_END },
     early_access: { status: 'active', starts_at: '2026-12-01T08:00:00+00:00', ends_at: DECEMBER_END,
       enrollment_closes_at: DECEMBER_END } }
   const last = await render(december, false)
-  assert.equal(card(last), 'Free until 30 December')
-  assert.doesNotMatch(strip(last), /\b31\b|month/i)
+  assert.equal(card(last), 'Free until 20 December')
+  assert.doesNotMatch(strip(last), /\b21\b|month/i)
 })
 
 test('ended free access says so once, above the free card; the paid plans show again and no pass is offered', async () => {
   const ended = { ...onSale, trial: { ...trial, status: 'not-offered', policy: null },
     early_access: { status: 'ended', starts_at: '2026-09-25T00:00:00+00:00', ends_at: '2026-10-25T00:00:00+00:00',
       enrollment_closes_at: null } }
-  // At the end of 30 December by the database's clock: every claim has ended and the claim has closed, so the server's
+  // At the end of 20 December by the database's clock: every claim has ended and the claim has closed, so the server's
   // read offers nothing.
   const december = { ...ended, now: DECEMBER_END, actual_launch_at: '2026-12-01T08:00:00+00:00',
     early_access: { status: 'ended', starts_at: '2026-12-01T08:00:00+00:00', ends_at: DECEMBER_END,
@@ -244,10 +244,10 @@ test('a student who can claim free access sees it as the first plan card, beside
   assert.equal(html.match(/data-plan="free-month"/g).length, 1, 'offered once on this page')
   assert.doesNotMatch(html, /Early Access|Free until|free access|data-free-month/i,
     'the page itself adds no second description of the offer')
-  // Offered from the launch (09:00 Lagos on 1 December): a claim's end, the end of 30 December, is given as 30 December.
+  // Offered from the launch (09:00 Lagos on 1 December): a claim's end, the end of 20 December, is given as 20 December.
   const december = await render({ ...onSale, now: '2026-12-01T08:00:00+00:00' }, false,
     { freeMonth: { endsAt: DECEMBER_END, closesAt: DECEMBER_END }, revision: 7 })
-  assert.match(december, /<li data-plan="free-month" data-token="page-token" data-revision="7" data-ends-on="30 December"><\/li>/)
+  assert.match(december, /<li data-plan="free-month" data-token="page-token" data-revision="7" data-ends-on="20 December"><\/li>/)
 })
 
 test('with the paid plans not on sale, free access is the only plan card and no payment line shows', async () => {
@@ -284,7 +284,8 @@ test('plans show only while sales are open, with the payment, refund and terms l
   assert.equal((strip(html).match(/GST/g) || []).length, 1, 'GST is named once, in Your plan')
   assert.doesNotMatch(strip(html), /Department courses open when you subscribe/)
   assert.match(strip(html), /Your other 3 courses: Included when you subscribe/)
-  assert.match(strip(html), /Practise from your notes is included when you subscribe\./)
+  // The Standard card names Campus Bot (PlanChooser), so the section below the plans does not say it again (item 7).
+  assert.doesNotMatch(html, /id="ai-heading"|Practise from your notes/)
   for (const closed of [discoveryDatabase, { ...discoveryDatabase, plans: catalogue }, { ...onSale, plans: [] }]) {
     assert.doesNotMatch(await render(closed, false), /plan-chooser|Choose a plan|Payment terms/)
   }
@@ -385,4 +386,21 @@ test('when the revision cannot be read, no pass can be started unbound: the stud
   const html = await render(discoveryDatabase, true, { revision: null })
   assert.doesNotMatch(html, /data-activation/)
   assert.match(html, /We couldn’t load your courses\. Reload the page\./)
+})
+
+test('launch batch 3, item 7: the free-plan screen names Campus Bot once, in the plan cards, not again below them', async () => {
+  // Plans on sale: the Standard card's Campus Bot line is the one mention.
+  const plans = await render(onSale, false)
+  assert.match(plans, /plan-chooser/)
+  assert.doesNotMatch(plans, /id="ai-heading"|Practise from your notes/)
+  // Free access offered without paid plans: its card says "Full access to your courses and Campus Bot.", so the same.
+  const month = await render(discoveryDatabase, false, { freeMonth: MONTH })
+  assert.match(month, /data-plan="free-month"/)
+  assert.doesNotMatch(month, /id="ai-heading"|Practise from your notes/)
+  // No plan card on the page: the Campus Bot section is the only place that says it.
+  assert.match(strip(await render(discoveryDatabase, false)), /Campus Bot Practise from your notes is included with a plan\./)
+  // Something of the student's own stays beside the plans: sets left, or access that has ended.
+  assert.match(strip(await render(onSale, false, { allowance: { state: 'active', source: 'trial', total: 3, used: 1, endsAt: '2026-11-02T09:00:00+00:00' } })),
+    /Campus Bot 2 of 3 Campus Bot sets left\./)
+  assert.match(strip(await render(onSale, false, { allowance: { state: 'expired', source: 'trial', total: 3, used: 3, endsAt: '2026-10-29T09:00:00+00:00' } })), /Your Campus Bot access has ended\./)
 })

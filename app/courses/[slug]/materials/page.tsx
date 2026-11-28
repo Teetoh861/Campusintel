@@ -31,7 +31,9 @@ export const metadata = { title: 'Request material | CampusIntell', robots: { in
 /** Cross the student account boundary before the course request surface renders. */
 export default async function CourseMaterialsPage({ params }: PageProps) {
   const { slug } = await params
-  return <StudentAccessGate returnPath={`/courses/${slug}/materials`}><CourseMaterials slug={slug} /></StudentAccessGate>
+  return <StudentAccessGate returnPath={`/courses/${slug}/materials`} withoutSelection={{ freeCourse: slug }}>
+    <CourseMaterials slug={slug} />
+  </StudentAccessGate>
 }
 
 /** The verified course, read as the course page reads it; its study content is not needed here. */

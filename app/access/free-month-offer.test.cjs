@@ -16,10 +16,10 @@ const { formatFreeMonthDay } = require('../../lib/entitlements/presentation.ts')
 const text = html => html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
 const CLAIM = { continuityToken: 'page-token', profileRevision: 7, endsOn: '16 December', closesInMs: 3_600_000 }
 const ENDS = '2026-12-16T13:30:00+00:00'
-// The offer as the database makes it from the launch: every claim ends at the end of 30 December in Lagos (the instant
-// 31 December begins there, an exclusive end), and the claim closes at that same instant. Read at 09:00 Lagos on
-// 1 December, with the day written out by the server's own formatter.
-const DECEMBER_END = '2026-12-30T23:00:00.000Z'
+// The offer as the database makes it from the launch: every claim ends at the end of 20 December in Lagos (the instant
+// 21 December begins there, an exclusive end; 20261128200100), and the claim closes at that same instant. Read at 09:00
+// Lagos on 1 December, with the day written out by the server's own formatter.
+const DECEMBER_END = '2026-12-20T23:00:00.000Z'
 const DECEMBER = { ...CLAIM, endsOn: formatFreeMonthDay(DECEMBER_END),
   closesInMs: Date.parse(DECEMBER_END) - Date.parse('2026-12-01T08:00:00.000Z') }
 
@@ -31,7 +31,7 @@ const DECEMBER = { ...CLAIM, endsOn: formatFreeMonthDay(DECEMBER_END),
 async function drive(exportName, props, run, { answers = [] } = {}) {
   return withTsx(async () => {
     const original = Module._load
-    const posts = [], refreshes = []
+    const posts = [], refreshes = [], navigations = []
     // The browser around the component: timers it sets, and the page events it listens to.
     const timers = [], listeners = []
     const savedWindow = global.window, savedDocument = global.document
@@ -42,7 +42,9 @@ async function drive(exportName, props, run, { answers = [] } = {}) {
         if (at >= 0) listeners.splice(at, 1)
       } })
     global.window = { ...target('window'), setTimeout: (fn, ms) => { timers.push({ fn, ms, live: true }); return timers.length },
-      clearTimeout: id => { if (timers[id - 1]) timers[id - 1].live = false } }
+      clearTimeout: id => { if (timers[id - 1]) timers[id - 1].live = false },
+      // The free access page leaves for the Dashboard once free access has started.
+      location: { replace: url => navigations.push(url) } }
     global.document = { ...target('document'), visibilityState: 'visible' }
     const fire = (on, type, event = {}) => listeners.filter(item => item.on === on && item.type === type)
       .forEach(item => item.handler(event))
@@ -74,6 +76,9 @@ async function drive(exportName, props, run, { answers = [] } = {}) {
       Module._load = function(name, ...args) {
         if (name === 'react') return { ...React, ...hooks }
         if (name === 'next/navigation') return { useRouter: () => router }
+        // A link as its anchor; `replace` is kept on the element for the tests to read.
+        if (name === 'next/link') return { __esModule: true, default: ({ href, replace: _replace, prefetch: _prefetch, children,
+          ...rest }) => React.createElement('a', { href, ...rest }, children) }
         if (name === '@/components/ui/dialog') return { Dialog, DialogContent: pass('section'), DialogTitle: pass('h2'),
           DialogDescription: pass('p') }
         if (name === '@/lib/entitlements/client') return { postEntitlementCommand: async (command, token) => {
@@ -94,7 +99,7 @@ async function drive(exportName, props, run, { answers = [] } = {}) {
       }
       const html = () => renderToStaticMarkup(render())
       const unmount = () => instance.slots.forEach(slot => slot?.cleanup?.())
-      await run({ render, html, posts, refreshes, timers, listeners, fire, unmount })
+      await run({ render, html, posts, refreshes, navigations, timers, listeners, fire, unmount })
     } finally {
       Module._load = original
       if (savedWindow === undefined) delete global.window; else global.window = savedWindow
@@ -141,24 +146,24 @@ test('the button opens the confirmation with the approved words, and nothing is 
   })
 })
 
-test('free access to the end of 30 December reads "30 December" wherever it is offered: never 31, never a month', async () => {
-  assert.equal(DECEMBER.endsOn, '30 December', 'the last day the end covers, not the day the end instant falls on')
+test('free access to the end of 20 December reads "20 December" wherever it is offered: never 21, never a month', async () => {
+  assert.equal(DECEMBER.endsOn, '20 December', 'the last day the end covers, not the day the end instant falls on')
   const seen = []
   await drive('FreeMonthStart', DECEMBER, async ({ render, html }) => {
     button(render(), 'Get free access').props.onClick()
     seen.push(dialog(html()))
-    assert.match(seen[0], /^Free until 30 December What free access gives, and its terms\. .* Starts now You can’t change /)
+    assert.match(seen[0], /^Free until 20 December What free access gives, and its terms\. .* Starts now You can’t change /)
   })
   for (const [name, words] of [
-    ['FreeMonthCard', 'Free until 30 December Full access to your courses and Campus Bot. Get free access'],
-    ['FreeMonthPlanCard', 'Free until 30 December ₦0 Full access to your courses and Campus Bot. Get free access'],
-    ['FreeMonthInstead', 'You can get free access until 30 December instead. Get free access']]) {
+    ['FreeMonthCard', 'Free until 20 December Full access to your courses and Campus Bot. Get free access'],
+    ['FreeMonthPlanCard', 'Free until 20 December ₦0 Full access to your courses and Campus Bot. Get free access'],
+    ['FreeMonthInstead', 'You can get free access until 20 December instead. Get free access']]) {
     await drive(name, DECEMBER, async ({ html }) => {
       seen.push(text(html()))
       assert.equal(seen.at(-1), words, name)
     })
   }
-  for (const words of seen) assert.doesNotMatch(words, /\b31\b|month/i, words)
+  for (const words of seen) assert.doesNotMatch(words, /\b21\b|month/i, words)
 })
 
 test('Start sends the action and the profile revision on the page, once, however often it is tapped', async () => {
@@ -297,12 +302,12 @@ test('an open offer is read again when the claim closes, using the delay the ser
     render()
     assert.equal(timers.length, 0)
   })
-  // Read at 09:00 Lagos on 1 December, the claim stays open to the end of 30 December: further off than a timer can
-  // wait, so none is set.
-  assert.equal(DECEMBER.closesInMs, 2_559_600_000)
+  // Read at 09:00 Lagos on 1 December, the claim stays open to the end of 20 December: 19 days and 15 hours, within
+  // what a timer can wait, so one is set at exactly that delay.
+  assert.equal(DECEMBER.closesInMs, 1_695_600_000)
   await drive('FreeMonthStart', DECEMBER, async ({ render, timers }) => {
     render()
-    assert.equal(timers.length, 0, 'no timer')
+    assert.deepEqual(timers.map(timer => timer.ms), [1_695_600_000], 'one timer, at the closing instant')
   })
   // Read once less is left than that, one timer at exactly the delay the server gave.
   await drive('FreeMonthStart', { ...DECEMBER, closesInMs: 2_000_000_000 }, async ({ render, refreshes, timers }) => {
@@ -345,4 +350,95 @@ test('after "This offer has ended." the page is read again once the line has bee
     await tapStart(render)
     assert.equal(timers.filter(timer => timer.ms === 5_000).length, 0)
   }, { answers: [{ status: 'offer-unavailable' }] })
+})
+
+// The free access page (step 3 of 3 after sign-up, owner items D1 and D5) ---------------------------------------------
+/** The page's Not now, or once the offer has gone its Go to Dashboard: the one link, to the Dashboard. */
+const leave = tree => find(tree, node => node.props?.href === '/dashboard')
+const tapPageStart = async render => { button(render(), 'Start free access').props.onClick(); await settled() }
+
+test('the free access page: Start free access and Not now, no confirmation, and nothing sent until Start', async () => {
+  await drive('FreeAccessStart', DECEMBER, async ({ render, html, posts }) => {
+    assert.equal(text(html()), 'Start free access Not now')
+    assert.equal(leave(render()).props.replace, true, 'Not now goes to the Dashboard in place of this step')
+    assert.equal(label(leave(render())), 'Not now')
+    assert.equal(confirmation(render()), null, 'the page is the confirmation: Start is the deliberate claim')
+    assert.deepEqual(posts, [])
+  })
+})
+
+test('Start claims at once, once however often it is tapped, and goes straight to the Dashboard', async () => {
+  let release
+  const held = new Promise(resolve => { release = resolve })
+  await drive('FreeAccessStart', DECEMBER, async ({ render, html, posts, navigations, refreshes }) => {
+    const tap = button(render(), 'Start free access').props.onClick
+    tap(); tap(); tap()
+    assert.deepEqual(posts, [{ command: { action: 'claim-free-month', profileRevision: 7 }, token: 'page-token' }],
+      'one request: the action and the revision the student just saved, with the page token, and no date or time')
+    assert.match(html(), /<button type="button" disabled="" aria-busy="true"[^>]*>Starting…<\/button>/)
+    assert.equal(leave(render()).props['aria-disabled'], true, 'Not now waits as well')
+    const event = { prevented: false, preventDefault() { this.prevented = true } }
+    leave(render()).props.onClick(event)
+    assert.equal(event.prevented, true, 'and a tap on it goes nowhere while the claim is in flight')
+    release({ status: 'month-started', endsAt: DECEMBER_END })
+    await settled()
+    assert.deepEqual(navigations, ['/dashboard'], 'free access has started: straight to the Dashboard, its courses open')
+    assert.deepEqual(refreshes, [], 'the Dashboard is loaded afresh, not this page')
+    assert.match(html(), /Starting…/, 'the page stays busy until it has gone')
+  }, { answers: [() => held] })
+})
+
+test('an error stays on the free access page with both actions, and the student can try again', async () => {
+  await drive('FreeAccessStart', DECEMBER, async ({ render, html, posts, navigations }) => {
+    await tapPageStart(render)
+    assert.equal(text(html()), 'Couldn’t start your free access. Try again. Start free access Not now')
+    assert.match(html(), /role="alert"/)
+    assert.deepEqual(navigations, [])
+    await tapPageStart(render)
+    assert.equal(posts.length, 2)
+    assert.deepEqual(navigations, ['/dashboard'])
+  }, { answers: [{ status: 'unavailable' }, { status: 'month-started', endsAt: DECEMBER_END }] })
+  await drive('FreeAccessStart', DECEMBER, async ({ render, html }) => {
+    await tapPageStart(render)
+    assert.equal(text(html()), 'Too many attempts. Please wait a few minutes and try again. Start free access Not now')
+  }, { answers: [{ status: 'rate-limited' }] })
+})
+
+test('when the offer has gone, the free access page keeps its message and one way on: Go to Dashboard', async () => {
+  for (const [answer, line] of [[{ status: 'offer-ended' }, 'This offer has ended.'],
+    [{ status: 'offer-unavailable' }, 'Free access isn’t available on this account.']]) {
+    await drive('FreeAccessStart', DECEMBER, async ({ render, html, posts, refreshes, navigations }) => {
+      await tapPageStart(render)
+      assert.equal(text(html()), `${line} Go to Dashboard`, answer.status)
+      assert.equal(button(render(), 'Start free access'), null, 'nothing can be sent again')
+      assert.match(leave(render()).props.className, /bg-student-primary/, 'the way on is now the main action')
+      assert.equal(posts.length, 1)
+      assert.deepEqual([refreshes, navigations], [[], []])
+    }, { answers: [answer] })
+  }
+})
+
+test('changed courses, a changed sign-in or signing out read the free access page again', async () => {
+  for (const [answer, line] of [[{ status: 'selection-changed' }, 'Your courses were just updated.'],
+    [{ status: 'signed-out' }, 'You’ve been signed out.'], [{ status: 'session-changed' }, SIGNED_IN_ON_ANOTHER_TAB]]) {
+    await drive('FreeAccessStart', DECEMBER, async ({ render, html, refreshes, navigations }) => {
+      await tapPageStart(render)
+      assert.ok(text(html()).startsWith(line), `${answer.status}: ${text(html())}`)
+      assert.deepEqual(refreshes, ['refresh'], `${answer.status}: the server decides where the student goes now`)
+      assert.deepEqual(navigations, [])
+    }, { answers: [answer] })
+  }
+})
+
+test('the free access page is read again when the claim closes and when the student comes back to it', async () => {
+  await drive('FreeAccessStart', DECEMBER, async ({ render, timers, fire, refreshes, unmount, listeners }) => {
+    render()
+    assert.deepEqual(timers.map(timer => timer.ms), [1_695_600_000], 'one timer, at the closing instant')
+    fire('document', 'visibilitychange')
+    assert.deepEqual(refreshes, ['refresh'])
+    timers[0].fn()
+    assert.deepEqual(refreshes, ['refresh', 'refresh'])
+    unmount()
+    assert.equal(listeners.length, 0, 'leaving the page stops listening')
+  })
 })

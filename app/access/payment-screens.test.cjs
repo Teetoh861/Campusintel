@@ -132,7 +132,7 @@ test('outside a First Semester only Semester plans are sold: no switch and no pr
 })
 
 test('the free access card comes first; the Semester | Session switch sits directly above Standard and Plus, the only cards it changes', async () => {
-  const first = React.createElement('li', { 'data-plan': 'free-month' }, 'Free until 30 December ₦0')
+  const first = React.createElement('li', { 'data-plan': 'free-month' }, 'Free until 20 December ₦0')
   // What follows what, on a phone and for a screen reader: each plan card by its plan, and the switch.
   const order = markup => [...markup.matchAll(/data-plan="([^"]+)"|<fieldset class="student-plan-switch/g)]
     .map(match => match[1] ?? 'switch')

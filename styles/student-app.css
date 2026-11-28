@@ -98,6 +98,12 @@
 .dashboard-identity-layout { padding-block: 16px; }
 .dashboard-eyebrow { color: var(--student-primary); font-size: 13px; font-weight: 700; }
 .dashboard-greeting { margin-top: 4px; color: var(--student-primary); font-size: 28px; line-height: 1.15; font-weight: 800; letter-spacing: -.025em; overflow-wrap: anywhere; }
+/* Running free access: a small tag beside the name, wrapping under it when the name is long. */
+.dashboard-greeting-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 4px; }
+.dashboard-greeting-row > .dashboard-greeting { margin-top: 0; min-width: 0; }
+.dashboard-tag { display: inline-flex; align-items: center; min-height: 28px; padding: 3px 10px; border: 1px solid var(--student-border); border-radius: 999px; background: var(--student-surface); color: var(--student-primary); font-size: 13px; font-weight: 700; line-height: 1.2; white-space: nowrap; }
+/* Where a screen is on the way from sign-up to free access ("Step 1 of 3"), above its title. */
+.student-step { margin-bottom: 4px; color: var(--student-link); font-size: 13px; font-weight: 700; line-height: 1.3; }
 .dashboard-record { position: relative; display: grid; grid-template-columns: minmax(0,1fr) auto; margin-top: 16px; background: var(--student-surface); border: 1px solid var(--student-border); border-radius: 14px; }
 .dashboard-record-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); grid-column: 1 / -1; }
 .dashboard-record-fields > div { min-width: 0; padding: 12px 14px; }
@@ -120,16 +126,13 @@
 .dashboard-continue { display: grid; gap: 2px; padding: 14px 18px; border: 1px solid var(--student-border); border-left: 5px solid var(--student-accent); border-radius: 14px; background: var(--student-surface); color: var(--student-primary); text-decoration: none; }
 .dashboard-continue-label { font-size: 17px; font-weight: 800; line-height: 1.3; }
 .dashboard-continue-title { font-size: 14px; color: var(--student-text-secondary); overflow-wrap: anywhere; }
-/* The free month at the top of the Dashboard: the offer card while it can be claimed, then one line while it runs. Both
-   share the Continue card's frame and its gap to what follows. */
+/* Free access at the top of the Dashboard while it can be claimed: the offer card, in the Continue card's frame and with
+   its gap to what follows. Once it runs, the tag beside the name says so instead (.dashboard-tag). */
 .dashboard-offer,
-.dashboard-offer-over,
-.dashboard-free-month { margin-bottom: var(--dashboard-section-gap); }
-.dashboard-offer,
-.dashboard-free-month { padding: 14px 18px; border: 1px solid var(--student-border); border-left: 5px solid var(--student-accent); border-radius: 14px; background: var(--student-surface); color: var(--student-primary); }
+.dashboard-offer-over { margin-bottom: var(--dashboard-section-gap); }
+.dashboard-offer { padding: 14px 18px; border: 1px solid var(--student-border); border-left: 5px solid var(--student-accent); border-radius: 14px; background: var(--student-surface); color: var(--student-primary); }
 .dashboard-offer { display: grid; gap: 12px; }
-.dashboard-offer-title,
-.dashboard-free-month { font-size: 17px; font-weight: 800; line-height: 1.3; overflow-wrap: anywhere; }
+.dashboard-offer-title { font-size: 17px; font-weight: 800; line-height: 1.3; overflow-wrap: anywhere; }
 .dashboard-offer-line { margin-top: 2px; font-size: 14px; color: var(--student-text-secondary); overflow-wrap: anywhere; }
 @media (min-width: 768px) { .dashboard-offer { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 20px; } }
 .dashboard-primary-action { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; margin-top: auto; padding: 10px 16px; border-radius: 11px; background: var(--student-accent); color: var(--student-accent-text); font-weight: 700; }

@@ -29,10 +29,14 @@ export async function submitTheoryAnswer(
     const parsed = theorySubmission.safeParse(input)
     if (!parsed.success) return { status: 'invalid-request' }
     const profile = await getCurrentStudentProfileForVerifiedStudent(client, context.user)
-    if (profile.status !== 'complete') return { status: profile.status === 'signed-out' ? 'signed-out'
-      : profile.status === 'incomplete' ? 'incomplete' : 'unavailable' }
+    // A student who has not saved a department yet practises only on a free course, as its pages allow.
+    const settingUp = profile.status === 'incomplete'
+    if (profile.status !== 'complete' && !settingUp) {
+      return { status: profile.status === 'signed-out' ? 'signed-out' : 'unavailable' }
+    }
     const command = parsed.data
     const published = await getTheoryPracticeForVerifiedStudent(client, command.courseSlug)
+    if (settingUp && (published.status !== 'ready' || !published.course.free)) return { status: 'incomplete' }
     if (published.status !== 'ready') return { status: published.status === 'invariant-failure' ? 'unavailable' : published.status }
     const material = published.materials.find(item => item.question.itemId === command.itemId)
     if (!material?.feedbackAvailable || material.question.publishedRevision !== command.publishedRevision) {

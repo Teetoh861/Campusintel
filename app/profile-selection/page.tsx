@@ -12,6 +12,8 @@ import { isStudentAuthEnabled } from '@/lib/auth/config'
 import { issueAccountContinuityToken } from '@/lib/auth/account-continuity'
 import { AUTH_PATHS } from '@/lib/auth/constants'
 import { getStudentSessionContext } from '@/lib/auth/student-state'
+import { freeMonthCouldBeClaimed } from '@/lib/entitlements/contract'
+import { FREE_MONTH_COPY } from '@/lib/entitlements/presentation'
 import { readEntitlementForVerifiedStudent } from '@/lib/entitlements/server'
 import { readCourseSelection } from '@/lib/profile/course-selection'
 import { getCurrentStudentProfile } from '@/lib/profile/student-profile'
@@ -40,19 +42,22 @@ export async function generateMetadata(): Promise<Metadata> {
 /**
  * Locked when the database says the courses are set for the semester. A first pick while a plan or pass is running is
  * warned about, because that save sets them. Unknown lock or plan state withholds the form until a refresh.
+ * `freeAccess`: a first pick by a student the database's own instants say could still claim free access (launched, the
+ * claim open, never had it, no paid plan). Its eligibility read cannot say yes before the courses are set, so the free
+ * access page asks it once they are.
  */
-async function courseSelectionMode(): Promise<CourseSelectionMode | null> {
+async function courseSelectionMode(): Promise<{ mode: CourseSelectionMode; freeAccess: boolean } | null> {
   try {
     const client = await createClient()
     const lock = await readCourseSelection(client)
     if (lock === null) return null
-    if (lock.locked) return 'locked'
-    if (lock.state !== 'incomplete') return 'open'
+    if (lock.locked) return { mode: 'locked', freeAccess: false }
+    if (lock.state !== 'incomplete') return { mode: 'open', freeAccess: false }
     const read = await readEntitlementForVerifiedStudent(client, { discoveryEligibility: false })
     if (read.status !== 'ok') return null
     const running = (read.entitlement.tier === 'full' && read.entitlement.access?.source !== 'tester')
       || read.entitlement.trial.status === 'active'
-    return running ? 'first-pick' : 'open'
+    return { mode: running ? 'first-pick' : 'open', freeAccess: freeMonthCouldBeClaimed(read.entitlement) }
   } catch {
     return null
   }
@@ -82,14 +87,17 @@ export default async function ProfileSelectionPage({ searchParams }: { searchPar
     redirect(AUTH_PATHS.login + '?next=' + encodeURIComponent(PROFILE_SELECTION_PATH))
   }
   const complete = profile.status === 'complete'
-  const mode = profile.status === 'incomplete' || complete ? await courseSelectionMode() : 'open'
-  return <ProfilePageFrame title={profileTitle(profile)} narrow>
+  const read = profile.status === 'incomplete' || complete ? await courseSelectionMode()
+    : { mode: 'open' as const, freeAccess: false }
+  // Setting up a profile is step 2 of 3 on the way to free access, while this student could claim it.
+  const steps = profile.status === 'incomplete' && !profile.selection && read?.freeAccess === true
+  return <ProfilePageFrame title={profileTitle(profile)} step={steps ? FREE_MONTH_COPY.step(2) : undefined} narrow>
     <AuthFlowSync signedIn continuityToken={continuityToken} />
-    {mode === null ? <div className="student-surface">
+    {read === null ? <div className="student-surface">
       <Feedback tone="error" message={<>We couldn’t load your courses. <a href={PROFILE_SELECTION_PATH}
         className="underline underline-offset-2">Reload</a></>} />
-    </div> : profile.status === 'incomplete' || complete ? <ProfileSelectionForm initial={profile} continuityToken={continuityToken} mode={mode}
-      returnPath={returnPath} /> : <div className="student-surface space-y-3">
+    </div> : profile.status === 'incomplete' || complete ? <ProfileSelectionForm initial={profile} continuityToken={continuityToken}
+      mode={read.mode} returnPath={returnPath} freeAccessNext={steps} /> : <div className="student-surface space-y-3">
       <Feedback tone="error" message={profile.status === 'missing-profile' || profile.status === 'invariant-failure' ? <>
         {profile.status === 'missing-profile' ? 'We couldn’t find your profile.' : 'We couldn’t load your profile.'}{' '}
         <Link href={STUDENT_DESTINATIONS.contact.href} prefetch={false} className="whitespace-nowrap underline underline-offset-2">

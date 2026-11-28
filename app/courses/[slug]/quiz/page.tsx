@@ -53,7 +53,7 @@ export default async function QuizPage({ params, searchParams }: PageProps): Pro
   const { attempt, topic, mode } = await searchParams
   const entry = { attemptId: typeof attempt === 'string' ? attempt : null,
     topic: typeof topic === 'string' && topic.trim() !== '' ? topic.trim() : null, exam: mode === 'exam' }
-  return <StudentAccessGate returnPath={`/courses/${slug}/quiz`}>
+  return <StudentAccessGate returnPath={`/courses/${slug}/quiz`} withoutSelection={{ freeCourse: slug }}>
     {continuityToken => <Quiz slug={slug} continuityToken={continuityToken} entry={entry} />}
   </StudentAccessGate>
 }

@@ -8,9 +8,11 @@ import { studentAction, studentFocusDark } from './ui'
 import type { EntitlementSummary } from '@/lib/entitlements/contract'
 import type { ReactElement } from 'react'
 
-/** Renders nothing when there is no summary (read failed) or nothing worth saying. */
-export function AccessNotice({ entitlement }: { entitlement: EntitlementSummary | null }): ReactElement | null {
-  const notice = entitlement === null ? null : accessNotice(entitlement)
+/** Renders nothing when there is no summary (read failed) or nothing worth saying. `freeAccessDays`: say free access is
+ *  ending from that many days before its end (the Dashboard). */
+export function AccessNotice({ entitlement, freeAccessDays }: { entitlement: EntitlementSummary | null
+  freeAccessDays?: number }): ReactElement | null {
+  const notice = entitlement === null ? null : accessNotice(entitlement, { freeAccessDays })
   if (notice === null) return null
   return <div data-access-notice={notice.id}>
     <Notice tone={notice.tone} title={notice.title} action={<Link href={STUDENT_DESTINATIONS.access.href}

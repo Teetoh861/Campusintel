@@ -29,7 +29,7 @@ export const metadata = { title: 'Practise by topic | CampusIntell', robots: { i
 /** Cross the student account boundary before any course or progress is read. */
 export default async function PracticeTopicsPage({ params }: { params: Promise<{ slug: string }> }): Promise<ReactElement> {
   const { slug } = await params
-  return <StudentAccessGate returnPath={`/courses/${slug}/practice`}>
+  return <StudentAccessGate returnPath={`/courses/${slug}/practice`} withoutSelection={{ freeCourse: slug }}>
     {() => <PracticeTopics slug={slug} />}
   </StudentAccessGate>
 }

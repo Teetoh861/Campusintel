@@ -10,8 +10,11 @@ import type { ReactElement } from 'react'
 
 type Profile = Extract<StudentProfileState, { status: 'complete' }>
 
-/** Introduce the student's study space without inferring identity from email or inventing data. */
-export function StudentIdentity({ profile, canChange = false }: { profile: Profile; canChange?: boolean }): ReactElement {
+/** Introduce the student's study space without inferring identity from email or inventing data. `freeUntil` is running
+ *  free access by its name and last day ("Free until 20 December"), shown as a small tag beside the name. */
+export function StudentIdentity({ profile, canChange = false, freeUntil }: {
+  profile: Profile; canChange?: boolean; freeUntil?: string
+}): ReactElement {
   const { selection } = profile
   const inactive = [selection.department, selection.academicLevel, selection.academicPeriod].some(option => !option.isActive)
   return <header className="dashboard-identity student-enter">
@@ -19,7 +22,10 @@ export function StudentIdentity({ profile, canChange = false }: { profile: Profi
     <div className="student-workspace dashboard-identity-layout relative">
       <div>
         <p className="dashboard-eyebrow">University of Lagos</p>
-        <h1 className="dashboard-greeting">Hi, {profile.firstName}</h1>
+        <div className="dashboard-greeting-row">
+          <h1 className="dashboard-greeting">Hi, {profile.firstName}</h1>
+          {freeUntil && <p className="dashboard-tag" data-free-month="active">{freeUntil}</p>}
+        </div>
       </div>
       <section aria-label="Your academic details" className="dashboard-record" data-can-change={canChange}>
         <dl className="dashboard-record-fields">

@@ -3,6 +3,11 @@ import { THEORY_QUESTION_PATH } from '@/lib/auth/redirect'
 
 export const PROFILE_SELECTION_PATH = '/profile-selection'
 
+/** Step 3 of 3, straight after a new student saves their profile, while the database says they can claim free access. */
+export const FREE_ACCESS_PATH = '/free-access'
+/** "My department isn't listed": the free courses, which open without a saved department, and the waitlist. */
+export const FREE_COURSES_PATH = '/free-courses'
+
 /** The profile page's one title: while it loads, in every state of the form, and when it can't be shown. */
 export const PROFILE_TITLE = 'Edit profile'
 

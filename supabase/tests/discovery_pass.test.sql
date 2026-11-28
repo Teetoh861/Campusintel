@@ -22,7 +22,8 @@ delete from private.discovery_pass_claims;
 delete from private.early_access_claims;
 delete from private.discovery_claim_keys;
 -- The pass is hidden while free access can be claimed, and since 20261126100000 a recorded launch keeps the claim open
--- until the end of 30 December 2026 (Lagos). This file expects no launch, so it clears one the stack may hold.
+-- until the policy end (the end of 20 December 2026, Lagos, since 20261128200100). This file expects no launch, so it
+-- clears one the stack may hold.
 update private.entitlement_policy set actual_launch_at = null;
 
 -- Structure, privileges and policy ----------------------------------------------------------------------------------

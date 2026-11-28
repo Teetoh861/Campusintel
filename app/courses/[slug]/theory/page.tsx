@@ -38,7 +38,7 @@ export default async function TheoryPage({ params, searchParams }: {
 }): Promise<ReactElement> {
   const { slug } = await params
   const returnPath = signInReturnPath(slug, (await searchParams)?.question)
-  return <StudentAccessGate returnPath={returnPath}>
+  return <StudentAccessGate returnPath={returnPath} withoutSelection={{ freeCourse: slug }}>
     {continuityToken => <Theory slug={slug} returnPath={returnPath} continuityToken={continuityToken} />}
   </StudentAccessGate>
 }

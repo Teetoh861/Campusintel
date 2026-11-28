@@ -9,7 +9,7 @@ type Env = Readonly<Record<string, string | undefined>>
 
 // Trial grants come from the student's explicit Discovery Pass activation (20261021100000_discovery_pass.sql) and Early
 // Access grants from the student's own claim on the site (20261116120000_early_access_claim.sql; free access until the
-// end of 30 December since 20261126100000_free_until_30_december.sql), both in public.entitlement_grants
+// end of 20 December since 20261128200100_free_until_20_december.sql), both in public.entitlement_grants
 // (20261017100000_trial_entitlements.sql). Test-site grants from before 20261116120000 came from the retired list.
 // Paid grants come from verified plan payments (20261102100000_payments.sql); paid and Early Access use fund Campus Bot
 // sets by tokens (20261103100000_campus_bot_limits.sql).

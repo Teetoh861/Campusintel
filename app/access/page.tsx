@@ -74,6 +74,10 @@ async function Access({ continuityToken }: { continuityToken: string }): Promise
   const freeMonth = freeMonthClaim(entitlement, continuityToken, profileRevision)
   // The database offers no pass while the month can be claimed; the page never shows the two together either.
   const passOffered = entitlement.free_month === null && trialWording(entitlement).passAvailable && discoveryOffered(entitlement)
+  // While plan cards are shown they name Campus Bot, so the Campus Bot section below them does not say it again. It stays
+  // when it says something of the student's own (sets left, access ended).
+  const plansShown = showPlans || freeMonth !== null
+  const aiLine = !plansShown || (allowance !== null && allowance.state !== 'not-entitled')
   return <StudentPage band={band}><PassOfferScope>
     <div className="grid min-w-0 gap-6 desktop:grid-cols-12">
       <section aria-labelledby="access-heading"
@@ -81,7 +85,7 @@ async function Access({ continuityToken }: { continuityToken: string }): Promise
         <h2 id="access-heading" className="student-section-title">Your plan</h2>
         <div className="mt-3">{yourPlanCard(entitlement, lockedCount, onSale)}</div>
       </section>
-      {(showPlans || freeMonth !== null) && <section aria-labelledby="plans-heading" className="min-w-0 desktop:col-span-8">
+      {plansShown && <section aria-labelledby="plans-heading" className="min-w-0 desktop:col-span-8">
         <h2 id="plans-heading" className="student-section-title">{PLAN_COPY.heading}</h2>
         {/* The free month is the first plan card; the Semester | Session switch sits with the paid plans it changes. */}
         <div className="mt-3"><PlanChooser plans={showPlans ? entitlement.plans : []}
@@ -106,7 +110,7 @@ async function Access({ continuityToken }: { continuityToken: string }): Promise
             profileRevision={profileRevision} />}</div>
       </section>}
       {/* A paid plan's Campus Bot use is the bars above; if they cannot be read, nothing is shown in their place. */}
-      {usage?.state !== 'tokens' && entitlement.paid === null && <AiSection allowance={allowance} onSale={onSale} />}
+      {usage?.state !== 'tokens' && entitlement.paid === null && aiLine && <AiSection allowance={allowance} onSale={onSale} />}
     </div>
   </PassOfferScope></StudentPage>
 }

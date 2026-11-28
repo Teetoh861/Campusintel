@@ -29,7 +29,8 @@ type Params = { params: Promise<{ slug: string; topic: string }> }
 
 export default async function NotesTopicPage({ params }: Params): Promise<ReactElement> {
   const { slug, topic } = await params
-  return <StudentAccessGate returnPath={`/courses/${slug}/notes/${topic}`}>
+  return <StudentAccessGate returnPath={`/courses/${slug}/notes/${topic}`}
+    withoutSelection={{ freeCourse: slug }}>
     {continuityToken => <Topic slug={slug} topic={topic} continuityToken={continuityToken} />}
   </StudentAccessGate>
 }

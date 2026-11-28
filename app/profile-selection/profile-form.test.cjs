@@ -66,6 +66,8 @@ async function fixture(run, complete = false) {
   let stateIndex = 0, refIndex = 0, effectIndex = 0
   let pageToken = 'page:fixture-student'
   let mode = 'open'
+  // Further props the page passes (returnPath, freeAccessNext).
+  let extra = {}
   let responder = async () => response(503, { status: 'unavailable' })
   const hooks = {
     ...React,
@@ -103,7 +105,8 @@ async function fixture(run, complete = false) {
     global.fetch = async (...args) => { requests.push(args); return responder(...args) }
     delete require.cache[file]
     const { ProfileSelectionForm } = require(file)
-    const render = () => { stateIndex = 0; refIndex = 0; effectIndex = 0; return ProfileSelectionForm({ initial, continuityToken: pageToken, mode }) }
+    const render = () => { stateIndex = 0; refIndex = 0; effectIndex = 0
+      return ProfileSelectionForm({ initial, continuityToken: pageToken, mode, ...extra }) }
     const flushEffects = () => { while (effects.length) effects.shift()() }
     const input = () => nodes(render()).find(node => node.type === 'input' && node.props.id === 'first-name')
     const setName = value => input().props.onChange({ target: { value } })
@@ -122,6 +125,7 @@ async function fixture(run, complete = false) {
     await run({ ids, options, initial, render, input, setName, select, submit, choose, flushEffects, requests, navigations, saved,
       changeIncomingToken: value => { pageToken = value },
       setMode: value => { mode = value },
+      setProps: value => { extra = value },
       remount: () => { state.length = 0; refs.length = 0; effectDeps.length = 0; effects.length = 0; render(); flushEffects() },
       respond: fn => { responder = fn }, notice: () => nodes(render()).find(node => node.type?.name === 'Feedback')?.props.message })
   } finally {
@@ -524,4 +528,43 @@ test('open selection: changing only the name sends the saved courses and accepts
   assert.deepEqual(JSON.parse(f.requests[0][1].body), { departmentId: f.ids.department,
     academicLevelId: f.ids.level, academicPeriodId: f.ids.period, first_name: 'Amara', expectedRevision: 0 })
   assert.deepEqual(f.navigations, [['replace', '/dashboard']])
+}, true))
+
+test('owner item D1: on the way to free access the first save goes to the free access page; a page to return to still wins', async () => fixture(async f => {
+  const saveAll = async () => {
+    f.choose('department', f.ids.department); f.choose('academic-level', f.ids.level); f.choose('academic-period', f.ids.period)
+    f.respond(async () => response(200, f.saved()))
+    await f.submit()
+  }
+  f.setProps({ freeAccessNext: true }); f.remount()
+  await saveAll()
+  assert.deepEqual(f.navigations, [['replace', '/free-access']], 'step 3 of 3 follows straight after the save')
+  f.navigations.length = 0
+  f.setProps({ freeAccessNext: true, returnPath: '/access/checkout?plan=standard_semester' }); f.remount()
+  await saveAll()
+  assert.deepEqual(f.navigations, [['replace', '/access/checkout?plan=standard_semester']])
+  f.navigations.length = 0
+  f.setProps({}); f.remount()
+  await saveAll()
+  assert.deepEqual(f.navigations, [['replace', '/dashboard']], 'anyone else goes home, as before')
+}))
+
+test('item 6: "My department isn’t listed" sits under the department list while no department is saved, and opens the free courses', async () => fixture(async f => {
+  const all = nodes(f.render())
+  const link = all.find(node => node.props?.href === '/free-courses')
+  assert.ok(link, 'offered while setting up')
+  assert.equal(textOf(link.props.children), 'My department isn’t listed')
+  assert.match(link.props.className, /min-h-11/, 'a 44 px touch target')
+  const at = node => all.indexOf(node)
+  assert.ok(at(f.select('department')) < at(link) && at(link) < at(all.find(node => node.props?.id === 'academic-level')),
+    'right under the department list, before the level')
+  // It saves nothing: a link, not a choice in the list or a request.
+  assert.equal(nodes(f.select('department')).some(node => node.type === 'option' && /isn.t listed/.test(textOf(node.props.children))), false)
+  assert.equal(f.requests.length, 0)
+}))
+
+test('item 6: a saved department, or courses set for the semester, shows no "My department isn’t listed"', async () => fixture(async f => {
+  assert.equal(nodes(f.render()).some(node => node.props?.href === '/free-courses'), false)
+  f.setMode('locked'); f.remount()
+  assert.equal(nodes(f.render()).some(node => node.props?.href === '/free-courses'), false)
 }, true))

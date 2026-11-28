@@ -9,13 +9,12 @@ import { btnBase, buttonClassName, btnGhost, btnNavy, btnSm, cx } from '@/compon
 import { studentFocusControl, studentFocusDark } from '@/components/student/ui'
 import { SelectionSummary } from '@/components/profile/SelectionSummary'
 import { AUTH_CONTINUITY_HEADER, AUTH_PATHS, STUDENT_HOME_PATH } from '@/lib/auth/constants'
-import { PROFILE_SELECTION_PATH, selectionReturnPath } from '@/lib/profile/paths'
+import { FREE_ACCESS_PATH, FREE_COURSES_PATH, PROFILE_SELECTION_PATH, selectionReturnPath } from '@/lib/profile/paths'
 import { STUDENT_DESTINATIONS } from '@/lib/product/student-navigation'
 import { FIRST_NAME_ERROR, FIRST_NAME_MAX_LENGTH, firstNameSchema } from '@/lib/profile/first-name'
 import type { StudentProfileState } from '@/lib/profile/student-profile'
 import { CoursesSetNotice } from './CoursesSetNotice'
 import type { FormEvent, ReactElement } from 'react'
-
 const focusRingNavy = studentFocusControl
 
 type ProfileView = Extract<StudentProfileState, { status: 'incomplete' | 'complete' }>
@@ -38,15 +37,12 @@ const FIELD_ERRORS: Record<Field, { id: string; message: string }> = {
 }
 
 const PROFILE_API = '/api/profile-selection'
+const savedChoice = z.object({ id: z.string().uuid(), label: z.string().min(1), isActive: z.literal(true) })
 const savedResponseSchema = z.object({
   status: z.literal('complete'),
   firstName: firstNameSchema,
   revision: z.number().int().nonnegative().max(Number.MAX_SAFE_INTEGER),
-  selection: z.object({
-    department: z.object({ id: z.string().uuid(), label: z.string().min(1), isActive: z.literal(true) }),
-    academicLevel: z.object({ id: z.string().uuid(), label: z.string().min(1), isActive: z.literal(true) }),
-    academicPeriod: z.object({ id: z.string().uuid(), label: z.string().min(1), isActive: z.literal(true) }),
-  }),
+  selection: z.object({ department: savedChoice, academicLevel: savedChoice, academicPeriod: savedChoice }),
 })
 
 const selectClass = cx('h-12 w-full rounded-ci-btn border border-student-control-border bg-student-elevated-surface px-3 py-2 text-base text-student-text-primary',
@@ -71,10 +67,12 @@ function isSelectable(options: Choice[], id: string): boolean {
 }
 
 /** Keep only a draft in browser memory; successful navigation requires a confirmed server save. */
-export function ProfileSelectionForm({ initial, continuityToken, mode = 'open', returnPath = null }: {
+export function ProfileSelectionForm({ initial, continuityToken, mode = 'open', returnPath = null, freeAccessNext = false }: {
   initial: ProfileView; continuityToken: string; mode?: CourseSelectionMode
   /** An allow-listed page to return to after a save (Confirm courses, a practice result); otherwise home. */
   returnPath?: string | null
+  /** Step 2 of 3: with no page to return to, a save goes on to the free access page (which may send it home). */
+  freeAccessNext?: boolean
 }): ReactElement {
   const [draft, setDraft] = useState<Draft>(() => initialDraft(initial))
   // Only a saved selection can be shown as set; the database refusal (CI423) switches an open form to this view.
@@ -173,7 +171,7 @@ export function ProfileSelectionForm({ initial, continuityToken, mode = 'open', 
             parsed.data.selection.academicPeriod.id === submitted.academicPeriodId &&
             parsed.data.firstName === draft.first_name.trim()) {
           navigating = true
-          window.location.replace(selectionReturnPath(returnPath) ?? STUDENT_HOME_PATH)
+          window.location.replace(selectionReturnPath(returnPath) ?? (freeAccessNext ? FREE_ACCESS_PATH : STUDENT_HOME_PATH))
           return
         }
         setNotice({ message: 'We couldn’t confirm your changes were saved. Reload the page to check.', reload: true })
@@ -238,6 +236,8 @@ export function ProfileSelectionForm({ initial, continuityToken, mode = 'open', 
           {departments.map(option => <option key={option.id} value={option.id}>{option.label}</option>)}
         </select>
         {fieldError('departmentId')}
+        {!initial.selection && <Link href={FREE_COURSES_PATH} prefetch={false} data-department-missing=""
+          className="student-link inline-flex min-h-11 items-center text-sm font-semibold">My department isn’t listed</Link>}
       </div>
       <div className="space-y-1">
         <label htmlFor="academic-level" className="block font-semibold text-student-text-primary">Level</label>

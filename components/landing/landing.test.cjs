@@ -20,11 +20,11 @@ const CONFIGURED = { NEXT_PUBLIC_WHATSAPP_NUMBER: '2348000000000',
 const FORBIDDEN_COPY = ['→', 'photos', '2 practice quizzes', '3.5']
 const CLIENT_FILES = ['FaqList.tsx', 'SignedInHome.tsx', 'TryQuestionQuiz.tsx']
 const REMOVED_FILES = ['CourseStrip.tsx', 'HowItWorks.tsx', 'MobileMenu.tsx', 'OtherFaculties.tsx', 'WhyCampusIntell.tsx']
-// Free access ends, and the free pass returns, at the end of 30 December 2026 in Lagos (2026-12-31 00:00:00+01). The page is
+// Free access ends, and the free pass returns, at the end of 20 December 2026 in Lagos (2026-12-21 00:00:00+01). The page is
 // built once, so its answer on trying it is the one for the build's date: the checks that depend on it build at set times.
-const FREE_ACCESS_END = Date.parse('2026-12-30T23:00:00Z')
+const FREE_ACCESS_END = Date.parse('2026-12-20T23:00:00Z')
 const TRY_ANSWER = {
-  freeAccess: 'Yes. GST courses are always free, and until 30 December you can get free access to all your courses.',
+  freeAccess: 'Yes. GST courses are always free, and until 20 December you can get free access to all your courses.',
   freePass: 'Yes. GST courses are free, and a free pass lets you try your department courses.',
 }
 
@@ -189,7 +189,7 @@ test('landing copy claims only what the product does', async t => {
   noMatch(text, /answers? (?:is|are) checked|checked before/i)
   // No promise of every course or level.
   noMatch(text, /every course|every level|both semesters|100L|300L|100 to 300|exact courses/i)
-  // Until free access ends (the end of 30 December, Lagos) the page names it once, in the FAQ, and names no free pass;
+  // Until free access ends (the end of 20 December, Lagos) the page names it once, in the FAQ, and names no free pass;
   // from that instant the free pass is named once, in general terms, and free access not at all. GST free is said once.
   assert.equal(count(text, /free pass/gi), 0)
   assert.equal(count(text, /free access/gi), 1)
@@ -200,8 +200,8 @@ test('landing copy claims only what the product does', async t => {
     noMatch(built, /3 days|three days|\b\d+ days\b|72 hours/i)
     assert.equal(count(built, /GST courses are (?:always )?free/g), 1)
     assert.equal(count(built, /\bfree for\b/gi), 0, 'GST free is not repeated in other words')
-    // Free access is never called a month, and its last day is 30 December, never the 31st it ends at.
-    noMatch(built, /free month|31 December|31 Dec\b/i)
+    // Free access is never called a month, and its last day is 20 December, never the 21st it ends at.
+    noMatch(built, /free month|21 December|21 Dec\b/i)
   }
   // Theory: the owner content rule (22 Nov) withdrew every theory question, so the page offers none. Nothing says the
   // product marks, scores or compares an answer either.
@@ -625,17 +625,17 @@ test('FAQ questions are buttons with aria-expanded that open and close their ans
   assert.equal(toggles()[1].props['aria-expanded'], false)
 })
 
-test('the built page answers for its date: free access until the end of 30 December, then the free pass', async t => {
+test('the built page answers for its date: free access until the end of 20 December, then the free pass', async t => {
   const { faq } = await content()
   // Never an offer that is not available that day (owner decision, 25 November).
   for (const [built, answer] of [['2026-12-01T08:00:00Z', TRY_ANSWER.freeAccess],
-    ['2026-12-30T22:59:59.999Z', TRY_ANSWER.freeAccess], ['2026-12-30T23:00:00Z', TRY_ANSWER.freePass],
+    ['2026-12-20T22:59:59.999Z', TRY_ANSWER.freeAccess], ['2026-12-20T23:00:00Z', TRY_ANSWER.freePass],
     ['2027-03-01T08:00:00Z', TRY_ANSWER.freePass]]) {
     const html = await atTime(t, Date.parse(built), () => renderHome())
     const answers = [...faqSection(html).matchAll(/<div id="[^"]*-answer-\d+"[^>]*>([^<]*)<\/div>/g)]
       .map(found => visibleText(found[1]).trim())
     assert.deepEqual(answers, faq.items.map(item => item.later === undefined ? item.answer : answer), built)
-    noMatch(visibleText(html), /free month|31 December|31 Dec\b/i, built)
+    noMatch(visibleText(html), /free month|21 December|21 Dec\b/i, built)
   }
 })
 
