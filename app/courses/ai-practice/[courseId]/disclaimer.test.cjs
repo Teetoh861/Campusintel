@@ -77,15 +77,15 @@ test('Campus Bot closed: the notice offers the free pass with its button only to
 
 test('Campus Bot closed, and this student can claim free access: one line with its last day and "Get free access", in place of the pass', () => {
   const closed = { state: 'not-entitled', source: null, total: 0, used: 0, endsAt: null }
-  const freeMonth = { continuityToken: 't', profileRevision: 7, endsOn: '30 December' }
+  const freeMonth = { continuityToken: 't', profileRevision: 7, endsOn: '20 December' }
   // Whatever else the page could say (a pass, plans on sale), free access is the one thing offered.
   for (const props of [{}, { trial: { policy: null, passAvailable: true } }, { plansOnSale: true }]) {
     const markup = html(React.createElement(AiPracticeClient, { courseId: 'c', continuityToken: 't', initialAllowance: closed,
       recentSets: [], freeMonth, ...props }))
-    assert.match(markup, /<h2 class="student-notice-title">Campus Bot is included free until 30 December\.<\/h2><div class="student-notice-action"><button type="button" data-free-month-start=""[^>]*>Get free access<\/button>/)
+    assert.match(markup, /<h2 class="student-notice-title">Campus Bot is included free until 20 December\.<\/h2><div class="student-notice-action"><button type="button" data-free-month-start=""[^>]*>Get free access<\/button>/)
     assert.equal((markup.match(/<button\b/g) || []).length, 1, 'one button')
-    assert.equal((markup.match(/30 December/g) || []).length, 1, 'the line carries the last day, once')
-    assert.doesNotMatch(markup, /free pass|when you subscribe|with a plan|full access|Early Access|<a\b|type="file"|31 Dec|free month/,
+    assert.equal((markup.match(/20 December/g) || []).length, 1, 'the line carries the last day, once')
+    assert.doesNotMatch(markup, /free pass|when you subscribe|with a plan|full access|Early Access|<a\b|type="file"|21 Dec|free month/,
       'nothing else is offered, and never the 31st')
   }
   // A student who already has Campus Bot is not offered anything.

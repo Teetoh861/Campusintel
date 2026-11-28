@@ -75,7 +75,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 /** Cross the student account boundary before any course content is read. */
 export default async function CourseDetailPage({ params }: PageProps): Promise<ReactElement> {
   const { slug } = await params
-  return <StudentAccessGate returnPath={`/courses/${slug}`}>
+  return <StudentAccessGate returnPath={`/courses/${slug}`} withoutSelection={{ freeCourse: slug }}>
     {continuityToken => <CourseDetail slug={slug} continuityToken={continuityToken} />}
   </StudentAccessGate>
 }

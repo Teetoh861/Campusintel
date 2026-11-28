@@ -1,15 +1,18 @@
 'use client'
 // app/access/FreeMonthOffer.tsx — Claiming free access (Early Access), wherever it is offered: the Dashboard card, the
 // plan card on Plan & Access, the line above Pay on checkout, and the button on a locked course and on Campus Bot. Each
-// opens the same confirmation. The request names the action and the profile revision the page showed and nothing else:
+// opens the same confirmation. The free access page (step 3 of 3 after sign-up) is its own confirmation, so its Start
+// claims at once. The request names the action and the profile revision the page showed and nothing else:
 // no date and no time. The last day on screen is text the server made from the database's own answer, and this file
 // never reads the device clock: the page is read again when the claim closes (a delay the server worked out from the
 // database's clock), when the student comes back to it, and after the server says the offer has ended.
 import { useEffect, useRef, useState } from 'react'
+import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { Feedback } from '@/components/chrome/Feedback'
 import { btnGhost, btnNavy } from '@/components/chrome/ui'
 import { studentAction, studentFocusDark } from '@/components/student/ui'
+import { STUDENT_HOME_PATH } from '@/lib/auth/constants'
 import { postEntitlementCommand } from '@/lib/entitlements/client'
 import { FREE_MONTH_COPY } from '@/lib/entitlements/presentation'
 import { OfferConfirm } from './OfferConfirm'
@@ -24,6 +27,24 @@ export type { FreeMonthClaim }
 const MAX_TIMER_MS = 2_147_483_647
 // After "This offer has ended." the page is read again once the student has had time to read the line.
 const ENDED_REFRESH_MS = 5_000
+
+/** An open page does not keep offering free access the database no longer gives: it is read again when the claim
+ *  closes, and whenever the student comes back to it. The server refuses a late claim regardless. */
+function useClaimWindow(router: { refresh(): void }, closesInMs: number): void {
+  useEffect(() => {
+    const refresh = (): void => router.refresh()
+    const timer = closesInMs <= MAX_TIMER_MS ? window.setTimeout(refresh, closesInMs) : undefined
+    const onVisible = (): void => { if (document.visibilityState === 'visible') refresh() }
+    const onShow = (event: PageTransitionEvent): void => { if (event.persisted) refresh() }
+    document.addEventListener('visibilitychange', onVisible)
+    window.addEventListener('pageshow', onShow)
+    return () => {
+      if (timer !== undefined) window.clearTimeout(timer)
+      document.removeEventListener('visibilitychange', onVisible)
+      window.removeEventListener('pageshow', onShow)
+    }
+  }, [router, closesInMs])
+}
 
 /**
  * The button and its confirmation. When the offer is over on this page (free access started, the claim closed, or it is
@@ -46,22 +67,7 @@ export function FreeMonthStart({ continuityToken, profileRevision, endsOn, close
   const [busy, setBusy] = useState(false)
   const [message, setMessage] = useState<FlowMessage | null>(null)
   const [over, setOver] = useState(false)
-
-  // An open page does not keep offering free access the database no longer gives: it is read again when the claim
-  // closes, and whenever the student comes back to it. The server refuses a late claim regardless.
-  useEffect(() => {
-    const refresh = (): void => router.refresh()
-    const timer = closesInMs <= MAX_TIMER_MS ? window.setTimeout(refresh, closesInMs) : undefined
-    const onVisible = (): void => { if (document.visibilityState === 'visible') refresh() }
-    const onShow = (event: PageTransitionEvent): void => { if (event.persisted) refresh() }
-    document.addEventListener('visibilitychange', onVisible)
-    window.addEventListener('pageshow', onShow)
-    return () => {
-      if (timer !== undefined) window.clearTimeout(timer)
-      document.removeEventListener('visibilitychange', onVisible)
-      window.removeEventListener('pageshow', onShow)
-    }
-  }, [router, closesInMs])
+  useClaimWindow(router, closesInMs)
 
   async function claim(): Promise<void> {
     if (sending.current) return
@@ -141,5 +147,52 @@ export function FreeMonthInstead(claim: FreeMonthClaim): ReactElement | null {
   return <div className="flex flex-wrap items-center justify-between gap-3" data-free-month="instead">
     <p className="min-w-0 text-sm font-semibold text-student-text-primary">{FREE_MONTH_COPY.instead(claim.endsOn)}</p>
     <FreeMonthStart {...claim} quiet onOver={offer.end} />
+  </div>
+}
+
+/**
+ * The free access page's own actions (step 3 of 3, straight after sign-up). The page is the confirmation, so Start claims
+ * at once and, once free access has started, goes straight to the Dashboard, where the student's courses are open. Not
+ * now goes there without it. When the offer has gone (the claim closed, or it is not available on this account), its
+ * message stays with the one way on.
+ */
+export function FreeAccessStart({ continuityToken, profileRevision, closesInMs }: FreeMonthClaim): ReactElement {
+  const router = useRouter()
+  const token = useRef(continuityToken).current
+  // A second tap before the button is disabled sends nothing.
+  const sending = useRef(false)
+  const [busy, setBusy] = useState(false)
+  const [message, setMessage] = useState<FlowMessage | null>(null)
+  const [over, setOver] = useState(false)
+  useClaimWindow(router, closesInMs)
+
+  async function claim(): Promise<void> {
+    if (sending.current) return
+    sending.current = true
+    setBusy(true)
+    setMessage(null)
+    const result = await postEntitlementCommand({ action: 'claim-free-month', profileRevision }, token)
+    const { message: next, next: step } = describeFreeMonthResult(result)
+    // The Dashboard, read afresh, opens the student's courses; the page stays busy until it has gone.
+    if (step === 'started') { window.location.replace(STUDENT_HOME_PATH); return }
+    sending.current = false
+    setBusy(false)
+    setMessage(next)
+    if (step === 'close') setOver(true)
+    // Read again: the server sends a student who can no longer claim to the Dashboard, and a signed-out one to sign in.
+    if (step === 'refresh') router.refresh()
+  }
+
+  return <div className="grid gap-3">
+    {message && <Feedback tone={message.tone} message={message.text} />}
+    <div className="flex flex-col gap-2 tablet:flex-row tablet:items-center">
+      {!over && <button type="button" disabled={busy} aria-busy={busy} onClick={() => void claim()} data-free-access-start=""
+        className={studentAction(btnNavy, studentFocusDark, 'w-full tablet:w-auto')}>
+        {busy ? FREE_MONTH_COPY.starting : FREE_MONTH_COPY.confirm}</button>}
+      <Link href={STUDENT_HOME_PATH} replace prefetch={false} aria-disabled={busy || undefined}
+        onClick={event => { if (sending.current) event.preventDefault() }}
+        className={studentAction(over ? btnNavy : btnGhost, over ? studentFocusDark : 'bg-student-surface',
+          'w-full tablet:w-auto')}>{over ? FREE_MONTH_COPY.toDashboard : FREE_MONTH_COPY.cancel}</Link>
+    </div>
   </div>
 }

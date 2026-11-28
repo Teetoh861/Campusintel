@@ -494,6 +494,44 @@ export async function getStudentCatalogueForVerifiedStudent(client: StudentClien
   }
 }
 
+/** Every free course on offer, as the catalogue reads it, in course-code order. Free courses need no access read, so this
+ *  answers for a student who has not saved a department yet (the free courses page). */
+export async function getFreeCoursesForVerifiedStudent(client: StudentClient): Promise<StudentCatalogueResult> {
+  if (!isStudentAuthEnabled()) return { status: 'unavailable' }
+  try {
+    const result = await client.from('institutional_courses').select(CATALOGUE_COLUMNS).eq('is_free', true)
+    if (result.error || result.data === null) return { status: 'unavailable' }
+    const parsed = catalogueRow.array().safeParse(result.data)
+    if (!parsed.success || parsed.data.length >= STRUCTURAL_ROW_CAP) return { status: 'invariant-failure' }
+    const structures: Structure[] = []
+    for (const row of parsed.data) {
+      const structure = deriveStructure(row, row.applicability)
+      if (structure === null || !structure.isFree || structures.some(known => known.institutionalCourseId === row.id)) {
+        return { status: 'invariant-failure' }
+      }
+      if (hasActiveCourseOffering(structure)) structures.push(structure)
+    }
+    const resolved = await resolveCourses(client, structures)
+    return resolved === 'signed-out' ? { status: 'signed-out' } : { status: 'ok', courses: resolved.courses }
+  } catch {
+    return { status: 'unavailable' }
+  }
+}
+
+/** Whether the course behind a route slug is one the catalogue marks free, read on the verified client. Any failed or
+ *  unexpected read says no, so a page that opens without a saved department only for a free course fails closed. */
+export async function isFreeCourseSlug(client: StudentClient, slug: string): Promise<boolean> {
+  const course = getCourseBySlug(slug)
+  if (!course || !isStudentAuthEnabled()) return false
+  const bridge = await client.from('courses').select('id').eq('content_key', course.contentKey).maybeSingle()
+  const repository = z.object({ id: uuid }).safeParse(bridge.data)
+  if (bridge.error || !repository.success) return false
+  const owner = await client.from('institutional_courses').select('is_free')
+    .eq('repository_course_id', repository.data.id).maybeSingle()
+  const free = z.object({ is_free: z.boolean() }).safeParse(owner.data)
+  return !owner.error && free.success && free.data.is_free
+}
+
 export type StudentCourseByIdResult =
   | { status: 'ok'; course: StudentCourse }
   | { status: 'signed-out' | 'not-found' | 'unavailable' | 'invariant-failure' }

@@ -33,10 +33,10 @@ const plan = (freeMonth, overrides = {}) => ({ status: 'ok', entitlement: { ...e
   trial_hours: 72, trial_days: 3, expiry_notice_hours: 12, tier: 'free', access: null,
   trial: { status: 'available', policy: null, starts_at: null, ends_at: null, available_from: null },
   discovery: { cbt_questions: 50, ai_sets: 1, previews: [] }, otp: null,
-  early_access: { status: 'not-listed', starts_at: null, ends_at: null, enrollment_closes_at: '2026-12-30T23:00:00+00:00' },
+  early_access: { status: 'not-listed', starts_at: null, ends_at: null, enrollment_closes_at: '2026-12-20T23:00:00+00:00' },
   ...overrides }), free_month: freeMonth } })
-// What the database offers: a claim now ends when the claim closes, at the end of 30 December (Lagos), 23:00 UTC.
-const FREE_ACCESS = { endsAt: '2026-12-30T23:00:00+00:00', closesAt: '2026-12-30T23:00:00+00:00' }
+// What the database offers: a claim now ends when the claim closes, at the end of 20 December (Lagos), 23:00 UTC.
+const FREE_ACCESS = { endsAt: '2026-12-20T23:00:00+00:00', closesAt: '2026-12-20T23:00:00+00:00' }
 
 async function fixture(run) {
   return withTsx(async () => {
@@ -128,17 +128,17 @@ test('a student who can claim free access is offered it here, bound to the revis
   f.state.plan = plan(FREE_ACCESS, { plans_on_sale: true, plans: [] })
   f.state.revision = 7
   const props = await f.workspace()
-  // endsOn: the last Lagos day the end covers, not the 31st its midnight falls on. closesInMs: 30 Dec 23:00 UTC less the
+  // endsOn: the last Lagos day the end covers, not the 21st its midnight falls on. closesInMs: 20 Dec 23:00 UTC less the
   // database's now, 16 Nov 12:00.
-  assert.deepEqual(props.freeMonth, { continuityToken: 'page-token', profileRevision: 7, endsOn: '30 December',
-    closesInMs: (44 * 24 + 11) * 3_600_000 })
+  assert.deepEqual(props.freeMonth, { continuityToken: 'page-token', profileRevision: 7, endsOn: '20 December',
+    closesInMs: (34 * 24 + 11) * 3_600_000 })
   assert.deepEqual(f.planReads.at(-1), { freeMonth: true }, 'the page asks whether this student can claim now')
   assert.equal(props.plansOnSale, true, 'what else the page could say is still handed over; free access comes first')
-  // By the database's clock: 1 Dec, 09:00 Lagos, and 30 Dec, 11:00 Lagos, its last morning. The day stays 30 December.
-  for (const [now, closesInMs] of [['2026-12-01T08:00:00+00:00', 2_559_600_000], ['2026-12-30T10:00:00+00:00', 13 * 3_600_000]]) {
+  // By the database's clock: 1 Dec, 09:00 Lagos, and 20 Dec, 11:00 Lagos, its last morning. The day stays 20 December.
+  for (const [now, closesInMs] of [['2026-12-01T08:00:00+00:00', 1_695_600_000], ['2026-12-20T10:00:00+00:00', 13 * 3_600_000]]) {
     f.state.plan = plan(FREE_ACCESS, { now })
     assert.deepEqual((await f.workspace()).freeMonth, { continuityToken: 'page-token', profileRevision: 7,
-      endsOn: '30 December', closesInMs }, now)
+      endsOn: '20 December', closesInMs }, now)
   }
 }))
 

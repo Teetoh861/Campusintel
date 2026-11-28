@@ -8,9 +8,10 @@ are refused. Every result names the project. Examples below use production unles
 Owner: founder/operations. Implements PRD v1.4 §4.5 and §4.9 as amended by the owner. On 2026-10-21 the Discovery Pass
 became one click by a signed-in student and **collects no phone number**. On 2026-11-16 the pre-launch Early Access
 list was retired: Early Access became a grant the student claims on the site after launch
-(`20261116120000_early_access_claim.sql`). On 2026-11-25 it became **free access until the end of 30 December 2026
-(Lagos)**: claimed on the site from the launch, and every claim ends then (`20261126100000_free_until_30_december.sql`).
-Students see "Free until 30 December" as its name, "free access" in a sentence, and "Free pass"; "Early Access" and
+(`20261116120000_early_access_claim.sql`). On 2026-11-25 it became free access until the end of 30 December 2026
+(Lagos): claimed on the site from the launch, and every claim ends then (`20261126100000_free_until_30_december.sql`).
+On 2026-11-28 the end moved to **the end of 20 December 2026 (Lagos)** (`20261128200100_free_until_20_december.sql`).
+Students see "Free until 20 December" as its name, "free access" in a sentence, and "Free pass"; "Early Access" and
 "Discovery Pass" are our names only. The planned launch date in the policy is informational: it starts and ends nothing.
 This is a deployment and runbook handoff, not evidence of hosted activation. No hosted migration, SMS send, Anthropic
 call or deployment was made while building it.
@@ -20,9 +21,9 @@ call or deployment was made while building it.
 | Plan | How it starts | Courses | AI practice |
 | --- | --- | --- | --- |
 | Free (every account) | Registration and email confirmation | Courses with `institutional_courses.is_free` (GST111, GST102, GST112, GST212) | None |
-| Discovery Pass (`source = 'trial'`, `trial_policy = 'discovery'`, since `20261021100000_discovery_pass.sql`) | One tap on Plan & Access by the signed-in student (`activate_discovery_pass`), once per account and once per confirmed email address (for 5 years); never for an account that has ever had Early Access or an address that has claimed free access, and not while free access can be claimed (from the launch until the end of 30 December 2026, Lagos). Offered only to students who are eligible, decided on the server before render. No phone number, SMS or code | **A restricted sample, never full access.** For `discovery_hours` (72) on database time: one CBT exam of exactly `discovery_cbt_questions` (50) valid questions from one actively offered course the student picks. It opens only if that course's whole CBT duration fits before the pass ends, and is never shortened. Answers are saved as the student goes; at the database deadline the exam closes and is marked from the last sheet saved in time. Nothing sent after the deadline is marked, and `discovery_cbt_grace_seconds` (120) only replays an already marked result. Plus one complete study-guide topic the student picks from one actively offered course. Every other topic stays locked. No theory preview. Nothing renews | One accepted upload (`discovery_ai_uploads`, 1, enforced when an upload becomes ready, however many were reserved; refused files cost nothing) of at most `discovery_ai_source_chars` (20,000) characters. Only that upload can use the pass. `discovery_ai_generations` (1) delivered set of exactly five valid questions; a short or malformed set is a failed attempt and is not charged. At most `discovery_ai_attempts` (3) provider attempts, failed ones included |
+| Discovery Pass (`source = 'trial'`, `trial_policy = 'discovery'`, since `20261021100000_discovery_pass.sql`) | One tap on Plan & Access by the signed-in student (`activate_discovery_pass`), once per account and once per confirmed email address (for 5 years); never for an account that has ever had Early Access or an address that has claimed free access, and not while free access can be claimed (from the launch until the end of 20 December 2026, Lagos). Offered only to students who are eligible, decided on the server before render. No phone number, SMS or code | **A restricted sample, never full access.** For `discovery_hours` (72) on database time: one CBT exam of exactly `discovery_cbt_questions` (50) valid questions from one actively offered course the student picks. It opens only if that course's whole CBT duration fits before the pass ends, and is never shortened. Answers are saved as the student goes; at the database deadline the exam closes and is marked from the last sheet saved in time. Nothing sent after the deadline is marked, and `discovery_cbt_grace_seconds` (120) only replays an already marked result. Plus one complete study-guide topic the student picks from one actively offered course. Every other topic stays locked. No theory preview. Nothing renews | One accepted upload (`discovery_ai_uploads`, 1, enforced when an upload becomes ready, however many were reserved; refused files cost nothing) of at most `discovery_ai_source_chars` (20,000) characters. Only that upload can use the pass. `discovery_ai_generations` (1) delivered set of exactly five valid questions; a short or malformed set is a failed attempt and is not charged. At most `discovery_ai_attempts` (3) provider attempts, failed ones included |
 | Seven-day trial (`source = 'trial'`, `trial_policy = 'seven-day'`) | Issued before `20261021100000`; no new ones | Every course until its own original end | Its original allowance under the shared AI rules |
-| Free access, "Free until 30 December" (Early Access, `source = 'early_access'`) | **Claimed by the student** on the site (`claim_early_access`) while the claim is open: from the actual launch until the end of 30 December 2026 (Lagos). Once per account and once per confirmed email address (for 5 years). Never with a current paid plan or a throwaway email domain, and only once the student's courses are confirmed | The student's courses from the claim until the end of 30 December 2026 (Lagos): the same end for every claim, so an earlier claim gets more days. Claims made before `20261126100000` keep their one-calendar-month end. It sets their courses for the semester | Campus Bot at the Standard plan's limits (`20261103160000`), until the same end |
+| Free access, "Free until 20 December" (Early Access, `source = 'early_access'`) | **Claimed by the student** on the site (`claim_early_access`) while the claim is open: from the actual launch until the end of 20 December 2026 (Lagos). Once per account and once per confirmed email address (for 5 years). Never with a current paid plan or a throwaway email domain, and only once the student's courses are confirmed | The student's courses from the claim until the end of 20 December 2026 (Lagos): the same end for every claim, so an earlier claim gets more days. Claims made before `20261126100000` keep their one-calendar-month end; claims that ended at the end of 30 December were moved to the new end by `20261128200100`. It sets their courses for the semester | Campus Bot at the Standard plan's limits (`20261103160000`), until the same end |
 | Operator grant | `scripts/entitlements/ops.cjs grant --project production` | Every course for the stated days | None (course access only) |
 
 Free is the institutional `is_free` flag, never `courses.is_shared`. Login stays email and password. Running out of
@@ -70,8 +71,8 @@ the close it reports in `early_access.enrollment_closes_at` has not passed by th
 grant and no paid plan), the same server read calls `early_access_claim_eligibility(session_id, claim_hashes)`. It
 applies the claim's rules without a lock, a write or key registration, and answers `{eligible}` and, when eligible,
 `ends_at` and `closes_at`. Since `20261126100000` the plan's `enrollment_closes_at` and both of these are the stored
-close: the instant the claim closes and every claim ends. Pages print it as the last day it covers ("Free until 30
-December"); the end is the exclusive Lagos midnight after that day, so no page names 31 December. The claim writes its
+close: the instant the claim closes and every claim ends. Pages print it as the last day it covers ("Free until 20
+December"); the end is the exclusive Lagos midnight after that day, so no page names 21 December. The claim writes its
 start on its own clock. Every failure counts as not eligible, and the student is shown nothing.
 
 **What this does not guarantee.** Without phone verification there is no per-person identity: one person with several
@@ -174,11 +175,12 @@ disabled and the exchange is repeated with bounded backoff. The clock is read at
 once-a-second countdown, and a refused tap changes nothing on screen. The database still refuses anything after its
 deadline regardless.
 
-## Early Access (free access until 30 December): claimed on the site
+## Early Access (free access until 20 December): claimed on the site
 
 Owner decisions of 16 November 2026, replacing PRD 4.9's pre-launch list (`20261116120000_early_access_claim.sql`),
-and of 25 November 2026, making it free access until the end of 30 December
-(`20261126100000_free_until_30_december.sql`). There is no list: nothing is granted at sign-up, at email confirmation
+of 25 November 2026, making it free access until the end of 30 December
+(`20261126100000_free_until_30_december.sql`), and of 28 November 2026, moving that end to the end of 20 December
+(`20261128200100_free_until_20_december.sql`). There is no list: nothing is granted at sign-up, at email confirmation
 or by a page read, and no operator command enrols anyone.
 
 **Who can claim.** A signed-in student, when all of these hold at the moment of the claim:
@@ -195,23 +197,27 @@ or by a page read, and no operator command enrols anyone.
 A student who has used a free pass can still claim. A student who cannot claim is shown no offer and no reason.
 
 **When the claim is open.** `private.entitlement_policy` holds `actual_launch_at` (null until the founder activates
-launch) and `early_access_claim_cutoff` (**the end of 30 December 2026, Africa/Lagos**: `2026-12-31 00:00:00+01`, which
-is `2026-12-30T23:00:00Z`). The claim opens at the actual launch and closes at the cutoff, and every claim ends at that
+launch) and `early_access_claim_cutoff` (**the end of 20 December 2026, Africa/Lagos**: `2026-12-21 00:00:00+01`, which
+is `2026-12-20T23:00:00Z`; the end of 30 December until `20261128200100`). The claim opens at the actual launch and
+closes at the cutoff, and every claim ends at that
 same instant. The close is stored with the launch (`early_access_claim_closes_at`, 20261116130000) and every check
 reads the stored value. Since `20261126100000` it follows the cutoff: the trigger `entitlement_policy_fix_claim_close`
 sets it to the cutoff on every update of the policy row once a launch is recorded (null before), so a write to the
 close alone is undone. No command changes the cutoff; only a migration or direct SQL on the cutoff moves the end. The
-landing page's FAQ carries the same instant (`FREE_ACCESS_ENDS_AT` in `lib/landing/content.ts`): change both together.
+landing page's FAQ and the sign-up page carry the same instant (`FREE_ACCESS_ENDS_AT` in `lib/landing/content.ts`):
+change both together.
 `early_access_enrollment_days` (10) and `early_access_duration` (`1 mon`) are retired: they stay in the table, and no
 claim, launch, report or plan-read rule reads them.
 
 **What the student gets.** One `entitlement_grants` row with `source = 'early_access'`: their courses from the claim
-until the end of 30 December 2026 (Lagos), Campus Bot at the Standard plan's limits until then, and their courses set
-for the semester, as with any plan. An earlier claim gets more days. A claim late on 30 December gets hours, and it
+until the end of 20 December 2026 (Lagos), Campus Bot at the Standard plan's limits until then, and their courses set
+for the semester, as with any plan. An earlier claim gets more days. A claim late on 20 December gets hours, and it
 still sets the courses for the semester and uses the account's and the address's one claim: claims stay open to the
 very end (owner decision, 25 November 2026). `claim_early_access` writes the start from the database clock and the end
 from the stored close. Nothing a browser sends is a time. Claims made under the old rule, before `20261126100000`, keep
-their one-calendar-month ends (owner decision, 25 November 2026); only the test site can have any.
+their one-calendar-month ends (owner decision, 25 November 2026); only the test site can have any. Claims that ended at
+the end of 30 December were moved to the end of 20 December by `20261128200100`, each audited as
+`early-access.end-moved` with both ends (test site only).
 
 **Where it is offered.** Only where the eligibility read says this student can claim now. Every day shown is the
 database's end, printed as the last day it covers, never a fixed date: a one-month claim made under the old rule reads
@@ -219,25 +225,30 @@ database's end, printed as the last day it covers, never a fixed date: a one-mon
 
 | Where | What the student sees |
 | --- | --- |
-| Dashboard, one card at the top | "Free until 30 December", "Full access to your courses and Campus Bot." and **Get free access** |
-| Plan & Access, the first plan card | "Free until 30 December", ₦0, the same line and button |
-| Checkout, one line above Pay | "You can get free access until 30 December instead." and the button; paying stays possible |
-| A locked course and Campus Bot, in place of the free pass | "Included free until 30 December." / "Campus Bot is included free until 30 December." and the button |
-| The confirmation every button opens | "Free until 30 December", what it gives, "Starts now", "You can’t change your department, level or semester until the semester ends." and **Start free access** / **Not now** |
-| After the claim | "Free until 30 December" on the Dashboard and Plan & Access; "Your free access continues until Wed, 30 Dec 2026." on checkout |
-| The last 12 hours (`expiry_notice_hours`), Dashboard and My Courses | "Your free access ends at midnight tonight." "After that, only GST courses stay free." and **View your plan**. A one-month claim reads "Your free access ends {its date and time}." |
+| Sign-up, while free access is offered (the landing FAQ's rule, below) | "Step 1 of 3" and, under the heading, "Get free access to all your courses until 20 December." (the code screen keeps the step only) |
+| Profile set-up (`/profile-selection`, no saved selection), while the plan says a claim could be open | "Step 2 of 3". Saving goes to the free access page |
+| The free access page (`/free-access`), straight after the profile is saved | "Step 3 of 3", "Free until 20 December", what it gives, "Starts now", the courses-fixed line, "Then choose a plan to keep access, from ₦{the lowest Semester price on sale} a semester." (only while a Semester plan is on sale), **Start free access** (claims at once, then the Dashboard) and **Not now** (the Dashboard). A student the eligibility read says cannot claim goes straight to the Dashboard |
+| Dashboard, one card at the top (a student who tapped Not now) | "Free until 20 December", "Full access to your courses and Campus Bot." and **Get free access** |
+| Plan & Access, the first plan card | "Free until 20 December", ₦0, the same line and button |
+| Checkout, one line above Pay | "You can get free access until 20 December instead." and the button; paying stays possible |
+| A locked course and Campus Bot, in place of the free pass | "Included free until 20 December." / "Campus Bot is included free until 20 December." and the button |
+| The confirmation every button opens | "Free until 20 December", what it gives, "Starts now", "You can’t change your department, level or semester until the semester ends." and **Start free access** / **Not now** |
+| After the claim | A small "Free until 20 December" tag beside the student's name on the Dashboard, and the plan card on Plan & Access; "Your free access continues until Sun, 20 Dec 2026." on checkout |
+| The last 7 days, Dashboard | "Your free access ends at the end of Sun, 20 Dec 2026." ("at midnight tonight" on its last day), "After that, only GST courses stay free." and **View plans**. A one-month claim reads "Your free access ends {its date and time}." |
+| The last 12 hours (`expiry_notice_hours`), My Courses | The same notice, with **View your plan** |
 | Once it has ended | "Your free access has ended." on Plan & Access |
 | A claim that starts nothing | "Free access isn’t available on this account." (this account or address cannot claim), "This offer has ended." (the claim has closed) or "Couldn’t start your free access. Try again." (anything else) |
 
 The public landing page's FAQ answers "Can I try it before paying?" with "Yes. GST courses are always free, and until
-30 December you can get free access to all your courses." until the end of 30 December, and with "Yes. GST courses are
+20 December you can get free access to all your courses." until the end of 20 December, and with "Yes. GST courses are
 free, and a free pass lets you try your department courses." after it (owner decisions, 25 and 26 November 2026). The
 page is static and cannot see the launch: the answer is picked when the page is built and again on the visitor's device,
 by date only. Before the live launch nobody can claim yet (the free pass is what a new student gets then), so production
 gets the release that first carries this page on launch day, immediately before the migration and `activate-launch --project production`
-(below; owner decision, 26 November 2026: a release rule, not a build-time launch switch). A build made after the end of 30 December carries the free pass answer in its HTML; until then, a visitor
+(below; owner decision, 26 November 2026: a release rule, not a build-time launch switch). A build made after the end of 20 December carries the free pass answer in its HTML; until then, a visitor
 whose device clock is behind, or who has JavaScript off, still reads the free access answer, so redeploy production
-once after the end of 30 December.
+once after the end of 20 December. Sign-up follows the same rule on the server, per request: its step and its free
+access line go at the end of 20 December.
 
 ### Launch
 
@@ -252,11 +263,11 @@ launch, then the same instant) and `claim_open`. Before launch, `if_launched_now
 Since `20261126100000` it has no `claim_days`. `months` counts the grants (claimed, running, ended, revoked; the key
 keeps its old name) and `address_records` the live address records. `retired_list_rows` counts what is left in the old
 list table, which nothing reads. Instants print as the database returns them: the end reads
-`2026-12-30T23:00:00+00:00`.
+`2026-12-20T23:00:00+00:00`.
 
 `activate-launch --project production` records `actual_launch_at` once, from the database clock, and opens the claim until the cutoff. It
 enrols nobody and cannot be undone. It stores the close and prints the launch time and the close in Lagos time:
-`claim_closes` reads "Thu, 31 Dec 2026, 00:00 (Lagos)", the first instant after 30 December. It is refused, and
+`claim_closes` reads "Mon, 21 Dec 2026, 00:00 (Lagos)", the first instant after 20 December. It is refused, and
 **records nothing**, only once the cutoff has passed ("launch NOT recorded: free access could be claimed only until …,
 which has passed"): a launch then would open nothing. A database without `20261126100000` still closes the claim 10
 days after launch or at the end of 30 November, so it refuses every launch after the end of 20 November (Lagos); the
@@ -306,6 +317,33 @@ Production has no launch, so step 5 reads `claim_closes_at` null and `if_launche
 `2026-12-30T23:00:00+00:00` and `claim_would_open` true. Production must have the migration before `activate-launch --project production`,
 which then runs without any flag; afterwards `claim_closes_at` is `2026-12-30T23:00:00+00:00`.
 
+These are the values this migration leaves on its own. `20261128200100` (next) moves the end to the end of 20 December:
+pushed in the same `supabase db push`, step 5 reads `2026-12-20T23:00:00+00:00` wherever it says
+`2026-12-30T23:00:00+00:00` here.
+
+### Applying `20261128200100_free_until_20_december.sql`
+
+It moves `early_access_claim_cutoff` to the end of 20 December 2026 (Lagos), `2026-12-21 00:00:00+01`. On a database
+with a recorded launch the stored close follows it (the trigger above), and every free access grant that ends at the
+old end, `2026-12-31 00:00:00+01`, revoked or not, now ends at the new one, each audited as `early-access.end-moved`
+(actor `migration:20261128200100`, detail `from` and `to`). Only the test site has such grants. A grant claimed under
+the one-month rule keeps its own end, even past the new end, because it never ended at the old one. It is one
+transaction, and it aborts whole unless the stored close equals the new cutoff (or stays null before a launch) and no
+free access still ends at the old end; a grant that started at or after the new end cannot be moved, so it stops the
+migration (possible only if it runs after 20 December).
+
+1. Deploy the app with this change first, as for `20261126100000`: the student screens print whatever end the
+   database gives, and the landing FAQ and sign-up carry the new instant.
+2. `early-access-report`: note `claim_closes_at` and `months`. On the test site, also note the grants it will move:
+   `select count(*) from public.entitlement_grants where source = 'early_access' and ends_at = timestamptz '2026-12-31 00:00:00+01';`.
+3. `supabase migration list` against the project, with the same stops as above. Never use `--include-all`.
+4. `supabase db push`, at a quiet moment.
+5. `early-access-report` again: `claim_cutoff` reads `2026-12-20T23:00:00+00:00`, and on the test site so does
+   `claim_closes_at`; the count in step 2 is now 0, and that many `early-access.end-moved` rows were written.
+
+Students whose free access ended at the end of 30 December now see "Free until 20 December", and in its last 7 days
+the Dashboard says so. Production has no launch: `claim_closes_at` stays null and `if_launched_now` names the new end.
+
 ### One per account and per address
 
 The grant table's unique index allows one Early Access grant per account, in any state. `private.early_access_claims`
@@ -317,7 +355,7 @@ may still claim free access. A repeat address is refused and audited as `early-a
 A double tap, a second tab or a lost response is a replay: `claim_early_access` answers `already-claimed` with the
 grant's own end, and the student sees their free access. Revoking it (`change-grant --project production --action revoke`) does not let the
 account or the address claim again. `change-grant --project production --action extend` moves its end as for any grant; the rule that every
-claim ends at the end of 30 December covers what students claim, not an end date an operator sets by hand.
+claim ends at the end of 20 December covers what students claim, not an end date an operator sets by hand.
 
 ### Concurrency
 
@@ -348,7 +386,7 @@ A student whose free access is active cannot start a pass (`early-access-active`
 `20261023120000_discovery_eligibility.sql` neither can any account that has ever had Early Access (`trial-not-offered`;
 owner decision, 23 October 2026). Since `20261116120000_early_access_claim.sql` no pass is offered or started while
 free access can be claimed, and an address that claimed free access cannot start a pass on a new account. The pass
-returns when the claim closes, at the end of 30 December 2026 (Lagos), for accounts that never had free access. The
+returns when the claim closes, at the end of 20 December 2026 (Lagos), for accounts that never had free access. The
 checks run under the same account lock as the claim, so a race cannot start a pass during free access, and nothing is
 consumed: no claim is written. A pass that was already running when free access began (for example one started before
 the launch) continues, and AI used during free access never counts against its fixed allowance.
@@ -443,11 +481,13 @@ the period.
    full access and AI allowance (audited as `trial.seven-day-preserved`). `get_my_entitlement()` still returns
    `trial_days` (the pass length in whole days) beside `trial_hours`, so older application instances keep working
    during a rollout.
-2. Free access: claimed from the actual launch until the end of 30 December 2026 (Lagos), and every claim ends then,
-   so an earlier claim gets more days; students see "Free until 30 December" (**decided 25 November 2026**,
-   `20261126100000_free_until_30_december.sql`). With it: claims stay open to the very end of 30 December; claims made
+2. Free access: claimed from the actual launch until the end of 20 December 2026 (Lagos), and every claim ends then,
+   so an earlier claim gets more days; students see "Free until 20 December" (**decided 28 November 2026**,
+   `20261128200100_free_until_20_december.sql`, moving the end of 30 December decided 25 November 2026,
+   `20261126100000_free_until_30_december.sql`; free access that ended at the old end moves to the new one). With the
+   25 November decision: claims stay open to the very end of the last day; claims made
    under the old rule keep their one-month ends; the migration may reopen a claim window that had closed (the test
-   site); the landing FAQ offers free access until 30 December and the free pass after it; the Campus Bot notice stays
+   site); the landing FAQ offers free access until the last day and the free pass after it; the Campus Bot notice stays
    as it is. It replaced a claim window of **10 days** after the actual launch, closing no later than the end of 30
    November 2026 (Lagos), with one calendar month from each claim, so that every month ended within 2026 (decided 16
    November 2026, `20261116120000_early_access_claim.sql`; 14 days was the policy from 5 November 2026, and 28 days
@@ -461,8 +501,9 @@ the period.
 5. Whether to set the platform-wide daily activation guard (`discovery_activations_per_day`, off by default) and
    whether the per-account request limit (5 per 15 minutes) and the per-address notice threshold (60) suit launch day.
 6. The moment to run `activate-launch --project production`, which is irreversible and opens the free access claim. Production needs
-   `20261126100000` first (see "Applying `20261126100000_free_until_30_december.sql`"), and the release that first
-   carries the landing FAQ's free access answer goes out the same day, just before it.
+   `20261126100000` and `20261128200100` first (see "Applying `20261126100000_free_until_30_december.sql`" and
+   "Applying `20261128200100_free_until_20_december.sql`"), and the release that first carries the landing FAQ's free
+   access answer goes out the same day, just before it.
 
 ## Payments
 

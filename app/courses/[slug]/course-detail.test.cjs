@@ -346,31 +346,31 @@ const planRead = freeMonth => ({ status: 'ok', entitlement: { ...entitlementSumm
   trial_hours: 72, trial_days: 3, expiry_notice_hours: 12, tier: 'free', access: null,
   trial: { status: 'available', policy: null, starts_at: null, ends_at: null, available_from: null },
   discovery: { cbt_questions: 50, ai_sets: 1, previews: [] }, otp: null,
-  early_access: { status: 'not-listed', starts_at: null, ends_at: null, enrollment_closes_at: '2026-12-30T23:00:00+00:00' },
+  early_access: { status: 'not-listed', starts_at: null, ends_at: null, enrollment_closes_at: '2026-12-20T23:00:00+00:00' },
 }), free_month: freeMonth } })
-// What the database offers: a claim now ends when the claim closes, at the end of 30 December (Lagos), 23:00 UTC.
-const FREE_ACCESS = { endsAt: '2026-12-30T23:00:00+00:00', closesAt: '2026-12-30T23:00:00+00:00' }
+// What the database offers: a claim now ends when the claim closes, at the end of 20 December (Lagos), 23:00 UTC.
+const FREE_ACCESS = { endsAt: '2026-12-20T23:00:00+00:00', closesAt: '2026-12-20T23:00:00+00:00' }
 
 test('a locked course on the student\'s list offers free access when the database says they can claim it now', async () => fixture(async f => {
   f.state.result = { status: 'ok', course: institutional({ state: 'locked' }), learning: null, practice: null }
   f.state.plan = planRead(FREE_ACCESS)
   f.state.revision = 7
   const hub = await f.granted()
-  // endsOn: the last Lagos day the end covers, not the 31st its midnight falls on. closesInMs: 30 Dec 23:00 UTC less the
+  // endsOn: the last Lagos day the end covers, not the 21st its midnight falls on. closesInMs: 20 Dec 23:00 UTC less the
   // database's now, 16 Nov 12:00.
-  assert.deepEqual(hub.props.freeMonth, { continuityToken: 'page-token', profileRevision: 7, endsOn: '30 December',
-    closesInMs: (44 * 24 + 11) * 3_600_000 },
+  assert.deepEqual(hub.props.freeMonth, { continuityToken: 'page-token', profileRevision: 7, endsOn: '20 December',
+    closesInMs: (34 * 24 + 11) * 3_600_000 },
     'bound to the page token, the profile revision the page read and the last day the database gave')
   assert.deepEqual(f.planReads, [{ freeMonth: true }], 'the page asks whether this student can claim now')
   const html = renderToStaticMarkup(hub)
   // What the course has is listed in the study families' own labels.
   const has = require(path.join(root, 'components/student/study-families.ts')).getStudyFamilyLabels(f.state.buildTime).join(' · ')
-  assert.ok(text(html).includes(`Included free until 30 December. ${has} Get free access `), text(html))
+  assert.ok(text(html).includes(`Included free until 20 December. ${has} Get free access `), text(html))
   assert.match(html, /<button type="button" data-free-month-start=""/)
   assert.equal((html.match(/class="student-notice"/g) || []).length, 1, 'one notice')
-  assert.equal((html.match(/30 December/g) || []).length, 1, 'the title carries the last day, once')
-  assert.doesNotMatch(html, /href="\/access"|See how to unlock|Get your free pass|Subscribe|Early Access|31 Dec/,
-    'no trip to Plan & Access, and never the 31st')
+  assert.equal((html.match(/20 December/g) || []).length, 1, 'the title carries the last day, once')
+  assert.doesNotMatch(html, /href="\/access"|See how to unlock|Get your free pass|Subscribe|Early Access|21 Dec/,
+    'no trip to Plan & Access, and never the 21st')
   assert.doesNotMatch(text(html), /month/i, 'what a student reads never says month')
   assert.doesNotMatch(html, /id="notes"|id="cbtPractice"|\/quiz[?"]/, 'the course stays locked until free access starts')
 }))

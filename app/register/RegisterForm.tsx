@@ -17,8 +17,9 @@ import { registerSchema } from '@/lib/auth/schemas'
 const formSchema = registerSchema.extend({ confirmation: z.string() }).refine(value => value.password === value.confirmation,
   { message: 'Passwords must match.', path: ['confirmation'] })
 
-/** Keep only email in memory after registration; clear password fields immediately. */
-export function RegisterForm({ next }: { next: string }) {
+/** Keep only email in memory after registration; clear password fields immediately. `offer` is the free access line
+ *  under the heading while it is offered; the code screen that follows leaves it out. */
+export function RegisterForm({ next, offer = null }: { next: string; offer?: string | null }) {
   const { register, handleSubmit, reset, formState: { errors } } = useForm<z.infer<typeof formSchema>>({ resolver: zodResolver(formSchema) })
   const { submit, pending, error, clearError } = useAuthSubmit()
   const [requestedEmail, setRequestedEmail] = useState<string | null>(null)
@@ -31,6 +32,7 @@ export function RegisterForm({ next }: { next: string }) {
   })
   // Every attempt, valid or not, clears the last message.
   return <form method="post" noValidate onSubmit={event => { clearError(); return create(event) }}>
+    {offer && <p className="text-balance mb-4 text-[15px] font-semibold leading-snug text-student-primary" data-free-access="sign-up">{offer}</p>}
     <AuthFormLayout
       fields={<>
         <FormField id="email" label="Email" type="email" autoComplete="email" maxLength={EMAIL_MAX_LENGTH} {...register('email')} error={errors.email?.message} disabled={pending} />

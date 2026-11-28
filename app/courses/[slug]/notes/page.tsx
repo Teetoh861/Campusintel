@@ -14,7 +14,7 @@ export const metadata = { title: 'Study guide | CampusIntell', robots: { index: 
 
 export default async function NotesPage({ params }: { params: Promise<{ slug: string }> }): Promise<ReactElement> {
   const { slug } = await params
-  return <StudentAccessGate returnPath={`/courses/${slug}/notes`}>
+  return <StudentAccessGate returnPath={`/courses/${slug}/notes`} withoutSelection={{ freeCourse: slug }}>
     {() => <Notes slug={slug} />}
   </StudentAccessGate>
 }

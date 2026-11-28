@@ -7,8 +7,9 @@ import type { createClient } from '@/lib/supabase/server'
 import type { TheoryMaterial } from './projection'
 
 export type TheoryPracticeResult =
-  | { status: 'ready'; course: { slug: string; href: string; code: string; title: string; repositoryCourseId: string };
-      materials: TheoryMaterial[] }
+  // free: the catalogue marks the course free, so it opens before the student has saved a department.
+  | { status: 'ready'; course: { slug: string; href: string; code: string; title: string; repositoryCourseId: string;
+      free: boolean }; materials: TheoryMaterial[] }
   | { status: 'locked'; course: { slug: string; code: string; title: string }; outsideList?: boolean; reason?: CourseLockReason }
   | { status: 'unavailable'; notAvailable?: true }
   | { status: 'signed-out' | 'not-found' | 'invariant-failure' }
@@ -35,6 +36,7 @@ export async function getTheoryPracticeForVerifiedStudent(
   if (published.status !== 'ok') return { status: published.status === 'signed-out' ? published.status : 'unavailable' }
   const materials = projectTheoryPractice(published.content)
   if (materials === null) return { status: 'unavailable' }
-  return { status: 'ready', course: { ...identity, href: repository.route.href, repositoryCourseId: repository.repositoryCourseId },
+  return { status: 'ready', course: { ...identity, href: repository.route.href, repositoryCourseId: repository.repositoryCourseId,
+    free: course.status === 'ok' && course.course.isFree === true },
     materials: materials.map(({ question, feedbackAvailable }) => ({ question, feedbackAvailable, feedback: null })) }
 }

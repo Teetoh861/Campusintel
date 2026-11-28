@@ -8,13 +8,13 @@
 //   node scripts/entitlements/ops.cjs change-grant --project <test|production> --grant <uuid> --action extend|revoke|restore|set-ai-units
 //       [--until <ISO time>] [--units <n>] --actor <name> --reason <text>
 //   node scripts/entitlements/ops.cjs early-access-report --project <test|production>
-//       The launch, when the claim closes (the end of 30 December, Lagos), whether it is open, and the claims made.
+//       The launch, when the claim closes (the end of 20 December, Lagos), whether it is open, and the claims made.
 //   node scripts/entitlements/ops.cjs configure-early-access --project <test|production> [--planned-launch <ISO>] --actor <name> --reason <text>
 //       Records the planned launch date (informational). --enrollment-days is retired (20261126100000): free access is
-//       claimed from the launch until the end of 30 December, whatever the launch date. --trial-after-early-access is
+//       claimed from the launch until the end of 20 December, whatever the launch date. --trial-after-early-access is
 //       retired (20261023120000): no account that has had Early Access gets a pass.
 //   node scripts/entitlements/ops.cjs activate-launch --project <test|production> --confirm-public-launch --actor <name> --reason <text>
-//       Records the ACTUAL public launch (once, now) and opens the claim until the end of 30 December (Lagos). It enrols
+//       Records the ACTUAL public launch (once, now) and opens the claim until the end of 20 December (Lagos). It enrols
 //       nobody and prints when the claim closes. Refused, with nothing recorded, once that end has passed, or while the
 //       database still has the 10-day claim window (apply 20261126100000 first). --allow-short-claim-window is retired.
 //   node scripts/entitlements/ops.cjs purge-claims --project <test|production>
@@ -47,11 +47,11 @@ const RETIRED_FLAGS = {
     'trial-after-early-access': '--trial-after-early-access is retired: no account that has had Early Access gets a ' +
       'Discovery Pass',
     'enrollment-days': '--enrollment-days is retired: free access can be claimed from the launch until the end of ' +
-      '30 December (Lagos)',
+      '20 December (Lagos)',
   },
   'activate-launch': {
     'allow-short-claim-window': '--allow-short-claim-window is retired: free access is claimed from the launch until ' +
-      'the end of 30 December (Lagos), and a launch after that is refused',
+      'the end of 20 December (Lagos), and a launch after that is refused',
   },
 }
 const LAGOS_TIME = new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Lagos', weekday: 'short', day: 'numeric',

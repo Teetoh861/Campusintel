@@ -1,7 +1,8 @@
 // lib/entitlements/contract.ts — The student entitlement summary and the commands that may cross the client boundary.
 // Free courses never need an entitlement; full access is a server-issued grant (PRD v1.4 §4.5). Early Access, which
-// students know as free access ("Free until 30 December"), is claimed by the student while the claim is open
-// (20261116120000_early_access_claim.sql, 20261126100000_free_until_30_december.sql); nothing grants it automatically.
+// students know as free access ("Free until 20 December"), is claimed by the student while the claim is open
+// (20261116120000_early_access_claim.sql, 20261126100000_free_until_30_december.sql,
+// 20261128200100_free_until_20_december.sql); nothing grants it automatically.
 // A new 'trial' grant is the Discovery Pass (20261021100000_discovery_pass.sql): previews and a small AI allowance, never
 // full access. A seven-day trial issued before that migration keeps its full access and is reported under `access`
 // until it ends.
@@ -86,8 +87,9 @@ const summaryWire = z.object({
 })
 
 /** The free access this student can claim now. `endsAt` is the end the database would give a claim made at its read
- *  (since 20261126100000 the same instant for every claim: the end of 30 December, Lagos); the claim fixes the real end
- *  the same way when the student confirms. `closesAt` is the instant the claim closes, stored with the launch. */
+ *  (since 20261126100000 the same instant for every claim; since 20261128200100 the end of 20 December, Lagos); the
+ *  claim fixes the real end the same way when the student confirms. `closesAt` is the instant the claim closes, stored
+ *  with the launch. */
 export type FreeMonthOffer = { endsAt: string; closesAt: string }
 
 /**

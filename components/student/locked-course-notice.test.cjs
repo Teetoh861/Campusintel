@@ -95,17 +95,17 @@ test('a locked course is one notice: what it has and one button to Plan & Access
 })
 
 // What the page hands the notice: the last day free access covers, as the server wrote it from the database's end.
-const FREE_MONTH = { continuityToken: 'page-token', profileRevision: 7, endsOn: '30 December' }
+const FREE_MONTH = { continuityToken: 'page-token', profileRevision: 7, endsOn: '20 December' }
 
 test('a student who can claim free access sees it on a locked course: one line with its last day, what the course has and the button, in place of the pass and the plans', () => {
   for (const props of [{ passHours: 72 }, { passHours: null, plansOnSale: true }, { passHours: 72, plansOnSale: true }, {}]) {
     const html = render('2349012345678', { has: SOME, freeMonth: FREE_MONTH, ...props })
     assert.equal((html.match(/class="student-notice"/g) || []).length, 1)
-    assert.ok(html.includes(`<h2 class="student-notice-title">Included free until 30 December.</h2><p class="student-notice-text">${HAS}</p>`), html)
+    assert.ok(html.includes(`<h2 class="student-notice-title">Included free until 20 December.</h2><p class="student-notice-text">${HAS}</p>`), html)
     assert.match(html, /<div class="student-notice-action"><button type="button" data-free-month-start=""[^>]*>Get free access<\/button><\/div>/)
     assert.deepEqual(links(html), [], 'no trip to Plan & Access: the confirmation opens here')
-    assert.equal((html.match(/30 December/g) || []).length, 1, 'the title carries the last day, once')
-    assert.doesNotMatch(html, /free pass|Subscribe|See how to unlock|with a plan|full access|Early Access|31 Dec|free month/,
+    assert.equal((html.match(/20 December/g) || []).length, 1, 'the title carries the last day, once')
+    assert.doesNotMatch(html, /free pass|Subscribe|See how to unlock|with a plan|full access|Early Access|21 Dec|free month/,
       'nothing else is offered, and never the 31st')
   }
   // The way back stays beside it.

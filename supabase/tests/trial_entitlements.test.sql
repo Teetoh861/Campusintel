@@ -40,8 +40,8 @@ select has_table('private', 'early_access_members', 'the retired Early Access li
 select has_table('private', 'entitlement_events', 'audit trail exists');
 select has_function('public', 'claim_early_access', array['uuid', 'jsonb', 'bigint'],
   'Early Access is claimed by the student: nothing enrols anyone automatically');
-select is((select early_access_claim_cutoff from private.entitlement_policy), timestamptz '2026-12-31 00:00:00+01',
-  'free access can be claimed from the actual launch until the end of 30 December 2026 (Lagos), when every claim ends');
+select is((select early_access_claim_cutoff from private.entitlement_policy), timestamptz '2026-12-21 00:00:00+01',
+  'free access can be claimed from the actual launch until the end of 20 December 2026 (Lagos), when every claim ends');
 select is((select actual_launch_at from private.entitlement_policy), null,
   'the actual public launch starts unset; the planned date is never used in its place');
 select ok((select bool_and(relrowsecurity) from pg_class where oid in ('public.entitlement_grants'::regclass,

@@ -56,7 +56,7 @@ export function formatAccessWeekday(iso: string): string {
   const date = new Date(iso)
   return Number.isNaN(date.getTime()) ? '' : WEEKDAY_FORMAT.format(date)
 }
-/** The last Lagos day free access covers, as students read it ("30 December"). Ends are exclusive instants, so an
+/** The last Lagos day free access covers, as students read it ("20 December"). Ends are exclusive instants, so an
  *  end at Lagos midnight names the day before it, as formatAccessLastDay does. The year is not shown. The instant is
  *  always the database's; pages format it on the server. */
 export function formatFreeMonthDay(iso: string): string {
@@ -69,7 +69,7 @@ export type FreeMonthClaim = {
   continuityToken: string
   /** The profile revision the page showed, so free access sets exactly those courses (D7). */
   profileRevision: number
-  /** The last day free access would cover, as the server wrote it from the database's answer ("30 December"). */
+  /** The last day free access would cover, as the server wrote it from the database's answer ("20 December"). */
   endsOn: string
   /** How long the claim stays open after this page was read, from the database's own clock (its `now` and the stored
    *  closing instant): the open page lets the offer go then, without reading the device's clock. */
@@ -126,6 +126,12 @@ export const PLAN_COPY = {
   termsLink: 'Payment terms',
   switchToSession: 'Switch to Session',
 } as const
+
+/** The lowest Semester price on sale now, from the catalogue; null while no Semester plan is on sale. */
+export function cheapestSemesterKobo(plans: ReadonlyArray<PlanOnSale>): number | null {
+  const prices = plans.filter(plan => plan.period === 'semester').map(plan => plan.price_kobo)
+  return prices.length > 0 ? Math.min(...prices) : null
+}
 
 /** The Session price per semester and its saving, both from the catalogue. */
 export function sessionSavingLine(sessionPriceKobo: number, savingKobo: number): string {
@@ -298,11 +304,16 @@ export const FREE_PASS_COPY = {
   endsAt: (iso: string) => `Ends ${formatAccessDate(iso)}`,
 } as const
 
-// Early Access, as students see it: free access until a day ("Free until 30 December"). "Early Access" is never shown.
+// Early Access, as students see it: free access until a day ("Free until 20 December"). "Early Access" is never shown.
 /** The name of free access, with the last day it covers. */
 export function freeUntil(day: string): string {
   return `Free until ${day}`
 }
+/** From sign-up to free access: Create account, Set up your profile, then free access. Counted only while it can be
+ *  claimed. */
+const FREE_ACCESS_STEPS = 3
+/** How many days before free access ends the Dashboard says so, with the way to the plans (owner item D7). */
+export const FREE_ACCESS_NOTICE_DAYS = 7
 /**
  * Every free access string. Each day a string carries is the database's (the eligibility read's end before the claim,
  * the grant's own end after it), formatted on the server as the last day covered; `endsOn` / `day` is that text.
@@ -324,6 +335,16 @@ export const FREE_MONTH_COPY = {
   confirm: 'Start free access',
   cancel: 'Not now',
   starting: 'Starting…',
+  // From sign-up to free access, while it can be claimed: the step each screen is.
+  step: (step: 1 | 2 | 3) => `Step ${step} of ${FREE_ACCESS_STEPS}`,
+  // Under the sign-up heading, while it can be claimed.
+  signUp: (day: string) => `Get free access to all your courses until ${day}.`,
+  // On the free access page, after its terms: the lowest Semester price on sale.
+  then: (priceKobo: number) => `Then choose a plan to keep access, from ${naira(priceKobo)} a semester.`,
+  // Once the offer has gone from the free access page, its one way on.
+  toDashboard: 'Go to Dashboard',
+  // The Dashboard's notice in the last days of free access.
+  viewPlans: 'View plans',
   // Once claimed, and once over.
   active: (day: string) => freeUntil(day),
   ended: 'Your free access has ended.',
@@ -503,20 +524,26 @@ export function unusedPreviews(summary: EntitlementSummary): DiscoveryKind[] {
   return DISCOVERY_KINDS.filter(kind => !used.has(kind))
 }
 
-/** The single most useful access message for this student now, or null when there is nothing to say. */
-export function accessNotice(summary: EntitlementSummary): AccessNotice | null {
+/**
+ * The single most useful access message for this student now, or null when there is nothing to say. A page that asks
+ * for `freeAccessDays` (the Dashboard) says free access is ending from that many days before its end, with the way to
+ * the plans; every other ending is said only inside the database's notice window.
+ */
+export function accessNotice(summary: EntitlementSummary, { freeAccessDays }: { freeAccessDays?: number } = {}):
+  AccessNotice | null {
   const { trial, access } = summary
   const noticeWindow = summary.expiry_notice_hours * HOUR_MS
   if (access !== null) {
     const left = msUntil(summary, access.ends_at)
     // A Session plan whose Second Semester is already set does not end with its first half (design §2.3 F).
     const continues = access.source === 'paid' && summary.paid !== null && summary.paid.second_ends_at !== null
-    if (left > 0 && left <= noticeWindow && !continues) {
+    const early = access.source === 'early_access' && freeAccessDays !== undefined
+    if (left > 0 && left <= (early ? freeAccessDays * DAY_MS : noticeWindow) && !continues) {
       // Free access by its name; every other full access is the student's plan.
       const title = access.source === 'early_access' ? freeAccessEndingTitle(summary.now, access.ends_at)
         : `Your plan ends ${formatAccessDate(access.ends_at)}.`
       return { id: 'access-ending', tone: 'info', title, body: 'After that, only GST courses stay free.',
-        action: 'View your plan' }
+        action: early ? FREE_MONTH_COPY.viewPlans : 'View your plan' }
     }
     return null
   }

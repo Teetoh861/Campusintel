@@ -1,7 +1,8 @@
 -- Run only through run.sh, after seeding free_access_launched.sql at the last migration before
--- 20261126100000_free_until_30_december.sql and applying the real migration: a database whose launch was recorded
--- under the old rule (13 November at 09:00 Lagos, with a stored close of 23 November at 09:00 that has passed). Every
--- expectation is a fixed instant or a literal, so the file passes on any run date.
+-- 20261126100000_free_until_30_december.sql and applying the real migrations, through
+-- 20261128200100_free_until_20_december.sql: a database whose launch was recorded under the old rule (13 November at
+-- 09:00 Lagos, with a stored close of 23 November at 09:00 that has passed). Free access now ends at the end of
+-- 20 December. Every expectation is a fixed instant or a literal, so the file passes on any run date.
 begin;
 
 select plan(16);
@@ -10,8 +11,8 @@ select plan(16);
 select is(
   (select jsonb_build_object('cutoff', early_access_claim_cutoff, 'closes', early_access_claim_closes_at)
     from private.entitlement_policy),
-  jsonb_build_object('cutoff', timestamptz '2026-12-31 00:00:00+01', 'closes', timestamptz '2026-12-31 00:00:00+01'),
-  'free access can be claimed until, and ends at, the end of 30 December (Lagos): the close moved with the cutoff'
+  jsonb_build_object('cutoff', timestamptz '2026-12-21 00:00:00+01', 'closes', timestamptz '2026-12-21 00:00:00+01'),
+  'free access can be claimed until, and ends at, the end of 20 December (Lagos): the close moved with the cutoff'
 );
 
 select is(
@@ -24,13 +25,13 @@ select is(
 
 -- The window, at explicit instants ------------------------------------------------------------------------------------
 select ok(
-  private.early_access_claim_open(timestamptz '2026-12-30 23:59:59+01'),
-  'free access can still be claimed in the last second of 30 December (Lagos)'
+  private.early_access_claim_open(timestamptz '2026-12-20 23:59:59+01'),
+  'free access can still be claimed in the last second of 20 December (Lagos)'
 );
 
 select ok(
-  not private.early_access_claim_open(timestamptz '2026-12-31 00:00:00+01'),
-  'and not from midnight, the end of 30 December (Lagos)'
+  not private.early_access_claim_open(timestamptz '2026-12-21 00:00:00+01'),
+  'and not from midnight, the end of 20 December (Lagos)'
 );
 
 select is(
@@ -46,8 +47,8 @@ select is(
     from unnest(array[timestamptz '2026-11-13 09:00:00+01', timestamptz '2026-11-23 09:00:00+01',
       timestamptz '2026-12-16 14:30:00+01', timestamptz '2026-12-30 23:59:59+01', timestamptz '2026-12-31 00:00:00+01',
       timestamptz '2027-06-01 12:00:00+01']) as t(instant)),
-  array[timestamptz '2026-12-31 00:00:00+01'],
-  'free access claimed at any instant ends at the stored close, the end of 30 December (Lagos)'
+  array[timestamptz '2026-12-21 00:00:00+01'],
+  'free access claimed at any instant ends at the stored close, the end of 20 December (Lagos)'
 );
 
 -- What the operator reads back after applying it (early-access-report) ------------------------------------------------
@@ -56,7 +57,7 @@ select is(
       'closes', (r->>'claim_closes_at')::timestamptz, 'if_launched_now', r->'if_launched_now',
       'claim_days', r ? 'claim_days', 'claimed', r->'months'->'claimed', 'revoked', r->'months'->'revoked')
     from public.admin_early_access_report() r),
-  jsonb_build_object('cutoff', timestamptz '2026-12-31 00:00:00+01', 'closes', timestamptz '2026-12-31 00:00:00+01',
+  jsonb_build_object('cutoff', timestamptz '2026-12-21 00:00:00+01', 'closes', timestamptz '2026-12-21 00:00:00+01',
     'if_launched_now', null, 'claim_days', false, 'claimed', 3, 'revoked', 1),
   'the report names the new end as the cutoff and the close, has no claim days, and counts the same three claims'
 );
@@ -101,7 +102,7 @@ select is(
     'created', timestamptz '2026-11-30 23:59:00+01', 'by', 'student', 'ai', 'uncapped', 'units', null,
     'reference', '{"claim": "site", "profile_revision": 1}'::jsonb, 'revoked', null, 'revoked_by', null, 'reason', null,
     'department', '10000000-0000-4000-8000-000000000002', 'first_semester_2026', true),
-  'a claim ending one minute before the new end keeps its own end: the migration moves no grant'
+  'a claim ending one minute before the old end keeps its own end, past the new one: only free access ending at the old end moves'
 );
 
 select is(
@@ -115,10 +116,11 @@ select is(
 );
 
 select is(
-  (select jsonb_build_object('all', count(*), 'early_access', count(*) filter (where source = 'early_access'))
+  (select jsonb_build_object('all', count(*), 'early_access', count(*) filter (where source = 'early_access'),
+      'moved', (select count(*) from private.entitlement_events where event = 'early-access.end-moved'))
     from public.entitlement_grants),
-  '{"all": 4, "early_access": 3}'::jsonb,
-  'the migration writes no grant'
+  '{"all": 4, "early_access": 3, "moved": 0}'::jsonb,
+  'neither migration writes a grant: none ended at the end of 30 December'
 );
 
 select is(
@@ -165,8 +167,8 @@ select set_config('request.jwt.claims', json_build_object('sub', 'fa100000-0000-
   'role', 'authenticated', 'session_id', 'fa300000-0000-4000-8000-000000000004')::text, true);
 select is(
   (select (e->'early_access'->>'enrollment_closes_at')::timestamptz from public.get_my_entitlement() e),
-  timestamptz '2026-12-31 00:00:00+01',
-  'the plan read says the claim closes at the end of 30 December, not 10 days after the recorded launch'
+  timestamptz '2026-12-21 00:00:00+01',
+  'the plan read says the claim closes at the end of 20 December, not 10 days after the recorded launch'
 );
 reset role;
 

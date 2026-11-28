@@ -18,6 +18,15 @@ const options = {
   academicLevels: [{ id: 'level', label: 'Fixture level' }],
   academicPeriods: [{ id: 'period', label: 'Fixture semester' }],
 }
+// The plan as the database reads it, with what the free access check needs (lib/entitlements/contract.ts
+// freeMonthCouldBeClaimed): by default no launch, so free access cannot be claimed and there are no steps.
+const summary = (overrides = {}) => ({ now: '2026-12-01T08:00:00.000Z', actual_launch_at: null, tier: 'free', access: null,
+  trial: { status: 'available' }, paid: null,
+  early_access: { status: 'not-listed', starts_at: null, ends_at: null, enrollment_closes_at: null }, ...overrides })
+// Launched on 30 November; the claim closes at the end of 20 December (Lagos).
+const claimOpen = (overrides = {}) => summary({ actual_launch_at: '2026-11-30T08:00:00.000Z',
+  early_access: { status: 'not-listed', starts_at: null, ends_at: null, enrollment_closes_at: '2026-12-20T23:00:00.000Z' },
+  ...overrides })
 const selection = {
   department: { id: 'dept', label: 'Fixture department', isActive: true },
   academicLevel: { id: 'level', label: 'Fixture level', isActive: true },
@@ -31,7 +40,7 @@ async function fixture(run) {
     require.resolve('../account/page.tsx'), require.resolve('./page.tsx'),
     require.resolve('../../components/auth/SignedOutGate.tsx'),
   ]
-  const state = { courses: { state: 'incomplete', locked: false, lastDay: null }, plan: { status: 'ok', entitlement: { tier: 'free', trial: { status: 'available' } } }, enabled: true, user: { id: 'student', email: 'student@example.test' }, deletionAllowed: true, profile: { status: 'incomplete', revision: 0, firstName: null, options }, reads: 0 }
+  const state = { courses: { state: 'incomplete', locked: false, lastDay: null }, plan: { status: 'ok', entitlement: summary() }, enabled: true, user: { id: 'student', email: 'student@example.test' }, deletionAllowed: true, profile: { status: 'incomplete', revision: 0, firstName: null, options }, reads: 0 }
   const redirect = path => { throw new Error('redirect:' + path) }
   try {
     Module._extensions['.tsx'] = (module, file) => module._compile(ts.transpileModule(fs.readFileSync(file, 'utf8'), {
@@ -237,7 +246,7 @@ test('an unknown plan cannot allow a first pick without knowing whether it will 
     assert.equal(nodes(page).some(node => node.type?.name === 'ProfileSelectionForm'), false)
     assert.equal(textOf(nodes(page).find(node => node.type?.name === 'Feedback')?.props.message), COURSES_UNREADABLE)
   }
-  f.state.plan = { status: 'ok', entitlement: { tier: 'full', trial: { status: 'unavailable' } } }
+  f.state.plan = { status: 'ok', entitlement: summary({ tier: 'full', trial: { status: 'unavailable' } }) }
   assert.equal(nodes(await f.selectionPage()).find(node => node.type?.name === 'ProfileSelectionForm')?.props.mode, 'first-pick',
     'a known active plan still shows the first-pick warning')
 }))
@@ -257,4 +266,37 @@ test('a thrown course-read setup failure also withholds the form', async () => f
   const page = await f.selectionPage()
   assert.equal(nodes(page).some(node => node.type?.name === 'ProfileSelectionForm'), false)
   assert.equal(textOf(nodes(page).find(node => node.type?.name === 'Feedback')?.props.message), COURSES_UNREADABLE)
+}))
+
+test('owner item C8: setting up a profile is step 2 of 3 only while this student could still claim free access', async () => fixture(async f => {
+  const form = page => nodes(page).find(node => node.type?.name === 'ProfileSelectionForm')
+  f.state.plan = { status: 'ok', entitlement: claimOpen() }
+  let page = await f.selectionPage()
+  assert.equal(page.props.step, 'Step 2 of 3')
+  assert.equal(page.props.title, 'Set up your profile')
+  assert.equal(form(page).props.freeAccessNext, true, 'the save goes on to the free access page')
+  const frame = page.type(page.props)
+  assert.deepEqual(nodes(frame).filter(node => node.type === 'p' || node.type === 'h1').slice(0, 2).map(node => node.props.children),
+    ['Step 2 of 3', 'Set up your profile'], 'the step sits above the title')
+  for (const [label, entitlement] of [
+    ['no launch is recorded', summary()],
+    ['the claim has closed', claimOpen({ now: '2026-12-20T23:00:00.000Z' })],
+    ['the account already had free access', claimOpen({ early_access: { status: 'ended', starts_at: null, ends_at: null,
+      enrollment_closes_at: '2026-12-20T23:00:00.000Z' } })],
+    ['the account has a paid plan', claimOpen({ paid: { plan: 'standard_semester' } })],
+  ]) {
+    f.state.plan = { status: 'ok', entitlement }
+    page = await f.selectionPage()
+    assert.equal(page.props.step, undefined, label)
+    assert.equal(form(page).props.freeAccessNext, false, `${label}: the save goes home, as before`)
+  }
+  // Editing a saved profile, or adding a missing name to a saved selection, is not set-up: no step, and home after a save.
+  f.state.plan = { status: 'ok', entitlement: claimOpen() }
+  for (const profile of [{ status: 'complete', revision: 0, firstName: 'Adaeze', options, selection },
+    { status: 'incomplete', revision: 0, firstName: null, options, selection }]) {
+    f.state.profile = profile
+    page = await f.selectionPage()
+    assert.equal(page.props.step, undefined, profile.status)
+    assert.equal(form(page).props.freeAccessNext, false, profile.status)
+  }
 }))

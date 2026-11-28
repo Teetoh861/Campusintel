@@ -12,6 +12,8 @@ phase_b_version=20260918190000
 phase_c_slice_one_version=20260923100000
 # The last migration before 20261126100000_free_until_30_december.sql.
 before_free_access_version=20261125200000
+# The last migration before 20261128200100_free_until_20_december.sql.
+before_20_december_version=20261128200000
 
 restore_current_local_database() {
   local prior_status=$?
@@ -97,11 +99,37 @@ fi
 DO_NOT_TRACK=1 supabase test db --local \
   supabase/upgrade-tests/institutional_catalogue_abort.test.sql
 
-printf 'Testing free access until 30 December on a database launched under the old rule...\n'
+printf 'Testing free access, now until 20 December, on a database launched under the old rule...\n'
 DO_NOT_TRACK=1 supabase db reset --local --version "$before_free_access_version" \
   --sql-paths ./upgrade-tests/free_access_launched.sql
 DO_NOT_TRACK=1 supabase migration up --local
 DO_NOT_TRACK=1 supabase test db --local \
   supabase/upgrade-tests/free_access_upgrade.test.sql
 
-printf 'All eight local upgrade scenarios passed.\n'
+printf 'Testing free access until 20 December on a database launched with the 30 December end...\n'
+DO_NOT_TRACK=1 supabase db reset --local --version "$before_20_december_version" \
+  --sql-paths ./upgrade-tests/free_access_december_launched.sql
+DO_NOT_TRACK=1 supabase migration up --local
+DO_NOT_TRACK=1 supabase test db --local \
+  supabase/upgrade-tests/free_access_20_december_upgrade.test.sql
+
+printf 'Testing that the 20 December change stops whole when free access cannot move...\n'
+DO_NOT_TRACK=1 supabase db reset --local --version "$before_20_december_version" \
+  --sql-paths ./upgrade-tests/free_access_december_launched.sql \
+  --sql-paths ./upgrade-tests/free_access_december_unmovable.sql
+
+if december_failure=$(DO_NOT_TRACK=1 supabase migration up --local 2>&1); then
+  printf 'The 20 December migration unexpectedly accepted free access it could not move.\n' >&2
+  exit 1
+fi
+
+if [[ "$december_failure" != *"no free access to end at the end of 30 December"* ]]; then
+  printf '%s\n' "$december_failure" >&2
+  printf 'The 20 December migration failed before its closing check.\n' >&2
+  exit 1
+fi
+
+DO_NOT_TRACK=1 supabase test db --local \
+  supabase/upgrade-tests/free_access_20_december_abort.test.sql
+
+printf 'All ten local upgrade scenarios passed.\n'

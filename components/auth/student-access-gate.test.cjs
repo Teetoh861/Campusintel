@@ -36,7 +36,9 @@ async function fixture(run) {
   const originalTsx = Module._extensions['.tsx']
   const originalCache = { ...require.cache }
   const state = { enabled: true, user: { id: 'student' }, sessionError: false,
-    profile: { status: 'complete' }, profileReads: 0, contentReads: 0 }
+    profile: { status: 'complete' }, profileReads: 0, contentReads: 0,
+    // What the catalogue says about each route slug the gate asks about, for a student without a saved department.
+    freeSlugs: new Set(), freeChecks: [], freeCheckFails: false }
   try {
     Module._extensions['.tsx'] = (module, file) => module._compile(ts.transpileModule(fs.readFileSync(file, 'utf8'), {
       compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022,
@@ -70,6 +72,12 @@ async function fixture(run) {
       if (name === '@/lib/supabase/server') return { createClient: async () => ({ fixture: 'request-scoped client' }) }
       if (name === '@/lib/courses/read-model') return {
         ...originalLoad.call(this, path.join(root, 'lib/courses/read-model.ts'), ...args),
+        isFreeCourseSlug: async (client, slug) => {
+          assert.deepEqual(client, { fixture: 'request-scoped client' }, 'asked on a verified request client')
+          state.freeChecks.push(slug)
+          if (state.freeCheckFails) throw new Error('catalogue read failed')
+          return state.freeSlugs.has(slug)
+        },
         getStudentCourseBySlugForVerifiedStudent: async (_client, slug) => {
           state.contentReads++
           if (slug !== course.slug) return { status: 'not-found' }
@@ -146,7 +154,49 @@ test('signed-in students without a completed selection are sent to profile selec
   f.state.profile = { status: 'incomplete', options: {} }
   for (const [file, props] of PROTECTED) await assert.rejects(f.visit(file, props()), /redirect:\/profile-selection$/)
   assert.equal(f.state.contentReads, 0)
+  // Only the course pages ask whether their course is free, and only for a student without a saved department.
+  assert.deepEqual(f.state.freeChecks, [course.slug, course.slug, course.slug])
 }))
+
+test('owner decision 28 Nov (item 6): a student without a saved department opens a free course\'s pages, and only those', async () => fixture(async f => {
+  f.state.profile = { status: 'incomplete', options: {} }
+  f.state.freeSlugs.add(course.slug)
+  for (const [file, props, , content] of PROTECTED.filter(([file]) => file.startsWith('app/courses/[slug]/'))) {
+    const { result } = await f.visit(file, props())
+    const [sync, child] = result.props.children
+    assert.deepEqual(sync.props, { signedIn: true, continuityToken: 'page:student:fixture-session' }, file)
+    assert.equal(child.type.name, content, `${file}: the page renders as for any student`)
+  }
+  // The directory, Request material, Bookmarks and every other page still send them to set up their profile.
+  for (const [file, props] of PROTECTED.filter(([file]) => !file.startsWith('app/courses/[slug]/'))) {
+    await assert.rejects(f.visit(file, props()), /redirect:\/profile-selection$/, file)
+  }
+  // A course the catalogue cannot confirm free fails closed.
+  f.state.freeCheckFails = true
+  await assert.rejects(f.visit(PROTECTED[1][0], PROTECTED[1][1]()), /redirect:\/profile-selection$/)
+  // A student with a saved department is never asked about: the gate is as it was.
+  f.state.freeCheckFails = false
+  f.state.freeChecks.length = 0
+  f.state.profile = { status: 'complete' }
+  await f.visit(PROTECTED[1][0], PROTECTED[1][1]())
+  assert.deepEqual(f.state.freeChecks, [])
+}))
+
+test('owner decision 28 Nov (item 6): every page of a course passes its slug, and no other page opens without a department', () => {
+  const COURSE_PAGES = ['app/courses/[slug]/page.tsx', 'app/courses/[slug]/notes/page.tsx', 'app/courses/[slug]/notes/[topic]/page.tsx',
+    'app/courses/[slug]/practice/page.tsx', 'app/courses/[slug]/quiz/page.tsx', 'app/courses/[slug]/theory/page.tsx',
+    'app/courses/[slug]/materials/page.tsx']
+  for (const file of COURSE_PAGES) {
+    assert.match(fs.readFileSync(path.join(root, file), 'utf8'), /withoutSelection=\{\{ freeCourse: slug \}\}/, file)
+  }
+  const gated = require('node:child_process').execFileSync('git', ['grep', '--untracked', '-l', 'StudentAccessGate', '--', 'app'],
+    { cwd: root, encoding: 'utf8' }).trim().split('\n').filter(file => file.endsWith('.tsx'))
+  for (const file of gated.filter(file => !COURSE_PAGES.includes(file))) {
+    const source = fs.readFileSync(path.join(root, file), 'utf8')
+    assert.equal(/withoutSelection/.test(source), file === 'app/free-courses/page.tsx', file)
+  }
+  assert.match(fs.readFileSync(path.join(root, 'app/free-courses/page.tsx'), 'utf8'), /withoutSelection="free-courses"/)
+})
 
 test('session infrastructure failure, profile failure and disabled rollout fail closed', async () => fixture(async f => {
   f.state.sessionError = true

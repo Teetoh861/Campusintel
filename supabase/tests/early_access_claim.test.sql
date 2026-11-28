@@ -1,7 +1,8 @@
 -- supabase/tests/early_access_claim.test.sql — Free access (Early Access) is claimed by the student on the site
 -- (20261116120000_early_access_claim.sql): who can claim, the one grant per account and per address, the claim window
--- from the launch until the end of 30 December 2026 (Lagos), when every claim ends
--- (20261126100000_free_until_30_december.sql), the courses it sets, the free pass it replaces while the claim is open,
+-- from the launch until the end of 20 December 2026 (Lagos), when every claim ends
+-- (20261126100000_free_until_30_december.sql, moved by 20261128200100_free_until_20_december.sql), the courses it sets,
+-- the free pass it replaces while the claim is open,
 -- and the launch switch that opens it. Nothing is granted automatically any more.
 -- Time: now() is fixed for the whole transaction; the functions decide on clock_timestamp(), a moment later. The window
 -- is moved by changing the policy row, never by passing a time: no function under test accepts one. The real dates are
@@ -12,10 +13,10 @@ select no_plan();
 -- What the migration set, before the fixtures move anything -------------------------------------------------------
 select is((select jsonb_build_object('cutoff', early_access_claim_cutoff, 'launch', actual_launch_at,
     'closes', early_access_claim_closes_at) from private.entitlement_policy),
-  jsonb_build_object('cutoff', timestamptz '2026-12-31 00:00:00+01', 'launch', null, 'closes', null),
-  'free access can be claimed until the end of 30 December 2026 (Lagos), and ends then; no launch, so no close, is recorded');
+  jsonb_build_object('cutoff', timestamptz '2026-12-21 00:00:00+01', 'launch', null, 'closes', null),
+  'free access can be claimed until the end of 20 December 2026 (Lagos), and ends then; no launch, so no close, is recorded');
 select is((select ((early_access_claim_cutoff - interval '1 microsecond') at time zone 'Africa/Lagos')::date
-    from private.entitlement_policy), date '2026-12-30', 'so the last Lagos day of free access is 30 December');
+    from private.entitlement_policy), date '2026-12-20', 'so the last Lagos day of free access is 20 December');
 
 -- Structure and deny-by-default access ---------------------------------------------------------------------------
 select has_table('private', 'early_access_claims', 'the address ledger of claimed months exists');
@@ -169,7 +170,7 @@ reset role;
 select is(pg_temp.months(1), 0, 'no month exists');
 select is(private.early_access_month_end(now()), null, 'before launch no claim has an end');
 select is((select bool_or(private.early_access_claim_open(at)) from unnest(array[now() - interval '1 day', now(),
-    clock_timestamp(), now() + interval '59 days', timestamptz '2026-12-30 12:00:00+01']) at), false,
+    clock_timestamp(), now() + interval '59 days', timestamptz '2026-12-20 12:00:00+01']) at), false,
   'and the claim is open at no instant');
 set local role authenticated;
 select set_config('request.jwt.claims', json_build_object('sub', pg_temp.u(1), 'role', 'authenticated',
@@ -514,33 +515,34 @@ select is((select result from outcome where step = 'after-cutoff'), '{"read":fal
   'past the cutoff nothing can be claimed, one day after launch or not');
 select is(private.early_access_claim_closes_at(), (select early_access_claim_cutoff from private.entitlement_policy),
   'the claim closes at the cutoff');
--- The real dates: launched on 1 December at 09:00, free access can be claimed until the end of 30 December (Lagos).
+-- The real dates: launched on 1 December at 09:00, free access can be claimed until the end of 20 December (Lagos).
 update private.entitlement_policy set actual_launch_at = timestamptz '2026-12-01 09:00:00+01',
-  early_access_claim_cutoff = timestamptz '2026-12-31 00:00:00+01';
-select is(private.early_access_claim_closes_at(), timestamptz '2026-12-31 00:00:00+01',
-  'launched on 1 December at 09:00, the claim closes at the end of 30 December (Lagos)');
+  early_access_claim_cutoff = timestamptz '2026-12-21 00:00:00+01';
+select is(private.early_access_claim_closes_at(), timestamptz '2026-12-21 00:00:00+01',
+  'launched on 1 December at 09:00, the claim closes at the end of 20 December (Lagos)');
 select is((select array_agg(private.early_access_claim_open(at) order by at) from unnest(array[
     timestamptz '2026-12-01 08:59:59.999999+01', timestamptz '2026-12-01 09:00:00+01',
-    timestamptz '2026-12-30 23:59:59.999999+01', timestamptz '2026-12-31 00:00:00+01']) at), array[false, true, true, false],
-  'open from the launch instant until, and not including, the end of 30 December');
+    timestamptz '2026-12-20 23:59:59.999999+01', timestamptz '2026-12-21 00:00:00+01']) at), array[false, true, true, false],
+  'open from the launch instant until, and not including, the end of 20 December');
 update private.entitlement_policy set actual_launch_at = timestamptz '2026-12-05 18:00:00+01';
-select is(private.early_access_claim_closes_at(), timestamptz '2026-12-31 00:00:00+01',
+select is(private.early_access_claim_closes_at(), timestamptz '2026-12-21 00:00:00+01',
   'launched on 5 December at 18:00, the claim closes at the same instant');
 -- Every claim ends at that instant, whenever it was made: an earlier claim gets more days.
 select is((select array_agg(private.early_access_month_end(at) order by at) from unnest(array[
-    timestamptz '2026-12-05 18:00:00+01', timestamptz '2026-12-16 14:30:00+01', timestamptz '2026-12-30 23:59:59.999999+01']) at),
-  array[timestamptz '2026-12-31 00:00:00+01', timestamptz '2026-12-31 00:00:00+01', timestamptz '2026-12-31 00:00:00+01'],
-  'a claim at the launch, one in mid-December and one in the last instant of 30 December all end at the end of 30 December');
+    timestamptz '2026-12-05 18:00:00+01', timestamptz '2026-12-16 14:30:00+01', timestamptz '2026-12-20 23:59:59.999999+01']) at),
+  array[timestamptz '2026-12-21 00:00:00+01', timestamptz '2026-12-21 00:00:00+01', timestamptz '2026-12-21 00:00:00+01'],
+  'a claim at the launch, one in mid-December and one in the last instant of 20 December all end at the end of 20 December');
 select is(((private.early_access_month_end(timestamptz '2026-12-16 14:30:00+01') - interval '1 microsecond')
-    at time zone 'Africa/Lagos')::date, date '2026-12-30', 'so the last Lagos day of every claim is 30 December');
+    at time zone 'Africa/Lagos')::date, date '2026-12-20', 'so the last Lagos day of every claim is 20 December');
 -- The session's own time zone changes nothing.
 set local timezone = 'Pacific/Kiritimati';
-select is(private.early_access_month_end(timestamptz '2026-12-30 23:30:00+01'), timestamptz '2026-12-31 00:00:00+01',
+select is(private.early_access_month_end(timestamptz '2026-12-20 23:30:00+01'), timestamptz '2026-12-21 00:00:00+01',
   'a session in another time zone gets the same end');
 set local timezone = 'UTC';
 -- A database launched under the old rule (the test site): its launch stored a close 10 days later, before the end of
--- 30 November. The migration's update of the cutoff moves that close to the end of 30 December, so a claim window that
--- had closed opens again (owner decision D5).
+-- 30 November. Each migration's update of the cutoff moves that close with it: to the end of 30 December
+-- (20261126100000), so a claim window that had closed opens again (owner decision D5), then to the end of 20 December
+-- (20261128200100).
 alter table private.entitlement_policy disable trigger entitlement_policy_fix_claim_close;
 update private.entitlement_policy set actual_launch_at = timestamptz '2026-11-20 09:00:00+01',
   early_access_claim_cutoff = timestamptz '2026-12-01 00:00:00+01',
@@ -553,10 +555,17 @@ update private.entitlement_policy set early_access_claim_cutoff = timestamptz '2
 select is((select jsonb_build_object('launch', actual_launch_at, 'closes', early_access_claim_closes_at)
     from private.entitlement_policy),
   jsonb_build_object('launch', timestamptz '2026-11-20 09:00:00+01', 'closes', timestamptz '2026-12-31 00:00:00+01'),
-  'the migration''s update of the cutoff moves the stored close to the end of 30 December and leaves the launch as it was');
+  'the 30 December update of the cutoff moves the stored close to the end of 30 December and leaves the launch as it was');
+update private.entitlement_policy set early_access_claim_cutoff = timestamptz '2026-12-21 00:00:00+01'
+  where singleton = true;
+select is((select jsonb_build_object('launch', actual_launch_at, 'closes', early_access_claim_closes_at)
+    from private.entitlement_policy),
+  jsonb_build_object('launch', timestamptz '2026-11-20 09:00:00+01', 'closes', timestamptz '2026-12-21 00:00:00+01'),
+  'and the 20 December update moves it again, to the end of 20 December, with the launch as it was');
 select is((select array_agg(private.early_access_claim_open(at) order by at) from unnest(array[
-    timestamptz '2026-11-30 09:00:00+01', timestamptz '2026-12-30 23:59:59+01', timestamptz '2026-12-31 00:00:00+01']) at),
-  array[true, true, false], 'so the claim is open past its old close, until the end of 30 December');
+    timestamptz '2026-11-30 09:00:00+01', timestamptz '2026-12-20 23:59:59+01', timestamptz '2026-12-21 00:00:00+01',
+    timestamptz '2026-12-30 23:59:59+01']) at),
+  array[true, true, false, false], 'so the claim is open past its old close, until the end of 20 December and no later');
 update private.entitlement_policy set actual_launch_at = null;
 select is(private.early_access_claim_closes_at(), null, 'without a launch there is no closing time');
 select is(private.early_access_claim_open(timestamptz '2026-12-16 09:00:00+01'), false, 'and the claim is not open');
