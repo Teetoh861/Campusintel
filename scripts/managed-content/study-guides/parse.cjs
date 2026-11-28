@@ -116,6 +116,11 @@ function inlineToMarkdown(spans) {
 const plainInline = spans => spans.map(span => span.text).join('')
 
 const LIST_LINE = /^( *)([-*]|\d+\.) (.*)$/
+// A formula set off on a line of its own as a quotation ("> **PED = ...**"), which the guide shows as an ordinary line
+// with the same text (EST, 28 Nov 2026). Only a line at the margin with text after "> "; any other quotation is refused.
+const QUOTED_LINE = /^> (\S.*)$/
+// The practice link at the end of a topic's theory section, which is not a quoted line of text.
+const NUDGE_LINE = /^> \*\*Practise this topic →\*\* \[\[NUDGE:\d+\]\]$/
 const indentOf = line => line.length - line.trimStart().length
 
 /** Split one table row on unescaped pipes. */
@@ -149,6 +154,14 @@ function parseBlocks(lines, where) {
     if (!line.trim()) { index++; continue }
     const trimmed = line.trim()
     assert.ok(!trimmed.startsWith('#'), `${at}: a heading is not allowed here`)
+    const quoted = QUOTED_LINE.exec(line)
+    if (quoted && !NUDGE_LINE.test(line)) {
+      // A quoted formula ends any open list and stands as its own paragraph, as an unquoted line at the margin would.
+      closeLists()
+      blocks.push({ type: 'paragraph', text: parseInline(quoted[1], at) })
+      index++
+      continue
+    }
     assert.ok(!trimmed.startsWith('>'), `${at}: a quotation is not allowed here`)
     if (trimmed.startsWith('```')) {
       closeLists()
@@ -423,7 +436,11 @@ function normalizedSource(source) {
         : `| ${cells.map(cell => cell.replace(/\\([\\*_`[\]#>\-+.!()])/g, '$1')).join(' | ')} |`
       out.push(text); continue
     }
-    text = text.replace(/\\([\\*_|`[\]#>\-+.!()])/g, '$1')
+    // A quoted formula is written back as the plain line it is read as; a lesson heading as the plain title it is stored as.
+    if (indent === 0 && QUOTED_LINE.test(text) && !NUDGE_LINE.test(text)) text = text.slice(2)
+    const lesson = /^### Lesson (\d+\.\d+): (.+)$/.exec(text)
+    if (lesson) text = `### Lesson ${lesson[1]}: ${plainInline(parseInline(lesson[2], 'normalise'))}`
+    else text = text.replace(/\\([\\*_|`[\]#>\-+.!()])/g, '$1')
     while (indents.length && indents[indents.length - 1] > indent) indents.pop()
     if (indent > 0 && (indents.length === 0 || indents[indents.length - 1] < indent)) indents.push(indent)
     const depth = indent === 0 ? 0 : indents.length

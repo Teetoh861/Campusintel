@@ -1,10 +1,7 @@
 // Read-only sizing against every published guide (including the course copies).
 // Run: node -r ./lib/auth/test-loader.cjs scripts/campus-bot/chat-capacity.cjs
-const { buildManifest, loadSource } = require('../managed-content/source-manifest.cjs')
-const { buildImports } = require('../managed-content/official-banks.cjs')
-const { overviewRevisions } = require('../managed-content/overview-revisions.cjs')
-const { guidePlans, guideCopyPlans } = require('../managed-content/study-guides.cjs')
-const { publishedBefore, publishedAfter, publishedWithCopies, ownerRulePlan } = require('../managed-content/owner-rule.cjs')
+const { loadSource } = require('../managed-content/source-manifest.cjs')
+const { contentLayers } = require('../managed-content/layers.cjs')
 const { notesContextFromTopic } = require('../../lib/campus-bot/notes-context.ts')
 const { buildAskPrompt } = require('../../lib/campus-bot/prompts.ts')
 const { promptTokenBound, fitChatPrompt } = require('../../lib/campus-bot/model-call.ts')
@@ -44,17 +41,12 @@ function passages(payload) {
 
 /** The same final published state used by the managed-content parity tests. */
 function publishedTopics() {
-  const manifest = buildManifest()
-  const { plans: banks, copies } = buildImports(manifest)
-  const guides = guidePlans(manifest, banks, overviewRevisions(manifest))
-  const guideCopies = guideCopyPlans(guides, copies, manifest)
+  const { plans: banks, copies, later, guides, guideCopies, laterGuides, after } = contentLayers()
   const catalogue = loadSource().courses
-  const before = publishedBefore(manifest, banks, overviewRevisions(manifest), guides)
-  const after = publishedWithCopies(publishedAfter(before, ownerRulePlan(before, guides)), copies,
-    guideCopies)
   return after.courses.flatMap(course => {
     const repository = catalogue.find(row => row.contentKey === course.contentKey)
-    const imported = [...banks, ...copies, ...guides, ...guideCopies].find(row => row.courseId === course.courseId)
+    const imported = [...banks, ...copies, ...later, ...guides, ...guideCopies, ...laterGuides]
+      .find(row => row.courseId === course.courseId)
     return course.kinds.note.map(note => ({ itemId: note.itemId,
       code: imported?.code ?? repository?.code ?? course.slug,
       courseTitle: repository?.title ?? imported?.course?.title ?? course.title ?? course.slug,

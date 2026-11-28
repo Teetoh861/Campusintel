@@ -86,10 +86,16 @@ function readyCourses() {
   const seededKeys = new Set(seeded.values())
   const linked = linkedRegistryIds()
   // A copy (BUA203, LAG-BUA210) publishes a bank already counted under its source course: the same course and the same
-  // questions, so it adds neither (owner, 25 Nov 2026).
-  const counted = IMPORTS.filter(entry => !entry.copyOf)
-  const imported = new Map(counted.map(entry => [entry.contentKey, entry]))
-  assert.equal(imported.size, counted.length, 'one import per course')
+  // questions, so it adds neither (owner, 25 Nov 2026). A replacement (ENT211's new bank, 28 Nov 2026) takes the place of
+  // the import it replaces, so a course counts its last import.
+  const imported = new Map()
+  for (const entry of IMPORTS.filter(row => !row.copyOf)) {
+    const earlier = imported.get(entry.contentKey)
+    assert.ok(earlier === undefined || entry.replaces === earlier.migration,
+      `${entry.contentKey}: one import per course, or a replacement of its last`)
+    imported.set(entry.contentKey, entry)
+  }
+  const counted = [...imported.values()]
   for (const id of linked) assert.ok(seeded.has(id), `catalogue link to an unknown course ${id}`)
   const ready = []
   for (const [id, key] of seeded) {

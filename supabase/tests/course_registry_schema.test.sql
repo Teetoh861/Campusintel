@@ -7,8 +7,8 @@ select plan(36);
 
 select is(
   (select count(*)::int from public.courses),
-  35,
-  'the repository content registry contains exactly thirty-five identities: fifteen seeded, nineteen official banks and one created for its study guide'
+  44,
+  'the repository content registry contains exactly forty-four identities: fifteen seeded, twenty-eight official banks and one created for its study guide'
 );
 
 select is(
@@ -51,8 +51,18 @@ select is(
     'business-taxation-2', 'b7bba625-d122-5afa-8b13-127d96411059'
   ) || jsonb_build_object(
     'introduction-cost-accounting', '0412653e-c891-5f49-abd8-927ed986fb78'
+  ) || jsonb_build_object(
+    'corporate-governance-accounting-ethics', '08ffa360-5d0b-50f9-8e66-0fd42927f57a',
+    'economics-insurance', '68044077-1d65-5064-83ba-fbbfaa37ce50',
+    'law-tort', '8c7a2c13-6461-5530-9b48-510705b72906',
+    'life-assurance', '0f7a2118-48f0-529f-b649-8d5ec87bf1b8',
+    'insurance-broking', 'aa1c7925-8091-5641-b150-a420763d5000',
+    'labour-history', '997eb007-37e6-5c1d-94d5-c0e307a4b038',
+    'principles-economics', '1d3adfdf-9c26-5880-bdfc-49844a0cb409',
+    'international-labour-institutions', '74999aa1-351b-58fb-b1ea-b37fb8602bff',
+    'business-law-1-mercantile-law', '3447903d-2daa-5b0c-a73b-20e5942755a7'
   ),
-  'all fifteen seeded identities keep their stable IDs, and the nineteen official-bank identities and the study guide course are exact'
+  'all fifteen seeded identities keep their stable IDs, and the twenty-eight official-bank identities and the study guide course are exact'
 );
 
 select is(
@@ -67,7 +77,7 @@ select is(
 
 select is(
   (select count(distinct content_key)::int from public.courses),
-  35,
+  44,
   'repository content keys remain unique'
 );
 
@@ -104,8 +114,8 @@ select is(
     from public.institutional_courses
     where repository_course_id is not null
   ),
-  34,
-  'thirty-four confirmed catalogue-to-content links are established, nineteen of them official banks and one a study guide course'
+  43,
+  'forty-three confirmed catalogue-to-content links are established, twenty-eight of them official banks and one a study guide course'
 );
 
 select is(
@@ -114,7 +124,7 @@ select is(
     from public.institutional_courses
     where repository_course_id is not null
   ),
-  34,
+  43,
   'confirmed content links are one-to-one'
 );
 
@@ -124,7 +134,7 @@ select is(
     from public.institutional_courses
     where repository_course_id is null
   ),
-  120,
+  111,
   'institutional catalogue courses may exist without repository content'
 );
 
@@ -153,9 +163,11 @@ select is(
   ),
   array[
     'ACC-CM201=financial-accounting-1',
+    'ACC-CM203=corporate-governance-accounting-ethics',
     'ACC101=introduction-financial-accounting-1',
     'ACC121=introduction-cost-accounting',
     'ACS101=introduction-actuarial-science',
+    'ACS207=economics-insurance',
     'AMS101=principles-management',
     'AMS103=introduction-computer',
     'BUA101=introduction-business-1',
@@ -175,6 +187,9 @@ select is(
     'GST111=use-of-english',
     'GST112=nigerian-peoples-and-culture',
     'GST212=philosophy-logic-human-existence',
+    'INS-CM201=law-tort',
+    'INS-CM203=life-assurance',
+    'INS-CM205=insurance-broking',
     'INS101=introduction-insurance',
     'LAG-ACS209=business-statistics-1',
     'LAG-ACS213=mathematics-business',
@@ -183,11 +198,15 @@ select is(
     'LAG-BUA125=managerial-economics',
     'LAG-BUA210=business-mathematics',
     'LAG-BUA221=consumer-behaviour',
+    'LAG-EHR111=labour-history',
+    'LAG-EHR113=principles-economics',
+    'LAG-EHR213=international-labour-institutions',
     'PUL101=legal-methods-1',
     'SOC101=introduction-sociology-1',
-    'TAX-CM223=business-taxation-2'
+    'TAX-CM223=business-taxation-2',
+    'TAX-CM313=business-law-1-mercantile-law'
   ]::text[],
-  'the thirty-four confirmed content links resolve to the exact repository identities'
+  'the forty-three confirmed content links resolve to the exact repository identities'
 );
 
 select is(
@@ -508,8 +527,8 @@ select is(
       on institutional_courses.id = course_applicability.institutional_course_id
     where institutional_courses.repository_course_id is not null
   ),
-  105,
-  'the approved links expose existing mappings without adding applicability: 45 before, plus 58 for the nineteen official banks and 2 for the course a study guide created'
+  114,
+  'the approved links expose existing mappings without adding applicability: 45 before, plus 58 for the nineteen official banks, 2 for the course a study guide created and 9 for the nine Ready Materials batch 2 banks'
 );
 
 select is(
@@ -589,13 +608,18 @@ select is(
       'quantitative-analysis-management'
     ]::text[],
     'unknown', array[
+      'business-law-1-mercantile-law',
       'business-mathematics',
       'business-statistics-1',
       'business-taxation-2',
       'consumer-behaviour',
+      'corporate-governance-accounting-ethics',
+      'economics-insurance',
       'elements-banking',
       'financial-accounting-1',
       'fundamentals-deposit-insurance',
+      'insurance-broking',
+      'international-labour-institutions',
       'international-organisational-behaviour',
       'introduction-actuarial-science',
       'introduction-business-1',
@@ -606,16 +630,20 @@ select is(
       'introduction-insurance',
       'introduction-microeconomics',
       'introduction-sociology-1',
+      'labour-history',
+      'law-tort',
       'legal-methods-1',
+      'life-assurance',
       'managerial-economics',
       'marketing-communication',
       'mathematics-business',
+      'principles-economics',
       'principles-economics-1',
       'principles-management',
       'principles-marketing'
     ]::text[]
   ),
-  'seeded sharing classifications remain exactly intact; the nineteen official-bank identities and the study guide course are unresolved'
+  'seeded sharing classifications remain exactly intact; the twenty-eight official-bank identities and the study guide course are unresolved'
 );
 
 select is(
@@ -640,7 +668,7 @@ select is(
     'ACC-CM204=unlinked',
     'ACC121=introduction-cost-accounting',
     'ACS-CM207=unlinked',
-    'ACS207=unlinked',
+    'ACS207=economics-insurance',
     'EHR206=unlinked',
     'FIN-CM101=unlinked',
     'FIN-CM210=unlinked',
@@ -650,7 +678,7 @@ select is(
     'IRP121=unlinked',
     'LAG-EHR222=unlinked'
   ]::text[],
-  'ambiguous code/title relationships remain separate: FIN101 links to its own official bank and ACC121 to the course made for its study guide; the other ten stay unlinked'
+  'ambiguous code/title relationships remain separate: FIN101 and ACS207 link to their own official banks and ACC121 to the course made for its study guide; the other nine stay unlinked'
 );
 
 select is(

@@ -1,0 +1,1211 @@
+[
+ {
+  "id": "EHR111-001",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "Labour history is best defined as the study of:",
+  "options": {
+   "A": "the biographies of Nigerian employers",
+   "B": "the history of work and workers, their organisations, struggles, and the laws and institutions that shaped work",
+   "C": "the history of economic growth measured by national income",
+   "D": "only the history of trade unions and their leaders"
+  },
+  "answer": "B",
+  "explanation": "Labour history studies how people worked in the past, their conditions, the organisations they formed, their struggles with employers and the State, and the laws and institutions that shaped work. It is wider than union history alone."
+ },
+ {
+  "id": "EHR111-002",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "Which of these is NOT part of the scope of labour history?",
+  "options": {
+   "A": "Women, migrants and informal workers",
+   "B": "Indigenous, colonial and modern systems of work",
+   "C": "The chemical composition of export crops",
+   "D": "Labour laws and State policy on work"
+  },
+  "answer": "C",
+  "explanation": "The scope of labour history covers systems of work, workers' organisations, struggles, wages and conditions, labour laws, labour and politics, social groups at work and external influences. The chemistry of crops is not about work or workers."
+ },
+ {
+  "id": "EHR111-003",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "An approach to labour history that focuses on ordinary workers' lives, culture, families, women and informal workers is the:",
+  "options": {
+   "A": "institutional approach",
+   "B": "biographical approach",
+   "C": "legal approach",
+   "D": "social approach"
+  },
+  "answer": "D",
+  "explanation": "The social approach looks at ordinary workers' everyday lives, culture, families, women and informal workers. The institutional approach instead focuses on unions, leaders, laws and big strikes."
+ },
+ {
+  "id": "EHR111-004",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "In Yoruba society, 'owe' refers to:",
+  "options": {
+   "A": "a communal work group invited by a farmer for a heavy task, with the host providing food and drink",
+   "B": "a bought slave",
+   "C": "a person pledged as security for a loan",
+   "D": "a hereditary guild of brass casters"
+  },
+  "answer": "A",
+  "explanation": "Owe is a communal work group: a farmer invites able-bodied people of the community to do a big task such as clearing a farm, and the host provides food and drink, not wages. A pawn is iwofa and a bought slave is eru."
+ },
+ {
+  "id": "EHR111-005",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "'Aaro' among Yoruba farmers is best described as:",
+  "options": {
+   "A": "forced labour supplied by chiefs",
+   "B": "reciprocal labour, where members take turns to work on each other's farms",
+   "C": "wage labour paid in cowries",
+   "D": "labour performed by prisoners"
+  },
+  "answer": "B",
+  "explanation": "Aaro is reciprocal labour among friendly neighbours: members of a small group take turns working on each other's farms, so labour is repaid with labour."
+ },
+ {
+  "id": "EHR111-006",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "Under the iwofa (pawnship) system, the pawn's work for the lender stood in place of:",
+  "options": {
+   "A": "the whole loan",
+   "B": "the pawn's school fees",
+   "C": "the interest on the loan",
+   "D": "a tax to the chief"
+  },
+  "answer": "C",
+  "explanation": "An iwofa is pledged as security for a loan and works for the lender until the debt is repaid. The work stands in for the interest, so the loan itself is still owed. That is why a pawn could serve for years."
+ },
+ {
+  "id": "EHR111-007",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "The main difference between an iwofa and a slave (eru) is that:",
+  "options": {
+   "A": "only slaves did farm work",
+   "B": "the iwofa was bought while the slave was borrowed",
+   "C": "only the iwofa's children belonged to the master",
+   "D": "the iwofa goes free once the loan is repaid, while the slave was bought as property"
+  },
+  "answer": "D",
+  "explanation": "A pawn is 'borrowed' as security for a loan and is released when the debt is paid; a slave is bought and becomes the owner's property, and a slave's child also belonged to the master."
+ },
+ {
+  "id": "EHR111-008",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "In pre-colonial Igbo communities, the groups that cleared forests and made local paths and roads were the:",
+  "options": {
+   "A": "age grades",
+   "B": "warrant chiefs",
+   "C": "trade unions",
+   "D": "craft guilds"
+  },
+  "answer": "A",
+  "explanation": "Age grades were groups of people of about the same age who carried out public works such as clearing forests and making local paths and roads, and kept watch at night."
+ },
+ {
+  "id": "EHR111-009",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "The Igun Eronmwon was:",
+  "options": {
+   "A": "a Yoruba communal work group",
+   "B": "the brass-casters' guild of the Benin kingdom",
+   "C": "a colonial labour ordinance",
+   "D": "the first trade union in Nigeria"
+  },
+  "answer": "B",
+  "explanation": "The Igun Eronmwon is the hereditary brass-casters' guild of the Benin kingdom, which made objects for the Oba. Guilds regulated skill and entry but were not trade unions."
+ },
+ {
+  "id": "EHR111-010",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "Which statement correctly describes traditional (pre-colonial) work in Nigeria?",
+  "options": {
+   "A": "It was organised mainly through money wages and written contracts",
+   "B": "It was clock-oriented with fixed daily hours",
+   "C": "It was kinship-based, task-oriented and not wage-based",
+   "D": "Workers bargained collectively with employers through unions"
+  },
+  "answer": "C",
+  "explanation": "Traditional work was organised through family and community ties, followed seasons and tasks rather than the clock, and rewarded people in kind or with reciprocal help, not money wages."
+ },
+ {
+  "id": "EHR111-011",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "Pre-colonial craft guilds were not trade unions mainly because:",
+  "options": {
+   "A": "they were formed only after 1938",
+   "B": "they had no members",
+   "C": "they were banned by the Oba",
+   "D": "their members were mostly self-employed craftsmen, not wage earners bargaining with an employer"
+  },
+  "answer": "D",
+  "explanation": "A trade union is an association of wage earners dealing with an employer. Guild members were mostly self-employed craftsmen, so although guilds regulated skill and entry they were not unions."
+ },
+ {
+  "id": "EHR111-012",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "Colonial proclamations outlawing slave dealing in Nigeria were made in:",
+  "options": {
+   "A": "1900 to 1901",
+   "B": "1938",
+   "C": "1960",
+   "D": "1914 to 1918"
+  },
+  "answer": "A",
+  "explanation": "Slave dealing was outlawed by colonial proclamations in 1900 to 1901 in Southern and Northern Nigeria. This reduced servile labour and increased the importance of family and paid labour. 1938 is the Trade Union Ordinance, 1960 is independence and 1914 to 1918 is the First World War."
+ },
+ {
+  "id": "EHR111-013",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "Which of the following did NOT drive the transition from traditional to modern wage work in Nigeria?",
+  "options": {
+   "A": "The spread of Western education",
+   "B": "The owe communal work system",
+   "C": "Colonial taxation such as the Native Revenue Proclamation of 1906",
+   "D": "Railway construction from 1896"
+  },
+  "answer": "B",
+  "explanation": "Owe is an indigenous labour system, not a driver of change. Colonial rule, taxation (1906), cash crops, railways (from 1896), mines, education and urbanisation pushed people towards wage work."
+ },
+ {
+  "id": "EHR111-014",
+  "topic": "1. Introduction to Nigerian Labour History",
+  "question": "In modern wage employment, the relationship between worker and employer is based mainly on:",
+  "options": {
+   "A": "debt pledged to a lender",
+   "B": "kinship ties",
+   "C": "a contract of employment",
+   "D": "membership of an age grade"
+  },
+  "answer": "C",
+  "explanation": "Modern wage work rests on a contract of employment, with money wages and fixed hours. Kinship, age grades and pawnship belong to traditional labour systems."
+ },
+ {
+  "id": "EHR111-015",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "The main aim of the colonial economy in Nigeria was to:",
+  "options": {
+   "A": "industrialise Nigeria to compete with Britain",
+   "B": "abolish money and return to barter",
+   "C": "create plantations owned by Nigerian farmers only",
+   "D": "supply raw materials to Britain and buy British manufactured goods"
+  },
+  "answer": "D",
+  "explanation": "The colonial economy was export-oriented: Nigeria supplied raw materials such as cocoa, groundnuts and palm produce to Britain and bought British manufactured goods."
+ },
+ {
+  "id": "EHR111-016",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "Which pairing of region and main colonial export crop is correct?",
+  "options": {
+   "A": "East: palm produce",
+   "B": "West: cotton",
+   "C": "West: groundnuts",
+   "D": "North: cocoa"
+  },
+  "answer": "A",
+  "explanation": "The East produced palm produce (palm oil and kernels), the West cocoa, and the North groundnuts and cotton."
+ },
+ {
+  "id": "EHR111-017",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "Which was an effect of the colonial economy on indigenous production?",
+  "options": {
+   "A": "Farmers stopped growing export crops",
+   "B": "Taxation forced people to earn cash through cash crops or wage work",
+   "C": "Local crafts grew stronger as imports stopped",
+   "D": "Money disappeared from daily life"
+  },
+  "answer": "B",
+  "explanation": "Direct taxes (Native Revenue Proclamation 1906, Native Revenue Ordinance 1917) required cash, so people earned money through cash crops or wage work. Cheap imports actually weakened local crafts."
+ },
+ {
+  "id": "EHR111-018",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "During the colonial period, the largest employer of wage labour in Nigeria was:",
+  "options": {
+   "A": "traditional rulers",
+   "B": "Christian missions",
+   "C": "the colonial government",
+   "D": "Nigerian private manufacturers"
+  },
+  "answer": "C",
+  "explanation": "The colonial government, through the civil service, police, army, railways, marine, public works and the colliery, was the biggest wage employer. That is why early disputes were often with government itself."
+ },
+ {
+  "id": "EHR111-019",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "Coal was discovered at Udi Ridge, Enugu, in:",
+  "options": {
+   "A": "1896",
+   "B": "1945",
+   "C": "1929",
+   "D": "1909"
+  },
+  "answer": "D",
+  "explanation": "Coal was discovered at Udi Ridge, Enugu, in 1909 by the British mining engineer Albert Kitson. The Ogbete mine was in full operation by 1916, and the railways depended on its coal."
+ },
+ {
+  "id": "EHR111-020",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "Which was a feature of colonial wage employment?",
+  "options": {
+   "A": "Racial discrimination in pay and promotion",
+   "B": "Strong legal protection of unions from 1900",
+   "C": "Guaranteed pensions for all daily-paid workers",
+   "D": "High wages equal for Europeans and Africans"
+  },
+  "answer": "A",
+  "explanation": "Colonial wage employment featured low wages, racial discrimination (Europeans in senior posts with far higher pay), many casual and migrant workers, and poor welfare."
+ },
+ {
+  "id": "EHR111-021",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "Colonial officials referred to labour recruited by compulsion through chiefs as:",
+  "options": {
+   "A": "free labour",
+   "B": "political labour",
+   "C": "check-off labour",
+   "D": "aaro labour"
+  },
+  "answer": "B",
+  "explanation": "Forced labour supplied through chiefs for roads, railways, mines and government projects was called 'political labour' by colonial officials."
+ },
+ {
+  "id": "EHR111-022",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "The House Rule Proclamation of 1901 allowed:",
+  "options": {
+   "A": "a minimum wage of 2s 6d a day",
+   "B": "workers to form trade unions",
+   "C": "a house head to command the labour of household members",
+   "D": "women to be taxed directly"
+  },
+  "answer": "C",
+  "explanation": "The House Rule Proclamation (1901), in the southern (Oil Rivers) area, let a house head command the labour of household members, with penalties for those who refused. The Master and Servant Proclamation instead dealt with supplying apprentices for government work."
+ },
+ {
+  "id": "EHR111-023",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "The Master and Servant Proclamation of 1901 enabled household heads and chiefs to:",
+  "options": {
+   "A": "register trade unions",
+   "B": "set national minimum wages",
+   "C": "collect union dues",
+   "D": "supply 'apprentices' (indentured labour) for government work"
+  },
+  "answer": "D",
+  "explanation": "The 1901 Master and Servant Proclamation let household heads and chiefs supply 'apprentices', that is, indentured labour, for government work."
+ },
+ {
+  "id": "EHR111-024",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "In 1925, about 38% of the 12,500 workers on railway construction were forcibly recruited by chiefs. Roughly how many workers is that?",
+  "options": {
+   "A": "4,750",
+   "B": "3,800",
+   "C": "7,750",
+   "D": "12,462"
+  },
+  "answer": "A",
+  "explanation": "38% of 12,500 = 0.38 × 12,500 = 4,750 workers recruited by force through chiefs."
+ },
+ {
+  "id": "EHR111-025",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "On the Jos mines, 'political' (forced) labour was paid 6d a day while voluntary labour was paid 9d. Political labour therefore received what fraction of the voluntary rate?",
+  "options": {
+   "A": "one-half",
+   "B": "two-thirds",
+   "C": "one-third",
+   "D": "three-quarters"
+  },
+  "answer": "B",
+  "explanation": "6d ÷ 9d = 2/3, so political labour received two-thirds of the voluntary rate."
+ },
+ {
+  "id": "EHR111-026",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "Which colonial law was used to obtain forced labour for the Enugu colliery?",
+  "options": {
+   "A": "National Minimum Wage Act 1981",
+   "B": "Trade Union Ordinance 1938",
+   "C": "Collective Punishment Ordinance 1909",
+   "D": "Trade Disputes Decree 1976"
+  },
+  "answer": "C",
+  "explanation": "The Collective Punishment Ordinance of 1909 was used to obtain forced labour, for example for the Enugu colliery. The 1938 Ordinance dealt with registering unions, the 1981 Act set a minimum wage and the 1976 Decree dealt with trade disputes; none of these supplied forced labour."
+ },
+ {
+  "id": "EHR111-027",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "The first law to recognise and register trade unions in Nigeria was the:",
+  "options": {
+   "A": "Trade Unions Decree No. 31 of 1973",
+   "B": "Labour Ordinance 1929",
+   "C": "Trade Union (Amendment) Act 2005",
+   "D": "Trade Union Ordinance No. 44 of 1938"
+  },
+  "answer": "D",
+  "explanation": "The Trade Union Ordinance No. 44 of 1938, in effect from 1939, was the first union law. It allowed registration with a minimum of five members but did not force employers to recognise unions."
+ },
+ {
+  "id": "EHR111-028",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "The minimum number of members needed to form a union under the 1938 Trade Union Ordinance was:",
+  "options": {
+   "A": "five",
+   "B": "twelve",
+   "C": "twenty-five",
+   "D": "fifty"
+  },
+  "answer": "A",
+  "explanation": "The 1938 Ordinance set a very low threshold of five members, which later contributed to the growth of hundreds of small house unions."
+ },
+ {
+  "id": "EHR111-029",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "In 1942 the colonial government introduced compulsory labour for the Jos tin mines because:",
+  "options": {
+   "A": "tin miners had gone on a general strike",
+   "B": "Britain had lost most of its Far Eastern tin supplies during the war",
+   "C": "the 1938 Ordinance required it",
+   "D": "tin prices had collapsed"
+  },
+  "answer": "B",
+  "explanation": "After Britain lost most of its Far Eastern tin supplies in the Second World War, Nigeria's tin output became urgent, so compulsory labour was introduced for the Jos mines in 1942."
+ },
+ {
+  "id": "EHR111-030",
+  "topic": "2. Colonialism and the Rise of Wage Employment",
+  "question": "The Tudor Davies Commission (1945) recommended:",
+  "options": {
+   "A": "the creation of the Nigeria Labour Congress",
+   "B": "the abolition of all trade unions",
+   "C": "a 50% increase in the cost-of-living allowance for African staff earning under £220 a year",
+   "D": "a ban on strikes"
+  },
+  "answer": "C",
+  "explanation": "Set up in late 1945 after the general strike, the Tudor Davies Commission recommended a 50% COLA increase for African staff earning under £220 a year and a COLA review every two years. Government accepted it in 1946, backdated to August 1945."
+ },
+ {
+  "id": "EHR111-031",
+  "topic": "3. Development of Labour Organizations",
+  "question": "The first trade union in Nigeria, inaugurated in August 1912, was the:",
+  "options": {
+   "A": "Nigeria Labour Congress",
+   "B": "Railway Workers' Union",
+   "C": "Nigerian Union of Teachers",
+   "D": "Southern Nigeria Civil Service Union"
+  },
+  "answer": "D",
+  "explanation": "The Southern Nigeria Civil Service Union, inaugurated in August 1912, was the first union. After the 1914 amalgamation it became the Nigerian Civil Service Union."
+ },
+ {
+  "id": "EHR111-032",
+  "topic": "3. Development of Labour Organizations",
+  "question": "Which two unions were formed in 1931?",
+  "options": {
+   "A": "Railway Workers' Union and Nigerian Union of Teachers",
+   "B": "FTUN and TUC",
+   "C": "NUPENG and PENGASSAN",
+   "D": "ULC and NTUC"
+  },
+  "answer": "A",
+  "explanation": "The Railway Workers' Union and the Nigerian Union of Teachers (formation meeting 8 July 1931) were both formed in 1931."
+ },
+ {
+  "id": "EHR111-033",
+  "topic": "3. Development of Labour Organizations",
+  "question": "The first union registered under the 1938 Trade Union Ordinance was the:",
+  "options": {
+   "A": "African Civil Servants Technical Workers' Union",
+   "B": "Railway Workers' Union",
+   "C": "Nigerian Union of Teachers",
+   "D": "Nigerian Civil Service Union"
+  },
+  "answer": "B",
+  "explanation": "The Railway Workers' Union became the first union registered under the Ordinance in 1939. The first union formed, in 1912, was the civil service union."
+ },
+ {
+  "id": "EHR111-034",
+  "topic": "3. Development of Labour Organizations",
+  "question": "Which statement about Michael Imoudu is correct?",
+  "options": {
+   "A": "He founded the Railway Workers' Union in 1931",
+   "B": "He was the first president of the 1978 NLC",
+   "C": "He became president of the Railway Workers' Union in 1939",
+   "D": "He was NUPENG general secretary in 1994"
+  },
+  "answer": "C",
+  "explanation": "Imoudu joined the Railway Workers' Union (formed 1931) and became its president in 1939. The first president of the 1978 NLC was Hassan Sunmonu, and NUPENG's 1994 leader was Frank Kokori."
+ },
+ {
+  "id": "EHR111-035",
+  "topic": "3. Development of Labour Organizations",
+  "question": "The first president of the Nigerian Union of Teachers was:",
+  "options": {
+   "A": "Herbert Macaulay",
+   "B": "Hassan Sunmonu",
+   "C": "Michael Imoudu",
+   "D": "Rev. Oludotun Ransome-Kuti"
+  },
+  "answer": "D",
+  "explanation": "Rev. Oludotun Ransome-Kuti chaired the July 1931 formation meeting and was the NUT's first president."
+ },
+ {
+  "id": "EHR111-036",
+  "topic": "3. Development of Labour Organizations",
+  "question": "Which was a reason for the slow growth of unions in early colonial Nigeria?",
+  "options": {
+   "A": "Unions had no legal status until the 1938 Ordinance",
+   "B": "Employers paid very high wages",
+   "C": "The NLC banned new unions",
+   "D": "Too many workers were wage earners"
+  },
+  "answer": "A",
+  "explanation": "Early growth was slow because few people were wage earners, unions had no legal status until the 1938 Ordinance, the colonial State was repressive, many workers were illiterate migrants, and paternalism was strong."
+ },
+ {
+  "id": "EHR111-037",
+  "topic": "3. Development of Labour Organizations",
+  "question": "The main demands of the 1945 general strike were:",
+  "options": {
+   "A": "recognition of the June 12 election",
+   "B": "a 50% increase in the cost-of-living allowance and a minimum daily wage of 2s 6d",
+   "C": "removal of the fuel subsidy",
+   "D": "independence within one year"
+  },
+  "answer": "B",
+  "explanation": "Because wartime prices had risen far faster than wages, the strikers demanded a 50% COLA increase and a minimum daily wage of 2s 6d for unskilled workers."
+ },
+ {
+  "id": "EHR111-038",
+  "topic": "3. Development of Labour Organizations",
+  "question": "The labour leader most closely linked with the 1945 general strike was:",
+  "options": {
+   "A": "Wahab Goodluck",
+   "B": "Frank Kokori",
+   "C": "Michael Imoudu",
+   "D": "Adams Oshiomhole"
+  },
+  "answer": "C",
+  "explanation": "Michael Imoudu, released from detention shortly before the strike, led the militant wing that refused to postpone it."
+ },
+ {
+  "id": "EHR111-039",
+  "topic": "3. Development of Labour Organizations",
+  "question": "On 18 November 1949, police fired on striking coal miners at Enugu (Iva Valley). How many miners were killed?",
+  "options": {
+   "A": "200",
+   "B": "12",
+   "C": "51",
+   "D": "21"
+  },
+  "answer": "D",
+  "explanation": "21 miners were killed and 51 injured. The miners had been pressing claims for arrears using a go-slow."
+ },
+ {
+  "id": "EHR111-040",
+  "topic": "3. Development of Labour Organizations",
+  "question": "In the 1949 Enugu colliery dispute, the miners used a 'go-slow'. This means:",
+  "options": {
+   "A": "deliberately working slowly instead of stopping work",
+   "B": "resigning en masse",
+   "C": "a total stoppage of work",
+   "D": "a lock-out by the employer"
+  },
+  "answer": "A",
+  "explanation": "A go-slow is deliberately working slowly rather than stopping work. The Enugu miners used it to press their claims for arrears."
+ },
+ {
+  "id": "EHR111-041",
+  "topic": "3. Development of Labour Organizations",
+  "question": "The first central labour organisation in Nigeria, formed on 23 November 1942, was the:",
+  "options": {
+   "A": "United Labour Congress (ULC)",
+   "B": "Federated Trade Unions of Nigeria (FTUN)",
+   "C": "Trade Union Congress of Nigeria (TUCN)",
+   "D": "Nigerian Trade Union Federation (NTUF)"
+  },
+  "answer": "B",
+  "explanation": "The FTUN, formed in November 1942, was the first labour centre. It was renamed the Trade Union Congress of Nigeria in 1943."
+ },
+ {
+  "id": "EHR111-042",
+  "topic": "3. Development of Labour Organizations",
+  "question": "Which central labour organisation was formed in 1963 to reconcile the rival centres but ended up as a fourth centre?",
+  "options": {
+   "A": "Nigerian Workers' Council (NWC)",
+   "B": "Nigerian National Federation of Labour (NNFL)",
+   "C": "Labour Unity Front (LUF)",
+   "D": "All Nigeria Trade Union Federation (ANTUF)"
+  },
+  "answer": "C",
+  "explanation": "The Labour Unity Front (1963) was set up to reconcile ULC, NTUC and NWC but became a fourth rival centre."
+ },
+ {
+  "id": "EHR111-043",
+  "topic": "3. Development of Labour Organizations",
+  "question": "A major cause of the repeated splits among Nigerian labour centres before 1978 was:",
+  "options": {
+   "A": "the 2005 Trade Union Amendment Act",
+   "B": "the absence of union leaders",
+   "C": "lack of any wage employment",
+   "D": "disagreement over international affiliation (ICFTU versus WFTU)"
+  },
+  "answer": "D",
+  "explanation": "Splits came from ideology (pro-Western vs pro-Eastern), international affiliation (the Brussels-based ICFTU vs the Prague-based WFTU), leadership rivalry and party politics."
+ },
+ {
+  "id": "EHR111-044",
+  "topic": "3. Development of Labour Organizations",
+  "question": "The TUC formed in 1943 differs from today's Trade Union Congress of Nigeria because today's TUC:",
+  "options": {
+   "A": "was registered in 2005 and grew from the senior staff associations",
+   "B": "was formed by colonial officials",
+   "C": "is the employers' association",
+   "D": "has existed continuously since 1943"
+  },
+  "answer": "A",
+  "explanation": "The 1943 TUC was the renamed FTUN. Today's TUC grew out of the senior staff associations and was registered in September 2005 as a second labour centre."
+ },
+ {
+  "id": "EHR111-045",
+  "topic": "3. Development of Labour Organizations",
+  "question": "The Party for Social Democracy, founded by the NLC in 2002, later became the:",
+  "options": {
+   "A": "Social Democratic Front",
+   "B": "Labour Party",
+   "C": "Action Group",
+   "D": "NCNC"
+  },
+  "answer": "B",
+  "explanation": "The NLC founded the Party for Social Democracy in 2002, and it was renamed the Labour Party after the 2003 elections."
+ },
+ {
+  "id": "EHR111-046",
+  "topic": "3. Development of Labour Organizations",
+  "question": "Which is an example of unions' role in national politics before independence?",
+  "options": {
+   "A": "The 1994 oil strike",
+   "B": "The 2012 fuel subsidy protests",
+   "C": "The TUC's affiliation to the NCNC",
+   "D": "The 2024 minimum wage law"
+  },
+  "answer": "C",
+  "explanation": "Before independence, unions joined the nationalist struggle; the TUC affiliated to the NCNC (inaugurated 26 August 1944). The other events came after 1960."
+ },
+ {
+  "id": "EHR111-047",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The Morgan Commission was set up after the general strike of:",
+  "options": {
+   "A": "May 1981",
+   "B": "June 1945",
+   "C": "July 1994",
+   "D": "27 September 1963"
+  },
+  "answer": "D",
+  "explanation": "The Morgan Commission (sat October 1963 to April 1964) was set up after the 27 September 1963 general strike to review wages and conditions."
+ },
+ {
+  "id": "EHR111-048",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The June 1964 general strike was organised by the:",
+  "options": {
+   "A": "Joint Action Committee (JAC) of the labour centres",
+   "B": "NLC and TUC",
+   "C": "Adebiyi Tribunal",
+   "D": "NUPENG"
+  },
+  "answer": "A",
+  "explanation": "The Joint Action Committee of the labour centres led the June 1964 strike, which lasted about two weeks (1 to 13 June 1964). It demanded implementation of the Morgan recommendations and protested politicians' extravagance."
+ },
+ {
+  "id": "EHR111-049",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "Which statement about the Adebo interim award (1970) is correct?",
+  "options": {
+   "A": "It was paid in January 1975 as lump-sum arrears",
+   "B": "It applied to both public and private sectors and was backdated to April 1970",
+   "C": "It set a ₦70,000 minimum wage",
+   "D": "It applied only to the public sector"
+  },
+  "answer": "B",
+  "explanation": "The Adebo Commission's interim cost-of-living award covered both public and private sectors and was backdated to April 1970. Lump-sum arrears in January 1975 belong to the Udoji award."
+ },
+ {
+  "id": "EHR111-050",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The Udoji award arrears, backdated to April 1974, were paid in January 1975. A major consequence was:",
+  "options": {
+   "A": "the abolition of the NLC",
+   "B": "a fall in public-sector wages",
+   "C": "inflation and private-sector demands for their own 'Udoji'",
+   "D": "the end of all strikes"
+  },
+  "answer": "C",
+  "explanation": "The Udoji pay rises raised spending and inflation, and private-sector workers demanded their own 'Udoji', leading to strikes in 1975."
+ },
+ {
+  "id": "EHR111-051",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The tribunal set up in 1976 under General Murtala Mohammed to probe the labour centres was the:",
+  "options": {
+   "A": "Udoji Commission",
+   "B": "Tudor Davies Commission",
+   "C": "Morgan Commission",
+   "D": "Adebiyi Tribunal"
+  },
+  "answer": "D",
+  "explanation": "The Adebiyi Tribunal (1976) led to the break-up of the four rival labour centres and recommended restructuring before a new NLC could be formed."
+ },
+ {
+  "id": "EHR111-052",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The 1978 restructuring reorganised Nigerian unions into 70 registered unions, of which the number of industrial unions affiliated to the NLC was:",
+  "options": {
+   "A": "42",
+   "B": "29",
+   "C": "1,000",
+   "D": "70"
+  },
+  "answer": "A",
+  "explanation": "Over 1,000 unions were reorganised into 70 registered unions, including 42 industrial unions that became the NLC's affiliates. In 1996 the industrial unions were merged into 29."
+ },
+ {
+  "id": "EHR111-053",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The first president of the Nigeria Labour Congress inaugurated in 1978 was:",
+  "options": {
+   "A": "Adams Oshiomhole",
+   "B": "Hassan Sunmonu",
+   "C": "Frank Kokori",
+   "D": "Michael Imoudu"
+  },
+  "answer": "B",
+  "explanation": "Hassan Sunmonu was the first president of the 1978 NLC (1978 to 1984). Imoudu was among the leaders barred from union activity in 1977."
+ },
+ {
+  "id": "EHR111-054",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "A system in which the State creates, structures and controls labour organisations so they cooperate with government policy is called:",
+  "options": {
+   "A": "industrial democracy",
+   "B": "collective laissez-faire",
+   "C": "State corporatism",
+   "D": "voluntarism"
+  },
+  "answer": "C",
+  "explanation": "State corporatism describes State creation and control of labour bodies. Nigeria's 1978 restructuring, with one State-recognised labour centre and check-off dues, is the main example."
+ },
+ {
+  "id": "EHR111-055",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The 1994 oil workers' strike, led by NUPENG from 4 July 1994, demanded:",
+  "options": {
+   "A": "a 50% cost-of-living allowance",
+   "B": "removal of the fuel subsidy",
+   "C": "implementation of the Morgan report",
+   "D": "recognition of the June 12, 1993 election results"
+  },
+  "answer": "D",
+  "explanation": "NUPENG, later joined by PENGASSAN, struck to demand recognition of the annulled June 12, 1993 election results. Frank Kokori was arrested and held about four years."
+ },
+ {
+  "id": "EHR111-056",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The 'Occupy Nigeria' strike and protests of January 2012 were a reaction to:",
+  "options": {
+   "A": "the removal of the fuel subsidy",
+   "B": "the 1978 union restructuring",
+   "C": "the Adebo award",
+   "D": "the annulment of the June 12 election"
+  },
+  "answer": "A",
+  "explanation": "The fuel subsidy was removed on 1 January 2012, and the unions began a general strike and protests on 9 January. Government later reduced the pump price."
+ },
+ {
+  "id": "EHR111-057",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The national minimum wage rose from ₦30,000 (2019) to ₦70,000 (2024). The percentage increase is about:",
+  "options": {
+   "A": "57.1%",
+   "B": "133.3%",
+   "C": "233.3%",
+   "D": "40.0%"
+  },
+  "answer": "B",
+  "explanation": "Increase = ₦70,000 − ₦30,000 = ₦40,000. Percentage = 40,000 ÷ 30,000 × 100 = 133.3%. (57.1% wrongly divides by 70,000.)"
+ },
+ {
+  "id": "EHR111-058",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The National Minimum Wage (Amendment) Act 2024 changed the review period of the minimum wage from:",
+  "options": {
+   "A": "3 years to 5 years",
+   "B": "2 years to 1 year",
+   "C": "5 years to 3 years",
+   "D": "10 years to 5 years"
+  },
+  "answer": "C",
+  "explanation": "The 2024 Act, signed on 29 July 2024, raised the minimum wage to ₦70,000 and shortened the review cycle from 5 years to 3 years."
+ },
+ {
+  "id": "EHR111-059",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The National Industrial Court of Nigeria was first established by the:",
+  "options": {
+   "A": "Trade Union Ordinance 1938",
+   "B": "Constitution (Third Alteration) Act 2010",
+   "C": "National Industrial Court Act 2006",
+   "D": "Trade Disputes Decree No. 7 of 1976"
+  },
+  "answer": "D",
+  "explanation": "The NIC was created by the Trade Disputes Decree No. 7 of 1976. The NIC Act 2006 and the Third Alteration Act 2010 later strengthened it."
+ },
+ {
+  "id": "EHR111-060",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "The Constitution (Third Alteration) Act 2010 is important in labour history because it:",
+  "options": {
+   "A": "made the National Industrial Court a superior court of record with exclusive jurisdiction over labour matters",
+   "B": "repealed the Labour Act",
+   "C": "created the NLC",
+   "D": "abolished the minimum wage"
+  },
+  "answer": "A",
+  "explanation": "The Third Alteration Act 2010 made the NIC a superior court of record with exclusive labour jurisdiction; section 254C covers unfair labour practice and international labour standards."
+ },
+ {
+  "id": "EHR111-061",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "Which change was made by the Trade Union (Amendment) Act 2005?",
+  "options": {
+   "A": "The NLC became the sole labour centre",
+   "B": "Union membership became voluntary and more than one labour centre was allowed",
+   "C": "Strikes were banned completely",
+   "D": "Unions were reduced to 42"
+  },
+  "answer": "B",
+  "explanation": "The 2005 Act made membership voluntary, limited check-off to members and ended the NLC's monopoly; the TUC was registered in September 2005. The NLC was the sole centre only from 1978 to 2005."
+ },
+ {
+  "id": "EHR111-062",
+  "topic": "4. Post-Colonial Labour Movements and State Relations",
+  "question": "Today's Labour Act has its origin in the:",
+  "options": {
+   "A": "Labour Ordinance 1929",
+   "B": "Trade Disputes Decree No. 7 of 1976",
+   "C": "Labour Decree No. 21 of 1974",
+   "D": "Trade Unions Decree No. 31 of 1973"
+  },
+  "answer": "C",
+  "explanation": "The Labour Decree No. 21 of 1974 is the basis of today's Labour Act (wages, contracts, redundancy, protection of women and young persons). The 1973 decree dealt with unions and the 1976 decree with disputes."
+ },
+ {
+  "id": "EHR111-063",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "Import-substitution industrialisation (ISI) means:",
+  "options": {
+   "A": "importing all manufactured goods",
+   "B": "replacing workers with imported machines",
+   "C": "exporting raw materials only",
+   "D": "producing at home goods that were previously imported"
+  },
+  "answer": "D",
+  "explanation": "ISI aims to save foreign exchange and reduce dependence on trade by producing locally the goods that were imported. Nigeria's First National Development Plan (1962 to 1968) adopted it."
+ },
+ {
+  "id": "EHR111-064",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "Nigeria's First National Development Plan, which adopted import-substitution industrialisation, covered:",
+  "options": {
+   "A": "1962 to 1968",
+   "B": "1986 to 1990",
+   "C": "1975 to 1980",
+   "D": "1999 to 2007"
+  },
+  "answer": "A",
+  "explanation": "The First National Development Plan ran from 1962 to 1968 and adopted ISI, leading to growth in factory jobs such as textiles, cement and brewing."
+ },
+ {
+  "id": "EHR111-065",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "The 1972 indigenisation law, replaced by the Nigerian Enterprises Promotion Act 1977, aimed to:",
+  "options": {
+   "A": "fix a national minimum wage",
+   "B": "transfer ownership and control of foreign-owned firms to Nigerians",
+   "C": "ban trade unions in foreign firms",
+   "D": "privatise all public enterprises"
+  },
+  "answer": "B",
+  "explanation": "Indigenisation transferred ownership and control of foreign-owned enterprises to Nigerians, bringing more Nigerians into ownership and management."
+ },
+ {
+  "id": "EHR111-066",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "Which is a negative effect of technology on labour?",
+  "options": {
+   "A": "New jobs for technicians",
+   "B": "Higher productivity",
+   "C": "Deskilling of some crafts",
+   "D": "Greater demand for training"
+  },
+  "answer": "C",
+  "explanation": "Deskilling happens when machines take over the skilled part of a job. Productivity gains, new technical jobs and higher demand for training are positive effects."
+ },
+ {
+  "id": "EHR111-067",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "The Structural Adjustment Programme (SAP) was introduced in Nigeria in:",
+  "options": {
+   "A": "May 1981",
+   "B": "June 1964",
+   "C": "January 2012",
+   "D": "July 1986"
+  },
+  "answer": "D",
+  "explanation": "The World Bank and IMF supported SAP was introduced in July 1986. It led to retrenchment, falling real wages and lower union membership."
+ },
+ {
+  "id": "EHR111-068",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "Between 1982 and 1987, Nigerian union membership fell from about 1.4 million to about 1.2 million. The percentage fall is about:",
+  "options": {
+   "A": "14.3%",
+   "B": "20.0%",
+   "C": "1.2%",
+   "D": "16.7%"
+  },
+  "answer": "A",
+  "explanation": "Fall = 1.4 million − 1.2 million = 0.2 million. Percentage = 0.2 ÷ 1.4 × 100 ≈ 14.3%. (16.7% wrongly divides by the later figure, 1.2 million.) Using the rounded figures in the question gives about 14.3%; the original source, working from unrounded data, reports about 13%."
+ },
+ {
+  "id": "EHR111-069",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "Average factory capacity utilisation in Nigeria fell from 73.3% in 1981 to 38.2% in 1986. By how many percentage points did it fall?",
+  "options": {
+   "A": "47.9",
+   "B": "35.1",
+   "C": "38.2",
+   "D": "111.5"
+  },
+  "answer": "B",
+  "explanation": "73.3 − 38.2 = 35.1 percentage points. This shows the industrial decline of the 1980s."
+ },
+ {
+  "id": "EHR111-070",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "Direct employment in Nigeria's textile industry fell from about 350,000 in the mid-1980s to about 40,000 by 2004. This is an example of:",
+  "options": {
+   "A": "import-substitution industrialisation",
+   "B": "indigenisation",
+   "C": "deindustrialisation",
+   "D": "unionisation"
+  },
+  "answer": "C",
+  "explanation": "A large, lasting fall in industrial output and jobs is deindustrialisation. Textiles fell from about 175 mills to about 10 stable factories over the same period."
+ },
+ {
+  "id": "EHR111-071",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "Keeping workers on casual or temporary terms for long periods, with lower pay and fewer benefits, is called:",
+  "options": {
+   "A": "industrial unionism",
+   "B": "indigenisation",
+   "C": "check-off",
+   "D": "casualisation"
+  },
+  "answer": "D",
+  "explanation": "Casualisation means keeping workers on casual or temporary terms for long periods with lower pay and benefits. It spread from the 1980s."
+ },
+ {
+  "id": "EHR111-072",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "Under the 2011 oil and gas guidelines on contract staffing and outsourcing, outsourcing is allowed only for:",
+  "options": {
+   "A": "non-core work or short-term projects",
+   "B": "all jobs in the organogram",
+   "C": "senior management posts",
+   "D": "jobs held by union members"
+  },
+  "answer": "A",
+  "explanation": "The 2011 guidelines restrict outsourcing to non-core work or proven short-term projects, require regular jobs to be filled by permanent staff, and protect every worker's right to unionise."
+ },
+ {
+  "id": "EHR111-073",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "According to the National Bureau of Statistics, the share of employment in Nigeria that was informal in 2024 was about:",
+  "options": {
+   "A": "10%",
+   "B": "93%",
+   "C": "50%",
+   "D": "33%"
+  },
+  "answer": "B",
+  "explanation": "About 93% of employment in Nigeria was informal in 2024, meaning most workers lack the protection of labour law, social security or written contracts."
+ },
+ {
+  "id": "EHR111-074",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "The Women's War of 1929 (Aba women's riots) was mainly caused by:",
+  "options": {
+   "A": "the removal of a fuel subsidy",
+   "B": "the annulment of an election",
+   "C": "fear that women would be taxed directly and anger at warrant chiefs",
+   "D": "demands for a minimum wage"
+  },
+  "answer": "C",
+  "explanation": "The protests began at Oloko in November 1929 when women feared they would be taxed directly; they were also angry at abuses by warrant chiefs. They spread across Owerri and Calabar Provinces."
+ },
+ {
+  "id": "EHR111-075",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "The Abeokuta Women's Union, which protested a flat-rate tax on women, was led by:",
+  "options": {
+   "A": "Adunni Oluwole",
+   "B": "Nwanyeruwa",
+   "C": "Alimotu Pelewura",
+   "D": "Funmilayo Ransome-Kuti"
+  },
+  "answer": "D",
+  "explanation": "Funmilayo Ransome-Kuti led the Abeokuta Women's Union, whose protests from 1946 forced the Alake of Egbaland to abdicate (temporarily) in January 1949."
+ },
+ {
+  "id": "EHR111-076",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "Under section 54 of the Labour Act, a woman on maternity leave who has worked for the same employer for six months or more is entitled to at least:",
+  "options": {
+   "A": "50% of her wages",
+   "B": "no pay",
+   "C": "25% of her wages",
+   "D": "100% of her wages"
+  },
+  "answer": "A",
+  "explanation": "Section 54 gives at least 50% of wages during maternity leave (six weeks before and six weeks after confinement) to a woman with six months' or more service, plus nursing breaks of half an hour twice a day."
+ },
+ {
+  "id": "EHR111-077",
+  "topic": "5. Technological and Structural Changes in Work",
+  "question": "Section 55 of the Labour Act bans night work by women in industrial undertakings, but the ban does NOT apply to:",
+  "options": {
+   "A": "all women in factories",
+   "B": "nurses and women in responsible management positions not ordinarily doing manual labour",
+   "C": "women in agricultural undertakings",
+   "D": "young women under 25"
+  },
+  "answer": "B",
+  "explanation": "Section 55 exempts nurses and women holding responsible management positions who are not ordinarily engaged in manual labour. Agricultural undertakings are covered by the ban."
+ },
+ {
+  "id": "EHR111-078",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "Globalisation is best described as:",
+  "options": {
+   "A": "the nationalisation of foreign firms",
+   "B": "a policy of producing all goods at home",
+   "C": "the growing integration of national economies through trade, investment, technology and movement of people",
+   "D": "the return to subsistence production"
+  },
+  "answer": "C",
+  "explanation": "Globalisation is the growing integration of economies through trade, capital flows, technology, information and people, so firms and workers compete across borders."
+ },
+ {
+  "id": "EHR111-079",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "Which is a negative effect of globalisation on Nigerian workers?",
+  "options": {
+   "A": "Transfer of technology and skills",
+   "B": "Remittances from Nigerians abroad",
+   "C": "Access to wider markets",
+   "D": "Job losses when local firms cannot compete with cheap imports"
+  },
+  "answer": "D",
+  "explanation": "Cheap imports can drive local firms out of business, as in the collapse of the textile industry. Skills transfer, remittances and wider markets are benefits."
+ },
+ {
+  "id": "EHR111-080",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "The movement of skilled workers such as doctors and nurses abroad for better pay is called:",
+  "options": {
+   "A": "brain drain",
+   "B": "indigenisation",
+   "C": "check-off",
+   "D": "casualisation"
+  },
+  "answer": "A",
+  "explanation": "Brain drain is the loss of skilled workers who emigrate for better pay and conditions. It is one cost of a globalised labour market."
+ },
+ {
+  "id": "EHR111-081",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "The International Labour Organization was founded in:",
+  "options": {
+   "A": "1945",
+   "B": "1919",
+   "C": "1998",
+   "D": "1960"
+  },
+  "answer": "B",
+  "explanation": "The ILO was founded in 1919; its centenary was in 2019. Nigeria joined in 1960, and the Declaration on Fundamental Principles dates from 1998."
+ },
+ {
+  "id": "EHR111-082",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "The ILO's tripartite partners in Nigeria are:",
+  "options": {
+   "A": "the NLC, TUC and NUPENG",
+   "B": "the NIC, IAP and NLC",
+   "C": "the Federal Ministry of Labour and Employment, the NLC and NECA",
+   "D": "the World Bank, IMF and WTO"
+  },
+  "answer": "C",
+  "explanation": "Tripartism brings together government, employers and workers; in Nigeria these are the Ministry of Labour and Employment, NECA for employers and the NLC for workers."
+ },
+ {
+  "id": "EHR111-083",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "Which principle was added to the ILO's fundamental principles and rights at work in June 2022?",
+  "options": {
+   "A": "Elimination of forced labour",
+   "B": "Freedom of association",
+   "C": "Abolition of child labour",
+   "D": "A safe and healthy working environment"
+  },
+  "answer": "D",
+  "explanation": "On 10 June 2022 the International Labour Conference added a safe and healthy working environment as the fifth category. The other four have been in the 1998 Declaration from the start."
+ },
+ {
+  "id": "EHR111-084",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "How many categories of fundamental principles and rights at work does the ILO recognise today?",
+  "options": {
+   "A": "Five",
+   "B": "Three",
+   "C": "Four",
+   "D": "Ten"
+  },
+  "answer": "A",
+  "explanation": "Five: freedom of association and collective bargaining; no forced labour; no child labour; no discrimination; and a safe and healthy working environment (added 2022)."
+ },
+ {
+  "id": "EHR111-085",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "A multinational corporation is a company that:",
+  "options": {
+   "A": "is a union of workers in many industries",
+   "B": "has its headquarters in one country and owns or controls operations in other countries",
+   "C": "is owned only by the government",
+   "D": "operates only in one Nigerian state"
+  },
+  "answer": "B",
+  "explanation": "An MNC is headquartered in one country and owns or controls production or service operations in other countries, such as foreign oil and consumer-goods firms in Nigeria."
+ },
+ {
+  "id": "EHR111-086",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "Which is a common labour problem associated with multinational corporations in Nigeria?",
+  "options": {
+   "A": "Better-than-average pay",
+   "B": "Creation of indirect jobs for suppliers",
+   "C": "Casualisation and contract staffing of core work",
+   "D": "Training and skills transfer"
+  },
+  "answer": "C",
+  "explanation": "A long-running complaint, especially in oil and gas, is that core work is done by contract workers on lower pay. Training, indirect jobs and good pay are benefits."
+ },
+ {
+  "id": "EHR111-087",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "The ILO Tripartite Declaration of Principles concerning Multinational Enterprises and Social Policy (MNE Declaration) was adopted in:",
+  "options": {
+   "A": "1919",
+   "B": "2011",
+   "C": "2022",
+   "D": "1977"
+  },
+  "answer": "D",
+  "explanation": "The MNE Declaration was adopted in 1977 and last amended in 2017. It guides MNCs, governments, employers and workers on decent work."
+ },
+ {
+  "id": "EHR111-088",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "The UN Guiding Principles on Business and Human Rights (2011) are summed up as:",
+  "options": {
+   "A": "protect, respect, remedy",
+   "B": "recruit, train, retain",
+   "C": "plan, do, check",
+   "D": "tax, spend, borrow"
+  },
+  "answer": "A",
+  "explanation": "The UNGPs, endorsed in 2011, say States must protect human rights, companies must respect them, and victims need access to remedy."
+ },
+ {
+  "id": "EHR111-089",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "Most international standards aimed at multinational corporations, such as the OECD Guidelines and the UN Global Compact, are:",
+  "options": {
+   "A": "binding treaties with automatic penalties",
+   "B": "voluntary (soft law) whose force depends on national law, courts and pressure",
+   "C": "rules made by the NLC",
+   "D": "Nigerian Acts of the National Assembly"
+  },
+  "answer": "B",
+  "explanation": "These instruments are voluntary standards of responsible business conduct. Their real effect depends on national law, courts, unions and public pressure."
+ },
+ {
+  "id": "EHR111-090",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "Ride-hailing drivers and delivery riders matched to short tasks through apps are part of:",
+  "options": {
+   "A": "industrial unionism",
+   "B": "the check-off system",
+   "C": "the gig (platform) economy",
+   "D": "the iwofa system"
+  },
+  "answer": "C",
+  "explanation": "Work organised in short tasks through digital labour platforms is the gig or platform economy. Such workers are often treated as independent contractors without minimum wage, leave or pensions."
+ },
+ {
+  "id": "EHR111-091",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "Which is a risk of platform (gig) work for workers?",
+  "options": {
+   "A": "Automatic union check-off",
+   "B": "Guaranteed permanent employment",
+   "C": "Fixed pensionable salaries",
+   "D": "Being treated as independent contractors without minimum wage, leave or pensions"
+  },
+  "answer": "D",
+  "explanation": "Gig workers are often classed as independent contractors, so they lack minimum wage, leave, pensions and union protection, and face algorithmic control."
+ },
+ {
+  "id": "EHR111-092",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "The ILO Global Commission on the Future of Work report published on 22 January 2019 is titled:",
+  "options": {
+   "A": "Work for a Brighter Future",
+   "B": "Decent Work for All",
+   "C": "Protect, Respect and Remedy",
+   "D": "The Centenary Declaration"
+  },
+  "answer": "A",
+  "explanation": "The report is Work for a Brighter Future (22 January 2019). The Centenary Declaration for the Future of Work is a separate document adopted at the 108th International Labour Conference in 2019."
+ },
+ {
+  "id": "EHR111-093",
+  "topic": "6. Globalization and Contemporary Labour Issues",
+  "question": "The 'universal labour guarantee' proposed by the ILO Global Commission on the Future of Work includes:",
+  "options": {
+   "A": "compulsory union membership",
+   "B": "basic workers' rights, a living wage, limits on working hours and safe workplaces",
+   "C": "free university education",
+   "D": "a ban on all automation"
+  },
+  "answer": "B",
+  "explanation": "The universal labour guarantee covers basic rights, a living wage, limits on hours and safe workplaces. Other proposals include universal social protection, lifelong learning and governance of digital platforms."
+ }
+]

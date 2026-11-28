@@ -239,6 +239,48 @@ function publishedWithCopies(after, bankCopies, guideCopies) {
   return { ...after, courses }
 }
 
+/** What every course publishes after every migration: the copies' state, then the imports after them (Ready Materials
+ *  batch 2, official-banks.cjs `later` and their guides): a new course's bank, notes and the overview its guide creates,
+ *  and a replacement's bank in place of the one it replaces, with the guide notes it relinks at their revision two. */
+function publishedWithLater(after, laterBanks, laterGuides) {
+  const guide = guidePublished(laterGuides)
+  assert.ok(guide.overviews.size === 0 && guide.retired.size === 0 && guide.courses.length === 0,
+    'a later guide creates its overview and retires nothing, on a course its bank created')
+  const record = item => ({ itemId: item.itemId, courseId: item.courseId, kind: item.kind, questionId: item.questionId,
+    sourceKey: item.sourceKey, parentItemId: item.parentItemId, revision: item.revision, payload: item.payload })
+  const created = laterBanks.filter(plan => plan.shell)
+    .map(plan => ({ contentKey: plan.slug, slug: plan.slug, courseId: plan.courseId, created: plan, bank: true,
+      kinds: Object.fromEntries(FAMILIES.map(family => [family, []])) }))
+  const registry = [...after.registry, ...created.map(({ contentKey, slug, courseId }) => ({ contentKey, slug, courseId }))]
+  const relinked = new Map(laterBanks.flatMap(plan => plan.relink?.notes ?? []).map(note => [note.itemId, note]))
+  const courses = [...after.courses, ...created].map(course => {
+    const bank = laterBanks.filter(plan => plan.courseId === course.courseId).at(-1)
+    const items = guide.items.filter(item => item.courseId === course.courseId)
+    if (!bank && !items.length) return course
+    assert.ok(!items.length || created.includes(course), `${course.slug}: a later guide is on a course its bank created`)
+    const kinds = { ...course.kinds, ...(bank ? { cbt_question: publishedCbt(bank).sort(bySourceKey) } : {}) }
+    for (const family of FAMILIES.filter(family => family !== 'cbt_question')) {
+      kinds[family] = [...kinds[family].map(entry => relinked.has(entry.itemId)
+        ? { ...entry, revision: 2, payload: relinked.get(entry.itemId).payload } : entry),
+      ...items.filter(item => item.kind === family).map(record)].sort(bySourceKey)
+    }
+    return { ...course, kinds }
+  })
+  const published = new Set(courses.flatMap(course => course.kinds.note.map(entry => entry.itemId)))
+  assert.ok([...relinked.keys()].every(id => published.has(id)), 'every relinked note is a published note')
+  return { ...after, registry, courses }
+}
+
+/** For a test of an earlier layer: the bank replacements after the copies rolled back first, inside the test's own
+ *  transaction, so the course's earlier import and the guide notes a replacement relinks stand as they were. */
+function laterRolledBackForTest(laterBanks) {
+  const replacements = laterBanks.filter(plan => plan.replaces)
+  if (!replacements.length) return null
+  return `select is(array[${replacements.map(plan => `private.${plan.functionName}('rollback')`).join(', ')}],\n  array_fill('rolled-back'::text, array[${
+    replacements.length}]), 'the ${replacements.map(plan => plan.code).join(' and ')} bank replacement (${
+    replacements.map(plan => plan.migration).sort()[0].slice(0, 14)}) rolled back for this test');`
+}
+
 /** For a test of an earlier layer: this rule rolled back first, inside the test's own transaction. */
 const ROLLED_BACK_FOR_TEST = `select is(private.${RULE}('rollback'), 'rolled-back', 'the owner content rule (${
   OWNER_RULE_MIGRATION.slice(0, 14)}) rolled back for this test');`
@@ -935,6 +977,6 @@ function ownerRuleOutputs(plan, after, overviewFunctions, seedActor, rollbacks =
 }
 
 module.exports = { NOTES_RETIRED, OVERVIEWS, OWNER_RULE_ACTOR, OWNER_RULE_MIGRATION, PRACTICE_RETIRED, RETIRED, ROLLED_BACK_FOR_TEST, RULE,
-  copiesRolledBackForTest, documentChunks, groupDigest, guideOverview, jsonbMd5, jsonbText, keySummary, ownerRuleOutputs, ownerRulePlan,
-  pendingAfterRollback, publishedAfter, publishedBefore, publishedStudyModule, publishedWithCopies, ruleDocument, ruleMigrationSql,
-  ruleTestSql, studyGuideStateSql }
+  copiesRolledBackForTest, documentChunks, groupDigest, guideOverview, jsonbMd5, jsonbText, keySummary, laterRolledBackForTest,
+  ownerRuleOutputs, ownerRulePlan, pendingAfterRollback, publishedAfter, publishedBefore, publishedStudyModule, publishedWithCopies,
+  publishedWithLater, ruleDocument, ruleMigrationSql, ruleTestSql, studyGuideStateSql }

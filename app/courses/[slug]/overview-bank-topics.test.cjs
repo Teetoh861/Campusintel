@@ -69,7 +69,8 @@ test('every imported course has its bank topics, which its practice draws from',
     'business-statistics', 'business-mathematics']
   assert.deepEqual(Object.keys(OFFICIAL_BANK_SECTIONS).sort(),
     [...existing, ...OFFICIAL_BANK_COURSES.map(course => course.slug)].sort())
-  assert.equal(OFFICIAL_BANK_COURSES.length, 19)
+  // The 19 courses created for their bank on 7 Nov 2026, and the nine of Ready Materials batch 2 (28 Nov 2026).
+  assert.equal(OFFICIAL_BANK_COURSES.length, 28)
 }))
 
 test('the overview lists the course outcomes and how it is assessed, and leaves out what it does not have', async () => withTsx(async () => {
