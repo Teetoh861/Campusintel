@@ -30,10 +30,14 @@
 //       Plan payments: see scripts/entitlements/payments.cjs and docs/payments-operations.md.
 //   node scripts/entitlements/ops.cjs tester-grant --project <test|production> | tester-revoke | tester-status ...
 //       Owner tester access on the test site only: see scripts/entitlements/tester.cjs.
+//   node scripts/entitlements/ops.cjs orientation-purge --project <test|production> | signup-surge | signup-surge-end |
+//       signup-surge-status ...
+//       The orientation quiz's retention purge and the sign-up surge window: see scripts/orientation/ops.cjs.
 const { courseSelectionCall } = require('./course-selection.cjs')
 const { courseAdditionCall } = require('./course-additions.cjs')
 const { authAdminReader, paymentCommand } = require('./payments.cjs')
 const { assertTesterProject, isTesterCommand, testerCall } = require('./tester.cjs')
+const { orientationCommand } = require('../orientation/ops.cjs')
 const { PROJECT_REFS, matchesSupabaseProject } = require('../../lib/supabase/projects.cjs')
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
@@ -195,6 +199,8 @@ async function run(args, env = process.env, transport = fetch, write = text => p
       const payment = paymentCommand(command, opts, { rpc, env, authAdmin: authAdminReader(env, transport),
         helpers: { required, integer, note } })
       if (payment !== null) return print(await payment())
+      const orientation = orientationCommand(command, opts, { rpc, helpers: { required, note } })
+      if (orientation !== null) return print(await orientation())
       const call = courseAdditionCall(command, opts, { required, integer, note }) ??
         courseSelectionCall(command, opts, { required, integer, note })
       if (call === null) throw new Error('usage: see the header of scripts/entitlements/ops.cjs')

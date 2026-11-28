@@ -1,7 +1,7 @@
 'use client'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { ZodType } from 'zod'
-import { quizRequest, QuizRequestError } from '@/lib/orientation/client'
+import { quizRequest, QuizRequestError, reloadOnceForSession } from '@/lib/orientation/client'
 
 type Pollable = { status: string; serverNow?: string; phase?: string }
 /** One request at a time, randomized cadence, and generation cancellation for obsolete responses. */
@@ -32,6 +32,9 @@ export function useQuizPoll<T extends Pollable>(initial: T | null, schema: ZodTy
       } catch (failure) {
         if (controller.signal.aborted || version !== generation.current) return
         if (failure instanceof QuizRequestError && failure.signedOut) {
+          let storage: Storage | null = null
+          try { storage = window.sessionStorage } catch { /* Without storage the sign-in screen shows at once. */ }
+          if (reloadOnceForSession(storage,() => window.location.reload())) return
           latest.current = null; setReading({ data: null,sentAt: null,receivedAt: null }); setSignedOut(true); return
         }
         setError('Reconnecting…')

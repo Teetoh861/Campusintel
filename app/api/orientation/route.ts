@@ -5,6 +5,7 @@ import { readAuthRequest, AuthRequestError } from '@/lib/auth/request'
 import { getAuthenticatedMutationContext } from '@/lib/auth/mutation-context'
 import { mutationSchema, ORIENTATION_BODY_MAX_BYTES } from '@/lib/orientation/contract'
 import { orientationPoll } from '@/lib/orientation/poll-server'
+import { answerWithCookieSession } from '@/lib/orientation/answer-server'
 import { quizJson } from '@/lib/orientation/response'
 
 export const dynamic = 'force-dynamic'
@@ -21,7 +22,14 @@ export async function POST(request: Request) {
   const carrier = NextResponse.json({})
   try {
     const command = await readAuthRequest(request,mutationSchema,{ maxBytes: ORIENTATION_BODY_MAX_BYTES })
-    const access = await getAuthenticatedMutationContext(carrier,request.headers.get(AUTH_CONTINUITY_HEADER))
+    const rendered = request.headers.get(AUTH_CONTINUITY_HEADER)
+    if (command.action === 'answer') {
+      // Answers take the polls' path: the cookie's token, the page-token check and one database call, no Auth request.
+      const direct = await answerWithCookieSession(request.headers.get('cookie'),rendered,command)
+      if (direct.kind === 'answered') return quizJson(direct.value,direct.status)
+      // A missing, expiring or expired session: the normal guard below renews it, then answers.
+    }
+    const access = await getAuthenticatedMutationContext(carrier,rendered)
     if (access.status !== 'ready') return quizJson({ message: access.status === 'signed-out' ? 'Sign in to continue.' : 'Reload this page to continue.' },access.status === 'signed-out' ? 401 : 409,carrier.headers)
     let result
     if (command.action === 'join') result = await access.context.client.rpc('orientation_join',{
