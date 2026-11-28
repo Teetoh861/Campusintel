@@ -19,9 +19,8 @@ const { NOTES_RETIRED, OVERVIEWS, OWNER_RULE_ACTOR, OWNER_RULE_MIGRATION, PRACTI
 const ROOT = path.join(__dirname, '../..')
 const MIGRATIONS = path.join(ROOT, 'supabase/migrations')
 const manifest = buildManifest()
-const { plans: banks } = buildImports(manifest)
-const revisions = overviewRevisions(manifest)
-const guides = guidePlans(manifest, banks, revisions)
+// The banks and guides the rule was written against (layers.cjs plans every layer, the ones after the rule too).
+const { plans: banks, revisions, guides } = require('./layers.cjs').contentLayers(manifest)
 const before = publishedBefore(manifest, banks, revisions, guides)
 const plan = ownerRulePlan(before, guides)
 const after = publishedAfter(before, plan)
@@ -217,10 +216,16 @@ test('jsonb text is what PostgreSQL prints, so its MD5 matches md5(payload::text
 
 test('the build-time study module lists what every course publishes after every migration', () => {
   const module = fs.readFileSync(path.join(ROOT, 'lib/data/published-study.ts'), 'utf8')
-  // After the rule, the copies (BUA203, LAG-BUA210) publish on two of the courses it emptied.
+  // After the rule, the copies (BUA203, LAG-BUA210) publish on two of the courses it emptied; after them, Ready Materials
+  // batch 2 adds nine courses and replaces ENT211's bank.
   const { copies } = buildImports(manifest)
-  assert.equal(module, publishedStudyModule(publishedWithCopies(after, copies, guideCopyPlans(guides, copies, manifest))))
+  const layers = require('./layers.cjs').contentLayers(manifest)
+  assert.equal(module, publishedStudyModule(layers.after))
+  assert.deepEqual(publishedWithCopies(after, copies, guideCopyPlans(guides, copies, manifest)).courses.map(course => course.slug),
+    layers.after.courses.map(course => course.slug).slice(0, after.registry.length), 'the later courses come after the others')
   assert.match(module, /"business-statistics": \{ notes: 8, cbt: 864, theory: 0 \},/)
   assert.match(module, /"use-of-english": \{ notes: 15, cbt: 650, theory: 0 \},/)
-  assert.equal((module.match(/^ {2}"/gm) ?? []).length, after.registry.length)
+  assert.match(module, /"entrepreneurship-innovation": \{ notes: 7, cbt: 389, theory: 0 \},/)
+  assert.match(module, /"principles-economics": \{ notes: 10, cbt: 136, theory: 0 \},/)
+  assert.equal((module.match(/^ {2}"/gm) ?? []).length, after.registry.length + 9)
 })

@@ -8,6 +8,10 @@ select no_plan();
 -- The owner content rule (20261122120000) withdraws the guide's theory questions and publishes the overview's revision
 -- four. It is rolled back here, inside this test's transaction, so the course stands as the guide left it. Its revision
 -- four stays the overview's current revision, as the history keeps it.
+-- The ENT211 bank replacement (20261129100900) follows the copies, so it is rolled back first: ENT211's earlier bank and
+-- its study guide notes then stand as they were.
+select is(array[private.official_bank_ent211_replacement('rollback')],
+  array_fill('rolled-back'::text, array[1]), 'the ENT211 bank replacement (20261129100900) rolled back for this test');
 select is(array[private.study_guide('study_guide_bua203', 'rollback'), private.study_guide('study_guide_lag_bua210', 'rollback'),
     private.official_bank_bua203('rollback'), private.official_bank_lag_bua210('rollback')],
   array_fill('rolled-back'::text, array[4]), 'the BUA203 and LAG-BUA210 copies (20261125100000) rolled back for this test');

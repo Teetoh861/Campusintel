@@ -21,7 +21,14 @@ const PILOT = 'GST111'
 // A course with no overview gets one, and its text is the guide's own line that every topic is examinable. That line
 // then leaves "How you're assessed", so it shows once. AMS 101's guide has no such line: its line about the exam is used.
 const EXAMINABLE_LINES = ['Every topic is examinable.', 'Every topic is examinable. Work through every worked example with a calculator.']
-const OVERVIEW_TEXT = { AMS101: 'The exam is mostly objective (CBT). Be ready for some theory questions too, where you define, list and explain.' }
+const EXAM_LINE = 'The exam is mostly objective (CBT). Be ready for some theory questions too, where you define, list and explain.'
+// Ready Materials batch 2 (28 Nov 2026): no guide has the examinable line, so each guide's line about the exam is used, as
+// for AMS 101; seven guides have AMS 101's line, and ACS 207 and TAX 313 their own.
+const OVERVIEW_TEXT = { AMS101: EXAM_LINE,
+  'ACC-CM203': EXAM_LINE, 'INS-CM201': EXAM_LINE, 'INS-CM203': EXAM_LINE, 'INS-CM205': EXAM_LINE, 'LAG-EHR111': EXAM_LINE,
+  'LAG-EHR113': EXAM_LINE, 'LAG-EHR213': EXAM_LINE,
+  ACS207: 'Expect objective questions, theory questions (where you define, list and explain) and calculation questions.',
+  'TAX-CM313': 'Be ready for objective questions and theory questions, where you define, explain, give cases and advise on short problems.' }
 const STUDY_KINDS = ['note', 'theory_question', 'model_answer', 'rubric']
 const COURSES_MODULE = path.join(__dirname, '../../lib/data/study-guide-courses.ts')
 // A migration provenance marker, never an Auth account.
@@ -163,6 +170,9 @@ function guidePlan(entry, manifest, bankPlans, overviewRevisions) {
     assert.ok(bank, `${entry.code}: no bank for its practice buttons`)
     if (entry.practice === 'by-number') {
       assert.equal(topics.length, bank.topics.length, `${entry.code}: guide and bank topic counts differ`)
+      // A bank whose source numbers its topics (official-banks.cjs readyMaterialsBank) also names them as the guide does.
+      assert.ok(!bank.numbered || bank.topics[topic.number - 1] === topic.title,
+        `${entry.code} topic ${topic.number}: the bank's topic ${topic.number} is "${bank.topics[topic.number - 1]}", not "${topic.title}"`)
       return [{ topic: bank.topics[topic.number - 1], named: false }]
     }
     const mapped = entry.practice[topic.number]
@@ -277,6 +287,32 @@ function guideCopyPlans(guides, bankCopies, manifest) {
   assert.ok(new Set(all.map(plan => plan.guide)).size === all.length && new Set(all.map(plan => plan.courseId)).size === all.length,
     'one name and one course per guide')
   return plans
+}
+
+/** A bank replacement's relink (official-banks/imports.cjs `guidePractice`): the course's study guide notes as its guide
+ *  published them, each with its practice buttons on the new bank's topics, which the replacement publishes as their
+ *  revision two (official-banks.cjs migrationSql). A topic with one button keeps it unnamed, and one with several names
+ *  each, as guidePlan does. Every guide topic is mapped, and every topic of the new bank has a button. `md5` is that of
+ *  revision one as PostgreSQL prints it, so the migration refuses a note that is not the guide's. */
+function guideRelink(plan, guides) {
+  const { jsonbMd5 } = require('./owner-rule.cjs')
+  const guide = guides.find(entry => entry.courseId === plan.courseId)
+  assert.ok(guide && plan.guidePractice, `${plan.code}: a replacement on a study guide course says where the guide's buttons go`)
+  assert.deepEqual(Object.keys(plan.guidePractice).map(Number), guide.notes.map(note => note.position),
+    `${plan.code}: a mapping for every guide topic`)
+  const opened = []
+  const notes = guide.notes.map(note => {
+    const mapped = plan.guidePractice[note.position]
+    assert.ok(Array.isArray(mapped) && mapped.length > 0 && mapped.every(label => plan.bank.topics.includes(label)),
+      `${plan.code} topic ${note.position}: its buttons open topics of the new bank`)
+    assert.equal(new Set(mapped).size, mapped.length, `${plan.code} topic ${note.position}: a bank topic listed twice`)
+    opened.push(...mapped)
+    const practice = mapped.map(label => ({ topic: label, named: mapped.length > 1 }))
+    return { itemId: note.itemId, position: note.position, md5: jsonbMd5(note.payload), practice,
+      before: note.payload.practice ?? [], payload: { ...note.payload, practice } }
+  })
+  assert.deepEqual([...opened].sort(), [...plan.bank.topics].sort(), `${plan.code}: every topic of the new bank has one button`)
+  return { guide: guide.guide, guideActor: GUIDE_ACTOR, notes }
 }
 
 /** The import document the migration stores and private.study_guide reads. */
@@ -434,7 +470,14 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
       action === 'apply' ? 'replaces' : 'published'}`)
     const noteKeys = plan.notes.map(note => note.sourceKey), theoryKeys = plan.theory.map(question => question.sourceKey)
     const answerKeys = plan.theory.map(question => question.answer.sourceKey)
-    const own = n * 3 + (plan.overview.create ? 1 : 0)
+    // A guide imported after the owner content rule has no theory question, so no answer either.
+    const t = plan.theory.length
+    const own = n + t * 2 + (plan.overview.create ? 1 : 0)
+    // A note whose current revision is a later layer's, left in the history when that layer was rolled back for this test
+    // (a bank replacement's relink), is at revision one in every other way.
+    const pendingNotes = plan.notes.map(note => note.itemId).filter(id => (later.pendingNotes ?? new Map()).has(id))
+    const revisionOne = pendingNotes.length
+      ? `(current_revision = 1 or (id = any (${sqlArray(pendingNotes, 'uuid')}) and current_revision = 2))` : 'current_revision = 1'
     const overview = `'${plan.overview.itemId}'::uuid`
     // After the import the course publishes the guide's items and the theory of its own that the import keeps.
     const keptKeys = kind => plan.before[kind].filter(key => !plan.retired[kind].includes(key))
@@ -461,12 +504,14 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
       `  ${label(plan.practice === 'none' ? 'no practice button on any topic' : 'the practice buttons of every topic')});`,
       `select is((select count(*)::integer from generate_series(1, ${n}) t where pg_temp.payload(pg_temp.item(${course}, 'guide-topic:' || t))`,
       `    #>> '{theory,itemId}' = pg_temp.item(${course}, 'guide-theory:' || t)::text`,
-      `  and pg_temp.payload(pg_temp.item(${course}, 'guide-topic:' || t))->>'noteType' = 'guide_topic'), ${n}, ${label('each topic links its own theory question')});`,
+      `  and pg_temp.payload(pg_temp.item(${course}, 'guide-topic:' || t))->>'noteType' = 'guide_topic'), ${t}, ${label(t
+        ? 'each topic links its own theory question' : 'no topic links a theory question')});`,
       `select is((select count(*)::integer from public.managed_content_items a join public.managed_content_items q on q.id = a.parent_item_id`,
       `  where a.course_id = ${course} and a.kind = 'model_answer' and a.published_parent_revision = q.published_revision`,
-      `    and a.source_key = replace(q.source_key, 'guide-theory', 'guide-answer')), ${n}, ${label('each answer is bound to its question')});`,
+      `    and a.source_key = replace(q.source_key, 'guide-theory', 'guide-answer')), ${t}, ${label(t
+        ? 'each answer is bound to its question' : 'and there is no answer')});`,
       `select is((select count(*)::integer from public.managed_content_items where course_id = ${course} and created_by = '${GUIDE_ACTOR}'`,
-      `  and current_revision = 1 and approved_revision = 1 and published_revision = 1), ${own}, ${label('every guide item is published at revision one, with the import as its author')});`)
+      `  and ${revisionOne} and approved_revision = 1 and published_revision = 1), ${own}, ${label('every guide item is published at revision one, with the import as its author')});`)
     if (plan.retired.note.length) {
       lines.push(`select is((select count(*)::integer from public.managed_content_items where course_id = ${course} and kind = 'note'`,
         `  and source_key = any (${sqlArray(plan.retired.note)}) and published_revision is null and current_revision = 1 and approved_revision = 1),`,
@@ -501,7 +546,7 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
         `  where now_published.item_id = ${overview} and now_published.revision = ${revision}), true, ${label('the rest of the overview is unchanged')});`)
     }
     lines.push(`select is((select count(*)::integer from public.managed_content_publications p join public.managed_content_items i on i.id = p.item_id`,
-      `  where i.course_id = ${course} and p.acted_by = '${GUIDE_ACTOR}' and p.action = 'publish'), ${n * 3 + 1}, ${label('every publication is in the history')});`,
+      `  where i.course_id = ${course} and p.acted_by = '${GUIDE_ACTOR}' and p.action = 'publish'), ${n + t * 2 + 1}, ${label('every publication is in the history')});`,
       `select is((select count(*)::integer from public.managed_content_publications p join public.managed_content_items i on i.id = p.item_id`,
       `  where i.course_id = ${course} and p.acted_by = '${GUIDE_ACTOR}' and p.action = 'unpublish'), ${plan.retire.length}, ${label('and so is every unpublication')});`)
     if (plan.created) {
@@ -517,24 +562,38 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
     lines.push('', save('applied'),
       `select is(private.study_guide(${guide}, 'apply'), 'unchanged', ${label('a rerun is unchanged')});`,
       `select is(${state}, ${snapshot('applied')}, ${label('and changes nothing')});`,
+      // An operator's draft takes the note's next revision, whatever its history holds.
       'savepoint edited_note;',
       'insert into public.managed_content_revisions (item_id, revision, payload, authored_by)',
-      `  values (${item('guide-topic:1')}, 2, '{"title":"Operator draft","body":"Draft"}'::jsonb, '${OPERATOR}');`,
-      `update public.managed_content_items set current_revision = 2, lock_version = lock_version + 1 where id = ${item('guide-topic:1')};`,
+      `  select id, current_revision + 1, '{"title":"Operator draft","body":"Draft"}'::jsonb, '${OPERATOR}' from public.managed_content_items`,
+      `  where id = ${item('guide-topic:1')};`,
+      `update public.managed_content_items set current_revision = current_revision + 1, lock_version = lock_version + 1 where id = ${item('guide-topic:1')};`,
       save('edited note'),
       `select throws_ok($$select private.study_guide(${guide}, 'rollback')$$, 'P0001', ${refused('rollback')}, ${label('an edited note is refused')});`,
       `select is(${state}, ${snapshot('edited note')}, ${label('and nothing changed')});`,
       'rollback to savepoint edited_note;',
-      'savepoint edited_theory;',
-      'insert into public.managed_content_revisions (item_id, revision, payload, authored_by)',
-      `  values (${item(`guide-theory:${n}`)}, 2, '{"prompt":"An operator question"}', '${OPERATOR}');`,
-      'update public.managed_content_items set current_revision = 2, approved_revision = 2, published_revision = 2,',
-      `  lock_version = lock_version + 3 where id = ${item(`guide-theory:${n}`)};`,
-      save('edited theory'),
-      `select throws_ok($$select private.study_guide(${guide}, 'apply')$$, 'P0001', ${refused('apply')}, ${label('an edited theory question is refused by a rerun')});`,
-      `select throws_ok($$select private.study_guide(${guide}, 'rollback')$$, 'P0001', ${refused('rollback')}, ${label('and by a rollback')});`,
-      `select is(${state}, ${snapshot('edited theory')}, ${label('and nothing changed')});`,
-      'rollback to savepoint edited_theory;')
+      ...(t ? ['savepoint edited_theory;',
+        'insert into public.managed_content_revisions (item_id, revision, payload, authored_by)',
+        `  values (${item(`guide-theory:${n}`)}, 2, '{"prompt":"An operator question"}', '${OPERATOR}');`,
+        'update public.managed_content_items set current_revision = 2, approved_revision = 2, published_revision = 2,',
+        `  lock_version = lock_version + 3 where id = ${item(`guide-theory:${n}`)};`,
+        save('edited theory'),
+        `select throws_ok($$select private.study_guide(${guide}, 'apply')$$, 'P0001', ${refused('apply')}, ${label('an edited theory question is refused by a rerun')});`,
+        `select throws_ok($$select private.study_guide(${guide}, 'rollback')$$, 'P0001', ${refused('rollback')}, ${label('and by a rollback')});`,
+        `select is(${state}, ${snapshot('edited theory')}, ${label('and nothing changed')});`,
+        'rollback to savepoint edited_theory;']
+        // With no theory question, the last note is the one an operator edits and publishes.
+        : ['savepoint edited_last_note;',
+          'insert into public.managed_content_revisions (item_id, revision, payload, authored_by)',
+          `  select id, current_revision + 1, '{"title":"Operator note","body":"Note"}'::jsonb, '${OPERATOR}' from public.managed_content_items`,
+          `  where id = ${item(`guide-topic:${n}`)};`,
+          'update public.managed_content_items set current_revision = current_revision + 1, approved_revision = current_revision + 1,',
+          `  published_revision = current_revision + 1, lock_version = lock_version + 3 where id = ${item(`guide-topic:${n}`)};`,
+          save('edited last note'),
+          `select throws_ok($$select private.study_guide(${guide}, 'apply')$$, 'P0001', ${refused('apply')}, ${label('an edited and published note is refused by a rerun')});`,
+          `select throws_ok($$select private.study_guide(${guide}, 'rollback')$$, 'P0001', ${refused('rollback')}, ${label('and by a rollback')});`,
+          `select is(${state}, ${snapshot('edited last note')}, ${label('and nothing changed')});`,
+          'rollback to savepoint edited_last_note;']))
     if (plan.keep.length) {
       const kept = item(plan.before.theory_question[0]), answer = item(plan.before.model_answer[0])
       lines.push('savepoint kept_unpublished;',
@@ -579,7 +638,7 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
     lines.push(`select is(private.study_guide(${guide}, 'rollback'), 'rolled-back', ${label('rollback runs')});`,
       ...published(plan.before, 'after a rollback, exactly what the course published before'),
       `select is((select count(*)::integer from public.managed_content_items where course_id = ${course} and created_by = '${GUIDE_ACTOR}'`,
-      `  and published_revision is null and current_revision = 1 and approved_revision = 1), ${own}, ${label('every guide item is unpublished, and none was deleted')});`)
+      `  and published_revision is null and ${revisionOne} and approved_revision = 1), ${own}, ${label('every guide item is unpublished, and none was deleted')});`)
     if (plan.retired.note.length) {
       lines.push(`select is((select count(*)::integer from public.managed_content_items where course_id = ${course} and kind = 'note'`,
         `  and source_key = any (${sqlArray(plan.retired.note)}) and published_revision = 1 and published_parent_revision is null),`,
@@ -638,7 +697,7 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
     lines.push(`select is(private.study_guide(${guide}, 'apply'), 'applied', ${label('apply after rollback')});`,
       ...published(afterKeys, 'applied again'),
       `select is((select count(*)::integer from public.managed_content_revisions r join public.managed_content_items i on i.id = r.item_id`,
-      `  where i.course_id = ${course} and r.authored_by = '${GUIDE_ACTOR}'), ${n * 3 + 1}, ${label('no revision was written twice')});`,
+      `  where i.course_id = ${course} and r.authored_by = '${GUIDE_ACTOR}'), ${n + t * 2 + 1}, ${label('no revision was written twice')});`,
       `select is(pg_temp.pointers(${overview}), '${plan.overview.create ? '[1, 1, 1]' : `[${plan.overview.beforeRevision + 1}, ${
         later.pending.get(plan.overview.itemId) ?? plan.overview.beforeRevision + 1}, ${plan.overview.beforeRevision + 1}]`}'::jsonb,`,
       `  ${label("the guide's overview is published again")});`, '')
@@ -703,4 +762,4 @@ function guidePublished(plans) {
 
 module.exports = { EXAMINABLE_LINES, GUIDE_ACTOR, IMPORTS_MIGRATION, OVERVIEW_TEXT, capitalised, systemMigrationOutput, guideTopicPayload, MANIFEST_PATH, SOURCE_DIR,
   SYSTEM_MIGRATION, assessmentLines, checkManifest, coursesModule, guideCopyPlans, guideDocument, guideOutputs, guidePlan, guidePlans,
-  guidePublished, importsTestSql, jsonbBytes, migrationSql, readGuide, sourceDigests }
+  guidePublished, guideRelink, importsTestSql, jsonbBytes, migrationSql, readGuide, sourceDigests }

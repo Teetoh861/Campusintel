@@ -248,8 +248,8 @@ set local request.jwt.claims =
 
 select is(
   (select count(*)::int from public.courses),
-  35,
-  'authenticated students can read all thirty-five repository content identities'
+  44,
+  'authenticated students can read all forty-four repository content identities'
 );
 
 select is(

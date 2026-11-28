@@ -2,7 +2,13 @@
 // generated migration. Each entry also states the audited counts (REPORT.md table), which the generator must reproduce.
 // Migrations sort after every other migration; regenerate with later timestamps if one is added before them.
 
+// batch: the source folder of the course's bank, needed when the course has more than one committed bank.
+// replaces: an earlier import on the course, all of whose questions this one retires (official-banks.cjs planReplacement);
+// guidePractice: the practice buttons of the course's study guide topics on the new bank's topics, which the replacement
+// publishes as the next revision of the guide's notes (study-guides.cjs guideRelink).
+
 /** @type {{code: string, contentKey: string, migration: string, newCourse?: boolean, copyOf?: string, catalogueTitle?: string,
+ *   batch?: string, replaces?: string, guidePractice?: Record<number, string[]>,
  *   expected: {published: number, kept: number, retired: number, added: number, bank: number}}[]} */
 const IMPORTS = [
   // Batch 1: Business Administration 200 Level, First Semester.
@@ -12,7 +18,7 @@ const IMPORTS = [
     expected: { published: 390, kept: 1, retired: 389, added: 634, bank: 635 } },
   { code: 'BUA205', contentKey: 'leadership-governance', migration: '20261106100200_official_bank_bua205.sql',
     expected: { published: 210, kept: 141, retired: 69, added: 547, bank: 688 } },
-  { code: 'ENT211', contentKey: 'entrepreneurship-innovation', migration: '20261106100300_official_bank_ent211.sql',
+  { code: 'ENT211', contentKey: 'entrepreneurship-innovation', batch: 'batch-1', migration: '20261106100300_official_bank_ent211.sql',
     expected: { published: 50, kept: 0, retired: 50, added: 620, bank: 620 } },
   // The remaining courses that already had published questions.
   { code: 'GST111', contentKey: 'use-of-english', migration: '20261106110000_official_bank_gst111.sql',
@@ -69,6 +75,42 @@ const IMPORTS = [
     migration: '20261125100000_official_bank_bua203.sql', expected: { published: 0, kept: 0, retired: 0, added: 864, bank: 864 } },
   { code: 'LAG-BUA210', catalogueTitle: 'Business Mathematics', copyOf: 'LAG-ACS213', contentKey: 'business-mathematics',
     migration: '20261125100100_official_bank_lag_bua210.sql', expected: { published: 0, kept: 0, retired: 0, added: 1262, bank: 1262 } },
+  // Ready Materials batch 2 (owner, 28 Nov 2026), in the pack's order (INDEX.csv): nine courses with no study material,
+  // each created for its bank, then ENT211's new bank.
+  { code: 'ACC-CM203', contentKey: 'corporate-governance-accounting-ethics', batch: 'ready-materials-batch-2', newCourse: true,
+    migration: '20261129100000_official_bank_acc_cm203.sql', expected: { published: 0, kept: 0, retired: 0, added: 98, bank: 98 } },
+  { code: 'ACS207', contentKey: 'economics-insurance', batch: 'ready-materials-batch-2', newCourse: true,
+    migration: '20261129100100_official_bank_acs207.sql', expected: { published: 0, kept: 0, retired: 0, added: 105, bank: 105 } },
+  { code: 'INS-CM201', contentKey: 'law-tort', batch: 'ready-materials-batch-2', newCourse: true,
+    migration: '20261129100200_official_bank_ins_cm201.sql', expected: { published: 0, kept: 0, retired: 0, added: 111, bank: 111 } },
+  { code: 'INS-CM203', contentKey: 'life-assurance', batch: 'ready-materials-batch-2', newCourse: true,
+    migration: '20261129100300_official_bank_ins_cm203.sql', expected: { published: 0, kept: 0, retired: 0, added: 137, bank: 137 } },
+  { code: 'INS-CM205', contentKey: 'insurance-broking', batch: 'ready-materials-batch-2', newCourse: true,
+    migration: '20261129100400_official_bank_ins_cm205.sql', expected: { published: 0, kept: 0, retired: 0, added: 86, bank: 86 } },
+  { code: 'LAG-EHR111', contentKey: 'labour-history', batch: 'ready-materials-batch-2', newCourse: true,
+    migration: '20261129100500_official_bank_lag_ehr111.sql', expected: { published: 0, kept: 0, retired: 0, added: 93, bank: 93 } },
+  { code: 'LAG-EHR113', contentKey: 'principles-economics', batch: 'ready-materials-batch-2', newCourse: true,
+    migration: '20261129100600_official_bank_lag_ehr113.sql', expected: { published: 0, kept: 0, retired: 0, added: 136, bank: 136 } },
+  { code: 'LAG-EHR213', contentKey: 'international-labour-institutions', batch: 'ready-materials-batch-2', newCourse: true,
+    migration: '20261129100700_official_bank_lag_ehr213.sql', expected: { published: 0, kept: 0, retired: 0, added: 77, bank: 77 } },
+  { code: 'TAX-CM313', contentKey: 'business-law-1-mercantile-law', batch: 'ready-materials-batch-2', newCourse: true,
+    migration: '20261129100800_official_bank_tax_cm313.sql', expected: { published: 0, kept: 0, retired: 0, added: 109, bank: 109 } },
+  // ENT211's new bank replaces the 620 questions of 20261106100300; the owner keeps none of them. Its 9 topics are the
+  // guide's 7: topics 1-6 by number, and the guide's topic 7 (Contemporary Issues in Entrepreneurship), whose lessons
+  // cover all three, opens topics 7, 8 and 9 (EST, 28 Nov 2026).
+  { code: 'ENT211', contentKey: 'entrepreneurship-innovation', batch: 'ready-materials-batch-2',
+    migration: '20261129100900_official_bank_ent211_replacement.sql', replaces: '20261106100300_official_bank_ent211.sql',
+    guidePractice: {
+      1: ['Concept of Entrepreneurship'],
+      2: ['Entrepreneurial Traits'],
+      3: ['Innovation and Change'],
+      4: ['Enterprise Formation: Business Plan and Forms of Ownership'],
+      5: ['Business Registration and Business Collaboration'],
+      6: ['Micro and Small Enterprises'],
+      7: ['Knowledge and Skills in Entrepreneurship', 'Digital Entrepreneurship, Virtual Office and Online Networking',
+        'Electronic Commerce'],
+    },
+    expected: { published: 620, kept: 0, retired: 620, added: 389, bank: 389 } },
 ]
 
 module.exports = { IMPORTS }

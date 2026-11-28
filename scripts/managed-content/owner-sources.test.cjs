@@ -12,9 +12,8 @@ const { ownerRulePlan, publishedAfter, publishedBefore } = require('./owner-rule
 const { HANDOFF, RULES, checkOwnerSources, ownerSourceFailures } = require('./owner-sources.cjs')
 
 const manifest = buildManifest()
-const { plans: banks } = buildImports(manifest)
-const revisions = overviewRevisions(manifest)
-const guides = guidePlans(manifest, banks, revisions)
+// The banks and guides the rule was written against (layers.cjs plans every layer, the ones after the rule too).
+const { plans: banks, revisions, guides } = require('./layers.cjs').contentLayers(manifest)
 const before = publishedBefore(manifest, banks, revisions, guides)
 const after = publishedAfter(before, ownerRulePlan(before, guides))
 const courses = loadSource().courses

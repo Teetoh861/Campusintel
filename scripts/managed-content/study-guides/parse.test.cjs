@@ -1,4 +1,4 @@
-// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 20, 183 topics) parses, and the parse
+// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 29, 252 topics) parses, and the parse
 // loses nothing: written back out, it equals the source line for line. HTML, links and images are refused.
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
@@ -12,8 +12,8 @@ const courses = fs.readdirSync(SOURCE).sort()
 const topicFiles = code => fs.readdirSync(path.join(SOURCE, code)).filter(name => /^T[1-9]\d*\.md$/.test(name))
   .sort((a, b) => Number(a.slice(1, -3)) - Number(b.slice(1, -3)))
 
-test('all 20 guides and their 183 topics parse, and each written back equals its source', () => {
-  assert.equal(courses.length, 20)
+test('all 29 guides and their 252 topics parse, and each written back equals its source', () => {
+  assert.equal(courses.length, 29)
   let topics = 0, lessons = 0
   for (const code of courses) {
     const coverSource = fs.readFileSync(path.join(SOURCE, code, 'T0.md'), 'utf8')
@@ -29,8 +29,8 @@ test('all 20 guides and their 183 topics parse, and each written back equals its
       lessons += topic.lessons.length
     })
   }
-  assert.equal(topics, 183)
-  assert.equal(lessons, 1000)
+  assert.equal(topics, 252)
+  assert.equal(lessons, 1316, '1,000, and Ready Materials batch 2\'s 316')
 })
 
 test('the parse keeps the guide structure: lessons, folded detail, tables, nested lists, the theory question', () => {
@@ -152,7 +152,9 @@ test('HTML, links, images, inline code and entities are refused anywhere', () =>
     assert.throws(() => parseBlocks(['| a | b |', '| --- | --- |', `| ${bad} | x |`], 't'), /not allowed/, bad)
   }
   assert.throws(() => parseBlocks(['```', '<b>x</b>', '```'], 't'), /invalid preformatted/)
-  assert.throws(() => parseBlocks(['> quoted'], 't'), /quotation/)
+  // A formula quoted on a line of its own is read as that line (Ready Materials batch 2); any other quotation is refused.
+  for (const bad of ['>quoted', '  > quoted', '>', '> ', '>> quoted']) assert.throws(() => parseBlocks([bad], 't'), /quotation/, bad)
+  assert.throws(() => parseBlocks(['> <b>x</b>'], 't'), /not allowed/)
   assert.throws(() => parseBlocks(['# heading'], 't'), /heading/)
   // An escaped bracket and a less-than sign in a sum stay text.
   assert.deepEqual(parseInline('x < 5 and \\[y\\]', 't'), [{ text: 'x < 5 and [y]' }])
@@ -184,4 +186,21 @@ test('a topic with no theory question parses, and one that has it is still check
   assert.throws(() => parseTopic(`${without}### Theory practice\n`, 't'), /practice link/)
   assert.throws(() => parseTopic(topic.replace('### One-minute recap', '### Theory practice\n### One-minute recap'), 't'),
     /one theory question, after the recap|one recap, before the theory question/)
+})
+
+test('a quoted formula reads as the plain line it sets off, and a lesson title keeps its words without emphasis', () => {
+  // LAG-EHR113 and INS-CM203 set formulas off as quotations; each is a paragraph of its own, ending a list before it.
+  assert.deepEqual(parseBlocks(['- a point', '> **PED = % change in quantity ÷ % change in price**', 'After it.'], 't'), [
+    { type: 'list', ordered: false, items: [{ text: [{ text: 'a point' }] }] },
+    { type: 'paragraph', text: [{ text: 'PED = % change in quantity ÷ % change in price', bold: true }] },
+    { type: 'paragraph', text: [{ text: 'After it.' }] }])
+  const economics = parseTopic(fs.readFileSync(path.join(SOURCE, 'LAG-EHR113', 'T2.md'), 'utf8'), 'T2.md')
+  const blocks = economics.lessons.flatMap(lesson => [...lesson.mustKnow, ...(lesson.explainMore ?? [])])
+  assert.ok(blocks.some(block => block.type === 'paragraph' && block.text.map(span => span.text).join('')
+    === 'PED = % change in quantity demanded ÷ % change in price'))
+  // INS-CM201's two lesson titles with a case name in italics are stored as plain text, as every lesson title is.
+  const tort = parseTopic(fs.readFileSync(path.join(SOURCE, 'INS-CM201', 'T5.md'), 'utf8'), 'T5.md')
+  assert.equal(tort.lessons.find(lesson => lesson.number === '5.2').title, 'Origins of the duty of care – Donoghue v Stevenson')
+  // The practice link at the end of a theory section is not a quoted line of text.
+  assert.throws(() => parseBlocks(['> **Practise this topic →** [[NUDGE:1]]'], 't'), /quotation/)
 })

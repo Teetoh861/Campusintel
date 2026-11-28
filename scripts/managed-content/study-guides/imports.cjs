@@ -96,6 +96,27 @@ const GUIDE_IMPORTS = [
   // PUL 101: the guide's titles differ from the bank's, but its 9 topics are the bank's 9 topics in the same order.
   { code: 'PUL101', contentKey: 'legal-methods-1', guide: 'study_guide_pul101',
     migration: '20261113101700_study_guide_pul101.sql', practice: 'by-number' },
+
+  // Ready Materials batch 2 (owner, 28 Nov 2026), after the owner content rule, so no theory: nine courses whose banks
+  // (20261129100000-100800) created them. Each guide topic is its bank's topic of the same number and name.
+  { code: 'ACC-CM203', contentKey: 'corporate-governance-accounting-ethics', guide: 'study_guide_acc_cm203',
+    migration: '20261129101000_study_guide_acc_cm203.sql', practice: 'by-number' },
+  { code: 'ACS207', contentKey: 'economics-insurance', guide: 'study_guide_acs207',
+    migration: '20261129101100_study_guide_acs207.sql', practice: 'by-number' },
+  { code: 'INS-CM201', contentKey: 'law-tort', guide: 'study_guide_ins_cm201',
+    migration: '20261129101200_study_guide_ins_cm201.sql', practice: 'by-number' },
+  { code: 'INS-CM203', contentKey: 'life-assurance', guide: 'study_guide_ins_cm203',
+    migration: '20261129101300_study_guide_ins_cm203.sql', practice: 'by-number' },
+  { code: 'INS-CM205', contentKey: 'insurance-broking', guide: 'study_guide_ins_cm205',
+    migration: '20261129101400_study_guide_ins_cm205.sql', practice: 'by-number' },
+  { code: 'LAG-EHR111', contentKey: 'labour-history', guide: 'study_guide_lag_ehr111',
+    migration: '20261129101500_study_guide_lag_ehr111.sql', practice: 'by-number' },
+  { code: 'LAG-EHR113', contentKey: 'principles-economics', guide: 'study_guide_lag_ehr113',
+    migration: '20261129101600_study_guide_lag_ehr113.sql', practice: 'by-number' },
+  { code: 'LAG-EHR213', contentKey: 'international-labour-institutions', guide: 'study_guide_lag_ehr213',
+    migration: '20261129101700_study_guide_lag_ehr213.sql', practice: 'by-number' },
+  { code: 'TAX-CM313', contentKey: 'business-law-1-mercantile-law', guide: 'study_guide_tax_cm313',
+    migration: '20261129101800_study_guide_tax_cm313.sql', practice: 'by-number' },
 ]
 
 // BUA 323 waits: its guide covers weeks 1 to 4 only, so its source is committed and parsed but not imported.

@@ -4,13 +4,14 @@ const fs = require('node:fs')
 const path = require('node:path')
 const { buildManifest, loadSource } = require('./source-manifest.cjs')
 const { CORRECTIONS } = require('./corrections.cjs')
-const { absentBankOutputs, bankOutputs, buildImports } = require('./official-banks.cjs')
-const { OVERVIEW_MIGRATION, overviewFunctionsSql, overviewMigrationSql, overviewRevisions } = require('./overview-revisions.cjs')
-const { GUIDE_ACTOR, checkManifest, guideCopyPlans, guideOutputs, guidePlans, migrationSql: guideMigrationSql,
+const { absentBankOutputs, bankOutputs } = require('./official-banks.cjs')
+const { OVERVIEW_MIGRATION, overviewFunctionsSql, overviewMigrationSql } = require('./overview-revisions.cjs')
+const { GUIDE_ACTOR, checkManifest, guideOutputs, migrationSql: guideMigrationSql,
   systemMigrationOutput } = require('./study-guides.cjs')
 const { NOTE_ORDER_MIGRATION, noteOrderSql } = require('./seeded-note-order.cjs')
-const { OWNER_RULE_ACTOR, PRACTICE_RETIRED, ROLLED_BACK_FOR_TEST, copiesRolledBackForTest, ownerRuleOutputs,
-  ownerRulePlan, pendingAfterRollback, publishedAfter, publishedBefore, publishedWithCopies } = require('./owner-rule.cjs')
+const { OWNER_RULE_ACTOR, PRACTICE_RETIRED, ROLLED_BACK_FOR_TEST, copiesRolledBackForTest, laterRolledBackForTest,
+  ownerRuleOutputs, pendingAfterRollback } = require('./owner-rule.cjs')
+const { contentLayers } = require('./layers.cjs')
 const { OFFICIAL_COURSES } = require('./official-banks/decisions.cjs')
 const { checkOwnerSources } = require('./owner-sources.cjs')
 
@@ -507,29 +508,28 @@ function copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copie
   return lines.join('\n')
 }
 
-const manifest = buildManifest()
-const { plans, copies } = buildImports(manifest)
-const revisions = overviewRevisions(manifest)
 checkManifest()
-const guides = guidePlans(manifest, plans, revisions)
-// The copies follow the owner content rule; the rule is written against what comes before them.
-const guideCopies = guideCopyPlans(guides, copies, manifest)
-const before = publishedBefore(manifest, plans, revisions, guides)
-const rule = ownerRulePlan(before, guides)
-// What every course publishes after every migration, computed once: the parity test, the owner sources check and the
-// build-time study module read it.
-const after = publishedWithCopies(publishedAfter(before, rule), copies, guideCopies)
-checkOwnerSources(after, [...plans, ...copies], [...guides, ...guideCopies], loadSource().courses)
+// Every layer, and what every course publishes after every migration (`after`), computed once: the parity test, the owner
+// sources check and the build-time study module read it. `later`: the bank imports after the copies (Ready Materials
+// batch 2), new courses and a replacement, with the guides after the owner content rule (`laterGuides`).
+const { manifest, plans, copies, later, revisions, allGuides, guides, laterGuides, guideCopies, rule, after, relinked,
+  guidesNow } = contentLayers(buildManifest())
+checkOwnerSources(after, [...plans, ...copies, ...later], [...guidesNow, ...guideCopies, ...laterGuides], loadSource().courses)
 // A test of the owner content rule, or of a layer before it, rolls the copies back first: the rule refuses otherwise.
 const copiesRolledBack = copiesRolledBackForTest(copies, guideCopies)
-const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))], [TEST_PATH, testSql(manifest, plans, revisions, after, rule)],
+// A test of a layer before a replacement rolls it back first: the import it replaced, and the notes it relinked.
+const laterRolledBack = laterRolledBackForTest(later)
+const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
+  [TEST_PATH, testSql(manifest, [...plans, ...later], revisions, after, rule)],
   ...[...new Set(CORRECTIONS.map(correction => correction.migration))]
     .map(migration => [path.join(MIGRATIONS, migration), correctionSql(manifest, migration)]),
-  ...bankOutputs(manifest, [...plans, ...copies]),
+  ...bankOutputs(manifest, [...plans, ...copies, ...later]),
   [path.join(MIGRATIONS, OVERVIEW_MIGRATION), overviewMigrationSql(manifest.actor, revisions)],
   systemMigrationOutput(overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR])),
-  // The guide imports' test rolls the copies and the owner content rule back first, inside its own transaction.
-  ...guideOutputs(guides, { rollbacks: [copiesRolledBack, ROLLED_BACK_FOR_TEST].filter(Boolean), pending: pendingAfterRollback(rule) }),
+  // The guide imports' test rolls the replacements, the copies and the owner content rule back first, inside its own
+  // transaction; a relinked note then keeps the replacement's revision two in its history.
+  ...guideOutputs(allGuides, { rollbacks: [laterRolledBack, copiesRolledBack, ROLLED_BACK_FOR_TEST].filter(Boolean),
+    pending: pendingAfterRollback(rule), pendingNotes: new Map([...relinked.keys()].map(id => [id, 2])) }),
   ...guideCopies.map(plan => [path.join(MIGRATIONS, plan.migration), guideMigrationSql(plan)]),
   ...(copies.length ? [[COPIES_TEST_PATH, copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copiesRolledBack)]] : []),
   [path.join(MIGRATIONS, NOTE_ORDER_MIGRATION), noteOrderSql(manifest)],
@@ -545,12 +545,12 @@ if (process.argv[2] === '--check') {
     assert.ok(!fs.existsSync(filename), `${path.relative(ROOT, filename)} must not exist; regenerate from source`)
   }
   process.stdout.write(`Source-derived artifacts match ${manifest.items.length} items across ${manifest.courses.length} courses`
-    + `, ${plans.length} official bank imports, ${guides.length} study guides and the owner content rule.\n`)
+    + `, ${plans.length + later.length} official bank imports, ${allGuides.length} study guides and the owner content rule.\n`)
 } else if (process.argv.length === 2) {
   for (const [filename, generated] of outputs) fs.writeFileSync(filename, generated)
   for (const filename of absentBankOutputs(plans)) fs.rmSync(filename, { force: true })
   process.stdout.write(`Generated ${manifest.items.length} items across ${manifest.courses.length} courses`
-    + `, ${plans.length} official bank imports, ${guides.length} study guides and the owner content rule.\n`)
+    + `, ${plans.length + later.length} official bank imports, ${allGuides.length} study guides and the owner content rule.\n`)
 } else {
   process.stderr.write('Usage: node scripts/managed-content/generate.cjs [--check]\n')
   process.exitCode = 2
