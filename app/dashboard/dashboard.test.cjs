@@ -169,7 +169,8 @@ test('academic identity owns a full-width band outside the bounded course/action
   const inner = band.props.children[1]
   assert.ok(inner.props.className.split(' ').includes('student-workspace'), 'only the inner academic content is constrained')
   assert.equal(shell.props.workspaceClassName, 'dashboard-workspace')
-  const [offer, notice, next, primary, supporting] = shell.props.children
+  const [quiz, offer, notice, next, primary, supporting] = shell.props.children
+  assert.equal(quiz.type.name, 'QuizCard', 'the isolated orientation card precedes study actions')
   assert.equal(offer, false, 'no free access card unless the database gives one')
   assert.equal(notice.type.name, 'AccessNotice', 'the plan notice leads the workspace')
   assert.ok(!next, 'no Continue card before the student has started')
@@ -190,7 +191,7 @@ test('a student who can claim free access sees one card at the top of the Dashbo
   f.state.revision = 7
   f.state.current.courses = [mappedCourse(0, 'ready')]
   const tree = await f.page(), shell = tree.props.children[1]
-  const [offer, notice] = shell.props.children
+  const [, offer, notice] = shell.props.children
   assert.equal(offer.type.name, 'FreeMonthCard')
   // endsOn: the last Lagos day the end covers, not the 21st its midnight falls on. closesInMs: 20 Dec 23:00 UTC less the
   // database's now, 27 Oct 09:00.
@@ -216,14 +217,14 @@ test('free access is offered by the database clock: on 1 December and on its las
   // 1 Dec, 09:00 Lagos: the claim closes in 19 days and 15 hours. 20 Dec, 11:00 Lagos: in 13 hours.
   for (const [now, closesInMs] of [['2026-12-01T08:00:00.000Z', 1_695_600_000], ['2026-12-20T10:00:00.000Z', 13 * 3_600_000]]) {
     f.state.plan = planRead({ now, free_month: MONTH })
-    const [offer] = (await f.page()).props.children[1].props.children
+    const [, offer] = (await f.page()).props.children[1].props.children
     assert.deepEqual(offer.props, { continuityToken: 'page-token', profileRevision: 7, endsOn: '20 December', closesInMs }, now)
     assert.equal(words(offerCard(await f.html())), 'Free until 20 December Full access to your courses and Campus Bot. Get free access', now)
   }
 }))
 
 test('no free access card when the database offers none, the revision cannot be read, or the plan cannot be read', async () => fixture(async f => {
-  const offered = async () => (await f.page()).props.children[1].props.children[0]
+  const offered = async () => (await f.page()).props.children[1].props.children[1]
   f.state.plan = planRead()
   assert.equal(await offered(), false)
   f.state.plan = planRead({ free_month: MONTH })
@@ -466,12 +467,12 @@ test('sprint plan 23 Oct item 2: an open attempt comes first, with the time it h
   const next = continueCard(html)
   assert.match(next, /data-continue="resume"/)
   assert.match(next, /href="\/courses\/course-1\/quiz"/)
-  assert.match(next, />Resume exam: COURSE1, 12 min left</, 'an open exam is never called practice')
+  assert.match(next, />Resume your exam: COURSE1, 12 min left</, 'an open exam is never called practice')
   assert.equal((html.match(/class="dashboard-continue /g) || []).length, 1, 'one next step only')
   assert.doesNotMatch(courseCard(html), FIGURES)
   for (const [minutes, text] of [[60, '1 hr left'], [95, '1 hr 35 min left'], [0.2, '1 min left']]) {
     f.state.progress = { ...f.state.progress, open: { ...f.state.progress.open, deadlineAt: minutesFromNow(minutes) } }
-    assert.match(continueCard(await f.html()), new RegExp(`>Resume exam: COURSE1, ${text}<`))
+    assert.match(continueCard(await f.html()), new RegExp(`>Resume your exam: COURSE1, ${text}<`))
   }
   f.state.progress = { ...f.state.progress, open: { ...f.state.progress.open, deadlineAt: NOW } }
   assert.match(continueCard(await f.html()), />Continue practising COURSE0</, 'an attempt whose time is up is never offered')
@@ -543,7 +544,7 @@ test('owner content rule: Continue never points at a course that no longer offer
   const resume = continueCard(await f.html())
   assert.match(resume, /data-continue="resume"/)
   assert.match(resume, /href="\/courses\/course-0\/quiz"/)
-  assert.match(resume, />Resume exam: COURSE0, 20 min left</)
+  assert.match(resume, />Resume your exam: COURSE0, 20 min left</)
 }))
 
 test('sprint plan 23 Oct item 2: an unavailable or signed-out practice read shows the day-one list, never guessed figures', async () => fixture(async f => {
@@ -553,7 +554,7 @@ test('sprint plan 23 Oct item 2: an unavailable or signed-out practice read show
     f.state.progress = { status }
     const html = await f.html()
     assert.match(courseCard(html), />1 course · 1 ready to study</)
-    assert.doesNotMatch(html, /Resume practice|Resume exam|Continue practising|practised|Last score/)
+    assert.doesNotMatch(html, /Resume practice|Resume your exam|Resume exam|Continue practising|practised|Last score/)
   }
 }))
 
@@ -574,7 +575,7 @@ test('owner decision D5 (25 Nov 2026): an open attempt off the student\'s list i
   f.state.bySlug = () => ({ status: 'ok', learning: null, practice: null, course: { ...mappedCourse(9, 'ready'),
     code: 'LAG-BUA210', title: 'Business Mathematics', repository: { ...shelved(9), repositoryCourseId: 'repository-lag-bua210' } } })
   const resume = continueCard(await f.html())
-  assert.match(resume, />Resume exam: LAG-BUA210, 20 min left</)
+  assert.match(resume, />Resume your exam: LAG-BUA210, 20 min left</)
   assert.match(resume, />Business Mathematics</)
   assert.match(resume, /href="\/courses\/business-mathematics\/quiz"/)
   assert.deepEqual(f.state.slugReads, [['business-mathematics', { readRepositoryOnly: false }]])
@@ -588,7 +589,7 @@ test('owner decision D5 (25 Nov 2026): an open attempt off the student\'s list i
   // A course on the student's list is named by its own row, with no further read.
   f.state.slugReads = []
   f.state.progress = { ...f.state.progress, open: { courseId: 'repository-0', contentKey: 'course-0', deadlineAt: minutesFromNow(20) } }
-  assert.match(continueCard(await f.html()), />Resume exam: COURSE0, 20 min left</)
+  assert.match(continueCard(await f.html()), />Resume your exam: COURSE0, 20 min left</)
   assert.deepEqual(f.state.slugReads, [])
 }))
 

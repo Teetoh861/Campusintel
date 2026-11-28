@@ -98,6 +98,7 @@ export default async function DashboardPage(): Promise<ReactElement> {
     ? FREE_MONTH_COPY.active(formatFreeMonthDay(plan.access.ends_at)) : undefined
   return <>{continuity}<StudentPage band={<StudentIdentity profile={profile} canChange={plan?.access?.source === 'tester'}
     freeUntil={freeUntil} />} workspaceClassName="dashboard-workspace">
+    {await import('@/components/orientation/QuizCard').then(({ QuizCard }) => <QuizCard />)}
     {freeMonth !== null && <FreeMonthCard {...freeMonth} />}
     <AccessNotice entitlement={plan} freeAccessDays={FREE_ACCESS_NOTICE_DAYS} />
     {home?.continuePractice && <ContinueCard next={home.continuePractice} />}
