@@ -15,14 +15,14 @@ import { StartCountdown } from './StartCountdown'
 import { quizButton, quizInput, quizSecondary } from './parts'
 
 const interval = () => HOST_POLL_MS
-type Command = 'lobby'|'start'|'next'|'skip'|'hide'|'end'|'draw'|'collect'|'off'|'prizes'|'staff-add'|'staff-remove'
+type Command = 'lobby'|'start'|'next'|'skip'|'hide'|'end'|'draw'|'collect'|'off'|'prizes'|'staff-add'|'staff-remove'|'reset'
 /** Operator-only controller. Transitions name their round; all authority, times and awards come from SQL. */
-export function OrientationHost({ token }: { token: string }) {
+export function OrientationHost({ token, initial = null }: { token: string; initial?: HostState | null }) {
   const [eventId,setEventId] = useState<string | null>(null)
   const [pending,setPending] = useState(false), [notice,setNotice] = useState(''), [prizesDirty,setPrizesDirty] = useState(false)
   const [origin,setOrigin] = useState(''), [now,setNow] = useState<number | null>(null)
   const lock = useRef(false)
-  const poll = useQuizPoll<HostState>(null,hostStateSchema,'/api/orientation/host' + (eventId ? '?event=' + eventId : ''),interval)
+  const poll = useQuizPoll<HostState>(initial,hostStateSchema,'/api/orientation/host' + (eventId ? '?event=' + eventId : ''),interval)
   const data = poll.data
   useEffect(() => { setOrigin(window.location.origin); const timer = setInterval(() => setNow(performance.now()),200); return () => clearInterval(timer) },[])
   useEffect(() => { setPrizesDirty(false) },[data?.eventId])
@@ -71,6 +71,7 @@ export function OrientationHost({ token }: { token: string }) {
             <button className={quizButton} disabled={disabled || prizesDirty || data.number !== 15 || remaining === null || remaining > 0} onClick={() => { void command('end') }}>End quiz</button>
           </>}
           {data.phase !== 'off' && <button className={quizSecondary} disabled={disabled} onClick={() => { if (window.confirm(data.ties?.needed ? 'The prize draw is still pending. Switch off and cancel the prizes?' : 'Switch off this quiz? Joining and play will stop.')) void command('off') }}>Switch off</button>}
+          {data.kind === 'practice' && data.phase !== 'draft' && <button className={quizSecondary} disabled={disabled} onClick={() => { if (window.confirm('Reset this practice quiz? Everyone who joined, their answers and the results are removed. The questions, prizes and staff stay.')) void command('reset') }}>Reset practice quiz</button>}
         </div>
       </section><HostResults state={data} pending={disabled} command={(action,target) => { void command(action,target) }} /></div><div className="grid gap-6"><HostPrizes key={data.eventId} state={data} pending={disabled} onDirty={setPrizesDirty} save={prizes => command('prizes',undefined,{ prizes })} />
         <HostStaff key={'staff-' + data.eventId} state={data} pending={disabled} add={email => command('staff-add',undefined,{ email })} remove={id => { void command('staff-remove',id) }} />

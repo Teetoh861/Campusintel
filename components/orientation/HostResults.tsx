@@ -4,6 +4,7 @@ import { ChevronDown } from 'lucide-react'
 import type { HostState } from '@/lib/orientation/contract'
 import { quizButton, quizInput, quizSecondary } from './parts'
 
+const LAGOS_TIME = new Intl.DateTimeFormat('en-GB',{ timeZone: 'Africa/Lagos',hour: '2-digit',minute: '2-digit',second: '2-digit',hourCycle: 'h23' })
 /** Operator roster and prize collection; public leaderboards are separately redacted by the database. */
 export function HostResults({ state, pending, command }: { state: HostState; pending: boolean; command: (action: 'hide'|'draw'|'collect', target?: string) => void }) {
   const [search,setSearch] = useState('')
@@ -16,7 +17,7 @@ export function HostResults({ state, pending, command }: { state: HostState; pen
       </div>)}
       <button className={quizButton} disabled={pending} onClick={() => { if (window.confirm('Draw for the tied positions and prizes? This draw can only happen once.')) command('draw') }}>Start draw</button>
     </section>}
-    {state.draw && <p role="status">Draw completed once at {new Date(state.draw.startedAt).toISOString().slice(11,19)} UTC.</p>}
+    {state.draw && <p role="status">Draw completed once at {LAGOS_TIME.format(new Date(state.draw.startedAt))} Lagos time.</p>}
     {Boolean(state.winners?.length) && <section className="student-surface grid gap-4"><h2 className="text-xl font-bold">Winners</h2>
       {state.winners?.map(winner => <div key={winner.playerId} className="grid gap-3 border-t border-student-border pt-4">
         <p className="break-words text-lg font-bold">{winner.position}. {winner.name}</p>

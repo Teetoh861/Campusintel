@@ -73,7 +73,6 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
       <p className="text-xl font-semibold">{data.me.claimCode ? `${data.me.score} correct` : `Position ${data.me.position} · ${data.me.score} correct`}</p>
       {data.drawPending && <p role="status">The host is drawing for the prizes.</p>}
       <Claim me={data.me} /><Leaders rows={data.top} />
-      {data.drawPending && <button className={quizButton} onClick={poll.refresh}>Check prizes</button>}
       <Link className={quizSecondary} href="/dashboard">Dashboard</Link>
     </> : data.phase === 'live' && !q ? <StartCountdown startsAt={data.startsAt} serverNow={data.serverNow} receivedAt={poll.receivedAt} /> : data.phase === 'lobby' || !q ? <>
       <h1 className="text-2xl font-bold">You’re in</h1><p className="break-words text-lg font-semibold">{data.me.name}</p>
