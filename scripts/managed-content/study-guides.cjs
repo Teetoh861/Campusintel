@@ -10,9 +10,12 @@ const { uuidV5 } = require('./source-manifest.cjs')
 const { slugFor } = require('./official-banks.cjs')
 const { blocksToPlain, parseCover, parseTopic, plainInline } = require('./study-guides/parse.cjs')
 const { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING } = require('./study-guides/imports.cjs')
+const { EXAM_LINE: EXAM_LINE_2026, GUIDE_UPDATES } = require('./study-guides/updates.cjs')
 
 const GUIDE_DIR = path.join(__dirname, 'study-guides')
 const SOURCE_DIR = path.join(GUIDE_DIR, 'source')
+// The files a later update replaced (study-guides/updates.cjs), as the guide's import read them.
+const SUPERSEDED_DIR = path.join(GUIDE_DIR, 'superseded')
 const MANIFEST_PATH = path.join(GUIDE_DIR, 'manifest.json')
 const SYSTEM_MIGRATION = '20261112110000_study_guide_notes.sql'
 // The import function with kept items, created overviews and a new course: every guide after the pilot follows it.
@@ -28,8 +31,20 @@ const OVERVIEW_TEXT = { AMS101: EXAM_LINE,
   'ACC-CM203': EXAM_LINE, 'INS-CM201': EXAM_LINE, 'INS-CM203': EXAM_LINE, 'INS-CM205': EXAM_LINE, 'LAG-EHR111': EXAM_LINE,
   'LAG-EHR113': EXAM_LINE, 'LAG-EHR213': EXAM_LINE,
   ACS207: 'Expect objective questions, theory questions (where you define, list and explain) and calculation questions.',
-  'TAX-CM313': 'Be ready for objective questions and theory questions, where you define, explain, give cases and advise on short problems.' }
+  'TAX-CM313': 'Be ready for objective questions and theory questions, where you define, explain, give cases and advise on short problems.',
+  // The home-page pack and Ready Materials batches 3 and 4 (28 Nov 2026) and INS305 (29 Nov): every guide's line about
+  // the exam, her new line but for INS301's and INS303's own.
+  ...Object.fromEntries(['AMS103', 'ECO205', 'EHR101', 'EHR201', 'EHR203', 'EHR205', 'EHR207', 'FIN-CM215', 'FIN-CM217',
+    'INS101', 'LAG-EHR210', 'LAG-FIN203', 'PRM101', 'PRM201', 'PRM203', 'PRM205', 'PRM207', 'PUL-CM201', 'TAX-CM211',
+    'TAX-CM212', 'TAX-CM213', 'SOC101', 'LAG-EHR121', 'INS305'].map(code => [code, EXAM_LINE_2026])),
+  INS301: 'Expect theory questions, where you define, list, explain and distinguish, as well as objective questions and short calculations (risk value, matrix scores, frequency and severity, expected loss).',
+  INS303: 'A final comprehensive exam or project. Be ready for objective questions and theory questions where you define, explain and calculate (average, business interruption, reinsurance shares).' }
 const STUDY_KINDS = ['note', 'theory_question', 'model_answer', 'rubric']
+// Covers that write the course's official title another way (EST, 28 Nov 2026): the course shows the catalogue's title,
+// and the cover's title line is not shown. Each differs only by "and" for "&" or by an apostrophe.
+const COVER_TITLES = { EHR201: 'Human Resource Planning and Administration', EHR203: "Trade Unions and Employers' Associations",
+  INS303: 'Property and Pecuniary Insurance I' }
+const sameTitle = (left, right) => left.replaceAll(' & ', ' and ').replaceAll("'", '') === right.replaceAll(' & ', ' and ').replaceAll("'", '')
 const COURSES_MODULE = path.join(__dirname, '../../lib/data/study-guide-courses.ts')
 // A migration provenance marker, never an Auth account.
 const GUIDE_ACTOR = '00000000-0000-4000-8000-000000000045'
@@ -52,24 +67,40 @@ function sourceDigests(dir = SOURCE_DIR) {
   return files
 }
 
-/** The committed manifest, which must list exactly the committed files with their digests. */
-function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH) {
+/** The committed manifest, which must list exactly the committed files with their digests: the guides' current files and
+ *  the files an update replaced. */
+function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersededDir = SUPERSEDED_DIR) {
   const committed = JSON.parse(fs.readFileSync(manifestPath, 'utf8'))
-  assert.deepEqual(committed, { algorithm: 'sha256', files: sourceDigests(dir) },
+  assert.deepEqual(committed, { algorithm: 'sha256', files: sourceDigests(dir),
+    ...(fs.existsSync(supersededDir) ? { superseded: sourceDigests(supersededDir) } : {}) },
     'study guide sources differ from scripts/managed-content/study-guides/manifest.json')
+  // Every superseded file is one an update names, and it differs from the current file.
+  for (const name of Object.keys(committed.superseded ?? {})) {
+    const [code, file] = name.split('/')
+    assert.ok(GUIDE_UPDATES[code]?.includes(file), `superseded/${name}: no update replaces it`)
+    assert.notEqual(committed.superseded[name], committed.files[name], `superseded/${name}: the same as the current file`)
+  }
   return committed
 }
 
-function readGuide(code) {
+/** A guide file as the guide's import read it: the current file, or the one an update replaced (study-guides/updates.cjs)
+ *  when `imported` and an update names it. */
+function guideFile(code, name, imported) {
+  const replaced = imported && GUIDE_UPDATES[code]?.includes(name)
+  return fs.readFileSync(path.join(replaced ? SUPERSEDED_DIR : SOURCE_DIR, code, name), 'utf8')
+}
+
+/** A guide's cover and topics, as its import read them, or with `imported` false as its current files have them. */
+function readGuide(code, imported = true) {
   const dir = path.join(SOURCE_DIR, code)
   const names = fs.readdirSync(dir).filter(name => /^T[1-9]\d*\.md$/.test(name))
     .sort((a, b) => Number(a.slice(1, -3)) - Number(b.slice(1, -3)))
   const topics = names.map((name, index) => {
-    const topic = parseTopic(fs.readFileSync(path.join(dir, name), 'utf8'), `${code}/${name}`)
+    const topic = parseTopic(guideFile(code, name, imported), `${code}/${name}`)
     assert.equal(topic.number, index + 1, `${code}/${name}: topics are numbered in order`)
     return topic
   })
-  return { cover: parseCover(fs.readFileSync(path.join(dir, 'T0.md'), 'utf8'), `${code}/T0.md`), topics }
+  return { cover: parseCover(guideFile(code, 'T0.md', imported), `${code}/T0.md`), topics }
 }
 
 /** "How you're assessed", with the approved copy changes: the guide is not mentioned. Any other mention of the guide
@@ -104,8 +135,10 @@ function capitalised(spans) {
  *  the given practice topics. */
 function guideTopicPayload(topic, questionId, practice) {
   const mustKnow = capitalised(topic.mustKnow)
+  // A preface (parse.cjs) is shown first under "What you must know".
+  const introMore = [...(topic.preface ?? []), ...(topic.introMore ?? [])]
   return { title: topic.title, body: plainInline(mustKnow), noteType: 'guide_topic', number: topic.number,
-    mustKnow, ...(topic.introMore ? { introMore: topic.introMore } : {}), lessons: topic.lessons,
+    mustKnow, ...(introMore.length ? { introMore } : {}), lessons: topic.lessons,
     recap: topic.recap, ...(questionId === null ? {} : { theory: { itemId: questionId, question: topic.theory.question } }),
     ...(practice.length ? { practice } : {}) }
 }
@@ -213,7 +246,9 @@ function guidePlan(entry, manifest, bankPlans, overviewRevisions) {
     // A course created for its bank, or by this import, has no overview. The import creates one: the course's
     // official title, the guide's line that every topic is examinable as its text, the outcomes, and the rest of how
     // the course is assessed. No description is written.
-    assert.equal(cover.cover[1], `**${course.title}**`, `${entry.code}: the guide names the course by its official title`)
+    const coverTitle = COVER_TITLES[entry.code] ?? course.title
+    assert.ok(sameTitle(coverTitle, course.title), `${entry.code}: the cover's title is the official title written another way`)
+    assert.equal(cover.cover[1], `**${coverTitle}**`, `${entry.code}: the guide names the course by its official title`)
     const text = OVERVIEW_TEXT[entry.code] ?? lists.assessment.find(line => EXAMINABLE_LINES.includes(line))
     assert.ok(text && lists.assessment.filter(line => line === text).length === 1, `${entry.code}: one line to use as the overview text`)
     assert.ok(OVERVIEW_TEXT[entry.code] === undefined || !lists.assessment.some(line => EXAMINABLE_LINES.includes(line)),
@@ -267,13 +302,15 @@ function guideCopyPlans(guides, bankCopies, manifest) {
   const none = Object.fromEntries(STUDY_KINDS.map(kind => [kind, []]))
   const plans = GUIDE_COPIES.map(entry => {
     const source = guides.find(plan => plan.code === entry.copyOf)
-    const course = manifest.courses.find(row => row.contentKey === entry.contentKey)
     const bank = bankCopies.find(plan => plan.code === entry.code)
-    assert.ok(source && course, `${entry.code}: a copy of an imported guide, on a repository course`)
+    // A copy on a new course (ACS213) is on the course its bank copy created; the others are on repository courses.
+    const course = entry.newCourse ? (bank?.shell ? { courseId: bank.courseId, slug: bank.slug } : undefined)
+      : manifest.courses.find(row => row.contentKey === entry.contentKey)
+    assert.ok(source && course, `${entry.code}: a copy of an imported guide, on a repository course or its bank's new course`)
     assert.ok(bank?.copyOf === entry.copyOf && bank.courseId === course.courseId, `${entry.code}: its bank copies ${entry.copyOf} too`)
     assert.ok(entry.migration > OWNER_RULE_MIGRATION && entry.migration > bank.migration, `${entry.code}: after the rule and its bank`)
-    assert.ok(NOTES_RETIRED.includes(entry.contentKey) && !manifest.items.some(item => item.courseId === course.courseId
-      && STUDY_KINDS.slice(1).includes(item.kind)), `${entry.code}: its own notes withdrawn by the rule, and no theory`)
+    assert.ok(entry.newCourse || (NOTES_RETIRED.includes(entry.contentKey) && !manifest.items.some(item => item.courseId === course.courseId
+      && STUDY_KINDS.slice(1).includes(item.kind))), `${entry.code}: its own notes withdrawn by the rule, and no theory`)
     assert.match(entry.migration, /^\d{14}_study_guide_[a-z0-9_]+\.sql$/)
     assert.equal(entry.guide, `study_guide_${entry.code.toLowerCase().replaceAll('-', '_')}`, `${entry.code}: guide name`)
     assert.equal(entry.migration.slice(15, -4), entry.guide, `${entry.code}: migration name`)
@@ -294,12 +331,15 @@ function guideCopyPlans(guides, bankCopies, manifest) {
  *  revision two (official-banks.cjs migrationSql). A topic with one button keeps it unnamed, and one with several names
  *  each, as guidePlan does. Every guide topic is mapped, and every topic of the new bank has a button. `md5` is that of
  *  revision one as PostgreSQL prints it, so the migration refuses a note that is not the guide's. */
-function guideRelink(plan, guides) {
+function guideRelink(plan, guides, earlier = null) {
   const { jsonbMd5 } = require('./owner-rule.cjs')
   const guide = guides.find(entry => entry.courseId === plan.courseId)
   assert.ok(guide && plan.guidePractice, `${plan.code}: a replacement on a study guide course says where the guide's buttons go`)
   assert.deepEqual(Object.keys(plan.guidePractice).map(Number), guide.notes.map(note => note.position),
     `${plan.code}: a mapping for every guide topic`)
+  // After an earlier relink (a revision after a replacement: ENT211, 28 Nov 2026), each note is the revision it published.
+  const relinked = new Map((earlier?.relink.notes ?? []).map(note => [note.itemId, note.payload]))
+  assert.ok(!earlier || relinked.size === guide.notes.length, `${plan.code}: the earlier relink moved every note`)
   const opened = []
   const notes = guide.notes.map(note => {
     const mapped = plan.guidePractice[note.position]
@@ -308,11 +348,17 @@ function guideRelink(plan, guides) {
     assert.equal(new Set(mapped).size, mapped.length, `${plan.code} topic ${note.position}: a bank topic listed twice`)
     opened.push(...mapped)
     const practice = mapped.map(label => ({ topic: label, named: mapped.length > 1 }))
-    return { itemId: note.itemId, position: note.position, md5: jsonbMd5(note.payload), practice,
-      before: note.payload.practice ?? [], payload: { ...note.payload, practice } }
+    const base = relinked.get(note.itemId) ?? note.payload
+    return { itemId: note.itemId, position: note.position, md5: jsonbMd5(base), practice,
+      before: base.practice ?? [], payload: { ...base, practice } }
   })
   assert.deepEqual([...opened].sort(), [...plan.bank.topics].sort(), `${plan.code}: every topic of the new bank has one button`)
-  return { guide: guide.guide, guideActor: GUIDE_ACTOR, notes }
+  if (!earlier) return { guide: guide.guide, guideActor: GUIDE_ACTOR, notes }
+  // Only the notes whose buttons change get a new revision; each is published at the revision after the earlier relink's.
+  const changed = notes.filter(note => JSON.stringify(note.practice) !== JSON.stringify(note.before))
+  assert.ok(changed.length > 0, `${plan.code}: a relink that moves no button`)
+  return { guide: guide.guide, guideActor: GUIDE_ACTOR, notes: changed, from: (earlier.relink.from ?? 1) + 1, earlier,
+    actors: [...(earlier.relink.actors ?? [earlier.actor]), plan.actor] }
 }
 
 /** The import document the migration stores and private.study_guide reads. */
@@ -473,11 +519,17 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
     // A guide imported after the owner content rule has no theory question, so no answer either.
     const t = plan.theory.length
     const own = n + t * 2 + (plan.overview.create ? 1 : 0)
-    // A note whose current revision is a later layer's, left in the history when that layer was rolled back for this test
-    // (a bank replacement's relink), is at revision one in every other way.
-    const pendingNotes = plan.notes.map(note => note.itemId).filter(id => (later.pendingNotes ?? new Map()).has(id))
-    const revisionOne = pendingNotes.length
-      ? `(current_revision = 1 or (id = any (${sqlArray(pendingNotes, 'uuid')}) and current_revision = 2))` : 'current_revision = 1'
+    // An item whose current revision is a later layer's, left in the history when that layer was rolled back for this test
+    // (a bank replacement's or revision's relink of a note, a new home page's overview), is at revision one in every
+    // other way.
+    const pendingNotes = later.pendingNotes ?? new Map()
+    const created = plan.overview.create ? later.pending.get(plan.overview.itemId) : undefined
+    const pendingItems = [...plan.notes.filter(note => pendingNotes.has(note.itemId)).map(note => [note.itemId, pendingNotes.get(note.itemId)]),
+      ...(created === undefined ? [] : [[plan.overview.itemId, created]])]
+    const pendingRevisions = [...new Set(pendingItems.map(([, revision]) => revision))].sort()
+    const revisionOne = pendingRevisions.length ? `(current_revision = 1${pendingRevisions.map(revision => ` or (id = any (${
+      sqlArray(pendingItems.filter(([, other]) => other === revision).map(([id]) => id), 'uuid')}) and current_revision = ${revision})`).join('')})`
+      : 'current_revision = 1'
     const overview = `'${plan.overview.itemId}'::uuid`
     // After the import the course publishes the guide's items and the theory of its own that the import keeps.
     const keptKeys = kind => plan.before[kind].filter(key => !plan.retired[kind].includes(key))
@@ -530,7 +582,7 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
         `  and published_revision = 1 and created_by <> '${GUIDE_ACTOR}'), ${plan.keep.length}, ${label("the course's own theory questions and answers are untouched")});`)
     }
     if (plan.overview.create) {
-      lines.push(`select is(pg_temp.pointers(${overview}), '[1, 1, 1]'::jsonb, ${label('a new overview is published at revision one')});`,
+      lines.push(`select is(pg_temp.pointers(${overview}), '[1, ${created ?? 1}, 1]'::jsonb, ${label('a new overview is published at revision one')});`,
         `select is(pg_temp.payload(${overview}), ${sqlJson(plan.overview.after)},`,
         `  ${label('the overview: the official title, the examinable line as its text, the outcomes and the rest of how the course is assessed')});`,
         `select is((select count(*)::integer from public.managed_content_items where course_id = ${course} and kind = 'course_overview'), 1, ${label('one overview')});`)
@@ -662,7 +714,7 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
         `  ${retiredTheory.length}, ${label('through the publish history')});`)
     }
     if (plan.overview.create) {
-      lines.push(`select is(pg_temp.pointers(${overview}), '[null, 1, 1]'::jsonb, ${label('the overview it created is unpublished and kept')});`)
+      lines.push(`select is(pg_temp.pointers(${overview}), '[null, ${created ?? 1}, 1]'::jsonb, ${label('the overview it created is unpublished and kept')});`)
     } else {
       lines.push(`select is((select published_revision from public.managed_content_items where id = ${overview}), ${plan.overview.beforeRevision},`,
         `  ${label(`the overview publishes its revision ${plan.overview.beforeRevision} again`)});`,
@@ -698,7 +750,7 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
       ...published(afterKeys, 'applied again'),
       `select is((select count(*)::integer from public.managed_content_revisions r join public.managed_content_items i on i.id = r.item_id`,
       `  where i.course_id = ${course} and r.authored_by = '${GUIDE_ACTOR}'), ${n + t * 2 + 1}, ${label('no revision was written twice')});`,
-      `select is(pg_temp.pointers(${overview}), '${plan.overview.create ? '[1, 1, 1]' : `[${plan.overview.beforeRevision + 1}, ${
+      `select is(pg_temp.pointers(${overview}), '${plan.overview.create ? `[1, ${created ?? 1}, 1]` : `[${plan.overview.beforeRevision + 1}, ${
         later.pending.get(plan.overview.itemId) ?? plan.overview.beforeRevision + 1}, ${plan.overview.beforeRevision + 1}]`}'::jsonb,`,
       `  ${label("the guide's overview is published again")});`, '')
   }
@@ -762,4 +814,4 @@ function guidePublished(plans) {
 
 module.exports = { EXAMINABLE_LINES, GUIDE_ACTOR, IMPORTS_MIGRATION, OVERVIEW_TEXT, capitalised, systemMigrationOutput, guideTopicPayload, MANIFEST_PATH, SOURCE_DIR,
   SYSTEM_MIGRATION, assessmentLines, checkManifest, coursesModule, guideCopyPlans, guideDocument, guideOutputs, guidePlan, guidePlans,
-  guidePublished, guideRelink, importsTestSql, jsonbBytes, migrationSql, readGuide, sourceDigests }
+  guidePublished, guideRelink, importsTestSql, jsonbBytes, migrationSql, readGuide, sourceDigests, SUPERSEDED_DIR }

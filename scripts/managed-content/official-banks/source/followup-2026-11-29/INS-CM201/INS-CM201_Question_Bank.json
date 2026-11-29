@@ -1,0 +1,1445 @@
+[
+ {
+  "id": "INS201-001",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "According to Winfield, tortious liability arises from the breach of a duty that is:",
+  "options": {
+   "A": "primarily fixed by law, owed to persons generally, and redressed by unliquidated damages",
+   "B": "owed by a trustee to a beneficiary under the terms of a trust",
+   "C": "fixed by agreement between the parties and owed to the other party only",
+   "D": "fixed by statute, owed to the state, and punished by criminal prosecution"
+  },
+  "answer": "A",
+  "explanation": "Winfield's definition: the duty is primarily fixed by law, owed towards persons generally, and its breach is redressable by an action for unliquidated damages. A duty fixed by agreement is contractual; one owed by a trustee arises under a trust."
+ },
+ {
+  "id": "INS201-002",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "The word \"tort\" comes from the Latin tortus, which means:",
+  "options": {
+   "A": "damage",
+   "B": "twisted or crooked",
+   "C": "duty",
+   "D": "wrong-doer"
+  },
+  "answer": "B",
+  "explanation": "Tortus means twisted or crooked. In French, tort simply means a wrong."
+ },
+ {
+  "id": "INS201-003",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "In the old common law, the action on the case (as opposed to the writ of trespass) was used for harm that was:",
+  "options": {
+   "A": "indirect or consequential",
+   "B": "caused only to land",
+   "C": "caused only by public officers",
+   "D": "direct and forcible"
+  },
+  "answer": "A",
+  "explanation": "The writ of trespass covered direct and forcible harm. The action on the case developed for indirect or consequential harm, and negligence, nuisance and defamation grew out of it."
+ },
+ {
+  "id": "INS201-004",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "In Scott v Shepherd (1773), a lighted squib thrown into a market was thrown on by two others before it exploded in the plaintiff's face. The original thrower was:",
+  "options": {
+   "A": "liable in trespass, as the injury was a direct result of his act",
+   "B": "not liable, because two others intervened before the squib exploded",
+   "C": "liable only in contract, not in trespass or any other tort",
+   "D": "liable only if he had intended to hit the plaintiff himself"
+  },
+  "answer": "A",
+  "explanation": "The court treated the injury as a direct consequence of the first throw, so the thrower was liable in trespass."
+ },
+ {
+  "id": "INS201-005",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "English law received into Nigeria includes the common law, the doctrines of equity and the statutes of general application in force in England on:",
+  "options": {
+   "A": "1 October 1960",
+   "B": "1 January 1914",
+   "C": "1 January 1945",
+   "D": "1 January 1900"
+  },
+  "answer": "D",
+  "explanation": "The reception date for statutes of general application is 1 January 1900. English statutes passed after that date are not statutes of general application in Nigeria."
+ },
+ {
+  "id": "INS201-006",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "Which statement correctly contrasts tort with crime?",
+  "options": {
+   "A": "Tort is proved beyond reasonable doubt; crime on the balance of probabilities",
+   "B": "In tort the victim sues mainly for compensation; in crime the state prosecutes mainly to punish",
+   "C": "In tort the state is always the plaintiff, and the victim only a witness",
+   "D": "The same act can never be both a tort and a crime; the two never overlap"
+  },
+  "answer": "B",
+  "explanation": "Tort is a private civil wrong; the victim sues for compensation and must prove the case on the balance of probabilities. Crime is a public wrong prosecuted by the state, proved beyond reasonable doubt, mainly to punish. The same act (e.g. a punch) can be both."
+ },
+ {
+  "id": "INS201-007",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "A rival school opens near an old school, charges lower fees and draws away its pupils. The old school sues. The maxim that best describes why it fails is:",
+  "options": {
+   "A": "injuria sine damno",
+   "B": "damnum sine injuria",
+   "C": "volenti non fit injuria",
+   "D": "res ipsa loquitur"
+  },
+  "answer": "B",
+  "explanation": "Damnum sine injuria means loss without the infringement of a legal right. Fair competition causes loss but infringes no right; this is the principle of the Gloucester Grammar School case (1410), where a rival school drew pupils away and the old school had to cut its fees."
+ },
+ {
+  "id": "INS201-008",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "Ashby v White (1703), where an elector recovered damages for the wrongful refusal of his vote although his candidate won, illustrates:",
+  "options": {
+   "A": "novus actus interveniens",
+   "B": "injuria sine damno",
+   "C": "ex turpi causa",
+   "D": "damnum sine injuria"
+  },
+  "answer": "B",
+  "explanation": "Injuria sine damno: infringement of a legal right is actionable even without actual loss. The right to vote was infringed, so damages were awarded."
+ },
+ {
+  "id": "INS201-009",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "Bradford Corporation v Pickles (1895) is authority that:",
+  "options": {
+   "A": "malice always makes an otherwise lawful act of a landowner tortious",
+   "B": "a corporation cannot sue in tort for loss of water",
+   "C": "a lawful act is not made a tort merely by a bad motive",
+   "D": "a landowner cannot drain water under his own land"
+  },
+  "answer": "C",
+  "explanation": "Pickles drained water under his own land to force the corporation to buy him out. He had a right to do it, so his motive did not make it a tort: malice is generally irrelevant."
+ },
+ {
+  "id": "INS201-010",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "Which of these torts is actionable per se (without proof of damage)?",
+  "options": {
+   "A": "Negligence",
+   "B": "Trespass to land",
+   "C": "Nuisance",
+   "D": "Slander (generally)"
+  },
+  "answer": "B",
+  "explanation": "All forms of trespass, including trespass to land, are actionable per se. Negligence needs proof of damage; nuisance and slander generally do too."
+ },
+ {
+  "id": "INS201-011",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "Which of the following is NOT a function of the law of tort?",
+  "options": {
+   "A": "Imprisoning the wrongdoer",
+   "B": "Compensating the injured person",
+   "C": "Spreading losses through liability insurance",
+   "D": "Deterring careless conduct"
+  },
+  "answer": "A",
+  "explanation": "Tort aims at compensation, deterrence, vindication of rights, loss distribution (often through insurance), prevention by injunction and appeasement. Imprisonment is a criminal-law punishment."
+ },
+ {
+  "id": "INS201-012",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "In Smith v Baker (1891), a quarry worker knew that stones were swung over his head by a crane and was injured. The defence of volenti non fit injuria:",
+  "options": {
+   "A": "was not raised by the employer at the trial",
+   "B": "succeeded, because he was paid wages for the risk",
+   "C": "succeeded, because he knew of the risk and stayed on at work",
+   "D": "failed, because knowing of a risk is not consenting to it"
+  },
+  "answer": "D",
+  "explanation": "Volenti needs free agreement to run the risk, not just knowledge of it. The worker knew of the danger but did not consent to bear it, so the defence failed."
+ },
+ {
+  "id": "INS201-013",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "A gamekeeper burns heather on a neighbour's land to stop a spreading fire reaching his employer's land. Sued in trespass, his best defence is:",
+  "options": {
+   "A": "necessity",
+   "B": "inevitable accident",
+   "C": "illegality",
+   "D": "contributory negligence"
+  },
+  "answer": "A",
+  "explanation": "Necessity covers reasonable action in a real emergency to prevent greater harm, as in Cope v Sharpe (1912), where burning heather as a firebreak was justified."
+ },
+ {
+  "id": "INS201-014",
+  "topic": "1. Introduction to Tortious Liability",
+  "question": "In Pitts v Hunt (1991), a pillion passenger who encouraged a drunk, unlicensed rider to drive dangerously could not recover because of the defence of:",
+  "options": {
+   "A": "act of God",
+   "B": "necessity",
+   "C": "statutory authority",
+   "D": "ex turpi causa (illegality)"
+  },
+  "answer": "D",
+  "explanation": "Ex turpi causa non oritur actio: no action arises from a wrongful cause. The passenger took part in the dangerous, illegal riding, so his claim was barred."
+ },
+ {
+  "id": "INS201-015",
+  "topic": "2. Trespass to the Person",
+  "question": "In Letang v Cooper (1965), the defendant carelessly drove over the legs of the plaintiff who was sunbathing. The court held that:",
+  "options": {
+   "A": "careless driving is battery",
+   "B": "where injury is unintentional, the only action is negligence",
+   "C": "no action lay because she was on hotel grounds",
+   "D": "she could sue in trespass for any direct injury"
+  },
+  "answer": "B",
+  "explanation": "Letang v Cooper held that intentional, direct injury is trespass, while unintentional injury must be sued for in negligence."
+ },
+ {
+  "id": "INS201-016",
+  "topic": "2. Trespass to the Person",
+  "question": "Fowler v Lanning (1959) decided that in an action for trespass to the person the plaintiff must:",
+  "options": {
+   "A": "prove a contract between himself and the defendant",
+   "B": "prove the defendant was convicted of a criminal offence",
+   "C": "plead and prove the defendant acted intentionally or negligently",
+   "D": "prove only that the defendant shot him, nothing more"
+  },
+  "answer": "C",
+  "explanation": "A bare allegation that the defendant shot the plaintiff was not enough; the plaintiff must plead and prove intention or negligence."
+ },
+ {
+  "id": "INS201-017",
+  "topic": "2. Trespass to the Person",
+  "question": "Assault is best defined as an act that causes the claimant reasonably to apprehend:",
+  "options": {
+   "A": "future harm at some later date, after a delay",
+   "B": "the loss of his property or goods by theft",
+   "C": "damage to his reputation among others",
+   "D": "the immediate infliction of unlawful force on his person"
+  },
+  "answer": "D",
+  "explanation": "Assault is causing reasonable apprehension of immediate unlawful force. A threat of future violence is not assault."
+ },
+ {
+  "id": "INS201-018",
+  "topic": "2. Trespass to the Person",
+  "question": "At a meeting, D advanced towards the chairman with a clenched fist but was stopped by others just before he could reach him. This is the case of:",
+  "options": {
+   "A": "Bird v Jones – false imprisonment",
+   "B": "Tuberville v Savage – no assault",
+   "C": "Stephens v Myers – assault",
+   "D": "Cole v Turner – battery"
+  },
+  "answer": "C",
+  "explanation": "In Stephens v Myers (1830) the defendant was near enough to strike soon, so the chairman's apprehension was reasonable: assault, even though no blow landed."
+ },
+ {
+  "id": "INS201-019",
+  "topic": "2. Trespass to the Person",
+  "question": "D put his hand on his sword and said, \"If it were not assize-time, I would not take such language from you.\" Tuberville v Savage held this was:",
+  "options": {
+   "A": "an assault, because his hand was on his sword",
+   "B": "a battery, because a threat was made with a weapon close at hand",
+   "C": "false imprisonment, as P felt unable to leave",
+   "D": "not an assault, because his words showed he would not strike"
+  },
+  "answer": "D",
+  "explanation": "Words can cancel a threat. Because it was assize-time, the words showed he did not intend to strike, so there was no assault."
+ },
+ {
+  "id": "INS201-020",
+  "topic": "2. Trespass to the Person",
+  "question": "In Thomas v NUM (1986), violent gestures by pickets at miners driven past in vehicles behind a police cordon were held NOT to be assault because:",
+  "options": {
+   "A": "the pickets were exercising lawful authority",
+   "B": "words alone can never be assault",
+   "C": "the miners consented",
+   "D": "the pickets could not carry out the threat immediately"
+  },
+  "answer": "D",
+  "explanation": "Assault needs a reasonable apprehension of immediate force, which requires apparent present ability. Behind a police cordon and in vehicles, the miners faced no immediate force."
+ },
+ {
+  "id": "INS201-021",
+  "topic": "2. Trespass to the Person",
+  "question": "Collins v Wilcock (1984) is authority that:",
+  "options": {
+   "A": "holding a person's arm to detain her without arrest was battery",
+   "B": "a police officer may lawfully grab anyone's arm in order to question them",
+   "C": "battery requires some physical injury to the victim",
+   "D": "only a blow struck in anger can amount to battery"
+  },
+  "answer": "A",
+  "explanation": "The officer's grip to detain the woman for questioning without arrest was battery. People impliedly accept ordinary everyday contacts, but this went beyond them."
+ },
+ {
+  "id": "INS201-022",
+  "topic": "2. Trespass to the Person",
+  "question": "A walks up behind B and slaps him. B never saw it coming. A has committed:",
+  "options": {
+   "A": "assault only",
+   "B": "neither assault nor battery",
+   "C": "battery but not assault",
+   "D": "false imprisonment"
+  },
+  "answer": "C",
+  "explanation": "Battery is the intentional, direct application of force, and it happened. There was no assault because B never apprehended the blow before it landed."
+ },
+ {
+  "id": "INS201-023",
+  "topic": "2. Trespass to the Person",
+  "question": "In Lane v Holloway (1968), a younger man answered a mild blow from an elderly man with a punch causing serious eye injury. Self-defence failed because:",
+  "options": {
+   "A": "self-defence is never a defence to battery",
+   "B": "the elderly man consented",
+   "C": "the younger man was a police officer",
+   "D": "the force used was out of proportion to the threat"
+  },
+  "answer": "D",
+  "explanation": "Self-defence protects only reasonable, proportionate force. A severe punch in answer to a mild blow was excessive, so the younger man was liable."
+ },
+ {
+  "id": "INS201-024",
+  "topic": "2. Trespass to the Person",
+  "question": "In Bird v Jones (1845), the plaintiff was prevented from going forward along part of a bridge but could go back another way. This was:",
+  "options": {
+   "A": "battery",
+   "B": "not false imprisonment, because the restraint was not total",
+   "C": "assault",
+   "D": "false imprisonment, because his liberty to go forward was restricted"
+  },
+  "answer": "B",
+  "explanation": "False imprisonment needs total restraint. Blocking one way while another way is open is only a partial obstruction."
+ },
+ {
+  "id": "INS201-025",
+  "topic": "2. Trespass to the Person",
+  "question": "Meering v Grahame-White Aviation (1919) shows that, in false imprisonment:",
+  "options": {
+   "A": "only a police officer can be liable for it",
+   "B": "the claimant must know at the time that he is detained",
+   "C": "a person can be falsely imprisoned without knowing it",
+   "D": "detention must last at least 24 hours to count"
+  },
+  "answer": "C",
+  "explanation": "The plaintiff was kept in a room watched by works police without knowing it. He was still falsely imprisoned; knowledge is not required (though damages may be lower)."
+ },
+ {
+  "id": "INS201-026",
+  "topic": "2. Trespass to the Person",
+  "question": "A man paid a penny to enter a wharf, then changed his mind and refused to pay the penny charged for leaving. He was held back. In Robinson v Balmain New Ferry Co (1910) this was:",
+  "options": {
+   "A": "not false imprisonment, as the condition for leaving was reasonable",
+   "B": "trespass to the person by the ferry company's staff",
+   "C": "false imprisonment, as he was held back against his will on the wharf",
+   "D": "an assault and battery by the company's employees"
+  },
+  "answer": "A",
+  "explanation": "An occupier may impose a reasonable condition on leaving; the penny charge was reasonable, so there was no false imprisonment."
+ },
+ {
+  "id": "INS201-027",
+  "topic": "2. Trespass to the Person",
+  "question": "As a practical joke, D falsely told P that her husband had been badly injured. P suffered serious nervous shock and illness. The leading case is:",
+  "options": {
+   "A": "Letang v Cooper – D is liable in trespass",
+   "B": "Collins v Wilcock – D is liable in battery",
+   "C": "Bird v Jones – no liability",
+   "D": "Wilkinson v Downton – D is liable"
+  },
+  "answer": "D",
+  "explanation": "Wilkinson v Downton (1897): wilfully doing an act calculated to cause physical harm, including psychiatric illness, is actionable even without direct force. It is not battery because there was no contact."
+ },
+ {
+  "id": "INS201-028",
+  "topic": "2. Trespass to the Person",
+  "question": "Under the narrow modern approach in Rhodes v OPO (2015), the tort of intentional infliction of harm requires all EXCEPT:",
+  "options": {
+   "A": "words or conduct directed at the claimant",
+   "B": "an intention to cause physical harm or severe mental distress",
+   "C": "actual physical harm or recognised psychiatric illness",
+   "D": "direct physical contact with the claimant"
+  },
+  "answer": "D",
+  "explanation": "The three elements are conduct directed at the claimant, intention to cause physical harm or severe mental distress, and actual physical harm or recognised psychiatric illness. Direct contact is not needed; that is battery."
+ },
+ {
+  "id": "INS201-029",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "Trespass to land protects mainly:",
+  "options": {
+   "A": "possession of land",
+   "B": "the value of land",
+   "C": "the right to sell land",
+   "D": "ownership of land"
+  },
+  "answer": "A",
+  "explanation": "Trespass is a wrong to possession. The person in possession (such as a tenant) sues; an owner out of possession must first recover possession."
+ },
+ {
+  "id": "INS201-030",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "D mows grass on P's land, honestly believing the land is his own. In Basely v Clarkson (1681) D was:",
+  "options": {
+   "A": "liable in trespass, because mistake is no defence",
+   "B": "liable in conversion only",
+   "C": "liable only if the grass was damaged",
+   "D": "not liable because of his honest mistake about the boundary"
+  },
+  "answer": "A",
+  "explanation": "Trespass needs only a voluntary, intentional entry; the defendant need not know he is trespassing. Mistake is no defence."
+ },
+ {
+  "id": "INS201-031",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "An advertising sign projecting about eight inches into the airspace over P's shop was held to be trespass in:",
+  "options": {
+   "A": "Holmes v Wilson",
+   "B": "Bernstein v Skyviews",
+   "C": "Hickman v Maisey",
+   "D": "Kelsen v Imperial Tobacco"
+  },
+  "answer": "D",
+  "explanation": "Kelsen v Imperial Tobacco (1957): land includes the airspace above it, so the overhanging sign was trespass."
+ },
+ {
+  "id": "INS201-032",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "In Bernstein v Skyviews (1978), an aircraft flying hundreds of feet above P's land to photograph his house was:",
+  "options": {
+   "A": "not trespass, as airspace rights reach only the height needed for ordinary use",
+   "B": "conversion of the photograph taken of P's house",
+   "C": "an actionable nuisance, because the photos invaded privacy",
+   "D": "trespass, because the owner's land includes all the airspace above it without limit"
+  },
+  "answer": "A",
+  "explanation": "The owner's rights in airspace extend only to the height needed for the ordinary use and enjoyment of the land, so the high overflight was not trespass."
+ },
+ {
+  "id": "INS201-033",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "A journalist walked up and down a highway crossing P's land to spy on racehorse trials. Hickman v Maisey (1900) held this was:",
+  "options": {
+   "A": "no tort, because a highway is open to everyone for any purpose",
+   "B": "trespass, as it went beyond passing, repassing and reasonable incidental use",
+   "C": "nuisance only, not trespass, as he caused no damage",
+   "D": "lawful use of the highway, since he never stepped off it"
+  },
+  "answer": "B",
+  "explanation": "A highway may be used for passing, repassing and reasonable incidental purposes. Using it to spy was an abuse of the right, so it was trespass."
+ },
+ {
+  "id": "INS201-034",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "In the Six Carpenters' Case (1610), carpenters lawfully entered an inn, ate and drank, then refused to pay. They were NOT trespassers ab initio because:",
+  "options": {
+   "A": "they left the inn peacefully as soon as they were asked to go",
+   "B": "the innkeeper had invited them to stay the night as guests",
+   "C": "refusing to pay was non-feasance, not a wrongful positive act",
+   "D": "innkeepers can never sue their customers in trespass at all"
+  },
+  "answer": "C",
+  "explanation": "Trespass ab initio applies only where a person who entered under authority given by law abuses it by a wrongful positive act (misfeasance). A mere failure to pay is non-feasance."
+ },
+ {
+  "id": "INS201-035",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "A highway authority built buttresses on P's land and paid damages; the buttresses were not removed and P sued again. Holmes v Wilson (1839) held:",
+  "options": {
+   "A": "the authority had bought the land by paying damages",
+   "B": "the trespass was continuing, so a fresh action lay",
+   "C": "it was nuisance, not trespass",
+   "D": "P could not sue twice for the same act"
+  },
+  "answer": "B",
+  "explanation": "Leaving something wrongfully on another's land is a continuing trespass; a fresh cause of action arises each day until it is removed."
+ },
+ {
+  "id": "INS201-036",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "Which remedy compensates a claimant for the period during which he was kept out of possession of his land, for example by the rent it would have earned?",
+  "options": {
+   "A": "Nominal damages",
+   "B": "Distress damage feasant",
+   "C": "Mesne profits",
+   "D": "Contemptuous damages"
+  },
+  "answer": "C",
+  "explanation": "Mesne profits are damages for the period of lost possession. Nominal damages merely mark the infringement of a right."
+ },
+ {
+  "id": "INS201-037",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "Which remedy is most suitable to make a defendant remove a fence he has built on the claimant's land?",
+  "options": {
+   "A": "Mandatory injunction",
+   "B": "Distress damage feasant",
+   "C": "Nominal damages",
+   "D": "Contemptuous damages"
+  },
+  "answer": "A",
+  "explanation": "A mandatory injunction orders the defendant to do something, such as remove a structure. It is important for continuing trespass."
+ },
+ {
+  "id": "INS201-038",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "After a man's death, his sister-in-law moved his jewellery to another room for safety; it was stolen from there. In Kirk v Gregory (1876) she was:",
+  "options": {
+   "A": "liable in trespass to goods",
+   "B": "liable in conversion, because she claimed the jewellery",
+   "C": "not liable because she meant well",
+   "D": "liable in detinue"
+  },
+  "answer": "A",
+  "explanation": "Moving the goods was a direct interference with possession, so it was trespass to goods; good intentions are no excuse. She did not claim the jewellery as hers, so it was not conversion."
+ },
+ {
+  "id": "INS201-039",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "A ferryman put P's horses off the boat to make P leave. Fouldes v Willoughby (1841) held this was:",
+  "options": {
+   "A": "no tort at all, as the horses were unharmed",
+   "B": "conversion but not trespass to chattels",
+   "C": "detinue, as the horses were kept from P",
+   "D": "trespass to chattels but not conversion"
+  },
+  "answer": "D",
+  "explanation": "The ferryman interfered with the horses but did not deny P's title to them, so it was not conversion. It was at most trespass to goods."
+ },
+ {
+  "id": "INS201-040",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "A visitor's licence to stay in a house is revoked. He:",
+  "options": {
+   "A": "can never become a trespasser once lawfully admitted",
+   "B": "becomes a tenant at will and may stay until given notice",
+   "C": "becomes a trespasser at once, with no time at all allowed for him to leave",
+   "D": "has a reasonable time to leave, then becomes a trespasser if he stays"
+  },
+  "answer": "D",
+  "explanation": "A bare licence can be revoked; the licensee then has a reasonable time to leave, and if he stays he becomes a trespasser."
+ },
+ {
+  "id": "INS201-041",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "Entick v Carrington (1765), where the King's messengers broke into Entick's house under a general warrant, establishes that:",
+  "options": {
+   "A": "public officials need lawful authority for any interference with property, otherwise they commit trespass",
+   "B": "necessity justifies entry by officials",
+   "C": "a general warrant is always valid",
+   "D": "public officials may enter private property whenever the state's interest requires"
+  },
+  "answer": "A",
+  "explanation": "The entry was trespass because the general warrant was not backed by law. Officials must point to lawful authority; this is the defence of authority and a foundation of the rule of law."
+ },
+ {
+  "id": "INS201-042",
+  "topic": "3. Trespass to Land and Chattel",
+  "question": "Which of these is NOT a defence to trespass to land?",
+  "options": {
+   "A": "Authority of law (lawful authority)",
+   "B": "Licence (permission) to enter",
+   "C": "Necessity to prevent greater harm",
+   "D": "Honest mistake about the boundary"
+  },
+  "answer": "D",
+  "explanation": "Licence, necessity and authority of law are defences. Honest mistake is not, as Basely v Clarkson shows."
+ },
+ {
+  "id": "INS201-043",
+  "topic": "4. Conversion and Detinue",
+  "question": "Conversion is best described as:",
+  "options": {
+   "A": "a direct and wrongful entry onto another person's land",
+   "B": "an intentional dealing seriously inconsistent with the owner's rights",
+   "C": "any touching or moving of another person's goods, however slight or brief",
+   "D": "careless damage to goods while they are in one's care"
+  },
+  "answer": "B",
+  "explanation": "Conversion is an intentional dealing with goods that is seriously inconsistent with the rights of the owner or person entitled to possession – treating them as one's own."
+ },
+ {
+  "id": "INS201-044",
+  "topic": "4. Conversion and Detinue",
+  "question": "The key difference between trespass to chattels and conversion is that:",
+  "options": {
+   "A": "conversion must always be direct, while trespass may be indirect",
+   "B": "trespass to chattels applies only to land and buildings, never to movable goods",
+   "C": "trespass to chattels requires a denial of the owner's title",
+   "D": "conversion denies the claimant's title; trespass interferes with possession"
+  },
+  "answer": "D",
+  "explanation": "Trespass is a direct interference with possession, which can be slight; conversion is a serious dealing that denies the claimant's right or asserts an inconsistent one, and need not be direct."
+ },
+ {
+  "id": "INS201-045",
+  "topic": "4. Conversion and Detinue",
+  "question": "A broker innocently bought cotton from a rogue on behalf of a client, who spun it into yarn. In Hollins v Fowler (1875) the broker was:",
+  "options": {
+   "A": "liable only in negligence",
+   "B": "liable in conversion, because innocence is no defence",
+   "C": "liable only if he knew of the fraud",
+   "D": "not liable, because he acted in good faith"
+  },
+  "answer": "B",
+  "explanation": "Conversion is a tort of strict liability. Dealing with the goods so as to deny the true owners' rights was enough; good faith did not help the broker."
+ },
+ {
+  "id": "INS201-046",
+  "topic": "4. Conversion and Detinue",
+  "question": "Which of these is NOT a way of committing conversion?",
+  "options": {
+   "A": "Wrongfully selling another's goods to a buyer",
+   "B": "Deliberately destroying another person's goods",
+   "C": "Merely moving another's goods without claiming them",
+   "D": "Delivering goods to a person not entitled to receive them"
+  },
+  "answer": "C",
+  "explanation": "Taking, detaining, wrongful delivery, sale, destruction, use and receipt are forms of conversion. Merely moving goods without denying the owner's title is trespass to goods (as in Kirk v Gregory and Fouldes v Willoughby)."
+ },
+ {
+  "id": "INS201-047",
+  "topic": "4. Conversion and Detinue",
+  "question": "To sue in conversion, the claimant must have had at the time:",
+  "options": {
+   "A": "insurance cover on the goods in his own name",
+   "B": "full legal ownership of the goods, and nothing less than that",
+   "C": "a contract with the defendant covering the goods",
+   "D": "possession or the immediate right to possess the goods"
+  },
+  "answer": "D",
+  "explanation": "Title to sue in conversion is possession or the immediate right to possession. An owner who has hired goods out for a fixed term cannot sue during the term; the hirer can."
+ },
+ {
+  "id": "INS201-048",
+  "topic": "4. Conversion and Detinue",
+  "question": "A garage holds a car and, when the owner demands it, replies, \"I will release it once I have checked you are the owner.\" This is:",
+  "options": {
+   "A": "conversion by unlawful detention of the owner's car",
+   "B": "detinue, as the car was kept after demand",
+   "C": "a reasonable qualified refusal, not conversion",
+   "D": "trespass to the car, as the garage kept it"
+  },
+  "answer": "C",
+  "explanation": "A reasonable, qualified refusal while checking title is not conversion or detinue. An unconditional refusal after demand would be."
+ },
+ {
+  "id": "INS201-049",
+  "topic": "4. Conversion and Detinue",
+  "question": "Which of the following can NOT be the subject of conversion?",
+  "options": {
+   "A": "A plot of land",
+   "B": "A document of title",
+   "C": "A car",
+   "D": "A cheque"
+  },
+  "answer": "A",
+  "explanation": "Conversion applies to movable, tangible property, including cheques and documents of title. Land cannot be converted."
+ },
+ {
+  "id": "INS201-050",
+  "topic": "4. Conversion and Detinue",
+  "question": "The essence (gist) of detinue is:",
+  "options": {
+   "A": "an unlawful entry onto another's land",
+   "B": "careless damage to goods held for another",
+   "C": "wrongful detention of goods after demand and refusal",
+   "D": "denial of the claimant's title by selling the goods to another"
+  },
+  "answer": "C",
+  "explanation": "Detinue is the wrongful retention of goods of a person entitled to immediate possession, after demand and refusal. The gist is the failure to return."
+ },
+ {
+  "id": "INS201-051",
+  "topic": "4. Conversion and Detinue",
+  "question": "Which statement about detinue is correct?",
+  "options": {
+   "A": "It is a crime under the Criminal Code, not a tort",
+   "B": "It was abolished in England in 1977 but remains a separate tort in Nigeria",
+   "C": "It was abolished in Nigeria by the Torts (Interference with Goods) Act 1977",
+   "D": "It applies only to land, never to goods or chattels"
+  },
+  "answer": "B",
+  "explanation": "The 1977 Act abolished detinue in England. It is an English statute that does not apply in Nigeria, so detinue survives as a separate tort here."
+ },
+ {
+  "id": "INS201-052",
+  "topic": "4. Conversion and Detinue",
+  "question": "Damages in detinue are generally assessed at:",
+  "options": {
+   "A": "the date the claim was filed",
+   "B": "the date of judgment",
+   "C": "the date of the contract",
+   "D": "the date of the original taking"
+  },
+  "answer": "B",
+  "explanation": "Detinue is a continuing wrong, so damages are assessed at the date of judgment. Conversion damages are usually assessed at the date of conversion."
+ },
+ {
+  "id": "INS201-053",
+  "topic": "4. Conversion and Detinue",
+  "question": "Which of these is NOT one of the forms of judgment in detinue set out in General and Finance Facilities v Cooks Cars (1963)?",
+  "options": {
+   "A": "Return of the chattel or recovery of its value, and damages for detention",
+   "B": "Value of the chattel and damages for its detention",
+   "C": "Return of the chattel and damages for detention",
+   "D": "Imprisonment of the defendant until the chattel is returned"
+  },
+  "answer": "D",
+  "explanation": "The three forms are: value plus damages for detention; return or value plus damages for detention; return plus damages for detention. Imprisonment is not a tort remedy."
+ },
+ {
+  "id": "INS201-054",
+  "topic": "4. Conversion and Detinue",
+  "question": "A mechanic who has repaired a car refuses to release it until the repair bill is paid. Sued in detinue, his best defence is:",
+  "options": {
+   "A": "volenti non fit injuria",
+   "B": "necessity",
+   "C": "contributory negligence",
+   "D": "lien"
+  },
+  "answer": "D",
+  "explanation": "A lien is a right to retain goods until payment. An unpaid repairer's refusal to return the car is lawful while the bill remains unpaid."
+ },
+ {
+  "id": "INS201-055",
+  "topic": "4. Conversion and Detinue",
+  "question": "A dealer innocently buys a stolen car and sells it on. The true owner sues in conversion. The dealer's argument that he did not know the car was stolen:",
+  "options": {
+   "A": "is a complete defence, as he acted honestly and paid a fair price",
+   "B": "turns the claim into one for detinue only, not conversion",
+   "C": "is no defence, as conversion is a tort of strict liability",
+   "D": "reduces the damages he must pay by half"
+  },
+  "answer": "C",
+  "explanation": "Innocence or mistake is no defence to conversion, as Hollins v Fowler shows. The dealer may seek recovery from whoever sold him the car."
+ },
+ {
+  "id": "INS201-056",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "Which of these is NOT an element the claimant must prove in negligence?",
+  "options": {
+   "A": "Breach of that duty",
+   "B": "A duty of care owed by the defendant",
+   "C": "Damage caused by the breach that is not too remote",
+   "D": "That the defendant intended to cause harm"
+  },
+  "answer": "D",
+  "explanation": "Negligence requires duty, breach, causation and damage that is not too remote. Intention is not needed; intentional harm belongs to torts such as trespass."
+ },
+ {
+  "id": "INS201-057",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "\"The omission to do something which a reasonable man, guided upon those considerations which ordinarily regulate the conduct of human affairs, would do...\" This definition of negligence comes from:",
+  "options": {
+   "A": "Bolam v Friern HMC",
+   "B": "Caparo v Dickman",
+   "C": "Donoghue v Stevenson",
+   "D": "Blyth v Birmingham Waterworks"
+  },
+  "answer": "D",
+  "explanation": "Alderson B gave this classic reasonable-man definition in Blyth v Birmingham Waterworks (1856)."
+ },
+ {
+  "id": "INS201-058",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "Lord Atkin's \"neighbour\" in Donoghue v Stevenson is:",
+  "options": {
+   "A": "any member of the public anywhere who might be harmed in any way",
+   "B": "only a person who has a contract with me for goods or services",
+   "C": "one so closely and directly affected by my act that I ought to contemplate him",
+   "D": "anyone living next door to the defendant or on the same street"
+  },
+  "answer": "C",
+  "explanation": "Neighbours are persons so closely and directly affected by my act that I ought reasonably to have them in contemplation when acting. It is a test of reasonable foresight and proximity, not geography."
+ },
+ {
+  "id": "INS201-059",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "Why was Mrs Donoghue able to sue the manufacturer even though her friend bought the ginger beer?",
+  "options": {
+   "A": "Because a duty of care in tort does not depend on a contract",
+   "B": "Because the café owner was acting as the manufacturer's agent in the sale",
+   "C": "Because she paid for the bottle later",
+   "D": "Because she had an implied contract with the café"
+  },
+  "answer": "A",
+  "explanation": "The House of Lords held that the manufacturer owed a duty in tort to the ultimate consumer, independent of any contract. Privity of contract was no bar."
+ },
+ {
+  "id": "INS201-060",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "The fact that the ginger beer bottle in Donoghue v Stevenson was opaque was important because it showed:",
+  "options": {
+   "A": "the café owner was negligent",
+   "B": "there was no reasonable possibility of intermediate examination",
+   "C": "the snail was harmless",
+   "D": "the manufacturer had a contract with the consumer"
+  },
+  "answer": "B",
+  "explanation": "The manufacturer's duty applies where products reach the consumer in the form they left him, with no reasonable possibility of intermediate examination. The snail could not be seen through the opaque bottle."
+ },
+ {
+  "id": "INS201-061",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "In Nigerian Bottling Co Ltd v Ngonadi (1985), the Supreme Court of Nigeria upheld liability in negligence for:",
+  "options": {
+   "A": "the explosion of a kerosene refrigerator that burnt the buyer",
+   "B": "a snail found in a bottle of its soft drink by a buyer",
+   "C": "a road crash caused by one of the company's own delivery drivers",
+   "D": "a false credit reference given negligently by a bank"
+  },
+  "answer": "A",
+  "explanation": "The company that sold and serviced a kerosene refrigerator was held negligent when it exploded and burnt the buyer, a beer-parlour operator. The court referred to Lord Atkin's neighbour principle."
+ },
+ {
+  "id": "INS201-062",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "The three-stage test for a duty of care in Caparo v Dickman (1990) requires:",
+  "options": {
+   "A": "proximity and public policy only, with no foreseeability",
+   "B": "breach, causation and remoteness of the damage suffered",
+   "C": "foreseeability, proximity, and that a duty is fair, just and reasonable",
+   "D": "offer, acceptance, consideration and an intention to create legal relations"
+  },
+  "answer": "C",
+  "explanation": "Caparo asks whether damage was reasonably foreseeable, whether there was proximity, and whether it is fair, just and reasonable to impose a duty."
+ },
+ {
+  "id": "INS201-063",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "The two-stage test in Anns v Merton LBC (1978) was later:",
+  "options": {
+   "A": "overruled by Murphy v Brentwood DC (1991)",
+   "B": "approved by Caparo",
+   "C": "applied in Donoghue v Stevenson",
+   "D": "adopted in Robinson (2018)"
+  },
+  "answer": "A",
+  "explanation": "Anns widened liability too far and was overruled by Murphy v Brentwood DC in 1991."
+ },
+ {
+  "id": "INS201-064",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "In Caparo v Dickman, auditors owed no duty to an investor who bought shares relying on the audited accounts because:",
+  "options": {
+   "A": "the investor was contributorily negligent in relying on them",
+   "B": "auditors never owe a duty of care to anyone at all outside their own firm",
+   "C": "the audited accounts turned out to be entirely accurate",
+   "D": "the audit served shareholders as a body, not people deciding to invest"
+  },
+  "answer": "D",
+  "explanation": "The statutory audit served shareholders as a body in controlling the company, not individuals deciding to invest, so there was no sufficient proximity and no duty."
+ },
+ {
+  "id": "INS201-065",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "A learner driver on her third lesson hits a lamp post and injures her instructor. Following Nettleship v Weston (1971), her standard of care is:",
+  "options": {
+   "A": "that of a reasonably competent, experienced driver",
+   "B": "that of a reasonable learner",
+   "C": "the best she personally could do",
+   "D": "lower, because the instructor knew she was a learner"
+  },
+  "answer": "A",
+  "explanation": "The standard is objective. A learner driver must meet the standard of a reasonably competent driver; inexperience is no excuse."
+ },
+ {
+  "id": "INS201-066",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "A cricket ball was hit out of the ground about six times in 30 years and struck a passer-by. Bolton v Stone (1951) held there was no breach because:",
+  "options": {
+   "A": "cricket is socially useful and must not be stopped",
+   "B": "the risk of harm was very small, so it was reasonable to ignore it",
+   "C": "the passer-by consented to the risk by walking there",
+   "D": "the club had taken out insurance covering any injury to passers-by"
+  },
+  "answer": "B",
+  "explanation": "The likelihood of harm is a key factor; where the risk is very small, a reasonable person may disregard it."
+ },
+ {
+  "id": "INS201-067",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "Paris v Stepney BC (1951), where an employer was liable for not giving goggles to a worker known to have one good eye, illustrates which factor?",
+  "options": {
+   "A": "Seriousness of the possible harm",
+   "B": "Social utility",
+   "C": "Cost of precautions",
+   "D": "Knowledge at the time"
+  },
+  "answer": "A",
+  "explanation": "The risk of injury was the same for all workers, but for a one-eyed worker the harm (total blindness) was far more serious, so more care was required."
+ },
+ {
+  "id": "INS201-068",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "A doctor is NOT negligent if he acted in accordance with a practice accepted as proper by a responsible body of medical men skilled in that art. This is the test in:",
+  "options": {
+   "A": "Hedley Byrne v Heller",
+   "B": "Barnett v Chelsea & Kensington HMC",
+   "C": "Roe v Minister of Health",
+   "D": "Bolam v Friern Hospital Management Committee"
+  },
+  "answer": "D",
+  "explanation": "That is the Bolam test (1957). Bolitho (1998) adds that the professional opinion must withstand logical analysis."
+ },
+ {
+  "id": "INS201-069",
+  "topic": "5. Negligence – Duty and Standard of Care",
+  "question": "Hedley Byrne v Heller (1964) established that:",
+  "options": {
+   "A": "banks are always liable for careless credit references they give to anyone",
+   "B": "there can never be liability in tort for careless words alone",
+   "C": "disclaimers of responsibility are always void and of no effect",
+   "D": "a duty of care for statements can arise from a special relationship"
+  },
+  "answer": "D",
+  "explanation": "Where the maker of a statement has special skill, knows the other will reasonably rely on it and assumes responsibility, a duty arises. The bank escaped because its reference was given 'without responsibility'."
+ },
+ {
+  "id": "INS201-070",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "In Barnett v Chelsea & Kensington HMC (1969), a doctor failed to examine a night-watchman who later died of arsenic poisoning. The hospital was NOT liable because:",
+  "options": {
+   "A": "the man would have died anyway, so the breach did not cause death",
+   "B": "it owed no duty of care to people who came to casualty",
+   "C": "the doctor did not breach his duty of care by sending him home untreated",
+   "D": "the man consented to the risk by leaving the hospital"
+  },
+  "answer": "A",
+  "explanation": "Applying the but-for test, the evidence showed the man would have died anyway. There was breach and damage, but no causal link."
+ },
+ {
+  "id": "INS201-071",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "The \"but for\" test is a test of:",
+  "options": {
+   "A": "remoteness of damage",
+   "B": "factual causation",
+   "C": "standard of care",
+   "D": "duty of care"
+  },
+  "answer": "B",
+  "explanation": "The but-for test asks whether the damage would have happened but for the defendant's breach; it is the test for factual causation."
+ },
+ {
+  "id": "INS201-072",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "In Bonnington Castings v Wardlaw (1956), a worker's lung disease came from dust from two sources, only one due to the employer's breach. The employer was liable because:",
+  "options": {
+   "A": "res ipsa loquitur applied, so no proof was needed",
+   "B": "the worker was a primary victim of the accident",
+   "C": "the 'guilty' dust materially contributed to the disease",
+   "D": "it was responsible for all of the dust from both sources"
+  },
+  "answer": "C",
+  "explanation": "Where several factors combine, it is enough that the defendant's breach materially contributed to the harm."
+ },
+ {
+  "id": "INS201-073",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "With a leg weakened by the defendants' negligence, the claimant went down a steep staircase with no handrail, alone, and fell. McKew v Holland & Hannen & Cubitts (1969) held:",
+  "options": {
+   "A": "the owner of the stairs was solely liable for the fall",
+   "B": "res ipsa loquitur applied to the fall on the stairs",
+   "C": "the claimant's unreasonable conduct broke the chain of causation",
+   "D": "the defendants were liable for the second injury as well as the first"
+  },
+  "answer": "C",
+  "explanation": "The claimant's own unreasonable act was a novus actus interveniens, so the defendants were not liable for the second injury."
+ },
+ {
+  "id": "INS201-074",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "Res ipsa loquitur means:",
+  "options": {
+   "A": "from the beginning",
+   "B": "the thing speaks for itself",
+   "C": "let the buyer beware",
+   "D": "no wrong is done to one who consents"
+  },
+  "answer": "B",
+  "explanation": "Res ipsa loquitur means 'the thing speaks for itself'. It lets the court infer negligence from the accident itself."
+ },
+ {
+  "id": "INS201-075",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "Which of the following is NOT a condition for relying on res ipsa loquitur?",
+  "options": {
+   "A": "The cause of the accident is unknown",
+   "B": "The accident would not ordinarily happen without negligence",
+   "C": "The defendant has admitted negligence",
+   "D": "The thing was under the management or control of the defendant"
+  },
+  "answer": "C",
+  "explanation": "The conditions are the defendant's control, an accident that does not ordinarily happen without negligence, and an unknown cause. If negligence is admitted, the doctrine is not needed."
+ },
+ {
+  "id": "INS201-076",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "Bags of sugar fell from a crane on the defendants' premises onto the plaintiff. This is the leading statement of res ipsa loquitur in:",
+  "options": {
+   "A": "Donoghue (or M'Alister) v Stevenson",
+   "B": "Scott v London & St Katherine Docks Co",
+   "C": "Byrne v Boadle",
+   "D": "Bolton v Stone"
+  },
+  "answer": "B",
+  "explanation": "Scott v London & St Katherine Docks (1865), where Erle CJ stated the rule. Byrne v Boadle (1863) involved a barrel of flour falling from a warehouse window."
+ },
+ {
+  "id": "INS201-077",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "Once res ipsa loquitur applies, the effect is that:",
+  "options": {
+   "A": "negligence may be inferred unless the defendant gives a reasonable explanation",
+   "B": "the case is dismissed for lack of direct evidence of negligence",
+   "C": "the claimant must prove exactly how the accident happened",
+   "D": "the claimant wins automatically, whatever the defendant shows"
+  },
+  "answer": "A",
+  "explanation": "It raises an inference of negligence. The defendant must show how the accident could have happened without his negligence, or that he took reasonable care."
+ },
+ {
+  "id": "INS201-078",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "A man in a car crash suffered no physical injury, but the crash revived his chronic fatigue syndrome. Page v Smith (1996) held that he:",
+  "options": {
+   "A": "was volenti",
+   "B": "was a secondary victim who failed the Alcock tests",
+   "C": "could recover as a primary victim, because physical injury was foreseeable",
+   "D": "could not recover, because psychiatric injury was not foreseeable on its own"
+  },
+  "answer": "C",
+  "explanation": "For a primary victim, if physical injury was foreseeable, the defendant is liable for psychiatric injury even if that kind of injury was not foreseeable."
+ },
+ {
+  "id": "INS201-079",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "Which of these is NOT one of the Alcock control mechanisms for a secondary victim?",
+  "options": {
+   "A": "A close tie of love and affection with the person in danger",
+   "B": "Hearing about the accident in a news report",
+   "C": "Proximity in time and space to the accident or its immediate aftermath",
+   "D": "Perception of the event by the claimant's own unaided senses"
+  },
+  "answer": "B",
+  "explanation": "The secondary victim must have a close tie, proximity to the event or its immediate aftermath, and perceive it by his own unaided senses (with a shock-induced recognised illness). Learning of it from the news or television does not qualify."
+ },
+ {
+  "id": "INS201-080",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "A mother arrived at the hospital about two hours after a road accident and saw her injured family before they had been cleaned up. In McLoughlin v O'Brian (1983) she:",
+  "options": {
+   "A": "recovered as a primary victim",
+   "B": "failed, because she was only told of the accident",
+   "C": "recovered, because she came upon the immediate aftermath",
+   "D": "failed, because she was not at the scene"
+  },
+  "answer": "C",
+  "explanation": "Seeing the family in that state at the hospital, soon after the accident, was the immediate aftermath, so she recovered as a secondary victim."
+ },
+ {
+  "id": "INS201-081",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "Police officers who helped at the Hillsborough disaster claimed for psychiatric injury. White v Chief Constable of South Yorkshire (1999) held that they:",
+  "options": {
+   "A": "were volenti",
+   "B": "were primary victims simply because they acted as rescuers at the scene",
+   "C": "were not primary victims, as they were not in physical danger",
+   "D": "recovered as employees in every case"
+  },
+  "answer": "C",
+  "explanation": "Being a rescuer or employee does not by itself make one a primary victim; the officers were not exposed to physical danger."
+ },
+ {
+  "id": "INS201-082",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "A police officer was injured stopping runaway horses that the defendant's servant had left unattended in a crowded street. In Haynes v Harwood (1935), the defence of volenti:",
+  "options": {
+   "A": "succeeded, because as a police officer he was paid to take such risks on duty",
+   "B": "failed, as a rescuer acting under a duty does not freely accept the risk",
+   "C": "was replaced by a 50% reduction for contributory negligence",
+   "D": "succeeded, because he freely chose to step in and act"
+  },
+  "answer": "B",
+  "explanation": "A rescuer acting under a legal or moral duty does not freely consent, and his act is a foreseeable response that does not break the chain of causation."
+ },
+ {
+  "id": "INS201-083",
+  "topic": "6. Proof of Negligence and Nervous Shock",
+  "question": "In Dann v Hamilton (1939), a passenger accepted a lift from a driver she knew had been drinking. The volenti defence:",
+  "options": {
+   "A": "failed, because the driver was not so drunk as to be like an unexploded bomb",
+   "B": "was irrelevant, as volenti never applies to passengers",
+   "C": "succeeded, because she knew he had been drinking heavily",
+   "D": "succeeded, because she was a trespasser in the driver's car"
+  },
+  "answer": "A",
+  "explanation": "Knowing the driver had been drinking was not enough; he was not so drunk that she could be said to have agreed to run the risk."
+ },
+ {
+  "id": "INS201-084",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "Damages are assessed at ₦4,000,000. The court finds the claimant 30% responsible for his own damage. How much does he recover?",
+  "options": {
+   "A": "₦1,600,000",
+   "B": "₦2,800,000",
+   "C": "₦1,200,000",
+   "D": "₦4,000,000"
+  },
+  "answer": "B",
+  "explanation": "Apportionment reduces damages by the claimant's share of responsibility: ₦4,000,000 × (100% − 30%) = ₦4,000,000 × 70% = ₦2,800,000. ₦1,200,000 is the amount deducted, not the amount recovered."
+ },
+ {
+  "id": "INS201-085",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "A passenger's damages are assessed at ₦2,000,000. He wore no seat belt, and a belt would have prevented his injuries altogether. Using the Froom v Butcher guideline, he recovers:",
+  "options": {
+   "A": "₦1,500,000",
+   "B": "₦1,700,000",
+   "C": "₦1,000,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "A",
+  "explanation": "Froom v Butcher: reduce by 25% where a seat belt would have prevented the injuries altogether. ₦2,000,000 × 75% = ₦1,500,000. The 15% reduction applies where injuries would only have been less severe."
+ },
+ {
+  "id": "INS201-086",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "Under the Froom v Butcher guidelines, if wearing a seat belt would have made NO difference to the injuries, the reduction is:",
+  "options": {
+   "A": "nil",
+   "B": "50%",
+   "C": "15%",
+   "D": "25%"
+  },
+  "answer": "A",
+  "explanation": "No reduction is made where the seat belt would have made no difference, because the failure did not contribute to the damage. 25% applies where injuries would have been prevented; 15% where they would have been less severe."
+ },
+ {
+  "id": "INS201-087",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "In Nigeria, apportionment of damages for contributory negligence applies by virtue of:",
+  "options": {
+   "A": "the English Law Reform (Contributory Negligence) Act 1945 as a statute of general application",
+   "B": "state legislation, such as the Law Reform (Torts) Law of Lagos State",
+   "C": "the Constitution only",
+   "D": "no law; it is a complete defence in Nigeria"
+  },
+  "answer": "B",
+  "explanation": "The English 1945 Act came after 1 January 1900, so it is not a statute of general application in Nigeria. Apportionment comes from state laws such as the Lagos Law Reform (Torts) Law."
+ },
+ {
+  "id": "INS201-088",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "A 13-year-old girl crossed the road when a lorry driver beckoned her on and was hit by another vehicle. In Gough v Thorne (1966) she was:",
+  "options": {
+   "A": "liable to the lorry driver, who had only tried to help",
+   "B": "volenti, having freely accepted the risk of crossing",
+   "C": "not contributorily negligent, judged by the standard of her age",
+   "D": "contributorily negligent, with her damages reduced by 50%"
+  },
+  "answer": "C",
+  "explanation": "Children are judged by the standard of a child of the same age. A 13-year-old could not be expected to check further when beckoned across."
+ },
+ {
+  "id": "INS201-089",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "A coach passenger, reasonably fearing the coach would overturn, jumped off and broke his leg. Jones v Boyce (1816) held that he:",
+  "options": {
+   "A": "was contributorily negligent, so his damages were reduced accordingly",
+   "B": "broke the chain of causation by choosing to jump off",
+   "C": "recovered in full, as he acted reasonably in an emergency",
+   "D": "was volenti, having chosen to jump of his own accord"
+  },
+  "answer": "C",
+  "explanation": "A person who reacts reasonably in an emergency created by the defendant is not contributorily negligent, even if in hindsight the choice was wrong."
+ },
+ {
+  "id": "INS201-090",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "Rookes v Barnard (1964) limits exemplary damages to three categories. Which of these is NOT one of them?",
+  "options": {
+   "A": "Cases where statute expressly authorises them",
+   "B": "Any case where the claimant suffered severe injury",
+   "C": "Oppressive, arbitrary or unconstitutional action by servants of the government",
+   "D": "Conduct calculated to make a profit exceeding the compensation payable"
+  },
+  "answer": "B",
+  "explanation": "The three categories are oppressive government action, conduct calculated to make a profit, and statutory authorisation. Severe injury is met by compensatory damages."
+ },
+ {
+  "id": "INS201-091",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "Medical bills and lost wages up to the date of trial, which must be specifically pleaded and strictly proved, are:",
+  "options": {
+   "A": "general damages",
+   "B": "nominal damages",
+   "C": "special damages",
+   "D": "exemplary damages"
+  },
+  "answer": "C",
+  "explanation": "Special damages are quantifiable losses up to trial and must be specifically pleaded and strictly proved. General damages (e.g. pain and suffering) are presumed by law."
+ },
+ {
+  "id": "INS201-092",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "A claimant proves special damages of ₦1,000,000 and is awarded general damages of ₦1,500,000. He is 20% contributorily negligent. He recovers:",
+  "options": {
+   "A": "₦800,000",
+   "B": "₦2,000,000",
+   "C": "₦2,500,000",
+   "D": "₦1,500,000"
+  },
+  "answer": "B",
+  "explanation": "Total damages = ₦1,000,000 + ₦1,500,000 = ₦2,500,000. Reduce by 20%: ₦2,500,000 × 80% = ₦2,000,000. The reduction applies to the whole award, not only to special damages."
+ },
+ {
+  "id": "INS201-093",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "Oil spilled into Sydney Harbour drifted to a wharf where welding was going on and unexpectedly caught fire. The Wagon Mound (No 1) (1961) held that the defendants were:",
+  "options": {
+   "A": "liable for all direct consequences, as in Re Polemis",
+   "B": "not liable, as fire was not a reasonably foreseeable kind of damage",
+   "C": "liable because of the eggshell skull rule applied to damage to property",
+   "D": "liable under res ipsa loquitur, as oil should not spill"
+  },
+  "answer": "B",
+  "explanation": "The Wagon Mound (No 1) replaced the direct-consequences test of Re Polemis with reasonable foreseeability of the kind of damage. Fire was not foreseeable, so there was no liability for it."
+ },
+ {
+  "id": "INS201-094",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "Boys took a paraffin lamp left by workmen into an open manhole; it caused an unexpected explosion and one boy was burnt. Hughes v Lord Advocate (1963) held the defendants:",
+  "options": {
+   "A": "not liable, because the boys were trespassers",
+   "B": "not liable, because the explosion itself was not reasonably foreseeable",
+   "C": "liable only under the old Re Polemis direct test",
+   "D": "liable, as burns were foreseeable even if the manner was not"
+  },
+  "answer": "D",
+  "explanation": "The kind of harm (burns) was foreseeable. The precise manner (an explosion) need not be foreseen."
+ },
+ {
+  "id": "INS201-095",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "A worker's lip was burnt by molten metal; the burn triggered cancer because of a pre-existing condition, and he died. In Smith v Leech Brain (1962), the employer was liable for the death because of:",
+  "options": {
+   "A": "contributory negligence on the part of the injured worker himself",
+   "B": "the direct-consequences rule in Re Polemis",
+   "C": "res ipsa loquitur (the thing speaks for itself)",
+   "D": "the eggshell skull rule (taking the victim as found)"
+  },
+  "answer": "D",
+  "explanation": "A burn was foreseeable; under the eggshell skull rule the defendant is liable for the full extent of harm, even if unusually severe because of the victim's condition."
+ },
+ {
+  "id": "INS201-096",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "A claimant whose shop was damaged leaves his stock outside to rot for weeks, then claims for it. The defendant should argue:",
+  "options": {
+   "A": "trespass ab initio",
+   "B": "volenti non fit injuria",
+   "C": "failure to mitigate loss",
+   "D": "res ipsa loquitur"
+  },
+  "answer": "C",
+  "explanation": "A claimant must take reasonable steps to minimise loss and cannot recover loss he could reasonably have avoided. The defendant bears the burden of proving the failure."
+ },
+ {
+  "id": "INS201-097",
+  "topic": "7. Contributory Negligence and Damages",
+  "question": "D negligently injured C's leg. Later, robbers shot C in the same leg and it was amputated. In Baker v Willoughby (1970), D was:",
+  "options": {
+   "A": "still liable for the original disability",
+   "B": "liable only for nominal damages",
+   "C": "liable for the amputation and its consequences as well",
+   "D": "no longer liable after the shooting"
+  },
+  "answer": "A",
+  "explanation": "The first defendant remained liable for the original disability as if the second injury had not happened. Contrast Jobling v Associated Dairies, where a supervening natural illness cut damages."
+ },
+ {
+  "id": "INS201-098",
+  "topic": "8. Occupier's Liability",
+  "question": "In Wheat v E Lacon & Co (1966), both the brewery that owned a pub and the manager living in it were held to be occupiers because:",
+  "options": {
+   "A": "the manager paid rent",
+   "B": "only the person living there can be an occupier",
+   "C": "the brewery was the owner",
+   "D": "both had a sufficient degree of control over the premises"
+  },
+  "answer": "D",
+  "explanation": "An occupier is a person with sufficient control; there can be more than one. Ownership alone is not the test."
+ },
+ {
+  "id": "INS201-099",
+  "topic": "8. Occupier's Liability",
+  "question": "For the purposes of occupiers' liability, \"premises\" includes:",
+  "options": {
+   "A": "only the occupier's home and the garden around it",
+   "B": "only land, not the buildings or structures on it",
+   "C": "land, buildings and fixed or movable structures such as ships",
+   "D": "only permanent buildings, not open land, vehicles or other structures"
+  },
+  "answer": "C",
+  "explanation": "Premises cover land, buildings and fixed or movable structures such as ships, vehicles, aircraft, scaffolding and ladders."
+ },
+ {
+  "id": "INS201-100",
+  "topic": "8. Occupier's Liability",
+  "question": "A gas fitter came to test burners at a sugar refinery and fell through an unfenced shaft. In Indermaur v Dames (1866) the occupier was liable because:",
+  "options": {
+   "A": "the fitter was a trespasser injured by a reckless occupier",
+   "B": "occupiers are strictly liable for every injury suffered by anyone on their premises",
+   "C": "the fitter, as an invitee, was owed reasonable care against unusual dangers",
+   "D": "the fitter was a licensee, owed a warning of known traps"
+  },
+  "answer": "C",
+  "explanation": "Indermaur v Dames defines the duty to an invitee: reasonable care to prevent damage from unusual dangers the occupier knows or ought to know of."
+ },
+ {
+  "id": "INS201-101",
+  "topic": "8. Occupier's Liability",
+  "question": "At common law, a social guest who enters with permission but with no common business interest with the occupier is a:",
+  "options": {
+   "A": "contractual entrant",
+   "B": "invitee",
+   "C": "trespasser",
+   "D": "licensee"
+  },
+  "answer": "D",
+  "explanation": "A licensee enters with permission for his own purposes. The occupier must warn him of concealed dangers or traps he actually knows of."
+ },
+ {
+  "id": "INS201-102",
+  "topic": "8. Occupier's Liability",
+  "question": "At common law, the duty owed to a licensee is to:",
+  "options": {
+   "A": "nothing at all",
+   "B": "guarantee his safety",
+   "C": "warn of concealed dangers or traps of which the occupier actually knows",
+   "D": "take reasonable care against all dangers he ought to know of"
+  },
+  "answer": "C",
+  "explanation": "The licensee is owed less than an invitee: a warning of concealed dangers or traps actually known to the occupier, and no deliberate or reckless injury."
+ },
+ {
+  "id": "INS201-103",
+  "topic": "8. Occupier's Liability",
+  "question": "Robert Addie & Sons v Dumbreck (1929) held that an occupier owed a trespasser:",
+  "options": {
+   "A": "the common duty of care owed to all visitors",
+   "B": "only a duty not to injure him intentionally or recklessly",
+   "C": "the same duty of reasonable care as was owed to an invitee",
+   "D": "a duty of common humanity, as in Herrington"
+  },
+  "answer": "B",
+  "explanation": "Addie gave the trespasser only protection against intentional or reckless injury. It was later departed from in BRB v Herrington."
+ },
+ {
+  "id": "INS201-104",
+  "topic": "8. Occupier's Liability",
+  "question": "A six-year-old went through a broken fence onto an electrified railway line and was badly burnt. The Board knew of the broken fence and of children on the line. BRB v Herrington (1972) held the Board:",
+  "options": {
+   "A": "liable, because the boy was a licensee",
+   "B": "liable, because it owed a duty of common humanity",
+   "C": "not liable, because the boy was a trespasser on the line",
+   "D": "not liable, because of Addie v Dumbreck"
+  },
+  "answer": "B",
+  "explanation": "The House of Lords departed from Addie: an occupier owes a trespasser a duty of common humanity, judged by his knowledge, skill and resources."
+ },
+ {
+  "id": "INS201-105",
+  "topic": "8. Occupier's Liability",
+  "question": "A seven-year-old ate attractive but poisonous berries in a public park; the occupier knew they were poisonous and gave no warning. Glasgow Corporation v Taylor (1922) held the occupier:",
+  "options": {
+   "A": "liable, because the berries were an allurement to children",
+   "B": "liable only in conversion",
+   "C": "not liable, because the child was a trespasser",
+   "D": "not liable, because children should obey their parents and keep away"
+  },
+  "answer": "A",
+  "explanation": "Occupiers must expect children to be less careful, and an attractive danger (allurement) requires more care. The corporation was liable."
+ },
+ {
+  "id": "INS201-106",
+  "topic": "8. Occupier's Liability",
+  "question": "A five-year-old with his seven-year-old sister and no adult fell into a trench on open land. Phipps v Rochester Corporation (1955) held the occupier:",
+  "options": {
+   "A": "not liable, because open trenches are never dangerous to anyone, child or adult",
+   "B": "not liable, as it could expect parents to supervise very young children",
+   "C": "liable, because children are always protected wherever they go",
+   "D": "liable under the Herrington duty of common humanity"
+  },
+  "answer": "B",
+  "explanation": "The occupier was entitled to expect that parents would not let very young children go to such places unaccompanied."
+ },
+ {
+  "id": "INS201-107",
+  "topic": "8. Occupier's Liability",
+  "question": "Two chimney sweeps died from fumes while sealing a flue of a boiler that was still alight, after being warned. In Roles v Nathan (1963) the occupier was:",
+  "options": {
+   "A": "liable, because the boiler was the occupier's and still alight",
+   "B": "liable under res ipsa loquitur because two men died",
+   "C": "not liable, as skilled visitors must guard against risks of their calling",
+   "D": "liable, because a warning alone is never enough to discharge the occupier's duty"
+  },
+  "answer": "C",
+  "explanation": "A skilled visitor exercising his calling is expected to appreciate and guard against risks incident to it, and here they had been warned."
+ },
+ {
+  "id": "INS201-108",
+  "topic": "8. Occupier's Liability",
+  "question": "A landlord employed competent engineers to repair a lift; it fell because of their negligent repair. In Haseldine v Daw (1941), the landlord was:",
+  "options": {
+   "A": "not liable, having reasonably used competent contractors",
+   "B": "liable, because occupiers are liable for all contractors",
+   "C": "liable under Rylands v Fletcher for an escape",
+   "D": "liable in conversion for interfering with the lift"
+  },
+  "answer": "A",
+  "explanation": "An occupier who reasonably entrusts technical work to a competent contractor is generally not liable for the contractor's faulty work; the engineers were liable."
+ },
+ {
+  "id": "INS201-109",
+  "topic": "8. Occupier's Liability",
+  "question": "Under the Lagos State Law Reform (Torts) Law (modelled on the English Occupiers' Liability Act 1957), lawful entrants are treated as:",
+  "options": {
+   "A": "visitors, owed a common duty of care",
+   "B": "trespassers unless they pay",
+   "C": "invitees and licensees, owed different duties",
+   "D": "contractual entrants only"
+  },
+  "answer": "A",
+  "explanation": "The Lagos law replaces the invitee/licensee distinction with a single class of visitors, owed a common duty of care."
+ },
+ {
+  "id": "INS201-110",
+  "topic": "8. Occupier's Liability",
+  "question": "In a Nigerian state that has no occupiers' liability statute, the duty owed to entrants is governed by:",
+  "options": {
+   "A": "the English Occupiers' Liability Act 1957, applied as a statute of general application",
+   "B": "no law at all",
+   "C": "the English Occupiers' Liability Act 1984",
+   "D": "the common law categories (contractual entrant, invitee, licensee, trespasser)"
+  },
+  "answer": "D",
+  "explanation": "The English Acts of 1957 and 1984 came after 1 January 1900, so they are not statutes of general application. Without a state statute, the common law categories apply."
+ },
+ {
+  "id": "INS201-111",
+  "topic": "8. Occupier's Liability",
+  "question": "Which of these is NOT a defence open to an occupier sued by an injured entrant?",
+  "options": {
+   "A": "That the occupier did not own the premises",
+   "B": "An adequate warning that made the visitor reasonably safe",
+   "C": "Volenti non fit injuria",
+   "D": "Contributory negligence"
+  },
+  "answer": "A",
+  "explanation": "Liability depends on control, not ownership, so non-ownership is not a defence. Volenti, contributory negligence and adequate warnings are recognised defences."
+ }
+]

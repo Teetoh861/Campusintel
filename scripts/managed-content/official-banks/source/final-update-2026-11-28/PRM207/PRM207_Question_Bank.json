@@ -1,0 +1,1770 @@
+[
+ {
+  "id": "PRM207-001",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "Operations management is best defined as:",
+  "options": {
+   "A": "The raising of funds and the management of how they are used",
+   "B": "Finding and keeping customers by assessing their wants and promoting products",
+   "C": "Recruiting, training and paying the staff of an organisation",
+   "D": "Managing the resources and processes that turn inputs into goods and services"
+  },
+  "answer": "D",
+  "explanation": "Operations management (also called production and operations management) manages the resources and processes that turn inputs into goods and services. Raising and managing funds is finance; finding and keeping customers is marketing."
+ },
+ {
+  "id": "PRM207-002",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "Which statement about the scope of operations management is correct?",
+  "options": {
+   "A": "It applies to manufacturing and services, profit and non-profit",
+   "B": "It applies only to profit-making firms, not charities",
+   "C": "It applies only to service firms such as banks and hospitals",
+   "D": "It applies only to factories that make physical goods"
+  },
+  "answer": "A",
+  "explanation": "Every organisation has an operations function, whether it makes cement, runs a bank, a hospital or a university. Saying OM applies only to factories, or only to profit-making firms, are both common false claims."
+ },
+ {
+  "id": "PRM207-003",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "In the standard (wider) view, how are production and operations related?",
+  "options": {
+   "A": "Production covers both goods and services, and operations is one kind of production",
+   "B": "Production deals only with services and operations only with goods",
+   "C": "The two have nothing in common, since only production transforms inputs",
+   "D": "Operations covers both goods and services, and production (manufacturing) is one kind of operation"
+  },
+  "answer": "D",
+  "explanation": "Both transform inputs into outputs. The standard position is that operations is the wider term covering goods and services, with production (manufacturing) a subset. A narrower distinction some writers use says production = tangible goods and operations = intangible services."
+ },
+ {
+  "id": "PRM207-004",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "Which of these is NOT one of the standard (IHIP) characteristics of services?",
+  "options": {
+   "A": "Perishability",
+   "B": "Durability",
+   "C": "Heterogeneity",
+   "D": "Intangibility"
+  },
+  "answer": "B",
+  "explanation": "IHIP stands for intangibility, heterogeneity (variability), inseparability (simultaneity) and perishability. Durability is a feature of goods, not services."
+ },
+ {
+  "id": "PRM207-005",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "An empty seat on a Lagos–Abuja flight that leaves today can never be sold again. This illustrates which characteristic of services?",
+  "options": {
+   "A": "Inseparability",
+   "B": "Intangibility",
+   "C": "Perishability",
+   "D": "Heterogeneity"
+  },
+  "answer": "C",
+  "explanation": "Perishability means a service cannot be stored: unused capacity today is lost for ever. That is why services must match capacity to demand directly."
+ },
+ {
+  "id": "PRM207-006",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "The characteristic of services that means they are produced and consumed at the same time, with the customer present, is:",
+  "options": {
+   "A": "Intangibility",
+   "B": "Heterogeneity",
+   "C": "Inseparability",
+   "D": "Perishability"
+  },
+  "answer": "C",
+  "explanation": "Inseparability (simultaneity) means production and consumption happen together, as in a haircut or a lecture. Heterogeneity is about each delivery being different."
+ },
+ {
+  "id": "PRM207-007",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "Which of these is a feature of goods rather than services?",
+  "options": {
+   "A": "Output can be made ahead and stored as inventory",
+   "B": "Units must be small and located near customers",
+   "C": "Quality depends mainly on customer perception",
+   "D": "Customer takes part in the process and is an input"
+  },
+  "answer": "A",
+  "explanation": "Goods are tangible and can be produced ahead and stored, so a manufacturer can build stock before a festive season. High customer contact, perception-based quality and small units near customers are typical of services."
+ },
+ {
+  "id": "PRM207-008",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "On the goods–services continuum, which output is closest to a pure service?",
+  "options": {
+   "A": "Legal advice",
+   "B": "A bag of cement",
+   "C": "A restaurant meal",
+   "D": "Crude oil"
+  },
+  "answer": "A",
+  "explanation": "Most outputs mix goods and services. Legal advice, teaching and counselling sit near the pure-service end; a restaurant meal is a mix of food and service; cement and crude oil are near pure goods."
+ },
+ {
+  "id": "PRM207-009",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "Building the Lekki Deep Sea Port is an example of which type of operation?",
+  "options": {
+   "A": "Manufacturing operations",
+   "B": "Logistics operations",
+   "C": "Service operations",
+   "D": "Project operations"
+  },
+  "answer": "D",
+  "explanation": "Project operations manage one-off, unique undertakings from planning to completion, such as a port, a road or a convocation event. They are not repeated in volume like manufacturing."
+ },
+ {
+  "id": "PRM207-010",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "Logistics operations are mainly concerned with:",
+  "options": {
+   "A": "Managing the movement and storage of goods",
+   "B": "Treating customers in person",
+   "C": "Designing new products",
+   "D": "Managing one-off undertakings from start to finish"
+  },
+  "answer": "A",
+  "explanation": "Logistics operations cover warehousing, transport and distribution, i.e. the movement and storage of goods, as at a courier or distribution hub."
+ },
+ {
+  "id": "PRM207-011",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "Scientific management (time study, the \"one best way\" and incentive pay) was introduced in 1911 by:",
+  "options": {
+   "A": "Henry Ford",
+   "B": "Adam Smith",
+   "C": "Frederick W. Taylor",
+   "D": "Walter Shewhart"
+  },
+  "answer": "C",
+  "explanation": "Frederick W. Taylor gave scientific management (1911). Adam Smith described the division of labour (1776), Henry Ford the moving assembly line (1913) and Walter Shewhart statistical quality control (1924)."
+ },
+ {
+  "id": "PRM207-012",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "The moving assembly line and mass production (1913) are associated with:",
+  "options": {
+   "A": "Henry Ford",
+   "B": "Taiichi Ohno",
+   "C": "Eli Whitney",
+   "D": "Frederick W. Taylor"
+  },
+  "answer": "A",
+  "explanation": "Henry Ford introduced the moving assembly line in 1913. Whitney is linked to interchangeable parts, Taylor to scientific management, and Ohno to the Toyota Production System and JIT."
+ },
+ {
+  "id": "PRM207-013",
+  "topic": "1. The Concept and Principles of Operations Management",
+  "question": "Walter Shewhart's contribution to operations management (1924) was:",
+  "options": {
+   "A": "Statistical quality control with control charts",
+   "B": "Linear programming (the simplex method)",
+   "C": "The division of labour in factories",
+   "D": "The Gantt chart for scheduling work"
+  },
+  "answer": "A",
+  "explanation": "Shewhart developed statistical quality control with control charts in 1924. The Gantt chart came from Henry Gantt and linear programming (the simplex method) from Dantzig."
+ },
+ {
+  "id": "PRM207-014",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "Which sequence correctly shows the transformation model?",
+  "options": {
+   "A": "Suppliers → outputs → inputs → transformation process → customers",
+   "B": "Customers → outputs → transformation process → inputs → suppliers",
+   "C": "Inputs → suppliers → outputs → transformation process → customers",
+   "D": "Suppliers → inputs → transformation process → outputs → customers"
+  },
+  "answer": "D",
+  "explanation": "Suppliers provide inputs; the transformation (conversion) process turns them into outputs that go to customers. A control mechanism uses feedback to correct the process."
+ },
+ {
+  "id": "PRM207-015",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "The transformation system is described as an open system because it:",
+  "options": {
+   "A": "Produces only services, never goods",
+   "B": "Draws inputs from, and sends outputs to, its environment",
+   "C": "Has no control or feedback mechanism",
+   "D": "Is open to the public for inspection at any time"
+  },
+  "answer": "B",
+  "explanation": "An open system interacts with its environment: suppliers, customers, government, competitors and technology."
+ },
+ {
+  "id": "PRM207-016",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "In a hospital, which of the following is a transformed resource?",
+  "options": {
+   "A": "Doctors",
+   "B": "Operating theatres",
+   "C": "Scanners",
+   "D": "Patients"
+  },
+  "answer": "D",
+  "explanation": "Transformed resources are what the process changes: materials, information and customers. Patients are customers being transformed. Doctors, theatres and scanners are transforming resources (staff and facilities)."
+ },
+ {
+  "id": "PRM207-017",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "Transforming resources are:",
+  "options": {
+   "A": "Materials and information",
+   "B": "Facilities and staff",
+   "C": "Customers and materials",
+   "D": "Outputs and by-products"
+  },
+  "answer": "B",
+  "explanation": "Transforming resources do the changing: facilities (buildings, machines, technology) and staff. Materials, information and customers are transformed resources."
+ },
+ {
+  "id": "PRM207-018",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "Which of these is NOT one of the 'Ms' commonly used to summarise inputs?",
+  "options": {
+   "A": "Marketing",
+   "B": "Machines",
+   "C": "Men",
+   "D": "Money"
+  },
+  "answer": "A",
+  "explanation": "The Ms are men, machines, materials, money and management, with information and energy also listed. Marketing is a business function, not one of the Ms."
+ },
+ {
+  "id": "PRM207-019",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "An airline mainly performs which kind of transformation?",
+  "options": {
+   "A": "Location",
+   "B": "Storage",
+   "C": "Physical (material) change",
+   "D": "Information"
+  },
+  "answer": "A",
+  "explanation": "Airlines, transport and delivery firms move goods or people from one place to another: a change of location."
+ },
+ {
+  "id": "PRM207-020",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "An accounting firm mainly performs which kind of transformation?",
+  "options": {
+   "A": "Ownership/exchange",
+   "B": "Information",
+   "C": "Physical (material) change",
+   "D": "Location"
+  },
+  "answer": "B",
+  "explanation": "Accounting, consulting and news process data, so their main transformation is of information. Supermarkets change ownership; manufacturers make physical changes."
+ },
+ {
+  "id": "PRM207-021",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "A hairdresser's dominant transformed resource is:",
+  "options": {
+   "A": "Facilities",
+   "B": "Information",
+   "C": "Materials",
+   "D": "Customers"
+  },
+  "answer": "D",
+  "explanation": "Most operations have one dominant transformed resource. A factory mainly transforms materials, an accounting firm information, and a hospital or hairdresser customers. Facilities are transforming, not transformed, resources."
+ },
+ {
+  "id": "PRM207-022",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "Taking corrective action when performance deviates from the standard is called:",
+  "options": {
+   "A": "Control",
+   "B": "Transformation",
+   "C": "Feedback",
+   "D": "Value added"
+  },
+  "answer": "A",
+  "explanation": "Control means correcting deviations. Feedback is the measurement compared with standards that makes control possible: without feedback there is no control."
+ },
+ {
+  "id": "PRM207-023",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "A tailor's inputs for one agbada are fabric ₦10,000, trims ₦2,500, labour ₦6,000 and power ₦1,500. It sells for ₦30,000. The value added is:",
+  "options": {
+   "A": "₦20,000",
+   "B": "₦30,000",
+   "C": "₦10,000",
+   "D": "₦50,000"
+  },
+  "answer": "C",
+  "explanation": "Value added = value of output − cost of inputs. Inputs = 10,000 + 2,500 + 6,000 + 1,500 = ₦20,000. Value added = 30,000 − 20,000 = ₦10,000. (₦20,000 is the input cost, not the value added.)"
+ },
+ {
+  "id": "PRM207-024",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "For the same agbada (inputs ₦20,000, price ₦30,000), value added as a percentage of the selling price is about:",
+  "options": {
+   "A": "10.0%",
+   "B": "50.0%",
+   "C": "33.3%",
+   "D": "66.7%"
+  },
+  "answer": "C",
+  "explanation": "Value added ÷ price × 100 = 10,000 ÷ 30,000 × 100 ≈ 33.3%. Dividing by the input cost instead gives 50%, which is not a share of the price."
+ },
+ {
+  "id": "PRM207-025",
+  "topic": "2. The Transformation (Input–Process–Output) Model",
+  "question": "Which of these activities adds NO value and is therefore waste?",
+  "options": {
+   "A": "Producing goods long before the delivery date so they sit in storage",
+   "B": "Delivering finished goods to where customers need them",
+   "C": "Giving customers accurate product information",
+   "D": "Baking and wrapping bread for sale"
+  },
+  "answer": "A",
+  "explanation": "Goods made long before they are needed just sit in storage, consuming resources without adding value. Physical change, transport to the customer and providing information are all ways of adding value."
+ },
+ {
+  "id": "PRM207-026",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "Which of the following is NOT one of the six functions of operations management?",
+  "options": {
+   "A": "Scheduling",
+   "B": "Quality control",
+   "C": "Advertising",
+   "D": "Inventory control"
+  },
+  "answer": "C",
+  "explanation": "The six functions are planning, scheduling, purchasing, controlling, quality control and inventory control. Advertising is a marketing activity."
+ },
+ {
+  "id": "PRM207-027",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "The 'five rights' of purchasing are right quality, right quantity, right time, right price and right:",
+  "options": {
+   "A": "Design",
+   "B": "Source",
+   "C": "Schedule",
+   "D": "Layout"
+  },
+  "answer": "B",
+  "explanation": "Purchasing procures materials of the right quality, in the right quantity, at the right time, at the right price, from the right source."
+ },
+ {
+  "id": "PRM207-028",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "In production planning and control, 'routing' means deciding:",
+  "options": {
+   "A": "How to chase late jobs through the shop",
+   "B": "When to release orders so work can start",
+   "C": "The path and sequence of operations a job will follow",
+   "D": "When each job will be started and finished"
+  },
+  "answer": "C",
+  "explanation": "Routing is 'where and in what order'. Scheduling is 'when', dispatching releases orders to start work, and follow-up (expediting) chases progress."
+ },
+ {
+  "id": "PRM207-029",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "The stage of production planning and control that releases orders so that work can start is:",
+  "options": {
+   "A": "Follow-up",
+   "B": "Dispatching",
+   "C": "Inspection",
+   "D": "Routing"
+  },
+  "answer": "B",
+  "explanation": "The PPC stages are planning → routing → scheduling → dispatching → follow-up/expediting → inspection. Dispatching is the release of orders to start work."
+ },
+ {
+  "id": "PRM207-030",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "Which of these is NOT one of Heizer and Render's ten strategic OM decisions?",
+  "options": {
+   "A": "Location strategy",
+   "B": "Layout strategy",
+   "C": "Maintenance",
+   "D": "Advertising strategy"
+  },
+  "answer": "D",
+  "explanation": "The ten decisions are: design of goods and services; managing quality; process and capacity design; location; layout; human resources and job design; supply chain management; inventory management; scheduling; maintenance. Advertising is a marketing decision."
+ },
+ {
+  "id": "PRM207-031",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "Siting a cement plant close to limestone deposits, as at Obajana in Kogi State, reflects which facility-location factor?",
+  "options": {
+   "A": "Nearness to raw materials",
+   "B": "Cost of land",
+   "C": "Nearness to markets",
+   "D": "Nearness to competitors"
+  },
+  "answer": "A",
+  "explanation": "Cement uses heavy, bulky limestone, so plants locate near the deposits: nearness to raw materials and suppliers. Bakeries and banks, by contrast, locate near their markets."
+ },
+ {
+  "id": "PRM207-032",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "In a factory, the cutting section passes its work to the welding section. The internal customer of the cutting section is:",
+  "options": {
+   "A": "The welding section",
+   "B": "The steel supplier",
+   "C": "The final buyer of the product",
+   "D": "The shareholders"
+  },
+  "answer": "A",
+  "explanation": "Every member of the organisation has a customer at the next process, where their work goes next. The internal customer is inside the organisation, not an outside buyer."
+ },
+ {
+  "id": "PRM207-033",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "Doing the right things, that is, meeting goals and customer needs, is called:",
+  "options": {
+   "A": "Utilisation",
+   "B": "Productivity",
+   "C": "Effectiveness",
+   "D": "Efficiency"
+  },
+  "answer": "C",
+  "explanation": "Effectiveness is doing the right things; efficiency is doing things right (most output from least input). Operations needs both."
+ },
+ {
+  "id": "PRM207-034",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "The correct order of the steps in control is:",
+  "options": {
+   "A": "Measure actual performance → set standards → take corrective action → compare with standards",
+   "B": "Compare with standards → set standards → measure performance → take corrective action",
+   "C": "Set standards → measure actual performance → compare with standards → take corrective action",
+   "D": "Take corrective action → set standards → measure performance → compare with standards"
+  },
+  "answer": "C",
+  "explanation": "A standard must exist before performance can be measured and compared with it; corrective action follows any deviation."
+ },
+ {
+  "id": "PRM207-035",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "Inspecting raw materials as they arrive, before they enter production, is an example of:",
+  "options": {
+   "A": "Strategic control",
+   "B": "Feedforward control",
+   "C": "Feedback control",
+   "D": "Concurrent control"
+  },
+  "answer": "B",
+  "explanation": "Feedforward (preventive) control acts before problems occur. Concurrent control checks work while it is going on, and feedback control assesses results after the activity."
+ },
+ {
+  "id": "PRM207-036",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "A supervisor watching the production line and correcting problems as work goes on is using:",
+  "options": {
+   "A": "Strategic control",
+   "B": "Feedforward control",
+   "C": "Feedback control",
+   "D": "Concurrent control"
+  },
+  "answer": "D",
+  "explanation": "Concurrent control checks work during the activity. Feedforward is before, feedback is after."
+ },
+ {
+  "id": "PRM207-037",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "Backward scheduling:",
+  "options": {
+   "A": "Starts from today and works forward to find the finish date",
+   "B": "Processes jobs in order of arrival",
+   "C": "Always processes the shortest job first",
+   "D": "Starts from the due date and works back to find the start date"
+  },
+  "answer": "D",
+  "explanation": "Backward scheduling works back from the due date. Forward scheduling starts today and works forward. Shortest-job-first and first-come-first-served are sequencing rules, not scheduling directions."
+ },
+ {
+  "id": "PRM207-038",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "A print shop has four jobs, all ready now (processing time, due date in days): P (5, 7), Q (3, 4), R (7, 20), S (2, 9). Using the shortest processing time (SPT) rule, the average completion time is:",
+  "options": {
+   "A": "8.5 days",
+   "B": "11.25 days",
+   "C": "9.5 days",
+   "D": "4.25 days"
+  },
+  "answer": "A",
+  "explanation": "SPT order: S (2), Q (3), P (5), R (7). Completion times: 2, 5, 10, 17. Sum = 34; average = 34 ÷ 4 = 8.5 days. (11.25 days is first-come-first-served order P, Q, R, S; 4.25 is the average processing time.)"
+ },
+ {
+  "id": "PRM207-039",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "For the same four jobs, using the earliest due date (EDD) rule (order Q, P, S, R), the average lateness is:",
+  "options": {
+   "A": "0 days",
+   "B": "2.0 days",
+   "C": "0.5 day",
+   "D": "1.0 day"
+  },
+  "answer": "C",
+  "explanation": "EDD completion times: Q 3, P 8, S 10, R 17. Lateness (0 if early): Q 0, P 8 − 7 = 1, S 10 − 9 = 1, R 0. Total = 2; average = 2 ÷ 4 = 0.5 day."
+ },
+ {
+  "id": "PRM207-040",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "Which sequencing rule gives the lowest average completion time?",
+  "options": {
+   "A": "Longest processing time first",
+   "B": "Shortest processing time (SPT)",
+   "C": "Earliest due date (EDD)",
+   "D": "First come, first served (FCFS)"
+  },
+  "answer": "B",
+  "explanation": "Doing the shortest jobs first lets most jobs finish early, so SPT minimises average completion time. EDD gives the smallest maximum lateness."
+ },
+ {
+  "id": "PRM207-041",
+  "topic": "3. Planning, Scheduling and Control: Functions, Decisions and Objectives of OM",
+  "question": "Choosing where to locate a new factory is usually part of which planning horizon?",
+  "options": {
+   "A": "Short range",
+   "B": "Medium range",
+   "C": "Daily dispatching",
+   "D": "Long range"
+  },
+  "answer": "D",
+  "explanation": "Long-range planning covers new investment, facility location, new products and technology. Job scheduling and assignments are short range; production and capacity plans and budgets are medium range."
+ },
+ {
+  "id": "PRM207-042",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "In the strategy hierarchy, which level sits immediately above functional strategies such as operations strategy?",
+  "options": {
+   "A": "Operations (day-to-day work)",
+   "B": "Business-level strategy",
+   "C": "Tactics",
+   "D": "Mission"
+  },
+  "answer": "B",
+  "explanation": "The hierarchy runs mission → goals → corporate strategy → business-level strategy → functional strategies → tactics → operations. Tactics sit below functional strategy."
+ },
+ {
+  "id": "PRM207-043",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "The specific 'how-to' methods and actions used to carry out a strategy are called:",
+  "options": {
+   "A": "Corporate strategy",
+   "B": "Tactics",
+   "C": "Goals",
+   "D": "Mission"
+  },
+  "answer": "B",
+  "explanation": "Tactics say how; strategy says what and where. Tactics are not strategy."
+ },
+ {
+  "id": "PRM207-044",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "Under Porter's generic strategies, a firm that serves a narrow market segment, using either low cost or differentiation within it, follows a:",
+  "options": {
+   "A": "Differentiation strategy",
+   "B": "Cost leadership strategy",
+   "C": "Focus strategy",
+   "D": "Vertical integration strategy"
+  },
+  "answer": "C",
+  "explanation": "Focus means serving a narrow segment with cost or differentiation. Cost leadership aims to be the lowest-cost producer in the whole industry; differentiation offers something customers see as unique."
+ },
+ {
+  "id": "PRM207-045",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "If a company's strategy is cost leadership, its operations strategy should stress:",
+  "options": {
+   "A": "Maximum variety of products",
+   "B": "Wide customisation even at higher cost",
+   "C": "Small batches of unique designs",
+   "D": "High volume, standard products and lean processes"
+  },
+  "answer": "D",
+  "explanation": "Each level must fit the one above. Cost leadership needs low-cost operations: high volume, standard products, lean processes and firm control of purchase prices. Customisation and variety suit differentiation."
+ },
+ {
+  "id": "PRM207-046",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "Which of these is a strategic operations decision?",
+  "options": {
+   "A": "Facility location",
+   "B": "Job sequencing",
+   "C": "Aggregate planning",
+   "D": "Expediting a late order"
+  },
+  "answer": "A",
+  "explanation": "Strategic decisions are long term, costly and hard to reverse: capacity size, facility location, process technology, make-or-buy. Aggregate planning is tactical; sequencing and expediting are operational."
+ },
+ {
+  "id": "PRM207-047",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "Aggregate planning, which sets overall output, workforce and inventory levels for the next few months, is the classic example of a:",
+  "options": {
+   "A": "Corporate mission",
+   "B": "Tactical decision",
+   "C": "Operational decision",
+   "D": "Strategic decision"
+  },
+  "answer": "B",
+  "explanation": "Aggregate planning is the classic tactical decision: medium term, made by middle management, within the capacity fixed by strategic decisions."
+ },
+ {
+  "id": "PRM207-048",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "Assigning jobs to machines and workers (machine loading) is a:",
+  "options": {
+   "A": "Tactical decision",
+   "B": "Business-level strategy",
+   "C": "Operational decision",
+   "D": "Strategic decision"
+  },
+  "answer": "C",
+  "explanation": "Operational decisions are short term and routine: job scheduling and sequencing, dispatching, machine loading, inspection and expediting."
+ },
+ {
+  "id": "PRM207-049",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "Tactical operations decisions are usually made by:",
+  "options": {
+   "A": "Customers",
+   "B": "Top management",
+   "C": "Middle management",
+   "D": "Shareholders"
+  },
+  "answer": "C",
+  "explanation": "Strategic decisions are made by top management, tactical decisions by middle management, and operational decisions by first-line supervisors and operations staff."
+ },
+ {
+  "id": "PRM207-050",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "Which feature describes strategic decisions?",
+  "options": {
+   "A": "Low cost per decision",
+   "B": "Frequent and routine",
+   "C": "Hard and costly to reverse",
+   "D": "Detailed, precise, internal information"
+  },
+  "answer": "C",
+  "explanation": "Strategic decisions are long term, rare, capital-intensive and hard to reverse, and rely on broad, uncertain, external information. Low cost per decision, detailed precise internal information, and frequent routine use describe operational decisions."
+ },
+ {
+  "id": "PRM207-051",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "Signing a 12-month supply contract with a supplier is a procurement decision at which level?",
+  "options": {
+   "A": "Strategic",
+   "B": "Operational",
+   "C": "Corporate",
+   "D": "Tactical"
+  },
+  "answer": "D",
+  "explanation": "Choosing to source locally and build a supplier base is strategic; a 12-month supply contract is tactical; this week's call-off order is operational."
+ },
+ {
+  "id": "PRM207-052",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "Which of these is NOT one of the four competitive priorities?",
+  "options": {
+   "A": "Cost",
+   "B": "Flexibility",
+   "C": "Location",
+   "D": "Time"
+  },
+  "answer": "C",
+  "explanation": "The four competitive priorities are cost, quality, time and flexibility. Location is a strategic decision, not a competitive priority."
+ },
+ {
+  "id": "PRM207-053",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "Bringing new products to market quickly (development speed) falls under which competitive priority?",
+  "options": {
+   "A": "Quality",
+   "B": "Cost",
+   "C": "Flexibility",
+   "D": "Time"
+  },
+  "answer": "D",
+  "explanation": "Time covers delivery speed, on-time delivery and development speed. Flexibility covers customisation, variety and volume flexibility."
+ },
+ {
+  "id": "PRM207-054",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "Order qualifiers are:",
+  "options": {
+   "A": "Orders that have been checked for errors before dispatch",
+   "B": "Customers who have qualified for credit",
+   "C": "The minimum standards a product must meet even to be considered by customers",
+   "D": "The features that make customers choose one firm over its rivals"
+  },
+  "answer": "C",
+  "explanation": "Qualifiers get a product considered; falling below them loses the order. Order winners are the features that make customers choose this firm. Both ideas come from Terry Hill."
+ },
+ {
+  "id": "PRM207-055",
+  "topic": "4. Operations Decisions at Strategic, Tactical and Operational Levels",
+  "question": "Online parcel tracking once won customers for a dispatch firm, but every rival now offers it. Tracking has become:",
+  "options": {
+   "A": "An order qualifier",
+   "B": "A tactical decision",
+   "C": "An order winner",
+   "D": "A competitive trade-off"
+  },
+  "answer": "A",
+  "explanation": "Qualifiers and winners change over time: a feature that once won orders becomes a mere qualifier when every rival offers it."
+ },
+ {
+  "id": "PRM207-056",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "The three core functions of any business are:",
+  "options": {
+   "A": "Engineering, quality and information systems",
+   "B": "Accounting, distribution and public relations",
+   "C": "Purchasing, HR and maintenance",
+   "D": "Operations, marketing and finance"
+  },
+  "answer": "D",
+  "explanation": "Operations creates the goods or services, marketing finds and keeps customers, and finance obtains and manages funds. Accounting, distribution, public relations, purchasing, HR, maintenance, engineering, quality and information systems are supporting functions."
+ },
+ {
+  "id": "PRM207-057",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "Describing operations management as an 'integrative function' means that operations:",
+  "options": {
+   "A": "Works alone without depending on other functions",
+   "B": "Controls and gives orders to all the other departments",
+   "C": "Replaces the finance and marketing departments",
+   "D": "Coordinates other departments' work into one transformation flow"
+  },
+  "answer": "D",
+  "explanation": "Operations brings together the work of design, finance, quality, information systems, purchasing and HR so the transformation works. It coordinates them; it does not control them."
+ },
+ {
+  "id": "PRM207-058",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "Design, engineering, operations, purchasing and marketing working on a new product together and at the same time is called:",
+  "options": {
+   "A": "Business process re-engineering",
+   "B": "Concurrent engineering",
+   "C": "Industrial engineering",
+   "D": "Sequential ('over the wall') design"
+  },
+  "answer": "B",
+  "explanation": "Concurrent (simultaneous) engineering works in parallel, cutting development time and rework. In the sequential approach, design finishes and hands over to production, which often sends it back."
+ },
+ {
+  "id": "PRM207-059",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "Design for manufacture aims to:",
+  "options": {
+   "A": "Add as many features as possible",
+   "B": "Use fewer parts, standard parts and easy assembly",
+   "C": "Use only imported materials",
+   "D": "Leave operations out of the design process"
+  },
+  "answer": "B",
+  "explanation": "Involving operations early, with fewer and standard parts and easy assembly, avoids expensive changes and defects later."
+ },
+ {
+  "id": "PRM207-060",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "Setting work methods, time standards, materials handling and quality-control methods is the role of:",
+  "options": {
+   "A": "Distribution",
+   "B": "Public relations",
+   "C": "Industrial engineering",
+   "D": "Investment appraisal"
+  },
+  "answer": "C",
+  "explanation": "Industrial engineering sets work methods, performance (time) standards, materials handling, scheduling aids and quality-control methods."
+ },
+ {
+  "id": "PRM207-061",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "Building quality into the process to prevent defects is called:",
+  "options": {
+   "A": "Feedback control",
+   "B": "Quality assurance",
+   "C": "Quality control",
+   "D": "Inspection"
+  },
+  "answer": "B",
+  "explanation": "Quality assurance prevents defects by building quality into the process. Quality control inspects and tests to find defects. TQM makes everyone responsible for quality."
+ },
+ {
+  "id": "PRM207-062",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "A company-wide approach in which every function and employee is responsible for quality and continuous improvement is:",
+  "options": {
+   "A": "Design for manufacture",
+   "B": "Material requirements planning (MRP)",
+   "C": "Total quality management (TQM)",
+   "D": "Quality control"
+  },
+  "answer": "C",
+  "explanation": "TQM covers the whole organisation and every employee, with continuous improvement. Quality control is only detection by inspection and testing."
+ },
+ {
+  "id": "PRM207-063",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "Material requirements planning (MRP) works out:",
+  "options": {
+   "A": "The image of the organisation in the community",
+   "B": "How to link all departments on one shared database",
+   "C": "The return on a new machine before money is committed",
+   "D": "What materials are needed, how many and when"
+  },
+  "answer": "D",
+  "explanation": "MRP is a computer system for planning materials. Linking all functions on one database is ERP; evaluating a new machine is investment appraisal."
+ },
+ {
+  "id": "PRM207-064",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "One shared software system and database linking operations, finance, HR, purchasing, sales and distribution is called:",
+  "options": {
+   "A": "Concurrent engineering",
+   "B": "Aggregate planning",
+   "C": "Enterprise resource planning (ERP)",
+   "D": "Material requirements planning (MRP)"
+  },
+  "answer": "C",
+  "explanation": "ERP gives every function the same up-to-date information, so sales does not promise stock the warehouse does not have."
+ },
+ {
+  "id": "PRM207-065",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "Which statement about a management information system (MIS) is correct?",
+  "options": {
+   "A": "It replaces the need for managers to make decisions",
+   "B": "It turns data into information to support decisions",
+   "C": "It simply means the organisation's computers",
+   "D": "It is used only by the accounting department"
+  },
+  "answer": "B",
+  "explanation": "An MIS collects, stores, processes and reports data to support managers' decisions. Computers are the tools it usually uses, but MIS is not the same as computers."
+ },
+ {
+  "id": "PRM207-066",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "Finance evaluating a proposal for a new ₦450 million milling line before money is committed is known as:",
+  "options": {
+   "A": "Quality assurance review",
+   "B": "Working capital management",
+   "C": "Investment appraisal (capital budgeting)",
+   "D": "Aggregate (capacity) planning"
+  },
+  "answer": "C",
+  "explanation": "Investment appraisal (capital budgeting) evaluates proposals for new machines, plants and capacity. Working capital concerns cash tied up in items like inventory."
+ },
+ {
+  "id": "PRM207-067",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "Which reports does accounting typically provide that operations uses to improve?",
+  "options": {
+   "A": "Customer complaint letters only",
+   "B": "Competitors' share prices",
+   "C": "Advertising campaign results",
+   "D": "Reports on scrap, downtime and inventory"
+  },
+  "answer": "D",
+  "explanation": "Accounting costs products and reports on labour, materials and overheads, and on scrap, downtime and inventory. Operations supplies much of the raw data."
+ },
+ {
+  "id": "PRM207-068",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "Just-in-time systems need very good quality mainly because:",
+  "options": {
+   "A": "They always use imported materials and parts",
+   "B": "They hold little stock to cover defective parts",
+   "C": "Customers inspect every unit on delivery",
+   "D": "They need large buffers of finished goods"
+  },
+  "answer": "B",
+  "explanation": "With little inventory, a defective part stops production, so JIT depends on strong quality."
+ },
+ {
+  "id": "PRM207-069",
+  "topic": "5. Operations Management as an Integrative Function",
+  "question": "Which supporting function moves finished goods to warehouses, retailers or customers?",
+  "options": {
+   "A": "Maintenance",
+   "B": "Distribution",
+   "C": "Public relations",
+   "D": "Personnel (HR)"
+  },
+  "answer": "B",
+  "explanation": "Distribution moves finished goods out. Maintenance keeps equipment working; HR handles recruitment and training; public relations builds the organisation's image."
+ },
+ {
+  "id": "PRM207-070",
+  "topic": "6. Processes and Process Constraints",
+  "question": "Which of the following is NOT one of the five process decisions?",
+  "options": {
+   "A": "Customer involvement",
+   "B": "Pricing",
+   "C": "Vertical integration",
+   "D": "Process choice"
+  },
+  "answer": "B",
+  "explanation": "The five process decisions are process choice, vertical integration (make-or-buy), resource flexibility, customer involvement and automation. Pricing is a marketing decision."
+ },
+ {
+  "id": "PRM207-071",
+  "topic": "6. Processes and Process Constraints",
+  "question": "A bakery buying a flour mill is an example of:",
+  "options": {
+   "A": "Customer involvement",
+   "B": "Subcontracting",
+   "C": "Forward integration",
+   "D": "Backward integration"
+  },
+  "answer": "D",
+  "explanation": "Backward integration moves towards suppliers. Forward integration moves towards customers, such as a manufacturer opening its own shops."
+ },
+ {
+  "id": "PRM207-072",
+  "topic": "6. Processes and Process Constraints",
+  "question": "A custom furniture maker producing many different items in small quantities to order uses which process type?",
+  "options": {
+   "A": "Project",
+   "B": "Line (mass)",
+   "C": "Continuous",
+   "D": "Job (jobbing)"
+  },
+  "answer": "D",
+  "explanation": "A job process makes many different products in small quantities using skilled workers and general-purpose equipment. A project makes one unique output."
+ },
+ {
+  "id": "PRM207-073",
+  "topic": "6. Processes and Process Constraints",
+  "question": "Oil refining, cement production and power generation are examples of which process type?",
+  "options": {
+   "A": "Batch",
+   "B": "Continuous",
+   "C": "Project",
+   "D": "Job"
+  },
+  "answer": "B",
+  "explanation": "Continuous processes run non-stop with very high volume of one standard output (liquids, gases or powders) and are very capital-intensive."
+ },
+ {
+  "id": "PRM207-074",
+  "topic": "6. Processes and Process Constraints",
+  "question": "A layout in which the product stays in one place and workers, materials and equipment come to it is a:",
+  "options": {
+   "A": "Fixed-position layout",
+   "B": "Cellular layout",
+   "C": "Product (line) layout",
+   "D": "Process (functional) layout"
+  },
+  "answer": "A",
+  "explanation": "Fixed-position layout suits projects such as ships, buildings and aircraft. Product layout follows the sequence of steps; process layout groups similar machines."
+ },
+ {
+  "id": "PRM207-075",
+  "topic": "6. Processes and Process Constraints",
+  "question": "Grouping similar machines or skills together (for example, all X-ray equipment in one unit) is a:",
+  "options": {
+   "A": "Process (functional) layout",
+   "B": "Fixed-position layout",
+   "C": "Product (line) layout",
+   "D": "Continuous layout"
+  },
+  "answer": "A",
+  "explanation": "A process layout is flexible and suits job and batch processes, but material handling is high and flows are complex."
+ },
+ {
+  "id": "PRM207-076",
+  "topic": "6. Processes and Process Constraints",
+  "question": "In Hayes and Wheelwright's product–process matrix, 'jumbled flow' describes a:",
+  "options": {
+   "A": "Assembly line",
+   "B": "Job shop",
+   "C": "Batch process",
+   "D": "Continuous process"
+  },
+  "answer": "B",
+  "explanation": "The matrix labels are jumbled flow (job shop), disconnected line flow (batch), connected line flow (assembly line) and continuous flow."
+ },
+ {
+  "id": "PRM207-077",
+  "topic": "6. Processes and Process Constraints",
+  "question": "A workshop has three stages, one worker each: cutting 4 min per unit, sewing 5 min, packing 3 min. Which stage is the bottleneck?",
+  "options": {
+   "A": "Sewing",
+   "B": "Cutting",
+   "C": "Packing",
+   "D": "There is no bottleneck"
+  },
+  "answer": "A",
+  "explanation": "Capacity per hour = 60 ÷ time per unit: cutting 15, sewing 12, packing 20. The bottleneck is the stage with the lowest capacity: sewing at 12 units per hour."
+ },
+ {
+  "id": "PRM207-078",
+  "topic": "6. Processes and Process Constraints",
+  "question": "For the same workshop (4, 5 and 3 min per unit) working an 8-hour day, the maximum daily output is:",
+  "options": {
+   "A": "40 units",
+   "B": "120 units",
+   "C": "96 units",
+   "D": "160 units"
+  },
+  "answer": "C",
+  "explanation": "The process can go no faster than its bottleneck: 12 units per hour × 8 hours = 96 units. (160 uses the packing stage, which is not the constraint.)"
+ },
+ {
+  "id": "PRM207-079",
+  "topic": "6. Processes and Process Constraints",
+  "question": "For the same workshop, the cycle time and the throughput time for one unit (with no waiting) are:",
+  "options": {
+   "A": "Cycle time 4 min; throughput time 12 min",
+   "B": "Cycle time 12 min; throughput time 5 min",
+   "C": "Cycle time 3 min; throughput time 5 min",
+   "D": "Cycle time 5 min; throughput time 12 min"
+  },
+  "answer": "D",
+  "explanation": "Cycle time is the time between finished units, which equals the time at the bottleneck: 5 min. Throughput time is the total time one unit spends inside: 4 + 5 + 3 = 12 min."
+ },
+ {
+  "id": "PRM207-080",
+  "topic": "6. Processes and Process Constraints",
+  "question": "For the same workshop running at 12 units per hour, the utilisation of the cutting stage is:",
+  "options": {
+   "A": "75%",
+   "B": "60%",
+   "C": "100%",
+   "D": "80%"
+  },
+  "answer": "D",
+  "explanation": "Cutting is busy 12 × 4 = 48 minutes each hour. Utilisation = 48 ÷ 60 × 100 = 80%. (Sewing, the bottleneck, is at 100%; packing at 36 ÷ 60 = 60%.)"
+ },
+ {
+  "id": "PRM207-081",
+  "topic": "6. Processes and Process Constraints",
+  "question": "The same workshop works 480 minutes a day and demand is 120 units a day. The required cycle time, and whether the current line can meet it, are:",
+  "options": {
+   "A": "4 min; it cannot, because sewing takes 5 min",
+   "B": "5 min; it can meet demand exactly",
+   "C": "4 min; it can, because packing takes only 3 min",
+   "D": "12 min; it can meet demand easily"
+  },
+  "answer": "A",
+  "explanation": "Required cycle time = available time ÷ demand = 480 ÷ 120 = 4 min. The bottleneck takes 5 min per unit, longer than 4 min, so output (96) falls short of demand (120)."
+ },
+ {
+  "id": "PRM207-082",
+  "topic": "6. Processes and Process Constraints",
+  "question": "A second sewer is added to the same workshop. The new bottleneck and the new daily output are:",
+  "options": {
+   "A": "Sewing; 192 units a day",
+   "B": "Cutting; 96 units a day",
+   "C": "Packing; 160 units a day",
+   "D": "Cutting; 120 units a day"
+  },
+  "answer": "D",
+  "explanation": "Sewing capacity doubles to 24 per hour, so capacities are cutting 15, sewing 24, packing 20. The lowest is now cutting at 15 per hour: 15 × 8 = 120 units a day. Fixing one bottleneck moves the constraint elsewhere."
+ },
+ {
+  "id": "PRM207-083",
+  "topic": "6. Processes and Process Constraints",
+  "question": "Which of these is NOT one of the five focusing steps of the Theory of Constraints?",
+  "options": {
+   "A": "Exploit",
+   "B": "Elevate",
+   "C": "Eliminate",
+   "D": "Subordinate"
+  },
+  "answer": "C",
+  "explanation": "The steps are identify → exploit → subordinate → elevate → repeat. 'Eliminate' is not one of them."
+ },
+ {
+  "id": "PRM207-084",
+  "topic": "6. Processes and Process Constraints",
+  "question": "In the Theory of Constraints, 'exploit the constraint' means:",
+  "options": {
+   "A": "Buy more machines for the constraint immediately",
+   "B": "Make every other stage run as fast as possible",
+   "C": "Get the most from the existing constraint, with no idle time",
+   "D": "Remove the constraint from the process entirely"
+  },
+  "answer": "C",
+  "explanation": "Exploiting squeezes the existing constraint before spending money. Adding capacity is 'elevate', which comes later; other stages are subordinated to the constraint's pace, not run flat out."
+ },
+ {
+  "id": "PRM207-085",
+  "topic": "6. Processes and Process Constraints",
+  "question": "In drum-buffer-rope scheduling, the 'drum' is:",
+  "options": {
+   "A": "The stock of work kept in front of the constraint",
+   "B": "The signal that releases materials into the process",
+   "C": "The constraint, which sets the pace of the whole system",
+   "D": "The final customer"
+  },
+  "answer": "C",
+  "explanation": "The constraint is the drum that sets the pace; the buffer is work kept in front of it so it never starves; the rope releases materials only at the drum's pace."
+ },
+ {
+  "id": "PRM207-086",
+  "topic": "6. Processes and Process Constraints",
+  "question": "The Theory of Constraints was developed by:",
+  "options": {
+   "A": "Taiichi Ohno",
+   "B": "Hayes and Wheelwright",
+   "C": "Hammer and Champy",
+   "D": "Eliyahu Goldratt"
+  },
+  "answer": "D",
+  "explanation": "Eliyahu Goldratt developed TOC and popularised it in The Goal (1984, with Jeff Cox). Hammer and Champy are linked to re-engineering; Hayes and Wheelwright to the product–process matrix."
+ },
+ {
+  "id": "PRM207-087",
+  "topic": "6. Processes and Process Constraints",
+  "question": "On a process chart, the triangle symbol stands for:",
+  "options": {
+   "A": "Transport",
+   "B": "Storage",
+   "C": "Inspection",
+   "D": "Operation"
+  },
+  "answer": "B",
+  "explanation": "Symbols: operation (circle), transport (arrow), inspection (square), delay (D), storage (triangle)."
+ },
+ {
+  "id": "PRM207-088",
+  "topic": "6. Processes and Process Constraints",
+  "question": "A process chart shows operations 12.0 min, transports 3.0 min, inspections 2.5 min, one delay 2.0 min and storage 0.5 min. Counting only operations as value-adding, what share of the time is value-adding?",
+  "options": {
+   "A": "12.0%",
+   "B": "40.0%",
+   "C": "60.0%",
+   "D": "66.7%"
+  },
+  "answer": "C",
+  "explanation": "Total time = 12.0 + 3.0 + 2.5 + 2.0 + 0.5 = 20.0 min. Value-adding share = 12.0 ÷ 20.0 × 100 = 60.0%. (66.7% is the share after the delay is removed: 12 ÷ 18.)"
+ },
+ {
+  "id": "PRM207-089",
+  "topic": "6. Processes and Process Constraints",
+  "question": "The fundamental, radical, clean-slate redesign of core processes to achieve dramatic improvements is called:",
+  "options": {
+   "A": "Concurrent engineering",
+   "B": "Process improvement",
+   "C": "Aggregate planning",
+   "D": "Business process re-engineering"
+  },
+  "answer": "D",
+  "explanation": "Re-engineering (Hammer and Champy, 1993) is radical and one-off. Process improvement is gradual and continuous, working on the existing process."
+ },
+ {
+  "id": "PRM207-090",
+  "topic": "7. The 4Vs of Operations",
+  "question": "Which of the following is NOT one of the 4Vs of operations?",
+  "options": {
+   "A": "Visibility",
+   "B": "Value",
+   "C": "Volume",
+   "D": "Variety"
+  },
+  "answer": "B",
+  "explanation": "The 4Vs are volume, variety, variation (in demand) and visibility. The model is associated with Nigel Slack and colleagues."
+ },
+ {
+  "id": "PRM207-091",
+  "topic": "7. The 4Vs of Operations",
+  "question": "In the 4Vs, 'variety' refers to:",
+  "options": {
+   "A": "How much the customer sees of the operation",
+   "B": "How much demand changes over time",
+   "C": "The quantity produced in a period",
+   "D": "The range of different products or services offered"
+  },
+  "answer": "D",
+  "explanation": "Variety is how many different things are offered. Variation is how much demand swings; visibility is customer exposure; volume is the quantity produced."
+ },
+ {
+  "id": "PRM207-092",
+  "topic": "7. The 4Vs of Operations",
+  "question": "A rice seller's demand jumps sharply every December. Which of the 4Vs does this describe?",
+  "options": {
+   "A": "Volume",
+   "B": "Visibility",
+   "C": "Variety",
+   "D": "Variation"
+  },
+  "answer": "D",
+  "explanation": "Variation (in demand) is how much the level of demand changes over time. Do not confuse it with variety, the range of products."
+ },
+ {
+  "id": "PRM207-093",
+  "topic": "7. The 4Vs of Operations",
+  "question": "A cement plant that customers never enter, even though it advertises heavily, has:",
+  "options": {
+   "A": "High visibility",
+   "B": "High variation",
+   "C": "Low visibility",
+   "D": "High variety"
+  },
+  "answer": "C",
+  "explanation": "Visibility is about how much of the operation the customer sees or experiences, not advertising. Customers never enter the plant, so visibility is low."
+ },
+ {
+  "id": "PRM207-094",
+  "topic": "7. The 4Vs of Operations",
+  "question": "Which set of implications goes with HIGH volume?",
+  "options": {
+   "A": "Flexibility, complexity, matching customer needs, high unit cost",
+   "B": "Short waiting tolerance, contact skills, high received variety",
+   "C": "Repeatability, specialisation, systemisation, capital intensity, low unit cost",
+   "D": "Changing capacity, anticipation, close touch with demand"
+  },
+  "answer": "C",
+  "explanation": "High volume brings repeatability, specialisation, systemisation and capital intensity, and fixed costs are spread over many units, so unit cost is low. Flexibility, complexity and high unit cost go with high variety; changing capacity and anticipation go with high variation; short waiting tolerance and contact skills go with high visibility."
+ },
+ {
+  "id": "PRM207-095",
+  "topic": "7. The 4Vs of Operations",
+  "question": "An operation with high visibility can expect:",
+  "options": {
+   "A": "A time lag between production and consumption of the service",
+   "B": "High staff utilisation and centralised, standard work",
+   "C": "Little tolerance for waiting and satisfaction based on perception",
+   "D": "Low need for customer-contact skills in its staff"
+  },
+  "answer": "C",
+  "explanation": "High visibility means customers are present, so they tolerate little waiting, judge what they see, and need staff with contact skills. High staff utilisation, centralised work, a time lag between production and consumption, and little need for contact skills describe low visibility."
+ },
+ {
+  "id": "PRM207-096",
+  "topic": "7. The 4Vs of Operations",
+  "question": "Low visibility allows an operation to:",
+  "options": {
+   "A": "Centralise work in one place, even offshore",
+   "B": "Keep staff tied to customer contact",
+   "C": "Rely on customers' perception of service",
+   "D": "Give each customer individual treatment"
+  },
+  "answer": "A",
+  "explanation": "With little customer exposure there is a time lag between production and consumption, so work can be standardised and centralised, even offshored."
+ },
+ {
+  "id": "PRM207-097",
+  "topic": "7. The 4Vs of Operations",
+  "question": "High variation in demand requires an operation to:",
+  "options": {
+   "A": "Change capacity and anticipate peaks",
+   "B": "Offer a narrow range of products",
+   "C": "Keep a single fixed level of staff all year",
+   "D": "Standardise and centralise all work"
+  },
+  "answer": "A",
+  "explanation": "High variation means adding and removing capacity as demand moves, forecasting peaks and staying close to demand. Unit cost is high because capacity sits idle in quiet periods."
+ },
+ {
+  "id": "PRM207-098",
+  "topic": "7. The 4Vs of Operations",
+  "question": "Which 4V profile gives the LOWEST unit cost?",
+  "options": {
+   "A": "Low volume, high variety, high variation, high visibility",
+   "B": "Low volume, low variety, low variation, low visibility",
+   "C": "High volume, high variety, high variation, high visibility",
+   "D": "High volume, low variety, low variation, low visibility"
+  },
+  "answer": "D",
+  "explanation": "For volume, high is cheaper; for variety, variation and visibility, low is cheaper. Do not assume 'high = expensive' for all four."
+ },
+ {
+  "id": "PRM207-099",
+  "topic": "7. The 4Vs of Operations",
+  "question": "An operation with very high volume and very low variety on the volume–variety diagonal will normally use:",
+  "options": {
+   "A": "A continuous process with a product layout",
+   "B": "A project with a fixed-position layout",
+   "C": "A batch process with a cellular layout",
+   "D": "A job process with a process layout"
+  },
+  "answer": "A",
+  "explanation": "Along the diagonal: project (fixed-position) → job (process layout) → batch (process or cell) → line (product) → continuous (product). Very high volume and very low variety is continuous, as in oil refining."
+ },
+ {
+  "id": "PRM207-100",
+  "topic": "7. The 4Vs of Operations",
+  "question": "A bank separates its banking hall from its cheque-clearing centre. The main purpose is to:",
+  "options": {
+   "A": "Raise the variation in demand across branches",
+   "B": "Increase variety and customisation in the back office",
+   "C": "Make all banking work visible to every customer",
+   "D": "Keep a visible front office and a standardised, central back office"
+  },
+  "answer": "D",
+  "explanation": "Separating the front office (high visibility) from the back office (low visibility) lets the back office be standardised and centralised, cutting cost."
+ },
+ {
+  "id": "PRM207-101",
+  "topic": "7. The 4Vs of Operations",
+  "question": "Compared with a fast-food chain, a fine-dining restaurant typically has:",
+  "options": {
+   "A": "Lower volume, higher variety and higher visibility",
+   "B": "Higher volume and higher variety",
+   "C": "Higher volume, lower variety and lower visibility",
+   "D": "Lower variety and lower unit cost"
+  },
+  "answer": "A",
+  "explanation": "Fine dining makes dishes to order with personal service: low volume, high variety, high visibility, so it has high unit cost and a premium price."
+ },
+ {
+  "id": "PRM207-102",
+  "topic": "8. Capacity Planning",
+  "question": "Capacity is best defined as:",
+  "options": {
+   "A": "The number of workers employed on each shift",
+   "B": "The actual output produced last month",
+   "C": "Output divided by input over a period",
+   "D": "The maximum output possible in a given period"
+  },
+  "answer": "D",
+  "explanation": "Capacity is always stated per period, e.g. 200 bikes per month. Actual output is what is really produced; output ÷ input is productivity."
+ },
+ {
+  "id": "PRM207-103",
+  "topic": "8. Capacity Planning",
+  "question": "Capacity planning answers three questions. Which of these is NOT one of them?",
+  "options": {
+   "A": "Quantity of capacity",
+   "B": "Type of capacity",
+   "C": "Timing of capacity",
+   "D": "Price of the product"
+  },
+  "answer": "D",
+  "explanation": "Capacity planning decides what kind of capacity (type), how much (quantity) and when (timing). Pricing is not a capacity question."
+ },
+ {
+  "id": "PRM207-104",
+  "topic": "8. Capacity Planning",
+  "question": "The practical maximum output once planned losses (maintenance, set-ups, breaks) are allowed for is:",
+  "options": {
+   "A": "Actual output",
+   "B": "Effective capacity",
+   "C": "Design capacity",
+   "D": "Excess capacity"
+  },
+  "answer": "B",
+  "explanation": "Effective capacity is design capacity minus planned losses. Design capacity is the theoretical maximum under ideal conditions; actual output also suffers unplanned losses."
+ },
+ {
+  "id": "PRM207-105",
+  "topic": "8. Capacity Planning",
+  "question": "Which of these is an UNPLANNED loss that pushes actual output below effective capacity?",
+  "options": {
+   "A": "Machine breakdown",
+   "B": "Product changeovers",
+   "C": "Scheduled maintenance",
+   "D": "Workers' meal breaks"
+  },
+  "answer": "A",
+  "explanation": "Breakdowns, absenteeism, material shortages and power cuts are unplanned losses. Maintenance, changeovers and breaks are planned losses already deducted in effective capacity."
+ },
+ {
+  "id": "PRM207-106",
+  "topic": "8. Capacity Planning",
+  "question": "A plant has design capacity 500 units a week, effective capacity 400 and actual output 340. Its utilisation is:",
+  "options": {
+   "A": "117.6%",
+   "B": "80%",
+   "C": "68%",
+   "D": "85%"
+  },
+  "answer": "C",
+  "explanation": "Utilisation = actual ÷ design × 100 = 340 ÷ 500 × 100 = 68%. (85% wrongly divides by effective capacity; that is efficiency.)"
+ },
+ {
+  "id": "PRM207-107",
+  "topic": "8. Capacity Planning",
+  "question": "For the same plant (design 500, effective 400, actual 340), the efficiency is:",
+  "options": {
+   "A": "80%",
+   "B": "68%",
+   "C": "125%",
+   "D": "85%"
+  },
+  "answer": "D",
+  "explanation": "Efficiency = actual ÷ effective × 100 = 340 ÷ 400 × 100 = 85%. Check: 0.85 × (400 ÷ 500) = 0.85 × 0.80 = 0.68, the utilisation."
+ },
+ {
+  "id": "PRM207-108",
+  "topic": "8. Capacity Planning",
+  "question": "For the same plant, the planned and unplanned losses are:",
+  "options": {
+   "A": "Planned 100 units; unplanned 60 units",
+   "B": "Planned 60 units; unplanned 100 units",
+   "C": "Planned 160 units; unplanned 60 units",
+   "D": "Planned 100 units; unplanned 160 units"
+  },
+  "answer": "A",
+  "explanation": "Planned losses = design − effective = 500 − 400 = 100. Unplanned losses = effective − actual = 400 − 340 = 60."
+ },
+ {
+  "id": "PRM207-109",
+  "topic": "8. Capacity Planning",
+  "question": "The same plant (design 500, effective 400) targets 90% efficiency. Its expected actual output and utilisation are:",
+  "options": {
+   "A": "360 units; 72%",
+   "B": "360 units; 90%",
+   "C": "320 units; 64%",
+   "D": "450 units; 90%"
+  },
+  "answer": "A",
+  "explanation": "Actual output = 400 × 0.90 = 360 units. Utilisation = 360 ÷ 500 × 100 = 72%."
+ },
+ {
+  "id": "PRM207-110",
+  "topic": "8. Capacity Planning",
+  "question": "Which statement about utilisation and efficiency is always true?",
+  "options": {
+   "A": "Efficiency divides by design capacity",
+   "B": "Utilisation is lower than or equal to efficiency",
+   "C": "Utilisation is higher than efficiency",
+   "D": "Utilisation and efficiency are always equal"
+  },
+  "answer": "B",
+  "explanation": "Utilisation divides actual output by design capacity, which is the bigger number, so it can never exceed efficiency, which divides by effective capacity."
+ },
+ {
+  "id": "PRM207-111",
+  "topic": "8. Capacity Planning",
+  "question": "A bakery forecasts demand of 7,500 loaves a day. Each oven has an effective capacity of 1,200 loaves a day. How many ovens are needed?",
+  "options": {
+   "A": "7",
+   "B": "6.25",
+   "C": "6",
+   "D": "5"
+  },
+  "answer": "A",
+  "explanation": "Ovens needed = 7,500 ÷ 1,200 = 6.25. You cannot buy a fraction of an oven, so round up to 7 (6 ovens give only 7,200 loaves, which is short)."
+ },
+ {
+  "id": "PRM207-112",
+  "topic": "8. Capacity Planning",
+  "question": "Adding capacity ahead of expected demand is a:",
+  "options": {
+   "A": "Subordinate strategy",
+   "B": "Lag strategy",
+   "C": "Lead strategy",
+   "D": "Match strategy"
+  },
+  "answer": "C",
+  "explanation": "Lead adds capacity before demand rises: always enough capacity, but a risk of idle capacity if demand does not grow. Lag adds capacity only after demand has risen."
+ },
+ {
+  "id": "PRM207-113",
+  "topic": "8. Capacity Planning",
+  "question": "The main disadvantage of a lag capacity strategy is:",
+  "options": {
+   "A": "Very low utilisation",
+   "B": "Large idle capacity if demand does not grow",
+   "C": "Lost sales and customers during the shortfall",
+   "D": "Needing many small, frequent decisions"
+  },
+  "answer": "C",
+  "explanation": "Lag adds capacity only after demand has risen, giving low risk and high utilisation, but customers are lost while capacity is short. Idle capacity is the risk of a lead strategy."
+ },
+ {
+  "id": "PRM207-114",
+  "topic": "8. Capacity Planning",
+  "question": "Working overtime to meet a rush of orders is which range of capacity adjustment?",
+  "options": {
+   "A": "Short range",
+   "B": "Medium range",
+   "C": "Strategic",
+   "D": "Long range"
+  },
+  "answer": "A",
+  "explanation": "Short range uses the capacity already there: overtime, reassigning workers, scheduling. A new factory is long range."
+ },
+ {
+  "id": "PRM207-115",
+  "topic": "8. Capacity Planning",
+  "question": "The first step in capacity planning is to:",
+  "options": {
+   "A": "Choose and implement an alternative",
+   "B": "Build a new facility",
+   "C": "Forecast demand for the planning period",
+   "D": "Evaluate alternatives by cost and risk"
+  },
+  "answer": "C",
+  "explanation": "The steps are: forecast demand; calculate the capacity required; compare with available (effective) capacity; develop alternatives; evaluate them; choose, implement and monitor."
+ },
+ {
+  "id": "PRM207-116",
+  "topic": "8. Capacity Planning",
+  "question": "A unit has 20 workers on a 5-day week. In one week workers are absent for 8 man-days, and 23 man-days are lost to idle time. The absenteeism rate is:",
+  "options": {
+   "A": "23%",
+   "B": "8%",
+   "C": "8.7%",
+   "D": "31%"
+  },
+  "answer": "B",
+  "explanation": "Scheduled man-days = 20 × 5 = 100. Absenteeism = 8 ÷ 100 × 100 = 8%. (8.7% wrongly divides by days attended.)"
+ },
+ {
+  "id": "PRM207-117",
+  "topic": "8. Capacity Planning",
+  "question": "For the same unit (100 man-days scheduled, 8 absent, 23 idle), the labour utilisation is:",
+  "options": {
+   "A": "25%",
+   "B": "75%",
+   "C": "92%",
+   "D": "69%"
+  },
+  "answer": "B",
+  "explanation": "Man-days attended = 100 − 8 = 92. Man-days worked = 92 − 23 = 69. Labour utilisation = worked ÷ attended × 100 = 69 ÷ 92 × 100 = 75%. (69% wrongly divides by total scheduled days.)"
+ },
+ {
+  "id": "PRM207-118",
+  "topic": "8. Capacity Planning",
+  "question": "The same unit (20 workers, 69 man-days worked) produces 1,380 units in the week. Output per man-day worked is:",
+  "options": {
+   "A": "69 units",
+   "B": "15 units",
+   "C": "13.8 units",
+   "D": "20 units"
+  },
+  "answer": "D",
+  "explanation": "Output per man-day worked = 1,380 ÷ 69 = 20 units. (69 units is labour productivity per worker per week: 1,380 ÷ 20.)"
+ },
+ {
+  "id": "PRM207-119",
+  "topic": "8. Capacity Planning",
+  "question": "Partial productivity measures output divided by:",
+  "options": {
+   "A": "All inputs together, weighted by cost",
+   "B": "One input only, such as labour or machine-hours",
+   "C": "Effective capacity after allowances",
+   "D": "Design capacity of the plant"
+  },
+  "answer": "B",
+  "explanation": "Partial productivity uses a single input, e.g. units per worker or per machine-hour. Output ÷ design or effective capacity relates to utilisation and efficiency, not productivity."
+ },
+ {
+  "id": "PRM207-120",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "A supply chain is:",
+  "options": {
+   "A": "The network from raw-material suppliers to the final customer",
+   "B": "The sequence of machines on a factory assembly line",
+   "C": "The movement and storage of goods inside one warehouse",
+   "D": "A list of approved suppliers kept by purchasing"
+  },
+  "answer": "A",
+  "explanation": "The supply chain runs from raw-material suppliers, through producers and distributors, to the final customer."
+ },
+ {
+  "id": "PRM207-121",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "Supply chain management coordinates which three flows across the chain?",
+  "options": {
+   "A": "Materials, information and money",
+   "B": "Inputs, outputs and by-products",
+   "C": "Customers, staff and machines",
+   "D": "Labour, land and capital"
+  },
+  "answer": "A",
+  "explanation": "SCM coordinates flows of materials, information and money so that customers are served at the lowest total cost."
+ },
+ {
+  "id": "PRM207-122",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "Which statement about logistics and supply chain management is correct?",
+  "options": {
+   "A": "They mean exactly the same thing",
+   "B": "Logistics is part of supply chain management",
+   "C": "Supply chain management is part of logistics",
+   "D": "Logistics covers supplier selection and payment flows; SCM covers only transport"
+  },
+  "answer": "B",
+  "explanation": "Logistics is about moving and storing goods. SCM is wider, covering supplier selection, relationships, purchasing, planning, information sharing and payments."
+ },
+ {
+  "id": "PRM207-123",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "Bringing materials into the operation from suppliers is called:",
+  "options": {
+   "A": "Order processing",
+   "B": "Distribution",
+   "C": "Outbound logistics",
+   "D": "Inbound logistics"
+  },
+  "answer": "D",
+  "explanation": "Inbound logistics brings materials in; outbound logistics moves finished goods out to customers."
+ },
+ {
+  "id": "PRM207-124",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "The bullwhip effect is:",
+  "options": {
+   "A": "The constraint that sets the pace of a process",
+   "B": "A sudden fall in demand at the retailer only, not upstream",
+   "C": "Small demand changes growing into bigger order swings up the chain",
+   "D": "Suppliers delivering earlier than ordered to clear their stock"
+  },
+  "answer": "C",
+  "explanation": "Order swings grow as they pass back up the chain to suppliers. Sharing real demand information, smaller and more frequent orders, and stable prices reduce it."
+ },
+ {
+  "id": "PRM207-125",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "Which of these is NOT one of the four classic causes of the bullwhip effect?",
+  "options": {
+   "A": "Sharing real demand information along the chain",
+   "B": "Rationing and shortage gaming by buyers",
+   "C": "Order batching to cut ordering costs",
+   "D": "Price fluctuation from promotions"
+  },
+  "answer": "A",
+  "explanation": "The four causes are demand forecast updating, order batching, price fluctuation, and rationing and shortage gaming. Sharing real demand information is a remedy, not a cause."
+ },
+ {
+  "id": "PRM207-126",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "A key component comes from China with a 10-week lead time. This shows that supply chain design:",
+  "options": {
+   "A": "Has no effect on scheduling or stock levels",
+   "B": "Sets the limits within which planning and scheduling work",
+   "C": "Allows the factory to plan just one week ahead",
+   "D": "Only affects marketing and sales plans"
+  },
+  "answer": "B",
+  "explanation": "Supply chain design decisions (locations, lead times, make-or-buy) set the lead times, batch sizes, buffers and capacity that planning must work within. A 10-week lead time forces at least 10 weeks of planning and safety stock."
+ },
+ {
+  "id": "PRM207-127",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "A tailored suit made only after the customer's order is received is an example of:",
+  "options": {
+   "A": "Continuous production",
+   "B": "Produce-to-order",
+   "C": "Produce-to-stock",
+   "D": "Just-in-time inventory buffer"
+  },
+  "answer": "B",
+  "explanation": "Produce-to-order starts production after an order: little finished stock, but customers wait longer. Produce-to-stock ships from inventory."
+ },
+ {
+  "id": "PRM207-128",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "Which of these is NOT a requirement of just-in-time (JIT)?",
+  "options": {
+   "A": "Strong quality control",
+   "B": "Reliable suppliers",
+   "C": "Small lots",
+   "D": "Large stocks of finished goods"
+  },
+  "answer": "D",
+  "explanation": "JIT produces only what the next stage needs, when it needs it, so it holds little stock. It needs small lots, low set-up costs, multiskilled workers, reliable suppliers, preventive maintenance and strong quality."
+ },
+ {
+  "id": "PRM207-129",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "Of Ohno's seven wastes, which is described as the worst because it hides the others?",
+  "options": {
+   "A": "Overproduction",
+   "B": "Defects",
+   "C": "Motion",
+   "D": "Waiting"
+  },
+  "answer": "A",
+  "explanation": "Overproduction (making more, or earlier, than needed) creates extra inventory that hides other problems."
+ },
+ {
+  "id": "PRM207-130",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "Which of these is NOT in the original list of seven wastes (TIMWOOD)?",
+  "options": {
+   "A": "Motion",
+   "B": "Unused employee skills",
+   "C": "Over-processing",
+   "D": "Transport"
+  },
+  "answer": "B",
+  "explanation": "The original seven are transport, inventory, motion, waiting, overproduction, over-processing and defects. Unused employee skills is an eighth waste added in some modern lists."
+ },
+ {
+  "id": "PRM207-131",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "In Porter's value chain, which of these is a SUPPORT activity?",
+  "options": {
+   "A": "Outbound logistics",
+   "B": "Procurement",
+   "C": "Operations",
+   "D": "Inbound logistics"
+  },
+  "answer": "B",
+  "explanation": "Support activities are firm infrastructure, HR management, technology development and procurement. Inbound logistics, operations, outbound logistics, marketing and sales, and service are primary activities."
+ },
+ {
+  "id": "PRM207-132",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "A processor buys inputs costing ₦850,000 and sells its output for ₦1,300,000. The value added is:",
+  "options": {
+   "A": "₦1,300,000",
+   "B": "₦450,000",
+   "C": "₦2,150,000",
+   "D": "₦850,000"
+  },
+  "answer": "B",
+  "explanation": "Value added = value of output − cost of inputs = 1,300,000 − 850,000 = ₦450,000."
+ },
+ {
+  "id": "PRM207-133",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "A warehouse picks 1,500 orders in 300 labour-hours. After removing unnecessary walking, it picks the same 1,500 orders in 250 hours. The percentage increase in productivity is:",
+  "options": {
+   "A": "20%",
+   "B": "10%",
+   "C": "50%",
+   "D": "16.7%"
+  },
+  "answer": "A",
+  "explanation": "Before: 1,500 ÷ 300 = 5 orders per hour. After: 1,500 ÷ 250 = 6 orders per hour. Increase = (6 − 5) ÷ 5 × 100 = 20%. (16.7% wrongly divides by the new figure.)"
+ },
+ {
+  "id": "PRM207-134",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "A courier always delivers in exactly 5 days, as promised, while rivals deliver in 2 days. The courier is strong on which performance objective?",
+  "options": {
+   "A": "Speed",
+   "B": "Flexibility",
+   "C": "Dependability",
+   "D": "Cost"
+  },
+  "answer": "C",
+  "explanation": "Dependability is delivering when promised; speed is how fast. A firm can be slow but dependable."
+ },
+ {
+  "id": "PRM207-135",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "Offering a wide range of products at one time is which type of flexibility?",
+  "options": {
+   "A": "Product/service flexibility",
+   "B": "Mix flexibility",
+   "C": "Volume flexibility",
+   "D": "Delivery flexibility"
+  },
+  "answer": "B",
+  "explanation": "Mix flexibility is a wide range at one time. Product/service flexibility is introducing new products; volume flexibility is changing output level; delivery flexibility is changing delivery times."
+ },
+ {
+  "id": "PRM207-136",
+  "topic": "9. Operations, Logistics and the Supply Chain: Driving Efficiency and Creating Value",
+  "question": "Which list gives Slack's five performance objectives?",
+  "options": {
+   "A": "Quality, speed, dependability, flexibility, cost",
+   "B": "Planning, scheduling, purchasing, controlling, quality",
+   "C": "Volume, variety, variation, visibility, value",
+   "D": "Cost, quality, time, flexibility, location"
+  },
+  "answer": "A",
+  "explanation": "The five performance objectives are quality, speed, dependability, flexibility and cost. Competitive priorities are a parallel list of four: cost, quality, time and flexibility."
+ }
+]

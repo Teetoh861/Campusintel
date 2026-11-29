@@ -9,6 +9,8 @@ select no_plan();
 
 -- What migrations after the rule published on the courses it audits is rolled back first: the rule refuses to
 -- run again or roll back while it is published.
+select is(array[private.official_bank_lag_bua221('rollback'), private.official_bank_ent211_revision('rollback'), private.official_bank_ent211_replacement('rollback')],
+  array_fill('rolled-back'::text, array[3]), 'the LAG-BUA221 bank (20261129104500), ENT211 bank revision (20261129102300) and ENT211 bank replacement (20261129100900) rolled back for this test');
 select is(array[private.study_guide('study_guide_bua203', 'rollback'), private.study_guide('study_guide_lag_bua210', 'rollback'),
     private.official_bank_bua203('rollback'), private.official_bank_lag_bua210('rollback')],
   array_fill('rolled-back'::text, array[4]), 'the BUA203 and LAG-BUA210 copies (20261125100000) rolled back for this test');

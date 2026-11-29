@@ -1,0 +1,2212 @@
+[
+ {
+  "id": "EHR207-001",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "The part of the economy owned, financed or controlled by government, through which it provides goods and services such as defence, policing and roads, is the:",
+  "options": {
+   "A": "Civil service",
+   "B": "Public sector",
+   "C": "Informal sector",
+   "D": "Private sector"
+  },
+  "answer": "B",
+  "explanation": "The public sector is the government-owned, financed or controlled part of the economy that provides goods and services such as defence, policing, roads, education and health. The civil service is only one part of the people who work in it."
+ },
+ {
+  "id": "EHR207-002",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "The public sector in Nigeria is financed mainly through:",
+  "options": {
+   "A": "Taxes, oil revenue, fees and borrowing, through the budget",
+   "B": "Sales of goods and services to customers for profit",
+   "C": "Donations from private firms and foreign charities",
+   "D": "Shares bought by members of the public on the stock exchange"
+  },
+  "answer": "A",
+  "explanation": "Government is funded mainly from taxes, oil revenue, fees and borrowing, and spends through the budget (appropriation), not from sales to customers as a private firm does."
+ },
+ {
+  "id": "EHR207-003",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "Which of these is in the public sector even though it may sell its services for a price?",
+  "options": {
+   "A": "A private university charging tuition fees",
+   "B": "A private bank listed on the Nigerian stock exchange",
+   "C": "A supermarket owned by a family business",
+   "D": "A company with controlling government shares"
+  },
+  "answer": "D",
+  "explanation": "A government-owned company, where government holds the controlling shares, is still in the public sector even if it charges for what it sells. A private university, a supermarket and a private bank are privately owned, so they are in the private sector."
+ },
+ {
+  "id": "EHR207-004",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "Which statement correctly describes the relationship between the civil service and the public service?",
+  "options": {
+   "A": "The civil service is a subset of the public service",
+   "B": "They mean exactly the same thing",
+   "C": "They have no members in common",
+   "D": "The public service is only a part of the civil service"
+  },
+  "answer": "A",
+  "explanation": "The public service covers all government employment; the civil service (ministries and extra-ministerial departments) is one part of it. Every civil servant is a public servant, but not every public servant is a civil servant."
+ },
+ {
+  "id": "EHR207-005",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "Which of these people is a public servant but NOT a civil servant?",
+  "options": {
+   "A": "A clerk in the office of a federal Permanent Secretary",
+   "B": "An administrative officer in a federal ministry",
+   "C": "A lieutenant in the Nigerian Army",
+   "D": "An Assistant Director in the Federal Ministry of Education"
+  },
+  "answer": "C",
+  "explanation": "Members of the armed forces are in the public service (s.318(1)) but not in the civil service, which is made up of appointed staff of ministries and extra-ministerial departments. The administrative officer, the clerk in the Permanent Secretary's office and the Assistant Director all work in ministries, so they are both."
+ },
+ {
+  "id": "EHR207-006",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "Which section of the 1999 Constitution states that there shall be a civil service of the Federation?",
+  "options": {
+   "A": "Section 14",
+   "B": "Section 169",
+   "C": "Section 254C",
+   "D": "Section 153"
+  },
+  "answer": "B",
+  "explanation": "Section 169 provides that there shall be a civil service of the Federation. Section 318 then defines it as service in a civil capacity in the office of the President, the Vice-President, or a federal ministry or department."
+ },
+ {
+  "id": "EHR207-007",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "Section 318(1) of the Constitution lists how many groups as included in the public service of the Federation?",
+  "options": {
+   "A": "Five",
+   "B": "Six",
+   "C": "Fifteen",
+   "D": "Eight"
+  },
+  "answer": "D",
+  "explanation": "Section 318(1) lists eight groups, from the Clerk and staff of the National Assembly through to the armed forces, the police and other security agencies."
+ },
+ {
+  "id": "EHR207-008",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "Which of these is NOT one of the features of civil servants?",
+  "options": {
+   "A": "Leaving office whenever the government changes",
+   "B": "Security of tenure",
+   "C": "Appointment by a non-elective process",
+   "D": "Political neutrality"
+  },
+  "answer": "A",
+  "explanation": "Civil servants are permanent career officials who remain in office when governments change; that is what gives administration its continuity. Non-elective appointment, security of tenure and neutrality are all features of civil servants."
+ },
+ {
+  "id": "EHR207-009",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "Which of these is NOT one of Ezeani's (2006) five functions of the Nigerian civil service?",
+  "options": {
+   "A": "Implementing government policy decisions",
+   "B": "Continuity of administration across governments",
+   "C": "Dissemination of information to the public",
+   "D": "Making the final decision on government policy"
+  },
+  "answer": "D",
+  "explanation": "Civil servants give input into policy formulation, but the final decision belongs to the political head (minister, President or Council). The five functions are policy implementation, input into policy formulation, investigative and regulatory work, continuity of administration and dissemination of information."
+ },
+ {
+  "id": "EHR207-010",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "When a new minister arrives after an election, the Permanent Secretary and directors carry the files and memory of past decisions. This illustrates which function of the civil service?",
+  "options": {
+   "A": "Input into policy formulation",
+   "B": "Investigative and regulatory work",
+   "C": "Continuity of administration",
+   "D": "Dissemination of information"
+  },
+  "answer": "C",
+  "explanation": "Continuity of administration works because civil servants are permanent while ministers come and go, so government keeps running across changes of government."
+ },
+ {
+  "id": "EHR207-011",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "The report of 1854 that called for a permanent, unified, politically neutral civil service with entry by open competitive examination was the:",
+  "options": {
+   "A": "Udoji Report",
+   "B": "Northcote-Trevelyan Report",
+   "C": "Fulton Report",
+   "D": "Pendleton Report"
+  },
+  "answer": "B",
+  "explanation": "The Northcote-Trevelyan Report (1854) in Britain called for a merit-based, neutral, permanent civil service; a Civil Service Commission followed in 1855. Pendleton was American (1883) and Fulton came in 1968."
+ },
+ {
+  "id": "EHR207-012",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "The United States law of 1883 that replaced the spoils system with a merit system was the:",
+  "options": {
+   "A": "Northcote-Trevelyan Act",
+   "B": "Hatch Act",
+   "C": "Civil Service Reform Act",
+   "D": "Pendleton Act"
+  },
+  "answer": "D",
+  "explanation": "The Pendleton Act (1883) replaced the spoils system (jobs for the winner's supporters) with merit and created the US Civil Service Commission. The Hatch Act (1939) restricted federal employees' political activity."
+ },
+ {
+  "id": "EHR207-013",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "The Fulton Committee (1968) in Britain is best known for:",
+  "options": {
+   "A": "Restricting the political activity of US federal employees",
+   "B": "Creating the spoils system",
+   "C": "Setting up Nigeria's first Public Service Commission",
+   "D": "Making 158 recommendations and criticising the generalist tradition"
+  },
+  "answer": "D",
+  "explanation": "Fulton made 158 recommendations, criticised the 'generalist' (amateur) tradition of the British civil service and led to the Civil Service Department (1968, abolished 1981)."
+ },
+ {
+  "id": "EHR207-014",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "The US Civil Service Reform Act of 1978 split the work of the Civil Service Commission mainly between:",
+  "options": {
+   "A": "The Civil Service Department and the Treasury",
+   "B": "The Office of Personnel Management and the Merit Systems Protection Board",
+   "C": "The Hatch Commission and the Pendleton Board",
+   "D": "The Public Service Commission and the Federal Character Commission"
+  },
+  "answer": "B",
+  "explanation": "Under President Carter, the 1978 Act abolished the Commission and split its work mainly between the Office of Personnel Management (personnel management) and the Merit Systems Protection Board (appeals and protection of the merit system)."
+ },
+ {
+  "id": "EHR207-015",
+  "topic": "1. Public Sector, Public Service and Civil Service",
+  "question": "Military rule in Nigeria began on:",
+  "options": {
+   "A": "29 May 1999",
+   "B": "1 October 1960",
+   "C": "15 January 1966",
+   "D": "29 May 1979"
+  },
+  "answer": "C",
+  "explanation": "Military rule began with the coup of 15 January 1966 and ran 1966 to 1979 and 1983 to 1999. The Fourth Republic began on 29 May 1999."
+ },
+ {
+  "id": "EHR207-016",
+  "topic": "2. Composition of the Public Sector",
+  "question": "The structures and processes of the executive, legislature and judiciary through which government programmes are delivered are called the:",
+  "options": {
+   "A": "Civil service structure",
+   "B": "Federal character principle",
+   "C": "Public Service Rules",
+   "D": "Machinery of government"
+  },
+  "answer": "D",
+  "explanation": "The machinery of government is the set of structures and processes of the three arms (executive, legislature, judiciary) through which government delivers its programmes."
+ },
+ {
+  "id": "EHR207-017",
+  "topic": "2. Composition of the Public Sector",
+  "question": "In the term MDAs used for the public sector, the letters stand for:",
+  "options": {
+   "A": "Ministers, Deputies and Assistants",
+   "B": "Managers, Directors and Administrators",
+   "C": "Ministries, Departments and Agencies",
+   "D": "Ministries, Directorates and Assemblies"
+  },
+  "answer": "C",
+  "explanation": "MDAs are ministries, departments (extra-ministerial departments) and agencies (parastatals, corporations and government companies)."
+ },
+ {
+  "id": "EHR207-018",
+  "topic": "2. Composition of the Public Sector",
+  "question": "Nigeria's public sector is organised at three tiers. How many local government areas make up the local tier?",
+  "options": {
+   "A": "36",
+   "B": "1,000",
+   "C": "774",
+   "D": "68"
+  },
+  "answer": "C",
+  "explanation": "The three tiers are federal, state (36 states plus the FCT) and local (774 local government areas)."
+ },
+ {
+  "id": "EHR207-019",
+  "topic": "2. Composition of the Public Sector",
+  "question": "The administrative (career) head of a federal ministry, who is also its accounting officer, is the:",
+  "options": {
+   "A": "Permanent Secretary",
+   "B": "Director of a department",
+   "C": "Minister of State",
+   "D": "Minister"
+  },
+  "answer": "A",
+  "explanation": "The Permanent Secretary is the career head of a ministry and its accounting officer, answerable for its funds. The Minister is the political head."
+ },
+ {
+  "id": "EHR207-020",
+  "topic": "2. Composition of the Public Sector",
+  "question": "A federal ministry is found to have misspent ₦500,000,000. Who appears before the National Assembly's Public Accounts Committee to explain?",
+  "options": {
+   "A": "The Auditor of the ministry's parastatal",
+   "B": "The Permanent Secretary",
+   "C": "The Head of the Civil Service",
+   "D": "The Minister"
+  },
+  "answer": "B",
+  "explanation": "As accounting officer, the Permanent Secretary answers for the ministry's funds. The 1988 reforms briefly made the Minister the accounting officer, but this was reversed in the mid-1990s."
+ },
+ {
+  "id": "EHR207-021",
+  "topic": "2. Composition of the Public Sector",
+  "question": "At state level, the political head of a ministry is the:",
+  "options": {
+   "A": "Minister",
+   "B": "Chairman",
+   "C": "Commissioner",
+   "D": "Permanent Secretary"
+  },
+  "answer": "C",
+  "explanation": "Federal ministries are headed politically by Ministers; state ministries are headed politically by Commissioners. The Permanent Secretary is the career head at both levels."
+ },
+ {
+  "id": "EHR207-022",
+  "topic": "2. Composition of the Public Sector",
+  "question": "Which statement about federal ministers is correct?",
+  "options": {
+   "A": "The President appoints them, the Senate confirms, and each state has at least one",
+   "B": "They are career civil servants promoted from Director level",
+   "C": "They are appointed by the Senate President and confirmed by the House",
+   "D": "They are elected directly by the people of their states"
+  },
+  "answer": "A",
+  "explanation": "The President appoints ministers, the Senate confirms them, and the President must appoint at least one minister from each of the 36 states."
+ },
+ {
+  "id": "EHR207-023",
+  "topic": "2. Composition of the Public Sector",
+  "question": "A government body that does civil service work but stands outside any ministry and is not headed by a minister is a(n):",
+  "options": {
+   "A": "State-owned company",
+   "B": "Extra-ministerial department",
+   "C": "Statutory corporation",
+   "D": "Parastatal"
+  },
+  "answer": "B",
+  "explanation": "An extra-ministerial department does civil service work outside any ministry, usually under a chairman or chief executive. Examples are the FCSC, the National Population Commission and the Federal Character Commission."
+ },
+ {
+  "id": "EHR207-024",
+  "topic": "2. Composition of the Public Sector",
+  "question": "Which of these is an example of an extra-ministerial department?",
+  "options": {
+   "A": "Federal Character Commission",
+   "B": "NAFDAC",
+   "C": "Federal Ministry of Health",
+   "D": "Nigerian Ports Authority"
+  },
+  "answer": "A",
+  "explanation": "The Federal Character Commission, like the FCSC and the National Population Commission, is an extra-ministerial body. NAFDAC and the NPA are parastatals; the Ministry of Health is a ministry."
+ },
+ {
+  "id": "EHR207-025",
+  "topic": "2. Composition of the Public Sector",
+  "question": "Many extra-ministerial bodies, such as the FCSC, are federal executive bodies set up directly by which section of the Constitution?",
+  "options": {
+   "A": "Section 169",
+   "B": "Section 318",
+   "C": "Section 153",
+   "D": "Section 14"
+  },
+  "answer": "C",
+  "explanation": "Section 153 sets up the federal executive bodies, giving them independence from day-to-day ministerial control."
+ },
+ {
+  "id": "EHR207-026",
+  "topic": "2. Composition of the Public Sector",
+  "question": "A government-owned body set up by law, with its own board and management, but supervised by a ministry, is a:",
+  "options": {
+   "A": "Parastatal",
+   "B": "Ministry",
+   "C": "Extra-ministerial department",
+   "D": "Local government council"
+  },
+  "answer": "A",
+  "explanation": "A parastatal has some autonomy through its own board and management but is supervised by a ministry or the Presidency. Examples are the Nigerian Ports Authority and NAFDAC."
+ },
+ {
+  "id": "EHR207-027",
+  "topic": "2. Composition of the Public Sector",
+  "question": "Which of these is NOT one of the three forms of public enterprise?",
+  "options": {
+   "A": "Cooperative society",
+   "B": "State-owned company",
+   "C": "Government department",
+   "D": "Statutory corporation"
+  },
+  "answer": "A",
+  "explanation": "A cooperative society is owned by its members, not by government, so it is not a form of public enterprise. The three forms are a government department run within a ministry, a statutory corporation created by its own law, and a state-owned company registered under company law with government as main shareholder."
+ },
+ {
+  "id": "EHR207-028",
+  "topic": "2. Composition of the Public Sector",
+  "question": "Which statement about parastatal staff is correct?",
+  "options": {
+   "A": "They are private-sector employees",
+   "B": "They are public servants but not civil servants",
+   "C": "They are political appointees who leave when the government changes",
+   "D": "They are civil servants governed only by the Public Service Rules"
+  },
+  "answer": "B",
+  "explanation": "Parastatal staff work for government, so they are public servants, but they are not in ministries or extra-ministerial departments, so they are not civil servants. Their conditions are often set by their own boards and laws."
+ },
+ {
+  "id": "EHR207-029",
+  "topic": "2. Composition of the Public Sector",
+  "question": "Which of these is NOT one of the problems of Nigerian public enterprises?",
+  "options": {
+   "A": "Use as an employer of last resort",
+   "B": "Repeated operating losses",
+   "C": "Too little dependence on government subsidies",
+   "D": "Political patronage in appointments"
+  },
+  "answer": "C",
+  "explanation": "Public enterprises have depended heavily on government subsidies, not too little. Use as an employer of last resort, patronage and repeated losses are the other listed problems."
+ },
+ {
+  "id": "EHR207-030",
+  "topic": "2. Composition of the Public Sector",
+  "question": "Under the Public Enterprises (Privatisation and Commercialisation) Act 1999, the secretariat and implementing agency of the National Council on Privatisation is the:",
+  "options": {
+   "A": "Bureau of Public Service Reforms",
+   "B": "Bureau of Public Enterprises",
+   "C": "Federal Civil Service Commission",
+   "D": "National Salaries, Incomes and Wages Commission"
+  },
+  "answer": "B",
+  "explanation": "The 1999 Act set up the National Council on Privatisation for policy, with the Bureau of Public Enterprises (BPE) as its secretariat and implementing agency."
+ },
+ {
+  "id": "EHR207-031",
+  "topic": "2. Composition of the Public Sector",
+  "question": "The rapid growth in the number of public enterprises in the 1970s was helped by the oil boom and by the:",
+  "options": {
+   "A": "Public Enterprises (Privatisation and Commercialisation) Act 1999",
+   "B": "Pendleton Civil Service Reform Act 1883 (USA)",
+   "C": "1972 Nigerian Enterprises Promotion (indigenisation) Decree",
+   "D": "1988 Civil Service Reorganisation Decree (No. 43)"
+  },
+  "answer": "C",
+  "explanation": "Their numbers grew rapidly during the oil boom and after the 1972 Nigerian Enterprises Promotion (indigenisation) Decree, until there were well over a thousand by the late 1980s."
+ },
+ {
+  "id": "EHR207-032",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "The principle that officers give advice behind the scenes while the minister takes the public credit or blame for policy is called:",
+  "options": {
+   "A": "Permanence",
+   "B": "Anonymity",
+   "C": "Neutrality",
+   "D": "Security of tenure"
+  },
+  "answer": "B",
+  "explanation": "Anonymity means civil servants do not defend policy in public in their own name; the minister answers publicly for it."
+ },
+ {
+  "id": "EHR207-033",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "A Director who privately supported the losing party must serve the new Minister just as loyally. This illustrates:",
+  "options": {
+   "A": "Federal character",
+   "B": "Anonymity",
+   "C": "Rule-bound operation",
+   "D": "Political neutrality"
+  },
+  "answer": "D",
+  "explanation": "Political neutrality (impartiality) means serving any government in power fairly and loyally, whatever one's own politics. Taking part in partisan politics is serious misconduct."
+ },
+ {
+  "id": "EHR207-034",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "For a civil servant, taking part in partisan politics is treated as:",
+  "options": {
+   "A": "A normal right of every officer",
+   "B": "Allowed if the minister approves",
+   "C": "Serious misconduct",
+   "D": "Allowed only for officers below GL 07"
+  },
+  "answer": "C",
+  "explanation": "Because officers must be neutral and serve any government, partisan political activity is treated as serious misconduct."
+ },
+ {
+  "id": "EHR207-035",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "Which statement about security of tenure in the Nigerian public service is correct?",
+  "options": {
+   "A": "It applies only to political appointees, not career officers",
+   "B": "It is an absolute guarantee that no officer can ever be removed",
+   "C": "Officers can be removed at will by any minister without any laid-down procedure",
+   "D": "Removal must follow laid-down procedure, but it is no absolute guarantee"
+  },
+  "answer": "D",
+  "explanation": "Officers are not removed at will; removal follows disciplinary procedure and retirement comes at a fixed age or length of service. Right-sizing since the 2000s means it is a strong tradition, not an absolute guarantee."
+ },
+ {
+  "id": "EHR207-036",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "A public servant advised against a policy, but the minister approved it. What should the officer do?",
+  "options": {
+   "A": "Carry it out loyally",
+   "B": "Refuse to implement it",
+   "C": "Delay it until the minister changes",
+   "D": "Criticise it publicly in his own name"
+  },
+  "answer": "A",
+  "explanation": "Frank advice comes before the decision and loyal execution after it. The officer must carry out the chosen policy faithfully even if he advised against it."
+ },
+ {
+  "id": "EHR207-037",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "The law that backs the Oath of Secrecy sworn by public officers on appointment is the:",
+  "options": {
+   "A": "Pendleton Act",
+   "B": "Trade Disputes Act",
+   "C": "Public Enterprises Act 1999",
+   "D": "Official Secrets Act 1962"
+  },
+  "answer": "D",
+  "explanation": "Officers swear an Oath of Secrecy on appointment, and keeping official secrets is backed by the Official Secrets Act 1962."
+ },
+ {
+  "id": "EHR207-038",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "Under the Code of Conduct for Public Officers, a full-time public officer may NOT run a private business, profession or trade, except:",
+  "options": {
+   "A": "Farming",
+   "B": "Private consulting",
+   "C": "Running a school",
+   "D": "Trading in shares"
+  },
+  "answer": "A",
+  "explanation": "The Code of Conduct (Fifth Schedule, Part I, to the Constitution) bars full-time officers from running a private business, profession or trade, but farming is allowed. Officers must also declare assets to the Code of Conduct Bureau."
+ },
+ {
+  "id": "EHR207-039",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "A politician asks a Permanent Secretary to employ 50 people from one town without advertising the posts. The correct response is to:",
+  "options": {
+   "A": "Refuse, because it breaks recruitment rules and federal character",
+   "B": "Refer the request to the news media before taking any further action",
+   "C": "Agree, because politicians control the public service",
+   "D": "Agree, but hire only 25 so the quota stays balanced"
+  },
+  "answer": "A",
+  "explanation": "A public servant must resist illegitimate political pressure. Hiring without advertising and from one town breaks the recruitment rules and the federal character principle."
+ },
+ {
+  "id": "EHR207-040",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "In the public service, red tape and slow decisions are best described as:",
+  "options": {
+   "A": "The main purpose of accountability",
+   "B": "Something the Public Service Rules require officers to create",
+   "C": "A feature found only in private firms",
+   "D": "A cost of rule-bound operation and accountability"
+  },
+  "answer": "D",
+  "explanation": "Public money must be spent by procedure and be traceable, so work passes through many rules and levels. Red tape is the cost of that accountability, not its purpose."
+ },
+ {
+  "id": "EHR207-041",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "Which of these is NOT one of the bodies a public officer answers to?",
+  "options": {
+   "A": "The EFCC and ICPC",
+   "B": "The Public Accounts Committee of the legislature",
+   "C": "The Auditor-General",
+   "D": "The shareholders of the ministry"
+  },
+  "answer": "D",
+  "explanation": "A ministry has no shareholders; it is funded by appropriation. Officers answer to the legislature and its PAC, the Auditor-General, anti-corruption bodies, the Code of Conduct Bureau, the media, civil society and the courts."
+ },
+ {
+  "id": "EHR207-042",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "Under which section of the Constitution must the composition of the Government of the Federation reflect Nigeria's federal character?",
+  "options": {
+   "A": "Section 318(1)",
+   "B": "Section 14(3)",
+   "C": "Section 169",
+   "D": "Section 254C"
+  },
+  "answer": "B",
+  "explanation": "Section 14(3) requires the Government of the Federation and its agencies to reflect federal character so that no few states or sectional groups dominate. The Federal Character Commission enforces it."
+ },
+ {
+  "id": "EHR207-043",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "A frequent criticism of the federal character (quota) principle in public-service recruitment is that it:",
+  "options": {
+   "A": "Makes the service too small",
+   "B": "Allows one state to dominate",
+   "C": "Can override strict merit",
+   "D": "Removes all rules on recruitment"
+  },
+  "answer": "C",
+  "explanation": "Quotas share posts across states and promote national unity and inclusion, but they can override strict merit. Preventing domination by a few states is its aim, not a criticism."
+ },
+ {
+  "id": "EHR207-044",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "A state hospital wants low fees for the poor but also new equipment, and has no single profit figure to balance the two. This shows which peculiarity of the public service?",
+  "options": {
+   "A": "Monopoly position in providing services",
+   "B": "Anonymity of the civil servants",
+   "C": "Security of tenure for hospital staff",
+   "D": "Vague, non-profit and conflicting goals"
+  },
+  "answer": "D",
+  "explanation": "The public service pursues the public interest, which is harder to measure than profit, and its goals can conflict, such as low fees versus high quality."
+ },
+ {
+  "id": "EHR207-045",
+  "topic": "3. Peculiarities of the Public Service",
+  "question": "The public service gets its money mainly through:",
+  "options": {
+   "A": "Sales of goods and services to customers at a profit",
+   "B": "Fees paid by civil servants from their salaries",
+   "C": "Shares sold to investors on the stock exchange",
+   "D": "Appropriation in the yearly budget passed by the legislature"
+  },
+  "answer": "D",
+  "explanation": "Funding by appropriation means money comes through the yearly budget passed by the legislature, not from sales."
+ },
+ {
+  "id": "EHR207-046",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "Human resource management is best defined as:",
+  "options": {
+   "A": "Obtaining and keeping a satisfactory and satisfied workforce",
+   "B": "Keeping personnel files and records in a registry",
+   "C": "Recruiting staff only from one's own state or town",
+   "D": "Paying salaries and allowances on time each month"
+  },
+  "answer": "A",
+  "explanation": "HRM is obtaining and keeping a satisfactory and satisfied workforce; it covers recruitment, development, pay, welfare and exit, not just one task."
+ },
+ {
+  "id": "EHR207-047",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "According to Flippo, the functions of HRM are made up of:",
+  "options": {
+   "A": "5 managerial and 5 operative functions",
+   "B": "4 managerial and 6 operative functions",
+   "C": "6 managerial and 4 operative functions",
+   "D": "3 managerial and 5 operative functions"
+  },
+  "answer": "B",
+  "explanation": "Flippo lists 4 managerial functions (planning, organising, directing, controlling) and 6 operative functions (procurement, development, compensation, integration, maintenance, separation)."
+ },
+ {
+  "id": "EHR207-048",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "Which of these is one of Flippo's operative (not managerial) functions of HRM?",
+  "options": {
+   "A": "Planning",
+   "B": "Directing",
+   "C": "Compensation",
+   "D": "Controlling"
+  },
+  "answer": "C",
+  "explanation": "Compensation is operative, with procurement, development, integration, maintenance and separation. Planning, organising, directing and controlling are the managerial functions."
+ },
+ {
+  "id": "EHR207-049",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "Which statement correctly contrasts public and private sector managers?",
+  "options": {
+   "A": "Private managers' leadership changes more often because of elections",
+   "B": "Public managers have clearer measures of success such as profit",
+   "C": "Public managers' authority often does not match their responsibility",
+   "D": "Private managers face heavier oversight from the legislature and auditors"
+  },
+  "answer": "C",
+  "explanation": "In the public sector authority often does not match responsibility, measures of success are few and vague, oversight is heavy and political heads change often. Private managers usually have matched authority and clear profit measures."
+ },
+ {
+  "id": "EHR207-050",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "In the federal public service, entry into GL 07–10 for HND and degree holders is through:",
+  "options": {
+   "A": "Recommendation by a minister",
+   "B": "Promotion from GL 01 only",
+   "C": "A competitive Civil Service entry examination",
+   "D": "Headhunting by recruitment agencies"
+  },
+  "answer": "C",
+  "explanation": "Recruitment authority rests with the FCSC; entry into GL 07–10 is through a competitive entry examination, and vacancies are meant to be advertised."
+ },
+ {
+  "id": "EHR207-051",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "The age limit for entry into the Nigerian public service is:",
+  "options": {
+   "A": "18 to 50",
+   "B": "16 to 45",
+   "C": "21 to 35",
+   "D": "18 to 60"
+  },
+  "answer": "A",
+  "explanation": "Eligibility requires age 18 to 50 at entry. Do not confuse this with retirement, which is at 60 years of age or 35 years of service, whichever comes first."
+ },
+ {
+  "id": "EHR207-052",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "Which of these is NOT one of Stahl's bases of promotion in the public service?",
+  "options": {
+   "A": "Comparative performance",
+   "B": "Federal character quota",
+   "C": "Examination",
+   "D": "Seniority"
+  },
+  "answer": "B",
+  "explanation": "Federal character is a quota rule for spreading posts, not one of Stahl's bases. Stahl's four bases of promotion are comparative performance, seniority, examination and trial on the job."
+ },
+ {
+  "id": "EHR207-053",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "Selection tests in the public service should be judged by their:",
+  "options": {
+   "A": "Objectivity, validity and reliability",
+   "B": "Length, cost and difficulty",
+   "C": "Number of candidates who pass",
+   "D": "Popularity with ministers"
+  },
+  "answer": "A",
+  "explanation": "A good selection test is objective (free of the examiner's bias), valid (measures what it should) and reliable (gives consistent results)."
+ },
+ {
+  "id": "EHR207-054",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "Building the knowledge, skills and attitudes needed for a present task is called:",
+  "options": {
+   "A": "Development",
+   "B": "Training",
+   "C": "Appraisal",
+   "D": "Induction"
+  },
+  "answer": "B",
+  "explanation": "Training is for a present task; development builds wider capacity for future roles over a longer period. Induction is just one type of training."
+ },
+ {
+  "id": "EHR207-055",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "What is the correct order of the four phases of the training cycle?",
+  "options": {
+   "A": "Design, needs analysis, evaluation, implementation",
+   "B": "Evaluation, design, needs analysis, implementation",
+   "C": "Implementation, needs analysis, design, evaluation",
+   "D": "Needs analysis, design, implementation, evaluation"
+  },
+  "answer": "D",
+  "explanation": "The training cycle starts with training needs analysis, then design of the programme, then implementation (delivery), and ends with evaluation."
+ },
+ {
+  "id": "EHR207-056",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "Training needs analysis is carried out at which three levels?",
+  "options": {
+   "A": "Federal, state and local",
+   "B": "Junior, senior and management",
+   "C": "Organisational, occupational and individual",
+   "D": "Induction, on-the-job and institutional training"
+  },
+  "answer": "C",
+  "explanation": "Needs are analysed at the organisational level, the occupational (job) level and the individual level. Induction and on-the-job are types of training, not levels of analysis."
+ },
+ {
+  "id": "EHR207-057",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "The Administrative Staff College of Nigeria (ASCON) and the Public Service Institute of Nigeria (PSIN) are examples of:",
+  "options": {
+   "A": "Trade unions",
+   "B": "Wage commissions",
+   "C": "Anti-corruption agencies",
+   "D": "Government training institutions"
+  },
+  "answer": "D",
+  "explanation": "Public-sector training is planned service-wide and often run in government institutions such as ASCON and PSIN."
+ },
+ {
+  "id": "EHR207-058",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "Two Grade Level 08 officers in different federal ministries earn the same basic salary whatever their output. This reflects:",
+  "options": {
+   "A": "Individual pay bargaining by each officer with the ministry",
+   "B": "A uniform, government-wide salary structure",
+   "C": "Market-based pay set as in private firms",
+   "D": "Bonuses linked to each ministry's profit"
+  },
+  "answer": "B",
+  "explanation": "Public pay follows a uniform structure of grade levels (GL 01–17) with steps, such as CONPSS for the core civil service, so officers on the same grade and step earn the same basic pay."
+ },
+ {
+  "id": "EHR207-059",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "Under the National Minimum Wage (Amendment) Act 2024, the national minimum wage is:",
+  "options": {
+   "A": "₦70,000 a month",
+   "B": "₦30,000 a month",
+   "C": "₦100,000 a month",
+   "D": "₦18,000 a month"
+  },
+  "answer": "A",
+  "explanation": "The 2024 Act raised the minimum wage to ₦70,000 a month; it is the floor for both public and private employers."
+ },
+ {
+  "id": "EHR207-060",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "The Annual Performance Evaluation Report (APER) uses the open system. This means:",
+  "options": {
+   "A": "Anyone can rate the officer",
+   "B": "The report is published in newspapers",
+   "C": "The report is kept secret from the officer",
+   "D": "The officer sees and signs the report"
+  },
+  "answer": "D",
+  "explanation": "In the open system the officer sees and signs the report. APER was introduced after the Udoji reforms of the 1970s and is used mainly for promotion."
+ },
+ {
+  "id": "EHR207-061",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "Which of these is NOT a weakness of APER?",
+  "options": {
+   "A": "It is not linked to rewards such as pay or bonus",
+   "B": "It lacks a proper joint review of targets",
+   "C": "It is based on agreed targets and performance indicators",
+   "D": "It is done only once a year, at the year's end"
+  },
+  "answer": "C",
+  "explanation": "Agreed targets and KPIs are features of the newer Performance Management System that is replacing APER. APER's weaknesses are weak links to rewards, no joint review of targets, once-a-year timing and little use beyond promotion."
+ },
+ {
+  "id": "EHR207-062",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "An officer was excellent all year but came late twice in December, and received a poor rating. This is the:",
+  "options": {
+   "A": "Leniency error",
+   "B": "Recency error",
+   "C": "Central tendency error",
+   "D": "Halo effect"
+  },
+  "answer": "B",
+  "explanation": "Recency error is judging the whole year by the last few weeks. Halo effect is letting one trait colour the whole rating; central tendency is rating everyone average."
+ },
+ {
+  "id": "EHR207-063",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "A rater gives every staff member an 'average' score to avoid trouble. This rating error is:",
+  "options": {
+   "A": "Halo effect",
+   "B": "Strictness",
+   "C": "Central tendency",
+   "D": "Recency"
+  },
+  "answer": "C",
+  "explanation": "Central tendency is rating everyone average instead of separating good and poor performers."
+ },
+ {
+  "id": "EHR207-064",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "A department of 150 staff uses forced distribution with about 20% top, 60% middle and 20% bottom. How many staff go in the middle group?",
+  "options": {
+   "A": "120",
+   "B": "90",
+   "C": "60",
+   "D": "30"
+  },
+  "answer": "B",
+  "explanation": "Middle group = 60% × 150 = 90. The top and bottom groups each get 20% × 150 = 30, and 30 + 90 + 30 = 150."
+ },
+ {
+  "id": "EHR207-065",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "In the public service, all disciplinary proceedings (except criminal cases) should start and finish within:",
+  "options": {
+   "A": "7 days",
+   "B": "60 days",
+   "C": "30 days",
+   "D": "6 months"
+  },
+  "answer": "B",
+  "explanation": "The 60-day rule requires disciplinary proceedings to start and finish within 60 days, except in criminal cases. The FCSC decides dismissal of senior officers."
+ },
+ {
+  "id": "EHR207-066",
+  "topic": "4. Public and Private Sector HRM Practices Compared",
+  "question": "In the private sector, discipline and exit are governed mainly by:",
+  "options": {
+   "A": "The Federal Civil Service Commission",
+   "B": "The contract of employment and the Labour Act",
+   "C": "The Federal Character Commission",
+   "D": "The Public Service Rules"
+  },
+  "answer": "B",
+  "explanation": "Private employment is governed by the contract of employment and the Labour Act (Cap. L1, LFN 2004), with termination usually by notice or pay in lieu."
+ },
+ {
+  "id": "EHR207-067",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "The constitutional body in charge of appointment, promotion and discipline in the Federal Civil Service is the:",
+  "options": {
+   "A": "Federal Civil Service Commission",
+   "B": "Federal Character Commission",
+   "C": "Bureau of Public Enterprises",
+   "D": "National Council on Establishment"
+  },
+  "answer": "A",
+  "explanation": "The Federal Civil Service Commission (FCSC), a federal executive body under s.153, appoints, dismisses and exercises disciplinary control over federal civil servants."
+ },
+ {
+  "id": "EHR207-068",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "Under the Third Schedule of the 1999 Constitution, the Federal Civil Service Commission is made up of:",
+  "options": {
+   "A": "A Chairman and two other members",
+   "B": "A Chairman and not more than 15 other members",
+   "C": "The Head of Service and all Permanent Secretaries",
+   "D": "A Chairman and one member from each state and the FCT"
+  },
+  "answer": "B",
+  "explanation": "Para 10 of Part I of the Third Schedule gives the FCSC a Chairman and not more than 15 other members, appointed by the President subject to Senate confirmation. One member per state and the FCT describes the Federal Character Commission."
+ },
+ {
+  "id": "EHR207-069",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "Which of these is NOT one of the powers of the FCSC under the Constitution?",
+  "options": {
+   "A": "Appointing Permanent Secretaries",
+   "B": "Dismissing such persons",
+   "C": "Exercising disciplinary control over them",
+   "D": "Appointing persons to offices in the Federal Civil Service"
+  },
+  "answer": "A",
+  "explanation": "Permanent Secretaries are appointed by the President under s.171, not by the FCSC. The FCSC appoints, dismisses and disciplines other federal civil servants."
+ },
+ {
+  "id": "EHR207-070",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "Before filling posts of heads of divisions of ministries named by the President, the FCSC must first consult the:",
+  "options": {
+   "A": "Minister of Labour",
+   "B": "Federal Character Commission",
+   "C": "Secretary to the Government of the Federation",
+   "D": "Head of the Civil Service of the Federation"
+  },
+  "answer": "D",
+  "explanation": "Para 11(2) requires the FCSC to consult the Head of the Civil Service of the Federation for such posts."
+ },
+ {
+  "id": "EHR207-071",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "The FCSC delegates part of its powers, mainly over junior staff, to:",
+  "options": {
+   "A": "Ministers and Commissioners of the various ministries",
+   "B": "Trade unions in the federal public service",
+   "C": "The Federal Character Commission and its state offices",
+   "D": "Permanent Secretaries and Heads of Extra-Ministerial Departments"
+  },
+  "answer": "D",
+  "explanation": "Powers over junior staff are delegated to Permanent Secretaries and Heads of Extra-Ministerial Departments; the FCSC keeps the final word on senior staff, including dismissal."
+ },
+ {
+  "id": "EHR207-072",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "The Federal Character Commission is made up of:",
+  "options": {
+   "A": "Three permanent members appointed by the National Assembly for life",
+   "B": "All state Heads of Service, chaired by the HoCSF",
+   "C": "A Chairman and not more than 15 other members",
+   "D": "A Chairman and one member from each of the 36 states and the FCT"
+  },
+  "answer": "D",
+  "explanation": "Para 7 of Part I of the Third Schedule gives the FCC a Chairman plus one member from each state and the FCT, appointed by the President and confirmed by the Senate."
+ },
+ {
+  "id": "EHR207-073",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "Which statement about the Federal Character Commission is correct?",
+  "options": {
+   "A": "It sets and polices recruitment quotas and can prosecute defaulters",
+   "B": "It recruits civil servants directly into all ministries",
+   "C": "It negotiates salaries with the trade unions in the whole public sector",
+   "D": "It is the accounting officer of every ministry"
+  },
+  "answer": "A",
+  "explanation": "The FCC does not recruit. It works out the sharing formula, monitors and enforces proportional sharing of posts, and can take legal measures, including prosecution, against bodies that fail to comply."
+ },
+ {
+  "id": "EHR207-074",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "The Head of the Civil Service of the Federation is appointed by the President under section 171 from among:",
+  "options": {
+   "A": "Retired military officers of general rank",
+   "B": "Permanent Secretaries or officers of equivalent rank",
+   "C": "Chairmen of the governing boards of federal parastatals",
+   "D": "Serving members of the National Assembly"
+  },
+  "answer": "B",
+  "explanation": "Section 171 limits the choice to Permanent Secretaries or officers of equivalent rank in the federal or a state civil service. The HoCSF is the career head of the whole civil service."
+ },
+ {
+  "id": "EHR207-075",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "The official who heads the career civil service, as distinct from the official who coordinates government business and Cabinet, is the:",
+  "options": {
+   "A": "Secretary to the Government of the Federation",
+   "B": "Minister of Establishment",
+   "C": "Head of the Civil Service of the Federation",
+   "D": "Chairman of the FCSC"
+  },
+  "answer": "C",
+  "explanation": "The HoCSF heads the career civil service. The Secretary to the Government of the Federation coordinates government business and Cabinet. The two are often confused."
+ },
+ {
+  "id": "EHR207-076",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "In the establishment function, the 'establishment' refers to:",
+  "options": {
+   "A": "The minister's personal staff",
+   "B": "The approved number of posts (staff strength)",
+   "C": "The pension fund of civil servants",
+   "D": "The building where a ministry's headquarters is located"
+  },
+  "answer": "B",
+  "explanation": "The establishment is the approved number of posts. The establishment function also covers conditions of service, position classification, pay administration, training and service-wide standards."
+ },
+ {
+  "id": "EHR207-077",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "The National Council on Establishment (NCE) is chaired by the:",
+  "options": {
+   "A": "Chairman of the Federal Civil Service Commission",
+   "B": "Minister of Labour and Employment",
+   "C": "Head of the Civil Service of the Federation",
+   "D": "President of the Federal Republic"
+  },
+  "answer": "C",
+  "explanation": "The NCE is chaired by the HoCSF, with members including state Heads of Service, the FCT and the chairmen of the FCSC and the National Salaries, Incomes and Wages Commission."
+ },
+ {
+  "id": "EHR207-078",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "Under his delegated powers, a Permanent Secretary handles appointment, promotion and discipline of officers on:",
+  "options": {
+   "A": "GL 12–14",
+   "B": "GL 01–06",
+   "C": "GL 07–10",
+   "D": "GL 15–17"
+  },
+  "answer": "B",
+  "explanation": "The Permanent Secretary's delegated powers cover junior staff on GL 01–06, advised by the Departmental Appointments Committee and Junior Staff Committees."
+ },
+ {
+  "id": "EHR207-079",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "An officer may be interdicted while a serious misconduct case is pending. During interdiction, the officer receives:",
+  "options": {
+   "A": "Double pay",
+   "B": "Full pay",
+   "C": "No pay at all, by law, until the case ends",
+   "D": "Not more than half pay"
+  },
+  "answer": "D",
+  "explanation": "Interdiction keeps the officer away from duty on not more than half pay while a serious misconduct case is pending."
+ },
+ {
+  "id": "EHR207-080",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "As of 2026, the tenure of a Permanent Secretary is:",
+  "options": {
+   "A": "2 years only, not renewable under any condition",
+   "B": "4 years, renewable once for another 4 years",
+   "C": "8 years, renewable twice for 4 years each",
+   "D": "Until age 70, regardless of years served"
+  },
+  "answer": "B",
+  "explanation": "A Permanent Secretary serves 4 years, renewable once for another 4 subject to satisfactory performance (PSR 2021 Rule 020909, enforced from 27 July 2023). Directors must retire after 8 years on the post."
+ },
+ {
+  "id": "EHR207-081",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "The Department of Personnel Management, headed by the Director of Personnel, was created in every ministry by the 1988 reforms. Federal ministries now call it the:",
+  "options": {
+   "A": "Department of Planning, Research and Statistics",
+   "B": "Department of Human Resource Management",
+   "C": "Department of Finance and Accounts",
+   "D": "Bureau of Public Service Reforms"
+  },
+  "answer": "B",
+  "explanation": "The Department of Personnel Management is now the Department of Human Resource Management, headed by the Director (Human Resource Management). The rename signals a move from record-keeping to developing people."
+ },
+ {
+  "id": "EHR207-082",
+  "topic": "5. Operators of HRM Functions in the Nigerian Public Sector",
+  "question": "A GL 14 officer in a federal ministry faces dismissal for fraud. Who must decide the case?",
+  "options": {
+   "A": "The Permanent Secretary alone",
+   "B": "The Federal Civil Service Commission",
+   "C": "The Junior Staff Committee",
+   "D": "The Director (HRM)"
+  },
+  "answer": "B",
+  "explanation": "Dismissal of senior staff is not delegated, so the case must go to the FCSC. A GL 03 case, by contrast, could be handled by the Permanent Secretary on the Junior Staff Committee's recommendation."
+ },
+ {
+  "id": "EHR207-083",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "The commission of 1945–46 that split the Nigerian public service into Senior and Junior Services was the:",
+  "options": {
+   "A": "Udoji Commission",
+   "B": "Newns Commission",
+   "C": "Harragin Commission",
+   "D": "Adebo Commission"
+  },
+  "answer": "C",
+  "explanation": "The Harragin Commission (1945–46) dealt with salaries and the cost of living and split the service into Senior and Junior Services."
+ },
+ {
+  "id": "EHR207-084",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "The reform commission most linked with MBO, PPBS, a unified grading and salary structure and open performance appraisal is the:",
+  "options": {
+   "A": "Ayida Panel",
+   "B": "Udoji Commission",
+   "C": "Falae Commission",
+   "D": "Foot Commission"
+  },
+  "answer": "B",
+  "explanation": "The Udoji Commission (1972–74) introduced modern management tools such as management by objectives and PPBS, the unified grading structure behind today's grade levels, and open appraisal in place of confidential reports."
+ },
+ {
+  "id": "EHR207-085",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "The Foot Commission of 1948 is mainly associated with:",
+  "options": {
+   "A": "Grading anomalies",
+   "B": "Reversing the 1988 reforms",
+   "C": "Nigerianisation of senior posts",
+   "D": "Creating the daily-wage system for labourers"
+  },
+  "answer": "C",
+  "explanation": "The Foot Commission (1948) dealt with Nigerianisation of senior posts and departmental selection boards."
+ },
+ {
+  "id": "EHR207-086",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "Which of these reform bodies came LAST in time?",
+  "options": {
+   "A": "Adebo Commission",
+   "B": "Ayida Panel",
+   "C": "Udoji Commission",
+   "D": "Dotun Phillips Study Team"
+  },
+  "answer": "B",
+  "explanation": "The order is Adebo (1970–71), Udoji (1972–74), Dotun Phillips (1985) and Ayida (1994). The Ayida Panel reviewed and reversed key parts of the 1988 reforms."
+ },
+ {
+  "id": "EHR207-087",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "The 1988 civil service reforms were given legal force by the:",
+  "options": {
+   "A": "Civil Service (Reorganisation) Decree No. 43 of 1988",
+   "B": "1972 Nigerian Enterprises Promotion Decree",
+   "C": "Trade Disputes Act",
+   "D": "Public Enterprises Act 1999"
+  },
+  "answer": "A",
+  "explanation": "The recommendations of the Dotun Phillips Study Team (1985) took effect through the Civil Service (Reorganisation) Decree No. 43 of 1988, under the Babangida government."
+ },
+ {
+  "id": "EHR207-088",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "The study team whose 1985 report led to the 1988 civil service reforms was headed by:",
+  "options": {
+   "A": "Prof. Dotun Phillips",
+   "B": "Jerome Udoji",
+   "C": "Simeon Adebo",
+   "D": "Allison Ayida"
+  },
+  "answer": "A",
+  "explanation": "The Babangida government set up a study team under Prof. Dotun Phillips in 1985 to review the structure, staffing and working methods of the civil service. Ayida later reviewed those reforms."
+ },
+ {
+  "id": "EHR207-089",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "Under the 1988 reforms, the accounting officer of a ministry became the:",
+  "options": {
+   "A": "Director of Finance and Supplies",
+   "B": "Auditor-General",
+   "C": "Minister",
+   "D": "Permanent Secretary"
+  },
+  "answer": "C",
+  "explanation": "The 1988 reforms made the Minister the chief executive and accounting officer, taking that role from the Permanent Secretary. The Ayida Panel later restored the Permanent Secretary as accounting officer."
+ },
+ {
+  "id": "EHR207-090",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "Under the 1988 reforms, the Permanent Secretary was retitled:",
+  "options": {
+   "A": "Director-General, a political appointment",
+   "B": "Accounting Officer",
+   "C": "Head of Service",
+   "D": "Chief Executive Officer, a permanent career post"
+  },
+  "answer": "A",
+  "explanation": "The Permanent Secretary became the Director-General, a political appointment whose tenure ended with the government that appointed the holder."
+ },
+ {
+  "id": "EHR207-091",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "Which of these was NOT one of the three common departments created in every ministry by the 1988 reforms?",
+  "options": {
+   "A": "Administration and Training",
+   "B": "Finance and Supplies",
+   "C": "Planning, Research and Statistics",
+   "D": "Personnel Management"
+  },
+  "answer": "A",
+  "explanation": "The three common departments were Personnel Management; Finance and Supplies; and Planning, Research and Statistics. Options like 'Administration and Supplies' or 'Personnel and Training' are wrong."
+ },
+ {
+  "id": "EHR207-092",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "Under the 1988 reforms, the maximum number of operational departments allowed in a ministry was:",
+  "options": {
+   "A": "Three",
+   "B": "Twelve",
+   "C": "Eight",
+   "D": "Five"
+  },
+  "answer": "C",
+  "explanation": "Each ministry could have not more than 8 operational departments, besides the three common departments."
+ },
+ {
+  "id": "EHR207-093",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "'Professionalisation' under the 1988 reforms meant that:",
+  "options": {
+   "A": "Only professionals could be ministers",
+   "B": "Each officer built a whole career in one ministry or department",
+   "C": "Officers were posted to a new ministry every year",
+   "D": "Every officer must hold a professional certificate"
+  },
+  "answer": "B",
+  "explanation": "Professionalisation meant officers stayed in one ministry or department for their whole career; inter-ministerial postings of generalists largely stopped and the pool system was abolished."
+ },
+ {
+  "id": "EHR207-094",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "Which of these was a provision of the 1988 reforms?",
+  "options": {
+   "A": "Centralising all personnel powers in the Federal Civil Service Commission",
+   "B": "Restoring the Office of the Head of the Civil Service",
+   "C": "Making the Permanent Secretary a permanent career post",
+   "D": "Decentralising appointment, promotion and discipline to ministries"
+  },
+  "answer": "D",
+  "explanation": "1988 decentralised personnel powers, including over senior staff, to ministries and extra-ministerial departments; the Commission's role shrank to guidance and monitoring. It also scrapped the Office of the Head of the Civil Service."
+ },
+ {
+  "id": "EHR207-095",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "The Audit Alarm Committee created under the 1988 reforms was chaired by the:",
+  "options": {
+   "A": "Accountant-General",
+   "B": "Minister of Finance",
+   "C": "Auditor-General",
+   "D": "Head of Service"
+  },
+  "answer": "C",
+  "explanation": "The Audit Alarm Committee was chaired by the Auditor-General, with the Accountant-General and a Presidency representative as members."
+ },
+ {
+  "id": "EHR207-096",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "Making the top career officer of each ministry a political appointee under the 1988 reforms mainly weakened:",
+  "options": {
+   "A": "The number of departments in each ministry",
+   "B": "Neutrality, permanence and security of tenure at the top",
+   "C": "Financial control over pay and allowances",
+   "D": "The specialised knowledge and skills of professional officers"
+  },
+  "answer": "B",
+  "explanation": "Because the Director-General's tenure depended on the government in power, the reforms weakened the classic neutrality, permanence and security of tenure of the top civil servant."
+ },
+ {
+  "id": "EHR207-097",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "Which of these is a criticism of the 1988 reforms?",
+  "options": {
+   "A": "They were silent on pay and politicised the service",
+   "B": "They made goals too easy to measure",
+   "C": "They focused mainly on raising salaries",
+   "D": "They restored the Head of Service"
+  },
+  "answer": "A",
+  "explanation": "The reforms changed structure and accountability but were silent on pay and management methods, concentrated power in the Presidency and ministers, stated goals in unmeasurable terms and weakened merit by politicising the service."
+ },
+ {
+  "id": "EHR207-098",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "The panel set up in 1994 under the Abacha government that reversed key provisions of the 1988 reforms was the:",
+  "options": {
+   "A": "Ayida Panel",
+   "B": "Gorsuch Commission",
+   "C": "Dotun Phillips Study Team",
+   "D": "Udoji Commission"
+  },
+  "answer": "A",
+  "explanation": "The Ayida Panel (inaugurated 10 November 1994, under Abacha) restored the title of Permanent Secretary, made the Permanent Secretary the accounting officer again, restored the Office of the Head of the Civil Service and returned personnel functions to the Civil Service Commission."
+ },
+ {
+  "id": "EHR207-099",
+  "topic": "6. Public Service Reforms and the 1988 Civil Service Reforms",
+  "question": "Which feature of the 1988 reforms still survives in federal ministries today?",
+  "options": {
+   "A": "Separate HR and Planning, Research and Statistics departments",
+   "B": "The title Director-General for each ministry's top career head",
+   "C": "The abolition of the office of Head of the Civil Service",
+   "D": "The Minister as the accounting officer of the ministry"
+  },
+  "answer": "A",
+  "explanation": "Every federal ministry still has a separate HR department and a Planning, Research and Statistics department, and internal audit units remain. The Director-General title, the abolition of the Head of Service and the Minister as accounting officer were all reversed after the Ayida Panel."
+ },
+ {
+  "id": "EHR207-100",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Negotiation between an employer and workers' organisations to fix terms and conditions of employment and regulate their relationship is called:",
+  "options": {
+   "A": "Arbitration",
+   "B": "Joint consultation",
+   "C": "Administrative fiat",
+   "D": "Collective bargaining"
+  },
+  "answer": "D",
+  "explanation": "Collective bargaining is employer–union negotiation over terms and conditions and the relationship between them. Arbitration is a third party deciding a dispute; fiat is government deciding alone."
+ },
+ {
+  "id": "EHR207-101",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "The term 'collective bargaining' was coined in 1891 by:",
+  "options": {
+   "A": "Tayo Fashoyin",
+   "B": "Edwin Flippo",
+   "C": "Sidney and Beatrice Webb",
+   "D": "Jerome Udoji"
+  },
+  "answer": "C",
+  "explanation": "Sidney and Beatrice Webb coined the term in 1891."
+ },
+ {
+  "id": "EHR207-102",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Setting the national minimum wage in Nigeria differs from ordinary collective bargaining because it is:",
+  "options": {
+   "A": "Decided by each ministry separately for its own staff",
+   "B": "Tripartite: government, organised labour and private employers",
+   "C": "Bipartite: government as employer and the public-sector unions only",
+   "D": "Decided by the National Industrial Court alone"
+  },
+  "answer": "B",
+  "explanation": "Collective bargaining is bipartite (employer and unions). The national minimum wage is set tripartitely, by government, organised labour and private employers."
+ },
+ {
+  "id": "EHR207-103",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Which of these is a peculiar feature of collective bargaining in the public sector?",
+  "options": {
+   "A": "Strikes are never restricted",
+   "B": "The employer is also the lawmaker and regulator",
+   "C": "The employer is a private shareholder",
+   "D": "Pay comes from the employer's profits"
+  },
+  "answer": "B",
+  "explanation": "In the public sector the employer is government, which also makes the laws and regulates; pay comes from public funds, many services are essential, and government negotiators are themselves employees."
+ },
+ {
+  "id": "EHR207-104",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "The first public-service union in Nigeria, the Nigerian Civil Service Union, was inaugurated in:",
+  "options": {
+   "A": "1938",
+   "B": "1948",
+   "C": "1912",
+   "D": "1978"
+  },
+  "answer": "C",
+  "explanation": "The Nigerian Civil Service Union was inaugurated on 19 August 1912. The first bargaining machinery, the Whitley Councils, came later, in 1948."
+ },
+ {
+  "id": "EHR207-105",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Formal collective bargaining in the Nigerian public service began in 1948 with the:",
+  "options": {
+   "A": "Nigeria Labour Congress",
+   "B": "Trade Union Ordinance",
+   "C": "Tudor Davies Commission",
+   "D": "Whitley Councils"
+  },
+  "answer": "D",
+  "explanation": "The Whitley Councils (1, 2 and 3), set up in 1948 on the British model, mark the start of formal bargaining in the civil service. The Trade Union Ordinance (1938) gave unions legal recognition."
+ },
+ {
+  "id": "EHR207-106",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "In 1978, Nigerian unions were restructured into 42 industrial unions under a single central body, the:",
+  "options": {
+   "A": "Joint National Public Service Negotiating Council",
+   "B": "Association of Senior Civil Servants of Nigeria",
+   "C": "Nigeria Labour Congress",
+   "D": "Nigerian Civil Service Union"
+  },
+  "answer": "C",
+  "explanation": "The 1978 restructuring grouped unions into 42 industrial unions under the Nigeria Labour Congress (NLC)."
+ },
+ {
+  "id": "EHR207-107",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Bargaining for parastatals, universities and public corporations takes place mainly through:",
+  "options": {
+   "A": "The Federal Character Commission",
+   "B": "National Joint Industrial Councils",
+   "C": "The Bureau of Public Enterprises (BPE)",
+   "D": "The Code of Conduct Bureau"
+  },
+  "answer": "B",
+  "explanation": "Civil servants bargain through the National Public Service Negotiating Councils, while parastatals and other public bodies use National Joint Industrial Councils for each industry group."
+ },
+ {
+  "id": "EHR207-108",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Agreements reached in the public-service negotiating councils go for clearance to the:",
+  "options": {
+   "A": "National Industrial Court",
+   "B": "Industrial Arbitration Panel",
+   "C": "National Council on Establishment",
+   "D": "Federal Character Commission"
+  },
+  "answer": "C",
+  "explanation": "Agreements go to the National Council on Establishment (NCE), chaired by the HoCSF, and then to government for approval."
+ },
+ {
+  "id": "EHR207-109",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "According to Fashoyin, which of these is NOT one of the three subsystems of public-sector wage determination?",
+  "options": {
+   "A": "Market forces of supply and demand",
+   "B": "Collective bargaining with public-sector unions",
+   "C": "Administrative fiat (circulars)",
+   "D": "Ad hoc wage commissions"
+  },
+  "answer": "A",
+  "explanation": "Market forces of supply and demand are not one of Fashoyin's subsystems. His three subsystems are collective bargaining, administrative fiat (unilateral rules and circulars) and ad hoc wage commissions."
+ },
+ {
+  "id": "EHR207-110",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "In practice, public-sector pay in Nigeria is set mainly by:",
+  "options": {
+   "A": "Free collective bargaining",
+   "B": "Administrative fiat and wage commissions",
+   "C": "Individual negotiation",
+   "D": "Decisions of the National Industrial Court"
+  },
+  "answer": "B",
+  "explanation": "Although bargaining councils cover salaries on paper, salaries and fringe benefits are usually left out in practice; pay is set more often by fiat and wage commissions."
+ },
+ {
+  "id": "EHR207-111",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Which of these is NOT a reason governments avoid full collective bargaining in the public sector?",
+  "options": {
+   "A": "The sovereignty doctrine of the state as employer",
+   "B": "Limits on strikes in essential services such as health and power",
+   "C": "The cost of any settlement to the public budget",
+   "D": "Government negotiators have no personal stake in the outcome"
+  },
+  "answer": "D",
+  "explanation": "The opposite is true: government negotiators are themselves employees who gain from the deal, a conflict of interest. Sovereignty, essential-services limits, cost and the size of teams are the other reasons."
+ },
+ {
+  "id": "EHR207-112",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Under the Trade Disputes Act, which comes FIRST after internal machinery fails?",
+  "options": {
+   "A": "Arbitration by the Industrial Arbitration Panel",
+   "B": "Reference to the National Industrial Court",
+   "C": "Conciliation by a conciliator the Minister appoints",
+   "D": "Mediation by a mutually agreed mediator"
+  },
+  "answer": "D",
+  "explanation": "The order is internal machinery, then a mediator within 7 days (s.4), report to the Minister (s.6), conciliation (s.8), arbitration by the IAP (s.9) and the NICN (s.14)."
+ },
+ {
+  "id": "EHR207-113",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Under the Trade Disputes Act, the Industrial Arbitration Panel must make its award within:",
+  "options": {
+   "A": "14 days",
+   "B": "3 days",
+   "C": "21 days",
+   "D": "7 days"
+  },
+  "answer": "C",
+  "explanation": "The Minister refers the dispute to the IAP within 14 days of the report, and the IAP makes its award within 21 days. Parties may object within 7 days of the Minister's notice."
+ },
+ {
+  "id": "EHR207-114",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Which statement about the Industrial Arbitration Panel (IAP) and the National Industrial Court (NICN) is correct?",
+  "options": {
+   "A": "The IAP is arbitration; the NICN is the court whose award is binding",
+   "B": "Both are the same body",
+   "C": "The IAP is a court and the NICN is an arbitration body",
+   "D": "The NICN comes before the IAP in every dispute"
+  },
+  "answer": "A",
+  "explanation": "The IAP is arbitration; if there is an objection to its award, the dispute goes to the NICN, the court, whose award is binding. The NICN has exclusive jurisdiction over labour disputes under s.254C."
+ },
+ {
+  "id": "EHR207-115",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Workers in the federal civil service are in an essential service under the Trade Disputes Act. If their dispute is reported to the Minister, the Minister refers it:",
+  "options": {
+   "A": "Directly to the NICN within 7 days",
+   "B": "To the Federal Civil Service Commission",
+   "C": "To the Industrial Arbitration Panel within 14 days",
+   "D": "Back to the union for a strike vote"
+  },
+  "answer": "A",
+  "explanation": "Under s.17, essential-service disputes go straight to the NICN within 7 days of the report, skipping the IAP. The First Schedule lists the public service of the Federation and the States as an essential service."
+ },
+ {
+  "id": "EHR207-116",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "A union and a federal agency fail to agree on 2 March. A mediator is appointed on the last allowed day, and nothing is settled within 7 days of that appointment. By what date must the union report the dispute to the Minister?",
+  "options": {
+   "A": "9 March",
+   "B": "16 March",
+   "C": "26 March",
+   "D": "19 March"
+  },
+  "answer": "D",
+  "explanation": "Mediator by 2 + 7 = 9 March. Not settled within 7 days: 9 + 7 = 16 March. Report to the Minister within 3 days: 16 + 3 = 19 March. (26 March is the last day for the Minister to refer an essential-service dispute to the NICN.)"
+ },
+ {
+  "id": "EHR207-117",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "Under the National Minimum Wage (Amendment) Act 2024, the minimum wage rose from ₦30,000 to ₦70,000 a month and the review cycle changed from:",
+  "options": {
+   "A": "3 years to 5 years",
+   "B": "10 years to 5 years",
+   "C": "5 years to 3 years",
+   "D": "5 years to 2 years"
+  },
+  "answer": "C",
+  "explanation": "The 2024 Act raised the minimum wage to ₦70,000 a month and shortened the review cycle from 5 years to 3 years."
+ },
+ {
+  "id": "EHR207-118",
+  "topic": "7. Collective Bargaining in the Public Sector",
+  "question": "A GL 01 worker earned ₦62,000 a month before the 2024 minimum wage Act. By how much must his yearly pay rise to meet the new minimum of ₦70,000 a month?",
+  "options": {
+   "A": "₦96,000",
+   "B": "₦744,000",
+   "C": "₦8,000",
+   "D": "₦84,000"
+  },
+  "answer": "A",
+  "explanation": "Monthly increase = ₦70,000 − ₦62,000 = ₦8,000. Yearly increase = ₦8,000 × 12 = ₦96,000. (₦8,000 is the monthly figure, not the yearly one.)"
+ },
+ {
+  "id": "EHR207-119",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Filling a vacancy with a person not already in the public service is called:",
+  "options": {
+   "A": "Reassignment",
+   "B": "Posting",
+   "C": "Secondment",
+   "D": "Recruitment"
+  },
+  "answer": "D",
+  "explanation": "Recruitment brings in someone from outside the public service. Posting, secondment and reassignment move officers who are already in the service."
+ },
+ {
+  "id": "EHR207-120",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Which of these is NOT one of the four types of direct appointment under the Public Service Rules?",
+  "options": {
+   "A": "Honorary appointment",
+   "B": "Appointment on probation to a pensionable post",
+   "C": "Contract appointment",
+   "D": "Trainee (pupil) appointment"
+  },
+  "answer": "A",
+  "explanation": "Honorary appointment is not one of the PSR's types of direct appointment. The four types are trainee (pupil), on probation to a pensionable post (the normal route), contract (non-pensionable, fixed period) and temporary."
+ },
+ {
+  "id": "EHR207-121",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "A 52-year-old engineer wants to work for the federal government. Under the PSR he can be engaged only:",
+  "options": {
+   "A": "After changing his date of birth",
+   "B": "As a trainee",
+   "C": "On contract",
+   "D": "On a pensionable appointment on probation"
+  },
+  "answer": "C",
+  "explanation": "First appointment to a pensionable post is limited to ages 18 to 50, and contract appointment is used for people aged 50 or over. Trying to change a date of birth is serious misconduct."
+ },
+ {
+  "id": "EHR207-122",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "The normal period of probation for a new officer in the public service is:",
+  "options": {
+   "A": "2 years",
+   "B": "6 months",
+   "C": "3 years",
+   "D": "1 year"
+  },
+  "answer": "A",
+  "explanation": "Probation is 2 years. Prior relevant service can reduce it, but never below a minimum of 6 months."
+ },
+ {
+  "id": "EHR207-123",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "An officer's appointment becomes permanent (pensionable) after satisfactory probation. This is called:",
+  "options": {
+   "A": "Gazetting",
+   "B": "Increment",
+   "C": "Confirmation",
+   "D": "Secondment"
+  },
+  "answer": "C",
+  "explanation": "Confirmation makes the appointment permanent after a satisfactory probation and passing any prescribed examination. Probation is the trial period itself."
+ },
+ {
+  "id": "EHR207-124",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "The permanent release of an officer to another service or post is called:",
+  "options": {
+   "A": "Reassignment",
+   "B": "Secondment",
+   "C": "Acting appointment",
+   "D": "Transfer"
+  },
+  "answer": "D",
+  "explanation": "Transfer is permanent ('T for total'); secondment is a temporary release ('S for short-term')."
+ },
+ {
+  "id": "EHR207-125",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "A Director of Finance in the Ministry of Works is lent for 2 years to the ECOWAS Commission. This is a:",
+  "options": {
+   "A": "Posting",
+   "B": "Reassignment",
+   "C": "Transfer",
+   "D": "Secondment"
+  },
+  "answer": "D",
+  "explanation": "A temporary release to another government, an approved body or an international organisation is a secondment: 2 years at first and 4 years at most in total."
+ },
+ {
+  "id": "EHR207-126",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Which statement about an acting appointment is correct?",
+  "options": {
+   "A": "It can be backdated by any length of time that the ministry itself wants",
+   "B": "It is for a vacant higher post and needs FCSC approval and gazetting",
+   "C": "It is made to cover a short absence of a few days only",
+   "D": "It is a test of the officer's fitness for promotion"
+  },
+  "answer": "B",
+  "explanation": "An acting appointment is for a vacant higher post, needs FCSC approval and gazetting, is not a test for promotion, and cannot be backdated more than 6 months. No acting allowance is paid for 14 days or fewer."
+ },
+ {
+  "id": "EHR207-127",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Estacode is an allowance paid for:",
+  "options": {
+   "A": "Official travel outside Nigeria",
+   "B": "Overtime work",
+   "C": "Housing",
+   "D": "Official travel within Nigeria only"
+  },
+  "answer": "A",
+  "explanation": "Estacode is for official travel abroad. The duty tour allowance is for official travel within Nigeria; mixing the two is a common trap."
+ },
+ {
+  "id": "EHR207-128",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "In the public service, junior staff are on:",
+  "options": {
+   "A": "GL 01–10",
+   "B": "GL 07–17",
+   "C": "GL 01–03",
+   "D": "GL 01–06"
+  },
+  "answer": "D",
+  "explanation": "Junior staff are on GL 01–06; senior staff are on GL 07 and above."
+ },
+ {
+  "id": "EHR207-129",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "An officer who is not hospitalised can take sick leave of up to:",
+  "options": {
+   "A": "3 months a year",
+   "B": "14 days a year",
+   "C": "42 days a year",
+   "D": "6 months a year"
+  },
+  "answer": "C",
+  "explanation": "Sick leave is up to 42 days a year if not hospitalised and up to 3 months if hospitalised; beyond that a Medical Board decides."
+ },
+ {
+  "id": "EHR207-130",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Under the PSR, general inefficiency usually leads to termination after how many written warnings?",
+  "options": {
+   "A": "One",
+   "B": "Five",
+   "C": "Three",
+   "D": "Two"
+  },
+  "answer": "C",
+  "explanation": "General inefficiency (cumulative shortcomings) leads to termination after 3 written warnings, with 1 month's notice or pay in lieu."
+ },
+ {
+  "id": "EHR207-131",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Which of these is classified as serious misconduct rather than ordinary misconduct?",
+  "options": {
+   "A": "Holding more than one full-time paid job",
+   "B": "Sleeping on duty during official working hours",
+   "C": "Habitual lateness to the office",
+   "D": "Improper dress while at the office"
+  },
+  "answer": "A",
+  "explanation": "Holding more than one full-time paid job is serious misconduct, along with bribery, falsifying records, partisan politics and sexual harassment. Lateness, sleeping on duty and improper dress are misconduct."
+ },
+ {
+  "id": "EHR207-132",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Which statement correctly distinguishes interdiction from suspension?",
+  "options": {
+   "A": "Interdiction is on not more than half pay; suspension is without pay",
+   "B": "Interdiction is without pay; suspension is on half pay",
+   "C": "Both are on full pay",
+   "D": "Both end the officer's appointment"
+  },
+  "answer": "A",
+  "explanation": "Interdiction keeps the officer off duty on not more than half pay (full arrears if cleared); suspension removes the officer from duty without pay pending the final decision. Neither ends the appointment."
+ },
+ {
+  "id": "EHR207-133",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "An officer answers a query, but the explanation does not clear him and no punishment is given. The usual outcome is:",
+  "options": {
+   "A": "Interdiction",
+   "B": "Surcharge",
+   "C": "Dismissal",
+   "D": "A letter of advice"
+  },
+  "answer": "D",
+  "explanation": "A query has three outcomes: exculpated (no action); not exculpated but not punished (letter of advice); not exculpated and punished."
+ },
+ {
+  "id": "EHR207-134",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Making an officer pay for a loss caused by his neglect is called:",
+  "options": {
+   "A": "Interdiction",
+   "B": "Estacode",
+   "C": "Surcharge",
+   "D": "A fine"
+  },
+  "answer": "C",
+  "explanation": "Surcharge recovers a loss caused by an officer's neglect. Fines are not a punishment under the PSR."
+ },
+ {
+  "id": "EHR207-135",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Under the PSR, compulsory retirement in the core civil service is at:",
+  "options": {
+   "A": "60 years of age or 35 years of service, whichever is later",
+   "B": "65 years of age or 40 years of service, whichever is earlier",
+   "C": "60 years of age or 35 years of service, whichever is earlier",
+   "D": "70 years of age only"
+  },
+  "answer": "C",
+  "explanation": "Officers retire at 60 years of age or 35 years of pensionable service, whichever comes first; no officer may stay beyond the earlier date."
+ },
+ {
+  "id": "EHR207-136",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Musa was born on 10 March 1970 and joined the federal civil service on 1 April 1995. When must he retire?",
+  "options": {
+   "A": "1 April 2030",
+   "B": "1 April 2025",
+   "C": "10 March 2035",
+   "D": "10 March 2030"
+  },
+  "answer": "D",
+  "explanation": "Age 60 falls on 10 March 2030; 35 years of service falls on 1 April 2030. The earlier date applies, so he retires on 10 March 2030."
+ },
+ {
+  "id": "EHR207-137",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Bisi was born on 1 June 1972 and joined the service on 1 June 1993. At what age does she retire?",
+  "options": {
+   "A": "56",
+   "B": "65",
+   "C": "60",
+   "D": "58"
+  },
+  "answer": "A",
+  "explanation": "Age 60 would be 1 June 2032, but 35 years of service ends on 1 June 2028. The earlier date applies, so she retires in 2028, aged 2028 − 1972 = 56."
+ },
+ {
+  "id": "EHR207-138",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "According to the June 2026 Head of Service circular on Public Service Rule 120243, the 3 months before an officer's retirement are:",
+  "options": {
+   "A": "A compulsory leave period spent at home",
+   "B": "A period on half pay before pension starts",
+   "C": "A notice period during which the officer stays at post",
+   "D": "A period of suspension from duty without pay"
+  },
+  "answer": "C",
+  "explanation": "The so-called '3-month pre-retirement leave' has no basis in the PSR; the 3 months are a notice period. The officer stays at post, attends a pre-retirement workshop in month 1 and completes service and pension records in months 2–3."
+ },
+ {
+  "id": "EHR207-139",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Under the Contributory Pension Scheme of the Pension Reform Act 2014, the minimum contributions are:",
+  "options": {
+   "A": "Employee 7.5% and employer 7.5%",
+   "B": "Employee 10% and employer 8%",
+   "C": "Employer 18% only",
+   "D": "Employee 8% and employer 10%"
+  },
+  "answer": "D",
+  "explanation": "The employee pays at least 8% and the employer at least 10% of monthly emoluments (basic + housing + transport), 18% in total, into the employee's Retirement Savings Account."
+ },
+ {
+  "id": "EHR207-140",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "An officer earns a monthly basic salary of ₦200,000, housing allowance of ₦100,000 and transport allowance of ₦50,000. What is the TOTAL minimum monthly pension contribution (employee plus employer)?",
+  "options": {
+   "A": "₦36,000",
+   "B": "₦35,000",
+   "C": "₦63,000",
+   "D": "₦28,000"
+  },
+  "answer": "C",
+  "explanation": "Emoluments = 200,000 + 100,000 + 50,000 = ₦350,000. Employee 8% = ₦28,000; employer 10% = ₦35,000; total = ₦63,000, which is 18% of ₦350,000. (₦36,000 is 18% of basic salary alone, which leaves out housing and transport.)"
+ },
+ {
+  "id": "EHR207-141",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "Using the same officer (emoluments of ₦350,000 a month), the employee's own minimum monthly pension contribution is:",
+  "options": {
+   "A": "₦63,000",
+   "B": "₦16,000",
+   "C": "₦28,000",
+   "D": "₦35,000"
+  },
+  "answer": "C",
+  "explanation": "Employee contribution = 8% × ₦350,000 = ₦28,000. (₦16,000 is 8% of basic salary only; ₦35,000 is the employer's 10%.)"
+ },
+ {
+  "id": "EHR207-142",
+  "topic": "8. The Public Service Rules and Common HRM Terms",
+  "question": "The document that sets entry qualifications, duties and career path for each cadre is the:",
+  "options": {
+   "A": "Official Gazette",
+   "B": "Scheme of Service",
+   "C": "Oath of Secrecy",
+   "D": "Establishment Circular on estacode"
+  },
+  "answer": "B",
+  "explanation": "A Scheme of Service sets the entry qualifications, duties and career path for a cadre, such as the Administrative or Accountant cadre."
+ },
+ {
+  "id": "EHR207-143",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "Designing and running HR activities so that they serve the organisation's long-term goals, instead of treating them as routine paperwork, is called:",
+  "options": {
+   "A": "Personnel administration",
+   "B": "Collective bargaining",
+   "C": "Establishment control",
+   "D": "Strategic human resource management"
+  },
+  "answer": "D",
+  "explanation": "Strategic HRM aligns planning, recruitment, development, reward, appraisal and exit with long-term organisational goals. Traditional personnel administration focuses on applying rules and keeping records."
+ },
+ {
+  "id": "EHR207-144",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "A ministry that must go digital recruits and trains ICT staff. This alignment of HR policy with organisational strategy is called:",
+  "options": {
+   "A": "Horizontal fit",
+   "B": "Vertical fit",
+   "C": "Central tendency",
+   "D": "Federal character"
+  },
+  "answer": "B",
+  "explanation": "Vertical fit (integration) means HR policies are aligned with the organisation's strategy. Horizontal fit means HR practices support one another."
+ },
+ {
+  "id": "EHR207-145",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "When appraisal results feed directly into training and promotion decisions, the HR practices show:",
+  "options": {
+   "A": "Administrative fiat",
+   "B": "Vertical fit",
+   "C": "Anonymity",
+   "D": "Horizontal fit"
+  },
+  "answer": "D",
+  "explanation": "Horizontal fit means the HR practices support one another, as when appraisal informs training and promotion."
+ },
+ {
+  "id": "EHR207-146",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "Which of these describes strategic HRM rather than traditional personnel administration?",
+  "options": {
+   "A": "Staff seen as an asset (human capital)",
+   "B": "Staff seen as a cost",
+   "C": "HR unit as clerical support",
+   "D": "A day-to-day, short-term focus"
+  },
+  "answer": "A",
+  "explanation": "Strategic HRM treats staff as an asset, takes a long-term view and makes HR a partner in planning. Seeing staff as a cost, treating the HR unit as clerical support and a day-to-day, short-term focus all describe traditional personnel administration."
+ },
+ {
+  "id": "EHR207-147",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "Having the right number and the right kind of people, in the right place, at the right time, is Vetter's definition of:",
+  "options": {
+   "A": "Collective bargaining (negotiation)",
+   "B": "Performance appraisal (review)",
+   "C": "Job evaluation (grading of posts)",
+   "D": "Manpower (human resource) planning"
+  },
+  "answer": "D",
+  "explanation": "Vetter defines manpower planning as getting the right number and kind of people in the right place at the right time, doing work that benefits both the organisation and the individual."
+ },
+ {
+  "id": "EHR207-148",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "What is the correct order of Cole's three stages of manpower planning?",
+  "options": {
+   "A": "Evaluate existing resources, forecast future requirements, plan action",
+   "B": "Forecast requirements, evaluate resources, plan action",
+   "C": "Recruit, train, appraise",
+   "D": "Plan action, forecast requirements, evaluate resources"
+  },
+  "answer": "A",
+  "explanation": "Cole's stages are: evaluate existing resources (the manpower inventory), forecast future requirements, then plan action to close the gap."
+ },
+ {
+  "id": "EHR207-149",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "Which of these is NOT a forecasting method used in manpower planning?",
+  "options": {
+   "A": "Time series",
+   "B": "Federal character quota",
+   "C": "Work study",
+   "D": "Ratios"
+  },
+  "answer": "B",
+  "explanation": "Forecasting methods include ratios (staff per output), time series (past trends), managerial judgement and work study (O&M). The federal character quota is a rule on sharing posts, not a forecasting method."
+ },
+ {
+  "id": "EHR207-150",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "A ministry's inventory shows that 40 of its 120 accountants are aged 56 or over, so most will retire within 4 years. What fraction of the cadre is at risk of retiring in that period?",
+  "options": {
+   "A": "Three-quarters",
+   "B": "One-third",
+   "C": "Two-fifths",
+   "D": "One-quarter"
+  },
+  "answer": "B",
+  "explanation": "40 ÷ 120 = 1/3, about 33.3% of the cadre. Strategic action would be to recruit and train graduate trainees now rather than wait for a sudden gap."
+ },
+ {
+  "id": "EHR207-151",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "In government, what most limits what a manpower plan can do?",
+  "options": {
+   "A": "Market competition for customers, sales and market share",
+   "B": "The establishment (approved posts) and the budget",
+   "C": "The number of shareholders in the agency",
+   "D": "The profit target set by the board"
+  },
+  "answer": "B",
+  "explanation": "A vacancy cannot be filled unless the post exists on the establishment and is funded in the budget."
+ },
+ {
+  "id": "EHR207-152",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "Which of these was NOT one of the six pillars of FCSSIP25 (the Federal Civil Service Strategy and Implementation Plan, 2021–2025)?",
+  "options": {
+   "A": "IPPIS-HR",
+   "B": "Performance Management System",
+   "C": "Digitalisation",
+   "D": "Privatisation of ministries"
+  },
+  "answer": "D",
+  "explanation": "Privatisation of ministries was never a pillar of FCSSIP25. The six pillars were capability building and talent management, the Performance Management System, IPPIS-HR, innovation, digitalisation and staff welfare."
+ },
+ {
+  "id": "EHR207-153",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "In the name FCSSIP25, the '25' refers to:",
+  "options": {
+   "A": "The end year of the plan, 2025",
+   "B": "The number of ministries covered",
+   "C": "The number of pillars",
+   "D": "The number of reforms since 1945"
+  },
+  "answer": "A",
+  "explanation": "FCSSIP25 covered 2021–2025, so '25' is the end year. It had 6 pillars."
+ },
+ {
+  "id": "EHR207-154",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "The Performance Management System (PMS) is an example of strategic HRM mainly because it:",
+  "options": {
+   "A": "Removes all formal appraisal of officers",
+   "B": "Is based on seniority and the length of service alone",
+   "C": "Links agreed targets to national goals and to reward",
+   "D": "Is a yearly form used only for promotion"
+  },
+  "answer": "C",
+  "explanation": "Under the PMS, officers set yearly targets agreed with supervisors and linked to departmental and national goals, and performance drives promotion and reward. The old APER was not tied to rewards."
+ },
+ {
+  "id": "EHR207-155",
+  "topic": "9. Strategic HRM in the Public Sector",
+  "question": "Which of these is NOT a constraint on strategic HRM in government?",
+  "options": {
+   "A": "Uniform salary structures that limit rewards for top performers",
+   "B": "Rigid rules such as the PSR and Financial Regulations",
+   "C": "Clear profit targets that are easy to measure",
+   "D": "Frequent changes of political leaders"
+  },
+  "answer": "C",
+  "explanation": "Clear, easy-to-measure profit targets are NOT a constraint, because government has no such targets: it lacks a single measure like profit, so its vague or conflicting goals are the constraint. Rigid rules such as the PSR and Financial Regulations, frequent changes of political leaders and uniform salary structures that limit rewards are real constraints, along with patronage, quotas and generalist staff."
+ },
+ {
+  "id": "EHR207-156",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "Removing names on the payroll that have no real worker behind them is called:",
+  "options": {
+   "A": "Secondment (posting an officer to another body)",
+   "B": "Right-sizing (cutting real staff)",
+   "C": "Monetisation (cash for benefits)",
+   "D": "Payroll cleaning (removing ghost workers)"
+  },
+  "answer": "D",
+  "explanation": "Payroll cleaning removes ghost workers: names on the payroll with no real worker. Right-sizing reduces real staff numbers to what is needed."
+ },
+ {
+  "id": "EHR207-157",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "The monetisation policy, effective from 2003, meant that:",
+  "options": {
+   "A": "Benefits in kind, such as houses and cars, became cash allowances",
+   "B": "Ministries began selling services for profit",
+   "C": "Civil servants were paid in foreign currency",
+   "D": "All allowances were abolished and merged into salary"
+  },
+  "answer": "A",
+  "explanation": "Under monetisation, in-kind benefits (government houses, cars, drivers, utilities, furniture) became cash allowances paid with salary, and many quarters and vehicles were sold."
+ },
+ {
+  "id": "EHR207-158",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "SERVICOM (Service Compact with All Nigerians), set up on 21 March 2004, is mainly concerned with:",
+  "options": {
+   "A": "Improving service delivery to citizens",
+   "B": "Paying salaries directly to workers",
+   "C": "Fixing the national minimum wage",
+   "D": "Catching and prosecuting corrupt officers"
+  },
+  "answer": "A",
+  "explanation": "SERVICOM aims to improve service delivery; MDAs publish service charters and SERVICOM units monitor compliance. Catching corrupt officers is the work of the ICPC and EFCC."
+ },
+ {
+  "id": "EHR207-159",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "The Economic and Financial Crimes Commission (EFCC) was established by an Act of:",
+  "options": {
+   "A": "2002",
+   "B": "2011",
+   "C": "2004",
+   "D": "2000"
+  },
+  "answer": "A",
+  "explanation": "The EFCC Act was passed in 2002. The ICPC Act was signed on 13 June 2000, SERVICOM began in 2004 and the Freedom of Information Act came in 2011."
+ },
+ {
+  "id": "EHR207-160",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "The Integrated Personnel and Payroll Information System (IPPIS) is best described as:",
+  "options": {
+   "A": "A pension fund administrator for federal workers",
+   "B": "An appraisal system that replaced APER in the federal civil service",
+   "C": "A training institute for civil servants based in Abuja",
+   "D": "A central payroll and personnel database that pays workers directly"
+  },
+  "answer": "D",
+  "explanation": "IPPIS is a payroll and personnel system that pays federal workers directly and checks their records. The appraisal system that replaced APER is the PMS."
+ },
+ {
+  "id": "EHR207-161",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "IPPIS has been managed since October 2008 by the:",
+  "options": {
+   "A": "Federal Character Commission (FCC)",
+   "B": "Federal Civil Service Commission (FCSC)",
+   "C": "Bureau of Public Enterprises (BPE)",
+   "D": "Office of the Accountant-General of the Federation"
+  },
+  "answer": "D",
+  "explanation": "IPPIS went live in April 2007 with 7 pilot MDAs, and the Office of the Accountant-General of the Federation has managed it since October 2008."
+ },
+ {
+  "id": "EHR207-162",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "The Performance Management System announced in November 2020 replaced the:",
+  "options": {
+   "A": "SERVICOM service charter of 2004",
+   "B": "Annual Performance Evaluation Report (APER)",
+   "C": "Public Service Rules (PSR 2008)",
+   "D": "Integrated Personnel and Payroll Information System (IPPIS)"
+  },
+  "answer": "B",
+  "explanation": "The PMS replaced the paper-based APER. Officers set yearly targets online, agreed with supervisors and linked to departmental and national goals, and promotion is based on PMS records."
+ },
+ {
+  "id": "EHR207-163",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "Under the Harmonised Retirement Age for Teachers in Nigeria Act (2022), teachers retire at:",
+  "options": {
+   "A": "65 years of age or 40 years of service, whichever is earlier",
+   "B": "60 years of age or 35 years of service, whichever is earlier",
+   "C": "65 years of age or 35 years of service, whichever is later",
+   "D": "70 years of age"
+  },
+  "answer": "A",
+  "explanation": "Teachers retire at 65 years of age or 40 years of pensionable service, whichever is earlier. The core civil service remains at 60 / 35."
+ },
+ {
+  "id": "EHR207-164",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "A teacher was born on 1 May 1967 and started work on 1 May 1990. Under the 2022 teachers' retirement law, in which year does she retire?",
+  "options": {
+   "A": "2027",
+   "B": "2025",
+   "C": "2032",
+   "D": "2030"
+  },
+  "answer": "D",
+  "explanation": "Age 65 = 1 May 2032; 40 years of service = 1 May 2030. The earlier date applies, so she retires in 2030, aged 63. (2025 would apply to a core civil servant with the same dates: 35 years of service at age 58.)"
+ },
+ {
+  "id": "EHR207-165",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "Under the Constitution (Fifth Alteration) (No. 37) Act signed in June 2023, judicial officers of the superior courts retire at:",
+  "options": {
+   "A": "75",
+   "B": "70",
+   "C": "65",
+   "D": "60"
+  },
+  "answer": "B",
+  "explanation": "The 2023 alteration set 70 years for judicial officers of the superior courts; High Court judges and others moved up from 65."
+ },
+ {
+  "id": "EHR207-166",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "As of November 2026, the proposal to move all core civil servants to retirement at 65 years of age or 40 years of service is:",
+  "options": {
+   "A": "Law since the 2024 minimum wage Act",
+   "B": "Already law under the PSR 2021",
+   "C": "Law only for Directors",
+   "D": "Only a union demand, not law"
+  },
+  "answer": "D",
+  "explanation": "The core federal civil service still retires at 60 / 35. As of November 2026, moving all civil servants to 65 / 40 was only a union demand."
+ },
+ {
+  "id": "EHR207-167",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "The tenure policy for Permanent Secretaries and Directors was introduced in 2009, suspended in 2016, and restored by:",
+  "options": {
+   "A": "The revised PSR 2021 (Rule 020909), enforced from July 2023",
+   "B": "The National Minimum Wage (Amendment) Act 2024",
+   "C": "The 1988 Civil Service Reorganisation Decree",
+   "D": "The Pension Reform Act 2014 and its guidelines"
+  },
+  "answer": "A",
+  "explanation": "The revised PSR 2021, Rule 020909, restored the tenure policy and it has been enforced from July 2023: Permanent Secretaries 4 + 4 years, Directors 8 years on the post."
+ },
+ {
+  "id": "EHR207-168",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "The National Minimum Wage (Amendment) Act 2024 raised the minimum wage from ₦30,000 to ₦70,000 a month. What is the percentage rise?",
+  "options": {
+   "A": "233.3%",
+   "B": "75.0%",
+   "C": "133.3%",
+   "D": "57.1%"
+  },
+  "answer": "C",
+  "explanation": "Rise = ₦70,000 − ₦30,000 = ₦40,000. Percentage rise = 40,000 ÷ 30,000 × 100 = 133.3%. (57.1% divides by the new wage instead of the old; 233.3% is the new wage as a percentage of the old.)"
+ },
+ {
+  "id": "EHR207-169",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "An officer's monthly emoluments (basic + housing + transport) are ₦150,000. Under the Pension Reform Act 2014, what is the employer's minimum monthly contribution?",
+  "options": {
+   "A": "₦12,000",
+   "B": "₦15,000",
+   "C": "₦8,000",
+   "D": "₦27,000"
+  },
+  "answer": "B",
+  "explanation": "The employer pays at least 10%: 0.10 × ₦150,000 = ₦15,000. The employee pays 8% (₦12,000), giving ₦27,000 in total (18%)."
+ },
+ {
+  "id": "EHR207-170",
+  "topic": "10. Recent Developments in Public Sector HRM Practice",
+  "question": "In August 2026, after Mrs Didi Esther Walson-Jack retired on reaching 60, who became Head of the Civil Service of the Federation (taking office on 27 August 2026)?",
+  "options": {
+   "A": "Prof. Tunji Olaopa",
+   "B": "Mr Abel Olumuyiwa Enitan",
+   "C": "Mr Stephen Oronsaye",
+   "D": "Dr Folasade Yemi-Esan"
+  },
+  "answer": "B",
+  "explanation": "Mr Abel Olumuyiwa Enitan, until then Permanent Secretary of the Federal Ministry of Education, was appointed on 19 August 2026 and took office on 27 August 2026. Yemi-Esan and Oronsaye are earlier Heads of Service; Olaopa is linked with the FCSC's Strategic Plan 2026–2030."
+ }
+]

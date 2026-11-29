@@ -1,19 +1,47 @@
 // scripts/managed-content/study-guides/parse.cjs — A strict parser for the owner's study guide markdown.
 // The guides are untrusted data. This parser accepts only the structures the guides use (headings in fixed places,
-// paragraphs, bold and italic text, nested lists, tables, one preformatted block) and refuses anything else, so no
-// HTML, link or image can reach a payload. The result is a plain tree of text and flags that the site renders as
-// React elements. toMarkdown() writes a tree back out, so tests can prove the parse lost nothing.
+// paragraphs, bold and italic text, code spans read as plain text, nested lists, tables, one preformatted block) and
+// refuses anything else, so no HTML, link or image can reach a payload. The result is a plain tree of text and flags that
+// the site renders as React elements. toMarkdown() writes a tree back out, so tests can prove the parse lost nothing.
 const assert = require('node:assert/strict')
 
 const ESCAPABLE = new Set(['\\', '*', '_', '|', '`', '[', ']', '#', '>', '-', '+', '.', '!', '(', ')'])
 
-/** Refuse what a guide must never carry: tags, links, images, inline code and HTML entities. */
+// A comparison between two spreadsheet cells in a formula, such as =IF(C2<B2,...), which is text, not a tag.
+const CELL_COMPARISON = /(?<=\b[A-Z]{1,3}\d{1,7})<(?=[A-Z]{1,3}\d{1,7}\b)/g
+// An ampersand inside an abbreviation in capitals followed by a semicolon, such as "FP&C;" or "S&OP;", which is text, not
+// an HTML entity.
+const ABBREVIATION_AMPERSAND = /(?<=[A-Z])&[A-Z]{1,4};/g
+
+/** Refuse what a guide must never carry: tags, links, images and HTML entities, inside code spans too. */
 function refuseUnsafe(text, where) {
   const plain = text.replace(/\\./g, '')
-  assert.ok(!/<[A-Za-z/!?]/.test(plain), `${where}: HTML is not allowed`)
+  assert.ok(!/<[A-Za-z/!?]/.test(plain.replace(CELL_COMPARISON, '')), `${where}: HTML is not allowed`)
   assert.ok(!/\]\(/.test(plain) && !/!\[/.test(plain), `${where}: links and images are not allowed`)
-  assert.ok(!plain.includes('`'), `${where}: inline code is not allowed`)
-  assert.ok(!/&(#\d+|#x[0-9a-f]+|[a-z]+);/i.test(plain), `${where}: HTML entities are not allowed`)
+  assert.ok(!/&(#\d+|#x[0-9a-f]+|[a-z]+);/i.test(plain.replace(ABBREVIATION_AMPERSAND, '')), `${where}: HTML entities are not allowed`)
+}
+
+/** A code span that starts at `index` (CommonMark, "Code spans"): a run of backticks, its text, and the next run of the
+ *  same length. Its text, with one space trimmed from each end when both ends have one, and the index after it. Nothing
+ *  inside is an escape or emphasis. */
+function codeSpan(points, index, where) {
+  let run = 1
+  while (points[index + run] === '`') run++
+  for (let close = index + run; close < points.length; close++) {
+    if (points[close] !== '`') continue
+    let length = 1
+    while (points[close + length] === '`') length++
+    if (length === run) {
+      let inner = points.slice(index + run, close)
+      if (inner.length > 2 && inner[0] === ' ' && inner[inner.length - 1] === ' ' && inner.some(char => char !== ' ')) {
+        inner = inner.slice(1, -1)
+      }
+      assert.ok(inner.length > 0, `${where}: an empty code span`)
+      return { text: inner, next: close + run }
+    }
+    close += length - 1
+  }
+  assert.fail(`${where}: a code span is not closed`)
 }
 
 // CommonMark's character classes for emphasis: the start and end of a line count as whitespace, and punctuation is
@@ -31,15 +59,25 @@ const isPunctuation = char => char !== undefined && /[\p{P}\p{S}]/u.test(char)
  *  - a single asterisk that matches nothing is literal text: a truncation sign (teen*), a USSD code (*XYZ#).
  *  One guard from before these rules is kept: two asterisks together mean bold and nothing else. A pair that
  *  CommonMark would leave in the text, or spend on italics, is a slip in the source, so the build stops and names the
- *  place. A literal pair is written with backslashes. */
+ *  place. A literal pair is written with backslashes.
+ *  A code span (`Dim Age As Integer`) is read as plain text with the same characters, as a quoted formula line is (EST,
+ *  28 Nov 2026): its backticks are not shown, and nothing inside it is an escape or emphasis. */
 function parseInline(text, where) {
   refuseUnsafe(text, where)
-  // The line's characters with escapes resolved; an unescaped asterisk is a delimiter.
+  // The line's characters with escapes resolved; an unescaped asterisk is a delimiter. A code span's backticks stay in the
+  // list as punctuation for the emphasis rules, but are not shown.
   const chars = []
   const points = Array.from(text)
   for (let index = 0; index < points.length; index++) {
     if (points[index] === '\\' && index + 1 < points.length && ESCAPABLE.has(points[index + 1])) {
       chars.push({ char: points[index + 1], star: false }); index++; continue
+    }
+    if (points[index] === '`') {
+      const span = codeSpan(points, index, where)
+      chars.push({ char: '`', star: false, hidden: true }, ...span.text.map(char => ({ char, star: false })),
+        { char: '`', star: false, hidden: true })
+      index = span.next - 1
+      continue
     }
     chars.push({ char: points[index], star: points[index] === '*' })
   }
@@ -87,9 +125,10 @@ function parseInline(text, where) {
   for (const run of runs) assert.ok(run.bold === run.length - run.length % 2, `${where}: unbalanced bold`)
   const spans = []
   let bold = 0, italic = 0
-  chars.forEach(({ char }, index) => {
+  chars.forEach(({ char, hidden }, index) => {
     const effect = effects.get(index)
     if (effect) { bold += effect.bold ?? 0; italic += effect.italic ?? 0; return }
+    if (hidden) return
     const last = spans[spans.length - 1]
     if (last && Boolean(last.bold) === bold > 0 && Boolean(last.italic) === italic > 0) { last.text += char; return }
     spans.push({ text: char, ...(bold > 0 ? { bold: true } : {}), ...(italic > 0 ? { italic: true } : {}) })
@@ -138,6 +177,24 @@ function tableCells(line, where) {
   return cells.map(value => value.trim())
 }
 
+/** Whether the next line with text after `from`, past blank lines and any tables or preformatted blocks at the margin, is
+ *  indented: an indented continuation of the list item above them. */
+function continuesItem(lines, from) {
+  let next = from
+  while (next < lines.length) {
+    const trimmed = lines[next].trim()
+    if (!trimmed || (indentOf(lines[next]) === 0 && trimmed.startsWith('|'))) { next++; continue }
+    if (trimmed.startsWith('```')) {
+      next++
+      while (next < lines.length && !lines[next].trim().startsWith('```')) next++
+      next++
+      continue
+    }
+    return indentOf(lines[next]) > 0
+  }
+  return false
+}
+
 /**
  * Parse a run of body lines into blocks: paragraphs, lists (nested by indentation), tables and preformatted text.
  * Each source line of text becomes its own paragraph or list item; indented lines under a list item belong to it.
@@ -164,18 +221,28 @@ function parseBlocks(lines, where) {
     }
     assert.ok(!trimmed.startsWith('>'), `${at}: a quotation is not allowed here`)
     if (trimmed.startsWith('```')) {
-      closeLists()
       const body = []
       index++
       while (index < lines.length && !lines[index].trim().startsWith('```')) body.push(lines[index++])
       assert.ok(index < lines.length, `${at}: unclosed preformatted block`)
       assert.ok(body.length > 0 && body.every(text => !/<[A-Za-z/!?]/.test(text)), `${at}: invalid preformatted block`)
-      blocks.push({ type: 'preformatted', text: body.join('\n') })
+      const block = { type: 'preformatted', text: body.join('\n') }
       index++
+      // As a table: between a list item and that item's indented continuation it belongs to the item; otherwise it
+      // stands alone and ends any open list.
+      if (stack.length && continuesItem(lines, index)) {
+        const parent = stack[stack.length - 1]
+        const owner = parent.list.items[parent.list.items.length - 1]
+        owner.blocks = owner.blocks ?? []
+        owner.blocks.push(block)
+      } else {
+        closeLists()
+        blocks.push(block)
+      }
       continue
     }
     if (trimmed.startsWith('|')) {
-      assert.equal(indentOf(line), 0, `${at}: an indented table is not supported`)
+      const indent = indentOf(line)
       const header = tableCells(line, at)
       const separator = lines[index + 1] === undefined ? [] : tableCells(lines[index + 1], `${at} separator`)
       assert.ok(separator.length === header.length && separator.every(cell => /^:?-{3,}:?$/.test(cell)),
@@ -189,12 +256,19 @@ function parseBlocks(lines, where) {
         index++
       }
       const table = { type: 'table', header: header.map(cell => parseInline(cell, at)), rows }
+      if (indent > 0) {
+        // A table indented under a list item belongs to the deepest item it is indented under, as an indented line does.
+        while (stack.length && stack[stack.length - 1].indent >= indent) stack.pop()
+        const parent = stack[stack.length - 1]
+        assert.ok(parent, `${at}: an indented table outside a list`)
+        const owner = parent.list.items[parent.list.items.length - 1]
+        owner.blocks = owner.blocks ?? []
+        owner.blocks.push(table)
+        continue
+      }
       // A table between a list item and that item's indented continuation belongs to the item; otherwise it stands
       // alone and ends any open list.
-      let next = index
-      while (next < lines.length && !lines[next].trim()) next++
-      const continuation = next < lines.length && indentOf(lines[next]) > 0
-      if (stack.length && continuation) {
+      if (stack.length && continuesItem(lines, index)) {
         const parent = stack[stack.length - 1]
         const owner = parent.list.items[parent.list.items.length - 1]
         owner.blocks = owner.blocks ?? []
@@ -300,6 +374,8 @@ const sections = lines => {
 }
 
 const ANSWER_LABELS = ['*Solution:*', '*Answer outline:*', '*Worked solution:*', '*Answer:*', '**Solution:**']
+// The start of a "Must know" line that carries a note after the label.
+const MUST_KNOW_NOTE = '**Must know** '
 
 /** One topic file (T1..TN.md). */
 function parseTopic(source, where) {
@@ -311,9 +387,13 @@ function parseTopic(source, where) {
   const title = parseInline(head[2], `${where} title`)
   assert.ok(title.every(span => !span.bold && !span.italic), `${where}: a plain title`)
   const parts = sections(lines.slice(1))
-  const introStart = parts[0].lines.findIndex(line => line.trim())
-  const intro = parts[0].lines[introStart] ?? ''
-  assert.ok(intro.startsWith('**What you must know:** '), `${where}: "What you must know" comes first`)
+  const introStart = parts[0].lines.findIndex(line => line.startsWith('**What you must know:** '))
+  // A topic may open with a short paragraph before it (ECO 101 topic 7, 28 Nov 2026: what the topic supports). It is kept
+  // as `preface` for the round trip, and shown first under "What you must know" (guideTopicPayload), as a guide topic has
+  // no field before it.
+  const preface = introStart > 0 ? parseBlocks(parts[0].lines.slice(0, introStart), `${where} preface`) : []
+  assert.ok(introStart >= 0 && preface.every(block => block.type === 'paragraph'), `${where}: "What you must know" comes first`)
+  const intro = parts[0].lines[introStart]
   const mustKnow = parseInline(intro.slice('**What you must know:** '.length), `${where} what you must know`)
   // A few topics add a short block after it, such as a key to the symbols used.
   const introMore = parseBlocks(parts[0].lines.slice(introStart + 1), `${where} introduction`)
@@ -326,12 +406,14 @@ function parseTopic(source, where) {
       assert.ok(recap === null && theory === null, `${at}: lessons come before the recap`)
       assert.ok(lesson[1].startsWith(`${number}.`), `${at}: lesson number belongs to topic ${number}`)
       const body = part.lines
-      const must = body.findIndex(line => line === '**Must know**')
+      // "**Must know** (a note)": the note is the first line under Must know (PRM 203 lesson 6.5, EST 28 Nov 2026).
+      const must = body.findIndex(line => line === '**Must know**' || line.startsWith(MUST_KNOW_NOTE))
       const more = body.findIndex(line => line === '**Explain more**')
       assert.ok(must >= 0 && body.slice(0, must).every(line => !line.trim()), `${at}: starts with "Must know"`)
       assert.ok(more === -1 || more > must, `${at}: "Explain more" follows "Must know"`)
+      const note = body[must] === '**Must know**' ? [] : [body[must].slice(MUST_KNOW_NOTE.length)]
       lessons.push({ number: lesson[1], title: plainInline(parseInline(lesson[2], at)),
-        mustKnow: parseBlocks(body.slice(must + 1, more === -1 ? undefined : more), `${at} must know`),
+        mustKnow: parseBlocks([...note, ...body.slice(must + 1, more === -1 ? undefined : more)], `${at} must know`),
         ...(more === -1 ? {} : { explainMore: parseBlocks(body.slice(more + 1), `${at} explain more`) }) })
       assert.ok(lessons[lessons.length - 1].mustKnow.length > 0, `${at}: "Must know" is empty`)
     } else if (part.heading === 'One-minute recap') {
@@ -359,14 +441,14 @@ function parseTopic(source, where) {
   // The theory question is optional: under the owner content rule (owner-rule.cjs) no guide imports one, so a guide may
   // leave the section out. One that is there is checked as above.
   assert.ok(lessons.length > 0 && recap !== null, `${where}: lessons and a recap`)
-  return { number, title: plainInline(title), mustKnow, ...(introMore.length ? { introMore } : {}), lessons, recap,
-    ...(theory ? { theory } : {}) }
+  return { number, title: plainInline(title), ...(preface.length ? { preface } : {}), mustKnow,
+    ...(introMore.length ? { introMore } : {}), lessons, recap, ...(theory ? { theory } : {}) }
 }
 
 /** Write a parsed topic back out, for the round-trip test. Blank lines are not kept. */
 function topicToMarkdown(topic) {
-  const lines = [`## Topic ${topic.number}: ${topic.title}`, `**What you must know:** ${inlineToMarkdown(topic.mustKnow)}`,
-    ...(topic.introMore ? blocksToMarkdown(topic.introMore) : [])]
+  const lines = [`## Topic ${topic.number}: ${topic.title}`, ...(topic.preface ? blocksToMarkdown(topic.preface) : []),
+    `**What you must know:** ${inlineToMarkdown(topic.mustKnow)}`, ...(topic.introMore ? blocksToMarkdown(topic.introMore) : [])]
   for (const lesson of topic.lessons) {
     lines.push(`### Lesson ${lesson.number}: ${lesson.title}`, '**Must know**', ...blocksToMarkdown(lesson.mustKnow))
     if (lesson.explainMore) lines.push('**Explain more**', ...blocksToMarkdown(lesson.explainMore))
@@ -383,41 +465,69 @@ function topicToMarkdown(topic) {
   return lines
 }
 
+// A fifth section some covers have after the outcomes (TAX-CM 212 and 213): the old and new tax law side by side. It is
+// read, so the round trip proves nothing was lost, but no overview field holds it and the course page does not show it
+// (EST, 28 Nov 2026): every topic gives the old and new law where they differ.
+const LAW_CHANGES = '## Old law and new law at a glance'
+
 /** T0.md: the cover lines, the outline table, the outcomes, how students are assessed and how to use the guide. */
 function parseCover(source, where) {
   assert.ok(!source.includes('\r'), `${where}: carriage returns are not allowed`)
   const lines = source.replace(/\n+$/, '').split('\n')
   const heads = lines.map((line, index) => [line, index]).filter(([line]) => line.startsWith('## '))
-  assert.deepEqual(heads.map(([line]) => line),
-    ['## Course outline', '## Course outcomes', '## How you are assessed', '## How to use this guide'], `${where}: the four sections`)
-  const between = (from, to) => lines.slice(heads[from][1] + 1, to === undefined ? undefined : heads[to][1])
+  const sections = ['## Course outline', '## Course outcomes', '## How you are assessed', '## How to use this guide']
+  const law = heads.length === 5 && heads[2][0] === LAW_CHANGES
+  assert.deepEqual(heads.map(([line]) => line).filter((line, index) => !law || index !== 2), sections, `${where}: the four sections`)
+  const at = name => heads.findIndex(([line]) => line === name)
+  const between = name => lines.slice(heads[at(name)][1] + 1, at(name) + 1 < heads.length ? heads[at(name) + 1][1] : undefined)
   const cover = lines.slice(0, heads[0][1]).filter(line => line.trim())
   assert.ok(/^# .+ Study Guide by CampusIntell$/.test(cover[0]), `${where}: the title line`)
-  const outline = parseBlocks(between(0, 1), `${where} outline`)
+  const outline = parseBlocks(between(sections[0]), `${where} outline`)
   assert.ok(outline.length === 1 && outline[0].type === 'table', `${where}: the outline is one table`)
-  const outcomes = parseBlocks(between(1, 2), `${where} outcomes`)
+  const outcomes = parseBlocks(between(sections[1]), `${where} outcomes`)
   assert.ok(outcomes.length === 2 && outcomes[0].type === 'paragraph' && outcomes[1].type === 'list' && outcomes[1].ordered,
     `${where}: an outcomes line and a numbered list`)
-  const assessed = parseBlocks(between(2, 3), `${where} assessed`)
+  const lawChanges = law ? parseBlocks(between(LAW_CHANGES), `${where} old and new law`) : null
+  assert.ok(!law || (lawChanges.length === 2 && lawChanges[0].type === 'paragraph' && lawChanges[1].type === 'table'),
+    `${where}: the old and new law are a paragraph and a table`)
+  const assessed = parseBlocks(between(sections[2]), `${where} assessed`)
   assert.ok(assessed.length === 1 && assessed[0].type === 'list' && !assessed[0].ordered, `${where}: assessment is a list`)
-  const howTo = parseBlocks(between(3), `${where} how to use`)
+  const howTo = parseBlocks(between(sections[3]), `${where} how to use`)
   assert.ok(howTo.length === 1 && howTo[0].type === 'list', `${where}: how to use is a list`)
   for (const list of [outcomes[1], assessed[0], howTo[0]]) {
     assert.ok(list.items.every(item => !item.blocks), `${where}: flat lists only`)
   }
   return { cover, outline: outline[0], outcomesIntro: outcomes[0].text, outcomes: outcomes[1].items.map(item => item.text),
-    assessment: assessed[0].items.map(item => item.text), howToUse: howTo[0].items.map(item => item.text) }
+    ...(lawChanges ? { lawChanges } : {}), assessment: assessed[0].items.map(item => item.text),
+    howToUse: howTo[0].items.map(item => item.text) }
 }
 
 function coverToMarkdown(cover) {
   return [...cover.cover, '## Course outline', ...blocksToMarkdown([cover.outline]), '## Course outcomes',
     inlineToMarkdown(cover.outcomesIntro), ...cover.outcomes.map((text, index) => `${index + 1}. ${inlineToMarkdown(text)}`),
+    ...(cover.lawChanges ? [LAW_CHANGES, ...blocksToMarkdown(cover.lawChanges)] : []),
     '## How you are assessed', ...cover.assessment.map(text => `- ${inlineToMarkdown(text)}`),
     '## How to use this guide', ...cover.howToUse.map(text => `- ${inlineToMarkdown(text)}`)]
 }
 
-/** Source lines as the round trip compares them: no blank lines, no trailing spaces, escapes resolved, two spaces
- *  per list level. */
+/** Text with its escapes resolved (`escapes`, a global pattern whose group 1 is the escaped character) and each code span
+ *  written as the plain text it is read as: its backticks gone, nothing inside resolved. */
+function plainOutsideCode(text, escapes) {
+  const points = Array.from(text)
+  let out = '', plain = ''
+  for (let index = 0; index < points.length; index++) {
+    if (points[index] === '\\' && index + 1 < points.length) { plain += points[index] + points[index + 1]; index++; continue }
+    if (points[index] !== '`') { plain += points[index]; continue }
+    const span = codeSpan(points, index, 'normalise')
+    out += plain.replace(escapes, '$1') + span.text.join('')
+    plain = ''
+    index = span.next - 1
+  }
+  return out + plain.replace(escapes, '$1')
+}
+
+/** Source lines as the round trip compares them: no blank lines, no trailing spaces, escapes resolved, code spans as
+ *  plain text, two spaces per list level. */
 function normalizedSource(source) {
   const out = []
   let indents = []
@@ -433,14 +543,19 @@ function normalizedSource(source) {
       // Cells are compared trimmed and separators as ---, like the writer.
       const cells = tableCells(text, 'normalise')
       text = cells.every(cell => /^:?-{3,}:?$/.test(cell)) ? `| ${cells.map(() => '---').join(' | ')} |`
-        : `| ${cells.map(cell => cell.replace(/\\([\\*_`[\]#>\-+.!()])/g, '$1')).join(' | ')} |`
+        : `| ${cells.map(cell => plainOutsideCode(cell, /\\([\\*_`[\]#>\-+.!()])/g)).join(' | ')} |`
       out.push(text); continue
     }
     // A quoted formula is written back as the plain line it is read as; a lesson heading as the plain title it is stored as.
     if (indent === 0 && QUOTED_LINE.test(text) && !NUDGE_LINE.test(text)) text = text.slice(2)
+    // A note after "Must know" is the first line under it.
+    if (indent === 0 && text.startsWith(MUST_KNOW_NOTE)) {
+      out.push('**Must know**')
+      text = text.slice(MUST_KNOW_NOTE.length)
+    }
     const lesson = /^### Lesson (\d+\.\d+): (.+)$/.exec(text)
     if (lesson) text = `### Lesson ${lesson[1]}: ${plainInline(parseInline(lesson[2], 'normalise'))}`
-    else text = text.replace(/\\([\\*_|`[\]#>\-+.!()])/g, '$1')
+    else text = plainOutsideCode(text, /\\([\\*_|`[\]#>\-+.!()])/g)
     while (indents.length && indents[indents.length - 1] > indent) indents.pop()
     if (indent > 0 && (indents.length === 0 || indents[indents.length - 1] < indent)) indents.push(indent)
     const depth = indent === 0 ? 0 : indents.length

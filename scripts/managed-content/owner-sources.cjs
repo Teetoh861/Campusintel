@@ -68,7 +68,9 @@ function ownerSourceFailures(state, bankPlans, guides, courses) {
         const after = guide.overview.after
         const lines = guide.overview.create ? [after.body, ...after.assessment] : after.assessment
         const body = record.payload.body
-        const text = OVERVIEW_TEXT[guide.code] === undefined ? EXAMINABLE_LINES.includes(body) : body === OVERVIEW_TEXT[guide.code]
+        // An updated guide (study-guides/updates.cjs) publishes the line its update chose (guide-updates.cjs overviewText).
+        const designated = guide.overviewText ?? OVERVIEW_TEXT[guide.code]
+        const text = designated === undefined ? EXAMINABLE_LINES.includes(body) : body === designated
         for (const key of keys) {
           const sourced = key === 'body' ? text && lines.includes(body)
             : key === 'outcomes' ? same(record.payload.outcomes, after.outcomes)

@@ -5,15 +5,36 @@ const os = require('node:os')
 const path = require('node:path')
 const test = require('node:test')
 const { buildManifest } = require('./source-manifest.cjs')
-const { bankFor, convertQuestion, loadBanks, loadIdentityMap, planImport, readyMaterialsBank } = require('./official-banks.cjs')
+const { bankFor, convertQuestion, givesAnswerAwayByLength, loadBanks, loadIdentityMap, planImport,
+  readyMaterialsBank } = require('./official-banks.cjs')
 
 const SOURCE = path.join(__dirname, 'official-banks/source')
 const banks = loadBanks()
 
-test('every committed bank matches MANIFEST.csv: 37 banks of 36 courses, 22,329 questions', () => {
-  assert.equal(banks.size, 37)
-  assert.equal(new Set([...banks.values()].map(bank => bank.code)).size, 36, 'ENT211 has two banks, each in its own batch')
-  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 22329)
+test('every committed bank matches MANIFEST.csv: 73 banks of 62 courses, 27,342 questions', () => {
+  assert.equal(banks.size, 73)
+  assert.equal(new Set([...banks.values()].map(bank => bank.code)).size, 62,
+    'ENT211 has three banks and the other nine batch 2 courses two, each in its own batch')
+  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 27342)
+  // The final banks (owner, 28 Nov 2026): every bank of the pack but the twelve larger ones the site keeps, FIN-CM101,
+  // which is FIN101's, and the 21 the follow-up pack rewords (below).
+  assert.deepEqual([...banks.values()].filter(bank => bank.batch === 'final-update-2026-11-28')
+    .map(bank => [bank.code, bank.questions.length, bank.topics.length]), [
+    ['ACS207', 105, 8], ['BUA305', 136, 5], ['ECO203', 177, 11], ['ECO205', 112, 13], ['EHR101', 145, 10], ['EHR205', 151, 11],
+    ['FIN-CM215', 129, 9], ['INS301', 149, 12], ['LAG-BUA221', 119, 8], ['LAG-EHR113', 136, 10], ['LAG-EHR121', 119, 10],
+    ['LAG-FIN203', 140, 9], ['PRM101', 180, 10], ['PRM207', 136, 9]])
+  // The follow-up pack (owner, 29 Nov 2026): 21 of the final banks with reworded wrong options (her ACC-CM201 waits: the
+  // site keeps its larger bank), and INS305's new bank.
+  assert.deepEqual([...banks.values()].filter(bank => bank.batch === 'followup-2026-11-29')
+    .map(bank => [bank.code, bank.questions.length, bank.topics.length]), [
+    ['ACC-CM203', 98, 8], ['EHR201', 127, 11], ['EHR203', 132, 11], ['EHR207', 170, 10], ['ENT211', 389, 7], ['FIN-CM217', 128, 10],
+    ['INS-CM201', 111, 8], ['INS-CM203', 137, 10], ['INS-CM205', 86, 6], ['INS303', 143, 12], ['INS305', 140, 12],
+    ['LAG-EHR111', 112, 6], ['LAG-EHR210', 72, 11], ['LAG-EHR213', 77, 5], ['PRM201', 164, 12], ['PRM203', 139, 11],
+    ['PRM205', 155, 12], ['PUL-CM201', 117, 8], ['TAX-CM211', 145, 11], ['TAX-CM212', 164, 11], ['TAX-CM213', 164, 12],
+    ['TAX-CM313', 109, 8]])
+  // Questions with two or three options import as they are (the site takes two to eight).
+  assert.deepEqual([...banks.get('followup-2026-11-29/LAG-EHR210/LAG-EHR210_Question_Bank.json').questions]
+    .filter(question => question.payload.options.length !== 4).length, 3)
   assert.deepEqual([...banks.values()].filter(bank => bank.batch === 'ready-materials-batch-2')
     .map(bank => [bank.code, bank.questions.length, bank.topics.length]), [
     ['ACC-CM203', 98, 8], ['ACS207', 105, 8], ['ENT211', 389, 9], ['INS-CM201', 111, 8], ['INS-CM203', 137, 10],
@@ -180,4 +201,17 @@ test('ENT211: the new bank replaces every question the 20261106100300 import pub
   assert.throws(() => planImport({ ...entry, batch: 'batch-1' }, manifest, banks, loadIdentityMap(), plans), /with another bank/)
   assert.throws(() => planImport({ ...entry, expected: { ...entry.expected, kept: 1 } }, manifest, banks, loadIdentityMap(), plans),
     /counts differ from the banks/)
+})
+
+test('the length check: a right option noticeably longer than every wrong one (30% and 8 characters) gives it away', () => {
+  const payload = (right, ...wrong) => ({ options: [right, ...wrong], correctOption: 0 })
+  assert.equal(givesAnswerAwayByLength(payload('A much longer right answer here', 'short', 'tiny', 'small one')), true)
+  assert.equal(givesAnswerAwayByLength(payload('a'.repeat(20), 'b'.repeat(14), 'c')), false, '43% but only 6 longer')
+  assert.equal(givesAnswerAwayByLength(payload('a'.repeat(60), 'b'.repeat(50), 'c')), false, '10 longer but under 30% longer')
+  assert.equal(givesAnswerAwayByLength(payload('a'.repeat(39), 'b'.repeat(30), 'c')), true, '30% and 9 longer')
+  // The owner's measure (28 Nov 2026): 3.5% of her final pack. The 36 banks this batch imports (14 from the final pack,
+  // 22 from the follow-up pack): 167 of 5,013.
+  const final = [...banks.values()].filter(bank => ['final-update-2026-11-28', 'followup-2026-11-29'].includes(bank.batch))
+  const flagged = final.flatMap(bank => bank.questions.filter(question => givesAnswerAwayByLength(question.payload)))
+  assert.deepEqual([final.length, flagged.length, final.reduce((sum, bank) => sum + bank.questions.length, 0)], [36, 167, 5013])
 })
