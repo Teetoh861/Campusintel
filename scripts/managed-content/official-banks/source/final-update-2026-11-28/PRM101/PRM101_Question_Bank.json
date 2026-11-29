@@ -1,0 +1,2342 @@
+[
+ {
+  "id": "PRM101-001",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "Obtaining the goods, materials and services an organisation needs from outside suppliers, on the best terms, is:",
+  "options": {
+   "A": "Marketing",
+   "B": "Warehousing",
+   "C": "Procurement",
+   "D": "Production"
+  },
+  "answer": "C",
+  "explanation": "Procurement is obtaining what the organisation needs from outside suppliers on the best terms. Sourcing is the part of it that finds and chooses the supplier."
+ },
+ {
+  "id": "PRM101-002",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "In manufacturing, bought-in materials commonly make up about what share of total cost or sales revenue?",
+  "options": {
+   "A": "Almost nothing",
+   "B": "About half (often more)",
+   "C": "About 10%",
+   "D": "About 5%"
+  },
+  "answer": "B",
+  "explanation": "Purchasing is usually the biggest-spending department in manufacturing; bought-in materials are commonly about half, often more, of total cost or sales revenue."
+ },
+ {
+  "id": "PRM101-003",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "A manufacturer has sales of ₦100,000,000, materials ₦44,000,000, direct labour ₦16,000,000 and overhead ₦30,000,000. If purchasing cuts material cost by 5%, by what percentage does profit rise?",
+  "options": {
+   "A": "22%",
+   "B": "10%",
+   "C": "44%",
+   "D": "5%"
+  },
+  "answer": "A",
+  "explanation": "Profit now = 100m − 44m − 16m − 30m = ₦10,000,000. Saving = 5% × ₦44,000,000 = ₦2,200,000. Rise in profit = 2,200,000 ÷ 10,000,000 × 100 = 22%. This is profit leverage: a small purchase saving gives a much larger rise in profit."
+ },
+ {
+  "id": "PRM101-004",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "In the same firm (profit margin 10%), by how much would sales have to rise to add the same ₦2,200,000 to profit, assuming each extra naira of sales earns the 10% margin?",
+  "options": {
+   "A": "₦44,000,000",
+   "B": "₦10,000,000",
+   "C": "₦2,200,000",
+   "D": "₦22,000,000"
+  },
+  "answer": "D",
+  "explanation": "Extra sales needed = ₦2,200,000 ÷ 0.10 = ₦22,000,000, a 22% rise in sales. A naira saved on purchases goes straight to profit, while a naira of extra sales brings in only its 10% margin."
+ },
+ {
+  "id": "PRM101-005",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "The idea that a small percentage saving on purchases produces a much larger percentage rise in profit is called:",
+  "options": {
+   "A": "Standardisation",
+   "B": "Over-specification",
+   "C": "Profit leverage",
+   "D": "Value analysis"
+  },
+  "answer": "C",
+  "explanation": "Profit leverage arises because purchases are a large share of cost: a 5% saving on materials can raise profit by about 22% in the common illustration."
+ },
+ {
+  "id": "PRM101-006",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "Early purchasing, before it became a specialised function, is best described as:",
+  "options": {
+   "A": "Routine, reactive and clerical",
+   "B": "Part of materials management",
+   "C": "Strategic and profit-contributing",
+   "D": "A top-management function in all firms"
+  },
+  "answer": "A",
+  "explanation": "Early purchasing was routine, reactive and clerical; the buyer was little more than an errand-runner. Modern procurement is a managerial, strategic and profit-contributing function."
+ },
+ {
+  "id": "PRM101-007",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "Which of these is NOT one of the five rights of purchasing?",
+  "options": {
+   "A": "Right advertisement",
+   "B": "Right source",
+   "C": "Right quantity",
+   "D": "Right quality"
+  },
+  "answer": "A",
+  "explanation": "The five rights are right quality, right quantity, right time, right source (supplier) and right price."
+ },
+ {
+  "id": "PRM101-008",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "In purchasing, the 'right price' means:",
+  "options": {
+   "A": "The highest price, to guarantee quality",
+   "B": "Always the lowest price available",
+   "C": "A fair price giving best value over time",
+   "D": "The price the seller first asks"
+  },
+  "answer": "C",
+  "explanation": "Right price is fair to both buyer and seller and gives the best value over time; it is not always the lowest price, which may come with poor quality or late delivery."
+ },
+ {
+  "id": "PRM101-009",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "Because the five rights can conflict, a buyer must:",
+  "options": {
+   "A": "Use only one supplier",
+   "B": "Always buy the largest possible quantity",
+   "C": "Make trade-offs between them",
+   "D": "Ignore all but price"
+  },
+  "answer": "C",
+  "explanation": "The lowest price may not give the right quality, and a large quantity bought for a discount ties up cash and storage, so the buyer balances the rights according to what matters most for the item."
+ },
+ {
+  "id": "PRM101-010",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "For buying purposes, the 'right quality' is:",
+  "options": {
+   "A": "The quality the supplier recommends",
+   "B": "Whatever brand is most famous locally",
+   "C": "The lowest-cost quality fit for the purpose",
+   "D": "The highest grade available on the market"
+  },
+  "answer": "C",
+  "explanation": "Right quality is conformity to a specification that meets the user's need at the lowest cost. Buying a premium grade where a standard grade works is over-specification."
+ },
+ {
+  "id": "PRM101-011",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "How closely an item matches its specification is called:",
+  "options": {
+   "A": "Brand quality",
+   "B": "Performance quality",
+   "C": "Design quality",
+   "D": "Conformance quality"
+  },
+  "answer": "D",
+  "explanation": "Conformance quality is how closely the item matches its specification. Design quality is how good the design or grade is; performance quality is how well it works in use."
+ },
+ {
+  "id": "PRM101-012",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "Asking for more in a specification than the user actually needs is called:",
+  "options": {
+   "A": "Value analysis",
+   "B": "Over-specification",
+   "C": "Tolerance",
+   "D": "Standardisation"
+  },
+  "answer": "B",
+  "explanation": "Over-specification raises cost without adding value. A tolerance is the permitted variation written into a specification."
+ },
+ {
+  "id": "PRM101-013",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "A buyer wants a particular paint shade whose colour cannot easily be measured. The most suitable way to describe it is:",
+  "options": {
+   "A": "By sample",
+   "B": "By the buyer's job title",
+   "C": "By chemical properties only",
+   "D": "By blueprint"
+  },
+  "answer": "A",
+  "explanation": "Buying by sample suits items whose taste, smell or colour cannot easily be measured, such as fabric colour, palm oil or paint shade."
+ },
+ {
+  "id": "PRM101-014",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "Which of these is a DRAWBACK of standardisation?",
+  "options": {
+   "A": "Risk of collusion among the few suppliers",
+   "B": "Simpler buying, storing and records",
+   "C": "Quantity (bulk) discounts",
+   "D": "Wider choice of suppliers for common items"
+  },
+  "answer": "A",
+  "explanation": "Standardisation reduces variety, which brings bulk discounts, simpler records and wider choice for common items, but it also means less flexibility, less choice for users and a risk of collusion among the few suppliers."
+ },
+ {
+  "id": "PRM101-015",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "Value analysis, developed by Lawrence D. Miles at General Electric around 1947, measures value as:",
+  "options": {
+   "A": "Profit ÷ sales",
+   "B": "Cost ÷ function",
+   "C": "Price × quantity",
+   "D": "Function ÷ cost"
+  },
+  "answer": "D",
+  "explanation": "Value = function ÷ cost; the aim is to obtain the required function at the lowest cost."
+ },
+ {
+  "id": "PRM101-016",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "A buyer who obtains spare parts for her own company's factory, not for resale, is a:",
+  "options": {
+   "A": "Retail buyer",
+   "B": "Buyer of farm products",
+   "C": "Purchasing agent",
+   "D": "Wholesale buyer"
+  },
+  "answer": "C",
+  "explanation": "Purchasing agents buy goods and services for their own organisation's use. Wholesale and retail buyers buy goods for resale."
+ },
+ {
+  "id": "PRM101-017",
+  "topic": "1. Procurement and the Basic Requirements for Sourcing Goods and Services",
+  "question": "Which of these is NOT one of Menon's seven functions of the purchasing department?",
+  "options": {
+   "A": "Setting the selling price of finished goods",
+   "B": "Market research and development of new sources",
+   "C": "Inspection of materials against specification",
+   "D": "Follow-up with suppliers to secure delivery"
+  },
+  "answer": "A",
+  "explanation": "Setting selling prices is a marketing task. Menon's functions include market research and new sources, follow-up, vendor quality assurance, inspection, efficient systems, and coordination with stores, accounts, production, sales and finance."
+ },
+ {
+  "id": "PRM101-018",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "Which author defined purchasing as the function that obtains equipment, materials, components, supplies and services 'by purchase, lease or other lawful means'?",
+  "options": {
+   "A": "Carter (1989)",
+   "B": "Lysons (2000)",
+   "C": "Siropolis (1977)",
+   "D": "Menon (1993)"
+  },
+  "answer": "B",
+  "explanation": "Lysons (2000) defined purchasing this way, which shows that leasing and hiring count as purchasing too, not only outright buying."
+ },
+ {
+  "id": "PRM101-019",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "Which author described purchasing as five activities, from identifying the need to following up so suppliers meet their obligations?",
+  "options": {
+   "A": "Carter (1989)",
+   "B": "Dobler et al. (1996)",
+   "C": "Lysons (2000)",
+   "D": "Siropolis (1977)"
+  },
+  "answer": "D",
+  "explanation": "Siropolis (1977) listed five activities: identify the need, search for and select suppliers, settle price and payment terms, sign the order or contract, and follow up."
+ },
+ {
+  "id": "PRM101-020",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "According to Menon (1993), how does buying differ from procurement?",
+  "options": {
+   "A": "Buying covers services only; procurement covers goods only",
+   "B": "Buying is strategic; procurement is narrow and clerical",
+   "C": "Buying is static; procurement is broader and strategic",
+   "D": "They mean exactly the same thing in practice"
+  },
+  "answer": "C",
+  "explanation": "Menon saw buying as merely acquiring an item at a price, a static idea, while procurement is broader and strategic, linked to corporate planning, product improvement, working capital and profit."
+ },
+ {
+  "id": "PRM101-021",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "The term 'procurement' came into use from:",
+  "options": {
+   "A": "Retail shops (consumer selling)",
+   "B": "Banking (financial services)",
+   "C": "The armed forces (military supply)",
+   "D": "Agriculture (farm supply)"
+  },
+  "answer": "C",
+  "explanation": "Procurement came into use from the armed forces and was later taken up by US industry."
+ },
+ {
+  "id": "PRM101-022",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "A small shop has no purchasing department, but the owner still restocks the shelves. According to Dobler et al. (1996), this shows that:",
+  "options": {
+   "A": "Purchasing is the same thing as selling",
+   "B": "Only large firms need a purchasing function",
+   "C": "Purchasing is a function every business performs",
+   "D": "Small shops do not really purchase anything"
+  },
+  "answer": "C",
+  "explanation": "Dobler et al. distinguish the purchasing function, which every business performs, from the purchasing department, the unit that performs part or all of it."
+ },
+ {
+  "id": "PRM101-023",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "A network of facilities that procure raw materials, transform them into products and distribute finished products to customers is a:",
+  "options": {
+   "A": "Travelling requisition",
+   "B": "Supply chain",
+   "C": "Purchasing department",
+   "D": "Bill of materials"
+  },
+  "answer": "B",
+  "explanation": "That is the definition of a supply chain. Supply chain management plans and controls the whole flow across that network of firms, from first supplier to final customer."
+ },
+ {
+  "id": "PRM101-024",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "Which term covers all material flows WITHIN one firm, such as buying, stores, stock control and internal movement, under one manager?",
+  "options": {
+   "A": "Materials management",
+   "B": "Supply chain management",
+   "C": "Fair Trade",
+   "D": "Value analysis"
+  },
+  "answer": "A",
+  "explanation": "Materials management is an integrated approach to planning, acquiring, converting, moving and distributing materials within the firm. Supply chain management covers flows across all linked firms."
+ },
+ {
+  "id": "PRM101-025",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "Which of these items would NOT become part of a factory's finished product?",
+  "options": {
+   "A": "Bought-in components such as tyres",
+   "B": "Raw materials such as steel sheet",
+   "C": "Lubricants and cleaning materials",
+   "D": "Parts such as screws and bolts"
+  },
+  "answer": "C",
+  "explanation": "Supplies such as lubricants, cleaning materials and stationery are used up in operating the business but do not become part of the product. Raw materials, components and parts do."
+ },
+ {
+  "id": "PRM101-026",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "A laptop bought by a bank for its staff is classed as a(n):",
+  "options": {
+   "A": "Raw material for production",
+   "B": "Non-durable (consumable) good",
+   "C": "Industrial (organisational) good",
+   "D": "Consumer (household) good"
+  },
+  "answer": "C",
+  "explanation": "Classification depends on the user: bought by a household for final use, a laptop is a consumer good; bought by an organisation to operate, it is an industrial (capital or accessory) good."
+ },
+ {
+  "id": "PRM101-027",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "Which of these is NOT one of the three classes of needs?",
+  "options": {
+   "A": "Marketing campaigns",
+   "B": "Miscellaneous supplies",
+   "C": "Production materials",
+   "D": "Capital expenditure needs"
+  },
+  "answer": "A",
+  "explanation": "Marketing campaigns are not a class of purchasing needs. The three classes of needs are capital expenditure needs, production materials and miscellaneous supplies."
+ },
+ {
+  "id": "PRM101-028",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "The document used for repeat, standard stock items, which moves between stores and purchasing each time stock reaches its reorder level, is the:",
+  "options": {
+   "A": "Bill of materials",
+   "B": "Purchase requisition",
+   "C": "Supplier's invoice",
+   "D": "Travelling requisition"
+  },
+  "answer": "D",
+  "explanation": "The travelling requisition saves rewriting a new requisition for items bought again and again. A purchase requisition is raised for a specific need; a bill of materials lists all parts for a production run."
+ },
+ {
+  "id": "PRM101-029",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "The document prepared with production that lists every material and part needed to make a product, and so authorises purchases for a production run, is the:",
+  "options": {
+   "A": "Bill of materials (parts list)",
+   "B": "Bill of lading",
+   "C": "Goods received note",
+   "D": "Purchase order"
+  },
+  "answer": "A",
+  "explanation": "A bill of materials lists every material and part for a product and authorises purchases for that production run."
+ },
+ {
+  "id": "PRM101-030",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "In Fair Trade, the body that sets the standards (now known as Fairtrade International) is:",
+  "options": {
+   "A": "FLO (Fairtrade Labelling Organizations International)",
+   "B": "An Alternative Trading Organisation (ATO)",
+   "C": "Twin Trading, an Alternative Trading Organisation",
+   "D": "Traidcraft, an Alternative Trading Organisation"
+  },
+  "answer": "A",
+  "explanation": "FLO sets the Fair Trade standards. Alternative Trading Organisations, such as Twin Trading and Traidcraft, are trading organisations built around Fair Trade."
+ },
+ {
+  "id": "PRM101-031",
+  "topic": "2. Concepts: Procurement, Purchasing, Supply Chain and Materials Management",
+  "question": "Sustainable purchasing differs from ordinary purchasing because it:",
+  "options": {
+   "A": "Buys only from suppliers in its own country",
+   "B": "Avoids long-term contracts with producers",
+   "C": "Considers only the lowest available price",
+   "D": "Considers social and environmental effects too"
+  },
+  "answer": "D",
+  "explanation": "Sustainable purchasing considers fair pay, working conditions and the environment, uses independently audited criteria and often long-term contracts (3 to 5 years) that give producers stability."
+ },
+ {
+  "id": "PRM101-032",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "A supplier sends a buyer its price list. In contract law, the price list is:",
+  "options": {
+   "A": "An acceptance",
+   "B": "An offer",
+   "C": "An invitation to treat",
+   "D": "A counter-offer"
+  },
+  "answer": "C",
+  "explanation": "Price lists, catalogues, adverts and goods on display invite others to make offers; they are invitations to treat. The buyer's purchase order is the offer."
+ },
+ {
+  "id": "PRM101-033",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "In a tendering exercise, which of these is the OFFER?",
+  "options": {
+   "A": "The instructions to tenderers",
+   "B": "The advert in a newspaper",
+   "C": "Each signed tender (bid)",
+   "D": "The invitation to tender"
+  },
+  "answer": "C",
+  "explanation": "The invitation to tender is an invitation to treat; each signed tender is the offer; the buyer's acceptance of a tender makes the contract."
+ },
+ {
+  "id": "PRM101-034",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "A supplier's acknowledgement of a purchase order changes the delivery date. This acknowledgement is:",
+  "options": {
+   "A": "A counter-offer that rejects the original offer",
+   "B": "An acceptance that forms the contract",
+   "C": "An invitation to treat by the supplier",
+   "D": "A warranty of the delivery date"
+  },
+  "answer": "A",
+  "explanation": "Acceptance must match the offer exactly (mirror image). A reply that changes the terms is a counter-offer: it rejects the original offer, and no contract exists until it is itself accepted."
+ },
+ {
+  "id": "PRM101-035",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Under the postal rule, where post is a proper means of acceptance, acceptance is complete when:",
+  "options": {
+   "A": "The offeree signs the contract",
+   "B": "The letter is posted",
+   "C": "The offeror reads the letter",
+   "D": "The goods are delivered"
+  },
+  "answer": "B",
+  "explanation": "Under the postal rule, acceptance is complete as soon as the letter is posted. By contrast, an offer and a revocation of an offer take effect only when they reach the other party."
+ },
+ {
+  "id": "PRM101-036",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Which of these is NOT an essential element of a valid contract?",
+  "options": {
+   "A": "Consideration",
+   "B": "Intention to create legal relations",
+   "C": "Offer and acceptance",
+   "D": "A written document signed before a lawyer"
+  },
+  "answer": "D",
+  "explanation": "The essential elements are offer and acceptance, consideration, intention to create legal relations, capacity, legality and genuine consent. A signed document before a lawyer is not a general requirement."
+ },
+ {
+  "id": "PRM101-037",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "A contract entered into under duress is:",
+  "options": {
+   "A": "Valid and binding with no remedy",
+   "B": "Illegal",
+   "C": "Void",
+   "D": "Voidable"
+  },
+  "answer": "D",
+  "explanation": "Duress, undue influence, fraud and misrepresentation make a contract voidable: valid until the wronged party sets it aside. A common mistake on an essential fact or illegality makes it void."
+ },
+ {
+  "id": "PRM101-038",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Two parties contract for the sale of goods that, unknown to both, had already been destroyed. The contract is:",
+  "options": {
+   "A": "Voidable",
+   "B": "An agreement to sell",
+   "C": "Valid",
+   "D": "Void"
+  },
+  "answer": "D",
+  "explanation": "A common (mutual) mistake on an essential fact, such as goods already destroyed, makes the contract void: there is no contract at all."
+ },
+ {
+  "id": "PRM101-039",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "A minor buys necessaries. The law requires the minor to pay:",
+  "options": {
+   "A": "Double the price",
+   "B": "A reasonable price",
+   "C": "The full price demanded by the seller",
+   "D": "Nothing"
+  },
+  "answer": "B",
+  "explanation": "A minor or person lacking capacity who buys necessaries must pay a reasonable price for them."
+ },
+ {
+  "id": "PRM101-040",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "An event beyond both parties' control makes performance of a contract impossible. The contract is discharged by:",
+  "options": {
+   "A": "Frustration",
+   "B": "Agreement",
+   "C": "Breach",
+   "D": "Performance"
+  },
+  "answer": "A",
+  "explanation": "Frustration discharges a contract when an event beyond both parties' control makes performance impossible or radically different."
+ },
+ {
+  "id": "PRM101-041",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Under the Sale of Goods Act 1893, a contract of sale of goods is one by which the seller transfers or agrees to transfer the property in goods to the buyer for:",
+  "options": {
+   "A": "A money consideration called the price",
+   "B": "Services of equal value",
+   "C": "Other goods of equal value (barter)",
+   "D": "A rental payment for its use"
+  },
+  "answer": "A",
+  "explanation": "Section 1 requires a money consideration, the price. Barter, hire and leasing are therefore not sales of goods."
+ },
+ {
+  "id": "PRM101-042",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Which statement correctly distinguishes a sale from an agreement to sell?",
+  "options": {
+   "A": "Property passes at once in a sale, later in an agreement to sell",
+   "B": "In a sale, property never passes to the buyer",
+   "C": "They are the same thing under the Act",
+   "D": "In an agreement to sell, the goods are at the buyer's risk at once"
+  },
+  "answer": "A",
+  "explanation": "A sale is executed: property passes at once and risk follows it. An agreement to sell is executory: property passes later or on a condition, and it becomes a sale when that happens."
+ },
+ {
+  "id": "PRM101-043",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Which of these is NOT 'goods' under the Sale of Goods Act?",
+  "options": {
+   "A": "A generator",
+   "B": "Industrial growing crops",
+   "C": "Bags of cement",
+   "D": "Shares in a company"
+  },
+  "answer": "D",
+  "explanation": "Goods are personal chattels other than things in action and money; land, shares and money are not goods."
+ },
+ {
+  "id": "PRM101-044",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "A buyer orders '50 bags of cement' from a dealer's general stock, without any bags being identified. These are:",
+  "options": {
+   "A": "Unascertained goods",
+   "B": "Existing specific goods",
+   "C": "Perished goods",
+   "D": "Specific goods"
+  },
+  "answer": "A",
+  "explanation": "Unascertained goods are described by kind only and not yet identified. No property passes in them until they are ascertained."
+ },
+ {
+  "id": "PRM101-045",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Goods that the seller is to manufacture or acquire after the contract is made are called:",
+  "options": {
+   "A": "Existing goods",
+   "B": "Future goods",
+   "C": "Ascertained goods",
+   "D": "Specific goods"
+  },
+  "answer": "B",
+  "explanation": "Future goods are to be manufactured or acquired after the contract; a 'sale' of future goods operates only as an agreement to sell."
+ },
+ {
+  "id": "PRM101-046",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Which statement about conditions and warranties is correct?",
+  "options": {
+   "A": "Breach of a warranty lets the buyer reject the goods",
+   "B": "Breach of a condition gives damages only",
+   "C": "Breach of a condition lets the buyer reject and end the contract",
+   "D": "A term called a warranty can never be a condition"
+  },
+  "answer": "C",
+  "explanation": "A condition is essential: breach lets the buyer reject and end the contract, plus damages. A warranty is collateral: breach gives damages only. What a term is depends on the contract, not its label."
+ },
+ {
+  "id": "PRM101-047",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Under s.12 of the Sale of Goods Act, the seller's right to sell is an implied:",
+  "options": {
+   "A": "Counter-offer",
+   "B": "Invitation to treat",
+   "C": "Warranty",
+   "D": "Condition"
+  },
+  "answer": "D",
+  "explanation": "The right to sell is an implied condition. Quiet possession and freedom from undisclosed encumbrances are implied warranties."
+ },
+ {
+  "id": "PRM101-048",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "A buyer tells a pump dealer he needs a pump to lift water from a 40-metre borehole and relies on the dealer's advice. The pump cannot lift from that depth. Which implied condition is broken?",
+  "options": {
+   "A": "Quiet possession",
+   "B": "Title",
+   "C": "Correspondence with sample",
+   "D": "Fitness for purpose"
+  },
+  "answer": "D",
+  "explanation": "Where the buyer makes the particular purpose known and relies on the seller's skill, and the goods are of a kind the seller deals in, they must be reasonably fit for that purpose."
+ },
+ {
+  "id": "PRM101-049",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "A buyer insists on 'Brand X pump, model 5' by its trade name. As to fitness for a particular purpose, the dealer:",
+  "options": {
+   "A": "Becomes the owner of the brand",
+   "B": "Must refund the price whatever happens",
+   "C": "Gives an implied condition of fitness",
+   "D": "Gives no implied fitness-for-purpose promise"
+  },
+  "answer": "D",
+  "explanation": "No fitness-for-purpose condition arises where a specified article is bought under its patent or trade name, because the buyer is not relying on the seller's judgement. Merchantable quality can still apply."
+ },
+ {
+  "id": "PRM101-050",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "The general starting rule on quality in sale of goods, 'let the buyer beware', is:",
+  "options": {
+   "A": "Pacta sunt servanda",
+   "B": "Caveat emptor",
+   "C": "Force majeure",
+   "D": "Nemo dat quod non habet"
+  },
+  "answer": "B",
+  "explanation": "Caveat emptor is the starting rule: there is no implied term about quality or fitness except fitness for purpose, merchantable quality and trade usage. Nemo dat is the rule on title."
+ },
+ {
+  "id": "PRM101-051",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Ada buys a specific, ready generator in a shop and agrees to collect it tomorrow. Overnight the shop burns down through no fault of the seller. Under Rule 1 of s.18:",
+  "options": {
+   "A": "The contract is void",
+   "B": "The seller bears the loss because the generator was not delivered",
+   "C": "Ada owes the price; property and risk passed at the contract",
+   "D": "Ada and the seller share the loss equally"
+  },
+  "answer": "C",
+  "explanation": "Rule 1: in an unconditional contract for specific goods in a deliverable state, property passes when the contract is made, even if delivery is postponed, and risk passes with property (s.20)."
+ },
+ {
+  "id": "PRM101-052",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Goods are delivered 'on approval'. Under Rule 4, property passes to the buyer when the buyer:",
+  "options": {
+   "A": "Inspects the goods carefully on arrival at the premises",
+   "B": "Receives the goods from the seller or the carrier",
+   "C": "Approves or adopts the deal, or keeps the goods beyond the time allowed",
+   "D": "Pays a deposit or signs the delivery note"
+  },
+  "answer": "C",
+  "explanation": "On approval or sale or return, property passes when the buyer approves, does an act adopting the transaction, or keeps the goods beyond the agreed time (or a reasonable time) without rejecting them."
+ },
+ {
+  "id": "PRM101-053",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "A thief sells a stolen laptop to Bayo, who pays in good faith. Who owns the laptop?",
+  "options": {
+   "A": "Bayo, because he paid a fair price in good faith",
+   "B": "The original owner; no one gives what he does not have",
+   "C": "The thief, as the person who sold it",
+   "D": "The police, who must hold stolen goods"
+  },
+  "answer": "B",
+  "explanation": "Under nemo dat quod non habet (s.21), a buyer from a non-owner without authority gets no better title than the seller had, so the owner can recover the laptop."
+ },
+ {
+  "id": "PRM101-054",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Which of these is NOT an exception to the nemo dat rule?",
+  "options": {
+   "A": "Sale by a mercantile agent in the ordinary course of business",
+   "B": "Sale by a thief to a buyer who paid a high price",
+   "C": "Sale under a voidable title not yet avoided, to a good-faith buyer",
+   "D": "Sale by a seller who remains in possession"
+  },
+  "answer": "B",
+  "explanation": "A thief has no title, and paying a high price does not change that. The exceptions are estoppel, mercantile agents, voidable title not yet avoided, seller or buyer in possession, and sales under a court order or special power."
+ },
+ {
+  "id": "PRM101-055",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Under a lease, which party keeps ownership of the asset?",
+  "options": {
+   "A": "The lessor",
+   "B": "The broker",
+   "C": "The subcontractor",
+   "D": "The lessee"
+  },
+  "answer": "A",
+  "explanation": "The lessor (owner) lets the lessee use the asset in return for rentals and keeps ownership."
+ },
+ {
+  "id": "PRM101-056",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "A subcontractor carries out part of a project for a prime contractor. Legally, the subcontractor answers to:",
+  "options": {
+   "A": "The bank",
+   "B": "The end buyer",
+   "C": "The government",
+   "D": "The prime contractor"
+  },
+  "answer": "D",
+  "explanation": "In subcontracting, the subcontractor answers legally to the prime contractor, not to the end buyer."
+ },
+ {
+  "id": "PRM101-057",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Under Incoterms 2020, CIF means the seller pays cost, insurance and freight. When does risk pass to the buyer?",
+  "options": {
+   "A": "When the buyer pays the seller's invoice",
+   "B": "When the goods are handed to the first carrier",
+   "C": "When the goods are on board at the port of shipment",
+   "D": "When the goods reach the buyer's warehouse"
+  },
+  "answer": "C",
+  "explanation": "Under CIF, risk passes once the goods are on board the vessel at the port of shipment, so the buyer claims on the seller's policy if goods are lost at sea. Under CIP, risk passes at the first carrier."
+ },
+ {
+  "id": "PRM101-058",
+  "topic": "3. Purchase, Sale and Transfer of Goods and Services",
+  "question": "Incoterms fix delivery, costs and risk between buyer and seller. They do NOT decide:",
+  "options": {
+   "A": "Where risk passes",
+   "B": "Who must insure under CIF",
+   "C": "When ownership passes",
+   "D": "Who pays for carriage"
+  },
+  "answer": "C",
+  "explanation": "Incoterms do not decide when ownership (property) passes; that is left to the contract and sale-of-goods law."
+ },
+ {
+  "id": "PRM101-059",
+  "topic": "4. Purchasing Objectives",
+  "question": "Dobler et al. (1996) state purchasing objectives at three levels. Which list is correct?",
+  "options": {
+   "A": "Federal, state and local government",
+   "B": "Strategic, tactical and operational",
+   "C": "Managerial, functional and detailed",
+   "D": "Short-term, medium-term and long-term"
+  },
+  "answer": "C",
+  "explanation": "Dobler et al.'s three levels are managerial (general: the five rights), functional (operational: seven objectives) and detailed (annual buying plans for each major material)."
+ },
+ {
+  "id": "PRM101-060",
+  "topic": "4. Purchasing Objectives",
+  "question": "Annual buying plans prepared for each major material category belong to which level of purchasing objectives?",
+  "options": {
+   "A": "Managerial level",
+   "B": "Detailed level",
+   "C": "General level",
+   "D": "Functional level"
+  },
+  "answer": "B",
+  "explanation": "The detailed level is the most specific: precise, usually annual, plans for each major material. The managerial (general) level is the five rights; the functional level is the seven objectives."
+ },
+ {
+  "id": "PRM101-061",
+  "topic": "4. Purchasing Objectives",
+  "question": "At the managerial (general) level, purchasing objectives are expressed as:",
+  "options": {
+   "A": "The procure-to-pay cycle",
+   "B": "The ten advantages of effective purchasing",
+   "C": "The five rights",
+   "D": "The seven functional objectives"
+  },
+  "answer": "C",
+  "explanation": "The managerial level states the broad aim of buying well as the five rights: right quality, quantity, time, source and price."
+ },
+ {
+  "id": "PRM101-062",
+  "topic": "4. Purchasing Objectives",
+  "question": "Which of Dobler et al.'s seven functional objectives is described as the MOST fundamental?",
+  "options": {
+   "A": "Develop staff, policies and procedures for buying",
+   "B": "Buy competitively and wisely at all times",
+   "C": "Develop good relationships with suppliers",
+   "D": "Ensure an uninterrupted flow of materials and services"
+  },
+  "answer": "D",
+  "explanation": "Uninterrupted flow comes first because a stoppage (idle staff, lost sales, angry customers) usually costs more than any saving on price."
+ },
+ {
+  "id": "PRM101-063",
+  "topic": "4. Purchasing Objectives",
+  "question": "Which functional objective balances the aim of an uninterrupted flow of materials?",
+  "options": {
+   "A": "Keep inventory investment and losses to a practical minimum",
+   "B": "Maintain good relations with other departments",
+   "C": "Buy from the nearest supplier to cut lead time",
+   "D": "Develop purchasing staff, policies and procedures"
+  },
+  "answer": "A",
+  "explanation": "Holding huge stocks guarantees flow but ties up cash and invites theft, damage, deterioration and obsolescence, so purchasing aims for the practical minimum that still protects flow."
+ },
+ {
+  "id": "PRM101-064",
+  "topic": "4. Purchasing Objectives",
+  "question": "Fair dealing, prompt payment and honest communication with existing suppliers relate to which functional objective?",
+  "options": {
+   "A": "Buy competitively and wisely",
+   "B": "Develop and maintain good relationships with suppliers",
+   "C": "Develop effective and reliable sources of supply",
+   "D": "Keep inventory at a practical minimum"
+  },
+  "answer": "B",
+  "explanation": "Developing reliable sources is about finding and building suppliers; maintaining good relationships is about how the buyer treats existing suppliers."
+ },
+ {
+  "id": "PRM101-065",
+  "topic": "4. Purchasing Objectives",
+  "question": "Which of these is NOT one of Dobler et al.'s seven functional objectives?",
+  "options": {
+   "A": "Develop effective and reliable sources of supply",
+   "B": "Buy competitively and wisely",
+   "C": "Maintain sound cooperative relationships with other departments",
+   "D": "Set the selling price of the organisation's products"
+  },
+  "answer": "D",
+  "explanation": "Setting selling prices is a marketing task. The seven objectives are uninterrupted flow, buying competitively, minimum inventory investment and loss, reliable sources, good supplier relations, cooperation with other departments, and developing staff, policies and procedures."
+ },
+ {
+  "id": "PRM101-066",
+  "topic": "4. Purchasing Objectives",
+  "question": "Which of these is NOT one of the ten advantages of effective purchasing?",
+  "options": {
+   "A": "Less obsolescence",
+   "B": "Higher transport costs",
+   "C": "Shorter replenishment lead times",
+   "D": "Faster inventory turnover"
+  },
+  "answer": "B",
+  "explanation": "Effective purchasing brings LOWER transport costs, along with lower prices, faster turnover, continuity of supply, shorter lead times, less obsolescence, better supplier relations and quality control, better administration and adequate records."
+ },
+ {
+  "id": "PRM101-067",
+  "topic": "4. Purchasing Objectives",
+  "question": "Buying a year's stock of a material to win a discount, which then ties up cash and storage, is an example of a conflict between:",
+  "options": {
+   "A": "Right time and right source",
+   "B": "Right source and right quality",
+   "C": "Quality and description",
+   "D": "Right price and right quantity"
+  },
+  "answer": "D",
+  "explanation": "The five rights can conflict: a bulk discount improves price but the excess quantity ties up cash and storage, so the buyer must trade them off."
+ },
+ {
+  "id": "PRM101-068",
+  "topic": "4. Purchasing Objectives",
+  "question": "A company has sales of ₦100,000,000, materials ₦50,000,000 and other costs ₦40,000,000. A 5% saving on materials raises profit by:",
+  "options": {
+   "A": "12.5%",
+   "B": "25%",
+   "C": "50%",
+   "D": "5%"
+  },
+  "answer": "B",
+  "explanation": "Profit = 100m − 50m − 40m = ₦10,000,000. Saving = 5% × ₦50,000,000 = ₦2,500,000. Rise in profit = 2,500,000 ÷ 10,000,000 × 100 = 25%."
+ },
+ {
+  "id": "PRM101-069",
+  "topic": "4. Purchasing Objectives",
+  "question": "In the same company (profit margin 10%), what increase in sales would add the same ₦2,500,000 to profit, if every extra naira of sales also earns 10%?",
+  "options": {
+   "A": "₦25,000,000",
+   "B": "₦12,500,000",
+   "C": "₦2,500,000",
+   "D": "₦250,000,000"
+  },
+  "answer": "A",
+  "explanation": "Extra sales needed = ₦2,500,000 ÷ 10% = ₦25,000,000, a 25% rise in sales. A 5% buying saving does the work of a 25% sales increase."
+ },
+ {
+  "id": "PRM101-070",
+  "topic": "4. Purchasing Objectives",
+  "question": "A firm has sales of ₦100,000, materials ₦44,000, direct labour ₦16,000 and overhead ₦30,000. After a 5% saving on materials, the new profit is:",
+  "options": {
+   "A": "₦41,800",
+   "B": "₦10,000",
+   "C": "₦2,200",
+   "D": "₦12,200"
+  },
+  "answer": "D",
+  "explanation": "Old profit = 100,000 − 44,000 − 16,000 − 30,000 = ₦10,000. Saving = 5% × ₦44,000 = ₦2,200. New profit = ₦10,000 + ₦2,200 = ₦12,200, a 22% rise. (₦41,800 is the new materials cost.)"
+ },
+ {
+  "id": "PRM101-071",
+  "topic": "4. Purchasing Objectives",
+  "question": "The percentage rise in profit from a given purchase saving is BIGGER when:",
+  "options": {
+   "A": "The firm sells only services",
+   "B": "Materials are a small share of cost and the profit margin is wide",
+   "C": "Materials are a large share of cost and the profit margin is thin",
+   "D": "Sales are falling"
+  },
+  "answer": "C",
+  "explanation": "Profit leverage is stronger when materials are a larger share of cost or the margin is thin; that is why materials at 50% of sales gave 25% while materials at 44% gave 22%."
+ },
+ {
+  "id": "PRM101-072",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "Finding, assessing and building up the suppliers that can meet an organisation's needs, before choosing among them, is called:",
+  "options": {
+   "A": "Sourcing (supplier identification)",
+   "B": "Expediting (chasing orders)",
+   "C": "Supplier selection and award",
+   "D": "Invoice matching (checking bills)"
+  },
+  "answer": "A",
+  "explanation": "Sourcing identifies possible suppliers; it comes before supplier selection, which chooses among them."
+ },
+ {
+  "id": "PRM101-073",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "Dobler and Burt (1996) list how many supplier-oriented actions of purchasing?",
+  "options": {
+   "A": "Ten",
+   "B": "Four",
+   "C": "Six",
+   "D": "Five"
+  },
+  "answer": "C",
+  "explanation": "There are six: develop a viable supplier base, address strategic and tactical sourcing issues, evaluate potential suppliers, decide between competitive bidding and negotiation, select the source, and manage the supplier."
+ },
+ {
+  "id": "PRM101-074",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "Which of Dobler and Burt's supplier-oriented actions comes LAST, showing that sourcing does not end when the order is placed?",
+  "options": {
+   "A": "Manage the supplier's delivery, quality and price",
+   "B": "Develop a viable supplier base for the item",
+   "C": "Decide between competitive bidding and negotiation",
+   "D": "Select the source from the shortlisted firms"
+  },
+  "answer": "A",
+  "explanation": "The sequence runs from building the supplier base (action 1) to managing the chosen supplier (action 6)."
+ },
+ {
+  "id": "PRM101-075",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "Which of these is NOT one of the four objectives of supply market research?",
+  "options": {
+   "A": "Examine market trends and long-term supply prospects",
+   "B": "Find out what customers think of the firm's adverts",
+   "C": "Identify actual and potential sources of supply",
+   "D": "Investigate the capabilities of suppliers"
+  },
+  "answer": "B",
+  "explanation": "Supply market research looks at the supply side (suppliers, prices, availability); customer opinion is marketing research. The fourth objective is keeping the buyer informed about the market."
+ },
+ {
+  "id": "PRM101-076",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "The first place a buyer usually looks for supplier information, holding past suppliers, prices paid and performance records, is the:",
+  "options": {
+   "A": "Yellow Pages directory",
+   "B": "Trade fair or exhibition",
+   "C": "Supplier information file",
+   "D": "Internet search engine"
+  },
+  "answer": "C",
+  "explanation": "The firm's own supplier information file holds its purchasing history and supplier performance, so it is the first source to check."
+ },
+ {
+  "id": "PRM101-077",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "Why should a buyer check claims made by suppliers' sales representatives?",
+  "options": {
+   "A": "They work for the buyer's competitors",
+   "B": "They are not allowed to give information",
+   "C": "They never know enough about their products",
+   "D": "They are useful but biased towards their own products"
+  },
+  "answer": "D",
+  "explanation": "Sales representatives are useful sources of information, but they promote their own products, so their claims should be checked."
+ },
+ {
+  "id": "PRM101-078",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "The Manufacturers Association of Nigeria (MAN) and chambers of commerce are examples of which source of supplier information?",
+  "options": {
+   "A": "Organisations promoting trade",
+   "B": "Supplier catalogues",
+   "C": "Company personnel",
+   "D": "Other purchasing departments"
+  },
+  "answer": "A",
+  "explanation": "Trade organisations and their directories, such as MAN and chambers of commerce (and embassies and commercial attachés for foreign sources), are organisations promoting trade."
+ },
+ {
+  "id": "PRM101-079",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "A firm should lean towards MAKING an item rather than buying it when:",
+  "options": {
+   "A": "Suppliers have better technology and skills",
+   "B": "The design must be secret and spare capacity exists",
+   "C": "Demand for the item is small or uncertain",
+   "D": "The item is standard and widely available"
+  },
+  "answer": "B",
+  "explanation": "Secrecy of design or process, spare capacity, lower in-house cost, need for close quality control and lack of a reliable supplier all favour making. Small or uncertain demand, a standard and widely available item, and suppliers with better technology all favour buying."
+ },
+ {
+  "id": "PRM101-080",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "Only one supplier exists for an item, for example because it holds the patent. This is:",
+  "options": {
+   "A": "Sole sourcing",
+   "B": "Single sourcing",
+   "C": "Dual sourcing",
+   "D": "Multiple sourcing"
+  },
+  "answer": "A",
+  "explanation": "Sole sourcing means no alternative exists. Single sourcing is when alternatives exist but the buyer chooses one."
+ },
+ {
+  "id": "PRM101-081",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "Buying the same item from exactly two suppliers is called:",
+  "options": {
+   "A": "Dual sourcing",
+   "B": "Reciprocal buying",
+   "C": "Sole sourcing",
+   "D": "Single sourcing"
+  },
+  "answer": "A",
+  "explanation": "Multiple sourcing means two or more suppliers; with exactly two it is dual sourcing."
+ },
+ {
+  "id": "PRM101-082",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "Which of these is an ADVANTAGE of multiple sourcing?",
+  "options": {
+   "A": "Stronger loyalty from one supplier",
+   "B": "Security of supply if one supplier fails",
+   "C": "Bigger orders per supplier",
+   "D": "Simpler administration"
+  },
+  "answer": "B",
+  "explanation": "Multiple sourcing protects supply and keeps prices competitive, but means smaller orders per supplier, more administration and less loyalty. Bigger orders per supplier, simpler administration and stronger loyalty from one supplier are advantages of single sourcing."
+ },
+ {
+  "id": "PRM101-083",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "A food processor gives local farmer cooperatives improved seed and training so they can supply cassava of the required quality. This is:",
+  "options": {
+   "A": "Reciprocal buying",
+   "B": "Sole sourcing",
+   "C": "Supplier development",
+   "D": "Speculative buying"
+  },
+  "answer": "C",
+  "explanation": "Where no existing supplier meets the need, the buyer actively helps create or upgrade a supplier through advice, specifications, training or finance; this is supplier development."
+ },
+ {
+  "id": "PRM101-084",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "Which of these is NOT an advantage of local sources?",
+  "options": {
+   "A": "Always the lowest prices and widest range",
+   "B": "Shorter lead times for delivery",
+   "C": "Lower transport and delivery cost",
+   "D": "Quick after-sales service and repairs"
+  },
+  "answer": "A",
+  "explanation": "Local sources may sometimes have higher prices or a limited range; their advantages are shorter lead times, lower transport cost, easier communication, quick after-sales service and community goodwill."
+ },
+ {
+  "id": "PRM101-085",
+  "topic": "5. Supplier Identification (Sourcing)",
+  "question": "Selective (restricted) tenders are sent only to:",
+  "options": {
+   "A": "The lowest bidder of last year",
+   "B": "Firms on an approved list",
+   "C": "Any firm that reads the newspaper",
+   "D": "Foreign firms"
+  },
+  "answer": "B",
+  "explanation": "Selective tenders go only to firms on an approved supplier or bidders' list, which must be reviewed regularly so it does not shut out better suppliers."
+ },
+ {
+  "id": "PRM101-086",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "Repeat orders normally go to the existing supplier. Which of these would NOT usually trigger a review of that supplier?",
+  "options": {
+   "A": "Failure to meet the specification",
+   "B": "Longer lead times",
+   "C": "Recent price rises",
+   "D": "Consistently on-time deliveries"
+  },
+  "answer": "D",
+  "explanation": "A review is triggered by price rises, longer lead times, failure to meet the specification or declining performance. On-time delivery is good performance."
+ },
+ {
+  "id": "PRM101-087",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "Which statement about the lowest bid is correct?",
+  "options": {
+   "A": "The lowest bid is always the best supplier",
+   "B": "The lowest bid must be rejected",
+   "C": "Only price matters in supplier selection",
+   "D": "The lowest bid is not automatically the best supplier"
+  },
+  "answer": "D",
+  "explanation": "The lowest bid is not automatically the best supplier, because reliability, consistent quality, delivery, technical capacity, financial strength, location and transport all count alongside price."
+ },
+ {
+  "id": "PRM101-088",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "'I buy from you because you buy from me' describes:",
+  "options": {
+   "A": "Conflict of interest",
+   "B": "Reciprocity",
+   "C": "Commercial bribery",
+   "D": "Sole sourcing"
+  },
+  "answer": "B",
+  "explanation": "Reciprocity may preserve a customer but can mean accepting higher prices or poorer quality, so many firms limit it by policy."
+ },
+ {
+  "id": "PRM101-089",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "Why should order size suit the size of the supplier?",
+  "options": {
+   "A": "Large suppliers always give lower prices",
+   "B": "Small suppliers cannot be paid by cheque",
+   "C": "It is required by Incoterms and trade rules",
+   "D": "A huge order may make a small supplier over-dependent"
+  },
+  "answer": "D",
+  "explanation": "A huge order can overwhelm a small supplier and make it dependent on one buyer, while a tiny order may be ignored by a giant supplier."
+ },
+ {
+  "id": "PRM101-090",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "Which of these is NOT one of Baily et al.'s attributes of a good supplier?",
+  "options": {
+   "A": "Always offers the lowest price on the market",
+   "B": "Keeps the buyer informed of progress",
+   "C": "Supplies consistent quality",
+   "D": "Delivers on time"
+  },
+  "answer": "A",
+  "explanation": "Baily et al. list a good price, not necessarily the lowest. Other attributes include on-time delivery, consistent quality, stable background, service back-up, good stock service, keeping promises, technical advice and keeping the buyer informed."
+ },
+ {
+  "id": "PRM101-091",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "Which of these is NOT one of the five pre-selection checks on a new supplier?",
+  "options": {
+   "A": "Registration form or supplier questionnaire",
+   "B": "Plant (factory) visit",
+   "C": "Vendor rating of past deliveries to the buyer",
+   "D": "Product testing with samples"
+  },
+  "answer": "C",
+  "explanation": "A new supplier has no past deliveries to rate; vendor rating is post-selection evaluation. The five pre-selection checks are the questionnaire, product testing, plant visits, financial condition and quality of management."
+ },
+ {
+  "id": "PRM101-092",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "Pre-selection evaluation asks whether a supplier CAN perform. Post-selection evaluation (vendor rating) asks:",
+  "options": {
+   "A": "Whether the supplier is local",
+   "B": "Whether the supplier DID perform",
+   "C": "Whether the supplier is registered",
+   "D": "Whether the supplier has a website"
+  },
+  "answer": "B",
+  "explanation": "Vendor rating measures actual performance, mainly on price, quality, delivery and service."
+ },
+ {
+  "id": "PRM101-093",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "In which vendor-rating plan do departments give informal ratings (such as +, 0 or −) on each factor and place the supplier in a category?",
+  "options": {
+   "A": "Categorical plan",
+   "B": "Cost-ratio plan",
+   "C": "Bill of materials plan",
+   "D": "Weighted point plan"
+  },
+  "answer": "A",
+  "explanation": "The categorical plan is simple and cheap but subjective and imprecise."
+ },
+ {
+  "id": "PRM101-094",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "The vendor-rating plan that expresses quality, delivery and service costs as a percentage of purchases and adds them to the quoted price is the:",
+  "options": {
+   "A": "Weighted point plan",
+   "B": "Make-or-buy plan",
+   "C": "Categorical plan",
+   "D": "Cost-ratio plan"
+  },
+  "answer": "D",
+  "explanation": "The cost-ratio plan shows the true cost of buying from each supplier but needs good cost records."
+ },
+ {
+  "id": "PRM101-095",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "Which of these is a limit of quantitative vendor rating?",
+  "options": {
+   "A": "It never needs judgement",
+   "B": "It gives a false sense of precision",
+   "C": "It ignores price",
+   "D": "It is always free to collect data"
+  },
+  "answer": "B",
+  "explanation": "Quantitative rating can look more precise than it is, data collection is costly, and some failures are outside the supplier's control, so facts, calculation and judgement should be combined."
+ },
+ {
+  "id": "PRM101-096",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "A buyer uses weights of quality 40, delivery 30, price 20 and service 10. Supplier A delivered 400 bags with 12 rejected. How many quality points does A score?",
+  "options": {
+   "A": "40.00",
+   "B": "12.00",
+   "C": "37.60",
+   "D": "38.80"
+  },
+  "answer": "D",
+  "explanation": "Quality points = weight × (bags accepted ÷ bags delivered) = 40 × (388 ÷ 400) = 40 × 0.97 = 38.80."
+ },
+ {
+  "id": "PRM101-097",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "Using the same weights, Supplier A charges ₦78,000 per bag while the lowest price among the suppliers is ₦72,000. How many price points does A score?",
+  "options": {
+   "A": "21.67",
+   "B": "18.46",
+   "C": "20.00",
+   "D": "18.00"
+  },
+  "answer": "B",
+  "explanation": "Price points = weight × (lowest price ÷ supplier's price) = 20 × 72,000 ÷ 78,000 = 18.46. (21.67 comes from inverting the ratio, which would reward a higher price.)"
+ },
+ {
+  "id": "PRM101-098",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "Three suppliers score these weighted-point totals: A 92.26, B 93.60, C 90.60. Supplier C had the best quality score. Which supplier ranks first?",
+  "options": {
+   "A": "They tie",
+   "B": "A",
+   "C": "C",
+   "D": "B"
+  },
+  "answer": "D",
+  "explanation": "Ranking is by total points: B (93.60), A (92.26), C (90.60). C had the best quality but lost on delivery and price, which together carry 50 of the 100 points."
+ },
+ {
+  "id": "PRM101-099",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "With weights quality 40, delivery 30, price 20 and service 10, a supplier has a 5% rejection rate, 90% on-time delivery, a price of ₦60,000 against a lowest price of ₦54,000, and a service score of 7 out of 10. Its total rating is:",
+  "options": {
+   "A": "88.00",
+   "B": "90.00",
+   "C": "92.00",
+   "D": "85.00"
+  },
+  "answer": "B",
+  "explanation": "Quality = 40 × 0.95 = 38.00. Delivery = 30 × 0.90 = 27.00. Price = 20 × 54,000 ÷ 60,000 = 18.00. Service = 10 × 7 ÷ 10 = 7.00. Total = 38 + 27 + 18 + 7 = 90.00."
+ },
+ {
+  "id": "PRM101-100",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "Supplier X quotes ₦50,000 per unit. In the period its purchases were ₦10,000,000, with quality-related costs ₦300,000, delivery-related costs ₦200,000 and service-related costs ₦100,000. Under the cost-ratio plan, X's adjusted price is:",
+  "options": {
+   "A": "₦50,000",
+   "B": "₦56,000",
+   "C": "₦53,000",
+   "D": "₦50,600"
+  },
+  "answer": "C",
+  "explanation": "Cost ratio = (300,000 + 200,000 + 100,000) ÷ 10,000,000 = 6%. Adjusted price = ₦50,000 × 1.06 = ₦53,000."
+ },
+ {
+  "id": "PRM101-101",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "Supplier X has an adjusted price of ₦53,000 (quoted ₦50,000). Supplier Y quotes ₦51,500 with total quality, delivery and service costs of 2% of purchases. Which supplier is cheaper in true cost?",
+  "options": {
+   "A": "X, with an adjusted price of ₦52,530",
+   "B": "They are equal",
+   "C": "Y, with an adjusted price of ₦52,530",
+   "D": "X, because it quoted the lower price"
+  },
+  "answer": "C",
+  "explanation": "Y's adjusted price = ₦51,500 × 1.02 = ₦52,530, which is below X's ₦53,000. Y is cheaper in true cost even though X quoted the lower price."
+ },
+ {
+  "id": "PRM101-102",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "A buyer passes one supplier's quoted prices to a rival supplier to get a lower bid. Which rule of purchasing ethics is broken?",
+  "options": {
+   "A": "Reciprocity (buying from customers)",
+   "B": "Environmental and social issues",
+   "C": "Declaration of personal interest",
+   "D": "Confidentiality and accuracy of information"
+  },
+  "answer": "D",
+  "explanation": "Confidentiality forbids leaking one supplier's prices to another or misleading suppliers. Fair competition also requires all suppliers to be treated equally."
+ },
+ {
+  "id": "PRM101-103",
+  "topic": "6. Supplier Selection and Evaluation",
+  "question": "The professional body that regulates purchasing and supply in Nigeria, established by an Act of 2007, is the:",
+  "options": {
+   "A": "CIPSMN (the purchasing and supply institute)",
+   "B": "BPP (Bureau of Public Procurement)",
+   "C": "SON (Standards Organisation of Nigeria)",
+   "D": "MAN (Manufacturers Association of Nigeria)"
+  },
+  "answer": "A",
+  "explanation": "CIPSMN was established by the CIPSMN (Establishment) Act 2007 and expects members to follow its code of conduct. The BPP regulates public procurement under the Public Procurement Act 2007."
+ },
+ {
+  "id": "PRM101-104",
+  "topic": "7. Methodology of Procurement",
+  "question": "Which of these is NOT one of the five ways an industrial buyer obtains prices?",
+  "options": {
+   "A": "Auditing the supplier's accounts",
+   "B": "Published price lists",
+   "C": "Quotations",
+   "D": "Tendering"
+  },
+  "answer": "A",
+  "explanation": "Auditing the supplier's accounts is not a way of obtaining prices. The five ways are price lists, contact with salesmen, quotations, tendering and negotiation."
+ },
+ {
+  "id": "PRM101-105",
+  "topic": "7. Methodology of Procurement",
+  "question": "A discount given to a wholesaler or distributor for the functions it performs is a:",
+  "options": {
+   "A": "Geographical discount",
+   "B": "Cash discount",
+   "C": "Trade (functional) discount",
+   "D": "Seasonal discount"
+  },
+  "answer": "C",
+  "explanation": "A trade (functional) discount rewards the functions an intermediary performs. A cash discount rewards prompt payment; a seasonal discount rewards buying out of season."
+ },
+ {
+  "id": "PRM101-106",
+  "topic": "7. Methodology of Procurement",
+  "question": "A quantity discount based on the total amount bought over a period, rather than the size of a single order, is:",
+  "options": {
+   "A": "Non-cumulative",
+   "B": "Cumulative",
+   "C": "Seasonal",
+   "D": "Special"
+  },
+  "answer": "B",
+  "explanation": "Cumulative quantity discounts are based on total purchases over a period; non-cumulative discounts are based on the size of a single order."
+ },
+ {
+  "id": "PRM101-107",
+  "topic": "7. Methodology of Procurement",
+  "question": "An invoice of ₦500,000 carries the terms '2/10, net 30'. If the buyer pays within 10 days, how much does it pay?",
+  "options": {
+   "A": "₦400,000",
+   "B": "₦490,000",
+   "C": "₦510,000",
+   "D": "₦500,000"
+  },
+  "answer": "B",
+  "explanation": "'2/10, net 30' means a 2% discount for payment within 10 days, otherwise the full amount by day 30. Discount = 2% × ₦500,000 = ₦10,000, so the buyer pays ₦490,000."
+ },
+ {
+  "id": "PRM101-108",
+  "topic": "7. Methodology of Procurement",
+  "question": "List price ₦800,000, with a trade discount of 10% followed by a cash discount of 2%. The net price is:",
+  "options": {
+   "A": "₦720,000",
+   "B": "₦784,000",
+   "C": "₦705,600",
+   "D": "₦704,000"
+  },
+  "answer": "C",
+  "explanation": "Chain discounts are applied one after another: 10% × 800,000 = 80,000, leaving ₦720,000; then 2% × 720,000 = 14,400, leaving ₦705,600. Adding them as 12% (giving ₦704,000) is wrong."
+ },
+ {
+  "id": "PRM101-109",
+  "topic": "7. Methodology of Procurement",
+  "question": "A cement buyer stocks up on six months of KNOWN needs before an announced price rise. This is:",
+  "options": {
+   "A": "Reciprocal buying",
+   "B": "Hand-to-mouth buying",
+   "C": "Forward buying",
+   "D": "Speculative buying"
+  },
+  "answer": "C",
+  "explanation": "Forward buying is buying more than current needs but within foreseeable needs, to secure supply or price. Buying beyond needs to resell at a profit would be speculative buying."
+ },
+ {
+  "id": "PRM101-110",
+  "topic": "7. Methodology of Procurement",
+  "question": "Buying beyond foreseeable needs to profit from an expected price rise is:",
+  "options": {
+   "A": "Buying for immediate requirements",
+   "B": "Systems contracting",
+   "C": "Speculative buying",
+   "D": "Forward buying"
+  },
+  "answer": "C",
+  "explanation": "Speculative buying is a bet on prices, going beyond foreseeable needs. Forward buying stays within foreseeable needs."
+ },
+ {
+  "id": "PRM101-111",
+  "topic": "7. Methodology of Procurement",
+  "question": "Which type of competitive bidding is used when the buyer states the need and suppliers propose how to meet it, so the method matters more than price?",
+  "options": {
+   "A": "Request for Proposal (RFP)",
+   "B": "Request for Quotation (RFQ)",
+   "C": "Invitation to Tender (ITT)",
+   "D": "Blanket order"
+  },
+  "answer": "A",
+  "explanation": "An RFP asks suppliers to propose a solution. An RFQ is for small, simple purchases judged on price and delivery; an ITT is for large purchases with detailed specifications."
+ },
+ {
+  "id": "PRM101-112",
+  "topic": "7. Methodology of Procurement",
+  "question": "Which of these is NOT one of Dobler and Burt's five prerequisites for competitive bidding?",
+  "options": {
+   "A": "Value large enough to justify the cost of the process",
+   "B": "An adequate number of sellers",
+   "C": "Expected changes to specifications during the contract",
+   "D": "Clear specifications"
+  },
+  "answer": "C",
+  "explanation": "Expected changes to specifications are a reason NOT to use competitive bidding. The prerequisites are adequate value, clear specifications, enough sellers, qualified and willing sellers, and enough time."
+ },
+ {
+  "id": "PRM101-113",
+  "topic": "7. Methodology of Procurement",
+  "question": "A bid that does not meet the essential requirements of the invitation is:",
+  "options": {
+   "A": "Treated as a counter-offer to be accepted",
+   "B": "Non-responsive and rejected before prices are compared",
+   "C": "Sent back to the bidder for negotiation",
+   "D": "Accepted if it is the cheapest bid received"
+  },
+  "answer": "B",
+  "explanation": "Responsiveness is checked first; a non-responsive bid drops out. The award goes to the lowest responsive and responsible bidder, not simply the lowest bid."
+ },
+ {
+  "id": "PRM101-114",
+  "topic": "7. Methodology of Procurement",
+  "question": "Under the Public Procurement Act 2007 (as amended), the default method of procurement for goods, works and services is:",
+  "options": {
+   "A": "Request for Proposal",
+   "B": "Negotiated tender",
+   "C": "Open competitive bidding",
+   "D": "Direct purchase"
+  },
+  "answer": "C",
+  "explanation": "Open competitive bidding is the default method (s.24; since the Finance Act 2020 it covers goods, works and services). The other methods (two-stage, restricted, RFQ, direct, emergency) are exceptions that must be justified."
+ },
+ {
+  "id": "PRM101-115",
+  "topic": "7. Methodology of Procurement",
+  "question": "Under the Public Procurement Act 2007, a Request for Quotation requires quotations from at least how many unrelated suppliers?",
+  "options": {
+   "A": "Six",
+   "B": "Three",
+   "C": "Five",
+   "D": "Two"
+  },
+  "answer": "B",
+  "explanation": "Section 41 requires quotations from at least 3 unrelated suppliers."
+ },
+ {
+  "id": "PRM101-116",
+  "topic": "7. Methodology of Procurement",
+  "question": "A type of tender in which only firms on an approved list are invited is:",
+  "options": {
+   "A": "Restricted open tender",
+   "B": "Serial tender",
+   "C": "Open tender",
+   "D": "Selective tender"
+  },
+  "answer": "D",
+  "explanation": "Selective tenders go only to firms on an approved list. Restricted open tenders are advertised only in technical journals or the local press; serial tenders use rates from a first job for later similar jobs."
+ },
+ {
+  "id": "PRM101-117",
+  "topic": "7. Methodology of Procurement",
+  "question": "In open tendering, a tender that arrives after the closing time is:",
+  "options": {
+   "A": "Accepted if it is the lowest",
+   "B": "Opened and considered",
+   "C": "Returned unopened",
+   "D": "Passed to the finance department to decide"
+  },
+  "answer": "C",
+  "explanation": "Late tenders are returned unopened, so that no bidder gains by seeing others' prices."
+ },
+ {
+  "id": "PRM101-118",
+  "topic": "7. Methodology of Procurement",
+  "question": "Which of these is NOT a disadvantage of tendering?",
+  "options": {
+   "A": "It prevents fraud and favouritism",
+   "B": "It is costly for both buyer and contractors",
+   "C": "It is too slow for emergencies",
+   "D": "It is unsuitable where technical discussion is needed"
+  },
+  "answer": "A",
+  "explanation": "Preventing fraud, collusion and favouritism is a purpose of competitive bidding, not a disadvantage."
+ },
+ {
+  "id": "PRM101-119",
+  "topic": "7. Methodology of Procurement",
+  "question": "Negotiation in purchasing aims at:",
+  "options": {
+   "A": "Avoiding all contact with the supplier",
+   "B": "A win-win agreement on terms acceptable to both sides",
+   "C": "Choosing the first quotation received",
+   "D": "Haggling to beat down the supplier at any cost"
+  },
+  "answer": "B",
+  "explanation": "Negotiation is a search for terms acceptable to both sides, not haggling or price-chiselling."
+ },
+ {
+  "id": "PRM101-120",
+  "topic": "7. Methodology of Procurement",
+  "question": "What is the correct order of the four stages of face-to-face negotiation?",
+  "options": {
+   "A": "Fact-finding, recess, narrowing differences, hard bargaining",
+   "B": "Narrowing differences, fact-finding, recess, hard bargaining",
+   "C": "Recess, fact-finding, hard bargaining, narrowing differences",
+   "D": "Hard bargaining, recess, fact-finding, narrowing differences"
+  },
+  "answer": "A",
+  "explanation": "Face-to-face negotiation runs fact-finding, recess, narrowing differences, then hard bargaining. It sits between the preparation phase and post-negotiation."
+ },
+ {
+  "id": "PRM101-121",
+  "topic": "7. Methodology of Procurement",
+  "question": "One order covering a range or quantity of items over a period, with deliveries released as needed, is a:",
+  "options": {
+   "A": "Bill of lading",
+   "B": "Petty cash purchase",
+   "C": "Rush order",
+   "D": "Blanket order"
+  },
+  "answer": "D",
+  "explanation": "A blanket order cuts the cost of handling many small orders; controls include numbered orders, release records and evidence of receipt."
+ },
+ {
+  "id": "PRM101-122",
+  "topic": "7. Methodology of Procurement",
+  "question": "Chasing units INSIDE the buying organisation to keep an order moving is called:",
+  "options": {
+   "A": "Speculative buying",
+   "B": "External expediting",
+   "C": "Vendor rating",
+   "D": "Internal expediting"
+  },
+  "answer": "D",
+  "explanation": "External expediting chases suppliers; internal expediting chases units inside the buyer. Expediting is also called progressing, chasing, hastening or follow-up."
+ },
+ {
+  "id": "PRM101-123",
+  "topic": "7. Methodology of Procurement",
+  "question": "Which of these is a BENEFIT of centralised purchasing?",
+  "options": {
+   "A": "Faster response to local needs at each site",
+   "B": "Less need for coordination between sites",
+   "C": "More local control at each site or branch",
+   "D": "Bulk-buying economies and standard specifications"
+  },
+  "answer": "D",
+  "explanation": "Centralised purchasing brings standard specifications, bulk-buying economies, specialist buyers, better records and tighter budget control. Faster local response and local control are advantages of decentralised purchasing."
+ },
+ {
+  "id": "PRM101-124",
+  "topic": "7. Methodology of Procurement",
+  "question": "The materials budget is derived from the:",
+  "options": {
+   "A": "Sales budget and then the production budget",
+   "B": "Purchasing department's operating budget",
+   "C": "Capital budget",
+   "D": "Cash budget only"
+  },
+  "answer": "A",
+  "explanation": "The materials budget follows the sales budget and then the production budget. The purchasing department's operating budget covers its own salaries, expenses and capital items."
+ },
+ {
+  "id": "PRM101-125",
+  "topic": "8. Introduction to International Trading",
+  "question": "Buying from suppliers located outside the buyer's country, a term that has largely replaced 'foreign sourcing', is:",
+  "options": {
+   "A": "Systems contracting",
+   "B": "International sourcing",
+   "C": "Local sourcing",
+   "D": "Global sourcing"
+  },
+  "answer": "B",
+  "explanation": "International sourcing (Dobler and Burt) is buying from suppliers outside the buyer's country. Global sourcing is a wider strategy of coordinating requirements across a firm's worldwide units."
+ },
+ {
+  "id": "PRM101-126",
+  "topic": "8. Introduction to International Trading",
+  "question": "A multinational pools the packaging needs of its plants in several countries into one worldwide contract. This is:",
+  "options": {
+   "A": "Reciprocity",
+   "B": "Global sourcing",
+   "C": "Foreign sourcing",
+   "D": "Hand-to-mouth buying"
+  },
+  "answer": "B",
+  "explanation": "Global sourcing (Monczka and Trent, 1991) integrates and coordinates requirements, processes and suppliers across a firm's worldwide business units."
+ },
+ {
+  "id": "PRM101-127",
+  "topic": "8. Introduction to International Trading",
+  "question": "In international sourcing, which of these works for the BUYER rather than for the foreign supplier?",
+  "options": {
+   "A": "A local global-sourcing (third-party sourcing) company",
+   "B": "A local distributor of the foreign supplier",
+   "C": "An importer holding the supplier's stock",
+   "D": "An agent of the foreign supplier"
+  },
+  "answer": "A",
+  "explanation": "Local sales contacts such as agents, distributors and importers work for the supplier; a global-sourcing company works for the buyer, finding suppliers and handling negotiation, logistics and payment."
+ },
+ {
+  "id": "PRM101-128",
+  "topic": "8. Introduction to International Trading",
+  "question": "A buyer-owned office abroad, staffed by the buyer's own employees, is a(n):",
+  "options": {
+   "A": "Trading company",
+   "B": "International Procurement Office (IPO)",
+   "C": "Advising bank",
+   "D": "Overseas sourcing representative"
+  },
+  "answer": "B",
+  "explanation": "An International Procurement Office is the buyer's own office abroad, staffed by its own employees. An IPO avoids third-party mark-ups and gives direct supplier contact, but it is costly and hard to staff."
+ },
+ {
+  "id": "PRM101-129",
+  "topic": "8. Introduction to International Trading",
+  "question": "Which of these is NOT a benefit of international sourcing?",
+  "options": {
+   "A": "Access to product and process technology",
+   "B": "Counter-trade",
+   "C": "No need to hold extra inventory",
+   "D": "A broader supply base"
+  },
+  "answer": "C",
+  "explanation": "International sourcing usually means long lead times and extra stock to cover them, which are problems, so 'no need to hold extra inventory' is not a benefit. The benefits include quality, timeliness, lower total cost, technology, a broader supply base and counter-trade."
+ },
+ {
+  "id": "PRM101-130",
+  "topic": "8. Introduction to International Trading",
+  "question": "When judging an imported item against a local one, the buyer should compare:",
+  "options": {
+   "A": "The supplier's advertising budget and brand image",
+   "B": "Total landed cost, including freight, duties and exchange risk",
+   "C": "Only the foreign price quoted by the supplier",
+   "D": "Only the freight charge from the foreign port"
+  },
+  "answer": "B",
+  "explanation": "A cheaper foreign quotation can become dearer once freight, insurance, duties and clearing, extra stock and currency risk are added."
+ },
+ {
+  "id": "PRM101-131",
+  "topic": "8. Introduction to International Trading",
+  "question": "Incoterms are published by the:",
+  "options": {
+   "A": "International Chamber of Commerce (ICC), Paris",
+   "B": "World Trade Organization (WTO), Geneva",
+   "C": "Central Bank of Nigeria (CBN), Abuja",
+   "D": "Nigeria Customs Service (NCS), Abuja"
+  },
+  "answer": "A",
+  "explanation": "The ICC in Paris publishes Incoterms (first issued 1936). The current version is Incoterms 2020, in force from 1 January 2020, with 11 rules."
+ },
+ {
+  "id": "PRM101-132",
+  "topic": "8. Introduction to International Trading",
+  "question": "Which of these is NOT decided by Incoterms?",
+  "options": {
+   "A": "When risk passes",
+   "B": "Who does export and import clearance",
+   "C": "The payment method",
+   "D": "Where delivery happens"
+  },
+  "answer": "C",
+  "explanation": "Incoterms state delivery, risk, costs and clearance. They do not decide price, payment method or when ownership passes."
+ },
+ {
+  "id": "PRM101-133",
+  "topic": "8. Introduction to International Trading",
+  "question": "Which group lists the four Incoterms 2020 rules used ONLY for sea and inland waterway transport?",
+  "options": {
+   "A": "DAP, DPU, DDP, EXW",
+   "B": "EXW, FCA, CPT, CIP",
+   "C": "FAS, FOB, CFR, CIF",
+   "D": "FCA, FOB, DAP, CIF"
+  },
+  "answer": "C",
+  "explanation": "FAS, FOB, CFR and CIF are the sea and inland waterway rules. The other seven (EXW, FCA, CPT, CIP, DAP, DPU, DDP) can be used for any mode of transport."
+ },
+ {
+  "id": "PRM101-134",
+  "topic": "8. Introduction to International Trading",
+  "question": "Which Incoterms 2020 rule places the MAXIMUM obligation on the seller, including import clearance and duties?",
+  "options": {
+   "A": "DDP",
+   "B": "FOB",
+   "C": "CIF",
+   "D": "EXW"
+  },
+  "answer": "A",
+  "explanation": "DDP (Delivered Duty Paid) is the maximum: the seller delivers at destination, import-cleared. EXW is the minimum: the buyer even clears for export."
+ },
+ {
+  "id": "PRM101-135",
+  "topic": "8. Introduction to International Trading",
+  "question": "Which Incoterms 2020 rule replaced DAT (Delivered at Terminal) and is the only rule that makes the seller unload at destination?",
+  "options": {
+   "A": "CPT",
+   "B": "DAP",
+   "C": "DDP",
+   "D": "DPU"
+  },
+  "answer": "D",
+  "explanation": "DPU (Delivered at Place Unloaded) replaced DAT in Incoterms 2020 and requires the seller to unload at the named destination."
+ },
+ {
+  "id": "PRM101-136",
+  "topic": "8. Introduction to International Trading",
+  "question": "A Lagos firm buys a generator 'CIF Apapa' from a seller in Hamburg. The ship sinks on the voyage. Who bears the loss?",
+  "options": {
+   "A": "The seller, because it paid the freight and insurance",
+   "B": "The Nigeria Customs Service at Apapa",
+   "C": "The buyer, as risk passed once on board at Hamburg",
+   "D": "The shipping line alone, as carrier"
+  },
+  "answer": "C",
+  "explanation": "Under the C-rules the seller pays carriage, but risk passes at shipment. Under CIF, once the goods are on board at the port of shipment, risk is the buyer's, and the buyer claims on the policy the seller bought."
+ },
+ {
+  "id": "PRM101-137",
+  "topic": "8. Introduction to International Trading",
+  "question": "Under Incoterms 2020, which rule obliges the seller to insure with ALL-RISKS cover (Institute Cargo Clauses (A))?",
+  "options": {
+   "A": "CFR",
+   "B": "FOB",
+   "C": "CIF",
+   "D": "CIP"
+  },
+  "answer": "D",
+  "explanation": "Only CIF and CIP oblige the seller to insure. CIP requires all-risks cover, Clauses (A); CIF requires minimum cover, Clauses (C)."
+ },
+ {
+  "id": "PRM101-138",
+  "topic": "8. Introduction to International Trading",
+  "question": "Under FOB, who normally contracts the main sea freight and insures the voyage?",
+  "options": {
+   "A": "The buyer",
+   "B": "The advising bank",
+   "C": "The confirming bank",
+   "D": "The seller"
+  },
+  "answer": "A",
+  "explanation": "Under FOB the buyer books the ship and normally insures the voyage for its own protection; risk passes when the goods are on board at the port of shipment."
+ },
+ {
+  "id": "PRM101-139",
+  "topic": "8. Introduction to International Trading",
+  "question": "In a letter of credit, the seller (exporter) is the:",
+  "options": {
+   "A": "Applicant",
+   "B": "Beneficiary",
+   "C": "Advising bank",
+   "D": "Issuing bank"
+  },
+  "answer": "B",
+  "explanation": "The applicant is the buyer, the beneficiary is the seller, the issuing bank is the buyer's bank, and the advising bank passes the credit on in the seller's country."
+ },
+ {
+  "id": "PRM101-140",
+  "topic": "8. Introduction to International Trading",
+  "question": "Under UCP 600, in force since 1 July 2007, a letter of credit is:",
+  "options": {
+   "A": "Revocable unless stated otherwise",
+   "B": "Payable only after the buyer inspects the goods",
+   "C": "Valid only for air shipments",
+   "D": "Irrevocable even if it does not say so"
+  },
+  "answer": "D",
+  "explanation": "Under UCP 600 a credit is irrevocable even if it does not say so."
+ },
+ {
+  "id": "PRM101-141",
+  "topic": "8. Introduction to International Trading",
+  "question": "The documents under a letter of credit comply strictly, but the goods later turn out faulty. What happens?",
+  "options": {
+   "A": "The bank refuses to pay the seller",
+   "B": "Customs cancels the letter of credit",
+   "C": "The bank pays; banks deal in documents, not goods",
+   "D": "The seller must return the payment to the bank"
+  },
+  "answer": "C",
+  "explanation": "Banks deal in documents, not goods. If the documents comply, the bank pays; the buyer must pursue the seller under the sales contract."
+ },
+ {
+  "id": "PRM101-142",
+  "topic": "8. Introduction to International Trading",
+  "question": "Which of these is NOT a function of a bill of lading?",
+  "options": {
+   "A": "Certificate of the goods' country of origin",
+   "B": "Evidence of the contract of carriage",
+   "C": "Document of title",
+   "D": "Receipt for the goods shipped"
+  },
+  "answer": "A",
+  "explanation": "A bill of lading is a receipt, evidence of the contract of carriage and a document of title. Origin is shown by a separate certificate of origin."
+ },
+ {
+  "id": "PRM101-143",
+  "topic": "8. Introduction to International Trading",
+  "question": "Which of these transport documents is NOT a document of title?",
+  "options": {
+   "A": "A clean bill of lading",
+   "B": "An airway bill",
+   "C": "A shipped (on-board) bill of lading",
+   "D": "An order bill of lading"
+  },
+  "answer": "B",
+  "explanation": "An airway bill is a receipt and contract of carriage for air transport, but it is not a document of title and is not negotiable."
+ },
+ {
+  "id": "PRM101-144",
+  "topic": "8. Introduction to International Trading",
+  "question": "In Nigeria, the compulsory import declaration for all imports, registered electronically through an authorised dealer bank, is:",
+  "options": {
+   "A": "The Pre-Arrival Assessment Report (PAAR)",
+   "B": "Form M",
+   "C": "The SONCAP Certificate",
+   "D": "The airway bill"
+  },
+  "answer": "B",
+  "explanation": "Form M is required for all imports, whether or not the importer needs foreign exchange. The PAAR is issued by Customs before arrival to assess value, tariff classification and duty."
+ },
+ {
+  "id": "PRM101-145",
+  "topic": "8. Introduction to International Trading",
+  "question": "The Nigeria Customs Service Act 2023 repealed which older law?",
+  "options": {
+   "A": "The Sale of Goods Act 1893",
+   "B": "The Public Procurement Act 2007",
+   "C": "The Customs and Excise Management Act (CEMA)",
+   "D": "The Companies and Allied Matters Act 2020"
+  },
+  "answer": "C",
+  "explanation": "The Nigeria Customs Service Act 2023, signed on 20 April 2023, repealed CEMA. It allows advance rulings, uses transaction value as the main basis of valuation and provides for post-clearance audit."
+ },
+ {
+  "id": "PRM101-146",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "Which of these is a SIMILARITY between public and private procurement?",
+  "options": {
+   "A": "Both must award to the lowest evaluated responsive bid",
+   "B": "Both keep all their procurement records confidential",
+   "C": "Both spend taxpayers' money on goods and services",
+   "D": "Both seek the needed item on time at the lowest economic cost"
+  },
+  "answer": "D",
+  "explanation": "Fearon et al. note that both sectors share the same basic aim and cycle. Spending taxpayers' money and awarding to the lowest evaluated responsive bid apply only to the public sector, and keeping all records confidential applies only to the private sector."
+ },
+ {
+  "id": "PRM101-147",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "The three headline differences between public and private procurement are often summarised as:",
+  "options": {
+   "A": "Stewardship, breadth, openness",
+   "B": "Price, quality, quantity",
+   "C": "Profit, speed, secrecy",
+   "D": "Planning, organising, controlling"
+  },
+  "answer": "A",
+  "explanation": "The public buyer is a steward of public funds, buys a very broad range of items, and works openly under public scrutiny."
+ },
+ {
+  "id": "PRM101-148",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "A federal ministry must normally award a contract to the:",
+  "options": {
+   "A": "Cheapest bid received, whatever its content",
+   "B": "Lowest evaluated responsive bid",
+   "C": "Bidder recommended by a minister",
+   "D": "Supplier it has used the longest"
+  },
+  "answer": "B",
+  "explanation": "Government must award to the lowest evaluated responsive bid: the cheapest bid that meets all stated requirements after evaluation. A low bid that fails the specification is non-responsive and rejected."
+ },
+ {
+  "id": "PRM101-149",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "Which statement is true of PRIVATE-sector procurement?",
+  "options": {
+   "A": "Losing bidders can demand to see all records",
+   "B": "The buyer has discretion and may negotiate freely",
+   "C": "It is governed by the Public Procurement Act 2007",
+   "D": "It must advertise every purchase publicly"
+  },
+  "answer": "B",
+  "explanation": "Private buyers may single-source, negotiate, choose on total value rather than lowest price and keep terms confidential; they usually invite only a few (about 3 to 8) suppliers."
+ },
+ {
+  "id": "PRM101-150",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "In public bidding, a 'responsible' bidder is one that:",
+  "options": {
+   "A": "Has the capacity and finance to perform the contract",
+   "B": "Is based in the same state as the agency",
+   "C": "Submits a bid that conforms to the bid documents",
+   "D": "Submitted the cheapest price in the bidding"
+  },
+  "answer": "A",
+  "explanation": "Responsible means able to perform; responsive means the bid conforms to the bid documents. Award goes to the lowest responsible and responsive bidder."
+ },
+ {
+  "id": "PRM101-151",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "Which of these is NOT one of the six roles of a government purchasing agency?",
+  "options": {
+   "A": "Shareholder in supplier companies",
+   "B": "Marketer of procurement opportunities to suppliers",
+   "C": "Supplier of goods and services to other agencies",
+   "D": "Implementer of socio-economic policy"
+  },
+  "answer": "A",
+  "explanation": "A government purchasing agency does not own shares in its suppliers. The six roles are supplier, decision maker, staff adviser, implementer of socio-economic policy, marketer of procurement opportunities and administrator of inter-governmental agreements."
+ },
+ {
+  "id": "PRM101-152",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "Under the Public Procurement Act 2007, the National Council on Public Procurement is chaired by the:",
+  "options": {
+   "A": "President of the Senate",
+   "B": "Attorney-General",
+   "C": "Director-General of the Bureau of Public Procurement",
+   "D": "Minister of Finance"
+  },
+  "answer": "D",
+  "explanation": "The Minister of Finance chairs the Council; the Director-General of the BPP is its Secretary."
+ },
+ {
+  "id": "PRM101-153",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "The body that regulates federal procurement, issues Certificates of 'No Objection' and can debar suppliers is the:",
+  "options": {
+   "A": "Federal High Court",
+   "B": "Bureau of Public Procurement (BPP)",
+   "C": "National Council on Public Procurement",
+   "D": "Ministerial Tenders Board"
+  },
+  "answer": "B",
+  "explanation": "The BPP is the regulator: it certifies procurement before award within thresholds, keeps price and contractor databases, audits procurement, issues No Objection certificates and debars offenders."
+ },
+ {
+  "id": "PRM101-154",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "The Public Procurement Act 2007 applies to federal procurement and to any body that gets at least what share of its funds from the Federation share of the Consolidated Revenue Fund?",
+  "options": {
+   "A": "35%",
+   "B": "25%",
+   "C": "10%",
+   "D": "50%"
+  },
+  "answer": "A",
+  "explanation": "Under s.15 the Act covers any body receiving at least 35% of its funds from the Federation share of the Consolidated Revenue Fund."
+ },
+ {
+  "id": "PRM101-155",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "Which of these is NOT a fundamental principle of public procurement under s.16 of the Public Procurement Act 2007?",
+  "options": {
+   "A": "Procurement based only on plans backed by prior budgetary appropriation",
+   "B": "Value for money and fitness for purpose",
+   "C": "Award to the bidder with the longest relationship with the agency",
+   "D": "Open competitive bidding"
+  },
+  "answer": "C",
+  "explanation": "Favouring the bidder with the longest relationship goes against open competition and equity, so it is not a principle. The s.16 principles include prior-review thresholds, plans backed by appropriation, open competitive bidding, transparency and equity, value for money and fitness for purpose, competition and efficiency, and set procedures and timelines."
+ },
+ {
+  "id": "PRM101-156",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "Where full specifications cannot be fixed in advance, procurement may use a method in which bidders first submit technical proposals without prices and then final priced bids. This is:",
+  "options": {
+   "A": "Emergency procurement",
+   "B": "Direct (single-source) procurement",
+   "C": "Request for quotations",
+   "D": "Two-stage tendering"
+  },
+  "answer": "D",
+  "explanation": "Two-stage tendering (s.39) suits cases with unfixed specifications, fast-changing technology or failed earlier tenders."
+ },
+ {
+  "id": "PRM101-157",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "Under the Public Procurement Act 2007, restricted tendering may be used only with the approval of the:",
+  "options": {
+   "A": "Procurement Planning Committee",
+   "B": "Federal High Court",
+   "C": "Bureau of Public Procurement",
+   "D": "Minister of Finance"
+  },
+  "answer": "C",
+  "explanation": "Restricted tendering (s.40) needs BPP approval and is used where few suppliers exist or a full process would cost too much for the contract value."
+ },
+ {
+  "id": "PRM101-158",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "A contractor bids ₦80,000,000 for a federal contract. Under the Public Procurement Act 2007, the MAXIMUM bid security is:",
+  "options": {
+   "A": "₦1,600,000",
+   "B": "₦8,000,000",
+   "C": "₦800,000",
+   "D": "₦12,000,000"
+  },
+  "answer": "A",
+  "explanation": "Bid security may not exceed 2% of the bid price (s.26): 2% × ₦80,000,000 = ₦1,600,000."
+ },
+ {
+  "id": "PRM101-159",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "A local contractor bids ₦80,000,000 for a federal contract. Under the Public Procurement Act 2007 as amended by the Finance Act 2020, the MAXIMUM mobilisation fee is:",
+  "options": {
+   "A": "₦8,000,000",
+   "B": "₦1,600,000",
+   "C": "₦24,000,000",
+   "D": "₦12,000,000"
+  },
+  "answer": "C",
+  "explanation": "The Finance Act 2020 raised the cap in s.35(1) to not more than 30%, for local contractors only, backed by an unconditional bank guarantee or insurance bond: 30% × ₦80,000,000 = ₦24,000,000. ₦12,000,000 is the old 15% cap; ₦1,600,000 is the 2% bid-security cap."
+ },
+ {
+  "id": "PRM101-160",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "On the same ₦80,000,000 contract, a mobilisation fee is to be paid. Under s.36 of the Public Procurement Act (as substituted by the Finance Act 2020), the performance guarantee must be at least:",
+  "options": {
+   "A": "₦1,600,000",
+   "B": "₦8,000,000",
+   "C": "₦24,000,000",
+   "D": "₦12,000,000"
+  },
+  "answer": "B",
+  "explanation": "A performance guarantee or unconditional insurance bond of not less than 10% of the contract value is a precondition for any contract on which a mobilisation fee is paid: 10% × ₦80,000,000 = ₦8,000,000. The old rule that it must match the mobilisation fee if that is higher was removed in 2020."
+ },
+ {
+  "id": "PRM101-161",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "Splitting a large requirement into small orders to stay under an approval threshold is, under the Public Procurement Act 2007:",
+  "options": {
+   "A": "Good practice to save time",
+   "B": "An offence",
+   "C": "Allowed with the supplier's consent",
+   "D": "Required for all purchases"
+  },
+  "answer": "B",
+  "explanation": "Splitting tenders to evade thresholds is an offence under s.58, alongside collusion, bid-rigging, altering bid documents and using fake documents."
+ },
+ {
+  "id": "PRM101-162",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "A company convicted of a procurement offence under the Public Procurement Act 2007 faces:",
+  "options": {
+   "A": "A warning letter and a six-month suspension only",
+   "B": "Debarment (5+ years) and a fine of 25% of procurement value",
+   "C": "A fine of 2% of the bid price only, with no debarment",
+   "D": "Summary dismissal of the company's directors"
+  },
+  "answer": "B",
+  "explanation": "A company is debarred for at least 5 years and fined 25% of the procurement value; its directors face 3 to 5 years. A public officer faces at least 5 years and summary dismissal."
+ },
+ {
+  "id": "PRM101-163",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "Which of these is a feature of just-in-time (JIT) purchasing?",
+  "options": {
+   "A": "Large, infrequent deliveries",
+   "B": "Many suppliers played off against each other",
+   "C": "Inspecting every delivery instead of certifying suppliers",
+   "D": "Few close suppliers with frequent small deliveries"
+  },
+  "answer": "D",
+  "explanation": "JIT uses few close suppliers, frequent small deliveries, high quality, shared information and supplier certification in place of inspecting every delivery."
+ },
+ {
+  "id": "PRM101-164",
+  "topic": "9. Procurement Strategies in the Public and Private Sectors",
+  "question": "Compared with traditional buying, partnering is characterised by:",
+  "options": {
+   "A": "Many suppliers played off in adversarial negotiation",
+   "B": "Cost-driven, secretive dealings with many suppliers",
+   "C": "Few long-term suppliers, cooperation and open communication",
+   "D": "Changing suppliers on every single order to cut cost"
+  },
+  "answer": "C",
+  "explanation": "Partnering replaces many suppliers played off against each other with few long-term relationships, win-win cooperation, shared information and joint problem-solving."
+ },
+ {
+  "id": "PRM101-165",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "The procure-to-pay (P2P) cycle runs from:",
+  "options": {
+   "A": "The purchase order to delivery of the goods",
+   "B": "Identification of the need to payment of the supplier",
+   "C": "Receipt of goods to issue to production",
+   "D": "The supplier's invoice to the final audit"
+  },
+  "answer": "B",
+  "explanation": "P2P covers the full chain from identifying the need (requisition) to paying the supplier. It does not start with the purchase order."
+ },
+ {
+  "id": "PRM101-166",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "Which is the correct order of the standard high-level P2P steps?",
+  "options": {
+   "A": "PO, requisition, sourcing, GRN, payment, invoice, three-way match",
+   "B": "Sourcing, invoice, requisition, PO, payment, GRN, three-way match",
+   "C": "Invoice, payment, PO, requisition, sourcing, GRN, three-way match",
+   "D": "Requisition, sourcing, PO, GRN, invoice, three-way match, payment"
+  },
+  "answer": "D",
+  "explanation": "The steps are need and requisition, sourcing, purchase order, receipt with a goods received note, invoice, three-way match, then payment."
+ },
+ {
+  "id": "PRM101-167",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "Why should no single officer control every step of the P2P cycle?",
+  "options": {
+   "A": "To slow down purchasing",
+   "B": "Separation of duties blocks fraud such as paying for goods never delivered",
+   "C": "Because the law forbids purchasing staff from signing orders",
+   "D": "To avoid using suppliers"
+  },
+  "answer": "B",
+  "explanation": "P2P links the user, purchasing, stores and accounts; separating these duties prevents one person from ordering, receiving and paying for fictitious goods."
+ },
+ {
+  "id": "PRM101-168",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "In the ten-step procurement cycle, which step comes immediately AFTER placing the purchase order?",
+  "options": {
+   "A": "Follow-up (expediting) of the order",
+   "B": "Selection of potential sources",
+   "C": "Receipt and analysis of the requisition",
+   "D": "Issue of requests for quotation"
+  },
+  "answer": "A",
+  "explanation": "After the PO (step 7) comes follow-up/expediting (step 8), then comparison of invoice and goods with the order (step 9) and approval for payment (step 10)."
+ },
+ {
+  "id": "PRM101-169",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "Which is the FIRST step of the ten-step procurement cycle?",
+  "options": {
+   "A": "Determination of the right price",
+   "B": "Placing the purchase order",
+   "C": "Selection of potential sources",
+   "D": "Receipt and analysis of the requisition"
+  },
+  "answer": "D",
+  "explanation": "The cycle starts with receipt and analysis of a signed, approved requisition stating the item, quantity, and date and place needed."
+ },
+ {
+  "id": "PRM101-170",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "A repeat order is placed with an approved supplier on a running contract. Which steps of the cycle can be skipped?",
+  "options": {
+   "A": "Steps 2 to 6 (the sourcing steps)",
+   "B": "Step 1 (requisition) only",
+   "C": "None; every step must always be used",
+   "D": "Steps 9 and 10 (matching and approval)"
+  },
+  "answer": "A",
+  "explanation": "Not every purchase uses every step. With an approved supplier on a running contract, the sourcing steps (selecting sources, RFQs, quotations, choosing the source and price) are already done."
+ },
+ {
+  "id": "PRM101-171",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "A document that looks like a purchase order but has no price and is marked 'This is not an order' is a:",
+  "options": {
+   "A": "Debit note",
+   "B": "Goods received note",
+   "C": "Travelling requisition",
+   "D": "Request for quotation (RFQ)"
+  },
+  "answer": "D",
+  "explanation": "The RFQ asks suppliers for prices; the supplier's quotation is the offer, and the PO accepts it."
+ },
+ {
+  "id": "PRM101-172",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "The document prepared by stores that records what ACTUALLY arrived, its condition and the inspection result, is the:",
+  "options": {
+   "A": "Purchase requisition",
+   "B": "Goods received note (GRN)",
+   "C": "Invoice",
+   "D": "Purchase order"
+  },
+  "answer": "B",
+  "explanation": "The GRN (receiving report) records quantity and condition of what arrived; it is one of the three documents in the three-way match."
+ },
+ {
+  "id": "PRM101-173",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "A purchase order is usually issued in four copies. Which of these does NOT receive a copy?",
+  "options": {
+   "A": "The accounts department",
+   "B": "The user department",
+   "C": "The supplier",
+   "D": "A competing supplier"
+  },
+  "answer": "D",
+  "explanation": "The four copies go to the supplier, the user department, accounts (to check the invoice later) and the purchasing file (for follow-up). Sending an order to a competitor would breach confidentiality."
+ },
+ {
+  "id": "PRM101-174",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "Which of these is NOT normally part of the contents of a purchase order?",
+  "options": {
+   "A": "Full description, quality and quantity",
+   "B": "Serial number and date",
+   "C": "Price and discount terms",
+   "D": "The buyer's salary grade"
+  },
+  "answer": "D",
+  "explanation": "The buyer's salary grade has nothing to do with the order. A PO contains its number and date, the supplier's name and address, description and quantity, price and discount terms, delivery mode and date, and special instructions, and is signed by an authorised person."
+ },
+ {
+  "id": "PRM101-175",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "A three-way match before payment compares:",
+  "options": {
+   "A": "The purchase order, the GRN and the supplier's invoice",
+   "B": "The requisition, the RFQ and the quotation",
+   "C": "The invoice, the cheque and the bank statement",
+   "D": "The budget, the PO and the payment voucher"
+  },
+  "answer": "A",
+  "explanation": "Accounts pays only when the PO (what was ordered), GRN (what arrived) and invoice (what is charged) agree. A two-way match uses PO and invoice only; a four-way match adds the inspection report."
+ },
+ {
+  "id": "PRM101-176",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "A PO is for 200 cartons of paper at ₦6,500 each. The GRN shows 190 cartons received, but the invoice charges for 200. How much should be paid?",
+  "options": {
+   "A": "₦1,300,000",
+   "B": "₦1,235,000",
+   "C": "₦1,170,000",
+   "D": "₦65,000"
+  },
+  "answer": "B",
+  "explanation": "Pay only for goods received and accepted: 190 × ₦6,500 = ₦1,235,000. The ₦65,000 difference (10 × ₦6,500) is recovered by a debit note or a credit note from the supplier."
+ },
+ {
+  "id": "PRM101-177",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "In the same case, the buyer raises a document against the supplier for the ₦65,000 shortfall. This is a:",
+  "options": {
+   "A": "Purchase requisition",
+   "B": "Goods received note",
+   "C": "Request for quotation",
+   "D": "Debit note"
+  },
+  "answer": "D",
+  "explanation": "For shortages or rejected goods, the buyer raises a debit note against the supplier, and the supplier issues a credit note to correct the invoice."
+ },
+ {
+  "id": "PRM101-178",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "A corrected invoice of ₦1,235,000 is on terms '2/10, net 30'. If the buyer pays within 10 days, it pays:",
+  "options": {
+   "A": "₦1,185,600",
+   "B": "₦1,235,000",
+   "C": "₦24,700",
+   "D": "₦1,210,300"
+  },
+  "answer": "D",
+  "explanation": "Discount = 2% × ₦1,235,000 = ₦24,700. Amount paid = ₦1,235,000 − ₦24,700 = ₦1,210,300 (check: 0.98 × 1,235,000 = 1,210,300). ₦24,700 is the discount itself."
+ },
+ {
+  "id": "PRM101-179",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "On an invoice, a line shows 50 units at ₦4,000 each. The 'extension' for that line should be:",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦54,000",
+   "C": "₦4,000",
+   "D": "₦200,000"
+  },
+  "answer": "D",
+  "explanation": "An extension is the line total, quantity × price: 50 × ₦4,000 = ₦200,000. Checking extensions is part of invoice approval, because a wrong extension is a common invoice error."
+ },
+ {
+  "id": "PRM101-180",
+  "topic": "10. The Procure-to-Pay Cycle",
+  "question": "The documents requisition → purchase order → GRN → invoice → payment voucher, kept together, form the:",
+  "options": {
+   "A": "Procurement plan",
+   "B": "Bill of materials",
+   "C": "Audit trail",
+   "D": "Approved supplier list"
+  },
+  "answer": "C",
+  "explanation": "Kept together, the payment documents form the audit trail, showing that each payment was authorised, ordered, received and checked."
+ }
+]

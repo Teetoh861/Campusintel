@@ -1,0 +1,1523 @@
+[
+ {
+  "id": "PUL-CM201-001",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "A constitution is best described as the body of fundamental rules that:",
+  "options": {
+   "A": "Governs contracts and other private dealings between individual persons and registered companies",
+   "B": "Establishes and limits the organs of government and sets out citizens' rights and duties",
+   "C": "Lists the criminal offences in a country and the punishment for each",
+   "D": "Regulates only the conduct of elections and the registration of parties"
+  },
+  "answer": "B",
+  "explanation": "A constitution establishes the organs of government, shares power among them, limits that power, and sets out the rights and duties of citizens."
+ },
+ {
+  "id": "PUL-CM201-002",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "Nigeria's 1999 Constitution is described as RIGID because:",
+  "options": {
+   "A": "It was made by a military government and promulgated by decree",
+   "B": "It can be amended only by a special procedure under section 9",
+   "C": "It cannot be amended at all, by any body or procedure",
+   "D": "It is written down in one single document, the Constitution"
+  },
+  "answer": "B",
+  "explanation": "A rigid constitution needs a special amendment procedure. Section 9 requires a special majority of the National Assembly and approval by State Houses of Assembly. Being written (one document) is a different classification."
+ },
+ {
+  "id": "PUL-CM201-003",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "Which section of the 1999 Constitution provides that the Constitution is supreme and its provisions bind all authorities and persons throughout Nigeria?",
+  "options": {
+   "A": "Section 14(2)(a)",
+   "B": "Section 1(1)",
+   "C": "Section 1(3)",
+   "D": "Section 9"
+  },
+  "answer": "B",
+  "explanation": "Section 1(1) declares the supremacy of the Constitution. Section 1(3) deals with inconsistent laws; s.9 with amendment; s.14(2)(a) with sovereignty of the people."
+ },
+ {
+  "id": "PUL-CM201-004",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "Under section 1(3) of the 1999 Constitution, any other law that is inconsistent with the Constitution is:",
+  "options": {
+   "A": "Valid until repealed by the National Assembly",
+   "B": "Void in its entirety, including consistent parts",
+   "C": "Suspended until the Supreme Court rules",
+   "D": "Void to the extent of the inconsistency"
+  },
+  "answer": "D",
+  "explanation": "Section 1(3) provides that any other law inconsistent with the Constitution is void to the extent of the inconsistency."
+ },
+ {
+  "id": "PUL-CM201-005",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "Section 1(2), which forbids any person or group from taking control of the government of Nigeria except in accordance with the Constitution, is a direct reaction to:",
+  "options": {
+   "A": "Colonial rule, when Britain governed by Orders in Council",
+   "B": "Military rule, when Decrees overrode the Constitution",
+   "C": "The parliamentary system of 1960, with a Prime Minister",
+   "D": "The amalgamation of Northern and Southern Nigeria in 1914"
+  },
+  "answer": "B",
+  "explanation": "During military rule, Decrees overrode the Constitution. Section 1(2) makes taking power other than in accordance with the Constitution unlawful."
+ },
+ {
+  "id": "PUL-CM201-006",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "According to the Preamble, the 1999 Constitution is given on the principles of:",
+  "options": {
+   "A": "Freedom, equality and justice",
+   "B": "Peace, order and good government",
+   "C": "Unity, faith and progress",
+   "D": "Discipline, integrity and patriotism"
+  },
+  "answer": "A",
+  "explanation": "The Preamble speaks of promoting good government and welfare 'on the principles of freedom, equality and justice', and of consolidating the unity of the people."
+ },
+ {
+  "id": "PUL-CM201-007",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "Constitutionalism is best described as:",
+  "options": {
+   "A": "The formal process of amending a constitution under section 9 of the 1999 Constitution",
+   "B": "The power of the President to make laws by executive order",
+   "C": "Simply having a written constitution in a single document",
+   "D": "The doctrine that government must be limited by law and act legitimately"
+  },
+  "answer": "D",
+  "explanation": "Constitutionalism is more than having a constitution: officials must act within rules fixed in advance and power must be checked. A country may have a constitution without constitutionalism."
+ },
+ {
+  "id": "PUL-CM201-008",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "Which of the following is NOT a feature of constitutionalism?",
+  "options": {
+   "A": "An independent judiciary with power of judicial review",
+   "B": "Civilian control of the military",
+   "C": "Concentration of all state power in one unchecked organ",
+   "D": "Separation of powers among the organs with checks and balances"
+  },
+  "answer": "C",
+  "explanation": "Constitutionalism requires limited government, separation of powers with checks and balances, accountability, popular sovereignty, rule of law, civilian control of the military, an independent judiciary and respect for rights. Unchecked concentration of power is its opposite."
+ },
+ {
+  "id": "PUL-CM201-009",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "The feature of constitutionalism known as popular sovereignty is reflected in which provision of the 1999 Constitution?",
+  "options": {
+   "A": "Section 14(2)(a): sovereignty belongs to the people of Nigeria",
+   "B": "Section 6(6)(c): courts cannot enforce Chapter II objectives",
+   "C": "Section 4(8): laws may not oust the jurisdiction of courts",
+   "D": "Section 305: the President may declare a state of emergency"
+  },
+  "answer": "A",
+  "explanation": "Section 14(2)(a) states that sovereignty belongs to the people of Nigeria, which expresses popular sovereignty."
+ },
+ {
+  "id": "PUL-CM201-010",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "Under the separation of powers in the 1999 Constitution, judicial power is vested in the courts by:",
+  "options": {
+   "A": "Section 9",
+   "B": "Section 4",
+   "C": "Section 6",
+   "D": "Section 5"
+  },
+  "answer": "C",
+  "explanation": "Legislative power is vested by s.4, executive power by s.5 and judicial power by s.6."
+ },
+ {
+  "id": "PUL-CM201-011",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "Which of these is part of A.V. Dicey's idea of the rule of law?",
+  "options": {
+   "A": "Supremacy of the executive over the courts",
+   "B": "Rule by decree",
+   "C": "Immunity of officials from ordinary courts",
+   "D": "Equality before the law"
+  },
+  "answer": "D",
+  "explanation": "Dicey's rule of law includes the supremacy of regular law over arbitrary power, equality before the law, and rights protected by the ordinary courts."
+ },
+ {
+  "id": "PUL-CM201-012",
+  "topic": "1. The Constitution and Constitutionalism",
+  "question": "In INEC v Musa (2003), the Supreme Court struck down conditions for registering political parties that went beyond those in the Constitution. This applied the principle in:",
+  "options": {
+   "A": "Section 305: the President may declare a state of emergency anywhere",
+   "B": "Section 9: the procedure for amending the Constitution",
+   "C": "Section 1(3): laws inconsistent with the Constitution are void",
+   "D": "Section 6(6)(c): Chapter II objectives are non-justiciable"
+  },
+  "answer": "C",
+  "explanation": "INEC v Musa applied s.1(3): conditions inconsistent with the Constitution's own conditions for party registration were void."
+ },
+ {
+  "id": "PUL-CM201-013",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "Civil and political rights such as life, liberty and fair hearing are called:",
+  "options": {
+   "A": "Third-generation rights",
+   "B": "First-generation rights",
+   "C": "Second-generation rights",
+   "D": "Solidarity rights"
+  },
+  "answer": "B",
+  "explanation": "First-generation rights are civil and political rights, found in the ICCPR and in Chapter IV of the 1999 Constitution. Second-generation rights are economic, social and cultural; third-generation rights are solidarity rights."
+ },
+ {
+  "id": "PUL-CM201-014",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "Economic, social and cultural rights (education, health, work, housing) are found mainly in which international instrument, and in which chapter of the 1999 Constitution?",
+  "options": {
+   "A": "UDHR; Chapter III",
+   "B": "African Charter; Chapter VII",
+   "C": "ICESCR; Chapter II",
+   "D": "ICCPR; Chapter IV"
+  },
+  "answer": "C",
+  "explanation": "Second-generation rights are in the ICESCR. In Nigeria they appear mainly in Chapter II (Fundamental Objectives and Directive Principles of State Policy)."
+ },
+ {
+  "id": "PUL-CM201-015",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "Under the ICESCR, the State's obligation to stop third parties, including private actors, from violating the rights is the obligation to:",
+  "options": {
+   "A": "Respect",
+   "B": "Promote",
+   "C": "Fulfil",
+   "D": "Protect"
+  },
+  "answer": "D",
+  "explanation": "The three obligations are respect (the State itself must not undermine the rights), protect (stop third parties from violating them) and fulfil (take measures to realise them fully)."
+ },
+ {
+  "id": "PUL-CM201-016",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "Which ICESCR obligation is NOT subject to available resources?",
+  "options": {
+   "A": "The obligation to protect",
+   "B": "None; all depend on resources",
+   "C": "The obligation to respect",
+   "D": "The obligation to fulfil"
+  },
+  "answer": "C",
+  "explanation": "The obligation to respect requires only that the State not act to undermine the rights, so it does not depend on available resources."
+ },
+ {
+  "id": "PUL-CM201-017",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "Nigeria is described as dualist under section 12 of the Constitution. This means that:",
+  "options": {
+   "A": "Nigeria has two constitutions",
+   "B": "Treaties apply only when they have been domesticated",
+   "C": "Treaties override the Constitution",
+   "D": "Treaties apply in Nigeria automatically once signed and ratified"
+  },
+  "answer": "B",
+  "explanation": "Under s.12 a treaty has effect in Nigeria only when it has been domesticated (enacted into law)."
+ },
+ {
+  "id": "PUL-CM201-018",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "In Abacha v Fawehinmi (2000), the Supreme Court held that the domesticated African Charter on Human and Peoples' Rights is:",
+  "options": {
+   "A": "Binding, but not superior to the Constitution",
+   "B": "Not binding in Nigeria",
+   "C": "Superior to the Constitution",
+   "D": "Enforceable only by the African Commission"
+  },
+  "answer": "A",
+  "explanation": "The Court held the domesticated African Charter binding, though not superior to the Constitution, and enforceable through the Fundamental Rights Enforcement Procedure Rules."
+ },
+ {
+  "id": "PUL-CM201-019",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "Chapter II of the Nigerian Constitution draws on the Directive Principles of State Policy of which country's constitution?",
+  "options": {
+   "A": "United Kingdom",
+   "B": "United States",
+   "C": "India",
+   "D": "Ghana"
+  },
+  "answer": "C",
+  "explanation": "Chapter II draws on the Directive Principles of State Policy of the Indian Constitution. It was introduced by the Constitution Drafting Committee for the 1979 Constitution."
+ },
+ {
+  "id": "PUL-CM201-020",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "Which provision makes Chapter II non-justiciable?",
+  "options": {
+   "A": "Section 45(1)",
+   "B": "Section 6(6)(c)",
+   "C": "Section 4(8)",
+   "D": "Section 46"
+  },
+  "answer": "B",
+  "explanation": "Section 6(6)(c) provides that judicial power does not extend to any question whether an act, omission, law or judicial decision conforms with Chapter II, 'except as otherwise provided by this Constitution'."
+ },
+ {
+  "id": "PUL-CM201-021",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "In Archbishop Okogie v A-G Lagos State (1981), Lagos State had abolished private primary schools. The challenge succeeded on the ground of:",
+  "options": {
+   "A": "The State's duty under Chapter II to provide free and compulsory education",
+   "B": "Freedom of expression: owning a school is a means of imparting ideas",
+   "C": "The right to life, since education sustains a decent life",
+   "D": "The duty of citizens under section 24 to support education"
+  },
+  "answer": "B",
+  "explanation": "The Court of Appeal held that no court can pronounce on whether an organ of government has conformed with Chapter II. The challenge succeeded on freedom of expression (s.36 of the 1979 Constitution)."
+ },
+ {
+  "id": "PUL-CM201-022",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "Item 60(a) of the Exclusive Legislative List allows the National Assembly to:",
+  "options": {
+   "A": "Create new states out of existing states by simple resolution",
+   "B": "Establish authorities to promote and enforce the observance of Chapter II",
+   "C": "Declare a state of emergency in any part of the Federation",
+   "D": "Fix the tenure of all the local government councils across the whole country"
+  },
+  "answer": "B",
+  "explanation": "Item 60(a) lets the National Assembly establish and regulate authorities to promote and enforce Chapter II. This is one way Chapter II can become enforceable."
+ },
+ {
+  "id": "PUL-CM201-023",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "In A-G Ondo State v A-G Federation (2002), the Supreme Court upheld the ICPC Act, which the National Assembly made under which Chapter II provision (with item 60(a) and s.4(2))?",
+  "options": {
+   "A": "Section 24: duties of the citizen",
+   "B": "Section 20: environment",
+   "C": "Section 18(3)(a): education",
+   "D": "Section 15(5): abolish corrupt practices"
+  },
+  "answer": "D",
+  "explanation": "The Corrupt Practices and Other Related Offences Act 2000 was upheld as made under s.15(5) (abolish corrupt practices), with item 60(a) and s.4(2)."
+ },
+ {
+  "id": "PUL-CM201-024",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "In LEPAD v Federal Ministry of Education, the Federal High Court held that the education objective in section 18(3)(a) had become justiciable because of:",
+  "options": {
+   "A": "The Compulsory, Free, Universal Basic Education Act",
+   "B": "The Petroleum Industry Act 2021 and its trusts",
+   "C": "The Corrupt Practices and Other Related Offences Act",
+   "D": "Item 60(a) alone, without any implementing Act"
+  },
+  "answer": "A",
+  "explanation": "With the Compulsory, Free, Universal Basic Education Act in place, the s.18(3)(a) education objective became justiciable for the matters the Act covers. Chapter II becomes enforceable when the legislature enacts a law to implement it."
+ },
+ {
+  "id": "PUL-CM201-025",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "Which of these is a duty of every citizen under section 24?",
+  "options": {
+   "A": "To vote in every general and local government election held",
+   "B": "To declare his income honestly to lawful agencies and pay tax promptly",
+   "C": "To join a political party and take part in its activities",
+   "D": "To own landed property or a house in at least one state of the Federation"
+  },
+  "answer": "B",
+  "explanation": "Section 24 includes the duty to declare income honestly to lawful agencies and pay tax promptly, together with duties such as abiding by the Constitution and assisting lawful agencies to maintain law and order."
+ },
+ {
+  "id": "PUL-CM201-026",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "The national motto 'Unity and Faith, Peace and Progress' appears in which section of Chapter II?",
+  "options": {
+   "A": "Section 15",
+   "B": "Section 17",
+   "C": "Section 23",
+   "D": "Section 14"
+  },
+  "answer": "A",
+  "explanation": "Section 15 (political objectives) contains the motto, national integration and the duty to abolish corrupt practices (s.15(5))."
+ },
+ {
+  "id": "PUL-CM201-027",
+  "topic": "2. Fundamental Objectives and Directive Principles of State Policy (Chapter II)",
+  "question": "Section 224 of the Constitution requires that a political party's programme and objectives must:",
+  "options": {
+   "A": "Be approved by the President",
+   "B": "Be published in every state",
+   "C": "Conform to Chapter II",
+   "D": "Be registered with the Supreme Court"
+  },
+  "answer": "C",
+  "explanation": "Section 224 links political parties to Chapter II: a party's programme and objectives must conform to the Fundamental Objectives and Directive Principles."
+ },
+ {
+  "id": "PUL-CM201-028",
+  "topic": "3. Citizenship",
+  "question": "How many types of citizenship does the 1999 Constitution provide for?",
+  "options": {
+   "A": "Two: by birth and by naturalisation",
+   "B": "Four: by birth, registration, naturalisation and adoption",
+   "C": "Three: by birth, by marriage and by residence",
+   "D": "Three: by birth, by registration and by naturalisation"
+  },
+  "answer": "D",
+  "explanation": "Chapter III (ss.25–32) provides three types of citizenship: by birth, by registration and by naturalisation."
+ },
+ {
+  "id": "PUL-CM201-029",
+  "topic": "3. Citizenship",
+  "question": "Ada was born in Nigeria in 2001. Her father is not a Nigerian citizen, but her grandmother is a citizen of Nigeria. Under section 25(1)(b), Ada is:",
+  "options": {
+   "A": "A citizen only by naturalisation",
+   "B": "A citizen by birth",
+   "C": "A citizen only by registration",
+   "D": "Not a citizen, because her father is not a citizen"
+  },
+  "answer": "B",
+  "explanation": "Section 25(1)(b) makes a citizen by birth every person born in Nigeria after independence either of whose parents or any of whose grandparents is a citizen of Nigeria."
+ },
+ {
+  "id": "PUL-CM201-030",
+  "topic": "3. Citizenship",
+  "question": "Under section 25(1)(c), a person born OUTSIDE Nigeria is a citizen by birth if:",
+  "options": {
+   "A": "He has lived in Nigeria for 15 years",
+   "B": "He takes the Oath of Allegiance",
+   "C": "Any of his grandparents is a citizen of Nigeria",
+   "D": "Either of his parents is a citizen of Nigeria"
+  },
+  "answer": "D",
+  "explanation": "Under s.25(1)(c), a person born abroad is a citizen by birth if either of his parents is a citizen of Nigeria. He cannot claim it through a grandparent alone."
+ },
+ {
+  "id": "PUL-CM201-031",
+  "topic": "3. Citizenship",
+  "question": "Which two classes of persons may apply to the President for citizenship by REGISTRATION under section 26?",
+  "options": {
+   "A": "Any adult who has lived in Nigeria for 15 years, and any child born in Nigeria",
+   "B": "Any foreign investor with a registered business, and any foreign student",
+   "C": "A man who is or was married to a citizen, and any refugee living in Nigeria",
+   "D": "A woman who is or was married to a citizen, and an adult born abroad with a citizen grandparent"
+  },
+  "answer": "D",
+  "explanation": "Section 26 covers (1) a woman who is or has been married to a citizen of Nigeria and (2) every person of full age and capacity born outside Nigeria any of whose grandparents is a citizen. Good character, intention to be domiciled and the Oath of Allegiance are required."
+ },
+ {
+  "id": "PUL-CM201-032",
+  "topic": "3. Citizenship",
+  "question": "Applications for citizenship by registration and by naturalisation are made to:",
+  "options": {
+   "A": "The National Assembly",
+   "B": "The President",
+   "C": "The Chief Justice of Nigeria",
+   "D": "The Governor of the applicant's state"
+  },
+  "answer": "B",
+  "explanation": "Under ss.26 and 27, applications are made to the President."
+ },
+ {
+  "id": "PUL-CM201-033",
+  "topic": "3. Citizenship",
+  "question": "Under section 27, which residence requirement must an applicant for naturalisation meet?",
+  "options": {
+   "A": "Residence of at least 20 years without a break immediately before the application",
+   "B": "Ten years' residence in any one state, with 2 years' continuous residence before",
+   "C": "Either 15 years' continuous residence, or 12 months' continuous plus 15 years within the prior 20",
+   "D": "Five years' continuous residence, or 12 months plus 5 years within the prior 10"
+  },
+  "answer": "C",
+  "explanation": "The applicant must have resided in Nigeria for a continuous period of 15 years, or have resided continuously for 12 months and, during the 20 years before that, for periods adding up to at least 15 years."
+ },
+ {
+  "id": "PUL-CM201-034",
+  "topic": "3. Citizenship",
+  "question": "Which of the following is NOT a requirement for citizenship by naturalisation?",
+  "options": {
+   "A": "Being, in the Governor's opinion, acceptable to the local community and assimilated into the Nigerian way of life",
+   "B": "Having taken the Oath of Allegiance",
+   "C": "Membership of a registered political party",
+   "D": "Full age and capacity"
+  },
+  "answer": "C",
+  "explanation": "The requirements are full age and capacity, good character, intention to be domiciled, acceptability to the local community and assimilation, ability to make a useful contribution, the Oath of Allegiance and the residence requirement. Party membership is not one."
+ },
+ {
+  "id": "PUL-CM201-035",
+  "topic": "3. Citizenship",
+  "question": "Under section 28, a person who is a citizen of Nigeria OTHER THAN BY BIRTH and who acquires or retains the citizenship of another country of which he is not a citizen by birth:",
+  "options": {
+   "A": "Must apply to the President to keep Nigerian citizenship",
+   "B": "Loses only his right to vote",
+   "C": "Forfeits his Nigerian citizenship",
+   "D": "Keeps both citizenships"
+  },
+  "answer": "C",
+  "explanation": "Section 28 provides that such a person forfeits Nigerian citizenship. A citizen by birth, by contrast, may hold another citizenship."
+ },
+ {
+  "id": "PUL-CM201-036",
+  "topic": "3. Citizenship",
+  "question": "For the purpose of renouncing Nigerian citizenship under section 29, 'full age' means:",
+  "options": {
+   "A": "16 years and above",
+   "B": "18 years and above, and a married woman is deemed to be of full age",
+   "C": "18 years and above, but married women may not renounce citizenship at all",
+   "D": "21 years and above, with no exception"
+  },
+  "answer": "B",
+  "explanation": "Full age means 18 years and above, and a married woman is deemed to be of full age."
+ },
+ {
+  "id": "PUL-CM201-037",
+  "topic": "3. Citizenship",
+  "question": "The President may withhold registration of a declaration renouncing Nigerian citizenship if:",
+  "options": {
+   "A": "It is made during a war involving Nigeria, or he considers it against public policy",
+   "B": "The person is a citizen by birth rather than a citizen by registration or naturalisation",
+   "C": "The person is over 60 years of age at the time of the declaration",
+   "D": "The person still owns land or other property in Nigeria at that time"
+  },
+  "answer": "A",
+  "explanation": "Under s.29 the President shall register the declaration but may withhold registration if it is made during a war in which Nigeria is engaged or if he considers it contrary to public policy."
+ },
+ {
+  "id": "PUL-CM201-038",
+  "topic": "3. Citizenship",
+  "question": "Which category of citizen CANNOT be deprived of Nigerian citizenship under section 30?",
+  "options": {
+   "A": "Citizens by birth",
+   "B": "Citizens who married Nigerians",
+   "C": "Citizens by registration",
+   "D": "Citizens by naturalisation"
+  },
+  "answer": "A",
+  "explanation": "Deprivation applies only to citizens by registration or naturalisation. A citizen by birth cannot be deprived of citizenship."
+ },
+ {
+  "id": "PUL-CM201-039",
+  "topic": "3. Citizenship",
+  "question": "Under section 30(1), the President MAY deprive a naturalised citizen of citizenship if, within 7 years after naturalisation, he is sentenced to imprisonment for:",
+  "options": {
+   "A": "Life only",
+   "B": "Any term at all",
+   "C": "Not less than 7 years",
+   "D": "Not less than 3 years"
+  },
+  "answer": "D",
+  "explanation": "Section 30(1) applies where, within 7 years after naturalisation, the person is sentenced to imprisonment for not less than 3 years. This ground applies only to citizens by naturalisation."
+ },
+ {
+  "id": "PUL-CM201-040",
+  "topic": "3. Citizenship",
+  "question": "Under section 30(2), the President SHALL deprive a citizen by registration or naturalisation who:",
+  "options": {
+   "A": "Fails to pay his personal income tax for one full calendar year after the tax falls due",
+   "B": "Has shown disloyalty by act or speech, or traded or communicated with an enemy in a war",
+   "C": "Travels abroad and stays outside Nigeria for more than one year in a row",
+   "D": "Marries a foreigner who refuses to apply for Nigerian citizenship"
+  },
+  "answer": "B",
+  "explanation": "Section 30(2) uses 'shall': deprivation is mandatory for disloyalty by act or speech, or for trading or communicating with an enemy during a war."
+ },
+ {
+  "id": "PUL-CM201-041",
+  "topic": "3. Citizenship",
+  "question": "Which of these rights is NOT expressly reserved for citizens?",
+  "options": {
+   "A": "Right to life (s.33)",
+   "B": "Right to acquire and own immovable property anywhere in Nigeria (s.43)",
+   "C": "Freedom from discrimination (s.42)",
+   "D": "Freedom of movement (s.41)"
+  },
+  "answer": "A",
+  "explanation": "The right to life belongs to every person. Privacy (s.37), movement (s.41), non-discrimination (s.42) and property anywhere in Nigeria (s.43) are expressly given to citizens."
+ },
+ {
+  "id": "PUL-CM201-042",
+  "topic": "3. Citizenship",
+  "question": "In Shugaba Abdurrahman Darman v Minister of Internal Affairs (1981), the Majority Leader of the Borno State House of Assembly was deported as an 'alien'. The court held that:",
+  "options": {
+   "A": "He was a citizen by birth and his deportation violated his liberty and freedom of movement",
+   "B": "He was a citizen by registration, who could lawfully be deported as such",
+   "C": "The court had no jurisdiction to review a deportation order of the Minister",
+   "D": "He was an alien, so the deportation order was a valid exercise of power"
+  },
+  "answer": "A",
+  "explanation": "The court held he was a citizen by birth; his deportation violated his rights to freedom of movement and personal liberty, and he was awarded damages."
+ },
+ {
+  "id": "PUL-CM201-043",
+  "topic": "3. Citizenship",
+  "question": "Which office holders must be citizens of Nigeria BY BIRTH?",
+  "options": {
+   "A": "President, Vice-President, Governors and Deputy Governors",
+   "B": "Ministers, Commissioners and Permanent Secretaries only",
+   "C": "All civil servants in the federal and state services",
+   "D": "Members of the National Assembly and State Houses of Assembly"
+  },
+  "answer": "A",
+  "explanation": "The President, Vice-President, Governors and Deputy Governors must all be citizens by birth. Legislators and Ministers must be citizens."
+ },
+ {
+  "id": "PUL-CM201-044",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "The civil and political rights in Chapter IV of the 1999 Constitution (ss.33–46) are:",
+  "options": {
+   "A": "Non-justiciable",
+   "B": "Enforceable only by the National Assembly",
+   "C": "Justiciable, i.e. enforceable in court",
+   "D": "Mere policy objectives"
+  },
+  "answer": "C",
+  "explanation": "Chapter IV rights are justiciable and can be enforced in court. Chapter II objectives are non-justiciable under s.6(6)(c)."
+ },
+ {
+  "id": "PUL-CM201-045",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "Which section of the 1999 Constitution guarantees the right to fair hearing?",
+  "options": {
+   "A": "Section 36",
+   "B": "Section 35",
+   "C": "Section 39",
+   "D": "Section 33"
+  },
+  "answer": "A",
+  "explanation": "Section 33 is life, s.35 personal liberty, s.36 fair hearing and s.39 expression and the press."
+ },
+ {
+  "id": "PUL-CM201-046",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "Under section 34, which of these is NOT treated as 'forced or compulsory labour'?",
+  "options": {
+   "A": "Labour exacted by a private employer under threat",
+   "B": "Servitude imposed by a creditor",
+   "C": "National service such as the NYSC",
+   "D": "Unpaid labour imposed by a village head"
+  },
+  "answer": "C",
+  "explanation": "Section 34 excludes from 'forced labour' labour under a court sentence, labour by armed forces or police in their duties, service by conscientious objectors, labour in an emergency, and national service such as the NYSC."
+ },
+ {
+  "id": "PUL-CM201-047",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "Under section 35(3), an arrested person must be informed of the facts and grounds of his arrest:",
+  "options": {
+   "A": "Orally, within 48 hours, in any language used by the police",
+   "B": "In writing within 7 days, in the English language",
+   "C": "Only when he is charged before a court of law",
+   "D": "In writing within 24 hours, in a language he understands"
+  },
+  "answer": "D",
+  "explanation": "Section 35(3) requires that he be informed in writing within 24 hours, in a language he understands, of the facts and grounds of arrest."
+ },
+ {
+  "id": "PUL-CM201-048",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "Where there is a court within 40 km of the place of arrest, a person arrested on reasonable suspicion of a crime must be brought before a court within:",
+  "options": {
+   "A": "Two months",
+   "B": "Two days",
+   "C": "One week",
+   "D": "One day"
+  },
+  "answer": "D",
+  "explanation": "The reasonable time is one day where there is a court within 40 km; otherwise two days or longer as the court considers reasonable (s.35(4)–(5))."
+ },
+ {
+  "id": "PUL-CM201-049",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "Under section 35(4), a person held in custody who is not tried within a set period must be released. That period is:",
+  "options": {
+   "A": "Two months",
+   "B": "Three months",
+   "C": "One month",
+   "D": "Six months"
+  },
+  "answer": "A",
+  "explanation": "He must be released if not tried within two months where he is in custody, or three months where he is on bail."
+ },
+ {
+  "id": "PUL-CM201-050",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "Under section 35(6), a person unlawfully arrested or detained is entitled to:",
+  "options": {
+   "A": "Compensation and a public apology",
+   "B": "Automatic release of all co-accused",
+   "C": "Free legal education",
+   "D": "Immunity from future arrest"
+  },
+  "answer": "A",
+  "explanation": "Section 35(6) entitles a person unlawfully arrested or detained to compensation and a public apology."
+ },
+ {
+  "id": "PUL-CM201-051",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "The rule of natural justice expressed as 'audi alteram partem' means:",
+  "options": {
+   "A": "No one should be a judge in his own cause",
+   "B": "Hear the other side",
+   "C": "Let the decision stand",
+   "D": "The law does not concern itself with trifles"
+  },
+  "answer": "B",
+  "explanation": "Audi alteram partem means 'hear the other side'. Nemo judex in causa sua means no one should be a judge in his own cause. Section 36 entrenches both."
+ },
+ {
+  "id": "PUL-CM201-052",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "Under section 36(12), a person cannot be convicted of a criminal offence unless:",
+  "options": {
+   "A": "The police have investigated the matter for at least 30 days",
+   "B": "A jury of twelve of his peers agrees unanimously that he is guilty",
+   "C": "The offence is defined and its penalty prescribed in a written law",
+   "D": "The offence is recognised by customary law in his community"
+  },
+  "answer": "C",
+  "explanation": "Section 36(12) provides that no one shall be convicted unless the offence is defined and its penalty prescribed in a written law."
+ },
+ {
+  "id": "PUL-CM201-053",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "Under section 36(9), a person who has been tried by a competent court and convicted or acquitted of an offence:",
+  "options": {
+   "A": "Loses the right to fair hearing",
+   "B": "May be retried if new evidence later appears",
+   "C": "Must be retried on appeal by the State",
+   "D": "Cannot be tried again for the same offence"
+  },
+  "answer": "D",
+  "explanation": "Section 36(9) prohibits double jeopardy: a person tried and convicted or acquitted cannot be tried again for the same offence. A pardoned person also cannot be tried again (s.36(10))."
+ },
+ {
+  "id": "PUL-CM201-054",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "Under section 45(1), which group of rights may be restricted by a law reasonably justifiable in a democratic society in the interest of defence, public safety, public order, public morality or public health?",
+  "options": {
+   "A": "None of the Chapter IV rights",
+   "B": "Sections 42–44 only",
+   "C": "Sections 33–36 (life, dignity, liberty, fair hearing)",
+   "D": "Sections 37–41 (privacy, religion, expression, assembly, movement)"
+  },
+  "answer": "D",
+  "explanation": "Section 45(1) applies to ss.37–41: privacy, religion, expression, assembly and movement. They may also be restricted to protect the rights and freedoms of others."
+ },
+ {
+  "id": "PUL-CM201-055",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "During a period of emergency, section 45(2) allows an Act of the National Assembly to derogate from which rights, to the extent reasonably justifiable?",
+  "options": {
+   "A": "Sections 41 (movement) and 43 (property)",
+   "B": "Sections 33 (life) and 35 (liberty)",
+   "C": "Sections 36 (fair hearing) and 39 (expression)",
+   "D": "Any right whatsoever"
+  },
+  "answer": "B",
+  "explanation": "Section 45(2) permits emergency measures derogating from s.33 or s.35. No derogation is allowed from s.33 except in respect of death resulting from acts of war, and none at all from s.36(8)."
+ },
+ {
+  "id": "PUL-CM201-056",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "Which provision can NEVER be derogated from, even during an emergency?",
+  "options": {
+   "A": "Section 36(8): no retroactive criminal offences",
+   "B": "Section 41: freedom of movement",
+   "C": "Section 35: personal liberty",
+   "D": "Section 40: assembly and association"
+  },
+  "answer": "A",
+  "explanation": "Under s.45(2) no derogation at all is allowed from s.36(8), which forbids retroactive criminal laws."
+ },
+ {
+  "id": "PUL-CM201-057",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "Under section 46, a person may apply for redress if he alleges that his fundamental right:",
+  "options": {
+   "A": "Has been contravened, but only within 7 days",
+   "B": "Has been, is being or is likely to be contravened",
+   "C": "Was contravened before 1999",
+   "D": "Has been contravened by a private person only, not the State"
+  },
+  "answer": "B",
+  "explanation": "Section 46 lets any person apply to a High Court where his right has been, is being or is likely to be contravened. The High Court has original jurisdiction to make orders and issue writs to enforce the right."
+ },
+ {
+  "id": "PUL-CM201-058",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "The Fundamental Rights (Enforcement Procedure) Rules 2009 were made by:",
+  "options": {
+   "A": "The Attorney-General of the Federation",
+   "B": "The National Human Rights Commission",
+   "C": "The National Assembly",
+   "D": "The Chief Justice of Nigeria"
+  },
+  "answer": "D",
+  "explanation": "The FREP Rules 2009 were made by the Chief Justice of Nigeria. They encourage public interest litigation, so cases may be brought by individuals, groups or NGOs on behalf of others."
+ },
+ {
+  "id": "PUL-CM201-059",
+  "topic": "4. Fundamental Human Rights (Chapter IV)",
+  "question": "The right to change one's religion is protected under:",
+  "options": {
+   "A": "Section 42",
+   "B": "Section 40",
+   "C": "Section 39",
+   "D": "Section 38"
+  },
+  "answer": "D",
+  "explanation": "Section 38 protects freedom of thought, conscience and religion, including the right to change religion. Section 39 is expression; s.40 assembly and association; s.42 non-discrimination."
+ },
+ {
+  "id": "PUL-CM201-060",
+  "topic": "5. Federalism",
+  "question": "K.C. Wheare defined federalism as the method of dividing powers so that the general and regional governments are each, within a sphere:",
+  "options": {
+   "A": "Co-ordinate and independent",
+   "B": "Subordinate and dependent",
+   "C": "Controlled by the courts",
+   "D": "Identical in size"
+  },
+  "answer": "A",
+  "explanation": "Wheare's definition: the general and regional governments are each, within a sphere, co-ordinate and independent."
+ },
+ {
+  "id": "PUL-CM201-061",
+  "topic": "5. Federalism",
+  "question": "Which writer described federalism as 'self-rule plus shared rule'?",
+  "options": {
+   "A": "B.O. Nwabueze",
+   "B": "Daniel Elazar",
+   "C": "Lord Haldane",
+   "D": "K.C. Wheare"
+  },
+  "answer": "B",
+  "explanation": "Daniel Elazar described federalism as self-rule plus shared rule: a balance between cooperation and competition among the general and constituent governments."
+ },
+ {
+  "id": "PUL-CM201-062",
+  "topic": "5. Federalism",
+  "question": "Lord Haldane's description of federalism (states delegating some powers to a common government while keeping their original constitutions) was given in:",
+  "options": {
+   "A": "A-G for Australia v Colonial Sugar Refining Co (1914)",
+   "B": "Independent National Electoral Commission v Musa (2003)",
+   "C": "A-G Ondo State v A-G Federation (2002)",
+   "D": "A-G Abia State v A-G Federation (2002)"
+  },
+  "answer": "A",
+  "explanation": "Lord Haldane's statement is from A-G for the Commonwealth of Australia v Colonial Sugar Refining Co (1914)."
+ },
+ {
+  "id": "PUL-CM201-063",
+  "topic": "5. Federalism",
+  "question": "Nigeria became formally federal under which constitution?",
+  "options": {
+   "A": "The Independence Constitution of 1960",
+   "B": "The 1979 Constitution",
+   "C": "The Lyttelton Constitution of 1954",
+   "D": "The Clifford Constitution of 1922"
+  },
+  "answer": "C",
+  "explanation": "Nigeria became formally federal under the Lyttelton Constitution of 1954."
+ },
+ {
+  "id": "PUL-CM201-064",
+  "topic": "5. Federalism",
+  "question": "Which of the following is NOT one of Nwabueze's requirements of true federalism?",
+  "options": {
+   "A": "Separateness and independence of each government",
+   "B": "Mutual non-interference",
+   "C": "A single legislature for the whole country",
+   "D": "A supreme constitution"
+  },
+  "answer": "C",
+  "explanation": "Nwabueze's requirements are separateness and independence, mutual non-interference, equality among regional governments, an appreciable number of regional governments, techniques for dividing powers, and a supreme constitution. A single legislature would be unitary."
+ },
+ {
+  "id": "PUL-CM201-065",
+  "topic": "5. Federalism",
+  "question": "Mowoe's first essential of federalism is voluntary submission of authority. Why does Nigeria not fit it neatly?",
+  "options": {
+   "A": "Nigeria has no written constitution dividing powers among tiers",
+   "B": "Nigeria was amalgamated by the colonial power in 1914, not formed by a free union",
+   "C": "Nigeria has only two states, so there is no real division of power",
+   "D": "Nigeria's states have no legislatures of their own to make laws"
+  },
+  "answer": "B",
+  "explanation": "In federations such as the USA and Switzerland, the units freely gave powers to the centre. Nigeria was amalgamated by the colonial power in 1914."
+ },
+ {
+  "id": "PUL-CM201-066",
+  "topic": "5. Federalism",
+  "question": "On matters in the Exclusive Legislative List, who can make laws?",
+  "options": {
+   "A": "Both the National Assembly and the State Houses of Assembly",
+   "B": "Local government councils",
+   "C": "Only the State Houses of Assembly",
+   "D": "Only the National Assembly"
+  },
+  "answer": "D",
+  "explanation": "Only the National Assembly can legislate on the Exclusive Legislative List (e.g. defence, foreign affairs, currency, citizenship). Both levels can legislate on the Concurrent List."
+ },
+ {
+  "id": "PUL-CM201-067",
+  "topic": "5. Federalism",
+  "question": "A matter that appears on NEITHER the Exclusive nor the Concurrent Legislative List, such as chieftaincy, belongs to:",
+  "options": {
+   "A": "The National Assembly",
+   "B": "The states, as a residual matter",
+   "C": "The President by executive order",
+   "D": "Local government councils exclusively"
+  },
+  "answer": "B",
+  "explanation": "Under s.4(7)(a), residual matters belong to the states. Local government and chieftaincy matters are examples."
+ },
+ {
+  "id": "PUL-CM201-068",
+  "topic": "5. Federalism",
+  "question": "Under section 4(5), if a state law is inconsistent with a valid federal law:",
+  "options": {
+   "A": "The federal law prevails and the state law is void to the extent of inconsistency",
+   "B": "The state law prevails within that state and the federal law is void",
+   "C": "Both laws are void until the National Assembly resolves the conflict between them",
+   "D": "The Governor decides which of the two laws applies in the state"
+  },
+  "answer": "A",
+  "explanation": "Section 4(5) provides that the federal law prevails and the state law is void to the extent of the inconsistency."
+ },
+ {
+  "id": "PUL-CM201-069",
+  "topic": "5. Federalism",
+  "question": "Where the National Assembly has legislated FULLY on a concurrent matter, a state law on the same matter is inoperative while the federal law stands, even without direct conflict. This is the doctrine of:",
+  "options": {
+   "A": "Judicial precedent",
+   "B": "Residual powers",
+   "C": "Covering the field",
+   "D": "Ouster of jurisdiction"
+  },
+  "answer": "C",
+  "explanation": "Covering the field: once the federal law fully occupies a concurrent matter, the state law on it is inoperative."
+ },
+ {
+  "id": "PUL-CM201-070",
+  "topic": "5. Federalism",
+  "question": "In A-G Abia State v A-G Federation (2002), the Supreme Court held that the National Assembly's power over local government elections:",
+  "options": {
+   "A": "Covers only voter registration and election procedure, not the tenure of councils",
+   "B": "Does not exist at all, since the matter is wholly for the states",
+   "C": "Is unlimited and extends to every aspect of local government councils, including tenure",
+   "D": "Includes fixing the tenure of local government councils nationwide"
+  },
+  "answer": "A",
+  "explanation": "Each tier must stay within its limits: the National Assembly's power covers only registration of voters and election procedure. Tenure of councils is for the states."
+ },
+ {
+  "id": "PUL-CM201-071",
+  "topic": "5. Federalism",
+  "question": "Section 5(3) of the Constitution provides that a state's executive power must not be exercised so as to:",
+  "options": {
+   "A": "Impede federal executive power or endanger federal assets",
+   "B": "Collect any taxes, rates or levies within the state",
+   "C": "Appoint judges of the State High Court or Customary Court",
+   "D": "Create new local governments within the state"
+  },
+  "answer": "A",
+  "explanation": "Section 5(3) forbids a state's executive power from being exercised so as to impede the federal executive or endanger federal assets."
+ },
+ {
+  "id": "PUL-CM201-072",
+  "topic": "5. Federalism",
+  "question": "Under section 305, a state of emergency may be declared by:",
+  "options": {
+   "A": "The President, subject to approval by the National Assembly",
+   "B": "A state Governor, without any approval from the House of Assembly",
+   "C": "The Chief Justice of Nigeria on the NJC's advice",
+   "D": "INEC, after consulting the Council of State"
+  },
+  "answer": "A",
+  "explanation": "Section 305 empowers the President to declare a state of emergency in the Federation or any part of it, subject to approval by the National Assembly."
+ },
+ {
+  "id": "PUL-CM201-073",
+  "topic": "6. Local Government",
+  "question": "How many local government areas are listed in the First Schedule to the 1999 Constitution?",
+  "options": {
+   "A": "36",
+   "B": "812",
+   "C": "774",
+   "D": "1,000"
+  },
+  "answer": "C",
+  "explanation": "There are 774 local government areas: 768 in the states plus 6 FCT Area Councils."
+ },
+ {
+  "id": "PUL-CM201-074",
+  "topic": "6. Local Government",
+  "question": "Before the Local Government Reform of 1976, local governments were:",
+  "options": {
+   "A": "Controlled by the Supreme Court through its rules",
+   "B": "Run by INEC as electoral units of the Federation",
+   "C": "A distinct, independent tier of government",
+   "D": "Administrative appendages of the regions and states"
+  },
+  "answer": "D",
+  "explanation": "Before 1976 they were administrative appendages of the regions and states. The 1976 reform created a uniform, multi-purpose system, and the 1979 Constitution recognised local government as a distinct tier."
+ },
+ {
+  "id": "PUL-CM201-075",
+  "topic": "6. Local Government",
+  "question": "Section 7(1) of the 1999 Constitution guarantees:",
+  "options": {
+   "A": "Local government by caretaker committees named by the state Governor",
+   "B": "Appointment of local council chairmen by the state Governor",
+   "C": "Local government by democratically elected local government councils",
+   "D": "The abolition of local government as a tier of government"
+  },
+  "answer": "C",
+  "explanation": "Section 7(1): 'The system of local government by democratically elected local government councils is under this Constitution guaranteed.'"
+ },
+ {
+  "id": "PUL-CM201-076",
+  "topic": "6. Local Government",
+  "question": "In defining the area of a local government council, which of these is NOT a factor the authority must consider?",
+  "options": {
+   "A": "The common interest of the community",
+   "B": "The traditional association of the community",
+   "C": "The political party of the Governor",
+   "D": "Administrative convenience"
+  },
+  "answer": "C",
+  "explanation": "The factors are the common interest of the community, its traditional association, and administrative convenience. The Governor's political party is not one of them."
+ },
+ {
+  "id": "PUL-CM201-077",
+  "topic": "6. Local Government",
+  "question": "Which of these is a function of local government councils under the Fourth Schedule?",
+  "options": {
+   "A": "Customs and excise duties at the ports",
+   "B": "Printing and issuing currency notes",
+   "C": "Defence and command of the armed forces",
+   "D": "Registration of births, deaths and marriages"
+  },
+  "answer": "D",
+  "explanation": "Fourth Schedule functions include registration of births, deaths and marriages, collection of rates, markets, motor parks, local roads and refuse disposal. Customs, defence and currency are federal matters."
+ },
+ {
+  "id": "PUL-CM201-078",
+  "topic": "6. Local Government",
+  "question": "Can a State House of Assembly take away a function that the Constitution gives to local government councils?",
+  "options": {
+   "A": "Yes, with the Governor's consent and a two-thirds vote",
+   "B": "Yes, by a simple majority vote of the members of the State House of Assembly",
+   "C": "Only during a state of emergency declared in the state",
+   "D": "No; a state may add functions but cannot take away constitutional ones"
+  },
+  "answer": "D",
+  "explanation": "A state may give councils additional functions, but it cannot take away or usurp the functions the Constitution gives them; that would be unconstitutional."
+ },
+ {
+  "id": "PUL-CM201-079",
+  "topic": "6. Local Government",
+  "question": "In A-G Federation v A-G Abia State & 35 Others (2024), the Supreme Court held that:",
+  "options": {
+   "A": "Local governments are no longer a separate tier of government in Nigeria",
+   "B": "States may not withhold or spend LG funds; allocations must be paid directly to councils",
+   "C": "Section 162(6) was deleted from the Constitution by the Court's judgment",
+   "D": "States may spend local government funds as they wish through joint accounts"
+  },
+  "answer": "B",
+  "explanation": "The Court held that states may not withhold or spend local government funds and ordered direct payment to councils. Section 162(6) itself remains in the Constitution."
+ },
+ {
+  "id": "PUL-CM201-080",
+  "topic": "6. Local Government",
+  "question": "A state dissolves its elected local government councils and appoints caretaker committees. Under the 1999 Constitution, this is:",
+  "options": {
+   "A": "Valid if approved by the Governor",
+   "B": "Valid for up to four years",
+   "C": "Unconstitutional, as inconsistent with section 7(1)",
+   "D": "Valid, because local government is a residual matter"
+  },
+  "answer": "C",
+  "explanation": "A state cannot replace democratically elected councils with caretaker committees; such a law is inconsistent with s.7(1) and void. The Supreme Court restated this in 2024."
+ },
+ {
+  "id": "PUL-CM201-081",
+  "topic": "6. Local Government",
+  "question": "Because local government is a residual matter, it falls mainly within the power of:",
+  "options": {
+   "A": "INEC",
+   "B": "The judiciary",
+   "C": "The Federal Government",
+   "D": "The states"
+  },
+  "answer": "D",
+  "explanation": "Residual matters belong to the states, so local government is mainly a state matter. Federal power over it is limited."
+ },
+ {
+  "id": "PUL-CM201-082",
+  "topic": "6. Local Government",
+  "question": "In creating a new local government under section 8, the proposal must be approved in a referendum by:",
+  "options": {
+   "A": "Three-quarters of the members of the State House of Assembly",
+   "B": "At least two-thirds of the people of the area where the demand originated",
+   "C": "All the people of the state, voting together in a single statewide referendum",
+   "D": "A simple majority of all the registered voters in the state"
+  },
+  "answer": "B",
+  "explanation": "The second step is a referendum in which at least two-thirds of the people of the area where the demand originated approve the proposal."
+ },
+ {
+  "id": "PUL-CM201-083",
+  "topic": "6. Local Government",
+  "question": "What is the LAST step in creating a new local government under section 8?",
+  "options": {
+   "A": "Returns to the National Assembly, which passes an Act amending the First Schedule",
+   "B": "A referendum of the people in the area where the demand originated",
+   "C": "Approval and assent to the creation law by the Governor of the state",
+   "D": "A two-thirds resolution of the State House of Assembly approving it"
+  },
+  "answer": "A",
+  "explanation": "After the State House of Assembly approves by a two-thirds resolution, it makes returns to the National Assembly, which passes an Act amending the First Schedule."
+ },
+ {
+  "id": "PUL-CM201-084",
+  "topic": "6. Local Government",
+  "question": "In A-G Lagos State v A-G Federation (2004), the Supreme Court held that the new local governments created by Lagos State were:",
+  "options": {
+   "A": "Not unconstitutional, but inchoate until the National Assembly acts",
+   "B": "Valid only if approved by the President within 90 days",
+   "C": "Fully operative immediately, with no further step needed",
+   "D": "Unconstitutional and void from the very date of their creation by the state"
+  },
+  "answer": "A",
+  "explanation": "The creation was not unconstitutional, but the new councils remain inchoate (not yet operative) until the National Assembly makes the consequential amendment."
+ },
+ {
+  "id": "PUL-CM201-085",
+  "topic": "6. Local Government",
+  "question": "In the same case, A-G Lagos State v A-G Federation (2004), what did the Court say about the President withholding the allocations of Lagos State's EXISTING local governments?",
+  "options": {
+   "A": "It was lawful until the new councils were properly created",
+   "B": "It was a matter for INEC and the state electoral commission",
+   "C": "The President had no power to withhold them; it was unconstitutional",
+   "D": "It was lawful, as the President alone controls the Federation Account"
+  },
+  "answer": "C",
+  "explanation": "The Court held the President had no power to withhold the allocations of Lagos State's existing local governments, so the withholding was unconstitutional."
+ },
+ {
+  "id": "PUL-CM201-086",
+  "topic": "7. The Judiciary",
+  "question": "The main function of the judiciary, as distinct from the legislature and the executive, is:",
+  "options": {
+   "A": "Rule adjudication",
+   "B": "Revenue collection",
+   "C": "Rule-application",
+   "D": "Rule-making"
+  },
+  "answer": "A",
+  "explanation": "The legislature makes rules, the executive applies them, and the judiciary adjudicates. It is the guardian of the Constitution, the rule of law and fundamental rights."
+ },
+ {
+  "id": "PUL-CM201-087",
+  "topic": "7. The Judiciary",
+  "question": "Under section 6(6)(d), judicial power does NOT extend to actions questioning the competence of any authority to make an existing law made on or after:",
+  "options": {
+   "A": "1 October 1979",
+   "B": "1 October 1960",
+   "C": "15 January 1966",
+   "D": "29 May 1999"
+  },
+  "answer": "C",
+  "explanation": "Section 6(6)(d) excludes actions relating to an existing law made on or after 15 January 1966 (the military era) that question the competence of the authority that made it."
+ },
+ {
+  "id": "PUL-CM201-088",
+  "topic": "7. The Judiciary",
+  "question": "Section 4(8) of the 1999 Constitution provides that the National Assembly or a House of Assembly:",
+  "options": {
+   "A": "May oust the jurisdiction of any court by passing an ordinary law",
+   "B": "Shall not enact any law that ousts or purports to oust the jurisdiction of a court",
+   "C": "Controls the budget, appointments and discipline of the judiciary",
+   "D": "Can remove any judicial officer at will by a simple majority resolution of the House"
+  },
+  "answer": "B",
+  "explanation": "Section 4(8) makes legislative power subject to the courts' jurisdiction and forbids laws ousting the jurisdiction of a court or judicial tribunal."
+ },
+ {
+  "id": "PUL-CM201-089",
+  "topic": "7. The Judiciary",
+  "question": "If a court hears a case without jurisdiction, the proceedings are:",
+  "options": {
+   "A": "A nullity, however well conducted",
+   "B": "Valid unless appealed within 30 days",
+   "C": "Valid for civil cases only",
+   "D": "Valid if well conducted"
+  },
+  "answer": "A",
+  "explanation": "Jurisdiction is the authority of a court to hear and decide a case. Without it, the whole proceedings are a nullity, however well conducted."
+ },
+ {
+  "id": "PUL-CM201-090",
+  "topic": "7. The Judiciary",
+  "question": "According to Madukolu v Nkemdilim (1962), which of the following is NOT one of the conditions for a court to be competent?",
+  "options": {
+   "A": "The judge has at least ten years' experience on the bench",
+   "B": "The subject matter is within its jurisdiction",
+   "C": "It is properly constituted as regards the number and qualification of its members",
+   "D": "The case comes before it by due process of law, after any condition precedent"
+  },
+  "answer": "A",
+  "explanation": "Madukolu v Nkemdilim lists three conditions: proper constitution of the court, subject matter within jurisdiction, and due process with any condition precedent fulfilled. A judge's years of experience on the bench is not one of them."
+ },
+ {
+  "id": "PUL-CM201-091",
+  "topic": "7. The Judiciary",
+  "question": "The Federal High Court and State High Courts both have power to hear fundamental rights cases. This is an example of:",
+  "options": {
+   "A": "Appellate jurisdiction",
+   "B": "Territorial jurisdiction",
+   "C": "Exclusive jurisdiction",
+   "D": "Concurrent jurisdiction"
+  },
+  "answer": "D",
+  "explanation": "Concurrent jurisdiction exists where two courts both have power over the same matter."
+ },
+ {
+  "id": "PUL-CM201-092",
+  "topic": "7. The Judiciary",
+  "question": "Under section 251(1), matters such as company taxation and the revenue of the Government of the Federation fall within the EXCLUSIVE jurisdiction of:",
+  "options": {
+   "A": "The Court of Appeal as a court of first instance",
+   "B": "State High Courts",
+   "C": "The Federal High Court",
+   "D": "Magistrates' Courts"
+  },
+  "answer": "C",
+  "explanation": "Section 251(1) gives the Federal High Court exclusive civil jurisdiction over matters including federal revenue, taxation of companies, customs and excise, banking and companies."
+ },
+ {
+  "id": "PUL-CM201-093",
+  "topic": "7. The Judiciary",
+  "question": "The Court of Appeal has ORIGINAL jurisdiction under section 239 to hear:",
+  "options": {
+   "A": "Whether a person has been validly elected as President or Vice-President",
+   "B": "Governorship election petitions as a court of first instance",
+   "C": "Company income tax disputes between the FIRS and taxpayers",
+   "D": "Appeals coming directly from Magistrates' Courts in all criminal matters"
+  },
+  "answer": "A",
+  "explanation": "Under s.239 the Court of Appeal is the Presidential Election Petition Court. Its appellate jurisdiction is in s.240."
+ },
+ {
+  "id": "PUL-CM201-094",
+  "topic": "7. The Judiciary",
+  "question": "Which of these is NOT a superior court of record under section 6(5)?",
+  "options": {
+   "A": "The Customary Court of Appeal of a state",
+   "B": "A Magistrates' Court",
+   "C": "The Federal High Court",
+   "D": "The National Industrial Court"
+  },
+  "answer": "B",
+  "explanation": "Magistrates' Courts are inferior courts created by statute or state law and supervised by the High Court. The others are superior courts of record."
+ },
+ {
+  "id": "PUL-CM201-095",
+  "topic": "7. The Judiciary",
+  "question": "The Chief Justice of Nigeria is appointed by:",
+  "options": {
+   "A": "The Senate alone, by a two-thirds majority of its members",
+   "B": "The NJC alone, after interviewing the most senior Justices",
+   "C": "The President on the NJC's recommendation, subject to Senate confirmation",
+   "D": "The President alone, acting with no NJC recommendation or Senate confirmation"
+  },
+  "answer": "C",
+  "explanation": "The CJN and Justices of the Supreme Court are appointed by the President on the NJC's recommendation, subject to Senate confirmation."
+ },
+ {
+  "id": "PUL-CM201-096",
+  "topic": "7. The Judiciary",
+  "question": "Under section 291 (as amended in 2023), judicial officers:",
+  "options": {
+   "A": "Must retire at 60 with full pension",
+   "B": "Serve for life during good behaviour",
+   "C": "May retire at 65 and must leave office at 70",
+   "D": "Must retire at 65, whatever the court"
+  },
+  "answer": "C",
+  "explanation": "Judicial officers may retire at 65 and must leave office at 70. The 2023 amendment raised the compulsory age for most High Court judges from 65 to 70."
+ },
+ {
+  "id": "PUL-CM201-097",
+  "topic": "7. The Judiciary",
+  "question": "Before retirement age, a judicial officer may be removed only for:",
+  "options": {
+   "A": "Disagreeing publicly with the government on matters of national policy",
+   "B": "Delivering a judgment against the Federal or a State government in any case at all",
+   "C": "Inability to perform their functions, misconduct, or breach of the Code of Conduct",
+   "D": "Any reason the President thinks fit, without having to give reasons"
+  },
+  "answer": "C",
+  "explanation": "Under s.292, removal is only for inability to perform the functions of office (infirmity of body or mind), misconduct, or breach of the Code of Conduct."
+ },
+ {
+  "id": "PUL-CM201-098",
+  "topic": "7. The Judiciary",
+  "question": "In Elelu-Habeeb v AGF (2012), the Supreme Court held that the Kwara Governor and House of Assembly could not remove the Chief Judge because:",
+  "options": {
+   "A": "The NJC must be involved even when a head of court is removed",
+   "B": "The Chief Judge had already reached the age of 70",
+   "C": "Chief Judges can never be removed before retirement",
+   "D": "Only the Senate can remove a Chief Judge of a State"
+  },
+  "answer": "A",
+  "explanation": "Although s.292 provides for removal of heads of courts on a two-thirds address, the Court held that the NJC's role cannot be bypassed."
+ },
+ {
+  "id": "PUL-CM201-099",
+  "topic": "7. The Judiciary",
+  "question": "Judges' salaries are a charge on the Consolidated Revenue Fund. The main purpose of this is to:",
+  "options": {
+   "A": "Let the executive vary pay yearly",
+   "B": "Reduce judges' pay",
+   "C": "Make judges civil servants",
+   "D": "Protect the independence of the judiciary"
+  },
+  "answer": "D",
+  "explanation": "Because salaries are charged on the Consolidated Revenue Fund, they do not depend on yearly approval, which protects judicial independence."
+ },
+ {
+  "id": "PUL-CM201-100",
+  "topic": "8. Political Parties",
+  "question": "A political party is best described as:",
+  "options": {
+   "A": "Any informal group of friends who meet regularly to discuss politics and current affairs",
+   "B": "An organised group with similar political aims seeking to influence policy by getting candidates elected",
+   "C": "A government ministry responsible for organising elections and political affairs",
+   "D": "A trade union that represents workers in wage negotiations with their employers"
+  },
+  "answer": "B",
+  "explanation": "A political party seeks to influence public policy by getting its candidates elected to public office."
+ },
+ {
+  "id": "PUL-CM201-101",
+  "topic": "8. Political Parties",
+  "question": "Which writer defined a political party as 'an organised attempt to get control of government'?",
+  "options": {
+   "A": "Schattschneider",
+   "B": "Sartori",
+   "C": "Edmund Burke",
+   "D": "Coleman and Rosberg"
+  },
+  "answer": "A",
+  "explanation": "Schattschneider (1942) called a party 'an organised attempt to get control of government'. Sartori stressed the official label; Burke stressed a shared principle; Coleman and Rosberg stressed legal control of government personnel and policy."
+ },
+ {
+  "id": "PUL-CM201-102",
+  "topic": "8. Political Parties",
+  "question": "Which of the following is NOT a function of a political party?",
+  "options": {
+   "A": "Recruiting and training candidates for public office",
+   "B": "Political education and socialisation of voters",
+   "C": "Aggregating opposing demands into general policies",
+   "D": "Adjudicating disputes between citizens"
+  },
+  "answer": "D",
+  "explanation": "Parties articulate policy, educate voters, aggregate demands, mobilise citizens, channel opinion and recruit candidates. Adjudication is the judiciary's function."
+ },
+ {
+  "id": "PUL-CM201-103",
+  "topic": "8. Political Parties",
+  "question": "The first political party in Nigeria, the Nigerian National Democratic Party (1923), was led by:",
+  "options": {
+   "A": "Obafemi Awolowo",
+   "B": "Herbert Macaulay",
+   "C": "Nnamdi Azikiwe",
+   "D": "Ahmadu Bello"
+  },
+  "answer": "B",
+  "explanation": "The NNDP (1923) was led by Herbert Macaulay, after the Clifford Constitution of 1922 introduced elections."
+ },
+ {
+  "id": "PUL-CM201-104",
+  "topic": "8. Political Parties",
+  "question": "Political parties in Nigeria needed no legal registration until:",
+  "options": {
+   "A": "The Lyttelton Constitution of 1954",
+   "B": "The 1999 Constitution",
+   "C": "The Clifford Constitution of 1922",
+   "D": "The Electoral Decree of 1977"
+  },
+  "answer": "D",
+  "explanation": "Parties needed no legal registration until the Electoral Decree of 1977."
+ },
+ {
+  "id": "PUL-CM201-105",
+  "topic": "8. Political Parties",
+  "question": "Under section 221, which body may canvass for votes for a candidate at an election or contribute to a candidate's election expenses?",
+  "options": {
+   "A": "Any trade union",
+   "B": "Only a political party",
+   "C": "Any registered association",
+   "D": "Only INEC"
+  },
+  "answer": "B",
+  "explanation": "Section 221 provides that only a political party may do so, and no other association may contribute to the funds of a political party."
+ },
+ {
+  "id": "PUL-CM201-106",
+  "topic": "8. Political Parties",
+  "question": "Under section 222, where must the headquarters of a political party be situated?",
+  "options": {
+   "A": "In the state of its national chairman",
+   "B": "In any state capital",
+   "C": "In Lagos",
+   "D": "In the Federal Capital Territory, Abuja"
+  },
+  "answer": "D",
+  "explanation": "Section 222(f) requires the party's headquarters to be in the FCT, Abuja."
+ },
+ {
+  "id": "PUL-CM201-107",
+  "topic": "8. Political Parties",
+  "question": "Under section 222, any amendment to a political party's constitution must be registered with INEC within:",
+  "options": {
+   "A": "90 days",
+   "B": "30 days",
+   "C": "One year",
+   "D": "7 days"
+  },
+  "answer": "B",
+  "explanation": "Section 222(d) requires any amendment to be registered within 30 days."
+ },
+ {
+  "id": "PUL-CM201-108",
+  "topic": "8. Political Parties",
+  "question": "Which of these would breach section 222(e)?",
+  "options": {
+   "A": "A party that registers its constitution with INEC",
+   "B": "A party whose membership is open to every citizen",
+   "C": "A party whose name has a religious connotation",
+   "D": "A party with headquarters in Abuja"
+  },
+  "answer": "C",
+  "explanation": "Section 222(e) requires that the party's name, symbol or logo has no ethnic or religious connotation and does not suggest its activities are confined to part of Nigeria."
+ },
+ {
+  "id": "PUL-CM201-109",
+  "topic": "8. Political Parties",
+  "question": "Under section 223, a party's constitution must provide for periodic election of its officers at intervals of:",
+  "options": {
+   "A": "Not more than two years",
+   "B": "Not more than six years",
+   "C": "Not more than eight years",
+   "D": "Not more than four years"
+  },
+  "answer": "D",
+  "explanation": "Section 223 requires periodic election at intervals of not more than four years, and the executive must reflect federal character (members from at least two-thirds of the states and the FCT)."
+ },
+ {
+  "id": "PUL-CM201-110",
+  "topic": "8. Political Parties",
+  "question": "Section 225 provides that a political party may NOT:",
+  "options": {
+   "A": "Hold funds or assets outside Nigeria",
+   "B": "Hold primaries",
+   "C": "Have a manifesto",
+   "D": "Report its finances to INEC"
+  },
+  "answer": "A",
+  "explanation": "Parties must report their finances to INEC and may not hold funds or assets outside Nigeria or retain funds sent from abroad."
+ },
+ {
+  "id": "PUL-CM201-111",
+  "topic": "8. Political Parties",
+  "question": "Under section 225A, one ground on which INEC may deregister a party is failure to win at least 25% of the votes in:",
+  "options": {
+   "A": "Every state in a presidential election",
+   "B": "The FCT in a senatorial election",
+   "C": "One state in a presidential election",
+   "D": "Two-thirds of the states in a governorship election"
+  },
+  "answer": "C",
+  "explanation": "Section 225A lets INEC deregister a party for breach of registration requirements, or for failing to win at least 25% of the votes in one state in a presidential election (or the other minimum results listed)."
+ },
+ {
+  "id": "PUL-CM201-112",
+  "topic": "8. Political Parties",
+  "question": "Section 227 forbids any association from:",
+  "options": {
+   "A": "Registering with INEC as a political party under section 222",
+   "B": "Canvassing for votes in public during an election campaign period",
+   "C": "Retaining, organising or training any person for the use of physical force",
+   "D": "Holding party primaries to choose candidates for elections"
+  },
+  "answer": "C",
+  "explanation": "Section 227 prohibits quasi-military groups: no association may retain, organise or train any person for physical force."
+ },
+ {
+  "id": "PUL-CM201-113",
+  "topic": "8. Political Parties",
+  "question": "In INEC v Musa (2003), the Supreme Court held that conditions for registering parties added by INEC guidelines and the Electoral Act 2001 were unconstitutional because:",
+  "options": {
+   "A": "Only the President can set conditions for registering political parties",
+   "B": "Section 222 is exhaustive, and the extra conditions also breached s.40 freedom of association",
+   "C": "INEC had no power to register political parties at all under the Constitution",
+   "D": "Political parties need no registration of any kind before contesting elections"
+  },
+  "answer": "B",
+  "explanation": "Where the Constitution covers a matter fully, no authority can add to it without constitutional power. Section 222 is exhaustive, and the extra conditions also infringed s.40."
+ },
+ {
+  "id": "PUL-CM201-114",
+  "topic": "8. Political Parties",
+  "question": "In Onuoha v Okafor (1983), the Supreme Court held that which candidate a party sponsors is:",
+  "options": {
+   "A": "A domestic matter for the party, outside the courts' jurisdiction",
+   "B": "A matter for the Court of Appeal to decide on petition",
+   "C": "A constitutional right of every aspirant who wins the party primary",
+   "D": "A matter for INEC to decide under the Electoral Act"
+  },
+  "answer": "A",
+  "explanation": "The Court treated sponsorship as a domestic matter for the party. This encouraged arbitrary substitution of candidates by party leaders."
+ },
+ {
+  "id": "PUL-CM201-115",
+  "topic": "8. Political Parties",
+  "question": "In Amaechi v INEC (2008), the Supreme Court held that votes at an election belong to:",
+  "options": {
+   "A": "The Governor",
+   "B": "The candidate",
+   "C": "INEC",
+   "D": "The party"
+  },
+  "answer": "D",
+  "explanation": "In Amaechi the Court held that votes belong to the party, not the candidate, and declared Amaechi governor of Rivers State. With Ugwu v Ararume, it held that a validly nominated candidate cannot be substituted without cogent and verifiable reasons."
+ },
+ {
+  "id": "PUL-CM201-116",
+  "topic": "8. Political Parties",
+  "question": "Under section 68(1)(g), a member of the Senate or House of Representatives who joins another party before his term expires:",
+  "options": {
+   "A": "Is disqualified from contesting any future election to the National Assembly",
+   "B": "Keeps his seat in all cases, as the seat belongs to him personally",
+   "C": "Must seek re-election in his constituency within 30 days of defecting",
+   "D": "Vacates his seat unless the move follows a division in his former party or a merger"
+  },
+  "answer": "D",
+  "explanation": "A defecting federal legislator vacates his seat unless the move results from a division in his former party or a merger. Section 109(1)(g) is the same for State Houses of Assembly."
+ },
+ {
+  "id": "PUL-CM201-117",
+  "topic": "8. Political Parties",
+  "question": "If a state Governor defects from the party on whose platform he was elected, under the Constitution:",
+  "options": {
+   "A": "He automatically vacates office on the date of his defection",
+   "B": "The State House of Assembly must begin proceedings to remove him",
+   "C": "He must seek a fresh mandate from the voters of the state within 90 days of defecting",
+   "D": "No equivalent provision exists, so defection alone does not cost him his office"
+  },
+  "answer": "D",
+  "explanation": "Sections 68(1)(g) and 109(1)(g) apply to legislators. There is no equivalent provision for executive office holders such as the President or Governors."
+ }
+]

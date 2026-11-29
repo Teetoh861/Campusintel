@@ -117,7 +117,82 @@ const GUIDE_IMPORTS = [
     migration: '20261129101700_study_guide_lag_ehr213.sql', practice: 'by-number' },
   { code: 'TAX-CM313', contentKey: 'business-law-1-mercantile-law', guide: 'study_guide_tax_cm313',
     migration: '20261129101800_study_guide_tax_cm313.sql', practice: 'by-number' },
+
+  // The home-page pack and Ready Materials batches 3 and 4 (owner, 28 Nov 2026), after the owner content rule, so no
+  // theory: the pack's order (INDEX.csv), then SOC101, LAG-EHR121, INS301 and INS303. Each guide topic opens its bank's
+  // topic of the same number and name, but for these (EST, 28 Nov 2026):
+  // - AMS103, INS101 and SOC101 open their larger live banks, which the owner keeps for now: AMS103's topics 1-9 are the
+  //   bank's nine and its topic 10 has no bank topic; INS101's guide orders the classes of insurance differently, its
+  //   topic 5 opens Motor and Life, and topics 8 and 9 share "Insurance contract and its principles", so each names it;
+  //   SOC101's 14 bank topics are lessons of its 7 guide topics, so topics 1, 2, 3 and 7 open several, each by name, and
+  //   the bank's "Understanding and managing social relationships" has no lesson, so no button opens it.
+  // - ECO205 and LAG-EHR210 match their banks by number; the bank's names are shorter.
+  { code: 'AMS103', contentKey: 'introduction-computer', guide: 'study_guide_ams103',
+    migration: '20261129105800_study_guide_ams103.sql',
+    practice: {
+      1: ['Introduction to Computers'], 2: ['Evolution of Computers'], 3: ['Components of a Computer System'],
+      4: ['Software and Programming Languages'], 5: ['Processing Modes and Computer Networks'],
+      6: ['Information Representation and Number Systems'], 7: ['Introduction to Programming (Visual Basic)'],
+      8: ['Control Structures in Visual Basic'], 9: ['The Internet'], 10: [],
+    } },
+  { code: 'ECO205', contentKey: 'structure-nigerian-economy', guide: 'study_guide_eco205',
+    migration: '20261129105900_study_guide_eco205.sql',
+    practice: {
+      1: ['Structure and Overview of the Nigerian Economy'], 2: ['Economic Ideology and Systems'],
+      3: ['Development Objectives, Plans and Reforms'], 4: ['Natural Resources'], 5: ['Agriculture and Industry'],
+      6: ['Mining and Construction'], 7: ['Transport and Communication'], 8: ['The Financial Services Sector'],
+      9: ['Health and Education'], 10: ['The External Sector and Political Structure'], 11: ['The Public Sector'],
+      12: ['Electricity and Water Resources'], 13: ['Population and Manpower'],
+    } },
+  ...[['EHR101', 'introduction-human-resource-management', '110000'], ['EHR201', 'human-resource-planning-administration', '110100'],
+    ['EHR203', 'trade-unions-employers-associations', '110200'], ['EHR205', 'industrial-organisational-behaviour', '110300'],
+    ['EHR207', 'public-sector-human-resource-management', '110400'], ['FIN-CM215', 'applications-computer-finance', '110500'],
+    ['FIN-CM217', 'law-banking', '110600']].map(([code, contentKey, time]) => byNumber(code, contentKey, time)),
+  { code: 'INS101', contentKey: 'introduction-insurance', guide: 'study_guide_ins101',
+    migration: '20261129110700_study_guide_ins101.sql',
+    practice: {
+      1: ['Concept of risk and insurance'], 2: ['Scope and functions of insurance'], 3: ['Historical development of insurance'],
+      4: ['Fire and marine insurance'], 5: ['Motor insurance', 'Life assurance'], 6: ['Liability and accident insurance'],
+      7: ['Group, social and pension insurance'], 8: ['Insurance contract and its principles'],
+      9: ['Insurance contract and its principles'], 10: ['Insurance company organisation and operation'],
+      11: ['Insurance regulation and legislation in Nigeria'],
+    },
+    namedTopics: [8, 9] },
+  { code: 'LAG-EHR210', contentKey: 'foundation-employment-relations', guide: 'study_guide_lag_ehr210',
+    migration: '20261129110800_study_guide_lag_ehr210.sql',
+    practice: {
+      1: ['Meaning and Definitions of Employment Relations'], 2: ['Scope and Links with Other Disciplines'],
+      3: ['The Actors and the Employment Relations System'], 4: ['Components of Employment Relations and Labour Economics'],
+      5: ['Origin and Development of Employment Relations'], 6: ['Schools of Thought'], 7: ['Labour–Management Relations'],
+      8: ['Employment Relations in Nigeria'], 9: ["Trade Unions and Employers' Associations"], 10: ['Collective Bargaining'],
+      11: ['Industrial Conflict'],
+    } },
+  ...[['LAG-FIN203', 'financial-planning-control', '110900'], ['PRM101', 'introduction-procurement-1', '111000'],
+    ['PRM201', 'procurement-planning-budgeting', '111100'], ['PRM203', 'project-quality-management-procurement', '111200'],
+    ['PRM205', 'essentials-supply-chain-management', '111300'], ['PRM207', 'operations-management', '111400'],
+    ['PUL-CM201', 'constitutional-law-1', '111500'], ['TAX-CM211', 'nigeria-legal-system-1', '111600'],
+    ['TAX-CM212', 'introduction-taxation-1', '111700'], ['TAX-CM213', 'business-taxation-1', '111800']]
+    .map(([code, contentKey, time]) => byNumber(code, contentKey, time)),
+  { code: 'SOC101', contentKey: 'introduction-sociology-1', guide: 'study_guide_soc101',
+    migration: '20261129111900_study_guide_soc101.sql',
+    practice: {
+      1: ['Definition and scope of sociology', 'Emergence of sociology and founding fathers', 'Sociology and other social sciences'],
+      2: ['Status, role, society and culture', 'Culture contact, norms and values', 'Introduction to sociological theories'],
+      3: ['Social structure, institutions and groups', 'Stratification, inequality, power and mobility'],
+      4: ['Socialization and human behaviour'], 5: ['Research methods in sociology'], 6: ['Social institutions and social change'],
+      7: ['Globalization and its impacts', 'Inequality, social justice, identity and diversity'],
+    } },
+  ...[['LAG-EHR121', 'elements-labour-management-relations', '112000'], ['INS301', 'risk-management-1', '112100'],
+    ['INS303', 'property-pecuniary-insurance-1', '112200']].map(([code, contentKey, time]) => byNumber(code, contentKey, time)),
+  // INS305 Liability Insurance (the owner's follow-up pack, 29 Nov 2026), on the course its bank (20261129112700) creates.
+  byNumber('INS305', 'liability-insurance', '112800'),
 ]
+
+/** A guide whose topics are its bank's, by number and name. */
+function byNumber(code, contentKey, time) {
+  const name = code.toLowerCase().replaceAll('-', '_')
+  return { code, contentKey, guide: `study_guide_${name}`, migration: `20261129${time}_study_guide_${name}.sql`, practice: 'by-number' }
+}
 
 // BUA 323 waits: its guide covers weeks 1 to 4 only, so its source is committed and parsed but not imported.
 const GUIDES_WAITING = ['BUA323']
@@ -130,6 +205,12 @@ const GUIDE_COPIES = [
     migration: '20261125100200_study_guide_bua203.sql' },
   { code: 'LAG-BUA210', copyOf: 'LAG-ACS213', contentKey: 'business-mathematics', guide: 'study_guide_lag_bua210',
     migration: '20261125100300_study_guide_lag_bua210.sql' },
+  // FIN-CM101 (owner) and ACS213 Mathematics of Business (EST), 28 Nov 2026: FIN101's and LAG-ACS213's guides on the
+  // courses their bank copies create.
+  { code: 'FIN-CM101', copyOf: 'FIN101', contentKey: 'introduction-finance-fin-cm101', guide: 'study_guide_fin_cm101',
+    migration: '20261129112300_study_guide_fin_cm101.sql', newCourse: true },
+  { code: 'ACS213', copyOf: 'LAG-ACS213', contentKey: 'mathematics-business-acs213', guide: 'study_guide_acs213',
+    migration: '20261129112400_study_guide_acs213.sql', newCourse: true },
 ]
 
 module.exports = { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING }

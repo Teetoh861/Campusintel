@@ -57,7 +57,7 @@ select is(
 
 select is(
   (select count(*)::int from public.institutional_courses),
-  154,
+  165,
   'the upgrade installs all source-backed institutional identities'
 );
 
@@ -70,7 +70,7 @@ select is(
 
 select is(
   (select count(*)::int from public.course_applicability),
-  267,
+  279,
   'the upgrade installs all source-backed institutional applicability tuples'
 );
 

@@ -1,0 +1,1887 @@
+[
+ {
+  "id": "EHR101-001",
+  "topic": "1. The Concept of Human Resource Management",
+  "question": "HRM described as \"a strategic, integrated and coherent approach to the employment, development and well-being of the people who work in organisations\" is the definition given by:",
+  "options": {
+   "A": "Byars and Rue",
+   "B": "Armstrong",
+   "C": "Beer et al.",
+   "D": "Hall and Goodale"
+  },
+  "answer": "B",
+  "explanation": "The words \"strategic, integrated and coherent\" mark Armstrong's definition. Hall and Goodale stress optimal fit, and Beer et al. stress all management decisions affecting the organisation-employee relationship."
+ },
+ {
+  "id": "EHR101-002",
+  "topic": "1. The Concept of Human Resource Management",
+  "question": "Which authors defined HRM as the process through which an optimal fit is achieved among the employee, the job, the organisation and the environment?",
+  "options": {
+   "A": "Hall and Goodale",
+   "B": "Ivancevich and Glueck",
+   "C": "Armstrong",
+   "D": "Byars and Rue"
+  },
+  "answer": "A",
+  "explanation": "\"Optimal fit\" among employee, job, organisation and environment is the key phrase of Hall and Goodale (1986)."
+ },
+ {
+  "id": "EHR101-003",
+  "topic": "1. The Concept of Human Resource Management",
+  "question": "Beer et al. (1984) define HRM as:",
+  "options": {
+   "A": "the set of activities designed to provide for and coordinate human resources at work",
+   "B": "a strategic, integrated and coherent approach to the employment of people at work",
+   "C": "the function that makes possible the most effective use of employees to reach goals",
+   "D": "all management decisions and actions that affect the organisation-employee relationship"
+  },
+  "answer": "D",
+  "explanation": "Beer et al. focus on all management decisions and actions that affect the organisation-employee relationship. 'Strategic, integrated and coherent' is Armstrong; 'most effective use of employees' is Ivancevich and Glueck; 'activities designed to provide for and coordinate human resources' is Byars and Rue."
+ },
+ {
+  "id": "EHR101-004",
+  "topic": "1. The Concept of Human Resource Management",
+  "question": "The characteristic of HRM which means that it runs through every department and that every manager makes people decisions is:",
+  "options": {
+   "A": "Continuous",
+   "B": "Future-oriented",
+   "C": "Action-oriented",
+   "D": "Pervasive"
+  },
+  "answer": "D",
+  "explanation": "HRM is pervasive: it is not confined to the HR department, because every manager, from supervisor to chief executive, makes decisions about people."
+ },
+ {
+  "id": "EHR101-005",
+  "topic": "1. The Concept of Human Resource Management",
+  "question": "Which of the following is NOT one of Storey's (1989) four features of HRM?",
+  "options": {
+   "A": "Reliance on collective bargaining with unions",
+   "B": "A strategic thrust guiding decisions about people",
+   "C": "The central involvement of line managers",
+   "D": "A set of levers used to shape the employment relationship"
+  },
+  "answer": "A",
+  "explanation": "Storey's four features are: beliefs and assumptions about people, a strategic thrust, the central involvement of line managers, and a set of levers. Collective bargaining is not one of them."
+ },
+ {
+  "id": "EHR101-006",
+  "topic": "1. The Concept of Human Resource Management",
+  "question": "In Dyer and Holder's (1988) four Cs, \"composition\" refers to:",
+  "options": {
+   "A": "the general level of ability of the workforce",
+   "B": "how strongly employees identify with the organisation",
+   "C": "the behaviour and performance the organisation expects",
+   "D": "headcount, staffing ratios and skill mix"
+  },
+  "answer": "D",
+  "explanation": "Composition is about how many people and what mix: headcount, staffing ratios and skill mix. Ability is competence, identification is commitment, and expected performance is contribution."
+ },
+ {
+  "id": "EHR101-007",
+  "topic": "1. The Concept of Human Resource Management",
+  "question": "Which set lists Dyer and Holder's four Cs of HRM goals?",
+  "options": {
+   "A": "Contribution, composition, competence, commitment",
+   "B": "Contribution, competence, congruence, commitment",
+   "C": "Commitment, competence, congruence, cost-effectiveness",
+   "D": "Composition, commitment, cost-effectiveness, competence"
+  },
+  "answer": "A",
+  "explanation": "Dyer and Holder's four Cs are contribution, composition, competence and commitment. Commitment, competence, congruence and cost-effectiveness are the Harvard model's four Cs."
+ },
+ {
+  "id": "EHR101-008",
+  "topic": "1. The Concept of Human Resource Management",
+  "question": "In the micro view of HRM as a system:",
+  "options": {
+   "A": "HRM has no subsystems",
+   "B": "HRM is a series of sequential tasks only",
+   "C": "HRM is the system and staffing, training and compensation are its subsystems",
+   "D": "HRM is a subsystem of the organisation alongside production and finance"
+  },
+  "answer": "C",
+  "explanation": "The micro view looks inside HRM: HRM is the system and its parts (staffing, training, compensation, participation) are subsystems. Seeing HRM as one subsystem of the organisation is the macro view."
+ },
+ {
+  "id": "EHR101-009",
+  "topic": "1. The Concept of Human Resource Management",
+  "question": "In the systems view of HRM, need fulfilment, satisfaction and personal development of employees are classed as:",
+  "options": {
+   "A": "Individual outputs",
+   "B": "Inputs",
+   "C": "Organisational outputs",
+   "D": "Feedback"
+  },
+  "answer": "A",
+  "explanation": "Outputs are organisational (goods and services) and individual (need fulfilment, satisfaction, personal development)."
+ },
+ {
+  "id": "EHR101-010",
+  "topic": "1. The Concept of Human Resource Management",
+  "question": "A process, as used in describing HRM, is best defined as:",
+  "options": {
+   "A": "a set of interrelated parts working as a whole",
+   "B": "a statement of beliefs about people",
+   "C": "a record of employee data",
+   "D": "a series of sequential tasks directed at an objective"
+  },
+  "answer": "D",
+  "explanation": "A process is a series of sequential tasks directed at an objective. A set of interrelated parts working together is a system."
+ },
+ {
+  "id": "EHR101-011",
+  "topic": "1. The Concept of Human Resource Management",
+  "question": "Which of the following is listed within the scope of HRM?",
+  "options": {
+   "A": "Knowledge management",
+   "B": "Inventory valuation",
+   "C": "Product pricing",
+   "D": "Market segmentation"
+  },
+  "answer": "A",
+  "explanation": "The scope of HRM includes strategic HRM, CSR, knowledge management, organisational development, resourcing, performance management, learning and development, reward, employee relations, health and safety and well-being, so knowledge management is within it. Market segmentation and product pricing belong to marketing; inventory valuation belongs to accounting."
+ },
+ {
+  "id": "EHR101-012",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "The correct order from belief to action in HR is:",
+  "options": {
+   "A": "Philosophy → Procedures → Policies → Practice",
+   "B": "Procedures → Policies → Philosophy → Practice",
+   "C": "Policies → Philosophy → Practice → Procedures",
+   "D": "Philosophy → Policies → Procedures → Practice"
+  },
+  "answer": "D",
+  "explanation": "Beliefs (philosophy) shape guides to action (policies), which are carried out through prescribed steps (procedures) and finally implemented day to day (practice)."
+ },
+ {
+  "id": "EHR101-013",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "\"Advertise internally for two weeks, shortlist, interview, then approve\" is an example of an HR:",
+  "options": {
+   "A": "Philosophy",
+   "B": "Policy",
+   "C": "Value",
+   "D": "Procedure"
+  },
+  "answer": "D",
+  "explanation": "A procedure is the prescribed sequence of steps for carrying out a policy. The policy says what to do (promote from within); the procedure says how, step by step."
+ },
+ {
+  "id": "EHR101-014",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "Which of the following is NOT listed as a factor that shapes an organisation's HR philosophy?",
+  "options": {
+   "A": "The desire for competitive advantage",
+   "B": "The size of the firm's inventory",
+   "C": "The beliefs and values of top management",
+   "D": "Pressure from trade unions"
+  },
+  "answer": "B",
+  "explanation": "HR philosophy is shaped by union pressure, the desire for competitive advantage, public outcry and the beliefs of top management. Inventory size is unrelated."
+ },
+ {
+  "id": "EHR101-015",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "The element of HRM philosophy stating that the business strategy shapes the HR strategy is:",
+  "options": {
+   "A": "Added value",
+   "B": "Ownership",
+   "C": "Strategic fit",
+   "D": "Commitment"
+  },
+  "answer": "C",
+  "explanation": "Strategic fit means HR policies are fitted to where the business is going: business strategy first, HR strategy follows."
+ },
+ {
+  "id": "EHR101-016",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "A firm that treats spending on training as an investment rather than merely a cost is applying which element of HRM philosophy?",
+  "options": {
+   "A": "Strategic fit with business strategy",
+   "B": "Ownership by top management",
+   "C": "A strong organisational culture",
+   "D": "Employees are assets, not liabilities"
+  },
+  "answer": "D",
+  "explanation": "The element \"employees are assets, not liabilities\" holds that training and development spending is an investment."
+ },
+ {
+  "id": "EHR101-017",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "\"Ownership\" as an element of HRM philosophy means that:",
+  "options": {
+   "A": "the HR department alone handles people matters",
+   "B": "employees own shares in the firm",
+   "C": "top management owns and drives people management",
+   "D": "unions own the bargaining process"
+  },
+  "answer": "C",
+  "explanation": "Ownership means people management is owned and driven by top management, not left to the HR department alone."
+ },
+ {
+  "id": "EHR101-018",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "According to McGregor, the assumption that \"effort at work is as natural as play or rest\" belongs to:",
+  "options": {
+   "A": "Scientific management",
+   "B": "Theory X",
+   "C": "Theory Z",
+   "D": "Theory Y"
+  },
+  "answer": "D",
+  "explanation": "Theory Y is the positive set of assumptions: work is natural, people use self-direction and seek responsibility. Theory X assumes people dislike work and must be controlled."
+ },
+ {
+  "id": "EHR101-019",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "A manager who believes workers avoid responsibility and must be threatened with punishment holds:",
+  "options": {
+   "A": "a utilitarian view",
+   "B": "Theory Y assumptions",
+   "C": "a pluralist view",
+   "D": "Theory X assumptions"
+  },
+  "answer": "D",
+  "explanation": "Coercion, control and the belief that people avoid responsibility are Theory X assumptions."
+ },
+ {
+  "id": "EHR101-020",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "The view that an organisation contains several interest groups with different but legitimate interests, and that conflict is normal, is the:",
+  "options": {
+   "A": "Unitarist view",
+   "B": "Theory Y view",
+   "C": "Pluralist view",
+   "D": "Utilitarian view"
+  },
+  "answer": "C",
+  "explanation": "The pluralist frame sees management, workers and unions as having different legitimate interests, with conflict managed through collective bargaining."
+ },
+ {
+  "id": "EHR101-021",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "The unitarist frame of reference is linked mainly with:",
+  "options": {
+   "A": "industrial relations and collective bargaining",
+   "B": "traditional personnel management",
+   "C": "HRM",
+   "D": "trade unionism"
+  },
+  "answer": "C",
+  "explanation": "HRM is unitarist and individualist: it assumes one team with one goal and seeks each employee's commitment. Traditional personnel management is pluralist and collective."
+ },
+ {
+  "id": "EHR101-022",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "Judging a workplace decision by whether it brings the greatest good to the greatest number is the ethical principle of:",
+  "options": {
+   "A": "Utilitarianism",
+   "B": "Rights",
+   "C": "Ethical relativism",
+   "D": "Universalism"
+  },
+  "answer": "A",
+  "explanation": "Utilitarianism judges an act by its consequences, using a cost-benefit test: the right act brings the greatest good to the greatest number."
+ },
+ {
+  "id": "EHR101-023",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "Paying generous severance to employees who were laid off reflects which form of justice?",
+  "options": {
+   "A": "Universal",
+   "B": "Distributive",
+   "C": "Compensatory",
+   "D": "Procedural"
+  },
+  "answer": "C",
+  "explanation": "Compensatory justice means making good a wrong or loss done to someone. Procedural justice is about a fair process; distributive justice is about fair sharing of rewards and burdens."
+ },
+ {
+  "id": "EHR101-024",
+  "topic": "2. Values and Philosophy of HRM",
+  "question": "Of all the resources an organisation uses, the only one that can grow and develop is:",
+  "options": {
+   "A": "Machinery",
+   "B": "Land",
+   "C": "Capital",
+   "D": "People"
+  },
+  "answer": "D",
+  "explanation": "Only people can grow (gain knowledge and skills) and develop (produce more with the same quantity of other resources). Machines wear out and money depreciates."
+ },
+ {
+  "id": "EHR101-025",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "The broad order in which people management developed is:",
+  "options": {
+   "A": "Welfare → HRM → personnel management → personnel administration",
+   "B": "Personnel administration → welfare → HRM → personnel management",
+   "C": "Welfare → personnel administration → personnel management → HRM",
+   "D": "HRM → personnel management → welfare → personnel administration"
+  },
+  "answer": "C",
+  "explanation": "The field moved from caring for workers (welfare) to administering records and rules (personnel administration), to managing the workforce and unions (personnel management), and then to HRM with a strategic emphasis."
+ },
+ {
+  "id": "EHR101-026",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "In the pre-industrial era (roughly 1400 to 1700), skills were passed on mainly through:",
+  "options": {
+   "A": "apprenticeship in craft guilds",
+   "B": "personnel department courses",
+   "C": "collective bargaining",
+   "D": "industrial psychology tests"
+  },
+  "answer": "A",
+  "explanation": "Work was organised in small craft workshops and guilds, and the master craftsman trained apprentices personally; there was no separate people-management function."
+ },
+ {
+  "id": "EHR101-027",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "In the British sequence, the stage that added manpower planning, organisational development, job enrichment and productivity bargaining was:",
+  "options": {
+   "A": "Personnel management, phase II",
+   "B": "Welfare",
+   "C": "Personnel administration",
+   "D": "HRM, phase I"
+  },
+  "answer": "A",
+  "explanation": "Personnel management phase II (1960s to 1970s) added systematic training, manpower planning, salary administration, organisational development, job enrichment and productivity bargaining."
+ },
+ {
+  "id": "EHR101-028",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "Productivity bargaining means:",
+  "options": {
+   "A": "bargaining only over welfare facilities such as canteens",
+   "B": "setting pay purely by internal grading without negotiation",
+   "C": "cutting pay automatically whenever output or sales fall",
+   "D": "trading pay rises for changes in working practice that raise output"
+  },
+  "answer": "D",
+  "explanation": "Productivity bargaining trades pay rises for changes in working practice that raise output. It belongs to phase II of personnel management."
+ },
+ {
+  "id": "EHR101-029",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "Performance-related pay and HR's contribution to business growth mark which British stage?",
+  "options": {
+   "A": "Personnel administration",
+   "B": "HRM, phase I (1980s)",
+   "C": "Welfare",
+   "D": "Personnel management, phase I"
+  },
+  "answer": "B",
+  "explanation": "HRM phase I (1980s) brought the HRM concept from American academics, with emphasis on HR's contribution to business growth, performance-related pay and performance management."
+ },
+ {
+  "id": "EHR101-030",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "In the four-period grouping, the HRM era took hold in the 1980s and 1990s under the influence of:",
+  "options": {
+   "A": "the welfare officer movement",
+   "B": "World War I testing",
+   "C": "the guild system",
+   "D": "market liberalism and fierce competition"
+  },
+  "answer": "D",
+  "explanation": "Market liberalism (promoted by the World Bank, the IMF, Thatcher and Reagan) and fierce competition drove the HRM era, and personnel managers became business partners."
+ },
+ {
+  "id": "EHR101-031",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "The market-liberal wave reached Nigeria mainly through:",
+  "options": {
+   "A": "Independence in 1960",
+   "B": "the Structural Adjustment Programme of 1986",
+   "C": "the Trade Union Ordinance of 1938",
+   "D": "the Udoji Commission of 1974"
+  },
+  "answer": "B",
+  "explanation": "Nigeria felt the market-liberal wave through the Structural Adjustment Programme (SAP) of 1986, which brought competition, cost pressure and restructuring."
+ },
+ {
+  "id": "EHR101-032",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "Which thinker is associated with psychological testing for selection and the birth of industrial psychology?",
+  "options": {
+   "A": "Kurt Lewin",
+   "B": "Hugo Munsterberg",
+   "C": "Robert Owen",
+   "D": "Chris Argyris"
+  },
+  "answer": "B",
+  "explanation": "Hugo Munsterberg (Psychology and Industrial Efficiency, 1913) applied psychology to work, especially testing for selection."
+ },
+ {
+  "id": "EHR101-033",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "The Hawthorne studies, associated with Elton Mayo, showed that:",
+  "options": {
+   "A": "social and group factors affect output",
+   "B": "pay is the only motivator",
+   "C": "workers prefer close supervision",
+   "D": "jobs should be simplified into one best way"
+  },
+  "answer": "A",
+  "explanation": "The Hawthorne studies (Western Electric, 1924 to 1932) showed that social needs, group norms and attention from supervisors affect productivity. This founded the human relations movement."
+ },
+ {
+  "id": "EHR101-034",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "Robert Owen is remembered in the history of people management as:",
+  "options": {
+   "A": "an early welfare pioneer at the New Lanark mills",
+   "B": "the father of scientific management",
+   "C": "the originator of the two-factor theory",
+   "D": "the founder of group dynamics"
+  },
+  "answer": "A",
+  "explanation": "Robert Owen (early 1800s, New Lanark, Scotland) provided better housing, shorter hours and schooling for workers' children, making him an early welfare pioneer. Taylor founded scientific management."
+ },
+ {
+  "id": "EHR101-035",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "In Herzberg's two-factor theory, pay is classed as a:",
+  "options": {
+   "A": "Self-actualisation need",
+   "B": "Motivator",
+   "C": "Hygiene factor",
+   "D": "Growth factor"
+  },
+  "answer": "C",
+  "explanation": "Pay is a hygiene factor: good pay prevents dissatisfaction but does not on its own motivate. Motivators include achievement, recognition and the work itself."
+ },
+ {
+  "id": "EHR101-036",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "\"One best way\", time study, scientific selection and incentive pay are the ideas of:",
+  "options": {
+   "A": "Elton Mayo",
+   "B": "Douglas McGregor",
+   "C": "Abraham Maslow",
+   "D": "F. W. Taylor"
+  },
+  "answer": "D",
+  "explanation": "F. W. Taylor's scientific management (1911) sought the one best way of doing a job through time study, scientific selection and training, and incentive pay."
+ },
+ {
+  "id": "EHR101-037",
+  "topic": "3. Evolution of the Discipline of HRM",
+  "question": "Which of these is the correct order of stages in the American account?",
+  "options": {
+   "A": "QWL → golden age of industrial relations → human relations → factory system",
+   "B": "Factory system → managerial capitalism → industrial psychology → human relations",
+   "C": "Human relations → industrial psychology → factory system → QWL",
+   "D": "Industrial psychology → factory system → QWL → managerial capitalism"
+  },
+  "answer": "B",
+  "explanation": "The American account runs: factory system, managerial capitalism, industrial psychology, World War I personnel administration, human relations, golden age of industrial relations, QWL, contemporary HRM."
+ },
+ {
+  "id": "EHR101-038",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "Which pair of labels correctly describes traditional personnel management?",
+  "options": {
+   "A": "Pluralist and collective",
+   "B": "Unitarist and collective",
+   "C": "Proactive and strategic",
+   "D": "Unitarist and individualist"
+  },
+  "answer": "A",
+  "explanation": "Personnel management is pluralist (different legitimate interests) and collective (works through unions and bargaining). Unitarist and individualist describe HRM."
+ },
+ {
+  "id": "EHR101-039",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "Compared with personnel management, HRM is described as:",
+  "options": {
+   "A": "concerned only with non-management staff",
+   "B": "proactive and strategic",
+   "C": "reactive and administrative",
+   "D": "collective and pluralist"
+  },
+  "answer": "B",
+  "explanation": "HRM anticipates and plans ahead (proactive) and is built into business strategy (strategic). Reactive and administrative describe personnel management."
+ },
+ {
+  "id": "EHR101-040",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "Which of the following is a SIMILARITY between personnel management and HRM?",
+  "options": {
+   "A": "Both take a pluralist view that relies on collective bargaining",
+   "B": "Both rely only on a specialist department to manage all people issues",
+   "C": "Both cover procurement, development, compensation, integration and maintenance",
+   "D": "Both treat employees mainly as costs to be minimised and controlled"
+  },
+  "answer": "C",
+  "explanation": "Both approaches share the same core activities: procurement, development, compensation, integration and maintenance. The differences lie in emphasis and approach."
+ },
+ {
+  "id": "EHR101-041",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "In the standard comparison, what \"human resources\" means under HRM is:",
+  "options": {
+   "A": "the number of employees on the payroll at any time",
+   "B": "the staff employed within the HR department itself",
+   "C": "only the managerial and professional staff of the firm",
+   "D": "the sum of the skills, knowledge and abilities of all staff"
+  },
+  "answer": "D",
+  "explanation": "Under HRM, human resources means the sum of the skills, knowledge and abilities of all the people. Under personnel management it meant the number of employees on the payroll."
+ },
+ {
+  "id": "EHR101-042",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "In managing people, personnel management seeks ______, while HRM seeks ______.",
+  "options": {
+   "A": "compliance; commitment",
+   "B": "commitment; control",
+   "C": "commitment; compliance",
+   "D": "flexibility; compliance"
+  },
+  "answer": "A",
+  "explanation": "Personnel management aims at compliance with rules; HRM aims at commitment to the organisation's goals."
+ },
+ {
+  "id": "EHR101-043",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "According to Cole's comparison, which statement describes personnel management rather than HRM?",
+  "options": {
+   "A": "Stimulates change",
+   "B": "Concentrates on strategy",
+   "C": "Offers competitive pay to stay ahead of rivals",
+   "D": "Prefers collective bargaining with unions"
+  },
+  "answer": "D",
+  "explanation": "In Cole's list, personnel management prefers collective bargaining and supports change; HRM stimulates change, concentrates on strategy and pays competitively."
+ },
+ {
+  "id": "EHR101-044",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "In Cole's comparison, personnel management serves employee needs ______, while HRM serves them ______.",
+  "options": {
+   "A": "in the short term; never",
+   "B": "in the light of business needs; in their own right",
+   "C": "in their own right; in the light of business needs",
+   "D": "only through unions; only through line managers"
+  },
+  "answer": "C",
+  "explanation": "Personnel management serves employee needs in their own right; HRM serves them in the light of business needs."
+ },
+ {
+  "id": "EHR101-045",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "\"Hard\" HRM is linked mainly with the:",
+  "options": {
+   "A": "Matching (Michigan) model",
+   "B": "Harvard model",
+   "C": "Human relations school",
+   "D": "Welfare stage"
+  },
+  "answer": "A",
+  "explanation": "Hard HRM treats people as a resource to be used efficiently with a tight fit to strategy, and is linked with the matching (Michigan) model. Soft HRM is linked with the Harvard model."
+ },
+ {
+  "id": "EHR101-046",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "Soft HRM emphasises:",
+  "options": {
+   "A": "commitment, skills and development of people",
+   "B": "collective bargaining and union procedures",
+   "C": "strict compliance with rules and close control",
+   "D": "cost control and headcount numbers"
+  },
+  "answer": "A",
+  "explanation": "Soft HRM treats people as valued assets whose commitment, skills and development are a source of advantage, stressing communication, motivation and leadership."
+ },
+ {
+  "id": "EHR101-047",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "The \"old wine in new bottles\" view holds that HRM is:",
+  "options": {
+   "A": "a completely new discipline with nothing in common with personnel management",
+   "B": "older than personnel management",
+   "C": "simply a new name for personnel management with little real change",
+   "D": "only relevant to the public sector"
+  },
+  "answer": "C",
+  "explanation": "\"Old wine in new bottles\" means HRM is just a new label for personnel management. The balanced view is that HRM evolved from personnel management."
+ },
+ {
+  "id": "EHR101-048",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "Which of the following is one of the differences Karen Legge identified between HRM and personnel management?",
+  "options": {
+   "A": "HRM is collective",
+   "B": "HRM gives line managers the central role",
+   "C": "HRM ignores line managers",
+   "D": "HRM is done mainly to subordinates"
+  },
+  "answer": "B",
+  "explanation": "Legge noted that HRM attends to managers themselves, gives line managers the central role, and makes top management responsible for culture."
+ },
+ {
+  "id": "EHR101-049",
+  "topic": "4. Traditional Personnel Management versus Contemporary HRM",
+  "question": "David Guest (1987) described HRM as:",
+  "options": {
+   "A": "pluralist and procedural",
+   "B": "high-trust, unitarist and individual",
+   "C": "short-term and compliance-based",
+   "D": "low-trust and collective"
+  },
+  "answer": "B",
+  "explanation": "Guest's contrast: HRM seeks commitment, takes a long-term view and is unitarist, individual and high-trust; personnel management is pluralist, collective and low-trust."
+ },
+ {
+  "id": "EHR101-050",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "Which of the following is a MANAGEMENT function of HRM rather than an operative function?",
+  "options": {
+   "A": "Recruitment",
+   "B": "Training",
+   "C": "Controlling",
+   "D": "Wage administration"
+  },
+  "answer": "C",
+  "explanation": "The management functions are planning, organising, directing, coordinating and controlling. Recruitment, training and pay are operative functions."
+ },
+ {
+  "id": "EHR101-051",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "The foundation of most HR activities, which studies and records a job's tasks, duties and required skills, is:",
+  "options": {
+   "A": "Job analysis",
+   "B": "Job evaluation",
+   "C": "Job classification",
+   "D": "Job rotation"
+  },
+  "answer": "A",
+  "explanation": "Job analysis is the systematic study of a job's purpose, tasks, duties and required skills; planning, recruitment, selection, training, appraisal and pay all build on it."
+ },
+ {
+  "id": "EHR101-052",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "A document stating the minimum qualifications and personal requirements needed to do a job is the:",
+  "options": {
+   "A": "Job family",
+   "B": "Job specification",
+   "C": "Job description",
+   "D": "Job evaluation"
+  },
+  "answer": "B",
+  "explanation": "The job specification states the minimum qualifications and requirements; the job description describes the job itself (title, duties, reporting line, conditions)."
+ },
+ {
+  "id": "EHR101-053",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "Arrange from smallest to largest: duty, task, job family, position, job.",
+  "options": {
+   "A": "Duty → task → job → position → job family",
+   "B": "Position → task → duty → job → job family",
+   "C": "Task → position → duty → job family → job",
+   "D": "Task → duty → position → job → job family"
+  },
+  "answer": "D",
+  "explanation": "A task is one distinct activity; related tasks form a duty; one person's tasks and duties form a position; positions with the same duties form a job; similar jobs form a job family."
+ },
+ {
+  "id": "EHR101-054",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "Deciding the relative worth of a job for pay purposes is called:",
+  "options": {
+   "A": "Job enrichment",
+   "B": "Job specification",
+   "C": "Job evaluation",
+   "D": "Job analysis"
+  },
+  "answer": "C",
+  "explanation": "Job evaluation determines the relative worth of jobs for pay. Job classification groups jobs by type or pay level."
+ },
+ {
+  "id": "EHR101-055",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "Letting a cashier approve small refunds herself, giving her more responsibility and control, is:",
+  "options": {
+   "A": "Job rotation",
+   "B": "Job enrichment",
+   "C": "Job enlargement",
+   "D": "Job simplification"
+  },
+  "answer": "B",
+  "explanation": "Job enrichment adds responsibility and control (vertical). Giving her more tasks at the same level would be job enlargement (horizontal)."
+ },
+ {
+  "id": "EHR101-056",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "Which of the following is NOT one of Hackman and Oldham's core job characteristics?",
+  "options": {
+   "A": "Task identity",
+   "B": "Skill variety",
+   "C": "Job security",
+   "D": "Autonomy"
+  },
+  "answer": "C",
+  "explanation": "The five core characteristics are skill variety, task identity, task significance, autonomy and feedback. Job security is not one of them."
+ },
+ {
+  "id": "EHR101-057",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "A factory needs 150 operators next year. It has 130 now and expects 9 to retire and 6 to resign. How many operators must it recruit or promote?",
+  "options": {
+   "A": "15",
+   "B": "29",
+   "C": "20",
+   "D": "35"
+  },
+  "answer": "D",
+  "explanation": "Losses = 9 + 6 = 15. Expected supply = 130 − 15 = 115. Gap = 150 − 115 = 35 operators."
+ },
+ {
+  "id": "EHR101-058",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "A firm spends ₦900,000 on adverts, ₦600,000 on agency fees and ₦300,000 on interviews to hire 9 people. The cost per hire is:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦200,000",
+   "C": "₦166,667",
+   "D": "₦1,800,000"
+  },
+  "answer": "B",
+  "explanation": "Total cost = 900,000 + 600,000 + 300,000 = ₦1,800,000. Cost per hire = 1,800,000 ÷ 9 = ₦200,000. (₦166,667 ignores the interview costs.)"
+ },
+ {
+  "id": "EHR101-059",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "Recruitment is said to end when:",
+  "options": {
+   "A": "the offer letter is signed",
+   "B": "the selected candidate resumes work",
+   "C": "applications are received",
+   "D": "the medical examination is done"
+  },
+  "answer": "C",
+  "explanation": "Recruitment attracts a pool of applicants and ends when applications are received. Choosing among them is selection."
+ },
+ {
+  "id": "EHR101-060",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "Which of the following is an INTERNAL source of recruitment?",
+  "options": {
+   "A": "Walk-in applications",
+   "B": "Employee referral",
+   "C": "Employment agency",
+   "D": "Promotion"
+  },
+  "answer": "D",
+  "explanation": "Promotion, transfer, upgrading and internal job posting are internal sources. An employee referral brings in an outsider, so it is external."
+ },
+ {
+  "id": "EHR101-061",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "A selection test that gives consistent results when repeated is said to be:",
+  "options": {
+   "A": "Reliable",
+   "B": "Objective",
+   "C": "Psychometric",
+   "D": "Valid"
+  },
+  "answer": "A",
+  "explanation": "Reliability means consistency of results. Validity means the test measures what it claims and predicts job performance."
+ },
+ {
+  "id": "EHR101-062",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "In the typical selection sequence, which step usually comes LAST before the offer is confirmed?",
+  "options": {
+   "A": "Main interview",
+   "B": "Selection tests",
+   "C": "Physical/medical examination",
+   "D": "Application form review"
+  },
+  "answer": "C",
+  "explanation": "The medical examination usually comes last because it is costly, so it is done only for the candidate about to be offered the job."
+ },
+ {
+  "id": "EHR101-063",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "Under the Labour Act, no one under what age may enter a contract of employment except a contract of apprenticeship?",
+  "options": {
+   "A": "18",
+   "B": "15",
+   "C": "12",
+   "D": "16"
+  },
+  "answer": "D",
+  "explanation": "Section 9(3) of the Labour Act bars anyone under 16 from a contract of employment, apart from apprenticeship. A young person is under 18 and a child is under 12."
+ },
+ {
+  "id": "EHR101-064",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "The gap between what a newcomer expected and what the job is really like, which induction helps reduce, is called:",
+  "options": {
+   "A": "Halo effect",
+   "B": "Central tendency",
+   "C": "Role conflict",
+   "D": "Reality shock"
+  },
+  "answer": "D",
+  "explanation": "Reality shock is the gap between expectation and reality. Induction reduces it, along with anxiety and early labour turnover."
+ },
+ {
+  "id": "EHR101-065",
+  "topic": "5. HR Functions (1): Staffing and Selection",
+  "question": "Which statement correctly contrasts induction and onboarding?",
+  "options": {
+   "A": "Induction is the longer process; onboarding is a short welcome",
+   "B": "Onboarding happens before selection; induction comes after it",
+   "C": "They are the same thing: two names for one short welcome",
+   "D": "Induction is a short welcome; onboarding is a longer, full integration"
+  },
+  "answer": "D",
+  "explanation": "Induction is a short event (a day or a week); onboarding is the longer process of fully integrating the newcomer, which may run for months up to about a year."
+ },
+ {
+  "id": "EHR101-066",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "Training, as distinct from development, focuses on:",
+  "options": {
+   "A": "broad judgement and attitudes",
+   "B": "managers only",
+   "C": "specific skills for the current job",
+   "D": "future roles and careers"
+  },
+  "answer": "C",
+  "explanation": "Training gives specific knowledge and skills for the current job in the short term. Development prepares people for future roles."
+ },
+ {
+  "id": "EHR101-067",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "Sending a branch manager on a leadership programme to prepare her to run a region is an example of:",
+  "options": {
+   "A": "Development",
+   "B": "Induction",
+   "C": "Training",
+   "D": "Job enlargement"
+  },
+  "answer": "A",
+  "explanation": "It prepares her for a future role, so it is development. Teaching a teller to verify notes would be training."
+ },
+ {
+  "id": "EHR101-068",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "An employer with an annual payroll of ₦60,000,000 pays the ITF levy. What is the maximum refund it can get if its training qualifies under the reimbursement scheme?",
+  "options": {
+   "A": "₦300,000",
+   "B": "₦6,000,000",
+   "C": "₦360,000",
+   "D": "₦600,000"
+  },
+  "answer": "A",
+  "explanation": "ITF levy = 1% × ₦60,000,000 = ₦600,000. Maximum refund = 50% × ₦600,000 = ₦300,000. (₦360,000 uses the old 60% refund rate.)"
+ },
+ {
+  "id": "EHR101-069",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "Under the Industrial Training Fund (Amendment) Act 2011, the ITF levy applies to employers with:",
+  "options": {
+   "A": "any number of employees, but only firms in manufacturing",
+   "B": "five or more employees, or annual turnover of ₦50 million or more",
+   "C": "25 or more employees, or annual turnover of ₦100 million or more",
+   "D": "100 or more employees, or annual turnover of ₦1 billion or more"
+  },
+  "answer": "B",
+  "explanation": "The 2011 amendment set the threshold at five or more employees or turnover of ₦50 million or more. The old Act used 25 or more employees."
+ },
+ {
+  "id": "EHR101-070",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "Which is the FIRST step in a systematic training process?",
+  "options": {
+   "A": "Training needs assessment",
+   "B": "Design the programme",
+   "C": "Deliver the training",
+   "D": "Evaluate the programme"
+  },
+  "answer": "A",
+  "explanation": "Needs assessment comes first to find the gap at organisation, job and individual level; evaluation comes last and feeds the next needs assessment."
+ },
+ {
+  "id": "EHR101-071",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "In Kirkpatrick's model, asking whether trainees now work differently on the job measures the level of:",
+  "options": {
+   "A": "Results",
+   "B": "Behaviour",
+   "C": "Reaction",
+   "D": "Learning"
+  },
+  "answer": "B",
+  "explanation": "Behaviour is level 3: do trainees work differently? Reaction is whether they liked it, learning is what they learnt, results are effects on output, quality or cost."
+ },
+ {
+  "id": "EHR101-072",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "Which of the following is NOT a source of training needs?",
+  "options": {
+   "A": "Technological change",
+   "B": "Low pay causing poor performance by a skilled worker",
+   "C": "Promotion or transfer to a new job",
+   "D": "A gap between ability and job requirements"
+  },
+  "answer": "B",
+  "explanation": "A training need exists only where the gap comes from lack of knowledge or skill. If a worker knows the job but performs poorly because of low pay, training will not fix it."
+ },
+ {
+  "id": "EHR101-073",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "Which of these is an OFF-the-job training method?",
+  "options": {
+   "A": "Apprenticeship",
+   "B": "Case study",
+   "C": "Coaching",
+   "D": "Job rotation"
+  },
+  "answer": "B",
+  "explanation": "Case studies are done away from the workstation. Coaching, job rotation and apprenticeship happen while doing the real job."
+ },
+ {
+  "id": "EHR101-074",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "A trainee who works as assistant to the manager he will later replace is being developed through:",
+  "options": {
+   "A": "Business game",
+   "B": "Sensitivity training",
+   "C": "Understudy",
+   "D": "In-basket exercise"
+  },
+  "answer": "C",
+  "explanation": "Understudy is an on-the-job method in which the trainee assists the person he or she will later replace."
+ },
+ {
+  "id": "EHR101-075",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "In the incident method of management development, trainees:",
+  "options": {
+   "A": "handle a pile of letters and memos within a strict time limit",
+   "B": "get a brief incident and must ask questions to gather the facts",
+   "C": "engage in unstructured group discussion for self-awareness",
+   "D": "run a simulated company in competing teams over several rounds"
+  },
+  "answer": "B",
+  "explanation": "The incident method (Paul Pigors) gives a brief incident; trainees question to gather facts. The memo pile is the in-basket exercise; the simulated company is a business game; unstructured discussion is sensitivity training."
+ },
+ {
+  "id": "EHR101-076",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "A board of junior managers that studies real problems and makes recommendations to the senior board is known as:",
+  "options": {
+   "A": "Committee of the whole",
+   "B": "Multiple management (junior board)",
+   "C": "Managerial grid",
+   "D": "T-group"
+  },
+  "answer": "B",
+  "explanation": "Multiple management, or a junior board, is an on-the-job management development method."
+ },
+ {
+  "id": "EHR101-077",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "Using paired comparison to appraise 8 staff, how many comparisons are needed?",
+  "options": {
+   "A": "28",
+   "B": "56",
+   "C": "16",
+   "D": "64"
+  },
+  "answer": "A",
+  "explanation": "Number of pairs = n(n − 1) ÷ 2 = 8 × 7 ÷ 2 = 56 ÷ 2 = 28. (56 counts each pair twice.)"
+ },
+ {
+  "id": "EHR101-078",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "An appraisal interview in which manager and employee discuss problems and agree a plan together is the:",
+  "options": {
+   "A": "Problem-solving style",
+   "B": "Tell and listen style",
+   "C": "Forced distribution style",
+   "D": "Tell and sell style"
+  },
+  "answer": "A",
+  "explanation": "The problem-solving style is joint discussion and agreement, the most developmental. In tell and sell the manager gives the verdict and persuades."
+ },
+ {
+  "id": "EHR101-079",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "The rater error in which one good trait colours the whole rating is the:",
+  "options": {
+   "A": "Recency error",
+   "B": "Leniency error",
+   "C": "Halo effect",
+   "D": "Central tendency"
+  },
+  "answer": "C",
+  "explanation": "The halo effect is when one good trait colours the whole rating. Central tendency is rating everyone average; recency is judging only on recent events."
+ },
+ {
+  "id": "EHR101-080",
+  "topic": "6. HR Functions (2): Training and Development",
+  "question": "Placing staff into fixed proportions such as top 10%, middle 70% and bottom 20% is the appraisal method called:",
+  "options": {
+   "A": "Paired comparison",
+   "B": "Graphic rating scale",
+   "C": "Ranking",
+   "D": "Forced distribution"
+  },
+  "answer": "D",
+  "explanation": "Forced distribution places employees into fixed proportions across performance bands."
+ },
+ {
+  "id": "EHR101-081",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "The Webbs defined a trade union as:",
+  "options": {
+   "A": "a temporary combination of workers formed to conduct a particular strike",
+   "B": "a continuous association of wage earners to maintain or improve working conditions",
+   "C": "a consultative forum through which employers meet to agree wage policy",
+   "D": "any combination of workers or employers regulating terms of employment"
+  },
+  "answer": "B",
+  "explanation": "Sidney and Beatrice Webb: a continuous association of wage earners to maintain or improve the conditions of their working lives. 'Any combination of workers or employers regulating terms of employment' is the Trade Unions Act definition, not the Webbs'."
+ },
+ {
+  "id": "EHR101-082",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "A union of all workers in the oil industry, from drivers to engineers, is a:",
+  "options": {
+   "A": "Industrial union",
+   "B": "Craft union",
+   "C": "Enterprise union",
+   "D": "Professional association"
+  },
+  "answer": "A",
+  "explanation": "An industrial union covers all workers in one industry whatever their skill. A craft union is defined by a shared skill across industries."
+ },
+ {
+  "id": "EHR101-083",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "NECA, formed in 1957, is:",
+  "options": {
+   "A": "a senior staff union",
+   "B": "a central labour organisation for junior staff",
+   "C": "the umbrella body for private-sector employers",
+   "D": "a court for trade disputes"
+  },
+  "answer": "C",
+  "explanation": "NECA, the Nigeria Employers' Consultative Association, is an employers' body: the umbrella for private-sector employers and a forum for government consultation."
+ },
+ {
+  "id": "EHR101-084",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "The Trade Unions (Amendment) Act 2005 provided that:",
+  "options": {
+   "A": "strikes need no ballot and may be called by any union executive",
+   "B": "membership is voluntary and more than one central labour body may be registered",
+   "C": "only the NLC may exist as a central labour body, and membership stays automatic",
+   "D": "union membership is compulsory for all employees in every unionised workplace"
+  },
+  "answer": "B",
+  "explanation": "The 2005 amendment made membership voluntary and ended the NLC's monopoly, allowing any federation of 12 or more registered unions to register (which allowed the TUC)."
+ },
+ {
+  "id": "EHR101-085",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "Under the Trade Unions Act, which of these groups may NOT form or join trade unions?",
+  "options": {
+   "A": "Employees of the Central Bank of Nigeria",
+   "B": "University lecturers",
+   "C": "Oil workers",
+   "D": "Bank workers in commercial banks"
+  },
+  "answer": "A",
+  "explanation": "Section 11 bars employees of the armed forces, the police, Customs, Immigration and Prisons, NSPMC, the CBN and armed government establishments from unionising."
+ },
+ {
+  "id": "EHR101-086",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "The two kinds of agreement produced by collective bargaining are:",
+  "options": {
+   "A": "Individual and collective",
+   "B": "Advisory and binding",
+   "C": "Substantive and procedural",
+   "D": "Formal and informal"
+  },
+  "answer": "C",
+  "explanation": "Substantive agreements cover actual terms (pay, hours, leave); procedural agreements set rules for how the parties deal with each other (recognition, grievance and disputes procedure)."
+ },
+ {
+  "id": "EHR101-087",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "A rule that disputes must first go to a joint committee within seven days is part of a:",
+  "options": {
+   "A": "Joint consultation report",
+   "B": "Substantive agreement",
+   "C": "Disciplinary code",
+   "D": "Procedural agreement"
+  },
+  "answer": "D",
+  "explanation": "It governs how the parties deal with each other, so it is procedural. A pay rise or allowance would be substantive."
+ },
+ {
+  "id": "EHR101-088",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "Joint consultation differs from collective bargaining because in joint consultation:",
+  "options": {
+   "A": "management seeks employees' views but keeps the final say",
+   "B": "a binding agreement is produced by joint decision",
+   "C": "the union decides alone and management must comply",
+   "D": "only pay and hours are discussed, never other issues"
+  },
+  "answer": "A",
+  "explanation": "Joint consultation is advisory: management seeks views but decides. Collective bargaining is joint decision-making producing a binding agreement."
+ },
+ {
+  "id": "EHR101-089",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "A sudden strike called without union approval is a:",
+  "options": {
+   "A": "Recognition strike",
+   "B": "Economic strike",
+   "C": "Sit-down strike",
+   "D": "Wildcat strike"
+  },
+  "answer": "D",
+  "explanation": "A wildcat strike is sudden and unauthorised by the union."
+ },
+ {
+  "id": "EHR101-090",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "Closing the workplace to keep workers out until they accept terms is called:",
+  "options": {
+   "A": "Lock-out",
+   "B": "Work-to-rule",
+   "C": "Boycott",
+   "D": "Picketing"
+  },
+  "answer": "A",
+  "explanation": "A lock-out is the employer's weapon: withholding work. A strike is workers withdrawing labour."
+ },
+ {
+  "id": "EHR101-091",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "Flippo defines a grievance as:",
+  "options": {
+   "A": "only valid, written complaints about pay that an employee puts to management",
+   "B": "any dissatisfaction connected with employment, valid or not, brought to management's notice",
+   "C": "a formal demand tabled by a union during collective bargaining with management",
+   "D": "a disciplinary penalty imposed by management on an employee for misconduct"
+  },
+  "answer": "B",
+  "explanation": "Flippo's definition covers any dissatisfaction or discontent connected with employment, whether valid or not, that an employee brings to management's notice."
+ },
+ {
+  "id": "EHR101-092",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "Under the Trade Disputes Act route, if conciliation by the Minister's conciliator fails, the dispute is next referred to the:",
+  "options": {
+   "A": "NECA",
+   "B": "Supreme Court",
+   "C": "Industrial Arbitration Panel",
+   "D": "Mediator chosen by the parties"
+  },
+  "answer": "C",
+  "explanation": "The route is internal machinery, then a mediator, then report to the Minister (conciliation), then the Industrial Arbitration Panel, then the NICN if a party objects to the award."
+ },
+ {
+  "id": "EHR101-093",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "Which is the mildest step on the usual disciplinary penalty ladder?",
+  "options": {
+   "A": "Demotion",
+   "B": "Suspension",
+   "C": "Written warning",
+   "D": "Verbal warning"
+  },
+  "answer": "D",
+  "explanation": "The ladder runs from verbal warning, written warning, final written warning, loss of privileges, suspension, demotion, to dismissal."
+ },
+ {
+  "id": "EHR101-094",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "In conflict handling, the style with high concern for self and high concern for others, giving a win-win outcome, is:",
+  "options": {
+   "A": "Competing",
+   "B": "Accommodating",
+   "C": "Collaborating",
+   "D": "Compromising"
+  },
+  "answer": "C",
+  "explanation": "Collaborating is high-high and win-win. Compromising is medium-medium, with each side giving up something."
+ },
+ {
+  "id": "EHR101-095",
+  "topic": "7. HR Functions (3): Employee Relations",
+  "question": "Absenteeism and labour turnover are examples of:",
+  "options": {
+   "A": "Collective bargaining",
+   "B": "Unorganised industrial conflict",
+   "C": "Inter-organisational conflict",
+   "D": "Organised industrial conflict"
+  },
+  "answer": "B",
+  "explanation": "Unorganised conflict is individual: absenteeism, lateness, turnover, sabotage, low effort. Strikes and lock-outs are organised conflict."
+ },
+ {
+  "id": "EHR101-096",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "\"Equal pay for equal work\" expresses which basis of a sound pay system?",
+  "options": {
+   "A": "Competition",
+   "B": "Equity",
+   "C": "Adequacy",
+   "D": "Incentive"
+  },
+  "answer": "B",
+  "explanation": "Equity is fairness: equal pay for equal work and pay reflecting the job's internal worth. Adequacy is meeting reasonable needs; competition is comparing with other employers."
+ },
+ {
+  "id": "EHR101-097",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "A firm whose pay meets staff needs but is far below what rivals pay fails which test?",
+  "options": {
+   "A": "Competition",
+   "B": "Adequacy",
+   "C": "Legality",
+   "D": "Equity"
+  },
+  "answer": "A",
+  "explanation": "Competition (external competitiveness) requires pay to compare well with other employers. Without it, staff leave for rivals."
+ },
+ {
+  "id": "EHR101-098",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "Health insurance and paid leave are examples of:",
+  "options": {
+   "A": "Direct financial rewards (basic pay)",
+   "B": "Non-financial rewards (recognition)",
+   "C": "Incentive pay (piece-rate bonuses)",
+   "D": "Indirect financial rewards (benefits)"
+  },
+  "answer": "D",
+  "explanation": "Benefits such as pension contributions, health insurance and paid leave are indirect financial rewards, not received as cash each month."
+ },
+ {
+  "id": "EHR101-099",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "The Udoji Commission of 1974 is known for:",
+  "options": {
+   "A": "enacting the Labour Act and its rules on contracts",
+   "B": "establishing PenCom and the contributory pension scheme",
+   "C": "restructuring pay and grading in the public service",
+   "D": "creating the NLC as the single central labour body"
+  },
+  "answer": "C",
+  "explanation": "The Public Service Review Commission headed by Jerome Udoji reviewed and restructured public service pay and grading."
+ },
+ {
+  "id": "EHR101-100",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "Working full weekly hours in fewer days, such as 40 hours in four 10-hour days, is called:",
+  "options": {
+   "A": "Compressed work week",
+   "B": "Job sharing",
+   "C": "Part-time work",
+   "D": "Flexitime"
+  },
+  "answer": "A",
+  "explanation": "A compressed work week fits full weekly hours into fewer days. Flexitime lets staff choose start and finish times around core hours."
+ },
+ {
+  "id": "EHR101-101",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "A worker earns ₦120,000 a month. Under s.5 of the Labour Act, the maximum total deductions from her wages that month are:",
+  "options": {
+   "A": "₦40,000",
+   "B": "₦60,000",
+   "C": "₦12,000",
+   "D": "₦30,000"
+  },
+  "answer": "A",
+  "explanation": "Total deductions must not exceed one third of wages: ₦120,000 ÷ 3 = ₦40,000."
+ },
+ {
+  "id": "EHR101-102",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "Under s.11 of the Labour Act, an employee with 3 years of continuous service is entitled to a minimum notice of:",
+  "options": {
+   "A": "1 week",
+   "B": "1 day",
+   "C": "2 weeks",
+   "D": "1 month"
+  },
+  "answer": "C",
+  "explanation": "Service of 2 years but less than 5 years attracts at least 2 weeks' notice. 5 years or more attracts 1 month."
+ },
+ {
+  "id": "EHR101-103",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "Under the Labour Act, an employee with 2 months of service is entitled to a minimum notice of:",
+  "options": {
+   "A": "1 week",
+   "B": "1 day",
+   "C": "2 weeks",
+   "D": "1 month"
+  },
+  "answer": "B",
+  "explanation": "Three months or less of continuous service attracts 1 day's notice."
+ },
+ {
+  "id": "EHR101-104",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "The Labour Act requires an employer to give a written statement of the main terms of employment not later than:",
+  "options": {
+   "A": "one month after work begins",
+   "B": "one week after work begins",
+   "C": "three months after work begins",
+   "D": "on confirmation"
+  },
+  "answer": "C",
+  "explanation": "Section 7 requires a written statement of terms not later than three months after employment begins."
+ },
+ {
+  "id": "EHR101-105",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "Under the Labour Act, paid sick leave is up to how many working days a year, backed by a medical certificate?",
+  "options": {
+   "A": "12",
+   "B": "30",
+   "C": "6",
+   "D": "14"
+  },
+  "answer": "A",
+  "explanation": "Section 16 provides up to 12 working days of paid sick leave a year."
+ },
+ {
+  "id": "EHR101-106",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "Under s.54 of the Labour Act, a woman employed for six months or more is paid during maternity leave at least:",
+  "options": {
+   "A": "25% of wages",
+   "B": "100% of wages",
+   "C": "50% of wages",
+   "D": "75% of wages"
+  },
+  "answer": "C",
+  "explanation": "She is entitled to at least 50% of her wages, with six weeks before and six weeks after confinement, and two half-hour nursing breaks a day."
+ },
+ {
+  "id": "EHR101-107",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "The Employees' Compensation Act 2010 is funded by:",
+  "options": {
+   "A": "employer and employee equally, at 0.5% of payroll each",
+   "B": "the employer only, at a minimum of 1% of total monthly payroll",
+   "C": "the Federal Government's budget through annual appropriation",
+   "D": "employees only, through a 1% deduction from monthly pay"
+  },
+  "answer": "B",
+  "explanation": "The ECA is funded wholly by the employer, at least 1% of total monthly payroll, and the employer may not deduct any of it from workers' pay."
+ },
+ {
+  "id": "EHR101-108",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "A company's total monthly payroll is ₦7,500,000. Its minimum monthly contribution under the Employees' Compensation Act is:",
+  "options": {
+   "A": "₦750,000",
+   "B": "₦75,000",
+   "C": "₦37,500",
+   "D": "₦7,500"
+  },
+  "answer": "B",
+  "explanation": "Minimum contribution = 1% × ₦7,500,000 = ₦75,000, paid wholly by the employer."
+ },
+ {
+  "id": "EHR101-109",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "The Employees' Compensation Fund is managed by:",
+  "options": {
+   "A": "the Industrial Training Fund",
+   "B": "PenCom",
+   "C": "the NSITF Management Board",
+   "D": "the CBN"
+  },
+  "answer": "C",
+  "explanation": "The ECA set up the Employees' Compensation Fund, managed by the Nigeria Social Insurance Trust Fund (NSITF) Management Board."
+ },
+ {
+  "id": "EHR101-110",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "An employee's basic salary is ₦180,000, housing ₦70,000 and transport ₦50,000 a month. Under the Pension Reform Act 2014 minimum rates, the employee's monthly contribution is:",
+  "options": {
+   "A": "₦30,000",
+   "B": "₦24,000",
+   "C": "₦54,000",
+   "D": "₦14,400"
+  },
+  "answer": "B",
+  "explanation": "Monthly emoluments = 180,000 + 70,000 + 50,000 = ₦300,000. Employee 8% = 0.08 × ₦300,000 = ₦24,000. (₦14,400 is 8% of basic salary alone.)"
+ },
+ {
+  "id": "EHR101-111",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "For the same employee (monthly emoluments ₦300,000), the total minimum monthly pension contribution into the RSA is:",
+  "options": {
+   "A": "₦60,000",
+   "B": "₦30,000",
+   "C": "₦54,000",
+   "D": "₦45,000"
+  },
+  "answer": "C",
+  "explanation": "Employer 10% = ₦30,000; employee 8% = ₦24,000. Total = ₦54,000 (check: 18% × ₦300,000 = ₦54,000). ₦60,000 is the 20% rate that applies only when the employer bears the whole contribution."
+ },
+ {
+  "id": "EHR101-112",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "Under the Pension Reform Act 2014, an employer that chooses to bear the whole pension contribution itself must pay at least:",
+  "options": {
+   "A": "10% of monthly emoluments",
+   "B": "15% of monthly emoluments",
+   "C": "20% of monthly emoluments",
+   "D": "18% of monthly emoluments"
+  },
+  "answer": "C",
+  "explanation": "Section 4(4): an employer bearing the whole contribution must pay at least 20% of monthly emoluments."
+ },
+ {
+  "id": "EHR101-113",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "An employee's total emolument is ₦250,000 a month. The minimum group life insurance cover the employer must maintain for him is:",
+  "options": {
+   "A": "₦750,000",
+   "B": "₦9,000,000",
+   "C": "₦2,250,000",
+   "D": "₦3,000,000"
+  },
+  "answer": "B",
+  "explanation": "Annual total emolument = ₦250,000 × 12 = ₦3,000,000. Minimum cover = 3 × ₦3,000,000 = ₦9,000,000. (₦750,000 wrongly uses monthly pay.)"
+ },
+ {
+  "id": "EHR101-114",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "Under the Contributory Pension Scheme, each employee's pension money is held in a Retirement Savings Account managed by a:",
+  "options": {
+   "A": "Trade union welfare committee at the workplace",
+   "B": "Pension Fund Administrator of the employee's choice",
+   "C": "Federal Ministry of Labour and Employment",
+   "D": "Pension Fund Custodian appointed by the employer"
+  },
+  "answer": "B",
+  "explanation": "The employee chooses a Pension Fund Administrator (PFA) to manage the RSA; the assets are held by a Pension Fund Custodian (PFC)."
+ },
+ {
+  "id": "EHR101-115",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "A company had 18 leavers in a year and an average of 360 staff. Its labour turnover rate is:",
+  "options": {
+   "A": "18%",
+   "B": "20%",
+   "C": "2%",
+   "D": "5%"
+  },
+  "answer": "D",
+  "explanation": "Turnover rate = leavers ÷ average staff × 100 = 18 ÷ 360 × 100 = 5%."
+ },
+ {
+  "id": "EHR101-116",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "Which of the following is NOT labour turnover?",
+  "options": {
+   "A": "Resignation to join a competitor",
+   "B": "Dismissal for gross misconduct",
+   "C": "Transfer to another department",
+   "D": "Retirement on reaching age 60"
+  },
+  "answer": "C",
+  "explanation": "Turnover is permanent withdrawal from the organisation. A transfer keeps the person within the organisation."
+ },
+ {
+  "id": "EHR101-117",
+  "topic": "8. HR Functions (4): Staff Welfare, Compensation and Statutory Protection",
+  "question": "In the Nigerian federal public service, compulsory retirement is at:",
+  "options": {
+   "A": "60 years of age or 35 years of service, whichever comes first",
+   "B": "65 years of age only, regardless of years of service",
+   "C": "70 years of age or 40 years of service, whichever comes first",
+   "D": "55 years of age or 30 years of service, whichever comes first"
+  },
+  "answer": "A",
+  "explanation": "Under the Public Service Rules, compulsory retirement is at 60 years of age or 35 years of pensionable service, whichever comes first."
+ },
+ {
+  "id": "EHR101-118",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "Strategic fit in HRM means that:",
+  "options": {
+   "A": "HR is separated from corporate planning",
+   "B": "HR practices are chosen at random",
+   "C": "HR strategy decides the business strategy",
+   "D": "business strategy shapes the HR strategy"
+  },
+  "answer": "D",
+  "explanation": "Strategic fit runs one way: the business strategy shapes the HR strategy."
+ },
+ {
+  "id": "EHR101-119",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "Horizontal (internal) fit means:",
+  "options": {
+   "A": "HR strategy matches business strategy",
+   "B": "HR practices support one another",
+   "C": "the HR department reports to finance",
+   "D": "pay matches the market"
+  },
+  "answer": "B",
+  "explanation": "Horizontal fit means HR practices support one another (e.g. selection, training and pay reward the same behaviour). Matching business strategy is vertical fit."
+ },
+ {
+  "id": "EHR101-120",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "The matching (Michigan) model is associated with:",
+  "options": {
+   "A": "Beer, Spector and Lawrence (1984)",
+   "B": "Fombrun, Tichy and Devanna (1984)",
+   "C": "Richard Walton (1985)",
+   "D": "Dave Ulrich (1997)"
+  },
+  "answer": "B",
+  "explanation": "Fombrun, Tichy and Devanna (1984) gave the matching model, in which HR systems are managed to fit strategy."
+ },
+ {
+  "id": "EHR101-121",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "The four HR processes in the human resource cycle of the matching model are:",
+  "options": {
+   "A": "recruitment, induction, discipline and retirement",
+   "B": "planning, organising, directing and controlling",
+   "C": "commitment, competence, congruence and cost-effectiveness",
+   "D": "selection, appraisal, rewards and development"
+  },
+  "answer": "D",
+  "explanation": "The cycle is built around performance: selection, appraisal, rewards and development."
+ },
+ {
+  "id": "EHR101-122",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "In the Harvard framework, \"congruence\" means:",
+  "options": {
+   "A": "staff are loyal to the union rather than to management",
+   "B": "the workforce has the high ability the jobs require",
+   "C": "employee goals and organisational goals point the same way",
+   "D": "employees are cheap to employ relative to competitors"
+  },
+  "answer": "C",
+  "explanation": "Congruence means employee and organisational goals point in the same direction. It is one of the Harvard four Cs."
+ },
+ {
+  "id": "EHR101-123",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "Which pairing is correct?",
+  "options": {
+   "A": "Harvard model, soft HRM",
+   "B": "Michigan model, soft HRM",
+   "C": "Harvard model, hard HRM",
+   "D": "Walton, hard HRM"
+  },
+  "answer": "A",
+  "explanation": "Michigan = matching = hard; Harvard = human = soft."
+ },
+ {
+  "id": "EHR101-124",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "Walton (1985) argued that mutual goals, influence, respect, rewards and responsibility lead employees to respond with:",
+  "options": {
+   "A": "Conflict",
+   "B": "Control",
+   "C": "Compliance",
+   "D": "Commitment"
+  },
+  "answer": "D",
+  "explanation": "Walton's shift from control to commitment: mutuality brings commitment, which brings better economic performance and greater human development."
+ },
+ {
+  "id": "EHR101-125",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "In Ulrich's model, the HR role of listening to and speaking for employees is the:",
+  "options": {
+   "A": "Change agent",
+   "B": "Strategic partner",
+   "C": "Administrative expert",
+   "D": "Employee champion"
+  },
+  "answer": "D",
+  "explanation": "The employee champion listens to and speaks for employees and builds commitment."
+ },
+ {
+  "id": "EHR101-126",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "A firm used to lose 40 drivers a year; after a new induction programme it loses 25. If replacing one driver costs ₦350,000, the yearly saving is:",
+  "options": {
+   "A": "₦8,750,000",
+   "B": "₦3,500,000",
+   "C": "₦14,000,000",
+   "D": "₦5,250,000"
+  },
+  "answer": "D",
+  "explanation": "Saving = (40 − 25) × ₦350,000 = 15 × ₦350,000 = ₦5,250,000. Expressing results like this is how the HR value chain shows HR's contribution."
+ },
+ {
+  "id": "EHR101-127",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "\"Personnel management is a line responsibility but a staff function\" means that:",
+  "options": {
+   "A": "HR commands other departments' staff, while line managers advise",
+   "B": "line managers have no people duties, since HR handles all of them",
+   "C": "only the HR department manages people, and managers just monitor",
+   "D": "every manager manages people daily, while HR advises, serves and monitors"
+  },
+  "answer": "D",
+  "explanation": "Line managers manage their people daily; the HR department provides policy, advice, services and monitoring, but does not command other departments' staff."
+ },
+ {
+  "id": "EHR101-128",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "When the HR department checks that policies are applied the same way in every branch, it is performing its role of:",
+  "options": {
+   "A": "Monitoring and control",
+   "B": "Service",
+   "C": "Policy initiation",
+   "D": "Advisory"
+  },
+  "answer": "A",
+  "explanation": "Checking consistent and lawful application of policies is monitoring and control, not advice."
+ },
+ {
+  "id": "EHR101-129",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "Being answerable to one's superior for results is:",
+  "options": {
+   "A": "Authority",
+   "B": "Responsibility",
+   "C": "Accountability",
+   "D": "Delegation"
+  },
+  "answer": "C",
+  "explanation": "Accountability is being answerable for results; it flows upward. Authority is the right to decide; responsibility is the duty to perform."
+ },
+ {
+  "id": "EHR101-130",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "In Nigeria, the statutory body that regulates HR practice is the:",
+  "options": {
+   "A": "Industrial Training Fund (ITF)",
+   "B": "Nigeria Labour Congress (NLC)",
+   "C": "Chartered Institute of Personnel Management (CIPM)",
+   "D": "Nigeria Employers' Consultative Association (NECA)"
+  },
+  "answer": "C",
+  "explanation": "CIPM is the statutory body regulating HR practice, and its professional membership is the recognised HR qualification."
+ },
+ {
+  "id": "EHR101-131",
+  "topic": "9. HR as a Strategic Element in the Organisation",
+  "question": "HR is described as strategic partly because human resources:",
+  "options": {
+   "A": "activate all the other factors of production",
+   "B": "cost less than machines and equipment",
+   "C": "never change once they are recruited",
+   "D": "can be bought easily on the open market"
+  },
+  "answer": "A",
+  "explanation": "Land, capital and entrepreneurship produce nothing until people use them, so people activate all other factors of production."
+ },
+ {
+  "id": "EHR101-132",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "Casualisation is best described as:",
+  "options": {
+   "A": "keeping workers on casual terms for long periods in permanent jobs",
+   "B": "giving permanent staff flexitime and the option to work from home",
+   "C": "hiring extra hands for a short seasonal rush, such as at Christmas",
+   "D": "outsourcing cleaning and security to a specialist contractor"
+  },
+  "answer": "A",
+  "explanation": "Casualisation keeps people on casual or temporary terms, often for years, in permanent jobs, usually to avoid the cost of permanent status. A short seasonal hire is genuine casual work."
+ },
+ {
+  "id": "EHR101-133",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "Under s.91 of the Labour Act, which of these is NOT a \"worker\"?",
+  "options": {
+   "A": "A clerical officer",
+   "B": "A cleaner on a written contract",
+   "C": "A person exercising executive functions",
+   "D": "A machine operator"
+  },
+  "answer": "C",
+  "explanation": "Section 91 excludes persons exercising administrative, executive, technical or professional functions, so the Act mainly protects manual and clerical staff."
+ },
+ {
+  "id": "EHR101-134",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "Which case held that workers, whether permanent or temporary, may form and join trade unions?",
+  "options": {
+   "A": "PENGASSAN (Petroleum and Natural Gas Senior Staff Association) v. Mobil Producing Nigeria Unlimited",
+   "B": "Oyewumi Oyetayo v. Zenith Bank Plc",
+   "C": "Olalekan Kehinde v. Airtel Nigeria Ltd",
+   "D": "Patovilki Industrial Planners Ltd v. National Union of Hotels and Personal Services Workers"
+  },
+  "answer": "D",
+  "explanation": "In Patovilki (National Industrial Court, 1990) the court held that permanent or temporary workers may unionise, so casual workers could be organised."
+ },
+ {
+  "id": "EHR101-135",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "Section 73 of the Employees' Compensation Act 2010 defines an employee to include persons employed on a:",
+  "options": {
+   "A": "permanent basis only, excluding apprentices and casuals",
+   "B": "continuous, part-time, temporary, apprenticeship or casual basis",
+   "C": "pensionable basis only, after confirmation of appointment",
+   "D": "management or senior staff basis only, excluding juniors"
+  },
+  "answer": "B",
+  "explanation": "The ECA's wide definition covers continuous, part-time, temporary, apprenticeship or casual employees, so casual and contract staff injured at work can claim."
+ },
+ {
+  "id": "EHR101-136",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "Section 254C of the 1999 Constitution, inserted by the Third Alteration Act (2010), gives the National Industrial Court jurisdiction over:",
+  "options": {
+   "A": "criminal trials",
+   "B": "election petitions arising from governorship elections",
+   "C": "unfair labour practice and international best practices in labour",
+   "D": "land disputes and the compulsory acquisition of property"
+  },
+  "answer": "C",
+  "explanation": "Section 254C gives the NICN jurisdiction over unfair labour practice, international best practice and international labour standards, the basis for examining casualisation."
+ },
+ {
+  "id": "EHR101-137",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "The Labour Act's three-month rule (s.7) requires that:",
+  "options": {
+   "A": "pension contributions start after three months of service",
+   "B": "the worker receives a written statement of terms within three months",
+   "C": "probation must end and the worker be confirmed within three months",
+   "D": "casual workers automatically become permanent after three months"
+  },
+  "answer": "B",
+  "explanation": "Section 7 is about written terms within three months, not automatic conversion to permanent staff."
+ },
+ {
+  "id": "EHR101-138",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "In a triangular employment relationship, the three parties are:",
+  "options": {
+   "A": "manager, supervisor and worker",
+   "B": "worker, labour contractor and end user",
+   "C": "employer, union and government",
+   "D": "worker, PFA and PFC"
+  },
+  "answer": "B",
+  "explanation": "Labour outsourcing involves the worker, the labour contractor that employs and places them, and the end user (principal company) where they work."
+ },
+ {
+  "id": "EHR101-139",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "Under the 2011 oil and gas outsourcing guidelines, outsourcing is limited to:",
+  "options": {
+   "A": "jobs paying below the national minimum wage only",
+   "B": "non-core business, except for proven short-term projects",
+   "C": "management and supervisory roles only, never junior roles",
+   "D": "all jobs on the organogram, including core technical roles"
+  },
+  "answer": "B",
+  "explanation": "The guidelines restrict outsourcing to non-core business except proven short-term projects; jobs on the organogram should be held by permanent staff."
+ },
+ {
+  "id": "EHR101-140",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "Under the 2011 oil and gas guidelines, qualified contract staff are entitled to:",
+  "options": {
+   "A": "automatic promotion after two years of contract service",
+   "B": "exemption from union membership and union dues",
+   "C": "double pay for every hour of overtime they work",
+   "D": "first refusal for permanent vacancies before they are advertised"
+  },
+  "answer": "D",
+  "explanation": "Qualified contract staff get priority (first refusal) for permanent vacancies before they are advertised."
+ },
+ {
+  "id": "EHR101-141",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "A contract appointment, as a type of tenure, is one that:",
+  "options": {
+   "A": "continues until retirement and carries a full pension",
+   "B": "applies only to trainees and industrial attachment students",
+   "C": "is always a trial period before confirmation into permanent service",
+   "D": "is for a stated period and carries no pension unless made pensionable"
+  },
+  "answer": "D",
+  "explanation": "A contract appointment is for a stated period; it ends unless renewed and carries no pension unless extended into a pensionable appointment."
+ },
+ {
+  "id": "EHR101-142",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "Which of the following is NOT one of Goleman's five elements of emotional intelligence?",
+  "options": {
+   "A": "Empathy",
+   "B": "Intelligence quotient",
+   "C": "Self-regulation",
+   "D": "Self-awareness"
+  },
+  "answer": "B",
+  "explanation": "Goleman's elements are self-awareness, self-regulation, motivation, empathy and social skills. IQ is general mental ability, not an EI element."
+ },
+ {
+  "id": "EHR101-143",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "A company that builds a borehole for its host community is carrying out which level of CSR?",
+  "options": {
+   "A": "Economic",
+   "B": "Legal",
+   "C": "Ethical",
+   "D": "Philanthropic"
+  },
+  "answer": "D",
+  "explanation": "Giving back through community projects is philanthropic. Obeying labour law is legal; doing right beyond the law is ethical."
+ },
+ {
+  "id": "EHR101-144",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "Which is a likely DISADVANTAGE of outsourcing?",
+  "options": {
+   "A": "Weaker loyalty and commitment of outsourced staff",
+   "B": "Lower labour and overhead costs",
+   "C": "Access to specialist skills the firm lacks",
+   "D": "More management focus on core business"
+  },
+  "answer": "A",
+  "explanation": "Outsourced staff may show weaker loyalty and commitment to the end user; other risks include quality problems, legal claims and union disputes. Lower cost, focus on core business and access to specialist skills are advantages."
+ },
+ {
+  "id": "EHR101-145",
+  "topic": "10. Contemporary Issues in HRM",
+  "question": "In PENGASSAN v. Mobil Producing Nigeria Unlimited (National Industrial Court), the court observed that the ILO:",
+  "options": {
+   "A": "does not treat triangular employment as invalid or unlawful",
+   "B": "sets Nigeria's national minimum wage for contract staff",
+   "C": "bans triangular employment in the oil and gas sector",
+   "D": "requires all workers to be employed on permanent terms"
+  },
+  "answer": "A",
+  "explanation": "The court accepted labour outsourcing and noted that the ILO does not treat triangular employment as invalid; it only requires national laws to be respected."
+ }
+]

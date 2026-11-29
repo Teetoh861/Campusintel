@@ -1,0 +1,1822 @@
+[
+ {
+  "id": "LAG-FIN203-001",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "Monitoring actual financial results against the plan, finding deviations and taking corrective action is called:",
+  "options": {
+   "A": "Financial control",
+   "B": "Financial planning",
+   "C": "Forecasting",
+   "D": "Capital structuring"
+  },
+  "answer": "A",
+  "explanation": "Financial control compares actual results with the plan, identifies deviations and corrects them so resources are used as intended. Financial planning, by contrast, sets the targets in the first place."
+ },
+ {
+  "id": "LAG-FIN203-002",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "In financial planning, the term 'capital structure' refers to:",
+  "options": {
+   "A": "The list of fixed assets the firm owns",
+   "B": "The mix of debt and equity in long-term finance",
+   "C": "The firm's policies on cash control and lending",
+   "D": "The total amount of capital the firm needs"
+  },
+  "answer": "B",
+  "explanation": "Capital structure is about the mix of long-term finance (the debt-equity proportions). The amount of finance needed is the capital requirement, a separate objective."
+ },
+ {
+  "id": "LAG-FIN203-003",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "Which of the following is NOT one of the objectives of financial planning?",
+  "options": {
+   "A": "Determining the capital structure",
+   "B": "Determining capital requirements",
+   "C": "Framing financial policies on cash control, lending and borrowing",
+   "D": "Guaranteeing that actual results will equal the plan"
+  },
+  "answer": "D",
+  "explanation": "The objectives are to determine capital requirements, determine capital structure, frame financial policies, and use scarce funds in the best way. No plan can guarantee results; the future is uncertain, which is a disadvantage of planning."
+ },
+ {
+  "id": "LAG-FIN203-004",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "Giving shareholders, banks and suppliers reliable information so they can judge a firm's performance and creditworthiness is which function of financial planning?",
+  "options": {
+   "A": "Variance analysis",
+   "B": "Internal guidance",
+   "C": "External guidance",
+   "D": "Operational planning"
+  },
+  "answer": "C",
+  "explanation": "Financial planning has two functions. External guidance serves outside stakeholders, who use the information to judge performance and creditworthiness. Internal guidance is about steering value creation inside the firm."
+ },
+ {
+  "id": "LAG-FIN203-005",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "Which of these is a disadvantage of financial planning?",
+  "options": {
+   "A": "It helps set and achieve financial goals",
+   "B": "It is hard to change once commitments are made",
+   "C": "It makes operations easier and smoother",
+   "D": "It helps the firm prepare for uncertainty"
+  },
+  "answer": "B",
+  "explanation": "The disadvantages are that the future is uncertain, the plan needs continuous checking, and it is hard to change once commitments (such as assets bought under the old plan) have been made. The other options are advantages."
+ },
+ {
+  "id": "LAG-FIN203-006",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "Planning done by middle management that translates the organisation's strategy into specific departmental plans over the medium term is:",
+  "options": {
+   "A": "Operational planning",
+   "B": "Strategic planning",
+   "C": "Contingency planning",
+   "D": "Tactical planning"
+  },
+  "answer": "D",
+  "explanation": "Tactical planning is medium-term, departmental and done by middle management; it turns strategy into specific departmental plans. Strategic planning is long-term and top-level; operational planning is short-term and day-to-day."
+ },
+ {
+  "id": "LAG-FIN203-007",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "A Lagos food manufacturer draws up this month's production schedule and shift rota. This is an example of:",
+  "options": {
+   "A": "Operational planning",
+   "B": "Tactical planning",
+   "C": "Strategic planning",
+   "D": "Capital budgeting"
+  },
+  "answer": "A",
+  "explanation": "Operational planning is short-term (day-to-day, weekly, monthly) and done at unit or team level by lower (supervisory) management, such as a monthly production schedule."
+ },
+ {
+  "id": "LAG-FIN203-008",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "In a SMART goal, the letter 'A' stands for:",
+  "options": {
+   "A": "Annual",
+   "B": "Accurate",
+   "C": "Audited",
+   "D": "Achievable"
+  },
+  "answer": "D",
+  "explanation": "SMART stands for Specific, Measurable, Achievable, Relevant and Time-bound."
+ },
+ {
+  "id": "LAG-FIN203-009",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "Which of these goal statements is SMART?",
+  "options": {
+   "A": "Become the best and most admired company in Nigeria",
+   "B": "Serve customers better than we do now",
+   "C": "Improve staff morale and teamwork over time",
+   "D": "Cut order processing from 48 to 24 hours by June"
+  },
+  "answer": "D",
+  "explanation": "It is specific (order processing time), measurable (48 to 24 hours), achievable and relevant, and time-bound (by June). The others cannot be measured and have no deadline."
+ },
+ {
+  "id": "LAG-FIN203-010",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "In a SWOT analysis used when setting goals, which two elements are EXTERNAL to the business?",
+  "options": {
+   "A": "Weaknesses and threats",
+   "B": "Strengths and opportunities",
+   "C": "Strengths and weaknesses",
+   "D": "Opportunities and threats"
+  },
+  "answer": "D",
+  "explanation": "Opportunities and threats come from the outside environment. Strengths and weaknesses are internal to the business."
+ },
+ {
+  "id": "LAG-FIN203-011",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "Concrete, measurable, short-term goals for teams or individuals are called:",
+  "options": {
+   "A": "Strategic goals",
+   "B": "Operative goals",
+   "C": "Official goals",
+   "D": "Tactical goals"
+  },
+  "answer": "B",
+  "explanation": "Operative goals are concrete, measurable and short-term, set for teams or individuals. Strategic goals are big-picture and long-term; tactical goals bridge the two at department level."
+ },
+ {
+  "id": "LAG-FIN203-012",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "In the financial planning and control cycle, which stage feeds back into the strategic review of the next cycle?",
+  "options": {
+   "A": "Setting targets",
+   "B": "Visualisation and communication",
+   "C": "Data gathering",
+   "D": "Variance analysis and adjustment"
+  },
+  "answer": "D",
+  "explanation": "The last stage, variance analysis and adjustment, investigates differences, takes corrective action and revises forecasts; it feeds the first stage (strategic review) of the next cycle, which is why FP&C is continuous."
+ },
+ {
+  "id": "LAG-FIN203-013",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "What is the FIRST stage of the financial planning and control cycle?",
+  "options": {
+   "A": "Data gathering",
+   "B": "Budgeting and forecasting",
+   "C": "Execution and monitoring",
+   "D": "Strategic review"
+  },
+  "answer": "D",
+  "explanation": "The cycle runs: strategic review, data gathering, budgeting and forecasting, setting targets, visualisation and communication, execution and monitoring, variance analysis and adjustment."
+ },
+ {
+  "id": "LAG-FIN203-014",
+  "topic": "1. Introduction to Financial Planning and Control",
+  "question": "A prediction of what is likely to happen, with no commitment by management, is a:",
+  "options": {
+   "A": "Budget",
+   "B": "Target",
+   "C": "Forecast",
+   "D": "Standard"
+  },
+  "answer": "C",
+  "explanation": "A forecast predicts what is likely to happen and feeds into budgets. A budget is an approved plan that management commits to."
+ },
+ {
+  "id": "LAG-FIN203-015",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "What makes a cost a DIRECT cost?",
+  "options": {
+   "A": "It is incurred inside the factory building",
+   "B": "It is easily and economically traceable to a cost unit",
+   "C": "It is large in amount compared with other costs",
+   "D": "It varies with the level of production output"
+  },
+  "answer": "B",
+  "explanation": "Traceability defines a direct cost. Variability does not: a special machine hired for one job is direct but fixed for that job, while factory electricity is indirect yet partly variable."
+ },
+ {
+  "id": "LAG-FIN203-016",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "Prime cost is made up of:",
+  "options": {
+   "A": "All fixed costs of the factory",
+   "B": "Direct materials + direct labour + production overheads",
+   "C": "Direct materials + direct labour + direct expenses",
+   "D": "Production cost + administration overheads"
+  },
+  "answer": "C",
+  "explanation": "Prime cost is the total of direct costs: direct materials, direct labour and direct expenses. Adding production overheads gives production cost."
+ },
+ {
+  "id": "LAG-FIN203-017",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "A firm made 1,000 units: direct materials ₦900,000, direct labour ₦600,000, direct expenses ₦100,000, production overheads ₦400,000, administration overheads ₦250,000, selling and distribution overheads ₦150,000. What is the prime cost?",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦2,400,000",
+   "C": "₦1,600,000",
+   "D": "₦1,500,000"
+  },
+  "answer": "C",
+  "explanation": "Prime cost = 900,000 + 600,000 + 100,000 = ₦1,600,000. Overheads are not part of prime cost."
+ },
+ {
+  "id": "LAG-FIN203-018",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "A firm made 1,000 units: direct materials ₦900,000, direct labour ₦600,000, direct expenses ₦100,000, production overheads ₦400,000, administration overheads ₦250,000, selling and distribution overheads ₦150,000. What is the total cost?",
+  "options": {
+   "A": "₦2,400,000",
+   "B": "₦2,250,000",
+   "C": "₦2,800,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "A",
+  "explanation": "Production cost = prime cost 1,600,000 + production overheads 400,000 = 2,000,000. Total cost = 2,000,000 + 250,000 + 150,000 = ₦2,400,000."
+ },
+ {
+  "id": "LAG-FIN203-019",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "A firm made 1,000 units: direct materials ₦900,000, direct labour ₦600,000, direct expenses ₦100,000, production overheads ₦400,000, administration overheads ₦250,000, selling and distribution overheads ₦150,000. If 750 units are sold, what is the value of the 250 unsold units under absorption costing?",
+  "options": {
+   "A": "₦400,000",
+   "B": "₦600,000",
+   "C": "₦562,500",
+   "D": "₦500,000"
+  },
+  "answer": "D",
+  "explanation": "Only production costs go into stock. Production cost per unit = 2,000,000 ÷ 1,000 = ₦2,000. Closing stock = 250 × 2,000 = ₦500,000. Administration and selling costs are charged against profit in the period, not put into stock."
+ },
+ {
+  "id": "LAG-FIN203-020",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "In a block-making factory, which of these is an INDIRECT cost (overhead)?",
+  "options": {
+   "A": "Royalty paid per block made",
+   "B": "The factory supervisor's salary",
+   "C": "Wages of machine operators who mould the blocks",
+   "D": "Cement used in the blocks"
+  },
+  "answer": "B",
+  "explanation": "A supervisor's salary cannot be traced economically to individual blocks, so it is shared among units as an overhead. Cement, operators' wages and per-unit royalties are traceable, so they are direct costs."
+ },
+ {
+  "id": "LAG-FIN203-021",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "Administration, selling and distribution costs are also called:",
+  "options": {
+   "A": "Prime costs",
+   "B": "Period costs",
+   "C": "Direct expenses",
+   "D": "Product costs"
+  },
+  "answer": "B",
+  "explanation": "Non-production costs (administration, selling and distribution) are called operating expenses or period costs; they are charged in full against profit in the period incurred. Production costs are product costs."
+ },
+ {
+  "id": "LAG-FIN203-022",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "Under MARGINAL costing, closing stock is valued at:",
+  "options": {
+   "A": "Variable production costs only",
+   "B": "Prime cost plus selling costs",
+   "C": "All production costs, fixed and variable",
+   "D": "Total cost, including administration"
+  },
+  "answer": "A",
+  "explanation": "Under marginal costing only variable production costs go into stock; fixed production overheads are treated as period costs. Absorption costing includes all production costs."
+ },
+ {
+  "id": "LAG-FIN203-023",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "Classifying costs into materials, labour and expenses is classification by:",
+  "options": {
+   "A": "Function",
+   "B": "Element",
+   "C": "Responsibility",
+   "D": "Behaviour"
+  },
+  "answer": "B",
+  "explanation": "Classification by element gives materials, labour and expenses. Function gives production and non-production; behaviour gives fixed, variable, semi-variable and stepped; responsibility gives cost, revenue, profit and investment centres."
+ },
+ {
+  "id": "LAG-FIN203-024",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "A unit of product or service in relation to which costs are ascertained, such as a patient-day in a hospital, is a:",
+  "options": {
+   "A": "Cost unit",
+   "B": "Profit centre",
+   "C": "Prime cost",
+   "D": "Cost centre"
+  },
+  "answer": "A",
+  "explanation": "A cost unit is what you cost (per bag of cement, per patient-day, per passenger-kilometre). A cost centre is where costs are collected."
+ },
+ {
+  "id": "LAG-FIN203-025",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "The mixing department of a cement plant, where costs are accumulated, is an example of a:",
+  "options": {
+   "A": "Cost unit",
+   "B": "Revenue centre",
+   "C": "Cost centre",
+   "D": "Investment centre"
+  },
+  "answer": "C",
+  "explanation": "A cost centre is a location, function, activity or item of equipment for which costs are accumulated. The bag of cement would be the cost unit."
+ },
+ {
+  "id": "LAG-FIN203-026",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "A bank branch whose manager is responsible for both revenue and costs, and is judged on profit, is a:",
+  "options": {
+   "A": "Revenue centre",
+   "B": "Profit centre",
+   "C": "Cost unit",
+   "D": "Cost centre"
+  },
+  "answer": "B",
+  "explanation": "A profit centre manager is responsible for both revenue and costs and is judged by profit. A bank branch, regional office or subsidiary is a typical example."
+ },
+ {
+  "id": "LAG-FIN203-027",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "A responsibility centre whose manager controls revenue, costs AND the capital invested, and is judged by return on investment, is a(n):",
+  "options": {
+   "A": "Cost centre",
+   "B": "Profit centre",
+   "C": "Investment centre",
+   "D": "Revenue centre"
+  },
+  "answer": "C",
+  "explanation": "An investment centre is a profit centre with extra responsibility for capital investment, so it is judged by ROI or residual income."
+ },
+ {
+  "id": "LAG-FIN203-028",
+  "topic": "3. Limitations and Challenges in Financial Planning",
+  "question": "The LIMITATIONS of financial planning are best described as:",
+  "options": {
+   "A": "Mistakes made by careless planners",
+   "B": "Inherent weaknesses of planning that exist even when planning is done properly",
+   "C": "Problems that affect only small firms",
+   "D": "Practical difficulties that come from the firm's environment"
+  },
+  "answer": "B",
+  "explanation": "Limitations are inherent weaknesses of financial planning itself; they are present even when the planning is done well. Challenges are the practical, environmental difficulties."
+ },
+ {
+  "id": "LAG-FIN203-029",
+  "topic": "3. Limitations and Challenges in Financial Planning",
+  "question": "Which of these is a LIMITATION of financial planning rather than a challenge?",
+  "options": {
+   "A": "Cash-flow constraints",
+   "B": "Exchange-rate volatility",
+   "C": "Inadequate accounting data",
+   "D": "Rigid nature of financial plans"
+  },
+  "answer": "D",
+  "explanation": "The five limitations are dependence on forecasts, uncertain environment, rigidity, high cost and over-reliance on quantitative data. Exchange-rate swings, poor data and cash shortages are challenges."
+ },
+ {
+  "id": "LAG-FIN203-030",
+  "topic": "3. Limitations and Challenges in Financial Planning",
+  "question": "Which of these is a CHALLENGE of financial planning in Nigeria rather than a limitation?",
+  "options": {
+   "A": "Dependence on forecasts",
+   "B": "Inflation eroding the value of budgets",
+   "C": "High cost of financial planning",
+   "D": "Over-reliance on quantitative data"
+  },
+  "answer": "B",
+  "explanation": "Inflation is part of economic instability, a practical challenge from the environment. Dependence on forecasts, over-reliance on figures and high cost are inherent limitations."
+ },
+ {
+  "id": "LAG-FIN203-031",
+  "topic": "3. Limitations and Challenges in Financial Planning",
+  "question": "A plan that focuses on figures and ignores staff morale and customer goodwill suffers from which limitation?",
+  "options": {
+   "A": "Over-reliance on quantitative data",
+   "B": "Rigid nature of plans",
+   "C": "Dependence on forecasts",
+   "D": "High cost of planning"
+  },
+  "answer": "A",
+  "explanation": "Over-reliance on quantitative data means plans concentrate on numbers and may ignore qualitative factors such as morale, goodwill and behavioural issues."
+ },
+ {
+  "id": "LAG-FIN203-032",
+  "topic": "3. Limitations and Challenges in Financial Planning",
+  "question": "A Kano textile firm plans its year on a stable cotton price, and the price then jumps. The planning was not careless. Which limitation does this show?",
+  "options": {
+   "A": "Inadequate data",
+   "B": "Conflict among managers",
+   "C": "Dependence on forecasts",
+   "D": "Managerial and skill challenges"
+  },
+  "answer": "C",
+  "explanation": "Plans rest on estimates and assumptions about prices, sales and costs. When an assumption proves wrong, the plan is distorted even though it was prepared properly, which is the dependence-on-forecasts limitation."
+ },
+ {
+  "id": "LAG-FIN203-033",
+  "topic": "3. Limitations and Challenges in Financial Planning",
+  "question": "The high cost of financial planning (skilled staff, systems and time) is especially burdensome for:",
+  "options": {
+   "A": "Multinational companies",
+   "B": "Commercial banks",
+   "C": "Government ministries",
+   "D": "Small and medium enterprises (SMEs)"
+  },
+  "answer": "D",
+  "explanation": "Financial planning needs skilled staff, systems and time; this cost weighs most heavily on SMEs."
+ },
+ {
+  "id": "LAG-FIN203-034",
+  "topic": "3. Limitations and Challenges in Financial Planning",
+  "question": "The Nigeria Tax Act 2025 (effective 1 January 2026) replaced several separate tax statutes, forcing firms to re-work tax and cash-flow projections. This illustrates which challenge?",
+  "options": {
+   "A": "Regulatory and policy challenges",
+   "B": "Inadequate data",
+   "C": "Managerial and skill challenges",
+   "D": "Cash-flow constraints"
+  },
+  "answer": "A",
+  "explanation": "Frequent tax and policy changes create an uncertain environment, which is the regulatory and policy challenge. Firms must revise their projections when the rules change."
+ },
+ {
+  "id": "LAG-FIN203-035",
+  "topic": "3. Limitations and Challenges in Financial Planning",
+  "question": "Insufficient funds to carry out a financial plan most directly leads to:",
+  "options": {
+   "A": "Lower exchange rates",
+   "B": "Delayed projects and operations",
+   "C": "A smaller capital requirement",
+   "D": "More accurate forecasts"
+  },
+  "answer": "B",
+  "explanation": "Cash-flow constraints mean there is not enough money to execute the plan, so projects and operations are delayed. A firm can even be profitable on paper yet unable to execute if customers pay late."
+ },
+ {
+  "id": "LAG-FIN203-036",
+  "topic": "3. Limitations and Challenges in Financial Planning",
+  "question": "Which of the following is NOT a limitation of budgetary control?",
+  "options": {
+   "A": "It can cause conflict among managers",
+   "B": "Estimates tend to be treated as final (rigidity)",
+   "C": "It guarantees that the budget will be implemented",
+   "D": "It is expensive in time and money"
+  },
+  "answer": "C",
+  "explanation": "Preparing a budget does NOT guarantee implementation; poor implementation is itself a limitation. Rigidity, cost, conflict and being only a tool of management are the listed limitations."
+ },
+ {
+  "id": "LAG-FIN203-037",
+  "topic": "3. Limitations and Challenges in Financial Planning",
+  "question": "The saying 'a budget should be a servant, not a master' warns mainly against:",
+  "options": {
+   "A": "Rigidity",
+   "B": "Inadequate data",
+   "C": "Lack of financial expertise",
+   "D": "Exchange-rate volatility"
+  },
+  "answer": "A",
+  "explanation": "A plan is meant to guide management, not to chain it. Treating estimates as final even when conditions change is the rigidity limitation."
+ },
+ {
+  "id": "LAG-FIN203-038",
+  "topic": "3. Limitations and Challenges in Financial Planning",
+  "question": "A Lagos importer is hurt by naira swings on raw materials bought in dollars. Which response targets this challenge most directly?",
+  "options": {
+   "A": "Using zero-based budgeting for training costs",
+   "B": "Ignoring qualitative factors in the plan",
+   "C": "Hedging currency exposure and sourcing locally",
+   "D": "Making the budget more rigid and detailed"
+  },
+  "answer": "C",
+  "explanation": "Hedging currency exposure and local sourcing reduce the effect of exchange-rate swings. More generally, flexibility and continuous review (flexible budgets, rolling forecasts) are the core response to planning challenges."
+ },
+ {
+  "id": "LAG-FIN203-039",
+  "topic": "4. Cost Behaviour",
+  "question": "As the level of activity rises within the relevant range, FIXED cost per unit:",
+  "options": {
+   "A": "Becomes zero",
+   "B": "Stays the same",
+   "C": "Falls",
+   "D": "Rises"
+  },
+  "answer": "C",
+  "explanation": "A fixed cost stays the same in total, so spreading the same total over more units makes the cost per unit fall."
+ },
+ {
+  "id": "LAG-FIN203-040",
+  "topic": "4. Cost Behaviour",
+  "question": "As the level of activity rises, VARIABLE cost per unit:",
+  "options": {
+   "A": "Doubles",
+   "B": "Stays constant",
+   "C": "Rises in proportion",
+   "D": "Falls"
+  },
+  "answer": "B",
+  "explanation": "A variable cost changes in total in direct proportion to activity, so the cost per unit stays constant."
+ },
+ {
+  "id": "LAG-FIN203-041",
+  "topic": "4. Cost Behaviour",
+  "question": "A printing firm pays rent of ₦900,000 a month. What is the rent per copy when output is 4,500 copies?",
+  "options": {
+   "A": "₦200",
+   "B": "₦450",
+   "C": "₦300",
+   "D": "₦900"
+  },
+  "answer": "A",
+  "explanation": "Rent is fixed in total: 900,000 ÷ 4,500 = ₦200 per copy. At 3,000 copies it would be ₦300, showing fixed cost per unit falls as output rises."
+ },
+ {
+  "id": "LAG-FIN203-042",
+  "topic": "4. Cost Behaviour",
+  "question": "A telephone bill made up of a fixed monthly standing charge plus a charge for each call is an example of a:",
+  "options": {
+   "A": "Stepped cost",
+   "B": "Fixed cost",
+   "C": "Semi-variable cost",
+   "D": "Variable cost"
+  },
+  "answer": "C",
+  "explanation": "A semi-variable (mixed) cost has both a fixed element (the standing charge) and a variable element (usage)."
+ },
+ {
+  "id": "LAG-FIN203-043",
+  "topic": "4. Cost Behaviour",
+  "question": "A cost that is fixed over a range of activity, then jumps to a higher level when that range is exceeded, is a:",
+  "options": {
+   "A": "Semi-variable cost",
+   "B": "Sunk cost",
+   "C": "Variable cost",
+   "D": "Stepped cost"
+  },
+  "answer": "D",
+  "explanation": "A stepped (step-fixed) cost stays fixed over each range and jumps when the range is exceeded, giving a staircase graph. Hiring an extra supervisor for a new shift is an example."
+ },
+ {
+  "id": "LAG-FIN203-044",
+  "topic": "4. Cost Behaviour",
+  "question": "In the cost equation y = a + bx, the term 'b' represents:",
+  "options": {
+   "A": "Variable cost per unit",
+   "B": "Total cost",
+   "C": "Fixed cost",
+   "D": "Level of activity"
+  },
+  "answer": "A",
+  "explanation": "y is total cost, a is fixed cost (the intercept), b is variable cost per unit (the slope) and x is the level of activity."
+ },
+ {
+  "id": "LAG-FIN203-045",
+  "topic": "4. Cost Behaviour",
+  "question": "A service contract costs ₦40,000 a month plus ₦25 per batch. What is the cost per batch when 2,000 batches are made?",
+  "options": {
+   "A": "₦65",
+   "B": "₦45",
+   "C": "₦20",
+   "D": "₦25"
+  },
+  "answer": "B",
+  "explanation": "Total cost = 40,000 + (25 × 2,000) = ₦90,000. Cost per batch = 90,000 ÷ 2,000 = ₦45."
+ },
+ {
+  "id": "LAG-FIN203-046",
+  "topic": "4. Cost Behaviour",
+  "question": "One supervisor costing ₦300,000 a month can oversee up to 1,500 units. What is the supervision cost when output is 4,000 units?",
+  "options": {
+   "A": "₦800,000",
+   "B": "₦600,000",
+   "C": "₦900,000",
+   "D": "₦1,200,000"
+  },
+  "answer": "C",
+  "explanation": "4,000 units need 3 supervisors (each covers 1,500 units; 2 would cover only 3,000). Cost = 3 × 300,000 = ₦900,000. A stepped cost does not rise smoothly with output."
+ },
+ {
+  "id": "LAG-FIN203-047",
+  "topic": "4. Cost Behaviour",
+  "question": "In the high-low method, the two observations used are those with the:",
+  "options": {
+   "A": "Highest and lowest total costs",
+   "B": "First and last months",
+   "C": "Highest and lowest levels of activity",
+   "D": "Two most recent months"
+  },
+  "answer": "C",
+  "explanation": "The high-low method uses the highest and lowest levels of ACTIVITY, not the highest and lowest costs."
+ },
+ {
+  "id": "LAG-FIN203-048",
+  "topic": "4. Cost Behaviour",
+  "question": "Machine-hour data for four months: January 2,000 hours, ₦380,000; February 4,000 hours, ₦560,000; March 3,500 hours, ₦700,000; April 5,000 hours, ₦650,000. Using the high-low method, the variable cost per hour is:",
+  "options": {
+   "A": "₦90",
+   "B": "₦130",
+   "C": "₦100",
+   "D": "₦213.33"
+  },
+  "answer": "A",
+  "explanation": "Highest activity is April (5,000 h, ₦650,000); lowest is January (2,000 h, ₦380,000). b = (650,000 − 380,000) ÷ (5,000 − 2,000) = 270,000 ÷ 3,000 = ₦90 per hour. Using March because it has the highest cost would wrongly give ₦213.33."
+ },
+ {
+  "id": "LAG-FIN203-049",
+  "topic": "4. Cost Behaviour",
+  "question": "Machine-hour data for four months: January 2,000 hours, ₦380,000; February 4,000 hours, ₦560,000; March 3,500 hours, ₦700,000; April 5,000 hours, ₦650,000. Using the high-low method, the fixed cost is:",
+  "options": {
+   "A": "₦180,000",
+   "B": "₦450,000",
+   "C": "₦200,000",
+   "D": "₦380,000"
+  },
+  "answer": "C",
+  "explanation": "a = 650,000 − (90 × 5,000) = 650,000 − 450,000 = ₦200,000. Check: 380,000 − (90 × 2,000) = ₦200,000."
+ },
+ {
+  "id": "LAG-FIN203-050",
+  "topic": "4. Cost Behaviour",
+  "question": "Machine-hour data for four months: January 2,000 hours, ₦380,000; February 4,000 hours, ₦560,000; March 3,500 hours, ₦700,000; April 5,000 hours, ₦650,000. Using the high-low cost equation, the estimated cost at 4,500 hours is:",
+  "options": {
+   "A": "₦650,000",
+   "B": "₦605,000",
+   "C": "₦405,000",
+   "D": "₦585,000"
+  },
+  "answer": "B",
+  "explanation": "y = 200,000 + 90x. At 4,500 hours: 200,000 + (90 × 4,500) = 200,000 + 405,000 = ₦605,000."
+ },
+ {
+  "id": "LAG-FIN203-051",
+  "topic": "4. Cost Behaviour",
+  "question": "A main weakness of the high-low method is that it:",
+  "options": {
+   "A": "Can only be used for purely variable costs",
+   "B": "Uses only two observations, which may be unusual",
+   "C": "Ignores fixed costs when splitting costs",
+   "D": "Is too complex to use without a computer"
+  },
+  "answer": "B",
+  "explanation": "High-low is simple and quick but uses only two observations, which may be outliers, and ignores all the other data. Scattergraph and regression are more accurate."
+ },
+ {
+  "id": "LAG-FIN203-052",
+  "topic": "4. Cost Behaviour",
+  "question": "The range of activity within which the assumed cost behaviour holds is called the:",
+  "options": {
+   "A": "Budget period",
+   "B": "Relevant range",
+   "C": "Break-even range",
+   "D": "Margin of safety"
+  },
+  "answer": "B",
+  "explanation": "The relevant range is the activity range over which assumptions such as 'fixed costs stay fixed' hold. Outside it, costs may behave differently."
+ },
+ {
+  "id": "LAG-FIN203-053",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "The PROCESS of preparing a budget is called:",
+  "options": {
+   "A": "A forecast",
+   "B": "A master budget",
+   "C": "Budgetary control",
+   "D": "Budgeting"
+  },
+  "answer": "D",
+  "explanation": "Budgeting is the process; the budget is the product. Budgetary control goes further, comparing actual with budget and acting on the differences."
+ },
+ {
+  "id": "LAG-FIN203-054",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "CIMA's current, shorter definition of a budget is:",
+  "options": {
+   "A": "A quantitative expression of a plan for a defined period of time",
+   "B": "A prediction of what is likely to happen next year",
+   "C": "A record of last year's actual results and spending",
+   "D": "A written list of the firm's long-term goals and aims"
+  },
+  "answer": "A",
+  "explanation": "CIMA's current definition is 'a quantitative expression of a plan for a defined period of time'. A prediction of what is likely to happen is a forecast."
+ },
+ {
+  "id": "LAG-FIN203-055",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "The principal budget factor is usually sales demand. This means the budget normally prepared FIRST is the:",
+  "options": {
+   "A": "Master budget",
+   "B": "Production budget",
+   "C": "Sales budget",
+   "D": "Cash budget"
+  },
+  "answer": "C",
+  "explanation": "The principal (limiting) budget factor must be budgeted first. It is usually sales demand, so the sales budget comes first, followed by production, materials, labour and overheads, cash, and finally the master budget."
+ },
+ {
+  "id": "LAG-FIN203-056",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Budgeted sales are 24,000 units, desired closing inventory is 3,000 units and opening inventory is 2,000 units. The production budget is:",
+  "options": {
+   "A": "29,000 units",
+   "B": "25,000 units",
+   "C": "23,000 units",
+   "D": "24,000 units"
+  },
+  "answer": "B",
+  "explanation": "Production = sales + closing inventory − opening inventory = 24,000 + 3,000 − 2,000 = 25,000 units."
+ },
+ {
+  "id": "LAG-FIN203-057",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "The master budget contains:",
+  "options": {
+   "A": "The standard cost card for each product made",
+   "B": "Budgeted income statement, balance sheet and cash budget",
+   "C": "Last year's audited accounts and auditor's report",
+   "D": "Only the sales, production and labour budgets"
+  },
+  "answer": "B",
+  "explanation": "The master budget summarises all functional budgets and contains the budgeted income statement, the budgeted statement of financial position (balance sheet) and the cash budget."
+ },
+ {
+  "id": "LAG-FIN203-058",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "A budget in which every activity starts from nil and must be justified afresh each period is a:",
+  "options": {
+   "A": "Rolling budget",
+   "B": "Fixed budget",
+   "C": "Incremental budget",
+   "D": "Zero-based budget"
+  },
+  "answer": "D",
+  "explanation": "In zero-based budgeting every activity starts from zero and must be justified as if it were new. It cuts waste but is slow and costly."
+ },
+ {
+  "id": "LAG-FIN203-059",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "A budget kept up to date by adding a new month or quarter as each one ends is a:",
+  "options": {
+   "A": "Fixed budget",
+   "B": "Capital budget",
+   "C": "Rolling (continuous) budget",
+   "D": "Zero-based budget"
+  },
+  "answer": "C",
+  "explanation": "A rolling budget always covers, say, the next 12 months by adding a new period as each one ends. It suits unstable conditions such as high inflation."
+ },
+ {
+  "id": "LAG-FIN203-060",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "The main weakness of incremental budgeting is that it:",
+  "options": {
+   "A": "Cannot be used for one year",
+   "B": "Is very slow and costly",
+   "C": "Carries past waste and inefficiency forward",
+   "D": "Needs every cost to be justified from zero"
+  },
+  "answer": "C",
+  "explanation": "Incremental budgeting adjusts last period's figures up or down. It is quick and simple, but past waste is carried into the new budget."
+ },
+ {
+  "id": "LAG-FIN203-061",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Which item should NOT appear in a cash budget?",
+  "options": {
+   "A": "Cash collected from credit customers",
+   "B": "Purchase of a new machine paid for in cash",
+   "C": "Depreciation of machinery",
+   "D": "Wages paid in the month"
+  },
+  "answer": "C",
+  "explanation": "Depreciation is a non-cash item, so it never appears in a cash budget. Cash collections, wages paid and cash paid for assets all move cash."
+ },
+ {
+  "id": "LAG-FIN203-062",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Sales are ₦4,000,000 in March and ₦5,000,000 in April. 30% are cash sales; the rest are credit sales collected in the following month. What are April's cash receipts from sales?",
+  "options": {
+   "A": "₦4,300,000",
+   "B": "₦1,500,000",
+   "C": "₦4,700,000",
+   "D": "₦5,000,000"
+  },
+  "answer": "A",
+  "explanation": "April receipts = 30% of April sales (cash) + 70% of March sales (credit, collected a month later) = 1,500,000 + 2,800,000 = ₦4,300,000."
+ },
+ {
+  "id": "LAG-FIN203-063",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "A firm has an opening cash balance of ₦600,000, receipts of ₦4,300,000 and payments of ₦5,200,000 for the month. Its closing balance is:",
+  "options": {
+   "A": "A ₦300,000 surplus (cash to invest)",
+   "B": "A ₦900,000 shortfall (overdraft needed)",
+   "C": "A ₦900,000 surplus (cash to invest)",
+   "D": "A ₦300,000 shortfall (overdraft needed)"
+  },
+  "answer": "D",
+  "explanation": "Closing = opening + receipts − payments = 600,000 + 4,300,000 − 5,200,000 = −₦300,000. A negative balance shows a need for an overdraft or loan."
+ },
+ {
+  "id": "LAG-FIN203-064",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "A budget for 8,000 units has variable cost of ₦750 per unit and fixed cost of ₦2,000,000. Actual output is 9,000 units. The flexed budget total cost is:",
+  "options": {
+   "A": "₦8,750,000",
+   "B": "₦6,750,000",
+   "C": "₦8,000,000",
+   "D": "₦9,000,000"
+  },
+  "answer": "A",
+  "explanation": "Flex variable costs to actual output and leave fixed costs unchanged: (9,000 × 750) + 2,000,000 = 6,750,000 + 2,000,000 = ₦8,750,000."
+ },
+ {
+  "id": "LAG-FIN203-065",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Budgeted material cost is ₦500 per unit. Actual output was 9,000 units and actual material cost was ₦4,620,000. The material variance against the flexed budget is:",
+  "options": {
+   "A": "₦120,000 adverse",
+   "B": "₦620,000 favourable",
+   "C": "₦620,000 adverse",
+   "D": "₦120,000 favourable"
+  },
+  "answer": "A",
+  "explanation": "Flexed materials = 9,000 × 500 = ₦4,500,000. Actual ₦4,620,000 is ₦120,000 more, so the variance is ₦120,000 adverse. (₦620,000 compares with the fixed budget of 8,000 units, which mixes in the volume effect.)"
+ },
+ {
+  "id": "LAG-FIN203-066",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Under budgetary control, success is measured by comparing:",
+  "options": {
+   "A": "This year's results with last year's results",
+   "B": "Actual results with budgeted (planned) results",
+   "C": "The budget with the forecast",
+   "D": "The firm's results with a competitor's"
+  },
+  "answer": "B",
+  "explanation": "The yardstick is the budget: actual results are compared with budgeted results. Comparing with last year is not budgetary measurement, because last year may itself have been poor."
+ },
+ {
+  "id": "LAG-FIN203-067",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Which of the following is NOT an essential of effective budgeting?",
+  "options": {
+   "A": "Support of top management",
+   "B": "Realistic objectives",
+   "C": "Keeping budgets secret from departmental managers",
+   "D": "Participation of managers at all levels"
+  },
+  "answer": "C",
+  "explanation": "Effective budgeting needs top-management support, participation and teamwork, realistic objectives, a good reporting system and a budget committee. Managers must know their budgets, so secrecy defeats the purpose."
+ },
+ {
+  "id": "LAG-FIN203-068",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Why is a FLEXIBLE budget better than a fixed budget for control?",
+  "options": {
+   "A": "It strips out volume, so variances show price and efficiency",
+   "B": "It is cheaper and quicker to prepare and update",
+   "C": "It is prepared for one level of activity only",
+   "D": "It ignores fixed costs when comparing results"
+  },
+  "answer": "A",
+  "explanation": "A flexible budget restates costs and revenue at the actual activity level. Comparing with a fixed budget at a different volume is misleading because part of the difference is due only to volume."
+ },
+ {
+  "id": "LAG-FIN203-069",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "When a superior delegates authority to a subordinate:",
+  "options": {
+   "A": "Ultimate responsibility passes completely to the subordinate",
+   "B": "The subordinate becomes the superior's manager",
+   "C": "Ultimate responsibility (accountability) stays with the delegator",
+   "D": "Neither party is responsible"
+  },
+  "answer": "C",
+  "explanation": "Delegation passes authority to perform tasks. The subordinate becomes answerable to the superior, but ultimate responsibility stays with the delegator."
+ },
+ {
+  "id": "LAG-FIN203-070",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "In a centralised organisation, the chief executive officer sits at the:",
+  "options": {
+   "A": "Supervisory (lower) level",
+   "B": "Administrative (top) level",
+   "C": "Executive (middle) level",
+   "D": "Operative level"
+  },
+  "answer": "B",
+  "explanation": "The CEO and the board are at the administrative (top) level, which sets objectives and the strategic plan. Supervisors, foremen and team leads are the lower level."
+ },
+ {
+  "id": "LAG-FIN203-071",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "Which is a DISADVANTAGE of decentralisation?",
+  "options": {
+   "A": "Subordinates are motivated and developed",
+   "B": "Units may make decisions that hurt the whole firm",
+   "C": "Faster decisions made close to local markets",
+   "D": "Top executives are freed for strategy"
+  },
+  "answer": "B",
+  "explanation": "When decisions are delegated, a unit may act in its own interest against the firm's interest; coordination also becomes harder. The other options are advantages."
+ },
+ {
+  "id": "LAG-FIN203-072",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "Splitting an organisation into semi-autonomous divisions by product, region or market, each with its own manager, is called:",
+  "options": {
+   "A": "Responsibility accounting",
+   "B": "Centralisation",
+   "C": "Divisionalisation",
+   "D": "Delegation"
+  },
+  "answer": "C",
+  "explanation": "Divisionalisation creates semi-autonomous divisions, each manager deciding what, how and when to produce."
+ },
+ {
+  "id": "LAG-FIN203-073",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "The price charged when one division supplies goods or services to another division of the SAME organisation is the:",
+  "options": {
+   "A": "Standard cost",
+   "B": "Market price",
+   "C": "Transfer price",
+   "D": "Selling price"
+  },
+  "answer": "C",
+  "explanation": "A transfer price is the internal price between divisions of the same organisation. It is related to, but different from, cost allocation."
+ },
+ {
+  "id": "LAG-FIN203-074",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "Which of the following is NOT an objective of a good transfer price?",
+  "options": {
+   "A": "Goal congruence",
+   "B": "Raising group profit through the transfer itself",
+   "C": "Preserving divisional autonomy",
+   "D": "Fair performance evaluation of each division"
+  },
+  "answer": "B",
+  "explanation": "The objectives are performance evaluation, goal congruence and autonomy. A transfer moves profit between divisions but leaves group profit unchanged."
+ },
+ {
+  "id": "LAG-FIN203-075",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "Division X makes a part with a full cost of ₦6,000. The transfer price is set at full cost plus 25%. The transfer price is:",
+  "options": {
+   "A": "₦8,000",
+   "B": "₦6,250",
+   "C": "₦7,500",
+   "D": "₦1,500"
+  },
+  "answer": "C",
+  "explanation": "Full cost plus 25% = 6,000 × 1.25 = ₦7,500."
+ },
+ {
+  "id": "LAG-FIN203-076",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "When Division X transfers 1,000 units to Division Y at ₦7,500 each, what happens to GROUP profit?",
+  "options": {
+   "A": "It falls by ₦7,500,000",
+   "B": "It doubles",
+   "C": "It rises by ₦7,500,000",
+   "D": "It is unchanged"
+  },
+  "answer": "D",
+  "explanation": "X records revenue of ₦7,500,000 and Y records an equal cost. The transfer moves profit between divisions, but group profit is unchanged."
+ },
+ {
+  "id": "LAG-FIN203-077",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "Why is STANDARD cost preferred to ACTUAL cost as a cost-based transfer price?",
+  "options": {
+   "A": "Standard cost includes a fair profit mark-up",
+   "B": "Actual cost cannot be measured accurately",
+   "C": "Standard cost is always lower than actual",
+   "D": "Actual cost passes supplier inefficiency to the buyer"
+  },
+  "answer": "D",
+  "explanation": "If transfers are at actual cost, the supplying division's waste is simply charged to the buyer. Standard cost stops this."
+ },
+ {
+  "id": "LAG-FIN203-078",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A transfer pricing method in which the two divisional managers bargain over the price, respecting autonomy, is:",
+  "options": {
+   "A": "Negotiated pricing",
+   "B": "Cost-based pricing",
+   "C": "Market-based pricing",
+   "D": "Dual pricing"
+  },
+  "answer": "A",
+  "explanation": "Negotiated pricing lets the two managers bargain; it respects autonomy and encourages initiative. Dual pricing records different prices for supplier and buyer."
+ },
+ {
+  "id": "LAG-FIN203-079",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A division earns operating profit of ₦24,000,000 on capital employed of ₦160,000,000. Its ROI is:",
+  "options": {
+   "A": "15%",
+   "B": "12%",
+   "C": "24%",
+   "D": "6.67%"
+  },
+  "answer": "A",
+  "explanation": "ROI = profit ÷ capital employed × 100 = 24,000,000 ÷ 160,000,000 × 100 = 15%."
+ },
+ {
+  "id": "LAG-FIN203-080",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "The same division (profit ₦24,000,000, capital ₦160,000,000) has a required return of 12%. Its residual income is:",
+  "options": {
+   "A": "₦4,800,000",
+   "B": "₦2,880,000",
+   "C": "₦21,120,000",
+   "D": "₦19,200,000"
+  },
+  "answer": "A",
+  "explanation": "RI = profit − (capital × required rate) = 24,000,000 − (12% × 160,000,000) = 24,000,000 − 19,200,000 = ₦4,800,000."
+ },
+ {
+  "id": "LAG-FIN203-081",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A division has a profit margin of 8% and an asset turnover of 2.5 times. Its ROI is:",
+  "options": {
+   "A": "31.25%",
+   "B": "20%",
+   "C": "3.2%",
+   "D": "10.5%"
+  },
+  "answer": "B",
+  "explanation": "ROI = profit margin × asset turnover = 8% × 2.5 = 20%."
+ },
+ {
+  "id": "LAG-FIN203-082",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A division earns an ROI of 25%. A new project would earn 18%, while the firm's required return is 14%. If the manager is judged on ROI, the manager is likely to:",
+  "options": {
+   "A": "Accept, because ROI always encourages good projects",
+   "B": "Reject, because it would pull divisional ROI below 25%",
+   "C": "Accept, because 18% is above the 14% required return",
+   "D": "Be indifferent between accepting and rejecting"
+  },
+  "answer": "B",
+  "explanation": "Accepting an 18% project lowers the division's 25% ROI, so a manager judged on ROI tends to reject it, even though it beats the firm's 14% required return. Residual income avoids this goal incongruence, because the project's RI is positive."
+ },
+ {
+  "id": "LAG-FIN203-083",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A project costs ₦15,000,000 and brings in ₦4,000,000 a year evenly. Its payback period is:",
+  "options": {
+   "A": "3 years",
+   "B": "3.75 years",
+   "C": "4 years",
+   "D": "2.67 years"
+  },
+  "answer": "B",
+  "explanation": "Payback = outlay ÷ annual inflow = 15,000,000 ÷ 4,000,000 = 3.75 years (3 years 9 months)."
+ },
+ {
+  "id": "LAG-FIN203-084",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A project costs ₦8,000,000. Its cash inflows are ₦3,000,000, ₦2,500,000, ₦2,000,000 and ₦1,600,000 in Years 1 to 4. Its payback period is about:",
+  "options": {
+   "A": "3.31 years",
+   "B": "3.50 years",
+   "C": "4.00 years",
+   "D": "2.75 years"
+  },
+  "answer": "A",
+  "explanation": "Cumulative inflows: 3.0m, 5.5m, 7.5m after Year 3. Still unrecovered: 8.0m − 7.5m = 0.5m. Payback = 3 + 0.5 ÷ 1.6 = 3.3125 ≈ 3.31 years."
+ },
+ {
+  "id": "LAG-FIN203-085",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A ₦6,000,000 machine with no scrap value lasts 3 years and produces total cash inflows of ₦8,400,000. Using average investment, its accounting rate of return is about:",
+  "options": {
+   "A": "46.67%",
+   "B": "26.67%",
+   "C": "40.00%",
+   "D": "13.33%"
+  },
+  "answer": "B",
+  "explanation": "Average annual profit = (8,400,000 − 6,000,000) ÷ 3 = ₦800,000 (inflows less depreciation). Average investment = (6,000,000 + 0) ÷ 2 = ₦3,000,000. ARR = 800,000 ÷ 3,000,000 = 26.67%. (13.33% uses the initial investment instead.)"
+ },
+ {
+  "id": "LAG-FIN203-086",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A key weakness of the payback period is that it:",
+  "options": {
+   "A": "Ignores time value and cash flows after payback",
+   "B": "Favours long projects over short ones",
+   "C": "Uses accounting profit instead of cash",
+   "D": "Is hard to calculate and explain"
+  },
+  "answer": "A",
+  "explanation": "Payback is simple and stresses liquidity, but it ignores the time value of money, ignores cash flows after the payback point and says nothing about profitability."
+ },
+ {
+  "id": "LAG-FIN203-087",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "The balanced scorecard, which combines financial and non-financial measures linked to strategy, was introduced by:",
+  "options": {
+   "A": "Keynes and Hicks",
+   "B": "Modigliani and Miller",
+   "C": "Markowitz and Sharpe",
+   "D": "Kaplan and Norton"
+  },
+  "answer": "D",
+  "explanation": "Robert Kaplan and David Norton introduced the balanced scorecard in the Harvard Business Review, so managers would not chase short-term profit alone."
+ },
+ {
+  "id": "LAG-FIN203-088",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "In the balanced scorecard, measures such as training hours and staff turnover belong to which perspective?",
+  "options": {
+   "A": "Customer",
+   "B": "Learning and growth",
+   "C": "Financial",
+   "D": "Internal business process"
+  },
+  "answer": "B",
+  "explanation": "The learning and growth perspective asks whether the firm can continue to improve and create value; training hours, staff turnover and new products measure it."
+ },
+ {
+  "id": "LAG-FIN203-089",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "In the balanced scorecard, defect rate, machine downtime and cycle time belong to which perspective?",
+  "options": {
+   "A": "Learning and growth",
+   "B": "Customer",
+   "C": "Financial",
+   "D": "Internal business process"
+  },
+  "answer": "D",
+  "explanation": "The internal business process perspective asks 'what must we excel at?' and uses measures such as defect rate, downtime, waste and cycle time."
+ },
+ {
+  "id": "LAG-FIN203-090",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "The break-even point is the level of sales at which:",
+  "options": {
+   "A": "Contribution is zero",
+   "B": "Fixed costs are zero",
+   "C": "Total revenue equals total cost",
+   "D": "Total revenue equals total variable cost"
+  },
+  "answer": "C",
+  "explanation": "At the break-even point total revenue = total cost (fixed + variable). Equivalently, total contribution exactly equals fixed costs."
+ },
+ {
+  "id": "LAG-FIN203-091",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A product sells for ₦2,500, variable cost is ₦1,500 per unit and fixed costs are ₦6,000,000. The contribution per unit is:",
+  "options": {
+   "A": "₦4,000",
+   "B": "₦2,500",
+   "C": "₦1,500",
+   "D": "₦1,000"
+  },
+  "answer": "D",
+  "explanation": "Contribution per unit = selling price − variable cost per unit = 2,500 − 1,500 = ₦1,000."
+ },
+ {
+  "id": "LAG-FIN203-092",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A product sells for ₦2,500, variable cost is ₦1,500 per unit and fixed costs are ₦6,000,000. The break-even point in units is:",
+  "options": {
+   "A": "2,400 units",
+   "B": "6,000 units",
+   "C": "15,000 units",
+   "D": "4,000 units"
+  },
+  "answer": "B",
+  "explanation": "BEP = fixed costs ÷ contribution per unit = 6,000,000 ÷ 1,000 = 6,000 units. (2,400 wrongly divides by the price; 4,000 by the variable cost.)"
+ },
+ {
+  "id": "LAG-FIN203-093",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A product sells for ₦2,500, variable cost is ₦1,500 per unit and fixed costs are ₦6,000,000. The C/S (P/V) ratio is:",
+  "options": {
+   "A": "60%",
+   "B": "40%",
+   "C": "166.67%",
+   "D": "25%"
+  },
+  "answer": "B",
+  "explanation": "C/S ratio = contribution ÷ sales = 1,000 ÷ 2,500 = 0.40 = 40%. (60% is variable cost ÷ price.)"
+ },
+ {
+  "id": "LAG-FIN203-094",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A product sells for ₦2,500, variable cost is ₦1,500 per unit and fixed costs are ₦6,000,000. The break-even point in sales value is:",
+  "options": {
+   "A": "₦6,000,000",
+   "B": "₦9,000,000",
+   "C": "₦10,000,000",
+   "D": "₦15,000,000"
+  },
+  "answer": "D",
+  "explanation": "BEP value = fixed costs ÷ C/S ratio = 6,000,000 ÷ 0.40 = ₦15,000,000. Check: 6,000 units × ₦2,500 = ₦15,000,000."
+ },
+ {
+  "id": "LAG-FIN203-095",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A product sells for ₦2,500, variable cost is ₦1,500 per unit and fixed costs are ₦6,000,000. If budgeted sales are 8,000 units, the margin of safety as a percentage of budgeted sales is:",
+  "options": {
+   "A": "33.33%",
+   "B": "75%",
+   "C": "20%",
+   "D": "25%"
+  },
+  "answer": "D",
+  "explanation": "MOS = 8,000 − 6,000 = 2,000 units. MOS % = 2,000 ÷ 8,000 × 100 = 25%. (33.33% wrongly divides by the BEP.)"
+ },
+ {
+  "id": "LAG-FIN203-096",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A product sells for ₦2,500, variable cost is ₦1,500 per unit and fixed costs are ₦6,000,000. What profit is made at budgeted sales of 8,000 units?",
+  "options": {
+   "A": "₦5,000,000",
+   "B": "₦8,000,000",
+   "C": "₦2,000,000",
+   "D": "₦14,000,000"
+  },
+  "answer": "C",
+  "explanation": "Profit = total contribution − fixed costs = (8,000 × 1,000) − 6,000,000 = 8,000,000 − 6,000,000 = ₦2,000,000. Shortcut: MOS 2,000 × 1,000 = ₦2,000,000."
+ },
+ {
+  "id": "LAG-FIN203-097",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A product sells for ₦2,500, variable cost is ₦1,500 per unit and fixed costs are ₦6,000,000. How many units must be sold to earn a target profit of ₦3,000,000?",
+  "options": {
+   "A": "6,000 units",
+   "B": "9,000 units",
+   "C": "3,600 units",
+   "D": "3,000 units"
+  },
+  "answer": "B",
+  "explanation": "Units = (fixed costs + target profit) ÷ contribution per unit = (6,000,000 + 3,000,000) ÷ 1,000 = 9,000 units."
+ },
+ {
+  "id": "LAG-FIN203-098",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A product sells for ₦2,500, variable cost is ₦1,500 per unit and fixed costs are ₦6,000,000. The degree of operating leverage at 8,000 units is:",
+  "options": {
+   "A": "3",
+   "B": "1.33",
+   "C": "4",
+   "D": "0.25"
+  },
+  "answer": "C",
+  "explanation": "DOL = total contribution ÷ profit = 8,000,000 ÷ 2,000,000 = 4. A 10% rise in sales would raise profit by about 40%. (Also DOL = 1 ÷ MOS% = 1 ÷ 0.25 = 4.)"
+ },
+ {
+  "id": "LAG-FIN203-099",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A product sells for ₦2,500, variable cost is ₦1,500 per unit and fixed costs are ₦6,000,000. If the selling price is cut to ₦2,300, the new break-even point is:",
+  "options": {
+   "A": "6,000 units",
+   "B": "5,217 units",
+   "C": "4,000 units",
+   "D": "7,500 units"
+  },
+  "answer": "D",
+  "explanation": "New contribution = 2,300 − 1,500 = ₦800. BEP = 6,000,000 ÷ 800 = 7,500 units. A lower price raises the BEP."
+ },
+ {
+  "id": "LAG-FIN203-100",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A firm's sales volume rises from 14,000 to 16,000 units, with price, variable cost per unit and fixed costs unchanged. Its break-even point:",
+  "options": {
+   "A": "Rises",
+   "B": "Does not change",
+   "C": "Becomes zero",
+   "D": "Falls"
+  },
+  "answer": "B",
+  "explanation": "BEP = fixed costs ÷ (price − variable cost per unit). None of these changed, so the BEP stays the same; the margin of safety and profit rise instead."
+ },
+ {
+  "id": "LAG-FIN203-101",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "Which change would RAISE a firm's break-even point?",
+  "options": {
+   "A": "A rise in fixed costs",
+   "B": "A rise in selling price",
+   "C": "A fall in fixed costs",
+   "D": "A fall in variable cost per unit"
+  },
+  "answer": "A",
+  "explanation": "Higher fixed costs need more contribution to cover them, so the BEP rises. Higher price or lower variable cost raises contribution per unit and lowers the BEP."
+ },
+ {
+  "id": "LAG-FIN203-102",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "Sales are ₦80,000,000, variable costs ₦56,000,000 and fixed costs ₦18,000,000. The break-even sales value is:",
+  "options": {
+   "A": "₦54,000,000",
+   "B": "₦74,000,000",
+   "C": "₦60,000,000",
+   "D": "₦25,714,286"
+  },
+  "answer": "C",
+  "explanation": "C/S ratio = (80,000,000 − 56,000,000) ÷ 80,000,000 = 30%. BEP value = 18,000,000 ÷ 0.30 = ₦60,000,000. (₦25,714,286 wrongly uses 70%, the variable cost ratio.)"
+ },
+ {
+  "id": "LAG-FIN203-103",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "Fixed costs are ₦1,000,000 and contribution is ₦300 per unit. The break-even point, in whole units, is:",
+  "options": {
+   "A": "3,000 units",
+   "B": "3,333 units",
+   "C": "3,300 units",
+   "D": "3,334 units"
+  },
+  "answer": "D",
+  "explanation": "1,000,000 ÷ 300 = 3,333.33. Round UP to 3,334 units, because 3,333 units would leave a small loss."
+ },
+ {
+  "id": "LAG-FIN203-104",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "On a traditional break-even chart, the total cost line:",
+  "options": {
+   "A": "Starts at the origin, where output is zero",
+   "B": "Starts at the break-even point",
+   "C": "Is horizontal at the fixed cost level",
+   "D": "Starts at the fixed cost level on the y-axis"
+  },
+  "answer": "D",
+  "explanation": "At zero output total cost equals fixed costs, so the total cost line starts at the fixed cost level and rises at the variable cost per unit. The sales line starts at the origin."
+ },
+ {
+  "id": "LAG-FIN203-105",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "Which of the following is NOT an assumption of CVP analysis?",
+  "options": {
+   "A": "Units produced may differ greatly from units sold",
+   "B": "Variable cost per unit is constant",
+   "C": "Selling price per unit is constant",
+   "D": "Costs can be split into fixed and variable elements"
+  },
+  "answer": "A",
+  "explanation": "CVP assumes units produced equal units sold (no change in inventory). The other options are standard CVP assumptions."
+ },
+ {
+  "id": "LAG-FIN203-106",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A product with a HIGHER C/S ratio than another, with the same fixed costs, will:",
+  "options": {
+   "A": "Break even at a lower sales value",
+   "B": "Never break even",
+   "C": "Have the same break-even sales value",
+   "D": "Break even at a higher sales value"
+  },
+  "answer": "A",
+  "explanation": "BEP value = fixed costs ÷ C/S ratio. A higher C/S ratio means each naira of sales covers fixed costs faster, so break-even comes sooner."
+ },
+ {
+  "id": "LAG-FIN203-107",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "Cost-benefit analysis is best described as:",
+  "options": {
+   "A": "A method of splitting semi-variable costs",
+   "B": "A comparison of actual cost with standard cost",
+   "C": "A record of past costs for stock valuation",
+   "D": "Comparing a decision's expected costs and benefits"
+  },
+  "answer": "D",
+  "explanation": "CBA identifies, values and compares the expected costs and benefits of a decision or project, to judge viability and choose between alternatives. It is done before money is committed."
+ },
+ {
+  "id": "LAG-FIN203-108",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "A firm has already paid ₦800,000 for a feasibility study on a new project. In the cost-benefit analysis, this amount should be:",
+  "options": {
+   "A": "Excluded, because it is a sunk cost",
+   "B": "Doubled to allow for risk",
+   "C": "Included as a benefit",
+   "D": "Included as a cost"
+  },
+  "answer": "A",
+  "explanation": "Money already spent and unrecoverable is a sunk cost. It is the same whatever is decided, so it is left out."
+ },
+ {
+  "id": "LAG-FIN203-109",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "A firm will use its empty warehouse, which it could otherwise rent out for ₦2,500,000 a year, for a new project. The ₦2,500,000 is:",
+  "options": {
+   "A": "An intangible benefit of the project",
+   "B": "A sunk cost to be ignored in the decision",
+   "C": "An opportunity cost to include in the project",
+   "D": "A direct benefit of the project"
+  },
+  "answer": "C",
+  "explanation": "The rent given up is the benefit lost from the next-best use of the warehouse, which is an opportunity cost. It should be included."
+ },
+ {
+  "id": "LAG-FIN203-110",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "Which of these is an INTANGIBLE benefit?",
+  "options": {
+   "A": "Scrap value of equipment",
+   "B": "Extra sales revenue",
+   "C": "Cost savings on diesel",
+   "D": "Improved brand image"
+  },
+  "answer": "D",
+  "explanation": "Intangible items are real but hard to measure in money, such as brand image, customer satisfaction or a cleaner environment. The others can be measured readily in naira."
+ },
+ {
+  "id": "LAG-FIN203-111",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "What is the present value of ₦2,000,000 receivable in 3 years if the discount rate is 10%?",
+  "options": {
+   "A": "₦1,502,630",
+   "B": "₦1,818,182",
+   "C": "₦2,662,000",
+   "D": "₦1,400,000"
+  },
+  "answer": "A",
+  "explanation": "PV = 2,000,000 ÷ (1.10)³ = 2,000,000 ÷ 1.331 = ₦1,502,630. (₦2,662,000 is the future value of ₦2,000,000; ₦1,818,182 discounts for one year only.)"
+ },
+ {
+  "id": "LAG-FIN203-112",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "Other things being equal, a HIGHER discount rate gives:",
+  "options": {
+   "A": "A higher present value",
+   "B": "A lower present value",
+   "C": "The same present value",
+   "D": "A negative present value"
+  },
+  "answer": "B",
+  "explanation": "PV = future amount ÷ (1 + r)ⁿ. A larger r makes the divisor bigger, so the present value is lower. A later receipt also has a lower PV."
+ },
+ {
+  "id": "LAG-FIN203-113",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "A project costs ₦12,000,000 now and gives benefits of ₦5,000,000 a year for 4 years. Using a 10% annuity factor of 3.169, its NPV is:",
+  "options": {
+   "A": "₦3,169,000",
+   "B": "₦3,845,000",
+   "C": "₦15,845,000",
+   "D": "₦8,000,000"
+  },
+  "answer": "B",
+  "explanation": "PV of benefits = 5,000,000 × 3.169 = ₦15,845,000. NPV = 15,845,000 − 12,000,000 = ₦3,845,000. (₦8,000,000 is the undiscounted net benefit, which ignores timing.)"
+ },
+ {
+  "id": "LAG-FIN203-114",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "For the same project (PV of benefits ₦15,845,000, cost ₦12,000,000), the benefit-cost ratio is about:",
+  "options": {
+   "A": "0.76",
+   "B": "1.67",
+   "C": "1.32",
+   "D": "3.17"
+  },
+  "answer": "C",
+  "explanation": "BCR = PV of benefits ÷ PV of costs = 15,845,000 ÷ 12,000,000 = 1.32. Each ₦1 of cost brings about ₦1.32 of benefit, so accept (BCR > 1)."
+ },
+ {
+  "id": "LAG-FIN203-115",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "A project has an NPV of −₦200,000. Its benefit-cost ratio must be:",
+  "options": {
+   "A": "Greater than 1",
+   "B": "Impossible to tell",
+   "C": "Exactly 1",
+   "D": "Less than 1"
+  },
+  "answer": "D",
+  "explanation": "For the same project, BCR > 1 exactly when NPV > 0. A negative NPV means PV of benefits is below PV of costs, so the BCR is below 1."
+ },
+ {
+  "id": "LAG-FIN203-116",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "In CBA, the step that checks how the result changes if key estimates (discount rate, sales, costs) change is:",
+  "options": {
+   "A": "Identifying costs",
+   "B": "Discounting",
+   "C": "Defining alternatives",
+   "D": "Sensitivity analysis"
+  },
+  "answer": "D",
+  "explanation": "Sensitivity analysis tests how robust the answer is. If NPV turns negative when benefits fall only slightly, the project is risky."
+ },
+ {
+  "id": "LAG-FIN203-117",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "Which of these is a LIMITATION of cost-benefit analysis?",
+  "options": {
+   "A": "It allows for the time value of money",
+   "B": "It forces all costs and benefits to be listed",
+   "C": "It makes decisions easier to justify to lenders",
+   "D": "The result depends heavily on the discount rate chosen"
+  },
+  "answer": "D",
+  "explanation": "Different analysts may pick different discount rates, which can change the decision. Other limitations include valuing intangibles, uncertainty and bias. The other options are advantages."
+ },
+ {
+  "id": "LAG-FIN203-118",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "A CBA for a public road that also counts effects on the wider public, such as travel time, pollution and jobs, is called:",
+  "options": {
+   "A": "Break-even analysis",
+   "B": "Social cost-benefit analysis",
+   "C": "Variance analysis",
+   "D": "Marginal costing"
+  },
+  "answer": "B",
+  "explanation": "Public projects and policies are often appraised with social CBA, which counts effects on the wider public as well as financial flows."
+ },
+ {
+  "id": "LAG-FIN203-119",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "Goodluck Plc has been offered ₦350,000 in 6 years' time. If the firm can earn 10% on its money, what is the offer worth today?",
+  "options": {
+   "A": "₦217,322",
+   "B": "₦177,566",
+   "C": "₦620,046",
+   "D": "₦197,566"
+  },
+  "answer": "D",
+  "explanation": "PV = 350,000 ÷ (1.10)⁶ = 350,000 ÷ 1.771561 = ₦197,566. (₦620,046 is the future value of ₦350,000 compounded for 6 years.)"
+ },
+ {
+  "id": "LAG-FIN203-120",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "What is the present value of ₦290,000 received in 5 years' time if the money could earn 15% a year?",
+  "options": {
+   "A": "₦145,153",
+   "B": "₦144,153",
+   "C": "₦144,181",
+   "D": "₦583,294"
+  },
+  "answer": "C",
+  "explanation": "PV = 290,000 ÷ (1.15)⁵ = 290,000 ÷ 2.011357 = ₦144,181. (₦583,294 is the future value, not the present value.)"
+ },
+ {
+  "id": "LAG-FIN203-121",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "What is the present value of ₦400,000 received in 5 years' time if the money could earn 15% a year?",
+  "options": {
+   "A": "₦197,153",
+   "B": "₦193,149",
+   "C": "₦198,871",
+   "D": "₦198,153"
+  },
+  "answer": "C",
+  "explanation": "PV = 400,000 ÷ (1.15)⁵ = 400,000 ÷ 2.011357 = ₦198,871."
+ },
+ {
+  "id": "LAG-FIN203-122",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "A project costs ₦53,500 and is expected to bring net cash inflows of ₦11,500 a year for 6 years. If the cost of capital is 5%, the project's NPV is:",
+  "options": {
+   "A": "₦78,221.46",
+   "B": "₦15,500.00",
+   "C": "₦4,870.46",
+   "D": "₦58,370.46"
+  },
+  "answer": "C",
+  "explanation": "The factor for ₦1 a year for 6 years at 5% (the sum of the six discount factors) is 5.075692 (about 5.0757). PV of inflows = 11,500 × 5.075692 = ₦58,370.46. NPV = 58,370.46 − 53,500 = ₦4,870.46. (₦58,370.46 is the PV of inflows before deducting the cost; ₦15,500 is the undiscounted net benefit.)"
+ },
+ {
+  "id": "LAG-FIN203-123",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "A firm will receive ₦250,000 at the end of each year for 4 years. At a discount rate of 10%, what is the present worth of these receipts?",
+  "options": {
+   "A": "₦792,466.36",
+   "B": "₦683,013.46",
+   "C": "₦909,090.91",
+   "D": "₦1,000,000.00"
+  },
+  "answer": "A",
+  "explanation": "Sum the discount factors for Years 1 to 4 at 10%: 3.169865 (about 3.170). PV = 250,000 × 3.169865 = ₦792,466.36. (₦1,000,000 ignores discounting.)"
+ },
+ {
+  "id": "LAG-FIN203-124",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "You will receive ₦50 at the end of each year for the next ten years. If the appropriate discount rate is 5.5%, how much should you pay for this stream today?",
+  "options": {
+   "A": "₦259.82",
+   "B": "₦376.88",
+   "C": "₦338.99",
+   "D": "₦299.02"
+  },
+  "answer": "B",
+  "explanation": "The sum of the ten discount factors at 5.5% is 7.5376. PV = 50 × 7.5376 = ₦376.88. Paying more than this would give a negative NPV."
+ },
+ {
+  "id": "LAG-FIN203-125",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "A predetermined cost of one unit of product, worked out in advance for specified working conditions, is a:",
+  "options": {
+   "A": "Prime cost",
+   "B": "Sunk cost",
+   "C": "Marginal cost",
+   "D": "Standard cost"
+  },
+  "answer": "D",
+  "explanation": "A standard cost is what a unit SHOULD cost under specified conditions. Standard costing compares it with actual cost and analyses the variances."
+ },
+ {
+  "id": "LAG-FIN203-126",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "A standard that allows for normal losses, waste and machine downtime, and is challenging but reachable, is a(n):",
+  "options": {
+   "A": "Attainable standard",
+   "B": "Ideal standard",
+   "C": "Current standard",
+   "D": "Basic standard"
+  },
+  "answer": "A",
+  "explanation": "An attainable (expected) standard allows for normal losses and is achievable with efficient work. It motivates and is the type most widely used for control."
+ },
+ {
+  "id": "LAG-FIN203-127",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Which type of standard makes no allowance for waste, idle time or breakdowns and therefore tends to demotivate staff?",
+  "options": {
+   "A": "Current standard",
+   "B": "Basic standard",
+   "C": "Attainable standard",
+   "D": "Ideal standard"
+  },
+  "answer": "D",
+  "explanation": "An ideal (perfect) standard is achievable only under the most favourable conditions, so it almost always gives adverse variances and tends to demotivate."
+ },
+ {
+  "id": "LAG-FIN203-128",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "A standard that is left unchanged over a long period, mainly to show trends, is a:",
+  "options": {
+   "A": "Attainable standard",
+   "B": "Ideal standard",
+   "C": "Current standard",
+   "D": "Basic standard"
+  },
+  "answer": "D",
+  "explanation": "A basic standard is kept unchanged over a long period, like an index base year, so trends can be seen. It soon goes out of date for day-to-day control."
+ },
+ {
+  "id": "LAG-FIN203-129",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Standard per unit: 5 kg of material at ₦300 per kg and 3 labour hours at ₦1,000 per hour. Actual output: 2,000 units, using 10,400 kg of material costing ₦2,912,000 and 5,800 labour hours paid ₦6,090,000. The material price variance is:",
+  "options": {
+   "A": "₦200,000 favourable",
+   "B": "₦120,000 adverse",
+   "C": "₦208,000 favourable",
+   "D": "₦88,000 favourable"
+  },
+  "answer": "C",
+  "explanation": "AP = 2,912,000 ÷ 10,400 = ₦280. Price variance = (SP − AP) × AQ = (300 − 280) × 10,400 = ₦208,000 F. (₦200,000 wrongly uses the standard quantity.)"
+ },
+ {
+  "id": "LAG-FIN203-130",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Standard per unit: 5 kg of material at ₦300 per kg and 3 labour hours at ₦1,000 per hour. Actual output: 2,000 units, using 10,400 kg of material costing ₦2,912,000 and 5,800 labour hours paid ₦6,090,000. The material usage variance is:",
+  "options": {
+   "A": "₦112,000 adverse",
+   "B": "₦120,000 favourable",
+   "C": "₦208,000 favourable",
+   "D": "₦120,000 adverse"
+  },
+  "answer": "D",
+  "explanation": "SQ = 2,000 × 5 = 10,000 kg. Usage variance = (SQ − AQ) × SP = (10,000 − 10,400) × 300 = −₦120,000, i.e. ₦120,000 A. (₦112,000 wrongly uses the actual price.)"
+ },
+ {
+  "id": "LAG-FIN203-131",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Standard per unit: 5 kg of material at ₦300 per kg and 3 labour hours at ₦1,000 per hour. Actual output: 2,000 units, using 10,400 kg of material costing ₦2,912,000 and 5,800 labour hours paid ₦6,090,000. The total material cost variance is:",
+  "options": {
+   "A": "₦88,000 favourable",
+   "B": "₦120,000 adverse",
+   "C": "₦328,000 favourable",
+   "D": "₦88,000 adverse"
+  },
+  "answer": "A",
+  "explanation": "Standard cost of actual output = 10,000 × 300 = ₦3,000,000. Actual = ₦2,912,000. Variance = ₦88,000 F. Check: 208,000 F − 120,000 A = 88,000 F."
+ },
+ {
+  "id": "LAG-FIN203-132",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Standard per unit: 5 kg of material at ₦300 per kg and 3 labour hours at ₦1,000 per hour. Actual output: 2,000 units, using 10,400 kg of material costing ₦2,912,000 and 5,800 labour hours paid ₦6,090,000. The labour rate variance is:",
+  "options": {
+   "A": "₦300,000 adverse",
+   "B": "₦90,000 adverse",
+   "C": "₦290,000 adverse",
+   "D": "₦290,000 favourable"
+  },
+  "answer": "C",
+  "explanation": "AR = 6,090,000 ÷ 5,800 = ₦1,050. Rate variance = (SR − AR) × AH = (1,000 − 1,050) × 5,800 = −₦290,000, i.e. ₦290,000 A. (₦300,000 wrongly uses standard hours.)"
+ },
+ {
+  "id": "LAG-FIN203-133",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Standard per unit: 5 kg of material at ₦300 per kg and 3 labour hours at ₦1,000 per hour. Actual output: 2,000 units, using 10,400 kg of material costing ₦2,912,000 and 5,800 labour hours paid ₦6,090,000. The labour efficiency variance is:",
+  "options": {
+   "A": "₦200,000 favourable",
+   "B": "₦90,000 adverse",
+   "C": "₦200,000 adverse",
+   "D": "₦210,000 favourable"
+  },
+  "answer": "A",
+  "explanation": "SH = 2,000 × 3 = 6,000 hours. Efficiency variance = (SH − AH) × SR = (6,000 − 5,800) × 1,000 = ₦200,000 F. Check: 290,000 A − 200,000 F = 90,000 A total labour variance."
+ },
+ {
+  "id": "LAG-FIN203-134",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Variable overhead is absorbed at ₦200 per labour hour. 5,800 hours were worked, standard hours for actual output were 6,000, and actual variable overhead was ₦1,200,000. The variable overhead expenditure variance is:",
+  "options": {
+   "A": "₦40,000 adverse",
+   "B": "₦0",
+   "C": "₦1,160,000 adverse",
+   "D": "₦40,000 favourable"
+  },
+  "answer": "A",
+  "explanation": "Allowed for hours worked = 5,800 × 200 = ₦1,160,000. Actual ₦1,200,000 is ₦40,000 more, so ₦40,000 A. (The efficiency variance is (6,000 − 5,800) × 200 = ₦40,000 F, so the total is nil.)"
+ },
+ {
+  "id": "LAG-FIN203-135",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Budgeted fixed overhead is ₦4,200,000 for a budgeted output of 2,100 units. Actual fixed overhead was ₦4,300,000 and actual output was 2,000 units. The fixed overhead volume variance (absorption costing) is:",
+  "options": {
+   "A": "₦200,000 favourable",
+   "B": "₦300,000 adverse",
+   "C": "₦200,000 adverse",
+   "D": "₦100,000 adverse"
+  },
+  "answer": "C",
+  "explanation": "Fixed overhead per unit = 4,200,000 ÷ 2,100 = ₦2,000. Volume variance = (actual − budgeted output) × 2,000 = (2,000 − 2,100) × 2,000 = −₦200,000, i.e. ₦200,000 A. (₦100,000 A is the expenditure variance: 4,200,000 − 4,300,000.)"
+ },
+ {
+  "id": "LAG-FIN203-136",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Under marginal costing, which fixed overhead variance arises?",
+  "options": {
+   "A": "Expenditure variance only",
+   "B": "No fixed overhead variance",
+   "C": "Both expenditure and volume variances",
+   "D": "Volume variance only"
+  },
+  "answer": "A",
+  "explanation": "Under marginal costing fixed overheads are not absorbed into units, so only the fixed overhead expenditure variance (budget − actual) arises."
+ },
+ {
+  "id": "LAG-FIN203-137",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Who is usually responsible for the material PRICE variance?",
+  "options": {
+   "A": "Personnel (HR) manager",
+   "B": "Sales manager",
+   "C": "Production manager",
+   "D": "Purchasing manager"
+  },
+  "answer": "D",
+  "explanation": "The purchasing manager buys the materials, so price variances are usually traced there. Usage variances are usually the production manager's responsibility."
+ },
+ {
+  "id": "LAG-FIN203-138",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "A favourable material price variance together with an adverse material usage variance most likely suggests that:",
+  "options": {
+   "A": "Cheaper, poorer material was bought and more was wasted",
+   "B": "Workers were paid more per hour than budgeted",
+   "C": "The budget was prepared too early in the year",
+   "D": "Better-quality material was bought at a higher price"
+  },
+  "answer": "A",
+  "explanation": "Cheaper material gives a favourable price variance, but if it is of lower quality, more is wasted, giving an adverse usage variance. Variances are interdependent, so read them together."
+ },
+ {
+  "id": "LAG-FIN203-139",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Under the sign convention Variance = Standard − Actual, a NEGATIVE result for a cost variance means it is:",
+  "options": {
+   "A": "Adverse, because actual cost is above standard",
+   "B": "Favourable, because actual cost is below standard",
+   "C": "Neither favourable nor adverse",
+   "D": "Favourable, because actual output is higher"
+  },
+  "answer": "A",
+  "explanation": "Standard − Actual is negative when actual cost exceeds standard, which lowers profit, so the variance is adverse. A positive result is favourable."
+ },
+ {
+  "id": "LAG-FIN203-140",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Investigating only significant variances, such as those above a set percentage, is known as:",
+  "options": {
+   "A": "Management by exception",
+   "B": "Zero-based budgeting",
+   "C": "Sensitivity analysis",
+   "D": "Goal congruence"
+  },
+  "answer": "A",
+  "explanation": "Management by exception focuses attention on significant variances, and only where the cost of investigating is less than the expected benefit."
+ }
+]

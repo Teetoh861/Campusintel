@@ -13,6 +13,7 @@ const { overviewRevisions } = require('../overview-revisions.cjs')
 const { buildImports } = require('../official-banks.cjs')
 const { GUIDE_ACTOR, IMPORTS_MIGRATION, assessmentLines, coursesModule, guideDocument, guidePlan, guidePlans, migrationSql, readGuide } = require('../study-guides.cjs')
 const { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING } = require('./imports.cjs')
+const { GUIDE_UPDATE_MIGRATION } = require('./updates.cjs')
 
 const manifest = buildManifest()
 // The 19 guides the owner content rule was written against (`guides`), and the nine imported after it (`laterGuides`),
@@ -272,19 +273,22 @@ test('each import is its own migration, after the newest on origin, in statement
   }
   const names = fs.readdirSync(directory).filter(name => /_study_guide_/.test(name)).sort()
   assert.deepEqual(names, ['20261112110000_study_guide_notes.sql', '20261112120000_study_guide_gst111.sql', IMPORTS_MIGRATION,
-    ...later.map(plan => plan.migration), ...GUIDE_COPIES.map(entry => entry.migration), ...laterGuides.map(plan => plan.migration)],
+    ...later.map(plan => plan.migration), ...[...GUIDE_COPIES.map(entry => entry.migration), ...laterGuides.map(plan => plan.migration),
+      GUIDE_UPDATE_MIGRATION].sort()],
   'no other study guide migration exists')
   assert.deepEqual(GUIDE_IMPORTS.map(entry => entry.migration), [...guides, ...laterGuides].map(plan => plan.migration))
 })
 
-test('the copies: BUA203 and LAG-BUA210 publish the LAG-ACS209 and LAG-ACS213 notes exactly, on their own courses', () => {
+test('the copies: BUA203, LAG-BUA210, FIN-CM101 and ACS213 publish their sources\' notes exactly, on their own courses', () => {
   const { uuidV5 } = require('../source-manifest.cjs')
   const { OWNER_RULE_MIGRATION } = require('../owner-rule.cjs')
   const { guideCopyPlans } = require('../study-guides.cjs')
-  const { copies } = buildImports(manifest)
+  const built = buildImports(manifest)
+  const copies = [...built.copies, ...built.later.filter(plan => plan.copyOf)]
   const plans = guideCopyPlans(guides, copies, manifest)
-  assert.deepEqual(plans.map(plan => [plan.code, plan.copyOf, plan.slug, plan.notes.length]),
-    [['BUA203', 'LAG-ACS209', 'business-statistics', 8], ['LAG-BUA210', 'LAG-ACS213', 'business-mathematics', 10]])
+  assert.deepEqual(plans.map(plan => [plan.code, plan.copyOf, plan.slug, plan.notes.length, plan.newCourse ?? false]),
+    [['BUA203', 'LAG-ACS209', 'business-statistics', 8, false], ['LAG-BUA210', 'LAG-ACS213', 'business-mathematics', 10, false],
+      ['FIN-CM101', 'FIN101', 'introduction-finance-fin-cm101', 7, true], ['ACS213', 'LAG-ACS213', 'mathematics-business-acs213', 10, true]])
   for (const plan of plans) {
     const source = guide(plan.copyOf)
     // Each note is its source's, in the same place, but for the link to the source's theory question, which the owner
@@ -310,6 +314,7 @@ test('Ready Materials batch 2: nine guides after the owner content rule, on the 
   const { OWNER_RULE_MIGRATION } = require('../owner-rule.cjs')
   const { OVERVIEW_TEXT } = require('../study-guides.cjs')
   const directory = path.join(root, 'supabase/migrations')
+  const laterGuides = require('../layers.cjs').contentLayers(manifest).laterGuides.filter(plan => plan.migration < '20261129102000')
   assert.deepEqual(laterGuides.map(plan => [plan.code, plan.slug, plan.notes.length]), [
     ['ACC-CM203', 'corporate-governance-accounting-ethics', 8], ['ACS207', 'economics-insurance', 8], ['INS-CM201', 'law-tort', 8],
     ['INS-CM203', 'life-assurance', 10], ['INS-CM205', 'insurance-broking', 6], ['LAG-EHR111', 'labour-history', 6],
@@ -320,7 +325,8 @@ test('Ready Materials batch 2: nine guides after the owner content rule, on the 
     const bank = later.find(entry => entry.code === plan.code)
     // Its bank created the course, and it follows the rule, the copies and its bank.
     assert.ok(bank.shell && bank.courseId === plan.courseId && !plan.created, `${plan.code}: on the course its bank created`)
-    assert.ok(plan.migration > OWNER_RULE_MIGRATION && plan.migration > copies.at(-1) && plan.migration > bank.migration, plan.code)
+    assert.ok(plan.migration > OWNER_RULE_MIGRATION && plan.migration > copies.filter(name => name < '20261129').at(-1)
+      && plan.migration > bank.migration, plan.code)
     // No theory question and no theory link, though the source has a theory section in every topic.
     assert.deepEqual(plan.theory, [], plan.code)
     assert.ok(readGuide(plan.code).topics.every(topic => topic.theory), `${plan.code}: its source still has its theory sections`)
@@ -362,4 +368,95 @@ test('ENT211: its seven guide topics open the nine topics of its new bank, topic
     const { practice, ...rest } = note.payload
     assert.deepEqual(rest, Object.fromEntries(Object.entries(notes[index].payload).filter(([key]) => key !== 'practice')))
   }
+})
+
+test('Ready Materials batch 3 (28 Nov 2026) and INS305 (29 Nov): 26 guides after the owner content rule, each on its course\'s bank', () => {
+  const { OWNER_RULE_MIGRATION } = require('../owner-rule.cjs')
+  const { OVERVIEW_TEXT } = require('../study-guides.cjs')
+  const directory = path.join(root, 'supabase/migrations')
+  const batch = laterGuides.filter(plan => plan.migration > '20261129102000')
+  assert.deepEqual(batch.map(plan => [plan.code, plan.notes.length]), [['AMS103', 10], ['ECO205', 13], ['EHR101', 10],
+    ['EHR201', 11], ['EHR203', 11], ['EHR205', 11], ['EHR207', 10], ['FIN-CM215', 9], ['FIN-CM217', 10], ['INS101', 11],
+    ['LAG-EHR210', 11], ['LAG-FIN203', 9], ['PRM101', 10], ['PRM201', 12], ['PRM203', 11], ['PRM205', 12], ['PRM207', 9],
+    ['PUL-CM201', 8], ['TAX-CM211', 11], ['TAX-CM212', 11], ['TAX-CM213', 12], ['SOC101', 7], ['LAG-EHR121', 10],
+    ['INS301', 12], ['INS303', 12], ['INS305', 12]])
+  for (const plan of batch) {
+    // On the course a bank created, before the rule (AMS103, INS101, SOC101) or in this batch; no theory, a new overview
+    // whose text is the guide's line about the exam; the migration is what the generator writes.
+    const bank = banks.find(entry => entry.code === plan.code && !entry.copyOf)
+    assert.ok(bank.shell && bank.courseId === plan.courseId && !plan.created && plan.migration > bank.migration, plan.code)
+    assert.ok(plan.migration > OWNER_RULE_MIGRATION && plan.theory.length === 0 && plan.notes.every(note => !('theory' in note.payload)))
+    assert.equal(plan.overview.create, true, plan.code)
+    assert.equal(plan.overview.after.body, OVERVIEW_TEXT[plan.code], plan.code)
+    assert.deepEqual(plan.overview.after.assessment,
+      assessmentLines(plan.code, readGuide(plan.code).cover.assessment).filter(line => line !== OVERVIEW_TEXT[plan.code]), plan.code)
+    assert.equal(fs.readFileSync(path.join(directory, plan.migration), 'utf8'), migrationSql(plan), plan.migration)
+  }
+  // Each topic opens its bank's topic of the same number: by name, or (ECO205, LAG-EHR210) the bank's shorter name.
+  for (const code of ['EHR101', 'EHR201', 'EHR203', 'EHR205', 'EHR207', 'FIN-CM215', 'FIN-CM217', 'LAG-FIN203', 'PRM101', 'PRM201',
+    'PRM203', 'PRM205', 'PRM207', 'PUL-CM201', 'TAX-CM211', 'TAX-CM212', 'TAX-CM213', 'LAG-EHR121', 'INS301', 'INS303', 'INS305']) {
+    assert.deepEqual(buttons(code), guide(code).notes.map(note => note.payload.title), code)
+    assert.deepEqual(bankTopics(code), buttons(code), code)
+  }
+  for (const code of ['ECO205', 'LAG-EHR210']) assert.deepEqual(buttons(code), bankTopics(code), code)
+  // AMS103, INS101 and SOC101 open their larger live banks, which the owner keeps for now (28 Nov 2026); AMS103's topic 10
+  // has no bank topic, INS101's topic 5 opens two and its topics 8 and 9 share one.
+  assert.deepEqual(buttons('AMS103'), [...bankTopics('AMS103'), []])
+  assert.deepEqual(buttons('INS101'), ['Concept of risk and insurance', 'Scope and functions of insurance',
+    'Historical development of insurance', 'Fire and marine insurance', ['Motor insurance', 'Life assurance'],
+    'Liability and accident insurance', 'Group, social and pension insurance', ['Insurance contract and its principles'],
+    ['Insurance contract and its principles'], 'Insurance company organisation and operation',
+    'Insurance regulation and legislation in Nigeria'])
+  // SOC101's 14 bank topics are lessons of its 7 guide topics; no lesson covers the bank's last topic.
+  assert.deepEqual(buttons('SOC101'), [['Definition and scope of sociology', 'Emergence of sociology and founding fathers',
+    'Sociology and other social sciences'], ['Status, role, society and culture', 'Culture contact, norms and values',
+    'Introduction to sociological theories'], ['Social structure, institutions and groups',
+    'Stratification, inequality, power and mobility'], 'Socialization and human behaviour', 'Research methods in sociology',
+    'Social institutions and social change', ['Globalization and its impacts', 'Inequality, social justice, identity and diversity']])
+  assert.deepEqual(bankTopics('SOC101').filter(topic => !buttons('SOC101').flat().includes(topic)),
+    ['Understanding and managing social relationships'])
+})
+
+test('ENT211\'s bank revision: guide topics 2, 4, 5 and 7 each open the one topic of the same number, at revision three', () => {
+  const { jsonbMd5 } = require('../owner-rule.cjs')
+  const revision = later.find(plan => plan.revises && plan.code === 'ENT211')
+  const replacement = later.find(plan => plan.replaces)
+  const { relink } = revision
+  assert.equal(relink.from, 2)
+  assert.equal(relink.earlier, replacement)
+  assert.deepEqual(relink.notes.map(note => note.position), [2, 4, 5, 7], 'topics 1, 3 and 6 keep their buttons')
+  const byId = new Map(replacement.relink.notes.map(note => [note.itemId, note]))
+  for (const note of relink.notes) {
+    assert.equal(note.md5, jsonbMd5(byId.get(note.itemId).payload), 'the revision two the replacement published')
+    assert.deepEqual(note.practice, [{ topic: revision.bank.topics[note.position - 1], named: false }])
+    const { practice, ...rest } = note.payload
+    assert.deepEqual(rest, Object.fromEntries(Object.entries(byId.get(note.itemId).payload).filter(([key]) => key !== 'practice')))
+  }
+  assert.deepEqual(revision.bank.topics, guide('ENT211').notes.map(note => note.payload.title), 'the guide\'s seven titles')
+})
+
+test('the guide updates (28 Nov 2026): nine overviews and the topics of three whole guides publish revision two', () => {
+  const { guideUpdatePlans } = require('../guide-updates.cjs')
+  const items = guideUpdatePlans([...guides, ...laterGuides])
+  const count = (code, kind) => items.filter(item => item.code === code && item.kind === kind).length
+  assert.deepEqual(['ACC-CM203', 'ECO101', 'INS-CM201', 'INS-CM203', 'INS-CM205', 'LAG-EHR111', 'LAG-EHR113', 'LAG-EHR213', 'PUL101']
+    .map(code => [code, count(code, 'course_overview'), count(code, 'note')]), [['ACC-CM203', 1, 0], ['ECO101', 1, 10],
+    ['INS-CM201', 1, 0], ['INS-CM203', 1, 0], ['INS-CM205', 1, 0], ['LAG-EHR111', 1, 6], ['LAG-EHR113', 1, 0], ['LAG-EHR213', 1, 0],
+    ['PUL101', 1, 9]])
+  for (const item of items) {
+    if (item.kind === 'course_overview') {
+      // Her new line about the exam as its text; the title is unchanged.
+      assert.equal(item.after.body, 'The exam can come as multiple choice (objective/CBT), theory, or a mix of both. Your lecturer decides the format, so prepare for both.')
+      assert.equal(item.after.title, item.before.title)
+    } else {
+      // A rebuilt topic keeps its title and buttons and links no theory question.
+      assert.equal(item.after.title, item.before.title)
+      assert.deepEqual(item.after.practice, item.before.practice)
+      assert.ok(!('theory' in item.after))
+    }
+  }
+  // INS-CM203's ninth outcome now names the laws.
+  const lifeAssurance = items.find(item => item.code === 'INS-CM203')
+  assert.match(lifeAssurance.after.outcomes[8], /Insurance Companies Act 1982/)
+  assert.doesNotMatch(lifeAssurance.before.outcomes[8], /Insurance Companies Act 1982/)
 })

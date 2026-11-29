@@ -39,20 +39,24 @@ test('the figures equal what the content pipeline publishes for courses on the c
   // Every course that publishes a bank is counted, but a copy, whose bank is counted under its source course. The one
   // seeded course no catalogue course links to (BUA 222) is not counted either way: no student can have it on their
   // list, and the owner content rule withdrew its questions.
-  const copied = new Set(copies.map(copy => copy.contentKey))
+  const copied = new Set([...copies, ...later.filter(plan => plan.copyOf)].map(copy => copy.contentKey))
   assert.deepEqual([...published].filter(([key, size]) => size > 0 && !counted.has(key) && !copied.has(key)).map(([key]) => key), [])
   assert.equal(counted.has('international-organisational-behaviour'), false)
-  // A seeded bank the owner content rule withdrew counts as no bank; a copy published after it is its source's bank.
-  for (const slug of PRACTICE_RETIRED.filter(key => !copied.has(key))) assert.equal(published.get(slug), 0, slug)
-  assert.deepEqual(PRACTICE_RETIRED.filter(slug => counted.has(slug)), [])
+  // A seeded bank the owner content rule withdrew counts as no bank; a copy published after it is its source's bank, and
+  // an official bank imported after it (LAG-BUA221 on consumer-behaviour, 28 Nov 2026) counts as that course's bank.
+  const imported = new Set(later.filter(plan => !plan.copyOf).map(plan => plan.contentKey))
+  for (const slug of PRACTICE_RETIRED.filter(key => !copied.has(key) && !imported.has(key))) assert.equal(published.get(slug), 0, slug)
+  assert.deepEqual(PRACTICE_RETIRED.filter(slug => counted.has(slug)), ['consumer-behaviour'])
 
   const figures = landingFigures()
   assert.equal(figures.courses, ready.length)
   assert.equal(figures.questions, ready.reduce((sum, course) => sum + course.questions, 0))
   assert.ok(figures.courses > 0 && figures.questions > figures.courses && figures.departments > 0)
   // The figures as decided on 22 November (27 courses, 20,988 questions), with Ready Materials batch 2 (28 Nov 2026): nine
-  // new courses (952 questions) and ENT211's 389 questions in place of its 620.
-  assert.deepEqual(figures, { courses: 36, questions: 21709, departments: 8 }, 'the figures after Ready Materials batch 2')
+  // new courses (952 questions) and ENT211's 389 questions in place of its 620; then the final banks of batches 3 and 4
+  // (28 Nov 2026): 25 more courses (3,513 questions) and LAG-EHR111's 19 new questions; then the follow-up pack (29 Nov
+  // 2026): INS305 (140 questions). The FIN-CM101 and ACS213 copies are counted under FIN101 and LAG-ACS213.
+  assert.deepEqual(figures, { courses: 62, questions: 25381, departments: 8 }, 'the figures after Ready Materials batch 3')
 })
 
 test('the catalogue is changed only by the migrations the figures were checked against', () => {

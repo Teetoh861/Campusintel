@@ -1,0 +1,932 @@
+[
+ {
+  "id": "EHR210-001",
+  "topic": "1. Meaning and Definitions of Employment Relations",
+  "question": "In modern industry, people mainly work:",
+  "options": {
+   "A": "Only on family farms, for food and not for pay",
+   "B": "For free as a social duty to their community",
+   "C": "Only to please government officials and traditional rulers",
+   "D": "Under a contract to earn wages for their livelihood"
+  },
+  "answer": "D",
+  "explanation": "Modern industry means working for wages under a contract to make a living."
+ },
+ {
+  "id": "EHR210-002",
+  "topic": "1. Meaning and Definitions of Employment Relations",
+  "question": "Industrial relations discussions focus on:",
+  "options": {
+   "A": "Disagreement among people",
+   "B": "Government and employers only, not workers",
+   "C": "What is right, fair and reasonable",
+   "D": "Public affairs"
+  },
+  "answer": "C",
+  "explanation": "IR debates what is right, fair and reasonable in the employment relationship."
+ },
+ {
+  "id": "EHR210-003",
+  "topic": "1. Meaning and Definitions of Employment Relations",
+  "question": "Allan Flanders (1965) defined industrial relations as the study of:",
+  "options": {
+   "A": "Labour migration",
+   "B": "The institutions of job regulation",
+   "C": "The economics of wages",
+   "D": "Workplace conflict only"
+  },
+  "answer": "B",
+  "explanation": "Flanders saw IR as the study of the rules that regulate jobs."
+ },
+ {
+  "id": "EHR210-004",
+  "topic": "1. Meaning and Definitions of Employment Relations",
+  "question": "John Dunlop (1958) treated industrial relations as:",
+  "options": {
+   "A": "Only trade union activity and collective bargaining",
+   "B": "A purely economic market for buying and selling labour",
+   "C": "A branch of law dealing with employment contracts",
+   "D": "A sub-system of society, separate from but overlapping the economy"
+  },
+  "answer": "D",
+  "explanation": "Dunlop's systems view treats IR as a sub-system producing a web of rules."
+ },
+ {
+  "id": "EHR210-005",
+  "topic": "1. Meaning and Definitions of Employment Relations",
+  "question": "The main difference between labour relations and industrial relations is that industrial relations:",
+  "options": {
+   "A": "Excludes employers from the relationship entirely",
+   "B": "Covers only individual workers and their employment contracts",
+   "C": "Covers only unions and their internal affairs",
+   "D": "Adds the state to the employer–employee relationship"
+  },
+  "answer": "D",
+  "explanation": "Labour relations is employer and employee; industrial relations includes the state as a third actor."
+ },
+ {
+  "id": "EHR210-006",
+  "topic": "1. Meaning and Definitions of Employment Relations",
+  "question": "According to Palmer (1983), the rewards people get from work are:",
+  "options": {
+   "A": "Economic only",
+   "B": "Political and legal",
+   "C": "Wages and pensions only",
+   "D": "Economic, social and psychological"
+  },
+  "answer": "D",
+  "explanation": "Work also gives social contact and a sense of identity."
+ },
+ {
+  "id": "EHR210-007",
+  "topic": "2. Scope and Links with Other Disciplines",
+  "question": "According to the course notes, industrial relations extends to the following national issues EXCEPT:",
+  "options": {
+   "A": "Power failure",
+   "B": "The EndSARS protests",
+   "C": "Fuel scarcity",
+   "D": "Bad roads"
+  },
+  "answer": "B",
+  "explanation": "Fuel scarcity, bad roads and power failure are on the lecture list of national issues IR extends to; EndSARS is not."
+ },
+ {
+  "id": "EHR210-008",
+  "topic": "2. Scope and Links with Other Disciplines",
+  "question": "Labour problems that concern pay, hours and working conditions are:",
+  "options": {
+   "A": "Substantive problems",
+   "B": "Legal problems",
+   "C": "Procedural problems",
+   "D": "Political problems"
+  },
+  "answer": "A",
+  "explanation": "Substantive issues are about terms; procedural issues are about grievance and dispute procedures."
+ },
+ {
+  "id": "EHR210-009",
+  "topic": "2. Scope and Links with Other Disciplines",
+  "question": "IR is described as interdisciplinary because it draws on:",
+  "options": {
+   "A": "Sociology, economics, political science, psychology and law",
+   "B": "Only law, especially the law of contract",
+   "C": "Only management and organisational behaviour",
+   "D": "Only economics and the theory of labour markets"
+  },
+  "answer": "A",
+  "explanation": "Each discipline explains a different side of the employment relationship."
+ },
+ {
+  "id": "EHR210-010",
+  "topic": "2. Scope and Links with Other Disciplines",
+  "question": "Which discipline contributes the study of power to industrial relations?",
+  "options": {
+   "A": "Political science",
+   "B": "Sociology",
+   "C": "Accounting",
+   "D": "Geography"
+  },
+  "answer": "A",
+  "explanation": "Political science studies power; economics studies maximising behaviour; sociology studies interactions."
+ },
+ {
+  "id": "EHR210-011",
+  "topic": "3. The Actors and the Employment Relations System",
+  "question": "Dunlop (1958) identified the actors in an industrial relations system as:",
+  "options": {
+   "A": "Unions and employers' associations only",
+   "B": "Managers, labour and government agencies",
+   "C": "The state and management, without workers",
+   "D": "Workers and managers only, without the state"
+  },
+  "answer": "B",
+  "explanation": "Three actors: managers (employers), workers and their organisations, and specialised government agencies."
+ },
+ {
+  "id": "EHR210-012",
+  "topic": "3. The Actors and the Employment Relations System",
+  "question": "The main objective of the state as an actor in industrial relations is:",
+  "options": {
+   "A": "Maximum union membership and union power in industry",
+   "B": "Maximum benefits for its own members",
+   "C": "Maximum profit for public enterprises",
+   "D": "Maximum social benefit and industrial peace"
+  },
+  "answer": "D",
+  "explanation": "Unions seek maximum benefits; employers maximum profit; the state the public interest."
+ },
+ {
+  "id": "EHR210-013",
+  "topic": "3. The Actors and the Employment Relations System",
+  "question": "The ILO, established in 1919, is described as tripartite because it brings together:",
+  "options": {
+   "A": "Three unions",
+   "B": "Governments, employers and workers",
+   "C": "Courts, police and employers of labour",
+   "D": "Three countries"
+  },
+  "answer": "B",
+  "explanation": "Each member state is represented by government, employer and worker delegates."
+ },
+ {
+  "id": "EHR210-014",
+  "topic": "3. The Actors and the Employment Relations System",
+  "question": "Which is NOT a reason the state is the dominant actor in Nigerian industrial relations?",
+  "options": {
+   "A": "It is sovereign over the whole country",
+   "B": "It is a member of the employers' association",
+   "C": "It is the largest single employer of labour in Nigeria",
+   "D": "It makes and enforces the labour laws"
+  },
+  "answer": "B",
+  "explanation": "The state dominates as sovereign, legislator, largest employer, regulator and arbiter."
+ },
+ {
+  "id": "EHR210-015",
+  "topic": "3. The Actors and the Employment Relations System",
+  "question": "The main weapon of the state in industrial relations is its:",
+  "options": {
+   "A": "Lock-out power",
+   "B": "Power to strike",
+   "C": "Membership dues",
+   "D": "Power to legislate"
+  },
+  "answer": "D",
+  "explanation": "Workers' weapon is the strike; employers' is administrative control; the state's is legislation."
+ },
+ {
+  "id": "EHR210-016",
+  "topic": "4. Components of Employment Relations and Labour Economics",
+  "question": "The ideology in an industrial relations system is:",
+  "options": {
+   "A": "A set of laws passed by the state to regulate employment",
+   "B": "The market or budgetary context of the system",
+   "C": "Shared ideas and beliefs of the actors that bind the system together",
+   "D": "A body of substantive and procedural rules made only at the workplace"
+  },
+  "answer": "C",
+  "explanation": "Dunlop: ideology integrates the system."
+ },
+ {
+  "id": "EHR210-017",
+  "topic": "4. Components of Employment Relations and Labour Economics",
+  "question": "The context of an industrial relations system in Dunlop's theory is made up of:",
+  "options": {
+   "A": "The technological context",
+   "B": "The market or budgetary context",
+   "C": "The locus and distribution of power",
+   "D": "All of these"
+  },
+  "answer": "D",
+  "explanation": "Dunlop names three contexts: technology, market/budget, and power in the wider society."
+ },
+ {
+  "id": "EHR210-018",
+  "topic": "4. Components of Employment Relations and Labour Economics",
+  "question": "Rules on wages, allowances and other money matters are:",
+  "options": {
+   "A": "Disciplinary rules",
+   "B": "Substantive rules",
+   "C": "Customary rules",
+   "D": "Procedural rules"
+  },
+  "answer": "B",
+  "explanation": "Substantive rules cover money matters; procedural rules cover how things are done."
+ },
+ {
+  "id": "EHR210-019",
+  "topic": "4. Components of Employment Relations and Labour Economics",
+  "question": "Which of these is a process of an industrial relations system?",
+  "options": {
+   "A": "Ideology",
+   "B": "Market context",
+   "C": "Collective bargaining",
+   "D": "Technology"
+  },
+  "answer": "C",
+  "explanation": "The processes are collective bargaining, joint consultation and dispute settlement."
+ },
+ {
+  "id": "EHR210-020",
+  "topic": "4. Components of Employment Relations and Labour Economics",
+  "question": "The demand for labour is described as a derived demand because:",
+  "options": {
+   "A": "Government sets it through the national minimum wage",
+   "B": "It never changes, whatever happens to output",
+   "C": "Workers demand jobs more strongly than employers demand workers",
+   "D": "It comes from the demand for the goods labour helps produce"
+  },
+  "answer": "D",
+  "explanation": "Firms hire workers because consumers want their output."
+ },
+ {
+  "id": "EHR210-021",
+  "topic": "4. Components of Employment Relations and Labour Economics",
+  "question": "A firm will keep hiring workers until:",
+  "options": {
+   "A": "The total output of the firm is maximised",
+   "B": "The market wage rate falls to zero",
+   "C": "Every applicant for a job has been hired",
+   "D": "Marginal revenue product of labour equals the wage"
+  },
+  "answer": "D",
+  "explanation": "Hiring beyond that point adds more to cost than to revenue."
+ },
+ {
+  "id": "EHR210-022",
+  "topic": "4. Components of Employment Relations and Labour Economics",
+  "question": "The unemployment rate is calculated as:",
+  "options": {
+   "A": "Labour force ÷ population × 100",
+   "B": "Unemployed ÷ labour force × 100",
+   "C": "Unemployed ÷ total population × 100",
+   "D": "Employed ÷ labour force × 100"
+  },
+  "answer": "B",
+  "explanation": "It measures the share of the labour force without work."
+ },
+ {
+  "id": "EHR210-023",
+  "topic": "4. Components of Employment Relations and Labour Economics",
+  "question": "A legal minimum wage set above the equilibrium wage can create:",
+  "options": {
+   "A": "A surplus of labour (unemployment)",
+   "B": "A shortage of workers",
+   "C": "Higher demand for labour",
+   "D": "No effect"
+  },
+  "answer": "A",
+  "explanation": "In the simple competitive model, more people want jobs at the higher wage than employers want to hire."
+ },
+ {
+  "id": "EHR210-024",
+  "topic": "5. Origin and Development of Employment Relations",
+  "question": "In pre-industrial society, the economic mainstay was:",
+  "options": {
+   "A": "Peasants",
+   "B": "Communalism",
+   "C": "Agriculture",
+   "D": "Artisans"
+  },
+  "answer": "C",
+  "explanation": "Production was subsistence farming, mostly by households."
+ },
+ {
+  "id": "EHR210-025",
+  "topic": "5. Origin and Development of Employment Relations",
+  "question": "The Industrial Revolution created room for:",
+  "options": {
+   "A": "A barter economy",
+   "B": "A cashless economy",
+   "C": "Free mobility of labour",
+   "D": "None of the above"
+  },
+  "answer": "C",
+  "explanation": "Workers could now sell their labour to any employer for wages."
+ },
+ {
+  "id": "EHR210-026",
+  "topic": "5. Origin and Development of Employment Relations",
+  "question": "Wage employment became the dominant form of work as a result of the Industrial Revolution.",
+  "options": {
+   "A": "True",
+   "B": "False"
+  },
+  "answer": "A",
+  "explanation": "Mass production made paid employment under contract the normal way of working."
+ },
+ {
+  "id": "EHR210-027",
+  "topic": "5. Origin and Development of Employment Relations",
+  "question": "The Industrial Revolution began in:",
+  "options": {
+   "A": "The United States",
+   "B": "Britain",
+   "C": "France",
+   "D": "Germany"
+  },
+  "answer": "B",
+  "explanation": "It began in Britain in the late 18th century and spread from there."
+ },
+ {
+  "id": "EHR210-028",
+  "topic": "5. Origin and Development of Employment Relations",
+  "question": "Sidney and Beatrice Webb are often described as:",
+  "options": {
+   "A": "Authors of the Trade Disputes Act",
+   "B": "Founders of the study of industrial relations",
+   "C": "Inventors of the strike",
+   "D": "Founders of the ILO"
+  },
+  "answer": "B",
+  "explanation": "Their works of 1894 and 1897 laid the foundation for IR study."
+ },
+ {
+  "id": "EHR210-029",
+  "topic": "6. Schools of Thought",
+  "question": "Dunlop's Industrial Relations Systems was published in:",
+  "options": {
+   "A": "1958",
+   "B": "1961",
+   "C": "1960",
+   "D": "1959"
+  },
+  "answer": "A",
+  "explanation": "The book appeared in 1958."
+ },
+ {
+  "id": "EHR210-030",
+  "topic": "6. Schools of Thought",
+  "question": "Which is NOT a feature of the unitary perspective?",
+  "options": {
+   "A": "Trade unions are accepted and welcomed",
+   "B": "There is one source of authority",
+   "C": "Everyone is one team with common goals",
+   "D": "Conflict is seen as abnormal"
+  },
+  "answer": "A",
+  "explanation": "Unitarism sees unions as unnecessary intruders; the pluralist view accepts them."
+ },
+ {
+  "id": "EHR210-031",
+  "topic": "6. Schools of Thought",
+  "question": "In Dunlop's theory, rule-making is the dependent variable while technology is an independent variable.",
+  "options": {
+   "A": "True",
+   "B": "False"
+  },
+  "answer": "A",
+  "explanation": "The web of rules is the output, shaped by the actors, contexts and ideology."
+ },
+ {
+  "id": "EHR210-032",
+  "topic": "6. Schools of Thought",
+  "question": "The Oxford school of industrial relations is usually associated with:",
+  "options": {
+   "A": "Marx, Lenin and Trotsky",
+   "B": "Flanders, Clegg and Fox",
+   "C": "Taylor, Mayo and Fayol",
+   "D": "Dunlop, Kerr and Myers"
+  },
+  "answer": "B",
+  "explanation": "John Dunlop was an American at Harvard, not part of the Oxford school."
+ },
+ {
+  "id": "EHR210-033",
+  "topic": "6. Schools of Thought",
+  "question": "The pluralist perspective sees conflict in the workplace as:",
+  "options": {
+   "A": "Abnormal and always avoidable with good, firm management",
+   "B": "Caused only by agitators and troublemakers",
+   "C": "Impossible where interests are shared",
+   "D": "Normal and manageable through collective bargaining"
+  },
+  "answer": "D",
+  "explanation": "Pluralists accept that groups have divergent interests."
+ },
+ {
+  "id": "EHR210-034",
+  "topic": "6. Schools of Thought",
+  "question": "The frames of reference called unitary and pluralist are associated with:",
+  "options": {
+   "A": "Alan Fox",
+   "B": "John Dunlop",
+   "C": "Karl Marx",
+   "D": "Hugh Clegg only"
+  },
+  "answer": "A",
+  "explanation": "Fox set out the frames in his 1966 research paper and developed them later."
+ },
+ {
+  "id": "EHR210-035",
+  "topic": "6. Schools of Thought",
+  "question": "The radical (conflict) perspective in industrial relations is most associated with:",
+  "options": {
+   "A": "Allan Flanders",
+   "B": "John Dunlop",
+   "C": "Richard Hyman",
+   "D": "Elton Mayo"
+  },
+  "answer": "C",
+  "explanation": "Hyman (1975) is the standard reference. (The separate Marxist perspective comes from Marx and Engels.)"
+ },
+ {
+  "id": "EHR210-036",
+  "topic": "6. Schools of Thought",
+  "question": "Hugh Clegg described a trade union as:",
+  "options": {
+   "A": "An opposition that can never become the government",
+   "B": "A management tool for controlling and disciplining workers",
+   "C": "A social club for workers in one trade",
+   "D": "A branch of government in the workplace"
+  },
+  "answer": "A",
+  "explanation": "Unions oppose management but never take over running the firm."
+ },
+ {
+  "id": "EHR210-037",
+  "topic": "7. Labour–Management Relations",
+  "question": "In the workplace, management normally claims:",
+  "options": {
+   "A": "Obligation rights",
+   "B": "Constitutional rights",
+   "C": "Property rights",
+   "D": "Civil rights"
+  },
+  "answer": "C",
+  "explanation": "Management bases its authority on ownership; unions claim civil rights."
+ },
+ {
+  "id": "EHR210-038",
+  "topic": "7. Labour–Management Relations",
+  "question": "Which of these is NOT a right of management?",
+  "options": {
+   "A": "Demoting a worker for poor performance",
+   "B": "Closing down operations in a plant",
+   "C": "Hiring and firing of workers",
+   "D": "Not respecting the rights of workers"
+  },
+  "answer": "D",
+  "explanation": "Management prerogatives do not include ignoring workers' rights."
+ },
+ {
+  "id": "EHR210-039",
+  "topic": "7. Labour–Management Relations",
+  "question": "________ results in a labour contract that the parties administer.",
+  "options": {
+   "A": "Collective bargaining",
+   "B": "Conditions of service",
+   "C": "Industrial democracy",
+   "D": "Joint consultation"
+  },
+  "answer": "A",
+  "explanation": "Collective bargaining → labour contract → contract administration."
+ },
+ {
+  "id": "EHR210-040",
+  "topic": "7. Labour–Management Relations",
+  "question": "Matters on which unions have rights of joint decision (such as wages and grievance procedures) are distinguished from matters on which they are only consulted, which are called union:",
+  "options": {
+   "A": "Privileges",
+   "B": "Rights",
+   "C": "Prerogatives",
+   "D": "Duties"
+  },
+  "answer": "A",
+  "explanation": "Consultation matters, such as bonus and productivity schemes, are privileges."
+ },
+ {
+  "id": "EHR210-041",
+  "topic": "7. Labour–Management Relations",
+  "question": "The ultimate weapon workers use to press their demands is:",
+  "options": {
+   "A": "Withdrawal of services (the strike)",
+   "B": "Petition writing to the Minister of Labour",
+   "C": "Lock-out (closing the gates)",
+   "D": "Absenteeism (staying away)"
+  },
+  "answer": "A",
+  "explanation": "Employers' counterpart is the lock-out."
+ },
+ {
+  "id": "EHR210-042",
+  "topic": "8. Employment Relations in Nigeria",
+  "question": "Before the coming of Europeans, the economy of Nigeria was mainly:",
+  "options": {
+   "A": "Agricultural exports",
+   "B": "Buying and selling",
+   "C": "Subsistence",
+   "D": "Petty trading"
+  },
+  "answer": "C",
+  "explanation": "Production was for household use, with unpaid customary and age-grade labour."
+ },
+ {
+  "id": "EHR210-043",
+  "topic": "8. Employment Relations in Nigeria",
+  "question": "Which is NOT a commonly held view of how trade unions began in Nigeria?",
+  "options": {
+   "A": "They were imported from Russia and other Eastern countries",
+   "B": "They grew from craft and guild associations",
+   "C": "They were brought by the colonialists",
+   "D": "They were copied from unions in other West African countries"
+  },
+  "answer": "A",
+  "explanation": "The Russia view is not among the explanations in the literature."
+ },
+ {
+  "id": "EHR210-044",
+  "topic": "8. Employment Relations in Nigeria",
+  "question": "The first trade union in Nigeria, formed in 1912, was the:",
+  "options": {
+   "A": "Nigerian Labour Congress",
+   "B": "Railway Workers' Union",
+   "C": "Nigerian Union of Teachers",
+   "D": "Southern Nigeria Civil Service Union"
+  },
+  "answer": "D",
+  "explanation": "It was a public-service union. The first trade union law came later, in 1938."
+ },
+ {
+  "id": "EHR210-045",
+  "topic": "8. Employment Relations in Nigeria",
+  "question": "Nigeria's first trade union law was the Trade Union Ordinance of:",
+  "options": {
+   "A": "1938",
+   "B": "1945",
+   "C": "1960",
+   "D": "1912"
+  },
+  "answer": "A",
+  "explanation": "It came into force on 1 April 1939."
+ },
+ {
+  "id": "EHR210-046",
+  "topic": "8. Employment Relations in Nigeria",
+  "question": "The general strike that marked a turning point in Nigerian labour history took place in:",
+  "options": {
+   "A": "1938",
+   "B": "1912",
+   "C": "1945",
+   "D": "1964"
+  },
+  "answer": "C",
+  "explanation": "Workers struck over the cost of living in 1945."
+ },
+ {
+  "id": "EHR210-047",
+  "topic": "8. Employment Relations in Nigeria",
+  "question": "Frederick Lugard is best known in Nigerian history for:",
+  "options": {
+   "A": "Exploring the River Niger to its mouth in 1830",
+   "B": "Creating the colony of Lagos in 1861",
+   "C": "Founding the first trade union in colonial Nigeria",
+   "D": "Amalgamating the Northern and Southern Protectorates in 1914"
+  },
+  "answer": "D",
+  "explanation": "Lugard was a colonial administrator. Lagos was ceded in 1861; Mungo Park and Richard Lander were the explorers."
+ },
+ {
+  "id": "EHR210-048",
+  "topic": "8. Employment Relations in Nigeria",
+  "question": "According to Otobo, the one factor that best explains the rise of trade unions is:",
+  "options": {
+   "A": "Wage employment",
+   "B": "Craft guilds",
+   "C": "Colonial policy",
+   "D": "Religion"
+  },
+  "answer": "A",
+  "explanation": "Unions arise when workers depend on wages and have grievances with employers."
+ },
+ {
+  "id": "EHR210-049",
+  "topic": "9. Trade Unions and Employers' Associations",
+  "question": "The present structure of trade unions in Nigeria is based on:",
+  "options": {
+   "A": "General lines",
+   "B": "State and national lines",
+   "C": "House lines",
+   "D": "Industrial lines"
+  },
+  "answer": "D",
+  "explanation": "Unions were restructured on industrial lines from 1978."
+ },
+ {
+  "id": "EHR210-050",
+  "topic": "9. Trade Unions and Employers' Associations",
+  "question": "Craft and industrial unions are examples of unions classified by:",
+  "options": {
+   "A": "Level of organisation",
+   "B": "Coverage",
+   "C": "Membership structure",
+   "D": "Union orientation"
+  },
+  "answer": "C",
+  "explanation": "The classification is by who can join."
+ },
+ {
+  "id": "EHR210-051",
+  "topic": "9. Trade Unions and Employers' Associations",
+  "question": "Unions mainly concerned with 'bread-and-butter' issues such as pay and conditions are:",
+  "options": {
+   "A": "Radical unions",
+   "B": "Revolutionary unions",
+   "C": "Business unions",
+   "D": "Political unions"
+  },
+  "answer": "C",
+  "explanation": "Business unionism focuses on immediate economic benefits."
+ },
+ {
+  "id": "EHR210-052",
+  "topic": "9. Trade Unions and Employers' Associations",
+  "question": "Organising burial ceremonies for members is an example of a union's:",
+  "options": {
+   "A": "Economic function",
+   "B": "Social function",
+   "C": "Political function",
+   "D": "Educational function"
+  },
+  "answer": "B",
+  "explanation": "Social functions bring members together, e.g. burials and celebrations; welfare functions include scholarships and cooperatives."
+ },
+ {
+  "id": "EHR210-053",
+  "topic": "9. Trade Unions and Employers' Associations",
+  "question": "Craft associations are probably the earliest form of organised labour in Nigeria.",
+  "options": {
+   "A": "True",
+   "B": "False"
+  },
+  "answer": "A",
+  "explanation": "Craft associations existed before formal trade unions, though many members were independent craftsmen rather than wage earners."
+ },
+ {
+  "id": "EHR210-054",
+  "topic": "9. Trade Unions and Employers' Associations",
+  "question": "The Webbs defined a trade union as:",
+  "options": {
+   "A": "A temporary committee of workers formed to run a particular strike",
+   "B": "A political party of wage earners formed to win power in government",
+   "C": "A government agency that regulates wages and conditions of employment",
+   "D": "A continuous association of wage earners to maintain or improve their working lives"
+  },
+  "answer": "D",
+  "explanation": "This is the classic definition."
+ },
+ {
+  "id": "EHR210-055",
+  "topic": "9. Trade Unions and Employers' Associations",
+  "question": "Workers combine into unions mainly because:",
+  "options": {
+   "A": "A lone worker has weak bargaining power and labour is perishable",
+   "B": "Unions are compulsory for every worker by law",
+   "C": "Employers ask them to join so that wages can be fixed more easily",
+   "D": "Unions pay their members' salaries and allowances"
+  },
+  "answer": "A",
+  "explanation": "Labour cannot be stored, so a lone worker must accept the terms offered."
+ },
+ {
+  "id": "EHR210-056",
+  "topic": "9. Trade Unions and Employers' Associations",
+  "question": "The Nigeria Employers' Consultative Association (NECA) was founded in:",
+  "options": {
+   "A": "1912",
+   "B": "1978",
+   "C": "1999",
+   "D": "1957"
+  },
+  "answer": "D",
+  "explanation": "It represents employers on labour matters."
+ },
+ {
+  "id": "EHR210-057",
+  "topic": "10. Collective Bargaining",
+  "question": "Collective bargaining is the bedrock of industrial relations because:",
+  "options": {
+   "A": "It helps management to control and manage the workers better",
+   "B": "It is the main method of resolving divergent interests",
+   "C": "It involves compromise by both sides at the table",
+   "D": "All actors negotiate with one another at once"
+  },
+  "answer": "B",
+  "explanation": "It is the central process for reconciling the interests of the parties."
+ },
+ {
+  "id": "EHR210-058",
+  "topic": "10. Collective Bargaining",
+  "question": "Disagreements over terms and conditions of employment are best resolved through:",
+  "options": {
+   "A": "Absenteeism",
+   "B": "Strikes",
+   "C": "Collective bargaining",
+   "D": "Picketing"
+  },
+  "answer": "C",
+  "explanation": "Negotiation is the normal route; strikes are a last resort."
+ },
+ {
+  "id": "EHR210-059",
+  "topic": "10. Collective Bargaining",
+  "question": "Which is NOT a type of collective bargaining?",
+  "options": {
+   "A": "Concession bargaining",
+   "B": "Procedural bargaining",
+   "C": "Distributive bargaining",
+   "D": "Integrative bargaining"
+  },
+  "answer": "B",
+  "explanation": "The types are distributive (win-lose), integrative (win-win) and concession bargaining."
+ },
+ {
+  "id": "EHR210-060",
+  "topic": "10. Collective Bargaining",
+  "question": "Collective bargaining is a bargaining relationship because:",
+  "options": {
+   "A": "Each side's power is tested by strikes and lock-outs",
+   "B": "Wages and salaries are decided in it",
+   "C": "It is based on compromise and concession",
+   "D": "It maximises the union's benefits"
+  },
+  "answer": "C",
+  "explanation": "Each side gives something to reach agreement."
+ },
+ {
+  "id": "EHR210-061",
+  "topic": "10. Collective Bargaining",
+  "question": "Bargaining in which one side's gain is the other side's loss is:",
+  "options": {
+   "A": "Productivity",
+   "B": "Distributive",
+   "C": "Concession",
+   "D": "Integrative"
+  },
+  "answer": "B",
+  "explanation": "Distributive bargaining divides a fixed 'cake'."
+ },
+ {
+  "id": "EHR210-062",
+  "topic": "10. Collective Bargaining",
+  "question": "The term 'collective bargaining' was popularised by the Webbs in their book:",
+  "options": {
+   "A": "The Wealth of Nations",
+   "B": "Industrial Relations Systems (1958)",
+   "C": "Das Kapital",
+   "D": "Industrial Democracy (1897)"
+  },
+  "answer": "D",
+  "explanation": "Beatrice Webb first used the term in 1891."
+ },
+ {
+  "id": "EHR210-063",
+  "topic": "10. Collective Bargaining",
+  "question": "The usual outcome of successful collective bargaining is a:",
+  "options": {
+   "A": "Court case",
+   "B": "Collective agreement",
+   "C": "Strike notice",
+   "D": "Lock-out"
+  },
+  "answer": "B",
+  "explanation": "If no agreement is reached, the disagreement is recorded."
+ },
+ {
+  "id": "EHR210-064",
+  "topic": "11. Industrial Conflict",
+  "question": "Industrial conflict is the situation where disputes arise between employees and employers over matters related to:",
+  "options": {
+   "A": "Absenteeism",
+   "B": "Job opportunities",
+   "C": "Working conditions",
+   "D": "Domestic conditions"
+  },
+  "answer": "C",
+  "explanation": "It concerns the terms and conditions of work."
+ },
+ {
+  "id": "EHR210-065",
+  "topic": "11. Industrial Conflict",
+  "question": "Which of the following are causes of industrial conflict?",
+  "options": {
+   "A": "Wage demands",
+   "B": "Management policies",
+   "C": "Unfair labour practices",
+   "D": "All of the above"
+  },
+  "answer": "D",
+  "explanation": "All three are common triggers."
+ },
+ {
+  "id": "EHR210-066",
+  "topic": "11. Industrial Conflict",
+  "question": "External sources of conflict include the following EXCEPT:",
+  "options": {
+   "A": "Government economic policies",
+   "B": "Unethical behaviour of political and economic leaders",
+   "C": "Conditions of employment",
+   "D": "National economic mismanagement"
+  },
+  "answer": "C",
+  "explanation": "Conditions of employment are an internal source."
+ },
+ {
+  "id": "EHR210-067",
+  "topic": "11. Industrial Conflict",
+  "question": "Which of the following are internal sources of conflict?",
+  "options": {
+   "A": "Style of management",
+   "B": "Nature of the physical working environment",
+   "C": "Lack of confidence in dispute procedures",
+   "D": "All of the above"
+  },
+  "answer": "D",
+  "explanation": "All three are internal sources; external sources include government policy and economic mismanagement."
+ },
+ {
+  "id": "EHR210-068",
+  "topic": "11. Industrial Conflict",
+  "question": "Which is a negative consequence of conflict in organisations?",
+  "options": {
+   "A": "Decreased productivity",
+   "B": "Goal congruence",
+   "C": "Innovation",
+   "D": "Change"
+  },
+  "answer": "A",
+  "explanation": "Change, innovation and goal congruence are positive outcomes."
+ },
+ {
+  "id": "EHR210-069",
+  "topic": "11. Industrial Conflict",
+  "question": "Absenteeism, theft and sabotage are examples of:",
+  "options": {
+   "A": "Collective bargaining",
+   "B": "Formal, organised conflict (strikes)",
+   "C": "Informal, individual conflict",
+   "D": "Lock-outs"
+  },
+  "answer": "C",
+  "explanation": "The strike is the formal, organised form; it is the tip of the iceberg."
+ },
+ {
+  "id": "EHR210-070",
+  "topic": "11. Industrial Conflict",
+  "question": "The employer's counterpart to the workers' strike is the:",
+  "options": {
+   "A": "Picket",
+   "B": "Lock-out",
+   "C": "Boycott",
+   "D": "Work-to-rule"
+  },
+  "answer": "B",
+  "explanation": "In a lock-out the employer shuts workers out of the workplace."
+ },
+ {
+  "id": "EHR210-071",
+  "topic": "11. Industrial Conflict",
+  "question": "Under Nigerian law, workers in essential services such as electricity and hospitals may:",
+  "options": {
+   "A": "Form unions but not strike",
+   "B": "Not form unions",
+   "C": "Strike at any time",
+   "D": "Strike only on weekends and holidays"
+  },
+  "answer": "A",
+  "explanation": "The Trade Disputes Act lists essential services in its First Schedule, and the Trade Unions Act as amended in 2005 (s.30(6)) bars strikes in them."
+ },
+ {
+  "id": "EHR210-072",
+  "topic": "11. Industrial Conflict",
+  "question": "Industrial conflict is regarded as inevitable mainly because:",
+  "options": {
+   "A": "Government encourages it in order to weaken private employers",
+   "B": "Workers naturally dislike work and avoid it",
+   "C": "Both sides want the maximum share of the 'industrial cake'",
+   "D": "Unions are illegal and must act in secret"
+  },
+  "answer": "C",
+  "explanation": "Their interests in sharing the output always differ."
+ }
+]

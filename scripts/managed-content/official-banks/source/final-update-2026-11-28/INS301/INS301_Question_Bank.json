@@ -1,0 +1,1939 @@
+[
+ {
+  "id": "INS301-001",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "Which statement best describes risk as used in risk management?",
+  "options": {
+   "A": "The cause of a loss, such as fire or flood",
+   "B": "A condition that increases the chance of loss",
+   "C": "The actual loss suffered after an accident",
+   "D": "Uncertainty about the outcome of actions and events"
+  },
+  "answer": "D",
+  "explanation": "Risk is the uncertainty of outcome (an opportunity or a threat) of actions and events. An actual loss is the result, a condition that increases loss is a hazard, and the cause of loss is a peril."
+ },
+ {
+  "id": "INS301-002",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "A common definition of risk combines a specific hazard with:",
+  "options": {
+   "A": "the premium charged by the insurer",
+   "B": "the likelihood that the hazard occurs",
+   "C": "the number of employees exposed",
+   "D": "the age of the asset"
+  },
+  "answer": "B",
+  "explanation": "Risk is often defined as the combination of a hazard and the likelihood that it occurs: (probability) × (hazard) = risk."
+ },
+ {
+  "id": "INS301-003",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "In 1921, who distinguished measurable uncertainty (risk) from unmeasurable uncertainty?",
+  "options": {
+   "A": "Henri Fayol",
+   "B": "Harry Markowitz",
+   "C": "Frank Knight",
+   "D": "Adam Smith"
+  },
+  "answer": "C",
+  "explanation": "Frank Knight (1921) separated risk, which can be measured, from uncertainty, which cannot."
+ },
+ {
+  "id": "INS301-004",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "An insurer expects 3 of the 1,000 houses in its pool to be destroyed by fire. The chance of loss is:",
+  "options": {
+   "A": "0.003",
+   "B": "3.0",
+   "C": "0.3",
+   "D": "0.03"
+  },
+  "answer": "A",
+  "explanation": "Chance of loss = expected losses ÷ exposure units = 3 ÷ 1,000 = 0.003 (0.3%)."
+ },
+ {
+  "id": "INS301-005",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "The relative variation of actual loss from expected loss is called:",
+  "options": {
+   "A": "subjective risk",
+   "B": "objective risk",
+   "C": "chance of loss",
+   "D": "moral hazard"
+  },
+  "answer": "B",
+  "explanation": "Objective risk is the relative variation of actual loss from expected loss; it can be measured with the standard deviation or coefficient of variation. Subjective risk is uncertainty based on a person's state of mind."
+ },
+ {
+  "id": "INS301-006",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "Uncertainty based on a person's mental condition or state of mind is:",
+  "options": {
+   "A": "objective risk",
+   "B": "fundamental risk",
+   "C": "subjective risk",
+   "D": "speculative risk"
+  },
+  "answer": "C",
+  "explanation": "Subjective risk is uncertainty based on a person's mental condition or state of mind, shaped by personality, experience and similar factors."
+ },
+ {
+  "id": "INS301-007",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "A house is destroyed by fire. In this case, fire is the:",
+  "options": {
+   "A": "hazard",
+   "B": "risk",
+   "C": "exposure unit",
+   "D": "peril"
+  },
+  "answer": "D",
+  "explanation": "A peril is the cause of loss. The fire caused the loss, so it is the peril. Conditions that made the fire more likely or worse would be hazards."
+ },
+ {
+  "id": "INS301-008",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "Storing 10 gallons of petrol inside a home is an example of a:",
+  "options": {
+   "A": "physical hazard",
+   "B": "peril",
+   "C": "morale hazard",
+   "D": "moral hazard"
+  },
+  "answer": "A",
+  "explanation": "A physical hazard is a physical condition that increases the chance or severity of loss. The stored petrol makes a fire more likely and worse; fire would be the peril."
+ },
+ {
+  "id": "INS301-009",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "A business owner deliberately burns unsold, insured stock to collect the insurance money. This is:",
+  "options": {
+   "A": "moral hazard",
+   "B": "morale hazard",
+   "C": "legal hazard",
+   "D": "physical hazard"
+  },
+  "answer": "A",
+  "explanation": "Moral hazard is dishonesty or character defects that increase the frequency or severity of loss, such as arson to claim. Morale hazard is carelessness, not dishonesty."
+ },
+ {
+  "id": "INS301-010",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "A motorist leaves the car keys in an unlocked car because 'the car is insured anyway'. This is:",
+  "options": {
+   "A": "physical hazard",
+   "B": "morale hazard",
+   "C": "legal hazard",
+   "D": "moral hazard"
+  },
+  "answer": "B",
+  "explanation": "Morale hazard is carelessness or indifference to loss because insurance exists. There is no dishonest intent, so it is not moral hazard."
+ },
+ {
+  "id": "INS301-011",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "Very large damage awards by courts in liability lawsuits are an example of:",
+  "options": {
+   "A": "physical hazard",
+   "B": "legal hazard",
+   "C": "morale hazard",
+   "D": "particular risk"
+  },
+  "answer": "B",
+  "explanation": "Legal hazard refers to features of the legal or regulatory environment, such as adverse verdicts and large damage awards, that increase the frequency or severity of loss."
+ },
+ {
+  "id": "INS301-012",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "Which of the following is a correct difference between a hazard and a risk?",
+  "options": {
+   "A": "A hazard is always caused by insurance; a risk never is",
+   "B": "Risk relates to physical objects; hazard relates to actions or inactions",
+   "C": "A hazard is an agent that can cause harm; risk is the probability of harm when exposed to it",
+   "D": "A hazard can be measured in degrees, but a risk cannot"
+  },
+  "answer": "C",
+  "explanation": "A hazard is an agent that can cause harm, while risk is the probability of harm when exposed to the hazard. It is risk, not hazard, that can be graded high or low, and hazards relate to physical objects and settings."
+ },
+ {
+  "id": "INS301-013",
+  "topic": "1. Risk, Uncertainty, Peril and Hazard",
+  "question": "New legislation that raises a firm's costs is an example of which source of risk?",
+  "options": {
+   "A": "Internal source",
+   "B": "External source",
+   "C": "Speculative source",
+   "D": "Particular source"
+  },
+  "answer": "B",
+  "explanation": "External sources of risk are beyond the firm's control, such as legislation. Internal sources (operations, human factors, technology) are within the firm's control."
+ },
+ {
+  "id": "INS301-014",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "A situation in which there is only a possibility of loss or no loss is:",
+  "options": {
+   "A": "dynamic risk",
+   "B": "financial risk",
+   "C": "pure risk",
+   "D": "speculative risk"
+  },
+  "answer": "C",
+  "explanation": "Pure risk has only two outcomes: loss or no loss; nothing can be gained. Speculative risk allows profit as well as loss."
+ },
+ {
+  "id": "INS301-015",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "Buying shares on the stock exchange involves:",
+  "options": {
+   "A": "particular pure risk",
+   "B": "static risk",
+   "C": "pure risk",
+   "D": "speculative risk"
+  },
+  "answer": "D",
+  "explanation": "Speculative risk is a situation where either profit or loss is possible, as with share investment."
+ },
+ {
+  "id": "INS301-016",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "Which statement about pure and speculative risk is correct?",
+  "options": {
+   "A": "The law of large numbers is applied more easily to pure risks",
+   "B": "Pure risks always produce a gain or a loss",
+   "C": "Society can never benefit from speculative risk",
+   "D": "Private insurers generally insure speculative risks"
+  },
+  "answer": "A",
+  "explanation": "The law of large numbers is easier to apply to pure risks, which is one reason they are usually insurable. Private insurers generally do not insure speculative risk, and society may benefit from speculative risk."
+ },
+ {
+  "id": "INS301-017",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "War, high inflation and natural disasters affecting a whole economy are examples of:",
+  "options": {
+   "A": "static risk",
+   "B": "particular risk",
+   "C": "subjective risk",
+   "D": "fundamental risk"
+  },
+  "answer": "D",
+  "explanation": "Fundamental risk affects the entire economy or large numbers of people within it. Particular risk affects only individuals."
+ },
+ {
+  "id": "INS301-018",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "A burglary at one family's house is best classed as:",
+  "options": {
+   "A": "dynamic risk",
+   "B": "speculative risk",
+   "C": "particular risk",
+   "D": "fundamental risk"
+  },
+  "answer": "C",
+  "explanation": "Particular risk affects only individuals and not the whole economy, such as burglary or a car accident."
+ },
+ {
+  "id": "INS301-019",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "Risk arising from changes in the economy, such as changes in price levels, consumer tastes and technology, is:",
+  "options": {
+   "A": "pure risk",
+   "B": "particular risk",
+   "C": "static risk",
+   "D": "dynamic risk"
+  },
+  "answer": "D",
+  "explanation": "Dynamic risk results from changes in the economy. Static risk covers losses that would occur even if the economy did not change."
+ },
+ {
+  "id": "INS301-020",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "Enterprise risk encompasses:",
+  "options": {
+   "A": "only financial risks such as interest rate and currency risk",
+   "B": "all major risks a firm faces, both pure and speculative",
+   "C": "only risks arising outside the firm, such as inflation",
+   "D": "only insurable pure risks such as fire and theft"
+  },
+  "answer": "B",
+  "explanation": "Enterprise risk covers all major risks a business faces: pure, speculative, strategic, operational and financial risk."
+ },
+ {
+  "id": "INS301-021",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "The hacking of a bank's online service is an example of:",
+  "options": {
+   "A": "fundamental risk",
+   "B": "currency risk",
+   "C": "operational risk",
+   "D": "strategic risk"
+  },
+  "answer": "C",
+  "explanation": "Operational risk results from a firm's business operations, such as a hacked online service."
+ },
+ {
+  "id": "INS301-022",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "Which of these is a personal risk?",
+  "options": {
+   "A": "Premature death of a breadwinner",
+   "B": "Damage to a warehouse by fire",
+   "C": "Liability for a defective product",
+   "D": "Theft of company stock"
+  },
+  "answer": "A",
+  "explanation": "Personal risks directly affect individuals: premature death, insufficient income in retirement, poor health and unemployment. Product liability is liability risk; fire damage and stock theft are property risks."
+ },
+ {
+  "id": "INS301-023",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "Profits lost while a fire-damaged factory is closed are an example of:",
+  "options": {
+   "A": "a liability loss to third parties",
+   "B": "a personal loss from poor health",
+   "C": "an indirect (consequential) loss",
+   "D": "a direct property loss"
+  },
+  "answer": "C",
+  "explanation": "An indirect or consequential loss results indirectly from the physical damage, such as lost profits or extra expenses during the shutdown. The damage to the building itself is the direct loss."
+ },
+ {
+  "id": "INS301-024",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "An entity has assets but cannot raise cash in time to pay its obligations. This is:",
+  "options": {
+   "A": "currency risk",
+   "B": "interest rate risk",
+   "C": "credit risk",
+   "D": "liquidity (funding) risk"
+  },
+  "answer": "D",
+  "explanation": "Liquidity (funding) risk is difficulty realising assets or raising funds to meet financial commitments. Credit risk is another party failing to pay."
+ },
+ {
+  "id": "INS301-025",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "Which is NOT one of the burdens of risk on society?",
+  "options": {
+   "A": "Premiums become tax-deductible",
+   "B": "A larger emergency fund must be kept",
+   "C": "Society is deprived of certain goods and services",
+   "D": "Worry and fear"
+  },
+  "answer": "A",
+  "explanation": "The three burdens of risk are the need for a larger emergency fund, loss of certain goods and services, and worry and fear. Tax deductibility of premiums is an advantage of insurance, not a burden of risk."
+ },
+ {
+  "id": "INS301-026",
+  "topic": "2. Classification and Cost of Risk",
+  "question": "Which item is part of a firm's cost of risk?",
+  "options": {
+   "A": "Sales revenue from new products",
+   "B": "The cost of loss control",
+   "C": "Depreciation of fully insured assets only",
+   "D": "Dividends paid to shareholders"
+  },
+  "answer": "B",
+  "explanation": "The cost of risk is the expected cost of losses plus the costs of loss control, loss financing, internal risk reduction and residual uncertainty. Loss control spending is one of these parts."
+ },
+ {
+  "id": "INS301-027",
+  "topic": "3. Risk Management: Meaning, Objectives and Value",
+  "question": "'A process that identifies loss exposures faced by an organisation and selects the most appropriate techniques for treating such exposures' defines:",
+  "options": {
+   "A": "risk management",
+   "B": "risk analysis",
+   "C": "insurance",
+   "D": "underwriting"
+  },
+  "answer": "A",
+  "explanation": "This is Rejda and McNamara's definition of risk management: identify loss exposures, then select the best techniques to treat them."
+ },
+ {
+  "id": "INS301-028",
+  "topic": "3. Risk Management: Meaning, Objectives and Value",
+  "question": "Which of the following is a pre-loss objective of risk management?",
+  "options": {
+   "A": "Survival of the firm",
+   "B": "Reducing anxiety",
+   "C": "Continued growth",
+   "D": "Stability of earnings"
+  },
+  "answer": "B",
+  "explanation": "Pre-loss objectives are preparing for losses economically, reducing anxiety and meeting legal obligations. Survival, growth and earnings stability are post-loss objectives."
+ },
+ {
+  "id": "INS301-029",
+  "topic": "3. Risk Management: Meaning, Objectives and Value",
+  "question": "Which of the following is a post-loss objective of risk management?",
+  "options": {
+   "A": "Continued operation of the firm",
+   "B": "Meeting legal obligations",
+   "C": "Reducing anxiety",
+   "D": "Preparing for losses in the most economical way"
+  },
+  "answer": "A",
+  "explanation": "Continued operation is a post-loss objective, along with survival, earnings stability, growth and minimising effects on others. The other options are pre-loss objectives."
+ },
+ {
+  "id": "INS301-030",
+  "topic": "3. Risk Management: Meaning, Objectives and Value",
+  "question": "Compared with survival, the post-loss goal of continuity of operations:",
+  "options": {
+   "A": "applies only to government agencies, not to private firms",
+   "B": "is less demanding, because only some activity must resume",
+   "C": "means returning exactly to the pre-loss condition within one year",
+   "D": "is stricter, as no loss may halt operations for any appreciable time"
+  },
+  "answer": "D",
+  "explanation": "Continuity of operations requires that no loss interrupts operations for any appreciable time, which is more demanding than survival (resuming some operations to some extent)."
+ },
+ {
+  "id": "INS301-031",
+  "topic": "3. Risk Management: Meaning, Objectives and Value",
+  "question": "Which is one of the four questions a risk management strategy should answer?",
+  "options": {
+   "A": "Which insurer pays the highest commission to the firm?",
+   "B": "How can the organisation avoid paying tax on its profits?",
+   "C": "Who was to blame for the organisation's last loss?",
+   "D": "If something happens, how will the organisation pay for it?"
+  },
+  "answer": "D",
+  "explanation": "The four questions are: what can go wrong, how will it affect the organisation, what can be done, and if something happens, how will the organisation pay for it."
+ },
+ {
+  "id": "INS301-032",
+  "topic": "3. Risk Management: Meaning, Objectives and Value",
+  "question": "Which of these is a reason for managing risk?",
+  "options": {
+   "A": "It assists strategic planning and reduces costly surprises",
+   "B": "It guarantees higher sales and market share every year",
+   "C": "It eliminates every possible loss the firm could face",
+   "D": "It removes the need for any insurance cover at all"
+  },
+  "answer": "A",
+  "explanation": "Risk management assists strategic planning, reduces unexpected and costly surprises, improves resource allocation and helps define insurance needs. It cannot eliminate every loss or guarantee sales."
+ },
+ {
+  "id": "INS301-033",
+  "topic": "3. Risk Management: Meaning, Objectives and Value",
+  "question": "The main difference between risk management and insurance management is that risk management:",
+  "options": {
+   "A": "relies only on buying insurance at the lowest premium",
+   "B": "covers all risks and all techniques, not just insurance",
+   "C": "deals only with insurable pure risks and buying cover",
+   "D": "ignores the total cost of risk to the organisation"
+  },
+  "answer": "B",
+  "explanation": "Risk management covers insurable and uninsurable risks and uses avoidance, loss control, retention, non-insurance transfer and insurance. Insurance management focuses on insurable pure risks and buying cover."
+ },
+ {
+  "id": "INS301-034",
+  "topic": "3. Risk Management: Meaning, Objectives and Value",
+  "question": "Which is a typical role of a risk manager?",
+  "options": {
+   "A": "Approving all marketing campaigns and advertising budgets",
+   "B": "Setting the company's dividend policy for shareholders",
+   "C": "Maintaining risk registers and building risk awareness",
+   "D": "Preparing the company's statutory tax return each year"
+  },
+  "answer": "C",
+  "explanation": "A risk manager plans and runs the risk process, identifies and assesses risks, maintains risk registers, reports on risk, checks compliance and builds risk awareness and culture."
+ },
+ {
+  "id": "INS301-035",
+  "topic": "3. Risk Management: Meaning, Objectives and Value",
+  "question": "Enterprise risk management (ERM) is best described as:",
+  "options": {
+   "A": "a holistic approach that manages all risks together, linked to strategy",
+   "B": "a type of insurance policy sold to large firms to cover all risks",
+   "C": "the internal audit of the firm's financial statements only",
+   "D": "managing each risk separately in its own departmental silo"
+  },
+  "answer": "A",
+  "explanation": "ERM is a holistic, organisation-wide approach that manages all of a firm's risks together, integrated with strategy, instead of in separate silos."
+ },
+ {
+  "id": "INS301-036",
+  "topic": "3. Risk Management: Meaning, Objectives and Value",
+  "question": "Risk management increases shareholder wealth mainly by:",
+  "options": {
+   "A": "paying higher premiums for broader insurance cover",
+   "B": "raising the firm's total cost of risk to fund reserves",
+   "C": "avoiding all speculative activities and new investments",
+   "D": "reducing the total cost of risk and stabilising cash flows"
+  },
+  "answer": "D",
+  "explanation": "Risk management adds value when it reduces the total cost of risk and makes cash flows more stable, which raises the firm's value."
+ },
+ {
+  "id": "INS301-037",
+  "topic": "4. Risk Management Framework, Risk Appetite and Risk Culture",
+  "question": "Which list gives the components of a risk management framework?",
+  "options": {
+   "A": "Structure, resources, risk culture, tools and techniques",
+   "B": "Identify, analyse, evaluate, treat, monitor",
+   "C": "Avoid, reduce, transfer, accept",
+   "D": "Control environment, risk assessment, control activities, information, monitoring"
+  },
+  "answer": "A",
+  "explanation": "A risk management framework consists of a risk management structure, resources, risk culture, and tools and techniques. The other lists are treatment options, process steps and COSO internal control components."
+ },
+ {
+  "id": "INS301-038",
+  "topic": "4. Risk Management Framework, Risk Appetite and Risk Culture",
+  "question": "ISO 31000:2018 defines risk as:",
+  "options": {
+   "A": "the variation of actual from expected loss",
+   "B": "the probability of a loss",
+   "C": "the cause of a loss",
+   "D": "the effect of uncertainty on objectives"
+  },
+  "answer": "D",
+  "explanation": "ISO 31000:2018 defines risk as the effect of uncertainty on objectives."
+ },
+ {
+  "id": "INS301-039",
+  "topic": "4. Risk Management Framework, Risk Appetite and Risk Culture",
+  "question": "Which is one of the five components of the COSO ERM framework (2017)?",
+  "options": {
+   "A": "Control activities",
+   "B": "Governance and culture",
+   "C": "Segregation of duties",
+   "D": "Risk retention"
+  },
+  "answer": "B",
+  "explanation": "COSO ERM (2017) has five components: governance and culture; strategy and objective-setting; performance; review and revision; information, communication and reporting. Control activities belong to the COSO internal control framework."
+ },
+ {
+  "id": "INS301-040",
+  "topic": "4. Risk Management Framework, Risk Appetite and Risk Culture",
+  "question": "The amount of risk an organisation is willing to take or accept in pursuit of its strategic objectives is its:",
+  "options": {
+   "A": "risk appetite",
+   "B": "risk tolerance",
+   "C": "risk capacity",
+   "D": "residual risk"
+  },
+  "answer": "A",
+  "explanation": "Risk appetite is the amount of risk an organisation is willing to accept while pursuing its goals, before action is needed to reduce it."
+ },
+ {
+  "id": "INS301-041",
+  "topic": "4. Risk Management Framework, Risk Appetite and Risk Culture",
+  "question": "The acceptable minimum and maximum variation levels for a business unit or risk category describe:",
+  "options": {
+   "A": "risk culture",
+   "B": "risk attitude",
+   "C": "risk appetite",
+   "D": "risk tolerance"
+  },
+  "answer": "D",
+  "explanation": "Risk tolerance sets the acceptable minimum and maximum variation for a company, unit, initiative or risk category. It is linked to, but more specific than, risk appetite."
+ },
+ {
+  "id": "INS301-042",
+  "topic": "4. Risk Management Framework, Risk Appetite and Risk Culture",
+  "question": "'How much risk can the organisation absorb?' refers to:",
+  "options": {
+   "A": "risk culture",
+   "B": "risk seeking",
+   "C": "risk capacity",
+   "D": "risk behaviour"
+  },
+  "answer": "C",
+  "explanation": "Risk capacity is how much risk the organisation can absorb. It is one of the factors influencing risk appetite."
+ },
+ {
+  "id": "INS301-043",
+  "topic": "4. Risk Management Framework, Risk Appetite and Risk Culture",
+  "question": "Which is NOT listed as a factor influencing risk appetite?",
+  "options": {
+   "A": "The colour of the company logo",
+   "B": "The industry it operates in",
+   "C": "The actions of competitors",
+   "D": "The prevailing company culture"
+  },
+  "answer": "A",
+  "explanation": "Factors influencing risk appetite include industry, company culture, competitors, nature of objectives, financial strength, risk profile, risk capacity and qualitative and quantitative risk assessment."
+ },
+ {
+  "id": "INS301-044",
+  "topic": "4. Risk Management Framework, Risk Appetite and Risk Culture",
+  "question": "A person who gives up a good chance of higher profit in order to get a more certain, smaller result is:",
+  "options": {
+   "A": "risk tolerant by policy",
+   "B": "risk neutral",
+   "C": "risk seeking",
+   "D": "risk averse"
+  },
+  "answer": "D",
+  "explanation": "A risk-averse person prefers certain outcomes to uncertain ones and settles for less than expected to get certainty."
+ },
+ {
+  "id": "INS301-045",
+  "topic": "4. Risk Management Framework, Risk Appetite and Risk Culture",
+  "question": "A decision maker who is indifferent to risk and decides only on expected monetary value is:",
+  "options": {
+   "A": "risk neutral",
+   "B": "risk seeking",
+   "C": "risk averse",
+   "D": "risk capacity-driven"
+  },
+  "answer": "A",
+  "explanation": "A risk-neutral person is indifferent to risk and bases decisions exclusively on expected monetary value."
+ },
+ {
+  "id": "INS301-046",
+  "topic": "4. Risk Management Framework, Risk Appetite and Risk Culture",
+  "question": "The values, beliefs, knowledge and understanding of risk shared by a group with a common purpose is:",
+  "options": {
+   "A": "risk behaviour",
+   "B": "risk culture",
+   "C": "risk appetite",
+   "D": "risk attitude"
+  },
+  "answer": "B",
+  "explanation": "Risk culture is the shared values, beliefs, knowledge and understanding of risk in a group. Risk behaviour is the observable actions; risk attitude is a chosen state of mind."
+ },
+ {
+  "id": "INS301-047",
+  "topic": "4. Risk Management Framework, Risk Appetite and Risk Culture",
+  "question": "Which is one of the impacts of risk culture on a firm's risk management framework?",
+  "options": {
+   "A": "It removes the need for a risk register or risk reporting",
+   "B": "It replaces the need for insurance and risk transfer",
+   "C": "It guarantees that no losses will ever occur in the firm",
+   "D": "It can prevent the appearance of condoning wrong behaviour"
+  },
+  "answer": "D",
+  "explanation": "Risk culture affects risk appetite, attitudes, objective setting and the ability to take the right risks safely, and it can prevent the appearance of condoning wrong behaviour that arises from inconsistent messages."
+ },
+ {
+  "id": "INS301-048",
+  "topic": "5. The Risk Management Process",
+  "question": "Which is the correct order of the five-step risk management process?",
+  "options": {
+   "A": "Analyse, identify, treat, evaluate, monitor",
+   "B": "Identify, treat, analyse, evaluate, monitor",
+   "C": "Identify, analyse, evaluate, treat, monitor and review",
+   "D": "Treat, identify, analyse, monitor, evaluate"
+  },
+  "answer": "C",
+  "explanation": "The five steps are: identify potential risks, analyse the risk, evaluate or rank the risk, treat the risk, then monitor results and review."
+ },
+ {
+  "id": "INS301-049",
+  "topic": "5. The Risk Management Process",
+  "question": "The key question at the risk identification stage is:",
+  "options": {
+   "A": "What can go wrong?",
+   "B": "Which insurer is cheapest?",
+   "C": "How much did the last loss cost?",
+   "D": "Who will audit the accounts?"
+  },
+  "answer": "A",
+  "explanation": "Risk identification asks 'What can go wrong?'. Analysis then asks about likelihood and impact."
+ },
+ {
+  "id": "INS301-050",
+  "topic": "5. The Risk Management Process",
+  "question": "At which step are the frequency and severity of each identified risk measured?",
+  "options": {
+   "A": "Treatment",
+   "B": "Identification",
+   "C": "Analysis",
+   "D": "Monitoring"
+  },
+  "answer": "C",
+  "explanation": "In the analysis step the frequency and severity (likelihood and impact) of each risk are measured."
+ },
+ {
+  "id": "INS301-051",
+  "topic": "5. The Risk Management Process",
+  "question": "Why must the risk management process be monitored and reviewed regularly?",
+  "options": {
+   "A": "Because the organisation and its risks keep changing",
+   "B": "Because risks never change once identified",
+   "C": "Because insurance policies expire every single month",
+   "D": "Because regulators demand daily written risk reports"
+  },
+  "answer": "A",
+  "explanation": "The organisation and its landscape change continuously, and so does its risk exposure, so the process must be revisited regularly."
+ },
+ {
+  "id": "INS301-052",
+  "topic": "5. The Risk Management Process",
+  "question": "In the four-step loss-exposure version of the process, which step comes immediately after analysing loss exposures?",
+  "options": {
+   "A": "Buy insurance",
+   "B": "Identify loss exposures",
+   "C": "Select the appropriate techniques",
+   "D": "Implement and monitor the programme"
+  },
+  "answer": "C",
+  "explanation": "The four steps are identify loss exposures, analyse them, select appropriate techniques, then implement and monitor the programme."
+ },
+ {
+  "id": "INS301-053",
+  "topic": "5. The Risk Management Process",
+  "question": "Why is loss severity considered more important than loss frequency in analysing exposures?",
+  "options": {
+   "A": "Because frequent losses are always fully insured anyway",
+   "B": "Because a single catastrophic loss could wipe out the firm",
+   "C": "Because loss frequency never changes from year to year",
+   "D": "Because severity is easier to measure than frequency"
+  },
+  "answer": "B",
+  "explanation": "Severity matters more because one catastrophic loss could destroy the firm, while frequent small losses can usually be absorbed."
+ },
+ {
+  "id": "INS301-054",
+  "topic": "5. The Risk Management Process",
+  "question": "Under the 4Ts, stopping the activity that gives rise to a risk is called:",
+  "options": {
+   "A": "Terminate",
+   "B": "Treat",
+   "C": "Tolerate",
+   "D": "Transfer"
+  },
+  "answer": "A",
+  "explanation": "Terminate means avoiding the risk by stopping the activity, product line, market or business unit. Tolerate is acceptance, treat is reduction, transfer is sharing."
+ },
+ {
+  "id": "INS301-055",
+  "topic": "5. The Risk Management Process",
+  "question": "The risk that remains after controls have been applied is:",
+  "options": {
+   "A": "speculative risk",
+   "B": "inherent risk",
+   "C": "residual risk",
+   "D": "fundamental risk"
+  },
+  "answer": "C",
+  "explanation": "Residual risk is what remains after controls. Only residual risk should finally be measured against the risk appetite."
+ },
+ {
+  "id": "INS301-056",
+  "topic": "5. The Risk Management Process",
+  "question": "Good practice for monitoring risks includes:",
+  "options": {
+   "A": "reviewing only insured risks, once every three years",
+   "B": "reviewing all risks at least annually, serious ones more often",
+   "C": "keeping the risk register secret from the board and stakeholders",
+   "D": "reviewing risks only after a major loss has occurred"
+  },
+  "answer": "B",
+  "explanation": "All risks should be reviewed at least annually, serious risks more often, with reports to senior management and the board, using a standard format such as a risk register."
+ },
+ {
+  "id": "INS301-057",
+  "topic": "5. The Risk Management Process",
+  "question": "In the ISO 31000:2018 process, risk assessment consists of:",
+  "options": {
+   "A": "risk treatment, monitoring and review",
+   "B": "risk identification, analysis and evaluation",
+   "C": "insurance purchase, claims handling and recovery",
+   "D": "communication, consultation and recording"
+  },
+  "answer": "B",
+  "explanation": "ISO 31000 treats risk assessment as the umbrella for risk identification, risk analysis and risk evaluation."
+ },
+ {
+  "id": "INS301-058",
+  "topic": "5. The Risk Management Process",
+  "question": "Which is good advice when writing a risk description for the register?",
+  "options": {
+   "A": "Separate the risk into its cause and its possible effect",
+   "B": "Leave out the likelihood",
+   "C": "Use long, general phrases like 'IT problems'",
+   "D": "Describe only the symptoms"
+  },
+  "answer": "A",
+  "explanation": "A good risk description separates cause and effect, is concise and clear, and does not concentrate on symptoms only."
+ },
+ {
+  "id": "INS301-059",
+  "topic": "6. Risk Identification",
+  "question": "Risk identification is described as the most important step in the risk management process because:",
+  "options": {
+   "A": "it is the cheapest and quickest step to carry out",
+   "B": "an unidentified risk cannot be treated by the later steps",
+   "C": "it is always carried out by the firm's insurers",
+   "D": "it needs to be done only once, when the firm is formed"
+  },
+  "answer": "B",
+  "explanation": "If a risk is not identified, none of the later steps can be applied to it, which is why identification is the first and perhaps most important step."
+ },
+ {
+  "id": "INS301-060",
+  "topic": "6. Risk Identification",
+  "question": "Which is the FIRST of the key steps for identifying risks?",
+  "options": {
+   "A": "Document the identified risks in a risk register",
+   "B": "Apply checklists, flowcharts and brainstorming",
+   "C": "Understand the objectives and key success factors",
+   "D": "Assess the effectiveness of the identification process"
+  },
+  "answer": "C",
+  "explanation": "The process starts by understanding the organisation's objectives and key success factors, then gathering information, applying tools, documenting risks and the process, and assessing effectiveness."
+ },
+ {
+  "id": "INS301-061",
+  "topic": "6. Risk Identification",
+  "question": "Which of these is an INTERNAL source of risk information?",
+  "options": {
+   "A": "Emergency services",
+   "B": "Insurers' claims files",
+   "C": "Newspapers and magazines",
+   "D": "Auditors' reports held by the firm"
+  },
+  "answer": "D",
+  "explanation": "Internal sources are people, meetings, committees, documents (such as auditors' reports, procedure manuals, insurance documents) and observation. The others are external sources."
+ },
+ {
+  "id": "INS301-062",
+  "topic": "6. Risk Identification",
+  "question": "Which of these is an EXTERNAL source of risk information?",
+  "options": {
+   "A": "Observation by risk staff",
+   "B": "Conferences",
+   "C": "Committees",
+   "D": "Procedure manuals"
+  },
+  "answer": "B",
+  "explanation": "Conferences are external sources, along with government bodies, professional institutions, insurers, emergency services, consultants, the media and company reports."
+ },
+ {
+  "id": "INS301-063",
+  "topic": "6. Risk Identification",
+  "question": "A diagram showing the sequence of activities from raw materials to delivery, used to spot bottlenecks, is a:",
+  "options": {
+   "A": "fault tree",
+   "B": "flowchart",
+   "C": "risk register",
+   "D": "organisational chart"
+  },
+  "answer": "B",
+  "explanation": "A flowchart depicts the sequence of activities in a process and can reveal bottlenecks and where the supply or delivery chain can break."
+ },
+ {
+  "id": "INS301-064",
+  "topic": "6. Risk Identification",
+  "question": "Which technique starts from a failure to deliver a critical material and looks backward for its possible causes?",
+  "options": {
+   "A": "Flowchart",
+   "B": "Brainstorming",
+   "C": "Fault tree",
+   "D": "Organisational chart"
+  },
+  "answer": "C",
+  "explanation": "A fault tree starts with the failure and looks backward to find its causes, unlike a flowchart, which follows the process forward to the end result."
+ },
+ {
+  "id": "INS301-065",
+  "topic": "6. Risk Identification",
+  "question": "Which statement about questionnaires and checklists is correct?",
+  "options": {
+   "A": "A questionnaire captures more descriptive information than a checklist",
+   "B": "A checklist captures more descriptive information than a questionnaire",
+   "C": "Neither can be used when information gathering is delegated",
+   "D": "Both always require a specialist risk surveyor to complete"
+  },
+  "answer": "A",
+  "explanation": "A questionnaire captures more descriptive information and is usually sent to someone else; a checklist simply prompts answers in a set way."
+ },
+ {
+  "id": "INS301-066",
+  "topic": "6. Risk Identification",
+  "question": "Which is an ADVANTAGE of checklists and questionnaires?",
+  "options": {
+   "A": "They may be completed by someone with reasons to suppress information",
+   "B": "They can be ambiguous to the reader",
+   "C": "They are a cheap and efficient way of collating large amounts of information",
+   "D": "They may be completed too quickly"
+  },
+  "answer": "C",
+  "explanation": "A key advantage is that they are a cheap and efficient way to collate large amounts of information. The other options are disadvantages."
+ },
+ {
+  "id": "INS301-067",
+  "topic": "6. Risk Identification",
+  "question": "Which is a disadvantage of physical inspection?",
+  "options": {
+   "A": "It ends with a survey report containing recommendations",
+   "B": "It is carried out by specialist fire and security surveyors",
+   "C": "It gives the surveyor a clear, first-hand picture of the site",
+   "D": "It shows only exposures visible on the day of the survey"
+  },
+  "answer": "D",
+  "explanation": "A surveyor can see only exposures present and visible on the survey day. Other disadvantages: cost, unrealistic confidence, inaccessible supplier premises, and managers abdicating responsibility."
+ },
+ {
+  "id": "INS301-068",
+  "topic": "6. Risk Identification",
+  "question": "A process in which individuals review the controls they are responsible for and report the results upwards is:",
+  "options": {
+   "A": "physical inspection",
+   "B": "a risk map",
+   "C": "an organisational chart",
+   "D": "control self-assessment"
+  },
+  "answer": "D",
+  "explanation": "Control self-assessment (CSA) requires individuals to self-review the risk controls they are responsible for and communicate results upwards through management."
+ },
+ {
+  "id": "INS301-069",
+  "topic": "6. Risk Identification",
+  "question": "Which stakeholder's main interest is the repayment of loans and interest?",
+  "options": {
+   "A": "Distributors",
+   "B": "Employees",
+   "C": "Lenders/banks",
+   "D": "Customers"
+  },
+  "answer": "C",
+  "explanation": "Lenders and banks are mainly interested in repayment of loans and interest. Employees want a safe workplace and job security; customers want quality and reliable service."
+ },
+ {
+  "id": "INS301-070",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "Risk analysis is best described as:",
+  "options": {
+   "A": "buying insurance for every exposure the firm faces",
+   "B": "reporting identified risks to the shareholders only",
+   "C": "measuring and quantifying risk by probability and severity",
+   "D": "writing and approving the firm's risk management policy"
+  },
+  "answer": "C",
+  "explanation": "Risk analysis measures and quantifies risk by calculating the probability and severity of loss."
+ },
+ {
+  "id": "INS301-071",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "Which is the correct four-step risk analysis procedure?",
+  "options": {
+   "A": "Information gathering, evaluation, report preparation, presentation",
+   "B": "Hazard identification, risk evaluation, risk treatment, monitoring and review",
+   "C": "Risk avoidance, risk reduction, risk transfer, risk acceptance",
+   "D": "Hazard identification, exposure–effect, exposure assessment, risk characterisation"
+  },
+  "answer": "D",
+  "explanation": "Risk analysis consists of hazard identification, evaluating the relationship between exposure and adverse effects, exposure assessment and risk characterisation."
+ },
+ {
+  "id": "INS301-072",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "A firm estimates a 90% chance that its rent will rise next year, costing an extra ₦800,000. The risk value is:",
+  "options": {
+   "A": "₦720,000",
+   "B": "₦800,000",
+   "C": "₦880,000",
+   "D": "₦80,000"
+  },
+  "answer": "A",
+  "explanation": "Risk value = probability × cost = 0.90 × ₦800,000 = ₦720,000."
+ },
+ {
+  "id": "INS301-073",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "Risk A has a 30% chance of a ₦2,500,000 loss; Risk B has a 60% chance of a ₦1,000,000 loss. Using risk value, which statement is correct?",
+  "options": {
+   "A": "Risk A ranks higher: ₦750,000 against ₦600,000",
+   "B": "Risk B ranks higher because it is more likely",
+   "C": "Risk A ranks higher: ₦2,500,000 against ₦1,000,000",
+   "D": "Both rank equally at ₦600,000"
+  },
+  "answer": "A",
+  "explanation": "Risk A = 0.30 × 2,500,000 = ₦750,000; Risk B = 0.60 × 1,000,000 = ₦600,000. Risk A ranks higher despite lower probability, because its cost is much larger."
+ },
+ {
+  "id": "INS301-074",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "Qualitative risk analysis methods are most appropriate when:",
+  "options": {
+   "A": "large, reliable statistical databases are available",
+   "B": "the risk can be measured exactly",
+   "C": "the level of risk is low or numerical data are inadequate",
+   "D": "a Monte Carlo simulation is required"
+  },
+  "answer": "C",
+  "explanation": "Qualitative methods rely on judgement and are used when the level of risk is low and does not justify a full analysis, or when numerical data are inadequate."
+ },
+ {
+  "id": "INS301-075",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "The Delphi technique is an example of:",
+  "options": {
+   "A": "a quantitative method using Monte Carlo simulation",
+   "B": "a qualitative method using expert judgement",
+   "C": "a risk financing method, like self-insurance",
+   "D": "a physical inspection by specialist surveyors"
+  },
+  "answer": "B",
+  "explanation": "The Delphi technique gathers the judgement of specialists and experts, so it is a qualitative method."
+ },
+ {
+  "id": "INS301-076",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "Using word classifications such as high, medium and low linked to a numerical scale describes:",
+  "options": {
+   "A": "qualitative methods",
+   "B": "statistical analysis of risk",
+   "C": "Monte Carlo simulation",
+   "D": "semi-quantitative methods"
+  },
+  "answer": "D",
+  "explanation": "Semi-quantitative methods use word classifications tied to a scale for calculating the level of risk."
+ },
+ {
+  "id": "INS301-077",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "Which is a quantitative risk analysis method?",
+  "options": {
+   "A": "Evaluation by multidisciplinary groups",
+   "B": "Brainstorming",
+   "C": "Structured interviews",
+   "D": "Computer simulation such as the Monte Carlo method"
+  },
+  "answer": "D",
+  "explanation": "Quantitative methods include analysis of likelihood, analysis of consequences and computer simulation (e.g. Monte Carlo). The others are qualitative."
+ },
+ {
+  "id": "INS301-078",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "Which statement correctly distinguishes risk assessment from risk analysis?",
+  "options": {
+   "A": "Risk assessment deals only with risks that are already insured",
+   "B": "They are identical terms that can be used interchangeably",
+   "C": "Risk assessment is broader; risk analysis is one part of it",
+   "D": "Risk analysis is broader; risk assessment is one part of it"
+  },
+  "answer": "C",
+  "explanation": "Risk assessment is the broader process (analysing, evaluating, reporting and planning action). Risk analysis is its measuring component, and one assessment can include several analyses."
+ },
+ {
+  "id": "INS301-079",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "Killer risks are risks that:",
+  "options": {
+   "A": "are always fully insured by the firm",
+   "B": "could destroy an entire organisation",
+   "C": "arise only from natural disasters",
+   "D": "affect only one employee or department"
+  },
+  "answer": "B",
+  "explanation": "Killer risks are those with the potential to destroy an entire organisation, e.g. loss of licence or financial insolvency."
+ },
+ {
+  "id": "INS301-080",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "Which is one of the three qualities shared by most killer risks?",
+  "options": {
+   "A": "They are very difficult for managers to identify",
+   "B": "They affect only speculative business activities",
+   "C": "They are politically easy to introduce and accept",
+   "D": "They are a leading indicator of high-severity events"
+  },
+  "answer": "D",
+  "explanation": "Most killer risks are politically difficult to introduce, easily identifiable, and a leading indicator of high-severity risk events."
+ },
+ {
+  "id": "INS301-081",
+  "topic": "7. Risk Analysis and Risk Assessment",
+  "question": "Which of these is an example of a killer risk arising from operational failure?",
+  "options": {
+   "A": "A small rise in the electricity tariff for offices",
+   "B": "A minor theft of office stationery by a cleaner",
+   "C": "Loss of regulatory approval or licence to operate",
+   "D": "A single day's absence of one junior staff member"
+  },
+  "answer": "C",
+  "explanation": "Loss of regulatory approval or licences can end a firm's ability to operate, making it a killer risk. The others are minor."
+ },
+ {
+  "id": "INS301-082",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "Which type of risk analysis and management tool focuses on quantifying how technological and economic risks may affect a system's cost?",
+  "options": {
+   "A": "Investment and portfolio risk analysis",
+   "B": "Cost risk analysis",
+   "C": "Threat analysis",
+   "D": "Strategic and capability risk analysis"
+  },
+  "answer": "B",
+  "explanation": "Cost risk analysis quantifies how technological and economic risks may affect a system's cost, using probability methods."
+ },
+ {
+  "id": "INS301-083",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "Before selecting a risk analysis tool, an organisation should first:",
+  "options": {
+   "A": "buy the most expensive risk software available",
+   "B": "insure all its assets against every peril",
+   "C": "hire external auditors to review its accounts",
+   "D": "define its risk analysis and management process"
+  },
+  "answer": "D",
+  "explanation": "The organisation should define its risk process first; the tool must support the process."
+ },
+ {
+  "id": "INS301-084",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "Which is a criterion for selecting a risk analysis and management tool?",
+  "options": {
+   "A": "Whether competitors use it",
+   "B": "Availability of data for the tool's analysis",
+   "C": "The number of pages in its manual",
+   "D": "The tool's brand colour"
+  },
+  "answer": "B",
+  "explanation": "Selection criteria are: alignment with objectives, support for decision making, accessibility, availability of data, level of detail and integration with other processes."
+ },
+ {
+  "id": "INS301-085",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "A list of hazards an organisation faces, based on its operations, processes and activities, is a:",
+  "options": {
+   "A": "hazard index",
+   "B": "business impact analysis",
+   "C": "hazard catalogue",
+   "D": "risk appetite statement"
+  },
+  "answer": "C",
+  "explanation": "A hazard catalogue lists the hazards the organisation faces and continually prompts the risk manager about the range of risks carried."
+ },
+ {
+  "id": "INS301-086",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "Which is a statistical challenge of risk modelling?",
+  "options": {
+   "A": "Too little paperwork",
+   "B": "Too many analysts",
+   "C": "Model misspecification",
+   "D": "Excess budget"
+  },
+  "answer": "C",
+  "explanation": "Statistical challenges include model misspecification, inefficiency, data problems and selection bias, robustness over time and inappropriate use."
+ },
+ {
+  "id": "INS301-087",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "Three exposures have hazard quotients of 0.4, 0.3 and 0.5. What is the hazard index and what does it indicate?",
+  "options": {
+   "A": "1.2; the combined exposure is of concern",
+   "B": "0.5; no concern",
+   "C": "0.06; no concern",
+   "D": "1.2; no adverse effects expected"
+  },
+  "answer": "A",
+  "explanation": "Hazard index = sum of hazard quotients = 0.4 + 0.3 + 0.5 = 1.2. A value above 1 means the effects are of concern; 1.0 or less means no adverse effects are expected."
+ },
+ {
+  "id": "INS301-088",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "In a probability–impact matrix, a risk with probability 0.70 and impact 0.40 has a score of:",
+  "options": {
+   "A": "0.30",
+   "B": "0.28",
+   "C": "0.11",
+   "D": "1.10"
+  },
+  "answer": "B",
+  "explanation": "Score = probability × impact = 0.70 × 0.40 = 0.28. In the standard table this falls in the red (highest priority) band."
+ },
+ {
+  "id": "INS301-089",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "A risk rated 'probable' (0.50) with 'moderate' impact (0.20) has a matrix score of:",
+  "options": {
+   "A": "0.70",
+   "B": "0.10",
+   "C": "0.01",
+   "D": "0.25"
+  },
+  "answer": "B",
+  "explanation": "Score = 0.50 × 0.20 = 0.10, which falls in the yellow (medium priority) band of the standard table."
+ },
+ {
+  "id": "INS301-090",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "A risk with very low probability (0.10) and low impact (0.10) scores:",
+  "options": {
+   "A": "0.01",
+   "B": "1.00",
+   "C": "0.20",
+   "D": "0.10"
+  },
+  "answer": "A",
+  "explanation": "Score = 0.10 × 0.10 = 0.01, a green (low priority) cell."
+ },
+ {
+  "id": "INS301-091",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "On the impact scale, a cost impact of more than 40% is rated:",
+  "options": {
+   "A": "Low (0.10)",
+   "B": "Moderate (0.20)",
+   "C": "Very high (0.80)",
+   "D": "High (0.40)"
+  },
+  "answer": "C",
+  "explanation": "Cost impact above 40% is 'very high', value 0.80. 20–40% is high (0.40) and 10–20% is moderate (0.20)."
+ },
+ {
+  "id": "INS301-092",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "On the probability scale, a risk event that is 'more likely than not to occur' is rated:",
+  "options": {
+   "A": "0.50",
+   "B": "0.90",
+   "C": "0.30",
+   "D": "0.70"
+  },
+  "answer": "D",
+  "explanation": "'High' probability (0.70) means the event is more likely than not to occur. 0.90 means expected to occur; 0.50 may or may not occur."
+ },
+ {
+  "id": "INS301-093",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "In the harm severity categories of a risk matrix, 'one death or multiple severe injuries' is:",
+  "options": {
+   "A": "Catastrophic",
+   "B": "Negligible",
+   "C": "Critical",
+   "D": "Marginal"
+  },
+  "answer": "C",
+  "explanation": "Critical means one death or multiple severe injuries. Catastrophic is multiple deaths; marginal is one severe injury or multiple minor injuries; negligible is one minor injury."
+ },
+ {
+  "id": "INS301-094",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "In the example risk matrix, a 'possible' event with 'catastrophic' severity is rated:",
+  "options": {
+   "A": "Extreme",
+   "B": "High",
+   "C": "Moderate",
+   "D": "Low"
+  },
+  "answer": "A",
+  "explanation": "In the example matrix every catastrophic-severity cell from 'unlikely' to 'certain' is rated extreme."
+ },
+ {
+  "id": "INS301-095",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "The worst loss that could possibly happen is the:",
+  "options": {
+   "A": "maximum possible loss",
+   "B": "probable maximum loss",
+   "C": "average severity",
+   "D": "expected loss"
+  },
+  "answer": "A",
+  "explanation": "Maximum possible loss is the worst loss that could possibly occur. Probable maximum loss is the worst loss likely to happen, usually smaller."
+ },
+ {
+  "id": "INS301-096",
+  "topic": "8. Risk Analysis Tools, Matrices and Loss Measures",
+  "question": "Event tree analysis differs from fault tree analysis because an event tree:",
+  "options": {
+   "A": "starts from an initiating event and works forward to possible outcomes",
+   "B": "starts from a top failure and works backward to causes",
+   "C": "is used only for financial risk",
+   "D": "cannot be used with probabilities"
+  },
+  "answer": "A",
+  "explanation": "An event tree works forward from an initiating event to outcomes (inductive); a fault tree starts from a top failure event and works backward to causes (deductive)."
+ },
+ {
+  "id": "INS301-097",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "A firm with 400 vehicles had 12 accidents last year. The loss frequency is:",
+  "options": {
+   "A": "12",
+   "B": "0.03",
+   "C": "33.3",
+   "D": "0.3"
+  },
+  "answer": "B",
+  "explanation": "Frequency = number of losses ÷ exposure units = 12 ÷ 400 = 0.03, i.e. 3 accidents per 100 vehicles per year."
+ },
+ {
+  "id": "INS301-098",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "The 12 accidents in the fleet cost ₦18,000,000 in total. The average loss severity is:",
+  "options": {
+   "A": "₦1,500,000",
+   "B": "₦18,000,000",
+   "C": "₦150,000",
+   "D": "₦45,000"
+  },
+  "answer": "A",
+  "explanation": "Average severity = total losses ÷ number of losses = ₦18,000,000 ÷ 12 = ₦1,500,000."
+ },
+ {
+  "id": "INS301-099",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "Using a frequency of 0.03 and average severity of ₦1,500,000, the expected loss per vehicle is:",
+  "options": {
+   "A": "₦4,500",
+   "B": "₦45,000",
+   "C": "₦1,530,000",
+   "D": "₦450,000"
+  },
+  "answer": "B",
+  "explanation": "Expected loss = frequency × severity = 0.03 × ₦1,500,000 = ₦45,000 per vehicle (400 × ₦45,000 = ₦18,000,000)."
+ },
+ {
+  "id": "INS301-100",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "The probabilities of all possible outcomes in a probability distribution must add up to:",
+  "options": {
+   "A": "0.5",
+   "B": "0",
+   "C": "1",
+   "D": "100 in naira"
+  },
+  "answer": "C",
+  "explanation": "Probabilities lie between 0 and 1 and the probabilities of all possible outcomes must sum to 1."
+ },
+ {
+  "id": "INS301-101",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "A warehouse's annual loss is ₦0 with probability 0.80, ₦100,000 with probability 0.15 and ₦1,000,000 with probability 0.05. The expected loss is:",
+  "options": {
+   "A": "₦65,000",
+   "B": "₦366,667",
+   "C": "₦1,100,000",
+   "D": "₦50,000"
+  },
+  "answer": "A",
+  "explanation": "Expected loss = 0 × 0.80 + 100,000 × 0.15 + 1,000,000 × 0.05 = 0 + 15,000 + 50,000 = ₦65,000."
+ },
+ {
+  "id": "INS301-102",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "For the same warehouse (expected loss ₦65,000), the standard deviation of annual loss is approximately:",
+  "options": {
+   "A": "₦65,000",
+   "B": "₦935,000",
+   "C": "₦217,428",
+   "D": "₦47,275"
+  },
+  "answer": "C",
+  "explanation": "Variance = 0.80(0 − 65,000)² + 0.15(100,000 − 65,000)² + 0.05(1,000,000 − 65,000)² = 47,275,000,000; σ = √47,275,000,000 ≈ ₦217,428."
+ },
+ {
+  "id": "INS301-103",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "The coefficient of variation for the warehouse (σ ≈ ₦217,428, mean ₦65,000) is about:",
+  "options": {
+   "A": "3.35",
+   "B": "152,428",
+   "C": "1.00",
+   "D": "0.30"
+  },
+  "answer": "A",
+  "explanation": "CV = σ ÷ mean = 217,428 ÷ 65,000 ≈ 3.35. It measures risk relative to the expected loss."
+ },
+ {
+  "id": "INS301-104",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "According to the law of large numbers, as the number of exposure units increases:",
+  "options": {
+   "A": "actual results move further from expected results, so risk rises",
+   "B": "the chance of loss for each exposure unit always rises",
+   "C": "the expected loss per unit doubles with each new unit",
+   "D": "actual results approach expected results, so objective risk falls"
+  },
+  "answer": "D",
+  "explanation": "The law of large numbers says actual results approach expected results as exposures grow, so objective risk declines."
+ },
+ {
+  "id": "INS301-105",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "When people join a pooling arrangement with independent, identical losses, pooling:",
+  "options": {
+   "A": "leaves the expected loss unchanged but lowers the standard deviation",
+   "B": "reduces the expected loss per person but not its variability",
+   "C": "eliminates all losses for every member of the pool",
+   "D": "increases the standard deviation of each person's cost"
+  },
+  "answer": "A",
+  "explanation": "Pooling does not change the expected loss per person; it makes each person's cost more predictable by reducing the standard deviation."
+ },
+ {
+  "id": "INS301-106",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "Two people each face a ₦2,500 loss with probability 0.2 (expected loss ₦500, standard deviation ₦1,000), independently. If they pool and share losses equally, each person's standard deviation becomes about:",
+  "options": {
+   "A": "₦1,000",
+   "B": "₦500",
+   "C": "₦1,414",
+   "D": "₦707"
+  },
+  "answer": "D",
+  "explanation": "Each person's cost is ₦0 (p = 0.64), ₦1,250 (p = 0.32) or ₦2,500 (p = 0.04). The mean stays ₦500 and σ ≈ ₦707, which equals 1,000 ÷ √2."
+ },
+ {
+  "id": "INS301-107",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "With a standard deviation of ₦1,000 per person and 100 people in a pool with independent losses, the standard deviation of the average loss is:",
+  "options": {
+   "A": "₦10,000",
+   "B": "₦10",
+   "C": "₦1,000",
+   "D": "₦100"
+  },
+  "answer": "D",
+  "explanation": "Standard deviation of the average loss = σ ÷ √n = 1,000 ÷ √100 = ₦100."
+ },
+ {
+  "id": "INS301-108",
+  "topic": "9. Risk Measurement: Frequency, Severity, Probability and Pooling",
+  "question": "Pooling reduces risk least when members' losses are:",
+  "options": {
+   "A": "independent of one another",
+   "B": "small and frequent",
+   "C": "spread across many regions",
+   "D": "positively correlated"
+  },
+  "answer": "D",
+  "explanation": "The benefit of pooling shrinks when losses are positively correlated, as when all the houses are in one flood zone; with perfect correlation, pooling gives no reduction in risk."
+ },
+ {
+  "id": "INS301-109",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "Techniques that reduce the frequency and/or severity of losses are called:",
+  "options": {
+   "A": "non-insurance transfer",
+   "B": "risk financing",
+   "C": "risk control",
+   "D": "risk retention"
+  },
+  "answer": "C",
+  "explanation": "Risk control reduces the frequency and severity of losses. Risk financing provides funds to pay for losses that occur."
+ },
+ {
+  "id": "INS301-110",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "A pharmaceutical company withdraws a drug with serious side effects from the market. This is:",
+  "options": {
+   "A": "risk avoidance",
+   "B": "loss reduction",
+   "C": "duplication",
+   "D": "risk retention"
+  },
+  "answer": "A",
+  "explanation": "Avoidance means a loss exposure is never acquired or an existing one is abandoned, so the chance of loss is eliminated."
+ },
+ {
+  "id": "INS301-111",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "Driver training and safety programmes that reduce the number of accidents are examples of:",
+  "options": {
+   "A": "loss prevention",
+   "B": "risk transfer",
+   "C": "loss reduction",
+   "D": "separation"
+  },
+  "answer": "A",
+  "explanation": "Loss prevention reduces the frequency of loss. Driver training lowers how often accidents occur."
+ },
+ {
+  "id": "INS301-112",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "Installing an automatic fire sprinkler system is an example of:",
+  "options": {
+   "A": "avoidance",
+   "B": "non-insurance transfer",
+   "C": "loss prevention",
+   "D": "loss reduction"
+  },
+  "answer": "D",
+  "explanation": "Loss reduction reduces the severity of a loss after it occurs. Sprinklers do not stop fires starting but limit the damage."
+ },
+ {
+  "id": "INS301-113",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "Keeping a backup server ready in case the main server fails is:",
+  "options": {
+   "A": "diversification",
+   "B": "separation",
+   "C": "duplication",
+   "D": "avoidance"
+  },
+  "answer": "C",
+  "explanation": "Duplication creates a backup or spare used only if the primary fails. Separation spreads assets that are all in use across locations."
+ },
+ {
+  "id": "INS301-114",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "Storing stock in several warehouses in different locations so one disaster cannot destroy all of it is:",
+  "options": {
+   "A": "loss prevention",
+   "B": "retention",
+   "C": "separation",
+   "D": "duplication"
+  },
+  "answer": "C",
+  "explanation": "Separation disperses key assets so that a catastrophe at one location affects only that location."
+ },
+ {
+  "id": "INS301-115",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "Retention is an appropriate technique when:",
+  "options": {
+   "A": "the worst possible loss is catastrophic for the firm",
+   "B": "insurance is cheap and the possible loss is very severe",
+   "C": "the firm cannot measure or budget for its losses at all",
+   "D": "losses are highly predictable and the worst loss is not serious"
+  },
+  "answer": "D",
+  "explanation": "Retain when no other method is available, the worst possible loss is not serious, and losses are highly predictable and can be budgeted."
+ },
+ {
+  "id": "INS301-116",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "A firm that is unaware of an exposure and so ends up bearing the loss is practising:",
+  "options": {
+   "A": "self-insurance through a fund",
+   "B": "passive (unplanned) retention",
+   "C": "active (planned) retention",
+   "D": "hedging through derivatives"
+  },
+  "answer": "B",
+  "explanation": "Passive or unplanned retention happens when a firm retains a risk because it is unaware of it or under-estimated it. Active retention is deliberate."
+ },
+ {
+  "id": "INS301-117",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "Which is an advantage of non-insurance transfer?",
+  "options": {
+   "A": "The firm is never responsible if the other party cannot pay",
+   "B": "It can only be used for speculative risks",
+   "C": "It always costs more than insurance",
+   "D": "Some risks that are not insurable can be transferred"
+  },
+  "answer": "D",
+  "explanation": "Non-insurance transfers can move uninsurable risks, often cost less than insurance and can shift exposures to parties better placed to control them. If the other party cannot pay, the firm is still responsible."
+ },
+ {
+  "id": "INS301-118",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "Which is NOT one of the five key areas to decide in an organisation's insurance programme?",
+  "options": {
+   "A": "Selection of an insurer",
+   "B": "Periodic review of the programme",
+   "C": "Selection of the firm's auditors",
+   "D": "Selection of insurance coverage"
+  },
+  "answer": "C",
+  "explanation": "The five areas are selection of coverage, selection of an insurer, negotiation of terms, dissemination of information about the coverage, and periodic review. Choosing auditors is not one of them."
+ },
+ {
+  "id": "INS301-119",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "According to the frequency–severity matrix, an exposure with LOW frequency and HIGH severity is best handled by:",
+  "options": {
+   "A": "avoidance",
+   "B": "insurance",
+   "C": "loss prevention and retention",
+   "D": "retention"
+  },
+  "answer": "B",
+  "explanation": "Low-frequency, high-severity exposures suit insurance. Low/low suits retention; high frequency/low severity suits loss prevention plus retention; high/high suits avoidance."
+ },
+ {
+  "id": "INS301-120",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "An exposure with HIGH frequency and HIGH severity is best handled by:",
+  "options": {
+   "A": "insurance",
+   "B": "retention",
+   "C": "a hold-harmless agreement only",
+   "D": "avoidance"
+  },
+  "answer": "D",
+  "explanation": "When losses are both frequent and severe, insurance would be too costly and retention too dangerous, so avoidance is best."
+ },
+ {
+  "id": "INS301-121",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "A factory has a 2% yearly chance of fire. Sprinklers would cut the loss from ₦50,000,000 to ₦15,000,000 and cost ₦600,000 a year. The net annual benefit of the sprinklers is:",
+  "options": {
+   "A": "₦700,000",
+   "B": "₦35,000,000",
+   "C": "₦400,000 loss",
+   "D": "₦100,000"
+  },
+  "answer": "D",
+  "explanation": "Expected loss without = 0.02 × 50,000,000 = ₦1,000,000; with = 0.02 × 15,000,000 = ₦300,000. Saving = ₦700,000; net benefit = 700,000 − 600,000 = ₦100,000, so the sprinklers are worthwhile."
+ },
+ {
+  "id": "INS301-122",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "A shop has a 4% yearly chance of a ₦5,000,000 burglary. Security costing ₦120,000 a year cuts the chance to 1%. The net annual benefit is:",
+  "options": {
+   "A": "₦30,000",
+   "B": "₦270,000",
+   "C": "₦50,000",
+   "D": "₦150,000"
+  },
+  "answer": "A",
+  "explanation": "Expected loss falls from 0.04 × 5,000,000 = ₦200,000 to 0.01 × 5,000,000 = ₦50,000, a saving of ₦150,000. Net benefit = 150,000 − 120,000 = ₦30,000."
+ },
+ {
+  "id": "INS301-123",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "A firm runs 200 vehicles, each with a 5% yearly accident chance and an average accident cost of ₦80,000. An insurer quotes ₦1,100,000 a year. On average, retaining the risk instead of insuring saves:",
+  "options": {
+   "A": "₦800,000",
+   "B": "₦300,000",
+   "C": "₦1,100,000",
+   "D": "₦220,000"
+  },
+  "answer": "B",
+  "explanation": "Expected annual loss = 200 × 0.05 × 80,000 = ₦800,000. Average saving from retention = 1,100,000 − 800,000 = ₦300,000, provided the firm can absorb a bad year."
+ },
+ {
+  "id": "INS301-124",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "In Heinrich's domino theory, which domino should be removed to prevent an accident?",
+  "options": {
+   "A": "Ancestry and social environment",
+   "B": "The accident itself",
+   "C": "The resulting injury",
+   "D": "The unsafe act or hazard"
+  },
+  "answer": "D",
+  "explanation": "Heinrich's chain runs from ancestry/social environment to fault of person, unsafe act or hazard, accident and injury. Removing the unsafe act or hazard (the third domino) breaks the chain."
+ },
+ {
+  "id": "INS301-125",
+  "topic": "10. Risk Treatment: Risk Control and Risk Financing",
+  "question": "Which is a way insurers encourage loss control by policyholders?",
+  "options": {
+   "A": "Removing all deductibles",
+   "B": "Premium discounts for features such as sprinklers and alarms",
+   "C": "Charging the same premium regardless of safety measures",
+   "D": "Paying claims for deliberate losses"
+  },
+  "answer": "B",
+  "explanation": "Insurers promote loss control through premium discounts for safety features, deductibles that make insureds share losses, and inspections and risk surveys."
+ },
+ {
+  "id": "INS301-126",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "Internal controls are:",
+  "options": {
+   "A": "only the checks made by external auditors at year end",
+   "B": "insurance policies the business buys to cover its assets",
+   "C": "rules imposed on the business by its competitors",
+   "D": "policies and procedures that help a business meet its objectives"
+  },
+  "answer": "D",
+  "explanation": "Internal controls are policies, procedures and other activities put in place so the business can achieve objectives such as reliable reporting, compliance, efficiency and fraud avoidance."
+ },
+ {
+  "id": "INS301-127",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "Requiring two signatures on all large payments is mainly a:",
+  "options": {
+   "A": "preventive control",
+   "B": "detective control",
+   "C": "corrective control",
+   "D": "risk financing technique"
+  },
+  "answer": "A",
+  "explanation": "A preventive control stops errors or fraud before they happen. Dual signatures are designed to prevent unauthorised payments."
+ },
+ {
+  "id": "INS301-128",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "A monthly bank reconciliation that reveals unrecorded payments is mainly a:",
+  "options": {
+   "A": "risk avoidance",
+   "B": "corrective control",
+   "C": "preventive control",
+   "D": "detective control"
+  },
+  "answer": "D",
+  "explanation": "Detective controls find errors or fraud after they occur; a reconciliation detects differences."
+ },
+ {
+  "id": "INS301-129",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "The COSO Internal Control — Integrated Framework was first published in:",
+  "options": {
+   "A": "2017",
+   "B": "1992",
+   "C": "1985",
+   "D": "2004"
+  },
+  "answer": "B",
+  "explanation": "COSO first published its internal control framework in 1992 and updated it in 2013. The COSO ERM framework is a separate document."
+ },
+ {
+  "id": "INS301-130",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "Which list gives the five components of the COSO internal control framework?",
+  "options": {
+   "A": "Control environment, risk assessment, control activities, information and communication, monitoring activities",
+   "B": "Governance and culture, strategy and objective-setting, performance, review and revision, information, communication and reporting",
+   "C": "Preventive controls, detective controls, corrective controls, directive controls, compensating controls",
+   "D": "Risk identification, risk analysis, risk evaluation, risk treatment, monitoring and review"
+  },
+  "answer": "A",
+  "explanation": "The COSO internal control components are control environment, risk assessment, control activities, information and communication, and monitoring activities."
+ },
+ {
+  "id": "INS301-131",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "Which COSO component is described as the foundation of the internal control system, setting management's tone and expectations?",
+  "options": {
+   "A": "Monitoring activities",
+   "B": "Control environment",
+   "C": "Control activities",
+   "D": "Information and communication"
+  },
+  "answer": "B",
+  "explanation": "The control environment is the foundation of internal control: it sets the tone at the top, ethics and integrity, organisational structure and the importance of controls in the company culture. Control activities are the policies and procedures that carry out management's directions."
+ },
+ {
+  "id": "INS301-132",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "The level of risk that exists when an organisation has no controls in place is:",
+  "options": {
+   "A": "inherent risk",
+   "B": "control risk",
+   "C": "compliance risk",
+   "D": "residual risk"
+  },
+  "answer": "A",
+  "explanation": "Inherent risk is the risk that exists with no controls at all. Residual risk remains after controls; control risk is the chance a control fails."
+ },
+ {
+  "id": "INS301-133",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "A policy requires board approval for contracts above ₦50 million, but management signs a ₦70 million contract without approval. This illustrates:",
+  "options": {
+   "A": "speculative risk",
+   "B": "control risk",
+   "C": "residual risk only",
+   "D": "inherent risk"
+  },
+  "answer": "B",
+  "explanation": "Control risk is the chance that an internal control fails to work as intended. The approval policy was not enforced, so the control failed."
+ },
+ {
+  "id": "INS301-134",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "The risk that a transaction is still fraudulent even after two required signatures (because the signatories collude) is:",
+  "options": {
+   "A": "residual risk",
+   "B": "inherent risk",
+   "C": "fundamental risk",
+   "D": "currency risk"
+  },
+  "answer": "A",
+  "explanation": "Residual risk is the risk that remains after controls are implemented, such as collusion between two signatories."
+ },
+ {
+  "id": "INS301-135",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "Which is the FIRST step in implementing internal control procedures?",
+  "options": {
+   "A": "Keep watching",
+   "B": "Create the proper control environment",
+   "C": "Disseminate what has been learned",
+   "D": "Implement control activities"
+  },
+  "answer": "B",
+  "explanation": "The steps are: create the control environment, assess risks, implement control activities, disseminate what has been learned, and keep watching (monitoring)."
+ },
+ {
+  "id": "INS301-136",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "Which is a recommended best practice for risk assessment and internal controls?",
+  "options": {
+   "A": "Treat controls as a one-time project, never revised",
+   "B": "Combine internal and external risks into one category",
+   "C": "Collect employee feedback on whether controls work",
+   "D": "Avoid internal audits so as to save time and cost"
+  },
+  "answer": "C",
+  "explanation": "Best practices include internal audits, a mitigation plan with controls for each risk, separating internal and external risks, collecting employee feedback, and monitoring and making changes."
+ },
+ {
+  "id": "INS301-137",
+  "topic": "11. Internal Control and the COSO Framework",
+  "question": "A Risk and Control Matrix (RACM) mainly:",
+  "options": {
+   "A": "calculates the premiums for each insurance policy",
+   "B": "lists only the insurers and brokers the firm uses",
+   "C": "replaces the firm's financial statements each year",
+   "D": "maps each risk to the controls that mitigate it"
+  },
+  "answer": "D",
+  "explanation": "A RACM maps risks to control measures and covers risk identification, assessment, control measures, control effectiveness and action plans."
+ },
+ {
+  "id": "INS301-138",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "Business continuity is:",
+  "options": {
+   "A": "the hiring of new staff to replace those who retire each year",
+   "B": "the annual external audit of the firm's accounts and records",
+   "C": "the process of buying insurance for all the firm's assets",
+   "D": "the ability to maintain essential functions during and after a disaster"
+  },
+  "answer": "D",
+  "explanation": "Business continuity is the ability to maintain essential functions during, and after, a disaster."
+ },
+ {
+  "id": "INS301-139",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "What is the first step in business continuity planning?",
+  "options": {
+   "A": "Buying a backup generator and spare computer servers",
+   "B": "Presenting the plan's test results to the board",
+   "C": "Deciding which functions are essential and budgeting for them",
+   "D": "Training the continuity team and running drills"
+  },
+  "answer": "C",
+  "explanation": "The first step is deciding which of the organisation's functions are essential and allocating the available budget accordingly."
+ },
+ {
+  "id": "INS301-140",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "The three key elements of a business continuity plan are:",
+  "options": {
+   "A": "avoidance, reduction and transfer",
+   "B": "resilience, recovery and contingency",
+   "C": "planning, organising and controlling",
+   "D": "identification, analysis and evaluation"
+  },
+  "answer": "B",
+  "explanation": "A business continuity plan has three key elements: resilience, recovery and contingency."
+ },
+ {
+  "id": "INS301-141",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "Staff rotation, data redundancy and keeping spare capacity are measures that build:",
+  "options": {
+   "A": "recovery time objectives",
+   "B": "contingency",
+   "C": "resilience",
+   "D": "risk appetite"
+  },
+  "answer": "C",
+  "explanation": "Resilience comes from designing critical functions and infrastructure with disasters in mind, e.g. staff rotation, data redundancy and spare capacity."
+ },
+ {
+  "id": "INS301-142",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "A systematic process to determine and evaluate the potential effects of an interruption to critical business operations is:",
+  "options": {
+   "A": "control self-assessment",
+   "B": "risk retention",
+   "C": "business impact analysis",
+   "D": "a hazard catalogue"
+  },
+  "answer": "C",
+  "explanation": "Business impact analysis (BIA) determines and evaluates the potential effects of an interruption to critical operations from a disaster, accident or emergency."
+ },
+ {
+  "id": "INS301-143",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "Which is the correct order of the steps in a business impact analysis?",
+  "options": {
+   "A": "Evaluate, gather information, present to senior management, prepare a report",
+   "B": "Gather information, evaluate, prepare a report, present to senior management",
+   "C": "Present to senior management, gather information, evaluate, prepare a report",
+   "D": "Prepare a report, gather information, present to senior management, evaluate"
+  },
+  "answer": "B",
+  "explanation": "A BIA gathers information, evaluates it, prepares a report documenting findings, and presents the results to senior management."
+ },
+ {
+  "id": "INS301-144",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "The target time within which a function or system must be restored after a disruption is the:",
+  "options": {
+   "A": "risk tolerance",
+   "B": "recovery point objective",
+   "C": "maximum possible loss",
+   "D": "recovery time objective"
+  },
+  "answer": "D",
+  "explanation": "The recovery time objective (RTO) is the target time for restoring a function. The recovery point objective (RPO) is the maximum acceptable data loss measured in time."
+ },
+ {
+  "id": "INS301-145",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "Which statement correctly compares a BIA with a risk assessment?",
+  "options": {
+   "A": "A BIA focuses on interruption effects; a risk assessment on hazards and probability",
+   "B": "A BIA must always be done after the risk assessment is complete",
+   "C": "A BIA identifies hazards; a risk assessment ignores their probability",
+   "D": "They are the same process, carried out under different names"
+  },
+  "answer": "A",
+  "explanation": "A BIA focuses on the consequences of interruption to critical functions and often comes before the risk assessment, which identifies hazards, vulnerabilities and probabilities."
+ },
+ {
+  "id": "INS301-146",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "Which is one of the four components of contingency planning?",
+  "options": {
+   "A": "The marketing plan",
+   "B": "The disaster recovery plan",
+   "C": "The dividend policy",
+   "D": "The tax computation"
+  },
+  "answer": "B",
+  "explanation": "Contingency planning consists of the business impact analysis, the incident response plan, the disaster recovery plan and the business continuity plan."
+ },
+ {
+  "id": "INS301-147",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "In a contingency plan, 'triggers' refers to:",
+  "options": {
+   "A": "the deadlines for meeting recovery targets",
+   "B": "the people who must be informed of the plan",
+   "C": "the risk events that put the plan into action",
+   "D": "the budget set aside for insurance premiums"
+  },
+  "answer": "C",
+  "explanation": "Triggers are the risk events that cause the contingency plan to be put into action. The other elements are scenarios, response, who to inform, key responsibilities and timeline."
+ },
+ {
+  "id": "INS301-148",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "Which is an importance of having a contingency plan?",
+  "options": {
+   "A": "It guarantees no incident will ever occur",
+   "B": "It allows faster reaction to unexpected events",
+   "C": "It removes the need for any training",
+   "D": "It increases panic during incidents"
+  },
+  "answer": "B",
+  "explanation": "A contingency plan increases reaction speed, secures resources, protects reputation, reduces panic, lowers costs and ensures continuity."
+ },
+ {
+  "id": "INS301-149",
+  "topic": "12. Business Continuity, Business Impact Analysis and Contingency Planning",
+  "question": "Which is the LAST of the seven steps in creating a contingency plan?",
+  "options": {
+   "A": "Identify the risks",
+   "B": "Share the plan",
+   "C": "Revisit the plan",
+   "D": "Draft the plan"
+  },
+  "answer": "C",
+  "explanation": "The seven steps end with revisiting the plan: it must be revised and maintained as the organisation changes."
+ }
+]

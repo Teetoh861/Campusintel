@@ -20,10 +20,11 @@ update private.campus_bot_request_caps set read_tokens_max=14000,written_tokens_
 
 -- The owner content rule (20261122120000) withdraws content this test uses as fixtures. It is rolled back here, inside
 -- this test's transaction, so the content stands as the earlier migrations left it.
--- The ENT211 bank replacement (20261129100900) follows the copies, so it is rolled back first: ENT211's earlier bank and
--- its study guide notes then stand as they were.
-select is(array[private.official_bank_ent211_replacement('rollback')],
-  array_fill('rolled-back'::text, array[1]), 'the ENT211 bank replacement (20261129100900) rolled back for this test');
+-- The imports after the copies that this test's earlier layers trip on are rolled back first, latest first: LAG-BUA221's
+-- bank (20261129104500), on a course the owner content rule emptied, and ENT211's bank revision (20261129102300) and
+-- replacement (20261129100900), so ENT211's earlier bank and its study guide notes stand as they were.
+select is(array[private.official_bank_lag_bua221('rollback'), private.official_bank_ent211_revision('rollback'), private.official_bank_ent211_replacement('rollback')],
+  array_fill('rolled-back'::text, array[3]), 'the LAG-BUA221 bank (20261129104500), ENT211 bank revision (20261129102300) and ENT211 bank replacement (20261129100900) rolled back for this test');
 select is(array[private.study_guide('study_guide_bua203', 'rollback'), private.study_guide('study_guide_lag_bua210', 'rollback'),
     private.official_bank_bua203('rollback'), private.official_bank_lag_bua210('rollback')],
   array_fill('rolled-back'::text, array[4]), 'the BUA203 and LAG-BUA210 copies (20261125100000) rolled back for this test');
@@ -170,13 +171,19 @@ select is((select jsonb_agg(jsonb_build_array(step, read_tokens_max, written_tok
   '[["chat",14000,800],["explain",8000,800],["explain-check",4000,2000]]'::jsonb, 'each new step has its per-request caps');
 select is((select array_agg(k.content_key order by k.content_key collate "C") from private.campus_bot_courses b
     join public.courses k on k.id = b.course_id where b.calculation),
-  array['business-law-1-mercantile-law', 'business-mathematics', 'business-statistics', 'business-statistics-1',
-    'business-taxation-2', 'economics-insurance', 'elements-banking', 'fundamentals-deposit-insurance', 'insurance-broking',
-    'introduction-actuarial-science', 'introduction-computer', 'introduction-finance', 'introduction-financial-accounting-1',
-    'introduction-insurance', 'introduction-microeconomics', 'labour-history', 'law-tort', 'leadership-governance',
-    'life-assurance', 'managerial-economics', 'mathematics-business', 'principles-economics', 'principles-economics-1',
-    'principles-marketing'],
-  'the calculation courses are the 24 whose exam runs 40 minutes (with the seven of Ready Materials batch 2)');
+  array['applications-computer-finance', 'business-law-1-mercantile-law', 'business-mathematics', 'business-statistics',
+    'business-statistics-1', 'business-taxation-1', 'business-taxation-2', 'economics-insurance', 'elements-banking',
+    'essentials-supply-chain-management', 'financial-management', 'financial-planning-control',
+    'fundamentals-deposit-insurance', 'human-resource-planning-administration', 'industrial-organisational-behaviour',
+    'insurance-broking', 'introduction-actuarial-science', 'introduction-computer', 'introduction-finance',
+    'introduction-finance-fin-cm101', 'introduction-financial-accounting-1', 'introduction-human-resource-management',
+    'introduction-insurance', 'introduction-macroeconomics', 'introduction-microeconomics', 'introduction-procurement-1',
+    'introduction-taxation-1', 'labour-history', 'law-banking', 'law-tort', 'leadership-governance', 'liability-insurance', 'life-assurance',
+    'managerial-economics', 'mathematics-business', 'mathematics-business-acs213', 'operations-management',
+    'principles-economics', 'principles-economics-1', 'principles-marketing', 'procurement-planning-budgeting',
+    'project-quality-management-procurement', 'property-pecuniary-insurance-1',
+    'public-sector-human-resource-management', 'risk-management-1', 'trade-unions-employers-associations'],
+  'the calculation courses are the 46 whose exam runs 40 minutes (with the seven of Ready Materials batch 2 and the 22 of batch 3)');
 select is((select count(*)::integer from unnest(array['private.campus_bot_courses', 'private.note_passages',
     'private.campus_bot_replies', 'private.campus_bot_reply_days', 'private.campus_bot_explanations',
     'private.campus_bot_pass_explanations']) t,

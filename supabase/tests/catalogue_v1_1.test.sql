@@ -94,8 +94,10 @@ select is(
    where institutional_courses.id between '50000000-0000-4000-8000-000000000102'
                                       and '50000000-0000-4000-8000-000000000149'
      and (institutional_courses.repository_course_id is not null or institutional_courses.is_free)),
-  array['ACS101=introduction-actuarial-science', 'LAG-ACS213=mathematics-business']::text[],
-  'new catalogue rows infer no content links or free-tier status; only the ACS101 and LAG-ACS213 official banks link theirs'
+  array['PRM101=introduction-procurement-1', 'PRM201=procurement-planning-budgeting',
+    'PRM203=project-quality-management-procurement', 'PRM205=essentials-supply-chain-management',
+    'PRM207=operations-management', 'ACS101=introduction-actuarial-science', 'LAG-ACS213=mathematics-business']::text[],
+  'new catalogue rows infer no content links or free-tier status; only official banks link theirs (ACS101, LAG-ACS213 and, from the replacement banks, five Procurement courses)'
 );
 
 select is(
