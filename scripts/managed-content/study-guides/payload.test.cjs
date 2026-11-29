@@ -8,7 +8,7 @@ const { plainInline } = require('./parse.cjs')
 
 const QUESTION = '11111111-1111-4111-8111-111111111111'
 
-test('"What you must know" gains a capital first letter and nothing else, in all 183 topics', () => {
+test('"What you must know" gains a capital first letter and nothing else, in all 527 topics', () => {
   let topics = 0
   for (const code of fs.readdirSync(SOURCE_DIR).sort()) {
     for (const topic of readGuide(code).topics) {
@@ -23,7 +23,7 @@ test('"What you must know" gains a capital first letter and nothing else, in all
       topics++
     }
   }
-  assert.equal(topics, 183)
+  assert.equal(topics, 527, '183 topics, Ready Materials batch 2\'s 69, batch 3\'s 263 and INS305\'s 12')
 })
 
 test('the assessment lines say every topic is examinable without mentioning the guide', () => {

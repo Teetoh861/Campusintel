@@ -5,15 +5,19 @@ const assert = require('node:assert/strict')
 const fs = require('node:fs')
 const os = require('node:os')
 const path = require('node:path')
-const { MANIFEST_PATH, SOURCE_DIR, checkManifest, sourceDigests } = require('../study-guides.cjs')
+const { MANIFEST_PATH, SOURCE_DIR, SUPERSEDED_DIR, checkManifest, sourceDigests } = require('../study-guides.cjs')
 
 test('the manifest lists every committed guide file with its SHA-256', () => {
   const manifest = checkManifest()
   assert.equal(manifest.algorithm, 'sha256')
-  assert.equal(Object.keys(manifest.files).length, 203, '20 covers and 183 topics')
+  assert.equal(Object.keys(manifest.files).length, 582, '55 covers and 527 topics')
   assert.ok(Object.keys(manifest.files).every(name => /^[A-Z][A-Z0-9-]+\/T\d+\.md$/.test(name)), 'markdown only')
   assert.ok(Object.values(manifest.files).every(digest => /^[0-9a-f]{64}$/.test(digest)))
-  assert.equal(fs.readdirSync(SOURCE_DIR).length, 20)
+  assert.equal(fs.readdirSync(SOURCE_DIR).length, 55)
+  // The files the owner's updates replaced (28 Nov 2026), which the updated guides' imports were written against.
+  assert.equal(Object.keys(manifest.superseded).length, 30, 'nine home pages and the 21 topics of three whole guides')
+  assert.deepEqual(fs.readdirSync(SUPERSEDED_DIR).sort(), ['ACC-CM203', 'ECO101', 'INS-CM201', 'INS-CM203', 'INS-CM205', 'LAG-EHR111',
+    'LAG-EHR113', 'LAG-EHR213', 'PUL101'])
 })
 
 test('a changed, missing or extra source file is refused', () => {
@@ -30,6 +34,16 @@ test('a changed, missing or extra source file is refused', () => {
     fs.rmSync(path.join(copy, 'GST111', 'T16.md'))
     fs.rmSync(path.join(copy, 'GST111', 'T15.md'))
     assert.throws(() => checkManifest(copy, MANIFEST_PATH), /differ from/)
-    assert.equal(Object.keys(sourceDigests(copy)).length, 202)
+    assert.equal(Object.keys(sourceDigests(copy)).length, 581)
+  } finally { fs.rmSync(copy, { recursive: true, force: true }) }
+})
+
+test('a changed superseded file is refused too', () => {
+  const copy = fs.mkdtempSync(path.join(os.tmpdir(), 'study-guides-superseded-'))
+  try {
+    fs.cpSync(SUPERSEDED_DIR, copy, { recursive: true })
+    checkManifest(SOURCE_DIR, MANIFEST_PATH, copy)
+    fs.appendFileSync(path.join(copy, 'ECO101', 'T0.md'), '\nA changed line.\n')
+    assert.throws(() => checkManifest(SOURCE_DIR, MANIFEST_PATH, copy), /differ from/)
   } finally { fs.rmSync(copy, { recursive: true, force: true }) }
 })

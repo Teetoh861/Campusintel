@@ -1,4 +1,4 @@
-// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 20, 183 topics) parses, and the parse
+// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 55, 527 topics) parses, and the parse
 // loses nothing: written back out, it equals the source line for line. HTML, links and images are refused.
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
@@ -12,8 +12,8 @@ const courses = fs.readdirSync(SOURCE).sort()
 const topicFiles = code => fs.readdirSync(path.join(SOURCE, code)).filter(name => /^T[1-9]\d*\.md$/.test(name))
   .sort((a, b) => Number(a.slice(1, -3)) - Number(b.slice(1, -3)))
 
-test('all 20 guides and their 183 topics parse, and each written back equals its source', () => {
-  assert.equal(courses.length, 20)
+test('all 55 guides and their 527 topics parse, and each written back equals its source', () => {
+  assert.equal(courses.length, 55)
   let topics = 0, lessons = 0
   for (const code of courses) {
     const coverSource = fs.readFileSync(path.join(SOURCE, code, 'T0.md'), 'utf8')
@@ -29,8 +29,8 @@ test('all 20 guides and their 183 topics parse, and each written back equals its
       lessons += topic.lessons.length
     })
   }
-  assert.equal(topics, 183)
-  assert.equal(lessons, 1000)
+  assert.equal(topics, 527)
+  assert.equal(lessons, 2583, '1,000 and Ready Materials batch 2\'s 316, then batch 3\'s 1,206, the updated guides\' one more and INS305\'s 60')
 })
 
 test('the parse keeps the guide structure: lessons, folded detail, tables, nested lists, the theory question', () => {
@@ -144,15 +144,18 @@ test('asterisks follow CommonMark: flanking runs, nearest opener, the rule of th
   ]) assert.equal(rendered(source), expected, source)
 })
 
-test('HTML, links, images, inline code and entities are refused anywhere', () => {
+test('HTML, links, images and entities are refused anywhere, code spans included', () => {
   for (const bad of ['<b>x</b>', 'a <script>alert(1)</script>', '[text](https://example.com)', '![image](x.png)',
-    'use `code`', 'a &amp; b', 'x <img src=x onerror=y>', '<!-- note -->']) {
+    'a &amp; b', 'x <img src=x onerror=y>', '<!-- note -->', 'use `<b>x</b>`', 'use `[a](b)`', 'use `a &amp; b`',
+    'cells C2<script>', 'R&amp;D', 'x &OP;']) {
     assert.throws(() => parseInline(bad, 't'), /not allowed/, bad)
     assert.throws(() => parseBlocks([`- ${bad}`], 't'), /not allowed/, bad)
     assert.throws(() => parseBlocks(['| a | b |', '| --- | --- |', `| ${bad} | x |`], 't'), /not allowed/, bad)
   }
   assert.throws(() => parseBlocks(['```', '<b>x</b>', '```'], 't'), /invalid preformatted/)
-  assert.throws(() => parseBlocks(['> quoted'], 't'), /quotation/)
+  // A formula quoted on a line of its own is read as that line (Ready Materials batch 2); any other quotation is refused.
+  for (const bad of ['>quoted', '  > quoted', '>', '> ', '>> quoted']) assert.throws(() => parseBlocks([bad], 't'), /quotation/, bad)
+  assert.throws(() => parseBlocks(['> <b>x</b>'], 't'), /not allowed/)
   assert.throws(() => parseBlocks(['# heading'], 't'), /heading/)
   // An escaped bracket and a less-than sign in a sum stay text.
   assert.deepEqual(parseInline('x < 5 and \\[y\\]', 't'), [{ text: 'x < 5 and [y]' }])
@@ -184,4 +187,73 @@ test('a topic with no theory question parses, and one that has it is still check
   assert.throws(() => parseTopic(`${without}### Theory practice\n`, 't'), /practice link/)
   assert.throws(() => parseTopic(topic.replace('### One-minute recap', '### Theory practice\n### One-minute recap'), 't'),
     /one theory question, after the recap|one recap, before the theory question/)
+})
+
+test('a quoted formula reads as the plain line it sets off, and a lesson title keeps its words without emphasis', () => {
+  // LAG-EHR113 and INS-CM203 set formulas off as quotations; each is a paragraph of its own, ending a list before it.
+  assert.deepEqual(parseBlocks(['- a point', '> **PED = % change in quantity ÷ % change in price**', 'After it.'], 't'), [
+    { type: 'list', ordered: false, items: [{ text: [{ text: 'a point' }] }] },
+    { type: 'paragraph', text: [{ text: 'PED = % change in quantity ÷ % change in price', bold: true }] },
+    { type: 'paragraph', text: [{ text: 'After it.' }] }])
+  const economics = parseTopic(fs.readFileSync(path.join(SOURCE, 'LAG-EHR113', 'T2.md'), 'utf8'), 'T2.md')
+  const blocks = economics.lessons.flatMap(lesson => [...lesson.mustKnow, ...(lesson.explainMore ?? [])])
+  assert.ok(blocks.some(block => block.type === 'paragraph' && block.text.map(span => span.text).join('')
+    === 'PED = % change in quantity demanded ÷ % change in price'))
+  // INS-CM201's two lesson titles with a case name in italics are stored as plain text, as every lesson title is.
+  const tort = parseTopic(fs.readFileSync(path.join(SOURCE, 'INS-CM201', 'T5.md'), 'utf8'), 'T5.md')
+  assert.equal(tort.lessons.find(lesson => lesson.number === '5.2').title, 'Origins of the duty of care – Donoghue v Stevenson')
+  // The practice link at the end of a theory section is not a quoted line of text.
+  assert.throws(() => parseBlocks(['> **Practise this topic →** [[NUDGE:1]]'], 't'), /quotation/)
+})
+
+test('a code span reads as plain text with the same characters, and nothing inside it is an escape or emphasis', () => {
+  // AMS 103 writes Visual Basic, spreadsheet formulas and Haskell as code (EST, 28 Nov 2026: shown as plain text).
+  assert.deepEqual(parseInline('Declare with `Dim Age As Integer` first.', 't'), [{ text: 'Declare with Dim Age As Integer first.' }])
+  assert.deepEqual(parseInline('**Input:** `=B5*10%` and `\\` integer division', 't'),
+    [{ text: 'Input:', bold: true }, { text: ' =B5*10% and \\ integer division' }])
+  assert.deepEqual(parseInline('`` a`b ``', 't'), [{ text: 'a`b' }])
+  assert.deepEqual(parseInline('a \\`not code\\` b', 't'), [{ text: 'a `not code` b' }])
+  assert.throws(() => parseInline('use `code', 't'), /code span is not closed/)
+  assert.throws(() => parseInline('use `` x`', 't'), /code span is not closed/)
+  // Written back, the line is the source with its backticks gone.
+  const source = '- `If A > B` with no `Then`; `Dim A, B As Integer` makes only B an Integer.\n'
+  assert.deepEqual(normalizedWritten(parseBlocks(source.trim().split('\n'), 't').flatMap(block =>
+    require('./parse.cjs').blocksToMarkdown([block]))), normalizedSource(source))
+  // A comparison of two spreadsheet cells and an ampersand inside an abbreviation in capitals are text.
+  assert.deepEqual(parseInline('=IF(C2<B2,"F","A")', 't'), [{ text: '=IF(C2<B2,"F","A")' }])
+  assert.deepEqual(parseInline('the FP&C; cycle and S&OP;', 't'), [{ text: 'the FP&C; cycle and S&OP;' }])
+})
+
+test('a note after "Must know" is its first line, and a table or code block indented under a list item belongs to it', () => {
+  const topic = fs.readFileSync(path.join(SOURCE, 'GST111', 'T1.md'), 'utf8')
+  const noted = topic.replace('**Must know**', '**Must know** (each status is dated; statuses change)')
+  const parsed = parseTopic(noted, 't')
+  assert.deepEqual(parsed.lessons[0].mustKnow[0], { type: 'paragraph', text: [{ text: '(each status is dated; statuses change)' }] })
+  assert.deepEqual(parsed.lessons[0].mustKnow.slice(1), parseTopic(topic, 't').lessons[0].mustKnow)
+  assert.deepEqual(normalizedWritten(topicToMarkdown(parsed)), normalizedSource(noted))
+  // TAX-CM 213 indents a worked computation's table under its list item.
+  const indented = ['- **Worked example:**', '  | Step | ₦ |', '  |---|---|', '  | Total | 250 |', '- Next point.']
+  assert.deepEqual(parseBlocks(indented, 't'), [{ type: 'list', ordered: false, items: [
+    { text: [{ text: 'Worked example:', bold: true }], blocks: [{ type: 'table', header: [[{ text: 'Step' }], [{ text: '₦' }]],
+      rows: [[[{ text: 'Total' }], [{ text: '250' }]]] }] },
+    { text: [{ text: 'Next point.' }] }] }])
+  assert.throws(() => parseBlocks(['  | a |', '  |---|'], 't'), /indented table outside a list/)
+  // AMS 103 puts a program between a list item and the item's explanation: both belong to the item.
+  const program = ['- **Lab calculator:**', '', '```', 'A = Val(txtFirst.Text)', '```', '', '  Typing 12 shows **12**.']
+  assert.deepEqual(parseBlocks(program, 't'), [{ type: 'list', ordered: false, items: [
+    { text: [{ text: 'Lab calculator:', bold: true }], blocks: [{ type: 'preformatted', text: 'A = Val(txtFirst.Text)' },
+      { type: 'paragraph', text: [{ text: 'Typing 12 shows ' }, { text: '12', bold: true }, { text: '.' }] }] }] }])
+  // A code block followed by text at the margin still stands alone and ends the list.
+  assert.equal(parseBlocks(['- a point', '```', 'x', '```', 'After it.'], 't').length, 3)
+})
+
+test('the old and new law section of a home page is read, kept out of the overview and written back', () => {
+  const source = fs.readFileSync(path.join(SOURCE, 'TAX-CM212', 'T0.md'), 'utf8')
+  const cover = parseCover(source, 'TAX-CM212/T0.md')
+  assert.equal(cover.lawChanges.length, 2)
+  assert.equal(cover.lawChanges[1].type, 'table')
+  assert.equal(cover.lawChanges[1].rows.length, 12)
+  assert.deepEqual(normalizedWritten(coverToMarkdown(cover)), normalizedSource(source))
+  assert.equal('lawChanges' in parseCover(fs.readFileSync(path.join(SOURCE, 'GST111', 'T0.md'), 'utf8'), 't'), false)
+  assert.throws(() => parseCover(source.replace('## Old law and new law at a glance', '## Something else'), 't'), /four sections/)
 })

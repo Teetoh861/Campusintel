@@ -1,0 +1,2134 @@
+[
+ {
+  "id": "PRM201-001",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "Planning is called the primary management function because:",
+  "options": {
+   "A": "organising, leading and controlling all follow from it",
+   "B": "it is the only function top managers perform",
+   "C": "it is done after results have been measured",
+   "D": "it removes all uncertainty from the future"
+  },
+  "answer": "A",
+  "explanation": "Planning comes first: organising, leading and controlling are all built on the plan, so it is the primary management function. It reduces uncertainty but cannot remove it."
+ },
+ {
+  "id": "PRM201-002",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "Drucker's definition (as cited by Steiner) describes planning as a continuous process that includes measuring results against expectations through:",
+  "options": {
+   "A": "annual audits only",
+   "B": "external regulation",
+   "C": "systematic feedback",
+   "D": "random inspection"
+  },
+  "answer": "C",
+  "explanation": "Drucker: making present decisions with the best knowledge of their future effects, organising the effort to carry them out, and measuring results against expectations through systematic feedback."
+ },
+ {
+  "id": "PRM201-003",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "According to Boone (1981), which of the following is NOT one of the three characteristics of planning?",
+  "options": {
+   "A": "It is a system of decisions",
+   "B": "It is done only by top management",
+   "C": "It is anticipatory",
+   "D": "It is focused on the desired results"
+  },
+  "answer": "B",
+  "explanation": "Boone's three characteristics are: anticipatory, a system of decisions, and focused on desired results. Nothing in them limits planning to top management; in fact good planning is participatory."
+ },
+ {
+  "id": "PRM201-004",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "In the six P's of planning, 'premise' refers to:",
+  "options": {
+   "A": "general guidelines for thinking and action",
+   "B": "strengths, weaknesses and environmental assumptions",
+   "C": "the ranking of needs for limited resources",
+   "D": "the buildings and land that the organisation occupies"
+  },
+  "answer": "B",
+  "explanation": "Premise covers strengths, weaknesses and assumptions about the environment, built on forecasting. It has nothing to do with premises (buildings). Guidelines are policies; ranking needs is priorities."
+ },
+ {
+  "id": "PRM201-005",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "Which of the six P's ensures that limited time, money and materials go to the most important needs first?",
+  "options": {
+   "A": "Philosophy",
+   "B": "Priorities",
+   "C": "Policies",
+   "D": "Purpose"
+  },
+  "answer": "B",
+  "explanation": "Priorities rank needs so that limited resources go to the most important first, which is what a procurement planning committee does when the budget cannot fund every request."
+ },
+ {
+  "id": "PRM201-006",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "The study linking formal planning to better financial performance, such as return on investment, is credited to:",
+  "options": {
+   "A": "Ringbakk",
+   "B": "Steiner (1969)",
+   "C": "Thune and House (1970)",
+   "D": "Boone (1981)"
+  },
+  "answer": "C",
+  "explanation": "Thune and House (1970) found that firms that plan formally outperform non-planners on financial measures such as return on investment."
+ },
+ {
+  "id": "PRM201-007",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "In the steps of formal planning, which step comes FIRST?",
+  "options": {
+   "A": "Forecast future business conditions",
+   "B": "Prepare derivative plans",
+   "C": "Implement and evaluate",
+   "D": "Establish the overall objectives"
+  },
+  "answer": "D",
+  "explanation": "The five steps are: establish objectives; assess the current position; forecast future conditions; prepare derivative plans; implement and evaluate."
+ },
+ {
+  "id": "PRM201-008",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "A ministry's annual procurement plan, which flows from its overall budget and programme plan, is an example of a:",
+  "options": {
+   "A": "contingency plan",
+   "B": "philosophy",
+   "C": "premise",
+   "D": "derivative plan"
+  },
+  "answer": "D",
+  "explanation": "Derivative plans are the smaller plans that flow from the main plan for each segment or unit; the annual procurement plan flows from the ministry's overall plan."
+ },
+ {
+  "id": "PRM201-009",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "Ringbakk identified nine reasons why plans fail. Which two are the largest contributors to failure?",
+  "options": {
+   "A": "Too many objectives and too much feedback from staff",
+   "B": "Poor forecasting and over-participation",
+   "C": "Resistance to change and lack of contingency plans",
+   "D": "Cost and time"
+  },
+  "answer": "C",
+  "explanation": "Among Ringbakk's nine reasons, resistance to change and the absence of contingency plans are the two largest contributors to failure."
+ },
+ {
+  "id": "PRM201-010",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "Which of the following is a LIMITATION of planning rather than a reason plans fail?",
+  "options": {
+   "A": "Unwillingness to cancel poor plans",
+   "B": "Planning is expensive and time-consuming",
+   "C": "Management does not follow the plans",
+   "D": "Middle managers do not contribute enough"
+  },
+  "answer": "B",
+  "explanation": "A limitation is a weakness of planning itself: it is expensive, time-consuming, can hinder innovation and demands high mental ability. Weak contribution from middle managers, unwillingness to cancel poor plans and management not following the plans are things managers do wrong (reasons plans fail), not limitations of planning itself."
+ },
+ {
+  "id": "PRM201-011",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "A hospital keeps a pre-identified second supplier ready in case its only approved supplier fails to deliver. This is a:",
+  "options": {
+   "A": "derivative plan",
+   "B": "premise",
+   "C": "contingency plan",
+   "D": "standing policy"
+  },
+  "answer": "C",
+  "explanation": "A contingency plan is an alternative plan that takes over when the original plan fails or circumstances change, so management can respond quickly."
+ },
+ {
+  "id": "PRM201-012",
+  "topic": "1. Meaning and Reasons of Planning in Organisations",
+  "question": "Which is a characteristic of good planning, rather than a benefit of planning?",
+  "options": {
+   "A": "Sets performance standards",
+   "B": "Participatory",
+   "C": "Better use of resources",
+   "D": "Motivation through involvement"
+  },
+  "answer": "B",
+  "explanation": "Characteristics describe what a good plan looks like: clear objectives, simple, flexible, time-bound, participatory, integrated. Motivation, better resource use and performance standards are benefits the organisation gains."
+ },
+ {
+  "id": "PRM201-013",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "Procurement planning is best described as:",
+  "options": {
+   "A": "paying suppliers after delivery and inspection",
+   "B": "the process of evaluating bids and awarding contracts",
+   "C": "deciding beforehand what to buy, when, its cost, funding and method",
+   "D": "auditing procurement records at the end of the year"
+  },
+  "answer": "C",
+  "explanation": "Procurement planning is the process by which a procuring entity decides, before buying, what it needs, when, how much it will cost, how it will be funded and which method will be used. Evaluation and award come later."
+ },
+ {
+  "id": "PRM201-014",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "Which of these is NOT one of the four stages of procurement planning?",
+  "options": {
+   "A": "Market research and analysis",
+   "B": "Contract award and signing",
+   "C": "Collating and prioritising needs",
+   "D": "Needs assessment"
+  },
+  "answer": "B",
+  "explanation": "The four stages are needs assessment, collating and prioritising needs, market research and analysis, and determining cost implications. Award and signing are implementation."
+ },
+ {
+  "id": "PRM201-015",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "Under s.15 of the PPA 2007 (as substituted by the Finance Act 2020), apart from federal procuring entities, the Act applies to any other entity that derives at least what share of its procurement funds from the Federation share of the Consolidated Revenue Fund?",
+  "options": {
+   "A": "25%",
+   "B": "35%",
+   "C": "15%",
+   "D": "50%"
+  },
+  "answer": "B",
+  "explanation": "s.15 (as substituted by the Finance Act 2020): besides all procuring entities under the three arms of the Federal Government, the Act applies to any other entity that derives at least 35% of the funds appropriated or proposed for its procurement from the Federation share of the CRF."
+ },
+ {
+  "id": "PRM201-016",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "The key planning rule in s.16(1)(b) of the PPA 2007 is that procurement shall be:",
+  "options": {
+   "A": "approved by the President in every single case",
+   "B": "carried out only by international competitive bidding (ICB)",
+   "C": "based only on plans backed by prior budgetary appropriation",
+   "D": "completed within one month of the budget"
+  },
+  "answer": "C",
+  "explanation": "s.16(1)(b): procurement is based only on plans supported by prior budgetary appropriation, and no proceedings are formalised until funds are confirmed (and a Certificate of No Objection obtained where required)."
+ },
+ {
+  "id": "PRM201-017",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "Under s.16(4) of the PPA 2007, a contract awarded without a required Certificate of No Objection is:",
+  "options": {
+   "A": "suspended for six months",
+   "B": "valid if the accounting officer signs it",
+   "C": "void",
+   "D": "valid but subject to a fine"
+  },
+  "answer": "C",
+  "explanation": "s.16(4): a contract awarded without a required Certificate of No Objection is void."
+ },
+ {
+  "id": "PRM201-018",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "Under s.16(17), a contract is awarded to the:",
+  "options": {
+   "A": "first bid received",
+   "B": "bidder with the most experience",
+   "C": "lowest evaluated responsive bid",
+   "D": "lowest price bid, whether responsive or not"
+  },
+  "answer": "C",
+  "explanation": "Award goes to the lowest evaluated responsive bid. A bid must first meet the requirements (responsive) and be evaluated; the lowest of those wins, which is not simply the lowest price."
+ },
+ {
+  "id": "PRM201-019",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "Which of the following is NOT one of the s.18 procurement planning activities?",
+  "options": {
+   "A": "Aggregating requirements wherever possible",
+   "B": "Integrating procurement expenditure into the yearly budget",
+   "C": "Preparing a needs assessment and evaluation",
+   "D": "Advertising and soliciting bids"
+  },
+  "answer": "D",
+  "explanation": "s.18 covers needs assessment, identifying requirements, market and statistical surveys with cost analysis, aggregation, budget integration, prescribing the method, and the Planning Committee. Advertising and soliciting bids is implementation under s.19."
+ },
+ {
+  "id": "PRM201-020",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "Who is the accounting officer of a federal ministry under s.20(1) of the PPA 2007?",
+  "options": {
+   "A": "The head of the procurement unit",
+   "B": "The Director of Finance",
+   "C": "The Minister",
+   "D": "The Permanent Secretary"
+  },
+  "answer": "D",
+  "explanation": "The accounting officer is the person with line supervision of all procurement processes: the Permanent Secretary of a ministry, or the Director-General (or equivalent) of an extra-ministerial department or corporation."
+ },
+ {
+  "id": "PRM201-021",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "Under s.20 of the PPA 2007, the accounting officer who delegates procurement duties to subordinates:",
+  "options": {
+   "A": "remains personally liable for any breach",
+   "B": "is no longer liable for breaches",
+   "C": "shares liability equally with the BPP and the Minister",
+   "D": "is liable only for works contracts"
+  },
+  "answer": "A",
+  "explanation": "s.20(2)(a): the accounting officer ensures compliance and is personally liable for any breach, even where duties are delegated."
+ },
+ {
+  "id": "PRM201-022",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "In the Procurement Planning Committee (s.21), the secretary is a representative of the:",
+  "options": {
+   "A": "legal unit",
+   "B": "requisitioning unit",
+   "C": "procurement unit",
+   "D": "financial unit"
+  },
+  "answer": "C",
+  "explanation": "The accounting officer or representative chairs the committee; the procurement unit representative is secretary. The financial, legal, planning and requisitioning units are members."
+ },
+ {
+  "id": "PRM201-023",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "Which body AWARDS procurements within the regulated thresholds in a procuring entity?",
+  "options": {
+   "A": "The observers",
+   "B": "The Procurement Planning Committee",
+   "C": "The Tenders Board",
+   "D": "The requisitioning unit"
+  },
+  "answer": "C",
+  "explanation": "The Planning Committee plans; the Tenders Board (s.22) awards procurements within the regulated thresholds."
+ },
+ {
+  "id": "PRM201-024",
+  "topic": "2. Procurement Planning: Definition, Purpose and Legal Basis",
+  "question": "Which is a likely consequence of poor or no procurement planning?",
+  "options": {
+   "A": "More time for bidders and wider competition",
+   "B": "Lower prices through aggregation",
+   "C": "Earlier delivery of goods",
+   "D": "Emergency purchases using the wrong procurement method"
+  },
+  "answer": "D",
+  "explanation": "Poor planning leads to emergency purchases and wrong methods, wasted money, re-tendering, missed delivery, reduced competition, funding shortfalls and integrity problems."
+ },
+ {
+  "id": "PRM201-025",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "Reviewing past expenditure (what was bought, how much, from whom and at what price) to find patterns and savings is called:",
+  "options": {
+   "A": "needs assessment",
+   "B": "standardisation",
+   "C": "make-or-buy analysis",
+   "D": "spend analysis"
+  },
+  "answer": "D",
+  "explanation": "Spend analysis studies past spending to find patterns, repeated purchases that can be combined, and savings opportunities."
+ },
+ {
+  "id": "PRM201-026",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "Which question is part of a needs assessment?",
+  "options": {
+   "A": "Can the need be met without buying, such as by repair?",
+   "B": "How should the performance guarantee be returned to the contractor?",
+   "C": "Which bidder offered the lowest price at opening?",
+   "D": "Which observer should attend bid opening?"
+  },
+  "answer": "A",
+  "explanation": "A needs assessment asks what is needed and why, how much and when, whether it can be met without buying, and the consequences of not buying."
+ },
+ {
+  "id": "PRM201-027",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "A department asks for a new SUV while a pool car stands idle. In needs assessment this is best treated as:",
+  "options": {
+   "A": "a genuine need that must be funded",
+   "B": "a capital need that must be aggregated",
+   "C": "a want that should be filtered out",
+   "D": "a recurrent need"
+  },
+  "answer": "C",
+  "explanation": "A want is not a need. Needs assessment confirms each need is real, justified and necessary now; an idle pool car shows the request is not a genuine need."
+ },
+ {
+  "id": "PRM201-028",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "Three departments plan to buy 120, 80 and 200 reams of paper separately at ₦7,500 per ream. A supplier offers ₦6,900 per ream for orders of 300 reams or more. How much is saved by aggregating?",
+  "options": {
+   "A": "₦600",
+   "B": "₦240,000",
+   "C": "₦180,000",
+   "D": "₦2,760,000"
+  },
+  "answer": "B",
+  "explanation": "Total = 120 + 80 + 200 = 400 reams, which qualifies. Separately: 400 × ₦7,500 = ₦3,000,000. Aggregated: 400 × ₦6,900 = ₦2,760,000. Saving = ₦240,000. (₦2,760,000 is the aggregated cost, not the saving.)"
+ },
+ {
+  "id": "PRM201-029",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "In the same paper example, the saving as a percentage of the cost of buying separately is:",
+  "options": {
+   "A": "24%",
+   "B": "8.7%",
+   "C": "6%",
+   "D": "8%"
+  },
+  "answer": "D",
+  "explanation": "Saving ÷ separate cost × 100 = ₦240,000 ÷ ₦3,000,000 × 100 = 8%. (8.7% wrongly divides by the aggregated cost of ₦2,760,000.)"
+ },
+ {
+  "id": "PRM201-030",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "Breaking a ₦12,000,000 requirement into three orders of ₦4,000,000 so as to use a simpler method allowed only below a set value is:",
+  "options": {
+   "A": "standardisation",
+   "B": "legitimate packaging into lots",
+   "C": "lawful aggregation",
+   "D": "unlawful splitting under s.20(2)(e)"
+  },
+  "answer": "D",
+  "explanation": "s.20(2)(e) forbids reduction of values or splitting of procurements to evade the appropriate procurement method. Packaging into lots is legitimate only when based on genuine technical reasons, not to escape a threshold."
+ },
+ {
+  "id": "PRM201-031",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "Under s.18(d) of the PPA 2007, requirements should be aggregated wherever possible in order to:",
+  "options": {
+   "A": "obtain economies of scale",
+   "B": "shorten the bidding period",
+   "C": "favour local suppliers",
+   "D": "evade approval thresholds"
+  },
+  "answer": "A",
+  "explanation": "Aggregation combines the same or similar requirements to obtain economies of scale: lower unit prices, fewer procurement exercises and lower administrative cost."
+ },
+ {
+  "id": "PRM201-032",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "In requirements planning, preparing the statement of work, specifications, evaluation criteria and solicitation package belongs to the:",
+  "options": {
+   "A": "requisition step",
+   "B": "work plan step",
+   "C": "forecasting step",
+   "D": "requirement step"
+  },
+  "answer": "A",
+  "explanation": "The requisition step prepares the SOW, specifications, evaluation criteria, scoring plan and solicitation package. The requirement step covers prioritising, market analysis, make-or-buy, cost estimate, timelines and authorisation."
+ },
+ {
+  "id": "PRM201-033",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "Asking for more than the need requires, which raises cost and can shut out competition, is called:",
+  "options": {
+   "A": "standardisation",
+   "B": "spend analysis",
+   "C": "aggregation",
+   "D": "over-specification"
+  },
+  "answer": "D",
+  "explanation": "Over-specification asks for more than the need requires; it raises cost and can exclude capable suppliers."
+ },
+ {
+  "id": "PRM201-034",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "Where a brand name is used to describe quality in public procurement, competition is kept open by adding:",
+  "options": {
+   "A": "'or equivalent'",
+   "B": "'subject to sample'",
+   "C": "'brand only'",
+   "D": "'imported'"
+  },
+  "answer": "A",
+  "explanation": "Brand names can restrict competition; adding 'or equivalent' allows other products of the same quality to be offered."
+ },
+ {
+  "id": "PRM201-035",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "A statement of work (SOW) is:",
+  "options": {
+   "A": "a certificate of no objection issued by the BPP",
+   "B": "a description of the work a contractor must deliver",
+   "C": "the budget approved by the legislature for the year",
+   "D": "a list of past payments made to suppliers"
+  },
+  "answer": "B",
+  "explanation": "The SOW describes the work, service or deliverables, in enough detail for sellers to judge whether they can deliver. For services it is also called terms of reference."
+ },
+ {
+  "id": "PRM201-036",
+  "topic": "3. Needs Assessment and Requirements Planning",
+  "question": "Which is NOT normally on a project readiness checklist before a capital project enters the procurement plan?",
+  "options": {
+   "A": "Name of the winning contractor",
+   "B": "Cost estimates",
+   "C": "Environmental impact assessment where required",
+   "D": "Completed designs"
+  },
+  "answer": "A",
+  "explanation": "Readiness covers strategic alignment, appraisal, cost estimates, designs, financing and implementation plans, EIA where required, operations and maintenance, and packaging. The contractor is chosen later, through procurement."
+ },
+ {
+  "id": "PRM201-037",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "A stakeholder in a procurement is best defined as:",
+  "options": {
+   "A": "only the bodies that provide funding for the project",
+   "B": "only the bidders who submit bids for the contract",
+   "C": "anyone who can affect, or is or feels affected by, the procurement",
+   "D": "only staff of the procurement unit and their managers"
+  },
+  "answer": "C",
+  "explanation": "A stakeholder is anyone who can affect, is affected by, or believes they are affected by a procurement or project. This includes internal units, regulators, bidders, observers and the public."
+ },
+ {
+  "id": "PRM201-038",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "Which of these is an EXTERNAL stakeholder of a procuring entity?",
+  "options": {
+   "A": "The requisitioning unit",
+   "B": "The Bureau of Public Procurement",
+   "C": "The legal unit",
+   "D": "The Tenders Board"
+  },
+  "answer": "B",
+  "explanation": "External stakeholders sit outside the entity: the BPP, bidders and suppliers, observers, donors and the public. The legal unit, Tenders Board and user units are internal."
+ },
+ {
+  "id": "PRM201-039",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "Why are prospective suppliers stakeholders even before any contract exists?",
+  "options": {
+   "A": "They pay the cost of preparing the procurement plan",
+   "B": "Its timing, lot sizes and method affect their chance to compete",
+   "C": "They chair the entity's procurement planning committee meetings",
+   "D": "They approve the entity's annual budget"
+  },
+  "answer": "B",
+  "explanation": "The procurement plan decides timing, lot sizes and the method, all of which affect whether suppliers can compete, so they are stakeholders from the planning stage."
+ },
+ {
+  "id": "PRM201-040",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "Under s.19(b) of the PPA 2007, the two observers invited to procurement proceedings come from:",
+  "options": {
+   "A": "a relevant private-sector professional body and a transparency NGO",
+   "B": "two competing bidders on the shortlist",
+   "C": "the National Assembly's public procurement committee and the judiciary",
+   "D": "the BPP and the Federal Ministry of Finance"
+  },
+  "answer": "A",
+  "explanation": "s.19(b): one observer is from a recognised private-sector professional body relevant to the item; the other is from an NGO working on transparency, accountability and anti-corruption."
+ },
+ {
+  "id": "PRM201-041",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "Which statement about observers in public procurement is correct?",
+  "options": {
+   "A": "They may stop the process if unhappy",
+   "B": "They evaluate and score all the bids received",
+   "C": "They may not intervene but may submit reports",
+   "D": "They vote on the award of the contract"
+  },
+  "answer": "C",
+  "explanation": "Observers watch and report. They do not vote, evaluate or stop the process, but they may submit observation reports."
+ },
+ {
+  "id": "PRM201-042",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "Which internal stakeholder confirms that funds are available and that payments match the contract schedule?",
+  "options": {
+   "A": "The finance unit",
+   "B": "The legal unit",
+   "C": "The evaluation committee",
+   "D": "The requisitioning unit"
+  },
+  "answer": "A",
+  "explanation": "The finance unit confirms funds and ensures payments match the contract schedule and are made on time."
+ },
+ {
+  "id": "PRM201-043",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "What is the correct order of the stakeholder management process?",
+  "options": {
+   "A": "Engage and communicate, identify, monitor, analyse, plan engagement",
+   "B": "Analyse, identify, engage and communicate, plan engagement, monitor",
+   "C": "Identify, analyse, plan engagement, engage and communicate, monitor",
+   "D": "Plan engagement, identify, analyse, monitor, engage and communicate"
+  },
+  "answer": "C",
+  "explanation": "The process runs: identify stakeholders; analyse their interests and influence; plan engagement; engage and communicate; monitor and adjust."
+ },
+ {
+  "id": "PRM201-044",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "The document listing stakeholders with their details, interests, influence and classification, used as an input to Plan Procurement Management, is the:",
+  "options": {
+   "A": "stakeholder register",
+   "B": "risk register",
+   "C": "source selection criteria",
+   "D": "procurement statement of work"
+  },
+  "answer": "A",
+  "explanation": "The stakeholder register records each stakeholder's details, interests, influence and classification, and is an input to the Plan Procurement Management process."
+ },
+ {
+  "id": "PRM201-045",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "On the power/interest grid, a stakeholder with HIGH power but LOW interest should be:",
+  "options": {
+   "A": "kept informed",
+   "B": "monitored with minimum effort",
+   "C": "managed closely",
+   "D": "kept satisfied"
+  },
+  "answer": "D",
+  "explanation": "High power, low interest = keep satisfied. High power, high interest = manage closely; low power, high interest = keep informed; low power, low interest = monitor."
+ },
+ {
+  "id": "PRM201-046",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "On the power/interest grid, a stakeholder with LOW power but HIGH interest should be:",
+  "options": {
+   "A": "ignored",
+   "B": "kept informed",
+   "C": "managed closely",
+   "D": "kept satisfied"
+  },
+  "answer": "B",
+  "explanation": "Low power, high interest = keep informed. Students often swap this with 'keep satisfied', which is for high power, low interest."
+ },
+ {
+  "id": "PRM201-047",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "Why does participatory planning help a procurement plan succeed?",
+  "options": {
+   "A": "It allows splitting of contracts to speed up buying for users",
+   "B": "People who helped make a plan are less likely to resist it",
+   "C": "It shortens the legal bidding period for contracts",
+   "D": "It removes the need for an approved budget"
+  },
+  "answer": "B",
+  "explanation": "Plans made with the people who must carry them out meet less resistance; imposed plans are resisted, and resistance to change is a main cause of plan failure."
+ },
+ {
+  "id": "PRM201-048",
+  "topic": "4. Stakeholder Management in Procurement Planning",
+  "question": "Which of the following is a risk of POOR stakeholder management?",
+  "options": {
+   "A": "Greater public trust",
+   "B": "Realistic budgets",
+   "C": "Clearer requirements",
+   "D": "Bid complaints and disputes"
+  },
+  "answer": "D",
+  "explanation": "Poor stakeholder management can lead to wrong items bought, late rejection of plans, bid complaints and disputes, funds not released and loss of public confidence. Greater public trust, realistic budgets and clearer requirements are benefits of good stakeholder management, not risks of poor management."
+ },
+ {
+  "id": "PRM201-049",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "Market analysis in procurement planning is mainly the study of:",
+  "options": {
+   "A": "the entity's staff payroll and personnel records",
+   "B": "how contracts are closed out and records archived",
+   "C": "how bids are opened in public and recorded",
+   "D": "the suppliers, prices, terms and competition for a requirement"
+  },
+  "answer": "D",
+  "explanation": "Market analysis gathers and studies information about the supply market for a requirement (who can supply it, at what price, on what terms, and how competitive the market is) so that the plan, the estimate and the method are realistic."
+ },
+ {
+  "id": "PRM201-050",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "Which section of the PPA 2007 requires market and statistical surveys and an analysis of the cost implications of a proposed procurement?",
+  "options": {
+   "A": "s.18(c)",
+   "B": "s.36",
+   "C": "s.16(4)",
+   "D": "s.26"
+  },
+  "answer": "A",
+  "explanation": "s.18(c): a procuring entity plans by carrying out appropriate market and statistical surveys and preparing an analysis of the cost implications."
+ },
+ {
+  "id": "PRM201-051",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "Data over time, such as past consumption, past prices and price trends, is gathered through a:",
+  "options": {
+   "A": "bid security",
+   "B": "readiness checklist",
+   "C": "market survey",
+   "D": "statistical survey"
+  },
+  "answer": "D",
+  "explanation": "A market survey looks at prices and suppliers now; a statistical survey looks at data over time, such as past consumption and price trends."
+ },
+ {
+  "id": "PRM201-052",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "Which activity is NOT part of market research?",
+  "options": {
+   "A": "Collecting price quotations to inform the estimate",
+   "B": "Checking whether the market can supply the specification",
+   "C": "Checking how many capable suppliers exist",
+   "D": "Advertising the invitation to bid"
+  },
+  "answer": "D",
+  "explanation": "Market research is a planning activity under s.18. Advertising for bids is implementation under s.19."
+ },
+ {
+  "id": "PRM201-053",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "A market with only a few large sellers, where the planner should watch for collusion, is:",
+  "options": {
+   "A": "perfect competition",
+   "B": "monopolistic competition",
+   "C": "monopoly",
+   "D": "oligopoly"
+  },
+  "answer": "D",
+  "explanation": "An oligopoly has few large sellers: competition is limited and collusion is a risk; restricted tendering may be considered with BPP approval."
+ },
+ {
+  "id": "PRM201-054",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "In the Kraljic matrix, a purchase with HIGH profit impact and LOW supply risk is classified as:",
+  "options": {
+   "A": "strategic",
+   "B": "bottleneck",
+   "C": "leverage",
+   "D": "non-critical"
+  },
+  "answer": "C",
+  "explanation": "Kraljic: strategic = high impact, high risk; leverage = high impact, low risk; bottleneck = low impact, high risk; non-critical = low impact, low risk."
+ },
+ {
+  "id": "PRM201-055",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "In the Kraljic matrix, a purchase with LOW profit impact but HIGH supply risk is a:",
+  "options": {
+   "A": "bottleneck item",
+   "B": "leverage item",
+   "C": "strategic item",
+   "D": "routine item"
+  },
+  "answer": "A",
+  "explanation": "Bottleneck items have low profit impact but high supply risk: cheap, but hard to secure."
+ },
+ {
+  "id": "PRM201-056",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "The Kraljic matrix classifies purchases by:",
+  "options": {
+   "A": "likelihood and impact",
+   "B": "profit impact and supply risk",
+   "C": "attractiveness and value of the account",
+   "D": "power and interest"
+  },
+  "answer": "B",
+  "explanation": "Kraljic uses profit impact and supply risk (the buyer's view). Attractiveness and account value belong to the supplier preferencing model; power and interest to the stakeholder grid."
+ },
+ {
+  "id": "PRM201-057",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "In the supplier preferencing model, a buyer's account that is unattractive to the supplier but of high value may be treated as:",
+  "options": {
+   "A": "core",
+   "B": "nuisance",
+   "C": "development",
+   "D": "exploitable"
+  },
+  "answer": "D",
+  "explanation": "Supplier preferencing (Steele and Court): core = attractive and valuable; development = attractive, low value now; exploitable = unattractive but valuable (supplier may overcharge); nuisance = unattractive and low value."
+ },
+ {
+  "id": "PRM201-058",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "Which statement about market engagement before a tender is correct?",
+  "options": {
+   "A": "It replaces the need for bidding",
+   "B": "Information may be shared with one supplier only",
+   "C": "It must be fair and equal, and must not turn into negotiation",
+   "D": "It may include private negotiation with one preferred supplier"
+  },
+  "answer": "C",
+  "explanation": "Market engagement (for example a request for information or an industry day) must treat all suppliers equally and must not become negotiation."
+ },
+ {
+  "id": "PRM201-059",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "Market research gives three quotations per laptop: ₦850,000, ₦910,000 and ₦880,000. Using the average price, what is the estimated cost of 40 laptops?",
+  "options": {
+   "A": "₦36,400,000",
+   "B": "₦34,000,000",
+   "C": "₦35,200,000",
+   "D": "₦2,640,000"
+  },
+  "answer": "C",
+  "explanation": "Average = (₦850,000 + ₦910,000 + ₦880,000) ÷ 3 = ₦2,640,000 ÷ 3 = ₦880,000. Estimate = ₦880,000 × 40 = ₦35,200,000. (₦36,400,000 uses the highest quote; ₦34,000,000 the lowest.)"
+ },
+ {
+  "id": "PRM201-060",
+  "topic": "5. Market Analysis (Market Research)",
+  "question": "In the PMBOK 6th edition, market research as a technique of Plan Procurement Management falls under:",
+  "options": {
+   "A": "outputs",
+   "B": "enterprise environmental factors",
+   "C": "data gathering",
+   "D": "expert judgement only"
+  },
+  "answer": "C",
+  "explanation": "Market research is a tool and technique of Plan Procurement Management; in the 6th edition it sits under data gathering (in the 5th edition it is listed on its own)."
+ },
+ {
+  "id": "PRM201-061",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "In procurement, risk is defined as:",
+  "options": {
+   "A": "an uncertain event that would affect the objectives",
+   "B": "a certain loss already incurred by the procuring entity",
+   "C": "a fine imposed by the BPP for a breach",
+   "D": "any cost item shown in the budget"
+  },
+  "answer": "A",
+  "explanation": "Risk is an uncertain event that, if it happens, affects the procurement's objectives: cost, time, quality or integrity."
+ },
+ {
+  "id": "PRM201-062",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "Which is the FIRST stage of the risk management process?",
+  "options": {
+   "A": "Treat risks",
+   "B": "Identify risks",
+   "C": "Monitor and review",
+   "D": "Establish the context"
+  },
+  "answer": "D",
+  "explanation": "The six stages are: establish the context; identify; analyse and evaluate; manage (treat); monitor and review; communicate throughout."
+ },
+ {
+  "id": "PRM201-063",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "Which stage of the risk management process runs throughout the whole process rather than at one point?",
+  "options": {
+   "A": "Analyse and evaluate",
+   "B": "Identify risks",
+   "C": "Communicate with stakeholders",
+   "D": "Establish the context"
+  },
+  "answer": "C",
+  "explanation": "Communication with stakeholders happens throughout the process."
+ },
+ {
+  "id": "PRM201-064",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "Using likelihood × impact scores from 1 to 5, which risk should be treated FIRST?",
+  "options": {
+   "A": "Few bidders respond: likelihood 3, impact 4",
+   "B": "Naira depreciation raises import price: likelihood 4, impact 5",
+   "C": "Late release of funds: likelihood 5, impact 2",
+   "D": "Minor specification error: likelihood 2, impact 3"
+  },
+  "answer": "B",
+  "explanation": "Scores: 4 × 5 = 20; 3 × 4 = 12; 5 × 2 = 10; 2 × 3 = 6. The highest score (20, naira depreciation) is treated first, even though late release of funds has the highest likelihood."
+ },
+ {
+  "id": "PRM201-065",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "A risk with likelihood 3 and impact 4 on a 1–5 scale has a score of:",
+  "options": {
+   "A": "7",
+   "B": "34",
+   "C": "1.33",
+   "D": "12"
+  },
+  "answer": "D",
+  "explanation": "Score = likelihood × impact = 3 × 4 = 12."
+ },
+ {
+  "id": "PRM201-066",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "Taking out insurance against damage to goods in transit is an example of which risk response?",
+  "options": {
+   "A": "Transfer",
+   "B": "Avoid",
+   "C": "Accept",
+   "D": "Reduce"
+  },
+  "answer": "A",
+  "explanation": "Insurance passes the cost of the risk to another party, so it is transfer, not reduction."
+ },
+ {
+  "id": "PRM201-067",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "Dropping an untested technology and buying a proven model instead is an example of risk:",
+  "options": {
+   "A": "acceptance",
+   "B": "retention",
+   "C": "transfer",
+   "D": "avoidance"
+  },
+  "answer": "D",
+  "explanation": "Avoidance changes the plan so the risk cannot occur."
+ },
+ {
+  "id": "PRM201-068",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "Writing clearer specifications and allowing a longer bid period are examples of risk:",
+  "options": {
+   "A": "reduction (mitigation)",
+   "B": "avoidance",
+   "C": "acceptance",
+   "D": "transfer"
+  },
+  "answer": "A",
+  "explanation": "Reduction lowers the likelihood or impact of a risk: clear specifications, longer bid periods and prequalification all do this."
+ },
+ {
+  "id": "PRM201-069",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "Which statement about risk in procurement planning is correct?",
+  "options": {
+   "A": "Any procurement with risk should be abandoned at once",
+   "B": "Risk alone is no reason to abandon it; the aim is to manage it",
+   "C": "Risks should be identified only after the contract has been awarded",
+   "D": "Risk management ends when the bids are opened in public"
+  },
+  "answer": "B",
+  "explanation": "The aim is to manage risk, not avoid all activity. Risks should be identified early, at planning, when they are cheapest to deal with."
+ },
+ {
+  "id": "PRM201-070",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "Under a fixed-price contract, the risk of cost overruns is borne mainly by the:",
+  "options": {
+   "A": "buyer",
+   "B": "seller",
+   "C": "observers",
+   "D": "BPP"
+  },
+  "answer": "B",
+  "explanation": "With a fixed price agreed in advance, the seller bears the risk of cost overruns. Under cost-reimbursable contracts the buyer bears it."
+ },
+ {
+  "id": "PRM201-071",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "Under s.26 of the PPA 2007, bid security may be:",
+  "options": {
+   "A": "exactly 10% of the bid price",
+   "B": "not more than 2% of the bid price",
+   "C": "not less than 2% of the bid price",
+   "D": "not more than 30% of the bid price"
+  },
+  "answer": "B",
+  "explanation": "s.26: bid security is not more than 2% of the bid price, by bank guarantee. It is a ceiling, not a fixed rate. 30% is the mobilisation ceiling for local contractors (s.35, as amended), not a bid-security rule."
+ },
+ {
+  "id": "PRM201-072",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "Under s.36 of the PPA 2007 (as substituted by the Finance Act 2020), where a mobilisation fee is paid the performance guarantee is:",
+  "options": {
+   "A": "not more than 10% of contract value",
+   "B": "exactly 10% of contract value",
+   "C": "not more than 2% of contract value",
+   "D": "not less than 10% of contract value"
+  },
+  "answer": "D",
+  "explanation": "s.36: a performance guarantee or unconditional insurance bond is a precondition for award where a mobilisation fee is paid, and it is not less than 10% of contract value. It is a floor, never simply '10%' and never a ceiling."
+ },
+ {
+  "id": "PRM201-073",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "A works contract with a local contractor is worth ₦80,000,000. What is the maximum mobilisation fee allowed under s.35 of the PPA 2007 as amended by the Finance Act 2020?",
+  "options": {
+   "A": "₦8,000,000",
+   "B": "₦24,000,000",
+   "C": "₦1,600,000",
+   "D": "₦12,000,000"
+  },
+  "answer": "B",
+  "explanation": "Since the Finance Act 2020, mobilisation is not more than 30%, for local contractors only: 30% × ₦80,000,000 = ₦24,000,000. (₦12,000,000 is the old 15% cap; ₦8,000,000 is 10%; ₦1,600,000 is the 2% bid security ceiling.)"
+ },
+ {
+  "id": "PRM201-074",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "A bid of ₦80,000,000 is submitted. What is the maximum bid security the entity can require under s.26?",
+  "options": {
+   "A": "₦24,000,000",
+   "B": "₦8,000,000",
+   "C": "₦1,600,000",
+   "D": "₦800,000"
+  },
+  "answer": "C",
+  "explanation": "Bid security is not more than 2% of the bid price: 2% × ₦80,000,000 = ₦1,600,000. The entity may ask for less, never more."
+ },
+ {
+  "id": "PRM201-075",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "A ₦80,000,000 contractor requests a 5% mobilisation fee. What is the minimum performance guarantee under s.36?",
+  "options": {
+   "A": "₦12,000,000",
+   "B": "₦8,000,000",
+   "C": "₦1,600,000",
+   "D": "₦4,000,000"
+  },
+  "answer": "B",
+  "explanation": "Under s.36 (as substituted by the Finance Act 2020) the guarantee is not less than 10% of the contract value: 10% × ₦80,000,000 = ₦8,000,000. The size of the mobilisation fee (here 5% = ₦4,000,000) does not change it."
+ },
+ {
+  "id": "PRM201-076",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "A contract with a local contractor is worth ₦50,000,000 and the contractor requests a 12% mobilisation fee. What is the minimum performance guarantee under s.36 (as substituted by the Finance Act 2020)?",
+  "options": {
+   "A": "₦15,000,000",
+   "B": "₦6,000,000",
+   "C": "₦1,000,000",
+   "D": "₦5,000,000"
+  },
+  "answer": "D",
+  "explanation": "The guarantee is not less than 10% of the contract value: 10% × ₦50,000,000 = ₦5,000,000. ₦6,000,000 is the 12% mobilisation requested (within the 30% ceiling of ₦15,000,000); since 2020 the guarantee no longer has to match the mobilisation fee."
+ },
+ {
+  "id": "PRM201-077",
+  "topic": "6. Risk Management in Procurement Planning",
+  "question": "Under s.35, after a mobilisation fee has been paid, no further payment may be made until:",
+  "options": {
+   "A": "the BPP audits the entity's accounts",
+   "B": "the start of the next financial year",
+   "C": "the bid security is returned to the winning bidder",
+   "D": "an interim performance certificate is issued"
+  },
+  "answer": "D",
+  "explanation": "s.35(2), which the Finance Act 2020 left unchanged: after mobilisation, no further payment is made until an interim performance certificate is issued."
+ },
+ {
+  "id": "PRM201-078",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "The cost implications of a proposed procurement, worked out under s.18(c) of the PPA 2007, include:",
+  "options": {
+   "A": "only the bid security and the performance bond",
+   "B": "only the purchase price quoted by the bidder",
+   "C": "only the salaries and allowances of the procurement unit's staff",
+   "D": "the price plus delivery, installation, training and taxes"
+  },
+  "answer": "D",
+  "explanation": "Cost implications cover everything the procurement will cost the entity: price, delivery, installation, training, taxes and, where relevant, running and maintenance."
+ },
+ {
+  "id": "PRM201-079",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "The buyer's own estimate, prepared separately from sellers' prices and used to check whether bids are reasonable, is the:",
+  "options": {
+   "A": "bid security",
+   "B": "flexible budget",
+   "C": "independent cost estimate",
+   "D": "Appropriation Act"
+  },
+  "answer": "C",
+  "explanation": "An independent cost estimate is prepared by the buyer, apart from sellers' prices, to judge whether bids are reasonable."
+ },
+ {
+  "id": "PRM201-080",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "A ministry plans 40 workstations at ₦880,000 each plus installation of ₦1,500,000. With VAT at 7.5%, the estimated cost is:",
+  "options": {
+   "A": "₦2,752,500",
+   "B": "₦36,700,000",
+   "C": "₦39,452,500",
+   "D": "₦37,840,000"
+  },
+  "answer": "C",
+  "explanation": "Workstations: 40 × ₦880,000 = ₦35,200,000. Add installation: ₦36,700,000. VAT: 0.075 × ₦36,700,000 = ₦2,752,500. Total = ₦36,700,000 + ₦2,752,500 = ₦39,452,500."
+ },
+ {
+  "id": "PRM201-081",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "An estimate of ₦39,452,500 is given with a ±20% confidence range. The range is:",
+  "options": {
+   "A": "₦31,562,000 to ₦47,343,000",
+   "B": "₦19,726,250 to ₦59,178,750",
+   "C": "₦35,507,250 to ₦43,397,750",
+   "D": "₦39,452,500 to ₦47,343,000"
+  },
+  "answer": "A",
+  "explanation": "Low = 0.8 × ₦39,452,500 = ₦31,562,000; high = 1.2 × ₦39,452,500 = ₦47,343,000. (₦35,507,250 to ₦43,397,750 is a ±10% range; ₦19,726,250 to ₦59,178,750 is ±50%; ₦39,452,500 to ₦47,343,000 wrongly starts at the estimate itself.)"
+ },
+ {
+  "id": "PRM201-082",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "Since 1 January 2026, VAT on taxable items in a procurement estimate is charged at 7.5% under the:",
+  "options": {
+   "A": "Nigeria Tax Act 2025",
+   "B": "Fiscal Responsibility Act 2007",
+   "C": "Value Added Tax Act 1993",
+   "D": "Public Procurement Act 2007"
+  },
+  "answer": "A",
+  "explanation": "VAT is now charged under the Nigeria Tax Act 2025 (in force from 1 January 2026), which kept the 7.5% rate of the repealed VAT Act."
+ },
+ {
+  "id": "PRM201-083",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "Oshisami (1992) defines a budget as:",
+  "options": {
+   "A": "a record of last year's actual spending",
+   "B": "a short-term plan in quantitative, usually monetary, terms",
+   "C": "a list of approved suppliers and their prices",
+   "D": "a long-term plan expressed in words, not figures"
+  },
+  "answer": "B",
+  "explanation": "Oshisami (1992): a budget is a short-term plan expressed in quantitative, usually monetary, terms."
+ },
+ {
+  "id": "PRM201-084",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "In which budget type must every item be justified from zero, with activities ranked and funded in order of priority?",
+  "options": {
+   "A": "Incremental budget",
+   "B": "Zero-based budgeting",
+   "C": "Capital budget",
+   "D": "Periodic budget"
+  },
+  "answer": "B",
+  "explanation": "Zero-based budgeting justifies every item from zero as if it were new, then ranks packages and funds them in priority order until the money runs out."
+ },
+ {
+  "id": "PRM201-085",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "A demerit of incremental (line-item) budgeting is that it:",
+  "options": {
+   "A": "carries past errors and waste forward",
+   "B": "cannot be used in government",
+   "C": "is too expensive to prepare",
+   "D": "requires every item to be justified from zero"
+  },
+  "answer": "A",
+  "explanation": "Incremental budgeting is simple and cheap but carries past errors and waste forward and inflates totals."
+ },
+ {
+  "id": "PRM201-086",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "A budget that separates fixed and variable costs so that it can be adjusted to the actual level of activity is a:",
+  "options": {
+   "A": "capital budget",
+   "B": "PPBS budget",
+   "C": "periodic budget",
+   "D": "flexible budget"
+  },
+  "answer": "D",
+  "explanation": "A flexible budget separates fixed and variable costs and is adjusted to actual activity; it is used mainly for control."
+ },
+ {
+  "id": "PRM201-087",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "Last year's stationery cost was ₦12,000,000. Using incremental budgeting with 8% allowed for price increases, this year's budget is:",
+  "options": {
+   "A": "₦13,200,000",
+   "B": "₦12,080,000",
+   "C": "₦960,000",
+   "D": "₦12,960,000"
+  },
+  "answer": "D",
+  "explanation": "₦12,000,000 × 1.08 = ₦12,960,000."
+ },
+ {
+  "id": "PRM201-088",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "Under ZBB with a ceiling of ₦50m, packages ranked A ₦20m, B ₦18m, C ₦9m and D ₦10m are funded in order. How much is left unallocated?",
+  "options": {
+   "A": "₦7m",
+   "B": "₦0",
+   "C": "₦3m",
+   "D": "₦13m"
+  },
+  "answer": "C",
+  "explanation": "Fund in order: A (₦20m), A+B (₦38m), A+B+C (₦47m). Adding D would give ₦57m, above the ceiling, so D is not funded. Unallocated = ₦50m − ₦47m = ₦3m."
+ },
+ {
+  "id": "PRM201-089",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "Fixed cost is ₦2,000,000 and variable cost ₦500 per unit. Planned output was 10,000 units; actual output was 12,000 units at an actual cost of ₦8,300,000. The variance against the flexed budget is:",
+  "options": {
+   "A": "₦300,000 adverse",
+   "B": "₦300,000 favourable",
+   "C": "₦1,300,000 adverse",
+   "D": "₦700,000 favourable"
+  },
+  "answer": "A",
+  "explanation": "Flexed budget at 12,000 units = ₦2,000,000 + ₦500 × 12,000 = ₦8,000,000. Variance = ₦8,300,000 − ₦8,000,000 = ₦300,000 adverse. (₦1,300,000 compares with the original ₦7,000,000 budget and wrongly blames the manager for higher activity.)"
+ },
+ {
+  "id": "PRM201-090",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "The Medium-Term Expenditure Framework (MTEF) usually covers:",
+  "options": {
+   "A": "ten years",
+   "B": "one year",
+   "C": "one month",
+   "D": "three years"
+  },
+  "answer": "D",
+  "explanation": "The MTEF is a medium-term, usually three-year, framework that forms the basis of the annual budget (the Fiscal Responsibility Act s.11 requires it to cover the next three financial years)."
+ },
+ {
+  "id": "PRM201-091",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "Under s.80(2) of the 1999 Constitution, money may be withdrawn from the Consolidated Revenue Fund only:",
+  "options": {
+   "A": "on the approval of the BPP and the Accountant-General",
+   "B": "for spending charged on it by the Constitution or an Appropriation Act",
+   "C": "after an external audit by the Auditor-General",
+   "D": "when the President directs, without any limit or approval"
+  },
+  "answer": "B",
+  "explanation": "s.80(2): no withdrawal from the CRF except to meet expenditure charged on it by the Constitution or authorised by an Appropriation Act (or supplementary appropriation)."
+ },
+ {
+  "id": "PRM201-092",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "If the Appropriation Act is late, s.82 of the Constitution lets the President authorise withdrawals to keep government running for up to:",
+  "options": {
+   "A": "twelve months",
+   "B": "three months",
+   "C": "nine months",
+   "D": "six months"
+  },
+  "answer": "D",
+  "explanation": "s.82 allows withdrawals for up to six months or until the Act comes into operation, whichever is earlier, limited to a proportionate share of the previous year's appropriation."
+ },
+ {
+  "id": "PRM201-093",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "Under s.12(1) of the Fiscal Responsibility Act 2007, the budget deficit should not exceed:",
+  "options": {
+   "A": "10% of estimated GDP",
+   "B": "3% of estimated GDP",
+   "C": "2% of estimated GDP",
+   "D": "5% of estimated GDP"
+  },
+  "answer": "B",
+  "explanation": "s.12(1): aggregate expenditure should not exceed estimated revenue plus a deficit of not more than 3% of estimated GDP (or another sustainable percentage set by the National Assembly)."
+ },
+ {
+  "id": "PRM201-094",
+  "topic": "7. Cost Implications and Budgeting",
+  "question": "Budgeted sales are 4,800 units, closing finished goods 600 and opening finished goods 400. Each unit uses 3 kg of material; closing materials stock is 2,000 kg and opening is 1,500 kg. Materials to be purchased are:",
+  "options": {
+   "A": "14,500 kg",
+   "B": "15,000 kg",
+   "C": "15,500 kg",
+   "D": "16,500 kg"
+  },
+  "answer": "C",
+  "explanation": "Production = 4,800 + 600 − 400 = 5,000 units. Materials for production = 5,000 × 3 = 15,000 kg. Purchases = 15,000 + 2,000 − 1,500 = 15,500 kg."
+ },
+ {
+  "id": "PRM201-095",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "Under s.16(1)(b) of the PPA 2007, procurement proceedings may be formalised only after:",
+  "options": {
+   "A": "the contractor has been paid",
+   "B": "the observers sign off",
+   "C": "the availability of funds is confirmed",
+   "D": "the BPP audits the entity"
+  },
+  "answer": "C",
+  "explanation": "s.16(1)(b): procurement is based only on plans supported by prior appropriation, and no proceedings are formalised until the availability of funds is confirmed."
+ },
+ {
+  "id": "PRM201-096",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "Which of these is recurrent expenditure?",
+  "options": {
+   "A": "Diesel for the college's generators",
+   "B": "Laboratory equipment",
+   "C": "Ten new buses for the college's staff transport",
+   "D": "A new lecture theatre"
+  },
+  "answer": "A",
+  "explanation": "Recurrent expenditure covers day-to-day running costs used up within the year, such as diesel. Buses, buildings and equipment are capital."
+ },
+ {
+  "id": "PRM201-097",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "The Development Fund, set up under the Finance (Control and Management) Act, mainly finances:",
+  "options": {
+   "A": "salaries of all federal civil servants",
+   "B": "loans to private-sector firms",
+   "C": "federal general capital expenditure",
+   "D": "state government recurrent costs"
+  },
+  "answer": "C",
+  "explanation": "The Development Fund finances federal general capital expenditure, receiving CRF transfers authorised by the National Assembly, loan proceeds and development grants."
+ },
+ {
+  "id": "PRM201-098",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "Fees and charges that an entity earns itself, such as a university's fees, are called:",
+  "options": {
+   "A": "counterpart funds",
+   "B": "Federation Account revenue",
+   "C": "internally generated revenue (IGR)",
+   "D": "appropriation"
+  },
+  "answer": "C",
+  "explanation": "IGR is income an entity earns itself. Purchases made with IGR are still public procurement and must follow the Act."
+ },
+ {
+  "id": "PRM201-099",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "The government's own contribution that must be provided alongside donor or loan funds for a jointly funded project is:",
+  "options": {
+   "A": "a mobilisation fee",
+   "B": "retained earnings",
+   "C": "counterpart funds",
+   "D": "bid security"
+  },
+  "answer": "C",
+  "explanation": "Counterpart funds are the government's share in a jointly funded project; failure to release them is a common cause of stalled donor projects."
+ },
+ {
+  "id": "PRM201-100",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "Federal borrowing is managed by the:",
+  "options": {
+   "A": "Budget Office of the Federation",
+   "B": "Tenders Board",
+   "C": "Bureau of Public Procurement",
+   "D": "Debt Management Office"
+  },
+  "answer": "D",
+  "explanation": "Domestic and foreign federal borrowing is managed by the Debt Management Office (DMO)."
+ },
+ {
+  "id": "PRM201-101",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "Procurement records sent to the BPP must cover spending from:",
+  "options": {
+   "A": "IGR only",
+   "B": "donor funds only",
+   "C": "both Appropriation and IGR",
+   "D": "Appropriation only"
+  },
+  "answer": "C",
+  "explanation": "Records sent to the BPP must cover spending from both the Appropriation and IGR."
+ },
+ {
+  "id": "PRM201-102",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "A ₦120m project is funded by Appropriation ₦80m, IGR ₦25m and a donor grant ₦15m. What share comes from IGR?",
+  "options": {
+   "A": "20.83%",
+   "B": "66.67%",
+   "C": "12.50%",
+   "D": "25.00%"
+  },
+  "answer": "A",
+  "explanation": "IGR share = ₦25m ÷ ₦120m × 100 = 20.83%. (Appropriation is 66.67% and the donor 12.50%.)"
+ },
+ {
+  "id": "PRM201-103",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "Estimated cost is ₦150,000,000 and confirmed funds are ₦120,000,000. Which response is NOT allowed?",
+  "options": {
+   "A": "Split the procurement to fit a lower threshold",
+   "B": "Seek more funds before proceeding",
+   "C": "Re-phase the project over two years",
+   "D": "Re-prioritise the procurement plan"
+  },
+  "answer": "A",
+  "explanation": "Gap = ₦150m − ₦120m = ₦30m. The entity may re-prioritise, re-phase or seek more funds, but must not split the procurement to evade the appropriate method (s.20(2)(e))."
+ },
+ {
+  "id": "PRM201-104",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "A ₦100,000,000 works contract with a local contractor has a 15% mobilisation fee paid in Q1. What is the minimum performance guarantee under s.36 (as substituted by the Finance Act 2020)?",
+  "options": {
+   "A": "₦35,000,000",
+   "B": "₦15,000,000",
+   "C": "₦2,000,000",
+   "D": "₦10,000,000"
+  },
+  "answer": "D",
+  "explanation": "Because a mobilisation fee is paid, a guarantee of not less than 10% of the contract value is required: 10% × ₦100,000,000 = ₦10,000,000. ₦15,000,000 is the mobilisation fee itself; since 2020 the guarantee no longer has to match it."
+ },
+ {
+  "id": "PRM201-105",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "For a private firm, buying raw materials on 30 or 60 days' credit from suppliers is financing by:",
+  "options": {
+   "A": "retained earnings",
+   "B": "leasing",
+   "C": "trade credit",
+   "D": "equity"
+  },
+  "answer": "C",
+  "explanation": "Trade credit means buying on credit terms from suppliers; it suits short-term needs such as raw materials."
+ },
+ {
+  "id": "PRM201-106",
+  "topic": "8. Sources of Funding in Relation to the Procurement Plan",
+  "question": "Why is funding a factory machine with a bank overdraft risky?",
+  "options": {
+   "A": "Overdrafts are illegal for manufacturing firms",
+   "B": "Short-term money funds a long-term asset and may be recalled",
+   "C": "Overdrafts cannot legally be used for purchases",
+   "D": "Machines must always be bought with trade credit"
+  },
+  "answer": "B",
+  "explanation": "Match the source to the purchase: long-term assets need long-term sources (loans, equity, leasing). An overdraft can be recalled, causing a cash crisis."
+ },
+ {
+  "id": "PRM201-107",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Under s.18(f) of the PPA 2007, the procurement method is:",
+  "options": {
+   "A": "set in the plan for each procurement, subject to approval",
+   "B": "always direct procurement, whatever the value",
+   "C": "chosen by the bidders at the pre-bid meeting",
+   "D": "chosen later, once the item becomes urgent"
+  },
+  "answer": "A",
+  "explanation": "s.18(f): when planning, the entity prescribes the method for each procurement, subject to any required approval, so the method is written into the plan."
+ },
+ {
+  "id": "PRM201-108",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Under s.24 of the PPA 2007 (as amended by the Finance Act 2020), procurement of goods, works and services is by:",
+  "options": {
+   "A": "open competitive bidding, unless the Act provides otherwise",
+   "B": "request for quotations, unless the value is high",
+   "C": "direct procurement, unless the Minister of Finance decides otherwise",
+   "D": "restricted tendering, unless the BPP decides otherwise"
+  },
+  "answer": "A",
+  "explanation": "s.24 (with s.16(1)(c)) makes open competitive bidding the default for goods, works and services; any other method needs the Bureau's approval."
+ },
+ {
+  "id": "PRM201-109",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Under s.25(2) of the PPA 2007 (as amended by the Finance Act 2020), the advertisement period for an open competitive bid:",
+  "options": {
+   "A": "applies only to International Competitive Bidding contracts",
+   "B": "is at most four or six weeks, depending on the contract's value threshold",
+   "C": "is fixed by the bidders at the pre-bid meeting",
+   "D": "is not less than six weeks for every contract, whatever its value or type"
+  },
+  "answer": "B",
+  "explanation": "The Finance Act 2020 replaced the flat 'not less than six weeks' rule: for both NCB and ICB the invitation runs not more than four weeks before the bid deadline for contracts within the Parastatal and Ministerial Tenders Board thresholds, and not more than six weeks for contracts above the Ministerial Tenders Board threshold."
+ },
+ {
+  "id": "PRM201-110",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Which method suits a case where detailed specifications cannot feasibly be formulated, with technical proposals first submitted without price?",
+  "options": {
+   "A": "Two-stage tendering",
+   "B": "Request for quotations",
+   "C": "Direct procurement",
+   "D": "Restricted tendering"
+  },
+  "answer": "A",
+  "explanation": "Two-stage tendering (s.39): stage 1 is technical proposals without price, with discussions allowed; stage 2 is priced final bids on one set of specifications."
+ },
+ {
+  "id": "PRM201-111",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Restricted tendering (s.40) may be used when:",
+  "options": {
+   "A": "the entity is short of time because of its own delay",
+   "B": "only a limited number of suppliers can supply it, with BPP approval",
+   "C": "only one supplier exists for the item in Nigeria",
+   "D": "the value is below the request-for-quotation limit"
+  },
+  "answer": "B",
+  "explanation": "Restricted tendering applies when only a limited number of suppliers can supply, or evaluating many bids would cost too much relative to value; it needs BPP approval and is an exception, not the norm."
+ },
+ {
+  "id": "PRM201-112",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Under request for quotations (s.41), quotations are obtained from:",
+  "options": {
+   "A": "one supplier only, with negotiation",
+   "B": "at least 3 unrelated suppliers, with no negotiation",
+   "C": "at least 5 suppliers, with price negotiation allowed",
+   "D": "any number of related suppliers"
+  },
+  "answer": "B",
+  "explanation": "RFQ: at least 3 unrelated suppliers; one quotation each with no change; no negotiation; award to the lowest responsive quotation."
+ },
+ {
+  "id": "PRM201-113",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Which statement about negotiation is correct?",
+  "options": {
+   "A": "Open bidding allows price negotiation with bidders before bid opening",
+   "B": "RFQ allows negotiation on price",
+   "C": "Two-stage tendering allows discussion in its first stage",
+   "D": "Direct procurement forbids any discussion"
+  },
+  "answer": "C",
+  "explanation": "Two-stage tendering allows discussions in stage 1 on technical proposals. RFQ allows no negotiation."
+ },
+ {
+  "id": "PRM201-114",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Under s.42, direct (single-source) procurement requires the entity to:",
+  "options": {
+   "A": "obtain at least three quotations",
+   "B": "advertise for six weeks",
+   "C": "record the grounds in the procurement file",
+   "D": "hold a two-stage process"
+  },
+  "answer": "C",
+  "explanation": "Direct procurement invites one proposal or quotation, and the grounds for using it must be recorded in the procurement file."
+ },
+ {
+  "id": "PRM201-115",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "An entity delays its planning until a need becomes urgent, then wants to buy directly. Is this justified?",
+  "options": {
+   "A": "Yes, as long as the BPP is informed later on",
+   "B": "Yes, any urgency justifies direct procurement",
+   "C": "No; urgency must not result from the entity's own delay",
+   "D": "Yes, if the item is cheap and widely available"
+  },
+  "answer": "C",
+  "explanation": "Urgency justifies direct procurement only when it arises from unforeseeable events not caused by the entity's delay. Poor planning is not a lawful ground."
+ },
+ {
+  "id": "PRM201-116",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "After emergency procurement under s.43, the entity must:",
+  "options": {
+   "A": "destroy the emergency records",
+   "B": "pay an emergency penalty fee to the BPP",
+   "C": "re-tender the contract openly",
+   "D": "file a detailed report with the BPP"
+  },
+  "answer": "D",
+  "explanation": "After the emergency, the entity files a detailed report with the BPP, which verifies it and, if appropriate, may issue a Certificate of No Objection."
+ },
+ {
+  "id": "PRM201-117",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Consultancy services are procured under which Part of the PPA 2007?",
+  "options": {
+   "A": "Part VII only",
+   "B": "s.41",
+   "C": "s.24",
+   "D": "Part VIII (ss.44 to 52)"
+  },
+  "answer": "D",
+  "explanation": "Consultants are procured under Part VIII (ss.44 to 52), through expressions of interest and requests for proposals, with technical and financial proposals submitted separately."
+ },
+ {
+  "id": "PRM201-118",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Which consultant selection method is used where price is NOT a factor (s.52)?",
+  "options": {
+   "A": "Highest-ranked technical proposal within the budget",
+   "B": "Quality-based selection",
+   "C": "Quality and cost-based selection",
+   "D": "Least-cost selection"
+  },
+  "answer": "B",
+  "explanation": "s.52 (price not a factor): quality-based selection, selection based on the consultant's qualifications, and single-source selection. QCBS, least-cost and best technical within budget are s.51 methods where price is a factor."
+ },
+ {
+  "id": "PRM201-119",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Equipment must be in use by 1 October 2027. Working back: delivery 12 weeks, signing 2, approvals 3, evaluation 4 and advertisement 6. The advertisement must be published by:",
+  "options": {
+   "A": "9 July 2027",
+   "B": "26 March 2027",
+   "C": "7 May 2027",
+   "D": "1 April 2027"
+  },
+  "answer": "B",
+  "explanation": "Total = 12 + 2 + 3 + 4 + 6 = 27 weeks. 1 October 2027 minus 27 weeks = 26 March 2027. (7 May 2027 is the bid deadline, after the six-week advertisement; 9 July 2027 is when the contract must be signed.)"
+ },
+ {
+  "id": "PRM201-120",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "A ₦120,000,000 works contract with a local contractor has an 8% mobilisation fee requested. The minimum performance guarantee under s.36 (as substituted by the Finance Act 2020) is:",
+  "options": {
+   "A": "₦36,000,000",
+   "B": "₦2,400,000",
+   "C": "₦9,600,000",
+   "D": "₦12,000,000"
+  },
+  "answer": "D",
+  "explanation": "The guarantee is not less than 10% of the contract value: 10% × ₦120,000,000 = ₦12,000,000. (₦9,600,000 is the 8% mobilisation requested; ₦36,000,000 is the 30% mobilisation ceiling; ₦2,400,000 is the 2% bid security ceiling.)"
+ },
+ {
+  "id": "PRM201-121",
+  "topic": "9. Methods of Procurement in the Procurement Plan",
+  "question": "Value thresholds such as prior-review limits and the RFQ limit are set by:",
+  "options": {
+   "A": "each bidder in its bid documents",
+   "B": "BPP regulations and circulars, revised periodically",
+   "C": "the Act itself, fixed permanently in a schedule to it",
+   "D": "the observers at bid opening"
+  },
+  "answer": "B",
+  "explanation": "Thresholds are fixed by BPP regulations and circulars, not by the Act itself, and are revised from time to time, so always check the latest circular."
+ },
+ {
+  "id": "PRM201-122",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "Project Procurement Management covers the processes needed to:",
+  "options": {
+   "A": "hire and train the project team's own staff",
+   "B": "obtain products, services or results from outside the team",
+   "C": "audit the project's accounts after closure",
+   "D": "prepare the national budget and the annual appropriation bill"
+  },
+  "answer": "B",
+  "explanation": "Project Procurement Management is about obtaining products, services or results from outside the project team."
+ },
+ {
+  "id": "PRM201-123",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "Plan Procurement Management is defined as the process of:",
+  "options": {
+   "A": "documenting decisions, specifying the approach and identifying sellers",
+   "B": "monitoring seller performance and correcting problems",
+   "C": "awarding contracts to sellers and paying their invoices",
+   "D": "closing contracts and archiving the procurement records"
+  },
+  "answer": "A",
+  "explanation": "Plan Procurement Management is the process of documenting procurement decisions, specifying the approach and identifying potential sellers. It is the first procurement process and belongs to the planning process group."
+ },
+ {
+  "id": "PRM201-124",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "Which procurement process was removed as a separate process in the 6th edition of the PMBOK Guide?",
+  "options": {
+   "A": "Control Procurements",
+   "B": "Plan Procurement Management",
+   "C": "Conduct Procurements",
+   "D": "Close Procurements"
+  },
+  "answer": "D",
+  "explanation": "The 5th edition had four processes (Plan, Conduct, Control, Close). The 6th has three; Close Procurements was removed and Control Procurements now also closes contracts."
+ },
+ {
+  "id": "PRM201-125",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "Plan Procurement Management decides all of the following EXCEPT:",
+  "options": {
+   "A": "whether to obtain outside support",
+   "B": "what to acquire and how",
+   "C": "how much is needed and when",
+   "D": "which bidder has won the contract"
+  },
+  "answer": "D",
+  "explanation": "The process decides whether to acquire from outside, and what, how, how much and when. Choosing the winning bidder happens later, in Conduct Procurements."
+ },
+ {
+  "id": "PRM201-126",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "How many inputs to Plan Procurement Management does the 5th edition list?",
+  "options": {
+   "A": "Four",
+   "B": "Nine",
+   "C": "Seven",
+   "D": "Six"
+  },
+  "answer": "B",
+  "explanation": "The 5th edition lists nine inputs; the 6th edition groups them into six. (Seven is the number of 5th-edition outputs.)"
+ },
+ {
+  "id": "PRM201-127",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "Which of the following is NOT one of the 5th-edition inputs to Plan Procurement Management?",
+  "options": {
+   "A": "Risk register",
+   "B": "Procurement statement of work",
+   "C": "Activity cost estimates",
+   "D": "Stakeholder register"
+  },
+  "answer": "B",
+  "explanation": "The procurement SOW is an output of Plan Procurement Management. The nine inputs are: project management plan, requirements documentation, risk register, activity resource requirements, project schedule, activity cost estimates, stakeholder register, EEF and OPA."
+ },
+ {
+  "id": "PRM201-128",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "The part of the project management plan most relevant to procurement planning (scope statement, WBS and WBS dictionary) is the:",
+  "options": {
+   "A": "risk register",
+   "B": "cost baseline",
+   "C": "scope baseline",
+   "D": "milestone list"
+  },
+  "answer": "C",
+  "explanation": "The scope baseline (scope statement, WBS and WBS dictionary) shows what the project must deliver, so the team can see which parts must be bought."
+ },
+ {
+  "id": "PRM201-129",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "A ministry's approved-vendor list, its procurement manual and its standard bidding documents are examples of:",
+  "options": {
+   "A": "organisational process assets",
+   "B": "change requests",
+   "C": "enterprise environmental factors",
+   "D": "make-or-buy decisions"
+  },
+  "answer": "A",
+  "explanation": "OPA are the organisation's own policies, procedures, templates, approved-seller lists and lessons learned."
+ },
+ {
+  "id": "PRM201-130",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "The Public Procurement Act 2007 and the naira exchange rate, which a project team cannot control, are examples of:",
+  "options": {
+   "A": "enterprise environmental factors",
+   "B": "project documents updates",
+   "C": "organisational process assets",
+   "D": "source selection criteria"
+  },
+  "answer": "A",
+  "explanation": "EEF are outside conditions around the project: marketplace conditions, available sellers, laws and regulations, and so on."
+ },
+ {
+  "id": "PRM201-131",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "Which input shows which risks can be transferred by contract, guarantee or insurance?",
+  "options": {
+   "A": "Risk register",
+   "B": "Project charter",
+   "C": "Business case",
+   "D": "Milestone list"
+  },
+  "answer": "A",
+  "explanation": "The risk register lists risks, owners and responses, showing which can be transferred through contracts, guarantees or insurance."
+ },
+ {
+  "id": "PRM201-132",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "Which pair of input groups was ADDED in the 6th edition?",
+  "options": {
+   "A": "Risk register and stakeholder register",
+   "B": "Project schedule and activity cost estimates",
+   "C": "Project charter and business documents",
+   "D": "EEF and OPA"
+  },
+  "answer": "C",
+  "explanation": "The 6th edition added the project charter and business documents (business case, benefits management plan). EEF and OPA appear in both editions; the risk and stakeholder registers moved inside 'project documents'."
+ },
+ {
+  "id": "PRM201-133",
+  "topic": "10. Plan Procurement Management: the Process and its Inputs",
+  "question": "In Nigerian public procurement planning, the counterpart of 'activity cost estimates' is:",
+  "options": {
+   "A": "the performance guarantee posted by the winner",
+   "B": "market surveys and cost analysis under s.18(c)",
+   "C": "the Tenders Board award and its approval letter",
+   "D": "the observers' report on the bid opening"
+  },
+  "answer": "B",
+  "explanation": "Cost estimates correspond to the market and statistical surveys and cost analysis required by s.18(c) of the PPA 2007."
+ },
+ {
+  "id": "PRM201-134",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "Which of these is one of the FOUR 5th-edition tools and techniques of Plan Procurement Management?",
+  "options": {
+   "A": "Make-or-buy analysis",
+   "B": "Change requests",
+   "C": "Procurement strategy",
+   "D": "Source selection analysis"
+  },
+  "answer": "A",
+  "explanation": "The 5th edition lists make-or-buy analysis, expert judgement, market research and meetings. Source selection analysis was added in the 6th; change requests and procurement strategy are outputs."
+ },
+ {
+  "id": "PRM201-135",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "Which tool and technique was NEW in the 6th edition?",
+  "options": {
+   "A": "Make-or-buy analysis",
+   "B": "Meetings",
+   "C": "Expert judgement",
+   "D": "Source selection analysis"
+  },
+  "answer": "D",
+  "explanation": "The 6th edition added source selection analysis and filed market research under data gathering and make-or-buy under data analysis."
+ },
+ {
+  "id": "PRM201-136",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "In the 6th edition, make-or-buy analysis is filed under:",
+  "options": {
+   "A": "data analysis",
+   "B": "meetings",
+   "C": "outputs",
+   "D": "data gathering"
+  },
+  "answer": "A",
+  "explanation": "In the 6th edition, make-or-buy analysis sits under data analysis; market research sits under data gathering."
+ },
+ {
+  "id": "PRM201-137",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "Which statement about make-or-buy in Plan Procurement Management is correct?",
+  "options": {
+   "A": "Make-or-buy analysis is a tool; make-or-buy decisions are an output",
+   "B": "Make-or-buy analysis and decisions were both dropped in the 6th edition",
+   "C": "Make-or-buy decisions are a tool; the analysis is an output",
+   "D": "Make-or-buy analysis is an input; decisions are a tool"
+  },
+  "answer": "A",
+  "explanation": "Make-or-buy analysis is the technique; the documented make-or-buy decisions are an output of the process."
+ },
+ {
+  "id": "PRM201-138",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "Which is a reason to MAKE rather than buy?",
+  "options": {
+   "A": "Need to protect confidential designs or intellectual property",
+   "B": "Small or irregular volume",
+   "C": "Lack of skills or capacity",
+   "D": "Wish to transfer risk through a fixed-price contract"
+  },
+  "answer": "A",
+  "explanation": "Reasons to make include spare capacity, lower cost, direct control, protecting confidential designs, avoiding dependence and core business. Small or irregular volume, the wish to transfer risk through a fixed-price contract and lack of skills or capacity are reasons to buy."
+ },
+ {
+  "id": "PRM201-139",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "A firm needs 20,000 cartons. Making costs ₦6,000,000 fixed plus ₦450 per carton; buying costs ₦780 per carton. Which option is cheaper and by how much?",
+  "options": {
+   "A": "Make, by ₦6,600,000",
+   "B": "Make, by ₦600,000",
+   "C": "Buy, by ₦600,000",
+   "D": "Buy, by ₦330"
+  },
+  "answer": "B",
+  "explanation": "Make = ₦6,000,000 + ₦450 × 20,000 = ₦15,000,000. Buy = ₦780 × 20,000 = ₦15,600,000. Making is cheaper by ₦600,000."
+ },
+ {
+  "id": "PRM201-140",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "Using the same figures (fixed ₦6,000,000, variable ₦450, buy price ₦780), the break-even volume is about:",
+  "options": {
+   "A": "7,692 cartons",
+   "B": "18,182 cartons",
+   "C": "20,000 cartons",
+   "D": "13,333 cartons"
+  },
+  "answer": "B",
+  "explanation": "Break-even = fixed cost ÷ (buy price − variable cost) = ₦6,000,000 ÷ (₦780 − ₦450) = ₦6,000,000 ÷ ₦330 = 18,181.8, about 18,182 cartons."
+ },
+ {
+  "id": "PRM201-141",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "On cost alone, when the required volume is BELOW the make-or-buy break-even volume, the firm should:",
+  "options": {
+   "A": "make",
+   "B": "stop production",
+   "C": "do both equally",
+   "D": "buy"
+  },
+  "answer": "D",
+  "explanation": "Below break-even, the fixed cost of making is spread over too few units, so buying is cheaper. Above it, making is cheaper."
+ },
+ {
+  "id": "PRM201-142",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "A firm can make a component at ₦2,400,000 fixed a year plus ₦300 per unit, or buy it at ₦500 per unit. The break-even volume is:",
+  "options": {
+   "A": "8,000 units",
+   "B": "15,000 units",
+   "C": "4,800 units",
+   "D": "12,000 units"
+  },
+  "answer": "D",
+  "explanation": "Break-even = ₦2,400,000 ÷ (₦500 − ₦300) = ₦2,400,000 ÷ ₦200 = 12,000 units."
+ },
+ {
+  "id": "PRM201-143",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "For the same component (fixed ₦2,400,000, variable ₦300, buy price ₦500), at 15,000 units the firm should:",
+  "options": {
+   "A": "buy, saving ₦2,400,000",
+   "B": "make, saving ₦600,000",
+   "C": "buy, saving ₦600,000",
+   "D": "make, saving ₦3,000,000"
+  },
+  "answer": "B",
+  "explanation": "Make = ₦2,400,000 + ₦300 × 15,000 = ₦6,900,000. Buy = ₦500 × 15,000 = ₦7,500,000. Making saves ₦600,000, since 15,000 is above the 12,000 break-even."
+ },
+ {
+  "id": "PRM201-144",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "Advice from individuals or groups with specialised knowledge in purchasing, contract law, technical fields and finance is:",
+  "options": {
+   "A": "a change request",
+   "B": "expert judgement",
+   "C": "source selection criteria",
+   "D": "market research"
+  },
+  "answer": "B",
+  "explanation": "Expert judgement draws on specialists to shape the SOW, choose contract types, set evaluation criteria and estimate costs."
+ },
+ {
+  "id": "PRM201-145",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "In the public sector, which body is a built-in source of expert judgement for procurement planning?",
+  "options": {
+   "A": "The Procurement Planning Committee under s.21",
+   "B": "The observers under s.19(b)",
+   "C": "The Debt Management Office (DMO)",
+   "D": "The bidders at the pre-bid meeting"
+  },
+  "answer": "A",
+  "explanation": "The Procurement Planning Committee brings together procurement, finance, planning, technical and legal staff, a ready source of expert judgement."
+ },
+ {
+  "id": "PRM201-146",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "Under the fixed-budget selection method, the budget is:",
+  "options": {
+   "A": "used only for sole-source or emergency contracts",
+   "B": "disclosed, and the best technical proposal within it wins",
+   "C": "kept secret from sellers until award",
+   "D": "set only after the bids are received"
+  },
+  "answer": "B",
+  "explanation": "With a fixed budget, the budget is disclosed and the best technical proposal within it wins. It should be used only when the SOW is precisely defined and no changes are expected."
+ },
+ {
+  "id": "PRM201-147",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "Which selection method suits standard, well-defined items?",
+  "options": {
+   "A": "Least cost",
+   "B": "Sole source",
+   "C": "Quality-based",
+   "D": "Qualifications only"
+  },
+  "answer": "A",
+  "explanation": "Least cost selects the lowest price among acceptable offers, which suits standard, well-defined items."
+ },
+ {
+  "id": "PRM201-148",
+  "topic": "11. Tools and Techniques of Plan Procurement Management",
+  "question": "Source selection analysis decides the selection method; the specific factors and weights used to score offers are the:",
+  "options": {
+   "A": "make-or-buy decisions",
+   "B": "risk register",
+   "C": "enterprise environmental factors",
+   "D": "source selection criteria"
+  },
+  "answer": "D",
+  "explanation": "Source selection criteria, an output, are the specific factors and weights used to score offers. Source selection analysis decides the method."
+ },
+ {
+  "id": "PRM201-149",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "How many outputs of Plan Procurement Management does the 5th edition list?",
+  "options": {
+   "A": "Seven",
+   "B": "Four",
+   "C": "Nine",
+   "D": "Ten"
+  },
+  "answer": "A",
+  "explanation": "The 5th edition lists seven outputs; the 6th lists ten."
+ },
+ {
+  "id": "PRM201-150",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "Which output was NEW in the 6th edition?",
+  "options": {
+   "A": "Procurement strategy",
+   "B": "Source selection criteria",
+   "C": "Change requests",
+   "D": "Procurement statement of work"
+  },
+  "answer": "A",
+  "explanation": "The 6th edition added the procurement strategy, independent cost estimates and OPA updates, and renamed procurement documents as bid documents."
+ },
+ {
+  "id": "PRM201-151",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "The procurement strategy (6th edition) sets out:",
+  "options": {
+   "A": "delivery method, payment types and procurement phases",
+   "B": "the list of stakeholders and their interests",
+   "C": "the project charter and its sponsor",
+   "D": "the observers' reports on each procurement"
+  },
+  "answer": "A",
+  "explanation": "The procurement strategy covers the delivery method (for example design-bid-build), contract payment types and procurement phases."
+ },
+ {
+  "id": "PRM201-152",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "The procurement statement of work is developed from the:",
+  "options": {
+   "A": "risk register",
+   "B": "Appropriation Act",
+   "C": "scope baseline",
+   "D": "stakeholder register"
+  },
+  "answer": "C",
+  "explanation": "The procurement SOW is developed from the scope baseline and describes only the part of the scope to be bought under that contract, in enough detail for sellers to decide whether they can provide it."
+ },
+ {
+  "id": "PRM201-153",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "Which of these is NOT something the procurement management plan normally covers?",
+  "options": {
+   "A": "Whether independent estimates will be used",
+   "B": "Types of contract to be used",
+   "C": "The winning bidder's name",
+   "D": "Requirements for performance bonds or insurance"
+  },
+  "answer": "C",
+  "explanation": "The procurement management plan describes how procurement will be managed: contract types, risk issues, independent estimates, long lead times, bonds or insurance, metrics and more. The winner is not known at planning."
+ },
+ {
+  "id": "PRM201-154",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "A solicitation document that asks for solutions where the work can be done in different ways is:",
+  "options": {
+   "A": "a request for proposal (RFP)",
+   "B": "a request for information (RFI)",
+   "C": "an invitation for bid (IFB)",
+   "D": "a request for quotation (RFQ)"
+  },
+  "answer": "A",
+  "explanation": "An RFP asks for solutions where technical approach matters; an RFQ or IFB asks for prices on clear specifications; an RFI gathers information."
+ },
+ {
+  "id": "PRM201-155",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "A 'proposal' rather than a 'bid' is generally sought when:",
+  "options": {
+   "A": "only one supplier exists in the market",
+   "B": "the decision rests mainly on the lowest price",
+   "C": "technical capability or approach matters more than price",
+   "D": "the item is a standard, off-the-shelf commodity"
+  },
+  "answer": "C",
+  "explanation": "Bids, tenders or quotations are used when price decides; proposals are used when technical capability or approach matters more, as in consultancy or complex work."
+ },
+ {
+  "id": "PRM201-156",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "Weights are technical 50%, price 30%, past performance 20%. Bidder Y scores technical 90, price 70, past performance 80. Y's weighted total is:",
+  "options": {
+   "A": "240",
+   "B": "82",
+   "C": "80",
+   "D": "81"
+  },
+  "answer": "B",
+  "explanation": "0.5 × 90 + 0.3 × 70 + 0.2 × 80 = 45 + 21 + 16 = 82."
+ },
+ {
+  "id": "PRM201-157",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "With weights technical 50%, price 30%, past performance 20%, three bidders score: Bidder X (80, 90, 70), Bidder Y (90, 70, 80), Bidder Z (70, 100, 60). Which bidder ranks first?",
+  "options": {
+   "A": "X and Y tie",
+   "B": "Bidder X",
+   "C": "Bidder Z",
+   "D": "Bidder Y"
+  },
+  "answer": "D",
+  "explanation": "X = 40 + 27 + 14 = 81; Y = 45 + 21 + 16 = 82; Z = 35 + 30 + 12 = 77. Y ranks first even though Z is cheapest (highest price score)."
+ },
+ {
+  "id": "PRM201-158",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "Which contract type carries the LOWEST risk to the buyer?",
+  "options": {
+   "A": "Cost plus percentage of cost",
+   "B": "Time and materials",
+   "C": "Firm fixed price (FFP)",
+   "D": "Cost plus fixed fee (CPFF)"
+  },
+  "answer": "C",
+  "explanation": "Under FFP, the seller bears cost overruns, so the buyer's risk is lowest. Cost plus percentage of cost carries the highest buyer risk because the seller earns more by spending more."
+ },
+ {
+  "id": "PRM201-159",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "A contract under which the buyer pays the seller's allowable costs plus a fee that does not change with cost is:",
+  "options": {
+   "A": "FP-EPA",
+   "B": "FFP",
+   "C": "FPIF",
+   "D": "CPFF"
+  },
+  "answer": "D",
+  "explanation": "Cost plus fixed fee (CPFF): the buyer reimburses costs and pays a fixed fee, so the buyer bears cost-overrun risk."
+ },
+ {
+  "id": "PRM201-160",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "A fixed-price contract with economic price adjustment (FP-EPA) is mainly used for:",
+  "options": {
+   "A": "staff augmentation by the hour",
+   "B": "sole-source consultancy",
+   "C": "long contracts exposed to inflation",
+   "D": "research with unknown scope"
+  },
+  "answer": "C",
+  "explanation": "FP-EPA adjusts the price for inflation over long contracts while staying in the fixed-price family."
+ },
+ {
+  "id": "PRM201-161",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "FPIF: target cost ₦40,000,000, target fee ₦4,000,000, sharing ratio 70/30 (buyer/seller), ceiling ₦48,000,000. If actual cost is ₦38,000,000, the price paid is:",
+  "options": {
+   "A": "₦41,400,000",
+   "B": "₦44,000,000",
+   "C": "₦42,000,000",
+   "D": "₦42,600,000"
+  },
+  "answer": "D",
+  "explanation": "Underrun = ₦2,000,000; seller's 30% share = ₦600,000. Fee = ₦4,000,000 + ₦600,000 = ₦4,600,000. Price = ₦38,000,000 + ₦4,600,000 = ₦42,600,000."
+ },
+ {
+  "id": "PRM201-162",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "Same FPIF contract (target cost ₦40m, fee ₦4m, 70/30, ceiling ₦48m). If actual cost is ₦46,000,000, the buyer pays:",
+  "options": {
+   "A": "₦50,000,000",
+   "B": "₦46,000,000",
+   "C": "₦48,000,000",
+   "D": "₦48,200,000"
+  },
+  "answer": "C",
+  "explanation": "Overrun = ₦6,000,000; seller loses 30% = ₦1,800,000. Fee = ₦2,200,000; price = ₦46,000,000 + ₦2,200,000 = ₦48,200,000, which is above the ceiling, so the buyer pays ₦48,000,000."
+ },
+ {
+  "id": "PRM201-163",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "For the same FPIF contract, the point of total assumption (PTA) is about:",
+  "options": {
+   "A": "₦45,714,286",
+   "B": "₦48,000,000",
+   "C": "₦53,333,333",
+   "D": "₦44,000,000"
+  },
+  "answer": "A",
+  "explanation": "PTA = (ceiling − target price) ÷ buyer's share + target cost = (₦48,000,000 − ₦44,000,000) ÷ 0.7 + ₦40,000,000 = ₦5,714,286 + ₦40,000,000 ≈ ₦45,714,286. Above this cost the seller bears every extra naira."
+ },
+ {
+  "id": "PRM201-164",
+  "topic": "12. Outputs of Plan Procurement Management and the Procurement Plan",
+  "question": "In Nigeria, the annual procurement plan is prepared by the Procurement Planning Committee and submitted to the:",
+  "options": {
+   "A": "Bureau of Public Procurement, through NOCOPO",
+   "B": "Central Bank of Nigeria, for funding approval",
+   "C": "Tenders Board of another entity for approval",
+   "D": "National Assembly only, by hand delivery"
+  },
+  "answer": "A",
+  "explanation": "The annual procurement plan, backed by prior appropriation, goes to the BPP on its templates for goods, works and consultancy services, through NOCOPO."
+ }
+]

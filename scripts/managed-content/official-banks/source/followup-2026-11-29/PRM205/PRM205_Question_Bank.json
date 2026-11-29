@@ -1,0 +1,2017 @@
+[
+ {
+  "id": "PRM205-001",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "Logistics originated in:",
+  "options": {
+   "A": "the Industrial Revolution",
+   "B": "the military",
+   "C": "retail banking",
+   "D": "the internet era"
+  },
+  "answer": "B",
+  "explanation": "Logistics began as a military art: getting food, weapons, fuel and people to the right place at the right time. It entered business after World War II."
+ },
+ {
+  "id": "PRM205-002",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "Which work is the usual answer for the earliest written reference to logistics?",
+  "options": {
+   "A": "Adam Smith's Wealth of Nations",
+   "B": "Sun Tzu's The Art of War",
+   "C": "Handfield and Nichols' Introduction to Supply Chain Management",
+   "D": "Porter's Competitive Advantage"
+  },
+  "answer": "B",
+  "explanation": "Sun Tzu's The Art of War (about 500 BC) is one of the earliest written works to stress supplying an army and is the usual answer."
+ },
+ {
+  "id": "PRM205-003",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "After World War II, logistics first appeared in business as:",
+  "options": {
+   "A": "e-procurement",
+   "B": "supply chain management",
+   "C": "physical distribution",
+   "D": "total quality management"
+  },
+  "answer": "C",
+  "explanation": "Post-war, logistics entered business as physical distribution: order filling, distribution, storage and warehousing, production planning and customer service."
+ },
+ {
+  "id": "PRM205-004",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "In the decade-by-decade development of logistics, 'physical distribution' gave way to 'business logistics' in the:",
+  "options": {
+   "A": "1960s",
+   "B": "1950s",
+   "C": "1980s",
+   "D": "2000s"
+  },
+  "answer": "C",
+  "explanation": "1950s transport; 1960s physical distribution; 1970s academic courses; 1980s business logistics; 1990s total cost concept; 2000s integration into SCM."
+ },
+ {
+  "id": "PRM205-005",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "In the three-stage view of integration, grouping activities into materials management (inbound) and physical distribution (outbound) is the stage of:",
+  "options": {
+   "A": "vertical integration",
+   "B": "evolving integration",
+   "C": "fragmentation",
+   "D": "total integration"
+  },
+  "answer": "B",
+  "explanation": "Fragmentation (around 1960) had separate activities; evolving integration (around 1980) grouped them into two blocks; total integration (around 2000) manages them as one supply chain."
+ },
+ {
+  "id": "PRM205-006",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "A distributor switches to slower rail to save ₦1,500,000 a year in freight, but extra stock costs ₦2,200,000 a year to carry. Under the total cost concept, the effect is:",
+  "options": {
+   "A": "a rise in total cost of ₦700,000",
+   "B": "a saving of ₦700,000",
+   "C": "a rise in total cost of ₦3,700,000",
+   "D": "a saving of ₦1,500,000"
+  },
+  "answer": "A",
+  "explanation": "Total cost concept: judge by the effect on total cost. Extra carrying cost ₦2,200,000 − freight saving ₦1,500,000 = total cost rises by ₦700,000, so the 'saving' is false."
+ },
+ {
+  "id": "PRM205-007",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "The term 'supply chain management' was coined by:",
+  "options": {
+   "A": "Michael Porter of Harvard Business School",
+   "B": "Sun Tzu, the strategist",
+   "C": "Robert Handfield",
+   "D": "Keith Oliver of Booz Allen"
+  },
+  "answer": "D",
+  "explanation": "Keith Oliver, a Booz Allen Hamilton consultant, coined the term from client work in the late 1970s; it was made public in a 1982 Financial Times interview."
+ },
+ {
+  "id": "PRM205-008",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "The term 'supply chain management' was introduced to the public in:",
+  "options": {
+   "A": "Sun Tzu's writings, about 500 BC",
+   "B": "a 1945 wartime logistics manual",
+   "C": "a 1982 Financial Times interview",
+   "D": "a 2020 pandemic supply report"
+  },
+  "answer": "C",
+  "explanation": "Oliver introduced the term publicly in a 1982 Financial Times interview. Logistics itself is far older."
+ },
+ {
+  "id": "PRM205-009",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "In Porter's value chain (1985), procurement is classified as:",
+  "options": {
+   "A": "margin",
+   "B": "a support activity",
+   "C": "outbound logistics",
+   "D": "a primary activity"
+  },
+  "answer": "B",
+  "explanation": "Porter's support activities are firm infrastructure, human resource management, technology development and procurement. Inbound and outbound logistics are primary."
+ },
+ {
+  "id": "PRM205-010",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "Which of the following is NOT one of Porter's five primary activities?",
+  "options": {
+   "A": "Inbound logistics (receiving)",
+   "B": "Service",
+   "C": "Technology development",
+   "D": "Operations"
+  },
+  "answer": "C",
+  "explanation": "The primary activities are inbound logistics, operations, outbound logistics, marketing and sales, and service. Technology development is a support activity."
+ },
+ {
+  "id": "PRM205-011",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "Backward vertical integration (buying a controlling interest in major suppliers):",
+  "options": {
+   "A": "gives control of supply but ties up capital and cuts flexibility",
+   "B": "means owning the retail outlets that sell its goods",
+   "C": "is the same as outsourcing supply to third parties",
+   "D": "always lowers cost and greatly increases flexibility for the firm"
+  },
+  "answer": "A",
+  "explanation": "Backward integration gives control of supply but ties up capital and reduces flexibility. Owning stages towards the customer is forward integration; outsourcing is the opposite move."
+ },
+ {
+  "id": "PRM205-012",
+  "topic": "1. Background of Supply Chain Management",
+  "question": "Which is NOT listed as a driver of the rise of SCM?",
+  "options": {
+   "A": "Just-in-time",
+   "B": "Information and communication technology",
+   "C": "Increasing vertical integration",
+   "D": "Globalisation"
+  },
+  "answer": "C",
+  "explanation": "Drivers include ICT, e-commerce, JIT, outsourcing and globalisation. Firms have moved away from vertical integration towards external suppliers."
+ },
+ {
+  "id": "PRM205-013",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "A supply chain is best described as:",
+  "options": {
+   "A": "the purchasing department of a single manufacturing firm",
+   "B": "a single warehouse and its stock records",
+   "C": "the transport fleet and drivers of one manufacturer",
+   "D": "the firms, activities and information from raw material to end user"
+  },
+  "answer": "D",
+  "explanation": "A supply chain runs from raw material extraction to the end user, from the supplier's supplier to the customer's customer, together with the information that goes with it."
+ },
+ {
+  "id": "PRM205-014",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "Which statement about logistics and SCM is correct?",
+  "options": {
+   "A": "SCM is part of logistics, the wider concept",
+   "B": "Logistics is part of SCM, the wider concept",
+   "C": "SCM is the same thing as purchasing",
+   "D": "They have no connection at all"
+  },
+  "answer": "B",
+  "explanation": "Logistics is part of SCM. SCM covers all activities and firms from raw material to end user, across firm boundaries; purchasing is just one activity within it."
+ },
+ {
+  "id": "PRM205-015",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "Logistics costs are usually a firm's:",
+  "options": {
+   "A": "smallest cost of all its operating costs",
+   "B": "third-largest cost after wages and rent",
+   "C": "largest cost, well ahead of cost of goods sold",
+   "D": "second-largest cost after cost of goods sold"
+  },
+  "answer": "D",
+  "explanation": "Logistics costs are usually the second-largest cost after the cost of goods sold."
+ },
+ {
+  "id": "PRM205-016",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "A wheat importer supplies a flour mill, which supplies a bakery. To the bakery, the wheat importer is a:",
+  "options": {
+   "A": "downstream customer",
+   "B": "tier 2 supplier",
+   "C": "tier 1 supplier",
+   "D": "third-party logistics provider"
+  },
+  "answer": "B",
+  "explanation": "A tier 1 supplier supplies the firm directly (the flour mill); a tier 2 supplier supplies the tier 1 supplier (the wheat importer)."
+ },
+ {
+  "id": "PRM205-017",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "In a supply chain, which flow moves in BOTH directions?",
+  "options": {
+   "A": "Returns flow",
+   "B": "Information flow",
+   "C": "Product flow",
+   "D": "Funds flow"
+  },
+  "answer": "B",
+  "explanation": "Information moves both ways (forecasts and orders upstream; availability and dispatch advice downstream). Product moves downstream; funds move upstream."
+ },
+ {
+  "id": "PRM205-018",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "The funds (financial) flow in a supply chain moves:",
+  "options": {
+   "A": "both ways equally",
+   "B": "only within the focal firm",
+   "C": "downstream with the product",
+   "D": "upstream, opposite to the product flow"
+  },
+  "answer": "D",
+  "explanation": "Funds flow upstream, opposite to product: payments, credit terms, advances."
+ },
+ {
+  "id": "PRM205-019",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "In a hybrid materials management structure:",
+  "options": {
+   "A": "purchasing, production control and distribution report to different managers",
+   "B": "distribution is outsourced",
+   "C": "all three are under one department",
+   "D": "purchasing and production control are under one executive, with distribution under marketing"
+  },
+  "answer": "D",
+  "explanation": "Segmented: different managers. Integrated: one department. Hybrid: purchasing and production control together, distribution under marketing."
+ },
+ {
+  "id": "PRM205-020",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "The five classic SCOR processes are:",
+  "options": {
+   "A": "Plan, Source, Make, Deliver, Return",
+   "B": "Plan, Buy, Store, Sell, Service",
+   "C": "Forecast, Order, Ship, Bill, Collect",
+   "D": "Source, Make, Enable, Deliver, Pay"
+  },
+  "answer": "A",
+  "explanation": "SCOR (Supply Chain Operations Reference) classic processes: Plan, Source, Make, Deliver, Return. Later versions add Enable."
+ },
+ {
+  "id": "PRM205-021",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "Which of the following is NOT one of the seven rights of logistics in the list: product, quantity, place, customer, time, condition, cost?",
+  "options": {
+   "A": "Right advertising",
+   "B": "Right customer",
+   "C": "Right condition of goods",
+   "D": "Right place"
+  },
+  "answer": "A",
+  "explanation": "The seven rights are product, quantity, place, customer, time, condition and cost (some versions use price or add quality). Advertising is not one."
+ },
+ {
+  "id": "PRM205-022",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "A distributor holds average inventory of ₦2,000,000 at cost; annual cost of goods sold is ₦10,000,000 (52 weeks). Weeks of supply are about:",
+  "options": {
+   "A": "0.2 weeks",
+   "B": "5 weeks",
+   "C": "20 weeks",
+   "D": "10.4 weeks"
+  },
+  "answer": "D",
+  "explanation": "Weekly COGS = ₦10,000,000 ÷ 52 = ₦192,307.69. Weeks of supply = ₦2,000,000 ÷ ₦192,307.69 = 10.4 weeks. (5 is the inventory turnover.)"
+ },
+ {
+  "id": "PRM205-023",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "Average inventory is ₦45,000,000 and annual COGS is ₦360,000,000. Inventory turnover is:",
+  "options": {
+   "A": "8 times",
+   "B": "6.5 times",
+   "C": "12 times",
+   "D": "0.125 times"
+  },
+  "answer": "A",
+  "explanation": "Inventory turnover = annual COGS ÷ average inventory = 360,000,000 ÷ 45,000,000 = 8 times. Weeks of supply = 52 ÷ 8 = 6.5 weeks."
+ },
+ {
+  "id": "PRM205-024",
+  "topic": "2. Definition and Concepts of Supply Chain Management",
+  "question": "Inventory is roughly what share of total assets for wholesalers and retailers?",
+  "options": {
+   "A": "About 5%",
+   "B": "About 25%",
+   "C": "About 100%",
+   "D": "About 75%"
+  },
+  "answer": "D",
+  "explanation": "Inventory is roughly 25% of total assets for manufacturers and about 75% for wholesalers and retailers."
+ },
+ {
+  "id": "PRM205-025",
+  "topic": "3. Matching Supply and Demand",
+  "question": "Which is a consequence of holding TOO MUCH supply?",
+  "options": {
+   "A": "Capital tied up, storage costs and obsolescence",
+   "B": "Emergency orders",
+   "C": "Loss of market share to competitors",
+   "D": "Stock-outs and lost sales"
+  },
+  "answer": "A",
+  "explanation": "Over-supply ties up capital and brings storage, handling, damage, theft, obsolescence and markdowns. Stock-outs, lost sales and emergency orders come from too little supply."
+ },
+ {
+  "id": "PRM205-026",
+  "topic": "3. Matching Supply and Demand",
+  "question": "Which statement about forecasts is correct?",
+  "options": {
+   "A": "Good forecasts have no error",
+   "B": "Short-term and aggregate forecasts are more accurate",
+   "C": "Long-term forecasts are more accurate than short-term ones",
+   "D": "Single-item forecasts are more accurate than aggregate forecasts"
+  },
+  "answer": "B",
+  "explanation": "Forecasts are never perfect; short-term forecasts beat long-term ones, and aggregate (group) forecasts beat single-item ones."
+ },
+ {
+  "id": "PRM205-027",
+  "topic": "3. Matching Supply and Demand",
+  "question": "A forecasting method in which anonymous experts answer in rounds, see summarised replies and revise until they reach consensus is the:",
+  "options": {
+   "A": "jury of executive opinion",
+   "B": "sales force composite",
+   "C": "naive method",
+   "D": "Delphi method"
+  },
+  "answer": "D",
+  "explanation": "The Delphi method uses anonymous rounds so no single person dominates. A jury of executive opinion risks domination by one strong person."
+ },
+ {
+  "id": "PRM205-028",
+  "topic": "3. Matching Supply and Demand",
+  "question": "The main risk of the sales force composite method is:",
+  "options": {
+   "A": "it needs no data from the field",
+   "B": "anonymity of the outside experts consulted",
+   "C": "it is always too slow to prepare",
+   "D": "salespeople's optimism or pessimism (bias)"
+  },
+  "answer": "D",
+  "explanation": "Each salesperson estimates sales in their area, so their optimism or pessimism can bias the total."
+ },
+ {
+  "id": "PRM205-029",
+  "topic": "3. Matching Supply and Demand",
+  "question": "Monthly demand for cement: Apr 140, May 150, Jun 145 bags. The 3-month moving average forecast for July is:",
+  "options": {
+   "A": "143.3 bags",
+   "B": "435 bags",
+   "C": "145 bags",
+   "D": "150 bags"
+  },
+  "answer": "C",
+  "explanation": "3-month MA = (140 + 150 + 145) ÷ 3 = 435 ÷ 3 = 145 bags."
+ },
+ {
+  "id": "PRM205-030",
+  "topic": "3. Matching Supply and Demand",
+  "question": "Using weights 0.5 for June (145), 0.3 for May (150) and 0.2 for April (140), the weighted moving average forecast for July is:",
+  "options": {
+   "A": "145.0 bags",
+   "B": "145.5 bags",
+   "C": "147.5 bags",
+   "D": "146.0 bags"
+  },
+  "answer": "B",
+  "explanation": "WMA = 0.5(145) + 0.3(150) + 0.2(140) = 72.5 + 45 + 28 = 145.5 bags (the weights sum to 1)."
+ },
+ {
+  "id": "PRM205-031",
+  "topic": "3. Matching Supply and Demand",
+  "question": "The last forecast was 200 units, actual demand was 250 and α = 0.3. The exponential smoothing forecast for the next period is:",
+  "options": {
+   "A": "215 units",
+   "B": "250 units",
+   "C": "235 units",
+   "D": "220 units"
+  },
+  "answer": "A",
+  "explanation": "F(t+1) = F(t) + α[A(t) − F(t)] = 200 + 0.3(250 − 200) = 200 + 15 = 215 units. (220 wrongly uses α = 0.4.)"
+ },
+ {
+  "id": "PRM205-032",
+  "topic": "3. Matching Supply and Demand",
+  "question": "In exponential smoothing, a HIGHER smoothing constant α makes the forecast:",
+  "options": {
+   "A": "react faster to changes in demand",
+   "B": "equal the moving average",
+   "C": "lag further behind a trend",
+   "D": "ignore recent demand"
+  },
+  "answer": "A",
+  "explanation": "A higher α puts more weight on the latest error, so the forecast reacts faster. A low α makes the forecast lag a trend."
+ },
+ {
+  "id": "PRM205-033",
+  "topic": "3. Matching Supply and Demand",
+  "question": "Actual demand 140, 150, 145, 160; forecasts 135, 148, 150, 152. The mean absolute deviation (MAD) is:",
+  "options": {
+   "A": "2.5",
+   "B": "20",
+   "C": "29.5",
+   "D": "5"
+  },
+  "answer": "D",
+  "explanation": "Errors E = A − F = 5, 2, −5, 8. MAD = (5 + 2 + 5 + 8) ÷ 4 = 20 ÷ 4 = 5. (2.5 wrongly keeps the signs; 29.5 is the MSE.)"
+ },
+ {
+  "id": "PRM205-034",
+  "topic": "3. Matching Supply and Demand",
+  "question": "For the same data (errors 5, 2, −5, 8), the mean squared error (MSE) is:",
+  "options": {
+   "A": "29.5",
+   "B": "10",
+   "C": "5",
+   "D": "118"
+  },
+  "answer": "A",
+  "explanation": "MSE = (25 + 4 + 25 + 64) ÷ 4 = 118 ÷ 4 = 29.5."
+ },
+ {
+  "id": "PRM205-035",
+  "topic": "3. Matching Supply and Demand",
+  "question": "The bullwhip effect describes:",
+  "options": {
+   "A": "delivery delays growing as you move downstream",
+   "B": "orders varying more upstream though end demand is steady",
+   "C": "falling demand at retail level during an economic recession",
+   "D": "price rises at the retailer only, not upstream"
+  },
+  "answer": "B",
+  "explanation": "Bullwhip: orders vary least at retail and most at the raw-material supplier, though end-customer demand may be fairly steady (for example P&G's Pampers)."
+ },
+ {
+  "id": "PRM205-036",
+  "topic": "3. Matching Supply and Demand",
+  "question": "The four causes of the bullwhip effect were named by:",
+  "options": {
+   "A": "Lee, Padmanabhan and Whang (1997)",
+   "B": "Michael Porter (1985)",
+   "C": "Keith Oliver (1982)",
+   "D": "Fisher (1997)"
+  },
+  "answer": "A",
+  "explanation": "Lee, Padmanabhan and Whang (1997) named demand forecast updating, order batching, price fluctuations and rationing and shortage gaming."
+ },
+ {
+  "id": "PRM205-037",
+  "topic": "3. Matching Supply and Demand",
+  "question": "When supply is short and allocated, buyers over-order and cancel later. This bullwhip cause is:",
+  "options": {
+   "A": "price fluctuations",
+   "B": "rationing and shortage gaming",
+   "C": "order batching",
+   "D": "demand forecast updating"
+  },
+  "answer": "B",
+  "explanation": "Rationing and shortage gaming: buyers inflate orders to get a bigger share, then cancel."
+ },
+ {
+  "id": "PRM205-038",
+  "topic": "3. Matching Supply and Demand",
+  "question": "Which is a remedy for the bullwhip effect?",
+  "options": {
+   "A": "Sharing point-of-sale demand data along the chain",
+   "B": "Frequent price promotions",
+   "C": "Allocating scarce stock by order size",
+   "D": "Larger order batches"
+  },
+  "answer": "A",
+  "explanation": "Remedies: share end-customer data, VMI and CPFR, shorter lead times and smaller batches, stable (everyday low) prices, and allocating scarce stock by past sales, not order size."
+ },
+ {
+  "id": "PRM205-039",
+  "topic": "3. Matching Supply and Demand",
+  "question": "Sales and operations planning (S&OP) mainly fights:",
+  "options": {
+   "A": "transport costs only, by cutting deliveries",
+   "B": "supplier fraud, by auditing every invoice",
+   "C": "the need for forecasts, by using actual customer orders only",
+   "D": "the silo effect, by integrating functions into one plan"
+  },
+  "answer": "D",
+  "explanation": "S&OP integrates functions into one agreed plan through demand planning, supply planning, a pre-S&OP meeting and the executive S&OP meeting."
+ },
+ {
+  "id": "PRM205-040",
+  "topic": "3. Matching Supply and Demand",
+  "question": "Implied demand uncertainty rises with:",
+  "options": {
+   "A": "more product variety and innovation",
+   "B": "lower service levels",
+   "C": "longer product life cycles",
+   "D": "less product variety"
+  },
+  "answer": "A",
+  "explanation": "It rises with more variety, shorter life cycles, more innovation and higher service levels or shorter lead times. Higher implied uncertainty calls for a more responsive chain."
+ },
+ {
+  "id": "PRM205-041",
+  "topic": "4. Inventory Management",
+  "question": "Which of the following is one of the four main types of inventory?",
+  "options": {
+   "A": "Goodwill and other intangibles",
+   "B": "Accounts receivable from customers",
+   "C": "Share capital and reserves",
+   "D": "Maintenance, repair and operating supplies"
+  },
+  "answer": "D",
+  "explanation": "The four types are raw materials, work-in-progress, MRO supplies and finished goods."
+ },
+ {
+  "id": "PRM205-042",
+  "topic": "4. Inventory Management",
+  "question": "Stock built ahead of a known future need, such as a festive season or a strike, is:",
+  "options": {
+   "A": "safety stock",
+   "B": "pipeline stock",
+   "C": "anticipation stock",
+   "D": "cycle stock"
+  },
+  "answer": "C",
+  "explanation": "Anticipation stock is built ahead of a known future need. Pipeline stock is in transit; cycle stock comes from ordering in lots; safety stock protects against uncertainty."
+ },
+ {
+  "id": "PRM205-043",
+  "topic": "4. Inventory Management",
+  "question": "Holding stock so that a breakdown at one stage does not stop the next stage is called:",
+  "options": {
+   "A": "decoupling",
+   "B": "hedging",
+   "C": "kanban",
+   "D": "cycle counting"
+  },
+  "answer": "A",
+  "explanation": "Decoupling uses inventory as a buffer between stages, so a breakdown or late delivery at one stage does not stop the next."
+ },
+ {
+  "id": "PRM205-044",
+  "topic": "4. Inventory Management",
+  "question": "A fixed cost incurred per order or production run, whatever its size, is the:",
+  "options": {
+   "A": "shortage cost",
+   "B": "carrying cost",
+   "C": "ordering (setup) cost",
+   "D": "item cost"
+  },
+  "answer": "C",
+  "explanation": "Ordering or setup cost is fixed per order or run: paperwork, receiving, inspection, machine setup. Carrying cost depends on how much is held and for how long."
+ },
+ {
+  "id": "PRM205-045",
+  "topic": "4. Inventory Management",
+  "question": "A car maker plans 200 cars, each needing 5 wheels including the spare. The demand for wheels is:",
+  "options": {
+   "A": "independent demand",
+   "B": "seasonal demand",
+   "C": "random demand",
+   "D": "dependent demand"
+  },
+  "answer": "D",
+  "explanation": "Dependent demand is derived from the plan for end items (200 × 5 = 1,000 wheels). Demand for the cars themselves, set by the market, is independent."
+ },
+ {
+  "id": "PRM205-046",
+  "topic": "4. Inventory Management",
+  "question": "In ABC classification, items are ranked by:",
+  "options": {
+   "A": "number of units held in stock",
+   "B": "weight of each item in kilograms",
+   "C": "annual usage value (demand × unit cost)",
+   "D": "supplier location and distance"
+  },
+  "answer": "C",
+  "explanation": "ABC ranks by annual ₦ usage value, not quantity. An item with the most units can be class C if its value is small."
+ },
+ {
+  "id": "PRM205-047",
+  "topic": "4. Inventory Management",
+  "question": "In ABC analysis, class A items are typically:",
+  "options": {
+   "A": "all items with high unit counts",
+   "B": "about 15-20% of items and about 60-70% of value",
+   "C": "items never reviewed",
+   "D": "about 60% of the items and only about 10% of value"
+  },
+  "answer": "B",
+  "explanation": "Class A: about 15-20% of items, about 60-70% of value, under the tightest control. Class C: about 60% of items, about 10% of value."
+ },
+ {
+  "id": "PRM205-048",
+  "topic": "4. Inventory Management",
+  "question": "Annual demand is 7,200 tins, ordering cost ₦5,000 per order and holding cost ₦800 per tin per year. The EOQ is:",
+  "options": {
+   "A": "300 tins",
+   "B": "90,000 tins",
+   "C": "424 tins",
+   "D": "150 tins"
+  },
+  "answer": "A",
+  "explanation": "EOQ = √(2DS/H) = √(2 × 7,200 × 5,000 ÷ 800) = √90,000 = 300 tins."
+ },
+ {
+  "id": "PRM205-049",
+  "topic": "4. Inventory Management",
+  "question": "With the same figures (D = 7,200, S = ₦5,000, H = ₦800, EOQ = 300), the total annual ordering and carrying cost is:",
+  "options": {
+   "A": "₦240,000",
+   "B": "₦360,000",
+   "C": "₦120,000",
+   "D": "₦1,200,000"
+  },
+  "answer": "A",
+  "explanation": "Carrying = (300 ÷ 2) × 800 = ₦120,000; ordering = (7,200 ÷ 300) × 5,000 = 24 × 5,000 = ₦120,000. Total = ₦240,000. (At the EOQ the two costs are equal.)"
+ },
+ {
+  "id": "PRM205-050",
+  "topic": "4. Inventory Management",
+  "question": "At the economic order quantity:",
+  "options": {
+   "A": "item cost is minimised",
+   "B": "annual carrying cost equals annual ordering cost",
+   "C": "carrying cost is zero",
+   "D": "ordering cost is twice carrying cost"
+  },
+  "answer": "B",
+  "explanation": "At the EOQ, annual carrying cost equals annual ordering cost, and their total is at its minimum."
+ },
+ {
+  "id": "PRM205-051",
+  "topic": "4. Inventory Management",
+  "question": "A plant needs D = 36,000 cartons a year, makes p = 600 a day and uses u = 150 a day. Setup cost S = ₦37,500; H = ₦100. The economic production quantity is:",
+  "options": {
+   "A": "5,196 cartons",
+   "B": "36,000 cartons",
+   "C": "4,500 cartons",
+   "D": "6,000 cartons"
+  },
+  "answer": "D",
+  "explanation": "Q = √[(2DS/H) × p/(p − u)] = √[27,000,000 × 600/450] = √36,000,000 = 6,000 cartons. (5,196 ignores the p/(p − u) adjustment; 4,500 is the maximum inventory.)"
+ },
+ {
+  "id": "PRM205-052",
+  "topic": "4. Inventory Management",
+  "question": "D = 2,400, S = ₦4,500, H = ₦540. Prices: 1-399 at ₦3,000; 400-799 at ₦2,950; 800+ at ₦2,900. The EOQ is 200. Total costs are ₦7,308,000 at 200, ₦7,215,000 at 400 and ₦7,189,500 at 800. The best order quantity is:",
+  "options": {
+   "A": "200",
+   "B": "800",
+   "C": "399",
+   "D": "400"
+  },
+  "answer": "B",
+  "explanation": "With discounts, TC = (Q/2)H + (D/Q)S + PD. Compare the feasible EOQ (200) with each higher price break: TC(800) = 216,000 + 13,500 + 6,960,000 = ₦7,189,500 is the lowest, so order 800."
+ },
+ {
+  "id": "PRM205-053",
+  "topic": "4. Inventory Management",
+  "question": "A pharmacy sells 40 packs a day at a constant rate and lead time is a constant 5 days. The reorder point is:",
+  "options": {
+   "A": "400 packs",
+   "B": "200 packs",
+   "C": "8 packs",
+   "D": "45 packs"
+  },
+  "answer": "B",
+  "explanation": "With constant demand and lead time, ROP = d × LT = 40 × 5 = 200 packs."
+ },
+ {
+  "id": "PRM205-054",
+  "topic": "4. Inventory Management",
+  "question": "Daily demand averages 40 with σd = 6; lead time is 4 days; service level 95% (z = 1.65). The reorder point is about:",
+  "options": {
+   "A": "160 packs",
+   "B": "200 packs",
+   "C": "180 packs",
+   "D": "170 packs"
+  },
+  "answer": "C",
+  "explanation": "Lead-time demand = 40 × 4 = 160. σ(LT) = 6 × √4 = 12. Safety stock = 1.65 × 12 = 19.8 ≈ 20. ROP = 160 + 19.8 ≈ 180 packs."
+ },
+ {
+  "id": "PRM205-055",
+  "topic": "4. Inventory Management",
+  "question": "For a 97% service level, the z value to use is:",
+  "options": {
+   "A": "1.88",
+   "B": "1.65",
+   "C": "1.28",
+   "D": "2.33"
+  },
+  "answer": "A",
+  "explanation": "Common z values: 90% = 1.28; 95% = 1.65; 97% = 1.88; 99% = 2.33."
+ },
+ {
+  "id": "PRM205-056",
+  "topic": "4. Inventory Management",
+  "question": "Weekly usage: minimum 100, average 150, maximum 200; lead time: minimum 2, average 3, maximum 4 weeks. The reorder level is:",
+  "options": {
+   "A": "800",
+   "B": "200",
+   "C": "600",
+   "D": "450"
+  },
+  "answer": "A",
+  "explanation": "Reorder level = maximum usage × maximum lead time = 200 × 4 = 800. (Minimum level = 800 − 150 × 3 = 350.)"
+ },
+ {
+  "id": "PRM205-057",
+  "topic": "4. Inventory Management",
+  "question": "Zobo costs ₦300 to make, sells at ₦500, and leftovers fetch ₦100. The critical ratio for the single-period model is:",
+  "options": {
+   "A": "0.5",
+   "B": "0.6",
+   "C": "0.25",
+   "D": "0.4"
+  },
+  "answer": "A",
+  "explanation": "Cs = 500 − 300 = 200; Ce = 300 − 100 = 200. Critical ratio = Cs ÷ (Cs + Ce) = 200 ÷ 400 = 0.5."
+ },
+ {
+  "id": "PRM205-058",
+  "topic": "4. Inventory Management",
+  "question": "Just-in-time (JIT) is best described as:",
+  "options": {
+   "A": "a method of holding large safety stocks",
+   "B": "a push system driven by forecasts, credited to Henry Ford",
+   "C": "a pull system triggered by actual demand, from Toyota",
+   "D": "an ABC counting method"
+  },
+  "answer": "C",
+  "explanation": "JIT is a pull system (often signalled by kanban cards) from Toyota's production system (Taiichi Ohno); Ford's flow production is only a forerunner."
+ },
+ {
+  "id": "PRM205-059",
+  "topic": "5. Warehouse Management",
+  "question": "A facility that receives, picks and ships many small orders straight to individual consumers for online retail is a:",
+  "options": {
+   "A": "fulfilment centre",
+   "B": "raw material warehouse",
+   "C": "storage warehouse",
+   "D": "work-in-progress warehouse"
+  },
+  "answer": "A",
+  "explanation": "Fulfilment centres pick and ship many small orders directly to consumers. Raw material warehouses feed production; WIP warehouses hold partly finished items."
+ },
+ {
+  "id": "PRM205-060",
+  "topic": "5. Warehouse Management",
+  "question": "Compared with a storage warehouse, a distribution warehouse:",
+  "options": {
+   "A": "is judged mainly on space use and protection",
+   "B": "moves goods through quickly and is judged on throughput",
+   "C": "holds goods for long periods at low cost",
+   "D": "never handles finished goods, only raw materials and parts"
+  },
+  "answer": "B",
+  "explanation": "A storage warehouse holds goods (space use and protection matter); a distribution warehouse moves goods through quickly (throughput and speed matter)."
+ },
+ {
+  "id": "PRM205-061",
+  "topic": "5. Warehouse Management",
+  "question": "Moving goods straight from the receiving dock to the shipping dock with little or no storage is:",
+  "options": {
+   "A": "put-away",
+   "B": "order picking",
+   "C": "cross-docking",
+   "D": "cubing"
+  },
+  "answer": "C",
+  "explanation": "Cross-docking skips storage; it suits fast-moving goods with predictable flows and needs tight scheduling. It is a receiving/shipping practice, not a storage method."
+ },
+ {
+  "id": "PRM205-062",
+  "topic": "5. Warehouse Management",
+  "question": "The supplier ships straight to the customer, bypassing the warehouse. This receiving practice is:",
+  "options": {
+   "A": "cross-docking",
+   "B": "interleaving",
+   "C": "direct shipping",
+   "D": "pre-receiving"
+  },
+  "answer": "C",
+  "explanation": "Direct shipping bypasses the warehouse entirely. Cross-docking passes through the warehouse docks without storage."
+ },
+ {
+  "id": "PRM205-063",
+  "topic": "5. Warehouse Management",
+  "question": "Which warehouse activity is the costliest and most labour-intensive?",
+  "options": {
+   "A": "Order picking",
+   "B": "Put-away",
+   "C": "Receiving",
+   "D": "Cubing and weighing"
+  },
+  "answer": "A",
+  "explanation": "Order picking, retrieving items to fill customer orders, is the costliest and most labour-intensive warehouse activity."
+ },
+ {
+  "id": "PRM205-064",
+  "topic": "5. Warehouse Management",
+  "question": "Put-away is often described as:",
+  "options": {
+   "A": "the same as shipping",
+   "B": "a transport mode",
+   "C": "order picking in reverse",
+   "D": "a special form of cross-docking"
+  },
+  "answer": "C",
+  "explanation": "Put-away moves goods from the receiving dock to storage locations, so it is order picking in reverse."
+ },
+ {
+  "id": "PRM205-065",
+  "topic": "5. Warehouse Management",
+  "question": "Combining a put-away and a pick in one trip is called:",
+  "options": {
+   "A": "interleaving",
+   "B": "zone picking",
+   "C": "batch picking",
+   "D": "directed put-away"
+  },
+  "answer": "A",
+  "explanation": "Interleaving combines a put-away and a pick in a single trip to cut empty travel."
+ },
+ {
+  "id": "PRM205-066",
+  "topic": "5. Warehouse Management",
+  "question": "In zone picking:",
+  "options": {
+   "A": "suppliers pick their own goods",
+   "B": "goods skip storage",
+   "C": "one picker fills one whole order across the warehouse",
+   "D": "each picker covers one zone of the warehouse"
+  },
+  "answer": "D",
+  "explanation": "In zone picking each picker covers one zone. Batch picking picks several orders at once and sorts afterwards."
+ },
+ {
+  "id": "PRM205-067",
+  "topic": "5. Warehouse Management",
+  "question": "The 'golden zone' of a warehouse is:",
+  "options": {
+   "A": "the secure area for hazardous or valuable goods",
+   "B": "the manager's office and records room",
+   "C": "the waist-to-shoulder pick zone used for fast-moving A items",
+   "D": "the cross-docking area by the loading bays"
+  },
+  "answer": "C",
+  "explanation": "The golden zone is the easiest-to-reach height, between waist and shoulder; fast-moving A items go there, linking layout to ABC analysis."
+ },
+ {
+  "id": "PRM205-068",
+  "topic": "5. Warehouse Management",
+  "question": "Software that plans and coordinates shipments, carrier choice and freight billing is:",
+  "options": {
+   "A": "an order management system (OMS)",
+   "B": "a kanban",
+   "C": "a warehouse management system (WMS)",
+   "D": "a transport management system (TMS)"
+  },
+  "answer": "D",
+  "explanation": "A TMS handles transport planning, carriers and freight billing. A WMS controls movement and storage inside the warehouse; an OMS manages an order from placement to delivery."
+ },
+ {
+  "id": "PRM205-069",
+  "topic": "5. Warehouse Management",
+  "question": "Keeping stock at the plant or a central point so that high and low regional demand cancel out is:",
+  "options": {
+   "A": "forward placement (stock near customers)",
+   "B": "backward placement (inventory pooling)",
+   "C": "direct shipping from suppliers",
+   "D": "cross-docking (no storage)"
+  },
+  "answer": "B",
+  "explanation": "Backward placement pools stock centrally, so less total stock is needed; the cost is slower, costlier final delivery. Forward placement puts stock near customers for speed."
+ },
+ {
+  "id": "PRM205-070",
+  "topic": "5. Warehouse Management",
+  "question": "Compared with own (private) warehousing, public or outsourced (3PL) warehousing offers:",
+  "options": {
+   "A": "guaranteed lower transport cost on every route",
+   "B": "more control, but a high fixed cost and a heavy upfront capital outlay",
+   "C": "pay-per-use flexibility and no capital outlay, but less control",
+   "D": "no need for any information systems or tracking"
+  },
+  "answer": "C",
+  "explanation": "Outsourced warehousing is flexible and needs no capital outlay but gives less control. Own warehousing gives control and suits steady high volumes but carries high fixed cost."
+ },
+ {
+  "id": "PRM205-071",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "In government settings, procurement is usually called:",
+  "options": {
+   "A": "inbound logistics",
+   "B": "acquisition",
+   "C": "purchasing",
+   "D": "buying"
+  },
+  "answer": "B",
+  "explanation": "Procurement is called purchasing in manufacturing, acquisition in government, buying in retail and wholesale, and inbound logistics in general logistics."
+ },
+ {
+  "id": "PRM205-072",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "Which is the FIRST step of the five-step acquisition process?",
+  "options": {
+   "A": "Select the suppliers",
+   "B": "Recognise the need",
+   "C": "Receive the order",
+   "D": "Place the order"
+  },
+  "answer": "B",
+  "explanation": "The steps are: recognise the need (requisition); select suppliers; place the order; track the order; receive the order."
+ },
+ {
+  "id": "PRM205-073",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "Following up an order to ensure on-time delivery is called:",
+  "options": {
+   "A": "put-away",
+   "B": "cubing",
+   "C": "expediting",
+   "D": "sourcing"
+  },
+  "answer": "C",
+  "explanation": "Tracking or following up an order to secure on-time delivery is expediting."
+ },
+ {
+  "id": "PRM205-074",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "A firm buys a patented part that only one supplier in the world makes. This is:",
+  "options": {
+   "A": "single sourcing",
+   "B": "multiple sourcing",
+   "C": "sole sourcing",
+   "D": "global sourcing"
+  },
+  "answer": "C",
+  "explanation": "Sole sourcing means only one supplier exists, so there is no choice. Single sourcing means choosing one supplier although others exist."
+ },
+ {
+  "id": "PRM205-075",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "An advantage of multiple sourcing over single sourcing is:",
+  "options": {
+   "A": "closer cooperation and trust with one supplier",
+   "B": "easier JIT delivery and scheduling",
+   "C": "security if one supplier fails, plus price competition",
+   "D": "volume discounts from buying everything through one supplier"
+  },
+  "answer": "C",
+  "explanation": "Multiple sourcing brings price competition and security of supply. Single sourcing offers volume discounts, close cooperation and easier JIT, at the cost of dependence."
+ },
+ {
+  "id": "PRM205-076",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "Which is a RISK of outsourcing?",
+  "options": {
+   "A": "Turning fixed costs into variable costs for the firm",
+   "B": "Knowledge and intellectual property leakage",
+   "C": "Access to expertise",
+   "D": "Focus on core competencies"
+  },
+  "answer": "B",
+  "explanation": "Risks include dependence, loss of skills, knowledge and IP leakage, loss of control and reputational risk, so knowledge and IP leakage is a risk. Turning fixed costs into variable costs, access to expertise and focus on core competencies are reasons to outsource."
+ },
+ {
+  "id": "PRM205-077",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "The two tests before outsourcing are:",
+  "options": {
+   "A": "outsource only abroad and pay all suppliers in advance",
+   "B": "keep core competencies and avoid over-dependence on one supplier",
+   "C": "always choose the cheapest supplier and outsource everything possible",
+   "D": "never outsource services, only the making of goods"
+  },
+  "answer": "B",
+  "explanation": "Keep core competencies in-house, and avoid over-dependence on a supplier who cannot easily be replaced."
+ },
+ {
+  "id": "PRM205-078",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "A logistics provider that designs and manages the whole supply chain, usually owning no trucks or warehouses and subcontracting 3PLs and 2PLs, is a:",
+  "options": {
+   "A": "4PL",
+   "B": "1PL",
+   "C": "2PL",
+   "D": "3PL"
+  },
+  "answer": "A",
+  "explanation": "A 4PL is a non-asset-based integrator. A 3PL offers an outsourced service package; a 2PL is an asset-based carrier; a 1PL moves its own goods."
+ },
+ {
+  "id": "PRM205-079",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "A Lagos company hires a truck owner to run its Lagos–Abuja deliveries. The truck owner is acting as a:",
+  "options": {
+   "A": "4PL",
+   "B": "5PL",
+   "C": "1PL",
+   "D": "2PL"
+  },
+  "answer": "D",
+  "explanation": "A 2PL is an asset-based carrier providing transport for a segment. Using one's own van would be 1PL."
+ },
+ {
+  "id": "PRM205-080",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "Which feature belongs to a COOPERATIVE (partnership) supplier relationship?",
+  "options": {
+   "A": "Long-term commitment with openly shared information",
+   "B": "Many suppliers played off against each other on price",
+   "C": "Zero-sum, win-lose view of each deal",
+   "D": "Guarded information and short contracts"
+  },
+  "answer": "A",
+  "explanation": "Partnerships are win-win, long-term, with few suppliers, trust and open sharing of forecasts and plans. Guarded information, many suppliers played off on price and a zero-sum view describe competitive (adversarial) relationships."
+ },
+ {
+  "id": "PRM205-081",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "The most common supplier selection criteria are:",
+  "options": {
+   "A": "advertising, branding and logo",
+   "B": "price, quality and delivery",
+   "C": "colour, packaging and font",
+   "D": "size, age and location"
+  },
+  "answer": "B",
+  "explanation": "Price, quality and delivery are the most common supplier selection criteria."
+ },
+ {
+  "id": "PRM205-082",
+  "topic": "6. Sourcing, Outsourcing and Partnerships",
+  "question": "Why does a supplier's financial condition matter when evaluating it?",
+  "options": {
+   "A": "It has no bearing on the supply of goods",
+   "B": "It decides the supplier's ranking in the national trade directory",
+   "C": "It sets the buyer's tax rate on the purchase",
+   "D": "A supplier that goes bankrupt mid-contract can halt production"
+  },
+  "answer": "D",
+  "explanation": "Financial condition is one of the eight evaluation criteria because a supplier's collapse mid-contract can stop the buyer's production."
+ },
+ {
+  "id": "PRM205-083",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "Under vendor managed inventory (VMI), who decides when and how much to replenish the buyer's stock?",
+  "options": {
+   "A": "The buyer",
+   "B": "A government regulator",
+   "C": "The supplier (vendor)",
+   "D": "The end customer"
+  },
+  "answer": "C",
+  "explanation": "Under VMI the replenishment decision moves upstream: the supplier decides when and how much to send, using the buyer's shared sales and stock data."
+ },
+ {
+  "id": "PRM205-084",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "VMI is also known as:",
+  "options": {
+   "A": "continuous replenishment (CRP)",
+   "B": "cross-docking",
+   "C": "consignment stock",
+   "D": "two-stage tendering"
+  },
+  "answer": "A",
+  "explanation": "Other names for VMI are continuous replenishment (CRP) and supplier-assisted inventory replenishment."
+ },
+ {
+  "id": "PRM205-085",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "Which of the following is a RISK or drawback of VMI for the buyer?",
+  "options": {
+   "A": "Fewer stock-outs at the buyer's site",
+   "B": "Saving ordering effort and paperwork",
+   "C": "Smoother production planning for both firms",
+   "D": "Dependence on one supplier and sharing sensitive data"
+  },
+  "answer": "D",
+  "explanation": "VMI risks include set-up and running costs, data-quality limits, dependence on one supplier and the need for high trust, since the buyer must share sensitive stock and demand data. Saving ordering effort, fewer stock-outs and smoother production planning are benefits."
+ },
+ {
+  "id": "PRM205-086",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "Under a consignment stock arrangement:",
+  "options": {
+   "A": "the supplier decides replenishment while the buyer owns all the stock",
+   "B": "the buyer owns the stock from the moment of delivery",
+   "C": "the supplier owns stock at the buyer's site until it is used or sold",
+   "D": "stock is held only at the supplier's own warehouse"
+  },
+  "answer": "C",
+  "explanation": "Consignment is about ownership: the supplier owns the stock until it is used or sold. VMI is about who decides replenishment; the two can be combined but differ."
+ },
+ {
+  "id": "PRM205-087",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "A middle path where buyer and supplier SHARE the replenishment decision (for example, supplier proposes, buyer approves) is:",
+  "options": {
+   "A": "VMI",
+   "B": "kanban",
+   "C": "consignment stock",
+   "D": "co-managed inventory (CMI)"
+  },
+  "answer": "D",
+  "explanation": "Co-managed inventory shares the replenishment decision between buyer and supplier."
+ },
+ {
+  "id": "PRM205-088",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "CPFR stands for:",
+  "options": {
+   "A": "Customer Purchasing, Fulfilment and Returns",
+   "B": "Continuous Production, Forecasting and Review",
+   "C": "Cost Planning for Fixed Replenishment",
+   "D": "Collaborative Planning, Forecasting and Replenishment"
+  },
+  "answer": "D",
+  "explanation": "CPFR = Collaborative Planning, Forecasting and Replenishment: partners plan, forecast and replenish together on one agreed forecast."
+ },
+ {
+  "id": "PRM205-089",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "CPFR was first implemented by which two firms?",
+  "options": {
+   "A": "Dell and Intel",
+   "B": "Toyota and Ohno",
+   "C": "Procter & Gamble and Walmart",
+   "D": "Wal-Mart and Warner-Lambert"
+  },
+  "answer": "D",
+  "explanation": "CPFR began in 1995 as a Wal-Mart initiative (first called CFAR), with Warner-Lambert as the first pilot partner on Listerine mouthwash."
+ },
+ {
+  "id": "PRM205-090",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "How does CPFR differ from VMI?",
+  "options": {
+   "A": "VMI covers joint promotion planning, while CPFR does not",
+   "B": "CPFR leaves replenishment to the supplier alone",
+   "C": "CPFR adds one joint forecast and joint business planning",
+   "D": "CPFR requires no data sharing"
+  },
+  "answer": "C",
+  "explanation": "VMI: the supplier decides replenishment from the buyer's data. CPFR: partners agree one joint forecast and plan together, including promotions; it is wider than VMI."
+ },
+ {
+  "id": "PRM205-091",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "In the original VICS nine-step CPFR process (1998), the FIRST step is to:",
+  "options": {
+   "A": "identify exceptions",
+   "B": "generate orders",
+   "C": "create the sales forecast",
+   "D": "develop the front-end agreement"
+  },
+  "answer": "D",
+  "explanation": "Step 1 is developing the front-end agreement; step 2 is the joint business plan; the sales forecast comes third. Order generation is step 9."
+ },
+ {
+  "id": "PRM205-092",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "Which of the following is one of the four collaboration activities of the revised (2004) CPFR model?",
+  "options": {
+   "A": "Cross-docking",
+   "B": "Front-end agreement",
+   "C": "Demand and supply management",
+   "D": "Reverse auction"
+  },
+  "answer": "C",
+  "explanation": "The 2004 cycle has four activities: strategy and planning; demand and supply management; execution; analysis (8 tasks, two per activity)."
+ },
+ {
+  "id": "PRM205-093",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "In the revised CPFR model, exception management and performance assessment belong to which activity?",
+  "options": {
+   "A": "Execution",
+   "B": "Analysis",
+   "C": "Demand and supply management",
+   "D": "Strategy and planning"
+  },
+  "answer": "B",
+  "explanation": "Analysis covers exception management and performance assessment. Execution covers order generation and order fulfilment."
+ },
+ {
+  "id": "PRM205-094",
+  "topic": "7. VMI and CPFR Practices",
+  "question": "CPFR mainly reduces the bullwhip effect by:",
+  "options": {
+   "A": "lengthening lead times between partners",
+   "B": "forecasting from end-customer demand, not from orders",
+   "C": "increasing price promotions to smooth sales",
+   "D": "raising order batch sizes to cut ordering costs per unit"
+  },
+  "answer": "B",
+  "explanation": "With CPFR both partners forecast from end-customer demand, weakening the 'demand forecast updating' cause of bullwhip."
+ },
+ {
+  "id": "PRM205-095",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "An e-synchronised supply chain is one in which:",
+  "options": {
+   "A": "each stage forecasts independently from its own incoming orders",
+   "B": "one firm owns every stage of the chain",
+   "C": "members share real-time demand, stock and shipment data online",
+   "D": "paper documents are used throughout the chain"
+  },
+  "answer": "C",
+  "explanation": "In an e-synchronised chain, partners are kept in step electronically, sharing data in real time; independent firms can be synchronised without common ownership."
+ },
+ {
+  "id": "PRM205-096",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "Which of these is NOT one of the three ways synchronisation differs from traditional SCM?",
+  "options": {
+   "A": "Owning all suppliers through vertical integration",
+   "B": "Heavy use of the Internet and technology",
+   "C": "Working with vendors so production happens simultaneously",
+   "D": "Restructuring the workforce"
+  },
+  "answer": "A",
+  "explanation": "Synchronisation differs through simultaneous production with vendors, use of the Internet and technology, and workforce restructuring. It is not the same as integration of ownership."
+ },
+ {
+  "id": "PRM205-097",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "Which statement about e-business and e-commerce is correct?",
+  "options": {
+   "A": "e-Business is one part of e-commerce",
+   "B": "They mean exactly the same",
+   "C": "e-Commerce is one part of the wider e-business",
+   "D": "Neither involves the Internet"
+  },
+  "answer": "C",
+  "explanation": "e-Commerce (buying and selling online) is one part of e-business, which also includes e-procurement and e-collaboration."
+ },
+ {
+  "id": "PRM205-098",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "Suppliers bidding prices down online to win a buyer's order is a:",
+  "options": {
+   "A": "kanban signal",
+   "B": "reverse auction",
+   "C": "B2C sale",
+   "D": "cross-dock"
+  },
+  "answer": "B",
+  "explanation": "A reverse auction is an e-procurement tool where suppliers bid prices down."
+ },
+ {
+  "id": "PRM205-099",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "Sharing warehouses or transport with partners is which form of e-collaboration?",
+  "options": {
+   "A": "Resource sharing",
+   "B": "Decision sharing",
+   "C": "Process sharing",
+   "D": "Information sharing"
+  },
+  "answer": "A",
+  "explanation": "The four forms are information sharing, decision sharing (joint forecasts, VMI), process sharing (joint design) and resource sharing (shared warehouses, transport)."
+ },
+ {
+  "id": "PRM205-100",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "A firm bidding for a government tender online is an example of which electronic channel?",
+  "options": {
+   "A": "B2A (B2G)",
+   "B": "C2C",
+   "C": "B2B",
+   "D": "B2C"
+  },
+  "answer": "A",
+  "explanation": "B2A (also B2G) is business to administration (government), such as filing tax returns or bidding for tenders online."
+ },
+ {
+  "id": "PRM205-101",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "Delaying final assembly or customisation until a real order arrives is called:",
+  "options": {
+   "A": "order batching",
+   "B": "decoupling",
+   "C": "postponement",
+   "D": "forward buying"
+  },
+  "answer": "C",
+  "explanation": "Postponement for mass customisation is one of Lee and Whang's six principles; e-business makes it workable because orders reach the factory instantly."
+ },
+ {
+  "id": "PRM205-102",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "Electronic data interchange (EDI) is:",
+  "options": {
+   "A": "a printed catalogue of supplier prices and codes",
+   "B": "a barcode scanner linked directly to the stock control system",
+   "C": "e-mailing a PDF purchase order to a supplier",
+   "D": "system-to-system exchange of documents in a standard format"
+  },
+  "answer": "D",
+  "explanation": "EDI moves documents such as purchase orders and invoices system to system in a standard format. An e-mailed PDF must be read and re-keyed, so it is not EDI."
+ },
+ {
+  "id": "PRM205-103",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "Which technology can read many items at once without line of sight?",
+  "options": {
+   "A": "RFID",
+   "B": "EDI",
+   "C": "Barcodes",
+   "D": "Printed labels"
+  },
+  "answer": "A",
+  "explanation": "RFID tags are read by radio waves, without line of sight and many at once. Barcodes need line of sight and are read one at a time."
+ },
+ {
+  "id": "PRM205-104",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "An RFID tag with its own battery and longer range is:",
+  "options": {
+   "A": "a barcode",
+   "B": "a passive tag",
+   "C": "an active tag",
+   "D": "a QR code"
+  },
+  "answer": "C",
+  "explanation": "Active tags have their own battery and longer range; passive tags have no battery and are powered by the reader."
+ },
+ {
+  "id": "PRM205-105",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "One integrated software system and database linking finance, purchasing, production, inventory, sales and HR is:",
+  "options": {
+   "A": "EDI (electronic data interchange)",
+   "B": "IoT (internet of things)",
+   "C": "ERP (enterprise resource planning)",
+   "D": "TMS (transportation management system)"
+  },
+  "answer": "C",
+  "explanation": "ERP (e.g. SAP, Oracle) integrates a firm's functions in one system. APS sits on top of ERP to optimise plans."
+ },
+ {
+  "id": "PRM205-106",
+  "topic": "8. E-Synchronised Supply Chains and Advanced Supply Chain Technologies",
+  "question": "Sensors on a vaccine container that send live temperature data over the Internet are an example of:",
+  "options": {
+   "A": "EDI",
+   "B": "the Internet of Things (IoT)",
+   "C": "blockchain",
+   "D": "a reverse auction"
+  },
+  "answer": "B",
+  "explanation": "IoT fits physical objects with sensors that send data over the Internet, for example live cold-chain temperatures. Blockchain is a shared tamper-resistant ledger."
+ },
+ {
+  "id": "PRM205-107",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "Logistics creates which two kinds of value?",
+  "options": {
+   "A": "Brand and price value",
+   "B": "Time and place value",
+   "C": "Form and place value",
+   "D": "Form and possession value"
+  },
+  "answer": "B",
+  "explanation": "Logistics creates time value (available when wanted) and place value (available where wanted). Production creates form value; marketing creates possession value."
+ },
+ {
+  "id": "PRM205-108",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "A processor buys inputs costing ₦600,000 and sells the oil for ₦850,000. If ₦30,000 of input cost was needless storage that is removed (same price), value added becomes:",
+  "options": {
+   "A": "₦220,000",
+   "B": "₦280,000",
+   "C": "₦850,000",
+   "D": "₦250,000"
+  },
+  "answer": "B",
+  "explanation": "Value added = output value − input cost = ₦850,000 − ₦600,000 = ₦250,000. Removing ₦30,000 of waste cuts input cost to ₦570,000, so value added = ₦850,000 − ₦570,000 = ₦280,000."
+ },
+ {
+  "id": "PRM205-109",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "Which is the first dimension in the CLASSIC list of five dimensions of customer value?",
+  "options": {
+   "A": "Product innovation",
+   "B": "Logistics cost",
+   "C": "Market share",
+   "D": "Conformance to requirements"
+  },
+  "answer": "D",
+  "explanation": "Classic list: conformance to requirements; product selection; price and brand; value-added services; relationships and experiences. The variant list puts product innovation first."
+ },
+ {
+  "id": "PRM205-110",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "Which dimension of customer value appears in BOTH the classic and variant lists?",
+  "options": {
+   "A": "Product innovation",
+   "B": "Value-added services",
+   "C": "Product availability only",
+   "D": "Conformance to requirements"
+  },
+  "answer": "B",
+  "explanation": "Price and brand, value-added services, and relationships and experiences are common to both lists."
+ },
+ {
+  "id": "PRM205-111",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "Two cement brands are similar, but one offers delivery to site and credit terms. It is competing on:",
+  "options": {
+   "A": "price and brand",
+   "B": "product innovation",
+   "C": "conformance to requirements",
+   "D": "value-added services"
+  },
+  "answer": "D",
+  "explanation": "Value-added services are extras beyond the product, such as delivery, installation, tracking and credit, used to stand out when products are similar."
+ },
+ {
+  "id": "PRM205-112",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "The two dominant logistics service variables are:",
+  "options": {
+   "A": "product availability and order cycle time",
+   "B": "advertising and price",
+   "C": "staff size and office location",
+   "D": "brand and packaging"
+  },
+  "answer": "A",
+  "explanation": "Product availability and order cycle time are the two dominant logistics service variables."
+ },
+ {
+  "id": "PRM205-113",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "Order transmittal takes 1 day, processing 2 days, picking and assembly 1 day and transport 3 days. The order cycle time is:",
+  "options": {
+   "A": "4 days",
+   "B": "6 days",
+   "C": "7 days",
+   "D": "3 days"
+  },
+  "answer": "C",
+  "explanation": "Order cycle time = 1 + 2 + 1 + 3 = 7 days, from placing the order to receiving it. Cutting transmittal to same-day by EDI would give 6 days."
+ },
+ {
+  "id": "PRM205-114",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "In the planning triangle, customer service goals sit at the centre, supported by which three strategies?",
+  "options": {
+   "A": "Design, make and sell",
+   "B": "Finance, HR and IT",
+   "C": "Price, product and promotion",
+   "D": "Transport, inventory and location"
+  },
+  "answer": "D",
+  "explanation": "The planning triangle supports customer service goals with transport, inventory and location (facility) strategies."
+ },
+ {
+  "id": "PRM205-115",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "A customer service policy that is stated, quantified and segmented by customer group is:",
+  "options": {
+   "A": "ad hoc",
+   "B": "mature",
+   "C": "one-size-fits-all",
+   "D": "well-defined exuberance"
+  },
+  "answer": "B",
+  "explanation": "A mature policy is stated, quantified and segmented (best practice). Well-defined exuberance promises high service to all without counting the cost."
+ },
+ {
+  "id": "PRM205-116",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "200 customers answer an NPS survey: 120 score 9-10, 50 score 7-8 and 30 score 0-6. The Net Promoter Score is:",
+  "options": {
+   "A": "+85",
+   "B": "+60",
+   "C": "+70",
+   "D": "+45"
+  },
+  "answer": "D",
+  "explanation": "Promoters = 120 ÷ 200 = 60%; detractors = 30 ÷ 200 = 15%. NPS = 60 − 15 = +45. Passives (7-8) count in the total but not in the subtraction."
+ },
+ {
+  "id": "PRM205-117",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "Of 200 customers, 170 rate the service 4 or 5 out of 5. The CSAT score is:",
+  "options": {
+   "A": "85%",
+   "B": "170%",
+   "C": "17%",
+   "D": "45%"
+  },
+  "answer": "A",
+  "explanation": "CSAT = 170 ÷ 200 × 100 = 85% satisfied."
+ },
+ {
+  "id": "PRM205-118",
+  "topic": "9. Customer Value and Supply Chain Management",
+  "question": "Winning a new customer is widely estimated to cost about how many times as much as keeping an existing one?",
+  "options": {
+   "A": "Twice",
+   "B": "Ten times",
+   "C": "Six times",
+   "D": "The same"
+  },
+  "answer": "C",
+  "explanation": "It is widely estimated at about six times, so retaining customers through good service pays."
+ },
+ {
+  "id": "PRM205-119",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "In the three phases of supply chain integration, which must come first?",
+  "options": {
+   "A": "Integration with customers only, not suppliers",
+   "B": "Internal integration of the firm's own functions",
+   "C": "Vertical integration by buying suppliers",
+   "D": "External integration with suppliers and customers"
+  },
+  "answer": "B",
+  "explanation": "Phase 1 is independent entities; phase 2 internal integration; phase 3 external integration. Internal integration must come before external integration."
+ },
+ {
+  "id": "PRM205-120",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "According to Fisher (1997), functional products have:",
+  "options": {
+   "A": "forecast errors of 40% to 100%",
+   "B": "short life cycles of only 3 months to 1 year",
+   "C": "unpredictable demand and high margins",
+   "D": "stable, predictable demand and low margins"
+  },
+  "answer": "D",
+  "explanation": "Functional products meet basic needs with stable demand, long life (over 2 years) and low margins (5-20%). The other features describe innovative products."
+ },
+ {
+  "id": "PRM205-121",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "Fisher says innovative products need which kind of supply chain?",
+  "options": {
+   "A": "Lean only",
+   "B": "Vertically integrated",
+   "C": "Physically efficient",
+   "D": "Market-responsive"
+  },
+  "answer": "D",
+  "explanation": "Innovative products, with unpredictable demand, need a market-responsive chain; functional products need a physically efficient chain."
+ },
+ {
+  "id": "PRM205-122",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "In Fisher's framework, the most common mismatch is:",
+  "options": {
+   "A": "innovative product with a responsive chain",
+   "B": "functional product with a responsive chain",
+   "C": "functional product with an efficient chain",
+   "D": "innovative product with an efficient chain"
+  },
+  "answer": "D",
+  "explanation": "Innovative + efficient is the common mismatch: trendy products sent through a cheap, slow chain. Functional + responsive is a mismatch but rare."
+ },
+ {
+  "id": "PRM205-123",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "Markdowns and lost sales are costs of which supply chain function in Fisher's model?",
+  "options": {
+   "A": "Financial function",
+   "B": "Market mediation function",
+   "C": "Administrative (overhead) function",
+   "D": "Physical function"
+  },
+  "answer": "B",
+  "explanation": "The market mediation function matches supply to what customers want; its costs are markdowns and lost sales. The physical function's costs are production, transport and storage."
+ },
+ {
+  "id": "PRM205-124",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "A boutique's 1,000 dresses at ₦20,000 each suffer an average 20% markdown. A responsive chain costing ₦1,500,000 more would halve the markdown. The net gain from switching is:",
+  "options": {
+   "A": "₦4,000,000",
+   "B": "₦2,000,000",
+   "C": "−₦1,500,000",
+   "D": "₦500,000"
+  },
+  "answer": "D",
+  "explanation": "Markdown loss = 1,000 × ₦20,000 × 0.20 = ₦4,000,000. Halving it saves ₦2,000,000. Net gain = ₦2,000,000 − ₦1,500,000 = ₦500,000."
+ },
+ {
+  "id": "PRM205-125",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "According to Chopra, strategic fit is achieved when:",
+  "options": {
+   "A": "all suppliers are owned by the focal firm",
+   "B": "the chain is always as responsive as possible",
+   "C": "responsiveness matches the implied uncertainty of demand",
+   "D": "cost is always minimised across the chain"
+  },
+  "answer": "C",
+  "explanation": "Strategic fit means matching responsiveness to implied demand uncertainty; responsiveness costs money, so buy only what is needed."
+ },
+ {
+  "id": "PRM205-126",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "Which of Womack and Jones' five lean principles means producing only when the customer asks?",
+  "options": {
+   "A": "Pull",
+   "B": "Flow",
+   "C": "Perfection",
+   "D": "Value"
+  },
+  "answer": "A",
+  "explanation": "The five principles are value, value stream, flow, pull and perfection. Pull means producing only when the customer pulls."
+ },
+ {
+  "id": "PRM205-127",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "Which is one of Christopher's (2000) four characteristics of an agile supply chain?",
+  "options": {
+   "A": "High utilisation",
+   "B": "Minimum variety",
+   "C": "Market sensitive",
+   "D": "Inventory-based"
+  },
+  "answer": "C",
+  "explanation": "An agile chain is market sensitive, virtual (information-based rather than inventory-based), process integrated and network based."
+ },
+ {
+  "id": "PRM205-128",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "A leagile supply chain is:",
+  "options": {
+   "A": "lean throughout",
+   "B": "lean upstream and agile downstream of the decoupling point",
+   "C": "agile throughout",
+   "D": "agile upstream and lean downstream of the decoupling point"
+  },
+  "answer": "B",
+  "explanation": "Leagile (Mason-Jones, Naylor and Towill, 2000): lean upstream where demand is stable and aggregated, agile downstream where customer demand is volatile."
+ },
+ {
+  "id": "PRM205-129",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "A paint maker produces untinted base paint in bulk and tints it in the shop when the customer orders. Tinting at the shop is an example of:",
+  "options": {
+   "A": "forward buying",
+   "B": "postponement",
+   "C": "cross-docking",
+   "D": "order batching"
+  },
+  "answer": "B",
+  "explanation": "Delaying customisation until the need is known is postponement; the shop counter is the decoupling point."
+ },
+ {
+  "id": "PRM205-130",
+  "topic": "10. Supply Chain Integration: Building a Responsive and Agile Supply Chain",
+  "question": "A resilient supply chain (Christopher and Peck, 2004) is one that:",
+  "options": {
+   "A": "relies on a single, trusted source of supply",
+   "B": "holds no inventory anywhere in the chain",
+   "C": "never faces any disruption, because it is so carefully planned",
+   "D": "recovers to its original or a better state after disruption"
+  },
+  "answer": "D",
+  "explanation": "Resilience is the ability to recover to the original or a new, better state after disruption, built on (re)engineering, collaboration, agility and a risk management culture."
+ },
+ {
+  "id": "PRM205-131",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "In a push-based supply chain, production and distribution decisions are based on:",
+  "options": {
+   "A": "actual customer orders",
+   "B": "long-term forecasts",
+   "C": "point-of-sale data only",
+   "D": "kanban signals"
+  },
+  "answer": "B",
+  "explanation": "Push systems make and move goods to long-term forecasts before customers order (make-to-stock)."
+ },
+ {
+  "id": "PRM205-132",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "Which is a DISADVANTAGE of a push system?",
+  "options": {
+   "A": "Slow reaction to change and more bullwhip",
+   "B": "Stock on hand for immediate service",
+   "C": "Plans fixed well ahead of the period",
+   "D": "Economies of scale in long production runs"
+  },
+  "answer": "A",
+  "explanation": "Push suffers slow reaction, bullwhip, excess safety stock, large variable batches, obsolescence and poor service levels. Plans fixed well ahead, economies of scale in production and stock on hand for immediate service are advantages of push."
+ },
+ {
+  "id": "PRM205-133",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "Which is NOT one of the four principles of forecasting?",
+  "options": {
+   "A": "Forecasts are always wrong",
+   "B": "Single-item forecasts are more accurate than aggregate ones",
+   "C": "New data should lead to updated forecasts",
+   "D": "The longer the horizon, the worse the forecast"
+  },
+  "answer": "B",
+  "explanation": "The principles: forecasts are always wrong; longer horizons give worse forecasts; update with new data; aggregate forecasts are MORE accurate than single-item ones."
+ },
+ {
+  "id": "PRM205-134",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "A main disadvantage of a pull system is that it:",
+  "options": {
+   "A": "struggles with long lead times and loses scale economies",
+   "B": "increases the bullwhip effect in the chain",
+   "C": "holds too much finished stock in every warehouse it uses",
+   "D": "always raises obsolescence of stock held"
+  },
+  "answer": "A",
+  "explanation": "Pull needs short lead times (customers will not wait) and loses batching and full-truckload savings. Its advantages are low inventory, less bullwhip and better service."
+ },
+ {
+  "id": "PRM205-135",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "The main focus of a pull system is:",
+  "options": {
+   "A": "economies of scale",
+   "B": "large safety stocks",
+   "C": "service level (responsiveness)",
+   "D": "cost minimisation"
+  },
+  "answer": "C",
+  "explanation": "Push focuses on cost minimisation; pull focuses on service level."
+ },
+ {
+  "id": "PRM205-136",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "In a push-pull strategy:",
+  "options": {
+   "A": "every stage runs on push",
+   "B": "early (upstream) stages run on push and later (downstream) stages on pull",
+   "C": "early (upstream) stages run on pull and later stages on push",
+   "D": "every stage runs on pull"
+  },
+  "answer": "B",
+  "explanation": "Push-pull runs upstream stages on push (aggregate forecasts, scale) and downstream stages on pull (customer orders, service). The switch point is the push-pull boundary."
+ },
+ {
+  "id": "PRM205-137",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "Where is Dell's push-pull boundary?",
+  "options": {
+   "A": "At assembly",
+   "B": "At its distribution centres",
+   "C": "At the retailer's shelf",
+   "D": "At production of components"
+  },
+  "answer": "A",
+  "explanation": "Dell pushes components to stock by forecast and assembles each PC after the order, so its boundary is at assembly (about 8 days of inventory)."
+ },
+ {
+  "id": "PRM205-138",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "For online retailers such as Amazon and Peapod, the push-pull boundary is at:",
+  "options": {
+   "A": "assembly",
+   "B": "production",
+   "C": "the supplier's own factory",
+   "D": "the distribution centres"
+  },
+  "answer": "D",
+  "explanation": "Stock is pushed into their distribution centres and customer orders are pulled from there."
+ },
+ {
+  "id": "PRM205-139",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "GM's 1994 Orlando distribution centre holding about 1,500 Cadillacs failed mainly because:",
+  "options": {
+   "A": "Florida banned car sales from central depots",
+   "B": "the cars stored there were found to be defective",
+   "C": "inventory cost shifted to GM and big dealers had little incentive",
+   "D": "demand for Cadillacs was too predictable to need it"
+  },
+  "answer": "C",
+  "explanation": "Inventory cost shifted onto GM, and small and large dealers had equal access to the stock, so large dealers had little incentive to join."
+ },
+ {
+  "id": "PRM205-140",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "In the demand uncertainty vs delivery cost framework, products with HIGH demand uncertainty and HIGH delivery cost relative to price (e.g. furniture) suit:",
+  "options": {
+   "A": "pull production with push delivery",
+   "B": "pure pull including delivery",
+   "C": "pure push",
+   "D": "either push or pull"
+  },
+  "answer": "A",
+  "explanation": "Box II (high uncertainty, high delivery cost): pull production (to order) with push delivery on fixed schedules, as for furniture and cars."
+ },
+ {
+  "id": "PRM205-141",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "Groceries such as beer, pasta and soup, with LOW demand uncertainty and HIGH delivery cost relative to price, fall in which box?",
+  "options": {
+   "A": "Box II: pull production, push delivery",
+   "B": "Box IV: either",
+   "C": "Box I: pull",
+   "D": "Box III: push"
+  },
+  "answer": "D",
+  "explanation": "Box III (low uncertainty, high relative delivery cost) suits push, as in traditional retail."
+ },
+ {
+  "id": "PRM205-142",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "Pasta costs ₦2,000 a pack and home delivery costs ₦1,500. Delivery cost as a percentage of unit price is:",
+  "options": {
+   "A": "133%",
+   "B": "7.5%",
+   "C": "33%",
+   "D": "75%"
+  },
+  "answer": "D",
+  "explanation": "Ratio = 1,500 ÷ 2,000 = 0.75 = 75%. Delivery is expensive relative to price and demand is stable, so pasta fits Box III, push."
+ },
+ {
+  "id": "PRM205-143",
+  "topic": "11. Push, Pull and Push-Pull Strategies",
+  "question": "A Yaba tailor who sews only after taking the customer's measurements is running:",
+  "options": {
+   "A": "a VMI system",
+   "B": "a push system",
+   "C": "a pull system",
+   "D": "a push-pull system with stock at assembly"
+  },
+  "answer": "C",
+  "explanation": "Making only after the order arrives, with no finished stock, is a pull (make-to-order) system."
+ },
+ {
+  "id": "PRM205-144",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "Which of the following is a RISK of global sourcing?",
+  "options": {
+   "A": "Exchange-rate risk and long, variable lead times",
+   "B": "Lower labour costs in supplier countries",
+   "C": "Wider choice of suppliers worldwide",
+   "D": "Access to new technology and skills"
+  },
+  "answer": "A",
+  "explanation": "Global sourcing risks include long variable lead times, exchange-rate risk, customs, political and cultural differences, disruption, harder quality control and hidden costs. Lower labour costs, access to technology and wider supplier choice are reasons for it."
+ },
+ {
+  "id": "PRM205-145",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "A foreign supplier quotes US$2.50 per unit. At ₦1,500 = US$1, with freight and insurance ₦400 and duty and clearing ₦600 per unit, the total landed cost is:",
+  "options": {
+   "A": "₦4,500",
+   "B": "₦3,750",
+   "C": "₦4,150",
+   "D": "₦4,750"
+  },
+  "answer": "D",
+  "explanation": "Purchase price = 2.50 × 1,500 = ₦3,750. Landed cost = 3,750 + 400 + 600 = ₦4,750, which is more than a local price of ₦4,500."
+ },
+ {
+  "id": "PRM205-146",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "In the same import example, if the rate moves to ₦1,300 = US$1, the landed cost becomes:",
+  "options": {
+   "A": "₦4,250",
+   "B": "₦4,750",
+   "C": "₦5,250",
+   "D": "₦3,250"
+  },
+  "answer": "A",
+  "explanation": "2.50 × 1,300 = ₦3,250; 3,250 + 400 + 600 = ₦4,250, now cheaper than the local ₦4,500. Exchange-rate movements can flip the decision."
+ },
+ {
+  "id": "PRM205-147",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "The African Continental Free Trade Area (AfCFTA) agreement entered into force on:",
+  "options": {
+   "A": "1 January 2026",
+   "B": "1 January 2021",
+   "C": "30 May 2019",
+   "D": "24 April 2013"
+  },
+  "answer": "C",
+  "explanation": "AfCFTA entered into force on 30 May 2019; trading under it began on 1 January 2021."
+ },
+ {
+  "id": "PRM205-148",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "Managing the flow of products and packaging backward from the customer for return, repair, reuse, recycling or disposal is:",
+  "options": {
+   "A": "global sourcing",
+   "B": "reverse logistics",
+   "C": "cross-docking",
+   "D": "forward logistics"
+  },
+  "answer": "B",
+  "explanation": "Reverse logistics manages backward flows for return, repair, reuse, recycling or proper disposal."
+ },
+ {
+  "id": "PRM205-149",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "Rebuilding a used product to as-new condition is:",
+  "options": {
+   "A": "refurbishing",
+   "B": "reducing",
+   "C": "recycling",
+   "D": "remanufacturing"
+  },
+  "answer": "D",
+  "explanation": "Remanufacture rebuilds to as-new condition; refurbish repairs and cleans for resale; recycle breaks a product down into raw material."
+ },
+ {
+  "id": "PRM205-150",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "The triple bottom line judges a supply chain on:",
+  "options": {
+   "A": "cost, time and quality",
+   "B": "plan, source and make",
+   "C": "people, planet and profit",
+   "D": "price, place and promotion"
+  },
+  "answer": "C",
+  "explanation": "The triple bottom line covers people (social), planet (environmental) and profit (economic) together."
+ },
+ {
+  "id": "PRM205-151",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "The 2013 Rana Plaza collapse in Bangladesh is a key example of which supply chain issue?",
+  "options": {
+   "A": "Order batching and bullwhip",
+   "B": "Unsafe working conditions at suppliers",
+   "C": "Cross-docking failure at ports",
+   "D": "Exchange-rate risk in sourcing"
+  },
+  "answer": "B",
+  "explanation": "Rana Plaza (24 April 2013), a building with five garment factories, collapsed killing 1,134 people, a stark case of unsafe working conditions at suppliers; the buying brands were blamed. It led to the Accord on Fire and Building Safety in Bangladesh."
+ },
+ {
+  "id": "PRM205-152",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "Section 1502 of the US Dodd-Frank Act (2010) concerns disclosure of the use of:",
+  "options": {
+   "A": "carbon emissions from delivery trucks and ships",
+   "B": "child labour on cocoa farms in West Africa",
+   "C": "3TG minerals from the DRC or neighbouring countries",
+   "D": "palm oil from Nigeria and other West African states"
+  },
+  "answer": "C",
+  "explanation": "Section 1502 requires SEC-reporting companies to disclose use of 3TG conflict minerals from the Democratic Republic of Congo or neighbouring countries."
+ },
+ {
+  "id": "PRM205-153",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "Which statement about outsourcing and ethics is correct?",
+  "options": {
+   "A": "Outsourcing a task does not outsource responsibility",
+   "B": "Outsourcing a task also outsources responsibility for it",
+   "C": "Ethical SCM is only charity, with no business benefit",
+   "D": "Suppliers' conduct never affects the buyer"
+  },
+  "answer": "A",
+  "explanation": "When a supplier misbehaves, the buying brand takes the blame. Ethical SCM lowers legal, reputational and supply risk."
+ },
+ {
+  "id": "PRM205-154",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "In online retail, the costliest and hardest leg of delivery is usually:",
+  "options": {
+   "A": "the last mile to the customer's door",
+   "B": "inbound sea freight",
+   "C": "store replenishment",
+   "D": "the first mile from the factory to the port"
+  },
+  "answer": "A",
+  "explanation": "Last-mile delivery from the local hub to the customer's door is the costliest and hardest leg in online retail."
+ },
+ {
+  "id": "PRM205-155",
+  "topic": "12. Global, Sustainable and Ethical Supply Chains; Online Retail Trends",
+  "question": "Online furniture sellers such as Living.com and Furniture.com, and the grocer Webvan, failed mainly because of:",
+  "options": {
+   "A": "too little advertising and weak brand awareness online",
+   "B": "poor website design and slow web pages",
+   "C": "supply chain problems such as delivery and returns",
+   "D": "government bans on online selling"
+  },
+  "answer": "C",
+  "explanation": "Their failures were supply chain failures: poor delivery, high returns and costly distribution networks. The lesson is that the supply chain, not the website, decides success."
+ }
+]

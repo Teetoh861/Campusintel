@@ -1,0 +1,1965 @@
+[
+ {
+  "id": "EHR205-001",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "Organisational behaviour is best described as:",
+  "options": {
+   "A": "The branch of law that governs relations between employers and trade unions",
+   "B": "The systematic study of what people think, feel and do in organisations, applied to make organisations more effective",
+   "C": "The study of how machines and equipment are arranged on the factory floor",
+   "D": "The study of human behaviour in every setting, such as the home, the market and the church"
+  },
+  "answer": "B",
+  "explanation": "OB is the systematic study of behaviour in organisations at individual, group and organisation level, used to improve effectiveness and wellbeing. Studying human behaviour in every setting is psychology, not OB."
+ },
+ {
+  "id": "EHR205-002",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "Which writer defined OB in terms of understanding, predicting and managing (controlling) human behaviour in organisations?",
+  "options": {
+   "A": "Stephen Robbins",
+   "B": "Fred Luthans",
+   "C": "Joe Kelly",
+   "D": "Keith Davis"
+  },
+  "answer": "B",
+  "explanation": "Luthans framed OB as understanding, predicting and managing human behaviour in organisations. Robbins stressed individuals, groups and structure; Kelly stressed how organisations start, grow and develop."
+ },
+ {
+  "id": "EHR205-003",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "Stephen Robbins' definition of OB stresses the effect of which three things on behaviour?",
+  "options": {
+   "A": "Heredity, culture and situation",
+   "B": "Individuals, groups and structure",
+   "C": "Planning, organising and controlling",
+   "D": "People, technology and the environment"
+  },
+  "answer": "B",
+  "explanation": "Robbins defines OB as the study of the effect of individuals, groups and structure on behaviour, applied to improve organisational effectiveness."
+ },
+ {
+  "id": "EHR205-004",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "The three dimensions (levels) of organisational behaviour are:",
+  "options": {
+   "A": "Individual, group and organisation",
+   "B": "Psychology, sociology and anthropology",
+   "C": "Understand, predict and control",
+   "D": "Technical, human and conceptual"
+  },
+  "answer": "A",
+  "explanation": "OB is studied at the individual, group and organisation levels. Understand, predict and control are the goals of OB; technical, human and conceptual are managerial skills."
+ },
+ {
+  "id": "EHR205-005",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "Norms, roles, status and informal groups are studied mainly at which level of OB?",
+  "options": {
+   "A": "Environment",
+   "B": "Individual",
+   "C": "Group",
+   "D": "Organisation"
+  },
+  "answer": "C",
+  "explanation": "The group dimension covers people in groups and teams: norms, roles, status, leadership, communication, conflict and informal groups. Personality and perception belong to the individual level; structure and culture to the organisation level."
+ },
+ {
+  "id": "EHR205-006",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "When writers add interpersonal and environmental levels to OB, the five levels of analysis are:",
+  "options": {
+   "A": "Individual, family, community, national, international",
+   "B": "Personal, social, economic, political and cultural",
+   "C": "Individual, interpersonal, group, organisational, environmental",
+   "D": "Id, ego, superego, group and the organisation"
+  },
+  "answer": "C",
+  "explanation": "The five-level version puts an interpersonal level between individual and group and adds the environment outside the organisation."
+ },
+ {
+  "id": "EHR205-007",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "The three classic goals of organisational behaviour are to:",
+  "options": {
+   "A": "Produce, sell and make profit",
+   "B": "Hire, train and dismiss workers",
+   "C": "Plan, organise and staff",
+   "D": "Understand, predict and control behaviour"
+  },
+  "answer": "D",
+  "explanation": "OB aims to understand (explain) behaviour, predict it from patterns of cause and effect, and control (influence) it towards organisational goals."
+ },
+ {
+  "id": "EHR205-008",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "Which of these is a feature of the FORMAL organisation rather than the informal organisation?",
+  "options": {
+   "A": "It arises spontaneously from social contact",
+   "B": "Membership is voluntary and unofficial",
+   "C": "Authority flows from position",
+   "D": "Influence flows from personal acceptance"
+  },
+  "answer": "C",
+  "explanation": "In the formal organisation authority comes from one's position on the official chart. Spontaneous origin, personal influence and voluntary membership describe the informal organisation."
+ },
+ {
+  "id": "EHR205-009",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "The four key elements of an organisation are:",
+  "options": {
+   "A": "People, structure, technology and external environment",
+   "B": "Land, labour, capital and entrepreneur",
+   "C": "Goals, rules, records and offices",
+   "D": "Planning, organising, directing and controlling"
+  },
+  "answer": "A",
+  "explanation": "An organisation is built from people, structure, technology and the external environment in which it operates."
+ },
+ {
+  "id": "EHR205-010",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "Which discipline contributes MAINLY to the individual level of OB (personality, perception, learning, motivation)?",
+  "options": {
+   "A": "Sociology",
+   "B": "Political science",
+   "C": "Psychology",
+   "D": "Anthropology"
+  },
+  "answer": "C",
+  "explanation": "Psychology supplies the individual-level topics. Sociology contributes mainly on groups and structure, anthropology on culture, and political science on power and conflict."
+ },
+ {
+  "id": "EHR205-011",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "Culture, values and cross-cultural differences are the main contribution of which discipline to OB?",
+  "options": {
+   "A": "Semantics",
+   "B": "Economics",
+   "C": "Engineering",
+   "D": "Anthropology"
+  },
+  "answer": "D",
+  "explanation": "Anthropology studies culture and values and gives OB its cross-cultural insight. Engineering contributes time and motion study; semantics contributes meaning in communication."
+ },
+ {
+  "id": "EHR205-012",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "The S-O-B-C model of human behaviour stands for:",
+  "options": {
+   "A": "Stimulus, Outcome, Belief, Choice",
+   "B": "Stimulus, Organism, Behaviour, Consequence",
+   "C": "Situation, Opportunity, Behaviour, Control",
+   "D": "Self, Others, Boss, Company"
+  },
+  "answer": "B",
+  "explanation": "S-O-B-C means Stimulus, Organism (the person's thinking), Behaviour, Consequence. It combines the cognitive and behaviourist models."
+ },
+ {
+  "id": "EHR205-013",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "Which model of human behaviour holds that behaviour is shaped by its consequences, as in Skinner's operant conditioning?",
+  "options": {
+   "A": "Cognitive",
+   "B": "Existentialist",
+   "C": "Behaviourist",
+   "D": "Psychoanalytic"
+  },
+  "answer": "C",
+  "explanation": "The behaviourist model (Pavlov, Watson, Skinner, Thorndike) explains behaviour through stimulus-response and consequences. The psychoanalytic model looks to unconscious conflict; the cognitive model to expectations."
+ },
+ {
+  "id": "EHR205-014",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "In Keith Davis's models of OB, the model based on economic resources, in which employees seek security and benefits and become dependent on the organisation, is:",
+  "options": {
+   "A": "Collegial",
+   "B": "Supportive",
+   "C": "Autocratic",
+   "D": "Custodial"
+  },
+  "answer": "D",
+  "explanation": "The custodial model rests on economic resources; employees are oriented to security and benefits and depend on the organisation. The autocratic model rests on power and breeds dependence on the boss."
+ },
+ {
+  "id": "EHR205-015",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "A tech start-up runs on peer teams in which staff behave responsibly and show self-discipline as partners. Which of Davis's models does this fit?",
+  "options": {
+   "A": "Supportive",
+   "B": "Autocratic",
+   "C": "Custodial",
+   "D": "Collegial"
+  },
+  "answer": "D",
+  "explanation": "The collegial model rests on partnership; employees show responsible behaviour and the result is self-discipline. The supportive model rests on leadership and results in participation."
+ },
+ {
+  "id": "EHR205-016",
+  "topic": "1. The Concept and Nature of Organisational Behaviour",
+  "question": "Doing the right things, that is, reaching goals, is called:",
+  "options": {
+   "A": "Coordination",
+   "B": "Productivity",
+   "C": "Effectiveness",
+   "D": "Efficiency"
+  },
+  "answer": "C",
+  "explanation": "Effectiveness means reaching goals (doing the right things). Efficiency means using the least resources (doing things right)."
+ },
+ {
+  "id": "EHR205-017",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "Who is called the father of scientific management?",
+  "options": {
+   "A": "Henri Fayol",
+   "B": "Elton Mayo",
+   "C": "Max Weber",
+   "D": "Frederick W. Taylor"
+  },
+  "answer": "D",
+  "explanation": "Frederick W. Taylor developed scientific management at Midvale Steel and wrote The Principles of Scientific Management (1911). Fayol founded administrative theory and Weber described bureaucracy."
+ },
+ {
+  "id": "EHR205-018",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "Which of these is NOT a principle of Taylor's scientific management?",
+  "options": {
+   "A": "Separating planning from doing",
+   "B": "Esprit de corps",
+   "C": "Differential piece-rate pay",
+   "D": "Time and motion study"
+  },
+  "answer": "B",
+  "explanation": "Esprit de corps (team spirit) is one of Fayol's 14 principles. Time and motion study, differential piece rates and the separation of planning from doing are Taylor's."
+ },
+ {
+  "id": "EHR205-019",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "Henri Fayol differed from Taylor mainly because Fayol:",
+  "options": {
+   "A": "Rejected the idea of authority and unity of command",
+   "B": "Studied only the motions of bricklayers on building sites",
+   "C": "Looked at the whole organisation from the top, not the shop floor",
+   "D": "Built his theory on the results of the Hawthorne experiments"
+  },
+  "answer": "C",
+  "explanation": "Fayol's General and Industrial Management (1916) viewed the organisation from the top as a whole, while Taylor worked on tasks at shop-floor level."
+ },
+ {
+  "id": "EHR205-020",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "The Fayol principle that an employee should receive orders from one superior only is:",
+  "options": {
+   "A": "Scalar chain",
+   "B": "Unity of direction",
+   "C": "Centralisation",
+   "D": "Unity of command"
+  },
+  "answer": "D",
+  "explanation": "Unity of command means one boss. Unity of direction means one plan for each set of objectives; the scalar chain is the line of authority from top to bottom."
+ },
+ {
+  "id": "EHR205-021",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "In POSDCORB (Gulick and Urwick, 1937), the letters 'CO' stand for:",
+  "options": {
+   "A": "Communicating",
+   "B": "Controlling",
+   "C": "Coordinating",
+   "D": "Commanding"
+  },
+  "answer": "C",
+  "explanation": "POSDCORB is Planning, Organising, Staffing, Directing, COordinating, Reporting and Budgeting."
+ },
+ {
+  "id": "EHR205-022",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "Enaohwo and Eferakeya extended POSDCORB to POSDCORBE. The added E stands for:",
+  "options": {
+   "A": "Efficiency",
+   "B": "Evaluation",
+   "C": "Employment",
+   "D": "Education"
+  },
+  "answer": "B",
+  "explanation": "Enaohwo and Eferakeya added E for Evaluation, giving POSDCORBE."
+ },
+ {
+  "id": "EHR205-023",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "A Permanent Secretary whose right to give orders comes from rules and the office held is exercising which of Weber's types of authority?",
+  "options": {
+   "A": "Expert",
+   "B": "Traditional",
+   "C": "Rational-legal",
+   "D": "Charismatic"
+  },
+  "answer": "C",
+  "explanation": "Rational-legal authority rests on rules and office. Traditional authority (an Oba or Emir) rests on custom and inheritance; charismatic authority on the leader's personal qualities."
+ },
+ {
+  "id": "EHR205-024",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "The main finding of the Hawthorne studies was that output rose chiefly because:",
+  "options": {
+   "A": "Supervision was made stricter and closer than before",
+   "B": "Lighting in the test room was made steadily brighter",
+   "C": "Workers felt noticed and valued, and informal groups shaped output",
+   "D": "Piece-rate pay was introduced for the whole test group"
+  },
+  "answer": "C",
+  "explanation": "Output rose because workers felt noticed and valued (the Hawthorne effect); informal groups and norms strongly controlled output. Lighting and rest pauses alone did not explain it."
+ },
+ {
+  "id": "EHR205-025",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "Which assumption belongs to McGregor's Theory Y?",
+  "options": {
+   "A": "People find work as natural as play or rest and seek responsibility",
+   "B": "People avoid responsibility and want security above all",
+   "C": "People dislike work and must be coerced and threatened",
+   "D": "People have little ambition or creativity"
+  },
+  "answer": "A",
+  "explanation": "Theory Y sees people as finding work as natural as play or rest, self-directed, creative and willing to seek responsibility. Disliking work and needing coercion, avoiding responsibility, and having little ambition or creativity are Theory X assumptions."
+ },
+ {
+  "id": "EHR205-026",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "Seeing an organisation as taking inputs from the environment, transforming them and returning outputs with feedback is the view of:",
+  "options": {
+   "A": "Bureaucracy",
+   "B": "Theory X",
+   "C": "Systems theory",
+   "D": "Scientific management"
+  },
+  "answer": "C",
+  "explanation": "Systems theory treats the organisation as an open system of input, transformation, output and feedback, whose parts are interdependent."
+ },
+ {
+  "id": "EHR205-027",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "The idea that there is no one best way to organise or lead, and that the right choice depends on the situation, is:",
+  "options": {
+   "A": "Classical administrative theory",
+   "B": "Bureaucratic theory",
+   "C": "Contingency theory",
+   "D": "Scientific management"
+  },
+  "answer": "C",
+  "explanation": "Contingency theory rejects the classical belief in one best way; structure and style depend on size, technology and environment."
+ },
+ {
+  "id": "EHR205-028",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "Which of these was one of Hofstede's FOUR original cultural dimensions (1980)?",
+  "options": {
+   "A": "Indulgence vs restraint",
+   "B": "Uncertainty avoidance",
+   "C": "Long-term vs short-term orientation",
+   "D": "Achievement vs ascription"
+  },
+  "answer": "B",
+  "explanation": "The four original dimensions were power distance, individualism vs collectivism, uncertainty avoidance and masculinity vs femininity. Long-term orientation was added in 1991 and indulgence in 2010."
+ },
+ {
+  "id": "EHR205-029",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "Nigeria is generally described on Hofstede's dimensions as:",
+  "options": {
+   "A": "Low power distance and collectivist",
+   "B": "Low power distance and individualist",
+   "C": "High power distance and individualist",
+   "D": "High power distance and collectivist"
+  },
+  "answer": "D",
+  "explanation": "Nigeria is generally described as high power distance (acceptance of unequal power, respect for age and titles) and collectivist ('we' rather than 'I')."
+ },
+ {
+  "id": "EHR205-030",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "The federal character principle in Nigeria's public service departs from pure Weberian bureaucracy because it:",
+  "options": {
+   "A": "Makes all appointments hereditary",
+   "B": "Abolishes written rules",
+   "C": "Removes the hierarchy of authority",
+   "D": "Balances merit with geographic spread"
+  },
+  "answer": "D",
+  "explanation": "Weber's bureaucracy selects and promotes purely on merit. The federal character principle deliberately balances merit with spread across the country."
+ },
+ {
+  "id": "EHR205-031",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "The best overall lesson on applying Western OB theories in Nigeria is that managers should:",
+  "options": {
+   "A": "Combine theories and adapt them to local culture and economic conditions",
+   "B": "Ignore culture, since the theories are universal and apply everywhere",
+   "C": "Use only Maslow's hierarchy in its fixed order for every worker",
+   "D": "Apply Theory X alone, since power distance is high in Nigeria"
+  },
+  "answer": "A",
+  "explanation": "No single theory fits Nigerian workers. Theories built in the USA and Europe need adjustment for power distance, collectivism and economic conditions, so managers should combine and adapt them."
+ },
+ {
+  "id": "EHR205-032",
+  "topic": "2. Theories of Organisational Behaviour and Their Relevance to the Nigerian World of Work",
+  "question": "The Gilbreths are best known in early management thought for:",
+  "options": {
+   "A": "The hierarchy of needs and self-actualisation",
+   "B": "The three types of authority and the ideal bureaucracy",
+   "C": "The 14 principles of management and the five functions",
+   "D": "Motion study, such as bricklaying, and naming therbligs"
+  },
+  "answer": "D",
+  "explanation": "Frank and Lillian Gilbreth studied motion (for example in bricklaying) and named basic hand motions therbligs. Henry Gantt is known for the Gantt chart."
+ },
+ {
+  "id": "EHR205-033",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "Personality is best defined as:",
+  "options": {
+   "A": "The skills a person learns for a particular job or trade",
+   "B": "The relatively stable set of traits that makes a person unique",
+   "C": "The status and rank a person holds in an organisation",
+   "D": "A single act that shows whether a person is good or bad"
+  },
+  "answer": "B",
+  "explanation": "Personality is relatively stable and enduring, makes a person unique, and is judged over a long period, not from one act. It is neither good nor bad."
+ },
+ {
+  "id": "EHR205-034",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "Which of these is NOT listed as a determinant of personality?",
+  "options": {
+   "A": "Situation",
+   "B": "Heredity",
+   "C": "Culture",
+   "D": "Job title"
+  },
+  "answer": "D",
+  "explanation": "The determinants are heredity, culture and society, family and social roles, and the situation. A job title is a position, not a determinant of personality."
+ },
+ {
+  "id": "EHR205-035",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "In Sheldon's body types, a muscular, athletic person linked with an energetic, assertive temperament is a(n):",
+  "options": {
+   "A": "Somatomorph",
+   "B": "Endomorph",
+   "C": "Mesomorph",
+   "D": "Ectomorph"
+  },
+  "answer": "C",
+  "explanation": "The mesomorph is muscular and athletic. The endomorph is soft and round (jolly); the ectomorph is thin and fragile (quiet, sensitive)."
+ },
+ {
+  "id": "EHR205-036",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "In Freud's theory, the part of personality that works on the reality principle and finds realistic ways to satisfy drives is the:",
+  "options": {
+   "A": "Id",
+   "B": "Ego",
+   "C": "Libido",
+   "D": "Superego"
+  },
+  "answer": "B",
+  "explanation": "The ego is the rational manager working on the reality principle. The id works on the pleasure principle; the superego is the conscience."
+ },
+ {
+  "id": "EHR205-037",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "The correct order of Freud's psychosexual stages is:",
+  "options": {
+   "A": "Genital, oral, anal, phallic, latency",
+   "B": "Oral, phallic, anal, latency, genital",
+   "C": "Anal, oral, phallic, genital, latency",
+   "D": "Oral, anal, phallic, latency, genital"
+  },
+  "answer": "D",
+  "explanation": "The stages run oral (birth to about 1), anal (about 1 to 3), phallic (about 3 to 6), latency (about 6 to puberty) and genital (puberty onwards)."
+ },
+ {
+  "id": "EHR205-038",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "Raymond Cattell identified how many source traits?",
+  "options": {
+   "A": "5",
+   "B": "4",
+   "C": "16",
+   "D": "2"
+  },
+  "answer": "C",
+  "explanation": "Cattell identified 16 source traits, measured by the 16PF questionnaire. The Big Five has 5 factors; Eysenck used 2 dimensions."
+ },
+ {
+  "id": "EHR205-039",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "On Eysenck's two dimensions, a person who is extravert and unstable (restless, aggressive) matches which temperament?",
+  "options": {
+   "A": "Melancholic",
+   "B": "Phlegmatic",
+   "C": "Sanguine",
+   "D": "Choleric"
+  },
+  "answer": "D",
+  "explanation": "Extravert-unstable is choleric. Extravert-stable is sanguine; introvert-unstable is melancholic; introvert-stable is phlegmatic."
+ },
+ {
+  "id": "EHR205-040",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "In the Big Five (OCEAN), the trait that best predicts job performance across most jobs is:",
+  "options": {
+   "A": "Openness to experience",
+   "B": "Conscientiousness",
+   "C": "Extraversion",
+   "D": "Agreeableness"
+  },
+  "answer": "B",
+  "explanation": "Conscientiousness (careful, organised, dependable) is the Big Five trait that best predicts job performance across most jobs."
+ },
+ {
+  "id": "EHR205-041",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "Which of these is NOT one of the Big Five personality factors?",
+  "options": {
+   "A": "Agreeableness",
+   "B": "Neuroticism",
+   "C": "Openness to experience",
+   "D": "Introspection"
+  },
+  "answer": "D",
+  "explanation": "The Big Five are Openness, Conscientiousness, Extraversion, Agreeableness and Neuroticism (OCEAN). Introspection is not one of them."
+ },
+ {
+  "id": "EHR205-042",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "The Myers-Briggs Type Indicator was developed from the theory of:",
+  "options": {
+   "A": "Sigmund Freud",
+   "B": "Carl Jung",
+   "C": "Gordon Allport",
+   "D": "Kurt Lewin"
+  },
+  "answer": "B",
+  "explanation": "Katharine Briggs and Isabel Briggs Myers built the MBTI from Carl Jung's theory of psychological types. Its four pairs give 16 types."
+ },
+ {
+  "id": "EHR205-043",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "Lewin's formula B = f(P, E) means that:",
+  "options": {
+   "A": "Behaviour is a function of the person and the environment",
+   "B": "Behaviour depends only on the situation, not the person",
+   "C": "Performance equals effort multiplied by ability",
+   "D": "Behaviour is fixed by heredity and cannot be changed"
+  },
+  "answer": "A",
+  "explanation": "Interactional psychology holds that behaviour results from the continuous interaction of the person and the environment."
+ },
+ {
+  "id": "EHR205-044",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "In a strong situation, such as a military parade with clear rules and cues, personality has:",
+  "options": {
+   "A": "Less effect on behaviour",
+   "B": "The same effect as in a weak situation",
+   "C": "More effect on behaviour",
+   "D": "No connection with behaviour at all, ever"
+  },
+  "answer": "A",
+  "explanation": "Strong situations give clear cues that everyone reads alike, so personality matters less. In weak, vague situations personality has more effect."
+ },
+ {
+  "id": "EHR205-045",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "A hurried, impatient, competitive employee who does several things at once and faces higher heart-disease risk shows a:",
+  "options": {
+   "A": "Type B personality",
+   "B": "Phlegmatic temperament",
+   "C": "Low self-monitoring personality",
+   "D": "Type A personality"
+  },
+  "answer": "D",
+  "explanation": "Friedman and Rosenman's Type A is hurried, impatient and competitive with higher stress. Type B is relaxed and patient."
+ },
+ {
+  "id": "EHR205-046",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "A person who is pragmatic, emotionally detached and believes the end justifies the means is high in:",
+  "options": {
+   "A": "External locus of control",
+   "B": "Machiavellianism",
+   "C": "Self-efficacy",
+   "D": "Agreeableness"
+  },
+  "answer": "B",
+  "explanation": "Machiavellianism describes a pragmatic, detached person who believes ends justify means; such people do well in loosely structured, face-to-face bargaining."
+ },
+ {
+  "id": "EHR205-047",
+  "topic": "3. Individual Behaviour Processes: The Personality System",
+  "question": "In Allport's trait theory, a single dominant trait that shapes almost all of a person's behaviour is a:",
+  "options": {
+   "A": "Cardinal trait",
+   "B": "Source trait",
+   "C": "Central trait",
+   "D": "Secondary trait"
+  },
+  "answer": "A",
+  "explanation": "Allport's cardinal trait is one dominant trait. Central traits are the main building blocks; secondary traits appear only in some situations."
+ },
+ {
+  "id": "EHR205-048",
+  "topic": "4. Self-Concept Development",
+  "question": "In Carl Rogers' theory, the three parts of the self-concept are:",
+  "options": {
+   "A": "Id, ego and superego",
+   "B": "Open, blind and hidden selves",
+   "C": "Expectancy, instrumentality and valence",
+   "D": "Self-image, self-esteem and ideal self"
+  },
+  "answer": "D",
+  "explanation": "Rogers' self-concept has self-image (how you see yourself now), self-esteem (how much you value yourself) and the ideal self (who you would like to be)."
+ },
+ {
+  "id": "EHR205-049",
+  "topic": "4. Self-Concept Development",
+  "question": "In Rogers' view, a wide gap between the ideal self and the actual self-image and experience is called:",
+  "options": {
+   "A": "Incongruence",
+   "B": "Projection",
+   "C": "Self-actualisation",
+   "D": "Congruence"
+  },
+  "answer": "A",
+  "explanation": "Incongruence is a wide gap between ideal self and actual self-image; it brings anxiety and defensiveness. Congruence (a close match) means psychological health."
+ },
+ {
+  "id": "EHR205-050",
+  "topic": "4. Self-Concept Development",
+  "question": "Cooley's 'looking-glass self' means that:",
+  "options": {
+   "A": "We see ourselves through the reactions of others, like a mirror",
+   "B": "We judge ourselves only by our own past success",
+   "C": "Personality depends on body build and physical type",
+   "D": "The self-concept is inborn and fixed from birth"
+  },
+  "answer": "A",
+  "explanation": "Cooley held that we imagine how we appear to others, imagine how they judge us, and then feel pride or shame."
+ },
+ {
+  "id": "EHR205-051",
+  "topic": "4. Self-Concept Development",
+  "question": "In George Herbert Mead's view, the social self built from the attitudes and expectations of others is the:",
+  "options": {
+   "A": "Id",
+   "B": "Ideal self",
+   "C": "'I'",
+   "D": "'Me'"
+  },
+  "answer": "D",
+  "explanation": "Mead's 'me' is the social self; the 'I' is the spontaneous self."
+ },
+ {
+  "id": "EHR205-052",
+  "topic": "4. Self-Concept Development",
+  "question": "Which of these is NOT one of Argyle's four factors in self-concept development?",
+  "options": {
+   "A": "Comparison with others",
+   "B": "Reaction of others",
+   "C": "Heredity",
+   "D": "Identification"
+  },
+  "answer": "C",
+  "explanation": "Argyle's four factors are reaction of others, comparison with others, social roles and identification. Heredity is not one of them: the self-concept is learnt through interaction, not inborn."
+ },
+ {
+  "id": "EHR205-053",
+  "topic": "4. Self-Concept Development",
+  "question": "Being made 'unit head' and taking on the expectations of that position shapes a person's self-concept through which of Argyle's factors?",
+  "options": {
+   "A": "Social roles",
+   "B": "Identification",
+   "C": "Reaction of others",
+   "D": "Comparison with others"
+  },
+  "answer": "A",
+  "explanation": "Roles such as student, manager or unit head carry expectations that shape identity; this is the social-roles factor."
+ },
+ {
+  "id": "EHR205-054",
+  "topic": "4. Self-Concept Development",
+  "question": "According to Argyris's immaturity-maturity theory, as people mature they move from:",
+  "options": {
+   "A": "Passive to active and from dependent to relatively independent",
+   "B": "A long to a short time perspective",
+   "C": "Active to passive and from independent to dependent",
+   "D": "Many ways of behaving to few"
+  },
+  "answer": "A",
+  "explanation": "Argyris saw maturing as moving from passive to active, dependent to relatively independent, few to many ways of behaving, and short to long time perspective."
+ },
+ {
+  "id": "EHR205-055",
+  "topic": "4. Self-Concept Development",
+  "question": "Argyris argued that rigid, highly formal organisations tend to:",
+  "options": {
+   "A": "Raise self-efficacy and maturity through strict control",
+   "B": "Treat adults like immature children, causing apathy or conflict",
+   "C": "Have no effect on the self-concept of workers",
+   "D": "Make workers more mature, independent and committed"
+  },
+  "answer": "B",
+  "explanation": "Close control and narrow tasks treat mature adults like children and frustrate them; job enrichment and participation support mature self-concepts."
+ },
+ {
+  "id": "EHR205-056",
+  "topic": "4. Self-Concept Development",
+  "question": "Self-efficacy, as described by Albert Bandura, is:",
+  "options": {
+   "A": "Belief that luck controls outcomes",
+   "B": "A person's overall judgement of his or her own worth",
+   "C": "Belief in one's ability to perform a specific task successfully",
+   "D": "The tendency to adjust behaviour to cues in the situation"
+  },
+  "answer": "C",
+  "explanation": "Self-efficacy is task-specific ('I can prepare this payroll'). Self-esteem is the overall judgement of one's worth."
+ },
+ {
+  "id": "EHR205-057",
+  "topic": "4. Self-Concept Development",
+  "question": "Which is the strongest source of self-efficacy?",
+  "options": {
+   "A": "One's physical and emotional state",
+   "B": "Verbal persuasion by others",
+   "C": "Watching similar others succeed",
+   "D": "Prior experience (mastery) of the task"
+  },
+  "answer": "D",
+  "explanation": "Past success at the task (mastery) is the strongest of Bandura's four sources. The others are behaviour models, persuasion by others and physical/emotional state."
+ },
+ {
+  "id": "EHR205-058",
+  "topic": "4. Self-Concept Development",
+  "question": "A sales officer gains confidence after watching a colleague with a similar background close a big deal. This source of self-efficacy is:",
+  "options": {
+   "A": "Behaviour models (vicarious experience)",
+   "B": "Persuasion by others",
+   "C": "Physical and emotional state",
+   "D": "Prior experience"
+  },
+  "answer": "A",
+  "explanation": "Seeing similar others succeed is vicarious experience, the 'behaviour models' source."
+ },
+ {
+  "id": "EHR205-059",
+  "topic": "4. Self-Concept Development",
+  "question": "High self-monitors are people who:",
+  "options": {
+   "A": "Read situations and adapt their behaviour readily",
+   "B": "Act from inner feelings and look consistent everywhere",
+   "C": "Believe luck controls their lives",
+   "D": "Cannot change their behaviour at all"
+  },
+  "answer": "A",
+  "explanation": "High self-monitors adjust to situational cues and may look inconsistent. Low self-monitors act from inner attitudes and look consistent."
+ },
+ {
+  "id": "EHR205-060",
+  "topic": "4. Self-Concept Development",
+  "question": "A five-year study of 139 MBA graduates found that high self-monitors were more likely to:",
+  "options": {
+   "A": "Be dismissed for poor performance",
+   "B": "Stay with one employer and refuse promotion",
+   "C": "Change employers, move location and win promotions",
+   "D": "Avoid moving to new locations"
+  },
+  "answer": "C",
+  "explanation": "The study found high self-monitors more likely to change employers, move location and gain promotions, including by moving to another company."
+ },
+ {
+  "id": "EHR205-061",
+  "topic": "4. Self-Concept Development",
+  "question": "A worker who says 'it is God's time' or blames others when promotion fails shows:",
+  "options": {
+   "A": "An external locus of control",
+   "B": "High self-efficacy",
+   "C": "Positive affect",
+   "D": "An internal locus of control"
+  },
+  "answer": "A",
+  "explanation": "Externals believe outcomes depend on luck, fate or powerful others. Internals believe outcomes depend on their own effort and ability."
+ },
+ {
+  "id": "EHR205-062",
+  "topic": "4. Self-Concept Development",
+  "question": "Compared with externals, people with an internal locus of control tend to:",
+  "options": {
+   "A": "Be more compliant",
+   "B": "Prefer structured, directive supervision",
+   "C": "Prefer participative management",
+   "D": "Be more anxious"
+  },
+  "answer": "C",
+  "explanation": "Internals are more motivated, less anxious and prefer participative management; externals prefer structured, directive supervision."
+ },
+ {
+  "id": "EHR205-063",
+  "topic": "4. Self-Concept Development",
+  "question": "In the Johari window, the pane that is known to others but NOT known to oneself is the:",
+  "options": {
+   "A": "Unknown pane",
+   "B": "Hidden pane",
+   "C": "Open pane",
+   "D": "Blind pane"
+  },
+  "answer": "D",
+  "explanation": "The blind pane is known to others but not to you. The hidden pane is known to you but not to others."
+ },
+ {
+  "id": "EHR205-064",
+  "topic": "4. Self-Concept Development",
+  "question": "In the Johari window, receiving feedback from others mainly shrinks the:",
+  "options": {
+   "A": "Open pane",
+   "B": "Unknown pane",
+   "C": "Hidden pane",
+   "D": "Blind pane"
+  },
+  "answer": "D",
+  "explanation": "Feedback tells you what others know about you, shrinking the blind pane. Self-disclosure shrinks the hidden pane; both enlarge the open pane."
+ },
+ {
+  "id": "EHR205-065",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Perception is the process by which a person:",
+  "options": {
+   "A": "Selects, organises and interprets sensory input to give it meaning",
+   "B": "Copies the behaviour of a role model he or she admires",
+   "C": "Stores memories of past events for later recall and use",
+   "D": "Responds automatically to every stimulus in the same way"
+  },
+  "answer": "A",
+  "explanation": "Perception means selecting, organising and interpreting sensory information. People act on what they perceive, not on what is objectively there."
+ },
+ {
+  "id": "EHR205-066",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Which of these is an INTERNAL factor in perceptual selectivity?",
+  "options": {
+   "A": "The stimulus intensity (strength)",
+   "B": "The contrast with the background",
+   "C": "The object's motion (movement)",
+   "D": "The perceiver's motives (needs)"
+  },
+  "answer": "D",
+  "explanation": "Internal factors lie in the perceiver: motives, attitudes and past experience. Intensity, size, contrast, repetition, motion and novelty are external factors in the thing perceived."
+ },
+ {
+  "id": "EHR205-067",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Using Kelley's cues: Tunde is late every day, alone, whatever the weather. His lateness is most likely to be attributed to:",
+  "options": {
+   "A": "An internal cause",
+   "B": "An external cause",
+   "C": "Bad luck",
+   "D": "Lagos traffic"
+  },
+  "answer": "A",
+  "explanation": "High consistency, low consensus and low distinctiveness point to an internal cause such as effort or attitude."
+ },
+ {
+  "id": "EHR205-068",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "In Kelley's attribution theory, high consensus (others behave the same way in that situation) points towards:",
+  "options": {
+   "A": "An internal cause",
+   "B": "The halo effect",
+   "C": "An external cause",
+   "D": "Self-serving bias"
+  },
+  "answer": "C",
+  "explanation": "If everyone behaves the same way, the situation, not the person, is the likely cause, so high consensus points to an external cause."
+ },
+ {
+  "id": "EHR205-069",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "A manager rates a neatly dressed applicant as 'intelligent' without any evidence. This perceptual error is the:",
+  "options": {
+   "A": "Projection",
+   "B": "Halo effect",
+   "C": "Self-serving bias",
+   "D": "Fundamental attribution error"
+  },
+  "answer": "B",
+  "explanation": "The halo effect occurs when one trait colours the whole judgement of a person. Projection is assuming others think and feel as we do."
+ },
+ {
+  "id": "EHR205-070",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Taking credit for success but blaming failure on outside factors is called:",
+  "options": {
+   "A": "Self-serving bias",
+   "B": "Stereotyping",
+   "C": "Fundamental attribution error",
+   "D": "Selective perception"
+  },
+  "answer": "A",
+  "explanation": "Self-serving bias attributes success internally and failure externally. The fundamental attribution error blames other people's behaviour on internal causes."
+ },
+ {
+  "id": "EHR205-071",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "In the ABC model of attitudes, the 'B' stands for:",
+  "options": {
+   "A": "Actual behaviour",
+   "B": "Behavioural intention",
+   "C": "Belief",
+   "D": "Bias"
+  },
+  "answer": "B",
+  "explanation": "ABC is Affect, Behavioural intention and Cognition. The B is the intention to act, not the behaviour itself; beliefs belong to cognition."
+ },
+ {
+  "id": "EHR205-072",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "A nurse who believes smoking kills but continues to smoke feels discomfort. This is called:",
+  "options": {
+   "A": "Negative affect",
+   "B": "Cognitive dissonance",
+   "C": "Frustration-regression",
+   "D": "Halo effect"
+  },
+  "answer": "B",
+  "explanation": "Festinger's cognitive dissonance is the discomfort felt when attitudes and behaviour clash. It is reduced by changing the attitude or behaviour, or by adding a justification."
+ },
+ {
+  "id": "EHR205-073",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Attitudes predict behaviour better when:",
+  "options": {
+   "A": "The attitude is general and measured long before the behaviour",
+   "B": "The person is a high self-monitor who adapts to others",
+   "C": "The attitude is specific and measured close in time to the behaviour",
+   "D": "Strong social constraints block the behaviour concerned"
+  },
+  "answer": "C",
+  "explanation": "Attitudes predict behaviour best when specific, relevant, measured close in time, held by a low self-monitor and not blocked by social constraints."
+ },
+ {
+  "id": "EHR205-074",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Using Vroom's expectancy theory, a worker has expectancy 0.8, instrumentality 0.5 and valence 0.9. Motivation is:",
+  "options": {
+   "A": "0.40",
+   "B": "2.2",
+   "C": "0.36",
+   "D": "0.72"
+  },
+  "answer": "C",
+  "explanation": "Motivation = E × I × V = 0.8 × 0.5 × 0.9 = 0.36. (0.40 stops after E × I; 2.2 adds the three instead of multiplying.)"
+ },
+ {
+  "id": "EHR205-075",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Under Vroom's theory, a worker has high expectancy and instrumentality but places no value at all on the reward offered (valence = 0). Motivation is:",
+  "options": {
+   "A": "Moderate",
+   "B": "Equal to expectancy",
+   "C": "High",
+   "D": "Zero"
+  },
+  "answer": "D",
+  "explanation": "Motivation = E × I × V; if any factor is 0 the product is 0, however high the others are."
+ },
+ {
+  "id": "EHR205-076",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Ada earns ₦300,000 for 40 hours and Bisi earns ₦360,000 for 40 hours. Under equity theory, Ada's outcome per hour and how she feels are:",
+  "options": {
+   "A": "₦7,500 an hour; fairly rewarded",
+   "B": "₦7,500 an hour; under-rewarded",
+   "C": "₦9,000 an hour; under-rewarded",
+   "D": "₦9,000 an hour; over-rewarded"
+  },
+  "answer": "B",
+  "explanation": "Ada: 300,000 ÷ 40 = ₦7,500 an hour; Bisi: 360,000 ÷ 40 = ₦9,000 an hour. Ada's outcome/input ratio is lower, so she feels under-rewarded."
+ },
+ {
+  "id": "EHR205-077",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "In Maslow's hierarchy, the correct order from lowest to highest is:",
+  "options": {
+   "A": "Physiological, social, safety, esteem, self-actualisation",
+   "B": "Safety, physiological, esteem, social, self-actualisation",
+   "C": "Physiological, safety, social, esteem, self-actualisation",
+   "D": "Esteem, social, safety, physiological, self-actualisation"
+  },
+  "answer": "C",
+  "explanation": "Maslow's five levels, lowest first, are physiological, safety (security), social (belonging), esteem and self-actualisation."
+ },
+ {
+  "id": "EHR205-078",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Which theory says that a person blocked at a higher need falls back on a lower one (frustration-regression)?",
+  "options": {
+   "A": "Maslow's hierarchy of needs",
+   "B": "Alderfer's ERG theory",
+   "C": "McClelland's acquired needs theory",
+   "D": "Herzberg's two-factor theory"
+  },
+  "answer": "B",
+  "explanation": "Alderfer's ERG (Existence, Relatedness, Growth) allows several needs at once and movement down through frustration-regression. Maslow's ladder moves step by step upwards."
+ },
+ {
+  "id": "EHR205-079",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "In Herzberg's two-factor theory, pay is a:",
+  "options": {
+   "A": "Hygiene factor that prevents dissatisfaction",
+   "B": "Growth need",
+   "C": "Motivator that creates satisfaction",
+   "D": "Valence"
+  },
+  "answer": "A",
+  "explanation": "Herzberg classed pay with company policy, supervision, working conditions, relations and security as hygiene factors. Motivators are achievement, recognition, the work itself, responsibility, advancement and growth."
+ },
+ {
+  "id": "EHR205-080",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Which of these is a Herzberg MOTIVATOR?",
+  "options": {
+   "A": "Job security",
+   "B": "Recognition",
+   "C": "Company policy",
+   "D": "Working conditions"
+  },
+  "answer": "B",
+  "explanation": "Recognition is a motivator. Working conditions, company policy and security are hygiene factors."
+ },
+ {
+  "id": "EHR205-081",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "A supervisor stops nagging once reports are submitted on time, and on-time submission increases. This is:",
+  "options": {
+   "A": "Extinction",
+   "B": "Punishment",
+   "C": "Negative reinforcement",
+   "D": "Positive reinforcement"
+  },
+  "answer": "C",
+  "explanation": "Removing an unpleasant consequence to increase a behaviour is negative reinforcement. Punishment decreases behaviour; it is not the same thing."
+ },
+ {
+  "id": "EHR205-082",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Giving workers more responsibility, control and planning of their own work is:",
+  "options": {
+   "A": "Job enlargement (horizontal loading)",
+   "B": "Job rotation",
+   "C": "Work simplification",
+   "D": "Job enrichment (vertical loading)"
+  },
+  "answer": "D",
+  "explanation": "Job enrichment adds vertical depth: responsibility, control and planning. Job enlargement adds more tasks at the same level."
+ },
+ {
+  "id": "EHR205-083",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Locke's goal-setting theory says performance rises most when goals are:",
+  "options": {
+   "A": "Specific, challenging but attainable, accepted and backed by feedback",
+   "B": "Vague, so that workers are simply told to 'do their best'",
+   "C": "Very easy, so that every worker succeeds without effort",
+   "D": "Set by managers alone and given without any feedback"
+  },
+  "answer": "A",
+  "explanation": "Specific, challenging but attainable goals that are accepted (helped by participation) and backed by feedback raise performance more than 'do your best'."
+ },
+ {
+  "id": "EHR205-084",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "Content theories of motivation differ from process theories because content theories ask:",
+  "options": {
+   "A": "How behaviour is reinforced",
+   "B": "What motivates people (their needs)",
+   "C": "How motivation works step by step",
+   "D": "How rewards are compared with others"
+  },
+  "answer": "B",
+  "explanation": "Content theories (Maslow, Alderfer, Herzberg, McClelland) ask what motivates. Process theories (Vroom, Adams, Locke) ask how motivation works."
+ },
+ {
+  "id": "EHR205-085",
+  "topic": "5. Perception, Attitudes and Motivation",
+  "question": "If Performance = ability × motivation, a highly able worker with zero motivation will show:",
+  "options": {
+   "A": "Performance equal to ability",
+   "B": "Average performance",
+   "C": "High performance",
+   "D": "Zero performance"
+  },
+  "answer": "D",
+  "explanation": "Because the two are multiplied, if either ability or motivation is zero, performance is zero."
+ },
+ {
+  "id": "EHR205-086",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "Transactional analysis, with its ego states of Parent, Adult and Child, was developed by:",
+  "options": {
+   "A": "Eric Berne",
+   "B": "Elton Mayo",
+   "C": "Douglas McGregor",
+   "D": "Kurt Lewin"
+  },
+  "answer": "A",
+  "explanation": "Eric Berne developed transactional analysis and popularised it in Games People Play (1964)."
+ },
+ {
+  "id": "EHR205-087",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "In transactional analysis, a transaction in which the response comes from the ego state the sender addressed, so communication continues smoothly, is:",
+  "options": {
+   "A": "Ulterior",
+   "B": "Blocked",
+   "C": "Crossed",
+   "D": "Complementary"
+  },
+  "answer": "D",
+  "explanation": "Complementary transactions continue; crossed transactions break communication down; ulterior transactions carry a hidden message."
+ },
+ {
+  "id": "EHR205-088",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "A transaction that carries a hidden psychological message beneath the surface words is:",
+  "options": {
+   "A": "Crossed",
+   "B": "Assertive",
+   "C": "Ulterior",
+   "D": "Complementary"
+  },
+  "answer": "C",
+  "explanation": "An ulterior transaction says one thing on the surface and means another underneath."
+ },
+ {
+  "id": "EHR205-089",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "In transactional analysis, a 'stroke' is:",
+  "options": {
+   "A": "A unit of recognition given to another person",
+   "B": "A crossed transaction between two ego states",
+   "C": "A life script written in early childhood",
+   "D": "A form of punishment given only by a Parent"
+  },
+  "answer": "A",
+  "explanation": "Strokes are units of recognition, positive or negative, that people need from others."
+ },
+ {
+  "id": "EHR205-090",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "The healthiest life position in transactional analysis is:",
+  "options": {
+   "A": "I'm not OK, you're not OK",
+   "B": "I'm OK, you're not OK",
+   "C": "I'm not OK, you're OK",
+   "D": "I'm OK, you're OK"
+  },
+  "answer": "D",
+  "explanation": "'I'm OK, you're OK' reflects respect for oneself and others, the basis for effective relationships."
+ },
+ {
+  "id": "EHR205-091",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "The Johari window was developed by:",
+  "options": {
+   "A": "Hackman and Oldham",
+   "B": "Eric Berne",
+   "C": "Blake and Mouton",
+   "D": "Joseph Luft and Harry Ingham"
+  },
+  "answer": "D",
+  "explanation": "Luft and Ingham's Johari window has four panes: open, blind, hidden and unknown."
+ },
+ {
+  "id": "EHR205-092",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "In the Johari window, information about you that others know but you do not is in the:",
+  "options": {
+   "A": "Open area",
+   "B": "Blind area",
+   "C": "Hidden area",
+   "D": "Unknown area"
+  },
+  "answer": "B",
+  "explanation": "The blind area shrinks when you receive feedback from others."
+ },
+ {
+  "id": "EHR205-093",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "The open area of the Johari window is enlarged mainly by:",
+  "options": {
+   "A": "Avoiding others",
+   "B": "Keeping secrets",
+   "C": "Crossed transactions",
+   "D": "Self-disclosure and feedback"
+  },
+  "answer": "D",
+  "explanation": "Disclosure reduces the hidden area and feedback reduces the blind area, so the open area grows."
+ },
+ {
+  "id": "EHR205-094",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "Stating your own needs and views honestly and directly while respecting the rights of others is the:",
+  "options": {
+   "A": "Assertive style",
+   "B": "Passive style",
+   "C": "Aggressive style",
+   "D": "Avoiding style"
+  },
+  "answer": "A",
+  "explanation": "Assertive behaviour respects both self and others. Passive behaviour gives up one's own rights; aggressive behaviour ignores others' rights."
+ },
+ {
+  "id": "EHR205-095",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "In the communication process, anything that distorts or interferes with the message is called:",
+  "options": {
+   "A": "Feedback",
+   "B": "Encoding",
+   "C": "The channel",
+   "D": "Noise"
+  },
+  "answer": "D",
+  "explanation": "The process runs sender, encoding, channel, decoding, receiver and feedback; noise can interfere at any stage."
+ },
+ {
+  "id": "EHR205-096",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "The conflict-handling style that seeks a solution fully satisfying both parties (win-win) is:",
+  "options": {
+   "A": "Collaborating",
+   "B": "Compromising",
+   "C": "Accommodating",
+   "D": "Avoiding"
+  },
+  "answer": "A",
+  "explanation": "Collaborating aims for win-win. Compromising means each side gives up part of what it wants."
+ },
+ {
+  "id": "EHR205-097",
+  "topic": "6. Interaction Styles and Interpersonal Behaviour",
+  "question": "A manager who gives in to the other party's wishes to keep the peace is using the conflict style of:",
+  "options": {
+   "A": "Competing",
+   "B": "Collaborating",
+   "C": "Accommodating",
+   "D": "Avoiding"
+  },
+  "answer": "C",
+  "explanation": "Accommodating puts the other party's concerns above one's own."
+ },
+ {
+  "id": "EHR205-098",
+  "topic": "7. Group Behaviour and Informal Structures",
+  "question": "A group is best defined as:",
+  "options": {
+   "A": "All the employees of a company, whether they interact or not",
+   "B": "Any crowd of people who happen to be in the same place",
+   "C": "Two or more interacting people who are aware of one another as a group",
+   "D": "People who share the same surname or family background"
+  },
+  "answer": "C",
+  "explanation": "Interaction, mutual awareness and a sense of being a group distinguish a group from a crowd."
+ },
+ {
+  "id": "EHR205-099",
+  "topic": "7. Group Behaviour and Informal Structures",
+  "question": "The idea of the 'primary group', a small group with close face-to-face relationships such as family, comes from:",
+  "options": {
+   "A": "Bruce Tuckman",
+   "B": "George Homans",
+   "C": "Theodore Newcomb",
+   "D": "Charles Cooley"
+  },
+  "answer": "D",
+  "explanation": "Cooley contrasted primary groups with larger, more impersonal secondary groups."
+ },
+ {
+  "id": "EHR205-100",
+  "topic": "7. Group Behaviour and Informal Structures",
+  "question": "A group whose standards a person uses to judge their own attitudes and behaviour, even if not a member, is a:",
+  "options": {
+   "A": "Reference group",
+   "B": "Command group",
+   "C": "Task group",
+   "D": "Primary group"
+  },
+  "answer": "A",
+  "explanation": "A reference group is a standard of comparison; it may or may not be a membership group."
+ },
+ {
+  "id": "EHR205-101",
+  "topic": "7. Group Behaviour and Informal Structures",
+  "question": "A manager and the subordinates who report directly to them form a:",
+  "options": {
+   "A": "Friendship group",
+   "B": "Reference group",
+   "C": "Interest group",
+   "D": "Command group"
+  },
+  "answer": "D",
+  "explanation": "Command and task groups are formal groups; interest and friendship groups are informal."
+ },
+ {
+  "id": "EHR205-102",
+  "topic": "7. Group Behaviour and Informal Structures",
+  "question": "Homans' theory explains group formation through:",
+  "options": {
+   "A": "Activities, interactions and sentiments",
+   "B": "Forming, storming and norming",
+   "C": "Status and power",
+   "D": "Rewards and punishment only"
+  },
+  "answer": "A",
+  "explanation": "The more people share activities, the more they interact, and the more positive sentiments they develop."
+ },
+ {
+  "id": "EHR205-103",
+  "topic": "7. Group Behaviour and Informal Structures",
+  "question": "The theory that people form groups simply because they are physically close to one another is the:",
+  "options": {
+   "A": "Balance theory",
+   "B": "Propinquity theory",
+   "C": "Exchange theory",
+   "D": "Path-goal theory"
+  },
+  "answer": "B",
+  "explanation": "Propinquity means nearness. Newcomb's balance theory is about similar attitudes; exchange theory is about rewards and costs."
+ },
+ {
+  "id": "EHR205-104",
+  "topic": "7. Group Behaviour and Informal Structures",
+  "question": "In Tuckman's model, the stage marked by conflict over roles and leadership is:",
+  "options": {
+   "A": "Performing",
+   "B": "Storming",
+   "C": "Norming",
+   "D": "Forming"
+  },
+  "answer": "B",
+  "explanation": "Storming is the stage of conflict over roles, leadership and goals. The full sequence is forming, storming, norming, performing, plus adjourning when the group disbands."
+ },
+ {
+  "id": "EHR205-105",
+  "topic": "7. Group Behaviour and Informal Structures",
+  "question": "Which combination is most likely to produce the lowest productivity?",
+  "options": {
+   "A": "High cohesiveness with low performance norms",
+   "B": "Low cohesiveness with high performance norms",
+   "C": "High cohesiveness with high performance norms",
+   "D": "Moderate cohesiveness with high norms"
+  },
+  "answer": "A",
+  "explanation": "High cohesiveness with low performance norms gives the lowest output: a close-knit group that agrees to do little holds output down firmly. High cohesion with high norms gives the highest output; low cohesion gives moderate output."
+ },
+ {
+  "id": "EHR205-106",
+  "topic": "7. Group Behaviour and Informal Structures",
+  "question": "When a highly cohesive group values agreement so much that it stops considering alternatives critically, this is:",
+  "options": {
+   "A": "Role ambiguity",
+   "B": "Groupthink",
+   "C": "Synergy",
+   "D": "Social loafing"
+  },
+  "answer": "B",
+  "explanation": "Groupthink leads to poor decisions because doubts are suppressed."
+ },
+ {
+  "id": "EHR205-107",
+  "topic": "7. Group Behaviour and Informal Structures",
+  "question": "A member who puts in less effort when working in a group than when working alone shows:",
+  "options": {
+   "A": "Groupthink",
+   "B": "Role conflict",
+   "C": "Esprit de corps",
+   "D": "Social loafing"
+  },
+  "answer": "D",
+  "explanation": "Social loafing happens especially when individual effort cannot be identified."
+ },
+ {
+  "id": "EHR205-108",
+  "topic": "7. Group Behaviour and Informal Structures",
+  "question": "The informal channel through which information spreads in an organisation is called the:",
+  "options": {
+   "A": "Grapevine",
+   "B": "Formal channel",
+   "C": "Chain of command",
+   "D": "Span of control"
+  },
+  "answer": "A",
+  "explanation": "The grapevine is fast and often partly accurate, but it can spread rumours."
+ },
+ {
+  "id": "EHR205-109",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "Group norms are best described as:",
+  "options": {
+   "A": "Rules made by trade unions only and binding on members",
+   "B": "Unwritten rules of behaviour that members are expected to follow",
+   "C": "The company's written policies and staff handbook rules",
+   "D": "Formal job descriptions issued by the HR department"
+  },
+  "answer": "B",
+  "explanation": "Norms govern both work and play and are enforced through approval or sanctions from the group."
+ },
+ {
+  "id": "EHR205-110",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "In the Bank Wiring Room study, a worker who produced far more than the group's agreed output was called a:",
+  "options": {
+   "A": "Chiseler",
+   "B": "Rate-buster",
+   "C": "Squealer",
+   "D": "Free rider"
+  },
+  "answer": "B",
+  "explanation": "The group's norms: don't be a rate-buster (too much work), a chiseler (too little), a squealer (tell the supervisor), or officious."
+ },
+ {
+  "id": "EHR205-111",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "In the Bank Wiring Room study, a 'chiseler' was a worker who:",
+  "options": {
+   "A": "Acted bossy",
+   "B": "Produced too much",
+   "C": "Produced too little",
+   "D": "Reported colleagues to the supervisor"
+  },
+  "answer": "C",
+  "explanation": "Turning out too little work broke the group's norm as much as turning out too much."
+ },
+ {
+  "id": "EHR205-112",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "Donald Roy's study 'Banana Time' showed that informal play at work:",
+  "options": {
+   "A": "Always reduces productivity and output",
+   "B": "Is banned by the group's own norms",
+   "C": "Relieves monotony and builds group cohesion",
+   "D": "Only happens among managers, not workers"
+  },
+  "answer": "C",
+  "explanation": "Ritual breaks and jokes made repetitive work bearable and held the group together."
+ },
+ {
+  "id": "EHR205-113",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "When two or more people expect conflicting things from the same role-holder, this is:",
+  "options": {
+   "A": "Person-role conflict",
+   "B": "Inter-sender role conflict",
+   "C": "Intra-sender role conflict",
+   "D": "Role ambiguity"
+  },
+  "answer": "B",
+  "explanation": "Inter-sender role conflict arises when two or more people send the role-holder incompatible demands. Intra-sender conflict comes from one person's contradictory demands; person-role conflict is between the role and one's own values."
+ },
+ {
+  "id": "EHR205-114",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "A worker asked by the job to do something against their personal values experiences:",
+  "options": {
+   "A": "Person-role conflict",
+   "B": "Role ambiguity",
+   "C": "Inter-sender conflict",
+   "D": "Inter-role conflict"
+  },
+  "answer": "A",
+  "explanation": "Person-role conflict occurs when the role's demands clash with the person's own values (e.g. an auditor told to overlook a fraud). Inter-role conflict is between two roles a person holds, e.g. worker and parent."
+ },
+ {
+  "id": "EHR205-115",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "Uncertainty about what one's job requires is called:",
+  "options": {
+   "A": "Role conflict",
+   "B": "Role overload",
+   "C": "Status incongruence",
+   "D": "Role ambiguity"
+  },
+  "answer": "D",
+  "explanation": "Role ambiguity may be about the task or about how others will react (emotional)."
+ },
+ {
+  "id": "EHR205-116",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "Having to choose between two attractive options, such as two good job offers, is an example of:",
+  "options": {
+   "A": "Approach-approach conflict",
+   "B": "Approach-avoidance conflict",
+   "C": "Inter-sender conflict",
+   "D": "Avoidance-avoidance conflict"
+  },
+  "answer": "A",
+  "explanation": "Avoidance-avoidance is a choice between two unpleasant options; approach-avoidance is one option with both good and bad sides."
+ },
+ {
+  "id": "EHR205-117",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "Status congruence exists when:",
+  "options": {
+   "A": "Everyone in the group has exactly the same status",
+   "B": "All of a person's status indicators match one another",
+   "C": "A person has no status symbols of any kind at work",
+   "D": "Status is only formal and given by job title"
+  },
+  "answer": "B",
+  "explanation": "Status congruence means a person's rewards, symbols and other status indicators match their status. Incongruence, e.g. a junior with a bigger office than their boss, causes tension."
+ },
+ {
+  "id": "EHR205-118",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "Power that comes from a person's specialised knowledge or skill is:",
+  "options": {
+   "A": "Referent power",
+   "B": "Expert power",
+   "C": "Coercive power",
+   "D": "Legitimate power"
+  },
+  "answer": "B",
+  "explanation": "Expert power comes from knowledge or skill others need, e.g. the only engineer who can fix the generator. French and Raven's bases are coercive, reward, legitimate, expert and referent."
+ },
+ {
+  "id": "EHR205-119",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "Power based on others' admiration of and identification with a person is:",
+  "options": {
+   "A": "Expert power",
+   "B": "Referent power",
+   "C": "Reward power",
+   "D": "Legitimate power"
+  },
+  "answer": "B",
+  "explanation": "Referent power rests on admiration and the wish to be like the person (personal attraction and charisma). Expert power rests on knowledge; reward and legitimate power come from the position."
+ },
+ {
+  "id": "EHR205-120",
+  "topic": "8. Norms, Roles, Status, Rewards and Power",
+  "question": "Weber's three types of authority are:",
+  "options": {
+   "A": "Traditional, charismatic and rational-legal",
+   "B": "Line, staff and functional authority",
+   "C": "Coercive, reward and expert authority",
+   "D": "Formal, informal and referent authority"
+  },
+  "answer": "A",
+  "explanation": "Weber's types are traditional (custom and heredity), charismatic (exceptional personal qualities) and rational-legal (rules and office), the basis of bureaucracy. Coercive, reward and expert are French and Raven's bases of power."
+ },
+ {
+  "id": "EHR205-121",
+  "topic": "9. Leadership",
+  "question": "Leadership is best defined as:",
+  "options": {
+   "A": "Influencing people to work willingly towards goals",
+   "B": "Holding a high position in the hierarchy",
+   "C": "Punishing poor performers to enforce rules",
+   "D": "Making all decisions alone without consulting"
+  },
+  "answer": "A",
+  "explanation": "Leadership is influencing people so that they willingly work towards a goal. Power is only the capacity to influence; authority is legitimate power from a position, so holding a high post is not the same as leading."
+ },
+ {
+  "id": "EHR205-122",
+  "topic": "9. Leadership",
+  "question": "The view that leaders are born with special qualities is the:",
+  "options": {
+   "A": "Situational theory",
+   "B": "Contingency theory",
+   "C": "Trait theory",
+   "D": "Path-goal theory"
+  },
+  "answer": "C",
+  "explanation": "Reviews by Stogdill (1948) and Mann (1959) weakened trait theory because no consistent set of traits predicted leadership."
+ },
+ {
+  "id": "EHR205-123",
+  "topic": "9. Leadership",
+  "question": "Lewin, Lippitt and White (1939) identified three leadership styles:",
+  "options": {
+   "A": "Telling, selling and delegating",
+   "B": "Transactional, transformational and servant",
+   "C": "Directive, supportive and participative",
+   "D": "Autocratic, democratic and laissez-faire"
+  },
+  "answer": "D",
+  "explanation": "Their boys' club studies compared autocratic (leader decides alone), democratic (members involved) and laissez-faire (little direction) leadership."
+ },
+ {
+  "id": "EHR205-124",
+  "topic": "9. Leadership",
+  "question": "The Ohio State studies identified two dimensions of leader behaviour:",
+  "options": {
+   "A": "Concern for people and concern for production",
+   "B": "Task and element functions",
+   "C": "Initiating structure and consideration",
+   "D": "Production-centred and employee-centred"
+  },
+  "answer": "C",
+  "explanation": "The Ohio State studies named initiating structure (defining tasks and standards) and consideration (concern for followers). The Michigan studies used production-centred and employee-centred; Blake and Mouton used concern for production and people."
+ },
+ {
+  "id": "EHR205-125",
+  "topic": "9. Leadership",
+  "question": "On the Blake and Mouton managerial grid, the style they recommend is:",
+  "options": {
+   "A": "5,5 middle of the road",
+   "B": "9,1 task management",
+   "C": "9,9 team management",
+   "D": "1,9 country club"
+  },
+  "answer": "C",
+  "explanation": "Blake and Mouton recommend 9,9 team management, high on both concern for production and concern for people. 1,9 country club, 9,1 task and 5,5 middle of the road are weaker on one or both."
+ },
+ {
+  "id": "EHR205-126",
+  "topic": "9. Leadership",
+  "question": "On the managerial grid, a 1,9 leader shows:",
+  "options": {
+   "A": "Low concern for production and high concern for people",
+   "B": "High concern for both",
+   "C": "High concern for production and low concern for people",
+   "D": "Low concern for both"
+  },
+  "answer": "A",
+  "explanation": "Scores are written (production, people); 1,9 is country club management."
+ },
+ {
+  "id": "EHR205-127",
+  "topic": "9. Leadership",
+  "question": "Fiedler's contingency model measures leadership style using the:",
+  "options": {
+   "A": "Johari window (four panes of self)",
+   "B": "Least Preferred Co-worker (LPC) scale",
+   "C": "Managerial grid (concern for people)",
+   "D": "Readiness of followers (maturity level)"
+  },
+  "answer": "B",
+  "explanation": "Fiedler measures style with the Least Preferred Co-worker (LPC) scale: a high LPC score shows a relationship-oriented leader, a low score a task-oriented one. He treats style as fixed, so the situation or the leader should be changed, not the style."
+ },
+ {
+  "id": "EHR205-128",
+  "topic": "9. Leadership",
+  "question": "House's path-goal theory (1971) names four leader behaviours:",
+  "options": {
+   "A": "Coercive, reward, expert and referent",
+   "B": "Directive, supportive, participative and achievement-oriented",
+   "C": "Telling, selling, participating and delegating",
+   "D": "Autocratic, democratic, laissez-faire and bureaucratic"
+  },
+  "answer": "B",
+  "explanation": "House's four behaviours are directive, supportive, participative and achievement-oriented. The leader clears the path to followers' goals; the theory builds on expectancy theory."
+ },
+ {
+  "id": "EHR205-129",
+  "topic": "9. Leadership",
+  "question": "Under Hersey and Blanchard's model, a willing but unskilled follower is best led with the style of:",
+  "options": {
+   "A": "Selling",
+   "B": "Participating",
+   "C": "Delegating",
+   "D": "Telling"
+  },
+  "answer": "A",
+  "explanation": "Selling means explaining decisions and coaching. Style should change with follower readiness."
+ },
+ {
+  "id": "EHR205-130",
+  "topic": "9. Leadership",
+  "question": "Burns (1978) contrasted transactional leadership, based on exchange, with:",
+  "options": {
+   "A": "Transformational leadership, based on vision and inspiration",
+   "B": "Trait leadership, based on inborn qualities",
+   "C": "Laissez-faire leadership, based on non-interference",
+   "D": "Autocratic leadership, based on command"
+  },
+  "answer": "A",
+  "explanation": "Transformational leaders raise followers' motivation towards a shared vision."
+ },
+ {
+  "id": "EHR205-131",
+  "topic": "10. Task Distribution and Performance Appraisal",
+  "question": "Woodward distinguished task functions from element functions. Element functions are:",
+  "options": {
+   "A": "The core activities of the business, like production",
+   "B": "Support activities such as personnel and quality control",
+   "C": "Only production activities on the factory floor",
+   "D": "Activities done by customers and suppliers outside"
+  },
+  "answer": "B",
+  "explanation": "Element functions support the core work, e.g. personnel, planning and quality control. Task functions are the core activities: developing, producing, marketing and financing the product."
+ },
+ {
+  "id": "EHR205-132",
+  "topic": "10. Task Distribution and Performance Appraisal",
+  "question": "A narrow span of control usually produces:",
+  "options": {
+   "A": "A flat structure with few levels",
+   "B": "Matrix reporting",
+   "C": "A tall structure with many levels",
+   "D": "No hierarchy"
+  },
+  "answer": "C",
+  "explanation": "Each manager supervises few people, so more levels are needed."
+ },
+ {
+  "id": "EHR205-133",
+  "topic": "10. Task Distribution and Performance Appraisal",
+  "question": "Which statement about delegation is correct?",
+  "options": {
+   "A": "Both pass completely to the subordinate",
+   "B": "Authority can be delegated, but accountability cannot",
+   "C": "Accountability can be delegated, but authority cannot",
+   "D": "Neither can be delegated"
+  },
+  "answer": "B",
+  "explanation": "The manager remains answerable for results even after passing authority down."
+ },
+ {
+  "id": "EHR205-134",
+  "topic": "10. Task Distribution and Performance Appraisal",
+  "question": "A relationship in which a specialist only advises managers in the chain of command is a:",
+  "options": {
+   "A": "Lateral relationship",
+   "B": "Functional relationship",
+   "C": "Staff relationship",
+   "D": "Line relationship"
+  },
+  "answer": "C",
+  "explanation": "A staff relationship gives advice and support to line managers without the right to command. Line is direct command; functional gives a specialist the right to set rules in its field; lateral links people at the same level."
+ },
+ {
+  "id": "EHR205-135",
+  "topic": "10. Task Distribution and Performance Appraisal",
+  "question": "Adding more tasks at the same level of responsibility to a job is:",
+  "options": {
+   "A": "Job enlargement",
+   "B": "Delegation",
+   "C": "Job enrichment",
+   "D": "Job rotation"
+  },
+  "answer": "A",
+  "explanation": "Enlargement is horizontal loading; enrichment is vertical loading."
+ },
+ {
+  "id": "EHR205-136",
+  "topic": "10. Task Distribution and Performance Appraisal",
+  "question": "An appraisal method is reliable if it:",
+  "options": {
+   "A": "Is cheap and quick to administer",
+   "B": "Is done once a year by the manager",
+   "C": "Gives consistent results when repeated",
+   "D": "Measures the right thing for the job"
+  },
+  "answer": "C",
+  "explanation": "Validity means measuring the right thing; reliability means consistency."
+ },
+ {
+  "id": "EHR205-137",
+  "topic": "10. Task Distribution and Performance Appraisal",
+  "question": "A rater who lets one good trait colour the rating of every other trait commits the:",
+  "options": {
+   "A": "Recency error",
+   "B": "Central tendency error",
+   "C": "Halo error",
+   "D": "Strictness error"
+  },
+  "answer": "C",
+  "explanation": "The halo effect is when one good trait colours the ratings of all other traits upwards. The horns effect is the same error with a bad trait; recency judges only the last few weeks."
+ },
+ {
+  "id": "EHR205-138",
+  "topic": "10. Task Distribution and Performance Appraisal",
+  "question": "Rating everyone as average to avoid extremes is the:",
+  "options": {
+   "A": "Halo error",
+   "B": "Central tendency error",
+   "C": "Similar-to-me error",
+   "D": "Leniency error"
+  },
+  "answer": "B",
+  "explanation": "Central tendency is rating everyone around the middle to avoid extremes. Leniency rates everyone too high; strictness too low."
+ },
+ {
+  "id": "EHR205-139",
+  "topic": "10. Task Distribution and Performance Appraisal",
+  "question": "Using the paired comparison method for 6 employees, how many pairs must the rater compare?",
+  "options": {
+   "A": "36",
+   "B": "12",
+   "C": "15",
+   "D": "30"
+  },
+  "answer": "C",
+  "explanation": "Pairs = n(n − 1) ÷ 2 = 6 × 5 ÷ 2 = 15."
+ },
+ {
+  "id": "EHR205-140",
+  "topic": "10. Task Distribution and Performance Appraisal",
+  "question": "An appraisal scale whose points are anchored by concrete descriptions of job behaviour is:",
+  "options": {
+   "A": "MBO",
+   "B": "BARS",
+   "C": "Forced distribution",
+   "D": "Ranking"
+  },
+  "answer": "B",
+  "explanation": "BARS is built from critical incidents. MBO judges results against jointly set goals."
+ },
+ {
+  "id": "EHR205-141",
+  "topic": "10. Task Distribution and Performance Appraisal",
+  "question": "Ratings collected from supervisor, peers, subordinates, customers and the employee themself make up:",
+  "options": {
+   "A": "The critical incident method",
+   "B": "Forced distribution",
+   "C": "360-degree feedback",
+   "D": "A graphic rating scale"
+  },
+  "answer": "C",
+  "explanation": "Ratings from many sources (supervisor, peers, subordinates, customers and self) make up 360-degree feedback. It gives a rounded picture and is mainly used for development."
+ },
+ {
+  "id": "EHR205-142",
+  "topic": "11. Organisational Performance and Success",
+  "question": "If Performance = Ability × Motivation, a worker with high ability but no motivation will perform:",
+  "options": {
+   "A": "At an average level",
+   "B": "At the level of their ability",
+   "C": "At a high level",
+   "D": "At zero"
+  },
+  "answer": "D",
+  "explanation": "Because the two are multiplied, a zero in either gives zero performance."
+ },
+ {
+  "id": "EHR205-143",
+  "topic": "11. Organisational Performance and Success",
+  "question": "A department lost 120 working days to absence out of 2,400 scheduled working days. The absenteeism rate is:",
+  "options": {
+   "A": "20%",
+   "B": "5%",
+   "C": "12%",
+   "D": "2%"
+  },
+  "answer": "B",
+  "explanation": "Absenteeism rate = days lost ÷ days scheduled × 100 = 120 ÷ 2,400 × 100 = 5%."
+ },
+ {
+  "id": "EHR205-144",
+  "topic": "11. Organisational Performance and Success",
+  "question": "A firm had 140 staff at the start of the year and 160 at the end, and 18 people left. The labour turnover rate is:",
+  "options": {
+   "A": "12.86%",
+   "B": "11.25%",
+   "C": "18%",
+   "D": "12%"
+  },
+  "answer": "D",
+  "explanation": "Average staff = (140 + 160) ÷ 2 = 150. Turnover = 18 ÷ 150 × 100 = 12%."
+ },
+ {
+  "id": "EHR205-145",
+  "topic": "11. Organisational Performance and Success",
+  "question": "Organisational citizenship behaviour (OCB), described by Organ (1988), refers to:",
+  "options": {
+   "A": "Paying taxes and levies as a good citizen",
+   "B": "Following the job description exactly as written",
+   "C": "Voluntary helpful behaviour beyond formal job requirements",
+   "D": "Union membership and attending union meetings"
+  },
+  "answer": "C",
+  "explanation": "OCB is voluntary helpful behaviour beyond the formal job description, such as staying to brief the next shift. Its dimensions are altruism, courtesy, sportsmanship, conscientiousness and civic virtue."
+ },
+ {
+  "id": "EHR205-146",
+  "topic": "11. Organisational Performance and Success",
+  "question": "Tolerating minor inconveniences at work without complaining is the OCB dimension of:",
+  "options": {
+   "A": "Sportsmanship",
+   "B": "Courtesy",
+   "C": "Altruism",
+   "D": "Civic virtue"
+  },
+  "answer": "A",
+  "explanation": "Sportsmanship is tolerating minor problems and inconveniences without complaining. Altruism is helping colleagues; courtesy is consulting others before acting; civic virtue is taking part responsibly in the organisation's life."
+ },
+ {
+  "id": "EHR205-147",
+  "topic": "11. Organisational Performance and Success",
+  "question": "A goal that two rival groups can only achieve by working together is a:",
+  "options": {
+   "A": "Operative goal",
+   "B": "Short-term goal",
+   "C": "Personal goal",
+   "D": "Super-ordinate goal"
+  },
+  "answer": "D",
+  "explanation": "Super-ordinate goals are used to reduce conflict between groups."
+ },
+ {
+  "id": "EHR205-148",
+  "topic": "11. Organisational Performance and Success",
+  "question": "Conflict that improves decisions and performance is described as:",
+  "options": {
+   "A": "Functional conflict",
+   "B": "Personal conflict",
+   "C": "Dysfunctional conflict",
+   "D": "Role conflict"
+  },
+  "answer": "A",
+  "explanation": "Functional (constructive) conflict brings new ideas and better decisions. Dysfunctional conflict harms performance through hostility and wasted effort."
+ },
+ {
+  "id": "EHR205-149",
+  "topic": "11. Organisational Performance and Success",
+  "question": "Kurt Lewin's three-step model of change is:",
+  "options": {
+   "A": "Forming, storming, norming",
+   "B": "Unfreeze, move (change), refreeze",
+   "C": "Plan, do, check",
+   "D": "Telling, selling, delegating"
+  },
+  "answer": "B",
+  "explanation": "Lewin's steps are unfreeze (let go of the old way), move or change (adopt the new one) and refreeze (make it stick). Forming, storming, norming is Tuckman's group model."
+ },
+ {
+  "id": "EHR205-150",
+  "topic": "11. Organisational Performance and Success",
+  "question": "Kotter and Schlesinger's methods of dealing with resistance to change include:",
+  "options": {
+   "A": "Education, participation, facilitation, negotiation, co-optation and coercion",
+   "B": "Unfreezing, moving and refreezing the organisation's attitudes and behaviour",
+   "C": "Directive, supportive, participative and achievement-oriented leadership",
+   "D": "Forming, storming, norming, performing and adjourning stages of groups"
+  },
+  "answer": "A",
+  "explanation": "Kotter and Schlesinger (1979) list six methods: education and communication, participation, facilitation and support, negotiation, manipulation and co-optation, and coercion. Managers choose among them depending on the cause of resistance."
+ },
+ {
+  "id": "EHR205-151",
+  "topic": "11. Organisational Performance and Success",
+  "question": "Which of these is a socially acceptable behaviour that supports organisational performance?",
+  "options": {
+   "A": "Social loafing",
+   "B": "Sabotage",
+   "C": "Absenteeism",
+   "D": "Punctuality"
+  },
+  "answer": "D",
+  "explanation": "Punctuality and regular attendance support performance. Other acceptable behaviours include discipline, respect for authority, esprit de corps, integrity and positive attitudes; absenteeism, sabotage and social loafing harm performance."
+ }
+]

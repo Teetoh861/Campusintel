@@ -16,6 +16,12 @@ const SOURCE_DIR = path.join(BANK_DIR, 'source')
 const IDENTITY_MAP = path.join(BANK_DIR, 'identity-map.csv')
 /** Provenance marker for every revision, review and publication the bank migrations write; never an Auth account. */
 const BANK_ACTOR = '00000000-0000-4000-8000-000000000043'
+/** The marker of a bank that replaces an earlier import on the same course (imports.cjs `replaces`), so the history
+ *  tells the two apart; never an Auth account. */
+const REPLACEMENT_ACTOR = '00000000-0000-4000-8000-000000000047'
+/** The marker of a bank that revises an earlier import's questions in place (imports.cjs `revises`), and of the guide
+ *  notes it relinks; never an Auth account. */
+const REVISION_ACTOR = '00000000-0000-4000-8000-000000000048'
 const SOURCE_KEY = /^[a-zA-Z0-9][a-zA-Z0-9._:-]*$/
 const LETTERS = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']
 
@@ -74,9 +80,48 @@ function convertQuestion(question, label) {
   }
 }
 
-/** Every committed bank, checked byte for byte against MANIFEST.csv before any of it is read. */
+/** The length check (owner, 28 Nov 2026): a correct option noticeably longer than every wrong one, at least 30% and 8
+ *  characters longer than the longest of them, gives the answer away by its length. Counted in characters, as written. */
+const LENGTH_CHECK = { ratio: 1.3, characters: 8 }
+function givesAnswerAwayByLength(payload) {
+  const length = text => Array.from(text).length
+  const right = length(payload.options[payload.correctOption])
+  const wrong = Math.max(...payload.options.filter((_, index) => index !== payload.correctOption).map(length))
+  return right >= LENGTH_CHECK.ratio * wrong && right - wrong >= LENGTH_CHECK.characters
+}
+
+/** A bank in the owner's Ready Materials format (batch 2, 28 Nov 2026): a list of questions, each {id, topic, question,
+ *  options {A, B, C, D}, answer, explanation}, its topics written "N. Name". It becomes the document the other banks
+ *  are: the course is the MANIFEST.csv row's, a question's number is its place in the list, the option letters are
+ *  written in lower case, and a topic's number, which must be its place among the topics, is left out of its name
+ *  (owner, 28 Nov 2026: the topic list numbers its topics itself). No text is changed. */
+function readyMaterialsBank(questions, row) {
+  assert.ok(Array.isArray(questions), `${row.file}: a list of questions`)
+  const names = []
+  return { course: row.course, title: null, count: questions.length, questions: questions.map((question, index) => {
+    const label = `${row.course} ${question?.id}`
+    assert.ok(question && typeof question === 'object', `${label}: a question`)
+    assert.deepEqual(Object.keys(question).sort(), ['answer', 'explanation', 'id', 'options', 'question', 'topic'],
+      `${label}: the fields of a question`)
+    assert.ok(question.options && typeof question.options === 'object' && !Array.isArray(question.options), `${label}: options`)
+    const letters = Object.keys(question.options)
+    assert.deepEqual(letters, LETTERS.slice(0, letters.length).map(letter => letter.toUpperCase()),
+      `${label}: options must be lettered A, B, C... in order`)
+    assert.ok(letters.includes(question.answer), `${label}: the answer letter must be one of the options`)
+    const topic = typeof question.topic === 'string' ? /^([1-9]\d*)\. (\S.*)$/.exec(question.topic) : null
+    assert.ok(topic, `${label}: the topic must be written "N. Name"`)
+    if (!names.includes(topic[2])) names.push(topic[2])
+    assert.equal(Number(topic[1]), names.indexOf(topic[2]) + 1, `${label}: topic ${topic[1]} must be topic ${names.indexOf(topic[2]) + 1}`)
+    return { number: index + 1, id: question.id, topic: topic[2], question: question.question,
+      options: Object.fromEntries(letters.map(letter => [letter.toLowerCase(), question.options[letter]])),
+      answer: question.answer.toLowerCase(), explanation: question.explanation }
+  }) }
+}
+
+/** Every committed bank, checked byte for byte against MANIFEST.csv before any of it is read, by its file. */
 function loadBanks(sourceDir = SOURCE_DIR) {
-  const manifest = readCsv(path.join(sourceDir, 'MANIFEST.csv')).filter(row => row.file.endsWith('_Platform.json'))
+  const manifest = readCsv(path.join(sourceDir, 'MANIFEST.csv')).filter(row => row.file.endsWith('.json'))
+  assert.ok(manifest.every(row => /_(Platform|Question_Bank)\.json$/.test(row.file)), 'a bank file is a platform document or a question bank')
   const committed = []
   for (const entry of fs.readdirSync(sourceDir, { recursive: true })) {
     if (String(entry).endsWith('.json')) committed.push(String(entry).split(path.sep).join('/'))
@@ -88,9 +133,11 @@ function loadBanks(sourceDir = SOURCE_DIR) {
     assert.equal(bytes.length, Number(row.bytes), `${row.file}: size differs from MANIFEST.csv`)
     assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'), row.sha256,
       `${row.file}: SHA-256 differs from MANIFEST.csv`)
-    const bank = JSON.parse(bytes.toString('utf8'))
+    const source = JSON.parse(bytes.toString('utf8'))
+    const bank = row.file.endsWith('_Question_Bank.json') ? readyMaterialsBank(source, row) : source
     assert.equal(bank.course, row.course, `${row.file}: course`)
-    assert.ok(!banks.has(bank.course), `duplicate bank ${bank.course}`)
+    assert.ok(![...banks.values()].some(other => other.code === bank.course && other.batch === row.batch),
+      `duplicate bank ${bank.course} in ${row.batch}`)
     assert.equal(bank.questions.length, Number(row.questions), `${row.file}: question count`)
     assert.equal(bank.count, bank.questions.length, `${row.file}: declared count`)
     const ids = new Set()
@@ -106,9 +153,18 @@ function loadBanks(sourceDir = SOURCE_DIR) {
       return { id: question.id, sourceKey, payload: convertQuestion(question, label) }
     })
     assert.equal(topics.length, Number(row.topics), `${row.file}: topic count`)
-    banks.set(bank.course, { code: bank.course, title: bank.title, file: row.file, questions, topics })
+    banks.set(row.file, { code: bank.course, title: bank.title, file: row.file, batch: row.batch, questions, topics,
+      // Its topics were numbered in the source, so they line up with the guide's topics by number and name.
+      numbered: row.file.endsWith('_Question_Bank.json') })
   }
   return banks
+}
+
+/** The committed bank of a course, from the batch an import names; a course with one bank needs no batch. */
+function bankFor(banks, code, batch) {
+  const matches = [...banks.values()].filter(bank => bank.code === code && (batch === undefined || bank.batch === batch))
+  assert.ok(matches.length <= 1, `${code}: more than one committed bank, so its import must name its batch`)
+  return matches[0]
 }
 
 /** The committed audit identity map: published question to bank question, for matched and changed questions. */
@@ -134,12 +190,19 @@ function slugFor(title) {
   return words.map(word => ({ i: '1', ii: '2', iii: '3' })[word] ?? word).join('-')
 }
 
-/** A new course's registry identity, catalogue link, applicability and practice settings, from the owner's list. */
-function newCourseShell(entry, manifest) {
+/** A new course's registry identity, catalogue link, applicability and practice settings, from the owner's list. A
+ *  course whose title another course's address already has gets its code after it (`slugSuffix`: FIN-CM101, ACS213);
+ *  `earlier` are the imports before it. A course with no units on the list has none. */
+function newCourseShell(entry, manifest, earlier = []) {
   const official = OFFICIAL_COURSES[entry.code]
   assert.ok(official, `${entry.code}: not on the owner's official list`)
-  assert.equal(entry.contentKey, slugFor(official.title), `${entry.code}: slug must follow the repository pattern`)
-  assert.ok(!manifest.courses.some(row => row.contentKey === entry.contentKey || row.slug === entry.contentKey),
+  const plain = slugFor(official.title)
+  assert.equal(entry.contentKey, entry.slugSuffix ? `${plain}-${entry.slugSuffix}` : plain,
+    `${entry.code}: slug must follow the repository pattern`)
+  assert.ok(entry.slugSuffix === undefined || (entry.slugSuffix === entry.code.toLowerCase()
+    && [...manifest.courses, ...earlier].some(row => (row.slug ?? row.contentKey) === plain)),
+    `${entry.code}: only a title another course's address has takes the code after it`)
+  assert.ok(![...manifest.courses, ...earlier].some(row => row.contentKey === entry.contentKey || row.slug === entry.contentKey),
     `${entry.code}: slug already used`)
   assert.ok([30, 40].includes(EXAM_MINUTES[entry.code]), `${entry.code}: exam minutes`)
   return { courseId: uuidV5(`course:${entry.contentKey}`), slug: entry.contentKey,
@@ -152,12 +215,28 @@ function newCourseShell(entry, manifest) {
 
 /** A copy (imports.cjs): another course's whole bank, published on the copy's own course after the owner content rule
  *  withdrew that course's own questions, so nothing is published there before it and nothing is kept or retired. Each
- *  question keeps its source key, the bank question it is, and gets item and question ids of the course it is on. */
-function planCopy(entry, manifest, banks) {
+ *  question keeps its source key, the bank question it is, and gets item and question ids of the course it is on. A copy
+ *  with `newCourse` (ACS213) is on a course its migration creates, as a new course's bank is. */
+function planCopy(entry, manifest, banks, earlier = []) {
   const { OWNER_RULE_MIGRATION, PRACTICE_RETIRED } = require('./owner-rule.cjs')
-  const bank = banks.get(entry.copyOf)
+  const bank = bankFor(banks, entry.copyOf)
   assert.ok(bank, `${entry.code}: no committed bank for ${entry.copyOf}`)
-  assert.ok(!banks.has(entry.code) && !entry.newCourse, `${entry.code}: a copy has no bank or new course of its own`)
+  if (entry.newCourse) {
+    assert.ok(!bankFor(banks, entry.code) && entry.migration > OWNER_RULE_MIGRATION, `${entry.code}: a copy on a new course`)
+    const created = newCourseShell(entry, manifest, earlier)
+    assert.equal(created.shell.titles.length === 1 && created.shell.titles[0], entry.catalogueTitle, `${entry.code}: catalogue title`)
+    const add = bank.questions.map(question => {
+      const name = `${created.courseId}|cbt_question|${question.sourceKey}`
+      return { itemId: uuidV5(name), questionId: uuidV5(`question:${name}`), sourceKey: question.sourceKey,
+        payload: question.payload }
+    })
+    const counts = { published: 0, kept: 0, retired: 0, added: add.length, bank: bank.questions.length }
+    assert.deepEqual(counts, entry.expected, `${entry.code}: counts differ from ${entry.copyOf}'s bank`)
+    return { ...entry, courseId: created.courseId, slug: created.slug, actor: BANK_ACTOR,
+      functionName: `official_bank_${entry.code.toLowerCase().replaceAll('-', '_')}`, bank, audited: [], keep: [], retire: [],
+      add, counts, title: null, changed: 0, shell: created.shell, course: created.course, withdrawn: 0 }
+  }
+  assert.ok(!bankFor(banks, entry.code) && !entry.newCourse, `${entry.code}: a copy has no bank or new course of its own`)
   const course = manifest.courses.find(row => row.contentKey === entry.contentKey)
   assert.ok(course, `${entry.code}: unknown repository course ${entry.contentKey}`)
   assert.ok(entry.migration > OWNER_RULE_MIGRATION && PRACTICE_RETIRED.includes(entry.contentKey),
@@ -169,22 +248,106 @@ function planCopy(entry, manifest, banks) {
   })
   const counts = { published: 0, kept: 0, retired: 0, added: add.length, bank: bank.questions.length }
   assert.deepEqual(counts, entry.expected, `${entry.code}: counts differ from ${entry.copyOf}'s bank`)
-  return { ...entry, courseId: course.courseId, slug: course.slug,
+  return { ...entry, courseId: course.courseId, slug: course.slug, actor: BANK_ACTOR,
     functionName: `official_bank_${entry.code.toLowerCase().replaceAll('-', '_')}`, bank, audited: [], keep: [], retire: [],
     add, counts, title: null, changed: 0, shell: null, course: null,
     // The course's own questions, withdrawn by the owner content rule and kept: the copy leaves them as they are.
     withdrawn: manifest.items.filter(item => item.courseId === course.courseId && item.kind === 'cbt_question').length }
 }
 
-/** One course's import: the audited published set, what is kept (and revised), retired and added. */
-function planImport(entry, manifest, banks, identity) {
-  if (entry.copyOf) return planCopy(entry, manifest, banks)
-  const bank = banks.get(entry.code)
+/** A replacement (imports.cjs `replaces`): the owner's new bank for a course whose earlier import it names, which must be
+ *  the course's last. Every question that import publishes is retired through the publish history (unpublished, never
+ *  deleted) and the new bank is published; nothing is kept (owner, 28 Nov 2026: not both). It has an actor and a function
+ *  of its own, so its history and its rollback stay apart from the import it replaces. `earlier` are the imports before it. */
+function planReplacement(entry, manifest, banks, earlier) {
+  const bank = bankFor(banks, entry.code, entry.batch)
+  assert.ok(bank, `${entry.code}: no committed bank in ${entry.batch}`)
+  assert.ok(!entry.newCourse, `${entry.code}: a replacement is on a course that already has an import`)
+  const previous = earlier.filter(plan => plan.contentKey === entry.contentKey).at(-1)
+  assert.ok(previous && previous.migration === entry.replaces && previous.code === entry.code && previous.bank.file !== bank.file,
+    `${entry.code}: replaces ${entry.replaces}, the last import on its course, with another bank`)
+  const replaced = publishedCbt(previous)
+  assert.ok(replaced.every(record => record.revision === 1), `${entry.code}: every question it retires is published at revision one`)
+  const add = bank.questions.map(question => {
+    const name = `${previous.courseId}|cbt_question|${question.sourceKey}`
+    return { itemId: uuidV5(name), questionId: uuidV5(`question:${name}`), sourceKey: question.sourceKey, payload: question.payload }
+  })
+  const counts = { published: replaced.length, kept: 0, retired: replaced.length, added: add.length, bank: bank.questions.length }
+  assert.deepEqual(counts, entry.expected, `${entry.code}: counts differ from the banks`)
+  assert.match(entry.migration, /^\d{14}_official_bank_[a-z0-9_]+\.sql$/)
+  return { ...entry, courseId: previous.courseId, slug: previous.slug, actor: REPLACEMENT_ACTOR,
+    functionName: entry.migration.slice(15, -4), bank, audited: replaced.map(record => ({ itemId: record.itemId })), keep: [],
+    retire: replaced.map(record => record.itemId), add, counts, title: null, changed: 0, shell: null, course: null }
+}
+
+/** A revision (imports.cjs `revises`): the owner's new file of a bank an import published, whose questions keep their
+ *  ids (owner, 28 Nov 2026). Every question of that import stays the item it published, which must be the course's last
+ *  import; one whose payload changed (reordered or reworded options, a new explanation, a topic the entry's `topics`
+ *  renames, a question text the entry's `prompts` lists) gets a revision two, approved and published, and the rest stay at
+ *  revision one. A question with a new id is added. Nothing is retired, so past attempts, bookmarks and reports stay
+ *  attached. It has an actor and a function of its own, so its history and its rollback stay apart from the import it
+ *  revises. `earlier` are the imports before it. */
+function planRevision(entry, manifest, banks, earlier) {
+  const bank = bankFor(banks, entry.code, entry.batch)
+  assert.ok(bank, `${entry.code}: no committed bank in ${entry.batch}`)
+  assert.ok(!entry.newCourse && !entry.replaces, `${entry.code}: a revision is on a course that already has an import`)
+  const previous = earlier.filter(plan => plan.contentKey === entry.contentKey).at(-1)
+  assert.ok(previous && previous.migration === entry.revises && previous.code === entry.code && previous.bank.file !== bank.file,
+    `${entry.code}: revises ${entry.revises}, the last import on its course, with another file of the bank`)
+  const live = publishedCbt(previous)
+  assert.ok(live.every(record => record.revision === 1), `${entry.code}: every question it revises is published at revision one`)
+  const bySourceKey = new Map(live.map(record => [record.sourceKey, record]))
+  // Every question it publishes stays, in the same order; a new one may come anywhere.
+  assert.deepEqual(bank.questions.map(question => question.sourceKey).filter(key => bySourceKey.has(key)),
+    live.map(record => record.sourceKey), `${entry.code}: every question it revises, in the same order`)
+  const topics = entry.topics ?? {}
+  const prompts = entry.prompts ?? []
+  const explanations = []
+  const keep = [], add = []
+  for (const question of bank.questions) {
+    const record = bySourceKey.get(question.sourceKey)
+    const label = `${entry.code} ${question.id}`
+    if (!record) {
+      const name = `${previous.courseId}|cbt_question|${question.sourceKey}`
+      add.push({ itemId: uuidV5(name), questionId: uuidV5(`question:${name}`), sourceKey: question.sourceKey, payload: question.payload })
+      continue
+    }
+    assert.equal(question.payload.prompt === record.payload.prompt, !prompts.includes(question.id),
+      `${label}: the question is unchanged, or is one the entry's prompts list`)
+    assert.equal(question.payload.options.length, record.payload.options.length, `${label}: as many options`)
+    assert.equal(question.payload.section, topics[record.payload.section] ?? record.payload.section, `${label}: its topic`)
+    if (question.payload.explanation !== record.payload.explanation) explanations.push(question.id)
+    const revise = !jsonEqual(record.payload, question.payload)
+    keep.push({ itemId: record.itemId, questionId: record.questionId, sourceKey: record.sourceKey, bankId: question.id,
+      revise, revision: revise ? 2 : 1, payload: question.payload })
+  }
+  const changed = keep.filter(row => row.revise).length
+  const counts = { published: live.length, kept: keep.length, revised: changed, retired: 0, added: add.length,
+    bank: bank.questions.length }
+  assert.deepEqual(counts, entry.expected, `${entry.code}: counts differ from the banks`)
+  assert.match(entry.migration, /^\d{14}_official_bank_[a-z0-9_]+_revision\.sql$/)
+  return { ...entry, courseId: previous.courseId, slug: previous.slug, actor: REVISION_ACTOR, keptActor: previous.actor,
+    functionName: entry.migration.slice(15, -4), bank, audited: live.map(record => ({ itemId: record.itemId })), keep,
+    retire: [], add, counts, title: null, changed, explanations, shell: null, course: null }
+}
+
+/** One course's import: the audited published set, what is kept (and revised), retired and added. `earlier` are the
+ *  imports before it, which a replacement and a revision read. */
+function planImport(entry, manifest, banks, identity, earlier = []) {
+  if (entry.copyOf) return planCopy(entry, manifest, banks, earlier)
+  if (entry.replaces) return planReplacement(entry, manifest, banks, earlier)
+  if (entry.revises) return planRevision(entry, manifest, banks, earlier)
+  const { OWNER_RULE_MIGRATION, PRACTICE_RETIRED } = require('./owner-rule.cjs')
+  const bank = bankFor(banks, entry.code, entry.batch)
   assert.ok(bank, `${entry.code}: no committed bank`)
-  const created = entry.newCourse ? newCourseShell(entry, manifest) : null
+  const created = entry.newCourse ? newCourseShell(entry, manifest, earlier) : null
   const course = created ?? manifest.courses.find(row => row.contentKey === entry.contentKey)
   assert.ok(course, `${entry.code}: unknown repository course ${entry.contentKey}`)
-  const published = manifest.items.filter(item => item.courseId === course.courseId && item.kind === 'cbt_question')
+  // After the owner content rule, a course whose own questions it withdrew publishes none (LAG-BUA221 on
+  // consumer-behaviour): the bank is published beside them, and they stay withdrawn.
+  const onWithdrawn = !created && entry.migration > OWNER_RULE_MIGRATION && PRACTICE_RETIRED.includes(entry.contentKey)
+  const published = onWithdrawn ? []
+    : manifest.items.filter(item => item.courseId === course.courseId && item.kind === 'cbt_question')
   const bySourceKey = new Map(published.map(item => [item.sourceKey, item]))
   const byBankId = new Map(bank.questions.map(question => [question.id, question]))
   const used = new Set()
@@ -217,9 +380,9 @@ function planImport(entry, manifest, banks, identity) {
   const official = OFFICIAL_COURSES[entry.code]
   const title = official?.catalogue ? { catalogue: official.catalogue, bank: textField(official.title, 240, `${entry.code} title`) }
     : null
-  return { ...entry, courseId: course.courseId, slug: course.slug, functionName, bank, audited: published,
+  return { ...entry, courseId: course.courseId, slug: course.slug, actor: BANK_ACTOR, functionName, bank, audited: published,
     keep, retire, add, counts, title, changed: keep.filter(row => row.revise).length,
-    shell: created?.shell ?? null, course: created?.course ?? null }
+    shell: created?.shell ?? null, course: created?.course ?? null, ...(onWithdrawn ? { onWithdrawn } : {}) }
 }
 
 // Migrations every bank must follow, whatever they contain: the seed and its corrections.
@@ -234,14 +397,36 @@ function writesCbtQuestions(sql) {
 }
 
 /** Every configured import, checked for identity collisions with the seed and with each other. `plans` are the imports
- *  the owner content rule was written against; `copies` publish a bank of `plans` again on another course after it. */
+ *  the owner content rule was written against; `copies` publish a bank of `plans` again on another course after it;
+ *  `later` are the imports after the copies (Ready Materials batch 2): new courses, and replacements of a course's
+ *  earlier import. */
 function buildImports(manifest) {
+  const { OWNER_RULE_MIGRATION } = require('./owner-rule.cjs')
   const banks = loadBanks()
   const identity = loadIdentityMap()
-  const all = IMPORTS.map(entry => planImport(entry, manifest, banks, identity))
+  const all = []
+  for (const entry of IMPORTS) all.push(planImport(entry, manifest, banks, identity, all))
   const migrations = new Set(all.map(plan => plan.migration))
-  assert.equal(migrations.size, all.length, 'one migration per course')
-  assert.equal(new Set(all.map(plan => plan.courseId)).size, all.length, 'one import per course')
+  assert.equal(migrations.size, all.length, 'one migration per import')
+  // One import per course, but for a replacement or a revision of the course's last import (planReplacement and
+  // planRevision check which).
+  const firsts = all.filter(plan => !plan.replaces && !plan.revises)
+  assert.equal(new Set(firsts.map(plan => plan.courseId)).size, firsts.length, 'one import per course')
+  assert.equal(new Set(all.map(plan => plan.functionName)).size, all.length, 'one function per import')
+  // Every question an import adds has a source key no other item on its course has.
+  const sourceKeys = new Set(manifest.items.map(item => `${item.courseId}|${item.sourceKey}`))
+  for (const plan of all) {
+    for (const row of plan.add) {
+      const key = `${plan.courseId}|${row.sourceKey}`
+      assert.ok(!sourceKeys.has(key), `${plan.code} ${row.sourceKey}: a source key already on its course`)
+      sourceKeys.add(key)
+    }
+  }
+  // Every question a course has ever had, published or not: the seed's and each import's, which nothing deletes.
+  for (const plan of all) {
+    plan.courseItems = manifest.items.filter(item => item.courseId === plan.courseId && item.kind === 'cbt_question').length
+      + all.filter(other => other.courseId === plan.courseId).reduce((sum, other) => sum + other.add.length, 0)
+  }
   // The banks reconcile each course's CBT questions against everything before them: the seed, its corrections and any
   // other migration that writes CBT questions must sort before every bank, and no migration after the first bank may
   // write a CBT question. Migrations that write other content (overviews, notes, theory) may follow the banks.
@@ -267,16 +452,21 @@ function buildImports(manifest) {
       questionIds.add(row.questionId)
     }
   }
-  const plans = all.filter(plan => !plan.copyOf)
-  const copies = all.filter(plan => plan.copyOf)
-  for (const copy of copies) {
+  const plans = all.filter(plan => !plan.copyOf && plan.migration < OWNER_RULE_MIGRATION)
+  // The copies on courses the owner content rule emptied; a copy on a course of its own (ACS213) is a later import.
+  const copies = all.filter(plan => plan.copyOf && !plan.shell)
+  const later = all.filter(plan => (!plan.copyOf || plan.shell) && plan.migration > OWNER_RULE_MIGRATION)
+  assert.ok(copies.every(copy => copy.migration > OWNER_RULE_MIGRATION) && later.every(plan => copies.every(copy =>
+    plan.migration > copy.migration)), 'the copies follow the owner content rule, and the later imports follow the copies')
+  assert.ok(plans.every(plan => !plan.replaces && !plan.revises), 'a replacement or a revision follows the owner content rule')
+  for (const copy of all.filter(plan => plan.copyOf)) {
     // A copy is its source's published bank exactly: every question, in the same order, under the same source key.
     const source = plans.find(plan => plan.code === copy.copyOf)
     assert.ok(source && source.courseId !== copy.courseId, `${copy.code}: ${copy.copyOf} is an import on another course`)
     assert.deepEqual(copy.add.map(row => [row.sourceKey, row.payload]),
       publishedCbt(source).map(record => [record.sourceKey, record.payload]), `${copy.code}: not ${copy.copyOf}'s bank`)
   }
-  return { banks, plans, copies }
+  return { banks, plans, copies, later }
 }
 
 function jsonLiteral(value, tag) {
@@ -311,12 +501,84 @@ function bankRowStatements(functionName, rows) {
   return statements.join('\n')
 }
 
+const WORDS = ['zero', 'one', 'two', 'three', 'four', 'five']
+
+/** The study guide imports' state as the owner content rule last defined it, with a guide item whose current revision one
+ *  of `actors` wrote (a later layer's revision its rollback left in the history, while the item is approved at revision
+ *  one again) taken as history, not someone's edit. Only that condition changes. */
+function studyGuideStateWithLater(actors) {
+  const { studyGuideStateSql } = require('./owner-rule.cjs')
+  const from = 'v_item.current_revision <> 1 or v_item.approved_revision is distinct from 1 or'
+  const authors = actors.length === 1 ? `= '${actors[0]}'` : `in (${actors.map(actor => `'${actor}'`).join(', ')})`
+  const to = `(v_item.current_revision <> 1 and not exists (select 1 from public.managed_content_revisions g
+         where g.item_id = v_item.id and g.revision = v_item.current_revision and g.authored_by ${authors}))
+       or v_item.approved_revision is distinct from 1 or`
+  const state = studyGuideStateSql()
+  assert.equal(state.split(from).length, 2, `study_guide_state: "${from}" once`)
+  return state.replace(from, to)
+}
+
+/** Where the guide notes a relink moves stand (plan.relink, generate.cjs): from its base revision (`from`, one unless an
+ *  earlier relink published another) to the next. With `laterActors`, a later import's revision of these notes that its
+ *  rollback left in the history is taken as history too, so the function is defined again (`create`). */
+function relinkNotesSql(plan, { create = 'create function', laterActors = [] } = {}) {
+  const fn = `private.${plan.functionName}`
+  const base = plan.relink.from ?? 1, next = base + 1
+  const later = laterActors.length > 0
+  const authors = laterActors.length === 1 ? `= '${laterActors[0]}'` : `in (${laterActors.map(actor => `'${actor}'`).join(', ')})`
+  return `-- Where the study guide notes this import relinks stand: 'before' (each is the guide's note, approved and published at
+-- revision ${WORDS[base]}, the text this import read), 'after' (each publishes this import's revision ${WORDS[next]}: revision ${WORDS[base]} with its
+-- practice buttons on the new bank's topics) or 'other'. Revision ${WORDS[next]} left in the history by a rollback is not an edit${
+  later ? `,\n-- nor is a later import's revision of the notes that its own rollback left there` : ''}.
+${create} ${fn}_notes(p_bank jsonb) returns text
+language sql stable security invoker set search_path = '' as $relink$
+  select case
+    when bool_and(coalesce(n.base and n.published = ${base} and n.approved = ${base} and (n.current = ${base} or (n.current = ${next} and n.relinked)${
+      later ? `\n        or (n.current > ${next} and n.relinked and n.later)` : ''}), false))
+      then 'before'
+    when bool_and(coalesce(n.base and n.published = ${next} and n.approved = ${next} and ${
+      later ? `(n.current = ${next} or (n.current > ${next} and n.later))` : `n.current = ${next}`} and n.relinked, false)) then 'after'
+    else 'other' end
+  from (select i.published_revision published, i.approved_revision approved, i.current_revision current,
+      i.id is not null and r1.item_id is not null base,
+      r2.authored_by = (p_bank->>'actor')::uuid and r2.payload = r1.payload || jsonb_build_object('practice', e.value->'practice') relinked${
+      later ? `,\n      exists (select 1 from public.managed_content_revisions c where c.item_id = i.id and c.revision = i.current_revision\n        and c.authored_by ${authors}) later` : ''}
+    from jsonb_array_elements(p_bank->'relink') e
+    left join public.managed_content_items i on i.id = (e.value->>'itemId')::uuid and i.course_id = (p_bank->>'courseId')::uuid
+      and i.kind = 'note' and i.created_by = (p_bank->>'guideActor')::uuid
+    left join public.managed_content_revisions r1 on r1.item_id = i.id and r1.revision = ${base} and md5(r1.payload::text) = e.value->>'md5'
+    left join public.managed_content_revisions r2 on r2.item_id = i.id and r2.revision = ${next}) n
+$relink$;
+`
+}
+
+/** A relink's functions (plan.relink, generate.cjs): where the guide notes it relinks stand; an earlier relink of the same
+ *  notes (relink.earlier) defined again, so this import's rolled-back revision is history to it; and the study guide
+ *  imports' state with every relink's rolled-back revision taken as history (relink.actors). */
+function relinkFunctionsSql(plan) {
+  const { earlier, actors } = plan.relink
+  return `${relinkNotesSql(plan)}
+${earlier ? `-- The earlier relink of these notes (${earlier.migration}), defined again so that this import's revision ${
+  WORDS[(plan.relink.from ?? 1) + 1]} of a note,
+-- which a rollback of this import leaves in the history, is not taken for an edit. Nothing else in it changes.
+${relinkNotesSql(earlier, { create: 'create or replace function', laterActors: [plan.actor] })}
+` : ''}-- The study guide imports' state, as ${require('./owner-rule.cjs').OWNER_RULE_MIGRATION} last defined it, with a revision ${
+  earlier ? `of these notes that a\n-- relink's rollback left in the history (${actors.length} relinks) taken as history, not someone's edit.`
+    : `two of these notes\n-- that a rollback left in the history taken as history, not someone's edit.`}
+${studyGuideStateWithLater(actors ?? [plan.actor])}`
+}
+
 /** The generated forward migration for one course. */
 function migrationSql(plan, seedActor) {
+  const relink = plan.relink ?? null
+  const base = relink?.from ?? 1, next = base + 1
   const data = {
-    code: plan.code, courseId: plan.courseId, seedActor, actor: BANK_ACTOR, bankCount: plan.counts.bank,
+    code: plan.code, courseId: plan.courseId, seedActor, actor: plan.actor, bankCount: plan.counts.bank,
+    ...(plan.keptActor ? { keptActor: plan.keptActor } : {}),
     ...(plan.title ? { title: plan.title } : {}),
     ...(plan.shell ? { shell: plan.shell } : {}),
+    ...(relink ? { guideActor: relink.guideActor,
+      relink: relink.notes.map(note => ({ itemId: note.itemId, md5: note.md5, practice: note.practice })) } : {}),
     audited: plan.audited.map(item => item.itemId),
     keep: plan.keep.map(row => ({ itemId: row.itemId, revise: row.revise, payload: row.payload })),
     retire: plan.retire,
@@ -334,39 +596,51 @@ function migrationSql(plan, seedActor) {
   plan.copyOf ? `, as ${plan.code}'s copy` : ''}
 -- (scripts/managed-content/official-banks/${path.posix.join('source', plan.bank.file)}). Do not edit by hand.
 ${plan.copyOf ? `-- ${plan.code} is ${plan.copyOf} under another code: correct that source file, never this copy alone.
+` : ''}${plan.replaces ? `-- It replaces the bank ${plan.replaces} published: none of those questions is kept (owner, 28 Nov 2026).
+` : ''}${plan.revises ? `-- It revises the questions ${plan.revises} published, in place: each keeps its item and question id, and one
+-- whose text changed gets a revision two (owner, 28 Nov 2026).
+` : ''}${plan.onWithdrawn ? `-- ${plan.slug}'s own questions, which the owner content rule withdrew, stay withdrawn: this bank is published beside them.
 ` : ''}-- ${plan.counts.published} published before: ${plan.counts.kept} kept (${plan.changed} with a new revision), ${plan.counts.retired} retired
 -- (unpublished, never deleted); ${plan.counts.added} added; ${plan.counts.bank} published after.
 -- ${fn}('apply') runs in one statement, so it applies everything or nothing. It refuses unless the course's published
 -- questions are exactly the audited set, does nothing when they are already the bank set, and checks the final count.
 -- ${fn}('rollback') republishes the audited set through the same publish history; nothing is deleted.
-
+${relink ? `-- It also relinks the course's ${relink.notes.length} study guide notes (${relink.guide}): each publishes revision ${WORDS[next]}, its revision ${WORDS[base]}
+-- with its practice buttons on the new bank's topics, and a rollback publishes revision ${WORDS[base]} again, so the bank and the
+-- buttons change together.
+` : ''}
 -- The bank's source, one list element per row, kept for ${fn} in private.official_bank_rows
 -- (created by ${ROWS_MIGRATION}). Written in small statements: the migration runner takes far
 -- longer over one very long statement.
 ${bankRowStatements(plan.functionName, rows)}
 
-create function ${fn}(p_action text)
+${relink ? `${relinkFunctionsSql(plan)}
+` : ''}create function ${fn}(p_action text)
 returns text language plpgsql security invoker set search_path = '' as $official_bank$
 declare
   -- The bank as one document, rebuilt from its rows; refused before anything is read or written if a row is missing.
   v_bank jsonb := private.official_bank_source('${plan.functionName}', '${plan.code}');
   v_course uuid := (v_bank->>'courseId')::uuid;
   v_actor uuid := (v_bank->>'actor')::uuid;
-  v_seed_actor uuid := (v_bank->>'seedActor')::uuid;
+${plan.keptActor ? `  -- The questions it revises were created by the import it revises.
+  v_seed_actor uuid := (v_bank->>'keptActor')::uuid;` : `  v_seed_actor uuid := (v_bank->>'seedActor')::uuid;`}
   v_audited jsonb;
   v_final jsonb;
   v_live jsonb;
   v_row jsonb;
   v_id uuid;
   v_item public.managed_content_items%rowtype;
-${plan.shell ? '  v_catalogue uuid;\n' : ''}begin
+${plan.shell ? '  v_catalogue uuid;\n' : ''}${relink ? '  v_note jsonb;\n  v_payload jsonb;\n  v_notes text;\n' : ''}begin
   if p_action is null or p_action not in ('apply', 'rollback') then
     raise exception 'Official bank %: unknown action %', v_bank->>'code', p_action;
   end if;
   -- Every CBT question of the course, locked in one order before anything is read or written.
   perform 1 from public.managed_content_items
     where course_id = v_course and kind = 'cbt_question' order by id for update;
-${plan.shell ? `  -- A new course, once: its repository identity and the link from its catalogue course, which must already apply at the
+${relink ? `  -- And the guide notes it relinks.
+  perform 1 from public.managed_content_items
+    where id in (select (value->>'itemId')::uuid from jsonb_array_elements(v_bank->'relink')) order by id for update;
+` : ''}${plan.shell ? `  -- A new course, once: its repository identity and the link from its catalogue course, which must already apply at the
   -- official level and semesters. A rerun finds them in place; anything else is refused.
   if p_action = 'apply' then
     insert into public.courses (id, content_key, is_shared)
@@ -411,15 +685,19 @@ ${plan.shell ? `  -- A new course, once: its repository identity and the link fr
     into v_final from jsonb_array_elements(v_bank->'keep') k;
   select coalesce(jsonb_object_agg(id::text, published_revision), '{}') into v_live from public.managed_content_items
     where course_id = v_course and kind = 'cbt_question' and published_revision is not null;
-
+${relink ? `  v_notes := ${fn}_notes(v_bank);
+` : ''}
   if p_action = 'apply' then
-    if v_live = v_final then
+    if v_live = v_final${relink ? " and v_notes = 'after'" : ''} then
       return 'unchanged';
     end if;
     if v_live <> v_audited then
       raise exception 'Official bank %: the published questions are not the audited set', v_bank->>'code';
     end if;
-
+${relink ? `    if v_notes <> 'before' then
+      raise exception 'Official bank %: the study guide notes are not the ones this import relinks', v_bank->>'code';
+    end if;
+` : ''}
     -- Kept questions keep their item and question id; a different bank payload becomes the next revision.
     for v_row in select value from jsonb_array_elements(v_bank->'keep') where (value->>'revise')::boolean loop
       select * into v_item from public.managed_content_items where id = (v_row->>'itemId')::uuid;
@@ -493,22 +771,52 @@ ${plan.shell ? `  -- A new course, once: its repository identity and the link fr
       insert into public.managed_content_publications (item_id, lock_version, action, revision, parent_revision, acted_by)
         values ((v_row->>'itemId')::uuid, 3, 'publish', 1, null, v_actor);
     end loop;
-
+${relink ? `
+    -- The guide notes: revision ${WORDS[next]} is revision ${WORDS[base]} with its practice buttons on the new bank's topics, written once and
+    -- found in the history after a rollback; it is approved and published as the bank's questions are.
+    for v_note in select value from jsonb_array_elements(v_bank->'relink') loop
+      select * into v_item from public.managed_content_items where id = (v_note->>'itemId')::uuid;
+      if v_item.current_revision = ${base} then
+        select r.payload || jsonb_build_object('practice', v_note->'practice') into v_payload
+          from public.managed_content_revisions r where r.item_id = v_item.id and r.revision = ${base};
+        perform private.assert_managed_payload('note', v_payload);
+        insert into public.managed_content_revisions (item_id, revision, payload, authored_by)
+          values (v_item.id, ${next}, v_payload, v_actor);
+        update public.managed_content_items set current_revision = ${next}, lock_version = lock_version + 1,
+          updated_at = now() where id = v_item.id returning * into v_item;
+      end if;
+      insert into public.managed_content_reviews (item_id, revision, parent_revision, decision, reviewed_by, lock_version)
+        values (v_item.id, ${next}, null, 'approved', v_actor, v_item.lock_version + 1);
+      update public.managed_content_items set approved_revision = ${next}, lock_version = lock_version + 1,
+        updated_at = now() where id = v_item.id returning * into v_item;
+      insert into public.managed_content_publications (item_id, lock_version, action, revision, parent_revision,
+          previous_revision, previous_parent_revision, acted_by)
+        values (v_item.id, v_item.lock_version + 1, 'publish', ${next}, null, v_item.published_revision, null, v_actor);
+      update public.managed_content_items set published_revision = ${next}, lock_version = lock_version + 1,
+        updated_at = now() where id = v_item.id;
+    end loop;
+` : ''}
     select coalesce(jsonb_object_agg(id::text, published_revision), '{}') into v_live from public.managed_content_items
       where course_id = v_course and kind = 'cbt_question' and published_revision is not null;
     if v_live <> v_final or (select count(*) from jsonb_object_keys(v_live)) <> (v_bank->>'bankCount')::integer then
       raise exception 'Official bank %: the final published count is not the bank count', v_bank->>'code';
     end if;
-    return 'applied';
+${relink ? `    if ${fn}_notes(v_bank) <> 'after' then
+      raise exception 'Official bank %: the study guide notes did not reach their revision two', v_bank->>'code';
+    end if;
+` : ''}    return 'applied';
   end if;
 
   -- Rollback: publication is a pointer, so the audited set is republished through the same history.
-  if v_live = v_audited then
+  if v_live = v_audited${relink ? " and v_notes = 'before'" : ''} then
     return 'unchanged';
   end if;
   if v_live <> v_final then
     raise exception 'Official bank %: the published questions are not the imported set', v_bank->>'code';
-  end if;
+  end if;${relink ? `
+  if v_notes <> 'after' then
+    raise exception 'Official bank %: the study guide notes are not the ones this import published', v_bank->>'code';
+  end if;` : ''}
   for v_row in select value from jsonb_array_elements(v_bank->'keep') where (value->>'revise')::boolean loop
     select * into v_item from public.managed_content_items where id = (v_row->>'itemId')::uuid;
     insert into public.managed_content_reviews (item_id, revision, parent_revision, decision, reviewed_by, lock_version)
@@ -536,16 +844,30 @@ ${plan.shell ? `  -- A new course, once: its repository identity and the link fr
     update public.managed_content_items set published_revision = null, lock_version = lock_version + 1,
       updated_at = now() where id = v_item.id;
   end loop;
-  select coalesce(jsonb_object_agg(id::text, published_revision), '{}') into v_live from public.managed_content_items
+${relink ? `  -- The guide notes publish revision ${WORDS[base]} again; their revision ${WORDS[next]} stays in the history.
+  for v_note in select value from jsonb_array_elements(v_bank->'relink') loop
+    select * into v_item from public.managed_content_items where id = (v_note->>'itemId')::uuid;
+    insert into public.managed_content_reviews (item_id, revision, parent_revision, decision, reviewed_by, lock_version)
+      values (v_item.id, ${base}, null, 'approved', v_actor, v_item.lock_version + 1);
+    insert into public.managed_content_publications (item_id, lock_version, action, revision, parent_revision,
+        previous_revision, previous_parent_revision, acted_by)
+      values (v_item.id, v_item.lock_version + 2, 'publish', ${base}, null, v_item.published_revision, null, v_actor);
+    update public.managed_content_items set approved_revision = ${base}, published_revision = ${base},
+      lock_version = lock_version + 2, updated_at = now() where id = v_item.id;
+  end loop;
+` : ''}  select coalesce(jsonb_object_agg(id::text, published_revision), '{}') into v_live from public.managed_content_items
     where course_id = v_course and kind = 'cbt_question' and published_revision is not null;
   if v_live <> v_audited then
     raise exception 'Official bank %: rollback did not restore the audited set', v_bank->>'code';
   end if;
-  return 'rolled-back';
+${relink ? `  if ${fn}_notes(v_bank) <> 'before' then
+    raise exception 'Official bank %: rollback did not restore the study guide notes', v_bank->>'code';
+  end if;
+` : ''}  return 'rolled-back';
 end;
 $official_bank$;
 
-revoke all on function ${fn}(text) from public, anon, authenticated, service_role;
+revoke all on function ${fn}(text)${relink ? `, ${fn}_notes(jsonb), ${relink.earlier ? `private.${relink.earlier.functionName}_notes(jsonb), ` : ''}private.study_guide_state(jsonb)` : ''} from public, anon, authenticated, service_role;
 select ${fn}('apply');
 `
 }
@@ -576,12 +898,20 @@ function behaviourTestSql(plans) {
   const rows = '(select row(count(*), (select count(*) from public.managed_content_revisions),' +
     ' (select count(*) from public.managed_content_reviews), (select count(*) from public.managed_content_publications))::text' +
     ' from public.managed_content_items)'
-  for (const plan of plans) {
+  // A course with a replacement is tested from its last import back: each import is tested in the state the migrations
+  // leave it in, then rolled back so the import it replaced stands as it did.
+  const order = plans.filter(plan => !plan.replaces && !plan.revises)
+    .flatMap(first => plans.filter(plan => plan.courseId === first.courseId).reverse())
+  assert.equal(order.length, plans.length, 'every import is tested once')
+  for (const plan of order) {
     const fn = `private.${plan.functionName}`
     const audited = Object.fromEntries(plan.audited.map(item => [item.itemId, 1]))
     const final = Object.fromEntries([...plan.keep.map(row => [row.itemId, row.revision]),
       ...plan.add.map(row => [row.itemId, 1])])
-    const last = plan.add.at(-1)
+    // The question the failed apply trips on: the last one it adds, or for a revision the last one it revises.
+    const last = plan.add.at(-1) ?? plan.keep.filter(row => row.revise).at(-1)
+    const conflict = plan.add.length ? { revision: 1, message: 'is not the same migration-owned question' }
+      : { revision: 2, message: 'has another revision two' }
     const label = text => sqlText(`${plan.code}: ${text}`)
     if (plan.shell) {
       const official = `(select id from public.institutional_courses where course_code = '${plan.code}')`
@@ -611,9 +941,48 @@ function behaviourTestSql(plans) {
         `  where (institutional_course_id, department_id, academic_level_id, academic_period_id) not in`,
         `    (select institutional_course_id, department_id, academic_level_id, academic_period_id from public.course_applicability);`)
     }
-    // A copy's course also keeps its own questions, which the owner content rule withdrew before the copy.
-    const total = plan.counts.published + plan.counts.added + (plan.withdrawn ?? 0)
-    lines.push(`-- ${plan.code} (${plan.contentKey})${plan.copyOf ? `, a copy of ${plan.copyOf}` : ''}`,
+    // Every question the course has ever had: its seeded ones (a copy's course keeps them, withdrawn by the owner content
+    // rule) and each import's, since nothing is deleted.
+    const total = plan.courseItems
+    // A relink (generate.cjs): the course's study guide notes, which this import publishes at the revision after their
+    // base revision (one, or the revision an earlier relink published).
+    const relink = plan.relink ?? null
+    const base = relink?.from ?? 1, next = base + 1
+    const notes = relink ? `array[${relink.notes.map(note => `'${note.itemId}'`).join(', ')}]::uuid[]` : null
+    const noteCount = condition => `(select count(*)::int from public.managed_content_items where id = any (${notes}) and ${condition})`
+    // A later import that relinks some of the same notes (ENT211's revision after its replacement) is rolled back before
+    // this one is tested, and a rollback keeps its revision as history: those notes' current revision is the later one.
+    const laterRevision = new Map()
+    for (const other of plans) {
+      if (!relink || other.courseId !== plan.courseId || other.migration <= plan.migration || !other.relink) continue
+      for (const note of other.relink.notes) {
+        laterRevision.set(note.itemId, Math.max(laterRevision.get(note.itemId) ?? 0, (other.relink.from ?? 1) + 1))
+      }
+    }
+    const current = revision => {
+      const moved = (relink?.notes ?? []).filter(note => laterRevision.has(note.itemId))
+      if (moved.length === 0) return `current_revision = ${revision}`
+      const cases = [...Map.groupBy(moved, note => laterRevision.get(note.itemId))].map(([value, list]) =>
+        `when id = any (array[${list.map(note => `'${note.itemId}'`).join(', ')}]::uuid[]) then ${value}`)
+      return `current_revision = case ${cases.join(' ')} else ${revision} end`
+    }
+    const published = revision => `published_revision = ${revision} and approved_revision = ${revision} and ${current(next)}`
+    const buttons = `(select jsonb_agg(r.payload->'practice' order by i.position) from public.managed_content_items i
+  join public.managed_content_revisions r on r.item_id = i.id and r.revision = i.published_revision where i.id = any (${notes}))`
+    const relinked = text => relink ? [
+      `select is(${noteCount(published(next))}, ${relink.notes.length},`,
+      `  ${label(`${text}: its ${relink.notes.length} study guide notes publish revision ${WORDS[next]}`)});`,
+      `select is(${buttons},`,
+      `  ${jsonLiteral(relink.notes.map(note => note.practice), 'practice')}, ${label("their practice buttons open the new bank's topics")});`,
+      `select is((select count(*)::int from public.managed_content_revisions r2 join public.managed_content_revisions r1`,
+      `  on r1.item_id = r2.item_id and r1.revision = ${base} where r2.item_id = any (${notes}) and r2.revision = ${next}`,
+      `  and r2.authored_by = '${plan.actor}' and r2.payload - 'practice' = r1.payload - 'practice'), ${relink.notes.length},`,
+      `  ${label('nothing else in a note changes')});`,
+      `select is((select count(distinct p.item_id)::int from private.note_passages p join public.managed_content_items i`,
+      `  on i.id = p.item_id and p.revision = i.published_revision where i.id = any (${notes})), ${relink.notes.length},`,
+      `  ${label('Campus Bot reads each note at the revision it publishes')});`] : []
+    lines.push(`-- ${plan.code} (${plan.contentKey})${plan.copyOf ? `, a copy of ${plan.copyOf}` : ''}${
+      plan.replaces ? `, replacing the bank of ${plan.replaces}` : ''}${plan.revises ? `, revising the bank of ${plan.revises} in place` : ''}`,
       `select is((select count(*)::int from public.managed_content_items where course_id = '${plan.courseId}'`,
       `  and kind = 'cbt_question' and published_revision is not null), ${plan.counts.bank},`,
       `  ${label('the final published count equals the bank count')});`,
@@ -623,6 +992,7 @@ function behaviourTestSql(plans) {
       `  and kind = 'cbt_question'), ${total},`,
       `  ${label(plan.copyOf ? 'the questions the owner content rule withdrew are kept, unpublished'
         : 'retired questions are kept, unpublished')});`,
+      ...relinked('after the migrations'),
       '',
       `create temporary table bank_before_${plan.functionName} on commit drop as select ${rows} counts;`,
       `select is(${fn}('apply'), 'unchanged', ${label('a rerun reports nothing to do')});`,
@@ -637,10 +1007,28 @@ function behaviourTestSql(plans) {
       `select is((select count(*)::int from public.managed_content_items where course_id = '${plan.courseId}'`,
       `  and kind = 'cbt_question'), ${total}, ${label('rollback deletes nothing')});`,
       `select is((select count(*)::int from public.managed_content_publications p join public.managed_content_items i`,
-      `  on i.id = p.item_id where i.course_id = '${plan.courseId}' and p.acted_by = '${BANK_ACTOR}'`,
+      `  on i.id = p.item_id where i.course_id = '${plan.courseId}' and p.acted_by = '${plan.actor}'`,
       `  and p.action = 'unpublish'), ${plan.counts.retired + plan.counts.added},`,
       `  ${label('every retirement and every rollback unpublish is in the publish history')});`,
+      ...(relink ? [
+        `select is(${noteCount(published(base))}, ${relink.notes.length},`,
+        `  ${label(`rollback publishes revision ${WORDS[base]} of each study guide note again, its revision ${WORDS[next]} kept in the history`)});`,
+        `select is(${buttons},`,
+        `  ${jsonLiteral(relink.notes.map(note => note.before), 'practice')}, ${label('their buttons open the topics they opened before')});`,
+      ] : []),
       `select is(${fn}('rollback'), 'unchanged', ${label('a second rollback does nothing')});`,
+      ...(relink ? [
+        'savepoint relink_draft;',
+        'insert into public.managed_content_revisions (item_id, revision, payload, authored_by)',
+        `  select id, current_revision + 1, '{"title":"Operator draft","body":"Draft"}'::jsonb, '11111111-1111-4111-8111-111111111111'`,
+        `  from public.managed_content_items where id = '${relink.notes[0].itemId}';`,
+        `update public.managed_content_items set current_revision = current_revision + 1, lock_version = lock_version + 1`,
+        `  where id = '${relink.notes[0].itemId}';`,
+        `select throws_ok($$select ${fn}('apply')$$, 'P0001',`,
+        `  ${sqlText(`Official bank ${plan.code}: the study guide notes are not the ones this import relinks`)},`,
+        `  ${label('apply refuses a study guide note someone has edited since')});`,
+        'rollback to savepoint relink_draft;',
+      ] : []),
       '',
       `-- A live set that is neither the audited nor the bank set is refused, and nothing changes.`,
       plan.audited.length ? `update public.managed_content_items set published_revision = null where id = '${plan.audited[0].itemId}';`
@@ -652,18 +1040,18 @@ function behaviourTestSql(plans) {
         : `update public.managed_content_items set published_revision = null where id = '${plan.add[0].itemId}';`,
       '',
       `-- A failure on the last question rolls back everything written before it. After the rollback that question`,
-      `-- exists unpublished; its stored text is changed so it is no longer the bank's, then restored.`,
+      `-- ${plan.add.length ? 'exists unpublished' : 'keeps its revision two in the history'}; its stored text is changed so it is no longer the bank's, then restored.`,
       `create temporary table bank_conflict_${plan.functionName} on commit drop as select ${rows} counts,`,
-      `  (select payload from public.managed_content_revisions where item_id = '${last.itemId}' and revision = 1) payload;`,
+      `  (select payload from public.managed_content_revisions where item_id = '${last.itemId}' and revision = ${conflict.revision}) payload;`,
       `update public.managed_content_revisions set payload = jsonb_set(payload, '{prompt}', '"Not the bank text"')`,
-      `  where item_id = '${last.itemId}' and revision = 1;`,
+      `  where item_id = '${last.itemId}' and revision = ${conflict.revision};`,
       `select throws_ok($$select ${fn}('apply')$$, 'P0001',`,
-      `  ${sqlText(`Official bank ${plan.code}: ${last.itemId} is not the same migration-owned question`)},`,
+      `  ${sqlText(`Official bank ${plan.code}: ${last.itemId} ${conflict.message}`)},`,
       `  ${label('apply fails on a conflicting last question')});`,
       `select ok(${live(plan.courseId)} = ${jsonLiteral(audited, 'audited_set')},`,
       `  ${label('a failed apply leaves the audited set published')});`,
       `update public.managed_content_revisions set payload = (select payload from bank_conflict_${plan.functionName})`,
-      `  where item_id = '${last.itemId}' and revision = 1;`,
+      `  where item_id = '${last.itemId}' and revision = ${conflict.revision};`,
       `select is(${rows}, (select counts from bank_conflict_${plan.functionName}),`,
       `  ${label('the failed apply wrote nothing')});`,
       '',
@@ -673,6 +1061,12 @@ function behaviourTestSql(plans) {
         `  ${sqlText(plan.title.bank)}, ${label('the catalogue shows the official title')});`] : []),
       `select ok(${live(plan.courseId)} = ${jsonLiteral(final, 'final_set')},`,
       `  ${label('the bank set is published again')});`,
+      ...relinked('applied again'),
+      ...(relink ? [
+        `select is((select count(*)::int from public.managed_content_revisions where item_id = any (${notes})`,
+        `  and authored_by = '${plan.actor}'), ${relink.notes.length}, ${label('no revision was written twice')});`] : []),
+      ...(plan.replaces || plan.revises ? [
+        `select is(${fn}('rollback'), 'rolled-back', ${label(`rolled back, so the import it ${plan.replaces ? 'replaced' : 'revised'} is tested as the migrations left it`)});`] : []),
       '')
   }
   lines.push('-- Every apply, rerun, refusal and rollback above leaves the course lists exactly as the migrations left them.',
@@ -685,7 +1079,10 @@ function behaviourTestSql(plans) {
 
 /** Practice topics, in order of first appearance, for each imported course (read by lib/data/quizzes.ts). */
 function sectionsModule(plans) {
-  const entries = plans.map(plan => `  ${JSON.stringify(plan.slug)}: ${JSON.stringify(plan.bank.topics)},`)
+  // A replacement's topics take the place of the bank it replaced.
+  const latest = new Map()
+  for (const plan of plans) latest.set(plan.slug, plan)
+  const entries = [...latest.values()].map(plan => `  ${JSON.stringify(plan.slug)}: ${JSON.stringify(plan.bank.topics)},`)
   return [
     '// lib/data/official-bank-sections.ts — GENERATED by scripts/managed-content/generate.cjs; do not edit.',
     '// Practice topics for courses whose questions come from an official bank, in order of first appearance.',
@@ -702,7 +1099,7 @@ function coursesModule(plans) {
   const created = plans.filter(plan => plan.course)
   const courses = created.map(plan => `  { id: ${JSON.stringify(`bank-${plan.code}`)}, contentKey: ${JSON.stringify(plan.slug)}, `
     + `slug: ${JSON.stringify(plan.slug)}, code: ${JSON.stringify(plan.code)},\n    title: ${JSON.stringify(plan.course.title)}, `
-    + `level: ${plan.course.level}, semester: ${plan.course.semester}, credits: ${plan.course.units}, `
+    + `level: ${plan.course.level}, semester: ${plan.course.semester}, ${plan.course.units === undefined ? '' : `credits: ${plan.course.units}, `}`
     + `textbooks: [], topics: [], examFocus: [], resources: [] },`)
   const quizzes = created.map(plan => `  ${JSON.stringify(plan.slug)}: { courseSlug: ${JSON.stringify(plan.slug)}, `
     + `courseCode: ${JSON.stringify(plan.code)}, title: ${JSON.stringify(plan.course.title)},\n    `
@@ -792,5 +1189,7 @@ function absentBankOutputs(plans) {
   return plans.length ? [] : [path.join(ROOT, 'supabase/migrations', ROWS_MIGRATION), BEHAVIOUR_TEST]
 }
 
-module.exports = { BANK_ACTOR, writesCbtQuestions, absentBankOutputs, bankOutputs, buildImports, convertQuestion, loadBanks,
-  loadIdentityMap, planImport, publishedCbt, slugFor }
+module.exports = { BANK_ACTOR, LENGTH_CHECK, REPLACEMENT_ACTOR, REVISION_ACTOR, givesAnswerAwayByLength, writesCbtQuestions,
+  absentBankOutputs, bankFor, bankOutputs,
+  buildImports, convertQuestion, loadBanks, loadIdentityMap, planImport, publishedCbt, readyMaterialsBank, slugFor,
+  studyGuideStateWithLater }

@@ -1,0 +1,1679 @@
+[
+ {
+  "id": "FIN-CM215-001",
+  "topic": "1. Introduction to Computers",
+  "question": "Which of the following is information rather than data?",
+  "options": {
+   "A": "\"Sales fell 12% this month\"",
+   "B": "A pile of daily sales slips",
+   "C": "250 units sold on Monday",
+   "D": "The figure 4,800"
+  },
+  "answer": "A",
+  "explanation": "Information is data processed into a meaningful form. \"Sales fell 12% this month\" has been calculated and interpreted. The figure 4,800, a pile of daily sales slips and '250 units sold on Monday' are raw facts (data)."
+ },
+ {
+  "id": "FIN-CM215-002",
+  "topic": "1. Introduction to Computers",
+  "question": "One byte is made up of:",
+  "options": {
+   "A": "1,024 bits",
+   "B": "16 bits",
+   "C": "4 bits",
+   "D": "8 bits"
+  },
+  "answer": "D",
+  "explanation": "A bit is one binary digit (0 or 1), and 8 bits make one byte, enough for one character. 1,024 bytes make 1 kilobyte."
+ },
+ {
+  "id": "FIN-CM215-003",
+  "topic": "1. Introduction to Computers",
+  "question": "The characteristic of a computer that means it does not get tired, bored or lose concentration is:",
+  "options": {
+   "A": "Accuracy",
+   "B": "Versatility",
+   "C": "Diligence",
+   "D": "Automation"
+  },
+  "answer": "C",
+  "explanation": "Diligence means no fatigue: the millionth calculation is as accurate as the first. Versatility is doing many kinds of work; automation is running without step-by-step human help."
+ },
+ {
+  "id": "FIN-CM215-004",
+  "topic": "1. Introduction to Computers",
+  "question": "A teller keys ₦50,000 as ₦5,000 and the customer's balance comes out wrong. This illustrates:",
+  "options": {
+   "A": "Volatility of RAM",
+   "B": "Lack of versatility",
+   "C": "The von Neumann bottleneck",
+   "D": "Garbage in, garbage out (GIGO)"
+  },
+  "answer": "D",
+  "explanation": "GIGO: wrong input gives wrong output, however fast and accurate the machine. The computer did not make a mistake; the data was wrong."
+ },
+ {
+  "id": "FIN-CM215-005",
+  "topic": "1. Introduction to Computers",
+  "question": "Who is called the 'father of the computer' for designing the Analytical Engine with a mill (processor) and a store (memory)?",
+  "options": {
+   "A": "Charles Babbage",
+   "B": "Blaise Pascal",
+   "C": "John von Neumann",
+   "D": "Herman Hollerith"
+  },
+  "answer": "A",
+  "explanation": "Charles Babbage's Analytical Engine had a mill, a store, punched-card input and printed output, the plan of a modern computer."
+ },
+ {
+  "id": "FIN-CM215-006",
+  "topic": "1. Introduction to Computers",
+  "question": "Ada Lovelace is remembered as:",
+  "options": {
+   "A": "The first computer programmer",
+   "B": "The founder of IBM",
+   "C": "The inventor of the punched-card loom",
+   "D": "The builder of the Harvard Mark I"
+  },
+  "answer": "A",
+  "explanation": "Ada Lovelace (1843) wrote notes on the Analytical Engine with a method to compute Bernoulli numbers, and is called the first computer programmer. Jacquard invented the punched-card loom."
+ },
+ {
+  "id": "FIN-CM215-007",
+  "topic": "1. Introduction to Computers",
+  "question": "Herman Hollerith's punched-card tabulating machine was built for:",
+  "options": {
+   "A": "Banking transactions",
+   "B": "The 1890 US census",
+   "C": "Weaving cloth patterns",
+   "D": "Calculating artillery tables in World War II"
+  },
+  "answer": "B",
+  "explanation": "Hollerith built it for the 1890 US census; his firm later became IBM."
+ },
+ {
+  "id": "FIN-CM215-008",
+  "topic": "1. Introduction to Computers",
+  "question": "The stored-program concept, in which both program and data are held in memory, is credited to:",
+  "options": {
+   "A": "Gottfried Leibniz",
+   "B": "Howard Aiken",
+   "C": "Joseph Marie Jacquard",
+   "D": "John von Neumann"
+  },
+  "answer": "D",
+  "explanation": "John von Neumann described the stored-program concept in 1945. Its drawback, the von Neumann bottleneck, is that data and instructions share one path to memory."
+ },
+ {
+  "id": "FIN-CM215-009",
+  "topic": "1. Introduction to Computers",
+  "question": "Which switching technology marks the second generation of computers?",
+  "options": {
+   "A": "Transistors",
+   "B": "Microprocessors",
+   "C": "Vacuum tubes",
+   "D": "Integrated circuits"
+  },
+  "answer": "A",
+  "explanation": "Vacuum tubes → 1st, transistors → 2nd, integrated circuits → 3rd, microprocessors (VLSI) → 4th, artificial intelligence → 5th."
+ },
+ {
+  "id": "FIN-CM215-010",
+  "topic": "1. Introduction to Computers",
+  "question": "The fourth generation of computers is marked by:",
+  "options": {
+   "A": "Transistors replacing vacuum tubes",
+   "B": "Vacuum tubes (thermionic valves)",
+   "C": "Magnetic drum memory and punched cards",
+   "D": "Microprocessors (a whole CPU on one chip)"
+  },
+  "answer": "D",
+  "explanation": "The fourth generation uses microprocessors (LSI/VLSI), beginning with the Intel 4004 in 1971, and brought personal computers, GUIs and networks."
+ },
+ {
+  "id": "FIN-CM215-011",
+  "topic": "1. Introduction to Computers",
+  "question": "A program written in mnemonics such as ADD and MOV is in which language generation, and what translates it?",
+  "options": {
+   "A": "Second generation (assembly language); an assembler",
+   "B": "Fourth generation (SQL); an interpreter",
+   "C": "Third generation (high-level language); an assembler",
+   "D": "First generation (machine language); a compiler"
+  },
+  "answer": "A",
+  "explanation": "Assembly language (2GL) uses short codes called mnemonics and needs an assembler. Machine language (1GL) is binary and runs directly."
+ },
+ {
+  "id": "FIN-CM215-012",
+  "topic": "1. Introduction to Computers",
+  "question": "A query language such as SQL, where you state what you want rather than how to get it, is a:",
+  "options": {
+   "A": "Fourth-generation language",
+   "B": "First-generation language",
+   "C": "Third-generation language",
+   "D": "Second-generation language"
+  },
+  "answer": "A",
+  "explanation": "4GLs (query languages, report generators, database and spreadsheet packages) say what is wanted, not how. 5GLs such as Prolog are for artificial intelligence."
+ },
+ {
+  "id": "FIN-CM215-013",
+  "topic": "1. Introduction to Computers",
+  "question": "A hospital intensive-care patient monitor that measures body signals and processes them digitally is a:",
+  "options": {
+   "A": "Analog computer",
+   "B": "Digital computer",
+   "C": "Supercomputer",
+   "D": "Hybrid computer"
+  },
+  "answer": "D",
+  "explanation": "A hybrid computer combines both: it measures analog signals and processes them digitally. A speedometer is analog; a PC is digital."
+ },
+ {
+  "id": "FIN-CM215-014",
+  "topic": "1. Introduction to Computers",
+  "question": "An ATM, built for one job with fixed programs, is an example of a:",
+  "options": {
+   "A": "Special-purpose (dedicated) computer",
+   "B": "Minicomputer",
+   "C": "Supercomputer",
+   "D": "General-purpose computer"
+  },
+  "answer": "A",
+  "explanation": "Special-purpose computers do one job with fixed programs (ATM, POS terminal, traffic-light controller). A PC is general-purpose because it runs many different programs."
+ },
+ {
+  "id": "FIN-CM215-015",
+  "topic": "1. Introduction to Computers",
+  "question": "Which class of computer serves hundreds or thousands of users at once and is used by banks for transaction processing?",
+  "options": {
+   "A": "Mainframe",
+   "B": "Analog computer",
+   "C": "Palmtop",
+   "D": "Microcomputer"
+  },
+  "answer": "A",
+  "explanation": "A mainframe is large, serves many users at the same time and runs round the clock. The order by power is super > mainframe > mini > micro."
+ },
+ {
+  "id": "FIN-CM215-016",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "Last year's cash position is useless for deciding on today's overdraft. Which quality of good information is missing?",
+  "options": {
+   "A": "Completeness",
+   "B": "Relevance to a different decision",
+   "C": "Timeliness",
+   "D": "Conciseness"
+  },
+  "answer": "C",
+  "explanation": "Timeliness means information is available when it is needed; last year's figures are out of date for today's decision. Relevance, conciseness and completeness are separate qualities and are not what is missing here."
+ },
+ {
+  "id": "FIN-CM215-017",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "The part of the CPU that performs arithmetic and logical comparisons is the:",
+  "options": {
+   "A": "Arithmetic and Logic Unit",
+   "B": "Read-Only Memory",
+   "C": "Control Unit",
+   "D": "Secondary storage"
+  },
+  "answer": "A",
+  "explanation": "The ALU does arithmetic (+ − × ÷) and comparisons (=, <, >). The Control Unit directs and co-ordinates but does no calculation."
+ },
+ {
+  "id": "FIN-CM215-018",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "Which statement about RAM is correct?",
+  "options": {
+   "A": "It holds the start-up instructions set by the manufacturer",
+   "B": "It can only be read, not written",
+   "C": "It is volatile: its contents are lost when power goes off",
+   "D": "It is slower and cheaper per byte than a hard disk"
+  },
+  "answer": "C",
+  "explanation": "RAM holds programs and data in use, can be read and written, and is volatile. ROM is read-only, non-volatile and holds the boot instructions."
+ },
+ {
+  "id": "FIN-CM215-019",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "A translator that converts a whole high-level program at once, producing object code to run later, is a(n):",
+  "options": {
+   "A": "Interpreter",
+   "B": "Assembler",
+   "C": "Utility program",
+   "D": "Compiler"
+  },
+  "answer": "D",
+  "explanation": "A compiler translates the whole program at once and lists errors together. An interpreter translates and runs line by line, stopping at the first error."
+ },
+ {
+  "id": "FIN-CM215-020",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "A bank's own loan-appraisal program, written for its specific needs, is an example of:",
+  "options": {
+   "A": "A utility program",
+   "B": "Off-the-shelf (packaged) software",
+   "C": "An operating system",
+   "D": "In-house (bespoke) application software"
+  },
+  "answer": "D",
+  "explanation": "Bespoke (tailor-made) software is written for one organisation after studying its needs: it fits exactly but is costly and slow to build."
+ },
+ {
+  "id": "FIN-CM215-021",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "Monthly payroll, where transactions are collected and processed together in one run to update the master file, is an example of:",
+  "options": {
+   "A": "Batch processing",
+   "B": "Distributed processing",
+   "C": "Real-time processing",
+   "D": "Online processing"
+  },
+  "answer": "A",
+  "explanation": "Batch processing collects transactions over a period and processes them together. It is cheap and efficient, but files are out of date between runs."
+ },
+ {
+  "id": "FIN-CM215-022",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "Which statement about online and real-time systems is correct?",
+  "options": {
+   "A": "A real-time system need not be online, but an online one must be real-time",
+   "B": "An online system need not be real-time, but a real-time system must be online",
+   "C": "Batch systems are a type of real-time system that process in groups",
+   "D": "Every online system is real-time, and every real-time system is online"
+  },
+  "answer": "B",
+  "explanation": "Real-time systems respond immediately, fast enough to affect the next event, so they must be online. An online system processes each transaction as entered but need not respond that fast."
+ },
+ {
+  "id": "FIN-CM215-023",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "In a database, all the fields about one customer together form a:",
+  "options": {
+   "A": "Record",
+   "B": "Field",
+   "C": "Data dictionary",
+   "D": "Table"
+  },
+  "answer": "A",
+  "explanation": "A field is one item (a column, e.g. Account Number); a record is all fields about one item (a row); a table is a set of related records."
+ },
+ {
+  "id": "FIN-CM215-024",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "The part of a DBMS used to add, change, delete and retrieve data (for example, SQL) is the:",
+  "options": {
+   "A": "Data Definition Language (DDL)",
+   "B": "Operating system",
+   "C": "Data Manipulation Language (DML)",
+   "D": "Data dictionary"
+  },
+  "answer": "C",
+  "explanation": "DML manipulates the data. DDL defines the database structure; the data dictionary holds data about the data."
+ },
+ {
+  "id": "FIN-CM215-025",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "In Excel, A1 = 3, B2 = 4 and C3 = 2. What does =A1+B2*C3^2 return?",
+  "options": {
+   "A": "67",
+   "B": "19",
+   "C": "28",
+   "D": "196"
+  },
+  "answer": "B",
+  "explanation": "Excel applies the exponent first: 2^2 = 4; then multiplication: 4 × 4 = 16; then addition: 3 + 16 = 19. (28 wrongly adds first; 67 wrongly multiplies before the power.)"
+ },
+ {
+  "id": "FIN-CM215-026",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "What does the Excel formula =-3^2 return?",
+  "options": {
+   "A": "9",
+   "B": "−9",
+   "C": "6",
+   "D": "−6"
+  },
+  "answer": "A",
+  "explanation": "In Excel, negation is applied before the exponent, so =-3^2 is (−3)² = 9. To get −9, write =-(3^2)."
+ },
+ {
+  "id": "FIN-CM215-027",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "What does =ROUND(37.46,1) return?",
+  "options": {
+   "A": "37",
+   "B": "37.5",
+   "C": "37.4",
+   "D": "38"
+  },
+  "answer": "B",
+  "explanation": "ROUND to 1 decimal place looks at the second decimal: 6 rounds the 4 up, giving 37.5."
+ },
+ {
+  "id": "FIN-CM215-028",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "What do =INT(-6.7) and =TRUNC(-6.7) return?",
+  "options": {
+   "A": "INT −6; TRUNC −7",
+   "B": "Both −7",
+   "C": "Both −6",
+   "D": "INT −7; TRUNC −6"
+  },
+  "answer": "D",
+  "explanation": "INT rounds down to the next lower integer (−6.7 → −7); TRUNC simply cuts off the decimals (−6.7 → −6). They differ only for negative numbers."
+ },
+ {
+  "id": "FIN-CM215-029",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "A VAT rate is in cell E1 and the formula =B2*E1 will be copied down a column. To keep E1 fixed when copying, the reference should be written:",
+  "options": {
+   "A": "E$1$",
+   "B": "$E$1",
+   "C": "#E1",
+   "D": "E1"
+  },
+  "answer": "B",
+  "explanation": "$E$1 is an absolute reference: it does not change when copied. E1 is relative and would shift to E2, E3 and so on."
+ },
+ {
+  "id": "FIN-CM215-030",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "For the values 4, 9, 4, 6, 12, what does =MEDIAN() return?",
+  "options": {
+   "A": "7",
+   "B": "4",
+   "C": "9",
+   "D": "6"
+  },
+  "answer": "D",
+  "explanation": "Sorted: 4, 4, 6, 9, 12. The median is the middle value, 6. (7 is the mean, 35 ÷ 5; 4 is the mode.)"
+ },
+ {
+  "id": "FIN-CM215-031",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "Using =IF(F2>69,\"A\",IF(F2>59,\"B\",IF(F2>49,\"C\",IF(F2>44,\"D\",IF(F2>39,\"E\",\"F\"))))), what grade does a score of 52 in F2 receive?",
+  "options": {
+   "A": "Grade E",
+   "B": "Grade C",
+   "C": "Grade B",
+   "D": "Grade D"
+  },
+  "answer": "B",
+  "explanation": "52 fails the first test (not > 69) and the second (not > 59), then passes the third (> 49), so the result is \"C\"."
+ },
+ {
+  "id": "FIN-CM215-032",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "The Excel error value #DIV/0! means:",
+  "options": {
+   "A": "A cell referred to has been deleted",
+   "B": "A function name is misspelt",
+   "C": "A formula is dividing by zero or a blank cell",
+   "D": "The column is too narrow"
+  },
+  "answer": "C",
+  "explanation": "#DIV/0! appears when the divisor is zero or blank. #NAME? is a misspelt function, #REF! a deleted reference, and ##### a column too narrow."
+ },
+ {
+  "id": "FIN-CM215-033",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Stock control answers which two questions?",
+  "options": {
+   "A": "Where to locate and how big to build",
+   "B": "When to order and how much to order",
+   "C": "Who to sell to and at what price",
+   "D": "How to finance and how to insure"
+  },
+  "answer": "B",
+  "explanation": "Stock control keeps stock at a level that avoids stock-outs without tying up excess capital, by deciding when and how much to order."
+ },
+ {
+  "id": "FIN-CM215-034",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Stock built up ahead of a known rise in demand, such as before Sallah sales, is:",
+  "options": {
+   "A": "Safety stock",
+   "B": "Pipeline stock",
+   "C": "Cycle stock",
+   "D": "Anticipation stock"
+  },
+  "answer": "D",
+  "explanation": "Anticipation stock is built ahead of a known rise in demand. Safety stock guards against uncertain demand or late delivery; pipeline stock is in transit."
+ },
+ {
+  "id": "FIN-CM215-035",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "MRO inventory refers to:",
+  "options": {
+   "A": "Manufactured retail output awaiting dispatch to shops",
+   "B": "Raw materials and work-in-progress on the factory floor",
+   "C": "Maintenance, repair and operating supplies (spares, tools)",
+   "D": "Materials received on order but not yet paid for"
+  },
+  "answer": "C",
+  "explanation": "MRO items are indirect inventory: spares, tools, lubricants and fuel. Raw materials, work-in-progress and finished goods are direct inventory."
+ },
+ {
+  "id": "FIN-CM215-036",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Which inventory cost is fixed per order, whatever the size of the order?",
+  "options": {
+   "A": "Ordering cost",
+   "B": "Stock-out cost",
+   "C": "Holding cost",
+   "D": "Purchase cost"
+  },
+  "answer": "A",
+  "explanation": "Ordering cost covers placing and receiving one order (paperwork, transport, receiving, inspection) and is fixed per order. Ordering more each time lowers ordering cost but raises holding cost."
+ },
+ {
+  "id": "FIN-CM215-037",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Annual demand is 25,000 units, each order costs ₦2,000, the price is ₦400 and holding cost is 25% of price a year. The EOQ is:",
+  "options": {
+   "A": "1,000 units",
+   "B": "707 units",
+   "C": "1,000,000 units",
+   "D": "500 units"
+  },
+  "answer": "A",
+  "explanation": "H = 25% × ₦400 = ₦100. EOQ = √(2CD ÷ H) = √(2 × 2,000 × 25,000 ÷ 100) = √1,000,000 = 1,000 units. (1,000,000 forgets the square root; 707 leaves out the 2; 500 is the average stock.)"
+ },
+ {
+  "id": "FIN-CM215-038",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "For the same item (EOQ 1,000 units, ₦2,000 per order, H = ₦100), the total annual ordering plus holding cost at the EOQ is:",
+  "options": {
+   "A": "₦10,100,000",
+   "B": "₦50,000",
+   "C": "₦150,000",
+   "D": "₦100,000"
+  },
+  "answer": "D",
+  "explanation": "Orders a year = 25,000 ÷ 1,000 = 25, so ordering cost = 25 × ₦2,000 = ₦50,000. Holding cost = (1,000 ÷ 2) × ₦100 = ₦50,000. Total = ₦100,000. At the EOQ the two halves are equal."
+ },
+ {
+  "id": "FIN-CM215-039",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "At the economic order quantity:",
+  "options": {
+   "A": "Purchase cost is minimised",
+   "B": "Annual ordering cost equals annual holding cost",
+   "C": "Ordering cost is twice holding cost",
+   "D": "Holding cost is zero"
+  },
+  "answer": "B",
+  "explanation": "The EOQ balances the two costs, so at the EOQ ordering cost = holding cost."
+ },
+ {
+  "id": "FIN-CM215-040",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Which of these is NOT an assumption of the basic EOQ model?",
+  "options": {
+   "A": "Demand is known and constant",
+   "B": "Quantity discounts are available",
+   "C": "No stock-outs occur",
+   "D": "The whole order arrives at once"
+  },
+  "answer": "B",
+  "explanation": "The basic model assumes a constant price, i.e. no quantity discounts. With a discount, total cost including purchase cost must be compared at each threshold."
+ },
+ {
+  "id": "FIN-CM215-041",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "The same supplier (D = 25,000; ₦2,000 per order; holding 25% of price) offers 2% off (₦392) for orders of 2,500 units or more. Total annual cost at 2,500 units is ₦9,942,500 against ₦10,100,000 at the EOQ. What should the firm do?",
+  "options": {
+   "A": "Order 2,500 units; it saves ₦200,000 a year",
+   "B": "Keep the EOQ of 1,000; the discount raises holding cost",
+   "C": "Keep the EOQ; it saves ₦157,500 a year",
+   "D": "Order 2,500 units; it saves ₦157,500 a year"
+  },
+  "answer": "D",
+  "explanation": "At 2,500 units: ordering = 10 × ₦2,000 = ₦20,000; holding = 1,250 × ₦98 = ₦122,500; purchase = 25,000 × ₦392 = ₦9,800,000; total ₦9,942,500. At the EOQ: ₦50,000 + ₦50,000 + ₦10,000,000 = ₦10,100,000. Take the discount: saving = ₦157,500. (₦200,000 is only the purchase-price saving, ignoring the higher holding cost.)"
+ },
+ {
+  "id": "FIN-CM215-042",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Weekly usage is minimum 200, average 300, maximum 400 units; lead time is minimum 2, average 3, maximum 4 weeks. The reorder level is:",
+  "options": {
+   "A": "900 units",
+   "B": "1,600 units",
+   "C": "1,200 units",
+   "D": "400 units"
+  },
+  "answer": "B",
+  "explanation": "Reorder level = maximum usage × maximum lead time = 400 × 4 = 1,600 units. (900 is average usage × average lead time.)"
+ },
+ {
+  "id": "FIN-CM215-043",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "For the same item (reorder level 1,600; average usage 300 a week; average lead time 3 weeks), the minimum stock level is:",
+  "options": {
+   "A": "1,600 units",
+   "B": "900 units",
+   "C": "1,300 units",
+   "D": "700 units"
+  },
+  "answer": "D",
+  "explanation": "Minimum level = ROL − (average usage × average lead time) = 1,600 − (300 × 3) = 1,600 − 900 = 700 units. With these formulas it equals the safety stock."
+ },
+ {
+  "id": "FIN-CM215-044",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "For the same item (ROL 1,600; reorder quantity 2,000; minimum usage 200 a week; minimum lead time 2 weeks), the maximum stock level is:",
+  "options": {
+   "A": "3,600 units",
+   "B": "3,400 units",
+   "C": "3,200 units",
+   "D": "2,800 units"
+  },
+  "answer": "C",
+  "explanation": "Maximum level = ROL + reorder quantity − (minimum usage × minimum lead time) = 1,600 + 2,000 − (200 × 2) = 3,600 − 400 = 3,200 units."
+ },
+ {
+  "id": "FIN-CM215-045",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Which stock record is kept by the storekeeper and shows quantities only?",
+  "options": {
+   "A": "Bin card",
+   "B": "Purchase invoice",
+   "C": "Stores ledger",
+   "D": "Goods received note register"
+  },
+  "answer": "A",
+  "explanation": "The bin card records quantities only (receipts, issues, balance). The stores ledger, kept by the cost/accounts department, records quantities and values."
+ },
+ {
+  "id": "FIN-CM215-046",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Under vendor-managed inventory (VMI):",
+  "options": {
+   "A": "The customer counts and reorders its own stock once a year",
+   "B": "Stock is valued at the vendor's current price list",
+   "C": "Every item is classed as an A item and counted daily",
+   "D": "The supplier watches the customer's stock and replenishes it"
+  },
+  "answer": "D",
+  "explanation": "In VMI the supplier monitors the customer's stock, using EDI and POS data, and restocks it."
+ },
+ {
+  "id": "FIN-CM215-047",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Which of these is NOT one of the five functions of a warehouse management system (WMS)?",
+  "options": {
+   "A": "Freight billing",
+   "B": "Putaway",
+   "C": "Receiving",
+   "D": "Shipment preparation"
+  },
+  "answer": "A",
+  "explanation": "WMS functions are receiving, putaway, inventory management, order processing and retrieving (picking), and shipment preparation. Freight billing belongs to the transport management system (TMS)."
+ },
+ {
+  "id": "FIN-CM215-048",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "A company has current assets ₦18,000,000 (inventories ₦8,000,000) and current liabilities ₦9,000,000. Its current ratio is:",
+  "options": {
+   "A": "1.11:1",
+   "B": "2.00:1",
+   "C": "0.89:1",
+   "D": "0.50:1"
+  },
+  "answer": "B",
+  "explanation": "Current ratio = current assets ÷ current liabilities = 18,000,000 ÷ 9,000,000 = 2.00:1. (1.11:1 is the acid-test.)"
+ },
+ {
+  "id": "FIN-CM215-049",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "For the same company (current assets ₦18m, inventories ₦8m, current liabilities ₦9m), the acid-test (quick) ratio is:",
+  "options": {
+   "A": "0.89:1",
+   "B": "0.44:1",
+   "C": "2.00:1",
+   "D": "1.11:1"
+  },
+  "answer": "D",
+  "explanation": "Acid-test = (current assets − inventories) ÷ current liabilities = (18,000,000 − 8,000,000) ÷ 9,000,000 = 1.11:1."
+ },
+ {
+  "id": "FIN-CM215-050",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Why does the acid-test ratio leave out inventories?",
+  "options": {
+   "A": "Inventory is always overvalued",
+   "B": "Inventory is a liability",
+   "C": "Inventory is the least liquid current asset",
+   "D": "Inventory is a non-current asset"
+  },
+  "answer": "C",
+  "explanation": "Stock must first be sold before it becomes cash, so the acid-test measures the ability to pay without selling stock. The stricter cash ratio keeps only cash and marketable securities."
+ },
+ {
+  "id": "FIN-CM215-051",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Credit sales are ₦36,000,000; trade receivables were ₦3,000,000 at the start of the year and ₦6,000,000 at the end. The average collection period is about:",
+  "options": {
+   "A": "30.4 days",
+   "B": "8.0 days",
+   "C": "45.6 days",
+   "D": "60.8 days"
+  },
+  "answer": "C",
+  "explanation": "Average receivables = (3,000,000 + 6,000,000) ÷ 2 = 4,500,000. Turnover = 36,000,000 ÷ 4,500,000 = 8 times. Collection period = 365 ÷ 8 = 45.6 days. (60.8 days uses closing receivables only.)"
+ },
+ {
+  "id": "FIN-CM215-052",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Cost of sales is ₦27,000,000, revenue ₦45,000,000, and inventories were ₦10,000,000 (opening) and ₦8,000,000 (closing). Inventory turnover is:",
+  "options": {
+   "A": "2.7 times",
+   "B": "5 times",
+   "C": "3.375 times",
+   "D": "3 times"
+  },
+  "answer": "D",
+  "explanation": "Inventory turnover = cost of sales ÷ average inventory = 27,000,000 ÷ 9,000,000 = 3 times. Use cost of sales, not revenue (5 times), because inventory is carried at cost."
+ },
+ {
+  "id": "FIN-CM215-053",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Profit before interest and tax is ₦9,000,000 and interest is ₦1,500,000. Interest cover is:",
+  "options": {
+   "A": "4.5 times",
+   "B": "6 times",
+   "C": "0.17 times",
+   "D": "7.5 times"
+  },
+  "answer": "B",
+  "explanation": "Interest cover = PBIT ÷ interest = 9,000,000 ÷ 1,500,000 = 6 times."
+ },
+ {
+  "id": "FIN-CM215-054",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "PBIT is ₦9,000,000, total assets ₦50,000,000 and current liabilities ₦9,000,000. ROCE is about:",
+  "options": {
+   "A": "12.8%",
+   "B": "100%",
+   "C": "21.95%",
+   "D": "18.0%"
+  },
+  "answer": "C",
+  "explanation": "Capital employed = total assets − current liabilities = 50,000,000 − 9,000,000 = 41,000,000. ROCE = 9,000,000 ÷ 41,000,000 × 100 ≈ 21.95%. (18.0% wrongly divides by total assets.)"
+ },
+ {
+  "id": "FIN-CM215-055",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "A company has long-term debt of ₦11,000,000 and equity of ₦30,000,000. Its gearing, long-term debt ÷ (long-term debt + equity), is about:",
+  "options": {
+   "A": "22.0%",
+   "B": "73.2%",
+   "C": "36.7%",
+   "D": "26.8%"
+  },
+  "answer": "D",
+  "explanation": "Gearing = 11,000,000 ÷ (11,000,000 + 30,000,000) × 100 = 11 ÷ 41 × 100 ≈ 26.8%. (36.7% is debt ÷ equity, 11 ÷ 30.)"
+ },
+ {
+  "id": "FIN-CM215-056",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Profit after tax is ₦5,250,000 (no preference shares), there are 15,000,000 ordinary shares and the market price is ₦4.20. The P/E ratio is:",
+  "options": {
+   "A": "0.35 times",
+   "B": "1.47 times",
+   "C": "8.3 times",
+   "D": "12 times"
+  },
+  "answer": "D",
+  "explanation": "EPS = 5,250,000 ÷ 15,000,000 = ₦0.35. P/E = market price ÷ EPS = 4.20 ÷ 0.35 = 12 times."
+ },
+ {
+  "id": "FIN-CM215-057",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Revenue was ₦36,000,000 last year and ₦45,000,000 this year. Horizontal analysis shows growth of:",
+  "options": {
+   "A": "125%",
+   "B": "20%",
+   "C": "25%",
+   "D": "9%"
+  },
+  "answer": "C",
+  "explanation": "% change = (current − base) ÷ base = (45,000,000 − 36,000,000) ÷ 36,000,000 = 25%. (20% wrongly divides by this year's figure.)"
+ },
+ {
+  "id": "FIN-CM215-058",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Expressing each income-statement item as a percentage of revenue for the same year is:",
+  "options": {
+   "A": "Inter-industry analysis",
+   "B": "Trend analysis",
+   "C": "Vertical (common-size) analysis",
+   "D": "Horizontal analysis"
+  },
+  "answer": "C",
+  "explanation": "Vertical analysis shows each item as a % of a base in the same year: revenue for the income statement, total assets for the statement of financial position. Horizontal analysis is year-on-year change."
+ },
+ {
+  "id": "FIN-CM215-059",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Current assets are in B15, inventories in B12 and current liabilities in B18. Which Excel formula gives the acid-test ratio?",
+  "options": {
+   "A": "=B15-B12/B18",
+   "B": "=(B15-B12)/B18",
+   "C": "=B15/B18-B12",
+   "D": "=(B15/B18)-(B12/B15)"
+  },
+  "answer": "B",
+  "explanation": "The brackets make Excel subtract inventories before dividing. Without them, =B15-B12/B18 divides B12 by B18 first, because division comes before subtraction."
+ },
+ {
+  "id": "FIN-CM215-060",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Over five years a firm's current ratio has a lower standard deviation than a rival's. This means the firm's current ratio is:",
+  "options": {
+   "A": "More consistent",
+   "B": "Less reliable",
+   "C": "Higher on average",
+   "D": "Always above 2:1"
+  },
+  "answer": "A",
+  "explanation": "A lower standard deviation means the figures vary less around their mean, i.e. the ratio is more consistent. It says nothing by itself about the average level."
+ },
+ {
+  "id": "FIN-CM215-061",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Which is a limitation of ratio analysis?",
+  "options": {
+   "A": "Ratios cannot be computed by a spreadsheet program",
+   "B": "Ratios always reveal the underlying cause of a problem",
+   "C": "Ratios use historical figures and may not predict the future",
+   "D": "Ratios ignore the statement of financial position entirely"
+  },
+  "answer": "C",
+  "explanation": "Ratios are historical, affected by accounting policies, inflation and window dressing, and show symptoms rather than causes. A computer only speeds up the arithmetic."
+ },
+ {
+  "id": "FIN-CM215-062",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "The correct order of the financial control cycle is:",
+  "options": {
+   "A": "Investigate → set budgets → compare → measure → correct",
+   "B": "Measure actual results → set budgets → take corrective action → investigate → compare",
+   "C": "Set budgets → measure actual results → compare and compute variances → investigate → take corrective action",
+   "D": "Compare → measure → set budgets → correct → investigate"
+  },
+  "answer": "C",
+  "explanation": "Control starts with a plan (standards or budgets), records actuals, compares them, investigates significant variances and corrects."
+ },
+ {
+  "id": "FIN-CM215-063",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "A variance is favourable when:",
+  "options": {
+   "A": "Actual revenue is below budget or actual cost is above budget",
+   "B": "Actual and budget figures are both high for the period",
+   "C": "Actual cost is above budget while revenue is on budget",
+   "D": "Actual revenue is above budget or actual cost is below budget"
+  },
+  "answer": "D",
+  "explanation": "A favourable variance increases profit: revenue above budget or cost below budget. The reverse is adverse."
+ },
+ {
+  "id": "FIN-CM215-064",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Diesel was budgeted at ₦800,000 and actual spending was ₦860,000. The variance, and whether a 10% exception limit flags it, are:",
+  "options": {
+   "A": "₦60,000 A, 7.5% of budget; flagged",
+   "B": "₦60,000 A, 7.5% of budget; not flagged",
+   "C": "₦60,000 A, 7.0% of budget; flagged",
+   "D": "₦60,000 F, 7.5% of budget; not flagged"
+  },
+  "answer": "B",
+  "explanation": "Variance = actual − budget = 860,000 − 800,000 = ₦60,000. Cost above budget is adverse (A). % of budget = 60,000 ÷ 800,000 = 7.5%, below the 10% limit, so it is not flagged."
+ },
+ {
+  "id": "FIN-CM215-065",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "For a COST line with budget in B2 and actual in C2, which Excel formula labels the variance F or A correctly?",
+  "options": {
+   "A": "=IF(C2<B2,\"F\",IF(C2>B2,\"A\",\"Nil\"))",
+   "B": "=IF(C2=B2,\"F\",\"A\")",
+   "C": "=IF(B2<C2,\"F\",\"A\")",
+   "D": "=IF(C2>B2,\"F\",IF(C2<B2,\"A\",\"Nil\"))"
+  },
+  "answer": "A",
+  "explanation": "For a cost, actual below budget is favourable, so the test is C2<B2 → \"F\". The formula =IF(C2>B2,\"F\",IF(C2<B2,\"A\",\"Nil\")) is the version for a revenue line."
+ },
+ {
+  "id": "FIN-CM215-066",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "A flexible (flexed) budget is:",
+  "options": {
+   "A": "A budget for fixed costs only, ignoring variable costs",
+   "B": "A budget that managers can overspend freely if sales rise",
+   "C": "Recalculated for the actual level of activity, flexing variable costs",
+   "D": "Set for one planned level of activity and never changed"
+  },
+  "answer": "C",
+  "explanation": "Flexing adjusts revenue and variable costs to actual volume while fixed costs stay the same, giving a fairer comparison than a fixed budget."
+ },
+ {
+  "id": "FIN-CM215-067",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Budget: 8,000 units at ₦600, variable cost ₦350 a unit, fixed costs ₦900,000. Actual sales were 9,000 units. The sales volume variance (flexed profit − fixed-budget profit) is:",
+  "options": {
+   "A": "₦230,000 A",
+   "B": "₦250,000 F",
+   "C": "₦250,000 A",
+   "D": "₦20,000 F"
+  },
+  "answer": "B",
+  "explanation": "Fixed-budget profit = 8,000 × (600 − 350) − 900,000 = ₦1,100,000. Flexed profit at 9,000 units = 9,000 × 250 − 900,000 = ₦1,350,000. Volume variance = 1,350,000 − 1,100,000 = ₦250,000 F (1,000 extra units × ₦250 contribution)."
+ },
+ {
+  "id": "FIN-CM215-068",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "In the same case, actual revenue was ₦5,310,000, variable costs ₦3,240,000 and fixed costs ₦950,000 (actual profit ₦1,120,000). Comparing actual profit with the flexed profit of ₦1,350,000 gives:",
+  "options": {
+   "A": "₦230,000 F",
+   "B": "₦250,000 F",
+   "C": "₦230,000 A",
+   "D": "₦20,000 F"
+  },
+  "answer": "C",
+  "explanation": "Actual − flexed = 1,120,000 − 1,350,000 = −230,000, an adverse variance of ₦230,000 from price and cost control at actual volume. (₦20,000 F is the misleading comparison with the fixed budget.)"
+ },
+ {
+  "id": "FIN-CM215-069",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Standard: 3 kg per unit at ₦800 per kg. Output 500 units. Actual: 1,560 kg bought and used at ₦780 per kg. The material price variance is:",
+  "options": {
+   "A": "₦30,000 F",
+   "B": "₦48,000 A",
+   "C": "₦31,200 F",
+   "D": "₦31,200 A"
+  },
+  "answer": "C",
+  "explanation": "Price variance = (standard price − actual price) × actual quantity = (800 − 780) × 1,560 = ₦31,200. Positive, so favourable. (₦30,000 wrongly uses the standard quantity.)"
+ },
+ {
+  "id": "FIN-CM215-070",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "In the same case (standard 3 kg per unit at ₦800; 500 units; 1,560 kg used), the material usage variance is:",
+  "options": {
+   "A": "₦16,800 A",
+   "B": "₦48,000 F",
+   "C": "₦46,800 A",
+   "D": "₦48,000 A"
+  },
+  "answer": "D",
+  "explanation": "Standard quantity = 500 × 3 = 1,500 kg. Usage variance = (1,500 − 1,560) × ₦800 = −₦48,000, i.e. ₦48,000 A. (₦16,800 A is the total material variance: 31,200 F − 48,000 A.)"
+ },
+ {
+  "id": "FIN-CM215-071",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "A program rejects 'hours worked = 600' because hours must be between 0 and 60 a week. This is a:",
+  "options": {
+   "A": "Sequence check",
+   "B": "Check digit",
+   "C": "Range check",
+   "D": "Format check"
+  },
+  "answer": "C",
+  "explanation": "A range check makes sure a value lies within set limits. It cannot catch 45 keyed instead of 54, which needs a control total or independent check."
+ },
+ {
+  "id": "FIN-CM215-072",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "A supplier code must already exist on the supplier master file before an invoice is accepted. This is a:",
+  "options": {
+   "A": "Compatibility check",
+   "B": "Range check",
+   "C": "Validity check",
+   "D": "Hash total"
+  },
+  "answer": "C",
+  "explanation": "A validity check confirms that a value is an allowed one or exists on the master file. A compatibility check tests that two fields agree (e.g. grade and pay scale)."
+ },
+ {
+  "id": "FIN-CM215-073",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "A total of employee numbers, which has no meaning on its own but proves no record was lost or added, is a:",
+  "options": {
+   "A": "Hash total",
+   "B": "Run-to-run total",
+   "C": "Batch control slip",
+   "D": "Check digit"
+  },
+  "answer": "A",
+  "explanation": "A hash total is a total of a field with no meaning of its own. Run-to-run totals check that one processing run's closing total agrees with the next run's opening total."
+ },
+ {
+  "id": "FIN-CM215-074",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "In computer-assisted audit techniques, test data is used mainly to test:",
+  "options": {
+   "A": "The client's programs and controls",
+   "B": "The client's data files",
+   "C": "The physical security of the server room",
+   "D": "The auditor's own software"
+  },
+  "answer": "A",
+  "explanation": "The auditor feeds dummy valid and invalid transactions through the system to see if controls work. Audit software tests the data."
+ },
+ {
+  "id": "FIN-CM215-075",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Making sure that no one person both changes programs and processes data is the general IT control called:",
+  "options": {
+   "A": "Physical security",
+   "B": "Output control",
+   "C": "Back-up and recovery",
+   "D": "Segregation of duties"
+  },
+  "answer": "D",
+  "explanation": "Segregation of duties separates the roles of analysts, programmers, operators, the database administrator and users."
+ },
+ {
+  "id": "FIN-CM215-076",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Which statement about NEFT and NIP is correct?",
+  "options": {
+   "A": "NEFT is batch; NIP is instant (real-time)",
+   "B": "NEFT is instant (real-time); NIP is batch",
+   "C": "Both are cheque-clearing systems",
+   "D": "Both are batch systems run once a day"
+  },
+  "answer": "A",
+  "explanation": "NEFT (NIBSS Electronic Funds Transfer) is batch; NIP (NIBSS Instant Payment) is real time, with name enquiry before transfer."
+ },
+ {
+  "id": "FIN-CM215-077",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "Quality control is best defined as:",
+  "options": {
+   "A": "Marketing a product to customers as being of high quality",
+   "B": "Procedures that ensure a product or service meets defined quality criteria",
+   "C": "Designing the production process to prevent all defects before they occur",
+   "D": "Paying staff bonuses for good work on the production line"
+  },
+  "answer": "B",
+  "explanation": "QC inspects, tests and reviews output to detect and correct defects. Designing the process to prevent defects describes quality assurance."
+ },
+ {
+  "id": "FIN-CM215-078",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "Testing a sample from a batch to decide whether to accept or reject the whole lot is called:",
+  "options": {
+   "A": "100% inspection",
+   "B": "Acceptance sampling",
+   "C": "Taguchi method",
+   "D": "Process control"
+  },
+  "answer": "B",
+  "explanation": "Acceptance sampling suits large batches where testing every item is too costly. Process control monitors production stages as they happen."
+ },
+ {
+  "id": "FIN-CM215-079",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "Compared with quality assurance, quality control is:",
+  "options": {
+   "A": "Product-focused, detective and reactive",
+   "B": "Process-focused, preventive and proactive",
+   "C": "Concerned only with planning",
+   "D": "Process-focused and reactive"
+  },
+  "answer": "A",
+  "explanation": "QC focuses on the product and detects defects (reactive). QA focuses on the process and prevents defects (proactive)."
+ },
+ {
+  "id": "FIN-CM215-080",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "What is the FIRST of the four steps in how quality control works?",
+  "options": {
+   "A": "Test raw materials and the various production stages",
+   "B": "Set testing standards and the extent of testing",
+   "C": "Correct problems found in the materials and stages",
+   "D": "Collect data and make decisions on the results"
+  },
+  "answer": "B",
+  "explanation": "The steps are: set testing standards → test raw materials and the various stages → correct problems → collect data and make decisions."
+ },
+ {
+  "id": "FIN-CM215-081",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "After a batch fails testing, management decides whether to repair or eliminate defective units, improve the process or change the supplier. This is the step of:",
+  "options": {
+   "A": "Testing raw materials",
+   "B": "Acceptance sampling",
+   "C": "Collecting data and making decisions",
+   "D": "Setting testing standards"
+  },
+  "answer": "C",
+  "explanation": "The last step reports results to management, who decide what to do; monitoring then continues."
+ },
+ {
+  "id": "FIN-CM215-082",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "In the food and drug industry, quality control relies mainly on:",
+  "options": {
+   "A": "Chemical and microbiological testing of samples",
+   "B": "Checking parts against tolerances",
+   "C": "Meters measuring the flow of electricity",
+   "D": "Documenting every phase of the build"
+  },
+  "answer": "A",
+  "explanation": "Food and drug QC makes sure products do not make consumers sick. Electricity meters and stress testing are electronics; tolerances are automobile; documenting every phase is aircraft."
+ },
+ {
+  "id": "FIN-CM215-083",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "A quality control chart that tracks several attributes at once is a:",
+  "options": {
+   "A": "Univariate chart",
+   "B": "Pie chart",
+   "C": "Stock chart",
+   "D": "Multivariate chart"
+  },
+  "answer": "D",
+  "explanation": "Tracking one attribute gives a univariate chart; several attributes give a multivariate chart."
+ },
+ {
+  "id": "FIN-CM215-084",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "The quality method that treats design as more important than the manufacturing process and tries to eliminate variation before it occurs is the:",
+  "options": {
+   "A": "X-bar chart",
+   "B": "100% inspection method",
+   "C": "Acceptance sampling",
+   "D": "Taguchi method"
+  },
+  "answer": "D",
+  "explanation": "The Taguchi method stresses research and development and product design to reduce defects and failures."
+ },
+ {
+  "id": "FIN-CM215-085",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "What is the main challenge of the 100% inspection method?",
+  "options": {
+   "A": "It ignores the defects found during inspection",
+   "B": "It is expensive and inspection can damage or ruin the product",
+   "C": "It cannot be used for valuable metals or precious items",
+   "D": "It inspects too few items to give a reliable result"
+  },
+  "answer": "B",
+  "explanation": "Every unit is inspected, which is costly, and handling can damage the product, as with bruised organic strawberries."
+ },
+ {
+  "id": "FIN-CM215-086",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "Five samples of 5 items have means 30.4, 29.8, 30.2, 29.6 and 30.0 mm and ranges 1.2, 1.0, 1.4, 0.8 and 1.1 mm. With A₂ = 0.577 for samples of 5, the upper control limit of the X-bar chart is about:",
+  "options": {
+   "A": "31.100 mm",
+   "B": "30.635 mm",
+   "C": "29.365 mm",
+   "D": "30.577 mm"
+  },
+  "answer": "B",
+  "explanation": "Centre line = (30.4 + 29.8 + 30.2 + 29.6 + 30.0) ÷ 5 = 30.0 mm. Average range = 5.5 ÷ 5 = 1.1 mm. UCL = 30.0 + 0.577 × 1.1 = 30.0 + 0.635 = 30.635 mm. (29.365 mm is the LCL.)"
+ },
+ {
+  "id": "FIN-CM215-087",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "On an X-bar chart, a sample mean falls outside the upper control limit. This indicates:",
+  "options": {
+   "A": "The chart was drawn wrongly and must be redone",
+   "B": "The process is in control and needs no action",
+   "C": "An assignable (special) cause that should be investigated",
+   "D": "Only random, common-cause variation in the process"
+  },
+  "answer": "C",
+  "explanation": "Points inside the limits with no pattern mean the process is in control. A point outside a limit, or a run or trend, signals an assignable cause."
+ },
+ {
+  "id": "FIN-CM215-088",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "Which of these is NOT one of the eight reasons quality control is important?",
+  "options": {
+   "A": "Raises employee morale",
+   "B": "Enhances goodwill",
+   "C": "Removes the need for customers",
+   "D": "Lowers production costs"
+  },
+  "answer": "C",
+  "explanation": "The eight reasons are: quality consciousness, lower production costs, customer satisfaction, goodwill, employee morale, better production methods, more sales and effective use of resources."
+ },
+ {
+  "id": "FIN-CM215-089",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "Computer-aided quality control (CAQC) is:",
+  "options": {
+   "A": "The use of computers to design products before they are made",
+   "B": "The use of computers to plan and control production machines",
+   "C": "The use of computers to inspect and test products during manufacture",
+   "D": "Manual inspection of a sample of finished goods at the end"
+  },
+  "answer": "C",
+  "explanation": "CAQC automates inspection and testing during manufacture. Designing is CAD; planning and controlling production machines is CAM."
+ },
+ {
+  "id": "FIN-CM215-090",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "The two segments of CAQC are:",
+  "options": {
+   "A": "Computer-Aided Design (CAD) and Manufacturing (CAM)",
+   "B": "Advanced Product Quality Planning (APQP) and PMI",
+   "C": "Statistical Process Control (SPC) and FMEA",
+   "D": "Computer-Aided Inspection (CAI) and Testing (CAT)"
+  },
+  "answer": "D",
+  "explanation": "CAI checks whether the part looks and measures right; CAT checks whether it performs right."
+ },
+ {
+  "id": "FIN-CM215-091",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "Which of these is NOT an objective of CAQC?",
+  "options": {
+   "A": "Increase productivity of the inspection process",
+   "B": "Reduce wastage from scrap or rework",
+   "C": "Increase lead time",
+   "D": "Reduce lead time"
+  },
+  "answer": "C",
+  "explanation": "The four objectives are: increase inspection productivity, increase overall productivity, reduce lead time, and reduce scrap and rework."
+ },
+ {
+  "id": "FIN-CM215-092",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "In the machine vision inspection chain, which step comes immediately after the camera captures the image?",
+  "options": {
+   "A": "Digitise the image",
+   "B": "Feature extraction",
+   "C": "Measurement software",
+   "D": "Operator console"
+  },
+  "answer": "A",
+  "explanation": "The chain is: source of light → object → camera → digitise → store → feature extraction → measurement software → operator console."
+ },
+ {
+  "id": "FIN-CM215-093",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "The correct order of the CAI workflow is:",
+  "options": {
+   "A": "Report → Evaluate → Compare → Align → CAD reference",
+   "B": "Align → CAD reference → Evaluate → Compare → Report",
+   "C": "Compare → Align → CAD reference → Report → Evaluate",
+   "D": "CAD reference → Align → Compare → Evaluate → Report"
+  },
+  "answer": "D",
+  "explanation": "The scanned part is aligned with the CAD reference, deviations are compared, judged against tolerances, then reported. The workflow is repeatable and automated."
+ },
+ {
+  "id": "FIN-CM215-094",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "Why does computer-aided inspection cause no mechanical wear?",
+  "options": {
+   "A": "Optical and scanning methods do not touch the part",
+   "B": "Parts are inspected only once a year, at stock-take",
+   "C": "Inspection is done by hand with simple gauges",
+   "D": "Only the CAD model is inspected, not the part"
+  },
+  "answer": "A",
+  "explanation": "Non-contact optical and scanning methods measure without touching, so neither the part nor the sensor wears."
+ },
+ {
+  "id": "FIN-CM215-095",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "In computer-aided testing, an overload test is used to find:",
+  "options": {
+   "A": "Performance under heat, cold and humidity",
+   "B": "Whether the product works under normal conditions",
+   "C": "The factor of safety built into the product",
+   "D": "The product life until failure"
+  },
+  "answer": "C",
+  "explanation": "Overload tests find the factor of safety. Fatigue/wear tests find life until failure; environment tests find performance under different conditions; functional tests check normal and simulated operation."
+ },
+ {
+  "id": "FIN-CM215-096",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "A fatigue or wear test in CAT is meant to find:",
+  "options": {
+   "A": "The cost of the product",
+   "B": "Whether dimensions match the CAD model",
+   "C": "The factor of safety",
+   "D": "The product life until failure"
+  },
+  "answer": "D",
+  "explanation": "Fatigue or wear tests run the product repeatedly to find how long it lasts before failing."
+ },
+ {
+  "id": "FIN-CM215-097",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "A bracket would fail at a load of 12,000 N and is designed to carry 4,000 N. Its factor of safety is:",
+  "options": {
+   "A": "0.33",
+   "B": "16,000",
+   "C": "3",
+   "D": "8,000"
+  },
+  "answer": "C",
+  "explanation": "Factor of safety = failure load ÷ design load = 12,000 ÷ 4,000 = 3: it is three times as strong as it needs to be."
+ },
+ {
+  "id": "FIN-CM215-098",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "Functional tests in CAT run the product under:",
+  "options": {
+   "A": "Stimulated conditions only",
+   "B": "Destructive loads only",
+   "C": "Normal and simulated conditions",
+   "D": "No conditions at all"
+  },
+  "answer": "C",
+  "explanation": "Functional tests confirm the product does its job under normal and simulated (computer-imitated) conditions."
+ },
+ {
+  "id": "FIN-CM215-099",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "Which of these is one of the four advantages of CAQC?",
+  "options": {
+   "A": "Use of non-contact sensors",
+   "B": "More manual sampling",
+   "C": "Less quality data",
+   "D": "Longer inspection queues"
+  },
+  "answer": "A",
+  "explanation": "The four advantages are data harvesting, 100% testing and inspection, non-contact sensors and computerised feedback control."
+ },
+ {
+  "id": "FIN-CM215-100",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "FAIR, a compliance report produced by quality software, stands for:",
+  "options": {
+   "A": "Final Assembly Inspection Record",
+   "B": "First Article Inspection Report",
+   "C": "Failure Analysis and Improvement Report",
+   "D": "Factory Audit and Inspection Review"
+  },
+  "answer": "B",
+  "explanation": "A First Article Inspection Report checks the first unit of a new production run against the design and improves traceability."
+ },
+ {
+  "id": "FIN-CM215-101",
+  "topic": "7. Computer-Aided Quality Control (CAQC)",
+  "question": "Failure mode and effects analysis (FMEA) is:",
+  "options": {
+   "A": "A planning framework for building quality in from design to production",
+   "B": "A calculation of how part tolerances add up in an assembly",
+   "C": "A list of ways a product or process could fail, their effects and remedies",
+   "D": "Dimension and tolerance data attached to a 3D CAD model"
+  },
+  "answer": "C",
+  "explanation": "FMEA anticipates how a product or process could fail, the effect of each failure and what to do about it. Dimension and tolerance data on a 3D CAD model is PMI; a planning framework for building quality in from design to production is APQP; working out how part tolerances add up in an assembly is a tolerance stack-up."
+ },
+ {
+  "id": "FIN-CM215-102",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "The branch of decision theory that asks what people actually do when they decide is:",
+  "options": {
+   "A": "Normative",
+   "B": "Descriptive",
+   "C": "Decision analysis",
+   "D": "Prescriptive"
+  },
+  "answer": "B",
+  "explanation": "Descriptive (positive) theory describes actual behaviour. Normative (prescriptive) theory asks what the best decision is for a fully rational decision maker."
+ },
+ {
+  "id": "FIN-CM215-103",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "Plan X earns ₦4,000,000 (probability 0.4), ₦1,500,000 (0.4) or a loss of ₦500,000 (0.2). Its expected value is:",
+  "options": {
+   "A": "₦2,100,000",
+   "B": "₦5,000,000",
+   "C": "₦1,666,667",
+   "D": "₦2,300,000"
+  },
+  "answer": "A",
+  "explanation": "EV = Σ (value × probability) = 0.4 × 4,000,000 + 0.4 × 1,500,000 + 0.2 × (−500,000) = 1,600,000 + 600,000 − 100,000 = ₦2,100,000. (₦2,300,000 forgets that the loss is negative.)"
+ },
+ {
+  "id": "FIN-CM215-104",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "Plan Y earns ₦2,500,000 (0.4), ₦2,000,000 (0.4) or ₦1,000,000 (0.2), and Plan X has an expected value of ₦2,100,000. Using expected value, the firm should choose:",
+  "options": {
+   "A": "Plan Y, because it never makes a loss in any outcome",
+   "B": "Either, because the EVs are equal at ₦2,100,000",
+   "C": "Plan Y, because its EV of ₦2,200,000 is higher than X's",
+   "D": "Plan X, because its EV is higher than Plan Y's ₦2,000,000"
+  },
+  "answer": "D",
+  "explanation": "EV(Y) = 0.4 × 2,500,000 + 0.4 × 2,000,000 + 0.2 × 1,000,000 = 1,000,000 + 800,000 + 200,000 = ₦2,000,000. Plan X's ₦2,100,000 is higher, so the EV rule picks X."
+ },
+ {
+  "id": "FIN-CM215-105",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "The correct order of Simon's decision-making model is:",
+  "options": {
+   "A": "Intelligence → design → choice",
+   "B": "Choice → design → intelligence",
+   "C": "Design → intelligence → choice",
+   "D": "Intelligence → choice → design"
+  },
+  "answer": "A",
+  "explanation": "Intelligence spots the problem and gathers information; design develops alternatives; choice selects one. Implementation and review follow."
+ },
+ {
+  "id": "FIN-CM215-106",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "Reordering stock when it reaches the reorder level is a:",
+  "options": {
+   "A": "Structured decision, typical of operational management",
+   "B": "Semi-structured decision, typical of middle management",
+   "C": "Strategic decision",
+   "D": "Unstructured decision, typical of senior management"
+  },
+  "answer": "A",
+  "explanation": "Structured decisions are routine and repetitive with clear rules. Entering a new market is unstructured; setting a branch budget is semi-structured."
+ },
+ {
+  "id": "FIN-CM215-107",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "Which information system gives interactive, model-based 'what if' analysis for semi-structured and unstructured problems?",
+  "options": {
+   "A": "Office automation system (OAS)",
+   "B": "Decision support system (DSS)",
+   "C": "Transaction processing system (TPS)",
+   "D": "Management information system (MIS)"
+  },
+  "answer": "B",
+  "explanation": "A DSS supports 'what if' analysis, with the user making the final decision. An MIS gives fixed, periodic reports for structured decisions."
+ },
+ {
+  "id": "FIN-CM215-108",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "An executive support system (ESS) differs from an MIS mainly because it:",
+  "options": {
+   "A": "Gives fixed, routine reports to middle managers only",
+   "B": "Serves senior managers, combining internal and external data",
+   "C": "Records daily sales transactions at the point of sale",
+   "D": "Supports only typists and clerks with word processing"
+  },
+  "answer": "B",
+  "explanation": "ESS/EIS is strategic, for senior managers, with dashboards, KPIs and drill-down using internal and external data."
+ },
+ {
+  "id": "FIN-CM215-109",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "In an expert system, the part that applies the stored rules to reach advice is the:",
+  "options": {
+   "A": "Data dictionary",
+   "B": "User interface",
+   "C": "Knowledge base",
+   "D": "Inference engine"
+  },
+  "answer": "D",
+  "explanation": "The knowledge base stores facts and rules; the inference engine applies them; the user interface explains the advice."
+ },
+ {
+  "id": "FIN-CM215-110",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "In Sprague and Carlson's DSS components, the DGMS is the:",
+  "options": {
+   "A": "Database management system (the data component)",
+   "B": "Dialogue generation and management system (the interface)",
+   "C": "Model-base management system (the model component)",
+   "D": "Group decision support system (for team decisions)"
+  },
+  "answer": "B",
+  "explanation": "The three components are DBMS (data), MBMS (models) and DGMS (dialogue, i.e. the user interface)."
+ },
+ {
+  "id": "FIN-CM215-111",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "An ATM withdrawal recorded in the bank's core system is an example of:",
+  "options": {
+   "A": "OLAP (online analytical processing)",
+   "B": "Predictive analytics",
+   "C": "An executive dashboard",
+   "D": "OLTP (online transaction processing)"
+  },
+  "answer": "D",
+  "explanation": "OLTP records day-to-day transactions with many short entries. OLAP analyses that data from many angles, e.g. deposits by state, branch and quarter."
+ },
+ {
+  "id": "FIN-CM215-112",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "A shop has fixed costs of ₦3,600,000, price ₦2,000 per job and variable cost ₦1,200 per job. Goal Seek sets Profit to 0 by changing Units. The answer is:",
+  "options": {
+   "A": "3,000 jobs",
+   "B": "4,500 jobs",
+   "C": "1,800 jobs",
+   "D": "2,250 jobs"
+  },
+  "answer": "B",
+  "explanation": "Profit = Units × (2,000 − 1,200) − 3,600,000 = 0, so Units = 3,600,000 ÷ 800 = 4,500 jobs. (1,800 divides by the price; 3,000 by the variable cost.)"
+ },
+ {
+  "id": "FIN-CM215-113",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "Which Excel tool finds the ONE input value that makes a formula give a target result?",
+  "options": {
+   "A": "Data Table",
+   "B": "Scenario Manager",
+   "C": "Goal Seek",
+   "D": "PivotTable"
+  },
+  "answer": "C",
+  "explanation": "Goal Seek works backwards from a target with one changing cell. For many changing cells with constraints, use Solver."
+ },
+ {
+  "id": "FIN-CM215-114",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "The maximum number of variables an Excel Data Table can handle is:",
+  "options": {
+   "A": "32",
+   "B": "Two",
+   "C": "One",
+   "D": "200"
+  },
+  "answer": "B",
+  "explanation": "A data table takes one or two variables (any number of values for each). Scenarios allow up to 32 changing cells; Solver up to 200 decision variable cells."
+ },
+ {
+  "id": "FIN-CM215-115",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "In Excel's Scenario Manager, the limit of 32 applies to:",
+  "options": {
+   "A": "The number of reports",
+   "B": "Changing cells per scenario",
+   "C": "Decision variables in Solver",
+   "D": "The number of scenarios in a workbook"
+  },
+  "answer": "B",
+  "explanation": "Each scenario can have up to 32 changing cells; there can be any number of scenarios."
+ },
+ {
+  "id": "FIN-CM215-116",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "A Solver constraint that forces a decision cell to be 0 or 1 is written as:",
+  "options": {
+   "A": "dif",
+   "B": "bin",
+   "C": ">=",
+   "D": "int"
+  },
+  "answer": "B",
+  "explanation": "bin means binary (0 or 1), int means integer, and dif means all different."
+ },
+ {
+  "id": "FIN-CM215-117",
+  "topic": "9. Computer Application in Investment",
+  "question": "A project costs ₦8,000,000 today and returns ₦3,000,000, ₦3,500,000 and ₦4,000,000 at the end of Years 1 to 3. At a cost of capital of 10%, its NPV is about:",
+  "options": {
+   "A": "₦8,625,094",
+   "B": "₦2,500,000",
+   "C": "₦625,094",
+   "D": "₦568,267"
+  },
+  "answer": "C",
+  "explanation": "PVs: 3,000,000 ÷ 1.1 = 2,727,273; 3,500,000 ÷ 1.1² = 2,892,562; 4,000,000 ÷ 1.1³ = 3,005,259. Total = 8,625,094. NPV = 8,625,094 − 8,000,000 ≈ ₦625,094. (₦2,500,000 ignores discounting; ₦8,625,094 is the PV of inflows only.)"
+ },
+ {
+  "id": "FIN-CM215-118",
+  "topic": "9. Computer Application in Investment",
+  "question": "With the rate in B1, the Year 0 outlay (negative) in B2 and the Year 1–3 inflows in B3:B5, which Excel formula gives the correct NPV?",
+  "options": {
+   "A": "=NPV(B1,B2:B5)",
+   "B": "=IRR(B2:B5)",
+   "C": "=NPV(B1,B2:B5)+B2",
+   "D": "=NPV(B1,B3:B5)+B2"
+  },
+  "answer": "D",
+  "explanation": "Excel's NPV() treats its first value as arriving at the end of Year 1, so the Year 0 outlay must be added outside the function."
+ },
+ {
+  "id": "FIN-CM215-119",
+  "topic": "9. Computer Application in Investment",
+  "question": "If the same project is entered as =NPV(10%, B2:B5), with the outlay inside the range, the result is about:",
+  "options": {
+   "A": "₦687,603",
+   "B": "₦568,267",
+   "C": "₦0",
+   "D": "₦625,094"
+  },
+  "answer": "B",
+  "explanation": "Every flow, including the outlay, is pushed one year later, so the answer is the true NPV ÷ 1.1 = 625,094 ÷ 1.1 ≈ ₦568,267. This is the most common spreadsheet error in appraisal."
+ },
+ {
+  "id": "FIN-CM215-120",
+  "topic": "9. Computer Application in Investment",
+  "question": "For the same project (NPV ₦625,094 at 10%), the IRR must be:",
+  "options": {
+   "A": "Above 10%, so the project should be accepted",
+   "B": "Exactly 10%",
+   "C": "Impossible to find because the NPV is positive",
+   "D": "Below 10%, so the project should be rejected"
+  },
+  "answer": "A",
+  "explanation": "IRR is the rate at which NPV = 0. NPV is positive at 10% and falls as the rate rises, so the IRR is above 10% (about 14.2%). Since IRR exceeds the cost of capital, accept."
+ },
+ {
+  "id": "FIN-CM215-121",
+  "topic": "9. Computer Application in Investment",
+  "question": "Which statement about Excel's IRR() function is correct?",
+  "options": {
+   "A": "It needs a discount rate as its first argument, like NPV()",
+   "B": "Its range includes the Year 0 outlay and needs both negative and positive values",
+   "C": "It always returns an answer on the first try, without a guess",
+   "D": "Its range must exclude the Year 0 outlay, which is added after"
+  },
+  "answer": "B",
+  "explanation": "=IRR(values, [guess]) includes the outlay. It iterates from the guess (10% if omitted) and returns #NUM! after 20 tries without an answer."
+ },
+ {
+  "id": "FIN-CM215-122",
+  "topic": "9. Computer Application in Investment",
+  "question": "If Excel's IRR() is used without a guess, the starting guess it uses is:",
+  "options": {
+   "A": "5%",
+   "B": "10%",
+   "C": "0%",
+   "D": "the cost of capital"
+  },
+  "answer": "B",
+  "explanation": "The default guess is 10%. IRR repeats until accurate to 0.00001% and returns #NUM! if it finds no answer after 20 tries."
+ },
+ {
+  "id": "FIN-CM215-123",
+  "topic": "9. Computer Application in Investment",
+  "question": "XNPV differs from NPV because XNPV:",
+  "options": {
+   "A": "Can only handle two cash flows, an outlay and a single return",
+   "B": "Ignores the time value of money and simply adds up the cash flows",
+   "C": "Handles irregular dates and does not discount the first value (the outlay)",
+   "D": "Requires the outlay to be added outside the function, as NPV does"
+  },
+  "answer": "C",
+  "explanation": "XNPV(rate, values, dates) is for irregular dates; the first value falls on the first date and is not discounted."
+ },
+ {
+  "id": "FIN-CM215-124",
+  "topic": "9. Computer Application in Investment",
+  "question": "For the same project (outlay ₦8,000,000; inflows ₦3,000,000, ₦3,500,000, ₦4,000,000), the payback period is:",
+  "options": {
+   "A": "2.00 years",
+   "B": "2.67 years",
+   "C": "2.38 years",
+   "D": "3.00 years"
+  },
+  "answer": "C",
+  "explanation": "Cumulative cash flow: −8,000,000; −5,000,000 after Year 1; −1,500,000 after Year 2; +2,500,000 after Year 3. Payback = 2 + 1,500,000 ÷ 4,000,000 = 2.375 ≈ 2.38 years."
+ },
+ {
+  "id": "FIN-CM215-125",
+  "topic": "9. Computer Application in Investment",
+  "question": "Which is a weakness of the simple payback method?",
+  "options": {
+   "A": "It ignores the time value of money and flows after payback",
+   "B": "It uses discounted cash flows, which makes it complex",
+   "C": "It cannot be calculated in a spreadsheet at all",
+   "D": "It always gives the same answer as the NPV method"
+  },
+  "answer": "A",
+  "explanation": "Payback ignores both the time value of money and anything after payback. Discounted payback fixes only the time-value weakness. Excel has no payback function, but a cumulative column does the job."
+ },
+ {
+  "id": "FIN-CM215-126",
+  "topic": "9. Computer Application in Investment",
+  "question": "=PMT(10%, 3, 2000000) gives the equal annual payment on a ₦2,000,000 loan over 3 years. The result is about:",
+  "options": {
+   "A": "(₦804,230)",
+   "B": "(₦733,333)",
+   "C": "(₦866,667)",
+   "D": "(₦666,667)"
+  },
+  "answer": "A",
+  "explanation": "PMT = 2,000,000 × 0.10 ÷ (1 − 1.10⁻³) ≈ ₦804,230, shown negative because it is a payment out. (₦666,667 is 2,000,000 ÷ 3, ignoring interest.)"
+ },
+ {
+  "id": "FIN-CM215-127",
+  "topic": "9. Computer Application in Investment",
+  "question": "=FV(10%, 2, 0, -200000) returns:",
+  "options": {
+   "A": "₦220,000",
+   "B": "₦240,000",
+   "C": "₦165,289",
+   "D": "₦242,000"
+  },
+  "answer": "D",
+  "explanation": "FV = 200,000 × 1.1² = 200,000 × 1.21 = ₦242,000. (₦240,000 is simple interest; ₦165,289 is a present value.)"
+ },
+ {
+  "id": "FIN-CM215-128",
+  "topic": "9. Computer Application in Investment",
+  "question": "Choosing which projects to undertake to maximise total NPV within a fixed budget, using binary 0/1 decision cells, is done with:",
+  "options": {
+   "A": "A one-variable Data Table",
+   "B": "A stock chart",
+   "C": "Goal Seek",
+   "D": "Solver"
+  },
+  "answer": "D",
+  "explanation": "Capital rationing is an optimisation with constraints, which is Solver's job. Goal Seek handles only one changing cell and no constraints."
+ },
+ {
+  "id": "FIN-CM215-129",
+  "topic": "9. Computer Application in Investment",
+  "question": "Which statement about NIBSS is correct?",
+  "options": {
+   "A": "It is owned by the licensed banks and the CBN together",
+   "B": "It only clears cheques between commercial banks",
+   "C": "It is a department of the CBN in Abuja",
+   "D": "It is owned by one commercial bank as a subsidiary"
+  },
+  "answer": "A",
+  "explanation": "NIBSS (incorporated 1993) is owned by all licensed banks and the CBN and runs services such as NIP, BVN, cheque clearing and direct debit. It is not a CBN department."
+ }
+]

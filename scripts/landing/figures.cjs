@@ -28,9 +28,10 @@ const CATALOGUE_MIGRATIONS = {
   '20261025120000_link_first_semester_courses.sql': 'three more content links',
   '20261113090000_study_guide_imports.sql': 'study guide functions only; nothing changes when it is applied',
   '20261113100200_study_guide_acc121.sql': 'ACC 121 and its content link: notes and theory, no question bank, so it is not counted',
+  '20261129102000_institutional_catalogue_300_level.sql': 'more catalogue courses, with no content link',
 }
 const CATALOGUE_COURSES = ['20260923160000_institutional_course_catalogue.sql', '20260930100000_master_course_catalog_v1_1.sql',
-  '20261020100000_bua_300l_catalogue_correction.sql']
+  '20261020100000_bua_300l_catalogue_correction.sql', '20261129102000_institutional_catalogue_300_level.sql']
 const CATALOGUE_LINKS = '20261025120000_link_first_semester_courses.sql'
 
 const migration = name => fs.readFileSync(path.join(ROOT, MIGRATIONS, name), 'utf8')
@@ -85,11 +86,17 @@ function readyCourses() {
   const seeded = registry()
   const seededKeys = new Set(seeded.values())
   const linked = linkedRegistryIds()
-  // A copy (BUA203, LAG-BUA210) publishes a bank already counted under its source course: the same course and the same
-  // questions, so it adds neither (owner, 25 Nov 2026).
-  const counted = IMPORTS.filter(entry => !entry.copyOf)
-  const imported = new Map(counted.map(entry => [entry.contentKey, entry]))
-  assert.equal(imported.size, counted.length, 'one import per course')
+  // A copy (BUA203, LAG-BUA210, ACS213) publishes a bank already counted under its source course: the same questions, so
+  // it adds neither (owner, 25 Nov 2026). A replacement (ENT211's new bank, 28 Nov 2026) or a revision (the replacement
+  // banks, 28 Nov 2026) takes the place of the import before it, so a course counts its last import.
+  const imported = new Map()
+  for (const entry of IMPORTS.filter(row => !row.copyOf)) {
+    const earlier = imported.get(entry.contentKey)
+    assert.ok(earlier === undefined || entry.replaces === earlier.migration || entry.revises === earlier.migration,
+      `${entry.contentKey}: one import per course, or a replacement or revision of its last`)
+    imported.set(entry.contentKey, entry)
+  }
+  const counted = [...imported.values()]
   for (const id of linked) assert.ok(seeded.has(id), `catalogue link to an unknown course ${id}`)
   const ready = []
   for (const [id, key] of seeded) {
@@ -104,8 +111,9 @@ function readyCourses() {
       assert.ok(!entry.newCourse, `${entry.contentKey} is seeded, not new`)
       continue
     }
-    // A course created for its official bank: its migration registers it and links its catalogue course.
-    assert.equal(entry.newCourse, true, `${entry.contentKey} has no seeded course`)
+    // A course created for its official bank: its first import registers it and links its catalogue course.
+    assert.equal(IMPORTS.find(row => !row.copyOf && row.contentKey === entry.contentKey).newCourse, true,
+      `${entry.contentKey} has no seeded course`)
     if (entry.expected.bank > 0) ready.push({ key: entry.contentKey, questions: entry.expected.bank })
   }
   return ready.sort((a, b) => (a.key < b.key ? -1 : 1))

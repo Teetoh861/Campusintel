@@ -1,0 +1,1458 @@
+[
+ {
+  "id": "ECO205-001",
+  "topic": "1. Structure and Overview of the Nigerian Economy",
+  "question": "Economic structure refers to:",
+  "options": {
+   "A": "Government policies only, such as taxes and spending plans",
+   "B": "Industrial output only, from factories and manufacturing plants",
+   "C": "Financial markets only, such as banks and the stock exchange",
+   "D": "How an economy's output, employment and trade are divided among sectors"
+  },
+  "answer": "D",
+  "explanation": "Structure is the make-up of the economy across sectors and how they are linked."
+ },
+ {
+  "id": "ECO205-002",
+  "topic": "1. Structure and Overview of the Nigerian Economy",
+  "question": "The primary sector includes:",
+  "options": {
+   "A": "Manufacturing",
+   "B": "Banking",
+   "C": "Agriculture and mining",
+   "D": "Trade"
+  },
+  "answer": "C",
+  "explanation": "The primary sector takes resources directly from nature."
+ },
+ {
+  "id": "ECO205-003",
+  "topic": "1. Structure and Overview of the Nigerian Economy",
+  "question": "Manufacturing and construction belong to the:",
+  "options": {
+   "A": "Informal sector only",
+   "B": "Tertiary sector",
+   "C": "Secondary sector",
+   "D": "Primary sector"
+  },
+  "answer": "C",
+  "explanation": "The secondary sector turns raw materials into finished goods."
+ },
+ {
+  "id": "ECO205-004",
+  "topic": "1. Structure and Overview of the Nigerian Economy",
+  "question": "Banking, trade and telecommunications belong to the:",
+  "options": {
+   "A": "Tertiary sector",
+   "B": "Extractive sector",
+   "C": "Primary sector",
+   "D": "Secondary sector"
+  },
+  "answer": "A",
+  "explanation": "These are services."
+ },
+ {
+  "id": "ECO205-005",
+  "topic": "1. Structure and Overview of the Nigerian Economy",
+  "question": "Structural transformation usually involves a shift of output and labour from:",
+  "options": {
+   "A": "Agriculture to industry and services",
+   "B": "Services to agriculture and mining",
+   "C": "Industry and services to agriculture",
+   "D": "Manufacturing and trade to farming"
+  },
+  "answer": "A",
+  "explanation": "This is the Clark–Fisher three-sector pattern as income per head rises."
+ },
+ {
+  "id": "ECO205-006",
+  "topic": "1. Structure and Overview of the Nigerian Economy",
+  "question": "Nigeria's economy, with a small modern sector beside a large traditional sector, is described as a:",
+  "options": {
+   "A": "Closed economy",
+   "B": "Command economy",
+   "C": "Dual economy",
+   "D": "Developed economy"
+  },
+  "answer": "C",
+  "explanation": "Dualism: modern oil, banking and telecoms beside subsistence farming and petty trade."
+ },
+ {
+  "id": "ECO205-007",
+  "topic": "1. Structure and Overview of the Nigerian Economy",
+  "question": "In the 2019-base GDP series published by the NBS in 2025, the largest broad sector of the Nigerian economy is:",
+  "options": {
+   "A": "Agriculture",
+   "B": "Services",
+   "C": "Industry",
+   "D": "Mining"
+  },
+  "answer": "B",
+  "explanation": "Services were 53.09% of GDP in the 2019 base year, agriculture 25.83% and industry 21.08%."
+ },
+ {
+  "id": "ECO205-008",
+  "topic": "1. Structure and Overview of the Nigerian Economy",
+  "question": "In the 2019 base year, the largest single economic activity in Nigeria's GDP was:",
+  "options": {
+   "A": "Telecommunications",
+   "B": "Real estate",
+   "C": "Crude petroleum and natural gas",
+   "D": "Crop production"
+  },
+  "answer": "D",
+  "explanation": "Crop production was 17.58%, just ahead of trade (17.42%). Crude oil and gas were only 5.85%."
+ },
+ {
+  "id": "ECO205-009",
+  "topic": "1. Structure and Overview of the Nigerian Economy",
+  "question": "Which statement best describes oil in the Nigerian economy?",
+  "options": {
+   "A": "It is a small share of GDP but the main FX earner",
+   "B": "It employs most of the labour force in Nigeria",
+   "C": "It is the largest share of GDP and of employment",
+   "D": "It is unimportant to exports and government revenue"
+  },
+  "answer": "A",
+  "explanation": "This paradox is a key feature: oil earns most export income but is a small part of output and employs few people."
+ },
+ {
+  "id": "ECO205-010",
+  "topic": "1. Structure and Overview of the Nigerian Economy",
+  "question": "GDP rebasing means:",
+  "options": {
+   "A": "Changing the national currency and the unit in which output is reported",
+   "B": "Raising taxes to widen the revenue base used to finance the budget",
+   "C": "Printing more money so that the measured value of national output rises",
+   "D": "Changing the base year for real GDP so figures reflect the current economic structure"
+  },
+  "answer": "D",
+  "explanation": "Rebasing changes how output is measured and weighted, not how much is produced."
+ },
+ {
+  "id": "ECO205-011",
+  "topic": "1. Structure and Overview of the Nigerian Economy",
+  "question": "In the 2014 rebasing, Nigeria's GDP base year moved from:",
+  "options": {
+   "A": "2000 to 2014",
+   "B": "1990 to 2010",
+   "C": "2010 to 2019",
+   "D": "1980 to 2000"
+  },
+  "answer": "B",
+  "explanation": "The 2014 exercise moved the base from 1990 to 2010; the 2025 exercise moved it to 2019."
+ },
+ {
+  "id": "ECO205-012",
+  "topic": "2. Economic Ideology and Systems",
+  "question": "An economic ideology is:",
+  "options": {
+   "A": "A set of beliefs and ideas about how an economy should be organised",
+   "B": "A market system only, with no role at all for government",
+   "C": "A tax policy chosen to raise government revenue each year",
+   "D": "A legal system for settling disputes in the economy"
+  },
+  "answer": "A",
+  "explanation": "Ideology covers who should own resources, make decisions and share income."
+ },
+ {
+  "id": "ECO205-013",
+  "topic": "2. Economic Ideology and Systems",
+  "question": "Capitalism is based mainly on:",
+  "options": {
+   "A": "Communal ownership of the means of production",
+   "B": "No ownership rights over any property",
+   "C": "Private ownership of the means of production",
+   "D": "State ownership of the means of production"
+  },
+  "answer": "C",
+  "explanation": "Private ownership, the price mechanism, profit and competition."
+ },
+ {
+  "id": "ECO205-014",
+  "topic": "2. Economic Ideology and Systems",
+  "question": "The 'invisible hand' idea is associated with:",
+  "options": {
+   "A": "Adam Smith",
+   "B": "John Maynard Keynes",
+   "C": "David Ricardo",
+   "D": "Karl Marx"
+  },
+  "answer": "A",
+  "explanation": "Adam Smith, The Wealth of Nations (1776)."
+ },
+ {
+  "id": "ECO205-015",
+  "topic": "2. Economic Ideology and Systems",
+  "question": "Laissez-faire means:",
+  "options": {
+   "A": "Socialist planning by a central authority",
+   "B": "Total government control of every part of the economy",
+   "C": "Little or no government interference in the economy",
+   "D": "Price controls imposed on essential goods"
+  },
+  "answer": "C",
+  "explanation": "Leaving the market to work on its own."
+ },
+ {
+  "id": "ECO205-016",
+  "topic": "2. Economic Ideology and Systems",
+  "question": "Socialism is associated with:",
+  "options": {
+   "A": "Milton Friedman",
+   "B": "Alfred Marshall",
+   "C": "Adam Smith",
+   "D": "Karl Marx"
+  },
+  "answer": "D",
+  "explanation": "Marx's ideas underlie socialism and communism: state or collective ownership and central planning."
+ },
+ {
+  "id": "ECO205-017",
+  "topic": "2. Economic Ideology and Systems",
+  "question": "A key demerit of capitalism is:",
+  "options": {
+   "A": "Shortages caused by central planning",
+   "B": "Lack of consumer choice",
+   "C": "Weak incentives to work",
+   "D": "Inequality of income and wealth"
+  },
+  "answer": "D",
+  "explanation": "Capitalism is efficient but tends to widen inequality and under-provide public goods."
+ },
+ {
+  "id": "ECO205-018",
+  "topic": "2. Economic Ideology and Systems",
+  "question": "A key demerit of socialism is:",
+  "options": {
+   "A": "Too many private firms in key industries",
+   "B": "Excess consumer choice and product variety",
+   "C": "Inefficiency, weak incentives and shortages",
+   "D": "Too much competition between private firms"
+  },
+  "answer": "C",
+  "explanation": "Central planning often leads to waste, bureaucracy and shortages."
+ },
+ {
+  "id": "ECO205-019",
+  "topic": "2. Economic Ideology and Systems",
+  "question": "An economy in which both the private sector and the government own and run enterprises is a:",
+  "options": {
+   "A": "Traditional economy",
+   "B": "Mixed economy",
+   "C": "Barter economy",
+   "D": "Command economy"
+  },
+  "answer": "B",
+  "explanation": "Most countries, including Nigeria, are mixed economies."
+ },
+ {
+  "id": "ECO205-020",
+  "topic": "2. Economic Ideology and Systems",
+  "question": "Section 16 of Nigeria's 1999 Constitution, which sets out economic objectives, is found in Chapter II. These provisions are:",
+  "options": {
+   "A": "Applicable only to states",
+   "B": "Enforceable in court as rights",
+   "C": "Non-justiciable guiding principles",
+   "D": "Repealed"
+  },
+  "answer": "C",
+  "explanation": "Section 6(6)(c) makes Chapter II non-justiciable."
+ },
+ {
+  "id": "ECO205-021",
+  "topic": "2. Economic Ideology and Systems",
+  "question": "Section 16(2)(c) of the Constitution says the economic system must not permit:",
+  "options": {
+   "A": "Foreign investment in any sector of the Nigerian economy",
+   "B": "Private ownership of any business or property by citizens",
+   "C": "Any taxation of income, profits or property by government",
+   "D": "The concentration of wealth or the means of production in a few hands"
+  },
+  "answer": "D",
+  "explanation": "This supports the mixed, welfare-oriented character of Nigeria's economy."
+ },
+ {
+  "id": "ECO205-022",
+  "topic": "2. Economic Ideology and Systems",
+  "question": "The Nigerian Enterprises Promotion (Indigenisation) Decrees were issued in:",
+  "options": {
+   "A": "1999 and 2004",
+   "B": "1972 and 1977",
+   "C": "1986 and 1989",
+   "D": "1960 and 1963"
+  },
+  "answer": "B",
+  "explanation": "They reserved certain businesses for Nigerians and required Nigerian equity in others."
+ },
+ {
+  "id": "ECO205-023",
+  "topic": "3. Development Objectives, Plans and Reforms",
+  "question": "Nigeria's First National Development Plan covered:",
+  "options": {
+   "A": "1981–1985",
+   "B": "1970–1974",
+   "C": "1975–1980",
+   "D": "1962–1968"
+  },
+  "answer": "D",
+  "explanation": "It was the first plan after independence and was disrupted by the civil war."
+ },
+ {
+  "id": "ECO205-024",
+  "topic": "3. Development Objectives, Plans and Reforms",
+  "question": "The five national objectives were set out in the:",
+  "options": {
+   "A": "Third National Development Plan (1975–1980)",
+   "B": "First National Development Plan (1962–1968)",
+   "C": "Vision 2010 economic blueprint (1996)",
+   "D": "Second National Development Plan (1970–1974)"
+  },
+  "answer": "D",
+  "explanation": "They include a united, strong and self-reliant nation and a just and egalitarian society."
+ },
+ {
+  "id": "ECO205-025",
+  "topic": "3. Development Objectives, Plans and Reforms",
+  "question": "The Third National Development Plan (1975–1980) was financed largely by:",
+  "options": {
+   "A": "IMF loans",
+   "B": "Agricultural exports",
+   "C": "The oil boom",
+   "D": "Foreign aid"
+  },
+  "answer": "C",
+  "explanation": "It was the largest plan, funded by high oil revenue."
+ },
+ {
+  "id": "ECO205-026",
+  "topic": "3. Development Objectives, Plans and Reforms",
+  "question": "The Fourth National Development Plan (1981–1985) was the first to involve:",
+  "options": {
+   "A": "ECOWAS",
+   "B": "The military",
+   "C": "Local governments",
+   "D": "The private sector"
+  },
+  "answer": "C",
+  "explanation": "Local governments were brought into planning for the first time."
+ },
+ {
+  "id": "ECO205-027",
+  "topic": "3. Development Objectives, Plans and Reforms",
+  "question": "The Structural Adjustment Programme (SAP) was introduced in:",
+  "options": {
+   "A": "October 1960",
+   "B": "July 1986",
+   "C": "January 1999",
+   "D": "May 2023"
+  },
+  "answer": "B",
+  "explanation": "SAP began in July 1986 under the Babangida government."
+ },
+ {
+  "id": "ECO205-028",
+  "topic": "3. Development Objectives, Plans and Reforms",
+  "question": "Which was a major SAP measure?",
+  "options": {
+   "A": "Creating more commodity marketing boards to fix farm prices",
+   "B": "Fixing the exchange rate of the naira by government decree",
+   "C": "Nationalising commercial banks to control the flow of credit",
+   "D": "A market-set exchange rate through the SFEM (Second-tier FX Market)"
+  },
+  "answer": "D",
+  "explanation": "SFEM (1986) devalued the naira. SAP also abolished commodity boards and deregulated interest rates."
+ },
+ {
+  "id": "ECO205-029",
+  "topic": "3. Development Objectives, Plans and Reforms",
+  "question": "The four goals of NEEDS (2004–2007) were wealth creation, employment generation, poverty reduction and:",
+  "options": {
+   "A": "Nationalisation",
+   "B": "Import substitution",
+   "C": "Military reform",
+   "D": "Value re-orientation"
+  },
+  "answer": "D",
+  "explanation": "NEEDS was mirrored at state level by SEEDS and at local level by LEEDS."
+ },
+ {
+  "id": "ECO205-030",
+  "topic": "3. Development Objectives, Plans and Reforms",
+  "question": "The Economic Recovery and Growth Plan (ERGP, 2017–2020) was introduced after:",
+  "options": {
+   "A": "The civil war",
+   "B": "The 1986 oil crash",
+   "C": "The 2016 recession",
+   "D": "Independence"
+  },
+  "answer": "C",
+  "explanation": "Its three objectives: restore growth, invest in the Nigerian people, build a globally competitive economy."
+ },
+ {
+  "id": "ECO205-031",
+  "topic": "3. Development Objectives, Plans and Reforms",
+  "question": "Which is a common reason Nigerian development plans failed?",
+  "options": {
+   "A": "Too much diversification away from crude oil",
+   "B": "An excess of accurate data available to planners",
+   "C": "Dependence on oil revenue and policy inconsistency",
+   "D": "Low population and too few consumers to serve"
+  },
+  "answer": "C",
+  "explanation": "Plans collapsed with oil prices and were often abandoned when governments changed."
+ },
+ {
+  "id": "ECO205-032",
+  "topic": "3. Development Objectives, Plans and Reforms",
+  "question": "Nigeria removed the petrol subsidy and unified its foreign exchange market in:",
+  "options": {
+   "A": "1986",
+   "B": "2005",
+   "C": "2016",
+   "D": "2023"
+  },
+  "answer": "D",
+  "explanation": "Subsidy removal was announced in May 2023 and FX unification followed in June 2023."
+ },
+ {
+  "id": "ECO205-033",
+  "topic": "4. Natural Resources",
+  "question": "Crude oil was first discovered in commercial quantity in Nigeria in 1956 at:",
+  "options": {
+   "A": "Warri",
+   "B": "Bonny",
+   "C": "Port Harcourt",
+   "D": "Oloibiri"
+  },
+  "answer": "D",
+  "explanation": "Oloibiri is in present-day Bayelsa State; exports began in 1958."
+ },
+ {
+  "id": "ECO205-034",
+  "topic": "4. Natural Resources",
+  "question": "Nigeria joined OPEC in:",
+  "options": {
+   "A": "1958",
+   "B": "1960",
+   "C": "1980",
+   "D": "1971"
+  },
+  "answer": "D",
+  "explanation": "Nigeria became an OPEC member in 1971."
+ },
+ {
+  "id": "ECO205-035",
+  "topic": "4. Natural Resources",
+  "question": "Which of these is a non-renewable resource?",
+  "options": {
+   "A": "Crude oil",
+   "B": "Solar radiation",
+   "C": "Wind",
+   "D": "Forests"
+  },
+  "answer": "A",
+  "explanation": "Fossil fuels and minerals exist in fixed stocks."
+ },
+ {
+  "id": "ECO205-036",
+  "topic": "4. Natural Resources",
+  "question": "Solar radiation, wind and tides are examples of:",
+  "options": {
+   "A": "Mineral resources",
+   "B": "Exhaustible resources",
+   "C": "Biological resources",
+   "D": "Flow resources"
+  },
+  "answer": "D",
+  "explanation": "Flow resources are renewed by natural processes; biological resources are plants and animals."
+ },
+ {
+  "id": "ECO205-037",
+  "topic": "4. Natural Resources",
+  "question": "The 'resource curse' refers to:",
+  "options": {
+   "A": "Resource-rich countries often growing slowly, with more corruption and conflict",
+   "B": "A lack of natural resources that holds back a country's development",
+   "C": "Rapid industrialisation driven by the export of natural resources",
+   "D": "High resource exports always leading to faster economic growth"
+  },
+  "answer": "A",
+  "explanation": "Overdependence on a natural resource can harm development."
+ },
+ {
+  "id": "ECO205-038",
+  "topic": "4. Natural Resources",
+  "question": "Dutch disease describes how a resource boom:",
+  "options": {
+   "A": "Increases manufacturing exports by lowering the costs of production",
+   "B": "Raises the real exchange rate, making other tradable sectors less competitive",
+   "C": "Raises farm output by making agricultural exports more competitive",
+   "D": "Makes the currency depreciate, so that other exports become cheaper"
+  },
+  "answer": "B",
+  "explanation": "In Nigeria, agriculture declined after the 1970s oil boom in this way."
+ },
+ {
+  "id": "ECO205-039",
+  "topic": "4. Natural Resources",
+  "question": "Nigeria's natural gas reserves are best described as:",
+  "options": {
+   "A": "The largest in Africa, at over 200 trillion cubic feet",
+   "B": "Negligible, at under 5 trillion cubic feet",
+   "C": "Smaller than Ghana's, at about 20 trillion cubic feet",
+   "D": "Fully used, with no gas flared at oil fields"
+  },
+  "answer": "A",
+  "explanation": "Proven gas reserves were about 215 trillion cubic feet at 1 January 2026 (NUPRC). Much gas produced with oil has historically been flared."
+ },
+ {
+  "id": "ECO205-040",
+  "topic": "4. Natural Resources",
+  "question": "Which environmental problem is most associated with the Niger Delta?",
+  "options": {
+   "A": "Gully erosion only",
+   "B": "Desertification",
+   "C": "Glacier melt",
+   "D": "Oil spills and gas flaring"
+  },
+  "answer": "D",
+  "explanation": "Desertification is mainly a northern problem; gully erosion is strongest in the south-east."
+ },
+ {
+  "id": "ECO205-041",
+  "topic": "5. Agriculture and Industry",
+  "question": "A major characteristic of Nigerian agriculture is:",
+  "options": {
+   "A": "Very low post-harvest losses due to modern storage",
+   "B": "Dominance of smallholder, rain-fed farming with low technology",
+   "C": "Mostly irrigated farming using modern dams and canals",
+   "D": "Large mechanised farms in every part of the country"
+  },
+  "answer": "B",
+  "explanation": "Small plots, little irrigation and low use of modern inputs keep yields low."
+ },
+ {
+  "id": "ECO205-042",
+  "topic": "5. Agriculture and Industry",
+  "question": "Before oil, Nigeria was a world leader in exporting:",
+  "options": {
+   "A": "Cars and assembled vehicles",
+   "B": "Groundnuts and palm produce",
+   "C": "Steel and aluminium products",
+   "D": "Crude oil and petroleum"
+  },
+  "answer": "B",
+  "explanation": "This was the 'golden age' of agriculture, with the Kano groundnut pyramids."
+ },
+ {
+  "id": "ECO205-043",
+  "topic": "5. Agriculture and Industry",
+  "question": "Operation Feed the Nation (OFN) was launched in:",
+  "options": {
+   "A": "1976",
+   "B": "2011",
+   "C": "1972",
+   "D": "1986"
+  },
+  "answer": "A",
+  "explanation": "OFN mobilised citizens to farm."
+ },
+ {
+  "id": "ECO205-044",
+  "topic": "5. Agriculture and Industry",
+  "question": "The Land Use Act of 1978 vested land in each state in the:",
+  "options": {
+   "A": "Traditional rulers",
+   "B": "Governor",
+   "C": "President",
+   "D": "Local farmers' unions"
+  },
+  "answer": "B",
+  "explanation": "The Governor holds land in trust for the people of the state."
+ },
+ {
+  "id": "ECO205-045",
+  "topic": "5. Agriculture and Industry",
+  "question": "The Agricultural Transformation Agenda (2011) introduced the e-wallet system to:",
+  "options": {
+   "A": "Pay civil servants in the agriculture ministry",
+   "B": "Distribute fertiliser and inputs directly to farmers",
+   "C": "Collect taxes directly from farmers and produce traders",
+   "D": "Sell crude oil to foreign buyers electronically"
+  },
+  "answer": "B",
+  "explanation": "It treated agriculture as a business and tried to cut out middlemen in input supply."
+ },
+ {
+  "id": "ECO205-046",
+  "topic": "5. Agriculture and Industry",
+  "question": "The CBN's Anchor Borrowers' Programme (2015) gave:",
+  "options": {
+   "A": "Cheap loans to smallholders, repaid in produce to processors",
+   "B": "Grants to commercial banks to rebuild their capital base",
+   "C": "Loans to state governments for building rural roads",
+   "D": "Subsidies for petrol importers to keep pump prices low"
+  },
+  "answer": "A",
+  "explanation": "Farmers were linked to 'anchor' processing companies."
+ },
+ {
+  "id": "ECO205-047",
+  "topic": "5. Agriculture and Industry",
+  "question": "Import substitution industrialisation means:",
+  "options": {
+   "A": "Banning all imports so that only local goods are sold",
+   "B": "Importing more capital goods only, while consumer imports grow",
+   "C": "Producing locally goods that were imported before, usually behind tariffs",
+   "D": "Exporting raw materials instead of producing manufactured goods"
+  },
+  "answer": "C",
+  "explanation": "Many ISI plants only assembled imported parts, so dependence on imports remained."
+ },
+ {
+  "id": "ECO205-048",
+  "topic": "5. Agriculture and Industry",
+  "question": "The best-known success of Nigeria's backward integration policy is in:",
+  "options": {
+   "A": "Cement",
+   "B": "Cars",
+   "C": "Textiles",
+   "D": "Steel"
+  },
+  "answer": "A",
+  "explanation": "Nigeria moved from importing cement to producing enough for its needs."
+ },
+ {
+  "id": "ECO205-049",
+  "topic": "5. Agriculture and Industry",
+  "question": "The Dangote Petroleum Refinery has a capacity of about:",
+  "options": {
+   "A": "2 million barrels per day",
+   "B": "100,000 barrels per day",
+   "C": "650,000 barrels per day",
+   "D": "300,000 barrels per day"
+  },
+  "answer": "C",
+  "explanation": "It began production in 2024."
+ },
+ {
+  "id": "ECO205-050",
+  "topic": "5. Agriculture and Industry",
+  "question": "A major problem of Nigerian manufacturing is:",
+  "options": {
+   "A": "Epileptic power supply and high input costs",
+   "B": "Excess electricity supply to factories",
+   "C": "Low imports of raw materials and machines",
+   "D": "Too much local raw material for factories to use"
+  },
+  "answer": "A",
+  "explanation": "Poor power, FX shortages, high interest rates and multiple taxes raise costs."
+ },
+ {
+  "id": "ECO205-051",
+  "topic": "6. Mining and Construction",
+  "question": "Under the Constitution, all minerals in Nigeria are vested in the:",
+  "options": {
+   "A": "Host communities",
+   "B": "State governments",
+   "C": "Federal Government",
+   "D": "Local governments"
+  },
+  "answer": "C",
+  "explanation": "Section 44(3); mines and minerals are on the Exclusive Legislative List."
+ },
+ {
+  "id": "ECO205-052",
+  "topic": "6. Mining and Construction",
+  "question": "Tin and columbite are mined mainly on the:",
+  "options": {
+   "A": "Jos Plateau",
+   "B": "Udi Hills",
+   "C": "Itakpe hills",
+   "D": "Niger Delta"
+  },
+  "answer": "A",
+  "explanation": "Tin mining on the Plateau dates from the early 1900s."
+ },
+ {
+  "id": "ECO205-053",
+  "topic": "6. Mining and Construction",
+  "question": "Coal in Nigeria is found mainly around:",
+  "options": {
+   "A": "Kano",
+   "B": "Jos",
+   "C": "Lagos",
+   "D": "Enugu"
+  },
+  "answer": "D",
+  "explanation": "Coal was discovered at Enugu in 1909 and mining began in 1915."
+ },
+ {
+  "id": "ECO205-054",
+  "topic": "6. Mining and Construction",
+  "question": "Nigeria's main iron ore deposit is at:",
+  "options": {
+   "A": "Itakpe, Kogi State",
+   "B": "Ikom, Cross River",
+   "C": "Oloibiri, Bayelsa",
+   "D": "Bida, Niger"
+  },
+  "answer": "A",
+  "explanation": "Itakpe was meant to feed the Ajaokuta steel plant."
+ },
+ {
+  "id": "ECO205-055",
+  "topic": "6. Mining and Construction",
+  "question": "Bitumen deposits are found mainly in:",
+  "options": {
+   "A": "Kano State",
+   "B": "Borno State",
+   "C": "Ondo State",
+   "D": "Enugu State"
+  },
+  "answer": "C",
+  "explanation": "Ondo has Nigeria's largest bitumen belt (also Ogun and Edo)."
+ },
+ {
+  "id": "ECO205-056",
+  "topic": "6. Mining and Construction",
+  "question": "The Petroleum Industry Act (PIA) 2021:",
+  "options": {
+   "A": "Ended Nigeria's OPEC membership so it could ignore output quotas",
+   "B": "Created two regulators, commercialised NNPC and set up host community trusts",
+   "C": "Banned all crude oil exports to encourage local refining capacity",
+   "D": "Created the Nigerian National Petroleum Corporation (NNPC) in 1977"
+  },
+  "answer": "B",
+  "explanation": "The regulators are NUPRC (upstream) and NMDPRA (midstream and downstream)."
+ },
+ {
+  "id": "ECO205-057",
+  "topic": "6. Mining and Construction",
+  "question": "The Nigerian Minerals and Mining Act 2007 created the:",
+  "options": {
+   "A": "Mining Cadastre Office",
+   "B": "Ajaokuta Steel",
+   "C": "NNPC",
+   "D": "Coal Corporation"
+  },
+  "answer": "A",
+  "explanation": "It issues mining titles and moved government from owner-operator to regulator."
+ },
+ {
+  "id": "ECO205-058",
+  "topic": "6. Mining and Construction",
+  "question": "In 2010, artisanal gold processing caused lead poisoning that killed hundreds of children in:",
+  "options": {
+   "A": "Ondo",
+   "B": "Lagos",
+   "C": "Enugu",
+   "D": "Zamfara"
+  },
+  "answer": "D",
+  "explanation": "It highlighted the dangers of unregulated artisanal mining."
+ },
+ {
+  "id": "ECO205-059",
+  "topic": "6. Mining and Construction",
+  "question": "The construction sector has strong backward linkages to:",
+  "options": {
+   "A": "Crude oil exports and shipping",
+   "B": "Cement, steel, timber and quarrying",
+   "C": "Banking, insurance and pensions only",
+   "D": "Telecommunications and broadcasting"
+  },
+  "answer": "B",
+  "explanation": "Building demand stimulates many input industries."
+ },
+ {
+  "id": "ECO205-060",
+  "topic": "7. Transport and Communication",
+  "question": "The first railway line in Nigeria, Lagos to Ibadan, was completed in:",
+  "options": {
+   "A": "1896",
+   "B": "1955",
+   "C": "1912",
+   "D": "1901"
+  },
+  "answer": "D",
+  "explanation": "Construction began in 1896 and the line reached Ibadan in 1901."
+ },
+ {
+  "id": "ECO205-061",
+  "topic": "7. Transport and Communication",
+  "question": "The Nigerian Railway Corporation and the Nigerian Ports Authority were both established in:",
+  "options": {
+   "A": "1975",
+   "B": "1960",
+   "C": "1985",
+   "D": "1955"
+  },
+  "answer": "D",
+  "explanation": "The NRC was created in 1955; the NPA was set up under the Ports Act 1954 and began operations in 1955."
+ },
+ {
+  "id": "ECO205-062",
+  "topic": "7. Transport and Communication",
+  "question": "Transport is described as a derived demand because:",
+  "options": {
+   "A": "It is always profitable for the firms and people who supply it",
+   "B": "People want it mainly to reach other goals such as work or markets",
+   "C": "Government provides most of the transport services people use",
+   "D": "It is provided free to most users at the point of use"
+  },
+  "answer": "B",
+  "explanation": "Transport is wanted for what it makes possible, not for itself."
+ },
+ {
+  "id": "ECO205-063",
+  "topic": "7. Transport and Communication",
+  "question": "The dominant mode of transport in Nigeria is:",
+  "options": {
+   "A": "Road",
+   "B": "Rail",
+   "C": "Air",
+   "D": "Inland waterways"
+  },
+  "answer": "A",
+  "explanation": "Most passengers and goods move by road."
+ },
+ {
+  "id": "ECO205-064",
+  "topic": "7. Transport and Communication",
+  "question": "Nigeria's port concession programme took place in:",
+  "options": {
+   "A": "1985",
+   "B": "2021",
+   "C": "2006",
+   "D": "1999"
+  },
+  "answer": "C",
+  "explanation": "Terminals were concessioned to private operators in 2006."
+ },
+ {
+  "id": "ECO205-065",
+  "topic": "7. Transport and Communication",
+  "question": "The Nigerian Communications Commission (NCC) was established in:",
+  "options": {
+   "A": "2001",
+   "B": "1992",
+   "C": "1985",
+   "D": "2003"
+  },
+  "answer": "B",
+  "explanation": "NCC regulates telecommunications."
+ },
+ {
+  "id": "ECO205-066",
+  "topic": "7. Transport and Communication",
+  "question": "GSM mobile services were licensed in Nigeria in 2001 to MTN, Econet and:",
+  "options": {
+   "A": "M-Tel",
+   "B": "Airtel",
+   "C": "Glo",
+   "D": "9mobile"
+  },
+  "answer": "A",
+  "explanation": "Glo (licensed 2002) launched in 2003. Econet is the company later known as Airtel."
+ },
+ {
+  "id": "ECO205-067",
+  "topic": "7. Transport and Communication",
+  "question": "In 1985, the Posts and Telecommunications Department and NET were reorganised into:",
+  "options": {
+   "A": "NCC and NIPOST",
+   "B": "NBC and NTA",
+   "C": "MTN and Glo",
+   "D": "NITEL and NIPOST"
+  },
+  "answer": "D",
+  "explanation": "NITEL took telecoms and NIPOST took postal services."
+ },
+ {
+  "id": "ECO205-068",
+  "topic": "8. The Financial Services Sector",
+  "question": "Which of these regulates the Nigerian capital market?",
+  "options": {
+   "A": "CBN",
+   "B": "NAICOM",
+   "C": "PenCom",
+   "D": "SEC"
+  },
+  "answer": "D",
+  "explanation": "The SEC regulates the capital market. NAICOM regulates insurance; PenCom pensions; CBN banks."
+ },
+ {
+  "id": "ECO205-069",
+  "topic": "8. The Financial Services Sector",
+  "question": "The Nigerian Stock Exchange was renamed the Nigerian Exchange (NGX) in:",
+  "options": {
+   "A": "2024",
+   "B": "1977",
+   "C": "2021",
+   "D": "1999"
+  },
+  "answer": "C",
+  "explanation": "The Lagos Stock Exchange became the NSE in 1977 and was demutualised as NGX Group in 2021."
+ },
+ {
+  "id": "ECO205-070",
+  "topic": "8. The Financial Services Sector",
+  "question": "In the 2004–2005 consolidation, banks had to raise minimum capital to:",
+  "options": {
+   "A": "₦25 billion",
+   "B": "₦500 billion",
+   "C": "₦50 billion",
+   "D": "₦2 billion"
+  },
+  "answer": "A",
+  "explanation": "The number of banks fell from 89 to 25."
+ },
+ {
+  "id": "ECO205-071",
+  "topic": "8. The Financial Services Sector",
+  "question": "The Asset Management Corporation of Nigeria (AMCON) was set up in 2010 to:",
+  "options": {
+   "A": "Run the Nigerian Stock Exchange and its trading floor",
+   "B": "Buy bad loans from banks after the 2009 banking crisis",
+   "C": "Regulate insurance companies and pension funds",
+   "D": "Issue currency notes alongside the Central Bank"
+  },
+  "answer": "B",
+  "explanation": "AMCON took over non-performing loans to clean up bank balance sheets."
+ },
+ {
+  "id": "ECO205-072",
+  "topic": "8. The Financial Services Sector",
+  "question": "In March 2024, the CBN set a new minimum capital of ₦500 billion for banks with:",
+  "options": {
+   "A": "International licences",
+   "B": "Regional licences",
+   "C": "National licences",
+   "D": "Microfinance licences"
+  },
+  "answer": "A",
+  "explanation": "International: ₦500bn; national: ₦200bn; regional: ₦50bn."
+ },
+ {
+  "id": "ECO205-073",
+  "topic": "8. The Financial Services Sector",
+  "question": "The Bank Verification Number (BVN) was introduced in:",
+  "options": {
+   "A": "2021",
+   "B": "2014",
+   "C": "2019",
+   "D": "2008"
+  },
+  "answer": "B",
+  "explanation": "It gives each bank customer a unique biometric identity."
+ },
+ {
+  "id": "ECO205-074",
+  "topic": "8. The Financial Services Sector",
+  "question": "A major feature of the Nigerian financial system is that it is:",
+  "options": {
+   "A": "Not regulated by any government agency",
+   "B": "Bank-dominated, with low credit to SMEs",
+   "C": "Fully inclusive, with all adults banked",
+   "D": "Dominated by insurance and pension firms"
+  },
+  "answer": "B",
+  "explanation": "Banks hold most assets while many people and small firms remain excluded."
+ },
+ {
+  "id": "ECO205-075",
+  "topic": "9. Health and Education",
+  "question": "Health and education are often called merit goods because:",
+  "options": {
+   "A": "They give positive externalities and would be under-consumed in a free market",
+   "B": "They are always provided free of charge to every citizen by law",
+   "C": "Only the government has the ability to produce and supply them",
+   "D": "They are mostly imported from more developed countries abroad"
+  },
+  "answer": "A",
+  "explanation": "Their benefits spill over to society."
+ },
+ {
+  "id": "ECO205-076",
+  "topic": "9. Health and Education",
+  "question": "In Nigeria's health system, primary health care is mainly the responsibility of:",
+  "options": {
+   "A": "State governments",
+   "B": "The Federal Government",
+   "C": "Local governments",
+   "D": "Private firms only"
+  },
+  "answer": "C",
+  "explanation": "Primary: local governments; secondary: states; tertiary: Federal Government."
+ },
+ {
+  "id": "ECO205-077",
+  "topic": "9. Health and Education",
+  "question": "The University College Hospital, Ibadan, was established in 1952 and began full operation in:",
+  "options": {
+   "A": "1962",
+   "B": "1977",
+   "C": "1957",
+   "D": "1948"
+  },
+  "answer": "C",
+  "explanation": "LUTH followed in 1962."
+ },
+ {
+  "id": "ECO205-078",
+  "topic": "9. Health and Education",
+  "question": "The Abuja Declaration (2001) committed African governments to spend at least what share of their budgets on health?",
+  "options": {
+   "A": "15%",
+   "B": "26%",
+   "C": "5%",
+   "D": "10%"
+  },
+  "answer": "A",
+  "explanation": "Nigeria has generally fallen well short of the 15% target."
+ },
+ {
+  "id": "ECO205-079",
+  "topic": "9. Health and Education",
+  "question": "The National Health Insurance Authority (NHIA) Act, which replaced the NHIS, was passed in:",
+  "options": {
+   "A": "1999",
+   "B": "2010",
+   "C": "2005",
+   "D": "2022"
+  },
+  "answer": "D",
+  "explanation": "The NHIA Act 2022 aims at universal health coverage."
+ },
+ {
+  "id": "ECO205-080",
+  "topic": "9. Health and Education",
+  "question": "The 6-3-3-4 system of education came from the National Policy on Education of:",
+  "options": {
+   "A": "1960",
+   "B": "1999",
+   "C": "1977",
+   "D": "2004"
+  },
+  "answer": "C",
+  "explanation": "It was introduced in schools from 1982."
+ },
+ {
+  "id": "ECO205-081",
+  "topic": "9. Health and Education",
+  "question": "The Universal Basic Education programme was launched in 1999, and its Act was passed in:",
+  "options": {
+   "A": "2000",
+   "B": "2004",
+   "C": "1976",
+   "D": "2007"
+  },
+  "answer": "B",
+  "explanation": "UBE provides nine years of free, compulsory basic education."
+ },
+ {
+  "id": "ECO205-082",
+  "topic": "9. Health and Education",
+  "question": "Free Primary Education was introduced in the Western Region in:",
+  "options": {
+   "A": "1948",
+   "B": "1976",
+   "C": "1955",
+   "D": "1999"
+  },
+  "answer": "C",
+  "explanation": "Universal Primary Education (UPE) nationwide came in 1976."
+ },
+ {
+  "id": "ECO205-083",
+  "topic": "10. The External Sector and Political Structure",
+  "question": "The terms of trade are calculated as:",
+  "options": {
+   "A": "(Value of exports − value of imports) × 100",
+   "B": "(Index of export prices ÷ index of import prices) × 100",
+   "C": "(Value of imports ÷ gross domestic product) × 100",
+   "D": "(Index of import prices ÷ index of export prices) × 100"
+  },
+  "answer": "B",
+  "explanation": "A rise means each unit of exports buys more imports."
+ },
+ {
+  "id": "ECO205-084",
+  "topic": "10. The External Sector and Political Structure",
+  "question": "The balance of payments records:",
+  "options": {
+   "A": "Deposits held in commercial banks by residents",
+   "B": "All transactions between residents and the rest of the world",
+   "C": "The government's budget revenue and spending only",
+   "D": "Only exports of goods from the country to the rest of the world"
+  },
+  "answer": "B",
+  "explanation": "It has current, capital and financial accounts."
+ },
+ {
+  "id": "ECO205-085",
+  "topic": "10. The External Sector and Political Structure",
+  "question": "The Autonomous Foreign Exchange Market (AFEM) was introduced in:",
+  "options": {
+   "A": "1995",
+   "B": "2017",
+   "C": "1986",
+   "D": "2002"
+  },
+  "answer": "A",
+  "explanation": "Sequence: SFEM 1986, AFEM 1995, DAS 2002, I&E window 2017, unification 2023."
+ },
+ {
+  "id": "ECO205-086",
+  "topic": "10. The External Sector and Political Structure",
+  "question": "ECOWAS was established in:",
+  "options": {
+   "A": "2019",
+   "B": "1975",
+   "C": "1963",
+   "D": "1993"
+  },
+  "answer": "B",
+  "explanation": "The Economic Community of West African States was founded by the Treaty of Lagos in 1975."
+ },
+ {
+  "id": "ECO205-087",
+  "topic": "10. The External Sector and Political Structure",
+  "question": "Nigeria signed the African Continental Free Trade Agreement (AfCFTA) in 2019 and ratified it in:",
+  "options": {
+   "A": "2020",
+   "B": "2015",
+   "C": "2022",
+   "D": "2018"
+  },
+  "answer": "A",
+  "explanation": "Signed July 2019, ratified late 2020."
+ },
+ {
+  "id": "ECO205-088",
+  "topic": "10. The External Sector and Political Structure",
+  "question": "Nigeria has 36 states, the FCT and how many local government areas?",
+  "options": {
+   "A": "36",
+   "B": "774",
+   "C": "1,000",
+   "D": "474"
+  },
+  "answer": "B",
+  "explanation": "774 LGAs are listed in the Constitution."
+ },
+ {
+  "id": "ECO205-089",
+  "topic": "10. The External Sector and Political Structure",
+  "question": "The 13% derivation principle gives oil-producing states:",
+  "options": {
+   "A": "At least 13% of natural-resource revenue derived from them",
+   "B": "13% of VAT collected from businesses within the state",
+   "C": "13% of all federal civil service salaries paid in the state",
+   "D": "13% of customs duty collected at the ports in the state"
+  },
+  "answer": "A",
+  "explanation": "It is paid from the Federation Account to the producing states."
+ },
+ {
+  "id": "ECO205-090",
+  "topic": "10. The External Sector and Political Structure",
+  "question": "Under the vertical revenue-sharing formula, the Federal Government's share of the Federation Account is:",
+  "options": {
+   "A": "26.72%",
+   "B": "52.68%",
+   "C": "13%",
+   "D": "20.60%"
+  },
+  "answer": "B",
+  "explanation": "States get 26.72% and local governments 20.60%."
+ },
+ {
+  "id": "ECO205-091",
+  "topic": "11. The Public Sector",
+  "question": "FAAC stands for:",
+  "options": {
+   "A": "Fiscal Allocation Advisory Committee",
+   "B": "Federal Account Allocation Agency",
+   "C": "Finance Allocation and Audit Council",
+   "D": "Federation Account Allocation Committee"
+  },
+  "answer": "D",
+  "explanation": "FAAC shares revenue in the Federation Account among the three tiers each month."
+ },
+ {
+  "id": "ECO205-092",
+  "topic": "11. The Public Sector",
+  "question": "In Musgrave's classification, the three functions of government in the economy are:",
+  "options": {
+   "A": "Planning, control and audit",
+   "B": "Taxation, borrowing and spending",
+   "C": "Production, exchange and consumption",
+   "D": "Allocation, distribution and stabilisation"
+  },
+  "answer": "D",
+  "explanation": "Governments also regulate and plan."
+ },
+ {
+  "id": "ECO205-093",
+  "topic": "11. The Public Sector",
+  "question": "The Fiscal Responsibility Act and the Public Procurement Act were both passed in:",
+  "options": {
+   "A": "2015",
+   "B": "2007",
+   "C": "1999",
+   "D": "2023"
+  },
+  "answer": "B",
+  "explanation": "The Public Procurement Act created the Bureau of Public Procurement."
+ },
+ {
+  "id": "ECO205-094",
+  "topic": "11. The Public Sector",
+  "question": "The Treasury Single Account (TSA) was fully implemented by the Federal Government in:",
+  "options": {
+   "A": "1999",
+   "B": "2020",
+   "C": "2007",
+   "D": "2015"
+  },
+  "answer": "D",
+  "explanation": "It consolidated government accounts at the CBN to reduce leakages."
+ },
+ {
+  "id": "ECO205-095",
+  "topic": "11. The Public Sector",
+  "question": "Under the 2025 tax reform laws, the Nigeria Revenue Service (NRS) replaced:",
+  "options": {
+   "A": "NNPC",
+   "B": "FIRS",
+   "C": "CBN",
+   "D": "NCC"
+  },
+  "answer": "B",
+  "explanation": "The Federal Inland Revenue Service became the Nigeria Revenue Service."
+ },
+ {
+  "id": "ECO205-096",
+  "topic": "11. The Public Sector",
+  "question": "Under the 2025 tax laws, the sharing of VAT revenue among federal, state and local governments became:",
+  "options": {
+   "A": "15%, 50%, 35%",
+   "B": "10%, 55%, 35%",
+   "C": "33%, 33%, 34%",
+   "D": "52.68%, 26.72%, 20.60%"
+  },
+  "answer": "B",
+  "explanation": "It was previously 15/50/35."
+ },
+ {
+  "id": "ECO205-097",
+  "topic": "11. The Public Sector",
+  "question": "Nigeria's VAT rate is:",
+  "options": {
+   "A": "10%",
+   "B": "7.5%",
+   "C": "15%",
+   "D": "5%"
+  },
+  "answer": "B",
+  "explanation": "VAT has been 7.5% since 2020."
+ },
+ {
+  "id": "ECO205-098",
+  "topic": "12. Electricity and Water Resources",
+  "question": "Under the Electric Power Sector Reform Act (EPSRA) 2005, PHCN was unbundled into:",
+  "options": {
+   "A": "3 companies: 1 generation, 1 transmission, 1 distribution",
+   "B": "1 company handling generation, transmission and distribution",
+   "C": "6 generation, 1 transmission and 11 distribution companies",
+   "D": "36 state electricity companies, one in each state"
+  },
+  "answer": "C",
+  "explanation": "EPSRA also created NERC as the regulator."
+ },
+ {
+  "id": "ECO205-099",
+  "topic": "12. Electricity and Water Resources",
+  "question": "Nigeria's power generation and distribution companies were privatised (handed over) on:",
+  "options": {
+   "A": "1 November 2013",
+   "B": "1 January 2016",
+   "C": "1 June 2023",
+   "D": "1 October 2010"
+  },
+  "answer": "A",
+  "explanation": "The Transmission Company of Nigeria (TCN) remained government-owned."
+ },
+ {
+  "id": "ECO205-100",
+  "topic": "12. Electricity and Water Resources",
+  "question": "The Electricity Act 2023 allows:",
+  "options": {
+   "A": "Banning of generators",
+   "B": "NEPA to return",
+   "C": "Only the federal government to generate power",
+   "D": "States to regulate their own electricity markets"
+  },
+  "answer": "D",
+  "explanation": "The March 2023 constitutional amendment widened states' powers over electricity, and the Act lets states set up and regulate their own electricity markets."
+ },
+ {
+  "id": "ECO205-101",
+  "topic": "12. Electricity and Water Resources",
+  "question": "Which is a hydroelectric power station in Nigeria?",
+  "options": {
+   "A": "Olorunsogo",
+   "B": "Afam",
+   "C": "Egbin",
+   "D": "Kainji"
+  },
+  "answer": "D",
+  "explanation": "Kainji (dam completed 1968, power station commissioned 1969), Jebba, Shiroro and Zungeru are hydro; Egbin, Afam and Olorunsogo are gas-fired."
+ },
+ {
+  "id": "ECO205-102",
+  "topic": "12. Electricity and Water Resources",
+  "question": "NEPA was created in 1972 by merging the Electricity Corporation of Nigeria with the:",
+  "options": {
+   "A": "Nigerian Coal Corporation",
+   "B": "Nigerian Ports Authority",
+   "C": "Niger Dams Authority",
+   "D": "NNPC"
+  },
+  "answer": "C",
+  "explanation": "Decree No. 24 of 1972."
+ },
+ {
+  "id": "ECO205-103",
+  "topic": "12. Electricity and Water Resources",
+  "question": "River Basin Development Authorities were expanded to 11 in:",
+  "options": {
+   "A": "1973",
+   "B": "2007",
+   "C": "1976",
+   "D": "1986"
+  },
+  "answer": "C",
+  "explanation": "The first were set up in 1973; their job is dams, irrigation and water supply."
+ },
+ {
+  "id": "ECO205-104",
+  "topic": "12. Electricity and Water Resources",
+  "question": "Lake Chad has shrunk by about how much since the 1960s?",
+  "options": {
+   "A": "90%",
+   "B": "Not at all",
+   "C": "10%",
+   "D": "50%"
+  },
+  "answer": "A",
+  "explanation": "Drought, irrigation and climate change cut its surface area by about 90%."
+ },
+ {
+  "id": "ECO205-105",
+  "topic": "13. Population and Manpower",
+  "question": "As of 2026, the last national population census in Nigeria was held in:",
+  "options": {
+   "A": "2023",
+   "B": "1991",
+   "C": "2006",
+   "D": "2016"
+  },
+  "answer": "C",
+  "explanation": "The 2006 census counted 140,431,790 people; none has been held since."
+ },
+ {
+  "id": "ECO205-106",
+  "topic": "13. Population and Manpower",
+  "question": "Thomas Malthus (1798) argued that population grows:",
+  "options": {
+   "A": "Geometrically while food supply grows arithmetically",
+   "B": "Only in rich countries",
+   "C": "Arithmetically while food grows geometrically",
+   "D": "At the same rate as food"
+  },
+  "answer": "A",
+  "explanation": "So population would outstrip food without checks."
+ },
+ {
+  "id": "ECO205-107",
+  "topic": "13. Population and Manpower",
+  "question": "The dependency ratio is calculated as:",
+  "options": {
+   "A": "(Number of employed ÷ number of unemployed people) × 100",
+   "B": "(Population aged 15–64 ÷ (population aged 0–14 + 65 and over)) × 100",
+   "C": "((Population aged 0–14 + 65 and over) ÷ population aged 15–64) × 100",
+   "D": "(Population aged 15–64 ÷ total population) × 100"
+  },
+  "answer": "C",
+  "explanation": "A high ratio means each working-age person supports more dependants."
+ },
+ {
+  "id": "ECO205-108",
+  "topic": "13. Population and Manpower",
+  "question": "Nigeria's first National Population Policy (1988) encouraged a maximum of how many children per woman?",
+  "options": {
+   "A": "2",
+   "B": "8",
+   "C": "6",
+   "D": "4"
+  },
+  "answer": "D",
+  "explanation": "It was revised in 2004 and again in 2022."
+ },
+ {
+  "id": "ECO205-109",
+  "topic": "13. Population and Manpower",
+  "question": "The demographic dividend refers to:",
+  "options": {
+   "A": "Faster growth possible when the working-age share of the population rises",
+   "B": "A fall in life expectancy caused by rapid population growth",
+   "C": "Government cash payments made to parents for each child born",
+   "D": "A special tax charged on families with a large number of children"
+  },
+  "answer": "A",
+  "explanation": "It needs jobs, education and health for the young population."
+ },
+ {
+  "id": "ECO205-110",
+  "topic": "13. Population and Manpower",
+  "question": "Which body was established in 1973 to promote national unity through one year of service by graduates?",
+  "options": {
+   "A": "NMB",
+   "B": "NDE",
+   "C": "NYSC",
+   "D": "ITF"
+  },
+  "answer": "C",
+  "explanation": "ITF dates from 1971, NDE from 1986 and the National Manpower Board from 1962."
+ },
+ {
+  "id": "ECO205-111",
+  "topic": "13. Population and Manpower",
+  "question": "The National Directorate of Employment (NDE) was set up in:",
+  "options": {
+   "A": "1999",
+   "B": "1986",
+   "C": "2006",
+   "D": "1971"
+  },
+  "answer": "B",
+  "explanation": "It provides skills training and self-employment schemes."
+ },
+ {
+  "id": "ECO205-112",
+  "topic": "13. Population and Manpower",
+  "question": "A median age in Nigeria of about 18 years shows that the population is:",
+  "options": {
+   "A": "Declining",
+   "B": "Ageing rapidly",
+   "C": "Very young",
+   "D": "Evenly spread"
+  },
+  "answer": "C",
+  "explanation": "Half of Nigerians are younger than about 18."
+ }
+]

@@ -44,8 +44,8 @@ select is(
 
 select is(
   (select count(*)::int from public.institutional_courses),
-  154,
-  'direct upgrade installs 154 institutional catalogue identities'
+  165,
+  'direct upgrade installs 165 institutional catalogue identities'
 );
 
 select set_has(
@@ -76,8 +76,8 @@ select ok(
 
 select is(
   (select count(*)::int from public.course_applicability),
-  267,
-  'direct upgrade replaces the content-limited seed with 267 confirmed catalogue rows'
+  279,
+  'direct upgrade replaces the content-limited seed with 279 confirmed catalogue rows'
 );
 
 select is(

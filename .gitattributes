@@ -1,3 +1,5 @@
 # The owner's study guide sources are committed exactly as received (SHA-256 manifest),
-# so their trailing spaces are not whitespace errors.
+# so their trailing spaces are not whitespace errors. So are the files her updates replaced, kept for the imports
+# already applied (the manifest's "superseded").
 scripts/managed-content/study-guides/source/** -whitespace
+scripts/managed-content/study-guides/superseded/** -whitespace

@@ -94,8 +94,10 @@ select is(
    where institutional_courses.id between '50000000-0000-4000-8000-000000000102'
                                       and '50000000-0000-4000-8000-000000000149'
      and (institutional_courses.repository_course_id is not null or institutional_courses.is_free)),
-  array['ACS101=introduction-actuarial-science', 'LAG-ACS213=mathematics-business']::text[],
-  'new catalogue rows infer no content links or free-tier status; only the ACS101 and LAG-ACS213 official banks link theirs'
+  array['PRM101=introduction-procurement-1', 'PRM201=procurement-planning-budgeting',
+    'PRM203=project-quality-management-procurement', 'PRM205=essentials-supply-chain-management',
+    'PRM207=operations-management', 'ACS101=introduction-actuarial-science', 'LAG-ACS213=mathematics-business']::text[],
+  'new catalogue rows infer no content links or free-tier status; only official banks link theirs (ACS101, LAG-ACS213 and, from the replacement banks, five Procurement courses)'
 );
 
 select is(
@@ -182,14 +184,16 @@ select is(
 
 select ok(
   (select count(*) = 2 and count(distinct id) = 2
-          and bool_and(repository_course_id is null)
+          and count(*) filter (where course_code = 'ACS-CM207' and repository_course_id is null) = 1
+          and count(*) filter (where course_code = 'ACS207' and repository_course_id =
+            (select id from public.courses where content_key = 'economics-insurance')) = 1
    from public.institutional_courses
    where course_code in ('ACS207', 'ACS-CM207'))
   and (select count(*) = 1 from v1_1_selection
        where department_key = 'insurance' and course_code = 'ACS207')
   and (select count(*) = 1 from v1_1_selection
        where department_key = 'actuarial-science' and course_code = 'ACS-CM207'),
-  'Insurance ACS207 and Actuarial ACS-CM207 remain separate, unlinked identities'
+  'Insurance ACS207 and Actuarial ACS-CM207 remain separate identities: ACS207 links to its official bank (Ready Materials batch 2), ACS-CM207 stays unlinked'
 );
 
 select is(

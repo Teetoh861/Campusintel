@@ -9,6 +9,11 @@ select no_plan();
 -- Pin the original feature-test reservation; launch_batch_2.test.sql covers the shipped 18000/1500 caps.
 update private.campus_bot_request_caps set read_tokens_max=14000,written_tokens_max=800 where step='chat';
 
+-- The imports after the copies that this test's earlier layers trip on are rolled back first, latest first: LAG-BUA221's
+-- bank (20261129104500), on a course the owner content rule emptied, and ENT211's bank revision (20261129102300) and
+-- replacement (20261129100900), so ENT211's earlier bank and its study guide notes stand as they were.
+select is(array[private.official_bank_lag_bua221('rollback'), private.official_bank_ent211_revision('rollback'), private.official_bank_ent211_replacement('rollback')],
+  array_fill('rolled-back'::text, array[3]), 'the LAG-BUA221 bank (20261129104500), ENT211 bank revision (20261129102300) and ENT211 bank replacement (20261129100900) rolled back for this test');
 select is(array[private.study_guide('study_guide_bua203', 'rollback'), private.study_guide('study_guide_lag_bua210', 'rollback'),
     private.official_bank_bua203('rollback'), private.official_bank_lag_bua210('rollback')],
   array_fill('rolled-back'::text, array[4]), 'the BUA203 and LAG-BUA210 copies (20261125100000) rolled back for this test');

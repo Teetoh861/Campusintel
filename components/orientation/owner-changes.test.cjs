@@ -92,7 +92,29 @@ test('host shows each prize-affecting tie with optional prize details and one re
   assert.equal((html.match(/<details class="group">/g)||[]).length,2,'secondary prize lists stay collapsed')
   assert.ok(!render({ phase:'ended',ties:null,players:[],winners:[] }).includes('Start draw'))
   const complete=render({ phase:'ended',ties:null,draw:{ startedAt:'2026-12-07T12:00:00Z',groups:[] },players:[],winners:[] })
-  assert.ok(complete.includes('Draw completed once at 12:00:00 UTC.'));assert.ok(!complete.includes('Start draw'))
+  assert.ok(complete.includes('Draw completed once at 13:00:00 Lagos time.'));assert.ok(!complete.includes('Start draw'))
+  assert.ok(!complete.includes('UTC'))
+}))
+
+test('a phone waiting for the draw refreshes on its own and offers no Check prizes button',async () => fixture(async () => {
+  const { OrientationPhone }=require('./OrientationPhone.tsx')
+  const me={ name:'Amara Okafor',score:0,position:2,prize:null,prizePosition:null,claimCode:null,collected:null }
+  const initial={ status:'ok',eventId:event,title:'Orientation quiz',kind:'official',phase:'ended',serverNow:'2026-12-07T12:00:00Z',
+    startsAt:'2026-12-07T11:50:00Z',joined:3,question:null,me,top:[{ name:'Amara Okafor',position:2,score:0 }],drawPending:true }
+  const html=renderToStaticMarkup(React.createElement(OrientationPhone,{ initial,eventId:event,token:'rendered-session' }))
+  assert.ok(html.includes('The host is drawing for the prizes.'))
+  assert.doesNotMatch(html,/Check prizes/)
+}))
+
+test('only a practice quiz that has started offers Reset; an official quiz never does',async () => fixture(async () => {
+  const { OrientationHost }=require('./OrientationHost.tsx')
+  const base={ status:'ok',events:[{ id:event,title:'Orientation quiz',kind:'practice',phase:'ended' }],eventId:event,title:'Orientation quiz',
+    pin:null,prizes:['Book voucher'],winnerCount:1,startsAt:null,staff:[],serverNow:'2026-12-07T12:00:00Z',questionId:null,number:null,
+    opensAt:null,closesAt:null,answered:0,questions:[],players:[],ties:null,draw:null,winners:[] }
+  const render=state=>renderToStaticMarkup(React.createElement(OrientationHost,{ token:'rendered-session',initial:state }))
+  for (const phase of ['lobby','live','ended','off']) assert.match(render({ ...base,kind:'practice',phase }),/Reset practice quiz/,phase)
+  assert.doesNotMatch(render({ ...base,kind:'practice',phase:'draft' }),/Reset practice quiz/)
+  for (const phase of ['draft','lobby','live','ended','off']) assert.doesNotMatch(render({ ...base,kind:'official',phase }),/Reset/,phase)
 }))
 test('launch batch 4, item 5: beside Join quiz the Dashboard card\'s Game PIN box is sized for its 6 digits, not the card\'s width',async () => fixture(async () => {
   const { QuizCardClient } = require('./QuizCardClient.tsx')

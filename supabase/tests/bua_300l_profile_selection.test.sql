@@ -47,8 +47,8 @@ select is((select array_agg(course_code order by course_code) from selected_cour
   'the student sees all approved courses without BUA302, BUA325, FBA311 or CIL318');
 select is((select display_title from selected_courses where course_code = 'BUA303'), 'Management Theory',
   'the profile selects Management Theory under its distinct BUA303 identity');
-select is((select count(*)::int from selected_courses where repository_course_id is not null), 0,
-  'the new selection does not invent available content');
+select is((select array_agg(course_code order by course_code) from selected_courses where repository_course_id is not null),
+  array['BUA305']::text[], 'the new selection invents no available content: only BUA305 links its official bank (20261129103400)');
 
 select lives_ok($sql$
   update public.profiles set academic_level_id = (select id from public.academic_levels where key = '200-level')

@@ -1,0 +1,2303 @@
+[
+ {
+  "id": "ECO203-001",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "Macroeconomics is the branch of economics that studies:",
+  "options": {
+   "A": "The whole economy, through aggregates such as national income and the price level",
+   "B": "The output decisions of a single firm in a particular industry",
+   "C": "The behaviour of an individual consumer choosing between goods",
+   "D": "The price of a particular commodity and how it is set in its market"
+  },
+  "answer": "A",
+  "explanation": "Macroeconomics looks at the whole economy through aggregates: total output, total employment, the general price level, total consumption and investment. Single consumers, firms and prices belong to microeconomics."
+ },
+ {
+  "id": "ECO203-002",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "The terms 'microeconomics' and 'macroeconomics' were first used in 1933 by:",
+  "options": {
+   "A": "Adam Smith",
+   "B": "Ragnar Frisch",
+   "C": "J. M. Keynes",
+   "D": "Alfred Marshall"
+  },
+  "answer": "B",
+  "explanation": "Ragnar Frisch, a Norwegian economist, coined both terms in 1933. Keynes came later (1936) and laid the foundation of modern macroeconomic theory."
+ },
+ {
+  "id": "ECO203-003",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "The book published in 1936 that is regarded as the start of modern macroeconomics is:",
+  "options": {
+   "A": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+   "B": "Principles of Political Economy and Taxation",
+   "C": "Capital: A Critique of Political Economy",
+   "D": "The General Theory of Employment, Interest and Money"
+  },
+  "answer": "D",
+  "explanation": "Keynes's General Theory (1936) explained how aggregate demand determines income and employment, after the Great Depression showed that the economy does not always stay at full employment."
+ },
+ {
+  "id": "ECO203-004",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "Say's Law, relied on by classical economists, states that:",
+  "options": {
+   "A": "Money has no value",
+   "B": "Demand creates its own supply",
+   "C": "Saving always exceeds investment",
+   "D": "Supply creates its own demand"
+  },
+  "answer": "D",
+  "explanation": "Say's Law says that production generates enough income to buy the output, so supply creates its own demand. With flexible wages and prices, classical economists expected automatic full employment."
+ },
+ {
+  "id": "ECO203-005",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "Keynes's main departure from the classical economists was his argument that:",
+  "options": {
+   "A": "Saving is always automatically invested at full employment",
+   "B": "Prices are always perfectly flexible",
+   "C": "The economy can settle at an equilibrium with unemployment",
+   "D": "Government should never intervene"
+  },
+  "answer": "C",
+  "explanation": "Keynes argued that an economy can be in equilibrium below full employment (an underemployment equilibrium) because aggregate demand may be too low, so government action may be needed."
+ },
+ {
+  "id": "ECO203-006",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "Which of the following is a stock variable?",
+  "options": {
+   "A": "Money supply",
+   "B": "National income",
+   "C": "Investment",
+   "D": "Consumption"
+  },
+  "answer": "A",
+  "explanation": "A stock is measured at a point in time. The money supply is the amount of money in existence at a date. Income, consumption and investment are flows measured per period."
+ },
+ {
+  "id": "ECO203-007",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "Which of the following is a flow variable?",
+  "options": {
+   "A": "A monthly salary",
+   "B": "Capital stock",
+   "C": "Public debt",
+   "D": "Wealth"
+  },
+  "answer": "A",
+  "explanation": "A flow is measured over a period of time, such as a salary per month. Wealth, the capital stock and public debt are stocks measured at a point in time."
+ },
+ {
+  "id": "ECO203-008",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "Comparing equilibrium national income before and after a rise in government spending, without tracing the path between them, is called:",
+  "options": {
+   "A": "Macro-dynamics",
+   "B": "Comparative statics",
+   "C": "Partial equilibrium",
+   "D": "Macro-statics"
+  },
+  "answer": "B",
+  "explanation": "Comparative statics compares two equilibrium positions without showing how the economy moves from one to the other. Tracing the path over time would be dynamics."
+ },
+ {
+  "id": "ECO203-009",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "Which of these is a normative statement?",
+  "options": {
+   "A": "A rise in taxes reduces disposable income",
+   "B": "Unemployment is measured as a share of the labour force",
+   "C": "Inflation rose in 2023",
+   "D": "Government should cut taxes to reduce poverty"
+  },
+  "answer": "D",
+  "explanation": "A normative statement says what ought to be and involves a value judgement, often shown by 'should'. The others can be checked against facts or definitions, so they are positive."
+ },
+ {
+  "id": "ECO203-010",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "'If one household saves more it becomes richer, but if all households save more total income may fall.' This illustrates:",
+  "options": {
+   "A": "Comparative statics",
+   "B": "The fallacy of composition",
+   "C": "The law of diminishing returns",
+   "D": "Say's Law"
+  },
+  "answer": "B",
+  "explanation": "The fallacy of composition is assuming that what is true for one part is true for the whole. Here it appears as the paradox of thrift: when everyone cuts spending, total income falls."
+ },
+ {
+  "id": "ECO203-011",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "Which of the following lies outside the scope of macroeconomics?",
+  "options": {
+   "A": "Determination of the general price level in the economy",
+   "B": "The balance of payments with the rest of the world",
+   "C": "Business cycles of boom and recession in national output",
+   "D": "Determination of the price of a particular brand of soap"
+  },
+  "answer": "D",
+  "explanation": "The price of one particular product is a microeconomic question. The general price level, business cycles and the balance of payments are all macroeconomic topics."
+ },
+ {
+  "id": "ECO203-012",
+  "topic": "1. Introduction to Macroeconomics",
+  "question": "Another name for macroeconomics is:",
+  "options": {
+   "A": "Value theory (theory of relative values)",
+   "B": "Income theory (theory of income and employment)",
+   "C": "Price theory (theory of market prices)",
+   "D": "Theory of the firm (production and cost)"
+  },
+  "answer": "B",
+  "explanation": "Macroeconomics is also called income theory or the theory of income and employment, because its central question is how national income and employment are determined. Price theory is microeconomics."
+ },
+ {
+  "id": "ECO203-013",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "Microeconomics is also known as:",
+  "options": {
+   "A": "Aggregative economics",
+   "B": "Theory of employment",
+   "C": "Income theory",
+   "D": "Price theory"
+  },
+  "answer": "D",
+  "explanation": "Microeconomics studies individual units and how prices of particular goods and factors are determined, so it is called price theory. Income theory is macroeconomics."
+ },
+ {
+  "id": "ECO203-014",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "The central problem of macroeconomics is the determination of:",
+  "options": {
+   "A": "The price of individual goods",
+   "B": "Consumer equilibrium",
+   "C": "National income, output and employment",
+   "D": "Allocation of resources within a firm"
+  },
+  "answer": "C",
+  "explanation": "Macroeconomics explains the level of national income, output and employment and the general price level. Individual prices and resource allocation are the central problems of microeconomics."
+ },
+ {
+  "id": "ECO203-015",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "The main analytical tools of macroeconomics are:",
+  "options": {
+   "A": "Cost curves of a firm",
+   "B": "Aggregate demand and aggregate supply",
+   "C": "Indifference curves only",
+   "D": "Demand and supply of a particular good"
+  },
+  "answer": "B",
+  "explanation": "Macroeconomics works with economy-wide totals, so it uses aggregate demand and aggregate supply. Demand and supply of one good, indifference curves and cost curves are microeconomic tools."
+ },
+ {
+  "id": "ECO203-016",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "Partial equilibrium analysis is mainly associated with:",
+  "options": {
+   "A": "Léon Walras",
+   "B": "Ragnar Frisch",
+   "C": "J. M. Keynes",
+   "D": "Alfred Marshall"
+  },
+  "answer": "D",
+  "explanation": "Alfred Marshall developed partial equilibrium analysis: studying one market in isolation while holding everything else constant. Walras is linked with general equilibrium."
+ },
+ {
+  "id": "ECO203-017",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "General equilibrium analysis is mainly associated with:",
+  "options": {
+   "A": "Milton Friedman",
+   "B": "Adam Smith",
+   "C": "Alfred Marshall",
+   "D": "Léon Walras"
+  },
+  "answer": "D",
+  "explanation": "Léon Walras developed general equilibrium analysis, which studies the simultaneous equilibrium of all markets and their interdependence."
+ },
+ {
+  "id": "ECO203-018",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "Partial equilibrium analysis rests on the assumption that:",
+  "options": {
+   "A": "Other things remain constant (ceteris paribus)",
+   "B": "The economy is always at full employment",
+   "C": "All markets adjust at the same time",
+   "D": "Prices never change"
+  },
+  "answer": "A",
+  "explanation": "Partial equilibrium studies one market alone, so it freezes everything else: incomes, other prices and tastes are held constant (ceteris paribus)."
+ },
+ {
+  "id": "ECO203-019",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "Partial equilibrium analysis is most suitable when:",
+  "options": {
+   "A": "The change is small and its effects on other markets are minor",
+   "B": "A change affects many markets at once across the economy",
+   "C": "The whole economy is being studied as one system",
+   "D": "Interdependence among markets is strong and widespread"
+  },
+  "answer": "A",
+  "explanation": "Partial equilibrium is simple and accurate enough when spill-over effects on other markets are small. Large, economy-wide changes need general equilibrium analysis."
+ },
+ {
+  "id": "ECO203-020",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "After the 2023 petrol subsidy removal, an analyst traced its effects on transport fares, food prices, household spending and inflation. This is an example of:",
+  "options": {
+   "A": "General equilibrium analysis",
+   "B": "Micro-statics",
+   "C": "Consumer equilibrium",
+   "D": "Partial equilibrium analysis"
+  },
+  "answer": "A",
+  "explanation": "Tracing how one change spreads through many interrelated markets is general equilibrium analysis. Looking only at the petrol market's price and quantity would be partial equilibrium."
+ },
+ {
+  "id": "ECO203-021",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "Which of the following is a microeconomic question?",
+  "options": {
+   "A": "Why is Nigeria's headline inflation rising?",
+   "B": "Why did national output fall in 2020?",
+   "C": "What determines the price of a bag of cement in Abuja?",
+   "D": "How can unemployment in Nigeria be reduced?"
+  },
+  "answer": "C",
+  "explanation": "The price of one product in one market is a micro question. Headline inflation, national output and national unemployment are aggregates studied in macroeconomics."
+ },
+ {
+  "id": "ECO203-022",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "The relationship between microeconomics and macroeconomics is best described as:",
+  "options": {
+   "A": "Complementary and interdependent",
+   "B": "Identical",
+   "C": "Contradictory",
+   "D": "Completely independent"
+  },
+  "answer": "A",
+  "explanation": "Macro totals are built from micro decisions, and micro decisions are made inside the macro environment (inflation, interest rates, total demand). So the two are complementary."
+ },
+ {
+  "id": "ECO203-023",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "If all farmers enjoy a bumper harvest at the same time, prices may fall so much that farm incomes fall. This shows:",
+  "options": {
+   "A": "Partial equilibrium",
+   "B": "Ceteris paribus",
+   "C": "The fallacy of composition",
+   "D": "Say's Law"
+  },
+  "answer": "C",
+  "explanation": "One farmer with a bumper harvest earns more, but when all farmers have one, the price falls sharply. Assuming that what is true for one is true for all is the fallacy of composition."
+ },
+ {
+  "id": "ECO203-024",
+  "topic": "2. Microeconomics versus Macroeconomics",
+  "question": "A key difference between partial and general equilibrium analysis is that general equilibrium:",
+  "options": {
+   "A": "Ignores interdependence among all markets",
+   "B": "Studies only one firm or one market at a time",
+   "C": "Assumes everything else is constant (ceteris paribus)",
+   "D": "Takes account of interdependence among all markets"
+  },
+  "answer": "D",
+  "explanation": "General equilibrium allows every market to adjust and takes their interdependence into account. Partial equilibrium ignores interdependence by holding other things constant."
+ },
+ {
+  "id": "ECO203-025",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "Real GDP was ₦250 billion last year and ₦270 billion this year. The growth rate of real GDP is:",
+  "options": {
+   "A": "8%",
+   "B": "7.4%",
+   "C": "20%",
+   "D": "27%"
+  },
+  "answer": "A",
+  "explanation": "Growth rate = (270 − 250) ÷ 250 × 100 = 8%. (7.4% wrongly divides by this year's value, 270.)"
+ },
+ {
+  "id": "ECO203-026",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "Real GDP rose from ₦480 billion to ₦528 billion while population rose from 24 million to 26.4 million. The growth rate of real GDP per capita is:",
+  "options": {
+   "A": "20%",
+   "B": "10%",
+   "C": "−10%",
+   "D": "0%"
+  },
+  "answer": "D",
+  "explanation": "Real GDP per capita = real GDP ÷ population. Year 1: 480 billion ÷ 24 million = ₦20,000. Year 2: 528 billion ÷ 26.4 million = ₦20,000. Both GDP and population grew by 10%, so per capita growth is 0%."
+ },
+ {
+  "id": "ECO203-027",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "A country's labour force is 60 million and 4.5 million people are unemployed. The unemployment rate is:",
+  "options": {
+   "A": "7.5%",
+   "B": "8.1%",
+   "C": "4.5%",
+   "D": "13.3%"
+  },
+  "answer": "A",
+  "explanation": "Unemployment rate = unemployed ÷ labour force × 100 = 4.5 ÷ 60 × 100 = 7.50%."
+ },
+ {
+  "id": "ECO203-028",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "In an economy, 46 million people are employed and 4 million are unemployed. The unemployment rate is:",
+  "options": {
+   "A": "4%",
+   "B": "8.7%",
+   "C": "92%",
+   "D": "8%"
+  },
+  "answer": "D",
+  "explanation": "Labour force = employed + unemployed = 46 + 4 = 50 million. Unemployment rate = 4 ÷ 50 × 100 = 8%. (8.7% wrongly divides by the employed only.)"
+ },
+ {
+  "id": "ECO203-029",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "Full employment, as a macroeconomic goal, means:",
+  "options": {
+   "A": "All remaining unemployment is seasonal and caused only by weather",
+   "B": "No cyclical (demand-deficient) unemployment; only frictional and structural remain",
+   "C": "Everyone of working age is employed in the public sector by government",
+   "D": "Zero unemployment, with every person in the labour force in work"
+  },
+  "answer": "B",
+  "explanation": "Full employment does not mean zero unemployment. Some frictional and structural unemployment always exists; the rate left when cyclical unemployment is zero is the natural rate."
+ },
+ {
+  "id": "ECO203-030",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "A fresh graduate searching for a first job after NYSC is an example of:",
+  "options": {
+   "A": "Frictional unemployment",
+   "B": "Disguised unemployment",
+   "C": "Cyclical unemployment",
+   "D": "Seasonal unemployment"
+  },
+  "answer": "A",
+  "explanation": "Frictional unemployment is the time spent moving between jobs or looking for a first job. It is short-term and exists even at full employment."
+ },
+ {
+  "id": "ECO203-031",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "Unemployment caused by a fall in aggregate demand during a recession is:",
+  "options": {
+   "A": "Structural (skills-mismatch) unemployment",
+   "B": "Seasonal (time-of-year) unemployment",
+   "C": "Cyclical (demand-deficient) unemployment",
+   "D": "Frictional (job-search) unemployment"
+  },
+  "answer": "C",
+  "explanation": "Cyclical unemployment comes from low aggregate demand in a downturn. Keynes argued it can be reduced by raising aggregate demand."
+ },
+ {
+  "id": "ECO203-032",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "Five family members work on a farm that two people could run, so the extra three add nothing to output. This is:",
+  "options": {
+   "A": "Voluntary unemployment",
+   "B": "Disguised unemployment",
+   "C": "Cyclical unemployment",
+   "D": "Frictional unemployment"
+  },
+  "answer": "B",
+  "explanation": "Disguised unemployment exists when more people work than needed, so the marginal product of the extra workers is zero. It is common in agriculture in developing countries."
+ },
+ {
+  "id": "ECO203-033",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "Inflation is best defined as:",
+  "options": {
+   "A": "A rise in the exchange rate",
+   "B": "A persistent rise in the general price level",
+   "C": "A fall in the value of output",
+   "D": "A one-off rise in the price of one good"
+  },
+  "answer": "B",
+  "explanation": "Inflation is a sustained rise in the general level of prices, which reduces the purchasing power of money. A one-off rise in a single price is not inflation."
+ },
+ {
+  "id": "ECO203-034",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "A rise in the price of fuel that increases production and transport costs across the economy causes:",
+  "options": {
+   "A": "Deflation",
+   "B": "Disinflation",
+   "C": "Cost-push inflation",
+   "D": "Demand-pull inflation"
+  },
+  "answer": "C",
+  "explanation": "Cost-push inflation occurs when rising costs of production (wages, fuel, imported inputs) push prices up. Demand-pull inflation comes from aggregate demand growing faster than output."
+ },
+ {
+  "id": "ECO203-035",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "Unanticipated inflation tends to redistribute income and wealth from:",
+  "options": {
+   "A": "Profit earners to wage earners",
+   "B": "Debtors to creditors",
+   "C": "Creditors to debtors",
+   "D": "Government to taxpayers"
+  },
+  "answer": "C",
+  "explanation": "Inflation reduces the real value of money owed, so debtors repay with money worth less. Creditors and people on fixed incomes lose."
+ },
+ {
+  "id": "ECO203-036",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "A Gini coefficient of 0 indicates:",
+  "options": {
+   "A": "Perfect equality of income",
+   "B": "High inflation",
+   "C": "Perfect inequality",
+   "D": "Full employment"
+  },
+  "answer": "A",
+  "explanation": "The Gini coefficient ranges from 0 (perfect equality: everyone has the same income) to 1 (perfect inequality). A Lorenz curve on the diagonal line gives a Gini of 0."
+ },
+ {
+  "id": "ECO203-037",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "The Phillips curve shows, in the short run:",
+  "options": {
+   "A": "A direct relationship between growth and the balance of payments",
+   "B": "No relationship between unemployment and inflation",
+   "C": "An inverse relationship between unemployment and inflation",
+   "D": "A direct relationship between unemployment and inflation"
+  },
+  "answer": "C",
+  "explanation": "A. W. Phillips (1958) found that lower unemployment went with higher wage (price) inflation, and vice versa. This short-run trade-off is the conflict between full employment and price stability."
+ },
+ {
+  "id": "ECO203-038",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "Rapid economic growth may conflict with balance of payments equilibrium because:",
+  "options": {
+   "A": "Growth reduces taxes",
+   "B": "Rising incomes increase imports",
+   "C": "Growth always lowers exports",
+   "D": "Growth reduces the money supply"
+  },
+  "answer": "B",
+  "explanation": "As incomes rise, people and firms buy more imports, which can worsen the current account of the balance of payments."
+ },
+ {
+  "id": "ECO203-039",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "An economic model is best described as:",
+  "options": {
+   "A": "A simplified representation of reality showing how variables are related",
+   "B": "A government budget showing planned revenue and spending",
+   "C": "A full and exact description of every detail of the economy",
+   "D": "A list of statistics on output, prices and employment"
+  },
+  "answer": "A",
+  "explanation": "A model keeps the main features of a problem and leaves out unimportant detail, showing how economic variables are related. Like a map, it is useful because it simplifies."
+ },
+ {
+  "id": "ECO203-040",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "In the model Y = C + I, C = a + bY, with I given from outside, the exogenous variable is:",
+  "options": {
+   "A": "Y",
+   "B": "b",
+   "C": "C",
+   "D": "I"
+  },
+  "answer": "D",
+  "explanation": "An exogenous variable is determined outside the model and taken as given. Here investment I is given; Y and C are endogenous (solved by the model), and b is a parameter."
+ },
+ {
+  "id": "ECO203-041",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "In the model Y = C + I, C = a + bY, with I given, the endogenous variables are:",
+  "options": {
+   "A": "I and b",
+   "B": "Y and C",
+   "C": "I only",
+   "D": "a and b"
+  },
+  "answer": "B",
+  "explanation": "Endogenous variables are determined inside the model. The model solves for income Y and consumption C. I is exogenous; a and b are parameters."
+ },
+ {
+  "id": "ECO203-042",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "In C = a + bY, the constant b is best described as:",
+  "options": {
+   "A": "An exogenous variable (determined outside the model)",
+   "B": "An identity (true by definition)",
+   "C": "A parameter (the marginal propensity to consume)",
+   "D": "An endogenous variable (determined in the model)"
+  },
+  "answer": "C",
+  "explanation": "Parameters are constants that show the strength of a relationship. b is the marginal propensity to consume, the slope of the consumption function."
+ },
+ {
+  "id": "ECO203-043",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "The equation Y ≡ C + S is an example of:",
+  "options": {
+   "A": "A definitional equation (identity)",
+   "B": "A behavioural equation",
+   "C": "A technical equation",
+   "D": "An equilibrium condition"
+  },
+  "answer": "A",
+  "explanation": "Y ≡ C + S is true by definition for every value, because income is either consumed or saved. It is an identity (definitional equation)."
+ },
+ {
+  "id": "ECO203-044",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "The equation C = a + bY, which describes how households spend out of income, is a:",
+  "options": {
+   "A": "Technical equation",
+   "B": "Equilibrium condition",
+   "C": "Definitional equation",
+   "D": "Behavioural equation"
+  },
+  "answer": "D",
+  "explanation": "A behavioural equation describes how a group behaves. The consumption function describes household spending behaviour."
+ },
+ {
+  "id": "ECO203-045",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "Given Qd = 90 − 2P and Qs = −18 + 4P, the equilibrium quantity is:",
+  "options": {
+   "A": "18",
+   "B": "36",
+   "C": "72",
+   "D": "54"
+  },
+  "answer": "D",
+  "explanation": "Set Qd = Qs: 90 − 2P = −18 + 4P → 108 = 6P → P = 18. Then Q = 90 − 2(18) = 54 (check: −18 + 4(18) = 54). 18 is the price, not the quantity."
+ },
+ {
+  "id": "ECO203-046",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "Given Qd = 120 − 3P and Qs = −30 + 2P, the equilibrium price is:",
+  "options": {
+   "A": "150",
+   "B": "18",
+   "C": "90",
+   "D": "30"
+  },
+  "answer": "D",
+  "explanation": "Set Qd = Qs: 120 − 3P = −30 + 2P → 150 = 5P → P = 30. Using the formula P = (a + c) ÷ (b + d) = (120 + 30) ÷ (3 + 2) = 30."
+ },
+ {
+  "id": "ECO203-047",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "With Qd = 90 − 2P and Qs = −18 + 4P, at a price of 10 there is:",
+  "options": {
+   "A": "Equilibrium",
+   "B": "Excess demand of 22",
+   "C": "Excess demand of 48",
+   "D": "Excess supply of 48"
+  },
+  "answer": "C",
+  "explanation": "At P = 10: Qd = 90 − 20 = 70 and Qs = −18 + 40 = 22. Qd > Qs, so there is excess demand of 48, and the price will tend to rise."
+ },
+ {
+  "id": "ECO203-048",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "Given Y = C + I, C = 60 + 0.75Y and I = 40, equilibrium income is:",
+  "options": {
+   "A": "300",
+   "B": "100",
+   "C": "400",
+   "D": "133.33"
+  },
+  "answer": "C",
+  "explanation": "Y = 60 + 0.75Y + 40 → 0.25Y = 100 → Y = 400. Check: C = 60 + 300 = 360 and C + I = 400."
+ },
+ {
+  "id": "ECO203-049",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "When there is excess supply in a market, the price tends to:",
+  "options": {
+   "A": "Stay unchanged",
+   "B": "Become zero",
+   "C": "Fall",
+   "D": "Rise"
+  },
+  "answer": "C",
+  "explanation": "Excess supply (a surplus) means Qs > Qd at the current price, so sellers cut prices to clear unsold stock. Excess demand would push the price up."
+ },
+ {
+  "id": "ECO203-050",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "An equilibrium is stable if, after a disturbance:",
+  "options": {
+   "A": "The variable moves further away from it",
+   "B": "The variable settles at a new position",
+   "C": "It disappears",
+   "D": "Forces bring the variable back to it"
+  },
+  "answer": "D",
+  "explanation": "In a stable equilibrium, forces restore the original position after a disturbance. If the variable moves further away, the equilibrium is unstable; if it stays at a new position, it is neutral."
+ },
+ {
+  "id": "ECO203-051",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "Planned (ex ante) saving equals planned (ex ante) investment:",
+  "options": {
+   "A": "Only when national income is zero",
+   "B": "Only at the equilibrium level of income",
+   "C": "At all levels of income, as an identity",
+   "D": "Never, at any level of income"
+  },
+  "answer": "B",
+  "explanation": "Ex post (actual) saving always equals ex post investment as an accounting identity. Ex ante (planned) saving equals planned investment only at equilibrium income."
+ },
+ {
+  "id": "ECO203-052",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "If planned investment exceeds planned saving in a two-sector economy:",
+  "options": {
+   "A": "Inventories run down and output rises",
+   "B": "Prices must fall",
+   "C": "Inventories pile up and output falls",
+   "D": "The economy is in equilibrium"
+  },
+  "answer": "A",
+  "explanation": "When planned injections exceed planned leakages, demand exceeds output, so firms' stocks fall unexpectedly. They raise output, and income rises towards equilibrium."
+ },
+ {
+  "id": "ECO203-053",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "A major limitation of economic models is that:",
+  "options": {
+   "A": "They cannot be used to predict future outcomes",
+   "B": "They include too much detail to be of practical use",
+   "C": "They rest on simplifying assumptions that may be unrealistic",
+   "D": "They cannot be expressed in equations or diagrams"
+  },
+  "answer": "C",
+  "explanation": "Models simplify, and assumptions such as constant prices or ceteris paribus may not hold in reality, so results can mislead. Models can still be used to explain and predict."
+ },
+ {
+  "id": "ECO203-054",
+  "topic": "5. National Income Accounting",
+  "question": "Gross Domestic Product (GDP) is the market value of all final goods and services produced:",
+  "options": {
+   "A": "By a country's citizens anywhere in the world",
+   "B": "Within a country's borders in a given period",
+   "C": "By government only",
+   "D": "Including intermediate goods"
+  },
+  "answer": "B",
+  "explanation": "GDP is based on location: output produced inside the country, whether by citizens or foreigners. Output by a country's residents wherever they are is GNP."
+ },
+ {
+  "id": "ECO203-055",
+  "topic": "5. National Income Accounting",
+  "question": "Gross National Product (GNP) is equal to:",
+  "options": {
+   "A": "GDP − indirect taxes on domestic output",
+   "B": "GDP + net factor income from abroad",
+   "C": "NNP + subsidies on domestic products",
+   "D": "GDP − depreciation (capital consumption)"
+  },
+  "answer": "B",
+  "explanation": "GNP = GDP + NFIA. NFIA is factor income earned by residents abroad minus factor income earned by foreigners in the country."
+ },
+ {
+  "id": "ECO203-056",
+  "topic": "5. National Income Accounting",
+  "question": "Given (₦ billion): consumption 800, investment 250, government purchases 300, exports 200, imports 150. GDP at market prices is:",
+  "options": {
+   "A": "1,350",
+   "B": "1,700",
+   "C": "1,400",
+   "D": "1,550"
+  },
+  "answer": "C",
+  "explanation": "Expenditure method: GDP = C + I + G + (X − M) = 800 + 250 + 300 + (200 − 150) = 1,400. (1,700 forgets to subtract imports.)"
+ },
+ {
+  "id": "ECO203-057",
+  "topic": "5. National Income Accounting",
+  "question": "GDP is ₦1,400 billion and net factor income from abroad is −₦50 billion. GNP is:",
+  "options": {
+   "A": "₦1,450 billion",
+   "B": "₦1,350 billion",
+   "C": "₦1,300 billion",
+   "D": "₦1,400 billion"
+  },
+  "answer": "B",
+  "explanation": "GNP = GDP + NFIA = 1,400 + (−50) = 1,350. A negative NFIA makes GNP smaller than GDP."
+ },
+ {
+  "id": "ECO203-058",
+  "topic": "5. National Income Accounting",
+  "question": "GNP is ₦1,350 billion and depreciation is ₦100 billion. NNP at market prices is:",
+  "options": {
+   "A": "₦1,250 billion",
+   "B": "₦1,300 billion",
+   "C": "₦1,450 billion",
+   "D": "₦1,350 billion"
+  },
+  "answer": "A",
+  "explanation": "NNP = GNP − depreciation = 1,350 − 100 = 1,250. (Deducting depreciation from GDP instead would give NDP, not NNP.)"
+ },
+ {
+  "id": "ECO203-059",
+  "topic": "5. National Income Accounting",
+  "question": "NNP at market prices is ₦1,250 billion, indirect taxes are ₦120 billion and subsidies are ₦20 billion. National income (NNP at factor cost) is:",
+  "options": {
+   "A": "₦1,150 billion",
+   "B": "₦1,390 billion",
+   "C": "₦1,110 billion",
+   "D": "₦1,350 billion"
+  },
+  "answer": "A",
+  "explanation": "Factor cost = market price − indirect taxes + subsidies: 1,250 − 120 + 20 = 1,150. (1,110 wrongly subtracts subsidies too.)"
+ },
+ {
+  "id": "ECO203-060",
+  "topic": "5. National Income Accounting",
+  "question": "National income is ₦1,150 billion. Undistributed profits are 40, corporate income tax 60, social security contributions 30 and transfer payments 70 (₦ billion). Personal income is:",
+  "options": {
+   "A": "₦950 billion",
+   "B": "₦1,090 billion",
+   "C": "₦1,230 billion",
+   "D": "₦1,020 billion"
+  },
+  "answer": "B",
+  "explanation": "PI = NI − undistributed profits − corporate tax − social security contributions + transfer payments = 1,150 − 40 − 60 − 30 + 70 = 1,090. (1,020 forgets to add transfers; 950 wrongly subtracts them.)"
+ },
+ {
+  "id": "ECO203-061",
+  "topic": "5. National Income Accounting",
+  "question": "Personal income is ₦1,090 billion and personal income tax is ₦90 billion. Disposable income is:",
+  "options": {
+   "A": "₦1,090 billion",
+   "B": "₦910 billion",
+   "C": "₦1,000 billion",
+   "D": "₦1,180 billion"
+  },
+  "answer": "C",
+  "explanation": "Disposable income = personal income − personal direct taxes = 1,090 − 90 = 1,000. Households either consume or save it."
+ },
+ {
+  "id": "ECO203-062",
+  "topic": "5. National Income Accounting",
+  "question": "For Nigeria, net factor income from abroad has usually been negative. This means that:",
+  "options": {
+   "A": "GNP equals GDP",
+   "B": "GNP is smaller than GDP",
+   "C": "NNP is greater than GNP",
+   "D": "GNP is greater than GDP"
+  },
+  "answer": "B",
+  "explanation": "GNP = GDP + NFIA. With a negative NFIA (mainly profits and dividends sent abroad by foreign-owned firms), GNP is smaller than GDP."
+ },
+ {
+  "id": "ECO203-063",
+  "topic": "5. National Income Accounting",
+  "question": "A farmer sells wheat for ₦200 to a miller, who sells flour for ₦350 to a baker, who sells bread for ₦600 to a retailer, who sells it to consumers for ₦750. The contribution to GDP is:",
+  "options": {
+   "A": "₦1,150",
+   "B": "₦750",
+   "C": "₦1,900",
+   "D": "₦600"
+  },
+  "answer": "B",
+  "explanation": "Add value added at each stage: 200 + 150 + 250 + 150 = 750, which equals the value of the final good (₦750). Adding all sales (₦1,900) would double count the intermediate goods."
+ },
+ {
+  "id": "ECO203-064",
+  "topic": "5. National Income Accounting",
+  "question": "In the wheat-to-bread chain above (wheat ₦200, flour ₦350, bread to retailer ₦600, bread to consumers ₦750), the value added by the baker is:",
+  "options": {
+   "A": "₦150",
+   "B": "₦600",
+   "C": "₦350",
+   "D": "₦250"
+  },
+  "answer": "D",
+  "explanation": "Value added = value of output − cost of intermediate inputs = 600 − 350 = 250."
+ },
+ {
+  "id": "ECO203-065",
+  "topic": "5. National Income Accounting",
+  "question": "The main purpose of using value added in the output method is to:",
+  "options": {
+   "A": "Include transfer payments",
+   "B": "Avoid double counting",
+   "C": "Exclude services",
+   "D": "Measure depreciation"
+  },
+  "answer": "B",
+  "explanation": "Counting only the value added at each stage stops the same input being counted again in later stages, so total value added equals the value of final output."
+ },
+ {
+  "id": "ECO203-066",
+  "topic": "5. National Income Accounting",
+  "question": "Which of the following is excluded when national income is measured by the income method?",
+  "options": {
+   "A": "Profits of companies and traders",
+   "B": "Rent earned on land and buildings",
+   "C": "Wages and salaries of employees",
+   "D": "Pensions and other transfer payments"
+  },
+  "answer": "D",
+  "explanation": "The income method adds factor incomes earned in production: wages, rent, interest and profits. Transfer payments such as pensions are excluded because no productive service is given in return."
+ },
+ {
+  "id": "ECO203-067",
+  "topic": "5. National Income Accounting",
+  "question": "Which of the following is included in this year's GDP?",
+  "options": {
+   "A": "A new house built this year",
+   "B": "A government pension payment",
+   "C": "Purchase of a second-hand car",
+   "D": "Purchase of company shares"
+  },
+  "answer": "A",
+  "explanation": "A newly built house is new output. Second-hand goods were counted when first produced, shares are financial transactions, and pensions are transfer payments, so none of those is in GDP."
+ },
+ {
+  "id": "ECO203-068",
+  "topic": "5. National Income Accounting",
+  "question": "GDP at market prices is ₦900 billion, indirect taxes are ₦80 billion and subsidies are ₦15 billion. GDP at factor cost is:",
+  "options": {
+   "A": "₦805 billion",
+   "B": "₦835 billion",
+   "C": "₦995 billion",
+   "D": "₦965 billion"
+  },
+  "answer": "B",
+  "explanation": "Factor cost = market price − indirect taxes + subsidies = 900 − 80 + 15 = 835."
+ },
+ {
+  "id": "ECO203-069",
+  "topic": "5. National Income Accounting",
+  "question": "Wages are ₦500 billion, rent ₦60 billion, interest ₦40 billion and profits ₦150 billion. Transfer payments are ₦45 billion. Assume net factor income from abroad is zero. National income by the income method is:",
+  "options": {
+   "A": "₦795 billion",
+   "B": "₦705 billion",
+   "C": "₦750 billion",
+   "D": "₦650 billion"
+  },
+  "answer": "C",
+  "explanation": "Add only factor incomes: 500 + 60 + 40 + 150 = 750. With net factor income from abroad at zero, this domestic factor income equals national income. Transfer payments (₦45 billion) are excluded because they are not payments for production."
+ },
+ {
+  "id": "ECO203-070",
+  "topic": "5. National Income Accounting",
+  "question": "A major limitation of GDP per capita as a measure of welfare is that it:",
+  "options": {
+   "A": "Counts only exports",
+   "B": "Excludes all investment",
+   "C": "Includes too many services",
+   "D": "Ignores how income is distributed"
+  },
+  "answer": "D",
+  "explanation": "GDP per capita is an average. A high average can hide great inequality and poverty. GDP also ignores leisure, pollution and non-market activity."
+ },
+ {
+  "id": "ECO203-071",
+  "topic": "5. National Income Accounting",
+  "question": "A special problem of measuring national income in Nigeria is:",
+  "options": {
+   "A": "The absence of any exports",
+   "B": "The large informal and subsistence sector",
+   "C": "Too few goods to count",
+   "D": "The absence of any services sector"
+  },
+  "answer": "B",
+  "explanation": "Much output in Nigeria is produced in the informal sector or for own consumption, and many small producers keep no records, so it is hard to measure."
+ },
+ {
+  "id": "ECO203-072",
+  "topic": "5. National Income Accounting",
+  "question": "In 2014 the NBS rebased Nigeria's GDP, changing the base year from 1990 to:",
+  "options": {
+   "A": "2005",
+   "B": "2010",
+   "C": "2000",
+   "D": "2019"
+  },
+  "answer": "B",
+  "explanation": "The 2014 rebasing moved the base year from 1990 to 2010 and brought in new sectors such as telecoms and Nollywood. (The 2025 rebasing moved it to 2019.)"
+ },
+ {
+  "id": "ECO203-073",
+  "topic": "5. National Income Accounting",
+  "question": "Personal income is converted to disposable income by deducting:",
+  "options": {
+   "A": "Depreciation",
+   "B": "Personal direct taxes",
+   "C": "Transfer payments",
+   "D": "Indirect taxes"
+  },
+  "answer": "B",
+  "explanation": "Disposable income = personal income − personal direct taxes such as personal income tax. Depreciation and indirect taxes are deducted at earlier stages; transfers are added, not deducted."
+ },
+ {
+  "id": "ECO203-074",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "Nominal GDP measures output valued at:",
+  "options": {
+   "A": "Current-year prices",
+   "B": "Factor cost only",
+   "C": "Base-year prices",
+   "D": "World prices"
+  },
+  "answer": "A",
+  "explanation": "Nominal GDP uses current prices, so it rises if output rises or prices rise. Real GDP uses constant base-year prices."
+ },
+ {
+  "id": "ECO203-075",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "Base year 2019: maize ₦40 (200 units), yam ₦100 (50 units). In 2023: maize ₦70 (250 units), yam ₦150 (60 units). Real GDP for 2023 at 2019 prices is:",
+  "options": {
+   "A": "₦16,000",
+   "B": "₦22,750",
+   "C": "₦13,000",
+   "D": "₦26,500"
+  },
+  "answer": "A",
+  "explanation": "Real GDP = current quantities × base-year prices = 40 × 250 + 100 × 60 = 10,000 + 6,000 = ₦16,000. (₦26,500 is nominal GDP for 2023.)"
+ },
+ {
+  "id": "ECO203-076",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "Using the same data (nominal GDP 2023 = ₦26,500, real GDP 2023 = ₦16,000), the GDP deflator for 2023 is about:",
+  "options": {
+   "A": "203.85",
+   "B": "60.38",
+   "C": "123.08",
+   "D": "165.63"
+  },
+  "answer": "D",
+  "explanation": "GDP deflator = nominal ÷ real × 100 = 26,500 ÷ 16,000 × 100 = 165.63. Prices of domestic output are about 65.63% higher than in 2019."
+ },
+ {
+  "id": "ECO203-077",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "With real GDP of ₦13,000 in the base year 2019 and ₦16,000 in 2023, the real growth rate over the period is about:",
+  "options": {
+   "A": "103.85%",
+   "B": "65.63%",
+   "C": "18.75%",
+   "D": "23.08%"
+  },
+  "answer": "D",
+  "explanation": "Real growth = (16,000 − 13,000) ÷ 13,000 × 100 = 23.08%. (103.85% is the growth of nominal GDP, 13,000 to 26,500, which includes price rises.)"
+ },
+ {
+  "id": "ECO203-078",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "A GDP deflator of 125 means that:",
+  "options": {
+   "A": "Real GDP equals 125 units of base-year output",
+   "B": "Prices of domestic output are 25% higher than in the base year",
+   "C": "Prices of domestic output are 125% higher than in the base year",
+   "D": "Real output has risen by 25% since the base year"
+  },
+  "answer": "B",
+  "explanation": "The deflator is 100 in the base year. A value of 125 means the average price of domestic output is 25% above the base year, not 125%."
+ },
+ {
+  "id": "ECO203-079",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "Nominal GDP is ₦750 billion and the GDP deflator is 150. Real GDP is:",
+  "options": {
+   "A": "₦5 billion",
+   "B": "₦500 billion",
+   "C": "₦1,125 billion",
+   "D": "₦600 billion"
+  },
+  "answer": "B",
+  "explanation": "Real GDP = nominal GDP ÷ deflator × 100 = 750 ÷ 150 × 100 = ₦500 billion."
+ },
+ {
+  "id": "ECO203-080",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "The GDP deflator rose from 120 to 132. The inflation rate measured by the deflator is:",
+  "options": {
+   "A": "9.1%",
+   "B": "32%",
+   "C": "12%",
+   "D": "10%"
+  },
+  "answer": "D",
+  "explanation": "Inflation = (132 − 120) ÷ 120 × 100 = 10%. (12% is the change in points, not in per cent; 9.1% divides by the new value.)"
+ },
+ {
+  "id": "ECO203-081",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "A basket has 5 loaves of bread and 2 tins of milk. In the base year bread costs ₦400 and milk ₦600; this year bread costs ₦520 and milk ₦750. This year's CPI is about:",
+  "options": {
+   "A": "130.00",
+   "B": "78.05",
+   "C": "128.13",
+   "D": "125.00"
+  },
+  "answer": "C",
+  "explanation": "Cost of basket: base year = 5 × 400 + 2 × 600 = ₦3,200; this year = 5 × 520 + 2 × 750 = ₦4,100. CPI = 4,100 ÷ 3,200 × 100 ≈ 128.13."
+ },
+ {
+  "id": "ECO203-082",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "The CPI was 200 last year and 230 this year. The inflation rate is:",
+  "options": {
+   "A": "15%",
+   "B": "23%",
+   "C": "30%",
+   "D": "13.04%"
+  },
+  "answer": "A",
+  "explanation": "Inflation = (230 − 200) ÷ 200 × 100 = 15%. (13.04% wrongly divides by this year's CPI.)"
+ },
+ {
+  "id": "ECO203-083",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "A worker's nominal wage is ₦90,000 and the CPI is 180 (base year = 100). The real wage in base-year naira is:",
+  "options": {
+   "A": "₦45,000",
+   "B": "₦50,000",
+   "C": "₦90,000",
+   "D": "₦162,000"
+  },
+  "answer": "B",
+  "explanation": "Real wage = nominal wage ÷ CPI × 100 = 90,000 ÷ 180 × 100 = ₦50,000."
+ },
+ {
+  "id": "ECO203-084",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "A bank deposit pays 18% interest a year while inflation is 25%. The approximate real interest rate is:",
+  "options": {
+   "A": "1.39%",
+   "B": "7%",
+   "C": "−7%",
+   "D": "43%"
+  },
+  "answer": "C",
+  "explanation": "Real interest rate ≈ nominal rate − inflation = 18% − 25% = −7%. The saver loses purchasing power."
+ },
+ {
+  "id": "ECO203-085",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "A salary of ₦30,000 was paid when the CPI was 60. In today's naira, when the CPI is 180, it is worth:",
+  "options": {
+   "A": "₦10,000",
+   "B": "₦150,000",
+   "C": "₦90,000",
+   "D": "₦54,000"
+  },
+  "answer": "C",
+  "explanation": "Amount in today's naira = 30,000 × (180 ÷ 60) = ₦90,000. Prices have tripled, so the same purchasing power needs three times the naira."
+ },
+ {
+  "id": "ECO203-086",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "A rise in the price of imported cars bought by Nigerian consumers will:",
+  "options": {
+   "A": "Raise the CPI but not the GDP deflator",
+   "B": "Raise both equally",
+   "C": "Raise the GDP deflator but not the CPI",
+   "D": "Raise neither"
+  },
+  "answer": "A",
+  "explanation": "The CPI covers goods consumers buy, including imports. The GDP deflator covers only goods produced at home, so imported goods do not enter it."
+ },
+ {
+  "id": "ECO203-087",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "Because the CPI uses a fixed basket, it ignores consumers switching to goods whose prices rise less. This is called:",
+  "options": {
+   "A": "Quality bias",
+   "B": "Base-year bias",
+   "C": "Substitution bias",
+   "D": "New-goods bias"
+  },
+  "answer": "C",
+  "explanation": "Substitution bias: consumers substitute towards relatively cheaper goods, but the fixed basket does not, so the CPI overstates the rise in the cost of living."
+ },
+ {
+  "id": "ECO203-088",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "Core inflation, as reported by the NBS, measures the change in prices of:",
+  "options": {
+   "A": "All items less farm produce and energy",
+   "B": "Imported goods only, excluding local food",
+   "C": "Energy items only, such as fuel and gas",
+   "D": "Food items only, both processed and unprocessed"
+  },
+  "answer": "A",
+  "explanation": "Core inflation excludes the more volatile prices of farm produce and energy. Headline inflation covers all items; food inflation covers food only."
+ },
+ {
+  "id": "ECO203-089",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "Inflation falls from 20% to 15%. This is described as:",
+  "options": {
+   "A": "Deflation",
+   "B": "Hyperinflation",
+   "C": "Disinflation",
+   "D": "Stagflation"
+  },
+  "answer": "C",
+  "explanation": "Disinflation is a fall in the rate of inflation while it remains positive. Prices are still rising, only more slowly. Deflation would mean prices are actually falling."
+ },
+ {
+  "id": "ECO203-090",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "Nominal GDP grew by 15% and the price level by 10%. Real GDP grew by approximately:",
+  "options": {
+   "A": "10%",
+   "B": "25%",
+   "C": "1.5%",
+   "D": "5%"
+  },
+  "answer": "D",
+  "explanation": "% change in nominal GDP ≈ % change in real GDP + % change in the price level, so real growth ≈ 15% − 10% = 5%."
+ },
+ {
+  "id": "ECO203-091",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "In the base year, the GDP deflator is equal to:",
+  "options": {
+   "A": "100",
+   "B": "It cannot be calculated",
+   "C": "1",
+   "D": "0"
+  },
+  "answer": "A",
+  "explanation": "In the base year, nominal GDP equals real GDP (both use the same prices), so the deflator = nominal ÷ real × 100 = 100."
+ },
+ {
+  "id": "ECO203-092",
+  "topic": "7. Consumption Theories",
+  "question": "Keynes's psychological law of consumption states that as income increases:",
+  "options": {
+   "A": "Consumption falls",
+   "B": "Consumption stays the same",
+   "C": "Consumption increases by more than the increase in income",
+   "D": "Consumption increases, but by less than the increase in income"
+  },
+  "answer": "D",
+  "explanation": "Keynes's law says consumption rises with income but by less than income rises, so the MPC lies between 0 and 1."
+ },
+ {
+  "id": "ECO203-093",
+  "topic": "7. Consumption Theories",
+  "question": "In the consumption function C = 150 + 0.6Y, autonomous consumption is:",
+  "options": {
+   "A": "0.4",
+   "B": "60",
+   "C": "0.6",
+   "D": "150"
+  },
+  "answer": "D",
+  "explanation": "In C = a + bY, a is autonomous consumption: what is consumed when income is zero. Here a = 150; 0.6 is the MPC."
+ },
+ {
+  "id": "ECO203-094",
+  "topic": "7. Consumption Theories",
+  "question": "When income rises from ₦200,000 to ₦260,000, consumption rises from ₦180,000 to ₦222,000. The MPC is:",
+  "options": {
+   "A": "0.3",
+   "B": "0.85",
+   "C": "0.9",
+   "D": "0.7"
+  },
+  "answer": "D",
+  "explanation": "MPC = ΔC ÷ ΔY = 42,000 ÷ 60,000 = 0.7. (0.85 is the APC at the new income, 222,000 ÷ 260,000.)"
+ },
+ {
+  "id": "ECO203-095",
+  "topic": "7. Consumption Theories",
+  "question": "For C = 150 + 0.6Y, the APC when income is 1,000 is:",
+  "options": {
+   "A": "1.33",
+   "B": "0.6",
+   "C": "0.75",
+   "D": "0.15"
+  },
+  "answer": "C",
+  "explanation": "C = 150 + 0.6 × 1,000 = 750. APC = C ÷ Y = 750 ÷ 1,000 = 0.75. The MPC stays at 0.6."
+ },
+ {
+  "id": "ECO203-096",
+  "topic": "7. Consumption Theories",
+  "question": "For C = 120 + 0.8Y, break-even income (where consumption equals income) is:",
+  "options": {
+   "A": "96",
+   "B": "150",
+   "C": "600",
+   "D": "120"
+  },
+  "answer": "C",
+  "explanation": "Set C = Y: Y = 120 + 0.8Y → 0.2Y = 120 → Y = 600. Break-even income = a ÷ (1 − b)."
+ },
+ {
+  "id": "ECO203-097",
+  "topic": "7. Consumption Theories",
+  "question": "When income is 0, 50 and 100, consumption is 30, 70 and 110 respectively. The consumption function is:",
+  "options": {
+   "A": "C = 70 + 0.8Y",
+   "B": "C = 0.8 + 30Y",
+   "C": "C = 30 + 0.7Y",
+   "D": "C = 30 + 0.8Y"
+  },
+  "answer": "D",
+  "explanation": "Autonomous consumption a = C at Y = 0 = 30. MPC = ΔC ÷ ΔY = 40 ÷ 50 = 0.8. So C = 30 + 0.8Y (check: at Y = 100, C = 110)."
+ },
+ {
+  "id": "ECO203-098",
+  "topic": "7. Consumption Theories",
+  "question": "For a linear consumption function C = a + bY with a > 0, as income rises:",
+  "options": {
+   "A": "APC equals MPC at all incomes",
+   "B": "MPC falls while APC is constant",
+   "C": "APC falls and is greater than MPC",
+   "D": "APC rises and is less than MPC"
+  },
+  "answer": "C",
+  "explanation": "APC = a/Y + b. As Y rises, a/Y gets smaller, so APC falls towards b, but stays above it while a > 0. The MPC, b, is constant."
+ },
+ {
+  "id": "ECO203-099",
+  "topic": "7. Consumption Theories",
+  "question": "At break-even income, the APC is:",
+  "options": {
+   "A": "Equal to the MPC",
+   "B": "0",
+   "C": "1",
+   "D": "Greater than 1"
+  },
+  "answer": "C",
+  "explanation": "At break-even income C = Y, so APC = C ÷ Y = 1 and saving is zero. Below it APC > 1; above it APC < 1."
+ },
+ {
+  "id": "ECO203-100",
+  "topic": "7. Consumption Theories",
+  "question": "A rise in household wealth, with income unchanged, will:",
+  "options": {
+   "A": "Shift the consumption function upward",
+   "B": "Cause a movement along the consumption function",
+   "C": "Shift the consumption function downward",
+   "D": "Have no effect on consumption"
+  },
+  "answer": "A",
+  "explanation": "Only a change in income causes a movement along the consumption function. A change in another factor, such as greater wealth, shifts the whole function; more wealth raises consumption at every income."
+ },
+ {
+  "id": "ECO203-101",
+  "topic": "7. Consumption Theories",
+  "question": "Which of the following causes a movement along a given consumption function?",
+  "options": {
+   "A": "Easier consumer credit",
+   "B": "A change in wealth",
+   "C": "A change in expectations",
+   "D": "A change in income"
+  },
+  "answer": "D",
+  "explanation": "The consumption function relates consumption to income, so a change in income moves households along it. Credit, expectations and wealth shift the function."
+ },
+ {
+  "id": "ECO203-102",
+  "topic": "7. Consumption Theories",
+  "question": "Under Keynes's grouping, which of the following is an objective factor influencing consumption?",
+  "options": {
+   "A": "Pride",
+   "B": "Availability of consumer credit",
+   "C": "Avarice",
+   "D": "The precautionary motive"
+  },
+  "answer": "B",
+  "explanation": "Objective factors, such as credit, wealth, interest rates, taxes and expectations, can change in the short run and shift the function. Precaution, avarice and pride are subjective saving motives."
+ },
+ {
+  "id": "ECO203-103",
+  "topic": "7. Consumption Theories",
+  "question": "The relative income hypothesis, with its demonstration and ratchet effects, was proposed by:",
+  "options": {
+   "A": "J. M. Keynes",
+   "B": "Milton Friedman",
+   "C": "Franco Modigliani",
+   "D": "J. S. Duesenberry"
+  },
+  "answer": "D",
+  "explanation": "Duesenberry (1949) argued that consumption depends on income relative to others (demonstration effect) and on the highest past income (ratchet effect)."
+ },
+ {
+  "id": "ECO203-104",
+  "topic": "7. Consumption Theories",
+  "question": "The theory that consumption depends on long-run expected average income rather than temporary income is the:",
+  "options": {
+   "A": "Absolute income hypothesis",
+   "B": "Relative income hypothesis",
+   "C": "Permanent income hypothesis",
+   "D": "Life-cycle hypothesis"
+  },
+  "answer": "C",
+  "explanation": "Milton Friedman's permanent income hypothesis says people base consumption on permanent income and spend little of transitory (one-off) income."
+ },
+ {
+  "id": "ECO203-105",
+  "topic": "7. Consumption Theories",
+  "question": "The life-cycle hypothesis, which says people borrow when young, save in working years and dissave in retirement, is associated with:",
+  "options": {
+   "A": "A. W. Phillips",
+   "B": "Milton Friedman",
+   "C": "Franco Modigliani",
+   "D": "J. S. Duesenberry"
+  },
+  "answer": "C",
+  "explanation": "Modigliani (with Ando and Brumberg) proposed that people plan consumption over their whole lifetime, so consumption is smoother than income."
+ },
+ {
+  "id": "ECO203-106",
+  "topic": "7. Consumption Theories",
+  "question": "Redistributing income from rich to poor households tends to raise total consumption because:",
+  "options": {
+   "A": "The rich have a higher MPC",
+   "B": "The poor save more",
+   "C": "Taxes fall",
+   "D": "The poor have a higher MPC"
+  },
+  "answer": "D",
+  "explanation": "Poorer households spend a larger share of any extra naira on basic needs (a higher MPC), so moving income to them raises total consumption."
+ },
+ {
+  "id": "ECO203-107",
+  "topic": "7. Consumption Theories",
+  "question": "For C = 200 + 0.75Y, the APC at an income of 400 is:",
+  "options": {
+   "A": "0.75",
+   "B": "1.25",
+   "C": "1.0",
+   "D": "0.8"
+  },
+  "answer": "B",
+  "explanation": "C = 200 + 0.75 × 400 = 500. APC = 500 ÷ 400 = 1.25. APC is above 1 because income is below break-even (800), so households are dissaving."
+ },
+ {
+  "id": "ECO203-108",
+  "topic": "7. Consumption Theories",
+  "question": "Dissaving occurs when:",
+  "options": {
+   "A": "Income is above break-even income",
+   "B": "Income is below break-even income",
+   "C": "APC is less than 1",
+   "D": "MPC equals zero"
+  },
+  "answer": "B",
+  "explanation": "Below break-even income, consumption exceeds income (APC > 1), so households run down savings or borrow: this is dissaving."
+ },
+ {
+  "id": "ECO203-109",
+  "topic": "8. Savings and Investment Theories",
+  "question": "If the consumption function is C = 80 + 0.8Y, the saving function is:",
+  "options": {
+   "A": "S = −80 + 0.2Y",
+   "B": "S = 80 + 0.2Y",
+   "C": "S = −80 + 0.8Y",
+   "D": "S = 80 − 0.2Y"
+  },
+  "answer": "A",
+  "explanation": "S = Y − C = Y − (80 + 0.8Y) = −80 + 0.2Y. The intercept −80 is dissaving at zero income; the slope 0.2 is the MPS."
+ },
+ {
+  "id": "ECO203-110",
+  "topic": "8. Savings and Investment Theories",
+  "question": "If the MPC is 0.65, the MPS is:",
+  "options": {
+   "A": "1.54",
+   "B": "0.65",
+   "C": "0.35",
+   "D": "1.65"
+  },
+  "answer": "C",
+  "explanation": "MPC + MPS = 1, so MPS = 1 − 0.65 = 0.35."
+ },
+ {
+  "id": "ECO203-111",
+  "topic": "8. Savings and Investment Theories",
+  "question": "If the APC at a given income is 0.85, the APS is:",
+  "options": {
+   "A": "1.18",
+   "B": "0.85",
+   "C": "0.15",
+   "D": "0.5"
+  },
+  "answer": "C",
+  "explanation": "APC + APS = 1 because all income is consumed or saved, so APS = 1 − 0.85 = 0.15."
+ },
+ {
+  "id": "ECO203-112",
+  "topic": "8. Savings and Investment Theories",
+  "question": "If the saving function is S = −50 + 0.25Y, the consumption function is:",
+  "options": {
+   "A": "C = 50 + 0.75Y",
+   "B": "C = 50 + 0.25Y",
+   "C": "C = 50 − 0.75Y",
+   "D": "C = −50 + 0.75Y"
+  },
+  "answer": "A",
+  "explanation": "C = Y − S = Y − (−50 + 0.25Y) = 50 + 0.75Y. MPC = 1 − MPS = 0.75 and autonomous consumption = 50."
+ },
+ {
+  "id": "ECO203-113",
+  "topic": "8. Savings and Investment Theories",
+  "question": "For S = −60 + 0.3Y, saving is zero when income is:",
+  "options": {
+   "A": "18",
+   "B": "200",
+   "C": "60",
+   "D": "300"
+  },
+  "answer": "B",
+  "explanation": "Set S = 0: 0.3Y = 60 → Y = 200. This is break-even income, where C = Y."
+ },
+ {
+  "id": "ECO203-114",
+  "topic": "8. Savings and Investment Theories",
+  "question": "When income is ₦1,000 and consumption is ₦900, the APS is:",
+  "options": {
+   "A": "100",
+   "B": "0.1",
+   "C": "1.11",
+   "D": "0.9"
+  },
+  "answer": "B",
+  "explanation": "S = Y − C = 100. APS = S ÷ Y = 100 ÷ 1,000 = 0.1."
+ },
+ {
+  "id": "ECO203-115",
+  "topic": "8. Savings and Investment Theories",
+  "question": "In a two-sector economy, C = 100 + 0.8Y and I = 60. Equilibrium income is:",
+  "options": {
+   "A": "500",
+   "B": "1,600",
+   "C": "800",
+   "D": "200"
+  },
+  "answer": "C",
+  "explanation": "Y = C + I: Y = 100 + 0.8Y + 60 → 0.2Y = 160 → Y = 800. Check with S = I: −100 + 0.2(800) = 60 ✓."
+ },
+ {
+  "id": "ECO203-116",
+  "topic": "8. Savings and Investment Theories",
+  "question": "With C = 100 + 0.8Y and I = 60, equilibrium income is 800. Saving at this equilibrium is:",
+  "options": {
+   "A": "160",
+   "B": "100",
+   "C": "60",
+   "D": "740"
+  },
+  "answer": "C",
+  "explanation": "S = −100 + 0.2 × 800 = 60. At equilibrium planned saving equals planned investment (60)."
+ },
+ {
+  "id": "ECO203-117",
+  "topic": "8. Savings and Investment Theories",
+  "question": "With C = 100 + 0.8Y and I = 60, suppose output is 700. Then:",
+  "options": {
+   "A": "The economy is in equilibrium",
+   "B": "Aggregate demand is 720, inventories fall and output rises",
+   "C": "Aggregate demand is 760 and prices must fall",
+   "D": "Aggregate demand is 680, inventories pile up and output falls"
+  },
+  "answer": "B",
+  "explanation": "AD = 100 + 0.8 × 700 + 60 = 720, which exceeds output of 700. Firms' stocks run down, so they raise output towards the equilibrium of 800."
+ },
+ {
+  "id": "ECO203-118",
+  "topic": "8. Savings and Investment Theories",
+  "question": "A machine costs ₦2,000,000 and is expected to bring in ₦2,240,000 after one year. At which interest rate will the firm invest?",
+  "options": {
+   "A": "10%",
+   "B": "14%",
+   "C": "13%",
+   "D": "16%"
+  },
+  "answer": "A",
+  "explanation": "MEC = (2,240,000 − 2,000,000) ÷ 2,000,000 × 100 = 12%. Firms invest while MEC > interest rate, so they invest at 10%. At 13%, 14% or 16% the interest rate exceeds the MEC, so the project is not worthwhile."
+ },
+ {
+  "id": "ECO203-119",
+  "topic": "8. Savings and Investment Theories",
+  "question": "The relationship between the rate of interest and investment is:",
+  "options": {
+   "A": "Zero",
+   "B": "Inverse",
+   "C": "Always constant",
+   "D": "Direct"
+  },
+  "answer": "B",
+  "explanation": "A lower interest rate means more projects have MEC above the cost of borrowing, so investment rises; a higher rate reduces investment. The investment demand curve slopes downward."
+ },
+ {
+  "id": "ECO203-120",
+  "topic": "8. Savings and Investment Theories",
+  "question": "In macroeconomics, which of the following counts as investment?",
+  "options": {
+   "A": "Buying shares on the stock exchange",
+   "B": "Building a new factory",
+   "C": "Depositing money in a bank",
+   "D": "Buying a second-hand building"
+  },
+  "answer": "B",
+  "explanation": "Investment means spending on new capital goods (machines, buildings, infrastructure) and inventories. Buying shares or existing assets is a financial transfer of ownership."
+ },
+ {
+  "id": "ECO203-121",
+  "topic": "8. Savings and Investment Theories",
+  "question": "Gross investment is ₦500 billion and depreciation is ₦120 billion. Net investment is:",
+  "options": {
+   "A": "₦500 billion",
+   "B": "₦620 billion",
+   "C": "₦120 billion",
+   "D": "₦380 billion"
+  },
+  "answer": "D",
+  "explanation": "Net investment = gross investment − depreciation = 500 − 120 = ₦380 billion. It is the net addition to the capital stock."
+ },
+ {
+  "id": "ECO203-122",
+  "topic": "8. Savings and Investment Theories",
+  "question": "Investment that does not depend on the level of income is called:",
+  "options": {
+   "A": "Financial investment",
+   "B": "Induced investment",
+   "C": "Autonomous investment",
+   "D": "Net investment"
+  },
+  "answer": "C",
+  "explanation": "Autonomous investment is independent of income; it depends on technology, population and policy, and is drawn as a horizontal line against income. Induced investment varies with income."
+ },
+ {
+  "id": "ECO203-123",
+  "topic": "8. Savings and Investment Theories",
+  "question": "Keynes defined the marginal efficiency of capital as the:",
+  "options": {
+   "A": "Price of new capital goods such as machines",
+   "B": "Interest rate set by the central bank on loans",
+   "C": "Expected rate of return on an additional unit of capital",
+   "D": "Ratio of total saving to national income in a year"
+  },
+  "answer": "C",
+  "explanation": "The MEC is the discount rate that makes the present value of expected returns from an extra capital asset equal to its cost. Firms invest while MEC exceeds the interest rate."
+ },
+ {
+  "id": "ECO203-124",
+  "topic": "8. Savings and Investment Theories",
+  "question": "According to the paradox of thrift, if all households try to save more (with investment unchanged):",
+  "options": {
+   "A": "Income falls and total saving ends up no higher",
+   "B": "Income is unchanged and saving rises",
+   "C": "Investment must rise",
+   "D": "Income rises and saving rises"
+  },
+  "answer": "A",
+  "explanation": "More saving means less spending, so aggregate demand and income fall. At the new equilibrium saving must still equal the unchanged investment, so total saving is no higher, but income is lower."
+ },
+ {
+  "id": "ECO203-125",
+  "topic": "8. Savings and Investment Theories",
+  "question": "In the Keynesian view, saving and investment are brought into equality mainly by changes in:",
+  "options": {
+   "A": "The level of income",
+   "B": "The rate of interest",
+   "C": "Taxes",
+   "D": "The price of capital goods"
+  },
+  "answer": "A",
+  "explanation": "Keynes argued that changes in income bring planned saving into line with planned investment. Classical economists held that the interest rate does this."
+ },
+ {
+  "id": "ECO203-126",
+  "topic": "8. Savings and Investment Theories",
+  "question": "In a two-sector economy C = 200 + 0.75Y and I = 100. If households become thriftier and autonomous consumption falls to 150, equilibrium income becomes:",
+  "options": {
+   "A": "800",
+   "B": "1,000",
+   "C": "1,050",
+   "D": "1,200"
+  },
+  "answer": "B",
+  "explanation": "New Y = (150 + 100) ÷ (1 − 0.75) = 1,000, down from 1,200. Saving at the new equilibrium is still 100 (= I): the paradox of thrift."
+ },
+ {
+  "id": "ECO203-127",
+  "topic": "9. The Multiplier Concept",
+  "question": "If the MPC is 0.75, the investment multiplier is:",
+  "options": {
+   "A": "4",
+   "B": "7.5",
+   "C": "0.75",
+   "D": "1.33"
+  },
+  "answer": "A",
+  "explanation": "k = 1 ÷ (1 − MPC) = 1 ÷ 0.25 = 4. (1.33 would be 1 ÷ MPC, which is wrong.)"
+ },
+ {
+  "id": "ECO203-128",
+  "topic": "9. The Multiplier Concept",
+  "question": "If the MPS is 0.4, the multiplier is:",
+  "options": {
+   "A": "1.67",
+   "B": "2.5",
+   "C": "0.4",
+   "D": "4"
+  },
+  "answer": "B",
+  "explanation": "k = 1 ÷ MPS = 1 ÷ 0.4 = 2.5. (1.67 = 1 ÷ 0.6 wrongly uses the MPC.)"
+ },
+ {
+  "id": "ECO203-129",
+  "topic": "9. The Multiplier Concept",
+  "question": "The MPC is 0.9 and investment rises by ₦15 billion. Equilibrium income rises by:",
+  "options": {
+   "A": "₦150 billion",
+   "B": "₦16.7 billion",
+   "C": "₦13.5 billion",
+   "D": "₦135 billion"
+  },
+  "answer": "A",
+  "explanation": "k = 1 ÷ (1 − 0.9) = 10. ΔY = k × ΔI = 10 × 15 = ₦150 billion."
+ },
+ {
+  "id": "ECO203-130",
+  "topic": "9. The Multiplier Concept",
+  "question": "The MPS is 0.2 and investment rises by ₦25 billion. The resulting rise in consumption is:",
+  "options": {
+   "A": "₦100 billion",
+   "B": "₦20 billion",
+   "C": "₦25 billion",
+   "D": "₦125 billion"
+  },
+  "answer": "A",
+  "explanation": "k = 1 ÷ 0.2 = 5, so ΔY = 5 × 25 = ₦125 billion. ΔC = MPC × ΔY = 0.8 × 125 = ₦100 billion. (₦125 billion is the rise in income; saving rises by ₦25 billion.)"
+ },
+ {
+  "id": "ECO203-131",
+  "topic": "9. The Multiplier Concept",
+  "question": "Investment rises by 40 and equilibrium income rises by 160. The MPC is:",
+  "options": {
+   "A": "4",
+   "B": "0.25",
+   "C": "0.75",
+   "D": "0.8"
+  },
+  "answer": "C",
+  "explanation": "k = ΔY ÷ ΔI = 160 ÷ 40 = 4. MPS = 1 ÷ k = 0.25, so MPC = 1 − 0.25 = 0.75."
+ },
+ {
+  "id": "ECO203-132",
+  "topic": "9. The Multiplier Concept",
+  "question": "Equilibrium income is ₦600 billion, full-employment income is ₦750 billion and the MPC is 0.8. The rise in investment needed to reach full employment is:",
+  "options": {
+   "A": "₦30 billion",
+   "B": "₦150 billion",
+   "C": "₦187.5 billion",
+   "D": "₦120 billion"
+  },
+  "answer": "A",
+  "explanation": "Income gap = 750 − 600 = 150. k = 1 ÷ (1 − 0.8) = 5. Required ΔI = 150 ÷ 5 = ₦30 billion."
+ },
+ {
+  "id": "ECO203-133",
+  "topic": "9. The Multiplier Concept",
+  "question": "Investment falls by ₦12 billion and the MPC is 0.75. Equilibrium income:",
+  "options": {
+   "A": "Falls by ₦9 billion",
+   "B": "Falls by ₦12 billion",
+   "C": "Rises by ₦48 billion",
+   "D": "Falls by ₦48 billion"
+  },
+  "answer": "D",
+  "explanation": "The multiplier works in reverse too. k = 1 ÷ 0.25 = 4, so ΔY = 4 × (−12) = −₦48 billion."
+ },
+ {
+  "id": "ECO203-134",
+  "topic": "9. The Multiplier Concept",
+  "question": "The size of the multiplier depends on the:",
+  "options": {
+   "A": "Average propensity to save",
+   "B": "Average propensity to consume",
+   "C": "Rate of inflation only",
+   "D": "Marginal propensity to consume"
+  },
+  "answer": "D",
+  "explanation": "k = 1 ÷ (1 − MPC) = 1 ÷ MPS. The multiplier uses marginal propensities, not averages."
+ },
+ {
+  "id": "ECO203-135",
+  "topic": "9. The Multiplier Concept",
+  "question": "Other things equal, the higher the MPC:",
+  "options": {
+   "A": "The smaller the multiplier",
+   "B": "The larger the multiplier",
+   "C": "The multiplier is unaffected",
+   "D": "The multiplier becomes less than 1"
+  },
+  "answer": "B",
+  "explanation": "A higher MPC means a lower MPS, so more of each round of income is re-spent and k = 1 ÷ (1 − MPC) is larger."
+ },
+ {
+  "id": "ECO203-136",
+  "topic": "9. The Multiplier Concept",
+  "question": "Investment rises by ₦50 million and the MPC is 0.6. The increase in income in the second round of spending is:",
+  "options": {
+   "A": "₦125 million",
+   "B": "₦50 million",
+   "C": "₦18 million",
+   "D": "₦30 million"
+  },
+  "answer": "D",
+  "explanation": "Round 1 is the ₦50 million of investment itself. Of that income, 0.6 is spent, so round 2 = 0.6 × 50 = ₦30 million. Round 3 would be ₦18 million, and the total is 50 ÷ 0.4 = ₦125 million."
+ },
+ {
+  "id": "ECO203-137",
+  "topic": "9. The Multiplier Concept",
+  "question": "If the multiplier is 5, the MPC is:",
+  "options": {
+   "A": "0.2",
+   "B": "5",
+   "C": "0.5",
+   "D": "0.8"
+  },
+  "answer": "D",
+  "explanation": "k = 1 ÷ MPS, so MPS = 1 ÷ 5 = 0.2 and MPC = 1 − 0.2 = 0.8."
+ },
+ {
+  "id": "ECO203-138",
+  "topic": "9. The Multiplier Concept",
+  "question": "Which of the following is a leakage that reduces the size of the multiplier?",
+  "options": {
+   "A": "Investment",
+   "B": "Spending on imports",
+   "C": "Spending on domestically produced goods",
+   "D": "Government purchases"
+  },
+  "answer": "B",
+  "explanation": "Income spent on imports creates income abroad, not at home, so it leaks out of each round. Saving, taxes, hoarding and paying off debts are other leakages."
+ },
+ {
+  "id": "ECO203-139",
+  "topic": "9. The Multiplier Concept",
+  "question": "The employment multiplier was introduced in 1931 by:",
+  "options": {
+   "A": "R. F. Kahn",
+   "B": "A. W. Phillips",
+   "C": "Léon Walras",
+   "D": "J. M. Keynes"
+  },
+  "answer": "A",
+  "explanation": "R. F. Kahn introduced the employment multiplier in 1931. Keynes developed it into the investment (income) multiplier."
+ },
+ {
+  "id": "ECO203-140",
+  "topic": "9. The Multiplier Concept",
+  "question": "In a two-sector economy C = 50 + 0.6Y and investment rises from 70 to 90. The new equilibrium income is:",
+  "options": {
+   "A": "320",
+   "B": "300",
+   "C": "350",
+   "D": "225"
+  },
+  "answer": "C",
+  "explanation": "Old Y = (50 + 70) ÷ 0.4 = 300. k = 1 ÷ 0.4 = 2.5, so ΔY = 2.5 × 20 = 50 and new Y = (50 + 90) ÷ 0.4 = 350."
+ },
+ {
+  "id": "ECO203-141",
+  "topic": "9. The Multiplier Concept",
+  "question": "In an open economy with taxes, the marginal propensity to save is 0.1, the marginal tax rate 0.15 and the marginal propensity to import 0.25 (all as shares of total income). The multiplier is:",
+  "options": {
+   "A": "4",
+   "B": "10",
+   "C": "2",
+   "D": "0.5"
+  },
+  "answer": "C",
+  "explanation": "k = 1 ÷ (MPS + MPT + MPM) = 1 ÷ (0.1 + 0.15 + 0.25) = 1 ÷ 0.5 = 2. More leakages give a smaller multiplier. (10 counts saving only.)"
+ },
+ {
+  "id": "ECO203-142",
+  "topic": "9. The Multiplier Concept",
+  "question": "The real-output effect of the multiplier tends to be weak in developing economies mainly because of:",
+  "options": {
+   "A": "Too much excess capacity in factories and on farms waiting to be used",
+   "B": "A very low marginal propensity to consume among most poor households",
+   "C": "Supply bottlenecks and import dependence, so extra demand raises prices, not output",
+   "D": "The complete absence of saving by households and firms in poor economies"
+  },
+  "answer": "C",
+  "explanation": "The MPC is often high in developing economies, but poor power and roads, low capacity and heavy reliance on imports mean extra demand raises prices or imports more than domestic real output."
+ },
+ {
+  "id": "ECO203-143",
+  "topic": "9. The Multiplier Concept",
+  "question": "MPC is 0.75 and investment rises by 20. At the new equilibrium, saving has risen by:",
+  "options": {
+   "A": "20",
+   "B": "80",
+   "C": "15",
+   "D": "60"
+  },
+  "answer": "A",
+  "explanation": "ΔY = 4 × 20 = 80. ΔS = MPS × ΔY = 0.25 × 80 = 20, exactly equal to the rise in investment, as required for S = I at the new equilibrium. (60 is the rise in consumption.)"
+ },
+ {
+  "id": "ECO203-144",
+  "topic": "10. The Three-Sector Model",
+  "question": "In a three-sector model with taxes T and transfer payments TR, disposable income is:",
+  "options": {
+   "A": "Yd = Y − T + TR",
+   "B": "Yd = Y + T − TR",
+   "C": "Yd = Y − T − TR",
+   "D": "Yd = Y + G − T"
+  },
+  "answer": "A",
+  "explanation": "Taxes reduce households' spendable income and transfers add to it, so Yd = Y − T + TR."
+ },
+ {
+  "id": "ECO203-145",
+  "topic": "10. The Three-Sector Model",
+  "question": "C = 50 + 0.75Yd, I = 100, G = 150 and a lump-sum tax T = 80. Equilibrium income is:",
+  "options": {
+   "A": "720",
+   "B": "1,040",
+   "C": "1,200",
+   "D": "960"
+  },
+  "answer": "D",
+  "explanation": "Y = 50 + 0.75(Y − 80) + 100 + 150 = 240 + 0.75Y → 0.25Y = 240 → Y = 960. (1,200 ignores the tax.)"
+ },
+ {
+  "id": "ECO203-146",
+  "topic": "10. The Three-Sector Model",
+  "question": "In the same model (C = 50 + 0.75Yd, I = 100, G = 150, T = 80), consumption at equilibrium income of 960 is:",
+  "options": {
+   "A": "880",
+   "B": "770",
+   "C": "720",
+   "D": "710"
+  },
+  "answer": "D",
+  "explanation": "Yd = 960 − 80 = 880. C = 50 + 0.75 × 880 = 710. Check: C + I + G = 710 + 100 + 150 = 960 ✓. (770 forgets to deduct the tax.)"
+ },
+ {
+  "id": "ECO203-147",
+  "topic": "10. The Three-Sector Model",
+  "question": "In the same model (G = 150, T = 80), the government budget shows:",
+  "options": {
+   "A": "A deficit of 70",
+   "B": "A balanced budget",
+   "C": "A surplus of 70",
+   "D": "A deficit of 230"
+  },
+  "answer": "A",
+  "explanation": "Budget balance = T − G = 80 − 150 = −70, a deficit of 70."
+ },
+ {
+  "id": "ECO203-148",
+  "topic": "10. The Three-Sector Model",
+  "question": "With an MPC of 0.75, the government spending multiplier is:",
+  "options": {
+   "A": "3",
+   "B": "0.75",
+   "C": "1",
+   "D": "4"
+  },
+  "answer": "D",
+  "explanation": "Government spending multiplier = 1 ÷ (1 − b) = 1 ÷ 0.25 = 4."
+ },
+ {
+  "id": "ECO203-149",
+  "topic": "10. The Three-Sector Model",
+  "question": "With an MPC of 0.75, the lump-sum tax multiplier is:",
+  "options": {
+   "A": "3",
+   "B": "−3",
+   "C": "−0.75",
+   "D": "−4"
+  },
+  "answer": "B",
+  "explanation": "Tax multiplier = −b ÷ (1 − b) = −0.75 ÷ 0.25 = −3. It is negative because a tax rise lowers income."
+ },
+ {
+  "id": "ECO203-150",
+  "topic": "10. The Three-Sector Model",
+  "question": "With an MPC of 0.75, government spending rises by ₦20 billion. Equilibrium income rises by:",
+  "options": {
+   "A": "₦15 billion",
+   "B": "₦60 billion",
+   "C": "₦20 billion",
+   "D": "₦80 billion"
+  },
+  "answer": "D",
+  "explanation": "ΔY = [1 ÷ (1 − 0.75)] × 20 = 4 × 20 = ₦80 billion."
+ },
+ {
+  "id": "ECO203-151",
+  "topic": "10. The Three-Sector Model",
+  "question": "With an MPC of 0.75, lump-sum taxes rise by ₦20 billion. Equilibrium income:",
+  "options": {
+   "A": "Falls by ₦80 billion",
+   "B": "Falls by ₦20 billion",
+   "C": "Falls by ₦60 billion",
+   "D": "Rises by ₦60 billion"
+  },
+  "answer": "C",
+  "explanation": "ΔY = [−b ÷ (1 − b)] × ΔT = −3 × 20 = −₦60 billion."
+ },
+ {
+  "id": "ECO203-152",
+  "topic": "10. The Three-Sector Model",
+  "question": "With an MPC of 0.75, government spending and lump-sum taxes both rise by ₦40 billion. Equilibrium income:",
+  "options": {
+   "A": "Is unchanged",
+   "B": "Falls by ₦120 billion",
+   "C": "Rises by ₦160 billion",
+   "D": "Rises by ₦40 billion"
+  },
+  "answer": "D",
+  "explanation": "Spending effect = 4 × 40 = +160; tax effect = −3 × 40 = −120. Net ΔY = 40. The balanced-budget multiplier is 1."
+ },
+ {
+  "id": "ECO203-153",
+  "topic": "10. The Three-Sector Model",
+  "question": "With an MPC of 0.75, transfer payments to households rise by ₦30 billion. Equilibrium income rises by:",
+  "options": {
+   "A": "₦22.5 billion",
+   "B": "₦120 billion",
+   "C": "₦90 billion",
+   "D": "₦30 billion"
+  },
+  "answer": "C",
+  "explanation": "Transfer multiplier = b ÷ (1 − b) = 0.75 ÷ 0.25 = 3. ΔY = 3 × 30 = ₦90 billion. Transfers work through consumption, like a negative tax."
+ },
+ {
+  "id": "ECO203-154",
+  "topic": "10. The Three-Sector Model",
+  "question": "C = 40 + 0.75Yd, the income tax rate t = 0.2 (T = 0.2Y), I = 80 and G = 130. Equilibrium income is:",
+  "options": {
+   "A": "500",
+   "B": "625",
+   "C": "1,000",
+   "D": "833.33"
+  },
+  "answer": "B",
+  "explanation": "Yd = 0.8Y, so Y = 40 + 0.75(0.8Y) + 80 + 130 = 250 + 0.6Y → 0.4Y = 250 → Y = 625. (1,000 ignores the tax: 250 ÷ 0.25.)"
+ },
+ {
+  "id": "ECO203-155",
+  "topic": "10. The Three-Sector Model",
+  "question": "With an MPC of 0.75 and a proportional income tax rate of 0.2, the government spending multiplier is:",
+  "options": {
+   "A": "1.25",
+   "B": "2.5",
+   "C": "5",
+   "D": "4"
+  },
+  "answer": "B",
+  "explanation": "Multiplier = 1 ÷ [1 − b(1 − t)] = 1 ÷ [1 − 0.75 × 0.8] = 1 ÷ 0.4 = 2.5. It is smaller than 4 (no-tax case) because taxes leak out of every round."
+ },
+ {
+  "id": "ECO203-156",
+  "topic": "10. The Three-Sector Model",
+  "question": "In a three-sector closed economy without transfers, the equilibrium condition in terms of leakages and injections is:",
+  "options": {
+   "A": "S + T = I + G",
+   "B": "S + I = T + G",
+   "C": "S + M = I + X",
+   "D": "S = I + G + T"
+  },
+  "answer": "A",
+  "explanation": "Leakages (saving and taxes) must equal injections (investment and government purchases): S + T = I + G."
+ },
+ {
+  "id": "ECO203-157",
+  "topic": "10. The Three-Sector Model",
+  "question": "The tax multiplier is smaller in size than the government spending multiplier because:",
+  "options": {
+   "A": "Part of a tax change alters saving, not consumption, while G enters demand in full",
+   "B": "Taxes do not affect households' disposable income or their spending",
+   "C": "Government spending is not part of aggregate demand at all",
+   "D": "Tax revenue is always lower in total than government spending"
+  },
+  "answer": "A",
+  "explanation": "A change in G changes aggregate demand fully in the first round. A tax change alters disposable income, and households change consumption by only b of it (the rest is saving), so the effect is smaller."
+ },
+ {
+  "id": "ECO203-158",
+  "topic": "10. The Three-Sector Model",
+  "question": "A proportional income tax acts as an automatic stabiliser because:",
+  "options": {
+   "A": "It is a fixed lump sum that does not change with national income",
+   "B": "Tax revenue rises automatically when income rises and falls when it falls",
+   "C": "It is set each year by the central bank's policy committee",
+   "D": "It raises the multiplier and so amplifies income changes"
+  },
+  "answer": "B",
+  "explanation": "With T = tY, tax revenue moves with income without any new decision, damping the rise in spending in booms and cushioning disposable income in slumps. It also makes the multiplier smaller."
+ },
+ {
+  "id": "ECO203-159",
+  "topic": "10. The Three-Sector Model",
+  "question": "Full-employment income is ₦1,200 billion and equilibrium income is ₦1,000 billion. With an MPC of 0.8, the rise in government spending needed to close the gap is:",
+  "options": {
+   "A": "₦50 billion",
+   "B": "₦200 billion",
+   "C": "₦40 billion",
+   "D": "₦160 billion"
+  },
+  "answer": "C",
+  "explanation": "Income gap = 200. Spending multiplier = 1 ÷ 0.2 = 5. Required ΔG = 200 ÷ 5 = ₦40 billion."
+ },
+ {
+  "id": "ECO203-160",
+  "topic": "10. The Three-Sector Model",
+  "question": "Using the same figures (gap ₦200 billion, MPC 0.8), the lump-sum tax cut needed to close the gap is:",
+  "options": {
+   "A": "₦250 billion",
+   "B": "₦50 billion",
+   "C": "₦200 billion",
+   "D": "₦40 billion"
+  },
+  "answer": "B",
+  "explanation": "Tax multiplier size = b ÷ (1 − b) = 0.8 ÷ 0.2 = 4. Required tax cut = 200 ÷ 4 = ₦50 billion, larger than the ₦40 billion rise in G needed, because part of a tax cut is saved."
+ },
+ {
+  "id": "ECO203-161",
+  "topic": "10. The Three-Sector Model",
+  "question": "Which of the following is NOT part of government purchases (G) in the three-sector model?",
+  "options": {
+   "A": "Purchase of hospital equipment",
+   "B": "Salaries of civil servants",
+   "C": "Construction of a new road",
+   "D": "Pension payments to retirees"
+  },
+  "answer": "D",
+  "explanation": "Pensions are transfer payments: money paid without any current output in return. They raise disposable income but are not part of G."
+ },
+ {
+  "id": "ECO203-162",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "The main aim of stabilisation policy is to:",
+  "options": {
+   "A": "Abolish taxes so that private spending can grow",
+   "B": "Fix the price of every good in the economy",
+   "C": "Reduce fluctuations in output, employment and prices",
+   "D": "Increase fluctuations in output, employment and prices"
+  },
+  "answer": "C",
+  "explanation": "Stabilisation policy smooths the business cycle, keeping the economy near full employment with stable prices, using fiscal and monetary policy."
+ },
+ {
+  "id": "ECO203-163",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "Fiscal policy refers to the use of:",
+  "options": {
+   "A": "Reserve requirements",
+   "B": "Interest rates and money supply",
+   "C": "Exchange-rate controls only",
+   "D": "Government spending, taxation and borrowing"
+  },
+  "answer": "D",
+  "explanation": "Fiscal policy uses government spending, taxes, transfers and public borrowing to influence aggregate demand. Interest rates and money supply belong to monetary policy."
+ },
+ {
+  "id": "ECO203-164",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "In Nigeria, monetary policy is conducted by:",
+  "options": {
+   "A": "The National Assembly through the annual appropriation act",
+   "B": "The National Bureau of Statistics through its price surveys",
+   "C": "The Central Bank of Nigeria through its Monetary Policy Committee",
+   "D": "The Federal Ministry of Finance through its budget office"
+  },
+  "answer": "C",
+  "explanation": "The CBN, through its Monetary Policy Committee, sets the policy rate and uses other tools to control money, credit and interest rates."
+ },
+ {
+  "id": "ECO203-165",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "To fight inflation, the central bank would most likely:",
+  "options": {
+   "A": "Raise the Monetary Policy Rate",
+   "B": "Cut the Monetary Policy Rate",
+   "C": "Buy government securities",
+   "D": "Lower the cash reserve ratio"
+  },
+  "answer": "A",
+  "explanation": "Raising the MPR makes borrowing dearer, slowing credit-financed spending and price pressure. The other three actions are expansionary."
+ },
+ {
+  "id": "ECO203-166",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "When the central bank sells government securities in open market operations, the money supply:",
+  "options": {
+   "A": "Rises",
+   "B": "Doubles",
+   "C": "Is unchanged",
+   "D": "Falls"
+  },
+  "answer": "D",
+  "explanation": "Buyers pay for the securities with money, which leaves the banking system. Selling securities is therefore contractionary; buying them injects money."
+ },
+ {
+  "id": "ECO203-167",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "An increase in the cash reserve ratio will:",
+  "options": {
+   "A": "Increase banks' ability to lend",
+   "B": "Raise government spending",
+   "C": "Lower interest rates",
+   "D": "Reduce banks' ability to lend"
+  },
+  "answer": "D",
+  "explanation": "The cash reserve ratio is the share of deposits banks must keep with the central bank. Raising it leaves less money for loans, so credit falls."
+ },
+ {
+  "id": "ECO203-168",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "Which of the following is an expansionary fiscal policy?",
+  "options": {
+   "A": "Increasing government spending",
+   "B": "Raising taxes",
+   "C": "Raising the cash reserve ratio",
+   "D": "Cutting government spending"
+  },
+  "answer": "A",
+  "explanation": "Increasing G (or cutting taxes, or raising transfers) raises aggregate demand and income. It is used against recession and unemployment. Raising the CRR is monetary policy."
+ },
+ {
+  "id": "ECO203-169",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "Which of the following is an automatic (built-in) stabiliser?",
+  "options": {
+   "A": "A progressive income tax",
+   "B": "A new road project approved in the budget",
+   "C": "A one-off cash grant",
+   "D": "A change in the MPR"
+  },
+  "answer": "A",
+  "explanation": "A progressive income tax collects more revenue automatically in booms and less in slumps, damping fluctuations without any new decision. Budget projects and grants are discretionary."
+ },
+ {
+  "id": "ECO203-170",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "Crowding out occurs when:",
+  "options": {
+   "A": "Government borrowing raises interest rates and reduces private investment",
+   "B": "Private firms push the government out of markets they serve",
+   "C": "Imports crowd locally made goods out of the domestic market",
+   "D": "The central bank cuts interest rates to raise private investment"
+  },
+  "answer": "A",
+  "explanation": "When government borrows heavily to finance a deficit, interest rates may rise, so private investment falls. This weakens the effect of expansionary fiscal policy."
+ },
+ {
+  "id": "ECO203-171",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "The time it takes policymakers to realise that a problem exists in the economy is the:",
+  "options": {
+   "A": "Implementation lag",
+   "B": "Decision lag",
+   "C": "Recognition lag",
+   "D": "Impact lag"
+  },
+  "answer": "C",
+  "explanation": "The recognition lag is the delay in recognising a problem, often because data arrive late. It is one of the inside lags."
+ },
+ {
+  "id": "ECO203-172",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "Compared with fiscal policy, monetary policy usually has:",
+  "options": {
+   "A": "A short inside lag and a long outside lag",
+   "B": "A long inside lag and a short outside lag",
+   "C": "A long inside lag and a long outside lag",
+   "D": "No lags at all"
+  },
+  "answer": "A",
+  "explanation": "The central bank's committee can act quickly (short inside lag), but changes in interest rates take a long time to affect spending and prices (long outside lag). Fiscal policy is the reverse."
+ },
+ {
+  "id": "ECO203-173",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "The impact (effect) lag of a policy is classed as:",
+  "options": {
+   "A": "An inside lag",
+   "B": "An outside lag",
+   "C": "A recognition lag",
+   "D": "A decision lag"
+  },
+  "answer": "B",
+  "explanation": "Recognition, decision and implementation lags are inside lags. The impact lag, the time before the policy affects the economy, is the outside lag."
+ },
+ {
+  "id": "ECO203-174",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "A major limitation of monetary policy in developing economies such as Nigeria is:",
+  "options": {
+   "A": "The absence of a central bank to conduct monetary policy",
+   "B": "A large informal, cash-based sector and underdeveloped financial markets",
+   "C": "Too few banks for the central bank to regulate effectively",
+   "D": "Highly developed capital markets that absorb policy changes"
+  },
+  "answer": "B",
+  "explanation": "When much activity happens outside the banking system and money markets are thin, changes in the policy rate and open market operations spread weakly to spending."
+ },
+ {
+  "id": "ECO203-175",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "A major limitation of fiscal policy in Nigeria is:",
+  "options": {
+   "A": "A very broad tax base",
+   "B": "Very short budget lags",
+   "C": "Heavy dependence on volatile oil revenue",
+   "D": "Too little recurrent spending"
+  },
+  "answer": "C",
+  "explanation": "Government revenue depends heavily on oil, so when oil prices fall, revenue falls and spending must be cut or financed by borrowing. A narrow tax base and long budget lags are further problems."
+ },
+ {
+  "id": "ECO203-176",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "Fiscal dominance describes a situation in which:",
+  "options": {
+   "A": "Monetary policy controls fiscal policy and sets the government's budget",
+   "B": "Deficits financed by the central bank force monetary policy to accommodate them",
+   "C": "Taxes are abolished and all spending is financed by oil revenue",
+   "D": "The government runs a budget surplus that the central bank holds"
+  },
+  "answer": "B",
+  "explanation": "Under fiscal dominance, the central bank's need to finance government deficits limits its ability to control money and inflation."
+ },
+ {
+  "id": "ECO203-177",
+  "topic": "11. Macroeconomic Policy Context",
+  "question": "Which policy mix would be most suitable for reducing high inflation?",
+  "options": {
+   "A": "Raise transfers and cut the cash reserve ratio",
+   "B": "Cut taxes and buy government securities",
+   "C": "Raise government spending and cut the MPR",
+   "D": "Cut government spending and raise the MPR"
+  },
+  "answer": "D",
+  "explanation": "Contractionary fiscal policy (lower G) combined with contractionary monetary policy (higher MPR) reduces aggregate demand from both sides. The other mixes are expansionary."
+ }
+]

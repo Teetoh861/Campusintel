@@ -4,13 +4,15 @@ const fs = require('node:fs')
 const path = require('node:path')
 const { buildManifest, loadSource } = require('./source-manifest.cjs')
 const { CORRECTIONS } = require('./corrections.cjs')
-const { absentBankOutputs, bankOutputs, buildImports } = require('./official-banks.cjs')
-const { OVERVIEW_MIGRATION, overviewFunctionsSql, overviewMigrationSql, overviewRevisions } = require('./overview-revisions.cjs')
-const { GUIDE_ACTOR, checkManifest, guideCopyPlans, guideOutputs, guidePlans, migrationSql: guideMigrationSql,
+const { absentBankOutputs, bankOutputs } = require('./official-banks.cjs')
+const { OVERVIEW_MIGRATION, overviewFunctionsSql, overviewMigrationSql } = require('./overview-revisions.cjs')
+const { GUIDE_ACTOR, checkManifest, guideOutputs, migrationSql: guideMigrationSql,
   systemMigrationOutput } = require('./study-guides.cjs')
 const { NOTE_ORDER_MIGRATION, noteOrderSql } = require('./seeded-note-order.cjs')
-const { OWNER_RULE_ACTOR, PRACTICE_RETIRED, ROLLED_BACK_FOR_TEST, copiesRolledBackForTest, ownerRuleOutputs,
-  ownerRulePlan, pendingAfterRollback, publishedAfter, publishedBefore, publishedWithCopies } = require('./owner-rule.cjs')
+const { OWNER_RULE_ACTOR, OWNER_RULE_MIGRATION, PRACTICE_RETIRED, ROLLED_BACK_FOR_TEST, copiesRolledBackForTest, laterRolledBackForTest,
+  ownerRuleOutputs, pendingAfterRollback } = require('./owner-rule.cjs')
+const { contentLayers } = require('./layers.cjs')
+const { GUIDE_UPDATES_ROLLED_BACK, guideUpdateOutputs } = require('./guide-updates.cjs')
 const { OFFICIAL_COURSES } = require('./official-banks/decisions.cjs')
 const { checkOwnerSources } = require('./owner-sources.cjs')
 
@@ -318,11 +320,12 @@ function correctionSql(manifest, migration) {
 const UUID_PREFIX = { user: 'c0b10000-0000-4000-8000-', session: 'c0b20000-0000-4000-8000-', request: 'c0b30000-0000-4000-8000-' }
 const fixtureId = (kind, n) => `${UUID_PREFIX[kind]}${String(n).padStart(12, '0')}`
 
-/** pgTAP for the copies (owner, 25 Nov 2026). After the migrations each copy is its source exactly, with ids of its own,
- *  on a course otherwise as the owner content rule left it; a student of the copy's department reads it under the
- *  copy's own code and title, and a student of the source's department reads the source as before; Campus Bot names the
- *  course the student is on. The rule runs again only once the copies are rolled back; a guide copy reruns, refuses an
- *  edit, rolls back and applies again. Each bank copy's own apply and rollback are official_banks.test.sql's. */
+/** pgTAP for the copies (owner, 25 Nov 2026; ACS213, 28 Nov 2026). After the migrations each copy is its source exactly,
+ *  with ids of its own, on a course otherwise as the owner content rule left it (or, for ACS213, a course of its own); a
+ *  student of the copy's department and level reads it under the copy's own code and title, and a student of the source's
+ *  department reads the source as before; Campus Bot names the course the student is on. The rule runs again only once
+ *  the copies on courses it emptied are rolled back; a guide copy reruns, refuses an edit, rolls back and applies again.
+ *  Each bank copy's own apply and rollback are official_banks.test.sql's. */
 function copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copiesRolledBack) {
   const id = value => `'${value}'::uuid`
   const lines = [
@@ -344,9 +347,9 @@ function copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copie
     'create function pg_temp.count(p_course uuid, p_kind text) returns integer language sql stable as $$',
     '  select count(*)::integer from public.managed_content_items',
     '  where course_id = p_course and kind = p_kind and published_revision is not null $$;',
-    "-- A 200 level, first semester student of the first department (by key) that takes the course, on the free month: the",
-    "-- student's own courses and Campus Bot.",
-    'create function pg_temp.student(p_n integer, p_code text) returns void language plpgsql as $$',
+    "-- A first semester student at the given level of the first department (by key) that takes the course there, on the",
+    "-- free month: the student's own courses and Campus Bot.",
+    'create function pg_temp.student(p_n integer, p_code text, p_level text) returns void language plpgsql as $$',
     'begin',
     '  insert into auth.users (instance_id, id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data,',
     '    raw_user_meta_data, created_at, updated_at)',
@@ -357,10 +360,10 @@ function copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copie
     `    ('${UUID_PREFIX.user}' || lpad(p_n::text, 12, '0'))::uuid, now(), now());`,
     "  update public.profiles set first_name = 'Ada', department_id = (select a.department_id from public.course_applicability a",
     '      join public.institutional_courses c on c.id = a.institutional_course_id join public.departments d on d.id = a.department_id',
-    "      join public.academic_levels l on l.id = a.academic_level_id and l.key = '200-level'",
+    "      join public.academic_levels l on l.id = a.academic_level_id and l.key = p_level",
     "      join public.academic_periods p on p.id = a.academic_period_id and p.key = 'first-semester'",
     '      where c.course_code = p_code order by d.key limit 1),',
-    "    academic_level_id = (select id from public.academic_levels where key = '200-level'),",
+    "    academic_level_id = (select id from public.academic_levels where key = p_level),",
     "    academic_period_id = (select id from public.academic_periods where key = 'first-semester')",
     `    where id = ('${UUID_PREFIX.user}' || lpad(p_n::text, 12, '0'))::uuid;`,
     '  insert into public.entitlement_grants (user_id, source, starts_at, ends_at, ai_terms, ai_units, created_by)',
@@ -386,6 +389,10 @@ function copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copie
     const count = kind => own.filter(item => item.kind === kind).length
     const questions = copy.counts.bank, notes = guide.notes.length
     const [student, reader] = [index * 2 + 1, index * 2 + 2]
+    // Each student is read at the level its course is offered: a copy on a course of its own (ACS213, FIN-CM101) at its
+    // catalogue course's, and the source at its own (FIN101 is a 100 level course).
+    const level = copy.shell?.level ?? '200-level'
+    const sourceLevel = source.shell?.level ?? '200-level'
     lines.push(
       '-- ---------------------------------------------------------------------------------------------------------------',
       `-- ${copy.code} (${copy.contentKey}): a copy of ${copy.copyOf} (${source.contentKey}).`,
@@ -403,7 +410,8 @@ function copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copie
       `  ${label(copy, 'no theory and no overview are published')});`,
       `select is((select count(*)::integer from public.managed_content_items where course_id = ${id(copy.courseId)}`,
       `  and created_by = '${manifest.actor}' and published_revision is null), ${own.length},`,
-      `  ${label(copy, `what the owner content rule withdrew stays withdrawn: ${count('cbt_question')} questions, ${count('note')} notes and the overview`)});`,
+      `  ${label(copy, copy.shell ? 'nothing else is on its new course'
+        : `what the owner content rule withdrew stays withdrawn: ${count('cbt_question')} questions, ${count('note')} notes and the overview`)});`,
       `select is((select count(*)::integer from pg_temp.published(${id(copy.courseId)}, 'cbt_question') c`,
       `  join pg_temp.published(${id(source.courseId)}, 'cbt_question') s using (source_key) where c.payload = s.payload), ${questions},`,
       `  ${label(copy, `each question is ${copy.copyOf}'s exactly: its prompt, options, answer, explanation and topic`)});`,
@@ -430,8 +438,8 @@ function copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copie
       'rollback to savepoint drift;',
       '',
       `-- A ${copy.code} student and a ${copy.copyOf} student.`,
-      `select pg_temp.student(${student}, ${sqlLiteral(copy.code)});`,
-      `select pg_temp.student(${reader}, ${sqlLiteral(copy.copyOf)});`,
+      `select pg_temp.student(${student}, ${sqlLiteral(copy.code)}, ${sqlLiteral(level)});`,
+      `select pg_temp.student(${reader}, ${sqlLiteral(copy.copyOf)}, ${sqlLiteral(sourceLevel)});`,
       'set local role authenticated;',
       claims(student),
       `select is((select count(*)::integer from public.read_published_managed_content(${id(copy.courseId)}) where kind = 'note'), ${notes},`,
@@ -455,8 +463,10 @@ function copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copie
       `  ${sqlLiteral(`${source.code}: Campus Bot names this course to its student, as before`)});`,
       '')
   })
-  // The rule audits the courses the copies are on, so it refuses to run again or roll back while they are published.
-  const copied = new Set(copies.map(copy => copy.courseId))
+  // The rule audits the courses the copies on courses it emptied are on, so it refuses to run again or roll back while
+  // they are published.
+  const ruleCopies = copies.filter(copy => !copy.shell)
+  const copied = new Set(ruleCopies.map(copy => copy.courseId))
   const subject = rule.groups.find(group => copied.has(group.courseId))
   assert.ok(subject, 'the owner content rule audits a course a copy is on')
   lines.push(
@@ -470,11 +480,12 @@ function copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copie
     `  ${sqlLiteral(`Owner content rule: ${subject.slug} ${subject.kind} is not what this rule published`)}, 'nor roll back');`,
     copiesRolledBack,
     "select is(private.owner_content_rule('apply'), 'unchanged', 'with the copies rolled back, the courses are as the rule left them');",
-    ...copies.flatMap(copy => [
+    ...ruleCopies.flatMap(copy => [
       `select is(pg_temp.count(${id(copy.courseId)}, 'cbt_question') + pg_temp.count(${id(copy.courseId)}, 'note'), 0,`,
       `  ${label(copy, 'nothing is published once it is rolled back')});`]),
-    ...copies.map(copy => `select is(private.${copy.functionName}('apply'), 'applied', ${label(copy, 'the bank copy applies again')});`),
-    ...guideCopies.map(plan => `select is(private.study_guide('${plan.guide}', 'apply'), 'applied', ${label(plan, 'the guide copy applies again')});`),
+    ...ruleCopies.map(copy => `select is(private.${copy.functionName}('apply'), 'applied', ${label(copy, 'the bank copy applies again')});`),
+    ...guideCopies.filter(plan => copied.has(plan.courseId))
+      .map(plan => `select is(private.study_guide('${plan.guide}', 'apply'), 'applied', ${label(plan, 'the guide copy applies again')});`),
     '')
   for (const plan of guideCopies) {
     const course = id(plan.courseId), guide = sqlLiteral(plan.guide), n = plan.notes.length
@@ -507,34 +518,40 @@ function copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copie
   return lines.join('\n')
 }
 
-const manifest = buildManifest()
-const { plans, copies } = buildImports(manifest)
-const revisions = overviewRevisions(manifest)
 checkManifest()
-const guides = guidePlans(manifest, plans, revisions)
-// The copies follow the owner content rule; the rule is written against what comes before them.
-const guideCopies = guideCopyPlans(guides, copies, manifest)
-const before = publishedBefore(manifest, plans, revisions, guides)
-const rule = ownerRulePlan(before, guides)
-// What every course publishes after every migration, computed once: the parity test, the owner sources check and the
-// build-time study module read it.
-const after = publishedWithCopies(publishedAfter(before, rule), copies, guideCopies)
-checkOwnerSources(after, [...plans, ...copies], [...guides, ...guideCopies], loadSource().courses)
+// Every layer, and what every course publishes after every migration (`after`), computed once: the parity test, the owner
+// sources check and the build-time study module read it. `later`: the bank imports after the copies (Ready Materials
+// batch 2), new courses and a replacement, with the guides after the owner content rule (`laterGuides`).
+const { manifest, plans, copies, later, revisions, allGuides, guides, guideCopies, laterGuideCopies, rule, after,
+  relinkedRevision, guidesNow, laterGuidesNow, updates } = contentLayers(buildManifest())
+checkOwnerSources(after, [...plans, ...copies, ...later], [...guidesNow, ...guideCopies, ...laterGuideCopies, ...laterGuidesNow],
+  loadSource().courses)
 // A test of the owner content rule, or of a layer before it, rolls the copies back first: the rule refuses otherwise.
 const copiesRolledBack = copiesRolledBackForTest(copies, guideCopies)
-const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))], [TEST_PATH, testSql(manifest, plans, revisions, after, rule)],
+// A test of a layer before a later import it trips on rolls that import back first: a replacement (and a revision of it),
+// whose earlier import and relinked notes then stand as they were, and a bank on a course the owner content rule emptied.
+const laterRolledBack = laterRolledBackForTest(later)
+const beforeRule = [laterRolledBack, copiesRolledBack].filter(Boolean)
+const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
+  [TEST_PATH, testSql(manifest, [...plans, ...later], revisions, after, rule)],
   ...[...new Set(CORRECTIONS.map(correction => correction.migration))]
     .map(migration => [path.join(MIGRATIONS, migration), correctionSql(manifest, migration)]),
-  ...bankOutputs(manifest, [...plans, ...copies]),
+  ...bankOutputs(manifest, [...plans, ...copies, ...later]),
   [path.join(MIGRATIONS, OVERVIEW_MIGRATION), overviewMigrationSql(manifest.actor, revisions)],
   systemMigrationOutput(overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR])),
-  // The guide imports' test rolls the copies and the owner content rule back first, inside its own transaction.
-  ...guideOutputs(guides, { rollbacks: [copiesRolledBack, ROLLED_BACK_FOR_TEST].filter(Boolean), pending: pendingAfterRollback(rule) }),
-  ...guideCopies.map(plan => [path.join(MIGRATIONS, plan.migration), guideMigrationSql(plan)]),
-  ...(copies.length ? [[COPIES_TEST_PATH, copiesTestSql(manifest, copies, guideCopies, plans, guides, rule, copiesRolledBack)]] : []),
+  // The guide imports' test rolls the guide updates, the later imports, the copies and the owner content rule back
+  // first, inside its own transaction; a relinked note then keeps its last relink's revision in its history, and an
+  // updated note or overview its revision two.
+  ...guideOutputs(allGuides, { rollbacks: [GUIDE_UPDATES_ROLLED_BACK, ...beforeRule, ROLLED_BACK_FOR_TEST],
+    pending: new Map([...pendingAfterRollback(rule), ...updates.filter(item => item.kind === 'course_overview').map(item => [item.itemId, 2])]),
+    pendingNotes: new Map([...relinkedRevision, ...updates.filter(item => item.kind === 'note').map(item => [item.itemId, 2])]) }),
+  ...[...guideCopies, ...laterGuideCopies].map(plan => [path.join(MIGRATIONS, plan.migration), guideMigrationSql(plan)]),
+  ...(copies.length ? [[COPIES_TEST_PATH, copiesTestSql(manifest, [...copies, ...later.filter(plan => plan.copyOf)],
+    [...guideCopies, ...laterGuideCopies], plans, guides, rule, beforeRule.join('\n'))]] : []),
+  ...guideUpdateOutputs(updates, OWNER_RULE_MIGRATION),
   [path.join(MIGRATIONS, NOTE_ORDER_MIGRATION), noteOrderSql(manifest)],
   ...ownerRuleOutputs(rule, after, overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR, OWNER_RULE_ACTOR]), manifest.actor,
-    [copiesRolledBack].filter(Boolean))]
+    beforeRule)]
 if (process.argv[2] === '--check') {
   for (const [filename, generated] of outputs) {
     assert.ok(fs.existsSync(filename), `${path.relative(ROOT, filename)} is missing; regenerate from source`)
@@ -545,12 +562,12 @@ if (process.argv[2] === '--check') {
     assert.ok(!fs.existsSync(filename), `${path.relative(ROOT, filename)} must not exist; regenerate from source`)
   }
   process.stdout.write(`Source-derived artifacts match ${manifest.items.length} items across ${manifest.courses.length} courses`
-    + `, ${plans.length} official bank imports, ${guides.length} study guides and the owner content rule.\n`)
+    + `, ${plans.length + later.length} official bank imports, ${allGuides.length} study guides and the owner content rule.\n`)
 } else if (process.argv.length === 2) {
   for (const [filename, generated] of outputs) fs.writeFileSync(filename, generated)
   for (const filename of absentBankOutputs(plans)) fs.rmSync(filename, { force: true })
   process.stdout.write(`Generated ${manifest.items.length} items across ${manifest.courses.length} courses`
-    + `, ${plans.length} official bank imports, ${guides.length} study guides and the owner content rule.\n`)
+    + `, ${plans.length + later.length} official bank imports, ${allGuides.length} study guides and the owner content rule.\n`)
 } else {
   process.stderr.write('Usage: node scripts/managed-content/generate.cjs [--check]\n')
   process.exitCode = 2

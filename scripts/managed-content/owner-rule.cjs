@@ -239,6 +239,61 @@ function publishedWithCopies(after, bankCopies, guideCopies) {
   return { ...after, courses }
 }
 
+/** What every course publishes after every migration: the copies' state, then the imports after them (Ready Materials
+ *  batches 2 and 3 and the replacement banks, official-banks.cjs `later` and their guides): a new course's bank, notes and
+ *  the overview its guide creates, a guide and its overview on a course an earlier bank created (AMS103, INS101, SOC101),
+ *  and a replacement's or revision's bank in place of the course's earlier one, with the guide notes it relinks at the
+ *  revision it publishes. */
+function publishedWithLater(after, laterBanks, laterGuides) {
+  const guide = guidePublished(laterGuides)
+  assert.ok(guide.overviews.size === 0 && guide.retired.size === 0 && guide.courses.length === 0,
+    'a later guide creates its overview and retires nothing, on a course its bank created')
+  const record = item => ({ itemId: item.itemId, courseId: item.courseId, kind: item.kind, questionId: item.questionId,
+    sourceKey: item.sourceKey, parentItemId: item.parentItemId, revision: item.revision, payload: item.payload })
+  const created = laterBanks.filter(plan => plan.shell)
+    .map(plan => ({ contentKey: plan.slug, slug: plan.slug, courseId: plan.courseId, created: plan, bank: true,
+      kinds: Object.fromEntries(FAMILIES.map(family => [family, []])) }))
+  const registry = [...after.registry, ...created.map(({ contentKey, slug, courseId }) => ({ contentKey, slug, courseId }))]
+  // A note relinked more than once publishes its last relink's revision.
+  const relinked = new Map(laterBanks.flatMap(plan => (plan.relink?.notes ?? [])
+    .map(note => [note.itemId, { ...note, revision: (plan.relink.from ?? 1) + 1 }])))
+  const courses = [...after.courses, ...created].map(course => {
+    const bank = laterBanks.filter(plan => plan.courseId === course.courseId).at(-1)
+    const items = guide.items.filter(item => item.courseId === course.courseId)
+    if (!bank && !items.length) return course
+    assert.ok(!items.length || created.includes(course) || (course.created && course.kinds.note.length === 0
+      && course.kinds.course_overview.length === 0), `${course.slug}: a later guide is on a course a bank created, with no notes or overview`)
+    const kinds = { ...course.kinds, ...(bank ? { cbt_question: publishedCbt(bank).sort(bySourceKey) } : {}) }
+    for (const family of FAMILIES.filter(family => family !== 'cbt_question')) {
+      kinds[family] = [...kinds[family].map(entry => relinked.has(entry.itemId)
+        ? { ...entry, revision: relinked.get(entry.itemId).revision, payload: relinked.get(entry.itemId).payload } : entry),
+      ...items.filter(item => item.kind === family).map(record)].sort(bySourceKey)
+    }
+    return { ...course, kinds }
+  })
+  const published = new Set(courses.flatMap(course => course.kinds.note.map(entry => entry.itemId)))
+  assert.ok([...relinked.keys()].every(id => published.has(id)), 'every relinked note is a published note')
+  return { ...after, registry, courses }
+}
+
+/** For a test of an earlier layer: the later imports an earlier layer's rollback trips on, rolled back first inside the
+ *  test's own transaction, latest first. A bank published on a course this rule emptied (LAG-BUA221 on
+ *  consumer-behaviour), since the rule refuses to run again or roll back while it is; and the bank replacements, with
+ *  any revision of a replacement before it, so the course's earlier import and the guide notes they relink stand as they
+ *  were. */
+function laterRolledBackForTest(laterBanks) {
+  const replaced = new Set(laterBanks.filter(plan => plan.replaces).map(plan => plan.courseId))
+  const rolled = laterBanks.filter(plan => plan.replaces || (plan.revises && replaced.has(plan.courseId))
+    || (!plan.shell && !plan.copyOf && !plan.replaces && !plan.revises && PRACTICE_RETIRED.includes(plan.contentKey)))
+    .sort((left, right) => left.migration < right.migration ? 1 : -1)
+  if (!rolled.length) return null
+  const kind = plan => plan.replaces ? 'bank replacement' : plan.revises ? 'bank revision' : 'bank'
+  const names = rolled.map(plan => `${plan.code} ${kind(plan)} (${plan.migration.slice(0, 14)})`)
+  const list = names.length === 1 ? names[0] : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`
+  return `select is(array[${rolled.map(plan => `private.${plan.functionName}('rollback')`).join(', ')}],\n  array_fill('rolled-back'::text, array[${
+    rolled.length}]), 'the ${list} rolled back for this test');`
+}
+
 /** For a test of an earlier layer: this rule rolled back first, inside the test's own transaction. */
 const ROLLED_BACK_FOR_TEST = `select is(private.${RULE}('rollback'), 'rolled-back', 'the owner content rule (${
   OWNER_RULE_MIGRATION.slice(0, 14)}) rolled back for this test');`
@@ -935,6 +990,6 @@ function ownerRuleOutputs(plan, after, overviewFunctions, seedActor, rollbacks =
 }
 
 module.exports = { NOTES_RETIRED, OVERVIEWS, OWNER_RULE_ACTOR, OWNER_RULE_MIGRATION, PRACTICE_RETIRED, RETIRED, ROLLED_BACK_FOR_TEST, RULE,
-  copiesRolledBackForTest, documentChunks, groupDigest, guideOverview, jsonbMd5, jsonbText, keySummary, ownerRuleOutputs, ownerRulePlan,
-  pendingAfterRollback, publishedAfter, publishedBefore, publishedStudyModule, publishedWithCopies, ruleDocument, ruleMigrationSql,
-  ruleTestSql, studyGuideStateSql }
+  copiesRolledBackForTest, documentChunks, groupDigest, guideOverview, jsonbMd5, jsonbText, keySummary, laterRolledBackForTest,
+  ownerRuleOutputs, ownerRulePlan, pendingAfterRollback, publishedAfter, publishedBefore, publishedStudyModule, publishedWithCopies,
+  publishedWithLater, ruleDocument, ruleMigrationSql, ruleTestSql, studyGuideStateSql }

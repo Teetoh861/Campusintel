@@ -18,7 +18,7 @@ const phase = z.enum(['draft', 'lobby', 'live', 'ended', 'off'])
 const leader = z.object({ name: z.string(), position: z.number().int(), score: z.number().int() }).strict()
 export const questionSchema = z.object({ id: uuid, number: z.number().int(), prompt: z.string(),
   options: z.string().array().min(2).max(4), opensAt: timestamp, closesAt: timestamp,
-  selected: z.number().int().nullable(), answered: z.number().int(), correct: z.number().int().nullable(), gotIt: z.boolean().nullable() }).strict()
+  selected: z.number().int().nullable(), correct: z.number().int().nullable(), gotIt: z.boolean().nullable() }).strict()
 const player = z.object({ name: z.string(), score: z.number().int(), position: z.number().int(),
   prize: z.string().nullable(), prizePosition: z.number().int().nullable(),
   claimCode: z.string().nullable(), collected: z.boolean().nullable() }).strict()
@@ -60,7 +60,7 @@ export type HostState = z.infer<typeof hostStateSchema>
 export const mutationSchema = z.discriminatedUnion('action', [
   z.object({ action: z.literal('join'), pin: z.string().regex(PIN_PATTERN), firstName: z.string().trim().min(1).max(80), surname: z.string().trim().min(1).max(80) }).strict(),
   z.object({ action: z.literal('answer'), eventId: uuid, questionId: uuid, option: z.number().int().min(0).max(3) }).strict(),
-  z.object({ action: z.enum(['lobby','start','next','skip','hide','end','draw','collect','off','prizes','staff-add','staff-remove']), eventId: uuid,
+  z.object({ action: z.enum(['lobby','start','next','skip','hide','end','draw','collect','off','prizes','staff-add','staff-remove','reset']), eventId: uuid,
     questionId: uuid.nullable(), target: uuid.optional(), prizes: prizeSchema.array().max(300).optional(), email: z.string().trim().email().max(254).optional() }).strict(),
 ])
 export const MESSAGES: Record<string, string> = {
@@ -69,7 +69,7 @@ export const MESSAGES: Record<string, string> = {
   'still-open': 'This question is still open.', 'no-spare': 'There are no unused spares.',
   'too-few-players': 'There are fewer players than prizes.', 'not-finished': 'Finish all fifteen questions first.',
   frozen: 'The prizes are frozen with the results.', 'prizes-required': 'Save at least one prize before starting.',
-  'staff-missing': 'No confirmed account with this email.',
+  'staff-missing': 'No confirmed account with this email.', official: 'The official quiz can’t be reset.',
   finish: 'All fifteen questions are complete. End the quiz to choose the winners.',
 }
 

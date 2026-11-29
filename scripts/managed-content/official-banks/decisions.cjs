@@ -29,6 +29,51 @@ const OFFICIAL_COURSES = {
   SOC101: { title: 'Introduction to Sociology I', level: '100-level', semesters: ['first-semester'], units: 2 },
   'TAX-CM223': { title: 'Business Taxation II', level: '200-level', semesters: ['second-semester'], units: 3 },
   BUA216: { title: 'Introduction to Financial Management', level: '200-level', semesters: ['second-semester'], units: 3 },
+  // Ready Materials batch 2 (owner, 28 Nov 2026): the catalogue's titles, which the pack's INDEX.csv and each guide's
+  // cover repeat; level and semester from the catalogue, which each cover agrees with; units from each cover.
+  'ACC-CM203': { title: 'Corporate Governance & Accounting Ethics', level: '200-level', semesters: ['first-semester'], units: 3 },
+  ACS207: { title: 'Economics of Insurance', level: '200-level', semesters: ['first-semester'], units: 3 },
+  'INS-CM201': { title: 'Law of Tort', level: '200-level', semesters: ['first-semester'], units: 3 },
+  'INS-CM203': { title: 'Life Assurance', level: '200-level', semesters: ['first-semester'], units: 3 },
+  'INS-CM205': { title: 'Insurance Broking', level: '200-level', semesters: ['first-semester'], units: 3 },
+  'LAG-EHR111': { title: 'Labour History', level: '100-level', semesters: ['first-semester'], units: 2 },
+  'LAG-EHR113': { title: 'Principles of Economics', level: '100-level', semesters: ['first-semester'], units: 2 },
+  'LAG-EHR213': { title: 'International Labour Institutions', level: '200-level', semesters: ['first-semester'], units: 2 },
+  'TAX-CM313': { title: 'Business Law I (Mercantile Law)', level: '200-level', semesters: ['first-semester'], units: 2 },
+  // Ready Materials batch 3 and 4 and the replacement banks (owner, 28 Nov 2026): the catalogue's titles (INS301, INS303
+  // and ACS213 as her 300-level list gives them, added by 20261129102000); level and semesters from the catalogue, which
+  // each guide cover agrees with; units from each guide cover. No units are given for ECO205 (its cover names the
+  // department instead), BUA305, ECO203, FIN-CM101 or ACS213, so they have none, as ACC121 has none; students never see units.
+  'LAG-EHR121': { title: 'Elements of Labour-Management Relations', level: '100-level', semesters: ['first-semester'], units: 2 },
+  INS301: { title: 'Risk Management I', level: '300-level', semesters: ['first-semester'], units: 3 },
+  INS303: { title: 'Property & Pecuniary Insurance I', level: '300-level', semesters: ['first-semester'], units: 3 },
+  // INS305 (the owner's follow-up pack, 29 Nov 2026): the catalogue's title; 300 level, first semester and 3 units, as her
+  // note and the guide cover give them.
+  INS305: { title: 'Liability Insurance', level: '300-level', semesters: ['first-semester'], units: 3 },
+  BUA305: { title: 'Financial Management', level: '300-level', semesters: ['first-semester'] },
+  ECO203: { title: 'Introduction to Macroeconomics', level: '200-level', semesters: ['first-semester', 'second-semester'] },
+  ECO205: { title: 'Structure of the Nigerian Economy', level: '200-level', semesters: ['first-semester'] },
+  EHR101: { title: 'Introduction to Human Resource Management', level: '100-level', semesters: ['first-semester'], units: 2 },
+  EHR201: { title: 'Human Resource Planning & Administration', level: '200-level', semesters: ['first-semester'], units: 2 },
+  EHR203: { title: 'Trade Unions and Employers Associations', level: '200-level', semesters: ['first-semester'], units: 2 },
+  EHR205: { title: 'Industrial and Organisational Behaviour', level: '200-level', semesters: ['first-semester'], units: 2 },
+  EHR207: { title: 'Public Sector Human Resource Management', level: '200-level', semesters: ['first-semester'], units: 2 },
+  'FIN-CM101': { title: 'Introduction to Finance', level: '200-level', semesters: ['first-semester'] },
+  'FIN-CM215': { title: 'Applications of Computer in Finance', level: '200-level', semesters: ['first-semester'], units: 2 },
+  'FIN-CM217': { title: 'Law of Banking', level: '200-level', semesters: ['first-semester'], units: 3 },
+  'LAG-EHR210': { title: 'Foundation of Employment Relations', level: '200-level', semesters: ['first-semester'], units: 2 },
+  'LAG-FIN203': { title: 'Financial Planning and Control', level: '200-level', semesters: ['first-semester'], units: 2 },
+  PRM101: { title: 'Introduction to Procurement 1', level: '100-level', semesters: ['first-semester'], units: 3 },
+  PRM201: { title: 'Procurement Planning and Budgeting', level: '200-level', semesters: ['first-semester'], units: 3 },
+  PRM203: { title: 'Project and Quality Management in Procurement', level: '200-level', semesters: ['first-semester'], units: 2 },
+  PRM205: { title: 'Essentials of Supply Chain Management', level: '200-level', semesters: ['first-semester'], units: 3 },
+  PRM207: { title: 'Operations Management', level: '200-level', semesters: ['first-semester'], units: 2 },
+  'PUL-CM201': { title: 'Constitutional Law I', level: '200-level', semesters: ['first-semester'], units: 2 },
+  'TAX-CM211': { title: 'Nigeria Legal System I', level: '200-level', semesters: ['first-semester'], units: 2 },
+  'TAX-CM212': { title: 'Introduction to Taxation I', level: '200-level', semesters: ['first-semester'], units: 3 },
+  'TAX-CM213': { title: 'Business Taxation I', level: '200-level', semesters: ['first-semester'], units: 3 },
+  // A copy of LAG-ACS213 under ACS213 (EST, 28 Nov 2026), the code and title of her Insurance 300-level list.
+  ACS213: { title: 'Mathematics of Business', level: '300-level', semesters: ['first-semester'] },
 }
 
 /** Exam length for the new courses: 50 questions; 40 minutes where the bank has calculation questions, 30 otherwise
@@ -39,6 +84,27 @@ const EXAM_MINUTES = {
   AMS101: 30, BUA101: 30, 'LAG-BUA123': 30, PUL101: 30, SOC101: 30,
   ACC101: 40, ACS101: 40, AMS103: 40, ECO101: 40, ECO201: 40, FIN101: 40, FIN216: 40, 'FIN-CM209': 40, INS101: 40,
   'LAG-ACS209': 40, 'LAG-ACS213': 40, 'LAG-BUA125': 40, 'TAX-CM223': 40, 'LAG-BUA111': 40,
+  // Ready Materials batch 2 (28 Nov 2026), the same rule, each bank read question by question. 40 minutes: ACS207,
+  // INS-CM203, INS-CM205 and LAG-EHR113 have many calculations; LAG-EHR111 has 4 (EHR111-024, -057, -068, -069),
+  // INS-CM201 3 (damages apportioned: INS201-084, -085, -092) and TAX-CM313 1 (contribution between insurers:
+  // TAX313-082). ACC-CM203 and LAG-EHR213 have none: their figures are dates and thresholds to recall.
+  ACS207: 40, 'INS-CM201': 40, 'INS-CM203': 40, 'INS-CM205': 40, 'LAG-EHR111': 40, 'LAG-EHR113': 40, 'TAX-CM313': 40,
+  'ACC-CM203': 30, 'LAG-EHR213': 30,
+  // Batches 3 and 4 and the replacement banks (28 Nov 2026), the same rule, each bank read question by question. 40 minutes:
+  // INS301 (risk value, matrix scores, expected loss), INS303 (indemnity, contribution, average), BUA305 (working capital,
+  // interest), ECO203 (growth, unemployment, multipliers), EHR101, EHR201, EHR203, EHR205 and EHR207 (turnover, pension
+  // contributions, paired comparisons, pay rises), FIN-CM101 (present value, expected return), FIN-CM215 (spreadsheet
+  // formulas), FIN-CM217 (lending margins, secret profit, deposit cover), LAG-FIN203 (cost, CVP), PRM101 (savings, supplier
+  // rating, discounts), PRM201 (budgets), PRM203 (control charts, PERT, payback), PRM205 (turnover, forecast errors),
+  // PRM207 (value added, sequencing), TAX-CM212 and TAX-CM213 (tax computations); ACS213 as LAG-ACS213. 30 minutes:
+  // ECO205, LAG-EHR121, LAG-EHR210, PUL-CM201 and TAX-CM211, whose figures are dates, counts and periods to recall.
+  INS301: 40, INS303: 40, BUA305: 40, ECO203: 40, EHR101: 40, EHR201: 40, EHR203: 40, EHR205: 40, EHR207: 40, 'FIN-CM101': 40,
+  'FIN-CM215': 40, 'FIN-CM217': 40, 'LAG-FIN203': 40, PRM101: 40, PRM201: 40, PRM203: 40, PRM205: 40, PRM207: 40,
+  'TAX-CM212': 40, 'TAX-CM213': 40, ACS213: 40,
+  ECO205: 30, 'LAG-EHR121': 30, 'LAG-EHR210': 30, 'PUL-CM201': 30, 'TAX-CM211': 30,
+  // The follow-up pack (29 Nov 2026): INS305 has calculations (damages less the claimant's share, limits and deductibles,
+  // costs inclusive or in addition, proportionate remedies), so 40 minutes. Its 21 reworded banks change no question.
+  INS305: 40,
 }
 
 module.exports = { APPROVED_ANSWER_KEY_CHANGES, EXAM_MINUTES, EXAM_QUESTIONS, OFFICIAL_COURSES }
