@@ -32,6 +32,7 @@ import { PassOfferScope, WhileOffered } from './TrialActivation'
 import { UsageBars } from './UsageBars'
 import type { AllowanceSummary } from '@/lib/ai-practice/upload-contract'
 import type { EntitlementSummary, PaidPlan, Receipt } from '@/lib/entitlements/contract'
+import type { FreeMonthClaim } from '@/lib/entitlements/presentation'
 import type { ReactElement } from 'react'
 
 export const dynamic = 'force-dynamic'
@@ -83,7 +84,7 @@ async function Access({ continuityToken }: { continuityToken: string }): Promise
       <section aria-labelledby="access-heading"
         className={'min-w-0 ' + (entitlement.paid ? 'desktop:col-span-7' : 'desktop:col-span-4')}>
         <h2 id="access-heading" className="student-section-title">Your plan</h2>
-        <div className="mt-3">{yourPlanCard(entitlement, lockedCount, onSale)}</div>
+        <div className="mt-3">{yourPlanCard(entitlement, lockedCount, onSale, freeMonth)}</div>
       </section>
       {plansShown && <section aria-labelledby="plans-heading" className="min-w-0 desktop:col-span-8">
         <h2 id="plans-heading" className="student-section-title">{PLAN_COPY.heading}</h2>
@@ -115,8 +116,11 @@ async function Access({ continuityToken }: { continuityToken: string }): Promise
   </PassOfferScope></StudentPage>
 }
 
-/** The student's plan now: one card (paid, free month, other full access, free pass, free). */
-function yourPlanCard(entitlement: EntitlementSummary, lockedCount: number | null, onSale: boolean): ReactElement {
+/** The student's plan now: one card (paid, free month, other full access, free pass, free). While the student can claim
+ *  free access (`freeMonth`, the same offer the plan cards and locked courses make), their other courses are included
+ *  free until its last day; once it can no longer be claimed, they are included with a plan again. */
+function yourPlanCard(entitlement: EntitlementSummary, lockedCount: number | null, onSale: boolean,
+  freeMonth: FreeMonthClaim | null): ReactElement {
   const { access, trial, paid, early_access: early } = entitlement
   if (paid !== null) return <Subscribed paid={paid} now={entitlement.now} />
   // Free access and the last day it covers, from the end the database holds.
@@ -154,7 +158,8 @@ function yourPlanCard(entitlement: EntitlementSummary, lockedCount: number | nul
     {lockedCount !== null && lockedCount > 0 && <p className="mt-3 flex items-start gap-2 border-t border-student-border pt-3
       text-sm font-semibold text-student-text-primary">
       <Lock aria-hidden="true" size={20} strokeWidth={1.75} className="shrink-0" />
-      <span>Your other {lockedCount} {lockedCount === 1 ? 'course' : 'courses'}: {accessCopy(onSale).studyLocked.replace(/\.$/, '')}</span>
+      <span>Your other {lockedCount} {lockedCount === 1 ? 'course' : 'courses'}: {(freeMonth !== null
+        ? FREE_MONTH_COPY.lockedTitle(freeMonth.endsOn) : accessCopy(onSale).studyLocked).replace(/\.$/, '')}</span>
     </p>}
   </div>
 }

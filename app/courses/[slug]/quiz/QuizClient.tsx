@@ -9,6 +9,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { postPracticeCommand } from '@/lib/practice/client'
+import { wholeMinutesLeft } from '@/lib/practice/contract'
 import { ActiveAttempt } from './ActiveAttempt'
 import type { ReadingTiming } from './ActiveAttempt'
 import { InstantAttempt } from './InstantAttempt'
@@ -104,12 +105,9 @@ export type View =
   // Only an exam has a review; a topic's answers were explained as they were picked.
   | { screen: 'review'; attempt: GradedExam; unsent: boolean }
 
-const MS_PER_MINUTE = 60_000
-
 /** The open exam a refused topic start names, offered as the page offers it (whole minutes left, never below zero). */
 function resumeOfferFor(attempt: PracticeAttempt, now: string): ResumeOffer {
-  const left = Date.parse(attempt.deadlineAt) - Date.parse(now)
-  return { attemptId: attempt.id, total: attempt.questionCount, minutesLeft: Math.max(0, Math.floor(left / MS_PER_MINUTE)),
+  return { attemptId: attempt.id, total: attempt.questionCount, minutesLeft: wholeMinutesLeft(attempt.deadlineAt, now),
     answered: attempt.status === 'in_progress' ? Object.keys(attempt.saved.answers).length : 0 }
 }
 

@@ -125,3 +125,11 @@ export type PracticeResultStatus = PracticeResult['status']
 export function wholeBankAttempt(attempt: Pick<PracticeAttempt, 'bankSize' | 'questionCount'>): boolean {
   return attempt.bankSize <= attempt.questionCount
 }
+
+const MS_PER_MINUTE = 60_000
+/** The whole minutes an open exam has left at `now`, both instants from the database: rounded down and never below
+ *  zero. Every place that offers the exam to resume (the Dashboard's card, the exam's resume card) says this number,
+ *  so they never disagree. */
+export function wholeMinutesLeft(deadlineAt: string, now: string): number {
+  return Math.max(0, Math.floor((Date.parse(deadlineAt) - Date.parse(now)) / MS_PER_MINUTE))
+}

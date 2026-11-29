@@ -114,7 +114,8 @@ function saveLine(save: AutosaveSnapshot | null, timeUp: boolean): string {
         : 'Your last change may not have been saved before time ran out.'
   }
   switch (save.state) {
-    case 'saved': return save.savedRevision === 0 ? '' : 'All answers saved.'
+    // A status, not a sentence: no full stop, as in the course exam.
+    case 'saved': return save.savedRevision === 0 ? '' : 'All answers saved'
     case 'saving': return 'Saving…'
     // Retried until it is saved, and at once when the connection comes back.
     case 'unsaved': return 'Not saved yet.'
@@ -431,6 +432,7 @@ export function DiscoveryExam({ continuityToken, courseSlug, courseHref, questio
   const unanswered = questions.length - answered
   const clockLine = busy && !timeUp ? SUBMITTING
     : canAnswer || timeUp || ending || save?.refusal === 'too-many-tabs' || clockFailures <= 1 ? null : RECONNECTING
+  const statusLine = clockLine ?? saveLine(save, timeUp)
   const restoreToExit = (event: Event) => {
     if (exitButton.current?.isConnected && !exitButton.current.disabled) { event.preventDefault(); exitButton.current.focus() }
   }
@@ -448,25 +450,29 @@ export function DiscoveryExam({ continuityToken, courseSlug, courseHref, questio
           onClick={() => setEndOpen(true)} className={studentAction(btnGhost, 'bg-student-surface')}>Exit</button>
       </div>
       <p className="student-meta">{answered} of {questions.length} answered</p>
-      <p className="student-meta" role="status" data-save-state={save?.state ?? 'idle'}>
-        {clockLine ?? saveLine(save, timeUp)}
-      </p>
     </div>
-    <fieldset className="student-surface" key={question.item_id} disabled={!canAnswer} aria-busy={handInPending || undefined}>
-      <legend className="student-detail-kicker">Question {index + 1} of {questions.length}</legend>
-      <p className="student-practice-prompt mt-2">{question.prompt}</p>
-      <div className="student-practice-options mt-3">
-        {question.options.map((text, option) => {
-          const checked = answers[question.item_id] === option
-          return <label key={option} className="student-practice-option" data-selected={checked ? 'true' : undefined}>
-            <input className="sr-only" type="radio" name={question.item_id} value={option} checked={checked}
-              onChange={() => choose(question.item_id, option)} />
-            <span className="student-practice-option-mark" aria-hidden="true">{optionLetter(option)}</span>
-            <span className="student-practice-option-text">{text}</span>
-          </label>
-        })}
-      </div>
-    </fieldset>
+    {/* The sheet's state sits under the answers a tap changes, as in the course exam; the status stays mounted (and takes
+        no space while it says nothing), so each change is announced. */}
+    <div>
+      <fieldset className="student-surface" key={question.item_id} disabled={!canAnswer}
+        aria-busy={handInPending || undefined}>
+        <legend className="student-detail-kicker">Question {index + 1} of {questions.length}</legend>
+        <p className="student-practice-prompt mt-2">{question.prompt}</p>
+        <div className="student-practice-options mt-3">
+          {question.options.map((text, option) => {
+            const checked = answers[question.item_id] === option
+            return <label key={option} className="student-practice-option" data-selected={checked ? 'true' : undefined}>
+              <input className="sr-only" type="radio" name={question.item_id} value={option} checked={checked}
+                onChange={() => choose(question.item_id, option)} />
+              <span className="student-practice-option-mark" aria-hidden="true">{optionLetter(option)}</span>
+              <span className="student-practice-option-text">{text}</span>
+            </label>
+          })}
+        </div>
+      </fieldset>
+      <p className={`student-practice-help${statusLine === '' ? ' !mt-0' : ''}`} role="status"
+        data-save-state={save?.state ?? 'idle'}>{statusLine}</p>
+    </div>
     <div className="grid grid-cols-2 gap-2">
       <button type="button" disabled={index === 0} onClick={() => setIndex(index - 1)}
         className={studentAction(btnGhost, 'bg-student-surface')}>Previous</button>

@@ -21,6 +21,7 @@ import { getStudentSessionContext } from '@/lib/auth/student-state'
 import { readCampusBotFeatures } from '@/lib/campus-bot/features'
 import { buildTimeStudy } from '@/lib/courses/build-time-study'
 import { getStudentCourseBySlugForVerifiedStudent } from '@/lib/courses/read-model'
+import { wholeMinutesLeft } from '@/lib/practice/contract'
 import { practicePolicyFor, readPracticeAttempt, readPracticeState } from '@/lib/practice/server'
 import { readPracticeTopics } from '@/lib/practice/topics'
 import { createClient } from '@/lib/supabase/server'
@@ -45,8 +46,6 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
   return { title: `${mode === 'exam' ? PRACTICE_COPY.examMode : PRACTICE_COPY.title} | CampusIntell`,
     robots: { index: false, follow: false } }
 }
-
-const MS_PER_MINUTE = 60_000
 
 /** Cross the student account boundary before any practice state is read. */
 export default async function QuizPage({ params, searchParams }: PageProps): Promise<ReactElement> {
@@ -160,9 +159,8 @@ async function Quiz({ slug, continuityToken, entry }: { slug: string; continuity
   // An open exam is offered as every open exam is, the exam with its time left and Resume your exam, from Exam mode, the
   // practice page and a topic alike: practice in this course waits for it.
   if (state.status === 'open' && !openTopic) {
-    const left = Date.parse(state.attempt.deadlineAt) - Date.parse(state.now)
     return await quiz({ kind: 'resume', attemptId: state.attempt.id, answered: state.attempt.answered,
-      total: state.attempt.questionCount, minutesLeft: Math.max(0, Math.floor(left / MS_PER_MINUTE)) })
+      total: state.attempt.questionCount, minutesLeft: wholeMinutesLeft(state.attempt.deadlineAt, state.now) })
   }
   // Practice starts from the course page's Practice card: Practise by topic, or Exam mode.
   if (entry.topic === null && !entry.exam) redirect(`${route.href}#cbtPractice`)

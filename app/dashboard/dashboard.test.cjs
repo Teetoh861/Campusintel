@@ -467,16 +467,38 @@ test('sprint plan 23 Oct item 2: an open attempt comes first, with the time it h
   const next = continueCard(html)
   assert.match(next, /data-continue="resume"/)
   assert.match(next, /href="\/courses\/course-1\/quiz"/)
-  assert.match(next, />Resume your exam: COURSE1, 12 min left</, 'an open exam is never called practice')
+  assert.match(next, />Resume your exam: COURSE1, 11 min left</, 'an open exam is never called practice')
   assert.equal((html.match(/class="dashboard-continue /g) || []).length, 1, 'one next step only')
   assert.doesNotMatch(courseCard(html), FIGURES)
-  for (const [minutes, text] of [[60, '1 hr left'], [95, '1 hr 35 min left'], [0.2, '1 min left']]) {
+  for (const [minutes, text] of [[60, '1 hr left'], [95, '1 hr 35 min left'], [0.2, 'less than a minute left']]) {
     f.state.progress = { ...f.state.progress, open: { ...f.state.progress.open, deadlineAt: minutesFromNow(minutes) } }
     assert.match(continueCard(await f.html()), new RegExp(`>Resume your exam: COURSE1, ${text}<`))
   }
   f.state.progress = { ...f.state.progress, open: { ...f.state.progress.open, deadlineAt: NOW } }
   assert.match(continueCard(await f.html()), />Continue practising COURSE0</, 'an attempt whose time is up is never offered')
 }))
+
+test('launch batch 4, item 2: the Dashboard rounds the time left down, as the exam\'s resume card does, so both say 29 minutes',
+  async () => fixture(async f => {
+    f.state.current.courses = [mappedCourse(0, 'ready')]
+    f.state.current.cbtBankSizes = new Map([['course-0', 40]])
+    const React = require('react')
+    const { renderToStaticMarkup } = require('react-dom/server')
+    const { wholeMinutesLeft } = require('../../lib/practice/contract.ts')
+    const { ResumeScreen } = require('../courses/[slug]/quiz/ResumeScreen.tsx')
+    // The resume card, as the quiz page renders it for the same exam at the same instant (the minutes from the same helper).
+    const resumeCard = minutesLeft => renderToStaticMarkup(React.createElement(ResumeScreen, { courseCode: 'COURSE0',
+      courseTitle: 'Course 0 title', courseHref: '/courses/course-0', repositoryOnly: false, answered: 3, total: 50,
+      minutesLeft, opening: false, error: null, onContinue() {}, onRetry() {} })).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
+    for (const [minutes, dashboard, resume] of [[29.5, '29 min left', '29 minutes left'], [29.99, '29 min left', '29 minutes left'],
+      [30, '30 min left', '30 minutes left'], [1, '1 min left', '1 minute left'],
+      [0.5, 'less than a minute left', 'less than a minute left']]) {
+      const deadlineAt = minutesFromNow(minutes)
+      f.state.progress = { ...f.state.progress, open: { courseId: 'repository-0', contentKey: 'course-0', deadlineAt } }
+      assert.match(continueCard(await f.html()), new RegExp(`>Resume your exam: COURSE0, ${dashboard}<`), `${minutes} minutes`)
+      assert.match(resumeCard(wholeMinutesLeft(deadlineAt, NOW)), new RegExp(`3 of 50 answered · ${resume}`), `${minutes} minutes`)
+    }
+  }))
 
 test('instant feedback: an open attempt is resumed with no clock, and picks show as practised before any score', async () => fixture(async f => {
   f.state.current.courses = [mappedCourse(0, 'ready'), mappedCourse(1, 'ready')]
