@@ -16,7 +16,8 @@ import { NavigationSessionProvider } from '@/components/auth/NavigationSession'
 import type { Metadata, Viewport } from 'next'
 import type { ReactElement, ReactNode } from 'react'
 
-// Latin-only WOFF2 subsets and their OFL licenses live in app/fonts; builds need no font fetch.
+// Latin WOFF2 subsets (Hanken Grotesk with Latin Extended too) and their OFL licenses live in app/fonts; builds need
+// no font fetch.
 const hanken = localFont({
   src: [
     { path: './fonts/HankenGrotesk-Latin.woff2', weight: '400', style: 'normal' },

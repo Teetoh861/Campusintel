@@ -242,8 +242,9 @@ test('a student who can claim free access sees it as the first plan card, beside
     'data-ends-on="16 December"></li></plan-chooser>'), 'the card is the chooser\'s first, with the last day the database\'s end covers')
   assert.match(html, /<p>Pay by card or bank transfer\.<\/p>/, 'the paid plans keep their payment and refund lines')
   assert.equal(html.match(/data-plan="free-month"/g).length, 1, 'offered once on this page')
-  assert.doesNotMatch(html, /Early Access|Free until|free access|data-free-month/i,
-    'the page itself adds no second description of the offer')
+  // Your plan names the day the student's other courses are included free until (launch batch 4, item 1, below).
+  assert.doesNotMatch(html.replace(/<section aria-labelledby="access-heading"[\s\S]*?<\/section>/, ''),
+    /Early Access|Free until|free access|data-free-month/i, 'the page itself adds no second description of the offer')
   // Offered from the launch (09:00 Lagos on 1 December): a claim's end, the end of 20 December, is given as 20 December.
   const december = await render({ ...onSale, now: '2026-12-01T08:00:00+00:00' }, false,
     { freeMonth: { endsAt: DECEMBER_END, closesAt: DECEMBER_END }, revision: 7 })
@@ -403,4 +404,33 @@ test('launch batch 3, item 7: the free-plan screen names Campus Bot once, in the
   assert.match(strip(await render(onSale, false, { allowance: { state: 'active', source: 'trial', total: 3, used: 1, endsAt: '2026-11-02T09:00:00+00:00' } })),
     /Campus Bot 2 of 3 Campus Bot sets left\./)
   assert.match(strip(await render(onSale, false, { allowance: { state: 'expired', source: 'trial', total: 3, used: 3, endsAt: '2026-10-29T09:00:00+00:00' } })), /Your Campus Bot access has ended\./)
+})
+
+test('launch batch 4, item 1: while free access can be claimed, Your plan says the other courses are included free until its last day', async () => {
+  // Both lines are written alike, without a full stop (owner decision, 28 Nov).
+  const plan = page => strip(page.match(/<section aria-labelledby="access-heading"[\s\S]*?<\/section>/)[0]).trim()
+  // Plans on sale, or not yet: the free access offer is the one that opens the student's other courses.
+  for (const wire of [onSale, discoveryDatabase]) {
+    assert.equal(plan(await render(wire, false, { freeMonth: MONTH })),
+      'Your plan Free GST courses Your other 3 courses: Included free until 16 December', `on sale: ${wire === onSale}`)
+  }
+  assert.equal(plan(await render(onSale, false, { freeMonth: MONTH, current: { status: 'ok', courses: [{ isFree: false }] } })),
+    'Your plan Free GST courses Your other 1 course: Included free until 16 December')
+  // Offered from the launch: a claim's end, the end of 20 December in Lagos, names 20 December.
+  assert.equal(plan(await render({ ...onSale, now: '2026-12-01T08:00:00+00:00' }, false,
+    { freeMonth: { endsAt: DECEMBER_END, closesAt: DECEMBER_END }, revision: 7 })),
+  'Your plan Free GST courses Your other 3 courses: Included free until 20 December')
+  // Once it can no longer be claimed (the server's read offers nothing), the old line comes back, in today's wording.
+  assert.equal(plan(await render(onSale, false)), 'Your plan Free GST courses Your other 3 courses: Included when you subscribe')
+  assert.equal(plan(await render(discoveryDatabase, false)), 'Your plan Free GST courses Your other 3 courses: Included with a plan')
+  // Without the revision nothing is offered on the page (D7), so the card does not name the offer either.
+  assert.equal(plan(await render(onSale, false, { freeMonth: MONTH, revision: null })),
+    'Your plan Free GST courses Your other 3 courses: Included when you subscribe')
+  // Running free access is the card itself; once it has ended it cannot be claimed again, so the old line shows.
+  assert.equal(plan(await render(monthRunning, false)), 'Your plan Free until 20 November')
+  const ended = { ...onSale, trial: { ...trial, status: 'not-offered', policy: null },
+    early_access: { status: 'ended', starts_at: '2026-09-25T00:00:00+00:00', ends_at: '2026-10-25T00:00:00+00:00',
+      enrollment_closes_at: null } }
+  assert.equal(plan(await render(ended, false)),
+    'Your plan Your free access has ended. Free GST courses Your other 3 courses: Included when you subscribe')
 })

@@ -443,6 +443,33 @@ test('owner content rule: a free pass offers only what the locked course publish
     ['used-elsewhere: Your CBT exam was used.', 'available: Choose a study guide topic'])
 }))
 
+test('launch batch 4, item 4: while the free pass exam is running, Resume your exam is the card\'s filled main button',
+  async () => fixture(async f => {
+    f.state.result = { status: 'ok', course: institutional({ state: 'locked' }), learning: null, practice: null }
+    f.state.buildTime = { notes: true, cbtPractice: true, theory: false }
+    // Each choice on the card, filled (the navy main button) or outlined.
+    const buttons = async () => [...(await f.html()).matchAll(
+      /<li[^>]*data-preview-state="[^"]+"[^>]*><a[^>]*class="([^"]*)"[^>]*>([\s\S]*?)<\/a><\/li>/g)]
+      .map(([, classes, label]) => `${text(label).trim()}: ${/\bbg-student-primary\b/.test(classes) ? 'filled' : 'outlined'}`)
+    // The exam opened on this course and not handed in: Resume your exam is the one main button; a study guide topic
+    // still to choose waits beside it.
+    f.state.plan = passRead([{ kind: 'cbt', content_key: 'central-key', submitted: false }])
+    assert.deepEqual(await buttons(), ['Resume your exam: filled', 'Choose a study guide topic: outlined'])
+    f.state.plan = passRead([{ kind: 'cbt', content_key: 'central-key', submitted: false },
+      { kind: 'study_guide', content_key: 'central-key', submitted: false }])
+    assert.deepEqual(await buttons(), ['Resume your exam: filled', 'Open your study guide topic: outlined'])
+    // With no exam running, each preview still to try is the filled button, as before.
+    f.state.plan = passRead([])
+    assert.deepEqual(await buttons(), ['Take a 50-question CBT exam: filled', 'Choose a study guide topic: filled'])
+    f.state.plan = passRead([{ kind: 'cbt', content_key: 'central-key', submitted: true }])
+    assert.deepEqual(await buttons(), ['See your CBT exam result: outlined', 'Choose a study guide topic: filled'])
+    f.state.plan = passRead([{ kind: 'study_guide', content_key: 'central-key', submitted: false }])
+    assert.deepEqual(await buttons(), ['Take a 50-question CBT exam: filled', 'Open your study guide topic: outlined'])
+    // An exam running on another course leaves this card as it was.
+    f.state.plan = passRead([{ kind: 'cbt', content_key: 'another-key', submitted: false }])
+    assert.deepEqual(await buttons(), ['Choose a study guide topic: filled'])
+  }))
+
 test('the browser tab names the course as the page does, and only for a live session', async () => fixture(async f => {
   const noindex = { index: false, follow: false }
   assert.deepEqual(await f.metadata(), { title: 'INST101 Institutional title | CampusIntell', robots: noindex },

@@ -4,6 +4,7 @@
 // total; nothing is estimated, and a course never practised shows none.
 import { getCourseByContentKey } from '@/lib/data/courses'
 import { getStudentCourseUnavailability } from '@/lib/courses/read-model'
+import { wholeMinutesLeft } from '@/lib/practice/contract'
 import type { StudentCourse } from '@/lib/courses/read-model'
 import type { PracticeCourseRef, PracticeProgress } from '@/lib/practice/progress'
 
@@ -32,8 +33,6 @@ export type HomeCourses = { courses: HomeCourse[]; continuePractice: ContinuePra
  *  course that is not on the student's list (offListOpenCourse), so the Continue card never names a course by the course
  *  list's code. */
 export type CourseLabels = ReadonlyMap<string, { code: string; title: string }>
-
-const MS_PER_MINUTE = 60_000
 
 function statusOf(course: StudentCourse): HomeCourseStatus {
   const unavailability = getStudentCourseUnavailability(course)
@@ -78,8 +77,9 @@ function continuePracticeFrom(progress: Extract<PracticeProgress, { status: 'ok'
     const target = practiceTarget(progress.open, courses, labels)
     const left = Date.parse(progress.open.deadlineAt) - Date.parse(progress.now)
     if (target !== null && Number.isFinite(left) && left > 0) {
+      // Whole minutes, rounded down as the exam's resume card rounds them, so the two never disagree.
       return { kind: 'resume', code: target.code, title: target.title, href: target.href,
-        minutesLeft: progress.open.mode === 'instant' ? null : Math.ceil(left / MS_PER_MINUTE) }
+        minutesLeft: progress.open.mode === 'instant' ? null : wholeMinutesLeft(progress.open.deadlineAt, progress.now) }
     }
   }
   if (progress.latest !== null) {
@@ -114,8 +114,9 @@ export function homeCoursesFrom(courses: ReadonlyArray<StudentCourse>, cbtBankSi
   }
 }
 
-/** "12 min left", "1 hr left", "1 hr 5 min left". */
+/** "less than a minute left" (as the exam's resume card says it), "12 min left", "1 hr left", "1 hr 5 min left". */
 export function formatTimeLeft(minutes: number): string {
+  if (minutes < 1) return 'less than a minute left'
   const hours = Math.floor(minutes / 60), rest = minutes % 60
   if (hours === 0) return `${minutes} min left`
   return rest === 0 ? `${hours} hr left` : `${hours} hr ${rest} min left`

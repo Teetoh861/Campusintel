@@ -55,12 +55,16 @@ export function DiscoveryOffer({ pass, contentKey, courseHref, has }: {
   pass: DiscoveryPass; contentKey: string; courseHref: string; has: BuildTimeStudy
 }): ReactElement {
   const endsAt = pass.endsAt
+  const offers = discoveryOffers(pass, contentKey, courseHref, has)
+  // While this course's exam is running, Resume your exam is the card's one filled button; otherwise each preview still
+  // to try is.
+  const examRunning = offers.some(({ kind, offer }) => kind === 'cbt' && offer.state === 'opened')
   return <section aria-labelledby="discovery-offer-title" className="student-surface student-surface-raised"
     data-discovery-offer="">
     <h2 id="discovery-offer-title" className="student-section-title">Try this course</h2>
     <p className="student-meta mt-1">{DISCOVERY_PASS_LABEL}{endsAt !== null && <> · ends {formatAccessDate(endsAt)}</>}.</p>
     <ul className="mt-4 grid gap-2">
-      {discoveryOffers(pass, contentKey, courseHref, has).map(({ kind, offer }) => {
+      {offers.map(({ kind, offer }) => {
         if (offer.state === 'used-elsewhere') {
           return <li key={kind} className="text-sm text-student-text-muted" data-preview-state={offer.state}>
             Your {USED_LABEL[kind]} was used{offer.courseCode !== null && <> on {offer.courseCode}</>}.
@@ -68,8 +72,9 @@ export function DiscoveryOffer({ pass, contentKey, courseHref, has }: {
         }
         const label = offer.state === 'available' ? startLabel(kind, pass)
           : offer.state === 'graded' ? 'See your CBT exam result' : OPENED_LABEL[kind]
+        const main = examRunning ? kind === 'cbt' && offer.state === 'opened' : offer.state === 'available'
         return <li key={kind} data-preview-state={offer.state}>
-          <Link href={offer.href} prefetch={false} className={offer.state === 'available'
+          <Link href={offer.href} prefetch={false} className={main
             ? studentAction(btnNavy, studentFocusDark, 'w-full justify-start')
             : studentAction(btnGhost, 'bg-student-surface', 'w-full justify-start')}>{label}</Link>
         </li>

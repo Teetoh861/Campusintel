@@ -462,6 +462,30 @@ test('free pass: a result shown with the page takes taps at once; only one that 
     assert.doesNotMatch(renderToStaticMarkup(f.first), /data-tap-guard/)
   }, undefined, { initialResult: { score: 2, total: 3, timed_out: false } }))
 
+test('launch batch 4, item 3: the free pass\'s save line sits under the answers, as in the course exam, not in the timer card',
+  async () => freePass(server('free-pass'), async f => {
+    const timerCard = html =>
+      html.match(/<div class="student-surface grid gap-1"[^>]*data-clock-state="[^"]*">[\s\S]*?answered<\/p><\/div>/)[0]
+    const underAnswers = html => html.match(new RegExp('</fieldset>(<p [^>]*data-save-state="[^"]*">[^<]*</p>)</div>' +
+      '<div class="grid grid-cols-2 gap-2"><button[^>]*>Previous'))?.[1]
+    // Nothing to say before the first answer: the status is there, empty, and takes no space.
+    const first = renderToStaticMarkup(f.first)
+    assert.equal(underAnswers(first), '<p class="student-practice-help !mt-0" role="status" data-save-state="idle"></p>')
+    f.net.online = false
+    f.choose(RIGHT)
+    await f.advance(800)
+    const offline = renderToStaticMarkup(f.render())
+    assert.equal(underAnswers(offline), '<p class="student-practice-help" role="status" data-save-state="unsaved">Not saved yet.</p>',
+      'directly under the answers, above Previous and Next')
+    assert.doesNotMatch(timerCard(offline), /data-save-state|saved/i, 'the timer card keeps the time, Exit and the count only')
+    f.net.online = true
+    f.emit('online')
+    await f.flush()
+    // A status, not a sentence: no full stop, as the course exam says it.
+    assert.equal(underAnswers(renderToStaticMarkup(f.render())),
+      '<p class="student-practice-help" role="status" data-save-state="saved">All answers saved</p>')
+  }))
+
 test('free pass, J6: answers made offline are saved when the connection is back and go with the hand-in', async () => freePass(server('free-pass'), async f => {
   f.net.online = false
   f.choose(RIGHT)
@@ -472,7 +496,7 @@ test('free pass, J6: answers made offline are saved when the connection is back 
   f.net.online = true
   f.emit('online')
   await f.flush()
-  assert.equal(f.status(), 'All answers saved.')
+  assert.equal(f.status(), 'All answers saved')
   f.exit().onClick()
   f.dialog().onEnd()
   await f.flush()

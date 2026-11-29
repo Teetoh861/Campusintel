@@ -94,3 +94,14 @@ test('host shows each prize-affecting tie with optional prize details and one re
   const complete=render({ phase:'ended',ties:null,draw:{ startedAt:'2026-12-07T12:00:00Z',groups:[] },players:[],winners:[] })
   assert.ok(complete.includes('Draw completed once at 12:00:00 UTC.'));assert.ok(!complete.includes('Start draw'))
 }))
+test('launch batch 4, item 5: beside Join quiz the Dashboard card\'s Game PIN box is sized for its 6 digits, not the card\'s width',async () => fixture(async () => {
+  const { QuizCardClient } = require('./QuizCardClient.tsx')
+  const initial = { status:'join',eventId:event,title:'Orientation quiz',phase:'lobby',firstName:'Ada' }
+  const html = renderToStaticMarkup(React.createElement(QuizCardClient,{ initial }))
+  const form = html.match(/<form class="([^"]*)"/)[1].split(' '), input = html.match(/<input class="([^"]*)"/)[1].split(' ')
+  // Phones: the box and the button each take the card's width. From tablet up they sit side by side at their own widths.
+  assert.ok(form.includes('grid') && !form.some(name => /^grid-cols/.test(name)), 'stacked on a phone')
+  assert.ok(form.includes('tablet:grid-cols-[auto_auto]') && form.includes('tablet:justify-start'), form.join(' '))
+  assert.ok(input.includes('w-full') && input.includes('tablet:w-[calc(6ch+2.5rem)]') && input.includes('tabular-nums'), input.join(' '))
+  assert.match(html,/maxLength="6"/)
+}))
