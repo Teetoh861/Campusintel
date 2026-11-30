@@ -186,6 +186,21 @@ const GUIDE_IMPORTS = [
     ['INS303', 'property-pecuniary-insurance-1', '112200']].map(([code, contentKey, time]) => byNumber(code, contentKey, time)),
   // INS305 Liability Insurance (the owner's follow-up pack, 29 Nov 2026), on the course its bank (20261129112700) creates.
   byNumber('INS305', 'liability-insurance', '112800'),
+  // Ready Materials batches 5 and 6 (owner, 29 Nov 2026), in her INDEX.csv order: each guide on the course its bank created
+  // (20261129120000-121700), BUA305's first guide on its course after its bank's revision (20261129114800) and BUA323's
+  // 13-topic guide, which replaces the four weeks committed earlier and never imported. Each guide topic opens its bank's
+  // topic of the same number and name. LAG-FIN343's topic files are Batch 5's: Batch 6's display fix changed only her own
+  // preview, so the two sets are the same bytes.
+  ...[['LAG-ACS317', 'statistics-2', '130000'], ['LAG-FIN321', 'research-methods-finance', '130100'],
+    ['LAG-FIN341', 'monetary-fiscal-policies', '130200'], ['LAG-FIN343', 'econometrics-finance', '130300'],
+    ['FIN-CM303', 'principles-finance', '130400'], ['FIN-CM305', 'financial-systems-nigeria', '130500'],
+    ['FIN-CM313', 'financial-management-fin-cm313', '130600'], ['FIN-CM315', 'management-financial-institutions', '130700'],
+    ['FIN-CM317', 'entrepreneurship-finance', '130800'], ['BUA303', 'management-theory', '130900'],
+    ['BUA310', 'production-operation-management', '131000'], ['BUA319', 'e-commerce', '131100'],
+    ['BUA321', 'business-start-up', '131200'], ['BUA305', 'financial-management', '131300'],
+    ['BUA323', 'supply-chain-management', '131400'], ['ACS-CM201', 'differential-calculus-actuarial-science', '131500'],
+    ['ACS-CM203', 'mathematical-statistics-actuarial-science', '131600'], ['ACS-CM205', 'introductory-actuarial-finance', '131700'],
+    ['INS307', 'motor-insurance', '131800']].map(([code, contentKey, time]) => byNumber(code, contentKey, time)),
 ]
 
 /** A guide whose topics are its bank's, by number and name. */
@@ -194,8 +209,12 @@ function byNumber(code, contentKey, time) {
   return { code, contentKey, guide: `study_guide_${name}`, migration: `20261129${time}_study_guide_${name}.sql`, practice: 'by-number' }
 }
 
-// BUA 323 waits: its guide covers weeks 1 to 4 only, so its source is committed and parsed but not imported.
-const GUIDES_WAITING = ['BUA323']
+// No guide waits. BUA 323's first guide covered weeks 1 to 4 only, so it was committed and parsed but not imported; its
+// replacement (owner, 29 Nov 2026) covers the 2026/27 outline and is imported above.
+const GUIDES_WAITING = []
+// The files of a guide that was never imported which her later guide replaced (BUA 323: its cover and weeks 3 and 4;
+// weeks 1 and 2 are the same bytes), kept in superseded/<CODE>/ as the files an update replaces are.
+const REPLACED_BEFORE_IMPORT = { BUA323: ['T0.md', 'T3.md', 'T4.md'] }
 
 // Copies (owner, 25 Nov 2026): BUA203 and LAG-BUA210 are LAG-ACS209 and LAG-ACS213 under other codes. Each publishes its
 // source guide's topics as notes on its own course (no theory, no overview), with the practice buttons of the source.
@@ -211,6 +230,12 @@ const GUIDE_COPIES = [
     migration: '20261129112300_study_guide_fin_cm101.sql', newCourse: true },
   { code: 'ACS213', copyOf: 'LAG-ACS213', contentKey: 'mathematics-business-acs213', guide: 'study_guide_acs213',
     migration: '20261129112400_study_guide_acs213.sql', newCourse: true },
+  // FIN313 and ACS317 on the Insurance 300 Level list (owner, 29 Nov 2026): FIN-CM313's and LAG-ACS317's guides on the
+  // courses their bank copies create.
+  { code: 'FIN313', copyOf: 'FIN-CM313', contentKey: 'financial-management-fin313', guide: 'study_guide_fin313',
+    migration: '20261129131900_study_guide_fin313.sql', newCourse: true },
+  { code: 'ACS317', copyOf: 'LAG-ACS317', contentKey: 'business-statistics-2', guide: 'study_guide_acs317',
+    migration: '20261129132000_study_guide_acs317.sql', newCourse: true },
 ]
 
-module.exports = { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING }
+module.exports = { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING, REPLACED_BEFORE_IMPORT }

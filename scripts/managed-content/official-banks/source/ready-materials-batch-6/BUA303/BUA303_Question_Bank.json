@@ -1,0 +1,2147 @@
+[
+ {
+  "id": "BUA303-001",
+  "topic": "1. Introduction to Management and Management Theory",
+  "question": "Management theory is best described as:",
+  "options": {
+   "A": "The personal opinions of a manager about how to treat staff",
+   "B": "A legal code that every registered company must obey",
+   "C": "A collection of company rules written and approved by a firm's board of directors",
+   "D": "A systematic body of knowledge, principles and propositions guiding managers"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Management theory is the systematic body of knowledge, principles and propositions that guides managers on how to carry out their activities more effectively and efficiently. It is not a company rulebook, a personal opinion or a legal code."
+ },
+ {
+  "id": "BUA303-002",
+  "topic": "1. Introduction to Management and Management Theory",
+  "question": "Doing things right, that is, getting the most output from the least input, is called:",
+  "options": {
+   "A": "Synergy",
+   "B": "Efficiency",
+   "C": "Effectiveness",
+   "D": "Equifinality"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Efficiency is about means: minimising waste and getting the most output from the least input. Effectiveness is doing the right things, that is, achieving goals."
+ },
+ {
+  "id": "BUA303-003",
+  "topic": "1. Introduction to Management and Management Theory",
+  "question": "A firm achieves its goal of launching a new product on time. This shows mainly that it is:",
+  "options": {
+   "A": "Centralised",
+   "B": "Efficient",
+   "C": "Bureaucratic",
+   "D": "Effective"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Effectiveness means doing the right things, that is, achieving the organisation's goals. Efficiency would concern how few resources were used to do it."
+ },
+ {
+  "id": "BUA303-004",
+  "topic": "1. Introduction to Management and Management Theory",
+  "question": "Which of these is NOT a reason why management theory is important?",
+  "options": {
+   "A": "Helping firms adapt to changing environmental conditions",
+   "B": "Improving organisational efficiency",
+   "C": "Guaranteeing that the firm will never make a loss",
+   "D": "Enhancing decision making"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "No theory can guarantee that a firm never makes a loss. Management theory helps managers understand practice, improve efficiency, make informed decisions, grow, motivate staff, raise productivity and adapt to change."
+ },
+ {
+  "id": "BUA303-005",
+  "topic": "1. Introduction to Management and Management Theory",
+  "question": "According to Robert Katz, the skill that is most important at the top level of management is:",
+  "options": {
+   "A": "Clerical skill",
+   "B": "Conceptual skill",
+   "C": "Technical skill",
+   "D": "Manual skill"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Conceptual skill is the ability to see the organisation as a whole and handle abstract, complex situations, and it matters most at the top. Technical skill matters most at the lower level."
+ },
+ {
+  "id": "BUA303-006",
+  "topic": "1. Introduction to Management and Management Theory",
+  "question": "Henry Mintzberg grouped the ten managerial roles into three groups. Which is one of them?",
+  "options": {
+   "A": "Decisional roles",
+   "B": "Financial roles",
+   "C": "Technical roles",
+   "D": "Legal roles"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Mintzberg's three groups are interpersonal, informational and decisional roles. Decisional roles include entrepreneur, disturbance handler, resource allocator and negotiator."
+ },
+ {
+  "id": "BUA303-007",
+  "topic": "1. Introduction to Management and Management Theory",
+  "question": "The phrase 'the art of getting things done through people' is a definition of management credited to:",
+  "options": {
+   "A": "Mary Parker Follett",
+   "B": "Charles Babbage",
+   "C": "Max Weber",
+   "D": "Frederick Taylor"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Mary Parker Follett defined management as the art of getting things done through people. She is also one of the pioneers (front-runners) of management thought."
+ },
+ {
+  "id": "BUA303-008",
+  "topic": "1. Introduction to Management and Management Theory",
+  "question": "A manager is often contrasted with a 'damager'. A true manager is one who:",
+  "options": {
+   "A": "Keeps every decision to himself or herself alone",
+   "B": "Avoids every risk in decision making",
+   "C": "Utilises resources well and meets expectations",
+   "D": "Holds the highest rank in the firm"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "A true manager utilises resources well and meets the expectations placed on the organisation, while a 'damager' wastes resources and fails to deliver."
+ },
+ {
+  "id": "BUA303-009",
+  "topic": "1. Introduction to Management and Management Theory",
+  "question": "The accepted view on whether management is an art or a science is that it is:",
+  "options": {
+   "A": "Neither an art nor a science",
+   "B": "Only an art based on talent",
+   "C": "A pure science like physics",
+   "D": "Both an art and a science"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Management is both: the science supplies an organised, testable body of knowledge, and the art is the skilful, judgement-based application of it. It is an inexact science, not a pure one like physics."
+ },
+ {
+  "id": "BUA303-010",
+  "topic": "1. Introduction to Management and Management Theory",
+  "question": "Planning, organising, leading and controlling are known as the:",
+  "options": {
+   "A": "Skills of management",
+   "B": "Roles of management",
+   "C": "Functions of management",
+   "D": "Levels of management"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "These four are the modern functions of management. Levels are top, middle and lower; skills are technical, human and conceptual; roles are Mintzberg's ten roles."
+ },
+ {
+  "id": "BUA303-011",
+  "topic": "1. Introduction to Management and Management Theory",
+  "question": "Pioneers of management thought are best described as:",
+  "options": {
+   "A": "Damagers",
+   "B": "Front-runners",
+   "C": "Soldierers",
+   "D": "Bureaucrats"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Pioneers are the front-runners who first set out the ideas of management thought, such as Henri Fayol and Mary Parker Follett."
+ },
+ {
+  "id": "BUA303-012",
+  "topic": "2. Early Contributions and the Evolution of Management Thought",
+  "question": "The advice Jethro gave Moses to appoint capable men to judge small matters illustrates the principle of:",
+  "options": {
+   "A": "Esprit de corps",
+   "B": "Delegation",
+   "C": "Centralisation",
+   "D": "Remuneration"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Delegation: Jethro advised Moses to appoint rulers over groups to handle small matters while he kept the hard cases, an early idea of span of control and management by exception."
+ },
+ {
+  "id": "BUA303-013",
+  "topic": "2. Early Contributions and the Evolution of Management Thought",
+  "question": "The ancient civilisation that developed a code of law to govern its empire under King Hammurabi was the:",
+  "options": {
+   "A": "Roman Empire",
+   "B": "Chinese empire",
+   "C": "Egyptian kingdom",
+   "D": "Babylonian empire"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "The Babylonians, under King Hammurabi, developed the Code of Hammurabi, written rules covering matters such as wages, trade and contracts."
+ },
+ {
+  "id": "BUA303-014",
+  "topic": "2. Early Contributions and the Evolution of Management Thought",
+  "question": "The Egyptian pyramids are cited in management history mainly because they depict:",
+  "options": {
+   "A": "Profit sharing between the kings and the pyramid builders",
+   "B": "Coordination of a large, centrally organised effort",
+   "C": "Democratic decision making by workers",
+   "D": "The first use of Gantt charts in construction"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Building the pyramids needed planning, organising, control and the coordinated effort of thousands of workers under a centralised government, so the pyramid depicts coordination."
+ },
+ {
+  "id": "BUA303-015",
+  "topic": "2. Early Contributions and the Evolution of Management Thought",
+  "question": "Adam Smith's pin factory example in The Wealth of Nations (1776) showed the benefit of:",
+  "options": {
+   "A": "Management by objectives",
+   "B": "Division of labour",
+   "C": "The Hawthorne effect",
+   "D": "Unity of command"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Adam Smith used the pin factory to show that splitting work into small specialised tasks (division of labour) greatly raises output per worker."
+ },
+ {
+  "id": "BUA303-016",
+  "topic": "2. Early Contributions and the Evolution of Management Thought",
+  "question": "The Industrial Revolution pioneer often called the father of personnel management, who stressed workers' welfare, was:",
+  "options": {
+   "A": "Henry Gantt",
+   "B": "Robert Owen",
+   "C": "Max Weber",
+   "D": "Charles Babbage"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Robert Owen, owner of the New Lanark mills, improved workers' conditions and argued that spending on workers paid off, so he is often called the father of personnel management."
+ },
+ {
+  "id": "BUA303-017",
+  "topic": "2. Early Contributions and the Evolution of Management Thought",
+  "question": "When studying any management theory, the 'propositions' refer to:",
+  "options": {
+   "A": "The year in which the theory was first published",
+   "B": "The people who proposed the theory",
+   "C": "The weaknesses of the theory",
+   "D": "The main ideas the proponents contributed"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Propositions are the contribution of the theorists, that is, their main ideas. Proponents are the people who proposed the theory; limitations are its weaknesses."
+ },
+ {
+  "id": "BUA303-018",
+  "topic": "2. Early Contributions and the Evolution of Management Thought",
+  "question": "Which statement best explains why new schools of management kept emerging?",
+  "options": {
+   "A": "The limitations of one theory lead to another",
+   "B": "Managers prefer the newest theory available",
+   "C": "Each theory was proved completely false",
+   "D": "Every new government bans the earlier theories by law"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Each new school arose partly to correct the weaknesses of the one before it. For example, scientific management's neglect of social needs led to the human relations movement."
+ },
+ {
+  "id": "BUA303-019",
+  "topic": "2. Early Contributions and the Evolution of Management Thought",
+  "question": "The school of management that emphasises mathematics, statistics and scientific decision making is the:",
+  "options": {
+   "A": "Behavioural school",
+   "B": "Classical school",
+   "C": "Contingency school",
+   "D": "Quantitative school"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "The quantitative (management science) school uses mathematics, statistics and scientific decision making. The classical school stresses structure; the behavioural school stresses people."
+ },
+ {
+  "id": "BUA303-020",
+  "topic": "2. Early Contributions and the Evolution of Management Thought",
+  "question": "The school that emphasises structure, authority and specialisation is the:",
+  "options": {
+   "A": "Classical school",
+   "B": "Contemporary school",
+   "C": "Systems school",
+   "D": "Human relations school"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "The classical school emphasises structure, authority and specialisation. It has three branches: scientific, administrative and bureaucratic management."
+ },
+ {
+  "id": "BUA303-021",
+  "topic": "2. Early Contributions and the Evolution of Management Thought",
+  "question": "Contemporary management mainly emphasises:",
+  "options": {
+   "A": "Innovation, knowledge management, technology and competitiveness",
+   "B": "Soldiering, time study and differential piece rates for workers",
+   "C": "Illumination, relay assembly and bank wiring",
+   "D": "Unity of command, scalar chain and order"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Contemporary management emphasises innovation, knowledge management, technology and strategic competitiveness. The other options belong to scientific management, Fayol and the Hawthorne studies."
+ },
+ {
+  "id": "BUA303-022",
+  "topic": "2. Early Contributions and the Evolution of Management Thought",
+  "question": "Harold Koontz used which phrase in 1961 to describe the many competing schools of management?",
+  "options": {
+   "A": "The iron cage of rules",
+   "B": "The mental revolution of 1911",
+   "C": "The management theory jungle",
+   "D": "The one best way"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Koontz described the confusing variety of schools, using different terms and approaches, as the 'management theory jungle'."
+ },
+ {
+  "id": "BUA303-023",
+  "topic": "3. The Classical School and Scientific Management",
+  "question": "The classical school of management emerged in the:",
+  "options": {
+   "A": "Late 19th century",
+   "B": "Mid-20th century",
+   "C": "Early 17th century",
+   "D": "Early 21st century"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "The classical school emerged in the late 19th century as a response to industrialisation, to improve productivity and organisational efficiency."
+ },
+ {
+  "id": "BUA303-024",
+  "topic": "3. The Classical School and Scientific Management",
+  "question": "Which list correctly matches the three branches of the classical school with their proponents?",
+  "options": {
+   "A": "Scientific (Mayo), administrative (Taylor), bureaucratic (Fayol)",
+   "B": "Scientific (Fayol), administrative (Weber), bureaucratic (Taylor)",
+   "C": "Scientific (Taylor), administrative (Fayol), bureaucratic (Weber)",
+   "D": "Scientific (Weber), administrative (Mayo), bureaucratic (Fayol)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Scientific management is Taylor's, administrative management is Fayol's and bureaucratic management is Weber's."
+ },
+ {
+  "id": "BUA303-025",
+  "topic": "3. The Classical School and Scientific Management",
+  "question": "Taylor used the term 'soldiering' to describe:",
+  "options": {
+   "A": "Managers who give orders the way army officers do",
+   "B": "Workers who leave the factory to join the army",
+   "C": "Workers deliberately working slowly while pretending to work",
+   "D": "Strict discipline enforced by the foremen on the factory shop floor"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Soldiering is the deliberate restriction of output: workers pretending to be working while working slowly."
+ },
+ {
+  "id": "BUA303-026",
+  "topic": "3. The Classical School and Scientific Management",
+  "question": "Which of these is one of Taylor's principles of scientific management?",
+  "options": {
+   "A": "Let each worker choose his own method of work",
+   "B": "Give every worker orders from several equal bosses",
+   "C": "Base every worker's pay on seniority rather than output",
+   "D": "Replace rule-of-thumb methods with scientific methods"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Taylor's first principle is to develop a science for each element of work to replace rule of thumb. He also called for scientific selection and training, cooperation, and dividing work between managers and workers."
+ },
+ {
+  "id": "BUA303-027",
+  "topic": "3. The Classical School and Scientific Management",
+  "question": "Frederick Taylor's view about methods of work was that:",
+  "options": {
+   "A": "Workers should decide methods by voting",
+   "B": "There is no best way to do any job",
+   "C": "Methods do not affect productivity",
+   "D": "There is one best way to do every job"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Taylor believed there is one best way to do every job, and management must find it scientifically. A claim that he believed there is 'no best way' is false."
+ },
+ {
+  "id": "BUA303-028",
+  "topic": "3. The Classical School and Scientific Management",
+  "question": "Under Taylor's differential piece-rate system:",
+  "options": {
+   "A": "Workers who meet the standard earn a higher rate per piece",
+   "B": "Workers are paid only by length of service",
+   "C": "All workers earn the same daily wage",
+   "D": "Supervisors share all pay equally with the workers they supervise"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "The differential piece-rate system pays a higher rate per piece to workers who meet or exceed the standard and a lower rate to those who do not."
+ },
+ {
+  "id": "BUA303-029",
+  "topic": "3. The Classical School and Scientific Management",
+  "question": "Frank and Lillian Gilbreth are best known for their work on:",
+  "options": {
+   "A": "The bureaucratic ideal type",
+   "B": "Motion study and work simplification",
+   "C": "The 14 principles of management",
+   "D": "Operations research during wartime"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "The Gilbreths studied workers' movements to remove wasted motions (motion study) and simplify work. They named basic hand movements therbligs."
+ },
+ {
+  "id": "BUA303-030",
+  "topic": "3. The Classical School and Scientific Management",
+  "question": "Henry Gantt contributed to scientific management by developing:",
+  "options": {
+   "A": "The hierarchy of needs and the Theory Y view",
+   "B": "The 14 principles of management and the gangplank idea",
+   "C": "A task-and-bonus system and a scheduling bar chart",
+   "D": "The acceptance theory of authority in firms"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Gantt developed a bonus system for workers and foremen and the Gantt chart, a bar chart showing work against time for scheduling."
+ },
+ {
+  "id": "BUA303-031",
+  "topic": "3. The Classical School and Scientific Management",
+  "question": "Which is a criticism of scientific management?",
+  "options": {
+   "A": "It reduced productivity in factories",
+   "B": "It treats workers like machines",
+   "C": "It ignored performance measurement",
+   "D": "It discouraged standard work methods"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Scientific management is criticised for treating workers as machines with a carrot-and-stick approach, overemphasising money and neglecting social needs. It actually raised productivity and introduced standardisation and measurement."
+ },
+ {
+  "id": "BUA303-032",
+  "topic": "3. The Classical School and Scientific Management",
+  "question": "Which is a strength of scientific management?",
+  "options": {
+   "A": "It encouraged work standardisation",
+   "B": "It gave workers control of planning",
+   "C": "It fully met workers' social needs",
+   "D": "It removed the need for supervision"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Encouraging work standardisation is a strength of scientific management, together with higher productivity, improved specialisation and performance measurement. It did not meet social needs, and planning was given to managers."
+ },
+ {
+  "id": "BUA303-033",
+  "topic": "3. The Classical School and Scientific Management",
+  "question": "Taylor's book The Principles of Scientific Management was published in:",
+  "options": {
+   "A": "1960",
+   "B": "1916",
+   "C": "1911",
+   "D": "1776"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Taylor published The Principles of Scientific Management in 1911. 1776 is Adam Smith, 1916 is Fayol and 1960 is McGregor."
+ },
+ {
+  "id": "BUA303-034",
+  "topic": "4. Administrative Management Theory",
+  "question": "Henri Fayol is called the:",
+  "options": {
+   "A": "Father of the human relations movement",
+   "B": "Father of industrial psychology",
+   "C": "Father of modern management theory",
+   "D": "Father of scientific management"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Fayol is called the father of modern management theory. Taylor is the father of scientific management, Mayo of human relations and Münsterberg of industrial psychology."
+ },
+ {
+  "id": "BUA303-035",
+  "topic": "4. Administrative Management Theory",
+  "question": "Which of the following is one of Fayol's five functions of management?",
+  "options": {
+   "A": "Coordinating",
+   "B": "Staffing",
+   "C": "Budgeting",
+   "D": "Reporting"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Fayol's five functions are planning, organising, commanding, coordinating and controlling. Staffing, reporting and budgeting were added later in Gulick and Urwick's POSDCORB."
+ },
+ {
+  "id": "BUA303-036",
+  "topic": "4. Administrative Management Theory",
+  "question": "The principle that each employee should receive orders from one superior only is:",
+  "options": {
+   "A": "Unity of direction",
+   "B": "Scalar chain",
+   "C": "Centralisation",
+   "D": "Unity of command"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Unity of command means one boss per person. Unity of direction means one head and one plan for each group of activities with the same objective."
+ },
+ {
+  "id": "BUA303-037",
+  "topic": "4. Administrative Management Theory",
+  "question": "'One head and one plan for a group of activities having the same objective' describes Fayol's principle of:",
+  "options": {
+   "A": "Unity of direction",
+   "B": "Initiative",
+   "C": "Unity of command",
+   "D": "Order"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Unity of direction requires one head and one plan for each group of activities with the same objective. It is different from unity of command, which is one boss per employee."
+ },
+ {
+  "id": "BUA303-038",
+  "topic": "4. Administrative Management Theory",
+  "question": "Fayol's principle of esprit de corps refers to:",
+  "options": {
+   "A": "Team spirit and harmony among staff",
+   "B": "Low staff turnover",
+   "C": "Fair payment for work done",
+   "D": "A place for everything and everyone"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Esprit de corps means team spirit ('union is strength'). Fair pay is remuneration, a place for everything is order, and low turnover is stability of tenure."
+ },
+ {
+  "id": "BUA303-039",
+  "topic": "4. Administrative Management Theory",
+  "question": "Fayol's 'gangplank' allows:",
+  "options": {
+   "A": "Employees to receive orders from several different bosses at the same time",
+   "B": "Workers to ignore their superiors whenever they wish to",
+   "C": "Top managers to bypass the board of directors on all matters",
+   "D": "Direct contact between staff at the same level, with superiors' consent"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "The gangplank (bridge) lets two employees at the same level in different departments communicate directly, provided their superiors agree and are kept informed, to avoid delays in the scalar chain."
+ },
+ {
+  "id": "BUA303-040",
+  "topic": "4. Administrative Management Theory",
+  "question": "Which is NOT one of Fayol's six groups of activities in an industrial undertaking?",
+  "options": {
+   "A": "Technical",
+   "B": "Security",
+   "C": "Political",
+   "D": "Commercial"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Political is not one of Fayol's six groups. They are technical, commercial, financial, security, accounting and managerial."
+ },
+ {
+  "id": "BUA303-041",
+  "topic": "4. Administrative Management Theory",
+  "question": "In POSDCORB, the letter 'S' stands for:",
+  "options": {
+   "A": "Specialising",
+   "B": "Supervising",
+   "C": "Scheduling",
+   "D": "Staffing"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "POSDCORB (Gulick and Urwick, 1937) stands for planning, organising, staffing, directing, coordinating, reporting and budgeting."
+ },
+ {
+  "id": "BUA303-042",
+  "topic": "4. Administrative Management Theory",
+  "question": "Which is a limitation of administrative management?",
+  "options": {
+   "A": "It gives no framework for managing the organisation",
+   "B": "It does not address differences in organisational environments",
+   "C": "It ignores the functions managers perform",
+   "D": "It was based only on laboratory experiments with small groups"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Administrative management assumes the same principles suit every organisation, so it does not address differences in organisational environments; it is also criticised as rigid. Its strengths include clarifying managerial responsibility and giving a comprehensive framework."
+ },
+ {
+  "id": "BUA303-043",
+  "topic": "4. Administrative Management Theory",
+  "question": "Which is a strength of administrative management?",
+  "options": {
+   "A": "It clarifies managerial responsibility",
+   "B": "It relies on mathematical models",
+   "C": "It makes organisations fully flexible in all cases",
+   "D": "It removes the need for hierarchy"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Administrative management clarifies managerial responsibility and provides a comprehensive framework for managing the whole organisation."
+ },
+ {
+  "id": "BUA303-044",
+  "topic": "4. Administrative Management Theory",
+  "question": "Fayol's principle of 'order' means:",
+  "options": {
+   "A": "Kindness and justice in dealing with all members of staff",
+   "B": "A place for everything and everyone, and each in its place",
+   "C": "Strict obedience to the rules of the organisation",
+   "D": "Concentration of authority at the top"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Order means a place for everything and everyone, and everything and everyone in its place. Obedience is discipline, concentration of authority is centralisation, and kindness is equity."
+ },
+ {
+  "id": "BUA303-045",
+  "topic": "5. Bureaucratic Management Theory: Origins, Assumptions and Principles",
+  "question": "Max Weber's major work, published posthumously in 1922, is titled:",
+  "options": {
+   "A": "The Human Side of Enterprise",
+   "B": "Economy and Society",
+   "C": "General and Industrial Management",
+   "D": "The Functions of the Executive"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Weber's Economy and Society was published after his death (he died in 1920). The other books are by Barnard, McGregor and Fayol."
+ },
+ {
+  "id": "BUA303-046",
+  "topic": "5. Bureaucratic Management Theory: Origins, Assumptions and Principles",
+  "question": "Max Weber is best described as a:",
+  "options": {
+   "A": "Sociologist, economist and political scientist",
+   "B": "Mining engineer and managing director",
+   "C": "Psychologist at Harvard University",
+   "D": "Mechanical engineer at an American steel company"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Weber was a German sociologist, economist and political scientist. Fayol was a mining engineer and Taylor a steel-company engineer."
+ },
+ {
+  "id": "BUA303-047",
+  "topic": "5. Bureaucratic Management Theory: Origins, Assumptions and Principles",
+  "question": "The word 'bureaucracy' comes from 'bureau' and 'kratos'. Which pairing of origin and meaning is correct?",
+  "options": {
+   "A": "Bureau (Latin): the people; kratos (Latin): the law",
+   "B": "Bureau (Greek): rule or power; kratos (French): desk",
+   "C": "Bureau (German): power or rule; kratos (German): office or desk",
+   "D": "Bureau (French): office or desk; kratos (Greek): rule or power"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Bureau is French for office or desk, and kratos is Greek for rule or power, so bureaucracy means rule by the office. Neither word is German."
+ },
+ {
+  "id": "BUA303-048",
+  "topic": "5. Bureaucratic Management Theory: Origins, Assumptions and Principles",
+  "question": "In a general sense, bureaucracy is:",
+  "options": {
+   "A": "Decision making by all workers together without any hierarchy",
+   "B": "Administration through established offices, procedures and official authority",
+   "C": "Running a firm mainly through informal groups and friendships",
+   "D": "Management through the personal loyalty of all staff to a single charismatic leader"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "In a general sense, bureaucracy is administration through established offices, procedures and official authority."
+ },
+ {
+  "id": "BUA303-049",
+  "topic": "5. Bureaucratic Management Theory: Origins, Assumptions and Principles",
+  "question": "In a government ministry, the Permanent Secretary has administrative authority mainly because of:",
+  "options": {
+   "A": "The officer's personal wealth and family background",
+   "B": "Popularity among junior officers",
+   "C": "Age compared with other officers",
+   "D": "The official position held in the ministry"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Weber held that authority attaches to official positions, not personal characteristics. The Permanent Secretary's authority comes from the office."
+ },
+ {
+  "id": "BUA303-050",
+  "topic": "5. Bureaucratic Management Theory: Origins, Assumptions and Principles",
+  "question": "Weber's type of authority that rests on rules, laws and the office a person holds, and that underlies bureaucracy, is:",
+  "options": {
+   "A": "Rational-legal authority",
+   "B": "Charismatic authority",
+   "C": "Traditional authority",
+   "D": "Coercive authority"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Rational-legal authority rests on rules and the office held, and Weber saw it as the basis of bureaucracy. Traditional authority rests on custom; charismatic on personal qualities."
+ },
+ {
+  "id": "BUA303-051",
+  "topic": "5. Bureaucratic Management Theory: Origins, Assumptions and Principles",
+  "question": "Authority based on custom and inherited status, such as that of a traditional ruler, is:",
+  "options": {
+   "A": "Expert authority",
+   "B": "Traditional authority",
+   "C": "Charismatic authority",
+   "D": "Rational-legal authority"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Traditional authority rests on custom, tradition and inherited status, as with kings, emirs and obas."
+ },
+ {
+  "id": "BUA303-052",
+  "topic": "5. Bureaucratic Management Theory: Origins, Assumptions and Principles",
+  "question": "Weber's description of bureaucracy as an 'ideal type' means that it is:",
+  "options": {
+   "A": "A perfect organisation that has no faults",
+   "B": "A theoretical standard for evaluating real organisations",
+   "C": "An organisation run without any written rules",
+   "D": "The structure that every firm is legally required to adopt"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "A theoretical standard: the ideal type is a standard against which an actual organisation's structure and practice can be examined and evaluated. It is not a perfect organisation."
+ },
+ {
+  "id": "BUA303-053",
+  "topic": "5. Bureaucratic Management Theory: Origins, Assumptions and Principles",
+  "question": "Which is one of the major assumptions of bureaucratic management theory?",
+  "options": {
+   "A": "Recruitment should depend on family ties",
+   "B": "Organisations work best without structure",
+   "C": "Decisions should be based on personal feelings",
+   "D": "Official activities should be documented"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "That official activities should be documented is one of the seven assumptions. The others are formal structure, rules, specialisation, authority from legitimate positions, merit recruitment and impersonal decisions."
+ },
+ {
+  "id": "BUA303-054",
+  "topic": "5. Bureaucratic Management Theory: Origins, Assumptions and Principles",
+  "question": "Which is one of the five major principles of bureaucracy?",
+  "options": {
+   "A": "Merit-based recruitment and promotion",
+   "B": "Consensus decision making by all workers",
+   "C": "Management by walking around",
+   "D": "Lifetime employment for all staff"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Merit-based recruitment and promotion is one of the five principles, with division of labour and specialisation, hierarchy of authority, formal rules and regulations, and impersonality."
+ },
+ {
+  "id": "BUA303-055",
+  "topic": "5. Bureaucratic Management Theory: Origins, Assumptions and Principles",
+  "question": "Weber warned that when rules become excessive they may create:",
+  "options": {
+   "A": "Greater flexibility and faster decisions",
+   "B": "Unnecessary procedures, delays and rigidity",
+   "C": "Higher wages for all employees",
+   "D": "Stronger informal groups and friendships among staff"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Weber noted that organisations need formal structure but that excessive rules can create unnecessary administrative procedures, delays and rigidity."
+ },
+ {
+  "id": "BUA303-056",
+  "topic": "6. The Bureaucratic Management Model: Levels, Advantages and Disadvantages",
+  "question": "In Weber's bureaucratic model, the level that takes overall authority and gives policy direction is:",
+  "options": {
+   "A": "Lower management",
+   "B": "Operational staff",
+   "C": "Middle management",
+   "D": "Top management"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Top management holds overall authority and gives policy direction for the other levels."
+ },
+ {
+  "id": "BUA303-057",
+  "topic": "6. The Bureaucratic Management Model: Levels, Advantages and Disadvantages",
+  "question": "In the bureaucratic model, departmental supervision and coordination is the role of:",
+  "options": {
+   "A": "Middle management",
+   "B": "Operational staff",
+   "C": "Top management",
+   "D": "Lower management"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Middle management carries out departmental supervision and coordination. Lower management handles operational supervision and implementation."
+ },
+ {
+  "id": "BUA303-058",
+  "topic": "6. The Bureaucratic Management Model: Levels, Advantages and Disadvantages",
+  "question": "In the bureaucratic model, executing specialised operational duties is the role of:",
+  "options": {
+   "A": "Employees (operational staff)",
+   "B": "The board of directors",
+   "C": "Top management",
+   "D": "Middle management"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Employees or operational staff execute specialised operational duties under the supervision of the management levels above them."
+ },
+ {
+  "id": "BUA303-059",
+  "topic": "6. The Bureaucratic Management Model: Levels, Advantages and Disadvantages",
+  "question": "Red-tapism is defined as:",
+  "options": {
+   "A": "Unnecessary procedures, paperwork and approvals that delay activities",
+   "B": "The use of red ink and red tape to mark urgent official files",
+   "C": "A system of rewarding staff for meeting their monthly targets",
+   "D": "The direct horizontal contact between departments allowed by Fayol's gangplank"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Red-tapism is the unnecessary administrative procedures, paperwork, formalities and approval processes that delay organisational activities."
+ },
+ {
+  "id": "BUA303-060",
+  "topic": "6. The Bureaucratic Management Model: Levels, Advantages and Disadvantages",
+  "question": "Weber believed that attaching authority to offices rather than persons would reduce:",
+  "options": {
+   "A": "The need for a hierarchy of authority",
+   "B": "Favouritism and arbitrary decision making",
+   "C": "The importance of technical competence in hiring",
+   "D": "The number of written rules"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Weber expected positional authority to reduce favouritism, arbitrary decision making, administrative disorder and misuse of organisational authority."
+ },
+ {
+  "id": "BUA303-061",
+  "topic": "6. The Bureaucratic Management Model: Levels, Advantages and Disadvantages",
+  "question": "Which is one of the principles supporting all levels of the bureaucratic model?",
+  "options": {
+   "A": "Written documentation",
+   "B": "Lifetime employment",
+   "C": "Informal group norms",
+   "D": "Charismatic leadership"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Written documentation is one of the principles supporting all levels, with formal rules, division of labour, merit-based recruitment, impersonality and technical competence."
+ },
+ {
+  "id": "BUA303-062",
+  "topic": "6. The Bureaucratic Management Model: Levels, Advantages and Disadvantages",
+  "question": "Which is an advantage of the bureaucratic management model?",
+  "options": {
+   "A": "It speeds up every decision",
+   "B": "It ensures organisational stability and continuity",
+   "C": "It makes rules easy to bend for friends",
+   "D": "It encourages wide employee participation in decisions"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Because authority stays with the office when people leave, bureaucracy ensures stability and continuity. Slow decisions and limited participation are disadvantages."
+ },
+ {
+  "id": "BUA303-063",
+  "topic": "6. The Bureaucratic Management Model: Levels, Advantages and Disadvantages",
+  "question": "Which is a disadvantage of the bureaucratic management model?",
+  "options": {
+   "A": "Promotion of fairness and equal treatment of all staff",
+   "B": "Excessive emphasis on rules rather than results",
+   "C": "Proper documentation of activities",
+   "D": "Reduction of arbitrary decision making"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Bureaucracy can become more concerned with laid-down procedures than with outcomes. The other options are advantages."
+ },
+ {
+  "id": "BUA303-064",
+  "topic": "6. The Bureaucratic Management Model: Levels, Advantages and Disadvantages",
+  "question": "When following the rules becomes an end in itself and the real goal is forgotten, the dysfunction is called:",
+  "options": {
+   "A": "Goal displacement",
+   "B": "Equifinality",
+   "C": "Synergy",
+   "D": "Esprit de corps"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Goal displacement occurs when obeying rules becomes the aim and the organisation's actual goal is lost."
+ },
+ {
+  "id": "BUA303-065",
+  "topic": "6. The Bureaucratic Management Model: Levels, Advantages and Disadvantages",
+  "question": "Bureaucracy works best in organisations that have:",
+  "options": {
+   "A": "Few staff and no repeated cases",
+   "B": "Work that needs constant creativity and change",
+   "C": "Rapidly changing, uncertain markets",
+   "D": "Stable environments and routine tasks"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Bureaucracy suits stable environments with routine, repeated work, such as tax offices and banks. It works poorly where conditions change fast and creativity is needed."
+ },
+ {
+  "id": "BUA303-066",
+  "topic": "6. The Bureaucratic Management Model: Levels, Advantages and Disadvantages",
+  "question": "Information slowed or distorted as it passes through many levels of a bureaucracy is an example of:",
+  "options": {
+   "A": "Esprit de corps",
+   "B": "Administrative coordination",
+   "C": "A communication barrier",
+   "D": "Merit-based promotion"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "Communication barriers are a disadvantage of bureaucracy: messages must pass through many levels, so they are delayed or distorted."
+ },
+ {
+  "id": "BUA303-067",
+  "topic": "7. The Human Relations Movement and the Hawthorne Studies",
+  "question": "The Hawthorne studies were carried out at the Hawthorne Works of the:",
+  "options": {
+   "A": "New Jersey Bell Company",
+   "B": "Ford Motor Company",
+   "C": "Western Electric Company",
+   "D": "Bethlehem Steel Company"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "The Hawthorne studies took place at the Western Electric Company's Hawthorne Works near Chicago, from about 1924 to 1932."
+ },
+ {
+  "id": "BUA303-068",
+  "topic": "7. The Human Relations Movement and the Hawthorne Studies",
+  "question": "The person called the father of the human relations movement is:",
+  "options": {
+   "A": "Henry Gantt",
+   "B": "Max Weber",
+   "C": "Henri Fayol",
+   "D": "Elton Mayo"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Elton Mayo of Harvard led the Hawthorne studies from 1927 with Fritz Roethlisberger and is called the father of the human relations movement."
+ },
+ {
+  "id": "BUA303-069",
+  "topic": "7. The Human Relations Movement and the Hawthorne Studies",
+  "question": "In the illumination experiments, output rose in both the test group and the control group. This suggested that:",
+  "options": {
+   "A": "Pay was the only factor that mattered",
+   "B": "Factors other than physical conditions affected output",
+   "C": "Workers prefer to work in darkness",
+   "D": "Lighting is the main cause of productivity in every factory"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Because output rose in both groups, and even when lighting was reduced, the researchers concluded that something other than physical conditions was affecting output."
+ },
+ {
+  "id": "BUA303-070",
+  "topic": "7. The Human Relations Movement and the Hawthorne Studies",
+  "question": "The Hawthorne effect is the tendency of people to:",
+  "options": {
+   "A": "Copy the behaviour of their immediate supervisors at all times",
+   "B": "Work harder only when they are paid more money",
+   "C": "Change their behaviour because they know they are observed",
+   "D": "Resist every change introduced by their management"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "The Hawthorne effect is the change (often improvement) in behaviour that occurs because people know they are being observed or given special attention."
+ },
+ {
+  "id": "BUA303-071",
+  "topic": "7. The Human Relations Movement and the Hawthorne Studies",
+  "question": "In the bank wiring observation room, the researchers found that:",
+  "options": {
+   "A": "Brighter lighting doubled output",
+   "B": "Workers ignored each other completely",
+   "C": "Group pay incentives always raised the group's output",
+   "D": "The informal group set its own output norm"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "In the bank wiring room, the informal group set its own output norm and pressured members to keep to it, regardless of the pay incentive."
+ },
+ {
+  "id": "BUA303-072",
+  "topic": "7. The Human Relations Movement and the Hawthorne Studies",
+  "question": "A central proposition of the human relations movement is that workers are:",
+  "options": {
+   "A": "Machines to be programmed by managers",
+   "B": "Unaffected by the groups they belong to",
+   "C": "Social beings motivated by social needs",
+   "D": "Purely economic beings motivated by money"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Human relations writers held that workers are social beings whose social needs, such as belonging and recognition, strongly affect behaviour and output."
+ },
+ {
+  "id": "BUA303-073",
+  "topic": "7. The Human Relations Movement and the Hawthorne Studies",
+  "question": "Mary Parker Follett's preferred way of resolving conflict, finding a solution that satisfies both sides, is called:",
+  "options": {
+   "A": "Avoidance",
+   "B": "Compromise",
+   "C": "Integration",
+   "D": "Domination"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Follett proposed integration: a solution that satisfies both parties. Domination lets one side win; compromise makes both give something up."
+ },
+ {
+  "id": "BUA303-074",
+  "topic": "7. The Human Relations Movement and the Hawthorne Studies",
+  "question": "Chester Barnard's acceptance theory holds that authority depends on:",
+  "options": {
+   "A": "The size of the manager's salary",
+   "B": "Whether subordinates accept the order",
+   "C": "The legal title held by the manager",
+   "D": "The number of rules in the organisation"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Barnard argued that authority rests on subordinates' acceptance of an order. He also saw the organisation as a cooperative system."
+ },
+ {
+  "id": "BUA303-075",
+  "topic": "7. The Human Relations Movement and the Hawthorne Studies",
+  "question": "Hugo Münsterberg is called the father of:",
+  "options": {
+   "A": "Operations research",
+   "B": "Bureaucracy",
+   "C": "Industrial psychology",
+   "D": "Scientific management"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Münsterberg, in Psychology and Industrial Efficiency (1913), argued for scientific study of behaviour at work, using tests to select workers. He is called the father of industrial psychology."
+ },
+ {
+  "id": "BUA303-076",
+  "topic": "7. The Human Relations Movement and the Hawthorne Studies",
+  "question": "Which is a common criticism of the Hawthorne studies?",
+  "options": {
+   "A": "They paid too much attention to lighting only",
+   "B": "They proved that money is the only motivator",
+   "C": "Weak research methods and small samples",
+   "D": "They studied too many factories at once"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Critics point to weak methods, small samples, poor controls and conclusions beyond the evidence, and to an oversimplified link between satisfaction and productivity."
+ },
+ {
+  "id": "BUA303-077",
+  "topic": "7. The Human Relations Movement and the Hawthorne Studies",
+  "question": "The behavioural school arose mainly because the classical school:",
+  "options": {
+   "A": "Ignored the use of written rules",
+   "B": "Paid too much attention to feelings",
+   "C": "Neglected the human side of work",
+   "D": "Had no interest in productivity"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "The classical school neglected the human side of work: it treated workers as economic beings and parts of a machine, and this led to the behavioural school."
+ },
+ {
+  "id": "BUA303-078",
+  "topic": "8. The Behavioural Science Approach: Maslow, McGregor and Herzberg",
+  "question": "In Maslow's hierarchy, the highest level of need is:",
+  "options": {
+   "A": "Self-actualisation",
+   "B": "Social",
+   "C": "Safety",
+   "D": "Esteem"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Self-actualisation, becoming all one can be, is the top of Maslow's hierarchy, above esteem, social, safety and physiological needs."
+ },
+ {
+  "id": "BUA303-079",
+  "topic": "8. The Behavioural Science Approach: Maslow, McGregor and Herzberg",
+  "question": "Which list gives Maslow's needs in the correct order from lowest to highest?",
+  "options": {
+   "A": "Social, physiological, safety, self-actualisation, esteem",
+   "B": "Safety, physiological, esteem, social, self-actualisation",
+   "C": "Physiological, safety, social, esteem, self-actualisation",
+   "D": "Esteem, social, safety, physiological, self-actualisation"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "From lowest to highest: physiological, safety, social (belonging), esteem and self-actualisation."
+ },
+ {
+  "id": "BUA303-080",
+  "topic": "8. The Behavioural Science Approach: Maslow, McGregor and Herzberg",
+  "question": "A key proposition of Maslow's theory is that:",
+  "options": {
+   "A": "Pay is the only real motivator",
+   "B": "Higher needs must be met before lower ones",
+   "C": "All needs motivate equally at all times",
+   "D": "A satisfied need no longer motivates"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Maslow held that once a need is largely satisfied it stops motivating, and the next higher need becomes the main motivator."
+ },
+ {
+  "id": "BUA303-081",
+  "topic": "8. The Behavioural Science Approach: Maslow, McGregor and Herzberg",
+  "question": "Job security and a pension scheme mainly satisfy which of Maslow's needs?",
+  "options": {
+   "A": "Self-actualisation needs",
+   "B": "Safety needs",
+   "C": "Social needs",
+   "D": "Esteem needs"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Safety (security) needs include protection from harm, job security, pensions and a safe workplace."
+ },
+ {
+  "id": "BUA303-082",
+  "topic": "8. The Behavioural Science Approach: Maslow, McGregor and Herzberg",
+  "question": "McGregor's Theory X assumes that the average person:",
+  "options": {
+   "A": "Finds work as natural as play",
+   "B": "Dislikes work and must be controlled",
+   "C": "Seeks responsibility willingly and gladly",
+   "D": "Exercises self-direction at work"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Theory X assumes people dislike work, avoid responsibility and must be coerced or controlled. The other options are Theory Y assumptions."
+ },
+ {
+  "id": "BUA303-083",
+  "topic": "8. The Behavioural Science Approach: Maslow, McGregor and Herzberg",
+  "question": "McGregor set out Theory X and Theory Y in:",
+  "options": {
+   "A": "The Human Side of Enterprise (1960)",
+   "B": "Theory Z (1981)",
+   "C": "The Motivation to Work (1959)",
+   "D": "The Fifth Discipline (1990)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "McGregor's Theory X and Theory Y appeared in The Human Side of Enterprise (1960). The other books are by Herzberg, Ouchi and Senge."
+ },
+ {
+  "id": "BUA303-084",
+  "topic": "8. The Behavioural Science Approach: Maslow, McGregor and Herzberg",
+  "question": "Under Herzberg's two-factor theory, salary is classified as a:",
+  "options": {
+   "A": "Contingency variable",
+   "B": "Hygiene factor",
+   "C": "Motivator",
+   "D": "Self-actualisation need"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Herzberg treated salary as a hygiene (maintenance) factor: poor pay causes dissatisfaction, but good pay only prevents dissatisfaction rather than motivating."
+ },
+ {
+  "id": "BUA303-085",
+  "topic": "8. The Behavioural Science Approach: Maslow, McGregor and Herzberg",
+  "question": "Which is a motivator in Herzberg's theory?",
+  "options": {
+   "A": "Company policy and administration",
+   "B": "Quality of supervision",
+   "C": "Recognition for achievement",
+   "D": "Working conditions"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Motivators relate to job content: achievement, recognition, the work itself, responsibility and advancement. Policy, conditions and supervision are hygiene factors."
+ },
+ {
+  "id": "BUA303-086",
+  "topic": "8. The Behavioural Science Approach: Maslow, McGregor and Herzberg",
+  "question": "According to Herzberg, improving hygiene factors will:",
+  "options": {
+   "A": "Remove dissatisfaction but not motivate",
+   "B": "Strongly motivate all employees",
+   "C": "Increase dissatisfaction among most staff members",
+   "D": "Replace the need for motivators"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Improving hygiene factors removes dissatisfaction but does not create motivation; only motivators in the job content do that."
+ },
+ {
+  "id": "BUA303-087",
+  "topic": "8. The Behavioural Science Approach: Maslow, McGregor and Herzberg",
+  "question": "Rensis Likert found which of his four systems of management the most effective?",
+  "options": {
+   "A": "System 1: exploitive-authoritative",
+   "B": "System 3: consultative",
+   "C": "System 4: participative group",
+   "D": "System 2: benevolent-authoritative"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Likert found System 4, participative group management, the most effective of his four systems."
+ },
+ {
+  "id": "BUA303-088",
+  "topic": "8. The Behavioural Science Approach: Maslow, McGregor and Herzberg",
+  "question": "David McClelland's acquired needs theory identifies the needs for:",
+  "options": {
+   "A": "Existence, relatedness and growth",
+   "B": "Achievement, affiliation and power",
+   "C": "Hygiene, motivation and control",
+   "D": "Safety, esteem and self-actualisation"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "McClelland identified the needs for achievement, affiliation and power. People high in need for achievement tend to be good entrepreneurs."
+ },
+ {
+  "id": "BUA303-089",
+  "topic": "9. The Quantitative (Management Science) School",
+  "question": "The quantitative school grew mainly out of:",
+  "options": {
+   "A": "The Code of Hammurabi in Babylon",
+   "B": "Fayol's experience in French mining",
+   "C": "The Hawthorne studies at the Western Electric Company",
+   "D": "Operations research teams in the Second World War"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "During the Second World War, teams of scientists in Britain and the USA used mathematical methods to solve military problems. This operations research was later applied to business."
+ },
+ {
+  "id": "BUA303-090",
+  "topic": "9. The Quantitative (Management Science) School",
+  "question": "The quantitative tool used to find the best allocation of limited resources among competing uses is:",
+  "options": {
+   "A": "Simulation",
+   "B": "Queuing theory",
+   "C": "Game theory",
+   "D": "Linear programming"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Linear programming finds the optimal allocation of limited resources, such as the product mix that maximises profit given machine hours and materials."
+ },
+ {
+  "id": "BUA303-091",
+  "topic": "9. The Quantitative (Management Science) School",
+  "question": "PERT and CPM are network techniques mainly used to:",
+  "options": {
+   "A": "Balance waiting lines and service points",
+   "B": "Analyse pricing decisions made against direct competitors",
+   "C": "Plan and control projects using the critical path",
+   "D": "Decide how much stock to order"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "PERT and CPM map project activities and their order to find the critical path, the longest path that sets the project's duration."
+ },
+ {
+  "id": "BUA303-092",
+  "topic": "9. The Quantitative (Management Science) School",
+  "question": "A bank deciding how many tellers to open, so as to balance waiting time against staff cost, would use:",
+  "options": {
+   "A": "Linear programming",
+   "B": "Queuing theory",
+   "C": "Decision trees",
+   "D": "Game theory"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Queuing (waiting-line) theory balances the cost of customers waiting against the cost of adding service points."
+ },
+ {
+  "id": "BUA303-093",
+  "topic": "9. The Quantitative (Management Science) School",
+  "question": "Game theory is most useful when:",
+  "options": {
+   "A": "Raw data need to be summarised",
+   "B": "The outcome depends on competitors' moves",
+   "C": "Stock must be reordered at the right time",
+   "D": "A project's critical path must be found"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Game theory analyses decisions in which the outcome depends on the moves of competitors, such as pricing against a rival."
+ },
+ {
+  "id": "BUA303-094",
+  "topic": "9. The Quantitative (Management Science) School",
+  "question": "A project has a 60% chance of earning ₦10 million and a 40% chance of earning ₦5 million. Its expected value is:",
+  "options": {
+   "A": "₦6 million",
+   "B": "₦7.5 million",
+   "C": "₦8 million",
+   "D": "₦15 million"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Expected value = (0.6 × 10) + (0.4 × 5) = 6 + 2 = ₦8 million. Each outcome is multiplied by its probability and the results are added."
+ },
+ {
+  "id": "BUA303-095",
+  "topic": "9. The Quantitative (Management Science) School",
+  "question": "Testing a new production line on a computer model before building it is an example of:",
+  "options": {
+   "A": "Simulation",
+   "B": "Queuing theory",
+   "C": "Game theory",
+   "D": "Linear programming"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Simulation imitates a real system on a model to test 'what if' options before committing resources."
+ },
+ {
+  "id": "BUA303-096",
+  "topic": "9. The Quantitative (Management Science) School",
+  "question": "Which is a limitation of the quantitative school?",
+  "options": {
+   "A": "It neglects human and behavioural factors",
+   "B": "It cannot be used for planning at all",
+   "C": "It brings too much precision to decisions",
+   "D": "It requires no data to work properly"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Feelings, attitudes and politics cannot easily be put into equations, so the quantitative school neglects human factors. It also needs accurate data and rests on assumptions."
+ },
+ {
+  "id": "BUA303-097",
+  "topic": "9. The Quantitative (Management Science) School",
+  "question": "Organised systems that collect, process and supply information managers need for decisions are called:",
+  "options": {
+   "A": "Quality circles and work teams",
+   "B": "Informal communication groups",
+   "C": "Management information systems",
+   "D": "Scalar chains of authority"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Management information systems (MIS), now mostly computer-based, collect, process and supply information for managers' decisions."
+ },
+ {
+  "id": "BUA303-098",
+  "topic": "9. The Quantitative (Management Science) School",
+  "question": "The quantitative school is generally strongest in which management functions?",
+  "options": {
+   "A": "Counselling and welfare",
+   "B": "Staffing and training",
+   "C": "Planning and controlling",
+   "D": "Leading and motivating"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "The quantitative tools are strongest in planning and controlling (costs, stocks, schedules, projects) and weakest in people-centred functions such as leading."
+ },
+ {
+  "id": "BUA303-099",
+  "topic": "9. The Quantitative (Management Science) School",
+  "question": "Which statement about the quantitative school is correct?",
+  "options": {
+   "A": "It supports managerial judgement but does not replace it",
+   "B": "It was developed by Elton Mayo at Hawthorne",
+   "C": "It completely replaces the need for managerial judgement",
+   "D": "It deals mainly with workers' social needs"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Not every problem can be quantified, so quantitative tools support decisions but do not replace managerial judgement."
+ },
+ {
+  "id": "BUA303-100",
+  "topic": "10. The Systems Approach to Management",
+  "question": "A system is best defined as:",
+  "options": {
+   "A": "Interrelated, interdependent parts forming a unified whole",
+   "B": "A set of written rules issued by top management",
+   "C": "A collection of unrelated tasks done by separate members of staff",
+   "D": "A single department working entirely on its own"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "A system is a set of interrelated and interdependent parts arranged to form a unified whole that works toward a common goal."
+ },
+ {
+  "id": "BUA303-101",
+  "topic": "10. The Systems Approach to Management",
+  "question": "The biologist who developed general systems theory was:",
+  "options": {
+   "A": "Douglas McGregor",
+   "B": "Joan Woodward",
+   "C": "Henry Gantt",
+   "D": "Ludwig von Bertalanffy"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Ludwig von Bertalanffy developed general systems theory, the idea that all systems share common principles; it was later applied to organisations."
+ },
+ {
+  "id": "BUA303-102",
+  "topic": "10. The Systems Approach to Management",
+  "question": "In the systems model, customer complaints and sales figures used to adjust operations are examples of:",
+  "options": {
+   "A": "Entropy",
+   "B": "Boundary",
+   "C": "Feedback",
+   "D": "Inputs"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Feedback is information about outputs and the environment that the organisation uses to adjust its inputs and processes."
+ },
+ {
+  "id": "BUA303-103",
+  "topic": "10. The Systems Approach to Management",
+  "question": "Flour, workers, ovens and capital in a bakery are examples of the system's:",
+  "options": {
+   "A": "Outputs",
+   "B": "Inputs",
+   "C": "Subsystems",
+   "D": "Feedback"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Inputs are the resources taken from the environment: people, money, materials, machines and information."
+ },
+ {
+  "id": "BUA303-104",
+  "topic": "10. The Systems Approach to Management",
+  "question": "An organisation that interacts dynamically with its environment is called:",
+  "options": {
+   "A": "A closed system",
+   "B": "A subsystem",
+   "C": "An open system",
+   "D": "An ideal type"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "An open system takes inputs from and returns outputs to its environment. All business organisations are open systems."
+ },
+ {
+  "id": "BUA303-105",
+  "topic": "10. The Systems Approach to Management",
+  "question": "Synergy in the systems approach means that:",
+  "options": {
+   "A": "The whole is greater than the sum of its parts",
+   "B": "The whole equals the sum of its parts",
+   "C": "A system runs down without new inputs",
+   "D": "Each part works best when it operates in isolation"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Synergy means parts working together produce more than they would separately ('2 + 2 = 5'). Running down without inputs is entropy."
+ },
+ {
+  "id": "BUA303-106",
+  "topic": "10. The Systems Approach to Management",
+  "question": "The tendency of a system to run down and decay if it receives no new inputs is called:",
+  "options": {
+   "A": "Equifinality",
+   "B": "Holism",
+   "C": "Synergy",
+   "D": "Entropy"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Entropy is the tendency of a system to decay and die without new inputs. Open systems fight entropy by taking in new energy and adapting."
+ },
+ {
+  "id": "BUA303-107",
+  "topic": "10. The Systems Approach to Management",
+  "question": "Equifinality means that a system:",
+  "options": {
+   "A": "Must always end in decline",
+   "B": "Has only one best way to reach its goals",
+   "C": "Cannot interact in any way with its environment",
+   "D": "Can reach the same result by different paths"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Equifinality means the same final result can be reached by different paths and from different starting points, which contradicts the classical 'one best way'."
+ },
+ {
+  "id": "BUA303-108",
+  "topic": "10. The Systems Approach to Management",
+  "question": "Production, marketing and finance departments are, in systems terms:",
+  "options": {
+   "A": "Environments",
+   "B": "Outputs",
+   "C": "Boundaries",
+   "D": "Subsystems"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Subsystems are the parts that make up a larger system; each department is itself a system within the organisation."
+ },
+ {
+  "id": "BUA303-109",
+  "topic": "10. The Systems Approach to Management",
+  "question": "A major limitation of the systems approach is that it:",
+  "options": {
+   "A": "Ignores the organisation's external environment completely",
+   "B": "Treats departments as unrelated units",
+   "C": "Is abstract and gives little specific guidance",
+   "D": "Focuses only on shop-floor tasks"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "The systems approach describes organisations well but is abstract and gives little specific guidance on what to do in particular situations; the contingency approach tried to fill this gap."
+ },
+ {
+  "id": "BUA303-110",
+  "topic": "10. The Systems Approach to Management",
+  "question": "Much of the classical school treated organisations as if they were:",
+  "options": {
+   "A": "Open systems",
+   "B": "Closed systems",
+   "C": "Learning organisations",
+   "D": "Organic structures"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Classical writers focused on internal efficiency and largely ignored the environment, as if organisations were closed systems."
+ },
+ {
+  "id": "BUA303-111",
+  "topic": "11. The Contingency (Situational) Approach",
+  "question": "The central idea of the contingency approach is that:",
+  "options": {
+   "A": "Managers should ignore the environment",
+   "B": "Rules should never be changed",
+   "C": "There is one best way to manage",
+   "D": "There is no one best way to manage"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "The contingency (situational) approach holds that the right practice depends on the situation; there is no one best way."
+ },
+ {
+  "id": "BUA303-112",
+  "topic": "11. The Contingency (Situational) Approach",
+  "question": "The contingency approach is also called the:",
+  "options": {
+   "A": "Situational approach",
+   "B": "Scientific approach",
+   "C": "Bureaucratic approach",
+   "D": "Administrative approach"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (from 2026/27 class notes)",
+  "status": "ok",
+  "explanation": "The contingency approach is also called the situational approach, because the best practice depends on the situation."
+ },
+ {
+  "id": "BUA303-113",
+  "topic": "11. The Contingency (Situational) Approach",
+  "question": "The logic of the contingency approach is often expressed as:",
+  "options": {
+   "A": "If-then relationships",
+   "B": "One best way for all",
+   "C": "Command and control",
+   "D": "Rule of thumb"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Contingency thinking uses 'if-then' logic: if a given situation exists, then a given practice is likely to work best."
+ },
+ {
+  "id": "BUA303-114",
+  "topic": "11. The Contingency (Situational) Approach",
+  "question": "Joan Woodward's study of manufacturing firms found that the best structure depends on:",
+  "options": {
+   "A": "Production technology",
+   "B": "The founder's personality",
+   "C": "The age of the workers",
+   "D": "The colour of the factory"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Woodward found that unit and small-batch, mass and continuous process production each suited a different structure; successful firms matched structure to technology."
+ },
+ {
+  "id": "BUA303-115",
+  "topic": "11. The Contingency (Situational) Approach",
+  "question": "Burns and Stalker found that organic structures suit:",
+  "options": {
+   "A": "Stable, predictable environments",
+   "B": "Organisations run by tradition",
+   "C": "Changing, uncertain environments",
+   "D": "Firms with only routine tasks"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Burns and Stalker found mechanistic structures suit stable environments and organic structures suit changing, uncertain environments."
+ },
+ {
+  "id": "BUA303-116",
+  "topic": "11. The Contingency (Situational) Approach",
+  "question": "Which is a feature of a mechanistic structure?",
+  "options": {
+   "A": "Decentralised decisions and very few written rules",
+   "B": "Lateral and open communication",
+   "C": "Jobs that change with needs",
+   "D": "Centralised decisions and many written rules"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Mechanistic structures are rigid, highly specialised, rule-bound and centralised. The other options describe organic structures."
+ },
+ {
+  "id": "BUA303-117",
+  "topic": "11. The Contingency (Situational) Approach",
+  "question": "Lawrence and Lorsch found that firms in uncertain environments need:",
+  "options": {
+   "A": "One department doing everything",
+   "B": "Less differentiation and no integration between departments",
+   "C": "A strict ban on coordination",
+   "D": "More differentiation and stronger integration"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Lawrence and Lorsch found that firms in uncertain environments succeed with more differentiation among departments and stronger integration to coordinate them."
+ },
+ {
+  "id": "BUA303-118",
+  "topic": "11. The Contingency (Situational) Approach",
+  "question": "Fred Fiedler's contingency model concerns:",
+  "options": {
+   "A": "Matching leadership style to the situation",
+   "B": "Matching structure to building size",
+   "C": "Matching each worker's pay to years of service",
+   "D": "Matching inventory levels to demand"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Fiedler's model says leadership effectiveness depends on matching the leader's style to the favourableness of the situation: leader-member relations, task structure and position power."
+ },
+ {
+  "id": "BUA303-119",
+  "topic": "11. The Contingency (Situational) Approach",
+  "question": "Which of these is a contingency variable?",
+  "options": {
+   "A": "The colour of uniforms",
+   "B": "The company logo",
+   "C": "The manager's star sign",
+   "D": "Environmental uncertainty"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Environmental uncertainty is a contingency variable, as are organisation size, routineness of task technology and individual differences."
+ },
+ {
+  "id": "BUA303-120",
+  "topic": "11. The Contingency (Situational) Approach",
+  "question": "A weakness of the contingency approach is that:",
+  "options": {
+   "A": "It insists on one best way of managing every organisation",
+   "B": "It is based only on Henri Fayol's personal working experience in mines",
+   "C": "There are so many variables it is hard to know which matter most",
+   "D": "It ignores the external environment of the organisation"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "The contingency approach is criticised as complex and sometimes vague, because there are so many variables that it is hard to know which matter most."
+ },
+ {
+  "id": "BUA303-121",
+  "topic": "11. The Contingency (Situational) Approach",
+  "question": "The contingency approach arose partly because the systems approach was:",
+  "options": {
+   "A": "Too narrow, because it studied only shop-floor work",
+   "B": "Too concerned with military problems",
+   "C": "Too focused on lighting experiments",
+   "D": "Too abstract to guide action in specific situations"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "The systems approach was too abstract to tell managers what to do in specific situations, and universal classical principles did not work everywhere, so the contingency approach identified which variables matter."
+ },
+ {
+  "id": "BUA303-122",
+  "topic": "12. Contemporary Management Approaches",
+  "question": "Management by objectives (MBO) was introduced by:",
+  "options": {
+   "A": "Peter Senge",
+   "B": "Peter Drucker",
+   "C": "Elton Mayo",
+   "D": "William Ouchi"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Peter Drucker introduced MBO in The Practice of Management (1954): jointly set objectives, an agreed time frame and performance review."
+ },
+ {
+  "id": "BUA303-123",
+  "topic": "12. Contemporary Management Approaches",
+  "question": "In MBO, objectives are:",
+  "options": {
+   "A": "Set by top management alone and kept secret",
+   "B": "Copied from a competitor's annual report",
+   "C": "Set jointly by managers and subordinates",
+   "D": "Chosen by workers without any manager"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "MBO involves managers and subordinates jointly setting specific objectives, agreeing a time period and reviewing performance against them."
+ },
+ {
+  "id": "BUA303-124",
+  "topic": "12. Contemporary Management Approaches",
+  "question": "Theory Z, which blends American and Japanese practices, was set out by:",
+  "options": {
+   "A": "William Ouchi",
+   "B": "Frederick Herzberg",
+   "C": "Abraham Maslow",
+   "D": "Douglas McGregor"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "William Ouchi set out Theory Z (1981): long-term employment, consensus decisions, individual responsibility and holistic concern for employees."
+ },
+ {
+  "id": "BUA303-125",
+  "topic": "12. Contemporary Management Approaches",
+  "question": "Which is a feature of Theory Z?",
+  "options": {
+   "A": "Decision making by one person only",
+   "B": "Rapid promotion and short-term contracts for all staff",
+   "C": "Long-term employment and consensus decisions",
+   "D": "Close supervision and coercion of workers"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Theory Z features long-term (often lifetime) employment, collective decision making, individual responsibility, slow promotion and holistic concern."
+ },
+ {
+  "id": "BUA303-126",
+  "topic": "12. Contemporary Management Approaches",
+  "question": "The Japanese term for continuous improvement used in total quality management is:",
+  "options": {
+   "A": "Kanban",
+   "B": "Kaizen",
+   "C": "Bureau",
+   "D": "Kratos"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Kaizen means continuous improvement, a core principle of TQM."
+ },
+ {
+  "id": "BUA303-127",
+  "topic": "12. Contemporary Management Approaches",
+  "question": "Total quality management is defined as:",
+  "options": {
+   "A": "An organisation-wide commitment to continuous improvement and customer needs",
+   "B": "Inspection of all finished goods by a separate quality control department",
+   "C": "A system of pay based only on output volume",
+   "D": "The use of game theory to beat competitors"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "TQM is an organisation-wide commitment to continuous improvement and to meeting or exceeding customer expectations, stressing prevention over after-the-fact inspection."
+ },
+ {
+  "id": "BUA303-128",
+  "topic": "12. Contemporary Management Approaches",
+  "question": "In Peter Senge's learning organisation, the discipline that ties the others together is:",
+  "options": {
+   "A": "Team learning",
+   "B": "Systems thinking",
+   "C": "Shared vision",
+   "D": "Personal mastery"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Senge called systems thinking the 'fifth discipline' because it integrates personal mastery, mental models, shared vision and team learning."
+ },
+ {
+  "id": "BUA303-129",
+  "topic": "12. Contemporary Management Approaches",
+  "question": "Knowledge gained from experience that is in people's heads and hard to write down is called:",
+  "options": {
+   "A": "Explicit knowledge",
+   "B": "Tacit knowledge",
+   "C": "Coded knowledge",
+   "D": "Formal knowledge"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Tacit knowledge is experience-based and hard to document. Explicit knowledge is written down in manuals, databases and reports."
+ },
+ {
+  "id": "BUA303-130",
+  "topic": "12. Contemporary Management Approaches",
+  "question": "Michael Porter's generic strategies are:",
+  "options": {
+   "A": "Planning, organising and controlling",
+   "B": "Inputs, transformation and outputs",
+   "C": "Traditional, charismatic and rational-legal",
+   "D": "Cost leadership, differentiation and focus"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Porter's three generic strategies for competitive advantage are cost leadership, differentiation and focus."
+ },
+ {
+  "id": "BUA303-131",
+  "topic": "12. Contemporary Management Approaches",
+  "question": "Contemporary management approaches developed mainly from the:",
+  "options": {
+   "A": "1980s onward",
+   "B": "1920s onward",
+   "C": "1700s onward",
+   "D": "1880s onward"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Contemporary approaches developed mainly from the 1980s onward, in response to global competition, rapid technological change and the knowledge economy."
+ },
+ {
+  "id": "BUA303-132",
+  "topic": "12. Contemporary Management Approaches",
+  "question": "Which statement about contemporary management is correct?",
+  "options": {
+   "A": "It rejects all the earlier schools completely",
+   "B": "It deals only with shop-floor work efficiency",
+   "C": "It largely ignores technology and innovation in business",
+   "D": "It builds on earlier schools rather than rejecting them"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Contemporary management builds on earlier schools, often combining classical efficiency, behavioural concern for people, quantitative tools and systems and contingency thinking."
+ },
+ {
+  "id": "BUA303-133",
+  "topic": "13. Management Theory and the Nigerian Experience",
+  "question": "Western management theories may not work fully in Nigeria mainly because:",
+  "options": {
+   "A": "Nigerian organisations do not employ any managers",
+   "B": "All Western theories have now been proved completely false",
+   "C": "Theories reflect the culture and environment where they developed",
+   "D": "Nigerian law bans the use of all foreign management theories in firms"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "A theory reflects the culture and environment in which it was developed; applied elsewhere without adaptation, it may fail. This fits the contingency view."
+ },
+ {
+  "id": "BUA303-134",
+  "topic": "13. Management Theory and the Nigerian Experience",
+  "question": "Appointing relatives to jobs because they are family, rather than on merit, is called:",
+  "options": {
+   "A": "Delegation",
+   "B": "Equifinality",
+   "C": "Nepotism",
+   "D": "Esprit de corps"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Nepotism means favouring relatives in appointments and benefits. It clashes with Weber's principle of merit-based recruitment."
+ },
+ {
+  "id": "BUA303-135",
+  "topic": "13. Management Theory and the Nigerian Experience",
+  "question": "Inclusion or exclusion based on ethnicity, religion and connections most directly conflicts with which bureaucratic principles?",
+  "options": {
+   "A": "Merit-based recruitment and impersonality",
+   "B": "Division of labour and specialisation",
+   "C": "Written documentation and record keeping",
+   "D": "Hierarchy of authority and the scalar chain"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Using ethnicity, religion or connections to include or exclude people undermines Weber's principles of merit-based recruitment and impersonality."
+ },
+ {
+  "id": "BUA303-136",
+  "topic": "13. Management Theory and the Nigerian Experience",
+  "question": "The federal character principle is found in which provision?",
+  "options": {
+   "A": "Fayol's 14 principles of management",
+   "B": "Article 1 of the ancient Code of Hammurabi",
+   "C": "Section 2 of the Labour Act",
+   "D": "Section 14(3) of the 1999 Constitution"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Section 14(3) of the 1999 Constitution requires the composition of the federal government and its agencies to reflect Nigeria's federal character. The Federal Character Commission (1996) enforces it."
+ },
+ {
+  "id": "BUA303-137",
+  "topic": "13. Management Theory and the Nigerian Experience",
+  "question": "The main aim of the federal character principle is:",
+  "options": {
+   "A": "Promotion strictly by length of service",
+   "B": "Removal of all written rules from the public service",
+   "C": "Inclusion and a sense of belonging for all groups",
+   "D": "Exclusion of minority groups from office"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Federal character aims at inclusion, national unity and a sense of belonging for all groups, although it can conflict with strict merit."
+ },
+ {
+  "id": "BUA303-138",
+  "topic": "13. Management Theory and the Nigerian Experience",
+  "question": "When many workers' basic needs are unmet because of low pay and unemployment, it is likely that:",
+  "options": {
+   "A": "Recognition alone is enough to motivate",
+   "B": "Money and job security dominate motivation",
+   "C": "Self-actualisation becomes the main motivator",
+   "D": "Pay no longer matters to workers"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Where basic needs are unmet, Maslow's lower needs and Herzberg's hygiene factors such as pay and security dominate motivation."
+ },
+ {
+  "id": "BUA303-139",
+  "topic": "13. Management Theory and the Nigerian Experience",
+  "question": "Respect for age and seniority in Nigerian culture can limit which management practice?",
+  "options": {
+   "A": "The use of written records",
+   "B": "The division of labour",
+   "C": "The scalar chain of authority in firms",
+   "D": "Open participation by subordinates"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Where subordinates are reluctant to question superiors, participative practices such as Theory Y and MBO, and open communication, are harder to apply."
+ },
+ {
+  "id": "BUA303-140",
+  "topic": "13. Management Theory and the Nigerian Experience",
+  "question": "A shortage of reliable data in Nigeria mainly limits the use of:",
+  "options": {
+   "A": "Fayol's gangplank",
+   "B": "The quantitative school",
+   "C": "Esprit de corps",
+   "D": "The human relations school"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Quantitative models need accurate data, so a shortage of reliable data limits the quantitative school."
+ },
+ {
+  "id": "BUA303-141",
+  "topic": "13. Management Theory and the Nigerian Experience",
+  "question": "Personal influence used to bypass the formal chain of authority mainly undermines:",
+  "options": {
+   "A": "Senge's discipline of personal mastery",
+   "B": "Porter's generic focus strategy for competing firms",
+   "C": "Herzberg's hygiene factors such as salary",
+   "D": "Administrative principles such as the scalar chain"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Fayol's administrative principles rely on unity of command and the scalar chain; personal influence that bypasses them undermines the formal structure."
+ },
+ {
+  "id": "BUA303-142",
+  "topic": "13. Management Theory and the Nigerian Experience",
+  "question": "Which is a sensible way for managers to adapt theory to the Nigerian environment?",
+  "options": {
+   "A": "Ignore the local culture in all management decisions",
+   "B": "Set minimum standards for all, then consider fair representation",
+   "C": "Replace all the written rules with personal judgement only",
+   "D": "Apply foreign theories exactly as they were written"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Managers can combine merit with fair representation, for example by setting minimum qualification standards first and then considering spread, alongside other adaptations."
+ },
+ {
+  "id": "BUA303-143",
+  "topic": "13. Management Theory and the Nigerian Experience",
+  "question": "Unreliable electricity and poor roads in Nigeria are examples of:",
+  "options": {
+   "A": "Cultural factors",
+   "B": "Principles of bureaucracy",
+   "C": "Environmental (infrastructure) factors",
+   "D": "Motivators in Herzberg's two-factor theory of work"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course topics, standard texts)",
+  "status": "ok",
+  "explanation": "Infrastructure problems are environmental and institutional factors that raise costs and disrupt scheduling and standardisation."
+ }
+]

@@ -16,12 +16,20 @@ const FOLLOW_UP = ['INS-CM201', 'INS-CM203', 'INS-CM205', 'INS303', 'FIN-CM217',
   'PRM201', 'PRM203', 'PRM205']
 const finalBatch = code => (FOLLOW_UP.includes(code) ? FOLLOW_UP_BATCH : 'final-update-2026-11-28')
 
+// The owner's packs of 29 Nov 2026: the merged banks, and Ready Materials batches 5 and 6.
+const MERGED_BATCH = 'merged-banks-2026-11-29'
+const BATCH_5 = 'ready-materials-batch-5'
+const BATCH_6 = 'ready-materials-batch-6'
+// How many of a copy's questions its revision rewrites: as many as its source's revision does, since a copy published its
+// source's questions exactly.
+const COPY_REVISED = { 'LAG-ACS209': 857, 'LAG-ACS213': 1254, FIN101: 251 }
+
 /** @type {{code: string, contentKey: string, migration: string, newCourse?: boolean, copyOf?: string, catalogueTitle?: string,
  *   batch?: string, replaces?: string, guidePractice?: Record<number, string[]>,
  *   expected: {published: number, kept: number, retired: number, added: number, bank: number}}[]} */
 const IMPORTS = [
   // Batch 1: Business Administration 200 Level, First Semester.
-  { code: 'ACC-CM201', contentKey: 'financial-accounting-1', migration: '20261106100000_official_bank_acc_cm201.sql',
+  { code: 'ACC-CM201', contentKey: 'financial-accounting-1', batch: 'batch-1', migration: '20261106100000_official_bank_acc_cm201.sql',
     expected: { published: 150, kept: 1, retired: 149, added: 502, bank: 503 } },
   { code: 'BUA201', contentKey: 'principles-business-administration', migration: '20261106100100_official_bank_bua201.sql',
     expected: { published: 390, kept: 1, retired: 389, added: 634, bank: 635 } },
@@ -39,33 +47,33 @@ const IMPORTS = [
   { code: 'BUA216', contentKey: 'introduction-financial-management', migration: '20261106110300_official_bank_bua216.sql',
     expected: { published: 111, kept: 0, retired: 111, added: 1099, bank: 1099 } },
   // The 19 courses created for their official bank (owner's list, 7 Nov 2026).
-  { code: 'ECO201', contentKey: 'introduction-microeconomics', migration: '20261106120000_official_bank_eco201.sql', newCourse: true,
+  { code: 'ECO201', contentKey: 'introduction-microeconomics', batch: 'batch-1', migration: '20261106120000_official_bank_eco201.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 820, bank: 820 } },
-  { code: 'LAG-ACS209', contentKey: 'business-statistics-1', migration: '20261106120100_official_bank_lag_acs209.sql', newCourse: true,
+  { code: 'LAG-ACS209', contentKey: 'business-statistics-1', batch: 'batch-1', migration: '20261106120100_official_bank_lag_acs209.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 864, bank: 864 } },
-  { code: 'LAG-ACS213', contentKey: 'mathematics-business', migration: '20261106120200_official_bank_lag_acs213.sql', newCourse: true,
+  { code: 'LAG-ACS213', contentKey: 'mathematics-business', batch: 'batch-1', migration: '20261106120200_official_bank_lag_acs213.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 1262, bank: 1262 } },
-  { code: 'FIN-CM209', contentKey: 'elements-banking', migration: '20261106120300_official_bank_fin_cm209.sql', newCourse: true,
+  { code: 'FIN-CM209', contentKey: 'elements-banking', batch: 'keep-as-is', migration: '20261106120300_official_bank_fin_cm209.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 1445, bank: 1445 } },
   { code: 'AMS101', contentKey: 'principles-management', migration: '20261106120400_official_bank_ams101.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 2204, bank: 2204 } },
-  { code: 'AMS103', contentKey: 'introduction-computer', migration: '20261106120500_official_bank_ams103.sql', newCourse: true,
+  { code: 'AMS103', contentKey: 'introduction-computer', batch: 'batch-1', migration: '20261106120500_official_bank_ams103.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 1273, bank: 1273 } },
-  { code: 'ACC101', contentKey: 'introduction-financial-accounting-1', migration: '20261106120600_official_bank_acc101.sql', newCourse: true,
+  { code: 'ACC101', contentKey: 'introduction-financial-accounting-1', batch: 'batch-1', migration: '20261106120600_official_bank_acc101.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 587, bank: 587 } },
-  { code: 'ECO101', contentKey: 'principles-economics-1', migration: '20261106120700_official_bank_eco101.sql', newCourse: true,
+  { code: 'ECO101', contentKey: 'principles-economics-1', batch: 'batch-1', migration: '20261106120700_official_bank_eco101.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 916, bank: 916 } },
   { code: 'BUA101', contentKey: 'introduction-business-1', migration: '20261106120800_official_bank_bua101.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 389, bank: 389 } },
-  { code: 'FIN101', contentKey: 'introduction-finance', migration: '20261106120900_official_bank_fin101.sql', newCourse: true,
+  { code: 'FIN101', contentKey: 'introduction-finance', batch: 'batch-1', migration: '20261106120900_official_bank_fin101.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 305, bank: 305 } },
-  { code: 'INS101', contentKey: 'introduction-insurance', migration: '20261106121000_official_bank_ins101.sql', newCourse: true,
+  { code: 'INS101', contentKey: 'introduction-insurance', batch: 'batch-1', migration: '20261106121000_official_bank_ins101.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 458, bank: 458 } },
-  { code: 'SOC101', contentKey: 'introduction-sociology-1', migration: '20261106121100_official_bank_soc101.sql', newCourse: true,
+  { code: 'SOC101', contentKey: 'introduction-sociology-1', batch: 'batch-1', migration: '20261106121100_official_bank_soc101.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 523, bank: 523 } },
-  { code: 'ACS101', contentKey: 'introduction-actuarial-science', migration: '20261106121200_official_bank_acs101.sql', newCourse: true,
+  { code: 'ACS101', contentKey: 'introduction-actuarial-science', batch: 'keep-as-is', migration: '20261106121200_official_bank_acs101.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 654, bank: 654 } },
-  { code: 'PUL101', contentKey: 'legal-methods-1', migration: '20261106121300_official_bank_pul101.sql', newCourse: true,
+  { code: 'PUL101', contentKey: 'legal-methods-1', batch: 'keep-as-is', migration: '20261106121300_official_bank_pul101.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 632, bank: 632 } },
   { code: 'LAG-BUA111', contentKey: 'principles-marketing', migration: '20261106121400_official_bank_lag_bua111.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 688, bank: 688 } },
@@ -209,6 +217,83 @@ const IMPORTS = [
   // the catalogue course 20261129102000 added for Insurance 300 level. After the batch's other imports, as it came later.
   { code: 'INS305', contentKey: 'liability-insurance', batch: FOLLOW_UP_BATCH, newCourse: true,
     migration: '20261129112700_official_bank_ins305.sql', expected: { published: 0, kept: 0, retired: 0, added: 140, bank: 140 } },
+  // The merged banks (owner, 29 Nov 2026): for the 13 courses whose larger banks the site kept, her file combines the live
+  // bank with her November set. Each revises its course's first import in place (official-banks.cjs planRevisionV2): every
+  // question on the site keeps its item and question id and its correct answer, under her question, options, explanation
+  // (which no longer names option letters) and topic, which is its guide's; the questions on her hide list are retired
+  // (unpublished, never deleted); her new questions are added. INDEX.csv order. FIN101's bank names four of its topics
+  // other than its guide does, and only the wording differs, so they take the guide's titles; its "Financial Ratio
+  // Analysis" stays a topic of its own (EST, 29 Nov 2026). ECO201 has no guide: its 12 topics are practice topics only.
+  ...[['SOC101', 'introduction-sociology-1', '20261106121100_official_bank_soc101.sql', 523, 503, 20, 34],
+    ['ACC-CM201', 'financial-accounting-1', '20261106100000_official_bank_acc_cm201.sql', 503, 495, 0, 16],
+    ['ACC101', 'introduction-financial-accounting-1', '20261106120600_official_bank_acc101.sql', 587, 531, 16, 40],
+    ['ACS101', 'introduction-actuarial-science', '20261106121200_official_bank_acs101.sql', 654, 653, 0, 35],
+    ['AMS103', 'introduction-computer', '20261106120500_official_bank_ams103.sql', 1273, 1157, 102, 44],
+    ['ECO101', 'principles-economics-1', '20261106120700_official_bank_eco101.sql', 916, 824, 71, 47],
+    ['ECO201', 'introduction-microeconomics', '20261106120000_official_bank_eco201.sql', 820, 766, 46, 85],
+    ['FIN-CM209', 'elements-banking', '20261106120300_official_bank_fin_cm209.sql', 1445, 1238, 205, 34],
+    ['FIN101', 'introduction-finance', '20261106120900_official_bank_fin101.sql', 305, 251, 7, 83],
+    ['LAG-ACS209', 'business-statistics-1', '20261106120100_official_bank_lag_acs209.sql', 864, 857, 4, 39],
+    ['INS101', 'introduction-insurance', '20261106121000_official_bank_ins101.sql', 458, 445, 13, 52],
+    ['LAG-ACS213', 'mathematics-business', '20261106120200_official_bank_lag_acs213.sql', 1262, 1254, 5, 27],
+    ['PUL101', 'legal-methods-1', '20261106121300_official_bank_pul101.sql', 632, 619, 13, 32],
+  ].map(([code, contentKey, revises, published, revised, retired, added], index) => ({ code, contentKey, batch: MERGED_BATCH,
+    merged: true, hide: true, ...(code === 'ECO201' ? {} : { guidePractice: 'by-number' }),
+    migration: `20261129${1131 + index}00_official_bank_${code.toLowerCase().replaceAll('-', '_')}_revision.sql`, revises,
+    expected: { published, kept: published - retired, revised, retired, added, bank: published - retired + added },
+    ...(code === 'FIN101' ? {
+      topics: { 'Analysis of Risk in Financial Decision': 'Analysis of Risk in Financial Decisions',
+        'Foundation to Financial Mathematics': 'Foundation of Financial Mathematics',
+        'Introduction to Financial Market': 'Introduction to Financial Markets', 'Forms of a Business Firm': 'Forms of Business Firm' },
+      // Guide topic 5 (Financial Statement Analysis) also opens the bank's own "Financial Ratio Analysis".
+      guidePractice: { 1: ['Overview of Finance'], 2: ['Objective of a Firm'], 3: ['Analysis of Risk in Financial Decisions'],
+        4: ['Foundation of Financial Mathematics'], 5: ['Financial Statement Analysis', 'Financial Ratio Analysis'],
+        6: ['Introduction to Financial Markets'], 7: ['Forms of Business Firm'] },
+    } : {}) })),
+  // The copies follow their sources (owner, 29 Nov 2026: FIN 101 and FIN-CM101 are the same course): each is its source's
+  // revised bank exactly, with ids of its own, and its study guide notes' buttons follow its source's.
+  ...[['BUA203', 'LAG-ACS209', 'business-statistics', '20261125100000_official_bank_bua203.sql', 864, 4, 39],
+    ['LAG-BUA210', 'LAG-ACS213', 'business-mathematics', '20261125100100_official_bank_lag_bua210.sql', 1262, 5, 27],
+    ['ACS213', 'LAG-ACS213', 'mathematics-business-acs213', '20261129105700_official_bank_acs213.sql', 1262, 5, 27],
+    ['FIN-CM101', 'FIN101', 'introduction-finance-fin-cm101', '20261129104200_official_bank_fin_cm101.sql', 305, 7, 83],
+  ].map(([code, copyOf, contentKey, revises, published, retired, added], index) => ({ code, copyOf, contentKey, revises,
+    migration: `20261129${1144 + index}00_official_bank_${code.toLowerCase().replaceAll('-', '_')}_revision.sql`,
+    expected: { published, kept: published - retired, revised: COPY_REVISED[copyOf], retired, added,
+      bank: published - retired + added } })),
+  // BUA305 Financial Management (Ready Materials batch 6, owner 29 Nov 2026): her new file keeps BUA305-001 to 136 in order
+  // with the same answers, each under one of the new guide's 18 topics, seven with reworded questions (and BUA305-086 with
+  // new options) and 30 with new explanations, exactly as her update list says; BUA305-137 to 201 are new. Its first study
+  // guide follows (study-guides/imports.cjs).
+  { code: 'BUA305', contentKey: 'financial-management', batch: BATCH_6, merged: true,
+    updates: `${BATCH_6}/BUA305/BUA305_UPDATE_THESE_LIVE_QUESTIONS.csv`,
+    // The seven reworded questions (BUA305-086 with new options too), as her update list names them.
+    prompts: ['BUA305-029', 'BUA305-031', 'BUA305-058', 'BUA305-060', 'BUA305-066', 'BUA305-086', 'BUA305-088'],
+    migration: '20261129114800_official_bank_bua305_revision.sql', revises: '20261129103400_official_bank_bua305.sql',
+    expected: { published: 136, kept: 136, revised: 130, retired: 0, added: 65, bank: 201 } },
+  // Ready Materials batches 5 and 6 (owner, 29 Nov 2026), in her INDEX.csv order: new courses with a bank and a guide, each
+  // created by its bank and linked to its catalogue course (the Finance 300 Level courses to 20261129113000's rows), and
+  // BUA323's first bank. FIN-CM313's title is BUA305's, so its address has its code after it.
+  ...[['LAG-ACS317', 'statistics-2', 113, BATCH_5], ['LAG-FIN321', 'research-methods-finance', 172, BATCH_5],
+    ['LAG-FIN341', 'monetary-fiscal-policies', 165, BATCH_5], ['LAG-FIN343', 'econometrics-finance', 168, BATCH_5],
+    ['FIN-CM303', 'principles-finance', 194], ['FIN-CM305', 'financial-systems-nigeria', 177],
+    ['FIN-CM313', 'financial-management-fin-cm313', 168, BATCH_6, 'fin-cm313'], ['FIN-CM315', 'management-financial-institutions', 144],
+    ['FIN-CM317', 'entrepreneurship-finance', 127], ['BUA303', 'management-theory', 143],
+    ['BUA310', 'production-operation-management', 104], ['BUA319', 'e-commerce', 117], ['BUA321', 'business-start-up', 115],
+    ['BUA323', 'supply-chain-management', 150], ['ACS-CM201', 'differential-calculus-actuarial-science', 168],
+    ['ACS-CM203', 'mathematical-statistics-actuarial-science', 164], ['ACS-CM205', 'introductory-actuarial-finance', 161],
+    ['INS307', 'motor-insurance', 144],
+  ].map(([code, contentKey, bank, batch = BATCH_6, slugSuffix], index) => ({ code, contentKey, batch, newCourse: true,
+    ...(slugSuffix ? { slugSuffix } : {}),
+    migration: `20261129${1200 + index}00_official_bank_${code.toLowerCase().replaceAll('-', '_')}.sql`,
+    expected: { published: 0, kept: 0, retired: 0, added: bank, bank } })),
+  // FIN313 and ACS317 on the Insurance 300 Level list (owner, 29 Nov 2026) are FIN-CM313 and LAG-ACS317 under other codes:
+  // each a copy on a course its migration creates, linking the catalogue course 20261129102000 added, as ACS213 is.
+  { code: 'FIN313', catalogueTitle: 'Financial Management', copyOf: 'FIN-CM313', newCourse: true, slugSuffix: 'fin313',
+    contentKey: 'financial-management-fin313', migration: '20261129121800_official_bank_fin313.sql',
+    expected: { published: 0, kept: 0, retired: 0, added: 168, bank: 168 } },
+  { code: 'ACS317', catalogueTitle: 'Business Statistics II', copyOf: 'LAG-ACS317', newCourse: true,
+    contentKey: 'business-statistics-2', migration: '20261129121900_official_bank_acs317.sql',
+    expected: { published: 0, kept: 0, retired: 0, added: 113, bank: 113 } },
 ]
 
 module.exports = { IMPORTS }

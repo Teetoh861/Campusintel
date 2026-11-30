@@ -1,4 +1,4 @@
-// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 55, 527 topics) parses, and the parse
+// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 73, 773 topics) parses, and the parse
 // loses nothing: written back out, it equals the source line for line. HTML, links and images are refused.
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
@@ -12,8 +12,8 @@ const courses = fs.readdirSync(SOURCE).sort()
 const topicFiles = code => fs.readdirSync(path.join(SOURCE, code)).filter(name => /^T[1-9]\d*\.md$/.test(name))
   .sort((a, b) => Number(a.slice(1, -3)) - Number(b.slice(1, -3)))
 
-test('all 55 guides and their 527 topics parse, and each written back equals its source', () => {
-  assert.equal(courses.length, 55)
+test('all 73 guides and their 773 topics parse, and each written back equals its source', () => {
+  assert.equal(courses.length, 73)
   let topics = 0, lessons = 0
   for (const code of courses) {
     const coverSource = fs.readFileSync(path.join(SOURCE, code, 'T0.md'), 'utf8')
@@ -29,8 +29,9 @@ test('all 55 guides and their 527 topics parse, and each written back equals its
       lessons += topic.lessons.length
     })
   }
-  assert.equal(topics, 527)
-  assert.equal(lessons, 2583, '1,000 and Ready Materials batch 2\'s 316, then batch 3\'s 1,206, the updated guides\' one more and INS305\'s 60')
+  assert.equal(topics, 773)
+  assert.equal(lessons, 3776, '1,000 and Ready Materials batch 2\'s 316, then batch 3\'s 1,206, the updated guides\' one more and INS305\'s 60; '
+    + 'then batches 5 and 6\'s 1,212, BUA 323\'s new guide in place of its first guide\'s 19')
 })
 
 test('the parse keeps the guide structure: lessons, folded detail, tables, nested lists, the theory question', () => {
@@ -256,4 +257,33 @@ test('the old and new law section of a home page is read, kept out of the overvi
   assert.deepEqual(normalizedWritten(coverToMarkdown(cover)), normalizedSource(source))
   assert.equal('lawChanges' in parseCover(fs.readFileSync(path.join(SOURCE, 'GST111', 'T0.md'), 'utf8'), 't'), false)
   assert.throws(() => parseCover(source.replace('## Old law and new law at a glance', '## Something else'), 't'), /four sections/)
+})
+
+test('a starred symbol (β*, A*, L*) is text inside bold, and an italic phrase ending in a capital is still italic', () => {
+  // LAG-FIN 343 lesson 6.3 and FIN-CM 317 lesson 6.4 (29 Nov 2026) write the star without the backslash other guides use.
+  assert.deepEqual(parseInline('**t = (b − β*) ÷ SE(b)**, where β* is the value', 't'),
+    [{ text: 't = (b − β*) ÷ SE(b)', bold: true }, { text: ', where β* is the value' }])
+  assert.deepEqual(parseInline('**AFN = (A* ÷ S₀) × ΔS − (L* ÷ S₀) × ΔS**, where:', 't'),
+    [{ text: 'AFN = (A* ÷ S₀) × ΔS − (L* ÷ S₀) × ΔS', bold: true }, { text: ', where:' }])
+  assert.deepEqual(parseInline('so A*/S₀ = 0.8', 't'), [{ text: 'so A*/S₀ = 0.8' }])
+  // Italic titles that end in a capital keep their emphasis: GST 111, TAX-CM 211 and BUA 303 have them.
+  assert.deepEqual(parseInline('*The State v A* ("versus")', 't'), [{ text: 'The State v A', italic: true }, { text: ' ("versus")' }])
+  assert.deepEqual(parseInline('(*Theory Z*, **1981**)', 't'),
+    [{ text: '(' }, { text: 'Theory Z', italic: true }, { text: ', ' }, { text: '1981', bold: true }, { text: ')' }])
+  assert.deepEqual(parseInline('*Organisation A in collaboration with Organisation B* = a pair', 't'),
+    [{ text: 'Organisation A in collaboration with Organisation B', italic: true }, { text: ' = a pair' }])
+  // A bold capital is still bold, and a lone pair still stops the build.
+  assert.deepEqual(parseInline('**A** and *a*', 't'), [{ text: 'A', bold: true }, { text: ' and ' }, { text: 'a', italic: true }])
+  assert.throws(() => parseInline('**t = (b − β*) ÷ SE(b)', 't'), /unbalanced bold|left open/)
+})
+
+test('"**Must know.**" with a note is read as "**Must know**" with the note as its first line', () => {
+  // LAG-FIN 343 (29 Nov 2026): "**Must know.** With deviations from means (...):" opens lesson 7.2.
+  const topic = fs.readFileSync(path.join(SOURCE, 'GST111', 'T1.md'), 'utf8')
+  const noted = topic.replace('**Must know**', '**Must know.** With deviations from means:')
+  const parsed = parseTopic(noted, 't')
+  assert.deepEqual(parsed.lessons[0].mustKnow[0], { type: 'paragraph', text: [{ text: 'With deviations from means:' }] })
+  assert.deepEqual(parsed.lessons[0].mustKnow.slice(1), parseTopic(topic, 't').lessons[0].mustKnow)
+  assert.deepEqual(normalizedWritten(topicToMarkdown(parsed)), normalizedSource(noted))
+  assert.throws(() => parseTopic(topic.replace('**Must know**', 'Must know.'), 't'), /starts with "Must know"/)
 })

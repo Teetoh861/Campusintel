@@ -1,0 +1,2522 @@
+[
+ {
+  "id": "LAG-FIN343-001",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "The word \"econometrics\" is formed from two Greek words that mean:",
+  "options": {
+   "A": "Market and model",
+   "B": "Money and mathematics",
+   "C": "Economy and statistics",
+   "D": "Economy and measure"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Econometrics comes from oikonomia (economy) and metron (measure): it is the measurement of economic relationships."
+ },
+ {
+  "id": "LAG-FIN343-002",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "Econometrics is best described as the integration of:",
+  "options": {
+   "A": "Statistics, accounting and computer programming",
+   "B": "Economic theory, mathematics and statistics",
+   "C": "Accounting, finance and commercial law",
+   "D": "Economic theory and accounting only"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Econometrics unifies economic theory, mathematical economics and statistics to give numerical values to the parameters of economic relationships and to verify economic theories. None of the three alone is enough."
+ },
+ {
+  "id": "LAG-FIN343-003",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "What mainly distinguishes an econometric model from a model of mathematical economics?",
+  "options": {
+   "A": "It must be written in logarithmic form",
+   "B": "It must always use several explanatory variables at once",
+   "C": "It includes a random (stochastic) disturbance term",
+   "D": "It contains no parameters that need estimating"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Mathematical economics writes exact (deterministic) relationships. Econometrics adds a random variable u to capture omitted factors, measurement errors and erratic behaviour, so the relationship holds only on average."
+ },
+ {
+  "id": "LAG-FIN343-004",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "Which of the following is NOT a reason for including a disturbance term in a regression model?",
+  "options": {
+   "A": "Some determinants of the dependent variable are left out",
+   "B": "The dependent variable may be measured with error",
+   "C": "Random outside influences cannot be modelled",
+   "D": "To make the fitted line pass through every data point"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The disturbance term exists precisely because the model cannot fit every point: it captures omitted determinants, measurement errors in Y and random influences. It does not make the line pass through every point."
+ },
+ {
+  "id": "LAG-FIN343-005",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "In the model Y = a + bX + e, the coefficient b represents:",
+  "options": {
+   "A": "The average value of X over the sample",
+   "B": "The change in Y for a one-unit change in X",
+   "C": "The part of Y that X does not explain at all",
+   "D": "The value of Y when X is equal to zero"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "b is the slope: the change in Y associated with a one-unit change in X; its sign shows the direction of the effect. The value of Y at X = 0 is the intercept a, and the unexplained part is e."
+ },
+ {
+  "id": "LAG-FIN343-006",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "In the model Y = a + bX + e, the term e:",
+  "options": {
+   "A": "Captures omitted factors, measurement error and random shocks",
+   "B": "Is the variable used to explain the changes in Y",
+   "C": "Measures the change in Y for each one-unit change in X, ceteris paribus",
+   "D": "Gives the value of Y when the explanatory variable is zero"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "e is the error (stochastic) term. It represents everything that affects Y but is not in the model, making the model realistic. The slope is b, the intercept a, and the explanatory variable X."
+ },
+ {
+  "id": "LAG-FIN343-007",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "The three main goals of econometrics are:",
+  "options": {
+   "A": "Analysis, policy-making and forecasting",
+   "B": "Specification, estimation and evaluation",
+   "C": "Collection, tabulation and presentation",
+   "D": "Description, classification and segmentation"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Econometrics aims at analysis (testing economic theory), policy-making (numerical estimates for decisions) and forecasting future values. Specification, estimation and evaluation are stages of research, not goals."
+ },
+ {
+  "id": "LAG-FIN343-008",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "The branch of econometrics concerned with developing appropriate methods for measuring economic relationships is:",
+  "options": {
+   "A": "Descriptive statistics",
+   "B": "Theoretical econometrics",
+   "C": "Mathematical economics",
+   "D": "Applied econometrics"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Theoretical econometrics develops the methods. Applied econometrics uses them in specific fields such as demand, investment or finance."
+ },
+ {
+  "id": "LAG-FIN343-009",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "Data on the inflation rates of five West African countries, all collected for the year 2024, are:",
+  "options": {
+   "A": "Experimental data",
+   "B": "Cross-section data",
+   "C": "Time series data",
+   "D": "Panel data"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cross-section data are observations on several units at the same point in time (subscript i). Time series follow one unit over time; panel data combine both."
+ },
+ {
+  "id": "LAG-FIN343-010",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "The consumer price index of seven countries, recorded for each year from 2000 to 2024, is an example of:",
+  "options": {
+   "A": "Pure time series data",
+   "B": "Pure cross-section data",
+   "C": "Qualitative data only",
+   "D": "Pooled or panel data"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The same seven countries observed over many years combine cross-section and time series dimensions, so the data are pooled (panel or longitudinal) data, with subscript it."
+ },
+ {
+  "id": "LAG-FIN343-011",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "Single-equation econometric techniques are those that are applied to:",
+  "options": {
+   "A": "All equations of a model at once",
+   "B": "Only models with no error term",
+   "C": "Only cross-section data sets",
+   "D": "One relationship at a time"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Single-equation techniques (such as OLS) estimate one relationship at a time; simultaneous-equation techniques are applied to all the relationships of a model together."
+ },
+ {
+  "id": "LAG-FIN343-012",
+  "topic": "1. Definition and Scope of Econometrics",
+  "question": "Which statement about the error term u and the residual e (or û) is correct?",
+  "options": {
+   "A": "u is computed from the sample; e is the unobservable population error",
+   "B": "e is the slope coefficient of the sample line",
+   "C": "u is unobservable; e is computed as actual minus fitted Y",
+   "D": "u and e are always equal in every sample"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The population error u cannot be observed. The residual is its sample counterpart, e = Y − Ŷ, computed after fitting the line."
+ },
+ {
+  "id": "LAG-FIN343-013",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "In econometric research, the specification of the model (Stage A) is also known as:",
+  "options": {
+   "A": "Evaluation of the forecasting power",
+   "B": "Testing of the maintained hypothesis",
+   "C": "Evaluation of the estimated parameters of the model",
+   "D": "Formulation of the maintained hypothesis"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Specification is the formulation of the maintained hypothesis: choosing variables, a priori expectations and mathematical form. Estimation (Stage B) is the testing of that hypothesis."
+ },
+ {
+  "id": "LAG-FIN343-014",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "Which stages of econometric research are regarded as the most important, requiring the skills of an economist?",
+  "options": {
+   "A": "Stages A and C",
+   "B": "Stages B and D",
+   "C": "Stages A and B",
+   "D": "Stages C and D"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Specification (Stage A) and evaluation of estimates (Stage C) need knowledge of economic theory and of how the economy works. Estimation (Stage B) and evaluation of forecasting power (Stage D) are technical."
+ },
+ {
+  "id": "LAG-FIN343-015",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "Which of the following is NOT part of the specification stage?",
+  "options": {
+   "A": "Stating a priori expectations about signs and sizes",
+   "B": "Choosing the dependent and explanatory variables",
+   "C": "Gathering statistical observations on the variables",
+   "D": "Choosing the mathematical form of the model"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Gathering data belongs to Stage B (estimation). Specification covers the variables, the a priori expectations and the mathematical form."
+ },
+ {
+  "id": "LAG-FIN343-016",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "Which of these takes place in Stage B (estimation of the model)?",
+  "options": {
+   "A": "Stating the expected signs of the parameters",
+   "B": "Deciding whether the model is linear or non-linear",
+   "C": "Examining the identification condition of the function",
+   "D": "Comparing forecasts with actual values outside the sample"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Stage B includes gathering data, examining identification, aggregation and multicollinearity, and choosing the technique. Expected signs and functional form are Stage A; out-of-sample forecasting is Stage D."
+ },
+ {
+  "id": "LAG-FIN343-017",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "Criteria set by economic theory, which refer to the sign and size of the estimated parameters, are called:",
+  "options": {
+   "A": "Econometric (second-order) criteria",
+   "B": "Economic a priori criteria",
+   "C": "Statistical (first-order) criteria",
+   "D": "Forecasting criteria"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Economic a priori criteria come from theory, e.g. a negative price coefficient in a demand function or an MPC between 0 and 1."
+ },
+ {
+  "id": "LAG-FIN343-018",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "The Durbin-Watson test for autocorrelation is an example of which evaluation criterion?",
+  "options": {
+   "A": "Economic a priori criteria",
+   "B": "Statistical criteria (first-order tests)",
+   "C": "Econometric (second-order) criteria",
+   "D": "Forecasting power criteria"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Econometric criteria test whether the assumptions of the method hold, so they act as tests of the statistical tests. The Durbin-Watson test checks the no-autocorrelation assumption."
+ },
+ {
+  "id": "LAG-FIN343-019",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "The coefficient of determination (R²) and the standard errors of the estimates belong to which group of criteria?",
+  "options": {
+   "A": "Econometric criteria (second-order tests)",
+   "B": "Identification criteria",
+   "C": "Statistical criteria (first-order tests)",
+   "D": "Economic a priori criteria"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "R² and standard errors judge the statistical reliability of the estimates; they are statistical (first-order) criteria set by statistical theory."
+ },
+ {
+  "id": "LAG-FIN343-020",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "For the consumption function C = b₀ + b₁Y + u, the economic a priori expectations are:",
+  "options": {
+   "A": "b₀ > 0 and b₁ < 0",
+   "B": "b₀ > 0 and 0 < b₁ < 1",
+   "C": "b₀ < 0 and b₁ > 1",
+   "D": "b₀ = 0 and b₁ = 1"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "b₁ is the marginal propensity to consume, expected between 0 and 1; b₀ is expected positive because people consume something even at zero income (from savings or borrowing)."
+ },
+ {
+  "id": "LAG-FIN343-021",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "An estimated demand function is Q = 100 + 5Y − 30P. If Y = 1,000 and P = 5, the forecast quantity demanded is:",
+  "options": {
+   "A": "4,850 tons",
+   "B": "5,100 tons",
+   "C": "4,950 tons",
+   "D": "5,250 tons"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Q = 100 + 5(1,000) − 30(5) = 100 + 5,000 − 150 = 4,950 tons. The price term is subtracted, and the constant 100 must be included."
+ },
+ {
+  "id": "LAG-FIN343-022",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "Which of the following is NOT a desirable property of an econometric model?",
+  "options": {
+   "A": "Accuracy of the estimates of the parameters",
+   "B": "The largest possible number of equations",
+   "C": "Forecasting ability",
+   "D": "Theoretical plausibility"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A good model is plausible, explains the data, gives accurate estimates, forecasts well and is simple. Simplicity means as few equations as possible, other things equal."
+ },
+ {
+  "id": "LAG-FIN343-023",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "In the investment function Iₜ = b₀ + b₁Πₜ + b₂Rₜ + … + uₜ, where Π is profits and R the long-term interest rate, the expected signs of b₁ and b₂ are:",
+  "options": {
+   "A": "Both negative",
+   "B": "b₁ positive and b₂ negative",
+   "C": "Both positive",
+   "D": "b₁ negative and b₂ positive"
+  },
+  "answer": "B",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "Higher profits provide funds and incentive to invest (positive); a higher interest rate raises the cost of borrowing for investment (negative)."
+ },
+ {
+  "id": "LAG-FIN343-024",
+  "topic": "2. Methodology of Econometric Research",
+  "question": "In the practical steps of an econometric study, the review of literature mainly helps the researcher to:",
+  "options": {
+   "A": "Check whether the residuals are autocorrelated",
+   "B": "Find variables, expected signs and methods used in past studies",
+   "C": "Compute the numerical values of the unknown parameters of the model",
+   "D": "Collect the raw data directly from the respondents in the field"
+  },
+  "answer": "B",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "Theory and earlier studies suggest which variables to include, what signs to expect and which methods suit the problem. Data collection, estimation and residual tests are later steps."
+ },
+ {
+  "id": "LAG-FIN343-025",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "Which of the following is another name for the dependent variable in a regression?",
+  "options": {
+   "A": "Regressor",
+   "B": "Covariate",
+   "C": "Regressand",
+   "D": "Stimulus"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The dependent (explained) variable is also called the regressand, response or effect variable. Regressor, covariate and stimulus are names for the explanatory variable."
+ },
+ {
+  "id": "LAG-FIN343-026",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "In regression analysis, unlike correlation analysis:",
+  "options": {
+   "A": "A high coefficient proves cause and effect",
+   "B": "Both variables are treated in a symmetrical way",
+   "C": "The only aim is to measure strength of association",
+   "D": "Y is random while X is fixed in repeated samples"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Regression treats Y as stochastic and the X values as fixed, to estimate the functional relationship and predict Y. Correlation treats the variables symmetrically and only measures the degree of linear association; neither proves causation."
+ },
+ {
+  "id": "LAG-FIN343-027",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "Which statement about regression and causation is correct?",
+  "options": {
+   "A": "A significant slope proves that X causes Y",
+   "B": "Regression may be used only when causation runs in both directions",
+   "C": "A statistical relationship cannot by itself establish causation",
+   "D": "A high R² proves that the model is causal"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "However strong a statistical relationship, the idea of causation must come from theory or outside knowledge; regression alone cannot prove it."
+ },
+ {
+  "id": "LAG-FIN343-028",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "The sample regression function (SRF) is:",
+  "options": {
+   "A": "Y = α + βX + u, the true data-generating relationship",
+   "B": "The relationship with the true values of α and β",
+   "C": "A relationship that contains no residual term",
+   "D": "Ŷ = a + bX, estimated from the sample data"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The SRF uses estimates a and b from a sample to infer the population regression function Y = α + βX + u, whose parameters are unknown. Actual Y = fitted Ŷ + residual."
+ },
+ {
+  "id": "LAG-FIN343-029",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "The model Y = α + β(1/X) + u is:",
+  "options": {
+   "A": "Linear in variables but not in parameters",
+   "B": "Linear in neither",
+   "C": "Linear in parameters but not in variables",
+   "D": "Intrinsically non-linear"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The parameters α and β enter with power one, so the model is linear in parameters and can be estimated by OLS after substituting Z = 1/X. It is not linear in the variable X."
+ },
+ {
+  "id": "LAG-FIN343-030",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "In the double-log model ln Y = α + β ln X + u, the coefficient β measures:",
+  "options": {
+   "A": "The value of Y when X equals one",
+   "B": "The absolute change in Y per unit of X",
+   "C": "The elasticity of Y with respect to X",
+   "D": "The correlation coefficient between Y and X"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In a log-log model the slope is an elasticity: the percentage change in Y for a 1% change in X."
+ },
+ {
+  "id": "LAG-FIN343-031",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "For n = 7 pairs, ΣX = 392, ΣY = 328, ΣX² = 22,112, ΣY² = 15,792 and ΣXY = 18,568. Pearson's correlation coefficient r is about:",
+  "options": {
+   "A": "0.769",
+   "B": "0.591",
+   "C": "0.473",
+   "D": "0.906"
+  },
+  "answer": "A",
+  "source": "FIN 343 lecture notes (worked example)",
+  "status": "ok",
+  "explanation": "r = [nΣXY − ΣXΣY] ÷ √{[nΣX² − (ΣX)²][nΣY² − (ΣY)²]} = (129,976 − 128,576) ÷ √(1,120 × 2,960) = 1,400 ÷ 1,820.77 = 0.769. Squaring it (0.591) gives r², not r."
+ },
+ {
+  "id": "LAG-FIN343-032",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "In a rank correlation exercise with n = 8 pairs, ΣD² = 4. Spearman's rank correlation coefficient is:",
+  "options": {
+   "A": "0.992",
+   "B": "0.875",
+   "C": "0.952",
+   "D": "0.571"
+  },
+  "answer": "C",
+  "source": "FIN 343 lecture notes (worked example)",
+  "status": "ok",
+  "explanation": "R = 1 − 6ΣD² ÷ [n(n² − 1)] = 1 − 24 ÷ (8 × 63) = 1 − 24/504 = 0.952: a very high positive correlation."
+ },
+ {
+  "id": "LAG-FIN343-033",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "When computing Spearman's rank correlation, the third and fourth largest values of a variable are equal. Each is given the rank:",
+  "options": {
+   "A": "3.5",
+   "B": "4",
+   "C": "3",
+   "D": "7"
+  },
+  "answer": "A",
+  "source": "FIN 343 lecture notes (worked example)",
+  "status": "ok",
+  "explanation": "Tied values receive the average of the ranks they jointly occupy: (3 + 4) ÷ 2 = 3.5."
+ },
+ {
+  "id": "LAG-FIN343-034",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "A Pearson correlation coefficient of r = 0 between two variables means that:",
+  "options": {
+   "A": "The regression slope must be positive",
+   "B": "There is no relationship of any kind between them",
+   "C": "There is no linear relationship between them",
+   "D": "They are perfectly negatively related"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "r measures only linear association. r = 0 rules out a linear relationship, but a strong curved relationship may still exist."
+ },
+ {
+  "id": "LAG-FIN343-035",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "A disadvantage of the scatter diagram as a method of studying correlation is that it:",
+  "options": {
+   "A": "Is unduly affected by extreme items",
+   "B": "Does not give the precise degree of correlation",
+   "C": "Is very difficult to draw and to interpret",
+   "D": "Cannot show the direction of the relationship at all"
+  },
+  "answer": "B",
+  "source": "FIN 343 lecture notes (worked example)",
+  "status": "ok",
+  "explanation": "A scatter diagram is easy to draw and interpret and is not unduly affected by extreme items, but it gives no precise numerical measure and is not amenable to further mathematical treatment."
+ },
+ {
+  "id": "LAG-FIN343-036",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "Studying the relationship between two variables while holding the effect of other influencing variables constant is called:",
+  "options": {
+   "A": "Non-linear correlation",
+   "B": "Multiple correlation",
+   "C": "Partial correlation",
+   "D": "Simple correlation"
+  },
+  "answer": "C",
+  "source": "FIN 343 lecture notes (worked example)",
+  "status": "ok",
+  "explanation": "In partial correlation more than two variables are recognised, but only two are considered, with the others kept constant. Simple correlation studies two variables; multiple correlation studies three or more together."
+ },
+ {
+  "id": "LAG-FIN343-037",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "The ordinary least squares (OLS) method chooses the intercept and slope so as to minimise:",
+  "options": {
+   "A": "The sum of the squared residuals",
+   "B": "The sum of the residuals",
+   "C": "The sum of the absolute values of X",
+   "D": "The correlation between X and Y"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "OLS minimises Σe² = Σ(Y − a − bX)². The plain sum of residuals is always zero for an OLS line with an intercept, so it cannot be the criterion."
+ },
+ {
+  "id": "LAG-FIN343-038",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "The two normal equations of the simple OLS regression Y = a + bX are:",
+  "options": {
+   "A": "ΣY = na + bΣX and ΣXY = aΣX + bΣX²",
+   "B": "ΣY = a + bΣX and ΣXY = aΣX² + bΣX",
+   "C": "ΣX = na + bΣY and ΣXY = aΣY + bΣY²",
+   "D": "ΣY = nb + aΣX and ΣXY = bΣX + aΣX²"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Differentiating Σ(Y − a − bX)² with respect to a and b and setting to zero gives ΣY = na + bΣX and ΣXY = aΣX + bΣX². ΣX = na + bΣY and ΣXY = aΣY + bΣY² are the normal equations for the regression of X on Y."
+ },
+ {
+  "id": "LAG-FIN343-039",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "For X: 2, 4, 5, 7, 8 and Y: 2, 3, 2, 6, 4 (ΣX = 26, ΣY = 17, ΣX² = 158, ΣXY = 100), the OLS slope b is:",
+  "options": {
+   "A": "1.0357",
+   "B": "0.7544",
+   "C": "0.5088",
+   "D": "0.0759"
+  },
+  "answer": "C",
+  "source": "FIN 343 lecture notes (worked example)",
+  "status": "ok",
+  "explanation": "b = [nΣXY − ΣXΣY] ÷ [nΣX² − (ΣX)²] = (500 − 442) ÷ (790 − 676) = 58 ÷ 114 = 0.5088."
+ },
+ {
+  "id": "LAG-FIN343-040",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "Using the same data (X̄ = 5.2, Ȳ = 3.4, b = 0.5088), the OLS intercept a is:",
+  "options": {
+   "A": "6.0456",
+   "B": "3.4702",
+   "C": "0.7544",
+   "D": "2.6456"
+  },
+  "answer": "C",
+  "source": "FIN 343 lecture notes (worked example)",
+  "status": "ok",
+  "explanation": "a = Ȳ − bX̄ = 3.4 − 0.5088 × 5.2 = 0.7544. Swapping the two means (5.2 − 0.5088 × 3.4) is a common slip."
+ },
+ {
+  "id": "LAG-FIN343-041",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "Given the time series Y: 22, 28, 25, 20, 25 and X: 15, 20, 18, 30, 10 (ΣX = 93, ΣY = 120, ΣX² = 1,949, ΣXY = 2,190), the slope of Y = a + bX is:",
+  "options": {
+   "A": "27.5639",
+   "B": "−1.1053",
+   "C": "0.1916",
+   "D": "−0.1916"
+  },
+  "answer": "D",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "b = (5 × 2,190 − 93 × 120) ÷ (5 × 1,949 − 93²) = (10,950 − 11,160) ÷ (9,745 − 8,649) = −210 ÷ 1,096 = -0.1916."
+ },
+ {
+  "id": "LAG-FIN343-042",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "For the same data (Ȳ = 24, X̄ = 18.6, b = −0.1916), the intercept a is about:",
+  "options": {
+   "A": "24.00",
+   "B": "27.56",
+   "C": "18.60",
+   "D": "20.44"
+  },
+  "answer": "B",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "a = Ȳ − bX̄ = 24 − (−0.1916)(18.6) = 24 + 3.564 = 27.56. Because b is negative, subtracting bX̄ adds to Ȳ."
+ },
+ {
+  "id": "LAG-FIN343-043",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "Which of the following is a property of the OLS fitted line (with an intercept)?",
+  "options": {
+   "A": "The slope always equals the correlation r",
+   "B": "The residuals are all positive",
+   "C": "The line passes through the origin",
+   "D": "The residuals sum to zero"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "OLS residuals sum to zero (Σe = 0), the line passes through the means (X̄, Ȳ), and the residuals are uncorrelated with X. It need not pass through the origin."
+ },
+ {
+  "id": "LAG-FIN343-044",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "In a simple regression, TSS = 11.2 and RSS = 5.298. The coefficient of determination R² is:",
+  "options": {
+   "A": "1.114",
+   "B": "0.473",
+   "C": "0.527",
+   "D": "0.263"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "R² = 1 − RSS/TSS = 1 − 5.298/11.2 = 0.527: about 53% of the variation in Y is explained by X. RSS/TSS (0.473) is the unexplained share."
+ },
+ {
+  "id": "LAG-FIN343-045",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "A simple regression on n = 5 observations has RSS = 5.298. The unbiased estimate of the error variance s² is:",
+  "options": {
+   "A": "1.060",
+   "B": "1.325",
+   "C": "2.649",
+   "D": "1.766"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "s² = RSS ÷ (n − 2) = 5.298 ÷ 3 = 1.766. Two degrees of freedom are lost because two parameters (a and b) are estimated; dividing by n gives a biased estimate."
+ },
+ {
+  "id": "LAG-FIN343-046",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "If s² = 1.766 and Σ(X − X̄)² = 22.8, the standard error of the slope SE(b) is about:",
+  "options": {
+   "A": "1.329",
+   "B": "0.278",
+   "C": "0.0583",
+   "D": "0.077"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "SE(b) = √[s² ÷ Σ(X − X̄)²] = √(1.766 ÷ 22.8) = √0.0775 = 0.278."
+ },
+ {
+  "id": "LAG-FIN343-047",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "Other things equal, the standard error of the OLS slope is smaller when:",
+  "options": {
+   "A": "The X values are more spread out around their mean",
+   "B": "The residual variance s² is larger",
+   "C": "The sample size is smaller",
+   "D": "The X values are all equal to one another in the sample"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "SE(b) = s/√Σ(X − X̄)². A larger spread of X (bigger Σx²), a smaller s² and a larger sample all reduce it. If all X values were equal, Σx² = 0 and b could not be computed at all."
+ },
+ {
+  "id": "LAG-FIN343-048",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "A fund's excess return is regressed on the market's excess return, giving ŷ = −1.74 + 1.64x. If the market is expected to beat the risk-free rate by 20%, the expected excess return on the fund is:",
+  "options": {
+   "A": "32.80%",
+   "B": "18.26%",
+   "C": "31.06%",
+   "D": "34.54%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ŷ = −1.74 + 1.64 × 20 = −1.74 + 32.80 = 31.06%. The slope 1.64 is the fund's beta."
+ },
+ {
+  "id": "LAG-FIN343-049",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "The OLS assumption of homoscedasticity states that:",
+  "options": {
+   "A": "The error variance is constant for all values of X",
+   "B": "The regressors are not perfectly collinear",
+   "C": "The errors of different periods are uncorrelated",
+   "D": "The errors are uncorrelated with the explanatory variables"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Homoscedasticity means E(uᵢ²) = σ² for all observations: constant variance. Uncorrelated errors over time is no autocorrelation; errors uncorrelated with X is exogeneity."
+ },
+ {
+  "id": "LAG-FIN343-050",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "The assumption E(uᵢuⱼ) = 0 for i ≠ j means that:",
+  "options": {
+   "A": "The mean of the error term is zero",
+   "B": "The error variance is constant",
+   "C": "The error term is normally distributed",
+   "D": "Successive error terms are not autocorrelated"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "E(uᵢuⱼ) = 0 states serial independence: errors of different observations are not correlated, i.e. no autocorrelation."
+ },
+ {
+  "id": "LAG-FIN343-051",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "The assumption E(uᵢXᵢ) = 0 means that:",
+  "options": {
+   "A": "The model has been correctly aggregated",
+   "B": "The error term has a constant variance",
+   "C": "The explanatory variable is truly exogenous",
+   "D": "The explanatory variables are not collinear"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "E(uᵢXᵢ) = 0 says the errors are independent of the explanatory variables, so X is truly exogenous. Its violation leads to simultaneous equation bias."
+ },
+ {
+  "id": "LAG-FIN343-052",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "In the acronym BLUE, \"Best\" means that the OLS estimator:",
+  "options": {
+   "A": "Gives the largest t-ratios of any estimator",
+   "B": "Is unbiased in every single sample",
+   "C": "Has the highest possible R² of any estimator, linear or not",
+   "D": "Has minimum variance among linear unbiased estimators"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Best means most efficient: the smallest variance in the class of linear unbiased estimators, as proved by the Gauss-Markov theorem."
+ },
+ {
+  "id": "LAG-FIN343-053",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "An estimator b of β is unbiased if:",
+  "options": {
+   "A": "b = β in every sample",
+   "B": "Var(b) = 0",
+   "C": "E(b) = β",
+   "D": "E(b) = 0"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Unbiasedness means that on average (over repeated samples) the estimate equals the true value: E(b) = β. It does not mean b equals β in each sample."
+ },
+ {
+  "id": "LAG-FIN343-054",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "An estimator is consistent if:",
+  "options": {
+   "A": "It has the smallest variance of all estimators in every small sample",
+   "B": "Its expected value is zero",
+   "C": "It is a linear function of the X values only",
+   "D": "Its estimates converge to the true value as the sample size grows"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Consistency means the estimates converge to the true parameter as n tends to infinity. It needs E(xu) = 0 and a finite error variance."
+ },
+ {
+  "id": "LAG-FIN343-055",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "Which assumption is NOT required for the OLS estimators to be BLUE under the Gauss-Markov theorem?",
+  "options": {
+   "A": "Constant variance of the errors",
+   "B": "Zero mean of the error term",
+   "C": "No autocorrelation between errors",
+   "D": "Normality of the error term"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Gauss-Markov needs zero mean, constant variance, no autocorrelation and errors uncorrelated with X. Normality is needed only for inference (t, F, confidence intervals)."
+ },
+ {
+  "id": "LAG-FIN343-056",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "The assumption that the error term is normally distributed is needed mainly in order to:",
+  "options": {
+   "A": "Carry out t-tests, F-tests and confidence intervals",
+   "B": "Guarantee that the OLS estimators are unbiased and linear",
+   "C": "Ensure that the model is identified",
+   "D": "Make the OLS estimators linear in Y"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Normality lets us make inferences about the population parameters from the sample estimates. Unbiasedness and linearity do not depend on it."
+ },
+ {
+  "id": "LAG-FIN343-057",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "Which of the following is NOT one of the assumptions underlying the use of OLS?",
+  "options": {
+   "A": "The model is appropriately identified for estimation",
+   "B": "There are no measurement errors",
+   "C": "The explanatory variables are perfectly collinear",
+   "D": "Aggregation of macro-variables is correctly done"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "OLS assumes there is NO substantial (and no perfect) multicollinearity among the explanatory variables. The other three are among the eleven assumptions."
+ },
+ {
+  "id": "LAG-FIN343-058",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "Why does the textbook list of CLRM assumptions require variability in the X values?",
+  "options": {
+   "A": "Because variability in X guarantees normal errors",
+   "B": "Because equal X values cause autocorrelation",
+   "C": "If all X values were equal, Σ(X − X̄)² = 0 and b is undefined",
+   "D": "Because identical X values would make the error terms heteroscedastic"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "b = Σxy ÷ Σx². If every X were the same, Σx² would be zero and the slope would be undefined."
+ },
+ {
+  "id": "LAG-FIN343-059",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "Which statement about unbiasedness and consistency is correct?",
+  "options": {
+   "A": "A consistent estimator is always unbiased in small samples",
+   "B": "An estimator can be biased in small samples yet consistent",
+   "C": "An unbiased estimator is always consistent as well",
+   "D": "An inconsistent estimator is always unbiased in small samples"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Consistency is a large-sample property: the estimate converges to the true value as n grows, so a small-sample bias can vanish. The two properties are different and neither implies the other. Under simultaneity OLS is both biased and inconsistent."
+ },
+ {
+  "id": "LAG-FIN343-060",
+  "topic": "5. The Classical Linear Regression Model and Its Assumptions",
+  "question": "If the errors are heteroscedastic but the other assumptions hold, the OLS estimators are:",
+  "options": {
+   "A": "Still BLUE with correct standard errors",
+   "B": "Unbiased but no longer efficient",
+   "C": "Impossible to compute",
+   "D": "Biased and inconsistent"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Heteroscedasticity leaves OLS unbiased but removes efficiency (not BLUE), and the usual standard errors are wrong, so t and F tests are unreliable."
+ },
+ {
+  "id": "LAG-FIN343-061",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "A Type I error is committed when the researcher:",
+  "options": {
+   "A": "Accepts a null hypothesis that is true",
+   "B": "Accepts a null hypothesis that is false",
+   "C": "Rejects a null hypothesis that is true",
+   "D": "Rejects a null hypothesis that is false"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Type I error = rejecting a true H₀; its probability is the level of significance α. Accepting a false H₀ is a Type II error."
+ },
+ {
+  "id": "LAG-FIN343-062",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "If the hypotheses are H₀: β = 0 and H₁: β ≠ 0, the appropriate test is:",
+  "options": {
+   "A": "No test is needed",
+   "B": "A right-tail test",
+   "C": "A two-tail test",
+   "D": "A left-tail test"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "H₁: β ≠ 0 allows a difference in either direction, so the rejection region is split between both tails (α/2 each)."
+ },
+ {
+  "id": "LAG-FIN343-063",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "A one-tail test is appropriate when:",
+  "options": {
+   "A": "The sample size is very large",
+   "B": "The hypothesis says only \"significant effect\", with no direction",
+   "C": "The p-value is greater than 0.05",
+   "D": "Theory states the direction of the effect in advance"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A one-tail test is used when theory says the coefficient should be positive (or negative). A hypothesis of simply \"significant effect\" (≠) needs a two-tail test."
+ },
+ {
+  "id": "LAG-FIN343-064",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "A simple regression is estimated with 30 annual observations (1986–2015). The degrees of freedom for the t-test on the slope are:",
+  "options": {
+   "A": "2",
+   "B": "30",
+   "C": "29",
+   "D": "28"
+  },
+  "answer": "D",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "df = n − k = 30 − 2 = 28, because two parameters (intercept and slope) are estimated."
+ },
+ {
+  "id": "LAG-FIN343-065",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "A regression with an intercept and two explanatory variables uses 25 observations. The degrees of freedom for the t-tests are:",
+  "options": {
+   "A": "22",
+   "B": "24",
+   "C": "25",
+   "D": "23"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "df = n − k, where k counts all parameters including the intercept: 25 − 3 = 22."
+ },
+ {
+  "id": "LAG-FIN343-066",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "With n = 30, an estimated slope is 0.75 with standard error 0.25. At 5% (two-tail, t critical = 2.048), the t-ratio and decision are:",
+  "options": {
+   "A": "t = 3.00; do not reject H₀",
+   "B": "t = 0.19; reject H₀",
+   "C": "t = 0.33; do not reject H₀",
+   "D": "t = 3.00; reject H₀"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "t = b ÷ SE(b) = 0.75 ÷ 0.25 = 3.00. Since 3.00 > 2.048, reject H₀: β = 0."
+ },
+ {
+  "id": "LAG-FIN343-067",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "A study reports R² = 0.85 and a p-value of 0.055 for the key coefficient. At the 5% level, the correct conclusion is:",
+  "options": {
+   "A": "The coefficient is significant at 5% because the R² of 0.85 is high",
+   "B": "The model fits well, but the coefficient is not significant at 5%",
+   "C": "The coefficient is significant at 1% but not at 10%",
+   "D": "Only 15% of the variation is explained, so reject H₀"
+  },
+  "answer": "B",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "R² = 0.85: 85% of the variation is explained. But p = 0.055 > 0.05, so do not reject H₀ at 5% (it would be significant at 10%). R² does not decide significance."
+ },
+ {
+  "id": "LAG-FIN343-068",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "With b = 0.75, SE(b) = 0.25 and t critical (5%, 28 df) = 2.048, the 95% confidence interval for β is about:",
+  "options": {
+   "A": "0.500 to 1.000",
+   "B": "0.000 to 1.500",
+   "C": "0.238 to 1.262",
+   "D": "0.260 to 1.240"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "b ± t × SE(b) = 0.75 ± 2.048 × 0.25 = 0.75 ± 0.512, i.e. 0.238 to 1.262. Using 1.96 would be wrong with estimated standard errors and only 28 df."
+ },
+ {
+  "id": "LAG-FIN343-069",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "A 95% confidence interval for a slope runs from −0.377 to 1.394. Testing H₀: β = 0 at 5%, we:",
+  "options": {
+   "A": "Do not reject H₀, because zero lies inside the interval",
+   "B": "Reject H₀, because the interval is wide",
+   "C": "Reject H₀, because the upper limit of the interval is above 1",
+   "D": "Cannot decide without the R²"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Confidence-interval approach: if the hypothesised value (0) lies inside the interval, do not reject H₀ at that level."
+ },
+ {
+  "id": "LAG-FIN343-070",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "A fund's beta is estimated as 1.64 with SE = 0.265 from 5 observations. Testing H₀: β = 1 at 5% (t critical, 3 df = 3.182):",
+  "options": {
+   "A": "t = 2.42; do not reject H₀",
+   "B": "t = 6.19; reject H₀",
+   "C": "t = 2.42; reject H₀",
+   "D": "t = 0.64; do not reject H₀"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "t = (b − β*) ÷ SE(b) = (1.64 − 1) ÷ 0.265 = 2.42. Since 2.42 < 3.182, do not reject H₀: the beta is not shown to differ from 1. Using b/SE tests β = 0, not β = 1."
+ },
+ {
+  "id": "LAG-FIN343-071",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "The critical value of the standard normal (Z) distribution for a two-tail test at the 5% level is:",
+  "options": {
+   "A": "±1.96",
+   "B": "±2.576",
+   "C": "±1.282",
+   "D": "±1.645"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With 2.5% in each tail, the critical Z values are ±1.96. 1.645 is for a one-tail 5% test and 2.576 for a two-tail 1% test."
+ },
+ {
+  "id": "LAG-FIN343-072",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "The p-value of a test statistic is:",
+  "options": {
+   "A": "The critical value read from the t table",
+   "B": "The smallest significance level at which H₀ can be rejected",
+   "C": "The probability that the alternative hypothesis is actually true",
+   "D": "The proportion of variation explained by the model"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The p-value is the exact (marginal) significance level. Reject H₀ when the p-value is below α; a large test statistic gives a small p-value."
+ },
+ {
+  "id": "LAG-FIN343-073",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "In the multiple regression Y = β₀ + β₁X₁ + β₂X₂ + u, the coefficient β₁ measures:",
+  "options": {
+   "A": "The change in mean Y for a unit change in X₁, holding X₂ constant",
+   "B": "The correlation coefficient between Y and X₁",
+   "C": "The value of Y when X₁ equals zero and X₂ equals one",
+   "D": "The total change in Y when X₁ and X₂ both change by one unit at once"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "β₁ is a partial regression coefficient: the effect of X₁ on the mean of Y with the other explanatory variables held constant (ceteris paribus)."
+ },
+ {
+  "id": "LAG-FIN343-074",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "Using deviations from means for n = 8: Σx₁² = 30, Σx₂² = 36, Σx₁x₂ = 29, Σx₁y = 120, Σx₂y = 118, Σy² = 486. The OLS coefficient b₁ is about:",
+  "options": {
+   "A": "0.251",
+   "B": "3.278",
+   "C": "4.000",
+   "D": "3.757"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "b₁ = [Σx₁yΣx₂² − Σx₂yΣx₁x₂] ÷ [Σx₁²Σx₂² − (Σx₁x₂)²] = (4,320 − 3,422) ÷ (1,080 − 841) = 898 ÷ 239 = 3.757. Σx₁y/Σx₁² = 4.000 would be the simple-regression slope, ignoring X₂."
+ },
+ {
+  "id": "LAG-FIN343-075",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "Using deviations from means for n = 8: Σx₁² = 30, Σx₂² = 36, Σx₁x₂ = 29, Σx₁y = 120, Σx₂y = 118, Σy² = 486. The OLS coefficient b₂ is about:",
+  "options": {
+   "A": "−0.251",
+   "B": "0.251",
+   "C": "3.278",
+   "D": "3.757"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "b₂ = [Σx₂yΣx₁² − Σx₁yΣx₁x₂] ÷ 239 = (3,540 − 3,480) ÷ 239 = 60 ÷ 239 = 0.251."
+ },
+ {
+  "id": "LAG-FIN343-076",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "With Ȳ = 32.5, X̄₁ = 5, X̄₂ = 8, b₁ = 3.757 and b₂ = 0.251, the intercept b₀ is about:",
+  "options": {
+   "A": "53.295",
+   "B": "13.713",
+   "C": "11.705",
+   "D": "32.500"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "b₀ = Ȳ − b₁X̄₁ − b₂X̄₂ = 32.5 − 18.787 − 2.008 = 11.705."
+ },
+ {
+  "id": "LAG-FIN343-077",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "For the same data, with b₁ = 3.757, b₂ = 0.251, Σx₁y = 120, Σx₂y = 118 and Σy² = 486, R² is about:",
+  "options": {
+   "A": "0.928",
+   "B": "0.494",
+   "C": "0.989",
+   "D": "0.061"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "R² = (b₁Σx₁y + b₂Σx₂y) ÷ Σy² = (450.88 + 29.62) ÷ 486 = 480.50 ÷ 486 = 0.989. Both explained parts must be added."
+ },
+ {
+  "id": "LAG-FIN343-078",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "A regression with two explanatory variables (k = 3 parameters) on n = 20 observations has R² = 0.80. The adjusted R² is about:",
+  "options": {
+   "A": "0.800",
+   "B": "0.765",
+   "C": "0.776",
+   "D": "0.789"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "R̄² = 1 − (1 − R²)(n − 1)/(n − k) = 1 − 0.20 × 19/17 = 0.776. k counts the intercept, so n − k = 17."
+ },
+ {
+  "id": "LAG-FIN343-079",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "For the same regression (R² = 0.80, n = 20, k = 3), the F-statistic for overall significance is:",
+  "options": {
+   "A": "4.0",
+   "B": "22.7",
+   "C": "68.0",
+   "D": "34.0"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "F = [R²/(k − 1)] ÷ [(1 − R²)/(n − k)] = (0.80/2) ÷ (0.20/17) = 0.40 ÷ 0.01176 = 34.0."
+ },
+ {
+  "id": "LAG-FIN343-080",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "If the computed F is 34.0 and the 5% critical F with (2, 17) degrees of freedom is 3.59, the researcher should conclude that:",
+  "options": {
+   "A": "None of the explanatory variables affects Y",
+   "B": "The explanatory variables jointly have a significant effect on Y",
+   "C": "Each explanatory variable is individually significant at the 5% level",
+   "D": "The model suffers from perfect multicollinearity"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "F > F critical, so reject H₀: β₁ = β₂ = 0; the regression is significant overall. The F-test does not show that every individual coefficient is significant; that needs t-tests."
+ },
+ {
+  "id": "LAG-FIN343-081",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "The null hypothesis of the overall F-test in a multiple regression is that:",
+  "options": {
+   "A": "The error variance is constant",
+   "B": "The intercept is equal to zero",
+   "C": "All slope coefficients are jointly equal to zero",
+   "D": "At least one of the slope coefficients is different from zero"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "H₀: β₁ = β₂ = … = 0, i.e. the model has no explanatory power. The alternative is that at least one slope is non-zero."
+ },
+ {
+  "id": "LAG-FIN343-082",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "When an irrelevant explanatory variable is added to a regression:",
+  "options": {
+   "A": "R² does not fall, but adjusted R² may fall",
+   "B": "R² falls, but adjusted R² rises",
+   "C": "Both R² and adjusted R² must fall",
+   "D": "Both R² and adjusted R² must rise"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "R² never decreases when a variable is added. Adjusted R² penalises the lost degree of freedom and can fall if the variable adds little explanatory power."
+ },
+ {
+  "id": "LAG-FIN343-083",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "In a simple regression (one explanatory variable), the F-statistic for the regression equals:",
+  "options": {
+   "A": "The square of the slope's t-ratio",
+   "B": "One minus R²",
+   "C": "The slope's t-ratio divided by n − 2",
+   "D": "The square root of the slope's t-ratio"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With k = 2, F = t² for the slope, so the F-test and the two-tail t-test give the same conclusion."
+ },
+ {
+  "id": "LAG-FIN343-084",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "Which extra assumption is needed in multiple regression that does not arise with a single explanatory variable?",
+  "options": {
+   "A": "The intercept must be equal to zero",
+   "B": "The sample must contain cross-section data",
+   "C": "No perfect collinearity among the explanatory variables",
+   "D": "The dependent variable must be measured in natural logarithms"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Multiple regression requires no perfect multicollinearity (and n > k). With one regressor there is no other X for it to be collinear with."
+ },
+ {
+  "id": "LAG-FIN343-085",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "Which result is typical of high (but not perfect) multicollinearity?",
+  "options": {
+   "A": "High R² but few significant t-ratios and large standard errors",
+   "B": "Biased and inconsistent OLS estimates of every slope coefficient",
+   "C": "A Durbin-Watson statistic close to zero",
+   "D": "Residuals whose variance grows with X"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "High multicollinearity leaves OLS BLUE but inflates standard errors, so t-ratios look insignificant while R² (and F) are high. A DW near zero signals autocorrelation; growing variance signals heteroscedasticity."
+ },
+ {
+  "id": "LAG-FIN343-086",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "Under perfect multicollinearity among the explanatory variables, the regression coefficients are:",
+  "options": {
+   "A": "Indeterminate, with infinite standard errors",
+   "B": "Unbiased but with very small standard errors",
+   "C": "Biased upwards but still estimable",
+   "D": "Exactly equal to their simple-regression slopes"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With an exact linear relationship among the X's, OLS cannot separate their effects: the coefficients cannot be computed and their standard errors are infinite."
+ },
+ {
+  "id": "LAG-FIN343-087",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "Regressing X₁ on the other explanatory variables gives R² = 0.75. The variance inflation factor (VIF) for X₁ is:",
+  "options": {
+   "A": "1.33",
+   "B": "0.25",
+   "C": "3.0",
+   "D": "4"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "VIF = 1 ÷ (1 − Rⱼ²) = 1 ÷ 0.25 = 4. A VIF above 10 (Rⱼ² above 0.9) signals serious multicollinearity."
+ },
+ {
+  "id": "LAG-FIN343-088",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "In Frisch's confluence analysis, a newly added variable that considerably changes the signs or values of the coefficients already in the equation is classified as:",
+  "options": {
+   "A": "Detrimental",
+   "B": "Useful",
+   "C": "Exogenous",
+   "D": "Superfluous"
+  },
+  "answer": "A",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "A variable that badly disturbs the existing coefficients is detrimental, a sign of multicollinearity. A useful variable improves R² without making coefficients unacceptable; a superfluous one adds nothing and changes little."
+ },
+ {
+  "id": "LAG-FIN343-089",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "In Frisch's confluence analysis, a variable that does not improve R² and does not noticeably affect the other coefficients is:",
+  "options": {
+   "A": "Endogenous",
+   "B": "Superfluous",
+   "C": "Detrimental",
+   "D": "Useful"
+  },
+  "answer": "B",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "Such a variable is superfluous and is dropped. Useful variables raise R² without spoiling the other estimates; detrimental ones distort them."
+ },
+ {
+  "id": "LAG-FIN343-090",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "The Farrar-Glauber test for multicollinearity uses:",
+  "options": {
+   "A": "Only the Durbin-Watson d statistic",
+   "B": "The Jarque-Bera normality statistic alone",
+   "C": "A chi-square test, an F-test and a t-test",
+   "D": "A unit root test on the residuals"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Farrar-Glauber uses a chi-square test for the presence and severity of multicollinearity, an F-test to locate the collinear variables, and t-tests to find the pattern."
+ },
+ {
+  "id": "LAG-FIN343-091",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "When the errors are heteroscedastic, OLS estimates are:",
+  "options": {
+   "A": "Efficient, but their R² is always too low",
+   "B": "Impossible to compute",
+   "C": "Biased and inconsistent, even in very large samples",
+   "D": "Unbiased but inefficient; standard errors wrong"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Heteroscedasticity does not bias the coefficients but makes OLS inefficient and the usual standard errors wrong, so t and F tests mislead."
+ },
+ {
+  "id": "LAG-FIN343-092",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "Which of the following is NOT a test for heteroscedasticity?",
+  "options": {
+   "A": "Glejser test",
+   "B": "Durbin-Watson test",
+   "C": "White's general test",
+   "D": "Goldfeld-Quandt test"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Durbin-Watson test detects first-order autocorrelation. Goldfeld-Quandt, White, Glejser, Park and Breusch-Pagan are heteroscedasticity tests."
+ },
+ {
+  "id": "LAG-FIN343-093",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "For a regression, Σ(eₜ − eₜ₋₁)² = 6.28 and Σeₜ² = 8.96. The Durbin-Watson statistic is about:",
+  "options": {
+   "A": "1.43",
+   "B": "1.30",
+   "C": "0.70",
+   "D": "0.35"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d = Σ(eₜ − eₜ₋₁)² ÷ Σeₜ² = 6.28 ÷ 8.96 = 0.70."
+ },
+ {
+  "id": "LAG-FIN343-094",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "A Durbin-Watson statistic of 0.70 is obtained, with dL = 0.88 and dU = 1.32. The conclusion is:",
+  "options": {
+   "A": "Positive autocorrelation",
+   "B": "The test is inconclusive",
+   "C": "Negative autocorrelation",
+   "D": "No autocorrelation"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d = 0.70 lies between 0 and dL (0.88), the zone of positive autocorrelation. No autocorrelation needs d between dU and 4 − dU, i.e. close to 2."
+ },
+ {
+  "id": "LAG-FIN343-095",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "Residuals from a regression on 100 observations have skewness 0.5 and kurtosis 4. With the 5% chi-square critical value (2 df) of 5.99, the Jarque-Bera test shows:",
+  "options": {
+   "A": "JB = 8.33; reject normality of the residuals",
+   "B": "JB = 20.83; reject normality",
+   "C": "JB = 8.33; do not reject normality of residuals",
+   "D": "JB = 4.17; the residuals are normal"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "JB = (n/6)[S² + (K − 3)²/4] = (100/6)(0.25 + 0.25) = 8.33 > 5.99, so reject H₀ of normal residuals."
+ },
+ {
+  "id": "LAG-FIN343-096",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "When an explanatory variable is correlated with the error term, E(uX) ≠ 0, the OLS estimates are:",
+  "options": {
+   "A": "Unbiased, but with inflated standard errors in small samples",
+   "B": "Biased in small samples only, then unbiased",
+   "C": "Still BLUE, provided the errors are normal",
+   "D": "Biased and inconsistent, even in very large samples"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Violating E(uX) = 0 makes OLS biased and inconsistent: more data do not remove the bias (simultaneous equation bias). The remedy is a simultaneous equation model or instrumental variables."
+ },
+ {
+  "id": "LAG-FIN343-097",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "An orderly set of data arranged according to the time of occurrence is called a:",
+  "options": {
+   "A": "Time series",
+   "B": "Harmonic series",
+   "C": "Geometric series",
+   "D": "Cross-section"
+  },
+  "answer": "A",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "A time series is a set of observations on a variable ordered in time, usually at regular intervals."
+ },
+ {
+  "id": "LAG-FIN343-098",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "A bank's total deposits recorded on 31 December are an example of:",
+  "options": {
+   "A": "Flow time series data",
+   "B": "Stock time series data",
+   "C": "Cross-section ranks",
+   "D": "A moving average"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Stock data measure an attribute at a point in time (a snapshot). Flow data measure activity over a period, such as loans granted during the year."
+ },
+ {
+  "id": "LAG-FIN343-099",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "A time series model in which the output variable depends linearly on its own previous values and on a stochastic term is:",
+  "options": {
+   "A": "A static model",
+   "B": "An autoregressive (AR) model",
+   "C": "A cross-section model",
+   "D": "A moving average (MA) model"
+  },
+  "answer": "B",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "An AR(p) model is Yₜ = c + φ₁Yₜ₋₁ + … + εₜ: Y depends on its own past values. An MA model depends on current and past error terms."
+ },
+ {
+  "id": "LAG-FIN343-100",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "A time series model in which the output variable depends linearly on the current and past values of a stochastic error term is:",
+  "options": {
+   "A": "A static model",
+   "B": "A moving average (MA) model",
+   "C": "A trend-stationary model",
+   "D": "An autoregressive (AR) model"
+  },
+  "answer": "B",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "An MA(q) model is Yₜ = μ + εₜ + θ₁εₜ₋₁ + …: it is built from current and past errors, not from past values of Y."
+ },
+ {
+  "id": "LAG-FIN343-101",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "The static time series model Yₜ = β₀ + β₁Xₜ + uₜ assumes that:",
+  "options": {
+   "A": "X affects Y only in the same period",
+   "B": "X affects Y only after several periods",
+   "C": "Y depends only on past error terms",
+   "D": "Y depends only on its own past values"
+  },
+  "answer": "A",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "A static model captures only the contemporaneous relationship. Effects spread over later periods need a distributed lag model."
+ },
+ {
+  "id": "LAG-FIN343-102",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "Sales (₦m) for 2019–2023 are 10, 12, 15, 16 and 20. Fitting Ŷ = a + bt by least squares with t = 1 to 5 gives a = 7.4 and b = 2.4. The trend forecast for 2024 is:",
+  "options": {
+   "A": "₦21.8m",
+   "B": "₦22.4m",
+   "C": "₦19.4m",
+   "D": "₦29.0m"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "2024 is t = 6: Ŷ = 7.4 + 2.4 × 6 = 7.4 + 14.4 = ₦21.8m."
+ },
+ {
+  "id": "LAG-FIN343-103",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "For the same sales data, time is coded as −2, −1, 0, 1, 2 (so Σt = 0). The intercept a of the trend line is:",
+  "options": {
+   "A": "2.4",
+   "B": "7.4",
+   "C": "73.0",
+   "D": "14.6"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With Σt = 0, a = ΣY/n = Ȳ = 73/5 = 14.6, and b = ΣtY/Σt² = 24/10 = 2.4. The intercept 7.4 belongs to the t = 1 to 5 coding."
+ },
+ {
+  "id": "LAG-FIN343-104",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "In fitting a straight-line trend, the value of the slope b remains unchanged when there is a change of:",
+  "options": {
+   "A": "Neither origin nor scale",
+   "B": "Both origin and scale",
+   "C": "Scale of the time variable",
+   "D": "Origin of the time variable"
+  },
+  "answer": "D",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "Shifting the origin (e.g. coding years as −2 … 2) leaves b unchanged and only moves a. Changing the scale (e.g. half-years instead of years) changes b."
+ },
+ {
+  "id": "LAG-FIN343-105",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "The most commonly used mathematical method for measuring the trend of a time series is the:",
+  "options": {
+   "A": "Method of semi-averages",
+   "B": "Free-hand method",
+   "C": "Scatter diagram method",
+   "D": "Method of least squares"
+  },
+  "answer": "D",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "Least squares fits the line that minimises the sum of squared residuals, so it is the most objective method. Moving averages and semi-averages are alternatives."
+ },
+ {
+  "id": "LAG-FIN343-106",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "Which of the following is NOT one of the four main aims of time series data analysis?",
+  "options": {
+   "A": "Randomisation",
+   "B": "Prediction (forecasting)",
+   "C": "Description",
+   "D": "Explanation"
+  },
+  "answer": "A",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "The aims are description, explanation, prediction (forecasting) and control. Randomising the order would destroy the time ordering that defines a time series."
+ },
+ {
+  "id": "LAG-FIN343-107",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "The AR(1) process Yₜ = 0.5 + 0.8Yₜ₋₁ + εₜ is stationary. Its long-run mean is:",
+  "options": {
+   "A": "2.5",
+   "B": "0.625",
+   "C": "1.3",
+   "D": "0.4"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "For Yₜ = c + φYₜ₋₁ + εₜ with the absolute value of φ below 1, the mean is c ÷ (1 − φ) = 0.5 ÷ 0.2 = 2.5."
+ },
+ {
+  "id": "LAG-FIN343-108",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "Regular movements in a time series that recur within a year, such as retail sales peaking every December, are called:",
+  "options": {
+   "A": "Seasonal variation",
+   "B": "Secular trend",
+   "C": "Cyclical variation",
+   "D": "Irregular variation"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Seasonal variation repeats at regular intervals within a year. The secular trend is long-term direction, cycles follow business cycles, and irregular variation is random."
+ },
+ {
+  "id": "LAG-FIN343-109",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "A time series is weakly stationary if:",
+  "options": {
+   "A": "It must be differenced twice before its mean becomes constant over time",
+   "B": "Its mean rises steadily over time while its variance stays constant",
+   "C": "Mean and variance are constant; covariances depend only on the lag",
+   "D": "Its values never change from one period to the next"
+  },
+  "answer": "C",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "Weak (covariance) stationarity requires a constant mean, a constant variance, and covariance between two periods that depends only on the gap between them, not on time itself."
+ },
+ {
+  "id": "LAG-FIN343-110",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "A stochastic process is purely random (white noise) if it has:",
+  "options": {
+   "A": "A unit root and a drift term",
+   "B": "Zero mean, constant variance and no serial correlation",
+   "C": "A deterministic time trend and a regular seasonal pattern",
+   "D": "A rising mean and a constant variance"
+  },
+  "answer": "B",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "White noise has zero mean, constant variance σ² and is serially uncorrelated."
+ },
+ {
+  "id": "LAG-FIN343-111",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "For a random walk without drift, Yₜ = Yₜ₋₁ + uₜ, with Var(uₜ) = 4, the variance of Yₜ at t = 25 is:",
+  "options": {
+   "A": "625",
+   "B": "100",
+   "C": "29",
+   "D": "4"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "For a driftless random walk Var(Yₜ) = tσ² = 25 × 4 = 100. The variance keeps growing with time, so the series is non-stationary."
+ },
+ {
+  "id": "LAG-FIN343-112",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "In Yₜ = ρYₜ₋₁ + uₜ, the series is said to have a unit root when:",
+  "options": {
+   "A": "ρ = −0.5",
+   "B": "ρ = 0.5",
+   "C": "ρ = 0",
+   "D": "ρ = 1"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ρ = 1 makes the process a random walk with a unit root, which is non-stationary. With the absolute value of ρ below 1 the process is stationary."
+ },
+ {
+  "id": "LAG-FIN343-113",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "If a non-stationary series must be differenced d times before it becomes stationary, it is said to be:",
+  "options": {
+   "A": "Integrated of order d, written I(d)",
+   "B": "Stationary of order d",
+   "C": "Autoregressive of order d",
+   "D": "Cointegrated of order d with another series"
+  },
+  "answer": "A",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "A series needing d differences to become stationary is integrated of order d, I(d). Most macro series are I(1)."
+ },
+ {
+  "id": "LAG-FIN343-114",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "In a spurious regression between two unrelated non-stationary series, one would typically expect:",
+  "options": {
+   "A": "A Durbin-Watson statistic close to 4 and a low R²",
+   "B": "Residuals that are stationary",
+   "C": "High R², significant t-ratios and a low Durbin-Watson d",
+   "D": "A very low R², insignificant t-ratios and a DW close to 2"
+  },
+  "answer": "C",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "Spurious regressions look good on standard measures (high R², significant t) even though the variables are unrelated, while DW is very low. R² > d is a warning sign."
+ },
+ {
+  "id": "LAG-FIN343-115",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "A trend-stationary process (TSP) is made stationary by:",
+  "options": {
+   "A": "Detrending: regressing on time and using the residuals",
+   "B": "Adding lagged values of the dependent variable as regressors",
+   "C": "Testing for cointegration",
+   "D": "Taking first differences of the series"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A TSP has a deterministic trend, so removing the trend leaves a stationary series. A difference-stationary process (random walk with drift) is made stationary by differencing."
+ },
+ {
+  "id": "LAG-FIN343-116",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "In the Dickey-Fuller test based on ΔYₜ = δYₜ₋₁ + uₜ, the null hypothesis is:",
+  "options": {
+   "A": "δ = 1: the series is white noise",
+   "B": "δ = 0: a unit root (non-stationary)",
+   "C": "δ > 0: the series is trend-stationary",
+   "D": "δ < 0: the series is stationary"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "δ = ρ − 1, so δ = 0 means ρ = 1, a unit root. The alternative δ < 0 means stationarity."
+ },
+ {
+  "id": "LAG-FIN343-117",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "An ADF test (with constant) on a series in levels gives τ = −1.85. The 5% critical value is −2.86. The conclusion is:",
+  "options": {
+   "A": "Reject H₀: the series is I(2)",
+   "B": "Reject H₀ since τ is negative: the series is stationary",
+   "C": "The series is cointegrated",
+   "D": "Do not reject H₀: the series is non-stationary"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Reject a unit root only if τ is more negative than the critical value. −1.85 is not below −2.86, so the series has a unit root (non-stationary) in levels."
+ },
+ {
+  "id": "LAG-FIN343-118",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "Compared with the ADF test, the Phillips-Perron unit root test:",
+  "options": {
+   "A": "Can be used only for cross-section data",
+   "B": "Requires the errors to be normally distributed",
+   "C": "Has stationarity, rather than a unit root, as its null hypothesis",
+   "D": "Corrects for serial correlation non-parametrically, not with lags"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PP keeps the unit-root null but, instead of adding lagged differences, applies a non-parametric correction, making it robust to unspecified autocorrelation and heteroscedasticity."
+ },
+ {
+  "id": "LAG-FIN343-119",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "The augmented Dickey-Fuller test adds lagged differences of the dependent variable to the test equation in order to:",
+  "options": {
+   "A": "Increase the R² of the test regression",
+   "B": "Turn the unit root test into a cointegration test",
+   "C": "Remove the deterministic trend from the series being tested",
+   "D": "Make the error term white noise (no serial correlation)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The lagged differences soak up serial correlation so that the error is white noise and the τ statistic is valid."
+ },
+ {
+  "id": "LAG-FIN343-120",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "For a stationary series, a shock to the system will:",
+  "options": {
+   "A": "Grow larger over time",
+   "B": "Gradually fade away",
+   "C": "Persist permanently",
+   "D": "Change the series' mean for ever"
+  },
+  "answer": "B",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "Stationary series are mean-reverting: shocks die out gradually. In a non-stationary series (e.g. a random walk) shocks persist."
+ },
+ {
+  "id": "LAG-FIN343-121",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "Two I(1) time series are said to be cointegrated when:",
+  "options": {
+   "A": "Each has a deterministic time trend",
+   "B": "Both become stationary after one difference",
+   "C": "Their correlation coefficient is exactly one",
+   "D": "A linear combination of them is stationary"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cointegration means the series share a long-run equilibrium: some linear combination (e.g. the regression residual) is I(0). Being I(1) each is a precondition, not the definition."
+ },
+ {
+  "id": "LAG-FIN343-122",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "In the second step of the Engle-Granger method, the researcher:",
+  "options": {
+   "A": "Tests each series separately for a unit root",
+   "B": "Tests the residuals of the levels regression for a unit root",
+   "C": "Estimates the levels regression by OLS",
+   "D": "Computes Johansen's trace and maximum eigenvalue statistics"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Step 1 estimates the static long-run regression and saves the residuals; step 2 applies an ADF (or similar) test to those residuals. Trace and eigenvalue statistics belong to Johansen."
+ },
+ {
+  "id": "LAG-FIN343-123",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "In the Engle-Granger test, the null hypothesis is that:",
+  "options": {
+   "A": "The residuals have a unit root, so there is no cointegration",
+   "B": "There are at least two cointegrating vectors",
+   "C": "Both variables are stationary in levels",
+   "D": "The residuals are stationary, so the series are cointegrated"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "H₀: residuals non-stationary (no cointegration). Rejecting H₀ (stationary residuals) means the variables are cointegrated."
+ },
+ {
+  "id": "LAG-FIN343-124",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "Why are Engle-Granger critical values more negative than ordinary Dickey-Fuller critical values?",
+  "options": {
+   "A": "The test is applied only to cross-section data",
+   "B": "The residuals come from an estimated regression, not raw data",
+   "C": "The test has stationarity, not a unit root, as its null hypothesis",
+   "D": "The residuals are always normally distributed"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "OLS makes the residuals look as stationary as possible, so stricter (more negative) critical values are needed, about −3.34 at 5% for two variables against −2.86."
+ },
+ {
+  "id": "LAG-FIN343-125",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "A major limitation of the Engle-Granger two-step method is that it:",
+  "options": {
+   "A": "Works only in very small samples",
+   "B": "Cannot find more than one cointegrating relationship",
+   "C": "Needs no unit root pre-tests at all",
+   "D": "Can be applied only to variables that are stationary in levels"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Engle-Granger is a single-equation method; with more than two variables there may be several cointegrating relationships it cannot find. Errors in step 1 also carry into step 2."
+ },
+ {
+  "id": "LAG-FIN343-126",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "Compared with the Engle-Granger method, the Johansen test:",
+  "options": {
+   "A": "Works only with two variables and needs only small samples",
+   "B": "Tests a single equation estimated by OLS, like Engle-Granger",
+   "C": "Allows several cointegrating relationships but needs large samples",
+   "D": "Has no null hypothesis to test"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Johansen is a system (VAR, maximum likelihood) method allowing several cointegrating vectors; it relies on asymptotic properties, so small samples are unreliable."
+ },
+ {
+  "id": "LAG-FIN343-127",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "In the Johansen maximum eigenvalue test, the null and alternative hypotheses are:",
+  "options": {
+   "A": "r > r₀ against r ≤ r₀",
+   "B": "r = r₀ against r = r₀ + 1",
+   "C": "r = 0 against r = n",
+   "D": "r ≤ r₀ against r > r₀"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The maximum eigenvalue test sets H₀: exactly r₀ cointegrating vectors against r₀ + 1. The trace test uses H₀: r ≤ r₀ against r > r₀."
+ },
+ {
+  "id": "LAG-FIN343-128",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "A Johansen trace test on three variables gives: for r₀ = 0, trace = 35.2 (5% critical value 29.8); for r₀ = 1, trace = 12.1 (critical value 15.5). The number of cointegrating relationships is:",
+  "options": {
+   "A": "One",
+   "B": "None",
+   "C": "Two",
+   "D": "Three"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Reject r = 0 (35.2 > 29.8) but do not reject r ≤ 1 (12.1 < 15.5). Stop at the first non-rejection: one cointegrating relationship."
+ },
+ {
+  "id": "LAG-FIN343-129",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "In the error correction model ΔYₜ = α₀ + α₁ΔXₜ + α₂ûₜ₋₁ + εₜ, an estimate α₂ = −0.4 means that:",
+  "options": {
+   "A": "The long-run effect of X on Y is −0.4",
+   "B": "40% of last period's disequilibrium is corrected each period",
+   "C": "The model is spurious and should be discarded",
+   "D": "Y falls by 0.4 units in the short run whenever X rises by one unit"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "α₂ is the speed of adjustment: a negative value pulls Y back towards equilibrium, correcting 40% of the previous gap each period. α₁ is the short-run effect; the long-run effect comes from the cointegrating regression."
+ },
+ {
+  "id": "LAG-FIN343-130",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "The long-run relationship is Ŷ = 2 + 0.8X. Last period Y = 50 and X = 55. The ECM is ΔYₜ = 0.1 + 0.5ΔXₜ − 0.4ûₜ₋₁. If ΔXₜ = 2, the predicted ΔYₜ is:",
+  "options": {
+   "A": "−0.5",
+   "B": "1.1",
+   "C": "2.7",
+   "D": "−1.6"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ûₜ₋₁ = 50 − (2 + 0.8 × 55) = 50 − 46 = 4. ΔYₜ = 0.1 + 0.5(2) − 0.4(4) = 0.1 + 1.0 − 1.6 = -0.5. Y falls because it was above equilibrium."
+ },
+ {
+  "id": "LAG-FIN343-131",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "For a valid error correction model, the coefficient of the error correction term should be:",
+  "options": {
+   "A": "Positive and greater than one in absolute value",
+   "B": "Equal to the R² of the model",
+   "C": "Negative and statistically significant",
+   "D": "Exactly equal to zero"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A negative, significant coefficient (between −1 and 0) shows that deviations from equilibrium are corrected. A positive or insignificant one suggests no cointegration."
+ },
+ {
+  "id": "LAG-FIN343-132",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "The Granger representation theorem states that if two variables are cointegrated, then:",
+  "options": {
+   "A": "They can be represented by an error correction model",
+   "B": "Their regression in levels must be spurious",
+   "C": "Both variables must be stationary in levels",
+   "D": "Their first differences must still be non-stationary"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cointegration implies the existence of a valid ECM linking short-run changes to the long-run equilibrium."
+ },
+ {
+  "id": "LAG-FIN343-133",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "When an explanatory variable is not independent of the error term, OLS estimation of that equation may lead to:",
+  "options": {
+   "A": "Stochastic variable bias",
+   "B": "Error term bias",
+   "C": "Simultaneous equation bias",
+   "D": "Aggregation bias only"
+  },
+  "answer": "C",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "If E(uX) ≠ 0 because X is determined within the system, OLS is biased and inconsistent: simultaneous equation (simultaneity) bias."
+ },
+ {
+  "id": "LAG-FIN343-134",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "Any variable whose value is determined within the system is known as:",
+  "options": {
+   "A": "A predetermined variable",
+   "B": "An independent variable",
+   "C": "An endogenous variable",
+   "D": "A stochastic variable"
+  },
+  "answer": "C",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "Endogenous variables are determined inside the model. Predetermined variables (exogenous and lagged endogenous) are given from outside or from the past."
+ },
+ {
+  "id": "LAG-FIN343-135",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "Predetermined variables in a simultaneous equation model consist of:",
+  "options": {
+   "A": "Exogenous and lagged endogenous variables",
+   "B": "Current endogenous variables only",
+   "C": "The dependent variables of every equation in the system",
+   "D": "Error terms and structural parameters"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Predetermined variables are taken as given in the current period: exogenous variables plus lagged values of endogenous variables (e.g. Mₜ₋₁)."
+ },
+ {
+  "id": "LAG-FIN343-136",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "A simultaneous equation system with dependent and predetermined variables as explanatory variables is known as a:",
+  "options": {
+   "A": "Static regression model",
+   "B": "Exogenous model",
+   "C": "Reduced-form model",
+   "D": "Structural model"
+  },
+  "answer": "D",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "In a structural model, endogenous variables are functions of other endogenous variables and predetermined variables; its parameters are structural parameters."
+ },
+ {
+  "id": "LAG-FIN343-137",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "Reduced-form parameters measure the relationship between:",
+  "options": {
+   "A": "Independent and explanatory variables",
+   "B": "Error terms of different equations",
+   "C": "Two endogenous explanatory variables",
+   "D": "Dependent and predetermined variables"
+  },
+  "answer": "D",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "In the reduced form each endogenous variable is expressed in terms of predetermined variables only, so the coefficients measure their total effects."
+ },
+ {
+  "id": "LAG-FIN343-138",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "Which statement is true of a simultaneous equation model?",
+  "options": {
+   "A": "Direct effects are expressed only by structural parameters",
+   "B": "Reduced-form coefficients show only direct effects",
+   "C": "Total effects equal direct effects minus indirect effects",
+   "D": "Indirect effects can be read directly from structural parameters"
+  },
+  "answer": "A",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "Structural parameters give direct effects; indirect effects need a solution of the system; reduced-form coefficients give total effects = direct + indirect."
+ },
+ {
+  "id": "LAG-FIN343-139",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "A structural model is said to be complete when:",
+  "options": {
+   "A": "All variables in the system are exogenous",
+   "B": "There are as many equations as endogenous variables",
+   "C": "Every equation contains every variable of the system",
+   "D": "There are more equations than endogenous variables"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A complete model has n endogenous variables and n equations. For example, Mₜ and Pₜ with two equations."
+ },
+ {
+  "id": "LAG-FIN343-140",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "OLS can safely be applied, equation by equation, to a:",
+  "options": {
+   "A": "Model that is under-identified",
+   "B": "Recursive (triangular) system",
+   "C": "Structural model with feedback between equations",
+   "D": "Equation containing an endogenous regressor"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In a recursive system each equation's explanatory variables are predetermined or determined earlier in the chain, so the errors are independent of them and OLS is appropriate."
+ },
+ {
+  "id": "LAG-FIN343-141",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "In the system Mₜ = 1 + 0.4Lₜ + 0.5Pₜ + μₜ and Pₜ = 2 + 0.2Mₜ + 0.3Mₜ₋₁ + eₜ, the total effect of L on M is about:",
+  "options": {
+   "A": "0.500",
+   "B": "0.444",
+   "C": "0.400",
+   "D": "0.044"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Total effect = 0.4 ÷ (1 − 0.5 × 0.2) = 0.4 ÷ 0.9 = 0.444: the direct effect 0.4 plus an indirect effect of 0.044 through the M → P → M feedback."
+ },
+ {
+  "id": "LAG-FIN343-142",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "In the system Mₜ = a₀ + a₁Lₜ + a₂Iₜ + a₃Pₜ + μₜ and Pₜ = b₀ + b₁Mₜ + b₂Mₜ₋₁ + eₜ, the variable Mₜ₋₁ is:",
+  "options": {
+   "A": "An error term",
+   "B": "A current endogenous variable",
+   "C": "A structural parameter",
+   "D": "A predetermined variable"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Mₜ₋₁ is the lagged value of an endogenous variable, already known in period t, so it is predetermined."
+ },
+ {
+  "id": "LAG-FIN343-143",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "Demand: Q = α₀ + α₁P + α₂Y + u₁; supply: Q = β₀ + β₁P + β₂R + u₂; Qd = Qs. In the reduced-form equation for P, the coefficient of Y is:",
+  "options": {
+   "A": "−α₂/(α₁ − β₁)",
+   "B": "α₂/(α₁ + β₁)",
+   "C": "α₁α₂/(α₁ − β₁)",
+   "D": "β₂/(α₁ − β₁)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Setting demand equal to supply: (α₁ − β₁)P = (β₀ − α₀) − α₂Y + β₂R + (u₂ − u₁), so P's coefficient on Y is −α₂/(α₁ − β₁). β₂/(α₁ − β₁) is the coefficient of R."
+ },
+ {
+  "id": "LAG-FIN343-144",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "Which consequence follows when an explanatory variable is jointly determined with the dependent variable?",
+  "options": {
+   "A": "OLS remains BLUE as long as the errors are normal",
+   "B": "A single equation still fully describes the whole relationship",
+   "C": "The OLS bias disappears in large samples",
+   "D": "Increasing the sample size will not remove the bias of OLS"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Simultaneity makes OLS inconsistent: asymptotic unbiasedness cannot be achieved, so a larger sample does not help. The cure is a simultaneous equation specification."
+ },
+ {
+  "id": "LAG-FIN343-145",
+  "topic": "13. The Identification Problem",
+  "question": "A model is said to be identified when:",
+  "options": {
+   "A": "Its functions have a unique statistical form",
+   "B": "Its R² is above 0.5",
+   "C": "It contains only one equation",
+   "D": "All of its variables are exogenous and observed"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Identification means each function has a unique statistical form, so its parameters truly measure that relationship and not another one."
+ },
+ {
+  "id": "LAG-FIN343-146",
+  "topic": "13. The Identification Problem",
+  "question": "The order condition for identification of an equation is (TV = total variables, EV = variables in the equation, END = endogenous variables):",
+  "options": {
+   "A": "(TV − EV) ≤ (END − 1)",
+   "B": "(TV + EV) ≥ (END + 1)",
+   "C": "(END − EV) ≥ (TV − 1)",
+   "D": "(TV − EV) ≥ (END − 1)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An equation satisfies the order condition if the number of excluded variables (TV − EV) is at least the number of endogenous variables less one."
+ },
+ {
+  "id": "LAG-FIN343-147",
+  "topic": "13. The Identification Problem",
+  "question": "The order condition for identification is:",
+  "options": {
+   "A": "Neither necessary nor sufficient",
+   "B": "Both necessary and sufficient",
+   "C": "Sufficient but not necessary",
+   "D": "Necessary but not sufficient"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An equation failing the order condition is under-identified, but passing it does not guarantee identification; the rank condition decides."
+ },
+ {
+  "id": "LAG-FIN343-148",
+  "topic": "13. The Identification Problem",
+  "question": "If a non-zero determinant can be formed from the coefficients of the variables excluded from an equation, this implies that the:",
+  "options": {
+   "A": "Equation is only order-condition identified",
+   "B": "Model is under-identified",
+   "C": "Equation must be estimated by OLS",
+   "D": "Equation is rank-condition identified"
+  },
+  "answer": "D",
+  "source": "FIN 323/343 past paper (idea; answer re-derived)",
+  "status": "ok",
+  "explanation": "The rank condition: an equation is identified if at least one non-zero determinant of order END − 1 can be built from the coefficients (in other equations) of the variables it excludes."
+ },
+ {
+  "id": "LAG-FIN343-149",
+  "topic": "13. The Identification Problem",
+  "question": "In a model with 3 endogenous variables and 8 variables in total, an equation contains 4 variables and passes the rank condition. The equation is:",
+  "options": {
+   "A": "Not complete",
+   "B": "Under-identified",
+   "C": "Over-identified",
+   "D": "Exactly identified"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "TV − EV = 8 − 4 = 4 > END − 1 = 2, and the rank condition holds, so the equation is over-identified."
+ },
+ {
+  "id": "LAG-FIN343-150",
+  "topic": "13. The Identification Problem",
+  "question": "In the same model (TV = 8, END = 3), the bankruptcy-cost equation BC = a₃ + β₃₁FL + γ₃₁INT + μ₃ satisfies the order condition with:",
+  "options": {
+   "A": "(8 − 3) = 5 = 5",
+   "B": "(8 − 4) = 4 > 2",
+   "C": "(8 − 3) = 5 < 2",
+   "D": "(8 − 3) = 5 > 2"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The equation contains BC, FL and INT, so EV = 3 and TV − EV = 5, which is greater than END − 1 = 2."
+ },
+ {
+  "id": "LAG-FIN343-151",
+  "topic": "13. The Identification Problem",
+  "question": "If an equation of a model is under-identified, then:",
+  "options": {
+   "A": "It must be estimated by two-stage least squares instead of OLS",
+   "B": "Its structural parameters cannot be statistically estimated",
+   "C": "Its parameters can be read from the reduced form",
+   "D": "It should be estimated by indirect least squares"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An under-identified equation has no unique statistical form, so its structural parameters cannot be recovered by any method."
+ },
+ {
+  "id": "LAG-FIN343-152",
+  "topic": "13. The Identification Problem",
+  "question": "An exactly identified equation may be estimated by:",
+  "options": {
+   "A": "No method at all",
+   "B": "Indirect least squares (ILS)",
+   "C": "Simple correlation analysis",
+   "D": "Ordinary least squares on the structural form"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ILS suits exactly identified equations, giving unique structural estimates from the reduced-form coefficients (2SLS gives the same result)."
+ },
+ {
+  "id": "LAG-FIN343-153",
+  "topic": "13. The Identification Problem",
+  "question": "An over-identified equation should be estimated with:",
+  "options": {
+   "A": "OLS applied directly to the structural equation",
+   "B": "The Durbin-Watson procedure",
+   "C": "Indirect least squares only",
+   "D": "Two-stage least squares or maximum likelihood"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ILS gives non-unique estimates for over-identified equations; 2SLS, LIML, 3SLS or FIML are used instead."
+ },
+ {
+  "id": "LAG-FIN343-154",
+  "topic": "13. The Identification Problem",
+  "question": "In the system Y₁ = α₀ + α₁Y₂ + α₂Y₃ + α₃X₁ + α₄X₂ + μ₁; Y₂ = β₀ + β₁Y₃ + β₂X₁ + μ₂; Y₃ = λ₀ + λ₁Y₂ + μ₃, the second equation is:",
+  "options": {
+   "A": "Complete but not part of an identified model",
+   "B": "Exactly identified: it meets both the order condition and the rank condition",
+   "C": "Under-identified: it meets the order condition but fails the rank condition",
+   "D": "Over-identified: it excludes more variables than needed"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Equation 2 excludes Y₁ and X₂ (2 = END − 1, so the order condition holds). Their coefficients are (−1, α₄) in equation 1 and (0, 0) in equation 3, so the only 2 × 2 determinant is zero: the rank condition fails."
+ },
+ {
+  "id": "LAG-FIN343-155",
+  "topic": "13. The Identification Problem",
+  "question": "An equation that contains every variable in a system of two or more equations is:",
+  "options": {
+   "A": "Exactly identified",
+   "B": "Under-identified",
+   "C": "Over-identified",
+   "D": "Always recursive"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "It excludes no variables, so TV − EV = 0 < END − 1: it fails the order condition and is under-identified."
+ },
+ {
+  "id": "LAG-FIN343-156",
+  "topic": "13. The Identification Problem",
+  "question": "Demand Q = α₀ + α₁P + α₂Y + u₁ and supply Q = β₀ + β₁P + u₂ (Y = income). Which statement is correct?",
+  "options": {
+   "A": "Both equations are over-identified",
+   "B": "Supply is exactly identified; demand is under-identified",
+   "C": "Demand is exactly identified; supply is under-identified",
+   "D": "Both equations are exactly identified"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "TV = 3 (Q, P, Y), END = 2. Supply excludes Y (1 = END − 1) and Y appears in demand, so supply is exactly identified. Demand excludes nothing, so it is under-identified: income shifts demand and traces out the supply curve."
+ },
+ {
+  "id": "LAG-FIN343-157",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "Which of the following is a system (full information) method of estimating simultaneous equation models?",
+  "options": {
+   "A": "Three-stage least squares (3SLS)",
+   "B": "Indirect least squares (ILS)",
+   "C": "Two-stage least squares (2SLS)",
+   "D": "Limited information maximum likelihood"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "3SLS and FIML estimate all equations together. OLS, ILS, 2SLS and LIML are single-equation (limited information) methods."
+ },
+ {
+  "id": "LAG-FIN343-158",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "The first step in the indirect least squares (ILS) method is to:",
+  "options": {
+   "A": "Derive the reduced form of the model",
+   "B": "Replace endogenous regressors with fitted values",
+   "C": "Estimate the structural equations directly by OLS",
+   "D": "Test the residuals for a unit root"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ILS: (1) derive the reduced form; (2) estimate the reduced-form coefficients by OLS; (3) express them as functions of the structural parameters; (4) solve."
+ },
+ {
+  "id": "LAG-FIN343-159",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "Indirect least squares is appropriate for estimating equations that are:",
+  "options": {
+   "A": "Exactly identified",
+   "B": "Under-identified",
+   "C": "Recursive only",
+   "D": "Over-identified"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ILS gives unique structural estimates only for exactly identified equations; over-identified equations give multiple values and under-identified ones none."
+ },
+ {
+  "id": "LAG-FIN343-160",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "The reduced form of a demand-supply model is P = 10 + 0.5Y − 2R and Q = 40 + 0.3Y + 4R, where income Y appears only in demand and rainfall R only in supply. By ILS, the slope of the supply curve (∂Q/∂P in supply) is:",
+  "options": {
+   "A": "−2.0",
+   "B": "0.6",
+   "C": "1.67",
+   "D": "13.33"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Income shifts only demand, so its effects trace out supply: β₁ = Π₂₁ ÷ Π₁₁ = 0.3 ÷ 0.5 = 0.6."
+ },
+ {
+  "id": "LAG-FIN343-161",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "The reduced form of a demand-supply model is P = 10 + 0.5Y − 2R and Q = 40 + 0.3Y + 4R, where income Y appears only in demand and rainfall R only in supply. By ILS, the slope of the demand curve (∂Q/∂P in demand) is:",
+  "options": {
+   "A": "−0.5",
+   "B": "2",
+   "C": "−2",
+   "D": "0.6"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Rainfall shifts only supply, tracing out demand: α₁ = Π₂₂ ÷ Π₁₂ = 4 ÷ (−2) = -2, a downward-sloping demand curve."
+ },
+ {
+  "id": "LAG-FIN343-162",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "The reduced form of a demand-supply model is P = 10 + 0.5Y − 2R and Q = 40 + 0.3Y + 4R, where income Y appears only in demand and rainfall R only in supply. Given the demand slope α₁ = −2, the income coefficient α₂ in the demand equation is:",
+  "options": {
+   "A": "1.3",
+   "B": "−0.7",
+   "C": "0.6",
+   "D": "0.3"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "From Π₂₁ = α₁Π₁₁ + α₂ (since Q = α₀ + α₁P + α₂Y): α₂ = Π₂₁ − α₁Π₁₁ = 0.3 − (−2)(0.5) = 0.3 + 1.0 = 1.3."
+ },
+ {
+  "id": "LAG-FIN343-163",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "In the first stage of two-stage least squares (2SLS), the researcher:",
+  "options": {
+   "A": "Regresses each endogenous regressor on all predetermined variables",
+   "B": "Regresses the dependent variable on the endogenous regressors by OLS",
+   "C": "Solves the structural equations for the reduced form by algebra",
+   "D": "Tests every variable in the model for a unit root"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Stage 1 obtains fitted values of the endogenous regressors from their reduced forms; stage 2 replaces them with these fitted values and applies OLS to the structural equation."
+ },
+ {
+  "id": "LAG-FIN343-164",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "For an exactly identified equation, the 2SLS estimates are:",
+  "options": {
+   "A": "Impossible to compute",
+   "B": "Identical to OLS on the structural equation",
+   "C": "Always larger than the ILS estimates",
+   "D": "Identical to the ILS estimates"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "When an equation is exactly identified, ILS and 2SLS give the same structural estimates; 2SLS also handles over-identified equations."
+ },
+ {
+  "id": "LAG-FIN343-165",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "Three-stage least squares (3SLS) improves on 2SLS mainly by:",
+  "options": {
+   "A": "Using the correlation of errors across the equations",
+   "B": "Removing the need to check identification",
+   "C": "Estimating each equation in complete isolation",
+   "D": "Ignoring all the predetermined variables of the system"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "3SLS applies 2SLS to every equation and then uses the estimated cross-equation error correlations (GLS on the whole system), which raises efficiency."
+ },
+ {
+  "id": "LAG-FIN343-166",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "A drawback of full information methods such as FIML compared with single-equation methods is that:",
+  "options": {
+   "A": "They can never be more efficient than OLS",
+   "B": "An error in one equation spreads to all the other equations",
+   "C": "They ignore the restrictions implied by the whole system of equations",
+   "D": "They can be used only for recursive models"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "System methods use all equations together, which is efficient when the model is right, but an error in one equation spreads to the rest. They are also computationally heavy."
+ },
+ {
+  "id": "LAG-FIN343-167",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "In a model where operating leverage (OL) is excluded from the financial leverage (FL) equation but appears in other equations, the effect of OL on FL is:",
+  "options": {
+   "A": "Impossible to measure in any form",
+   "B": "Entirely indirect, equal to its reduced-form (total) effect",
+   "C": "Entirely direct, equal to its structural coefficient in the FL equation",
+   "D": "Zero, because OL is not in the FL equation"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "OL has no direct effect on FL (zero structural coefficient), but it can affect FL through other endogenous variables. Its total effect, from the reduced form, is therefore all indirect: indirect = total − direct."
+ },
+ {
+  "id": "LAG-FIN343-168",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "OLS can be used to estimate simultaneous equation coefficients only when:",
+  "options": {
+   "A": "The sample size is larger than 30 observations",
+   "B": "The errors of all equations are correlated",
+   "C": "The equations are over-identified",
+   "D": "The model is in reduced or recursive form"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "OLS is valid only when all explanatory variables are truly exogenous, as in the reduced form or a recursive system; otherwise its estimates are biased and inconsistent."
+ }
+]

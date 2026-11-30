@@ -1,0 +1,2252 @@
+[
+ {
+  "id": "BUA323-001",
+  "topic": "1. Overview of Logistics and Supply Chain Management",
+  "question": "Supply chain management is best described as:",
+  "options": {
+   "A": "The physical movement and storage of finished goods by road, rail and water only",
+   "B": "The movement of value from the suppliers until it reaches the final consumers",
+   "C": "The advertising and selling of products to the final consumers",
+   "D": "The buying of raw materials at the lowest possible quoted price"
+  },
+  "answer": "B",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "SCM is the movement of value (goods, services, information and ideas) from the suppliers, through the organisation and distributors, until it reaches the final consumers, with value added at each stage. Physical movement of goods alone is logistics."
+ },
+ {
+  "id": "BUA323-002",
+  "topic": "1. Overview of Logistics and Supply Chain Management",
+  "question": "Logistics is best defined as:",
+  "options": {
+   "A": "The selection of suppliers on capability and antecedents",
+   "B": "The design of products that customers will value",
+   "C": "The management of the physical movement of goods",
+   "D": "The coordination of every firm from supplier to final consumer"
+  },
+  "answer": "C",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "Logistics is the management of the physical movement (and storage) of goods. It is one part of SCM, which is wider and covers purchasing, planning, production and coordination across firms."
+ },
+ {
+  "id": "BUA323-003",
+  "topic": "1. Overview of Logistics and Supply Chain Management",
+  "question": "Which statement about logistics and SCM is correct?",
+  "options": {
+   "A": "Logistics is a part of SCM, and SCM is the wider concept",
+   "B": "SCM is a part of logistics, and logistics is the wider concept",
+   "C": "SCM deals only with transport, while logistics covers purchasing",
+   "D": "Logistics and SCM mean exactly the same thing"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "All logistics is part of SCM, but not all SCM is logistics. Choosing suppliers, negotiating prices and forecasting demand are SCM activities that are not logistics."
+ },
+ {
+  "id": "BUA323-004",
+  "topic": "1. Overview of Logistics and Supply Chain Management",
+  "question": "In a supply chain, the funds (money) flow mainly moves:",
+  "options": {
+   "A": "In both directions equally, like information",
+   "B": "Downstream, from the supplier towards the final customer at each stage",
+   "C": "Upstream, from the customer back towards the supplier",
+   "D": "Only between the firm and its distributors"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Money flows mainly upstream, from customers paying for goods back towards suppliers. Products flow mainly downstream, while information flows both ways."
+ },
+ {
+  "id": "BUA323-005",
+  "topic": "1. Overview of Logistics and Supply Chain Management",
+  "question": "Which of these is a support activity in Porter's value chain?",
+  "options": {
+   "A": "Outbound logistics",
+   "B": "Operations",
+   "C": "Inbound logistics",
+   "D": "Procurement"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Procurement (purchasing) is one of Porter's four support activities, with firm infrastructure, human resource management and technology development. Inbound logistics, operations and outbound logistics are primary activities."
+ },
+ {
+  "id": "BUA323-006",
+  "topic": "1. Overview of Logistics and Supply Chain Management",
+  "question": "A mill buys a bag of maize for ₦45,000 and sells the flour for ₦62,000. The value added by the mill is:",
+  "options": {
+   "A": "₦45,000",
+   "B": "₦17,000",
+   "C": "₦62,000",
+   "D": "₦107,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Value added = selling price − cost of the input = ₦62,000 − ₦45,000 = ₦17,000."
+ },
+ {
+  "id": "BUA323-007",
+  "topic": "1. Overview of Logistics and Supply Chain Management",
+  "question": "In supplier selection, 'antecedents' refers to the supplier's:",
+  "options": {
+   "A": "Track record and history of past performance",
+   "B": "Number of alternative suppliers available",
+   "C": "Ability to understand and support the buyer's organisational goals",
+   "D": "Lowest quoted price for the order"
+  },
+  "answer": "A",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "Antecedents means what came before: the supplier's track record, reputation and reliability with other buyers. Capability, understanding of the firm's goals and multiple options are the other selection points."
+ },
+ {
+  "id": "BUA323-008",
+  "topic": "1. Overview of Logistics and Supply Chain Management",
+  "question": "Why is 'multiple options' a point in selecting the right supplier?",
+  "options": {
+   "A": "A failure by one supplier will not stop the firm's production",
+   "B": "Buyers are required by law to use at least three suppliers",
+   "C": "Several suppliers always charge lower prices than one",
+   "D": "It removes the need to check any supplier's capability or past track record"
+  },
+  "answer": "A",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "Having alternative suppliers spreads risk, so if one supplier fails, others can keep production going. It does not guarantee lower prices; single sourcing can sometimes bring better prices through volume."
+ },
+ {
+  "id": "BUA323-009",
+  "topic": "1. Overview of Logistics and Supply Chain Management",
+  "question": "In the Dangote Refinery example, AGO stands for:",
+  "options": {
+   "A": "Aviation Grade Oil (jet fuel)",
+   "B": "Associated Gas Output (LPG)",
+   "C": "Automotive Gas Oil (diesel)",
+   "D": "Automotive Grade Octane (petrol)"
+  },
+  "answer": "C",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "AGO is Automotive Gas Oil, which is diesel. PMS is petrol, DPK is kerosene and LPG is cooking gas."
+ },
+ {
+  "id": "BUA323-010",
+  "topic": "1. Overview of Logistics and Supply Chain Management",
+  "question": "DPK, one of the products of the Dangote Refinery, stands for:",
+  "options": {
+   "A": "Distilled Petrol Kerosene",
+   "B": "Domestic Propane Kit",
+   "C": "Diesel Petroleum Kerosene",
+   "D": "Dual Purpose Kerosene"
+  },
+  "answer": "D",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "DPK stands for Dual Purpose Kerosene (household kerosene). The other refinery products are PMS (petrol), AGO (diesel) and LPG (cooking gas)."
+ },
+ {
+  "id": "BUA323-011",
+  "topic": "1. Overview of Logistics and Supply Chain Management",
+  "question": "Which of the '7 Rs' of logistics is correctly stated?",
+  "options": {
+   "A": "The right supplier with the right brand and right recipe",
+   "B": "The right staff with the right salary on the right shift",
+   "C": "The right advert on the right media channel at the right price",
+   "D": "The right product in the right quantity at the right cost"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The 7 Rs are the right product, quantity, condition, place, time, customer and cost. The other statements mix in marketing, branding and staffing ideas that are not part of the 7 Rs."
+ },
+ {
+  "id": "BUA323-012",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "Which list gives the six elements of SCM covered in this course?",
+  "options": {
+   "A": "Suppliers, planning, marketing, inventory, finance, transportation, pricing",
+   "B": "Customers, pricing, promotion, place, production, transportation",
+   "C": "Planning, sourcing, making, delivering, returning, enabling",
+   "D": "Customers, planning, purchasing, inventory, production, transportation"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Customers, planning, purchasing, inventory, production and transportation are the six elements of SCM. Plan, source, make, deliver, return and enable are the SCOR processes, not these elements."
+ },
+ {
+  "id": "BUA323-013",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "Choosing where to build a new distribution centre is which level of supply chain decision?",
+  "options": {
+   "A": "Tactical",
+   "B": "Strategic",
+   "C": "Operational",
+   "D": "Transactional"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Locating facilities is a strategic (design) decision: long term, costly and hard to reverse. Operational decisions are daily, such as scheduling deliveries."
+ },
+ {
+  "id": "BUA323-014",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "The bullwhip effect describes:",
+  "options": {
+   "A": "Products moving faster downstream when transport improves",
+   "B": "Small changes in customer demand growing into larger order swings upstream",
+   "C": "Suppliers cutting prices to win orders from manufacturers",
+   "D": "Customer demand falling sharply after a price increase announced at the retailer"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In the bullwhip effect, small changes in real customer demand become bigger and bigger swings in orders as you move upstream from retailer to wholesaler to manufacturer to supplier."
+ },
+ {
+  "id": "BUA323-015",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "Which of these is one of the four causes of the bullwhip effect identified by Lee, Padmanabhan and Whang (1997)?",
+  "options": {
+   "A": "Stable everyday pricing",
+   "B": "Sharing real sales data",
+   "C": "Smaller, more frequent orders",
+   "D": "Order batching"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Order batching is one of the four causes, with demand forecast updating, price fluctuations, and rationing and shortage gaming. Sharing sales data, stable prices and smaller frequent orders are remedies."
+ },
+ {
+  "id": "BUA323-016",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "Procurement differs from purchasing because procurement:",
+  "options": {
+   "A": "Covers the whole process from identifying needs to managing suppliers",
+   "B": "Is limited to buying finished goods for resale",
+   "C": "Refers only to the buying transaction itself, without supplier selection",
+   "D": "Is done only by government agencies under public procurement law"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Procurement is wider: identifying needs, selecting suppliers, contracting, buying, receiving, paying and managing supplier relationships. Purchasing is the buying transaction within it."
+ },
+ {
+  "id": "BUA323-017",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "Which of these is NOT one of the four types of inventory?",
+  "options": {
+   "A": "Safety margin",
+   "B": "MRO supplies",
+   "C": "Work-in-progress",
+   "D": "Raw materials"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Safety margin is not an inventory type. The four types are raw materials, work-in-progress, finished goods and MRO supplies; safety stock is a reason for holding inventory, not a type."
+ },
+ {
+  "id": "BUA323-018",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "A bakery uses 12,000 bags of flour a year. Each order costs ₦5,000 and holding one bag for a year costs ₦480. The EOQ is:",
+  "options": {
+   "A": "24 bags",
+   "B": "500 bags",
+   "C": "1,000 bags",
+   "D": "250 bags"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "EOQ = √(2DS ÷ H) = √(2 × 12,000 × 5,000 ÷ 480) = √250,000 = 500 bags."
+ },
+ {
+  "id": "BUA323-019",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "Using an EOQ of 500 bags and annual demand of 12,000 bags, how many orders are placed in a year?",
+  "options": {
+   "A": "500",
+   "B": "48",
+   "C": "12",
+   "D": "24"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Number of orders = annual demand ÷ EOQ = 12,000 ÷ 500 = 24 orders."
+ },
+ {
+  "id": "BUA323-020",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "At the economic order quantity:",
+  "options": {
+   "A": "Holding cost is zero because stock arrives just in time",
+   "B": "Annual ordering cost equals annual holding cost",
+   "C": "Stockout cost is zero and holding cost is at its highest",
+   "D": "Annual ordering cost is twice annual holding cost"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The EOQ minimises the total of ordering and holding cost, and at that point the annual ordering cost equals the annual holding cost."
+ },
+ {
+  "id": "BUA323-021",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "A distributor sells 18,000 crates a year. Each order costs ₦8,000 and holding one crate for a year costs ₦320. The EOQ, to the nearest crate, is:",
+  "options": {
+   "A": "949 crates",
+   "B": "1,342 crates",
+   "C": "900 crates",
+   "D": "474 crates"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "EOQ = √(2 × 18,000 × 8,000 ÷ 320) = √900,000 ≈ 948.68, about 949 crates."
+ },
+ {
+  "id": "BUA323-022",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "Which mode of transport is fastest but most expensive, and suits urgent, light or high-value goods?",
+  "options": {
+   "A": "Air",
+   "B": "Rail",
+   "C": "Pipeline",
+   "D": "Water"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Air is the fastest and most expensive mode, used for urgent, light or high-value goods. Water is cheapest per tonne but slowest; pipelines carry liquids and gases."
+ },
+ {
+  "id": "BUA323-023",
+  "topic": "2. Scope of Logistics and SCM, and the Elements of SCM",
+  "question": "A computer maker keeps parts in stock and assembles each computer only after an order arrives. This production approach is:",
+  "options": {
+   "A": "Assemble-to-order",
+   "B": "Make-to-stock",
+   "C": "Continuous mass production",
+   "D": "Make-to-order from raw materials"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Assemble-to-order keeps parts ready and assembles once the customer orders, combining push (stocking parts) with pull (assembly on order)."
+ },
+ {
+  "id": "BUA323-024",
+  "topic": "3. Functions, Goals and Components of SCM",
+  "question": "Which list gives the six processes of the SCOR model?",
+  "options": {
+   "A": "Source, Store, Ship, Sell, Service, Support",
+   "B": "Plan, Organise, Lead, Control, Return, Enable",
+   "C": "Plan, Source, Make, Deliver, Return, Enable",
+   "D": "Plan, Price, Promote, Place, Return, Enable"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Plan, Source, Make, Deliver, Return and Enable are the six processes of the classic SCOR model (up to SCOR 12.0)."
+ },
+ {
+  "id": "BUA323-025",
+  "topic": "3. Functions, Goals and Components of SCM",
+  "question": "Supply chain surplus is:",
+  "options": {
+   "A": "Total revenue of the manufacturer minus its own production and selling cost",
+   "B": "Value of the product to the customer minus total supply chain cost",
+   "C": "The difference between retail price and wholesale price",
+   "D": "The extra stock held at the end of the year"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Supply chain surplus = value to the customer − total cost of the whole supply chain. The overall goal of SCM is to maximise it."
+ },
+ {
+  "id": "BUA323-026",
+  "topic": "3. Functions, Goals and Components of SCM",
+  "question": "A customer values a carton of juice at ₦6,000 and the total supply chain cost is ₦4,200. The supply chain surplus is:",
+  "options": {
+   "A": "₦4,200",
+   "B": "₦6,000",
+   "C": "₦10,200",
+   "D": "₦1,800"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Supply chain surplus = ₦6,000 − ₦4,200 = ₦1,800."
+ },
+ {
+  "id": "BUA323-027",
+  "topic": "3. Functions, Goals and Components of SCM",
+  "question": "According to Fisher (1997), a functional product with stable, predictable demand needs:",
+  "options": {
+   "A": "A risk-hedging supply chain",
+   "B": "An agile supply chain",
+   "C": "A responsive supply chain",
+   "D": "An efficient supply chain"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Fisher argued that functional products with stable demand need efficient (low-cost) supply chains, while innovative products with unpredictable demand need responsive ones."
+ },
+ {
+  "id": "BUA323-028",
+  "topic": "3. Functions, Goals and Components of SCM",
+  "question": "Which of these is a cross-functional driver of supply chain performance (Chopra and Meindl)?",
+  "options": {
+   "A": "Transportation",
+   "B": "Inventory",
+   "C": "Pricing",
+   "D": "Facilities"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Information, sourcing and pricing are the cross-functional drivers; facilities, inventory and transportation are the logistical drivers."
+ },
+ {
+  "id": "BUA323-029",
+  "topic": "3. Functions, Goals and Components of SCM",
+  "question": "The 'sourcing' driver of supply chain performance concerns:",
+  "options": {
+   "A": "Where plants, warehouses and retail stores are located and how big each one is",
+   "B": "Which transport modes and routes are used between stages",
+   "C": "How much the firm charges and how that affects demand",
+   "D": "Who performs each activity: in-house or outsourced, and which suppliers"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Sourcing is about who performs each supply chain activity, whether in-house or outsourced, and which suppliers are used. Facilities, pricing and transportation are separate drivers."
+ },
+ {
+  "id": "BUA323-030",
+  "topic": "3. Functions, Goals and Components of SCM",
+  "question": "Supply chain visibility means:",
+  "options": {
+   "A": "Advertising the firm's supply chain and its delivery promises to the general public",
+   "B": "Reducing the number of firms in the chain",
+   "C": "Keeping supplier information secret from competitors and other partners in the chain",
+   "D": "Being able to see what is happening across the chain, such as stock and shipments"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Visibility is the ability to see stock levels, shipments and demand across the chain, so problems can be spotted and acted on early."
+ },
+ {
+  "id": "BUA323-031",
+  "topic": "3. Functions, Goals and Components of SCM",
+  "question": "Supply chain resilience is the ability of a supply chain to:",
+  "options": {
+   "A": "Prepare for, withstand and recover from disruptions",
+   "B": "Operate at the lowest possible cost in all conditions",
+   "C": "Avoid holding any inventory at all",
+   "D": "Grow its sales faster than its competitors every year"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Resilience is the ability to prepare for, withstand and recover from disruptions such as port congestion, fuel scarcity or a supplier shutdown."
+ },
+ {
+  "id": "BUA323-032",
+  "topic": "3. Functions, Goals and Components of SCM",
+  "question": "Which statement about collaboration and integration is correct?",
+  "options": {
+   "A": "Collaboration and integration mean exactly the same thing",
+   "B": "Integration is the behaviour; collaboration is the result of acting as one system",
+   "C": "Integration happens only inside one department",
+   "D": "Collaboration is the behaviour; integration is the result of acting as one system"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Collaboration is the behaviour of working together and sharing information and resources; integration is the result, where the chain plans and acts as one system."
+ },
+ {
+  "id": "BUA323-033",
+  "topic": "3. Functions, Goals and Components of SCM",
+  "question": "Which of these is NOT one of the functions of SCM?",
+  "options": {
+   "A": "Supplier relationship management (SRM)",
+   "B": "Returns management",
+   "C": "Setting the national interest rate",
+   "D": "Demand planning and forecasting"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Setting interest rates is a central bank job, not an SCM function. SCM functions include purchasing, operations, logistics, inventory, demand planning, information, supplier relationships, customer service, returns and network design."
+ },
+ {
+  "id": "BUA323-034",
+  "topic": "3. Functions, Goals and Components of SCM",
+  "question": "A responsive supply chain is best suited to:",
+  "options": {
+   "A": "Bulk commodities sold mainly on price",
+   "B": "Functional products with stable, predictable demand, such as salt and sugar",
+   "C": "Products with no competitors and fixed demand",
+   "D": "Innovative products with unpredictable demand, such as new phones"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Responsive chains aim at speed and flexibility and suit innovative products with unpredictable demand, such as fashion items and new phones."
+ },
+ {
+  "id": "BUA323-035",
+  "topic": "4. Green Supply Chain",
+  "question": "A supply disruption happens when:",
+  "options": {
+   "A": "Customers return faulty goods to the manufacturer",
+   "B": "A firm switches from road to rail transport",
+   "C": "A firm decides to change its main supplier of raw materials for a cheaper one",
+   "D": "Something alters the flow of the supply chain, delaying or stopping supply"
+  },
+  "answer": "D",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "A supply disruption happens when something alters the flow of the supply chain, thereby delaying or stopping supply. It raises production cost and leads to an overall increase in price."
+ },
+ {
+  "id": "BUA323-036",
+  "topic": "4. Green Supply Chain",
+  "question": "A supply disruption usually results in:",
+  "options": {
+   "A": "An increase in production cost and an overall increase in price",
+   "B": "Higher quality products at the same price",
+   "C": "A fall in production cost and lower prices for consumers in the long run",
+   "D": "No change in cost, only a change in suppliers"
+  },
+  "answer": "A",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "An increase in production cost and an overall increase in price: when supply is delayed or stopped, production cost rises and prices go up overall, for example petrol prices rising when a major oil shipping route is blocked."
+ },
+ {
+  "id": "BUA323-037",
+  "topic": "4. Green Supply Chain",
+  "question": "In its simple definition, green SCM means that:",
+  "options": {
+   "A": "All supply chain activities should be eco-friendly with little or no ecological footprint",
+   "B": "Products must be coloured or labelled green to show customers their quality and freshness",
+   "C": "The firm must pay environmental taxes to the government",
+   "D": "Only the transport unit of the firm must replace its petrol vehicles with electric vehicles"
+  },
+  "answer": "A",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "Green SCM means all supply chain activities should be eco-friendly, leave little or no ecological footprint and achieve environmental sustainability; it also means engaging policies targeted at environmental sustainability."
+ },
+ {
+  "id": "BUA323-038",
+  "topic": "4. Green Supply Chain",
+  "question": "Green logistics (green transportation) means:",
+  "options": {
+   "A": "Transporting only agricultural products from farms to markets",
+   "B": "Using eco-friendly transport modes to reduce or eliminate carbon emission",
+   "C": "Painting delivery vans green to show concern for nature",
+   "D": "Moving goods only at night to avoid traffic congestion and reduce delivery delays"
+  },
+  "answer": "B",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "Green logistics is making use of eco-friendly modes of transportation, such as EVs, solar-powered cars and CNG cars, to reduce or eliminate carbon emission."
+ },
+ {
+  "id": "BUA323-039",
+  "topic": "4. Green Supply Chain",
+  "question": "Which of these is an example of green transportation?",
+  "options": {
+   "A": "CNG cars",
+   "B": "Older petrol trucks",
+   "C": "Diesel generators",
+   "D": "Petrol motorcycles"
+  },
+  "answer": "A",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "CNG cars are an example of eco-friendly transport, alongside electric vehicles and solar-powered cars, because they reduce carbon emission."
+ },
+ {
+  "id": "BUA323-040",
+  "topic": "4. Green Supply Chain",
+  "question": "In green SCM, the production unit should use materials that are:",
+  "options": {
+   "A": "Cheap, imported and quickly disposable",
+   "B": "Single-use, light and coloured",
+   "C": "Hazardous but low cost",
+   "D": "Recyclable, reusable and durable"
+  },
+  "answer": "D",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "Recyclable, reusable and durable materials: in green SCM the production unit uses materials that can be recycled, reused and last long."
+ },
+ {
+  "id": "BUA323-041",
+  "topic": "4. Green Supply Chain",
+  "question": "Which of these is an advantage of green SCM?",
+  "options": {
+   "A": "Increases the firm's carbon emission",
+   "B": "Reduces conflict between firms and residents over environmental impact",
+   "C": "Guarantees higher selling prices for every product the firm makes",
+   "D": "Removes the need for any environmental regulation by government agencies"
+  },
+  "answer": "B",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "Green SCM reduces conflict between firms and residents over the environmental impact of production (the Niger Delta crude oil example). Other advantages include sustainability, efficient use of resources, lower cost and public health and safety."
+ },
+ {
+  "id": "BUA323-042",
+  "topic": "4. Green Supply Chain",
+  "question": "Which of these is a problem of green SCM?",
+  "options": {
+   "A": "Lower cost of living",
+   "B": "Efficient use of resources",
+   "C": "High initial start-up cost",
+   "D": "Protection of future generations"
+  },
+  "answer": "C",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "High initial start-up cost is a problem of green SCM, along with lack of technical skillset, poor maintenance structure and environmental pollution. The other options are advantages of green SCM."
+ },
+ {
+  "id": "BUA323-043",
+  "topic": "4. Green Supply Chain",
+  "question": "LASEPA is the:",
+  "options": {
+   "A": "Lagos State Environmental Planning Association",
+   "B": "Lagos State Environmental Protection Agency",
+   "C": "Lagos State Energy and Petroleum Authority",
+   "D": "Lagos State Electricity and Power Agency"
+  },
+  "answer": "B",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "LASEPA is the Lagos State Environmental Protection Agency, which regulates the environmental impact of firms in Lagos."
+ },
+ {
+  "id": "BUA323-044",
+  "topic": "4. Green Supply Chain",
+  "question": "NESREA, which enforces environmental standards and regulations in Nigeria, was established in:",
+  "options": {
+   "A": "1988",
+   "B": "2021",
+   "C": "2007",
+   "D": "1999"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NESREA (National Environmental Standards and Regulations Enforcement Agency) was established in 2007. Nigeria's Climate Change Act was signed in 2021."
+ },
+ {
+  "id": "BUA323-045",
+  "topic": "4. Green Supply Chain",
+  "question": "Under Extended Producer Responsibility (EPR), producers are responsible for:",
+  "options": {
+   "A": "Paying the salaries of their distributors' and retailers' sales staff",
+   "B": "Setting the retail price of their products",
+   "C": "Their products and packaging after use, including collection and recycling",
+   "D": "Only the quality of their products at the factory gate, before sale to distributors"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "EPR makes producers responsible for their products and packaging after use, including collection and recycling. This is why Nigerian food and beverage firms fund recycling schemes."
+ },
+ {
+  "id": "BUA323-046",
+  "topic": "4. Green Supply Chain",
+  "question": "Scope 2 emissions under the GHG Protocol are:",
+  "options": {
+   "A": "Direct emissions from the firm's own vehicles and generators",
+   "B": "Indirect emissions from the electricity or energy a firm buys",
+   "C": "Emissions from suppliers, transport by others and the use of the firm's products",
+   "D": "Emissions from natural sources such as volcanoes"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Scope 2 covers indirect emissions from purchased electricity or energy. Scope 1 is direct emissions from sources the firm owns; Scope 3 is all other value-chain emissions, including suppliers."
+ },
+ {
+  "id": "BUA323-047",
+  "topic": "5. Supply Chain Strategies",
+  "question": "Strategic fit means that:",
+  "options": {
+   "A": "The competitive strategy and the supply chain strategy aim at the same goal",
+   "B": "The supply chain is as responsive as possible for every product the firm sells",
+   "C": "Production capacity exactly equals warehouse capacity",
+   "D": "The firm uses the same supplier for every material"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Strategic fit means the competitive strategy and supply chain strategy share the same goal, for example low price matched with a low-cost chain. It does not mean maximum responsiveness for everything."
+ },
+ {
+  "id": "BUA323-048",
+  "topic": "5. Supply Chain Strategies",
+  "question": "Under Hau Lee's (2002) framework, a product with stable demand but uncertain supply needs which strategy?",
+  "options": {
+   "A": "Agile",
+   "B": "Risk-hedging",
+   "C": "Responsive",
+   "D": "Efficient (lowest cost)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Low demand uncertainty with high supply uncertainty calls for a risk-hedging chain, which pools and shares resources such as safety stock and suppliers."
+ },
+ {
+  "id": "BUA323-049",
+  "topic": "5. Supply Chain Strategies",
+  "question": "One objective of a supply chain strategy is to make goods available according to the 7 Rs. Which list gives the 7 Rs?",
+  "options": {
+   "A": "Right product, price, promotion, place, time, supplier and advert",
+   "B": "Right product, quantity, quality, price, people, process and profit",
+   "C": "Right supplier, quantity, condition, place, time, brand and packaging",
+   "D": "Right product, quantity, condition, place, time, customer and cost"
+  },
+  "answer": "D",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "The 7 Rs are getting the right product, in the right quantity, in the right condition, to the right place, at the right time, to the right customer, at the right cost. Price, promotion, supplier, brand, people and profit are not among them."
+ },
+ {
+  "id": "BUA323-050",
+  "topic": "5. Supply Chain Strategies",
+  "question": "In lean thinking, which of these is one of the seven wastes?",
+  "options": {
+   "A": "Overproduction",
+   "B": "Preventive maintenance",
+   "C": "Customer feedback",
+   "D": "Information sharing"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Overproduction is one of the seven wastes (TIMWOOD): transport, inventory, motion, waiting, overproduction, over-processing and defects."
+ },
+ {
+  "id": "BUA323-051",
+  "topic": "5. Supply Chain Strategies",
+  "question": "Cost leadership, which a supply chain strategy supports by keeping costs low, is best described as:",
+  "options": {
+   "A": "Fisher's (1997) rule of matching responsive supply chains to innovative products with unpredictable demand",
+   "B": "One of Porter's generic strategies: offering unique products that customers will pay a premium price for",
+   "C": "One of Porter's generic strategies: becoming the lowest-cost producer in the industry while maintaining quality",
+   "D": "Becoming the lowest-cost producer in the industry by cutting product quality to the minimum customers accept"
+  },
+  "answer": "C",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "Cost leadership is Michael Porter's generic strategy in which a firm aims to be the lowest-cost producer in its industry while maintaining quality; it can then sell cheaper to attract customers or charge the prevailing price and earn higher margins. Offering unique products at a premium is differentiation, and cutting quality is not part of cost leadership."
+ },
+ {
+  "id": "BUA323-052",
+  "topic": "5. Supply Chain Strategies",
+  "question": "A leagile supply chain is:",
+  "options": {
+   "A": "Agile upstream and lean downstream of the decoupling point",
+   "B": "Lean at every stage with no decoupling point",
+   "C": "Agile at every stage with no stock held anywhere",
+   "D": "Lean upstream and agile downstream of the decoupling point"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A leagile chain uses lean methods upstream of the decoupling point (efficient batches from forecasts) and agile methods downstream (quick response to actual orders)."
+ },
+ {
+  "id": "BUA323-053",
+  "topic": "5. Supply Chain Strategies",
+  "question": "Decisions on inventory policy, demand forecasts and production plans for the coming months are which level of supply chain decision?",
+  "options": {
+   "A": "Routine",
+   "B": "Tactical",
+   "C": "Strategic",
+   "D": "Operational"
+  },
+  "answer": "B",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "Tactical decisions are medium-term decisions that translate strategic objectives into actionable plans, such as inventory policy, demand forecasts, capacity allocation, production plans and procurement schedules. Strategic decisions set the long-term structure of the chain, and operational decisions carry out daily activities."
+ },
+ {
+  "id": "BUA323-054",
+  "topic": "5. Supply Chain Strategies",
+  "question": "A pull strategy is one in which:",
+  "options": {
+   "A": "Production is triggered by actual customer orders",
+   "B": "Production is based on forecasts made months ahead",
+   "C": "Retailers must accept whatever the factory sends",
+   "D": "Goods are made in large batches and stored"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In a pull strategy, actual customer orders trigger production and distribution (make-to-order). A push strategy works from forecasts."
+ },
+ {
+  "id": "BUA323-055",
+  "topic": "5. Supply Chain Strategies",
+  "question": "Postponement (delayed differentiation) means:",
+  "options": {
+   "A": "Cancelling orders when demand falls",
+   "B": "Holding stock in the factory for as long as possible before shipping it out",
+   "C": "Delaying the final form or packaging of a product until demand is known",
+   "D": "Delaying payment to suppliers to improve the firm's cash-to-cash cycle and cash flow"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Postponement delays the final form, assembly, packaging or location of a product until real customer demand is known, lowering the risk of making the wrong product."
+ },
+ {
+  "id": "BUA323-056",
+  "topic": "5. Supply Chain Strategies",
+  "question": "Which supply chain model suits trendy products with short life cycles, where speed to market is everything?",
+  "options": {
+   "A": "Custom-configured model",
+   "B": "Fast-chain model",
+   "C": "Continuous-flow model",
+   "D": "Efficient-chain model"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The fast-chain model suits trendy products with short life cycles, such as fashion. Continuous-flow suits stable high-volume demand."
+ },
+ {
+  "id": "BUA323-057",
+  "topic": "5. Supply Chain Strategies",
+  "question": "Which of these is an objective of a supply chain strategy?",
+  "options": {
+   "A": "Raising prices whenever demand rises",
+   "B": "Holding as much stock as possible at every stage of the chain",
+   "C": "Minimising costs without compromising product quality",
+   "D": "Relying on one single supplier to simplify every purchase"
+  },
+  "answer": "C",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "Minimising procurement, production, inventory, transportation and distribution costs without compromising product quality is an objective of a supply chain strategy. The other objectives are the 7 Rs, eliminating unnecessary activities and waste, quick response to market changes, and adjustment to changes in demand and supply. Excess stock and dependence on a single source work against these aims."
+ },
+ {
+  "id": "BUA323-058",
+  "topic": "6. Outsourcing of Supply Chain Activities",
+  "question": "Outsourcing is:",
+  "options": {
+   "A": "Bringing an activity back to the home country",
+   "B": "Moving an activity to the firm's own factory or office located in another country",
+   "C": "Performing an activity with the firm's own staff",
+   "D": "Contracting an external firm to perform an activity that could be done in-house"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Outsourcing means contracting an outside firm to do an activity the firm used to do, or could do, itself. Captive offshoring, reshoring and insourcing are the other descriptions."
+ },
+ {
+  "id": "BUA323-059",
+  "topic": "6. Outsourcing of Supply Chain Activities",
+  "question": "Bringing an activity back to the home country is called:",
+  "options": {
+   "A": "Outsourcing",
+   "B": "Reshoring",
+   "C": "Offshoring",
+   "D": "Nearshoring"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Reshoring brings an activity back home. Offshoring moves it to another country; nearshoring moves it to a nearby country."
+ },
+ {
+  "id": "BUA323-060",
+  "topic": "6. Outsourcing of Supply Chain Activities",
+  "question": "Which statement best separates outsourcing from offshoring?",
+  "options": {
+   "A": "Outsourcing is about who does the work; offshoring is about where it is done",
+   "B": "Both terms mean hiring a foreign firm",
+   "C": "Outsourcing is about where the work is done; offshoring is about who does it",
+   "D": "Offshoring always uses an outside firm"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Outsourcing concerns who performs the work (an outside firm); offshoring concerns where it is done (another country). A firm can offshore to its own facility abroad."
+ },
+ {
+  "id": "BUA323-061",
+  "topic": "6. Outsourcing of Supply Chain Activities",
+  "question": "A core competency is:",
+  "options": {
+   "A": "Any activity that a 3PL or other outside provider can perform more cheaply",
+   "B": "A routine support activity such as cleaning, catering or security",
+   "C": "The firm's largest cost item in a given year",
+   "D": "A capability that gives the firm competitive advantage and is hard to copy"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A core competency (Prahalad and Hamel, 1990) gives the firm its competitive advantage and is hard for rivals to copy. The general rule is to keep core competencies in-house."
+ },
+ {
+  "id": "BUA323-062",
+  "topic": "6. Outsourcing of Supply Chain Activities",
+  "question": "Which of these is a benefit of outsourcing?",
+  "options": {
+   "A": "Loss of in-house skills and knowledge over time",
+   "B": "Dependence on the provider for key work",
+   "C": "Hidden contract and monitoring costs",
+   "D": "Turning fixed costs into variable costs"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Outsourcing lets the firm pay for services as it uses them, turning fixed costs into variable costs. The other options are risks of outsourcing."
+ },
+ {
+  "id": "BUA323-063",
+  "topic": "6. Outsourcing of Supply Chain Activities",
+  "question": "Which of these is a risk of outsourcing?",
+  "options": {
+   "A": "Focus on core competencies",
+   "B": "Access to specialist expertise and technology",
+   "C": "Loss of control over quality and timing",
+   "D": "Lower capital investment in trucks and warehouses"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Loss of control over quality, timing and methods is a key risk. The other options are benefits of outsourcing."
+ },
+ {
+  "id": "BUA323-064",
+  "topic": "6. Outsourcing of Supply Chain Activities",
+  "question": "A logistics provider that offers several integrated services such as transport, warehousing and distribution is a:",
+  "options": {
+   "A": "5PL",
+   "B": "2PL",
+   "C": "3PL",
+   "D": "1PL"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A third-party logistics (3PL) provider offers several integrated logistics services. A 2PL is an asset-based carrier for one leg; a 1PL is the firm doing it itself."
+ },
+ {
+  "id": "BUA323-065",
+  "topic": "6. Outsourcing of Supply Chain Activities",
+  "question": "A lead logistics provider that manages the whole supply chain, including coordinating several 3PLs, is a:",
+  "options": {
+   "A": "1PL",
+   "B": "4PL",
+   "C": "2PL",
+   "D": "3PL"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A fourth-party logistics (4PL) provider manages and integrates the whole chain, often without owning trucks or warehouses, and coordinates other providers."
+ },
+ {
+  "id": "BUA323-066",
+  "topic": "6. Outsourcing of Supply Chain Activities",
+  "question": "A firm that moves and stores its own goods with its own trucks and warehouses is practising:",
+  "options": {
+   "A": "Third-party logistics (3PL)",
+   "B": "First-party logistics (1PL)",
+   "C": "Second-party logistics (2PL)",
+   "D": "Fourth-party logistics (4PL)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "First-party logistics means the firm handles its own logistics with its own resources."
+ },
+ {
+  "id": "BUA323-067",
+  "topic": "6. Outsourcing of Supply Chain Activities",
+  "question": "A service level agreement (SLA) in an outsourcing contract states:",
+  "options": {
+   "A": "The selling price of the client's products in each market it serves",
+   "B": "The list of the client's competitors",
+   "C": "The standard of service the provider must deliver and what happens if it is missed",
+   "D": "The salary and working hours of each worker employed by the provider"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The SLA sets the required service standard (for example 98% on-time delivery) and the consequences if it is not met."
+ },
+ {
+  "id": "BUA323-068",
+  "topic": "6. Outsourcing of Supply Chain Activities",
+  "question": "Which of these is NOT one of the steps in outsourcing a supply chain activity?",
+  "options": {
+   "A": "Negotiating the contract and service level agreement",
+   "B": "Analysing costs and benefits (make-or-buy)",
+   "C": "Advertising the provider's services to customers",
+   "D": "Monitoring performance with KPIs"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Advertising the provider's services is not a step. The steps are: identify the activity, analyse costs and benefits, define requirements, select a provider, negotiate the contract and SLA, manage the transition, and monitor with KPIs."
+ },
+ {
+  "id": "BUA323-069",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "A distributor received 400 orders and filled 368 completely from stock. Its order fill rate is:",
+  "options": {
+   "A": "86%",
+   "B": "8%",
+   "C": "92%",
+   "D": "108.7%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Fill rate = orders filled completely from stock ÷ total orders × 100 = 368 ÷ 400 × 100 = 92%."
+ },
+ {
+  "id": "BUA323-070",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "Of 500 deliveries, 450 arrived on time and in full. The OTIF rate is:",
+  "options": {
+   "A": "90%",
+   "B": "10%",
+   "C": "111.1%",
+   "D": "95%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "OTIF = orders delivered on time and complete ÷ total orders delivered × 100 = 450 ÷ 500 × 100 = 90%."
+ },
+ {
+  "id": "BUA323-071",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "On-time 95%, complete 92%, damage-free 98%, correct documents 99%. The perfect order rate is about:",
+  "options": {
+   "A": "92.0%",
+   "B": "84.8%",
+   "C": "96.0%",
+   "D": "99.0%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Perfect order rate = 0.95 × 0.92 × 0.98 × 0.99 ≈ 0.848, about 84.8%. The parts are multiplied, not averaged (the average, 96%, overstates performance)."
+ },
+ {
+  "id": "BUA323-072",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "Cost of goods sold is ₦60 million, opening inventory ₦9 million and closing inventory ₦11 million. Inventory turnover is:",
+  "options": {
+   "A": "6.7 times",
+   "B": "10 times",
+   "C": "6 times",
+   "D": "5.5 times"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Average inventory = (₦9m + ₦11m) ÷ 2 = ₦10m. Inventory turnover = COGS ÷ average inventory = ₦60m ÷ ₦10m = 6 times."
+ },
+ {
+  "id": "BUA323-073",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "If inventory turnover is 6 times a year, days of inventory is about:",
+  "options": {
+   "A": "2,190 days",
+   "B": "61 days",
+   "C": "36 days",
+   "D": "6 days"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Days of inventory = 365 ÷ inventory turnover = 365 ÷ 6 ≈ 60.8, about 61 days."
+ },
+ {
+  "id": "BUA323-074",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "Days inventory outstanding is 61, days sales outstanding 30, and days payables outstanding 45. The cash-to-cash cycle is:",
+  "options": {
+   "A": "46 days",
+   "B": "16 days",
+   "C": "136 days",
+   "D": "76 days"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cash-to-cash cycle = DIO + DSO − DPO = 61 + 30 − 45 = 46 days."
+ },
+ {
+  "id": "BUA323-075",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "Which of these would shorten a firm's cash-to-cash cycle?",
+  "options": {
+   "A": "Paying suppliers earlier than the agreed date",
+   "B": "Holding more inventory for longer",
+   "C": "Collecting cash from customers sooner",
+   "D": "Giving customers longer credit"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Collecting cash from customers sooner lowers days sales outstanding and so shortens the cash-to-cash cycle (DIO + DSO − DPO). More stock, paying suppliers earlier and longer customer credit all lengthen it."
+ },
+ {
+  "id": "BUA323-076",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "Which SCOR performance attribute is internal-facing?",
+  "options": {
+   "A": "Asset management efficiency",
+   "B": "Responsiveness to customers",
+   "C": "Reliability of delivery",
+   "D": "Agility in disruptions"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cost and asset management efficiency are internal-facing. Reliability, responsiveness and agility are customer-facing."
+ },
+ {
+  "id": "BUA323-077",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "Beamon (1999) grouped supply chain measures into:",
+  "options": {
+   "A": "Financial, customer and learning measures",
+   "B": "Resource, output and flexibility measures",
+   "C": "Cost, price and profit measures",
+   "D": "Plan, source and make measures"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Beamon's three types are resource measures (efficient use of resources), output measures (results customers see) and flexibility measures (response to change)."
+ },
+ {
+  "id": "BUA323-078",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "Which of these is one of the four perspectives of the balanced scorecard?",
+  "options": {
+   "A": "Product design",
+   "B": "Transport mode",
+   "C": "Supplier pricing and terms",
+   "D": "Learning and growth"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Learning and growth is one of the four perspectives of the balanced scorecard (Kaplan and Norton, 1992), with financial, customer and internal business process."
+ },
+ {
+  "id": "BUA323-079",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "Comparing a firm's performance and practices with the best performers to find ways to improve is called:",
+  "options": {
+   "A": "Outsourcing",
+   "B": "Cross-docking",
+   "C": "Postponement",
+   "D": "Benchmarking"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Benchmarking compares the firm with the best performers, inside or outside its industry, to learn how to improve."
+ },
+ {
+  "id": "BUA323-080",
+  "topic": "7. Measuring Supply Chain Performance",
+  "question": "Order cycle time is the time from:",
+  "options": {
+   "A": "When an invoice is sent to when it is paid",
+   "B": "When a truck leaves the depot to when it returns",
+   "C": "When the customer places an order to when the customer receives it",
+   "D": "When raw materials arrive at the factory to when production of the order starts"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Order cycle time (order-to-delivery lead time) runs from order placement by the customer to receipt by the customer."
+ },
+ {
+  "id": "BUA323-081",
+  "topic": "8. Logistics Management",
+  "question": "The overall aim of logistics management is to:",
+  "options": {
+   "A": "Achieve the required customer service level at the lowest total cost",
+   "B": "Achieve the lowest transport cost whatever happens to the customer service level",
+   "C": "Deliver every order by air",
+   "D": "Hold as much inventory as possible to avoid stockouts"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Logistics management aims at the required level of customer service at the lowest total cost, not simply the lowest cost of one activity."
+ },
+ {
+  "id": "BUA323-082",
+  "topic": "8. Logistics Management",
+  "question": "Which of these is one of Bowersox's six operational objectives of logistics?",
+  "options": {
+   "A": "Movement consolidation",
+   "B": "Maximum inventory in every location",
+   "C": "Product promotion",
+   "D": "Maximum variance"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Movement consolidation is one of the six operational objectives, with rapid response, minimum variance, minimum inventory, quality improvement and life-cycle support."
+ },
+ {
+  "id": "BUA323-083",
+  "topic": "8. Logistics Management",
+  "question": "The logistics objective of 'minimum variance' means:",
+  "options": {
+   "A": "Reducing unexpected events that disrupt performance",
+   "B": "Holding exactly the same stock level in every warehouse in the network",
+   "C": "Keeping the same price for every customer",
+   "D": "Using only one mode of transport"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Minimum variance is about reducing unexpected events, such as late deliveries, damage or wrong orders, that disrupt logistics performance."
+ },
+ {
+  "id": "BUA323-084",
+  "topic": "8. Logistics Management",
+  "question": "Which of these is one of the five areas of logistical work?",
+  "options": {
+   "A": "Brand naming",
+   "B": "Facility network design",
+   "C": "Product advertising and promotion",
+   "D": "Share issuing"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Facility network design is one of the five areas of logistical work, with order processing, inventory, transportation, and warehousing/materials handling/packaging."
+ },
+ {
+  "id": "BUA323-085",
+  "topic": "8. Logistics Management",
+  "question": "Network X: transport ₦18m, warehousing ₦10m, inventory ₦6m. Network Y: transport ₦11m, warehousing ₦16m, inventory ₦9m. Under the total cost concept, which is preferred, given equal service?",
+  "options": {
+   "A": "Network Y, because transport is lower",
+   "B": "Network Y, at ₦36m total",
+   "C": "Network X, because warehousing is lower",
+   "D": "Network X, at ₦34m total"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Totals: Network X = 18 + 10 + 6 = ₦34m; Network Y = 11 + 16 + 9 = ₦36m. The total cost concept picks the lowest total, Network X, even though Network Y has lower transport cost."
+ },
+ {
+  "id": "BUA323-086",
+  "topic": "8. Logistics Management",
+  "question": "The total cost concept in logistics says that:",
+  "options": {
+   "A": "Decisions should be judged by their effect on total logistics cost",
+   "B": "Customer service has no cost",
+   "C": "Each logistics cost should be cut separately to its own minimum level",
+   "D": "Transport cost is the only cost that matters"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Logistics costs trade off against each other, so decisions should be judged on total logistics cost, not on one activity's cost."
+ },
+ {
+  "id": "BUA323-087",
+  "topic": "8. Logistics Management",
+  "question": "Opening more warehouses usually:",
+  "options": {
+   "A": "Raises outbound transport cost while lowering warehousing and inventory cost",
+   "B": "Lowers warehousing, inventory and transport costs all at once",
+   "C": "Raises warehousing and inventory costs but lowers outbound transport cost",
+   "D": "Has no effect on any logistics cost"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "More warehouses mean more facility and stock costs but shorter delivery distances, so outbound transport cost falls and delivery is faster. This is a classic trade-off."
+ },
+ {
+  "id": "BUA323-088",
+  "topic": "8. Logistics Management",
+  "question": "Warranty, repairs and handling of complaints and returns belong to which element of logistics customer service?",
+  "options": {
+   "A": "Post-transaction",
+   "B": "Procurement element",
+   "C": "Pre-transaction",
+   "D": "Transaction"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Post-transaction elements come after delivery: installation, warranty, repairs and spare parts, complaints and returns, and product tracing."
+ },
+ {
+  "id": "BUA323-089",
+  "topic": "8. Logistics Management",
+  "question": "Stock availability, order cycle time and shipment accuracy are which element of customer service?",
+  "options": {
+   "A": "Transaction",
+   "B": "Post-transaction",
+   "C": "Pre-transaction",
+   "D": "Strategic"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Transaction elements occur during ordering and delivery: stock availability, order cycle time, order status information and shipment accuracy."
+ },
+ {
+  "id": "BUA323-090",
+  "topic": "8. Logistics Management",
+  "question": "Moving materials and work-in-progress within the firm's own facilities is called:",
+  "options": {
+   "A": "Outbound logistics (customer side)",
+   "B": "Reverse logistics",
+   "C": "Production (internal) logistics",
+   "D": "Inbound logistics (supplier side)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Production (internal) logistics covers movement within the firm. Inbound brings materials in, outbound sends finished goods out, and reverse brings goods back."
+ },
+ {
+  "id": "BUA323-091",
+  "topic": "8. Logistics Management",
+  "question": "A system that plans, executes and tracks shipments, carriers and routes is a:",
+  "options": {
+   "A": "Warehouse management system (WMS)",
+   "B": "Balanced scorecard",
+   "C": "Transportation management system (TMS)",
+   "D": "Electronic data interchange (EDI) network"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A TMS handles shipment planning, execution and tracking. A WMS controls warehouse operations; EDI exchanges business documents between computers."
+ },
+ {
+  "id": "BUA323-092",
+  "topic": "8. Logistics Management",
+  "question": "How does RFID differ from barcodes?",
+  "options": {
+   "A": "RFID must be scanned one item at a time, always in direct line of sight",
+   "B": "RFID tags can be read by radio without line of sight, many at once",
+   "C": "RFID requires each item to be weighed first",
+   "D": "RFID can only be used for documents, not goods"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "RFID tags are read by radio waves without line of sight and many at a time, while barcodes must be scanned in line of sight, one at a time."
+ },
+ {
+  "id": "BUA323-093",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "Inbound logistics is concerned with:",
+  "options": {
+   "A": "Advertising products to new customers",
+   "B": "Collecting returned products from customers for repair or recycling",
+   "C": "Delivering finished goods from the firm's warehouses to distributors and customers",
+   "D": "Receiving, storing and distributing inputs from suppliers into the firm"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Inbound logistics covers receiving, storing and distributing inputs (raw materials, components, supplies) from suppliers into the firm."
+ },
+ {
+  "id": "BUA323-094",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "Which of these is an outbound logistics activity?",
+  "options": {
+   "A": "Inspecting raw materials on arrival",
+   "B": "Arranging freight in from suppliers",
+   "C": "Picking and packing customer orders",
+   "D": "Returning faulty inputs to suppliers"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Picking and packing customer orders is outbound. Inspecting inputs, returns to suppliers and freight in are inbound activities."
+ },
+ {
+  "id": "BUA323-095",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "In Porter's value chain, inbound and outbound logistics are:",
+  "options": {
+   "A": "Both primary activities",
+   "B": "Inbound primary, outbound support",
+   "C": "Inbound support, outbound primary",
+   "D": "Both support activities"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Inbound logistics and outbound logistics are both primary activities in Porter's value chain."
+ },
+ {
+  "id": "BUA323-096",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "When a packaging firm ships cartons to a juice company, the movement is:",
+  "options": {
+   "A": "Inbound for the packaging firm and outbound for the juice company",
+   "B": "Outbound for the packaging firm and inbound for the juice company",
+   "C": "Reverse logistics for both firms",
+   "D": "Production logistics for both firms"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "One firm's outbound logistics is the next firm's inbound logistics."
+ },
+ {
+  "id": "BUA323-097",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "Unloading goods from inbound vehicles and loading them directly onto outbound vehicles with little or no storage is:",
+  "options": {
+   "A": "Cross-docking",
+   "B": "Drop-shipping",
+   "C": "Milk run",
+   "D": "Break-bulk storage"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cross-docking moves goods straight from inbound to outbound vehicles with little or no storage in between."
+ },
+ {
+  "id": "BUA323-098",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "A milk run is:",
+  "options": {
+   "A": "One vehicle collecting from several suppliers on a planned route",
+   "B": "Each supplier sending its own truck separately",
+   "C": "A daily early-morning delivery of dairy products to supermarkets",
+   "D": "Storing goods in a cold room"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A milk run uses one vehicle to collect from (or deliver to) several points on a planned route, instead of separate trips."
+ },
+ {
+  "id": "BUA323-099",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "Under vendor-managed inventory (VMI):",
+  "options": {
+   "A": "The customer manages the supplier's raw materials and production plan",
+   "B": "A government agency sets stock levels",
+   "C": "The supplier monitors and replenishes the customer's stock",
+   "D": "Stock is never shared between partners"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In VMI the supplier monitors the customer's stock using shared data and replenishes it to agreed levels."
+ },
+ {
+  "id": "BUA323-100",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "Incoterms are published by the:",
+  "options": {
+   "A": "International Chamber of Commerce (ICC)",
+   "B": "World Trade Organization (WTO)",
+   "C": "Nigerian Customs Service",
+   "D": "International Maritime Organization (IMO)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Incoterms are trade terms published by the International Chamber of Commerce. The current edition is Incoterms 2020, with 11 rules."
+ },
+ {
+  "id": "BUA323-101",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "Under which Incoterm does the seller deliver to the buyer's place and pay all costs, including import duty?",
+  "options": {
+   "A": "EXW (Ex Works)",
+   "B": "DDP (Delivered Duty Paid)",
+   "C": "FOB (Free On Board)",
+   "D": "CIF (Cost, Insurance and Freight)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Under DDP the seller bears all costs to the buyer's place, including import duty. Under EXW the buyer bears almost all cost and risk."
+ },
+ {
+  "id": "BUA323-102",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "Under FOB, risk passes from seller to buyer when:",
+  "options": {
+   "A": "The buyer pays the invoice",
+   "B": "The goods arrive at the buyer's warehouse after the sea journey",
+   "C": "The goods are loaded on the ship at the port of shipment",
+   "D": "The goods clear customs at the destination port and are released"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Under FOB (Free On Board), a sea-transport rule, risk passes when the goods are loaded on board the ship at the port of shipment."
+ },
+ {
+  "id": "BUA323-103",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "The final leg of delivery from a local hub to the customer's door is called:",
+  "options": {
+   "A": "Freight in (inbound transport)",
+   "B": "Cross-docking",
+   "C": "Consolidation",
+   "D": "Last-mile delivery"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Last-mile delivery is the final leg to the customer's door and is often the most expensive part of outbound logistics per item."
+ },
+ {
+  "id": "BUA323-104",
+  "topic": "9. Inbound and Outbound Logistics",
+  "question": "Where roads and ports are unreliable, a sensible inbound practice is to:",
+  "options": {
+   "A": "Keep safety stock of critical inputs alongside JIT",
+   "B": "Rely on pure JIT with no safety stock of any input at all",
+   "C": "Use only one supplier and one route",
+   "D": "Stop measuring delivery performance"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Where supply is unreliable, pure JIT is risky, so firms balance JIT with safety stock of key inputs and use multiple suppliers and routes."
+ },
+ {
+  "id": "BUA323-105",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "A one-level distribution channel is:",
+  "options": {
+   "A": "Producer → wholesaler → retailer → consumer",
+   "B": "Producer → retailer → consumer",
+   "C": "Producer → consumer",
+   "D": "Producer → agent → wholesaler → retailer → consumer"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A one-level channel has one intermediary, the retailer. Zero-level is direct; two-level adds a wholesaler; three-level adds an agent."
+ },
+ {
+  "id": "BUA323-106",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "Selling soft drinks, sachet water and bread through as many outlets as possible is:",
+  "options": {
+   "A": "Exclusive distribution",
+   "B": "Reverse distribution",
+   "C": "Selective distribution",
+   "D": "Intensive distribution"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Intensive distribution sells through as many outlets as possible, which suits everyday, low-cost products."
+ },
+ {
+  "id": "BUA323-107",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "Luxury cars sold through only one dealer in an area is an example of:",
+  "options": {
+   "A": "Selective distribution",
+   "B": "Exclusive distribution",
+   "C": "Drop-shipping",
+   "D": "Intensive distribution"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Exclusive distribution uses one or very few outlets in an area, typical of luxury products."
+ },
+ {
+  "id": "BUA323-108",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "In manufacturer storage with direct shipping (drop-shipping):",
+  "options": {
+   "A": "Goods pass through three intermediaries before delivery",
+   "B": "The retailer takes the order and the manufacturer ships directly to the customer",
+   "C": "Customers collect goods from the manufacturer's factory",
+   "D": "The retailer holds all the stock and delivers to customers from its own shop"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In drop-shipping the retailer takes the order but the manufacturer ships straight to the customer, so the retailer holds no stock."
+ },
+ {
+  "id": "BUA323-109",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "A distribution model where goods flow into a central point, are sorted, and are sent out to local points is:",
+  "options": {
+   "A": "Zero-level channel",
+   "B": "Direct-to-consumer",
+   "C": "Hub-and-spoke",
+   "D": "Exclusive distribution"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In hub-and-spoke, goods move into a central hub, are sorted, then go out along spokes to local points."
+ },
+ {
+  "id": "BUA323-110",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "Reverse logistics is the flow of goods and information:",
+  "options": {
+   "A": "Between two retailers in the same city when one runs short",
+   "B": "From the supplier of raw materials to the manufacturer's factory",
+   "C": "From the point of consumption back to the point of origin",
+   "D": "From the manufacturer to the retailer"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Reverse logistics moves goods and information from the point of consumption back to the point of origin, to recapture value or dispose of them properly."
+ },
+ {
+  "id": "BUA323-111",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "In reverse logistics, 'gatekeeping' means:",
+  "options": {
+   "A": "Locking warehouse gates at night to protect returned stock from theft",
+   "B": "Recycling all returned products immediately",
+   "C": "Screening returns at the entry point to decide what is accepted",
+   "D": "Charging customers a fee for every return they make"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Gatekeeping is screening returns at the entry point to decide which returns are accepted into the reverse flow."
+ },
+ {
+  "id": "BUA323-112",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "Deciding whether a returned item will be resold, refurbished, remanufactured, recycled or disposed of is called:",
+  "options": {
+   "A": "Consolidation",
+   "B": "Collection",
+   "C": "Gatekeeping",
+   "D": "Disposition"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Disposition is deciding what happens to each returned item: resell, repair or refurbish, remanufacture, recycle or dispose."
+ },
+ {
+  "id": "BUA323-113",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "Which of these is NOT a common reason goods flow backwards in a supply chain?",
+  "options": {
+   "A": "Warranty claims on faulty goods",
+   "B": "Product recalls for safety problems",
+   "C": "Returnable containers such as crates",
+   "D": "Seasonal price promotions at retailers"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Seasonal price promotions push goods forward, not back, so they are not a reason for reverse flow. Goods flow back because of returns, damage and warranty claims, recalls, end-of-life products, unsold or expired stock and returnable containers."
+ },
+ {
+  "id": "BUA323-114",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "The blockage of the Suez Canal by the ship Ever Given in March 2021 is an example of which source of disruption?",
+  "options": {
+   "A": "Supplier bankruptcy and closure",
+   "B": "Transport and route blockage",
+   "C": "Labour strike",
+   "D": "Cyber attack"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Ever Given blocked a key shipping route, a transport and route disruption that delayed goods worldwide."
+ },
+ {
+  "id": "BUA323-115",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "Keeping safety stock, spare capacity and backup suppliers to build resilience is called:",
+  "options": {
+   "A": "Benchmarking",
+   "B": "Postponement",
+   "C": "Consolidation",
+   "D": "Redundancy"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Redundancy builds resilience by keeping extra stock, capacity and suppliers in reserve."
+ },
+ {
+  "id": "BUA323-116",
+  "topic": "10. Distribution Models, Reverse Logistics and Resilient Supply Chains",
+  "question": "Which of these is one of Christopher and Peck's (2004) four principles of a resilient supply chain?",
+  "options": {
+   "A": "Holding zero inventory at all times",
+   "B": "Using a single supplier to simplify control and lower prices",
+   "C": "Creating a supply chain risk management culture",
+   "D": "Avoiding collaboration to protect secrets"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Creating a supply chain risk management culture is one of the four principles, with re-engineering resilience into the chain, collaboration and agility."
+ },
+ {
+  "id": "BUA323-117",
+  "topic": "11. The Functions of Logistics within Supply Chain Management",
+  "question": "Which of these is a function of logistics within SCM?",
+  "options": {
+   "A": "Designing the company logo",
+   "B": "Materials handling",
+   "C": "Setting the share price",
+   "D": "Hiring the chief executive"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Logistics functions include order processing, inventory, warehousing, materials handling, packaging, transportation, information, customer service, reverse logistics and facility location."
+ },
+ {
+  "id": "BUA323-118",
+  "topic": "11. The Functions of Logistics within Supply Chain Management",
+  "question": "Which is the correct order of the order cycle?",
+  "options": {
+   "A": "Picking, placement, delivery, transmission, processing",
+   "B": "Placement, transmission, entry and processing, picking and packing, delivery",
+   "C": "Transmission, placement, delivery, picking and packing, entry and order processing",
+   "D": "Delivery, picking, entry, placement, transmission"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The order cycle runs: order preparation and placement, transmission, entry and processing, picking and packing, then delivery."
+ },
+ {
+  "id": "BUA323-119",
+  "topic": "11. The Functions of Logistics within Supply Chain Management",
+  "question": "Splitting a large incoming load into smaller shipments for different customers is the warehouse function of:",
+  "options": {
+   "A": "Consolidation",
+   "B": "Break-bulk",
+   "C": "Cross-docking",
+   "D": "Product mixing"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Break-bulk splits large loads into smaller shipments. Consolidation does the opposite, combining small shipments into full loads."
+ },
+ {
+  "id": "BUA323-120",
+  "topic": "11. The Functions of Logistics within Supply Chain Management",
+  "question": "Combining small shipments from several suppliers into larger loads is:",
+  "options": {
+   "A": "Consolidation",
+   "B": "Break-bulk",
+   "C": "Disposition",
+   "D": "Postponement of orders"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Consolidation combines small shipments into larger loads to cut transport cost per unit."
+ },
+ {
+  "id": "BUA323-121",
+  "topic": "11. The Functions of Logistics within Supply Chain Management",
+  "question": "A warehouse that stores imported goods under customs control before duty is paid is a:",
+  "options": {
+   "A": "Distribution centre",
+   "B": "Bonded warehouse",
+   "C": "Private warehouse",
+   "D": "Public warehouse"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A bonded warehouse holds imported goods under customs control until duty is paid."
+ },
+ {
+  "id": "BUA323-122",
+  "topic": "11. The Functions of Logistics within Supply Chain Management",
+  "question": "A warehouse run by an independent firm that rents space and services to many users is a:",
+  "options": {
+   "A": "Private warehouse",
+   "B": "Public warehouse",
+   "C": "Bonded warehouse",
+   "D": "Contract warehouse"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A public warehouse is run by an independent firm and rents space and services to many users. A contract warehouse serves one client under a long-term contract."
+ },
+ {
+  "id": "BUA323-123",
+  "topic": "11. The Functions of Logistics within Supply Chain Management",
+  "question": "Which of these is a principle of materials handling?",
+  "options": {
+   "A": "Move goods as many times as possible",
+   "B": "Store goods randomly to save time",
+   "C": "Use unit loads such as pallets",
+   "D": "Avoid mechanisation in all cases"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Using unit loads such as pallets is a principle of materials handling, along with moving goods as few times as possible, using space well, safety, and mechanising where it saves cost."
+ },
+ {
+  "id": "BUA323-124",
+  "topic": "11. The Functions of Logistics within Supply Chain Management",
+  "question": "A carton holding 12 bottles of a drink is an example of:",
+  "options": {
+   "A": "Secondary packaging",
+   "B": "Tertiary packaging",
+   "C": "Transit pallet wrapping",
+   "D": "Primary packaging"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Secondary packaging groups primary packages (the bottles) into units. A shrink-wrapped pallet of cartons is tertiary (transit) packaging."
+ },
+ {
+  "id": "BUA323-125",
+  "topic": "11. The Functions of Logistics within Supply Chain Management",
+  "question": "The 'utility (unitisation)' function of packaging means:",
+  "options": {
+   "A": "Showing the contents, handling instructions and barcode of the product",
+   "B": "Holding the product together",
+   "C": "Protecting goods from moisture and theft",
+   "D": "Making goods easy to handle, stack, store and transport"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Utility (unitisation) makes goods easy to handle, stack, store and transport. Communication shows information, containment holds the product, and protection guards it."
+ },
+ {
+  "id": "BUA323-126",
+  "topic": "11. The Functions of Logistics within Supply Chain Management",
+  "question": "The economy of distance in transport means that:",
+  "options": {
+   "A": "Cost per unit of distance falls as the distance increases",
+   "B": "Distance has no effect on transport cost",
+   "C": "Longer trips always cost less in total",
+   "D": "Cost per unit of weight falls as the size of the shipment increases"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Economy of distance (the tapering principle) means cost per kilometre falls on longer trips because fixed costs are spread over more distance. Falling cost per unit weight with larger loads is economy of scale."
+ },
+ {
+  "id": "BUA323-127",
+  "topic": "11. The Functions of Logistics within Supply Chain Management",
+  "question": "In ABC analysis, A items are:",
+  "options": {
+   "A": "Items that are always out of stock",
+   "B": "A small share of items that make up most of the annual value",
+   "C": "Items held only for maintenance",
+   "D": "A large share of items with only a small share of total annual value"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A items are roughly 10–20% of items making up roughly 70–80% of value, so they are controlled most tightly. ABC analysis is based on the Pareto principle."
+ },
+ {
+  "id": "BUA323-128",
+  "topic": "12. Challenges Logistics Helps to Overcome and the Value Logistics Provides",
+  "question": "The time gap between production and consumption is bridged mainly by:",
+  "options": {
+   "A": "Warehousing and inventory",
+   "B": "Break-bulk",
+   "C": "Advertising",
+   "D": "Transportation by road and rail"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Storage (warehousing and inventory) holds goods until they are needed, bridging the time gap. Transport bridges the space gap."
+ },
+ {
+  "id": "BUA323-129",
+  "topic": "12. Challenges Logistics Helps to Overcome and the Value Logistics Provides",
+  "question": "The space (place) gap between producers and consumers is bridged by:",
+  "options": {
+   "A": "Transportation",
+   "B": "Credit sales",
+   "C": "Product design",
+   "D": "Warehousing"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Transportation moves goods from where they are produced to where customers are, bridging the space gap."
+ },
+ {
+  "id": "BUA323-130",
+  "topic": "12. Challenges Logistics Helps to Overcome and the Value Logistics Provides",
+  "question": "Firms produce in large quantities while consumers buy small amounts. This is the:",
+  "options": {
+   "A": "Time gap",
+   "B": "Information gap",
+   "C": "Quantity gap",
+   "D": "Assortment gap"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The quantity gap is bridged by break-bulk and distribution, which split large loads into convenient sizes."
+ },
+ {
+  "id": "BUA323-131",
+  "topic": "12. Challenges Logistics Helps to Overcome and the Value Logistics Provides",
+  "question": "Consumers want a variety of products while each producer makes only a few. This is the:",
+  "options": {
+   "A": "Assortment gap",
+   "B": "Time gap",
+   "C": "Space gap",
+   "D": "Quantity (bulk) gap"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The assortment gap is bridged by consolidation and product mixing, which bring different products together."
+ },
+ {
+  "id": "BUA323-132",
+  "topic": "12. Challenges Logistics Helps to Overcome and the Value Logistics Provides",
+  "question": "Logistics mainly creates which economic utilities?",
+  "options": {
+   "A": "Form and possession utility",
+   "B": "Possession and time utility",
+   "C": "Form and place utility",
+   "D": "Place and time utility"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Logistics mainly creates place utility (goods where customers want them) and time utility (goods when they want them). Form utility comes from production and possession utility from marketing."
+ },
+ {
+  "id": "BUA323-133",
+  "topic": "12. Challenges Logistics Helps to Overcome and the Value Logistics Provides",
+  "question": "Form utility is mainly created by:",
+  "options": {
+   "A": "Transportation",
+   "B": "Marketing and sales promotion",
+   "C": "Production (manufacturing)",
+   "D": "Warehousing"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Form utility, having the product in the form the customer wants, comes mainly from production."
+ },
+ {
+  "id": "BUA323-134",
+  "topic": "12. Challenges Logistics Helps to Overcome and the Value Logistics Provides",
+  "question": "Possession utility is mainly created by:",
+  "options": {
+   "A": "Production of the finished product",
+   "B": "Transportation to the market",
+   "C": "Marketing (sales, credit and payment)",
+   "D": "Warehousing"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Possession utility, the customer being able to own and use the product, comes mainly from marketing activities such as sales, credit and payment."
+ },
+ {
+  "id": "BUA323-135",
+  "topic": "12. Challenges Logistics Helps to Overcome and the Value Logistics Provides",
+  "question": "Using crates instead of baskets, cold storage and faster transport for tomatoes mainly helps logistics overcome:",
+  "options": {
+   "A": "Weak brand image among young customers",
+   "B": "Damage, spoilage and post-harvest losses",
+   "C": "Global trade complexity and customs paperwork",
+   "D": "Rising customs duties"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Better packaging, cold storage and faster transport protect perishables and reduce post-harvest losses."
+ },
+ {
+  "id": "BUA323-136",
+  "topic": "12. Challenges Logistics Helps to Overcome and the Value Logistics Provides",
+  "question": "Which of these is a value logistics provides to a supply chain business?",
+  "options": {
+   "A": "Higher stock tied up in warehouses for longer",
+   "B": "More damaged deliveries",
+   "C": "Longer delivery times",
+   "D": "Market expansion into new locations"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Market expansion into new locations is a value logistics provides, alongside lower cost, customer satisfaction, competitive advantage, speed, lower inventory, reliability, visibility and sustainability."
+ },
+ {
+  "id": "BUA323-137",
+  "topic": "12. Challenges Logistics Helps to Overcome and the Value Logistics Provides",
+  "question": "A firm that offers faster delivery and easier returns than its rivals is using logistics for:",
+  "options": {
+   "A": "A form utility",
+   "B": "A cost advantage only, through lower prices",
+   "C": "A value (service) advantage",
+   "D": "A possession utility"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Offering better service than rivals is a value (service) advantage. A cost advantage comes from running logistics more cheaply."
+ },
+ {
+  "id": "BUA323-138",
+  "topic": "12. Challenges Logistics Helps to Overcome and the Value Logistics Provides",
+  "question": "How does logistics help with the information gap between producers and consumers?",
+  "options": {
+   "A": "Trucks and other vehicles move goods from producers to where customers are",
+   "B": "Wholesalers split loads into smaller sizes",
+   "C": "Warehouses hold goods until customers need them, which bridges the gap in timing",
+   "D": "Order processing and information systems pass demand data along the chain"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The information gap is bridged by order processing and information systems that pass demand data back along the chain. The other options bridge the space, time and quantity gaps."
+ },
+ {
+  "id": "BUA323-139",
+  "topic": "13. SCM Strategies, Benefits, Goals, Components and Remedies to Poor SCM",
+  "question": "Under CPFR, trading partners:",
+  "options": {
+   "A": "Hide their sales data from each other",
+   "B": "Compete with each other to win the same final customers",
+   "C": "Agree to stop holding any inventory in their warehouses",
+   "D": "Jointly plan, forecast demand and plan replenishment"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "CPFR (collaborative planning, forecasting and replenishment) means partners jointly plan, forecast and replenish, sharing information to cut stockouts and excess stock."
+ },
+ {
+  "id": "BUA323-140",
+  "topic": "13. SCM Strategies, Benefits, Goals, Components and Remedies to Poor SCM",
+  "question": "Which of these is a benefit of good supply chain management?",
+  "options": {
+   "A": "More frequent stockouts",
+   "B": "A stronger bullwhip effect",
+   "C": "Higher excess stock",
+   "D": "Improved cash flow"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Good SCM lowers inventory and shortens the cash-to-cash cycle, improving cash flow. The other options are signs of poor SCM."
+ },
+ {
+  "id": "BUA323-141",
+  "topic": "13. SCM Strategies, Benefits, Goals, Components and Remedies to Poor SCM",
+  "question": "Why does good SCM weaken the bullwhip effect?",
+  "options": {
+   "A": "Manufacturers raise prices frequently, so customers order less often",
+   "B": "Partners share real demand information, so orders stop swinging wildly",
+   "C": "Retailers stop placing orders altogether",
+   "D": "Suppliers hide their stock levels to keep their bargaining power"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "When partners share real demand data, nobody over-orders on guesses, so order swings upstream shrink and everyone holds less stock."
+ },
+ {
+  "id": "BUA323-142",
+  "topic": "13. SCM Strategies, Benefits, Goals, Components and Remedies to Poor SCM",
+  "question": "The overall goal of SCM is to:",
+  "options": {
+   "A": "Maximise the supply chain surplus for the whole chain",
+   "B": "Maximise the profit of the manufacturer alone",
+   "C": "Minimise transport cost whatever happens to customer service levels",
+   "D": "Increase the number of suppliers each year"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The overall goal is to maximise supply chain surplus (customer value minus total supply chain cost) for the whole chain, not one firm's profit or one cost."
+ },
+ {
+  "id": "BUA323-143",
+  "topic": "13. SCM Strategies, Benefits, Goals, Components and Remedies to Poor SCM",
+  "question": "Which of these is a cause of poor supply chain management?",
+  "options": {
+   "A": "Staff training in supply chain skills",
+   "B": "Careful supplier evaluation and selection",
+   "C": "Lack of information sharing across the chain",
+   "D": "Regular KPI reviews by managers"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Lack of information sharing and visibility is a major cause of poor SCM. KPI reviews, supplier evaluation and training are remedies."
+ },
+ {
+  "id": "BUA323-144",
+  "topic": "13. SCM Strategies, Benefits, Goals, Components and Remedies to Poor SCM",
+  "question": "A distributor runs out of popular products in December and holds unsold stock in January. The most likely root cause is:",
+  "options": {
+   "A": "Using KPIs such as fill rate to measure performance",
+   "B": "Poor demand forecasting and lack of information sharing",
+   "C": "Approving more than one supplier",
+   "D": "Too much collaboration and data sharing with suppliers"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Stockouts and excess stock together usually point to poor forecasting and poor visibility. The other options are good practices."
+ },
+ {
+  "id": "BUA323-145",
+  "topic": "13. SCM Strategies, Benefits, Goals, Components and Remedies to Poor SCM",
+  "question": "Which remedy best matches the problem of depending on a single supplier?",
+  "options": {
+   "A": "Reduce information sharing with the supplier",
+   "B": "Stop measuring supplier delivery performance altogether",
+   "C": "Approve more than one supplier for critical items",
+   "D": "Hold no safety stock of the item"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Dependence on one supplier is remedied by careful supplier evaluation and approving more than one supplier for critical items."
+ },
+ {
+  "id": "BUA323-146",
+  "topic": "13. SCM Strategies, Benefits, Goals, Components and Remedies to Poor SCM",
+  "question": "Which of these is a sign of poor supply chain management?",
+  "options": {
+   "A": "Lower inventory with fewer stockouts",
+   "B": "Shorter lead times",
+   "C": "Improved cash flow",
+   "D": "Frequent stockouts and lost sales"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Frequent stockouts and lost sales signal poor SCM. Shorter lead times, lower inventory with fewer stockouts and better cash flow are benefits of good SCM."
+ },
+ {
+  "id": "BUA323-147",
+  "topic": "13. SCM Strategies, Benefits, Goals, Components and Remedies to Poor SCM",
+  "question": "Setting KPIs such as fill rate, OTIF and inventory turnover and reviewing them regularly is the remedy for:",
+  "options": {
+   "A": "High fuel prices",
+   "B": "Poor road and port infrastructure",
+   "C": "Seasonal demand",
+   "D": "Lack of performance measurement"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Where there is no performance measurement, the remedy is to set KPIs and review them regularly."
+ },
+ {
+  "id": "BUA323-148",
+  "topic": "13. SCM Strategies, Benefits, Goals, Components and Remedies to Poor SCM",
+  "question": "Which of these is a practical SCM strategy?",
+  "options": {
+   "A": "Keeping all supplier contracts secret from the firm's own managers",
+   "B": "Demand-driven planning using sales and operations planning",
+   "C": "Ordering stock only by guesswork",
+   "D": "Avoiding the use of any technology"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Demand-driven planning bases plans on real customer demand and good forecasts, often using S&OP. The other options are causes of poor SCM."
+ },
+ {
+  "id": "BUA323-149",
+  "topic": "13. SCM Strategies, Benefits, Goals, Components and Remedies to Poor SCM",
+  "question": "In the SCOR view, the component that covers forecasting demand and planning supply is:",
+  "options": {
+   "A": "Deliver",
+   "B": "Return",
+   "C": "Plan",
+   "D": "Source"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Plan covers forecasting demand and planning supply. Source covers buying, Deliver covers orders and transport, and Return covers returned products."
+ },
+ {
+  "id": "BUA323-150",
+  "topic": "5. Supply Chain Strategies",
+  "question": "Supply chain strategy is best defined as:",
+  "options": {
+   "A": "A long-term plan for managing materials, information, services and funds from origin to final consumer in support of the firm's objectives",
+   "B": "The routine daily management of purchasing, inventory, transport and warehousing so that each day's orders are delivered on time",
+   "C": "A short-term pricing plan that sets the selling price of each product according to what competitors are charging in the market this month",
+   "D": "The advertising plan a firm uses to promote its products to final consumers through retailers, distributors and online channels"
+  },
+  "answer": "A",
+  "source": "BUA 323 class notes 2026/27 (lecturer's definition)",
+  "status": "ok",
+  "explanation": "Supply chain strategy is the long-term plan, policy, decisions and coordinated actions an organisation adopts to manage the movement of materials, information, services and financial resources from the point of origin to the final consumer in a way that supports its objectives. It goes beyond routine purchasing, inventory, transport and warehousing, and it is not a pricing or advertising plan."
+ }
+]

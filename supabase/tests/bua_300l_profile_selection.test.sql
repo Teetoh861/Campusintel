@@ -48,7 +48,8 @@ select is((select array_agg(course_code order by course_code) from selected_cour
 select is((select display_title from selected_courses where course_code = 'BUA303'), 'Management Theory',
   'the profile selects Management Theory under its distinct BUA303 identity');
 select is((select array_agg(course_code order by course_code) from selected_courses where repository_course_id is not null),
-  array['BUA305']::text[], 'the new selection invents no available content: only BUA305 links its official bank (20261129103400)');
+  array['BUA303', 'BUA305', 'BUA310', 'BUA319', 'BUA321', 'BUA323']::text[],
+  'the new selection invents no available content: only the courses with official banks link them (BUA305 20261129103400; the rest 20261129120900-121300)');
 
 select lives_ok($sql$
   update public.profiles set academic_level_id = (select id from public.academic_levels where key = '200-level')
@@ -86,8 +87,9 @@ select lives_ok($sql$
     academic_period_id = (select id from public.academic_periods where key = 'first-semester')
   where id = auth.uid()
 $sql$, 'the student can select another department at 300L');
-select is((select count(*)::int from selected_courses), 0,
-  'BUA 300L courses do not leak into another department');
+select is((select array_agg(course_code order by course_code) from selected_courses),
+  array['FIN-CM303', 'FIN-CM305', 'FIN-CM313', 'FIN-CM315', 'FIN-CM317', 'LAG-ACS317', 'LAG-FIN321', 'LAG-FIN341', 'LAG-FIN343']::text[],
+  'BUA 300L courses do not leak into another department: Finance 300L has its own nine (20261129113000)');
 select lives_ok($sql$
   update public.profiles set department_id = (select id from public.departments where key = 'accounting')
   where id = auth.uid()

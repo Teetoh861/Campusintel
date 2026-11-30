@@ -1,0 +1,1757 @@
+[
+ {
+  "id": "BUA319-001",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "E-commerce is best defined as the:",
+  "options": {
+   "A": "Sale of goods in physical shops that accept only cash and cheques from customers",
+   "B": "Use of computers in an office to type, print and file business letters and memos",
+   "C": "Movement of goods by road and rail between cities using electronic tracking devices",
+   "D": "Buying and selling of goods, services or ideas through electronic networks such as the Internet"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "E-commerce is the process of buying and selling goods, services or ideas through an electronic network, particularly the Internet, so buyers and sellers can transact without physical contact."
+ },
+ {
+  "id": "BUA319-002",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "In the history of e-commerce, the period when organisations first exchanged purchase orders and invoices through an electronic medium is the:",
+  "options": {
+   "A": "Intelligence and social commerce era of the 2020s",
+   "B": "Mobile commerce era of the 2010s",
+   "C": "Electronic Data Interchange (EDI) era of the 1960s to 1970s",
+   "D": "Internet-based commerce era of the 1990s"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The EDI era (1960s to 1970s) was when organisations began business transactions by sending documents such as purchase orders and invoices through an electronic medium, long before the World Wide Web."
+ },
+ {
+  "id": "BUA319-003",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "The emergence of the World Wide Web, which allowed firms to set up e-stores and improve corporate visibility, marks the:",
+  "options": {
+   "A": "Mobile commerce era (2010s)",
+   "B": "Electronic Data Interchange era (1960s–70s)",
+   "C": "Internet-based commerce era (1990s)",
+   "D": "Electronic transaction era (1980s)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The 1990s Internet-based commerce era is marked by the World Wide Web, which created opportunities for firms to set up e-stores, carry out e-business transactions and improve corporate visibility."
+ },
+ {
+  "id": "BUA319-004",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "The era in which AI, social media, digital wallets and cloud computing transformed how business is conducted online is the:",
+  "options": {
+   "A": "Electronic transaction era",
+   "B": "Intelligence and social commerce era",
+   "C": "Electronic Data Interchange era",
+   "D": "Expansion of online shopping platforms era"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The intelligence and social commerce era (2020s) is defined by AI, social media, digital wallets and cloud computing changing how business is done online. The online shopping era (2000s) was about platforms such as Amazon and eBay."
+ },
+ {
+  "id": "BUA319-005",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "The characteristic of e-commerce that allows users to carry out transactions anytime and anywhere through the Internet is:",
+  "options": {
+   "A": "Information density",
+   "B": "Richness",
+   "C": "Social technology",
+   "D": "Ubiquity"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Ubiquity means e-commerce is available just about everywhere at all times, so transactions can take place anytime and anywhere. Richness is about combining text, audio and video in messages."
+ },
+ {
+  "id": "BUA319-006",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "Which characteristic of e-commerce reduces the cost of market entry because it runs on the same Internet technical standards everywhere?",
+  "options": {
+   "A": "Interactivity",
+   "B": "Global reach",
+   "C": "Universal standards",
+   "D": "Personalisation and customisation"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Universal standards means e-commerce runs on one set of Internet technical standards shared worldwide, which lowers market entry costs for sellers and search costs for buyers."
+ },
+ {
+  "id": "BUA319-007",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "Adjusting the delivered product or service itself to suit a user's preferences is called:",
+  "options": {
+   "A": "Richness",
+   "B": "Personalisation",
+   "C": "Customisation",
+   "D": "Ubiquity"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Customisation changes the product or service itself to match a user's preferences. Personalisation adjusts the marketing message to the person, for example using their name or past purchases."
+ },
+ {
+  "id": "BUA319-008",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "The component of an e-commerce system that lets customers select and organise the items they want to buy is the:",
+  "options": {
+   "A": "Payment gateway",
+   "B": "Inventory management system",
+   "C": "Product catalogue",
+   "D": "Shopping cart"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The shopping cart lets customers select and organise items before checkout. The payment gateway processes payment and the catalogue lists products with descriptions, prices and images."
+ },
+ {
+  "id": "BUA319-009",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "The e-commerce component that helps a business monitor product availability and stock levels is:",
+  "options": {
+   "A": "Inventory management",
+   "B": "Customer relationship management",
+   "C": "Logistics and delivery",
+   "D": "Order management system"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Inventory management helps the business monitor product availability and stock levels. The order management system lets the customer and business track and manage orders."
+ },
+ {
+  "id": "BUA319-010",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "Compared with traditional commerce, transaction speed in e-commerce is faster mainly because traditional commerce:",
+  "options": {
+   "A": "Has wider market reach",
+   "B": "Uses electronic payment",
+   "C": "Involves manual processes",
+   "D": "Operates 24 hours every day"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "E-commerce transactions are faster because traditional commerce involves manual processes. Wider reach, 24/7 operation and electronic payment are features of e-commerce, not traditional commerce."
+ },
+ {
+  "id": "BUA319-011",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "Which of the following correctly describes e-commerce in relation to e-business?",
+  "options": {
+   "A": "E-commerce and e-business mean exactly the same thing",
+   "B": "E-commerce is the buying-and-selling part of the wider e-business",
+   "C": "E-business is only one small part of e-commerce",
+   "D": "E-business covers only selling to final consumers"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "E-commerce is the part of e-business that deals with buying and selling. E-business is wider, covering the use of digital technology in all of a firm's processes, including internal ones."
+ },
+ {
+  "id": "BUA319-012",
+  "topic": "1. Introduction to E-commerce: Meaning, History and Characteristics",
+  "question": "Web 2.0 is described by four defining features. Which of these is one of them?",
+  "options": {
+   "A": "Read-only brochure pages",
+   "B": "One-to-many broadcasting",
+   "C": "User-generated content",
+   "D": "Paper-based ordering"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "User-generated content is one of Web 2.0's four defining features, with interactivity, real-time user control and social participation (sharing). Read-only brochure pages describe early Web 1.0 sites."
+ },
+ {
+  "id": "BUA319-013",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "E-commerce drivers are best described as the:",
+  "options": {
+   "A": "Software programs that run a website's shopping cart and its checkout page",
+   "B": "Laws that ban businesses from selling goods online without a government permit",
+   "C": "Factors, forces and conditions that encourage or accelerate the adoption and growth of e-commerce",
+   "D": "Delivery riders and vans that carry goods from online stores to customers' homes"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "E-commerce drivers are the factors, forces and conditions that encourage, facilitate or accelerate the adoption, development and growth of e-commerce among individuals and organisations."
+ },
+ {
+  "id": "BUA319-014",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "A shopper insists on paying only after delivery because she fears paying for goods she may never receive. Which challenge of e-commerce does this show?",
+  "options": {
+   "A": "Low digital literacy among users",
+   "B": "Poor transportation and road networks",
+   "C": "Lack of trust in online transactions",
+   "D": "Unreliable electricity supply"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "This shows lack of trust in online transactions: many buyers fear they will pay and not receive the goods, so they prefer to pay on delivery. Low digital literacy is a lack of skills, while electricity and transport are infrastructure problems."
+ },
+ {
+  "id": "BUA319-015",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "Paystack, Remita and Flutterwave are examples given under which technological driver of e-commerce?",
+  "options": {
+   "A": "Smartphone adoption",
+   "B": "Cloud computing",
+   "C": "Big data and data analytics",
+   "D": "Digital payment systems"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Digital payment systems, such as mobile banking, digital wallets and payment gateways like Paystack, Remita and Flutterwave, make online transactions convenient."
+ },
+ {
+  "id": "BUA319-016",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "Which of the following is an ECONOMIC driver of e-commerce?",
+  "options": {
+   "A": "Management support",
+   "B": "Social media influence",
+   "C": "Reduction in transaction costs",
+   "D": "Increased digital literacy of youths"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Reduction in transaction costs is an economic driver: e-commerce cuts the costs of physical visits, paperwork and manual processing. Digital literacy and social media are social drivers; management support is organisational."
+ },
+ {
+  "id": "BUA319-017",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "Which of the following is a challenge of e-commerce, especially in a developing country such as Nigeria?",
+  "options": {
+   "A": "Easy comparison of products and prices across sellers",
+   "B": "Unreliable electricity supply and Internet connectivity",
+   "C": "Online stores that stay open 24 hours every day",
+   "D": "Reaching customers in other countries around the world"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Unreliable electricity supply and Internet connectivity are challenges of e-commerce in Nigeria, because power cuts and poor network access disrupt online stores and shoppers. Round-the-clock availability, easy product comparison and global reach are advantages of e-commerce."
+ },
+ {
+  "id": "BUA319-018",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "Busy lives and urbanisation pushing people to transact online is an example of which group of drivers?",
+  "options": {
+   "A": "Technological drivers",
+   "B": "Organisational and managerial drivers",
+   "C": "Political and legal drivers",
+   "D": "Social and consumer-related drivers"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Changing lifestyle, including busy lives and urbanisation, is a social and consumer-related driver, because it reflects lifestyle changes, preferences and expectations."
+ },
+ {
+  "id": "BUA319-019",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "Government initiatives that promote e-payment and financial inclusion fall under which group of e-commerce drivers?",
+  "options": {
+   "A": "Economic drivers",
+   "B": "Political and legal drivers",
+   "C": "Technological drivers",
+   "D": "Social and consumer drivers"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Digital financial inclusion, through government and financial-sector initiatives that promote e-payment, is a political and legal driver."
+ },
+ {
+  "id": "BUA319-020",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "Among organisational and managerial drivers, which is described as a primary factor motivating firms to adopt e-commerce strategies?",
+  "options": {
+   "A": "Growth of social media platforms",
+   "B": "Rising Internet penetration in rural areas",
+   "C": "Support of top executives and leadership",
+   "D": "International trade agreements"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Management support, meaning the backing of top executives and leaders, is a primary internal factor that motivates firms to adopt e-commerce. The other options are social, technological or political drivers."
+ },
+ {
+  "id": "BUA319-021",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "Giving one connected shopping experience across a firm's website, app, social media and physical store is called:",
+  "options": {
+   "A": "Omnichannel commerce",
+   "B": "Sustainable e-commerce",
+   "C": "Voice commerce",
+   "D": "Augmented reality"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Omnichannel commerce connects all channels so the customer has one experience, for example ordering online and picking up in a store."
+ },
+ {
+  "id": "BUA319-022",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "Which of the following is an advantage of e-commerce to business organisations?",
+  "options": {
+   "A": "Analysis of customer data to boost repeat purchases",
+   "B": "Intense competition from sellers in many other places",
+   "C": "Complete reliance on the Internet for all its operations",
+   "D": "Customers cannot physically inspect the products sold"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Collecting and analysing customer data to boost repeat purchases is an advantage to businesses. Technology dependence, lack of physical inspection and intense competition are disadvantages."
+ },
+ {
+  "id": "BUA319-023",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "Regulatory challenges listed among the disadvantages of e-commerce relate to:",
+  "options": {
+   "A": "Staff uniforms and the opening hours of the office",
+   "B": "Choosing between a laptop and a desktop computer",
+   "C": "Taxation, privacy protection and consumer protection",
+   "D": "Website colours, fonts and the layout of every web page"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Regulatory challenges in e-commerce relate to taxation, privacy protection and consumer protection, which are harder to manage when trade is online and crosses borders."
+ },
+ {
+  "id": "BUA319-024",
+  "topic": "2. Drivers, Emerging Trends, Benefits and Challenges of E-commerce",
+  "question": "A firm uses customer data to serve a narrow segment better than its rivals. Which competitive strategy is this?",
+  "options": {
+   "A": "Product differentiation",
+   "B": "Low-cost leadership",
+   "C": "Focus on a market niche",
+   "D": "Supplier intimacy"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Focusing on a market niche means targeting a narrow segment better than rivals, which customer data makes possible. Low-cost leadership competes on price instead."
+ },
+ {
+  "id": "BUA319-025",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "The digital world is defined as an environment in which:",
+  "options": {
+   "A": "People and institutions use digital technology to communicate, exchange information and transact",
+   "B": "Computers are used only for playing games and watching films at home",
+   "C": "Only government agencies are allowed to store and share information on computer systems",
+   "D": "Businesses trade goods only in open markets without the use of any technology"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The digital world is an environment in which individuals, business organisations, governments and other institutions use digital technology to communicate, exchange information, conduct transactions and carry out related activities."
+ },
+ {
+  "id": "BUA319-026",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "Which of the following is listed among the major technologies driving the digital world?",
+  "options": {
+   "A": "Internet of Things (IoT)",
+   "B": "Typewriters and carbon paper",
+   "C": "Manual cash registers",
+   "D": "Fax-only telephone lines"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Internet of Things (IoT) is one of the major technologies driving the digital world, along with the Internet/World Wide Web, blockchain, mobile technology and social media technology."
+ },
+ {
+  "id": "BUA319-027",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "Which is NOT one of the characteristics of the digital world?",
+  "options": {
+   "A": "Connectivity",
+   "B": "Information sharing",
+   "C": "Automation",
+   "D": "Isolation"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Isolation is not a characteristic of the digital world; it is the opposite of connectivity. The characteristics are connectivity, accessibility, speed, globalisation, information sharing, automation and innovation."
+ },
+ {
+  "id": "BUA319-028",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "Which implication of the digital world for society is negative?",
+  "options": {
+   "A": "Improved communication and sharing of information among people",
+   "B": "Increased access to education and knowledge for many people",
+   "C": "More concern about cybersecurity, privacy and digital inequality",
+   "D": "Improved access to health care services, including remote care"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Increased concern about cybersecurity, privacy and digital inequality is the negative implication. The others are positive implications of the digital world for society."
+ },
+ {
+  "id": "BUA319-029",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "The digital economy consists of the:",
+  "options": {
+   "A": "Production, distribution, exchange and consumption of goods and services through digital networks",
+   "B": "Physical trade in farm produce at local markets without phones or computers",
+   "C": "Government budget for buying computers for public schools and offices",
+   "D": "Printing and selling of paper money by the central bank to commercial banks"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The digital economy consists of the production, distribution, exchange and consumption of goods and services through digital networks and technology."
+ },
+ {
+  "id": "BUA319-030",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "Opay, PalmPay and Moniepoint are examples of which area of the digital economy?",
+  "options": {
+   "A": "Online retail services",
+   "B": "Ride services",
+   "C": "Digital banking services",
+   "D": "Telecommunications services"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Opay, PalmPay and Moniepoint are digital banking services. Uber and Bolt are ride services, MTN and Airtel are telecoms, and Jumia and Konga are online retail."
+ },
+ {
+  "id": "BUA319-031",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "Broadband Internet, data centres, servers and mobile networks make up which component of the digital economy?",
+  "options": {
+   "A": "Data and information economy",
+   "B": "Digital infrastructure",
+   "C": "Digital entrepreneurship",
+   "D": "Digital platforms"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Digital infrastructure is the broadband Internet, telecom networks, data centres, computers, servers and mobile networks that support digital activities."
+ },
+ {
+  "id": "BUA319-032",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "Online courses, e-textbooks and music streaming are examples of which component of the digital economy?",
+  "options": {
+   "A": "Digital financial services",
+   "B": "Digital skills and human capital",
+   "C": "Digital infrastructure",
+   "D": "Digital products and services"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Digital products and services are value delivered electronically, such as digital subscriptions, online courses, e-textbooks and music streaming."
+ },
+ {
+  "id": "BUA319-033",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "A payment app becomes more valuable to each user as more people join it. This characteristic of the digital economy is the:",
+  "options": {
+   "A": "Network effect",
+   "B": "Digital divide",
+   "C": "Low marginal cost",
+   "D": "Knowledge base"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The network effect means a platform becomes more valuable as more people use it, which in turn attracts more users."
+ },
+ {
+  "id": "BUA319-034",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "Which of the following is a benefit of the digital economy to the ECONOMY as a whole?",
+  "options": {
+   "A": "Reduces transaction time",
+   "B": "Enables easy price comparison",
+   "C": "Improves CRM for firms",
+   "D": "Promotes foreign investment"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Promoting foreign investment is a benefit to the economy. Price comparison and reduced transaction time are benefits to consumers; improved CRM is a benefit to businesses."
+ },
+ {
+  "id": "BUA319-035",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "Which is listed among the challenges of the digital economy?",
+  "options": {
+   "A": "Market dominance by big tech firms",
+   "B": "Expanded market opportunities",
+   "C": "Low marginal cost of distribution online",
+   "D": "Real-time market information"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Market dominance by big tech firms is a challenge of the digital economy. Low marginal distribution cost is a characteristic, and the other two are benefits."
+ },
+ {
+  "id": "BUA319-036",
+  "topic": "3. The Digital World, Digital Economy and Business Organisations",
+  "question": "An old bank that has moved its services from branches onto a mobile app is best classed as a:",
+  "options": {
+   "A": "Technology-based organisation selling software",
+   "B": "Digital native organisation born online",
+   "C": "Digitally transformed traditional organisation",
+   "D": "Platform-based organisation linking many sellers"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A digitally transformed traditional organisation is an older firm that has moved its operations onto digital channels. A digital native organisation started online from the beginning."
+ },
+ {
+  "id": "BUA319-037",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "Bulk purchasing, large transaction volumes, long-term relationships, customer history and opportunity for renegotiation are features of which e-commerce model?",
+  "options": {
+   "A": "Consumer-to-Consumer (C2C)",
+   "B": "Business-to-Business (B2B)",
+   "C": "Government-to-Citizen (G2C)",
+   "D": "Business-to-Consumer (B2C)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "These are features of B2B, where businesses trade with other businesses, often buying in bulk for further production or resale, so deals are large, repeated over time and renegotiated using the customer's history, as on Alibaba.com or Amazon Business. B2C sells to final consumers, and C2C is between individuals."
+ },
+ {
+  "id": "BUA319-038",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "A shopper buying a product directly from Amazon or Jumia is an example of:",
+  "options": {
+   "A": "Consumer-to-Business (C2B)",
+   "B": "Business-to-Consumer (B2C)",
+   "C": "Business-to-Business (B2B)",
+   "D": "Business-to-Government (B2G)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "B2C is a business selling products or services directly to individual consumers, the end users."
+ },
+ {
+  "id": "BUA319-039",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "Jiji, Facebook Marketplace and Gumtree, where individuals post new and used items for other individuals to buy, are examples of:",
+  "options": {
+   "A": "Business-to-Government (B2G)",
+   "B": "Consumer-to-Business (C2B)",
+   "C": "Consumer-to-Consumer (C2C)",
+   "D": "Business-to-Consumer (B2C)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Jiji, Facebook Marketplace and Gumtree are C2C platforms: individuals sell new and used goods to other individuals and communicate directly, while the platform earns fees without owning the goods. In C2B the buyer is a business."
+ },
+ {
+  "id": "BUA319-040",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "Fiverr, Upwork, Terawork and Jolancer, where freelance professionals such as IT experts offer their services for businesses to hire, are examples of:",
+  "options": {
+   "A": "Business-to-Business (B2B)",
+   "B": "Consumer-to-Consumer (C2C)",
+   "C": "Business-to-Consumer (B2C)",
+   "D": "Consumer-to-Business (C2B)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Fiverr, Upwork, Terawork and Jolancer are C2B examples: individuals, mostly freelance professionals, offer their services for hire and businesses are the buyers. The direction runs from the individual to the business, so it is not B2C."
+ },
+ {
+  "id": "BUA319-041",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "A company providing payslips, leave requests and staff discounts to its own workers through an intranet is:",
+  "options": {
+   "A": "Business-to-Employee (B2E)",
+   "B": "Government-to-Business (G2B)",
+   "C": "Consumer-to-Business (C2B)",
+   "D": "Business-to-Government (B2G)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "B2E is a business providing products, services or information to its own employees online, for example through a staff intranet."
+ },
+ {
+  "id": "BUA319-042",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "The use of handheld wireless devices to buy goods and services from any location is called:",
+  "options": {
+   "A": "Mobile commerce (m-commerce)",
+   "B": "Traditional commerce",
+   "C": "Business-to-Government",
+   "D": "Electronic Data Interchange (EDI)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Mobile commerce (m-commerce) is buying goods and services with handheld wireless devices such as smartphones and tablets from any location. It is a classification by platform."
+ },
+ {
+  "id": "BUA319-043",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "The communications standard used to transfer pages on the Web is:",
+  "options": {
+   "A": "URL",
+   "B": "FTP",
+   "C": "HTTP",
+   "D": "HTML"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "HTTP (Hypertext Transfer Protocol) is the communications standard used to transfer web pages. HTML formats pages, a URL is an address, and FTP transfers files."
+ },
+ {
+  "id": "BUA319-044",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "An e-commerce business model is mainly concerned with:",
+  "options": {
+   "A": "The mode of transactions: who buys, what is sold, and how buying and payment happen",
+   "B": "The firm's yearly tax returns and its audited financial statements",
+   "C": "The physical layout of the firm's offices, its furniture and its staff uniforms",
+   "D": "The programming languages and code used to build the firm's web pages and servers"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An e-commerce business model focuses on the mode and modality of transactions: it models the interactions and roles of buyers and sellers and the modes of transaction and payment, answering who the business sells to, what it offers, how customers buy and pay, and how it earns revenue."
+ },
+ {
+  "id": "BUA319-045",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "A citizen pays a government fee through an official online portal instead of queuing at a government office. This is an example of:",
+  "options": {
+   "A": "Business-to-Employee (B2E)",
+   "B": "Government-to-Citizen (G2C)",
+   "C": "Business-to-Government (B2G)",
+   "D": "Consumer-to-Business (C2B)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "This is Government-to-Citizen (G2C): a government agency or MDA provides a service directly to citizens through an online platform, such as online payment of government fees, giving convenient access to public services and reducing paperwork. B2G is a business selling to government, and C2B is an individual selling services to a business."
+ },
+ {
+  "id": "BUA319-046",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "Due diligence, public interest, a formal procurement procedure, electronic tendering and being driven by law are characteristics of which e-commerce model?",
+  "options": {
+   "A": "Business-to-Government (B2G)",
+   "B": "Business-to-Consumer (B2C)",
+   "C": "Business-to-Employee (B2E)",
+   "D": "Consumer-to-Consumer (C2C)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "These characteristics make B2G peculiar: businesses supply goods and services to government ministries, departments and agencies (MDAs), which must act in the public interest and by law, carry out due diligence, follow formal procurement procedures and use electronic bidding and tendering for often large contracts."
+ },
+ {
+  "id": "BUA319-047",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "Comparing a user's behaviour with that of customers with similar interests to predict what the user would like next is called:",
+  "options": {
+   "A": "Electronic data interchange",
+   "B": "Collaborative filtering",
+   "C": "Clickstream billing",
+   "D": "Search engine spoofing"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Collaborative filtering compares a user's behaviour with others who have similar interests to predict and recommend what the user may want, as Amazon does for book recommendations."
+ },
+ {
+  "id": "BUA319-048",
+  "topic": "4. E-commerce Business Models and Infrastructure",
+  "question": "A start-up deciding between listing on a marketplace and running its own store weighs its target market, available capital, level of competition and logistics. These are:",
+  "options": {
+   "A": "Features of the Government-to-Citizen model",
+   "B": "Steps in the payment flow of a card transaction",
+   "C": "Factors to consider when choosing an e-commerce model",
+   "D": "Characteristics of the Electronic Data Interchange era"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "These are factors to consider when choosing an e-commerce model. The full list is target market, nature of the goods and services, available capital, level of competition, technology and Internet infrastructure, security of the payment system, and delivery and logistics."
+ },
+ {
+  "id": "BUA319-049",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "An online platform where many sellers and many buyers meet to trade, with the owner usually earning a commission, is a(n):",
+  "options": {
+   "A": "Web browser",
+   "B": "E-marketplace",
+   "C": "Firewall",
+   "D": "Domain name system"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An e-marketplace is an online platform where many sellers and buyers meet to trade, such as Jumia, Konga, Amazon or eBay. The owner usually earns a commission on sales."
+ },
+ {
+  "id": "BUA319-050",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "Compared with selling on a marketplace, an own online store gives the seller:",
+  "options": {
+   "A": "No need to attract any visitors on its own",
+   "B": "Rivals' products listed beside its own goods",
+   "C": "A ready-made crowd of buyers from day one",
+   "D": "Full control of brand, prices and customer data"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An own store gives full control of branding, prices and customer data, but the seller must attract its own visitors. A marketplace provides ready traffic but limits control and lists rivals side by side."
+ },
+ {
+  "id": "BUA319-051",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "A website that offers content free and charges companies for space on its pages uses which revenue model?",
+  "options": {
+   "A": "Freemium",
+   "B": "Subscription",
+   "C": "Affiliate",
+   "D": "Advertising"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In the advertising revenue model, the site provides content or service free and earns from advertisers who pay for space."
+ },
+ {
+  "id": "BUA319-052",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "A blog that earns a commission when its readers buy a product from another firm through its links uses the:",
+  "options": {
+   "A": "Subscription revenue model",
+   "B": "Transaction fee model",
+   "C": "Sales revenue model",
+   "D": "Affiliate revenue model"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The affiliate model earns a commission for referring customers to another firm that makes the sale. The transaction fee model earns for enabling the transaction itself."
+ },
+ {
+  "id": "BUA319-053",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "An app gives a basic version free of charge and charges users for premium features. This is the:",
+  "options": {
+   "A": "Affiliate model",
+   "B": "Freemium model",
+   "C": "Advertising model",
+   "D": "Transaction fee model"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Freemium offers a free basic version and charges for premium features."
+ },
+ {
+  "id": "BUA319-054",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "A marketplace charges sellers a 10% commission. Sales through the platform in a month are ₦5,000,000. Its commission revenue is:",
+  "options": {
+   "A": "₦50,000",
+   "B": "₦4,500,000",
+   "C": "₦5,500,000",
+   "D": "₦500,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Commission revenue = commission rate × sales = 10% × ₦5,000,000 = ₦500,000. This is the transaction fee revenue model."
+ },
+ {
+  "id": "BUA319-055",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "A streaming service has 2,000 subscribers each paying ₦2,500 a month. Its monthly subscription revenue is:",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦2,502,000",
+   "C": "₦5,000,000",
+   "D": "₦50,000,000"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Subscription revenue = number of subscribers × monthly fee = 2,000 × ₦2,500 = ₦5,000,000."
+ },
+ {
+  "id": "BUA319-056",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "Which electronic payment method lets a customer pay by dialling a short code on any mobile phone, without Internet data?",
+  "options": {
+   "A": "USSD",
+   "B": "Buy Now, Pay Later",
+   "C": "Digital wallet",
+   "D": "Credit card"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "USSD lets users pay or transfer money by dialling a short code (such as *737#) on any phone without Internet data, which supports financial inclusion."
+ },
+ {
+  "id": "BUA319-057",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "Apple Pay and PayPal are examples of:",
+  "options": {
+   "A": "Digital wallets",
+   "B": "Mobile money agents",
+   "C": "Payment terminals",
+   "D": "Card schemes"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Digital wallets store payment details on a phone or account so the user can pay quickly without re-entering card details. Apple Pay and PayPal are examples."
+ },
+ {
+  "id": "BUA319-058",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "Buy Now, Pay Later (BNPL) allows a buyer to:",
+  "options": {
+   "A": "Pay only with cash at the seller's shop",
+   "B": "Get the item now and pay in instalments",
+   "C": "Pay the full price before the goods exist",
+   "D": "Receive goods free if they leave a review"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "BNPL lets the buyer receive the item now and pay in instalments over a period, often interest-free if paid on time; the risk is overspending and late fees."
+ },
+ {
+  "id": "BUA319-059",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "In an online card payment, the bank that checks the customer's funds and approves or declines the payment is the:",
+  "options": {
+   "A": "Issuing bank",
+   "B": "Acquiring bank",
+   "C": "Card scheme",
+   "D": "Web server"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The issuing bank is the customer's own bank; it checks funds and security (often with an OTP) and approves or declines. The acquiring bank is the merchant's bank, which receives settlement."
+ },
+ {
+  "id": "BUA319-060",
+  "topic": "5. E-Marketplaces, Revenue Models and Electronic Payment Systems",
+  "question": "Which institution supervises the payments system and licenses payment service providers in Nigeria?",
+  "options": {
+   "A": "Nigerian Copyright Commission",
+   "B": "Central Bank of Nigeria",
+   "C": "Corporate Affairs Commission",
+   "D": "Nigeria Customs Service"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Central Bank of Nigeria (CBN) supervises the payments system and licenses payment service providers such as switching and processing firms and mobile money operators."
+ },
+ {
+  "id": "BUA319-061",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "The dimension of e-commerce security which ensures that information has not been altered by an unauthorised party is:",
+  "options": {
+   "A": "Availability",
+   "B": "Integrity",
+   "C": "Authenticity",
+   "D": "Privacy"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Integrity ensures information sent or shown has not been altered by an unauthorised party. Availability is about the site working; authenticity is about verifying identity."
+ },
+ {
+  "id": "BUA319-062",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "The security dimension that prevents a buyer from later denying that they placed an online order is:",
+  "options": {
+   "A": "Confidentiality",
+   "B": "Non-repudiation",
+   "C": "Availability",
+   "D": "Integrity"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Non-repudiation ensures parties cannot deny their online actions later, such as placing an order or sending a message."
+ },
+ {
+  "id": "BUA319-063",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "A customer's ability to control how a firm uses their personal information relates to which security dimension?",
+  "options": {
+   "A": "Confidentiality",
+   "B": "Availability",
+   "C": "Integrity",
+   "D": "Privacy"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Privacy is the customer's control over how their personal information is used, even by the firm holding it. Confidentiality is about keeping data from unauthorised people."
+ },
+ {
+  "id": "BUA319-064",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "A text message claiming to be from a bank and asking the customer to click a link to 'update your BVN' is an example of:",
+  "options": {
+   "A": "Phishing",
+   "B": "SQL injection",
+   "C": "A firewall",
+   "D": "Encryption"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Phishing uses a deceptive message or site pretending to be a trusted organisation to trick people into revealing details such as passwords, card numbers or OTPs."
+ },
+ {
+  "id": "BUA319-065",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "Inserting malicious database code into a website's login or search box to read or change data in its database is called:",
+  "options": {
+   "A": "Denial of service",
+   "B": "SQL injection",
+   "C": "Pharming",
+   "D": "Spoofing"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "SQL injection inserts malicious SQL code into a site's input fields to read, change or delete database data. It is prevented by validating input."
+ },
+ {
+  "id": "BUA319-066",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "Flooding a website with useless traffic so that genuine customers cannot use it is a:",
+  "options": {
+   "A": "Digital signature",
+   "B": "Phishing attack",
+   "C": "Domain cybersquatting case",
+   "D": "Denial of service attack"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A denial of service (DoS) attack floods a site with useless traffic so real customers cannot use it; a DDoS uses many computers at once. It threatens availability."
+ },
+ {
+  "id": "BUA319-067",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "Encryption is the process of:",
+  "options": {
+   "A": "Transforming plain text into cipher text that only the intended parties can read",
+   "B": "Copying a website's pages to a second server so that it never goes offline",
+   "C": "Deleting old customer records from a database at the end of each year",
+   "D": "Sending the same advert to thousands of email addresses at one time"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Encryption transforms plain text or data into cipher text that cannot be read by anyone other than the sender and the intended receiver, using an encryption key."
+ },
+ {
+  "id": "BUA319-068",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "In public key (asymmetric) encryption, to send a secret message to Ada you encrypt it with:",
+  "options": {
+   "A": "Your private key",
+   "B": "Ada's public key",
+   "C": "A shared symmetric key",
+   "D": "Ada's private key"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In public key encryption, data encrypted with the receiver's public key can only be decrypted with the receiver's private key, so you use Ada's public key."
+ },
+ {
+  "id": "BUA319-069",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "SSL and its successor TLS are used to:",
+  "options": {
+   "A": "Register a business name with the government online",
+   "B": "Store product images in a website's product catalogue",
+   "C": "Rank a website higher in the organic results of search engines",
+   "D": "Set up a secure, encrypted connection between two computers"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "SSL (Secure Sockets Layer) and TLS (Transport Layer Security) let client and server computers manage encryption and decryption, creating a secure connection during a web session."
+ },
+ {
+  "id": "BUA319-070",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "An electronic document that confirms the identity of a person or organisation and contains its public key is a:",
+  "options": {
+   "A": "Web brochure",
+   "B": "Cookie file",
+   "C": "Digital certificate",
+   "D": "Online shopping cart"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A digital certificate confirms identity and contains the holder's public key. It is issued by a trusted Certificate Authority (CA) as part of Public Key Infrastructure."
+ },
+ {
+  "id": "BUA319-071",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "A digital signature proves all of the following EXCEPT:",
+  "options": {
+   "A": "That the website will never go offline",
+   "B": "Who sent the message",
+   "C": "That the message was not changed",
+   "D": "That the sender cannot deny sending it"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A digital signature does not prove that a website will never go offline; that is availability. Made with the sender's private key, it proves authenticity (who sent it), integrity (not changed) and non-repudiation."
+ },
+ {
+  "id": "BUA319-072",
+  "topic": "6. E-commerce Security, Privacy and Encryption",
+  "question": "Hardware or software that controls traffic between a firm's internal network and the Internet, blocking traffic that breaks its rules, is a:",
+  "options": {
+   "A": "Certificate",
+   "B": "Firewall",
+   "C": "Web browser",
+   "D": "Shopping bot"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A firewall controls the flow of traffic between a trusted internal network and untrusted external networks such as the Internet, blocking traffic that breaks security rules."
+ },
+ {
+  "id": "BUA319-073",
+  "topic": "7. Digital Marketing and Customer Acquisition",
+  "question": "Search engine optimisation (SEO) aims to:",
+  "options": {
+   "A": "Raise a website's ranking in organic search results",
+   "B": "Send unsolicited bulk email to many people",
+   "C": "Block competitors' websites from search engines",
+   "D": "Pay a search engine for sponsored links at the top"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "SEO improves the quality and volume of traffic by helping a site rank higher in organic (unpaid) search results. Paying for sponsored links is SEM."
+ },
+ {
+  "id": "BUA319-074",
+  "topic": "7. Digital Marketing and Customer Acquisition",
+  "question": "Paying a search engine to display a sponsored link to a company's website is called:",
+  "options": {
+   "A": "Review management",
+   "B": "Search engine marketing (SEM)",
+   "C": "Search engine optimisation (SEO)",
+   "D": "Content marketing"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Search engine marketing (SEM) is paying a search engine to show a sponsored link to a company's site. SEO aims at free, organic ranking."
+ },
+ {
+  "id": "BUA319-075",
+  "topic": "7. Digital Marketing and Customer Acquisition",
+  "question": "Using the words that prospective customers actually type, such as 'lighting' instead of 'lamps', is part of:",
+  "options": {
+   "A": "Live chat support",
+   "B": "Loyalty programmes",
+   "C": "Display advertising",
+   "D": "Keyword research"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Keyword research finds the words customers actually search for so the site can use them, which helps SEO ranking."
+ },
+ {
+  "id": "BUA319-076",
+  "topic": "7. Digital Marketing and Customer Acquisition",
+  "question": "An advert is shown 20,000 times and receives 300 clicks. Its click-through rate (CTR) is:",
+  "options": {
+   "A": "6.7%",
+   "B": "0.15%",
+   "C": "15%",
+   "D": "1.5%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "CTR = clicks ÷ impressions × 100 = 300 ÷ 20,000 × 100 = 1.5%. It measures how effective the advert is at getting clicks."
+ },
+ {
+  "id": "BUA319-077",
+  "topic": "7. Digital Marketing and Customer Acquisition",
+  "question": "An online store receives 300 visitors from an advert, and 12 of them place orders. The conversion rate is:",
+  "options": {
+   "A": "0.4%",
+   "B": "25%",
+   "C": "4%",
+   "D": "40%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Conversion rate = orders ÷ visitors × 100 = 12 ÷ 300 × 100 = 4%."
+ },
+ {
+  "id": "BUA319-078",
+  "topic": "7. Digital Marketing and Customer Acquisition",
+  "question": "An advert costs ₦80 per click and gets 300 clicks, which lead to 12 sales. What is the advertising cost per sale?",
+  "options": {
+   "A": "₦6.67",
+   "B": "₦24,000",
+   "C": "₦288,000",
+   "D": "₦2,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The cost per sale is ₦2,000: total cost = 300 clicks × ₦80 = ₦24,000, and ₦24,000 ÷ 12 sales = ₦2,000."
+ },
+ {
+  "id": "BUA319-079",
+  "topic": "7. Digital Marketing and Customer Acquisition",
+  "question": "Creating and sharing useful articles, videos and guides that attract an audience, rather than openly selling, is called:",
+  "options": {
+   "A": "Content marketing",
+   "B": "Spamming",
+   "C": "Pay-per-click",
+   "D": "Cybersquatting by rivals"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Content marketing creates and shares useful content that attracts and keeps a defined audience, building trust instead of openly selling."
+ },
+ {
+  "id": "BUA319-080",
+  "topic": "7. Digital Marketing and Customer Acquisition",
+  "question": "Good review management by an online store involves:",
+  "options": {
+   "A": "Responding to good and bad reviews and fixing problems",
+   "B": "Deleting every negative review as soon as it appears",
+   "C": "Paying people to write positive reviews secretly",
+   "D": "Ignoring all reviews to save staff time"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Review management means collecting, monitoring and responding to reviews, both good and bad. Deleting negative reviews or faking positive ones damages trust."
+ },
+ {
+  "id": "BUA319-081",
+  "topic": "7. Digital Marketing and Customer Acquisition",
+  "question": "Social media content is described as difficult for firms to control mainly because:",
+  "options": {
+   "A": "It takes many weeks before a post is published",
+   "B": "It can only be read by people in one country",
+   "C": "Users can comment on and share published material quickly",
+   "D": "It requires expensive equipment to use it at all"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Social media is highly interactive: users can comment on and share material, so content (including complaints) spreads quickly and is hard to control. It publishes instantly and cheaply to a global audience."
+ },
+ {
+  "id": "BUA319-082",
+  "topic": "7. Digital Marketing and Customer Acquisition",
+  "question": "Points, discounts or rewards given to customers for repeat purchases are an e-CRM tool known as:",
+  "options": {
+   "A": "Display ads",
+   "B": "Firewalls",
+   "C": "Organic search listings",
+   "D": "Loyalty programmes"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Loyalty programmes reward repeat purchases with points, discounts or other rewards, helping the firm keep customers."
+ },
+ {
+  "id": "BUA319-083",
+  "topic": "7. Digital Marketing and Customer Acquisition",
+  "question": "Which statement about SEO and SEM is correct?",
+  "options": {
+   "A": "SEM works only for online shops that do not have a website",
+   "B": "Both SEO and SEM refer only to sending marketing emails",
+   "C": "SEO targets free organic ranking; SEM pays for quick visibility",
+   "D": "SEO pays for sponsored links at the top; SEM is always free"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "SEO aims at free (organic) ranking and takes time, while SEM pays for sponsored links that give immediate visibility, usually charged per click."
+ },
+ {
+  "id": "BUA319-084",
+  "topic": "8. Consumer Protection and Emerging Issues in E-commerce",
+  "question": "E-commerce law is best defined as the:",
+  "options": {
+   "A": "Internal code of conduct for staff working in a physical shop",
+   "B": "Rules that decide the colours and design of a company's website",
+   "C": "Agreement between two banks on the opening hours of their branches",
+   "D": "Body of laws and rules governing business transactions carried out electronically"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "E-commerce law is the body of laws, regulations and rules that govern business transactions carried out electronically, especially over the Internet."
+ },
+ {
+  "id": "BUA319-085",
+  "topic": "8. Consumer Protection and Emerging Issues in E-commerce",
+  "question": "An online agreement accepted when the user clicks 'I agree' after being shown the terms is a:",
+  "options": {
+   "A": "Bilateral treaty",
+   "B": "Verbal agreement",
+   "C": "Click-wrap agreement",
+   "D": "Browse-wrap agreement"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A click-wrap agreement is accepted by clicking 'I agree' after seeing the terms. A browse-wrap agreement claims acceptance just from using the site."
+ },
+ {
+  "id": "BUA319-086",
+  "topic": "8. Consumer Protection and Emerging Issues in E-commerce",
+  "question": "Which law recognises digital signatures as a way of authenticating electronic records in Nigeria?",
+  "options": {
+   "A": "Evidence (Amendment) Act 2023",
+   "B": "Copyright Act 2022",
+   "C": "Nigerian Communications Act 2003",
+   "D": "Companies and Allied Matters Act 2020"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Evidence (Amendment) Act 2023 extended admissibility to electronic records and recognises digital signatures for authenticating them."
+ },
+ {
+  "id": "BUA319-087",
+  "topic": "8. Consumer Protection and Emerging Issues in E-commerce",
+  "question": "Which is a reason for the legal regulation of online business?",
+  "options": {
+   "A": "To give legal validity to electronic contracts and records",
+   "B": "To stop all trade with buyers in other countries",
+   "C": "To make online shopping more costly than shops",
+   "D": "To allow sellers to hide their identity online"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Regulation gives legal validity to electronic contracts, records and signatures, and also builds trust, protects consumers and data, fights cybercrime and settles disputes."
+ },
+ {
+  "id": "BUA319-088",
+  "topic": "8. Consumer Protection and Emerging Issues in E-commerce",
+  "question": "Nigeria's main consumer protection law is the:",
+  "options": {
+   "A": "Cybercrimes (Prohibition, Prevention, etc.) Act 2015",
+   "B": "Nigeria Data Protection Act 2023",
+   "C": "Companies and Allied Matters Act 2020",
+   "D": "Federal Competition and Consumer Protection Act 2018"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Federal Competition and Consumer Protection Act 2018 (FCCPA) is Nigeria's main consumer protection law and set up the FCCPC."
+ },
+ {
+  "id": "BUA319-089",
+  "topic": "8. Consumer Protection and Emerging Issues in E-commerce",
+  "question": "Where can a Nigerian consumer lodge a complaint about an online seller who refuses to refund for defective goods?",
+  "options": {
+   "A": "Nigerian Communications Commission (telecoms)",
+   "B": "Federal Competition and Consumer Protection Commission",
+   "C": "Nigeria Data Protection Commission (personal data)",
+   "D": "Corporate Affairs Commission (company registry)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The FCCPC, set up under the FCCPA 2018, is where consumers lodge complaints, including online. The FCCPA lets consumers return defective goods for a refund."
+ },
+ {
+  "id": "BUA319-090",
+  "topic": "8. Consumer Protection and Emerging Issues in E-commerce",
+  "question": "Under Nigeria's consumer protection law, an online seller's blanket 'no refund' policy:",
+  "options": {
+   "A": "Cannot protect the seller when goods are defective or misrepresented",
+   "B": "Applies only to goods that the buyer paid for by USSD code",
+   "C": "Is required by law for every online store operating in Nigeria",
+   "D": "Always overrides the consumer's legal rights to a refund"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A blanket no-refund policy cannot protect a seller who delivers defective or misrepresented goods; terms that are manifestly unfair, unreasonable or unjust cannot be enforced."
+ },
+ {
+  "id": "BUA319-091",
+  "topic": "8. Consumer Protection and Emerging Issues in E-commerce",
+  "question": "A trusted third party holding the buyer's money until the buyer confirms delivery, then releasing it to the seller, is called:",
+  "options": {
+   "A": "Escrow",
+   "B": "Spoofing",
+   "C": "Freemium",
+   "D": "Phishing"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Escrow means a trusted third party holds the buyer's payment until delivery is confirmed, protecting both buyer and seller and building trust."
+ },
+ {
+  "id": "BUA319-092",
+  "topic": "8. Consumer Protection and Emerging Issues in E-commerce",
+  "question": "Which of the following helps an online seller build customer trust?",
+  "options": {
+   "A": "Using an unsecured http checkout page",
+   "B": "Hiding the business address and phone number",
+   "C": "Clear returns, refund and privacy policies",
+   "D": "Adding charges only at final payment"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Clear policies (terms, privacy, delivery, returns and refunds), along with clear seller identity, secure HTTPS payment and honest pricing, build trust."
+ },
+ {
+  "id": "BUA319-093",
+  "topic": "8. Consumer Protection and Emerging Issues in E-commerce",
+  "question": "Website designs that trick users, such as hidden subscription renewals or pre-ticked boxes, are called:",
+  "options": {
+   "A": "Organic listings",
+   "B": "Dark patterns",
+   "C": "Click-wrap terms",
+   "D": "Web brochures"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Dark patterns are website designs that trick users into choices they did not intend, such as hidden renewals or pre-ticked boxes, an emerging consumer-protection issue."
+ },
+ {
+  "id": "BUA319-094",
+  "topic": "8. Consumer Protection and Emerging Issues in E-commerce",
+  "question": "Which of the following falls within the scope of e-commerce law?",
+  "options": {
+   "A": "Data privacy, cybercrime and electronic payments",
+   "B": "Choosing a company's logo colours and fonts",
+   "C": "The size of delivery vans used in a city",
+   "D": "Office cleaning schedules and staff tea breaks"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The scope of e-commerce law covers electronic contracts, e-signatures and evidence, consumer protection, data privacy, cybercrime, electronic payments, IP, tax and dispute resolution."
+ },
+ {
+  "id": "BUA319-095",
+  "topic": "9. Regulatory Framework for E-commerce in Nigeria",
+  "question": "Which agency is responsible for planning, developing and regulating information technology in Nigeria?",
+  "options": {
+   "A": "CAC",
+   "B": "NITDA",
+   "C": "NRS",
+   "D": "FCCPC"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The National Information Technology Development Agency (NITDA), set up under the NITDA Act 2007, plans, develops and regulates IT in Nigeria. It issued the NDPR 2019, which the NDPC's GAID 2025 has since replaced."
+ },
+ {
+  "id": "BUA319-096",
+  "topic": "9. Regulatory Framework for E-commerce in Nigeria",
+  "question": "The Nigeria Data Protection Act was signed into law on:",
+  "options": {
+   "A": "12 June 2023",
+   "B": "25 May 2018",
+   "C": "28 February 2024",
+   "D": "26 June 2025"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Nigeria Data Protection Act 2023 was signed on 12 June 2023. 25 May 2018 is when the EU's GDPR began to apply."
+ },
+ {
+  "id": "BUA319-097",
+  "topic": "9. Regulatory Framework for E-commerce in Nigeria",
+  "question": "Which body was established by the Nigeria Data Protection Act 2023?",
+  "options": {
+   "A": "Corporate Affairs Commission",
+   "B": "Nigeria Data Protection Commission",
+   "C": "Nigerian Communications Commission",
+   "D": "Nigerian Copyright Commission"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The NDPA 2023 set up the Nigeria Data Protection Commission (NDPC), which took over from the Nigeria Data Protection Bureau."
+ },
+ {
+  "id": "BUA319-098",
+  "topic": "9. Regulatory Framework for E-commerce in Nigeria",
+  "question": "Which instrument, in effect from 19 September 2025, replaced the Nigeria Data Protection Regulation (NDPR) 2019?",
+  "options": {
+   "A": "National Information Technology Development Agency Act 2007",
+   "B": "General Application and Implementation Directive (GAID) 2025",
+   "C": "Nigeria Data Protection Bureau Compliance Order 2025",
+   "D": "Cybercrimes (Prohibition, Prevention, etc.) (Amendment) Act 2024"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The General Application and Implementation Directive (GAID) 2025, issued by the NDPC under the Nigeria Data Protection Act 2023, replaced the NDPR 2019 and has been in force since 19 September 2025. The NITDA Act 2007 and the Cybercrimes (Amendment) Act 2024 are separate laws."
+ },
+ {
+  "id": "BUA319-099",
+  "topic": "9. Regulatory Framework for E-commerce in Nigeria",
+  "question": "Which of these is an offence under Nigeria's Cybercrimes (Prohibition, Prevention, etc.) Act 2015?",
+  "options": {
+   "A": "Running a website after 10 p.m.",
+   "B": "Identity theft and impersonation",
+   "C": "Selling goods without free delivery",
+   "D": "Charging VAT on a digital service"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Identity theft and impersonation is an offence under the Cybercrimes Act 2015, along with unlawful access to a computer, computer-related fraud, cyberstalking and cybersquatting."
+ },
+ {
+  "id": "BUA319-100",
+  "topic": "9. Regulatory Framework for E-commerce in Nigeria",
+  "question": "The Cybercrimes (Prohibition, Prevention, etc.) Act 2015 was amended in:",
+  "options": {
+   "A": "2018",
+   "B": "2011",
+   "C": "2020",
+   "D": "2024"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Cybercrimes (Prohibition, Prevention, etc.) (Amendment) Act was signed in February 2024; among other changes it narrowed the cyberstalking offence."
+ },
+ {
+  "id": "BUA319-101",
+  "topic": "9. Regulatory Framework for E-commerce in Nigeria",
+  "question": "Which body regulates telecommunications in Nigeria, the networks that e-commerce runs on?",
+  "options": {
+   "A": "Federal Competition and Consumer Protection Commission",
+   "B": "Nigerian Communications Commission",
+   "C": "Nigeria Data Protection Commission",
+   "D": "Central Bank of Nigeria"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Nigerian Communications Commission (NCC), under the Nigerian Communications Act 2003, regulates telecommunications."
+ },
+ {
+  "id": "BUA319-102",
+  "topic": "9. Regulatory Framework for E-commerce in Nigeria",
+  "question": "Under the Nigeria Tax Act 2025, which took effect on 1 January 2026, the VAT rate is:",
+  "options": {
+   "A": "10%",
+   "B": "12.5%",
+   "C": "5%",
+   "D": "7.5%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Nigeria Tax Act 2025 kept VAT at 7.5%. It also requires non-resident suppliers of taxable goods or services to Nigeria to register for VAT."
+ },
+ {
+  "id": "BUA319-103",
+  "topic": "9. Regulatory Framework for E-commerce in Nigeria",
+  "question": "An online store collects customers' names, phone numbers and addresses. The law that mainly governs how it handles this information is the:",
+  "options": {
+   "A": "Companies and Allied Matters Act 2020",
+   "B": "Nigeria Data Protection Act 2023",
+   "C": "Nigeria Tax Act 2025",
+   "D": "Nigerian Communications Act 2003"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Collecting personal data brings the business under the Nigeria Data Protection Act 2023, enforced by the NDPC."
+ },
+ {
+  "id": "BUA319-104",
+  "topic": "9. Regulatory Framework for E-commerce in Nigeria",
+  "question": "Compliance, as used in e-commerce regulation, means:",
+  "options": {
+   "A": "Agreeing with every single complaint a customer makes online",
+   "B": "Selling only products that are made locally in Nigeria",
+   "C": "Copying the website design of a successful competitor firm",
+   "D": "Obeying the laws, regulations and standards that apply to the business"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Compliance means obeying the laws, regulations and standards that apply to the business, supported by policies (privacy, terms, returns, security) and procedures (training, records, audits)."
+ },
+ {
+  "id": "BUA319-105",
+  "topic": "9. Regulatory Framework for E-commerce in Nigeria",
+  "question": "Which is a compliance procedure an online business should put in place?",
+  "options": {
+   "A": "Collecting as much customer data as possible",
+   "B": "Hiding its terms and conditions from customers",
+   "C": "A plan for handling data breaches and complaints",
+   "D": "Avoiding registration with any regulator"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A plan for handling data breaches and complaints is a key compliance procedure, along with appointing a responsible officer, registering with regulators, training staff and keeping records and audits."
+ },
+ {
+  "id": "BUA319-106",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "The General Data Protection Regulation (GDPR) is the data protection law of the:",
+  "options": {
+   "A": "African Union",
+   "B": "Federal Republic of Nigeria",
+   "C": "European Union",
+   "D": "United Nations"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The GDPR is the European Union's data protection law, applied since 25 May 2018. Nigeria's own law is the Nigeria Data Protection Act 2023."
+ },
+ {
+  "id": "BUA319-107",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "Why must a Nigerian online store that sells to customers in the EU pay attention to the GDPR?",
+  "options": {
+   "A": "The GDPR applies only to firms that have a physical office inside Nigeria",
+   "B": "The GDPR also applies to non-EU firms that offer goods or services to people in the EU",
+   "C": "The GDPR replaced all Nigerian laws on e-commerce and consumer protection in 2023",
+   "D": "The GDPR sets the VAT rate charged on all digital services sold in Nigeria"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The GDPR applies to firms outside the EU that offer goods or services to, or monitor, people in the EU, so a Nigerian store selling to EU customers must comply."
+ },
+ {
+  "id": "BUA319-108",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "Under the Nigeria Data Protection Act 2023, a data controller must notify the NDPC of a serious data breach within:",
+  "options": {
+   "A": "30 days",
+   "B": "24 hours",
+   "C": "7 days",
+   "D": "72 hours"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A controller must notify the NDPC within 72 hours of becoming aware of a breach likely to risk data subjects' rights, and inform affected data subjects without undue delay."
+ },
+ {
+  "id": "BUA319-109",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "Which of the following is one of the six lawful bases for processing personal data under the NDPA 2023?",
+  "options": {
+   "A": "Consent",
+   "B": "Curiosity",
+   "C": "Convenience",
+   "D": "Competition"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The six lawful bases are consent, contract, legal obligation, vital interests, public interest/official authority and legitimate interests."
+ },
+ {
+  "id": "BUA319-110",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "Keeping personal data only for as long as necessary reflects which principle?",
+  "options": {
+   "A": "Non-repudiation",
+   "B": "Data portability right",
+   "C": "Storage limitation",
+   "D": "Network effect"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Personal data must be kept no longer than necessary, which is the storage limitation principle. Data portability is a data subject right."
+ },
+ {
+  "id": "BUA319-111",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "Which is a right of the data subject under the NDPA 2023?",
+  "options": {
+   "A": "The right to register any domain name it wants",
+   "B": "The right to set the VAT rate",
+   "C": "The right to see a firm's profits",
+   "D": "The right to object to direct marketing"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Data subject rights include access, correction, erasure, restriction, objection (including to direct marketing), data portability, withdrawal of consent and protection from solely automated decisions."
+ },
+ {
+  "id": "BUA319-112",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "A data controller 'of major importance' had annual gross revenue of ₦800 million last year. Under the NDPA 2023, its maximum fine is:",
+  "options": {
+   "A": "₦8,000,000",
+   "B": "₦2,000,000",
+   "C": "₦16,000,000",
+   "D": "₦10,000,000"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The maximum fine is ₦16,000,000: the fine is the higher of ₦10 million or 2% of the previous year's annual gross revenue, and 2% × ₦800,000,000 = ₦16,000,000, which is higher than ₦10 million."
+ },
+ {
+  "id": "BUA319-113",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "Registering a domain name identical to a well-known trademark in bad faith, in order to sell it to the trademark owner, is called:",
+  "options": {
+   "A": "Phishing",
+   "B": "Data mining",
+   "C": "Content marketing",
+   "D": "Cybersquatting"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cybersquatting is registering, selling or using a domain name in bad faith, usually one like someone else's trademark, to profit from it. It is an offence under Nigeria's Cybercrimes Act 2015."
+ },
+ {
+  "id": "BUA319-114",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "Domain name disputes are commonly settled under a policy created by ICANN known as the:",
+  "options": {
+   "A": "Uniform Domain-Name Dispute-Resolution Policy",
+   "B": "Electronic Data Interchange",
+   "C": "General Data Protection Regulation",
+   "D": "Public Key Infrastructure and certificate system"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ICANN's Uniform Domain-Name Dispute-Resolution Policy (UDRP) is used to settle domain disputes, for example through the WIPO Arbitration and Mediation Center."
+ },
+ {
+  "id": "BUA319-115",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "Copyright in digital spaces protects:",
+  "options": {
+   "A": "Original works such as text, music, photos and software",
+   "B": "A firm's right to set any price it likes online",
+   "C": "Customers' bank balances and their card numbers",
+   "D": "Brand names, logos and symbols of companies"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Copyright protects original works such as text, music, films, photos and software. Brand names and logos are protected by trademarks."
+ },
+ {
+  "id": "BUA319-116",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "Analysing large amounts of data to find patterns and predict customer behaviour is called:",
+  "options": {
+   "A": "Escrow",
+   "B": "Spoofing",
+   "C": "Cybersquatting",
+   "D": "Data mining"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Data mining finds patterns in large data sets to predict behaviour. It helps targeting but raises ethical concerns when data is used without customers' knowledge or to discriminate."
+ },
+ {
+  "id": "BUA319-117",
+  "topic": "10. Legal, Ethical and Global Issues in E-commerce",
+  "question": "A digital service is sold to a Nigerian customer for ₦20,000 before VAT. With VAT at 7.5%, the customer pays a total of:",
+  "options": {
+   "A": "₦20,075",
+   "B": "₦21,500",
+   "C": "₦35,000",
+   "D": "₦1,500"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The customer pays ₦21,500: VAT = 7.5% × ₦20,000 = ₦1,500, and ₦20,000 + ₦1,500 = ₦21,500."
+ }
+]

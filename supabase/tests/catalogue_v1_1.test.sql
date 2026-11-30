@@ -96,8 +96,11 @@ select is(
      and (institutional_courses.repository_course_id is not null or institutional_courses.is_free)),
   array['PRM101=introduction-procurement-1', 'PRM201=procurement-planning-budgeting',
     'PRM203=project-quality-management-procurement', 'PRM205=essentials-supply-chain-management',
-    'PRM207=operations-management', 'ACS101=introduction-actuarial-science', 'LAG-ACS213=mathematics-business']::text[],
-  'new catalogue rows infer no content links or free-tier status; only official banks link theirs (ACS101, LAG-ACS213 and, from the replacement banks, five Procurement courses)'
+    'PRM207=operations-management', 'ACS101=introduction-actuarial-science',
+    'ACS-CM201=differential-calculus-actuarial-science', 'ACS-CM203=mathematical-statistics-actuarial-science',
+    'ACS-CM205=introductory-actuarial-finance', 'LAG-ACS213=mathematics-business', 'BUA319=e-commerce',
+    'BUA321=business-start-up', 'BUA323=supply-chain-management']::text[],
+  'new catalogue rows infer no content links or free-tier status; only official banks link theirs (ACS101, LAG-ACS213, from the replacement banks five Procurement courses, and from Ready Materials batch 6 ACS-CM201, ACS-CM203, ACS-CM205, BUA319, BUA321 and BUA323)'
 );
 
 select is(

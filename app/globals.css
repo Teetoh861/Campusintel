@@ -6,6 +6,28 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Greek letters with an accent (ρ̂, θ̃, β̂ in statistics and econometrics guides and questions). The body font has no
+   Greek, and Arial, the next font on Apple devices, draws a combining accent beside a Greek letter instead of over it.
+   Helvetica places it over the letter, so this face, first in the sans stack, gives Helvetica the Greek letters and
+   combining accents Hanken Grotesk does not draw. Hanken draws the macron (U+0304) and diaeresis (U+0308), the
+   invisible joiner U+034F, and the Greek question mark (U+037E) and ano teleia (U+0387) as the semicolon and middle
+   dot they are equivalent to, so those stay out; and a letter and its accent are drawn by one font, so a Latin letter
+   with an accent keeps the font it had. Where no Helvetica is installed (Android, Windows) the face matches nothing
+   and the stack carries on as before. app/fonts/greek-accents.test.cjs checks the range against the font file. */
+@font-face {
+  font-family: ci-greek;
+  src: local('Helvetica');
+  font-weight: 100 599;
+  unicode-range: U+0300-0303, U+0305-0307, U+0309-034E, U+0350-036F, U+0370-037D, U+037F-0386, U+0388-03FF;
+}
+
+@font-face {
+  font-family: ci-greek;
+  src: local('Helvetica Bold'), local('Helvetica-Bold');
+  font-weight: 600 900;
+  unicode-range: U+0300-0303, U+0305-0307, U+0309-034E, U+0350-036F, U+0370-037D, U+037F-0386, U+0388-03FF;
+}
+
 *,
 *::before,
 *::after {
@@ -186,7 +208,7 @@
 /* Legacy font bridge for dossier pages until those pages are reskinned. */
 :root {
   --serif: Georgia, "Times New Roman", serif;
-  --sans: var(--font-hanken), -apple-system, BlinkMacSystemFont, sans-serif;
+  --sans: ci-greek, var(--font-hanken), -apple-system, BlinkMacSystemFont, sans-serif;
   --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
 }
 

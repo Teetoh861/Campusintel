@@ -55,12 +55,12 @@ select is(
 );
 
 select ok(
-  (select count(*) = 5 and bool_and(not is_free) and bool_and((repository_course_id is not null) = (course_code = 'BUA305'))
+  (select count(*) = 5 and bool_and(not is_free) and bool_and((repository_course_id is not null) = (course_code in ('BUA303', 'BUA305', 'BUA310')))
      and (select c.content_key from public.courses c join public.institutional_courses i on i.repository_course_id = c.id
        where i.course_code = 'BUA305') = 'financial-management'
    from public.institutional_courses
    where course_code in ('BUA303', 'BUA305', 'BUA313', 'BUS254', 'BUA310')),
-  'new identities inherit neither content links nor free-course status; BUA305 later links its official bank (20261129103400)'
+  'new identities inherit neither content links nor free-course status; BUA305 later links its official bank (20261129103400), BUA303 and BUA310 theirs (20261129120900, 121000)'
 );
 
 select is(

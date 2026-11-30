@@ -29,9 +29,11 @@ const CATALOGUE_MIGRATIONS = {
   '20261113090000_study_guide_imports.sql': 'study guide functions only; nothing changes when it is applied',
   '20261113100200_study_guide_acc121.sql': 'ACC 121 and its content link: notes and theory, no question bank, so it is not counted',
   '20261129102000_institutional_catalogue_300_level.sql': 'more catalogue courses, with no content link',
+  '20261129113000_institutional_catalogue_finance_300_level.sql': 'more catalogue courses, with no content link',
 }
 const CATALOGUE_COURSES = ['20260923160000_institutional_course_catalogue.sql', '20260930100000_master_course_catalog_v1_1.sql',
-  '20261020100000_bua_300l_catalogue_correction.sql', '20261129102000_institutional_catalogue_300_level.sql']
+  '20261020100000_bua_300l_catalogue_correction.sql', '20261129102000_institutional_catalogue_300_level.sql',
+  '20261129113000_institutional_catalogue_finance_300_level.sql']
 const CATALOGUE_LINKS = '20261025120000_link_first_semester_courses.sql'
 
 const migration = name => fs.readFileSync(path.join(ROOT, MIGRATIONS, name), 'utf8')
