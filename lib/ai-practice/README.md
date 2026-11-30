@@ -229,9 +229,9 @@ Required before enabling in any hosted environment:
    Set values in the hosting provider's encrypted settings, never in committed files.
 3. **Content Security Policy.** `next.config.mjs` adds the Supabase origin to
    `connect-src` at build time so the browser can upload to Storage.
-4. **Cleanup schedule.** Call `GET /api/ai-practice/cleanup` with
-   `Authorization: Bearer $CRON_SECRET` at least hourly, for example with a
-   Vercel Cron entry. Each run removes stale upload objects first (objects of
+4. **Cleanup schedule.** `vercel.json` calls `GET /api/ai-practice/cleanup`
+   every hour (`17 * * * *`); Vercel Cron sends
+   `Authorization: Bearer $CRON_SECRET`. Each run removes stale upload objects first (objects of
    deletion-scheduled accounts before anything else), then purges expired
    documents and sets. An expired document is never purged while its object
    still exists. The response is `200` when nothing is left, `202` when the run
@@ -304,7 +304,6 @@ a fact, not as proof that the key is invalid.
 - Private Storage bucket with Storage RLS (created by the migration). Verify on
   the hosted project that it is private, with the 5 MB limit and three MIME types.
 - Server-only secrets as listed above, in encrypted hosting settings.
-- Schedule the cleanup route at least hourly (no cron entry is committed).
 - Hosted migrations for the entitlement service (`lib/entitlements`,
   `docs/entitlements-operations.md`). Until then, production fails closed.
 - Provider privacy: confirm Anthropic's retention and DPA terms (and whether
