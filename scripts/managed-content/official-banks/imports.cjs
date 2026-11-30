@@ -294,6 +294,25 @@ const IMPORTS = [
   { code: 'ACS317', catalogueTitle: 'Business Statistics II', copyOf: 'LAG-ACS317', newCourse: true,
     contentKey: 'business-statistics-2', migration: '20261129121900_official_bank_acs317.sql',
     expected: { published: 0, kept: 0, retired: 0, added: 113, bank: 113 } },
+  // FIN 101's guide of 30 Nov 2026 (owner) names its 8 topics as her FIN101 bank does, so its topics 3, 4, 7 and 8 take
+  // her names again; 20261129113900 had given them the old guide's titles. Only the names change (official-banks.cjs
+  // planTopicNamesRevision): every question keeps its item and question id, its text, options, answer and explanation, and
+  // stays in its topic, and none moves; each of the 220 questions in the four topics publishes the revision after the one
+  // it has. The 7-topic guide's buttons follow the names until her 8-topic guide takes its place (study-guides/
+  // replacements.cjs, 20261130100200), each of whose topics opens the practice topic of the same number.
+  { code: 'FIN101', contentKey: 'introduction-finance', batch: MERGED_BATCH, topicNames: true,
+    revises: '20261129113900_official_bank_fin101_revision.sql', migration: '20261130100000_official_bank_fin101_topic_names_revision.sql',
+    topics: { 'Analysis of Risk in Financial Decisions': 'Analysis of Risk in Financial Decision',
+      'Foundation of Financial Mathematics': 'Foundation to Financial Mathematics',
+      'Introduction to Financial Markets': 'Introduction to Financial Market', 'Forms of Business Firm': 'Forms of a Business Firm' },
+    guidePractice: { 1: ['Overview of Finance'], 2: ['Objective of a Firm'], 3: ['Analysis of Risk in Financial Decision'],
+      4: ['Foundation to Financial Mathematics'], 5: ['Financial Statement Analysis', 'Financial Ratio Analysis'],
+      6: ['Introduction to Financial Market'], 7: ['Forms of a Business Firm'] },
+    expected: { published: 381, kept: 381, revised: 220, retired: 0, added: 0, bank: 381 } },
+  // FIN-CM101 follows FIN101 (owner, 29 Nov 2026: the same course): its questions take the same names.
+  { code: 'FIN-CM101', copyOf: 'FIN101', contentKey: 'introduction-finance-fin-cm101',
+    revises: '20261129114700_official_bank_fin_cm101_revision.sql', migration: '20261130100100_official_bank_fin_cm101_topic_names_revision.sql',
+    expected: { published: 381, kept: 381, revised: 220, retired: 0, added: 0, bank: 381 } },
 ]
 
 module.exports = { IMPORTS }

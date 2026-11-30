@@ -12,16 +12,22 @@ select no_plan();
 
 -- The owner content rule (20261122120000) withdraws content this test uses as fixtures. It is rolled back here, inside
 -- this test's transaction, so the content stands as the earlier migrations left it.
--- The bank revisions of 29 Nov 2026 (20261129113100-20261129114800: the merged banks, the copies that follow them and
--- BUA305's) are rolled back first of all, as the latest layer, so every bank, copy and study guide note they moved stands
--- as the earlier layers left it.
-select is(array[private.official_bank_bua305_revision('rollback'), private.official_bank_fin_cm101_revision('rollback'), private.official_bank_acs213_revision('rollback'),
-    private.official_bank_lag_bua210_revision('rollback'), private.official_bank_bua203_revision('rollback'), private.official_bank_pul101_revision('rollback'),
-    private.official_bank_lag_acs213_revision('rollback'), private.official_bank_ins101_revision('rollback'), private.official_bank_lag_acs209_revision('rollback'),
-    private.official_bank_fin101_revision('rollback'), private.official_bank_fin_cm209_revision('rollback'), private.official_bank_eco201_revision('rollback'),
-    private.official_bank_eco101_revision('rollback'), private.official_bank_ams103_revision('rollback'), private.official_bank_acs101_revision('rollback'),
-    private.official_bank_acc101_revision('rollback'), private.official_bank_acc_cm201_revision('rollback'), private.official_bank_soc101_revision('rollback')],
-  array_fill('rolled-back'::text, array[18]), 'the 18 bank revisions of 29 Nov 2026 (20261129113100-20261129114800) rolled back for this test');
+-- The study guide replacements of 30 Nov 2026 (20261130100200-20261130100300: FIN101's 8-topic guide in place of its
+-- 7-topic guide, and FIN-CM101's copy) are rolled back first of all, as the latest layer, so the notes and the overview
+-- they replaced stand as the bank revisions left them.
+select is(array[private.study_guide('study_guide_fin_cm101_replacement', 'rollback'), private.study_guide('study_guide_fin101_replacement', 'rollback')],
+  array_fill('rolled-back'::text, array[2]), 'the 2 study guide replacements of 30 Nov 2026 (20261130100200-20261130100300) rolled back for this test');
+-- The bank revisions of 29 and 30 Nov 2026 (20261129113100-20261130100100: the merged banks, the copies that follow them,
+-- BUA305's, and FIN101's topic names with FIN-CM101's) are rolled back next, so every bank, copy and study guide note
+-- they moved stands as the earlier layers left it.
+select is(array[private.official_bank_fin_cm101_topic_names_revision('rollback'), private.official_bank_fin101_topic_names_revision('rollback'), private.official_bank_bua305_revision('rollback'),
+    private.official_bank_fin_cm101_revision('rollback'), private.official_bank_acs213_revision('rollback'), private.official_bank_lag_bua210_revision('rollback'),
+    private.official_bank_bua203_revision('rollback'), private.official_bank_pul101_revision('rollback'), private.official_bank_lag_acs213_revision('rollback'),
+    private.official_bank_ins101_revision('rollback'), private.official_bank_lag_acs209_revision('rollback'), private.official_bank_fin101_revision('rollback'),
+    private.official_bank_fin_cm209_revision('rollback'), private.official_bank_eco201_revision('rollback'), private.official_bank_eco101_revision('rollback'),
+    private.official_bank_ams103_revision('rollback'), private.official_bank_acs101_revision('rollback'), private.official_bank_acc101_revision('rollback'),
+    private.official_bank_acc_cm201_revision('rollback'), private.official_bank_soc101_revision('rollback')],
+  array_fill('rolled-back'::text, array[20]), 'the 20 bank revisions of 29 and 30 Nov 2026 (20261129113100-20261130100100) rolled back for this test');
 -- The imports after the copies that this test's earlier layers trip on are rolled back first, latest first: LAG-BUA221's
 -- bank (20261129104500), on a course the owner content rule emptied, and ENT211's bank revision (20261129102300) and
 -- replacement (20261129100900), so ENT211's earlier bank and its study guide notes stand as they were.

@@ -220,7 +220,8 @@ test('the build-time study module lists what every course publishes after every 
   // batch 2 adds nine courses and replaces ENT211's bank, and batch 3 and the final banks add 26 more (two of them the
   // FIN-CM101 and ACS213 copies), revise ten banks and update nine guides, and the follow-up pack adds INS305. On 29 Nov
   // 2026 the merged banks revise 13 banks (and the four copies of three of them follow), and Ready Materials batches 5 and
-  // 6 add 20 courses (two of them the FIN313 and ACS317 copies) and revise BUA305's bank.
+  // 6 add 20 courses (two of them the FIN313 and ACS317 copies) and revise BUA305's bank. On 30 Nov 2026 FIN101's 8-topic
+  // guide takes the place of its 7-topic guide (FIN-CM101's copy follows), and ECO201 gets its first guide.
   const { copies, later } = buildImports(manifest)
   const layers = require('./layers.cjs').contentLayers(manifest)
   assert.equal(module, publishedStudyModule(layers.after))
@@ -234,7 +235,9 @@ test('the build-time study module lists what every course publishes after every 
   assert.match(module, /"principles-economics": \{ notes: 10, cbt: 136, theory: 0 \},/)
   assert.match(module, /"labour-history": \{ notes: 6, cbt: 112, theory: 0 \},/)
   assert.match(module, /"consumer-behaviour": \{ notes: 0, cbt: 119, theory: 0 \},/)
-  assert.match(module, /"introduction-finance-fin-cm101": \{ notes: 7, cbt: 381, theory: 0 \},/)
+  assert.match(module, /"introduction-finance": \{ notes: 8, cbt: 381, theory: 0 \},/)
+  assert.match(module, /"introduction-finance-fin-cm101": \{ notes: 8, cbt: 381, theory: 0 \},/)
+  assert.match(module, /"introduction-microeconomics": \{ notes: 12, cbt: 859, theory: 0 \},/)
   assert.match(module, /"introduction-sociology-1": \{ notes: 7, cbt: 537, theory: 0 \},/)
   assert.match(module, /"financial-management": \{ notes: 18, cbt: 201, theory: 0 \},/)
   assert.match(module, /"statistics-2": \{ notes: 10, cbt: 113, theory: 0 \},/)

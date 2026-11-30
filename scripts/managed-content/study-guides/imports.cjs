@@ -201,6 +201,11 @@ const GUIDE_IMPORTS = [
     ['BUA323', 'supply-chain-management', '131400'], ['ACS-CM201', 'differential-calculus-actuarial-science', '131500'],
     ['ACS-CM203', 'mathematical-statistics-actuarial-science', '131600'], ['ACS-CM205', 'introductory-actuarial-finance', '131700'],
     ['INS307', 'motor-insurance', '131800']].map(([code, contentKey, time]) => byNumber(code, contentKey, time)),
+  // ECO 201 Introduction to Microeconomics I (owner, 30 Nov 2026): the course's first guide, on the course its bank created
+  // (20261106120000), after the bank's merged revision (20261129113700), whose 12 topics are the guide's by number and name.
+  // FIN 101's new guide takes the place of its guide of 20261113101100 (study-guides/replacements.cjs).
+  { code: 'ECO201', contentKey: 'introduction-microeconomics', guide: 'study_guide_eco201',
+    migration: '20261130100400_study_guide_eco201.sql', practice: 'by-number' },
 ]
 
 /** A guide whose topics are its bank's, by number and name. */

@@ -296,8 +296,9 @@ function laterRolledBackForTest(laterBanks) {
 }
 
 /** For a test of an earlier layer: the v2 bank revisions of 29 Nov 2026 (the merged banks, the copies following them and
- *  BUA305's, official-banks.cjs planRevisionV2 and planCopyRevision), latest first, rolled back first inside the test's own
- *  transaction, so each bank, each copy and every guide note they moved stands as the earlier layers left it. */
+ *  BUA305's, official-banks.cjs planRevisionV2 and planCopyRevision) and of 30 Nov 2026 (FIN101's topic names and its
+ *  copy's, planTopicNamesRevision), latest first, rolled back first inside the test's own transaction, so each bank, each
+ *  copy and every guide note they moved stands as the earlier layers left it. */
 function revisionsRolledBackForTest(laterBanks) {
   const rolled = laterBanks.filter(plan => plan.v2).sort((left, right) => left.migration < right.migration ? 1 : -1)
   if (!rolled.length) return null
@@ -305,8 +306,12 @@ function revisionsRolledBackForTest(laterBanks) {
   const lines = []
   for (let index = 0; index < calls.length; index += 3) lines.push(calls.slice(index, index + 3).join(', '))
   const span = `${rolled.at(-1).migration.slice(0, 14)}-${rolled[0].migration.slice(0, 14)}`
+  // The days they were written on (all in November 2026): "29 Nov 2026", or "29 and 30 Nov 2026".
+  const days = [...new Set(rolled.map(plan => plan.migration.slice(0, 8)))].sort().map(day => String(Number(day.slice(6))))
+  assert.ok(rolled.every(plan => plan.migration.startsWith('202611')), 'the bank revisions are of November 2026')
+  const when = days.length === 1 ? days[0] : `${days.slice(0, -1).join(', ')} and ${days.at(-1)}`
   return `select is(array[${lines.join(',\n    ')}],\n  array_fill('rolled-back'::text, array[${rolled.length}]), 'the ${
-    rolled.length} bank revisions of 29 Nov 2026 (${span}) rolled back for this test');`
+    rolled.length} bank revisions of ${when} Nov 2026 (${span}) rolled back for this test');`
 }
 
 /** For a test of an earlier layer: this rule rolled back first, inside the test's own transaction. */

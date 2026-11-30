@@ -513,10 +513,99 @@ function priorImportRedefinedSql(previous, seedActor) {
 ${fn.replace(head, `create or replace function private.${previous.functionName}(p_action text)`).replace(from, to)}`
 }
 
+/** Who created each CBT question of a course: the seed (the manifest's actor) or the import that added it. */
+function questionCreators(courseId, manifest, earlier) {
+  const creators = new Map(manifest.items.filter(item => item.courseId === courseId && item.kind === 'cbt_question')
+    .map(item => [item.itemId, manifest.actor]))
+  for (const plan of earlier.filter(other => other.courseId === courseId)) {
+    for (const row of plan.add) creators.set(row.itemId, plan.actor)
+  }
+  return creators
+}
+
+/** The function of a v2 revision (planRevisionV2, planCopyRevision) that a later revision of the same questions follows,
+ *  defined again so that a question's revision the later one wrote, which the later one's rollback leaves in the history as
+ *  the question's current revision, is not taken for another edit: the earlier revision applies again after both are
+ *  rolled back. Nothing else in it changes. */
+function priorRevisionRedefinedSql(previous) {
+  assert.ok(previous.v2, `${previous.code}: a v2 revision`)
+  const text = revisionV2Sql(previous)
+  const head = `create function private.${previous.functionName}(p_action text)`
+  const start = text.indexOf(head)
+  const end = text.indexOf('$official_bank$;\n', start) + '$official_bank$;\n'.length
+  assert.ok(start >= 0 && text.indexOf(head, start + 1) < 0 && end > start, `${previous.code}: one revision function`)
+  const from = "and payload = v_row->'payload' and authored_by = v_actor) or v_item.current_revision <> v_next then"
+  const to = `and payload = v_row->'payload' and authored_by = v_actor) or (v_item.current_revision <> v_next and not exists (
+            select 1 from public.managed_content_revisions c where c.item_id = v_item.id
+              and c.revision = v_item.current_revision and c.authored_by = '${REVISION_ACTOR}')) then`
+  const fn = text.slice(start, end)
+  assert.equal(fn.split(from).length, 2, `${previous.code}: "${from}" once`)
+  return `-- ${previous.migration.slice(0, -4)}'s function, defined again so that the revision this import writes of a question
+-- that one had revised, which a rollback of this import leaves in the history, is not taken for an edit. Nothing else in
+-- it changes.
+${fn.replace(head, `create or replace function private.${previous.functionName}(p_action text)`).replace(from, to)}`
+}
+
+/** A revision of topic names only (imports.cjs `topicNames`, owner 30 Nov 2026): the bank its course's last import, a v2
+ *  revision of her file, publishes, with each question's topic named as her file names it. Every question keeps its item
+ *  and question id, its text, options, answer and explanation, and stays in its topic: a renamed topic takes all of its
+ *  questions with it, and no two topics end under one name. A question whose topic is renamed publishes the revision after
+ *  the one it has; the rest stay as they are, and nothing is retired or added. `topics` names each rename, as a check. Its
+ *  own function, under the revision actor; it defines the function of the revision it follows again (priorRevisionRedefinedSql). */
+function planTopicNamesRevision(entry, manifest, banks, earlier) {
+  const bank = bankFor(banks, entry.code, entry.batch)
+  assert.ok(bank, `${entry.code}: no committed bank in ${entry.batch}`)
+  assert.ok(!entry.newCourse && !entry.replaces && !entry.copyOf && !entry.merged, `${entry.code}: a revision of topic names only`)
+  const previous = earlier.filter(plan => plan.contentKey === entry.contentKey).at(-1)
+  assert.ok(previous && previous.migration === entry.revises && previous.code === entry.code && previous.v2 && !previous.copyOf
+    && previous.bank.file === bank.file, `${entry.code}: revises ${entry.revises}, the last import on its course, a revision of the same file`)
+  const live = publishedCbt(previous)
+  const ids = publishedBankIds(previous)
+  const hers = new Map(bank.questions.map(question => [question.id, question.payload]))
+  const creators = questionCreators(previous.courseId, manifest, earlier)
+  const renames = new Map()
+  const keep = live.map(record => {
+    const bankId = ids.get(record.itemId)
+    const label = `${entry.code} ${bankId}`
+    const payload = hers.get(bankId)
+    assert.ok(payload, `${label}: a question of her file`)
+    // Only the topic's name may differ: its question, options, answer and explanation are the ones the site publishes.
+    assert.ok(jsonEqual({ ...record.payload, section: payload.section }, payload), `${label}: only its topic's name changes`)
+    const from = record.payload.section, to = payload.section
+    assert.ok(!renames.has(from) || renames.get(from) === to, `${label}: topic "${from}" would become two topics`)
+    renames.set(from, to)
+    const revise = from !== to
+    assert.ok(creators.has(record.itemId), `${label}: its creator`)
+    return { itemId: record.itemId, questionId: record.questionId, sourceKey: record.sourceKey, bankId,
+      createdBy: creators.get(record.itemId), from: record.revision, revise, revision: revise ? record.revision + 1 : record.revision,
+      payload: revise ? payload : record.payload }
+  })
+  // A rename, not a move: no two topics end under one name, and the topics are her file's.
+  const names = [...renames.values()]
+  assert.equal(new Set(names).size, names.length, `${entry.code}: two topics would end under one name`)
+  assert.deepEqual([...names].sort(), [...bank.topics].sort(), `${entry.code}: the topics are her file's`)
+  assert.deepEqual(Object.fromEntries([...renames].filter(([from, to]) => from !== to)), entry.topics, `${entry.code}: the topics it renames`)
+  assert.equal(hers.size, live.length, `${entry.code}: every question of her file is on the site`)
+  const counts = { published: live.length, kept: keep.length, revised: keep.filter(row => row.revise).length, retired: 0,
+    added: 0, bank: bank.questions.length }
+  assert.deepEqual(counts, entry.expected, `${entry.code}: counts differ from the banks`)
+  assert.match(entry.migration, /^\d{14}_official_bank_[a-z0-9_]+_revision\.sql$/)
+  return { ...entry, v2: true, courseId: previous.courseId, slug: previous.slug, actor: REVISION_ACTOR, keptActor: previous.actor,
+    functionName: entry.migration.slice(15, -4), bank, sections: bank.topics,
+    audited: live.map(record => ({ itemId: record.itemId, revision: record.revision })), keep, retire: [], retireRows: [], add: [],
+    counts, title: null, changed: counts.revised,
+    changes: { prompt: [], options: [], explanation: [], section: keep.filter(row => row.revise).map(row => row.bankId) },
+    notOnSite: [], shell: null, course: null, previous: previous.migration,
+    // Written when the migration is: the revision it follows has its relink by then (layers.cjs).
+    ...(keep.some(row => row.revise && row.from >= 2)
+      ? { redefines: previous, extraRevoke: `private.${previous.functionName}(text)` } : {}) }
+}
+
 /** A copy's revision (imports.cjs `copyOf` and `revises`): the copy follows its source's revision, so it is its source
  *  exactly again, with ids of its own. A question the copy publishes is kept (the next revision when the source's payload
  *  differs), one the source no longer publishes is retired at the revision it had, and one the source adds is added
- *  under the copy's own ids. Its own function, under the revision actor. */
+ *  under the copy's own ids. Its own function, under the revision actor. A copy's revision after another (FIN-CM101, 30
+ *  Nov 2026) defines the function of the one it follows again, as planTopicNamesRevision does. */
 function planCopyRevision(entry, manifest, banks, earlier) {
   const previous = earlier.filter(plan => plan.code === entry.code).at(-1)
   assert.ok(previous && previous.migration === entry.revises && previous.copyOf === entry.copyOf,
@@ -526,6 +615,8 @@ function planCopyRevision(entry, manifest, banks, earlier) {
   const live = publishedCbt(previous)
   const bySourceKey = new Map(live.map(record => [record.sourceKey, record]))
   const target = publishedCbt(source)
+  // Who created each of its questions: its first copy, or a revision of it that added it.
+  const creators = questionCreators(previous.courseId, manifest, earlier)
   const keep = [], add = []
   for (const record of target) {
     const own = bySourceKey.get(record.sourceKey)
@@ -535,8 +626,9 @@ function planCopyRevision(entry, manifest, banks, earlier) {
       continue
     }
     const revise = !jsonEqual(own.payload, record.payload)
+    assert.ok(creators.has(own.itemId), `${entry.code} ${own.sourceKey}: its creator`)
     keep.push({ itemId: own.itemId, questionId: own.questionId, sourceKey: own.sourceKey, bankId: record.sourceKey.split(':').slice(2).join(':'),
-      createdBy: previous.actor, from: own.revision, revise, revision: revise ? own.revision + 1 : own.revision, payload: record.payload })
+      createdBy: creators.get(own.itemId), from: own.revision, revise, revision: revise ? own.revision + 1 : own.revision, payload: record.payload })
   }
   const kept = new Set(keep.map(row => row.itemId))
   const retire = live.filter(record => !kept.has(record.itemId)).map(record => ({ itemId: record.itemId, revision: record.revision }))
@@ -553,7 +645,9 @@ function planCopyRevision(entry, manifest, banks, earlier) {
     functionName: entry.migration.slice(15, -4), bank: source.bank, sections: source.sections,
     audited: live.map(record => ({ itemId: record.itemId, revision: record.revision })), keep, retire: retire.map(row => row.itemId),
     retireRows: retire, add, counts, title: null, changed: counts.revised, shell: null, course: null,
-    source: source.migration, previous: previous.migration }
+    source: source.migration, previous: previous.migration,
+    ...(previous.v2 && keep.some(row => row.revise && row.from >= 2)
+      ? { redefines: previous, extraRevoke: `private.${previous.functionName}(text)` } : {}) }
 }
 
 /** One course's import: the audited published set, what is kept (and revised), retired and added. `earlier` are the
@@ -562,6 +656,7 @@ function planImport(entry, manifest, banks, identity, earlier = []) {
   if (entry.copyOf && entry.revises) return planCopyRevision(entry, manifest, banks, earlier)
   if (entry.copyOf) return planCopy(entry, manifest, banks, earlier)
   if (entry.replaces) return planReplacement(entry, manifest, banks, earlier)
+  if (entry.revises && entry.topicNames) return planTopicNamesRevision(entry, manifest, banks, earlier)
   if (entry.revises && entry.merged) return planRevisionV2(entry, manifest, banks, earlier)
   if (entry.revises) return planRevision(entry, manifest, banks, earlier)
   const { OWNER_RULE_MIGRATION, PRACTICE_RETIRED } = require('./owner-rule.cjs')
@@ -839,6 +934,8 @@ $relink$;
  *  redefined, layers.cjs). */
 function revisionV2Sql(plan) {
   const relink = plan.relink ?? null
+  // The revision it follows, defined again (priorRevisionRedefinedSql), then any other SQL it carries (layers.cjs).
+  const extraSql = [plan.redefines ? priorRevisionRedefinedSql(plan.redefines) : null, plan.extraSql ?? null].filter(Boolean).join('\n')
   const data = {
     code: plan.code, courseId: plan.courseId, actor: plan.actor, bankCount: plan.counts.bank,
     ...(relink ? { guideActor: relink.guideActor,
@@ -859,6 +956,9 @@ function revisionV2Sql(plan) {
 -- (scripts/managed-content/official-banks/${path.posix.join('source', plan.bank.file)}). Do not edit by hand.
 ${plan.copyOf ? `-- ${plan.code} is ${plan.copyOf} under another code, and follows its revision (${plan.source}): correct that source file,
 -- never this copy alone.
+` : plan.topicNames ? `-- It names the topics of the questions ${plan.revises} published as her file names them
+-- (owner, 30 Nov 2026): ${Object.keys(plan.topics).length} topics are renamed, and nothing else changes. Every question keeps its item and question id,
+-- its text, options, answer and explanation, and stays in its topic.
 ` : plan.updates ? `-- It revises the questions ${plan.revises} published, in place, as her update list says
 -- (official-banks/source/${plan.updates}): each keeps its item and question id and its answer.
 ` : `-- It revises the questions ${plan.revises} published, in place, to her merged bank (owner, 29 Nov 2026): each
@@ -879,7 +979,7 @@ ${relink ? `-- It also relinks ${relink.notes.length} of the course's study guid
 ${bankRowStatements(plan.functionName, rows)}
 
 ${relink ? `${relinkNotesV2Sql(plan)}
-` : ''}${plan.extraSql ? `${plan.extraSql}
+` : ''}${extraSql ? `${extraSql}
 ` : ''}create function ${fn}(p_action text)
 returns text language plpgsql security invoker set search_path = '' as $official_bank$
 declare
@@ -1418,8 +1518,9 @@ function sqlText(value) {
 /** The pgTAP lines for one v2 revision (planRevisionV2, planCopyRevision), in the state the migrations leave it in: the
  *  bank set at each question's revision, kept answers, retired questions kept, relinked notes; a rerun; rollback to the
  *  audited set at the revisions it had, deleting nothing; refusals with nothing changed; apply again; and a final
- *  rollback, so the import it revises is tested as the migrations left it. `live` and `rows` are behaviourTestSql's. */
-function revisionV2TestLines(plan, live, rows) {
+ *  rollback, so the import it revises is tested as the migrations left it. `live` and `rows` are behaviourTestSql's, and
+ *  `plans` every import. */
+function revisionV2TestLines(plan, live, rows, plans = []) {
   const fn = `private.${plan.functionName}`
   const label = text => sqlText(`${plan.code}: ${text}`)
   const audited = Object.fromEntries(plan.audited.map(item => [item.itemId, item.revision]))
@@ -1447,8 +1548,17 @@ function revisionV2TestLines(plan, live, rows) {
     `select is((select count(distinct p.item_id)::int from private.note_passages p join public.managed_content_items i`,
     `  on i.id = p.item_id and p.revision = i.published_revision where i.id = any (${notes})), ${relink.notes.length},`,
     `  ${label('Campus Bot reads each note at the revision it publishes')});`] : []
-  const last = plan.add.at(-1)
-  assert.ok(last, `${plan.code}: a revision that adds questions`)
+  // The question a failed apply trips on: the last one it adds, at its stored revision one; or, for a revision that adds
+  // none (FIN101's topic names, 30 Nov 2026), the last one it revises, at the revision it writes, which its rollback keeps.
+  const added = plan.add.at(-1), revisedLast = revised.at(-1)
+  assert.ok(added || revisedLast, `${plan.code}: a revision that adds or revises questions`)
+  const conflict = added ? { itemId: added.itemId, revision: 1, message: 'is not the same migration-owned question',
+    kept: 'exists\n-- unpublished' } : { itemId: revisedLast.itemId, revision: revisedLast.revision,
+    message: `has another revision ${revisedLast.revision}`, kept: `keeps\n-- its revision ${WORDS[revisedLast.revision] ?? revisedLast.revision} in the history` }
+  // Another v2 revision on the course under the same actor (FIN101's and FIN-CM101's two, 29 and 30 Nov 2026) unpublishes
+  // too, so the publish history is read for this revision's own retired and added questions.
+  const shared = plans.some(other => other !== plan && other.v2 && other.courseId === plan.courseId && other.actor === plan.actor)
+  const ownUnpublished = shared ? `\n  and p.item_id = any (${ids([...plan.retire, ...plan.add.map(row => row.itemId)])})` : ''
   return [`-- ${plan.code} (${plan.contentKey}), ${plan.copyOf ? `following ${plan.copyOf}'s revision` : `revising the bank of ${plan.revises} in place`}`,
     `select is((select count(*)::int from public.managed_content_items where course_id = '${plan.courseId}'`,
     `  and kind = 'cbt_question' and published_revision is not null), ${plan.counts.bank},`,
@@ -1479,7 +1589,7 @@ function revisionV2TestLines(plan, live, rows) {
     `  and kind = 'cbt_question'), ${plan.courseItems}, ${label('rollback deletes nothing')});`,
     `select is((select count(*)::int from public.managed_content_publications p join public.managed_content_items i`,
     `  on i.id = p.item_id where i.course_id = '${plan.courseId}' and p.acted_by = '${plan.actor}'`,
-    `  and p.action = 'unpublish'), ${plan.counts.retired + plan.counts.added},`,
+    `  and p.action = 'unpublish'${ownUnpublished}), ${plan.counts.retired + plan.counts.added},`,
     `  ${label('every retirement and every rollback unpublish is in the publish history')});`,
     ...(relink ? [
       `select is(${pointers}, ${at(note => note.base, note => note.base + 1)},`,
@@ -1508,19 +1618,18 @@ function revisionV2TestLines(plan, live, rows) {
     `  ${label('apply refuses a published set other than the audited one')});`,
     `update public.managed_content_items set published_revision = ${plan.audited[0].revision} where id = '${plan.audited[0].itemId}';`,
     '',
-    `-- A failure on the last question rolls back everything written before it. After the rollback that question exists`,
-    `-- unpublished; its stored text is changed so it is no longer the bank's, then restored.`,
+    `-- A failure on the last question rolls back everything written before it. After the rollback that question ${conflict.kept}; its stored text is changed so it is no longer the bank's, then restored.`,
     `create temporary table bank_conflict_${plan.functionName} on commit drop as select ${rows} counts,`,
-    `  (select payload from public.managed_content_revisions where item_id = '${last.itemId}' and revision = 1) payload;`,
+    `  (select payload from public.managed_content_revisions where item_id = '${conflict.itemId}' and revision = ${conflict.revision}) payload;`,
     `update public.managed_content_revisions set payload = jsonb_set(payload, '{prompt}', '"Not the bank text"')`,
-    `  where item_id = '${last.itemId}' and revision = 1;`,
+    `  where item_id = '${conflict.itemId}' and revision = ${conflict.revision};`,
     `select throws_ok($$select ${fn}('apply')$$, 'P0001',`,
-    `  ${sqlText(`Official bank ${plan.code}: ${last.itemId} is not the same migration-owned question`)},`,
+    `  ${sqlText(`Official bank ${plan.code}: ${conflict.itemId} ${conflict.message}`)},`,
     `  ${label('apply fails on a conflicting last question')});`,
     `select ok(${live(plan.courseId)} = ${jsonLiteral(audited, 'audited_set')},`,
     `  ${label('a failed apply leaves the audited set published')});`,
     `update public.managed_content_revisions set payload = (select payload from bank_conflict_${plan.functionName})`,
-    `  where item_id = '${last.itemId}' and revision = 1;`,
+    `  where item_id = '${conflict.itemId}' and revision = ${conflict.revision};`,
     `select is(${rows}, (select counts from bank_conflict_${plan.functionName}),`,
     `  ${label('the failed apply wrote nothing')});`,
     '',
@@ -1535,8 +1644,10 @@ function revisionV2TestLines(plan, live, rows) {
     '']
 }
 
-/** Generated pgTAP for every imported course: all-or-nothing, refusal, final count, rerun and rollback. */
-function behaviourTestSql(plans) {
+/** Generated pgTAP for every imported course: all-or-nothing, refusal, final count, rerun and rollback. `rollbacks` are the
+ *  layers after the banks that a bank's test trips on (the guides that took the place of a guide whose notes a bank
+ *  revision relinked, 30 Nov 2026), rolled back first inside the test's own transaction. */
+function behaviourTestSql(plans, rollbacks = []) {
   const lines = [
     '-- supabase/tests/official_banks.test.sql — Official bank import behaviour, per imported course.',
     '-- GENERATED by scripts/managed-content/generate.cjs; do not hand-maintain.',
@@ -1551,6 +1662,9 @@ function behaviourTestSql(plans) {
     '    (select count(*) from public.managed_content_reviews) reviews,',
     '    (select count(*) from public.managed_content_publications) publications;',
     '',
+    ...(rollbacks.length ? ['-- The layers after the banks that a bank\'s test trips on are rolled back first, latest first: the guides that took',
+      '-- the place of a guide whose notes a bank revision relinked, so those notes stand as the bank revisions left them.',
+      ...rollbacks, ''] : []),
   ]
   const live = course => `(select coalesce(jsonb_object_agg(id::text, published_revision), '{}') from public.managed_content_items
   where course_id = '${course}' and kind = 'cbt_question' and published_revision is not null)`
@@ -1564,7 +1678,7 @@ function behaviourTestSql(plans) {
   assert.equal(order.length, plans.length, 'every import is tested once')
   for (const plan of order) {
     if (plan.v2) {
-      lines.push(...revisionV2TestLines(plan, live, rows))
+      lines.push(...revisionV2TestLines(plan, live, rows, plans))
       continue
     }
     const fn = `private.${plan.functionName}`
@@ -1838,13 +1952,13 @@ revoke all on function private.official_bank_source(text, text) from public, ano
 `
 }
 
-/** Every generated bank artifact as [filename, contents]. */
-function bankOutputs(manifest, plans) {
+/** Every generated bank artifact as [filename, contents]. `rollbacks` are behaviourTestSql's. */
+function bankOutputs(manifest, plans, { rollbacks = [] } = {}) {
   const outputs = plans.map(plan =>
     [path.join(ROOT, 'supabase/migrations', plan.migration), migrationSql(plan, manifest.actor)])
   outputs.push([SECTIONS_MODULE, sectionsModule(plans)], [COURSES_MODULE, coursesModule(plans)])
   if (plans.length) outputs.push([path.join(ROOT, 'supabase/migrations', ROWS_MIGRATION), rowsMigrationSql()],
-    [BEHAVIOUR_TEST, behaviourTestSql(plans)])
+    [BEHAVIOUR_TEST, behaviourTestSql(plans, rollbacks)])
   return outputs
 }
 
