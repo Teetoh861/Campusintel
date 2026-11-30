@@ -13,6 +13,24 @@ const CELL_COMPARISON = /(?<=\b[A-Z]{1,3}\d{1,7})<(?=[A-Z]{1,3}\d{1,7}\b)/g
 // an HTML entity.
 const ABBREVIATION_AMPERSAND = /(?<=[A-Z])&[A-Z]{1,4};/g
 
+/** Whether the asterisk at `index` is part of a starred symbol, such as β*, A* or L* (LAG-FIN 343 lesson 6.3 and FIN-CM 317
+ *  lesson 6.4, 29 Nov 2026: a hypothesised value, a value that grows with sales), which these guides write without the
+ *  backslash the other guides use. It is one asterisk straight after a single letter that stands alone (no letter, digit
+ *  or asterisk before it): a Greek letter followed by a space, a closing bracket, a slash, a division sign, a comma, a
+ *  full stop, a colon, a semicolon or the end of the line; or a capital followed by a slash (A*, then /S₀), or one that opens
+ *  the text or a bracket and is followed, after any spaces, by an operator ((A* ÷ S₀)). It is text, not emphasis. An
+ *  italic phrase that ends in a capital (*Theory Z*, *The State v A*, *Organisation A ... Organisation B* =) is not one. */
+function starredSymbol(points, index) {
+  const before = points[index - 1], earlier = points[index - 2], after = points[index + 1]
+  if (before === undefined || (earlier !== undefined && /[\p{L}\p{N}*]/u.test(earlier))) return false
+  if (/^\p{Script=Greek}$/u.test(before)) return after === undefined || /^[\s)\/÷,.;:]$/u.test(after)
+  if (!/^[A-Z]$/.test(before)) return false
+  if (after === '/') return true
+  let next = index + 1
+  while (points[next] === ' ') next++
+  return (earlier === undefined || earlier === '(') && points[next] !== undefined && '÷×=+−'.includes(points[next])
+}
+
 /** Refuse what a guide must never carry: tags, links, images and HTML entities, inside code spans too. */
 function refuseUnsafe(text, where) {
   const plain = text.replace(/\\./g, '')
@@ -79,7 +97,7 @@ function parseInline(text, where) {
       index = span.next - 1
       continue
     }
-    chars.push({ char: points[index], star: points[index] === '*' })
+    chars.push({ char: points[index], star: points[index] === '*' && !starredSymbol(points, index) })
   }
   // Delimiter runs. `first` and `last` bound the asterisks a run has not yet given to a match; `bold` counts the
   // asterisks it has given to bold.
@@ -374,8 +392,11 @@ const sections = lines => {
 }
 
 const ANSWER_LABELS = ['*Solution:*', '*Answer outline:*', '*Worked solution:*', '*Answer:*', '**Solution:**']
-// The start of a "Must know" line that carries a note after the label.
+// The start of a "Must know" line that carries a note after the label, with or without a full stop in the label (LAG-FIN 343
+// lessons 6.5, 7.2, 12.4, 13.4 and 14.5, 29 Nov 2026).
 const MUST_KNOW_NOTE = '**Must know** '
+const MUST_KNOW_NOTES = [MUST_KNOW_NOTE, '**Must know.** ']
+const mustKnowNote = line => MUST_KNOW_NOTES.find(prefix => line.startsWith(prefix))
 
 /** One topic file (T1..TN.md). */
 function parseTopic(source, where) {
@@ -407,11 +428,11 @@ function parseTopic(source, where) {
       assert.ok(lesson[1].startsWith(`${number}.`), `${at}: lesson number belongs to topic ${number}`)
       const body = part.lines
       // "**Must know** (a note)": the note is the first line under Must know (PRM 203 lesson 6.5, EST 28 Nov 2026).
-      const must = body.findIndex(line => line === '**Must know**' || line.startsWith(MUST_KNOW_NOTE))
+      const must = body.findIndex(line => line === '**Must know**' || mustKnowNote(line))
       const more = body.findIndex(line => line === '**Explain more**')
       assert.ok(must >= 0 && body.slice(0, must).every(line => !line.trim()), `${at}: starts with "Must know"`)
       assert.ok(more === -1 || more > must, `${at}: "Explain more" follows "Must know"`)
-      const note = body[must] === '**Must know**' ? [] : [body[must].slice(MUST_KNOW_NOTE.length)]
+      const note = body[must] === '**Must know**' ? [] : [body[must].slice(mustKnowNote(body[must]).length)]
       lessons.push({ number: lesson[1], title: plainInline(parseInline(lesson[2], at)),
         mustKnow: parseBlocks([...note, ...body.slice(must + 1, more === -1 ? undefined : more)], `${at} must know`),
         ...(more === -1 ? {} : { explainMore: parseBlocks(body.slice(more + 1), `${at} explain more`) }) })
@@ -549,9 +570,9 @@ function normalizedSource(source) {
     // A quoted formula is written back as the plain line it is read as; a lesson heading as the plain title it is stored as.
     if (indent === 0 && QUOTED_LINE.test(text) && !NUDGE_LINE.test(text)) text = text.slice(2)
     // A note after "Must know" is the first line under it.
-    if (indent === 0 && text.startsWith(MUST_KNOW_NOTE)) {
+    if (indent === 0 && mustKnowNote(text)) {
       out.push('**Must know**')
-      text = text.slice(MUST_KNOW_NOTE.length)
+      text = text.slice(mustKnowNote(text).length)
     }
     const lesson = /^### Lesson (\d+\.\d+): (.+)$/.exec(text)
     if (lesson) text = `### Lesson ${lesson[1]}: ${plainInline(parseInline(lesson[2], 'normalise'))}`

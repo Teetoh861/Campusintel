@@ -1,0 +1,2162 @@
+[
+ {
+  "id": "FIN315-001",
+  "topic": "1. Financial Institutions, Their Management and Economic Development",
+  "question": "A financial intermediary is best described as an institution that:",
+  "options": {
+   "A": "Collects funds from surplus units and passes them to deficit units",
+   "B": "Supervises banks on behalf of the Federal Government",
+   "C": "Prints currency and fixes the official exchange rate",
+   "D": "Produces goods and sells them to households for cash"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A financial intermediary stands between savers (surplus units) and borrowers (deficit units), collecting funds from one and passing them to the other. Printing currency and supervising banks are central bank functions, not intermediation."
+ },
+ {
+  "id": "FIN315-002",
+  "topic": "1. Financial Institutions, Their Management and Economic Development",
+  "question": "Turning many small deposits into a few large loans is called:",
+  "options": {
+   "A": "Risk transformation",
+   "B": "Credit rationing",
+   "C": "Size (denomination) transformation",
+   "D": "Maturity transformation"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Size or denomination transformation means pooling many small deposits into large loans. Maturity transformation is turning short-term deposits into longer-term loans."
+ },
+ {
+  "id": "FIN315-003",
+  "topic": "1. Financial Institutions, Their Management and Economic Development",
+  "question": "Turning short-term deposits into longer-term loans is known as:",
+  "options": {
+   "A": "Securitisation",
+   "B": "Maturity transformation",
+   "C": "Size transformation",
+   "D": "Disintermediation"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Maturity transformation means using deposits that can be withdrawn quickly to fund loans repaid over a longer period. It is a core service of banks and a source of liquidity risk."
+ },
+ {
+  "id": "FIN315-004",
+  "topic": "1. Financial Institutions, Their Management and Economic Development",
+  "question": "A borrower uses a loan for a riskier purpose than the one agreed with the bank. This problem is called:",
+  "options": {
+   "A": "Moral hazard",
+   "B": "Adverse selection",
+   "C": "Contagion",
+   "D": "Financial repression"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Moral hazard is a problem that arises after the loan is given, when the borrower changes behaviour and takes more risk. Adverse selection arises before the loan, when the riskiest borrowers are the most eager to borrow."
+ },
+ {
+  "id": "FIN315-005",
+  "topic": "1. Financial Institutions, Their Management and Economic Development",
+  "question": "Which of the following is a reason why banks are regulated more closely than most other firms?",
+  "options": {
+   "A": "They pay higher company income tax than others",
+   "B": "They are highly leveraged and hold depositors' money",
+   "C": "They are all owned by the Federal Government",
+   "D": "They cannot make a profit without subsidies"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Banks are highly leveraged (little equity relative to assets) and use depositors' money; they also run the payments system and one failure can spread to others. These features justify close regulation."
+ },
+ {
+  "id": "FIN315-006",
+  "topic": "1. Financial Institutions, Their Management and Economic Development",
+  "question": "The three traditional goals of bank management that conflict with one another are:",
+  "options": {
+   "A": "Profitability, liquidity and safety",
+   "B": "Savings, investment and consumption",
+   "C": "Growth, inflation and employment",
+   "D": "Marketing, production and personnel"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Bank management balances profitability, liquidity and safety (solvency). Holding more liquid assets raises liquidity and safety but lowers profit, while lending more raises profit but reduces liquidity and safety."
+ },
+ {
+  "id": "FIN315-007",
+  "topic": "1. Financial Institutions, Their Management and Economic Development",
+  "question": "If a bank moves funds from treasury bills into long-term loans, the most likely effect is:",
+  "options": {
+   "A": "Higher expected profit but lower liquidity",
+   "B": "No change in profit, liquidity or risk",
+   "C": "Higher liquidity and higher safety",
+   "D": "Lower profit and higher liquidity"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Long-term loans earn more than treasury bills but are harder to turn into cash and carry more credit risk, so expected profit rises while liquidity and safety fall."
+ },
+ {
+  "id": "FIN315-008",
+  "topic": "1. Financial Institutions, Their Management and Economic Development",
+  "question": "According to Patrick's supply-leading hypothesis:",
+  "options": {
+   "A": "Banks should be closed during economic recessions",
+   "B": "Finance grows only after the real economy demands it",
+   "C": "Financial institutions are set up ahead of demand to drive growth",
+   "D": "Finance has no link at all with economic growth"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The supply-leading view holds that financial institutions are created ahead of demand to stimulate growth, typical of early development. The demand-following view says finance grows in response to the real economy's demand."
+ },
+ {
+  "id": "FIN315-009",
+  "topic": "1. Financial Institutions, Their Management and Economic Development",
+  "question": "McKinnon and Shaw argued that financial repression harms development mainly because it:",
+  "options": {
+   "A": "Raises interest rates too high for any borrower",
+   "B": "Encourages too much competition among banks",
+   "C": "Forces banks to hold no reserves with the central bank",
+   "D": "Keeps real interest rates low, discouraging saving"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Financial repression (interest-rate ceilings, high reserve requirements, directed credit) keeps real interest rates low or negative, which discourages saving and lowers the quality of investment. Their remedy was liberalisation."
+ },
+ {
+  "id": "FIN315-010",
+  "topic": "1. Financial Institutions, Their Management and Economic Development",
+  "question": "Nigeria began deregulating its financial system under the Structural Adjustment Programme in:",
+  "options": {
+   "A": "1986",
+   "B": "1971",
+   "C": "1959",
+   "D": "2005"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Structural Adjustment Programme (SAP) of 1986 began the deregulation of interest rates and the exchange rate and opened entry into banking."
+ },
+ {
+  "id": "FIN315-011",
+  "topic": "1. Financial Institutions, Their Management and Economic Development",
+  "question": "Which of the following is an indicator of financial deepening?",
+  "options": {
+   "A": "A shrinking range of financial instruments",
+   "B": "A falling number of bank accounts per adult",
+   "C": "A rising ratio of private-sector credit to GDP",
+   "D": "Wider interest-rate spreads in the banking system"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Financial deepening shows up as rising M2/GDP and private-sector credit/GDP, more accounts and branches, a wider range of instruments and narrower spreads."
+ },
+ {
+  "id": "FIN315-012",
+  "topic": "2. The Regulatory and Institutional Framework",
+  "question": "A rule that a bank must keep a cash reserve ratio with the CBN is an example of which category of regulation?",
+  "options": {
+   "A": "Entry regulation",
+   "B": "Monetary policy regulation",
+   "C": "Consumer protection regulation",
+   "D": "Investor protection regulation"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The cash reserve ratio is used to influence money supply and credit, so it is a monetary policy regulation. Entry regulation covers licensing and minimum capital to open a bank."
+ },
+ {
+  "id": "FIN315-013",
+  "topic": "2. The Regulatory and Institutional Framework",
+  "question": "Licensing and a minimum capital requirement for opening a bank are examples of:",
+  "options": {
+   "A": "Monetary policy regulation",
+   "B": "Entry regulation",
+   "C": "Credit allocation regulation",
+   "D": "Investor protection regulation"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Entry regulation controls who may set up a bank through licensing and minimum requirements such as capital."
+ },
+ {
+  "id": "FIN315-014",
+  "topic": "2. The Regulatory and Institutional Framework",
+  "question": "Under BOFIA 2020, a banking licence in Nigeria is granted by:",
+  "options": {
+   "A": "The Minister of Finance acting on his own authority",
+   "B": "The NDIC Board of Directors after a public hearing",
+   "C": "The Securities and Exchange Commission",
+   "D": "The CBN Governor with the approval of the CBN Board"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "BOFIA 2020 provides that the Governor grants licences with CBN Board approval; the Minister of Finance's approval, required under the 1991 Act, is no longer needed."
+ },
+ {
+  "id": "FIN315-015",
+  "topic": "2. The Regulatory and Institutional Framework",
+  "question": "A depositor has ₦7,200,000 in a commercial bank that fails. Under the current NDIC limit, how much will NDIC pay as insured deposit?",
+  "options": {
+   "A": "₦2,200,000",
+   "B": "₦7,200,000",
+   "C": "₦5,000,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The maximum deposit insurance cover for deposit money banks is ₦5,000,000 per depositor (from May 2024). The remaining ₦2,200,000 (7,200,000 − 5,000,000) is claimed from liquidation proceeds."
+ },
+ {
+  "id": "FIN315-016",
+  "topic": "2. The Regulatory and Institutional Framework",
+  "question": "The maximum NDIC cover per depositor in a microfinance bank is:",
+  "options": {
+   "A": "₦1,000,000",
+   "B": "₦5,000,000",
+   "C": "₦500,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NDIC covers up to ₦2,000,000 per depositor in microfinance banks, primary mortgage banks and payment service banks, and ₦5,000,000 in deposit money banks."
+ },
+ {
+  "id": "FIN315-017",
+  "topic": "2. The Regulatory and Institutional Framework",
+  "question": "Under the CBN recapitalisation circular of 28 March 2024, the minimum capital for a commercial bank with national authorisation is:",
+  "options": {
+   "A": "₦50 billion",
+   "B": "₦500 billion",
+   "C": "₦200 billion",
+   "D": "₦25 billion"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The 2024 levels are ₦500bn for international, ₦200bn for national and ₦50bn for regional commercial banks; ₦50bn for merchant banks; ₦20bn and ₦10bn for national and regional non-interest banks. ₦25bn was the 2004–2005 consolidation figure."
+ },
+ {
+  "id": "FIN315-018",
+  "topic": "2. The Regulatory and Institutional Framework",
+  "question": "Which items count towards the new minimum capital in the 2024 recapitalisation programme?",
+  "options": {
+   "A": "Total deposits plus paid-up share capital",
+   "B": "Paid-up capital and share premium only",
+   "C": "Total shareholders' funds including retained earnings",
+   "D": "Tier 2 capital such as subordinated debt"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The 2024 circular counts only paid-up capital and share premium towards the new minimum, so retained earnings and other reserves do not count."
+ },
+ {
+  "id": "FIN315-019",
+  "topic": "2. The Regulatory and Institutional Framework",
+  "question": "Supervision that directs examiners' effort to the areas of highest risk in each bank is called:",
+  "options": {
+   "A": "Consolidated supervision",
+   "B": "Self-regulation",
+   "C": "Risk-based supervision",
+   "D": "Transaction-based supervision"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Risk-based supervision focuses on each bank's highest-risk areas and its risk management systems instead of checking every transaction equally. Consolidated supervision looks at a whole financial group."
+ },
+ {
+  "id": "FIN315-020",
+  "topic": "2. The Regulatory and Institutional Framework",
+  "question": "Looking at a bank, its subsidiaries and its holding company together as one group is known as:",
+  "options": {
+   "A": "Consolidated supervision",
+   "B": "Transaction-based supervision",
+   "C": "Off-site surveillance",
+   "D": "Moral suasion"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Consolidated supervision examines a financial group as a whole so risks hidden in affiliates are not missed."
+ },
+ {
+  "id": "FIN315-021",
+  "topic": "2. The Regulatory and Institutional Framework",
+  "question": "Moving business to the arm of a financial group with the weakest rules is called:",
+  "options": {
+   "A": "Bail-in resolution",
+   "B": "Regulatory arbitrage",
+   "C": "Risk-based supervision",
+   "D": "Financial deepening"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Regulatory arbitrage is exploiting differences in rules by shifting business to the least-regulated part of a group. The FSRCC and consolidated supervision aim to stop it."
+ },
+ {
+  "id": "FIN315-022",
+  "topic": "2. The Regulatory and Institutional Framework",
+  "question": "Which of the following is an implication of reserve and liquidity requirements for bank management?",
+  "options": {
+   "A": "They allow banks to lend all their deposits",
+   "B": "They guarantee that no bank will ever fail",
+   "C": "They tie up funds in low-yield assets and reduce profit",
+   "D": "They remove the need for banks to hold capital"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Reserve and liquidity rules force banks to hold cash and low-yield liquid assets, which constrains asset choice and lowers profit, even though they improve safety."
+ },
+ {
+  "id": "FIN315-023",
+  "topic": "3. Sources and Uses of Bank Funds",
+  "question": "A bank has demand deposits of ₦400bn, savings deposits of ₦300bn, time deposits of ₦350bn and loans of ₦900bn. Its loan-to-deposit ratio is:",
+  "options": {
+   "A": "72.4%",
+   "B": "116.7%",
+   "C": "85.7%",
+   "D": "62.1%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Total deposits = 400 + 300 + 350 = ₦1,050bn. Loan-to-deposit ratio = 900 ÷ 1,050 = 85.7%. 62.1% would be loans ÷ total assets of ₦1,450bn, and 116.7% is deposits ÷ loans."
+ },
+ {
+  "id": "FIN315-024",
+  "topic": "3. Sources and Uses of Bank Funds",
+  "question": "From the bank's point of view, customer deposits are:",
+  "options": {
+   "A": "Equity, because they belong to the owners",
+   "B": "Liabilities, because the bank owes them to customers",
+   "C": "Off-balance-sheet items, because they are not loans at all",
+   "D": "Assets, because they bring cash into the bank"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Deposits are money the bank owes its customers, so they are liabilities (sources of funds). Loans are the bank's assets."
+ },
+ {
+  "id": "FIN315-025",
+  "topic": "3. Sources and Uses of Bank Funds",
+  "question": "Which source of bank funds is generally the cheapest in interest cost but the most volatile?",
+  "options": {
+   "A": "Demand (current) deposits",
+   "B": "Long-term bonds issued by the bank",
+   "C": "Time (fixed) deposits",
+   "D": "Equity capital"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Demand deposits pay little or no interest, so they are cheap, but customers can withdraw them at any time, so they are volatile. Time deposits are more stable but costlier."
+ },
+ {
+  "id": "FIN315-026",
+  "topic": "3. Sources and Uses of Bank Funds",
+  "question": "Which source of funds is the most expensive but also serves as the cushion that absorbs losses?",
+  "options": {
+   "A": "Equity capital",
+   "B": "Savings deposits",
+   "C": "Demand deposits",
+   "D": "Interbank borrowing"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Equity capital (share capital, share premium, retained earnings and reserves) is the costliest source because shareholders demand a high return, but it absorbs losses and protects depositors."
+ },
+ {
+  "id": "FIN315-027",
+  "topic": "3. Sources and Uses of Bank Funds",
+  "question": "Large deposits and borrowed funds that leave quickly when a better rate is offered elsewhere are called:",
+  "options": {
+   "A": "Primary reserves",
+   "B": "Secondary reserve assets",
+   "C": "Volatile (hot) funds",
+   "D": "Core deposits"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Volatile or hot funds are rate-sensitive and move quickly to higher rates. Core deposits are stable, low-cost deposits that do not move much when rates change."
+ },
+ {
+  "id": "FIN315-028",
+  "topic": "3. Sources and Uses of Bank Funds",
+  "question": "Treasury bills and other marketable government securities held by a bank are often called:",
+  "options": {
+   "A": "Core deposits",
+   "B": "Secondary reserves",
+   "C": "Fixed assets",
+   "D": "Primary cash reserves"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Secondary reserves are securities that earn some income and can be sold or used as collateral when cash is needed. Primary reserves are cash and balances with the CBN."
+ },
+ {
+  "id": "FIN315-029",
+  "topic": "3. Sources and Uses of Bank Funds",
+  "question": "In the traditional order of priority for allocating bank funds, which comes first?",
+  "options": {
+   "A": "Meeting legal reserve requirements",
+   "B": "Open-market investments for income",
+   "C": "Loans to new customers in any sector",
+   "D": "Purchase of new branch premises"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The traditional order is: legal reserves first, then liquidity needs (secondary reserves), then loan demand of good customers, and only then open-market investments for income."
+ },
+ {
+  "id": "FIN315-030",
+  "topic": "3. Sources and Uses of Bank Funds",
+  "question": "A bank earns interest income of ₦180bn and pays interest expense of ₦75bn. Its net interest income is:",
+  "options": {
+   "A": "₦150bn",
+   "B": "₦75bn",
+   "C": "₦105bn",
+   "D": "₦255bn"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Net interest income = interest income − interest expense = 180 − 75 = ₦105bn. ₦150bn would wrongly add non-interest income of ₦45bn to NII."
+ },
+ {
+  "id": "FIN315-031",
+  "topic": "3. Sources and Uses of Bank Funds",
+  "question": "Which of the following is an off-balance-sheet item of a bank?",
+  "options": {
+   "A": "Savings deposits of customers",
+   "B": "Treasury bills held to maturity",
+   "C": "A guarantee issued on behalf of a customer",
+   "D": "Cash held in the bank's vaults"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A guarantee is a contingent commitment that is not yet an asset or liability; it becomes a loan only if the customer defaults. Cash, treasury bills and deposits are on the balance sheet."
+ },
+ {
+  "id": "FIN315-032",
+  "topic": "3. Sources and Uses of Bank Funds",
+  "question": "In a sources and uses of funds statement, which of the following is a SOURCE of funds?",
+  "options": {
+   "A": "An increase in loans and advances",
+   "B": "A decrease in treasury bills held",
+   "C": "A decrease in customer deposits",
+   "D": "An increase in cash balances"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Sources are increases in liabilities or equity, or decreases in assets; selling (reducing) treasury bills releases cash. Increases in assets and decreases in liabilities are uses."
+ },
+ {
+  "id": "FIN315-033",
+  "topic": "3. Sources and Uses of Bank Funds",
+  "question": "During a year, a bank's deposits rose by ₦80bn, equity rose by ₦20bn and treasury bills fell by ₦30bn, while cash rose by ₦20bn. If total sources equal total uses, the increase in loans was:",
+  "options": {
+   "A": "₦90bn",
+   "B": "₦150bn",
+   "C": "₦110bn",
+   "D": "₦130bn"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Sources = 80 + 20 + 30 = ₦130bn. Uses must also be ₦130bn, so loan increase = 130 − 20 (cash) = ₦110bn."
+ },
+ {
+  "id": "FIN315-034",
+  "topic": "4. Measuring and Managing Bank Performance",
+  "question": "A bank has profit after tax of ₦35bn, total assets of ₦1,450bn and equity of ₦180bn. Its return on equity is:",
+  "options": {
+   "A": "2.41%",
+   "B": "8.06%",
+   "C": "12.41%",
+   "D": "19.44%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ROE = profit after tax ÷ equity = 35 ÷ 180 = 19.44%. 2.41% is ROA (35 ÷ 1,450), and 8.06 is the equity multiplier (1,450 ÷ 180)."
+ },
+ {
+  "id": "FIN315-035",
+  "topic": "4. Measuring and Managing Bank Performance",
+  "question": "Using the same bank (PAT ₦35bn, assets ₦1,450bn, equity ₦180bn), the return on assets is:",
+  "options": {
+   "A": "2.41%",
+   "B": "12.41%",
+   "C": "19.44%",
+   "D": "0.24%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ROA = profit after tax ÷ total assets = 35 ÷ 1,450 = 2.41%."
+ },
+ {
+  "id": "FIN315-036",
+  "topic": "4. Measuring and Managing Bank Performance",
+  "question": "The equity multiplier of a bank is measured as:",
+  "options": {
+   "A": "Net interest income ÷ earning assets",
+   "B": "Operating expenses ÷ total income",
+   "C": "Profit after tax ÷ total assets",
+   "D": "Total assets ÷ shareholders' equity"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The equity multiplier = total assets ÷ equity. It measures leverage: how many naira of assets each naira of equity supports."
+ },
+ {
+  "id": "FIN315-037",
+  "topic": "4. Measuring and Managing Bank Performance",
+  "question": "A bank has ROA of 1.5% and an equity multiplier of 12. Its ROE is:",
+  "options": {
+   "A": "8%",
+   "B": "18%",
+   "C": "10.5%",
+   "D": "13.5%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ROE = ROA × equity multiplier = 1.5% × 12 = 18%. Adding (13.5%) or dividing (8%) the two figures is wrong."
+ },
+ {
+  "id": "FIN315-038",
+  "topic": "4. Measuring and Managing Bank Performance",
+  "question": "Bank X and Bank Y each have ROE of 20%. Bank X has an equity multiplier of 8 and Bank Y of 20. Which statement is correct?",
+  "options": {
+   "A": "Bank X is riskier because its ROA is higher",
+   "B": "Both banks carry exactly the same level of risk",
+   "C": "Bank Y is riskier because its higher ROE comes mainly from leverage",
+   "D": "Bank Y is safer because it has more assets per naira of equity"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With the same ROE, Bank Y relies on much higher leverage (EM 20, so ROA only 1%). A 5% loss on its assets (1 ÷ 20) would wipe out its equity, so it is riskier."
+ },
+ {
+  "id": "FIN315-039",
+  "topic": "4. Measuring and Managing Bank Performance",
+  "question": "A bank has net interest income of ₦105bn, earning assets of ₦1,260bn and total assets of ₦1,450bn. Its net interest margin is:",
+  "options": {
+   "A": "14.29%",
+   "B": "7.24%",
+   "C": "12.00%",
+   "D": "8.33%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NIM = net interest income ÷ earning assets = 105 ÷ 1,260 = 8.33%. Dividing by total assets (7.24%) is a common mistake; 14.29% is the asset yield (180 ÷ 1,260)."
+ },
+ {
+  "id": "FIN315-040",
+  "topic": "4. Measuring and Managing Bank Performance",
+  "question": "A bank's interest income is ₦180bn on earning assets of ₦1,260bn, and its interest expense is ₦75bn on interest-bearing liabilities of ₦800bn. Its interest spread is about:",
+  "options": {
+   "A": "9.38 percentage points",
+   "B": "14.29 percentage points",
+   "C": "8.33 percentage points",
+   "D": "4.91 percentage points"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Yield on earning assets = 180 ÷ 1,260 = 14.29%; cost of funds = 75 ÷ 800 = 9.38%. Spread = 14.29 − 9.38 = 4.91 percentage points."
+ },
+ {
+  "id": "FIN315-041",
+  "topic": "4. Measuring and Managing Bank Performance",
+  "question": "A bank's operating expenses are ₦80bn, net interest income ₦105bn and non-interest income ₦45bn. Its cost-to-income ratio is:",
+  "options": {
+   "A": "76.2%",
+   "B": "53.3%",
+   "C": "46.7%",
+   "D": "177.8%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cost-to-income = operating expenses ÷ (NII + non-interest income) = 80 ÷ (105 + 45) = 80 ÷ 150 = 53.3%. A lower ratio means a more efficient bank."
+ },
+ {
+  "id": "FIN315-042",
+  "topic": "4. Measuring and Managing Bank Performance",
+  "question": "In the CAMELS rating framework, the letter 'S' stands for:",
+  "options": {
+   "A": "Solvency of the shareholders",
+   "B": "Speed of loan approval",
+   "C": "Size of the branch network",
+   "D": "Sensitivity to market risk"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "CAMELS stands for Capital adequacy, Asset quality, Management, Earnings, Liquidity and Sensitivity to market risk."
+ },
+ {
+  "id": "FIN315-043",
+  "topic": "4. Measuring and Managing Bank Performance",
+  "question": "Which ratio is an indicator of a bank's credit risk?",
+  "options": {
+   "A": "Non-performing loans ÷ total loans",
+   "B": "Fee income ÷ net interest income",
+   "C": "Operating expenses ÷ total income",
+   "D": "Total assets ÷ shareholders' equity"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The NPL ratio (non-performing loans ÷ total loans) shows the quality of the loan book and hence credit risk."
+ },
+ {
+  "id": "FIN315-044",
+  "topic": "4. Measuring and Managing Bank Performance",
+  "question": "Risk-adjusted return on capital (RAROC) is useful in performance management because it:",
+  "options": {
+   "A": "Charges each business for the capital its risks require",
+   "B": "Ignores risk so that branches can be compared easily",
+   "C": "Replaces the need for a capital adequacy ratio",
+   "D": "Measures only the number of new accounts opened"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "RAROC divides risk-adjusted income by economic capital, so a business that takes more risk is charged for the extra capital it needs. This reveals units whose profits come from excessive risk."
+ },
+ {
+  "id": "FIN315-045",
+  "topic": "5. Corporate Planning and Control in Financial Institutions",
+  "question": "Planning that covers three to five years or more and is done by the board and top management is:",
+  "options": {
+   "A": "Tactical planning",
+   "B": "Operational planning",
+   "C": "Contingency budgeting",
+   "D": "Strategic planning"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Strategic (corporate) planning is long term and set by the board and top management. Tactical planning is medium term by divisional heads; operational planning is short term by branch managers."
+ },
+ {
+  "id": "FIN315-046",
+  "topic": "5. Corporate Planning and Control in Financial Institutions",
+  "question": "Which tool combines internal strengths and weaknesses with external opportunities and threats?",
+  "options": {
+   "A": "SWOT analysis",
+   "B": "PESTEL analysis",
+   "C": "Gap analysis",
+   "D": "Variance analysis"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "SWOT analysis joins the internal appraisal (strengths and weaknesses) with the environmental scan (opportunities and threats). PESTEL looks only at the external environment."
+ },
+ {
+  "id": "FIN315-047",
+  "topic": "5. Corporate Planning and Control in Financial Institutions",
+  "question": "In PESTEL analysis, the 'T' refers to:",
+  "options": {
+   "A": "Training of staff",
+   "B": "Treasury management",
+   "C": "Tax and tariff factors",
+   "D": "Technological factors"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PESTEL stands for political, economic, social, technological, environmental and legal factors in the external environment."
+ },
+ {
+  "id": "FIN315-048",
+  "topic": "5. Corporate Planning and Control in Financial Institutions",
+  "question": "For a Nigerian bank, competition from fintech firms would appear in its SWOT analysis as:",
+  "options": {
+   "A": "A weakness",
+   "B": "A strength",
+   "C": "An opportunity",
+   "D": "A threat"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Fintech competition is an external factor that can harm the bank, so it is a threat. Strengths and weaknesses are internal."
+ },
+ {
+  "id": "FIN315-049",
+  "topic": "5. Corporate Planning and Control in Financial Institutions",
+  "question": "A budget in which every cost must be justified afresh, without reference to last year, is a:",
+  "options": {
+   "A": "Top-down budget",
+   "B": "Incremental budget",
+   "C": "Zero-based budget",
+   "D": "Flexible deposit budget"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Zero-based budgeting requires every cost to be justified from zero. Incremental budgeting starts from last year's figures plus a change."
+ },
+ {
+  "id": "FIN315-050",
+  "topic": "5. Corporate Planning and Control in Financial Institutions",
+  "question": "A branch budgeted deposits of ₦8bn but achieved ₦6.5bn. The variance is:",
+  "options": {
+   "A": "₦14.5bn adverse",
+   "B": "₦6.5bn adverse",
+   "C": "₦1.5bn favourable",
+   "D": "₦1.5bn adverse"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Variance = actual − budget = 6.5 − 8 = −₦1.5bn. Deposits below target are adverse (unfavourable), so management investigates the cause."
+ },
+ {
+  "id": "FIN315-051",
+  "topic": "5. Corporate Planning and Control in Financial Institutions",
+  "question": "Which is the correct order of the steps in the control process?",
+  "options": {
+   "A": "Measure, take action, set standards, compare",
+   "B": "Set standards, measure, compare, take corrective action",
+   "C": "Compare, set standards, measure, take corrective action",
+   "D": "Take action, measure, compare, set standards"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Control starts with standards (targets and limits), then measures actual performance, compares it with the standards and takes corrective action."
+ },
+ {
+  "id": "FIN315-052",
+  "topic": "5. Corporate Planning and Control in Financial Institutions",
+  "question": "A credit approval limit that stops a loan officer approving large loans alone is an example of:",
+  "options": {
+   "A": "Concurrent monitoring only",
+   "B": "Incremental budgeting",
+   "C": "Feedback (detective) control after the event",
+   "D": "Feedforward (preventive) control"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A preventive or feedforward control acts before a problem can arise, such as approval limits. Audit and variance reports are feedback (detective) controls after the event."
+ },
+ {
+  "id": "FIN315-053",
+  "topic": "5. Corporate Planning and Control in Financial Institutions",
+  "question": "Ensuring that the officer who initiates a transfer is not the same person who approves it is called:",
+  "options": {
+   "A": "Management by objectives",
+   "B": "Segregation of duties",
+   "C": "Balanced scorecard",
+   "D": "Zero-based budgeting"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Segregation of duties splits initiating, approving and recording among different people, which blocks many frauds."
+ },
+ {
+  "id": "FIN315-054",
+  "topic": "5. Corporate Planning and Control in Financial Institutions",
+  "question": "In the 'three lines of defence' model, internal audit is the:",
+  "options": {
+   "A": "Fourth line, run by the external regulator",
+   "B": "Third line, giving independent assurance to the board",
+   "C": "Second line, setting risk policies and monitoring limits",
+   "D": "First line, owning and managing day-to-day risks"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Business units are the first line, risk management and compliance the second, and internal audit the third line, giving independent assurance to the board."
+ },
+ {
+  "id": "FIN315-055",
+  "topic": "5. Corporate Planning and Control in Financial Institutions",
+  "question": "The balanced scorecard measures performance from which four perspectives?",
+  "options": {
+   "A": "Financial, customer, internal processes, learning and growth",
+   "B": "Political, economic, social and technological factors",
+   "C": "Capital, asset quality, management and earnings",
+   "D": "Strategic, tactical, operational and contingency plans"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The balanced scorecard looks at financial results, customers, internal processes and learning and growth, so management does not focus on profit alone."
+ },
+ {
+  "id": "FIN315-056",
+  "topic": "6. Liquidity Management",
+  "question": "Liquidity, for a bank, is best defined as:",
+  "options": {
+   "A": "The profit earned on the bank's treasury bill investments",
+   "B": "The ability to obtain cash quickly at reasonable cost when needed",
+   "C": "The total value of loans granted by the bank in a year",
+   "D": "The excess of the bank's total assets over its liabilities"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Liquidity is a bank's ability to get cash quickly and at reasonable cost to meet withdrawals, loan demand and other obligations. The excess of assets over liabilities is equity (solvency), not liquidity."
+ },
+ {
+  "id": "FIN315-057",
+  "topic": "6. Liquidity Management",
+  "question": "Which of the following is a DEMAND for liquidity in a bank?",
+  "options": {
+   "A": "New customer deposits",
+   "B": "Sale of treasury bills",
+   "C": "Repayment of existing loans by customers",
+   "D": "Loan requests from good customers"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Loan requests use cash, so they are a demand for liquidity. Loan repayments, new deposits and asset sales supply liquidity."
+ },
+ {
+  "id": "FIN315-058",
+  "topic": "6. Liquidity Management",
+  "question": "The theory that banks should lend only short-term, self-liquidating loans is the:",
+  "options": {
+   "A": "Commercial loan (real bills) theory",
+   "B": "Shiftability theory",
+   "C": "Liability management theory",
+   "D": "Anticipated income theory"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The commercial loan or real bills theory says banks should make only short-term, self-liquidating loans whose repayment provides liquidity."
+ },
+ {
+  "id": "FIN315-059",
+  "topic": "6. Liquidity Management",
+  "question": "The view that a bank can stay liquid by holding assets it can sell quickly to others without loss is the:",
+  "options": {
+   "A": "Commercial loan theory",
+   "B": "Structure of funds theory",
+   "C": "Shiftability theory",
+   "D": "Anticipated income theory"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The shiftability theory says liquidity comes from assets that can be shifted (sold) quickly without loss, such as treasury bills. It fails in a system-wide panic when everyone sells at once."
+ },
+ {
+  "id": "FIN315-060",
+  "topic": "6. Liquidity Management",
+  "question": "The anticipated income theory of liquidity emphasises:",
+  "options": {
+   "A": "Instalment repayments from the borrower's expected future income",
+   "B": "Borrowing in the interbank market whenever cash is short",
+   "C": "Lending only to finance goods already in stock",
+   "D": "Holding all deposits in cash with the central bank"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The anticipated income theory links liquidity to the borrower's expected income, so term loans repaid in instalments provide regular cash flow."
+ },
+ {
+  "id": "FIN315-061",
+  "topic": "6. Liquidity Management",
+  "question": "A bank that meets cash needs mainly by borrowing in the interbank market and issuing CDs is using:",
+  "options": {
+   "A": "Liability (purchased) liquidity management",
+   "B": "The commercial loan theory of lending",
+   "C": "A zero-based liquidity budget",
+   "D": "Asset (stored) liquidity management"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Purchased liquidity, or liability management, means borrowing funds when needed instead of storing liquidity in assets. It keeps more funds in earning assets but is risky if funding dries up."
+ },
+ {
+  "id": "FIN315-062",
+  "topic": "6. Liquidity Management",
+  "question": "Next month a bank expects loans to rise by ₦40bn and deposits to rise by ₦25bn. Using the sources and uses method, its liquidity deficit is:",
+  "options": {
+   "A": "₦65bn",
+   "B": "₦25bn",
+   "C": "₦40bn",
+   "D": "₦15bn"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Liquidity need = expected increase in loans − expected increase in deposits = 40 − 25 = ₦15bn, to be met by selling securities or borrowing."
+ },
+ {
+  "id": "FIN315-063",
+  "topic": "6. Liquidity Management",
+  "question": "Using the structure of funds method, a bank holds 95% of hot money (₦100bn), 30% of vulnerable funds (₦200bn), 15% of stable funds (₦400bn) and 100% of expected loan growth (₦50bn). Its total liquidity requirement is:",
+  "options": {
+   "A": "₦265bn",
+   "B": "₦240bn",
+   "C": "₦215bn",
+   "D": "₦750bn"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Requirement = 0.95 × 100 + 0.30 × 200 + 0.15 × 400 + 1.00 × 50 = 95 + 60 + 60 + 50 = ₦265bn. Leaving out loan growth gives ₦215bn."
+ },
+ {
+  "id": "FIN315-064",
+  "topic": "6. Liquidity Management",
+  "question": "The CBN minimum liquidity ratio for deposit money banks is:",
+  "options": {
+   "A": "100%",
+   "B": "30%",
+   "C": "10%",
+   "D": "4%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Deposit money banks must hold specified liquid assets of at least 30% of their short-term liabilities. 100% is the LCR minimum and 4% the leverage ratio minimum."
+ },
+ {
+  "id": "FIN315-065",
+  "topic": "6. Liquidity Management",
+  "question": "A bank has Level 1 assets of ₦200bn and Level 2A assets of ₦50bn (15% haircut). Expected 30-day outflows are ₦300bn and inflows ₦100bn. Its liquidity coverage ratio is:",
+  "options": {
+   "A": "83.33%",
+   "B": "125.00%",
+   "C": "80.83%",
+   "D": "121.25%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "HQLA = 200 + 50 × 0.85 = ₦242.5bn. Net outflows = 300 − min(100, 75% × 300) = ₦200bn. LCR = 242.5 ÷ 200 = 121.25%. Ignoring the haircut gives 125%."
+ },
+ {
+  "id": "FIN315-066",
+  "topic": "6. Liquidity Management",
+  "question": "The net stable funding ratio (NSFR) differs from the LCR in that it:",
+  "options": {
+   "A": "Looks at the stability of funding over a one-year horizon",
+   "B": "Applies only to insurance companies",
+   "C": "Divides capital by risk-weighted assets",
+   "D": "Measures survival over a 30-day stress period only"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The NSFR compares available with required stable funding over one year, limiting the funding of long-term assets with short-term money. The LCR tests survival over a 30-day stress."
+ },
+ {
+  "id": "FIN315-067",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "Which of the following is NOT a function of bank capital?",
+  "options": {
+   "A": "Financing premises and other fixed assets",
+   "B": "Absorbing losses so the bank can keep operating",
+   "C": "Building public confidence in the bank",
+   "D": "Guaranteeing that depositors earn high interest"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Capital absorbs losses, builds confidence, finances fixed assets, limits growth and meets regulatory minimums. It does not guarantee high interest to depositors."
+ },
+ {
+  "id": "FIN315-068",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "Basel I (1988) set a minimum total capital of:",
+  "options": {
+   "A": "4% of total assets",
+   "B": "10% of total loans",
+   "C": "15% of total deposits",
+   "D": "8% of risk-weighted assets"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Basel I required minimum capital of 8% of risk-weighted assets, with simple risk weights for credit risk."
+ },
+ {
+  "id": "FIN315-069",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "Pillar 2 of the Basel framework is concerned with:",
+  "options": {
+   "A": "Minimum capital for credit, market and operational risk",
+   "B": "The supervisory review process and the bank's ICAAP",
+   "C": "Public disclosure and market discipline",
+   "D": "Deposit insurance cover for small savers"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Pillar 2 is the supervisory review: the bank assesses its own capital needs (ICAAP) and the supervisor reviews it. Pillar 1 is minimum capital; Pillar 3 is disclosure."
+ },
+ {
+  "id": "FIN315-070",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "Basel II added a specific capital charge for which risk?",
+  "options": {
+   "A": "Operational risk",
+   "B": "Credit risk",
+   "C": "Reputational risk",
+   "D": "Strategic risk"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Basel II introduced a capital charge for operational risk, alongside more risk-sensitive credit risk weights. Credit risk was already covered by Basel I."
+ },
+ {
+  "id": "FIN315-071",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "The highest-quality form of regulatory capital is:",
+  "options": {
+   "A": "Tier 2 subordinated debt",
+   "B": "Off-balance-sheet guarantees",
+   "C": "Common Equity Tier 1 capital",
+   "D": "Customers' time deposits"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Common Equity Tier 1 (ordinary shares, share premium, retained earnings and reserves, less deductions) is the highest-quality capital. Tier 2 is gone-concern capital."
+ },
+ {
+  "id": "FIN315-072",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "A bank has total regulatory capital of ₦95bn and risk-weighted assets of ₦820bn. Its capital adequacy ratio is:",
+  "options": {
+   "A": "7.31%",
+   "B": "11.59%",
+   "C": "15.00%",
+   "D": "8.63%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "CAR = total capital ÷ RWA = 95 ÷ 820 = 11.59%. Dividing by total assets of ₦1,300bn (7.31%) is wrong because CAR uses risk-weighted assets."
+ },
+ {
+  "id": "FIN315-073",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "Claims on banks of ₦100bn (20% weight), residential mortgages of ₦200bn (50% weight) and corporate loans of ₦600bn (100% weight), plus cash and FGN securities at 0%, give risk-weighted assets of:",
+  "options": {
+   "A": "₦720bn",
+   "B": "₦820bn",
+   "C": "₦900bn",
+   "D": "₦620bn"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "RWA = 100 × 20% + 200 × 50% + 600 × 100% = 20 + 100 + 600 = ₦720bn. Cash and FGN securities add nothing at 0%."
+ },
+ {
+  "id": "FIN315-074",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "Under the CBN's Basel III guidelines, the minimum capital adequacy ratio for a bank with international authorisation is:",
+  "options": {
+   "A": "10%",
+   "B": "4%",
+   "C": "15%",
+   "D": "8%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The CBN requires a minimum CAR of 15% for international banks and D-SIBs, and 10% for national and regional banks. 8% is the Basel minimum and 4% the CBN leverage ratio."
+ },
+ {
+  "id": "FIN315-075",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "A bank with international authorisation has capital of ₦95bn and RWA of ₦820bn. How much more capital does it need to reach the CBN minimum CAR?",
+  "options": {
+   "A": "₦28bn",
+   "B": "₦123bn",
+   "C": "₦0, it already complies",
+   "D": "₦13bn"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Required capital = 15% × 820 = ₦123bn. Shortfall = 123 − 95 = ₦28bn. Its CAR of 11.59% meets the 10% national level but not the 15% international level."
+ },
+ {
+  "id": "FIN315-076",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "A bank has Tier 1 capital of ₦70bn and total (non-risk-weighted) exposure of ₦1,400bn. Its leverage ratio and the CBN minimum are:",
+  "options": {
+   "A": "5%, against a minimum of 10%",
+   "B": "20%, against a minimum of 4%",
+   "C": "5%, against a minimum of 4%",
+   "D": "8.5%, against a minimum of 3%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Leverage ratio = Tier 1 ÷ total exposure = 70 ÷ 1,400 = 5%. The CBN minimum leverage ratio is 4%, so the bank complies."
+ },
+ {
+  "id": "FIN315-077",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "Domestic systemically important banks (D-SIBs) in Nigeria must hold an extra higher loss absorbency charge of:",
+  "options": {
+   "A": "10% of total assets in bonds",
+   "B": "5% of total deposits in cash",
+   "C": "2.5% of RWA in Tier 2 capital",
+   "D": "1% of RWA, wholly in CET1"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The CBN requires D-SIBs to keep an extra 1% higher loss absorbency charge, met wholly with CET1, on top of the 15% minimum CAR."
+ },
+ {
+  "id": "FIN315-078",
+  "topic": "7. Bank Capital and Capital Adequacy",
+  "question": "Which of the following would REDUCE a bank's capital adequacy ratio, other things being equal?",
+  "options": {
+   "A": "Retaining more profit instead of paying dividends",
+   "B": "Issuing new ordinary shares through a rights issue",
+   "C": "Switching treasury bills into corporate loans",
+   "D": "Selling part of its corporate loan portfolio"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Moving from zero-weighted treasury bills to 100%-weighted corporate loans raises RWA, so CAR falls. Rights issues and retained profit raise capital; selling loans cuts RWA."
+ },
+ {
+  "id": "FIN315-079",
+  "topic": "8. Risk Management in Financial Institutions",
+  "question": "The risk that a borrower fails to pay interest or principal as agreed is:",
+  "options": {
+   "A": "Market risk",
+   "B": "Credit risk",
+   "C": "Operational risk",
+   "D": "Liquidity risk"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Credit (default) risk is the risk that a borrower or counterparty fails to pay. It is the largest risk for most banks."
+ },
+ {
+  "id": "FIN315-080",
+  "topic": "8. Risk Management in Financial Institutions",
+  "question": "Losses from failed internal processes, people and systems, or external events such as fraud and fire, are classified as:",
+  "options": {
+   "A": "Operational risk",
+   "B": "Country risk",
+   "C": "Liquidity risk",
+   "D": "Interest-rate risk"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Operational risk covers losses from failed processes, people and systems or external events: fraud, errors, system failures, cyber attacks, robbery and fire."
+ },
+ {
+  "id": "FIN315-081",
+  "topic": "8. Risk Management in Financial Institutions",
+  "question": "Losses on a bank's trading positions in securities and foreign exchange caused by changes in market prices are:",
+  "options": {
+   "A": "Insolvency risk",
+   "B": "Strategic risk",
+   "C": "Market (price) risk",
+   "D": "Credit risk"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Market risk is the risk of losses on trading positions from changes in market prices of securities, currencies and commodities."
+ },
+ {
+  "id": "FIN315-082",
+  "topic": "8. Risk Management in Financial Institutions",
+  "question": "A bank has US$10m of dollar loans funded by US$12m of dollar deposits. If the naira weakens against the dollar, the bank will:",
+  "options": {
+   "A": "Make a gain, because dollar deposits are cheaper to repay",
+   "B": "Make a gain, because its dollar assets rise in naira value",
+   "C": "Make a loss, because its dollar liabilities exceed its dollar assets",
+   "D": "Be unaffected, because its loans and deposits are both in dollars"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The bank is short US$2m (liabilities 12 > assets 10). A weaker naira raises the naira value of its dollar liabilities more than its dollar assets, so it loses."
+ },
+ {
+  "id": "FIN315-083",
+  "topic": "8. Risk Management in Financial Institutions",
+  "question": "The risk that a foreign borrower cannot pay because its government restricts payments abroad is:",
+  "options": {
+   "A": "Country (sovereign) risk",
+   "B": "Liquidity risk",
+   "C": "Technology risk",
+   "D": "Reputational risk"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Country or sovereign risk arises when a foreign borrower cannot pay because of government restrictions or a crisis in its country."
+ },
+ {
+  "id": "FIN315-084",
+  "topic": "8. Risk Management in Financial Institutions",
+  "question": "The risk that rising interest rates increase the cost of rolling over a bank's short-term funding is known as:",
+  "options": {
+   "A": "Reinvestment risk",
+   "B": "Off-balance-sheet risk",
+   "C": "Strategic risk",
+   "D": "Refinancing risk"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Refinancing risk is a form of interest-rate risk in which the cost of renewing (rolling over) funding rises. Reinvestment risk is the opposite: returns on reinvested funds fall."
+ },
+ {
+  "id": "FIN315-085",
+  "topic": "8. Risk Management in Financial Institutions",
+  "question": "Which is the correct order of the risk management process?",
+  "options": {
+   "A": "Control, identify, monitor, measure and report",
+   "B": "Identify, measure, control, monitor and report",
+   "C": "Measure, control, identify, monitor and report",
+   "D": "Monitor, identify, control, measure and report"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Risks are first identified, then measured (likelihood and impact), then controlled through limits and mitigation, and finally monitored and reported."
+ },
+ {
+  "id": "FIN315-086",
+  "topic": "8. Risk Management in Financial Institutions",
+  "question": "Buying insurance against fire and burglary at its branches is an example of risk:",
+  "options": {
+   "A": "Retention",
+   "B": "Transfer",
+   "C": "Avoidance",
+   "D": "Diversification"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Insurance passes the financial loss to an insurer in return for a premium, so it is risk transfer. Avoidance means not undertaking the activity at all."
+ },
+ {
+  "id": "FIN315-087",
+  "topic": "8. Risk Management in Financial Institutions",
+  "question": "A bank refuses to lend to a sector it considers far too risky. This is risk:",
+  "options": {
+   "A": "Transfer",
+   "B": "Retention",
+   "C": "Reduction",
+   "D": "Avoidance"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Not undertaking the activity at all is risk avoidance. Reduction means lowering likelihood or impact, for example through credit analysis and collateral."
+ },
+ {
+  "id": "FIN315-088",
+  "topic": "8. Risk Management in Financial Institutions",
+  "question": "'One-day 99% value at risk of ₦2bn' means that:",
+  "options": {
+   "A": "The bank's capital must be at least 99% of ₦2bn",
+   "B": "On 99 days out of 100, the daily loss should not exceed ₦2bn",
+   "C": "Daily profit is certain to be at least ₦2bn",
+   "D": "The bank will lose exactly ₦2bn on 99% of days"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "VaR states the maximum loss expected over a period at a given confidence level, so the daily loss should exceed ₦2bn on only about 1 day in 100."
+ },
+ {
+  "id": "FIN315-089",
+  "topic": "8. Risk Management in Financial Institutions",
+  "question": "In a financial institution, the amount and type of risk it is willing to accept in pursuit of its objectives is set by the:",
+  "options": {
+   "A": "Internal auditors, as the audit plan",
+   "B": "Branch managers, as daily cash limits",
+   "C": "External auditors, as their audit opinion",
+   "D": "Board of directors, as the risk appetite"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The board sets the risk appetite and approves risk policies; management then turns it into limits. Internal audit gives independent assurance but does not set the appetite."
+ },
+ {
+  "id": "FIN315-090",
+  "topic": "9. Asset-Liability Management and Interest-Rate Risk",
+  "question": "The approach in which a bank actively buys funds through CDs, interbank borrowing and repos to meet loan demand is:",
+  "options": {
+   "A": "Asset management",
+   "B": "Funds management",
+   "C": "Liability management",
+   "D": "Gap immunisation"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Liability management means actively buying funds to support asset growth. Asset management takes deposits as given; funds management manages both sides together."
+ },
+ {
+  "id": "FIN315-091",
+  "topic": "9. Asset-Liability Management and Interest-Rate Risk",
+  "question": "The committee that manages a bank's interest-rate and liquidity risk and sets ALM policy is the:",
+  "options": {
+   "A": "Credit approval committee",
+   "B": "Board audit committee",
+   "C": "Asset and liability committee (ALCO)",
+   "D": "Remuneration committee"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The asset and liability committee (ALCO) of senior managers reviews rate forecasts, liquidity, gaps and pricing and sets ALM limits."
+ },
+ {
+  "id": "FIN315-092",
+  "topic": "9. Asset-Liability Management and Interest-Rate Risk",
+  "question": "A bank has rate-sensitive assets of ₦400bn and rate-sensitive liabilities of ₦550bn. If interest rates rise by 2 percentage points, its net interest income will:",
+  "options": {
+   "A": "Rise by ₦8bn",
+   "B": "Fall by ₦11bn",
+   "C": "Rise by ₦3bn",
+   "D": "Fall by ₦3bn"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Gap = RSA − RSL = 400 − 550 = −₦150bn. ΔNII = gap × Δr = −150 × 0.02 = −₦3bn. A negative (liability-sensitive) gap loses when rates rise."
+ },
+ {
+  "id": "FIN315-093",
+  "topic": "9. Asset-Liability Management and Interest-Rate Risk",
+  "question": "For the same bank (gap of −₦150bn), a 1 percentage point FALL in interest rates will change net interest income by:",
+  "options": {
+   "A": "+₦15bn",
+   "B": "−₦1.5bn",
+   "C": "+₦1.5bn",
+   "D": "−₦4bn"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ΔNII = −150 × (−0.01) = +₦1.5bn. With a negative gap, more liabilities than assets reprice, so falling rates cut interest expense more than interest income."
+ },
+ {
+  "id": "FIN315-094",
+  "topic": "9. Asset-Liability Management and Interest-Rate Risk",
+  "question": "A bank's rate-sensitive assets are ₦400bn and rate-sensitive liabilities ₦550bn. Its gap ratio is about:",
+  "options": {
+   "A": "1.38",
+   "B": "−150",
+   "C": "0.27",
+   "D": "0.73"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Gap ratio = RSA ÷ RSL = 400 ÷ 550 = 0.73. A ratio below 1 means the bank is liability-sensitive. 1.38 is RSL ÷ RSA."
+ },
+ {
+  "id": "FIN315-095",
+  "topic": "9. Asset-Liability Management and Interest-Rate Risk",
+  "question": "A bank expects interest rates to rise. To benefit, it should move towards a:",
+  "options": {
+   "A": "Higher share of fixed-rate loans",
+   "B": "Longer duration for all its assets",
+   "C": "Negative gap (more rate-sensitive liabilities)",
+   "D": "Positive gap (more rate-sensitive assets)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With a positive gap, more assets than liabilities reprice, so rising rates raise interest income more than interest expense and NII rises."
+ },
+ {
+  "id": "FIN315-096",
+  "topic": "9. Asset-Liability Management and Interest-Rate Risk",
+  "question": "Which of the following is a weakness of repricing gap analysis?",
+  "options": {
+   "A": "It requires all assets to have the same maturity",
+   "B": "It ignores changes in the market value of assets and liabilities",
+   "C": "It measures only credit risk, not interest-rate risk",
+   "D": "It cannot be calculated without a computer"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Gap analysis focuses on income over a horizon; it ignores market values, timing within buckets, basis risk and prepayments, and it is a static snapshot."
+ },
+ {
+  "id": "FIN315-097",
+  "topic": "9. Asset-Liability Management and Interest-Rate Risk",
+  "question": "A bank has assets of ₦1,000bn with duration 3 years and liabilities of ₦900bn with duration 1.5 years. Its duration gap is:",
+  "options": {
+   "A": "2.10 years",
+   "B": "4.50 years",
+   "C": "1.50 years",
+   "D": "1.65 years"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "DGAP = duration of assets − (L ÷ A) × duration of liabilities = 3 − (900 ÷ 1,000) × 1.5 = 3 − 1.35 = 1.65 years. Simply subtracting 1.5 from 3 ignores the L/A weighting."
+ },
+ {
+  "id": "FIN315-098",
+  "topic": "9. Asset-Liability Management and Interest-Rate Risk",
+  "question": "For that bank (DGAP 1.65 years, assets ₦1,000bn, current rate 10%), a 1 percentage point rise in rates changes the market value of equity by about:",
+  "options": {
+   "A": "−₦1.5bn",
+   "B": "−₦15.0bn",
+   "C": "+₦15.0bn",
+   "D": "−₦16.5bn"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ΔE ≈ −DGAP × A × Δr ÷ (1 + r) = −1.65 × 1,000 × 0.01 ÷ 1.10 = −₦15.0bn. Forgetting to divide by 1.10 gives −₦16.5bn."
+ },
+ {
+  "id": "FIN315-099",
+  "topic": "9. Asset-Liability Management and Interest-Rate Risk",
+  "question": "An agreement to exchange fixed-rate interest payments for floating-rate interest payments is called:",
+  "options": {
+   "A": "Interest-rate swap",
+   "B": "Asset securitisation",
+   "C": "Forward rate agreement",
+   "D": "Interest-rate cap"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An interest-rate swap exchanges fixed-rate payments for floating-rate payments and is used to hedge interest-rate risk. A cap gives protection against rates rising above a set level."
+ },
+ {
+  "id": "FIN315-100",
+  "topic": "9. Asset-Liability Management and Interest-Rate Risk",
+  "question": "Life insurance companies and pension funds usually hold long-dated bonds because:",
+  "options": {
+   "A": "Their liabilities must be paid within one year",
+   "B": "Regulators forbid them to hold any short-term assets",
+   "C": "Long-dated bonds never change in value",
+   "D": "Their liabilities are long-term, so they match maturities"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Life insurers and pension funds have long-term liabilities, so holding long-dated assets matches maturities. General insurers, with short-term liabilities, hold more liquid assets."
+ },
+ {
+  "id": "FIN315-101",
+  "topic": "10. Credit Management in Financial Institutions",
+  "question": "Which of the 5 Cs of credit asks whether the borrower can repay from cash flow?",
+  "options": {
+   "A": "Character",
+   "B": "Conditions",
+   "C": "Capacity",
+   "D": "Collateral"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Capacity looks at cash flow, income and debt service, the primary source of repayment. Character is willingness to repay; collateral is the secondary source."
+ },
+ {
+  "id": "FIN315-102",
+  "topic": "10. Credit Management in Financial Institutions",
+  "question": "Which C of credit concerns the borrower's honesty and willingness to repay?",
+  "options": {
+   "A": "Capacity",
+   "B": "Capital",
+   "C": "Character",
+   "D": "Conditions"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Character is judged from credit history, reputation and past dealings. Capital is the borrower's own money at stake."
+ },
+ {
+  "id": "FIN315-103",
+  "topic": "10. Credit Management in Financial Institutions",
+  "question": "In credit analysis, collateral is regarded as:",
+  "options": {
+   "A": "A substitute for analysing the borrower's future cash flow",
+   "B": "The primary source of repayment of every loan",
+   "C": "Relevant only for loans to the government",
+   "D": "The secondary source of repayment if cash flow fails"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Collateral is the fallback if the borrower's cash flow fails. A loan should never be granted only because the collateral is good, since selling it is slow and costly."
+ },
+ {
+  "id": "FIN315-104",
+  "topic": "10. Credit Management in Financial Institutions",
+  "question": "Which of the following is a feature of good collateral?",
+  "options": {
+   "A": "It is easy to value, sell and legally enforce",
+   "B": "It is perishable and changes value quickly",
+   "C": "It is held in the borrower's sole possession without documents",
+   "D": "It is land with a disputed title"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Good collateral is easy to value, easy to sell, legally enforceable, stable in value and not perishable."
+ },
+ {
+  "id": "FIN315-105",
+  "topic": "10. Credit Management in Financial Institutions",
+  "question": "Under cost-plus pricing, a bank's cost of funds is 12%, operating cost 2%, risk premium 3% and profit margin 1%. The loan rate is:",
+  "options": {
+   "A": "17%",
+   "B": "18%",
+   "C": "14%",
+   "D": "15%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Loan rate = cost of funds + operating cost + risk premium + profit margin = 12 + 2 + 3 + 1 = 18%."
+ },
+ {
+  "id": "FIN315-106",
+  "topic": "10. Credit Management in Financial Institutions",
+  "question": "A loan has exposure at default of ₦50m, probability of default 4% and loss given default 45%. The expected loss is:",
+  "options": {
+   "A": "₦22.5m",
+   "B": "₦1.8m",
+   "C": "₦0.9m",
+   "D": "₦2.0m"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "EL = PD × LGD × EAD = 0.04 × 0.45 × 50 = ₦0.9m. ₦2.0m ignores LGD (4% × 50) and ₦22.5m ignores PD (45% × 50)."
+ },
+ {
+  "id": "FIN315-107",
+  "topic": "10. Credit Management in Financial Institutions",
+  "question": "If a bank recovers 55% of a defaulted loan through the sale of collateral, the loss given default is:",
+  "options": {
+   "A": "45%",
+   "B": "100%",
+   "C": "55%",
+   "D": "10%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Loss given default is the share of the exposure not recovered: 100% − 55% = 45%."
+ },
+ {
+  "id": "FIN315-108",
+  "topic": "10. Credit Management in Financial Institutions",
+  "question": "Under the CBN prudential guidelines, an ordinary loan whose repayment is 200 days past due is classified as:",
+  "options": {
+   "A": "Lost, with a 100% provision",
+   "B": "Doubtful, with a 50% provision",
+   "C": "Performing, with no provision",
+   "D": "Substandard, with a 10% provision"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Ordinary loans 180 days to under 360 days past due are doubtful and attract a 50% specific provision. Substandard is 90 to under 180 days (10%); lost is 360 days or more (100%)."
+ },
+ {
+  "id": "FIN315-109",
+  "topic": "10. Credit Management in Financial Institutions",
+  "question": "A bank's non-performing loans are: substandard ₦20m, doubtful ₦10m and lost ₦4m. The total specific provision required is:",
+  "options": {
+   "A": "₦17m",
+   "B": "₦34m",
+   "C": "₦6.4m",
+   "D": "₦11m"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Provision = 10% × 20 + 50% × 10 + 100% × 4 = 2 + 5 + 4 = ₦11m. ₦34m is the total of the classified loans, not the provision."
+ },
+ {
+  "id": "FIN315-110",
+  "topic": "10. Credit Management in Financial Institutions",
+  "question": "If those non-performing loans (₦34m in total) are part of total loans of ₦500m, the NPL ratio is:",
+  "options": {
+   "A": "34.0%",
+   "B": "11.0%",
+   "C": "2.2%",
+   "D": "6.8%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NPL ratio = non-performing loans ÷ total loans = 34 ÷ 500 = 6.8%. 2.2% would be the provision (₦11m) ÷ total loans."
+ },
+ {
+  "id": "FIN315-111",
+  "topic": "10. Credit Management in Financial Institutions",
+  "question": "In 2010 Nigeria set up which institution to buy non-performing loans from banks?",
+  "options": {
+   "A": "FITC",
+   "B": "NDIC",
+   "C": "AMCON",
+   "D": "NEXIM"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Asset Management Corporation of Nigeria (AMCON) was set up in 2010 to buy banks' non-performing loans. NDIC insures deposits, FITC is a training centre and NEXIM is the export-import bank."
+ },
+ {
+  "id": "FIN315-112",
+  "topic": "11. Financial Management in Non-Bank Financial Institutions",
+  "question": "Which of the following is a SOURCE of funds for an insurance company?",
+  "options": {
+   "A": "Premiums paid by policyholders",
+   "B": "Commissions paid to agents",
+   "C": "Technical reserves set aside",
+   "D": "Claims paid out to policyholders"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Insurers obtain funds from premiums, investment income and shareholders' capital. Claims and commissions are uses of funds; reserves are amounts set aside to pay future claims."
+ },
+ {
+  "id": "FIN315-113",
+  "topic": "11. Financial Management in Non-Bank Financial Institutions",
+  "question": "A non-life insurer has a loss ratio of 60% and an expense ratio of 35%. Its combined ratio and underwriting result are:",
+  "options": {
+   "A": "160%, an underwriting loss",
+   "B": "95%, an underwriting loss",
+   "C": "95%, an underwriting profit",
+   "D": "25%, an underwriting profit"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Combined ratio = loss ratio + expense ratio = 60% + 35% = 95%. Below 100% means an underwriting profit (here 5% of earned premiums) before investment income."
+ },
+ {
+  "id": "FIN315-114",
+  "topic": "11. Financial Management in Non-Bank Financial Institutions",
+  "question": "Passing part of a large risk to another insurer to protect the insurer's capital is called:",
+  "options": {
+   "A": "Subrogation",
+   "B": "Reserving",
+   "C": "Reinsurance",
+   "D": "Underwriting"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Reinsurance is insurance for insurers: part of a large risk is passed to a reinsurer to protect capital."
+ },
+ {
+  "id": "FIN315-115",
+  "topic": "11. Financial Management in Non-Bank Financial Institutions",
+  "question": "Under the Nigerian Insurance Industry Reform Act 2025, the minimum capital for a non-life insurer is:",
+  "options": {
+   "A": "₦35 billion",
+   "B": "₦15 billion",
+   "C": "₦10 billion",
+   "D": "₦3 billion"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NIIRA 2025 sets minimum capital at ₦10bn for life, ₦15bn for non-life and ₦35bn for reinsurance companies (or higher risk-based capital set by NAICOM)."
+ },
+ {
+  "id": "FIN315-116",
+  "topic": "11. Financial Management in Non-Bank Financial Institutions",
+  "question": "Under the Pension Reform Act 2014, an employee with monthly emoluments of ₦300,000 will have a minimum total monthly contribution of:",
+  "options": {
+   "A": "₦30,000",
+   "B": "₦45,000",
+   "C": "₦24,000",
+   "D": "₦54,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Employer 10% = ₦30,000; employee 8% = ₦24,000; total = ₦54,000 a month into the Retirement Savings Account."
+ },
+ {
+  "id": "FIN315-117",
+  "topic": "11. Financial Management in Non-Bank Financial Institutions",
+  "question": "In the Contributory Pension Scheme, the institution that holds (keeps custody of) the pension fund assets is the:",
+  "options": {
+   "A": "Pension fund administrator (PFA)",
+   "B": "Federal Mortgage Bank of Nigeria",
+   "C": "National Pension Commission",
+   "D": "Pension fund custodian (PFC)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Pension fund custodians hold the assets, while PFAs manage and invest them. This separation protects contributors. PenCom is the regulator."
+ },
+ {
+  "id": "FIN315-118",
+  "topic": "11. Financial Management in Non-Bank Financial Institutions",
+  "question": "Workers contribute to the National Housing Fund, managed by the FMBN, at the rate of:",
+  "options": {
+   "A": "1% of total allowances",
+   "B": "2.5% of monthly basic salary",
+   "C": "10% of each worker's gross annual income",
+   "D": "8% of monthly emoluments"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Workers contribute 2.5% of monthly basic salary to the National Housing Fund, which FMBN manages and lends through primary mortgage banks."
+ },
+ {
+  "id": "FIN315-119",
+  "topic": "11. Financial Management in Non-Bank Financial Institutions",
+  "question": "The key financial management problem of primary mortgage banks is:",
+  "options": {
+   "A": "Lending only for one year at a time",
+   "B": "Funding long-term mortgages with short-term deposits",
+   "C": "Holding too many short-term treasury bills",
+   "D": "Having no exposure to interest-rate changes"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Mortgages run for 10 to 30 years while deposits are short-term. This maturity mismatch creates liquidity and interest-rate risk."
+ },
+ {
+  "id": "FIN315-120",
+  "topic": "11. Financial Management in Non-Bank Financial Institutions",
+  "question": "Which of the following would help a mortgage bank reduce its maturity mismatch?",
+  "options": {
+   "A": "Funding more of its mortgages with 30-day deposits",
+   "B": "Switching all its mortgages to long-term fixed rates",
+   "C": "Reducing its holdings of liquid assets to zero",
+   "D": "Obtaining long-term funds such as NHF loans and mortgage bonds"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Long-term funding (NHF, mortgage bonds, refinancing), adjustable-rate mortgages, securitisation and matching all reduce the mismatch. Funding mortgages with very short deposits worsens it."
+ },
+ {
+  "id": "FIN315-121",
+  "topic": "11. Financial Management in Non-Bank Financial Institutions",
+  "question": "Finance companies (finance houses) in Nigeria:",
+  "options": {
+   "A": "Borrow funds, may not take public deposits and are supervised by the CBN",
+   "B": "Manage retirement savings accounts under PenCom",
+   "C": "Take demand deposits and issue cheques like commercial banks",
+   "D": "Are regulated by NAICOM and sell life assurance policies"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Finance companies raise funds by borrowing, may not accept deposits from the public, lend for consumer credit, hire purchase and leasing, and are supervised by the CBN."
+ },
+ {
+  "id": "FIN315-122",
+  "topic": "11. Financial Management in Non-Bank Financial Institutions",
+  "question": "A lease that transfers most of the risks and rewards of ownership to the lessee for most of the asset's life is called:",
+  "options": {
+   "A": "Operating lease",
+   "B": "Finance lease",
+   "C": "Sale and repurchase",
+   "D": "Hire purchase deposit"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A finance lease transfers most of the risks and rewards of ownership to the lessee. In an operating lease the lessor keeps the risks of ownership and usually provides maintenance."
+ },
+ {
+  "id": "FIN315-123",
+  "topic": "12. Competition in Financial Services and Management Information Systems",
+  "question": "When large companies raise funds by issuing commercial paper bought by pension funds instead of borrowing from banks, this is called:",
+  "options": {
+   "A": "Credit rationing",
+   "B": "Financial repression",
+   "C": "Securitisation of deposits",
+   "D": "Disintermediation"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Disintermediation means borrowers and savers dealing directly through securities markets instead of through banks, which takes away banks' best corporate borrowers."
+ },
+ {
+  "id": "FIN315-124",
+  "topic": "12. Competition in Financial Services and Management Information Systems",
+  "question": "Which of the following is a likely DANGER of excessive competition among banks?",
+  "options": {
+   "A": "Squeezed margins pushing banks into riskier lending",
+   "B": "Wider access to financial services for the poor",
+   "C": "Better service quality and new products",
+   "D": "Lower charges and narrower interest spreads"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "When margins are squeezed, banks may take more risk to keep profits up. Better service, lower charges and wider access are benefits of competition."
+ },
+ {
+  "id": "FIN315-125",
+  "topic": "12. Competition in Financial Services and Management Information Systems",
+  "question": "A bank that aims to be the lowest-cost provider through automation and digital channels is following a strategy of:",
+  "options": {
+   "A": "Relationship banking",
+   "B": "Focus (niche)",
+   "C": "Cost leadership",
+   "D": "Differentiation"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cost leadership means competing by having the lowest costs. Differentiation competes on superior service or unique products; focus serves one segment."
+ },
+ {
+  "id": "FIN315-126",
+  "topic": "12. Competition in Financial Services and Management Information Systems",
+  "question": "A bank that concentrates on serving only small and medium enterprises in one region is following a:",
+  "options": {
+   "A": "Diversification strategy",
+   "B": "Focus (niche) strategy",
+   "C": "Cost leadership strategy",
+   "D": "Disintermediation strategy"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A focus or niche strategy serves one segment well, such as SMEs or high-net-worth clients or a particular region."
+ },
+ {
+  "id": "FIN315-127",
+  "topic": "12. Competition in Financial Services and Management Information Systems",
+  "question": "Information, as distinct from data, is:",
+  "options": {
+   "A": "Data processed into a form useful for decisions",
+   "B": "Raw facts before any processing",
+   "C": "Any record stored on a computer hard disk",
+   "D": "Figures sent by the bank to the CBN only"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Data are raw facts; information is data processed into a useful form for decision-making."
+ },
+ {
+  "id": "FIN315-128",
+  "topic": "12. Competition in Financial Services and Management Information Systems",
+  "question": "The system that records a bank's daily deposits, withdrawals and transfers is called:",
+  "options": {
+   "A": "Executive information system (EIS)",
+   "B": "Transaction processing system (TPS)",
+   "C": "Decision support system (DSS)",
+   "D": "Expert pricing system"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A transaction processing system records daily transactions and is used by operations staff. DSS supports what-if analysis; EIS gives top managers summaries."
+ },
+ {
+  "id": "FIN315-129",
+  "topic": "12. Competition in Financial Services and Management Information Systems",
+  "question": "A system that lets managers run 'what-if' analysis on loan pricing and ALM scenarios is a:",
+  "options": {
+   "A": "Transaction processing system",
+   "B": "Decision support system",
+   "C": "Office automation system",
+   "D": "Core banking ledger"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A decision support system lets managers and analysts test alternatives (what-if analysis) before deciding."
+ },
+ {
+  "id": "FIN315-130",
+  "topic": "12. Competition in Financial Services and Management Information Systems",
+  "question": "Dashboards of key indicators prepared for the managing director and the board come from the:",
+  "options": {
+   "A": "Automated teller system",
+   "B": "Transaction processing system",
+   "C": "Executive information system",
+   "D": "Decision support system"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An executive information system gives top management summaries and dashboards of key indicators."
+ },
+ {
+  "id": "FIN315-131",
+  "topic": "12. Competition in Financial Services and Management Information Systems",
+  "question": "Which of the following is a quality of good management information?",
+  "options": {
+   "A": "Bulkiness",
+   "B": "Timeliness",
+   "C": "Duplication",
+   "D": "Ambiguity"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Good information is accurate, timely, relevant, complete, concise, understandable and cost-effective. Late information leads to wrong decisions."
+ },
+ {
+  "id": "FIN315-132",
+  "topic": "12. Competition in Financial Services and Management Information Systems",
+  "question": "An off-site recovery centre that lets a bank resume operations after its main system fails is part of its:",
+  "options": {
+   "A": "Collective bargaining agreement",
+   "B": "Business continuity / disaster recovery plan",
+   "C": "Marketing mix for digital products",
+   "D": "Transaction processing system"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A business continuity and disaster recovery plan, with back-ups and an off-site recovery centre, allows a bank to resume service after a system failure."
+ },
+ {
+  "id": "FIN315-133",
+  "topic": "12. Competition in Financial Services and Management Information Systems",
+  "question": "Requiring a password plus a one-time code before a staff member can log in is an example of:",
+  "options": {
+   "A": "Encryption of stored data",
+   "B": "A firewall rule",
+   "C": "An audit trail",
+   "D": "Two-factor access control"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Two-factor authentication is an access control: the user must give two separate proofs of identity. Encryption scrambles data; an audit trail records who did what."
+ },
+ {
+  "id": "FIN315-134",
+  "topic": "13. Public Relations, Industrial Relations and Manpower Development in Financial Institutions",
+  "question": "Public relations in a bank is best defined as:",
+  "options": {
+   "A": "Planned effort to build goodwill and understanding with the bank's publics",
+   "B": "Negotiating wages and conditions of service with the trade unions",
+   "C": "Advertising the bank's interest rates on television and radio only",
+   "D": "Training staff to operate the bank's core banking software system"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Public relations is the planned, continuous effort to build and keep goodwill and mutual understanding between an organisation and its publics."
+ },
+ {
+  "id": "FIN315-135",
+  "topic": "13. Public Relations, Industrial Relations and Manpower Development in Financial Institutions",
+  "question": "Public relations is especially important in banking because:",
+  "options": {
+   "A": "Banks do not need customers in order to make profits",
+   "B": "Regulators forbid banks from advertising any of their services",
+   "C": "Banking rests on confidence, and rumours can start a run",
+   "D": "Banks have no real competitors in the Nigerian market"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Banks hold other people's money and depend on trust; a rumour can trigger a run. Strong competition also makes image important."
+ },
+ {
+  "id": "FIN315-136",
+  "topic": "13. Public Relations, Industrial Relations and Manpower Development in Financial Institutions",
+  "question": "Which of the following is a common public relations problem in Nigerian banking?",
+  "options": {
+   "A": "Failed electronic transactions with slow reversals",
+   "B": "Too few regulatory bodies supervising banks",
+   "C": "Excessively low interest rates on loans",
+   "D": "Shortage of bank branches in Lagos"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Failed ATM, transfer and POS transactions with slow reversals, poor service, hidden charges and fraud damage the image of banks."
+ },
+ {
+  "id": "FIN315-137",
+  "topic": "13. Public Relations, Industrial Relations and Manpower Development in Financial Institutions",
+  "question": "Which of the following is a recommended solution to public relations problems in banks?",
+  "options": {
+   "A": "Ignoring all of the complaints that are made on social media",
+   "B": "Increasing hidden charges to raise more fee income",
+   "C": "Making PR a junior clerical function in the branches",
+   "D": "Transparent pricing and an efficient complaints system"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Solutions include making PR a top-management function, staff training, transparent charges, efficient complaints handling, reliable systems, CSR and crisis plans."
+ },
+ {
+  "id": "FIN315-138",
+  "topic": "13. Public Relations, Industrial Relations and Manpower Development in Financial Institutions",
+  "question": "Industrial relations refers to the relationship between:",
+  "options": {
+   "A": "A bank and its correspondent banks abroad",
+   "B": "Employers, employees (and their unions) and government",
+   "C": "Shareholders and the external auditors",
+   "D": "The CBN and the Federal Ministry of Finance"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Industrial relations covers the relationship among employers, employees and their unions, and government, including terms of employment and dispute settlement."
+ },
+ {
+  "id": "FIN315-139",
+  "topic": "13. Public Relations, Industrial Relations and Manpower Development in Financial Institutions",
+  "question": "The trade union for senior staff in Nigerian banks, insurance and financial institutions is:",
+  "options": {
+   "A": "ASSBIFI",
+   "B": "NUBIFIE",
+   "C": "CIBN",
+   "D": "FITC"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Association of Senior Staff of Banks, Insurance and Financial Institutions (ASSBIFI) represents senior staff. NUBIFIE represents junior staff; CIBN is a professional body; FITC is a training centre."
+ },
+ {
+  "id": "FIN315-140",
+  "topic": "13. Public Relations, Industrial Relations and Manpower Development in Financial Institutions",
+  "question": "Negotiation between employers and unions on wages and conditions of service is called:",
+  "options": {
+   "A": "Collective bargaining",
+   "B": "Job rotation",
+   "C": "Manpower planning",
+   "D": "Performance appraisal"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Collective bargaining is negotiation between employers and unions that leads to a collective agreement on wages and conditions."
+ },
+ {
+  "id": "FIN315-141",
+  "topic": "13. Public Relations, Industrial Relations and Manpower Development in Financial Institutions",
+  "question": "In Nigeria, the court with jurisdiction over labour and employment disputes is the:",
+  "options": {
+   "A": "Customary Court of Appeal",
+   "B": "Investments and Securities Tribunal",
+   "C": "National Industrial Court",
+   "D": "Federal High Court only"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Trade disputes move from negotiation to mediation and conciliation, arbitration (Industrial Arbitration Panel) and then the National Industrial Court."
+ },
+ {
+  "id": "FIN315-142",
+  "topic": "13. Public Relations, Industrial Relations and Manpower Development in Financial Institutions",
+  "question": "Improving skills for a staff member's present job is called training, while preparing staff for future roles is:",
+  "options": {
+   "A": "Collective bargaining",
+   "B": "Recruitment",
+   "C": "Development",
+   "D": "Casualisation"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Training improves skills for the present job; development prepares staff for future roles and growth."
+ },
+ {
+  "id": "FIN315-143",
+  "topic": "13. Public Relations, Industrial Relations and Manpower Development in Financial Institutions",
+  "question": "Job rotation, coaching and understudy are examples of:",
+  "options": {
+   "A": "Off-the-job training methods",
+   "B": "Public relations tools",
+   "C": "On-the-job training methods",
+   "D": "Collective bargaining tools"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Job rotation, coaching, understudy and apprenticeship take place on the job. Seminars, workshops and in-house schools are off-the-job methods."
+ },
+ {
+  "id": "FIN315-144",
+  "topic": "13. Public Relations, Industrial Relations and Manpower Development in Financial Institutions",
+  "question": "The professional body that certifies bankers in Nigeria is the:",
+  "options": {
+   "A": "Chartered Institute of Bankers of Nigeria (CIBN)",
+   "B": "Chartered Insurance Institute of Nigeria (CIIN)",
+   "C": "National Industrial Court (NIC)",
+   "D": "Financial Institutions Training Centre (FITC)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "CIBN is the professional body for bankers. CIIN is for insurance professionals, and FITC is an industry training institution."
+ }
+]

@@ -255,8 +255,9 @@ function publishedWithLater(after, laterBanks, laterGuides) {
       kinds: Object.fromEntries(FAMILIES.map(family => [family, []])) }))
   const registry = [...after.registry, ...created.map(({ contentKey, slug, courseId }) => ({ contentKey, slug, courseId }))]
   // A note relinked more than once publishes its last relink's revision.
+  // A v2 relink (official-banks.cjs planRevisionV2) gives each note its own revision, the one after its base.
   const relinked = new Map(laterBanks.flatMap(plan => (plan.relink?.notes ?? [])
-    .map(note => [note.itemId, { ...note, revision: (plan.relink.from ?? 1) + 1 }])))
+    .map(note => [note.itemId, { ...note, revision: note.revision ?? (plan.relink.from ?? 1) + 1 }])))
   const courses = [...after.courses, ...created].map(course => {
     const bank = laterBanks.filter(plan => plan.courseId === course.courseId).at(-1)
     const items = guide.items.filter(item => item.courseId === course.courseId)
@@ -292,6 +293,20 @@ function laterRolledBackForTest(laterBanks) {
   const list = names.length === 1 ? names[0] : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`
   return `select is(array[${rolled.map(plan => `private.${plan.functionName}('rollback')`).join(', ')}],\n  array_fill('rolled-back'::text, array[${
     rolled.length}]), 'the ${list} rolled back for this test');`
+}
+
+/** For a test of an earlier layer: the v2 bank revisions of 29 Nov 2026 (the merged banks, the copies following them and
+ *  BUA305's, official-banks.cjs planRevisionV2 and planCopyRevision), latest first, rolled back first inside the test's own
+ *  transaction, so each bank, each copy and every guide note they moved stands as the earlier layers left it. */
+function revisionsRolledBackForTest(laterBanks) {
+  const rolled = laterBanks.filter(plan => plan.v2).sort((left, right) => left.migration < right.migration ? 1 : -1)
+  if (!rolled.length) return null
+  const calls = rolled.map(plan => `private.${plan.functionName}('rollback')`)
+  const lines = []
+  for (let index = 0; index < calls.length; index += 3) lines.push(calls.slice(index, index + 3).join(', '))
+  const span = `${rolled.at(-1).migration.slice(0, 14)}-${rolled[0].migration.slice(0, 14)}`
+  return `select is(array[${lines.join(',\n    ')}],\n  array_fill('rolled-back'::text, array[${rolled.length}]), 'the ${
+    rolled.length} bank revisions of 29 Nov 2026 (${span}) rolled back for this test');`
 }
 
 /** For a test of an earlier layer: this rule rolled back first, inside the test's own transaction. */
@@ -990,6 +1005,7 @@ function ownerRuleOutputs(plan, after, overviewFunctions, seedActor, rollbacks =
 }
 
 module.exports = { NOTES_RETIRED, OVERVIEWS, OWNER_RULE_ACTOR, OWNER_RULE_MIGRATION, PRACTICE_RETIRED, RETIRED, ROLLED_BACK_FOR_TEST, RULE,
+  revisionsRolledBackForTest,
   copiesRolledBackForTest, documentChunks, groupDigest, guideOverview, jsonbMd5, jsonbText, keySummary, laterRolledBackForTest,
   ownerRuleOutputs, ownerRulePlan, pendingAfterRollback, publishedAfter, publishedBefore, publishedStudyModule, publishedWithCopies,
   publishedWithLater, ruleDocument, ruleMigrationSql, ruleTestSql, studyGuideStateSql }

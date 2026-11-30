@@ -1,0 +1,1764 @@
+Course,Question ID,From,Reason
+SOC101,SOC-0206,site bank,removed: duplicate of SOC-0033
+SOC101,S101N1-004,site bank,"ambiguous: the guide lists six features of science (incl. theoretical/cumulative), so ""Five"" vs ""Six"" is not defensible"
+SOC101,S101N1-016,site bank,"not answerable from the guide (a fixed count of ""uses of sociology"" is not taught)"
+SOC101,S101N1-091,site bank,"contradicts guide: the guide compares sociology with eight disciplines, not five"
+SOC101,S101N1-092,site bank,"ambiguous: the guide also compares sociology with geography, which is a distractor here"
+SOC101,SOC-0211,site bank,removed: duplicate of SOC-0031
+SOC101,SOC-0299,site bank,removed: duplicate of SOC-0040
+SOC101,S101N2-097,site bank,doubtful premise: linking the rise of women's studies to the UN Commission on the Status of Women is not standard and not in the guide
+SOC101,S101N2-100,site bank,removed: duplicate of S101N1-061
+SOC101,S101N2-102,site bank,removed: duplicate of S101N1-063
+SOC101,S101N2-133,site bank,removed: duplicate of S101N1-053
+SOC101,S101N3-047,site bank,removed: duplicate of S101N2-072
+SOC101,S101N3-050,site bank,removed: duplicate of S101N2-078
+SOC101,S101N3-059,site bank,"contradicts guide: the guide classes ECOWAS free movement as political globalization, not ""geographical"""
+SOC101,S101N3-062,site bank,"doubtful: the item's fixed list of five types does not match the guide, and military globalization is a recognised dimension (Held et al.)"
+SOC101,S101N3-067,site bank,"not answerable from the guide; obscure attribution (Sklair ""manifestations of globalization"") could not be confirmed"
+SOC101,S101N3-079,site bank,contradicts guide (six types of inequality incl. global) and the diversity distractor overlaps (ethnic and gender inequality)
+SOC101,S101N3-105,site bank,"ambiguous: the guide also lists age and disability as types of diversity, and gender/disability/racial appear in a distractor"
+SOC101,S101N4-007,site bank,"count-based item not answerable from the guide (""four types"" of social relationship is a slide list)"
+SOC101,S101N4-025,site bank,"ambiguous: NYSC is compulsory national service, so ""volunteering"" vs ""joining groups"" is not clear-cut; item rests on a slide example"
+SOC101,SOC101-001,Nov CampusIntell set,removed: duplicate of site item SOC-0099 (our item dropped)
+SOC101,SOC101-004,Nov CampusIntell set,removed: duplicate of site item S101N1-046 (our item dropped)
+SOC101,SOC101-005,Nov CampusIntell set,removed: duplicate of site item SOC-0033 (our item dropped)
+SOC101,SOC101-006,Nov CampusIntell set,removed: duplicate of site item S101N1-030 (our item dropped)
+SOC101,SOC101-008,Nov CampusIntell set,removed: duplicate of site item SOC-0035 (our item dropped)
+SOC101,SOC101-009,Nov CampusIntell set,removed: duplicate of site item S101N1-053 (our item dropped)
+SOC101,SOC101-010,Nov CampusIntell set,removed: duplicate of site item SOC-0011 (our item dropped)
+SOC101,SOC101-011,Nov CampusIntell set,removed: duplicate of site item S101N3-038 (our item dropped)
+SOC101,SOC101-012,Nov CampusIntell set,removed: duplicate of site item S101N1-065 (our item dropped)
+SOC101,SOC101-013,Nov CampusIntell set,removed: duplicate of site item SOC-0246 (our item dropped)
+SOC101,SOC101-014,Nov CampusIntell set,removed: duplicate of site item SOC-0036 (our item dropped)
+SOC101,SOC101-015,Nov CampusIntell set,removed: duplicate of site item SOC-0034 (our item dropped)
+SOC101,SOC101-017,Nov CampusIntell set,removed: duplicate of site item SOC-0030 (our item dropped)
+SOC101,SOC101-019,Nov CampusIntell set,removed: duplicate of site item SOC-0040 (our item dropped)
+SOC101,SOC101-020,Nov CampusIntell set,removed: duplicate of site item SOC-0031 (our item dropped)
+SOC101,SOC101-021,Nov CampusIntell set,removed: duplicate of site item S101N2-007 (our item dropped)
+SOC101,SOC101-022,Nov CampusIntell set,removed: duplicate of site item SOC-0292 (our item dropped)
+SOC101,SOC101-023,Nov CampusIntell set,removed: duplicate of site item S101N2-023 (our item dropped)
+SOC101,SOC101-025,Nov CampusIntell set,removed: duplicate of site item S101N2-034 (our item dropped)
+SOC101,SOC101-026,Nov CampusIntell set,removed: duplicate of site item S101N2-049 (our item dropped)
+SOC101,SOC101-027,Nov CampusIntell set,removed: duplicate of site item SOC-0086 (our item dropped)
+SOC101,SOC101-028,Nov CampusIntell set,removed: duplicate of site item S101N2-080 (our item dropped)
+SOC101,SOC101-029,Nov CampusIntell set,removed: duplicate of site item SOC-0051 (our item dropped)
+SOC101,SOC101-030,Nov CampusIntell set,removed: duplicate of site item SOC-0052 (our item dropped)
+SOC101,SOC101-031,Nov CampusIntell set,removed: duplicate of site item SOC-0010 (our item dropped)
+SOC101,SOC101-032,Nov CampusIntell set,removed: duplicate of site item SOC-0023 (our item dropped)
+SOC101,SOC101-033,Nov CampusIntell set,removed: duplicate of site item SOC-0024 (our item dropped)
+SOC101,SOC101-034,Nov CampusIntell set,removed: duplicate of site item SOC-0019 (our item dropped)
+SOC101,SOC101-035,Nov CampusIntell set,removed: duplicate of site item SOC-0020 (our item dropped)
+SOC101,SOC101-037,Nov CampusIntell set,removed: duplicate of site item SOC-0090 (our item dropped)
+SOC101,SOC101-038,Nov CampusIntell set,removed: duplicate of site item SOC-0014 (our item dropped)
+SOC101,SOC101-039,Nov CampusIntell set,removed: duplicate of site item S101N1-062 (our item dropped)
+SOC101,SOC101-041,Nov CampusIntell set,removed: duplicate of site item SOC-0028 (our item dropped)
+SOC101,SOC101-042,Nov CampusIntell set,removed: duplicate of site item SOC-0264 (our item dropped)
+SOC101,SOC101-047,Nov CampusIntell set,removed: duplicate of site item SOC-0081 (our item dropped)
+SOC101,SOC101-052,Nov CampusIntell set,removed: duplicate of site item S101N3-003 (our item dropped)
+SOC101,SOC101-055,Nov CampusIntell set,removed: duplicate of site item S101N3-016 (our item dropped)
+SOC101,SOC101-059,Nov CampusIntell set,removed: duplicate of site item S101N3-024 (our item dropped)
+SOC101,SOC101-061,Nov CampusIntell set,removed: duplicate of site item SOC-0083 (our item dropped)
+SOC101,SOC101-063,Nov CampusIntell set,removed: duplicate of site item SOC-0084 (our item dropped)
+SOC101,SOC101-064,Nov CampusIntell set,removed: duplicate of site item SOC-0007 (our item dropped)
+SOC101,SOC101-065,Nov CampusIntell set,removed: duplicate of site item S101N2-078 (our item dropped)
+SOC101,SOC101-067,Nov CampusIntell set,removed: duplicate of site item SOC-0196 (our item dropped)
+SOC101,SOC101-069,Nov CampusIntell set,removed: duplicate of site item S101N2-060 (our item dropped)
+SOC101,SOC101-073,Nov CampusIntell set,removed: duplicate of site item SOC-0278 (our item dropped)
+SOC101,SOC101-075,Nov CampusIntell set,removed: duplicate of site item SOC-0056 (our item dropped)
+SOC101,SOC101-078,Nov CampusIntell set,removed: duplicate of site item SOC-0059 (our item dropped)
+SOC101,SOC101-079,Nov CampusIntell set,removed: duplicate of site item SOC-0057 (our item dropped)
+SOC101,SOC101-080,Nov CampusIntell set,removed: duplicate of site item SOC-0058 (our item dropped)
+SOC101,SOC101-081,Nov CampusIntell set,removed: duplicate of site item SOC-0062 (our item dropped)
+SOC101,SOC101-082,Nov CampusIntell set,removed: duplicate of site item SOC-0061 (our item dropped)
+SOC101,SOC101-083,Nov CampusIntell set,removed: duplicate of site item SOC-0064 (our item dropped)
+SOC101,SOC101-084,Nov CampusIntell set,removed: duplicate of site item SOC-0072 (our item dropped)
+SOC101,SOC101-085,Nov CampusIntell set,removed: duplicate of site item S101N3-090 (our item dropped)
+SOC101,SOC101-086,Nov CampusIntell set,removed: duplicate of site item S101N3-099 (our item dropped)
+ACC-CM201,ACC201-001,Nov CampusIntell set,removed: duplicate of site item A201-0033 (our item dropped)
+ACC-CM201,ACC201-002,Nov CampusIntell set,removed: duplicate of site item A201-0034 (our item dropped)
+ACC-CM201,ACC201-003,Nov CampusIntell set,removed: duplicate of site item A201-0035 (our item dropped)
+ACC-CM201,ACC201-004,Nov CampusIntell set,removed: duplicate of site item A201-0036 (our item dropped)
+ACC-CM201,ACC201-005,Nov CampusIntell set,removed: duplicate of site item A201-0037 (our item dropped)
+ACC-CM201,ACC201-006,Nov CampusIntell set,removed: duplicate of site item A201-0038 (our item dropped)
+ACC-CM201,ACC201-007,Nov CampusIntell set,removed: duplicate of site item A201-0016 (our item dropped)
+ACC-CM201,ACC201-008,Nov CampusIntell set,removed: duplicate of site item A201-0039 (our item dropped)
+ACC-CM201,ACC201-009,Nov CampusIntell set,removed: duplicate of site item A201-0040 (our item dropped)
+ACC-CM201,ACC201-010,Nov CampusIntell set,removed: duplicate of site item A201-0041 (our item dropped)
+ACC-CM201,ACC201-011,Nov CampusIntell set,removed: duplicate of site item A201-0042 (our item dropped)
+ACC-CM201,ACC201-013,Nov CampusIntell set,removed: duplicate of site item I1-017 (our item dropped)
+ACC-CM201,ACC201-014,Nov CampusIntell set,removed: duplicate of site item A201-0001 (our item dropped)
+ACC-CM201,ACC201-015,Nov CampusIntell set,removed: duplicate of site item A201-0010 (our item dropped)
+ACC-CM201,ACC201-016,Nov CampusIntell set,removed: duplicate of site item A201-0002 (our item dropped)
+ACC-CM201,ACC201-017,Nov CampusIntell set,removed: duplicate of site item A201-0003 (our item dropped)
+ACC-CM201,ACC201-018,Nov CampusIntell set,removed: duplicate of site item A201-0004 (our item dropped)
+ACC-CM201,ACC201-019,Nov CampusIntell set,removed: duplicate of site item A201-0014 (our item dropped)
+ACC-CM201,ACC201-020,Nov CampusIntell set,removed: duplicate of site item R15-011 (our item dropped)
+ACC-CM201,ACC201-021,Nov CampusIntell set,removed: duplicate of site item R15-032 (our item dropped)
+ACC-CM201,ACC201-022,Nov CampusIntell set,removed: duplicate of site item A201-0005 (our item dropped)
+ACC-CM201,ACC201-027,Nov CampusIntell set,removed: duplicate of site item I1-020 (our item dropped)
+ACC-CM201,ACC201-029,Nov CampusIntell set,removed: duplicate of site item I1-039 (our item dropped)
+ACC-CM201,ACC201-031,Nov CampusIntell set,removed: duplicate of site item A201-0053 (our item dropped)
+ACC-CM201,ACC201-032,Nov CampusIntell set,removed: duplicate of site item I2-006 (our item dropped)
+ACC-CM201,ACC201-033,Nov CampusIntell set,removed: duplicate of site item I2-007 (our item dropped)
+ACC-CM201,ACC201-034,Nov CampusIntell set,removed: duplicate of site item A201-0021 (our item dropped)
+ACC-CM201,ACC201-035,Nov CampusIntell set,removed: duplicate of site item A201-0055 (our item dropped)
+ACC-CM201,ACC201-037,Nov CampusIntell set,removed: duplicate of site item A201-0022 (our item dropped)
+ACC-CM201,ACC201-038,Nov CampusIntell set,removed: duplicate of site item A201-0029 (our item dropped)
+ACC-CM201,ACC201-039,Nov CampusIntell set,removed: duplicate of site item A201-0029 (our item dropped)
+ACC-CM201,ACC201-040,Nov CampusIntell set,removed: duplicate of site item A201-0019 (our item dropped)
+ACC-CM201,ACC201-041,Nov CampusIntell set,removed: duplicate of site item A201-0044 (our item dropped)
+ACC-CM201,ACC201-042,Nov CampusIntell set,removed: duplicate of site item A201-0032 (our item dropped)
+ACC-CM201,ACC201-043,Nov CampusIntell set,removed: duplicate of site item A201-0015 (our item dropped)
+ACC-CM201,ACC201-044,Nov CampusIntell set,removed: duplicate of site item A201-0048 (our item dropped)
+ACC-CM201,ACC201-045,Nov CampusIntell set,removed: duplicate of site item A201-0052 (our item dropped)
+ACC-CM201,ACC201-046,Nov CampusIntell set,removed: duplicate of site item I8-029 (our item dropped)
+ACC-CM201,ACC201-047,Nov CampusIntell set,removed: duplicate of site item I8-031 (our item dropped)
+ACC-CM201,ACC201-048,Nov CampusIntell set,removed: duplicate of site item A201-0017 (our item dropped)
+ACC-CM201,ACC201-049,Nov CampusIntell set,removed: duplicate of site item A201-0050 (our item dropped)
+ACC-CM201,ACC201-050,Nov CampusIntell set,removed: duplicate of site item A201-0051 (our item dropped)
+ACC-CM201,ACC201-051,Nov CampusIntell set,removed: duplicate of site item I16-002 (our item dropped)
+ACC-CM201,ACC201-054,Nov CampusIntell set,removed: duplicate of site item I16-005 (our item dropped)
+ACC-CM201,ACC201-058,Nov CampusIntell set,removed: duplicate of site item A201-0025 (our item dropped)
+ACC-CM201,ACC201-061,Nov CampusIntell set,removed: duplicate of site item A201-0026 (our item dropped)
+ACC-CM201,ACC201-062,Nov CampusIntell set,removed: duplicate of site item I16-030 (our item dropped)
+ACC-CM201,ACC201-063,Nov CampusIntell set,removed: duplicate of site item A201-0006 (our item dropped)
+ACC-CM201,ACC201-064,Nov CampusIntell set,removed: duplicate of site item A201-0013 (our item dropped)
+ACC-CM201,ACC201-065,Nov CampusIntell set,removed: duplicate of site item A201-0007 (our item dropped)
+ACC-CM201,ACC201-066,Nov CampusIntell set,removed: duplicate of site item A201-0012 (our item dropped)
+ACC-CM201,ACC201-067,Nov CampusIntell set,removed: duplicate of site item A201-0011 (our item dropped)
+ACC-CM201,ACC201-068,Nov CampusIntell set,removed: duplicate of site item A201-0080 (our item dropped)
+ACC-CM201,ACC201-069,Nov CampusIntell set,removed: duplicate of site item A201-0080-b (our item dropped)
+ACC-CM201,ACC201-071,Nov CampusIntell set,removed: duplicate of site item A201-0020 (our item dropped)
+ACC-CM201,ACC201-072,Nov CampusIntell set,removed: duplicate of site item A201-0023 (our item dropped)
+ACC-CM201,ACC201-073,Nov CampusIntell set,removed: duplicate of site item I23-002 (our item dropped)
+ACC-CM201,ACC201-074,Nov CampusIntell set,removed: duplicate of site item A201-0024 (our item dropped)
+ACC-CM201,ACC201-075,Nov CampusIntell set,removed: duplicate of site item I23-026 (our item dropped)
+ACC-CM201,ACC201-076,Nov CampusIntell set,removed: duplicate of site item A201-0059 (our item dropped)
+ACC-CM201,ACC201-077,Nov CampusIntell set,removed: duplicate of site item A201-0031 (our item dropped)
+ACC-CM201,ACC201-078,Nov CampusIntell set,removed: duplicate of site item A201-0031-b (our item dropped)
+ACC101,ACC-0213,site bank,removed: duplicate of A101N1-019
+ACC101,A101N1-075,site bank,"doubtful: the 1989 IASB Framework did not list ""completeness"" as one of six qualitative characteristics (it is a part of reliability)"
+ACC101,ACC-0222,site bank,removed: duplicate of ACC-0182
+ACC101,ACC-0216,site bank,removed: duplicate of ACC-0026
+ACC101,ACC-0007,site bank,removed: duplicate of A101N3-058
+ACC101,ACC-0003,site bank,removed: duplicate of A101N2-019
+ACC101,ACC-0158,site bank,removed: duplicate of ACC-0011
+ACC101,ACC-0167,site bank,removed: duplicate of A101N2-019
+ACC101,ACC-0318,site bank,removed: duplicate of ACC-0233
+ACC101,ACC-0016,site bank,removed: duplicate of A101N2-079
+ACC101,ACC-0025,site bank,removed: duplicate of A101N2-110
+ACC101,ACC-0008,site bank,removed: duplicate of A101N3-003
+ACC101,ACC-0248,site bank,removed: duplicate of ACC-0148
+ACC101,A101N3-048,site bank,removed: duplicate of A101N1-106
+ACC101,A101N3-052,site bank,removed: duplicate of A101N2-019
+ACC101,A101N3-073,site bank,removed: duplicate of A101N3-057
+ACC101,ACC101-001,Nov CampusIntell set,removed: duplicate of site item A101N1-019 (our item dropped)
+ACC101,ACC101-002,Nov CampusIntell set,removed: duplicate of site item A101N1-020 (our item dropped)
+ACC101,ACC101-003,Nov CampusIntell set,removed: duplicate of site item A101N1-018 (our item dropped)
+ACC101,ACC101-005,Nov CampusIntell set,removed: duplicate of site item ACC-0040 (our item dropped)
+ACC101,ACC101-007,Nov CampusIntell set,removed: duplicate of site item ACC-0238 (our item dropped)
+ACC101,ACC101-010,Nov CampusIntell set,removed: duplicate of site item ACC-0004 (our item dropped)
+ACC101,ACC101-011,Nov CampusIntell set,removed: duplicate of site item A101N1-106 (our item dropped)
+ACC101,ACC101-012,Nov CampusIntell set,removed: duplicate of site item A101N2-004 (our item dropped)
+ACC101,ACC101-013,Nov CampusIntell set,removed: duplicate of site item A101N2-007 (our item dropped)
+ACC101,ACC101-014,Nov CampusIntell set,removed: duplicate of site item A101N2-011 (our item dropped)
+ACC101,ACC101-015,Nov CampusIntell set,removed: duplicate of site item A101N1-068 (our item dropped)
+ACC101,ACC101-017,Nov CampusIntell set,removed: duplicate of site item A101N1-023 (our item dropped)
+ACC101,ACC101-019,Nov CampusIntell set,removed: duplicate of site item ACC-0175 (our item dropped)
+ACC101,ACC101-021,Nov CampusIntell set,removed: duplicate of site item ACC-0157 (our item dropped)
+ACC101,ACC101-022,Nov CampusIntell set,removed: duplicate of site item ACC-0197 (our item dropped)
+ACC101,ACC101-024,Nov CampusIntell set,removed: duplicate of site item ACC-0171 (our item dropped)
+ACC101,ACC101-025,Nov CampusIntell set,removed: duplicate of site item A101N2-032 (our item dropped)
+ACC101,ACC101-026,Nov CampusIntell set,removed: duplicate of site item ACC-0186 (our item dropped)
+ACC101,ACC101-033,Nov CampusIntell set,removed: duplicate of site item ACC-0006 (our item dropped)
+ACC101,ACC101-037,Nov CampusIntell set,removed: duplicate of site item A101N2-103 (our item dropped)
+ACC101,ACC101-038,Nov CampusIntell set,removed: duplicate of site item A101N2-101 (our item dropped)
+ACC101,ACC101-040,Nov CampusIntell set,removed: duplicate of site item ACC-0256 (our item dropped)
+ACC101,ACC101-042,Nov CampusIntell set,removed: duplicate of site item ACC-0034 (our item dropped)
+ACC101,ACC101-045,Nov CampusIntell set,removed: duplicate of site item A101N3-001 (our item dropped)
+ACC101,ACC101-049,Nov CampusIntell set,removed: duplicate of site item A101N3-024 (our item dropped)
+ACC101,ACC101-052,Nov CampusIntell set,removed: duplicate of site item A101N3-056 (our item dropped)
+ACC101,ACC101-054,Nov CampusIntell set,removed: duplicate of site item A101N3-079 (our item dropped)
+ACC101,ACC101-062,Nov CampusIntell set,removed: duplicate of site item A101N3-119 (our item dropped)
+ACC101,ACC101-063,Nov CampusIntell set,removed: duplicate of site item A101N3-118 (our item dropped)
+ACC101,ACC101-064,Nov CampusIntell set,removed: duplicate of site item A101N3-120 (our item dropped)
+ACC101,ACC101-070,Nov CampusIntell set,removed: duplicate of site item A101N4-003 (our item dropped)
+ACC101,ACC101-071,Nov CampusIntell set,removed: duplicate of site item A101N4-001 (our item dropped)
+ACS101,ACS101-001,Nov CampusIntell set,our item dropped: duplicate of site item NAT-001
+ACS101,ACS101-002,Nov CampusIntell set,our item dropped: duplicate of site item NAT-004
+ACS101,ACS101-006,Nov CampusIntell set,our item dropped: duplicate of site item HIS-004
+ACS101,ACS101-007,Nov CampusIntell set,our item dropped: duplicate of site item HIS-013
+ACS101,ACS101-009,Nov CampusIntell set,our item dropped: duplicate of site item HIS-017
+ACS101,ACS101-010,Nov CampusIntell set,our item dropped: duplicate of site item HIS-024
+ACS101,ACS101-011,Nov CampusIntell set,our item dropped: duplicate of site item HIS-027
+ACS101,ACS101-012,Nov CampusIntell set,our item dropped: duplicate of site item HIS-040
+ACS101,ACS101-014,Nov CampusIntell set,our item dropped: duplicate of site item PQ-088
+ACS101,ACS101-020,Nov CampusIntell set,our item dropped: duplicate of site item LIF-041
+ACS101,ACS101-021,Nov CampusIntell set,our item dropped: duplicate of site item LIF-019
+ACS101,ACS101-022,Nov CampusIntell set,our item dropped: duplicate of site item LIF-008
+ACS101,ACS101-025,Nov CampusIntell set,our item dropped: duplicate of site item NAT-073
+ACS101,ACS101-026,Nov CampusIntell set,our item dropped: duplicate of site item NAT-051
+ACS101,ACS101-033,Nov CampusIntell set,our item dropped: duplicate of site item PQ-108
+ACS101,ACS101-038,Nov CampusIntell set,our item dropped: duplicate of site item PQ-083
+ACS101,ACS101-043,Nov CampusIntell set,our item dropped: duplicate of site item PAV-057
+ACS101,ACS101-045,Nov CampusIntell set,our item dropped: duplicate of site item ANN-001
+ACS101,ACS101-046,Nov CampusIntell set,our item dropped: duplicate of site item PQ-084
+ACS101,ACS101-047,Nov CampusIntell set,our item dropped: duplicate of site item ANN-012
+ACS101,ACS101-055,Nov CampusIntell set,our item dropped: duplicate of site item PQ-067
+AMS103,AMS103-0450,site bank,duplicate of AMS103-0270
+AMS103,AMS103-0550,site bank,duplicate of AMS103-0203
+AMS103,AMS103-1158,site bank,key conflicts with the guide: a calculator also has control circuits; what sets a computer apart is a stored program in main memory under an operating system
+AMS103,AMS103-0362,site bank,duplicate of AMS103-0245
+AMS103,AMS103-0395,site bank,duplicate of AMS103-0147
+AMS103,AMS103-0506,site bank,duplicate of AMS103-0086
+AMS103,AMS103-0687,site bank,duplicate of AMS103-0485
+AMS103,AMS103-0702,site bank,duplicate of AMS103-0095
+AMS103,AMS103-0703,site bank,duplicate of AMS103-0245
+AMS103,AMS103-0705,site bank,duplicate of AMS103-0078
+AMS103,AMS103-0708,site bank,duplicate of AMS103-0086
+AMS103,AMS103-0840,site bank,duplicate of AMS103-0086
+AMS103,AMS103-0920,site bank,duplicate of AMS103-0682
+AMS103,AMS103-0997,site bank,duplicate of AMS103-0483
+AMS103,AMS103-1038,site bank,duplicate of AMS103-0226
+AMS103,AMS103-1044,site bank,duplicate of AMS103-0095
+AMS103,AMS103-1053,site bank,duplicate of AMS103-0086
+AMS103,AMS103-1065,site bank,duplicate of AMS103-0141
+AMS103,AMS103-1150,site bank,duplicate of AMS103-0574
+AMS103,AMS103-1157,site bank,duplicate of AMS103-0663
+AMS103,AMS103-1241,site bank,duplicate of AMS103-0095
+AMS103,AMS103-1443,site bank,duplicate of AMS103-0078
+AMS103,AMS103-1464,site bank,duplicate of AMS103-0226
+AMS103,AMS103-1476,site bank,duplicate of AMS103-0086
+AMS103,AMS103-1519,site bank,duplicate of AMS103-0005
+AMS103,AMS103-0189,site bank,duplicate of AMS103-0081
+AMS103,AMS103-0504,site bank,"conflicts with the guide, which counts main memory as one of the three parts of the CPU in the block diagram (so more than one answer is arguable)"
+AMS103,AMS103-0674,site bank,duplicate of AMS103-0081
+AMS103,AMS103-0681,site bank,duplicate of AMS103-0240
+AMS103,AMS103-0714,site bank,duplicate of AMS103-0377
+AMS103,AMS103-0715,site bank,duplicate of AMS103-0045
+AMS103,AMS103-0716,site bank,duplicate of AMS103-0063
+AMS103,AMS103-1087,site bank,duplicate of AMS103-0864
+AMS103,AMS103-1088,site bank,duplicate of AMS103-0865
+AMS103,AMS103-1102,site bank,duplicate of AMS103-1066
+AMS103,AMS103-1106,site bank,duplicate of AMS103-0645
+AMS103,AMS103-1209,site bank,duplicate of AMS103-1174
+AMS103,AMS103-1428,site bank,duplicate of AMS103-1036
+AMS103,AMS103-1510,site bank,"no option matches the guide: the CPU in the block diagram is control unit, ALU and main memory"
+AMS103,AMS103-0538,site bank,duplicate of AMS103-0038
+AMS103,AMS103-0639,site bank,duplicate of AMS103-0288
+AMS103,AMS103-0675,site bank,duplicate of AMS103-0038
+AMS103,AMS103-1124,site bank,duplicate of AMS103-1031
+AMS103,AMS103-0515,site bank,duplicate of AMS103-0273
+AMS103,AMS103-0651,site bank,duplicate of AMS103-0216
+AMS103,AMS103-0667,site bank,duplicate of AMS103-0009
+AMS103,AMS103-0677,site bank,duplicate of AMS103-0273
+AMS103,AMS103-0743,site bank,duplicate of AMS103-0070
+AMS103,AMS103-0818,site bank,duplicate of AMS103-0664
+AMS103,AMS103-0819,site bank,duplicate of AMS103-0033
+AMS103,AMS103-1049,site bank,duplicate of AMS103-0822
+AMS103,AMS103-1122,site bank,duplicate of AMS103-1030
+AMS103,AMS103-1131,site bank,duplicate of AMS103-0673
+AMS103,AMS103-1132,site bank,duplicate of AMS103-0009
+AMS103,AMS103-1133,site bank,duplicate of AMS103-0820
+AMS103,AMS103-1134,site bank,duplicate of AMS103-0821
+AMS103,AMS103-1235,site bank,duplicate of AMS103-1057
+AMS103,AMS103-1423,site bank,duplicate of AMS103-0009
+AMS103,AMS103-1458,site bank,duplicate of AMS103-0070
+AMS103,AMS103-1508,site bank,duplicate of AMS103-0673
+AMS103,AMS103-0577,site bank,duplicate of AMS103-0481
+AMS103,AMS103-0929,site bank,duplicate of AMS103-0341
+AMS103,AMS103-1117,site bank,duplicate of AMS103-0341
+AMS103,AMS103-1119,site bank,duplicate of AMS103-0978
+AMS103,AMS103-1126,site bank,duplicate of AMS103-0246
+AMS103,AMS103-1228,site bank,duplicate of AMS103-0970
+AMS103,AMS103-1403,site bank,duplicate of AMS103-1025
+AMS103,AMS103-1434,site bank,duplicate of AMS103-0064
+AMS103,AMS103-1468,site bank,duplicate of AMS103-1198
+AMS103,AMS103-0897,site bank,duplicate of AMS103-0679
+AMS103,AMS103-0899,site bank,duplicate of AMS103-0874
+AMS103,AMS103-0945,site bank,duplicate of AMS103-0001
+AMS103,AMS103-0986,site bank,duplicate of AMS103-0910
+AMS103,AMS103-0989,site bank,duplicate of AMS103-0902
+AMS103,AMS103-0995,site bank,duplicate of AMS103-0679
+AMS103,AMS103-1002,site bank,duplicate of AMS103-0650
+AMS103,AMS103-1004,site bank,duplicate of AMS103-0908
+AMS103,AMS103-1089,site bank,duplicate of AMS103-0898
+AMS103,AMS103-1091,site bank,duplicate of AMS103-1109
+AMS103,AMS103-1097,site bank,duplicate of AMS103-0996
+AMS103,AMS103-1110,site bank,duplicate of AMS103-0690
+AMS103,AMS103-1210,site bank,duplicate of AMS103-0759
+AMS103,AMS103-1216,site bank,duplicate of AMS103-0874
+AMS103,AMS103-1303,site bank,duplicate of AMS103-0987
+AMS103,AMS103-1308,site bank,duplicate of AMS103-0955
+AMS103,AMS103-1376,site bank,duplicate of AMS103-0987
+AMS103,AMS103-1421,site bank,duplicate of AMS103-1109
+AMS103,AMS103-1445,site bank,duplicate of AMS103-0650
+AMS103,AMS103-1490,site bank,duplicate of AMS103-1315
+AMS103,AMS103-1093,site bank,duplicate of AMS103-0889
+AMS103,AMS103-1094,site bank,duplicate of AMS103-0890
+AMS103,AMS103-0795,site bank,duplicate of AMS103-0782
+AMS103,AMS103-0810,site bank,duplicate of AMS103-0801
+AMS103,AMS103-1056,site bank,duplicate of AMS103-0668
+AMS103,AMS103-1139,site bank,duplicate of AMS103-0813
+AMS103,AMS103-1140,site bank,duplicate of AMS103-0801
+AMS103,AMS103-1142,site bank,duplicate of AMS103-0785
+AMS103,AMS103-1280,site bank,duplicate of AMS103-0801
+AMS103,AMS103-1291,site bank,duplicate of AMS103-0814
+AMS103,AMS103-1438,site bank,duplicate of AMS103-0778
+AMS103,AMS103-1474,site bank,duplicate of AMS103-0596
+AMS103,AMS103-1502,site bank,duplicate of AMS103-0023
+AMS103,P2-001,Nov CampusIntell set,(our item) duplicate of site item AMS103-0692
+AMS103,P2-002,Nov CampusIntell set,(our item) duplicate of site item AMS103-0693
+AMS103,P2-003,Nov CampusIntell set,(our item) duplicate of site item AMS103-0694
+AMS103,P2-004,Nov CampusIntell set,(our item) duplicate of site item AMS103-0695
+AMS103,P2-005,Nov CampusIntell set,(our item) duplicate of site item AMS103-0696
+AMS103,P2-006,Nov CampusIntell set,(our item) duplicate of site item AMS103-0053
+AMS103,P2-007,Nov CampusIntell set,(our item) duplicate of site item AMS103-0697
+AMS103,P2-008,Nov CampusIntell set,(our item) duplicate of site item AMS103-0698
+AMS103,P2-009,Nov CampusIntell set,(our item) duplicate of site item AMS103-0699
+AMS103,P2-010,Nov CampusIntell set,(our item) duplicate of site item AMS103-0700
+AMS103,P2-011,Nov CampusIntell set,(our item) duplicate of site item AMS103-0701
+AMS103,P2-012,Nov CampusIntell set,(our item) duplicate of site item AMS103-0702
+AMS103,P2-013,Nov CampusIntell set,(our item) duplicate of site item AMS103-0703
+AMS103,P2-014,Nov CampusIntell set,(our item) duplicate of site item AMS103-0704
+AMS103,P2-015,Nov CampusIntell set,(our item) duplicate of site item AMS103-0705
+AMS103,P2-016,Nov CampusIntell set,(our item) duplicate of site item AMS103-0706
+AMS103,P2-018,Nov CampusIntell set,(our item) duplicate of site item AMS103-0708
+AMS103,P2-019,Nov CampusIntell set,(our item) duplicate of site item AMS103-0709
+AMS103,P2-021,Nov CampusIntell set,(our item) duplicate of site item AMS103-0710
+AMS103,P2-022,Nov CampusIntell set,(our item) duplicate of site item AMS103-0711
+AMS103,P2-023,Nov CampusIntell set,(our item) duplicate of site item AMS103-0712
+AMS103,P2-024,Nov CampusIntell set,(our item) duplicate of site item AMS103-0713
+AMS103,P2-025,Nov CampusIntell set,(our item) duplicate of site item AMS103-0714
+AMS103,P2-026,Nov CampusIntell set,(our item) duplicate of site item AMS103-0715
+AMS103,P2-027,Nov CampusIntell set,(our item) duplicate of site item AMS103-0716
+AMS103,P2-028,Nov CampusIntell set,(our item) duplicate of site item AMS103-0717
+AMS103,P2-029,Nov CampusIntell set,(our item) duplicate of site item AMS103-0718
+AMS103,P2-030,Nov CampusIntell set,(our item) duplicate of site item AMS103-0719
+AMS103,P2-031,Nov CampusIntell set,(our item) duplicate of site item AMS103-0720
+AMS103,P2-032,Nov CampusIntell set,(our item) duplicate of site item AMS103-0721
+AMS103,P2-033,Nov CampusIntell set,(our item) duplicate of site item AMS103-0722
+AMS103,P2-034,Nov CampusIntell set,(our item) duplicate of site item AMS103-0723
+AMS103,P2-035,Nov CampusIntell set,(our item) duplicate of site item AMS103-0724
+AMS103,P2-036,Nov CampusIntell set,(our item) duplicate of site item AMS103-0725
+AMS103,P2-037,Nov CampusIntell set,(our item) duplicate of site item AMS103-0726
+AMS103,P2-038,Nov CampusIntell set,(our item) duplicate of site item AMS103-0727
+AMS103,P2-039,Nov CampusIntell set,(our item) duplicate of site item AMS103-0728
+AMS103,P2-040,Nov CampusIntell set,(our item) duplicate of site item AMS103-0729
+AMS103,P2-041,Nov CampusIntell set,(our item) duplicate of site item AMS103-0730
+AMS103,P2-042,Nov CampusIntell set,(our item) duplicate of site item AMS103-0731
+AMS103,P2-043,Nov CampusIntell set,(our item) duplicate of site item AMS103-0732
+AMS103,P2-044,Nov CampusIntell set,(our item) duplicate of site item AMS103-0733
+AMS103,P2-045,Nov CampusIntell set,(our item) duplicate of site item AMS103-0734
+AMS103,P2-046,Nov CampusIntell set,(our item) duplicate of site item AMS103-0735
+AMS103,P2-047,Nov CampusIntell set,(our item) duplicate of site item AMS103-0736
+AMS103,P2-048,Nov CampusIntell set,(our item) duplicate of site item AMS103-0737
+AMS103,P2-049,Nov CampusIntell set,(our item) duplicate of site item AMS103-0738
+AMS103,P2-050,Nov CampusIntell set,(our item) duplicate of site item AMS103-0739
+AMS103,P2-051,Nov CampusIntell set,(our item) duplicate of site item AMS103-0740
+AMS103,P2-052,Nov CampusIntell set,(our item) duplicate of site item AMS103-0273
+AMS103,P2-053,Nov CampusIntell set,(our item) duplicate of site item AMS103-0742
+AMS103,P2-054,Nov CampusIntell set,(our item) duplicate of site item AMS103-0743
+AMS103,P2-055,Nov CampusIntell set,(our item) duplicate of site item AMS103-0744
+AMS103,P2-056,Nov CampusIntell set,(our item) duplicate of site item AMS103-0745
+AMS103,P2-057,Nov CampusIntell set,(our item) duplicate of site item AMS103-0746
+AMS103,P2-058,Nov CampusIntell set,(our item) duplicate of site item AMS103-0747
+AMS103,P2-059,Nov CampusIntell set,(our item) duplicate of site item AMS103-0748
+AMS103,P2-060,Nov CampusIntell set,(our item) duplicate of site item AMS103-0749
+AMS103,P2-061,Nov CampusIntell set,(our item) duplicate of site item AMS103-0750
+AMS103,P2-062,Nov CampusIntell set,(our item) duplicate of site item AMS103-0751
+AMS103,P2-063,Nov CampusIntell set,(our item) duplicate of site item AMS103-0752
+AMS103,P2-065,Nov CampusIntell set,(our item) duplicate of site item AMS103-0753
+AMS103,P2-066,Nov CampusIntell set,(our item) duplicate of site item AMS103-0754
+AMS103,P2-067,Nov CampusIntell set,(our item) duplicate of site item AMS103-0755
+AMS103,P2-068,Nov CampusIntell set,(our item) duplicate of site item AMS103-0756
+AMS103,P2-069,Nov CampusIntell set,(our item) duplicate of site item AMS103-0757
+AMS103,P2-070,Nov CampusIntell set,(our item) duplicate of site item AMS103-0758
+AMS103,P2-071,Nov CampusIntell set,(our item) duplicate of site item AMS103-0759
+AMS103,P2-072,Nov CampusIntell set,(our item) duplicate of site item AMS103-0760
+AMS103,P2-073,Nov CampusIntell set,(our item) duplicate of site item AMS103-0761
+AMS103,P2-074,Nov CampusIntell set,(our item) duplicate of site item AMS103-0762
+AMS103,P2-075,Nov CampusIntell set,(our item) duplicate of site item AMS103-0763
+AMS103,P2-076,Nov CampusIntell set,(our item) duplicate of site item AMS103-0764
+AMS103,P2-077,Nov CampusIntell set,(our item) duplicate of site item AMS103-0765
+AMS103,P2-078,Nov CampusIntell set,(our item) duplicate of site item AMS103-0766
+AMS103,P2-079,Nov CampusIntell set,(our item) duplicate of site item AMS103-0767
+AMS103,P2-080,Nov CampusIntell set,(our item) duplicate of site item AMS103-0768
+AMS103,P2-081,Nov CampusIntell set,(our item) duplicate of site item AMS103-0769
+AMS103,P2-082,Nov CampusIntell set,(our item) duplicate of site item AMS103-0770
+AMS103,P2-083,Nov CampusIntell set,(our item) duplicate of site item AMS103-0771
+AMS103,P2-084,Nov CampusIntell set,(our item) duplicate of site item AMS103-0772
+AMS103,P2-085,Nov CampusIntell set,(our item) duplicate of site item AMS103-0773
+AMS103,P2-086,Nov CampusIntell set,(our item) duplicate of site item AMS103-0774
+AMS103,P2-087,Nov CampusIntell set,(our item) duplicate of site item AMS103-0775
+AMS103,P2-088,Nov CampusIntell set,(our item) duplicate of site item AMS103-0776
+AMS103,P2-089,Nov CampusIntell set,(our item) duplicate of site item AMS103-0777
+AMS103,P2-090,Nov CampusIntell set,(our item) duplicate of site item AMS103-0778
+AMS103,P2-091,Nov CampusIntell set,(our item) duplicate of site item AMS103-0779
+AMS103,P2-092,Nov CampusIntell set,(our item) duplicate of site item AMS103-0780
+AMS103,P2-093,Nov CampusIntell set,(our item) duplicate of site item AMS103-0781
+AMS103,P2-094,Nov CampusIntell set,(our item) duplicate of site item AMS103-0782
+AMS103,P2-095,Nov CampusIntell set,(our item) duplicate of site item AMS103-0783
+AMS103,P2-096,Nov CampusIntell set,(our item) duplicate of site item AMS103-0784
+AMS103,P2-097,Nov CampusIntell set,(our item) duplicate of site item AMS103-0785
+AMS103,P2-098,Nov CampusIntell set,(our item) duplicate of site item AMS103-0786
+AMS103,P2-099,Nov CampusIntell set,(our item) duplicate of site item AMS103-0787
+AMS103,P2-100,Nov CampusIntell set,(our item) duplicate of site item AMS103-0788
+AMS103,DOCX-001,Nov CampusIntell set,(our item) duplicate of site item AMS103-0001
+AMS103,DOCX-002,Nov CampusIntell set,(our item) duplicate of site item AMS103-0002
+AMS103,DOCX-003,Nov CampusIntell set,(our item) duplicate of site item AMS103-0003
+AMS103,DOCX-004,Nov CampusIntell set,(our item) duplicate of site item AMS103-0004
+AMS103,DOCX-005,Nov CampusIntell set,(our item) duplicate of site item AMS103-0005
+AMS103,DOCX-006,Nov CampusIntell set,(our item) duplicate of site item AMS103-0006
+AMS103,DOCX-007,Nov CampusIntell set,(our item) duplicate of site item AMS103-0007
+AMS103,DOCX-008,Nov CampusIntell set,(our item) duplicate of site item AMS103-0008
+AMS103,DOCX-009,Nov CampusIntell set,(our item) duplicate of site item AMS103-0009
+AMS103,DOCX-010,Nov CampusIntell set,(our item) duplicate of site item AMS103-0010
+AMS103,DOCX-013,Nov CampusIntell set,(our item) duplicate of site item AMS103-0012
+AMS103,DOCX-014,Nov CampusIntell set,(our item) duplicate of site item AMS103-0013
+AMS103,DOCX-015,Nov CampusIntell set,(our item) duplicate of site item AMS103-0014
+AMS103,DOCX-016,Nov CampusIntell set,(our item) duplicate of site item AMS103-0015
+AMS103,DOCX-017,Nov CampusIntell set,(our item) duplicate of site item AMS103-0016
+AMS103,DOCX-018,Nov CampusIntell set,(our item) duplicate of site item AMS103-0017
+AMS103,DOCX-019,Nov CampusIntell set,(our item) duplicate of site item AMS103-0018
+AMS103,DOCX-020,Nov CampusIntell set,(our item) duplicate of site item AMS103-0019
+AMS103,DOCX-021,Nov CampusIntell set,(our item) duplicate of site item AMS103-0020
+AMS103,DOCX-022,Nov CampusIntell set,(our item) duplicate of site item AMS103-0021
+AMS103,DOCX-024,Nov CampusIntell set,(our item) duplicate of site item AMS103-0023
+AMS103,DOCX-025,Nov CampusIntell set,(our item) duplicate of site item AMS103-0024
+AMS103,DOCX-026,Nov CampusIntell set,(our item) duplicate of site item AMS103-0025
+AMS103,DOCX-029,Nov CampusIntell set,(our item) duplicate of site item AMS103-0028
+AMS103,DOCX-030,Nov CampusIntell set,(our item) duplicate of site item AMS103-0029
+AMS103,DOCX-031,Nov CampusIntell set,(our item) duplicate of site item AMS103-0069
+AMS103,DOCX-033,Nov CampusIntell set,(our item) duplicate of site item AMS103-0032
+AMS103,DOCX-034,Nov CampusIntell set,(our item) duplicate of site item AMS103-0033
+AMS103,DOCX-036,Nov CampusIntell set,(our item) duplicate of AMS103-0063
+AMS103,DOCX-037,Nov CampusIntell set,(our item) duplicate of site item AMS103-0036
+AMS103,DOCX-038,Nov CampusIntell set,(our item) duplicate of site item AMS103-0037
+AMS103,DOCX-039,Nov CampusIntell set,(our item) duplicate of site item AMS103-0038
+AMS103,DOCX-040,Nov CampusIntell set,(our item) duplicate of site item AMS103-0039
+AMS103,DOCX-041,Nov CampusIntell set,(our item) duplicate of AMS103-0040
+AMS103,DOCX-042,Nov CampusIntell set,(our item) duplicate of site item AMS103-0041
+AMS103,DOCX-043,Nov CampusIntell set,(our item) duplicate of AMS103-0064
+AMS103,DOCX-044,Nov CampusIntell set,(our item) duplicate of site item AMS103-0043
+AMS103,DOCX-046,Nov CampusIntell set,(our item) duplicate of site item AMS103-0045
+AMS103,DOCX-047,Nov CampusIntell set,(our item) duplicate of site item AMS103-0046
+AMS103,DOCX-049,Nov CampusIntell set,(our item) duplicate of site item AMS103-0048
+AMS103,DOCX-051,Nov CampusIntell set,duplicate of a site question
+AMS103,DOCX-052,Nov CampusIntell set,(our item) duplicate of site item AMS103-0051
+AMS103,DOCX-053,Nov CampusIntell set,(our item) duplicate of site item AMS103-0052
+AMS103,DOCX-054,Nov CampusIntell set,(our item) duplicate of site item AMS103-0053
+AMS103,DOCX-055,Nov CampusIntell set,(our item) duplicate of site item AMS103-0054
+AMS103,DOCX-056,Nov CampusIntell set,(our item) duplicate of site item AMS103-0055
+AMS103,DOCX-057,Nov CampusIntell set,(our item) duplicate of site item AMS103-0056
+AMS103,DOCX-058,Nov CampusIntell set,(our item) duplicate of site item AMS103-0057
+AMS103,DOCX-059,Nov CampusIntell set,(our item) duplicate of site item AMS103-0058
+AMS103,DOCX-060,Nov CampusIntell set,(our item) duplicate of site item AMS103-0059
+AMS103,DOCX-061,Nov CampusIntell set,(our item) duplicate of site item AMS103-0060
+AMS103,DOCX-062,Nov CampusIntell set,(our item) duplicate of site item AMS103-0061
+AMS103,DOCX-063,Nov CampusIntell set,(our item) duplicate of site item AMS103-0377
+AMS103,DOCX-064,Nov CampusIntell set,(our item) duplicate of site item AMS103-0063
+AMS103,DOCX-065,Nov CampusIntell set,(our item) duplicate of site item AMS103-0064
+AMS103,DOCX-066,Nov CampusIntell set,(our item) duplicate of site item AMS103-0065
+AMS103,DOCX-067,Nov CampusIntell set,(our item) duplicate of site item AMS103-0066
+AMS103,DOCX-069,Nov CampusIntell set,(our item) duplicate of site item AMS103-0068
+AMS103,DOCX-070,Nov CampusIntell set,(our item) duplicate of site item AMS103-0069
+AMS103,DOCX-071,Nov CampusIntell set,(our item) duplicate of site item AMS103-0070
+AMS103,DOCX-073,Nov CampusIntell set,(our item) duplicate of site item AMS103-0072
+AMS103,DOCX-074,Nov CampusIntell set,(our item) duplicate of site item AMS103-0073
+AMS103,FSC17-001,Nov CampusIntell set,(our item) duplicate of site item AMS103-0897
+AMS103,FSC17-003,Nov CampusIntell set,(our item) duplicate of site item AMS103-0898
+AMS103,FSC17-004,Nov CampusIntell set,(our item) duplicate of site item AMS103-0899
+AMS103,FSC17-008,Nov CampusIntell set,(our item) duplicate of site item AMS103-0901
+AMS103,FSC17-009,Nov CampusIntell set,(our item) duplicate of site item AMS103-0902
+AMS103,FSC17-010,Nov CampusIntell set,(our item) duplicate of site item AMS103-0903
+AMS103,FSC17-011,Nov CampusIntell set,(our item) duplicate of site item AMS103-0904
+AMS103,FSC17-013,Nov CampusIntell set,(our item) duplicate of site item AMS103-0906
+AMS103,FSC17-015,Nov CampusIntell set,(our item) duplicate of site item AMS103-0908
+AMS103,FSC17-016,Nov CampusIntell set,(our item) duplicate of site item AMS103-0909
+AMS103,FSC17-017,Nov CampusIntell set,(our item) duplicate of AMS103-0910
+AMS103,FSC17-019,Nov CampusIntell set,(our item) duplicate of site item AMS103-0911
+AMS103,FSC17-020,Nov CampusIntell set,(our item) duplicate of site item AMS103-0912
+AMS103,FSC17-021,Nov CampusIntell set,(our item) duplicate of site item AMS103-0913
+AMS103,FSC17-024,Nov CampusIntell set,(our item) duplicate of site item AMS103-0914
+AMS103,FSC17-025,Nov CampusIntell set,(our item) duplicate of site item AMS103-0915
+AMS103,FSC17-026,Nov CampusIntell set,(our item) duplicate of site item AMS103-0916
+AMS103,FSC17-028,Nov CampusIntell set,(our item) duplicate of site item AMS103-0917
+AMS103,FSC17-029,Nov CampusIntell set,(our item) duplicate of AMS103-0918
+AMS103,FSC17-030,Nov CampusIntell set,(our item) duplicate of site item AMS103-0919
+AMS103,FSC17-031,Nov CampusIntell set,(our item) duplicate of site item AMS103-0920
+AMS103,FSC17-032,Nov CampusIntell set,(our item) duplicate of site item AMS103-0921
+AMS103,FSC17-033,Nov CampusIntell set,(our item) duplicate of site item AMS103-0922
+AMS103,FSC17-035,Nov CampusIntell set,(our item) duplicate of site item AMS103-0924
+AMS103,FSC17-036,Nov CampusIntell set,(our item) duplicate of site item AMS103-0925
+AMS103,FSC17-037,Nov CampusIntell set,(our item) duplicate of site item AMS103-0926
+AMS103,FSC17-041,Nov CampusIntell set,(our item) duplicate of site item AMS103-0928
+AMS103,FSC17-042,Nov CampusIntell set,(our item) duplicate of site item AMS103-0341
+AMS103,FSC17-043,Nov CampusIntell set,(our item) duplicate of site item AMS103-0930
+AMS103,FSC17-048,Nov CampusIntell set,(our item) duplicate of site item AMS103-0934
+AMS103,FSC17-049,Nov CampusIntell set,(our item) duplicate of site item AMS103-1511
+AMS103,FSC17-050,Nov CampusIntell set,(our item) duplicate of site item AMS103-0935
+AMS103,FSC17-051,Nov CampusIntell set,(our item) duplicate of site item AMS103-0858
+AMS103,FSC17-052,Nov CampusIntell set,(our item) duplicate of site item AMS103-0848
+AMS103,FSC17-054,Nov CampusIntell set,(our item) duplicate of site item AMS103-0937
+AMS103,FSC17-055,Nov CampusIntell set,(our item) duplicate of site item AMS103-0938
+AMS103,FSC17-056,Nov CampusIntell set,(our item) duplicate of site item AMS103-0939
+AMS103,FSC17-057,Nov CampusIntell set,(our item) duplicate of site item AMS103-0940
+AMS103,FSC17-063,Nov CampusIntell set,(our item) duplicate of site item AMS103-0945
+AMS103,FSC17-064,Nov CampusIntell set,(our item) duplicate of site item AMS103-0946
+AMS103,FSC17-065,Nov CampusIntell set,(our item) duplicate of site item AMS103-0947
+AMS103,FSC17-067,Nov CampusIntell set,(our item) duplicate of site item AMS103-0949
+AMS103,FSC17-068,Nov CampusIntell set,(our item) duplicate of site item AMS103-0950
+AMS103,FSC17-069,Nov CampusIntell set,(our item) duplicate of site item AMS103-0951
+AMS103,FSC17-070,Nov CampusIntell set,(our item) duplicate of site item AMS103-0952
+AMS103,FSC17-071,Nov CampusIntell set,(our item) duplicate of site item AMS103-0953
+AMS103,FSC17-072,Nov CampusIntell set,(our item) duplicate of AMS103-0954
+AMS103,FSC17-073,Nov CampusIntell set,(our item) duplicate of site item AMS103-0955
+AMS103,FSC17-074,Nov CampusIntell set,(our item) duplicate of site item AMS103-0956
+AMS103,FSC17-075,Nov CampusIntell set,(our item) duplicate of site item AMS103-0957
+AMS103,FSC17-078,Nov CampusIntell set,(our item) duplicate of site item AMS103-0794
+AMS103,FSC17-079,Nov CampusIntell set,(our item) duplicate of site item AMS103-0960
+AMS103,FSC17-080,Nov CampusIntell set,(our item) duplicate of site item AMS103-0961
+AMS103,FSC17-081,Nov CampusIntell set,(our item) duplicate of site item AMS103-0962
+AMS103,FSC17-082,Nov CampusIntell set,(our item) duplicate of site item AMS103-0801
+AMS103,FSC17-083,Nov CampusIntell set,(our item) duplicate of site item AMS103-0963
+AMS103,FSC17-084,Nov CampusIntell set,(our item) duplicate of site item AMS103-0964
+AMS103,FSC17-085,Nov CampusIntell set,(our item) duplicate of site item AMS103-0965
+AMS103,FSC17-086,Nov CampusIntell set,(our item) duplicate of site item AMS103-0966
+AMS103,FSC17-088,Nov CampusIntell set,(our item) duplicate of AMS103-0968
+AMS103,FSC17-090,Nov CampusIntell set,(our item) duplicate of site item AMS103-0970
+AMS103,FSC17-091,Nov CampusIntell set,(our item) duplicate of site item AMS103-0971
+AMS103,FSC17-094,Nov CampusIntell set,(our item) duplicate of site item AMS103-0972
+AMS103,FSC17-096,Nov CampusIntell set,(our item) duplicate of site item AMS103-0974
+AMS103,FSC17-098,Nov CampusIntell set,(our item) duplicate of site item AMS103-0976
+AMS103,FSC17-099,Nov CampusIntell set,(our item) duplicate of site item AMS103-0977
+AMS103,FSC17-100,Nov CampusIntell set,(our item) duplicate of site item AMS103-0978
+AMS103,FSC17-106,Nov CampusIntell set,(our item) duplicate of site item AMS103-0982
+AMS103,FSC17-120,Nov CampusIntell set,(our item) duplicate of site item AMS103-0985
+AMS103,FSC18-001,Nov CampusIntell set,(our item) duplicate of site item AMS103-0986
+AMS103,FSC18-002,Nov CampusIntell set,(our item) duplicate of site item AMS103-0951
+AMS103,FSC18-003,Nov CampusIntell set,(our item) duplicate of site item AMS103-0987
+AMS103,FSC18-004,Nov CampusIntell set,(our item) duplicate of site item AMS103-0988
+AMS103,FSC18-005,Nov CampusIntell set,(our item) duplicate of FSC17-062
+AMS103,FSC18-006,Nov CampusIntell set,(our item) duplicate of site item AMS103-0989
+AMS103,FSC18-008,Nov CampusIntell set,(our item) duplicate of site item AMS103-0965
+AMS103,FSC18-009,Nov CampusIntell set,(our item) duplicate of site item AMS103-0964
+AMS103,FSC18-011,Nov CampusIntell set,(our item) duplicate of site item AMS103-0992
+AMS103,FSC18-013,Nov CampusIntell set,(our item) duplicate of site item AMS103-0954
+AMS103,FSC18-014,Nov CampusIntell set,(our item) duplicate of site item AMS103-0993
+AMS103,FSC18-015,Nov CampusIntell set,(our item) duplicate of site item AMS103-0921
+AMS103,FSC18-016,Nov CampusIntell set,(our item) duplicate of site item AMS103-0915
+AMS103,FSC18-017,Nov CampusIntell set,(our item) duplicate of site item AMS103-0995
+AMS103,FSC18-018,Nov CampusIntell set,(our item) duplicate of site item AMS103-0909
+AMS103,FSC18-019,Nov CampusIntell set,(our item) duplicate of site item AMS103-0913
+AMS103,FSC18-020,Nov CampusIntell set,(our item) duplicate of site item AMS103-0996
+AMS103,FSC18-022,Nov CampusIntell set,(our item) duplicate of site item AMS103-0997
+AMS103,FSC18-023,Nov CampusIntell set,(our item) duplicate of site item AMS103-0998
+AMS103,FSC18-027,Nov CampusIntell set,(our item) duplicate of site item AMS103-1000
+AMS103,FSC18-029,Nov CampusIntell set,(our item) duplicate of site item AMS103-0912
+AMS103,FSC18-030,Nov CampusIntell set,(our item) duplicate of site item AMS103-1002
+AMS103,FSC18-031,Nov CampusIntell set,(our item) duplicate of site item AMS103-0967
+AMS103,FSC18-032,Nov CampusIntell set,(our item) duplicate of site item AMS103-1003
+AMS103,FSC18-033,Nov CampusIntell set,(our item) duplicate of site item AMS103-0908
+AMS103,FSC18-034,Nov CampusIntell set,(our item) duplicate of site item AMS103-1005
+AMS103,FSC18-035,Nov CampusIntell set,(our item) duplicate of site item AMS103-1006
+AMS103,FSC18-036,Nov CampusIntell set,(our item) duplicate of site item AMS103-0901
+AMS103,FSC18-037,Nov CampusIntell set,(our item) duplicate of site item AMS103-0947
+AMS103,FSC18-038,Nov CampusIntell set,(our item) duplicate of site item AMS103-1008
+AMS103,FSC18-039,Nov CampusIntell set,(our item) duplicate of site item AMS103-0952
+AMS103,FSC18-040,Nov CampusIntell set,(our item) duplicate of site item AMS103-1010
+AMS103,FSC18-041,Nov CampusIntell set,(our item) duplicate of site item AMS103-1011
+AMS103,FSC18-042,Nov CampusIntell set,(our item) duplicate of site item AMS103-1012
+AMS103,FSC18-044,Nov CampusIntell set,(our item) duplicate of site item AMS103-1014
+AMS103,FSC18-045,Nov CampusIntell set,(our item) duplicate of site item AMS103-1015
+AMS103,FSC18-046,Nov CampusIntell set,(our item) duplicate of site item AMS103-1016
+AMS103,FSC18-047,Nov CampusIntell set,(our item) duplicate of site item AMS103-0819
+AMS103,FSC18-050,Nov CampusIntell set,(our item) duplicate of site item AMS103-1020
+AMS103,FSC18-051,Nov CampusIntell set,(our item) duplicate of site item AMS103-1021
+AMS103,FSC18-054,Nov CampusIntell set,(our item) duplicate of site item AMS103-1023
+AMS103,FSC18-055,Nov CampusIntell set,(our item) duplicate of site item AMS103-1024
+AMS103,FSC18-057,Nov CampusIntell set,(our item) duplicate of site item AMS103-1026
+AMS103,FSC18-058,Nov CampusIntell set,(our item) duplicate of site item AMS103-1027
+AMS103,FSC18-061,Nov CampusIntell set,(our item) duplicate of site item AMS103-1029
+AMS103,FSC18-064,Nov CampusIntell set,(our item) duplicate of site item AMS103-1030
+AMS103,FSC18-065,Nov CampusIntell set,(our item) duplicate of site item AMS103-1031
+AMS103,FSC18-066,Nov CampusIntell set,(our item) duplicate of site item AMS103-1032
+AMS103,FSC18-067,Nov CampusIntell set,(our item) duplicate of site item AMS103-1033
+AMS103,FSC18-069,Nov CampusIntell set,(our item) duplicate of site item AMS103-1034
+AMS103,FSC18-070,Nov CampusIntell set,(our item) duplicate of site item AMS103-1035
+AMS103,FSC18-072,Nov CampusIntell set,(our item) duplicate of site item AMS103-1036
+AMS103,FSC18-073,Nov CampusIntell set,(our item) duplicate of site item AMS103-1037
+AMS103,FSC18-074,Nov CampusIntell set,(our item) duplicate of site item AMS103-1038
+AMS103,FSC18-076,Nov CampusIntell set,(our item) duplicate of site item AMS103-1040
+AMS103,FSC18-077,Nov CampusIntell set,(our item) duplicate of site item AMS103-1041
+AMS103,FSC18-080,Nov CampusIntell set,(our item) duplicate of site item AMS103-1042
+AMS103,FSC18-084,Nov CampusIntell set,(our item) duplicate of site item AMS103-1043
+AMS103,FSC18-085,Nov CampusIntell set,(our item) duplicate of site item AMS103-1044
+AMS103,FSC18-088,Nov CampusIntell set,(our item) duplicate of site item AMS103-1046
+AMS103,FSC18-091,Nov CampusIntell set,(our item) duplicate of site item AMS103-0826
+AMS103,FSC18-092,Nov CampusIntell set,(our item) duplicate of site item AMS103-1049
+AMS103,FSC18-095,Nov CampusIntell set,(our item) duplicate of site item AMS103-1050
+AMS103,FSC18-096,Nov CampusIntell set,(our item) duplicate of site item AMS103-1531
+AMS103,FSC18-097,Nov CampusIntell set,(our item) duplicate of site item AMS103-1051
+AMS103,FSC18-099,Nov CampusIntell set,(our item) duplicate of site item AMS103-1052
+AMS103,FSC18-102,Nov CampusIntell set,(our item) duplicate of site item AMS103-1053
+AMS103,FSC18-103,Nov CampusIntell set,(our item) duplicate of site item AMS103-0661
+AMS103,FSC18-104,Nov CampusIntell set,(our item) duplicate of site item AMS103-1054
+AMS103,FSC18-105,Nov CampusIntell set,(our item) duplicate of site item AMS103-1055
+AMS103,FSC18-108,Nov CampusIntell set,(our item) duplicate of site item AMS103-1056
+AMS103,FSC18-109,Nov CampusIntell set,(our item) duplicate of site item AMS103-1057
+AMS103,FSC18-112,Nov CampusIntell set,(our item) duplicate of site item AMS103-1059
+AMS103,FSC18-113,Nov CampusIntell set,(our item) duplicate of site item AMS103-1060
+AMS103,FSC18-115,Nov CampusIntell set,(our item) duplicate of site item AMS103-1062
+AMS103,FSC18-117,Nov CampusIntell set,(our item) duplicate of site item AMS103-1064
+AMS103,FSC18-118,Nov CampusIntell set,(our item) duplicate of site item AMS103-1065
+ECO101,ECO-0377,site bank,duplicate of ECO-0251
+ECO101,ECO-0394,site bank,duplicate of ECO-0094
+ECO101,ECO-0476,site bank,duplicate of ECO-0096
+ECO101,ECO-0649,site bank,duplicate of ECO-0108
+ECO101,ECO-0652,site bank,duplicate of ECO-0097
+ECO101,ECO-0656,site bank,duplicate of ECO-0094
+ECO101,ECO-1881,site bank,duplicate of ECO-0094
+ECO101,ECO-1889,site bank,duplicate of ECO-0111
+ECO101,ECO-2022,site bank,duplicate of ECO-0051
+ECO101,ECO-2137,site bank,duplicate of ECO-1884
+ECO101,ECO-2142,site bank,duplicate of ECO-1929
+ECO101,ECO-2146,site bank,duplicate of ECO-1952
+ECO101,ECO-1911,site bank,duplicate of ECO-0294
+ECO101,ECO-1923,site bank,duplicate of ECO-1918
+ECO101,ECO-2281,site bank,duplicate of ECO-2265
+ECO101,ECO-2284,site bank,duplicate of ECO-2283
+ECO101,ECO-0782,site bank,duplicate of ECO-0653
+ECO101,ECO-0144,site bank,duplicate of ECO-0048
+ECO101,ECO-0240,site bank,duplicate of ECO-0011
+ECO101,ECO-0379,site bank,duplicate of ECO-0128
+ECO101,ECO-0395,site bank,doubtful key
+ECO101,ECO-0412,site bank,duplicate of ECO-0019
+ECO101,ECO-0416,site bank,duplicate of ECO-0037
+ECO101,ECO-0418,site bank,doubtful key
+ECO101,ECO-0419,site bank,duplicate of ECO-0151
+ECO101,ECO-0420,site bank,duplicate of ECO-0030
+ECO101,ECO-0426,site bank,duplicate of ECO-0145
+ECO101,ECO-0753,site bank,duplicate of ECO-0263
+ECO101,ECO-0765,site bank,duplicate of ECO-0204
+ECO101,ECO-0766,site bank,duplicate of ECO-0037
+ECO101,ECO-0771,site bank,duplicate of ECO-0104
+ECO101,ECO-0772,site bank,duplicate of ECO-0048
+ECO101,ECO-0774,site bank,duplicate of ECO-0199
+ECO101,ECO-0796,site bank,duplicate of ECO-0019
+ECO101,ECO-0802,site bank,duplicate of ECO-0004
+ECO101,ECO-0811,site bank,duplicate of ECO-0011
+ECO101,ECO-0815,site bank,duplicate of ECO-0210
+ECO101,ECO-0827,site bank,duplicate of ECO-0021
+ECO101,ECO-0833,site bank,duplicate of ECO-0116
+ECO101,ECO-0834,site bank,duplicate of ECO-0105
+ECO101,ECO-0835,site bank,duplicate of ECO-0013
+ECO101,ECO-0862,site bank,duplicate of ECO-0128
+ECO101,ECO-0864,site bank,duplicate of ECO-0128
+ECO101,ECO-0866,site bank,duplicate of ECO-0128
+ECO101,ECO-0874,site bank,duplicate of ECO-0135
+ECO101,ECO-0885,site bank,duplicate of ECO-0413
+ECO101,ECO-0886,site bank,duplicate of ECO-0413
+ECO101,ECO-0887,site bank,duplicate of ECO-0413
+ECO101,ECO-0896,site bank,duplicate of ECO-0006
+ECO101,ECO-0919,site bank,duplicate of ECO-0244
+ECO101,ECO-0931,site bank,duplicate of ECO-0013
+ECO101,ECO-0938,site bank,duplicate of ECO-0011
+ECO101,ECO-0957,site bank,duplicate of ECO-0899
+ECO101,ECO-0218,site bank,duplicate of ECO-0058
+ECO101,ECO-0223,site bank,duplicate of ECO-0069
+ECO101,ECO-0457,site bank,duplicate of ECO-0161
+ECO101,ECO-0517,site bank,duplicate of ECO-0290
+ECO101,ECO-0519,site bank,duplicate of ECO-0072
+ECO101,ECO-0537,site bank,duplicate of ECO-0056
+ECO101,ECO-0722,site bank,duplicate of ECO-0284
+ECO101,ECO-0733,site bank,duplicate of ECO-0710
+ECO101,ECO-0741,site bank,duplicate of ECO-0705
+ECO101,ECO-0788,site bank,duplicate of ECO-0290
+ECO101,ECO-1993,site bank,duplicate of ECO-0525
+ECO101,E101N1-070,site bank,duplicate of E101N1-054
+ECO101,ECO-0158,site bank,duplicate of ECO-0062
+ECO101,ECO-0286,site bank,duplicate of ECO-0063
+ECO101,ECO-0447,site bank,duplicate of ECO-0177
+ECO101,ECO-0452,site bank,duplicate of ECO-0061
+ECO101,ECO-0494,site bank,duplicate of ECO-0062
+ECO101,ECO-0503,site bank,duplicate of ECO-0063
+ECO101,ECO101-001,Nov CampusIntell set,duplicate of site item ECO-0469 (our item dropped)
+ECO101,ECO101-002,Nov CampusIntell set,duplicate of site item ECO-0841 (our item dropped)
+ECO101,ECO101-004,Nov CampusIntell set,duplicate of site item ECO-0094 (our item dropped)
+ECO101,ECO101-005,Nov CampusIntell set,duplicate of site item ECO-0051 (our item dropped)
+ECO101,ECO101-006,Nov CampusIntell set,duplicate of site item ECO-2046 (our item dropped)
+ECO101,ECO101-007,Nov CampusIntell set,duplicate of site item ECO-2038 (our item dropped)
+ECO101,ECO101-010,Nov CampusIntell set,duplicate of site item ECO-0844 (our item dropped)
+ECO101,ECO101-011,Nov CampusIntell set,duplicate of site item ECO-0375 (our item dropped)
+ECO101,ECO101-012,Nov CampusIntell set,duplicate of site item ECO-2065 (our item dropped)
+ECO101,ECO101-014,Nov CampusIntell set,duplicate of site item ECO-2134 (our item dropped)
+ECO101,ECO101-015,Nov CampusIntell set,duplicate of site item ECO-0849 (our item dropped)
+ECO101,ECO101-016,Nov CampusIntell set,duplicate of site item ECO-0663 (our item dropped)
+ECO101,ECO101-022,Nov CampusIntell set,duplicate of site item ECO-2264 (our item dropped)
+ECO101,ECO101-023,Nov CampusIntell set,duplicate of site item ECO-2269 (our item dropped)
+ECO101,ECO101-024,Nov CampusIntell set,duplicate of site item ECO-2176 (our item dropped)
+ECO101,ECO101-025,Nov CampusIntell set,duplicate of site item E101N1-001 (our item dropped)
+ECO101,ECO101-026,Nov CampusIntell set,duplicate of site item E101N1-007 (our item dropped)
+ECO101,ECO101-027,Nov CampusIntell set,duplicate of site item E101N1-014 (our item dropped)
+ECO101,ECO101-028,Nov CampusIntell set,duplicate of site item E101N1-023 (our item dropped)
+ECO101,ECO101-029,Nov CampusIntell set,duplicate of site item E101N1-024 (our item dropped)
+ECO101,ECO101-030,Nov CampusIntell set,duplicate of site item E101N1-004 (our item dropped)
+ECO101,ECO101-033,Nov CampusIntell set,duplicate of site item ECO-0472 (our item dropped)
+ECO101,ECO101-035,Nov CampusIntell set,duplicate of site item E101N1-040 (our item dropped)
+ECO101,ECO101-037,Nov CampusIntell set,duplicate of site item E101N1-046 (our item dropped)
+ECO101,ECO101-038,Nov CampusIntell set,duplicate of site item E101N1-047 (our item dropped)
+ECO101,ECO101-040,Nov CampusIntell set,duplicate of site item ECO-0073 (our item dropped)
+ECO101,ECO101-042,Nov CampusIntell set,duplicate of site item E101N1-054 (our item dropped)
+ECO101,ECO101-045,Nov CampusIntell set,duplicate of site item ECO-0081 (our item dropped)
+ECO101,ECO101-047,Nov CampusIntell set,duplicate of site item ECO-0128 (our item dropped)
+ECO101,ECO101-048,Nov CampusIntell set,duplicate of site item ECO-0122 (our item dropped)
+ECO101,ECO101-049,Nov CampusIntell set,duplicate of site item ECO-0016 (our item dropped)
+ECO101,ECO101-050,Nov CampusIntell set,duplicate of site item ECO-0413 (our item dropped)
+ECO101,ECO101-051,Nov CampusIntell set,duplicate of site item ECO-0892 (our item dropped)
+ECO101,ECO101-052,Nov CampusIntell set,duplicate of site item ECO-0910 (our item dropped)
+ECO101,ECO101-053,Nov CampusIntell set,duplicate of site item ECO-0950 (our item dropped)
+ECO101,ECO101-055,Nov CampusIntell set,duplicate of site item ECO-0944 (our item dropped)
+ECO101,ECO101-057,Nov CampusIntell set,duplicate of site item ECO-0117 (our item dropped)
+ECO101,ECO101-061,Nov CampusIntell set,duplicate of site item ECO-0228 (our item dropped)
+ECO101,ECO101-062,Nov CampusIntell set,duplicate of site item ECO-0024 (our item dropped)
+ECO101,ECO101-063,Nov CampusIntell set,duplicate of site item ECO-0839 (our item dropped)
+ECO101,ECO101-064,Nov CampusIntell set,duplicate of site item ECO-0210 (our item dropped)
+ECO101,ECO101-065,Nov CampusIntell set,duplicate of site item ECO-0400 (our item dropped)
+ECO101,ECO101-069,Nov CampusIntell set,duplicate of site item ECO-0822 (our item dropped)
+ECO101,ECO101-071,Nov CampusIntell set,duplicate of site item ECO-0752 (our item dropped)
+ECO101,ECO101-073,Nov CampusIntell set,duplicate of site item ECO-0289 (our item dropped)
+ECO101,ECO101-074,Nov CampusIntell set,duplicate of site item ECO-0783 (our item dropped)
+ECO101,ECO101-075,Nov CampusIntell set,duplicate of site item ECO-0761 (our item dropped)
+ECO101,ECO101-077,Nov CampusIntell set,duplicate of site item ECO-0153 (our item dropped)
+ECO101,ECO101-078,Nov CampusIntell set,duplicate of site item ECO-0155 (our item dropped)
+ECO101,ECO101-082,Nov CampusIntell set,duplicate of site item ECO-0778 (our item dropped)
+ECO101,ECO101-083,Nov CampusIntell set,duplicate of site item ECO-0290 (our item dropped)
+ECO101,ECO101-085,Nov CampusIntell set,duplicate of site item ECO-0438 (our item dropped)
+ECO101,ECO101-086,Nov CampusIntell set,duplicate of site item ECO-0707 (our item dropped)
+ECO101,ECO101-087,Nov CampusIntell set,duplicate of site item ECO-0723 (our item dropped)
+ECO101,ECO101-091,Nov CampusIntell set,duplicate of site item ECO-0736 (our item dropped)
+ECO101,ECO101-094,Nov CampusIntell set,duplicate of site item ECO-0520 (our item dropped)
+ECO101,ECO101-095,Nov CampusIntell set,duplicate of site item E101N1-067 (our item dropped)
+ECO101,ECO101-096,Nov CampusIntell set,duplicate of site item ECO-0660 (our item dropped)
+ECO101,ECO101-098,Nov CampusIntell set,duplicate of site item ECO-0670 (our item dropped)
+ECO101,ECO101-099,Nov CampusIntell set,duplicate of site item E101N1-080 (our item dropped)
+ECO101,ECO101-100,Nov CampusIntell set,duplicate of site item E101N1-082 (our item dropped)
+ECO101,ECO101-102,Nov CampusIntell set,duplicate of site item E101N1-085 (our item dropped)
+ECO101,ECO101-103,Nov CampusIntell set,duplicate of site item E101N1-084 (our item dropped)
+ECO101,ECO101-104,Nov CampusIntell set,duplicate of site item E101N1-087 (our item dropped)
+ECO101,ECO101-105,Nov CampusIntell set,duplicate of site item E101N1-091 (our item dropped)
+ECO101,ECO101-107,Nov CampusIntell set,duplicate of site item ECO-0147 (our item dropped)
+ECO101,ECO101-108,Nov CampusIntell set,duplicate of site item ECO-0062 (our item dropped)
+ECO101,ECO101-109,Nov CampusIntell set,duplicate of site item ECO-0274 (our item dropped)
+ECO101,ECO101-112,Nov CampusIntell set,duplicate of site item ECO-0444 (our item dropped)
+ECO101,ECO101-113,Nov CampusIntell set,duplicate of site item ECO-0455 (our item dropped)
+ECO101,ECO101-118,Nov CampusIntell set,duplicate of site item ECO-0082 (our item dropped)
+ECO201,FND-013,site bank,duplicate of E201-0263
+ECO201,E201-0050,site bank,doubtful: true only if diminishing marginal utility is assumed
+ECO201,E201-0091,site bank,duplicate of E201-0072
+ECO201,E201-0456,site bank,duplicate of E201-0048
+ECO201,CRD-016,site bank,duplicate of E201-0072
+ECO201,CRD-019,site bank,duplicate of E201-0099
+ECO201,CRD-021,site bank,duplicate of E201-0048
+ECO201,CRD-026,site bank,duplicate of E201-0070
+ECO201,CRD-027,site bank,duplicate of E201-0080
+ECO201,ORD-002,site bank,duplicate of E201-0069
+ECO201,ORD-007,site bank,duplicate of E201-0055
+ECO201,ORD-026,site bank,duplicate of E201-0021
+ECO201,ORD-031,site bank,duplicate of E201-0385
+ECO201,ISE-010,site bank,duplicate of E201-0387
+ECO201,ISE-012,site bank,duplicate of E201-0458
+ECO201,E201-0407,site bank,duplicate of E201-0371
+ECO201,DEM-001,site bank,duplicate of E201-0014
+ECO201,DEM-002,site bank,duplicate of E201-0371
+ECO201,DEM-005,site bank,duplicate of E201-0420
+ECO201,DEM-007,site bank,duplicate of E201-0040
+ECO201,DEM-013,site bank,duplicate of E201-0423
+ECO201,DEM-014,site bank,duplicate of E201-0084
+ECO201,DEM-016,site bank,duplicate of E201-0422
+ECO201,DEM-019,site bank,duplicate of ISE-015
+ECO201,DEM-021,site bank,duplicate of ISE-017
+ECO201,DEM-037,site bank,duplicate of E201-0019
+ECO201,SUP-002,site bank,duplicate of E201-0416
+ECO201,SUP-007,site bank,duplicate of E201-0425
+ECO201,SUP-021,site bank,duplicate of E201-0437
+ECO201,MEQ-007,site bank,duplicate of E201-0449
+ECO201,MEQ-008,site bank,duplicate of E201-0448
+ECO201,MDG-027,site bank,duplicate of E201-0068
+ECO201,E201-0434,site bank,duplicate of E201-0064
+ECO201,E201-0466-b,site bank,duplicate of ELS-013
+ECO201,ELS-014,site bank,duplicate of E201-0466
+ECO201,ELS-024,site bank,duplicate of E201-0408
+ECO201,ELS-026,site bank,duplicate of SUP-026
+ECO201,ELS-054,site bank,duplicate of SUP-022
+ECO201,E201-0198,site bank,duplicate of E201-0164
+ECO201,LRP-012,site bank,duplicate of E201-0114
+ECO201,E201-0309,site bank,duplicate of E201-0211
+ECO201,E201-0346,site bank,duplicate of E201-0320
+ECO201,E201-0350,site bank,duplicate of E201-0221
+ECO201,CST-003,site bank,duplicate of E201-0213
+ECO201,CST-008,site bank,duplicate of E201-0216
+ECO201,CST-009,site bank,duplicate of E201-0220
+ECO201,ECO201-001,Nov CampusIntell set,duplicate of site item FND-001 (our item dropped)
+ECO201,ECO201-002,Nov CampusIntell set,duplicate of site item E201-0002 (our item dropped)
+ECO201,ECO201-003,Nov CampusIntell set,duplicate of site item E201-0003 (our item dropped)
+ECO201,ECO201-004,Nov CampusIntell set,duplicate of site item E201-0051 (our item dropped)
+ECO201,ECO201-005,Nov CampusIntell set,duplicate of site item E201-0007 (our item dropped)
+ECO201,ECO201-006,Nov CampusIntell set,duplicate of site item E201-0019 (our item dropped)
+ECO201,ECO201-007,Nov CampusIntell set,duplicate of site item E201-0026 (our item dropped)
+ECO201,ECO201-010,Nov CampusIntell set,duplicate of site item E201-0017 (our item dropped)
+ECO201,ECO201-012,Nov CampusIntell set,duplicate of site item E201-0035 (our item dropped)
+ECO201,ECO201-016,Nov CampusIntell set,duplicate of site item FND-031 (our item dropped)
+ECO201,ECO201-017,Nov CampusIntell set,duplicate of site item E201-0042 (our item dropped)
+ECO201,ECO201-018,Nov CampusIntell set,duplicate of site item E201-0069 (our item dropped)
+ECO201,ECO201-019,Nov CampusIntell set,duplicate of site item E201-0030 (our item dropped)
+ECO201,ECO201-021,Nov CampusIntell set,duplicate of site item E201-0028 (our item dropped)
+ECO201,ECO201-024,Nov CampusIntell set,duplicate of site item E201-0081 (our item dropped)
+ECO201,ECO201-025,Nov CampusIntell set,duplicate of site item E201-0071 (our item dropped)
+ECO201,ECO201-026,Nov CampusIntell set,duplicate of site item E201-0072 (our item dropped)
+ECO201,ECO201-027,Nov CampusIntell set,duplicate of site item E201-0063 (our item dropped)
+ECO201,ECO201-028,Nov CampusIntell set,duplicate of site item CRD-012 (our item dropped)
+ECO201,ECO201-029,Nov CampusIntell set,duplicate of site item E201-0099 (our item dropped)
+ECO201,ECO201-030,Nov CampusIntell set,duplicate of site item E201-0048 (our item dropped)
+ECO201,ECO201-034,Nov CampusIntell set,duplicate of site item CRD-024 (our item dropped)
+ECO201,ECO201-035,Nov CampusIntell set,duplicate of site item E201-0079 (our item dropped)
+ECO201,ECO201-036,Nov CampusIntell set,duplicate of site item E201-0089 (our item dropped)
+ECO201,ECO201-038,Nov CampusIntell set,duplicate of site item E201-0055 (our item dropped)
+ECO201,ECO201-039,Nov CampusIntell set,duplicate of site item ORD-006 (our item dropped)
+ECO201,ECO201-040,Nov CampusIntell set,duplicate of site item E201-0058 (our item dropped)
+ECO201,ECO201-041,Nov CampusIntell set,duplicate of site item ORD-014 (our item dropped)
+ECO201,ECO201-042,Nov CampusIntell set,duplicate of site item E201-0057 (our item dropped)
+ECO201,ECO201-043,Nov CampusIntell set,duplicate of site item ORD-016 (our item dropped)
+ECO201,ECO201-048,Nov CampusIntell set,duplicate of site item ORD-022 (our item dropped)
+ECO201,ECO201-049,Nov CampusIntell set,duplicate of site item ORD-023 (our item dropped)
+ECO201,ECO201-051,Nov CampusIntell set,duplicate of site item E201-0047 (our item dropped)
+ECO201,ECO201-052,Nov CampusIntell set,duplicate of site item E201-0021 (our item dropped)
+ECO201,ECO201-054,Nov CampusIntell set,duplicate of site item ISE-002 (our item dropped)
+ECO201,ECO201-055,Nov CampusIntell set,duplicate of site item ISE-005 (our item dropped)
+ECO201,ECO201-056,Nov CampusIntell set,duplicate of site item E201-0052 (our item dropped)
+ECO201,ECO201-058,Nov CampusIntell set,duplicate of site item E201-0049 (our item dropped)
+ECO201,ECO201-059,Nov CampusIntell set,duplicate of site item ISE-001 (our item dropped)
+ECO201,ECO201-060,Nov CampusIntell set,duplicate of site item ISE-006 (our item dropped)
+ECO201,ECO201-064,Nov CampusIntell set,duplicate of site item ISE-015 (our item dropped)
+ECO201,ECO201-065,Nov CampusIntell set,duplicate of site item ISE-017 (our item dropped)
+ECO201,ECO201-066,Nov CampusIntell set,duplicate of site item E201-0070 (our item dropped)
+ECO201,ECO201-067,Nov CampusIntell set,duplicate of site item E201-0080 (our item dropped)
+ECO201,ECO201-072,Nov CampusIntell set,duplicate of site item E201-0090 (our item dropped)
+ECO201,ECO201-073,Nov CampusIntell set,duplicate of site item E201-0100 (our item dropped)
+ECO201,ECO201-076,Nov CampusIntell set,duplicate of site item E201-0009 (our item dropped)
+ECO201,ECO201-077,Nov CampusIntell set,duplicate of site item E201-0010 (our item dropped)
+ECO201,ECO201-079,Nov CampusIntell set,duplicate of site item DEM-002 (our item dropped)
+ECO201,ECO201-080,Nov CampusIntell set,duplicate of site item E201-0015 (our item dropped)
+ECO201,ECO201-081,Nov CampusIntell set,duplicate of site item E201-0020 (our item dropped)
+ECO201,ECO201-082,Nov CampusIntell set,duplicate of site item E201-0040 (our item dropped)
+ECO201,ECO201-084,Nov CampusIntell set,duplicate of site item E201-0029 (our item dropped)
+ECO201,ECO201-085,Nov CampusIntell set,duplicate of site item E201-0074 (our item dropped)
+ECO201,ECO201-091,Nov CampusIntell set,duplicate of site item SUP-002 (our item dropped)
+ECO201,ECO201-095,Nov CampusIntell set,duplicate of site item E201-0044 (our item dropped)
+ECO201,ECO201-097,Nov CampusIntell set,duplicate of site item SUP-020 (our item dropped)
+ECO201,ECO201-098,Nov CampusIntell set,duplicate of site item SUP-021 (our item dropped)
+ECO201,ECO201-102,Nov CampusIntell set,duplicate of site item SUP-026 (our item dropped)
+ECO201,ECO201-109,Nov CampusIntell set,duplicate of site item E201-0045 (our item dropped)
+ECO201,ECO201-110,Nov CampusIntell set,duplicate of site item E201-0034 (our item dropped)
+ECO201,ECO201-112,Nov CampusIntell set,duplicate of site item MEQ-005 (our item dropped)
+ECO201,ECO201-113,Nov CampusIntell set,duplicate of site item E201-0033 (our item dropped)
+ECO201,ECO201-114,Nov CampusIntell set,duplicate of site item E201-0449 (our item dropped)
+ECO201,ECO201-115,Nov CampusIntell set,duplicate of site item E201-0448 (our item dropped)
+ECO201,ECO201-116,Nov CampusIntell set,duplicate of site item MEQ-010 (our item dropped)
+ECO201,ECO201-119,Nov CampusIntell set,duplicate of site item MDG-002 (our item dropped)
+ECO201,ECO201-121,Nov CampusIntell set,duplicate of site item MDG-005 (our item dropped)
+ECO201,ECO201-122,Nov CampusIntell set,duplicate of site item MDG-007 (our item dropped)
+ECO201,ECO201-123,Nov CampusIntell set,duplicate of site item MDG-011 (our item dropped)
+ECO201,ECO201-128,Nov CampusIntell set,duplicate of site item MDG-030 (our item dropped)
+ECO201,ECO201-129,Nov CampusIntell set,duplicate of site item E201-0068 (our item dropped)
+ECO201,ECO201-130,Nov CampusIntell set,duplicate of site item E201-0078 (our item dropped)
+ECO201,ECO201-131,Nov CampusIntell set,duplicate of site item E201-0088 (our item dropped)
+ECO201,ECO201-132,Nov CampusIntell set,duplicate of site item MDG-031 (our item dropped)
+ECO201,ECO201-134,Nov CampusIntell set,duplicate of site item ELS-002 (our item dropped)
+ECO201,ECO201-140,Nov CampusIntell set,duplicate of site item ELS-016 (our item dropped)
+ECO201,ECO201-141,Nov CampusIntell set,duplicate of site item E201-0039 (our item dropped)
+ECO201,ECO201-142,Nov CampusIntell set,duplicate of site item ELS-006 (our item dropped)
+ECO201,ECO201-144,Nov CampusIntell set,duplicate of site item ELS-011 (our item dropped)
+ECO201,ECO201-145,Nov CampusIntell set,duplicate of site item E201-0095 (our item dropped)
+ECO201,ECO201-147,Nov CampusIntell set,duplicate of site item E201-0093 (our item dropped)
+ECO201,ECO201-148,Nov CampusIntell set,duplicate of site item E201-0094 (our item dropped)
+ECO201,ECO201-149,Nov CampusIntell set,duplicate of site item E201-0086 (our item dropped)
+ECO201,ECO201-150,Nov CampusIntell set,duplicate of site item ELS-049 (our item dropped)
+ECO201,ECO201-151,Nov CampusIntell set,duplicate of site item SRP-002 (our item dropped)
+ECO201,ECO201-152,Nov CampusIntell set,duplicate of site item E201-0126 (our item dropped)
+ECO201,ECO201-153,Nov CampusIntell set,duplicate of site item E201-0101 (our item dropped)
+ECO201,ECO201-156,Nov CampusIntell set,duplicate of site item E201-0341 (our item dropped)
+ECO201,ECO201-157,Nov CampusIntell set,duplicate of site item SRP-009 (our item dropped)
+ECO201,ECO201-158,Nov CampusIntell set,duplicate of site item E201-0107 (our item dropped)
+ECO201,ECO201-159,Nov CampusIntell set,duplicate of site item SRP-036 (our item dropped)
+ECO201,ECO201-161,Nov CampusIntell set,duplicate of site item SRP-011 (our item dropped)
+ECO201,ECO201-162,Nov CampusIntell set,duplicate of site item E201-0140 (our item dropped)
+ECO201,ECO201-163,Nov CampusIntell set,duplicate of site item SRP-015 (our item dropped)
+ECO201,ECO201-164,Nov CampusIntell set,duplicate of site item SRP-014 (our item dropped)
+ECO201,ECO201-165,Nov CampusIntell set,duplicate of site item E201-0135 (our item dropped)
+ECO201,ECO201-166,Nov CampusIntell set,duplicate of site item E201-0146 (our item dropped)
+ECO201,ECO201-168,Nov CampusIntell set,duplicate of site item LRP-007 (our item dropped)
+ECO201,ECO201-172,Nov CampusIntell set,duplicate of site item E201-0154 (our item dropped)
+ECO201,ECO201-173,Nov CampusIntell set,duplicate of site item E201-0115 (our item dropped)
+ECO201,ECO201-174,Nov CampusIntell set,duplicate of site item LRP-015 (our item dropped)
+ECO201,ECO201-176,Nov CampusIntell set,duplicate of site item E201-0120 (our item dropped)
+ECO201,ECO201-177,Nov CampusIntell set,duplicate of site item E201-0116 (our item dropped)
+ECO201,ECO201-178,Nov CampusIntell set,duplicate of site item LRP-018 (our item dropped)
+ECO201,ECO201-181,Nov CampusIntell set,duplicate of site item LRP-010 (our item dropped)
+ECO201,ECO201-182,Nov CampusIntell set,duplicate of site item E201-0310 (our item dropped)
+ECO201,ECO201-185,Nov CampusIntell set,duplicate of site item E201-0349 (our item dropped)
+ECO201,ECO201-186,Nov CampusIntell set,duplicate of site item E201-0222 (our item dropped)
+ECO201,ECO201-192,Nov CampusIntell set,duplicate of site item CST-010 (our item dropped)
+ECO201,ECO201-194,Nov CampusIntell set,duplicate of site item E201-0332 (our item dropped)
+ECO201,ECO201-195,Nov CampusIntell set,duplicate of site item CST-018 (our item dropped)
+ECO201,ECO201-196,Nov CampusIntell set,duplicate of site item CST-019 (our item dropped)
+ECO201,ECO201-198,Nov CampusIntell set,duplicate of site item CST-020 (our item dropped)
+ECO201,ECO201-199,Nov CampusIntell set,duplicate of site item CST-021 (our item dropped)
+FIN-CM209,F209-0270,site bank,"duplicate of F209-0089 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0371,site bank,"duplicate of F209-0322 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0458,site bank,"duplicate of F209-0247 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0481,site bank,"duplicate of F209-0480-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0485,site bank,"duplicate of F209-0093 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0490,site bank,"duplicate of F209-0104 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0535,site bank,"duplicate of F209-0480-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0535-b,site bank,"duplicate of F209-0481-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0536,site bank,"duplicate of F209-0480-c (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0543,site bank,"duplicate of F209-0358 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T010,site bank,"duplicate of F209-0008 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T031,site bank,"duplicate of F209-0490-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T046,site bank,"duplicate of F209-0482 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T063,site bank,"duplicate of F209-0480 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T065,site bank,"duplicate of F209-0480-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T088,site bank,"duplicate of F209-0093 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BFSW-017,site bank,"duplicate of F209-T011-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BFSW-022,site bank,"duplicate of F209-T047-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BFSW-025,site bank,"duplicate of F209-T088-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0042,site bank,"duplicate of F209-0010-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0062,site bank,"key is a letter combination (""Both (a) and (b)"" / ""Only (b) and (c)""): its parts are also correct options, so more than one option is defensible"
+FIN-CM209,F209-0065,site bank,"duplicate of F209-0037-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0068,site bank,"key is a letter combination (""Both (a) and (b)"" / ""Only (b) and (c)""): its parts are also correct options, so more than one option is defensible"
+FIN-CM209,F209-0070,site bank,"duplicate of F209-0010 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0072,site bank,"key is a letter combination (""Both (a) and (b)"" / ""Only (b) and (c)""): its parts are also correct options, so more than one option is defensible"
+FIN-CM209,F209-0074,site bank,"key is a letter combination (""Both (a) and (b)"" / ""Only (b) and (c)""): its parts are also correct options, so more than one option is defensible"
+FIN-CM209,F209-0076,site bank,"duplicate of F209-0030 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0082,site bank,"key is a letter combination (""Both (a) and (b)"" / ""Only (b) and (c)""): its parts are also correct options, so more than one option is defensible"
+FIN-CM209,F209-0197,site bank,"duplicate of F209-0085 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0237,site bank,"duplicate of F209-0028 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0244,site bank,"key is a letter combination (""Both (a) and (b)"" / ""Only (b) and (c)""): its parts are also correct options, so more than one option is defensible"
+FIN-CM209,F209-0253,site bank,"duplicate of F209-0010 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0296,site bank,"duplicate of F209-0078 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0318,site bank,"duplicate of F209-0086 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0364,site bank,"duplicate of F209-0028 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0370,site bank,"duplicate of F209-0321 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0401,site bank,"duplicate of F209-0320 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0407,site bank,"duplicate of F209-0009 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0409,site bank,"duplicate of F209-0210 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0432,site bank,"duplicate of F209-0028 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0447,site bank,"duplicate of F209-0250 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0468,site bank,"duplicate of F209-0010 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0468-b,site bank,"duplicate of F209-0294 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0468-c,site bank,"duplicate of F209-0010-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0469,site bank,"duplicate of F209-0009 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0469-c,site bank,"duplicate of F209-0067 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0470,site bank,"duplicate of F209-0037-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0474,site bank,"duplicate of F209-0030 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0571,site bank,"duplicate of F209-0085 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T001-b,site bank,"duplicate of F209-0037-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T002,site bank,"duplicate of F209-0026 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T006,site bank,"duplicate of F209-0030 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T008-b,site bank,"duplicate of F209-0477 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,MONW-010,site bank,"duplicate of F209-T010-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,MONW-021,site bank,"duplicate of F209-T002-c (same question meaning, same answer; earlier item kept)"
+FIN-CM209,MONW-022,site bank,"duplicate of F209-T002-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,MONW-024,site bank,"duplicate of F209-T003-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0431,site bank,"duplicate of F209-0242 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0453,site bank,"duplicate of F209-0024 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0454,site bank,"duplicate of F209-0004-c (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0488,site bank,"duplicate of F209-0022-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0489,site bank,"duplicate of F209-0024 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0492,site bank,"duplicate of F209-0439 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0495,site bank,"duplicate of F209-0109 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0533-b,site bank,"duplicate of F209-0022-c (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T022,site bank,"duplicate of F209-0022-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T024,site bank,"duplicate of F209-0024 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,HIS-014,site bank,"duplicate of F209-T114-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0004-b,site bank,"duplicate of HIS-019 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0035,site bank,"duplicate of BFSW-002 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0035-b,site bank,"duplicate of BFSW-001 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0134,site bank,"duplicate of BFSW-002 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0135,site bank,"duplicate of F209-0004-c (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0238,site bank,"doubtful: reserve requirement is also an administrative (non-market) tool, so two options are defensible"
+FIN-CM209,F209-0262,site bank,"duplicate of F209-0054 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0267,site bank,"duplicate of F209-0060 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0314,site bank,"duplicate of F209-0133 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0325,site bank,"duplicate of BFSW-001 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0374,site bank,"duplicate of BFSW-002 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0437,site bank,"duplicate of F209-0054 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0446,site bank,"duplicate of F209-0057 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0515,site bank,"duplicate of HIS-009 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0516,site bank,"duplicate of HIS-020 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0517,site bank,"duplicate of F209-0017 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0522,site bank,"duplicate of F209-0519-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0563,site bank,"duplicate of F209-0185 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0564-c,site bank,"duplicate of F209-0268 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0584,site bank,"duplicate of F209-0187 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T018,site bank,"duplicate of F209-0516-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T018-b,site bank,"duplicate of HIS-020 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T053,site bank,"duplicate of F209-0435 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T053-b,site bank,"duplicate of F209-0053-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T053-c,site bank,"duplicate of F209-0261 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T082-b,site bank,"duplicate of HIS-048 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T083,site bank,"duplicate of HIS-051 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T104,site bank,"duplicate of HIS-056 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,CBNW-004,site bank,"duplicate of F209-T087-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,CBNW-025,site bank,"duplicate of F209-T017 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0091,site bank,"duplicate of BFSW-018 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0108,site bank,"duplicate of HIS-059 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0117,site bank,"duplicate of HIS-034 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0123,site bank,"key is a letter combination (""Both (a) and (b)"" / ""Only (b) and (c)""): its parts are also correct options, so more than one option is defensible"
+FIN-CM209,F209-0150,site bank,"key is a letter combination (""Both (a) and (b)"" / ""Only (b) and (c)""): its parts are also correct options, so more than one option is defensible"
+FIN-CM209,F209-0302,site bank,"duplicate of F209-0151 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0313,site bank,"duplicate of F209-0153 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0397,site bank,"duplicate of F209-0172 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0425,site bank,"duplicate of F209-0172 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0493,site bank,"duplicate of HIS-035 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0496-b,site bank,"duplicate of F209-0022-c (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0503,site bank,"duplicate of F209-0092 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0525,site bank,"duplicate of F209-0144 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0525-b,site bank,"duplicate of F209-0143 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0577,site bank,"duplicate of F209-0530 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T023-b,site bank,"duplicate of HIS-029 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T038-b,site bank,"duplicate of F209-0494-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T039,site bank,"duplicate of HIS-035 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T040,site bank,"duplicate of F209-0497 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T041,site bank,"duplicate of F209-0114 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T043,site bank,"duplicate of F209-0504-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T043-b,site bank,"duplicate of F209-0504 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T055,site bank,"duplicate of F209-0512 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T055-b,site bank,"duplicate of F209-0131 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T077,site bank,"duplicate of HIS-039 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T077-b,site bank,"duplicate of HIS-040 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T089,site bank,"duplicate of F209-0114 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T091,site bank,"duplicate of F209-0557 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T093,site bank,"duplicate of BFSW-015 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T094-b,site bank,"duplicate of F209-0149 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T095-b,site bank,"duplicate of F209-0426 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,STRW-002,site bank,"duplicate of F209-0557 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,STRW-006,site bank,"duplicate of F209-T038 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,STRW-018,site bank,"duplicate of F209-T088-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,STRW-023,site bank,"duplicate of F209-T095 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0162,site bank,"key is a letter combination (""Both (a) and (b)"" / ""Only (b) and (c)""): its parts are also correct options, so more than one option is defensible"
+FIN-CM209,F209-0291,site bank,"duplicate of F209-0157 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0306,site bank,"duplicate of F209-0160 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0442,site bank,"duplicate of F209-0160 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0534,site bank,"duplicate of F209-0157 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T057,site bank,"duplicate of STRW-015 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T064,site bank,"duplicate of F209-0160 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T064-b,site bank,"duplicate of F209-0539-c (same question meaning, same answer; earlier item kept)"
+FIN-CM209,MMK-003,site bank,"duplicate of F209-0480-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,MMK-004,site bank,"duplicate of F209-0480-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,MMK-005,site bank,"duplicate of F209-0172 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,MMK-008,site bank,"duplicate of STRW-001 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,MMK-022,site bank,"duplicate of F209-0054-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,MMK-025,site bank,"duplicate of HIS-022 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,MMK-045,site bank,"duplicate of STRW-015 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,ORG-056,site bank,"duplicate of F209-T084 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,ORG-059,site bank,"duplicate of F209-T084-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T013,site bank,"duplicate of BFSW-020 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BOE-071,site bank,"duplicate of ORG-063 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0540-b,site bank,"duplicate of F209-0161 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,PAY-012,site bank,"duplicate of F209-T036-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,PAY-018,site bank,"duplicate of F209-T036-c (same question meaning, same answer; earlier item kept)"
+FIN-CM209,PAY-039,site bank,"duplicate of F209-0540 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,PAY-044,site bank,"duplicate of F209-T110 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,PAY-045,site bank,"duplicate of F209-T110-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,PAY-054,site bank,"duplicate of F209-T108 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,PAY-057,site bank,"duplicate of F209-T116 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,PAY-058,site bank,"duplicate of F209-T118 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,PAY-059,site bank,"duplicate of F209-T117 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0574,site bank,"duplicate of F209-0045 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BCR-041,site bank,"duplicate of BOE-064 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BCR-052,site bank,"duplicate of BOE-061 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BCR-053,site bank,"duplicate of BOE-057 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BCR-054,site bank,"duplicate of BOE-060 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BCR-055,site bank,"duplicate of BOE-058 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BCR-059,site bank,"duplicate of BOE-059 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BCR-083,site bank,"duplicate of F209-T033-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T034-b,site bank,"duplicate of PAY-026 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T035,site bank,"duplicate of PAY-030 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T036,site bank,"duplicate of PAY-035 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-002,site bank,"duplicate of PAY-026 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-004,site bank,"duplicate of PAY-027 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-005,site bank,"duplicate of PAY-028 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-006,site bank,"duplicate of PAY-029 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-007,site bank,"duplicate of PAY-033 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-010,site bank,"duplicate of PAY-036 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-011,site bank,"duplicate of PAY-035 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-012,site bank,"duplicate of PAY-030 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-013,site bank,"duplicate of PAY-031 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-022,site bank,"duplicate of PAY-032 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-039,site bank,"duplicate of BCR-081 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-046,site bank,"duplicate of STRW-011 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,EXP-050,site bank,"duplicate of F209-T038 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,LEN-008,site bank,"duplicate of F209-T025-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,LEN-023,site bank,"duplicate of F209-T025 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,LEN-051,site bank,"duplicate of BCR-024 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,LEN-078,site bank,"duplicate of LEN-077 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0491,site bank,"duplicate of F209-0362 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BAL-026,site bank,"duplicate of F209-T026 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BAL-028,site bank,"duplicate of F209-T026-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BAL-041,site bank,"duplicate of F209-T029 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,BAL-043,site bank,"duplicate of BFSW-007 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0053,site bank,"duplicate of F209-0034 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0326,site bank,"duplicate of BAL-027 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-0491-b,site bank,"duplicate of BAL-027 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T050,site bank,"duplicate of F209-0487 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,F209-T051-b,site bank,"duplicate of F209-T050-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,ALM-015,site bank,"duplicate of F209-T051 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,ALM-020,site bank,"duplicate of F209-T026-b (same question meaning, same answer; earlier item kept)"
+FIN-CM209,CIB-009,site bank,"duplicate of F209-T098 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,CIB-011,site bank,"duplicate of CIB-001 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,CIB-012,site bank,"duplicate of F209-T098 (same question meaning, same answer; earlier item kept)"
+FIN-CM209,FIN209-001,Nov CampusIntell set,duplicate of site item F209-0001 (site id kept)
+FIN-CM209,FIN209-003,Nov CampusIntell set,duplicate of site item F209-0273 (site id kept)
+FIN-CM209,FIN209-004,Nov CampusIntell set,duplicate of site item F209-0006-b (site id kept)
+FIN-CM209,FIN209-005,Nov CampusIntell set,duplicate of site item F209-0006 (site id kept)
+FIN-CM209,FIN209-006,Nov CampusIntell set,duplicate of site item F209-0002 (site id kept)
+FIN-CM209,FIN209-007,Nov CampusIntell set,duplicate of site item F209-0036 (site id kept)
+FIN-CM209,FIN209-008,Nov CampusIntell set,duplicate of site item F209-0043 (site id kept)
+FIN-CM209,FIN209-009,Nov CampusIntell set,duplicate of site item F209-0047 (site id kept)
+FIN-CM209,FIN209-010,Nov CampusIntell set,duplicate of site item F209-0008 (site id kept)
+FIN-CM209,FIN209-011,Nov CampusIntell set,duplicate of site item F209-0003 (site id kept)
+FIN-CM209,FIN209-012,Nov CampusIntell set,duplicate of site item F209-0028 (site id kept)
+FIN-CM209,FIN209-013,Nov CampusIntell set,duplicate of site item F209-0037 (site id kept)
+FIN-CM209,FIN209-014,Nov CampusIntell set,duplicate of site item F209-0009 (site id kept)
+FIN-CM209,FIN209-015,Nov CampusIntell set,duplicate of site item F209-0026 (site id kept)
+FIN-CM209,FIN209-016,Nov CampusIntell set,duplicate of site item F209-0027 (site id kept)
+FIN-CM209,FIN209-017,Nov CampusIntell set,duplicate of site item F209-0010-b (site id kept)
+FIN-CM209,FIN209-018,Nov CampusIntell set,duplicate of site item F209-0041 (site id kept)
+FIN-CM209,FIN209-020,Nov CampusIntell set,duplicate of site item F209-0011 (site id kept)
+FIN-CM209,FIN209-021,Nov CampusIntell set,duplicate of site item F209-0030 (site id kept)
+FIN-CM209,FIN209-026,Nov CampusIntell set,duplicate of site item F209-0085 (site id kept)
+FIN-CM209,FIN209-030,Nov CampusIntell set,duplicate of site item F209-0459 (site id kept)
+FIN-CM209,FIN209-031,Nov CampusIntell set,duplicate of site item F209-0016-b (site id kept)
+FIN-CM209,FIN209-032,Nov CampusIntell set,duplicate of site item F209-0100 (site id kept)
+FIN-CM209,FIN209-033,Nov CampusIntell set,duplicate of site item F209-0304 (site id kept)
+FIN-CM209,FIN209-034,Nov CampusIntell set,duplicate of site item HIS-013 (site id kept)
+FIN-CM209,FIN209-035,Nov CampusIntell set,duplicate of site item F209-0439 (site id kept)
+FIN-CM209,FIN209-036,Nov CampusIntell set,duplicate of site item F209-0133 (site id kept)
+FIN-CM209,FIN209-037,Nov CampusIntell set,duplicate of site item HIS-019 (site id kept)
+FIN-CM209,FIN209-040,Nov CampusIntell set,duplicate of site item F209-0032 (site id kept)
+FIN-CM209,FIN209-041,Nov CampusIntell set,duplicate of site item BFSW-001 (site id kept)
+FIN-CM209,FIN209-042,Nov CampusIntell set,duplicate of site item BFSW-002 (site id kept)
+FIN-CM209,FIN209-043,Nov CampusIntell set,duplicate of site item F209-0021-c (site id kept)
+FIN-CM209,FIN209-044,Nov CampusIntell set,duplicate of site item F209-0187 (site id kept)
+FIN-CM209,FIN209-045,Nov CampusIntell set,duplicate of site item F209-0435 (site id kept)
+FIN-CM209,FIN209-046,Nov CampusIntell set,duplicate of site item F209-0034 (site id kept)
+FIN-CM209,FIN209-047,Nov CampusIntell set,duplicate of site item F209-0261 (site id kept)
+FIN-CM209,FIN209-048,Nov CampusIntell set,duplicate of site item F209-0022-c (site id kept)
+FIN-CM209,FIN209-049,Nov CampusIntell set,duplicate of site item HIS-051 (site id kept)
+FIN-CM209,FIN209-051,Nov CampusIntell set,duplicate of site item BFSW-015 (site id kept)
+FIN-CM209,FIN209-052,Nov CampusIntell set,duplicate of site item F209-0289 (site id kept)
+FIN-CM209,FIN209-054,Nov CampusIntell set,duplicate of site item HIS-022 (site id kept)
+FIN-CM209,FIN209-055,Nov CampusIntell set,duplicate of site item F209-0480-b (site id kept)
+FIN-CM209,FIN209-056,Nov CampusIntell set,duplicate of site item F209-0539 (site id kept)
+FIN-CM209,FIN209-057,Nov CampusIntell set,duplicate of site item MMK-037 (site id kept)
+FIN-CM209,FIN209-058,Nov CampusIntell set,duplicate of site item HIS-059 (site id kept)
+FIN-CM209,FIN209-059,Nov CampusIntell set,duplicate of site item F209-0497 (site id kept)
+FIN-CM209,FIN209-062,Nov CampusIntell set,duplicate of site item F209-0046 (site id kept)
+FIN-CM209,FIN209-063,Nov CampusIntell set,duplicate of site item BOE-001 (site id kept)
+FIN-CM209,FIN209-064,Nov CampusIntell set,duplicate of site item BOE-002 (site id kept)
+FIN-CM209,FIN209-065,Nov CampusIntell set,duplicate of site item F209-0328 (site id kept)
+FIN-CM209,FIN209-070,Nov CampusIntell set,duplicate of site item BOE-053 (site id kept)
+FIN-CM209,FIN209-071,Nov CampusIntell set,duplicate of site item BOE-035 (site id kept)
+FIN-CM209,FIN209-076,Nov CampusIntell set,duplicate of site item EXP-033 (site id kept)
+FIN-CM209,FIN209-078,Nov CampusIntell set,duplicate of site item BCR-014 (site id kept)
+FIN-CM209,FIN209-079,Nov CampusIntell set,duplicate of site item BCR-015 (site id kept)
+FIN-CM209,FIN209-082,Nov CampusIntell set,duplicate of site item BCR-018 (site id kept)
+FIN-CM209,FIN209-084,Nov CampusIntell set,duplicate of site item BCR-031 (site id kept)
+FIN-CM209,FIN209-086,Nov CampusIntell set,duplicate of site item BCR-012 (site id kept)
+FIN-CM209,FIN209-091,Nov CampusIntell set,duplicate of site item F209-0362 (site id kept)
+FIN-CM209,FIN209-093,Nov CampusIntell set,duplicate of site item F209-0487 (site id kept)
+FIN-CM209,FIN209-094,Nov CampusIntell set,duplicate of site item ALM-022 (site id kept)
+FIN-CM209,FIN209-095,Nov CampusIntell set,duplicate of site item BAL-048 (site id kept)
+FIN-CM209,FIN209-097,Nov CampusIntell set,duplicate of site item F209-T031-c (site id kept)
+FIN-CM209,FIN209-098,Nov CampusIntell set,duplicate of site item F209-T031-b (site id kept)
+FIN-CM209,FIN209-099,Nov CampusIntell set,duplicate of site item F209-0049 (site id kept)
+FIN-CM209,FIN209-100,Nov CampusIntell set,duplicate of site item CIB-001 (site id kept)
+FIN-CM209,FIN209-101,Nov CampusIntell set,duplicate of site item CIB-003 (site id kept)
+FIN101,FIN-0101,site bank,"duplicate of FIN-0001 (same question, same answer)"
+FIN101,FIN-0026,site bank,"doubtful: ""Both B and C"" key leaves the single option B also defensible; innovation objective is not in the course outline"
+FIN101,FIN-0103,site bank,"duplicate of FIN-0002 (same question, same answer)"
+FIN101,FIN-0136,site bank,"duplicate of FIN-0015 (same question meaning, same answer)"
+FIN101,FIN-0137,site bank,"duplicate of FIN-0065 (same question, same answer)"
+FIN101,FIN-0108,site bank,"duplicate of FIN-0036 (same question meaning, same answer)"
+FIN101,FIN-0185,site bank,"doubtful: the guide lists customers among users of ratio analysis, so ""debtors"" (credit customers) as the non-user is not safe"
+FIN101,FIN101-001,Nov CampusIntell set,duplicate of site item FIN-0001 (site id kept)
+FIN101,FIN101-002,Nov CampusIntell set,duplicate of site item F101N1-002 (site id kept)
+FIN101,FIN101-003,Nov CampusIntell set,duplicate of site item F101N1-004 (site id kept)
+FIN101,FIN101-004,Nov CampusIntell set,duplicate of site item FIN-0002 (site id kept)
+FIN101,FIN101-005,Nov CampusIntell set,duplicate of site item FIN-0206 (site id kept)
+FIN101,FIN101-006,Nov CampusIntell set,duplicate of site item FIN-0120 (site id kept)
+FIN101,FIN101-008,Nov CampusIntell set,duplicate of site item F101N1-011 (site id kept)
+FIN101,FIN101-009,Nov CampusIntell set,duplicate of site item FIN-0107 (site id kept)
+FIN101,FIN101-010,Nov CampusIntell set,duplicate of site item FIN-0113 (site id kept)
+FIN101,FIN101-011,Nov CampusIntell set,duplicate of site item FIN-0114 (site id kept)
+FIN101,FIN101-012,Nov CampusIntell set,duplicate of site item FIN-0126 (site id kept)
+FIN101,FIN101-013,Nov CampusIntell set,duplicate of site item FIN-0132 (site id kept)
+FIN101,FIN101-014,Nov CampusIntell set,duplicate of site item FIN-0122 (site id kept)
+FIN101,FIN101-015,Nov CampusIntell set,duplicate of site item FIN-0117 (site id kept)
+FIN101,FIN101-016,Nov CampusIntell set,duplicate of site item FIN-0149 (site id kept)
+FIN101,FIN101-017,Nov CampusIntell set,duplicate of site item FIN-0134 (site id kept)
+FIN101,FIN101-018,Nov CampusIntell set,duplicate of site item FIN-0150 (site id kept)
+FIN101,FIN101-020,Nov CampusIntell set,duplicate of site item F101N1-015 (site id kept)
+FIN101,FIN101-022,Nov CampusIntell set,duplicate of site item F101N1-019 (site id kept)
+FIN101,FIN101-024,Nov CampusIntell set,duplicate of site item FIN-0229 (site id kept)
+FIN101,FIN101-025,Nov CampusIntell set,duplicate of site item F101N1-021 (site id kept)
+FIN101,FIN101-029,Nov CampusIntell set,duplicate of site item F101N1-024 (site id kept)
+FIN101,FIN101-031,Nov CampusIntell set,duplicate of site item FIN-0350 (site id kept)
+FIN101,FIN101-033,Nov CampusIntell set,duplicate of site item FIN-0369 (site id kept)
+FIN101,FIN101-035,Nov CampusIntell set,duplicate of site item FIN-0065 (site id kept)
+FIN101,FIN101-036,Nov CampusIntell set,duplicate of site item FIN-0059 (site id kept)
+FIN101,FIN101-053,Nov CampusIntell set,duplicate of site item FIN-0157 (site id kept)
+FIN101,FIN101-058,Nov CampusIntell set,duplicate of site item FIN-0179 (site id kept)
+FIN101,FIN101-059,Nov CampusIntell set,duplicate of site item FIN-0151 (site id kept)
+FIN101,FIN101-060,Nov CampusIntell set,duplicate of site item FIN-0130 (site id kept)
+FIN101,FIN101-061,Nov CampusIntell set,duplicate of site item FIN-0039 (site id kept)
+FIN101,FIN101-062,Nov CampusIntell set,duplicate of site item FIN-0036 (site id kept)
+FIN101,FIN101-063,Nov CampusIntell set,duplicate of site item FIN-0351 (site id kept)
+FIN101,FIN101-065,Nov CampusIntell set,duplicate of site item FIN-0155 (site id kept)
+FIN101,FIN101-069,Nov CampusIntell set,duplicate of site item FIN-0037 (site id kept)
+FIN101,FIN101-074,Nov CampusIntell set,duplicate of site item FIN-0154 (site id kept)
+FIN101,FIN101-077,Nov CampusIntell set,duplicate of site item FIN-0105 (site id kept)
+FIN101,FIN101-078,Nov CampusIntell set,duplicate of site item FIN-0115 (site id kept)
+FIN101,FIN101-079,Nov CampusIntell set,duplicate of site item FIN-0135 (site id kept)
+FIN101,FIN101-080,Nov CampusIntell set,duplicate of site item FIN-0128 (site id kept)
+FIN101,FIN101-082,Nov CampusIntell set,duplicate of site item FIN-0140 (site id kept)
+FIN101,FIN101-083,Nov CampusIntell set,duplicate of site item FIN-0141 (site id kept)
+FIN101,FIN101-084,Nov CampusIntell set,duplicate of site item FIN-0146 (site id kept)
+FIN101,FIN101-085,Nov CampusIntell set,duplicate of site item FIN-0125 (site id kept)
+FIN101,FIN101-086,Nov CampusIntell set,duplicate of site item FIN-0139 (site id kept)
+FIN101,FIN101-087,Nov CampusIntell set,duplicate of site item FIN-0143 (site id kept)
+FIN101,FIN101-097,Nov CampusIntell set,duplicate of site item FIN-0083 (site id kept)
+FIN101,FIN101-098,Nov CampusIntell set,duplicate of site item FIN-0110 (site id kept)
+FIN101,FIN101-107,Nov CampusIntell set,duplicate of site item FIN-0142 (site id kept)
+FIN101,FIN101-108,Nov CampusIntell set,duplicate of site item FIN-0116 (site id kept)
+FIN101,FIN101-121,Nov CampusIntell set,duplicate of site item FIN-0079 (site id kept)
+FIN101,FIN101-123,Nov CampusIntell set,duplicate of site item FIN-0104 (site id kept)
+FIN101,FIN101-124,Nov CampusIntell set,duplicate of site item FIN-0119 (site id kept)
+FIN101,FIN101-126,Nov CampusIntell set,duplicate of site item FIN-0106 (site id kept)
+FIN101,FIN101-127,Nov CampusIntell set,duplicate of site item FIN-0048 (site id kept)
+FIN101,FIN101-128,Nov CampusIntell set,duplicate of site item FIN-0148 (site id kept)
+FIN101,FIN101-130,Nov CampusIntell set,duplicate of site item FIN-0123 (site id kept)
+FIN101,FIN101-131,Nov CampusIntell set,duplicate of site item FIN-0133 (site id kept)
+FIN101,FIN101-135,Nov CampusIntell set,duplicate of site item F101N1-037 (site id kept)
+FIN101,FIN101-136,Nov CampusIntell set,duplicate of site item FIN-0341 (site id kept)
+FIN101,FIN101-138,Nov CampusIntell set,duplicate of site item FIN-0056 (site id kept)
+FIN101,FIN101-139,Nov CampusIntell set,duplicate of site item FIN-0131 (site id kept)
+FIN101,FIN101-140,Nov CampusIntell set,duplicate of site item FIN-0138 (site id kept)
+FIN101,FIN101-141,Nov CampusIntell set,duplicate of site item FIN-0102 (site id kept)
+FIN101,FIN101-142,Nov CampusIntell set,duplicate of site item FIN-0129 (site id kept)
+FIN101,FIN101-143,Nov CampusIntell set,duplicate of site item FIN-0109 (site id kept)
+FIN101,FIN101-144,Nov CampusIntell set,duplicate of site item FIN-0145 (site id kept)
+FIN101,FIN101-147,Nov CampusIntell set,duplicate of site item F101N1-047 (site id kept)
+FIN101,FIN101-148,Nov CampusIntell set,duplicate of site item F101N1-048 (site id kept)
+FIN101,FIN101-150,Nov CampusIntell set,duplicate of site item F101N1-056 (site id kept)
+FIN101,FIN101-151,Nov CampusIntell set,duplicate of site item FIN-0091 (site id kept)
+FIN101,FIN101-153,Nov CampusIntell set,duplicate of site item F101N1-063 (site id kept)
+LAG-ACS209,INT-047,site bank,duplicate of S209-0303
+LAG-ACS209,S209-0214,site bank,duplicate of S209-0204
+LAG-ACS209,S209-0219,site bank,duplicate of S209-0037
+LAG-ACS209,DSP-034,site bank,duplicate of LOC-048
+LAG-ACS209,ACS209-001,Nov CampusIntell set,our item dropped: duplicate of site item S209-0323
+LAG-ACS209,ACS209-002,Nov CampusIntell set,our item dropped: duplicate of site item S209-0293
+LAG-ACS209,ACS209-003,Nov CampusIntell set,our item dropped: duplicate of site item S209-0303
+LAG-ACS209,ACS209-004,Nov CampusIntell set,our item dropped: duplicate of site item S209-0324
+LAG-ACS209,ACS209-005,Nov CampusIntell set,our item dropped: duplicate of site item S209-0304
+LAG-ACS209,ACS209-007,Nov CampusIntell set,our item dropped: duplicate of site item S209-0329
+LAG-ACS209,ACS209-009,Nov CampusIntell set,our item dropped: duplicate of site item S209-0331
+LAG-ACS209,ACS209-011,Nov CampusIntell set,our item dropped: duplicate of site item INT-069
+LAG-ACS209,ACS209-012,Nov CampusIntell set,our item dropped: duplicate of site item S209-0332
+LAG-ACS209,ACS209-013,Nov CampusIntell set,our item dropped: duplicate of site item S209-0333
+LAG-ACS209,ACS209-014,Nov CampusIntell set,our item dropped: duplicate of site item S209-0339
+LAG-ACS209,ACS209-016,Nov CampusIntell set,our item dropped: duplicate of site item S209-0337
+LAG-ACS209,ACS209-019,Nov CampusIntell set,our item dropped: duplicate of site item S209-0305
+LAG-ACS209,ACS209-020,Nov CampusIntell set,our item dropped: duplicate of site item S209-0335
+LAG-ACS209,ACS209-021,Nov CampusIntell set,our item dropped: duplicate of site item S209-0223
+LAG-ACS209,ACS209-027,Nov CampusIntell set,our item dropped: duplicate of site item LOC-015
+LAG-ACS209,ACS209-028,Nov CampusIntell set,our item dropped: duplicate of site item S209-0315
+LAG-ACS209,ACS209-029,Nov CampusIntell set,our item dropped: duplicate of site item ELT-099
+LAG-ACS209,ACS209-034,Nov CampusIntell set,our item dropped: duplicate of site item DSP-011
+LAG-ACS209,ACS209-036,Nov CampusIntell set,our item dropped: duplicate of site item S209-0296
+LAG-ACS209,ACS209-041,Nov CampusIntell set,our item dropped: duplicate of site item ELT-021
+LAG-ACS209,ACS209-043,Nov CampusIntell set,our item dropped: duplicate of site item DSP-008
+LAG-ACS209,ACS209-044,Nov CampusIntell set,our item dropped: duplicate of site item ELT-009
+LAG-ACS209,ACS209-045,Nov CampusIntell set,our item dropped: duplicate of site item S209-0295
+LAG-ACS209,ACS209-046,Nov CampusIntell set,our item dropped: duplicate of site item SKK-020
+LAG-ACS209,ACS209-047,Nov CampusIntell set,our item dropped: duplicate of site item S209-0120
+LAG-ACS209,ACS209-050,Nov CampusIntell set,our item dropped: duplicate of site item S209-0317
+LAG-ACS209,ACS209-051,Nov CampusIntell set,our item dropped: duplicate of site item SKK-034
+LAG-ACS209,ACS209-053,Nov CampusIntell set,our item dropped: duplicate of site item S209-0298
+LAG-ACS209,ACS209-055,Nov CampusIntell set,our item dropped: duplicate of site item PRB-044
+LAG-ACS209,ACS209-057,Nov CampusIntell set,our item dropped: duplicate of site item PRB-048
+LAG-ACS209,ACS209-058,Nov CampusIntell set,our item dropped: duplicate of site item PRB-030
+LAG-ACS209,ACS209-060,Nov CampusIntell set,our item dropped: duplicate of site item PRB-043
+LAG-ACS209,ACS209-063,Nov CampusIntell set,our item dropped: duplicate of site item PRB-060
+LAG-ACS209,ACS209-064,Nov CampusIntell set,our item dropped: duplicate of site item RVE-008
+LAG-ACS209,ACS209-065,Nov CampusIntell set,our item dropped: duplicate of site item RVE-016
+LAG-ACS209,ACS209-066,Nov CampusIntell set,our item dropped: duplicate of site item RVE-018
+LAG-ACS209,ACS209-070,Nov CampusIntell set,our item dropped: duplicate of site item RVE-007
+LAG-ACS209,ACS209-071,Nov CampusIntell set,our item dropped: duplicate of site item RVE-025
+LAG-ACS209,ACS209-072,Nov CampusIntell set,our item dropped: duplicate of site item S209-0300
+LAG-ACS209,ACS209-076,Nov CampusIntell set,our item dropped: duplicate of site item S209-0368
+LAG-ACS209,ACS209-078,Nov CampusIntell set,our item dropped: duplicate of site item DST-048
+LAG-ACS209,ACS209-079,Nov CampusIntell set,our item dropped: duplicate of site item DST-006
+LAG-ACS209,ACS209-080,Nov CampusIntell set,our item dropped: duplicate of site item DST-014
+LAG-ACS209,ACS209-084,Nov CampusIntell set,our item dropped: duplicate of site item S209-0371
+LAG-ACS209,ACS209-085,Nov CampusIntell set,our item dropped: duplicate of site item DST-027
+LAG-ACS209,ACS209-086,Nov CampusIntell set,our item dropped: duplicate of site item S209-0369
+INS101,INS-0281,site bank,duplicate of INS-0082
+INS101,INS-1043,site bank,duplicate of INS-0082
+INS101,INS-1050,site bank,duplicate of INS-0078
+INS101,INS-1045,site bank,duplicate of INS-0101
+INS101,INS-1047,site bank,duplicate of INS-0062
+INS101,INS-1051,site bank,duplicate of INS-0095
+INS101,INS-1060,site bank,duplicate of INS-0107
+INS101,INS-1213,site bank,duplicate of INS-0011
+INS101,INS-1044,site bank,duplicate of INS-0108
+INS101,I101N1-041,site bank,states the repealed Workmen's Compensation Decree 1987 as the governing law; the Employee's Compensation Act 2010 replaced it and no option is correct today
+INS101,INS-1054,site bank,duplicate of INS-0004
+INS101,I101N1-084,site bank,board-size figure (7 to 15) is not in the course guide and could not be confirmed as the current NAICOM rule
+INS101,I101N1-100,site bank,1976 Decree capital figures are not in the course guide and could not be verified
+INS101,MCQ2-001,Nov CampusIntell set,our item dropped: duplicate of site item INS-0364
+INS101,MCQ2-002,Nov CampusIntell set,our item dropped: duplicate of site item INS-0365
+INS101,MCQ2-003,Nov CampusIntell set,our item dropped: duplicate of site item INS-0366
+INS101,MCQ2-004,Nov CampusIntell set,our item dropped: duplicate of site item INS-0367
+INS101,MCQ2-005,Nov CampusIntell set,our item dropped: duplicate of site item INS-0368
+INS101,MCQ2-006,Nov CampusIntell set,our item dropped: duplicate of site item INS-0369
+INS101,MCQ2-007,Nov CampusIntell set,our item dropped: duplicate of site item INS-0370
+INS101,MCQ2-008,Nov CampusIntell set,our item dropped: duplicate of site item INS-0371
+INS101,MCQ2-009,Nov CampusIntell set,our item dropped: duplicate of site item INS-0372
+INS101,MCQ2-010,Nov CampusIntell set,our item dropped: duplicate of site item INS-0373
+INS101,MCQ2-011,Nov CampusIntell set,our item dropped: duplicate of site item INS-0374
+INS101,MCQ2-012,Nov CampusIntell set,our item dropped: duplicate of site item INS-0375
+INS101,MCQ2-013,Nov CampusIntell set,our item dropped: duplicate of site item INS-0376
+INS101,MCQ2-014,Nov CampusIntell set,our item dropped: duplicate of site item INS-0377
+INS101,MCQ2-015,Nov CampusIntell set,our item dropped: duplicate of site item INS-0378
+INS101,MCQ2-016,Nov CampusIntell set,our item dropped: duplicate of site item INS-0379
+INS101,MCQ2-017,Nov CampusIntell set,our item dropped: duplicate of site item INS-0380
+INS101,MCQ2-018,Nov CampusIntell set,our item dropped: duplicate of site item INS-0381
+INS101,MCQ2-019,Nov CampusIntell set,our item dropped: duplicate of site item INS-0382
+INS101,MCQ2-020,Nov CampusIntell set,our item dropped: duplicate of site item INS-0383
+INS101,MCQ2-021,Nov CampusIntell set,our item dropped: duplicate of site item INS-0384
+INS101,MCQ2-022,Nov CampusIntell set,our item dropped: duplicate of site item INS-0385
+INS101,MCQ2-023,Nov CampusIntell set,our item dropped: duplicate of site item INS-0386
+INS101,MCQ2-024,Nov CampusIntell set,our item dropped: duplicate of site item INS-0387
+INS101,MCQ2-025,Nov CampusIntell set,our item dropped: duplicate of site item INS-0388
+INS101,MCQ2-027,Nov CampusIntell set,our item dropped: duplicate of site item INS-0390
+INS101,MCQ2-028,Nov CampusIntell set,our item dropped: duplicate of site item INS-0391
+INS101,MCQ2-029,Nov CampusIntell set,our item dropped: duplicate of site item INS-0380
+INS101,MCQ2-030,Nov CampusIntell set,our item dropped: duplicate of site item INS-0365
+INS101,MCQ2-031,Nov CampusIntell set,our item dropped: duplicate of site item INS-0453
+INS101,MCQ2-032,Nov CampusIntell set,our item dropped: duplicate of site item INS-0395
+INS101,MCQ2-033,Nov CampusIntell set,our item dropped: duplicate of site item INS-0396
+INS101,MCQ2-034,Nov CampusIntell set,our item dropped: duplicate of site item INS-0397
+INS101,MCQ2-035,Nov CampusIntell set,our item dropped: duplicate of site item INS-0398
+INS101,MCQ2-036,Nov CampusIntell set,our item dropped: duplicate of site item INS-0399
+INS101,MCQ2-037,Nov CampusIntell set,our item dropped: duplicate of site item INS-0400
+INS101,MCQ2-038,Nov CampusIntell set,our item dropped: duplicate of site item INS-0401
+INS101,MCQ2-039,Nov CampusIntell set,our item dropped: duplicate of site item INS-0402
+INS101,MCQ2-040,Nov CampusIntell set,our item dropped: duplicate of site item INS-0403
+INS101,MCQ2-041,Nov CampusIntell set,our item dropped: duplicate of site item INS-0404
+INS101,MCQ2-042,Nov CampusIntell set,our item dropped: duplicate of site item INS-0405
+INS101,MCQ2-043,Nov CampusIntell set,our item dropped: duplicate of site item INS-0406
+INS101,MCQ2-044,Nov CampusIntell set,our item dropped: duplicate of site item INS-0407
+INS101,MCQ2-045,Nov CampusIntell set,our item dropped: duplicate of site item INS-0408
+INS101,MCQ2-046,Nov CampusIntell set,our item dropped: duplicate of site item INS-0409
+INS101,MCQ2-047,Nov CampusIntell set,our item dropped: duplicate of site item INS-0410
+INS101,MCQ2-048,Nov CampusIntell set,our item dropped: duplicate of site item INS-0411
+INS101,MCQ2-049,Nov CampusIntell set,our item dropped: duplicate of site item INS-0412
+INS101,MCQ2-050,Nov CampusIntell set,our item dropped: duplicate of site item INS-0413
+INS101,MCQ2-051,Nov CampusIntell set,our item dropped: duplicate of site item INS-0414
+INS101,MCQ2-052,Nov CampusIntell set,our item dropped: duplicate of site item INS-0385
+INS101,MCQ2-053,Nov CampusIntell set,our item dropped: duplicate of site item INS-0379
+INS101,MCQ2-054,Nov CampusIntell set,our item dropped: duplicate of site item INS-0417
+INS101,MCQ2-055,Nov CampusIntell set,our item dropped: duplicate of site item INS-0418
+INS101,MCQ2-056,Nov CampusIntell set,our item dropped: duplicate of site item INS-0419
+INS101,MCQ2-057,Nov CampusIntell set,our item dropped: duplicate of site item INS-0420
+INS101,MCQ2-058,Nov CampusIntell set,our item dropped: duplicate of site item INS-0421
+INS101,MCQ2-059,Nov CampusIntell set,our item dropped: duplicate of site item INS-0422
+INS101,MCQ2-060,Nov CampusIntell set,our item dropped: duplicate of site item INS-0423
+INS101,MCQ2-061,Nov CampusIntell set,our item dropped: duplicate of site item INS-0424
+INS101,MCQ2-062,Nov CampusIntell set,our item dropped: duplicate of site item INS-0425
+INS101,MCQ2-063,Nov CampusIntell set,our item dropped: duplicate of site item INS-0426
+INS101,MCQ2-064,Nov CampusIntell set,our item dropped: duplicate of site item INS-0427
+INS101,MCQ2-065,Nov CampusIntell set,our item dropped: duplicate of site item INS-0428
+INS101,MCQ2-066,Nov CampusIntell set,our item dropped: duplicate of site item INS-0429
+INS101,MCQ2-067,Nov CampusIntell set,our item dropped: duplicate of site item INS-0430
+INS101,MCQ2-068,Nov CampusIntell set,our item dropped: duplicate of site item INS-0431
+INS101,MCQ2-069,Nov CampusIntell set,our item dropped: duplicate of site item INS-0432
+INS101,MCQ2-070,Nov CampusIntell set,our item dropped: duplicate of site item INS-0433
+INS101,MCQ2-071,Nov CampusIntell set,our item dropped: duplicate of site item INS-0434
+INS101,MCQ2-072,Nov CampusIntell set,our item dropped: duplicate of site item INS-0435
+INS101,MCQ2-073,Nov CampusIntell set,our item dropped: duplicate of site item INS-0436
+INS101,MCQ2-074,Nov CampusIntell set,our item dropped: duplicate of site item INS-0437
+INS101,MCQ2-075,Nov CampusIntell set,our item dropped: duplicate of site item INS-0438
+INS101,MCQ2-076,Nov CampusIntell set,our item dropped: duplicate of site item INS-0439
+INS101,MCQ2-077,Nov CampusIntell set,our item dropped: duplicate of site item INS-0440
+INS101,MCQ2-078,Nov CampusIntell set,our item dropped: duplicate of site item INS-0441
+INS101,MCQ2-079,Nov CampusIntell set,our item dropped: duplicate of site item INS-0442
+INS101,MCQ2-080,Nov CampusIntell set,our item dropped: duplicate of site item INS-0443
+INS101,MCQ2-081,Nov CampusIntell set,our item dropped: duplicate of site item INS-0444
+INS101,MCQ2-082,Nov CampusIntell set,our item dropped: duplicate of site item INS-0445
+INS101,MCQ2-083,Nov CampusIntell set,our item dropped: duplicate of site item INS-0446
+INS101,MCQ2-084,Nov CampusIntell set,our item dropped: duplicate of site item INS-0447
+INS101,MCQ2-085,Nov CampusIntell set,our item dropped: duplicate of site item INS-0871
+INS101,MCQ2-086,Nov CampusIntell set,our item dropped: duplicate of site item INS-0449
+INS101,MCQ2-087,Nov CampusIntell set,our item dropped: duplicate of site item INS-0450
+INS101,MCQ2-089,Nov CampusIntell set,our item dropped: duplicate of site item INS-0452
+INS101,MCQ2-090,Nov CampusIntell set,our item dropped: duplicate of site item INS-0453
+INS101,MCQ2-091,Nov CampusIntell set,our item dropped: duplicate of site item INS-0444
+INS101,MCQ2-092,Nov CampusIntell set,our item dropped: duplicate of site item INS-0455
+INS101,MCQ2-093,Nov CampusIntell set,our item dropped: duplicate of site item INS-0456
+INS101,MCQ2-094,Nov CampusIntell set,our item dropped: duplicate of site item INS-0457
+INS101,MCQ2-095,Nov CampusIntell set,our item dropped: duplicate of site item INS-0458
+INS101,MCQ2-096,Nov CampusIntell set,our item dropped: duplicate of site item INS-0459
+INS101,MCQ2-097,Nov CampusIntell set,our item dropped: duplicate of site item INS-0460
+INS101,MCQ2-098,Nov CampusIntell set,our item dropped: duplicate of site item INS-0461
+INS101,MCQ2-099,Nov CampusIntell set,our item dropped: duplicate of site item INS-0462
+INS101,MCQ2-100,Nov CampusIntell set,our item dropped: duplicate of site item INS-0463
+INS101,T101-001,Nov CampusIntell set,our item dropped: duplicate of site item INS-0276
+INS101,T101-002,Nov CampusIntell set,our item dropped: duplicate of site item INS-0076
+INS101,T101-004,Nov CampusIntell set,our item dropped: duplicate of site item INS-0110
+INS101,T101-006,Nov CampusIntell set,our item dropped: duplicate of site item INS-0016
+INS101,T101-007,Nov CampusIntell set,our item dropped: duplicate of site item INS-0279
+INS101,T101-009,Nov CampusIntell set,our item dropped: duplicate of site item INS-0082
+INS101,T101-010,Nov CampusIntell set,our item dropped: duplicate of site item INS-0010
+INS101,T101-011,Nov CampusIntell set,our item dropped: duplicate of site item INS-0282
+INS101,T101-012,Nov CampusIntell set,our item dropped: duplicate of site item INS-0283
+INS101,T101-013,Nov CampusIntell set,our item dropped: duplicate of site item INS-0284
+INS101,T101-014,Nov CampusIntell set,our item dropped: duplicate of site item INS-0285
+INS101,T101-016,Nov CampusIntell set,our item dropped: duplicate of site item INS-0287
+INS101,T101-017,Nov CampusIntell set,our item dropped: duplicate of site item INS-0288
+INS101,T101-018,Nov CampusIntell set,our item dropped: duplicate of site item INS-0289
+INS101,T101-019,Nov CampusIntell set,our item dropped: duplicate of site item INS-0290
+INS101,T101-020,Nov CampusIntell set,our item dropped: duplicate of site item INS-0096
+INS101,T101-021,Nov CampusIntell set,our item dropped: duplicate of site item INS-0292
+INS101,T101-022,Nov CampusIntell set,our item dropped: duplicate of site item INS-0019
+INS101,T101-023,Nov CampusIntell set,our item dropped: duplicate of site item INS-0022
+INS101,T101-024,Nov CampusIntell set,our item dropped: duplicate of site item INS-0030
+INS101,T101-025,Nov CampusIntell set,our item dropped: duplicate of site item INS-0029
+INS101,T101-027,Nov CampusIntell set,our item dropped: duplicate of site item INS-0296
+INS101,T101-028,Nov CampusIntell set,our item dropped: duplicate of site item INS-0297
+INS101,T101-030,Nov CampusIntell set,our item dropped: duplicate of site item I101N1-056
+INS101,F231-001,Nov CampusIntell set,our item dropped: duplicate of site item INS-0001
+INS101,F231-002,Nov CampusIntell set,our item dropped: duplicate of site item INS-0002
+INS101,F231-004,Nov CampusIntell set,our item dropped: duplicate of site item INS-0004
+INS101,F231-007,Nov CampusIntell set,our item dropped: duplicate of site item INS-0007
+INS101,F231-008,Nov CampusIntell set,our item dropped: duplicate of site item INS-0008
+INS101,F231-009,Nov CampusIntell set,our item dropped: duplicate of site item INS-0009
+INS101,F231-010,Nov CampusIntell set,our item dropped: duplicate of site item INS-0010
+INS101,F231-011,Nov CampusIntell set,our item dropped: duplicate of site item INS-0011
+INS101,F231-012,Nov CampusIntell set,our item dropped: duplicate of site item INS-0012
+INS101,F231-013,Nov CampusIntell set,our item dropped: duplicate of site item INS-0013
+INS101,F231-014,Nov CampusIntell set,our item dropped: duplicate of site item INS-0014
+INS101,F231-016,Nov CampusIntell set,our item dropped: duplicate of site item INS-0016
+INS101,F231-017,Nov CampusIntell set,our item dropped: duplicate of site item INS-0017
+INS101,F231-018,Nov CampusIntell set,our item dropped: duplicate of site item INS-0018
+INS101,F231-019,Nov CampusIntell set,our item dropped: duplicate of site item INS-0019
+INS101,F231-020,Nov CampusIntell set,our item dropped: duplicate of site item INS-0020
+INS101,F231-021,Nov CampusIntell set,our item dropped: duplicate of site item INS-0021
+INS101,F231-022,Nov CampusIntell set,our item dropped: duplicate of site item INS-0022
+INS101,F231-024,Nov CampusIntell set,our item dropped: duplicate of site item INS-0024
+INS101,F231-025,Nov CampusIntell set,our item dropped: duplicate of site item INS-0025
+INS101,F231-026,Nov CampusIntell set,our item dropped: duplicate of site item INS-0026
+INS101,F231-027,Nov CampusIntell set,our item dropped: duplicate of site item INS-0027
+INS101,F231-029,Nov CampusIntell set,our item dropped: duplicate of site item INS-0029
+INS101,F231-030,Nov CampusIntell set,our item dropped: duplicate of site item INS-0030
+INS101,T102-007,Nov CampusIntell set,our item dropped: duplicate of site item INS-0435
+INS101,T102-012,Nov CampusIntell set,our item dropped: duplicate of site item INS-0439
+INS101,T102-028,Nov CampusIntell set,our item dropped: duplicate of site item INS-0429
+INS101,PRAC-001,Nov CampusIntell set,our item dropped: duplicate of site item INS-0012
+INS101,PRAC-002,Nov CampusIntell set,our item dropped: duplicate of site item INS-0062
+INS101,PRAC-003,Nov CampusIntell set,our item dropped: duplicate of site item INS-0063
+INS101,PRAC-005,Nov CampusIntell set,our item dropped: duplicate of our item T102-010
+INS101,PRAC-006,Nov CampusIntell set,our item dropped: duplicate of site item INS-0066
+INS101,PRAC-009,Nov CampusIntell set,our item dropped: duplicate of site item INS-0069
+INS101,PRAC-010,Nov CampusIntell set,our item dropped: duplicate of our item T102-021
+INS101,PRAC-011,Nov CampusIntell set,our item dropped: duplicate of site item INS-1049
+INS101,PRAC-013,Nov CampusIntell set,our item dropped: duplicate of site item I101N1-093
+INS101,PRAC-015,Nov CampusIntell set,our item dropped: duplicate of site item INS-0439
+INS101,PRAC-016,Nov CampusIntell set,our item dropped: duplicate of site item INS-0075
+INS101,PRAC-017,Nov CampusIntell set,our item dropped: duplicate of site item INS-0008
+INS101,PRAC-018,Nov CampusIntell set,our item dropped: duplicate of site item INS-0076
+INS101,PRAC-019,Nov CampusIntell set,our item dropped: duplicate of site item INS-0077
+INS101,PRAC-020,Nov CampusIntell set,our item dropped: duplicate of site item INS-0078
+INS101,PRAC-021,Nov CampusIntell set,our item dropped: duplicate of our item T102-011
+INS101,PRAC-022,Nov CampusIntell set,our item dropped: duplicate of site item I101N1-094
+INS101,PRAC-023,Nov CampusIntell set,our item dropped: duplicate of our item T101-003
+INS101,PRAC-024,Nov CampusIntell set,our item dropped: duplicate of site item INS-1177
+INS101,PRAC-025,Nov CampusIntell set,our item dropped: duplicate of site item INS-0082
+INS101,PRAC-026,Nov CampusIntell set,our item dropped: duplicate of site item INS-0009
+INS101,PRAC-027,Nov CampusIntell set,our item dropped: duplicate of site item INS-0011
+INS101,PRAC-028,Nov CampusIntell set,our item dropped: duplicate of site item INS-0083
+INS101,PRAC-029,Nov CampusIntell set,our item dropped: duplicate of site item INS-0084
+INS101,PRAC-030,Nov CampusIntell set,our item dropped: duplicate of site item INS-0085
+INS101,PRAC-031,Nov CampusIntell set,our item dropped: duplicate of site item INS-0086
+INS101,PRAC-032,Nov CampusIntell set,our item dropped: duplicate of our item PRAC-008
+INS101,PRAC-033,Nov CampusIntell set,our item dropped: duplicate of site item INS-0004
+INS101,PRAC-034,Nov CampusIntell set,our item dropped: duplicate of site item INS-1057
+INS101,PRAC-035,Nov CampusIntell set,our item dropped: duplicate of site item INS-0075
+INS101,PRAC-036,Nov CampusIntell set,our item dropped: duplicate of site item INS-0090
+INS101,PRAC-037,Nov CampusIntell set,our item dropped: duplicate of site item INS-0241
+INS101,PRAC-038,Nov CampusIntell set,our item dropped: duplicate of site item INS-0092
+INS101,PRAC-041,Nov CampusIntell set,our item dropped: duplicate of site item INS-0095
+INS101,PRAC-042,Nov CampusIntell set,our item dropped: duplicate of site item INS-0096
+INS101,PRAC-043,Nov CampusIntell set,our item dropped: duplicate of our item F231-005
+INS101,PRAC-044,Nov CampusIntell set,our item dropped: duplicate of site item INS-0013
+INS101,PRAC-045,Nov CampusIntell set,our item dropped: duplicate of site item INS-0097
+INS101,PRAC-046,Nov CampusIntell set,our item dropped: duplicate of our item F231-006
+INS101,PRAC-047,Nov CampusIntell set,our item dropped: duplicate of site item INS-0098
+INS101,PRAC-048,Nov CampusIntell set,our item dropped: duplicate of site item INS-0099
+INS101,PRAC-049,Nov CampusIntell set,our item dropped: duplicate of site item I101N1-013
+INS101,PRAC-050,Nov CampusIntell set,our item dropped: duplicate of site item INS-0101
+INS101,PRAC-052,Nov CampusIntell set,our item dropped: duplicate of site item I101N1-095
+INS101,PRAC-053,Nov CampusIntell set,our item dropped: duplicate of site item INS-0104
+INS101,PRAC-054,Nov CampusIntell set,our item dropped: duplicate of site item INS-0105
+INS101,PRAC-055,Nov CampusIntell set,our item dropped: duplicate of site item INS-1059
+INS101,PRAC-056,Nov CampusIntell set,our item dropped: duplicate of site item INS-0107
+INS101,PRAC-057,Nov CampusIntell set,our item dropped: duplicate of site item INS-0108
+INS101,PRAC-058,Nov CampusIntell set,our item dropped: duplicate of site item INS-0010
+INS101,PRAC-059,Nov CampusIntell set,our item dropped: duplicate of site item INS-0110
+INS101,PRAC-061,Nov CampusIntell set,our item dropped: duplicate of site item INS-0112
+INS101,PRAC-062,Nov CampusIntell set,our item dropped: duplicate of site item INS-0007
+INS101,PRAC-063,Nov CampusIntell set,our item dropped: duplicate of site item INS-0276
+INS101,PRAC-064,Nov CampusIntell set,our item dropped: duplicate of site item I101N1-013
+INS101,PRAC-065,Nov CampusIntell set,our item dropped: duplicate of site item INS-0075
+INS101,PRAC-066,Nov CampusIntell set,our item dropped: duplicate of site item INS-0013
+INS101,PRAC-067,Nov CampusIntell set,our item dropped: duplicate of site item INS-0096
+INS101,PRAC-068,Nov CampusIntell set,our item dropped: duplicate of our item T101-029
+INS101,PRAC-069,Nov CampusIntell set,our item dropped: duplicate of our item T101-003
+INS101,PRAC-070,Nov CampusIntell set,our item dropped: duplicate of site item INS-0110
+INS101,PRAC-072,Nov CampusIntell set,our item dropped: duplicate of site item INS-0014
+INS101,PRAC-074,Nov CampusIntell set,our item dropped: duplicate of our item F231-015
+INS101,PRAC-075,Nov CampusIntell set,our item dropped: duplicate of our item T101-005
+INS101,PRAC-076,Nov CampusIntell set,our item dropped: duplicate of site item INS-0016
+INS101,PRAC-077,Nov CampusIntell set,our item dropped: duplicate of site item INS-0017
+INS101,PRAC-078,Nov CampusIntell set,our item dropped: duplicate of site item INS-0292
+INS101,PRAC-079,Nov CampusIntell set,our item dropped: duplicate of site item INS-0279
+INS101,PRAC-080,Nov CampusIntell set,our item dropped: duplicate of our item T101-008
+INS101,PRAC-081,Nov CampusIntell set,our item dropped: duplicate of site item INS-0018
+INS101,PRAC-082,Nov CampusIntell set,our item dropped: duplicate of site item INS-0473
+INS101,PRAC-083,Nov CampusIntell set,our item dropped: duplicate of site item INS-0474
+INS101,PRAC-084,Nov CampusIntell set,our item dropped: duplicate of site item INS-0019
+INS101,PRAC-085,Nov CampusIntell set,our item dropped: duplicate of site item INS-0020
+INS101,PRAC-086,Nov CampusIntell set,our item dropped: duplicate of site item INS-0021
+INS101,PRAC-087,Nov CampusIntell set,our item dropped: duplicate of site item INS-0001
+INS101,PRAC-088,Nov CampusIntell set,our item dropped: duplicate of site item INS-0002
+INS101,PRAC-089,Nov CampusIntell set,our item dropped: duplicate of our item F231-003
+INS101,PRAC-090,Nov CampusIntell set,our item dropped: duplicate of site item INS-0022
+INS101,PRAC-091,Nov CampusIntell set,our item dropped: duplicate of our item F231-005
+INS101,PRAC-092,Nov CampusIntell set,our item dropped: duplicate of our item F231-006
+INS101,PRAC-093,Nov CampusIntell set,our item dropped: duplicate of site item INS-0007
+INS101,PRAC-094,Nov CampusIntell set,our item dropped: duplicate of site item INS-0008
+INS101,PRAC-095,Nov CampusIntell set,our item dropped: duplicate of site item INS-0009
+INS101,PRAC-096,Nov CampusIntell set,our item dropped: duplicate of site item INS-0010
+INS101,PRAC-097,Nov CampusIntell set,our item dropped: duplicate of site item INS-0011
+INS101,PRAC-098,Nov CampusIntell set,our item dropped: duplicate of site item INS-0012
+INS101,PRAC-099,Nov CampusIntell set,our item dropped: duplicate of site item INS-0013
+INS101,PRAC-100,Nov CampusIntell set,our item dropped: duplicate of site item INS-0014
+INS101,PRAC-101,Nov CampusIntell set,our item dropped: duplicate of our item F231-015
+INS101,PRAC-102,Nov CampusIntell set,our item dropped: duplicate of our item F231-023
+INS101,PRAC-103,Nov CampusIntell set,our item dropped: duplicate of site item INS-0024
+INS101,PRAC-104,Nov CampusIntell set,our item dropped: duplicate of site item INS-0025
+INS101,PRAC-105,Nov CampusIntell set,our item dropped: duplicate of site item INS-0026
+INS101,PRAC-106,Nov CampusIntell set,our item dropped: duplicate of site item INS-0027
+INS101,PRAC-107,Nov CampusIntell set,our item dropped: duplicate of our item F231-028
+INS101,PRAC-108,Nov CampusIntell set,our item dropped: duplicate of site item INS-0029
+INS101,PRAC-109,Nov CampusIntell set,our item dropped: duplicate of site item INS-0030
+INS101,PRAC-110,Nov CampusIntell set,our item dropped: duplicate of site item INS-0478
+INS101,PRAC-111,Nov CampusIntell set,our item dropped: duplicate of our item T101-026
+INS101,PRAC-112,Nov CampusIntell set,our item dropped: duplicate of site item INS-0479
+LAG-ACS213,A213-0317,site bank,duplicate of A213-0014
+LAG-ACS213,A213-0317-b,site bank,duplicate of A213-0016
+LAG-ACS213,A213-0194,site bank,duplicate of A213-0047 (same question and answer; lower site id kept)
+LAG-ACS213,A213-0446,site bank,duplicate of A213-0438-b (same matrix inverse question and answer; lower site id kept)
+LAG-ACS213,A213-0477,site bank,duplicate of A213-0445
+LAG-ACS213,ACS213-001,Nov CampusIntell set,(our item) duplicate of site item A213-0001
+LAG-ACS213,ACS213-002,Nov CampusIntell set,(our item) duplicate of site item A213-0002
+LAG-ACS213,ACS213-007,Nov CampusIntell set,(our item) duplicate of site item A213-0063
+LAG-ACS213,ACS213-008,Nov CampusIntell set,(our item) duplicate of site item A213-0064
+LAG-ACS213,ACS213-009,Nov CampusIntell set,(our item) duplicate of site item A213-0065
+LAG-ACS213,ACS213-010,Nov CampusIntell set,(our item) duplicate of site item A213-0079
+LAG-ACS213,ACS213-011,Nov CampusIntell set,(our item) duplicate of site item A213-0080
+LAG-ACS213,ACS213-012,Nov CampusIntell set,(our item) duplicate of site item A213-0154
+LAG-ACS213,ACS213-013,Nov CampusIntell set,(our item) duplicate of site item A213-0153
+LAG-ACS213,ACS213-014,Nov CampusIntell set,(our item) duplicate of A213-0155-b
+LAG-ACS213,ACS213-015,Nov CampusIntell set,(our item) duplicate of site item A213-0067
+LAG-ACS213,ACS213-016,Nov CampusIntell set,(our item) duplicate of site item A213-0068
+LAG-ACS213,ACS213-017,Nov CampusIntell set,(our item) duplicate of site item A213-0069
+LAG-ACS213,ACS213-018,Nov CampusIntell set,(our item) duplicate of site item A213-0102
+LAG-ACS213,ACS213-019,Nov CampusIntell set,(our item) duplicate of site item A213-0103
+LAG-ACS213,ACS213-020,Nov CampusIntell set,(our item) duplicate of site item A213-0076
+LAG-ACS213,ACS213-021,Nov CampusIntell set,(our item) duplicate of site item A213-0070
+LAG-ACS213,ACS213-022,Nov CampusIntell set,(our item) duplicate of site item A213-0071
+LAG-ACS213,ACS213-023,Nov CampusIntell set,(our item) duplicate of site item A213-0077
+LAG-ACS213,ACS213-024,Nov CampusIntell set,(our item) duplicate of site item A213-0131
+LAG-ACS213,ACS213-025,Nov CampusIntell set,(our item) duplicate of site item A213-0138
+LAG-ACS213,ACS213-027,Nov CampusIntell set,(our item) duplicate of site item A213-0138-b
+LAG-ACS213,ACS213-028,Nov CampusIntell set,(our item) duplicate of site item A213-0139
+LAG-ACS213,ACS213-029,Nov CampusIntell set,(our item) duplicate of site item A213-0139-b
+LAG-ACS213,ACS213-030,Nov CampusIntell set,(our item) duplicate of site item A213-0034
+LAG-ACS213,ACS213-031,Nov CampusIntell set,(our item) duplicate of site item A213-0028
+LAG-ACS213,ACS213-036,Nov CampusIntell set,(our item) duplicate of site item A213-0040
+LAG-ACS213,ACS213-037,Nov CampusIntell set,(our item) duplicate of site item A213-0140
+LAG-ACS213,ACS213-038,Nov CampusIntell set,(our item) duplicate of site item A213-0142
+LAG-ACS213,ACS213-039,Nov CampusIntell set,(our item) duplicate of site item A213-0144
+LAG-ACS213,ACS213-041,Nov CampusIntell set,(our item) duplicate of site item A213-0014
+LAG-ACS213,ACS213-042,Nov CampusIntell set,(our item) duplicate of site item A213-0015
+LAG-ACS213,ACS213-043,Nov CampusIntell set,(our item) duplicate of site item A213-0016
+LAG-ACS213,ACS213-044,Nov CampusIntell set,(our item) duplicate of site item A213-0017
+LAG-ACS213,ACS213-045,Nov CampusIntell set,(our item) duplicate of A213-0019
+LAG-ACS213,ACS213-047,Nov CampusIntell set,(our item) duplicate of site item A213-0049
+LAG-ACS213,ACS213-048,Nov CampusIntell set,(our item) duplicate of site item A213-0050
+LAG-ACS213,ACS213-049,Nov CampusIntell set,(our item) duplicate of site item A213-0051
+LAG-ACS213,ACS213-050,Nov CampusIntell set,(our item) duplicate of A213-0053
+LAG-ACS213,ACS213-051,Nov CampusIntell set,(our item) duplicate of site item A213-0056
+LAG-ACS213,ACS213-052,Nov CampusIntell set,(our item) duplicate of site item A213-0058
+LAG-ACS213,ACS213-053,Nov CampusIntell set,(our item) duplicate of site item A213-0059
+LAG-ACS213,ACS213-054,Nov CampusIntell set,(our item) duplicate of site item A213-0061
+LAG-ACS213,ACS213-055,Nov CampusIntell set,(our item) duplicate of site item A213-0151
+LAG-ACS213,ACS213-056,Nov CampusIntell set,(our item) duplicate of site item A213-0151-b
+LAG-ACS213,ACS213-057,Nov CampusIntell set,(our item) duplicate of A213-0150
+LAG-ACS213,ACS213-058,Nov CampusIntell set,(our item) duplicate of site item A213-0152
+LAG-ACS213,ACS213-060,Nov CampusIntell set,(our item) duplicate of site item A213-0003
+LAG-ACS213,ACS213-061,Nov CampusIntell set,(our item) duplicate of site item A213-0004
+LAG-ACS213,ACS213-062,Nov CampusIntell set,(our item) duplicate of site item A213-0005
+LAG-ACS213,ACS213-063,Nov CampusIntell set,(our item) duplicate of site item A213-0006
+LAG-ACS213,ACS213-064,Nov CampusIntell set,(our item) duplicate of site item A213-0011
+LAG-ACS213,ACS213-065,Nov CampusIntell set,(our item) duplicate of site item A213-0012
+LAG-ACS213,ACS213-066,Nov CampusIntell set,(our item) duplicate of site item A213-0013
+LAG-ACS213,ACS213-067,Nov CampusIntell set,(our item) duplicate of site item A213-0018
+LAG-ACS213,ACS213-068,Nov CampusIntell set,(our item) duplicate of site item A213-0029
+LAG-ACS213,ACS213-069,Nov CampusIntell set,(our item) duplicate of site item A213-0030
+LAG-ACS213,ACS213-071,Nov CampusIntell set,(our item) duplicate of site item A213-0146
+LAG-ACS213,ACS213-072,Nov CampusIntell set,(our item) duplicate of site item A213-0147
+LAG-ACS213,ACS213-073,Nov CampusIntell set,(our item) duplicate of site item A213-0148
+LAG-ACS213,ACS213-076,Nov CampusIntell set,(our item) duplicate of site item A213-0041
+LAG-ACS213,ACS213-077,Nov CampusIntell set,(our item) duplicate of site item A213-0043
+LAG-ACS213,ACS213-078,Nov CampusIntell set,(our item) duplicate of site item A213-0026
+LAG-ACS213,ACS213-079,Nov CampusIntell set,(our item) duplicate of site item A213-0027
+LAG-ACS213,ACS213-080,Nov CampusIntell set,(our item) duplicate of site item A213-0038
+LAG-ACS213,ACS213-081,Nov CampusIntell set,(our item) duplicate of site item A213-0035
+LAG-ACS213,ACS213-082,Nov CampusIntell set,(our item) duplicate of site item A213-0036
+LAG-ACS213,ACS213-083,Nov CampusIntell set,(our item) duplicate of site item A213-0037
+LAG-ACS213,ACS213-084,Nov CampusIntell set,(our item) duplicate of site item A213-0039
+LAG-ACS213,ACS213-085,Nov CampusIntell set,(our item) duplicate of site item A213-0047
+LAG-ACS213,ACS213-086,Nov CampusIntell set,(our item) duplicate of site item A213-0048
+LAG-ACS213,ACS213-087,Nov CampusIntell set,(our item) duplicate of A213-0046
+LAG-ACS213,ACS213-088,Nov CampusIntell set,(our item) duplicate of site item A213-0145
+LAG-ACS213,ACS213-089,Nov CampusIntell set,(our item) duplicate of site item A213-0145-b
+LAG-ACS213,ACS213-090,Nov CampusIntell set,(our item) duplicate of site item A213-0031
+LAG-ACS213,ACS213-093,Nov CampusIntell set,(our item) duplicate of site item A213-0032
+LAG-ACS213,ACS213-094,Nov CampusIntell set,(our item) duplicate of site item A213-0033
+LAG-ACS213,ACS213-100,Nov CampusIntell set,(our item) duplicate of site item A213-0007
+LAG-ACS213,ACS213-101,Nov CampusIntell set,(our item) duplicate of site item A213-0008
+LAG-ACS213,ACS213-102,Nov CampusIntell set,(our item) duplicate of site item A213-0009
+LAG-ACS213,ACS213-103,Nov CampusIntell set,(our item) duplicate of site item A213-0010
+LAG-ACS213,ACS213-106,Nov CampusIntell set,(our item) duplicate of site item A213-0021
+LAG-ACS213,ACS213-107,Nov CampusIntell set,(our item) duplicate of site item A213-0022
+LAG-ACS213,ACS213-108,Nov CampusIntell set,(our item) duplicate of site item A213-0023
+LAG-ACS213,ACS213-109,Nov CampusIntell set,(our item) duplicate of site item A213-0024
+LAG-ACS213,ACS213-110,Nov CampusIntell set,(our item) duplicate of site item A213-0025
+LAG-ACS213,ACS213-111,Nov CampusIntell set,(our item) duplicate of site item A213-0092
+LAG-ACS213,ACS213-112,Nov CampusIntell set,(our item) duplicate of site item A213-0093
+LAG-ACS213,ACS213-113,Nov CampusIntell set,(our item) duplicate of site item A213-0088
+LAG-ACS213,ACS213-114,Nov CampusIntell set,(our item) duplicate of site item A213-0089
+PUL101,PQ-001-02,site bank,removed: duplicate of LAW-002
+PUL101,PQ-002-01,site bank,removed: duplicate of OBJ-041
+PUL101,PQ-002-02,site bank,removed: duplicate of OBJ-036
+PUL101,PQ-002-03,site bank,removed: duplicate of OBJ-043
+PUL101,PQ-002-09,site bank,removed: duplicate of OBJ-045
+PUL101,PQ-003-03,site bank,removed: duplicate of OBJ-014
+PUL101,PQ-003-06,site bank,removed: duplicate of OBJ-022
+PUL101,PQ-003-08,site bank,removed: duplicate of OBJ-008
+PUL101,OBJ-052,site bank,"contradicts corrected guide: the fixed list of ""sources of legitimacy"" (incl. ""performance legitimacy"") was removed from the guide on 28 Nov as unverifiable (student-note source)"
+PUL101,REA-019,site bank,removed: duplicate of PQ-007-06
+PUL101,REA-024,site bank,removed: duplicate of PQ-007-08
+PUL101,REA-027,site bank,removed: duplicate of PQ-007-09
+PUL101,REA-066,site bank,removed: duplicate of LEG-006
+PUL101,PUL101-001,Nov CampusIntell set,removed: duplicate of site item LAW-002 (our item dropped)
+PUL101,PUL101-004,Nov CampusIntell set,removed: duplicate of site item LAW-051 (our item dropped)
+PUL101,PUL101-005,Nov CampusIntell set,removed: duplicate of site item LAW-049 (our item dropped)
+PUL101,PUL101-006,Nov CampusIntell set,removed: duplicate of site item LAW-029 (our item dropped)
+PUL101,PUL101-007,Nov CampusIntell set,removed: duplicate of site item LAW-036 (our item dropped)
+PUL101,PUL101-008,Nov CampusIntell set,removed: duplicate of site item PQ-001-09 (our item dropped)
+PUL101,PUL101-009,Nov CampusIntell set,removed: duplicate of site item LAW-059 (our item dropped)
+PUL101,PUL101-010,Nov CampusIntell set,removed: duplicate of site item LAW-063 (our item dropped)
+PUL101,PUL101-012,Nov CampusIntell set,removed: duplicate of site item PQ-003-10 (our item dropped)
+PUL101,PUL101-013,Nov CampusIntell set,removed: duplicate of site item OBJ-007 (our item dropped)
+PUL101,PUL101-016,Nov CampusIntell set,removed: duplicate of site item OBJ-027 (our item dropped)
+PUL101,PUL101-018,Nov CampusIntell set,removed: duplicate of site item OBJ-022 (our item dropped)
+PUL101,PUL101-019,Nov CampusIntell set,removed: duplicate of site item OBJ-009 (our item dropped)
+PUL101,PUL101-020,Nov CampusIntell set,removed: duplicate of site item OBJ-010 (our item dropped)
+PUL101,PUL101-021,Nov CampusIntell set,removed: duplicate of site item OBJ-036 (our item dropped)
+PUL101,PUL101-022,Nov CampusIntell set,removed: duplicate of site item OBJ-043 (our item dropped)
+PUL101,PUL101-023,Nov CampusIntell set,removed: duplicate of site item PQ-002-04 (our item dropped)
+PUL101,PUL101-024,Nov CampusIntell set,removed: duplicate of site item ASP-052 (our item dropped)
+PUL101,PUL101-029,Nov CampusIntell set,removed: duplicate of site item SRC-069 (our item dropped)
+PUL101,PUL101-030,Nov CampusIntell set,removed: duplicate of site item ASP-039 (our item dropped)
+PUL101,PUL101-031,Nov CampusIntell set,removed: duplicate of site item ASP-044 (our item dropped)
+PUL101,PUL101-032,Nov CampusIntell set,removed: duplicate of site item ASP-045 (our item dropped)
+PUL101,PUL101-033,Nov CampusIntell set,removed: duplicate of site item ASP-013 (our item dropped)
+PUL101,PUL101-034,Nov CampusIntell set,removed: duplicate of site item ASP-027 (our item dropped)
+PUL101,PUL101-035,Nov CampusIntell set,removed: duplicate of site item SOC-002 (our item dropped)
+PUL101,PUL101-036,Nov CampusIntell set,removed: duplicate of site item SOC-003 (our item dropped)
+PUL101,PUL101-037,Nov CampusIntell set,removed: duplicate of site item SOC-013 (our item dropped)
+PUL101,PUL101-038,Nov CampusIntell set,removed: duplicate of site item PQ-004-01 (our item dropped)
+PUL101,PUL101-040,Nov CampusIntell set,removed: duplicate of site item SOC-032 (our item dropped)
+PUL101,PUL101-043,Nov CampusIntell set,removed: duplicate of site item PQ-004-05 (our item dropped)
+PUL101,PUL101-047,Nov CampusIntell set,removed: duplicate of site item FAC-010 (our item dropped)
+PUL101,PUL101-048,Nov CampusIntell set,removed: duplicate of site item FAC-018 (our item dropped)
+PUL101,PUL101-049,Nov CampusIntell set,removed: duplicate of site item FAC-019 (our item dropped)
+PUL101,PUL101-052,Nov CampusIntell set,removed: duplicate of site item FAC-042 (our item dropped)
+PUL101,PUL101-054,Nov CampusIntell set,removed: duplicate of site item FAC-005 (our item dropped)
+PUL101,PUL101-055,Nov CampusIntell set,removed: duplicate of site item FAC-003 (our item dropped)
+PUL101,PUL101-056,Nov CampusIntell set,removed: duplicate of site item FAC-006 (our item dropped)
+PUL101,PUL101-059,Nov CampusIntell set,removed: duplicate of site item PQ-007-07 (our item dropped)
+PUL101,PUL101-060,Nov CampusIntell set,removed: duplicate of site item PQ-007-08 (our item dropped)
+PUL101,PUL101-062,Nov CampusIntell set,removed: duplicate of site item REA-009 (our item dropped)
+PUL101,PUL101-063,Nov CampusIntell set,removed: duplicate of site item PQ-007-03 (our item dropped)
+PUL101,PUL101-064,Nov CampusIntell set,removed: duplicate of site item PQ-007-11 (our item dropped)
+PUL101,PUL101-066,Nov CampusIntell set,removed: duplicate of site item REA-055 (our item dropped)
+PUL101,PUL101-068,Nov CampusIntell set,removed: duplicate of site item REA-018 (our item dropped)
+PUL101,PUL101-069,Nov CampusIntell set,removed: duplicate of site item PQ-007-09 (our item dropped)
+PUL101,PUL101-070,Nov CampusIntell set,removed: duplicate of site item REA-046 (our item dropped)
+PUL101,PUL101-071,Nov CampusIntell set,removed: duplicate of site item LEG-041 (our item dropped)
+PUL101,PUL101-072,Nov CampusIntell set,removed: duplicate of site item LEG-048 (our item dropped)
+PUL101,PUL101-074,Nov CampusIntell set,removed: duplicate of site item SRC-023 (our item dropped)
+PUL101,PUL101-075,Nov CampusIntell set,removed: duplicate of site item PQ-006-05 (our item dropped)
+PUL101,PUL101-076,Nov CampusIntell set,removed: duplicate of site item LEG-057 (our item dropped)
+PUL101,PUL101-077,Nov CampusIntell set,removed: duplicate of site item LEG-077 (our item dropped)
+PUL101,PUL101-078,Nov CampusIntell set,removed: duplicate of site item PQ-005-03 (our item dropped)
+PUL101,PUL101-079,Nov CampusIntell set,removed: duplicate of site item LEG-081 (our item dropped)
+PUL101,PUL101-081,Nov CampusIntell set,removed: duplicate of site item LEG-030 (our item dropped)
+PUL101,PUL101-082,Nov CampusIntell set,removed: duplicate of site item PQ-006-08 (our item dropped)
+PUL101,PUL101-083,Nov CampusIntell set,removed: duplicate of site item SRC-006 (our item dropped)
+PUL101,PUL101-086,Nov CampusIntell set,removed: duplicate of site item SRC-010 (our item dropped)
+PUL101,PUL101-087,Nov CampusIntell set,removed: duplicate of site item SRC-046 (our item dropped)
+PUL101,PUL101-089,Nov CampusIntell set,removed: duplicate of site item SRC-054 (our item dropped)
+PUL101,PUL101-090,Nov CampusIntell set,removed: duplicate of site item SRC-049 (our item dropped)
+PUL101,PUL101-091,Nov CampusIntell set,removed: duplicate of site item SRC-042 (our item dropped)
+PUL101,PUL101-092,Nov CampusIntell set,removed: duplicate of site item SRC-005 (our item dropped)
+PUL101,PUL101-093,Nov CampusIntell set,removed: duplicate of site item SRC-070 (our item dropped)
+PUL101,PUL101-094,Nov CampusIntell set,removed: duplicate of site item SRC-036 (our item dropped)
+PUL101,PUL101-096,Nov CampusIntell set,removed: duplicate of site item RES-008 (our item dropped)
+PUL101,PUL101-097,Nov CampusIntell set,removed: duplicate of site item RES-014 (our item dropped)
+PUL101,PUL101-100,Nov CampusIntell set,removed: duplicate of site item RES-033 (our item dropped)
+PUL101,PUL101-101,Nov CampusIntell set,removed: duplicate of site item RES-028 (our item dropped)
+PUL101,PUL101-102,Nov CampusIntell set,removed: duplicate of site item RES-042 (our item dropped)
+PUL101,PUL101-103,Nov CampusIntell set,removed: duplicate of site item RES-044 (our item dropped)
+PUL101,PUL101-104,Nov CampusIntell set,removed: duplicate of site item RES-040 (our item dropped)
+PUL101,PUL101-105,Nov CampusIntell set,removed: duplicate of site item RES-022 (our item dropped)
+PUL101,PUL101-106,Nov CampusIntell set,removed: duplicate of site item RES-024 (our item dropped)

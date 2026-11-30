@@ -1,0 +1,2522 @@
+[
+ {
+  "id": "ACS-CM201-001",
+  "topic": "1. Relations and Functions",
+  "question": "A relation R from a set A to a set B is:",
+  "options": {
+   "A": "The set of second elements of all pairs drawn from A and B",
+   "B": "Any subset of the Cartesian product A × B",
+   "C": "A rule pairing each element of A with exactly one element of B",
+   "D": "The whole Cartesian product A × B and nothing less"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A relation from A to B is any subset of A × B, so it can be the empty set, a few pairs or all of A × B. A rule giving every element of A exactly one image is the stricter idea of a function."
+ },
+ {
+  "id": "ACS-CM201-002",
+  "topic": "1. Relations and Functions",
+  "question": "A = {1, 2, 3}, B = {2, 4, 6, 8} and R = {(a, b) : b = 2a} from A to B. The range of R is:",
+  "options": {
+   "A": "{1, 2, 3, 4}",
+   "B": "{2, 4, 6}",
+   "C": "{2, 4, 6, 8}",
+   "D": "{1, 2, 3}"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "R = {(1, 2), (2, 4), (3, 6)}, so the second elements actually used are {2, 4, 6}. The set {2, 4, 6, 8} is the codomain B; 8 is in the codomain but no element of A maps to it."
+ },
+ {
+  "id": "ACS-CM201-003",
+  "topic": "1. Relations and Functions",
+  "question": "With A = {1, 2, 3} and B = {2, 4, 6, 8}, how many different relations from A to B are there?",
+  "options": {
+   "A": "2,048",
+   "B": "4,096",
+   "C": "12",
+   "D": "144"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A × B has 3 × 4 = 12 ordered pairs, and every subset of A × B is a relation, so there are 2¹² = 4,096 relations (including the empty one)."
+ },
+ {
+  "id": "ACS-CM201-004",
+  "topic": "1. Relations and Functions",
+  "question": "Which statement about the range and the codomain of a function is correct?",
+  "options": {
+   "A": "The range is the set of first elements of the pairs",
+   "B": "The codomain is always a subset of the range",
+   "C": "The range and the codomain are always the same set",
+   "D": "The range is always a subset of the codomain"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The codomain is the target set the outputs may come from; the range is the set of outputs actually taken, so it is a subset of the codomain. They are equal only when the function is onto."
+ },
+ {
+  "id": "ACS-CM201-005",
+  "topic": "1. Relations and Functions",
+  "question": "Which of these relations is NOT a function?",
+  "options": {
+   "A": "{(1, 5), (2, 6), (3, 7)}",
+   "B": "{(0, 0), (1, 1), (2, 4)}",
+   "C": "{(1, 2), (1, 3), (2, 4)}",
+   "D": "{(1, 2), (2, 2), (3, 2)}"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In {(1, 2), (1, 3), (2, 4)} the element 1 has two images, 2 and 3, so it is not a function. Several inputs sharing one output, as in {(1, 2), (2, 2), (3, 2)}, is allowed: that is a many-to-one function."
+ },
+ {
+  "id": "ACS-CM201-006",
+  "topic": "1. Relations and Functions",
+  "question": "The function f(x) = x², from ℝ to ℝ, is:",
+  "options": {
+   "A": "Many-to-one and not onto",
+   "B": "Onto but not one-to-one",
+   "C": "One-to-one but not onto",
+   "D": "One-to-one and onto"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f(−3) = f(3) = 9, so f is many-to-one, and no real x gives a negative output such as −1, so it is not onto ℝ."
+ },
+ {
+  "id": "ACS-CM201-007",
+  "topic": "1. Relations and Functions",
+  "question": "The natural domain of f(x) = (x + 1)/(x² − 5x + 6) is:",
+  "options": {
+   "A": "All real x except 2 and 3",
+   "B": "All real x except −2 and −3",
+   "C": "All real x except −1",
+   "D": "All real x greater than 3"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The denominator x² − 5x + 6 = (x − 2)(x − 3) is zero at x = 2 and x = 3, and division by zero is not allowed. The numerator being zero at x = −1 causes no problem."
+ },
+ {
+  "id": "ACS-CM201-008",
+  "topic": "1. Relations and Functions",
+  "question": "The range of f(x) = 1/(x − 3), on its natural domain, is:",
+  "options": {
+   "A": "All real y except −3",
+   "B": "All real y except 3",
+   "C": "All real y greater than 0",
+   "D": "All real y except 0"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Making x the subject of y = 1/(x − 3) gives x = 3 + 1/y, which works for every y except y = 0. So the range is all real y except 0. (It is the domain that excludes x = 3.)"
+ },
+ {
+  "id": "ACS-CM201-009",
+  "topic": "1. Relations and Functions",
+  "question": "If f(x) = (2x + 3)/(x − 1), x ≠ 1, then f⁻¹(x) is:",
+  "options": {
+   "A": "(x − 1)/(2x + 3)",
+   "B": "(x − 3)/(x + 2)",
+   "C": "(2x − 3)/(x + 1)",
+   "D": "(x + 3)/(x − 2)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f⁻¹(x) = (x + 3)/(x − 2), x ≠ 2. From y = (2x + 3)/(x − 1): xy − y = 2x + 3, so x(y − 2) = y + 3 and x = (y + 3)/(y − 2). Hence f⁻¹(x) = (x + 3)/(x − 2), x ≠ 2. (x − 1)/(2x + 3) is 1/f(x), which is not the inverse."
+ },
+ {
+  "id": "ACS-CM201-010",
+  "topic": "1. Relations and Functions",
+  "question": "If f(x) = 3x − 5, then f⁻¹(4) equals:",
+  "options": {
+   "A": "3",
+   "B": "−1/3",
+   "C": "7",
+   "D": "1/7"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f⁻¹(x) = (x + 5)/3, so f⁻¹(4) = 9/3 = 3. Check: f(3) = 9 − 5 = 4. The value 7 is f(4), and 1/7 is 1/f(4); neither is the inverse."
+ },
+ {
+  "id": "ACS-CM201-011",
+  "topic": "1. Relations and Functions",
+  "question": "The graph of y = f⁻¹(x) is obtained from the graph of y = f(x) by reflecting it in:",
+  "options": {
+   "A": "The x-axis",
+   "B": "The line y = −x",
+   "C": "The y-axis",
+   "D": "The line y = x"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Finding the inverse swaps x and y in every point (a, b) → (b, a), which is a reflection in the line y = x."
+ },
+ {
+  "id": "ACS-CM201-012",
+  "topic": "1. Relations and Functions",
+  "question": "If R = {(1, 2), (2, 4), (3, 6)}, the inverse relation R⁻¹ is:",
+  "options": {
+   "A": "{(1, 2), (2, 4), (3, 6)}",
+   "B": "{(−1, −2), (−2, −4), (−3, −6)}",
+   "C": "{(1, ½), (2, ¼), (3, ⅙)}",
+   "D": "{(2, 1), (4, 2), (6, 3)}"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The inverse relation swaps the two elements of every pair: R⁻¹ = {(b, a) : (a, b) ∈ R} = {(2, 1), (4, 2), (6, 3)}. Its domain {2, 4, 6} is the range of R."
+ },
+ {
+  "id": "ACS-CM201-013",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "lim (x → 2) (x² − 4)/(x − 2) equals:",
+  "options": {
+   "A": "It does not exist",
+   "B": "4",
+   "C": "0",
+   "D": "2"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Substitution gives 0/0, so factorise: (x − 2)(x + 2)/(x − 2) = x + 2 for x ≠ 2, which tends to 4. The 0/0 form is indeterminate; it does not mean the limit is 0 or fails to exist."
+ },
+ {
+  "id": "ACS-CM201-014",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "By expanding the brackets, lim (h → 0) [(2 + h)³ − 8]/h equals:",
+  "options": {
+   "A": "0",
+   "B": "12",
+   "C": "8",
+   "D": "6"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "(2 + h)³ = 8 + 12h + 6h² + h³, so the expression is (12h + 6h² + h³)/h = 12 + 6h + h², which tends to 12 as h → 0. This is the slope of y = x³ at x = 2."
+ },
+ {
+  "id": "ACS-CM201-015",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "lim (x → 0) [√(1 + x) − 1]/x equals:",
+  "options": {
+   "A": "½",
+   "B": "1",
+   "C": "2",
+   "D": "0"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Rationalise: multiply top and bottom by √(1 + x) + 1 to get x/{x[√(1 + x) + 1]} = 1/[√(1 + x) + 1], which tends to 1/2. The binomial expansion √(1 + x) = 1 + x/2 − … gives the same answer."
+ },
+ {
+  "id": "ACS-CM201-016",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "Using the series for eˣ, lim (x → 0) (eˣ − 1 − x)/x² equals:",
+  "options": {
+   "A": "0",
+   "B": "½",
+   "C": "1",
+   "D": "1/6"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "eˣ − 1 − x = x²/2 + x³/6 + …, so the ratio is 1/2 + x/6 + …, which tends to 1/2. The value 1/6 is the coefficient of x³, not x²."
+ },
+ {
+  "id": "ACS-CM201-017",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "Using the expansion of sin x, lim (x → 0) (x − sin x)/x³ equals:",
+  "options": {
+   "A": "½",
+   "B": "1/6",
+   "C": "0",
+   "D": "1/3"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The limit is 1/6. sin x = x − x³/6 + x⁵/120 − …, so x − sin x = x³/6 − x⁵/120 + …. Dividing by x³ gives 1/6 − x²/120 + …, which tends to 1/6."
+ },
+ {
+  "id": "ACS-CM201-018",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "Using the series for eˣ with x replaced by 3x, lim (x → 0) (e^(3x) − 1)/x equals:",
+  "options": {
+   "A": "0",
+   "B": "1/3",
+   "C": "3",
+   "D": "1"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "e^(3x) = 1 + 3x + 9x²/2 + …, so (e^(3x) − 1)/x = 3 + 9x/2 + …, which tends to 3."
+ },
+ {
+  "id": "ACS-CM201-019",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "lim (x → ∞) (3x² + 2x)/(5x² − 1) equals:",
+  "options": {
+   "A": "∞",
+   "B": "3/5",
+   "C": "0",
+   "D": "2/5"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The limit is 3/5. Divide top and bottom by x²: (3 + 2/x)/(5 − 1/x²). As x → ∞, 2/x and 1/x² tend to 0, leaving 3/5. When the degrees are equal, the limit is the ratio of the leading coefficients."
+ },
+ {
+  "id": "ACS-CM201-020",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "Why does lim (x → 0) |x|/x not exist?",
+  "options": {
+   "A": "The left-hand limit is −1 but the right-hand limit is 1",
+   "B": "Direct substitution gives the indeterminate form 0/0",
+   "C": "The function is not defined at the point x = 0 itself",
+   "D": "Both one-sided limits are infinite at the point x = 0"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The limit does not exist because the left-hand limit is −1 but the right-hand limit is 1. For x > 0, |x|/x = 1, and for x < 0, |x|/x = −1. A limit exists only when both one-sided limits exist and are equal, which fails here. Being undefined at 0 alone would not stop a limit existing."
+ },
+ {
+  "id": "ACS-CM201-021",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "lim (x → 1) (x³ − 1)/(x² − 1) equals:",
+  "options": {
+   "A": "1",
+   "B": "3/2",
+   "C": "0",
+   "D": "2/3"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Factorise: (x − 1)(x² + x + 1)/[(x − 1)(x + 1)] = (x² + x + 1)/(x + 1), which tends to 3/2 as x → 1."
+ },
+ {
+  "id": "ACS-CM201-022",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "lim (x → 0) [(1 + x)⁵ − 1]/x equals:",
+  "options": {
+   "A": "0",
+   "B": "1",
+   "C": "5",
+   "D": "10"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "By the binomial expansion, (1 + x)⁵ = 1 + 5x + 10x² + …, so [(1 + x)⁵ − 1]/x = 5 + 10x + …, which tends to 5. In general [(1 + x)ⁿ − 1]/x → n."
+ },
+ {
+  "id": "ACS-CM201-023",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "When direct substitution in a limit gives 0/0:",
+  "options": {
+   "A": "The limit is always equal to 1, since top and bottom are equal",
+   "B": "The limit is always equal to 0, since the top is zero",
+   "C": "The form is indeterminate, so rewrite the expression first",
+   "D": "The limit does not exist, since division by zero is undefined"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "0/0 is an indeterminate form: it gives no answer yet. Factorise, expand, rationalise or use a series, then take the limit. Different 0/0 limits give different values, such as 4, 12 and 1/2."
+ },
+ {
+  "id": "ACS-CM201-024",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "lim (x → ∞) (4x + 7)/(2x² + 1) equals:",
+  "options": {
+   "A": "2",
+   "B": "0",
+   "C": "7",
+   "D": "∞"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The limit is 0. The degree of the top (1) is less than the degree of the bottom (2). Dividing by x² gives (4/x + 7/x²)/(2 + 1/x²), which tends to 0."
+ },
+ {
+  "id": "ACS-CM201-025",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "Geometrically, the derivative f′(a) is:",
+  "options": {
+   "A": "The area under the curve y = f(x) from 0 to a",
+   "B": "The slope of the normal to the curve at x = a",
+   "C": "The y-intercept of the tangent line at x = a",
+   "D": "The slope of the tangent to y = f(x) at x = a"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f′(a) = lim (h → 0) [f(a + h) − f(a)]/h is the limit of secant slopes, which is the slope of the tangent at x = a. The normal has slope −1/f′(a)."
+ },
+ {
+  "id": "ACS-CM201-026",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "The equation of the tangent to y = x² at the point (3, 9) is:",
+  "options": {
+   "A": "y = 2x + 3",
+   "B": "y = 6x + 9",
+   "C": "y = 6x − 9",
+   "D": "y = 3x"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = 2x = 6 at x = 3, so the tangent is y − 9 = 6(x − 3), i.e. y = 6x − 9. Check: at x = 3 it gives y = 9."
+ },
+ {
+  "id": "ACS-CM201-027",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "The slope of the normal to y = x² at the point (3, 9) is:",
+  "options": {
+   "A": "1/6",
+   "B": "−6",
+   "C": "−1/6",
+   "D": "6"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The tangent slope is 6, and the normal is perpendicular, so its slope is −1/6 (the product of the two slopes is −1)."
+ },
+ {
+  "id": "ACS-CM201-028",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "If y = 3√x + 2/x², then dy/dx is:",
+  "options": {
+   "A": "3/√x + 4/x",
+   "B": "3/(2√x) − 4/x³",
+   "C": "6√x − 4/x³",
+   "D": "3/(2√x) − 2/x³"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = 3/(2√x) − 4/x³. Write y = 3x^(1/2) + 2x⁻². Then dy/dx = (3/2)x^(−1/2) − 4x⁻³ = 3/(2√x) − 4/x³."
+ },
+ {
+  "id": "ACS-CM201-029",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "If y = (x² + 1)(3x − 2), then dy/dx is:",
+  "options": {
+   "A": "9x² − 4x − 3",
+   "B": "6x",
+   "C": "9x² − 4x + 3",
+   "D": "3x² + 2x + 3"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Product rule: u′v + uv′ = 2x(3x − 2) + 3(x² + 1) = 6x² − 4x + 3x² + 3 = 9x² − 4x + 3. Multiplying the two derivatives (2x × 3 = 6x) is the classic mistake."
+ },
+ {
+  "id": "ACS-CM201-030",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "If y = (2x + 1)/(x − 3), then dy/dx is:",
+  "options": {
+   "A": "7/(x − 3)²",
+   "B": "2",
+   "C": "−7/(x − 3)²",
+   "D": "−5/(x − 3)²"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Quotient rule: [2(x − 3) − (2x + 1)(1)]/(x − 3)² = (2x − 6 − 2x − 1)/(x − 3)² = −7/(x − 3)². Reversing the order of the top gives +7, which is wrong."
+ },
+ {
+  "id": "ACS-CM201-031",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "If y = (3x² + 1)⁵, then dy/dx is:",
+  "options": {
+   "A": "5(3x² + 1)⁴",
+   "B": "30x(3x² + 1)⁴",
+   "C": "6x(3x² + 1)⁴",
+   "D": "30(3x² + 1)⁴"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Chain rule with u = 3x² + 1: dy/dx = 5u⁴ × du/dx = 5(3x² + 1)⁴ × 6x = 30x(3x² + 1)⁴. Leaving out the inside derivative 6x gives 5(3x² + 1)⁴."
+ },
+ {
+  "id": "ACS-CM201-032",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "If y = √(x² + 4), then dy/dx is:",
+  "options": {
+   "A": "x/√(x² + 4)",
+   "B": "2x√(x² + 4)",
+   "C": "x/(2√(x² + 4))",
+   "D": "1/(2√(x² + 4))"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "y = (x² + 4)^(1/2), so dy/dx = ½(x² + 4)^(−1/2) × 2x = x/√(x² + 4). The 2 from the inside derivative cancels the ½."
+ },
+ {
+  "id": "ACS-CM201-033",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "If f(x) = x² and g(x) = 3x + 1, then g(f(x)) is:",
+  "options": {
+   "A": "3x³ + x²",
+   "B": "(3x + 1)²",
+   "C": "9x² + 1",
+   "D": "3x² + 1"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "g(f(x)) means apply f first, then g: g(x²) = 3x² + 1. The other order, f(g(x)) = (3x + 1)², is different, which shows f ∘ g ≠ g ∘ f in general."
+ },
+ {
+  "id": "ACS-CM201-034",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "If y = x⁴ − 3x³ + 2x, then d³y/dx³ is:",
+  "options": {
+   "A": "12x² − 18x",
+   "B": "24x",
+   "C": "24",
+   "D": "24x − 18"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = 4x³ − 9x² + 2, d²y/dx² = 12x² − 18x, d³y/dx³ = 24x − 18. The fourth derivative is 24, and every later derivative is 0."
+ },
+ {
+  "id": "ACS-CM201-035",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "A body moves s = t³ − 6t² + 9t metres in t seconds. Its acceleration at t = 1 is:",
+  "options": {
+   "A": "6 m/s²",
+   "B": "4 m/s²",
+   "C": "0 m/s²",
+   "D": "−6 m/s²"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Velocity v = ds/dt = 3t² − 12t + 9 and acceleration a = d²s/dt² = 6t − 12, so a = −6 m/s² at t = 1. The velocity is 0 at t = 1 (the body is momentarily at rest), which is a different quantity."
+ },
+ {
+  "id": "ACS-CM201-036",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "For y = x³, which statement is correct?",
+  "options": {
+   "A": "d²y/dx² = 6x, while (dy/dx)² = 9x⁴",
+   "B": "d²y/dx² = 3x², the same as dy/dx",
+   "C": "d²y/dx² = 6x², while (dy/dx)² = 9x²",
+   "D": "d²y/dx² = 9x⁴, the same as (dy/dx)²"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d²y/dx² means differentiate twice: 3x² then 6x. (dy/dx)² means square the first derivative: (3x²)² = 9x⁴. The two are different."
+ },
+ {
+  "id": "ACS-CM201-037",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "If x² + y² = 25, then dy/dx is:",
+  "options": {
+   "A": "−2x",
+   "B": "x/y",
+   "C": "−y/x",
+   "D": "−x/y"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Differentiate term by term: 2x + 2y dy/dx = 0, so dy/dx = −x/y. The y² term needs the chain rule: d/dx (y²) = 2y dy/dx."
+ },
+ {
+  "id": "ACS-CM201-038",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "The tangent to the circle x² + y² = 25 at the point (3, 4) is:",
+  "options": {
+   "A": "3x − 4y = −7",
+   "B": "3x + 4y = 25",
+   "C": "4x − 3y = 0",
+   "D": "4x + 3y = 24"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The tangent is 3x + 4y = 25. dy/dx = −x/y = −3/4 at (3, 4). The tangent is y − 4 = −(3/4)(x − 3); multiplying by 4 gives 4y − 16 = −3x + 9, i.e. 3x + 4y = 25."
+ },
+ {
+  "id": "ACS-CM201-039",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "For the curve x² + xy + y² = 7, the value of dy/dx at the point (1, 2) is:",
+  "options": {
+   "A": "4/5",
+   "B": "−2",
+   "C": "−4/5",
+   "D": "−5/4"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = −4/5 at (1, 2). 2x + y + x dy/dx + 2y dy/dx = 0, so dy/dx = −(2x + y)/(x + 2y). At (1, 2): −(2 + 2)/(1 + 4) = −4/5."
+ },
+ {
+  "id": "ACS-CM201-040",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "For the curve x³ + y³ = 3xy, dy/dx is:",
+  "options": {
+   "A": "−x²/y²",
+   "B": "(x² − y)/(y² − x)",
+   "C": "(y − x²)/(y² − x)",
+   "D": "(y − x²)/(x − y²)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "3x² + 3y² dy/dx = 3y + 3x dy/dx, so dy/dx (y² − x) = y − x², giving dy/dx = (y − x²)/(y² − x). Forgetting that d/dx (xy) = y + x dy/dx gives −x²/y²."
+ },
+ {
+  "id": "ACS-CM201-041",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "In implicit differentiation with respect to x, d/dx (y³) equals:",
+  "options": {
+   "A": "3y²",
+   "B": "3x²",
+   "C": "y³ dy/dx",
+   "D": "3y² dy/dx"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "y is a function of x, so by the chain rule d/dx (y³) = 3y² × dy/dx. Writing just 3y² forgets the factor dy/dx."
+ },
+ {
+  "id": "ACS-CM201-042",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "For x² + y² = 25, d²y/dx² equals:",
+  "options": {
+   "A": "25/y²",
+   "B": "−x/y",
+   "C": "−25/y³",
+   "D": "−1/y"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d²y/dx² = −[y − x(dy/dx)]/y² with dy/dx = −x/y, which gives −(y² + x²)/y³ = −25/y³, using x² + y² = 25."
+ },
+ {
+  "id": "ACS-CM201-043",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "Rolle's theorem is applied to f(x) = x² − 4x + 3 on [1, 3]. The value of c is:",
+  "options": {
+   "A": "2.5",
+   "B": "1.5",
+   "C": "2",
+   "D": "3"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f(1) = f(3) = 0 and f is a polynomial (continuous and differentiable), so some c in (1, 3) has f′(c) = 2c − 4 = 0, giving c = 2."
+ },
+ {
+  "id": "ACS-CM201-044",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "The mean value theorem is applied to f(x) = x³ on [0, 2]. The value of c is about:",
+  "options": {
+   "A": "0.866",
+   "B": "1.414",
+   "C": "1.155",
+   "D": "1.000"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "c = 2/√3 ≈ 1.155. The chord slope is (8 − 0)/(2 − 0) = 4. Setting f′(c) = 3c² = 4 gives c = 2/√3 ≈ 1.155, which lies in (0, 2); the negative root is outside the interval."
+ },
+ {
+  "id": "ACS-CM201-045",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "The law of the mean is applied to f(x) = x² − 2x on [1, 4]. The value of c is:",
+  "options": {
+   "A": "2.5",
+   "B": "3",
+   "C": "2",
+   "D": "1.5"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f(1) = −1 and f(4) = 8, so the chord slope is 9/3 = 3. f′(c) = 2c − 2 = 3 gives c = 2.5. For a quadratic, c is always the midpoint of the interval."
+ },
+ {
+  "id": "ACS-CM201-046",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "Rolle's theorem does not apply to f(x) = |x| on [−1, 1], even though f(−1) = f(1), because:",
+  "options": {
+   "A": "the interval [−1, 1] contains 0",
+   "B": "f is not continuous at x = 0",
+   "C": "f(−1) and f(1) are both positive",
+   "D": "f is not differentiable at x = 0"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Rolle's theorem needs f to be differentiable on (−1, 1), but |x| has a corner at x = 0 where f′(0) does not exist. |x| is continuous everywhere, so continuity is not the problem."
+ },
+ {
+  "id": "ACS-CM201-047",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "The geometric meaning of the mean value theorem is that, somewhere between a and b:",
+  "options": {
+   "A": "The curve crosses the x-axis at least once between a and b",
+   "B": "The function reaches its absolute maximum value inside (a, b)",
+   "C": "The tangent is perpendicular to the chord joining the end points",
+   "D": "The tangent is parallel to the chord joining the end points"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f′(c) = [f(b) − f(a)]/(b − a) says the tangent slope at c equals the chord slope, so the tangent at c is parallel to the chord."
+ },
+ {
+  "id": "ACS-CM201-048",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "If f′(x) = 0 for every x in an interval, then on that interval f is:",
+  "options": {
+   "A": "Zero everywhere",
+   "B": "Constant",
+   "C": "Decreasing",
+   "D": "Increasing"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "By the law of the mean, f(x₂) − f(x₁) = (x₂ − x₁) f′(c) = 0 for any two points, so f is constant. The constant need not be zero: f(x) = 7 also has f′(x) = 0."
+ },
+ {
+  "id": "ACS-CM201-049",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "If f′(x) > 0 for every x in an interval, then on that interval f is:",
+  "options": {
+   "A": "Decreasing",
+   "B": "Concave up",
+   "C": "Increasing",
+   "D": "Constant"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A positive derivative means the tangent slope is positive, so f rises from left to right: f is increasing. Concave up is a statement about f″, not f′."
+ },
+ {
+  "id": "ACS-CM201-050",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "f(x) = 2x³ − 9x² + 12x + 1 is decreasing on the interval:",
+  "options": {
+   "A": "x > 2",
+   "B": "1 < x < 2",
+   "C": "x < 1",
+   "D": "0 < x < 1.5"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f′(x) = 6x² − 18x + 12 = 6(x − 1)(x − 2), which is negative between 1 and 2 (for example f′(1.5) = −1.5). f is increasing for x < 1 and for x > 2."
+ },
+ {
+  "id": "ACS-CM201-051",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "For f(x) = 2x³ − 9x² + 12x + 1, the local maximum is:",
+  "options": {
+   "A": "5.5, at x = 1.5",
+   "B": "5, at x = 2",
+   "C": "10, at x = 3",
+   "D": "6, at x = 1"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f′ = 6(x − 1)(x − 2) changes from + to − at x = 1, and f″(1) = 12 − 18 = −6 < 0, so x = 1 is a local maximum with f(1) = 2 − 9 + 12 + 1 = 6. The point (2, 5) is the local minimum."
+ },
+ {
+  "id": "ACS-CM201-052",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "The point of inflection of f(x) = 2x³ − 9x² + 12x + 1 is:",
+  "options": {
+   "A": "(1.5, 5.5)",
+   "B": "(2, 5)",
+   "C": "(3, 10)",
+   "D": "(1, 6)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The point of inflection is (1.5, 5.5). f″(x) = 12x − 18 = 0 at x = 1.5, and f″ changes from − to + there, so the concavity changes. f(1.5) = 6.75 − 20.25 + 18 + 1 = 5.5."
+ },
+ {
+  "id": "ACS-CM201-053",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "At a stationary point c, f″(c) = 0. What can you conclude?",
+  "options": {
+   "A": "The point c must be a local minimum of the function",
+   "B": "The point c must be a local maximum of the function",
+   "C": "Nothing yet: the test fails, so use the first derivative test",
+   "D": "The point c must be a point of inflection of the curve"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "When f″(c) = 0 the second derivative test fails. x⁴, −x⁴ and x³ all have f′(0) = f″(0) = 0, yet they give a minimum, a maximum and an inflection. Check the sign change of f′ instead."
+ },
+ {
+  "id": "ACS-CM201-054",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "For y = x⁴ at x = 0, which statement is correct?",
+  "options": {
+   "A": "It is a minimum, although d²y/dx² = 0 there",
+   "B": "It is a point of inflection, because d²y/dx² = 0",
+   "C": "It is neither, because the second derivative test fails",
+   "D": "It is a maximum, because dy/dx = 0 there"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = 4x³ changes from − to + at 0, so x = 0 is a minimum. d²y/dx² = 12x² = 0 at 0, but the curve is concave up on both sides, so it is not an inflection point."
+ },
+ {
+  "id": "ACS-CM201-055",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "A critical point of f is a number c in its domain where:",
+  "options": {
+   "A": "f″(c) = 0, so the concavity is zero",
+   "B": "f′(c) is the largest value of f′(x)",
+   "C": "f′(c) = 0 or f′(c) does not exist",
+   "D": "f(c) = 0, so the graph meets the x-axis"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Critical points are where the derivative is zero (stationary points) or undefined, such as x = 0 for |x|. Local maxima and minima can only occur at critical points."
+ },
+ {
+  "id": "ACS-CM201-056",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "The absolute maximum of f(x) = 2x³ − 9x² + 12x + 1 on the closed interval [0, 3] is:",
+  "options": {
+   "A": "10, at x = 3",
+   "B": "6, at x = 1",
+   "C": "1, at x = 0",
+   "D": "5, at x = 2"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The absolute maximum is 10, at x = 3. Compare f at the critical points and end points: f(0) = 1, f(1) = 6, f(2) = 5, f(3) = 10. The largest is 10 at the end point x = 3; the local maximum 6 is not the absolute maximum here."
+ },
+ {
+  "id": "ACS-CM201-057",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "Squares of side x cm are cut from the corners of a 12 cm by 12 cm sheet, and the sides are folded up to make an open box. The maximum volume is:",
+  "options": {
+   "A": "128 cm³",
+   "B": "96 cm³",
+   "C": "108 cm³",
+   "D": "144 cm³"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "V = x(12 − 2x)², and dV/dx = (12 − 2x)(12 − 6x) = 0 at x = 2 within 0 < x < 6. d²V/dx² = 24x − 96 = −48 < 0, so this is a maximum: V = 2 × 8² = 128 cm³."
+ },
+ {
+  "id": "ACS-CM201-058",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "An illustrative revenue function is R = 120q − 2q² (₦'000). The maximum revenue is:",
+  "options": {
+   "A": "₦3,600,000, at q = 30",
+   "B": "₦1,800,000, at q = 60",
+   "C": "₦1,800,000, at q = 30",
+   "D": "₦7,200,000, at q = 60"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Maximum revenue is ₦1,800,000, at q = 30. dR/dq = 120 − 4q = 0 at q = 30, and d²R/dq² = −4 < 0, so this is a maximum. R = 120 × 30 − 2 × 900 = 1,800 thousand naira, i.e. ₦1,800,000."
+ },
+ {
+  "id": "ACS-CM201-059",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "A curve is concave up on an interval where:",
+  "options": {
+   "A": "f(x) > 0, so the curve is above the axis",
+   "B": "f″(x) > 0, so the slope is increasing",
+   "C": "f″(x) < 0, so the slope is decreasing",
+   "D": "f′(x) > 0, so the curve is rising"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Concave up (bending upwards like a cup) means f″(x) > 0: the slope is increasing. f′ > 0 means the function is increasing, which is a different property."
+ },
+ {
+  "id": "ACS-CM201-060",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "The point of inflection of y = x³ − 6x² + 9x + 2 occurs at:",
+  "options": {
+   "A": "x = 3",
+   "B": "x = 6",
+   "C": "x = 1",
+   "D": "x = 2"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d²y/dx² = 6x − 12 = 0 at x = 2, and it changes sign there. For a cubic ax³ + bx² + cx + d the inflection is at x = −b/(3a) = 6/3 = 2. The stationary points are x = 1 and x = 3."
+ },
+ {
+  "id": "ACS-CM201-061",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "If y = sin(3x²), then dy/dx is:",
+  "options": {
+   "A": "6x cos(6x)",
+   "B": "cos(3x²)",
+   "C": "6x cos(3x²)",
+   "D": "−6x cos(3x²)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Chain rule: the derivative of sin u is cos u × du/dx, with u = 3x² and du/dx = 6x, giving 6x cos(3x²). The derivative of sin has no minus sign."
+ },
+ {
+  "id": "ACS-CM201-062",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "If y = cos³x, then dy/dx is:",
+  "options": {
+   "A": "3cos²x",
+   "B": "−3cos²x sin x",
+   "C": "3cos²x sin x",
+   "D": "−3sin²x"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "y = (cos x)³, so dy/dx = 3cos²x × (−sin x) = −3cos²x sin x. The minus comes from d/dx cos x = −sin x."
+ },
+ {
+  "id": "ACS-CM201-063",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "The derivative of sec x is:",
+  "options": {
+   "A": "cosec x cot x",
+   "B": "−sec x tan x",
+   "C": "tan²x",
+   "D": "sec x tan x"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "sec x = 1/cos x, so its derivative is sin x/cos²x = sec x tan x. The derivative of cosec x is −cosec x cot x (the \"co\" functions carry the minus)."
+ },
+ {
+  "id": "ACS-CM201-064",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "If y = 2ˣ, then dy/dx is:",
+  "options": {
+   "A": "x · 2ˣ⁻¹",
+   "B": "2ˣ ln 2",
+   "C": "2ˣ",
+   "D": "2ˣ ÷ ln 2"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Write 2ˣ = e^(x ln 2); then dy/dx = ln 2 × e^(x ln 2) = 2ˣ ln 2. The power rule x · 2ˣ⁻¹ does not apply, because the variable is in the power, not the base."
+ },
+ {
+  "id": "ACS-CM201-065",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "If y = e^(x²), then dy/dx is:",
+  "options": {
+   "A": "x² e^(x² − 1)",
+   "B": "2e^(2x)",
+   "C": "2x e^(x²)",
+   "D": "e^(x²)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = 2x e^(x²). d/dx e^(g(x)) = g′(x) e^(g(x)). With g(x) = x², g′(x) = 2x, so dy/dx = 2x e^(x²)."
+ },
+ {
+  "id": "ACS-CM201-066",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "If y = ln(x² + 1), then dy/dx is:",
+  "options": {
+   "A": "2x/(x² + 1)",
+   "B": "2x ln(x² + 1)",
+   "C": "1/(x² + 1)",
+   "D": "2/x"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d/dx ln g(x) = g′(x)/g(x) = 2x/(x² + 1). The answer 2/x comes from wrongly splitting ln(x² + 1) as 2 ln x; the log laws do not apply to sums."
+ },
+ {
+  "id": "ACS-CM201-067",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "If y = ln(sin x), then dy/dx is:",
+  "options": {
+   "A": "cot x",
+   "B": "−cot x",
+   "C": "1/sin x",
+   "D": "tan x"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d/dx ln g = g′/g = cos x/sin x = cot x."
+ },
+ {
+  "id": "ACS-CM201-068",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "If y = log₁₀ x, then dy/dx is:",
+  "options": {
+   "A": "1/x",
+   "B": "1/(x ln 10)",
+   "C": "(ln 10)/x",
+   "D": "10/x"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "log₁₀ x = ln x / ln 10, so dy/dx = 1/(x ln 10). Only the natural log has derivative exactly 1/x."
+ },
+ {
+  "id": "ACS-CM201-069",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "If y = x ln x, then dy/dx is:",
+  "options": {
+   "A": "ln x",
+   "B": "x ln x + 1",
+   "C": "1/x",
+   "D": "ln x + 1"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Product rule: (1)(ln x) + x(1/x) = ln x + 1."
+ },
+ {
+  "id": "ACS-CM201-070",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "If y = e^(2x) sin 3x, then dy/dx is:",
+  "options": {
+   "A": "e^(2x)(2 sin 3x + 3 cos 3x)",
+   "B": "e^(2x)(2 sin 3x − 3 cos 3x)",
+   "C": "6e^(2x) cos 3x",
+   "D": "e^(2x)(sin 3x + 3 cos 3x)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Product rule: 2e^(2x) sin 3x + e^(2x) × 3 cos 3x = e^(2x)(2 sin 3x + 3 cos 3x). Multiplying the two derivatives gives 6e^(2x) cos 3x, which is wrong."
+ },
+ {
+  "id": "ACS-CM201-071",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "A fund grows as A(t) = (1 + i)ᵗ. With δ = ln(1 + i), the force of interest, dA/dt equals δA(t). For i = 5%, δ is about:",
+  "options": {
+   "A": "0.0513",
+   "B": "0.0500",
+   "C": "0.0488",
+   "D": "0.0476"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d/dt (1 + i)ᵗ = (1 + i)ᵗ ln(1 + i) = δA(t), so δ = ln 1.05 ≈ 0.0488 (about 4.88% a year), a little below i = 0.05."
+ },
+ {
+  "id": "ACS-CM201-072",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "f(x) = x e^(−x) has a stationary point at x = 1. It is:",
+  "options": {
+   "A": "A point of inflection, value 1/e",
+   "B": "A maximum, with value e ≈ 2.718",
+   "C": "A minimum, with value 1/e ≈ 0.368",
+   "D": "A maximum, with value 1/e ≈ 0.368"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f′(x) = e^(−x)(1 − x) = 0 at x = 1, and f″(x) = e^(−x)(x − 2) gives f″(1) = −1/e < 0, so it is a maximum with f(1) = 1/e ≈ 0.368."
+ },
+ {
+  "id": "ACS-CM201-073",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "In the Maclaurin series of f(x), the coefficient of xⁿ is:",
+  "options": {
+   "A": "f⁽ⁿ⁾(0)/n!",
+   "B": "n! f⁽ⁿ⁾(0)",
+   "C": "f⁽ⁿ⁾(x)/n!",
+   "D": "f⁽ⁿ⁾(0)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Maclaurin: f(x) = f(0) + x f′(0) + x²f″(0)/2! + … + xⁿf⁽ⁿ⁾(0)/n! + …, so the coefficient of xⁿ is f⁽ⁿ⁾(0)/n!. Forgetting the factorial is the usual error."
+ },
+ {
+  "id": "ACS-CM201-074",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "The Maclaurin series of cos x is:",
+  "options": {
+   "A": "1 − x²/2! + x⁴/4! − …",
+   "B": "1 + x²/2! + x⁴/4! + …",
+   "C": "x − x³/3! + x⁵/5! − …",
+   "D": "1 − x + x²/2! − x³/3! + …"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The derivatives of cos x at 0 are 1, 0, −1, 0, 1, …, so only even powers appear with alternating signs: 1 − x²/2! + x⁴/4! − …. The odd-power series is sin x."
+ },
+ {
+  "id": "ACS-CM201-075",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "The Maclaurin series ln(1 + x) = x − x²/2 + x³/3 − … is valid for:",
+  "options": {
+   "A": "−1 < x ≤ 1",
+   "B": "All real x",
+   "C": "−1 < x < 1 only",
+   "D": "0 < x ≤ 2"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The series for ln(1 + x) converges to ln(1 + x) for −1 < x ≤ 1; at x = 1 it gives ln 2 = 1 − ½ + ⅓ − …. The interval 0 < x ≤ 2 belongs to the Taylor series of ln x about 1."
+ },
+ {
+  "id": "ACS-CM201-076",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "The Maclaurin series of e^(2x), up to the term in x³, is:",
+  "options": {
+   "A": "1 + 2x + x² + (1/3)x³",
+   "B": "1 + 2x + 4x² + 8x³",
+   "C": "1 + 2x + 2x² + (8/3)x³",
+   "D": "1 + 2x + 2x² + (4/3)x³"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Replace x by 2x in eˣ = 1 + x + x²/2! + x³/3!: 1 + 2x + 4x²/2 + 8x³/6 = 1 + 2x + 2x² + (4/3)x³."
+ },
+ {
+  "id": "ACS-CM201-077",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "The first three non-zero terms of the Maclaurin series of eˣ sin x are:",
+  "options": {
+   "A": "x + x² + x³/6",
+   "B": "x + x² + x³/3",
+   "C": "x − x² + x³/3",
+   "D": "1 + x + x²/2"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "(1 + x + x²/2 + …)(x − x³/6 + …) = x + x² + (½ − ⅙)x³ + … = x + x² + x³/3 + …."
+ },
+ {
+  "id": "ACS-CM201-078",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "The binomial series for √(1 + x), for |x| < 1, begins:",
+  "options": {
+   "A": "1 + x/2 + x²/8 + x³/16 + …",
+   "B": "1 − x/2 + x²/8 − x³/16 + …",
+   "C": "1 + x/2 − x²/4 + x³/8 − …",
+   "D": "1 + x/2 − x²/8 + x³/16 − …"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With n = ½: 1 + ½x + (½)(−½)x²/2! + (½)(−½)(−3/2)x³/3! = 1 + x/2 − x²/8 + x³/16."
+ },
+ {
+  "id": "ACS-CM201-079",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "y = x³ and x increases from 2 to 2.01. Using δy ≈ (dy/dx) δx, the approximate increase in y is:",
+  "options": {
+   "A": "0.12",
+   "B": "0.06",
+   "C": "0.04",
+   "D": "1.2"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = 3x² = 12 at x = 2, so δy ≈ 12 × 0.01 = 0.12. The exact change is 2.01³ − 8 = 0.120601, very close."
+ },
+ {
+  "id": "ACS-CM201-080",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "The quadratic approximation f(0) + f′(0)x + f″(0)x²/2! for f(x) = √(1 + x) gives √1.02 ≈:",
+  "options": {
+   "A": "1.02000",
+   "B": "1.01000",
+   "C": "1.00995",
+   "D": "1.00500"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f(0) = 1, f′(0) = ½, f″(0) = −¼, so √1.02 ≈ 1 + 0.01 − (¼)(0.0004)/2 = 1.00995 (true value 1.0099505). The linear approximation alone gives 1.01."
+ },
+ {
+  "id": "ACS-CM201-081",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "Using the first four terms of the series for eˣ, e^0.1 is approximately:",
+  "options": {
+   "A": "1.110517",
+   "B": "1.105167",
+   "C": "1.100000",
+   "D": "1.105000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "1 + 0.1 + 0.01/2 + 0.001/6 = 1 + 0.1 + 0.005 + 0.000167 = 1.105167. The true value is 1.105171 to 6 d.p."
+ },
+ {
+  "id": "ACS-CM201-082",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "The Maclaurin series of tan x begins:",
+  "options": {
+   "A": "x + x³/6 + …",
+   "B": "x + x³/3 + …",
+   "C": "1 + x²/2 + …",
+   "D": "x − x³/3 + …"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "At 0: tan 0 = 0, sec²0 = 1, the second derivative is 0 and the third is 2, so tan x = x + 2x³/3! + … = x + x³/3 + …."
+ },
+ {
+  "id": "ACS-CM201-083",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "ln x has no Maclaurin series because:",
+  "options": {
+   "A": "ln x is negative for every 0 < x < 1",
+   "B": "ln x grows without bound as x → ∞",
+   "C": "ln x has no derivatives of high order",
+   "D": "ln x is not defined at x = 0"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A Maclaurin series needs f(0), f′(0), f″(0), … to exist, but ln 0 is not defined. That is why we expand ln(1 + x), or expand ln x about x = 1 instead."
+ },
+ {
+  "id": "ACS-CM201-084",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "Using two terms of the series for sin x (x in radians), sin 0.2 is approximately:",
+  "options": {
+   "A": "0.198013",
+   "B": "0.200000",
+   "C": "0.196000",
+   "D": "0.198667"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "sin x ≈ x − x³/6 = 0.2 − 0.008/6 = 0.2 − 0.001333 = 0.198667. The true value is 0.198669 to 6 d.p."
+ },
+ {
+  "id": "ACS-CM201-085",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "The principal value range of sin⁻¹x is:",
+  "options": {
+   "A": "0 ≤ y ≤ 2π",
+   "B": "0 ≤ y ≤ π",
+   "C": "−π/2 < y < π/2",
+   "D": "−π/2 ≤ y ≤ π/2"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "sin x is one-to-one on [−π/2, π/2], so sin⁻¹x takes values in [−π/2, π/2]. The range [0, π] belongs to cos⁻¹x, and the open interval (−π/2, π/2) to tan⁻¹x."
+ },
+ {
+  "id": "ACS-CM201-086",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "The value of cos⁻¹(−½) is:",
+  "options": {
+   "A": "π/3",
+   "B": "2π/3",
+   "C": "4π/3",
+   "D": "−π/3"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "cos⁻¹ takes values in [0, π], and cos(2π/3) = −½, so cos⁻¹(−½) = 2π/3. The value −π/3 is outside the principal range."
+ },
+ {
+  "id": "ACS-CM201-087",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "For −1 ≤ x ≤ 1, sin⁻¹x + cos⁻¹x equals:",
+  "options": {
+   "A": "0",
+   "B": "π",
+   "C": "1",
+   "D": "π/2"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "sin⁻¹x + cos⁻¹x = π/2 for all x in [−1, 1]. Differentiating this identity shows that d/dx cos⁻¹x = −d/dx sin⁻¹x."
+ },
+ {
+  "id": "ACS-CM201-088",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "d/dx (sin⁻¹x) equals:",
+  "options": {
+   "A": "1/√(1 + x²)",
+   "B": "−1/√(1 − x²)",
+   "C": "1/(1 + x²)",
+   "D": "1/√(1 − x²)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With y = sin⁻¹x, sin y = x, so cos y dy/dx = 1 and dy/dx = 1/cos y = 1/√(1 − x²), taking the positive root because cos y ≥ 0 on [−π/2, π/2]."
+ },
+ {
+  "id": "ACS-CM201-089",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "If y = tan⁻¹(x²), then dy/dx is:",
+  "options": {
+   "A": "2x/√(1 − x⁴)",
+   "B": "2x/(1 + x⁴)",
+   "C": "2x/(1 + x²)",
+   "D": "1/(1 + x⁴)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = 2x/(1 + x⁴). d/dx tan⁻¹u = u′/(1 + u²). With u = x², u′ = 2x and u² = x⁴, giving 2x/(1 + x⁴)."
+ },
+ {
+  "id": "ACS-CM201-090",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "If y = sin⁻¹(2x), then dy/dx is:",
+  "options": {
+   "A": "2/√(1 − 4x²)",
+   "B": "2/(1 + 4x²)",
+   "C": "2/√(1 − 2x²)",
+   "D": "1/√(1 − 4x²)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d/dx sin⁻¹u = u′/√(1 − u²) with u = 2x: the 2 appears on top (chain rule) and as (2x)² = 4x² under the root, giving 2/√(1 − 4x²)."
+ },
+ {
+  "id": "ACS-CM201-091",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "If y = cos⁻¹(3x), then dy/dx is:",
+  "options": {
+   "A": "−1/√(1 − 9x²)",
+   "B": "−3/√(1 − 3x²)",
+   "C": "3/√(1 − 9x²)",
+   "D": "−3/√(1 − 9x²)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d/dx cos⁻¹u = −u′/√(1 − u²) with u = 3x, giving −3/√(1 − 9x²). The minus sign is part of the cos⁻¹ formula."
+ },
+ {
+  "id": "ACS-CM201-092",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "If y = x tan⁻¹x, then dy/dx is:",
+  "options": {
+   "A": "tan⁻¹x + 1/(1 + x²)",
+   "B": "tan⁻¹x + x/(1 + x²)",
+   "C": "1/(1 + x²)",
+   "D": "x/(1 + x²)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Product rule: (1)(tan⁻¹x) + x × 1/(1 + x²) = tan⁻¹x + x/(1 + x²)."
+ },
+ {
+  "id": "ACS-CM201-093",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "If y = tan⁻¹(eˣ), then dy/dx is:",
+  "options": {
+   "A": "eˣ/√(1 − e^(2x))",
+   "B": "eˣ/(1 + eˣ)",
+   "C": "1/(1 + e^(2x))",
+   "D": "eˣ/(1 + e^(2x))"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d/dx tan⁻¹u = u′/(1 + u²) with u = eˣ, u′ = eˣ and u² = e^(2x), giving eˣ/(1 + e^(2x))."
+ },
+ {
+  "id": "ACS-CM201-094",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "The notation sin⁻¹x means:",
+  "options": {
+   "A": "The angle in [−π/2, π/2] whose sine is x",
+   "B": "The reciprocal 1/sin x, also called cosec x",
+   "C": "The sine of the angle 1/x radians",
+   "D": "The value sin x raised to the power −1 radian"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "sin⁻¹x (arcsin x) is the inverse sine: the angle in the principal range [−π/2, π/2] whose sine is x. The reciprocal 1/sin x is cosec x, a different function."
+ },
+ {
+  "id": "ACS-CM201-095",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "d/dx (cot⁻¹x) equals:",
+  "options": {
+   "A": "−1/(1 − x²)",
+   "B": "−1/√(1 − x²)",
+   "C": "1/(1 + x²)",
+   "D": "−1/(1 + x²)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The \"co\" inverse functions carry a minus sign: d/dx cot⁻¹x = −1/(1 + x²), the negative of the tan⁻¹x result."
+ },
+ {
+  "id": "ACS-CM201-096",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "When deriving d/dx (sin⁻¹x) = 1/√(1 − x²), the positive square root is taken because:",
+  "options": {
+   "A": "cos y ≥ 0 for y in the principal range [−π/2, π/2]",
+   "B": "sin y is always positive for every real value of y",
+   "C": "x must lie between 0 and 1 for sin⁻¹x to exist",
+   "D": "the derivative of an inverse function is always positive"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = 1/cos y, and on the principal range [−π/2, π/2] cos y is never negative, so cos y = +√(1 − x²). (The derivative of cos⁻¹x is negative, so inverse functions are not always increasing.)"
+ },
+ {
+  "id": "ACS-CM201-097",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "If x = t² and y = 2t, then dy/dx is:",
+  "options": {
+   "A": "1/t",
+   "B": "2t",
+   "C": "t",
+   "D": "1/(2t)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = (dy/dt) ÷ (dx/dt) = 2 ÷ 2t = 1/t."
+ },
+ {
+  "id": "ACS-CM201-098",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "If x = t² and y = 2t, then d²y/dx² is:",
+  "options": {
+   "A": "−1/t²",
+   "B": "0",
+   "C": "1/(2t³)",
+   "D": "−1/(2t³)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d²y/dx² = [d/dt (dy/dx)] ÷ (dx/dt) = (−1/t²) ÷ 2t = −1/(2t³). Dividing d²y/dt² = 0 by d²x/dt² = 2 gives 0, which is the classic wrong method."
+ },
+ {
+  "id": "ACS-CM201-099",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "For the curve x = 3t², y = 2t³, the tangent at the point where t = 2 is:",
+  "options": {
+   "A": "y = 4x − 32",
+   "B": "y = x + 4",
+   "C": "y = 2x − 8",
+   "D": "y = 2x + 4"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The tangent is y = 2x − 8. dy/dx = 6t² ÷ 6t = t = 2 at t = 2, and the point is (12, 16). The tangent is y − 16 = 2(x − 12), i.e. y = 2x − 8."
+ },
+ {
+  "id": "ACS-CM201-100",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "If x = a cos θ and y = a sin θ, then dy/dx is:",
+  "options": {
+   "A": "tan θ",
+   "B": "cot θ",
+   "C": "−tan θ",
+   "D": "−cot θ"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dθ = a cos θ and dx/dθ = −a sin θ, so dy/dx = a cos θ ÷ (−a sin θ) = −cot θ."
+ },
+ {
+  "id": "ACS-CM201-101",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "If y = xˣ (x > 0), then dy/dx is:",
+  "options": {
+   "A": "x · xˣ⁻¹",
+   "B": "xˣ",
+   "C": "xˣ ln x",
+   "D": "xˣ(1 + ln x)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Take logs: ln y = x ln x, so (1/y) dy/dx = ln x + 1 and dy/dx = xˣ(1 + ln x). Neither the power rule (x · xˣ⁻¹) nor the exponential rule (xˣ ln x) alone is correct."
+ },
+ {
+  "id": "ACS-CM201-102",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "If y = x^(sin x) (x > 0), then dy/dx is:",
+  "options": {
+   "A": "x^(sin x)[(cos x)/x + sin x ln x]",
+   "B": "(sin x) x^(sin x − 1)",
+   "C": "x^(sin x)[cos x ln x + (sin x)/x]",
+   "D": "x^(sin x) cos x ln x"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = x^(sin x)[cos x ln x + (sin x)/x]. ln y = sin x · ln x, so (1/y) dy/dx = cos x · ln x + sin x · (1/x). Multiply by y: x^(sin x)[cos x ln x + (sin x)/x]."
+ },
+ {
+  "id": "ACS-CM201-103",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "If y = (x + 1)²(x − 2)³/(x + 3)⁴, logarithmic differentiation gives dy/dx =",
+  "options": {
+   "A": "6(x + 1)(x − 2)²/[4(x + 3)³]",
+   "B": "y[2/(x + 1) − 3/(x − 2) − 4/(x + 3)]",
+   "C": "y[2/(x + 1) + 3/(x − 2) − 4/(x + 3)]",
+   "D": "y[2/(x + 1) + 3/(x − 2) + 4/(x + 3)]"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "dy/dx = y[2/(x + 1) + 3/(x − 2) − 4/(x + 3)]. ln y = 2 ln(x + 1) + 3 ln(x − 2) − 4 ln(x + 3). Differentiating, (1/y) dy/dx = 2/(x + 1) + 3/(x − 2) − 4/(x + 3); the minus comes from the factor in the denominator."
+ },
+ {
+  "id": "ACS-CM201-104",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "The derivative of x³ with respect to x² is:",
+  "options": {
+   "A": "2x/3",
+   "B": "3x²",
+   "C": "3x/2",
+   "D": "3x²/2"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d(x³)/d(x²) = [d(x³)/dx] ÷ [d(x²)/dx] = 3x² ÷ 2x = 3x/2."
+ },
+ {
+  "id": "ACS-CM201-105",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "The derivative of sin x with respect to cos x is:",
+  "options": {
+   "A": "−tan x",
+   "B": "−cot x",
+   "C": "cot x",
+   "D": "tan x"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d(sin x)/d(cos x) = cos x ÷ (−sin x) = −cot x."
+ },
+ {
+  "id": "ACS-CM201-106",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "The derivative of eˣ with respect to ln x is:",
+  "options": {
+   "A": "eˣ ln x",
+   "B": "x eˣ",
+   "C": "eˣ",
+   "D": "eˣ/x"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "d(eˣ)/d(ln x) = eˣ ÷ (1/x) = x eˣ."
+ },
+ {
+  "id": "ACS-CM201-107",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "Using the substitution x = tan θ, the derivative of y = tan⁻¹[2x/(1 − x²)], for −1 < x < 1, is:",
+  "options": {
+   "A": "2/(1 + x²)",
+   "B": "1/(1 + x²)",
+   "C": "2/(1 − x²)",
+   "D": "2x/(1 + x²)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With x = tan θ, 2x/(1 − x²) = tan 2θ, and for −1 < x < 1, 2θ lies in (−π/2, π/2), so y = 2θ = 2 tan⁻¹x and dy/dx = 2/(1 + x²)."
+ },
+ {
+  "id": "ACS-CM201-108",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "Using x = sin θ, the derivative of y = sin⁻¹[2x√(1 − x²)], for −1/√2 < x < 1/√2, is:",
+  "options": {
+   "A": "2/√(1 − x²)",
+   "B": "1/√(1 − x²)",
+   "C": "2x/√(1 − x²)",
+   "D": "2/(1 + x²)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With x = sin θ, 2x√(1 − x²) = 2 sin θ cos θ = sin 2θ, and in this range 2θ lies in (−π/2, π/2), so y = 2θ = 2 sin⁻¹x and dy/dx = 2/√(1 − x²)."
+ },
+ {
+  "id": "ACS-CM201-109",
+  "topic": "10. Differentiation from First Principles",
+  "question": "From first principles, the derivative of f(x) is defined as:",
+  "options": {
+   "A": "lim (h → 0) [f(x + h) + f(x)]/h",
+   "B": "lim (h → 0) [f(x + h) − f(x)]/h",
+   "C": "lim (h → ∞) [f(x + h) − f(x)]/h",
+   "D": "[f(x + h) − f(x)]/h, for h = 1"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f′(x) = lim (h → 0) [f(x + h) − f(x)]/h: the slope of the secant over a small step h, as h shrinks to zero."
+ },
+ {
+  "id": "ACS-CM201-110",
+  "topic": "10. Differentiation from First Principles",
+  "question": "For f(x) = 3x² − 5x + 2, the difference quotient [f(x + h) − f(x)]/h simplifies to:",
+  "options": {
+   "A": "6x + 3h − 5",
+   "B": "6x − 5",
+   "C": "6x + h − 5",
+   "D": "3x² + 3h − 5"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f(x + h) − f(x) = 3(2xh + h²) − 5h = 6xh + 3h² − 5h; dividing by h gives 6x + 3h − 5, which tends to 6x − 5 as h → 0. 6x − 5 is the derivative, not the quotient."
+ },
+ {
+  "id": "ACS-CM201-111",
+  "topic": "10. Differentiation from First Principles",
+  "question": "For f(x) = 1/x, the difference quotient [f(x + h) − f(x)]/h simplifies to:",
+  "options": {
+   "A": "1/[x(x + h)]",
+   "B": "−1/x²",
+   "C": "−h/[x(x + h)]",
+   "D": "−1/[x(x + h)]"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "1/(x + h) − 1/x = [x − (x + h)]/[x(x + h)] = −h/[x(x + h)]; dividing by h gives −1/[x(x + h)], which tends to −1/x² as h → 0."
+ },
+ {
+  "id": "ACS-CM201-112",
+  "topic": "10. Differentiation from First Principles",
+  "question": "To differentiate √x from first principles, the key step is to:",
+  "options": {
+   "A": "Use the standard limit sin h / h → 1",
+   "B": "Multiply top and bottom by √(x + h) + √x",
+   "C": "Write √(x + h) as √x + √h before cancelling",
+   "D": "Put h = 0 at once, before simplifying"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Multiplying by the conjugate √(x + h) + √x turns the top into h, which cancels: 1/[√(x + h) + √x] → 1/(2√x). √(x + h) is not √x + √h."
+ },
+ {
+  "id": "ACS-CM201-113",
+  "topic": "10. Differentiation from First Principles",
+  "question": "Differentiating sin x from first principles uses which pair of standard limits?",
+  "options": {
+   "A": "sin h / h → 1 and (cos h − 1)/h → 0",
+   "B": "sin h / h → 0 and (cos h − 1)/h → 1",
+   "C": "(cos h − 1)/h → 1 and sin h → 0",
+   "D": "sin h / h → 1 and (eʰ − 1)/h → 1"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "It uses sin h / h → 1 and (cos h − 1)/h → 0. sin(x + h) − sin x = sin x (cos h − 1) + cos x sin h. Dividing by h and using (cos h − 1)/h → 0 and sin h / h → 1 gives cos x."
+ },
+ {
+  "id": "ACS-CM201-114",
+  "topic": "10. Differentiation from First Principles",
+  "question": "From first principles, d/dx eˣ = lim (h → 0) eˣ(eʰ − 1)/h. This equals eˣ because:",
+  "options": {
+   "A": "(eʰ − 1)/h → 0 as h → 0",
+   "B": "(eʰ − 1)/h → 1 as h → 0",
+   "C": "eʰ → 0 as h → 0",
+   "D": "eˣ is a constant when h changes"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The standard limit (eʰ − 1)/h → 1 (from eʰ = 1 + h + h²/2 + …) gives eˣ × 1 = eˣ. Note eʰ → 1, not 0, as h → 0."
+ },
+ {
+  "id": "ACS-CM201-115",
+  "topic": "10. Differentiation from First Principles",
+  "question": "The function f(x) = |x| at x = 0 is:",
+  "options": {
+   "A": "Both continuous and differentiable",
+   "B": "Neither continuous nor differentiable",
+   "C": "Continuous but not differentiable",
+   "D": "Differentiable but not continuous"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "|x| has no break at 0, so it is continuous. But [f(h) − f(0)]/h = |h|/h is −1 from the left and +1 from the right, so the derivative does not exist (a corner)."
+ },
+ {
+  "id": "ACS-CM201-116",
+  "topic": "10. Differentiation from First Principles",
+  "question": "f(x) = x² for x ≤ 1 and f(x) = 2x − 1 for x > 1. At x = 1, f is:",
+  "options": {
+   "A": "Differentiable, with f′(1) = 1",
+   "B": "Not continuous, since the two rules differ",
+   "C": "Continuous but not differentiable",
+   "D": "Differentiable, with f′(1) = 2"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Both pieces give 1 at x = 1, so f is continuous, and the left derivative (2x = 2) equals the right derivative (2). So f is differentiable with f′(1) = 2."
+ },
+ {
+  "id": "ACS-CM201-117",
+  "topic": "10. Differentiation from First Principles",
+  "question": "f(x) = x² for x ≤ 1 and f(x) = x for x > 1. At x = 1, f is:",
+  "options": {
+   "A": "Differentiable, with f′(1) = 2",
+   "B": "Differentiable, with f′(1) = 1",
+   "C": "Continuous but not differentiable",
+   "D": "Not continuous at the point x = 1"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Both pieces give 1 at x = 1, so f is continuous. The left derivative is 2 but the right derivative is 1; they differ, so f is not differentiable at 1 (a corner)."
+ },
+ {
+  "id": "ACS-CM201-118",
+  "topic": "10. Differentiation from First Principles",
+  "question": "f(x) = x^(1/3) is not differentiable at x = 0 because its graph has:",
+  "options": {
+   "A": "A corner there",
+   "B": "A horizontal tangent there",
+   "C": "A vertical tangent there",
+   "D": "A break (jump) there"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "x^(1/3) is continuous at 0, but its tangent there is vertical, so the slope is infinite and f′(0) does not exist. A corner is the |x| case; a cusp is the x^(2/3) case."
+ },
+ {
+  "id": "ACS-CM201-119",
+  "topic": "10. Differentiation from First Principles",
+  "question": "From first principles, the derivative of f(x) = 1/(2x + 1) is:",
+  "options": {
+   "A": "−2/(2x + 1)²",
+   "B": "−2/(2x + 1)",
+   "C": "2/(2x + 1)²",
+   "D": "−1/(2x + 1)²"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f′(x) = −2/(2x + 1)². f(x + h) − f(x) = −2h/[(2x + 2h + 1)(2x + 1)]. Dividing by h and letting h → 0 gives −2/(2x + 1)², matching the chain rule."
+ },
+ {
+  "id": "ACS-CM201-120",
+  "topic": "10. Differentiation from First Principles",
+  "question": "For f(x) = x³, the difference quotient [f(x + h) − f(x)]/h equals:",
+  "options": {
+   "A": "x² + 3xh + h²",
+   "B": "3x² + 3xh + h²",
+   "C": "3x² + h²",
+   "D": "3x² + 3xh + h³"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "(x + h)³ − x³ = 3x²h + 3xh² + h³; dividing by h gives 3x² + 3xh + h², which tends to 3x² as h → 0."
+ },
+ {
+  "id": "ACS-CM201-121",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "If y = e^(3x), then the fourth derivative y₄ is:",
+  "options": {
+   "A": "e^(3x)",
+   "B": "12e^(3x)",
+   "C": "81e^(3x)",
+   "D": "27e^(3x)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Each differentiation multiplies by 3, so yₙ = 3ⁿe^(3x) and y₄ = 3⁴e^(3x) = 81e^(3x)."
+ },
+ {
+  "id": "ACS-CM201-122",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "If y = sin 2x, then y₃ is:",
+  "options": {
+   "A": "8 cos 2x",
+   "B": "−8 cos 2x",
+   "C": "−6 cos 2x",
+   "D": "−8 sin 2x"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "yₙ = 2ⁿ sin(2x + nπ/2), so y₃ = 8 sin(2x + 3π/2) = −8 cos 2x. Directly: 2 cos 2x, −4 sin 2x, −8 cos 2x."
+ },
+ {
+  "id": "ACS-CM201-123",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "If y = 1/(2x + 1), then y₃ is:",
+  "options": {
+   "A": "−6/(2x + 1)⁴",
+   "B": "48/(2x + 1)⁴",
+   "C": "−24/(2x + 1)³",
+   "D": "−48/(2x + 1)⁴"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "yₙ = (−1)ⁿ n! aⁿ/(ax + b)^(n + 1) with a = 2, n = 3: (−1)³ × 6 × 8/(2x + 1)⁴ = −48/(2x + 1)⁴."
+ },
+ {
+  "id": "ACS-CM201-124",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "The nth derivative of y = ln(ax + b) is:",
+  "options": {
+   "A": "(−1)^(n − 1) n! aⁿ/(ax + b)ⁿ",
+   "B": "(−1)^(n − 1) (n − 1)! aⁿ/(ax + b)ⁿ",
+   "C": "(n − 1)! aⁿ/(ax + b)ⁿ",
+   "D": "(−1)ⁿ n! aⁿ/(ax + b)^(n + 1)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "yₙ = (−1)^(n − 1) (n − 1)! aⁿ/(ax + b)ⁿ. y₁ = a/(ax + b), which is a × 1/(ax + b). Applying the 1/(ax + b) pattern (n − 1) more times gives (−1)^(n − 1)(n − 1)! aⁿ/(ax + b)ⁿ. The formula with n! and power n + 1 is for 1/(ax + b) itself."
+ },
+ {
+  "id": "ACS-CM201-125",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "The nth derivative of y = sin(ax + b) is:",
+  "options": {
+   "A": "aⁿ sin(ax + b + nπ/2)",
+   "B": "sin(ax + b + nπ/2)",
+   "C": "aⁿ cos(ax + b + nπ/2)",
+   "D": "aⁿ sin(ax + b + nπ)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Each differentiation multiplies by a and adds π/2 to the angle (since cos θ = sin(θ + π/2)), giving aⁿ sin(ax + b + nπ/2)."
+ },
+ {
+  "id": "ACS-CM201-126",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "Leibnitz's theorem for the nth derivative of a product uv states that (uv)ₙ equals:",
+  "options": {
+   "A": "Σ (r = 0 to n) ⁿCᵣ uₙ₋ᵣ vᵣ",
+   "B": "Σ (r = 0 to n) uₙ₋ᵣ vᵣ, without coefficients",
+   "C": "uₙ vₙ, the product of the nth derivatives",
+   "D": "uₙ v + u vₙ, with no middle terms"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "(uv)ₙ = uₙv + ⁿC₁uₙ₋₁v₁ + ⁿC₂uₙ₋₂v₂ + … + uvₙ, with the binomial coefficients ⁿCᵣ, just like (a + b)ⁿ. For n = 1 it is the product rule."
+ },
+ {
+  "id": "ACS-CM201-127",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "Using Leibnitz's theorem, the second derivative of y = x² e^(3x) is:",
+  "options": {
+   "A": "e^(3x)(9x² + 6x + 2)",
+   "B": "e^(3x)(9x² + 12x)",
+   "C": "e^(3x)(9x² + 12x + 2)",
+   "D": "18x e^(3x)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With u = e^(3x), v = x²: u₂v + 2u₁v₁ + uv₂ = 9e^(3x)x² + 2(3e^(3x))(2x) + e^(3x)(2) = e^(3x)(9x² + 12x + 2). It matches yₙ = 3ⁿ⁻²e^(3x)[9x² + 6nx + n(n − 1)] with n = 2."
+ },
+ {
+  "id": "ACS-CM201-128",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "When Leibnitz's theorem is used for the nth derivative of x² eˣ (n ≥ 3), how many terms of the expansion are non-zero?",
+  "options": {
+   "A": "Three, since the third derivative of x² is zero",
+   "B": "n + 1, one for each binomial coefficient ⁿCᵣ",
+   "C": "One, since only the term uₙv is non-zero",
+   "D": "Two, since eˣ is equal to its own derivative"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Three. With v = x², v₁ = 2x, v₂ = 2 and v₃ = 0, so only the terms containing x², 2x and 2 survive: (x²eˣ)ₙ = eˣ[x² + 2nx + n(n − 1)]. Calling x² u instead gives the same three terms, because ⁿCᵣ = ⁿCₙ₋ᵣ."
+ },
+ {
+  "id": "ACS-CM201-129",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "If y = sin⁻¹x, then y satisfies:",
+  "options": {
+   "A": "(1 + x²)y₂ − xy₁ = 0",
+   "B": "(1 − x²)y₁ − xy₂ = 0",
+   "C": "(1 − x²)y₂ − xy₁ = 0",
+   "D": "(1 − x²)y₂ + xy₁ = 0"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "y satisfies (1 − x²)y₂ − xy₁ = 0. y₁ = 1/√(1 − x²), so (1 − x²)y₁² = 1. Differentiating: (1 − x²)2y₁y₂ − 2xy₁² = 0; dividing by 2y₁ gives (1 − x²)y₂ − xy₁ = 0."
+ },
+ {
+  "id": "ACS-CM201-130",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "Differentiating (1 − x²)y₂ − xy₁ = 0 n times by Leibnitz's theorem gives:",
+  "options": {
+   "A": "(1 − x²)yₙ₊₂ − 2nxyₙ₊₁ − n(n − 1)yₙ = 0",
+   "B": "(1 − x²)yₙ₊₂ − (2n + 1)xyₙ₊₁ + n²yₙ = 0",
+   "C": "(1 − x²)yₙ₊₂ − (2n + 1)xyₙ₊₁ − n²yₙ = 0",
+   "D": "(1 − x²)yₙ₊₂ − (2n − 1)xyₙ₊₁ − n²yₙ = 0"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "(1 − x²)yₙ₊₂ − (2n + 1)xyₙ₊₁ − n²yₙ = 0. (1 − x²)y₂ gives (1 − x²)yₙ₊₂ − 2nxyₙ₊₁ − n(n − 1)yₙ, and xy₁ gives xyₙ₊₁ + nyₙ. Subtracting: (1 − x²)yₙ₊₂ − (2n + 1)xyₙ₊₁ − n²yₙ = 0, since n(n − 1) + n = n²."
+ },
+ {
+  "id": "ACS-CM201-131",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "For y = sin⁻¹x, yₙ₊₂(0) = n²yₙ(0) and y₁(0) = 1. The value of y₅(0) is:",
+  "options": {
+   "A": "9",
+   "B": "1",
+   "C": "3",
+   "D": "25"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "y₅(0) = 9. With n = 1: y₃(0) = 1² × y₁(0) = 1. With n = 3: y₅(0) = 3² × y₃(0) = 9. This gives the term 9x⁵/5! = 3x⁵/40 in the series of sin⁻¹x."
+ },
+ {
+  "id": "ACS-CM201-132",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "To get a single closed formula for the nth derivative of 1/(x² − 1) from the standard 1/(ax + b) result, first write it as:",
+  "options": {
+   "A": "1/(x − 1) + 1/(x + 1)",
+   "B": "½[1/(x − 1) − 1/(x + 1)]",
+   "C": "1/(x − 1) − 1/(x + 1)",
+   "D": "½[1/(x − 1) + 1/(x + 1)]"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "½[1/(x − 1) − 1/(x + 1)], by partial fractions: 1/(x² − 1) = ½[1/(x − 1) − 1/(x + 1)]. Each part then has a standard nth derivative, giving yₙ = [(−1)ⁿ n!/2][1/(x − 1)^(n + 1) − 1/(x + 1)^(n + 1)]."
+ },
+ {
+  "id": "ACS-CM201-133",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "If f = x³ + 3x²y − 2y³, then ∂f/∂x is:",
+  "options": {
+   "A": "6x + 6y",
+   "B": "3x² − 6y²",
+   "C": "3x² + 6xy − 6y²",
+   "D": "3x² + 6xy"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Treat y as a constant: ∂/∂x (x³) = 3x², ∂/∂x (3x²y) = 6xy, and −2y³ is a constant, so its partial derivative is 0."
+ },
+ {
+  "id": "ACS-CM201-134",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "If f = e^(xy), then ∂f/∂y is:",
+  "options": {
+   "A": "xy e^(xy)",
+   "B": "y e^(xy)",
+   "C": "e^(xy)",
+   "D": "x e^(xy)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Treat x as a constant: by the chain rule ∂/∂y e^(xy) = e^(xy) × ∂(xy)/∂y = x e^(xy)."
+ },
+ {
+  "id": "ACS-CM201-135",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "For f = x³ + 3x²y − 2y³, the mixed derivative ∂²f/∂x∂y is:",
+  "options": {
+   "A": "6x + 6y",
+   "B": "6x",
+   "C": "6y",
+   "D": "−12y"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "∂f/∂y = 3x² − 6y², and ∂/∂x of that is 6x. Taking the derivatives in the other order also gives ∂/∂y (3x² + 6xy) = 6x, as expected."
+ },
+ {
+  "id": "ACS-CM201-136",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "If f = ln(x² + y²), then ∂f/∂x is:",
+  "options": {
+   "A": "2/x",
+   "B": "1/(x² + y²)",
+   "C": "2x/(x² + y²)",
+   "D": "2x/(x² + y²)²"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Chain rule with y held constant: ∂/∂x ln u = (∂u/∂x)/u = 2x/(x² + y²)."
+ },
+ {
+  "id": "ACS-CM201-137",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "z = x²y, with x = 3 and y = 2. Using δz ≈ (∂z/∂x)δx + (∂z/∂y)δy, if x rises by 0.01 and y falls by 0.02, z changes by about:",
+  "options": {
+   "A": "0.30",
+   "B": "−0.06",
+   "C": "0.06",
+   "D": "−0.30"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "∂z/∂x = 2xy = 12 and ∂z/∂y = x² = 9, so δz ≈ 12(0.01) + 9(−0.02) = 0.12 − 0.18 = −0.06."
+ },
+ {
+  "id": "ACS-CM201-138",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "f(x, y) = (x³ + y³)/(x + y) is homogeneous of degree:",
+  "options": {
+   "A": "2",
+   "B": "3",
+   "C": "4",
+   "D": "1"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f(tx, ty) = t³(x³ + y³)/[t(x + y)] = t²f(x, y), so the degree is 3 − 1 = 2."
+ },
+ {
+  "id": "ACS-CM201-139",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "Which of these functions is NOT homogeneous?",
+  "options": {
+   "A": "x/y",
+   "B": "x² + y",
+   "C": "x² + xy + y²",
+   "D": "√x + √y"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In x² + y the terms have degrees 2 and 1, so f(tx, ty) = t²x² + ty cannot be written as tⁿf(x, y). The others have degrees 2, 0 and ½."
+ },
+ {
+  "id": "ACS-CM201-140",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "Euler's theorem states that if f(x, y) is homogeneous of degree n, then:",
+  "options": {
+   "A": "x ∂f/∂x + y ∂f/∂y = 0",
+   "B": "x ∂f/∂y + y ∂f/∂x = n f",
+   "C": "x ∂f/∂x + y ∂f/∂y = n f",
+   "D": "∂f/∂x + ∂f/∂y = n f"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Euler's theorem: x ∂f/∂x + y ∂f/∂y = n f. For example f = x² + xy + y² (n = 2) gives x(2x + y) + y(x + 2y) = 2f."
+ },
+ {
+  "id": "ACS-CM201-141",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "For the Cobb-Douglas function Q = 4K^0.5 L^0.5, K ∂Q/∂K + L ∂Q/∂L equals:",
+  "options": {
+   "A": "0.5Q, since each power is 0.5",
+   "B": "Q, since Q is homogeneous of degree 1",
+   "C": "2Q, since Q is homogeneous of degree 2",
+   "D": "0, since Q is homogeneous of degree 0"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Q is homogeneous of degree 0.5 + 0.5 = 1 (constant returns to scale), so by Euler's theorem K ∂Q/∂K + L ∂Q/∂L = 1 × Q."
+ },
+ {
+  "id": "ACS-CM201-142",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "If u = sin⁻¹[(x² + y²)/(x + y)], then x ∂u/∂x + y ∂u/∂y equals:",
+  "options": {
+   "A": "sin u",
+   "B": "cot u",
+   "C": "u",
+   "D": "tan u"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "x ∂u/∂x + y ∂u/∂y = tan u. sin u = (x² + y²)/(x + y) is homogeneous of degree 1. Euler on sin u gives cos u (x ∂u/∂x + y ∂u/∂y) = sin u, so x ∂u/∂x + y ∂u/∂y = tan u."
+ },
+ {
+  "id": "ACS-CM201-143",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "If f is homogeneous of degree 3, then x² ∂²f/∂x² + 2xy ∂²f/∂x∂y + y² ∂²f/∂y² equals:",
+  "options": {
+   "A": "2f",
+   "B": "6f",
+   "C": "9f",
+   "D": "3f"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The second-order form of Euler's theorem gives n(n − 1)f = 3 × 2 × f = 6f."
+ },
+ {
+  "id": "ACS-CM201-144",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "If u = ln[(x² + y²)/(x + y)], then x ∂u/∂x + y ∂u/∂y equals:",
+  "options": {
+   "A": "u",
+   "B": "2",
+   "C": "1",
+   "D": "eᵘ"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "eᵘ = (x² + y²)/(x + y) is homogeneous of degree 1. Euler on eᵘ gives eᵘ(x ∂u/∂x + y ∂u/∂y) = eᵘ, so the expression equals 1."
+ },
+ {
+  "id": "ACS-CM201-145",
+  "topic": "13. Taylor's Theorem",
+  "question": "In Taylor's theorem, the Lagrange form of the remainder after the term in hⁿ is:",
+  "options": {
+   "A": "h^(n + 1) f⁽ⁿ⁺¹⁾(a + θh)/(n + 1)!, with 0 < θ < 1",
+   "B": "hⁿ f⁽ⁿ⁾(a + θh)/n!, with 0 < θ < 1",
+   "C": "h^(n + 1) f⁽ⁿ⁺¹⁾(a)/(n + 1)!, exactly",
+   "D": "h^(n + 1) f⁽ⁿ⁺¹⁾(a + θh)/n!, with θ > 1"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Rₙ = h^(n + 1) f⁽ⁿ⁺¹⁾(a + θh)/(n + 1)! for some θ between 0 and 1: the next term of the series, with the derivative taken at an unknown point between a and a + h."
+ },
+ {
+  "id": "ACS-CM201-146",
+  "topic": "13. Taylor's Theorem",
+  "question": "Taylor's series about the point a = 0 is called:",
+  "options": {
+   "A": "The geometric series",
+   "B": "The binomial series",
+   "C": "The Fourier series",
+   "D": "The Maclaurin series"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Putting a = 0 in f(x) = Σ f⁽ⁿ⁾(a)(x − a)ⁿ/n! gives the Maclaurin series f(x) = Σ f⁽ⁿ⁾(0)xⁿ/n!."
+ },
+ {
+  "id": "ACS-CM201-147",
+  "topic": "13. Taylor's Theorem",
+  "question": "Taylor's theorem with n = 0, f(a + h) = f(a) + h f′(a + θh), is the same as:",
+  "options": {
+   "A": "Rolle's theorem with f(a) = f(a + h)",
+   "B": "The law of the mean (mean value theorem)",
+   "C": "L'Hôpital's rule for the form 0/0",
+   "D": "Euler's theorem on homogeneous functions"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f(a + h) = f(a) + h f′(a + θh) is the mean value theorem, with c = a + θh between a and a + h. Taylor's theorem extends it to higher derivatives."
+ },
+ {
+  "id": "ACS-CM201-148",
+  "topic": "13. Taylor's Theorem",
+  "question": "The Taylor series of ln x about x = 1 is:",
+  "options": {
+   "A": "(x − 1) − (x − 1)²/2 + (x − 1)³/3 − …",
+   "B": "(x − 1) + (x − 1)²/2 + (x − 1)³/3 + …",
+   "C": "(x − 1) − (x − 1)²/2! + (x − 1)³/3! − …",
+   "D": "1 + (x − 1) − (x − 1)²/2 + …"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "At x = 1 the derivatives of ln x are 1, −1, 2, −6, …, and dividing by n! gives coefficients 1, −½, ⅓, −¼, …. ln 1 = 0, so there is no constant term."
+ },
+ {
+  "id": "ACS-CM201-149",
+  "topic": "13. Taylor's Theorem",
+  "question": "The Taylor series of eˣ about x = 1 is:",
+  "options": {
+   "A": "e[1 − (x − 1) + (x − 1)²/2! − …]",
+   "B": "1 + (x − 1) + (x − 1)²/2! + …",
+   "C": "e[1 + (x − 1) + (x − 1)²/2! + …]",
+   "D": "e[(x − 1) + (x − 1)²/2! + …]"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Every derivative of eˣ at x = 1 equals e, so eˣ = e + e(x − 1) + e(x − 1)²/2! + … = e[1 + (x − 1) + (x − 1)²/2! + …]."
+ },
+ {
+  "id": "ACS-CM201-150",
+  "topic": "13. Taylor's Theorem",
+  "question": "The Taylor polynomial of degree 2 for √x about x = 4 is:",
+  "options": {
+   "A": "4 + (x − 4)/4 − (x − 4)²/64",
+   "B": "2 + (x − 4)/4 − (x − 4)²/64",
+   "C": "2 + (x − 4)/4 − (x − 4)²/32",
+   "D": "2 + (x − 4)/2 − (x − 4)²/8"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The degree-2 Taylor polynomial is 2 + (x − 4)/4 − (x − 4)²/64. f(4) = 2, f′(4) = 1/4 and f″(4) = −1/32. The x² coefficient is f″(4)/2! = −1/64. Forgetting the 2! gives −1/32."
+ },
+ {
+  "id": "ACS-CM201-151",
+  "topic": "13. Taylor's Theorem",
+  "question": "Using √x ≈ 2 + (x − 4)/4 − (x − 4)²/64, the estimate of √4.1 is:",
+  "options": {
+   "A": "2.02500",
+   "B": "2.02438",
+   "C": "2.05000",
+   "D": "2.02484"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With x − 4 = 0.1: 2 + 0.025 − 0.01/64 = 2 + 0.025 − 0.00015625 = 2.02484 (5 d.p.). The true value is 2.024846 to 6 d.p."
+ },
+ {
+  "id": "ACS-CM201-152",
+  "topic": "13. Taylor's Theorem",
+  "question": "Written in powers of (x − 1), x³ − 2x + 1 equals:",
+  "options": {
+   "A": "(x − 1) + 6(x − 1)² + 6(x − 1)³",
+   "B": "(x − 1) + 3(x − 1)² + (x − 1)³",
+   "C": "1 + (x − 1) + 3(x − 1)² + (x − 1)³",
+   "D": "(x − 1) − 3(x − 1)² + (x − 1)³"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "x³ − 2x + 1 = (x − 1) + 3(x − 1)² + (x − 1)³. At x = 1: f = 0, f′ = 3x² − 2 = 1, f″ = 6x = 6, f‴ = 6. Coefficients f⁽ⁿ⁾(1)/n! are 0, 1, 6/2 = 3, 6/6 = 1. Using 6 and 6 forgets the factorials."
+ },
+ {
+  "id": "ACS-CM201-153",
+  "topic": "13. Taylor's Theorem",
+  "question": "In the Taylor series of f(x) about x = a, the coefficient of (x − a)ⁿ is:",
+  "options": {
+   "A": "f⁽ⁿ⁾(a)/n!",
+   "B": "f⁽ⁿ⁾(a)",
+   "C": "n! f⁽ⁿ⁾(a)",
+   "D": "f⁽ⁿ⁾(0)/n!"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "f(x) = Σ f⁽ⁿ⁾(a)(x − a)ⁿ/n!, so the coefficient is the nth derivative at a divided by n!. f⁽ⁿ⁾(0)/n! is the Maclaurin case a = 0."
+ },
+ {
+  "id": "ACS-CM201-154",
+  "topic": "13. Taylor's Theorem",
+  "question": "Using the first three terms of the series for ln x about x = 1, ln 1.2 is approximately:",
+  "options": {
+   "A": "0.18267",
+   "B": "0.18227",
+   "C": "0.20000",
+   "D": "0.18000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "(x − 1) − (x − 1)²/2 + (x − 1)³/3 with x − 1 = 0.2 gives 0.2 − 0.02 + 0.002667 = 0.18267. The value 0.18227 needs a fourth term; the true value is 0.18232."
+ },
+ {
+  "id": "ACS-CM201-155",
+  "topic": "13. Taylor's Theorem",
+  "question": "e^0.1 ≈ 1 + 0.1 + 0.005 uses the Maclaurin polynomial of degree 2. Since R₂ = (0.1)³e^c/3! with 0 < c < 0.1 and e^c < 3, the error bound this gives is:",
+  "options": {
+   "A": "0.0005",
+   "B": "0.00005",
+   "C": "0.0001",
+   "D": "0.000167"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "0.0005. |R₂| < 3 × 0.001/6 = 0.0005; the actual error, e^0.1 − 1.105 ≈ 0.00017, is inside this bound. The smaller values 0.0001, 0.00005 and 0.000167 are all below the actual error, so none of them can bound it."
+ },
+ {
+  "id": "ACS-CM201-156",
+  "topic": "13. Taylor's Theorem",
+  "question": "In the Taylor expansion of sin x about x = π/6, the coefficient of (x − π/6) is:",
+  "options": {
+   "A": "½",
+   "B": "−√3/2",
+   "C": "√3/2",
+   "D": "−½"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The coefficient of (x − a) is f′(a) = cos(π/6) = √3/2. The constant term is sin(π/6) = ½, and the (x − π/6)² coefficient is −sin(π/6)/2! = −¼."
+ },
+ {
+  "id": "ACS-CM201-157",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "The sequence aₙ = (2n + 1)/(n + 3):",
+  "options": {
+   "A": "Diverges to ∞",
+   "B": "Converges to 0",
+   "C": "Converges to 1/3",
+   "D": "Converges to 2"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Divide top and bottom by n: (2 + 1/n)/(1 + 3/n), which tends to 2/1 = 2 as n → ∞."
+ },
+ {
+  "id": "ACS-CM201-158",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "As n → ∞, (1 + 1/n)ⁿ tends to:",
+  "options": {
+   "A": "2",
+   "B": "∞",
+   "C": "e ≈ 2.71828",
+   "D": "1"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "(1 + 1/n)ⁿ → e, the base of natural logarithms. It is a 1^∞ form, which is not automatically 1."
+ },
+ {
+  "id": "ACS-CM201-159",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "The sequence aₙ = (−1)ⁿ:",
+  "options": {
+   "A": "Diverges to ∞, because it never settles",
+   "B": "Converges to 0, because it averages to 0",
+   "C": "Is bounded but diverges, because it oscillates",
+   "D": "Converges to 1, because it is bounded"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The terms go −1, 1, −1, 1, …, never settling near one value, so the sequence diverges by oscillation even though it is bounded between −1 and 1."
+ },
+ {
+  "id": "ACS-CM201-160",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "The monotone bounded theorem states that a sequence converges if it is:",
+  "options": {
+   "A": "Increasing and bounded below",
+   "B": "Increasing and bounded above",
+   "C": "Bounded, whether monotone or not",
+   "D": "Decreasing and bounded above"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An increasing sequence that is bounded above (or a decreasing one bounded below) must converge. Boundedness alone is not enough: (−1)ⁿ is bounded but diverges."
+ },
+ {
+  "id": "ACS-CM201-161",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "For f to be continuous at x = a, which set of conditions must all hold?",
+  "options": {
+   "A": "lim (x → a) f(x) exists, whether or not f(a) is defined",
+   "B": "f(a) is defined and f′(a) exists at the point x = a",
+   "C": "f(a) is defined, lim (x → a) f(x) exists, and the two are equal",
+   "D": "f(a) is defined and f(a) is not equal to zero"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Continuity at a needs three things: f(a) defined, the limit as x → a existing, and that limit equal to f(a). A function can be defined at a and still be discontinuous if the limit differs from f(a)."
+ },
+ {
+  "id": "ACS-CM201-162",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "f(x) = x² + 1 for x < 1 and f(x) = 2x + k for x ≥ 1. f is continuous at x = 1 when k equals:",
+  "options": {
+   "A": "1",
+   "B": "−1",
+   "C": "2",
+   "D": "0"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "k = 0. The left limit is 1 + 1 = 2 and f(1) = 2 + k. Continuity needs 2 + k = 2, so k = 0."
+ },
+ {
+  "id": "ACS-CM201-163",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "f(x) = (x² − 9)/(x − 3) at x = 3 has:",
+  "options": {
+   "A": "No discontinuity, as the formula simplifies to x + 3",
+   "B": "A jump discontinuity, with unequal one-sided limits",
+   "C": "A removable discontinuity; defining f(3) = 6 removes it",
+   "D": "An infinite discontinuity, as f(x) → ∞ near x = 3"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A removable discontinuity; defining f(3) = 6 removes it. f(3) is undefined, but for x ≠ 3, f(x) = x + 3, so the limit is 6. Because the limit exists, defining f(3) = 6 makes f continuous: the discontinuity is removable."
+ },
+ {
+  "id": "ACS-CM201-164",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "Which statement about continuity and differentiability is correct?",
+  "options": {
+   "A": "Differentiable implies continuous, but not conversely",
+   "B": "Each one implies the other in every case",
+   "C": "Neither one implies the other in any case",
+   "D": "Continuous implies differentiable, but not conversely"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "If f′(a) exists, then f(a + h) − f(a) = h × [f(a + h) − f(a)]/h → 0 × f′(a) = 0, so f is continuous. The converse fails: |x| is continuous at 0 but not differentiable."
+ },
+ {
+  "id": "ACS-CM201-165",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "Using L'Hôpital's rule twice, lim (x → ∞) x²/eˣ equals:",
+  "options": {
+   "A": "2",
+   "B": "1",
+   "C": "∞",
+   "D": "0"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "∞/∞: differentiate top and bottom to get 2x/eˣ, still ∞/∞, then 2/eˣ, which tends to 0. eˣ grows faster than any power of x."
+ },
+ {
+  "id": "ACS-CM201-166",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "lim (x → 0⁺) x ln x (a 0 × ∞ form) equals:",
+  "options": {
+   "A": "0",
+   "B": "−∞",
+   "C": "1",
+   "D": "−1"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The limit is 0. Rewrite as ln x/(1/x), an ∞/∞ form. L'Hôpital gives (1/x)/(−1/x²) = −x, which tends to 0."
+ },
+ {
+  "id": "ACS-CM201-167",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "Using L'Hôpital's rule, lim (x → 0) (1 − cos x)/x² equals:",
+  "options": {
+   "A": "½",
+   "B": "0",
+   "C": "2",
+   "D": "1"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "0/0: the rule gives sin x/(2x), still 0/0; again gives cos x/2, which tends to 1/2. The expansion method gives the same answer."
+ },
+ {
+  "id": "ACS-CM201-168",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "A student applies L'Hôpital's rule to lim (x → 0) (x + 1)/(x + 2) and gets 1. The correct value and the error are:",
+  "options": {
+   "A": "½: the form is not 0/0, so substitute directly",
+   "B": "1: the rule always works for any quotient",
+   "C": "0: the top and bottom both tend to 0 here",
+   "D": "2: the rule must be applied twice in this case"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Substitution gives 1/2 directly; the form is not 0/0 or ∞/∞, so L'Hôpital's rule does not apply. Always check the form before using the rule."
+ }
+]

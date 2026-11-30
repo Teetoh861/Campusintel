@@ -200,8 +200,9 @@ const config: Config = {
       },
       fontFamily: {
         // Hanken Grotesk is the default sans (Variant B). The --font-hanken var
-        // is set by next/font in app/layout.tsx.
-        sans: ['var(--font-hanken)', 'Hanken Grotesk', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        // is set by next/font in app/layout.tsx. ci-greek (app/globals.css)
+        // covers only the Greek letters and combining accents Hanken lacks.
+        sans: ['ci-greek', 'var(--font-hanken)', 'Hanken Grotesk', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         serif: ['var(--serif)'],
         mono: ['var(--mono)'],
       },

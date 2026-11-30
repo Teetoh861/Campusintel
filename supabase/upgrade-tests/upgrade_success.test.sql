@@ -76,7 +76,7 @@ select set_has(
 
 select is(
   (select count(*)::int from public.institutional_courses),
-  165,
+  174,
   'the upgrade installs all source-backed institutional identities'
 );
 
@@ -103,7 +103,7 @@ select set_has(
 
 select is(
   (select count(*)::int from public.course_applicability),
-  279,
+  288,
   'the upgrade installs all source-backed institutional applicability tuples'
 );
 

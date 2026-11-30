@@ -74,6 +74,32 @@ const OFFICIAL_COURSES = {
   'TAX-CM213': { title: 'Business Taxation I', level: '200-level', semesters: ['first-semester'], units: 3 },
   // A copy of LAG-ACS213 under ACS213 (EST, 28 Nov 2026), the code and title of her Insurance 300-level list.
   ACS213: { title: 'Mathematics of Business', level: '300-level', semesters: ['first-semester'] },
+  // Ready Materials batches 5 and 6 (owner, 29 Nov 2026): the titles of her INDEX files, which the catalogue holds (the nine
+  // Finance 300 Level courses as 20261129113000 adds them); level and semester from the catalogue, which each guide cover
+  // agrees with; units from each cover. BUA310 and BUA321 keep the catalogue's titles, as the Business Administration
+  // 300 Level set does (EST, 28 Nov 2026): her files write "and" for "&" and "Start-up" for "Start-Up".
+  'LAG-ACS317': { title: 'Statistics II', level: '300-level', semesters: ['first-semester'], units: 2 },
+  'LAG-FIN321': { title: 'Research Methods for Finance', level: '300-level', semesters: ['first-semester'], units: 3 },
+  'LAG-FIN341': { title: 'Monetary and Fiscal Policies', level: '300-level', semesters: ['first-semester'], units: 2 },
+  'LAG-FIN343': { title: 'Econometrics for Finance', level: '300-level', semesters: ['first-semester'], units: 3 },
+  'FIN-CM303': { title: 'Principles of Finance', level: '300-level', semesters: ['first-semester'], units: 3 },
+  'FIN-CM305': { title: 'Financial Systems in Nigeria', level: '300-level', semesters: ['first-semester'], units: 2 },
+  'FIN-CM313': { title: 'Financial Management', level: '300-level', semesters: ['first-semester'], units: 2 },
+  'FIN-CM315': { title: 'Management of Financial Institutions', level: '300-level', semesters: ['first-semester'], units: 3 },
+  'FIN-CM317': { title: 'Entrepreneurship of Finance', level: '300-level', semesters: ['first-semester'], units: 2 },
+  BUA303: { title: 'Management Theory', level: '300-level', semesters: ['first-semester'], units: 3 },
+  BUA310: { title: 'Production & Operation Management', level: '300-level', semesters: ['first-semester'], units: 2 },
+  BUA319: { title: 'E-Commerce', level: '300-level', semesters: ['first-semester'], units: 2 },
+  BUA321: { title: 'Business Start-Up', level: '300-level', semesters: ['first-semester'], units: 2 },
+  BUA323: { title: 'Supply Chain Management', level: '300-level', semesters: ['first-semester'], units: 2 },
+  'ACS-CM201': { title: 'Differential Calculus for Actuarial Science', level: '200-level', semesters: ['first-semester'], units: 3 },
+  'ACS-CM203': { title: 'Mathematical Statistics for Actuarial Science', level: '200-level', semesters: ['first-semester'], units: 3 },
+  'ACS-CM205': { title: 'Introductory Actuarial Finance', level: '200-level', semesters: ['first-semester'], units: 2 },
+  INS307: { title: 'Motor Insurance', level: '300-level', semesters: ['first-semester'], units: 3 },
+  // Copies of FIN-CM313 and LAG-ACS317 under FIN313 and ACS317, the codes and titles of her Insurance 300 Level list; as
+  // ACS213, a copy on a course of its own has no units.
+  FIN313: { title: 'Financial Management', level: '300-level', semesters: ['first-semester'] },
+  ACS317: { title: 'Business Statistics II', level: '300-level', semesters: ['first-semester'] },
 }
 
 /** Exam length for the new courses: 50 questions; 40 minutes where the bank has calculation questions, 30 otherwise
@@ -105,6 +131,18 @@ const EXAM_MINUTES = {
   // The follow-up pack (29 Nov 2026): INS305 has calculations (damages less the claimant's share, limits and deductibles,
   // costs inclusive or in addition, proportionate remedies), so 40 minutes. Its 21 reworded banks change no question.
   INS305: 40,
+  // Ready Materials batches 5 and 6 (29 Nov 2026), the same rule, each bank read question by question: every one has
+  // calculation questions, so 40 minutes. LAG-ACS317 (intervals, test statistics, ANOVA, index numbers), LAG-FIN321 (sample
+  // sizes, reliability, descriptive statistics, chi-square), LAG-FIN341 (growth, reserves, multipliers, the Taylor rule),
+  // LAG-FIN343 (regressions, t and F statistics), FIN-CM303, FIN-CM305, FIN-CM313, FIN-CM315 and FIN-CM317 (returns, ratios,
+  // present values, deposit cover, funds needed), BUA303 (expected value), BUA310 (EOQ, capacity), BUA319 (commission,
+  // click-through and conversion rates, VAT), BUA321 (start-up budgets, break-even, hire purchase), BUA323 (value added,
+  // fill rates, inventory turnover), ACS-CM201 (derivatives, mean-value points), ACS-CM203 (probabilities, moments),
+  // ACS-CM205 (interest, annuities, bond prices) and INS307 (premiums, no-claim discounts, settlements); FIN313 and ACS317
+  // as FIN-CM313 and LAG-ACS317.
+  'LAG-ACS317': 40, 'LAG-FIN321': 40, 'LAG-FIN341': 40, 'LAG-FIN343': 40, 'FIN-CM303': 40, 'FIN-CM305': 40, 'FIN-CM313': 40,
+  'FIN-CM315': 40, 'FIN-CM317': 40, BUA303: 40, BUA310: 40, BUA319: 40, BUA321: 40, BUA323: 40, 'ACS-CM201': 40,
+  'ACS-CM203': 40, 'ACS-CM205': 40, INS307: 40, FIN313: 40, ACS317: 40,
 }
 
 module.exports = { APPROVED_ANSWER_KEY_CHANGES, EXAM_MINUTES, EXAM_QUESTIONS, OFFICIAL_COURSES }

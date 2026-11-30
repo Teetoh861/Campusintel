@@ -9,7 +9,7 @@ const path = require('node:path')
 const { uuidV5 } = require('./source-manifest.cjs')
 const { slugFor } = require('./official-banks.cjs')
 const { blocksToPlain, parseCover, parseTopic, plainInline } = require('./study-guides/parse.cjs')
-const { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING } = require('./study-guides/imports.cjs')
+const { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING, REPLACED_BEFORE_IMPORT } = require('./study-guides/imports.cjs')
 const { EXAM_LINE: EXAM_LINE_2026, GUIDE_UPDATES } = require('./study-guides/updates.cjs')
 
 const GUIDE_DIR = path.join(__dirname, 'study-guides')
@@ -36,15 +36,23 @@ const OVERVIEW_TEXT = { AMS101: EXAM_LINE,
   // the exam, her new line but for INS301's and INS303's own.
   ...Object.fromEntries(['AMS103', 'ECO205', 'EHR101', 'EHR201', 'EHR203', 'EHR205', 'EHR207', 'FIN-CM215', 'FIN-CM217',
     'INS101', 'LAG-EHR210', 'LAG-FIN203', 'PRM101', 'PRM201', 'PRM203', 'PRM205', 'PRM207', 'PUL-CM201', 'TAX-CM211',
-    'TAX-CM212', 'TAX-CM213', 'SOC101', 'LAG-EHR121', 'INS305'].map(code => [code, EXAM_LINE_2026])),
+    'TAX-CM212', 'TAX-CM213', 'SOC101', 'LAG-EHR121', 'INS305',
+    // Ready Materials batches 5 and 6 (29 Nov 2026): every guide's line about the exam is her new line.
+    'LAG-ACS317', 'LAG-FIN321', 'LAG-FIN341', 'LAG-FIN343', 'FIN-CM303', 'FIN-CM305', 'FIN-CM313', 'FIN-CM315', 'FIN-CM317',
+    'BUA303', 'BUA305', 'BUA310', 'BUA319', 'BUA321', 'BUA323', 'ACS-CM201', 'ACS-CM203', 'ACS-CM205', 'INS307',
+  ].map(code => [code, EXAM_LINE_2026])),
   INS301: 'Expect theory questions, where you define, list, explain and distinguish, as well as objective questions and short calculations (risk value, matrix scores, frequency and severity, expected loss).',
   INS303: 'A final comprehensive exam or project. Be ready for objective questions and theory questions where you define, explain and calculate (average, business interruption, reinsurance shares).' }
 const STUDY_KINDS = ['note', 'theory_question', 'model_answer', 'rubric']
 // Covers that write the course's official title another way (EST, 28 Nov 2026): the course shows the catalogue's title,
-// and the cover's title line is not shown. Each differs only by "and" for "&" or by an apostrophe.
+// and the cover's title line is not shown. Each differs only by "and" for "&", by an apostrophe, by capitals, or by a note
+// in brackets after it: the course's old code (BUA305, BUA310, BUA321) or its longer name (BUA323), 29 Nov 2026.
 const COVER_TITLES = { EHR201: 'Human Resource Planning and Administration', EHR203: "Trade Unions and Employers' Associations",
-  INS303: 'Property and Pecuniary Insurance I' }
-const sameTitle = (left, right) => left.replaceAll(' & ', ' and ').replaceAll("'", '') === right.replaceAll(' & ', ' and ').replaceAll("'", '')
+  INS303: 'Property and Pecuniary Insurance I', BUA305: 'Financial Management (formerly FIN 320/342)',
+  BUA310: 'Production and Operation Management (formerly BUS 314)', BUA321: 'Business Start-up (formerly BUS 313)',
+  BUA323: 'Supply Chain Management (Logistics and Supply Chain Management)' }
+const titleWords = title => title.replace(/ \([^()]*\)$/, '').replaceAll(' & ', ' and ').replaceAll("'", '').toLowerCase()
+const sameTitle = (left, right) => titleWords(left) === titleWords(right)
 const COURSES_MODULE = path.join(__dirname, '../../lib/data/study-guide-courses.ts')
 // A migration provenance marker, never an Auth account.
 const GUIDE_ACTOR = '00000000-0000-4000-8000-000000000045'
@@ -74,10 +82,11 @@ function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersede
   assert.deepEqual(committed, { algorithm: 'sha256', files: sourceDigests(dir),
     ...(fs.existsSync(supersededDir) ? { superseded: sourceDigests(supersededDir) } : {}) },
     'study guide sources differ from scripts/managed-content/study-guides/manifest.json')
-  // Every superseded file is one an update names, and it differs from the current file.
+  // Every superseded file is one an update names (or one a guide never imported had, which a later guide replaced), and it
+  // differs from the current file.
   for (const name of Object.keys(committed.superseded ?? {})) {
     const [code, file] = name.split('/')
-    assert.ok(GUIDE_UPDATES[code]?.includes(file), `superseded/${name}: no update replaces it`)
+    assert.ok(GUIDE_UPDATES[code]?.includes(file) || REPLACED_BEFORE_IMPORT[code]?.includes(file), `superseded/${name}: no update replaces it`)
     assert.notEqual(committed.superseded[name], committed.files[name], `superseded/${name}: the same as the current file`)
   }
   return committed
@@ -110,6 +119,10 @@ function assessmentLines(code, items) {
     if (/^Every topic in this guide is examinable\. Read all [a-z]+\.$/.test(line)) return ['Every topic is examinable.']
     if (/^Every topic in this guide is examinable\. Read all [a-z]+, and work through every worked example with a calculator\.$/.test(line)) {
       return ['Every topic is examinable. Work through every worked example with a calculator.']
+    }
+    // BUA 323 (29 Nov 2026), the same change: the guide is not mentioned, and her advice stays.
+    if (code === 'BUA323' && line === 'Every topic in this guide is examinable. Practise definitions, lists, differences, short calculations and Nigerian examples.') {
+      return ['Every topic is examinable. Practise definitions, lists, differences, short calculations and Nigerian examples.']
     }
     if (code === 'FIN-CM209' && line.startsWith('Banking rules and figures change. This guide gives the current position')) {
       return []
@@ -161,13 +174,18 @@ function guideCourse(entry, manifest, bankPlan) {
     assert.ok(!bankPlan || bankPlan.courseId === repository.courseId, `${entry.code}: its bank belongs to another course`)
     return { courseId: repository.courseId, slug: repository.slug }
   }
-  assert.ok(bankPlan?.shell && bankPlan.slug === entry.contentKey, `${entry.code}: unknown course ${entry.contentKey}`)
-  return { courseId: bankPlan.courseId, slug: bankPlan.slug, title: bankPlan.course.title }
+  // A course a bank created; its last bank may be a revision of that one (BUA305).
+  const created = bankPlan?.shell ? bankPlan : bankPlan?.createdBy
+  assert.ok(created?.shell && created.slug === entry.contentKey, `${entry.code}: unknown course ${entry.contentKey}`)
+  return { courseId: created.courseId, slug: created.slug, title: created.course.title }
 }
 
 /** One import: the guide's items, its overview, and what the course publishes today that it retires or keeps. */
 function guidePlan(entry, manifest, bankPlans, overviewRevisions) {
-  const bankPlan = bankPlans.find(plan => plan.code === entry.code)
+  // The course's last bank before the guide (BUA305's revision, 29 Nov 2026, for its first guide), and the bank that created
+  // the course, if one did.
+  const last = bankPlans.filter(plan => plan.code === entry.code && plan.migration < entry.migration).at(-1)
+  const bankPlan = last && !last.shell ? { ...last, createdBy: bankPlans.find(plan => plan.courseId === last.courseId && plan.shell) } : last
   const course = guideCourse(entry, manifest, bankPlan)
   const { courseId } = course
   const { cover, topics } = readGuide(entry.code)
@@ -359,6 +377,47 @@ function guideRelink(plan, guides, earlier = null) {
   assert.ok(changed.length > 0, `${plan.code}: a relink that moves no button`)
   return { guide: guide.guide, guideActor: GUIDE_ACTOR, notes: changed, from: (earlier.relink.from ?? 1) + 1, earlier,
     actors: [...(earlier.relink.actors ?? [earlier.actor]), plan.actor] }
+}
+
+/** A v2 revision's relink (official-banks.cjs planRevisionV2 `guidePractice`, planCopyRevision; layers.cjs): the guide's
+ *  notes as they publish just before the revision (`state`: each note's payload and revision), each with its practice
+ *  buttons on the revised bank's topics: 'by-number' (guide topic N opens the bank's topic N, which must be named as the
+ *  guide topic is), a map from guide topic to bank topics, or, for a copy, a Map of its source notes' buttons by place.
+ *  Only the notes whose buttons change get a new revision, the one after the revision each publishes; null when none
+ *  changes. A topic with several buttons names each, as guidePlan does. Every topic of the bank has a button. `md5` is
+ *  that of the note's base revision as PostgreSQL prints it, so the migration refuses a note that is not that text. */
+function guideRelinkV2(plan, guide, state, spec) {
+  const { jsonbMd5 } = require('./owner-rule.cjs')
+  const topics = plan.sections
+  const notes = [...guide.notes].sort((left, right) => left.position - right.position)
+  const buttonsFor = note => {
+    const current = state.get(note.itemId)
+    if (spec === 'by-number') {
+      assert.equal(notes.length, topics.length, `${plan.code}: as many guide topics as bank topics`)
+      assert.equal(topics[note.position - 1], current.payload.title,
+        `${plan.code} topic ${note.position}: the bank's topic ${note.position} is "${topics[note.position - 1]}", not "${current.payload.title}"`)
+      return [topics[note.position - 1]]
+    }
+    if (spec instanceof Map) return spec.get(note.position)
+    assert.deepEqual(Object.keys(spec).map(Number), notes.map(entry => entry.position), `${plan.code}: a mapping for every guide topic`)
+    return spec[note.position]
+  }
+  const opened = [], relinked = []
+  for (const note of notes) {
+    const list = buttonsFor(note)
+    assert.ok(Array.isArray(list) && list.length > 0 && list.every(label => topics.includes(label)),
+      `${plan.code} topic ${note.position}: its buttons open topics of the revised bank`)
+    assert.equal(new Set(list).size, list.length, `${plan.code} topic ${note.position}: a bank topic listed twice`)
+    opened.push(...list)
+    const practice = list.map(label => ({ topic: label, named: list.length > 1 }))
+    const current = state.get(note.itemId)
+    const before = current.payload.practice ?? []
+    if (JSON.stringify(practice) === JSON.stringify(before)) continue
+    relinked.push({ itemId: note.itemId, position: note.position, base: current.revision, revision: current.revision + 1,
+      md5: jsonbMd5(current.payload), practice, before, payload: { ...current.payload, practice } })
+  }
+  assert.deepEqual([...new Set(opened)].sort(), [...topics].sort(), `${plan.code}: every topic of the revised bank has a button`)
+  return relinked.length ? { guide: guide.guide, guideActor: GUIDE_ACTOR, v2: true, notes: relinked } : null
 }
 
 /** The import document the migration stores and private.study_guide reads. */
@@ -814,4 +873,4 @@ function guidePublished(plans) {
 
 module.exports = { EXAMINABLE_LINES, GUIDE_ACTOR, IMPORTS_MIGRATION, OVERVIEW_TEXT, capitalised, systemMigrationOutput, guideTopicPayload, MANIFEST_PATH, SOURCE_DIR,
   SYSTEM_MIGRATION, assessmentLines, checkManifest, coursesModule, guideCopyPlans, guideDocument, guideOutputs, guidePlan, guidePlans,
-  guidePublished, guideRelink, importsTestSql, jsonbBytes, migrationSql, readGuide, sourceDigests, SUPERSEDED_DIR }
+  guidePublished, guideRelink, guideRelinkV2, importsTestSql, jsonbBytes, migrationSql, readGuide, sourceDigests, SUPERSEDED_DIR }

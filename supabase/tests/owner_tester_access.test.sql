@@ -9,6 +9,16 @@ select no_plan();
 -- Pin the original feature-test reservation; launch_batch_2.test.sql covers the shipped 18000/1500 caps.
 update private.campus_bot_request_caps set read_tokens_max=14000,written_tokens_max=800 where step='chat';
 
+-- The bank revisions of 29 Nov 2026 (20261129113100-20261129114800: the merged banks, the copies that follow them and
+-- BUA305's) are rolled back first of all, as the latest layer, so every bank, copy and study guide note they moved stands
+-- as the earlier layers left it.
+select is(array[private.official_bank_bua305_revision('rollback'), private.official_bank_fin_cm101_revision('rollback'), private.official_bank_acs213_revision('rollback'),
+    private.official_bank_lag_bua210_revision('rollback'), private.official_bank_bua203_revision('rollback'), private.official_bank_pul101_revision('rollback'),
+    private.official_bank_lag_acs213_revision('rollback'), private.official_bank_ins101_revision('rollback'), private.official_bank_lag_acs209_revision('rollback'),
+    private.official_bank_fin101_revision('rollback'), private.official_bank_fin_cm209_revision('rollback'), private.official_bank_eco201_revision('rollback'),
+    private.official_bank_eco101_revision('rollback'), private.official_bank_ams103_revision('rollback'), private.official_bank_acs101_revision('rollback'),
+    private.official_bank_acc101_revision('rollback'), private.official_bank_acc_cm201_revision('rollback'), private.official_bank_soc101_revision('rollback')],
+  array_fill('rolled-back'::text, array[18]), 'the 18 bank revisions of 29 Nov 2026 (20261129113100-20261129114800) rolled back for this test');
 -- The imports after the copies that this test's earlier layers trip on are rolled back first, latest first: LAG-BUA221's
 -- bank (20261129104500), on a course the owner content rule emptied, and ENT211's bank revision (20261129102300) and
 -- replacement (20261129100900), so ENT211's earlier bank and its study guide notes stand as they were.

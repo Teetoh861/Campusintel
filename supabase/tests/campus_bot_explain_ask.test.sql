@@ -20,6 +20,16 @@ update private.campus_bot_request_caps set read_tokens_max=14000,written_tokens_
 
 -- The owner content rule (20261122120000) withdraws content this test uses as fixtures. It is rolled back here, inside
 -- this test's transaction, so the content stands as the earlier migrations left it.
+-- The bank revisions of 29 Nov 2026 (20261129113100-20261129114800: the merged banks, the copies that follow them and
+-- BUA305's) are rolled back first of all, as the latest layer, so every bank, copy and study guide note they moved stands
+-- as the earlier layers left it.
+select is(array[private.official_bank_bua305_revision('rollback'), private.official_bank_fin_cm101_revision('rollback'), private.official_bank_acs213_revision('rollback'),
+    private.official_bank_lag_bua210_revision('rollback'), private.official_bank_bua203_revision('rollback'), private.official_bank_pul101_revision('rollback'),
+    private.official_bank_lag_acs213_revision('rollback'), private.official_bank_ins101_revision('rollback'), private.official_bank_lag_acs209_revision('rollback'),
+    private.official_bank_fin101_revision('rollback'), private.official_bank_fin_cm209_revision('rollback'), private.official_bank_eco201_revision('rollback'),
+    private.official_bank_eco101_revision('rollback'), private.official_bank_ams103_revision('rollback'), private.official_bank_acs101_revision('rollback'),
+    private.official_bank_acc101_revision('rollback'), private.official_bank_acc_cm201_revision('rollback'), private.official_bank_soc101_revision('rollback')],
+  array_fill('rolled-back'::text, array[18]), 'the 18 bank revisions of 29 Nov 2026 (20261129113100-20261129114800) rolled back for this test');
 -- The imports after the copies that this test's earlier layers trip on are rolled back first, latest first: LAG-BUA221's
 -- bank (20261129104500), on a course the owner content rule emptied, and ENT211's bank revision (20261129102300) and
 -- replacement (20261129100900), so ENT211's earlier bank and its study guide notes stand as they were.
@@ -171,19 +181,26 @@ select is((select jsonb_agg(jsonb_build_array(step, read_tokens_max, written_tok
   '[["chat",14000,800],["explain",8000,800],["explain-check",4000,2000]]'::jsonb, 'each new step has its per-request caps');
 select is((select array_agg(k.content_key order by k.content_key collate "C") from private.campus_bot_courses b
     join public.courses k on k.id = b.course_id where b.calculation),
-  array['applications-computer-finance', 'business-law-1-mercantile-law', 'business-mathematics', 'business-statistics',
-    'business-statistics-1', 'business-taxation-1', 'business-taxation-2', 'economics-insurance', 'elements-banking',
-    'essentials-supply-chain-management', 'financial-management', 'financial-planning-control',
-    'fundamentals-deposit-insurance', 'human-resource-planning-administration', 'industrial-organisational-behaviour',
-    'insurance-broking', 'introduction-actuarial-science', 'introduction-computer', 'introduction-finance',
+  array['applications-computer-finance', 'business-law-1-mercantile-law', 'business-mathematics', 'business-start-up',
+    'business-statistics', 'business-statistics-1', 'business-statistics-2', 'business-taxation-1',
+    'business-taxation-2', 'differential-calculus-actuarial-science', 'e-commerce', 'econometrics-finance',
+    'economics-insurance', 'elements-banking', 'entrepreneurship-finance', 'essentials-supply-chain-management',
+    'financial-management', 'financial-management-fin-cm313', 'financial-management-fin313',
+    'financial-planning-control', 'financial-systems-nigeria', 'fundamentals-deposit-insurance',
+    'human-resource-planning-administration', 'industrial-organisational-behaviour', 'insurance-broking',
+    'introduction-actuarial-science', 'introduction-computer', 'introduction-finance',
     'introduction-finance-fin-cm101', 'introduction-financial-accounting-1', 'introduction-human-resource-management',
-    'introduction-insurance', 'introduction-macroeconomics', 'introduction-microeconomics', 'introduction-procurement-1',
-    'introduction-taxation-1', 'labour-history', 'law-banking', 'law-tort', 'leadership-governance', 'liability-insurance', 'life-assurance',
-    'managerial-economics', 'mathematics-business', 'mathematics-business-acs213', 'operations-management',
-    'principles-economics', 'principles-economics-1', 'principles-marketing', 'procurement-planning-budgeting',
-    'project-quality-management-procurement', 'property-pecuniary-insurance-1',
-    'public-sector-human-resource-management', 'risk-management-1', 'trade-unions-employers-associations'],
-  'the calculation courses are the 46 whose exam runs 40 minutes (with the seven of Ready Materials batch 2 and the 22 of batch 3)');
+    'introduction-insurance', 'introduction-macroeconomics', 'introduction-microeconomics',
+    'introduction-procurement-1', 'introduction-taxation-1', 'introductory-actuarial-finance', 'labour-history',
+    'law-banking', 'law-tort', 'leadership-governance', 'liability-insurance', 'life-assurance',
+    'management-financial-institutions', 'management-theory', 'managerial-economics',
+    'mathematical-statistics-actuarial-science', 'mathematics-business', 'mathematics-business-acs213',
+    'monetary-fiscal-policies', 'motor-insurance', 'operations-management', 'principles-economics',
+    'principles-economics-1', 'principles-finance', 'principles-marketing', 'procurement-planning-budgeting',
+    'production-operation-management', 'project-quality-management-procurement', 'property-pecuniary-insurance-1',
+    'public-sector-human-resource-management', 'research-methods-finance', 'risk-management-1', 'statistics-2',
+    'supply-chain-management', 'trade-unions-employers-associations'],
+  'the calculation courses are the 66 whose exam runs 40 minutes (with the seven of Ready Materials batch 2, the 22 of batch 3 and the 20 of batches 5 and 6)');
 select is((select count(*)::integer from unnest(array['private.campus_bot_courses', 'private.note_passages',
     'private.campus_bot_replies', 'private.campus_bot_reply_days', 'private.campus_bot_explanations',
     'private.campus_bot_pass_explanations']) t,

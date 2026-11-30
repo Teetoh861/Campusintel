@@ -1,0 +1,1562 @@
+[
+ {
+  "id": "BUA310-001",
+  "topic": "1. Introduction to Production and Operations Management",
+  "question": "Production is best defined as the:",
+  "options": {
+   "A": "Transformation of inputs into outputs that are useful to society",
+   "B": "Storage of raw materials until they are needed for use",
+   "C": "Sale of finished goods to final consumers at the highest profit",
+   "D": "Recording of the costs of materials and labour used in a year"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Production is the transformation of inputs into outputs (goods or services) that are useful to society and give satisfaction. Selling, storing and costing are other business activities that support production."
+ },
+ {
+  "id": "BUA310-002",
+  "topic": "1. Introduction to Production and Operations Management",
+  "question": "Production and operations are said to be different mainly because:",
+  "options": {
+   "A": "Operations does not transform any of its inputs into outputs",
+   "B": "Production is done only by companies owned by the government",
+   "C": "Production involves tangible goods while operations involves services",
+   "D": "Operations uses no labour, machines or other resources at all"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Production involves tangible goods while operations involves intangible goods (services). Both transform inputs into outputs, so they share the same core idea; the difference lies in the nature of the output."
+ },
+ {
+  "id": "BUA310-003",
+  "topic": "1. Introduction to Production and Operations Management",
+  "question": "In the input–output model of a production system, which part monitors the process and corrects it when output does not meet the standard?",
+  "options": {
+   "A": "The control mechanism",
+   "B": "The supplier",
+   "C": "The input sub-system",
+   "D": "The output sub-system"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The control mechanism (control sub-system) is linked to the transformation process; it compares actual output with the standard and feeds back corrections. Suppliers provide inputs, and the output sub-system holds the finished goods and services."
+ },
+ {
+  "id": "BUA310-004",
+  "topic": "1. Introduction to Production and Operations Management",
+  "question": "Which of the following is NOT one of the inputs of a production system?",
+  "options": {
+   "A": "Information and energy",
+   "B": "Materials and machines",
+   "C": "Goodwill earned from customers",
+   "D": "Men (labour) and management"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Goodwill from customers is a result of good output, not an input to the system. The inputs of a production system are men, machines, materials, money, management, information and energy."
+ },
+ {
+  "id": "BUA310-005",
+  "topic": "1. Introduction to Production and Operations Management",
+  "question": "A production system that uses general-purpose machines and comparatively skilled workers to make varied products to customers' own specifications is the:",
+  "options": {
+   "A": "Mass production line system",
+   "B": "Continuous production system",
+   "C": "Repetitive production system",
+   "D": "Intermittent (customised) system"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The intermittent or custom-made system uses general-purpose machines and skilled workers to make varied products to customers' specifications, so it is flexible (e.g. hospitals, barbing salons). The continuous system uses special-purpose machines for standard products."
+ },
+ {
+  "id": "BUA310-006",
+  "topic": "1. Introduction to Production and Operations Management",
+  "question": "Petroleum refining and soft-drink bottling are examples of which type of production system?",
+  "options": {
+   "A": "Customised",
+   "B": "Continuous",
+   "C": "Job-order",
+   "D": "Intermittent"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A continuous system uses special-purpose machines arranged in sequence to handle large, standardised products; once the product enters, it stays until the process is complete, as in refining and bottling."
+ },
+ {
+  "id": "BUA310-007",
+  "topic": "1. Introduction to Production and Operations Management",
+  "question": "The production of electronics, where routine activities are repeated for each separate unit, is an example of the:",
+  "options": {
+   "A": "Intermittent (customised) production system",
+   "B": "Repetitive (programmed) production system",
+   "C": "Fixed-position project production system",
+   "D": "Random-order (whim) production system"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In the repetitive or programmed system, activities are routine and repeated; the material follows a continuous pattern but goods are produced unit by unit, as in electronics and car assembly."
+ },
+ {
+  "id": "BUA310-008",
+  "topic": "1. Introduction to Production and Operations Management",
+  "question": "'Ensuring that activities are aligned with resources in the most effective manner' describes which production/operations decision?",
+  "options": {
+   "A": "Quality control decisions",
+   "B": "Supply chain decisions",
+   "C": "Job scheduling decisions",
+   "D": "Inventory decisions"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Job scheduling decisions ensure that activities are matched with resources in the most effective way. Quality decisions deal with standards and inspection, and inventory decisions with how much stock to hold."
+ },
+ {
+  "id": "BUA310-009",
+  "topic": "1. Introduction to Production and Operations Management",
+  "question": "Which of the following is one of the six objectives of production and operations management?",
+  "options": {
+   "A": "Avoiding all maintenance of assets",
+   "B": "Increasing the firm's operating costs",
+   "C": "Maximising the number of managers",
+   "D": "Ensuring environmental sustainability"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Environmental sustainability is one of the six objectives, along with quality goods, shareholders' objectives, minimising operating cost, efficient use of assets through maintenance and replacement, and safety."
+ },
+ {
+  "id": "BUA310-010",
+  "topic": "1. Introduction to Production and Operations Management",
+  "question": "The safety objective of POM is to ensure that production and operation activities are carried out:",
+  "options": {
+   "A": "Without any form of supervision by managers",
+   "B": "In a conducive and accident-free environment",
+   "C": "Only during the hours of daylight each day",
+   "D": "At the lowest wage rates in the whole industry"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The safety objective aims at production in a conducive and accident-free environment for workers and others. It has nothing to do with wage rates or working hours."
+ },
+ {
+  "id": "BUA310-011",
+  "topic": "1. Introduction to Production and Operations Management",
+  "question": "Which problem of production in Nigeria arises because most plants and spare parts are imported and the naira has lost value?",
+  "options": {
+   "A": "Excess capacity in the refineries",
+   "B": "Cultural problems in the workforce",
+   "C": "Low level of political interest",
+   "D": "Plant maintenance and replacement problems"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Plant maintenance and replacement problems. Because plants and spare parts are mostly imported, a weak naira makes them very costly, so producers cannot maintain or replace their plants when due."
+ },
+ {
+  "id": "BUA310-012",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "Inventory is best described as the:",
+  "options": {
+   "A": "List of all the machines owned by a firm in its factory",
+   "B": "Stock of economic items held for use, consumption or sale",
+   "C": "Total amount of cash held by a firm in its bank accounts",
+   "D": "Money owed to a firm by its credit customers this year"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Inventory is the stock of economic items held by organisations for further use, consumption or sale. Though it remains idle in a store, it is essential for the smooth running of the firm and so has economic value."
+ },
+ {
+  "id": "BUA310-013",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "Which of the following is a reason for holding inventory?",
+  "options": {
+   "A": "To increase the firm's holding costs",
+   "B": "To avoid having to plan production",
+   "C": "To make the warehouse look fully used",
+   "D": "To guard against sudden increases in price"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Guarding against speculated or sudden price increases is one of the reasons for holding inventory. Others include preventing stoppages, meeting changing demand, allowing continuous production and gaining quantity discounts."
+ },
+ {
+  "id": "BUA310-014",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "Insurance, pilferage, warehouse rent and obsolescence are examples of:",
+  "options": {
+   "A": "Stockout (shortage) costs",
+   "B": "Ordering (purchase) costs",
+   "C": "Set-up (changeover) costs",
+   "D": "Holding (carrying) costs"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Holding or carrying costs are incurred while goods are in storage: cost of capital, insurance, pilferage, warehouse rent and obsolescence. Ordering costs arise when goods are ordered."
+ },
+ {
+  "id": "BUA310-015",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "Oiling, retooling and overhauling machines at the beginning of every production run are examples of:",
+  "options": {
+   "A": "Stockout costs",
+   "B": "Ordering costs",
+   "C": "Holding costs",
+   "D": "Set-up costs"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Set-up costs are incurred at the beginning of every production process or run, e.g. oiling, retooling and overhauling machines."
+ },
+ {
+  "id": "BUA310-016",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "Loss of goodwill and loss of customers when goods are not available for sale are:",
+  "options": {
+   "A": "Stockout costs",
+   "B": "Ordering costs",
+   "C": "Holding costs",
+   "D": "Set-up costs"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Stockout costs arise when goods are not available for sale or use: loss of profit, loss of customers and loss of goodwill."
+ },
+ {
+  "id": "BUA310-017",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "Which of the following is NOT an assumption of the basic EOQ model?",
+  "options": {
+   "A": "Holding cost varies linearly with lot size",
+   "B": "Annual demand is known with certainty",
+   "C": "Quantity discounts are allowed on large orders",
+   "D": "No stockouts are allowed in the period"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The basic EOQ model assumes that no discounts are allowed. Its other assumptions include known demand, no stockouts, no lead time, no safety stock, known unit price and holding cost that varies linearly with the lot size."
+ },
+ {
+  "id": "BUA310-018",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "Under the EOQ assumptions, the average inventory held is:",
+  "options": {
+   "A": "Equal to the annual demand",
+   "B": "Equal to the order quantity",
+   "C": "Twice the order quantity",
+   "D": "Half of the order quantity"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With steady demand and instant replenishment, stock falls from Q to zero and is then replenished, so average inventory = Q ÷ 2."
+ },
+ {
+  "id": "BUA310-019",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "A firm needs 20,000 drums a year at ₦200 per drum. Ordering cost is ₦15 per order and holding cost is 15% of the unit price. The EOQ is about:",
+  "options": {
+   "A": "141 drums",
+   "B": "1,000 drums",
+   "C": "200 drums",
+   "D": "100 drums"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "About 141 drums. H = 15% × 200 = ₦30. EOQ = √(2DS ÷ H) = √(2 × 20,000 × 15 ÷ 30) = √20,000 = 141.42 ≈ 141 drums."
+ },
+ {
+  "id": "BUA310-020",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "For the same firm (D = 20,000, S = ₦15, H = ₦30, price ₦200), the total annual cost including purchase cost at the exact EOQ is:",
+  "options": {
+   "A": "₦4,004,242.64",
+   "B": "₦4,002,121.32",
+   "C": "₦4,008,485.28",
+   "D": "₦4,000,000.00"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "₦4,004,242.64. At the EOQ, ordering cost = holding cost = ₦2,121.32, so total inventory cost = ₦4,242.64; purchase cost = 200 × 20,000 = ₦4,000,000. ₦4,002,121.32 leaves out one of the two equal costs."
+ },
+ {
+  "id": "BUA310-021",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "At the economic order quantity, which relationship always holds in the basic EOQ model?",
+  "options": {
+   "A": "Annual ordering cost equals the purchase cost",
+   "B": "Annual ordering cost equals annual holding cost",
+   "C": "Annual holding cost is double the ordering cost",
+   "D": "Total inventory cost equals zero at that point"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In the basic EOQ model, total inventory cost is lowest where annual ordering cost equals annual holding cost; total inventory cost at the EOQ is √(2DSH)."
+ },
+ {
+  "id": "BUA310-022",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "A shop uses 80 units a day and the supplier's lead time is 5 days. With no safety stock, the reorder level is:",
+  "options": {
+   "A": "85 units",
+   "B": "400 units",
+   "C": "16 units",
+   "D": "475 units"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Reorder level = daily demand × lead time = 80 × 5 = 400 units. The firm reorders when stock falls to this level so that the new order arrives as stock runs out."
+ },
+ {
+  "id": "BUA310-023",
+  "topic": "2. Inventory Management: Concepts, Costs and the EOQ Model",
+  "question": "Which of the following is a problem of UNDERSTOCKING?",
+  "options": {
+   "A": "Higher insurance on stored goods",
+   "B": "Cost of subcontracting to meet demand",
+   "C": "Capital tied down in idle stock",
+   "D": "Risk of obsolescence of the stock"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Understocking leads to stockouts, so the firm may have to subcontract to meet demand, pay idle workers and lose goodwill. Obsolescence, tied-down capital and insurance costs are problems of overstocking."
+ },
+ {
+  "id": "BUA310-024",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "D = 20,000 drums, price ₦200, S = ₦15, H = 15% of price. A 6% discount is given on orders of 550 drums and above, and 8% on 800 drums and above. The best order quantity is:",
+  "options": {
+   "A": "141 drums",
+   "B": "146 drums",
+   "C": "800 drums",
+   "D": "550 drums"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "800 drums, taking the 8% discount. At ₦200 and Q = 141.42, TC = ₦4,004,242.64; at ₦188 the EOQ (145.86) is below 550, so Q = 550 and TC = ₦3,768,300.45; at ₦184 the EOQ (147.44) is below 800, so Q = 800 and TC = ₦3,691,415.00, the lowest."
+ },
+ {
+  "id": "BUA310-025",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "When evaluating a quantity discount, if the EOQ at the discounted price is below the minimum quantity for that discount, you should:",
+  "options": {
+   "A": "Use the EOQ found at the original price instead",
+   "B": "Order the EOQ and still claim the discount",
+   "C": "Reject the discount without any further calculation",
+   "D": "Raise the order quantity to the price-break quantity"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The discount applies only to orders at or above the price-break quantity, so the order quantity is raised to that minimum and total cost is computed there. The decision is then made by comparing total costs."
+ },
+ {
+  "id": "BUA310-026",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "In the same example, the annual holding cost when 550 drums are ordered at ₦188 (H = 15% of price) is:",
+  "options": {
+   "A": "₦15,510",
+   "B": "₦4,113",
+   "C": "₦8,250",
+   "D": "₦7,755"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "₦7,755. H = 15% × 188 = ₦28.20, so holding cost = (Q ÷ 2) × H = (550 ÷ 2) × 28.2 = ₦7,755. ₦8,250 wrongly uses the undiscounted H of ₦30."
+ },
+ {
+  "id": "BUA310-027",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "Annual demand is 12,000 units, the firm works 250 days, daily production is 120 units, set-up cost is ₦500 and holding cost is ₦4 per unit per year. The EPQ is about:",
+  "options": {
+   "A": "1,342 units",
+   "B": "2,236 units",
+   "C": "1,732 units",
+   "D": "3,000 units"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "About 2,236 units. d = 12,000 ÷ 250 = 48; 1 − d/p = 1 − 48/120 = 0.6. EPQ = √[2 × 12,000 × 500 ÷ (4 × 0.6)] = √5,000,000 = 2,236 units. 1,732 is the ordinary EOQ without the (1 − d/p) factor, and 1,342 is the maximum inventory."
+ },
+ {
+  "id": "BUA310-028",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "For the EPQ of 2,236 units with d = 48 and p = 120 units a day, the maximum inventory level is about:",
+  "options": {
+   "A": "894 units",
+   "B": "1,118 units",
+   "C": "1,342 units",
+   "D": "2,236 units"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Maximum inventory = EPQ × (1 − d/p) = 2,236 × 0.6 ≈ 1,342 units. Stock never reaches the full batch because units are used while the batch is being produced."
+ },
+ {
+  "id": "BUA310-029",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "For the same product (EPQ 2,236 units, p = 120 units a day), the length of each production run is about:",
+  "options": {
+   "A": "46.6 days",
+   "B": "18.6 days",
+   "C": "5.4 days",
+   "D": "27.5 days"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Run length = EPQ ÷ p = 2,236 ÷ 120 ≈ 18.6 days. Dividing by daily demand (48) gives 46.6 days, which is how long the batch lasts, not how long it takes to make."
+ },
+ {
+  "id": "BUA310-030",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "Three products share one machine. ΣS (set-up costs) = ₦125 and ΣHD(1 − d/p) = ₦25,000. The number of production runs (joint cycles) a year is:",
+  "options": {
+   "A": "100",
+   "B": "5",
+   "C": "20",
+   "D": "10"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "10 runs a year. T = √(2ΣS ÷ ΣHD(1 − d/p)) = √(2 × 125 ÷ 25,000) = √0.01 = 0.1 year, and N = 1 ÷ T = 10."
+ },
+ {
+  "id": "BUA310-031",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "For the same three-product plan (ΣS = ₦125, ΣHD(1 − d/p) = ₦25,000), the total annual set-up and holding cost is:",
+  "options": {
+   "A": "₦25,000",
+   "B": "₦2,500",
+   "C": "₦6,250",
+   "D": "₦1,250"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "TC = √(2ΣS × ΣHD(1 − d/p)) = √(2 × 125 × 25,000) = √6,250,000 = ₦2,500. Check: NΣS + ΣHD(1 − d/p) ÷ 2N = 1,250 + 1,250 = ₦2,500."
+ },
+ {
+  "id": "BUA310-032",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "In the three-product plan, the cycle is 25 days long and each cycle needs 15 days of production plus 2 days of set-up. What can you conclude?",
+  "options": {
+   "A": "Nothing, because set-up times do not affect feasibility",
+   "B": "The plan is not feasible, since 17 days is less than 25 days",
+   "C": "The plan is feasible, since 17 days fit within the 25-day cycle",
+   "D": "The plan is feasible only if the cycle is cut down to 17 days"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A joint-cycle plan is feasible if total set-up plus production time per cycle is not more than the cycle length: 15 + 2 = 17 days ≤ 25 days. Σd/p = 0.6 < 1 confirms there is enough capacity."
+ },
+ {
+  "id": "BUA310-033",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "A product costs ₦90 and sells for ₦120; unsold units are disposed of at ₦50 at the end of the day. The critical probability for stocking an extra unit is about:",
+  "options": {
+   "A": "0.250",
+   "B": "0.429",
+   "C": "0.571",
+   "D": "0.750"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "About 0.571. MP = 120 − 90 = ₦30 and ML = 90 − 50 = ₦40, so stock the unit if P ≥ ML ÷ (MP + ML) = 40 ÷ 70 = 0.571. 0.429 is MP ÷ (MP + ML), which inverts the rule."
+ },
+ {
+  "id": "BUA310-034",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "For the same product, P(demand ≥ n) is 1.00, 0.85, 0.65, 0.40, 0.25 and 0.05 for n = 40 to 45. The optimal number of units to stock is:",
+  "options": {
+   "A": "43",
+   "B": "41",
+   "C": "42",
+   "D": "45"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Stock up to the largest quantity whose P(demand ≥ n) is still at least 0.571: P(≥42) = 0.65 qualifies but P(≥43) = 0.40 does not, so stock 42 units."
+ },
+ {
+  "id": "BUA310-035",
+  "topic": "3. Quantity Discounts, Economic Production Quantity and Marginal Analysis",
+  "question": "For the 42nd unit (P = 0.65, MP = ₦30, ML = ₦40), the expected net gain P(MP) − (1 − P)ML is:",
+  "options": {
+   "A": "₦5.50",
+   "B": "₦19.50",
+   "C": "₦14.00",
+   "D": "−₦12.00"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Expected net gain = 0.65 × 30 − 0.35 × 40 = 19.5 − 14 = ₦5.50. A positive value shows the unit is worth stocking; −₦12 is the figure for the 43rd unit."
+ },
+ {
+  "id": "BUA310-036",
+  "topic": "4. Facility Location: Decisions, Procedure and Determinants",
+  "question": "Facility location is best defined as:",
+  "options": {
+   "A": "Deciding where to put up a facility with utmost consideration for cost",
+   "B": "Deciding the order in which jobs are processed on machines",
+   "C": "Assigning tasks to workstations on an assembly line",
+   "D": "Arranging machines and work centres inside a factory building"
+  },
+  "answer": "A",
+  "source": "Idea from old BUS 314 past question (answer verified)",
+  "status": "ok",
+  "explanation": "Facility (plant) location means arriving at the decision on where to put up a facility in a suitable location, with utmost consideration for reducing overall cost. Arranging machines inside the building is facility layout."
+ },
+ {
+  "id": "BUA310-037",
+  "topic": "4. Facility Location: Decisions, Procedure and Determinants",
+  "question": "Which of the following is the correct order of the three stages in the facility location procedure?",
+  "options": {
+   "A": "Exact site, then broad area, then specific host area",
+   "B": "Broad area, then exact site, then specific host area",
+   "C": "Specific host area, then exact site, then broad area",
+   "D": "Broad area, then specific host area, then exact site"
+  },
+  "answer": "D",
+  "source": "Idea from old BUS 314 past question (answer verified)",
+  "status": "ok",
+  "explanation": "The procedure moves from large to small: choose the broad area or region (e.g. South-South), then the specific host area (e.g. Rivers State), then the exact plant site (the community and plot)."
+ },
+ {
+  "id": "BUA310-038",
+  "topic": "4. Facility Location: Decisions, Procedure and Determinants",
+  "question": "Limestone and sugarcane lose weight when processed. A factory using such gross materials is best located:",
+  "options": {
+   "A": "Near the source of the raw material",
+   "B": "Near the final market for its goods",
+   "C": "Near the nearest seaport for export",
+   "D": "In the centre of the largest city"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Gross (weight-losing) materials are cheaper to process near their source, because less weight is then transported. Materials that lose no weight (pure materials), or processes that add weight such as bottling with local water, favour a location near the market."
+ },
+ {
+  "id": "BUA310-039",
+  "topic": "4. Facility Location: Decisions, Procedure and Determinants",
+  "question": "Water, clay and sand, which are found almost everywhere, are classified as:",
+  "options": {
+   "A": "Gross raw materials",
+   "B": "Imported raw materials used",
+   "C": "Localised raw materials",
+   "D": "Ubiquitous raw materials"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Ubiquitous materials exist everywhere (water, clay, sand). Localised materials are concentrated in certain areas, such as coal, rubber and timber."
+ },
+ {
+  "id": "BUA310-040",
+  "topic": "4. Facility Location: Decisions, Procedure and Determinants",
+  "question": "Which of the following is a factor for choosing the exact plant site rather than the broad region?",
+  "options": {
+   "A": "Meteorological conditions of the region",
+   "B": "Availability of power in the region",
+   "C": "Availability of a regional market",
+   "D": "Type of soil and its load-bearing strength"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Type of soil is examined at the exact site to ensure it can carry the factory's load. Climate, power and market are considered when choosing the broad area."
+ },
+ {
+  "id": "BUA310-041",
+  "topic": "4. Facility Location: Decisions, Procedure and Determinants",
+  "question": "Which of the following is an ADVANTAGE of locating a factory in a rural area?",
+  "options": {
+   "A": "Nearness to markets and suppliers",
+   "B": "Good power and transport facilities",
+   "C": "Low price of land and room for expansion",
+   "D": "Easy access to skilled labour"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Rural sites offer cheap land, room for expansion, cheaper labour, lower taxes and easy waste disposal. Skilled labour, good power, transport and nearness to markets are usually lacking there."
+ },
+ {
+  "id": "BUA310-042",
+  "topic": "4. Facility Location: Decisions, Procedure and Determinants",
+  "question": "Which of the following is a DISADVANTAGE of a suburban location?",
+  "options": {
+   "A": "Poor access to repair and service facilities",
+   "B": "High property tax, water rates and wages",
+   "C": "Lack of banks, insurance and warehousing",
+   "D": "Shortage of labour supply in the area"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Suburban areas have expensive land, high property tax and water rates, higher wages and more labour unrest. They usually have good labour supply, repair services, banks and warehousing."
+ },
+ {
+  "id": "BUA310-043",
+  "topic": "4. Facility Location: Decisions, Procedure and Determinants",
+  "question": "Weights: labour 0.30, market 0.25, power 0.25, land cost 0.20. Site Y scores 70, 90, 80 and 60 on these factors. Its weighted score is:",
+  "options": {
+   "A": "75.5",
+   "B": "74.5",
+   "C": "300",
+   "D": "77.5"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Weighted score = 0.30(70) + 0.25(90) + 0.25(80) + 0.20(60) = 21 + 22.5 + 20 + 12 = 75.5. Site X scores 74.5, so Y is chosen under the factor-rating method."
+ },
+ {
+  "id": "BUA310-044",
+  "topic": "4. Facility Location: Decisions, Procedure and Determinants",
+  "question": "Site A has fixed costs of ₦400,000 a year and variable cost of ₦30 a unit; Site B has ₦600,000 and ₦20 a unit. The volume at which both sites cost the same is:",
+  "options": {
+   "A": "20,000 units",
+   "B": "25,000 units",
+   "C": "40,000 units",
+   "D": "10,000 units"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Crossover volume = difference in fixed costs ÷ difference in variable costs = (600,000 − 400,000) ÷ (30 − 20) = 20,000 units. Below this, Site A is cheaper; above it, Site B."
+ },
+ {
+  "id": "BUA310-045",
+  "topic": "4. Facility Location: Decisions, Procedure and Determinants",
+  "question": "Using the same two sites, which site is cheaper at a volume of 25,000 units a year, and what is its total cost?",
+  "options": {
+   "A": "Site A, at ₦1,150,000",
+   "B": "Site B, at ₦1,150,000",
+   "C": "Site A, at ₦1,100,000",
+   "D": "Site B, at ₦1,100,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Site B, at ₦1,100,000. Site A = 400,000 + 30 × 25,000 = ₦1,150,000; Site B = 600,000 + 20 × 25,000 = ₦1,100,000. Site B is cheaper because 25,000 is above the 20,000-unit crossover."
+ },
+ {
+  "id": "BUA310-046",
+  "topic": "4. Facility Location: Decisions, Procedure and Determinants",
+  "question": "Which of the following is a reason for a facility location decision?",
+  "options": {
+   "A": "A rise in the firm's share price",
+   "B": "Recruitment of a new finance manager",
+   "C": "A change in the firm's dividend policy",
+   "D": "Expansion to meet increased production"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A location decision is needed when a new factory is set up, when an existing factory is relocated, when expansion is needed to meet increased production, or to move nearer the market or raw materials."
+ },
+ {
+  "id": "BUA310-047",
+  "topic": "5. Facility Location: The Transportation Model",
+  "question": "The transportation model is a special type of:",
+  "options": {
+   "A": "Queuing (waiting line) model",
+   "B": "Forecasting model",
+   "C": "Linear programming model",
+   "D": "Inventory control model"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The transportation model is a special-purpose linear programming model that finds the minimum cost of shipping goods from several sources to several destinations."
+ },
+ {
+  "id": "BUA310-048",
+  "topic": "5. Facility Location: The Transportation Model",
+  "question": "When total supply is greater than total demand in a transportation problem, you should:",
+  "options": {
+   "A": "Reduce every shipping cost by the surplus",
+   "B": "Add a dummy destination with zero shipping costs",
+   "C": "Add a dummy source with zero shipping costs",
+   "D": "Ignore the extra supply and solve as given"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Surplus supply is absorbed by a dummy destination whose demand equals the surplus, with zero costs; units sent there are unused capacity. A dummy source is added when demand exceeds supply."
+ },
+ {
+  "id": "BUA310-049",
+  "topic": "5. Facility Location: The Transportation Model",
+  "question": "A transportation problem has 4 sources and 5 destinations. A non-degenerate basic feasible solution should have how many occupied cells?",
+  "options": {
+   "A": "20",
+   "B": "9",
+   "C": "5",
+   "D": "8"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Occupied cells = m + n − 1 = 4 + 5 − 1 = 8. A solution with fewer occupied cells is degenerate."
+ },
+ {
+  "id": "BUA310-050",
+  "topic": "5. Facility Location: The Transportation Model",
+  "question": "Which method of finding an initial solution starts at the top-left cell and ignores the transport costs?",
+  "options": {
+   "A": "Vogel's Approximation Method",
+   "B": "Modified Distribution Method",
+   "C": "North-West Corner Method",
+   "D": "Least Cost Method"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The North-West Corner Method starts at the top-left cell and allocates as much as possible, moving right or down, without looking at costs. That is why it usually gives a high cost."
+ },
+ {
+  "id": "BUA310-051",
+  "topic": "5. Facility Location: The Transportation Model",
+  "question": "Costs (₦ per bag) F1: 8, 3, 5; F2: 12, 6, 14; F3: 4, 7, 15 to W1, W2, W3. Supply F1 200, F2 150, F3 200; demand W1 150, W2 250, W3 150. The total cost of the North-West Corner solution is:",
+  "options": {
+   "A": "₦3,650",
+   "B": "₦4,850",
+   "C": "₦5,350",
+   "D": "₦2,750"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "₦4,850. NWC allocations: F1–W1 150 (₦1,200), F1–W2 50 (₦150), F2–W2 150 (₦900), F3–W2 50 (₦350), F3–W3 150 (₦2,250)."
+ },
+ {
+  "id": "BUA310-052",
+  "topic": "5. Facility Location: The Transportation Model",
+  "question": "Costs (₦ per bag) F1: 8, 3, 5; F2: 12, 6, 14; F3: 4, 7, 15 to W1, W2, W3. Supply F1 200, F2 150, F3 200; demand W1 150, W2 250, W3 150. The total cost of the Least Cost Method solution is:",
+  "options": {
+   "A": "₦3,650",
+   "B": "₦3,450",
+   "C": "₦4,850",
+   "D": "₦2,750"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "₦3,650. LCM allocations in order of cost: F1–W2 200 (₦600), F3–W1 150 (₦600), F2–W2 50 (₦300), F2–W3 100 (₦1,400), F3–W3 50 (₦750)."
+ },
+ {
+  "id": "BUA310-053",
+  "topic": "5. Facility Location: The Transportation Model",
+  "question": "Costs (₦ per bag) F1: 8, 3, 5; F2: 12, 6, 14; F3: 4, 7, 15 to W1, W2, W3. Supply F1 200, F2 150, F3 200; demand W1 150, W2 250, W3 150. The total cost of the Vogel's Approximation Method solution is:",
+  "options": {
+   "A": "₦4,850",
+   "B": "₦3,650",
+   "C": "₦2,750",
+   "D": "₦2,950"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "₦2,750, the lowest of the three methods and optimal here. VAM allocations: F1–W3 150 (₦750), F2–W2 150 (₦900), F1–W2 50 (₦150), F3–W1 150 (₦600), F3–W2 50 (₦350)."
+ },
+ {
+  "id": "BUA310-054",
+  "topic": "5. Facility Location: The Transportation Model",
+  "question": "Costs (₦ per bag) F1: 8, 3, 5; F2: 12, 6, 14; F3: 4, 7, 15 to W1, W2, W3. Supply F1 200, F2 150, F3 200; demand W1 150, W2 250, W3 150. In the first round of Vogel's method, the penalty for column W3 is:",
+  "options": {
+   "A": "1",
+   "B": "9",
+   "C": "5",
+   "D": "10"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "9. The penalty is the difference between the two lowest costs in the column: W3's costs are 5, 14 and 15, so 14 − 5 = 9. Using highest minus lowest (15 − 5 = 10) is a common error."
+ },
+ {
+  "id": "BUA310-055",
+  "topic": "5. Facility Location: The Transportation Model",
+  "question": "Costs (₦ per bag) F1: 8, 3, 5; F2: 12, 6, 14; F3: 4, 7, 15 to W1, W2, W3. Supply F1 200, F2 150, F3 200; demand W1 150, W2 250, W3 150. W3 has the largest penalty in round 1 of Vogel's method. The first allocation is therefore:",
+  "options": {
+   "A": "150 bags from F1 to W3",
+   "B": "150 bags from F2 to W3",
+   "C": "200 bags from F1 to W3",
+   "D": "150 bags from F3 to W3"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "150 bags from F1 to W3. In the chosen column, allocate to the lowest-cost cell, F1–W3 at ₦5; the amount is the smaller of F1's supply (200) and W3's demand (150)."
+ },
+ {
+  "id": "BUA310-056",
+  "topic": "5. Facility Location: The Transportation Model",
+  "question": "In Vogel's Approximation Method, the penalty for a row or column is the:",
+  "options": {
+   "A": "Sum of all the costs in that row or column",
+   "B": "Average of all the costs in that row or column",
+   "C": "Difference between its highest and lowest costs",
+   "D": "Difference between its two lowest costs"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "VAM penalty = second lowest cost − lowest cost. The row or column with the largest penalty is chosen and its lowest-cost cell is filled first."
+ },
+ {
+  "id": "BUA310-057",
+  "topic": "5. Facility Location: The Transportation Model",
+  "question": "Which pair of methods is used to test an initial transportation solution and improve it to the optimum?",
+  "options": {
+   "A": "Vogel's Approximation and North-West Corner",
+   "B": "North-West Corner and Least Cost",
+   "C": "Stepping-Stone and Modified Distribution (MODI)",
+   "D": "Johnson's rule and the critical ratio"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Stepping-Stone method and the Modified Distribution (MODI) method test and improve a solution to the optimum. NWC, LCM and VAM only give an initial basic feasible solution."
+ },
+ {
+  "id": "BUA310-058",
+  "topic": "6. Facility Layout",
+  "question": "Facility layout refers to the:",
+  "options": {
+   "A": "Arrangement of a firm's physical resources used in production",
+   "B": "Calculation of the best quantity of stock to order",
+   "C": "Choice of the region where a new factory is built",
+   "D": "Order in which jobs are processed on one machine"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Facility layout is the location and arrangement of a company's physical resources (equipment, work centres, offices, conveyor belts) used to produce goods and services. Choosing a region is facility location."
+ },
+ {
+  "id": "BUA310-059",
+  "topic": "6. Facility Layout",
+  "question": "The two cardinal objectives guiding layout decisions are minimising total distance travelled and its costs, and:",
+  "options": {
+   "A": "Increasing the number of departments in the plant",
+   "B": "Creating a system that meets capacity and maximises efficiency",
+   "C": "Locating the factory close to raw material sources",
+   "D": "Keeping as much work-in-progress as possible in each area"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The operations manager seeks (i) minimum total distance travelled and its costs and (ii) a production system that meets the firm's capacity and maximises operational efficiency."
+ },
+ {
+  "id": "BUA310-060",
+  "topic": "6. Facility Layout",
+  "question": "A layout in which all lathes are in one area and all stamping machines in another is a:",
+  "options": {
+   "A": "Product (line) layout",
+   "B": "Fixed-position layout",
+   "C": "Process (functional) layout",
+   "D": "Cellular (group) layout"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A process layout, also called a job-shop or functional layout, groups similar machines or functions together; a part moves from area to area for each operation."
+ },
+ {
+  "id": "BUA310-061",
+  "topic": "6. Facility Layout",
+  "question": "Which of the following is an ADVANTAGE of a process layout?",
+  "options": {
+   "A": "Very little work-in-progress is kept",
+   "B": "A machine breakdown need not stop production",
+   "C": "Total production time is much shorter",
+   "D": "Material handling costs are very low"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Because identical machines are grouped together, another machine can take over when one breaks down. Long production time, high work-in-progress and high handling costs are disadvantages of a process layout."
+ },
+ {
+  "id": "BUA310-062",
+  "topic": "6. Facility Layout",
+  "question": "Which condition favours the use of a product layout?",
+  "options": {
+   "A": "Mass production of highly standardised goods",
+   "B": "Products too heavy and bulky to be moved",
+   "C": "Frequent changes in product design and mix",
+   "D": "Many different products made in small batches"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A product layout suits very limited product variety, high standardisation and mass production. Small varied batches favour a process layout; immovable products favour a fixed-position layout."
+ },
+ {
+  "id": "BUA310-063",
+  "topic": "6. Facility Layout",
+  "question": "Which of the following is a DISADVANTAGE of a product layout?",
+  "options": {
+   "A": "Production planning and control are simplified",
+   "B": "Specialised supervision of similar machines is easy",
+   "C": "Total production time is relatively short",
+   "D": "A breakdown of one machine may stop the entire line"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In a product layout, machines are linked in sequence, so one breakdown can halt the whole line. Simplified planning and short production time are advantages."
+ },
+ {
+  "id": "BUA310-064",
+  "topic": "6. Facility Layout",
+  "question": "In shipbuilding, tools, materials and workers are brought to the ship, which stays in one place. This is a:",
+  "options": {
+   "A": "Product layout",
+   "B": "Group technology layout",
+   "C": "Fixed-position layout",
+   "D": "Process layout"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In a fixed-position layout, the product remains at one location because of its bulk or weight, and equipment is moved to it. Its drawback is long production time and high labour and materials cost."
+ },
+ {
+  "id": "BUA310-065",
+  "topic": "6. Facility Layout",
+  "question": "Group technology (cellular) layout groups:",
+  "options": {
+   "A": "Workers and equipment around a product that cannot move",
+   "B": "Dissimilar machines into cells for products with similar processing needs",
+   "C": "Similar machines into departments for every product the firm makes",
+   "D": "All machines in a straight line for one standard product"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A cellular layout groups dissimilar machines into cells to work on products with similar shapes and processing requirements; it is a hybrid of process and product layouts."
+ },
+ {
+  "id": "BUA310-066",
+  "topic": "6. Facility Layout",
+  "question": "Which of the following can cause a layout problem in an existing plant?",
+  "options": {
+   "A": "Appointing a new external auditor for the firm",
+   "B": "A change in the firm's income tax rate",
+   "C": "Paying a dividend to the company's shareholders",
+   "D": "Adding or dropping a product from the product line"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Layout problems arise from changes in product design, adding or deleting products, changes in process design, equipment replacement, new safety standards and changes in organisation structure."
+ },
+ {
+  "id": "BUA310-067",
+  "topic": "6. Facility Layout",
+  "question": "Which of the following is one of the criteria for an effective layout?",
+  "options": {
+   "A": "Ease of future expansion",
+   "B": "Difficulty of supervision and control",
+   "C": "Maximum distance between related departments",
+   "D": "Highest possible materials handling cost"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Criteria for an effective layout are ease of future expansion, safety and housekeeping, materials handling effectiveness, ease of supervision and control, fit into the existing structure and cost minimisation."
+ },
+ {
+  "id": "BUA310-068",
+  "topic": "6. Facility Layout",
+  "question": "The basic difference between service and manufacturing layouts is that service organisations:",
+  "options": {
+   "A": "Deal directly with consumers, so they need waiting and parking space",
+   "B": "Deal only with distributors and dealers, not consumers",
+   "C": "Never have any layout problems to solve at all",
+   "D": "Always use a fixed-position layout for their work"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Service organisations such as banks, hospitals and hotels are final-consumer oriented: they deal directly and physically with customers, so they must provide space such as waiting rooms and parking."
+ },
+ {
+  "id": "BUA310-069",
+  "topic": "7. Line Balancing",
+  "question": "Line balancing is a technique that seeks to:",
+  "options": {
+   "A": "Assign tasks to workstations so that idle time is minimised",
+   "B": "Choose the cheapest location for a new factory",
+   "C": "Decide the order in which jobs reach the machine shop",
+   "D": "Find the best quantity of materials to order at one time"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Line balancing assigns all tasks to workstations so that no station exceeds the cycle time and the idle time across stations is minimised."
+ },
+ {
+  "id": "BUA310-070",
+  "topic": "7. Line Balancing",
+  "question": "The smallest grouping of work that can be assigned to a workstation is called a:",
+  "options": {
+   "A": "Balance delay",
+   "B": "Project",
+   "C": "Task",
+   "D": "Cycle"
+  },
+  "answer": "C",
+  "source": "Idea from old BUS 314 past question (answer verified)",
+  "status": "ok",
+  "explanation": "A task is the smallest unit into which the total job content can be divided and assigned to a workstation."
+ },
+ {
+  "id": "BUA310-071",
+  "topic": "7. Line Balancing",
+  "question": "The order in which tasks must be performed in the assembly process is specified by the:",
+  "options": {
+   "A": "Balance delay ratio",
+   "B": "Job sequencing rule",
+   "C": "Precedence relationship",
+   "D": "Workstation cycle time"
+  },
+  "answer": "C",
+  "source": "Idea from old BUS 314 past question (answer verified)",
+  "status": "ok",
+  "explanation": "The precedence relationship specifies which tasks must be completed before others can begin; it is shown on a precedence diagram."
+ },
+ {
+  "id": "BUA310-072",
+  "topic": "7. Line Balancing",
+  "question": "A line must produce 400 units in an 8-hour day. The cycle time is:",
+  "options": {
+   "A": "0.83 minutes",
+   "B": "1.2 minutes",
+   "C": "2.0 minutes",
+   "D": "50 minutes"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cycle time = available time ÷ required output = (8 × 60) ÷ 400 = 480 ÷ 400 = 1.2 minutes."
+ },
+ {
+  "id": "BUA310-073",
+  "topic": "7. Line Balancing",
+  "question": "Total task time is 3.8 minutes and the cycle time is 1.2 minutes. The minimum number of workstations is:",
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "3.17",
+   "D": "5"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Minimum stations = Σt ÷ C = 3.8 ÷ 1.2 = 3.17, which must be rounded up to 4, because a fraction of a station is not possible."
+ },
+ {
+  "id": "BUA310-074",
+  "topic": "7. Line Balancing",
+  "question": "A line has 4 workstations, a cycle time of 1.2 minutes and total task time of 3.8 minutes. The idle time per cycle is:",
+  "options": {
+   "A": "0.8 minute",
+   "B": "0.4 minute",
+   "C": "1.0 minute",
+   "D": "1.2 minutes"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Idle time = NC − Σt = 4 × 1.2 − 3.8 = 4.8 − 3.8 = 1.0 minute per cycle."
+ },
+ {
+  "id": "BUA310-075",
+  "topic": "7. Line Balancing",
+  "question": "For the same line (N = 4, C = 1.2 minutes, Σt = 3.8 minutes), the balance delay is about:",
+  "options": {
+   "A": "79.17%",
+   "B": "31.58%",
+   "C": "26.32%",
+   "D": "20.83%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Balance delay = (NC − Σt) ÷ NC = 1.0 ÷ 4.8 = 20.83%. Efficiency is 79.17%; balance delay = 100% − efficiency."
+ },
+ {
+  "id": "BUA310-076",
+  "topic": "7. Line Balancing",
+  "question": "A balance delay of 15% means that:",
+  "options": {
+   "A": "15% of the total available time on the line is idle",
+   "B": "15% of the tasks cannot be assigned to any station",
+   "C": "Each station works for only 15% of the cycle",
+   "D": "The line produces 15% more output than required"
+  },
+  "answer": "A",
+  "source": "Idea from old BUS 314 past question (answer verified)",
+  "status": "ok",
+  "explanation": "Balance delay is the proportion of idle time in the total available time; 15% idle means the line is 85% efficient. The closer the balance delay is to zero, the better the balance."
+ },
+ {
+  "id": "BUA310-077",
+  "topic": "7. Line Balancing",
+  "question": "The cycle time for an 8-hour working day is 1.2 minutes. The daily output of the line is:",
+  "options": {
+   "A": "400 units",
+   "B": "100 units",
+   "C": "200 units",
+   "D": "300 units"
+  },
+  "answer": "A",
+  "source": "Idea from old BUS 314 past question (answer verified)",
+  "status": "ok",
+  "explanation": "Output = available time ÷ cycle time = 480 ÷ 1.2 = 400 units a day."
+ },
+ {
+  "id": "BUA310-078",
+  "topic": "7. Line Balancing",
+  "question": "Seven tasks total 5.4 minutes. The line must make 240 units in an 8-hour day, and the tasks are assigned to 3 workstations, each carrying 1.8 minutes of work. The efficiency of the line is:",
+  "options": {
+   "A": "75%",
+   "B": "100%",
+   "C": "60%",
+   "D": "90%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "90%. C = 480 ÷ 240 = 2.0 minutes, so efficiency = Σt ÷ (N × C) = 5.4 ÷ (3 × 2.0) = 90%, and balance delay is 10%."
+ },
+ {
+  "id": "BUA310-079",
+  "topic": "7. Line Balancing",
+  "question": "Who developed the Ranked Positional Weight Technique for line balancing?",
+  "options": {
+   "A": "Held and co-researchers",
+   "B": "Helgeson and Birnie",
+   "C": "Kilbridge and Wester",
+   "D": "Salveson"
+  },
+  "answer": "B",
+  "source": "Idea from old BUS 314 past question (answer verified)",
+  "status": "ok",
+  "explanation": "Helgeson and Birnie (1961) developed the Ranked Positional Weight Technique, a heuristic. Salveson used linear programming, Held and co-researchers used dynamic programming, and Kilbridge and Wester used a column method."
+ },
+ {
+  "id": "BUA310-080",
+  "topic": "7. Line Balancing",
+  "question": "Compared with exact (optimisation) methods, heuristic line-balancing methods are:",
+  "options": {
+   "A": "Unable to give any feasible solution at all",
+   "B": "Objective and always guaranteed to be optimal",
+   "C": "Based only on linear programming formulas",
+   "D": "Subjective and not guaranteed to be optimal"
+  },
+  "answer": "D",
+  "source": "Idea from old BUS 314 past question (answer verified)",
+  "status": "ok",
+  "explanation": "Heuristic methods use rules of thumb and intuition; they give feasible but not necessarily optimal solutions and are subjective. Exact methods are mathematical, objective and usually optimal."
+ },
+ {
+  "id": "BUA310-081",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "A functional organisation whose work centres are arranged by type of equipment or operation, with jobs flowing in batches, is a:",
+  "options": {
+   "A": "Continuous plant",
+   "B": "Fixed-position site",
+   "C": "Flow shop",
+   "D": "Job shop"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A job shop arranges work centres by type of equipment or operation (forging, drilling, assembly); products move in batches for individual orders. In a flow shop, all jobs follow the same sequence."
+ },
+ {
+  "id": "BUA310-082",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "When there are more machines than workers in a shop, the system is described as:",
+  "options": {
+   "A": "Machine-limited",
+   "B": "Labour-limited",
+   "C": "Capacity-balanced",
+   "D": "Flow-limited"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A labour-limited system has more machines than workers; a machine-limited system has more workers than machines, or equal numbers."
+ },
+ {
+  "id": "BUA310-083",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "When jobs are dispatched as they arrive and the schedule is updated continually, the arrival pattern is:",
+  "options": {
+   "A": "Static",
+   "B": "Batch",
+   "C": "Dynamic",
+   "D": "Random routed"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Dynamic arrival means jobs arrive over a time interval and are dispatched as they come, with the schedule updated. Static arrival means jobs are scheduled together as a batch, e.g. once a week."
+ },
+ {
+  "id": "BUA310-084",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "Jobs A, B, C and D take 7, 5, 8 and 9 days and arrived in that order. The mean flow time under the SPT rule is:",
+  "options": {
+   "A": "16.5 days",
+   "B": "7.25 days",
+   "C": "17.0 days",
+   "D": "29.0 days"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "SPT sequence B, A, C, D gives flow times 5, 12, 20, 29; total 66; mean = 66 ÷ 4 = 16.5 days. FCFS gives 68 ÷ 4 = 17 days."
+ },
+ {
+  "id": "BUA310-085",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "Jobs (processing time, due date in days): A (6, 10), B (2, 5), C (8, 20), D (3, 8), E (5, 15), arriving in the order A to E. Under FCFS, the mean flow time is:",
+  "options": {
+   "A": "24.0 days",
+   "B": "14.6 days",
+   "C": "11.4 days",
+   "D": "11.6 days"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "FCFS flow times are 6, 8, 16, 19, 24; total 73; mean = 73 ÷ 5 = 14.6 days. SPT gives 11.4 and EDD 11.6."
+ },
+ {
+  "id": "BUA310-086",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "Jobs (processing time, due date in days): A (6, 10), B (2, 5), C (8, 20), D (3, 8), E (5, 15), arriving in the order A to E. The SPT sequence is:",
+  "options": {
+   "A": "B, D, E, A, C",
+   "B": "B, D, A, E, C",
+   "C": "A, B, C, D, E",
+   "D": "C, A, E, D, B"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "SPT puts the shortest processing time first: B (2), D (3), E (5), A (6), C (8). Its mean flow time is 11.4 days, the lowest of the rules."
+ },
+ {
+  "id": "BUA310-087",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "Jobs (processing time, due date in days): A (6, 10), B (2, 5), C (8, 20), D (3, 8), E (5, 15), arriving in the order A to E. Under the EDD rule, the mean lateness is:",
+  "options": {
+   "A": "4.6 days",
+   "B": "1.2 days",
+   "C": "2.0 days",
+   "D": "0.4 days"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "1.2 days. EDD sequence B, D, A, E, C gives flow times 2, 5, 11, 16, 24; lateness A 11 − 10 = 1, E 16 − 15 = 1, C 24 − 20 = 4; total 6; mean = 6 ÷ 5 = 1.2 days."
+ },
+ {
+  "id": "BUA310-088",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "Today is day 10. Job X is due on day 16 with 4 days of work left; Y is due on day 13 with 6 days left; Z is due on day 20 with 10 days left. Using the critical ratio rule, the sequence is:",
+  "options": {
+   "A": "Y, X, Z",
+   "B": "Z, Y, X",
+   "C": "Y, Z, X",
+   "D": "X, Z, Y"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Y, Z, X. CR = (due date − today) ÷ work remaining: X = 6 ÷ 4 = 1.5; Y = 3 ÷ 6 = 0.5; Z = 10 ÷ 10 = 1.0; smallest CR first."
+ },
+ {
+  "id": "BUA310-089",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "A job is due in 9 days and has 5 days of processing and 2 operations remaining. Its slack time remaining per operation (STR/OP) is:",
+  "options": {
+   "A": "2 days",
+   "B": "4 days",
+   "C": "7 days",
+   "D": "2.5 days"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "2 days. STR = time remaining before due date − processing time remaining = 9 − 5 = 4 days, and STR/OP = 4 ÷ 2 = 2 days."
+ },
+ {
+  "id": "BUA310-090",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "Four jobs go through machine 1 then machine 2, with times (M1, M2): A (5, 4), B (6, 8), C (7, 9), D (8, 5). The sequence given by Johnson's rule is:",
+  "options": {
+   "A": "A, B, C, D",
+   "B": "B, C, D, A",
+   "C": "A, D, C, B",
+   "D": "C, B, D, A"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "B, C, D, A. The shortest time is 4 (A on machine 2), so A goes last; next is 5 (D on machine 2), so D goes second to last; next is 6 (B on machine 1), so B goes first; C takes the remaining place."
+ },
+ {
+  "id": "BUA310-091",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "Four jobs go through machine 1 then machine 2, with times (M1, M2): A (5, 4), B (6, 8), C (7, 9), D (8, 5). The total completion time (makespan) for the Johnson sequence is:",
+  "options": {
+   "A": "53 hours",
+   "B": "26 hours",
+   "C": "33 hours",
+   "D": "32 hours"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "32 hours. Machine 1 finishes B, C, D, A at 6, 13, 21, 26; machine 2 finishes them at 14, 23, 28 and 32. The order A, B, C, D would take 33."
+ },
+ {
+  "id": "BUA310-092",
+  "topic": "8. Job Sequencing and Scheduling",
+  "question": "In Johnson's rule, if the shortest remaining time belongs to machine 2, the job is scheduled:",
+  "options": {
+   "A": "As early as possible in the sequence",
+   "B": "On machine 2 before machine 1",
+   "C": "As late as possible in the sequence",
+   "D": "Immediately after the longest job"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "As late as possible in the sequence. A shortest time on machine 2 sends the job to the back (so machine 2 is not left waiting at the end); a shortest time on machine 1 sends it to the front."
+ },
+ {
+  "id": "BUA310-093",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "A fictitious activity that consumes no time but is used to keep the logic of a network correct is a:",
+  "options": {
+   "A": "Critical activity",
+   "B": "Merge event",
+   "C": "Burst event",
+   "D": "Dummy activity"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A dummy activity consumes no time or resources; it preserves the logic and unique identification of activities and is drawn as a broken line."
+ },
+ {
+  "id": "BUA310-094",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "A node where two or more activities are jointly completed is called a:",
+  "options": {
+   "A": "Merge event",
+   "B": "Critical path",
+   "C": "Dummy activity",
+   "D": "Burst event"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A merge event marks the point where two or more activities end together; a burst event marks the point where two or more activities begin."
+ },
+ {
+  "id": "BUA310-095",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "Activities (predecessor, weeks): A (–, 4), B (–, 6), C (A, 3), D (A, 5), E (B and C, 4), F (D, 3), G (E and F, 2). The project completion time is:",
+  "options": {
+   "A": "12 weeks",
+   "B": "14 weeks",
+   "C": "27 weeks",
+   "D": "13 weeks"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "14 weeks. Forward pass: ES of E = max(6, 7) = 7, EF = 11; ES of F = 9, EF = 12; ES of G = max(11, 12) = 12, EF = 14. 27 weeks is the sum of all durations."
+ },
+ {
+  "id": "BUA310-096",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "Activities (predecessor, weeks): A (–, 4), B (–, 6), C (A, 3), D (A, 5), E (B and C, 4), F (D, 3), G (E and F, 2). The critical path is:",
+  "options": {
+   "A": "B–E–G",
+   "B": "A–C–E–G",
+   "C": "A–B–E–G",
+   "D": "A–D–F–G"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Path lengths: A–D–F–G = 4 + 5 + 3 + 2 = 14; A–C–E–G = 13; B–E–G = 12. The critical path is the longest, A–D–F–G, whose activities all have zero total float."
+ },
+ {
+  "id": "BUA310-097",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "Activities (predecessor, weeks): A (–, 4), B (–, 6), C (A, 3), D (A, 5), E (B and C, 4), F (D, 3), G (E and F, 2). The total float of activity B is:",
+  "options": {
+   "A": "6 weeks",
+   "B": "2 weeks",
+   "C": "0 weeks",
+   "D": "1 week"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "2 weeks. B: ES = 0, LF = LS of E = 8, so LS = 8 − 6 = 2 and total float = LS − ES = 2. Its free float is only 1 week (ES of E 7 − EF of B 6)."
+ },
+ {
+  "id": "BUA310-098",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "Free float is the amount of time an activity can be delayed without delaying:",
+  "options": {
+   "A": "The completion of the whole project in any case",
+   "B": "The latest finish of the activity before it",
+   "C": "The earliest start of the activity that follows it",
+   "D": "Any of the critical activities on the path"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Free float = ES of the following activity − EF of the activity; it can be used without affecting the early start of the next activity. Total float is the delay possible without delaying the project."
+ },
+ {
+  "id": "BUA310-099",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "CPM differs from PERT mainly because CPM:",
+  "options": {
+   "A": "Uses three time estimates for each activity",
+   "B": "Was developed for the Polaris submarine project",
+   "C": "Uses one known time estimate for each activity",
+   "D": "Cannot identify the critical path of a project"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "CPM (Kelley and Walker, 1957) is deterministic, with one known time for each activity. PERT (1958, Polaris project) is probabilistic and uses optimistic, most likely and pessimistic times."
+ },
+ {
+  "id": "BUA310-100",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "An activity has an optimistic time of 3 weeks, a most likely time of 6 weeks and a pessimistic time of 15 weeks. Its PERT expected time is:",
+  "options": {
+   "A": "6 weeks",
+   "B": "9 weeks",
+   "C": "8 weeks",
+   "D": "7 weeks"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "tₑ = (a + 4m + b) ÷ 6 = (3 + 24 + 15) ÷ 6 = 42 ÷ 6 = 7 weeks. The simple average (3 + 6 + 15) ÷ 3 gives 8, which is not the PERT formula."
+ },
+ {
+  "id": "BUA310-101",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "For the same activity (a = 3, m = 6, b = 15), the variance of its time is:",
+  "options": {
+   "A": "4",
+   "B": "2",
+   "C": "16",
+   "D": "12"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "σ² = ((b − a) ÷ 6)² = (12 ÷ 6)² = 2² = 4. The standard deviation is 2, which is not the variance."
+ },
+ {
+  "id": "BUA310-102",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "A project's critical path has an expected length of 14 weeks and a variance of 4. The probability of completing it within 16 weeks is about:",
+  "options": {
+   "A": "0.6915",
+   "B": "0.1587",
+   "C": "0.8413",
+   "D": "0.9772"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "About 0.8413. σ = √4 = 2; Z = (16 − 14) ÷ 2 = 1.0, and the normal table gives 0.8413. 0.1587 is the probability of taking longer than 16 weeks."
+ },
+ {
+  "id": "BUA310-103",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "For the same project (expected time 14 weeks, σ = 2 weeks), the probability of finishing within 13 weeks is about:",
+  "options": {
+   "A": "0.3085",
+   "B": "0.6915",
+   "C": "0.5000",
+   "D": "0.8413"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Z = (13 − 14) ÷ 2 = −0.5, which gives 0.3085 from the normal table. The target is earlier than the expected time, so the probability is below 0.5."
+ },
+ {
+  "id": "BUA310-104",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "question": "A project structure in which team members report to both a project manager and a functional manager is the:",
+  "options": {
+   "A": "Matrix project",
+   "B": "Functional project",
+   "C": "Fixed-position project",
+   "D": "Pure project"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In a matrix project, the project manager decides what is done and when, while functional managers control which people and technologies are used, so members have two bosses."
+ }
+]

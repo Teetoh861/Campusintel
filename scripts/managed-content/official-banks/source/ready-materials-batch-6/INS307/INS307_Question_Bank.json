@@ -1,0 +1,2162 @@
+[
+ {
+  "id": "INS307-001",
+  "topic": "1. History and Development of Motor Insurance",
+  "question": "The main reason governments made third-party motor insurance compulsory was to:",
+  "options": {
+   "A": "Raise tax revenue from vehicle owners each year",
+   "B": "Reduce the number of vehicles on public roads",
+   "C": "Protect the vehicle owner's own car against damage",
+   "D": "Ensure that road accident victims are compensated"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Compulsion puts an insurer behind every driver, so a victim injured by a careless but penniless driver is still paid. Own damage cover protects the motorist's own car and is left voluntary."
+ },
+ {
+  "id": "INS307-002",
+  "topic": "1. History and Development of Motor Insurance",
+  "question": "Early motor insurance policies were developed mainly from which existing covers?",
+  "options": {
+   "A": "Fidelity guarantee, trade credit and contract bond covers sold to merchants",
+   "B": "Marine cargo, aviation hull and life assurance covers",
+   "C": "Horse-drawn carriage, personal accident and public liability covers",
+   "D": "Crop, livestock and fire covers for farms"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Insurers built the first motor policies from covers they already knew: carriage insurance, personal accident cover for the driver and public liability cover for injury to others."
+ },
+ {
+  "id": "INS307-003",
+  "topic": "1. History and Development of Motor Insurance",
+  "question": "In the UK, third-party insurance against death and bodily injury first became compulsory under the:",
+  "options": {
+   "A": "Road Traffic Act 1991",
+   "B": "Road Traffic Act 1988",
+   "C": "Road Traffic Act 1930",
+   "D": "Road Traffic Act 1972"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Road Traffic Act 1930 introduced compulsory third-party insurance for death and bodily injury in Great Britain. The 1972 and 1988 Acts were later consolidating Acts, and the 1991 Act amended the 1988 Act."
+ },
+ {
+  "id": "INS307-004",
+  "topic": "1. History and Development of Motor Insurance",
+  "question": "Nigeria's Motor Vehicles (Third Party Insurance) Ordinance No. 53 of 1945 came into force on:",
+  "options": {
+   "A": "1 January 2003",
+   "B": "1 January 1945",
+   "C": "1 October 1960",
+   "D": "1 April 1950"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The 1945 Ordinance (later Cap. M22 LFN 2004) came into force on 1 April 1950. From then, third-party insurance against death or bodily injury was compulsory in Nigeria."
+ },
+ {
+  "id": "INS307-005",
+  "topic": "1. History and Development of Motor Insurance",
+  "question": "Under Nigeria's 1945 motor insurance law, the compulsory cover was for:",
+  "options": {
+   "A": "Damage to third-party property only, up to ₦1,000,000",
+   "B": "Death of or bodily injury to third parties, with no money limit",
+   "C": "Damage to the insured's own vehicle by fire and theft",
+   "D": "Medical bills of the insured driver and members of his own family only"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The 1945 Act required cover for death of or bodily injury to any person caused by the use of the vehicle, without a money limit. It did not require property damage cover; that came with the Insurance Act 2003."
+ },
+ {
+  "id": "INS307-006",
+  "topic": "1. History and Development of Motor Insurance",
+  "question": "Compulsory third-party property damage cover was first introduced in Nigeria by the:",
+  "options": {
+   "A": "FRSC Act 2007, with a minimum of ₦500,000",
+   "B": "NIIRA 2025, with a minimum of ₦5,000,000",
+   "C": "The 1945 Ordinance, with a minimum of ₦100,000 per vehicle",
+   "D": "Insurance Act 2003, with a minimum of ₦1,000,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 68 of the Insurance Act 2003 made third-party property damage cover compulsory, with a minimum of ₦1,000,000. NIIRA 2025 now requires property damage cover up to ₦3,000,000 (s.87)."
+ },
+ {
+  "id": "INS307-007",
+  "topic": "1. History and Development of Motor Insurance",
+  "question": "Which statement about NIIRA 2025 and the older motor insurance laws is correct?",
+  "options": {
+   "A": "It left both older Acts in force alongside its own provisions",
+   "B": "It kept the Insurance Act 2003 and repealed only the motor third-party law",
+   "C": "It repealed both the Insurance Act 2003 and the Motor Vehicles (Third Party Insurance) Act",
+   "D": "It repealed the Insurance Act 2003 but kept the Motor Vehicles (Third Party Insurance) Act"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 229 of NIIRA 2025 repealed the Insurance Act 2003 (Cap. I17) and the Motor Vehicles (Third Party Insurance) Act (Cap. M22), among others. Compulsory motor insurance is now in Part X of NIIRA."
+ },
+ {
+  "id": "INS307-008",
+  "topic": "1. History and Development of Motor Insurance",
+  "question": "The UK Motor Insurers' Bureau was set up in 1946 to deal mainly with:",
+  "options": {
+   "A": "Training and licensing of motor engineers and loss adjusters",
+   "B": "Disputes between insurers over premium rates",
+   "C": "Licensing of drivers and vehicle registration",
+   "D": "Victims of uninsured (and later untraced) drivers"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The MIB was formed by motor insurers under an agreement with the Government to compensate victims of uninsured drivers, and later untraced (hit-and-run) drivers, because compulsion alone left those victims unpaid."
+ },
+ {
+  "id": "INS307-009",
+  "topic": "1. History and Development of Motor Insurance",
+  "question": "Which of these did NOT drive the growth of motor insurance?",
+  "options": {
+   "A": "Lenders insisting that financed vehicles be insured",
+   "B": "Laws making third-party cover compulsory",
+   "C": "Mass production making vehicles cheaper and more common",
+   "D": "The abolition of negligence liability for road users"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Negligence liability was never abolished; on the contrary, drivers' personal liability in negligence created demand for cover. Mass production, vehicle finance and compulsion all helped motor insurance grow."
+ },
+ {
+  "id": "INS307-010",
+  "topic": "1. History and Development of Motor Insurance",
+  "question": "Compulsory third-party motor insurance does NOT by itself help a victim where:",
+  "options": {
+   "A": "The claim is for injury rather than property damage",
+   "B": "The driver at fault is employed by a large company",
+   "C": "The careless driver holds a valid third-party policy",
+   "D": "The vehicle that caused the injury cannot be traced"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Compulsion helps only when the driver is insured and can be identified. A hit-and-run victim, or a victim of an uninsured driver, needs a separate scheme such as the MIB (UK) or the Road Accident Victims' Compensation Fund (Nigeria)."
+ },
+ {
+  "id": "INS307-011",
+  "topic": "1. History and Development of Motor Insurance",
+  "question": "Where are Nigeria's current rules on compulsory third-party motor insurance found?",
+  "options": {
+   "A": "The Motor Vehicles (Third Party Insurance) Act, Cap. M22",
+   "B": "Part VI of the Road Traffic Act 1988",
+   "C": "Part X of the Nigerian Insurance Industry Reform Act 2025",
+   "D": "Section 68 of the Insurance Act 2003"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Part X of NIIRA 2025 (ss.84 to 102) now governs compulsory motor insurance. The Insurance Act 2003 and Cap. M22 were repealed in 2025, and the Road Traffic Act 1988 is a UK Act."
+ },
+ {
+  "id": "INS307-012",
+  "topic": "2. The Motor Insurance Market and Classes of Motor Insurance",
+  "question": "Under NIIRA 2025, motor insurance is written as which category of insurance business?",
+  "options": {
+   "A": "Non-life business",
+   "B": "Reinsurance business only",
+   "C": "Social insurance business",
+   "D": "Life business"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NIIRA 2025 divides insurance business into life and non-life. Motor insurance is non-life (general) business written by non-life insurers."
+ },
+ {
+  "id": "INS307-013",
+  "topic": "2. The Motor Insurance Market and Classes of Motor Insurance",
+  "question": "In the motor insurance market, an insurance broker acts as the agent of the:",
+  "options": {
+   "A": "Federal Road Safety Corps",
+   "B": "National Insurance Commission",
+   "C": "Insured (the client)",
+   "D": "Insurer"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A broker acts for the client (the insured) in arranging cover. An insurance agent acts for the insurer."
+ },
+ {
+  "id": "INS307-014",
+  "topic": "2. The Motor Insurance Market and Classes of Motor Insurance",
+  "question": "A bakery's van used only to deliver the bakery's own bread falls into which commercial vehicle sub-class?",
+  "options": {
+   "A": "Special types",
+   "B": "General cartage (hire or reward)",
+   "C": "Own goods",
+   "D": "Passengers for hire or reward"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An own goods vehicle carries the insured's own goods in connection with his business. Carrying other people's goods for payment would be general cartage."
+ },
+ {
+  "id": "INS307-015",
+  "topic": "2. The Motor Insurance Market and Classes of Motor Insurance",
+  "question": "Which of the following is a 'special type' vehicle in motor insurance?",
+  "options": {
+   "A": "A luxury saloon car worth ₦80,000,000",
+   "B": "A danfo bus carrying fare-paying passengers",
+   "C": "A staff bus carrying employees",
+   "D": "A forklift truck used in a warehouse"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Special types are vehicles of special construction, such as tractors, cranes, forklifts and road rollers. A luxury car is still a private car; staff buses and danfo buses are passenger-carrying vehicles."
+ },
+ {
+  "id": "INS307-016",
+  "topic": "2. The Motor Insurance Market and Classes of Motor Insurance",
+  "question": "Goods carried on a commercial vehicle that are destroyed in a crash are normally covered by:",
+  "options": {
+   "A": "The own damage section of the motor policy",
+   "B": "The ECOWAS Brown Card",
+   "C": "A separate goods in transit policy",
+   "D": "The third-party section of the motor policy"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A motor policy covers the vehicle and liability from its use, not the goods carried. Goods need goods in transit insurance."
+ },
+ {
+  "id": "INS307-017",
+  "topic": "2. The Motor Insurance Market and Classes of Motor Insurance",
+  "question": "Which feature is typical of a motor fleet policy?",
+  "options": {
+   "A": "A separate renewal date for every vehicle",
+   "B": "A separate NCD earned by each vehicle",
+   "C": "Cover limited to one named driver for each vehicle on the list",
+   "D": "Premium based on the fleet's own claims experience"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Fleet policies insure many vehicles under one policy, often with any authorised driver and one renewal date, and are rated on the fleet's own claims experience rather than individual NCD."
+ },
+ {
+  "id": "INS307-018",
+  "topic": "2. The Motor Insurance Market and Classes of Motor Insurance",
+  "question": "Under NAICOM's rates effective 1 January 2023, the minimum third-party premium for a private car is:",
+  "options": {
+   "A": "₦15,000",
+   "B": "₦5,000",
+   "C": "₦100,000",
+   "D": "₦20,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NAICOM raised the private car third-party premium from ₦5,000 to ₦15,000 with effect from 1 January 2023. ₦20,000 applies to own goods vehicles, staff buses and special types; ₦100,000 to trucks and general cartage."
+ },
+ {
+  "id": "INS307-019",
+  "topic": "2. The Motor Insurance Market and Classes of Motor Insurance",
+  "question": "Under NAICOM's rates effective 1 January 2023, the third-party property damage limit for a private car is:",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦3,000,000",
+   "C": "₦5,000,000",
+   "D": "₦1,000,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The private car TPPD limit rose from ₦1,000,000 to ₦3,000,000. Own goods and commercial trucks have ₦5,000,000, tricycles ₦2,000,000 and motorcycles ₦1,000,000."
+ },
+ {
+  "id": "INS307-020",
+  "topic": "2. The Motor Insurance Market and Classes of Motor Insurance",
+  "question": "A car is insured comprehensive for a sum insured of ₦8,000,000. Under the NAICOM rule, the premium after all discounts must not be less than:",
+  "options": {
+   "A": "₦400,000",
+   "B": "₦800,000",
+   "C": "₦40,000",
+   "D": "₦15,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NAICOM's circular says a comprehensive premium must not be less than 5% of the sum insured after all rebates and discounts: 5% × ₦8,000,000 = ₦400,000."
+ },
+ {
+  "id": "INS307-021",
+  "topic": "2. The Motor Insurance Market and Classes of Motor Insurance",
+  "question": "A private car owner starts carrying fare-paying passengers through a ride-hailing app. This use is:",
+  "options": {
+   "A": "Commuting, which a private car policy covers",
+   "B": "Class 1 business use, which every private car policy covers",
+   "C": "Social, domestic and pleasure use",
+   "D": "Hire or reward, which a private car policy excludes"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Carrying passengers for payment is hire or reward. Private car policies exclude it, so the owner needs a commercial (hire) policy."
+ },
+ {
+  "id": "INS307-022",
+  "topic": "2. The Motor Insurance Market and Classes of Motor Insurance",
+  "question": "Which of these is a special feature of the motorcycle risk compared with private cars?",
+  "options": {
+   "A": "Riders are exposed, so injuries are more severe",
+   "B": "Motorcycles are never used commercially in Nigeria",
+   "C": "Motorcycles cannot be stolen easily",
+   "D": "Pillion passengers are never carried"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Motorcycle riders have no body shell around them, so injuries tend to be severe. Theft risk is high, many motorcycles and tricycles are used commercially (okada, keke), and pillion passengers must be considered."
+ },
+ {
+  "id": "INS307-023",
+  "topic": "3. The Motor Insurers' Bureau, the UK Information Centre and the Motor Insurance Database",
+  "question": "The UK Motor Insurers' Bureau is funded mainly by:",
+  "options": {
+   "A": "A compulsory levy on insurers writing motor insurance",
+   "B": "Fines paid into court by convicted uninsured drivers each year",
+   "C": "Fees charged to accident victims who claim",
+   "D": "Annual grants from the UK Treasury"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Every insurer writing compulsory motor insurance in the UK must be an MIB member and pay a levy. The cost is passed on to honest motorists through premiums."
+ },
+ {
+  "id": "INS307-024",
+  "topic": "3. The Motor Insurers' Bureau, the UK Information Centre and the Motor Insurance Database",
+  "question": "A pedestrian in England is injured by a hit-and-run driver who is never found. Her claim is made under the:",
+  "options": {
+   "A": "Untraced Drivers' Agreement, directly to the MIB",
+   "B": "Knock-for-knock agreement between insurers",
+   "C": "Green Card system, through a foreign bureau",
+   "D": "Uninsured Drivers' Agreement, after judgment against the driver"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Where the driver cannot be identified, the victim applies directly to the MIB under the Untraced Drivers' Agreement, and the MIB investigates and makes an award."
+ },
+ {
+  "id": "INS307-025",
+  "topic": "3. The Motor Insurers' Bureau, the UK Information Centre and the Motor Insurance Database",
+  "question": "Under the Uninsured Drivers' Agreement, the MIB's usual role is to:",
+  "options": {
+   "A": "Pay for damage to the uninsured driver's own vehicle",
+   "B": "Sell third-party insurance directly to drivers refused by other insurers",
+   "C": "Prosecute uninsured drivers in the criminal courts",
+   "D": "Satisfy a judgment the victim obtains against the uninsured driver"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The victim claims against the known but uninsured driver. If the judgment is unpaid, the MIB satisfies it, subject to the agreement's conditions."
+ },
+ {
+  "id": "INS307-026",
+  "topic": "3. The Motor Insurers' Bureau, the UK Information Centre and the Motor Insurance Database",
+  "question": "The UK Information Centre was set up to implement the:",
+  "options": {
+   "A": "ECOWAS Brown Card Protocol of 1982",
+   "B": "Fourth EU Motor Insurance Directive (2000/26/EC)",
+   "C": "Road Traffic Act 1930",
+   "D": "First EU Motor Insurance Directive (72/166/EEC)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Fourth Directive required each member state to have an information centre. The UK implemented it by regulations in 2003, and the MIB acts as the UK Information Centre."
+ },
+ {
+  "id": "INS307-027",
+  "topic": "3. The Motor Insurers' Bureau, the UK Information Centre and the Motor Insurance Database",
+  "question": "The main function of the UK Information Centre is to:",
+  "options": {
+   "A": "Issue driving licences to foreign motorists",
+   "B": "Fix minimum motor premiums for UK insurers",
+   "C": "Help accident victims identify the other vehicle's insurer",
+   "D": "Pay compensation directly to all victims of untraced drivers"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Information Centre gives information: the other vehicle's insurer, policy number and claims representative, and exchanges data with other states' centres. Paying compensation is a separate function."
+ },
+ {
+  "id": "INS307-028",
+  "topic": "3. The Motor Insurers' Bureau, the UK Information Centre and the Motor Insurance Database",
+  "question": "The UK Motor Insurance Database (MID) is best described as:",
+  "options": {
+   "A": "A database of vehicle prices used for valuations",
+   "B": "A list of convicted drivers kept by the courts",
+   "C": "A central record of all insured vehicles in the UK, run by the MIB",
+   "D": "A register of brokers and agents authorised to sell motor cover in the UK"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The MID is a central record of insured vehicles, supplied by insurers and run by the MIB. Police use it on the roadside, and it supports the s.144A keeper offence."
+ },
+ {
+  "id": "INS307-029",
+  "topic": "3. The Motor Insurers' Bureau, the UK Information Centre and the Motor Insurance Database",
+  "question": "Nigeria's Road Accident Victims' Compensation Fund under NIIRA 2025 is financed by insurers paying:",
+  "options": {
+   "A": "A flat ₦15,000 for each policy issued",
+   "B": "0.5% of the total claims they pay on all classes of business",
+   "C": "0.5% of their underwriting profit on motor business",
+   "D": "5% of their gross motor premium income"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 99 of NIIRA 2025 requires insurers to pay 0.5% of the underwriting profit on motor insurance business into the Fund."
+ },
+ {
+  "id": "INS307-030",
+  "topic": "3. The Motor Insurers' Bureau, the UK Information Centre and the Motor Insurance Database",
+  "question": "A non-life insurer makes an underwriting profit of ₦640,000,000 on motor business. Its contribution to the Road Accident Victims' Compensation Fund is:",
+  "options": {
+   "A": "₦3,200,000",
+   "B": "₦6,400,000",
+   "C": "₦32,000,000",
+   "D": "₦320,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The contribution is 0.5% of motor underwriting profit: 0.005 × ₦640,000,000 = ₦3,200,000."
+ },
+ {
+  "id": "INS307-031",
+  "topic": "3. The Motor Insurers' Bureau, the UK Information Centre and the Motor Insurance Database",
+  "question": "Under s.100 of NIIRA 2025, the largest share (65%) of the Road Accident Victims' Compensation Fund is used to:",
+  "options": {
+   "A": "Pay the administrative costs of NAICOM",
+   "B": "Reduce the premiums of drivers who have made no claims in five years",
+   "C": "Compensate victims of uninsured or unidentified vehicles",
+   "D": "Buy patrol vehicles for the FRSC"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 100 puts 65% into a separate fund for compensating death or injury caused by uninsured or unidentified vehicles or drivers. Smaller shares buy equipment for the FRSC, Police and traffic agencies, and a small share covers administration."
+ },
+ {
+  "id": "INS307-032",
+  "topic": "3. The Motor Insurers' Bureau, the UK Information Centre and the Motor Insurance Database",
+  "question": "The Nigerian Insurance Industry Database (NIID) was initiated and is owned by the:",
+  "options": {
+   "A": "Federal Road Safety Corps",
+   "B": "Nigeria Police Force",
+   "C": "Nigerian Insurers Association",
+   "D": "Central Bank of Nigeria"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The NIID is a central database of compulsory insurances, initiated and owned by the Nigerian Insurers Association (NIA), working with NAICOM. Insurers upload the policies they issue."
+ },
+ {
+  "id": "INS307-033",
+  "topic": "3. The Motor Insurers' Bureau, the UK Information Centre and the Motor Insurance Database",
+  "question": "A motorist wants to check whether his third-party certificate is genuine. He should:",
+  "options": {
+   "A": "Ask the vendor who sold it to confirm it",
+   "B": "Wait to see if the police stop him",
+   "C": "Check that it carries a NAICOM logo",
+   "D": "Verify it on the NIID, online or by USSD"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Motor certificates can be verified on the NIID at askniid.org or by dialling *565*11# with the vehicle registration number. A certificate not found on the NIID should be treated as fake."
+ },
+ {
+  "id": "INS307-034",
+  "topic": "4. Applying Insurance Principles to Private Car, Motorcycle, Commercial and Fleet Insurance",
+  "question": "A father insures the family car with himself as main driver, although his 20-year-old son drives it almost every day. This practice is known as:",
+  "options": {
+   "A": "Contribution",
+   "B": "Fronting",
+   "C": "Subrogation",
+   "D": "Knock-for-knock"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Fronting is naming an older, lower-risk person as main driver when a higher-risk person is really the main driver, to cut the premium. It is misrepresentation of a material fact."
+ },
+ {
+  "id": "INS307-035",
+  "topic": "4. Applying Insurance Principles to Private Car, Motorcycle, Commercial and Fleet Insurance",
+  "question": "Which of these is a material fact a motor proposer must disclose?",
+  "options": {
+   "A": "The radio station the driver prefers",
+   "B": "The colour of the seat covers",
+   "C": "The name of the car's previous owner's bank",
+   "D": "A conviction for dangerous driving two years ago"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Motoring convictions affect the likelihood of claims and so would influence a prudent underwriter. Seat covers, a previous owner's bank and radio preferences are not material."
+ },
+ {
+  "id": "INS307-036",
+  "topic": "4. Applying Insurance Principles to Private Car, Motorcycle, Commercial and Fleet Insurance",
+  "question": "A car insured for ₦10,000,000 is a total loss. Its market value just before the accident was ₦8,500,000 and the excess is ₦100,000. The insurer pays:",
+  "options": {
+   "A": "₦8,500,000",
+   "B": "₦10,000,000",
+   "C": "₦9,900,000",
+   "D": "₦8,400,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Indemnity pays the market value just before the loss, capped by the sum insured, less the excess: ₦8,500,000 − ₦100,000 = ₦8,400,000. The sum insured is only the maximum."
+ },
+ {
+  "id": "INS307-037",
+  "topic": "4. Applying Insurance Principles to Private Car, Motorcycle, Commercial and Fleet Insurance",
+  "question": "In the same claim (settlement ₦8,400,000 before salvage), the insured keeps the wreck, valued at ₦900,000. The insurer now pays:",
+  "options": {
+   "A": "₦7,500,000",
+   "B": "₦7,700,000",
+   "C": "₦9,300,000",
+   "D": "₦8,400,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "If the insured keeps the salvage, its value is deducted: ₦8,400,000 − ₦900,000 = ₦7,500,000."
+ },
+ {
+  "id": "INS307-038",
+  "topic": "4. Applying Insurance Principles to Private Car, Motorcycle, Commercial and Fleet Insurance",
+  "question": "Under a knock-for-knock agreement between insurers:",
+  "options": {
+   "A": "Each insurer pays its own policyholder's vehicle damage regardless of fault",
+   "B": "The insurer of the driver at fault pays for the damage to both vehicles in full",
+   "C": "The two insurers always share every claim equally",
+   "D": "The insured must sue the other driver before claiming"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A knock-for-knock agreement saves the cost of arguing fault: each insurer pays for its own insured's vehicle and does not pursue the other insurer. It binds only the insurers."
+ },
+ {
+  "id": "INS307-039",
+  "topic": "4. Applying Insurance Principles to Private Car, Motorcycle, Commercial and Fleet Insurance",
+  "question": "After paying a claim, the insurer recovers its outlay from the negligent driver who caused the accident. This is an application of:",
+  "options": {
+   "A": "Insurable interest",
+   "B": "Subrogation",
+   "C": "Proximate cause",
+   "D": "Contribution"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Subrogation lets the insurer, after paying, step into the insured's shoes and recover what it paid from the third party at fault. Contribution is sharing between insurers covering the same risk."
+ },
+ {
+  "id": "INS307-040",
+  "topic": "4. Applying Insurance Principles to Private Car, Motorcycle, Commercial and Fleet Insurance",
+  "question": "Which of these losses usually remains with the insured after his insurer pays a repair claim, so that he must claim it from the driver at fault himself?",
+  "options": {
+   "A": "The repair cost paid by his insurer",
+   "B": "His policy excess",
+   "C": "The insurer's share under knock-for-knock",
+   "D": "The insurer's own claim-handling costs"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "His policy excess usually stays with the insured, because subrogation lets the insurer recover only what it paid. Uninsured losses, such as the excess and loss of use, belong to the insured, who may claim them from the driver at fault."
+ },
+ {
+  "id": "INS307-041",
+  "topic": "4. Applying Insurance Principles to Private Car, Motorcycle, Commercial and Fleet Insurance",
+  "question": "A third-party claim of ₦1,800,000 is covered by Policy A (limit ₦3,000,000) and Policy B (limit ₦6,000,000). Sharing in proportion to limits, Policy A pays:",
+  "options": {
+   "A": "₦1,200,000",
+   "B": "₦1,800,000",
+   "C": "₦900,000",
+   "D": "₦600,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Contribution by limits: A pays 3/9 × ₦1,800,000 = ₦600,000; B pays 6/9 × ₦1,800,000 = ₦1,200,000. Together they pay the claim once."
+ },
+ {
+  "id": "INS307-042",
+  "topic": "4. Applying Insurance Principles to Private Car, Motorcycle, Commercial and Fleet Insurance",
+  "question": "A commercial bus carrying fare-paying passengers crashes and 3 passengers die. Under NIIRA s.84(5), with no higher sum prescribed, the total passenger compensation for the deaths is:",
+  "options": {
+   "A": "₦9,000,000",
+   "B": "₦6,000,000",
+   "C": "₦2,000,000",
+   "D": "₦750,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 84(5) fixes ₦2,000,000 for each death or total permanent disability of a fare-paying passenger (or a higher prescribed sum): 3 × ₦2,000,000 = ₦6,000,000."
+ },
+ {
+  "id": "INS307-043",
+  "topic": "4. Applying Insurance Principles to Private Car, Motorcycle, Commercial and Fleet Insurance",
+  "question": "Which person is LEAST likely to have an insurable interest in a particular car?",
+  "options": {
+   "A": "A neighbour who simply admires the car",
+   "B": "A bank holding the car as security for a loan",
+   "C": "The hirer using the car under hire purchase",
+   "D": "The finance company under a hire-purchase agreement"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Insurable interest needs a legal relationship by which a person benefits from the car's safety or suffers from its loss. Owners, HP companies, hirers and secured lenders have it; an admiring neighbour does not."
+ },
+ {
+  "id": "INS307-044",
+  "topic": "4. Applying Insurance Principles to Private Car, Motorcycle, Commercial and Fleet Insurance",
+  "question": "Repairs to an old car with brand-new parts leave it in better condition than before the accident. Asking the insured to pay towards this improvement applies the principle of:",
+  "options": {
+   "A": "Insurable interest",
+   "B": "Indemnity (betterment)",
+   "C": "Proximate cause",
+   "D": "Utmost good faith"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Indemnity aims to put the insured back where he was, not in a better position. A contribution for betterment removes the gain from new-for-old repairs."
+ },
+ {
+  "id": "INS307-045",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "Under NIIRA 2025 s.84(2), the penalty for using a motor vehicle without third-party insurance is:",
+  "options": {
+   "A": "A fine of at least ₦250,000, up to 12 months' imprisonment, or both",
+   "B": "A fine of ₦400, up to one year's imprisonment, or both, plus disqualification",
+   "C": "Seizure of the vehicle by NAICOM",
+   "D": "A fine of up to ₦25,000 only"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 84(2) provides a fine of not less than ₦250,000, imprisonment for up to 12 months, or both. ₦400 was the old 1945 Act penalty; ₦25,000 is the s.96 penalty for not producing a certificate."
+ },
+ {
+  "id": "INS307-046",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "Under NIIRA 2025, the third-party property damage cover a motor policy must provide is up to:",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦250,000",
+   "C": "₦2,000,000",
+   "D": "₦1,000,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 87(1) requires cover for damage to third-party property not exceeding ₦3,000,000, or a sum the Commission prescribes. ₦1,000,000 was the Insurance Act 2003 minimum."
+ },
+ {
+  "id": "INS307-047",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "Under NIIRA 2025 s.87, the medical expenses of a third-party accident victim must be covered up to:",
+  "options": {
+   "A": "₦1,000,000 for any treatment",
+   "B": "₦3,000,000 out-patient and in-patient combined",
+   "C": "₦250,000 out-patient and ₦100,000 in-patient",
+   "D": "₦100,000 out-patient and ₦250,000 in-patient"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 87(1) requires cover for third-party medical expenses up to ₦100,000 for out-patient and ₦250,000 for in-patient treatment, or sums the Commission prescribes."
+ },
+ {
+  "id": "INS307-048",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "Which vehicles are exempt from Part X of NIIRA 2025?",
+  "options": {
+   "A": "Military vehicles of the Armed Forces and reciprocal diplomatic vehicles",
+   "B": "Motorcycles and tricycles used for commercial transport",
+   "C": "Government vehicles of every kind, including those of state ministries and agencies",
+   "D": "Vehicles worth less than ₦2,000,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 86 exempts vehicles used for military purposes by the Armed Forces and foreign government vehicles of diplomatic missions under reciprocal arrangements. Motorcycles and tricycles are included in the definition of motor vehicle."
+ },
+ {
+  "id": "INS307-049",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "A policy says the insurer is not liable while the bus carries more than 14 passengers. A bus carrying 20 hits a pedestrian. Under NIIRA s.89:",
+  "options": {
+   "A": "The insurer must pay the pedestrian and may recover from the insured",
+   "B": "The policy is void and the Fund must pay",
+   "C": "The pedestrian must claim from the passengers instead",
+   "D": "The insurer may refuse the pedestrian's claim completely because of the breach"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The insurer must pay the pedestrian and may then recover from its insured. Section 89 makes restrictions based on matters such as the number of persons carried of no effect against third parties."
+ },
+ {
+  "id": "INS307-050",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "Under NIIRA s.96, when a law-enforcement officer asks, a driver must produce his certificate or cover note in:",
+  "options": {
+   "A": "Any form, provided it is stamped by NAICOM",
+   "B": "Print or electronic form",
+   "C": "Printed form only, signed by the insurer",
+   "D": "Electronic form only, through the NIID app"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 96 allows the certificate or cover note to be produced in print or electronic form. Failure to produce it is punishable by a fine of up to ₦25,000."
+ },
+ {
+  "id": "INS307-051",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "Under s.106 of NIIRA 2025, a police report is still required for a motor claim involving:",
+  "options": {
+   "A": "Small damage to a third party's gate",
+   "B": "Theft of the vehicle",
+   "C": "A minor dent to the insured's bumper",
+   "D": "A broken windscreen"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A police report is not needed where there is enough proof of loss, except where death or serious bodily injury is involved, and it is still required for vehicle theft claims."
+ },
+ {
+  "id": "INS307-052",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "Under NIIRA 2025, which person is in 'effective control' of a motor vehicle?",
+  "options": {
+   "A": "Any passenger travelling in the vehicle",
+   "B": "Only the insurer that issued the policy",
+   "C": "The owner, or a person directing its use on a highway or public place",
+   "D": "Only the person who is physically driving it at the time of the offence"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 84(3) says the owner, or anyone directing the vehicle's use on a highway or public place, is in effective control, so both the user and the owner can commit the offence."
+ },
+ {
+  "id": "INS307-053",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "In April 2026, the Federal High Court, Abuja, held that the Police and FRSC:",
+  "options": {
+   "A": "Have no power at all to check motorists' insurance",
+   "B": "May impose on-the-spot fines of up to ₦250,000",
+   "C": "Must issue third-party policies to uninsured motorists at their checkpoints",
+   "D": "May enforce third-party insurance but cannot themselves impose fines"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The court held that the Police and FRSC may enforce compulsory third-party insurance, but only a court can sanction an offender, so officers cannot impose fines themselves. Lawyers for the defendants said they were likely to appeal."
+ },
+ {
+  "id": "INS307-054",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "The FRSC (Establishment) Act 2007 lists, among traffic offences its officers may arrest and prosecute for:",
+  "options": {
+   "A": "Selling motor insurance policies without holding a NAICOM licence",
+   "B": "Failing to pay an insurance premium on time",
+   "C": "Refusing to buy comprehensive insurance",
+   "D": "Operating a vehicle with forged driving or insurance papers"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 10(4) of the FRSC Act 2007 includes operating a vehicle with forged driving or insurance papers among the offences FRSC officers may arrest and prosecute for."
+ },
+ {
+  "id": "INS307-055",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "Making a false statement to obtain a motor insurance certificate is punishable under NIIRA s.98(1) by:",
+  "options": {
+   "A": "A fine of up to ₦100,000, six months' imprisonment, or both",
+   "B": "A fine of at least ₦250,000 and 12 months' imprisonment in every case",
+   "C": "A warning letter from NAICOM only",
+   "D": "Automatic loss of the driving licence for five years"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 98(1) punishes a false or misleading statement to obtain a certificate with a fine of up to ₦100,000, six months' imprisonment, or both. Forgery under s.98(2) attracts up to ₦200,000 or one year."
+ },
+ {
+  "id": "INS307-056",
+  "topic": "5. Motor Insurance Legislation: the Road Traffic Acts and Nigerian Law",
+  "question": "The UK Road Traffic Act 1974 is relevant to motor insurance history because it:",
+  "options": {
+   "A": "Amended the Road Traffic Act 1972",
+   "B": "Repealed the Road Traffic Act 1988",
+   "C": "First made motor insurance compulsory in the UK",
+   "D": "Created the ECOWAS Brown Card scheme"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Road Traffic Act 1972 consolidated UK road traffic law (Part VI covered compulsory insurance) and was amended by the 1974 Act. Compulsion began in 1930, and both were later replaced by the 1988 Act."
+ },
+ {
+  "id": "INS307-057",
+  "topic": "6. Motor Contracts I: Classes of Use, Types of Cover, Cover Notes, Certificates and Policy Forms",
+  "question": "A private car policy is limited to 'social, domestic and pleasure and commuting'. Which journey is NOT covered?",
+  "options": {
+   "A": "Visiting his parents at the weekend",
+   "B": "Driving to and from his permanent place of work each weekday",
+   "C": "Driving to visit customers for his employer during the day",
+   "D": "Taking his children to school"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Driving to visit customers during the day is business use, so it is not covered. Commuting covers only travel to and from a permanent place of work; business use needs Class 1 (or higher)."
+ },
+ {
+  "id": "INS307-058",
+  "topic": "6. Motor Contracts I: Classes of Use, Types of Cover, Cover Notes, Certificates and Policy Forms",
+  "question": "Which use is excluded under every private car policy, whatever the class of use?",
+  "options": {
+   "A": "Commuting to work",
+   "B": "Hire or reward",
+   "C": "Shopping and leisure",
+   "D": "Use by the policyholder in person for business, under Class 1"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Hire or reward (carrying passengers or goods for payment), racing and motor trade use are excluded under all private car classes of use."
+ },
+ {
+  "id": "INS307-059",
+  "topic": "6. Motor Contracts I: Classes of Use, Types of Cover, Cover Notes, Certificates and Policy Forms",
+  "question": "Class 1 business use covers business use by:",
+  "options": {
+   "A": "Commercial travellers selling goods",
+   "B": "Any person carrying fare-paying passengers",
+   "C": "The policyholder in person",
+   "D": "Any employee of the policyholder's firm"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Class 1 adds business use by the policyholder in person. Class 2 extends business use to other named drivers, and Class 3 covers commercial travelling."
+ },
+ {
+  "id": "INS307-060",
+  "topic": "6. Motor Contracts I: Classes of Use, Types of Cover, Cover Notes, Certificates and Policy Forms",
+  "question": "Which type of motor cover pays ONLY for the insured's legal liability to others arising from use of his vehicle?",
+  "options": {
+   "A": "Third party only",
+   "B": "Third party, fire and theft",
+   "C": "Accidental damage only",
+   "D": "Comprehensive"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Third party only covers liability to others for death, injury and property damage. TPF&T adds fire and theft of the insured's vehicle, and comprehensive adds accidental damage."
+ },
+ {
+  "id": "INS307-061",
+  "topic": "6. Motor Contracts I: Classes of Use, Types of Cover, Cover Notes, Certificates and Policy Forms",
+  "question": "Third party, fire and theft cover adds which of the following to third-party cover?",
+  "options": {
+   "A": "Goods in transit carried in the vehicle",
+   "B": "Personal accident benefits for the driver",
+   "C": "Fire, lightning, explosion and theft of the insured's vehicle",
+   "D": "Accidental collision and overturning damage to the insured's vehicle"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "TPF&T adds loss of or damage to the insured's vehicle by fire, lightning, explosion, theft or attempted theft. Accidental collision damage needs comprehensive cover."
+ },
+ {
+  "id": "INS307-062",
+  "topic": "6. Motor Contracts I: Classes of Use, Types of Cover, Cover Notes, Certificates and Policy Forms",
+  "question": "A cover note in motor insurance is:",
+  "options": {
+   "A": "Temporary evidence that insurance is in force for a short stated period",
+   "B": "The full contract wording issued with the schedule at the end of the year",
+   "C": "A receipt for an NCD refund",
+   "D": "A claim form completed after an accident"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A cover note is temporary evidence of insurance, valid for a stated short period, until the policy and certificate are issued. It carries the certificate wording."
+ },
+ {
+  "id": "INS307-063",
+  "topic": "6. Motor Contracts I: Classes of Use, Types of Cover, Cover Notes, Certificates and Policy Forms",
+  "question": "The certificate of motor insurance is best described as:",
+  "options": {
+   "A": "The insurer's internal record of premium payments",
+   "B": "The legal evidence that the compulsory third-party cover is in force",
+   "C": "A document needed only for comprehensive policies",
+   "D": "The full contract document showing all the exclusions and conditions"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The certificate is the short legal evidence of compulsory cover, showing vehicle, policyholder, dates, authorised drivers and limitations as to use. The policy is the full contract."
+ },
+ {
+  "id": "INS307-064",
+  "topic": "6. Motor Contracts I: Classes of Use, Types of Cover, Cover Notes, Certificates and Policy Forms",
+  "question": "Which of these is NOT normally shown on a certificate of motor insurance?",
+  "options": {
+   "A": "The list of exclusions in the own damage section",
+   "B": "The limitations as to use",
+   "C": "The registration number of the vehicle being insured",
+   "D": "The persons entitled to drive"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The list of own damage exclusions is not on the certificate; it appears in the policy. The certificate shows only what the law needs (vehicle, policyholder, dates, drivers, use)."
+ },
+ {
+  "id": "INS307-065",
+  "topic": "6. Motor Contracts I: Classes of Use, Types of Cover, Cover Notes, Certificates and Policy Forms",
+  "question": "A certificate covering a motor trader's vehicles, described by class rather than by registration number, is a certificate for:",
+  "options": {
+   "A": "Act-only cover",
+   "B": "Unspecified vehicles",
+   "C": "A cover note only",
+   "D": "A specified vehicle"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Certificates are issued either for a specified vehicle (one named vehicle) or for unspecified vehicles described by class, as for fleets and motor traders. The 1945 Act's regulations called these Form A and Form B."
+ },
+ {
+  "id": "INS307-066",
+  "topic": "6. Motor Contracts I: Classes of Use, Types of Cover, Cover Notes, Certificates and Policy Forms",
+  "question": "In a motor policy, the schedule contains:",
+  "options": {
+   "A": "The law under which the insurer is licensed",
+   "B": "Policyholder, vehicle, sum insured, period, premium and excesses",
+   "C": "The standard list of war and nuclear exclusions",
+   "D": "The general conditions that apply to all policyholders of that insurer"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The schedule holds the personal details of the contract: who, what vehicle, how much, for what period, the premium, excesses and type of cover. Conditions and exceptions are in the policy wording."
+ },
+ {
+  "id": "INS307-067",
+  "topic": "6. Motor Contracts I: Classes of Use, Types of Cover, Cover Notes, Certificates and Policy Forms",
+  "question": "Which section(s) of a typical private car policy apply under third party only cover?",
+  "options": {
+   "A": "The liability to third parties section only",
+   "B": "The personal accident and medical expenses sections only",
+   "C": "Every section of the policy",
+   "D": "The loss of or damage to the vehicle section only"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Third party only includes only the liability section. TPF&T adds fire and theft from the own damage section; comprehensive includes all sections."
+ },
+ {
+  "id": "INS307-068",
+  "topic": "7. Motor Contracts II: Policy Conditions, No Claim Discount and Renewal",
+  "question": "The 'no admission of liability' condition means the insured must not:",
+  "options": {
+   "A": "Exchange names, addresses and insurance details with the other driver",
+   "B": "Report the accident to the police",
+   "C": "Admit liability or promise payment without the insurer's consent",
+   "D": "Tell the insurer about the accident"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Admitting fault or promising payment can damage the insurer's defence, so it is forbidden without the insurer's consent. Exchanging details and reporting the accident are expected."
+ },
+ {
+  "id": "INS307-069",
+  "topic": "7. Motor Contracts II: Policy Conditions, No Claim Discount and Renewal",
+  "question": "The condition allowing the insurer to take over the defence or settlement of any claim in the insured's name, and to sue in his name to recover its outlay, links to the principle of:",
+  "options": {
+   "A": "Utmost good faith",
+   "B": "Contribution",
+   "C": "Subrogation",
+   "D": "Insurable interest"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The claims control condition gives the insurer conduct of claims and the right to take proceedings in the insured's name to recover what it paid: subrogation."
+ },
+ {
+  "id": "INS307-070",
+  "topic": "7. Motor Contracts II: Policy Conditions, No Claim Discount and Renewal",
+  "question": "A gross premium of ₦400,000 is reduced by a 40% NCD. The premium payable is:",
+  "options": {
+   "A": "₦240,000",
+   "B": "₦360,000",
+   "C": "₦200,000",
+   "D": "₦160,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Premium after NCD = ₦400,000 × (1 − 0.40) = ₦240,000. The NCD reduces the premium by 40%, it is not the premium itself."
+ },
+ {
+  "id": "INS307-071",
+  "topic": "7. Motor Contracts II: Policy Conditions, No Claim Discount and Renewal",
+  "question": "An insured on 50% NCD (gross premium ₦400,000) makes one claim and steps back to 30%. How much more will he pay at renewal, assuming the gross premium is unchanged?",
+  "options": {
+   "A": "₦280,000",
+   "B": "₦200,000",
+   "C": "₦40,000",
+   "D": "₦80,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Before: ₦400,000 × 0.50 = ₦200,000. After: ₦400,000 × 0.70 = ₦280,000. Increase = ₦80,000."
+ },
+ {
+  "id": "INS307-072",
+  "topic": "7. Motor Contracts II: Policy Conditions, No Claim Discount and Renewal",
+  "question": "NCD is described as 'no claim' rather than 'no blame' because:",
+  "options": {
+   "A": "It is reduced only when a court finds that the insured was to blame for the accident",
+   "B": "It applies only to drivers who have never had an accident",
+   "C": "It is cut after an unrecovered claim, even where the insured was not at fault",
+   "D": "It is reduced only when the insured is convicted of a driving offence"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NCD depends on whether the insurer has paid a claim it cannot recover in full, not on fault. A hit-and-run or knock-for-knock claim can reduce NCD even though the insured was blameless."
+ },
+ {
+  "id": "INS307-073",
+  "topic": "7. Motor Contracts II: Policy Conditions, No Claim Discount and Renewal",
+  "question": "Protected NCD allows an insured, for an extra premium, to:",
+  "options": {
+   "A": "Transfer his NCD freely to any other driver or vehicle of his choice",
+   "B": "Make a set number of claims without the discount being reduced",
+   "C": "Keep his premium fixed whatever happens",
+   "D": "Avoid paying any excess on claims"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Protected NCD keeps the discount percentage after a set number of claims. It protects the discount, not the premium itself, which can still rise."
+ },
+ {
+  "id": "INS307-074",
+  "topic": "7. Motor Contracts II: Policy Conditions, No Claim Discount and Renewal",
+  "question": "Under NIIRA 2025 s.60, insurance cover generally begins only when the premium is received. The exception is:",
+  "options": {
+   "A": "Cover for third parties under insurance made compulsory by law",
+   "B": "Policies renewed for a second year",
+   "C": "Cover arranged through a registered broker",
+   "D": "Comprehensive cover for brand-new private cars bought on credit"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The exception is cover granted for the benefit of third parties under any insurance made compulsory by law, such as third-party motor (s.60(4)). Otherwise section 60 sets the 'no premium, no cover' rule."
+ },
+ {
+  "id": "INS307-075",
+  "topic": "7. Motor Contracts II: Policy Conditions, No Claim Discount and Renewal",
+  "question": "A motorist's certificate expired three days ago and he has not renewed. If he drives on a public road, he:",
+  "options": {
+   "A": "Is covered for own damage but not third party",
+   "B": "Is covered automatically by days of grace",
+   "C": "Is covered because his NCD is still valid",
+   "D": "Is uninsured and commits an offence under NIIRA s.84"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Motor insurance has no automatic days of grace. Once the cover has expired, using the vehicle on a road without third-party insurance is an offence under s.84."
+ },
+ {
+  "id": "INS307-076",
+  "topic": "7. Motor Contracts II: Policy Conditions, No Claim Discount and Renewal",
+  "question": "An annual premium is ₦300,000. On day 146 the insured adds a young driver, which carries a 20% loading, for the remaining 219 days. The pro-rata additional premium is:",
+  "options": {
+   "A": "₦180,000",
+   "B": "₦60,000",
+   "C": "₦36,000",
+   "D": "₦24,000"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Extra annual premium = 20% × ₦300,000 = ₦60,000. Pro rata for 219 of 365 days: ₦60,000 × 219/365 = ₦36,000."
+ },
+ {
+  "id": "INS307-077",
+  "topic": "7. Motor Contracts II: Policy Conditions, No Claim Discount and Renewal",
+  "question": "An annual premium of ₦365,000 has been on cover for 73 days with no claim. The insurer cancels. The pro-rata refund is:",
+  "options": {
+   "A": "₦292,000",
+   "B": "₦255,500",
+   "C": "₦365,000",
+   "D": "₦73,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Insurer cancellation gives a pro-rata refund for the unexpired 292 days: ₦365,000 × 292/365 = ₦292,000. A short-period scale applies only when the insured cancels."
+ },
+ {
+  "id": "INS307-078",
+  "topic": "7. Motor Contracts II: Policy Conditions, No Claim Discount and Renewal",
+  "question": "In the same case (₦365,000 premium, 73 days on cover), the insured cancels and the short-period scale keeps 30% of the annual premium. The refund is:",
+  "options": {
+   "A": "₦109,500",
+   "B": "₦255,500",
+   "C": "₦292,000",
+   "D": "₦335,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The insurer keeps 30% × ₦365,000 = ₦109,500, so the refund is ₦365,000 − ₦109,500 = ₦255,500."
+ },
+ {
+  "id": "INS307-079",
+  "topic": "8. The ECOWAS Brown Card and the International Green Card",
+  "question": "The ECOWAS Brown Card scheme was established by a Protocol signed in 1982 in:",
+  "options": {
+   "A": "Cotonou, Benin",
+   "B": "Brussels, Belgium",
+   "C": "Accra, Ghana",
+   "D": "Abuja, Nigeria"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Protocol A/P1/5/82, which set up the Brown Card scheme, was signed by ECOWAS Heads of State and Government in Cotonou, Benin, in 1982."
+ },
+ {
+  "id": "INS307-080",
+  "topic": "8. The ECOWAS Brown Card and the International Green Card",
+  "question": "The main purpose of the ECOWAS Brown Card scheme is to:",
+  "options": {
+   "A": "Insure the motorist's own vehicle against accidental damage in any country of the world he visits",
+   "B": "License drivers to drive commercial vehicles across borders",
+   "C": "Compensate victims of accidents caused by non-resident motorists from other ECOWAS states",
+   "D": "Fix a single motor premium for all ECOWAS member states"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The scheme gives prompt and fair compensation to victims of road accidents caused by visiting motorists from other ECOWAS states and eases movement across the region."
+ },
+ {
+  "id": "INS307-081",
+  "topic": "8. The ECOWAS Brown Card and the International Green Card",
+  "question": "A Nigerian motorist with a Brown Card injures a pedestrian in Ghana. The claim is handled by:",
+  "options": {
+   "A": "The Nigerian insurer, under Nigerian law, in a Nigerian court",
+   "B": "NAICOM, which pays from the Road Accident Fund",
+   "C": "The Council of Bureaux in Brussels",
+   "D": "The Ghanaian National Bureau, under Ghanaian law"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The bureau of the country where the accident happens settles the claim under its own law, as if the vehicle were locally insured, and is reimbursed through the motorist's home bureau and insurer."
+ },
+ {
+  "id": "INS307-082",
+  "topic": "8. The ECOWAS Brown Card and the International Green Card",
+  "question": "Under s.103(8) of NIIRA 2025:",
+  "options": {
+   "A": "Brown Cards are issued only to commercial vehicles",
+   "B": "All motor insurance cover issued in Nigeria carries an automatic Brown Card",
+   "C": "A Brown Card must always be bought separately at the border before each journey",
+   "D": "Only comprehensive policies may carry a Brown Card"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 103(8) provides that from commencement all motor vehicle insurance cover issued in Nigeria shall carry an automatic Brown Card, including third party only policies."
+ },
+ {
+  "id": "INS307-083",
+  "topic": "8. The ECOWAS Brown Card and the International Green Card",
+  "question": "Which body issues Brown Cards in Nigeria and settles claims involving Brown Card holders under NIIRA 2025?",
+  "options": {
+   "A": "The Chartered Insurance Institute of Nigeria",
+   "B": "The Nigerian Insurance Industry Database",
+   "C": "The Federal Road Safety Corps",
+   "D": "The National Bureau on the ECOWAS Brown Card Scheme"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 103 establishes the National Bureau on the ECOWAS Brown Card Scheme, which issues Brown Cards to motor insurers, carries out Nigeria's Protocol obligations and settles claims involving Brown Card holders."
+ },
+ {
+  "id": "INS307-084",
+  "topic": "8. The ECOWAS Brown Card and the International Green Card",
+  "question": "Which of these is part of the board of Nigeria's National Bureau on the ECOWAS Brown Card Scheme under s.103?",
+  "options": {
+   "A": "The Governor of the Central Bank",
+   "B": "Three representatives of motor underwriters",
+   "C": "The Inspector-General of Police",
+   "D": "Three judges of the Federal High Court"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The board includes an elected chairman, three representatives of motor underwriters, a representative of the Nigerian Insurers Association, three public members appointed by the Commission, and the Executive Secretary."
+ },
+ {
+  "id": "INS307-085",
+  "topic": "8. The ECOWAS Brown Card and the International Green Card",
+  "question": "The Brown Card gives a Nigerian motorist in another ECOWAS state:",
+  "options": {
+   "A": "Exemption from that state's traffic laws and road rules",
+   "B": "The third-party cover required by that state's law",
+   "C": "Comprehensive cover for his own vehicle",
+   "D": "Cover for goods carried on his vehicle"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Brown Card provides third-party liability cover required in the visited state. Own damage abroad needs an extension of the motorist's comprehensive policy."
+ },
+ {
+  "id": "INS307-086",
+  "topic": "8. The ECOWAS Brown Card and the International Green Card",
+  "question": "The international Green Card system is managed by the:",
+  "options": {
+   "A": "National Insurance Commission",
+   "B": "Motor Insurance Database",
+   "C": "Council of Bureaux",
+   "D": "ECOWAS Commission"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Each member country has a national Green Card Bureau, and the bureaux belong to the Council of Bureaux, which manages the system."
+ },
+ {
+  "id": "INS307-087",
+  "topic": "8. The ECOWAS Brown Card and the International Green Card",
+  "question": "In the UK, the national Green Card Bureau is the:",
+  "options": {
+   "A": "Financial Conduct Authority",
+   "B": "Association of British Insurers",
+   "C": "Driver and Vehicle Licensing Agency",
+   "D": "Motor Insurers' Bureau"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The MIB acts as the UK Green Card Bureau, as well as the UK Information Centre and compensation body."
+ },
+ {
+  "id": "INS307-088",
+  "topic": "8. The ECOWAS Brown Card and the International Green Card",
+  "question": "A Green Card is best described as:",
+  "options": {
+   "A": "A discount card for motorists who have made no claims",
+   "B": "An international certificate of the third-party cover required in visited countries",
+   "C": "A licence to drive in any European country",
+   "D": "Comprehensive cover for the motorist's own car in every European country that he visits"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Green Card is an international certificate showing that the policy meets the minimum compulsory insurance of each listed country. It does not extend own damage cover."
+ },
+ {
+  "id": "INS307-089",
+  "topic": "8. The ECOWAS Brown Card and the International Green Card",
+  "question": "Which statement about Nigeria and the card systems is correct?",
+  "options": {
+   "A": "Nigeria is in the Brown Card scheme but not the Green Card system",
+   "B": "Nigeria belongs to both systems",
+   "C": "Nigeria is in the Green Card system but not the Brown Card scheme",
+   "D": "Nigeria belongs to neither system"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Nigeria is an ECOWAS member issuing the Brown Card (now automatic under NIIRA s.103(8)). The Green Card system covers mainly Europe and neighbouring countries; Nigeria is not part of it."
+ },
+ {
+  "id": "INS307-090",
+  "topic": "9. Private Car Insurance: Risk Assessment, Underwriting and Rating",
+  "question": "In motor risk assessment, 'frequency' refers to:",
+  "options": {
+   "A": "How large each claim is likely to be",
+   "B": "How long the policy lasts",
+   "C": "How many insurers share the risk",
+   "D": "How often claims are likely to happen"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Frequency is how often claims are likely; severity is how large they are likely to be. Underwriters assess both."
+ },
+ {
+  "id": "INS307-091",
+  "topic": "9. Private Car Insurance: Risk Assessment, Underwriting and Rating",
+  "question": "Which factor would most likely lead an underwriter to LOAD a private car premium?",
+  "options": {
+   "A": "A working vehicle tracker",
+   "B": "Five years without a claim",
+   "C": "A 19-year-old driver who passed his test last year",
+   "D": "A locked garage at night and a car alarm fitted by the dealer"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Young, newly licensed drivers have more accidents, so they attract loadings and higher excesses. A garage, a tracker and a claim-free record all reduce the risk."
+ },
+ {
+  "id": "INS307-092",
+  "topic": "9. Private Car Insurance: Risk Assessment, Underwriting and Rating",
+  "question": "A voluntary excess differs from a compulsory excess because it:",
+  "options": {
+   "A": "Applies only to third-party claims",
+   "B": "Is imposed by the insurer on every young driver",
+   "C": "Is chosen by the insured in return for a premium discount",
+   "D": "Is paid by the insurer instead of the insured"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A voluntary excess is chosen by the insured to earn a discount. A compulsory excess is imposed by the insurer. The insured bears both on an own damage claim."
+ },
+ {
+  "id": "INS307-093",
+  "topic": "9. Private Car Insurance: Risk Assessment, Underwriting and Rating",
+  "question": "Sum insured ₦12,000,000; base rate 5.5%; young driver loading 25%; NCD 20%; voluntary excess discount 5% (applied in that order). The premium is:",
+  "options": {
+   "A": "₦660,000",
+   "B": "₦501,600",
+   "C": "₦825,000",
+   "D": "₦627,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Base = 5.5% × ₦12,000,000 = ₦660,000; loading: × 1.25 = ₦825,000; NCD: × 0.80 = ₦660,000; excess discount: × 0.95 = ₦627,000. This is above the 5% minimum of ₦600,000."
+ },
+ {
+  "id": "INS307-094",
+  "topic": "9. Private Car Insurance: Risk Assessment, Underwriting and Rating",
+  "question": "After a ₦825,000 loaded premium, a 50% NCD and a 10% tracker discount reduce the premium to ₦371,250 on a car worth ₦12,000,000. Under NAICOM's comprehensive minimum, the premium charged must be:",
+  "options": {
+   "A": "₦660,000",
+   "B": "₦371,250",
+   "C": "₦825,000",
+   "D": "₦600,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "After discounts the premium is ₦371,250, below the minimum of 5% × ₦12,000,000 = ₦600,000. The insurer must charge ₦600,000."
+ },
+ {
+  "id": "INS307-095",
+  "topic": "9. Private Car Insurance: Risk Assessment, Underwriting and Rating",
+  "question": "A car worth ₦9,000,000 is rated at 6%. NCD is 50% and a voluntary excess discount is 10%. Applying NAICOM's 5% minimum, the premium charged is:",
+  "options": {
+   "A": "₦540,000",
+   "B": "₦450,000",
+   "C": "₦270,000",
+   "D": "₦243,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Base ₦540,000; after NCD ₦270,000; after excess discount ₦243,000. The minimum is 5% × ₦9,000,000 = ₦450,000, which is higher, so ₦450,000 is charged."
+ },
+ {
+  "id": "INS307-096",
+  "topic": "9. Private Car Insurance: Risk Assessment, Underwriting and Rating",
+  "question": "A fleet's claims over three years total ₦54,000,000 for 120 vehicle years. The burning cost per vehicle is:",
+  "options": {
+   "A": "₦18,000,000",
+   "B": "₦450,000",
+   "C": "₦45,000",
+   "D": "₦1,350,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Burning cost = total claims ÷ total vehicle years = ₦54,000,000 ÷ 120 = ₦450,000."
+ },
+ {
+  "id": "INS307-097",
+  "topic": "9. Private Car Insurance: Risk Assessment, Underwriting and Rating",
+  "question": "With a burning cost of ₦450,000 per vehicle and a 25% loading for expenses and profit (premium = burning cost ÷ (1 − 0.25)), the office premium per vehicle is:",
+  "options": {
+   "A": "₦337,500",
+   "B": "₦600,000",
+   "C": "₦450,000",
+   "D": "₦562,500"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Office premium = ₦450,000 ÷ 0.75 = ₦600,000. Multiplying by 1.25 gives ₦562,500, which is a different (and wrong) method for this question."
+ },
+ {
+  "id": "INS307-098",
+  "topic": "9. Private Car Insurance: Risk Assessment, Underwriting and Rating",
+  "question": "A fleet had 24 claims in 120 vehicle years. Its claims frequency is:",
+  "options": {
+   "A": "0.2 claims per vehicle year",
+   "B": "2.4 claims per vehicle year",
+   "C": "0.024 claims per vehicle year",
+   "D": "5 claims per vehicle year"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Claims frequency = number of claims ÷ vehicle years = 24 ÷ 120 = 0.2 claims per vehicle year."
+ },
+ {
+  "id": "INS307-099",
+  "topic": "9. Private Car Insurance: Risk Assessment, Underwriting and Rating",
+  "question": "Which rating factor is especially important for commercial goods vehicles?",
+  "options": {
+   "A": "Radius of operation and type of goods carried",
+   "B": "The make of the vehicle's radio",
+   "C": "The colour of the vehicle",
+   "D": "Whether the managing director of the firm is married"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Commercial vehicles are rated on type and carrying capacity, use, radius of operation, type of goods (for example hazardous loads) and drivers."
+ },
+ {
+  "id": "INS307-100",
+  "topic": "9. Private Car Insurance: Risk Assessment, Underwriting and Rating",
+  "question": "Which of these is an underwriter's option short of declining a poor motor risk?",
+  "options": {
+   "A": "Issuing a certificate without collecting a premium",
+   "B": "Removing the third-party cover and keeping only the own damage cover",
+   "C": "Backdating the policy to before the last claim",
+   "D": "Restricting cover to named drivers and imposing an excess"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Underwriters may accept at standard terms, load the premium, impose an excess, restrict cover or require risk improvement before declining. Third-party cover is compulsory and cannot be removed."
+ },
+ {
+  "id": "INS307-101",
+  "topic": "10. Core Cover: Accidental Damage, Third Party, Fire and Theft, and Legal Expenses",
+  "question": "Repair cost ₦850,000; compulsory excess ₦50,000; young driver excess ₦100,000; voluntary excess ₦25,000. The insurer pays:",
+  "options": {
+   "A": "₦675,000",
+   "B": "₦800,000",
+   "C": "₦825,000",
+   "D": "₦750,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "All applicable excesses are added: ₦50,000 + ₦100,000 + ₦25,000 = ₦175,000. Insurer pays ₦850,000 − ₦175,000 = ₦675,000."
+ },
+ {
+  "id": "INS307-102",
+  "topic": "10. Core Cover: Accidental Damage, Third Party, Fire and Theft, and Legal Expenses",
+  "question": "Which of these is usually EXCLUDED from the own damage section of a comprehensive policy?",
+  "options": {
+   "A": "Overturning on a wet road",
+   "B": "Collision with another vehicle",
+   "C": "Malicious damage by vandals",
+   "D": "Mechanical or electrical breakdown"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Wear and tear, depreciation and mechanical or electrical breakdown are excluded. Collision, malicious damage and overturning are accidental damage, which comprehensive cover pays for."
+ },
+ {
+  "id": "INS307-103",
+  "topic": "10. Core Cover: Accidental Damage, Third Party, Fire and Theft, and Legal Expenses",
+  "question": "A car with a third-party property damage limit of ₦3,000,000 damages a shop, and the repairs cost ₦4,200,000. The insured personally bears:",
+  "options": {
+   "A": "₦4,200,000",
+   "B": "₦0",
+   "C": "₦3,000,000",
+   "D": "₦1,200,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The insurer pays up to the limit of ₦3,000,000. The insured is liable for the balance: ₦4,200,000 − ₦3,000,000 = ₦1,200,000."
+ },
+ {
+  "id": "INS307-104",
+  "topic": "10. Core Cover: Accidental Damage, Third Party, Fire and Theft, and Legal Expenses",
+  "question": "The 'driving other cars' extension of a private car policy gives:",
+  "options": {
+   "A": "Cover for hire cars rented abroad",
+   "B": "Cover for any person who drives the insured's car",
+   "C": "Third-party cover to the policyholder while driving a car he does not own",
+   "D": "Comprehensive cover for any private car that the policyholder borrows from a friend"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The extension covers the named policyholder for third-party risks only while driving a private car he does not own and has not hired, with the owner's permission. It does not cover damage to that car."
+ },
+ {
+  "id": "INS307-105",
+  "topic": "10. Core Cover: Accidental Damage, Third Party, Fire and Theft, and Legal Expenses",
+  "question": "A passenger opens a car door into a passing cyclist and is sued. Many private car policies cover the passenger's liability under the:",
+  "options": {
+   "A": "Personal effects section",
+   "B": "Windscreen section",
+   "C": "Third-party section's passenger liability extension",
+   "D": "Own damage section, because the car door caused the injury"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The third-party section commonly extends to the liability of passengers for accidents they cause, such as opening a door into a cyclist."
+ },
+ {
+  "id": "INS307-106",
+  "topic": "10. Core Cover: Accidental Damage, Third Party, Fire and Theft, and Legal Expenses",
+  "question": "Bola leaves his engine running and keys in the car while he buys bread, and the car is stolen. Under most policies the theft claim:",
+  "options": {
+   "A": "Must be paid in full, because theft is an insured peril under the policy",
+   "B": "Is paid from the Road Accident Victims' Compensation Fund",
+   "C": "May be refused, because theft with keys left in the vehicle is excluded",
+   "D": "Is paid only if the thief is convicted"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Theft cover usually excludes loss while keys are left in or on the vehicle, or while it is unlocked and unattended."
+ },
+ {
+  "id": "INS307-107",
+  "topic": "10. Core Cover: Accidental Damage, Third Party, Fire and Theft, and Legal Expenses",
+  "question": "Motor legal expenses cover is mainly used to:",
+  "options": {
+   "A": "Pay third-party claims that exceed the policy's indemnity limit",
+   "B": "Pay fines imposed for driving offences",
+   "C": "Reduce the insured's NCD after a claim",
+   "D": "Recover uninsured losses and defend motoring prosecutions"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Motor legal expenses insurance pays legal costs to recover uninsured losses (excess, loss of earnings, hire, injury) and to defend motoring prosecutions. Fines and penalties are excluded."
+ },
+ {
+  "id": "INS307-108",
+  "topic": "10. Core Cover: Accidental Damage, Third Party, Fire and Theft, and Legal Expenses",
+  "question": "A legal expenses insurer will usually support a claim only if it:",
+  "options": {
+   "A": "Is brought in a foreign court",
+   "B": "Has reasonable prospects of success",
+   "C": "Was caused by the insured's own fault",
+   "D": "Is worth more than the vehicle's value"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A usual condition is that the claim has reasonable prospects of success, with costs agreed in advance. A claim where the insured was at fault has no one to recover from."
+ },
+ {
+  "id": "INS307-109",
+  "topic": "10. Core Cover: Accidental Damage, Third Party, Fire and Theft, and Legal Expenses",
+  "question": "Which item is commonly covered, up to a limit, under motorcycle own damage cover but not under private car cover?",
+  "options": {
+   "A": "Replacement keys for the house",
+   "B": "Goods carried for hire or reward",
+   "C": "Helmets and protective riding clothing",
+   "D": "Loss of earnings while off work"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Motorcycle policies often extend own damage cover to helmets and protective clothing up to a limit, because riders depend on them."
+ },
+ {
+  "id": "INS307-110",
+  "topic": "10. Core Cover: Accidental Damage, Third Party, Fire and Theft, and Legal Expenses",
+  "question": "A crane mounted on a lorry damages a building while lifting loads on a construction site. This 'tool of trade' liability is often:",
+  "options": {
+   "A": "Covered without any limit under the third-party section of the motor policy",
+   "B": "Excluded or limited under motor cover and placed under public liability",
+   "C": "Paid from the Road Accident Victims' Compensation Fund",
+   "D": "Covered by the ECOWAS Brown Card"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Liability from a vehicle used as a tool (such as a crane lifting loads) is often excluded or limited in motor policies and needs public liability cover."
+ },
+ {
+  "id": "INS307-111",
+  "topic": "10. Core Cover: Accidental Damage, Third Party, Fire and Theft, and Legal Expenses",
+  "question": "A comprehensive claim of ₦1,240,000 carries a compulsory excess of ₦60,000 and a voluntary excess of ₦40,000. The insurer pays:",
+  "options": {
+   "A": "₦1,140,000",
+   "B": "₦1,180,000",
+   "C": "₦1,200,000",
+   "D": "₦1,240,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Total excess = ₦60,000 + ₦40,000 = ₦100,000. Insurer pays ₦1,240,000 − ₦100,000 = ₦1,140,000."
+ },
+ {
+  "id": "INS307-112",
+  "topic": "11. Additional Non-insurance Benefits and the Road Traffic Act 1988, Part VI (UK)",
+  "question": "Which of these is a non-insurance benefit offered with a private car policy?",
+  "options": {
+   "A": "Third-party liability cover",
+   "B": "Fire and theft cover",
+   "C": "A 24-hour accident helpline",
+   "D": "Accidental damage cover"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Non-insurance benefits are services that do not indemnify a loss, such as helplines, approved repairers, courtesy cars and legal advice lines. Third party, fire, theft and accidental damage are insurance covers."
+ },
+ {
+  "id": "INS307-113",
+  "topic": "11. Additional Non-insurance Benefits and the Road Traffic Act 1988, Part VI (UK)",
+  "question": "Which of these is a non-insurance benefit typical of commercial and fleet motor policies?",
+  "options": {
+   "A": "Driver training and risk management advice",
+   "B": "Unlimited cover for death and injury",
+   "C": "Cover for goods in transit",
+   "D": "Employers' liability cover for drivers"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Fleet insurers often provide risk management advice, driver training and fleet claims reports. These are services, not insurance cover."
+ },
+ {
+  "id": "INS307-114",
+  "topic": "11. Additional Non-insurance Benefits and the Road Traffic Act 1988, Part VI (UK)",
+  "question": "A courtesy car under a private car policy is usually provided:",
+  "options": {
+   "A": "Only to commercial vehicle policyholders",
+   "B": "After every total loss or theft, for a full year",
+   "C": "Whenever the insured's car is taken to any garage for routine servicing",
+   "D": "While the car is repaired by the insurer's approved repairer"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Courtesy cars are usually linked to repairs by the insurer's approved repairer and are not normally given after a total loss or theft."
+ },
+ {
+  "id": "INS307-115",
+  "topic": "11. Additional Non-insurance Benefits and the Road Traffic Act 1988, Part VI (UK)",
+  "question": "Under the UK Road Traffic Act 1988, s.145, compulsory cover for property damage need not exceed:",
+  "options": {
+   "A": "£100,000",
+   "B": "£250,000",
+   "C": "£5,000,000",
+   "D": "£1,200,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 145(4) says a policy need not provide more than £1,200,000 of cover for property damage. Death and bodily injury cover has no money limit."
+ },
+ {
+  "id": "INS307-116",
+  "topic": "11. Additional Non-insurance Benefits and the Road Traffic Act 1988, Part VI (UK)",
+  "question": "Under s.145(4) of the Road Traffic Act 1988, a compulsory policy need NOT cover:",
+  "options": {
+   "A": "Injury to a passenger",
+   "B": "Damage to another driver's car",
+   "C": "Death of a pedestrian",
+   "D": "Damage to the insured vehicle itself"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A compulsory policy need not cover damage to the insured vehicle, goods carried for hire or reward, property in the insured's custody, employees injured at work, or contractual liability. Injury to pedestrians and passengers and damage to other people's property must be covered."
+ },
+ {
+  "id": "INS307-117",
+  "topic": "11. Additional Non-insurance Benefits and the Road Traffic Act 1988, Part VI (UK)",
+  "question": "Section 148 of the Road Traffic Act 1988 makes which kind of policy restriction of no effect against third parties?",
+  "options": {
+   "A": "A restriction excluding damage to the insured vehicle",
+   "B": "A restriction based on the condition of the vehicle",
+   "C": "A restriction excluding contractual liability",
+   "D": "A restriction excluding goods carried for hire"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 148 voids restrictions based on matters such as the driver's age or condition, the condition of the vehicle, the number of persons carried, goods weight, times or areas of use, and horsepower or value. The insurer pays and may recover from the insured."
+ },
+ {
+  "id": "INS307-118",
+  "topic": "11. Additional Non-insurance Benefits and the Road Traffic Act 1988, Part VI (UK)",
+  "question": "A UK driver displays a sign saying 'passengers travel at their own risk'. Under s.149 of the Road Traffic Act 1988, this sign:",
+  "options": {
+   "A": "Fully excludes the driver's liability to any passenger who has read it beforehand",
+   "B": "Transfers liability for passengers to the MIB",
+   "C": "Has no effect on the driver's liability to passengers for compulsory cover",
+   "D": "Makes the passengers liable for the driver's fines"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 149 makes any agreement or notice that tries to exclude or restrict the driver's liability to passengers void for compulsory cover."
+ },
+ {
+  "id": "INS307-119",
+  "topic": "11. Additional Non-insurance Benefits and the Road Traffic Act 1988, Part VI (UK)",
+  "question": "Under s.151 of the Road Traffic Act 1988, once a certificate has been delivered, the insurer must:",
+  "options": {
+   "A": "Pay only half of any judgment where the insured was at fault",
+   "B": "Pay the judgment even if it could avoid the policy, then recover from the insured",
+   "C": "Pass every judgment to the MIB for payment",
+   "D": "Refuse to pay any judgment where the insured has breached any condition of the policy"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 151 requires the insurer to pay judgments for compulsorily insured liabilities even where it could avoid or cancel the policy, and then recover from the insured. Section 152 sets the exceptions."
+ },
+ {
+  "id": "INS307-120",
+  "topic": "11. Additional Non-insurance Benefits and the Road Traffic Act 1988, Part VI (UK)",
+  "question": "Which UK Act amended the Road Traffic Act 1988, mainly on driving offences such as dangerous driving?",
+  "options": {
+   "A": "Road Traffic Act 1991",
+   "B": "Road Traffic Act 1930",
+   "C": "Road Traffic Act 1974",
+   "D": "Road Traffic Act 1972"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Road Traffic Act 1991 amended the 1988 Act, for example creating the offences of dangerous driving and causing death by dangerous driving in place of reckless driving."
+ },
+ {
+  "id": "INS307-121",
+  "topic": "11. Additional Non-insurance Benefits and the Road Traffic Act 1988, Part VI (UK)",
+  "question": "The UK keeper offence in s.144A of the Road Traffic Act 1988 is committed when:",
+  "options": {
+   "A": "A driver fails to report an accident to the police within 24 hours",
+   "B": "An insurer fails to issue a certificate within 7 days",
+   "C": "A registered vehicle is not insured, even if it is not being used",
+   "D": "A passenger refuses to wear a seat belt"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Section 144A makes the registered keeper liable if a registered vehicle is uninsured, unless an exception applies, such as the vehicle being declared off the road."
+ },
+ {
+  "id": "INS307-122",
+  "topic": "11. Additional Non-insurance Benefits and the Road Traffic Act 1988, Part VI (UK)",
+  "question": "The list of restrictions made void by s.148 of the UK Road Traffic Act 1988 is most similar to which Nigerian provision?",
+  "options": {
+   "A": "Section 229 of NIIRA 2025",
+   "B": "Section 103 of NIIRA 2025",
+   "C": "Section 60 of NIIRA 2025",
+   "D": "Section 89 of NIIRA 2025"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NIIRA s.89 voids almost the same list of restrictions (driver's age or condition, vehicle condition, persons carried, goods, times or areas, horsepower or value, apparatus, identification) against third parties."
+ },
+ {
+  "id": "INS307-123",
+  "topic": "12. EU Motor Insurance Directives and the Law on Use of Vehicles outside Nigeria",
+  "question": "The First EU Motor Insurance Directive (72/166/EEC) is best known for:",
+  "options": {
+   "A": "Requiring every motor insurer to appoint claims representatives in all other member states",
+   "B": "Making third-party cover compulsory and abolishing insurance checks at internal borders",
+   "C": "Setting up information centres in every member state",
+   "D": "Requiring claims history statements for policyholders"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The First Directive required compulsory motor liability insurance in each state and abolished insurance checks at internal borders, with the registration plate treated as evidence of insurance. Claims representatives and information centres came with the Fourth Directive."
+ },
+ {
+  "id": "INS307-124",
+  "topic": "12. EU Motor Insurance Directives and the Law on Use of Vehicles outside Nigeria",
+  "question": "Which directive made compulsory cover include property damage and required compensation bodies for victims of uninsured or unidentified vehicles?",
+  "options": {
+   "A": "The Second Directive (84/5/EEC)",
+   "B": "The First Directive (72/166/EEC)",
+   "C": "The Fifth Directive (2005/14/EC)",
+   "D": "The Fourth Directive (2000/26/EC)"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Second Directive extended compulsory cover to property damage, set minimum amounts, and required a compensation body for victims of uninsured or unidentified vehicles."
+ },
+ {
+  "id": "INS307-125",
+  "topic": "12. EU Motor Insurance Directives and the Law on Use of Vehicles outside Nigeria",
+  "question": "The Third Directive (90/232/EEC) required compulsory cover for:",
+  "options": {
+   "A": "Damage to the insured's own vehicle",
+   "B": "Fines imposed on drivers abroad",
+   "C": "Goods carried for hire or reward",
+   "D": "All passengers other than the driver"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Third Directive required cover for all passengers other than the driver, and that one premium cover the whole EU territory."
+ },
+ {
+  "id": "INS307-126",
+  "topic": "12. EU Motor Insurance Directives and the Law on Use of Vehicles outside Nigeria",
+  "question": "Directive 2009/103/EC is best described as a directive that:",
+  "options": {
+   "A": "Took the UK out of the Green Card system",
+   "B": "Applied only to commercial vehicles and fleets registered in the EU",
+   "C": "Codified the earlier motor insurance directives into one text",
+   "D": "Abolished compulsory motor insurance in the EU"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Directive 2009/103/EC codified the first four directives and the Fifth Directive's amendments into one consolidated text."
+ },
+ {
+  "id": "INS307-127",
+  "topic": "12. EU Motor Insurance Directives and the Law on Use of Vehicles outside Nigeria",
+  "question": "Under Article 22 of Directive 2009/103/EC, where liability is not disputed and damages are quantified, the insurer must make a reasoned offer within:",
+  "options": {
+   "A": "Seven years",
+   "B": "Three months",
+   "C": "Twelve months",
+   "D": "Fifteen days"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The insurer must make a reasoned offer, or give a reasoned reply where liability is disputed, within three months of the claim; otherwise interest is payable."
+ },
+ {
+  "id": "INS307-128",
+  "topic": "12. EU Motor Insurance Directives and the Law on Use of Vehicles outside Nigeria",
+  "question": "Under Article 16 of Directive 2009/103/EC, a policyholder may ask for a claims history statement covering at least the previous:",
+  "options": {
+   "A": "One year, provided within 30 days",
+   "B": "Five years, provided within 15 days",
+   "C": "Two years, provided within 3 months",
+   "D": "Ten years, provided within 7 days"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Article 16 gives the policyholder the right to a statement of third-party claims (or no claims) for at least the previous five years, to be provided within 15 days."
+ },
+ {
+  "id": "INS307-129",
+  "topic": "12. EU Motor Insurance Directives and the Law on Use of Vehicles outside Nigeria",
+  "question": "Directive 2009/103/EC (as adopted) set minimum personal injury cover of €1,000,000 per victim or €5,000,000 per claim. For an accident with 7 victims, the per-victim method gives a minimum of:",
+  "options": {
+   "A": "€7,000,000",
+   "B": "€1,000,000",
+   "C": "€35,000,000",
+   "D": "€5,000,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Per-victim method: 7 × €1,000,000 = €7,000,000. The alternative per-claim method is €5,000,000 whatever the number of victims; a state may use either."
+ },
+ {
+  "id": "INS307-130",
+  "topic": "12. EU Motor Insurance Directives and the Law on Use of Vehicles outside Nigeria",
+  "question": "Under Article 14 of Directive 2009/103/EC, one premium must:",
+  "options": {
+   "A": "Be the same amount in every member state",
+   "B": "Cover the entire EU for the whole term of the contract",
+   "C": "Cover own damage in every member state",
+   "D": "Be paid separately for each country visited"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Article 14 requires a single premium to cover the whole Community for the full term, meeting the host state's or the home state's compulsory level, whichever is higher."
+ },
+ {
+  "id": "INS307-131",
+  "topic": "12. EU Motor Insurance Directives and the Law on Use of Vehicles outside Nigeria",
+  "question": "Ngozi drives her Nigerian-insured car from Lagos to Lomé, Togo. Her third-party cover in Togo comes from:",
+  "options": {
+   "A": "The Green Card issued by the UK MIB",
+   "B": "The automatic ECOWAS Brown Card on her Nigerian policy",
+   "C": "Her NIID registration, which is valid worldwide",
+   "D": "Nigerian law, which applies on Togolese roads"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Every motor policy issued in Nigeria carries an automatic Brown Card (NIIRA s.103(8)), giving the third-party cover Togo's law requires. Nigerian law does not apply on Togolese roads."
+ },
+ {
+  "id": "INS307-132",
+  "topic": "12. EU Motor Insurance Directives and the Law on Use of Vehicles outside Nigeria",
+  "question": "If Ngozi's car is damaged in a crash in Lomé, she can claim for her own damage only if:",
+  "options": {
+   "A": "The Brown Card covers her own damage automatically",
+   "B": "She reports the crash to NAICOM and the Nigerian police within 24 hours",
+   "C": "Her insurer has extended her comprehensive cover to that country",
+   "D": "The Togolese bureau agrees to pay her repairs"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "She can claim own damage only if her insurer has extended her comprehensive cover to Togo. The Brown Card gives third-party cover only, so own damage abroad needs an extension of the policy's territorial limits."
+ },
+ {
+  "id": "INS307-133",
+  "topic": "12. EU Motor Insurance Directives and the Law on Use of Vehicles outside Nigeria",
+  "question": "A visitor drives a car from a non-ECOWAS country into Nigeria. To use it lawfully on Nigerian roads he must:",
+  "options": {
+   "A": "Hold a Green Card issued by the motor bureau of his home country",
+   "B": "Do nothing, because foreign vehicles are exempt",
+   "C": "Have Nigerian third-party insurance from a registered insurer",
+   "D": "Register the car with the Council of Bureaux"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "He must have Nigerian third-party insurance from a registered insurer. NIIRA s.84 applies to any vehicle used on a highway or public place in Nigeria, and without a Brown Card there is no other cover that applies."
+ },
+ {
+  "id": "INS307-134",
+  "topic": "13. ICOBS and the Administration of Motor Insurance (UK)",
+  "question": "ICOBS is part of the rulebook of which regulator?",
+  "options": {
+   "A": "The UK Financial Conduct Authority",
+   "B": "The Council of Bureaux",
+   "C": "The ECOWAS Brown Card Council",
+   "D": "Nigeria's National Insurance Commission"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ICOBS, the Insurance: Conduct of Business sourcebook, is part of the UK FCA Handbook. In Nigeria, NAICOM regulates insurance under NIIRA 2025."
+ },
+ {
+  "id": "INS307-135",
+  "topic": "13. ICOBS and the Administration of Motor Insurance (UK)",
+  "question": "ICOBS applies to the sale and administration of:",
+  "options": {
+   "A": "Non-investment insurance, including motor",
+   "B": "Pension schemes only",
+   "C": "Bank loans and mortgages",
+   "D": "Life investment products only"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ICOBS covers non-investment insurance, such as motor and home insurance, sold or administered by insurers and intermediaries."
+ },
+ {
+  "id": "INS307-136",
+  "topic": "13. ICOBS and the Administration of Motor Insurance (UK)",
+  "question": "Under ICOBS, which customer receives the most protection?",
+  "options": {
+   "A": "A reinsurer buying protection",
+   "B": "A private motorist acting outside his trade (a consumer)",
+   "C": "A haulage company buying fleet cover",
+   "D": "A bank buying cover for the company cars used by its managers"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Many ICOBS rules protect all customers, but consumers (individuals acting outside their trade or profession) receive extra protection, such as the 14-day cancellation right."
+ },
+ {
+  "id": "INS307-137",
+  "topic": "13. ICOBS and the Administration of Motor Insurance (UK)",
+  "question": "Under ICOBS 6B, from 1 January 2022, the renewal price for consumer home and motor insurance must be:",
+  "options": {
+   "A": "Fixed for five years after the first purchase",
+   "B": "Set by the MIB for all insurers",
+   "C": "At least 10% higher than the previous year's price",
+   "D": "No greater than the equivalent new business price"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The pricing rule stops 'price walking': a renewing consumer may not be offered a price higher than the equivalent new business price for the same cover through the same channel."
+ },
+ {
+  "id": "INS307-138",
+  "topic": "13. ICOBS and the Administration of Motor Insurance (UK)",
+  "question": "The ICOBS 6B renewal pricing rule does NOT apply to:",
+  "options": {
+   "A": "Home insurance sold to consumers",
+   "B": "Commercial motor fleet policies",
+   "C": "Consumer motor policies sold online",
+   "D": "Private car policies sold to consumers"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Commercial motor fleet policies are outside the ICOBS 6B renewal pricing rule. The rule applies only to home and motor insurance sold to consumers."
+ },
+ {
+  "id": "INS307-139",
+  "topic": "13. ICOBS and the Administration of Motor Insurance (UK)",
+  "question": "A consumer buying private motor insurance in the UK may cancel without penalty within:",
+  "options": {
+   "A": "7 days",
+   "B": "14 days",
+   "C": "3 months",
+   "D": "30 days"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ICOBS 7 gives consumers buying general insurance a 14-day right to cancel without penalty and without giving reasons, paying only a proportionate premium for cover provided."
+ },
+ {
+  "id": "INS307-140",
+  "topic": "13. ICOBS and the Administration of Motor Insurance (UK)",
+  "question": "Which of these is one of the ICOBS 8.1 claims handling duties of an insurer?",
+  "options": {
+   "A": "Settle claims within 24 hours of notice",
+   "B": "Handle claims promptly and fairly",
+   "C": "Pay every claim without checking it",
+   "D": "Refer every claim to the MIB first"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ICOBS 8.1 requires the insurer to handle claims promptly and fairly, give reasonable guidance and progress information, not unreasonably reject claims, and settle promptly once terms are agreed."
+ },
+ {
+  "id": "INS307-141",
+  "topic": "13. ICOBS and the Administration of Motor Insurance (UK)",
+  "question": "ICOBS 8.2 contains special rules for motor vehicle liability insurers requiring, within three months of a third-party claim:",
+  "options": {
+   "A": "A reasoned offer, or a reasoned reply where liability is disputed",
+   "B": "Payment of the claim in full whatever the facts",
+   "C": "A court judgment before any offer is made",
+   "D": "Transfer of the claim to the claimant's own insurer for settlement"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ICOBS 8.2 follows the EU Fourth Directive's three-month rule: a reasoned offer where liability is not disputed and damages are quantified, or a reasoned reply, with interest on late offers."
+ },
+ {
+  "id": "INS307-142",
+  "topic": "13. ICOBS and the Administration of Motor Insurance (UK)",
+  "question": "Under ICOBS, a firm selling motor insurance must offer a contract consistent with the customer's:",
+  "options": {
+   "A": "Previous insurer's rates",
+   "B": "Political opinions",
+   "C": "Demands and needs",
+   "D": "Credit score"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Before the contract is concluded, the firm must identify the customer's demands and needs and offer only a contract consistent with them, for example including business use if he needs it."
+ },
+ {
+  "id": "INS307-143",
+  "topic": "13. ICOBS and the Administration of Motor Insurance (UK)",
+  "question": "Under NIIRA 2025, an admitted insurance claim in Nigeria must be settled within:",
+  "options": {
+   "A": "3 months of the judgment",
+   "B": "12 months of the accident",
+   "C": "14 days of notification",
+   "D": "60 days of notification"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NIIRA 2025 requires an admitted claim to be settled within 60 days of notification, and delay attracts penalties. The three-month rule is the EU and ICOBS rule for motor liability offers."
+ },
+ {
+  "id": "INS307-144",
+  "topic": "13. ICOBS and the Administration of Motor Insurance (UK)",
+  "question": "Which statement about protected NCD should a firm make clear to a customer under ICOBS information duties?",
+  "options": {
+   "A": "It allows unlimited claims every year",
+   "B": "It guarantees that the premium will never increase after a claim",
+   "C": "It protects the discount, not the premium, which can still rise",
+   "D": "It removes the excess from all claims"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The firm should make clear that protected NCD protects the discount, not the premium, which can still rise after a claim. Customers must get clear, fair and not misleading information."
+ }
+]

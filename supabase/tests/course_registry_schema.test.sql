@@ -7,8 +7,8 @@ select plan(36);
 
 select is(
   (select count(*)::int from public.courses),
-  71,
-  'the repository content registry contains exactly seventy-one identities: fifteen seeded, fifty-five official banks (the ACS213 copy among them) and one created for its study guide'
+  91,
+  'the repository content registry contains exactly ninety-one identities: fifteen seeded, seventy-five official banks (the ACS213, FIN313 and ACS317 copies among them) and one created for its study guide'
 );
 
 select is(
@@ -89,8 +89,30 @@ select is(
     'business-taxation-1', '7d843ff2-d7bf-5c6a-a911-b862f9281666',
     'mathematics-business-acs213', '5409efbc-1e37-5e00-ad80-5eeaf0dc4282',
     'liability-insurance', '4742048d-92c3-594e-b845-45f25b47f8b5'
+  ) || jsonb_build_object(
+    -- Ready Materials batches 5 and 6 (20261129120000-121900): 18 new banks and the FIN313 and ACS317 copies.
+    'business-start-up', '6df178a7-df2d-5d8c-93df-0f7605802da5',
+    'business-statistics-2', 'a3fbe0c1-5892-5860-b78f-fbc07ef9627d',
+    'differential-calculus-actuarial-science', 'f28c0deb-f2cf-5c07-9e31-4bcd89107714',
+    'e-commerce', '1b90e408-7aeb-527a-b924-556610a0230e',
+    'econometrics-finance', '92999a70-80e8-5bc3-9e18-4f669d34f7ec',
+    'entrepreneurship-finance', '68458bcc-1425-5c65-adc7-89d998743ae8',
+    'financial-management-fin-cm313', '5f57a698-9c07-5e69-a8bc-21c11802c6e6',
+    'financial-management-fin313', '21bb0532-6363-5955-a0d5-a9a85d734e7d',
+    'financial-systems-nigeria', 'b33ae6e9-50a1-58f2-ac9a-41b25fa89dc0',
+    'introductory-actuarial-finance', '372ec3a1-49da-546a-bc24-1ac356b50aea',
+    'management-financial-institutions', '0766faea-fb41-5779-a634-8795ef026647',
+    'management-theory', '4e90974f-dc08-5449-bd16-97c9c068c2f6',
+    'mathematical-statistics-actuarial-science', 'cddafc19-a02c-52eb-8361-cac9be9654a3',
+    'monetary-fiscal-policies', '0ef5c28e-abf5-5fae-9da1-07d73513851e',
+    'motor-insurance', '2aff08bb-3706-5bd6-95dc-4d475dd8b77b',
+    'principles-finance', 'fc5c6456-1bea-5ea7-b897-a5364e8383c3',
+    'production-operation-management', 'f1456a57-6d16-520f-8584-c98c4aac6ac0',
+    'research-methods-finance', '98f7dda9-97b1-5b87-98b4-e51614541eda',
+    'statistics-2', 'cab74409-dd83-5a21-bcb6-66467c843032',
+    'supply-chain-management', '07d2ba42-496f-5d75-8742-f77ed04d1351'
   ),
-  'all fifteen seeded identities keep their stable IDs, and the fifty-five official-bank identities and the study guide course are exact'
+  'all fifteen seeded identities keep their stable IDs, and the seventy-five official-bank identities and the study guide course are exact'
 );
 
 select is(
@@ -105,20 +127,20 @@ select is(
 
 select is(
   (select count(distinct content_key)::int from public.courses),
-  71,
+  91,
   'repository content keys remain unique'
 );
 
 select is(
   (select count(*)::int from public.institutional_courses),
-  165,
-  'the updated catalogue adds five distinct BUA identities and the eleven 300 Level identities (20261129102000), and retains historical identities'
+  174,
+  'the updated catalogue adds five distinct BUA identities, the eleven 300 Level identities (20261129102000) and the nine Finance 300 Level identities (20261129113000), and retains historical identities'
 );
 
 select ok(
   (
-    select count(distinct id) = 165
-      and count(distinct (course_code, display_title)) = 165
+    select count(distinct id) = 174
+      and count(distinct (course_code, display_title)) = 174
     from public.institutional_courses
   ),
   'institutional IDs and exact source code/title identities are unique'
@@ -142,8 +164,8 @@ select is(
     from public.institutional_courses
     where repository_course_id is not null
   ),
-  70,
-  'seventy confirmed catalogue-to-content links are established, fifty-five of them official banks and one a study guide course'
+  90,
+  'ninety confirmed catalogue-to-content links are established, seventy-five of them official banks and one a study guide course'
 );
 
 select is(
@@ -152,7 +174,7 @@ select is(
     from public.institutional_courses
     where repository_course_id is not null
   ),
-  70,
+  90,
   'confirmed content links are one-to-one'
 );
 
@@ -162,7 +184,7 @@ select is(
     from public.institutional_courses
     where repository_course_id is null
   ),
-  95,
+  84,
   'institutional catalogue courses may exist without repository content'
 );
 
@@ -194,9 +216,13 @@ select is(
     'ACC-CM203=corporate-governance-accounting-ethics',
     'ACC101=introduction-financial-accounting-1',
     'ACC121=introduction-cost-accounting',
+    'ACS-CM201=differential-calculus-actuarial-science',
+    'ACS-CM203=mathematical-statistics-actuarial-science',
+    'ACS-CM205=introductory-actuarial-finance',
     'ACS101=introduction-actuarial-science',
     'ACS207=economics-insurance',
     'ACS213=mathematics-business-acs213',
+    'ACS317=business-statistics-2',
     'AMS101=principles-management',
     'AMS103=introduction-computer',
     'BUA101=introduction-business-1',
@@ -207,7 +233,12 @@ select is(
     'BUA205=leadership-governance',
     'BUA216=introduction-financial-management',
     'BUA218=bua218',
+    'BUA303=management-theory',
     'BUA305=financial-management',
+    'BUA310=production-operation-management',
+    'BUA319=e-commerce',
+    'BUA321=business-start-up',
+    'BUA323=supply-chain-management',
     'ECO101=principles-economics-1',
     'ECO201=introduction-microeconomics',
     'ECO203=introduction-macroeconomics',
@@ -222,8 +253,14 @@ select is(
     'FIN-CM209=elements-banking',
     'FIN-CM215=applications-computer-finance',
     'FIN-CM217=law-banking',
+    'FIN-CM303=principles-finance',
+    'FIN-CM305=financial-systems-nigeria',
+    'FIN-CM313=financial-management-fin-cm313',
+    'FIN-CM315=management-financial-institutions',
+    'FIN-CM317=entrepreneurship-finance',
     'FIN101=introduction-finance',
     'FIN216=fundamentals-deposit-insurance',
+    'FIN313=financial-management-fin313',
     'GST111=use-of-english',
     'GST112=nigerian-peoples-and-culture',
     'GST212=philosophy-logic-human-existence',
@@ -234,8 +271,10 @@ select is(
     'INS301=risk-management-1',
     'INS303=property-pecuniary-insurance-1',
     'INS305=liability-insurance',
+    'INS307=motor-insurance',
     'LAG-ACS209=business-statistics-1',
     'LAG-ACS213=mathematics-business',
+    'LAG-ACS317=statistics-2',
     'LAG-BUA111=principles-marketing',
     'LAG-BUA123=marketing-communication',
     'LAG-BUA125=managerial-economics',
@@ -247,6 +286,9 @@ select is(
     'LAG-EHR210=foundation-employment-relations',
     'LAG-EHR213=international-labour-institutions',
     'LAG-FIN203=financial-planning-control',
+    'LAG-FIN321=research-methods-finance',
+    'LAG-FIN341=monetary-fiscal-policies',
+    'LAG-FIN343=econometrics-finance',
     'PRM101=introduction-procurement-1',
     'PRM201=procurement-planning-budgeting',
     'PRM203=project-quality-management-procurement',
@@ -261,7 +303,7 @@ select is(
     'TAX-CM223=business-taxation-2',
     'TAX-CM313=business-law-1-mercantile-law'
   ]::text[],
-  'the sixty-nine confirmed content links resolve to the exact repository identities'
+  'the ninety confirmed content links resolve to the exact repository identities'
 );
 
 select is(
@@ -297,8 +339,8 @@ select is(
 
 select is(
   (select count(*)::int from public.course_applicability),
-  279,
-  'the BUA correction replaces two mappings with five, the 300 Level courses add twelve, and all faculty-wide GST tuples are preserved'
+  288,
+  'the BUA correction replaces two mappings with five, the 300 Level courses add twelve, the Finance 300 Level courses nine, and all faculty-wide GST tuples are preserved'
 );
 
 select is(
@@ -390,12 +432,12 @@ select is(
     'actuarial-science=31',
     'business-administration=41',
     'ehrm=32',
-    'finance=31',
+    'finance=40',
     'insurance=40',
     'procurement=40',
     'taxation=35'
   ]::text[],
-  'department totals preserve the six prior sections, add the v1.1 source rows and the owner''s 300 Level First Semester rows for Insurance (10) and Taxation (2) (20261129102000)'
+  'department totals preserve the six prior sections, add the v1.1 source rows and the owner''s 300 Level First Semester rows for Insurance (10) and Taxation (2) (20261129102000) and Finance (9) (20261129113000)'
 );
 
 select is(
@@ -412,8 +454,8 @@ select is(
     join public.departments
       on departments.id = counts.department_id
   ),
-  array['business-administration=8', 'insurance=10', 'taxation=2']::text[],
-  'exactly eight approved BUA 300L First Semester mappings exist, beside the owner''s Insurance and Taxation 300 Level First Semester courses (20261129102000)'
+  array['business-administration=8', 'finance=9', 'insurance=10', 'taxation=2']::text[],
+  'exactly eight approved BUA 300L First Semester mappings exist, beside the owner''s Insurance and Taxation (20261129102000) and Finance (20261129113000) 300 Level First Semester courses'
 );
 
 select is(
@@ -588,8 +630,8 @@ select is(
       on institutional_courses.id = course_applicability.institutional_course_id
     where institutional_courses.repository_course_id is not null
   ),
-  145,
-  'the approved links expose existing mappings without adding applicability: 45 before, plus 58 for the nineteen official banks, 2 for the course a study guide created, 9 for the nine Ready Materials batch 2 banks, 30 for the twenty-seven courses of Ready Materials batch 3 and the follow-up pack, and 1 for TAX-CM313 on Taxation 300 Level'
+  165,
+  'the approved links expose existing mappings without adding applicability: 45 before, plus 58 for the nineteen official banks, 2 for the course a study guide created, 9 for the nine Ready Materials batch 2 banks, 30 for the twenty-seven courses of Ready Materials batch 3 and the follow-up pack, 1 for TAX-CM313 on Taxation 300 Level, and 20 for the twenty courses of Ready Materials batches 5 and 6'
 );
 
 select is(
@@ -672,19 +714,28 @@ select is(
       'applications-computer-finance',
       'business-law-1-mercantile-law',
       'business-mathematics',
+      'business-start-up',
       'business-statistics-1',
+      'business-statistics-2',
       'business-taxation-1',
       'business-taxation-2',
       'constitutional-law-1',
       'consumer-behaviour',
       'corporate-governance-accounting-ethics',
+      'differential-calculus-actuarial-science',
+      'e-commerce',
+      'econometrics-finance',
       'economics-insurance',
       'elements-banking',
       'elements-labour-management-relations',
+      'entrepreneurship-finance',
       'essentials-supply-chain-management',
       'financial-accounting-1',
       'financial-management',
+      'financial-management-fin-cm313',
+      'financial-management-fin313',
       'financial-planning-control',
+      'financial-systems-nigeria',
       'foundation-employment-relations',
       'fundamentals-deposit-insurance',
       'human-resource-planning-administration',
@@ -706,32 +757,43 @@ select is(
       'introduction-procurement-1',
       'introduction-sociology-1',
       'introduction-taxation-1',
+      'introductory-actuarial-finance',
       'labour-history',
       'law-banking',
       'law-tort',
       'legal-methods-1',
       'liability-insurance',
       'life-assurance',
+      'management-financial-institutions',
+      'management-theory',
       'managerial-economics',
       'marketing-communication',
+      'mathematical-statistics-actuarial-science',
       'mathematics-business',
       'mathematics-business-acs213',
+      'monetary-fiscal-policies',
+      'motor-insurance',
       'nigeria-legal-system-1',
       'operations-management',
       'principles-economics',
       'principles-economics-1',
+      'principles-finance',
       'principles-management',
       'principles-marketing',
       'procurement-planning-budgeting',
+      'production-operation-management',
       'project-quality-management-procurement',
       'property-pecuniary-insurance-1',
       'public-sector-human-resource-management',
+      'research-methods-finance',
       'risk-management-1',
+      'statistics-2',
       'structure-nigerian-economy',
+      'supply-chain-management',
       'trade-unions-employers-associations'
     ]::text[]
   ),
-  'seeded sharing classifications remain exactly intact; the fifty-five official-bank identities and the study guide course are unresolved'
+  'seeded sharing classifications remain exactly intact; the seventy-five official-bank identities and the study guide course are unresolved'
 );
 
 select is(
