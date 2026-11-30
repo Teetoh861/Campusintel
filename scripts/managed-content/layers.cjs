@@ -5,13 +5,15 @@
 // 3 and the final banks: revisions of batch 2's banks in place, new courses, copies on new courses); the owner's updates
 // to guides already on the site (new home pages, and three whole guides); and the imports after those (the merged banks'
 // revisions, which relink guide notes from the revision they publish then, the copies' revisions, and Ready Materials
-// batches 5 and 6).
+// batches 5 and 6; the owner's guides of 30 Nov 2026: FIN101's topic names restored in its bank and its copy's, ECO201's
+// first guide); and last the guides that take the place of a whole guide on the site (FIN101's, and FIN-CM101's copy).
 const assert = require('node:assert/strict')
 const { buildManifest } = require('./source-manifest.cjs')
 const { buildImports } = require('./official-banks.cjs')
 const { overviewRevisions } = require('./overview-revisions.cjs')
 const { guideCopyPlans, guidePlans, guideRelink, guideRelinkV2 } = require('./study-guides.cjs')
 const { guideUpdatePlans, guideUpdateStateSql, guidesWithUpdates, publishedWithGuideUpdates } = require('./guide-updates.cjs')
+const { guideReplacementPlans, guidesWithReplacements, publishedWithGuideReplacements } = require('./guide-replacements.cjs')
 const { REVISION_ACTOR } = require('./official-banks.cjs')
 const { GUIDE_UPDATE_MIGRATION } = require('./study-guides/updates.cjs')
 const { OWNER_RULE_MIGRATION, ownerRulePlan, publishedAfter, publishedBefore, publishedWithCopies,
@@ -84,25 +86,32 @@ ${guideUpdateStateSql([REVISION_ACTOR])}`].filter(Boolean).join('\n')
     onRewritten.extraRevoke = [onRewritten.extraRevoke, 'private.study_guide_update_state(uuid, text, jsonb, jsonb, uuid, uuid)']
       .filter(Boolean).join(', ')
   }
+  // The guides that take the place of a whole guide on the site (30 Nov 2026), after every bank revision before them: each
+  // retires the notes of the guide it replaces at the revision each publishes then, and its own notes publish revision one.
+  const replacements = guideReplacementPlans([...allGuides, ...allGuideCopies], [...plans, ...copies, ...later], noteState, updates)
+  assert.ok(replacements.every(plan => later.every(bank => bank.migration < plan.migration)), 'the guide replacements follow every bank import')
+  for (const plan of replacements) for (const note of plan.notes) noteState.set(note.itemId, { payload: note.payload, revision: 1 })
   const before = publishedBefore(manifest, plans, revisions, guides)
   const rule = ownerRulePlan(before, guides)
-  // The later imports before the updates, the updates, then the later imports after them.
+  // The later imports before the updates, the updates, the later imports after them, then the replacements.
   const earlierLater = plan => plan.migration < GUIDE_UPDATE_MIGRATION
   const laterGuidesAll = [...laterGuides, ...laterGuideCopies]
-  const after = publishedWithLater(publishedWithGuideUpdates(publishedWithLater(publishedWithCopies(publishedAfter(before, rule),
-    copies, guideCopies), later.filter(earlierLater), laterGuidesAll.filter(earlierLater)), updates),
-  later.filter(plan => !earlierLater(plan)), laterGuidesAll.filter(plan => !earlierLater(plan)))
+  const after = publishedWithGuideReplacements(publishedWithLater(publishedWithGuideUpdates(publishedWithLater(publishedWithCopies(
+    publishedAfter(before, rule), copies, guideCopies), later.filter(earlierLater), laterGuidesAll.filter(earlierLater)), updates),
+  later.filter(plan => !earlierLater(plan)), laterGuidesAll.filter(plan => !earlierLater(plan))), replacements)
   // Every note at the revision its last layer published; the relinked ones are those a bank import moved.
   const noteRevision = new Map([...noteState].filter(([, state]) => state.revision > 1).map(([id, state]) => [id, state.revision]))
   const relinkIds = new Set(later.flatMap(plan => (plan.relink?.notes ?? []).map(note => note.itemId)))
   const relinked = new Map([...noteState].filter(([id]) => relinkIds.has(id)).map(([id, state]) => [id, state.payload]))
   const relinkedRevision = new Map([...noteRevision].filter(([id]) => relinkIds.has(id)))
-  const now = list => list.map(plan => ({ ...plan, notes: plan.notes.map(note => ({ ...note, payload: noteState.get(note.itemId).payload })) }))
+  // A guide a replacement took the place of publishes the replacement's notes now (guide-replacements.cjs).
+  const now = list => guidesWithReplacements(list, replacements)
+    .map(plan => ({ ...plan, notes: plan.notes.map(note => ({ ...note, payload: noteState.get(note.itemId).payload })) }))
   const guidesNow = now(guidesWithUpdates(guides, updates))
   const laterGuidesNow = now(guidesWithUpdates(laterGuides, updates))
   return { manifest, banks, plans, copies, later, revisions, allGuides, guides, laterGuides, guideCopies, laterGuideCopies,
     before, rule, after, relinked, relinkedRevision, noteRevision, guidesNow, laterGuidesNow,
-    guideCopiesNow: now(guideCopies), laterGuideCopiesNow: now(laterGuideCopies), updates }
+    guideCopiesNow: now(guideCopies), laterGuideCopiesNow: now(laterGuideCopies), updates, replacements }
 }
 
 module.exports = { contentLayers }

@@ -329,15 +329,61 @@ test('a merged bank is refused when a kept answer, a site question, the order or
   assert.throws(() => planImport(bua, manifest, reworded, identity, before), /BUA305 BUA305-003: the fields her update list names/)
 })
 
+test('FIN101\'s topic names (30 Nov 2026): her names for topics 3, 4, 7 and 8 again, and nothing else changes', () => {
+  const { REVISION_ACTOR, buildImports, publishedCbt } = require('./official-banks.cjs')
+  const { IMPORTS } = require('./official-banks/imports.cjs')
+  const manifest = buildManifest()
+  const identity = loadIdentityMap()
+  const { plans, copies, later } = buildImports(manifest)
+  const all = [...plans, ...copies, ...later]
+  const plan = later.find(entry => entry.code === 'FIN101' && entry.topicNames)
+  const previous = all.find(entry => entry.migration === plan.revises)
+  // Her file's names, in her numbering, which her 8-topic guide's titles are.
+  assert.deepEqual(plan.sections, ['Overview of Finance', 'Objective of a Firm', 'Analysis of Risk in Financial Decision',
+    'Foundation to Financial Mathematics', 'Financial Statement Analysis', 'Financial Ratio Analysis', 'Introduction to Financial Market',
+    'Forms of a Business Firm'])
+  assert.deepEqual([plan.actor, plan.counts], [REVISION_ACTOR, { published: 381, kept: 381, revised: 220, retired: 0, added: 0, bank: 381 }])
+  // Every question keeps its item, question id, text, options, answer and explanation, and stays in its topic: only the
+  // topic's name changes, for the 220 questions of the four topics, each at the revision after the one it had.
+  const live = new Map(publishedCbt(previous).map(record => [record.itemId, record]))
+  const renamed = Object.keys(plan.topics)
+  for (const row of plan.keep) {
+    const record = live.get(row.itemId)
+    assert.equal(row.questionId, record.questionId)
+    assert.equal(row.revise, renamed.includes(record.payload.section), row.bankId)
+    assert.deepEqual(row.payload, { ...record.payload, section: plan.topics[record.payload.section] ?? record.payload.section }, row.bankId)
+    assert.equal(row.revision, row.revise ? record.revision + 1 : record.revision, row.bankId)
+  }
+  // 142 of them had a revision two (the merged bank's), so that revision's function is defined again.
+  assert.deepEqual([plan.keep.filter(row => row.revise && row.from === 2).length, plan.redefines?.migration, plan.extraRevoke],
+    [142, previous.migration, `private.${previous.functionName}(text)`])
+  // A question its file moves to another topic, or whose answer differs, is refused, and so is a topic split in two.
+  const entry = IMPORTS.find(row => row.code === 'FIN101' && row.topicNames)
+  const earlier = all.filter(other => other.migration < entry.migration)
+  const bank = bankFor(banks, 'FIN101', entry.batch)
+  const withBank = change => new Map([...banks].map(([file, value]) => [file, file === bank.file
+    ? { ...value, questions: value.questions.map((question, at) => change(question, at)) } : value]))
+  const first = bank.questions.findIndex(question => question.payload.section === 'Forms of a Business Firm')
+  assert.throws(() => planImport(entry, manifest, withBank((question, at) => at === first
+    ? { ...question, payload: { ...question.payload, section: 'Overview of Finance' } } : question), identity, earlier),
+  /topic "Forms of Business Firm" would become two topics/)
+  assert.throws(() => planImport(entry, manifest, withBank((question, at) => at === first
+    ? { ...question, payload: { ...question.payload, correctOption: (question.payload.correctOption + 1) % 4 } } : question), identity, earlier),
+  /only its topic's name changes/)
+  assert.throws(() => planImport({ ...entry, topics: { ...entry.topics, 'Overview of Finance': 'Overview' } }, manifest, banks, identity, earlier),
+    /the topics it renames/)
+})
+
 test('the copies follow their sources\' revisions: each is its source\'s bank exactly again, with ids of its own', () => {
   const { buildImports, publishedCbt } = require('./official-banks.cjs')
   const manifest = buildManifest()
   const { plans, copies, later } = buildImports(manifest)
   const all = [...plans, ...copies, ...later]
   const revisions = later.filter(plan => plan.copyOf && plan.revises)
+  // FIN-CM101 follows both of FIN101's revisions: the merged bank (29 Nov 2026), then its topic names (30 Nov 2026).
   assert.deepEqual(revisions.map(plan => [plan.code, plan.copyOf, plan.counts.bank, plan.counts.retired, plan.counts.added]), [
     ['BUA203', 'LAG-ACS209', 899, 4, 39], ['LAG-BUA210', 'LAG-ACS213', 1284, 5, 27], ['ACS213', 'LAG-ACS213', 1284, 5, 27],
-    ['FIN-CM101', 'FIN101', 381, 7, 83]])
+    ['FIN-CM101', 'FIN101', 381, 7, 83], ['FIN-CM101', 'FIN101', 381, 0, 0]])
   for (const plan of revisions) {
     const source = all.find(entry => entry.migration === plan.source)
     assert.deepEqual(publishedCbt(plan).map(row => [row.sourceKey, row.payload]), publishedCbt(source).map(row => [row.sourceKey, row.payload]))

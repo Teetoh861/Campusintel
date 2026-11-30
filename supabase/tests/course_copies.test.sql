@@ -189,7 +189,7 @@ select is((select jsonb_agg(jsonb_build_array(course_code, display_title)) from 
   where repository_course_id = '203d7e61-c829-5419-a664-5a478e05a8a6'::uuid), $expected$[["FIN101","Introduction to Finance"]]$expected$::jsonb,
   'FIN101: its course is linked once, as before');
 select is(pg_temp.count('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid, 'cbt_question'), 381, 'FIN-CM101: 381 questions are published');
-select is(pg_temp.count('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid, 'note'), 7, 'FIN-CM101: 7 notes are published');
+select is(pg_temp.count('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid, 'note'), 8, 'FIN-CM101: 8 notes are published');
 select is((select count(*)::integer from public.managed_content_items where course_id = 'b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid
   and kind in ('theory_question', 'model_answer', 'rubric', 'course_overview') and published_revision is not null), 0,
   'FIN-CM101: no theory and no overview are published');
@@ -202,11 +202,11 @@ select is((select count(*)::integer from pg_temp.published('b970264d-5f87-5f95-9
 select is(pg_temp.count('203d7e61-c829-5419-a664-5a478e05a8a6'::uuid, 'cbt_question'), 381, 'FIN101: its 381 questions, as before');
 select is((select count(*)::integer from pg_temp.published('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid, 'note') c
   join pg_temp.published('203d7e61-c829-5419-a664-5a478e05a8a6'::uuid, 'note') s using (source_key)
-  where c.payload = s.payload - 'theory' and c.place is not distinct from s.place), 7,
+  where c.payload = s.payload - 'theory' and c.place is not distinct from s.place), 8,
   'FIN-CM101: each note is FIN101''s exactly, in the same place, but for its link to a withdrawn theory question');
-select is(pg_temp.count('203d7e61-c829-5419-a664-5a478e05a8a6'::uuid, 'note'), 7, 'FIN101: its 7 notes, as before');
+select is(pg_temp.count('203d7e61-c829-5419-a664-5a478e05a8a6'::uuid, 'note'), 8, 'FIN101: its 8 notes, as before');
 select is((select count(distinct n.item_id)::integer from private.note_passages n join public.managed_content_items i on i.id = n.item_id
-  and n.revision = i.published_revision where i.course_id = 'b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid and i.kind = 'note'), 7,
+  and n.revision = i.published_revision where i.course_id = 'b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid and i.kind = 'note'), 8,
   'FIN-CM101: Campus Bot reads every note: each has its passages');
 select is((select count(*)::integer from public.managed_content_items c join public.managed_content_items s
   on s.id = c.id or s.question_id = c.question_id where c.course_id = 'b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid and s.course_id = '203d7e61-c829-5419-a664-5a478e05a8a6'::uuid), 0,
@@ -226,13 +226,13 @@ select pg_temp.student(5, 'FIN-CM101', '200-level');
 select pg_temp.student(6, 'FIN101', '100-level');
 set local role authenticated;
 set local request.jwt.claims = '{"sub":"c0b10000-0000-4000-8000-000000000005","role":"authenticated","session_id":"c0b20000-0000-4000-8000-000000000005"}';
-select is((select count(*)::integer from public.read_published_managed_content('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid) where kind = 'note'), 7,
-  'FIN-CM101: a student of its department reads its 7 notes');
+select is((select count(*)::integer from public.read_published_managed_content('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid) where kind = 'note'), 8,
+  'FIN-CM101: a student of its department reads its 8 notes');
 select is((select bank_size from public.published_cbt_summary(array['b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid])), 381,
   'FIN-CM101: and practises its 381 questions');
 set local request.jwt.claims = '{"sub":"c0b10000-0000-4000-8000-000000000006","role":"authenticated","session_id":"c0b20000-0000-4000-8000-000000000006"}';
 select is((select count(*)::integer from public.read_published_managed_content('203d7e61-c829-5419-a664-5a478e05a8a6'::uuid) where kind = 'note'),
-  7, 'FIN101: a student of its department reads its 7 notes, as before');
+  8, 'FIN101: a student of its department reads its 8 notes, as before');
 select is((select bank_size from public.published_cbt_summary(array['203d7e61-c829-5419-a664-5a478e05a8a6'::uuid])), 381,
   'FIN101: and practises its 381 questions, as before');
 select throws_ok($$select * from public.published_cbt_summary(array['b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid])$$, 'CI403', null,
@@ -455,13 +455,16 @@ select throws_ok($$select private.owner_content_rule('apply')$$, 'P0001',
   'while the copies are published, the owner content rule does not run again');
 select throws_ok($$select private.owner_content_rule('rollback')$$, 'P0001',
   'Owner content rule: business-statistics cbt_question is not what this rule published', 'nor roll back');
-select is(array[private.official_bank_bua305_revision('rollback'), private.official_bank_fin_cm101_revision('rollback'), private.official_bank_acs213_revision('rollback'),
-    private.official_bank_lag_bua210_revision('rollback'), private.official_bank_bua203_revision('rollback'), private.official_bank_pul101_revision('rollback'),
-    private.official_bank_lag_acs213_revision('rollback'), private.official_bank_ins101_revision('rollback'), private.official_bank_lag_acs209_revision('rollback'),
-    private.official_bank_fin101_revision('rollback'), private.official_bank_fin_cm209_revision('rollback'), private.official_bank_eco201_revision('rollback'),
-    private.official_bank_eco101_revision('rollback'), private.official_bank_ams103_revision('rollback'), private.official_bank_acs101_revision('rollback'),
-    private.official_bank_acc101_revision('rollback'), private.official_bank_acc_cm201_revision('rollback'), private.official_bank_soc101_revision('rollback')],
-  array_fill('rolled-back'::text, array[18]), 'the 18 bank revisions of 29 Nov 2026 (20261129113100-20261129114800) rolled back for this test');
+select is(array[private.study_guide('study_guide_fin_cm101_replacement', 'rollback'), private.study_guide('study_guide_fin101_replacement', 'rollback')],
+  array_fill('rolled-back'::text, array[2]), 'the 2 study guide replacements of 30 Nov 2026 (20261130100200-20261130100300) rolled back for this test');
+select is(array[private.official_bank_fin_cm101_topic_names_revision('rollback'), private.official_bank_fin101_topic_names_revision('rollback'), private.official_bank_bua305_revision('rollback'),
+    private.official_bank_fin_cm101_revision('rollback'), private.official_bank_acs213_revision('rollback'), private.official_bank_lag_bua210_revision('rollback'),
+    private.official_bank_bua203_revision('rollback'), private.official_bank_pul101_revision('rollback'), private.official_bank_lag_acs213_revision('rollback'),
+    private.official_bank_ins101_revision('rollback'), private.official_bank_lag_acs209_revision('rollback'), private.official_bank_fin101_revision('rollback'),
+    private.official_bank_fin_cm209_revision('rollback'), private.official_bank_eco201_revision('rollback'), private.official_bank_eco101_revision('rollback'),
+    private.official_bank_ams103_revision('rollback'), private.official_bank_acs101_revision('rollback'), private.official_bank_acc101_revision('rollback'),
+    private.official_bank_acc_cm201_revision('rollback'), private.official_bank_soc101_revision('rollback')],
+  array_fill('rolled-back'::text, array[20]), 'the 20 bank revisions of 29 and 30 Nov 2026 (20261129113100-20261130100100) rolled back for this test');
 select is(array[private.official_bank_lag_bua221('rollback'), private.official_bank_ent211_revision('rollback'), private.official_bank_ent211_replacement('rollback')],
   array_fill('rolled-back'::text, array[3]), 'the LAG-BUA221 bank (20261129104500), ENT211 bank revision (20261129102300) and ENT211 bank replacement (20261129100900) rolled back for this test');
 select is(array[private.study_guide('study_guide_bua203', 'rollback'), private.study_guide('study_guide_lag_bua210', 'rollback'),

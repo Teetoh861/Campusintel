@@ -14,6 +14,7 @@ const { buildImports } = require('../official-banks.cjs')
 const { GUIDE_ACTOR, IMPORTS_MIGRATION, assessmentLines, coursesModule, guideDocument, guidePlan, guidePlans, migrationSql, readGuide } = require('../study-guides.cjs')
 const { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING } = require('./imports.cjs')
 const { GUIDE_UPDATE_MIGRATION } = require('./updates.cjs')
+const { GUIDE_REPLACEMENTS } = require('./replacements.cjs')
 
 const manifest = buildManifest()
 // The 19 guides the owner content rule was written against (`guides`), and the nine imported after it (`laterGuides`),
@@ -275,7 +276,7 @@ test('each import is its own migration, after the newest on origin, in statement
   const names = fs.readdirSync(directory).filter(name => /_study_guide_/.test(name)).sort()
   assert.deepEqual(names, ['20261112110000_study_guide_notes.sql', '20261112120000_study_guide_gst111.sql', IMPORTS_MIGRATION,
     ...later.map(plan => plan.migration), ...[...GUIDE_COPIES.map(entry => entry.migration), ...laterGuides.map(plan => plan.migration),
-      GUIDE_UPDATE_MIGRATION].sort()],
+      GUIDE_UPDATE_MIGRATION, ...GUIDE_REPLACEMENTS.map(entry => entry.migration)].sort()],
   'no other study guide migration exists')
   assert.deepEqual(GUIDE_IMPORTS.map(entry => entry.migration), [...guides, ...laterGuides].map(plan => plan.migration))
 })
@@ -469,7 +470,7 @@ test('Ready Materials batches 5 and 6 (29 Nov 2026): 19 guides, each on its cour
   const { OWNER_RULE_MIGRATION } = require('../owner-rule.cjs')
   const { EXAM_LINE } = require('./updates.cjs')
   const directory = path.join(root, 'supabase/migrations')
-  const batch = laterGuides.filter(plan => plan.migration > '20261129113000')
+  const batch = laterGuides.filter(plan => plan.migration > '20261129113000' && plan.migration < '20261130000000')
   assert.deepEqual(batch.map(plan => [plan.code, plan.notes.length]), [['LAG-ACS317', 10], ['LAG-FIN321', 14], ['LAG-FIN341', 14],
     ['LAG-FIN343', 14], ['FIN-CM303', 17], ['FIN-CM305', 15], ['FIN-CM313', 14], ['FIN-CM315', 13], ['FIN-CM317', 11],
     ['BUA303', 13], ['BUA310', 9], ['BUA319', 10], ['BUA321', 10], ['BUA305', 18], ['BUA323', 13], ['ACS-CM201', 14],
@@ -496,7 +497,8 @@ test('Ready Materials batches 5 and 6 (29 Nov 2026): 19 guides, each on its cour
 test('the merged banks (29 Nov 2026): each guide\'s buttons follow its bank\'s new topics one to one, from the revision each note publishes', () => {
   const { jsonbMd5 } = require('../owner-rule.cjs')
   const layers = require('../layers.cjs').contentLayers(manifest)
-  const relinked = layers.later.filter(plan => plan.v2)
+  // The revisions of 29 Nov 2026; FIN101's topic names and FIN-CM101's, which follow on 30 Nov, are tested below.
+  const relinked = layers.later.filter(plan => plan.v2 && plan.migration < '20261130000000')
   const changed = Object.fromEntries(relinked.map(plan => [plan.code, (plan.relink?.notes ?? []).map(note => `${note.position}@${note.base}`)]))
   assert.deepEqual(changed, { SOC101: ['1@1', '2@1', '3@1', '4@1', '5@1', '6@1', '7@1'], 'ACC-CM201': ['1@1', '2@1', '5@1', '7@1'],
     ACC101: ['1@1', '2@1', '3@1', '4@1', '6@1', '7@1'], ACS101: ['4@1'], AMS103: ['2@1', '3@1', '5@1', '7@1', '9@1', '10@1'],
@@ -506,12 +508,15 @@ test('the merged banks (29 Nov 2026): each guide\'s buttons follow its bank\'s n
   const all = [...layers.guidesNow, ...layers.laterGuidesNow, ...layers.guideCopiesNow, ...layers.laterGuideCopiesNow]
   for (const plan of relinked.filter(entry => entry.code !== 'ECO201' && entry.code !== 'BUA305')) {
     const now = all.find(entry => entry.courseId === plan.courseId)
-    // Each topic opens the bank topic named as it is; FIN101's topic 5 also opens its "Financial Ratio Analysis".
+    // Each topic opens the bank topic named as it is; FIN101's topic 5 also opens its "Financial Ratio Analysis". FIN101's
+    // guide and FIN-CM101's copy publish the guide that took their place on 30 Nov 2026 (tested below).
     const expected = now.notes.map(note => note.payload.title === 'Financial Statement Analysis' && plan.sections.includes('Financial Ratio Analysis')
       ? [['Financial Statement Analysis', true], ['Financial Ratio Analysis', true]] : [[note.payload.title, false]])
-    assert.ok(expected.flat().every(([topic]) => plan.sections.includes(topic)) && new Set(expected.flat().map(([topic]) => topic)).size
-      === plan.sections.length, `${plan.code}: every topic of the bank has one button`)
-    assert.deepEqual(now.notes.map(note => note.payload.practice.map(entry => [entry.topic, entry.named])), expected, plan.code)
+    if (!now.replacedBy) {
+      assert.ok(expected.flat().every(([topic]) => plan.sections.includes(topic)) && new Set(expected.flat().map(([topic]) => topic)).size
+        === plan.sections.length, `${plan.code}: every topic of the bank has one button`)
+      assert.deepEqual(now.notes.map(note => note.payload.practice.map(entry => [entry.topic, entry.named])), expected, plan.code)
+    }
     // Each relinked note is its base revision with the new buttons, and nothing else changes.
     for (const note of plan.relink?.notes ?? []) {
       const { practice, ...rest } = note.payload
@@ -523,4 +528,62 @@ test('the merged banks (29 Nov 2026): each guide\'s buttons follow its bank\'s n
   }
   // A guide topic whose title is its bank topic's needs no new revision (LAG-ACS209 and its BUA203 copy, eight topics each).
   assert.deepEqual(['LAG-ACS209', 'BUA203'].map(code => layers.later.find(plan => plan.v2 && plan.code === code).relink), [null, null])
+})
+
+test('the owner\'s guides of 30 Nov 2026: FIN101\'s 8 topics in place of its 7, FIN-CM101 following, and ECO201\'s first guide', () => {
+  const { EXAM_LINE } = require('./updates.cjs')
+  const { GUIDE_REPLACEMENT_ACTOR } = require('./replacements.cjs')
+  const layers = require('../layers.cjs').contentLayers(manifest)
+  const directory = path.join(root, 'supabase/migrations')
+  // Her names for FIN101's topics 3, 4, 7 and 8 (official-banks/imports.cjs): the 7-topic guide's buttons follow them first.
+  const names = layers.later.filter(plan => plan.topicNames || (plan.copyOf === 'FIN101' && plan.migration > '20261130000000'))
+  assert.deepEqual(names.map(plan => [plan.code, (plan.relink?.notes ?? []).map(note => `${note.position}@${note.base}`)]),
+    [['FIN101', ['3@1', '4@1', '6@1', '7@1']], ['FIN-CM101', ['3@1', '4@1', '6@1', '7@1']]])
+  const herTopics = ['Overview of Finance', 'Objective of a Firm', 'Analysis of Risk in Financial Decision',
+    'Foundation to Financial Mathematics', 'Financial Statement Analysis', 'Financial Ratio Analysis', 'Introduction to Financial Market',
+    'Forms of a Business Firm']
+  assert.deepEqual(names.map(plan => plan.sections), [herTopics, herTopics])
+  assert.deepEqual(names[0].relink.notes.map(note => note.practice.map(entry => entry.topic)),
+    [['Analysis of Risk in Financial Decision'], ['Foundation to Financial Mathematics'], ['Introduction to Financial Market'],
+      ['Forms of a Business Firm']])
+  // Then her 8-topic guide takes the 7-topic guide's place: its notes are new items, each topic opening the practice topic
+  // of the same number (topic 6, Financial Ratio Analysis, its own); the 7 notes it replaces are retired at the revision
+  // each publishes; the overview publishes her new line about the exam, her 8 outcomes and the rest of how it is assessed.
+  const [fin, copy] = layers.replacements
+  assert.deepEqual(layers.replacements.map(plan => [plan.code, plan.migration, plan.actor, plan.notes.length, plan.retire.map(row => row.revision)]), [
+    ['FIN101', '20261130100200_study_guide_fin101_replacement.sql', GUIDE_REPLACEMENT_ACTOR, 8, [1, 2, 2, 2, 2, 2, 2]],
+    ['FIN-CM101', '20261130100300_study_guide_fin_cm101_replacement.sql', GUIDE_REPLACEMENT_ACTOR, 8, [1, 2, 2, 2, 2, 2, 2]]])
+  assert.deepEqual(fin.notes.map(note => [note.sourceKey, note.position, note.payload.title, note.payload.practice]),
+    herTopics.map((title, index) => [`guide-2-topic:${index + 1}`, index + 1, title, [{ topic: title, named: false }]]))
+  assert.ok(layers.replacements.every(plan => plan.theory.length === 0 && plan.notes.every(note => !('theory' in note.payload))))
+  assert.deepEqual(fin.retire.map(row => row.itemId), guide('FIN101').notes.map(note => note.itemId))
+  assert.deepEqual([fin.overview.before.body, fin.overview.after.title, fin.overview.after.body, fin.overview.after.outcomes.length,
+    fin.overview.after.assessment], ['Every topic is examinable.', 'Introduction to Finance', EXAM_LINE, 8,
+    ['Continuous assessment (tests and assignments) and a final exam.',
+      'Expect calculations as well as definitions and explanations. Keep a calculator with you.',
+      'You need at least 65% lecture attendance to sit the exam.']])
+  // FIN-CM101's copy publishes FIN101's new notes exactly on its own course, with no overview.
+  assert.deepEqual(copy.notes.map(note => [note.sourceKey, note.position, note.payload]), fin.notes.map(note => [note.sourceKey, note.position, note.payload]))
+  assert.ok(copy.notes.every(note => !fin.notes.some(other => other.itemId === note.itemId)) && copy.overview === null)
+  // The 7-topic guide's own import still reads the files it was written against (superseded/FIN101/), so its migration is
+  // the one applied; what FIN101 publishes now is the replacement's.
+  assert.deepEqual(guide('FIN101').notes.map(note => note.payload.title), ['Overview of Finance', 'Objective of a Firm',
+    'Analysis of Risk in Financial Decisions', 'Foundation of Financial Mathematics', 'Financial Statement Analysis',
+    'Introduction to Financial Markets', 'Forms of Business Firm'])
+  assert.equal(readGuide('FIN101').topics.length, 7)
+  assert.equal(readGuide('FIN101', false).topics.length, 8)
+  assert.deepEqual(layers.guidesNow.find(plan => plan.code === 'FIN101').notes.map(note => note.payload.title), herTopics)
+  for (const plan of layers.replacements) {
+    assert.equal(fs.readFileSync(path.join(directory, plan.migration), 'utf8'), migrationSql(plan), plan.migration)
+    assert.equal(guideDocument(plan).actor, GUIDE_REPLACEMENT_ACTOR)
+  }
+  // ECO201's first guide: its 12 topics are its bank's 12, by number and name, on the course its bank created.
+  const eco = guide('ECO201')
+  const ecoBank = banks.filter(plan => plan.code === 'ECO201').at(-1)
+  assert.deepEqual([eco.migration, eco.notes.length, eco.theory.length, eco.overview.create], ['20261130100400_study_guide_eco201.sql', 12, 0, true])
+  assert.deepEqual(eco.notes.map(note => [note.payload.title, note.payload.practice]), ecoBank.sections.map(title => [title, [{ topic: title, named: false }]]))
+  assert.deepEqual([eco.overview.after.title, eco.overview.after.body, eco.overview.after.outcomes.length, eco.overview.after.assessment],
+    ['Introduction to Microeconomics', EXAM_LINE, 12, ['Continuous assessment (tests and assignments): 30 marks.', 'Final exam: 70 marks.',
+      'Keep a calculator with you.', 'You need at least 65% lecture attendance to sit the exam.']])
+  assert.equal(fs.readFileSync(path.join(directory, eco.migration), 'utf8'), migrationSql(eco), eco.migration)
 })

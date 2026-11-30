@@ -5,13 +5,19 @@ const assert = require('node:assert/strict')
 const fs = require('node:fs')
 const { SOURCE_DIR, assessmentLines, guideTopicPayload, readGuide } = require('../study-guides.cjs')
 const { plainInline } = require('./parse.cjs')
+const { GUIDE_REPLACEMENTS } = require('./replacements.cjs')
+
+// Every guide as its import read it, and a guide that took the place of one (FIN 101, 30 Nov 2026) as its current files have it.
+const replacing = GUIDE_REPLACEMENTS.filter(entry => !entry.copyOf).map(entry => entry.code)
+const everyGuide = () => [...fs.readdirSync(SOURCE_DIR).sort().map(code => [code, readGuide(code)]),
+  ...replacing.map(code => [code, readGuide(code, false)])]
 
 const QUESTION = '11111111-1111-4111-8111-111111111111'
 
-test('"What you must know" gains a capital first letter and nothing else, in all 773 topics', () => {
+test('"What you must know" gains a capital first letter and nothing else, in all 793 topics', () => {
   let topics = 0
-  for (const code of fs.readdirSync(SOURCE_DIR).sort()) {
-    for (const topic of readGuide(code).topics) {
+  for (const [code, guide] of everyGuide()) {
+    for (const topic of guide.topics) {
       const source = plainInline(topic.mustKnow)
       const payload = guideTopicPayload(topic, QUESTION, [])
       const [first, ...rest] = Array.from(source)
@@ -23,7 +29,8 @@ test('"What you must know" gains a capital first letter and nothing else, in all
       topics++
     }
   }
-  assert.equal(topics, 773, '183 topics, Ready Materials batch 2\'s 69, batch 3\'s 263, INS305\'s 12, and batches 5 and 6\'s 250 for BUA 323\'s first 4')
+  assert.equal(topics, 793, '183 topics, Ready Materials batch 2\'s 69, batch 3\'s 263, INS305\'s 12, batches 5 and 6\'s 250 for BUA 323\'s first 4, '
+    + 'and on 30 Nov 2026 ECO 201\'s 12 and FIN 101\'s new 8')
 })
 
 test('the assessment lines say every topic is examinable without mentioning the guide', () => {
@@ -34,7 +41,7 @@ test('the assessment lines say every topic is examinable without mentioning the 
     ['Every topic is examinable. Work through every worked example with a calculator.'])
   assert.deepEqual(assessmentLines('GST111', [span('Every topic in this guide is examinable. Read all fifteen.')]), ['Every topic is examinable.'])
   assert.throws(() => assessmentLines('GST111', [span('Use this guide every week.')]), /mentions the guide/)
-  for (const code of fs.readdirSync(SOURCE_DIR)) {
-    for (const line of assessmentLines(code, readGuide(code).cover.assessment)) assert.doesNotMatch(line, /\bguide\b/i, code)
+  for (const [code, guide] of everyGuide()) {
+    for (const line of assessmentLines(code, guide.cover.assessment)) assert.doesNotMatch(line, /\bguide\b/i, code)
   }
 })

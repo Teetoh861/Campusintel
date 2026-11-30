@@ -11,11 +11,15 @@ const { slugFor } = require('./official-banks.cjs')
 const { blocksToPlain, parseCover, parseTopic, plainInline } = require('./study-guides/parse.cjs')
 const { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING, REPLACED_BEFORE_IMPORT } = require('./study-guides/imports.cjs')
 const { EXAM_LINE: EXAM_LINE_2026, GUIDE_UPDATES } = require('./study-guides/updates.cjs')
+const { GUIDE_REPLACEMENTS } = require('./study-guides/replacements.cjs')
 
 const GUIDE_DIR = path.join(__dirname, 'study-guides')
 const SOURCE_DIR = path.join(GUIDE_DIR, 'source')
-// The files a later update replaced (study-guides/updates.cjs), as the guide's import read them.
+// The files a later update replaced (study-guides/updates.cjs), and every file of a guide a later guide replaced whole
+// (study-guides/replacements.cjs), as the guide's import read them.
 const SUPERSEDED_DIR = path.join(GUIDE_DIR, 'superseded')
+/** The files of a course's guide that a later guide replaced whole, which its import read: null when none did. */
+const replacedFiles = code => GUIDE_REPLACEMENTS.find(entry => entry.code === code && !entry.copyOf)?.superseded ?? null
 const MANIFEST_PATH = path.join(GUIDE_DIR, 'manifest.json')
 const SYSTEM_MIGRATION = '20261112110000_study_guide_notes.sql'
 // The import function with kept items, created overviews and a new course: every guide after the pilot follows it.
@@ -40,6 +44,8 @@ const OVERVIEW_TEXT = { AMS101: EXAM_LINE,
     // Ready Materials batches 5 and 6 (29 Nov 2026): every guide's line about the exam is her new line.
     'LAG-ACS317', 'LAG-FIN321', 'LAG-FIN341', 'LAG-FIN343', 'FIN-CM303', 'FIN-CM305', 'FIN-CM313', 'FIN-CM315', 'FIN-CM317',
     'BUA303', 'BUA305', 'BUA310', 'BUA319', 'BUA321', 'BUA323', 'ACS-CM201', 'ACS-CM203', 'ACS-CM205', 'INS307',
+    // ECO 201's first guide (30 Nov 2026): her new line too.
+    'ECO201',
   ].map(code => [code, EXAM_LINE_2026])),
   INS301: 'Expect theory questions, where you define, list, explain and distinguish, as well as objective questions and short calculations (risk value, matrix scores, frequency and severity, expected loss).',
   INS303: 'A final comprehensive exam or project. Be ready for objective questions and theory questions where you define, explain and calculate (average, business interruption, reinsurance shares).' }
@@ -50,7 +56,11 @@ const STUDY_KINDS = ['note', 'theory_question', 'model_answer', 'rubric']
 const COVER_TITLES = { EHR201: 'Human Resource Planning and Administration', EHR203: "Trade Unions and Employers' Associations",
   INS303: 'Property and Pecuniary Insurance I', BUA305: 'Financial Management (formerly FIN 320/342)',
   BUA310: 'Production and Operation Management (formerly BUS 314)', BUA321: 'Business Start-up (formerly BUS 313)',
-  BUA323: 'Supply Chain Management (Logistics and Supply Chain Management)' }
+  BUA323: 'Supply Chain Management (Logistics and Supply Chain Management)',
+  // ECO 201's cover (owner, 30 Nov 2026) numbers the course; her course list and the catalogue do not, and the course keeps
+  // their title. Only this cover may add the numeral (NUMBERED_COVERS).
+  ECO201: 'Introduction to Microeconomics I' }
+const NUMBERED_COVERS = ['ECO201']
 const titleWords = title => title.replace(/ \([^()]*\)$/, '').replaceAll(' & ', ' and ').replaceAll("'", '').toLowerCase()
 const sameTitle = (left, right) => titleWords(left) === titleWords(right)
 const COURSES_MODULE = path.join(__dirname, '../../lib/data/study-guide-courses.ts')
@@ -82,27 +92,34 @@ function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersede
   assert.deepEqual(committed, { algorithm: 'sha256', files: sourceDigests(dir),
     ...(fs.existsSync(supersededDir) ? { superseded: sourceDigests(supersededDir) } : {}) },
     'study guide sources differ from scripts/managed-content/study-guides/manifest.json')
-  // Every superseded file is one an update names (or one a guide never imported had, which a later guide replaced), and it
-  // differs from the current file.
+  // Every superseded file is one an update names, one a guide never imported had, which a later guide replaced, or one of a
+  // guide a later guide replaced whole; and it differs from the current file.
   for (const name of Object.keys(committed.superseded ?? {})) {
     const [code, file] = name.split('/')
-    assert.ok(GUIDE_UPDATES[code]?.includes(file) || REPLACED_BEFORE_IMPORT[code]?.includes(file), `superseded/${name}: no update replaces it`)
+    assert.ok(GUIDE_UPDATES[code]?.includes(file) || REPLACED_BEFORE_IMPORT[code]?.includes(file) || replacedFiles(code)?.includes(file),
+      `superseded/${name}: no update replaces it`)
     assert.notEqual(committed.superseded[name], committed.files[name], `superseded/${name}: the same as the current file`)
+  }
+  // A guide replaced whole keeps every file its import read.
+  for (const entry of GUIDE_REPLACEMENTS.filter(row => !row.copyOf)) {
+    assert.ok(entry.superseded.includes('T0.md') && entry.superseded.every(file => Object.hasOwn(committed.superseded ?? {}, `${entry.code}/${file}`)),
+      `${entry.code}: every file of the guide it replaces is in superseded/`)
   }
   return committed
 }
 
-/** A guide file as the guide's import read it: the current file, or the one an update replaced (study-guides/updates.cjs)
- *  when `imported` and an update names it. */
+/** A guide file as the guide's import read it: the current file, or the one an update or a whole replacement replaced
+ *  (study-guides/updates.cjs, study-guides/replacements.cjs) when `imported` and it names it. */
 function guideFile(code, name, imported) {
-  const replaced = imported && GUIDE_UPDATES[code]?.includes(name)
+  const replaced = imported && (GUIDE_UPDATES[code]?.includes(name) || replacedFiles(code)?.includes(name))
   return fs.readFileSync(path.join(replaced ? SUPERSEDED_DIR : SOURCE_DIR, code, name), 'utf8')
 }
 
-/** A guide's cover and topics, as its import read them, or with `imported` false as its current files have them. */
+/** A guide's cover and topics, as its import read them, or with `imported` false as its current files have them. A guide
+ *  a later guide replaced whole has the topics of its superseded files. */
 function readGuide(code, imported = true) {
-  const dir = path.join(SOURCE_DIR, code)
-  const names = fs.readdirSync(dir).filter(name => /^T[1-9]\d*\.md$/.test(name))
+  const whole = imported ? replacedFiles(code) : null
+  const names = (whole ?? fs.readdirSync(path.join(SOURCE_DIR, code))).filter(name => /^T[1-9]\d*\.md$/.test(name))
     .sort((a, b) => Number(a.slice(1, -3)) - Number(b.slice(1, -3)))
   const topics = names.map((name, index) => {
     const topic = parseTopic(guideFile(code, name, imported), `${code}/${name}`)
@@ -265,7 +282,8 @@ function guidePlan(entry, manifest, bankPlans, overviewRevisions) {
     // official title, the guide's line that every topic is examinable as its text, the outcomes, and the rest of how
     // the course is assessed. No description is written.
     const coverTitle = COVER_TITLES[entry.code] ?? course.title
-    assert.ok(sameTitle(coverTitle, course.title), `${entry.code}: the cover's title is the official title written another way`)
+    const unnumbered = NUMBERED_COVERS.includes(entry.code) ? coverTitle.replace(/ I$/, '') : coverTitle
+    assert.ok(sameTitle(unnumbered, course.title), `${entry.code}: the cover's title is the official title written another way`)
     assert.equal(cover.cover[1], `**${coverTitle}**`, `${entry.code}: the guide names the course by its official title`)
     const text = OVERVIEW_TEXT[entry.code] ?? lists.assessment.find(line => EXAMINABLE_LINES.includes(line))
     assert.ok(text && lists.assessment.filter(line => line === text).length === 1, `${entry.code}: one line to use as the overview text`)
@@ -426,7 +444,8 @@ function guideDocument(plan) {
     : plan.overview.create ? { itemId: plan.overview.itemId, create: true, after: plan.overview.after }
       : { itemId: plan.overview.itemId, before: plan.overview.before, after: plan.overview.after }
   // A key the import does not use is left out, so the pilot's document is what it has always been. A copy has no overview.
-  return { guide: plan.guide, code: plan.code, courseId: plan.courseId, actor: GUIDE_ACTOR,
+  // A guide that replaces a guide on the site (guide-replacements.cjs) writes under its own actor.
+  return { guide: plan.guide, code: plan.code, courseId: plan.courseId, actor: plan.actor ?? GUIDE_ACTOR,
     ...(plan.created ? { course: plan.created } : {}), ...(overview ? { overview } : {}), retire: plan.retire,
     ...(plan.keep.length ? { keep: plan.keep } : {}), notes: plan.notes, theory: plan.theory }
 }
@@ -456,7 +475,24 @@ function migrationSql(plan) {
   ]
   // The Supabase CLI is slow on long statements, so every statement stays under 8,000 characters, as the banks' do.
   assert.ok(statements.every(statement => statement.length <= STATEMENT_CHARS), `${plan.code}: a statement over ${STATEMENT_CHARS} characters`)
-  const header = plan.code === PILOT ? [
+  // A guide that takes the place of a guide on the site (guide-replacements.cjs), or the copy that follows it.
+  const replacing = plan.replaces ? [
+    plan.copyOf
+      ? `-- ${plan.code} is ${plan.copyOf} under another code: its copy of ${plan.copyOf}'s ${plan.notes.length}-topic guide, each topic as ${plan.copyOf}`
+        + `\n-- publishes it, in place of its copy of the ${plan.retire.length}-topic guide (${plan.replaces}),`
+      : `-- The ${plan.code} study guide of ${plan.notes.length} topics in place of its ${plan.retire.length}-topic guide (${plan.replaces}),`,
+    `-- published through private.study_guide (${IMPORTS_MIGRATION}), which refuses unless the course`,
+    '-- publishes exactly what this import was written against.',
+    `-- The ${plan.retire.length} notes of the guide it replaces are unpublished, never deleted, each at the revision it publishes;`,
+    `-- its ${plan.notes.length} topics are new notes, each opening the practice topic of the same number. No theory question.`,
+    ...(plan.overview ? ['-- The course overview publishes its next revision: her new line about the exam, outcomes and how the course is assessed.']
+      : ['-- No overview.']),
+    ...(plan.copyOf ? ['-- Correct the source guide, never this copy alone.'] : []),
+    plan.overview ? "-- private.study_guide(guide, 'rollback') brings back the notes it replaced, and the overview, as they were; nothing is"
+      : "-- private.study_guide(guide, 'rollback') brings back the notes it replaced as they were; nothing is",
+    '-- deleted.',
+  ] : null
+  const header = replacing ?? (plan.code === PILOT ? [
     `-- ${plan.notes.length} guide topics as notes, ${plan.theory.length} theory questions with their answers, and the course overview's`,
     `-- outcomes and assessment, published through private.study_guide (${SYSTEM_MIGRATION}), which`,
     "-- refuses unless the course publishes what this import was written against. private.study_guide(guide, 'rollback')",
@@ -480,7 +516,7 @@ function migrationSql(plan) {
       : '-- The course overview gains its outcomes and how the course is assessed.',
     "-- private.study_guide(guide, 'rollback') unpublishes the guide's items again and brings back what the course",
     '-- published before; nothing is deleted.',
-  ]
+  ])
   return [
     `-- supabase/migrations/${plan.migration}`,
     `-- GENERATED by scripts/managed-content/generate.cjs from the ${plan.copyOf ?? plan.code} study guide${
@@ -488,6 +524,8 @@ function migrationSql(plan) {
     `-- (scripts/managed-content/study-guides/source/${plan.copyOf ?? plan.code}, pinned by its manifest). Do not edit by hand.`,
     ...header,
     '',
+    // A layer's function an earlier layer's state depends on, defined again before the import runs (guide-replacements.cjs).
+    ...(plan.extraSql ? [plan.extraSql] : []),
     ...statements,
     '',
   ].join('\n')

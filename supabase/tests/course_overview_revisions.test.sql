@@ -8,16 +8,22 @@ select no_plan();
 -- overviews that have a guide), and the owner content rule (20261122120000) publishes the revision after that on twelve
 -- overviews and unpublishes three. The rule, then the guides, are rolled back here, inside this test's transaction, so
 -- the overviews stand as this correction left them.
--- The bank revisions of 29 Nov 2026 (20261129113100-20261129114800: the merged banks, the copies that follow them and
--- BUA305's) are rolled back first of all, as the latest layer, so every bank, copy and study guide note they moved stands
--- as the earlier layers left it.
-select is(array[private.official_bank_bua305_revision('rollback'), private.official_bank_fin_cm101_revision('rollback'), private.official_bank_acs213_revision('rollback'),
-    private.official_bank_lag_bua210_revision('rollback'), private.official_bank_bua203_revision('rollback'), private.official_bank_pul101_revision('rollback'),
-    private.official_bank_lag_acs213_revision('rollback'), private.official_bank_ins101_revision('rollback'), private.official_bank_lag_acs209_revision('rollback'),
-    private.official_bank_fin101_revision('rollback'), private.official_bank_fin_cm209_revision('rollback'), private.official_bank_eco201_revision('rollback'),
-    private.official_bank_eco101_revision('rollback'), private.official_bank_ams103_revision('rollback'), private.official_bank_acs101_revision('rollback'),
-    private.official_bank_acc101_revision('rollback'), private.official_bank_acc_cm201_revision('rollback'), private.official_bank_soc101_revision('rollback')],
-  array_fill('rolled-back'::text, array[18]), 'the 18 bank revisions of 29 Nov 2026 (20261129113100-20261129114800) rolled back for this test');
+-- The study guide replacements of 30 Nov 2026 (20261130100200-20261130100300: FIN101's 8-topic guide in place of its
+-- 7-topic guide, and FIN-CM101's copy) are rolled back first of all, as the latest layer, so the notes and the overview
+-- they replaced stand as the bank revisions left them.
+select is(array[private.study_guide('study_guide_fin_cm101_replacement', 'rollback'), private.study_guide('study_guide_fin101_replacement', 'rollback')],
+  array_fill('rolled-back'::text, array[2]), 'the 2 study guide replacements of 30 Nov 2026 (20261130100200-20261130100300) rolled back for this test');
+-- The bank revisions of 29 and 30 Nov 2026 (20261129113100-20261130100100: the merged banks, the copies that follow them,
+-- BUA305's, and FIN101's topic names with FIN-CM101's) are rolled back next, so every bank, copy and study guide note
+-- they moved stands as the earlier layers left it.
+select is(array[private.official_bank_fin_cm101_topic_names_revision('rollback'), private.official_bank_fin101_topic_names_revision('rollback'), private.official_bank_bua305_revision('rollback'),
+    private.official_bank_fin_cm101_revision('rollback'), private.official_bank_acs213_revision('rollback'), private.official_bank_lag_bua210_revision('rollback'),
+    private.official_bank_bua203_revision('rollback'), private.official_bank_pul101_revision('rollback'), private.official_bank_lag_acs213_revision('rollback'),
+    private.official_bank_ins101_revision('rollback'), private.official_bank_lag_acs209_revision('rollback'), private.official_bank_fin101_revision('rollback'),
+    private.official_bank_fin_cm209_revision('rollback'), private.official_bank_eco201_revision('rollback'), private.official_bank_eco101_revision('rollback'),
+    private.official_bank_ams103_revision('rollback'), private.official_bank_acs101_revision('rollback'), private.official_bank_acc101_revision('rollback'),
+    private.official_bank_acc_cm201_revision('rollback'), private.official_bank_soc101_revision('rollback')],
+  array_fill('rolled-back'::text, array[20]), 'the 20 bank revisions of 29 and 30 Nov 2026 (20261129113100-20261130100100) rolled back for this test');
 -- This test rolls back every study guide, and the study guide updates (20261129112500) revised nine of their overviews and
 -- 25 of their notes: those are rolled back first, as the latest layer, so each guide stands as it published.
 select is(private.study_guide_updates('rollback'), 'rolled-back', 'the study guide updates (20261129112500) rolled back for this test');
@@ -30,8 +36,10 @@ select is(array[private.study_guide('study_guide_bua203', 'rollback'), private.s
     private.official_bank_bua203('rollback'), private.official_bank_lag_bua210('rollback')],
   array_fill('rolled-back'::text, array[4]), 'the BUA203 and LAG-BUA210 copies (20261125100000) rolled back for this test');
 select is(private.owner_content_rule('rollback'), 'rolled-back', 'the owner content rule (20261122120000) rolled back for this test');
+-- Every other guide; the copies and the two guide replacements of 30 Nov 2026 were rolled back above.
 select is(private.study_guide(guide, 'rollback'), 'rolled-back', format('%s rolled back for this test', guide))
-  from private.study_guides where guide not in ('study_guide_bua203', 'study_guide_lag_bua210') order by guide;
+  from private.study_guides where guide not in ('study_guide_bua203', 'study_guide_lag_bua210', 'study_guide_fin101_replacement',
+    'study_guide_fin_cm101_replacement') order by guide;
 
 create function pg_temp.overview(p_slug text) returns uuid language sql as $$
   select i.id from public.managed_content_items i join public.courses c on c.id = i.course_id
