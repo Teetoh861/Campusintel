@@ -1,0 +1,1367 @@
+[
+ {
+  "id": "ACS207-001",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "Which of the following is a pure risk?",
+  "options": {
+   "A": "Betting on a football match",
+   "B": "The risk that a shop is destroyed by fire",
+   "C": "Buying shares on the stock exchange",
+   "D": "Starting a new business"
+  },
+  "answer": "B",
+  "explanation": "A pure risk has only two outcomes: loss or no loss. A shop fire can only cause a loss, so it is pure risk and insurable. Shares, betting and a new business can also give a gain, so they are speculative risks."
+ },
+ {
+  "id": "ACS207-002",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "A risk that affects a whole society, such as war or mass unemployment, is called:",
+  "options": {
+   "A": "a speculative risk",
+   "B": "a particular risk",
+   "C": "a fundamental risk",
+   "D": "a physical hazard"
+  },
+  "answer": "C",
+  "explanation": "A fundamental risk has a wide cause and affects society as a whole, so it is usually left to government. A particular risk affects one person or firm."
+ },
+ {
+  "id": "ACS207-003",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "Which of these is NOT a feature of an insurable risk?",
+  "options": {
+   "A": "The chance of loss can be calculated",
+   "B": "The loss is accidental and unintentional",
+   "C": "A large number of similar exposure units",
+   "D": "The loss is catastrophic, hitting most of the pool at once"
+  },
+  "answer": "D",
+  "explanation": "An insurable risk must not be catastrophic: if most of the pool suffers loss at the same time, pooling fails. A large number of similar exposure units, an accidental and unintentional loss, and a calculable chance of loss are all features of an insurable risk."
+ },
+ {
+  "id": "ACS207-004",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "The principle that puts the insured back in the same financial position as just before the loss, no better and no worse, is:",
+  "options": {
+   "A": "indemnity",
+   "B": "insurable interest",
+   "C": "proximate cause",
+   "D": "subrogation"
+  },
+  "answer": "A",
+  "explanation": "Indemnity restores the insured to his pre-loss financial position without profit. Subrogation and contribution support indemnity but are separate principles."
+ },
+ {
+  "id": "ACS207-005",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "After paying a claim, an insurer takes over the insured's rights against the third party who caused the loss. This is:",
+  "options": {
+   "A": "utmost good faith",
+   "B": "subrogation",
+   "C": "indemnity",
+   "D": "contribution"
+  },
+  "answer": "B",
+  "explanation": "Subrogation lets the insurer step into the insured's shoes and recover from a negligent third party, so the insured cannot be paid twice."
+ },
+ {
+  "id": "ACS207-006",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "The principle that requires both parties to disclose all material facts truthfully is:",
+  "options": {
+   "A": "insurable interest",
+   "B": "contribution",
+   "C": "utmost good faith (uberrimae fidei)",
+   "D": "proximate cause"
+  },
+  "answer": "C",
+  "explanation": "Utmost good faith requires full and true disclosure of every material fact, that is, any fact that would affect the insurer's decision or premium."
+ },
+ {
+  "id": "ACS207-007",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "Which statement about the law of large numbers is correct?",
+  "options": {
+   "A": "It lowers the expected loss of each member of the pool",
+   "B": "It works best when all losses are perfectly correlated",
+   "C": "It makes each person's own loss predictable",
+   "D": "As the number of independent similar units grows, actual losses get closer to expected losses"
+  },
+  "answer": "D",
+  "explanation": "The law of large numbers makes the group's average loss predictable as the pool grows. It does not change the expected loss, does not make any one person's loss predictable, and fails with correlated losses."
+ },
+ {
+  "id": "ACS207-008",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "A trader faces a 2% chance of a ₦3,000,000 fire loss in a year. Her expected loss is:",
+  "options": {
+   "A": "₦60,000",
+   "B": "₦30,000",
+   "C": "₦6,000",
+   "D": "₦600,000"
+  },
+  "answer": "A",
+  "explanation": "Expected loss = probability × size of loss = 0.02 × 3,000,000 = ₦60,000."
+ },
+ {
+  "id": "ACS207-009",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "Each trader in a pool faces a 1% chance of a ₦2,000,000 loss, independently. The standard deviation of one trader's loss is about ₦198,997. In a pool of 10,000 traders, the standard deviation of the average loss per trader is about:",
+  "options": {
+   "A": "₦19.90",
+   "B": "₦1,990",
+   "C": "₦19,900",
+   "D": "₦198,997"
+  },
+  "answer": "B",
+  "explanation": "Pooling n independent risks divides the standard deviation of the average by √n: 198,997 ÷ √10,000 = 198,997 ÷ 100 ≈ ₦1,990. Dividing by n (10,000) instead of √n gives the wrong answer of about ₦19.90."
+ },
+ {
+  "id": "ACS207-010",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "A car owner faces a 5% chance of a ₦1,000,000 loss (otherwise no loss). The standard deviation of the loss, σ = L√(p(1 − p)), is about:",
+  "options": {
+   "A": "₦223,607",
+   "B": "₦50,000",
+   "C": "₦217,945",
+   "D": "₦47,500"
+  },
+  "answer": "C",
+  "explanation": "σ = 1,000,000 × √(0.05 × 0.95) = 1,000,000 × √0.0475 ≈ 1,000,000 × 0.2179 ≈ ₦217,945. ₦50,000 is the expected loss, not the standard deviation."
+ },
+ {
+  "id": "ACS207-011",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "If a pool of independent identical risks is made four times larger, the standard deviation of the average loss per member:",
+  "options": {
+   "A": "doubles",
+   "B": "falls to one quarter",
+   "C": "stays the same",
+   "D": "halves"
+  },
+  "answer": "D",
+  "explanation": "The standard deviation of the average is σ ÷ √n. Multiplying n by 4 multiplies √n by 2, so the risk per member halves. The expected loss does not change."
+ },
+ {
+  "id": "ACS207-012",
+  "topic": "1. Economic Foundations of Insurance",
+  "question": "Which of the following is NOT a way in which insurance provides economic security?",
+  "options": {
+   "A": "It guarantees that no losses will occur",
+   "B": "It supports credit because lenders accept insured assets",
+   "C": "It indemnifies losses so firms can carry on",
+   "D": "It mobilises savings for investment"
+  },
+  "answer": "A",
+  "explanation": "Insurance does not stop losses from happening; it spreads their financial effect over the pool. The other options are genuine roles of insurance in economic security."
+ },
+ {
+  "id": "ACS207-013",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "A gamble pays ₦1,000,000 with probability 0.3 and ₦200,000 with probability 0.7. Its expected value is:",
+  "options": {
+   "A": "₦1,200,000",
+   "B": "₦440,000",
+   "C": "₦300,000",
+   "D": "₦600,000"
+  },
+  "answer": "B",
+  "explanation": "EV = Σ p × x = 0.3 × 1,000,000 + 0.7 × 200,000 = 300,000 + 140,000 = ₦440,000."
+ },
+ {
+  "id": "ACS207-014",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "According to the expected utility rule, a rational decision maker chooses the option with the highest:",
+  "options": {
+   "A": "best possible outcome",
+   "B": "lowest variance",
+   "C": "expected utility",
+   "D": "expected value"
+  },
+  "answer": "C",
+  "explanation": "Under the von Neumann–Morgenstern expected utility rule, the choice is the option with the highest expected utility, Σ p U(W). The expected value rule ignores attitudes to risk."
+ },
+ {
+  "id": "ACS207-015",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "A risk-averse person has a utility function that is:",
+  "options": {
+   "A": "convex (bends upward)",
+   "B": "linear",
+   "C": "horizontal",
+   "D": "concave (bends downward)"
+  },
+  "answer": "D",
+  "explanation": "Risk aversion means diminishing marginal utility, so the utility curve is concave. Linear means risk neutral; convex means risk seeking."
+ },
+ {
+  "id": "ACS207-016",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "For a risk-averse decision maker facing a risky prospect, which is always true?",
+  "options": {
+   "A": "U(EV) > EU",
+   "B": "CE > EV",
+   "C": "Risk premium < 0",
+   "D": "CE = EV"
+  },
+  "answer": "A",
+  "explanation": "For a concave utility function the utility of the expected value exceeds the expected utility, U(EV) > EU. This makes CE < EV and the risk premium positive."
+ },
+ {
+  "id": "ACS207-017",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "Ada has U(W) = √W. A gamble pays ₦1,000,000 or ₦0 with equal chances. The expected utility of the gamble is:",
+  "options": {
+   "A": "250,000",
+   "B": "500",
+   "C": "707.1",
+   "D": "1,000"
+  },
+  "answer": "B",
+  "explanation": "EU = 0.5 × √1,000,000 + 0.5 × √0 = 0.5 × 1,000 + 0 = 500. 707.1 is √500,000, the utility of the expected value, which is not the same as expected utility."
+ },
+ {
+  "id": "ACS207-018",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "For a 50/50 gamble between ₦1,000,000 and ₦0 and U(W) = √W, the certainty equivalent is:",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦22,361",
+   "C": "₦250,000",
+   "D": "₦707,107"
+  },
+  "answer": "C",
+  "explanation": "CE = U⁻¹(EU). With √W, the inverse is squaring: CE = 500² = ₦250,000. The risk premium is 500,000 − 250,000 = ₦250,000."
+ },
+ {
+  "id": "ACS207-019",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "With U(W) = √W, a prospect pays ₦900,000 or ₦400,000 with equal chances. The risk premium is:",
+  "options": {
+   "A": "₦125,000",
+   "B": "₦0",
+   "C": "₦50,000",
+   "D": "₦25,000"
+  },
+  "answer": "D",
+  "explanation": "Work in ₦'000. EV = 0.5 × 900 + 0.5 × 400 = 650. EU = 0.5 × √900 + 0.5 × √400 = 0.5 × 30 + 0.5 × 20 = 25. CE = 25² = 625. Risk premium = EV − CE = 650 − 625 = 25, i.e. ₦25,000."
+ },
+ {
+  "id": "ACS207-020",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "With U(W) = ln W, a prospect pays ₦1,000,000 or ₦250,000 with equal chances. The certainty equivalent is:",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦625,000",
+   "C": "₦562,500",
+   "D": "₦375,000"
+  },
+  "answer": "A",
+  "explanation": "CE = e^(EU) where EU = 0.5 ln 1,000,000 + 0.5 ln 250,000. This equals √(1,000,000 × 250,000) = ₦500,000 (the geometric mean). ₦625,000 is the expected value; the risk premium is ₦125,000."
+ },
+ {
+  "id": "ACS207-021",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "For a risk-neutral person, the risk premium on any risky prospect is:",
+  "options": {
+   "A": "positive",
+   "B": "zero",
+   "C": "equal to the expected value",
+   "D": "negative"
+  },
+  "answer": "B",
+  "explanation": "A risk-neutral person has a linear utility function, so CE = EV and the risk premium EV − CE is zero."
+ },
+ {
+  "id": "ACS207-022",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "A person with U(W) = W² faces a 50/50 gamble of ₦1,000,000 or ₦0. Which statement is correct?",
+  "options": {
+   "A": "CE = ₦250,000, so the person is risk averse",
+   "B": "CE ≈ ₦707,107, so the person is risk averse",
+   "C": "CE ≈ ₦707,107, so the person is risk seeking",
+   "D": "CE = ₦500,000, so the person is risk neutral"
+  },
+  "answer": "C",
+  "explanation": "EU = 0.5 × (1,000,000)² = 500,000,000,000. CE = √EU ≈ ₦707,107, above the EV of ₦500,000. A CE above the EV (negative risk premium) means risk seeking; W² is convex."
+ },
+ {
+  "id": "ACS207-023",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "The Arrow–Pratt measure of absolute risk aversion, r(W) = −U″(W) ÷ U′(W), for U(W) = ln W is:",
+  "options": {
+   "A": "W",
+   "B": "a constant",
+   "C": "1/(2W)",
+   "D": "1/W"
+  },
+  "answer": "D",
+  "explanation": "For ln W, U′ = 1/W and U″ = −1/W², so r(W) = (1/W²) ÷ (1/W) = 1/W. 1/(2W) is the measure for √W; a constant applies to the exponential function −e^(−aW)."
+ },
+ {
+  "id": "ACS207-024",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "Which change to a utility function U(W) leaves all of a person's decisions unchanged?",
+  "options": {
+   "A": "5 + 3U(W)",
+   "B": "−U(W)",
+   "C": "U²(W)",
+   "D": "U(W) + W"
+  },
+  "answer": "A",
+  "explanation": "Utility only ranks options, so any positive linear change a + bU(W) with b > 0 gives the same choices. That is why a utility curve can be scaled from 0 to 1."
+ },
+ {
+  "id": "ACS207-025",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "In the reference-gamble method, U(₦0) = 0 and U(₦1,000,000) = 1. Tunde is indifferent between ₦400,000 for sure and a gamble with a 0.6 chance of ₦1,000,000 (else ₦0). U(₦400,000) is:",
+  "options": {
+   "A": "400,000",
+   "B": "0.6",
+   "C": "0.4",
+   "D": "0.24"
+  },
+  "answer": "B",
+  "explanation": "U(M) = p × U(best) + (1 − p) × U(worst) = 0.6 × 1 + 0.4 × 0 = 0.6. The indifference probability itself is the utility when the end points are 0 and 1."
+ },
+ {
+  "id": "ACS207-026",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "With U(₦0) = 0 and U(₦400,000) = 0.6, Tunde is indifferent between ₦200,000 for sure and a gamble with a 0.7 chance of ₦400,000 (else ₦0). U(₦200,000) is:",
+  "options": {
+   "A": "0.88",
+   "B": "0.20",
+   "C": "0.42",
+   "D": "0.70"
+  },
+  "answer": "C",
+  "explanation": "U(200,000) = 0.7 × U(400,000) + 0.3 × U(0) = 0.7 × 0.6 + 0.3 × 0 = 0.42."
+ },
+ {
+  "id": "ACS207-027",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "With U(₦400,000) = 0.6 and U(₦1,000,000) = 1, a person is indifferent between ₦700,000 for sure and a 50/50 gamble between ₦1,000,000 and ₦400,000. U(₦700,000) is:",
+  "options": {
+   "A": "0.70",
+   "B": "0.60",
+   "C": "0.30",
+   "D": "0.80"
+  },
+  "answer": "D",
+  "explanation": "U(700,000) = 0.5 × U(1,000,000) + 0.5 × U(400,000) = 0.5 × 1 + 0.5 × 0.6 = 0.8."
+ },
+ {
+  "id": "ACS207-028",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "With U(₦0) = 0 and U(₦1,000,000) = 1, a person says U(₦400,000) = 0.6. This shows the person is:",
+  "options": {
+   "A": "risk averse",
+   "B": "risk neutral",
+   "C": "irrational",
+   "D": "risk seeking"
+  },
+  "answer": "A",
+  "explanation": "A risk-neutral person would have U(400,000) = 400,000 ÷ 1,000,000 = 0.4. A higher value (0.6) puts the curve above the straight line, which means a concave curve and risk aversion."
+ },
+ {
+  "id": "ACS207-029",
+  "topic": "2. Utility Theory and Decision Making",
+  "question": "Wealth ₦1,000,000; U(W) = √W; 25% chance of losing ₦640,000. The maximum premium for full insurance is:",
+  "options": {
+   "A": "₦30,000",
+   "B": "₦190,000",
+   "C": "₦810,000",
+   "D": "₦160,000"
+  },
+  "answer": "B",
+  "explanation": "EU = 0.75 × √1,000,000 + 0.25 × √360,000 = 750 + 150 = 900. CE = 900² = ₦810,000. G_max = W − CE = 1,000,000 − 810,000 = ₦190,000. This equals the expected loss (₦160,000) plus the risk premium (₦30,000)."
+ },
+ {
+  "id": "ACS207-030",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "Wealth ₦1,000,000; U(W) = ln W; 10% chance of losing ₦500,000. The maximum premium for full insurance is about:",
+  "options": {
+   "A": "₦16,967",
+   "B": "₦50,000",
+   "C": "₦66,967",
+   "D": "₦933,033"
+  },
+  "answer": "C",
+  "explanation": "EU = 0.9 ln 1,000,000 + 0.1 ln 500,000. CE = e^(EU) = 1,000,000 × 0.5^0.1 ≈ ₦933,033. G_max = 1,000,000 − 933,033 ≈ ₦66,967. ₦50,000 is only the expected loss; ₦16,967 is the risk premium."
+ },
+ {
+  "id": "ACS207-031",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "Wealth ₦900,000; U(W) = √W. Losses: ₦0 (prob 0.5), ₦500,000 (0.3), ₦800,000 (0.2). The maximum premium for full insurance is:",
+  "options": {
+   "A": "₦61,000",
+   "B": "₦529,000",
+   "C": "₦310,000",
+   "D": "₦371,000"
+  },
+  "answer": "D",
+  "explanation": "In ₦'000: EU = 0.5 × √900 + 0.3 × √400 + 0.2 × √100 = 15 + 6 + 2 = 23. CE = 23² = 529, i.e. ₦529,000. G_max = 900,000 − 529,000 = ₦371,000."
+ },
+ {
+  "id": "ACS207-032",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "For a person with wealth ₦900,000, utility √W and possible losses ₦0/₦500,000/₦800,000 with probabilities 0.5/0.3/0.2, the expected loss is:",
+  "options": {
+   "A": "₦310,000",
+   "B": "₦371,000",
+   "C": "₦650,000",
+   "D": "₦433,333"
+  },
+  "answer": "A",
+  "explanation": "Expected loss = 0.3 × 500,000 + 0.2 × 800,000 = 150,000 + 160,000 = ₦310,000. The risk premium is 371,000 − 310,000 = ₦61,000."
+ },
+ {
+  "id": "ACS207-033",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "The maximum premium a risk-averse person will pay for full insurance equals:",
+  "options": {
+   "A": "the expected value of wealth minus the certainty equivalent",
+   "B": "the expected loss plus the risk premium",
+   "C": "the certainty equivalent",
+   "D": "the expected loss only"
+  },
+  "answer": "B",
+  "explanation": "G_max = W − CE = expected loss + risk premium. EV − CE is the risk premium alone, which is a common slip."
+ },
+ {
+  "id": "ACS207-034",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "A risk-neutral insurer will accept any premium that is at least:",
+  "options": {
+   "A": "the insured's certainty equivalent",
+   "B": "the insured's maximum premium",
+   "C": "the expected loss",
+   "D": "twice the expected loss"
+  },
+  "answer": "C",
+  "explanation": "A risk-neutral insurer only needs to cover the expected loss (the pure premium); its minimum premium equals the expected loss, plus any expenses given."
+ },
+ {
+  "id": "ACS207-035",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "An insurer with wealth ₦2,401m and utility U(W) = √W is offered a risk with a 10% chance of a ₦900m loss. Its minimum premium H solves √2,401 = 0.9√(2,401 + H) + 0.1√(1,501 + H). H is:",
+  "options": {
+   "A": "₦90m",
+   "B": "₦100m",
+   "C": "₦81m",
+   "D": "₦99m"
+  },
+  "answer": "D",
+  "explanation": "Try H = 99: √2,500 = 50 and √1,600 = 40, so 0.9 × 50 + 0.1 × 40 = 49 = √2,401. So H_min = ₦99m, which is above the expected loss of ₦90m because a risk-averse insurer charges for bearing risk."
+ },
+ {
+  "id": "ACS207-036",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "A buyer's maximum premium is ₦190,000 and a risk-neutral insurer's minimum premium is ₦160,000. Insurance can be sold at:",
+  "options": {
+   "A": "any premium between ₦160,000 and ₦190,000",
+   "B": "only ₦160,000",
+   "C": "only premiums above ₦190,000",
+   "D": "no premium, because the two figures differ"
+  },
+  "answer": "A",
+  "explanation": "A deal is possible when insurer's minimum ≤ buyer's maximum. Any premium in the range ₦160,000 to ₦190,000 leaves both sides no worse off."
+ },
+ {
+  "id": "ACS207-037",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "When the premium is actuarially fair (equal to the expected loss), a risk-averse person will choose:",
+  "options": {
+   "A": "a large deductible",
+   "B": "full insurance",
+   "C": "no insurance",
+   "D": "50% coinsurance"
+  },
+  "answer": "B",
+  "explanation": "At a fair premium, full cover gives a risk averter the highest expected utility because it removes all risk at no extra cost over the expected loss."
+ },
+ {
+  "id": "ACS207-038",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "When premiums carry a positive loading (premium above expected loss), a risk-averse person will generally choose:",
+  "options": {
+   "A": "more than full insurance",
+   "B": "full insurance",
+   "C": "partial insurance, such as a deductible or coinsurance",
+   "D": "no insurance"
+  },
+  "answer": "C",
+  "explanation": "With a loading, each extra naira of cover costs more than its expected value, so the risk averter keeps part of the risk: partial cover gives a higher expected utility than full cover."
+ },
+ {
+  "id": "ACS207-039",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "Wealth ₦1,000,000; U(W) = √W; 25% chance of losing ₦640,000; premium = 1.125 × expected claim. Full cover gives EU ≈ 905.54; a ₦200,000 deductible (premium ₦123,750) gives EU ≈ 907.65. What does this show?",
+  "options": {
+   "A": "The deductible premium is wrongly calculated",
+   "B": "Full cover is always best",
+   "C": "The person is risk neutral",
+   "D": "With a loaded premium, partial cover can beat full cover"
+  },
+  "answer": "D",
+  "explanation": "Deductible premium = 1.125 × 0.25 × (640,000 − 200,000) = ₦123,750. Its EU (907.65) is higher than full cover's (905.54), so with a loading the risk averter prefers partial insurance."
+ },
+ {
+  "id": "ACS207-040",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "A risk-neutral person offered insurance at a premium with a positive loading will:",
+  "options": {
+   "A": "buy no insurance",
+   "B": "pay up to the risk premium",
+   "C": "buy full insurance",
+   "D": "buy partial insurance"
+  },
+  "answer": "A",
+  "explanation": "A risk-neutral person values only expected wealth. A loaded premium exceeds the expected loss, so buying any cover lowers expected wealth and he buys none."
+ },
+ {
+  "id": "ACS207-041",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "Under a deductible (excess) of ₦50,000, a loss of ₦180,000 is settled as follows:",
+  "options": {
+   "A": "insurer pays ₦180,000",
+   "B": "insurer pays ₦130,000; insured bears ₦50,000",
+   "C": "insurer pays ₦50,000; insured bears ₦130,000",
+   "D": "insurer pays 50% of ₦180,000"
+  },
+  "answer": "B",
+  "explanation": "With a deductible the insured pays the first ₦50,000 and the insurer pays the rest: 180,000 − 50,000 = ₦130,000."
+ },
+ {
+  "id": "ACS207-042",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "Last year 2,000 insured cars produced 150 claims averaging ₦400,000. The pure premium per car is:",
+  "options": {
+   "A": "₦400,000",
+   "B": "₦200",
+   "C": "₦30,000",
+   "D": "₦60,000"
+  },
+  "answer": "C",
+  "explanation": "Frequency = 150 ÷ 2,000 = 0.075. Pure premium = frequency × average severity = 0.075 × 400,000 = ₦30,000."
+ },
+ {
+  "id": "ACS207-043",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "Annual losses: ₦0 (prob 0.90), ₦200,000 (0.06), ₦500,000 (0.03), ₦2,000,000 (0.01). With a 25% loading on the pure premium, the gross premium is:",
+  "options": {
+   "A": "₦47,000",
+   "B": "₦62,667",
+   "C": "₦675,000",
+   "D": "₦58,750"
+  },
+  "answer": "D",
+  "explanation": "Pure premium = 0.06 × 200,000 + 0.03 × 500,000 + 0.01 × 2,000,000 = 12,000 + 15,000 + 20,000 = ₦47,000. Gross premium = 47,000 × 1.25 = ₦58,750."
+ },
+ {
+  "id": "ACS207-044",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "A shop has a 5% chance of a burglary each year, independent between years. The probability of at least one burglary in 3 years is about:",
+  "options": {
+   "A": "0.1426",
+   "B": "0.15",
+   "C": "0.0001",
+   "D": "0.8574"
+  },
+  "answer": "A",
+  "explanation": "P(at least one) = 1 − P(none) = 1 − 0.95³ = 1 − 0.857375 ≈ 0.1426. Simply adding 0.05 three times gives 0.15, which ignores the overlap."
+ },
+ {
+  "id": "ACS207-045",
+  "topic": "3. Insurance Pricing and Risk Management",
+  "question": "In insurance, the probability of loss is mainly estimated by:",
+  "options": {
+   "A": "pure guesswork",
+   "B": "relative frequency from past experience",
+   "C": "the insurer's share price",
+   "D": "the a priori (classical) method"
+  },
+  "answer": "B",
+  "explanation": "Insurers mainly use relative frequency: number of claims ÷ number of exposures in past data, which relies on the law of large numbers. The a priori method suits games of chance like dice."
+ },
+ {
+  "id": "ACS207-046",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "Information asymmetry in insurance means:",
+  "options": {
+   "A": "the insurer refuses to share its premium rates",
+   "B": "the regulator keeps information secret",
+   "C": "one party knows more than the other about something that matters to the contract",
+   "D": "both parties know exactly the same facts"
+  },
+  "answer": "C",
+  "explanation": "Information asymmetry is unequal information between parties. In insurance the buyer usually knows more about his own risk than the insurer."
+ },
+ {
+  "id": "ACS207-047",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "Hidden information before the contract mainly leads to:",
+  "options": {
+   "A": "morale hazard",
+   "B": "moral hazard",
+   "C": "subrogation",
+   "D": "adverse selection"
+  },
+  "answer": "D",
+  "explanation": "Hidden information (hidden characteristics) before signing leads to adverse selection. Hidden action after signing leads to moral hazard."
+ },
+ {
+  "id": "ACS207-048",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "After buying comprehensive motor insurance, Bayo stops locking his car. This is an example of:",
+  "options": {
+   "A": "ex ante moral hazard",
+   "B": "adverse selection",
+   "C": "risk pooling",
+   "D": "signalling"
+  },
+  "answer": "A",
+  "explanation": "Taking less care to prevent loss after being insured is ex ante moral hazard, caused by hidden action after the contract."
+ },
+ {
+  "id": "ACS207-049",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "A fully insured patient visits the clinic for every minor complaint because care is free at the point of use. This is:",
+  "options": {
+   "A": "screening",
+   "B": "ex post moral hazard",
+   "C": "a physical hazard",
+   "D": "adverse selection"
+  },
+  "answer": "B",
+  "explanation": "Using more of a covered service after a loss or illness, because the insurer pays, is ex post moral hazard. A co-payment helps reduce it."
+ },
+ {
+  "id": "ACS207-050",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "An insurer covers 50 low risks (p = 0.05) and 50 high risks (p = 0.20), each facing a ₦1,000,000 loss, and cannot tell them apart. The pooled fair premium is:",
+  "options": {
+   "A": "₦250,000",
+   "B": "₦50,000",
+   "C": "₦125,000",
+   "D": "₦200,000"
+  },
+  "answer": "C",
+  "explanation": "Expected losses: low = 0.05 × 1,000,000 = ₦50,000; high = 0.20 × 1,000,000 = ₦200,000. Pooled premium = 0.5 × 50,000 + 0.5 × 200,000 = ₦125,000."
+ },
+ {
+  "id": "ACS207-051",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "An insurer covers 50 low risks (p = 0.05) and 50 high risks (p = 0.20), each facing a ₦1,000,000 loss, and charges a pooled premium of ₦125,000. If the low risks leave because ₦125,000 is too high, the fair premium for those who remain becomes:",
+  "options": {
+   "A": "₦175,000",
+   "B": "₦125,000",
+   "C": "₦50,000",
+   "D": "₦200,000"
+  },
+  "answer": "D",
+  "explanation": "Only high risks remain, each with expected loss 0.20 × 1,000,000 = ₦200,000. This rising premium as good risks leave is the adverse-selection death spiral."
+ },
+ {
+  "id": "ACS207-052",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "An insurer offers a choice between full cover at a high premium and a policy with a large deductible at a low premium, so that low risks pick the deductible. This is:",
+  "options": {
+   "A": "screening",
+   "B": "signalling",
+   "C": "subrogation",
+   "D": "experience rating"
+  },
+  "answer": "A",
+  "explanation": "Screening is done by the uninformed party (the insurer), which designs a menu of contracts so buyers reveal their risk type by their choice. Signalling is an action by the informed party."
+ },
+ {
+  "id": "ACS207-053",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "A proposer voluntarily submits a medical certificate and a clean driving record to show he is a low risk. This is:",
+  "options": {
+   "A": "screening",
+   "B": "signalling",
+   "C": "cream-skimming",
+   "D": "moral hazard"
+  },
+  "answer": "B",
+  "explanation": "Signalling is a costly action by the informed party (the buyer) to show his true type."
+ },
+ {
+  "id": "ACS207-054",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "Which measure mainly controls moral hazard rather than adverse selection?",
+  "options": {
+   "A": "Waiting periods for pre-existing conditions",
+   "B": "Compulsory insurance",
+   "C": "Deductibles and coinsurance",
+   "D": "Medical examination before cover"
+  },
+  "answer": "C",
+  "explanation": "Deductibles and coinsurance make the insured share every loss, keeping an incentive to take care after the contract: a control on moral hazard. The others mainly fight adverse selection."
+ },
+ {
+  "id": "ACS207-055",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "In traditional insurance language, carelessness or indifference to loss because one is insured is called:",
+  "options": {
+   "A": "adverse selection",
+   "B": "physical hazard",
+   "C": "moral hazard",
+   "D": "morale hazard"
+  },
+  "answer": "D",
+  "explanation": "Morale hazard is indifference or carelessness because of insurance. Traditional 'moral hazard' refers to dishonesty, such as fraudulent or exaggerated claims."
+ },
+ {
+  "id": "ACS207-056",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "When an insurer charges one average premium to all, low risks pay more than their expected loss and high risks pay less. This pricing inefficiency is called:",
+  "options": {
+   "A": "cross-subsidisation",
+   "B": "retrospective rating",
+   "C": "experience rating",
+   "D": "retrocession"
+  },
+  "answer": "A",
+  "explanation": "Cross-subsidisation means one group (low risks) subsidises another (high risks) because prices are averaged."
+ },
+ {
+  "id": "ACS207-057",
+  "topic": "4. Information Asymmetry and Market Imperfections",
+  "question": "Why are floods that affect a whole region at once hard to insure?",
+  "options": {
+   "A": "There is no information asymmetry",
+   "B": "The losses are correlated, so pooling gives little benefit",
+   "C": "Premiums would be too low",
+   "D": "The losses are too small"
+  },
+  "answer": "B",
+  "explanation": "Pooling relies on independent losses. A regional flood hits many insureds together (correlated or catastrophic risk), so the law of large numbers does not smooth the losses."
+ },
+ {
+  "id": "ACS207-058",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "Which is NOT a condition for a perfectly competitive insurance market?",
+  "options": {
+   "A": "Free entry and exit",
+   "B": "Perfect information",
+   "C": "High minimum capital as a barrier to entry",
+   "D": "Many buyers and many insurers"
+  },
+  "answer": "C",
+  "explanation": "Perfect competition needs free entry and exit. A high minimum capital requirement is a barrier to entry, which moves the market away from perfect competition."
+ },
+ {
+  "id": "ACS207-059",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "In long-run equilibrium in a perfectly competitive insurance market, the premium equals:",
+  "options": {
+   "A": "whatever the largest insurer sets",
+   "B": "the buyer's maximum premium",
+   "C": "expected claims only, with no expenses",
+   "D": "expected claims + expenses + normal profit"
+  },
+  "answer": "D",
+  "explanation": "Entry and exit push the premium to the cost of providing cover: expected claims, expenses and a normal return on capital. Insurers earn zero economic (abnormal) profit."
+ },
+ {
+  "id": "ACS207-060",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "If insurers in a competitive market earn abnormal profits, in the long run:",
+  "options": {
+   "A": "new insurers enter and premiums fall",
+   "B": "premiums stay the same",
+   "C": "the government must fix premiums",
+   "D": "insurers exit and premiums rise"
+  },
+  "answer": "A",
+  "explanation": "Abnormal profit attracts new insurers; supply rises and premiums fall until only normal profit is earned."
+ },
+ {
+  "id": "ACS207-061",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "In a perfectly competitive insurance market with perfect information, each buyer pays:",
+  "options": {
+   "A": "nothing until a claim occurs",
+   "B": "a premium matched to his own risk",
+   "C": "the same average premium regardless of risk",
+   "D": "a premium set by the regulator"
+  },
+  "answer": "B",
+  "explanation": "Perfect information allows risk-based pricing, so each buyer's premium reflects his own risk and there is no cross-subsidy."
+ },
+ {
+  "id": "ACS207-062",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "Most real insurance markets are best described as:",
+  "options": {
+   "A": "pure monopoly",
+   "B": "perfect monopsony",
+   "C": "monopolistic competition or oligopoly",
+   "D": "perfect competition"
+  },
+  "answer": "C",
+  "explanation": "Real insurance markets have differentiated products, licensing and capital barriers and imperfect information, so they fit monopolistic competition or oligopoly."
+ },
+ {
+  "id": "ACS207-063",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "An insurance broker acts primarily as the agent of:",
+  "options": {
+   "A": "the regulator",
+   "B": "the insurer",
+   "C": "the reinsurer",
+   "D": "the insured (buyer)"
+  },
+  "answer": "D",
+  "explanation": "A broker represents the buyer: he advises the client and searches the market for the best cover and price. An insurance agent acts for the insurer."
+ },
+ {
+  "id": "ACS207-064",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "The professional who uses probability, statistics and finance to price products and set reserves is the:",
+  "options": {
+   "A": "actuary",
+   "B": "surveyor",
+   "C": "loss adjuster",
+   "D": "broker"
+  },
+  "answer": "A",
+  "explanation": "Actuaries price products, calculate reserves and test solvency, especially in life and pensions."
+ },
+ {
+  "id": "ACS207-065",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "An independent expert, usually appointed by the insurer, who investigates and assesses the amount of a claim is a:",
+  "options": {
+   "A": "loss assessor",
+   "B": "loss adjuster",
+   "C": "broker",
+   "D": "underwriter"
+  },
+  "answer": "B",
+  "explanation": "A loss adjuster is normally appointed by the insurer to investigate and measure a claim. A loss assessor acts for the insured."
+ },
+ {
+  "id": "ACS207-066",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "Under NAICOM's recapitalisation guidelines for NIIRA 2025, the minimum capital for a non-life (general) insurer is:",
+  "options": {
+   "A": "₦25 billion",
+   "B": "₦35 billion",
+   "C": "₦15 billion",
+   "D": "₦10 billion"
+  },
+  "answer": "C",
+  "explanation": "The new minimum capital is ₦10bn for life, ₦15bn for non-life, ₦25bn for composite and ₦35bn for reinsurance (or a higher risk-based capital)."
+ },
+ {
+  "id": "ACS207-067",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "Under NIIRA 2025 recapitalisation, the minimum capital for a reinsurance company is:",
+  "options": {
+   "A": "₦25 billion",
+   "B": "₦15 billion",
+   "C": "₦10 billion",
+   "D": "₦35 billion"
+  },
+  "answer": "D",
+  "explanation": "Reinsurers need ₦35 billion. Life insurers need ₦10bn, non-life ₦15bn and composite ₦25bn."
+ },
+ {
+  "id": "ACS207-068",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "The most likely effect of a large rise in minimum capital requirements on the structure of the insurance market is:",
+  "options": {
+   "A": "fewer, larger insurers through mergers, acquisitions and exits",
+   "B": "more, smaller insurers",
+   "C": "no change in the number of insurers",
+   "D": "the market becomes perfectly competitive"
+  },
+  "answer": "A",
+  "explanation": "Higher capital acts as a barrier to entry and forces weak firms to raise capital, merge or exit, so the market has fewer but stronger insurers."
+ },
+ {
+  "id": "ACS207-069",
+  "topic": "5. Competitive Insurance Markets",
+  "question": "Which body is the regulator of insurance companies in Nigeria?",
+  "options": {
+   "A": "NCRIB",
+   "B": "NAICOM",
+   "C": "CIIN",
+   "D": "NIA"
+  },
+  "answer": "B",
+  "explanation": "The National Insurance Commission (NAICOM) regulates insurance. CIIN is the professional body, NIA represents insurers and NCRIB represents brokers."
+ },
+ {
+  "id": "ACS207-070",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "Emeka contributes ₦2,000,000 a year to his family and plans to work 20 more years. At 10% the annuity factor is about 8.5136. His human life value is about:",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦20,000,000",
+   "C": "₦17,027,127",
+   "D": "₦40,000,000"
+  },
+  "answer": "C",
+  "explanation": "HLV = annual amount for dependants × annuity factor = 2,000,000 × 8.5136 ≈ ₦17,027,127. ₦40,000,000 ignores discounting."
+ },
+ {
+  "id": "ACS207-071",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "Which product mainly protects a person against the risk of outliving his savings?",
+  "options": {
+   "A": "Fire insurance",
+   "B": "Term assurance",
+   "C": "Third-party motor insurance",
+   "D": "An annuity"
+  },
+  "answer": "D",
+  "explanation": "An annuity pays a regular income for as long as the annuitant lives, so it protects against longevity risk."
+ },
+ {
+  "id": "ACS207-072",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "Which life product pays the sum assured only if death occurs within a fixed period and is the cheapest form of cover?",
+  "options": {
+   "A": "Term assurance",
+   "B": "Annuity",
+   "C": "Endowment assurance",
+   "D": "Whole life assurance"
+  },
+  "answer": "A",
+  "explanation": "Term assurance is pure protection: it pays only on death within the term, so it costs the least. Endowment and whole life include savings."
+ },
+ {
+  "id": "ACS207-073",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "Aisha, aged 35, buys one-year term cover of ₦5,000,000. q₃₅ = 0.002 and interest is 10%. The net premium (paid at the start, claim paid at year end) is about:",
+  "options": {
+   "A": "₦10,000",
+   "B": "₦9,090.91",
+   "C": "₦11,000",
+   "D": "₦4,545.45"
+  },
+  "answer": "B",
+  "explanation": "Net premium = qₓ × sum assured × v = 0.002 × 5,000,000 ÷ 1.10 = 10,000 ÷ 1.10 ≈ ₦9,090.91. ₦10,000 is the expected claim before discounting."
+ },
+ {
+  "id": "ACS207-074",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "A 50-year-old with q₅₀ = 0.006 buys one-year term cover of ₦2,000,000 at 8% interest. The net premium is about:",
+  "options": {
+   "A": "₦12,960",
+   "B": "₦12,000",
+   "C": "₦11,111.11",
+   "D": "₦1,111.11"
+  },
+  "answer": "C",
+  "explanation": "Net premium = 0.006 × 2,000,000 ÷ 1.08 = 12,000 ÷ 1.08 ≈ ₦11,111.11."
+ },
+ {
+  "id": "ACS207-075",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "An HMO expects 3 clinic visits a year per member at ₦8,000 each, and 5% of members to need hospital care costing ₦200,000. With a 20% loading, the gross premium per member is:",
+  "options": {
+   "A": "₦34,000",
+   "B": "₦28,800",
+   "C": "₦224,000",
+   "D": "₦40,800"
+  },
+  "answer": "D",
+  "explanation": "Pure premium = 3 × 8,000 + 0.05 × 200,000 = 24,000 + 10,000 = ₦34,000. Gross premium = 34,000 × 1.2 = ₦40,800."
+ },
+ {
+  "id": "ACS207-076",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "A man refuses to buy health insurance because he expects relatives, religious groups or government to pay his bills if he falls ill. This is the:",
+  "options": {
+   "A": "free-rider problem",
+   "B": "subrogation problem",
+   "C": "adverse selection problem",
+   "D": "underwriting cycle"
+  },
+  "answer": "A",
+  "explanation": "A free rider enjoys protection paid for by others without contributing. It leads to under-insurance and justifies compulsory cover."
+ },
+ {
+  "id": "ACS207-077",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "Treating infectious disease early reduces its spread to others. In economics this is:",
+  "options": {
+   "A": "a negative externality",
+   "B": "a positive externality",
+   "C": "a deductible",
+   "D": "moral hazard"
+  },
+  "answer": "B",
+  "explanation": "A positive externality is a benefit to people outside the transaction. Because buyers ignore it, the market provides too little health cover and care."
+ },
+ {
+  "id": "ACS207-078",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "Under the NHIA Act 2022, which body replaced the National Health Insurance Scheme (NHIS)?",
+  "options": {
+   "A": "Nigerian Insurers Association",
+   "B": "PenCom",
+   "C": "National Health Insurance Authority (NHIA)",
+   "D": "NAICOM"
+  },
+  "answer": "C",
+  "explanation": "The NHIA Act 2022 replaced the NHIS with the National Health Insurance Authority, which promotes, regulates and integrates health insurance schemes and accredits HMOs."
+ },
+ {
+  "id": "ACS207-079",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "The NHIA Act 2022 provides a fund to pay or subsidise health insurance premiums for vulnerable people. It is the:",
+  "options": {
+   "A": "Policyholders' Protection Fund",
+   "B": "Sinking Fund",
+   "C": "Housing Fund",
+   "D": "Vulnerable Group Fund"
+  },
+  "answer": "D",
+  "explanation": "The Vulnerable Group Fund subsidises or pays health insurance premiums for vulnerable people, supporting mandatory health insurance."
+ },
+ {
+  "id": "ACS207-080",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "Which is the most important source of revenue for life insurers apart from premiums?",
+  "options": {
+   "A": "Investment income on long-term reserves",
+   "B": "Brokerage commission paid to them by brokers",
+   "C": "Import duties",
+   "D": "Court fines"
+  },
+  "answer": "A",
+  "explanation": "Life insurers hold funds for many years before paying claims, so they earn large investment income on those reserves."
+ },
+ {
+  "id": "ACS207-081",
+  "topic": "6. The Economics of Life and Health Insurance",
+  "question": "A fixed payment to a health provider per enrolled person per period, whether or not the person visits, is called:",
+  "options": {
+   "A": "a deductible",
+   "B": "capitation",
+   "C": "fee-for-service",
+   "D": "coinsurance"
+  },
+  "answer": "B",
+  "explanation": "Capitation pays a fixed sum per enrollee per period. Fee-for-service pays for each service actually provided."
+ },
+ {
+  "id": "ACS207-082",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "Five insurers have market shares of 30%, 25%, 20%, 15% and 10%. The Herfindahl–Hirschman Index (HHI) is:",
+  "options": {
+   "A": "90",
+   "B": "10,000",
+   "C": "2,250",
+   "D": "100"
+  },
+  "answer": "C",
+  "explanation": "HHI = sum of squared shares = 900 + 625 + 400 + 225 + 100 = 2,250. 90 is the four-firm concentration ratio (CR4 = 90%)."
+ },
+ {
+  "id": "ACS207-083",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "For a market of five insurers with shares of 30%, 25%, 20%, 15% and 10%, the four-firm concentration ratio (CR4) is:",
+  "options": {
+   "A": "2,250",
+   "B": "100%",
+   "C": "75%",
+   "D": "90%"
+  },
+  "answer": "D",
+  "explanation": "CR4 = combined share of the four largest firms = 30 + 25 + 20 + 15 = 90%."
+ },
+ {
+  "id": "ACS207-084",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "When a reinsurer itself insures part of its risks with another reinsurer, this is called:",
+  "options": {
+   "A": "retrocession",
+   "B": "coinsurance",
+   "C": "bancassurance",
+   "D": "subrogation"
+  },
+  "answer": "A",
+  "explanation": "Retrocession is reinsurance of reinsurers: the reinsurer passes part of its own risks on, and the reinsurer that accepts them is the retrocessionaire. (An insurer that passes risk to a reinsurer is the ceding company.)"
+ },
+ {
+  "id": "ACS207-085",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "A market with a few large insurers that watch and react to each other's pricing is:",
+  "options": {
+   "A": "monopolistic competition",
+   "B": "oligopoly",
+   "C": "monopoly",
+   "D": "perfect competition"
+  },
+  "answer": "B",
+  "explanation": "Oligopoly has few large firms, high entry barriers and interdependent pricing."
+ },
+ {
+  "id": "ACS207-086",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "Premiums rise by 10% and the number of policies falls by 5%. The price elasticity of demand is:",
+  "options": {
+   "A": "−0.05",
+   "B": "−1.5 (elastic)",
+   "C": "−0.5 (inelastic)",
+   "D": "−2.0 (elastic)"
+  },
+  "answer": "C",
+  "explanation": "PED = % change in quantity ÷ % change in price = −5 ÷ 10 = −0.5. Since |PED| < 1, demand is inelastic and premium income rises."
+ },
+ {
+  "id": "ACS207-087",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "Adjusting a buyer's premium according to his own past claims record (e.g. a no-claim discount) is:",
+  "options": {
+   "A": "tariff rating",
+   "B": "retrospective rating",
+   "C": "class rating",
+   "D": "experience rating"
+  },
+  "answer": "D",
+  "explanation": "Experience (merit) rating adjusts the premium for the buyer's own loss history. Class rating charges the same rate to a group of similar risks."
+ },
+ {
+  "id": "ACS207-088",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "A period of plenty of capacity, falling premiums and looser terms in the underwriting cycle is called a:",
+  "options": {
+   "A": "soft market",
+   "B": "bear market",
+   "C": "captive market",
+   "D": "hard market"
+  },
+  "answer": "A",
+  "explanation": "A soft market has abundant capacity and falling premiums; it is usually followed by a hard market with rising premiums and stricter terms."
+ },
+ {
+  "id": "ACS207-089",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "An insurer has GWP of ₦10,000m and cedes ₦2,000m to reinsurers. Its net written premium is:",
+  "options": {
+   "A": "₦7,500m",
+   "B": "₦8,000m",
+   "C": "₦2,000m",
+   "D": "₦12,000m"
+  },
+  "answer": "B",
+  "explanation": "NWP = GWP − reinsurance ceded = 10,000 − 2,000 = ₦8,000m."
+ },
+ {
+  "id": "ACS207-090",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "Net earned premium ₦7,500m; claims incurred ₦4,500m; underwriting expenses ₦2,250m. The combined ratio is:",
+  "options": {
+   "A": "30%",
+   "B": "60%",
+   "C": "90%",
+   "D": "110%"
+  },
+  "answer": "C",
+  "explanation": "Loss ratio = 4,500 ÷ 7,500 = 60%; expense ratio = 2,250 ÷ 7,500 = 30%; combined ratio = 60% + 30% = 90%, which means an underwriting profit."
+ },
+ {
+  "id": "ACS207-091",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "Net earned premium ₦4,000m; claims ₦2,800m; expenses ₦1,400m; investment income ₦600m. Profit before tax is:",
+  "options": {
+   "A": "−₦200m",
+   "B": "₦600m",
+   "C": "₦1,800m",
+   "D": "₦400m"
+  },
+  "answer": "D",
+  "explanation": "Underwriting result = 4,000 − 2,800 − 1,400 = −₦200m (combined ratio 105%). Profit before tax = −200 + 600 = ₦400m: investment income covers the underwriting loss."
+ },
+ {
+  "id": "ACS207-092",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "A fall in the naira's exchange rate is most likely to:",
+  "options": {
+   "A": "raise motor claims costs because imported parts cost more",
+   "B": "have no effect on insurance",
+   "C": "lower motor claims costs",
+   "D": "reduce the sums insured people need"
+  },
+  "answer": "A",
+  "explanation": "Depreciation raises the cost of imported spare parts and equipment, so claims and required sums insured rise, and insurers raise premiums."
+ },
+ {
+  "id": "ACS207-093",
+  "topic": "7. Insurance Market Structure and Demand Dynamics",
+  "question": "Which of these mainly affects the SUPPLY of insurance rather than its demand?",
+  "options": {
+   "A": "Public awareness of insurance",
+   "B": "Insurers' capital and the availability of reinsurance",
+   "C": "Buyers' income",
+   "D": "Buyers' risk aversion"
+  },
+  "answer": "B",
+  "explanation": "Capital and reinsurance determine how much risk insurers can accept, so they are supply factors. Income, awareness and risk aversion drive demand."
+ },
+ {
+  "id": "ACS207-094",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "Which method of handling risk is best for losses of low frequency and high severity, such as a factory fire?",
+  "options": {
+   "A": "Avoidance of all business",
+   "B": "Retention",
+   "C": "Transfer through insurance",
+   "D": "Ignoring the risk"
+  },
+  "answer": "C",
+  "explanation": "Low-frequency, high-severity risks are best insured: they are rare, so premiums are affordable, and severe, so the firm cannot bear them alone."
+ },
+ {
+  "id": "ACS207-095",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "Small, frequent losses such as minor breakages are usually best:",
+  "options": {
+   "A": "avoided by closing the business",
+   "B": "insured",
+   "C": "reinsured",
+   "D": "retained (and reduced)"
+  },
+  "answer": "D",
+  "explanation": "High-frequency, low-severity losses are cheaper to retain, because insuring them would cost the expected loss plus loadings."
+ },
+ {
+  "id": "ACS207-096",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "Installing sprinklers to cut the size of fire losses is an example of:",
+  "options": {
+   "A": "loss reduction (risk control)",
+   "B": "risk transfer",
+   "C": "risk retention",
+   "D": "risk avoidance"
+  },
+  "answer": "A",
+  "explanation": "Sprinklers reduce the size of a loss, which is loss reduction. Insurance is transfer; it pays for the loss but does not reduce it."
+ },
+ {
+  "id": "ACS207-097",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "The correct order of the risk management process is:",
+  "options": {
+   "A": "Insure, identify, review",
+   "B": "Identify, measure, choose methods, implement, monitor",
+   "C": "Implement, identify, measure, review",
+   "D": "Measure, insure, identify, avoid"
+  },
+  "answer": "B",
+  "explanation": "Risk management starts by identifying risks, then measuring them, choosing and implementing treatment methods, and finally monitoring and reviewing."
+ },
+ {
+  "id": "ACS207-098",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "A country has gross premium of ₦1.5 trillion and GDP of ₦300 trillion. Insurance penetration is:",
+  "options": {
+   "A": "5%",
+   "B": "₦7,500",
+   "C": "0.5%",
+   "D": "200%"
+  },
+  "answer": "C",
+  "explanation": "Penetration = gross premium ÷ GDP × 100 = 1.5 ÷ 300 × 100 = 0.5%. ₦7,500 would be density (premium per person) with a population of 200 million."
+ },
+ {
+  "id": "ACS207-099",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "With gross premium of ₦1.5 trillion and a population of 200 million, insurance density is:",
+  "options": {
+   "A": "₦75,000",
+   "B": "0.5%",
+   "C": "₦750",
+   "D": "₦7,500"
+  },
+  "answer": "D",
+  "explanation": "Density = gross premium ÷ population = 1,500,000,000,000 ÷ 200,000,000 = ₦7,500 per person."
+ },
+ {
+  "id": "ACS207-100",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "Which is the main way insurance helps develop the capital market?",
+  "options": {
+   "A": "By investing premiums and long-term reserves in securities, bonds and real estate",
+   "B": "By paying claims late",
+   "C": "By reducing the number of banks",
+   "D": "By avoiding all investment"
+  },
+  "answer": "A",
+  "explanation": "Insurers, especially life insurers, invest pooled premiums and reserves for long periods, supplying long-term funds and deepening the capital market."
+ },
+ {
+  "id": "ACS207-101",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "An ageing population with longer life expectancy is most likely to increase demand for:",
+  "options": {
+   "A": "marine cargo insurance",
+   "B": "annuities and health cover",
+   "C": "crop insurance",
+   "D": "builders' liability insurance"
+  },
+  "answer": "B",
+  "explanation": "Older people need income for longer (annuities, pensions) and use more health care, so demand for these covers rises."
+ },
+ {
+  "id": "ACS207-102",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "How does high inflation affect life insurance savings products?",
+  "options": {
+   "A": "It increases their real value",
+   "B": "It lowers claims costs",
+   "C": "It erodes the real value of fixed sums assured and savings policies",
+   "D": "It has no effect"
+  },
+  "answer": "C",
+  "explanation": "Inflation reduces the purchasing power of fixed future sums, making long-term savings policies less attractive."
+ },
+ {
+  "id": "ACS207-103",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "Under the Nigerian Insurance Industry Reform Act (NIIRA) 2025, which of these is a compulsory insurance?",
+  "options": {
+   "A": "Travel insurance for local trips",
+   "B": "Jewellery insurance",
+   "C": "Pet insurance",
+   "D": "Builders' liability insurance for buildings under construction"
+  },
+  "answer": "D",
+  "explanation": "Insurance of buildings under construction is compulsory; NIIRA 2025 keeps it along with the other existing compulsory covers such as public buildings, government assets, third-party motor, group life for employees and imported goods with Nigerian insurers."
+ },
+ {
+  "id": "ACS207-104",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "NIIRA 2025 replaced which earlier principal insurance law?",
+  "options": {
+   "A": "Insurance Act 2003",
+   "B": "Pension Reform Act 2014",
+   "C": "Companies Income Tax Act",
+   "D": "NHIA Act 2022"
+  },
+  "answer": "A",
+  "explanation": "NIIRA 2025 replaced the Insurance Act 2003 and consolidated other insurance laws."
+ },
+ {
+  "id": "ACS207-105",
+  "topic": "8. The Role of Insurance in Economic Stability",
+  "question": "Requiring Nigerian risks to be placed with local insurers before going abroad mainly aims to:",
+  "options": {
+   "A": "abolish reinsurance",
+   "B": "build local capacity and save foreign exchange",
+   "C": "raise foreign exchange outflows",
+   "D": "lower insurers' capital"
+  },
+  "answer": "B",
+  "explanation": "Local capacity rules keep premiums and risks in the domestic market where capacity exists, building local insurers and saving foreign exchange."
+ }
+]

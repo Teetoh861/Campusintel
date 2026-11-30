@@ -1,0 +1,1809 @@
+[
+ {
+  "id": "PRM203-001",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "Philip Crosby defined quality as:",
+  "options": {
+   "A": "lies in the eyes of the beholder",
+   "B": "fitness for use",
+   "C": "the totality of features and characteristics",
+   "D": "conformance to requirements"
+  },
+  "answer": "D",
+  "explanation": "Crosby: quality is conformance to requirements (meeting the specification). Fitness for use is Juran's definition."
+ },
+ {
+  "id": "PRM203-002",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "Joseph Juran defined quality as:",
+  "options": {
+   "A": "zero defects",
+   "B": "conformance to requirements",
+   "C": "fitness for use",
+   "D": "a precise, measurable variable"
+  },
+  "answer": "C",
+  "explanation": "Juran: quality is fitness for use, that is, fit for the purpose the customer buys it for."
+ },
+ {
+  "id": "PRM203-003",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "'The totality of features and characteristics of a product or service that bears on its ability to satisfy stated or implied needs' is the definition of quality given by:",
+  "options": {
+   "A": "David Garvin (eight dimensions)",
+   "B": "Philip Crosby (conformance)",
+   "C": "Walter Shewhart (statistical control charts)",
+   "D": "the American Society for Quality (ASQ)"
+  },
+  "answer": "D",
+  "explanation": "This is the ASQ definition. Its 'implied needs' are those the customer expects without saying, such as a new generator not leaking fuel."
+ },
+ {
+  "id": "PRM203-004",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "'Good ice cream has a high butterfat content' illustrates which view of quality?",
+  "options": {
+   "A": "Manufacturing-based",
+   "B": "User-based",
+   "C": "Value-based",
+   "D": "Product-based"
+  },
+  "answer": "D",
+  "explanation": "The product-based view treats quality as a precise, measurable variable in the product, such as butterfat content."
+ },
+ {
+  "id": "PRM203-005",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "A fridge that lasts fifteen years scores highly on which of Garvin's dimensions?",
+  "options": {
+   "A": "Durability",
+   "B": "Serviceability",
+   "C": "Conformance",
+   "D": "Reliability"
+  },
+  "answer": "A",
+  "explanation": "Durability is length of useful life. Reliability is working without failure over a stated period, for example never breaking down in the first five years."
+ },
+ {
+  "id": "PRM203-006",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "Which of the following is NOT one of Garvin's eight dimensions of quality?",
+  "options": {
+   "A": "Conformance",
+   "B": "Aesthetics",
+   "C": "Profitability",
+   "D": "Perceived quality"
+  },
+  "answer": "C",
+  "explanation": "Garvin's eight are performance, features, reliability, conformance, durability, serviceability, aesthetics and perceived quality. Profitability is a benefit of quality, not a dimension."
+ },
+ {
+  "id": "PRM203-007",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "Which statement correctly contrasts quality assurance (QA) with quality control (QC)?",
+  "options": {
+   "A": "QA and QC both mean final inspection",
+   "B": "QA detects defects in the product; QC prevents defects in the process",
+   "C": "QA is reactive; QC is proactive",
+   "D": "QA is process-focused and preventive; QC is product-focused and detects defects"
+  },
+  "answer": "D",
+  "explanation": "QA focuses on the process and aims to prevent defects (proactive). QC focuses on the product and detects defects (reactive)."
+ },
+ {
+  "id": "PRM203-008",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "A pharmaceutical company tests each batch of tablets before release. This activity is:",
+  "options": {
+   "A": "quality improvement",
+   "B": "quality assurance",
+   "C": "quality control",
+   "D": "quality planning"
+  },
+  "answer": "C",
+  "explanation": "Testing finished batches detects defects in the product, so it is quality control. Training staff and approving suppliers so bad batches are not made would be QA."
+ },
+ {
+  "id": "PRM203-009",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "Who developed the control chart in 1924 and is called the father of statistical quality control?",
+  "options": {
+   "A": "Walter Shewhart",
+   "B": "Kaoru Ishikawa",
+   "C": "Armand Feigenbaum",
+   "D": "W. Edwards Deming"
+  },
+  "answer": "A",
+  "explanation": "Walter Shewhart of Bell Telephone Laboratories developed the control chart in 1924 and is called the father of SQC. Deming popularised Shewhart's cycle."
+ },
+ {
+  "id": "PRM203-010",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "In the evolution of the quality function, which stage merely separates good items from bad and does not prevent defects?",
+  "options": {
+   "A": "Quality assurance",
+   "B": "Inspection",
+   "C": "Total quality management",
+   "D": "Statistical quality control"
+  },
+  "answer": "B",
+  "explanation": "Inspection checks finished items and sorts good from bad; it does not prevent defects."
+ },
+ {
+  "id": "PRM203-011",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "'Total quality control' is credited to:",
+  "options": {
+   "A": "Walter Shewhart",
+   "B": "Kaoru Ishikawa",
+   "C": "Armand Feigenbaum",
+   "D": "Philip Crosby"
+  },
+  "answer": "C",
+  "explanation": "Feigenbaum developed total quality control in the 1950s. Company-wide quality control is associated with Ishikawa in Japan."
+ },
+ {
+  "id": "PRM203-012",
+  "topic": "1. Quality and the Quality Assurance Function: Meaning and Evolution",
+  "question": "Why does prevention (QA) matter even more in services than in manufacturing?",
+  "options": {
+   "A": "Services can be stored and tested before delivery",
+   "B": "Services are always cheaper to produce and deliver",
+   "C": "Services do not need any written quality standards at all",
+   "D": "It cannot be inspected before the customer receives it"
+  },
+  "answer": "D",
+  "explanation": "Services are produced and consumed at the same time, so the customer often experiences any defect directly; prevention is therefore crucial."
+ },
+ {
+  "id": "PRM203-013",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "In the cost of quality, training and quality planning are:",
+  "options": {
+   "A": "external failure costs",
+   "B": "appraisal costs",
+   "C": "internal failure costs",
+   "D": "prevention costs"
+  },
+  "answer": "D",
+  "explanation": "Prevention costs reduce the potential for defects: training, quality planning, improvement programmes, supplier development."
+ },
+ {
+  "id": "PRM203-014",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "Inspection and testing of products are classified as:",
+  "options": {
+   "A": "appraisal costs",
+   "B": "prevention costs",
+   "C": "internal failure costs",
+   "D": "external failure costs"
+  },
+  "answer": "A",
+  "explanation": "Appraisal costs evaluate products, parts, processes and services: testing, inspection, laboratories and inspectors' pay. Inspection is appraisal, not prevention."
+ },
+ {
+  "id": "PRM203-015",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "Warranty claims and returned goods after delivery are:",
+  "options": {
+   "A": "external failure costs",
+   "B": "internal failure costs",
+   "C": "appraisal costs",
+   "D": "prevention costs"
+  },
+  "answer": "A",
+  "explanation": "External failure costs arise from defects found after delivery: returns, warranty claims, liabilities and lost goodwill. Scrap found in the factory is internal failure."
+ },
+ {
+  "id": "PRM203-016",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "Which category of quality cost is the hardest to quantify?",
+  "options": {
+   "A": "Internal failure",
+   "B": "Prevention",
+   "C": "Appraisal",
+   "D": "External failure"
+  },
+  "answer": "D",
+  "explanation": "External failure costs include lost goodwill, which cannot be measured precisely, so they are the hardest to quantify."
+ },
+ {
+  "id": "PRM203-017",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "A firm's quality costs are prevention ₦2,000,000, appraisal ₦3,500,000, internal failure ₦6,000,000 and external failure ₦8,500,000. Failure costs as a percentage of total cost of quality are:",
+  "options": {
+   "A": "72.5%",
+   "B": "27.5%",
+   "C": "57.5%",
+   "D": "42.5%"
+  },
+  "answer": "A",
+  "explanation": "Total COQ = 2,000,000 + 3,500,000 + 6,000,000 + 8,500,000 = ₦20,000,000. Failure = 6,000,000 + 8,500,000 = ₦14,500,000. 14,500,000 ÷ 20,000,000 = 72.5%. (27.5% is the cost of conformance: prevention plus appraisal.)"
+ },
+ {
+  "id": "PRM203-018",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "Which standard in the ISO 9000 family is the only one a firm can be certified to?",
+  "options": {
+   "A": "ISO 14000",
+   "B": "ISO 9001",
+   "C": "ISO 9000",
+   "D": "ISO 9004"
+  },
+  "answer": "B",
+  "explanation": "ISO 9001 sets the requirements for a quality management system and is the only certifiable standard in the family. ISO 9000 gives vocabulary and principles; ISO 9004 guidance for sustained success."
+ },
+ {
+  "id": "PRM203-019",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "ISO 9002 and ISO 9003 were:",
+  "options": {
+   "A": "withdrawn in 2000 and merged into ISO 9001",
+   "B": "environmental standards",
+   "C": "introduced in 2015",
+   "D": "the current certifiable standards"
+  },
+  "answer": "A",
+  "explanation": "In the old 1987/1994 series, ISO 9002 and 9003 existed alongside 9001; they were withdrawn in 2000 and merged into ISO 9001."
+ },
+ {
+  "id": "PRM203-020",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "ISO 14001 sets out requirements for:",
+  "options": {
+   "A": "an environmental management system",
+   "B": "a quality management system",
+   "C": "pollution limits for each industry",
+   "D": "product labelling only"
+  },
+  "answer": "A",
+  "explanation": "ISO 14001 sets requirements for an environmental management system. It does not set pollution limits, and certification does not exempt a firm from national environmental law."
+ },
+ {
+  "id": "PRM203-021",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "A buyer audits a supplier's factory before adding it to the approved-vendor list. This is a:",
+  "options": {
+   "A": "second-party audit",
+   "B": "forensic audit",
+   "C": "first-party audit",
+   "D": "third-party audit"
+  },
+  "answer": "A",
+  "explanation": "A second-party audit is a customer auditing its supplier. First-party is internal; third-party is by an independent certification body."
+ },
+ {
+  "id": "PRM203-022",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "The Deming Prize originated in:",
+  "options": {
+   "A": "the United States",
+   "B": "Europe",
+   "C": "Nigeria",
+   "D": "Japan"
+  },
+  "answer": "D",
+  "explanation": "The Deming Prize was set up in Japan from 1951 by JUSE. The Baldrige award is American; the EFQM award is European."
+ },
+ {
+  "id": "PRM203-023",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "SON's Mandatory Conformity Assessment Programme (MANCAP) applies to:",
+  "options": {
+   "A": "bank deposits",
+   "B": "locally manufactured products",
+   "C": "imported products before shipment",
+   "D": "drugs and cosmetics"
+  },
+  "answer": "B",
+  "explanation": "MANCAP covers locally manufactured products. SONCAP checks imported products before shipment; NAFDAC regulates food, drugs and similar products."
+ },
+ {
+  "id": "PRM203-024",
+  "topic": "2. Growing Importance of Quality Assurance, Nationally and Internationally",
+  "question": "Which body regulates food, drugs, cosmetics, medical devices, chemicals and bottled water in Nigeria?",
+  "options": {
+   "A": "NAFDAC",
+   "B": "NUC",
+   "C": "SON",
+   "D": "NCC"
+  },
+  "answer": "A",
+  "explanation": "NAFDAC regulates these 'regulated products'. SON sets standards for other manufactured and imported goods such as cables and iron rods."
+ },
+ {
+  "id": "PRM203-025",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "Which of the following is a drawback of inspection?",
+  "options": {
+   "A": "It can never detect faulty raw materials",
+   "B": "It adds cost, not value, and does not explain defects",
+   "C": "It prevents defects at the source before they ever occur",
+   "D": "It removes the need for quality standards"
+  },
+  "answer": "B",
+  "explanation": "Inspection detects and sorts defectives, but it adds cost without adding value, is partly subjective, suffers fatigue and does not prevent bad items or show why they occur."
+ },
+ {
+  "id": "PRM203-026",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "Testing light bulbs or fuses to failure must use which inspection method?",
+  "options": {
+   "A": "Floor inspection only",
+   "B": "Sampling inspection",
+   "C": "No inspection",
+   "D": "100% inspection"
+  },
+  "answer": "B",
+  "explanation": "Destructive tests must use sampling: testing every bulb to failure would leave nothing to sell."
+ },
+ {
+  "id": "PRM203-027",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "The quality control sub-area that builds quality in at product and process design, for example with Taguchi methods, is:",
+  "options": {
+   "A": "statistical process control",
+   "B": "off-line quality control",
+   "C": "acceptance sampling",
+   "D": "final inspection"
+  },
+  "answer": "B",
+  "explanation": "Off-line QC builds quality in at design. SPC compares output with standards during production (on-line); acceptance sampling decides whether to accept a lot."
+ },
+ {
+  "id": "PRM203-028",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "A buyer receiving a lot of 10,000 bags of cement tests a sample and accepts or rejects the whole lot. This is:",
+  "options": {
+   "A": "off-line quality control",
+   "B": "a scatter diagram",
+   "C": "acceptance sampling",
+   "D": "100% inspection"
+  },
+  "answer": "C",
+  "explanation": "Acceptance sampling decides how many items to sample from a lot and the accept/reject rule for the whole lot."
+ },
+ {
+  "id": "PRM203-029",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "Which quality tool ranks problems in decreasing order of frequency to show the 'vital few' causes?",
+  "options": {
+   "A": "Scatter diagram",
+   "B": "Histogram",
+   "C": "Flow chart",
+   "D": "Pareto chart"
+  },
+  "answer": "D",
+  "explanation": "The Pareto chart ranks problems in decreasing order with a cumulative line, showing the vital few causes to tackle first."
+ },
+ {
+  "id": "PRM203-030",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "Which quality tool shows the relationship between two variables, such as oven temperature and number of defects?",
+  "options": {
+   "A": "Control chart",
+   "B": "Scatter diagram",
+   "C": "Fishbone diagram",
+   "D": "Check sheet"
+  },
+  "answer": "B",
+  "explanation": "The scatter diagram shows the relationship between two variables. The fishbone finds root causes; Pareto ranks problems."
+ },
+ {
+  "id": "PRM203-031",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "The cause-and-effect (fishbone) diagram was developed by:",
+  "options": {
+   "A": "Joseph Juran",
+   "B": "Walter Shewhart",
+   "C": "Kaoru Ishikawa",
+   "D": "Genichi Taguchi"
+  },
+  "answer": "C",
+  "explanation": "Kaoru Ishikawa developed the fishbone diagram to find root causes, with categories such as Man, Machine, Material, Method, Measurement and Environment."
+ },
+ {
+  "id": "PRM203-032",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "A buyer logs 240 supplier complaints: late delivery 120, wrong specification 60, damaged goods 30, short quantity 20, documentation 10. What cumulative percentage of complaints do the top two causes account for?",
+  "options": {
+   "A": "50%",
+   "B": "75%",
+   "C": "25%",
+   "D": "87.5%"
+  },
+  "answer": "B",
+  "explanation": "Late delivery = 120 ÷ 240 = 50%; wrong specification = 60 ÷ 240 = 25%. Cumulative = 50% + 25% = 75%."
+ },
+ {
+  "id": "PRM203-033",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "A process change caused by a new vendor's defective raw material is an example of:",
+  "options": {
+   "A": "a chance (common, random) cause",
+   "B": "natural variation",
+   "C": "a specification limit",
+   "D": "an assignable (special) cause"
+  },
+  "answer": "D",
+  "explanation": "Assignable causes are traceable to a specific factor, such as a new vendor, an unskilled operator or a wrong jig setting; they can be large and should be found and removed."
+ },
+ {
+  "id": "PRM203-034",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "Which of these is an ATTRIBUTE control chart?",
+  "options": {
+   "A": "X-bar chart",
+   "B": "S chart",
+   "C": "p chart",
+   "D": "R chart"
+  },
+  "answer": "C",
+  "explanation": "Attribute charts (p, np, c, u) use counted data. X-bar, R and S charts are for variables measured on a continuous scale."
+ },
+ {
+  "id": "PRM203-035",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "Five samples of size n = 5 give X-double-bar = 12.0 mm and R-bar = 0.6 mm. With A₂ = 0.577, the UCL of the X-bar chart is:",
+  "options": {
+   "A": "13.2684 mm",
+   "B": "11.6538 mm",
+   "C": "12.577 mm",
+   "D": "12.3462 mm"
+  },
+  "answer": "D",
+  "explanation": "UCL = X̿ + A₂R̄ = 12.0 + 0.577 × 0.6 = 12.0 + 0.3462 = 12.3462 mm. (11.6538 mm is the LCL.)"
+ },
+ {
+  "id": "PRM203-036",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "With R-bar = 0.6 mm and D₄ = 2.114 (n = 5), the UCL of the R chart is:",
+  "options": {
+   "A": "0.3462 mm",
+   "B": "2.714 mm",
+   "C": "1.2684 mm",
+   "D": "0.6 mm"
+  },
+  "answer": "C",
+  "explanation": "R chart UCL = D₄ × R̄ = 2.114 × 0.6 = 1.2684 mm. The LCL = D₃ × R̄ = 0 × 0.6 = 0."
+ },
+ {
+  "id": "PRM203-037",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "Twenty samples of n = 100 contain 80 defectives in total. The UCL of the p chart is about:",
+  "options": {
+   "A": "0.0988",
+   "B": "0.1200",
+   "C": "0.0588",
+   "D": "0.0400"
+  },
+  "answer": "A",
+  "explanation": "p̄ = 80 ÷ 2,000 = 0.04. σp = √(0.04 × 0.96 ÷ 100) = √0.000384 ≈ 0.0196. UCL = 0.04 + 3 × 0.0196 = 0.04 + 0.0588 = 0.0988. (The LCL is negative, so it is set to 0.)"
+ },
+ {
+  "id": "PRM203-038",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "For a c chart with c̄ = 4 defects per unit, the UCL and LCL are:",
+  "options": {
+   "A": "UCL 10, LCL 0",
+   "B": "UCL 6, LCL 2",
+   "C": "UCL 10, LCL −2",
+   "D": "UCL 16, LCL 0"
+  },
+  "answer": "A",
+  "explanation": "UCL = 4 + 3√4 = 4 + 6 = 10. LCL = 4 − 6 = −2, and a negative LCL is set to 0."
+ },
+ {
+  "id": "PRM203-039",
+  "topic": "3. Technical Methods for Improving Quality Performance",
+  "question": "Which statement about control limits and specification limits is correct?",
+  "options": {
+   "A": "A process in control always meets its specification limits",
+   "B": "Control limits come from process data; specification limits from requirements",
+   "C": "Specification limits come from process data; control limits from requirements",
+   "D": "Control and specification limits are always the same values"
+  },
+  "answer": "B",
+  "explanation": "Control limits are calculated from process data; specification limits come from design, customers or standards. A process can be in control yet fail its specifications."
+ },
+ {
+  "id": "PRM203-040",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "Total Quality Management (TQM) is best described as:",
+  "options": {
+   "A": "a government quality standard for imported goods",
+   "B": "a technical inspection method for finished goods",
+   "C": "an organisation-wide drive in which everyone improves quality",
+   "D": "a single control chart used on the production line"
+  },
+  "answer": "C",
+  "explanation": "TQM is a management philosophy and system: quality is everyone's job across marketing, design, purchasing, production and service. Control charts and inspection are technical methods."
+ },
+ {
+  "id": "PRM203-041",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "Feigenbaum's definition of total quality control speaks of integrating which three efforts?",
+  "options": {
+   "A": "Design, marketing and sales",
+   "B": "Quality development, maintenance and improvement",
+   "C": "Inspection, testing and auditing",
+   "D": "Quality planning, control and improvement"
+  },
+  "answer": "B",
+  "explanation": "Feigenbaum: an effective system for integrating the quality development, quality maintenance and quality improvement efforts of the various groups. Planning, control and improvement is Juran's trilogy."
+ },
+ {
+  "id": "PRM203-042",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "Which of the following is NOT one of the seven quality management principles?",
+  "options": {
+   "A": "Relationship management",
+   "B": "Customer focus",
+   "C": "Engagement of people",
+   "D": "Mass inspection"
+  },
+  "answer": "D",
+  "explanation": "The seven principles: customer focus, leadership, engagement of people, process approach, improvement, evidence-based decision making and relationship management. Mass inspection is something Deming said to stop depending on."
+ },
+ {
+  "id": "PRM203-043",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "The quality management principle that speaks most directly to procurement, favouring long-term trusting supplier relationships, is:",
+  "options": {
+   "A": "relationship management",
+   "B": "improvement",
+   "C": "process approach",
+   "D": "leadership"
+  },
+  "answer": "A",
+  "explanation": "Relationship management covers managing relationships with suppliers and partners for reliable inputs and fewer delays."
+ },
+ {
+  "id": "PRM203-044",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "Juran's quality trilogy consists of:",
+  "options": {
+   "A": "quality planning, quality assurance and control",
+   "B": "plan, do, check and act cycle",
+   "C": "quality planning, control and improvement",
+   "D": "prevention, appraisal and failure costs"
+  },
+  "answer": "C",
+  "explanation": "Juran's trilogy is quality planning, quality control and quality improvement, not assurance."
+ },
+ {
+  "id": "PRM203-045",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "'Zero defects' and the book Quality Is Free (1979) are associated with:",
+  "options": {
+   "A": "Joseph Juran",
+   "B": "Genichi Taguchi",
+   "C": "Taiichi Ohno",
+   "D": "Philip Crosby"
+  },
+  "answer": "D",
+  "explanation": "Crosby is known for zero defects, Quality Is Free, conformance to requirements and measuring quality by the price of non-conformance."
+ },
+ {
+  "id": "PRM203-046",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "The 'hidden plant', the capacity wasted on rework and fixing errors, is an idea of:",
+  "options": {
+   "A": "Eliyahu Goldratt",
+   "B": "W. Edwards Deming",
+   "C": "Armand Feigenbaum",
+   "D": "Shigeo Shingo"
+  },
+  "answer": "C",
+  "explanation": "Feigenbaum described the hidden plant and developed total quality control."
+ },
+ {
+  "id": "PRM203-047",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "Poka-yoke (mistake-proofing) and SMED quick changeovers are associated with:",
+  "options": {
+   "A": "Shigeo Shingo",
+   "B": "Taiichi Ohno",
+   "C": "Kaoru Ishikawa",
+   "D": "Genichi Taguchi"
+  },
+  "answer": "A",
+  "explanation": "Shingo is known for poka-yoke and SMED. Ohno is known for the Toyota Production System and the seven wastes."
+ },
+ {
+  "id": "PRM203-048",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "Which of Deming's 14 points most directly concerns purchasing?",
+  "options": {
+   "A": "End awarding business on price alone",
+   "B": "Eliminate slogans and targets",
+   "C": "Institute training on the job",
+   "D": "Drive out fear in the workplace among staff"
+  },
+  "answer": "A",
+  "explanation": "Point 4: end the practice of awarding business on price alone, and work with fewer suppliers on long-term relationships."
+ },
+ {
+  "id": "PRM203-049",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "Which of these is one of Deming's seven deadly diseases?",
+  "options": {
+   "A": "Constancy of purpose",
+   "B": "Institute leadership",
+   "C": "Drive out fear",
+   "D": "Emphasis on short-term profits"
+  },
+  "answer": "D",
+  "explanation": "The deadly diseases include lack of constancy of purpose, emphasis on short-term profits, merit rating, mobility of management, running a company on visible figures alone, excessive medical costs and excessive warranty and liability costs. Institute leadership, drive out fear and constancy of purpose are among the 14 points (remedies), not diseases."
+ },
+ {
+  "id": "PRM203-050",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "If 6 of every 100 items made need rework and rework is cut to zero, good output rises from 94 to 100 per 100 made. This is a rise of about:",
+  "options": {
+   "A": "5.6%",
+   "B": "6.4%",
+   "C": "94%",
+   "D": "6.0%"
+  },
+  "answer": "B",
+  "explanation": "Increase = (100 − 94) ÷ 94 × 100 = 6 ÷ 94 × 100 ≈ 6.4%. Saying '6%' divides by 100 instead of the original 94."
+ },
+ {
+  "id": "PRM203-051",
+  "topic": "4. Management Methods for Improving Quality Performance",
+  "question": "A quality circle is:",
+  "options": {
+   "A": "a committee of top managers who inspect finished products",
+   "B": "a small voluntary group from one work area that solves quality problems",
+   "C": "a group of suppliers bidding together for one contract",
+   "D": "an external certification audit by a registrar"
+  },
+  "answer": "B",
+  "explanation": "Quality circles are small, voluntary groups from the same work area that meet regularly to identify, analyse and solve quality and work problems."
+ },
+ {
+  "id": "PRM203-052",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "In the PMI-style definition, a project is:",
+  "options": {
+   "A": "a permanent department of an organisation with its own annual budget",
+   "B": "any expensive or large-scale undertaking",
+   "C": "a temporary endeavour to create a unique product, service or result",
+   "D": "an ongoing activity that sustains the business each year"
+  },
+  "answer": "C",
+  "explanation": "A project is a temporary endeavour (definite beginning and end) undertaken to create a unique product, service or result."
+ },
+ {
+  "id": "PRM203-053",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "Which of the following is NOT a defining characteristic of a project?",
+  "options": {
+   "A": "A unique output",
+   "B": "A definite beginning and end",
+   "C": "Several activities performed in sequence",
+   "D": "Being large or expensive"
+  },
+  "answer": "D",
+  "explanation": "Size or cost does not define a project: a ₦200,000 departmental seminar is still a project. The key tests are a definite start and end and a unique output."
+ },
+ {
+  "id": "PRM203-054",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "The basic reason we need project management is that:",
+  "options": {
+   "A": "budgets are unlimited for most projects",
+   "B": "operations are always unique and one-off events",
+   "C": "projects never end once they start",
+   "D": "resources are scarce and must be used well"
+  },
+  "answer": "D",
+  "explanation": "Resources are scarce, so they must be planned, implemented, scheduled and controlled effectively. Everything else follows from that."
+ },
+ {
+  "id": "PRM203-055",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "Which is an example of OPERATIONS rather than a project?",
+  "options": {
+   "A": "Installing a new ERP system",
+   "B": "Building a new warehouse",
+   "C": "Writing a feasibility report",
+   "D": "Monthly payroll processing"
+  },
+  "answer": "D",
+  "explanation": "Operations are ongoing and repetitive, like monthly payroll. Building a warehouse, installing an ERP system and writing a feasibility report are temporary, unique projects."
+ },
+ {
+  "id": "PRM203-056",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "A national census or a general election is an example of:",
+  "options": {
+   "A": "operations",
+   "B": "an intangible project",
+   "C": "a tangible project",
+   "D": "a compliance department"
+  },
+  "answer": "B",
+  "explanation": "Intangible projects produce a social or political result you cannot touch, such as a census or an election. A hospital building or borehole is tangible."
+ },
+ {
+  "id": "PRM203-057",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "Installing fire-safety equipment because a regulator demands it is which type of project?",
+  "options": {
+   "A": "Compliance and emergency",
+   "B": "Operational (efficiency)",
+   "C": "Strategic (long-run mission)",
+   "D": "Intangible (social result)"
+  },
+  "answer": "A",
+  "explanation": "Compliance and emergency projects are compulsory, required by regulation or to meet an emergency."
+ },
+ {
+  "id": "PRM203-058",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "A project that supports the organisation's long-run mission, such as entering a new export market, is:",
+  "options": {
+   "A": "a routine operation",
+   "B": "an operational project",
+   "C": "a compliance project",
+   "D": "a strategic project"
+  },
+  "answer": "D",
+  "explanation": "Strategic projects support the long-run mission, such as a new product line or market. Operational projects improve current efficiency or cut cost."
+ },
+ {
+  "id": "PRM203-059",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "Which project management approach is linear and sequential, with scope, timeline and budget fixed at the start?",
+  "options": {
+   "A": "Agile project management",
+   "B": "Lean project management",
+   "C": "Traditional (waterfall)",
+   "D": "Hybrid project management"
+  },
+  "answer": "C",
+  "explanation": "Waterfall is linear and sequential, each phase finishing before the next. Agile is iterative and welcomes change; lean removes waste; hybrid combines waterfall and agile."
+ },
+ {
+  "id": "PRM203-060",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "Which statement about the payback period is correct?",
+  "options": {
+   "A": "It discounts future cash flows at the cost of capital",
+   "B": "A longer payback period is better than a shorter one",
+   "C": "It is the discount rate that makes the NPV equal zero",
+   "D": "It is the time cash inflows take to repay the outlay, undiscounted"
+  },
+  "answer": "D",
+  "explanation": "Payback is the time to recover the initial investment from cash inflows; simple payback does not discount. Shorter is better. The rate that makes NPV zero is the IRR."
+ },
+ {
+  "id": "PRM203-061",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "PERT stands for:",
+  "options": {
+   "A": "Project Evaluation and Review Technique",
+   "B": "Planned Expenditure and Resource Tracking",
+   "C": "Performance Evaluation and Review Technique",
+   "D": "Program (Programme) Evaluation and Review Technique"
+  },
+  "answer": "D",
+  "explanation": "PERT is Program (Programme) Evaluation and Review Technique, developed in the late 1950s for the US Navy's Polaris programme."
+ },
+ {
+  "id": "PRM203-062",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "Which statement correctly contrasts CPM and PERT?",
+  "options": {
+   "A": "Neither method deals with activity times at all",
+   "B": "Both use three time estimates for each activity",
+   "C": "CPM uses one fixed time; PERT uses three time estimates",
+   "D": "CPM is probabilistic; PERT is deterministic"
+  },
+  "answer": "C",
+  "explanation": "CPM is deterministic, with one fixed time per activity; PERT is probabilistic, with three time estimates per activity."
+ },
+ {
+  "id": "PRM203-063",
+  "topic": "5. Projects, Project Management and Operations",
+  "question": "The Gantt chart, a bar chart of activities against time, was devised by:",
+  "options": {
+   "A": "Henry L. Gantt",
+   "B": "Kelley of Remington Rand",
+   "C": "Robert Gantt",
+   "D": "Walter Shewhart"
+  },
+  "answer": "A",
+  "explanation": "The Gantt chart was devised by Henry L. Gantt in the early 20th century. 'Robert' is a common error."
+ },
+ {
+  "id": "PRM203-064",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "The three core objectives of a project (the triple constraint) are:",
+  "options": {
+   "A": "time, cost and profit",
+   "B": "people, plant and processes",
+   "C": "time, cost and performance (scope)",
+   "D": "quality, profit and growth"
+  },
+  "answer": "C",
+  "explanation": "The triple constraint is time (schedule), cost (budget) and performance (scope). Profit is not one of the three."
+ },
+ {
+  "id": "PRM203-065",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "A good project objective states:",
+  "options": {
+   "A": "what is to be done, when, and at what cost",
+   "B": "the names of all the project team's members",
+   "C": "only the budget for the project",
+   "D": "only the deadline for completion"
+  },
+  "answer": "A",
+  "explanation": "A good objective answers what, when and how much, for example 'build a 40-bed ward to the approved drawings by 30 June for ₦450,000,000'."
+ },
+ {
+  "id": "PRM203-066",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "In the project priority matrix, a parameter that is FIXED and must be met is marked:",
+  "options": {
+   "A": "constrain",
+   "B": "accept",
+   "C": "enhance",
+   "D": "optimise"
+  },
+  "answer": "A",
+  "explanation": "Constrain = fixed; enhance = optimise; accept = may slip when a trade-off is needed."
+ },
+ {
+  "id": "PRM203-067",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "For a new life-saving drug, which priority-matrix setting fits performance?",
+  "options": {
+   "A": "Ignore",
+   "B": "Accept",
+   "C": "Constrain",
+   "D": "Enhance"
+  },
+  "answer": "C",
+  "explanation": "The drug must work safely, so performance is constrained (fixed). Time can be enhanced and cost accepted."
+ },
+ {
+  "id": "PRM203-068",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "A trade-fair stand must be ready for a show that opens on a fixed date. In the priority matrix, time is:",
+  "options": {
+   "A": "not relevant",
+   "B": "accept",
+   "C": "constrain",
+   "D": "enhance"
+  },
+  "answer": "C",
+  "explanation": "The opening date cannot move, so time is constrained; performance may be enhanced and cost accepted."
+ },
+ {
+  "id": "PRM203-069",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "A project's budget is ₦50,000,000 and its actual cost is ₦58,000,000. The cost overrun as a percentage of budget is:",
+  "options": {
+   "A": "58%",
+   "B": "13.8%",
+   "C": "8%",
+   "D": "16%"
+  },
+  "answer": "D",
+  "explanation": "Variance = 50,000,000 − 58,000,000 = −₦8,000,000 (an overrun). Overrun % = 8,000,000 ÷ 50,000,000 × 100 = 16%. (13.8% wrongly divides by the actual cost.)"
+ },
+ {
+  "id": "PRM203-070",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "A project planned for 10 months takes 13 months. The time overrun is:",
+  "options": {
+   "A": "130%",
+   "B": "30%",
+   "C": "23%",
+   "D": "3%"
+  },
+  "answer": "B",
+  "explanation": "Overrun = 13 − 10 = 3 months; 3 ÷ 10 × 100 = 30%."
+ },
+ {
+  "id": "PRM203-071",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "'Sacred cow' projects, pushed by powerful senior officials whatever their merit, are an example of which portfolio problem?",
+  "options": {
+   "A": "Resource conflicts and multitasking",
+   "B": "Implementation gap",
+   "C": "Over-optimistic demand estimates",
+   "D": "Organisational politics"
+  },
+  "answer": "D",
+  "explanation": "Sacred cow projects come from organisational politics. The implementation gap is the conflict between strategy-setters and implementers; resource conflict arises from people shared across projects."
+ },
+ {
+  "id": "PRM203-072",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "Which of the following is a cause of cost and time overruns found at the planning stage?",
+  "options": {
+   "A": "Underestimated utilities and off-site facilities",
+   "B": "Strong change control procedures",
+   "C": "Clearly defined roles and responsibilities for staff",
+   "D": "Stable, well-agreed user requirements"
+  },
+  "answer": "A",
+  "explanation": "Planning-stage causes include over-optimistic demand estimates, vague organisation and underestimated utilities and off-site facilities (power, water, roads). Clearly defined roles, stable requirements and strong change control raise the chance of success rather than causing overruns."
+ },
+ {
+  "id": "PRM203-073",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "Which statement is correct?",
+  "options": {
+   "A": "A project on time and on budget has always succeeded fully",
+   "B": "An on-time, on-budget project can fail if benefits are not delivered",
+   "C": "Success is judged only by the contractor who built it",
+   "D": "Only cost matters when judging whether a project succeeded"
+  },
+  "answer": "B",
+  "explanation": "Success means meeting time, cost and performance objectives and satisfying stakeholders; on-time, on-budget delivery of the wrong thing is still failure."
+ },
+ {
+  "id": "PRM203-074",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "The Lagos–Ibadan standard gauge railway, an example of a completed project, was commissioned in:",
+  "options": {
+   "A": "June 2021",
+   "B": "September 2018",
+   "C": "May 2025",
+   "D": "December 2022"
+  },
+  "answer": "A",
+  "explanation": "The 157 km Lagos–Ibadan railway was commissioned on 10 June 2021. December 2022 is when the Second Niger Bridge opened to traffic."
+ },
+ {
+  "id": "PRM203-075",
+  "topic": "6. Project Goals and Objectives; Success and Failure; Examples of Projects",
+  "question": "Ajaokuta Steel Company illustrates project failure because, though established in 1979, it:",
+  "options": {
+   "A": "was cancelled in 1980",
+   "B": "has never produced liquid steel",
+   "C": "was a private project",
+   "D": "was completed ahead of schedule"
+  },
+  "answer": "B",
+  "explanation": "Ajaokuta was established in 1979 and has never produced liquid steel, showing poor planning and funding, political change and weak control."
+ },
+ {
+  "id": "PRM203-076",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "Which of these is part of a project's EXTERNAL environment?",
+  "options": {
+   "A": "Organisational culture",
+   "B": "Management support",
+   "C": "Exchange rate and inflation",
+   "D": "Staff skills"
+  },
+  "answer": "C",
+  "explanation": "The external environment is outside the organisation's control: policy and law, the economy (inflation, exchange rate), technology, society, the physical environment, security and competition. Exchange rate and inflation belong to the economy, so they are external. Staff skills, management support and organisational culture are internal."
+ },
+ {
+  "id": "PRM203-077",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "Which is NOT listed as a project stakeholder group?",
+  "options": {
+   "A": "Donors and project financiers",
+   "B": "Beneficiaries",
+   "C": "Host communities",
+   "D": "Competitors' shareholders"
+  },
+  "answer": "D",
+  "explanation": "Stakeholders include beneficiaries, government, host communities, implementing organisations and donors and financiers. Competitors' shareholders are not on this list: they have no direct stake in the project."
+ },
+ {
+  "id": "PRM203-078",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "The cost of effluent treatment for a new factory should be:",
+  "options": {
+   "A": "included in the project cost estimates from the start",
+   "B": "ignored if the plant is small or rural",
+   "C": "paid by the host community through levies",
+   "D": "added only after completion and commissioning of the plant"
+  },
+  "answer": "A",
+  "explanation": "Environmental cost is a project cost, not an optional extra; leaving it out understates cost and leads to overruns, fines or closure."
+ },
+ {
+  "id": "PRM203-079",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "Nigeria's Environmental Impact Assessment Act is Cap E12, LFN 2004, originally:",
+  "options": {
+   "A": "Decree No. 86 of 1992",
+   "B": "Act No. 56 of 1971",
+   "C": "the Public Procurement Act 2007",
+   "D": "Act No. 14 of 2015"
+  },
+  "answer": "A",
+  "explanation": "The EIA Act, Cap E12 LFN 2004, was originally Decree No. 86 of 1992 (dated 10 December 1992). The two are the same law in two forms."
+ },
+ {
+  "id": "PRM203-080",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "An Environmental Impact Assessment is carried out:",
+  "options": {
+   "A": "only when a complaint is made",
+   "B": "before a project is approved",
+   "C": "after construction is complete",
+   "D": "only for private projects"
+  },
+  "answer": "B",
+  "explanation": "An EIA is a study done before approval to identify a project's likely environmental effects and how to reduce harmful ones. Section 2 applies to public and private bodies alike."
+ },
+ {
+  "id": "PRM203-081",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "Under the EIA Act Schedule, which project ALWAYS needs a full EIA?",
+  "options": {
+   "A": "A 40-room hotel inland",
+   "B": "A coastal resort with 120 rooms",
+   "C": "An airstrip of 1,000 metres",
+   "D": "A 20-hectare residential housing scheme"
+  },
+  "answer": "B",
+  "explanation": "Hotels or coastal resorts with more than 80 rooms are on the mandatory list, so the 120-room coastal resort always needs a full EIA. The 40-room inland hotel is under 80 rooms, the 1,000-metre airstrip is under the 2,500-metre airport threshold, and the 20-hectare housing scheme is under the 50-hectare threshold."
+ },
+ {
+  "id": "PRM203-082",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "Under the EIA Act Schedule, a housing scheme needs a mandatory EIA when it covers:",
+  "options": {
+   "A": "500 hectares or more",
+   "B": "250 hectares or more",
+   "C": "50 hectares or more",
+   "D": "5 hectares or more"
+  },
+  "answer": "C",
+  "explanation": "Housing schemes of 50 hectares or more are on the mandatory list. 500 hectares applies to forest land brought into farming; 250 hectares to mining leases."
+ },
+ {
+  "id": "PRM203-083",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "Under section 60 of the EIA Act, an individual who breaches the Act is liable to:",
+  "options": {
+   "A": "a fine of ₦100,000 or five years' imprisonment",
+   "B": "ten years' imprisonment, with no option of fine",
+   "C": "a written warning only, with no fine",
+   "D": "a fine of ₦1,000,000 or ten years' imprisonment"
+  },
+  "answer": "A",
+  "explanation": "An individual faces a fine of ₦100,000 or five years' imprisonment; a firm a fine of ₦50,000 to ₦1,000,000."
+ },
+ {
+  "id": "PRM203-084",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "The FIRST stage of the EIA process is:",
+  "options": {
+   "A": "screening",
+   "B": "follow-up and monitoring",
+   "C": "written decision",
+   "D": "review by a panel"
+  },
+  "answer": "A",
+  "explanation": "The stages are screening, assessment (study by the proponent), public notice and comment, review, written decision, follow-up and monitoring, and public registry."
+ },
+ {
+  "id": "PRM203-085",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "In the EIA process, the EIA report is prepared by the:",
+  "options": {
+   "A": "court",
+   "B": "host community",
+   "C": "contractor's bank",
+   "D": "proponent (project owner)"
+  },
+  "answer": "D",
+  "explanation": "The proponent, the project owner, prepares the EIA report; the regulator then reviews it."
+ },
+ {
+  "id": "PRM203-086",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "Social project appraisal mainly assesses a project's effect on:",
+  "options": {
+   "A": "the owner's cash flows and loan repayments only",
+   "B": "the exchange rate and foreign reserves",
+   "C": "community well-being, quality of life and social equality",
+   "D": "the contractor's profit margin and fees"
+  },
+  "answer": "C",
+  "explanation": "Social appraisal looks at community well-being, quality of life and social equality. Economic appraisal looks at jobs and the local economy."
+ },
+ {
+  "id": "PRM203-087",
+  "topic": "7. Project Environments; Environmental and Social Impact of Projects",
+  "question": "A rural road loses money in toll terms but cuts farmers' transport costs. Government may still approve it because of:",
+  "options": {
+   "A": "the internal environment of the works ministry",
+   "B": "social cost-benefit analysis (net benefit to society)",
+   "C": "ISO 9001 certification held by the contractor",
+   "D": "a high payback period calculated on the toll income alone"
+  },
+  "answer": "B",
+  "explanation": "Social cost-benefit analysis counts costs and benefits to society, not just the owner's cash flows; government looks at society's net benefit."
+ },
+ {
+  "id": "PRM203-088",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "What is the correct order of the project cycle?",
+  "options": {
+   "A": "Selection, idea, evaluation, identification, execution",
+   "B": "Idea, identification, evaluation, selection, execution",
+   "C": "Evaluation, idea, selection, execution, identification",
+   "D": "Idea, selection, identification, execution, evaluation"
+  },
+  "answer": "B",
+  "explanation": "The cycle runs idea → identification → evaluation → selection → execution. Selection comes after evaluation because costs and benefits must be known first."
+ },
+ {
+  "id": "PRM203-089",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "Turning 'poverty alleviation' into 'a microcredit scheme for market women in Oyo State' happens at the:",
+  "options": {
+   "A": "project selection stage",
+   "B": "idea stage",
+   "C": "identification stage",
+   "D": "execution stage"
+  },
+  "answer": "C",
+  "explanation": "Identification turns a broad idea into a specific intervention so it can be costed."
+ },
+ {
+  "id": "PRM203-090",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "Which feasibility stage uses rough (aggregate) estimates to spot investment opportunities and should be inexpensive?",
+  "options": {
+   "A": "Detailed Project Report",
+   "B": "Pre-feasibility study",
+   "C": "Techno-economic feasibility study",
+   "D": "Opportunity study"
+  },
+  "answer": "D",
+  "explanation": "Opportunity studies use rough estimates to identify investment ideas; general ones include area, sub-sectoral and resource-based studies."
+ },
+ {
+  "id": "PRM203-091",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "The intermediate study that decides whether an idea deserves a costly full feasibility study is the:",
+  "options": {
+   "A": "pre-feasibility study",
+   "B": "Detailed Project Report",
+   "C": "post-completion audit",
+   "D": "opportunity study"
+  },
+  "answer": "A",
+  "explanation": "The pre-feasibility study is an intermediate screen; it may be skipped where prospects are widely known to be good."
+ },
+ {
+  "id": "PRM203-092",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "Market studies, materials input studies, location studies and equipment selection studies are examples of:",
+  "options": {
+   "A": "post-evaluation (ex-post) studies",
+   "B": "opportunity studies",
+   "C": "functional (support) studies",
+   "D": "quality audits"
+  },
+  "answer": "C",
+  "explanation": "Functional (support) studies look in detail at single aspects and may come before or after the (pre-)feasibility study."
+ },
+ {
+  "id": "PRM203-093",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "The complete project document prepared for banks and financial institutions, including statutory clearances such as EIA approval, is the:",
+  "options": {
+   "A": "opportunity study",
+   "B": "priority matrix",
+   "C": "Detailed Project Report (DPR)",
+   "D": "check sheet"
+  },
+  "answer": "C",
+  "explanation": "The DPR is the final document for financiers and the base for implementation, including technical, financial and clearance details."
+ },
+ {
+  "id": "PRM203-094",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "The technically possible output of a plant, often guaranteed by the equipment supplier, is its:",
+  "options": {
+   "A": "market demand",
+   "B": "feasible normal capacity",
+   "C": "nominal maximum capacity",
+   "D": "break-even capacity"
+  },
+  "answer": "C",
+  "explanation": "Nominal maximum capacity is technically possible output; feasible normal capacity is what can be achieved under normal working conditions and should be used for planning."
+ },
+ {
+  "id": "PRM203-095",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "A project costs ₦10,000,000 and returns ₦3,000,000, ₦4,000,000, ₦5,000,000 and ₦2,000,000 in years 1 to 4. Its payback period is:",
+  "options": {
+   "A": "2.4 years",
+   "B": "2.6 years",
+   "C": "3.0 years",
+   "D": "3.5 years"
+  },
+  "answer": "B",
+  "explanation": "By end of year 2: 3,000,000 + 4,000,000 = 7,000,000 recovered, 3,000,000 still needed. Year 3 brings 5,000,000, so the fraction needed is 3,000,000 ÷ 5,000,000 = 0.6. Payback = 2 + 0.6 = 2.6 years."
+ },
+ {
+  "id": "PRM203-096",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "For the same project, the PVs of the inflows at 10% total ₦11,155,400. The NPV and decision are:",
+  "options": {
+   "A": "−₦1,155,400; reject",
+   "B": "₦11,155,400; accept",
+   "C": "₦4,000,000; accept",
+   "D": "₦1,155,400; accept"
+  },
+  "answer": "D",
+  "explanation": "NPV = PV of inflows − initial outlay = 11,155,400 − 10,000,000 = ₦1,155,400. It is positive, so accept. (₦4,000,000 is the undiscounted surplus: 14,000,000 − 10,000,000.)"
+ },
+ {
+  "id": "PRM203-097",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "The internal rate of return (IRR) is:",
+  "options": {
+   "A": "the time taken to recover the investment",
+   "B": "the discount rate at which NPV equals zero",
+   "C": "the cost of capital",
+   "D": "the average accounting profit as a percentage of investment"
+  },
+  "answer": "B",
+  "explanation": "IRR is the discount rate that makes NPV zero; accept if it exceeds the cost of capital. In the worked example the IRR is about 15.3%, above 10%, matching the positive NPV."
+ },
+ {
+  "id": "PRM203-098",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "A weakness of the payback method is that it:",
+  "options": {
+   "A": "always rejects profitable long-term projects",
+   "B": "ignores cash after payback and the time value of money",
+   "C": "requires knowing the IRR before it is used",
+   "D": "discounts every cash flow at the IRR"
+  },
+  "answer": "B",
+  "explanation": "Payback ignores cash flows after the payback point (year 4 in the example) and the time value of money; NPV uses both."
+ },
+ {
+  "id": "PRM203-099",
+  "topic": "8. Project Identification and Proposal Development",
+  "question": "Which of these is a NON-financial criterion for selecting projects?",
+  "options": {
+   "A": "Internal rate of return",
+   "B": "Net present value",
+   "C": "Payback period",
+   "D": "Strategic fit and legal compliance"
+  },
+  "answer": "D",
+  "explanation": "Non-financial criteria include strategic fit, corporate and brand image, legal compliance, social and environmental effects and risk."
+ },
+ {
+  "id": "PRM203-100",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "In the course's names for the process groups, 'launching' corresponds to which PMI process group?",
+  "options": {
+   "A": "Planning",
+   "B": "Executing",
+   "C": "Closing",
+   "D": "Initiating"
+  },
+  "answer": "B",
+  "explanation": "Scoping = initiating; planning = planning; launching = executing; monitoring = monitoring and controlling; closing = closing."
+ },
+ {
+  "id": "PRM203-101",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "Which statement about monitoring and controlling is correct?",
+  "options": {
+   "A": "It is the first of the five process groups",
+   "B": "It runs alongside execution and can trigger re-planning",
+   "C": "It replaces planning once work begins",
+   "D": "It happens only after the project is closed"
+  },
+  "answer": "B",
+  "explanation": "Monitoring and controlling is not a stage at the end; it runs alongside execution and may trigger re-planning."
+ },
+ {
+  "id": "PRM203-102",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "A work breakdown structure (WBS) is:",
+  "options": {
+   "A": "a schedule showing when each task happens",
+   "B": "a list of bidders and their prices",
+   "C": "the organisation chart of the project team",
+   "D": "a deliverable-oriented hierarchy of the project work"
+  },
+  "answer": "D",
+  "explanation": "The WBS is a deliverable-oriented hierarchical decomposition (a tree) of the work. It shows what, not when, and is not the organisation chart."
+ },
+ {
+  "id": "PRM203-103",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "The lowest level of a WBS, which is scheduled, costed and assigned, is the:",
+  "options": {
+   "A": "milestone",
+   "B": "work package",
+   "C": "cost account",
+   "D": "major deliverable"
+  },
+  "answer": "B",
+  "explanation": "The work package is the lowest level of the WBS. A cost account is where the WBS and OBS cross, grouping similar work packages."
+ },
+ {
+  "id": "PRM203-104",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "The owner of a store project keeps adding a canteen and a car park without approval, so cost and time grow. This is:",
+  "options": {
+   "A": "float",
+   "B": "crashing",
+   "C": "scope creep",
+   "D": "resource levelling"
+  },
+  "answer": "C",
+  "explanation": "Scope creep is uncontrolled growth in scope, usually from changes made without change control."
+ },
+ {
+  "id": "PRM203-105",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "In the forward pass, the earliest start (ES) of an activity with several predecessors equals the:",
+  "options": {
+   "A": "LS minus duration",
+   "B": "smallest EF of its predecessors",
+   "C": "largest EF of its predecessors",
+   "D": "sum of predecessor durations"
+  },
+  "answer": "C",
+  "explanation": "ES = the largest EF of all predecessors, because the activity cannot start until every predecessor is finished. In the backward pass, LF = the smallest LS of successors."
+ },
+ {
+  "id": "PRM203-106",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "In the bridge network (A 5 days; B 10, C 10, D 20, E 15, F 10 all after A; G 5 after C, D, E and F; H 10 after B and G; I 5 after H; J 5 after I), the project duration is:",
+  "options": {
+   "A": "50 days",
+   "B": "95 days",
+   "C": "45 days",
+   "D": "60 days"
+  },
+  "answer": "A",
+  "explanation": "Forward pass: G starts at max(15, 25, 20, 15) = 25 and ends at 30; H starts at max(15, 30) = 30 and ends at 40; I ends at 45; J ends at 50. The critical path A–D–G–H–I–J = 5 + 20 + 5 + 10 + 5 + 5 = 50 days."
+ },
+ {
+  "id": "PRM203-107",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "In the same bridge network, the critical path is:",
+  "options": {
+   "A": "A–D–G–H–I–J",
+   "B": "A–E–G–H–I–J",
+   "C": "A–C–G–H–I–J",
+   "D": "A–B–H–I–J"
+  },
+  "answer": "A",
+  "explanation": "The critical path is the longest path, with zero float on every activity: A–D–G–H–I–J (50 days). A–B–H–I–J is only 35 days."
+ },
+ {
+  "id": "PRM203-108",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "In the same bridge network, the float on activity B (install foundation) is:",
+  "options": {
+   "A": "10 days",
+   "B": "15 days",
+   "C": "5 days",
+   "D": "0 days"
+  },
+  "answer": "B",
+  "explanation": "B: ES = 5, EF = 15. Its successor H has LS = 30, so B's LF = 30 and LS = 20. Float = LS − ES = 20 − 5 = 15 days."
+ },
+ {
+  "id": "PRM203-109",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "Crashing a project means:",
+  "options": {
+   "A": "adding resources to non-critical activities to shorten the project",
+   "B": "closing the project early to save costs",
+   "C": "using float to smooth resource demand over the project",
+   "D": "adding resources to critical activities to shorten the project"
+  },
+  "answer": "D",
+  "explanation": "Crashing shortens the project by adding resources to critical activities, starting with the lowest cost slope. Crashing a non-critical activity saves no time. Using float to smooth resource demand is resource levelling."
+ },
+ {
+  "id": "PRM203-110",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "A PERT activity has optimistic time 4 days, most likely 7 days and pessimistic 16 days. Its expected time is:",
+  "options": {
+   "A": "27 days",
+   "B": "8 days",
+   "C": "9 days",
+   "D": "7 days"
+  },
+  "answer": "B",
+  "explanation": "te = (a + 4m + b) ÷ 6 = (4 + 28 + 16) ÷ 6 = 48 ÷ 6 = 8 days. (9 days is the simple average of the three estimates.)"
+ },
+ {
+  "id": "PRM203-111",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "For the same activity (a = 4, m = 7, b = 16), the variance is:",
+  "options": {
+   "A": "33.3",
+   "B": "4",
+   "C": "2",
+   "D": "16"
+  },
+  "answer": "B",
+  "explanation": "Variance = ((b − a) ÷ 6)² = (12 ÷ 6)² = 2² = 4. (2 is the standard deviation.)"
+ },
+ {
+  "id": "PRM203-112",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "A PERT critical path has expected duration 36 days and variance 6.556 (SD 2.56 days). Using Z = 1.56 (P = 0.9406), the probability of finishing within 40 days is about:",
+  "options": {
+   "A": "50%",
+   "B": "84%",
+   "C": "94%",
+   "D": "99%"
+  },
+  "answer": "C",
+  "explanation": "Z = (40 − 36) ÷ 2.56 = 1.56, and the normal table gives P = 0.9406, about 94%. (Finishing within 36 days would be Z = 0, or 50%.)"
+ },
+ {
+  "id": "PRM203-113",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "When finding the project variance in PERT, you should:",
+  "options": {
+   "A": "multiply the variances",
+   "B": "add the standard deviations of all activities",
+   "C": "add the variances of the critical activities",
+   "D": "use the non-critical activities only"
+  },
+  "answer": "C",
+  "explanation": "Project variance is the sum of the critical activities' variances; never add standard deviations. Project SD = √variance."
+ },
+ {
+  "id": "PRM203-114",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "Which statement contrasts monitoring with evaluation correctly?",
+  "options": {
+   "A": "Monitoring is periodic and done by outsiders; evaluation is continuous",
+   "B": "Evaluation only tracks inputs",
+   "C": "Monitoring is continuous and by insiders; evaluation is periodic and judges impact",
+   "D": "Both are the same"
+  },
+  "answer": "C",
+  "explanation": "Monitoring is continuous and routine, by insiders, tracking inputs, activities and outputs ('doing things right'). Evaluation is periodic, often by outsiders, judging effectiveness and impact ('doing the right things')."
+ },
+ {
+  "id": "PRM203-115",
+  "topic": "9. Project Management Process Groups and the Project Life Cycle",
+  "question": "Earned value (BCWP) is ₦32m, actual cost (ACWP) ₦36m and planned value (BCWS) ₦40m. The cost variance is:",
+  "options": {
+   "A": "−₦4m (over budget)",
+   "B": "−₦8m (behind schedule)",
+   "C": "+₦8m",
+   "D": "+₦4m (under budget)"
+  },
+  "answer": "A",
+  "explanation": "Cost variance = BCWP − ACWP = 32 − 36 = −₦4m; negative means over budget. (Schedule variance = BCWP − BCWS = 32 − 40 = −₦8m, behind schedule.)"
+ },
+ {
+  "id": "PRM203-116",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "How many knowledge areas does the PMBOK Guide 6th edition (2017) have?",
+  "options": {
+   "A": "Ten",
+   "B": "Nine",
+   "C": "Twelve",
+   "D": "Five"
+  },
+  "answer": "A",
+  "explanation": "The 6th edition has 10 knowledge areas and 49 processes, grouped into 5 process groups. Stakeholder management became the tenth area in the 5th edition (2013)."
+ },
+ {
+  "id": "PRM203-117",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "Which of the following is NOT a PMBOK (6th edition) knowledge area?",
+  "options": {
+   "A": "Marketing",
+   "B": "Procurement",
+   "C": "Communications",
+   "D": "Stakeholder"
+  },
+  "answer": "A",
+  "explanation": "The ten areas are integration, scope, schedule, cost, quality, resource, communications, risk, procurement and stakeholder. Marketing is not one."
+ },
+ {
+  "id": "PRM203-118",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "Which knowledge area is the only one with processes in all five process groups?",
+  "options": {
+   "A": "Scope",
+   "B": "Integration",
+   "C": "Risk",
+   "D": "Quality"
+  },
+  "answer": "B",
+  "explanation": "Integration, the project manager's own area, pulls the others together and is the only one with processes in all five groups."
+ },
+ {
+  "id": "PRM203-119",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "Of the 49 processes in the PMBOK 6th edition, which process group contains the MOST?",
+  "options": {
+   "A": "Closing",
+   "B": "Planning",
+   "C": "Initiating",
+   "D": "Executing"
+  },
+  "answer": "B",
+  "explanation": "Initiating 2, planning 24, executing 10, monitoring and controlling 12, closing 1. Planning has the most."
+ },
+ {
+  "id": "PRM203-120",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "The PMBOK Guide 7th edition (2021) is built around:",
+  "options": {
+   "A": "12 principles and 8 performance domains",
+   "B": "5 focus areas only",
+   "C": "10 knowledge areas and 49 processes",
+   "D": "6 principles and 7 domains"
+  },
+  "answer": "A",
+  "explanation": "The 7th edition has 12 principles and 8 performance domains. The 8th has 6 principles, 7 domains, 5 focus areas and 40 processes."
+ },
+ {
+  "id": "PRM203-121",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "Under the alternative grouping, which are ENABLING processes?",
+  "options": {
+   "A": "Risk, stakeholder, team and information management",
+   "B": "Scope, schedule, budget and quality management",
+   "C": "Procurement and marketing",
+   "D": "Closing and auditing"
+  },
+  "answer": "B",
+  "explanation": "Enabling processes (scope, schedule, budget, quality) directly produce the result; facilitating processes (risk, stakeholder, team, information) support the work."
+ },
+ {
+  "id": "PRM203-122",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "In which organisation structure do staff report to both a functional head and a project manager?",
+  "options": {
+   "A": "Line",
+   "B": "Functional",
+   "C": "Matrix",
+   "D": "Projectised"
+  },
+  "answer": "C",
+  "explanation": "In a matrix, authority is shared between functional heads and project managers, which gives flexibility but creates two bosses and possible conflict."
+ },
+ {
+  "id": "PRM203-123",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "Project portfolio management helps an organisation make sure it is:",
+  "options": {
+   "A": "doing the right projects",
+   "B": "avoiding all risk",
+   "C": "using only one project",
+   "D": "doing each task faster and cheaper"
+  },
+  "answer": "A",
+  "explanation": "Directing one project well ensures it is done right; portfolio management ensures the organisation is doing the right projects, in the best mix and sequence."
+ },
+ {
+  "id": "PRM203-124",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "A central unit that sets project standards and methods, supports and oversees projects and often runs the portfolio process is the:",
+  "options": {
+   "A": "work package in the WBS",
+   "B": "quality circle of employees",
+   "C": "project management office (PMO)",
+   "D": "Tenders Board of the procuring entity"
+  },
+  "answer": "C",
+  "explanation": "The PMO is the central project office that sets standards, supports projects and often runs portfolio management."
+ },
+ {
+  "id": "PRM203-125",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "A project team of 6 people grows to 10. By how much do the communication channels increase?",
+  "options": {
+   "A": "4",
+   "B": "15",
+   "C": "30",
+   "D": "45"
+  },
+  "answer": "C",
+  "explanation": "Channels = n(n − 1) ÷ 2. For 6: 6 × 5 ÷ 2 = 15. For 10: 10 × 9 ÷ 2 = 45. Increase = 45 − 15 = 30. (45 is the new total, not the increase.)"
+ },
+ {
+  "id": "PRM203-126",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "Communication between two work-package leads at the same level is:",
+  "options": {
+   "A": "horizontal",
+   "B": "external",
+   "C": "downward",
+   "D": "vertical"
+  },
+  "answer": "A",
+  "explanation": "Horizontal communication is between peers. Vertical is between leader and subordinates; external is to the wider organisation or outsiders."
+ },
+ {
+  "id": "PRM203-127",
+  "topic": "10. Knowledge Areas in Project Management; Communication in Projects",
+  "question": "A communication plan should state:",
+  "options": {
+   "A": "only the project budget and spending to date",
+   "B": "the names of the bidders and their bid prices",
+   "C": "the WBS codes and activity numbers only",
+   "D": "who needs what information, when, how, and who provides it"
+  },
+  "answer": "D",
+  "explanation": "The communication (information) plan sets who needs what, when, in what form, and who collects, edits and distributes it, with a feedback channel."
+ },
+ {
+  "id": "PRM203-128",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "Project procurement management covers the processes needed to:",
+  "options": {
+   "A": "obtain goods, services or results from outside the team",
+   "B": "set the project's quality policy and standards",
+   "C": "hire and train the project team's own staff",
+   "D": "manage stakeholders' expectations and conflicts"
+  },
+  "answer": "A",
+  "explanation": "Project procurement management is about acquiring goods, services or results from outside the project team; it is one of the ten PMBOK knowledge areas."
+ },
+ {
+  "id": "PRM203-129",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "In the PMBOK 6th edition, selecting a seller and awarding the contract happen in which procurement process?",
+  "options": {
+   "A": "Plan procurement management",
+   "B": "Close procurements",
+   "C": "Control procurements",
+   "D": "Conduct procurements"
+  },
+  "answer": "D",
+  "explanation": "Conduct procurements (executing) obtains seller responses, selects a seller and awards the contract. Planning decides what to buy; control manages the contract and closes it."
+ },
+ {
+  "id": "PRM203-130",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "Make-or-buy analysis and preparing the statement of work happen in which procurement process?",
+  "options": {
+   "A": "Conduct procurements",
+   "B": "Plan procurement management",
+   "C": "Control procurements",
+   "D": "Monitoring and evaluation"
+  },
+  "answer": "B",
+  "explanation": "Plan procurement management decides what to buy, how and when, including make-or-buy, the SOW, procurement documents and source-selection criteria."
+ },
+ {
+  "id": "PRM203-131",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "Monitoring supplier performance, approving changes, making payments and closing contracts belong to:",
+  "options": {
+   "A": "plan procurement management",
+   "B": "initiating",
+   "C": "control procurements",
+   "D": "conduct procurements"
+  },
+  "answer": "C",
+  "explanation": "Control procurements (monitoring and controlling) manages the contract and relationship, monitors performance, approves changes, pays and closes contracts."
+ },
+ {
+  "id": "PRM203-132",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "Under a fixed-price (lump-sum) contract, most of the cost risk falls on the:",
+  "options": {
+   "A": "buyer",
+   "B": "regulator",
+   "C": "project sponsor",
+   "D": "seller"
+  },
+  "answer": "D",
+  "explanation": "In a fixed-price contract a seller who underestimates bears the loss; it suits work with clear scope. Under cost-plus, the buyer pays any overrun."
+ },
+ {
+  "id": "PRM203-133",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "A firm hires a consultant to fix an unknown fault, paying per day plus materials. This is a:",
+  "options": {
+   "A": "time and materials contract",
+   "B": "cost-reimbursable contract",
+   "C": "lump-sum contract",
+   "D": "fixed-price contract"
+  },
+  "answer": "A",
+  "explanation": "Time and materials pays per hour or day plus materials; it suits small or open-ended work."
+ },
+ {
+  "id": "PRM203-134",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "In which project stage does the procurement work include tendering, evaluation of bids and award of contracts?",
+  "options": {
+   "A": "Pre-feasibility",
+   "B": "Functional studies",
+   "C": "Implementation (launching)",
+   "D": "Closing"
+  },
+  "answer": "C",
+  "explanation": "Tendering, bid evaluation, contract award and procurement of supplies happen during implementation (launching)."
+ },
+ {
+  "id": "PRM203-135",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "Materials input studies, covering availability, reliable sources of supply, vendor development and price trends, are part of the:",
+  "options": {
+   "A": "quality circle",
+   "B": "functional studies",
+   "C": "closing stage",
+   "D": "monitoring stage"
+  },
+  "answer": "B",
+  "explanation": "Materials input studies are functional (support) studies."
+ },
+ {
+  "id": "PRM203-136",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "A hospital buys syringes at ₦40 each instead of ₦48, but 25% of the cheap syringes are defective (the ₦48 ones are all good). The cost per GOOD cheap syringe is about:",
+  "options": {
+   "A": "₦40.00",
+   "B": "₦53.33",
+   "C": "₦30.00",
+   "D": "₦50.00"
+  },
+  "answer": "B",
+  "explanation": "Only 75% are good, so cost per good syringe = 40 ÷ 0.75 = ₦53.33, more than the ₦48 offer, before inspection costs and harm to patients. (₦30.00 wrongly multiplies by 0.75; ₦50.00 adds 25% to ₦40.)"
+ },
+ {
+  "id": "PRM203-137",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "Deming's advice most relevant to choosing suppliers is to:",
+  "options": {
+   "A": "use as many suppliers as possible to keep prices low",
+   "B": "always award the contract to the lowest-priced bidder",
+   "C": "rely on mass inspection of every delivery received",
+   "D": "stop buying on price alone and keep fewer, long-term suppliers"
+  },
+  "answer": "D",
+  "explanation": "Deming's point 4: end awarding business on price alone; there is no price without a measure of quality."
+ },
+ {
+  "id": "PRM203-138",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "Why do buyers often prefer ISO 9001 certified suppliers?",
+  "options": {
+   "A": "Certification removes the need for contracts",
+   "B": "Certification sets pollution limits",
+   "C": "They are always cheapest",
+   "D": "Buyers can spend less on their own inspection and testing"
+  },
+  "answer": "D",
+  "explanation": "Certified suppliers have a checked quality system, so buyers spend less on their own inspection and testing, making purchasing more cost-effective."
+ },
+ {
+  "id": "PRM203-139",
+  "topic": "11. Applying Project Management in Procurement and Supply Chain Management",
+  "question": "Under the Public Procurement Act 2007, the default method for goods and works is:",
+  "options": {
+   "A": "request for quotations (RFQ)",
+   "B": "restricted tendering",
+   "C": "open competitive bidding",
+   "D": "direct procurement"
+  },
+  "answer": "C",
+  "explanation": "Open competitive bidding is the default method for goods and works unless the Act provides otherwise. The Bureau of Public Procurement is the regulator."
+ }
+]

@@ -1,0 +1,1718 @@
+[
+ {
+  "id": "EHR203-001",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "Under the Trade Unions Act, a trade union is:",
+  "options": {
+   "A": "a political party formed by workers to win seats in the legislature",
+   "B": "any temporary or permanent combination of workers or employers regulating employment terms",
+   "C": "only a permanent association of wage earners, never of employers",
+   "D": "any association of professionals that sets and enforces practice standards for all its members"
+  },
+  "answer": "B",
+  "explanation": "The legal definition covers any combination of workers or employers, whether temporary or permanent, that regulates terms and conditions of employment."
+ },
+ {
+  "id": "EHR203-002",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "The legal definition of a trade union is described as ambiguous mainly because it:",
+  "options": {
+   "A": "excludes temporary combinations formed during disputes",
+   "B": "was first written in 1938 under colonial rule",
+   "C": "covers only workers in the public sector, not private firms",
+   "D": "includes employers, so an employers' association is legally a trade union"
+  },
+  "answer": "D",
+  "explanation": "In ordinary speech a trade union is a workers' body, but the legal definition includes combinations of employers too. It also covers temporary combinations, though unions are normally continuous."
+ },
+ {
+  "id": "EHR203-003",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "\"A continuous association of wage earners for maintaining or improving the conditions of their working lives\" is the definition given by:",
+  "options": {
+   "A": "Whitehead",
+   "B": "Funmi Adewumi",
+   "C": "Sidney and Beatrice Webb",
+   "D": "Michael Salamon"
+  },
+  "answer": "C",
+  "explanation": "This is the Webbs' classic definition. Salamon stresses regulating the employment relationship through collective bargaining; Adewumi calls a union a vehicle for collective articulation of workers' interests."
+ },
+ {
+  "id": "EHR203-004",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "Whitehead described a trade union as:",
+  "options": {
+   "A": "a vehicle for the collective articulation of workers' interests",
+   "B": "a guild of craftsmen protecting the secrets of their trade",
+   "C": "a tool of class struggle to overthrow the capitalist system",
+   "D": "an investment in the collectivity of workers, against individual vulnerability"
+  },
+  "answer": "D",
+  "explanation": "Whitehead's phrase is an investment in the collectivity of workers against individual vulnerability. A vehicle for the collective articulation of workers' interests is Adewumi's definition; class struggle is Marx's view."
+ },
+ {
+  "id": "EHR203-005",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "The theory that manual workers combine because they feel there are too few jobs and want to control and share job opportunities is associated with:",
+  "options": {
+   "A": "Robert Hoxie",
+   "B": "Selig Perlman",
+   "C": "Karl Marx",
+   "D": "Frank Tannenbaum"
+  },
+  "answer": "B",
+  "explanation": "Perlman's theory rests on job scarcity consciousness. Tannenbaum saw unions as a reaction to the machine; Marx saw class struggle; Hoxie stressed group psychology."
+ },
+ {
+  "id": "EHR203-006",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "Which theorist saw trade unions as tools of the working class in a class struggle aimed at overthrowing capitalism?",
+  "options": {
+   "A": "Selig Perlman",
+   "B": "Karl Marx",
+   "C": "Sidney and Beatrice Webb",
+   "D": "John R. Commons"
+  },
+  "answer": "B",
+  "explanation": "Only Marx's view is revolutionary. The Webbs, Perlman and Commons see unions working within capitalism."
+ },
+ {
+  "id": "EHR203-007",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "Frank Tannenbaum explained trade unions as:",
+  "options": {
+   "A": "a product of group psychology and the instinct to follow leaders",
+   "B": "a response to widening markets that set workers against cheap competitors",
+   "C": "a way of extending democracy into industry and the workplace",
+   "D": "a reaction to the machine, rebuilding the community workers had lost"
+  },
+  "answer": "D",
+  "explanation": "For Tannenbaum, the factory and machine destroyed workers' old community; the union rebuilds belonging."
+ },
+ {
+  "id": "EHR203-008",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "Which of these is NOT one of the Webbs' three methods of trade unions?",
+  "options": {
+   "A": "Armed revolution",
+   "B": "Collective bargaining",
+   "C": "Legal enactment",
+   "D": "Mutual insurance"
+  },
+  "answer": "A",
+  "explanation": "The Webbs' methods are mutual insurance, collective bargaining and legal enactment. Armed revolution is not one of them; the Webbs saw unions working within the existing system."
+ },
+ {
+  "id": "EHR203-009",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "The difference between a trade union and unionism is that:",
+  "options": {
+   "A": "unionism applies only to employers, while unions apply to workers",
+   "B": "unionism requires formal registration, while a union can exist without any registration",
+   "C": "they mean exactly the same thing in law and in everyday speech",
+   "D": "a union is an institution; unionism is a predisposition to act collectively"
+  },
+  "answer": "D",
+  "explanation": "A union is an institution with registration and a constitution; unionism is the collective predisposition, as shown when Nigerian policemen, who may not unionise, struck in 2002."
+ },
+ {
+  "id": "EHR203-010",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "To apply for registration, a workers' trade union needs at least ______ signatories, while an employers' association needs at least ______.",
+  "options": {
+   "A": "12; 5",
+   "B": "50; 2",
+   "C": "50; 12",
+   "D": "5; 2"
+  },
+  "answer": "B",
+  "explanation": "A workers' union needs at least 50 signatories; an employers' union needs only 2."
+ },
+ {
+  "id": "EHR203-011",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "Under the Trade Unions Act as amended in 2005, union membership is:",
+  "options": {
+   "A": "voluntary; no one may be forced to join",
+   "B": "compulsory for all eligible workers in the industry",
+   "C": "open only to people over 21",
+   "D": "limited to senior staff"
+  },
+  "answer": "A",
+  "explanation": "Since 2005 membership is voluntary. Automatic membership and check-off from all eligible workers describe the 1978 to 2005 position."
+ },
+ {
+  "id": "EHR203-012",
+  "topic": "1. The Concept of Trade Unions and Employers' Associations",
+  "question": "Under the Trade Unions Act, the minimum age to be a member of a union and the minimum age to be a union official are:",
+  "options": {
+   "A": "18 and 25",
+   "B": "21 and 30",
+   "C": "16 and 18",
+   "D": "16 and 21"
+  },
+  "answer": "D",
+  "explanation": "No one under 16 may be a member, and officials must be at least 21."
+ },
+ {
+  "id": "EHR203-013",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "The primary (fundamental) function of a trade union is to:",
+  "options": {
+   "A": "form a political party to contest elections",
+   "B": "manage the company jointly with the directors",
+   "C": "regulate the terms and conditions of employment of members",
+   "D": "make profit for members through union-owned businesses and investments"
+  },
+  "answer": "C",
+  "explanation": "The union's primary function is to regulate members' terms and conditions of employment, that is, to look after their interests."
+ },
+ {
+  "id": "EHR203-014",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "A union that organises burial ceremonies for deceased members is performing its:",
+  "options": {
+   "A": "Social function",
+   "B": "Political function",
+   "C": "Psychological function",
+   "D": "Economic function"
+  },
+  "answer": "A",
+  "explanation": "Seminars, conferences and burial ceremonies for members are social functions."
+ },
+ {
+  "id": "EHR203-015",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "Scholarships for members' children, co-operative shops and thrift and credit societies are examples of a union's:",
+  "options": {
+   "A": "Political function",
+   "B": "Economic function",
+   "C": "Social function",
+   "D": "Welfare function"
+  },
+  "answer": "D",
+  "explanation": "These services for members and their families are welfare functions. Wage increases and loans are economic."
+ },
+ {
+  "id": "EHR203-016",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "A member's feeling of job security and belongingness because the union takes up unfair dismissals reflects the union's:",
+  "options": {
+   "A": "Political function",
+   "B": "Welfare function",
+   "C": "Economic function",
+   "D": "Psychological function"
+  },
+  "answer": "D",
+  "explanation": "Meeting inner needs such as security, belonging and esteem is the psychological function."
+ },
+ {
+  "id": "EHR203-017",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "The idea that the union stands between the individual worker and management, carrying information up and down, describes the union as a:",
+  "options": {
+   "A": "Linking pin",
+   "B": "Closed shop",
+   "C": "Pressure group",
+   "D": "Federation"
+  },
+  "answer": "A",
+  "explanation": "The linking pin carries demands and grievances up, and agreements and explanations down."
+ },
+ {
+  "id": "EHR203-018",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "A union's role in helping to raise productivity and output in support of national development is called its:",
+  "options": {
+   "A": "Predatory role",
+   "B": "Productionist role",
+   "C": "Revolutionary role",
+   "D": "Consumptionist role"
+  },
+  "answer": "B",
+  "explanation": "The productionist role enlarges the cake; the consumptionist role presses for a bigger share through higher wages."
+ },
+ {
+  "id": "EHR203-019",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "The 1945 general strike, which linked unions to the struggle against colonial rule, is associated with:",
+  "options": {
+   "A": "Wahab Goodluck",
+   "B": "Hassan Sunmonu",
+   "C": "Michael Imoudu",
+   "D": "M. O. Abiodun"
+  },
+  "answer": "C",
+  "explanation": "Michael Imoudu led the 1945 general strike. Sunmonu was the first President of the 1978 NLC; Goodluck led the unrecognised 1975 NLC."
+ },
+ {
+  "id": "EHR203-020",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "The National Joint Industrial Council (NJIC) is:",
+  "options": {
+   "A": "a government ministry that regulates industrial relations",
+   "B": "a court that hears trade disputes referred by the Minister",
+   "C": "the NLC's supreme organ that elects its national officers",
+   "D": "the bargaining forum of an industry's employers' association and union"
+  },
+  "answer": "D",
+  "explanation": "The NJIC is the industry-level bargaining forum; its agreements bind all member firms of the employers' association."
+ },
+ {
+  "id": "EHR203-021",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "Who usually serves as secretary of an industry's NJIC?",
+  "options": {
+   "A": "The President of the Nigeria Labour Congress",
+   "B": "The youngest member of the industrial union",
+   "C": "The Minister of Labour or a senior official of the ministry",
+   "D": "The Executive Secretary of the employers' association"
+  },
+  "answer": "D",
+  "explanation": "The employers' association's Executive Secretary usually serves as secretary of the NJIC."
+ },
+ {
+  "id": "EHR203-022",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "Tripartism refers to cooperation among:",
+  "options": {
+   "A": "workers and employers only",
+   "B": "government, employers and workers",
+   "C": "the NLC, the TUC and NECA only, without government",
+   "D": "three trade unions"
+  },
+  "answer": "B",
+  "explanation": "Tripartism is cooperation among the three social partners: government, employers and workers. Employers and workers alone would be bipartite."
+ },
+ {
+  "id": "EHR203-023",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "Which of these is in the classic five-point list of employers' association functions?",
+  "options": {
+   "A": "Running a central labour organisation for all workers",
+   "B": "Protecting employers against the demands of powerful trade unions",
+   "C": "Organising strikes on behalf of workers in the industry",
+   "D": "Registering trade unions and approving their constitutions and rules"
+  },
+  "answer": "B",
+  "explanation": "The five points are: regulating the labour market, protecting employers against union pressure, multi-employer bargaining, management assistance and a production function."
+ },
+ {
+  "id": "EHR203-024",
+  "topic": "2. Functions of Trade Unions and Employers' Associations and Their Role in Development",
+  "question": "In Nigeria, industry-wide bargaining was pioneered by employers in which industry?",
+  "options": {
+   "A": "Agriculture",
+   "B": "Aviation",
+   "C": "Oil and gas",
+   "D": "Banking"
+  },
+  "answer": "D",
+  "explanation": "Banking employers pioneered industry-wide bargaining in Nigeria."
+ },
+ {
+  "id": "EHR203-025",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "A union of workers who share one skill or occupation, whatever industry they work in, is a:",
+  "options": {
+   "A": "House union",
+   "B": "General union",
+   "C": "Craft (occupational) union",
+   "D": "Industrial union"
+  },
+  "answer": "C",
+  "explanation": "A craft union is defined by one shared skill across industries (horizontal). An industrial union covers all workers in one industry (vertical)."
+ },
+ {
+  "id": "EHR203-026",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "The principle \"one industry, one union\" describes:",
+  "options": {
+   "A": "General unionism",
+   "B": "Craft unionism",
+   "C": "Industrial unionism",
+   "D": "House unionism"
+  },
+  "answer": "C",
+  "explanation": "Industrial unions organise all employees in one industry whatever their skill; this vertical structure became the basic form in Nigeria from 1978."
+ },
+ {
+  "id": "EHR203-027",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "A union confined to the employees of one employer and usually named after the company is a:",
+  "options": {
+   "A": "Craft union",
+   "B": "House (enterprise) union",
+   "C": "Federation",
+   "D": "Industrial union"
+  },
+  "answer": "B",
+  "explanation": "House unions were small, weak and easily controlled by the employer; they dominated before 1978."
+ },
+ {
+  "id": "EHR203-028",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "The present structure of Nigerian trade unions is based mainly on:",
+  "options": {
+   "A": "Industrial lines",
+   "B": "Craft lines",
+   "C": "House unions",
+   "D": "General unions"
+  },
+  "answer": "A",
+  "explanation": "Since the 1978 restructuring, Nigerian unions have been organised on industrial lines."
+ },
+ {
+  "id": "EHR203-029",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "Which is described as a \"horizontal\" form of union structure?",
+  "options": {
+   "A": "Craft union",
+   "B": "Industrial union",
+   "C": "House union",
+   "D": "Federation"
+  },
+  "answer": "A",
+  "explanation": "Craft unions cut across firms and industries at the same skill level, so they are horizontal. Industrial unions are vertical."
+ },
+ {
+  "id": "EHR203-030",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "In Hoxie's typology, a union concentrating on \"bread-and-butter\" issues such as wages, hours and conditions through collective bargaining is:",
+  "options": {
+   "A": "Revolutionary unionism",
+   "B": "Predatory unionism",
+   "C": "Friendly (uplift) unionism",
+   "D": "Business unionism"
+  },
+  "answer": "D",
+  "explanation": "Business unionism is trade-conscious and focuses on bread-and-butter issues within the capitalist system."
+ },
+ {
+  "id": "EHR203-031",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "Hoxie's predatory unionism is characterised by:",
+  "options": {
+   "A": "idealism, mutual insurance and benefits for members in need",
+   "B": "overthrowing capitalism through revolutionary class action",
+   "C": "ruthless pursuit of immediate gains by any means, even corrupt or violent",
+   "D": "dependence on the employer, which dominates and funds the union"
+  },
+  "answer": "C",
+  "explanation": "Predatory unionism is non-ideological and pursues immediate gains by any means. Its orientation label is traditional."
+ },
+ {
+  "id": "EHR203-032",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "Under the membership-drive basis of classification, a situation where a worker must join the union after being employed, as a condition of keeping the job, is a:",
+  "options": {
+   "A": "Open shop",
+   "B": "Union shop",
+   "C": "Agency shop",
+   "D": "Closed shop"
+  },
+  "answer": "B",
+  "explanation": "In a union shop, workers join after being hired. In a closed shop they must be members before being hired; in an open shop membership is not a condition of employment."
+ },
+ {
+  "id": "EHR203-033",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "In the six-basis taxonomy, craft, general, industrial, enterprise and professional unions are classified under:",
+  "options": {
+   "A": "Union orientation",
+   "B": "Coverage",
+   "C": "Affiliation",
+   "D": "Membership structure"
+  },
+  "answer": "D",
+  "explanation": "These structural types fall under membership structure. Orientation covers instrumental, radical, affectual and traditional."
+ },
+ {
+  "id": "EHR203-034",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "The 1978 restructuring grouped registered unions into four categories. Which of these was NOT one of them?",
+  "options": {
+   "A": "Employers' associations",
+   "B": "House unions",
+   "C": "Senior staff associations",
+   "D": "Industrial unions"
+  },
+  "answer": "B",
+  "explanation": "The four categories were industrial unions, senior staff associations, employers' associations and professional associations. House unions were what the restructuring replaced."
+ },
+ {
+  "id": "EHR203-035",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "How many industrial unions are named in Part A of the Third Schedule of the Trade Unions Act today?",
+  "options": {
+   "A": "70",
+   "B": "42",
+   "C": "29",
+   "D": "20"
+  },
+  "answer": "C",
+  "explanation": "Part A names 29 industrial unions, the number left after the 1996 merger. There were 42 after 1978."
+ },
+ {
+  "id": "EHR203-036",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "Which pairing correctly matches an oil-sector union to its category?",
+  "options": {
+   "A": "NUPENG and PENGASSAN: both professional associations of oil engineers",
+   "B": "NUPENG and PENGASSAN: both employers' associations in the oil sector",
+   "C": "NUPENG: junior staff (industrial union); PENGASSAN: senior staff association",
+   "D": "NUPENG: senior staff association; PENGASSAN: junior staff (industrial union)"
+  },
+  "answer": "C",
+  "explanation": "NUPENG is a junior staff industrial union in Part A; PENGASSAN is a senior staff association in Part C."
+ },
+ {
+  "id": "EHR203-037",
+  "topic": "3. Classification (Typology) of Trade Unions",
+  "question": "Craft unions are probably the earliest form of organised labour in Nigeria because:",
+  "options": {
+   "A": "craft guilds such as shoemakers and masons existed before unions",
+   "B": "the colonial government required them for all its skilled workers",
+   "C": "they were created by the 1978 restructuring of unions",
+   "D": "they were founded by the NLC to organise skilled artisans"
+  },
+  "answer": "A",
+  "explanation": "Craft guilds existed before modern unions. Craft unions are no longer found in the Nigerian labour movement."
+ },
+ {
+  "id": "EHR203-038",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "The first trade union in Nigeria was the:",
+  "options": {
+   "A": "Nigeria Labour Congress",
+   "B": "Nigerian Union of Teachers",
+   "C": "Southern Nigeria Civil Service Union",
+   "D": "Railway Workers Union"
+  },
+  "answer": "C",
+  "explanation": "The Southern Nigeria Civil Service Union was inaugurated in August 1912 and became the Nigerian Civil Service Union after 1914."
+ },
+ {
+  "id": "EHR203-039",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "The first union registered under the Trade Union Ordinance of 1938 was the:",
+  "options": {
+   "A": "Railway Workers Union",
+   "B": "Nigerian Civil Service Union",
+   "C": "Nigerian Painters' Union",
+   "D": "Nigerian Union of Teachers"
+  },
+  "answer": "A",
+  "explanation": "The Railway Workers Union was the first registered under the Ordinance; the older Civil Service Union was not the first registered."
+ },
+ {
+  "id": "EHR203-040",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "Two important unions formed in 1931 were the:",
+  "options": {
+   "A": "NUPENG and PENGASSAN in the oil and gas industry",
+   "B": "Nigeria Labour Congress and the Trade Union Congress",
+   "C": "United Labour Congress and the Nigerian Trade Union Congress",
+   "D": "Railway Workers Union and the Nigerian Union of Teachers"
+  },
+  "answer": "D",
+  "explanation": "In 1931 the Railway Workers Union (during the Great Depression) and the Nigerian Union of Teachers were formed."
+ },
+ {
+  "id": "EHR203-041",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "According to Otobo, unions emerge only from:",
+  "options": {
+   "A": "wage employment, with grievances, sole dependence on wages and labour mobility",
+   "B": "pre-colonial craft guilds alone, carried into the modern economy",
+   "C": "colonial importation by British officials and missionaries",
+   "D": "copying the unions of Britain and other territories abroad"
+  },
+  "answer": "A",
+  "explanation": "Otobo held that European presence alone did not create unions; they arise from widespread wage employment combined with grievances, sole dependence on wages and labour mobility."
+ },
+ {
+  "id": "EHR203-042",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "Which of the following is NOT one of the commonly held views on how unions came to Nigeria?",
+  "options": {
+   "A": "They arose from widespread wage employment",
+   "B": "They were imported into Nigeria by the British colonialists",
+   "C": "They grew out of indigenous crafts and guilds",
+   "D": "They were imported from Russia and the Eastern bloc"
+  },
+  "answer": "D",
+  "explanation": "The common views are crafts and guilds, colonial importation, copying from other territories, and wage employment. Importation from Russia is not one of them."
+ },
+ {
+  "id": "EHR203-043",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "Which of these explains why early union growth was SLOW?",
+  "options": {
+   "A": "The Great Depression and the wage cuts it caused",
+   "B": "The two World Wars and the inflation they brought",
+   "C": "Paternalistic values that saw the employer as a father figure",
+   "D": "Rapid growth of wage employment in the towns and on the railways"
+  },
+  "answer": "C",
+  "explanation": "Slow growth came from limited wage employment, repression, low economic activity, ignorance, paternalism and no legal backing until 1939; paternalism made workers see the employer as a father figure rather than an opponent. Growth of wage employment, the Great Depression and the two World Wars helped unions emerge."
+ },
+ {
+  "id": "EHR203-044",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "The 1945 general strike demanded a 50% increase in:",
+  "options": {
+   "A": "the standard weekly working hours",
+   "B": "union dues paid by check-off",
+   "C": "the income tax relief allowance for workers",
+   "D": "the Cost of Living Allowance (COLA)"
+  },
+  "answer": "D",
+  "explanation": "Workers demanded a 50% rise in COLA and a minimum wage of 2s 6d a day because of wartime inflation."
+ },
+ {
+  "id": "EHR203-045",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "The colonial government responded to the 1945 general strike by setting up the:",
+  "options": {
+   "A": "Adebo Commission",
+   "B": "Udoji Commission",
+   "C": "Morgan Commission",
+   "D": "Tudor Davies Commission"
+  },
+  "answer": "D",
+  "explanation": "The Tudor Davies Commission looked into the pay demands of the 1945 strikers."
+ },
+ {
+  "id": "EHR203-046",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "The 1945 general strike lasted about:",
+  "options": {
+   "A": "six months",
+   "B": "three days",
+   "C": "six weeks",
+   "D": "two weeks"
+  },
+  "answer": "C",
+  "explanation": "Accounts give 44 or 45 days, so it is learnt as about six weeks."
+ },
+ {
+  "id": "EHR203-047",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "The first central labour body in Nigeria, inaugurated in Lagos in November 1942, was the:",
+  "options": {
+   "A": "Federated Trade Unions of Nigeria (FTUN)",
+   "B": "Nigeria Labour Congress (NLC)",
+   "C": "United Labour Congress of Nigeria (ULC)",
+   "D": "Labour Unity Front of Nigeria (LUF)"
+  },
+  "answer": "A",
+  "explanation": "The FTUN (1942) was renamed the Trade Union Congress in 1943."
+ },
+ {
+  "id": "EHR203-048",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "Which of the following was NOT a cause of splits among Nigerian labour centres before 1978?",
+  "options": {
+   "A": "Ideological differences",
+   "B": "International affiliation (ICFTU versus WFTU)",
+   "C": "Personal leadership rivalry",
+   "D": "The 2005 Trade Unions (Amendment) Act"
+  },
+  "answer": "D",
+  "explanation": "Splits came from ideology, international affiliation, rivalry, party politics and foreign funding. The 2005 Act came long after."
+ },
+ {
+  "id": "EHR203-049",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "The NLC launched in December 1975 under the Apena Declaration was:",
+  "options": {
+   "A": "recognised immediately by government",
+   "B": "formed by employers",
+   "C": "never recognised by government",
+   "D": "the same as today's NLC"
+  },
+  "answer": "C",
+  "explanation": "The December 1975 NLC, led by Wahab Goodluck, was never recognised; today's NLC dates from 28 February 1978."
+ },
+ {
+  "id": "EHR203-050",
+  "topic": "4. Historical Development of Trade Unions in Nigeria (1912-1975)",
+  "question": "Arrange in order: TUCN formed; FTUN inaugurated; NTUF formed; first NLC formed.",
+  "options": {
+   "A": "FTUN, TUCN, first NLC, NTUF",
+   "B": "TUCN, NTUF, FTUN, first NLC",
+   "C": "First NLC, FTUN, NTUF, TUCN",
+   "D": "FTUN, first NLC, TUCN, NTUF"
+  },
+  "answer": "D",
+  "explanation": "FTUN (1942), first NLC (1950), TUCN (1959), NTUF (1974)."
+ },
+ {
+  "id": "EHR203-051",
+  "topic": "5. The Trade Union Ordinance 1938, its HRM Implications and Union Proliferation",
+  "question": "Under the Trade Union Ordinance of 1938, how many workers could form and register a union?",
+  "options": {
+   "A": "Twelve",
+   "B": "Five",
+   "C": "Two",
+   "D": "Fifty"
+  },
+  "answer": "B",
+  "explanation": "Any five or more workers could form and register a union. Today a workers' union needs 50 signatories."
+ },
+ {
+  "id": "EHR203-052",
+  "topic": "5. The Trade Union Ordinance 1938, its HRM Implications and Union Proliferation",
+  "question": "Which of the following did the 1938 Ordinance NOT provide?",
+  "options": {
+   "A": "Registration of unions",
+   "B": "Legal status for registered unions",
+   "C": "A minimum membership for forming a union",
+   "D": "A duty on employers to recognise unions"
+  },
+  "answer": "D",
+  "explanation": "The Ordinance provided registration and legal status but imposed no duty to recognise unions and made no provision for collective bargaining."
+ },
+ {
+  "id": "EHR203-053",
+  "topic": "5. The Trade Union Ordinance 1938, its HRM Implications and Union Proliferation",
+  "question": "The 1938 Ordinance is described as \"permissive\" because it:",
+  "options": {
+   "A": "required one union per industry and a compulsory check-off",
+   "B": "made union formation too easy and set too few controls",
+   "C": "banned unions in the colonial public service",
+   "D": "made membership compulsory for all wage earners"
+  },
+  "answer": "B",
+  "explanation": "It made forming a union too easy and controlled too little: a very low threshold, no structural rule, no representativeness test, voluntary recognition and no check-off."
+ },
+ {
+  "id": "EHR203-054",
+  "topic": "5. The Trade Union Ordinance 1938, its HRM Implications and Union Proliferation",
+  "question": "Which statement about collective bargaining under the 1938 Ordinance is correct?",
+  "options": {
+   "A": "The Ordinance banned collective bargaining and allowed only joint consultation",
+   "B": "Bargaining was done only by the NLC on behalf of all registered unions",
+   "C": "It did not require collective bargaining; some employers bargained voluntarily",
+   "D": "The Ordinance made collective bargaining compulsory for every employer"
+  },
+  "answer": "C",
+  "explanation": "The Ordinance did not ban bargaining; it simply did not require it."
+ },
+ {
+  "id": "EHR203-055",
+  "topic": "5. The Trade Union Ordinance 1938, its HRM Implications and Union Proliferation",
+  "question": "Which of these was an implication of the 1938 Ordinance for human resource management?",
+  "options": {
+   "A": "Strong, well-funded unions backed by check-off",
+   "B": "Automatic recognition of unions by every employer",
+   "C": "Multiple unionism, with many unions in one workplace",
+   "D": "Industry-wide bargaining for all firms in each sector"
+  },
+  "answer": "C",
+  "explanation": "The permissive law led to multiple unionism, house unions, employer discretion over recognition, weak finances and fragmented bargaining."
+ },
+ {
+  "id": "EHR203-056",
+  "topic": "5. The Trade Union Ordinance 1938, its HRM Implications and Union Proliferation",
+  "question": "The Adebo Commission called the union structure of 1970 \"an untidy assemblage\" of about how many unions?",
+  "options": {
+   "A": "1,500",
+   "B": "700",
+   "C": "70",
+   "D": "300"
+  },
+  "answer": "B",
+  "explanation": "About 700 unions existed in 1970; by 1975/76 there were over 1,000."
+ },
+ {
+  "id": "EHR203-057",
+  "topic": "5. The Trade Union Ordinance 1938, its HRM Implications and Union Proliferation",
+  "question": "By 1975/76, before the restructuring, the number of registered unions in Nigeria was:",
+  "options": {
+   "A": "about 70",
+   "B": "exactly 29",
+   "C": "about 42",
+   "D": "over 1,000"
+  },
+  "answer": "D",
+  "explanation": "Over 1,000 unions, mostly house unions, were registered by 1975/76. The 1978 restructuring reduced them to 70."
+ },
+ {
+  "id": "EHR203-058",
+  "topic": "5. The Trade Union Ordinance 1938, its HRM Implications and Union Proliferation",
+  "question": "The 1938 Ordinance was repealed by the:",
+  "options": {
+   "A": "Trade Unions (Amendment) Act 2005",
+   "B": "Trade Unions Decree No. 31 of 1973",
+   "C": "Labour Act 1974",
+   "D": "Trade Disputes Act 1976"
+  },
+  "answer": "B",
+  "explanation": "The Trade Unions Decree No. 31 of 1973 repealed the Ordinance, tightened registration and allowed compulsory recognition orders."
+ },
+ {
+  "id": "EHR203-059",
+  "topic": "5. The Trade Union Ordinance 1938, its HRM Implications and Union Proliferation",
+  "question": "The 1973 Trade Unions Decree allowed the Minister of Labour to:",
+  "options": {
+   "A": "appoint union presidents and general secretaries directly, without elections",
+   "B": "fix the monthly dues every union member must pay",
+   "C": "dissolve all unions and replace them with a single body",
+   "D": "order an employer to recognise a union it had refused to recognise"
+  },
+  "answer": "D",
+  "explanation": "It allowed compulsory recognition orders. It did not itself reduce the number of unions; that came with the 1976-1978 restructuring."
+ },
+ {
+  "id": "EHR203-060",
+  "topic": "5. The Trade Union Ordinance 1938, its HRM Implications and Union Proliferation",
+  "question": "In 1964, the Morgan Commission recommended:",
+  "options": {
+   "A": "a single NLC",
+   "B": "26 industrial unions",
+   "C": "30 joint industrial councils",
+   "D": "abolishing unions"
+  },
+  "answer": "C",
+  "explanation": "The Morgan Commission recommended 30 joint industrial councils; the ULC's 1962 plan proposed 26 industrial and general unions. Both attempts failed."
+ },
+ {
+  "id": "EHR203-061",
+  "topic": "5. The Trade Union Ordinance 1938, its HRM Implications and Union Proliferation",
+  "question": "Which correctly states the chain of events?",
+  "options": {
+   "A": "Permissive 1938 Ordinance → proliferation (700, then 1,000+) → 1978 restructuring (70 unions)",
+   "B": "1978 restructuring (70 unions) → permissive 1938 Ordinance → proliferation (700, then 1,000+)",
+   "C": "1973 Decree (recognition orders) → permissive 1938 Ordinance → proliferation (700, then 1,000+)",
+   "D": "Proliferation (700, then 1,000+) → permissive 1938 Ordinance → 1978 restructuring (70 unions)"
+  },
+  "answer": "A",
+  "explanation": "The permissive Ordinance caused proliferation, which led to the 1976-1978 restructuring into 70 unions."
+ },
+ {
+  "id": "EHR203-062",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "The 1976 tribunal of inquiry into the activities of trade unions was headed by:",
+  "options": {
+   "A": "Jerome Udoji",
+   "B": "Justice Duro Adebiyi",
+   "C": "Michael Ogunkoya",
+   "D": "M. O. Abiodun"
+  },
+  "answer": "B",
+  "explanation": "Justice Duro Adebiyi headed the 1976 Tribunal. Abiodun was the Administrator who restructured the unions; Ogunkoya was the NLC's Sole Administrator in 1988."
+ },
+ {
+  "id": "EHR203-063",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "Which of the following was a main finding of the Adebiyi Tribunal?",
+  "options": {
+   "A": "Unions had too much money from members' dues",
+   "B": "Foreign funding and foreign influence over union leaders",
+   "C": "Unions were too few to represent all workers",
+   "D": "Employers refused to bargain with any of the registered unions"
+  },
+  "answer": "B",
+  "explanation": "The Tribunal found ideological disunity, foreign funding and influence, and mismanagement of union funds."
+ },
+ {
+  "id": "EHR203-064",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "The person appointed Administrator of Trade Unions in September 1976 to reorganise unions along industrial lines was:",
+  "options": {
+   "A": "Michael Imoudu",
+   "B": "Hassan Sunmonu",
+   "C": "Wahab Goodluck",
+   "D": "M. O. (Michael) Abiodun"
+  },
+  "answer": "D",
+  "explanation": "M. O. Abiodun was the Administrator of Trade Unions."
+ },
+ {
+  "id": "EHR203-065",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "After the 1978 restructuring, how many unions were approved in total, and how many of them were industrial unions?",
+  "options": {
+   "A": "70 in total; 42 industrial",
+   "B": "42 in total; 29 industrial",
+   "C": "1,000 in total; 70 industrial",
+   "D": "29 in total; 9 industrial"
+  },
+  "answer": "A",
+  "explanation": "70 unions were approved: 42 industrial unions, 9 employers' associations and the remaining senior staff and professional bodies."
+ },
+ {
+  "id": "EHR203-066",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "Of the 70 unions approved in 1978, how many were employers' associations?",
+  "options": {
+   "A": "9",
+   "B": "19",
+   "C": "42",
+   "D": "20"
+  },
+  "answer": "A",
+  "explanation": "Nine employers' associations were among the 70."
+ },
+ {
+  "id": "EHR203-067",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "Which benefit of the 1978 restructuring is most often linked with making unions financially viable?",
+  "options": {
+   "A": "Foreign funding",
+   "B": "Automatic recognition",
+   "C": "The check-off system",
+   "D": "Exclusion of senior staff"
+  },
+  "answer": "C",
+  "explanation": "Under check-off, employers deducted dues from pay and paid them to the union, giving unions steady income."
+ },
+ {
+  "id": "EHR203-068",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "Which benefit of the 1978 restructuring ended the employer discretion over recognition that existed under the 1938 Ordinance?",
+  "options": {
+   "A": "A single labour centre",
+   "B": "Automatic recognition",
+   "C": "Check-off",
+   "D": "Industry-wide bargaining"
+  },
+  "answer": "B",
+  "explanation": "Automatic recognition meant a registered union had to be recognised; refusal was an offence."
+ },
+ {
+  "id": "EHR203-069",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "Which of these was a SHORTCOMING of the 1978 restructuring?",
+  "options": {
+   "A": "Exclusion of senior staff associations from the NLC",
+   "B": "Industry-wide bargaining through the NJICs",
+   "C": "Industrial unionism in place of small, weak house unions",
+   "D": "Check-off of union dues by employers"
+  },
+  "answer": "A",
+  "explanation": "Senior staff were barred from the NLC and left without a labour centre. Other shortcomings: state imposition, lost autonomy, monolithic structure and later interference."
+ },
+ {
+  "id": "EHR203-070",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "The NLC's independence after 1978 was questioned partly because:",
+  "options": {
+   "A": "it had too few affiliated unions to speak for workers",
+   "B": "it was funded by foreign unions and international labour bodies",
+   "C": "government drafted its first constitution and gave it a ₦1 million grant",
+   "D": "it refused any contact at all with government or with the Ministry of Labour"
+  },
+  "answer": "C",
+  "explanation": "The Ministry-drafted constitution and the ₦1 million grant raised doubts about autonomy."
+ },
+ {
+  "id": "EHR203-071",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "The Trade Unions (Amendment) Decree No. 4 of 1996 merged NLC affiliates into:",
+  "options": {
+   "A": "70 unions",
+   "B": "29 industrial unions",
+   "C": "42 industrial unions",
+   "D": "12 unions"
+  },
+  "answer": "B",
+  "explanation": "After the 1996 merger, 29 industrial unions remained, the number still named in Part A of the Third Schedule."
+ },
+ {
+  "id": "EHR203-072",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "Which change did the Trade Unions (Amendment) Act 2005 make?",
+  "options": {
+   "A": "Abolished check-off entirely for all unions and members",
+   "B": "Made union membership compulsory for all eligible workers",
+   "C": "Ended the NLC's position as sole labour centre, allowing more than one",
+   "D": "Made the NLC the sole central labour organisation in law"
+  },
+  "answer": "C",
+  "explanation": "The 2005 Act made membership voluntary, limited check-off to members and allowed more than one central labour organisation."
+ },
+ {
+  "id": "EHR203-073",
+  "topic": "6. The 1976-1978 Restructuring, its Benefits, Shortcomings and Later Reforms",
+  "question": "The NLC executive was dissolved in 1988 and a Sole Administrator appointed. The Sole Administrator was:",
+  "options": {
+   "A": "Michael Ogunkoya",
+   "B": "Duro Adebiyi",
+   "C": "Aliyu Musa Dangiwa",
+   "D": "M. O. Abiodun"
+  },
+  "answer": "A",
+  "explanation": "Michael Ogunkoya was the NLC's Sole Administrator in 1988."
+ },
+ {
+  "id": "EHR203-074",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "The Lagos Chamber of Commerce, founded in 1888, was NOT an employers' association in the industrial relations sense because:",
+  "options": {
+   "A": "it had no registered members at all until after independence",
+   "B": "it promoted members' trade interests, not employment matters",
+   "C": "it was banned by the colonial government in 1890",
+   "D": "it was a workers' union for clerks in trading firms"
+  },
+  "answer": "B",
+  "explanation": "It was a commercial body serving trade interests, not labour or industrial relations."
+ },
+ {
+  "id": "EHR203-075",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "By 1954, there were eight employers' associations in Nigeria. How many of them dealt with industrial relations?",
+  "options": {
+   "A": "All eight",
+   "B": "Four",
+   "C": "One",
+   "D": "None"
+  },
+  "answer": "D",
+  "explanation": "All eight were built on the commercial model and none dealt with industrial relations."
+ },
+ {
+  "id": "EHR203-076",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "The first employers' organisation in Nigeria concerned with labour and industrial relations was:",
+  "options": {
+   "A": "NACCIMA",
+   "B": "NECA",
+   "C": "MAN",
+   "D": "The Lagos Chamber of Commerce"
+  },
+  "answer": "B",
+  "explanation": "NECA (1957) was the first IR-focused employers' body. Chambers of commerce came earlier but were commercial."
+ },
+ {
+  "id": "EHR203-077",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "NECA was founded in:",
+  "options": {
+   "A": "1968",
+   "B": "1938",
+   "C": "1957",
+   "D": "1978"
+  },
+  "answer": "C",
+  "explanation": "NECA was inaugurated in 1957. 1968 is a wrong date sometimes given; 1978 is the year of the statutory NLC."
+ },
+ {
+  "id": "EHR203-078",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "The UK-based body that guided NECA's formation and supplied a model constitution was the:",
+  "options": {
+   "A": "International Labour Organisation",
+   "B": "Overseas Employers' Federation (OEF)",
+   "C": "British Trades Union Congress",
+   "D": "Confederation of British Industry (CBI)"
+  },
+  "answer": "B",
+  "explanation": "The Overseas Employers' Federation guided NECA's formation, which is why NECA resembled the OEF."
+ },
+ {
+  "id": "EHR203-079",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "Workers organised for labour purposes in 1912, and employers' first IR body came in 1957. How many years apart were these?",
+  "options": {
+   "A": "35 years",
+   "B": "21 years",
+   "C": "45 years",
+   "D": "66 years"
+  },
+  "answer": "C",
+  "explanation": "1957 − 1912 = 45 years. (21 years is the gap between NECA in 1957 and the statutory NLC in 1978.)"
+ },
+ {
+  "id": "EHR203-080",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "Which of these is a reason given for the late development of employers' associations in Nigeria?",
+  "options": {
+   "A": "Compulsory recognition of unions from 1938",
+   "B": "Strong, militant unions that forced employers to organise early",
+   "C": "Weak trade unions that did not compel employers to organise",
+   "D": "A large private-sector wage base"
+  },
+  "answer": "C",
+  "explanation": "Weak unions posed no threat. Other reasons include manageable house unions, secretiveness, a small private wage base, dualism of firms and no duty to recognise unions until 1973."
+ },
+ {
+  "id": "EHR203-081",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "Government's dominance as an employer contributed to the late development of employers' associations because government:",
+  "options": {
+   "A": "employed most wage earners (about two-thirds), leaving few private employers",
+   "B": "banned employers' associations from registering under the law",
+   "C": "employed very few people outside the civil service and the railways",
+   "D": "paid the highest wages, so private employers could not compete"
+  },
+  "answer": "A",
+  "explanation": "With government employing about two-thirds of wage earners and making the labour rules, there were few private employers to combine."
+ },
+ {
+  "id": "EHR203-082",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "\"Dualism\" as a reason for late development of employers' associations means that:",
+  "options": {
+   "A": "employers belonged to two associations with conflicting rules",
+   "B": "very large firms needed no association while very small firms were too weak",
+   "C": "there were two rival labour centres competing for affiliates",
+   "D": "there were two labour laws, one colonial and one indigenous"
+  },
+  "answer": "B",
+  "explanation": "Large firms (often with multinational links) dealt alone with their workers, while tiny firms were too weak to organise."
+ },
+ {
+  "id": "EHR203-083",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "The 1978 restructuring stimulated employers' associations mainly because:",
+  "options": {
+   "A": "unions became weaker and employers could bargain alone",
+   "B": "employers were forced by law to join the NLC as its associate members",
+   "C": "NECA was abolished and replaced by sectoral bodies",
+   "D": "strong industrial unions pushed employers to organise to face them"
+  },
+  "answer": "D",
+  "explanation": "Once workers were grouped into industrial unions, NECA urged employers in each industry to form sectoral associations; bargaining moved to NJICs."
+ },
+ {
+  "id": "EHR203-084",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "Gennard explained employers' growing need to band together by three factors. Which is one of them?",
+  "options": {
+   "A": "The size of operation",
+   "B": "Union dues",
+   "C": "The 1945 general strike",
+   "D": "Foreign exchange rates"
+  },
+  "answer": "A",
+  "explanation": "Gennard's three reasons are the nature of employment in the industry, the size of operation and the level of bureaucratic managerial control."
+ },
+ {
+  "id": "EHR203-085",
+  "topic": "7. Employers' Associations: Historical Development and Reasons for Late Development",
+  "question": "Which writer identified issues such as trade union pressure to break employers' ranks and managerial attempts to keep marginal enterprises afloat?",
+  "options": {
+   "A": "Otobo",
+   "B": "Windmuller",
+   "C": "Gennard",
+   "D": "Poole"
+  },
+  "answer": "B",
+  "explanation": "Windmuller (1984) listed four issues: union pressure, quest for competitive advantage, keeping marginal enterprises afloat, and principled policy differences."
+ },
+ {
+  "id": "EHR203-086",
+  "topic": "8. Employers' Associations: Typology, Functions, Structure and Management",
+  "question": "Which type of employers' organisation deals mainly with industrial relations and labour matters?",
+  "options": {
+   "A": "Trade associations",
+   "B": "Chambers of commerce",
+   "C": "Manufacturers' associations such as MAN",
+   "D": "Industrial employers' associations"
+  },
+  "answer": "D",
+  "explanation": "Only industrial employers' associations (NECA and the sectoral associations) are employers' associations in the IR sense."
+ },
+ {
+  "id": "EHR203-087",
+  "topic": "8. Employers' Associations: Typology, Functions, Structure and Management",
+  "question": "The Manufacturers Association of Nigeria (MAN) is best described as a:",
+  "options": {
+   "A": "senior staff association",
+   "B": "central labour organisation",
+   "C": "sectoral employers' association registered under the Trade Unions Act",
+   "D": "trade association concerned with production and industrial policy, registered under CAMA"
+  },
+  "answer": "D",
+  "explanation": "MAN focuses on manufacturing interests and is registered under CAMA, so it is not a trade union."
+ },
+ {
+  "id": "EHR203-088",
+  "topic": "8. Employers' Associations: Typology, Functions, Structure and Management",
+  "question": "Which of the following employers' bodies is a trade union in law?",
+  "options": {
+   "A": "Association of Food, Beverage and Tobacco Employers (AFBTE)",
+   "B": "Manufacturers Association of Nigeria (MAN)",
+   "C": "Nigerian Association of Chambers of Commerce, Industry, Mines and Agriculture (NACCIMA)",
+   "D": "Nigeria Employers' Consultative Association (NECA)"
+  },
+  "answer": "A",
+  "explanation": "Sectoral employers' associations such as AFBTE are registered under the Trade Unions Act. NECA and MAN are registered under CAMA."
+ },
+ {
+  "id": "EHR203-089",
+  "topic": "8. Employers' Associations: Typology, Functions, Structure and Management",
+  "question": "The three central employers' organisations in Nigeria are:",
+  "options": {
+   "A": "NLC, TUC and NECA",
+   "B": "NACCIMA, MAN and NECA",
+   "C": "ITF, NSITF and NECA",
+   "D": "NASSI, NASME and MAN"
+  },
+  "answer": "B",
+  "explanation": "The central employers' bodies are NACCIMA (commerce), MAN (manufacturing) and NECA (industrial relations)."
+ },
+ {
+  "id": "EHR203-090",
+  "topic": "8. Employers' Associations: Typology, Functions, Structure and Management",
+  "question": "The \"National Union of Dock Labour Employers\" is:",
+  "options": {
+   "A": "a workers' union",
+   "B": "an employers' body",
+   "C": "a central labour organisation",
+   "D": "a government agency"
+  },
+  "answer": "B",
+  "explanation": "Despite the word \"union\", it is an employers' body: read the last word, Employers."
+ },
+ {
+  "id": "EHR203-091",
+  "topic": "8. Employers' Associations: Typology, Functions, Structure and Management",
+  "question": "In an industrial employers' association, the Committee of Personnel Experts (COPE) is made up of:",
+  "options": {
+   "A": "the personnel and industrial relations experts of member firms",
+   "B": "government officials from the Ministry of Labour",
+   "C": "union officials from the industrial union in the sector",
+   "D": "the chief executives of all the member firms of the association"
+  },
+  "answer": "A",
+  "explanation": "COPE is made up of personnel experts; COCE (Committee of Chief Executives) is made up of chief executives."
+ },
+ {
+  "id": "EHR203-092",
+  "topic": "8. Employers' Associations: Typology, Functions, Structure and Management",
+  "question": "The full-time secretariat of a sectoral employers' association is headed by the:",
+  "options": {
+   "A": "Executive Secretary",
+   "B": "Registrar of Trade Unions",
+   "C": "President of the NLC",
+   "D": "Director-General"
+  },
+  "answer": "A",
+  "explanation": "A sectoral employers' association's secretariat is headed by an Executive Secretary; NECA's is headed by a Director-General."
+ },
+ {
+  "id": "EHR203-093",
+  "topic": "8. Employers' Associations: Typology, Functions, Structure and Management",
+  "question": "In the six-function list of employers' association functions, which is described as the CORE function?",
+  "options": {
+   "A": "Protecting members' economic interests",
+   "B": "Consultation services and guidance",
+   "C": "Networking",
+   "D": "Lobbying"
+  },
+  "answer": "B",
+  "explanation": "Consultation services and guidance is the core function; protecting members' economic or production interests is secondary."
+ },
+ {
+  "id": "EHR203-094",
+  "topic": "8. Employers' Associations: Typology, Functions, Structure and Management",
+  "question": "An NJIC agreement gives a 20% rise on a monthly basic pay of ₦250,000. What is the new minimum monthly basic pay every member firm must pay?",
+  "options": {
+   "A": "₦300,000",
+   "B": "₦500,000",
+   "C": "₦50,000",
+   "D": "₦270,000"
+  },
+  "answer": "A",
+  "explanation": "Increase = ₦250,000 × 20% = ₦50,000. New pay = ₦250,000 + ₦50,000 = ₦300,000. The agreement binds all member firms."
+ },
+ {
+  "id": "EHR203-095",
+  "topic": "8. Employers' Associations: Typology, Functions, Structure and Management",
+  "question": "A disadvantage to a firm of belonging to a sectoral employers' association is:",
+  "options": {
+   "A": "a single channel for dealing with government on industrial policy",
+   "B": "uniform wage rates across all firms in the industry",
+   "C": "loss of some independence, being bound by the industry agreement",
+   "D": "access to industrial relations expertise and advice"
+  },
+  "answer": "C",
+  "explanation": "Costs of membership include subscription fees, loss of some independence (the firm is bound by an industry agreement it did not negotiate alone) and slow group decisions. Access to IR expertise, uniform industry rates and one channel to government are benefits."
+ },
+ {
+  "id": "EHR203-096",
+  "topic": "8. Employers' Associations: Typology, Functions, Structure and Management",
+  "question": "NACCIMA, MAN and NECA, together with small-business bodies such as NASSI and NASME, make up the:",
+  "options": {
+   "A": "Organised Private Sector (OPS)",
+   "B": "Central Labour Organisation (CLO)",
+   "C": "Tripartite Committee",
+   "D": "NJIC"
+  },
+  "answer": "A",
+  "explanation": "These bodies form the Organised Private Sector, the collective voice of private business to government."
+ },
+ {
+  "id": "EHR203-097",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "Today's Nigeria Labour Congress was inaugurated at:",
+  "options": {
+   "A": "Lagos in December 1975",
+   "B": "Ibadan on 28 February 1978",
+   "C": "Abuja in September 2005",
+   "D": "Kano in February 1981"
+  },
+  "answer": "B",
+  "explanation": "The statutory NLC was inaugurated at Ibadan on 28 February 1978. December 1975 was the unrecognised NLC; Kano 1981 was the first Delegates Conference."
+ },
+ {
+  "id": "EHR203-098",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "The first President of the 1978 NLC was:",
+  "options": {
+   "A": "Aliyu Musa Dangiwa",
+   "B": "Hassan Sunmonu",
+   "C": "Wahab Goodluck",
+   "D": "Michael Imoudu"
+  },
+  "answer": "B",
+  "explanation": "Hassan Sunmonu (1978-1984) was the first President. Dangiwa was the first General Secretary; Goodluck led the 1975 NLC."
+ },
+ {
+  "id": "EHR203-099",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "How many industrial unions founded the NLC in 1978?",
+  "options": {
+   "A": "42",
+   "B": "12",
+   "C": "70",
+   "D": "29"
+  },
+  "answer": "A",
+  "explanation": "The 42 industrial unions from the restructuring were the NLC's founding affiliates."
+ },
+ {
+  "id": "EHR203-100",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "The supreme organ of the NLC is the:",
+  "options": {
+   "A": "Central Working Committee",
+   "B": "National Administrative Council",
+   "C": "National Delegates Conference",
+   "D": "State Council"
+  },
+  "answer": "C",
+  "explanation": "The National Delegates Conference sets policy and elects national officers."
+ },
+ {
+  "id": "EHR203-101",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "The NLC's Central Working Committee is made up of:",
+  "options": {
+   "A": "employers' representatives and Ministry of Labour officials",
+   "B": "only the NLC President and the national treasurer",
+   "C": "state council chairmen only, as elected at state delegates' conferences",
+   "D": "the President and General Secretary of each affiliate, plus NAC members"
+  },
+  "answer": "D",
+  "explanation": "The CWC brings together the President and General Secretary of each affiliate plus the NAC members."
+ },
+ {
+  "id": "EHR203-102",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "Members of the NLC are:",
+  "options": {
+   "A": "affiliated industrial unions",
+   "B": "individual workers",
+   "C": "senior staff associations only",
+   "D": "employers"
+  },
+  "answer": "A",
+  "explanation": "The NLC is a federation; workers join their industrial union, which affiliates to the NLC."
+ },
+ {
+  "id": "EHR203-103",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "Under the Trade Unions Act, a central labour organisation such as the NLC:",
+  "options": {
+   "A": "replaces the industrial unions in all bargaining at the NJICs",
+   "B": "may sign agreements for employers in any industry",
+   "C": "may not bargain for an affiliate unless that union asks it to",
+   "D": "must bargain for all its affiliates in every industry"
+  },
+  "answer": "C",
+  "explanation": "A federation may not bargain for an affiliate unless asked; bargaining is the industrial union's job."
+ },
+ {
+  "id": "EHR203-104",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "Nigeria's first national minimum wage (1981) was ₦125 a month, and the 2024 figure is ₦70,000 a month. In naira terms, the 2024 figure is how many times the 1981 figure?",
+  "options": {
+   "A": "69,875",
+   "B": "560",
+   "C": "56",
+   "D": "5,600"
+  },
+  "answer": "B",
+  "explanation": "₦70,000 ÷ ₦125 = 560 times (before allowing for inflation). ₦69,875 is the difference, not the multiple."
+ },
+ {
+  "id": "EHR203-105",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "The Trade Union Congress of Nigeria (TUC) grew mainly from:",
+  "options": {
+   "A": "the senior staff associations left out of the NLC in 1978",
+   "B": "the 42 junior staff industrial unions affiliated to the NLC in 1978",
+   "C": "the employers' bodies grouped under NECA",
+   "D": "the old Trade Union Congress formed in 1943"
+  },
+  "answer": "A",
+  "explanation": "Senior staff associations formed FESSAN (1980), renamed SESCAN (1986) and TUC (2001); it was registered in September 2005."
+ },
+ {
+  "id": "EHR203-106",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "Arrange the stages of the TUC in order:",
+  "options": {
+   "A": "SESCAN, FESSAN, registration as central labour organisation, TUC name",
+   "B": "TUC name, FESSAN, SESCAN, registration as central labour organisation",
+   "C": "Registration as central labour organisation, TUC name, SESCAN, FESSAN",
+   "D": "FESSAN, SESCAN, TUC name, registration as central labour organisation"
+  },
+  "answer": "D",
+  "explanation": "FESSAN (1980) → SESCAN (1986) → renamed TUC (2001) → registered as a central labour organisation (September 2005)."
+ },
+ {
+  "id": "EHR203-107",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "Since 2005, registering a new federation (central labour organisation) requires at least:",
+  "options": {
+   "A": "2 registered unions",
+   "B": "5 registered unions",
+   "C": "12 registered unions",
+   "D": "50 registered unions"
+  },
+  "answer": "C",
+  "explanation": "A federation needs 12 or more registered unions."
+ },
+ {
+  "id": "EHR203-108",
+  "topic": "9. The Nigeria Labour Congress (and the Trade Union Congress)",
+  "question": "The motto of the NLC is:",
+  "options": {
+   "A": "\"Workers of the World Unite\"",
+   "B": "\"Unity and Faith\"",
+   "C": "\"Labour Creates Wealth\"",
+   "D": "\"Service to Humanity\""
+  },
+  "answer": "C",
+  "explanation": "The NLC's motto is \"Labour Creates Wealth\"."
+ },
+ {
+  "id": "EHR203-109",
+  "topic": "10. The Nigeria Employers' Consultative Association (NECA)",
+  "question": "The word \"Consultative\" in NECA's name reflects that:",
+  "options": {
+   "A": "it consults only foreign-owned firms before taking any decision",
+   "B": "it is a registered trade union that consults its members by ballot",
+   "C": "it bargains wages for all its members after consulting them",
+   "D": "government wanted one employers' body to consult on labour and economic policy"
+  },
+  "answer": "D",
+  "explanation": "The Ministry of Labour encouraged a single employers' body it could consult. NECA advises and represents; it was not set up to bargain for members."
+ },
+ {
+  "id": "EHR203-110",
+  "topic": "10. The Nigeria Employers' Consultative Association (NECA)",
+  "question": "NECA's legal status is that of a:",
+  "options": {
+   "A": "registered trade union of employers",
+   "B": "government parastatal under the Ministry",
+   "C": "central labour organisation for employers in Nigeria",
+   "D": "company limited by guarantee, not a trade union"
+  },
+  "answer": "D",
+  "explanation": "NECA is a company limited by guarantee registered under CAMA; many of its affiliates (sectoral employers' associations) are trade unions, but NECA is not."
+ },
+ {
+  "id": "EHR203-111",
+  "topic": "10. The Nigeria Employers' Consultative Association (NECA)",
+  "question": "NECA has been described as a \"constitutional monarch\" whose function is to:",
+  "options": {
+   "A": "advise, encourage and warn its members",
+   "B": "command its members",
+   "C": "register unions",
+   "D": "sign all collective agreements for its members"
+  },
+  "answer": "A",
+  "explanation": "As a constitutional monarch, NECA advises, encourages and warns; its advice is not binding."
+ },
+ {
+  "id": "EHR203-112",
+  "topic": "10. The Nigeria Employers' Consultative Association (NECA)",
+  "question": "To be an ordinary member of NECA, a company must employ at least:",
+  "options": {
+   "A": "2 workers",
+   "B": "12 workers",
+   "C": "5 workers",
+   "D": "50 workers"
+  },
+  "answer": "C",
+  "explanation": "Ordinary members employ at least 5 workers. Fifty is the signature count for registering a workers' union."
+ },
+ {
+  "id": "EHR203-113",
+  "topic": "10. The Nigeria Employers' Consultative Association (NECA)",
+  "question": "Sectoral employers' associations join NECA as:",
+  "options": {
+   "A": "Ordinary members",
+   "B": "Affiliate members",
+   "C": "Associate members",
+   "D": "Honorary members"
+  },
+  "answer": "B",
+  "explanation": "Sectoral employers' associations are affiliate members. Associate members were commercially run statutory corporations."
+ },
+ {
+  "id": "EHR203-114",
+  "topic": "10. The Nigeria Employers' Consultative Association (NECA)",
+  "question": "Associate membership of NECA has shrunk mainly because of:",
+  "options": {
+   "A": "the rise of the TUC as a second labour centre",
+   "B": "the 2005 Act making union membership voluntary for all workers",
+   "C": "the 1945 general strike against the government",
+   "D": "privatisation of commercially run statutory corporations"
+  },
+  "answer": "D",
+  "explanation": "Associate members were commercial statutory corporations; privatisation has reduced them."
+ },
+ {
+  "id": "EHR203-115",
+  "topic": "10. The Nigeria Employers' Consultative Association (NECA)",
+  "question": "The highest decision-making organ of NECA is the:",
+  "options": {
+   "A": "Management Committee",
+   "B": "Governing Council",
+   "C": "Annual General Meeting",
+   "D": "Director-General"
+  },
+  "answer": "C",
+  "explanation": "The AGM, attended by all financial members, is supreme; the Governing Council runs NECA between AGMs."
+ },
+ {
+  "id": "EHR203-116",
+  "topic": "10. The Nigeria Employers' Consultative Association (NECA)",
+  "question": "NECA's secretariat is headed by the:",
+  "options": {
+   "A": "Executive Secretary",
+   "B": "Director-General",
+   "C": "General Secretary",
+   "D": "President"
+  },
+  "answer": "B",
+  "explanation": "The Director-General is the paid chief executive and an ex-officio member of the Governing Council. The elected President chairs the Council."
+ },
+ {
+  "id": "EHR203-117",
+  "topic": "10. The Nigeria Employers' Consultative Association (NECA)",
+  "question": "Who signs industry collective agreements with the industrial unions?",
+  "options": {
+   "A": "The sectoral employers' associations",
+   "B": "The Ministry of Labour and Employment",
+   "C": "The NLC and its state councils",
+   "D": "NECA itself, for all industries"
+  },
+  "answer": "A",
+  "explanation": "NECA does not sign industry agreements; the sectoral employers' association and the industrial union do."
+ },
+ {
+  "id": "EHR203-118",
+  "topic": "10. The Nigeria Employers' Consultative Association (NECA)",
+  "question": "At international level, NECA is a member of the:",
+  "options": {
+   "A": "International Organisation of Employers (IOE)",
+   "B": "OTUWA",
+   "C": "International Trade Union Confederation (ITUC)",
+   "D": "OATUU"
+  },
+  "answer": "A",
+  "explanation": "NECA belongs to the IOE and represents Nigerian employers at the ILO. ITUC, OATUU and OTUWA are workers' bodies."
+ },
+ {
+  "id": "EHR203-119",
+  "topic": "10. The Nigeria Employers' Consultative Association (NECA)",
+  "question": "NECA's role in the 2024 national minimum wage talks, sitting with government and the NLC/TUC, illustrates its role as a:",
+  "options": {
+   "A": "social partner in tripartism",
+   "B": "registrar of unions",
+   "C": "labour court",
+   "D": "trade union"
+  },
+  "answer": "A",
+  "explanation": "Sitting with government and labour on tripartite bodies is NECA's social-partner role."
+ },
+ {
+  "id": "EHR203-120",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "Under the Trade Unions Act, the Registrar must refuse to register a new union where:",
+  "options": {
+   "A": "its members are all over 21 years of age at registration",
+   "B": "it has more than 50 members drawn from several different employers in the industry",
+   "C": "an existing union already sufficiently represents the same class of workers",
+   "D": "it is affiliated to the TUC rather than to the NLC"
+  },
+  "answer": "C",
+  "explanation": "The \"sufficiently represents\" rule prevents duplicate unions. A refused applicant may appeal to the Minister within 30 days."
+ },
+ {
+  "id": "EHR203-121",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "After a union's application is published in the Federal Gazette, objections may be made within:",
+  "options": {
+   "A": "3 months",
+   "B": "1 year",
+   "C": "7 days",
+   "D": "30 days"
+  },
+  "answer": "A",
+  "explanation": "Anyone may object in writing within 3 months of the Gazette notice."
+ },
+ {
+  "id": "EHR203-122",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "Which of these may NOT form or join a trade union under section 11 of the Trade Unions Act?",
+  "options": {
+   "A": "Employees of privately owned commercial banks",
+   "B": "Electricity workers",
+   "C": "Staff of the Nigeria Police Force",
+   "D": "Teachers"
+  },
+  "answer": "C",
+  "explanation": "Excluded services include the armed forces, the police, Customs, Immigration and Prisons, NSPMC, the CBN and arms-bearing establishments. Bank and electricity workers are essential services: they may unionise but not strike."
+ },
+ {
+  "id": "EHR203-123",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "The difference between \"excluded services\" and \"essential services\" is that:",
+  "options": {
+   "A": "essential services may not unionise, while excluded services may not strike",
+   "B": "they are the same category under two different Acts",
+   "C": "excluded services may not unionise; essential services may unionise but not strike",
+   "D": "excluded services may strike freely at any time, while essential services may not unionise"
+  },
+  "answer": "C",
+  "explanation": "Excluded services (Trade Unions Act) cannot unionise; essential services (Trade Disputes Act) can unionise but cannot strike."
+ },
+ {
+  "id": "EHR203-124",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "A union has 1,500 registered members. For a lawful strike ballot, the minimum number of \"yes\" votes needed is:",
+  "options": {
+   "A": "1,000",
+   "B": "751",
+   "C": "a simple majority of those who vote",
+   "D": "750"
+  },
+  "answer": "B",
+  "explanation": "A simple majority of all registered members is more than half: 1,500 ÷ 2 = 750, plus 1 = 751. A majority of those who happen to vote is not enough."
+ },
+ {
+  "id": "EHR203-125",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "A union of 1,200 registered members holds a strike ballot: 800 vote and 560 vote yes. Is the strike lawful on the ballot condition?",
+  "options": {
+   "A": "No, because fewer than all 800 voters said yes",
+   "B": "Yes, because 70% of those who voted said yes",
+   "C": "Yes, because more than 500 members voted yes",
+   "D": "No, because 560 is not more than half of the 1,200 members"
+  },
+  "answer": "D",
+  "explanation": "560 ÷ 800 = 70% of voters, but the law requires a simple majority of all registered members: more than 600 of 1,200. 560 falls short, so the ballot condition is not met."
+ },
+ {
+  "id": "EHR203-126",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "Which of these is NOT a condition for a lawful strike since 2005?",
+  "options": {
+   "A": "The dispute is a dispute of right",
+   "B": "The workers are not in essential services",
+   "C": "The employer agrees to the strike",
+   "D": "The Trade Disputes Act procedure has been exhausted"
+  },
+  "answer": "C",
+  "explanation": "The five conditions are: not essential services, dispute of right, collective and fundamental breach, TDA procedure exhausted, and a ballot with a simple majority of all registered members. Employer consent is not one."
+ },
+ {
+  "id": "EHR203-127",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "Under the Trade Disputes Act, if internal machinery fails, the parties must meet under a mediator within:",
+  "options": {
+   "A": "7 days",
+   "B": "14 days",
+   "C": "21 days",
+   "D": "3 days"
+  },
+  "answer": "A",
+  "explanation": "Mediation must take place within 7 days of the failure of internal machinery."
+ },
+ {
+  "id": "EHR203-128",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "Under the Trade Disputes Act, the Industrial Arbitration Panel's award is sent to:",
+  "options": {
+   "A": "the Minister of Labour",
+   "B": "NECA",
+   "C": "the parties directly",
+   "D": "the NLC"
+  },
+  "answer": "A",
+  "explanation": "The IAP sends its award to the Minister, never directly to the parties; the Minister publishes it."
+ },
+ {
+  "id": "EHR203-129",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "Within how many days of its constitution must the arbitration tribunal make its award (unless extended by the Minister)?",
+  "options": {
+   "A": "14 days",
+   "B": "42 days",
+   "C": "21 days",
+   "D": "7 days"
+  },
+  "answer": "C",
+  "explanation": "The award period is 21 days, not 42."
+ },
+ {
+  "id": "EHR203-130",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "If a party objects to the Industrial Arbitration Panel's award, the Minister refers the dispute to the:",
+  "options": {
+   "A": "Ministry of Justice",
+   "B": "National Industrial Court",
+   "C": "Supreme Court",
+   "D": "Registrar of Trade Unions"
+  },
+  "answer": "B",
+  "explanation": "On objection, the Minister refers the dispute at once to the National Industrial Court, which has exclusive jurisdiction over labour matters."
+ },
+ {
+  "id": "EHR203-131",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "Which correctly orders the Trade Disputes Act machinery?",
+  "options": {
+   "A": "Internal machinery → conciliator → report to Minister → mediator → NIC → objection → IAP",
+   "B": "Report to Minister → internal machinery → mediator → conciliator → NIC → objection → IAP",
+   "C": "Mediator → internal machinery → report to Minister → IAP → conciliator → objection → NIC",
+   "D": "Internal machinery → mediator → report to Minister → conciliator → IAP → objection → NIC"
+  },
+  "answer": "D",
+  "explanation": "The chain is internal machinery, mediator (7 days), report to Minister (3 days), conciliator (7 days), IAP (referred within 14 days; award within 21), objection (7 days), then the NIC."
+ },
+ {
+  "id": "EHR203-132",
+  "topic": "11. The Legal Framework Today: Trade Unions Act and Trade Disputes Act",
+  "question": "During a strike, workers are generally:",
+  "options": {
+   "A": "not paid for the strike period",
+   "B": "paid double",
+   "C": "paid by the Minister",
+   "D": "paid in full"
+  },
+  "answer": "A",
+  "explanation": "Workers are not paid for the strike period, while locked-out workers keep their wages."
+ }
+]

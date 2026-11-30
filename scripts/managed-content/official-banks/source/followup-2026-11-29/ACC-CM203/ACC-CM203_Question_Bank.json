@@ -1,0 +1,1276 @@
+[
+ {
+  "id": "ACC203-001",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "The Cadbury Report (1992) defined corporate governance as:",
+  "options": {
+   "A": "The system by which companies are directed and controlled",
+   "B": "The set of laws that govern the registration of companies",
+   "C": "The day-to-day running of a company's operations by managers",
+   "D": "The process of preparing a company's financial statements"
+  },
+  "answer": "A",
+  "explanation": "Cadbury's classic definition is \"the system by which companies are directed and controlled\", with the board responsible for governance. Day-to-day running is management, not governance."
+ },
+ {
+  "id": "ACC203-002",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "Under agency theory, the shareholders of a company are the:",
+  "options": {
+   "A": "Stewards",
+   "B": "Stakeholders only",
+   "C": "Principals",
+   "D": "Agents"
+  },
+  "answer": "C",
+  "explanation": "In agency theory the principal engages an agent to act on its behalf. Shareholders (owners) are the principals; directors and managers are their agents."
+ },
+ {
+  "id": "ACC203-003",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "Which of the following is NOT one of the agency costs identified by Jensen and Meckling?",
+  "options": {
+   "A": "Monitoring costs",
+   "B": "Residual loss",
+   "C": "Opportunity cost of capital",
+   "D": "Bonding costs"
+  },
+  "answer": "C",
+  "explanation": "The three agency costs are monitoring costs (paid by principals to watch agents), bonding costs (borne by agents to show good faith) and residual loss (value still lost because agents' decisions differ). The opportunity cost of capital is a finance idea, not an agency cost."
+ },
+ {
+  "id": "ACC203-004",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "The theory that sees managers as trustworthy people who want to do a good job for the owners, so heavy monitoring is less necessary, is:",
+  "options": {
+   "A": "Stewardship theory",
+   "B": "Agency theory",
+   "C": "Legitimacy theory",
+   "D": "Resource dependence theory"
+  },
+  "answer": "A",
+  "explanation": "Stewardship theory (associated with Donaldson and Davis) treats managers as pro-organisation stewards, so it favours empowering them. Agency theory assumes self-interested managers who must be monitored."
+ },
+ {
+  "id": "ACC203-005",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "R. Edward Freeman (1984) is most closely associated with:",
+  "options": {
+   "A": "Shareholder value theory",
+   "B": "Agency theory",
+   "C": "Stewardship theory",
+   "D": "Stakeholder theory"
+  },
+  "answer": "D",
+  "explanation": "Freeman is the key name behind stakeholder theory: the company should serve all those who affect or are affected by it, not only shareholders."
+ },
+ {
+  "id": "ACC203-006",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "A company appoints a retired regulator and a well-connected banker to its board mainly to gain access to their networks, expertise and finance. This best illustrates:",
+  "options": {
+   "A": "Legitimacy theory",
+   "B": "Agency theory",
+   "C": "Stewardship theory",
+   "D": "Resource dependence theory"
+  },
+  "answer": "D",
+  "explanation": "Resource dependence theory (Pfeffer and Salancik) sees the board as a source of resources such as expertise, contacts, legitimacy and access to finance."
+ },
+ {
+  "id": "ACC203-007",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "The situation in which managers know more about the company than its shareholders is called:",
+  "options": {
+   "A": "Residual loss",
+   "B": "Information asymmetry",
+   "C": "Separation of powers",
+   "D": "Free riding"
+  },
+  "answer": "B",
+  "explanation": "Information asymmetry means one party (managers) has more information than the other (owners). It makes the agency problem worse because owners cannot easily check what managers do."
+ },
+ {
+  "id": "ACC203-008",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "Equitable treatment of all shareholders, including minority and foreign shareholders, describes which pillar of good corporate governance?",
+  "options": {
+   "A": "Accountability",
+   "B": "Transparency",
+   "C": "Independence",
+   "D": "Fairness"
+  },
+  "answer": "D",
+  "explanation": "Fairness means treating all shareholders equitably, so minority and foreign shareholders get the same rights and treatment as others of the same class."
+ },
+ {
+  "id": "ACC203-009",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "The 1932 work by Berle and Means is best known for describing:",
+  "options": {
+   "A": "The separation of ownership and control in large companies",
+   "B": "The triple bottom line of people, planet and profit",
+   "C": "The comply-or-explain approach to governance codes",
+   "D": "The fraud triangle of pressure, opportunity and rationalisation"
+  },
+  "answer": "A",
+  "explanation": "Berle and Means, in The Modern Corporation and Private Property (1932), described how ownership (dispersed shareholders) became separated from control (professional managers)."
+ },
+ {
+  "id": "ACC203-010",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "The Sarbanes-Oxley Act 2002 is best described as:",
+  "options": {
+   "A": "A US law requiring CEO/CFO certification of accounts, which also created the PCAOB",
+   "B": "The first OECD principles of corporate governance, issued in 1999",
+   "C": "A South African code of corporate governance based on apply and explain principles",
+   "D": "A voluntary UK code of corporate governance based on comply or explain"
+  },
+  "answer": "A",
+  "explanation": "Sarbanes-Oxley is a binding US statute passed after the Enron and WorldCom collapses. It requires CEO/CFO certification, management reports on internal control, and created the PCAOB to oversee auditors. The UK comply-or-explain code came from Cadbury."
+ },
+ {
+  "id": "ACC203-011",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "Which of these is a benefit of good corporate governance?",
+  "options": {
+   "A": "More power for the CEO alone",
+   "B": "Less disclosure to shareholders",
+   "C": "A higher cost of capital",
+   "D": "Greater investor confidence"
+  },
+  "answer": "D",
+  "explanation": "Good governance builds investor confidence, which lowers (not raises) the cost of capital and attracts investment. It increases disclosure and spreads power rather than concentrating it."
+ },
+ {
+  "id": "ACC203-012",
+  "topic": "1. Theoretical Framework for Corporate Governance",
+  "question": "Under the \"apply and explain\" approach, a company:",
+  "options": {
+   "A": "Only reports to the stock exchange",
+   "B": "Is assumed to apply all principles and explains how it applied them",
+   "C": "May ignore any principle as long as it gives a reason",
+   "D": "Must obey rigid legal rules with no explanation"
+  },
+  "answer": "B",
+  "explanation": "Apply and explain assumes every principle applies and asks the company to explain how it applied them, avoiding box-ticking. \"Follow or give a reason for not following\" is comply or explain."
+ },
+ {
+  "id": "ACC203-013",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "The Nigerian Code of Corporate Governance 2018 was issued by the:",
+  "options": {
+   "A": "Central Bank of Nigeria",
+   "B": "Corporate Affairs Commission",
+   "C": "Financial Reporting Council of Nigeria",
+   "D": "Securities and Exchange Commission of Nigeria"
+  },
+  "answer": "C",
+  "explanation": "NCCG 2018 (the \"FRCN Code\") was issued by the Financial Reporting Council of Nigeria and unveiled in January 2019. The SEC, CBN and others issue sector guidelines."
+ },
+ {
+  "id": "ACC203-014",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "The approach adopted by the Nigerian Code of Corporate Governance 2018 is:",
+  "options": {
+   "A": "Comply or else",
+   "B": "Apply and explain",
+   "C": "Comply or explain",
+   "D": "Disclose or explain"
+  },
+  "answer": "B",
+  "explanation": "NCCG 2018 uses \"apply and explain\": all principles are assumed to apply and companies explain how they applied them. Comply or explain is the UK approach."
+ },
+ {
+  "id": "ACC203-015",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "How many principles does the Nigerian Code of Corporate Governance 2018 contain?",
+  "options": {
+   "A": "16",
+   "B": "30",
+   "C": "20",
+   "D": "28"
+  },
+  "answer": "D",
+  "explanation": "NCCG 2018 has seven parts (A to G) and 28 principles. Part A alone covers principles 1 to 16."
+ },
+ {
+  "id": "ACC203-016",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "In NCCG 2018, Part B (principles 17 to 20) is titled:",
+  "options": {
+   "A": "Transparency",
+   "B": "Relationship with Shareholders",
+   "C": "Assurance",
+   "D": "Sustainability"
+  },
+  "answer": "C",
+  "explanation": "Part B, Assurance, covers risk management, internal audit, whistle-blowing and external auditors (principles 17 to 20). Relationship with Shareholders is Part C."
+ },
+ {
+  "id": "ACC203-017",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "Which of the following is NOT covered by the Nigerian Code of Corporate Governance 2018 under the FRC's regulation?",
+  "options": {
+   "A": "A private company that holds no public or regulated company and files only with the CAC and FIRS",
+   "B": "Private companies that are holding companies of public or regulated companies",
+   "C": "Concessioned or privatised companies operating under a government concession",
+   "D": "All public companies, whether or not their shares are listed on an exchange"
+  },
+  "answer": "A",
+  "explanation": "The Code covers public companies, private companies that hold public or regulated companies, concessioned or privatised companies, and regulated private companies that file returns with a regulator other than the CAC and FIRS. A private company that holds no public or regulated company and files only with the CAC and FIRS is outside that list."
+ },
+ {
+  "id": "ACC203-018",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "Under NCCG 2018, an audit firm should not audit a company for more than:",
+  "options": {
+   "A": "Five continuous years",
+   "B": "Seven continuous years",
+   "C": "Ten continuous years",
+   "D": "Fifteen continuous years"
+  },
+  "answer": "C",
+  "explanation": "NCCG 2018 recommends that an audit firm serve no more than ten continuous years, with the engagement partner rotated every five years."
+ },
+ {
+  "id": "ACC203-019",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "NCCG 2018 recommends that the chairman of the board should:",
+  "options": {
+   "A": "Be a non-executive director who does not sit on any board committee",
+   "B": "Chair the audit committee to oversee financial reporting",
+   "C": "Also hold the MD/CEO role so that board and executive leadership is unified",
+   "D": "Chair the remuneration committee to oversee directors' pay"
+  },
+  "answer": "A",
+  "explanation": "The Code separates the chairman and MD/CEO roles; the chairman should be a non-executive director and should not sit on any board committee, so committees can work independently."
+ },
+ {
+  "id": "ACC203-020",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "The SEC Corporate Governance Guidelines, which public companies must apply alongside NCCG 2018, took effect on:",
+  "options": {
+   "A": "15 January 2019",
+   "B": "1 August 2023",
+   "C": "1 January 2021",
+   "D": "1 January 2028"
+  },
+  "answer": "C",
+  "explanation": "The SEC Corporate Governance Guidelines took effect on 1 January 2021 and apply alongside the Nigerian Code of Corporate Governance 2018, which superseded the SEC 2011 Code. 1 August 2023 is the CBN guidelines date, 1 January 2028 is the IFRS S1/S2 date for public interest entities, and January 2019 is when NCCG 2018 was unveiled."
+ },
+ {
+  "id": "ACC203-021",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "The CBN Corporate Governance Guidelines issued in 2023 took effect on:",
+  "options": {
+   "A": "1 August 2023",
+   "B": "1 January 2028",
+   "C": "1 January 2024",
+   "D": "1 January 2023"
+  },
+  "answer": "A",
+  "explanation": "The CBN guidelines for commercial, merchant, non-interest and payment service banks and financial holding companies were issued in July 2023 and took effect on 1 August 2023."
+ },
+ {
+  "id": "ACC203-022",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "Which chapter was newly added in the 2023 revision of the G20/OECD Principles of Corporate Governance?",
+  "options": {
+   "A": "Disclosure and transparency",
+   "B": "Sustainability and resilience",
+   "C": "The responsibilities of the board",
+   "D": "The rights and equitable treatment of shareholders"
+  },
+  "answer": "B",
+  "explanation": "The 2023 revision added Chapter VI, Sustainability and resilience. Disclosure and transparency, the responsibilities of the board, and the rights and equitable treatment of shareholders all existed in earlier versions; the new chapter replaced the 2015 chapter on the role of stakeholders."
+ },
+ {
+  "id": "ACC203-023",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "Which of these is one of the six chapters of the G20/OECD Principles of Corporate Governance 2023?",
+  "options": {
+   "A": "Institutional investors, stock markets, and other intermediaries",
+   "B": "Remuneration governance of company directors and senior executives",
+   "C": "Whistle-blowing systems and protection of whistle-blowers",
+   "D": "Business conduct, ethics and the code of conduct for staff"
+  },
+  "answer": "A",
+  "explanation": "The six chapters are: basis for an effective framework; rights and equitable treatment of shareholders; institutional investors, stock markets and other intermediaries; disclosure and transparency; responsibilities of the board; sustainability and resilience. Business conduct and ethics is a part of the Nigerian Code."
+ },
+ {
+  "id": "ACC203-024",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "The G20/OECD Principles of Corporate Governance are:",
+  "options": {
+   "A": "Binding law in every G20 country that companies must comply with",
+   "B": "Auditing standards that external auditors must follow on every audit",
+   "C": "A Nigerian statute that is enforced by the Financial Reporting Council of Nigeria",
+   "D": "Non-binding principles that help governments improve their governance frameworks"
+  },
+  "answer": "D",
+  "explanation": "The Principles are non-binding and are addressed mainly to policy makers, though companies and investors use them as an international benchmark."
+ },
+ {
+  "id": "ACC203-025",
+  "topic": "2. Codes of Corporate Governance",
+  "question": "A stock exchange suspending trading in a company's shares for governance failures is an example of:",
+  "options": {
+   "A": "Market discipline only, working through movements in share prices",
+   "B": "A derivative action brought by shareholders",
+   "C": "Exchange listing rules as an enforcement mechanism",
+   "D": "Self-regulation by the company's own board"
+  },
+  "answer": "C",
+  "explanation": "Exchange listing rules are an enforcement mechanism: the NGX can fine a listed company or suspend trading in its shares. Market discipline refers to share prices and cost of capital reacting to poor governance."
+ },
+ {
+  "id": "ACC203-026",
+  "topic": "3. Governance Structure of a Company",
+  "question": "The two main organs through which a company acts are:",
+  "options": {
+   "A": "Members in general meeting and the board of directors",
+   "B": "The CAC and the Securities and Exchange Commission (SEC)",
+   "C": "Senior management and the company's employees",
+   "D": "The external auditors and the audit committee"
+  },
+  "answer": "A",
+  "explanation": "A company acts through members in general meeting (the shareholders together) and the board of directors. The CAC and SEC are external regulators."
+ },
+ {
+  "id": "ACC203-027",
+  "topic": "3. Governance Structure of a Company",
+  "question": "Which of the following is an EXTERNAL corporate governance mechanism?",
+  "options": {
+   "A": "The company secretary (governance adviser)",
+   "B": "The market for corporate control (takeover threat)",
+   "C": "Internal audit (independent assurance on controls)",
+   "D": "The board of directors (oversight of management)"
+  },
+  "answer": "B",
+  "explanation": "The market for corporate control is external: a badly run company risks being taken over. The board, company secretary and internal audit are internal mechanisms."
+ },
+ {
+  "id": "ACC203-028",
+  "topic": "3. Governance Structure of a Company",
+  "question": "A system in which a supervisory board of non-executives oversees a separate management board of executives is called a:",
+  "options": {
+   "A": "Shadow board",
+   "B": "Two-tier board",
+   "C": "Statutory audit committee",
+   "D": "Unitary board"
+  },
+  "answer": "B",
+  "explanation": "A two-tier board (as in Germany) separates the supervisory board from the management board. Nigeria uses a unitary board where executives and non-executives sit together."
+ },
+ {
+  "id": "ACC203-029",
+  "topic": "3. Governance Structure of a Company",
+  "question": "Under CAMA 2020, section 305, a director stands in what kind of relationship towards the company?",
+  "options": {
+   "A": "Contractual relationship with each shareholder",
+   "B": "No legal relationship",
+   "C": "Fiduciary relationship",
+   "D": "Employer-employee relationship only"
+  },
+  "answer": "C",
+  "explanation": "Section 305 provides that a director stands in a fiduciary relationship towards the company and must observe utmost good faith and act in its best interests."
+ },
+ {
+  "id": "ACC203-030",
+  "topic": "3. Governance Structure of a Company",
+  "question": "Who gives an independent opinion on whether a company's financial statements give a true and fair view?",
+  "options": {
+   "A": "The chairman",
+   "B": "The internal auditor",
+   "C": "The external auditor",
+   "D": "The company secretary"
+  },
+  "answer": "C",
+  "explanation": "The external auditor's job is to give an independent opinion on whether the financial statements give a true and fair view. The internal auditor evaluates risk management, control and governance processes."
+ },
+ {
+  "id": "ACC203-031",
+  "topic": "3. Governance Structure of a Company",
+  "question": "The company secretary's functional responsibility is to:",
+  "options": {
+   "A": "The board, through the chairman",
+   "B": "The CAC only",
+   "C": "The external auditor",
+   "D": "The largest shareholder"
+  },
+  "answer": "A",
+  "explanation": "The company secretary is functionally responsible to the board through the chairman, while administratively reporting to the MD/CEO. This lets the secretary advise the whole board independently."
+ },
+ {
+  "id": "ACC203-032",
+  "topic": "3. Governance Structure of a Company",
+  "question": "Lenders limit risky actions by a company mainly through:",
+  "options": {
+   "A": "Loan covenants",
+   "B": "Appointing the auditor",
+   "C": "Voting at the AGM",
+   "D": "Whistle-blowing"
+  },
+  "answer": "A",
+  "explanation": "Creditors and lenders provide debt and protect themselves with loan covenants that restrict risky actions. Voting at the AGM and appointing auditors are shareholder rights."
+ },
+ {
+  "id": "ACC203-033",
+  "topic": "3. Governance Structure of a Company",
+  "question": "The separation of ownership and control means that:",
+  "options": {
+   "A": "Shareholders themselves manage the company day to day",
+   "B": "Directors must own a majority of the company's shares",
+   "C": "The government controls all public companies through regulators",
+   "D": "Those who own the company are different from those who run it"
+  },
+  "answer": "D",
+  "explanation": "In large companies shareholders own the company but directors and professional managers control it. This separation causes agency problems that governance tries to solve."
+ },
+ {
+  "id": "ACC203-034",
+  "topic": "3. Governance Structure of a Company",
+  "question": "Which of these is a governance solution to the problems caused by the separation of ownership and control?",
+  "options": {
+   "A": "Reducing disclosure",
+   "B": "Combining the chairman and CEO roles in one person",
+   "C": "Abolishing the audit committee",
+   "D": "Performance-linked pay for executives"
+  },
+  "answer": "D",
+  "explanation": "Performance-linked pay (bonuses, share schemes) aligns managers' interests with shareholders'. Combining chairman and CEO, cutting disclosure or removing the audit committee would weaken governance."
+ },
+ {
+  "id": "ACC203-035",
+  "topic": "3. Governance Structure of a Company",
+  "question": "In many Nigerian companies with concentrated ownership, the main agency conflict is often between:",
+  "options": {
+   "A": "Employees and customers",
+   "B": "Majority and minority shareholders",
+   "C": "The CAC and the SEC",
+   "D": "Auditors and regulators"
+  },
+  "answer": "B",
+  "explanation": "Where a family, a parent company or the government holds a large block, the controlling shareholder may act against minority shareholders, so the conflict shifts to majority versus minority."
+ },
+ {
+  "id": "ACC203-036",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "Which class of shareholders usually receives a fixed dividend before ordinary shareholders but has limited or no voting rights?",
+  "options": {
+   "A": "Ordinary shareholders",
+   "B": "Preference shareholders",
+   "C": "Activist shareholders",
+   "D": "Institutional investors"
+  },
+  "answer": "B",
+  "explanation": "Preference shareholders get priority for a fixed dividend (and capital) but usually have limited or no votes. Ordinary shareholders have full voting rights."
+ },
+ {
+  "id": "ACC203-037",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "Under CAMA 2020, persons with significant control generally hold at least what percentage of shares or voting rights?",
+  "options": {
+   "A": "5%",
+   "B": "25%",
+   "C": "1%",
+   "D": "10%"
+  },
+  "answer": "A",
+  "explanation": "CAMA 2020 generally sets significant control from 5% of shares or voting rights. Such persons must notify the company, which must notify the CAC."
+ },
+ {
+  "id": "ACC203-038",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "Under CAMA 2020, section 288, a company may remove a director before the end of his term by:",
+  "options": {
+   "A": "A decision of the MD/CEO",
+   "B": "Special resolution only",
+   "C": "Ordinary resolution",
+   "D": "An order of the CAC only"
+  },
+  "answer": "C",
+  "explanation": "Section 288 allows removal by ordinary resolution, whatever the articles say, with special notice and the director's right to be heard."
+ },
+ {
+  "id": "ACC203-039",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "Which companies are exempt from holding an annual general meeting under CAMA 2020?",
+  "options": {
+   "A": "Listed companies and companies with foreign shareholders",
+   "B": "All private companies, whatever their size or membership",
+   "C": "Banks and other regulated financial institutions",
+   "D": "Small companies and companies with a single shareholder"
+  },
+  "answer": "D",
+  "explanation": "Under section 237, small companies and single-shareholder companies are exempt from holding an AGM; other companies must hold one every year."
+ },
+ {
+  "id": "ACC203-040",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "Under CAMA 2020, the maximum gap allowed between one AGM and the next is:",
+  "options": {
+   "A": "15 months",
+   "B": "18 months",
+   "C": "12 months",
+   "D": "24 months"
+  },
+  "answer": "A",
+  "explanation": "Not more than 15 months may pass between AGMs. The 18-month figure is the time limit for holding the first AGM after incorporation."
+ },
+ {
+  "id": "ACC203-041",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "A special resolution requires at least:",
+  "options": {
+   "A": "A simple majority of votes cast",
+   "B": "All shareholders' consent",
+   "C": "Two-thirds of votes cast",
+   "D": "Three-quarters (75%) of votes cast"
+  },
+  "answer": "D",
+  "explanation": "A special resolution needs at least three-quarters (75%) of votes cast. A simple majority (more than half) is enough for an ordinary resolution."
+ },
+ {
+  "id": "ACC203-042",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "At a general meeting, 8,000,000 votes are cast on a resolution, of which 5,800,000 are in favour. The resolution:",
+  "options": {
+   "A": "Fails as an ordinary resolution but passes as a special resolution",
+   "B": "Passes as both an ordinary and a special resolution",
+   "C": "Fails as both an ordinary and a special resolution",
+   "D": "Passes as an ordinary resolution but fails as a special resolution"
+  },
+  "answer": "D",
+  "explanation": "Votes for = 5,800,000 ÷ 8,000,000 = 72.5% of votes cast. This is above 50%, so it passes as an ordinary resolution, but below 75%, so it fails as a special resolution."
+ },
+ {
+  "id": "ACC203-043",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "The rule in Foss v Harbottle states that, where a wrong is done to a company:",
+  "options": {
+   "A": "Only the CAC may sue",
+   "B": "The proper plaintiff is the company itself",
+   "C": "The external auditor must sue",
+   "D": "Any shareholder may sue in his own name for damages"
+  },
+  "answer": "B",
+  "explanation": "Foss v Harbottle (1843) holds that the company is the proper plaintiff for wrongs done to it, and the court will not interfere in internal matters the majority can lawfully approve."
+ },
+ {
+  "id": "ACC203-044",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "Which of these is an exception to the rule in Foss v Harbottle?",
+  "options": {
+   "A": "A decision passed by a proper ordinary resolution on an internal matter",
+   "B": "A board decision within its powers",
+   "C": "Fraud on the minority where the wrongdoers control the company",
+   "D": "The declaration of a dividend at the AGM"
+  },
+  "answer": "C",
+  "explanation": "Exceptions include illegal or ultra vires acts, acts needing a special resolution done by ordinary resolution, infringement of personal rights, and fraud on the minority where wrongdoers control the company."
+ },
+ {
+  "id": "ACC203-045",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "A derivative action under CAMA 2020, section 346, is brought:",
+  "options": {
+   "A": "By a member in his own name for his own personal loss, without permission",
+   "B": "By the CAC against the auditors",
+   "C": "By directors against shareholders",
+   "D": "In the name of or on behalf of the company, with the leave of court"
+  },
+  "answer": "D",
+  "explanation": "A derivative action is brought in the name of or on behalf of the company for a wrong done to it, and needs the leave of court. Conditions include reasonable notice to the directors, good faith and the company's best interests. The remedy goes to the company."
+ },
+ {
+  "id": "ACC203-046",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "A shareholder petitions the court because the company's affairs are being run in a way that is oppressive and discriminatory against him. This is a:",
+  "options": {
+   "A": "Derivative action",
+   "B": "Proxy contest",
+   "C": "Representative action for dividends",
+   "D": "Petition for unfair prejudice"
+  },
+  "answer": "D",
+  "explanation": "A petition for unfair prejudice asks the court for relief where affairs are conducted in an oppressive, unfairly prejudicial or discriminatory way. Orders can include buying out the member's shares or, in serious cases, winding up."
+ },
+ {
+  "id": "ACC203-047",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "Which NCCG 2018 principle asks the board to develop a shareholder engagement policy published on the company's website?",
+  "options": {
+   "A": "Principle 28",
+   "B": "Principle 22",
+   "C": "Principle 26",
+   "D": "Principle 19"
+  },
+  "answer": "B",
+  "explanation": "Principle 22 (Shareholder Engagement) asks for a board policy on engaging with shareholders, hosted on the company's website. Principle 19 is whistle-blowing and 26 is sustainability."
+ },
+ {
+  "id": "ACC203-048",
+  "topic": "4. Role of Shareholders in Corporate Governance",
+  "question": "Shareholders who sell their shares because they are unhappy with how a company is run are said to be:",
+  "options": {
+   "A": "Bonding",
+   "B": "Voting with their feet",
+   "C": "Proxy voting",
+   "D": "Free riding"
+  },
+  "answer": "B",
+  "explanation": "Selling shares in protest is called \"voting with their feet\", one of the methods of shareholder activism."
+ },
+ {
+  "id": "ACC203-049",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "Under CAMA 2020, every company other than a small company must have at least:",
+  "options": {
+   "A": "Five directors",
+   "B": "Two directors",
+   "C": "One director",
+   "D": "Three directors"
+  },
+  "answer": "B",
+  "explanation": "Section 271 requires at least two directors for every company other than a small company; a small company may have one."
+ },
+ {
+  "id": "ACC203-050",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "Under CAMA 2020, section 275 (as amended in 2023), what minimum proportion of a public company's directors must be independent directors?",
+  "options": {
+   "A": "One-half",
+   "B": "Two-thirds",
+   "C": "One-quarter",
+   "D": "One-third"
+  },
+  "answer": "D",
+  "explanation": "Section 275, as amended by the Business Facilitation Act 2023, requires at least one-third of a public company's directors to be independent directors. The original 2020 text required at least three."
+ },
+ {
+  "id": "ACC203-051",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "Under CAMA 2020, a person may not be a director of more than how many public companies at the same time?",
+  "options": {
+   "A": "Seven",
+   "B": "Three",
+   "C": "Ten",
+   "D": "Five"
+  },
+  "answer": "D",
+  "explanation": "Section 307 limits a person to directorships of five public companies at a time."
+ },
+ {
+  "id": "ACC203-052",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "A non-executive director who retired as the company's finance director last year is:",
+  "options": {
+   "A": "The company secretary",
+   "B": "An independent non-executive director",
+   "C": "Non-executive but not independent",
+   "D": "An executive director"
+  },
+  "answer": "C",
+  "explanation": "A NED is not automatically independent. Recent employment by the company is a material relationship, so this person is non-executive but not independent."
+ },
+ {
+  "id": "ACC203-053",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "Which of the following is NOT a fiduciary duty of a director under CAMA 2020, section 305?",
+  "options": {
+   "A": "Not fettering his discretion to vote",
+   "B": "Using powers for their proper purpose",
+   "C": "Acting in good faith in what he believes are the best interests of the company",
+   "D": "Following the instructions of the largest shareholder in all votes"
+  },
+  "answer": "D",
+  "explanation": "Section 305 requires good faith, acting in the company's best interests, proper purpose and not fettering discretion. Blindly following a shareholder's instructions would fetter discretion and is not a duty."
+ },
+ {
+  "id": "ACC203-054",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "NCCG 2018 recommends that each board committee should have at least:",
+  "options": {
+   "A": "Two members",
+   "B": "Three members",
+   "C": "Seven members",
+   "D": "Five members"
+  },
+  "answer": "B",
+  "explanation": "The Code recommends at least three members for each board committee (nomination and governance, remuneration, audit, risk management)."
+ },
+ {
+  "id": "ACC203-055",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "Which board committee is mainly responsible for finding and recommending candidates for the board and succession planning?",
+  "options": {
+   "A": "Audit committee",
+   "B": "Nomination and governance committee",
+   "C": "Risk management committee",
+   "D": "Remuneration committee"
+  },
+  "answer": "B",
+  "explanation": "The nomination and governance committee handles board size and skills, candidate selection, succession, induction and board evaluation."
+ },
+ {
+  "id": "ACC203-056",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "Under CAMA 2020, section 404, the statutory audit committee of a public company consists of:",
+  "options": {
+   "A": "Five independent non-executive directors",
+   "B": "Three directors and two shareholders",
+   "C": "Three shareholders and two non-executive directors",
+   "D": "Five executive directors"
+  },
+  "answer": "C",
+  "explanation": "Section 404(3): five members, being three members (shareholders) and two non-executive directors."
+ },
+ {
+  "id": "ACC203-057",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "Under NCCG 2018, board evaluation should be carried out:",
+  "options": {
+   "A": "Annually, with an external facilitator at least every three years",
+   "B": "Only when a director resigns, retires or is removed from the board",
+   "C": "Every quarter, carried out by the external auditor",
+   "D": "Every five years, by the board's own chairman only"
+  },
+  "answer": "A",
+  "explanation": "The Code recommends an annual board evaluation, facilitated externally at least once every three years."
+ },
+ {
+  "id": "ACC203-058",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "NCCG 2018 limits the tenure of independent non-executive directors to:",
+  "options": {
+   "A": "Two terms of four years",
+   "B": "No limit",
+   "C": "Three terms of three years",
+   "D": "Four consecutive terms of three years"
+  },
+  "answer": "C",
+  "explanation": "INEDs should serve no more than three terms of three years each, i.e. nine years in total."
+ },
+ {
+  "id": "ACC203-059",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "A director owns a firm that is bidding for a contract with the company. The best way to manage this conflict of interest is for the director to:",
+  "options": {
+   "A": "Disclose the interest, abstain from voting and ensure arm's length terms",
+   "B": "Ask the external auditor to approve the contract on the whole board's behalf",
+   "C": "Resign from the board immediately, whatever the size of the contract",
+   "D": "Keep the interest private but vote only if his firm's bid is lowest"
+  },
+  "answer": "A",
+  "explanation": "Conflicts are managed by disclosing the interest, abstaining from the vote (usually leaving the meeting), recording it in the register of interests, and ensuring arm's length terms with disclosure of the related-party transaction."
+ },
+ {
+  "id": "ACC203-060",
+  "topic": "5. Role of the Board of Directors and Board Committees",
+  "question": "Under NCCG 2018, the board of directors should meet at least:",
+  "options": {
+   "A": "Twice a year",
+   "B": "Once a month",
+   "C": "Once every quarter",
+   "D": "Once a year"
+  },
+  "answer": "C",
+  "explanation": "The Code recommends board meetings at least once every quarter, with attendance disclosed in the annual report."
+ },
+ {
+  "id": "ACC203-061",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "Under the COSO framework, which of these is NOT one of the five components of internal control?",
+  "options": {
+   "A": "Risk assessment",
+   "B": "Control environment",
+   "C": "External audit opinion",
+   "D": "Monitoring activities"
+  },
+  "answer": "C",
+  "explanation": "COSO's five components are control environment, risk assessment, control activities, information and communication, and monitoring activities. The external audit opinion is not a component."
+ },
+ {
+  "id": "ACC203-062",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "Internal control provides:",
+  "options": {
+   "A": "A guarantee of profit",
+   "B": "No assurance at all",
+   "C": "Absolute assurance that fraud and error will never occur",
+   "D": "Reasonable assurance that objectives will be achieved"
+  },
+  "answer": "D",
+  "explanation": "Internal control gives reasonable, not absolute, assurance because of human error, collusion, management override and cost limits."
+ },
+ {
+  "id": "ACC203-063",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "Ensuring that no single person handles all stages of a transaction is called:",
+  "options": {
+   "A": "Management override",
+   "B": "Segregation of duties",
+   "C": "Window dressing",
+   "D": "Job enlargement"
+  },
+  "answer": "B",
+  "explanation": "Segregation of duties splits authorising, recording and custody among different people so one person cannot commit and hide an error or fraud."
+ },
+ {
+  "id": "ACC203-064",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "Primary responsibility for preventing and detecting fraud rests with:",
+  "options": {
+   "A": "Those charged with governance and management",
+   "B": "The external auditor appointed by members",
+   "C": "Shareholders voting at the annual general meeting",
+   "D": "The Corporate Affairs Commission (CAC)"
+  },
+  "answer": "A",
+  "explanation": "Management and those charged with governance are primarily responsible. The external auditor plans the audit to obtain reasonable assurance that the statements are free from material misstatement, whether due to fraud or error."
+ },
+ {
+  "id": "ACC203-065",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "The external auditor of a company is appointed by and reports to:",
+  "options": {
+   "A": "The shareholders (members)",
+   "B": "The internal auditor",
+   "C": "The MD/CEO",
+   "D": "The company secretary"
+  },
+  "answer": "A",
+  "explanation": "The external auditor is appointed by shareholders at the AGM and reports to the members on the accounts (CAMA 2020, s.404(1))."
+ },
+ {
+  "id": "ACC203-066",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "Under CAMA 2020, section 404, members of the statutory audit committee:",
+  "options": {
+   "A": "Must all be executive directors who sign the company's financial statements",
+   "B": "Are paid a fixed salary and serve a fixed term of five years",
+   "C": "Are not entitled to remuneration and are subject to re-election annually",
+   "D": "Are appointed by the external auditor for a three-year term"
+  },
+  "answer": "C",
+  "explanation": "Section 404(3) states that members of the audit committee are not entitled to remuneration and are subject to re-election annually."
+ },
+ {
+  "id": "ACC203-067",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "CAMA 2020 requires that all members of the statutory audit committee be financially literate and that at least one member be:",
+  "options": {
+   "A": "A lawyer called to the Nigerian Bar with company law experience",
+   "B": "The company's MD/CEO, to link the committee directly with management",
+   "C": "The engagement partner responsible for the company's external audit",
+   "D": "A member of a professional accounting body set up by an Act of the National Assembly"
+  },
+  "answer": "D",
+  "explanation": "Section 404(5) requires all members to be financially literate, and at least one to be a member of a professional accounting body established by an Act of the National Assembly (such as ICAN or ANAN)."
+ },
+ {
+  "id": "ACC203-068",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "A shareholder wishing to nominate a person to the statutory audit committee must give written notice to the company secretary at least how many days before the AGM?",
+  "options": {
+   "A": "14 days",
+   "B": "7 days",
+   "C": "21 days",
+   "D": "28 days"
+  },
+  "answer": "C",
+  "explanation": "Section 404(6) requires written notice to the company secretary at least 21 days before the AGM."
+ },
+ {
+  "id": "ACC203-069",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "Which of these is a function of the statutory audit committee under CAMA 2020?",
+  "options": {
+   "A": "Fixing the salaries and bonuses of the company's executive directors",
+   "B": "Signing the audit opinion on the company's financial statements",
+   "C": "Preparing the annual financial statements for approval by the board",
+   "D": "Recommending to the board on appointing, removing and paying the external auditors"
+  },
+  "answer": "D",
+  "explanation": "Section 404(7) functions include reviewing accounting policies, audit scope, management letters and internal control, recommending on external auditors, and authorising internal audit investigations. The auditor, not the committee, signs the opinion."
+ },
+ {
+  "id": "ACC203-070",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "The three elements of Cressey's fraud triangle are:",
+  "options": {
+   "A": "Risk, control and audit",
+   "B": "Pressure, opportunity and rationalisation",
+   "C": "Planning, execution and concealment",
+   "D": "Motive, means and method"
+  },
+  "answer": "B",
+  "explanation": "The fraud triangle consists of pressure (incentive), opportunity and rationalisation. Internal controls mainly reduce opportunity."
+ },
+ {
+  "id": "ACC203-071",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "Buying insurance against a risk is which type of risk response?",
+  "options": {
+   "A": "Transfer",
+   "B": "Treat",
+   "C": "Terminate",
+   "D": "Tolerate"
+  },
+  "answer": "A",
+  "explanation": "Insurance passes the financial effect of a risk to another party, so it is transfer. Treat means reducing the risk with controls; terminate means avoiding the activity."
+ },
+ {
+  "id": "ACC203-072",
+  "topic": "6. Internal Control and Audit Procedures",
+  "question": "In the IIA's Three Lines Model, the third line is:",
+  "options": {
+   "A": "The external regulator",
+   "B": "Internal audit",
+   "C": "Risk management and compliance functions",
+   "D": "Operational management"
+  },
+  "answer": "B",
+  "explanation": "The third line is internal audit, which gives independent assurance to the governing body. Management is the first line; risk and compliance functions are the second."
+ },
+ {
+  "id": "ACC203-073",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "The Brundtland Report (1987) defined sustainable development as development that:",
+  "options": {
+   "A": "Focuses only on protecting the natural environment, even at the expense of meeting present needs",
+   "B": "Meets present needs without compromising the ability of future generations to meet theirs",
+   "C": "Maximises shareholder wealth in the short run while complying with the law",
+   "D": "Is financed by green bonds and other sustainable sources of investment capital"
+  },
+  "answer": "B",
+  "explanation": "Brundtland's definition is development that meets present needs without compromising future generations' ability to meet theirs."
+ },
+ {
+  "id": "ACC203-074",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "In ESG, gas flaring and greenhouse gas emissions fall under the:",
+  "options": {
+   "A": "Governance pillar",
+   "B": "Social pillar",
+   "C": "Financial pillar",
+   "D": "Environmental pillar"
+  },
+  "answer": "D",
+  "explanation": "Climate change, emissions, gas flaring, pollution and waste are environmental (E) issues. Board composition and executive pay are governance (G) issues."
+ },
+ {
+  "id": "ACC203-075",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "IFRS S2 issued by the ISSB deals with:",
+  "options": {
+   "A": "Auditor independence",
+   "B": "Climate-related disclosures",
+   "C": "Revenue recognition",
+   "D": "General requirements for sustainability-related financial information"
+  },
+  "answer": "B",
+  "explanation": "IFRS S2 covers climate-related disclosures. IFRS S1 sets the general requirements for disclosure of sustainability-related financial information."
+ },
+ {
+  "id": "ACC203-076",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "IFRS S1 and IFRS S2 are effective for annual periods beginning on or after:",
+  "options": {
+   "A": "1 January 2024",
+   "B": "1 January 2030",
+   "C": "1 January 2028",
+   "D": "1 January 2023"
+  },
+  "answer": "A",
+  "explanation": "The ISSB issued both standards in June 2023, effective for periods beginning on or after 1 January 2024. 2028 is Nigeria's mandatory date for public interest entities."
+ },
+ {
+  "id": "ACC203-077",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "Which of these is NOT one of the four core content areas of IFRS S1 and S2?",
+  "options": {
+   "A": "Philanthropy",
+   "B": "Strategy",
+   "C": "Risk management",
+   "D": "Governance"
+  },
+  "answer": "A",
+  "explanation": "The four core content areas, built on the TCFD recommendations, are governance, strategy, risk management, and metrics and targets."
+ },
+ {
+  "id": "ACC203-078",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "Under Nigeria's FRC roadmap (as amended in February 2026), IFRS S1 and S2 become mandatory for public interest entities for periods beginning on or after:",
+  "options": {
+   "A": "1 January 2024",
+   "B": "1 January 2030",
+   "C": "1 January 2026",
+   "D": "1 January 2028"
+  },
+  "answer": "D",
+  "explanation": "Voluntary adoption runs to periods ending 31 December 2027; reporting is mandatory for public interest entities (including listed companies) from periods beginning on or after 1 January 2028. SMEs follow from 1 January 2030."
+ },
+ {
+  "id": "ACC203-079",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "In Carroll's pyramid of CSR, the responsibility at the base of the pyramid is:",
+  "options": {
+   "A": "Ethical",
+   "B": "Legal",
+   "C": "Economic",
+   "D": "Philanthropic"
+  },
+  "answer": "C",
+  "explanation": "From base to top: economic (be profitable), legal, ethical, philanthropic. Philanthropic responsibility is at the top."
+ },
+ {
+  "id": "ACC203-080",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "The triple bottom line measures performance in terms of:",
+  "options": {
+   "A": "Policy, process and people",
+   "B": "Planning, control and audit",
+   "C": "Profit, price and promotion",
+   "D": "People, planet and profit"
+  },
+  "answer": "D",
+  "explanation": "John Elkington's triple bottom line (1994) measures social (people), environmental (planet) and economic (profit) performance."
+ },
+ {
+  "id": "ACC203-081",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "A company claiming to be far more environmentally friendly than it really is, is engaged in:",
+  "options": {
+   "A": "Philanthropy",
+   "B": "Greenwashing",
+   "C": "Window dressing of inventory",
+   "D": "Stewardship"
+  },
+  "answer": "B",
+  "explanation": "Greenwashing means making misleading claims about environmental performance, one of the criticisms of CSR."
+ },
+ {
+  "id": "ACC203-082",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "Which NCCG 2018 principle requires the board to set policies on environmental, social, health and safety and anti-corruption matters?",
+  "options": {
+   "A": "Principle 26",
+   "B": "Principle 28",
+   "C": "Principle 19",
+   "D": "Principle 11"
+  },
+  "answer": "A",
+  "explanation": "Principle 26 (Part E, Sustainability) asks the board to set and monitor policies on environmental, social, health and safety, and anti-corruption matters."
+ },
+ {
+  "id": "ACC203-083",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "Which governance practice best supports long-term value creation rather than short-termism?",
+  "options": {
+   "A": "Cutting maintenance and training to raise this year's profit",
+   "B": "Reducing sustainability disclosures",
+   "C": "Paying executives bonuses based only on quarterly profit",
+   "D": "Deferred bonuses and share schemes that vest over several years, with clawback"
+  },
+  "answer": "D",
+  "explanation": "Linking executive pay to long-term performance (deferred bonuses, multi-year vesting, clawback) supports long-term value. The other options encourage short-termism."
+ },
+ {
+  "id": "ACC203-084",
+  "topic": "7. Corporate Governance and Sustainability",
+  "question": "Milton Friedman's view of corporate social responsibility is that:",
+  "options": {
+   "A": "CSR spending should be made compulsory by law for every large company",
+   "B": "Companies should give away most of their annual profits to charities and community causes",
+   "C": "Companies should be run mainly for the benefit of their host communities",
+   "D": "Business's one social responsibility is to raise profits within the rules of the game"
+  },
+  "answer": "D",
+  "explanation": "Friedman argued that business's social responsibility is to increase profits within the rules of the game, an argument against CSR spending of shareholders' money."
+ },
+ {
+  "id": "ACC203-085",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "The IESBA International Code of Ethics for Professional Accountants is often referred to as the:",
+  "options": {
+   "A": "Cadbury Code",
+   "B": "COSO Code",
+   "C": "IFAC Code",
+   "D": "King Code"
+  },
+  "answer": "C",
+  "explanation": "IESBA is an independent standard-setting board supported by IFAC, so its Code is often called the IFAC Code."
+ },
+ {
+  "id": "ACC203-086",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "Which of the following is NOT one of the five fundamental principles of the IESBA Code?",
+  "options": {
+   "A": "Integrity",
+   "B": "Profitability",
+   "C": "Confidentiality",
+   "D": "Objectivity"
+  },
+  "answer": "B",
+  "explanation": "The five principles are integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour. Profitability is not an ethical principle."
+ },
+ {
+  "id": "ACC203-087",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "Being straightforward and honest in all professional and business relationships is the principle of:",
+  "options": {
+   "A": "Professional behaviour",
+   "B": "Objectivity",
+   "C": "Integrity",
+   "D": "Due care"
+  },
+  "answer": "C",
+  "explanation": "Integrity means being straightforward and honest. Objectivity means not letting bias, conflict of interest or undue influence override judgement."
+ },
+ {
+  "id": "ACC203-088",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "Complying with relevant laws and regulations and avoiding conduct that discredits the profession is the principle of:",
+  "options": {
+   "A": "Professional behaviour",
+   "B": "Objectivity",
+   "C": "Integrity",
+   "D": "Confidentiality"
+  },
+  "answer": "A",
+  "explanation": "Professional behaviour requires compliance with laws and regulations and avoiding any action that discredits the profession."
+ },
+ {
+  "id": "ACC203-089",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "An audit partner owns shares in an audit client. This creates which threat?",
+  "options": {
+   "A": "Intimidation threat",
+   "B": "Self-interest threat",
+   "C": "Familiarity threat",
+   "D": "Advocacy threat"
+  },
+  "answer": "B",
+  "explanation": "A financial interest in the client may improperly influence judgement, which is a self-interest threat. The usual response is to eliminate it, e.g. by selling the shares or removing the person from the audit."
+ },
+ {
+  "id": "ACC203-090",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "A client threatens to change auditors unless an accounting treatment is accepted. This is a:",
+  "options": {
+   "A": "Familiarity threat",
+   "B": "Intimidation threat",
+   "C": "Advocacy threat",
+   "D": "Self-review threat"
+  },
+  "answer": "B",
+  "explanation": "Actual or perceived pressure that deters the accountant from acting objectively is an intimidation threat."
+ },
+ {
+  "id": "ACC203-091",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "An engagement partner has audited the same client for many years and is close friends with its finance director. The main threat is:",
+  "options": {
+   "A": "Familiarity",
+   "B": "Self-interest",
+   "C": "Advocacy",
+   "D": "Self-review"
+  },
+  "answer": "A",
+  "explanation": "A long or close relationship makes the auditor too sympathetic to the client, which is a familiarity threat. Rotation of the partner is a common safeguard."
+ },
+ {
+  "id": "ACC203-092",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "Under the IESBA conceptual framework, a professional accountant who faces a threat should:",
+  "options": {
+   "A": "Report it to the press so that the public is warned about the client",
+   "B": "Ignore it as long as the client is profitable and pays its fees on time",
+   "C": "Identify and evaluate it, then eliminate it, apply safeguards or decline the engagement",
+   "D": "Always resign from the engagement immediately, whatever the threat's level"
+  },
+  "answer": "C",
+  "explanation": "The framework requires the accountant to identify threats, evaluate whether they are at an acceptable level (using the reasonable and informed third party test), and address them by eliminating the circumstances, applying safeguards, or declining/ending the engagement."
+ },
+ {
+  "id": "ACC203-093",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "Under the IESBA Code, the engagement partner on the audit of a public interest entity may serve for a maximum of:",
+  "options": {
+   "A": "Ten years, then a three-year cooling-off period",
+   "B": "Seven years, then a five-year cooling-off",
+   "C": "There is no limit",
+   "D": "Five years, then a two-year cooling-off"
+  },
+  "answer": "B",
+  "explanation": "The IESBA Code allows seven years' time-on for the engagement partner of a public interest entity, followed by a five-year cooling-off period. (Separately, NCCG 2018 limits an audit firm to ten continuous years.)"
+ },
+ {
+  "id": "ACC203-094",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "Under the IIA Global Internal Audit Standards (Domain II), which of these is NOT one of the ethics and professionalism principles?",
+  "options": {
+   "A": "Maintain confidentiality",
+   "B": "Maintain objectivity",
+   "C": "Maximise audit fees",
+   "D": "Demonstrate integrity"
+  },
+  "answer": "C",
+  "explanation": "Domain II has five principles: demonstrate integrity, maintain objectivity, demonstrate competency, exercise due professional care, and maintain confidentiality."
+ },
+ {
+  "id": "ACC203-095",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "ICAN was established by:",
+  "options": {
+   "A": "Act of Parliament No. 15 of 1965",
+   "B": "CAMA 2020 (the Companies Act)",
+   "C": "The FRC Act No. 6 of 2011",
+   "D": "A Central Bank of Nigeria circular issued in 1965"
+  },
+  "answer": "A",
+  "explanation": "ICAN was set up by Act of Parliament No. 15 of 1965. It has adopted the IESBA Code as the basis of its members' code of ethics."
+ },
+ {
+  "id": "ACC203-096",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "Under FRC Nigeria's rules, CEOs and CFOs who certify financial statements must state their:",
+  "options": {
+   "A": "FRC registration numbers",
+   "B": "Bank verification numbers",
+   "C": "Tax identification numbers only",
+   "D": "National identity numbers"
+  },
+  "answer": "A",
+  "explanation": "FRC rules require CEOs and CFOs to state their FRC registration numbers when certifying financial statements, and the certifying CFO must be a member of a professional accounting body established by an Act."
+ },
+ {
+  "id": "ACC203-097",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "Confidentiality under the IESBA Code means that an accountant:",
+  "options": {
+   "A": "May use client information for personal investment as long as it is not passed to others",
+   "B": "May never disclose client information under any circumstances, even when the law or a court expressly requires it",
+   "C": "Must not disclose information without authority, unless a legal or professional right or duty exists",
+   "D": "Must publish client information in the annual report so that users are fully informed"
+  },
+  "answer": "C",
+  "explanation": "Confidentiality is not absolute: disclosure is allowed with consent, when required by law, or when there is a professional duty, and information must never be used for personal advantage."
+ },
+ {
+  "id": "ACC203-098",
+  "topic": "8. Ethical Codes in Corporate Governance",
+  "question": "Which part of NCCG 2018 deals with Business Conduct and Ethics?",
+  "options": {
+   "A": "Part F",
+   "B": "Part D",
+   "C": "Part A",
+   "D": "Part B"
+  },
+  "answer": "B",
+  "explanation": "Part D (principles 24 and 25) covers business conduct and ethics: a code of conduct and an ethical culture with policies on insider trading, related-party transactions and conflicts of interest."
+ }
+]

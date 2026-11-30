@@ -1,0 +1,2912 @@
+[
+ {
+  "id": "FIN303-001",
+  "topic": "1. Introduction to Finance and Financial Management",
+  "question": "Which of the following is NOT one of the three major decisions of financial management?",
+  "options": {
+   "A": "Investment decision",
+   "B": "Dividend decision",
+   "C": "Financing decision",
+   "D": "Recruitment decision"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Recruitment is not a financial management decision: the three major decisions are the investment (capital budgeting) decision, the financing decision and the dividend decision. Hiring staff is a personnel matter."
+ },
+ {
+  "id": "FIN303-002",
+  "topic": "1. Introduction to Finance and Financial Management",
+  "question": "The dividend decision is called a 'hybrid' decision because:",
+  "options": {
+   "A": "It must always combine a cash dividend with a bonus issue of shares",
+   "B": "It is made jointly by the shareholders and the firm's creditors at a meeting",
+   "C": "Retained profit is both reinvested in the firm and a source of its finance",
+   "D": "It is decided once when the company is formed and then never changed"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Profit kept in the business is reinvested (an investment matter) and also serves as a source of funds (a financing matter), so the dividend decision links the other two decisions."
+ },
+ {
+  "id": "FIN303-003",
+  "topic": "1. Introduction to Finance and Financial Management",
+  "question": "The main aim of the finance function, as accepted in modern financial management, is to:",
+  "options": {
+   "A": "Maximise the wealth of the shareholders",
+   "B": "Maximise total sales revenue",
+   "C": "Maximise the reported profit for the year",
+   "D": "Minimise the firm's tax bill"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Wealth maximisation, meaning the highest market value of the ordinary shares, is the main aim. It uses cash flows and allows for their timing and risk, unlike profit maximisation."
+ },
+ {
+  "id": "FIN303-004",
+  "topic": "1. Introduction to Finance and Financial Management",
+  "question": "A major weakness of profit maximisation as a goal of the firm is that it:",
+  "options": {
+   "A": "Ignores the timing and the risk of the returns",
+   "B": "Uses cash flows rather than accounting figures",
+   "C": "Focuses on the market value of the firm's shares",
+   "D": "Discounts future cash flows at the cost of capital"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Profit maximisation treats a naira of profit now and later as equal and ignores risk; it is also vague about which profit is meant. The other options describe features of wealth maximisation."
+ },
+ {
+  "id": "FIN303-005",
+  "topic": "1. Introduction to Finance and Financial Management",
+  "question": "Under the traditional approach, the scope of finance was limited to:",
+  "options": {
+   "A": "Allocating funds among competing investment projects",
+   "B": "Raising funds at special events such as formation or merger",
+   "C": "Using funds efficiently in projects and working capital",
+   "D": "Managing the whole cycle of raising, using and returning funds"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The traditional approach saw finance only as procuring funds, often at special events such as formation, merger or reorganisation. The modern approach covers raising, using and returning funds to owners."
+ },
+ {
+  "id": "FIN303-006",
+  "topic": "1. Introduction to Finance and Financial Management",
+  "question": "In a large company, the officer who usually handles cash, banking, credit and raising funds is the:",
+  "options": {
+   "A": "Internal auditor",
+   "B": "Company secretary",
+   "C": "Controller",
+   "D": "Treasurer"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The treasurer looks after cash, banking, credit and fund raising. The controller looks after accounting, budgeting, reporting and internal control."
+ },
+ {
+  "id": "FIN303-007",
+  "topic": "1. Introduction to Finance and Financial Management",
+  "question": "Which of the following is a step in financial resources management?",
+  "options": {
+   "A": "Designing the firm's advertising campaign for the coming year",
+   "B": "Choosing the locations of the firm's new retail shops",
+   "C": "Allocating funds to working capital and the best-return projects",
+   "D": "Setting the selling prices of the firm's products in each market"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Financial resources management involves planning, obtaining, allocating and controlling funds. Allocating funds to working capital and the best projects is one of its steps; the others are marketing or operations decisions."
+ },
+ {
+  "id": "FIN303-008",
+  "topic": "1. Introduction to Finance and Financial Management",
+  "question": "Which of the following is a challenge of financial resources management in Nigerian firms?",
+  "options": {
+   "A": "Too many long-term lenders competing to fund small firms",
+   "B": "Exchange-rate movements that raise the naira cost of imported inputs",
+   "C": "Interest rates that never change from year to year",
+   "D": "Customers who always pay before goods are delivered"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Exchange-rate movements raise the naira cost of imports and foreign debt, which makes planning hard. In reality long-term finance is scarce for small firms, interest rates change, and late payment by customers is a common problem."
+ },
+ {
+  "id": "FIN303-009",
+  "topic": "1. Introduction to Finance and Financial Management",
+  "question": "The agency problem between shareholders and managers arises because:",
+  "options": {
+   "A": "Managers may pursue their own interests, not shareholders' wealth",
+   "B": "Shareholders always run the business day to day themselves",
+   "C": "Managers own all the shares of a large listed company",
+   "D": "Creditors appoint and pay the managers of the company"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Managers may pursue their own interests, such as perks, job security or empire building, instead of shareholders' wealth. Shareholders (principals) own the firm while managers (agents) run it."
+ },
+ {
+  "id": "FIN303-010",
+  "topic": "1. Introduction to Finance and Financial Management",
+  "question": "Which of the following helps to reduce the agency problem between managers and shareholders?",
+  "options": {
+   "A": "Guaranteeing managers' bonuses whatever happens",
+   "B": "Banning takeover bids for the company",
+   "C": "Linking managers' pay to the firm's performance",
+   "D": "Removing independent directors from the board"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Performance-linked pay, such as bonuses tied to results and share options, aligns managers' interests with those of shareholders. Monitoring by independent directors and the threat of takeover also help."
+ },
+ {
+  "id": "FIN303-011",
+  "topic": "1. Introduction to Finance and Financial Management",
+  "question": "Restrictive covenants in a loan agreement mainly protect:",
+  "options": {
+   "A": "Shareholders against dilution by new share issues",
+   "B": "Managers against dismissal by the board",
+   "C": "Customers against price increases",
+   "D": "Creditors against actions by shareholders that increase risk"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Covenants limit actions such as heavy extra borrowing or very risky investment, protecting lenders in the second agency relationship, between shareholders and creditors."
+ },
+ {
+  "id": "FIN303-012",
+  "topic": "2. The Financial Environment: Markets, Institutions and Global Linkages",
+  "question": "When a firm sells its new shares to savers with the help of a specialist firm that designs, prices and sells the issue, capital is transferred:",
+  "options": {
+   "A": "Through the secondary market for existing shares",
+   "B": "Through a financial intermediary that issues its own claims",
+   "C": "Through an investment bank (issuing house), as a form of direct finance",
+   "D": "By barter between the firm and the issuing house"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The issuing house helps design, price and sell the firm's own securities, which savers then hold. The saver ends up with the firm's securities, so this is direct finance. An intermediary would issue its own claims, such as deposits."
+ },
+ {
+  "id": "FIN303-013",
+  "topic": "2. The Financial Environment: Markets, Institutions and Global Linkages",
+  "question": "Which of the following is an example of indirect finance?",
+  "options": {
+   "A": "A bank lending depositors' money to a manufacturer",
+   "B": "A company selling its bonds directly to a pension fund",
+   "C": "An investor buying shares in an initial public offer",
+   "D": "A firm selling commercial paper directly to another firm"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In indirect finance an intermediary stands between saver and borrower: the depositor holds a claim on the bank, and the bank holds the loan to the manufacturer. The other options involve the saver holding the firm's own securities."
+ },
+ {
+  "id": "FIN303-014",
+  "topic": "2. The Financial Environment: Markets, Institutions and Global Linkages",
+  "question": "The market in which debt instruments with a maturity of one year or less are traded is the:",
+  "options": {
+   "A": "Mortgage market",
+   "B": "Primary equity market",
+   "C": "Capital market",
+   "D": "Money market"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The money market deals in short-term debt of one year or less, such as treasury bills, commercial paper and bankers' acceptances. The capital market deals in longer-term debt and shares."
+ },
+ {
+  "id": "FIN303-015",
+  "topic": "2. The Financial Environment: Markets, Institutions and Global Linkages",
+  "question": "Which statement about the secondary market is correct?",
+  "options": {
+   "A": "It is where companies sell new shares to raise fresh capital",
+   "B": "It deals only in treasury bills and other short-term instruments",
+   "C": "It is a market for physical goods such as grain and machinery",
+   "D": "It does not raise new money for the issuer but gives investors liquidity"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In the secondary market existing securities are traded between investors, so no new money reaches the issuer. Its value is the liquidity it gives investors, which makes them more willing to buy new issues in the primary market."
+ },
+ {
+  "id": "FIN303-016",
+  "topic": "2. The Financial Environment: Markets, Institutions and Global Linkages",
+  "question": "Trading in which dealers deal directly with each other through networks rather than on an organised exchange is known as:",
+  "options": {
+   "A": "The spot (cash) market",
+   "B": "The primary (new issues) market",
+   "C": "The over-the-counter (OTC) market",
+   "D": "The short-term money market"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The over-the-counter market is a dealer network outside an organised exchange. The primary market is about new issues, the spot market about immediate delivery and the money market about short-term debt."
+ },
+ {
+  "id": "FIN303-017",
+  "topic": "2. The Financial Environment: Markets, Institutions and Global Linkages",
+  "question": "Which regulator is the apex regulator of the Nigerian capital market?",
+  "options": {
+   "A": "Nigeria Deposit Insurance Corporation (NDIC)",
+   "B": "Securities and Exchange Commission (SEC)",
+   "C": "National Insurance Commission (NAICOM)",
+   "D": "National Pension Commission (PenCom)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The SEC is the apex regulator of the capital market. NAICOM regulates insurance, NDIC insures deposits and PenCom regulates pensions."
+ },
+ {
+  "id": "FIN303-018",
+  "topic": "2. The Financial Environment: Markets, Institutions and Global Linkages",
+  "question": "The body that manages the Federal Government's debt and issues FGN bonds is the:",
+  "options": {
+   "A": "Nigeria Deposit Insurance Corporation",
+   "B": "Nigerian Exchange Limited",
+   "C": "National Insurance Commission",
+   "D": "Debt Management Office"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Debt Management Office (DMO) manages Federal Government debt and issues FGN bonds. The others are an exchange and regulators of insurance and deposit insurance."
+ },
+ {
+  "id": "FIN303-019",
+  "topic": "2. The Financial Environment: Markets, Institutions and Global Linkages",
+  "question": "Taking short-term deposits and using them to make longer-term loans is the intermediary function called:",
+  "options": {
+   "A": "Maturity transformation",
+   "B": "Dematerialisation",
+   "C": "Price discovery",
+   "D": "Underwriting"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Maturity transformation means intermediaries take short-term deposits and give longer loans. It is one of the roles of intermediaries along with pooling savings, reducing costs and diversifying risk."
+ },
+ {
+  "id": "FIN303-020",
+  "topic": "2. The Financial Environment: Markets, Institutions and Global Linkages",
+  "question": "A Nigerian company issues a US dollar bond to investors outside the United States. This is best described as a:",
+  "options": {
+   "A": "Eurobond",
+   "B": "Bankers' acceptance",
+   "C": "Commercial paper",
+   "D": "Treasury bill"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A Eurobond is a bond issued in a currency other than that of the country where it is sold, such as a dollar bond sold outside the United States. The other options are short-term money market instruments."
+ },
+ {
+  "id": "FIN303-021",
+  "topic": "2. The Financial Environment: Markets, Institutions and Global Linkages",
+  "question": "Foreign investors buying Nigerian shares and treasury bills without taking control of any company is called:",
+  "options": {
+   "A": "Foreign portfolio investment",
+   "B": "A syndicated loan",
+   "C": "Official development aid",
+   "D": "Foreign direct investment"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Foreign portfolio investment means buying securities without control; it can leave quickly. Foreign direct investment involves setting up or controlling a business."
+ },
+ {
+  "id": "FIN303-022",
+  "topic": "2. The Financial Environment: Markets, Institutions and Global Linkages",
+  "question": "When interest rates rise sharply in major economies, the likely effect on Nigeria's financial market, other things equal, is that:",
+  "options": {
+   "A": "The naira automatically strengthens against the dollar",
+   "B": "Foreign direct investment is forced to double",
+   "C": "Nigerian share prices must rise to the same extent",
+   "D": "Foreign investors may move money out of Nigerian securities"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Higher rates abroad make foreign assets more attractive, so foreign portfolio investors may sell Nigerian securities unless local yields also rise. Outflows tend to weaken, not strengthen, the naira."
+ },
+ {
+  "id": "FIN303-023",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "The real risk-free rate is 3%, inflation premium 15%, default risk premium 2%, liquidity premium 1% and maturity risk premium 1.5%. The interest rate on the risky long-term bond is:",
+  "options": {
+   "A": "18.0%",
+   "B": "22.5%",
+   "C": "21.0%",
+   "D": "19.5%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "r = r* + IP + DRP + LP + MRP = 3 + 15 + 2 + 1 + 1.5 = 22.5%. The figure 18% is only the nominal risk-free rate (r* + IP)."
+ },
+ {
+  "id": "FIN303-024",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "With a real risk-free rate of 3% and an inflation premium of 15%, the nominal risk-free rate (roughly the treasury bill rate) is:",
+  "options": {
+   "A": "45%",
+   "B": "12%",
+   "C": "3%",
+   "D": "18%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The nominal risk-free rate = r* + IP = 3% + 15% = 18%. Default, liquidity and maturity premiums are not added for a short-term government security."
+ },
+ {
+  "id": "FIN303-025",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "Using the exact Fisher relation, a real rate of 3% and expected inflation of 15% give a nominal rate of:",
+  "options": {
+   "A": "12.00%",
+   "B": "11.65%",
+   "C": "18.00%",
+   "D": "18.45%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "(1 + nominal) = (1 + real)(1 + inflation) = 1.03 × 1.15 = 1.1845, so the nominal rate is 18.45%. The approximation (3% + 15%) gives 18%."
+ },
+ {
+  "id": "FIN303-026",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "A deposit pays a nominal rate of 20% when inflation is 15%. The exact real rate of interest is about:",
+  "options": {
+   "A": "4.35%",
+   "B": "1.33%",
+   "C": "5.00%",
+   "D": "35.00%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Real rate = 1.20 ÷ 1.15 − 1 = 4.35%. The approximation 20% − 15% = 5% slightly overstates it."
+ },
+ {
+  "id": "FIN303-027",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "A 'call' feature on a bond allows the:",
+  "options": {
+   "A": "Borrower to redeem the bond early at a set price",
+   "B": "Holder to convert the bond into ordinary shares",
+   "C": "Trustee to sell the issuer's assets at once",
+   "D": "Lender to demand early repayment at any time"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A call lets the borrower redeem the security before maturity at a specified price. Because this favours the borrower, lenders usually demand a higher yield on callable bonds."
+ },
+ {
+  "id": "FIN303-028",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "According to the classical theory, the rate of interest is determined by:",
+  "options": {
+   "A": "The term structure of interest rates",
+   "B": "The demand for money and the money supply alone",
+   "C": "The demand for and supply of capital (investment and saving)",
+   "D": "The central bank's discount rate only"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In the classical theory investment (demand for capital, based on its productivity) and saving (supply, based on thrift) set the interest rate. Keynes's liquidity preference theory uses money demand and supply instead."
+ },
+ {
+  "id": "FIN303-029",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "The loanable funds theory improves on the classical theory mainly by including:",
+  "options": {
+   "A": "The assumption that income is fixed and money is a veil",
+   "B": "Bank credit, hoarding and dishoarding in the demand and supply of funds",
+   "C": "The productivity of capital in the demand for funds",
+   "D": "Saving as the only source of the supply of funds"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The loanable funds theory adds net new bank credit and dishoarding to the supply of funds, and hoarding to the demand, so it gives money an active role. The classical theory relies only on saving and investment."
+ },
+ {
+  "id": "FIN303-030",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "According to Keynes's liquidity preference theory, interest is the reward for:",
+  "options": {
+   "A": "Taking on the risk of default",
+   "B": "Parting with liquidity for a period",
+   "C": "Abstaining from present consumption",
+   "D": "The productivity of physical capital"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Keynes saw interest as a monetary phenomenon: the reward for parting with liquidity. Abstinence and productivity are the bases of earlier theories."
+ },
+ {
+  "id": "FIN303-031",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "A perpetual security pays ₦10,000 a year. If market interest rates on similar securities rise to 15%, its price becomes about:",
+  "options": {
+   "A": "₦150,000",
+   "B": "₦66,667",
+   "C": "₦115,000",
+   "D": "₦100,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Price of a perpetuity = annual payment ÷ market rate = 10,000 ÷ 0.15 = ₦66,667. When rates rise, the price of a fixed-income security falls."
+ },
+ {
+  "id": "FIN303-032",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "Under the expectations theory, if the one-year rates expected in years 1, 2 and 3 are 2%, 3% and 4%, the current three-year rate is about:",
+  "options": {
+   "A": "3%",
+   "B": "2%",
+   "C": "4%",
+   "D": "9%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "About 3%: the expectations theory makes the long-term rate the average of expected short-term rates, approximately (2 + 3 + 4) ÷ 3 = 3%. The arithmetic average is the usual approximation; the exact (geometric) rate is 2.997%."
+ },
+ {
+  "id": "FIN303-033",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "Which theory of the term structure holds that securities of different maturities are NOT substitutes, so each maturity's yield is set by its own demand and supply?",
+  "options": {
+   "A": "Expectations theory",
+   "B": "Segmented markets theory",
+   "C": "Liquidity premium theory",
+   "D": "Preferred habitat theory"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The segmented markets theory treats each maturity as a separate market. The expectations theory assumes perfect substitutes, and the preferred habitat theory allows switching for a term premium."
+ },
+ {
+  "id": "FIN303-034",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "The liquidity premium theory explains why the yield curve usually slopes upward because:",
+  "options": {
+   "A": "Short-term rates are always expected to fall",
+   "B": "Lenders demand a premium for lending long-term",
+   "C": "Long-term bonds have no price risk",
+   "D": "Borrowers prefer to borrow short-term"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Lenders prefer short-term securities, so they must be paid a liquidity premium to hold long-term ones. Long rates therefore equal expected short rates plus a premium, giving a usually upward-sloping curve."
+ },
+ {
+  "id": "FIN303-035",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "The balance sheet identity states that:",
+  "options": {
+   "A": "Assets = revenue − expenses",
+   "B": "Equity = assets + liabilities",
+   "C": "Liabilities = assets + equity",
+   "D": "Assets = liabilities + equity"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The statement of financial position always balances: what the firm owns (assets) equals what it owes (liabilities) plus the owners' equity."
+ },
+ {
+  "id": "FIN303-036",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "Sales ₦50m, cost of sales ₦30m, operating expenses (excluding depreciation) ₦8m, depreciation ₦4m, interest ₦2m, tax 30%. Profit after tax is:",
+  "options": {
+   "A": "₦6.0m",
+   "B": "₦5.6m",
+   "C": "₦4.2m",
+   "D": "₦8.4m"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "EBITDA = 50 − 30 − 8 = 12; EBIT = 12 − 4 = 8; PBT = 8 − 2 = 6; tax = 1.8; PAT = ₦4.2m. ₦5.6m is EBIT × 0.7, which ignores interest."
+ },
+ {
+  "id": "FIN303-037",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "For the same firm (PAT ₦4.2m, depreciation ₦4m), net cash flow measured as profit after tax plus depreciation is:",
+  "options": {
+   "A": "₦4.2m",
+   "B": "₦0.2m",
+   "C": "₦9.6m",
+   "D": "₦8.2m"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Net cash flow = PAT + depreciation = 4.2 + 4.0 = ₦8.2m. Depreciation is added back because it is a non-cash expense. ₦9.6m is operating cash flow, EBIT(1 − t) + depreciation."
+ },
+ {
+  "id": "FIN303-038",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "EBIT ₦8m, tax 30%, depreciation ₦4m, capital expenditure ₦5m and increase in net working capital ₦1m. Free cash flow is:",
+  "options": {
+   "A": "₦4.6m",
+   "B": "₦3.6m",
+   "C": "₦8.6m",
+   "D": "₦9.6m"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "OCF = EBIT(1 − t) + depreciation = 5.6 + 4 = 9.6; FCF = 9.6 − 5 − 1 = ₦3.6m. FCF is the cash available to all investors after the firm's investment needs."
+ },
+ {
+  "id": "FIN303-039",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "Under the indirect method of the statement of cash flows, an increase in trade receivables during the year is:",
+  "options": {
+   "A": "Added to profit, because receivables are assets",
+   "B": "Ignored, because it is a non-cash item",
+   "C": "Deducted from profit, because cash is tied up in customers",
+   "D": "Shown under financing activities"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A rise in a current asset such as receivables means sales not yet collected, so it reduces operating cash flow and is deducted. A rise in payables is added."
+ },
+ {
+  "id": "FIN303-040",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "Repaying a long-term bank loan appears in the statement of cash flows under:",
+  "options": {
+   "A": "Investing activities",
+   "B": "Operating activities",
+   "C": "Financing activities",
+   "D": "Changes in working capital"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Borrowing and repaying loans, issuing shares and paying dividends are financing activities. Buying and selling non-current assets are investing activities."
+ },
+ {
+  "id": "FIN303-041",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "An asset costs ₦10,000,000, has a residual value of ₦1,000,000 and a life of 5 years. Annual straight-line depreciation is:",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦900,000",
+   "C": "₦1,800,000",
+   "D": "₦2,200,000"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Straight-line charge = (cost − residual) ÷ life = (10,000,000 − 1,000,000) ÷ 5 = ₦1,800,000. ₦2,000,000 ignores the residual value."
+ },
+ {
+  "id": "FIN303-042",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "The same ₦10,000,000 asset is depreciated at 20% a year on the reducing balance. Its net book value after two years is:",
+  "options": {
+   "A": "₦6,400,000",
+   "B": "₦6,000,000",
+   "C": "₦8,000,000",
+   "D": "₦7,200,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Year 1 charge = 2,000,000 (NBV 8,000,000); year 2 charge = 20% × 8,000,000 = 1,600,000; NBV = ₦6,400,000. ₦6,000,000 would result from charging 2,000,000 in both years."
+ },
+ {
+  "id": "FIN303-043",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "With tax-allowable depreciation of ₦4,000,000 and a tax rate of 30%, the depreciation tax shield is:",
+  "options": {
+   "A": "₦2,800,000",
+   "B": "₦4,000,000",
+   "C": "₦400,000",
+   "D": "₦1,200,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Tax shield = depreciation × tax rate = 4,000,000 × 0.30 = ₦1,200,000. It is the tax saved because the charge reduces taxable profit."
+ },
+ {
+  "id": "FIN303-044",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "Which payment is deducted before tax in arriving at a company's taxable profit?",
+  "options": {
+   "A": "Interest on loans",
+   "B": "Repayment of loan principal",
+   "C": "Preference dividends",
+   "D": "Ordinary dividends"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Interest is tax-deductible, which is why debt is cheaper after tax. Dividends are paid out of profit after tax, and repaying principal is not an expense."
+ },
+ {
+  "id": "FIN303-045",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "Under the Nigeria Tax Act 2025, the companies income tax rate for a large company is:",
+  "options": {
+   "A": "20%",
+   "B": "0%",
+   "C": "25%",
+   "D": "30%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Large companies pay companies income tax at 30%. Small companies (gross turnover of ₦100 million or less and fixed assets of not more than ₦250 million) pay 0%."
+ },
+ {
+  "id": "FIN303-046",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "For Nigerian tax purposes, the depreciation charged in a company's accounts is:",
+  "options": {
+   "A": "Treated as a dividend to shareholders",
+   "B": "Replaced by capital allowances on qualifying assets",
+   "C": "Added to taxable profit and taxed twice",
+   "D": "Deducted in full as an allowable expense"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Book depreciation is not the deduction used for tax. The tax law grants capital allowances on qualifying assets instead."
+ },
+ {
+  "id": "FIN303-047",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "In a sources and uses of funds statement, an increase in inventory is classified as a:",
+  "options": {
+   "A": "Financing inflow",
+   "B": "Non-cash adjustment",
+   "C": "Source of funds",
+   "D": "Use of funds"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An increase in an asset means funds were spent to acquire it, so it is a use. A decrease in an asset releases funds and is a source."
+ },
+ {
+  "id": "FIN303-048",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "Which of the following balance-sheet changes is a SOURCE of funds?",
+  "options": {
+   "A": "A decrease in the bank overdraft",
+   "B": "An increase in non-current assets",
+   "C": "An increase in trade payables",
+   "D": "An increase in trade receivables"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An increase in a liability means the firm has obtained more credit, so it is a source. Rises in assets and falls in liabilities (such as repaying the overdraft) are uses."
+ },
+ {
+  "id": "FIN303-049",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "A firm's cash balance falls from ₦2,000,000 to ₦1,500,000. In the sources and uses statement this ₦500,000 change is a:",
+  "options": {
+   "A": "Financing outflow",
+   "B": "Source of funds",
+   "C": "Use of funds",
+   "D": "Neither a source nor a use"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cash is treated like any other asset. A fall in cash means the firm used its cash balance to pay for something, so the decrease is a source."
+ },
+ {
+  "id": "FIN303-050",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "Many students wrongly call an increase in receivables a source. It is in fact a use because:",
+  "options": {
+   "A": "Money is tied up in amounts customers have not yet paid",
+   "B": "It reduces the shareholders' equity in the firm",
+   "C": "Receivables are a liability, not an asset, of the firm",
+   "D": "It is always financed by an issue of new shares"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "More receivables means more money waiting to be collected from customers, so funds are tied up. That makes it a use, like any other increase in an asset."
+ },
+ {
+  "id": "FIN303-051",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "(₦'000) Cash fell 500; receivables rose 1,500; inventory rose 1,000; net non-current assets rose 4,000; payables rose 1,000; overdraft fell 1,000; long-term loan rose 2,000; share capital rose 1,000; retained earnings rose 3,000. Total sources are:",
+  "options": {
+   "A": "₦7,500,000",
+   "B": "₦15,000,000",
+   "C": "₦6,500,000",
+   "D": "₦8,500,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Sources = cash 500 + payables 1,000 + loan 2,000 + shares 1,000 + retained earnings 3,000 = 7,500 thousand. Uses = 1,500 + 1,000 + 4,000 + 1,000 = 7,500 thousand, so the statement balances."
+ },
+ {
+  "id": "FIN303-052",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "In a correctly prepared sources and uses of funds statement:",
+  "options": {
+   "A": "Sources equal the change in cash only",
+   "B": "Total sources always equal total uses",
+   "C": "Total sources always exceed total uses",
+   "D": "Total uses always exceed total sources"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Because the balance sheet always balances, every increase on one side is matched, so total sources equal total uses. This is the check on your working."
+ },
+ {
+  "id": "FIN303-053",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "Net non-current assets rose by ₦4,000,000 and depreciation for the year was ₦2,000,000. Gross capital expenditure was:",
+  "options": {
+   "A": "₦8,000,000",
+   "B": "₦4,000,000",
+   "C": "₦2,000,000",
+   "D": "₦6,000,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Gross capital expenditure = increase in net non-current assets + depreciation = 4,000,000 + 2,000,000 = ₦6,000,000. Depreciation reduced the net figure, so it must be added back."
+ },
+ {
+  "id": "FIN303-054",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "A firm's profit after tax is ₦4,500,000, depreciation ₦2,000,000 and dividends paid ₦1,500,000. Funds from operations are:",
+  "options": {
+   "A": "₦6,500,000",
+   "B": "₦5,000,000",
+   "C": "₦8,000,000",
+   "D": "₦3,000,000"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Funds from operations = profit after tax + depreciation = 4,500,000 + 2,000,000 = ₦6,500,000. Dividends are shown separately as a use."
+ },
+ {
+  "id": "FIN303-055",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "In the refined sources and uses statement, the increase in retained earnings is replaced by:",
+  "options": {
+   "A": "Depreciation as a use and capital expenditure as a source",
+   "B": "Share capital as a use and long-term loans as a source",
+   "C": "Profit after tax as a source and dividends paid as a use",
+   "D": "Sales revenue as a source and cost of sales as a use"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Retained earnings rise by profit after tax minus dividends, so the refined statement shows the profit as a source and the dividends as a use, giving more detail than the net change."
+ },
+ {
+  "id": "FIN303-056",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "Which pattern in a sources and uses statement is a WARNING sign to a lender?",
+  "options": {
+   "A": "New machinery financed by retained profit and a long-term loan",
+   "B": "New machinery financed mainly by a growing bank overdraft",
+   "C": "A small fall in inventory with steady sales",
+   "D": "Repayment of an overdraft out of funds from operations"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "New machinery financed mainly by a growing overdraft is a warning sign: short-term money is tied up in long-term assets, which threatens liquidity. Long-term assets should be financed with long-term funds."
+ },
+ {
+  "id": "FIN303-057",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "How does the statement of cash flows differ from the sources and uses of funds statement?",
+  "options": {
+   "A": "It shows the firm's profitability for the year instead of its cash",
+   "B": "It is prepared only from the income statement and ignores the balance sheet",
+   "C": "It explains changes in every balance-sheet item using net balance-sheet movements",
+   "D": "It explains only the change in cash, grouped into operating, investing and financing activities"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The statement of cash flows explains the change in cash in three groups and is the statement published under accounting standards. The sources and uses statement explains changes across the whole balance sheet and remains an analysis tool."
+ },
+ {
+  "id": "FIN303-058",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Current assets are ₦12,000,000 (including inventory of ₦6,000,000) and current liabilities ₦6,000,000. The quick (acid-test) ratio is:",
+  "options": {
+   "A": "3.0 times",
+   "B": "0.5 times",
+   "C": "2.0 times",
+   "D": "1.0 times"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Quick ratio = (current assets − inventory) ÷ current liabilities = (12,000,000 − 6,000,000) ÷ 6,000,000 = 1.0. The current ratio, which keeps inventory, would be 2.0."
+ },
+ {
+  "id": "FIN303-059",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Inventory is removed when calculating the quick ratio because it is:",
+  "options": {
+   "A": "Always valued at market price",
+   "B": "Not owned by the company",
+   "C": "The least liquid of the current assets",
+   "D": "A non-current asset"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Stock must first be sold and then collected before it becomes cash, so it is the least liquid current asset. The quick ratio tests liquidity without relying on it."
+ },
+ {
+  "id": "FIN303-060",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Cost of sales is ₦24,000,000 and inventory ₦6,000,000. Using a 365-day year, the number of days' inventory held is:",
+  "options": {
+   "A": "91.25 days",
+   "B": "60.00 days",
+   "C": "73.00 days",
+   "D": "4 days"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Inventory turnover = 24,000,000 ÷ 6,000,000 = 4 times; days = 365 ÷ 4 = 91.25 days. The figure 4 is the turnover, not the number of days."
+ },
+ {
+  "id": "FIN303-061",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Receivables are ₦5,000,000 and annual sales ₦40,000,000. Days sales outstanding (365-day year) is about:",
+  "options": {
+   "A": "91.3 days",
+   "B": "36.5 days",
+   "C": "8.0 days",
+   "D": "45.6 days"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "DSO = receivables ÷ sales × 365 = 5,000,000 ÷ 40,000,000 × 365 = 45.6 days. It shows how long customers take to pay on average."
+ },
+ {
+  "id": "FIN303-062",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "EBIT is ₦8,000,000 and interest is ₦1,000,000. Times interest earned is:",
+  "options": {
+   "A": "8 times",
+   "B": "0.125 times",
+   "C": "7 times",
+   "D": "9 times"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Times interest earned = EBIT ÷ interest = 8,000,000 ÷ 1,000,000 = 8 times. Profit could fall a long way before interest became unpayable."
+ },
+ {
+  "id": "FIN303-063",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Current liabilities ₦6,000,000, long-term debt ₦10,000,000 and total assets ₦40,000,000. The debt ratio is:",
+  "options": {
+   "A": "25%",
+   "B": "60%",
+   "C": "15%",
+   "D": "40%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Debt ratio = total debt ÷ total assets = (6,000,000 + 10,000,000) ÷ 40,000,000 = 40%. Using long-term debt alone (25%) leaves out current liabilities."
+ },
+ {
+  "id": "FIN303-064",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Profit after tax is ₦4,900,000 and shareholders' equity is ₦24,000,000. Return on equity is about:",
+  "options": {
+   "A": "49.0%",
+   "B": "20.4%",
+   "C": "4.9%",
+   "D": "12.3%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ROE = PAT ÷ equity = 4,900,000 ÷ 24,000,000 = 20.4%. 12.3% is ROA (PAT ÷ total assets of ₦40,000,000)."
+ },
+ {
+  "id": "FIN303-065",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Profit after tax is ₦4,900,000, there are 9,800,000 ordinary shares and the share price is ₦6. The P/E ratio is:",
+  "options": {
+   "A": "0.5 times",
+   "B": "6 times",
+   "C": "12 times",
+   "D": "3 times"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "EPS = 4,900,000 ÷ 9,800,000 = ₦0.50; P/E = price ÷ EPS = 6 ÷ 0.50 = 12 times."
+ },
+ {
+  "id": "FIN303-066",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Dividend per share is ₦0.20 and the share price is ₦6.00. The dividend yield is about:",
+  "options": {
+   "A": "3.33%",
+   "B": "12.0%",
+   "C": "20.0%",
+   "D": "40.0%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Dividend yield = DPS ÷ share price = 0.20 ÷ 6.00 = 3.33%. 40% is the payout ratio (DPS ÷ EPS of ₦0.50)."
+ },
+ {
+  "id": "FIN303-067",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "According to the Du Pont equation, return on equity equals:",
+  "options": {
+   "A": "Net profit margin + asset turnover + equity multiplier",
+   "B": "Net profit margin × total asset turnover × equity multiplier",
+   "C": "Gross profit margin × current ratio × debt ratio",
+   "D": "Return on assets × interest cover × payout ratio"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ROE = (PAT/sales) × (sales/total assets) × (total assets/equity). For example, 12.25% × 1.0 × 1.667 = 20.4%, the same as PAT ÷ equity."
+ },
+ {
+  "id": "FIN303-068",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Which of the following is a limitation of ratio analysis?",
+  "options": {
+   "A": "Ratios allow firms of very different sizes to be compared",
+   "B": "Ratios can be compared with published industry averages",
+   "C": "Different accounting policies make comparison between firms hard",
+   "D": "Ratios can be tracked over several years to show trends"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Differences in depreciation, inventory valuation and other policies distort comparison; historical data, inflation and window dressing are other limitations. The remaining options are uses of ratio analysis, not limitations."
+ },
+ {
+  "id": "FIN303-069",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "The usual starting point of the financial planning process is the:",
+  "options": {
+   "A": "Cash budget",
+   "B": "Sales forecast",
+   "C": "Audit report",
+   "D": "Dividend decision"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Most assets, costs and financing needs depend on sales, so the sales forecast comes first. The cash budget and pro forma statements are built from it."
+ },
+ {
+  "id": "FIN303-070",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "Which of the following is an objective of financial planning?",
+  "options": {
+   "A": "Ensuring that enough funds are available at the right time",
+   "B": "Guaranteeing that the firm never needs to borrow",
+   "C": "Replacing the need for budgets and control",
+   "D": "Fixing the firm's share price on the exchange"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Financial planning aims to make funds available when needed, avoid idle funds and shortages, set targets for control and help raise finance. It does not remove the need to borrow or fix share prices."
+ },
+ {
+  "id": "FIN303-071",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "Under the percentage-of-sales method, which item is a spontaneous liability that rises automatically with sales?",
+  "options": {
+   "A": "Debentures issued last year",
+   "B": "Ordinary share capital",
+   "C": "Long-term bank loan",
+   "D": "Trade payables (accounts payable)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Payables and accruals rise automatically as sales and purchases grow, so they are spontaneous liabilities. Long-term debt and share capital change only when management decides."
+ },
+ {
+  "id": "FIN303-072",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "When a firm is operating at full capacity, which assets are assumed to rise in proportion to sales under the percentage-of-sales method?",
+  "options": {
+   "A": "Cash only",
+   "B": "No assets change with sales",
+   "C": "Current assets and fixed assets",
+   "D": "Fixed assets only"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "At full capacity the firm needs more of both current assets (cash, receivables, inventory) and fixed assets to support higher sales. With excess capacity, fixed assets need not rise."
+ },
+ {
+  "id": "FIN303-073",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "Sales rise from ₦100m to ₦120m. Assets that vary with sales are ₦60m, spontaneous liabilities ₦10m, profit margin 5% and retention ratio 40%. Additional funds needed are:",
+  "options": {
+   "A": "₦9.4m",
+   "B": "₦12.0m",
+   "C": "₦10.0m",
+   "D": "₦7.6m"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "AFN = (A/S₀)ΔS − (L/S₀)ΔS − M × S₁ × b = 0.6 × 20 − 0.1 × 20 − 0.05 × 120 × 0.4 = 12 − 2 − 2.4 = ₦7.6m."
+ },
+ {
+  "id": "FIN303-074",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "In the AFN example (next year's sales ₦120m, margin 5%, retention ratio 40%), the increase in retained earnings is:",
+  "options": {
+   "A": "₦3.6m",
+   "B": "₦1.0m",
+   "C": "₦6.0m",
+   "D": "₦2.4m"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Increase in retained earnings = M × S₁ × b = 0.05 × 120 × 0.4 = ₦2.4m. ₦6.0m is total profit before deducting dividends."
+ },
+ {
+  "id": "FIN303-075",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "Other things equal, which change would REDUCE a firm's additional funds needed?",
+  "options": {
+   "A": "A lower dividend payout ratio",
+   "B": "A lower profit margin",
+   "C": "Faster growth in sales",
+   "D": "A higher ratio of assets to sales"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A lower payout means a higher retention ratio, so more profit stays in the firm and less outside money is needed. Faster growth, higher capital intensity and lower margins all raise the AFN."
+ },
+ {
+  "id": "FIN303-076",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "A budget that adjusts its allowed costs to the actual level of activity achieved is a:",
+  "options": {
+   "A": "Fixed budget",
+   "B": "Master budget",
+   "C": "Capital expenditure budget",
+   "D": "Flexible budget"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A flexible budget adjusts to actual activity. A fixed budget is set for one level; the master budget combines all budgets; the capital expenditure budget plans purchases of non-current assets."
+ },
+ {
+  "id": "FIN303-077",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "The budget that pulls all functional budgets together into a budgeted income statement and balance sheet is the:",
+  "options": {
+   "A": "Cash budget",
+   "B": "Master budget",
+   "C": "Sales budget",
+   "D": "Production budget"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The master budget combines the sales, production, cash, capital expenditure and other budgets into budgeted financial statements."
+ },
+ {
+  "id": "FIN303-078",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "Asking 'how does our forecast change if sales grow by 10% instead of 20%?' is an example of:",
+  "options": {
+   "A": "Trend analysis of past ratios",
+   "B": "Capital rationing",
+   "C": "Ratio window dressing",
+   "D": "Sensitivity (what-if) analysis"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Sensitivity or what-if analysis changes one assumption at a time to see its effect on the plan and shows which assumptions matter most. Spreadsheets such as Excel make it easy."
+ },
+ {
+  "id": "FIN303-079",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "Projected income statements and balance sheets prepared for a future period are called:",
+  "options": {
+   "A": "Pro forma statements",
+   "B": "Consolidated statements",
+   "C": "Audited statements",
+   "D": "Common-size statements"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Pro forma statements are projected statements built from forecasting assumptions. If projected assets exceed projected liabilities and equity, the gap is the additional funds needed."
+ },
+ {
+  "id": "FIN303-080",
+  "topic": "8. The Time Value of Money",
+  "question": "₦100,000 is invested for 3 years at 10% a year compound interest. Its future value is:",
+  "options": {
+   "A": "₦75,131",
+   "B": "₦133,100",
+   "C": "₦130,000",
+   "D": "₦110,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "FV = PV(1 + r)ⁿ = 100,000 × 1.1³ = ₦133,100. ₦130,000 is the simple-interest answer, which ignores interest on interest."
+ },
+ {
+  "id": "FIN303-081",
+  "topic": "8. The Time Value of Money",
+  "question": "The present value of ₦1,000,000 receivable in 3 years, at a discount rate of 10%, is:",
+  "options": {
+   "A": "₦1,331,000.00",
+   "B": "₦700,000.00",
+   "C": "₦769,230.77",
+   "D": "₦751,314.80"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PV = FV ÷ (1 + r)ⁿ = 1,000,000 ÷ 1.331 = ₦751,314.80. ₦1,331,000 is the future value of ₦1,000,000, not the present value."
+ },
+ {
+  "id": "FIN303-082",
+  "topic": "8. The Time Value of Money",
+  "question": "A loan is quoted at 12% a year compounded quarterly. Its effective annual rate is about:",
+  "options": {
+   "A": "13.00%",
+   "B": "12.00%",
+   "C": "3.00%",
+   "D": "12.55%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "EAR = (1 + r/m)^m − 1 = 1.03⁴ − 1 = 12.55%. More frequent compounding makes the effective rate higher than the quoted 12%."
+ },
+ {
+  "id": "FIN303-083",
+  "topic": "8. The Time Value of Money",
+  "question": "₦20,000 is saved at the end of each year for 4 years at 10%. The amount at the end of year 4 is:",
+  "options": {
+   "A": "₦92,820",
+   "B": "₦63,397",
+   "C": "₦80,000",
+   "D": "₦102,102"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "FVA = PMT × [(1 + r)ⁿ − 1] ÷ r = 20,000 × 4.641 = ₦92,820. ₦80,000 ignores interest; ₦102,102 is the annuity-due figure."
+ },
+ {
+  "id": "FIN303-084",
+  "topic": "8. The Time Value of Money",
+  "question": "The present value of ₦50,000 received at the end of each year for 3 years at 10% is:",
+  "options": {
+   "A": "₦165,500.00",
+   "B": "₦124,342.60",
+   "C": "₦136,776.86",
+   "D": "₦150,000.00"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PVA = PMT × PVIFA = 50,000 × 2.48685 = ₦124,342.60. ₦136,776.86 would apply if the payments were at the start of each year (annuity due)."
+ },
+ {
+  "id": "FIN303-085",
+  "topic": "8. The Time Value of Money",
+  "question": "If the ₦50,000 payments (3 years, 10%) were received at the BEGINNING of each year, their present value would be:",
+  "options": {
+   "A": "₦150,000.00",
+   "B": "₦136,776.86",
+   "C": "₦124,342.60",
+   "D": "₦113,038.73"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An annuity due = ordinary annuity × (1 + r) = 124,342.60 × 1.1 = ₦136,776.86. It is worth more because each payment arrives a year earlier."
+ },
+ {
+  "id": "FIN303-086",
+  "topic": "8. The Time Value of Money",
+  "question": "The present value of ₦10,000 a year forever, at a discount rate of 8%, is:",
+  "options": {
+   "A": "₦80,000",
+   "B": "₦800",
+   "C": "₦125,000",
+   "D": "₦108,000"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PV of a perpetuity = payment ÷ rate = 10,000 ÷ 0.08 = ₦125,000."
+ },
+ {
+  "id": "FIN303-087",
+  "topic": "8. The Time Value of Money",
+  "question": "₦1,000,000 is borrowed at 10% and repaid in three equal end-of-year instalments. Each instalment is about:",
+  "options": {
+   "A": "₦366,666.67",
+   "B": "₦433,333.33",
+   "C": "₦333,333.33",
+   "D": "₦402,114.80"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Instalment = loan ÷ PVIFA(10%, 3) = 1,000,000 ÷ 2.48685 = ₦402,114.80. ₦333,333.33 ignores interest altogether."
+ },
+ {
+  "id": "FIN303-088",
+  "topic": "8. The Time Value of Money",
+  "question": "In the first year of the ₦1,000,000, 10%, three-year loan (instalment ₦402,114.80), the principal repaid is:",
+  "options": {
+   "A": "₦302,114.80",
+   "B": "₦333,333.33",
+   "C": "₦402,114.80",
+   "D": "₦100,000.00"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Interest for year 1 = 10% × 1,000,000 = 100,000; principal repaid = 402,114.80 − 100,000 = ₦302,114.80. Over later years interest falls and the principal part rises."
+ },
+ {
+  "id": "FIN303-089",
+  "topic": "8. The Time Value of Money",
+  "question": "Using the rule of 72, money invested at 9% a year will double in about:",
+  "options": {
+   "A": "12 years",
+   "B": "8 years",
+   "C": "9 years",
+   "D": "6 years"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Years to double ≈ 72 ÷ interest rate = 72 ÷ 9 = 8 years."
+ },
+ {
+  "id": "FIN303-090",
+  "topic": "8. The Time Value of Money",
+  "question": "In Microsoft Excel, which function returns the equal instalment on a loan?",
+  "options": {
+   "A": "=RATE(nper, pmt, pv)",
+   "B": "=NPER(rate, pmt, pv)",
+   "C": "=PMT(rate, nper, pv)",
+   "D": "=FV(rate, nper, pmt, pv)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PMT gives the periodic payment, for example =PMT(10%, 3, −1000000) returns 402,114.80. NPER gives the number of periods, RATE the interest rate and FV the future value."
+ },
+ {
+  "id": "FIN303-091",
+  "topic": "8. The Time Value of Money",
+  "question": "In Excel's financial functions, money paid out (such as a deposit or loan repayment) is entered as:",
+  "options": {
+   "A": "A positive number",
+   "B": "A negative number",
+   "C": "A percentage",
+   "D": "Text in quotation marks"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Excel's sign convention treats outflows as negative and inflows as positive. That is why PMT returns a negative instalment if the loan amount is entered as positive."
+ },
+ {
+  "id": "FIN303-092",
+  "topic": "9. Risk and Rates of Return",
+  "question": "A share bought at ₦100 pays a dividend of ₦5 and is sold a year later at ₦110. The holding period return is:",
+  "options": {
+   "A": "115%",
+   "B": "5%",
+   "C": "15%",
+   "D": "10%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "HPR = (dividend + ending price − beginning price) ÷ beginning price = (5 + 110 − 100) ÷ 100 = 15%: a 5% dividend yield plus a 10% capital gain."
+ },
+ {
+  "id": "FIN303-093",
+  "topic": "9. Risk and Rates of Return",
+  "question": "Returns of 30%, 15% and −10% have probabilities of 0.3, 0.5 and 0.2. The expected return is:",
+  "options": {
+   "A": "11.7%",
+   "B": "18.5%",
+   "C": "14.5%",
+   "D": "35.0%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Expected return = 0.3 × 30 + 0.5 × 15 + 0.2 × (−10) = 9 + 7.5 − 2 = 14.5%. A simple average of the three returns (11.7%) ignores the probabilities."
+ },
+ {
+  "id": "FIN303-094",
+  "topic": "9. Risk and Rates of Return",
+  "question": "For the same share (expected return 14.5%), the variance of returns is 192.25. The standard deviation is about:",
+  "options": {
+   "A": "1.33%",
+   "B": "96.13%",
+   "C": "192.25%",
+   "D": "13.87%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Standard deviation = √variance = √192.25 = 13.87%. It measures the total (stand-alone) risk of the share."
+ },
+ {
+  "id": "FIN303-095",
+  "topic": "9. Risk and Rates of Return",
+  "question": "With a standard deviation of 13.87% and an expected return of 14.5%, the coefficient of variation is about:",
+  "options": {
+   "A": "0.96",
+   "B": "1.05",
+   "C": "0.28",
+   "D": "201.1"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "CV = σ ÷ expected return = 13.87 ÷ 14.5 = 0.96. It measures risk per unit of return; 1.05 is the ratio turned upside down."
+ },
+ {
+  "id": "FIN303-096",
+  "topic": "9. Risk and Rates of Return",
+  "question": "The coefficient of variation is most useful for comparing investments that have:",
+  "options": {
+   "A": "Exactly the same expected return and risk",
+   "B": "Different expected returns",
+   "C": "The same beta",
+   "D": "No risk at all"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "When expected returns differ, comparing standard deviations alone can mislead, so CV (risk per unit of return) is used. A lower CV is better."
+ },
+ {
+  "id": "FIN303-097",
+  "topic": "9. Risk and Rates of Return",
+  "question": "A portfolio has 60% in share A (expected return 14%) and 40% in share B (expected return 10%). The portfolio's expected return is:",
+  "options": {
+   "A": "12.4%",
+   "B": "11.6%",
+   "C": "24.0%",
+   "D": "12.0%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Portfolio return = weighted average = 0.6 × 14 + 0.4 × 10 = 12.4%. 12% is the simple average, which ignores the weights."
+ },
+ {
+  "id": "FIN303-098",
+  "topic": "9. Risk and Rates of Return",
+  "question": "Which type of risk can be eliminated by holding a well-diversified portfolio?",
+  "options": {
+   "A": "Risk from a nationwide recession",
+   "B": "Systematic (market) risk",
+   "C": "Risk from changes in interest rates across the economy",
+   "D": "Unsystematic (firm-specific) risk"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Firm-specific events such as a strike or a lawsuit affect one company and cancel out across many shares. Economy-wide factors such as recessions and interest rate changes are systematic and cannot be diversified away."
+ },
+ {
+  "id": "FIN303-099",
+  "topic": "9. Risk and Rates of Return",
+  "question": "Diversification gives NO reduction in risk when the returns on two assets are:",
+  "options": {
+   "A": "Weakly positively correlated",
+   "B": "Perfectly negatively correlated (−1)",
+   "C": "Perfectly positively correlated (+1)",
+   "D": "Uncorrelated (0)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With correlation of +1 the assets move exactly together, so combining them does not reduce risk. Any correlation below +1 gives some reduction, and −1 can in theory remove it."
+ },
+ {
+  "id": "FIN303-100",
+  "topic": "9. Risk and Rates of Return",
+  "question": "The risk-free rate is 10%, the expected market return 16% and a share's beta 1.2. Using CAPM, its required return is:",
+  "options": {
+   "A": "17.2%",
+   "B": "19.2%",
+   "C": "16.0%",
+   "D": "12.0%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "k = Rf + β(Rm − Rf) = 10% + 1.2 × 6% = 17.2%. 19.2% wrongly multiplies the whole market return by beta."
+ },
+ {
+  "id": "FIN303-101",
+  "topic": "9. Risk and Rates of Return",
+  "question": "A portfolio has 60% in a share with beta 1.2 and 40% in a share with beta 0.8. The portfolio beta is:",
+  "options": {
+   "A": "2.00",
+   "B": "1.00",
+   "C": "1.04",
+   "D": "0.96"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Portfolio beta = weighted average = 0.6 × 1.2 + 0.4 × 0.8 = 1.04."
+ },
+ {
+  "id": "FIN303-102",
+  "topic": "9. Risk and Rates of Return",
+  "question": "A share whose expected return is ABOVE its CAPM required return plots above the security market line and is:",
+  "options": {
+   "A": "Undervalued, so investors will buy it",
+   "B": "Risk-free, so it has a beta of zero",
+   "C": "Correctly priced, so nothing happens",
+   "D": "Overvalued, so investors will sell it"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "If expected return exceeds the return required for its risk, the share is a bargain (undervalued). Buying pushes its price up until its expected return falls to the SML."
+ },
+ {
+  "id": "FIN303-103",
+  "topic": "9. Risk and Rates of Return",
+  "question": "A share with a beta of 0.7 is best described as:",
+  "options": {
+   "A": "Exactly as volatile as the market",
+   "B": "Less volatile than the market (defensive)",
+   "C": "More volatile than the market (aggressive)",
+   "D": "Free of all risk"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Beta below 1 means the share's returns tend to move less than the market's. A beta above 1 is aggressive and a beta of 1 matches the market."
+ },
+ {
+  "id": "FIN303-104",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A ₦1,000 par bond has a 12% coupon rate paid annually. The annual interest payment is:",
+  "options": {
+   "A": "₦100",
+   "B": "₦12",
+   "C": "₦1,120",
+   "D": "₦120"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Coupon = coupon rate × par value = 12% × 1,000 = ₦120 a year, paid whatever the bond's market price."
+ },
+ {
+  "id": "FIN303-105",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A ₦1,000 bond pays a 12% annual coupon and matures in 5 years. If investors require 10%, its value is about:",
+  "options": {
+   "A": "₦1,000.00",
+   "B": "₦931.34",
+   "C": "₦1,075.82",
+   "D": "₦1,120.00"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Value = 120 × PVIFA(10%, 5) + 1,000 × PVIF(10%, 5) = 120 × 3.79079 + 1,000 × 0.62092 = ₦1,075.82. It sells at a premium because the coupon (12%) exceeds the required return (10%)."
+ },
+ {
+  "id": "FIN303-106",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "The same 12%, 5-year, ₦1,000 bond is valued when investors require 14%. Its value is about:",
+  "options": {
+   "A": "₦1,075.82",
+   "B": "₦1,000.00",
+   "C": "₦931.34",
+   "D": "₦857.14"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Value = 120 × 3.43308 + 1,000 × 0.51937 = ₦931.34. It sells at a discount because the coupon (12%) is below the required return (14%)."
+ },
+ {
+  "id": "FIN303-107",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A bond whose coupon rate is LOWER than investors' required rate of return will sell:",
+  "options": {
+   "A": "At a discount (below par)",
+   "B": "Only after it is called",
+   "C": "At a premium (above par)",
+   "D": "Exactly at par"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "If the coupon is below the market's required return, the bond must be priced below par so that buyers still earn the required return. The opposite gives a premium; equal rates give par."
+ },
+ {
+  "id": "FIN303-108",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A ₦1,000, 12% bond pays interest semi-annually and matures in 3 years. With a 10% required annual return, its value is about:",
+  "options": {
+   "A": "₦1,049.74",
+   "B": "₦1,120.00",
+   "C": "₦1,000.00",
+   "D": "₦1,050.76"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The value is about ₦1,050.76: with ₦60 every six months, 5% per period and 6 periods, 60 × PVIFA(5%, 6) + 1,000 × PVIF(5%, 6) = ₦1,050.76."
+ },
+ {
+  "id": "FIN303-109",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A zero coupon bond with par value ₦1,000 matures in 5 years. If the required return is 10%, its value is about:",
+  "options": {
+   "A": "₦500.00",
+   "B": "₦909.09",
+   "C": "₦620.92",
+   "D": "₦1,000.00"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A zero coupon bond pays only par at maturity, so value = 1,000 ÷ 1.1⁵ = ₦620.92."
+ },
+ {
+  "id": "FIN303-110",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A bond pays a ₦120 annual coupon and sells for ₦1,075.82. Its current yield is about:",
+  "options": {
+   "A": "7.58%",
+   "B": "10.00%",
+   "C": "11.15%",
+   "D": "12.00%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Current yield = annual coupon ÷ current price = 120 ÷ 1,075.82 = 11.15%. 12% is the coupon rate on par value."
+ },
+ {
+  "id": "FIN303-111",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A ₦1,000 par bond with a 10% annual coupon and 5 years to maturity sells for ₦950. Its approximate yield to maturity is:",
+  "options": {
+   "A": "10.00%",
+   "B": "11.28%",
+   "C": "11.58%",
+   "D": "10.53%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Approximate YTM = [I + (M − P)/n] ÷ [(M + P)/2] = [100 + 50/5] ÷ 975 = 110 ÷ 975 = 11.28%. 10.53% is only the current yield (100 ÷ 950)."
+ },
+ {
+  "id": "FIN303-112",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "The yield to maturity on a bond is best described as:",
+  "options": {
+   "A": "The annual coupon divided by the par value of the bond",
+   "B": "The annual coupon divided by the current market price",
+   "C": "The discount rate that makes the PV of its payments equal its price",
+   "D": "The call price minus the par value, as a percentage"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "YTM is the bond's internal rate of return if held to maturity. Coupon ÷ par is the coupon rate and coupon ÷ price is the current yield."
+ },
+ {
+  "id": "FIN303-113",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "Which of two otherwise identical bonds will suffer the larger price fall when interest rates rise?",
+  "options": {
+   "A": "The bond with the shorter time to maturity",
+   "B": "The bond with the longer time to maturity",
+   "C": "Neither, because bond prices rise with interest rates",
+   "D": "Both will fall by exactly the same amount"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Interest rate (price) risk is greater for longer maturities, because more of the cash flows are far in the future and are discounted at the higher rate for longer."
+ },
+ {
+  "id": "FIN303-114",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "Money set aside regularly by a bond issuer to retire the bonds gradually is called a:",
+  "options": {
+   "A": "Call premium",
+   "B": "Coupon",
+   "C": "Sinking fund",
+   "D": "Trust deed"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A sinking fund retires bonds over time and reduces the risk of one large repayment at maturity. The trust deed is the legal agreement; the call premium is the excess of call price over par."
+ },
+ {
+  "id": "FIN303-115",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "The person or institution appointed under a trust deed to protect bondholders' interests is the:",
+  "options": {
+   "A": "Registrar",
+   "B": "Stockbroker",
+   "C": "Underwriter",
+   "D": "Trustee"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The trustee represents bondholders and makes sure the issuer keeps the terms of the trust deed (indenture), including any restrictive covenants."
+ },
+ {
+  "id": "FIN303-116",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "The right of existing ordinary shareholders to buy new shares in proportion to their holdings is the:",
+  "options": {
+   "A": "Residual claim",
+   "B": "Pre-emptive right",
+   "C": "Limited liability",
+   "D": "Voting right"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The pre-emptive right protects shareholders from dilution of control; it is exercised through a rights issue."
+ },
+ {
+  "id": "FIN303-117",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "Unpaid preference dividends that must be paid before any ordinary dividend is paid relate to:",
+  "options": {
+   "A": "Participating preference shares",
+   "B": "Cumulative preference shares",
+   "C": "Redeemable preference shares",
+   "D": "Non-cumulative preference shares"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "With cumulative preference shares, arrears are carried forward and must be cleared before ordinary dividends. With non-cumulative shares unpaid dividends lapse."
+ },
+ {
+  "id": "FIN303-118",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "An irredeemable preference share pays an annual dividend of ₦1.50. If investors require 12%, its value is:",
+  "options": {
+   "A": "₦13.39",
+   "B": "₦12.50",
+   "C": "₦18.00",
+   "D": "₦1.68"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Value = preference dividend ÷ required return = 1.50 ÷ 0.12 = ₦12.50."
+ },
+ {
+  "id": "FIN303-119",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "A share is expected to pay a constant dividend of ₦2.40 forever. If shareholders require 15%, its value is:",
+  "options": {
+   "A": "₦36.00",
+   "B": "₦2.76",
+   "C": "₦16.00",
+   "D": "₦18.40"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Under zero growth the share is a perpetuity: value = D ÷ ks = 2.40 ÷ 0.15 = ₦16.00."
+ },
+ {
+  "id": "FIN303-120",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "A company has just paid a dividend of ₦2.00, expected to grow at 5% a year forever. Shareholders require 15%. The share's value is:",
+  "options": {
+   "A": "₦14.00",
+   "B": "₦20.00",
+   "C": "₦21.00",
+   "D": "₦13.33"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "D₁ = 2.00 × 1.05 = ₦2.10; P₀ = D₁ ÷ (ks − g) = 2.10 ÷ 0.10 = ₦21.00. ₦20.00 wrongly uses D₀ instead of D₁."
+ },
+ {
+  "id": "FIN303-121",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "A share sells for ₦25. Next year's dividend is expected to be ₦2.00 and dividends grow at 7% a year. The required return implied by the price is:",
+  "options": {
+   "A": "7%",
+   "B": "15%",
+   "C": "13%",
+   "D": "8%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ks = D₁ ÷ P₀ + g = 2 ÷ 25 + 7% = 8% + 7% = 15%: an 8% dividend yield plus a 7% capital gains yield."
+ },
+ {
+  "id": "FIN303-122",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "In the constant growth (Gordon) model, the capital gains yield on the share equals:",
+  "options": {
+   "A": "Zero",
+   "B": "The required return ks",
+   "C": "The growth rate g",
+   "D": "The dividend yield D₁/P₀"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Under constant growth the share price grows at g each year, so the capital gains yield is g. Total return = dividend yield + g."
+ },
+ {
+  "id": "FIN303-123",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "The Gordon (constant growth) model can only be used when:",
+  "options": {
+   "A": "Dividends fall every year",
+   "B": "The firm pays no dividends at all",
+   "C": "The growth rate is greater than the required return",
+   "D": "The required return is greater than the growth rate"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "P₀ = D₁ ÷ (ks − g) needs ks > g; otherwise the denominator is zero or negative and the model gives no sensible value."
+ },
+ {
+  "id": "FIN303-124",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "D₀ = ₦1.00; dividends grow 20% a year for 2 years, then 5% forever; ks = 12%. The share price at the end of year 2 (P₂) is:",
+  "options": {
+   "A": "₦17.14",
+   "B": "₦19.44",
+   "C": "₦21.60",
+   "D": "₦20.57"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "D₃ = 1.44 × 1.05 = 1.512; P₂ = D₃ ÷ (ks − g) = 1.512 ÷ 0.07 = ₦21.60. Discounting the year-1 and year-2 dividends and P₂ back gives today's value of ₦19.44."
+ },
+ {
+  "id": "FIN303-125",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "Using the P/E approach, a share with expected EPS of ₦2.50 and an industry P/E of 8 is valued at:",
+  "options": {
+   "A": "₦10.50",
+   "B": "₦0.31",
+   "C": "₦20.00",
+   "D": "₦3.20"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Value = EPS × P/E = 2.50 × 8 = ₦20.00."
+ },
+ {
+  "id": "FIN303-126",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "In Nigeria, shares of listed companies bought through a stockbroker are held electronically in the:",
+  "options": {
+   "A": "Central Securities Clearing System (CSCS)",
+   "B": "National Insurance Commission",
+   "C": "Debt Management Office",
+   "D": "Nigeria Deposit Insurance Corporation"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The CSCS is the depository and clearing house for securities traded on the Nigerian Exchange (NGX). The other bodies deal with deposit insurance, government debt and insurance."
+ },
+ {
+  "id": "FIN303-127",
+  "topic": "12. The Cost of Capital",
+  "question": "A firm's before-tax cost of debt is 15% and its tax rate is 30%. The after-tax cost of debt is:",
+  "options": {
+   "A": "10.5%",
+   "B": "19.5%",
+   "C": "4.5%",
+   "D": "15.0%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "After-tax kd = kd × (1 − T) = 15% × 0.7 = 10.5%. Interest is tax-deductible, so the government bears part of the cost."
+ },
+ {
+  "id": "FIN303-128",
+  "topic": "12. The Cost of Capital",
+  "question": "A preference share pays a dividend of ₦1.80 and can be sold for a net price of ₦15.00. Its cost is:",
+  "options": {
+   "A": "1.2%",
+   "B": "12.0%",
+   "C": "8.4%",
+   "D": "17.1%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "kp = preference dividend ÷ net price = 1.80 ÷ 15 = 12%. There is no tax adjustment because preference dividends are not tax-deductible; 8.4% wrongly applies (1 − 30%)."
+ },
+ {
+  "id": "FIN303-129",
+  "topic": "12. The Cost of Capital",
+  "question": "Which component cost of capital is adjusted for tax?",
+  "options": {
+   "A": "Debt only",
+   "B": "All components equally",
+   "C": "Ordinary equity only",
+   "D": "Preference shares only"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Only interest is tax-deductible, so only the cost of debt is multiplied by (1 − T). Preference and ordinary dividends are paid from after-tax profit."
+ },
+ {
+  "id": "FIN303-130",
+  "topic": "12. The Cost of Capital",
+  "question": "Retained earnings have a cost because:",
+  "options": {
+   "A": "Flotation costs are paid each time earnings are retained",
+   "B": "The tax authority charges an annual fee on reserves kept",
+   "C": "Banks charge interest on profits kept in the business",
+   "D": "Shareholders give up the return they could earn by investing elsewhere"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Retained earnings belong to shareholders; keeping them in the firm has an opportunity cost equal to the return shareholders could earn on similar-risk investments. No flotation cost arises on retained earnings."
+ },
+ {
+  "id": "FIN303-131",
+  "topic": "12. The Cost of Capital",
+  "question": "Rf = 10%, β = 1.2 and Rm = 16%. The cost of retained earnings using CAPM is:",
+  "options": {
+   "A": "16.0%",
+   "B": "12.0%",
+   "C": "17.2%",
+   "D": "19.2%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ks = Rf + β(Rm − Rf) = 10% + 1.2 × 6% = 17.2%."
+ },
+ {
+  "id": "FIN303-132",
+  "topic": "12. The Cost of Capital",
+  "question": "D₁ = ₦2.10, the share price is ₦21.00 and dividends grow at 5% a year. The cost of retained earnings by the dividend growth model is:",
+  "options": {
+   "A": "10.5%",
+   "B": "15.0%",
+   "C": "5.0%",
+   "D": "10.0%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ks = D₁ ÷ P₀ + g = 2.10 ÷ 21 + 5% = 10% + 5% = 15%."
+ },
+ {
+  "id": "FIN303-133",
+  "topic": "12. The Cost of Capital",
+  "question": "With D₁ = ₦2.10, P₀ = ₦21.00, g = 5% and flotation costs of 10% of the price, the cost of NEW ordinary shares is about:",
+  "options": {
+   "A": "16.11%",
+   "B": "15.00%",
+   "C": "14.00%",
+   "D": "16.50%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ke = D₁ ÷ [P₀(1 − F)] + g = 2.10 ÷ 18.90 + 5% = 11.11% + 5% = 16.11%. Flotation costs make new shares dearer than retained earnings (15%)."
+ },
+ {
+  "id": "FIN303-134",
+  "topic": "12. The Cost of Capital",
+  "question": "Weights: debt 30%, preference 10%, equity 60%. After-tax cost of debt 10.5%, preference 12%, equity 15%. The WACC is:",
+  "options": {
+   "A": "37.50%",
+   "B": "12.50%",
+   "C": "13.35%",
+   "D": "14.25%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "WACC = 0.3 × 10.5 + 0.1 × 12 + 0.6 × 15 = 3.15 + 1.20 + 9.00 = 13.35%. 12.5% is the simple average of the three costs, which ignores the weights."
+ },
+ {
+  "id": "FIN303-135",
+  "topic": "12. The Cost of Capital",
+  "question": "Market values: debt ₦40m, preference ₦10m, equity ₦150m. With after-tax kd 10.5%, kp 12% and ks 15%, the WACC is:",
+  "options": {
+   "A": "13.95%",
+   "B": "14.25%",
+   "C": "13.35%",
+   "D": "12.50%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Weights = 40/200 = 20%, 10/200 = 5%, 150/200 = 75%. WACC = 0.2 × 10.5 + 0.05 × 12 + 0.75 × 15 = 13.95%."
+ },
+ {
+  "id": "FIN303-136",
+  "topic": "12. The Cost of Capital",
+  "question": "Why are market value weights preferred to book value weights in calculating the WACC?",
+  "options": {
+   "A": "They never change from one year to the next",
+   "B": "They reflect what investors would pay for the securities today",
+   "C": "They always give a lower WACC than book weights",
+   "D": "They are taken directly from the latest balance sheet"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Market weights use current prices of debt and shares, so they reflect investors' present valuation. Book weights are historical balance-sheet figures."
+ },
+ {
+  "id": "FIN303-137",
+  "topic": "12. The Cost of Capital",
+  "question": "Which of the following is a factor affecting the cost of capital that the firm itself CONTROLS?",
+  "options": {
+   "A": "The level of interest rates in the economy",
+   "B": "Its capital structure policy",
+   "C": "The tax rate set by government",
+   "D": "The market risk premium"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Capital structure, dividend and investment policies are within the firm's control. Interest rates, tax rates and the market risk premium are external factors."
+ },
+ {
+  "id": "FIN303-138",
+  "topic": "12. The Cost of Capital",
+  "question": "The firm's WACC is the appropriate discount rate for a project only when the project:",
+  "options": {
+   "A": "Has a payback period under three years",
+   "B": "Is much riskier than the firm's existing business",
+   "C": "Has the same risk as the firm's existing business",
+   "D": "Is financed entirely by debt"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The WACC reflects the risk of the firm's average project. A riskier project needs a higher discount rate."
+ },
+ {
+  "id": "FIN303-139",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "A project costs ₦1,000,000 and returns ₦300,000, ₦400,000, ₦500,000 and ₦200,000 in years 1 to 4. Its payback period is:",
+  "options": {
+   "A": "2.5 years",
+   "B": "2.6 years",
+   "C": "3.0 years",
+   "D": "2.3 years"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "After 2 years 700,000 is recovered; 300,000 more is needed from year 3's 500,000, i.e. 0.6 of a year. Payback = 2 + 0.6 = 2.6 years."
+ },
+ {
+  "id": "FIN303-140",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "For the same project, at a cost of capital of 10%, the net present value is about:",
+  "options": {
+   "A": "₦115,566",
+   "B": "₦400,000",
+   "C": "−₦115,566",
+   "D": "₦1,115,566"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PV of inflows = 272,727 + 330,579 + 375,657 + 136,603 = 1,115,566; NPV = 1,115,566 − 1,000,000 = ₦115,566. ₦400,000 is the undiscounted surplus, which ignores the time value of money."
+ },
+ {
+  "id": "FIN303-141",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "The project's profitability index (PV of inflows ₦1,115,566; outlay ₦1,000,000) is about:",
+  "options": {
+   "A": "1.40",
+   "B": "0.90",
+   "C": "1.12",
+   "D": "0.12"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PI = PV of inflows ÷ initial outlay = 1,115,566 ÷ 1,000,000 = 1.12. A PI above 1 means a positive NPV, so accept."
+ },
+ {
+  "id": "FIN303-142",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "With straight-line depreciation of ₦250,000 a year, the project's average accounting profit is ₦100,000 and average investment ₦500,000. The ARR is:",
+  "options": {
+   "A": "35%",
+   "B": "20%",
+   "C": "40%",
+   "D": "10%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ARR = average profit ÷ average investment = 100,000 ÷ 500,000 = 20%. 10% would result from dividing by the initial ₦1,000,000."
+ },
+ {
+  "id": "FIN303-143",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "The project's IRR is about 15.3% and the cost of capital is 10%. The correct decision is to:",
+  "options": {
+   "A": "Accept, because the IRR exceeds the cost of capital",
+   "B": "Reject, because the IRR exceeds the cost of capital",
+   "C": "Accept only if the IRR equals the cost of capital",
+   "D": "Reject, because the payback is over two years"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Accept when IRR > cost of capital: 15.3% > 10%. This agrees with the positive NPV, as it should for an independent, conventional project."
+ },
+ {
+  "id": "FIN303-144",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "Which of these is a sunk cost that must be IGNORED in project appraisal?",
+  "options": {
+   "A": "The after-tax salvage value of the machine",
+   "B": "Extra working capital needed at the start",
+   "C": "Rent a building could earn if not used for the project",
+   "D": "A feasibility study already paid for last year"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Money already spent cannot be recovered whatever is decided, so it is not relevant. Opportunity costs, working capital and salvage values are relevant incremental cash flows."
+ },
+ {
+  "id": "FIN303-145",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "Why is interest on money borrowed for a project excluded from its cash flows in NPV analysis?",
+  "options": {
+   "A": "The cost of financing is already in the discount rate",
+   "B": "Interest is never paid in cash",
+   "C": "Interest is not tax-deductible",
+   "D": "Lenders pay the interest on the firm's behalf"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The cost of capital used to discount the cash flows already allows for the cost of debt and equity. Deducting interest as well would count financing costs twice."
+ },
+ {
+  "id": "FIN303-146",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "A major weakness of the payback period method is that it:",
+  "options": {
+   "A": "Ignores cash flows after the payback period",
+   "B": "Always rejects short projects",
+   "C": "Uses cash flows instead of profits",
+   "D": "Is difficult to calculate"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Payback ignores everything after the cost is recovered and also ignores the time value of money. Its simplicity and use of cash flows are strengths."
+ },
+ {
+  "id": "FIN303-147",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "When NPV and IRR give conflicting rankings for mutually exclusive projects, the project chosen should be the one with the:",
+  "options": {
+   "A": "Higher IRR",
+   "B": "Higher NPV",
+   "C": "Higher ARR",
+   "D": "Shorter payback"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NPV measures the money added to shareholders' wealth and assumes reinvestment at the cost of capital, so it is preferred when the two methods conflict."
+ },
+ {
+  "id": "FIN303-148",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "In Excel, the correct way to find the project's NPV at 10% is:",
+  "options": {
+   "A": "=PV(10%, 4, 1000000)",
+   "B": "=IRR(10%, 300000, 400000, 500000, 200000)",
+   "C": "=NPV(10%, 300000, 400000, 500000, 200000) − 1000000",
+   "D": "=NPV(10%, −1000000, 300000, 400000, 500000, 200000)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Excel's NPV discounts its first value by one period, so the year-0 outlay is added separately: the result is 115,565.88. Putting the outlay inside the function discounts it by a year and gives the wrong answer."
+ },
+ {
+  "id": "FIN303-149",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "A project whose cash flows change sign more than once (for example −, +, +, −) may have:",
+  "options": {
+   "A": "More than one IRR",
+   "B": "A profitability index of exactly 1",
+   "C": "No NPV at any discount rate",
+   "D": "A payback period of zero"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Non-conventional cash flows can produce multiple IRRs, which makes the IRR rule unreliable. NPV still gives a clear answer at the cost of capital."
+ },
+ {
+  "id": "FIN303-150",
+  "topic": "14. Working Capital Management",
+  "question": "Net working capital is defined as:",
+  "options": {
+   "A": "Current assets minus current liabilities",
+   "B": "Total current assets",
+   "C": "Total assets minus total liabilities",
+   "D": "Current liabilities minus cash"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Net working capital = current assets − current liabilities. Total current assets alone is gross working capital."
+ },
+ {
+  "id": "FIN303-151",
+  "topic": "14. Working Capital Management",
+  "question": "A firm has current assets of ₦900,000 and current liabilities of ₦500,000. Its net working capital is:",
+  "options": {
+   "A": "₦900,000",
+   "B": "₦1,400,000",
+   "C": "₦1,800,000",
+   "D": "₦400,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Net working capital = 900,000 − 500,000 = ₦400,000. ₦900,000 is gross working capital."
+ },
+ {
+  "id": "FIN303-152",
+  "topic": "14. Working Capital Management",
+  "question": "The minimum level of current assets a firm always needs, even at its quietest time, is called:",
+  "options": {
+   "A": "Permanent working capital",
+   "B": "Negative working capital",
+   "C": "Gross working capital",
+   "D": "Temporary working capital"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Permanent (fixed) working capital is the base level always required. Temporary (seasonal) working capital is the extra needed at peak periods."
+ },
+ {
+  "id": "FIN303-153",
+  "topic": "14. Working Capital Management",
+  "question": "Inventory is ₦9,000,000 and cost of sales ₦54,750,000. The inventory conversion period (365-day year) is:",
+  "options": {
+   "A": "30 days",
+   "B": "45 days",
+   "C": "6 days",
+   "D": "60 days"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Inventory conversion period = inventory ÷ cost of sales × 365 = 9,000,000 ÷ 54,750,000 × 365 = 60 days."
+ },
+ {
+  "id": "FIN303-154",
+  "topic": "14. Working Capital Management",
+  "question": "Receivables are ₦9,000,000 and annual sales ₦73,000,000. The receivables collection period (365-day year) is:",
+  "options": {
+   "A": "8 days",
+   "B": "45 days",
+   "C": "81 days",
+   "D": "60 days"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Collection period = receivables ÷ sales × 365 = 9,000,000 ÷ 73,000,000 × 365 = 45 days."
+ },
+ {
+  "id": "FIN303-155",
+  "topic": "14. Working Capital Management",
+  "question": "Inventory period 60 days, receivables period 45 days, payables deferral period 30 days. The cash conversion cycle is:",
+  "options": {
+   "A": "105 days",
+   "B": "75 days",
+   "C": "45 days",
+   "D": "135 days"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "CCC = inventory period + receivables period − payables period = 60 + 45 − 30 = 75 days. 105 days is the operating cycle before deducting the payables period."
+ },
+ {
+  "id": "FIN303-156",
+  "topic": "14. Working Capital Management",
+  "question": "Which action would SHORTEN a firm's cash conversion cycle?",
+  "options": {
+   "A": "Paying suppliers earlier than the agreed date",
+   "B": "Giving customers longer credit periods",
+   "C": "Holding more inventory for longer",
+   "D": "Collecting from customers more quickly"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Faster collection cuts the receivables period. Holding stock longer, paying suppliers earlier and giving longer credit all lengthen the cycle."
+ },
+ {
+  "id": "FIN303-157",
+  "topic": "14. Working Capital Management",
+  "question": "Financing permanent current assets and fixed assets with long-term funds and temporary current assets with short-term funds is the:",
+  "options": {
+   "A": "Relaxed approach",
+   "B": "Matching (hedging) approach",
+   "C": "Conservative approach",
+   "D": "Aggressive approach"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The matching approach pairs the maturity of finance with the life of the assets. The conservative approach also uses long-term funds for part of temporary needs; the aggressive approach uses short-term funds for part of permanent needs."
+ },
+ {
+  "id": "FIN303-158",
+  "topic": "14. Working Capital Management",
+  "question": "An aggressive working capital financing policy is characterised by:",
+  "options": {
+   "A": "Lower expected return and lower risk",
+   "B": "No use of short-term finance at all",
+   "C": "Higher expected return and higher risk",
+   "D": "Holding large amounts of idle cash"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The aggressive policy uses cheaper short-term funds even for some permanent needs, which raises return but also the risk of not renewing loans or of rising rates."
+ },
+ {
+  "id": "FIN303-159",
+  "topic": "14. Working Capital Management",
+  "question": "Expanding sales too fast with too little working capital is known as:",
+  "options": {
+   "A": "Capital rationing",
+   "B": "Overtrading",
+   "C": "Hedging",
+   "D": "Window dressing"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Overtrading shows as rising receivables and stock, a growing overdraft, falling liquidity ratios and late payment of suppliers; it can lead to insolvency."
+ },
+ {
+  "id": "FIN303-160",
+  "topic": "14. Working Capital Management",
+  "question": "In credit analysis, the '5 Cs' are character, capacity, capital, collateral and:",
+  "options": {
+   "A": "Conditions",
+   "B": "Commission",
+   "C": "Competition",
+   "D": "Currency"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The fifth C is conditions: the economic and industry conditions that affect the customer's ability to pay."
+ },
+ {
+  "id": "FIN303-161",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "Holding cash to meet day-to-day payments such as wages and purchases is the:",
+  "options": {
+   "A": "Compensating balance motive",
+   "B": "Precautionary motive",
+   "C": "Transactions motive",
+   "D": "Speculative motive"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The transactions motive arises because receipts and payments do not match exactly. The precautionary motive is a buffer for the unexpected; the speculative motive is to exploit opportunities."
+ },
+ {
+  "id": "FIN303-162",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "Holding extra cash as a buffer against unexpected payments or delays in receipts is the:",
+  "options": {
+   "A": "Transactions motive",
+   "B": "Speculative motive",
+   "C": "Precautionary motive",
+   "D": "Profit motive"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The precautionary motive provides a safety margin against deviations from expected cash flows."
+ },
+ {
+  "id": "FIN303-163",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "Customers paying into a box or account managed by the firm's bank, which banks the money at once, is called:",
+  "options": {
+   "A": "A zero-balance account",
+   "B": "Payment float",
+   "C": "A compensating balance",
+   "D": "A lock-box system"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A lock-box system cuts the time between the customer paying and the firm having usable funds, so it speeds up collections."
+ },
+ {
+  "id": "FIN303-164",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "The difference between the cash balance in the firm's books and the balance in the bank's records is called:",
+  "options": {
+   "A": "Working capital",
+   "B": "Overdraft",
+   "C": "Float",
+   "D": "Window dressing"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Float arises from delays in mailing, processing and clearing. Firms try to reduce collection float."
+ },
+ {
+  "id": "FIN303-165",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "Using the Baumol model with annual cash needs of ₦8,000,000, a transaction cost of ₦250 and an interest rate of 10%, the optimal cash transfer is:",
+  "options": {
+   "A": "₦20,000",
+   "B": "₦400,000",
+   "C": "₦40,000",
+   "D": "₦200,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "C = √(2Tb ÷ i) = √(2 × 8,000,000 × 250 ÷ 0.10) = √40,000,000,000 = ₦200,000."
+ },
+ {
+  "id": "FIN303-166",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "With an optimal transfer of ₦200,000 and annual cash needs of ₦8,000,000 (₦250 per transfer), the total annual transaction cost is:",
+  "options": {
+   "A": "₦40,000",
+   "B": "₦20,000",
+   "C": "₦250",
+   "D": "₦10,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Number of transfers = 8,000,000 ÷ 200,000 = 40; transaction cost = 40 × 250 = ₦10,000. At the optimum it equals the opportunity cost (average cash 100,000 × 10% = ₦10,000)."
+ },
+ {
+  "id": "FIN303-167",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "When choosing marketable securities for surplus cash, the usual order of priority is:",
+  "options": {
+   "A": "Safety, then liquidity, then yield",
+   "B": "Liquidity, then yield, then maturity",
+   "C": "Yield only",
+   "D": "Yield, then safety, then liquidity"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Safety, then liquidity, then yield: surplus cash will be needed soon, so the firm puts safety of principal and ease of sale before the return earned."
+ },
+ {
+  "id": "FIN303-168",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "Sales (₦'000): November 400, December 500, January 600. Customers pay 20% in the month of sale, 50% next month and 30% the month after. January collections are:",
+  "options": {
+   "A": "₦520,000",
+   "B": "₦600,000",
+   "C": "₦490,000",
+   "D": "₦500,000"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "January = 20% × 600 + 50% × 500 + 30% × 400 = 120 + 250 + 120 = 490 thousand."
+ },
+ {
+  "id": "FIN303-169",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "(₦'000) Opening cash for February is 130. February receipts are 590 and payments are 420 (purchases), 80 (wages), 20 (rent) and 200 (machine). The closing balance is:",
+  "options": {
+   "A": "₦200,000",
+   "B": "Nil",
+   "C": "₦130,000",
+   "D": "₦720,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Closing = opening + receipts − payments = 130 + 590 − 720 = 0. With a minimum balance of ₦50,000, the firm must borrow ₦50,000 in February."
+ },
+ {
+  "id": "FIN303-170",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "Which item should be LEFT OUT of a cash budget?",
+  "options": {
+   "A": "Purchase of a new machine",
+   "B": "Depreciation of machinery",
+   "C": "Collection from credit customers",
+   "D": "Payment of tax"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A cash budget includes only cash receipts and payments. Depreciation is a non-cash expense, so it is excluded; the cash paid for the machine is included when it is paid."
+ },
+ {
+  "id": "FIN303-171",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "A main purpose of a cash budget is to:",
+  "options": {
+   "A": "Show in advance when the firm must borrow and when it has surpluses",
+   "B": "Record the firm's non-current assets at their original cost",
+   "C": "Value the firm's ordinary shares on the stock exchange",
+   "D": "Calculate the firm's accounting profit for the coming year"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The cash budget forecasts receipts and payments so the firm can arrange finance before deficits arise and plan to invest surpluses; it is also a control tool."
+ },
+ {
+  "id": "FIN303-172",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "Which of the following is a SPONTANEOUS source of short-term finance?",
+  "options": {
+   "A": "A rights issue",
+   "B": "A syndicated loan",
+   "C": "Trade credit from suppliers",
+   "D": "A debenture issue"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Trade credit arises automatically when goods are bought on credit. Rights issues, debentures and syndicated loans must be arranged deliberately."
+ },
+ {
+  "id": "FIN303-173",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "Unsecured short-term notes issued by large, financially strong companies are called:",
+  "options": {
+   "A": "Bankers' acceptances",
+   "B": "Debentures",
+   "C": "Preference shares",
+   "D": "Commercial paper"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Commercial paper is unsecured short-term debt of strong companies. A bankers' acceptance is a bill guaranteed by a bank; debentures and preference shares are long-term."
+ },
+ {
+  "id": "FIN303-174",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "On credit terms '1/10 net 40', the annual cost of forgoing the discount and paying on day 40 is about:",
+  "options": {
+   "A": "1.01%",
+   "B": "36.87%",
+   "C": "9.22%",
+   "D": "12.29%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cost = d/(100 − d) × 365/(credit period − discount period) = 1/99 × 365/30 = 12.29%."
+ },
+ {
+  "id": "FIN303-175",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "A ₦1,000,000 loan at 15% requires a 20% compensating balance. The effective interest rate is:",
+  "options": {
+   "A": "17.65%",
+   "B": "15.00%",
+   "C": "12.00%",
+   "D": "18.75%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Usable funds = 1,000,000 − 200,000 = 800,000; effective rate = 150,000 ÷ 800,000 = 18.75%. 17.65% is the rate for a discount-interest loan without a compensating balance."
+ },
+ {
+  "id": "FIN303-176",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "A loan arranged by two or more banks that pool their funds, led by one lead bank, is a:",
+  "options": {
+   "A": "Trade credit",
+   "B": "Syndicated loan",
+   "C": "Hire purchase agreement",
+   "D": "Bank overdraft"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In a syndicated loan several lenders share a large loan to one borrower; the lead bank arranges it."
+ },
+ {
+  "id": "FIN303-177",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "The agreement by which an institution guarantees to buy any shares in a new issue not taken up by the public is called:",
+  "options": {
+   "A": "Scrip issue",
+   "B": "Placing",
+   "C": "Underwriting",
+   "D": "Introduction"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Underwriters guarantee the issuer its money by taking up any unsubscribed securities, for a commission."
+ },
+ {
+  "id": "FIN303-178",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "Listing shares that are already widely held on the exchange WITHOUT raising any new money is called:",
+  "options": {
+   "A": "An offer for subscription",
+   "B": "An offer by tender",
+   "C": "An introduction",
+   "D": "A rights issue"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In an introduction no new shares are sold, so no money is raised. It is the cheapest route to a listing."
+ },
+ {
+  "id": "FIN303-179",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "Selling a new issue mainly to a small number of chosen institutional investors, such as pension funds, is a:",
+  "options": {
+   "A": "Rights issue to members",
+   "B": "Introduction on the exchange",
+   "C": "Bonus (scrip) issue",
+   "D": "Placing (private placement)"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A placing is quicker and cheaper than a public offer, but the shares end up less widely held."
+ },
+ {
+  "id": "FIN303-180",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "A company with 4,000,000 shares at ₦3.00 makes a 1-for-2 rights issue at ₦2.70. The theoretical ex-rights price is:",
+  "options": {
+   "A": "₦2.90",
+   "B": "₦2.85",
+   "C": "₦3.00",
+   "D": "₦2.70"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "TERP = (4,000,000 × 3.00 + 2,000,000 × 2.70) ÷ 6,000,000 = 17,400,000 ÷ 6,000,000 = ₦2.90. ₦2.85 is the simple average of the two prices, which ignores the number of shares at each."
+ },
+ {
+  "id": "FIN303-181",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "In the same rights issue (TERP ₦2.90, subscription price ₦2.70), a shareholder who does NOTHING with his rights will:",
+  "options": {
+   "A": "Lose control but keep his wealth unchanged",
+   "B": "Lose wealth and have his control diluted",
+   "C": "Gain wealth because the share price falls",
+   "D": "Keep his wealth and control unchanged"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Each old share falls in value from ₦3.00 to ₦2.90 and nothing is received for the unused rights, so a holder of 5,000 shares loses ₦500. Taking up the rights keeps wealth and control; selling the rights keeps wealth but dilutes control."
+ },
+ {
+  "id": "FIN303-182",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "In an offer for sale by tender, all successful applicants pay:",
+  "options": {
+   "A": "The minimum tender price",
+   "B": "The nominal value of the share",
+   "C": "The price each bid",
+   "D": "The striking price"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The striking price is the highest price at which the whole issue is taken up; everyone bidding at or above it pays that single price."
+ },
+ {
+  "id": "FIN303-183",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "Which of the following is an EXTERNAL source of capital formation for Nigeria?",
+  "options": {
+   "A": "Retained earnings of Nigerian companies",
+   "B": "Household savings in Nigerian banks",
+   "C": "Pension contributions of Nigerian workers",
+   "D": "Foreign direct investment"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Foreign direct investment brings capital from abroad. Household savings, company retained earnings and pension contributions are domestic sources."
+ },
+ {
+  "id": "FIN303-184",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "In a lease contract, the party that OWNS the asset is the:",
+  "options": {
+   "A": "Lessor",
+   "B": "Hirer",
+   "C": "Trustee",
+   "D": "Lessee"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The lessor owns the asset and receives rentals; the lessee uses it."
+ },
+ {
+  "id": "FIN303-185",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "Which feature is typical of an OPERATING lease?",
+  "options": {
+   "A": "It is non-cancellable and covers most of the asset's useful life",
+   "B": "The lessee can usually cancel it, and the lessor often provides maintenance",
+   "C": "The rentals fully recover the asset's cost plus a return to the lessor",
+   "D": "The lessee bears all the risk of the asset becoming obsolete"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Operating leases are short, cancellable, often include maintenance and are not fully amortised. The other options describe a finance lease."
+ },
+ {
+  "id": "FIN303-186",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "A finance (capital) lease is best described as one that is:",
+  "options": {
+   "A": "Short-term and cancellable at short notice",
+   "B": "Always for less than one year",
+   "C": "Long-term, non-cancellable and fully amortised",
+   "D": "Free of any rental payments"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A finance lease covers most of the asset's life, cannot be cancelled and its rentals repay the full cost plus a return, so in substance it is like buying with borrowed money."
+ },
+ {
+  "id": "FIN303-187",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "A firm sells its head office building to an insurance company and immediately leases it back. This is a:",
+  "options": {
+   "A": "Sale and leaseback",
+   "B": "Hire purchase",
+   "C": "Leveraged lease",
+   "D": "Direct lease"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Sale and leaseback raises cash from an asset the firm already owns while keeping the use of it; the firm loses any future rise in the building's value."
+ },
+ {
+  "id": "FIN303-188",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "A lease in which the lessor borrows a large part of the asset's cost from a lender, so that three parties are involved, is a:",
+  "options": {
+   "A": "Leveraged lease",
+   "B": "Operating lease",
+   "C": "Direct lease",
+   "D": "Sale and leaseback"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In a leveraged lease the lessor finances much of the cost with debt; it is used for very costly assets such as aircraft."
+ },
+ {
+  "id": "FIN303-189",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "Which of the following is an advantage of leasing to the lessee?",
+  "options": {
+   "A": "Rentals stop whenever the lessee makes a loss in a year",
+   "B": "It provides 100% finance for the asset and preserves liquidity",
+   "C": "The lessee becomes the owner after the first rental",
+   "D": "The lessee always receives the asset's residual value"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Leasing finances the whole cost and leaves other credit lines free because the asset is the security. The lessee does not own the asset, and rentals are due whether or not profits are made."
+ },
+ {
+  "id": "FIN303-190",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "Which is a DISADVANTAGE of leasing to the lessee?",
+  "options": {
+   "A": "It is often easier for small firms to obtain than a bank loan",
+   "B": "Operating leases protect against obsolescence",
+   "C": "It conserves the firm's cash and borrowing capacity",
+   "D": "Rentals must be paid whether or not profits are made"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Lease rentals are a fixed commitment regardless of profit. The other options are advantages of leasing."
+ },
+ {
+  "id": "FIN303-191",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "Under IFRS 16, a lessee generally records a lease on its balance sheet as:",
+  "options": {
+   "A": "An increase in share capital",
+   "B": "A trade receivable from the lessor",
+   "C": "A right-of-use asset and a lease liability",
+   "D": "An expense only, with nothing on the balance sheet"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "IFRS 16 brings most leases onto the lessee's balance sheet. Only short-term leases (12 months or less) and low-value assets may be kept off."
+ },
+ {
+  "id": "FIN303-192",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "An asset costing ₦5,000,000 is leased for 5 years with rentals paid at the end of each year. If the lessor requires 12%, the annual rental is about:",
+  "options": {
+   "A": "₦1,387,048.66",
+   "B": "₦1,120,000.00",
+   "C": "₦1,000,000.00",
+   "D": "₦1,600,000.00"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Rental = cost ÷ PVIFA(12%, 5) = 5,000,000 ÷ 3.60478 = ₦1,387,048.66. ₦1,000,000 is simply 5,000,000 ÷ 5 and ignores the lessor's return."
+ },
+ {
+  "id": "FIN303-193",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "A machine costs ₦5,000,000 to buy or can be leased for ₦1,300,000 a year for 5 years (in arrears). Borrowing costs 10%. Ignoring tax, the PV of the lease rentals and the better choice are:",
+  "options": {
+   "A": "₦4,928,022.80; lease",
+   "B": "₦6,500,000.00; buy",
+   "C": "₦5,420,825.08; buy",
+   "D": "₦4,928,022.80; buy"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PV of rentals = 1,300,000 × PVIFA(10%, 5) = 1,300,000 × 3.79079 = ₦4,928,022.80, which is below the ₦5,000,000 purchase price, so leasing is cheaper. ₦6,500,000 ignores discounting."
+ },
+ {
+  "id": "FIN303-194",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "Under a hire purchase agreement, ownership of the asset passes to the hirer:",
+  "options": {
+   "A": "Never; the seller always keeps ownership",
+   "B": "When the last instalment (or option fee) is paid",
+   "C": "When the first instalment is paid",
+   "D": "When the agreement is signed"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In hire purchase the hirer has possession at once but becomes owner only after the final payment. In a lease, ownership stays with the lessor."
+ }
+]

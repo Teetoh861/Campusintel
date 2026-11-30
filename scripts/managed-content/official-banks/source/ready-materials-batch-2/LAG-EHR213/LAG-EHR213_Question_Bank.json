@@ -1,0 +1,1003 @@
+[
+ {
+  "id": "EHR213-001",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "The International Labour Organization (ILO) was created in 1919 by:",
+  "options": {
+   "A": "the Berne Conventions",
+   "B": "the Treaty of Versailles",
+   "C": "the Declaration of Philadelphia",
+   "D": "the Charter of the United Nations"
+  },
+  "answer": "B",
+  "explanation": "The ILO was set up in 1919 under Part XIII of the Treaty of Versailles, which ended the First World War. The UN Charter came later (the ILO joined the UN system in 1946), and the Declaration of Philadelphia (1944) restated the ILO's aims rather than creating it."
+ },
+ {
+  "id": "EHR213-002",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "The Commission on International Labour Legislation that drafted the ILO's founding provisions in 1919 was chaired by:",
+  "options": {
+   "A": "Juan Somavia",
+   "B": "Robert Owen",
+   "C": "Samuel Gompers",
+   "D": "Albert Thomas"
+  },
+  "answer": "C",
+  "explanation": "Samuel Gompers, head of the American Federation of Labor, chaired the Commission on International Labour Legislation. Albert Thomas was the ILO's first Director-General, Robert Owen was a 19th-century reformer, and Juan Somavia was a later Director-General who launched decent work."
+ },
+ {
+  "id": "EHR213-003",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "Who was the first Director-General of the ILO?",
+  "options": {
+   "A": "Gilbert F. Houngbo",
+   "B": "Daniel Legrand",
+   "C": "Samuel Gompers",
+   "D": "Albert Thomas"
+  },
+  "answer": "D",
+  "explanation": "Albert Thomas of France was the ILO's first Director-General. Gilbert Houngbo is the current Director-General (since 2022), and Gompers chaired the 1919 drafting commission."
+ },
+ {
+  "id": "EHR213-004",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "The first international labour treaties, the Berne Conventions of 1906, dealt with:",
+  "options": {
+   "A": "the use of white phosphorus in match-making and night work for women in industry",
+   "B": "the 8-hour day and the 48-hour week",
+   "C": "the minimum age for work at sea",
+   "D": "freedom of association and collective bargaining"
+  },
+  "answer": "A",
+  "explanation": "The 1906 Berne Conventions banned white phosphorus in match-making (it caused a terrible jaw disease) and prohibited night work for women in industry. The 8-hour day came with the ILO's first convention, C1, in 1919."
+ },
+ {
+  "id": "EHR213-005",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "The ILO's first convention (C1), adopted at the 1919 International Labour Conference in Washington, D.C., set:",
+  "options": {
+   "A": "the right to strike",
+   "B": "the 8-hour day and 48-hour week in industry",
+   "C": "a global minimum wage",
+   "D": "a ban on child labour in mines"
+  },
+  "answer": "B",
+  "explanation": "C1, Hours of Work (Industry), 1919, set the 8-hour day and 48-hour week. It was one of six conventions adopted at the first International Labour Conference in Washington."
+ },
+ {
+  "id": "EHR213-006",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "In which year did the ILO become the first specialised agency of the United Nations?",
+  "options": {
+   "A": "1969",
+   "B": "1919",
+   "C": "1946",
+   "D": "1944"
+  },
+  "answer": "C",
+  "explanation": "The ILO became the first specialised agency of the UN in 1946, after the League of Nations ended. 1919 is its founding, 1944 the Declaration of Philadelphia, and 1969 the Nobel Peace Prize."
+ },
+ {
+  "id": "EHR213-007",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "The ILO was awarded the Nobel Peace Prize in:",
+  "options": {
+   "A": "1946",
+   "B": "1998",
+   "C": "1919",
+   "D": "1969"
+  },
+  "answer": "D",
+  "explanation": "The ILO received the Nobel Peace Prize in 1969, its 50th anniversary year."
+ },
+ {
+  "id": "EHR213-008",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "\"Labour is not a commodity\" is a principle stated in:",
+  "options": {
+   "A": "the Declaration of Philadelphia (1944)",
+   "B": "the Treaty of Versailles (1919)",
+   "C": "the Berne Conventions (1906)",
+   "D": "the Centenary Declaration (2019)"
+  },
+  "answer": "A",
+  "explanation": "The Declaration of Philadelphia (1944) states that labour is not a commodity, meaning workers are human beings and not goods to be bought at the lowest price. It also says poverty anywhere is a danger to prosperity everywhere."
+ },
+ {
+  "id": "EHR213-009",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "The ILO Constitution's statement that \"universal and lasting peace can be established only if it is based upon social justice\" reflects which reason for international labour regulation?",
+  "options": {
+   "A": "Technological",
+   "B": "Political",
+   "C": "Economic",
+   "D": "Humanitarian"
+  },
+  "answer": "B",
+  "explanation": "Linking social justice to peace is the political reason: unrest caused by injustice threatens peace. The humanitarian reason is about hardship and privation of workers; the economic reason is that no country should gain an unfair advantage by keeping poor conditions."
+ },
+ {
+  "id": "EHR213-010",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "The argument that \"the failure of any nation to adopt humane conditions of labour is an obstacle in the way of other nations\" is the ______ reason for international labour regulation.",
+  "options": {
+   "A": "humanitarian",
+   "B": "political",
+   "C": "economic",
+   "D": "religious"
+  },
+  "answer": "C",
+  "explanation": "This is the economic reason: if one country keeps labour costs low through bad conditions, countries that improve conditions are put at a disadvantage. Common rules prevent this race to the bottom."
+ },
+ {
+  "id": "EHR213-011",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "Which pair correctly matches a labour body with its year of founding?",
+  "options": {
+   "A": "IOE – 1919",
+   "B": "WFTU – 1973",
+   "C": "OATUU – 1945",
+   "D": "ITUC – 2006"
+  },
+  "answer": "D",
+  "explanation": "The ITUC was founded in 2006 by merging the ICFTU and the WCL. OATUU dates from 1973, the WFTU from 1945 and the IOE from 1920."
+ },
+ {
+  "id": "EHR213-012",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "Which of the following is an intergovernmental labour institution?",
+  "options": {
+   "A": "The International Labour Organization",
+   "B": "The Organisation of African Trade Union Unity",
+   "C": "The International Trade Union Confederation",
+   "D": "The International Organisation of Employers"
+  },
+  "answer": "A",
+  "explanation": "The ILO is intergovernmental: its members are states (with employers and workers sitting beside governments). The ITUC and OATUU are federations of trade unions, and the IOE is a federation of employers' organisations."
+ },
+ {
+  "id": "EHR213-013",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "In ILO usage, the term \"social partners\" refers to:",
+  "options": {
+   "A": "governments and employers' organisations",
+   "B": "employers' organisations and workers' organisations",
+   "C": "the ILO and the United Nations",
+   "D": "governments, employers and workers together"
+  },
+  "answer": "B",
+  "explanation": "Social partners are employers' organisations and workers' organisations (trade unions). When government is added, the three are called the tripartite constituents."
+ },
+ {
+  "id": "EHR213-014",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "Which of these is a limit of international labour regulation?",
+  "options": {
+   "A": "International standards cover only workers in Europe",
+   "B": "Conventions bind every country even if it never ratifies them",
+   "C": "The ILO has no police power and relies on persuasion, reporting and supervision",
+   "D": "Workers and employers have no voice in the ILO"
+  },
+  "answer": "C",
+  "explanation": "The ILO cannot force compliance; it works through persuasion, reports and supervision. A convention binds a country only after it ratifies it (though every member must respect the fundamental principles by virtue of membership), and workers and employers do have a voice in the ILO."
+ },
+ {
+  "id": "EHR213-015",
+  "topic": "1. Introduction to International Labour Institutions",
+  "question": "The International Association for Labour Legislation, which pushed for common labour laws before the ILO existed, was founded in 1900 with its office in:",
+  "options": {
+   "A": "Philadelphia",
+   "B": "Versailles",
+   "C": "Geneva",
+   "D": "Basel"
+  },
+  "answer": "D",
+  "explanation": "The International Association for Labour Legislation was founded in 1900 and had its office in Basel, Switzerland. It helped bring about the 1906 Berne Conventions."
+ },
+ {
+  "id": "EHR213-016",
+  "topic": "2. Key International Labour Organizations",
+  "question": "The ILO's headquarters is in:",
+  "options": {
+   "A": "Geneva, Switzerland",
+   "B": "New York, USA",
+   "C": "Addis Ababa, Ethiopia",
+   "D": "Brussels, Belgium"
+  },
+  "answer": "A",
+  "explanation": "The ILO has been based in Geneva since 1920. Brussels hosts the ITUC, and Addis Ababa hosts the African Union."
+ },
+ {
+  "id": "EHR213-017",
+  "topic": "2. Key International Labour Organizations",
+  "question": "Each ILO member state's delegation to the International Labour Conference is made up of:",
+  "options": {
+   "A": "two workers' delegates and two employers' delegates",
+   "B": "two government delegates, one employers' delegate and one workers' delegate",
+   "C": "one government, one employers' and one workers' delegate",
+   "D": "two government delegates only"
+  },
+  "answer": "B",
+  "explanation": "Each delegation has 2 government delegates, 1 employers' delegate and 1 workers' delegate, and each votes independently. This 2:1:1 ratio is the core of ILO tripartism."
+ },
+ {
+  "id": "EHR213-018",
+  "topic": "2. Key International Labour Organizations",
+  "question": "The ILO Governing Body has 56 titular members made up of:",
+  "options": {
+   "A": "14 government, 28 employers' and 14 workers' members",
+   "B": "20 government, 18 employers' and 18 workers' members",
+   "C": "28 government, 14 employers' and 14 workers' members",
+   "D": "28 government and 28 workers' members"
+  },
+  "answer": "C",
+  "explanation": "The Governing Body has 28 government, 14 employers' and 14 workers' titular members, keeping the 2:1:1 ratio. Ten of the government seats are permanent for states of chief industrial importance."
+ },
+ {
+  "id": "EHR213-019",
+  "topic": "2. Key International Labour Organizations",
+  "question": "Which ILO organ is the permanent secretariat headed by the Director-General?",
+  "options": {
+   "A": "The Committee on Freedom of Association",
+   "B": "The International Labour Conference",
+   "C": "The Governing Body",
+   "D": "The International Labour Office"
+  },
+  "answer": "D",
+  "explanation": "The International Labour Office is the ILO's permanent secretariat, headed by the Director-General. The Conference is the supreme policy-making body, and the Governing Body is the executive council."
+ },
+ {
+  "id": "EHR213-020",
+  "topic": "2. Key International Labour Organizations",
+  "question": "The current Director-General of the ILO, who took office in October 2022 as the first African in the post, is:",
+  "options": {
+   "A": "Gilbert F. Houngbo",
+   "B": "Albert Thomas",
+   "C": "Juan Somavia",
+   "D": "Kofi Annan"
+  },
+  "answer": "A",
+  "explanation": "Gilbert F. Houngbo of Togo took office on 1 October 2022 and is the first African Director-General of the ILO."
+ },
+ {
+  "id": "EHR213-021",
+  "topic": "2. Key International Labour Organizations",
+  "question": "Which of the following is NOT one of the four strategic objectives (pillars) of the ILO Decent Work Agenda?",
+  "options": {
+   "A": "Employment creation",
+   "B": "Trade liberalisation",
+   "C": "Social protection",
+   "D": "Social dialogue"
+  },
+  "answer": "B",
+  "explanation": "The four pillars are employment creation, social protection, standards and rights at work, and social dialogue, with gender equality cross-cutting. Trade liberalisation is not one of them."
+ },
+ {
+  "id": "EHR213-022",
+  "topic": "2. Key International Labour Organizations",
+  "question": "The OAU Labour Commission (later the AU Labour and Social Affairs Commission) was made a tripartite organ in:",
+  "options": {
+   "A": "2015",
+   "B": "1973",
+   "C": "1992",
+   "D": "1919"
+  },
+  "answer": "C",
+  "explanation": "The OAU Council of Ministers made the Labour Commission a tripartite organ in 1992, and the AU kept it in tripartite form in 2002. 2015 is when the new Specialised Technical Committee first met."
+ },
+ {
+  "id": "EHR213-023",
+  "topic": "2. Key International Labour Organizations",
+  "question": "Today, the African Union body through which ministers of labour handle labour and employment matters is the:",
+  "options": {
+   "A": "Pan-African Parliament",
+   "B": "Peace and Security Council",
+   "C": "African Court on Human and Peoples' Rights",
+   "D": "Specialised Technical Committee on Social Development, Labour and Employment"
+  },
+  "answer": "D",
+  "explanation": "Since its first session in April 2015, the Specialised Technical Committee on Social Development, Labour and Employment (STC-SDLE) has carried the AU's labour work, with employers' and workers' organisations (such as Business Africa and OATUU) taking part on a tripartite basis."
+ },
+ {
+  "id": "EHR213-024",
+  "topic": "2. Key International Labour Organizations",
+  "question": "The African Regional Labour Administration Centre (ARLAC) is based in:",
+  "options": {
+   "A": "Harare, Zimbabwe",
+   "B": "Accra, Ghana",
+   "C": "Yaoundé, Cameroon",
+   "D": "Lomé, Togo"
+  },
+  "answer": "A",
+  "explanation": "ARLAC, set up in 1974 by the ILO and UNDP, is in Harare and serves English-speaking African countries. Yaoundé hosts CRADAT (French-speaking), Accra hosts OATUU and Lomé hosts ITUC-Africa."
+ },
+ {
+  "id": "EHR213-025",
+  "topic": "2. Key International Labour Organizations",
+  "question": "The main work of ARLAC is to:",
+  "options": {
+   "A": "register trade unions in member states",
+   "B": "strengthen labour administration through training, research and consultancy",
+   "C": "settle trade disputes as a regional labour court",
+   "D": "represent African employers at the ILO"
+  },
+  "answer": "B",
+  "explanation": "ARLAC strengthens labour administration in English-speaking African countries through training, research and consultancy. It is not a court, an employers' body or a union registry."
+ },
+ {
+  "id": "EHR213-026",
+  "topic": "2. Key International Labour Organizations",
+  "question": "The Organisation of African Trade Union Unity (OATUU) has its headquarters in:",
+  "options": {
+   "A": "Lagos, Nigeria",
+   "B": "Harare, Zimbabwe",
+   "C": "Accra, Ghana",
+   "D": "Addis Ababa, Ethiopia"
+  },
+  "answer": "C",
+  "explanation": "OATUU is headquartered in Accra. It was founded at an inaugural conference in Addis Ababa in 1973, which is a common trap."
+ },
+ {
+  "id": "EHR213-027",
+  "topic": "2. Key International Labour Organizations",
+  "question": "OATUU was formed in 1973 mainly by merging:",
+  "options": {
+   "A": "the NLC and the TUC",
+   "B": "the ICFTU and the World Confederation of Labour",
+   "C": "ICFTU-AFRO and DOAWTU",
+   "D": "the All-African Trade Union Federation and the African Trade Union Confederation"
+  },
+  "answer": "D",
+  "explanation": "OATUU united the rival All-African Trade Union Federation (AATUF) and African Trade Union Confederation (ATUC) on the OAU's initiative. ICFTU + WCL formed the ITUC; ICFTU-AFRO + DOAWTU formed ITUC-Africa."
+ },
+ {
+  "id": "EHR213-028",
+  "topic": "2. Key International Labour Organizations",
+  "question": "The International Trade Union Confederation (ITUC) has its headquarters in:",
+  "options": {
+   "A": "Brussels",
+   "B": "Geneva",
+   "C": "Athens",
+   "D": "Lomé"
+  },
+  "answer": "A",
+  "explanation": "The ITUC, founded in Vienna on 1 November 2006, is headquartered in Brussels. The WFTU is in Athens, the IOE in Geneva and ITUC-Africa in Lomé."
+ },
+ {
+  "id": "EHR213-029",
+  "topic": "2. Key International Labour Organizations",
+  "question": "The World Federation of Trade Unions (WFTU) split in 1949 when Western-aligned unions left to form the:",
+  "options": {
+   "A": "International Organisation of Employers (IOE)",
+   "B": "International Confederation of Free Trade Unions (ICFTU)",
+   "C": "International Trade Union Confederation (ITUC)",
+   "D": "Organisation of African Trade Union Unity (OATUU)"
+  },
+  "answer": "B",
+  "explanation": "In 1949, over Cold War and Marshall Plan disputes, Western unions left the WFTU and formed the ICFTU. The ICFTU later merged with the WCL in 2006 to form the ITUC."
+ },
+ {
+  "id": "EHR213-030",
+  "topic": "2. Key International Labour Organizations",
+  "question": "Which international organisation acts as the secretariat of the Employers' Group at the ILO?",
+  "options": {
+   "A": "Business Africa",
+   "B": "The ITUC",
+   "C": "The International Organisation of Employers (IOE)",
+   "D": "The WFTU"
+  },
+  "answer": "C",
+  "explanation": "The IOE, founded in 1920 and based in Geneva, serves as the secretariat of the ILO Employers' Group. NECA represents Nigerian employers in it."
+ },
+ {
+  "id": "EHR213-031",
+  "topic": "2. Key International Labour Organizations",
+  "question": "IndustriALL, the ITF and Public Services International are examples of:",
+  "options": {
+   "A": "ILO supervisory bodies",
+   "B": "international employers' organisations",
+   "C": "regional labour administration centres",
+   "D": "Global Union Federations"
+  },
+  "answer": "D",
+  "explanation": "Global Union Federations bring together unions in particular sectors: IndustriALL (mining, energy, manufacturing), ITF (transport) and PSI (public services)."
+ },
+ {
+  "id": "EHR213-032",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "Which ILO instrument is NOT open to ratification?",
+  "options": {
+   "A": "A recommendation",
+   "B": "A fundamental convention",
+   "C": "A convention",
+   "D": "A protocol"
+  },
+  "answer": "A",
+  "explanation": "A recommendation gives non-binding guidelines and cannot be ratified. Conventions and protocols become binding on a state once it ratifies them."
+ },
+ {
+  "id": "EHR213-033",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "In 2022 the International Labour Conference added which principle to the fundamental principles and rights at work?",
+  "options": {
+   "A": "Paid annual leave",
+   "B": "A safe and healthy working environment",
+   "C": "A national minimum wage",
+   "D": "Social security for all"
+  },
+  "answer": "B",
+  "explanation": "At its 110th Session in June 2022 the ILC added a safe and healthy working environment, making five fundamental principles and ten fundamental conventions."
+ },
+ {
+  "id": "EHR213-034",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "Since the 2022 amendment, how many ILO conventions are classed as fundamental?",
+  "options": {
+   "A": "12",
+   "B": "8",
+   "C": "10",
+   "D": "4"
+  },
+  "answer": "C",
+  "explanation": "There are now 10 fundamental conventions: C87, C98, C29, C105, C138, C182, C100, C111, C155 and C187. Before 2022 there were 8."
+ },
+ {
+  "id": "EHR213-035",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "The two fundamental conventions on freedom of association and collective bargaining are:",
+  "options": {
+   "A": "C138 and C182",
+   "B": "C100 and C111",
+   "C": "C29 and C105",
+   "D": "C87 and C98"
+  },
+  "answer": "D",
+  "explanation": "C87 (Freedom of Association and Protection of the Right to Organise, 1948) and C98 (Right to Organise and Collective Bargaining, 1949). C29/C105 cover forced labour, C138/C182 child labour, and C100/C111 discrimination."
+ },
+ {
+  "id": "EHR213-036",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "Which pair of fundamental conventions covers occupational safety and health?",
+  "options": {
+   "A": "C155 and C187",
+   "B": "C100 and C111",
+   "C": "C81 and C129",
+   "D": "C29 and C105"
+  },
+  "answer": "A",
+  "explanation": "C155 (Occupational Safety and Health, 1981) and C187 (Promotional Framework for OSH, 2006) became fundamental in 2022. C81 and C129 are governance conventions on labour inspection."
+ },
+ {
+  "id": "EHR213-037",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "Which of these is a governance (priority) convention rather than a fundamental convention?",
+  "options": {
+   "A": "C182 Worst Forms of Child Labour",
+   "B": "C144 Tripartite Consultation (International Labour Standards)",
+   "C": "C87 Freedom of Association",
+   "D": "C111 Discrimination (Employment and Occupation)"
+  },
+  "answer": "B",
+  "explanation": "The four governance conventions are C81, C129, C122 and C144. C182, C111 and C87 are fundamental conventions."
+ },
+ {
+  "id": "EHR213-038",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "To be adopted by the International Labour Conference, a convention needs:",
+  "options": {
+   "A": "approval by the Governing Body alone",
+   "B": "a simple majority of governments only",
+   "C": "a two-thirds majority of the votes cast by delegates",
+   "D": "unanimous approval of all member states"
+  },
+  "answer": "C",
+  "explanation": "A convention or recommendation is adopted by a two-thirds majority of the votes cast by delegates at the ILC, where government, employer and worker delegates all vote."
+ },
+ {
+  "id": "EHR213-039",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "After the ILC adopts a convention, every member state must submit it to its competent national authority (usually the legislature) within:",
+  "options": {
+   "A": "10 years",
+   "B": "3 months",
+   "C": "5 years",
+   "D": "12 months, or exceptionally 18 months"
+  },
+  "answer": "D",
+  "explanation": "Submission must take place within 12 months, or in exceptional cases 18 months, whether or not the state intends to ratify."
+ },
+ {
+  "id": "EHR213-040",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "Under the ILO reporting cycle, how often must a state report on a ratified technical convention?",
+  "options": {
+   "A": "Every 6 years",
+   "B": "Every 10 years",
+   "C": "Every year",
+   "D": "Every 3 years"
+  },
+  "answer": "A",
+  "explanation": "Reports on technical conventions are due every 6 years; reports on fundamental and governance conventions every 3 years."
+ },
+ {
+  "id": "EHR213-041",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "The Committee of Experts on the Application of Conventions and Recommendations (CEACR) consists of:",
+  "options": {
+   "A": "3 government, 3 employer and 3 worker members",
+   "B": "20 independent jurists appointed for three-year terms",
+   "C": "56 members chosen by the ILC",
+   "D": "the ILO Director-General and his deputies"
+  },
+  "answer": "B",
+  "explanation": "The CEACR, set up in 1926, has 20 eminent independent jurists appointed by the Governing Body for 3-year terms. The 3+3+3 structure with a neutral chair belongs to the Committee on Freedom of Association."
+ },
+ {
+  "id": "EHR213-042",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "CEACR comments on technical questions, which are sent directly to the government and not published in the annual report, are called:",
+  "options": {
+   "A": "observations",
+   "B": "representations",
+   "C": "direct requests",
+   "D": "complaints"
+  },
+  "answer": "C",
+  "explanation": "Direct requests deal with technical questions or ask for more information and go straight to the government. Observations deal with fundamental questions and are published in the CEACR report."
+ },
+ {
+  "id": "EHR213-043",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "A representation under Article 24 of the ILO Constitution can be filed by:",
+  "options": {
+   "A": "any individual worker",
+   "B": "a national court",
+   "C": "the UN Secretary-General",
+   "D": "an employers' or workers' organisation"
+  },
+  "answer": "D",
+  "explanation": "Article 24 representations are filed by employers' or workers' organisations about a ratified convention, and are examined by an ad hoc tripartite committee of the Governing Body."
+ },
+ {
+  "id": "EHR213-044",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "What makes the ILO Committee on Freedom of Association (CFA) special among the supervisory bodies?",
+  "options": {
+   "A": "It can examine complaints whether or not the country has ratified the freedom of association conventions",
+   "B": "It is made up of 20 independent judges",
+   "C": "It can impose fines on governments",
+   "D": "It only deals with complaints from governments"
+  },
+  "answer": "A",
+  "explanation": "The CFA (created 1951; neutral chair plus 3 government, 3 employer, 3 worker members) hears complaints from employers' and workers' organisations even where the country has not ratified the freedom of association conventions, because freedom of association is an ILO constitutional principle."
+ },
+ {
+  "id": "EHR213-045",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "In ILO terms, \"social dialogue\" includes:",
+  "options": {
+   "A": "only court cases between unions and employers",
+   "B": "information sharing, consultation and negotiation between governments, employers and workers",
+   "C": "only discussions inside a government ministry",
+   "D": "only strikes and lockouts"
+  },
+  "answer": "B",
+  "explanation": "Social dialogue covers all types of negotiation, consultation or exchange of information between representatives of governments, employers and workers on issues of common interest."
+ },
+ {
+  "id": "EHR213-046",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "When employers and workers deal with each other directly, for example in company-level collective bargaining without government, the arrangement is called:",
+  "options": {
+   "A": "arbitration",
+   "B": "tripartism",
+   "C": "bipartism",
+   "D": "unilateralism"
+  },
+  "answer": "C",
+  "explanation": "Bipartism is direct dealing between employers and workers. Tripartism adds government as a third, equal partner."
+ },
+ {
+  "id": "EHR213-047",
+  "topic": "3. Policies, Standards and Employment Relations",
+  "question": "Which of these is a role of government in the employment relationship?",
+  "options": {
+   "A": "Owning private enterprises for profit only",
+   "B": "Supplying labour in exchange for wages",
+   "C": "Joining trade unions to bargain for pay",
+   "D": "Making labour laws and acting as mediator in disputes"
+  },
+  "answer": "D",
+  "explanation": "Government acts as legislator, regulator (inspection, union registration), employer of public workers, mediator/conciliator/arbitrator and policy-maker. Supplying labour and joining unions are roles of workers."
+ },
+ {
+  "id": "EHR213-048",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "Nigeria has been a member of the ILO since:",
+  "options": {
+   "A": "1960",
+   "B": "1978",
+   "C": "1999",
+   "D": "1919"
+  },
+  "answer": "A",
+  "explanation": "Nigeria joined the ILO in 1960, the year of independence."
+ },
+ {
+  "id": "EHR213-049",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "Which statement about Nigeria and the ILO fundamental conventions is correct?",
+  "options": {
+   "A": "Nigeria has ratified the fundamental conventions but none of the technical conventions",
+   "B": "Nigeria has ratified all ten fundamental conventions",
+   "C": "Nigeria has ratified none of the fundamental conventions",
+   "D": "Nigeria has ratified only the two OSH conventions"
+  },
+  "answer": "B",
+  "explanation": "Nigeria has ratified all ten fundamental conventions, including C155 (1994) and C187 (2022). Its total is 44 conventions, so it has also ratified technical ones."
+ },
+ {
+  "id": "EHR213-050",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "Nigeria ratified the Violence and Harassment Convention (C190) and the Promotional Framework for OSH Convention (C187) in:",
+  "options": {
+   "A": "2010",
+   "B": "1994",
+   "C": "2022",
+   "D": "1960"
+  },
+  "answer": "C",
+  "explanation": "Both ratifications were deposited with the ILO in November 2022. Nigeria ratified C155 in 1994."
+ },
+ {
+  "id": "EHR213-051",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "Nigeria ratified C143 (Migrant Workers) and C181 (Private Employment Agencies) mainly to:",
+  "options": {
+   "A": "fix a national minimum wage",
+   "B": "ban trade unions in the oil sector",
+   "C": "create the National Industrial Court",
+   "D": "protect Nigerian migrant workers and regulate recruitment agencies"
+  },
+  "answer": "D",
+  "explanation": "Because many Nigerians migrate abroad for work, C143 protects migrant workers and C181 regulates private recruitment agencies. The other options have nothing to do with these conventions."
+ },
+ {
+  "id": "EHR213-052",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "Nigeria's highest tripartite body on labour matters, established in 1955, which advises on ratifying ILO conventions, is the:",
+  "options": {
+   "A": "National Labour Advisory Council",
+   "B": "National Salaries, Incomes and Wages Commission",
+   "C": "National Industrial Court",
+   "D": "Nigeria Social Insurance Trust Fund"
+  },
+  "answer": "A",
+  "explanation": "The National Labour Advisory Council (NLAC) brings together the government, NECA, the NLC and the TUC, and advises on labour laws and ratification of ILO conventions."
+ },
+ {
+  "id": "EHR213-053",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "In Nigeria's tripartite system, the umbrella organisation that represents employers at the ILO and the IOE is the:",
+  "options": {
+   "A": "Trade Union Congress of Nigeria (TUC)",
+   "B": "Nigeria Employers' Consultative Association (NECA)",
+   "C": "Federal Ministry of Labour and Employment",
+   "D": "Nigeria Labour Congress (NLC)"
+  },
+  "answer": "B",
+  "explanation": "NECA, formed in 1957, is the umbrella body of employers in the Organised Private Sector and represents Nigerian employers at the ILO and the IOE. The NLC and TUC represent workers; the Ministry represents government."
+ },
+ {
+  "id": "EHR213-054",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "The Nigeria Labour Congress (NLC) in its present form was established in:",
+  "options": {
+   "A": "1957",
+   "B": "1955",
+   "C": "1978",
+   "D": "2005"
+  },
+  "answer": "C",
+  "explanation": "The NLC was formed on 28 February 1978 at Ibadan, uniting four earlier centres and built on 42 industrial unions. NECA dates from 1957, the TUC from 2005 and the NLAC from 1955."
+ },
+ {
+  "id": "EHR213-055",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "The Trade Union Congress of Nigeria (TUC), formed in 2005, mainly unites:",
+  "options": {
+   "A": "employers' associations",
+   "B": "informal traders only",
+   "C": "state governments",
+   "D": "senior staff unions"
+  },
+  "answer": "D",
+  "explanation": "The TUC mainly brings together senior staff unions. It was formed after the law allowed more than one labour federation, and it is affiliated to the ITUC."
+ },
+ {
+  "id": "EHR213-056",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "Section 254C(2) of Nigeria's Constitution (added in 2010) is important for international labour standards because it:",
+  "options": {
+   "A": "lets the National Industrial Court deal with the application of labour conventions ratified by Nigeria",
+   "B": "abolishes the need for ratification",
+   "C": "makes every ILO convention automatically law in Nigeria",
+   "D": "allows the ILO to try cases in Nigerian courts"
+  },
+  "answer": "A",
+  "explanation": "Section 254C(2) gives the National Industrial Court jurisdiction over matters on the application of any international labour convention, treaty or protocol ratified by Nigeria. It does not make every ILO convention law, and ratification is still required."
+ },
+ {
+  "id": "EHR213-057",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "The National Minimum Wage (Amendment) Act 2024 raised Nigeria's national minimum wage to:",
+  "options": {
+   "A": "₦62,000",
+   "B": "₦70,000",
+   "C": "₦250,000",
+   "D": "₦30,000"
+  },
+  "answer": "B",
+  "explanation": "The Act, signed on 29 July 2024, raised the minimum wage from ₦30,000 to ₦70,000. ₦62,000 was an offer from the government side during talks, and ₦250,000 was organised labour's demand."
+ },
+ {
+  "id": "EHR213-058",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "Under the National Minimum Wage (Amendment) Act 2024, the minimum wage is to be reviewed every:",
+  "options": {
+   "A": "1 year",
+   "B": "5 years",
+   "C": "3 years",
+   "D": "10 years"
+  },
+  "answer": "C",
+  "explanation": "The 2024 Act cut the review period from 5 years to 3 years."
+ },
+ {
+  "id": "EHR213-059",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "The 2024 minimum wage negotiations in Nigeria are an example of tripartism because they involved:",
+  "options": {
+   "A": "only the federal government and the National Assembly",
+   "B": "the ILO and the African Union",
+   "C": "only the NLC and the TUC",
+   "D": "government, organised labour and the organised private sector"
+  },
+  "answer": "D",
+  "explanation": "The tripartite committee set up in January 2024 included the federal and state governments, organised labour (NLC, TUC) and the organised private sector (employers), the three partners promoted by the ILO."
+ },
+ {
+  "id": "EHR213-060",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "Which Nigerian law provides compensation for workplace injury, disease and death through the Nigeria Social Insurance Trust Fund (NSITF)?",
+  "options": {
+   "A": "Employee's Compensation Act 2010",
+   "B": "Trafficking in Persons (Prohibition) Enforcement and Administration Act 2015",
+   "C": "National Minimum Wage (Amendment) Act 2024",
+   "D": "Child's Rights Act 2003"
+  },
+  "answer": "A",
+  "explanation": "The Employee's Compensation Act 2010 provides compensation for work-related injury, disease and death through the NSITF. It is part of Nigeria's OSH framework alongside the Factories Act."
+ },
+ {
+  "id": "EHR213-061",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "Nigeria's first National Industrial Relations Policy (launched May 2026) rests on which three pillars?",
+  "options": {
+   "A": "Wages; pensions; housing",
+   "B": "Social dialogue; rights at work; productivity and competitiveness",
+   "C": "Employment; social protection; gender equality",
+   "D": "Strikes; lockouts; arbitration"
+  },
+  "answer": "B",
+  "explanation": "The policy's three pillars are social dialogue, rights at work, and productivity and competitiveness. It was launched in Abuja with ILO support and the agreement of government, NECA, the NLC and the TUC."
+ },
+ {
+  "id": "EHR213-062",
+  "topic": "4. Institutional Impact on Labour Practices",
+  "question": "Which of the following is a major challenge to implementing international labour standards in Nigeria?",
+  "options": {
+   "A": "Nigeria has ratified no ILO conventions",
+   "B": "Nigeria is not a member of the ILO",
+   "C": "A very large informal economy outside the reach of labour law and inspection",
+   "D": "Nigeria has no trade unions"
+  },
+  "answer": "C",
+  "explanation": "About 93% of employment in Nigeria is informal, mostly outside labour law and inspection. Other challenges include slow domestication, old laws, weak inspection and late reporting. Nigeria is an ILO member with 44 ratified conventions and active unions."
+ },
+ {
+  "id": "EHR213-063",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "The term \"race to the bottom\" in the globalisation debate means:",
+  "options": {
+   "A": "workers moving to countries with the highest wages",
+   "B": "firms competing to pay the highest wages",
+   "C": "unions competing to recruit members",
+   "D": "countries cutting labour standards to attract investment"
+  },
+  "answer": "D",
+  "explanation": "A race to the bottom is when countries compete for investment by offering cheaper, less-regulated labour, lowering standards for everyone."
+ },
+ {
+  "id": "EHR213-064",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "Globalisation can weaken trade unions' bargaining power mainly because:",
+  "options": {
+   "A": "capital is mobile and firms can relocate, while labour is much less mobile",
+   "B": "globalisation abolishes collective bargaining by law",
+   "C": "multinationals must employ only union members",
+   "D": "unions are banned by the ILO"
+  },
+  "answer": "A",
+  "explanation": "Firms can move production to other countries, while workers cannot easily follow. That threat weakens unions' leverage in bargaining."
+ },
+ {
+  "id": "EHR213-065",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "The ILO declaration of 2008 that made decent work central to the ILO's response to globalisation is the:",
+  "options": {
+   "A": "Declaration of Philadelphia",
+   "B": "Declaration on Social Justice for a Fair Globalization",
+   "C": "MNE Declaration",
+   "D": "Centenary Declaration for the Future of Work"
+  },
+  "answer": "B",
+  "explanation": "The 2008 Declaration on Social Justice for a Fair Globalization formally adopted the Decent Work Agenda. Philadelphia is 1944, the Centenary Declaration 2019 and the MNE Declaration 1977."
+ },
+ {
+  "id": "EHR213-066",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "An agreement between a Global Union Federation and a multinational company to respect labour standards across all its operations is called a:",
+  "options": {
+   "A": "bilateral investment treaty",
+   "B": "collective agreement at plant level",
+   "C": "global framework agreement",
+   "D": "ILO convention"
+  },
+  "answer": "C",
+  "explanation": "Global framework agreements are signed between a GUF and a multinational and apply across the company's operations worldwide."
+ },
+ {
+  "id": "EHR213-067",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "Informal employment refers to work that:",
+  "options": {
+   "A": "is always illegal",
+   "B": "is done only by self-employed professionals such as lawyers",
+   "C": "is done only in government offices",
+   "D": "is not covered, in law or in practice, by labour law, social protection or employment benefits"
+  },
+  "answer": "D",
+  "explanation": "Informal employment is work not covered (or not adequately covered) by labour law, social protection or benefits. It is not necessarily illegal, and it can exist even inside formal firms."
+ },
+ {
+  "id": "EHR213-068",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "About what share of employment in Nigeria is informal?",
+  "options": {
+   "A": "About 93%",
+   "B": "About 25%",
+   "C": "About 50%",
+   "D": "About 10%"
+  },
+  "answer": "A",
+  "explanation": "About 93% of Nigerian employment is informal (2024 figure), far above the world average of nearly 58%."
+ },
+ {
+  "id": "EHR213-069",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "Which ILO instrument (2015) gives guidance on the transition from the informal to the formal economy?",
+  "options": {
+   "A": "Convention No. 1",
+   "B": "Recommendation No. 204",
+   "C": "Convention No. 87",
+   "D": "Recommendation No. 206"
+  },
+  "answer": "B",
+  "explanation": "R204 (2015) covers the transition from the informal to the formal economy. R206 accompanies C190 on violence and harassment, C87 is on freedom of association, and C1 on hours of work."
+ },
+ {
+  "id": "EHR213-070",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "The 2013 Rana Plaza disaster, which drew global attention to supply-chain labour standards, happened in:",
+  "options": {
+   "A": "China",
+   "B": "Nigeria",
+   "C": "Bangladesh",
+   "D": "Brazil"
+  },
+  "answer": "C",
+  "explanation": "Rana Plaza, a building housing garment factories in Bangladesh, collapsed on 24 April 2013, killing more than 1,100 workers. It led to the Accord on Fire and Building Safety in Bangladesh."
+ },
+ {
+  "id": "EHR213-071",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "The ILO Tripartite Declaration of Principles concerning Multinational Enterprises and Social Policy (MNE Declaration) was first adopted in:",
+  "options": {
+   "A": "2011",
+   "B": "1919",
+   "C": "1998",
+   "D": "1977"
+  },
+  "answer": "D",
+  "explanation": "The MNE Declaration was adopted by the Governing Body in 1977 and most recently amended in 2022. 2011 is the year the UN Guiding Principles on Business and Human Rights were endorsed."
+ },
+ {
+  "id": "EHR213-072",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "The UN Guiding Principles on Business and Human Rights (2011) are built on the framework:",
+  "options": {
+   "A": "Protect, Respect and Remedy",
+   "B": "Employment, Protection and Dialogue",
+   "C": "Plan, Do and Check",
+   "D": "Ratify, Report and Review"
+  },
+  "answer": "A",
+  "explanation": "The framework is Protect (the state's duty), Respect (business responsibility) and Remedy (access to remedies for victims)."
+ },
+ {
+  "id": "EHR213-073",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "A weakness of relying on corporate codes of conduct and social audits in supply chains is that:",
+  "options": {
+   "A": "they can only be enforced by the ILO",
+   "B": "audits can be superficial and codes rarely reach lower tiers of suppliers",
+   "C": "they are legally binding treaties",
+   "D": "they ban all foreign investment"
+  },
+  "answer": "B",
+  "explanation": "Voluntary codes and audits are often superficial or announced in advance, seldom reach lower-tier suppliers and rarely involve workers. This is why some countries have moved to mandatory due diligence laws."
+ },
+ {
+  "id": "EHR213-074",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "Decent work is best defined as:",
+  "options": {
+   "A": "a job that pays at least the minimum wage",
+   "B": "work in the public service only",
+   "C": "productive work for women and men in conditions of freedom, equity, security and human dignity",
+   "D": "any paid job, whatever the conditions"
+  },
+  "answer": "C",
+  "explanation": "Decent work means productive work in conditions of freedom, equity, security and human dignity. A job with no contract, unsafe conditions and no voice is not decent work."
+ },
+ {
+  "id": "EHR213-075",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "The Decent Work Agenda was first launched in 1999 by ILO Director-General:",
+  "options": {
+   "A": "Samuel Gompers",
+   "B": "Albert Thomas",
+   "C": "Gilbert F. Houngbo",
+   "D": "Juan Somavia"
+  },
+  "answer": "D",
+  "explanation": "Juan Somavia set out decent work in his 1999 report to the International Labour Conference. It was formally adopted in the 2008 Social Justice Declaration."
+ },
+ {
+  "id": "EHR213-076",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "Which UN Sustainable Development Goal calls for full and productive employment and decent work for all?",
+  "options": {
+   "A": "SDG 8",
+   "B": "SDG 4",
+   "C": "SDG 1",
+   "D": "SDG 13"
+  },
+  "answer": "A",
+  "explanation": "SDG 8 calls for sustained, inclusive and sustainable economic growth, full and productive employment and decent work for all. Its target 8.7 deals with child labour and forced labour."
+ },
+ {
+  "id": "EHR213-077",
+  "topic": "5. Contemporary Challenges and Future Directions",
+  "question": "The ILO convention adopted in 2026 as the first international standard for people working through digital labour platforms is:",
+  "options": {
+   "A": "C192, Biological Hazards",
+   "B": "C193, Decent Work in the Platform Economy",
+   "C": "C190, Violence and Harassment",
+   "D": "C155, Occupational Safety and Health"
+  },
+  "answer": "B",
+  "explanation": "C193 (2026) extends fundamental rights, OSH, protection on deactivation, data protection and safeguards on algorithms to platform workers regardless of their employment status. C192 (2025) covers biological hazards and C190 (2019) violence and harassment."
+ }
+]

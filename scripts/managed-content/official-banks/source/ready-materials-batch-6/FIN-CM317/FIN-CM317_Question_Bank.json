@@ -1,0 +1,1907 @@
+[
+ {
+  "id": "FIN317-001",
+  "topic": "1. The Entrepreneurial Process and Entrepreneurial Finance",
+  "question": "Entrepreneurial finance is best described as the application of financial tools to:",
+  "options": {
+   "A": "The day-to-day lending decisions of large commercial banks",
+   "B": "The creation, growth, financing and exit of new and young ventures",
+   "C": "The trading of foreign currencies by a central bank",
+   "D": "The management of government revenue and public spending"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Entrepreneurial finance applies and adapts financial tools and principles to the creation, growth, financing and exit of new and young ventures. Bank lending, public finance and central-bank currency trading are other fields of finance."
+ },
+ {
+  "id": "FIN317-002",
+  "topic": "1. The Entrepreneurial Process and Entrepreneurial Finance",
+  "question": "Compared with a large listed company, a new venture typically has:",
+  "options": {
+   "A": "Little track record and no market price for its shares",
+   "B": "Many shareholders and audited public reports",
+   "C": "Easy access to bond issues on the stock exchange",
+   "D": "Lower risk because its activities are diversified"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A new venture has little or no track record and its shares have no market price, so its value must be estimated. Many shareholders, public reports, bond access and diversification describe a large listed company."
+ },
+ {
+  "id": "FIN317-003",
+  "topic": "1. The Entrepreneurial Process and Entrepreneurial Finance",
+  "question": "Which is the correct order of the stages of the entrepreneurial process?",
+  "options": {
+   "A": "Launch, opportunity, resources, plan, harvest and growth",
+   "B": "Plan, harvest, opportunity, launch, resources and growth",
+   "C": "Resources, launch, opportunity, plan, growth and harvest",
+   "D": "Opportunity, plan, resources, launch, growth and harvest"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The process runs from identifying and evaluating the opportunity, to developing the concept and plan, acquiring resources, launching and managing the venture, and finally growing and harvesting (exiting) it."
+ },
+ {
+  "id": "FIN317-004",
+  "topic": "1. The Entrepreneurial Process and Entrepreneurial Finance",
+  "question": "In the venture life cycle, seed financing is mainly associated with the:",
+  "options": {
+   "A": "Development stage",
+   "B": "Survival stage",
+   "C": "Early-maturity stage",
+   "D": "Rapid-growth stage"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Seed financing funds the development stage, when the idea is turned into a business concept or prototype. It is the riskiest money, so it comes mainly from the founder, family and friends."
+ },
+ {
+  "id": "FIN317-005",
+  "topic": "1. The Entrepreneurial Process and Entrepreneurial Finance",
+  "question": "First-round financing, usually the first large external equity from venture capitalists, is typical of the:",
+  "options": {
+   "A": "Survival stage",
+   "B": "Early-maturity stage",
+   "C": "Development stage",
+   "D": "Harvest stage"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "First-round financing helps the venture through the survival stage, when revenue is growing but often not yet enough to cover costs."
+ },
+ {
+  "id": "FIN317-006",
+  "topic": "1. The Entrepreneurial Process and Entrepreneurial Finance",
+  "question": "Mezzanine (bridge) financing is used mainly to:",
+  "options": {
+   "A": "Fund the building of the first prototype",
+   "B": "Pay the founder's personal living expenses",
+   "C": "Prepare the venture for a public offering or sale",
+   "D": "Replace the founder's savings at the idea stage"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Mezzanine or bridge financing comes during rapid growth and prepares the venture for a public offering or a sale. Prototype funding belongs to the development (seed) stage."
+ },
+ {
+  "id": "FIN317-007",
+  "topic": "1. The Entrepreneurial Process and Entrepreneurial Finance",
+  "question": "The principle 'accounting is the language of business, but cash is its currency' warns that:",
+  "options": {
+   "A": "Accounting profit is the only measure investors care about",
+   "B": "A venture can report a profit and still fail by running out of cash",
+   "C": "Ventures should stop preparing financial statements",
+   "D": "Cash balances never matter if sales are rising"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A venture can report a profit and still fail by running out of cash. Profit is measured on an accrual basis, but bills are paid in cash, so growing sales and profit do not protect a venture whose cash runs out."
+ },
+ {
+  "id": "FIN317-008",
+  "topic": "1. The Entrepreneurial Process and Entrepreneurial Finance",
+  "question": "A venture creates value for its owners when:",
+  "options": {
+   "A": "The present value of its future cash flows exceeds the money invested",
+   "B": "Its reported sales this year are much higher than in the previous year",
+   "C": "It borrows more money than it needs for operations",
+   "D": "Its founders own every share in the business"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Value is created when the present value of the expected future cash flows is greater than the money invested. Higher sales or more borrowing do not by themselves create value."
+ },
+ {
+  "id": "FIN317-009",
+  "topic": "1. The Entrepreneurial Process and Entrepreneurial Finance",
+  "question": "Selling a venture to a larger company in the same industry is an exit route called a:",
+  "options": {
+   "A": "Liquidation",
+   "B": "Seed round",
+   "C": "Initial public offering",
+   "D": "Trade sale"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A trade sale (acquisition) is the sale of the venture to another company, often a larger firm in the same industry. An IPO sells shares to the public; liquidation closes the business and sells its assets."
+ },
+ {
+  "id": "FIN317-010",
+  "topic": "1. The Entrepreneurial Process and Entrepreneurial Finance",
+  "question": "A management buy-out (MBO) occurs when:",
+  "options": {
+   "A": "A bank takes over the business for unpaid debts",
+   "B": "The business lists its shares on a stock exchange",
+   "C": "The business is sold to its own managers",
+   "D": "The business is closed and its assets sold off"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In a management buy-out the existing managers buy the business, often using borrowed funds."
+ },
+ {
+  "id": "FIN317-011",
+  "topic": "1. The Entrepreneurial Process and Entrepreneurial Finance",
+  "question": "Why do early-stage investors demand a larger share of ownership for each naira they invest?",
+  "options": {
+   "A": "Early ventures are required by law to give away most of their shares",
+   "B": "Risk is highest at the earliest stages, so required returns are higher",
+   "C": "Early investors provide money that never needs to earn a return",
+   "D": "Founders at early stages usually want to give up control"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The earlier the stage, the higher the risk of failure. Investors therefore require higher returns, which means a larger ownership share for the same investment."
+ },
+ {
+  "id": "FIN317-012",
+  "topic": "2. Developing the Business Idea and the Business Plan",
+  "question": "Which statement best distinguishes a business opportunity from a business idea?",
+  "options": {
+   "A": "An opportunity has paying demand, can be profitable and is timely",
+   "B": "An idea always needs more capital than an opportunity",
+   "C": "An opportunity is any idea the founder finds exciting",
+   "D": "An idea is registered with the CAC but an opportunity is not"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A business opportunity is an idea that meets a real need, has enough paying customers, can be delivered at a profit and can be started within a reasonable time. Every opportunity starts as an idea, but not every idea is an opportunity."
+ },
+ {
+  "id": "FIN317-013",
+  "topic": "2. Developing the Business Idea and the Business Plan",
+  "question": "Which of the following is a source of business ideas?",
+  "options": {
+   "A": "The founder's tax identification number",
+   "B": "Problems and unmet needs people face every day",
+   "C": "The audited accounts of the Central Bank",
+   "D": "The minimum share capital set by CAMA"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Everyday problems and unmet needs are a key source of business ideas, along with market gaps, changes in technology or policy, the founder's skills, unused resources and customers' complaints."
+ },
+ {
+  "id": "FIN317-014",
+  "topic": "2. Developing the Business Idea and the Business Plan",
+  "question": "Testing whether there is demand, who the customers are and what they will pay is part of:",
+  "options": {
+   "A": "Technical feasibility",
+   "B": "Legal registration",
+   "C": "Market feasibility",
+   "D": "Organisational feasibility"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Market feasibility asks whether there is demand, who and how many the customers are, what they will pay and who the competitors are. Technical feasibility asks whether the product can be made or delivered."
+ },
+ {
+  "id": "FIN317-015",
+  "topic": "2. Developing the Business Idea and the Business Plan",
+  "question": "Estimating start-up costs, expected profit and the break-even point belongs to which part of a feasibility study?",
+  "options": {
+   "A": "Financial feasibility",
+   "B": "Technical feasibility",
+   "C": "Organisational feasibility",
+   "D": "Market feasibility"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Financial feasibility estimates how much money is needed, the expected revenue, costs and profit, when the venture will break even and whether it can raise the money."
+ },
+ {
+  "id": "FIN317-016",
+  "topic": "2. Developing the Business Idea and the Business Plan",
+  "question": "In a SWOT analysis, which pair is EXTERNAL to the venture?",
+  "options": {
+   "A": "Opportunities and threats",
+   "B": "Strengths and weaknesses",
+   "C": "Weaknesses and threats",
+   "D": "Strengths and opportunities"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Opportunities and threats come from outside the venture, such as the market, competitors and government policy. Strengths and weaknesses are internal."
+ },
+ {
+  "id": "FIN317-017",
+  "topic": "2. Developing the Business Idea and the Business Plan",
+  "question": "A minimum viable product (MVP) is:",
+  "options": {
+   "A": "The minimum stock a venture must keep in its warehouse",
+   "B": "The final, fully featured version of a product sold at the highest price",
+   "C": "The simplest version of a product that can be tested with real customers",
+   "D": "The smallest loan a bank will grant to a new venture"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An MVP is the simplest version of a product that can be sold or tested with real customers, so the founder learns cheaply whether people want it."
+ },
+ {
+  "id": "FIN317-018",
+  "topic": "2. Developing the Business Idea and the Business Plan",
+  "question": "A business model explains mainly:",
+  "options": {
+   "A": "How a venture prepares its tax computation each year",
+   "B": "How a venture creates, delivers and captures value",
+   "C": "How a venture registers its business name with the CAC",
+   "D": "How a venture designs its company logo and colours"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A business model explains how the venture creates, delivers and captures value: who the customer is, what problem is solved, how the product reaches customers and how the venture makes money."
+ },
+ {
+  "id": "FIN317-019",
+  "topic": "2. Developing the Business Idea and the Business Plan",
+  "question": "Offering a basic version of an app free and charging for upgraded features is which revenue model?",
+  "options": {
+   "A": "Commission",
+   "B": "Freemium",
+   "C": "Licensing",
+   "D": "Advertising"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Freemium gives a basic version free and charges for paid upgrades. A commission model earns a fee on transactions; licensing charges for the right to use intellectual property."
+ },
+ {
+  "id": "FIN317-020",
+  "topic": "2. Developing the Business Idea and the Business Plan",
+  "question": "The section of a business plan that is written last but placed first is the:",
+  "options": {
+   "A": "Appendices",
+   "B": "Financial plan",
+   "C": "Operations plan",
+   "D": "Executive summary"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The executive summary is a short overview of the whole plan and the funding request. It is written last, after the rest is complete, but placed first because investors read it first."
+ },
+ {
+  "id": "FIN317-021",
+  "topic": "2. Developing the Business Idea and the Business Plan",
+  "question": "Which of these is NOT a purpose of a business plan?",
+  "options": {
+   "A": "To measure later performance against the plan",
+   "B": "To replace the need for any financial records",
+   "C": "To help raise finance from lenders and investors",
+   "D": "To guide the founders with targets and a roadmap"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Replacing financial records is not a purpose of a business plan. A business plan helps raise finance, guides the founders, tests the idea on paper and provides targets to measure performance."
+ },
+ {
+  "id": "FIN317-022",
+  "topic": "2. Developing the Business Idea and the Business Plan",
+  "question": "In a pitch deck, the 'ask' refers to:",
+  "options": {
+   "A": "The list of problems the venture's product will solve",
+   "B": "The questions the founder asks customers in market research",
+   "C": "The amount of money sought and what the investor gets in return",
+   "D": "The price the venture asks customers to pay for its product"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The ask states the amount of money the venture is seeking and what is offered in return, such as a share of ownership."
+ },
+ {
+  "id": "FIN317-023",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "Under CAMA 2020, the minimum number of persons who can form a private company in Nigeria is:",
+  "options": {
+   "A": "Twenty",
+   "B": "One",
+   "C": "Two",
+   "D": "Seven"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "CAMA 2020 allows one person to form a private company. A public company needs at least two shareholders."
+ },
+ {
+  "id": "FIN317-024",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "The minimum issued share capital of a private company under CAMA 2020 is:",
+  "options": {
+   "A": "₦10,000",
+   "B": "₦100,000",
+   "C": "₦1,000,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Under CAMA 2020 the minimum issued share capital is ₦100,000 for a private company and ₦2,000,000 for a public company."
+ },
+ {
+  "id": "FIN317-025",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "Which is one of the conditions for a 'small company' under CAMA 2020?",
+  "options": {
+   "A": "Turnover of not more than ₦120 million",
+   "B": "Net assets of at least ₦60 million",
+   "C": "At least one foreign shareholder",
+   "D": "Turnover of not more than ₦500 million"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A CAMA small company is a private company with turnover of not more than ₦120 million and net assets of not more than ₦60 million, no foreign, government or government-corporation shareholder, and directors holding at least 51% of its shares."
+ },
+ {
+  "id": "FIN317-026",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "Which of the following is NOT required of a small company under CAMA 2020?",
+  "options": {
+   "A": "Appointing auditors",
+   "B": "Having no foreign shareholder",
+   "C": "Having directors hold at least 51% of shares",
+   "D": "Being a private company"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A small company need not appoint auditors, may have one director and need not appoint a company secretary. Being private, having no foreign shareholder and directors holding at least 51% are conditions of small-company status."
+ },
+ {
+  "id": "FIN317-027",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "Asking customers to pay deposits in advance and buying equipment only when needed are examples of:",
+  "options": {
+   "A": "Mezzanine finance",
+   "B": "Venture capital",
+   "C": "An initial public offering",
+   "D": "Bootstrapping"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Bootstrapping means starting and growing with very little outside money by using the founder's own resources and the business's own cash flow, for example customer advances, trade credit and renting instead of buying."
+ },
+ {
+  "id": "FIN317-028",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "The main difference between a business angel and a venture capitalist is that the angel:",
+  "options": {
+   "A": "Is a government agency that gives grants to start-ups",
+   "B": "Invests only in companies listed on the stock exchange",
+   "C": "Invests personal money, while a VC invests money pooled in a fund",
+   "D": "Only lends money and never takes shares in a venture"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A business angel is a wealthy individual investing his or her own money, usually for shares, and often bringing advice and contacts. A venture capitalist manages money pooled from investors in a fund."
+ },
+ {
+  "id": "FIN317-029",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "In a venture capital fund, the limited partners (LPs) are:",
+  "options": {
+   "A": "The managers who choose and monitor the investments",
+   "B": "The investors who provide most of the fund's money",
+   "C": "The founders of the ventures that receive funding",
+   "D": "The banks that lend to the fund's portfolio firms"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The VC firm is the general partner that manages the fund. Limited partners, such as pension funds, insurers and wealthy individuals, provide most of the money."
+ },
+ {
+  "id": "FIN317-030",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "The share of a VC fund's profits paid to the fund managers (often about 20%) is called:",
+  "options": {
+   "A": "Carried interest",
+   "B": "Management fee",
+   "C": "Retention ratio",
+   "D": "Seed capital"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Carried interest is the managers' share of the fund's profits, often about 20%. The management fee, often about 2% of the fund a year, is paid separately."
+ },
+ {
+  "id": "FIN317-031",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "Venture capitalists release money in rounds when milestones are met mainly to:",
+  "options": {
+   "A": "Avoid having to sit on the board of the venture",
+   "B": "Reduce their risk if the venture fails to perform",
+   "C": "Increase the founder's share of ownership",
+   "D": "Comply with the stock exchange listing rules"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Staged investment reduces the VC's risk: if the venture misses its milestones, the VC can refuse to fund later rounds."
+ },
+ {
+  "id": "FIN317-032",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "Under the SEC Rules on Crowdfunding (2021), the maximum a SMALL enterprise may raise in 12 months is:",
+  "options": {
+   "A": "₦50 million",
+   "B": "₦100 million",
+   "C": "₦120 million",
+   "D": "₦70 million"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The 2021 Rules cap fundraising in any 12 months at ₦50 million for a micro enterprise, ₦70 million for a small enterprise and ₦100 million for a medium enterprise."
+ },
+ {
+  "id": "FIN317-033",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "Under the SEC Rules on Crowdfunding (2021), a retail investor may invest in a calendar year no more than:",
+  "options": {
+   "A": "50% of his or her total savings",
+   "B": "10% of his or her net annual income",
+   "C": "25% of the amount the company is raising",
+   "D": "₦1 million regardless of income"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A retail investor may not invest more than 10% of his or her net annual income in a calendar year. Sophisticated, high-net-worth and qualified institutional investors are not subject to this limit."
+ },
+ {
+  "id": "FIN317-034",
+  "topic": "3. Organising and Financing a New Venture",
+  "question": "The Development Bank of Nigeria (DBN) supports MSMEs by:",
+  "options": {
+   "A": "Registering new businesses on behalf of the CAC",
+   "B": "Buying shares in companies listed on the stock exchange",
+   "C": "Lending directly to each MSME that applies at its branches",
+   "D": "Providing funds and guarantees to banks that then lend to MSMEs"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "DBN, operational since 2017, is a wholesale development finance institution. It does not lend directly to firms; it provides funds and partial credit guarantees to participating financial institutions, which lend to MSMEs."
+ },
+ {
+  "id": "FIN317-035",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "The statement that shows a venture's assets, liabilities and equity at a point in time is the:",
+  "options": {
+   "A": "Cash budget",
+   "B": "Income statement",
+   "C": "Statement of financial position",
+   "D": "Statement of cash flows"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The statement of financial position (balance sheet) is a snapshot of what the venture owns and owes and the owners' equity at one date. The income statement and cash flow statement cover a period."
+ },
+ {
+  "id": "FIN317-036",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Which of these explains why profit is not the same as cash flow?",
+  "options": {
+   "A": "Depreciation is always paid in cash each month",
+   "B": "Loans received are recorded as revenue in the income statement",
+   "C": "All sales are made for immediate cash payment",
+   "D": "Revenue is recorded when earned, even if cash is received later"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Under accrual accounting, revenue is recorded when earned and expenses when incurred, not when cash moves. Credit sales and non-cash depreciation therefore make profit differ from cash."
+ },
+ {
+  "id": "FIN317-037",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Buying a delivery van for cash appears in the statement of cash flows under:",
+  "options": {
+   "A": "Financing activities",
+   "B": "Owners' equity",
+   "C": "Operating activities",
+   "D": "Investing activities"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Buying or selling long-term assets such as vehicles and equipment is an investing activity."
+ },
+ {
+  "id": "FIN317-038",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Receiving a new bank loan is shown in the statement of cash flows under:",
+  "options": {
+   "A": "Financing activities",
+   "B": "Gross profit",
+   "C": "Investing activities",
+   "D": "Operating activities"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cash from owners and lenders, loan repayments and dividends are financing activities."
+ },
+ {
+  "id": "FIN317-039",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "The accounting equation is:",
+  "options": {
+   "A": "Liabilities = Assets + Equity",
+   "B": "Assets = Revenue − Expenses",
+   "C": "Equity = Assets + Liabilities",
+   "D": "Assets = Liabilities + Equity"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Assets = Liabilities + Equity: everything the venture owns is financed either by what it owes or by the owners' funds."
+ },
+ {
+  "id": "FIN317-040",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Zeal Foods' revenue rose from ₦40,000,000 in 2025 to ₦50,000,000 in 2026. In a horizontal analysis the percentage change is:",
+  "options": {
+   "A": "25%",
+   "B": "10%",
+   "C": "80%",
+   "D": "20%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Percentage change = (current − base) ÷ base × 100 = (50,000,000 − 40,000,000) ÷ 40,000,000 × 100 = 25%. Dividing by the current year (20%) is the common trap."
+ },
+ {
+  "id": "FIN317-041",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Cost of sales rose from ₦24,000,000 to ₦31,000,000 while sales rose by 25%. The change in cost of sales and its meaning is:",
+  "options": {
+   "A": "7.0%, the same as sales, so the gross margin is unchanged",
+   "B": "29.2%, faster than sales, so the gross margin fell",
+   "C": "29.2%, slower than sales, so the gross margin rose",
+   "D": "22.6%, slower than sales, so the gross margin rose"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Change = (31,000,000 − 24,000,000) ÷ 24,000,000 × 100 = 29.2%. Costs grew faster than sales (25%), so gross profit grew only 18.75% and the gross margin fell from 40% to 38%."
+ },
+ {
+  "id": "FIN317-042",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "In a vertical analysis of the income statement, each item is expressed as a percentage of:",
+  "options": {
+   "A": "Equity",
+   "B": "Revenue (sales)",
+   "C": "Net profit",
+   "D": "Total assets"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In a common-size income statement, revenue is 100% and every other line is shown as a percentage of it. For the balance sheet, the base is total assets."
+ },
+ {
+  "id": "FIN317-043",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Zeal Foods had 2026 revenue of ₦50,000,000 and net profit of ₦4,200,000. In a common-size income statement, net profit is:",
+  "options": {
+   "A": "4.2%",
+   "B": "8.4%",
+   "C": "84%",
+   "D": "12.0%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Net profit as a percentage of revenue = 4,200,000 ÷ 50,000,000 × 100 = 8.4%."
+ },
+ {
+  "id": "FIN317-044",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Zeal Foods has inventory of ₦8,000,000 and total assets of ₦40,000,000. In a common-size statement of financial position, inventory is:",
+  "options": {
+   "A": "20% of total assets",
+   "B": "40% of total assets",
+   "C": "8% of total assets",
+   "D": "16% of total assets"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "In a common-size balance sheet the base is total assets: 8,000,000 ÷ 40,000,000 × 100 = 20%."
+ },
+ {
+  "id": "FIN317-045",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Using 2025 as the base year (= 100), Zeal Foods' 2026 revenue of ₦50m against ₦40m in 2025 gives a trend index of:",
+  "options": {
+   "A": "125",
+   "B": "150",
+   "C": "25",
+   "D": "80"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Trend index = current ÷ base × 100 = 50 ÷ 40 × 100 = 125."
+ },
+ {
+  "id": "FIN317-046",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Which is a limitation of financial statement analysis?",
+  "options": {
+   "A": "Inflation has no effect on reported figures",
+   "B": "Ratios always reveal the cause of a problem",
+   "C": "Figures are historical and the future may differ",
+   "D": "All firms use identical accounting policies"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Statements are historical, accounting policies differ, inflation distorts figures and small ventures may keep poor records. Ratios show symptoms, not causes."
+ },
+ {
+  "id": "FIN317-047",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Zeal Foods has current assets of ₦16m (including inventory of ₦8m) and current liabilities of ₦8m. Its quick (acid-test) ratio is:",
+  "options": {
+   "A": "1.0 times",
+   "B": "3.0 times",
+   "C": "0.5 times",
+   "D": "2.0 times"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Quick ratio = (current assets − inventory) ÷ current liabilities = (16 − 8) ÷ 8 = 1.0 times. The current ratio, including inventory, is 2.0."
+ },
+ {
+  "id": "FIN317-048",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "The quick ratio leaves out inventory because inventory is:",
+  "options": {
+   "A": "The least liquid current asset",
+   "B": "Always valued at zero",
+   "C": "Not owned by the venture",
+   "D": "A non-current liability"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Inventory must first be sold and then collected before it becomes cash, so it is the least liquid current asset."
+ },
+ {
+  "id": "FIN317-049",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Cost of sales is ₦31m and inventory is ₦8m. The inventory turnover and days inventory are:",
+  "options": {
+   "A": "3.875 times and 58.9 days",
+   "B": "3.875 times and 94.2 days",
+   "C": "6.25 times and 58.4 days",
+   "D": "0.26 times and 1,404 days"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Inventory turnover = cost of sales ÷ inventory = 31 ÷ 8 = 3.875 times. Days inventory = 365 ÷ 3.875 = 94.2 days."
+ },
+ {
+  "id": "FIN317-050",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Receivables are ₦6m and annual sales are ₦50m. The receivables collection period (365-day year) is:",
+  "options": {
+   "A": "30.0 days",
+   "B": "58.9 days",
+   "C": "43.8 days",
+   "D": "83.3 days"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Collection period = receivables ÷ sales × 365 = 6 ÷ 50 × 365 = 43.8 days."
+ },
+ {
+  "id": "FIN317-051",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Total liabilities are ₦20m, equity is ₦20m and total assets are ₦40m. The debt ratio is:",
+  "options": {
+   "A": "100%",
+   "B": "200%",
+   "C": "25%",
+   "D": "50%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Debt ratio = total liabilities ÷ total assets = 20 ÷ 40 = 50%. The debt-to-equity ratio would be 20 ÷ 20 = 1.0."
+ },
+ {
+  "id": "FIN317-052",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "EBIT is ₦7.5m and interest is ₦1.5m. Times interest earned is:",
+  "options": {
+   "A": "11.25 times",
+   "B": "0.2 times",
+   "C": "6 times",
+   "D": "5 times"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Times interest earned = EBIT ÷ interest = 7.5 ÷ 1.5 = 5 times. It shows how many times the profit before interest covers the interest bill."
+ },
+ {
+  "id": "FIN317-053",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "A venture has a net profit margin of 8.4%, total asset turnover of 1.25 and an equity multiplier of 2. Using DuPont analysis, its ROE is:",
+  "options": {
+   "A": "4.2%",
+   "B": "21%",
+   "C": "10.5%",
+   "D": "11.65%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "ROE = net profit margin × total asset turnover × equity multiplier = 8.4% × 1.25 × 2 = 21%. Margin × turnover alone (10.5%) is the ROA."
+ },
+ {
+  "id": "FIN317-054",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "A product sells for ₦2,500 with variable cost of ₦1,500 per unit. Fixed costs are ₦6,000,000. The break-even point in units is:",
+  "options": {
+   "A": "6,000 units",
+   "B": "4,000 units",
+   "C": "15,000 units",
+   "D": "2,400 units"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Contribution = 2,500 − 1,500 = ₦1,000. Break-even units = fixed costs ÷ contribution = 6,000,000 ÷ 1,000 = 6,000 units. Dividing by the price (2,400) or by the variable cost (4,000) is wrong."
+ },
+ {
+  "id": "FIN317-055",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Using the same data (price ₦2,500, variable cost ₦1,500, fixed costs ₦6,000,000), break-even revenue is:",
+  "options": {
+   "A": "₦9,000,000",
+   "B": "₦10,000,000",
+   "C": "₦6,000,000",
+   "D": "₦15,000,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Contribution margin ratio = 1,000 ÷ 2,500 = 40%. Break-even revenue = 6,000,000 ÷ 0.40 = ₦15,000,000 (also 6,000 units × ₦2,500)."
+ },
+ {
+  "id": "FIN317-056",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Fixed costs of ₦6,000,000 include ₦1,000,000 depreciation; contribution is ₦1,000 a unit. The cash break-even point is:",
+  "options": {
+   "A": "1,000 units",
+   "B": "6,000 units",
+   "C": "5,000 units",
+   "D": "7,000 units"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cash break-even = (fixed costs − non-cash depreciation) ÷ contribution = (6,000,000 − 1,000,000) ÷ 1,000 = 5,000 units. It is lower than accounting break-even because depreciation needs no cash."
+ },
+ {
+  "id": "FIN317-057",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "With fixed costs of ₦6,000,000 and contribution of ₦1,000 a unit, the sales needed for a profit of ₦2,000,000 are:",
+  "options": {
+   "A": "4,000 units",
+   "B": "6,000 units",
+   "C": "2,000 units",
+   "D": "8,000 units"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Units for target profit = (fixed costs + target profit) ÷ contribution = (6,000,000 + 2,000,000) ÷ 1,000 = 8,000 units."
+ },
+ {
+  "id": "FIN317-058",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "At 10,000 units, contribution is ₦10,000,000 and fixed costs are ₦6,000,000. The degree of operating leverage is:",
+  "options": {
+   "A": "1.67",
+   "B": "0.4",
+   "C": "0.6",
+   "D": "2.5"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "EBIT = 10,000,000 − 6,000,000 = ₦4,000,000. DOL = contribution ÷ EBIT = 10,000,000 ÷ 4,000,000 = 2.5, so a 10% rise in sales raises EBIT by 25%."
+ },
+ {
+  "id": "FIN317-059",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "Projected income statements, balance sheets and cash flow statements for future periods are called:",
+  "options": {
+   "A": "Consolidated statements",
+   "B": "Audited financial statements",
+   "C": "Pro forma financial statements",
+   "D": "Common-size statements"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Pro forma (projected) financial statements are statements prepared for future periods from the forecast."
+ },
+ {
+  "id": "FIN317-060",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "The starting point of financial forecasting for a venture is usually the:",
+  "options": {
+   "A": "Depreciation schedule",
+   "B": "Tax forecast",
+   "C": "Dividend forecast",
+   "D": "Sales forecast"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The sales forecast comes first, because most costs, assets and funding needs depend on the level of sales."
+ },
+ {
+  "id": "FIN317-061",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "A forecast that starts with the total market size and assumes the venture will win a share of it is a:",
+  "options": {
+   "A": "Top-down forecast",
+   "B": "Cash budget",
+   "C": "Bottom-up forecast",
+   "D": "Sensitivity analysis"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A top-down forecast starts from the total market and applies an expected market share. A bottom-up forecast builds sales from the venture's own capacity and activity."
+ },
+ {
+  "id": "FIN317-062",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "A venture's sales grew from ₦20m in 2022 to ₦50m in 2026. Its compound annual growth rate (CAGR) is about:",
+  "options": {
+   "A": "150.00%",
+   "B": "30.00%",
+   "C": "37.50%",
+   "D": "25.74%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "CAGR = (ending ÷ beginning)^(1/n) − 1 = (50 ÷ 20)^(1/4) − 1 = 2.5^0.25 − 1 = 25.74%. The simple average 150% ÷ 4 = 37.5% is the common trap."
+ },
+ {
+  "id": "FIN317-063",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "Sales are ₦50m this year and are expected to grow at 20% a year. Forecast sales in year 2 are:",
+  "options": {
+   "A": "₦100m",
+   "B": "₦70m",
+   "C": "₦60m",
+   "D": "₦72m"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Sₜ = S₀ × (1 + g)ᵗ = 50 × 1.2² = ₦72m. Adding 20% of the base twice (₦70m) ignores compounding."
+ },
+ {
+  "id": "FIN317-064",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "Which of the following is a spontaneous liability that rises automatically with sales?",
+  "options": {
+   "A": "Trade payables",
+   "B": "Ordinary share capital",
+   "C": "Long-term bank loan",
+   "D": "Debenture stock"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Spontaneous liabilities are mainly trade payables and accruals, which rise automatically as sales and purchases grow. Loans and share capital need a separate financing decision."
+ },
+ {
+  "id": "FIN317-065",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "Sales will rise from ₦50m to ₦60m. Assets are 80% of sales, spontaneous liabilities 10% of sales, net margin 8.4% and retention ratio 60%. Additional funds needed (AFN) are:",
+  "options": {
+   "A": "₦4,480,000",
+   "B": "₦7,000,000",
+   "C": "₦3,976,000",
+   "D": "₦8,000,000"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "AFN = 0.8 × 10m − 0.1 × 10m − 0.084 × 60m × 0.6 = 8,000,000 − 1,000,000 − 3,024,000 = ₦3,976,000."
+ },
+ {
+  "id": "FIN317-066",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "Which change would REDUCE a venture's additional funds needed?",
+  "options": {
+   "A": "More assets per naira of sales",
+   "B": "Faster growth in sales",
+   "C": "A lower net profit margin",
+   "D": "Retaining a larger share of profit"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Retaining more profit adds more internal funds and so reduces AFN. Faster growth, lower margins and higher capital intensity all raise AFN."
+ },
+ {
+  "id": "FIN317-067",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "A venture's ROE, measured on opening equity, is 21% and it retains 60% of its profit. Its sustainable growth rate is:",
+  "options": {
+   "A": "21.0%",
+   "B": "35.0%",
+   "C": "8.4%",
+   "D": "12.6%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "SGR = ROE (on opening equity) × retention ratio = 21% × 0.6 = 12.6%. It is the fastest growth possible without new equity and without changing the debt ratio."
+ },
+ {
+  "id": "FIN317-068",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "Changing ONE assumption at a time, such as price, to see how much the forecast result changes is called:",
+  "options": {
+   "A": "Sensitivity analysis",
+   "B": "Scenario analysis",
+   "C": "Horizontal analysis",
+   "D": "Vertical analysis"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Sensitivity analysis changes one assumption at a time. Scenario analysis builds whole best, base and worst cases with several assumptions changed together."
+ },
+ {
+  "id": "FIN317-069",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "If a venture plans to grow faster than its sustainable growth rate, it must:",
+  "options": {
+   "A": "Raise new equity, borrow more, or improve margins or asset use",
+   "B": "Stop preparing pro forma financial statements",
+   "C": "Pay out all of its profit as dividends to its owners every year",
+   "D": "Reduce its retention ratio to zero in every year"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Growth above the SGR needs new equity, more debt, better margins or asset use, or higher retention. Paying out more profit lowers retention and makes the gap worse."
+ },
+ {
+  "id": "FIN317-070",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "A venture pays out ₦3,000,000 a month, collects ₦1,200,000 a month and has ₦14,400,000 in the bank. Its runway is:",
+  "options": {
+   "A": "4.8 months",
+   "B": "6 months",
+   "C": "8 months",
+   "D": "12 months"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Net burn = 3,000,000 − 1,200,000 = ₦1,800,000 a month. Runway = cash ÷ net burn = 14,400,000 ÷ 1,800,000 = 8 months. Using gross burn (4.8 months) is the trap."
+ },
+ {
+  "id": "FIN317-071",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "Net burn rate is:",
+  "options": {
+   "A": "Monthly revenue minus monthly profit",
+   "B": "Total monthly cash outflows, ignoring all inflows",
+   "C": "Monthly cash outflows minus monthly cash inflows",
+   "D": "Annual depreciation divided by twelve"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Net burn is monthly cash outflows less monthly cash inflows. Gross burn is total monthly outflows."
+ },
+ {
+  "id": "FIN317-072",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "Opening cash is ₦1,000,000. Receipts and payments are: January ₦4.0m and ₦4.5m; February ₦5.0m and ₦4.2m; March ₦6.0m and ₦7.5m. The March closing balance is:",
+  "options": {
+   "A": "(₦1,500,000), a deficit",
+   "B": "(₦200,000), a deficit",
+   "C": "₦800,000",
+   "D": "₦1,300,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "January: 1.0 + 4.0 − 4.5 = ₦0.5m; February: 0.5 + 5.0 − 4.2 = ₦1.3m; March: 1.3 + 6.0 − 7.5 = −₦0.2m, a deficit of ₦200,000. The budget warns management in advance to arrange finance."
+ },
+ {
+  "id": "FIN317-073",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "Which item should be LEFT OUT of a cash budget?",
+  "options": {
+   "A": "Cash collected from debtors",
+   "B": "Rent paid to the landlord",
+   "C": "Depreciation of equipment",
+   "D": "Salaries paid to staff"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A cash budget records only cash receipts and payments. Depreciation is not a cash payment, so it is left out."
+ },
+ {
+  "id": "FIN317-074",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "Inventory is held for 60 days, customers pay in 45 days and suppliers are paid in 30 days. The cash conversion cycle is:",
+  "options": {
+   "A": "105 days",
+   "B": "135 days",
+   "C": "75 days",
+   "D": "15 days"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "CCC = days inventory + days receivables − days payables = 60 + 45 − 30 = 75 days. The operating cycle, without deducting payables, is 105 days."
+ },
+ {
+  "id": "FIN317-075",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "With a cash conversion cycle of 75 days and daily cash operating costs of ₦200,000, the cash tied up in working capital is:",
+  "options": {
+   "A": "₦2,666,667",
+   "B": "₦21,000,000",
+   "C": "₦1,500,000",
+   "D": "₦15,000,000"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cash tied up = daily cash operating costs × CCC = 200,000 × 75 = ₦15,000,000."
+ },
+ {
+  "id": "FIN317-076",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "Which action SHORTENS the cash conversion cycle?",
+  "options": {
+   "A": "Holding more inventory than needed",
+   "B": "Giving customers longer credit terms",
+   "C": "Collecting money from customers faster",
+   "D": "Paying suppliers earlier than required"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Faster collection reduces days receivables and so shortens the CCC. Holding more stock, paying suppliers early and giving longer credit all lengthen it."
+ },
+ {
+  "id": "FIN317-077",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "A supplier offers terms '2/10, net 30'. The approximate annual cost of NOT taking the discount is:",
+  "options": {
+   "A": "37.24%",
+   "B": "24.33%",
+   "C": "2.00%",
+   "D": "18.25%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cost = discount% ÷ (100 − discount%) × 365 ÷ (credit period − discount period) = 2 ÷ 98 × 365 ÷ 20 = 37.24% a year. If the venture can borrow for less, it should borrow and take the discount."
+ },
+ {
+  "id": "FIN317-078",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "Under the matching (hedging) principle, permanent working capital should be financed with:",
+  "options": {
+   "A": "Short-term bank overdrafts",
+   "B": "Seasonal trade credit only",
+   "C": "Long-term funds",
+   "D": "Customer deposits only"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The matching principle finances permanent needs with long-term funds and temporary (seasonal) needs with short-term funds."
+ },
+ {
+  "id": "FIN317-079",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "A working capital policy using mostly short-term finance and low current assets is described as:",
+  "options": {
+   "A": "Passive: free of any risk",
+   "B": "Conservative: safer but costlier",
+   "C": "Matching: exactly in between",
+   "D": "Aggressive: cheaper but riskier"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An aggressive policy relies on short-term finance and keeps current assets low. It costs less but carries more liquidity risk. A conservative policy is the opposite."
+ },
+ {
+  "id": "FIN317-080",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "Overtrading occurs when a venture:",
+  "options": {
+   "A": "Sells its products only for immediate cash payment",
+   "B": "Holds far more cash than it needs for daily operations",
+   "C": "Reduces its sales to match a fall in demand",
+   "D": "Grows sales faster than the working capital available to support them"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Overtrading is rapid growth in sales without enough working capital, so the venture runs out of cash. Signs include a rising overdraft and slower payment of suppliers."
+ },
+ {
+  "id": "FIN317-081",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "Which feature belongs to DEBT rather than equity?",
+  "options": {
+   "A": "Returns come from dividends and growth in value",
+   "B": "Interest is tax-deductible and must be paid on fixed dates",
+   "C": "No repayment date and a residual claim on assets",
+   "D": "Holders vote at general meetings and share control"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Debt carries fixed interest that is tax-deductible and must be repaid on fixed dates. A residual claim, voting rights and dividends are features of equity."
+ },
+ {
+  "id": "FIN317-082",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "A short-term loan to a venture that converts into shares at a later funding round, often at a discount, is a:",
+  "options": {
+   "A": "Bank overdraft",
+   "B": "Ordinary share",
+   "C": "Trade credit",
+   "D": "Convertible note"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A convertible note is short-term debt that converts into shares at a later funding round, often at a discount to the round price."
+ },
+ {
+  "id": "FIN317-083",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "Why do early-stage ventures rely mostly on equity rather than debt?",
+  "options": {
+   "A": "They have no steady cash flow for interest and few assets to pledge",
+   "B": "Interest on debt is not tax-deductible in Nigeria",
+   "C": "Lenders are banned by law from lending to any new or young businesses",
+   "D": "Equity is always cheaper than debt for any venture"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Early ventures lack steady cash flow to pay interest and assets to offer as collateral, so equity is more suitable. Equity is actually costlier than debt."
+ },
+ {
+  "id": "FIN317-084",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "₦1,000,000 is invested at 20% a year compounded annually for 3 years. Its future value is:",
+  "options": {
+   "A": "₦1,600,000",
+   "B": "₦1,728,000",
+   "C": "₦2,000,000",
+   "D": "₦1,440,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "FV = PV × (1 + r)ⁿ = 1,000,000 × 1.2³ = ₦1,728,000. Simple interest (₦1,600,000) ignores compounding."
+ },
+ {
+  "id": "FIN317-085",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "The present value of ₦1,000,000 receivable in 3 years at a discount rate of 20% is:",
+  "options": {
+   "A": "₦833,333",
+   "B": "₦578,704",
+   "C": "₦400,000",
+   "D": "₦694,444"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PV = FV ÷ (1 + r)ⁿ = 1,000,000 ÷ 1.728 = ₦578,704."
+ },
+ {
+  "id": "FIN317-086",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "A project costs ₦10,000,000 and returns ₦4m, ₦5m and ₦6m at the end of years 1 to 3. At a cost of capital of 20%, its NPV is:",
+  "options": {
+   "A": "₦277,778",
+   "B": "₦5,000,000",
+   "C": "₦10,277,778",
+   "D": "−₦277,778"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PV of inflows = 4m ÷ 1.2 + 5m ÷ 1.44 + 6m ÷ 1.728 = ₦10,277,778. NPV = 10,277,778 − 10,000,000 = ₦277,778. It is positive, so accept. ₦10,277,778 is the PV before deducting the cost."
+ },
+ {
+  "id": "FIN317-087",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "A venture borrows at 20% and pays tax at 30%. Its after-tax cost of debt is:",
+  "options": {
+   "A": "6%",
+   "B": "20%",
+   "C": "14%",
+   "D": "26%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "After-tax cost of debt = interest rate × (1 − tax rate) = 20% × 0.7 = 14%, because interest is tax-deductible. With no taxable profit, the cost would be the full 20%."
+ },
+ {
+  "id": "FIN317-088",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "The risk-free rate is 15%, the market risk premium is 6% and the beta is 1.5. Using CAPM, the cost of equity is:",
+  "options": {
+   "A": "21%",
+   "B": "24%",
+   "C": "31.5%",
+   "D": "9%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "kₑ = R_f + β × (R_m − R_f) = 15% + 1.5 × 6% = 24%. Adding the premium without the beta gives 21%."
+ },
+ {
+  "id": "FIN317-089",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "Which is NOT a reason venture capitalists use high target rates of return?",
+  "options": {
+   "A": "Many ventures fail, so successes must cover losses",
+   "B": "Founders' forecasts are usually too optimistic",
+   "C": "Investors charge for the advice and monitoring they provide",
+   "D": "Venture shares are easy to sell on any stock exchange"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Venture shares are illiquid, which is one reason for high target rates. The others are high failure risk, the value-added services investors provide and the need to offset optimistic forecasts."
+ },
+ {
+  "id": "FIN317-090",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "How does a venture investor's target rate of return change as the venture moves to later stages?",
+  "options": {
+   "A": "It becomes the risk-free rate at once",
+   "B": "It falls, because the risk falls",
+   "C": "It rises, because the risk rises",
+   "D": "It stays the same at every stage"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The earlier the stage, the higher the target rate. As the venture matures and risk falls, investors accept lower rates."
+ },
+ {
+  "id": "FIN317-091",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "A venture is financed 60% by equity costing 24% and 40% by debt at 20% before tax. With tax at 30%, its WACC is:",
+  "options": {
+   "A": "20.0%",
+   "B": "17.6%",
+   "C": "44.0%",
+   "D": "22.4%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "WACC = 0.6 × 24% + 0.4 × 20% × (1 − 0.3) = 14.4% + 5.6% = 20.0%. Using the pre-tax cost of debt gives 22.4%."
+ },
+ {
+  "id": "FIN317-092",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "Post-money valuation is equal to:",
+  "options": {
+   "A": "The new investment divided by the pre-money value",
+   "B": "Pre-money valuation plus the new investment",
+   "C": "The exit value multiplied by the target rate",
+   "D": "Pre-money valuation minus the new investment"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Post-money valuation is the value after the new investment: pre-money valuation + investment."
+ },
+ {
+  "id": "FIN317-093",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "A venture has a pre-money valuation of ₦80m and an investor puts in ₦20m. The investor's ownership share is:",
+  "options": {
+   "A": "25%",
+   "B": "16%",
+   "C": "20%",
+   "D": "80%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Post-money = 80 + 20 = ₦100m. Ownership = investment ÷ post-money = 20 ÷ 100 = 20%. Dividing by the pre-money value (25%) is the common trap."
+ },
+ {
+  "id": "FIN317-094",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "Which of these makes valuing an early-stage venture difficult?",
+  "options": {
+   "A": "A long and steady record of audited profits",
+   "B": "Many listed firms that are exactly like it",
+   "C": "A quoted market price for all of its shares",
+   "D": "Little history and highly uncertain future cash flows"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Early ventures have little or no history, uncertain cash flows, no market price and few comparable firms, which makes valuation hard."
+ },
+ {
+  "id": "FIN317-095",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "Valuing a venture that has sales but no profit by applying the value-to-sales ratio of similar firms is the:",
+  "options": {
+   "A": "Price-earnings multiple method",
+   "B": "First Chicago method",
+   "C": "Revenue (sales) multiple method",
+   "D": "Asset-based method"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A revenue multiple applies comparable firms' value-to-sales ratio to the venture's revenue, which is useful when there are sales but no profit yet."
+ },
+ {
+  "id": "FIN317-096",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "In the DCF method, the terminal value with constant growth is calculated as:",
+  "options": {
+   "A": "Cash flow × the payback period",
+   "B": "Next year's cash flow × (r − g)",
+   "C": "Next year's cash flow ÷ (r − g)",
+   "D": "This year's cash flow ÷ (r + g)"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Terminal (continuing) value = cash flow in the next year ÷ (r − g), where g is the long-run growth rate and must be less than r."
+ },
+ {
+  "id": "FIN317-097",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "Expected year-5 earnings are ₦100m and comparable firms trade at a P/E of 10. A VC's target rate is 50% a year. The post-money value today under the VC method is:",
+  "options": {
+   "A": "₦1,000m",
+   "B": "₦81.69m",
+   "C": "₦131.69m",
+   "D": "₦200.00m"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Exit value = 100m × 10 = ₦1,000m. Post-money = 1,000m ÷ 1.5⁵ = 1,000m ÷ 7.59375 = ₦131.69m. ₦81.69m is the pre-money value after deducting a ₦50m investment."
+ },
+ {
+  "id": "FIN317-098",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "Continuing the example (post-money value ₦131.69m), the VC invests ₦50m. The VC's required ownership is:",
+  "options": {
+   "A": "37.97%",
+   "B": "5.00%",
+   "C": "61.21%",
+   "D": "50.00%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Required ownership = investment ÷ post-money = 50 ÷ 131.69 = 37.97%. Equivalently, 50m × 1.5⁵ ÷ 1,000m."
+ },
+ {
+  "id": "FIN317-099",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "Continuing the example (post-money ₦131.69m, investment ₦50m), the pre-money valuation is:",
+  "options": {
+   "A": "₦181.69m",
+   "B": "₦50.00m",
+   "C": "₦81.69m",
+   "D": "₦131.69m"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Pre-money = post-money − investment = 131.69 − 50 = ₦81.69m."
+ },
+ {
+  "id": "FIN317-100",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "The founders hold 1,000,000 shares and the VC must own 37.97% after the deal. The number of new shares to issue is about:",
+  "options": {
+   "A": "1,612,091",
+   "B": "612,091",
+   "C": "379,700",
+   "D": "620,300"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "New shares = existing shares × ownership ÷ (1 − ownership) = 1,000,000 × 0.3797 ÷ 0.6203 ≈ 612,091. Taking 37.97% of the old shares (379,700) ignores that the new shares enlarge the total."
+ },
+ {
+  "id": "FIN317-101",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "A VC needs 30% ownership at exit and expects a later round to leave existing holders with 75% of their stakes. The ownership it must take now is:",
+  "options": {
+   "A": "22.5%",
+   "B": "40.0%",
+   "C": "45.0%",
+   "D": "30.0%"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Required current ownership = required ownership at exit ÷ retention ratio = 30% ÷ 0.75 = 40.0%. Multiplying (22.5%) is the trap."
+ },
+ {
+  "id": "FIN317-102",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "Under the First Chicago method, a venture is worth ₦300m on success (probability 30%), ₦100m sideways (50%) and ₦10m on failure (20%). Its value is:",
+  "options": {
+   "A": "₦142m",
+   "B": "₦100m",
+   "C": "₦410m",
+   "D": "₦136.7m"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Value = Σ probability × value = 0.3 × 300 + 0.5 × 100 + 0.2 × 10 = 90 + 50 + 2 = ₦142m. It is a probability-weighted average, not the most likely value (₦100m) or the simple average (₦136.7m)."
+ },
+ {
+  "id": "FIN317-103",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "Other things equal, which change INCREASES the ownership share a VC demands under the VC method?",
+  "options": {
+   "A": "A higher expected exit value",
+   "B": "A shorter time to exit",
+   "C": "A higher target rate of return",
+   "D": "A smaller investment amount"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A higher target rate lowers the post-money value today, so the same investment must buy a larger share. A higher exit value, quicker exit or smaller investment all reduce the share needed."
+ },
+ {
+  "id": "FIN317-104",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "A property has gross potential rent of ₦12m, vacancy of 10% and operating expenses of ₦2.8m. Its net operating income (NOI) is:",
+  "options": {
+   "A": "₦8.0m",
+   "B": "₦9.2m",
+   "C": "₦3.0m",
+   "D": "₦10.8m"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Effective rent = 12m × 0.9 = ₦10.8m. NOI = 10.8m − 2.8m = ₦8.0m. NOI is before loan repayments, depreciation and tax."
+ },
+ {
+  "id": "FIN317-105",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "Net operating income (NOI) of a rental property is measured BEFORE deducting:",
+  "options": {
+   "A": "Operating expenses",
+   "B": "Vacancy losses",
+   "C": "Loan repayments (debt service)",
+   "D": "Repairs and maintenance"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "NOI = gross potential rent − vacancy and collection losses − operating expenses. It is measured before debt service, depreciation and income tax."
+ },
+ {
+  "id": "FIN317-106",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "A property with NOI of ₦8m is bought for ₦100m. Its capitalisation rate is:",
+  "options": {
+   "A": "12%",
+   "B": "8.33%",
+   "C": "10%",
+   "D": "8%"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cap rate = NOI ÷ value = 8 ÷ 100 = 8%. 8.33 is the gross rent multiplier (100 ÷ 12), not a cap rate."
+ },
+ {
+  "id": "FIN317-107",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "A property earns NOI of ₦8m and buyers in the area expect a cap rate of 10%. Its value is:",
+  "options": {
+   "A": "₦8.8m",
+   "B": "₦80m",
+   "C": "₦0.8m",
+   "D": "₦100m"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Value = NOI ÷ cap rate = 8m ÷ 0.10 = ₦80m. A higher cap rate means a lower price for the same NOI."
+ },
+ {
+  "id": "FIN317-108",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "A property's NOI is ₦8m and annual debt service is ₦5m. Its debt service coverage ratio is:",
+  "options": {
+   "A": "13.0 times",
+   "B": "3.0 times",
+   "C": "1.6 times",
+   "D": "0.625 times"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "DSCR = NOI ÷ annual debt service = 8 ÷ 5 = 1.6 times. Lenders want it comfortably above 1."
+ },
+ {
+  "id": "FIN317-109",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "An investor puts ₦40m of own money into a property with NOI of ₦8m and annual debt service of ₦5m. The cash-on-cash return is:",
+  "options": {
+   "A": "12.5%",
+   "B": "20.0%",
+   "C": "7.5%",
+   "D": "8.0%"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Cash flow before tax = 8m − 5m = ₦3m. Cash-on-cash = 3 ÷ 40 = 7.5%. Using NOI without deducting debt service (20%) is the trap."
+ },
+ {
+  "id": "FIN317-110",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "Under the Land Use Act 1978, land in each state of Nigeria is vested in the:",
+  "options": {
+   "A": "Local traditional ruler",
+   "B": "Corporate Affairs Commission",
+   "C": "President of Nigeria",
+   "D": "State Governor"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Land Use Act 1978 vests land in each state in the Governor, who holds it in trust for the people. Individuals hold a right of occupancy, evidenced by a certificate of occupancy."
+ },
+ {
+  "id": "FIN317-111",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "Buying fire insurance for a warehouse is an example of which method of treating risk?",
+  "options": {
+   "A": "Transfer",
+   "B": "Retention",
+   "C": "Reduction",
+   "D": "Avoidance"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Insurance passes the financial loss to the insurer in return for a premium, so it is risk transfer. Avoidance means not doing the risky activity at all."
+ },
+ {
+  "id": "FIN317-112",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "What is the correct order of the risk management process?",
+  "options": {
+   "A": "Treat, identify, monitor, assess",
+   "B": "Assess, monitor, identify, treat",
+   "C": "Monitor, treat, assess, identify",
+   "D": "Identify, assess, treat, monitor"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Risks are first identified, then assessed by likelihood and impact, then treated (avoid, reduce, transfer or retain), and finally monitored and reviewed."
+ },
+ {
+  "id": "FIN317-113",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "Diversification reduces which type of risk?",
+  "options": {
+   "A": "Systematic (market) risk",
+   "B": "Unsystematic (specific) risk",
+   "C": "All risk completely",
+   "D": "Only inflation risk"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Diversification spreads money across investments, so losses on one are offset by others. It reduces unsystematic (specific) risk but not systematic (market) risk."
+ },
+ {
+  "id": "FIN317-114",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "An investor puts 60% in an asset expected to earn 20% and 40% in one expected to earn 12%. The portfolio's expected return is:",
+  "options": {
+   "A": "16.8%",
+   "B": "32.0%",
+   "C": "16.0%",
+   "D": "15.2%"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Portfolio expected return = 0.6 × 20% + 0.4 × 12% = 12% + 4.8% = 16.8%. The simple average (16%) ignores the weights."
+ },
+ {
+  "id": "FIN317-115",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "An investor puts ₦100,000 a month into a fund at prices of ₦10, ₦8 and ₦12.50. Under naira-cost averaging, the average cost per unit is about:",
+  "options": {
+   "A": "₦12.50",
+   "B": "₦10.17",
+   "C": "₦9.84",
+   "D": "₦10.00"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Units bought = 10,000 + 12,500 + 8,000 = 30,500. Average cost = 300,000 ÷ 30,500 = ₦9.84, below the average price of ₦10.17, because more units are bought when the price is low."
+ },
+ {
+  "id": "FIN317-116",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "An entrepreneur saves ₦600,000 at the end of each year for 30 years at 10% a year. The amount accumulated is about:",
+  "options": {
+   "A": "₦18.0 million",
+   "B": "₦52.2 million",
+   "C": "₦104.7 million",
+   "D": "₦98.7 million"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "FV of an annuity = A × [(1 + r)ⁿ − 1] ÷ r = 600,000 × (1.1³⁰ − 1) ÷ 0.1 = ₦98,696,414, about ₦98.7 million, although only ₦18 million was paid in."
+ },
+ {
+  "id": "FIN317-117",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "The Contributory Pension Scheme in Nigeria is regulated by the:",
+  "options": {
+   "A": "Corporate Affairs Commission (CAC)",
+   "B": "National Pension Commission (PenCom)",
+   "C": "Securities and Exchange Commission (SEC)",
+   "D": "National Insurance Commission (NAICOM)"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "The Contributory Pension Scheme under the Pension Reform Act 2014 is regulated by PenCom. SEC regulates the capital market and NAICOM regulates insurance."
+ },
+ {
+  "id": "FIN317-118",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "Under the Contributory Pension Scheme, the institution that HOLDS the pension assets is the:",
+  "options": {
+   "A": "Retirement Savings Account (RSA)",
+   "B": "Pension Fund Custodian (PFC)",
+   "C": "Pension Fund Administrator (PFA)",
+   "D": "Corporate Affairs Commission"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PFAs manage and invest the funds, while Pension Fund Custodians hold the assets. The RSA is the employee's individual account, not an institution."
+ },
+ {
+  "id": "FIN317-119",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "Under the Pension Reform Act 2014, the minimum contributions are:",
+  "options": {
+   "A": "Employer 10% and employee 8% of monthly emoluments",
+   "B": "Employer 7.5% and employee 7.5% of basic salary",
+   "C": "Employer 20% and employee 20% of gross pay",
+   "D": "Employer 8% and employee 10% of monthly emoluments"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "PRA 2014 sets minimum contributions of 10% by the employer and 8% by the employee, 18% in total. The 7.5% each applied under the 2004 Act."
+ },
+ {
+  "id": "FIN317-120",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "An employee earns basic ₦150,000, housing ₦60,000 and transport ₦40,000 a month. The total minimum monthly pension contribution is:",
+  "options": {
+   "A": "₦50,000",
+   "B": "₦45,000",
+   "C": "₦27,000",
+   "D": "₦20,000"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Monthly emoluments = 150,000 + 60,000 + 40,000 = ₦250,000. Employee 8% = ₦20,000; employer 10% = ₦25,000; total = ₦45,000. Applying 18% to basic salary only (₦27,000) is wrong."
+ },
+ {
+  "id": "FIN317-121",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "If an employer chooses to bear the WHOLE pension contribution, it must pay at least:",
+  "options": {
+   "A": "15% of basic salary",
+   "B": "18% of monthly emoluments",
+   "C": "10% of monthly emoluments",
+   "D": "20% of monthly emoluments"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "An employer that bears the whole contribution must pay at least 20% of the employee's monthly emoluments."
+ },
+ {
+  "id": "FIN317-122",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "Under the Pension Reform Act 2014, every employer must keep group life insurance for each employee with cover of at least:",
+  "options": {
+   "A": "The total of the employee's RSA balance",
+   "B": "Ten times the employee's monthly housing allowance",
+   "C": "Three times the employee's annual total emolument",
+   "D": "One month of the employee's basic salary"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Every employer must maintain a group life insurance policy for each employee with cover of at least three times the employee's annual total emolument."
+ },
+ {
+  "id": "FIN317-123",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "Self-employed persons can join the Contributory Pension Scheme voluntarily through PenCom's:",
+  "options": {
+   "A": "Crowdfunding Portal",
+   "B": "Group Life Scheme",
+   "C": "Employees' Compensation Fund",
+   "D": "Micro Pension Plan"
+  },
+  "answer": "D",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Self-employed persons and employees of organisations below the coverage threshold may join voluntarily, today through PenCom's Micro Pension Plan."
+ },
+ {
+  "id": "FIN317-124",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "Which is a requirement for a valid will?",
+  "options": {
+   "A": "It is registered with the Corporate Affairs Commission",
+   "B": "It is signed by every beneficiary named in it",
+   "C": "It is signed before two witnesses present at the same time",
+   "D": "It is announced orally to the family before death"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A valid will must be in writing, signed by the testator, with the signature made or acknowledged before two witnesses present at the same time, who then sign. The testator must have capacity."
+ },
+ {
+  "id": "FIN317-125",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "A gift in a will to a person who signed the will as a witness generally:",
+  "options": {
+   "A": "Doubles in value as a reward for witnessing",
+   "B": "Passes to the witness's employer instead",
+   "C": "Fails, so a witness should not be a beneficiary",
+   "D": "Must be approved by the Corporate Affairs Commission"
+  },
+  "answer": "C",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A gift to an attesting witness (or the witness's spouse) generally fails. This is why beneficiaries should not witness a will."
+ },
+ {
+  "id": "FIN317-126",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "Where a person dies WITHOUT a valid will, the court authority to administer the estate is called:",
+  "options": {
+   "A": "Letters of administration",
+   "B": "Power of attorney",
+   "C": "Certificate of occupancy",
+   "D": "Grant of probate"
+  },
+  "answer": "A",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "Letters of administration are granted to administrators where there is no will. A grant of probate is given to the executors named in a will."
+ },
+ {
+  "id": "FIN317-127",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "Which tool helps a business continue after an owner's death by fixing who buys the deceased owner's shares and at what price?",
+  "options": {
+   "A": "A certificate of occupancy",
+   "B": "A buy-sell (shareholders') agreement",
+   "C": "A cash budget",
+   "D": "A pitch deck"
+  },
+  "answer": "B",
+  "source": "CampusIntell practice (course outline topic)",
+  "status": "ok",
+  "explanation": "A buy-sell agreement sets out who will buy a departing owner's shares and at what price or valuation formula. It is often funded with life or key-person insurance."
+ }
+]

@@ -1,0 +1,1419 @@
+[
+ {
+  "id": "TAX313-001",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "The concept of the rule of law was propounded by:",
+  "options": {
+   "A": "A. V. Dicey",
+   "B": "John Austin",
+   "C": "John Locke",
+   "D": "Karl Marx"
+  },
+  "answer": "A",
+  "explanation": "A. V. Dicey explained the rule of law through the supremacy of law, equality before the law and the protection of rights by the ordinary courts. John Austin is known for the command theory of law, not the rule of law."
+ },
+ {
+  "id": "TAX313-002",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "Which of the following is NOT a function of law in society?",
+  "options": {
+   "A": "Resolving conflicting interests",
+   "B": "Serving as a means of social segregation",
+   "C": "Maintenance of law and order",
+   "D": "Serving as a means of social engineering"
+  },
+  "answer": "B",
+  "explanation": "Law maintains order, resolves conflicting interests and shapes society (social engineering). Segregating people is not a function of law."
+ },
+ {
+  "id": "TAX313-003",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "Which of these is NOT a source of Nigerian law?",
+  "options": {
+   "A": "Judicial precedent",
+   "B": "Received English law",
+   "C": "Oral laws",
+   "D": "Customary law"
+  },
+  "answer": "C",
+  "explanation": "The sources of Nigerian law include received English law, Nigerian legislation, judicial precedent, delegated legislation and customary law. 'Oral laws' is not a recognised source."
+ },
+ {
+  "id": "TAX313-004",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "Statutes of general application received into Nigerian law are English statutes that were in force in England on:",
+  "options": {
+   "A": "29 May 1999",
+   "B": "1 October 1960",
+   "C": "1 January 1914",
+   "D": "1 January 1900"
+  },
+  "answer": "D",
+  "explanation": "Received English law consists of the common law, equity and the statutes of general application that were in force in England on 1 January 1900."
+ },
+ {
+  "id": "TAX313-005",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "Kura was convicted of murder by the High Court of Lagos State and wishes to appeal. His appeal will be heard first by:",
+  "options": {
+   "A": "The Court of Appeal",
+   "B": "The Federal High Court",
+   "C": "The Supreme Court",
+   "D": "The Attorney-General of Lagos State"
+  },
+  "answer": "A",
+  "explanation": "Appeals from a State High Court, civil or criminal, go to the Court of Appeal, and from there to the Supreme Court. The Attorney-General is not a court, and the Federal High Court is a co-ordinate court, not an appellate one over the State High Court."
+ },
+ {
+  "id": "TAX313-006",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "Alake sells alcoholic drinks at a motor park in a state whose law prohibits the sale of alcohol at motor parks. Which branch of law applies to her conduct?",
+  "options": {
+   "A": "Private law",
+   "B": "Law of contract",
+   "C": "Public law",
+   "D": "Private international law"
+  },
+  "answer": "C",
+  "explanation": "Breaking a state law that prohibits conduct and attracts punishment is a matter of criminal law, which is part of public law: it concerns the state and the citizen."
+ },
+ {
+  "id": "TAX313-007",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "Which of the following best describes arbitration?",
+  "options": {
+   "A": "A meeting where an impartial third party only helps the parties to talk it out",
+   "B": "An informal meeting where the parties discuss how the issue may be resolved",
+   "C": "A criminal trial held in private, without the public or the press",
+   "D": "A process where an impartial tribunal gives a binding decision on the dispute"
+  },
+  "answer": "D",
+  "explanation": "In arbitration the parties submit their dispute to an impartial tribunal whose decision (award) binds them. A neutral who only helps the parties to talk is a mediator."
+ },
+ {
+  "id": "TAX313-008",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "The jurisdiction of a court refers to:",
+  "options": {
+   "A": "The judge's salary scale and conditions of service",
+   "B": "The court's premises and the building where it sits",
+   "C": "The minimum number of judges who must sit together to hear a matter",
+   "D": "The power of the court to hear and decide a particular matter"
+  },
+  "answer": "D",
+  "explanation": "Jurisdiction is the power or right of a court to entertain and decide a particular subject matter. A decision given without jurisdiction is a nullity."
+ },
+ {
+  "id": "TAX313-009",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "Which pair of courts are of co-ordinate jurisdiction in the Nigerian court hierarchy?",
+  "options": {
+   "A": "A Customary Court and the Federal High Court",
+   "B": "The Court of Appeal and the Supreme Court",
+   "C": "A Magistrate's Court and the Court of Appeal",
+   "D": "The Federal High Court and a State High Court"
+  },
+  "answer": "D",
+  "explanation": "The Federal High Court and the State High Courts are superior courts at the same level, below the Court of Appeal. Neither binds the other."
+ },
+ {
+  "id": "TAX313-010",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "The right to fair hearing is guaranteed by which section of the 1999 Constitution (as amended)?",
+  "options": {
+   "A": "Section 36",
+   "B": "Section 33",
+   "C": "Section 39",
+   "D": "Section 45"
+  },
+  "answer": "A",
+  "explanation": "Section 36 guarantees the right to fair hearing. Section 33 is the right to life, section 39 freedom of expression, and section 45 allows reasonably justifiable restrictions on fundamental rights."
+ },
+ {
+  "id": "TAX313-011",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "Under section 12 of the 1999 Constitution, a treaty between Nigeria and another country has the force of law in Nigeria only when:",
+  "options": {
+   "A": "It has been published in a newspaper",
+   "B": "It has been enacted into law by the National Assembly",
+   "C": "It has been signed by the President",
+   "D": "It has been approved by the Supreme Court"
+  },
+  "answer": "B",
+  "explanation": "A treaty has force of law in Nigeria only after it is domesticated, that is, enacted into law by the National Assembly."
+ },
+ {
+  "id": "TAX313-012",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "The main difference between law and morality is that:",
+  "options": {
+   "A": "Law deals with right and wrong while morality does not",
+   "B": "Morality is written down while law is unwritten and customary",
+   "C": "Law applies only to the rich and powerful while morality applies to everyone",
+   "D": "Law is enforced by state sanctions; morality only by social disapproval"
+  },
+  "answer": "D",
+  "explanation": "Law is backed by sanctions enforced by the state; breaking a moral rule attracts only social disapproval. Law says 'must'; morality says 'ought'."
+ },
+ {
+  "id": "TAX313-013",
+  "topic": "1. Introduction to Business Law and Legal Framework",
+  "question": "Which law now governs insurance business in Nigeria, having repealed the Insurance Act 2003?",
+  "options": {
+   "A": "The Banks and Other Financial Institutions Act 2020",
+   "B": "The Investments and Securities Act 2025",
+   "C": "The Nigerian Insurance Industry Reform Act 2025",
+   "D": "The Companies and Allied Matters Act 2020"
+  },
+  "answer": "C",
+  "explanation": "The Nigerian Insurance Industry Reform Act 2025 (NIIRA), signed into law in 2025, repealed the Insurance Act 2003 and now governs insurance business, regulated by NAICOM."
+ },
+ {
+  "id": "TAX313-014",
+  "topic": "2. Law of Contract",
+  "question": "Which of the following is NOT an element of a valid contract?",
+  "options": {
+   "A": "Consideration",
+   "B": "Intention to create legal relations",
+   "C": "Invitation to treat",
+   "D": "Acceptance"
+  },
+  "answer": "C",
+  "explanation": "The elements of a valid contract are offer, acceptance, consideration, intention to create legal relations and capacity. An invitation to treat is only an invitation to negotiate."
+ },
+ {
+  "id": "TAX313-015",
+  "topic": "2. Law of Contract",
+  "question": "The difference between a void contract and an illegal contract is that:",
+  "options": {
+   "A": "The void contract is enforceable",
+   "B": "The void contract also attracts a sanction",
+   "C": "The illegal contract is valid until set aside",
+   "D": "The illegal contract also attracts a sanction"
+  },
+  "answer": "D",
+  "explanation": "Both are of no effect in law, but an illegal contract is prohibited by law and also attracts a sanction (punishment). A contract valid until set aside is a voidable contract."
+ },
+ {
+  "id": "TAX313-016",
+  "topic": "2. Law of Contract",
+  "question": "One of the principles laid down in Carlill v Carbolic Smoke Ball Co is that an offer can be made to:",
+  "options": {
+   "A": "The whole world",
+   "B": "Only one named individual",
+   "C": "Only the offeror's agent",
+   "D": "Only a company"
+  },
+  "answer": "A",
+  "explanation": "In Carlill the advertisement promising £100 to anyone who used the smoke ball and still caught influenza was an offer to the whole world, accepted by performing the conditions."
+ },
+ {
+  "id": "TAX313-017",
+  "topic": "2. Law of Contract",
+  "question": "The general rule in Felthouse v Bindley is that:",
+  "options": {
+   "A": "Acceptance need not be communicated",
+   "B": "Silence does not amount to acceptance",
+   "C": "A posted acceptance is never valid",
+   "D": "An agreement is an agreement"
+  },
+  "answer": "B",
+  "explanation": "In Felthouse v Bindley the uncle's statement 'if I hear no more, I consider the horse mine' made no contract: silence does not amount to acceptance."
+ },
+ {
+  "id": "TAX313-018",
+  "topic": "2. Law of Contract",
+  "question": "Adams v Lindsell is authority for the rule that:",
+  "options": {
+   "A": "Past consideration is no consideration for a promise",
+   "B": "An acceptance by post is complete when the letter is posted",
+   "C": "Goods on display in a shop are an invitation to treat",
+   "D": "A counter-offer destroys the original offer and so rejects it"
+  },
+  "answer": "B",
+  "explanation": "Adams v Lindsell established the postal rule: where posting is a reasonable means of acceptance, the contract is made when the letter of acceptance is posted."
+ },
+ {
+  "id": "TAX313-019",
+  "topic": "2. Law of Contract",
+  "question": "Goods displayed with price tags on the shelves of a supermarket are:",
+  "options": {
+   "A": "An acceptance",
+   "B": "An offer",
+   "C": "An invitation to treat",
+   "D": "A unilateral contract"
+  },
+  "answer": "C",
+  "explanation": "Displayed goods are an invitation to treat (Pharmaceutical Society v Boots). The customer makes the offer at the cash desk, which the shop may accept or reject."
+ },
+ {
+  "id": "TAX313-020",
+  "topic": "2. Law of Contract",
+  "question": "Which statement about consideration is INCORRECT?",
+  "options": {
+   "A": "Consideration must move from the promisee",
+   "B": "Consideration must not be past",
+   "C": "Consideration must be adequate",
+   "D": "Consideration must be sufficient"
+  },
+  "answer": "C",
+  "explanation": "The rule is that consideration need not be adequate but must be sufficient (Chappell v Nestlé: chocolate wrappers were good consideration). It must move from the promisee and must not be past."
+ },
+ {
+  "id": "TAX313-021",
+  "topic": "2. Law of Contract",
+  "question": "Ojo owes Buki ₦100,000. Buki agrees to accept Ojo's old car instead, and Ojo hands it over. Can Buki later sue for the ₦100,000?",
+  "options": {
+   "A": "Yes, because part payment never discharges a larger debt",
+   "B": "No, because something different in kind was given to settle the debt",
+   "C": "Yes, because the old car is worth less than the ₦100,000 that was owed",
+   "D": "No, because Buki lacked capacity to make the agreement"
+  },
+  "answer": "B",
+  "explanation": "Under Pinnel's case part payment in money does not discharge a larger debt, but giving something different in kind (a car, a horse, a watch) at the creditor's request does, so the debt is discharged."
+ },
+ {
+  "id": "TAX313-022",
+  "topic": "2. Law of Contract",
+  "question": "In domestic agreements the law presumes that spouses living together cannot enforce promises against each other because:",
+  "options": {
+   "A": "The wife lacks capacity to make contracts",
+   "B": "Such agreements are illegal and void by statute",
+   "C": "There is no offer capable of acceptance",
+   "D": "There is no intention to create legal relations"
+  },
+  "answer": "D",
+  "explanation": "Balfour v Balfour: domestic agreements between spouses living together are presumed not to be intended to create legal relations. Separated spouses are treated differently (Merritt v Merritt)."
+ },
+ {
+  "id": "TAX313-023",
+  "topic": "2. Law of Contract",
+  "question": "A lunatic who has entered into a contract for the supply of necessaries must:",
+  "options": {
+   "A": "Pay a reasonable price for them",
+   "B": "Return the necessaries only",
+   "C": "Pay double the price",
+   "D": "Pay nothing"
+  },
+  "answer": "A",
+  "explanation": "A person who lacks capacity through mental disorder or drunkenness must pay a reasonable price for necessaries sold and delivered to him (Sale of Goods Act, s. 2)."
+ },
+ {
+  "id": "TAX313-024",
+  "topic": "2. Law of Contract",
+  "question": "Where a party shows, before the date for performance, that he will not perform the contract, this is called:",
+  "options": {
+   "A": "Anticipatory breach",
+   "B": "Rescission by agreement",
+   "C": "Actual breach",
+   "D": "Frustration"
+  },
+  "answer": "A",
+  "explanation": "An anticipatory breach occurs when a party shows in advance that he will not perform. The innocent party may sue at once or affirm the contract and wait (Hochster v De la Tour)."
+ },
+ {
+  "id": "TAX313-025",
+  "topic": "2. Law of Contract",
+  "question": "The order of specific performance is:",
+  "options": {
+   "A": "Granted as of right",
+   "B": "Discretionary",
+   "C": "Granted whenever damages are sufficient",
+   "D": "Available for contracts of personal service"
+  },
+  "answer": "B",
+  "explanation": "Specific performance is an equitable remedy granted at the court's discretion, only where damages are inadequate; it is generally not ordered for contracts of personal service."
+ },
+ {
+  "id": "TAX313-026",
+  "topic": "2. Law of Contract",
+  "question": "A music hall hired for concerts is destroyed by fire before the concerts, without the fault of either party. The contract is:",
+  "options": {
+   "A": "Breached by the owner",
+   "B": "Discharged by frustration",
+   "C": "Still binding on both parties",
+   "D": "Discharged by novation"
+  },
+  "answer": "B",
+  "explanation": "In Taylor v Caldwell the destruction of the hall frustrated the contract: a later event, without the fault of either party, made performance impossible, so both were discharged."
+ },
+ {
+  "id": "TAX313-027",
+  "topic": "2. Law of Contract",
+  "question": "Which of the following is NOT an exception to the doctrine of privity of contract?",
+  "options": {
+   "A": "Commercial transactions generally",
+   "B": "Agency",
+   "C": "Restrictive covenants running with land",
+   "D": "Trusts"
+  },
+  "answer": "A",
+  "explanation": "The exceptions to privity include agency, trusts, assignment, negotiable instruments, insurance and covenants running with land (Tulk v Moxhay). Being a commercial transaction does not by itself let a third party sue."
+ },
+ {
+  "id": "TAX313-028",
+  "topic": "2. Law of Contract",
+  "question": "A term which goes to the root of the contract, the breach of which allows the innocent party to repudiate and claim damages, is a:",
+  "options": {
+   "A": "Mere puff",
+   "B": "Warranty",
+   "C": "Condition",
+   "D": "Representation"
+  },
+  "answer": "C",
+  "explanation": "A condition is a vital term; its breach allows repudiation and/or damages. A warranty is a subsidiary term whose breach gives damages only."
+ },
+ {
+  "id": "TAX313-029",
+  "topic": "3. Law of Agency",
+  "question": "The difference between a factor and a broker is:",
+  "options": {
+   "A": "Commission",
+   "B": "Ownership of the goods",
+   "C": "Possession of the goods",
+   "D": "Capital"
+  },
+  "answer": "C",
+  "explanation": "A factor is a mercantile agent who has possession of the principal's goods; a broker negotiates contracts without possession of the goods."
+ },
+ {
+  "id": "TAX313-030",
+  "topic": "3. Law of Agency",
+  "question": "An agent who, for an extra commission, guarantees his principal that the third parties he introduces will pay is:",
+  "options": {
+   "A": "A special agent",
+   "B": "An estate agent",
+   "C": "A del credere agent",
+   "D": "A universal agent"
+  },
+  "answer": "C",
+  "explanation": "A del credere agent receives a del credere commission for guaranteeing payment by the buyers he introduces; he is in effect a surety."
+ },
+ {
+  "id": "TAX313-031",
+  "topic": "3. Law of Agency",
+  "question": "Usual authority is a form of authority under agency by:",
+  "options": {
+   "A": "Agreement",
+   "B": "Necessity",
+   "C": "Ratification",
+   "D": "Statute only"
+  },
+  "answer": "A",
+  "explanation": "Usual authority is the authority that agents in a particular position or trade usually have; it arises where the agency was created by agreement."
+ },
+ {
+  "id": "TAX313-032",
+  "topic": "3. Law of Agency",
+  "question": "Agency that arises where a person faced with an emergency acts to preserve another's property from ruin without prior authority is agency:",
+  "options": {
+   "A": "Of necessity",
+   "B": "By estoppel",
+   "C": "By express agreement",
+   "D": "By ratification"
+  },
+  "answer": "A",
+  "explanation": "Agency of necessity arises in an emergency, where the principal's property is in imminent danger and he cannot be contacted, and the agent acts in good faith in the principal's interest."
+ },
+ {
+  "id": "TAX313-033",
+  "topic": "3. Law of Agency",
+  "question": "Which of the following is an example of an agent of necessity at common law?",
+  "options": {
+   "A": "An infant buying sweets with his own pocket money",
+   "B": "A husband buying a car for himself on hire purchase",
+   "C": "A deserted wife pledging her husband's credit for necessaries",
+   "D": "A co-employee borrowing a pen from a colleague's desk at the office"
+  },
+  "answer": "C",
+  "explanation": "At common law a deserted wife could pledge her husband's credit for necessaries as an agent of necessity. A ship's master in an emergency is another classic example."
+ },
+ {
+  "id": "TAX313-034",
+  "topic": "3. Law of Agency",
+  "question": "Ratification in agency has a:",
+  "options": {
+   "A": "Effect only from the date of ratification",
+   "B": "Retrospective effect",
+   "C": "Non-legal effect",
+   "D": "Conditional effect only"
+  },
+  "answer": "B",
+  "explanation": "Ratification relates back to the time the agent acted, so the act is treated as authorised from the start (Bolton Partners v Lambert)."
+ },
+ {
+  "id": "TAX313-035",
+  "topic": "3. Law of Agency",
+  "question": "In Kelner v Baxter, promoters contracted on behalf of a company that had not yet been formed. Under the common law the company:",
+  "options": {
+   "A": "Was automatically bound once it was incorporated",
+   "B": "Could not ratify, so the promoters were personally liable",
+   "C": "Could ratify it at any time within six months after its incorporation",
+   "D": "Could sue the promoters for the price of the goods"
+  },
+  "answer": "B",
+  "explanation": "At common law a principal must exist when the agent acts, so the company could not ratify and the promoters were personally liable. Section 96 of CAMA 2020 now allows a company to ratify a pre-incorporation contract after formation."
+ },
+ {
+  "id": "TAX313-036",
+  "topic": "3. Law of Agency",
+  "question": "Which of the following is NOT a duty of an agent?",
+  "options": {
+   "A": "Duty not to make a secret profit",
+   "B": "Duty to delegate his authority",
+   "C": "Duty to obey the principal's lawful instructions",
+   "D": "Duty to exercise due care and skill"
+  },
+  "answer": "B",
+  "explanation": "The general rule is delegatus non potest delegare: an agent must not delegate his authority, except with authority, by custom, in necessity, for ministerial acts or by statute."
+ },
+ {
+  "id": "TAX313-037",
+  "topic": "3. Law of Agency",
+  "question": "Which of the following is a right of an agent?",
+  "options": {
+   "A": "Lien over the principal's goods until paid",
+   "B": "Promotion",
+   "C": "A warranty of the principal's solvency",
+   "D": "Making a secret profit"
+  },
+  "answer": "A",
+  "explanation": "An agent's rights are remuneration, indemnity for lawful expenses, and a lien (to retain, not sell, the principal's goods until paid)."
+ },
+ {
+  "id": "TAX313-038",
+  "topic": "3. Law of Agency",
+  "question": "An unpaid (gratuitous) agent is not bound to begin his undertaking, but once he has started to perform it he is liable to complete it with due care.",
+  "options": {
+   "A": "True",
+   "B": "True only if he is a factor",
+   "C": "False, because gratuitous agents owe no duties",
+   "D": "False"
+  },
+  "answer": "A",
+  "explanation": "A gratuitous agent need not begin, but once he starts he must complete the undertaking with reasonable care."
+ },
+ {
+  "id": "TAX313-039",
+  "topic": "3. Law of Agency",
+  "question": "A third party deals with an agent without knowing that he is acting for anyone. The principal is:",
+  "options": {
+   "A": "An undisclosed principal who can never be bound by the contract",
+   "B": "A disclosed principal who will never be bound by any of the agent's acts",
+   "C": "An undisclosed principal, bound if the agent acted within his authority",
+   "D": "Not a principal at all, so the agent alone can ever be bound"
+  },
+  "answer": "C",
+  "explanation": "Where the third party does not know of the principal, he is an undisclosed principal. He may intervene and is bound if the agent acted within authority; on discovering him the third party may elect to sue agent or principal."
+ },
+ {
+  "id": "TAX313-040",
+  "topic": "3. Law of Agency",
+  "question": "An agency is NOT terminated by:",
+  "options": {
+   "A": "The insanity of the agent",
+   "B": "The death of the third party",
+   "C": "The death of the principal",
+   "D": "The bankruptcy of the principal"
+  },
+  "answer": "B",
+  "explanation": "Agency ends by operation of law on the death, insanity or bankruptcy of the principal (or agent), frustration and illegality. The death of a third party does not end the agency between principal and agent."
+ },
+ {
+  "id": "TAX313-041",
+  "topic": "3. Law of Agency",
+  "question": "Reading v Attorney-General (the army sergeant paid for escorting lorries) illustrates the agent's duty:",
+  "options": {
+   "A": "To obey instructions",
+   "B": "Not to delegate",
+   "C": "Not to make a secret profit",
+   "D": "To keep accounts"
+  },
+  "answer": "C",
+  "explanation": "The sergeant used his position to earn money secretly; he had to account for it to the Crown. An agent must not make a secret profit or take a bribe."
+ },
+ {
+  "id": "TAX313-042",
+  "topic": "3. Law of Agency",
+  "question": "A person who professes to act as agent without having authority is personally liable to the third party for:",
+  "options": {
+   "A": "Frustration of the main contract",
+   "B": "Breach of implied warranty of authority",
+   "C": "Breach of the doctrine of privity",
+   "D": "Passing off (misrepresenting goods)"
+  },
+  "answer": "B",
+  "explanation": "Under Collen v Wright a self-styled agent impliedly warrants his authority and is personally liable if he has none, even if he acted innocently."
+ },
+ {
+  "id": "TAX313-043",
+  "topic": "3. Law of Agency",
+  "question": "Apparent (ostensible) authority of an agent arises from:",
+  "options": {
+   "A": "Frustration",
+   "B": "Estoppel",
+   "C": "Necessity",
+   "D": "Ratification"
+  },
+  "answer": "B",
+  "explanation": "Apparent or ostensible authority exists where the principal holds out the agent as having authority and a third party relies on it; the principal is estopped from denying it."
+ },
+ {
+  "id": "TAX313-044",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "A contract of sale of goods is one whereby the seller transfers or agrees to transfer the ______ in goods to the buyer for a money consideration called the price.",
+  "options": {
+   "A": "Possession",
+   "B": "Enjoyment",
+   "C": "Property",
+   "D": "Delivery"
+  },
+  "answer": "C",
+  "explanation": "Section 1 of the Sale of Goods Act defines the contract as one to transfer the property (ownership) in goods for a money consideration called the price."
+ },
+ {
+  "id": "TAX313-045",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "X agrees to exchange his computer worth $1,000 for Y's wrist watch. This is a contract for the sale of goods.",
+  "options": {
+   "A": "True, because goods are exchanged",
+   "B": "False, because watches are not goods",
+   "C": "True, because the computer is valued in dollars",
+   "D": "False, because there is no money consideration"
+  },
+  "answer": "D",
+  "explanation": "A sale of goods requires a money price. An exchange of goods for goods is barter, not a sale under the Act."
+ },
+ {
+  "id": "TAX313-046",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "Where the transfer of property is to take place at a future time or on fulfilment of a condition, the contract is:",
+  "options": {
+   "A": "An agreement to sell",
+   "B": "A bailment",
+   "C": "A hire purchase",
+   "D": "A sale"
+  },
+  "answer": "A",
+  "explanation": "Where property passes at the time of the contract it is a sale; where it is to pass later or on a condition it is an agreement to sell, which becomes a sale when the time comes or the condition is met."
+ },
+ {
+  "id": "TAX313-047",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "Under the Sale of Goods Act, 'goods' include all chattels personal EXCEPT:",
+  "options": {
+   "A": "Growing crops agreed to be severed",
+   "B": "Things attached to land agreed to be severed",
+   "C": "Things in action and money",
+   "D": "Animals"
+  },
+  "answer": "C",
+  "explanation": "Section 62 defines goods as all chattels personal other than things (choses) in action and money; it includes emblements and things agreed to be severed from land."
+ },
+ {
+  "id": "TAX313-048",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "Jacob agrees to buy the red 2022 Rolls-Royce Phantom displayed in Luxury Cars Ltd's showroom. This is a contract for the sale of:",
+  "options": {
+   "A": "Unascertained goods",
+   "B": "Future goods",
+   "C": "Ascertained goods",
+   "D": "Specific goods"
+  },
+  "answer": "D",
+  "explanation": "Specific goods are goods identified and agreed on when the contract is made, like the particular car on display."
+ },
+ {
+  "id": "TAX313-049",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "Under the Sale of Goods Act, the buyer's right to quiet possession is implied as a:",
+  "options": {
+   "A": "Warranty",
+   "B": "Fundamental term",
+   "C": "Innominate term",
+   "D": "Condition"
+  },
+  "answer": "A",
+  "explanation": "Section 12(1) implies a condition that the seller has the right to sell; section 12(2) implies a warranty of quiet possession and s. 12(3) a warranty of freedom from encumbrances."
+ },
+ {
+  "id": "TAX313-050",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "A seller sells goods in the course of business and the buyer states the purpose for which he is buying them, relying on the seller's skill. There is an implied condition that the goods are:",
+  "options": {
+   "A": "In a deliverable state",
+   "B": "Reasonably fit for that purpose",
+   "C": "Free from encumbrances",
+   "D": "Of the same colour as the sample"
+  },
+  "answer": "B",
+  "explanation": "Section 14(1): where the buyer makes known the purpose so as to show reliance on the seller's skill or judgment, the goods must be reasonably fit for that purpose (Priest v Last)."
+ },
+ {
+  "id": "TAX313-051",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "Ojo bought 200 bags of specific animal feed, in a deliverable state, from James under an unconditional contract. Before Ojo collected them, a fire destroyed the feed at James's premises. Who bears the loss?",
+  "options": {
+   "A": "James, because the feed was still in his possession at the time of the fire",
+   "B": "Both equally, because neither of them caused the fire",
+   "C": "The fire service, for failing to put out the fire in time",
+   "D": "Ojo, because property and risk passed when the contract was made"
+  },
+  "answer": "D",
+  "explanation": "Under Rule 1 of s. 18, property in specific goods in a deliverable state passes when an unconditional contract is made, and risk passes with property (Tarling v Baxter). Ojo must pay."
+ },
+ {
+  "id": "TAX313-052",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "Unless otherwise agreed, risk passes in a contract of sale of goods with:",
+  "options": {
+   "A": "Payment",
+   "B": "Property",
+   "C": "Possession",
+   "D": "Delivery"
+  },
+  "answer": "B",
+  "explanation": "Section 20: risk prima facie passes with property (ownership), whether or not the goods have been delivered."
+ },
+ {
+  "id": "TAX313-053",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "Which of the following is NOT an exception to the nemo dat rule?",
+  "options": {
+   "A": "Sale by a mercantile agent",
+   "B": "Sale by a person with a void title",
+   "C": "Sale by a buyer in possession",
+   "D": "Sale by a person with a voidable title not yet avoided"
+  },
+  "answer": "B",
+  "explanation": "A good-faith buyer gets title from a seller with a voidable title that has not been avoided, from a buyer or seller in possession and from a mercantile agent. A void title passes nothing."
+ },
+ {
+  "id": "TAX313-054",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "An unpaid seller may stop goods in transit when:",
+  "options": {
+   "A": "The buyer pays the full price while the goods are still with the carrier",
+   "B": "The seller finds a higher bidder for the goods in transit",
+   "C": "The goods reach the buyer and are delivered to his premises",
+   "D": "The buyer becomes insolvent while the goods are still with the carrier"
+  },
+  "answer": "D",
+  "explanation": "Stoppage in transit (s. 44) is available to an unpaid seller where the buyer has become insolvent and the goods are still in the course of transit."
+ },
+ {
+  "id": "TAX313-055",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "A hire purchase agreement is best described as:",
+  "options": {
+   "A": "A sale on cash terms",
+   "B": "A credit sale with immediate transfer of ownership",
+   "C": "A contract of hire (bailment) coupled with an option to purchase",
+   "D": "A mortgage of goods"
+  },
+  "answer": "C",
+  "explanation": "Section 20 of the Hire Purchase Act defines hire purchase as a bailment of goods under an agreement by which the bailee may buy the goods. The hirer has an option, not an obligation, to buy."
+ },
+ {
+  "id": "TAX313-056",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "An agreement labelled 'hire purchase' will be treated as a sale if:",
+  "options": {
+   "A": "The goods hired are motor vehicles or machinery",
+   "B": "It is written and signed by both parties",
+   "C": "The hirer pays the price by monthly instalments",
+   "D": "The hirer has no right to terminate the hiring"
+  },
+  "answer": "D",
+  "explanation": "If the hirer has no genuine option and no right to terminate, he is in effect bound to buy, so the transaction is a sale, not hire purchase."
+ },
+ {
+  "id": "TAX313-057",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "Under section 9 of the Hire Purchase Act, the 'relevant proportion' of the hire purchase price for motor vehicles is:",
+  "options": {
+   "A": "Two-thirds",
+   "B": "Three-fifths",
+   "C": "One-half",
+   "D": "One-third"
+  },
+  "answer": "B",
+  "explanation": "Once three-fifths of the price of a motor vehicle (one-half for other goods) has been paid, the owner can recover the goods only by court action."
+ },
+ {
+  "id": "TAX313-058",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "The Hire Purchase Act does not cover hire purchase agreements for goods other than motor vehicles whose hire purchase price exceeds:",
+  "options": {
+   "A": "₦2,000",
+   "B": "₦3,000",
+   "C": "₦20,000",
+   "D": "₦2,500"
+  },
+  "answer": "A",
+  "explanation": "Section 1 applies the Act to motor vehicles at any price but to other goods only where the price does not exceed ₦2,000. Agreements for dearer non-vehicle goods are governed by the common law."
+ },
+ {
+  "id": "TAX313-059",
+  "topic": "4. Sales of Goods and Hire Purchase Law",
+  "question": "A hirer who terminates a hire purchase agreement under section 8 of the Act must pay enough to bring his total payments up to:",
+  "options": {
+   "A": "Nothing at all, provided the goods are returned",
+   "B": "The full hire purchase price, including all charges",
+   "C": "One-half of the hire purchase price, or less if agreed",
+   "D": "Three-fifths of the hire purchase price in every single case"
+  },
+  "answer": "C",
+  "explanation": "Section 8 lets the hirer terminate by written notice before the final payment; he must make up his payments to one-half of the hire purchase price (or a smaller agreed amount) and return the goods."
+ },
+ {
+  "id": "TAX313-060",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "A common carrier is NOT liable for loss of goods caused by:",
+  "options": {
+   "A": "The inherent vice of the goods",
+   "B": "Theft from his warehouse",
+   "C": "His servant's carelessness",
+   "D": "An accident on the road caused by his driver"
+  },
+  "answer": "A",
+  "explanation": "A common carrier is strictly liable as an insurer except for loss caused by an Act of God, the King's (public) enemies, inherent vice of the goods or the consignor's fault."
+ },
+ {
+  "id": "TAX313-061",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "A private carrier, unlike a common carrier, is liable for loss of goods only where he:",
+  "options": {
+   "A": "Charged freight",
+   "B": "Issued a receipt",
+   "C": "Carried the goods by road",
+   "D": "Was negligent"
+  },
+  "answer": "D",
+  "explanation": "A private carrier is liable like any bailee for reward, i.e. only for failure to take reasonable care (negligence). A common carrier is strictly liable."
+ },
+ {
+  "id": "TAX313-062",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "Which of the following is NOT a function of a bill of lading?",
+  "options": {
+   "A": "Licence to operate a ship",
+   "B": "Receipt for the goods shipped",
+   "C": "Evidence of the contract of carriage",
+   "D": "Document of title to the goods"
+  },
+  "answer": "A",
+  "explanation": "A bill of lading is a receipt for the goods, evidence of the contract of carriage and a document of title. It is not a ship's operating licence."
+ },
+ {
+  "id": "TAX313-063",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "The Hamburg Rules on carriage of goods by sea apply in Nigeria through:",
+  "options": {
+   "A": "The Carriage of Goods by Sea Act, which gives effect to the Hague Rules",
+   "B": "The Hire Purchase Act, which regulates instalment sales of goods",
+   "C": "The UN Convention on the Carriage of Goods by Sea (Ratification and Enforcement) Act 2005",
+   "D": "The Civil Aviation Act 2022, which covers carriage of goods by air"
+  },
+  "answer": "C",
+  "explanation": "Nigeria domesticated the Hamburg Rules by the 2005 Ratification and Enforcement Act. The Hague Rules apply through the Carriage of Goods by Sea Act, and both regimes exist side by side."
+ },
+ {
+  "id": "TAX313-064",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "Under the Montreal Convention 1999, given force of law in Nigeria by the Civil Aviation Act 2022, the document used for air cargo is the:",
+  "options": {
+   "A": "Air waybill",
+   "B": "Promissory note",
+   "C": "Bill of lading",
+   "D": "Charterparty"
+  },
+  "answer": "A",
+  "explanation": "Cargo carried by air is covered by an air waybill. A bill of lading is used for sea carriage."
+ },
+ {
+  "id": "TAX313-065",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "A bill of exchange is:",
+  "options": {
+   "A": "A conditional promise to pay whatever sum the drawer later decides, at a time of the drawer's choosing",
+   "B": "An oral order by one person to another to deliver goods, given in the presence of witnesses",
+   "C": "An unconditional signed written order to another to pay a sum certain in money on demand or at a fixed or determinable time",
+   "D": "A receipt for goods shipped on board, signed by the ship's master and given to the shipper"
+  },
+  "answer": "C",
+  "explanation": "Section 3 of the Bills of Exchange Act: a bill is an unconditional written order, signed, requiring payment of a sum certain in money on demand or at a fixed or determinable future time to a specified person or bearer."
+ },
+ {
+  "id": "TAX313-066",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "A cheque is:",
+  "options": {
+   "A": "A bill drawn on any person payable 90 days after sight",
+   "B": "A written promise by a bank to pay the holder on demand",
+   "C": "A document of title to goods carried by sea or land",
+   "D": "A bill of exchange drawn on a banker payable on demand"
+  },
+  "answer": "D",
+  "explanation": "Section 73 defines a cheque as a bill of exchange drawn on a banker payable on demand."
+ },
+ {
+  "id": "TAX313-067",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "The main difference between a promissory note and a bill of exchange is that a promissory note is:",
+  "options": {
+   "A": "Never negotiable by delivery or endorsement",
+   "B": "Always drawn on a bank and payable on demand",
+   "C": "An order to pay addressed by the drawer to a drawee",
+   "D": "An unconditional promise to pay, made by the maker"
+  },
+  "answer": "D",
+  "explanation": "A promissory note is a promise by the maker to pay; a bill (and a cheque) is an order addressed by the drawer to the drawee. A note therefore has no drawee."
+ },
+ {
+  "id": "TAX313-068",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "An endorsement that names no endorsee and makes the bill payable to bearer is:",
+  "options": {
+   "A": "A restrictive endorsement",
+   "B": "A conditional endorsement",
+   "C": "A special endorsement",
+   "D": "A blank endorsement"
+  },
+  "answer": "D",
+  "explanation": "A blank endorsement is just the endorser's signature; the bill becomes payable to bearer. A special endorsement names the endorsee; a restrictive one prohibits further negotiation."
+ },
+ {
+  "id": "TAX313-069",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "A holder in due course is a holder who took a bill complete and regular on its face, before it was overdue, without notice of previous dishonour, and:",
+  "options": {
+   "A": "After it had already been dishonoured by non-payment",
+   "B": "As a gift from a stranger, without giving any value at all in return for it",
+   "C": "In good faith and for value, without notice of any defect in title",
+   "D": "Knowing that it had been stolen from the true owner"
+  },
+  "answer": "C",
+  "explanation": "Section 29: a holder in due course takes in good faith and for value without notice of defects. He takes free from defects in the title of earlier parties."
+ },
+ {
+  "id": "TAX313-070",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "Where a crossed cheque is marked 'not negotiable', a person who takes it:",
+  "options": {
+   "A": "Must cash it over the counter at the drawee bank's branch only",
+   "B": "Cannot transfer it at all to any other person",
+   "C": "Gets no better title than the person from whom he took it",
+   "D": "Gets a better title than the person from whom he took it"
+  },
+  "answer": "C",
+  "explanation": "'Not negotiable' does not stop transfer, but the taker cannot obtain a better title than the transferor had."
+ },
+ {
+  "id": "TAX313-071",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "When a bill is dishonoured, a drawer or endorser to whom notice of dishonour is not given is:",
+  "options": {
+   "A": "Unaffected",
+   "B": "Converted into the acceptor",
+   "C": "Discharged",
+   "D": "Liable for double the amount"
+  },
+  "answer": "C",
+  "explanation": "Section 48: notice of dishonour must be given to the drawer and each endorser; any party not given notice is discharged (subject to limited exceptions)."
+ },
+ {
+  "id": "TAX313-072",
+  "topic": "5. Carriage of Goods and Negotiable Instruments",
+  "question": "Under the Dishonoured Cheques (Offences) Act, an individual who obtains credit with a cheque that is dishonoured for insufficient funds when presented within three months of its date is liable to:",
+  "options": {
+   "A": "A written warning only, for a first offence",
+   "B": "Two years' imprisonment without the option of a fine",
+   "C": "Six months' imprisonment or a fine of ₦5,000",
+   "D": "A fine of ₦5,000 only, with no imprisonment"
+  },
+  "answer": "B",
+  "explanation": "An individual is liable to two years' imprisonment without the option of a fine; a body corporate is liable to a fine of not less than ₦5,000."
+ },
+ {
+  "id": "TAX313-073",
+  "topic": "6. Banking and Insurance Law",
+  "question": "The main statute regulating banking business in Nigeria, which repealed the 1991 Act, is the:",
+  "options": {
+   "A": "Banks and Other Financial Institutions Act 2020",
+   "B": "Companies and Allied Matters Act 2020",
+   "C": "Bills of Exchange Act",
+   "D": "Nigerian Insurance Industry Reform Act 2025"
+  },
+  "answer": "A",
+  "explanation": "BOFIA 2020 repealed BOFIA 1991. No one may carry on banking business without a licence from the CBN."
+ },
+ {
+  "id": "TAX313-074",
+  "topic": "6. Banking and Insurance Law",
+  "question": "Which of the following is NOT one of the objects of the Central Bank of Nigeria under the CBN Act 2007?",
+  "options": {
+   "A": "Acting as banker and financial adviser to the Federal Government",
+   "B": "Ensuring monetary and price stability",
+   "C": "Issuing legal tender currency in Nigeria",
+   "D": "Accepting savings deposits from members of the public"
+  },
+  "answer": "D",
+  "explanation": "The CBN's objects are monetary and price stability, issuing legal tender currency, maintaining external reserves, promoting a sound financial system, and acting as banker and adviser to the Federal Government. Taking deposits from the public is the business of commercial banks."
+ },
+ {
+  "id": "TAX313-075",
+  "topic": "6. Banking and Insurance Law",
+  "question": "When the CBN lends to a bank facing a temporary shortage of funds that cannot be met elsewhere, it is acting as:",
+  "options": {
+   "A": "Issuer of currency",
+   "B": "Commercial bank",
+   "C": "Insurer of deposits",
+   "D": "Lender of last resort"
+  },
+  "answer": "D",
+  "explanation": "As banker to banks, the CBN acts as lender of last resort, supporting the stability of the financial system."
+ },
+ {
+  "id": "TAX313-076",
+  "topic": "6. Banking and Insurance Law",
+  "question": "The banker–customer relationship on a current account in credit is mainly that of:",
+  "options": {
+   "A": "Trustee (bank) and beneficiary (customer)",
+   "B": "Principal (customer) and agent (bank) only",
+   "C": "Debtor (bank) and creditor (customer)",
+   "D": "Bailor (customer) and bailee (bank) only"
+  },
+  "answer": "C",
+  "explanation": "Money deposited belongs to the bank, which owes the customer an equivalent sum (Foley v Hill), so the bank is the debtor and the customer the creditor."
+ },
+ {
+  "id": "TAX313-077",
+  "topic": "6. Banking and Insurance Law",
+  "question": "Under Tournier v National Provincial Bank, a bank may disclose a customer's affairs in all of these cases EXCEPT:",
+  "options": {
+   "A": "Where the bank's own interest requires it",
+   "B": "Where the customer consents",
+   "C": "Where a curious neighbour asks",
+   "D": "Where disclosure is compelled by law"
+  },
+  "answer": "C",
+  "explanation": "The duty of secrecy has four exceptions: compulsion by law, duty to the public, the bank's own interest, and the customer's consent."
+ },
+ {
+  "id": "TAX313-078",
+  "topic": "6. Banking and Insurance Law",
+  "question": "The regulator of insurance business in Nigeria is the:",
+  "options": {
+   "A": "Corporate Affairs Commission",
+   "B": "Nigerian Civil Aviation Authority",
+   "C": "National Insurance Commission (NAICOM)",
+   "D": "Central Bank of Nigeria"
+  },
+  "answer": "C",
+  "explanation": "NAICOM regulates insurance business under the Nigerian Insurance Industry Reform Act 2025."
+ },
+ {
+  "id": "TAX313-079",
+  "topic": "6. Banking and Insurance Law",
+  "question": "In Macaura v Northern Assurance Co, a sole shareholder who insured the company's timber in his own name could not recover when it burned because:",
+  "options": {
+   "A": "The insurer was not licensed to write fire insurance",
+   "B": "He had no insurable interest; the timber belonged to the company",
+   "C": "Fire is never an insurable risk under English law",
+   "D": "He had failed to pay the premium on time, before the fire broke out"
+  },
+  "answer": "B",
+  "explanation": "The company was a separate person and owned the timber, so the shareholder had no insurable interest in it."
+ },
+ {
+  "id": "TAX313-080",
+  "topic": "6. Banking and Insurance Law",
+  "question": "The principle that requires the insured to disclose all material facts to the insurer, whether asked or not, is:",
+  "options": {
+   "A": "Subrogation (insurer's rights)",
+   "B": "Contribution (sharing of loss)",
+   "C": "Proximate cause (causa proxima)",
+   "D": "Utmost good faith (uberrimae fidei)"
+  },
+  "answer": "D",
+  "explanation": "Insurance is a contract of utmost good faith; non-disclosure of a material fact makes it voidable by the insurer (London Assurance v Mansel)."
+ },
+ {
+  "id": "TAX313-081",
+  "topic": "6. Banking and Insurance Law",
+  "question": "After paying a claim for a car damaged by a negligent driver, the insurer sues the driver in the insured's name. This is the principle of:",
+  "options": {
+   "A": "Utmost good faith",
+   "B": "Subrogation",
+   "C": "Insurable interest",
+   "D": "Contribution"
+  },
+  "answer": "B",
+  "explanation": "Subrogation lets the insurer, after paying, step into the insured's shoes and take over his rights against third parties, up to the amount paid."
+ },
+ {
+  "id": "TAX313-082",
+  "topic": "6. Banking and Insurance Law",
+  "question": "A warehouse is insured against fire with Insurer A for ₦12 million and with Insurer B for ₦8 million. A fire causes a loss of ₦5 million. Under the principle of contribution, Insurer A pays:",
+  "options": {
+   "A": "₦3 million",
+   "B": "₦2 million",
+   "C": "₦2.5 million",
+   "D": "₦5 million"
+  },
+  "answer": "A",
+  "explanation": "Each insurer pays a rateable proportion of the loss. A's share = 12/(12 + 8) × ₦5 million = ₦3 million; B pays the other ₦2 million, so the insured is not paid twice."
+ },
+ {
+  "id": "TAX313-083",
+  "topic": "6. Banking and Insurance Law",
+  "question": "The principle of indemnity does NOT apply to:",
+  "options": {
+   "A": "Life assurance",
+   "B": "Motor insurance for vehicle damage",
+   "C": "Marine cargo insurance",
+   "D": "Fire insurance"
+  },
+  "answer": "A",
+  "explanation": "Indemnity restores the insured to his position just before the loss. A life cannot be valued in money, so life assurance pays an agreed sum and is not a contract of indemnity."
+ },
+ {
+  "id": "TAX313-084",
+  "topic": "6. Banking and Insurance Law",
+  "question": "Insurance of a ship, its cargo or freight against perils of the sea is:",
+  "options": {
+   "A": "Fidelity guarantee insurance",
+   "B": "Marine insurance",
+   "C": "Fire insurance",
+   "D": "Life assurance"
+  },
+  "answer": "B",
+  "explanation": "Marine insurance covers ships, cargo and freight against marine perils."
+ },
+ {
+  "id": "TAX313-085",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "The leading case establishing that a registered company is a legal person separate from its members is:",
+  "options": {
+   "A": "Hadley v Baxendale",
+   "B": "Salomon v A. Salomon & Co Ltd",
+   "C": "Carlill v Carbolic Smoke Ball Co",
+   "D": "Donoghue v Stevenson"
+  },
+  "answer": "B",
+  "explanation": "In Salomon v Salomon the House of Lords held that the company was a separate person from Salomon, so he could be its secured creditor and was not personally liable for its debts."
+ },
+ {
+  "id": "TAX313-086",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "Under CAMA 2020, a private company may be formed by:",
+  "options": {
+   "A": "One person",
+   "B": "At least seven persons",
+   "C": "At least two persons only",
+   "D": "At least fifty persons"
+  },
+  "answer": "A",
+  "explanation": "Section 18 of CAMA 2020 allows two or more persons to form a company, and one person to form a private company."
+ },
+ {
+  "id": "TAX313-087",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "The maximum number of members of a private company under CAMA 2020 is:",
+  "options": {
+   "A": "20",
+   "B": "100",
+   "C": "There is no maximum",
+   "D": "50"
+  },
+  "answer": "D",
+  "explanation": "A private company must not have more than 50 members (s. 22)."
+ },
+ {
+  "id": "TAX313-088",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "Which of the following is NOT an effect of incorporation?",
+  "options": {
+   "A": "Members become personally liable for all the company's debts",
+   "B": "Power to own property in its own name, apart from its members",
+   "C": "Perpetual succession, whatever changes in membership",
+   "D": "Power to sue and be sued in its own corporate name"
+  },
+  "answer": "A",
+  "explanation": "A registered company has separate personality, perpetual succession, and can own property and sue in its own name. For a limited company, members' liability is limited to the amount unpaid on their shares or their guarantee."
+ },
+ {
+  "id": "TAX313-089",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "In Lee v Lee's Air Farming Ltd it was held that:",
+  "options": {
+   "A": "Directors are always personally liable for all of the company's debts",
+   "B": "A company cannot employ any of its own shareholders",
+   "C": "A company has no existence separate from its members",
+   "D": "A controlling director could also be an employee of his company"
+  },
+  "answer": "D",
+  "explanation": "Because the company was a separate person, it could contract with Lee as its employee, so his widow could claim compensation."
+ },
+ {
+  "id": "TAX313-090",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "When a director acts outside the objects clause contained in the memorandum of association of the company, he is said to have acted:",
+  "options": {
+   "A": "Within usual authority",
+   "B": "Bona fide",
+   "C": "Intra vires",
+   "D": "Ultra vires"
+  },
+  "answer": "D",
+  "explanation": "Acting beyond the company's objects or powers is ultra vires; acting within them is intra vires."
+ },
+ {
+  "id": "TAX313-091",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "Under CAMA 2020, an act of a company that is beyond its objects or powers is:",
+  "options": {
+   "A": "A crime committed personally by every shareholder of the company",
+   "B": "Not invalid merely for that reason, though a member may seek an injunction",
+   "C": "Automatically ratified by the board once it is carried out",
+   "D": "Always void and unenforceable, even as against outsiders dealing with it in good faith"
+  },
+  "answer": "B",
+  "explanation": "CAMA 2020 provides that no act of a company is invalid merely because it was beyond its objects or powers; the ultra vires rule may be raised by a member seeking an injunction or against directors who exceeded their powers."
+ },
+ {
+  "id": "TAX313-092",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "Under the common law, an act outside the objects of a company was void and could not be ratified even by all the members, as held in:",
+  "options": {
+   "A": "Ashbury Railway Carriage and Iron Co v Riche",
+   "B": "Gilford Motor Co Ltd v Horne",
+   "C": "Salomon v A Salomon & Co Ltd",
+   "D": "Macaura v Northern Assurance Co Ltd"
+  },
+  "answer": "A",
+  "explanation": "Ashbury Railway Carriage v Riche is the classic common-law authority on ultra vires. CAMA 2020 has since protected outsiders dealing with the company."
+ },
+ {
+  "id": "TAX313-093",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "A former employee bound by a restraint of trade set up a company to compete with his old employer. The court restrained both him and the company because the company was a sham. This is the case of:",
+  "options": {
+   "A": "Salomon v Salomon",
+   "B": "Gilford Motor Co v Horne",
+   "C": "Foley v Hill",
+   "D": "Lee v Lee's Air Farming"
+  },
+  "answer": "B",
+  "explanation": "In Gilford Motor Co v Horne the court lifted the veil because the company was a façade used to evade a legal obligation."
+ },
+ {
+  "id": "TAX313-094",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "Courts will lift the corporate veil where:",
+  "options": {
+   "A": "The company has only one director managing its business",
+   "B": "The shareholders disagree about how the company is run",
+   "C": "The company makes a trading loss in two or more consecutive financial years",
+   "D": "The company is a sham or façade used for fraud or to evade a legal duty"
+  },
+  "answer": "D",
+  "explanation": "Judicial lifting of the veil happens in exceptional cases such as fraud or sham (Gilford Motor v Horne; Jones v Lipman), agency and enemy character in war."
+ },
+ {
+  "id": "TAX313-095",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "A director's duty to avoid conflicts of interest and not to make secret profits is part of his:",
+  "options": {
+   "A": "Fiduciary duties",
+   "B": "Duty to file annual returns",
+   "C": "Duty to attend every board meeting",
+   "D": "Duty of care and skill"
+  },
+  "answer": "A",
+  "explanation": "Directors stand in a fiduciary relationship to the company: they must act in good faith, for proper purposes, avoid conflicts and make no secret profits. The duty of care and skill is a separate duty."
+ },
+ {
+  "id": "TAX313-096",
+  "topic": "7. Corporate Personality and Company Law",
+  "question": "Under CAMA 2020, the minimum issued share capital of a public company is:",
+  "options": {
+   "A": "₦10,000",
+   "B": "₦100,000",
+   "C": "₦1,000,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "D",
+  "explanation": "Section 27 of CAMA 2020 sets the minimum issued share capital at ₦100,000 for a private company and ₦2,000,000 for a public company."
+ },
+ {
+  "id": "TAX313-097",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "In civil cases the burden of proof is on the claimant and the standard of proof is:",
+  "options": {
+   "A": "Beyond reasonable doubt",
+   "B": "On the balance of probabilities",
+   "C": "Beyond all doubt",
+   "D": "On the accused"
+  },
+  "answer": "B",
+  "explanation": "Under the Evidence Act 2011, civil cases are decided on the balance of probabilities; criminal cases require proof beyond reasonable doubt by the prosecution."
+ },
+ {
+  "id": "TAX313-098",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "Which statement correctly states the burden of proof?",
+  "options": {
+   "A": "In civil cases it is on the defence",
+   "B": "In both, it is on the defence",
+   "C": "In criminal cases it is on the defence; in civil cases it is on the claimant",
+   "D": "In criminal cases it is on the prosecution; in civil cases it is on the claimant"
+  },
+  "answer": "D",
+  "explanation": "The prosecution must prove a crime, and the claimant must prove a civil claim. The accused or defendant does not have to prove innocence."
+ },
+ {
+  "id": "TAX313-099",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "A crime is an act or omission punishable by:",
+  "options": {
+   "A": "The State",
+   "B": "The victim personally",
+   "C": "The citizens' association",
+   "D": "The defendant's employer"
+  },
+  "answer": "A",
+  "explanation": "Crimes are public wrongs prosecuted and punished by the state."
+ },
+ {
+  "id": "TAX313-100",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "The main purpose of civil liability, as opposed to criminal liability, is to:",
+  "options": {
+   "A": "Deter all members of society by public trial",
+   "B": "Raise revenue for government",
+   "C": "Punish the offender with imprisonment",
+   "D": "Compensate the injured party"
+  },
+  "answer": "D",
+  "explanation": "Civil law aims to give the injured person a remedy, mainly damages; criminal law aims to punish and protect society."
+ },
+ {
+  "id": "TAX313-101",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "A building collapses in Lagos because the developer used substandard materials, killing and injuring people. Which statement is correct?",
+  "options": {
+   "A": "It can only be a civil matter, for the victims and their families to pursue in court",
+   "B": "Neither civil nor criminal law applies to building collapses",
+   "C": "It can only be a criminal matter for the state to prosecute",
+   "D": "The same conduct can lead to both prosecution and civil claims for damages"
+  },
+  "answer": "D",
+  "explanation": "One act can be both a crime and a civil wrong: the state may prosecute those responsible, and victims may sue for damages."
+ },
+ {
+  "id": "TAX313-102",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "Which of the following is real property?",
+  "options": {
+   "A": "A plot of land with the building on it",
+   "B": "A delivery van owned by a business",
+   "C": "Shares in a company listed on the NGX",
+   "D": "A cheque drawn on the buyer's bank"
+  },
+  "answer": "A",
+  "explanation": "Real property is land and things permanently attached to it. Vans are chattels (choses in possession); shares and cheques are choses in action."
+ },
+ {
+  "id": "TAX313-103",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "Debts, shares and copyrights are examples of:",
+  "options": {
+   "A": "Choses in action",
+   "B": "Choses in possession",
+   "C": "Emblements",
+   "D": "Real property"
+  },
+  "answer": "A",
+  "explanation": "Choses in action are intangible personal property enforceable only by legal action, such as debts, shares, negotiable instruments and intellectual property."
+ },
+ {
+  "id": "TAX313-104",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "The 'neighbour principle' in the tort of negligence was laid down in:",
+  "options": {
+   "A": "Salomon v Salomon",
+   "B": "Hadley v Baxendale",
+   "C": "Donoghue v Stevenson",
+   "D": "Derry v Peek"
+  },
+  "answer": "C",
+  "explanation": "In Donoghue v Stevenson (snail in a ginger-beer bottle) the court held that a person must take reasonable care to avoid acts he can foresee would injure his neighbours; a manufacturer owes a duty to the ultimate consumer."
+ },
+ {
+  "id": "TAX313-105",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "The three elements a claimant must prove in negligence are:",
+  "options": {
+   "A": "Possession, title to the goods and their delivery",
+   "B": "Offer, acceptance and consideration given for the promise",
+   "C": "Duty of care, breach of that duty, and resulting damage",
+   "D": "Publication, falsity of the statement and malice"
+  },
+  "answer": "C",
+  "explanation": "Negligence requires a duty of care owed to the claimant, breach of that duty, and damage caused by the breach that is not too remote."
+ },
+ {
+  "id": "TAX313-106",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "An employer is liable for a tort committed by its delivery driver in the course of his employment under the doctrine of:",
+  "options": {
+   "A": "Subrogation",
+   "B": "Vicarious liability",
+   "C": "Privity of contract",
+   "D": "Promissory estoppel"
+  },
+  "answer": "B",
+  "explanation": "Vicarious liability makes an employer liable for torts committed by employees in the course of their employment."
+ },
+ {
+  "id": "TAX313-107",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "Defamation in a permanent form, such as a newspaper article or online post, is:",
+  "options": {
+   "A": "Deceit",
+   "B": "Libel, which is actionable without proof of damage",
+   "C": "Passing off",
+   "D": "Slander, which always needs proof of damage"
+  },
+  "answer": "B",
+  "explanation": "Libel is defamation in permanent form and is actionable per se. Slander is in transient form (spoken words) and generally requires proof of special damage."
+ },
+ {
+  "id": "TAX313-108",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "Which of the following is a defence to an action for defamation?",
+  "options": {
+   "A": "Promissory estoppel",
+   "B": "Contributory negligence",
+   "C": "Quantum meruit",
+   "D": "Justification (truth)"
+  },
+  "answer": "D",
+  "explanation": "Defences to defamation include justification (the statement is true), fair comment, absolute and qualified privilege, and consent."
+ },
+ {
+  "id": "TAX313-109",
+  "topic": "8. Distinction Between Civil and Criminal Liability",
+  "question": "A seller knowingly makes a false statement about goods to induce a buyer, who relies on it and suffers loss. The buyer's claim in tort is for:",
+  "options": {
+   "A": "Trespass to land",
+   "B": "Defamation",
+   "C": "Deceit (fraud)",
+   "D": "Negligence only"
+  },
+  "answer": "C",
+  "explanation": "Deceit is a false representation made knowingly, without belief in its truth or recklessly (Derry v Peek), intended to be and actually relied on, causing loss."
+ }
+]
