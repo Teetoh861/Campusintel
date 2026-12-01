@@ -101,6 +101,7 @@ export function naira(kobo: number): string {
 export const PLAN_TIER_NAME: Record<PlanTier, string> = { standard: 'Standard', plus: 'Plus' }
 export const PLAN_PERIOD_NAME: Record<PlanPeriod, string> = { semester: 'Semester', session: 'Session' }
 export const CAMPUS_BOT_PLAN_LINE = 'Campus Bot: explains answers, helps while you read and makes practice from your notes'
+const PROCESSING_FEE_NOTICE = 'A processing fee is added at checkout: 1.5% for bank transfer, 2% for card.'
 
 /** "Standard · Semester": a plan's name wherever the frames said Semester plan or Session plan. */
 export function planName(tier: PlanTier, period: PlanPeriod): string {
@@ -121,8 +122,8 @@ export const PLAN_COPY = {
   plusBenefit: '2× Campus Bot use',
   plusMemory: 'Longer Campus Bot chat memory',
   choose: (tier: PlanTier) => `Choose ${PLAN_TIER_NAME[tier]}`,
-  payment: 'Pay by card or bank transfer.',
-  refund: 'Full refund within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan.',
+  payment: `Pay by card or bank transfer. ${PROCESSING_FEE_NOTICE}`,
+  refund: 'Full refund of the plan price within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan. The processing fee isn’t refunded.',
   termsLink: 'Payment terms',
   switchToSession: 'Switch to Session',
 } as const
@@ -189,7 +190,7 @@ export const CONFIRM_COPY = {
   setAfterPaying: COURSES_FIXED_LINE,
   pay: (priceKobo: number) => `Pay ${naira(priceKobo)}`,
   opening: 'Please wait…',
-  securePayment: 'Secure payment by Bachs.',
+  securePayment: `Secure payment by Bachs. ${PROCESSING_FEE_NOTICE}`,
   notNow: 'Not now',
   free: 'Free',
   needsSelection: 'Confirm your courses for this semester to choose a plan.',
@@ -401,7 +402,7 @@ export const TERMS_COPY = {
   intro: 'Both plans include all your department courses for your level, with study guides, practice questions and Campus Bot. ' +
     'Plus gives you twice as much Campus Bot. GST courses are always free.',
   sections: [
-    { heading: 'Paying', body: 'Pay once by card or bank transfer. Your plan doesn’t renew on its own, so you’re only charged ' +
+    { heading: 'Paying', body: `Pay once by card or bank transfer. ${PROCESSING_FEE_NOTICE} Your plan doesn’t renew on its own, so you’re only charged ` +
       'when you buy. Bachs handles payments for us, and we never see your card details.' },
     { heading: 'When your plan starts', body: 'Your plan starts as soon as your payment is confirmed. If it hasn’t started ' +
       '30 minutes after you’ve paid, message us with your payment reference.' },
@@ -413,13 +414,13 @@ export const TERMS_COPY = {
     { heading: 'Campus Bot', body: 'Campus Bot has a 5-hour limit and a weekly limit. Your usage bar shows what’s left and ' +
       'when it resets. Plus doubles both limits, and Campus Bot remembers up to the last 12 messages of a chat instead of 6.' },
     { heading: 'Your account', body: 'Your plan is just for you, and you can be signed in on one device at a time.' },
-    { heading: 'Refunds', body: "Full refund within 48 hours of paying, as long as you haven't:",
+    { heading: 'Refunds', body: "Full refund of the plan price within 48 hours of paying, as long as you haven't:",
       points: ['started an exam', 'made a Campus Bot question set or flashcards', 'answered more than 10 practice questions',
         'opened more than 3 study guide topics', 'had more than 10 Campus Bot replies'],
       after: "GST courses don't count, and you can get one refund this way. Message us to ask, and please don't use your plan " +
         "while we process it. The money goes back to the card or account you paid with, and your plan ends once it's refunded. " +
-        "If a problem on our side stops you using your plan, we'll refund you." },
-    { heading: 'Wrong amount', body: 'Paid too much? Your plan starts and we refund the extra. Paid too little? It’s ' +
+        "The processing fee isn't refunded. If a problem on our side stops you using your plan, we'll refund you." },
+    { heading: 'Wrong amount', body: 'Paid more than the amount shown at checkout? Your plan starts and we refund the extra. Paid too little? It’s ' +
       'refunded in full.' },
     { heading: 'Changes', body: 'Prices may change for future plans. A plan you’ve already paid for keeps its price and end date.' },
   ],

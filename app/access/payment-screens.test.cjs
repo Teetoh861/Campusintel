@@ -187,7 +187,7 @@ test('Confirm and pay posts the plan, revision, request id and token only, and i
       assert.deepEqual(fields, [['plan', 'plus_session'], ['expected_profile_revision', '7'],
         ['request_id', 'b7c6d5e4-0000-4000-8000-000000000001'], ['return_path', '/access'], ['continuity', 'page-token']])
       assert.doesNotMatch(markup, /name="(amount|price)/, 'no amount ever comes from the browser')
-      assert.match(text(markup), /Pay ₦11,000 Secure payment by Bachs\./)
+      assert.match(text(markup), /Pay ₦11,000 Secure payment by Bachs\. A processing fee is added at checkout: 1\.5% for bank transfer, 2% for card\./)
       const prevented = []
       const form = () => find(render(), node => node.type === 'form')
       form().props.onSubmit({ preventDefault: () => prevented.push('first') })
