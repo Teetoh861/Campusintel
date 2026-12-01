@@ -240,7 +240,7 @@ test('a student who can claim free access sees it as the first plan card, beside
   assert.match(html, new RegExp('<plan-chooser data-plans="plus_session:1100000,plus_semester:600000,standard_session:700000,' +
     'standard_semester:400000"><li data-plan="free-month" data-token="page-token" data-revision="7" ' +
     'data-ends-on="16 December"></li></plan-chooser>'), 'the card is the chooser\'s first, with the last day the database\'s end covers')
-  assert.match(html, /<p>Pay by card or bank transfer\.<\/p>/, 'the paid plans keep their payment and refund lines')
+  assert.match(html, /<p>Pay by card or bank transfer\. A processing fee is added at checkout: 1\.5% for bank transfer, 2% for card\.<\/p>/, 'the paid plans keep their payment and refund lines')
   assert.equal(html.match(/data-plan="free-month"/g).length, 1, 'offered once on this page')
   // Your plan names the day the student's other courses are included free until (launch batch 4, item 1, below).
   assert.doesNotMatch(html.replace(/<section aria-labelledby="access-heading"[\s\S]*?<\/section>/, ''),
@@ -279,9 +279,9 @@ test('plans show only while sales are open, with the payment, refund and terms l
   const html = await render(onSale, false)
   assert.match(html, /<h2[^>]*>Choose a plan<\/h2>/)
   assert.match(html, /data-plans="plus_session:1100000,plus_semester:600000,standard_session:700000,standard_semester:400000"/)
-  assert.match(html, /<p>Pay by card or bank transfer\.<\/p>/)
+  assert.match(html, /<p>Pay by card or bank transfer\. A processing fee is added at checkout: 1\.5% for bank transfer, 2% for card\.<\/p>/)
   assert.doesNotMatch(html, /payment partner/)
-  assert.match(html, /Full refund within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan\. <a href="\/payment-terms">Payment terms<\/a>/)
+  assert.match(html, /Full refund of the plan price within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan\. The processing fee isn’t refunded\. <a href="\/payment-terms">Payment terms<\/a>/)
   assert.equal((strip(html).match(/GST/g) || []).length, 1, 'GST is named once, in Your plan')
   assert.doesNotMatch(strip(html), /Department courses open when you subscribe/)
   assert.match(strip(html), /Your other 3 courses: Included when you subscribe/)
@@ -301,7 +301,7 @@ test('a paid plan is the access card: plan name, dates, refund line; no plans of
   assert.match(text, /First Semester Until Mon, 8 Mar 2027/)
   assert.match(text, /Second Semester Opens when it resumes/)
   assert.match(text, /View your courses Need to change your courses\? Message us \./)
-  assert.match(text, /Full refund within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan\. Payment terms/)
+  assert.match(text, /Full refund of the plan price within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan\. The processing fee isn’t refunded\. Payment terms/)
   assert.doesNotMatch(text, /when you subscribe|Early Access/i, 'a subscribed student is not told how to subscribe')
   assert.doesNotMatch(html, /Free until|free access|data-free-month/i, 'nor offered free access')
   assert.doesNotMatch(text, /are set until|Department, Level and Semester/, 'the rule is not repeated after paying')
@@ -314,7 +314,7 @@ test('a paid plan is the access card: plan name, dates, refund line; no plans of
 test('the refund rule shows for the 48 hours it applies, by the database\'s clock; after that the terms link alone', async () => {
   // Paid at 10:00 on 30 October: the last second of the 48 hours, then the first second after them.
   const within = strip(await render({ ...subscribed, now: '2026-11-01T09:59:59+00:00' }))
-  assert.match(within, /Full refund within 48 hours of paying/)
+  assert.match(within, /Full refund of the plan price within 48 hours of paying/)
   const after = strip(await render({ ...subscribed, now: '2026-11-01T10:00:00+00:00' }))
   assert.doesNotMatch(after, /Full refund|48 hours/)
   assert.match(after, /Message us \. Payment terms/, 'the terms link stays')
