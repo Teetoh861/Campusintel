@@ -55,6 +55,9 @@ const guideTopicContent = textContent.extend({ noteType: z.literal('guide_topic'
   practice: z.array(z.object({ topic: requiredText(240), named: z.boolean() }).strict()).min(1).max(10).optional(),
 }).strict()
 export type GuideTopicPayload = z.infer<typeof guideTopicContent>
+/** A guide's tree of text and one line of it, for other kinds that carry it (a model answer's blocks, a rubric's points). */
+export const guideBlockList = guideBlocks(0)
+export const guideInlineText = guideInline
 export const noteContent = z.union([textContent, topicNoteContent, calculatorTrickContent, guideTopicContent])
 export type CourseOverviewPayload = z.infer<typeof courseOverviewContent>
 export type NotePayload = z.infer<typeof noteContent>
@@ -65,16 +68,20 @@ const cbtContent = z.object({
   section: optionalText(240),
   explanation: optionalText(10000),
 }).strict().refine(value => value.correctOption < value.options.length)
-const theoryContent = z.object({ prompt: requiredText(20000), examTip: optionalText(10000) }).strict()
-const dependentContent = z.object({ body: requiredText(200000) }).strict()
+// The owner's theory packs (30 Nov 2026) add a question's total marks, and a model answer's and a rubric's text as a guide
+// topic's tree of text beside the plain body (20261130150000_theory_practice_final_pack.sql checks them as SQL does).
+const theoryContent = z.object({ prompt: requiredText(20000), examTip: optionalText(10000),
+  marks: z.number().min(0.5).max(1000).optional() }).strict()
+const modelAnswerContent = z.object({ body: requiredText(200000), blocks: guideBlocks(0).optional() }).strict()
+const rubricContent = z.object({ body: requiredText(200000), points: z.array(guideInline).min(1).max(500).optional() }).strict()
 
 const payloadSchemas = {
   course_overview: courseOverviewContent,
   note: noteContent,
   cbt_question: cbtContent,
   theory_question: theoryContent,
-  model_answer: dependentContent,
-  rubric: dependentContent,
+  model_answer: modelAnswerContent,
+  rubric: rubricContent,
 }
 // Must match private.assert_managed_payload's octet_length(p_payload::text) limit.
 const MAX_MANAGED_PAYLOAD_BYTES = 262144

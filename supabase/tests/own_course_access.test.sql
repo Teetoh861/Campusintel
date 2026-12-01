@@ -1,6 +1,9 @@
 -- Part 1 authorization: real course identities and student selections; never a global grant as course membership.
 begin;
 select no_plan();
+-- ENT211 is free for every student since the owner's final pack (20261130110000); these cases use it as a course a
+-- plan or pass unlocks, so its free flag is rolled back first.
+select is(private.ent211_free('rollback'), 'rolled-back', 'ENT211''s free flag (20261130110000) rolled back for this test');
 create function pg_temp.u(n integer) returns uuid language sql immutable as
   $$select ('a3100000-0000-4000-8000-' || lpad(n::text,12,'0'))::uuid$$;
 create function pg_temp.s(n integer) returns uuid language sql immutable as

@@ -276,7 +276,8 @@ test('each import is its own migration, after the newest on origin, in statement
   const names = fs.readdirSync(directory).filter(name => /_study_guide_/.test(name)).sort()
   assert.deepEqual(names, ['20261112110000_study_guide_notes.sql', '20261112120000_study_guide_gst111.sql', IMPORTS_MIGRATION,
     ...later.map(plan => plan.migration), ...[...GUIDE_COPIES.map(entry => entry.migration), ...laterGuides.map(plan => plan.migration),
-      GUIDE_UPDATE_MIGRATION, ...GUIDE_REPLACEMENTS.map(entry => entry.migration)].sort()],
+      GUIDE_UPDATE_MIGRATION, ...GUIDE_REPLACEMENTS.map(entry => entry.migration),
+      require('./final-pack.cjs').FINAL_PACK_GUIDE_MIGRATION].sort()],
   'no other study guide migration exists')
   assert.deepEqual(GUIDE_IMPORTS.map(entry => entry.migration), [...guides, ...laterGuides].map(plan => plan.migration))
 })
@@ -536,7 +537,8 @@ test('the owner\'s guides of 30 Nov 2026: FIN101\'s 8 topics in place of its 7, 
   const layers = require('../layers.cjs').contentLayers(manifest)
   const directory = path.join(root, 'supabase/migrations')
   // Her names for FIN101's topics 3, 4, 7 and 8 (official-banks/imports.cjs): the 7-topic guide's buttons follow them first.
-  const names = layers.later.filter(plan => plan.topicNames || (plan.copyOf === 'FIN101' && plan.migration > '20261130000000'))
+  const names = layers.later.filter(plan => plan.topicNames
+    || (plan.copyOf === 'FIN101' && layers.later.find(other => other.migration === plan.source)?.topicNames))
   assert.deepEqual(names.map(plan => [plan.code, (plan.relink?.notes ?? []).map(note => `${note.position}@${note.base}`)]),
     [['FIN101', ['3@1', '4@1', '6@1', '7@1']], ['FIN-CM101', ['3@1', '4@1', '6@1', '7@1']]])
   const herTopics = ['Overview of Finance', 'Objective of a Firm', 'Analysis of Risk in Financial Decision',
@@ -586,4 +588,47 @@ test('the owner\'s guides of 30 Nov 2026: FIN101\'s 8 topics in place of its 7, 
     ['Introduction to Microeconomics', EXAM_LINE, 12, ['Continuous assessment (tests and assignments): 30 marks.', 'Final exam: 70 marks.',
       'Keep a calculator with you.', 'You need at least 65% lecture attendance to sit the exam.']])
   assert.equal(fs.readFileSync(path.join(directory, eco.migration), 'utf8'), migrationSql(eco), eco.migration)
+})
+
+test('the owner\'s final pack (30 Nov 2026): four new guides, and each topic and home page she changed publishes its next revision', () => {
+  const { EXAM_LINE } = require('./updates.cjs')
+  const { FINAL_PACK_UPDATES } = require('./final-pack.cjs')
+  const layers = require('../layers.cjs').contentLayers(manifest)
+  // BUA313, LAG-EHR215 and ECO203 on the courses their banks created, each with an overview of her line about the exam; LAG-BUA221
+  // on consumer-behaviour, which the owner content rule emptied: its topics are the course's notes, and it creates no overview.
+  const bankOf = code => banks.filter(plan => plan.code === code).at(-1)
+  for (const [code, topics] of [['BUA313', 10], ['LAG-EHR215', 13], ['ECO203', 11], ['LAG-BUA221', 8]]) {
+    const plan = guide(code)
+    assert.ok(plan.migration > '20261130123100' && plan.theory.length === 0 && plan.retire.length === 0, code)
+    assert.deepEqual(plan.notes.map(note => [note.payload.title, note.payload.practice]),
+      (bankOf(code).sections ?? bankOf(code).bank.topics).map(title => [title, [{ topic: title, named: false }]]), `${code}: each topic opens its bank topic of the same number`)
+    assert.equal(plan.notes.length, topics)
+    if (code === 'LAG-BUA221') assert.ok(plan.onEmptied && plan.overview === null && plan.slug === 'consumer-behaviour')
+    else assert.ok(plan.overview.create && plan.overview.after.body === EXAM_LINE && plan.created === null, code)
+  }
+  // Her changed files: every changed topic's note and every changed home page's overview publishes the revision after the one
+  // it publishes, built from her current file; 8 files change only their theory question or code formatting, which a note
+  // does not show. The copies follow their sources.
+  const { items, unchanged } = layers.finalPack
+  assert.equal(items.length, 145)
+  // Five changed home pages, and LAG-BUA221's, which publishes the overview the owner content rule withdrew (owner, 1 Dec 2026).
+  assert.deepEqual([items.filter(item => item.kind === 'note' && !item.copyOf).length, items.filter(item => item.copyOf).length,
+    items.filter(item => item.kind === 'course_overview').length, items.filter(item => item.withdrawn).length], [122, 17, 6, 1])
+  assert.deepEqual(unchanged, ['FIN-CM215 T5.md', 'INS301 T4.md', 'INS301 T11.md', 'INS301 T12.md', 'INS305 T1.md', 'INS305 T5.md',
+    'INS305 T9.md', 'TAX-CM313 T2.md'])
+  const files = Object.entries(FINAL_PACK_UPDATES).flatMap(([code, names]) => names.map(name => `${code} ${name}`))
+  assert.equal(files.length, 135)
+  for (const item of items.filter(entry => entry.kind === 'note')) {
+    assert.ok(item.after.title === item.before.title && JSON.stringify(item.after.practice) === JSON.stringify(item.before.practice)
+      && !('theory' in item.after), `${item.code} ${item.sourceKey}: same title and buttons, no theory link`)
+  }
+  for (const item of items.filter(entry => entry.kind === 'course_overview')) {
+    assert.ok(item.base === (item.withdrawn ? 2 : 1) && item.after.body === EXAM_LINE && item.after.title === item.before.title, `${item.code}: overview`)
+  }
+  const withdrawn = items.find(item => item.withdrawn)
+  assert.deepEqual([withdrawn.code, withdrawn.after.outcomes.length > 0, withdrawn.after.assessment.length > 0], ['LAG-BUA221', true, true])
+  assert.deepEqual(items.filter(item => item.base > 1).map(item => `${item.code} ${item.sourceKey}@${item.base}`).sort(),
+    ['ECO101 guide-topic:7@3', 'LAG-BUA221 course-overview@2', 'PUL101 guide-topic:8@2'])
+  assert.deepEqual(layers.finalPack.relinks.map(plan => plan.code), ['ECO101'])
+  assert.equal(layers.finalPack.updated, true)
 })

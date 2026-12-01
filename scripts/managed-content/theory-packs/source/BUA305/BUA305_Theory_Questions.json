@@ -1,0 +1,587 @@
+[
+ {
+  "id": "BUA305-T001",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "marks": 20,
+  "question": "(a) Define financial management and distinguish it from finance. (5 marks)\n\n(b) Discuss the sources of finance available to a limited liability company, distinguishing between internal and external sources and between equity and debt capital. (6 marks)\n\n(c) Explain five factors responsible for the growth in the importance of financial management in recent times. (9 marks)",
+  "model_answer": "**(a) Meaning of financial management**\n\nFinancial management is the **strategic planning, organising, directing, controlling and coordinating of financial resources** in a manner that helps the organisation achieve its objectives. Put another way, it is the part of total management concerned with the **effective and efficient sourcing and use of a company's financial resources** to achieve the company's objectives; in short, the sourcing and utilisation of funds in an efficient manner.\n\n**Finance** is the management of **money and money claims**. It deals with the inflows (sources) and outflows (uses) of funds in a firm and links all the other activities of the business.\n\nThe difference: finance is about money itself (its availability, inflows and outflows), while financial management is the **management function** that decides where funds come from and how they are used. Recording, classifying and summarising transactions is accounting, not financial management.\n\n**(b) Sources of finance**\n\n- **Internal sources** (from within the firm): **ordinary share capital** (the owners' own money) and **retained earnings** (profit kept in the business).\n- **External sources** (from outside lenders): **bonds**, **debentures** and other **external borrowings** such as bank loans.\n- **Equity capital** belongs to the owners: ordinary share capital and retained earnings. **Debt capital** is borrowed: bonds, debentures and loans. Trade credit and bank overdrafts are short-term borrowings, so they are also debt.\n- Note: this is the classification used in this course. Many textbooks count only retained earnings (and depreciation) as internal and treat a new share issue as external.\n\n**(c) Factors behind the growth of financial management**\n\n1. **Diversification:** firms move into new ventures to survive a harsh economy, and each venture needs its own careful allocation of scarce funds.\n2. **Rapid business expansion:** firms have grown in size and need more funds to cope.\n3. **Keen competition:** with many competitors, funds must be managed well for the firm to survive.\n4. **Growth:** many firms have grown from sole proprietorships into big companies, so the amount and complexity of their finance has grown too.\n5. **Inflation:** inflation reduces the value of money, so future cash flows must be planned with care. For example, ₦1,000 promised next year buys less than ₦1,000 today.\n\n**Conclusion:** because funds are scarce and the environment is competitive and inflationary, every firm needs financial management to source funds cheaply and use them where they earn the most.",
+  "marking_points": [
+   "Definition: strategic planning, organising, directing, controlling and coordinating of financial resources to achieve objectives (2)",
+   "Finance = management of money and money claims; inflows and outflows (1)",
+   "Distinction: finance is money itself; financial management is the management function deciding sources and uses (2)",
+   "Internal: ordinary share capital, retained earnings; external: bonds, debentures, borrowings (3)",
+   "Equity vs debt correctly classified, with the textbook note (3)",
+   "Five growth factors explained: diversification, expansion, competition, growth, inflation (9)"
+  ]
+ },
+ {
+  "id": "BUA305-T002",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "marks": 20,
+  "question": "(a) \"Finance draws from three fields of study and is at once theoretical, descriptive and empirical.\" Discuss this statement. (10 marks)\n\n(b) Distinguish between the financial (regulatory) environment and the economic environment within which a Nigerian firm makes financial decisions, giving three examples of each. (6 marks)\n\n(c) State four characteristics of finance in a business firm. (4 marks)",
+  "model_answer": "**(a) Scope and nature of finance**\n\nFinance draws from **three fields**: **economics** (for example interest rates, inflation and the behaviour of markets), **banking** (the institutions that lend and hold money) and **accounting** (the financial data on which decisions are based).\n\nFinance has three natures:\n\n| Nature | Meaning |\n| --- | --- |\n| Theoretical | Finance uses **abstract tools of analysis** to evaluate and solve financial problems, for example formulas for the value of money over time. |\n| Descriptive | Finance teaches about the **financial markets, institutions, environment and economic conditions** within which financial decisions are made. |\n| Empirical | Finance **gathers and analyses financial data** with statistical, economic and mathematical tools to make informed decisions. |\n\nSo the statement is correct: a financial manager uses theory to frame a problem, a description of the markets and institutions to understand the setting, and data to test and support the decision.\n\n**(b) Financial versus economic environment**\n\n- The **financial (regulatory) environment** is made up of the **regulators and laws** that guide financial decisions. Examples: the **CBN** (Central Bank of Nigeria), the **Ministry of Finance**, the **NDIC** (Nigeria Deposit Insurance Corporation), the **SEC** (Securities and Exchange Commission) and the **NGX** (Nigerian Exchange), which regulates its own market and is itself supervised by the SEC.\n- The **economic environment** is made up of the **economic conditions** the firm faces: **inflation or deflation, interest rates, exchange rates, lending rates and forex**.\n- Quick test: an institution or a law belongs to the financial environment; a rate or a price level belongs to the economic environment.\n\n**(c) Characteristics of finance in a business firm**\n\n1. Finance **enhances business growth**.\n2. It serves as a **standard by which a business can be measured**.\n3. It **links all other activities** together: marketing, purchasing, production, selling and distribution.\n4. It is a **new discipline that has grown rapidly**.",
+  "marking_points": [
+   "Three fields: economics, banking, accounting (3)",
+   "Theoretical, descriptive and empirical each explained (6)",
+   "Conclusion linking the three natures to decisions (1)",
+   "Financial environment = regulators and laws with three examples (CBN, SEC, NDIC, NGX, Ministry of Finance) (3)",
+   "Economic environment = inflation, interest rates, exchange rates, lending rates, forex, with three examples (3)",
+   "Four characteristics of finance (4)"
+  ]
+ },
+ {
+  "id": "BUA305-T003",
+  "topic": "2. The Changing Focus of Finance",
+  "marks": 20,
+  "question": "(a) Trace the shift in the focus of finance decade by decade from the 1930s to the 1980s. (12 marks)\n\n(b) \"Over the 20th century, finance moved from rule of thumb to quantitative analysis.\" Explain this statement, showing the focus of finance in the early, middle and end of the century. (8 marks)",
+  "model_answer": "**(a) The decade-by-decade shift**\n\n| Period | Focus of finance | Brief reason |\n| --- | --- | --- |\n| 1930s | **Firms' survival** | The Great Depression (the world economic collapse of the 1930s) made businesses fail, so finance focused on how firms could survive. |\n| 1940s | **Cash inflow and outflow** (cash flow management) | Attention turned to managing the cash coming in and going out. |\n| 1950s | **Financial planning and control** | Firms began to plan their finances and control their use. |\n| 1960s | **Portfolio theory and diversification** of investments | Finance studied how to spread investments to manage risk. |\n| 1970s | **Financing, investment and dividend decisions** | The three decisions that remain the core of financial management today. |\n| 1980s | **Foreign direct investment (FDI)** and **foreign portfolio investment (FPI)** | Investment crossed borders: FDI is investing directly in businesses and assets abroad (for example building a factory); FPI is buying foreign shares and bonds. |\n\nA simple chain to remember: Survive (30s) → Cash (40s) → Plan (50s) → Portfolio (60s) → Three decisions (70s) → Foreign investment (80s).\n\n**(b) From rule of thumb to quantitative analysis**\n\n\"Rule of thumb\" means acting on habit or simple custom instead of measurement. Over the 20th century, the focus of finance shifted from **descriptive, rule-of-thumb practices** to **quantitative analysis** and **corporate engagement**: modern finance measures risk and return with numbers.\n\n| Part of the century | Focus |\n| --- | --- |\n| Early 20th century | **Basic corporate survival**; funding through **bonds and shares** |\n| Mid 20th century | **War economies**, **capital budgeting and control**, **liquidity management** and **financial economics** |\n| End of the 20th century | **Modern finance theory**: corporate **value maximisation**, the **efficient market hypothesis**, **dividend theory** and **option pricing** |\n\n**Conclusion:** finance grew from a descriptive subject concerned with survival into an analytical discipline concerned with maximising the value of the firm.",
+  "marking_points": [
+   "Six decades each with the correct focus (2 marks each = 12)",
+   "Meaning of rule of thumb vs quantitative analysis (2)",
+   "Early 20th century: survival; bonds and shares (2)",
+   "Mid 20th century: war economies, capital budgeting and control, liquidity, financial economics (2)",
+   "End 20th century: value maximisation, efficient market hypothesis, dividend theory, option pricing (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T004",
+  "topic": "2. The Changing Focus of Finance",
+  "marks": 20,
+  "question": "Discuss five areas of change in finance in the 21st century. Illustrate each with an example, using Nigerian examples where possible. (20 marks)",
+  "model_answer": "**Introduction:** In the 21st century, technology, the climate and the drive to bring more people into the financial system have changed how finance is practised. Five areas of change stand out.\n\n1. **Fintech and financial digitalisation.** Technology now runs much of finance: algorithmic trading, blockchain, mobile banking and payments, and **artificial intelligence (AI)** used to track and invest money. *Example:* mobile money and payment apps used by Nigerians to send and receive money.\n\n2. **Financial inclusion.** **Micro-lending platforms** make sure finance reaches **rural areas** and **MSMEs** (micro, small and medium enterprises), who were previously left out of the banking system. *Example:* micro-lending apps that lend to market traders.\n\n3. **Sustainable finance and ESG** (**Environmental, Social and Governance**). Finance now considers how the climate affects banks' profitability, with a focus on **climate-risk pricing** and on addressing **global warming**. ESG asks whether a firm cares for the environment, treats people fairly and is well governed. *Example:* banks now price climate risk into the loans they grant.\n\n4. **Decentralised finance (DeFi) and digital currency.** Currency is now digital; there is **crypto trading on blockchain**, and central banks issue a **CBDC** (**Central Bank Digital Currency**). *Example:* the eNaira, launched by the CBN in 2021, is a CBDC.\n\n5. **Advanced risk management and transparency.** Firms use **real-time data analytics**, **machine learning** and **APIs** (**Application Programming Interfaces**) to monitor risk. An API lets two computer systems talk to each other. *Example:* a bank app pulling live account data to support real-time risk monitoring.\n\n**Conclusion:** these changes make finance faster, more inclusive and more data-driven, and a modern financial manager must understand them to manage funds and risk well.",
+  "marking_points": [
+   "Brief introduction (1)",
+   "Fintech and digitalisation explained with example (4)",
+   "Financial inclusion: micro-lending, rural areas, MSMEs, with example (4)",
+   "Sustainable finance/ESG: meaning of ESG, climate-risk pricing, with example (4)",
+   "DeFi and digital currency: crypto on blockchain, CBDC; eNaira (CBN, 2021) (4)",
+   "Advanced risk management: analytics, machine learning, APIs, with example (3)"
+  ]
+ },
+ {
+  "id": "BUA305-T005",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "marks": 20,
+  "question": "(a) Explain the three finance functions (decisions) of a financial manager, stating the other name by which each is known. (9 marks)\n\n(b) Apart from these three, explain two other functions of a financial manager in a limited liability company. (6 marks)\n\n(c) Distinguish between a levered firm and an unlevered firm. (2 marks)\n\n(d) Explain the principal–agent relationship in a company. (3 marks)",
+  "model_answer": "**(a) The three finance functions**\n\n| Decision | Also called | What it decides |\n| --- | --- | --- |\n| **Investment decision** | Capital budgeting decision / asset-mix decision | Identifying and selecting **where to channel long-term funds**, that is, allocating funds to **profitable investment outlets**. Appraisal techniques such as NPV, IRR, payback, ARR and PI judge which projects to choose. |\n| **Financing decision** | Capital-mix decision | **Internal versus external sourcing** of funds and the **ratio of equity capital to debt capital**. It aims to raise funds at the cheapest cost, with the most favourable tax and the best capital structure. |\n| **Dividend decision** | Profit-allocation decision | The **percentage of profit to pay as dividend** and the part to keep as **retained earnings**, balancing shareholders' wish for dividends now against the firm's need to keep profit for growth. |\n\nEach decision is judged by its effect on **shareholders' wealth**.\n\n**(b) Two other functions**\n\n1. **Acquisition decision:** buying other firms (often weaker in operations but rich in opportunity) for **synergy** and growth. The financial manager negotiates on the basis of the value of the firm to be acquired.\n2. **Working capital decision:** deciding the optimum stock, economic order quantity, optimum cash balance and credit terms for day-to-day operations.\n\n**(c) Levered and unlevered firms**\n\nA **levered firm** uses **debt capital** in its capital mix. An **unlevered firm** uses **only equity capital** (no debt).\n\n**(d) Principal–agent relationship**\n\nShareholders (the **principals**) provide the capital and appoint **managers (agents)** to run the company on their behalf. Management is expected to pursue the shareholders' interest, that is, **wealth maximisation**. The classic agent is the manager; bondholders, suppliers and customers are not agents of shareholders.",
+  "marking_points": [
+   "Investment decision with other name and meaning (3)",
+   "Financing decision with other name and meaning (3)",
+   "Dividend decision with other name and meaning (3)",
+   "Acquisition decision explained (3)",
+   "Working capital decision explained (3)",
+   "Levered (uses debt) vs unlevered (equity only) (2)",
+   "Shareholders as principals, managers as agents pursuing wealth maximisation (3)"
+  ]
+ },
+ {
+  "id": "BUA305-T006",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "marks": 20,
+  "question": "\"Profit maximisation is no longer an acceptable objective of the modern firm; the accepted objective is shareholder wealth maximisation.\"\n\n(a) State five reasons why profit is still a main target of a business. (5 marks)\n\n(b) Discuss five criticisms of profit maximisation as the objective of a firm. (5 marks)\n\n(c) Distinguish between profit maximisation and shareholder wealth maximisation, and explain why wealth maximisation is regarded as superior. (8 marks)\n\n(d) State two other objectives a firm may pursue. (2 marks)",
+  "model_answer": "**Introduction:** **Profit maximisation** was the primary objective of the firm in the early 19th century, when firms were sole proprietorships and self-financed; the firm maximised revenue and minimised cost. **Wealth maximisation** means maximising the **net present value** of the firm's actions, which shows in the **market price of the firm's ordinary shares**.\n\n**(a) Why profit is a main target** (any five)\n\nProfit ensures **survival**; it provides **resources to distribute** to shareholders; it is a **source of finance**; it **motivates** management; it **measures efficiency**; it is a **standard for measuring management performance**; and it allows **comparison between periods**.\n\n**(b) Criticisms of profit maximisation**\n\n1. It **ignores the time value of money**: ₦1 of profit now and ₦1 in five years are treated as equal.\n2. It **ignores risk** and the uncertainty of future earnings.\n3. \"Profit\" has **no clear definition**: before or after tax? short-term or long-term?\n4. It ignores the **quality** of future activities.\n5. It does not give all interest groups (customers, creditors, shareholders, government, employees) a **satisfactory return**.\n\n**(c) Profit versus wealth maximisation**\n\n| Profit maximisation | Wealth maximisation |\n| --- | --- |\n| Increases the level of profit | Increases the market price of shares |\n| Short-run concept | Long-run approach |\n| Measured historically (profit already earned) | Forward-looking, based on cash flows |\n| Ignores the time value of money | Takes the time value of money into account |\n| Ignores risk | Conscious of risk |\n| Depends on accounting conventions | Not affected by accounting conventions |\n\n**Why wealth maximisation is superior:** it recognises the time value of money, considers risk, balances short- and long-term profits, considers quality, gives all interest groups a satisfactory return, and is a yardstick for overall performance shown directly in the stock market. The share price reflects the investment, financing and dividend decisions together. Pursuing it also makes it easier to raise more capital and to resist unwelcome takeover bids. The accepted long-run objective is therefore to **maximise the value of the firm's ordinary shares**.\n\n**(d) Other objectives** (any two): survival, satisficing (giving all interest groups a satisfactory return), social responsibility, increase in market share.",
+  "marking_points": [
+   "Five reasons profit is pursued (5)",
+   "Five criticisms: time value, risk, vague definition, quality, interest groups (5)",
+   "At least five valid points of contrast between the two objectives (5)",
+   "Why wealth maximisation is superior / accepted objective = maximise value of ordinary shares (3)",
+   "Two other objectives (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T007",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "marks": 20,
+  "question": "(a) Distinguish between gross working capital and net working capital. (4 marks)\n\n(b) Okeke Ventures Ltd, a Lagos manufacturer, has the following balances (₦ million): cash 85; raw materials 90; work in progress 40; finished goods 80; debtors 155; prepaid expenses 10; trade creditors 190; accrued expenses 35.\n\nCalculate the firm's gross working capital and net working capital. (8 marks)\n\n(c) Explain the three forms of stock shown in (b). (6 marks)\n\n(d) Explain why a new delivery van bought by the firm is not financed from working capital. (2 marks)",
+  "model_answer": "**(a) Gross and net working capital**\n\n**Working capital** is the capital needed for day-to-day business transactions and operations: buying raw materials, paying suppliers, rent and wages, holding stock and selling to customers.\n\n- **Gross working capital** is the firm's **total investment in current assets**.\n- **Net working capital** is **current assets − current liabilities** (CA − CL). Current assets can be turned into cash within an accounting year or operating cycle; current liabilities must be paid within an accounting year or operating cycle.\n\n**(b) Calculation (₦ million)**\n\n| Current assets | ₦m |\n| --- | --- |\n| Cash | 85 |\n| Stock: raw materials 90 + WIP 40 + finished goods 80 | 210 |\n| Debtors | 155 |\n| Prepaid expenses | 10 |\n| **Total current assets (gross working capital)** | **460** |\n\n| Current liabilities | ₦m |\n| --- | --- |\n| Trade creditors | 190 |\n| Accrued expenses | 35 |\n| **Total current liabilities** | **225** |\n\n- Gross working capital = **₦460m**.\n- Net working capital = CA − CL = 460 − 225 = **₦235m**.\n\nCommon slips: leaving out the prepaid expenses (which are current assets) or the accrued expenses (which are current liabilities).\n\n**(c) Three forms of stock**\n\n1. **Raw materials:** materials bought for use in production (₦90m here).\n2. **Work in progress (WIP):** goods that have entered production but are not finished (₦40m).\n3. **Finished goods:** completed products ready for sale (₦80m).\n\n**(d)** A delivery van is a **fixed (non-current) asset** used over several years. It is financed by long-term funds, not by working capital, which funds short-term items.",
+  "marking_points": [
+   "Meaning of working capital (1)",
+   "Gross WC = total current assets; net WC = CA − CL (3)",
+   "Stock total ₦210m (2)",
+   "Current assets ₦460m including prepaid expenses (2)",
+   "Current liabilities ₦225m including accrued expenses (2)",
+   "Net working capital ₦235m (2)",
+   "Raw materials, WIP and finished goods explained (6)",
+   "Van is a fixed asset financed by long-term funds (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T008",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "marks": 20,
+  "question": "Mrs Ngozi Eze is planning the working capital needs of a growing distribution business in Onitsha.\n\n(a) Discuss five factors that determine the amount of working capital the business will need. (15 marks)\n\n(b) Explain the profitability–risk trade-off she faces in deciding how much to hold in current assets. (5 marks)",
+  "model_answer": "**Introduction:** working capital is the capital needed for day-to-day operations. How much a business needs depends on several factors.\n\n**(a) Factors that determine working capital needs** (any five, each explained)\n\n1. **Production cycle:** the longer the production cycle, the more working capital is needed, because money stays tied up in stock for longer.\n2. **Nature of business:** trading firms and retailers, like a distribution business, must carry large stocks; manufacturers hold raw materials, WIP and finished goods.\n3. **Size of business:** a larger scale of operation needs more raw materials, debtors and finished goods, so more working capital. As Mrs Eze's business grows, its needs rise.\n4. **Business fluctuations:** in a boom firms expand and need more working capital; in a recession sales, stocks and debtors fall.\n5. **Credit policy:** a **liberal** (generous) credit policy to customers raises debtors and **increases** working capital needs.\n6. **Availability of credit:** a firm that gets **liberal credit from suppliers** or easy bank credit needs **less** working capital.\n7. **Dividend policy:** paying dividends uses cash and reduces working capital; retaining profit strengthens it.\n8. **Operating efficiency:** controlling costs and speeding up the cash cycle reduces the pressure on working capital.\n9. **Price changes:** **rising** prices mean the same stock and debtors cost more, so more working capital is needed.\n\nWhen planning, she should also consider the anticipated level of activity, costs, the length of the cycle, planned stock levels, and the credit terms given and received.\n\n**(b) The profitability–risk trade-off**\n\n- Holding **more** current assets (stock, cash, debtors) lowers the risk of running out of cash or stock, but ties up money that earns little, so **profitability falls**.\n- Holding **fewer** current assets raises returns, but **increases the risk** of failing to pay debts or running out of stock.\n- Mrs Eze must balance the two: enough current assets to trade safely, but not so much that funds sit idle.",
+  "marking_points": [
+   "Five factors, each named and explained with direction of effect (3 marks each = 15)",
+   "More current assets = lower risk but lower profitability (2)",
+   "Fewer current assets = higher return but higher risk (2)",
+   "Need to balance the two (1)"
+  ]
+ },
+ {
+  "id": "BUA305-T009",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "marks": 20,
+  "question": "(a) Explain the working capital (operating) cycle of a manufacturing company, showing the stages money passes through. (6 marks)\n\n(b) The following data (₦'000) relate to Adamu Foods Ltd for the year: sales 73,000; cost of sales 54,750; purchases 36,500; average raw material stock 4,000; average work in progress 3,000; average finished goods 6,000; average debtors 9,000; average creditors 5,000.\n\nUsing a 365-day year, calculate the length of the company's working capital cycle in days. (11 marks)\n\n(c) Suggest three ways the company can shorten its cycle. (3 marks)",
+  "model_answer": "**(a) The working capital (operating) cycle**\n\nThe working capital cycle, also called the **operating cycle**, is the **total length of time between when a firm buys raw materials for production and when the finished goods are sold to customers and cash is received** for further production. It is the time needed to complete these conversions:\n\n1. Cash into **raw materials** (often bought on credit from creditors).\n2. Raw materials into **work in progress**.\n3. Work in progress into **finished goods**.\n4. Finished goods into **debtors** through credit sales.\n5. Debtors into **cash**.\n\n**Cash → Raw materials → Work in progress → Finished goods → Debtors → Cash**, and the cycle starts again. The longer the cycle, the more working capital the firm must finance.\n\n**(b) Calculation**\n\n| Stage | Formula | Working | Days |\n| --- | --- | --- | --- |\n| Raw material days | Avg raw material ÷ Purchases × 365 | 4,000 ÷ 36,500 × 365 | 40 |\n| WIP days | Avg WIP ÷ Cost of sales × 365 | 3,000 ÷ 54,750 × 365 | 20 |\n| Finished goods days | Avg finished goods ÷ Cost of sales × 365 | 6,000 ÷ 54,750 × 365 | 40 |\n| Debtor days | Avg debtors ÷ Sales × 365 | 9,000 ÷ 73,000 × 365 | 45 |\n| Less creditor days | Avg creditors ÷ Purchases × 365 | 5,000 ÷ 36,500 × 365 | (50) |\n\nWorking capital cycle = 40 + 20 + 40 + 45 − 50 = **95 days**.\n\nCreditor days are **subtracted** because supplier credit means the firm's own cash is tied up for fewer days.\n\n**(c) Shortening the cycle**\n\n1. **Hold stock for fewer days** (better stock control, JIT, selling faster).\n2. **Collect from debtors faster** (prompt invoicing, reminders, credit checks).\n3. **Use supplier credit well** (pay on the agreed date, negotiate longer terms) without damaging supplier confidence.\n\nA shorter cycle means less working capital is needed to support the same level of sales.",
+  "marking_points": [
+   "Definition of the operating cycle (2)",
+   "Five conversions in the correct order (4)",
+   "Raw material days 40 (2)",
+   "WIP days 20 (2)",
+   "Finished goods days 40 (2)",
+   "Debtor days 45 (2)",
+   "Creditor days 50 subtracted (2)",
+   "Cycle 95 days (1)",
+   "Three ways to shorten the cycle (3)"
+  ]
+ },
+ {
+  "id": "BUA305-T010",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "marks": 15,
+  "question": "(a) What is the cash conversion cycle (CCC)? State its formula. (3 marks)\n\n(b) Bello Distributors Ltd has the following figures (₦ million): closing stock 60; cost of sales 438; debtors 48; credit sales 584; creditors 36; credit purchases 365. Using a 365-day year, calculate the company's cash conversion cycle. (7 marks)\n\n(c) Management plans to cut stock days to 40 and debtor days to 25, with creditor days unchanged. Calculate the new cycle and comment on the effect. (3 marks)\n\n(d) Distinguish the working capital cycle from the business (trade) cycle. (2 marks)",
+  "model_answer": "**(a)** The **cash conversion cycle** is the **time, in number of days, it takes a business to convert its investments in stock and other resources into cash**, after allowing for the credit it gets from suppliers.\n\n**CCC = Days stock outstanding + Days sales (debtors) outstanding − Days creditors outstanding.** A low CCC indicates high operational efficiency.\n\n**(b) Calculation**\n\n- Days stock outstanding = Stock ÷ Cost of sales × 365 = 60 ÷ 438 × 365 = **50 days**.\n- Days sales (debtors) outstanding = Debtors ÷ Credit sales × 365 = 48 ÷ 584 × 365 = **30 days**.\n- Days creditors outstanding = Creditors ÷ Credit purchases × 365 = 36 ÷ 365 × 365 = **36 days**.\n- CCC = 50 + 30 − 36 = **44 days**.\n\n**(c)** New CCC = 40 + 25 − 36 = **29 days**, a fall of 15 days. Cash returns to the business sooner, so less working capital is needed to support the same sales; the lower cycle shows higher operational efficiency.\n\n**(d)** The working capital cycle is the time money takes to pass from cash through stock and debtors back to cash **within the firm**. The **business (trade) cycle** is the boom-and-recession pattern of the **whole economy**.",
+  "marking_points": [
+   "Definition of CCC (2)",
+   "Formula with creditor days subtracted (1)",
+   "Stock days 50 (2)",
+   "Debtor days 30 (2)",
+   "Creditor days 36 (2)",
+   "CCC 44 days (1)",
+   "New CCC 29 days (2)",
+   "Comment: less working capital needed / higher efficiency (1)",
+   "Distinction between WC cycle and business cycle (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T011",
+  "topic": "6. Working Capital Ratios",
+  "marks": 20,
+  "question": "Extracts from the records of Danjuma Stores Ltd for the year are shown below (₦ million).\n\n| Item | ₦m |\n| --- | --- |\n| Stock (closing) | 240 |\n| Debtors | 180 |\n| Cash and cash equivalents | 60 |\n| Current liabilities | 300 |\n| Net sales | 1,800 |\n| Cost of sales | 1,200 |\n| Operating cash flow | 216 |\n| Net working capital at the start of the year | 140 |\n| Stock at the start of the year | 160 |\n\nRequired:\n\n(a) Calculate the current ratio, quick (acid-test) ratio and cash ratio. (6 marks)\n\n(b) Calculate the working capital turnover, the cash flow margin, the inventory turnover and the inventory days. (8 marks)\n\n(c) Comment on the company's liquidity and efficiency, pointing out any weakness the figures reveal. (6 marks)",
+  "model_answer": "Current assets = 240 + 180 + 60 = ₦480m. Closing net working capital = 480 − 300 = ₦180m.\n\n**(a) Liquidity ratios**\n\n- **Current ratio** = Current assets ÷ Current liabilities = 480 ÷ 300 = **1.6 : 1**.\n- **Quick (acid-test) ratio** = (Current assets − Stock) ÷ Current liabilities = (480 − 240) ÷ 300 = **0.8 : 1**.\n- **Cash ratio** = (Cash + Cash equivalents) ÷ Current liabilities = 60 ÷ 300 = **0.2 : 1**.\n\n**(b) Activity and cash ratios**\n\n- Average working capital = (140 + 180) ÷ 2 = ₦160m.\n- **Working capital turnover** = Net sales ÷ Average working capital = 1,800 ÷ 160 = **11.25 times**.\n- **Cash flow margin** = Operating cash flow ÷ Net sales = 216 ÷ 1,800 = **12%**.\n- Average inventory = (160 + 240) ÷ 2 = ₦200m.\n- **Inventory turnover** = Cost of sales ÷ Average inventory = 1,200 ÷ 200 = **6 times**.\n- **Inventory days** = 365 ÷ 6 = **60.83 days**.\n\n**(c) Comment**\n\n- The current ratio of 1.6 : 1 shows current assets cover current liabilities 1.6 times, but **half of current assets is stock**. Without stock, the quick ratio is only 0.8 : 1, so the firm could not meet its current liabilities from cash and debtors alone. This dependence on stock is the main **weakness**: the only difference between the current and quick ratios is stock, the least liquid current asset.\n- The cash ratio of 0.2 : 1 shows only 20 kobo of cash for every ₦1 owed in the short term.\n- Each naira of working capital supports ₦11.25 of sales, and stock turns over 6 times a year (about 61 days). Operations generate 12 kobo of cash per naira of sales.\n- A low liquidity ratio is a warning sign of **overtrading**; the firm should collect debts faster and avoid building up slow-moving stock.\n- One year's ratios rarely tell the full story; they should be **compared with past years or similar firms**.",
+  "marking_points": [
+   "Current ratio 1.6 : 1 (2)",
+   "Quick ratio 0.8 : 1, stock excluded (2)",
+   "Cash ratio 0.2 : 1 (2)",
+   "Average WC ₦160m and WC turnover 11.25 times (2)",
+   "Cash flow margin 12% (2)",
+   "Inventory turnover 6 times (2)",
+   "Inventory days 60.83 (2)",
+   "Comment on dependence on stock / quick ratio below 1 (3)",
+   "Comment on efficiency ratios and link to overtrading (2)",
+   "Need to compare over time or with similar firms (1)"
+  ]
+ },
+ {
+  "id": "BUA305-T012",
+  "topic": "6. Working Capital Ratios",
+  "marks": 15,
+  "question": "(a) Femi Traders has a current ratio of 2.5 : 1 and net working capital of ₦90,000. Calculate its current assets and current liabilities. (6 marks)\n\n(b) If the firm's stock is ₦45,000, calculate its quick (acid-test) ratio. (3 marks)\n\n(c) Explain the difference between the current ratio and the quick ratio, and state what a very low and a very high liquidity ratio may indicate. (6 marks)",
+  "model_answer": "**(a) Working back from the current ratio**\n\nCurrent ratio = CA ÷ CL = 2.5, so CA = 2.5 × CL.\n\nNet working capital = CA − CL = 2.5 CL − CL = 1.5 CL = ₦90,000.\n\n- **Current liabilities** = 90,000 ÷ 1.5 = **₦60,000**.\n- **Current assets** = 2.5 × 60,000 = **₦150,000**.\n- Check: 150,000 − 60,000 = 90,000 and 150,000 ÷ 60,000 = 2.5. ✓\n\n**(b) Quick ratio** = (CA − Stock) ÷ CL = (150,000 − 45,000) ÷ 60,000 = **1.75 : 1**.\n\n**(c) Current versus quick ratio**\n\n- **Current ratio = Current assets ÷ Current liabilities.** It uses **all** current assets, including stock.\n- **Quick (acid-test) ratio = (Current assets − Stock) ÷ Current liabilities.** It leaves out **stock (inventory)**, the least liquid current asset; cash and debtors stay in.\n- The **only difference** between them is stock. Neither includes fixed assets.\n- A **low** liquidity ratio is a warning sign of **overtrading** (the firm may not be able to pay its debts). A **very high** one may mean idle current assets, a sign of **over-capitalisation**.",
+  "marking_points": [
+   "CA = 2.5 CL and NWC = 1.5 CL set up (2)",
+   "CL ₦60,000 (2)",
+   "CA ₦150,000 (2)",
+   "Quick ratio formula (1)",
+   "Quick ratio 1.75 : 1 (2)",
+   "Current ratio uses all current assets; quick excludes stock (3)",
+   "Low = overtrading warning; very high = idle assets/over-capitalisation (3)"
+  ]
+ },
+ {
+  "id": "BUA305-T013",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "marks": 20,
+  "question": "Mrs Bisi Adeyemi runs a food business in Ibadan. She raised ₦12 million as follows:\n\n| Source | Amount (₦) | Repay within |\n| --- | --- | --- |\n| Her own capital (ordinary share capital) | 2,000,000 | Not repayable |\n| Bank loan | 6,000,000 | 1 year |\n| Cooperative society loan | 1,500,000 | 1 year |\n| Esusu (local) contribution | 2,500,000 | 6 months |\n\nShe used the whole sum to build a cold-storage warehouse that is expected to pay back its cost over four years.\n\n(a) Calculate the amount and percentage of her funds that must be repaid within one year. (4 marks)\n\n(b) Explain why she is at risk of overtrading, and the lesson the case teaches. (8 marks)\n\n(c) Distinguish between overtrading and over-capitalisation. (8 marks)",
+  "model_answer": "**(a) Short-term funds**\n\nFunds due within one year = 6,000,000 + 1,500,000 + 2,500,000 = **₦10,000,000** (of which ₦2,500,000 is due within six months).\n\nPercentage = 10,000,000 ÷ 12,000,000 × 100 = **83.33%**. Only ₦2,000,000 (16.67%) is her own capital.\n\n**(b) Risk of overtrading and the lesson**\n\n- **Overtrading** is a **shortage of working capital**, also called **under-capitalisation**. It occurs when **current liabilities exceed current assets (CL > CA)**, when a business supports a large volume of trading with too little internally generated or long-term capital, or when it obtains plenty of credit (borrowed funds) to finance its operations.\n- Mrs Adeyemi's ₦10m of borrowing must be repaid within a year, but it is tied up in a warehouse that pays back only over four years. Even if the warehouse is a good project, she will lack the cash to repay on time. A business can be **profitable and still fail** for lack of cash.\n- **Lesson:** check **when borrowed money must be repaid** before committing it, and **never use short-term funds to finance long-term projects**. Long-term assets should be financed with long-term or owners' capital.\n\n**(c) Overtrading versus over-capitalisation**\n\n| Overtrading (under-capitalisation) | Over-capitalisation (under-trading) |\n| --- | --- |\n| Shortage of working capital | Excess of working capital: more capital than the business needs |\n| Low liquidity ratios | High liquidity ratios |\n| High stock turnover, rapid growth in sales and current assets | Low stock turnover |\n| High creditors' payment period, high bank overdraft | Low creditors' payment period (pays suppliers quickly) |\n| Caused by rapid expansion or large contracts on too little capital | Caused by inefficient working capital management that leaves excessive stocks, debtors and cash |\n| Risk: cannot pay debts | Risk: idle funds and low profit |\n\nOver-capitalisation comes from inefficient working capital management that leaves **excessive stocks, debtors and cash**; it lowers profitability because funds sit idle.",
+  "marking_points": [
+   "Short-term funds ₦10,000,000 (2)",
+   "Percentage 83.33% (2)",
+   "Definition of overtrading / under-capitalisation, CL > CA (3)",
+   "Application: short-term funds tied in a long-term project; profitable but illiquid (3)",
+   "Lesson: check repayment dates; never fund long-term projects with short-term money (2)",
+   "At least four points of contrast with over-capitalisation (8)"
+  ]
+ },
+ {
+  "id": "BUA305-T014",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "marks": 20,
+  "question": "(a) What is overtrading? (4 marks)\n\n(b) State and explain six signs (symptoms) of overtrading. (6 marks)\n\n(c) Discuss four causes of overtrading and its two main consequences. (6 marks)\n\n(d) Suggest four solutions a firm can adopt to deal with overtrading. (4 marks)",
+  "model_answer": "**(a) Meaning**\n\n**Overtrading** is a **shortage of working capital**, also known as **under-capitalisation**. It occurs when **current liabilities exceed current assets (CL > CA)**. It is a situation where a business tries to support a **large volume of trading** with **too little internally generated or long-term capital**, or obtains plenty of credit (borrowed funds) to finance its operations. A firm can be profitable and still overtrade: its trouble is lack of cash, not losses.\n\n**(b) Signs of overtrading**\n\n1. **Low liquidity ratio:** current assets barely cover current liabilities.\n2. **High bank overdraft:** the firm leans on the bank to meet daily payments.\n3. **High creditors' payment period:** suppliers are paid later and later.\n4. **High fixed assets:** funds are sunk in long-term assets.\n5. **High sales:** sales grow faster than the capital that supports them.\n6. **Slow debt collection period:** cash from customers comes in slowly.\n\nOther symptoms include high stock turnover, a rapid growth in sales and current assets, and a significant rise in overhead costs that may reduce the net profit margin.\n\n**(c) Causes and consequences**\n\nCauses:\n1. **Rapid production expansion and capacity investment.**\n2. **Mismatching working capital and the cash conversion cycle**, for example extending long credit terms to wholesalers.\n3. **Winning or accepting a large contract without adequate capital.**\n4. **Overstocking of slow-moving goods.**\n\nConsequences:\n1. **Stock-out cost:** the firm cannot buy enough stock, so it loses sales and goodwill.\n2. **Severe cash-flow squeeze:** it struggles to pay creditors, wages and loans as they fall due.\n\n**(d) Solutions** (any four)\n\n1. **Avoid excess debt.**\n2. **Regularly audit the business** to know its financial position.\n3. **Renegotiate supplier terms** to reduce cost.\n4. **Enforce strict trade rules.**\n5. **Avoid micromanagement.**\n\nIn general, solutions reverse the signs: raise long-term or owners' capital, collect debts faster, reduce slow-moving stock and do not accept contracts the business cannot finance.",
+  "marking_points": [
+   "Definition: shortage of WC, under-capitalisation, CL > CA, large trade on little capital (4)",
+   "Six signs (1 mark each = 6)",
+   "Four causes (4)",
+   "Two consequences: stock-out cost, cash-flow squeeze (2)",
+   "Four solutions (4)"
+  ]
+ },
+ {
+  "id": "BUA305-T015",
+  "topic": "8. Cash Management",
+  "marks": 20,
+  "question": "(a) Explain three motives for holding cash. (6 marks)\n\n(b) State the four basic steps in cash management. (4 marks)\n\n(c) Amaka Enterprises has the following forecast:\n\n- Sales: February ₦120,000; March ₦150,000; April ₦160,000. Customers pay 50% in the month of sale, 30% in the following month and 20% in the month after that.\n- Purchases: March ₦90,000; April ₦100,000. 70% is paid in the month of purchase and 30% in the following month.\n- April wages are ₦30,000 and April depreciation is ₦8,000.\n- The cash balance at 1 April is ₦15,000.\n\nPrepare a cash budget for April showing the closing cash balance. (10 marks)",
+  "model_answer": "**(a) Motives for holding cash**\n\n1. **Transaction motive:** to meet **routine payments** in the ordinary course of business, such as wages, purchases and rent.\n2. **Precautionary motive:** a buffer for **unexpected** payments or delayed receipts.\n3. **Speculative motive:** to take advantage of **profitable opportunities**, for example buying cheaply when prices fall.\n\n**(b) Basic steps in cash management**\n\n1. **Cash planning** (the cash budget).\n2. **Managing the cash book** (recording and controlling receipts and payments).\n3. **Determining the optimum cash balance.**\n4. **Investing idle (surplus) cash.**\n\n**(c) Cash budget for April**\n\nCollections in April:\n\n| From sales of | Working | ₦ |\n| --- | --- | --- |\n| February (20%) | 20% × 120,000 | 24,000 |\n| March (30%) | 30% × 150,000 | 45,000 |\n| April (50%) | 50% × 160,000 | 80,000 |\n| **Total collections** | | **149,000** |\n\nPayments to suppliers in April:\n\n| From purchases of | Working | ₦ |\n| --- | --- | --- |\n| March (30%) | 30% × 90,000 | 27,000 |\n| April (70%) | 70% × 100,000 | 70,000 |\n| **Total** | | **97,000** |\n\n| Cash budget: April | ₦ |\n| --- | --- |\n| Opening balance | 15,000 |\n| Add receipts from debtors | 149,000 |\n| Less payments to suppliers | (97,000) |\n| Less wages | (30,000) |\n| **Closing balance** | **37,000** |\n\nDepreciation (₦8,000) is **left out** because it is not a cash payment. Layout: opening balance + receipts − payments = closing balance; the closing balance of ₦37,000 becomes May's opening balance.",
+  "marking_points": [
+   "Transaction, precautionary and speculative motives explained (6)",
+   "Four steps of cash management (4)",
+   "April collections ₦149,000 with workings (4)",
+   "April supplier payments ₦97,000 with workings (3)",
+   "Depreciation excluded as non-cash (1)",
+   "Closing balance ₦37,000 in correct layout (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T016",
+  "topic": "8. Cash Management",
+  "marks": 20,
+  "question": "(a) Bakare Logistics Ltd needs ₦12,000,000 in cash evenly over the coming year. Each transfer from its investment account costs ₦600, and the interest rate on its investments is 9% a year.\n\nUsing the Baumol model, calculate (i) the optimal cash transfer, (ii) the number of transfers a year, (iii) the average cash balance, and (iv) show that total transfer cost equals the opportunity cost at the optimum. (9 marks)\n\n(b) Another firm's cash flows move randomly. It keeps a minimum cash balance of ₦50,000. The cost of each securities transaction is ₦150, the variance of daily cash flows is 60,000,000 (₦²) and the daily interest rate is 0.025%.\n\nUsing the Miller–Orr model, calculate the spread, the return point and the upper limit, and explain what the firm does when its cash balance reaches each limit. (11 marks)",
+  "model_answer": "**(a) Baumol model**\n\nThe Baumol model treats cash like stock in the EOQ model and assumes **cash use is steady and predictable**. The firm sells securities in equal amounts to top up cash.\n\n(i) **C\\* = √(2TF ÷ i)** = √(2 × 12,000,000 × 600 ÷ 0.09) = √160,000,000,000 = **₦400,000**.\n\n(ii) Number of transfers = T ÷ C\\* = 12,000,000 ÷ 400,000 = **30 a year**.\n\n(iii) Average cash balance = C\\* ÷ 2 = **₦200,000**.\n\n(iv) Transfer cost = 30 × 600 = **₦18,000**. Opportunity cost = 200,000 × 0.09 = **₦18,000**. The two are equal, which confirms ₦400,000 is the optimum.\n\n**(b) Miller–Orr model**\n\nThe Miller–Orr model is for cash flows that move **randomly**. It sets a lower limit, an upper limit and a return point.\n\n- **Spread = 3 × (¾ × F × σ² ÷ i)^(1/3)**\n- ¾ × 150 × 60,000,000 ÷ 0.00025 = 27,000,000,000,000\n- Cube root of 27,000,000,000,000 = 30,000\n- Spread = 3 × 30,000 = **₦90,000**\n- **Return point** = Lower limit + Spread ÷ 3 = 50,000 + 30,000 = **₦80,000**\n- **Upper limit** = Lower limit + Spread = 50,000 + 90,000 = **₦140,000**\n\nAction at each limit:\n- When cash rises to the **upper limit (₦140,000)**, the firm **buys securities** worth ₦60,000 to bring cash **down to the return point** of ₦80,000.\n- When cash falls to the **lower limit (₦50,000)**, it **sells securities** worth ₦30,000 to bring cash **up to the return point**.\n- Between the limits, it does nothing.",
+  "marking_points": [
+   "Baumol formula and assumption of steady cash use (2)",
+   "C* ₦400,000 (3)",
+   "Transfers 30 (1)",
+   "Average balance ₦200,000 (1)",
+   "Transfer cost = opportunity cost = ₦18,000 (2)",
+   "Miller–Orr formula and random cash flows (2)",
+   "Spread ₦90,000 (3)",
+   "Return point ₦80,000 (2)",
+   "Upper limit ₦140,000 (2)",
+   "Upper limit: buy securities down to return point; lower limit: sell securities up to return point (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T017",
+  "topic": "9. Inventory (Stock) Management",
+  "marks": 20,
+  "question": "A pharmacy chain in Surulere, Lagos, stocks medicines with expiry dates and has lost money through both expired drugs and empty shelves.\n\n(a) Explain why the firm must manage its stock, and the problems of holding too much and too little stock. (8 marks)\n\n(b) Discuss six stock management practices the firm can adopt. (12 marks)",
+  "model_answer": "**(a) Why stock must be managed**\n\nFirms manage stock to **balance production (sales) demand with supply-chain costs** and the **need for storage**. Managers must **understand the nature of the business**: medicines, like food and farm produce, have expiry dates, so stock must be controlled to **avoid obsolescence**. Selling expired or substandard goods also damages a firm's name and can break the law.\n\n- **If stock is too high:** more money is tied up in stock; storage (holding) costs rise; and the risk of **obsolescence**, damage, deterioration and pilferage rises. The expired drugs show this.\n- **If stock is too low:** the firm suffers **stock-out costs**: **lost sales**, **customer disappointment** (lost goodwill), and in a manufacturer **idle workers and machines**. The empty shelves show this.\n\n**(b) Stock management practices** (any six)\n\n1. **Use EOQ models** to monitor stock levels and order the right quantity.\n2. **Install cameras (CCTV)** to monitor stock movements in and out of the store and reduce theft.\n3. **Use JIT (just-in-time)** to **minimise holding cost**: stock arrives just as it is needed, so little is held. The risk is that a supplier who fails to deliver leaves the shelves empty.\n4. **Use ABC analysis** to prioritise high-value stock: **A** = high value (tightest control, reviewed most often), **B** = moderate value, **C** = low value (simple control). A few items usually make up most of the value of stock.\n5. **Use FIFO** (first in, first out: issue the oldest stock first) to **minimise obsolescence**. For a pharmacy this directly reduces expired drugs.\n6. **Use vendor-managed inventory (VMI)** to shift stock-management responsibility to suppliers, who monitor and refill the buyer's stock.\n7. **Maintain a buffer stock** of major fast-moving items, so popular medicines do not run out.\n8. **Reduce damage, wastage, spillage and pilferage.**\n\n**Conclusion:** FIFO and ABC would cut expiries, while a buffer stock of fast-moving lines and EOQ ordering would prevent stock-outs.",
+  "marking_points": [
+   "Why stock is managed: balance demand with supply costs and storage; avoid obsolescence (2)",
+   "Problems of too much stock (3)",
+   "Problems of too little stock: stock-out costs (3)",
+   "Six practices, each explained (2 marks each = 12)"
+  ]
+ },
+ {
+  "id": "BUA305-T018",
+  "topic": "9. Inventory (Stock) Management",
+  "marks": 20,
+  "question": "(a) What is the economic order quantity (EOQ)? Explain the trade-off between ordering cost and holding cost on which it is based. (8 marks)\n\n(b) State six assumptions of the basic EOQ model. (6 marks)\n\n(c) Explain the two-bin and red-line methods of inventory control. (6 marks)",
+  "model_answer": "**(a) The EOQ and its cost trade-off**\n\nThe **economic order quantity** is the order quantity that **minimises the total relevant cost of ordering and holding inventory** over the planning period.\n\nTwo costs pull in opposite directions:\n- **Ordering cost** (cost of placing and receiving orders): total ordering cost **falls** as each order gets bigger, because fewer orders are placed in the year.\n- **Holding (carrying) cost** (storage, insurance, funds tied up): total holding cost **rises** as each order gets bigger, because more stock is held on average.\n\n**At the EOQ, total ordering cost equals total holding cost**, and their sum, the total inventory cost, is lowest. The EOQ does not minimise ordering cost alone or holding cost alone; it minimises their **total**. The formula is EOQ = √(2DO ÷ H).\n\n**(b) Assumptions of the basic EOQ model**\n\n1. Holding cost is **known and constant**.\n2. Ordering cost is **known and constant**.\n3. Demand is **known** (and constant).\n4. Price per unit is **known and constant**.\n5. Replenishment is **instantaneous** (the whole order arrives at once).\n6. **No stock-outs** are allowed.\n\n**(c) Two-bin and red-line methods**\n\n- **Two-bin method:** stock is kept in two bins. When the first bin is empty, an order is placed, and the second bin is used until the new stock arrives.\n- **Red-line method:** a red line is drawn round the inside of a stock bin. When stock falls to the line, it is time to reorder; the line marks the **re-order level**.\n\nBoth are simple visual signals that tell storekeepers when to reorder.",
+  "marking_points": [
+   "Definition of EOQ (2)",
+   "Ordering cost falls as order size rises (2)",
+   "Holding cost rises as order size rises (2)",
+   "At EOQ ordering = holding cost and total is minimum (2)",
+   "Six assumptions (1 each = 6)",
+   "Two-bin method (3)",
+   "Red-line method (3)"
+  ]
+ },
+ {
+  "id": "BUA305-T019",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "marks": 20,
+  "question": "Tolu Plastics Ltd uses 36,000 units of a raw material a year. Each unit costs ₦125. The cost of placing an order is ₦500 and the annual holding cost is 20% of the purchase price.\n\n(a) Calculate the economic order quantity (EOQ). (5 marks)\n\n(b) Calculate the number of orders a year, the total ordering cost, the total holding cost, the total purchase cost and the total material (inventory) cost at the EOQ. (10 marks)\n\n(c) The purchasing officer prefers to order 1,800 units at a time. Show the extra cost of this policy compared with ordering at the EOQ. (5 marks)",
+  "model_answer": "**(a) EOQ**\n\nHolding cost per unit per year: H = 20% × ₦125 = **₦25**.\n\nEOQ = √(2DO ÷ H) = √(2 × 36,000 × 500 ÷ 25) = √1,440,000 = **1,200 units**.\n\n**(b) Costs at the EOQ**\n\n| Item | Working | Amount |\n| --- | --- | --- |\n| Number of orders | D ÷ EOQ = 36,000 ÷ 1,200 | **30 orders** |\n| Total ordering cost | (D ÷ Q) × O = 30 × 500 | **₦15,000** |\n| Total holding cost | (Q ÷ 2) × H = 600 × 25 | **₦15,000** |\n| Total purchase cost | Price × D = 125 × 36,000 | **₦4,500,000** |\n| **Total material cost** | 4,500,000 + 15,000 + 15,000 | **₦4,530,000** |\n\nAs expected at the EOQ, ordering cost equals holding cost (₦15,000 each).\n\n**(c) Ordering 1,800 units**\n\n- Ordering cost = (36,000 ÷ 1,800) × 500 = 20 × 500 = ₦10,000.\n- Holding cost = (1,800 ÷ 2) × 25 = 900 × 25 = ₦22,500.\n- Total ordering + holding cost = **₦32,500**, against ₦30,000 at the EOQ.\n- Extra cost = 32,500 − 30,000 = **₦2,500 a year** (the purchase cost of ₦4,500,000 is the same under both policies).\n\nLarger orders save ordering cost but raise holding cost by more, so the EOQ policy should be kept.",
+  "marking_points": [
+   "H = ₦25 (1)",
+   "Formula (1)",
+   "EOQ 1,200 units (3)",
+   "Orders 30 (2)",
+   "Ordering cost ₦15,000 (2)",
+   "Holding cost ₦15,000 (2)",
+   "Purchase cost ₦4,500,000 (2)",
+   "Total material cost ₦4,530,000 (2)",
+   "Costs at 1,800 units: ₦10,000 + ₦22,500 = ₦32,500 (3)",
+   "Extra cost ₦2,500 and conclusion (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T020",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "marks": 20,
+  "question": "Kano Agro-Allied Ltd needs 90,000 units of a material a year. The cost of placing an order is ₦250 and the annual holding cost is 25% of the purchase price. The supplier's price list is:\n\n| Order size | Price per unit |\n| --- | --- |\n| Below 2,000 units | ₦80 |\n| 2,000 – 3,999 units | ₦78 |\n| 4,000 units and above | ₦76 |\n\n(a) Calculate the EOQ at the basic price of ₦80. (5 marks)\n\n(b) Determine the order size that minimises the total cost of the material, showing the purchase, holding and ordering cost at each option. (12 marks)\n\n(c) Explain why it can pay to accept a discount even though holding cost rises. (3 marks)",
+  "model_answer": "**(a) EOQ at ₦80**\n\nH = 25% × 80 = ₦20. EOQ = √(2 × 90,000 × 250 ÷ 20) = √2,250,000 = **1,500 units** (this falls in the \"below 2,000\" band, so ₦80 applies).\n\n**(b) Total cost at the EOQ and at each discount quantity**\n\nHolding cost = (Q ÷ 2) × H, where H = 25% of the price; ordering cost = (D ÷ Q) × 250; purchase cost = price × 90,000.\n\n(At ₦78 and ₦76 the EOQ would be √(2 × 90,000 × 250 ÷ 19.5) ≈ 1,519 and √(2 × 90,000 × 250 ÷ 19) ≈ 1,539 units, both below the band minimum, so the smallest order in each band, 2,000 and 4,000 units, is tested.)\n\n| Order size | Price | H | Purchase cost (₦) | Holding cost (₦) | Ordering cost (₦) | Total (₦) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 1,500 | ₦80 | ₦20.00 | 7,200,000 | 15,000 | 15,000 | **7,230,000** |\n| 2,000 | ₦78 | ₦19.50 | 7,020,000 | 19,500 | 11,250 | **7,050,750** |\n| 4,000 | ₦76 | ₦19.00 | 6,840,000 | 38,000 | 5,625 | **6,883,625** |\n\nWorkings for 4,000 units: H = 25% × 76 = ₦19; holding = 2,000 × 19 = ₦38,000; orders = 90,000 ÷ 4,000 = 22.5, so ordering = 22.5 × 250 = ₦5,625; purchase = 76 × 90,000 = ₦6,840,000.\n\nThe lowest total is **₦6,883,625 at 4,000 units**, so the firm should order **4,000 units** and take the ₦76 price. It saves ₦346,375 a year compared with ordering at the EOQ.\n\n**(c)** The discount cuts the **purchase cost**, which is by far the largest cost (₦360,000 saved here on 90,000 units at ₦4 less), while holding cost rises by much less (₦23,000 more than at the EOQ) and ordering cost actually falls. The decision rule is to compare the **total cost (purchase + ordering + holding)** at the EOQ and at each discount quantity, and choose the lowest.",
+  "marking_points": [
+   "H = ₦20 (1)",
+   "EOQ 1,500 units (4)",
+   "Total at 1,500 units ₦7,230,000 (3)",
+   "Total at 2,000 units ₦7,050,750 (4)",
+   "Total at 4,000 units ₦6,883,625 (4)",
+   "Decision: order 4,000 units at ₦76 (1)",
+   "Explanation: purchase saving outweighs extra holding cost; compare totals (3)"
+  ]
+ },
+ {
+  "id": "BUA305-T021",
+  "topic": "11. Debtors and Creditors Management",
+  "marks": 20,
+  "question": "Assume you are the credit manager of a building-materials distributor in Port Harcourt. A new limited liability company has applied to buy goods on credit.\n\n(a) What is credit policy? State the four steps in credit policy decisions. (6 marks)\n\n(b) Explain the five Cs of credit you would use to judge the applicant. (10 marks)\n\n(c) Classify the following sources of finance as short-term or medium-term: trade credit, bank overdraft, hire purchase, factoring, leasing, term loan. (4 marks)",
+  "model_answer": "**(a) Credit policy**\n\n**Credit policy** is the set of decisions that affect **how much trade credit the firm grants** to customers. The four steps in credit policy decisions:\n\n1. **Setting credit standards:** who qualifies for credit.\n2. **Developing credit terms:** the credit period and any cash discount.\n3. **Evaluating receivables management:** checking outstanding debts.\n4. **Establishing a collection policy:** procedures for collecting overdue debts.\n\n**(b) The five Cs of credit**\n\n| C | Meaning | How I would apply it |\n| --- | --- | --- |\n| **Character** | The customer's **willingness** (probability it will try) to honour its obligations | Check its payment record with other suppliers and credit bureaus |\n| **Capacity** | The customer's **ability to pay**, judged from past records and business methods | Study its trading record and how it runs its business |\n| **Capital** | The customer's **general financial condition**, from its financial statements | Read its statement of financial position and income statement |\n| **Collateral** | **Assets offered as security** for the credit | Ask what assets it can pledge |\n| **Conditions** | **General economic trends** and developments that may affect its ability to pay | Consider the state of the construction industry and the economy |\n\nI would also obtain a **credit rating** from a credible source and grant credit only if the rating is good.\n\n**(c) Classification**\n\n| Source | Class |\n| --- | --- |\n| Trade credit | Short-term (within one year) |\n| Bank overdraft | Short-term |\n| Factoring | Short-term |\n| Hire purchase | Medium-term (one to seven years) |\n| Leasing | Medium-term |\n| Term loan | Medium-term |\n\nHire purchase lets a firm use an asset while paying in instalments, with title passing at the last payment; because it runs over several years it is medium-term, not short-term.",
+  "marking_points": [
+   "Definition of credit policy (2)",
+   "Four steps (4)",
+   "Five Cs, each defined and applied (2 marks each = 10)",
+   "Trade credit, overdraft and factoring as short-term (2)",
+   "Hire purchase, leasing and term loan as medium-term (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T022",
+  "topic": "11. Debtors and Creditors Management",
+  "marks": 20,
+  "question": "(a) A supplier offers Musa Traders credit terms of \"3/15 net 45\".\n\n(i) Explain what these terms mean. (2 marks)\n\n(ii) Calculate the annual cost of not taking the cash discount, using a 365-day year. (4 marks)\n\n(iii) Musa Traders can borrow on overdraft at 24% a year. Advise whether it should take the discount. (2 marks)\n\n(b) Discuss six practices a firm can adopt to manage its debtors. (6 marks)\n\n(c) Discuss six practices a firm can adopt to manage its creditors (accounts payable). (6 marks)",
+  "model_answer": "**(a) Cash discount**\n\n(i) \"3/15 net 45\" means a **3% discount** is allowed if the bill is paid **within 15 days**; otherwise the **full amount is due in 45 days**.\n\n(ii) Annual cost of not taking the discount = [d ÷ (100 − d)] × [365 ÷ (credit period − discount period)]\n\n= (3 ÷ 97) × (365 ÷ 30) = 0.030928 × 12.1667 = **37.63% a year**.\n\nA buyer who pays on day 45 instead of day 15 is in effect borrowing for 30 extra days at this high cost.\n\n(iii) The overdraft costs 24%, which is **below** 37.63%. Musa Traders should **borrow on overdraft and take the discount**.\n\n**(b) Debtor management practices** (any six)\n\n1. Use a **debt factor** to pursue debt recovery.\n2. Obtain **credit ratings** from credible sources such as credit bureaus.\n3. **Grant credit only to customers with good credit ratings.**\n4. Send **debt reminders** regularly.\n5. Issue **monthly statements** of debt balance.\n6. Maintain a **debt acknowledgement form**.\n7. Adopt a **sound debt-collection strategy**.\n8. **Invoice promptly.**\n\n**(c) Creditor management practices** (any six)\n\n1. Notify creditors of **prompt payment**.\n2. **Negotiate price and quantity discounts.**\n3. Use the **CCC by delaying cash outflow** without damaging suppliers' confidence.\n4. **Align the payment schedule with expected cash inflow.**\n5. **Negotiate with suppliers to extend payment terms.**\n6. **Regularly review the accounts payable ledger** to eliminate errors.\n7. Use **electronic data interchange** to eliminate manual errors.\n8. **Cross-reference supplier invoices with purchase orders and goods received.**\n\nGood practice is to pay on time, as late as the terms allow: paying on delivery throws away free credit, while ignoring invoices damages supplier confidence.",
+  "marking_points": [
+   "Meaning of 3/15 net 45 (2)",
+   "Formula (1)",
+   "Correct substitution 3/97 × 365/30 (1)",
+   "Answer 37.63% (2)",
+   "Advice: borrow at 24% and take the discount (2)",
+   "Six debtor practices (6)",
+   "Six creditor practices (6)"
+  ]
+ },
+ {
+  "id": "BUA305-T023",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "marks": 20,
+  "question": "(a) Explain the concept of the time value of money and state how it is measured. (5 marks)\n\n(b) Define the following terms: interest, principal, rate, time and amount. (5 marks)\n\n(c) Tunde borrowed ₦450,000 from a microfinance bank at 14% simple interest per annum for 3 years. Calculate the interest and the total amount he will repay. (6 marks)\n\n(d) Calculate the simple interest on ₦360,000 invested for 9 months at 16% per annum. (4 marks)",
+  "model_answer": "**(a) Time value of money**\n\nThe time value of money means that **₦1 received today is worth more than ₦1 received in the future**, because money today can be invested to earn interest (and because of inflation and risk). For example, if a bank pays 10% a year, ₦1,000 today becomes more than ₦1,000 next year, so a person offered ₦1,000 today or ₦1,000 in a year should take it today. **The interest rate is used to measure the time value of money.**\n\n**(b) Definitions**\n\n- **Interest:** the price paid (or received) for money borrowed; the payment for the use of borrowed funds.\n- **Principal (P):** the actual amount borrowed or invested.\n- **Rate (R):** the fixed or variable interest charged for borrowed money, usually per annum.\n- **Time (T):** the period given for the use of borrowed funds, that is, the number of years for which the principal is invested.\n- **Amount (A):** principal + interest.\n\n**(c) Tunde's loan**\n\nSI = P × R × T = 450,000 × 0.14 × 3 = **₦189,000**.\n\nAmount repaid = P + SI = 450,000 + 189,000 = **₦639,000** (or A = P(1 + RT) = 450,000 × 1.42 = ₦639,000).\n\n**(d) Period in months**\n\nT = 9 ÷ 12 = 0.75 year. SI = 360,000 × 0.16 × 0.75 = **₦43,200**.\n\n(Using 9 instead of 0.75 would make the answer twelve times too big.)",
+  "marking_points": [
+   "₦1 today worth more than ₦1 later, with reason (3)",
+   "Interest rate measures TVM (2)",
+   "Five definitions (1 each = 5)",
+   "SI ₦189,000 (3)",
+   "Amount ₦639,000 (3)",
+   "T = 9/12 = 0.75 (2)",
+   "SI ₦43,200 (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T024",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "marks": 15,
+  "question": "(a) Distinguish between simple interest and compound interest. (5 marks)\n\n(b) Chidinma invests ₦800,000 for 3 years at 15% per annum. Calculate the interest she earns (i) under simple interest and (ii) under compound interest (annual compounding), showing a year-by-year table for (ii). (8 marks)\n\n(c) State the difference between the two results and explain why it arises. (2 marks)",
+  "model_answer": "**(a) Simple versus compound interest**\n\n| Simple interest | Compound interest |\n| --- | --- |\n| Interest is calculated on the **original principal only** each period | Interest is calculated on principal **plus earlier interest** |\n| The same interest every year | Interest grows every year |\n| A = P(1 + RT) | A = P(1 + r)ⁿ |\n\nFor the same principal and rate, over a period longer than one year (annual compounding), compound interest is always more than simple interest; for exactly one year they are equal.\n\n**(b) Chidinma's investment**\n\n(i) Simple interest = 800,000 × 0.15 × 3 = **₦360,000** (amount ₦1,160,000).\n\n(ii) Compound interest:\n\n| Year | Principal at start (₦) | Interest at 15% (₦) | Amount at end (₦) |\n| --- | --- | --- | --- |\n| 1 | 800,000.00 | 120,000.00 | 920,000.00 |\n| 2 | 920,000.00 | 138,000.00 | 1,058,000.00 |\n| 3 | 1,058,000.00 | 158,700.00 | 1,216,700.00 |\n\nCheck: FV = 800,000 × (1.15)³ = 800,000 × 1.520875 = ₦1,216,700.00. Compound interest = 1,216,700 − 800,000 = **₦416,700.00**.\n\n**(c)** Difference = 416,700 − 360,000 = **₦56,700**. It arises because under compounding each year's interest is added to the principal and itself earns interest in later years.",
+  "marking_points": [
+   "At least three points of contrast (5)",
+   "Simple interest ₦360,000 (2)",
+   "Table with each year's interest on the opening amount (4)",
+   "Compound interest ₦416,700 (2)",
+   "Difference ₦56,700 with reason (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T025",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "marks": 20,
+  "question": "Answer each part using simple interest, and check each answer.\n\n(a) What sum of money will earn simple interest of ₦135,000 in 5 years at 12% per annum? (5 marks)\n\n(b) At what rate per annum will ₦600,000 earn simple interest of ₦162,000 in 3 years? (5 marks)\n\n(c) How long will it take ₦480,000 to earn simple interest of ₦96,000 at 8% per annum? (5 marks)\n\n(d) What sum must be invested now at 7.5% simple interest to amount to ₦520,000 in 4 years? (5 marks)",
+  "model_answer": "**(a) Principal when interest is given:** P = SI ÷ (R × T)\n\nP = 135,000 ÷ (0.12 × 5) = 135,000 ÷ 0.6 = **₦225,000**.\n\nCheck: 225,000 × 0.12 × 5 = 135,000. ✓\n\n**(b) Rate:** R = (100 × I) ÷ (P × T)\n\nR = (100 × 162,000) ÷ (600,000 × 3) = 16,200,000 ÷ 1,800,000 = **9% per annum**.\n\nCheck: 600,000 × 0.09 × 3 = 162,000. ✓ (27% would be the total interest over 3 years as a share of principal, not the rate per annum.)\n\n**(c) Time:** T = (100 × I) ÷ (P × R), with R as a whole number\n\nT = (100 × 96,000) ÷ (480,000 × 8) = 9,600,000 ÷ 3,840,000 = **2.5 years** (2 years 6 months).\n\nCheck: 480,000 × 0.08 × 2.5 = 96,000. ✓\n\n**(d) Principal when only the amount is given:** P = A ÷ (1 + R × T)\n\nP = 520,000 ÷ (1 + 0.075 × 4) = 520,000 ÷ 1.3 = **₦400,000**.\n\nCheck: interest = 400,000 × 0.075 × 4 = 120,000; amount = 520,000. ✓\n\nRule for R: in SI = P × R × T, R is a decimal (0.075); in the \"100 ×\" formulas, R is the whole number (8, not 0.08).",
+  "marking_points": [
+   "Formula P = SI ÷ RT (1)",
+   "P ₦225,000 (3)",
+   "Check (1)",
+   "Formula R = 100I ÷ PT (1)",
+   "R 9% (3)",
+   "Check (1)",
+   "Formula T = 100I ÷ PR (1)",
+   "T 2.5 years (3)",
+   "Check (1)",
+   "Formula P = A ÷ (1 + RT) (1)",
+   "P ₦400,000 (3)",
+   "Check (1)"
+  ]
+ },
+ {
+  "id": "BUA305-T026",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "marks": 15,
+  "question": "Mrs Okafor wants ₦1,350,000 in 3 years' time to pay her daughter's university fees. Her bank pays 12.5% simple interest per annum.\n\n(a) How much must she deposit now to have ₦1,350,000 in 3 years? (5 marks)\n\n(b) She has only ₦900,000 now. What rate of simple interest would she need for it to grow to ₦1,350,000 in 3 years? (5 marks)\n\n(c) At the bank's rate of 12.5%, how long would it take her ₦900,000 to grow to ₦1,350,000? (5 marks)",
+  "model_answer": "**(a) Principal from the amount:** P = A ÷ (1 + R × T)\n\nP = 1,350,000 ÷ (1 + 0.125 × 3) = 1,350,000 ÷ 1.375 = **₦981,818.18** (₦981,818 to the nearest naira).\n\nCheck: 981,818.18 × 0.125 × 3 = 368,181.82; 981,818.18 + 368,181.82 = 1,350,000. ✓\n\n**(b) Rate required**\n\nInterest needed = 1,350,000 − 900,000 = ₦450,000.\n\nR = (100 × I) ÷ (P × T) = (100 × 450,000) ÷ (900,000 × 3) = 45,000,000 ÷ 2,700,000 = **16.67% per annum**.\n\n**(c) Time required**\n\nT = (100 × I) ÷ (P × R) = (100 × 450,000) ÷ (900,000 × 12.5) = 45,000,000 ÷ 11,250,000 = **4 years**.\n\nCheck: 900,000 × 0.125 × 4 = 450,000. ✓ So at the bank's rate she would need 4 years, one year more than she has; she must either deposit ₦981,818.18 now or find a rate of about 16.67%.",
+  "marking_points": [
+   "Formula P = A ÷ (1 + RT) (1)",
+   "P ₦981,818.18 (3)",
+   "Check (1)",
+   "Interest needed ₦450,000 (1)",
+   "Rate 16.67% (4)",
+   "Time formula (1)",
+   "Time 4 years (3)",
+   "Comment/check (1)"
+  ]
+ },
+ {
+  "id": "BUA305-T027",
+  "topic": "14. Compound Interest and Future Value",
+  "marks": 20,
+  "question": "(a) Explain the following terms: compounding, compound value (future value) and lump sum. (6 marks)\n\n(b) Prepare a compound interest table for ₦250,000 invested for 4 years at 12% per annum compounded annually, and state the total compound interest. Check your answer with the formula. (10 marks)\n\n(c) Compare your answer with the simple interest on the same sum and explain the difference. (4 marks)",
+  "model_answer": "**(a) Terms**\n\n- **Compounding** is the process of determining the future value of a payment when the interest earned is continuously reinvested to earn a higher interest. In compounding, the interest earned in a previous period is added to the principal and reinvested, so interest itself earns interest.\n- **Compound value (future value, FV)** is the value a sum grows to when the interest earned is added to the principal and reinvested. FV = P(1 + r)ⁿ.\n- A **lump sum** is a single amount of money agreed to be paid or received for a period of time: one payment, not a series.\n\n**(b) Compound interest table**\n\n| Year | Principal at start (₦) | Interest at 12% (₦) | Amount at end (₦) |\n| --- | --- | --- | --- |\n| 1 | 250,000.00 | 30,000.00 | 280,000.00 |\n| 2 | 280,000.00 | 33,600.00 | 313,600.00 |\n| 3 | 313,600.00 | 37,632.00 | 351,232.00 |\n| 4 | 351,232.00 | 42,147.84 | 393,379.84 |\n\nEach year's interest is charged on the amount at the start of that year, not on the original ₦250,000.\n\nCheck: FV = 250,000 × (1.12)⁴ = 250,000 × 1.57351936 = **₦393,379.84**.\n\nTotal compound interest = 393,379.84 − 250,000 = **₦143,379.84**.\n\n**(c) Comparison with simple interest**\n\nSimple interest = 250,000 × 0.12 × 4 = ₦120,000. Compound interest is greater by 143,379.84 − 120,000 = **₦23,379.84**, because each year's interest is added to the principal and earns interest in later years. The longer the period, the bigger the gap.",
+  "marking_points": [
+   "Compounding defined (2)",
+   "Compound value defined with formula (2)",
+   "Lump sum defined (2)",
+   "Table: interest each year on opening amount (6)",
+   "FV check with formula ₦393,379.84 (2)",
+   "CI ₦143,379.84 (2)",
+   "SI ₦120,000 (2)",
+   "Difference ₦23,379.84 and reason (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T028",
+  "topic": "14. Compound Interest and Future Value",
+  "marks": 20,
+  "question": "(a) On 1 January 2016, Ikenna, a trader at Ladipo market, borrowed ₦30,000 from a bank and agreed to repay the principal and interest in one sum on 31 December 2025. If interest is 15% per annum compounded annually, how much will he repay? (6 marks)\n\n(b) A teacher puts ₦4,250 into a 7-year investment paying 11% per annum compounded annually. How much will the investment be worth at the end of the period? (5 marks)\n\n(c) ₦60,000 is invested at 10% per annum compounded annually. Calculate the interest earned in the third year only. (5 marks)\n\n(d) Explain why compounding makes money today worth more than money in the future. (4 marks)",
+  "model_answer": "**(a) Ikenna's loan**\n\n1 January 2016 to 31 December 2025 is **10 full years**, so n = 10.\n\nFV = P(1 + r)ⁿ = 30,000 × (1.15)¹⁰ = 30,000 × 4.04555774 = **₦121,366.73**.\n\n**(b) Teacher's investment**\n\nFV = 4,250 × (1.11)⁷ = 4,250 × 2.076160 = **₦8,823.68**.\n\n**(c) Interest in year 3 only**\n\nFind the amount at the start of year 3, then multiply by r:\n- End of year 1: 60,000 × 1.10 = 66,000.\n- End of year 2: 66,000 × 1.10 = 72,600.\n- Interest in year 3 = 72,600 × 0.10 = **₦7,260.00**.\n\n**(d) Why compounding matters**\n\nMoney today can be invested and its interest reinvested, so it grows faster over time: the longer the period, the bigger the gain. ₦1 received today can therefore grow to more than ₦1 by a future date, which is why money today is worth more than the same sum in the future. Banks use compound interest on savings and fixed deposits, and borrowers pay compound interest on many loans.",
+  "marking_points": [
+   "n = 10 years identified (2)",
+   "FV ₦121,366.73 (4)",
+   "Formula and factor (2)",
+   "FV ₦8,823.68 (3)",
+   "Amount at start of year 3 ₦72,600 (3)",
+   "Year 3 interest ₦7,260 (2)",
+   "Explanation: reinvested interest earns interest; money today can grow (4)"
+  ]
+ },
+ {
+  "id": "BUA305-T029",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "marks": 20,
+  "question": "Kemi deposits ₦200,000 in a savings account paying 9% per annum for 6 years.\n\n(a) Calculate the amount in the account at the end of 6 years if interest is compounded (i) yearly, (ii) semi-annually, (iii) quarterly, (iv) monthly and (v) continuously. (15 marks)\n\n(b) Explain the pattern in your answers. (5 marks)",
+  "model_answer": "**(a) Amounts**\n\nFor compounding m times a year: **A = P(1 + r/m)^(n × m)**, with rate per period r ÷ m and number of periods n × m. For continuous compounding: **FV = Pe^(rn)**.\n\n| Compounding | Working | Amount |\n| --- | --- | --- |\n| Yearly (m = 1) | 200,000 (1 + 0.09/1)^6 | ₦335,420.02 |\n| Semi-annually (m = 2) | 200,000 (1 + 0.09/2)^12 | ₦339,176.29 |\n| Quarterly (m = 4) | 200,000 (1 + 0.09/4)^24 | ₦341,153.32 |\n| Monthly (m = 12) | 200,000 (1 + 0.09/12)^72 | ₦342,510.54 |\n| Continuously | 200,000 × e^(0.09 × 6) = 200,000 × e^0.54 | ₦343,201.37 |\n\nFor example, quarterly: rate per quarter = 9% ÷ 4 = 2.25%; periods = 6 × 4 = 24; A = 200,000 × (1.0225)²⁴ = ₦341,153.32.\n\n**(b) Pattern**\n\n- **The more often interest is compounded, the higher the amount**: from ₦335,420.02 yearly to ₦343,201.37 continuously.\n- This is because interest is added to the principal more often, so it starts earning interest sooner.\n- **Continuous compounding gives the most**, but each extra step adds less and less: monthly to continuous adds only ₦690.83, against ₦3,756.26 from yearly to semi-annually.",
+  "marking_points": [
+   "Formula A = P(1 + r/m)^(nm) and FV = Pe^(rn) (2)",
+   "Yearly ₦335,420.02 (2)",
+   "Semi-annually ₦339,176.29 (2)",
+   "Quarterly ₦341,153.32 (3)",
+   "Monthly ₦342,510.54 (3)",
+   "Continuous ₦343,201.37 (3)",
+   "More frequent compounding gives a higher amount; reason (3)",
+   "Continuous highest; gains shrink (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T030",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "marks": 15,
+  "question": "(a) What is the effective annual rate (EAR) and why is it useful? (3 marks)\n\n(b) You wish to save ₦500,000 for exactly one year and have the following offers:\n\n| Bank | Nominal rate | Compounding per year |\n| --- | --- | --- |\n| A | 12.4% | 4 |\n| B | 12.0% | 12 |\n| C | 12.6% | 2 |\n| D | 12.9% | 1 |\n\nCalculate the effective annual rate and the amount at the end of the year for each bank, and state which bank you will choose. (10 marks)\n\n(c) Calculate the effective annual rate of 12% compounded continuously. (2 marks)",
+  "model_answer": "**(a)** The **effective annual rate** is the rate that, compounded **once a year**, gives the same result as the stated (nominal) rate compounded m times. **EAR = (1 + r/m)^m − 1**. It lets you compare offers with different compounding frequencies on equal terms; nominal rates alone should never be compared when the compounding frequencies differ.\n\n**(b) Comparison**\n\n| Bank | Nominal | m | Working | EAR | Amount after 1 year |\n| --- | --- | --- | --- | --- | --- |\n| A | 12.4% | 4 | (1 + 0.124/4)^4 − 1 | 12.989% | ₦564,943.04 |\n| B | 12.0% | 12 | (1 + 0.12/12)^12 − 1 | 12.683% | ₦563,412.52 |\n| C | 12.6% | 2 | (1 + 0.126/2)^2 − 1 | 12.997% | ₦564,984.50 |\n| D | 12.9% | 1 | (1 + 0.129/1)^1 − 1 | 12.900% | ₦564,500.00 |\n\n**Choose Bank C**: its EAR of 12.997% is the highest, giving ₦564,984.50. Bank A is a very close second (about ₦41 less), and Bank B, with the most frequent compounding, gives the least because its nominal rate is lowest. This shows that neither the nominal rate nor the frequency alone decides the best offer; the EAR does.\n\n**(c)** Continuous compounding: EAR = e^r − 1 = e^0.12 − 1 = **12.75%**.",
+  "marking_points": [
+   "Definition and formula of EAR (2)",
+   "Use: compare different frequencies (1)",
+   "EAR A 12.989% (2)",
+   "EAR B 12.683% (2)",
+   "EAR C 12.997% (2)",
+   "EAR D 12.900% (1)",
+   "Choice of Bank C with amount ₦564,984.50 (3)",
+   "Continuous EAR 12.75% (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T031",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "marks": 20,
+  "question": "(a) Explain the concept of discounting and how it relates to compounding. (4 marks)\n\n(b) Your cousin has been offered ₦2,000,000 to be received 8 years from now. If he can earn 12% per annum compounded annually, how much is the offer worth today? (5 marks)\n\n(c) Calculate the present value of ₦500,000 due in 4 years if money earns 10% per annum compounded continuously. (4 marks)\n\n(d) A retiring manager of a Lagos company can take a bonus of ₦300,000 now or ₦450,000 in 4 years' time. He can invest at 14% per annum. Advise him, showing your workings. (7 marks)",
+  "model_answer": "**(a) Discounting**\n\n**Discounting** is the reverse of compounding: it finds the value **today** of money to be received in the future. Compounding takes a present sum forward (FV = P(1 + r)ⁿ); discounting brings a future sum back: **PV = FV ÷ (1 + r)ⁿ**. The factor 1 ÷ (1 + r)ⁿ is the **discount factor**. The higher the rate or the longer the wait, the smaller the present value.\n\n**(b)** PV = 2,000,000 ÷ (1.12)⁸ = 2,000,000 ÷ 2.475963176 = **₦807,766.46**.\n\n**(c)** Continuous: PV = FV × e^(−rn) = 500,000 × e^(−0.10 × 4) = 500,000 × e^(−0.4) = 500,000 × 0.67032005 = **₦335,160.02**.\n\n**(d) Money now or later**\n\nBring the later amount to its present value and compare like with like:\n\nPV of ₦450,000 = 450,000 ÷ (1.14)⁴ = 450,000 ÷ 1.68896016 = **₦266,436.12**.\n\n₦300,000 now is worth more than ₦266,436.12, so he should **take the ₦300,000 now**.\n\nEquivalent check: ₦300,000 invested at 14% for 4 years grows to 300,000 × 1.68896016 = ₦506,688.05, which is more than ₦450,000.",
+  "marking_points": [
+   "Discounting defined as reverse of compounding (2)",
+   "PV formula and discount factor (2)",
+   "PV ₦807,766.46 (5)",
+   "Continuous PV formula (1)",
+   "PV ₦335,160.02 (3)",
+   "Method: compare at the same date (2)",
+   "PV of ₦450,000 = ₦266,436.12 (3)",
+   "Advice: take ₦300,000 now (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T032",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "marks": 15,
+  "question": "(a) At what nominal rate of interest compounded annually will ₦8,000 amount to ₦12,000 in 5 years? (5 marks)\n\n(b) How long will it take ₦50,000 to grow to ₦200,000 at 12% per annum compounded annually? (5 marks)\n\n(c) Calculate how long it takes an investment to double at 8% per annum, and to triple at 12% per annum, both compounded annually. (5 marks)",
+  "model_answer": "**(a) Finding the rate:** r = (FV ÷ P)^(1/n) − 1\n\nr = (12,000 ÷ 8,000)^(1/5) − 1 = (1.5)^0.2 − 1 = 1.084472 − 1 = **8.45% per annum**.\n\nCheck: 8,000 × (1.0845)⁵ ≈ 12,000. ✓\n\n**(b) Finding the time:** n = log(FV ÷ P) ÷ log(1 + r)\n\n(1.12)ⁿ = 200,000 ÷ 50,000 = 4.\n\nn = log 4 ÷ log 1.12 = 0.602060 ÷ 0.049218 = **12.23 years**.\n\n**(c) Doubling and tripling**\n\nAn investment doubles when FV ÷ P = 2 and triples when FV ÷ P = 3.\n\n- Double at 8%: n = log 2 ÷ log 1.08 = 0.301030 ÷ 0.033424 = **9.01 years**.\n- Triple at 12%: n = log 3 ÷ log 1.12 = 0.477121 ÷ 0.049218 = **9.69 years**.\n\nEither common logs or natural logs may be used, as long as the same kind is used on top and bottom.",
+  "marking_points": [
+   "Formula for r (1)",
+   "r = 8.45% (4)",
+   "Set (1.12)^n = 4 (1)",
+   "n = 12.23 years (4)",
+   "Doubling at 8% = 9.01 years (2)",
+   "Tripling at 12% = 9.69 years (3)"
+  ]
+ },
+ {
+  "id": "BUA305-T033",
+  "topic": "17. Annuities and Perpetuities",
+  "marks": 20,
+  "question": "(a) Distinguish between an ordinary annuity and an annuity due, giving one example of an annuity in everyday life. (5 marks)\n\n(b) Mainland Bottling Plc sets aside ₦150,000 at the beginning of each year for 6 years to create a fund for future expansion. If the fund earns 10% per annum, how much will it be worth at the end of 6 years? How much would it be worth if the payments were made at the end of each year instead? (10 marks)\n\n(c) A civil servant deposits ₦24,000 at the end of each year for the next 8 years in a savings account paying 7% per annum. How much will he have at the end of the period? (5 marks)",
+  "model_answer": "**(a) Ordinary annuity and annuity due**\n\nAn **annuity** is a **series of equal payments (or receipts) made at regular intervals** for a fixed number of periods.\n\n- **Ordinary annuity:** payments come at the **end** of each period.\n- **Annuity due:** payments come at the **beginning** of each period (starting now).\n\nAn annuity due is always worth more than an ordinary annuity with the same payments, because each payment earns interest for one extra period. Examples of annuities: rent, insurance premiums, pension contributions, loan instalments and regular savings.\n\n**(b) Mainland Bottling's fund**\n\nFV of an ordinary annuity = A × [(1 + r)ⁿ − 1] ÷ r.\n\nFactor = [(1.10)⁶ − 1] ÷ 0.10 = (1.771561 − 1) ÷ 0.10 = 7.71561.\n\n- Payments at the **end** of each year (ordinary annuity): 150,000 × 7.71561 = **₦1,157,341.50**.\n- Payments at the **beginning** of each year (annuity due, as stated): FV = ordinary annuity FV × (1 + r) = 1,157,341.50 × 1.10 = **₦1,273,075.65**.\n\nThe fund is worth ₦1,273,075.65 because each deposit is made at the start of the year and earns one more year of interest; with end-of-year payments it would be ₦1,157,341.50.\n\n**(c) Civil servant's savings**\n\nFV = 24,000 × [(1.07)⁸ − 1] ÷ 0.07 = 24,000 × 10.25980257 = **₦246,235.26**.",
+  "marking_points": [
+   "Annuity defined (1)",
+   "Ordinary (end) vs due (beginning) (2)",
+   "Example (1)",
+   "Why annuity due is worth more (1)",
+   "FV formula and factor 7.71561 (3)",
+   "Ordinary FV ₦1,157,341.50 (3)",
+   "Annuity due FV ₦1,273,075.65 (4)",
+   "Factor for 8 years at 7% (2)",
+   "FV ₦246,235.26 (3)"
+  ]
+ },
+ {
+  "id": "BUA305-T034",
+  "topic": "17. Annuities and Perpetuities",
+  "marks": 20,
+  "question": "(a) A 50-year-old civil servant will retire at 60 and expects to live to 70. He wants to receive ₦600,000 at the end of each year from age 61 to age 70 (10 payments). If money earns 12% per annum, how much must he have at age 60? (7 marks)\n\n(b) An electronics shop in Computer Village, Ikeja, sells a television for ₦30,000 down payment plus ₦12,000 at the end of each quarter for 2 years. If interest is 16% per annum compounded quarterly, what is the equivalent cash price? (7 marks)\n\n(c) An old student wants to endow an annual prize of ₦150,000 at his secondary school, to be paid forever. If money earns 12.5% a year, how much must he set aside if the first prize is paid (i) in one year's time, (ii) today? Why does a perpetuity have no future value? (6 marks)",
+  "model_answer": "**(a) Retirement sum (PV of an ordinary annuity)**\n\nPV = A × [1 − (1 + r)⁻ⁿ] ÷ r.\n\nFactor = [1 − (1.12)⁻¹⁰] ÷ 0.12 = 5.65022303.\n\nPV = 600,000 × 5.65022303 = **₦3,390,133.82**. He must have this sum at age 60.\n\n**(b) Equivalent cash price**\n\nPayments are quarterly, so use r ÷ m and n × m: rate per quarter = 16% ÷ 4 = 4%; number of payments = 2 × 4 = 8.\n\nPV of instalments = 12,000 × [1 − (1.04)⁻⁸] ÷ 0.04 = 12,000 × 6.732745 = ₦80,792.94.\n\nCash price = down payment + PV of instalments = 30,000 + 80,792.94 = **₦110,792.94**.\n\n**(c) Perpetuity**\n\nA **perpetuity** is an annuity that continues forever.\n\n(i) First prize in one year: PV = A ÷ r = 150,000 ÷ 0.125 = **₦1,200,000**.\n\n(ii) First prize today (perpetuity starting now): PV = A + A ÷ r = 150,000 + 1,200,000 = **₦1,350,000**.\n\nA perpetuity has **no future value** because its payments never end, so there is no final date at which to add them up.",
+  "marking_points": [
+   "PV annuity formula (1)",
+   "Factor 5.650223 (2)",
+   "PV ₦3,390,133.82 (4)",
+   "Quarterly rate 4% and 8 periods (2)",
+   "PV of instalments ₦80,792.94 (3)",
+   "Cash price ₦110,792.94 (2)",
+   "Perpetuity PV ₦1,200,000 (2)",
+   "Perpetuity starting now ₦1,350,000 (2)",
+   "No future value: never ends (2)"
+  ]
+ },
+ {
+  "id": "BUA305-T035",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "marks": 20,
+  "question": "(a) What is a sinking fund? State two purposes for which a firm may create one. (4 marks)\n\n(b) Okon Ventures Ltd must repay a ₦2,000,000 debenture in 4 years' time. It will pay equal amounts at the end of each year into a sinking fund earning 12% per annum. Calculate the annual payment. (6 marks)\n\n(c) Prepare the sinking fund schedule to show that the fund reaches ₦2,000,000. (10 marks)",
+  "model_answer": "**(a) Sinking fund**\n\nA **sinking fund** is a fund into which a firm (or person) puts an **equal amount every period**, earning interest, so that a **known sum is available at a future date**. Purposes: to **replace an asset** (for example machinery or vehicles) and to **repay a debt** (for example a debenture or bond).\n\n**(b) Annual payment**\n\nA sinking fund uses the future value of an annuity, so **A = FV × r ÷ [(1 + r)ⁿ − 1]**, or A = FV ÷ {[(1 + r)ⁿ − 1] ÷ r}.\n\nAnnuity factor = [(1.12)⁴ − 1] ÷ 0.12 = (1.57351936 − 1) ÷ 0.12 = 4.779328.\n\nA = 2,000,000 ÷ 4.779328 = **₦418,468.87** a year.\n\n**(c) Sinking fund schedule**\n\nEach year: amount at start + interest on it + new payment = amount at end.\n\n| Year | Amount at start (₦) | Interest at 12% (₦) | Payment (₦) | Amount at end (₦) |\n| --- | --- | --- | --- | --- |\n| 1 | 0.00 | 0.00 | 418,468.87 | 418,468.87 |\n| 2 | 418,468.87 | 50,216.26 | 418,468.87 | 887,154.00 |\n| 3 | 887,154.00 | 106,458.48 | 418,468.87 | 1,412,081.35 |\n| 4 | 1,412,081.35 | 169,449.76 | 418,468.87 | 1,999,999.98 |\n\nThe fund reaches ₦1,999,999.98 at the end of year 4, which is the ₦2,000,000 target; the 2 kobo difference is rounding in the payment. No interest is earned in year 1 because the first payment is made at the end of that year.",
+  "marking_points": [
+   "Definition of sinking fund (2)",
+   "Two purposes: replace an asset, repay a debt (2)",
+   "Formula (1)",
+   "Factor 4.779328 (2)",
+   "Payment ₦418,468.87 (3)",
+   "Schedule layout: start + interest + payment = end (2)",
+   "Correct interest each year (4)",
+   "Fund reaches ₦2,000,000 at year 4 (4)"
+  ]
+ },
+ {
+  "id": "BUA305-T036",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "marks": 20,
+  "question": "(a) What is loan amortisation? (3 marks)\n\n(b) Alhaji Bello buys a delivery truck costing ₦9,000,000. He pays ₦3,000,000 down and borrows the balance from his bank at 18% per annum, to be repaid in 4 equal annual instalments.\n\n(i) Calculate the annual instalment. (5 marks)\n\n(ii) Prepare the amortisation schedule and comment on how the interest and principal parts change over time. (8 marks)\n\n(c) A salary earner takes a loan of ₦1,200,000 repayable in equal monthly instalments over 2 years at 1.5% per month. Calculate the monthly instalment. (4 marks)",
+  "model_answer": "**(a) Amortisation**\n\n**Amortisation** is the **repayment of a loan in equal periodic payments**, each of which **includes both interest and part of the principal**. It uses the present value of an annuity: Loan = A × [1 − (1 + r)⁻ⁿ] ÷ r, so **A = Loan × r ÷ [1 − (1 + r)⁻ⁿ]**.\n\n**(b)(i) Annual instalment**\n\nOnly the balance is amortised: loan = 9,000,000 − 3,000,000 = **₦6,000,000**.\n\nAnnuity factor = [1 − (1.18)⁻⁴] ÷ 0.18 = 2.6900618.\n\nA = 6,000,000 ÷ 2.6900618 = **₦2,230,432.03** a year.\n\n**(b)(ii) Amortisation schedule**\n\nEach year: interest = balance at start × 18%; principal repaid = payment − interest; balance at end = balance at start − principal repaid.\n\n| Year | Balance at start (₦) | Interest at 18% (₦) | Principal repaid (₦) | Balance at end (₦) |\n| --- | --- | --- | --- | --- |\n| 1 | 6,000,000.00 | 1,080,000.00 | 1,150,432.03 | 4,849,567.97 |\n| 2 | 4,849,567.97 | 872,922.23 | 1,357,509.80 | 3,492,058.17 |\n| 3 | 3,492,058.17 | 628,570.47 | 1,601,861.56 | 1,890,196.61 |\n| 4 | 1,890,196.61 | 340,235.39 | 1,890,196.61 | 0.00 |\n\nComment: the **interest part falls** each year and the **principal part rises**, because interest is charged on a smaller balance each year. The first year's interest equals the original loan × r (6,000,000 × 18% = ₦1,080,000). Year 4 interest ₦340,235.39 + principal ₦1,890,196.61 = ₦2,230,432.00, so the final payment is ₦2,230,432.00; the small difference from ₦2,230,432.03 is rounding and is absorbed in the last payment.\n\n**(c) Monthly instalment**\n\nr = 1.5% a month; n = 2 × 12 = 24 months.\n\nFactor = [1 − (1.015)⁻²⁴] ÷ 0.015 = 20.030405.\n\nA = 1,200,000 ÷ 20.030405 = **₦59,908.92** a month.",
+  "marking_points": [
+   "Definition of amortisation (3)",
+   "Loan balance ₦6,000,000 after down payment (1)",
+   "Factor 2.6900618 (2)",
+   "Instalment ₦2,230,432.03 (2)",
+   "Schedule: interest, principal and balance each year correct (6)",
+   "Comment: interest falls, principal rises (2)",
+   "Monthly rate and 24 periods (1)",
+   "Factor 20.030405 (1)",
+   "Monthly instalment ₦59,908.92 (2)"
+  ]
+ }
+]

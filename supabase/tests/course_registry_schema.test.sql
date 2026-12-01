@@ -7,8 +7,8 @@ select plan(36);
 
 select is(
   (select count(*)::int from public.courses),
-  91,
-  'the repository content registry contains exactly ninety-one identities: fifteen seeded, seventy-five official banks (the ACS213, FIN313 and ACS317 copies among them) and one created for its study guide'
+  93,
+  'the repository content registry contains exactly ninety-three identities: fifteen seeded, seventy-seven official banks (the ACS213, FIN313 and ACS317 copies among them) and one created for its study guide'
 );
 
 select is(
@@ -111,8 +111,12 @@ select is(
     'research-methods-finance', '98f7dda9-97b1-5b87-98b4-e51614541eda',
     'statistics-2', 'cab74409-dd83-5a21-bcb6-66467c843032',
     'supply-chain-management', '07d2ba42-496f-5d75-8742-f77ed04d1351'
+  ) || jsonb_build_object(
+    -- The owner's final pack (20261130123000, 123100): BUA313's and LAG-EHR215's new banks.
+    'innovation-management', 'a4e699a0-c9a1-5921-9261-dd283d1f1ebc',
+    'labour-administration-inspection', 'ce3e9127-3e8f-5e8c-a590-5adeb133c0ef'
   ),
-  'all fifteen seeded identities keep their stable IDs, and the seventy-five official-bank identities and the study guide course are exact'
+  'all fifteen seeded identities keep their stable IDs, and the seventy-seven official-bank identities and the study guide course are exact'
 );
 
 select is(
@@ -127,7 +131,7 @@ select is(
 
 select is(
   (select count(distinct content_key)::int from public.courses),
-  91,
+  93,
   'repository content keys remain unique'
 );
 
@@ -164,8 +168,8 @@ select is(
     from public.institutional_courses
     where repository_course_id is not null
   ),
-  90,
-  'ninety confirmed catalogue-to-content links are established, seventy-five of them official banks and one a study guide course'
+  92,
+  'ninety-two confirmed catalogue-to-content links are established, seventy-seven of them official banks and one a study guide course'
 );
 
 select is(
@@ -174,7 +178,7 @@ select is(
     from public.institutional_courses
     where repository_course_id is not null
   ),
-  90,
+  92,
   'confirmed content links are one-to-one'
 );
 
@@ -184,7 +188,7 @@ select is(
     from public.institutional_courses
     where repository_course_id is null
   ),
-  84,
+  82,
   'institutional catalogue courses may exist without repository content'
 );
 
@@ -236,6 +240,7 @@ select is(
     'BUA303=management-theory',
     'BUA305=financial-management',
     'BUA310=production-operation-management',
+    'BUA313=innovation-management',
     'BUA319=e-commerce',
     'BUA321=business-start-up',
     'BUA323=supply-chain-management',
@@ -285,6 +290,7 @@ select is(
     'LAG-EHR121=elements-labour-management-relations',
     'LAG-EHR210=foundation-employment-relations',
     'LAG-EHR213=international-labour-institutions',
+    'LAG-EHR215=labour-administration-inspection',
     'LAG-FIN203=financial-planning-control',
     'LAG-FIN321=research-methods-finance',
     'LAG-FIN341=monetary-fiscal-policies',
@@ -303,7 +309,7 @@ select is(
     'TAX-CM223=business-taxation-2',
     'TAX-CM313=business-law-1-mercantile-law'
   ]::text[],
-  'the ninety confirmed content links resolve to the exact repository identities'
+  'the ninety-two confirmed content links resolve to the exact repository identities'
 );
 
 select is(
@@ -630,8 +636,8 @@ select is(
       on institutional_courses.id = course_applicability.institutional_course_id
     where institutional_courses.repository_course_id is not null
   ),
-  165,
-  'the approved links expose existing mappings without adding applicability: 45 before, plus 58 for the nineteen official banks, 2 for the course a study guide created, 9 for the nine Ready Materials batch 2 banks, 30 for the twenty-seven courses of Ready Materials batch 3 and the follow-up pack, 1 for TAX-CM313 on Taxation 300 Level, and 20 for the twenty courses of Ready Materials batches 5 and 6'
+  167,
+  'the approved links expose existing mappings without adding applicability: 45 before, plus 58 for the nineteen official banks, 2 for the course a study guide created, 9 for the nine Ready Materials batch 2 banks, 30 for the twenty-seven courses of Ready Materials batch 3 and the follow-up pack, 1 for TAX-CM313 on Taxation 300 Level, 20 for the twenty courses of Ready Materials batches 5 and 6, and 2 for BUA313 and LAG-EHR215 of the final pack'
 );
 
 select is(
@@ -661,8 +667,8 @@ select is(
     from public.institutional_courses
     where is_free
   ),
-  array['GST102', 'GST111', 'GST112', 'GST212']::text[],
-  'the exact four source-identified GST courses own free-tier status'
+  array['ENT211', 'GST102', 'GST111', 'GST112', 'GST212']::text[],
+  'the four source-identified GST courses and ENT211 (20261130110000) own free-tier status'
 );
 
 select ok(
@@ -740,6 +746,7 @@ select is(
       'fundamentals-deposit-insurance',
       'human-resource-planning-administration',
       'industrial-organisational-behaviour',
+      'innovation-management',
       'insurance-broking',
       'international-labour-institutions',
       'international-organisational-behaviour',
@@ -758,6 +765,7 @@ select is(
       'introduction-sociology-1',
       'introduction-taxation-1',
       'introductory-actuarial-finance',
+      'labour-administration-inspection',
       'labour-history',
       'law-banking',
       'law-tort',
@@ -793,7 +801,7 @@ select is(
       'trade-unions-employers-associations'
     ]::text[]
   ),
-  'seeded sharing classifications remain exactly intact; the seventy-five official-bank identities and the study guide course are unresolved'
+  'seeded sharing classifications remain exactly intact; the seventy-seven official-bank identities and the study guide course are unresolved'
 );
 
 select is(

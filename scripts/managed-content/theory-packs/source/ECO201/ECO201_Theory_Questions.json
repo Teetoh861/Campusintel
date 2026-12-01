@@ -1,0 +1,604 @@
+[
+ {
+  "id": "ECO201-T001",
+  "topic": "1. Understanding the Foundational Concepts of Microeconomics",
+  "question": "(a) Distinguish between microeconomics and macroeconomics, giving an example of a question that each branch would study. (5 marks)\n\n(b) Explain six roles that microeconomics plays in helping households, firms and government to make decisions. (6 marks)\n\n(c) Examine the nature of microeconomics under the following headings:\n\n(i) positive and normative economics;\n\n(ii) the deductive and inductive methods;\n\n(iii) endogenous and exogenous variables. (6.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Microeconomics and macroeconomics**\n\n**Economics** is a social science that studies how people use **scarce resources** to satisfy **unlimited wants**. It has two branches.\n\n**Microeconomics** is the branch of economics that studies the behaviour of **individual economic agents** (households, consumers and firms) and how they make decisions about the allocation of scarce resources. It focuses on **specific markets** and on how **demand and supply** determine prices, production and consumption. The word \"micro\" comes from the Greek *mikros*, meaning small.\n\n**Macroeconomics** studies the economy **as a whole**: aggregates such as national income, inflation, unemployment and economic growth.\n\n| Microeconomics | Macroeconomics |\n|---|---|\n| Individual units: a consumer, a firm, one market | The whole economy: aggregates |\n| Price of one good, output of one firm | General price level, national output |\n| Main tool: demand and supply of one market | Main tools: aggregate demand and aggregate supply |\n| Also called **price theory** | Also called **income theory** |\n\n*Examples:* why the price of tomatoes in a Lagos market jumps in the dry season is a **micro** question; why the country's inflation rate rose this year is a **macro** question.\n\n**(b) Roles of microeconomics**\n\nMicroeconomics helps us to:\n\n1. **Understand consumer choice:** how individuals choose which goods and services to buy with a limited income.\n2. **Predict demand patterns:** how quantity bought responds to prices, income and tastes, which firms need for planning.\n3. **Guide production decisions:** how firms decide **what to produce, how much, and at what cost**.\n4. **Explain price determination:** how demand and supply set the price of each good.\n5. **Compare market structures:** how different market structures affect price and output.\n6. **Explain resource allocation:** how scarce resources are allocated among competing uses.\n7. **Assess policy:** how individuals and firms respond to **taxes, subsidies, price controls and regulations**, e.g. the effect of a fuel subsidy or a rent control law.\n8. **Identify market failure:** situations where markets fail to allocate resources efficiently, such as pollution.\n\n**(c) Nature of microeconomics**\n\n**(i) Positive and normative economics.** **Positive** economics describes **what is**; its statements can be tested with facts, e.g. \"a rise in the price of petrol reduces the quantity bought\". **Normative** economics states **what ought to be**; it involves value judgements, e.g. \"petrol should be cheaper for students\". Questions about the **fairness** of a tax are normative. Most of microeconomics is positive.\n\n**(ii) Deductive and inductive methods.** The **deductive** method reasons from a **general** principle (assumption) to a **particular** conclusion; it is **abstract** and uses logic (e.g. \"every consumer maximises utility, so this consumer will buy where MUx ÷ Px = MUy ÷ Py\"). The **inductive** method reasons from **particular** observed facts to a **general** conclusion; it is **empirical** (based on data). Microeconomics relies mainly on deduction, under the assumption of **ceteris paribus** (all other things held constant).\n\n**(iii) Endogenous and exogenous variables.** **Endogenous** variables are explained **within** the model (e.g. the equilibrium price and quantity of yam). **Exogenous** variables are determined **outside** the model and taken as given (e.g. rainfall, government policy, tastes). In a model of the yam market, the price of yam is endogenous and rainfall is exogenous.\n\n**Conclusion:** microeconomics studies individual units, mostly with positive, deductive, partial-equilibrium reasoning, and it is the basis of price theory.",
+  "marking_points": [
+   "(a) Definitions of microeconomics and macroeconomics (2 marks)",
+   "(a) Differences (units, variables, tools; price v income theory) (2 marks)",
+   "(a) An example of a micro and a macro question (1 mark)",
+   "(b) Six roles explained (1 mark each) (6 marks)",
+   "(c) Positive v normative, with examples (2 marks)",
+   "(c) Deductive (general to particular) v inductive (particular to general) (2.5 marks)",
+   "(c) Endogenous v exogenous variables, with an example (2 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T002",
+  "topic": "1. Understanding the Foundational Concepts of Microeconomics",
+  "question": "Local Council Z has a fixed budget for the year. It can build either a new road or a health centre, but not both, and the councillors rank the health centre second.\n\n(a) Using this case, explain the concepts of scarcity, choice and opportunity cost. (4 marks)\n\n(b) With the aid of a production possibility frontier (PPF), explain the assumptions behind the PPF, what points on, inside and outside the curve show, and what makes the curve shift. (6.5 marks)\n\n(c) \"In a free market, an invisible hand guides people's actions to benefit society.\" Discuss this statement and explain five functions of the price system. (4.5 marks)\n\n(d) Distinguish between partial equilibrium analysis and general equilibrium analysis. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Scarcity, choice and opportunity cost**\n\n**Scarcity** means that resources are **limited** relative to **unlimited human wants**. Every society, rich or poor, faces scarcity; no country is immune. Council Z's budget is limited, so it cannot have both projects.\n\nBecause of scarcity, the council must make a **choice**: decide which want to satisfy and which to leave unsatisfied. It uses a **scale of preference**, a list of wants arranged in order of importance.\n\n**Opportunity cost** is the value of the **next best alternative forgone** when a choice is made. If the council builds the road, the opportunity cost is the **health centre** it gives up (its second choice), not the money spent.\n\n**(b) The production possibility frontier**\n\nA **PPF** is a curve showing the **maximum combinations** of two goods an economy can produce with its resources and technology.\n\n*Diagram:* good A on one axis, good B on the other; a curve bowed out from the origin, with point E on the curve, point U inside and point O outside.\n\n**Assumptions of the PPF:**\n\n1. only **two goods** are produced;\n2. resources are **fixed (limited)** in supply;\n3. resources are **fully and efficiently employed**;\n4. **technology is constant**.\n\n**Points:** points **on** the PPF (E) are efficient; points **inside** (U) show unemployed or wasted resources; points **outside** (O) cannot be reached now. The PPF is **concave** (bowed out) because opportunity cost rises as more of one good is produced.\n\n**Shifts:** the PPF **shifts outward** with more labour, more capital or better technology. A fall in unemployment moves the economy from inside the curve **towards** it; it does **not** shift the curve.\n\n**(c) The invisible hand and the price system**\n\nThe **price mechanism** means that in a free market **price is set by demand and supply**. **Adam Smith** (*The Wealth of Nations*, 1776) argued that people in a free market are motivated by **self-interest**, and an \"**invisible hand**\" (the price mechanism) guides their actions to benefit society. A free market economy behaves almost as if guided by some unseen power, and in a market system everyone responds to the same **set of prices**.\n\n**Functions of the price system:**\n\n1. it **allocates resources** among different uses;\n2. it **regulates choice and consumption** (rationing scarce goods among buyers);\n3. it **regulates production** (signals what to produce);\n4. it **determines the value** of goods and services;\n5. it **determines factor rewards** (rent, wages, interest and profit);\n6. it can be used to **encourage or discourage** consumption;\n7. it **facilitates exchange**.\n\nThe statement is broadly true, but the price system does **not**, on its own, guarantee economic growth, and where it fails (e.g. pollution, public goods) there is **market failure**.\n\n**(d) Partial and general equilibrium**\n\n**Partial equilibrium analysis** (associated with **Alfred Marshall**) studies **one market** in isolation, assuming conditions in other markets stay constant (**ceteris paribus**), e.g. finding the equilibrium price of garri from its own demand and supply only.\n\n**General equilibrium analysis** (**Léon Walras**) studies **all markets together**, because \"everything depends on everything else\".",
+  "marking_points": [
+   "(a) Scarcity and choice explained (1.5 marks)",
+   "(a) Opportunity cost applied (the health centre forgone) (1.5 marks)",
+   "(a) Scale of preference (1 mark)",
+   "(b) Definition of the PPF with a diagram (1 mark)",
+   "(b) Four assumptions (0.5 marks each) (2 marks)",
+   "(b) Points on, inside and outside the curve (1.5 marks)",
+   "(b) Concave shape: rising opportunity cost (1 mark)",
+   "(b) Outward shift causes; fall in unemployment moves towards the curve (1 mark)",
+   "(c) Adam Smith, self-interest and the invisible hand (1.5 marks)",
+   "(c) Five functions of the price system (0.5 marks each) (2.5 marks)",
+   "(c) Limitation: no guarantee of growth; market failure (0.5 marks)",
+   "(d) Partial equilibrium (one market, ceteris paribus, Marshall) (1.25 marks)",
+   "(d) General equilibrium (all markets, Walras) (1.25 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T003",
+  "topic": "2. Consumer Behaviour I (Cardinal Utility)",
+  "question": "(a) Explain the meaning of utility and state four assumptions of the cardinal utility theory. (6 marks)\n\n(b) State the law of diminishing marginal utility and the conditions under which it holds, with an example. (5 marks)\n\n(c) Explain how the demand curve of a consumer is derived from the marginal utility curve, and identify three weaknesses of the cardinal approach. (6.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Utility and the cardinal assumptions**\n\n**Utility** is the **want-satisfying power** of a good or service: the degree of satisfaction, happiness or benefit a person gets from consuming it. A good has utility if it **can satisfy a want**, whether or not it is useful or moral (cigarettes have utility to a smoker).\n\nUnder the **cardinal approach**, utility can be **measured** in units called **utils** (e.g. \"one plate of jollof rice gives me 10 utils\"). The approach is associated with the early marginalists (Gossen, Jevons, Walras, Menger) and **Alfred Marshall**.\n\n**Assumptions:**\n\n1. **Rationality:** the consumer knows what he or she wants and aims to maximise utility.\n2. **Cardinality:** utility is **measurable** in utils (or in money).\n3. **Constant marginal utility of money:** each extra ₦1 gives the same satisfaction, so money can act as the measuring rod of utility.\n4. **Diminishing marginal utility:** the more a consumer has of a good, the less he or she values an extra unit.\n5. **Additive utility:** total utility is the sum of the utilities from each good.\n\n**(b) The law of diminishing marginal utility**\n\n**Statement:** holding taste constant, as consumption of a commodity increases, each **additional unit yields less utility** than the one before.\n\n**Conditions for the law to hold:**\n\n1. the consumer is **rational**;\n2. the units are **identical** (homogeneous);\n3. consumption is **continuous**;\n4. there is **no significant time gap** between units;\n5. taste, income and fashion are unchanged.\n\n*Example:* the first sachet of cold water on a hot afternoon gives great satisfaction; the fifth gives little; forcing a tenth may make the consumer uncomfortable (negative marginal utility).\n\n**(c) Deriving the demand curve; weaknesses**\n\nWith marginal utility measured in money, a consumer buys an extra unit only if its **price ≤ MU**. In the one-good case the consumer buys until **MUx = Px**. Because MU falls with each extra unit (MU₁ > MU₂ > MU₃ …), the price the consumer is willing to pay for each extra unit also falls (P₁ > P₂ > P₃ …).\n\nSo the **downward-sloping MU curve** (above zero) becomes the consumer's **downward-sloping demand curve**: a lower price is needed to persuade the consumer to buy more. This explains the **law of demand**. With two goods, a fall in Px raises MUx ÷ Px above MUy ÷ Py, so the consumer buys **more X**.\n\n**Weaknesses of the cardinal approach:**\n\n1. Utility is a psychological feeling and **cannot really be measured** in numbers.\n2. The **marginal utility of money is not really constant**: an extra ₦1 means less to a rich person than to a poor one, and less as income rises.\n3. It **cannot separate the income and substitution effects** of a price change.\n\nThese weaknesses led to the ordinal (indifference curve) approach.",
+  "marking_points": [
+   "(a) Meaning of utility, with an example (1 mark)",
+   "(a) Cardinal approach: utility measured in utils; Marshall (1 mark)",
+   "(a) Four assumptions (1 mark each) (4 marks)",
+   "(b) Statement of the law (1.5 marks)",
+   "(b) Five conditions (0.5 marks each) (2.5 marks)",
+   "(b) Example (1 mark)",
+   "(c) Price ≤ MU rule; buys until MUx = Px (2 marks)",
+   "(c) Falling MU gives a downward-sloping demand curve (1.5 marks)",
+   "(c) Three weaknesses (1 mark each) (3 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T004",
+  "topic": "2. Consumer Behaviour I (Cardinal Utility)",
+  "question": "Mr A's total utility from cups of zobo drink consumed in one afternoon is shown below.\n\n| Cups | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|---|\n| Total utility (utils) | 12 | 22 | 30 | 36 | 40 | 42 | 42 | 40 |\n\n(a) Calculate the marginal utility and the average utility of each cup. (6 marks)\n\n(b) Using your results, explain the relationship between total utility and marginal utility, and identify the saturation point. (5 marks)\n\n(c) Explain the relationship between marginal utility and average utility shown in your table. (3 marks)\n\n(d) Assume that each util is worth ₦1 to Mr A and that a cup of zobo costs ₦6. How many cups will he buy? Explain your answer. (3.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Marginal and average utility**\n\n**MU = ΔTU ÷ ΔX** (the extra utility from one more cup) and **AU = TU ÷ Q**.\n\n| Cups | TU | MU = ΔTU ÷ ΔX | AU = TU ÷ Q |\n|---|---|---|---|\n| 1 | 12 | 12 | 12 |\n| 2 | 22 | 22 − 12 = 10 | 22 ÷ 2 = 11 |\n| 3 | 30 | 30 − 22 = 8 | 30 ÷ 3 = 10 |\n| 4 | 36 | 36 − 30 = 6 | 36 ÷ 4 = 9 |\n| 5 | 40 | 40 − 36 = 4 | 40 ÷ 5 = 8 |\n| 6 | 42 | 42 − 40 = 2 | 42 ÷ 6 = 7 |\n| 7 | 42 | 42 − 42 = 0 | 42 ÷ 7 = 6 |\n| 8 | 40 | 40 − 42 = −2 | 40 ÷ 8 = 5 |\n\nCheck: TU is the sum of the marginal utilities, e.g. 12 + 10 + 8 + 6 = 36 at four cups.\n\n**(b) Total utility and marginal utility**\n\nThe table illustrates the **law of diminishing marginal utility**: each extra cup adds less utility than the one before.\n\n1. **MU positive but falling (cups 1 to 6):** TU **rises at a diminishing rate** (from 12 to 42).\n2. **MU = 0 (7th cup):** TU is at its **maximum (42 utils)**. This is the **saturation (bliss) point**.\n3. **MU negative (8th cup):** TU **falls** (from 42 to 40). Consuming beyond saturation reduces total utility.\n\n**(c) Marginal utility and average utility**\n\nWhen **MU > AU**, AU rises; when **MU < AU**, AU falls; when **MU = AU**, AU is at its maximum. In the table MU equals AU at the first cup (12) and is **below** AU from the second cup onwards, so AU **falls throughout** (12, 11, 10 … 5).\n\n**(d) Cups bought at ₦6**\n\nWith MU measured in money, a consumer buying one good buys until **MUx = Px**: he buys a cup only if its marginal utility is at least equal to its price.\n\n- Cups 1 to 4 have MU of 12, 10, 8 and 6, all at least ₦6, so he buys them; at the 4th cup MU = 6 = price.\n- The 5th cup gives MU of only 4, less than its price of ₦6, so he does not buy it.\n\nMr A buys **4 cups**.",
+  "marking_points": [
+   "(a) Marginal utility column correct (3 marks)",
+   "(a) Average utility column correct (3 marks)",
+   "(b) MU positive and falling: TU rises at a diminishing rate (1.5 marks)",
+   "(b) MU = 0: TU at maximum (42); saturation point at the 7th cup (1.5 marks)",
+   "(b) MU negative: TU falls (1.5 marks)",
+   "(b) Law of diminishing marginal utility named (0.5 marks)",
+   "(c) MU/AU rule stated (2 marks)",
+   "(c) Rule applied to the table (AU falls throughout) (1 mark)",
+   "(d) One-good rule: buy until MUx = Px (1.5 marks)",
+   "(d) Answer: 4 cups, with reasoning (2 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T005",
+  "topic": "2. Consumer Behaviour I (Cardinal Utility)",
+  "question": "(a) State the condition for consumer equilibrium under the cardinal approach when a consumer buys two goods, and explain how the consumer adjusts when the condition is not met. (4 marks)\n\n(b) Ms B has ₦18 to spend on goods X and Y. Good X costs ₦3 a unit and good Y costs ₦2 a unit. Her marginal utilities are:\n\n| Unit | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|---|\n| MUx (utils) | 36 | 27 | 21 | 15 | 9 | 3 |\n| MUy (utils) | 20 | 16 | 10 | 6 | 4 | 2 |\n\nDetermine the combination of X and Y that maximises her utility, show that it uses exactly her income, and calculate the total utility she obtains. (7.5 marks)\n\n(c) Another consumer's utility function is U = 3XY. Good X costs ₦6, good Y costs ₦3 and income is ₦120. Using partial derivatives, find the equilibrium quantities of X and Y and the total utility. (6 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) The equilibrium condition**\n\nAssumptions: the consumer buys only **two goods**, X and Y; their prices **Px and Py are given**; the consumer **spends all income** on them: **M = Px·X + Py·Y**.\n\nThe consumer is in equilibrium (the **equi-marginal principle**) when the **marginal utility per naira** is the same for both goods:\n\n> **MUx ÷ Px = MUy ÷ Py**, with Px·X + Py·Y = M\n\n**Adjustment:** if **MUx ÷ Px > MUy ÷ Py**, the last naira spent on X gives more utility, so the consumer buys **more X and less Y**. MUx falls and MUy rises (by the law of diminishing marginal utility) until equality is restored. If MUx ÷ Px < MUy ÷ Py, the consumer buys **more Y and less X**. Equilibrium does not mean equal quantities or equal spending on each good; it means **equal MU per naira**.\n\n**(b) Ms B's equilibrium**\n\n| Unit | MUx | MUx ÷ Px | MUy | MUy ÷ Py |\n|---|---|---|---|---|\n| 1 | 36 | 36 ÷ 3 = 12 | 20 | 20 ÷ 2 = 10 |\n| 2 | 27 | 27 ÷ 3 = 9 | 16 | 16 ÷ 2 = 8 |\n| 3 | 21 | 21 ÷ 3 = 7 | 10 | 10 ÷ 2 = 5 |\n| 4 | 15 | 15 ÷ 3 = 5 | 6 | 6 ÷ 2 = 3 |\n| 5 | 9 | 9 ÷ 3 = 3 | 4 | 4 ÷ 2 = 2 |\n| 6 | 3 | 3 ÷ 3 = 1 | 2 | 2 ÷ 2 = 1 |\n\nShe spends each naira where the MU per naira is highest: X1 (12), Y1 (10), X2 (9), Y2 (8), X3 (7), then X4 and Y3 (both 5).\n\nEquilibrium: **X = 4, Y = 3**, where MUx ÷ Px = 15 ÷ 3 = 5 and MUy ÷ Py = 10 ÷ 2 = 5.\n\nBudget check: 3 × 4 + 2 × 3 = 18, so she spends exactly ₦18.\n\nTotal utility = (36 + 27 + 21 + 15) + (20 + 16 + 10) = 99 + 46 = **145 utils**. No other affordable combination gives more.\n\n**(c) U = 3XY**\n\n1. Marginal utilities are the partial derivatives: **MUx = ∂U/∂X = 3Y** and **MUy = ∂U/∂Y = 3X**. (A partial derivative changes one variable while holding the other constant.)\n2. Equilibrium: MUx ÷ Px = MUy ÷ Py → 3Y ÷ 6 = 3X ÷ 3 → **Y = 2X**.\n3. Budget: 6X + 3Y = 120 → 6X + 3(2X) = 120 → 12X = 120 → X = 120 ÷ 12 = **10**, and Y = 2 × 10 = **20**.\n4. Check: 6 × 10 + 3 × 20 = 120.\n5. Total utility U = 3 × 10 × 20 = **600 utils**.",
+  "marking_points": [
+   "(a) Condition MUx ÷ Px = MUy ÷ Py with the budget constraint (2 marks)",
+   "(a) Adjustment when MU per naira is unequal (2 marks)",
+   "(b) MU per naira columns (2 marks)",
+   "(b) Equilibrium X = 4, Y = 3 (2.5 marks)",
+   "(b) Budget check (₦18) (1 mark)",
+   "(b) Total utility 145 utils (2 marks)",
+   "(c) MUx = 3Y and MUy = 3X as partial derivatives (2 marks)",
+   "(c) Y = 2X from the equilibrium condition (1.5 marks)",
+   "(c) X = 10 and Y = 20 (1.5 marks)",
+   "(c) Total utility 600 utils (1 mark)"
+  ]
+ },
+ {
+  "id": "ECO201-T006",
+  "topic": "3. Consumer Behaviour II (Ordinal Utility)",
+  "question": "(a) Explain four assumptions about consumer preferences on which the ordinal approach rests. (6 marks)\n\n(b) Explain the meaning of an indifference curve and an indifference map, and discuss five properties of indifference curves, showing why two indifference curves cannot cross. (7.5 marks)\n\n(c) Distinguish between the indifference curves of perfect substitutes and those of perfect complements, with an example of each. (4 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Assumptions about preferences**\n\nThe **ordinal approach** (associated with **J. R. Hicks and R. G. D. Allen**) holds that utility **cannot be measured**, but a consumer can **rank** bundles (market baskets) in order of preference. Its assumptions are:\n\n1. **Completeness:** the consumer can compare and rank **all** baskets. For any baskets A and B, he prefers A to B, prefers B to A, or is indifferent between them. (Preferences ignore cost.)\n2. **Transitivity:** if A is preferred to B and B to C, then A is preferred to C. This is needed for **consistency**.\n3. **More is better (non-satiety or monotonicity):** goods are desirable, so the consumer always prefers more of any good to less.\n4. **Diminishing marginal rate of substitution:** the more of X a consumer has, the less Y he will give up for an extra unit of X.\n5. **Rationality:** the consumer aims to maximise satisfaction.\n\n**(b) Indifference curves and their properties**\n\nAn **indifference curve (IC)** shows all combinations of two goods that give the consumer the **same level of satisfaction**; the consumer is indifferent between points on it. An **indifference map** is a set of ICs; a **higher IC** (further from the origin) gives **higher satisfaction**.\n\nThe slope of an IC is measured by the **marginal rate of substitution**, MRSxy = −ΔY ÷ ΔX = MUx ÷ MUy.\n\n**Properties:**\n\n1. **They slope downward** from left to right: to stay equally happy, more X requires less Y.\n2. **They are convex to the origin**, because of diminishing MRS: each extra unit of X is worth less Y.\n3. **Two ICs never intersect.** Suppose IC₁ and IC₂ cross at point C, with point A on IC₁ and point B on IC₂, B containing more of both goods than A. The consumer is indifferent between A and C (same IC₁) and between C and B (same IC₂), so by **transitivity** he must be indifferent between A and B. But B has more of both goods, so by **non-satiety** B is preferred to A. The contradiction shows ICs cannot cross.\n4. **Higher ICs represent higher satisfaction.**\n5. **They normally do not touch the axes**, because consumers prefer **balanced bundles** of both goods.\n\n**(c) Perfect substitutes and perfect complements**\n\n- **Perfect substitutes** (e.g. two brands of bottled water the consumer sees as identical): ICs are **straight lines** with a **constant MRS**; the consumer will always swap one for the other at the same rate.\n- **Perfect complements** (e.g. left and right shoes): ICs are **L-shaped**; an extra left shoe without a right shoe adds nothing to satisfaction, so there is no substitution between the goods.",
+  "marking_points": [
+   "(a) Four assumptions explained (1.5 marks each) (6 marks)",
+   "(b) Meaning of an indifference curve and an indifference map (1.5 marks)",
+   "(b) Five properties (1 mark each) (5 marks)",
+   "(b) Why ICs cannot cross (transitivity and non-satiety) (1 mark)",
+   "(c) Perfect substitutes: straight-line ICs, constant MRS, example (2 marks)",
+   "(c) Perfect complements: L-shaped ICs, example (2 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T007",
+  "topic": "3. Consumer Behaviour II (Ordinal Utility)",
+  "question": "Mr C has an income of ₦2,400 to spend on good X, priced at ₦60, and good Y, priced at ₦80.\n\n(a) Write the equation of his budget line and calculate its intercepts and slope. (4 marks)\n\n(b) Explain, with the new intercepts where they change, what happens to his budget line if:\n\n(i) his income rises to ₦3,000, with prices unchanged;\n\n(ii) the price of X falls to ₦40, with income and the price of Y unchanged;\n\n(iii) his income and both prices double. (6 marks)\n\n(c) Ms D can just afford either 20 oranges and 10 mangoes or 8 oranges and 16 mangoes. Oranges cost ₦30 each. Calculate the price of a mango and Ms D's income. (5 marks)\n\n(d) With his original income and prices, can Mr C buy 12 units of X and 20 units of Y? Explain where this bundle lies relative to his budget line. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Mr C's budget line**\n\nThe **budget line** shows all combinations of two goods a consumer **can just afford** with given income and prices: **Px·X + Py·Y = M**, so **60X + 80Y = 2,400**.\n\n- Maximum X (all income on X) = M ÷ Px = 2,400 ÷ 60 = **40 units**.\n- Maximum Y (all income on Y) = M ÷ Py = 2,400 ÷ 80 = **30 units**.\n- Slope = −Px ÷ Py = −60 ÷ 80 = **−0.75**: one more unit of X costs 0.75 of a unit of Y.\n\n**(b) Changes in the budget line**\n\n**(i)** A rise in income with prices constant causes a **parallel outward shift**. New intercepts: X = 3,000 ÷ 60 = **50**; Y = 3,000 ÷ 80 = **37.5**. The slope stays −0.75.\n\n**(ii)** A fall in Px with M and Py constant makes the line **rotate outward** on the X-axis. New X-intercept = 2,400 ÷ 40 = **60**; the Y-intercept stays at **30**. The line becomes **flatter**: slope = −40 ÷ 80 = −0.5.\n\n**(iii)** When income and both prices change in the **same proportion**, the intercepts (M ÷ Px and M ÷ Py) and the slope (−Px ÷ Py) are unchanged, so there is **no change** in the budget line.\n\n**(c) Ms D's price of mangoes and income**\n\nBoth bundles cost the same (her whole income), so with Pm as the price of a mango:\n\n20 × 30 + 10Pm = 8 × 30 + 16Pm\n\nCollecting terms: 6Pm = 600 − 240 = 360, so Pm = 360 ÷ 6 = **₦60**.\n\nIncome = 20 × 30 + 10 × 60 = **₦1,200**. Check with the other bundle: 8 × 30 + 16 × 60 = 1,200.\n\n**(d) The bundle (12 X, 20 Y)**\n\nCost = 60 × 12 + 80 × 20 = **₦2,320**, which is less than his income of ₦2,400. The bundle lies **inside** the budget line: it is affordable but leaves 2,400 − 2,320 = **₦80** unspent. (Points on the line spend all income; points outside are unattainable.)",
+  "marking_points": [
+   "(a) Budget equation 60X + 80Y = 2,400 (1 mark)",
+   "(a) Intercepts 40 and 30 (2 marks)",
+   "(a) Slope −0.75 and its meaning (1 mark)",
+   "(b) Parallel outward shift; intercepts 50 and 37.5 (2 marks)",
+   "(b) Outward rotation on the X-axis; X-intercept 60, Y-intercept 30, flatter (2 marks)",
+   "(b) No change when income and prices double (2 marks)",
+   "(c) Equation setting the two bundles equal (2 marks)",
+   "(c) Price of a mango ₦60 (1.5 marks)",
+   "(c) Income ₦1,200 with check (1.5 marks)",
+   "(d) Cost ₦2,320 calculated (1.5 marks)",
+   "(d) Inside the budget line; ₦80 unspent (1 mark)"
+  ]
+ },
+ {
+  "id": "ECO201-T008",
+  "topic": "3. Consumer Behaviour II (Ordinal Utility)",
+  "question": "(a) With the aid of a diagram, explain the equilibrium of a consumer using indifference curves and the budget line, stating the first-order and second-order conditions. (6 marks)\n\n(b) Mr E's utility function is U = XY. His income is ₦3,600, the price of X is ₦90 and the price of Y is ₦45. Determine his equilibrium bundle. (6 marks)\n\n(c) Suppose Mr E were buying 10 units of X and 60 units of Y. Show that this bundle is on his budget line and explain, using the MRS, why he is not in equilibrium and how he should adjust. (3 marks)\n\n(d) Distinguish between the income-consumption curve and the price-consumption curve, and explain the Engel curve. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Consumer equilibrium**\n\n*Diagram:* X on the horizontal axis, Y on the vertical axis; a straight budget line and three convex indifference curves IC₁, IC₂, IC₃. The budget line just touches IC₂ at point E (X*, Y*); IC₃ lies wholly outside the line; IC₁ cuts it.\n\nThe consumer maximises satisfaction where the budget line is **tangent** to the **highest attainable IC** (point E).\n\n- **First-order (necessary) condition:** the slope of the IC equals the slope of the budget line: **MRSxy = MUx ÷ MUy = Px ÷ Py**. This is the same as **MUx ÷ Px = MUy ÷ Py**.\n- **Second-order (sufficient) condition:** the IC must be **convex** to the origin at that point.\n\nThe optimum bundle must be **on the budget line** and give the **most preferred** combination. Higher ICs (IC₃) are unattainable; lower ICs (IC₁) are attainable but give less satisfaction. If MRS > Px ÷ Py, the consumer values X more than its market price and buys more X.\n\n**(b) Mr E's equilibrium**\n\n1. MUx = ∂U/∂X = Y and MUy = ∂U/∂Y = X, so **MRSxy = Y ÷ X**.\n2. Equilibrium: Y ÷ X = Px ÷ Py = 90 ÷ 45 = 2, so **Y = 2X**.\n3. Budget: 90X + 45Y = 3,600 → 90X + 45(2X) = 3,600 → 180X = 3,600 → X = 3,600 ÷ 180 = **20**.\n4. Y = 2 × 20 = **40**.\n5. Check: 90 × 20 + 45 × 40 = 3,600. Utility = 20 × 40 = **800**.\n\n**(c) The bundle (10 X, 60 Y)**\n\nCost = 90 × 10 + 45 × 60 = 3,600, so the bundle is **on** the budget line.\n\nAt this bundle MRSxy = Y ÷ X = 60 ÷ 10 = **6**, while Px ÷ Py = **2**. Since **MRS > Px ÷ Py**, Mr E values an extra unit of X at 6 units of Y, but the market charges only 2 units of Y for it. He should buy **more X and less Y**, moving along the budget line until MRS = 2 at (20, 40). His utility rises from 10 × 60 = 600 to 800.\n\n**(d) ICC, PCC and Engel curve**\n\n- The **income-consumption curve (ICC)** joins equilibrium points as **income changes** with prices fixed. From it we get the **Engel curve**, which plots income against the quantity bought: it slopes **upward for a normal good** and **downward for an inferior good**. The ICC reflects **shifts** of the demand curve.\n- The **price-consumption curve (PCC)** joins equilibrium points as the **price of X changes** with income and Py fixed. It traces a **movement along** the demand curve.",
+  "marking_points": [
+   "(a) Tangency with the highest attainable IC, with a diagram (2 marks)",
+   "(a) First-order condition MRS = Px ÷ Py (= MUx ÷ Px = MUy ÷ Py) (2 marks)",
+   "(a) Second-order condition: convexity (1 mark)",
+   "(a) Why other points are not optimal (1 mark)",
+   "(b) MRS = Y ÷ X (1.5 marks)",
+   "(b) Y = 2X (1.5 marks)",
+   "(b) X = 20 and Y = 40 (2 marks)",
+   "(b) Budget check (1 mark)",
+   "(c) On the line; MRS 6 against price ratio 2 (1.5 marks)",
+   "(c) Buy more X and less Y; utility rises from 600 to 800 (1.5 marks)",
+   "(d) ICC and Engel curve (normal v inferior) (1.5 marks)",
+   "(d) PCC: movement along the demand curve (1 mark)"
+  ]
+ },
+ {
+  "id": "ECO201-T009",
+  "topic": "4. Consumer Surplus Analysis",
+  "question": "(a) Explain the price effect of a fall in the price of a good, and distinguish between its substitution effect and its income effect. (4 marks)\n\n(b) With the aid of a diagram, show how the Hicksian method separates the price effect of a fall in the price of good X into the substitution effect and the income effect. (6 marks)\n\n(c) Using the substitution and income effects, distinguish between a normal good, an inferior good and a Giffen good, and state the slope of the demand curve in each case. (6 marks)\n\n(d) Distinguish between a Giffen good and a Veblen good. (1.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) The price effect and its two parts**\n\nWhen the price of X falls (income and Py constant), the budget line **rotates outward** and the consumer moves to a new equilibrium. The total change in the quantity of X is the **price effect** (total effect). A price fall has two consequences: X is now **relatively cheaper**, and the consumer's **real income (purchasing power) has risen**.\n\n- **Substitution effect (SE):** the change in quantity demanded caused **only by the change in relative prices**, holding **real income constant**. It is measured **along the original indifference curve**. It is **always negative** (opposite to the price change): when X becomes relatively cheaper, the consumer buys more X and less of the other good.\n- **Income effect (IE):** the change in quantity demanded caused **only by the change in real income**, holding **relative prices constant**. It is shown as a move from the original IC to the new IC, and it can go either way.\n\n**Price effect = substitution effect + income effect.**\n\n**(b) The Hicksian method**\n\n*Diagram:* Y on the vertical axis, X on the horizontal axis.\n\n1. Draw the original budget line **ab** and the equilibrium **E₀** on **IC₁** (quantity q₀).\n2. Let Px fall: the budget line **rotates outward** to **aj**. The new equilibrium is **E₂** on the higher **IC₂** (quantity q₂).\n3. Take away just enough income to put the consumer back on the **original IC₁**: draw a line **parallel to aj** (new relative prices) and **tangent to IC₁** at **E₁** (quantity q₁). This is the compensated budget line **a₁j₁**.\n4. **Substitution effect = q₀ to q₁** (along IC₁). **Income effect = q₁ to q₂** (from IC₁ to IC₂).\n\nHicks holds **utility constant**. (Slutsky instead draws the compensated line through the original bundle E₀, holding purchasing power constant.)\n\n**(c) Normal, inferior and Giffen goods**\n\n| Type | Income effect of a price fall | Size | Overall effect of a price fall | Demand curve |\n|---|---|---|---|---|\n| Normal good | Positive (more bought): IE **reinforces** SE | – | Quantity rises | Downward sloping |\n| Inferior (non-Giffen) good | Negative (less bought) | IE **smaller** than SE | Quantity still rises | Downward sloping |\n| Giffen good | Negative | IE **larger** than SE | Quantity falls | **Upward sloping** |\n\n- **Normal good:** demand rises when income rises. On the diagram q₂ lies **beyond q₁**.\n- **Inferior good:** demand **falls when income rises**; q₂ lies **between q₀ and q₁**.\n- **Giffen good:** a **strongly inferior** good on which the poor spend a **large share** of income, so the negative income effect outweighs the substitution effect; q₂ lies **to the left of q₀**. It is named after **Sir Robert Giffen**. Every Giffen good is inferior, but not every inferior good is Giffen.\n\n**(d) Giffen and Veblen goods**\n\nBoth can have an upward-sloping demand curve, but for different reasons. A **Giffen good** is a cheap, strongly inferior staple; the upward slope comes from a large **negative income effect**. A **Veblen good** (article of ostentation) is an expensive status good, such as a designer bag, bought partly **because** it is expensive.",
+  "marking_points": [
+   "(a) Price effect and its two consequences (1 mark)",
+   "(a) Substitution effect: relative prices, real income constant, always negative (1.5 marks)",
+   "(a) Income effect: real income, relative prices constant; price effect = SE + IE (1.5 marks)",
+   "(b) Original equilibrium E₀ on IC₁ (1 mark)",
+   "(b) New budget line and E₂ on IC₂ (1 mark)",
+   "(b) Compensated line parallel to the new line, tangent to IC₁ at E₁ (2 marks)",
+   "(b) SE = q₀ to q₁; IE = q₁ to q₂ (2 marks)",
+   "(c) Normal good: IE reinforces SE; downward demand (2 marks)",
+   "(c) Inferior good: IE negative but smaller than SE; downward demand (2 marks)",
+   "(c) Giffen good: IE negative and larger than SE; upward demand (2 marks)",
+   "(d) Giffen v Veblen distinguished (1.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T010",
+  "topic": "4. Consumer Surplus Analysis",
+  "question": "A consumer's utility function is U = XY, so she spends half of her income on each good: X = M ÷ (2Px) and Y = M ÷ (2Py). Her income is ₦240 and the price of Y is ₦2. The price of X falls from ₦6 to ₦3.\n\n(a) Calculate her original bundle, her new purchase of X and the price effect. (4 marks)\n\n(b) Using the Slutsky method, separate the price effect into the substitution effect and the income effect. (6 marks)\n\n(c) Using the Hicks method, separate the price effect into the substitution effect and the income effect. (5 marks)\n\n(d) State, with a reason, whether X is a normal or an inferior good, and explain why the Hicksian substitution effect is smaller than the Slutsky substitution effect. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Original and new bundles**\n\n- Original X = 240 ÷ (2 × 6) = **20**; original Y = 240 ÷ (2 × 2) = **60**.\n- New X (Px = ₦3) = 240 ÷ (2 × 3) = **40**.\n- Price effect = 40 − 20 = **+20** units of X.\n\n**(b) Slutsky method**\n\nSlutsky holds **purchasing power constant**: the compensated budget line passes **through the original bundle**, so the consumer can just afford it at the new prices. The income taken away is ΔPx × original X.\n\n1. Compensated income M′ = 240 + (3 − 6) × 20 = **₦180**.\n2. Compensated X = 180 ÷ (2 × 3) = **30**.\n3. **Substitution effect** = 30 − 20 = **10**.\n4. **Income effect** = 40 − 30 = **10**.\n\nCheck: 10 + 10 = 20, the price effect.\n\n**(c) Hicks method**\n\nHicks holds **utility constant**: the compensated line is tangent to the **original IC**.\n\n1. Original utility U = 20 × 60 = **1,200**.\n2. At the new prices the equilibrium condition MRS = Y ÷ X = Px ÷ Py = 3 ÷ 2 gives **Y = 1.5X**.\n3. Stay on U = 1,200: X × 1.5X = 1,200, so X² = 1,200 ÷ 1.5 = 800 and X = √800 ≈ **28.28** (Y = 1.5 × 28.28 = 42.42).\n4. **Substitution effect** = 28.28 − 20 = **8.28**.\n5. **Income effect** = 40 − 28.28 = **11.72**.\n\nBoth methods give the **same price effect (20)**; they split it differently.\n\n**(d) Type of good; comparison**\n\nX is a **normal good**: the income effect is **positive** (+10 under Slutsky, +11.72 under Hicks), so it **reinforces** the substitution effect.\n\nThe Hicksian substitution effect is smaller because the Slutsky compensated line lets the consumer reach a **higher IC** than the original one: at M′ = ₦180 she buys X = 30 and Y = 180 ÷ (2 × 2) = 45, with utility 30 × 45 = 1,350, more than 1,200.",
+  "marking_points": [
+   "(a) Original bundle X = 20, Y = 60 (2 marks)",
+   "(a) New X = 40 (1 mark)",
+   "(a) Price effect +20 (1 mark)",
+   "(b) Compensated income ₦180 (2 marks)",
+   "(b) Compensated X = 30 (2 marks)",
+   "(b) SE = 10 and IE = 10 (2 marks)",
+   "(c) Original utility 1,200 (1 mark)",
+   "(c) Y = 1.5X at the new prices (1 mark)",
+   "(c) X ≈ 28.28 on the original IC (1.5 marks)",
+   "(c) SE ≈ 8.28 and IE ≈ 11.72 (1.5 marks)",
+   "(d) Normal good: positive income effect (1.5 marks)",
+   "(d) Slutsky line reaches a higher IC (1,350 > 1,200) (1 mark)"
+  ]
+ },
+ {
+  "id": "ECO201-T011",
+  "topic": "4. Consumer Surplus Analysis",
+  "question": "(a) Explain the meaning of consumer surplus and producer surplus, showing each on a demand and supply diagram, and explain why total surplus is used to measure economic welfare. (4 marks)\n\n(b) Five buyers are willing to pay the following maximum amounts for a ticket to a concert: Buyer 1 ₦900, Buyer 2 ₦750, Buyer 3 ₦600, Buyer 4 ₦450 and Buyer 5 ₦300. The ticket price is ₦500. Determine who buys a ticket and calculate the total consumer surplus. (3.5 marks)\n\n(c) In the market for a good, demand is P = 50 − 2Q and supply is P = 10 + 2Q (P in naira). Calculate the equilibrium price and quantity, consumer surplus, producer surplus and total surplus. (6 marks)\n\n(d) The price in the market in (c) falls to ₦26 and buyers move along the demand curve. Calculate the increase in consumer surplus, showing the gain to existing buyers and the gain from new buyers. (4 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Consumer surplus, producer surplus and welfare**\n\n- **Willingness to pay** is the **maximum** amount a buyer will pay for a good. **Consumer surplus (CS)** is the difference between **what consumers are willing to pay** and **what they actually pay**. On a diagram it is the area **below the demand curve and above the price**.\n- **Producer surplus (PS)** is the difference between the **price received** and the **seller's cost** (the lowest price at which he would sell). On a diagram it is the area **above the supply curve and below the price**.\n\n*Diagram:* demand and supply crossing at equilibrium E (Pe, Qe); CS is the triangle between the demand curve and the price line; PS is the triangle between the price line and the supply curve.\n\n**Total (economic) surplus = CS + PS.** It is the main measure of **economic welfare** in a market, so government uses changes in CS and PS to judge policies such as price controls.\n\n**(b) Concert tickets**\n\nOnly buyers whose willingness to pay is at least ₦500 buy: **Buyers 1, 2 and 3**. Buyers 4 (₦450) and 5 (₦300) do not buy.\n\nCS = (900 − 500) + (750 − 500) + (600 − 500) = 400 + 250 + 100 = **₦750**.\n\n**(c) Market surplus**\n\n1. Equilibrium: 50 − 2Q = 10 + 2Q, so 4Q = 40 and Q = 40 ÷ 4 = **10**; P = 50 − 2 × 10 = **₦30** (check: 10 + 2 × 10 = 30).\n2. CS = ½ × 10 × (50 − 30) = **₦100** (50 is the demand curve's price intercept).\n3. PS = ½ × 10 × (30 − 10) = **₦100** (10 is the supply curve's price intercept).\n4. Total surplus = 100 + 100 = **₦200**.\n\n**(d) Price falls to ₦26**\n\nNew quantity: 26 = 50 − 2Q, so Q = (50 − 26) ÷ 2 = **12**.\n\n- Gain to existing buyers (rectangle) = 10 × (30 − 26) = **₦40**.\n- Gain from new buyers (triangle) = ½ × (12 − 10) × (30 − 26) = **₦4**.\n- Increase in CS = 40 + 4 = **₦44**.\n\nCheck: new CS = ½ × 12 × (50 − 26) = ₦144, and 144 − 100 = 44. When price falls, CS rises because existing buyers pay less and new buyers enter.",
+  "marking_points": [
+   "(a) Consumer surplus defined and shown (1.5 marks)",
+   "(a) Producer surplus defined and shown (1.5 marks)",
+   "(a) Total surplus as the measure of welfare (1 mark)",
+   "(b) Buyers 1, 2 and 3 buy (1.5 marks)",
+   "(b) CS = ₦750 (2 marks)",
+   "(c) Equilibrium Q = 10, P = ₦30 (2 marks)",
+   "(c) CS = ₦100 (1.5 marks)",
+   "(c) PS = ₦100 (1.5 marks)",
+   "(c) Total surplus ₦200 (1 mark)",
+   "(d) New quantity 12 (1 mark)",
+   "(d) Gain to existing buyers ₦40 (1 mark)",
+   "(d) Gain from new buyers ₦4 (1 mark)",
+   "(d) Increase ₦44, checked against new CS ₦144 (1 mark)"
+  ]
+ },
+ {
+  "id": "ECO201-T012",
+  "topic": "5. Demand Theory",
+  "question": "(a) Distinguish between a change in quantity demanded and a change in demand, illustrating each with a diagram. (5 marks)\n\n(b) Explain five determinants of demand, other than the price of the good itself, showing the direction in which each shifts the demand curve. (7.5 marks)\n\n(c) With an example of each, explain the following types of demand: joint, competitive, derived and composite. (5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Change in quantity demanded v change in demand**\n\n**Demand** is the relationship between the price of a good and the quantity a person is **willing and able** to buy at each price in a given period.\n\n| Change in **quantity demanded** | Change in **demand** |\n|---|---|\n| Caused by a change in the good's **own price only** | Caused by a change in **any other determinant** (income, tastes, related prices…) |\n| **Movement along** the same demand curve (point A to B to C) | **Shift** of the whole curve |\n| Extension (price falls) or contraction (price rises) | Increase (shift **right**) or decrease (shift **left**) |\n\n*Diagrams:* (1) one downward-sloping curve D with points A and B; a fall in price from P₁ to P₂ moves the buyer from A to B (extension). (2) Two curves D₀ and D₁; at the same price P, quantity rises from Q₀ to Q₁ as the curve shifts right.\n\nA **rightward shift** means **more is demanded at the same price**. A fall in the price of the good does not \"increase demand\"; it increases **quantity demanded**.\n\n**(b) Determinants of demand**\n\n1. **Income of the consumer:** a rise in income **shifts demand right** for a **normal** good and **left** for an **inferior** good.\n2. **Prices of related goods:** a rise in the price of a **substitute** raises demand (e.g. two brands of toothpaste): shift right. A rise in the price of a **complement** lowers demand (e.g. cars and petrol): shift left.\n3. **Tastes, preferences and fashion**, including the effect of **advertising** and consumer awareness: a favourable change shifts demand right; an unfavourable change shifts it left.\n4. **Population** size and structure: a larger population raises demand (shift right).\n5. **Expectations** of future prices or incomes: expecting a price rise, buyers demand more now (shift right).\n6. **Credit availability, wealth** and government policy: easier credit or a subsidy to buyers raises demand; a tax lowers it.\n\n**(c) Types of demand**\n\n| Type | Meaning | Example |\n|---|---|---|\n| **Joint (complementary)** | Goods used **together** | Kerosene and stove; car and petrol |\n| **Competitive** | Goods that are **substitutes**: more demand for one reduces demand for the other | Butter and margarine |\n| **Derived** | Demanded **not for itself** but for what it helps to produce | Labour; flour bought by bakers; cement |\n| **Composite** | One good with **several uses** | Crude oil (petrol, diesel, gas); milk (cheese, butter, cream) |",
+  "marking_points": [
+   "(a) Change in quantity demanded: own price, movement along the curve (1.5 marks)",
+   "(a) Change in demand: other determinants, shift of the curve (1.5 marks)",
+   "(a) Diagrams (1 mark)",
+   "(a) Extension/contraction v increase/decrease (1 mark)",
+   "(b) Five determinants with the direction of the shift (1.5 marks each) (7.5 marks)",
+   "(c) Four types of demand explained with examples (1.25 marks each) (5 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T013",
+  "topic": "5. Demand Theory",
+  "question": "(a) Three buyers make up the market for a good. Their demand functions are: Buyer A, Q = 40 − 4P; Buyer B, Q = 25 − 2.5P; Buyer C, Q = 15 − 1.5P.\n\n(i) Calculate the quantity each buyer demands, and the market quantity demanded, at a price of ₦5.\n\n(ii) Derive the market demand function and state the range of prices for which it holds.\n\n(iii) Construct the market demand schedule for prices of ₦2, ₦4, ₦6 and ₦8. (7.5 marks)\n\n(b) Explain five reasons why the demand curve slopes downward from left to right. (5 marks)\n\n(c) Discuss five situations in which the demand curve may slope upward. (5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Individual and market demand**\n\n**(i) Quantities at ₦5**\n\n- Buyer A: Q = 40 − 4 × 5 = **20**\n- Buyer B: Q = 25 − 2.5 × 5 = **12.5**\n- Buyer C: Q = 15 − 1.5 × 5 = **7.5**\n- Market quantity demanded = 20 + 12.5 + 7.5 = **40 units**.\n\n**(ii) Market demand function**\n\nMarket demand is the **horizontal summation** of individual demand curves: add the quantities at each price (do not add prices).\n\nQ = (40 + 25 + 15) − (4 + 2.5 + 1.5)P, so **Q = 80 − 8P**.\n\nEach buyer's demand reaches zero at P = ₦10 (40 ÷ 4 = 10, 25 ÷ 2.5 = 10, 15 ÷ 1.5 = 10), so the function holds for prices from ₦0 up to ₦10, where every buyer buys a positive amount (or zero at ₦10).\n\n**(iii) Market demand schedule**\n\n| Price (₦) | 2 | 4 | 6 | 8 |\n|---|---|---|---|---|\n| Market Qd | 80 − 8 × 2 = 64 | 80 − 8 × 4 = 48 | 80 − 8 × 6 = 32 | 80 − 8 × 8 = 16 |\n\nAs price rises by ₦2, quantity demanded falls by 16: the **law of demand**.\n\n**(b) Why demand slopes downward**\n\nThe **law of demand** states that, other things being equal, the higher the price, the lower the quantity demanded. The reasons are:\n\n1. **Diminishing marginal utility:** each extra unit gives less satisfaction, so consumers pay less for extra units.\n2. **Substitution effect:** a cheaper good replaces relatively dearer substitutes.\n3. **Income effect:** a lower price raises real income, so more is bought (for normal goods).\n4. **New buyers** enter the market at lower prices.\n5. **Several uses:** at a lower price the good is put to more uses.\n\n**(c) Upward-sloping (abnormal) demand**\n\nAn **abnormal (exceptional) demand curve** slopes upward: the law of demand does not hold. Cases:\n\n1. **Giffen goods:** strongly inferior goods on which the poor spend a large share of income; when the price rises, they cannot afford better food and buy more of the Giffen good.\n2. **Articles of ostentation and snob appeal (Veblen goods):** status goods bought partly because they are expensive.\n3. **Fear (expectation) of a future price rise:** people buy more now even though the price has risen.\n4. **Bandwagon effect:** buying because others are buying.\n5. **Necessities:** bought in similar or larger amounts despite price rises.\n6. **Ignorance:** buyers who judge quality by price buy more of a dearer good.",
+  "marking_points": [
+   "(a) Individual quantities 20, 12.5 and 7.5 at ₦5 (1.5 marks)",
+   "(a) Market quantity 40 (1 mark)",
+   "(a) Market function Q = 80 − 8P by horizontal summation, with range (2.5 marks)",
+   "(a) Market schedule (64, 48, 32, 16) (2.5 marks)",
+   "(b) Five reasons (1 mark each) (5 marks)",
+   "(c) Five exceptions explained (1 mark each) (5 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T014",
+  "topic": "6. Supply Theory",
+  "question": "(a) State the law of supply and explain three reasons why the supply curve slopes upward. (5 marks)\n\n(b) Explain six determinants of supply, other than the price of the good itself, showing the direction in which each shifts the supply curve. (6 marks)\n\n(c) Distinguish between joint supply, competitive supply and composite supply, with an example of each. (4.5 marks)\n\n(d) Explain why the supply curve of labour may bend backward at high wages. (2 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) The law of supply**\n\n**Supply** is the quantities of a good that sellers are **willing and able to offer for sale** at different prices in a given period.\n\n**Law of supply:** other things being equal, the **higher the price, the greater the quantity supplied**, and vice versa. Price and quantity supplied are **directly (positively)** related, so the supply curve **slopes upward** from left to right.\n\n**Reasons:**\n\n1. A higher price makes production **more profitable**, so firms produce more.\n2. **Rising marginal cost:** extra output costs more to produce, so firms need a higher price to supply it.\n3. **New firms** enter the market at higher prices.\n4. Sellers release **stocks** they were holding back.\n\n**(b) Determinants of supply**\n\n1. **Cost of production** (wages, raw materials, fuel, electricity): higher costs reduce supply (shift **left**). For example, a rise in the price of diesel shifts the supply of bread left.\n2. **Technology:** better technology lowers cost and raises supply (shift **right**).\n3. **Prices of other goods** the firm could produce (competitive supply) or produces jointly (joint supply): a rise in the price of an alternative product draws resources away and shifts supply left, while a rise in the price of a jointly supplied main product raises the supply of the by-product (shift right).\n4. **Number of firms** in the industry: more firms shift supply right.\n5. **Government policy:** taxes reduce supply (left); subsidies increase supply (right).\n6. **Weather and natural factors** (very important for farm output): good weather shifts supply right; drought shifts it left.\n7. **Expectations** of future prices, the goals of the firm, insecurity and transport problems.\n\nA shift of the supply curve is a **change in supply**, not a change in quantity supplied.\n\n**(c) Types of supply**\n\n- **Joint supply:** producing one good automatically produces another (beef and hides; petrol and kerosene from crude oil). If the price of the main good rises, the supply of the by-product also rises.\n- **Competitive supply:** goods that compete for the **same resources** (a farmer can grow maize or cassava on the same land); more of one means less of the other.\n- **Composite supply:** a want satisfied by several sources (power from the national grid, generators and solar panels).\n\n**(d) Backward-bending supply of labour**\n\nUp to a point, a higher wage makes workers offer more hours. Above a certain wage, however, a worker may choose **more leisure** and supply **fewer hours**, because he can earn enough income in less time. The supply curve then **bends backward** (a regressive supply curve, with negative elasticity at the top).",
+  "marking_points": [
+   "(a) Statement of the law of supply (2 marks)",
+   "(a) Three reasons for the upward slope (1 mark each) (3 marks)",
+   "(b) Six determinants with the direction of the shift (1 mark each) (6 marks)",
+   "(c) Three types (joint, competitive, composite supply) with examples (1.5 marks each) (4.5 marks)",
+   "(d) Backward-bending labour supply: more leisure at high wages (2 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T015",
+  "topic": "6. Supply Theory",
+  "question": "(a) Explain the meaning of price elasticity of supply and state its formula. (2 marks)\n\n(b) Farmer G supplies 200 baskets of tomatoes a week when the price is ₦4,000 a basket and 260 baskets when the price rises to ₦5,000. Calculate the price elasticity of supply and interpret your answer. (3.5 marks)\n\n(c) Firm H, which makes palm oil, raises the quantity it supplies from 400 to 420 drums when the price of a drum rises from ₦50,000 to ₦60,000. Calculate the price elasticity of supply and interpret it. (3 marks)\n\n(d) Explain five types of price elasticity of supply, describing the shape of the supply curve in each case. (5 marks)\n\n(e) Explain four factors that determine the price elasticity of supply of a commodity. (4 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Price elasticity of supply**\n\n**Price elasticity of supply (Es)** is the degree of **responsiveness of quantity supplied** to a change in **price**:\n\n> **Es = % change in quantity supplied ÷ % change in price**, where %ΔQ = (Q₂ − Q₁) ÷ Q₁ × 100 and %ΔP = (P₂ − P₁) ÷ P₁ × 100.\n\nEs is normally **positive**, because price and quantity supplied move together.\n\n**(b) Farmer G**\n\n- %ΔQ = (260 − 200) ÷ 200 × 100 = **30%**\n- %ΔP = (5,000 − 4,000) ÷ 4,000 × 100 = **25%**\n- Es = 30 ÷ 25 = **1.2**\n\nSince Es > 1, supply is **relatively elastic**: quantity supplied changes by a larger percentage than price.\n\n**(c) Firm H**\n\n- %ΔQ = (420 − 400) ÷ 400 × 100 = **5%**\n- %ΔP = (60,000 − 50,000) ÷ 50,000 × 100 = **20%**\n- Es = 5 ÷ 20 = **0.25**\n\nSince Es < 1, supply is **relatively inelastic**: quantity supplied responds less than price.\n\n**(d) Types of price elasticity of supply**\n\n| Type | Coefficient | Supply curve |\n|---|---|---|\n| Relatively elastic | Es > 1 | Upward straight line cutting the **price axis**; goods easily stored or produced quickly |\n| Relatively inelastic | Es < 1 | Upward straight line cutting the **quantity axis**; perishable goods, long production periods |\n| Unitary | Es = 1 | Straight line **through the origin**: %ΔQs = %ΔP |\n| Perfectly elastic | Es = ∞ | **Horizontal**: a tiny price rise brings an unlimited increase; a tiny fall stops supply |\n| Perfectly inelastic | Es = 0 | **Vertical**: quantity fixed whatever the price (e.g. on market day) |\n\n**(e) Determinants of elasticity of supply**\n\n1. **Time period:** supply is more elastic in the **long run**, because firms have time to expand plant and new firms can enter.\n2. **Ease of storage:** goods that can be stored have more elastic supply; perishables are inelastic.\n3. **Length of the production period:** cocoa trees take years to mature, so a rise in cocoa prices cannot quickly raise supply: inelastic.\n4. **Availability of spare capacity and inputs:** firms with idle capacity can expand output quickly: elastic.\n5. **Mobility of factors:** factors that move easily between uses make supply more elastic.",
+  "marking_points": [
+   "(a) Definition and formula (2 marks)",
+   "(b) %ΔQ = 30% (1 mark)",
+   "(b) %ΔP = 25% (1 mark)",
+   "(b) Es = 1.2, elastic (1.5 marks)",
+   "(c) %ΔQ = 5% and %ΔP = 20% (1.5 marks)",
+   "(c) Es = 0.25, inelastic (1.5 marks)",
+   "(d) Five types with curve shapes (1 mark each) (5 marks)",
+   "(e) Four determinants explained (1 mark each) (4 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T016",
+  "topic": "7. Market Equilibrium",
+  "question": "(a) Explain how the equilibrium price of a commodity is determined in a free market, and how the market returns to equilibrium from a position of excess demand and from a position of excess supply. (7 marks)\n\n(b) With the aid of diagrams, explain the effect on equilibrium price and quantity of each of the following, other things being equal:\n\n(i) an increase in consumers' income, for a normal good;\n\n(ii) a ban on the importation of a food item;\n\n(iii) a bumper harvest of yams. (6 marks)\n\n(c) When demand and supply change at the same time, one of the equilibrium values is said to be indeterminate. Explain this statement, showing the four possible cases. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Determination of equilibrium price**\n\n**Price** is the value of a good or service expressed in money. In a free market it is set by the **forces of demand and supply**. Producers aim to maximise **profit** and consumers aim to maximise **utility**, and their interaction settles the price.\n\n**Market equilibrium** is a state of balance, with no tendency to change, where **quantity demanded = quantity supplied**. The price there is the **equilibrium (market-clearing) price, Pe**, and the quantity is the **equilibrium quantity, Qe**. On a diagram it is where the demand and supply curves **intersect**.\n\n- **Excess demand (shortage):** at any price **below** Pe, **Qd > Qs**. Buyers compete for the limited goods, so **price rises**. As price rises, Qd falls and Qs rises until they are equal at Pe.\n- **Excess supply (surplus):** at any price **above** Pe, **Qs > Qd**. Sellers cut prices to clear stock (as traders do with unsold pepper before a market closes), so **price falls** until equilibrium is restored.\n\nBecause the market returns to Pe after a disturbance, this is a **stable equilibrium**.\n\n**(b) Changes in equilibrium**\n\n**(i) Higher income, normal good:** demand **increases** (D shifts right from D₀ to D₁). At the old price there is excess demand, so price rises. Equilibrium price **rises** and equilibrium quantity **rises**.\n\n**(ii) Import ban on a food item:** supply **decreases** (S shifts left). Equilibrium price **rises** and equilibrium quantity **falls**.\n\n**(iii) Bumper harvest of yams:** supply **increases** (S shifts right). Equilibrium price **falls** and equilibrium quantity **rises**: more yams are sold at a lower price.\n\n*Diagrams:* in each case draw the original curves crossing at E₀, shift the relevant curve, and mark the new equilibrium E₁.\n\n**(c) Both curves shift**\n\nWhen both curves shift, the direction of one variable is certain, but the other depends on **which shift is larger**: it is **indeterminate**.\n\n| Change | Price | Quantity |\n|---|---|---|\n| D up, S up | Indeterminate | **Rises** |\n| D down, S down | Indeterminate | **Falls** |\n| D up, S down | **Rises** | Indeterminate |\n| D down, S up | **Falls** | Indeterminate |\n\nFor example, if demand and supply both increase, quantity certainly rises, but price rises only if the demand shift is larger than the supply shift.",
+  "marking_points": [
+   "(a) Meaning of price and of equilibrium (Qd = Qs; Pe, Qe) (2 marks)",
+   "(a) Intersection on a diagram (1 mark)",
+   "(a) Excess demand below Pe: price rises (2 marks)",
+   "(a) Excess supply above Pe: price falls (2 marks)",
+   "(b) Higher income: P and Q rise (2 marks)",
+   "(b) Import ban: P rises, Q falls (2 marks)",
+   "(b) Bumper harvest: P falls, Q rises (2 marks)",
+   "(c) Meaning of indeterminate (depends on the larger shift) (1.5 marks)",
+   "(c) Four cases (0.75 marks each) (3 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T017",
+  "topic": "7. Market Equilibrium",
+  "question": "The weekly demand and supply schedules for sachets of a soft drink in a town are:\n\n| Price (₦) | 30 | 35 | 40 | 45 | 50 | 55 | 60 |\n|---|---|---|---|---|---|---|---|\n| Quantity demanded | 420 | 380 | 340 | 300 | 260 | 220 | 180 |\n| Quantity supplied | 180 | 220 | 260 | 300 | 340 | 380 | 420 |\n\n(a) Identify the equilibrium price and quantity, and calculate the excess demand or excess supply at each of the other prices. (6 marks)\n\n(b) Derive the demand and supply equations from the schedules, in the form Qd = a − bP and Qs = c + dP. (3.5 marks)\n\n(c) Explain what will happen in the market if the price is ₦35. (3 marks)\n\n(d) A rise in consumers' incomes increases the quantity demanded by 80 sachets at every price. Calculate the new equilibrium price and quantity, and compare them with the original equilibrium. (5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Equilibrium and disequilibrium**\n\nEquilibrium is where quantity demanded equals quantity supplied: **Pe = ₦45** and **Qe = 300 sachets**.\n\n| Price (₦) | Qd | Qs | Situation |\n|---|---|---|---|\n| 30 | 420 | 180 | Excess demand of 240 |\n| 35 | 380 | 220 | Excess demand of 160 |\n| 40 | 340 | 260 | Excess demand of 80 |\n| **45** | **300** | **300** | **Equilibrium** |\n| 50 | 260 | 340 | Excess supply of 80 |\n| 55 | 220 | 380 | Excess supply of 160 |\n| 60 | 180 | 420 | Excess supply of 240 |\n\nBelow ₦45 there is a **shortage** (Qd − Qs); above ₦45 there is a **surplus** (Qs − Qd).\n\n**(b) Demand and supply equations**\n\nEach ₦5 rise in price lowers Qd by 40 and raises Qs by 40, so b = 40 ÷ 5 = 8 and d = 40 ÷ 5 = 8.\n\n- Demand: at P = 30, Qd = 420, so a = 420 + 8 × 30 = 660: **Qd = 660 − 8P**.\n- Supply: at P = 30, Qs = 180, so c = 180 − 8 × 30 = −60: **Qs = −60 + 8P**.\n\nCheck: at P = 45, Qd = 660 − 8 × 45 = 300 and Qs = −60 + 8 × 45 = 300.\n\n**(c) Price of ₦35**\n\nAt ₦35, Qd = 380 and Qs = 220, a **shortage (excess demand) of 160** sachets. Buyers compete for the limited sachets, so the **price rises**. As it rises, quantity demanded falls and quantity supplied rises, until the market clears at **₦45** with 300 sachets traded.\n\n**(d) Increase in demand**\n\nNew demand: Qd = 740 − 8P (80 more at every price).\n\n1. Set Qd = Qs: 740 − 8P = −60 + 8P, so 16P = 800 and P = 800 ÷ 16 = **₦50**.\n2. Q = 740 − 8 × 50 = **340** (check: −60 + 8 × 50 = 340).\n\nThe increase in demand shifts the demand curve right: the equilibrium price **rises** from ₦45 to ₦50 and the equilibrium quantity **rises** from 300 to 340 sachets.",
+  "marking_points": [
+   "(a) Equilibrium ₦45 and 300 sachets (2 marks)",
+   "(a) Excess demand or supply at the six other prices (4 marks)",
+   "(b) Demand equation Qd = 660 − 8P (1.75 marks)",
+   "(b) Supply equation Qs = −60 + 8P (1.75 marks)",
+   "(c) Shortage of 160 at ₦35 (1 mark)",
+   "(c) Price rises until the market clears at ₦45 (2 marks)",
+   "(d) New demand Qd = 740 − 8P (1 mark)",
+   "(d) New price ₦50 (2 marks)",
+   "(d) New quantity 340 (1 mark)",
+   "(d) Comparison: P and Q both rise (1 mark)"
+  ]
+ },
+ {
+  "id": "ECO201-T018",
+  "topic": "7. Market Equilibrium",
+  "question": "The demand and supply functions for a commodity are Qd = 120 − 3P and Qs = −30 + 2P, where P is in naira and Q in units.\n\n(a) Calculate the equilibrium price and quantity. (4 marks)\n\n(b) Calculate the excess demand or excess supply at a price of ₦36 and at a price of ₦24, and state how the price will move in each case. (5 marks)\n\n(c) A rise in the cost of raw materials changes the supply function to Qs = −55 + 2P. Calculate the new equilibrium price and quantity and explain the change. (4 marks)\n\n(d) Show that the general formula Pe = (a − c) ÷ (b + d), for Qd = a − bP and Qs = c + dP, gives the same equilibrium price as in (a). (2 marks)\n\n(e) Distinguish between stable and unstable equilibrium. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Equilibrium**\n\nAt equilibrium, Qd = Qs:\n\n120 − 3P = −30 + 2P, so 5P = 120 + 30 = 150 and P = 150 ÷ 5 = **₦30**.\n\nQ = 120 − 3 × 30 = **30 units**. Check with supply: −30 + 2 × 30 = 30.\n\n**(b) Disequilibrium**\n\n- At **₦36** (above Pe): Qd = 120 − 3 × 36 = 12 and Qs = −30 + 2 × 36 = 42. **Excess supply (surplus) = 30 units.** Sellers cut prices to clear stock, so the price **falls** towards ₦30.\n- At **₦24** (below Pe): Qd = 120 − 3 × 24 = 48 and Qs = −30 + 2 × 24 = 18. **Excess demand (shortage) = 30 units.** Buyers compete for the goods, so the price **rises** towards ₦30.\n\n**(c) Rise in cost of raw materials**\n\nHigher costs reduce supply (the supply curve shifts **left**).\n\n120 − 3P = −55 + 2P, so 5P = 175 and P = 175 ÷ 5 = **₦35**.\n\nQ = 120 − 3 × 35 = **15 units** (check: −55 + 2 × 35 = 15).\n\nA **decrease in supply** raises the equilibrium price (₦30 to ₦35) and lowers the equilibrium quantity (30 to 15 units).\n\n**(d) General formula**\n\nHere a = 120, b = 3, c = −30 and d = 2:\n\nPe = (120 − (−30)) ÷ (3 + 2) = 30, the same as in (a). The equilibrium quantity is then found by putting Pe into either equation and checking with the other.\n\n**(e) Stable and unstable equilibrium**\n\n- **Stable equilibrium:** after a disturbance, the market **returns** to equilibrium. This is the normal case with a downward-sloping demand curve and an upward-sloping supply curve, as in (b): a surplus pushes price down and a shortage pushes it up, back to ₦30.\n- **Unstable equilibrium:** after a disturbance, the market moves **further away** from equilibrium.",
+  "marking_points": [
+   "(a) Equation set up and P = ₦30 (2 marks)",
+   "(a) Q = 30 with check (2 marks)",
+   "(b) At ₦36: surplus of 30; price falls (2.5 marks)",
+   "(b) At ₦24: shortage of 30; price rises (2.5 marks)",
+   "(c) New price ₦35 (2 marks)",
+   "(c) New quantity 15 (1 mark)",
+   "(c) Explanation: supply decreases, P up, Q down (1 mark)",
+   "(d) Formula applied: Pe = 30 (2 marks)",
+   "(e) Stable v unstable equilibrium (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T019",
+  "topic": "8. Market Dynamics and Government Intervention",
+  "question": "(a) Distinguish between static and dynamic analysis, and state the assumptions of the cobweb model. (5 marks)\n\n(b) In the market for a farm product, demand in period t is Qd,t = 140 − 2Pₜ and supply is Qs,t = 20 + Pₜ₋₁, where P is in naira. Calculate the equilibrium price and quantity. (2 marks)\n\n(c) Last period's price was ₦48. Trace the quantity supplied and the market-clearing price for the next four periods. (6 marks)\n\n(d) State whether this cobweb is convergent, divergent or continuous, giving a reason, and explain the three cases of the cobweb model. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Static and dynamic analysis; cobweb assumptions**\n\n**Static analysis** looks at an equilibrium at one point in time. **Comparative statics** compares two equilibrium positions (before and after a change) without studying the path between them. **Dynamic analysis** studies the **time path** from one equilibrium to another. The **cobweb model** is a **dynamic** model: it explains why the prices and outputs of some goods (mainly **farm products**) **fluctuate** from one period to the next.\n\n**Assumptions of the cobweb model:**\n\n1. There is a **production lag**: output must be planned one period ahead (crops planted this season are sold next season).\n2. **Supply depends on last period's price:** Qs,t = f(Pₜ₋₁).\n3. **Demand depends on the current price:** Qd,t = f(Pₜ).\n4. The output is **perishable**, so each period's output is sold at whatever price **clears the market**.\n5. Producers expect **last period's price to continue** (naive expectations).\n6. The market is **perfectly competitive**: many farmers each take price as given.\n\n**(b) Equilibrium**\n\n140 − 2P = 20 + P, so 3P = 120 and P = 120 ÷ 3 = **₦40**. Q = 140 − 2 × 40 = **60**.\n\n**(c) The time path**\n\nEach period, supply is fixed by last period's price; the price is then the one that clears the market: P = (140 − Q) ÷ 2.\n\n| Period | Quantity supplied (20 + previous P) | Market-clearing price (140 − Q) ÷ 2 |\n|---|---|---|\n| 1 | 20 + 48 = 68 | (140 − 68) ÷ 2 = ₦36 |\n| 2 | 20 + 36 = 56 | (140 − 56) ÷ 2 = ₦42 |\n| 3 | 20 + 42 = 62 | (140 − 62) ÷ 2 = ₦39 |\n| 4 | 20 + 39 = 59 | (140 − 59) ÷ 2 = ₦40.50 |\n\nThe price swings above and below ₦40 (36, 42, 39, 40.50) with **smaller and smaller** swings.\n\n**(d) Type of cobweb and the three cases**\n\nWith Qd = a − bP and Qs = c + dPₜ₋₁, the cobweb **converges if d < b**. Here d = 1 and b = 2, so d < b: the cobweb is **convergent**, as the shrinking swings in (c) confirm.\n\n| Case | Condition (price on the vertical axis) | Result |\n|---|---|---|\n| **Convergent (damped, stable)** | Supply curve **steeper** than demand (supply less responsive to price than demand); d < b | Fluctuations get **smaller**; price moves **towards** equilibrium |\n| **Divergent (explosive, unstable)** | Supply curve **flatter** than demand (supply more responsive); d > b | Fluctuations get **larger**; price moves **away** from equilibrium |\n| **Continuous (constant oscillation)** | Both curves have the **same slope** (in absolute value); d = b | Price and quantity swing by the **same amount** for ever |",
+  "marking_points": [
+   "(a) Static, comparative static and dynamic analysis distinguished (1.5 marks)",
+   "(a) Six assumptions (0.5 marks each) (3 marks)",
+   "(a) Cobweb explains fluctuating farm prices (0.5 marks)",
+   "(b) Equilibrium ₦40 and 60 (2 marks)",
+   "(c) Four periods traced (1.5 marks each) (6 marks)",
+   "(d) Convergent because d = 1 < b = 2 (1.5 marks)",
+   "(d) Three cases with their conditions (1 mark each) (3 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T020",
+  "topic": "8. Market Dynamics and Government Intervention",
+  "question": "The government of Country J fixes a maximum monthly rent for student hostel rooms in a university town. In this market, demand is Qd = 200 − 4P and supply is Qs = 20 + 2P, where P is the monthly rent in thousands of naira and Q is the number of rooms.\n\n(a) Explain the meaning of a price ceiling, state when it is binding, and give reasons why a government may impose one. (3.5 marks)\n\n(b) Calculate the equilibrium rent and number of rooms. (2 marks)\n\n(c) The maximum rent is fixed at 24 (thousand naira). Calculate the quantity demanded, the quantity supplied and the shortage. (3 marks)\n\n(d) Calculate the highest rent that students would be willing to pay for the last room supplied (the likely black-market rent), and the deadweight loss caused by the ceiling. (4 marks)\n\n(e) Explain five other likely effects of the maximum rent. (5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Price ceiling**\n\n**Price control** is a law that fixes prices above or below the equilibrium set by market forces. A **price ceiling (maximum price)** is the **highest** legal price at which a good may be sold; sellers may charge less but not more.\n\nA ceiling is **binding (effective) only if it is set below the equilibrium price**; a ceiling above Pe has no effect.\n\nGovernments impose ceilings to **protect consumers**, for example during inflation or shortages, or to keep essential goods such as housing affordable.\n\n**(b) Equilibrium**\n\n200 − 4P = 20 + 2P, so 6P = 180 and P = 180 ÷ 6 = **30** (₦30,000 a month).\n\nQ = 200 − 4 × 30 = **80 rooms** (check: 20 + 2 × 30 = 80).\n\n**(c) Ceiling at 24**\n\n- Qd = 200 − 4 × 24 = **104 rooms**\n- Qs = 20 + 2 × 24 = **68 rooms**\n- **Shortage** = 104 − 68 = **36 rooms**\n\nMore students want rooms (quantity demanded rises from 80 to 104), but landlords offer fewer (68): a **shortage of housing**.\n\n**(d) Black-market rent and deadweight loss**\n\nOnly 68 rooms are let. From the demand curve, students would pay up to P = (200 − 68) ÷ 4 = **33** (₦33,000) for the 68th room: the likely **black-market rent**.\n\n**Deadweight loss** = 0.5 × (80 − 68) × (33 − 24) = **54** (₦54,000 a month). This is the total surplus lost on the 12 rooms that would have been let at equilibrium but are not.\n\n**(e) Other effects of the maximum rent**\n\n1. **Rationing**, queues and allocation on a \"first come, first served\" basis or by favouritism.\n2. **Black markets**: rooms let illegally above the ceiling, or extra charges added.\n3. **Fall in quality** and less maintenance, because landlords earn less.\n4. **Lower supply in the long run**: landlords convert or withdraw rooms and few new hostels are built.\n5. **Redistribution of surplus**: some surplus passes from landlords to the students who get rooms, but the deadweight loss is lost to everyone.",
+  "marking_points": [
+   "(a) Meaning of a price ceiling (1 mark)",
+   "(a) Binding only below the equilibrium price (1.5 marks)",
+   "(a) Purpose: protect consumers (1 mark)",
+   "(b) Equilibrium rent 30 and 80 rooms (2 marks)",
+   "(c) Qd = 104, Qs = 68, shortage 36 (3 marks)",
+   "(d) Black-market rent 33 (2 marks)",
+   "(d) Deadweight loss 54 (2 marks)",
+   "(e) Five effects explained (1 mark each) (5 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T021",
+  "topic": "8. Market Dynamics and Government Intervention",
+  "question": "In the market for bags of maize in Country V, demand is Qd = 900 − 5P and supply is Qs = −100 + 5P, where P is the price in naira per bag (illustrative figures).\n\n(a) Explain the meaning of a price floor, state when it is binding, and explain why a government may set one. (3.5 marks)\n\n(b) Calculate the equilibrium price and quantity, and the quantity demanded, quantity supplied and surplus if the government sets a minimum price of ₦120 per bag. (5 marks)\n\n(c) The government promises to buy the whole surplus at the minimum price. Calculate the cost to the government. (2 marks)\n\n(d) Explain four effects of a binding price floor, including its effect when it takes the form of a minimum wage. (4 marks)\n\n(e) Explain the meaning of a market distortion and of deadweight loss, and explain how a black (parallel) market arises. (3 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Price floor**\n\nA **price floor (minimum price)** is the **lowest** legal price at which a good may be sold. It is **binding only if set above the equilibrium price**: a floor below Pe has no effect.\n\nGovernments set floors to **protect producers** (e.g. guaranteed minimum prices for farmers) or workers (a **minimum wage**).\n\n**(b) Equilibrium and the floor**\n\nEquilibrium: 900 − 5P = −100 + 5P, so 10P = 1,000 and P = 1,000 ÷ 10 = **₦100**; Q = 900 − 5 × 100 = **400 bags** (check: −100 + 5 × 100 = 400).\n\nFloor at ₦120 (above Pe, so binding):\n\n- Qd = 900 − 5 × 120 = **300 bags**\n- Qs = −100 + 5 × 120 = **500 bags**\n- **Surplus (excess supply)** = 500 − 300 = **200 bags**\n\n**(c) Cost to the government**\n\nCost = 200 × 120 = **₦24,000**, paid by taxpayers, plus the cost of storing the maize.\n\n**(d) Effects of a binding price floor**\n\n1. **Surplus (excess supply):** Qs > Qd, as in (b).\n2. **Government purchases and storage:** the government may have to buy and store the surplus at a cost to taxpayers, or the surplus is wasted.\n3. **Unemployment under a minimum wage:** with a minimum wage above equilibrium, more people want jobs than employers want to hire, so unemployment can rise.\n4. **Illegal selling below the floor**, by sellers who cannot find buyers at the legal price.\n5. **Deadweight loss:** fewer units are traded than at equilibrium.\n\n**(e) Market distortions**\n\nA **market distortion** is anything that stops a market from reaching the free-market equilibrium, so resources are **misallocated** and total surplus falls. Sources include price ceilings and floors, taxes, subsidies, quotas and import bans, and monopoly power.\n\n**Deadweight loss** is the loss of total surplus (CS + PS) from transactions that would have been worth making but do not happen.\n\nA **black (parallel) market** is illegal trade at prices above an official ceiling. It arises because buyers who cannot get the good at the controlled price are willing to pay more, e.g. the parallel market for foreign exchange when the official rate is held below the market rate.",
+  "marking_points": [
+   "(a) Meaning of a price floor (1 mark)",
+   "(a) Binding only above the equilibrium price (1.5 marks)",
+   "(a) Purpose: protect producers or workers (1 mark)",
+   "(b) Equilibrium ₦100 and 400 bags (2 marks)",
+   "(b) Qd = 300, Qs = 500, surplus 200 (3 marks)",
+   "(c) Cost ₦24,000 (2 marks)",
+   "(d) Four effects explained (1 mark each) (4 marks)",
+   "(e) Market distortion (1 mark)",
+   "(e) Deadweight loss (1 mark)",
+   "(e) Black (parallel) market (1 mark)"
+  ]
+ },
+ {
+  "id": "ECO201-T022",
+  "topic": "9. Elasticity of Demand",
+  "question": "(a) Explain the meaning of price elasticity of demand and explain why its sign is usually ignored. (2 marks)\n\n(b) When the price of a bag of rice falls from ₦50,000 to ₦40,000, the quantity bought in a market rises from 100 to 130 bags a week. Calculate the price elasticity of demand and state the type of elasticity. (3.5 marks)\n\n(c) Calculate the total revenue of sellers before and after the price change, and explain whether the result agrees with your answer in (b). (3 marks)\n\n(d) Calculate the arc elasticity of demand for the same change, and explain why it differs from your answer in (b). (4 marks)\n\n(e) Explain the five types of price elasticity of demand, describing the shape of the demand curve in each case. (5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Price elasticity of demand**\n\n**Elasticity of demand** is the **responsiveness of quantity demanded** to changes in price, income or the price of related goods. **Price elasticity of demand (Ed)** measures the response to the good's **own price**:\n\n> **Ed = % change in quantity demanded ÷ % change in price**, with %ΔQ = (Q₂ − Q₁) ÷ Q₁ × 100 and %ΔP = (P₂ − P₁) ÷ P₁ × 100.\n\nBecause price and quantity demanded move in **opposite** directions (the law of demand), Ed is **negative**. The **sign is usually ignored** and the absolute value is reported, since the direction is normally the same (the law of demand) and the size is what matters.\n\n**(b) Rice**\n\n- %ΔQ = (130 − 100) ÷ 100 × 100 = **30%**\n- %ΔP = (40,000 − 50,000) ÷ 50,000 × 100 = **−20%**\n- Ed = 30 ÷ (−20) = −1.5, reported as **1.5**\n\nSince Ed > 1, demand is **relatively elastic**: quantity changes by a larger percentage (30%) than price (20%).\n\n**(c) Total revenue**\n\n**Total revenue (TR) = P × Q** = total spending by buyers.\n\n- Before: TR = 50,000 × 100 = **₦5,000,000**\n- After: TR = 40,000 × 130 = **₦5,200,000**\n\nTR **rises** when price falls. This agrees with (b): when demand is **elastic**, a price cut raises total revenue (when demand is inelastic, a price cut lowers it; when unitary, TR is unchanged).\n\n**(d) Arc elasticity**\n\nArc elasticity uses the **average** (midpoint) price and quantity:\n\n- Average Q = (100 + 130) ÷ 2 = 115; average P = (50,000 + 40,000) ÷ 2 = 45,000.\n- %ΔQ = 30 ÷ 115 × 100 = 26.09%\n- %ΔP = −10,000 ÷ 45,000 × 100 = −22.22%\n- Arc Ed = 26.09 ÷ (−22.22) = **−1.17**, reported as 1.17 (still elastic).\n\nThe simple formula gives different answers for a price rise and a price fall between the same two points, because the **base changes**. Arc elasticity uses averages, so it gives one value for the whole range (arc) of the demand curve.\n\n**(e) Types of price elasticity of demand**\n\n| Type | Coefficient | Meaning | Shape and example |\n|---|---|---|---|\n| **Relatively elastic** | Ed > 1 | %ΔQ > %ΔP | Flatter curve; luxuries, goods with close substitutes |\n| **Relatively inelastic** | Ed < 1 | %ΔQ < %ΔP | Steeper curve; necessities, goods without close substitutes |\n| **Unitary** | Ed = 1 | %ΔQ = %ΔP | Rectangular hyperbola |\n| **Perfectly elastic** | Ed = ∞ | A tiny price rise cuts quantity to zero | **Horizontal** line |\n| **Perfectly inelastic** | Ed = 0 | Quantity does not respond to price | **Vertical** line; essential drugs |",
+  "marking_points": [
+   "(a) Definition and formula (1 mark)",
+   "(a) Sign negative but ignored (1 mark)",
+   "(b) %ΔQ = 30% (1 mark)",
+   "(b) %ΔP = −20% (1 mark)",
+   "(b) Ed = 1.5, elastic (1.5 marks)",
+   "(c) TR ₦5,000,000 and ₦5,200,000 (2 marks)",
+   "(c) TR rises: consistent with elastic demand (1 mark)",
+   "(d) Average quantity and price (1 mark)",
+   "(d) Percentage changes on the averages (1.5 marks)",
+   "(d) Arc Ed = 1.17 and why it differs (1.5 marks)",
+   "(e) Five types with curve shapes (1 mark each) (5 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T023",
+  "topic": "9. Elasticity of Demand",
+  "question": "The demand function for a product is Qd = 240 − 4P.\n\n(a) State the formula for point elasticity of demand and use it to calculate the elasticity of demand at prices of ₦20, ₦30 and ₦45, stating the type of elasticity at each price. (6 marks)\n\n(b) Using your results, explain how price elasticity changes along a straight-line demand curve, and why the slope of a demand curve is not the same as its elasticity. (4 marks)\n\n(c) Explain six factors that determine the price elasticity of demand for a commodity. (6 marks)\n\n(d) When crude oil prices rise sharply after a major supply disruption, the quantity of crude oil demanded falls by a smaller percentage than the price rises in the short run. Explain why. (1.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Point elasticity**\n\nPoint elasticity measures elasticity **at one point** on the demand curve:\n\n> **Point Ed = (dQ ÷ dP) × (P ÷ Q)**\n\nFor Qd = 240 − 4P, dQ ÷ dP = −4.\n\n| Price | Q = 240 − 4P | Point Ed | Type |\n|---|---|---|---|\n| ₦20 | 240 − 4 × 20 = 160 | −4 × 20 ÷ 160 = −0.5 | Inelastic |\n| ₦30 | 240 − 4 × 30 = 120 | −4 × 30 ÷ 120 = −1 | Unitary |\n| ₦45 | 240 − 4 × 45 = 60 | −4 × 45 ÷ 60 = −3 | Elastic |\n\n**(b) Elasticity along a straight-line demand curve**\n\nThe demand curve meets the price axis at P = 240 ÷ 4 = 60, so its midpoint is at P = 60 ÷ 2 = 30. On a **straight-line demand curve** the slope is constant but **elasticity changes**: it is **unitary at the midpoint** (₦30), **elastic above** the midpoint (₦45) and **inelastic below** it (₦20). It is **infinite** where the curve meets the price axis and **zero** where it meets the quantity axis.\n\nSlope and elasticity are not the same: **slope** uses **absolute** changes (ΔP ÷ ΔQ, constant along a straight line), while **elasticity** uses **percentage** changes, which depend on the levels of P and Q at each point.\n\n**(c) Determinants of price elasticity of demand**\n\n1. **Availability of close substitutes** (the most important): more substitutes make demand more elastic.\n2. **Nature of the good:** necessities are inelastic; luxuries are elastic.\n3. **Proportion of income** spent on the good: a larger share makes demand more elastic (salt is inelastic).\n4. **Number of uses:** a good with more uses has more elastic demand.\n5. **Time period:** demand is more elastic in the **long run**, as buyers find substitutes.\n6. **Habit and addiction** (cigarettes): demand is inelastic.\n7. **Possibility of postponing** the purchase: demand is more elastic when buying can be delayed.\n\n**(d) Crude oil**\n\nIn the short run consumers have **few immediate alternatives** to crude oil products, so demand is **inelastic**: quantity demanded falls by a **smaller** percentage than the price rises.",
+  "marking_points": [
+   "(a) Point elasticity formula and dQ ÷ dP = −4 (1.5 marks)",
+   "(a) Three elasticities with types (1.5 marks each) (4.5 marks)",
+   "(b) Unitary at midpoint, elastic above, inelastic below (2 marks)",
+   "(b) Infinite and zero at the axes (1 mark)",
+   "(b) Slope (absolute) v elasticity (percentage) (1 mark)",
+   "(c) Six determinants explained (1 mark each) (6 marks)",
+   "(d) Few short-run alternatives: inelastic demand (1.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T024",
+  "topic": "9. Elasticity of Demand",
+  "question": "(a) Explain the meaning of income elasticity of demand and cross elasticity of demand, stating the formula for each. (3 marks)\n\n(b) Ms L's monthly income rises from ₦200,000 to ₦250,000. Her monthly purchases change as follows: good A from 10 to 14 units; good B from 20 to 22 units; good C from 8 to 6 units. Calculate her income elasticity of demand for each good and classify each good. (7.5 marks)\n\n(c) The price of good D rises by 20%. As a result, the demand for good E rises by 8% and the demand for good F falls by 12%. Calculate the cross elasticities and state how each good is related to good D. (4 marks)\n\n(d) Explain three uses of the concept of elasticity of demand. (3 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Income and cross elasticity**\n\n- **Income elasticity (Ey)** measures the responsiveness of quantity demanded to a change in **income**: **Ey = % change in quantity demanded ÷ % change in income**.\n- **Cross elasticity (Exy)** measures the responsiveness of the quantity demanded of one good to a change in the **price of another good**: **Exy = % change in quantity demanded of X ÷ % change in price of Y**.\n\nFor both, the **sign matters** and must not be dropped (unlike price elasticity).\n\n**(b) Ms L's income elasticities**\n\n% change in income = (250,000 − 200,000) ÷ 200,000 × 100 = **25%**.\n\n| Good | % change in quantity | Ey | Classification |\n|---|---|---|---|\n| A | (14 − 10) ÷ 10 × 100 = 40% | 40 ÷ 25 = 1.6 | Ey > 1: normal, **luxury** |\n| B | (22 − 20) ÷ 20 × 100 = 10% | 10 ÷ 25 = 0.4 | 0 < Ey < 1: normal, **necessity** |\n| C | (6 − 8) ÷ 8 × 100 = −25% | −25 ÷ 25 = −1 | Ey < 0: **inferior** good |\n\n**(c) Cross elasticities**\n\n- Good E: Exy = 8 ÷ 20 = **+0.4**. The cross elasticity is **positive**, so E is a **substitute** for D: when D becomes dearer, buyers switch to E.\n- Good F: Exy = −12 ÷ 20 = **−0.6**. The cross elasticity is **negative**, so F is a **complement** of D: they are used together, so dearer D means less F is bought.\n- (A cross elasticity of zero would mean the goods are **independent**.)\n\n**(d) Uses of elasticity**\n\n1. **Pricing decisions by firms:** a firm should raise its price only if demand is inelastic, since TR then rises.\n2. **Taxation:** taxing goods with inelastic demand raises more revenue.\n3. **Devaluation and trade policy**, deciding wages, and classifying goods for government planning (e.g. which goods are luxuries or necessities).",
+  "marking_points": [
+   "(a) Income elasticity defined with formula (1.5 marks)",
+   "(a) Cross elasticity defined with formula (1.5 marks)",
+   "(b) Income change of 25% (1.5 marks)",
+   "(b) Three income elasticities with classifications (2 marks each) (6 marks)",
+   "(c) Two cross elasticities with relationships (2 marks each) (4 marks)",
+   "(d) Three uses (1 mark each) (3 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T025",
+  "topic": "10. Producer Behaviour I (Short-run Production Analysis)",
+  "question": "(a) Explain the meaning of production, distinguish between fixed and variable factors and between the short run and the long run, and explain the production function. (5 marks)\n\n(b) State the law of variable proportions, give its assumptions and explain why returns eventually diminish. (5 marks)\n\n(c) With the aid of a diagram of total, average and marginal product, explain the three stages of production and why a rational producer operates in Stage II. (7.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Production and the production function**\n\n**Production** is the transformation of **inputs** (factors of production) into **output** (goods and services); it includes the services that bring goods to the final user.\n\n- A **fixed factor** is an input whose quantity **cannot be changed** in the short run (e.g. a factory building, heavy machinery). A **variable factor** **can be changed** in the short run (e.g. labour, raw materials).\n- The **short run** is a period in which **at least one factor is fixed**; the **long run** is long enough for **all factors to be variable**. These are not fixed calendar periods: they depend on the industry. A pure-water factory can hire more workers this week but cannot build a bigger factory this week.\n\nThe **production function** is the technical relationship showing the **maximum output** that can be produced from each combination of inputs, with **technology given**: **Q = f(L, K)**; in the short run, with capital fixed, **Q = f(L, K̄)**. It relates physical inputs to physical output and does not involve prices or costs.\n\n**(b) The law of variable proportions**\n\n**Statement:** as more and more units of a **variable factor** are added to a **fixed factor**, with technology constant, the **marginal product** of the variable factor may rise at first but will **eventually decline** (and may become negative). It is also called the law of diminishing returns.\n\n**Assumptions:** at least one factor is **fixed** (short run); **technology is constant**; units of the variable factor are **homogeneous**; factor proportions can be varied.\n\n**Why returns diminish:** the fixed factor becomes **overcrowded** relative to the variable factor, and factors are **imperfect substitutes** for one another.\n\n**(c) The three stages of production**\n\n*Diagram:* labour on the horizontal axis. The upper panel shows TP rising steeply, then more slowly, reaching a peak and then falling. The lower panel shows MP rising to a peak and then falling, cutting AP at the highest point of AP, and becoming negative where TP peaks.\n\nKey relationships: **AP = TP ÷ L** and **MP = ΔTP ÷ ΔL**. When MP > AP, AP rises; when MP < AP, AP falls; **MP cuts AP at AP's maximum**. MP = 0 where TP is at its maximum.\n\n| Stage | From → to | MP and AP | Name |\n|---|---|---|---|\n| **Stage I** | Origin → **maximum AP** (MP = AP) | MP > AP; AP rising | Increasing **average** returns; fixed factor **under-used** |\n| **Stage II** | Maximum AP → **maximum TP** (MP = 0) | MP < AP, both falling, MP still positive | Diminishing average and marginal returns; the **rational stage** |\n| **Stage III** | Beyond maximum TP | **MP negative**; TP falling | Negative returns; variable factor **excessive** |\n\nDiminishing *marginal* returns start where MP peaks, which is inside Stage I.\n\n**Why Stage II:** in **Stage I**, adding more of the variable factor still raises AP, so it pays to expand. In **Stage III**, MP is negative: the firm could produce **more** by using **less** of the variable factor. Neither is rational, so a rational producer operates in **Stage II**.",
+  "marking_points": [
+   "(a) Meaning of production (1 mark)",
+   "(a) Fixed v variable factors (1.5 marks)",
+   "(a) Short run v long run (1.5 marks)",
+   "(a) Production function Q = f(L, K) (1 mark)",
+   "(b) Statement of the law (2 marks)",
+   "(b) Four assumptions (0.5 marks each) (2 marks)",
+   "(b) Why returns diminish (1 mark)",
+   "(c) Three stages with boundaries (1.5 marks each) (4.5 marks)",
+   "(c) Why a rational producer chooses Stage II (2 marks)",
+   "(c) MP cuts AP at maximum AP; diagram (1 mark)"
+  ]
+ },
+ {
+  "id": "ECO201-T026",
+  "topic": "10. Producer Behaviour I (Short-run Production Analysis)",
+  "question": "Firm M, a bakery with one oven (fixed), employs different numbers of workers. Its total product of loaves a day is:\n\n| Workers (L) | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|---|\n| Total product (TP) | 8 | 20 | 36 | 48 | 55 | 60 | 60 | 56 |\n\n(a) Calculate the marginal product and the average product of labour at each level of employment. (6 marks)\n\n(b) Identify the point at which diminishing marginal returns set in, the level of employment at which average product is at its maximum, and the level at which total product is at its maximum. (4 marks)\n\n(c) Identify the three stages of production in the table and advise the firm on the range of employment it should choose. (4.5 marks)\n\n(d) Calculate the output elasticity of labour when 4 workers and when 6 workers are employed, and comment. (3 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Marginal and average product**\n\n**MP = ΔTP ÷ ΔL** and **AP = TP ÷ L**.\n\n| L | TP | MP = ΔTP ÷ ΔL | AP = TP ÷ L |\n|---|---|---|---|\n| 1 | 8 | 8 | 8 |\n| 2 | 20 | 20 − 8 = 12 | 20 ÷ 2 = 10 |\n| 3 | 36 | 36 − 20 = 16 | 36 ÷ 3 = 12 |\n| 4 | 48 | 48 − 36 = 12 | 48 ÷ 4 = 12 |\n| 5 | 55 | 55 − 48 = 7 | 55 ÷ 5 = 11 |\n| 6 | 60 | 60 − 55 = 5 | 60 ÷ 6 = 10 |\n| 7 | 60 | 60 − 60 = 0 | 60 ÷ 7 = 8.57 |\n| 8 | 56 | 56 − 60 = −4 | 56 ÷ 8 = 7 |\n\n**(b) Key points**\n\n- **Diminishing marginal returns** set in **after the 3rd worker**: MP rises to 16 at L = 3 and then falls (12 at L = 4). Diminishing returns begin where MP starts to fall, not where TP starts to fall.\n- **AP is at its maximum (12)** at L = 3 and L = 4; at L = 4, **MP = AP** = 12.\n- **TP is at its maximum (60)** at L = 6 and L = 7: the 7th worker adds nothing (**MP = 0**), so TP stays at 60. After that MP is negative and TP falls.\n\n**(c) Stages of production**\n\n- **Stage I:** from the origin to maximum AP (up to L = 4). MP > AP and AP is rising; the oven is under-used.\n- **Stage II:** from maximum AP to maximum TP (**L = 4 to L = 7**). AP and MP are both falling and MP is still positive.\n- **Stage III:** beyond L = 7. MP is negative (−4 at L = 8) and TP falls; the oven is overcrowded.\n\n**Advice:** a rational producer operates in **Stage II**, employing **between 4 and 7 workers**. Employing fewer leaves AP still rising; employing an 8th worker actually **lowers** output. The exact number within Stage II depends on wages and the price of bread.\n\n**(d) Output elasticity of labour**\n\nOutput elasticity of labour = MP ÷ AP.\n\n- At L = 4: 12 ÷ 12 = **1**. It equals 1 where AP is at its maximum, the start of Stage II.\n- At L = 6: 5 ÷ 10 = **0.5**. Output rises by a smaller proportion than labour, as expected inside Stage II.",
+  "marking_points": [
+   "(a) MP column correct (3 marks)",
+   "(a) AP column correct (3 marks)",
+   "(b) Diminishing marginal returns after L = 3 (1.5 marks)",
+   "(b) AP maximum 12 at L = 3 and 4; MP = AP at L = 4 (1.5 marks)",
+   "(b) TP maximum 60 at L = 6 and 7; MP = 0 at L = 7 (1 mark)",
+   "(c) Stage I up to L = 4 (1.5 marks)",
+   "(c) Stage II from L = 4 to L = 7, with advice (1.5 marks)",
+   "(c) Stage III beyond L = 7 (1.5 marks)",
+   "(d) Two output elasticities, 1 and 0.5, with comment (1.5 marks each) (3 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T027",
+  "topic": "10. Producer Behaviour I (Short-run Production Analysis)",
+  "question": "Firm W's short-run production function is TP = 9L² − 0.25L³, where L is the number of workers.\n\n(a) Derive the marginal product and average product functions of labour. (3 marks)\n\n(b) Find the level of employment at which marginal product is at its maximum and the value of that maximum, and explain what happens to total product at that point. (3.5 marks)\n\n(c) Find the level of employment at which average product is at its maximum, and show that marginal product equals average product there. (4 marks)\n\n(d) Find the level of employment at which total product is at its maximum, and the maximum total product. (3 marks)\n\n(e) State the range of employment that forms Stage II of production for this firm, and explain the relationships between TP, AP and MP that your results illustrate. (4 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) MP and AP**\n\n- **MP = dTP/dL = 18L − 0.75L²**\n- **AP = TP ÷ L = 9L − 0.25L²**\n\n**(b) Maximum MP**\n\nMP is at its maximum where its derivative is zero: dMP/dL = 18 − 1.5L = 0, so L = 18 ÷ 1.5 = **12**.\n\nMP = 18 × 12 − 0.75 × 12² = 216 − 108 = **108**.\n\nThis is the **inflection point** of TP: up to L = 12, MP is rising and TP rises at an **increasing** rate; after it, MP falls (diminishing marginal returns) and TP rises at a **decreasing** rate.\n\n**(c) Maximum AP**\n\ndAP/dL = 9 − 0.5L = 0, so L = 9 ÷ 0.5 = **18**.\n\n- AP = 9 × 18 − 0.25 × 18² = 162 − 81 = **81**\n- MP = 18 × 18 − 0.75 × 18² = 324 − 243 = **81**\n\nSo **MP = AP = 81** at L = 18: MP cuts AP at AP's highest point.\n\n**(d) Maximum TP**\n\nTP is at its maximum where MP = 0: 18L − 0.75L² = 0, so L(18 − 0.75L) = 0 and L = 18 ÷ 0.75 = **24**.\n\nTP = 9 × 24² − 0.25 × 24³ = 5,184 − 3,456 = **1,728**.\n\n**(e) Stage II and the relationships**\n\n**Stage II** runs from maximum AP to maximum TP: **L = 18 to L = 24**. A rational firm employs within this range.\n\nThe results illustrate the relationships:\n\n- MP **maximum** (L = 12) ↔ **inflection point** of TP;\n- when **MP > AP** (below L = 18), AP is **rising**; when **MP < AP** (above L = 18), AP is **falling**; **MP = AP** at AP's maximum;\n- **MP = 0** ↔ **TP maximum** (L = 24); beyond it MP is negative and TP falls (Stage III).",
+  "marking_points": [
+   "(a) MP = 18L − 0.75L² (1.5 marks)",
+   "(a) AP = 9L − 0.25L² (1.5 marks)",
+   "(b) L = 12 (2 marks)",
+   "(b) Maximum MP 108; inflection point of TP (1.5 marks)",
+   "(c) L = 18 (2 marks)",
+   "(c) AP = MP = 81 (2 marks)",
+   "(d) L = 24 and TP = 1,728 (3 marks)",
+   "(e) Stage II from L = 18 to L = 24 (2 marks)",
+   "(e) Relationships among TP, AP and MP (2 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T028",
+  "topic": "11. Producer Behaviour II (Long-run Production Analysis)",
+  "question": "(a) Explain the meaning of an isoquant and discuss five properties of isoquants. (6 marks)\n\n(b) Explain the marginal rate of technical substitution (MRTS), show that it equals the ratio of the marginal products, and explain why it diminishes. (4 marks)\n\n(c) Explain the isocost line, its intercepts and slope, and how it changes when the firm's budget or the wage rate changes. (4 marks)\n\n(d) Distinguish between returns to scale and the law of diminishing returns. (3.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Isoquants**\n\nIn the **long run all factors are variable**, so the firm can choose both labour (L) and capital (K). An **isoquant** (\"equal quantity\") is a curve showing all combinations of two inputs that produce the **same level of output**. It is the producer's version of the indifference curve, but it is **measurable** (e.g. 100 bags of flour). A set of isoquants is an **isoquant map**.\n\n**Properties:**\n\n1. They **slope downward** from left to right: using less of one input requires more of the other to keep output constant.\n2. They are **convex to the origin**, because of diminishing MRTS.\n3. Two isoquants **never intersect**.\n4. **Higher isoquants** (further from the origin) show **larger outputs**.\n5. They do **not touch the axes** in the normal case, because both inputs are needed.\n\n(Perfect substitutes in production give straight-line isoquants; perfect complements, such as one driver per bus, give L-shaped isoquants.)\n\n**(b) The MRTS**\n\nThe **MRTS of L for K** is the amount of capital the firm can **give up** for one extra unit of labour while keeping **output constant**. It is the negative of the slope of the isoquant: **MRTSLK = −ΔK ÷ ΔL**.\n\nAlong an isoquant output does not change, so MPL·ΔL + MPK·ΔK = 0. Rearranging, −ΔK ÷ ΔL = MPL ÷ MPK, so **MRTSLK = MPL ÷ MPK**, a ratio of marginal products (just as MRS in consumer theory is a ratio of marginal utilities).\n\n**Diminishing MRTS:** as the firm uses more L and less K, each extra worker replaces **less and less** capital, because labour's marginal product falls and capital's rises. This makes isoquants convex.\n\n**(c) The isocost line**\n\nAn **isocost line** shows all combinations of L and K that cost the **same total amount**: **C = wL + rK**, where w is the wage rate and r the price (rental) of capital.\n\n- **Intercepts:** maximum L = **C ÷ w**; maximum K = **C ÷ r**.\n- **Slope** (K on the vertical axis) = **−w ÷ r**.\n- A higher budget (C) shifts the isocost **outward** in parallel. A **rise in w** makes the line **steeper** (it rotates inward on the L-axis); a rise in r makes it flatter.\n\n**(d) Returns to scale v diminishing returns**\n\n- **Returns to scale** describe what happens to output when **all inputs are increased in the same proportion**. It is a **long-run** idea. Output may rise more than proportionately (increasing), in the same proportion (constant) or less than proportionately (decreasing returns to scale).\n- **Diminishing returns** (the law of variable proportions) is a **short-run** idea: **one factor is fixed** and only the variable factor is increased, so its marginal product eventually falls.",
+  "marking_points": [
+   "(a) Meaning of an isoquant (equal output; measurable) (1 mark)",
+   "(a) Five properties (1 mark each) (5 marks)",
+   "(b) MRTS defined as −ΔK ÷ ΔL (1.5 marks)",
+   "(b) MRTS = MPL ÷ MPK shown (1.5 marks)",
+   "(b) Diminishing MRTS and convexity (1 mark)",
+   "(c) Isocost equation C = wL + rK (1 mark)",
+   "(c) Intercepts and slope (2 marks)",
+   "(c) Shifts and rotations (1 mark)",
+   "(d) Returns to scale: all inputs, long run (1.5 marks)",
+   "(d) Diminishing returns: one factor fixed, short run (2 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T029",
+  "topic": "11. Producer Behaviour II (Long-run Production Analysis)",
+  "question": "Firm N's production function is Q = LK, where L is labour and K is capital. The wage rate is ₦30 per unit of labour, the price of capital is ₦60 per unit, and the firm's budget is ₦2,400.\n\n(a) Calculate the intercepts and slope of the firm's isocost line. (3 marks)\n\n(b) Explain the conditions for producer equilibrium (the least-cost combination of inputs). (4 marks)\n\n(c) Calculate the quantities of labour and capital that maximise output, and the output produced. (5 marks)\n\n(d) The wage rate rises to ₦60 while the price of capital and the budget are unchanged. Calculate the new equilibrium and explain the change in the firm's choice of inputs. (4 marks)\n\n(e) Explain the expansion path. (1.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) The isocost line**\n\nIsocost: C = wL + rK, so **30L + 60K = 2,400**.\n\n- Maximum L = C ÷ w = 2,400 ÷ 30 = **80 units**.\n- Maximum K = C ÷ r = 2,400 ÷ 60 = **40 units**.\n- Slope (K on the vertical axis) = −w ÷ r = −30 ÷ 60 = **−0.5**.\n\n**(b) Conditions for producer equilibrium**\n\nThe firm is in equilibrium where an **isoquant is tangent to an isocost line**: it reaches the **highest isoquant** its budget allows (or, for a given output, the **lowest isocost** that touches the isoquant).\n\n> **MRTSLK = MPL ÷ MPK = w ÷ r**, which is the same as **MPL ÷ w = MPK ÷ r**\n\nIn words, the **last naira** spent on each input must give the **same extra output**. The isoquant must also be **convex** at that point. If MPL ÷ w > MPK ÷ r, labour gives more output per naira, so the firm hires **more L and less K** until equality is restored.\n\n**(c) Firm N's equilibrium**\n\n1. For Q = LK, MPL = ∂Q/∂L = **K** and MPK = ∂Q/∂K = **L**.\n2. Condition: MPL ÷ w = MPK ÷ r → K ÷ 30 = L ÷ 60 → **L = 2K**.\n3. Isocost: 30(2K) + 60K = 2,400 → 120K = 2,400 → K = 2,400 ÷ 120 = **20**, and L = 2 × 20 = **40**.\n4. Check: 30 × 40 + 60 × 20 = 2,400.\n5. Output Q = 40 × 20 = **800 units**. Equally, ₦2,400 is the least cost of producing 800 units.\n\n**(d) Wage rises to ₦60**\n\n1. Condition: K ÷ 60 = L ÷ 60 → **L = K**.\n2. Isocost: 60L + 60K = 2,400 → 120L = 2,400 → L = 2,400 ÷ 120 = **20**, so **K = 20**.\n3. Check: 60 × 20 + 60 × 20 = 2,400. Output Q = 20 × 20 = **400 units**.\n\nThe higher wage makes the isocost **steeper** (slope −60 ÷ 60 = −1). The firm uses **less labour relative to capital**: L ÷ K falls from 2 to 1. When one input becomes dearer, the firm **substitutes** towards the cheaper input (here, capital). Output falls because the same budget buys fewer inputs.\n\n**(e) The expansion path**\n\nThe **expansion path** is the line joining the **tangency points** of successive isoquants and isocost lines as the budget grows, with input prices constant. Along it MRTS = w ÷ r at every point, so it shows the least-cost way to expand output.",
+  "marking_points": [
+   "(a) Intercepts 80 and 40 (2 marks)",
+   "(a) Slope −0.5 (1 mark)",
+   "(b) Tangency of isoquant and isocost; MRTS = w ÷ r (2 marks)",
+   "(b) MPL ÷ w = MPK ÷ r: equal output per naira (1 mark)",
+   "(b) Adjustment when unequal (1 mark)",
+   "(c) L = 2K from the equilibrium condition (1.5 marks)",
+   "(c) K = 20 and L = 40 (2 marks)",
+   "(c) Output 800 units (1.5 marks)",
+   "(d) New equilibrium L = 20, K = 20 (2 marks)",
+   "(d) Output 400 units (1 mark)",
+   "(d) Substitution towards capital explained (1 mark)",
+   "(e) Expansion path (1.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T030",
+  "topic": "11. Producer Behaviour II (Long-run Production Analysis)",
+  "question": "(a) Firm R can produce 500 units of output a week with any of the following combinations of labour (L) and capital (K): A (1, 30), B (2, 20), C (3, 14), D (4, 10) and E (5, 8). Calculate the marginal rate of technical substitution between each pair of successive combinations and explain what your results show about the shape of the isoquant. (5 marks)\n\n(b) At its present input mix, Firm R's marginal product of labour is 20 units and its marginal product of capital is 5 units. The wage rate is ₦100 and the price of capital is ₦50. Is the firm using the least-cost combination? Explain how it should adjust. (4 marks)\n\n(c) Determine the type of returns to scale shown by each of the following production functions:\n\n(i) Q = 5L^0.6 K^0.4\n\n(ii) Q = 2L^0.7 K^0.5\n\n(iii) Q = L^0.4 K^0.3 (4.5 marks)\n\n(d) Explain the causes of increasing returns to scale and of decreasing returns to scale. (4 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) MRTS and the shape of the isoquant**\n\n**MRTSLK = −ΔK ÷ ΔL**: the capital given up for one more unit of labour, output constant.\n\n| Move | ΔL | ΔK | MRTS = −ΔK ÷ ΔL |\n|---|---|---|---|\n| A to B | 1 | 20 − 30 = −10 | 10 |\n| B to C | 1 | 14 − 20 = −6 | 6 |\n| C to D | 1 | 10 − 14 = −4 | 4 |\n| D to E | 1 | 8 − 10 = −2 | 2 |\n\nThe MRTS **diminishes** (10, 6, 4, 2): as the firm uses more labour and less capital, each extra worker replaces less and less capital. The isoquant therefore **slopes downward** and is **convex to the origin**.\n\n**(b) Least-cost combination**\n\nThe least-cost condition is **MPL ÷ w = MPK ÷ r** (equivalently MRTS = MPL ÷ MPK = w ÷ r).\n\n- MPL ÷ w = 20 ÷ 100 = **0.2** units per naira.\n- MPK ÷ r = 5 ÷ 50 = **0.1** units per naira.\n\nEquivalently, MRTS = 20 ÷ 5 = 4, while w ÷ r = 100 ÷ 50 = 2.\n\nSince MPL ÷ w > MPK ÷ r, the last naira spent on labour yields **more output** than the last naira spent on capital, so the firm is **not** at the least-cost combination. It should hire **more labour and less capital**. As it does, MPL falls and MPK rises until MPL ÷ w = MPK ÷ r.\n\n**(c) Returns to scale**\n\nFor a **Cobb-Douglas** function Q = A·L^α·K^β: **α + β > 1** gives increasing, **= 1** constant and **< 1** decreasing returns to scale.\n\n**(i)** 0.6 + 0.4 = 1: **constant returns to scale**; doubling L and K exactly doubles output.\n\n**(ii)** 0.7 + 0.5 = 1.2: **increasing returns to scale**; doubling all inputs more than doubles output.\n\n**(iii)** 0.4 + 0.3 = 0.7: **decreasing returns to scale**; doubling all inputs less than doubles output.\n\n**(d) Causes of returns to scale**\n\n- **Increasing returns to scale:** **specialisation and division of labour**, which become possible as the firm grows, and **technical indivisibilities** (large machines that are efficient only at high output).\n- **Decreasing returns to scale:** **management and coordination problems** in very large firms: communication becomes poor and decisions slow, so output rises less than in proportion to inputs.",
+  "marking_points": [
+   "(a) Four MRTS values (1 mark each) (4 marks)",
+   "(a) Diminishing MRTS: convex, downward-sloping isoquant (1 mark)",
+   "(b) MP per naira of labour and capital (0.2 and 0.1) (2 marks)",
+   "(b) Not least-cost: hire more L and less K (2 marks)",
+   "(c) Three functions classified (1.5 marks each) (4.5 marks)",
+   "(d) Causes of increasing returns to scale (2 marks)",
+   "(d) Causes of decreasing returns to scale (2 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T031",
+  "topic": "12. Costs of Production",
+  "question": "(a) Distinguish between explicit costs and implicit costs, and explain economic cost and normal profit. (5 marks)\n\n(b) Mrs S runs a printing business from a leased shop. In a year her revenue is ₦8,000,000. She pays rent of ₦1,200,000, wages of ₦2,500,000 and ₦1,800,000 for paper and ink. To run the business she gave up a salaried job paying ₦2,000,000 a year, and she forgoes interest of ₦300,000 a year on her own money invested in the business. Calculate her accounting profit and her economic profit. (6 marks)\n\n(c) Explain why her accounting profit exceeds her economic profit, and what her economic profit tells her about staying in the business. (2.5 marks)\n\n(d) Distinguish between total fixed cost and total variable cost, with examples from Mrs S's business. (4 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Cost concepts**\n\n**Cost of production** is the expenditure a firm incurs on inputs to produce output.\n\n- **Explicit costs** are actual **money payments** to outsiders: wages, rent on a leased building, raw materials, electricity.\n- **Implicit costs** are the **opportunity cost of the owner's own resources** used in the business, for which no money is paid: the **salary the owner gives up**, interest forgone on own capital, rent on an owned building.\n- **Economic cost = explicit + implicit costs.**\n- **Normal profit** is the minimum profit needed to keep the entrepreneur in the business; it is treated as part of cost. Economic (supernormal) profit is profit above normal profit.\n\n**(b) Mrs S's profits**\n\nExplicit costs = 1,200,000 + 2,500,000 + 1,800,000 = **₦5,500,000**.\n\n**Accounting profit** = total revenue − explicit costs = 8,000,000 − 5,500,000 = **₦2,500,000**.\n\nImplicit costs = 2,000,000 + 300,000 = **₦2,300,000** (the salary and the interest she gives up).\n\n**Economic profit** = accounting profit − implicit costs = 2,500,000 − 2,300,000 = **₦200,000**.\n\n**(c) Interpretation**\n\nAccounting profit deducts only explicit costs; economic profit also deducts the **implicit costs** (₦2,300,000), so when implicit costs exist, accounting profit exceeds economic profit.\n\nHer economic profit is **positive** (₦200,000): she earns more than she could get from her next best alternatives, so she covers normal profit and earns a small **supernormal** profit. She should **stay** in the business. If economic profit were negative, she would do better in the salaried job.\n\n**(d) TFC and TVC**\n\n- **Total fixed cost (TFC):** costs that **do not change with output** and are paid **even at zero output**, e.g. the **rent** on Mrs S's leased shop, insurance and salaries of permanent staff.\n- **Total variable cost (TVC):** costs that **change with output** and are zero at zero output, e.g. **paper and ink**, casual wages and fuel for the generator.\n- **Total cost = TFC + TVC.**",
+  "marking_points": [
+   "(a) Explicit costs (1.5 marks)",
+   "(a) Implicit costs (1.5 marks)",
+   "(a) Economic cost = explicit + implicit (1 mark)",
+   "(a) Normal profit (1 mark)",
+   "(b) Explicit costs ₦5,500,000 (1.5 marks)",
+   "(b) Accounting profit ₦2,500,000 (1.5 marks)",
+   "(b) Implicit costs ₦2,300,000 (1.5 marks)",
+   "(b) Economic profit ₦200,000 (1.5 marks)",
+   "(c) Why accounting profit is higher; positive economic profit: stay (2.5 marks)",
+   "(d) TFC with examples (2 marks)",
+   "(d) TVC with examples (2 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T032",
+  "topic": "12. Costs of Production",
+  "question": "Firm T's total fixed cost is ₦300 a day and its total variable costs are:\n\n| Output (Q) | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|---|\n| TVC (₦) | 40 | 70 | 90 | 120 | 170 | 240 |\n\n(a) Calculate total cost, average fixed cost, average variable cost, average total cost and marginal cost at each level of output. (8 marks)\n\n(b) Identify the output at which average variable cost is at its minimum, and explain the relationship between marginal cost and average variable cost shown in your table. (3 marks)\n\n(c) Explain the shapes of the AFC, AVC, ATC and MC curves. (4 marks)\n\n(d) Another firm pays a wage of ₦900 a day. At its present output the marginal product of labour is 45 units and the average product of labour is 60 units. Calculate its marginal cost and average variable cost. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Cost schedule**\n\nTC = TFC + TVC; AFC = TFC ÷ Q; AVC = TVC ÷ Q; ATC = TC ÷ Q; MC = ΔTC ÷ ΔQ.\n\n| Q | TVC | TC = 300 + TVC | AFC = 300 ÷ Q | AVC = TVC ÷ Q | ATC = TC ÷ Q | MC = ΔTC ÷ ΔQ |\n|---|---|---|---|---|---|---|\n| 1 | 40 | 340 | 300 | 40 | 340 | 340 − 300 = 40 |\n| 2 | 70 | 370 | 150 | 35 | 185 | 370 − 340 = 30 |\n| 3 | 90 | 390 | 100 | 30 | 130 | 390 − 370 = 20 |\n| 4 | 120 | 420 | 75 | 30 | 105 | 420 − 390 = 30 |\n| 5 | 170 | 470 | 60 | 34 | 94 | 470 − 420 = 50 |\n| 6 | 240 | 540 | 50 | 40 | 90 | 540 − 470 = 70 |\n\nCheck: ATC = AFC + AVC at each output, e.g. at Q = 5: 60 + 34 = 94.\n\n**(b) Minimum AVC and MC**\n\nAVC falls to a **minimum of ₦30** at Q = 3 and Q = 4, then rises. Between Q = 3 and Q = 4, MC = 30 = AVC: **MC cuts AVC at its minimum point**.\n\nWhen MC is below AVC (Q = 2 and Q = 3), AVC is falling; when MC is above AVC (Q = 5 and Q = 6), AVC is rising. MC falls, then rises, and rises **faster** than AVC. (ATC is still falling at Q = 6 because MC, ₦70, is below ATC, ₦90.)\n\n**(c) Shapes of the cost curves**\n\n1. **AFC** slopes downward throughout (a **rectangular hyperbola**): the same ₦300 is spread over more units. It is the only average cost curve that is **never U-shaped**.\n2. **AVC** is **U-shaped**, because of the **law of variable proportions**: increasing returns first (costs fall), then diminishing returns (costs rise).\n3. **ATC** is **U-shaped**; its minimum is to the **right** of the minimum of AVC, and the vertical gap between ATC and AVC is AFC, which **narrows** as output rises.\n4. **MC** is **U-shaped** and cuts AVC and ATC at their minimum points.\n\n**(d) Costs from productivity**\n\nCosts mirror production: **MC = w ÷ MPL** and **AVC = w ÷ APL**.\n\n- MC = 900 ÷ 45 = **₦20**\n- AVC = 900 ÷ 60 = **₦15**",
+  "marking_points": [
+   "(a) Total cost column (1.5 marks)",
+   "(a) AFC column (1.5 marks)",
+   "(a) AVC column (1.5 marks)",
+   "(a) ATC column (1.5 marks)",
+   "(a) MC column (2 marks)",
+   "(b) Minimum AVC ₦30 at Q = 3 and 4 (1.5 marks)",
+   "(b) MC = AVC at minimum AVC; MC below/above AVC (1.5 marks)",
+   "(c) Four curve shapes explained (1 mark each) (4 marks)",
+   "(d) MC = ₦20 (1.25 marks)",
+   "(d) AVC = ₦15 (1.25 marks)"
+  ]
+ },
+ {
+  "id": "ECO201-T033",
+  "topic": "12. Costs of Production",
+  "question": "Firm U's short-run total cost function is TC = 500 + 30Q − 9Q² + Q³.\n\n(a) Identify total fixed cost and total variable cost, and derive the marginal cost and average variable cost functions. (4 marks)\n\n(b) Find the output at which marginal cost is at its minimum, and the minimum marginal cost. (2.5 marks)\n\n(c) Find the output at which average variable cost is at its minimum, and show that marginal cost equals average variable cost at that output. (3.5 marks)\n\n(d) \"The long-run average cost curve is U-shaped for a different reason from the short-run average cost curve.\" Discuss this statement, explaining the long-run average cost curve and the economies and diseconomies of scale. (7.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Cost functions**\n\n- **TFC = 500** (the part that does not vary with Q).\n- **TVC = 30Q − 9Q² + Q³**.\n- **MC = dTC/dQ = 3Q² − 18Q + 30**. Fixed cost does not affect MC.\n- **AVC = TVC ÷ Q = Q² − 9Q + 30**.\n\n**(b) Minimum MC**\n\ndMC/dQ = 6Q − 18 = 0, so Q = 18 ÷ 6 = **3**.\n\nMC = 3 × 3² − 18 × 3 + 30 = 27 − 54 + 30 = **₦3**.\n\n**(c) Minimum AVC**\n\ndAVC/dQ = 2Q − 9 = 0, so Q = 9 ÷ 2 = **4.5**.\n\n- AVC = 4.5² − 9 × 4.5 + 30 = 20.25 − 40.5 + 30 = **₦9.75**\n- MC = 3 × 4.5² − 18 × 4.5 + 30 = 60.75 − 81 + 30 = **₦9.75**\n\nSo **MC = AVC at minimum AVC**. Note that minimum MC (Q = 3) comes before minimum AVC (Q = 4.5).\n\n**(d) The long-run average cost curve**\n\nThe statement is correct.\n\n- **Short run:** at least one factor is fixed, and the **SRAC (ATC)** curve is U-shaped because of the **law of variable proportions**.\n- **Long run:** **all costs are variable** and there are **no fixed costs**; the firm can choose any **plant size (scale)**. The **long-run average cost (LRAC)** curve shows the **lowest** average cost of producing each output when all inputs can vary. It is the **envelope** of all the short-run ATC curves (each SRAC touches it at one point) and is called the **planning curve**, because firms use it to choose plant size. It is usually U-shaped but flatter than the SRAC curves, and **LRMC** cuts it at its minimum. The **minimum efficient scale** is the smallest output at which LRAC reaches its minimum.\n\nThe LRAC is U-shaped because of **economies and diseconomies of scale**:\n\n| Part of LRAC | Cause | Returns to scale |\n|---|---|---|\n| Falling | Economies of scale | Increasing returns to scale |\n| Flat bottom | Neither | Constant returns to scale |\n| Rising | Diseconomies of scale | Decreasing returns to scale |\n\n**Internal economies of scale** (arising within the firm from its own expansion):\n\n1. **Technical:** larger, more efficient machines; specialisation; indivisible plant used fully.\n2. **Managerial:** specialist managers; division of managerial work.\n3. **Financial:** big firms borrow more cheaply and more easily.\n4. **Marketing (commercial):** bulk-buying discounts; cheaper advertising per unit.\n5. **Risk-bearing:** spreading risk through diversification of products and markets.\n\n**External economies** arise outside the firm from the growth of the **industry** in an area: a pool of skilled labour (localisation), better infrastructure, supporting firms and shared information, e.g. firms in an industrial estate sharing ports, banks and skilled labour.\n\n**Diseconomies of scale** raise long-run average cost when the firm becomes **too large**:\n\n- **Internal:** management and coordination difficulties, poor communication, slow decisions and poor labour relations.\n- **External:** congestion, higher prices of scarce inputs and land, and pollution as the industry crowds into one area.\n\n**Conclusion:** the short-run curve is U-shaped because of the law of variable proportions; the long-run curve is U-shaped because economies of scale give way to diseconomies of scale.",
+  "marking_points": [
+   "(a) TFC = 500 and TVC identified (1 mark)",
+   "(a) MC = 3Q² − 18Q + 30 (1.5 marks)",
+   "(a) AVC = Q² − 9Q + 30 (1.5 marks)",
+   "(b) Q = 3 and minimum MC ₦3 (2.5 marks)",
+   "(c) Q = 4.5 (1.5 marks)",
+   "(c) AVC = MC = ₦9.75 (2 marks)",
+   "(d) LRAC as envelope/planning curve; no fixed costs (1.5 marks)",
+   "(d) Short-run v long-run cause of the U shape (1 mark)",
+   "(d) Four internal economies (0.5 marks each) (2 marks)",
+   "(d) External economies (1 mark)",
+   "(d) Internal and external diseconomies (2 marks)"
+  ]
+ }
+]

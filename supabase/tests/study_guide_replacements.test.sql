@@ -36,6 +36,21 @@ create function pg_temp.state(p_course uuid) returns jsonb language sql as $$
     'publications', (select count(*) from public.managed_content_publications)) $$;
 create temporary table snapshots (name text primary key, state jsonb not null) on commit drop;
 
+-- The later layers are rolled back first, latest first: the final pack's theory, its changes to guides and its bank
+-- revisions (FIN101's and FIN-CM101's among them), so the bank revisions before them stand as they left the notes.
+select is(private.theory_practice_final_pack('rollback'), 'rolled-back', 'the theory practice of 30 Nov 2026 (20261130150000) rolled back for this test');
+select is(private.study_guide_final_pack_updates('rollback'), 'rolled-back', 'the final pack''s guide updates (20261130140000) rolled back for this test');
+select is(array[private.official_bank_acs317_wording_revision('rollback'), private.official_bank_fin313_wording_revision('rollback'), private.official_bank_fin_cm101_wording_revision('rollback'),
+    private.official_bank_fin101_wording_revision('rollback'), private.official_bank_tax_cm313_wording_revision('rollback'), private.official_bank_lag_fin203_wording_revision('rollback'),
+    private.official_bank_lag_bua221_wording_revision('rollback'), private.official_bank_ins_cm203_wording_revision('rollback'), private.official_bank_ins_cm201_wording_revision('rollback'),
+    private.official_bank_fin_cm217_wording_revision('rollback'), private.official_bank_fin_cm215_wording_revision('rollback'), private.official_bank_eco203_wording_revision('rollback'),
+    private.official_bank_eco201_wording_revision('rollback'), private.official_bank_acs207_wording_revision('rollback'), private.official_bank_lag_fin343_wording_revision('rollback'),
+    private.official_bank_lag_fin341_wording_revision('rollback'), private.official_bank_lag_fin321_wording_revision('rollback'), private.official_bank_lag_acs317_wording_revision('rollback'),
+    private.official_bank_ins307_wording_revision('rollback'), private.official_bank_ins305_wording_revision('rollback'), private.official_bank_ins303_wording_revision('rollback'),
+    private.official_bank_fin_cm317_wording_revision('rollback'), private.official_bank_fin_cm313_wording_revision('rollback'), private.official_bank_fin_cm305_wording_revision('rollback'),
+    private.official_bank_fin_cm303_wording_revision('rollback'), private.official_bank_bua321_wording_revision('rollback'), private.official_bank_bua305_wording_revision('rollback')],
+  array_fill('rolled-back'::text, array[27]), 'the final pack''s 27 bank revisions (20261130120000-20261130122600) rolled back for this test');
+
 -- ---------------------------------------------------------------------------------------------------------------
 -- FIN101 (introduction-finance): 8 topics in place of the 7 of 20261113101100_study_guide_fin101.sql.
 -- ---------------------------------------------------------------------------------------------------------------
@@ -47,7 +62,7 @@ select is((select jsonb_agg(jsonb_build_array(r.payload->>'title', r.payload->'p
   'FIN101: each topic, its title and the practice topic of the same number');
 select is((select count(*)::integer from public.managed_content_items i join public.managed_content_revisions r on r.item_id = i.id
   and r.revision = 1 where i.id = any (array['047c0dc6-8896-5016-afc9-c3bea76ec5d3', 'fcb1a278-fcdd-5209-a9e1-c03d6b47ac68', '33193214-541b-57b2-9c2b-2b82241ebdaf', 'cadf95c6-28b7-55bd-94ea-5fb81a48a861', 'bbecfa76-e7f0-5efd-afe5-e9df1fdee823', '20061bbd-75b2-50bb-a0f3-491227c90cb7', 'a065b1f2-41c8-5582-aef2-6592831dcd94', '6373e8ae-68b2-531c-966e-e64c0928ad62']::uuid[]) and i.course_id = '203d7e61-c829-5419-a664-5a478e05a8a6'::uuid and i.created_by = '00000000-0000-4000-8000-000000000050' and r.authored_by = '00000000-0000-4000-8000-000000000050'
-  and i.current_revision = 1 and i.approved_revision = 1 and i.published_revision = 1 and md5(r.payload::text) = case i.id
+  and (i.current_revision = 1 or (i.id = any (array['047c0dc6-8896-5016-afc9-c3bea76ec5d3', 'fcb1a278-fcdd-5209-a9e1-c03d6b47ac68', 'cadf95c6-28b7-55bd-94ea-5fb81a48a861', '20061bbd-75b2-50bb-a0f3-491227c90cb7', '6373e8ae-68b2-531c-966e-e64c0928ad62']::uuid[]) and i.current_revision = 2)) and i.approved_revision = 1 and i.published_revision = 1 and md5(r.payload::text) = case i.id
     when '047c0dc6-8896-5016-afc9-c3bea76ec5d3'::uuid then '653fe44bb936e25db2ab86b6857d7228'
     when 'fcb1a278-fcdd-5209-a9e1-c03d6b47ac68'::uuid then '5d13af27dda8cf7ade936cad637977f0'
     when '33193214-541b-57b2-9c2b-2b82241ebdaf'::uuid then '35aa8c2a6548dfb08297c3e035bbecea'
@@ -77,8 +92,9 @@ select is(private.study_guide('study_guide_fin101_replacement', 'apply'), 'uncha
 select is(pg_temp.state('203d7e61-c829-5419-a664-5a478e05a8a6'::uuid), (select state from snapshots where name = 'FIN101 applied'), 'FIN101: and changes nothing');
 savepoint edited_note;
 insert into public.managed_content_revisions (item_id, revision, payload, authored_by)
-  values ('047c0dc6-8896-5016-afc9-c3bea76ec5d3', 2, '{"title":"Operator draft","body":"Draft"}', '11111111-1111-4111-8111-111111111111');
-update public.managed_content_items set current_revision = 2, lock_version = lock_version + 1 where id = '047c0dc6-8896-5016-afc9-c3bea76ec5d3';
+  select id, current_revision + 1, '{"title":"Operator draft","body":"Draft"}'::jsonb, '11111111-1111-4111-8111-111111111111' from public.managed_content_items
+  where id = '047c0dc6-8896-5016-afc9-c3bea76ec5d3';
+update public.managed_content_items set current_revision = current_revision + 1, lock_version = lock_version + 1 where id = '047c0dc6-8896-5016-afc9-c3bea76ec5d3';
 insert into snapshots values ('FIN101 edited note', pg_temp.state('203d7e61-c829-5419-a664-5a478e05a8a6'::uuid));
 select throws_ok($$select private.study_guide('study_guide_fin101_replacement', 'rollback')$$, 'P0001', 'Study guide FIN101: the published notes, theory or overview are not the ones this import published', 'FIN101: an edited note is refused');
 select is(pg_temp.state('203d7e61-c829-5419-a664-5a478e05a8a6'::uuid), (select state from snapshots where name = 'FIN101 edited note'), 'FIN101: and nothing changed');
@@ -98,7 +114,7 @@ select is(private.study_guide('study_guide_fin101_replacement', 'rollback'), 'ro
 select is(pg_temp.keys('203d7e61-c829-5419-a664-5a478e05a8a6'::uuid, 'note'), array['guide-topic:1', 'guide-topic:2', 'guide-topic:3', 'guide-topic:4', 'guide-topic:5', 'guide-topic:6', 'guide-topic:7']::text[], 'FIN101: the 7 notes it replaced are published again');
 select is((select count(*)::integer from public.managed_content_items i join (values ('4ad8d8de-4062-5819-ae27-9f8b499aaccf'::uuid, 1), ('1f2e020f-ff48-513f-860a-5823772973b2'::uuid, 2), ('05c43d68-0057-5441-bafb-52f92863e0ee'::uuid, 2), ('1ce084b9-4f97-5cc2-8271-1e50075f3483'::uuid, 2), ('bb3b0b44-2a82-5623-a29f-2c05092a6e5e'::uuid, 2), ('51fe3ef0-f55f-5398-8aa8-ef58bb70fe89'::uuid, 2), ('b7fdd21a-6dd9-531f-8144-8540051558b5'::uuid, 2)) retired(id, revision) on retired.id = i.id where i.current_revision = retired.revision and i.approved_revision = retired.revision and i.published_revision = retired.revision), 7, 'FIN101: each at the revision it had');
 select is((select count(*)::integer from public.managed_content_items where id = any (array['047c0dc6-8896-5016-afc9-c3bea76ec5d3', 'fcb1a278-fcdd-5209-a9e1-c03d6b47ac68', '33193214-541b-57b2-9c2b-2b82241ebdaf', 'cadf95c6-28b7-55bd-94ea-5fb81a48a861', 'bbecfa76-e7f0-5efd-afe5-e9df1fdee823', '20061bbd-75b2-50bb-a0f3-491227c90cb7', 'a065b1f2-41c8-5582-aef2-6592831dcd94', '6373e8ae-68b2-531c-966e-e64c0928ad62']::uuid[]) and published_revision is null
-  and current_revision = 1 and approved_revision = 1), 8, 'FIN101: its notes are unpublished, and none is deleted');
+  and (current_revision = 1 or (id = any (array['047c0dc6-8896-5016-afc9-c3bea76ec5d3', 'fcb1a278-fcdd-5209-a9e1-c03d6b47ac68', 'cadf95c6-28b7-55bd-94ea-5fb81a48a861', '20061bbd-75b2-50bb-a0f3-491227c90cb7', '6373e8ae-68b2-531c-966e-e64c0928ad62']::uuid[]) and current_revision = 2)) and approved_revision = 1), 8, 'FIN101: its notes are unpublished, and none is deleted');
 select is((select count(distinct p.item_id)::integer from private.note_passages p join public.managed_content_items i on i.id = p.item_id and p.revision = i.published_revision where i.id = any (array['4ad8d8de-4062-5819-ae27-9f8b499aaccf', '1f2e020f-ff48-513f-860a-5823772973b2', '05c43d68-0057-5441-bafb-52f92863e0ee', '1ce084b9-4f97-5cc2-8271-1e50075f3483', 'bb3b0b44-2a82-5623-a29f-2c05092a6e5e', '51fe3ef0-f55f-5398-8aa8-ef58bb70fe89', 'b7fdd21a-6dd9-531f-8144-8540051558b5']::uuid[])), 7, 'FIN101: Campus Bot reads the notes it replaced again');
 select is(pg_temp.pointers('f1def905-4500-5685-805b-a989083ec232'::uuid), '[1, 2, 1]'::jsonb, 'FIN101: the overview publishes its revision one again, revision two kept');
 select is(md5(pg_temp.payload('f1def905-4500-5685-805b-a989083ec232'::uuid)::text), '939bc6e3505322ba3b4317ba12ad3424', 'FIN101: with the text it had');
@@ -124,7 +140,7 @@ select is((select jsonb_agg(jsonb_build_array(r.payload->>'title', r.payload->'p
   'FIN-CM101: each topic, its title and the practice topic of the same number');
 select is((select count(*)::integer from public.managed_content_items i join public.managed_content_revisions r on r.item_id = i.id
   and r.revision = 1 where i.id = any (array['61b95b8f-f9c1-5965-9f6d-fcc50bc8d58b', '3443c062-62db-5d2f-a660-b397447bc510', 'c760f47d-4f05-5d85-94cb-b09e83244a1b', '77351ebb-fa2e-5645-bfa3-f6ac0768c789', '2e410f6a-7cea-5abe-add3-7dc75c61395f', '6d39e53e-081a-50b4-95f8-99556f9c7874', '45707bdc-3419-588f-8839-a3e6ecc2353e', 'bffd0990-5421-5cd3-9372-ad56a6ab76ce']::uuid[]) and i.course_id = 'b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid and i.created_by = '00000000-0000-4000-8000-000000000050' and r.authored_by = '00000000-0000-4000-8000-000000000050'
-  and i.current_revision = 1 and i.approved_revision = 1 and i.published_revision = 1 and md5(r.payload::text) = case i.id
+  and (i.current_revision = 1 or (i.id = any (array['61b95b8f-f9c1-5965-9f6d-fcc50bc8d58b', '3443c062-62db-5d2f-a660-b397447bc510', '77351ebb-fa2e-5645-bfa3-f6ac0768c789', '6d39e53e-081a-50b4-95f8-99556f9c7874', 'bffd0990-5421-5cd3-9372-ad56a6ab76ce']::uuid[]) and i.current_revision = 2)) and i.approved_revision = 1 and i.published_revision = 1 and md5(r.payload::text) = case i.id
     when '61b95b8f-f9c1-5965-9f6d-fcc50bc8d58b'::uuid then '653fe44bb936e25db2ab86b6857d7228'
     when '3443c062-62db-5d2f-a660-b397447bc510'::uuid then '5d13af27dda8cf7ade936cad637977f0'
     when 'c760f47d-4f05-5d85-94cb-b09e83244a1b'::uuid then '35aa8c2a6548dfb08297c3e035bbecea'
@@ -154,8 +170,9 @@ select is(private.study_guide('study_guide_fin_cm101_replacement', 'apply'), 'un
 select is(pg_temp.state('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid), (select state from snapshots where name = 'FIN-CM101 applied'), 'FIN-CM101: and changes nothing');
 savepoint edited_note;
 insert into public.managed_content_revisions (item_id, revision, payload, authored_by)
-  values ('61b95b8f-f9c1-5965-9f6d-fcc50bc8d58b', 2, '{"title":"Operator draft","body":"Draft"}', '11111111-1111-4111-8111-111111111111');
-update public.managed_content_items set current_revision = 2, lock_version = lock_version + 1 where id = '61b95b8f-f9c1-5965-9f6d-fcc50bc8d58b';
+  select id, current_revision + 1, '{"title":"Operator draft","body":"Draft"}'::jsonb, '11111111-1111-4111-8111-111111111111' from public.managed_content_items
+  where id = '61b95b8f-f9c1-5965-9f6d-fcc50bc8d58b';
+update public.managed_content_items set current_revision = current_revision + 1, lock_version = lock_version + 1 where id = '61b95b8f-f9c1-5965-9f6d-fcc50bc8d58b';
 insert into snapshots values ('FIN-CM101 edited note', pg_temp.state('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid));
 select throws_ok($$select private.study_guide('study_guide_fin_cm101_replacement', 'rollback')$$, 'P0001', 'Study guide FIN-CM101: the published notes, theory or overview are not the ones this import published', 'FIN-CM101: an edited note is refused');
 select is(pg_temp.state('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid), (select state from snapshots where name = 'FIN-CM101 edited note'), 'FIN-CM101: and nothing changed');
@@ -175,7 +192,7 @@ select is(private.study_guide('study_guide_fin_cm101_replacement', 'rollback'), 
 select is(pg_temp.keys('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid, 'note'), array['guide-topic:1', 'guide-topic:2', 'guide-topic:3', 'guide-topic:4', 'guide-topic:5', 'guide-topic:6', 'guide-topic:7']::text[], 'FIN-CM101: the 7 notes it replaced are published again');
 select is((select count(*)::integer from public.managed_content_items i join (values ('6fe4bfdf-202d-566e-9597-21e4a349eaef'::uuid, 1), ('599a330e-ba23-5695-98fd-8c984c53a482'::uuid, 2), ('150c1cf9-3a9b-57bb-b2b7-79032c7adb37'::uuid, 2), ('4a8fcf1a-67f4-5e57-bf59-0264c96a6fd2'::uuid, 2), ('760447c3-96ec-5f1d-bcef-f63159dae5eb'::uuid, 2), ('33f1b877-8422-5218-80ad-24714fceb473'::uuid, 2), ('0391c732-1d30-57f8-a8eb-4a2932506857'::uuid, 2)) retired(id, revision) on retired.id = i.id where i.current_revision = retired.revision and i.approved_revision = retired.revision and i.published_revision = retired.revision), 7, 'FIN-CM101: each at the revision it had');
 select is((select count(*)::integer from public.managed_content_items where id = any (array['61b95b8f-f9c1-5965-9f6d-fcc50bc8d58b', '3443c062-62db-5d2f-a660-b397447bc510', 'c760f47d-4f05-5d85-94cb-b09e83244a1b', '77351ebb-fa2e-5645-bfa3-f6ac0768c789', '2e410f6a-7cea-5abe-add3-7dc75c61395f', '6d39e53e-081a-50b4-95f8-99556f9c7874', '45707bdc-3419-588f-8839-a3e6ecc2353e', 'bffd0990-5421-5cd3-9372-ad56a6ab76ce']::uuid[]) and published_revision is null
-  and current_revision = 1 and approved_revision = 1), 8, 'FIN-CM101: its notes are unpublished, and none is deleted');
+  and (current_revision = 1 or (id = any (array['61b95b8f-f9c1-5965-9f6d-fcc50bc8d58b', '3443c062-62db-5d2f-a660-b397447bc510', '77351ebb-fa2e-5645-bfa3-f6ac0768c789', '6d39e53e-081a-50b4-95f8-99556f9c7874', 'bffd0990-5421-5cd3-9372-ad56a6ab76ce']::uuid[]) and current_revision = 2)) and approved_revision = 1), 8, 'FIN-CM101: its notes are unpublished, and none is deleted');
 select is((select count(distinct p.item_id)::integer from private.note_passages p join public.managed_content_items i on i.id = p.item_id and p.revision = i.published_revision where i.id = any (array['6fe4bfdf-202d-566e-9597-21e4a349eaef', '599a330e-ba23-5695-98fd-8c984c53a482', '150c1cf9-3a9b-57bb-b2b7-79032c7adb37', '4a8fcf1a-67f4-5e57-bf59-0264c96a6fd2', '760447c3-96ec-5f1d-bcef-f63159dae5eb', '33f1b877-8422-5218-80ad-24714fceb473', '0391c732-1d30-57f8-a8eb-4a2932506857']::uuid[])), 7, 'FIN-CM101: Campus Bot reads the notes it replaced again');
 select is(private.official_bank_fin_cm101_topic_names_revision('apply'), 'unchanged',
   'FIN-CM101: the bank revision that relinked the notes it replaced (20261130100100) stands as it left them');

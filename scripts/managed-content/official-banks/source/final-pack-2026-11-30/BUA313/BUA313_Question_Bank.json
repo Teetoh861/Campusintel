@@ -1,0 +1,1549 @@
+[
+ {
+  "id": "BUA313-001",
+  "topic": "1. Introduction to Innovation and Innovation Management",
+  "question": "Peter Drucker (1985) described innovation as:",
+  "options": {
+   "A": "The specific tool of entrepreneurs, the means by which they exploit change as an opportunity",
+   "B": "The discovery of new scientific knowledge in public and non-profit research laboratories",
+   "C": "The process of getting things done efficiently and effectively through and with other people",
+   "D": "The process of retaining some percentage of the value provided in every single transaction"
+  },
+  "answer": "A",
+  "explanation": "Drucker (1985) called innovation the specific tool of entrepreneurs, the means by which they exploit change as an opportunity. Getting things done through other people defines management, basic research discovers new scientific knowledge, and retaining a share of value in each transaction is value capture."
+ },
+ {
+  "id": "BUA313-002",
+  "topic": "1. Introduction to Innovation and Innovation Management",
+  "question": "The two parts of innovation are:",
+  "options": {
+   "A": "The planning of a new product, and the control of its production costs",
+   "B": "The generation of an idea or invention, and its successful commercialisation",
+   "C": "Basic research in a laboratory, and publication of the results in journals",
+   "D": "The registration of a patent, and the licensing of it to firms abroad"
+  },
+  "answer": "B",
+  "explanation": "Innovation has two parts: generating an idea or invention, and successfully commercialising it. Without the second part, an idea remains only an invention."
+ },
+ {
+  "id": "BUA313-003",
+  "topic": "1. Introduction to Innovation and Innovation Management",
+  "question": "An invention becomes an innovation only when:",
+  "options": {
+   "A": "It is developed inside a university research laboratory",
+   "B": "It is successfully commercialised or put into use",
+   "C": "It is described in a respected scientific journal",
+   "D": "It is granted a patent by the national patent office"
+  },
+  "answer": "B",
+  "explanation": "An invention becomes an innovation only when it is successfully commercialised (brought to market) or put into use. A patented or published invention that is never used is still not an innovation."
+ },
+ {
+  "id": "BUA313-004",
+  "topic": "1. Introduction to Innovation and Innovation Management",
+  "question": "In management, effectiveness means:",
+  "options": {
+   "A": "Monitoring performance against plans and correcting any deviations",
+   "B": "Doing things right, that is, getting the most output from the least input",
+   "C": "Doing the right things, that is, achieving the organisation's goals",
+   "D": "Arranging tasks, people and resources into a suitable structure"
+  },
+  "answer": "C",
+  "explanation": "Effectiveness is doing the right things: achieving the organisation's goals. Doing things right (most output from least input) is efficiency, monitoring against plans is controlling, and arranging tasks and people is organising."
+ },
+ {
+  "id": "BUA313-005",
+  "topic": "1. Introduction to Innovation and Innovation Management",
+  "question": "Arranging tasks, people and resources into a structure is the management function of:",
+  "options": {
+   "A": "Planning",
+   "B": "Leading",
+   "C": "Organising",
+   "D": "Controlling"
+  },
+  "answer": "C",
+  "explanation": "Organising arranges tasks, people and resources (structure). Planning sets goals, leading motivates and directs people, and controlling monitors performance against plans."
+ },
+ {
+  "id": "BUA313-006",
+  "topic": "1. Introduction to Innovation and Innovation Management",
+  "question": "Innovation management is best defined as the management of:",
+  "options": {
+   "A": "The value-adding and embodiment process along the entire business chain, to produce a new outcome",
+   "B": "Day-to-day operations so that existing products are produced at the lowest possible cost",
+   "C": "The research laboratory alone, kept separate from marketing, production and finance departments",
+   "D": "A firm's patents, trademarks and copyrights so that rival firms cannot copy any of its products"
+  },
+  "answer": "A",
+  "explanation": "Innovation management is the management of the value-adding and embodiment process along the entire business chain, and across the macro and micro infrastructures in which the firm is enmeshed, in order to produce a new outcome. It is wider than protecting IP, running a lab or cutting costs."
+ },
+ {
+  "id": "BUA313-007",
+  "topic": "1. Introduction to Innovation and Innovation Management",
+  "question": "Seen as an outcome, innovation is:",
+  "options": {
+   "A": "The profit a firm makes above its cost of capital from rent seeking",
+   "B": "The number of patents that a firm registers in any one financial year",
+   "C": "The process capacity that adds value to an activity, acting as an enabler",
+   "D": "The 'value added' embodied in products, services, thoughts and behaviours"
+  },
+  "answer": "D",
+  "explanation": "As an outcome, innovation is the 'value added' embodied in products, services, thoughts and behaviours. Seeing innovation as the process capacity that adds value (an enabler) is the other view: innovation as a value-adding process."
+ },
+ {
+  "id": "BUA313-008",
+  "topic": "1. Introduction to Innovation and Innovation Management",
+  "question": "Marks & Spencer, a clothing retailer, adding a food section is an example of a product that is:",
+  "options": {
+   "A": "New to the firm",
+   "B": "A product repositioning",
+   "C": "New to the world",
+   "D": "A product-line extension"
+  },
+  "answer": "A",
+  "explanation": "New to the firm: the product takes the firm into a new market or industry, although such products already exist elsewhere. New to the world would mean a product never seen before anywhere."
+ },
+ {
+  "id": "BUA313-009",
+  "topic": "1. Introduction to Innovation and Innovation Management",
+  "question": "Pepsi adding a pineapple flavour to its soft drinks is an example of:",
+  "options": {
+   "A": "A product-line extension",
+   "B": "A new-to-the-world product",
+   "C": "A new-to-the-firm product",
+   "D": "A product repositioning"
+  },
+  "answer": "A",
+  "explanation": "A product-line extension adds new items to a firm's current product line in a market it already serves, such as a new flavour of an existing drink."
+ },
+ {
+  "id": "BUA313-010",
+  "topic": "1. Introduction to Innovation and Innovation Management",
+  "question": "When an existing product is positioned for a new market or given a new use, the level of newness is:",
+  "options": {
+   "A": "New to the world",
+   "B": "Product-line extension",
+   "C": "Product improvement",
+   "D": "Product repositioning"
+  },
+  "answer": "D",
+  "explanation": "Product repositioning places an existing product in a new market or gives it a new use. Product improvement makes a better version of an existing product."
+ },
+ {
+  "id": "BUA313-011",
+  "topic": "1. Introduction to Innovation and Innovation Management",
+  "question": "Firms that do not innovate risk becoming obsolete mainly because:",
+  "options": {
+   "A": "Governments ban products that have been sold for over ten years",
+   "B": "Markets, technology and customer tastes keep changing over time",
+   "C": "Rent seeking is illegal in every country in the world today",
+   "D": "Patents on their existing products are cancelled after five years"
+  },
+  "answer": "B",
+  "explanation": "Markets, technology and customer tastes change, so firms that do not innovate become obsolete. Survival is one of the main reasons innovation matters."
+ },
+ {
+  "id": "BUA313-012",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "An entrepreneurial ecosystem is best described as:",
+  "options": {
+   "A": "The natural environment from which a firm sources raw materials and into which it disposes of waste",
+   "B": "A single firm's own research department that develops all of the firm's new products by itself",
+   "C": "A government agency that registers new businesses and issues trading licences to their owners",
+   "D": "A network of interconnected actors, institutions and resources that support new, innovative firms"
+  },
+  "answer": "D",
+  "explanation": "An entrepreneurial ecosystem is the network of interconnected actors, institutions and resources in a place that together support the creation and growth of new, innovative firms, such as the Lagos (Yaba) tech ecosystem."
+ },
+ {
+  "id": "BUA313-013",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "Venture capital, angel investors, banks and grants belong to which element of an entrepreneurial ecosystem?",
+  "options": {
+   "A": "Support institutions",
+   "B": "Human capital",
+   "C": "Finance",
+   "D": "Policy"
+  },
+  "answer": "C",
+  "explanation": "Finance covers venture capital, angel investors, banks and grants. Support institutions are incubators, accelerators and hubs; human capital is universities, skilled workers and training; policy is government support and regulation."
+ },
+ {
+  "id": "BUA313-014",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "Incubators, accelerators and hubs belong to which element of an entrepreneurial ecosystem?",
+  "options": {
+   "A": "Human capital",
+   "B": "Culture",
+   "C": "Support institutions",
+   "D": "Markets"
+  },
+  "answer": "C",
+  "explanation": "Support institutions include incubators, accelerators, hubs, professional services and infrastructure. Culture is about attitudes to risk and failure, and markets are customers and access to markets."
+ },
+ {
+  "id": "BUA313-015",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "In the lithium-ion battery story, who discovered key principles of the battery in 1979?",
+  "options": {
+   "A": "Steve Jobs",
+   "B": "Herb Kelleher",
+   "C": "John Goodenough",
+   "D": "Mark Zuckerberg"
+  },
+  "answer": "C",
+  "explanation": "John Goodenough discovered key principles of lithium-ion batteries in 1979. It stayed an academic curiosity until Sony developed a commercial version in the early 1990s."
+ },
+ {
+  "id": "BUA313-016",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "The main lesson of the lithium-ion battery story is that:",
+  "options": {
+   "A": "A single firm with enough money can develop any innovation alone",
+   "B": "Radical discoveries are always commercialised within one year",
+   "C": "Academic research has no value for industry or for business",
+   "D": "Innovation needs an ecosystem of different actors, not one genius"
+  },
+  "answer": "D",
+  "explanation": "Innovation needs an ecosystem: discovery (Goodenough), commercialisation (Sony) and later research, products and business models (Argonne, Tesla and others) came from different actors at each stage."
+ },
+ {
+  "id": "BUA313-017",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "A firm earns an economic profit when it makes:",
+  "options": {
+   "A": "Sales equal to its total costs, with nothing left",
+   "B": "Profit only from selling its fixed assets",
+   "C": "Profit above its cost of capital",
+   "D": "Revenue before any costs are deducted"
+  },
+  "answer": "C",
+  "explanation": "Economic profit is profit above the firm's cost of capital. A firm entirely at the mercy of supply and demand cannot earn one; it needs rent seeking or innovation."
+ },
+ {
+  "id": "BUA313-018",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "Earning returns by controlling or protecting an existing position, such as a regulatory advantage or a trusted brand, is called:",
+  "options": {
+   "A": "Rent seeking",
+   "B": "Basic research",
+   "C": "Sustaining innovation",
+   "D": "Disruptive innovation"
+  },
+  "answer": "A",
+  "explanation": "Rent seeking earns returns by controlling or protecting an existing position. Innovation is more valuable because it raises the productivity of capital and labour and creates new value."
+ },
+ {
+  "id": "BUA313-019",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "Which pair are examples of innovators who used existing technology to improve processes?",
+  "options": {
+   "A": "Mark Zuckerberg and Herb Kelleher",
+   "B": "John Goodenough and Steve Jobs",
+   "C": "Steve Jobs and Mark Zuckerberg",
+   "D": "Herb Kelleher and Sam Walton"
+  },
+  "answer": "D",
+  "explanation": "Herb Kelleher (Southwest Airlines) and Sam Walton (Walmart) used existing technology to improve processes. Steve Jobs and Mark Zuckerberg developed entirely new product categories."
+ },
+ {
+  "id": "BUA313-020",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "Under the Harvard Business Review's four approaches, solving a well-defined problem that needs a breakthrough, often with outside help (as in P&G's Connect and Develop), is:",
+  "options": {
+   "A": "Basic research",
+   "B": "Breakthrough innovation",
+   "C": "Sustaining innovation",
+   "D": "Disruptive innovation"
+  },
+  "answer": "B",
+  "explanation": "Breakthrough innovation solves a well-defined problem that needs a breakthrough, often with outside help, as P&G's Connect and Develop programme does."
+ },
+ {
+  "id": "BUA313-021",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "Under the Harvard Business Review's four approaches, disruptive innovation means:",
+  "options": {
+   "A": "Finding profitable uses for technologies that do not yet seem to have a viable market",
+   "B": "Discovering new scientific knowledge, usually in the public or non-profit sector",
+   "C": "Improving existing products with known technology for the firm's existing customers",
+   "D": "Solving a well-defined problem that needs a breakthrough, often with outside help"
+  },
+  "answer": "A",
+  "explanation": "Disruptive innovation finds profitable uses for technologies that do not yet seem to have a viable market, often with simpler and cheaper offerings. The other options describe basic research, sustaining innovation and breakthrough innovation."
+ },
+ {
+  "id": "BUA313-022",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "Steve Jobs had the idea of '1,000 songs in your pocket' long before the iPod, but had to wait for:",
+  "options": {
+   "A": "Sony to discover the lithium battery",
+   "B": "A new trademark",
+   "C": "A patent licence from Microsoft",
+   "D": "A suitable hard drive"
+  },
+  "answer": "D",
+  "explanation": "He had to wait for a suitable hard drive. A firm's approach defines its limits, so it must find the missing pieces elsewhere in the ecosystem."
+ },
+ {
+  "id": "BUA313-023",
+  "topic": "2. Managing Innovative Firms in Entrepreneurial Ecosystems",
+  "question": "Who should be held responsible for innovation in a firm?",
+  "options": {
+   "A": "Only the junior staff in the research and development unit",
+   "B": "Customers, because they decide which products succeed",
+   "C": "Outside consultants hired for each new innovation project",
+   "D": "Its leaders, because successful innovation starts at the top"
+  },
+  "answer": "D",
+  "explanation": "Successful innovation starts at the top: leaders set the vision, allocate resources and must be held responsible for innovation."
+ },
+ {
+  "id": "BUA313-024",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "The success of Guinness Nigeria's Orijin drink in the herbal/soft drink market, driven by a strong brand and persuasive marketing, is an example of:",
+  "options": {
+   "A": "Market-driven product innovation",
+   "B": "Philosophical innovation",
+   "C": "Technology-driven product innovation",
+   "D": "Political innovation"
+  },
+  "answer": "A",
+  "explanation": "Market-driven product innovation: a strong brand and persuasive marketing push the product, as with Orijin. Technology-driven product innovation comes from new technology, such as online, real-time banking."
+ },
+ {
+  "id": "BUA313-025",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "Banking moving from manual to automated to online, real-time services that customers can use from any branch or phone is an example of:",
+  "options": {
+   "A": "Market-driven innovation",
+   "B": "Technology-driven innovation",
+   "C": "Philosophical innovation",
+   "D": "Social innovation driven by migration"
+  },
+  "answer": "B",
+  "explanation": "This is technology-driven product (service) innovation: new technology changed how banking services are delivered."
+ },
+ {
+  "id": "BUA313-026",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "The UK Bribery Act 2010 and the Sarbanes–Oxley Act passed in the USA after the Enron scandal are examples of:",
+  "options": {
+   "A": "Social innovation",
+   "B": "Political innovation",
+   "C": "Philosophical innovation",
+   "D": "Process innovation"
+  },
+  "answer": "B",
+  "explanation": "Political innovation covers changes in legislation, institutional reforms, social direction and governance, such as the UK Bribery Act 2010 and the Sarbanes–Oxley Act."
+ },
+ {
+  "id": "BUA313-027",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "Process innovation comprises:",
+  "options": {
+   "A": "Changes in legislation, institutional reforms and governance",
+   "B": "Changes in the tastes, lifestyles, needs and aspirations of society",
+   "C": "New thinking about what society sees as right or wrong",
+   "D": "Administrative/managerial, operations and technological changes"
+  },
+  "answer": "D",
+  "explanation": "Process innovation is a change in the way a firm conducts its activities, made up of administrative/managerial, operations and technological changes. The other options describe social, political and philosophical innovation."
+ },
+ {
+  "id": "BUA313-028",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "Which statement about radical innovation is correct?",
+  "options": {
+   "A": "It consists of small, step-by-step improvements to existing products",
+   "B": "It is cheaper and less risky than incremental innovation",
+   "C": "It is a major break from existing practice, with high risk and uncertainty",
+   "D": "It is the most frequent type of innovation and builds on existing competences"
+  },
+  "answer": "C",
+  "explanation": "Radical innovation is a major break from existing products, technology or practice, with high risk and uncertainty; it may be competence-destroying but can bring large rewards. Incremental innovation is the frequent, low-risk, step-by-step kind."
+ },
+ {
+  "id": "BUA313-029",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "An architectural innovation:",
+  "options": {
+   "A": "Improves products along the dimensions existing customers already value",
+   "B": "Changes how the parts of a system are linked together",
+   "C": "Changes one part of a system while leaving the links between parts unchanged",
+   "D": "Discovers new scientific knowledge in a public research laboratory"
+  },
+  "answer": "B",
+  "explanation": "An architectural innovation changes how the parts of a system are linked together. A component (modular) innovation changes one part only, and improving along dimensions existing customers value is sustaining innovation."
+ },
+ {
+  "id": "BUA313-030",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "In Drucker's sources of innovation, 'the incongruous' means:",
+  "options": {
+   "A": "Changes in population size, age structure and income distribution",
+   "B": "A gap or weakness in an existing process that can be improved",
+   "C": "A discrepancy between what is and what everyone expects",
+   "D": "Unexpected success or failure, or an unexpected event"
+  },
+  "answer": "C",
+  "explanation": "The incongruous is a discrepancy between 'what is' and 'what everyone expects', between reality and assumptions about it. The other options describe process need, demographics and the unexpected."
+ },
+ {
+  "id": "BUA313-031",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "Which of Drucker's sources gives the most profound innovations but is the most problematic for entrepreneurs because of the long time lag before a marketable product?",
+  "options": {
+   "A": "Demographics",
+   "B": "Changes in perception",
+   "C": "New knowledge",
+   "D": "The unexpected"
+  },
+  "answer": "C",
+  "explanation": "New knowledge (the aeroplane, the telephone, penicillin) gives the most profound innovations but is the most problematic, because of the long time lag between new knowledge and a marketable product."
+ },
+ {
+  "id": "BUA313-032",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "Which three of Drucker's seven sources of innovation lie outside the firm or industry?",
+  "options": {
+   "A": "Demographics, changes in perception and new knowledge",
+   "B": "The unexpected, the incongruous and process need",
+   "C": "The unexpected, demographics and new knowledge",
+   "D": "Process need, industry structures and demographics"
+  },
+  "answer": "A",
+  "explanation": "Demographics, changes in perception and new knowledge lie outside the firm or industry (in society and science). The unexpected, the incongruous, process need and industry and market structures lie inside it."
+ },
+ {
+  "id": "BUA313-033",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "Under Rogers' factors affecting diffusion, how visible an innovation's results are to others is called:",
+  "options": {
+   "A": "Trialability",
+   "B": "Observability",
+   "C": "Compatibility",
+   "D": "Complexity"
+  },
+  "answer": "B",
+  "explanation": "Observability is how visible an innovation's results are to others. Trialability is whether it can be tried on a small scale, compatibility is fit with existing values and practices, and complexity is how hard it is to use."
+ },
+ {
+  "id": "BUA313-034",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "Using Rogers' adopter categories, what percentage of adopters are innovators and early adopters combined?",
+  "options": {
+   "A": "34%",
+   "B": "16%",
+   "C": "50%",
+   "D": "13.5%"
+  },
+  "answer": "B",
+  "explanation": "16%. Innovators are about 2.5% and early adopters about 13.5%, so together they are 2.5% + 13.5% = 16%. The early majority and late majority are 34% each, and laggards are 16%."
+ },
+ {
+  "id": "BUA313-035",
+  "topic": "3. Technological Innovation and the Diffusion of Innovation",
+  "question": "Cumulative adoption of an innovation over time usually follows:",
+  "options": {
+   "A": "A straight line that rises at the same rate from start to finish",
+   "B": "A curve that rises quickly at first and then falls back to zero",
+   "C": "An S-shaped curve: slow at first, then rapid, then levelling off",
+   "D": "A U-shaped curve: fast at first, then slow, then fast once again"
+  },
+  "answer": "C",
+  "explanation": "Cumulative adoption follows an S-shaped curve: slow at first, then rapid, then levelling off as the market is saturated."
+ },
+ {
+  "id": "BUA313-036",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "Modifying existing products (new features, sizes or versions) to meet new market needs is called:",
+  "options": {
+   "A": "Diversification into new markets",
+   "B": "Line extension",
+   "C": "Product extension",
+   "D": "Brand extension"
+  },
+  "answer": "C",
+  "explanation": "Product extension modifies existing products to meet new market needs. Line extension adds variants under the same brand, brand extension puts an existing brand on a new category, and diversification enters new products and new markets."
+ },
+ {
+  "id": "BUA313-037",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "Brand extension means:",
+  "options": {
+   "A": "Using an existing brand name on a new product category",
+   "B": "Entering new products and new markets at the same time",
+   "C": "Modifying existing products to meet new market needs",
+   "D": "Adding new flavours, sizes or colours to an existing product line"
+  },
+  "answer": "A",
+  "explanation": "Brand extension uses an existing brand name on a new product category, for example a drinks brand launching snacks under the same name. Adding flavours or sizes is line extension."
+ },
+ {
+  "id": "BUA313-038",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "Which is an advantage of being a first mover (pioneer)?",
+  "options": {
+   "A": "It enters when the market is mature and can compete mainly on cost",
+   "B": "It can learn from the mistakes made by the firms that entered before it",
+   "C": "It can win brand loyalty and scarce resources and set the standard",
+   "D": "It bears little cost and risk, because others have already tested the market"
+  },
+  "answer": "C",
+  "explanation": "A first mover can win brand loyalty and scarce resources and set the standard, though it bears high cost and risk. Learning from earlier entrants is the fast follower's advantage, and entering a mature market is the late entrant's position."
+ },
+ {
+  "id": "BUA313-039",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "Under Freeman's typology, a firm that does not want to be first but follows quickly and improves on the leader's innovation has which strategy?",
+  "options": {
+   "A": "Imitative",
+   "B": "Offensive",
+   "C": "Defensive",
+   "D": "Dependent"
+  },
+  "answer": "C",
+  "explanation": "A defensive strategy follows quickly and improves on the leader's innovation. An offensive firm aims to be first, an imitative firm copies established technology at lower cost, and a dependent firm innovates only when a parent or major customer asks."
+ },
+ {
+  "id": "BUA313-040",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "Under Freeman's typology, a satellite firm that innovates only at the request of a parent company or major customer has which strategy?",
+  "options": {
+   "A": "Offensive",
+   "B": "Opportunist",
+   "C": "Dependent",
+   "D": "Traditional"
+  },
+  "answer": "C",
+  "explanation": "A dependent strategy belongs to a satellite firm that innovates only at the request of a parent company or major customer. A traditional firm makes little change because its market does not demand it."
+ },
+ {
+  "id": "BUA313-041",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "Which statement correctly contrasts closed and open innovation?",
+  "options": {
+   "A": "Closed innovation relies on internal R&D and secrecy; open innovation also uses external ideas and paths to market",
+   "B": "Closed innovation shares all of its patents freely; open innovation keeps every idea secret inside the firm",
+   "C": "Closed innovation is used only by start-ups; open innovation is used only by government research laboratories",
+   "D": "Closed innovation uses only external ideas; open innovation relies only on internal R&D and on strict secrecy"
+  },
+  "answer": "A",
+  "explanation": "Closed innovation relies on internal R&D and secrecy, while open innovation (Chesbrough, 2003) uses external as well as internal ideas and paths to market."
+ },
+ {
+  "id": "BUA313-042",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "Tesla opened its patents in June 2014 mainly to:",
+  "options": {
+   "A": "Avoid paying renewal fees to the patent office",
+   "B": "Grow the electric-vehicle ecosystem",
+   "C": "Raise cash by selling its patents to rival carmakers",
+   "D": "Comply with a court order in a patent infringement case"
+  },
+  "answer": "B",
+  "explanation": "Tesla opened its patents in June 2014 to grow the electric-vehicle ecosystem, alongside its radical product innovation, vertical integration and direct sales."
+ },
+ {
+  "id": "BUA313-043",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "Konga built KXpress (logistics) and KongaPay (payments) to solve trust and delivery problems. This is an example of:",
+  "options": {
+   "A": "Licensing out its technology to rival e-commerce firms for royalties",
+   "B": "Diversification into cement, sugar and refining across Nigeria",
+   "C": "Opening its patents to grow the whole e-commerce ecosystem",
+   "D": "Vertical integration, building its own logistics and payment complements"
+  },
+  "answer": "D",
+  "explanation": "Konga used business model innovation and vertical integration, building its own complements (KXpress logistics and KongaPay payments) to solve trust and delivery problems."
+ },
+ {
+  "id": "BUA313-044",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "Innovation capability is best defined as:",
+  "options": {
+   "A": "A firm's ability to continuously turn knowledge and ideas into new products, processes and systems",
+   "B": "A firm's legal right to stop other firms from copying any of its new products and processes",
+   "C": "The total amount a firm spends on research and development in a single financial year",
+   "D": "The number of patents a firm holds at any one time, as shown in its annual report"
+  },
+  "answer": "A",
+  "explanation": "Innovation capability is a firm's ability to continuously turn knowledge and ideas into new products, processes and systems that benefit the firm and its stakeholders. R&D spending and patent counts are only indicators of it."
+ },
+ {
+  "id": "BUA313-045",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "When measuring innovation capability, the percentage of revenue from products launched in the last 3–5 years is:",
+  "options": {
+   "A": "An input indicator",
+   "B": "A process indicator",
+   "C": "A culture indicator",
+   "D": "An outcome indicator"
+  },
+  "answer": "D",
+  "explanation": "Revenue from recently launched products is an outcome indicator, with market share growth and customer satisfaction. R&D spending is an input indicator, time to market is a process indicator, and employee engagement is a culture indicator."
+ },
+ {
+  "id": "BUA313-046",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "The first step in measuring innovation capability is to:",
+  "options": {
+   "A": "Define objectives: what the firm wants innovation to achieve",
+   "B": "Report the findings to management and act on them",
+   "C": "Compare the results with targets and with competitors",
+   "D": "Collect data through records, surveys and interviews"
+  },
+  "answer": "A",
+  "explanation": "The first step is to define objectives: what the firm wants innovation to achieve. Then the firm chooses dimensions, selects indicators, collects data, analyses and benchmarks, and reports and acts."
+ },
+ {
+  "id": "BUA313-047",
+  "topic": "4. Innovation Strategy and Innovation Capabilities",
+  "question": "'Will customers want it, and at what price?' describes which kind of innovation uncertainty?",
+  "options": {
+   "A": "Technological uncertainty",
+   "B": "Market uncertainty",
+   "C": "Organisational uncertainty",
+   "D": "Competitive uncertainty"
+  },
+  "answer": "B",
+  "explanation": "Market uncertainty asks whether customers will want the innovation and at what price. Technological uncertainty asks whether it will work, and competitive uncertainty asks how rivals will respond."
+ },
+ {
+  "id": "BUA313-048",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "Mark Granovetter (1985) argued that:",
+  "options": {
+   "A": "Economic activity is embedded in relationships between people",
+   "B": "Firms should rely only on internal R&D and keep their ideas secret",
+   "C": "Dense networks always give more new information than sparse ones",
+   "D": "Graph theory does not help explain how information flows in networks"
+  },
+  "answer": "A",
+  "explanation": "Granovetter (1985) argued that economic activity is embedded in relationships between people, which is why networking matters to entrepreneurs."
+ },
+ {
+  "id": "BUA313-049",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "According to Granovetter's 'The Strength of Weak Ties' (1973), weak ties are valuable because they bring:",
+  "options": {
+   "A": "Complete control over the flow of information in a network",
+   "B": "New, non-redundant information from other social circles",
+   "C": "The same information that a person's close friends already have",
+   "D": "Trust, support and the transfer of complex tacit knowledge"
+  },
+  "answer": "B",
+  "explanation": "Weak ties (acquaintances) bring new, non-redundant information from other social circles, such as job leads and new ideas. Trust and tacit knowledge transfer come from strong ties."
+ },
+ {
+  "id": "BUA313-050",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "A team leader bridges the marketing, engineering and customer service departments, which do not normally talk to each other, to develop a new product. This exploits:",
+  "options": {
+   "A": "Structural holes",
+   "B": "Strong ties",
+   "C": "Network density",
+   "D": "Homophily"
+  },
+  "answer": "A",
+  "explanation": "Bridging gaps between unconnected groups exploits structural holes (Burt, 1992). The broker gains early access to diverse information and control over its flow."
+ },
+ {
+  "id": "BUA313-051",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "Misinformation is spreading fast in a dense social media network. The most effective way to slow it is to:",
+  "options": {
+   "A": "Leave the information to spread and correct it after it has peaked",
+   "B": "Add more ties so that the network becomes even denser than before",
+   "C": "Cut every weak tie between the network and other social circles",
+   "D": "Identify the central nodes and give them accurate information"
+  },
+  "answer": "D",
+  "explanation": "Identify the central nodes and give them accurate information: central nodes have many ties and reach many others, so correcting them slows the misinformation fastest."
+ },
+ {
+  "id": "BUA313-052",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "Which network features best support breakthrough innovation, which needs both diverse information and rapid sharing of knowledge?",
+  "options": {
+   "A": "Low density, weak ties and a centralised structure",
+   "B": "High density, strong ties and a centralised structure",
+   "C": "Low density, strong ties and a centralised structure",
+   "D": "High density, weak ties and a decentralised structure"
+  },
+  "answer": "D",
+  "explanation": "High density, weak ties and a decentralised structure: density spreads knowledge quickly, weak ties bring diverse new information, and decentralisation stops any single node becoming a bottleneck."
+ },
+ {
+  "id": "BUA313-053",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "Which statement correctly links graph theory, structural holes theory and social capital theory?",
+  "options": {
+   "A": "Graph theory is the mathematical foundation of network structure and information flow; structural holes theory stresses brokerage; social capital theory says dense connections aid resource acquisition",
+   "B": "Graph theory does not help to explain information flow; structural holes theory stresses dense ties; social capital theory says that sparse networks always give the most resources",
+   "C": "Graph theory explains only physical distance; structural holes theory says brokers lose information; social capital theory says strong ties never support trust or cooperation",
+   "D": "Graph theory applies only to computer networks; structural holes theory stresses closure; social capital theory says that network ties have no effect on a firm's access to resources"
+  },
+  "answer": "A",
+  "explanation": "Graph theory provides the mathematical foundation for network structure and information flow, structural holes theory stresses the advantages of a brokerage position, and social capital theory suggests dense connections help resource acquisition through trust and cooperation. Graph theory applies to all networks, including social networks, and does help explain how information flows."
+ },
+ {
+  "id": "BUA313-054",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "In social network analysis, homophily is:",
+  "options": {
+   "A": "The proportion of possible ties that actually exist",
+   "B": "The tendency to connect with people similar to oneself",
+   "C": "Control of information flow by a few central nodes",
+   "D": "A gap between groups that are not connected to each other"
+  },
+  "answer": "B",
+  "explanation": "Homophily is the tendency to connect with people similar to oneself. The other options describe network density, a structural hole and centralisation."
+ },
+ {
+  "id": "BUA313-055",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "Network density is:",
+  "options": {
+   "A": "The physical distance between the members of a network",
+   "B": "The number of central nodes that control the flow of information",
+   "C": "The number of weak ties a person has outside the firm",
+   "D": "The proportion of possible ties that actually exist"
+  },
+  "answer": "D",
+  "explanation": "Network density is the proportion of possible ties that actually exist. High density spreads information and trust quickly, but much of the information is redundant."
+ },
+ {
+  "id": "BUA313-056",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "Entrepreneurs who share a hub and become clients or suppliers to one another form which kind of network by spatial distance?",
+  "options": {
+   "A": "Weak-tie network",
+   "B": "Dispersed network",
+   "C": "Physical proximity",
+   "D": "Regional network"
+  },
+  "answer": "C",
+  "explanation": "Physical proximity: members are close together, as in a shared hub, and build informal links. A dispersed network connects people around the world, mostly via the internet."
+ },
+ {
+  "id": "BUA313-057",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "A fintech wants to practise open innovation. Which action would undermine that aim?",
+  "options": {
+   "A": "Licensing out its unused internal technology through spin-offs",
+   "B": "Crowdsourcing new product ideas from customers on an online platform",
+   "C": "Licensing in technology developed by universities and start-ups",
+   "D": "Setting up an internal R&D unit that does only proprietary research"
+  },
+  "answer": "D",
+  "explanation": "An internal R&D unit focused only on proprietary research, to keep full control of intellectual property, is closed innovation and undermines open innovation. Licensing in, crowdsourcing and licensing out are open innovation."
+ },
+ {
+  "id": "BUA313-058",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "Which of these is an example of outbound open innovation?",
+  "options": {
+   "A": "Licensing in technology from universities and research labs",
+   "B": "Licensing out internal technology or creating spin-offs",
+   "C": "Crowdsourcing new ideas from the public through a platform",
+   "D": "Partnering with start-ups to bring their ideas into the firm"
+  },
+  "answer": "B",
+  "explanation": "Outbound open innovation takes internal ideas to market through others, by licensing out or spin-offs. Licensing in, crowdsourcing and partnering to bring ideas in are inbound open innovation."
+ },
+ {
+  "id": "BUA313-059",
+  "topic": "5. Collaboration and Networks for Innovation",
+  "question": "Social capital is:",
+  "options": {
+   "A": "The money that shareholders invest in a firm when it is first formed",
+   "B": "The mathematical representation of networks as vertices and edges",
+   "C": "The resources embedded in a person's or firm's network of relationships",
+   "D": "The share of profit that a firm gives to charities in its community"
+  },
+  "answer": "C",
+  "explanation": "Social capital is the resources embedded in a person's or firm's network of relationships: trust, information, cooperation and norms. Representing networks as vertices and edges is graph theory."
+ },
+ {
+  "id": "BUA313-060",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "The main purpose of market research in new product development is to:",
+  "options": {
+   "A": "Identify customer needs and preferences",
+   "B": "Choose the auditors who will check the launch budget",
+   "C": "Register patents on the new product before it is launched",
+   "D": "Decide how much to pay the engineers who build the prototype"
+  },
+  "answer": "A",
+  "explanation": "Market research in NPD identifies customer needs and preferences, tests concepts and prototypes, estimates demand, helps set prices and reduces the risk of failure."
+ },
+ {
+  "id": "BUA313-061",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "A project manager wants the team to visualise the project schedule, with each activity's start, duration and finish shown against a timeline. The best tool is:",
+  "options": {
+   "A": "Six Sigma",
+   "B": "A fishbone diagram",
+   "C": "Pareto analysis",
+   "D": "A Gantt chart"
+  },
+  "answer": "D",
+  "explanation": "A Gantt chart is a bar chart showing activities against a timeline, so the team can visualise the schedule. Six Sigma reduces defects, and fishbone diagrams and Pareto analysis are quality tools."
+ },
+ {
+  "id": "BUA313-062",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "Which project management approach emphasises flexibility, short iterative cycles and adaptation to change?",
+  "options": {
+   "A": "Critical path method",
+   "B": "Agile",
+   "C": "Lean",
+   "D": "Six Sigma"
+  },
+  "answer": "B",
+  "explanation": "Agile is iterative and flexible, with short cycles (sprints), frequent customer feedback and adaptation to change. Waterfall is linear and sequential, and Lean eliminates waste."
+ },
+ {
+  "id": "BUA313-063",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "Which way of organising R&D teams emphasises interdisciplinary collaboration and flexibility?",
+  "options": {
+   "A": "Cross-functional",
+   "B": "Functional",
+   "C": "Centralised",
+   "D": "Decentralised"
+  },
+  "answer": "A",
+  "explanation": "Cross-functional teams bring members from different departments (R&D, marketing, production, finance) together, emphasising interdisciplinary collaboration and flexibility. Functional teams group specialists by discipline."
+ },
+ {
+  "id": "BUA313-064",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "A linear, sequential approach in which each phase (requirements, design, build, test, deploy) is finished before the next starts is:",
+  "options": {
+   "A": "Waterfall",
+   "B": "Agile",
+   "C": "Lean",
+   "D": "Kanban"
+  },
+  "answer": "A",
+  "explanation": "Waterfall is linear and sequential, finishing each phase before the next; it suits stable, well-defined projects. Agile is iterative."
+ },
+ {
+  "id": "BUA313-065",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "In Robert Cooper's Stage-Gate approach, the decisions made at each gate are:",
+  "options": {
+   "A": "Plan, do, check or act",
+   "B": "Sort, shine or standardise",
+   "C": "Go, kill, hold or recycle",
+   "D": "Define, measure or analyse"
+  },
+  "answer": "C",
+  "explanation": "Stage-Gate divides NPD into stages separated by gates, where the decision is go, kill, hold or recycle. Plan-do-check-act is Deming's cycle, and define-measure-analyse is part of Six Sigma's DMAIC."
+ },
+ {
+  "id": "BUA313-066",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "In the new product development process, building prototypes and testing them technically takes place at which stage?",
+  "options": {
+   "A": "Product development",
+   "B": "Commercialisation",
+   "C": "Test marketing",
+   "D": "Idea screening"
+  },
+  "answer": "A",
+  "explanation": "Product development is the stage where prototypes are built and tested technically. Test marketing launches the product in a limited market, and commercialisation is the full-scale launch."
+ },
+ {
+  "id": "BUA313-067",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "Which NPD stage comes immediately before commercialisation?",
+  "options": {
+   "A": "Test marketing",
+   "B": "Business analysis",
+   "C": "Concept development and testing",
+   "D": "Idea screening"
+  },
+  "answer": "A",
+  "explanation": "Test marketing (launching in a limited market) comes immediately before commercialisation, the full-scale launch."
+ },
+ {
+  "id": "BUA313-068",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "Services cannot be stored for later sale. This feature of services is called:",
+  "options": {
+   "A": "Intangibility",
+   "B": "Perishability",
+   "C": "Variability",
+   "D": "Inseparability"
+  },
+  "answer": "B",
+  "explanation": "Perishability means services cannot be stored. Intangibility means they cannot be touched, inseparability means they are produced and consumed at the same time, and variability means quality depends on who delivers them."
+ },
+ {
+  "id": "BUA313-069",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "Mapping every step of a new service's delivery, front office and back office, is done with a:",
+  "options": {
+   "A": "Gantt chart",
+   "B": "Service blueprint",
+   "C": "Kanban card",
+   "D": "Bill of materials"
+  },
+  "answer": "B",
+  "explanation": "A service blueprint maps every step of service delivery, front office and back office. A bill of materials lists the materials in a product."
+ },
+ {
+  "id": "BUA313-070",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "Applied research is research that:",
+  "options": {
+   "A": "Discovers new knowledge with no use in view",
+   "B": "Seeks knowledge for a specific use",
+   "C": "Turns knowledge into products and processes",
+   "D": "Tests products in one market"
+  },
+  "answer": "B",
+  "explanation": "Applied research seeks knowledge for a specific use. Basic research seeks new knowledge, and development turns knowledge into products and processes."
+ },
+ {
+  "id": "BUA313-071",
+  "topic": "6. Managing Product and Service Innovation",
+  "question": "Skunkworks are:",
+  "options": {
+   "A": "Large central laboratories focused on long-term research",
+   "B": "Specialists grouped by discipline in one department",
+   "C": "Teams that test a product in a limited market",
+   "D": "Small autonomous teams working on innovation"
+  },
+  "answer": "D",
+  "explanation": "Skunkworks are small autonomous teams. A central lab focused on long-term research is centralised R&D, and specialists grouped by discipline form a functional structure."
+ },
+ {
+  "id": "BUA313-072",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "The four main types of intellectual property are:",
+  "options": {
+   "A": "Trademarks, patents, standards and trade secrets",
+   "B": "Patents, licences, franchises and copyrights",
+   "C": "Trademarks, patents, copyrights and design rights",
+   "D": "Copyrights, brands, dominant designs and standards"
+  },
+  "answer": "C",
+  "explanation": "The four main types of IP are trademarks, patents, copyrights and design rights. Standards, licences and franchises are not types of IP."
+ },
+ {
+  "id": "BUA313-073",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "The UK Intellectual Property Office describes a patent as:",
+  "options": {
+   "A": "A right that protects the appearance of a product, such as its shape, colour, texture and materials",
+   "B": "A deal between the inventor and the state: a short-term monopoly in return for making the invention public",
+   "C": "A sign or distinctive mark that identifies a product as coming from a source and differentiates it from others",
+   "D": "An automatic right that arises without registration and protects the expression of an idea, not the idea itself"
+  },
+  "answer": "B",
+  "explanation": "A patent is 'a deal between the inventor and the state', giving a short-term monopoly in return for making the invention public. The other options describe copyright, a trademark and design rights."
+ },
+ {
+  "id": "BUA313-074",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "The patent condition that the invention must not be obvious to someone skilled in that technology is:",
+  "options": {
+   "A": "Industrial application",
+   "B": "Inventive step",
+   "C": "Not in an excluded area",
+   "D": "Novelty"
+  },
+  "answer": "B",
+  "explanation": "Inventive step requires that the invention is not obvious to someone skilled in the technology: a genuine advance, not an obvious change. Novelty requires that it is new, with no prior public disclosure."
+ },
+ {
+  "id": "BUA313-075",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "The patent condition of novelty requires that:",
+  "options": {
+   "A": "There is no prior public disclosure of the invention, even by the inventor, before filing",
+   "B": "The invention is not a scientific theory or a computer program as such",
+   "C": "The invention is not obvious to someone skilled in that technology",
+   "D": "The invention can be made or used in some kind of industry"
+  },
+  "answer": "A",
+  "explanation": "Novelty means the invention must be new, with no prior public disclosure (even by the inventor) before filing. The other options are the other conditions: industrial application, inventive step and not being in an excluded area."
+ },
+ {
+  "id": "BUA313-076",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "Under UK practice, after the initial patent filing the inventor has how long to complete the full application?",
+  "options": {
+   "A": "6 months",
+   "B": "12 months",
+   "C": "3 years",
+   "D": "20 years"
+  },
+  "answer": "B",
+  "explanation": "12 months. After the initial filing the inventor has 12 months to complete the full application, and may use the term 'patent pending' and disclose the invention publicly. 20 years is the maximum life of a UK patent."
+ },
+ {
+  "id": "BUA313-077",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "Copyright arises:",
+  "options": {
+   "A": "Only after registration at the Patents and Designs Registry",
+   "B": "Only after registration with WIPO",
+   "C": "Automatically, without registration",
+   "D": "Only once the work is marked with ©"
+  },
+  "answer": "C",
+  "explanation": "Copyright arises automatically, without registration. Marking a work with ©, the owner's name and year is advised, but it is not what creates the right."
+ },
+ {
+  "id": "BUA313-078",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "Copyright protects:",
+  "options": {
+   "A": "The idea behind a work, not the way it is expressed",
+   "B": "The expression of an idea, not the idea itself",
+   "C": "The names and titles of products and businesses",
+   "D": "The shape, colour and texture of a product"
+  },
+  "answer": "B",
+  "explanation": "Copyright protects the expression, not the idea behind it, and not names or titles (better protected by trademarks). A product's appearance is protected by design rights."
+ },
+ {
+  "id": "BUA313-079",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "In Nigeria, a trademark is registered and then renewed once. For how many years in total is it protected?",
+  "options": {
+   "A": "21 years",
+   "B": "14 years",
+   "C": "7 years",
+   "D": "35 years"
+  },
+  "answer": "A",
+  "explanation": "21 years. Under the Trade Marks Act, registration lasts 7 years and is renewable for periods of 14 years, so 7 + 14 = 21 years."
+ },
+ {
+  "id": "BUA313-080",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "In Nigeria, a registered design lasts 5 years and is renewable twice. What is the maximum period of protection?",
+  "options": {
+   "A": "10 years",
+   "B": "25 years",
+   "C": "20 years",
+   "D": "15 years"
+  },
+  "answer": "D",
+  "explanation": "15 years. Under the Patents and Designs Act, a registered design lasts 5 years and can be renewed twice: 5 + 5 + 5 = 15 years. 25 years is the UK maximum for a registered design, and 20 years is the life of a Nigerian patent."
+ },
+ {
+  "id": "BUA313-081",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "After a dominant design emerges, competition in the industry shifts mainly towards:",
+  "options": {
+   "A": "Basic research in public laboratories",
+   "B": "Process innovation and cost",
+   "C": "Rent seeking",
+   "D": "Product innovation between rival designs"
+  },
+  "answer": "B",
+  "explanation": "Once a dominant design (Utterback and Abernathy) is accepted as the market standard, competition shifts from product innovation to process innovation and cost."
+ },
+ {
+  "id": "BUA313-082",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "In patent analysis, how often a patent is cited by later patents (forward citations) is used as a measure of the patent's:",
+  "options": {
+   "A": "Breadth of protection",
+   "B": "Importance",
+   "C": "Commercial value across countries",
+   "D": "Speed of innovation"
+  },
+  "answer": "B",
+  "explanation": "Forward citations measure a patent's importance. Breadth of protection is shown by the number of claims, speed of innovation by technology cycle time, and commercial value by patent family size."
+ },
+ {
+  "id": "BUA313-083",
+  "topic": "7. Intellectual Property Rights and Standards",
+  "question": "An unregistered trademark can still be protected through:",
+  "options": {
+   "A": "An unregistered design right",
+   "B": "Moral rights",
+   "C": "The law of passing off",
+   "D": "The Patent Cooperation Treaty"
+  },
+  "answer": "C",
+  "explanation": "The law of passing off can protect an unregistered mark, although registration gives the strongest protection and lets the owner sue for infringement."
+ },
+ {
+  "id": "BUA313-084",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "Process innovation is best defined as:",
+  "options": {
+   "A": "A brand-new product that has never been seen anywhere in the world before",
+   "B": "A change in the law that affects how all firms in an industry must operate",
+   "C": "Finding a new market or a new use for an existing product that the firm sells",
+   "D": "A new or significantly improved way of producing or delivering a product or service"
+  },
+  "answer": "D",
+  "explanation": "Process innovation is a new or significantly improved way of producing or delivering a product or service, aiming to lower costs and raise quality, speed and flexibility."
+ },
+ {
+  "id": "BUA313-085",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "Six Sigma aims to reduce defects to about:",
+  "options": {
+   "A": "3.4 defects per thousand opportunities",
+   "B": "34 defects per hundred opportunities",
+   "C": "3.4 defects per million opportunities",
+   "D": "Zero defects in every batch at all times"
+  },
+  "answer": "C",
+  "explanation": "Six Sigma is a data-driven method that reduces defects and variation to about 3.4 defects per million opportunities, using DMAIC."
+ },
+ {
+  "id": "BUA313-086",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "In Six Sigma, DMAIC stands for:",
+  "options": {
+   "A": "Define, Manage, Act, Inspect, Check",
+   "B": "Define, Measure, Analyse, Improve, Control",
+   "C": "Design, Make, Assemble, Inspect, Correct",
+   "D": "Decide, Measure, Approve, Implement, Close"
+  },
+  "answer": "B",
+  "explanation": "DMAIC stands for Define, Measure, Analyse, Improve and Control."
+ },
+ {
+  "id": "BUA313-087",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "Deming's PDCA cycle stands for:",
+  "options": {
+   "A": "Prepare, Deliver, Count, Adjust",
+   "B": "Plan, Do, Count, Act",
+   "C": "Produce, Distribute, Collect, Analyse",
+   "D": "Plan, Do, Check, Act"
+  },
+  "answer": "D",
+  "explanation": "PDCA is Plan, Do, Check, Act, repeated continuously as part of continuous improvement."
+ },
+ {
+  "id": "BUA313-088",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "Material requirements planning (MRP) uses which three inputs to calculate what materials are needed, how many and when?",
+  "options": {
+   "A": "Patent records, trademark registers and design rights",
+   "B": "Competitors' prices, advertising budgets and market share",
+   "C": "The production schedule, the bill of materials and inventory records",
+   "D": "Customer complaints, sales targets and staff rotas"
+  },
+  "answer": "C",
+  "explanation": "MRP uses the production schedule, the bill of materials and inventory records to calculate what materials are needed, how many and when."
+ },
+ {
+  "id": "BUA313-089",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "Enterprise resource planning (ERP) is a system that:",
+  "options": {
+   "A": "Uses signal cards to pull production through the plant",
+   "B": "Schedules the arrival of materials exactly when needed",
+   "C": "Integrates all business functions in one system",
+   "D": "Plans only the materials needed for production"
+  },
+  "answer": "C",
+  "explanation": "ERP integrates all business functions (finance, HR, procurement, production, sales) in one system, for example SAP or Oracle. MRP plans materials only, JIT times deliveries, and kanban uses signal cards."
+ },
+ {
+  "id": "BUA313-090",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "Lean production was pioneered by:",
+  "options": {
+   "A": "Southwest Airlines",
+   "B": "Apple",
+   "C": "Walmart",
+   "D": "Toyota"
+  },
+  "answer": "D",
+  "explanation": "Lean production was pioneered by Toyota through the Toyota Production System, which seeks to eliminate waste (muda)."
+ },
+ {
+  "id": "BUA313-091",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "Which of these is one of the seven classic wastes in lean production?",
+  "options": {
+   "A": "Over-processing",
+   "B": "Kaizen",
+   "C": "Poka-yoke",
+   "D": "Continuous improvement"
+  },
+  "answer": "A",
+  "explanation": "Over-processing is one of the seven classic wastes: overproduction, waiting, transport, over-processing, inventory, motion and defects. Kaizen and poka-yoke are lean tools, and continuous improvement is what kaizen means."
+ },
+ {
+  "id": "BUA313-092",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "In lean production, poka-yoke means:",
+  "options": {
+   "A": "Mistake-proofing",
+   "B": "Signal cards that pull production",
+   "C": "Waste (muda)",
+   "D": "Sort, set in order, shine, standardise, sustain"
+  },
+  "answer": "A",
+  "explanation": "Poka-yoke means mistake-proofing. Signal cards are kanban, sort-set-shine-standardise-sustain is 5S, and waste (muda) is what lean seeks to eliminate."
+ },
+ {
+  "id": "BUA313-093",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "A pull system in lean production means:",
+  "options": {
+   "A": "Holding large buffer stocks",
+   "B": "Producing only what customers demand",
+   "C": "Producing goods to stock before any orders arrive",
+   "D": "Pushing as much output as possible to retailers"
+  },
+  "answer": "B",
+  "explanation": "A pull system produces only what customers demand, rather than pushing goods to stock."
+ },
+ {
+  "id": "BUA313-094",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "Concurrent engineering, doing design and process planning at the same time, is an example of:",
+  "options": {
+   "A": "Internal integration",
+   "B": "Product repositioning",
+   "C": "External integration",
+   "D": "Automation"
+  },
+  "answer": "A",
+  "explanation": "Concurrent engineering links functions inside the firm, so it is internal integration, along with cross-functional teams and ERP. External integration links the firm with suppliers and customers."
+ },
+ {
+  "id": "BUA313-095",
+  "topic": "8. Innovation in Operations and Processes",
+  "question": "Vendor-managed inventory and electronic data interchange with suppliers are examples of:",
+  "options": {
+   "A": "External integration",
+   "B": "Internal integration",
+   "C": "Concurrent engineering",
+   "D": "Total Quality Management"
+  },
+  "answer": "A",
+  "explanation": "External integration links operations with suppliers and customers across the supply chain, for example through vendor-managed inventory, electronic data interchange and collaborative planning."
+ },
+ {
+  "id": "BUA313-096",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "Knowledge management can be defined as:",
+  "options": {
+   "A": "The storage of all of a company's documents in one secure filing room at its head office",
+   "B": "The protection of a firm's ideas through patents, trademarks, copyrights and design rights",
+   "C": "The creation, evolution, exchange and application of new ideas into marketable goods and services",
+   "D": "The training of new staff in the firm's rules and procedures during their first month"
+  },
+  "answer": "C",
+  "explanation": "Knowledge management is the creation, evolution, exchange and application of new ideas into marketable goods and services, leading to the success of an organisation."
+ },
+ {
+  "id": "BUA313-097",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "Tacit knowledge is:",
+  "options": {
+   "A": "Knowledge of production methods built through the firm's specific investments",
+   "B": "Personal expertise, experience and skills that are hard to articulate or transfer",
+   "C": "Formal, documented knowledge such as manuals, data and technical specifications",
+   "D": "Knowledge of customers' needs, demands and requirements and their processes"
+  },
+  "answer": "B",
+  "explanation": "Tacit knowledge is the personal expertise, experience, skills, ideas and values of employees and managers; it is hard to articulate, document or transfer. The other options describe explicit, market and technological knowledge."
+ },
+ {
+  "id": "BUA313-098",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "Which of these is an example of explicit knowledge?",
+  "options": {
+   "A": "A salesperson's instinct for reading a customer's mood",
+   "B": "An engineer's feel for when a machine is about to fail",
+   "C": "A manager's personal values",
+   "D": "A technical specification manual"
+  },
+  "answer": "D",
+  "explanation": "A technical specification manual is formal, documented knowledge that is easy to share, so it is explicit knowledge. An engineer's feel for a machine, a salesperson's instinct and a manager's personal values are tacit knowledge."
+ },
+ {
+  "id": "BUA313-099",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "Market knowledge helps innovation because it:",
+  "options": {
+   "A": "Provides customer feedback on needs and requirements",
+   "B": "Makes a firm's production methods impossible to copy",
+   "C": "Is the same thing as a firm's technological knowledge",
+   "D": "Replaces the need for any research and development"
+  },
+  "answer": "A",
+  "explanation": "Market knowledge provides customer feedback on needs and requirements, helps assess the value of new products and services, and improves communication and collaboration with customers."
+ },
+ {
+  "id": "BUA313-100",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "Technological knowledge is difficult to copy and hard to transfer because:",
+  "options": {
+   "A": "It concerns only customers' needs, which change too quickly to be copied",
+   "B": "It is always protected by patents registered in every country of the world",
+   "C": "It is written down in manuals that are kept in a locked room in the firm",
+   "D": "It is built through specific investments, not from generally available knowledge"
+  },
+  "answer": "D",
+  "explanation": "Technological knowledge (of production methods and tools) is hard to copy and transfer because it is built through specific investments, not from generally available knowledge."
+ },
+ {
+  "id": "BUA313-101",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "Michael Polanyi's phrase 'we can know more than we can tell' describes:",
+  "options": {
+   "A": "Absorptive capacity",
+   "B": "Explicit knowledge",
+   "C": "Tacit knowledge",
+   "D": "Homophily"
+  },
+  "answer": "C",
+  "explanation": "Polanyi first described tacit knowledge, the personal know-how that is hard to put into words."
+ },
+ {
+  "id": "BUA313-102",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "In the SECI model (Nonaka and Takeuchi, 1995), putting know-how into words, models and documents is:",
+  "options": {
+   "A": "Socialisation: tacit to tacit",
+   "B": "Externalisation: tacit to explicit",
+   "C": "Internalisation: explicit to tacit",
+   "D": "Combination: explicit to explicit"
+  },
+  "answer": "B",
+  "explanation": "Externalisation converts tacit knowledge into explicit knowledge by putting know-how into words, models and documents."
+ },
+ {
+  "id": "BUA313-103",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "In the SECI model, an apprentice learning by working side by side with an experienced craftsman is an example of:",
+  "options": {
+   "A": "Externalisation",
+   "B": "Internalisation",
+   "C": "Combination",
+   "D": "Socialisation"
+  },
+  "answer": "D",
+  "explanation": "Socialisation is tacit-to-tacit conversion through shared experience, such as apprenticeship and working side by side."
+ },
+ {
+  "id": "BUA313-104",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "Absorptive capacity (Cohen and Levinthal, 1990) is a firm's ability to:",
+  "options": {
+   "A": "Store large amounts of explicit knowledge in databases, intranets and knowledge repositories",
+   "B": "Keep its own knowledge secret so that rival firms are unable to absorb or copy it",
+   "C": "Absorb the losses from failed innovation projects without going bankrupt or closing down",
+   "D": "Recognise the value of new external knowledge, assimilate it and apply it to commercial ends"
+  },
+  "answer": "D",
+  "explanation": "Absorptive capacity is a firm's ability to recognise the value of new external knowledge, assimilate it and apply it to commercial ends."
+ },
+ {
+  "id": "BUA313-105",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "A firm's absorptive capacity depends mainly on:",
+  "options": {
+   "A": "The size of its advertising budget",
+   "B": "Its prior related knowledge",
+   "C": "The age of its managers",
+   "D": "The number of patents its rivals hold"
+  },
+  "answer": "B",
+  "explanation": "Absorptive capacity depends on prior related knowledge, so firms that invest in R&D learn more from outside."
+ },
+ {
+  "id": "BUA313-106",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "Which of these is a barrier to knowledge sharing in an organisation?",
+  "options": {
+   "A": "'Knowledge is power' attitudes among staff",
+   "B": "Communities of practice that bring together staff with shared interests",
+   "C": "Rewards and recognition for staff who share what they know",
+   "D": "After-action reviews and lessons-learned sessions after projects"
+  },
+  "answer": "A",
+  "explanation": "'Knowledge is power' attitudes are a barrier, along with lack of trust, silos, lack of time and poor technology. Rewards, communities of practice and after-action reviews promote knowledge sharing."
+ },
+ {
+  "id": "BUA313-107",
+  "topic": "9. Knowledge as a Resource for Innovation",
+  "question": "Mentoring, coaching and job rotation are mainly used to share:",
+  "options": {
+   "A": "Explicit knowledge",
+   "B": "Patents",
+   "C": "Tacit knowledge",
+   "D": "Financial statements"
+  },
+  "answer": "C",
+  "explanation": "Mentoring, coaching and job rotation share tacit knowledge, which passes through communication and interaction. Explicit knowledge is shared through repositories, intranets and databases."
+ },
+ {
+  "id": "BUA313-108",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "Value capture is defined as:",
+  "options": {
+   "A": "Making money from a website or other digital property through advertising alone",
+   "B": "The degree to which a firm loses the profits from its innovation to imitators",
+   "C": "The process of retaining some percentage of the value provided in every transaction",
+   "D": "The process of producing something that customers find useful, at a lower cost"
+  },
+  "answer": "C",
+  "explanation": "Value capture is the process of retaining some percentage of the value provided in every transaction. Producing something useful is value creation."
+ },
+ {
+  "id": "BUA313-109",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "A fintech's service brings a business ₦2,500,000 in extra revenue, and the fintech charges ₦375,000 for it. What percentage of the value created does the fintech capture?",
+  "options": {
+   "A": "25%",
+   "B": "37.5%",
+   "C": "85%",
+   "D": "15%"
+  },
+  "answer": "D",
+  "explanation": "15%. Value captured = charge ÷ value created × 100 = ₦375,000 ÷ ₦2,500,000 × 100 = 15%. The business keeps the other 85% of the value."
+ },
+ {
+  "id": "BUA313-110",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "Monetisation is a digital marketing term for:",
+  "options": {
+   "A": "Selling a firm's patents and trademarks to raise cash for further research",
+   "B": "Pricing a product below cost so that it attracts as many new users as possible",
+   "C": "Making money from a website or other digital property, not only by selling the product",
+   "D": "Converting a firm's foreign currency earnings into naira at the official exchange rate"
+  },
+  "answer": "C",
+  "explanation": "Monetisation means making money from a website or other digital property. It does not necessarily mean selling the product; it includes advertising, subscriptions, fees and affiliate income."
+ },
+ {
+  "id": "BUA313-111",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "In website strategy, SERPs are:",
+  "options": {
+   "A": "Search engine results pages",
+   "B": "Server error response pages",
+   "C": "Sales and earnings reporting pages",
+   "D": "Social engagement rating points"
+  },
+  "answer": "A",
+  "explanation": "SERPs are search engine results pages, which include organic results and paid (pay-per-click) ads. A responsive site ranks higher on them."
+ },
+ {
+  "id": "BUA313-112",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "To avoid a high bounce rate, a website should load in:",
+  "options": {
+   "A": "Under 10 seconds",
+   "B": "Under 30 seconds",
+   "C": "Under 1 minute",
+   "D": "Under 3 seconds"
+  },
+  "answer": "D",
+  "explanation": "A site should load in under 3 seconds; slow sites raise the bounce rate. This is part of a good customer experience."
+ },
+ {
+  "id": "BUA313-113",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "Appropriability is:",
+  "options": {
+   "A": "The share of a market that a new entrant can win in its first year by using disruptive innovation",
+   "B": "The process of producing something that customers find useful, such as a new product or a lower cost",
+   "C": "The ability of a firm to recognise, assimilate and apply new knowledge from outside the organisation",
+   "D": "The degree to which a firm can capture the profits from its innovation rather than lose them to imitators"
+  },
+  "answer": "D",
+  "explanation": "Appropriability is the degree to which a firm can capture the profits from its innovation rather than lose them to imitators. Recognising and applying outside knowledge is absorptive capacity."
+ },
+ {
+  "id": "BUA313-114",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "Which of these is an informal appropriability mechanism?",
+  "options": {
+   "A": "Registered design rights",
+   "B": "Lead-time advantage",
+   "C": "Patents",
+   "D": "Trademarks"
+  },
+  "answer": "B",
+  "explanation": "Lead-time advantage (being first and moving fast) is informal, like secrecy, complexity and complementary assets. Patents, trademarks, copyrights and design rights are formal mechanisms."
+ },
+ {
+  "id": "BUA313-115",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "Under Teece's (1986) framework, an innovator can compete alone (commercialise itself) when:",
+  "options": {
+   "A": "Rival firms already own the brand and distribution channels it needs",
+   "B": "Appropriability is weak and imitators can copy the innovation easily",
+   "C": "Appropriability is strong and it owns the complementary assets",
+   "D": "It has no manufacturing, distribution channels or brand of its own"
+  },
+  "answer": "C",
+  "explanation": "When appropriability is strong and the innovator owns the complementary assets, it can compete alone. When protection is weak and others own the assets, it should consider co-operating through licensing, alliances or joint ventures."
+ },
+ {
+  "id": "BUA313-116",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "The three attributes of commercialisation of innovation are:",
+  "options": {
+   "A": "Filing a patent, registering a trademark, and protecting the design right in every country",
+   "B": "Planning, organising, and controlling the firm's research laboratory and its budget",
+   "C": "Recognising a market, developing and manufacturing the product, and selling and distributing it",
+   "D": "Basic research, applied research, and publishing the findings in scientific journals"
+  },
+  "answer": "C",
+  "explanation": "Commercialisation has three attributes: recognising a market for an innovation, developing and manufacturing it into a product, and selling and distributing the product."
+ },
+ {
+  "id": "BUA313-117",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "In the eight steps to commercialise an innovation, a 'works-like' prototype is:",
+  "options": {
+   "A": "The final product sold to a targeted segment to test usability and price",
+   "B": "A prototype on which designers work only on the look and feel of the product",
+   "C": "A lot of about 10–12 units used to test production, storage and distribution",
+   "D": "A functional prototype that ignores looks, to prove it can solve the problem"
+  },
+  "answer": "D",
+  "explanation": "A works-like prototype is a functional 'Frankenstein' prototype that ignores looks, built to prove it can solve the problem. Designers then build a looks-like prototype, and the two are combined into a full prototype."
+ },
+ {
+  "id": "BUA313-118",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "The last of the eight steps to commercialise an innovation, testing usability, price and effectiveness with a targeted segment or location before full launch, is:",
+  "options": {
+   "A": "A looks-like prototype",
+   "B": "Scaling up",
+   "C": "A convergent innovation session",
+   "D": "A soft launch"
+  },
+  "answer": "D",
+  "explanation": "A soft launch to a targeted segment or location tests usability, price and effectiveness before the full launch. Scaling up (a lot of about 10–12 units) comes just before it and tests production, storage and distribution."
+ },
+ {
+  "id": "BUA313-119",
+  "topic": "10. Capturing Value from Innovation",
+  "question": "The main disadvantage that new market entrants usually face is that they:",
+  "options": {
+   "A": "Lack complementary assets such as distribution, brand and customer trust",
+   "B": "Cannot develop new products or services to enter a market",
+   "C": "Have old systems and products that they must protect from disruption",
+   "D": "Are unwilling to take risks or to focus on new customer needs"
+  },
+  "answer": "A",
+  "explanation": "New entrants usually lack complementary assets (distribution, brand, manufacturing, regulatory licences, customer trust). Having no old systems to protect, flexibility and willingness to take risks are their advantages."
+ }
+]

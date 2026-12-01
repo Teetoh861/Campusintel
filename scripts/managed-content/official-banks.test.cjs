@@ -11,11 +11,21 @@ const { bankFor, convertQuestion, givesAnswerAwayByLength, loadBanks, loadIdenti
 const SOURCE = path.join(__dirname, 'official-banks/source')
 const banks = loadBanks()
 
-test('every committed bank matches MANIFEST.csv: 105 banks of 80 courses, 40,545 questions', () => {
-  assert.equal(banks.size, 105)
-  assert.equal(new Set([...banks.values()].map(bank => bank.code)).size, 80,
-    'ENT211 has three banks; the other nine batch 2 courses, the 13 merged banks\' courses and BUA305 two, each in its own batch')
-  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 40545)
+test('every committed bank matches MANIFEST.csv: 131 banks of 82 courses, 45,233 questions', () => {
+  assert.equal(banks.size, 131)
+  assert.equal(new Set([...banks.values()].map(bank => bank.code)).size, 82,
+    'ENT211 has three banks; the other nine batch 2 courses, the 13 merged banks\' courses and BUA305 two, each in its own batch; '
+      + 'the final pack adds a file for 24 courses and the banks of BUA313 and LAG-EHR215')
+  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 45233)
+  // The owner's final pack (30 Nov 2026): her files of 24 banks on the site, reworded (FIN101's is her FIN-CM101 folder's),
+  // and the banks of the two courses with nothing on the site.
+  assert.deepEqual([...banks.values()].filter(bank => bank.batch === 'final-pack-2026-11-30')
+    .map(bank => [bank.code, bank.questions.length, bank.topics.length]), [
+    ['ACS207', 105, 8], ['BUA305', 201, 18], ['BUA313', 119, 10], ['BUA321', 115, 10], ['ECO201', 859, 12], ['ECO203', 177, 11],
+    ['FIN101', 381, 8], ['FIN-CM215', 129, 9], ['FIN-CM217', 128, 10], ['FIN-CM303', 194, 17], ['FIN-CM305', 177, 15],
+    ['FIN-CM313', 168, 14], ['FIN-CM317', 127, 11], ['INS-CM201', 111, 8], ['INS-CM203', 137, 10], ['INS303', 143, 12],
+    ['INS305', 140, 12], ['INS307', 144, 13], ['LAG-ACS317', 113, 10], ['LAG-BUA221', 119, 8], ['LAG-EHR215', 147, 13],
+    ['LAG-FIN203', 140, 9], ['LAG-FIN321', 172, 14], ['LAG-FIN341', 165, 14], ['LAG-FIN343', 168, 14], ['TAX-CM313', 109, 8]])
   // The merged banks (owner, 29 Nov 2026): her one bank for each of the 13 courses whose larger banks the site kept, its
   // topics numbered by the course's guide, not by the order they first appear in.
   assert.deepEqual([...banks.values()].filter(bank => bank.batch === 'merged-banks-2026-11-29')
@@ -380,10 +390,12 @@ test('the copies follow their sources\' revisions: each is its source\'s bank ex
   const { plans, copies, later } = buildImports(manifest)
   const all = [...plans, ...copies, ...later]
   const revisions = later.filter(plan => plan.copyOf && plan.revises)
-  // FIN-CM101 follows both of FIN101's revisions: the merged bank (29 Nov 2026), then its topic names (30 Nov 2026).
+  // FIN-CM101 follows all three of FIN101's revisions: the merged bank (29 Nov 2026), then its topic names and the final
+  // pack's wording (30 Nov 2026); FIN313 and ACS317 follow FIN-CM313's and LAG-ACS317's wording.
   assert.deepEqual(revisions.map(plan => [plan.code, plan.copyOf, plan.counts.bank, plan.counts.retired, plan.counts.added]), [
     ['BUA203', 'LAG-ACS209', 899, 4, 39], ['LAG-BUA210', 'LAG-ACS213', 1284, 5, 27], ['ACS213', 'LAG-ACS213', 1284, 5, 27],
-    ['FIN-CM101', 'FIN101', 381, 7, 83], ['FIN-CM101', 'FIN101', 381, 0, 0]])
+    ['FIN-CM101', 'FIN101', 381, 7, 83], ['FIN-CM101', 'FIN101', 381, 0, 0], ['FIN-CM101', 'FIN101', 381, 0, 0],
+    ['FIN313', 'FIN-CM313', 168, 0, 0], ['ACS317', 'LAG-ACS317', 113, 0, 0]])
   for (const plan of revisions) {
     const source = all.find(entry => entry.migration === plan.source)
     assert.deepEqual(publishedCbt(plan).map(row => [row.sourceKey, row.payload]), publishedCbt(source).map(row => [row.sourceKey, row.payload]))
@@ -392,6 +404,6 @@ test('the copies follow their sources\' revisions: each is its source\'s bank ex
     assert.equal(plan.courseId, all.find(entry => entry.migration === plan.revises).courseId)
   }
   // FIN313 and ACS317 (Insurance 300 Level) are copies on courses of their own.
-  assert.deepEqual(later.filter(plan => ['FIN313', 'ACS317'].includes(plan.code)).map(plan => [plan.code, plan.copyOf, plan.slug,
+  assert.deepEqual(later.filter(plan => ['FIN313', 'ACS317'].includes(plan.code) && !plan.revises).map(plan => [plan.code, plan.copyOf, plan.slug,
     plan.counts.bank]), [['FIN313', 'FIN-CM313', 'financial-management-fin313', 168], ['ACS317', 'LAG-ACS317', 'business-statistics-2', 113]])
 })

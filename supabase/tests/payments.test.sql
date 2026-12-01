@@ -2,6 +2,9 @@
 -- asked, settings copied onto rows, and the deny-by-default boundary. The provider is never called (fake ids only).
 begin;
 select no_plan();
+-- ENT211 is free for every student since the owner's final pack (20261130110000); these cases use it as a course a
+-- plan or pass unlocks, so its free flag is rolled back first.
+select is(private.ent211_free('rollback'), 'rolled-back', 'ENT211''s free flag (20261130110000) rolled back for this test');
 
 -- The running First Semester began 100 days ago (it ends in about three weeks); nothing else is in the calendar.
 delete from private.academic_term_extensions;

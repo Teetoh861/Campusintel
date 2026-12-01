@@ -1,0 +1,2186 @@
+[
+ {
+  "id": "FIN313-001",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "Which of the following is NOT one of the three major decisions of financial management?",
+  "options": {
+   "A": "Dividend decision",
+   "B": "Financing decision",
+   "C": "Advertising decision",
+   "D": "Investment decision"
+  },
+  "answer": "C",
+  "explanation": "Advertising is a marketing decision. The three major decisions of financial management are the investment (capital budgeting) decision, the financing decision and the dividend decision."
+ },
+ {
+  "id": "FIN313-002",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "The dividend decision is described as a 'hybrid' decision because it:",
+  "options": {
+   "A": "Combines cash dividends with bonus shares",
+   "B": "Affects both the investment and the financing decisions",
+   "C": "Is made once and then never reviewed",
+   "D": "Is taken jointly by shareholders and creditors"
+  },
+  "answer": "B",
+  "explanation": "Retained profit is reinvested in the business (an investment matter) and is also a source of funds (a financing matter), so the dividend decision links the other two decisions."
+ },
+ {
+  "id": "FIN313-003",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "Which managerial decision is generally regarded as the most risky for a finance manager?",
+  "options": {
+   "A": "The decision on petty cash",
+   "B": "The decision on audit fees",
+   "C": "The dividend decision",
+   "D": "The investment decision"
+  },
+  "answer": "D",
+  "explanation": "The investment decision commits large sums to long-term assets that are hard to reverse and it shapes the firm's future earnings and risk, so it is regarded as the most risky."
+ },
+ {
+  "id": "FIN313-004",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "A major weakness of profit maximisation as the goal of the firm is that it:",
+  "options": {
+   "A": "Ignores the timing and the risk of returns",
+   "B": "Takes account of shareholders' required return",
+   "C": "Considers the cash flows of the firm",
+   "D": "Uses discounting to value future returns"
+  },
+  "answer": "A",
+  "explanation": "Profit maximisation treats profits received at different times as equal and ignores risk; it is also vague about which profit is meant. Wealth maximisation corrects these faults."
+ },
+ {
+  "id": "FIN313-005",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "Shareholders' wealth maximisation means maximising the:",
+  "options": {
+   "A": "Market value of the firm's ordinary shares",
+   "B": "Accounting profit reported each year",
+   "C": "Total sales revenue of the firm",
+   "D": "Salaries and benefits of managers"
+  },
+  "answer": "A",
+  "explanation": "Wealth maximisation aims at the highest market value of ordinary shares, which is the present value of expected cash flows to shareholders discounted at a risk-adjusted rate."
+ },
+ {
+  "id": "FIN313-006",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "The agency problem in a company arises mainly between:",
+  "options": {
+   "A": "Customers and suppliers of raw materials",
+   "B": "Employees and their trade unions",
+   "C": "The company and the tax authorities",
+   "D": "Shareholders and the managers who run the firm"
+  },
+  "answer": "D",
+  "explanation": "Shareholders (principals) own the firm while managers (agents) run it. The problem arises when managers pursue their own interests, such as perks and job security, instead of shareholders' wealth."
+ },
+ {
+  "id": "FIN313-007",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "Which of the following helps to reduce the agency problem between managers and shareholders?",
+  "options": {
+   "A": "Linking managers' pay to the firm's performance",
+   "B": "Banning takeovers of badly run firms",
+   "C": "Removing the external auditors",
+   "D": "Guaranteeing managers' pay whatever happens"
+  },
+  "answer": "A",
+  "explanation": "Performance-linked pay, such as bonuses and share options, aligns managers' interests with shareholders'. Monitoring by auditors and the threat of takeover also help, so removing them would make things worse."
+ },
+ {
+  "id": "FIN313-008",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "₦200,000 is invested at 12% compound interest a year. What is its value after 2 years?",
+  "options": {
+   "A": "₦224,000",
+   "B": "₦159,439",
+   "C": "₦250,880",
+   "D": "₦248,000"
+  },
+  "answer": "C",
+  "explanation": "FV = PV × (1 + r)ⁿ = 200,000 × 1.12² = 200,000 × 1.2544 = ₦250,880. ₦248,000 is simple interest, ₦224,000 is only one year, and ₦159,439 is the present value, not the future value."
+ },
+ {
+  "id": "FIN313-009",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "Your niece will receive ₦300,000 five years from now. If she can earn 10% a year, what is it worth today?",
+  "options": {
+   "A": "₦483,153",
+   "B": "₦186,276",
+   "C": "₦270,000",
+   "D": "₦150,000"
+  },
+  "answer": "B",
+  "explanation": "PV = FV ÷ (1 + r)ⁿ = 300,000 ÷ 1.1⁵ = 300,000 ÷ 1.61051 = ₦186,276. ₦483,153 is the future value of ₦300,000 compounded, not the present value."
+ },
+ {
+  "id": "FIN313-010",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "What is the present value of ₦50,000 received at the end of each year for 4 years if the discount rate is 10%?",
+  "options": {
+   "A": "₦232,050",
+   "B": "₦200,000",
+   "C": "₦158,493",
+   "D": "₦181,818"
+  },
+  "answer": "C",
+  "explanation": "PV of an ordinary annuity = A × [1 − (1 + r)⁻ⁿ] ÷ r = 50,000 × 3.169865 = ₦158,493. ₦200,000 ignores discounting and ₦232,050 is the future value of the annuity."
+ },
+ {
+  "id": "FIN313-011",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "An investment pays ₦45,000 a year forever. If the required return is 15%, its present value is:",
+  "options": {
+   "A": "₦39,130",
+   "B": "₦675,000",
+   "C": "₦51,750",
+   "D": "₦300,000"
+  },
+  "answer": "D",
+  "explanation": "PV of a perpetuity = A ÷ r = 45,000 ÷ 0.15 = ₦300,000."
+ },
+ {
+  "id": "FIN313-012",
+  "topic": "1. Nature, Scope and Purpose of Financial Management",
+  "question": "A state government will repay a ₦100 million loan in five equal annual payments at 19% compounded annually. Each payment is closest to:",
+  "options": {
+   "A": "₦39,000,000",
+   "B": "₦20,000,000",
+   "C": "₦19,000,000",
+   "D": "₦32,705,017"
+  },
+  "answer": "D",
+  "explanation": "Equal annual payment = loan ÷ annuity factor. The 5-year annuity factor at 19% is 3.0576349, so payment = 100,000,000 ÷ 3.0576349 = ₦32,705,017. ₦20,000,000 ignores interest."
+ },
+ {
+  "id": "FIN313-013",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "Net working capital is defined as:",
+  "options": {
+   "A": "Total assets minus total liabilities",
+   "B": "Current assets minus current liabilities",
+   "C": "Fixed assets minus long-term debt",
+   "D": "Current assets plus current liabilities"
+  },
+  "answer": "B",
+  "explanation": "Net working capital = current assets − current liabilities. Gross working capital is total current assets. Total assets minus total liabilities is net assets (equity)."
+ },
+ {
+  "id": "FIN313-014",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "Gross working capital refers to the firm's:",
+  "options": {
+   "A": "Total current liabilities",
+   "B": "Total fixed assets",
+   "C": "Total current assets",
+   "D": "Shareholders' funds"
+  },
+  "answer": "C",
+  "explanation": "Gross working capital is the total of current assets: cash, inventories, debtors, short-term investments and prepayments."
+ },
+ {
+  "id": "FIN313-015",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "The conversion of cash into raw materials, work in progress, finished goods, debtors and back to cash is known as the:",
+  "options": {
+   "A": "Operating cycle",
+   "B": "Product life cycle",
+   "C": "Budget cycle",
+   "D": "Business cycle"
+  },
+  "answer": "A",
+  "explanation": "The operating cycle is the time from buying raw materials until cash is collected from customers. The business cycle refers to swings in the whole economy, and the product life cycle to a product's stages from launch to decline."
+ },
+ {
+  "id": "FIN313-016",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "A firm holds raw materials for 45 days, production takes 15 days, finished goods are held for 30 days, debtors take 60 days and creditors are paid after 50 days. Its cash conversion cycle is:",
+  "options": {
+   "A": "100 days",
+   "B": "150 days",
+   "C": "90 days",
+   "D": "200 days"
+  },
+  "answer": "A",
+  "explanation": "Operating cycle = 45 + 15 + 30 + 60 = 150 days. Cash conversion cycle = operating cycle − creditors period = 150 − 50 = 100 days. 150 days is the operating cycle, not the cash cycle."
+ },
+ {
+  "id": "FIN313-017",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "Average raw material stock is ₦300,000 and annual purchases are ₦2,400,000. Using a 360-day year, the raw material holding period is:",
+  "options": {
+   "A": "30 days",
+   "B": "45 days",
+   "C": "8 days",
+   "D": "80 days"
+  },
+  "answer": "B",
+  "explanation": "Raw material period = average stock ÷ annual purchases × 360 = 300,000 ÷ 2,400,000 × 360 = 45 days. Eight is the number of times stock turns over, not days."
+ },
+ {
+  "id": "FIN313-018",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "Under the matching (hedging) approach to financing working capital, permanent current assets are financed with:",
+  "options": {
+   "A": "Short-term loans only",
+   "B": "Long-term funds",
+   "C": "Bank overdrafts only",
+   "D": "Trade credit only"
+  },
+  "answer": "B",
+  "explanation": "The matching approach finances fixed assets and permanent current assets with long-term funds, and temporary (seasonal) current assets with short-term funds, so the life of the finance matches the life of the asset."
+ },
+ {
+  "id": "FIN313-019",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "A firm that uses short-term funds to finance its temporary current assets and part of its permanent current assets is following:",
+  "options": {
+   "A": "An aggressive financing policy",
+   "B": "A residual dividend policy",
+   "C": "A conservative financing policy",
+   "D": "A matching financing policy"
+  },
+  "answer": "A",
+  "explanation": "The aggressive approach relies more on short-term funds. It is cheaper and more profitable but carries high refinancing and interest-rate risk. A conservative policy uses more long-term funds."
+ },
+ {
+  "id": "FIN313-020",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "If a firm holds a higher level of current assets than before, other things being equal, the effect is:",
+  "options": {
+   "A": "Lower liquidity but higher profitability",
+   "B": "Lower liquidity and lower profitability",
+   "C": "Higher liquidity but lower profitability",
+   "D": "Higher liquidity and higher profitability"
+  },
+  "answer": "C",
+  "explanation": "More current assets mean the firm can pay its debts more easily (higher liquidity), but more funds sit idle earning little, so profitability falls. This is the liquidity–profitability trade-off."
+ },
+ {
+  "id": "FIN313-021",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "Which of the following is NOT a current liability?",
+  "options": {
+   "A": "Debentures repayable in ten years",
+   "B": "Trade creditors due next month",
+   "C": "Wages accrued but not yet paid",
+   "D": "Bank overdraft repayable on demand"
+  },
+  "answer": "A",
+  "explanation": "Current liabilities are debts due within one year, such as trade creditors, overdrafts and accruals. Debentures repayable in ten years are long-term liabilities."
+ },
+ {
+  "id": "FIN313-022",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "Which of the following would help a firm whose net working capital is negative?",
+  "options": {
+   "A": "Paying creditors well before the due date",
+   "B": "Introducing new capital by the owners",
+   "C": "Buying more fixed assets with cash",
+   "D": "Allowing debtors much longer to pay"
+  },
+  "answer": "B",
+  "explanation": "New capital from owners raises current assets without raising current liabilities, so net working capital rises. Higher profits, long-term loans and selling some fixed assets also help. Buying fixed assets with cash lowers net working capital, while paying creditors early and giving debtors longer to pay drain cash and weaken liquidity."
+ },
+ {
+  "id": "FIN313-023",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "Expanding sales very rapidly without enough long-term finance, so that liquidity ratios fall and creditors and overdraft rise, is called:",
+  "options": {
+   "A": "Overtrading",
+   "B": "Window dressing",
+   "C": "Capital rationing",
+   "D": "Overcapitalisation"
+  },
+  "answer": "A",
+  "explanation": "Overtrading is growth without adequate finance. Overcapitalisation is the opposite: holding more working capital than the business needs."
+ },
+ {
+  "id": "FIN313-024",
+  "topic": "2. Working Capital Management: Concepts, Cycle and Policy",
+  "question": "The extra current assets a firm needs only at peak periods are called:",
+  "options": {
+   "A": "Gross fixed capital investment",
+   "B": "Permanent (fixed) working capital",
+   "C": "Net worth of the shareholders",
+   "D": "Temporary (fluctuating) working capital"
+  },
+  "answer": "D",
+  "explanation": "Temporary or seasonal working capital is needed only at peak times. Permanent working capital is the minimum level of current assets the firm always needs."
+ },
+ {
+  "id": "FIN313-025",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "Cash held as a buffer against unexpected outflows or delays in inflows satisfies the:",
+  "options": {
+   "A": "Profit motive",
+   "B": "Speculative motive",
+   "C": "Transactions motive",
+   "D": "Precautionary motive"
+  },
+  "answer": "D",
+  "explanation": "The precautionary motive protects the firm against deviations from its budgeted cash flows. The transactions motive covers normal day-to-day payments."
+ },
+ {
+  "id": "FIN313-026",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "Holding cash in order to take advantage of a chance to buy raw materials cheaply relates to the:",
+  "options": {
+   "A": "Precautionary motive",
+   "B": "Compensating balance motive",
+   "C": "Speculative motive",
+   "D": "Transactions motive"
+  },
+  "answer": "C",
+  "explanation": "The speculative motive is holding cash to exploit profitable opportunities, such as bargain purchases or expected changes in interest rates."
+ },
+ {
+  "id": "FIN313-027",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "The main objective of cash management is to:",
+  "options": {
+   "A": "Avoid using banks for any of the firm's transactions",
+   "B": "Invest all available cash in long-term fixed assets",
+   "C": "Keep cash as low as possible while still meeting obligations",
+   "D": "Hold as much cash as possible at all times, whatever the cost"
+  },
+  "answer": "C",
+  "explanation": "Cash earns little, so the firm keeps the investment in cash as low as possible while operating efficiently and paying its obligations. Surpluses are invested in marketable securities."
+ },
+ {
+  "id": "FIN313-028",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "A firm needs ₦8,000,000 of cash during the year. Each transfer from securities costs ₦400 and securities earn 16%. Using the Baumol model, the optimal cash balance is:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦200,000",
+   "C": "₦141,421",
+   "D": "₦400,000"
+  },
+  "answer": "B",
+  "explanation": "C* = √(2Tb ÷ i) = √(2 × 8,000,000 × 400 ÷ 0.16) = √40,000,000,000 = ₦200,000. ₦100,000 is the average cash balance (C*/2), and ₦141,421 leaves out the 2 in the formula."
+ },
+ {
+  "id": "FIN313-029",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "Using the same data (cash need ₦8,000,000, optimal balance ₦200,000), how many transfers from securities will the firm make in the year?",
+  "options": {
+   "A": "20",
+   "B": "200",
+   "C": "80",
+   "D": "40"
+  },
+  "answer": "D",
+  "explanation": "Number of transfers = T ÷ C* = 8,000,000 ÷ 200,000 = 40."
+ },
+ {
+  "id": "FIN313-030",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "For the same firm, what is the total cost of its cash management policy (transaction cost plus opportunity cost) at the optimal balance?",
+  "options": {
+   "A": "₦32,000",
+   "B": "₦16,000",
+   "C": "₦64,000",
+   "D": "₦48,000"
+  },
+  "answer": "A",
+  "explanation": "Transaction cost = 40 × ₦400 = ₦16,000. Opportunity cost = (200,000 ÷ 2) × 16% = ₦16,000. Total = ₦32,000. At the optimum the two costs are equal."
+ },
+ {
+  "id": "FIN313-031",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "At the optimal cash balance in the Baumol model:",
+  "options": {
+   "A": "Opportunity cost is at its highest",
+   "B": "Transaction cost is zero",
+   "C": "Total transaction cost equals the opportunity cost",
+   "D": "The firm holds no marketable securities"
+  },
+  "answer": "C",
+  "explanation": "Baumol applies the EOQ idea to cash: total cost is lowest where the falling transaction cost equals the rising opportunity cost of holding cash."
+ },
+ {
+  "id": "FIN313-032",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "Under the Miller-Orr model, a firm sets its lower limit at ₦10,000 and the spread works out at ₦24,000. Its return point is:",
+  "options": {
+   "A": "₦22,000",
+   "B": "₦18,000",
+   "C": "₦14,000",
+   "D": "₦34,000"
+  },
+  "answer": "B",
+  "explanation": "Return point Z = L + spread ÷ 3 = 10,000 + 24,000 ÷ 3 = ₦18,000. ₦34,000 is the upper limit (L + spread)."
+ },
+ {
+  "id": "FIN313-033",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "In the Miller-Orr model, when the cash balance reaches the upper limit the firm should:",
+  "options": {
+   "A": "Sell securities to raise more cash",
+   "B": "Do nothing until cash reaches the lower limit",
+   "C": "Pay out all the cash as dividends",
+   "D": "Buy securities to bring cash back to the return point"
+  },
+  "answer": "D",
+  "explanation": "At the upper limit the firm buys securities to bring cash down to the return point. At the lower limit it sells securities to bring cash back up to the return point."
+ },
+ {
+  "id": "FIN313-034",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "When choosing marketable securities for temporary surplus cash, a firm should normally place first:",
+  "options": {
+   "A": "The highest possible yield",
+   "B": "The longest maturity available",
+   "C": "Safety and liquidity",
+   "D": "Voting rights"
+  },
+  "answer": "C",
+  "explanation": "Surplus cash will be needed soon, so the firm puts safety (low default risk) and liquidity before yield. Short maturities also reduce interest-rate risk."
+ },
+ {
+  "id": "FIN313-035",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "Treasury bills issued by the Federal Government are sold:",
+  "options": {
+   "A": "Only to foreign investors",
+   "B": "With voting rights in government",
+   "C": "At a premium and repaid below face value",
+   "D": "At a discount and repaid at face value"
+  },
+  "answer": "D",
+  "explanation": "A treasury bill is bought below its face value and repaid at face value on maturity; the difference is the investor's return."
+ },
+ {
+  "id": "FIN313-036",
+  "topic": "3. Management of Cash and Marketable Securities",
+  "question": "Concentration banking and the lock-box system are mainly used to:",
+  "options": {
+   "A": "Delay payments to suppliers",
+   "B": "Calculate the EOQ",
+   "C": "Value ordinary shares",
+   "D": "Speed up the collection of cash"
+  },
+  "answer": "D",
+  "explanation": "Both methods reduce the delay between a customer paying and the firm having usable funds, so they speed up collections."
+ },
+ {
+  "id": "FIN313-037",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "A firm needs 3,000 units a year. Each unit costs ₦8, holding cost is 12% of the inventory value per year and each order costs ₦10. The economic order quantity is:",
+  "options": {
+   "A": "300 units",
+   "B": "231 units",
+   "C": "287 units",
+   "D": "250 units"
+  },
+  "answer": "D",
+  "explanation": "Holding cost per unit = 12% × ₦8 = ₦0.96. EOQ = √(2 × 3,000 × 10 ÷ 0.96) = √62,500 = 250 units."
+ },
+ {
+  "id": "FIN313-038",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "For the same firm (EOQ 250 units, holding cost ₦0.96 per unit), the total annual holding cost is:",
+  "options": {
+   "A": "₦240",
+   "B": "₦120",
+   "C": "₦139",
+   "D": "₦90"
+  },
+  "answer": "B",
+  "explanation": "Total holding cost = average stock × holding cost per unit = (250 ÷ 2) × 0.96 = ₦120. Ordering cost is also 12 × ₦10 = ₦120, as expected at the EOQ."
+ },
+ {
+  "id": "FIN313-039",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "Which statement best describes the EOQ model?",
+  "options": {
+   "A": "Ordering cost falls and holding cost rises as order size rises",
+   "B": "Ordering cost rises and holding cost falls as order size rises",
+   "C": "Ordering cost and holding cost both rise as order size rises",
+   "D": "Ordering cost and holding cost both fall as order size rises"
+  },
+  "answer": "A",
+  "explanation": "Larger orders mean fewer orders (lower total ordering cost) but more average stock (higher holding cost). The EOQ balances the two."
+ },
+ {
+  "id": "FIN313-040",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "Which of the following is NOT an assumption of the basic EOQ model?",
+  "options": {
+   "A": "Demand is known and constant",
+   "B": "Quantity discounts are available",
+   "C": "Lead time is known and constant",
+   "D": "There are no stock-outs"
+  },
+  "answer": "B",
+  "explanation": "The basic EOQ model assumes known, constant demand and lead time, constant costs, no stock-outs and no quantity discounts. Discounts must be handled separately by comparing total costs."
+ },
+ {
+  "id": "FIN313-041",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "A firm uses 50 units a day and the lead time is 6 days. With certain demand and no safety stock, the reorder level is:",
+  "options": {
+   "A": "600 units",
+   "B": "300 units",
+   "C": "56 units",
+   "D": "44 units"
+  },
+  "answer": "B",
+  "explanation": "Reorder level = usage per day × lead time = 50 × 6 = 300 units."
+ },
+ {
+  "id": "FIN313-042",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "Reorder level is 3,000 units, reorder quantity 2,500 units, minimum usage 150 units a week and minimum lead time 2 weeks. The maximum stock level is:",
+  "options": {
+   "A": "2,700 units",
+   "B": "5,500 units",
+   "C": "4,900 units",
+   "D": "5,200 units"
+  },
+  "answer": "D",
+  "explanation": "Maximum level = reorder level + reorder quantity − (minimum usage × minimum lead time) = 3,000 + 2,500 − 300 = 5,200 units."
+ },
+ {
+  "id": "FIN313-043",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "Reorder level is 3,000 units, average usage 250 units a week and average lead time 3 weeks. The minimum stock level is:",
+  "options": {
+   "A": "3,750 units",
+   "B": "2,250 units",
+   "C": "750 units",
+   "D": "2,750 units"
+  },
+  "answer": "B",
+  "explanation": "Minimum level = reorder level − (average usage × average lead time) = 3,000 − 750 = 2,250 units."
+ },
+ {
+  "id": "FIN313-044",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "The main risk of a just-in-time (JIT) inventory system is that:",
+  "options": {
+   "A": "A sudden rise in demand or a supply failure can stop production",
+   "B": "It needs no communication at all with the firm's suppliers",
+   "C": "Storage and insurance costs on large stocks become very high",
+   "D": "Large amounts of stock in the warehouse become obsolete"
+  },
+  "answer": "A",
+  "explanation": "JIT keeps very little stock, which cuts storage costs, but leaves the firm exposed if demand jumps or suppliers fail to deliver."
+ },
+ {
+  "id": "FIN313-045",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "In the five Cs of credit, 'capacity' refers to the customer's:",
+  "options": {
+   "A": "General economic environment",
+   "B": "Assets offered as security",
+   "C": "Ability to pay from its cash flow",
+   "D": "Willingness to pay its debts"
+  },
+  "answer": "C",
+  "explanation": "Capacity is the ability to pay. Character is willingness to pay, collateral is security offered, and conditions are the economic environment."
+ },
+ {
+  "id": "FIN313-046",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "A supplier offers terms of 1/10 net 30. The approximate annual cost of NOT taking the discount is:",
+  "options": {
+   "A": "36.50%",
+   "B": "1.00%",
+   "C": "12.17%",
+   "D": "18.43%"
+  },
+  "answer": "D",
+  "explanation": "Cost = [d ÷ (100 − d)] × [365 ÷ (credit period − discount period)] = (1 ÷ 99) × (365 ÷ 20) = 18.43% a year."
+ },
+ {
+  "id": "FIN313-047",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "Under factoring WITHOUT recourse:",
+  "options": {
+   "A": "The customer is never told about the factor",
+   "B": "The factor bears the loss from bad debts",
+   "C": "The client bears the loss from bad debts",
+   "D": "No advance of cash is given"
+  },
+  "answer": "B",
+  "explanation": "Without recourse, the factor bears bad debts; with recourse, the client firm bears them. Keeping customers unaware is a feature of invoice discounting."
+ },
+ {
+  "id": "FIN313-048",
+  "topic": "4. Management of Inventory and Receivables",
+  "question": "Debtors are ₦2,000,000 and annual credit sales are ₦14,600,000. Using a 365-day year, the average collection period is:",
+  "options": {
+   "A": "40 days",
+   "B": "50 days",
+   "C": "73 days",
+   "D": "7.3 days"
+  },
+  "answer": "B",
+  "explanation": "Average collection period = debtors ÷ credit sales × 365 = 2,000,000 ÷ 14,600,000 × 365 = 50 days. 7.3 is the debtors turnover in times."
+ },
+ {
+  "id": "FIN313-049",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "A firm has inventory ₦11.8m, debtors ₦7.5m, bank and cash ₦3.6m, creditors ₦5.5m and overdraft ₦1.2m. Its current ratio is closest to:",
+  "options": {
+   "A": "3.4 : 1",
+   "B": "2.1 : 1",
+   "C": "4.2 : 1",
+   "D": "1.7 : 1"
+  },
+  "answer": "A",
+  "explanation": "Current assets = 11.8 + 7.5 + 3.6 = ₦22.9m; current liabilities = 5.5 + 1.2 = ₦6.7m. Current ratio = 22.9 ÷ 6.7 = 3.42 : 1. Leaving out the overdraft gives the wrong 4.2 : 1."
+ },
+ {
+  "id": "FIN313-050",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "A company's acid test ratio is 4 : 1, its current liabilities are ₦6.5m and its stock is ₦2.3m. Its total current assets are:",
+  "options": {
+   "A": "₦28.3m",
+   "B": "₦35.2m",
+   "C": "₦23.7m",
+   "D": "₦26.0m"
+  },
+  "answer": "A",
+  "explanation": "Acid test = (CA − stock) ÷ CL, so CA − 2.3 = 4 × 6.5 = 26.0 and CA = 26.0 + 2.3 = ₦28.3m. ₦26.0m is current assets excluding stock."
+ },
+ {
+  "id": "FIN313-051",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "Turnover is ₦20m, gross profit ₦12m and operating expenses ₦5m. The gross profit margin and operating (PBIT) margin are:",
+  "options": {
+   "A": "60% and 25%",
+   "B": "35% and 60%",
+   "C": "60% and 35%",
+   "D": "40% and 60%"
+  },
+  "answer": "C",
+  "explanation": "Gross profit margin = 12 ÷ 20 = 60%. Operating profit = 12 − 5 = ₦7m, so operating margin = 7 ÷ 20 = 35%."
+ },
+ {
+  "id": "FIN313-052",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "Cost of sales is ₦4,800,000, opening stock ₦500,000 and closing stock ₦700,000. The inventory turnover is:",
+  "options": {
+   "A": "6.9 times",
+   "B": "8 times",
+   "C": "9.6 times",
+   "D": "4 times"
+  },
+  "answer": "B",
+  "explanation": "Average stock = (500,000 + 700,000) ÷ 2 = ₦600,000. Inventory turnover = cost of sales ÷ average stock = 4,800,000 ÷ 600,000 = 8 times. Using closing stock alone gives 6.9 times."
+ },
+ {
+  "id": "FIN313-053",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "Debtors are ₦30,000 and sales are ₦1,260,000. Using a 365-day year, the debtors' collection period is approximately:",
+  "options": {
+   "A": "42 days",
+   "B": "9 days",
+   "C": "12 days",
+   "D": "11 days"
+  },
+  "answer": "B",
+  "explanation": "Debtors' days = debtors ÷ sales × 365 = 30,000 ÷ 1,260,000 × 365 = 8.7, about 9 days. Sales are used because credit sales are not given."
+ },
+ {
+  "id": "FIN313-054",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "PBIT is ₦750,000 and capital employed is ₦1,100,000. The return on capital employed (ROCE) is:",
+  "options": {
+   "A": "71.43%",
+   "B": "59.52%",
+   "C": "146.67%",
+   "D": "68.18%"
+  },
+  "answer": "D",
+  "explanation": "ROCE = PBIT ÷ capital employed × 100 = 750,000 ÷ 1,100,000 × 100 = 68.18%. Capital employed is equity plus long-term debt."
+ },
+ {
+  "id": "FIN313-055",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "A company's PBIT is ₦900,000 and its interest charge is ₦150,000. Its interest cover is:",
+  "options": {
+   "A": "5 times",
+   "B": "0.17 times",
+   "C": "6 times",
+   "D": "7 times"
+  },
+  "answer": "C",
+  "explanation": "Interest cover = PBIT ÷ interest = 900,000 ÷ 150,000 = 6 times. The higher the cover, the lower the financial risk."
+ },
+ {
+  "id": "FIN313-056",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "Profit after tax is ₦560,000, preference dividends are ₦60,000 and there are 1,000,000 ordinary shares. EPS is:",
+  "options": {
+   "A": "50 kobo",
+   "B": "56 kobo",
+   "C": "62 kobo",
+   "D": "6 kobo"
+  },
+  "answer": "A",
+  "explanation": "EPS = (profit after tax − preference dividend) ÷ ordinary shares = (560,000 − 60,000) ÷ 1,000,000 = ₦0.50, that is 50 kobo. Forgetting the preference dividend gives 56 kobo."
+ },
+ {
+  "id": "FIN313-057",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "A share sells for ₦10 and its EPS is 50 kobo. The price-earnings ratio is:",
+  "options": {
+   "A": "5 times",
+   "B": "15 times",
+   "C": "20 times",
+   "D": "0.05 times"
+  },
+  "answer": "C",
+  "explanation": "P/E = market price ÷ EPS = 10 ÷ 0.50 = 20 times. Its reciprocal, 5%, is the earnings yield."
+ },
+ {
+  "id": "FIN313-058",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "Which ratio is often called the 'primary ratio' because it measures overall performance?",
+  "options": {
+   "A": "Debtors' collection period",
+   "B": "Return on capital employed",
+   "C": "Dividend yield",
+   "D": "Current ratio"
+  },
+  "answer": "B",
+  "explanation": "ROCE (PBIT ÷ capital employed) measures how well the firm uses all its long-term funds to earn profit, so it is called the primary ratio."
+ },
+ {
+  "id": "FIN313-059",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "Arranging transactions just before the year end so that the accounts look better than normal is known as:",
+  "options": {
+   "A": "Capital rationing",
+   "B": "Overtrading",
+   "C": "Window dressing",
+   "D": "Trend analysis"
+  },
+  "answer": "C",
+  "explanation": "Window dressing is one limitation of ratio analysis: figures may be arranged to look good at the reporting date, for example by using cash to pay off creditors and delaying credit purchases just before the year end, which raises a current ratio that is above 1."
+ },
+ {
+  "id": "FIN313-060",
+  "topic": "5. Analysis and Interpretation of Financial Statements",
+  "question": "Comparing the ratios of two similar firms in the same industry for the same year is called:",
+  "options": {
+   "A": "Trend (time-series) analysis",
+   "B": "Break-even analysis",
+   "C": "Cross-sectional (inter-firm) analysis",
+   "D": "Sensitivity analysis"
+  },
+  "answer": "C",
+  "explanation": "Cross-sectional or inter-firm analysis compares peers at the same time. Trend analysis compares the same firm over several periods."
+ },
+ {
+  "id": "FIN313-061",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "In financial planning, the usual starting point from which most other figures are derived is the:",
+  "options": {
+   "A": "Auditors' report",
+   "B": "Sales forecast",
+   "C": "Dividend payment",
+   "D": "Share price"
+  },
+  "answer": "B",
+  "explanation": "Production, purchases, staffing, assets and finance needed all depend on expected sales, so the sales forecast comes first."
+ },
+ {
+  "id": "FIN313-062",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "Preparing plans under a worst case, a normal case and a best case is known as:",
+  "options": {
+   "A": "Scenario planning",
+   "B": "Window dressing",
+   "C": "Factoring",
+   "D": "Capital rationing"
+  },
+  "answer": "A",
+  "explanation": "Scenario planning prepares the firm for different possible outcomes by setting out worst, normal (most likely) and best cases."
+ },
+ {
+  "id": "FIN313-063",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "A budget manual mainly shows:",
+  "options": {
+   "A": "The firm's audited financial statements for last year",
+   "B": "The timetable, procedures and steps for preparing budgets",
+   "C": "A list of the firm's customers and their addresses",
+   "D": "The market prices of the firm's shares over the year"
+  },
+  "answer": "B",
+  "explanation": "A budget manual is one requirement for effective budgeting. It sets out the timetable, procedures and steps for budget preparation."
+ },
+ {
+  "id": "FIN313-064",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "The budget that brings all the functional budgets together into a budgeted income statement and balance sheet is the:",
+  "options": {
+   "A": "Sales budget",
+   "B": "Capital expenditure budget",
+   "C": "Personnel budget",
+   "D": "Master budget"
+  },
+  "answer": "D",
+  "explanation": "The master budget summarises all the other budgets in a budgeted income statement and balance sheet."
+ },
+ {
+  "id": "FIN313-065",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "Which of the following should NOT appear in a cash budget?",
+  "options": {
+   "A": "Payment of wages",
+   "B": "Purchase of a machine for cash",
+   "C": "Collections from debtors",
+   "D": "Depreciation of machinery"
+  },
+  "answer": "D",
+  "explanation": "A cash budget includes only cash receipts and cash payments. Depreciation is a non-cash expense, so it is excluded."
+ },
+ {
+  "id": "FIN313-066",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "A firm collects 50% of sales in the month of sale, 30% the next month and the balance the month after. March sales are ₦6 million. How much of the March sales will be received in May?",
+  "options": {
+   "A": "₦3.0 million",
+   "B": "₦1.8 million",
+   "C": "₦1.2 million",
+   "D": "₦1.5 million"
+  },
+  "answer": "C",
+  "explanation": "The balance collected two months later is 100% − 50% − 30% = 20%, so May receipts from March sales = 20% × 6,000,000 = ₦1,200,000."
+ },
+ {
+  "id": "FIN313-067",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "Sales are June ₦800,000, July ₦900,000 and August ₦1,000,000. Customers pay 20% in the month of sale, 70% the next month and 10% the month after. Total receipts in August are:",
+  "options": {
+   "A": "₦830,000",
+   "B": "₦910,000",
+   "C": "₦890,000",
+   "D": "₦1,000,000"
+  },
+  "answer": "B",
+  "explanation": "August receipts = 20% × 1,000,000 + 70% × 900,000 + 10% × 800,000 = 200,000 + 630,000 + 80,000 = ₦910,000."
+ },
+ {
+  "id": "FIN313-068",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "A store buys goods at 65% of their selling price. Goods are bought two months before they are sold and suppliers are paid one month after delivery. If September sales are ₦900,000, which payment arises in August?",
+  "options": {
+   "A": "₦585,000 for goods bought for September",
+   "B": "₦520,000 for goods bought for August",
+   "C": "₦315,000 for goods bought for July",
+   "D": "₦900,000 for goods sold in September"
+  },
+  "answer": "A",
+  "explanation": "Goods for September sales are bought in July and paid for one month later, in August: 65% × 900,000 = ₦585,000."
+ },
+ {
+  "id": "FIN313-069",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "A firm's opening cash balance is ₦120,000. Budgeted receipts are ₦650,000 and budgeted payments ₦700,000. Its closing balance is:",
+  "options": {
+   "A": "(₦50,000)",
+   "B": "₦1,470,000",
+   "C": "₦170,000",
+   "D": "₦70,000"
+  },
+  "answer": "D",
+  "explanation": "Closing balance = opening balance + receipts − payments = 120,000 + 650,000 − 700,000 = ₦70,000."
+ },
+ {
+  "id": "FIN313-070",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "Sales will rise from ₦20m to ₦25m. Assets that vary with sales are 50% of sales, spontaneous liabilities are 10% of sales, the net margin is 6% and the payout ratio is 50%. Additional funds needed are:",
+  "options": {
+   "A": "₦0.50m",
+   "B": "₦2.00m",
+   "C": "₦1.25m",
+   "D": "₦2.50m"
+  },
+  "answer": "C",
+  "explanation": "AFN = 0.50 × 5m − 0.10 × 5m − 0.06 × 25m × (1 − 0.5) = 2.5m − 0.5m − 0.75m = ₦1.25m."
+ },
+ {
+  "id": "FIN313-071",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "Other things being equal, the additional funds needed (AFN) will fall if the firm's:",
+  "options": {
+   "A": "Sales growth speeds up",
+   "B": "Assets per naira of sales rise",
+   "C": "Profit margin rises",
+   "D": "Dividend payout ratio rises"
+  },
+  "answer": "C",
+  "explanation": "A higher profit margin gives more retained earnings, so less external finance is needed. Faster growth, a higher payout and a higher asset intensity all raise AFN."
+ },
+ {
+  "id": "FIN313-072",
+  "topic": "6. Financial Forecasting and Planning",
+  "question": "In most firms the sales budget is prepared first because sales is usually the:",
+  "options": {
+   "A": "Most recent audit item",
+   "B": "Only cash item",
+   "C": "Principal budget factor",
+   "D": "Least important figure"
+  },
+  "answer": "C",
+  "explanation": "The principal budget factor is the factor that limits activity. For most firms this is sales, so the sales budget comes first."
+ },
+ {
+  "id": "FIN313-073",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "A project costs ₦35,000 and produces net cash inflows of ₦9,000 a year for six years. Its payback period is:",
+  "options": {
+   "A": "2.57 years",
+   "B": "6.00 years",
+   "C": "4.00 years",
+   "D": "3.89 years"
+  },
+  "answer": "D",
+  "explanation": "With equal inflows, payback = initial investment ÷ annual inflow = 35,000 ÷ 9,000 = 3.89 years."
+ },
+ {
+  "id": "FIN313-074",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "A project costs ₦600,000. Its cash inflows are ₦200,000 in Year 1, ₦250,000 in Year 2 and ₦300,000 in Year 3. Its payback period is:",
+  "options": {
+   "A": "2.5 years",
+   "B": "2.0 years",
+   "C": "3.0 years",
+   "D": "2.4 years"
+  },
+  "answer": "A",
+  "explanation": "After two years ₦450,000 has been recovered, leaving ₦150,000. Payback = 2 + 150,000 ÷ 300,000 = 2.5 years."
+ },
+ {
+  "id": "FIN313-075",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "A project costing ₦45,000 produces net cash inflows of ₦25,500 a year for 3 years. At a cost of capital of 20%, its NPV is closest to:",
+  "options": {
+   "A": "₦31,500",
+   "B": "₦18,215",
+   "C": "₦8,715",
+   "D": "₦53,715"
+  },
+  "answer": "C",
+  "explanation": "PV of inflows = 25,500 × 2.106481 (3-year annuity factor at 20%) = ₦53,715; NPV = 53,715 − 45,000 = ₦8,715. ₦31,500 ignores discounting."
+ },
+ {
+  "id": "FIN313-076",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "A project costs ₦35,000 and its net cash inflows are ₦9,500 a year for six years. At a cost of capital of 14%, its profitability index is closest to:",
+  "options": {
+   "A": "1.63",
+   "B": "0.06",
+   "C": "1.06",
+   "D": "0.94"
+  },
+  "answer": "C",
+  "explanation": "PV of inflows = 9,500 × 3.888668 = ₦36,942. PI = PV of inflows ÷ cost = 36,942 ÷ 35,000 = 1.06. Since PI > 1 the project is acceptable."
+ },
+ {
+  "id": "FIN313-077",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "A project's NPV is +₦18,000 at 12% and −₦5,000 at 15%. By interpolation, its IRR is approximately:",
+  "options": {
+   "A": "12.2%",
+   "B": "15.9%",
+   "C": "13.5%",
+   "D": "14.3%"
+  },
+  "answer": "D",
+  "explanation": "IRR = 12% + [18 ÷ (18 + 5)] × (15% − 12%) = 12% + 0.783 × 3% = 14.3%."
+ },
+ {
+  "id": "FIN313-078",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "A machine costs ₦500,000 and will have a salvage value of ₦100,000. Average annual profit after tax is ₦60,000. The accounting rate of return on average investment is:",
+  "options": {
+   "A": "12%",
+   "B": "15%",
+   "C": "20%",
+   "D": "10%"
+  },
+  "answer": "C",
+  "explanation": "Average investment = (500,000 + 100,000) ÷ 2 = ₦300,000. ARR = 60,000 ÷ 300,000 × 100 = 20%. Using the initial cost gives the wrong 12%."
+ },
+ {
+  "id": "FIN313-079",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "Under the NPV method, an independent project should be accepted when:",
+  "options": {
+   "A": "Its NPV is greater than zero",
+   "B": "Its NPV is less than zero",
+   "C": "Its IRR is below the cost of capital",
+   "D": "Its payback is longer than its life"
+  },
+  "answer": "A",
+  "explanation": "A positive NPV means the project earns more than the cost of capital and increases shareholders' wealth by that amount."
+ },
+ {
+  "id": "FIN313-080",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "Which cost should be EXCLUDED when estimating a project's incremental cash flows?",
+  "options": {
+   "A": "Market research already paid for last year",
+   "B": "Cost of installing the new machine",
+   "C": "Tax payable on the project's profit",
+   "D": "Extra working capital needed by the project"
+  },
+  "answer": "A",
+  "explanation": "Money already spent is a sunk cost and does not change whatever the decision, so it is excluded. Working capital, installation and tax are incremental cash flows."
+ },
+ {
+  "id": "FIN313-081",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "A project earns revenue of ₦900,000, cash expenses of ₦400,000 and depreciation of ₦100,000 a year. The tax rate is 30%. Its annual after-tax cash flow is:",
+  "options": {
+   "A": "₦280,000",
+   "B": "₦500,000",
+   "C": "₦350,000",
+   "D": "₦380,000"
+  },
+  "answer": "D",
+  "explanation": "Cash flow = (R − E)(1 − t) + tD = 500,000 × 0.7 + 0.3 × 100,000 = 350,000 + 30,000 = ₦380,000. ₦350,000 leaves out the tax saving on depreciation."
+ },
+ {
+  "id": "FIN313-082",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "NPV and IRR may rank mutually exclusive projects differently mainly because of:",
+  "options": {
+   "A": "The use of accounting profit by NPV",
+   "B": "Different reinvestment rate assumptions",
+   "C": "The use of payback inside IRR",
+   "D": "Different tax laws for each method"
+  },
+  "answer": "B",
+  "explanation": "NPV assumes cash flows are reinvested at the cost of capital, while IRR assumes reinvestment at the IRR. Differences in scale and timing then produce conflicting rankings; NPV is preferred."
+ },
+ {
+  "id": "FIN313-083",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "The internal rate of return of a project is the discount rate at which:",
+  "options": {
+   "A": "The accounting profit is highest",
+   "B": "The project's payback equals its life",
+   "C": "The profitability index equals zero",
+   "D": "The project's NPV equals zero"
+  },
+  "answer": "D",
+  "explanation": "IRR is the project's own rate of return: the rate that makes the present value of inflows equal to the initial cost, so NPV = 0. At that rate the PI equals 1, not 0."
+ },
+ {
+  "id": "FIN313-084",
+  "topic": "7. Capital Budgeting under Certainty",
+  "question": "A project costs ₦8 million and generates ₦3.2m, ₦3.25m, ₦3.3m and ₦3.35m in Years 1 to 4. At a cost of capital of 18%, its NPV is closest to:",
+  "options": {
+   "A": "₦782,338",
+   "B": "₦8,782,338",
+   "C": "₦5,100,000",
+   "D": "−₦782,338"
+  },
+  "answer": "A",
+  "explanation": "Discounting each inflow at 18% gives a total PV of ₦8,782,338; NPV = PV − 8,000,000 = ₦782,338. ₦8,782,338 is the PV of inflows, not the NPV; ₦5.1m ignores discounting."
+ },
+ {
+  "id": "FIN313-085",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "A project's cash flow will be ₦200,000 (probability 0.2), ₦160,000 (0.5) or ₦90,000 (0.3). Its expected cash flow is:",
+  "options": {
+   "A": "₦160,000",
+   "B": "₦147,000",
+   "C": "₦116,667",
+   "D": "₦150,000"
+  },
+  "answer": "B",
+  "explanation": "EV = Σ(p × x) = 0.2 × 200,000 + 0.5 × 160,000 + 0.3 × 90,000 = 40,000 + 80,000 + 27,000 = ₦147,000. ₦150,000 is a simple average that ignores the probabilities."
+ },
+ {
+  "id": "FIN313-086",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "A project will return either ₦100,000 or ₦200,000, each with probability 0.5. The standard deviation of the return is:",
+  "options": {
+   "A": "₦50,000",
+   "B": "₦100,000",
+   "C": "₦25,000",
+   "D": "₦150,000"
+  },
+  "answer": "A",
+  "explanation": "EV = ₦150,000. Variance = 0.5(−50,000)² + 0.5(50,000)² = 2,500,000,000; σ = √2,500,000,000 = ₦50,000."
+ },
+ {
+  "id": "FIN313-087",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "The coefficient of variation is preferred to the standard deviation when comparing projects that:",
+  "options": {
+   "A": "Have exactly the same expected return",
+   "B": "Are financed by debt",
+   "C": "Have no risk at all",
+   "D": "Differ greatly in size"
+  },
+  "answer": "D",
+  "explanation": "The coefficient of variation (σ ÷ EV) measures risk per naira of expected return, so it allows a fair comparison of projects of different sizes."
+ },
+ {
+  "id": "FIN313-088",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "A firm uses a risk-free rate of 9% and adds a risk premium of 5% for a risky project. The risk-adjusted discount rate is:",
+  "options": {
+   "A": "4%",
+   "B": "45%",
+   "C": "14%",
+   "D": "9%"
+  },
+  "answer": "C",
+  "explanation": "RADR = risk-free rate + risk premium = 9% + 5% = 14%."
+ },
+ {
+  "id": "FIN313-089",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "Under the certainty equivalent approach, the certainty-equivalent cash flows are discounted at the:",
+  "options": {
+   "A": "Risk-adjusted discount rate",
+   "B": "Accounting rate of return",
+   "C": "Risk-free rate",
+   "D": "Highest rate available"
+  },
+  "answer": "C",
+  "explanation": "Certainty equivalents have already removed risk from the cash flows, so they are discounted at the risk-free rate. Using a risk-adjusted rate would count risk twice."
+ },
+ {
+  "id": "FIN313-090",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "A project costs ₦200,000 and returns ₦150,000 in Year 1 and ₦120,000 in Year 2. The certainty equivalent factors are 0.9 and 0.75, and the risk-free rate is 10%. The NPV is closest to:",
+  "options": {
+   "A": "+₦35,537",
+   "B": "−₦2,893",
+   "C": "−₦30,000",
+   "D": "+₦70,000"
+  },
+  "answer": "B",
+  "explanation": "The NPV is about −₦2,893, so the project should be rejected. Certain flows: 150,000 × 0.9 = 135,000 and 120,000 × 0.75 = 90,000. NPV = 135,000 ÷ 1.1 + 90,000 ÷ 1.21 − 200,000 = 122,727 + 74,380 − 200,000 = −₦2,893."
+ },
+ {
+  "id": "FIN313-091",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "Sensitivity analysis in capital budgeting involves:",
+  "options": {
+   "A": "Ranking projects by profitability index",
+   "B": "Changing one variable at a time to see the effect on NPV",
+   "C": "Changing all variables together at random by computer",
+   "D": "Drawing a diagram of sequential decisions"
+  },
+  "answer": "B",
+  "explanation": "Sensitivity analysis changes one variable (price, volume, cost, life or discount rate) at a time to find the critical variables. Random computer changes describe simulation; diagrams of sequential decisions are decision trees."
+ },
+ {
+  "id": "FIN313-092",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "Capital rationing that is imposed by lenders and the capital market is called:",
+  "options": {
+   "A": "Soft capital rationing",
+   "B": "Hard capital rationing",
+   "C": "Multi-period rationing",
+   "D": "Self-imposed rationing"
+  },
+  "answer": "B",
+  "explanation": "Hard (external) rationing comes from outside the firm, for example when lenders refuse to lend. Soft (internal) rationing is imposed by management itself."
+ },
+ {
+  "id": "FIN313-093",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "When capital is limited for one period and projects are divisible, projects should be ranked by their:",
+  "options": {
+   "A": "Payback period",
+   "B": "Accounting rate of return",
+   "C": "Initial cost only",
+   "D": "Profitability index"
+  },
+  "answer": "D",
+  "explanation": "The profitability index shows NPV earned per naira of scarce capital, so ranking by PI gives the highest total NPV within the budget."
+ },
+ {
+  "id": "FIN313-094",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "A firm has ₦600,000 to invest. Divisible projects: P costs ₦200,000 (NPV ₦60,000), Q costs ₦300,000 (NPV ₦120,000) and R costs ₦400,000 (NPV ₦100,000). The maximum total NPV is:",
+  "options": {
+   "A": "₦220,000",
+   "B": "₦180,000",
+   "C": "₦280,000",
+   "D": "₦205,000"
+  },
+  "answer": "D",
+  "explanation": "PIs: Q 1.40, P 1.30, R 1.25. Take Q (₦300,000) and P (₦200,000), then ₦100,000 ÷ 400,000 = ¼ of R. Total NPV = 120,000 + 60,000 + 25,000 = ₦205,000."
+ },
+ {
+  "id": "FIN313-095",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "A diagram showing a series of decisions and chance events with their probabilities, solved by working backwards, is a:",
+  "options": {
+   "A": "Security market line",
+   "B": "Decision tree",
+   "C": "Cash budget",
+   "D": "Break-even chart"
+  },
+  "answer": "B",
+  "explanation": "A decision tree maps sequential decisions and chance outcomes; expected values are worked out from the end back to the first decision."
+ },
+ {
+  "id": "FIN313-096",
+  "topic": "8. Capital Budgeting under Uncertainty and Capital Rationing",
+  "question": "The main difference between risk and uncertainty is that under risk:",
+  "options": {
+   "A": "Probabilities of the outcomes can be estimated",
+   "B": "No future cash flows are expected",
+   "C": "Probabilities cannot be estimated at all",
+   "D": "There is only one possible outcome"
+  },
+  "answer": "A",
+  "explanation": "Risk exists where the possible outcomes and their probabilities can be estimated. Under uncertainty they cannot be estimated reliably."
+ },
+ {
+  "id": "FIN313-097",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "A company's 12% irredeemable debentures (nominal ₦100) sell at ₦90. The tax rate is 35%. The after-tax cost of debt is:",
+  "options": {
+   "A": "13.3%",
+   "B": "4.7%",
+   "C": "12.0%",
+   "D": "8.7%"
+  },
+  "answer": "D",
+  "explanation": "Kd = I(1 − t) ÷ P₀ = 12 × 0.65 ÷ 90 = 8.7%. 13.3% is the pre-tax yield (12 ÷ 90)."
+ },
+ {
+  "id": "FIN313-098",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "A company has ₦2,000,000 of 17.5% irredeemable preference shares with a market value of ₦3,000,000. The cost of preference shares is:",
+  "options": {
+   "A": "26.3%",
+   "B": "11.7%",
+   "C": "17.5%",
+   "D": "11.0%"
+  },
+  "answer": "B",
+  "explanation": "Annual dividend = 17.5% × 2,000,000 = ₦350,000. Kp = D ÷ market value = 350,000 ÷ 3,000,000 = 11.7%. No tax adjustment is made for preference dividends."
+ },
+ {
+  "id": "FIN313-099",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "A share sells for ₦7.50. A dividend of 15 kobo has just been paid and dividends are expected to grow at 8% a year. The cost of equity is:",
+  "options": {
+   "A": "14.5%",
+   "B": "2.2%",
+   "C": "10.0%",
+   "D": "10.2%"
+  },
+  "answer": "D",
+  "explanation": "Ke = D₀(1 + g) ÷ P₀ + g = 0.15 × 1.08 ÷ 7.50 + 0.08 = 0.0216 + 0.08 = 10.16%, about 10.2%. Using D₀ instead of D₁ gives the wrong 10.0%."
+ },
+ {
+  "id": "FIN313-100",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "ABC Ltd has 2,000,000 shares priced at ₦3.60. A total dividend of ₦1.26 million has just been paid and dividends grow at 12% a year. The cost of equity is:",
+  "options": {
+   "A": "29.5%",
+   "B": "31.6%",
+   "C": "47.0%",
+   "D": "19.6%"
+  },
+  "answer": "B",
+  "explanation": "D₀ = 1,260,000 ÷ 2,000,000 = ₦0.63. Ke = 0.63 × 1.12 ÷ 3.60 + 0.12 = 0.196 + 0.12 = 31.6%."
+ },
+ {
+  "id": "FIN313-101",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "The risk-free rate is 10%, the market return is 15% and a share's beta is 0.8. Using CAPM, its cost of equity is:",
+  "options": {
+   "A": "18%",
+   "B": "22%",
+   "C": "12%",
+   "D": "14%"
+  },
+  "answer": "D",
+  "explanation": "Ke = Rf + β(Rm − Rf) = 10% + 0.8 × 5% = 14%."
+ },
+ {
+  "id": "FIN313-102",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "A firm has equity worth ₦8m costing 18% and debt worth ₦2m with an after-tax cost of 10%. Its WACC is:",
+  "options": {
+   "A": "28.0%",
+   "B": "14.0%",
+   "C": "16.4%",
+   "D": "18.0%"
+  },
+  "answer": "C",
+  "explanation": "WACC = (8/10 × 18%) + (2/10 × 10%) = 14.4% + 2.0% = 16.4%. 14% is a simple average that ignores the weights."
+ },
+ {
+  "id": "FIN313-103",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "A company makes a 1-for-5 rights issue at ₦4 per share. The cum-rights price is ₦5.20. The theoretical ex-rights price is:",
+  "options": {
+   "A": "₦4.00",
+   "B": "₦5.20",
+   "C": "₦4.60",
+   "D": "₦5.00"
+  },
+  "answer": "D",
+  "explanation": "TERP = (N × cum-rights price + rights price) ÷ (N + 1) = (5 × 5.20 + 4) ÷ 6 = 30 ÷ 6 = ₦5.00."
+ },
+ {
+  "id": "FIN313-104",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "A firm with 4 million shares makes a rights issue of 1 million new shares. A shareholder owns 500,000 shares. How many new shares may he buy?",
+  "options": {
+   "A": "125,000",
+   "B": "100,000",
+   "C": "250,000",
+   "D": "500,000"
+  },
+  "answer": "A",
+  "explanation": "The issue is 1 new share for every 4 held (1m ÷ 4m), so the entitlement is 500,000 ÷ 4 = 125,000 shares."
+ },
+ {
+  "id": "FIN313-105",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "Debt is usually the cheapest source of long-term finance mainly because:",
+  "options": {
+   "A": "Lenders receive voting rights in the company",
+   "B": "Debt never has to be repaid",
+   "C": "Interest is tax-deductible and lenders take less risk",
+   "D": "Interest is paid only when profits are high"
+  },
+  "answer": "C",
+  "explanation": "Lenders rank before shareholders and receive fixed interest, so they require a lower return, and interest reduces the firm's tax bill (the tax shield)."
+ },
+ {
+  "id": "FIN313-106",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "Which of the following is NOT a characteristic of preference shares?",
+  "options": {
+   "A": "They rank last for payment on liquidation",
+   "B": "They usually carry no voting rights",
+   "C": "Their dividend is fixed",
+   "D": "Cumulative ones carry unpaid dividends forward"
+  },
+  "answer": "A",
+  "explanation": "Preference shares rank before ordinary shares on liquidation; ordinary shares rank last. Fixed dividends, limited voting rights and cumulative arrears are features of preference shares."
+ },
+ {
+  "id": "FIN313-107",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "Unsecured short-term promissory notes issued by large, creditworthy companies in the money market are called:",
+  "options": {
+   "A": "Commercial papers",
+   "B": "Hire purchase agreements",
+   "C": "Debentures",
+   "D": "Ordinary shares"
+  },
+  "answer": "A",
+  "explanation": "Commercial paper is a short-term money market instrument used by large firms. Debentures and shares are long-term finance."
+ },
+ {
+  "id": "FIN313-108",
+  "topic": "9. Sources and Cost of Capital",
+  "question": "A firm's WACC is the appropriate discount rate for a new project when the project:",
+  "options": {
+   "A": "Will be financed entirely by new debt",
+   "B": "Has the same risk and financing mix as the firm",
+   "C": "Is in a completely new industry",
+   "D": "Is much riskier than existing operations"
+  },
+  "answer": "B",
+  "explanation": "WACC reflects the firm's existing business risk and capital structure, so it suits projects with the same risk that are financed in the same proportions."
+ },
+ {
+  "id": "FIN313-109",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "A firm sells 500,000 bottles at ₦12 each with a variable cost of ₦7 a bottle. Fixed operating costs are ₦100,000, interest ₦50,000 and preference dividends ₦60,000. The tax rate is 40%. Its degree of financial leverage is closest to:",
+  "options": {
+   "A": "1.04",
+   "B": "1.05",
+   "C": "1.07",
+   "D": "1.11"
+  },
+  "answer": "C",
+  "explanation": "Contribution = 500,000 × 5 = ₦2,500,000; EBIT = ₦2,400,000. DFL = EBIT ÷ [EBIT − I − Pd ÷ (1 − t)] = 2,400,000 ÷ (2,400,000 − 50,000 − 100,000) = 1.07."
+ },
+ {
+  "id": "FIN313-110",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "Plan A uses 2,000,000 shares only. Plan B uses 1,500,000 shares plus debt with annual interest of ₦400,000. The tax rate is 30%. The EBIT-EPS indifference point is:",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦800,000",
+   "C": "₦1,200,000",
+   "D": "₦1,600,000"
+  },
+  "answer": "D",
+  "explanation": "Set EBIT(0.7) ÷ 2,000,000 = (EBIT − 400,000)(0.7) ÷ 1,500,000. Then 1,500,000 EBIT = 2,000,000 EBIT − 800,000,000,000, so EBIT = ₦1,600,000. Above this EBIT, Plan B gives higher EPS."
+ },
+ {
+  "id": "FIN313-111",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "Levered firm L has ₦1.2m of 20% debentures and total assets of ₦12m earning 30% before interest. The equity capitalisation rate is 25%. Using the net income approach, L's overall cost of capital is:",
+  "options": {
+   "A": "24.6%",
+   "B": "26.8%",
+   "C": "25.0%",
+   "D": "24.9%"
+  },
+  "answer": "A",
+  "explanation": "NOI = 30% × 12m = ₦3.6m. E = (3.6m − 0.24m) ÷ 0.25 = ₦13,440,000; V = E + D = ₦14,640,000. Ko = NOI ÷ V = 3,600,000 ÷ 14,640,000 = 24.6%."
+ },
+ {
+  "id": "FIN313-112",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "A firm has net operating income of ₦500,000 and an overall cost of capital of 25%. It has ₦900,000 of 12% debt. Using the NOI approach, the value of the firm and its cost of equity are:",
+  "options": {
+   "A": "₦1.2m and 18.00%",
+   "B": "₦2.9m and 24.00%",
+   "C": "₦2m and 35.64%",
+   "D": "₦2m and 25.00%"
+  },
+  "answer": "C",
+  "explanation": "V = NOI ÷ Ko = 500,000 ÷ 0.25 = ₦2,000,000. E = 2,000,000 − 900,000 = ₦1,100,000. Ke = (500,000 − 108,000) ÷ 1,100,000 = 35.64%."
+ },
+ {
+  "id": "FIN313-113",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "Firm A is 70% equity and 30% debt financed. A similar all-equity firm has a cost of equity of 24%, and the cost of debt is 15%. Under MM without taxes, A's cost of equity is:",
+  "options": {
+   "A": "27.86%",
+   "B": "21.30%",
+   "C": "33.00%",
+   "D": "24.00%"
+  },
+  "answer": "A",
+  "explanation": "Ke = Ko + (Ko − Kd) × D ÷ E = 24% + (24% − 15%) × 30/70 = 24% + 3.86% = 27.86%."
+ },
+ {
+  "id": "FIN313-114",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "An unlevered firm is worth ₦5,000,000. An identical firm has ₦2,000,000 of debt, and the corporate tax rate is 30%. Under MM with corporate taxes, the levered firm is worth:",
+  "options": {
+   "A": "₦5,600,000",
+   "B": "₦5,000,000",
+   "C": "₦7,000,000",
+   "D": "₦4,400,000"
+  },
+  "answer": "A",
+  "explanation": "VL = VU + tD = 5,000,000 + 0.30 × 2,000,000 = ₦5,600,000. The extra ₦600,000 is the present value of the interest tax shield."
+ },
+ {
+  "id": "FIN313-115",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "According to the net income (NI) approach, the effect of using more debt is to:",
+  "options": {
+   "A": "Raise both the cost of equity and the overall cost of capital",
+   "B": "Leave the value of the firm and its overall cost of capital unchanged",
+   "C": "Raise the value of the firm and lower its overall cost of capital",
+   "D": "Lower the value of the firm and raise the cost of debt"
+  },
+  "answer": "C",
+  "explanation": "The NI approach assumes Ke and Kd stay constant with Kd < Ke, so replacing equity with cheaper debt raises V and lowers Ko."
+ },
+ {
+  "id": "FIN313-116",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "Which of the following is NOT true of the net operating income (NOI) approach as leverage increases?",
+  "options": {
+   "A": "The cost of equity remains constant",
+   "B": "The value of the firm remains constant",
+   "C": "The overall cost of capital remains unchanged",
+   "D": "The cost of debt remains unchanged"
+  },
+  "answer": "A",
+  "explanation": "Under NOI, Ko, V and Kd stay constant while the cost of equity rises to offset the benefit of cheaper debt. So a constant cost of equity is not part of the NOI view."
+ },
+ {
+  "id": "FIN313-117",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "The original Modigliani-Miller theory (without taxes) is best known for the view that:",
+  "options": {
+   "A": "Heavy borrowing always destroys a firm",
+   "B": "Dividend policy determines the cost of debt",
+   "C": "The value of a firm is independent of its capital structure",
+   "D": "100% debt finance maximises the value of the firm"
+  },
+  "answer": "C",
+  "explanation": "MM Proposition I (1958) states that VL = VU: value depends on the earning power of assets, not on the debt–equity mix. Arbitrage keeps the values of identical firms equal."
+ },
+ {
+  "id": "FIN313-118",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "Which of the following is NOT an argument used to support MM's view that capital structure does not affect value?",
+  "options": {
+   "A": "The tax deductibility of interest",
+   "B": "The arbitrage process",
+   "C": "Home-made (personal) leverage",
+   "D": "Homogeneous risk classes"
+  },
+  "answer": "A",
+  "explanation": "The tax deductibility of interest is not an irrelevance argument: it makes debt add value (VL = VU + tD), which is why MM with taxes reaches a different result. Arbitrage, home-made leverage and homogeneous risk classes are the arguments and assumptions behind MM's irrelevance view."
+ },
+ {
+  "id": "FIN313-119",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "According to the traditional view, the optimal capital structure is the point where:",
+  "options": {
+   "A": "The firm has no debt at all",
+   "B": "The cost of debt equals zero",
+   "C": "The cost of equity is highest",
+   "D": "The overall cost of capital is lowest"
+  },
+  "answer": "D",
+  "explanation": "The traditional view says moderate debt lowers Ko until Ke and Kd begin to rise sharply. The optimum is where Ko is lowest and the value of the firm is highest."
+ },
+ {
+  "id": "FIN313-120",
+  "topic": "10. Leverage and Capital Structure Theories",
+  "question": "The pecking order theory says that firms prefer to raise finance in the order:",
+  "options": {
+   "A": "Internal funds, then debt, then new equity",
+   "B": "Debt, then new equity, then internal funds",
+   "C": "New equity, then debt, then internal funds",
+   "D": "New equity, then internal funds, then debt"
+  },
+  "answer": "A",
+  "explanation": "Because of information asymmetry and issue costs, firms use internal funds first, then debt, and issue new equity last."
+ },
+ {
+  "id": "FIN313-121",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "A company's EPS is ₦25, its cost of capital is 20%, its internal rate of return is 15% and its retention ratio is 0.6. Using Walter's model, the share price is:",
+  "options": {
+   "A": "₦116.25",
+   "B": "₦90.91",
+   "C": "₦106.25",
+   "D": "₦125.00"
+  },
+  "answer": "C",
+  "explanation": "D = 0.4 × 25 = ₦10. P = [D + (r ÷ k)(E − D)] ÷ k = [10 + 0.75 × 15] ÷ 0.20 = 21.25 ÷ 0.20 = ₦106.25. ₦90.91 is the answer from Gordon's model, not Walter's."
+ },
+ {
+  "id": "FIN313-122",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "A company's EPS is ₦22, its cost of capital is 25%, its return on investment is 20% and its retention ratio is 0.5. Using Gordon's model, the share price is:",
+  "options": {
+   "A": "₦88.00",
+   "B": "₦79.20",
+   "C": "₦73.33",
+   "D": "₦62.86"
+  },
+  "answer": "C",
+  "explanation": "P = E(1 − b) ÷ (k − br) = 22 × 0.5 ÷ (0.25 − 0.5 × 0.20) = 11 ÷ 0.15 = ₦73.33. ₦79.20 comes from Walter's model."
+ },
+ {
+  "id": "FIN313-123",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "According to Walter's model, a growth firm whose internal rate of return is greater than its cost of capital should:",
+  "options": {
+   "A": "Retain all its earnings",
+   "B": "Pay out all its earnings",
+   "C": "Ignore its dividend policy",
+   "D": "Borrow to pay dividends"
+  },
+  "answer": "A",
+  "explanation": "When r > k, every naira retained earns more than shareholders require, so the share price is highest at 0% payout. When r < k the firm should pay out everything; when r = k policy is irrelevant."
+ },
+ {
+  "id": "FIN313-124",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "A share sells for ₦12 and the capitalisation rate is 16%. A dividend of ₦3.60 is to be paid at the end of the year. Under MM, the share price at the end of the year will be:",
+  "options": {
+   "A": "₦13.92",
+   "B": "₦12.00",
+   "C": "₦8.40",
+   "D": "₦10.32"
+  },
+  "answer": "D",
+  "explanation": "P₁ = P₀(1 + k) − D₁ = 12 × 1.16 − 3.60 = 13.92 − 3.60 = ₦10.32. ₦13.92 is the price if no dividend is paid."
+ },
+ {
+  "id": "FIN313-125",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "A firm has 1,000,000 shares at ₦20, k = 10%, earnings of ₦5,000,000 and new investment of ₦8,000,000. It pays a dividend of ₦2 a share. Under MM, how many new shares must it issue?",
+  "options": {
+   "A": "150,000",
+   "B": "250,000",
+   "C": "300,000",
+   "D": "400,000"
+  },
+  "answer": "B",
+  "explanation": "P₁ = 20 × 1.10 − 2 = ₦20. Funds needed = 8,000,000 − (5,000,000 − 2,000,000) = ₦5,000,000. New shares = 5,000,000 ÷ 20 = 250,000."
+ },
+ {
+  "id": "FIN313-126",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "Which of the following is NOT an effect of a stock dividend (bonus issue)?",
+  "options": {
+   "A": "The assets of the firm increase",
+   "B": "Earnings per share fall",
+   "C": "Each shareholder's proportionate ownership is unchanged",
+   "D": "The number of shares increases"
+  },
+  "answer": "A",
+  "explanation": "A bonus issue capitalises reserves and pays no cash, so the firm's assets and total value are unchanged. The number of shares rises and EPS falls in proportion, while each holder keeps the same share of ownership."
+ },
+ {
+  "id": "FIN313-127",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "Which statement does NOT describe a stock split?",
+  "options": {
+   "A": "It improves the marketability of the shares",
+   "B": "It changes the total of share capital and reserves",
+   "C": "It reduces the par value of each share",
+   "D": "It increases the number of shares outstanding"
+  },
+  "answer": "B",
+  "explanation": "A stock split only raises the number of shares and reduces par value proportionally; share capital and reserves are unchanged. Cheaper shares are more marketable."
+ },
+ {
+  "id": "FIN313-128",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "A stock dividend and a stock split are similar in that in both cases:",
+  "options": {
+   "A": "The total value of the firm rises sharply",
+   "B": "Cash is paid out and the number of shares rises",
+   "C": "No cash is paid out and the number of shares rises",
+   "D": "Cash is paid out and retained earnings rise"
+  },
+  "answer": "C",
+  "explanation": "Neither pays cash and both increase the number of shares. A stock dividend capitalises reserves, while a split only changes par value."
+ },
+ {
+  "id": "FIN313-129",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "The argument that investors value a certain dividend today more than uncertain future capital gains is called the:",
+  "options": {
+   "A": "Clientele effect",
+   "B": "Bird-in-the-hand argument",
+   "C": "Residual theory",
+   "D": "Arbitrage argument"
+  },
+  "answer": "B",
+  "explanation": "The bird-in-the-hand argument says a dividend now is less risky than uncertain future gains, so investors pay more for high-payout shares."
+ },
+ {
+  "id": "FIN313-130",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "Which of the following is NOT an assumption of MM's dividend irrelevance theory?",
+  "options": {
+   "A": "The firm's investment policy is fixed",
+   "B": "Corporate and personal taxes exist",
+   "C": "There are no flotation costs",
+   "D": "Capital markets are perfect"
+  },
+  "answer": "B",
+  "explanation": "MM assume no taxes, perfect markets, no flotation or transaction costs, a fixed investment policy and certainty. The presence of taxes is one of the main criticisms of their theory."
+ },
+ {
+  "id": "FIN313-131",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "Under a residual dividend policy, a firm:",
+  "options": {
+   "A": "Pays out only the earnings left after financing all good projects",
+   "B": "Pays a fixed percentage of its earnings as dividend every year",
+   "C": "Borrows by issuing new debentures in order to pay dividends",
+   "D": "Pays the same naira dividend per share every single year"
+  },
+  "answer": "A",
+  "explanation": "A residual policy finances all positive-NPV projects from earnings first and pays out only what is left. A fixed naira amount is a stable dividend policy; a fixed percentage is a constant payout policy."
+ },
+ {
+  "id": "FIN313-132",
+  "topic": "11. Dividend Policy and Dividend Decisions",
+  "question": "A company's EPS is ₦1.60 and its dividend per share is 40 kobo. Its payout ratio is:",
+  "options": {
+   "A": "4%",
+   "B": "75%",
+   "C": "40%",
+   "D": "25%"
+  },
+  "answer": "D",
+  "explanation": "Payout ratio = DPS ÷ EPS = 0.40 ÷ 1.60 = 25%. The retention ratio is therefore 75%."
+ },
+ {
+  "id": "FIN313-133",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "A ₦1,000 bond pays a 10% annual coupon and matures in 2 years. If investors require 12%, the bond's value is closest to:",
+  "options": {
+   "A": "₦892.86",
+   "B": "₦1,000.00",
+   "C": "₦1,034.71",
+   "D": "₦966.20"
+  },
+  "answer": "D",
+  "explanation": "V = 100 ÷ 1.12 + 1,100 ÷ 1.12² = 89.29 + 876.91 = ₦966.20. It sells below par because the coupon rate is below the required return."
+ },
+ {
+  "id": "FIN313-134",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "A bond will sell at a premium (above par) when its:",
+  "options": {
+   "A": "Coupon rate equals the required return",
+   "B": "Coupon rate is lower than the required return",
+   "C": "Issuer has defaulted on interest",
+   "D": "Coupon rate is higher than the required return"
+  },
+  "answer": "D",
+  "explanation": "If the coupon is more generous than the return investors require, they pay more than par for it. A coupon below the required return gives a discount; equal rates give par."
+ },
+ {
+  "id": "FIN313-135",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "When market interest rates rise, the prices of existing fixed-rate bonds:",
+  "options": {
+   "A": "Double",
+   "B": "Stay the same",
+   "C": "Fall",
+   "D": "Rise"
+  },
+  "answer": "C",
+  "explanation": "Bond prices and yields move in opposite directions. Higher market rates make existing fixed coupons less attractive, so their prices fall. This is interest-rate risk."
+ },
+ {
+  "id": "FIN313-136",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "A bond pays an annual coupon of ₦90 and currently sells for ₦900. Its current yield is:",
+  "options": {
+   "A": "8.1%",
+   "B": "10%",
+   "C": "11%",
+   "D": "9%"
+  },
+  "answer": "B",
+  "explanation": "Current yield = annual coupon ÷ current price = 90 ÷ 900 = 10%. The coupon rate on a ₦1,000 face value would be 9%, which is not the current yield."
+ },
+ {
+  "id": "FIN313-137",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "An irredeemable bond pays ₦150 interest a year. If the required return is 12%, its value is:",
+  "options": {
+   "A": "₦1,000",
+   "B": "₦1,800",
+   "C": "₦1,250",
+   "D": "₦1,500"
+  },
+  "answer": "C",
+  "explanation": "V = I ÷ kd = 150 ÷ 0.12 = ₦1,250."
+ },
+ {
+  "id": "FIN313-138",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "An irredeemable preference share pays a fixed dividend of ₦1.80. If investors require 12%, its value is:",
+  "options": {
+   "A": "₦15.00",
+   "B": "₦18.00",
+   "C": "₦12.00",
+   "D": "₦21.60"
+  },
+  "answer": "A",
+  "explanation": "V = D ÷ kp = 1.80 ÷ 0.12 = ₦15.00."
+ },
+ {
+  "id": "FIN313-139",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "A company has just paid a dividend of 80 kobo, which is expected to grow at 10% a year. The cost of equity is 12%. The current value of the share is:",
+  "options": {
+   "A": "₦44.00",
+   "B": "₦48.40",
+   "C": "₦6.67",
+   "D": "₦40.00"
+  },
+  "answer": "A",
+  "explanation": "P₀ = D₀(1 + g) ÷ (ke − g) = 0.88 ÷ 0.02 = ₦44.00. Using D₀ instead of D₁ gives the wrong ₦40.00."
+ },
+ {
+  "id": "FIN313-140",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "A share trades at 70 kobo. Next year's dividend is expected to be 6 kobo and shareholders require 14%. Using the constant growth model, the expected growth rate is:",
+  "options": {
+   "A": "8.6%",
+   "B": "6.0%",
+   "C": "5.4%",
+   "D": "14.0%"
+  },
+  "answer": "C",
+  "explanation": "From P₀ = D₁ ÷ (ke − g): g = ke − D₁ ÷ P₀ = 14% − 0.06 ÷ 0.70 = 14% − 8.57% = 5.4%. 8.6% is the dividend yield, not the growth rate."
+ },
+ {
+  "id": "FIN313-141",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "A company's assets are worth ₦30 million and its liabilities are ₦12 million. It has 6 million ordinary shares. The net assets value per share is:",
+  "options": {
+   "A": "₦5.00",
+   "B": "₦3.00",
+   "C": "₦2.00",
+   "D": "₦7.00"
+  },
+  "answer": "B",
+  "explanation": "Net assets per share = (total assets − liabilities) ÷ shares = (30m − 12m) ÷ 6m = ₦3.00. ₦5.00 ignores the liabilities."
+ },
+ {
+  "id": "FIN313-142",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "A company's EPS is ₦1.25 and similar quoted firms trade on a P/E ratio of 8. Using the P/E method, the value per share is:",
+  "options": {
+   "A": "₦10.00",
+   "B": "₦6.40",
+   "C": "₦0.16",
+   "D": "₦9.25"
+  },
+  "answer": "A",
+  "explanation": "Value = EPS × P/E = 1.25 × 8 = ₦10.00."
+ },
+ {
+  "id": "FIN313-143",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "A bond that pays no interest and is sold at a deep discount, then redeemed at par, is a:",
+  "options": {
+   "A": "Convertible bond",
+   "B": "Zero-coupon bond",
+   "C": "Perpetual bond",
+   "D": "Preference share"
+  },
+  "answer": "B",
+  "explanation": "A zero-coupon bond's return comes entirely from the difference between its low issue price and its par value at maturity."
+ },
+ {
+  "id": "FIN313-144",
+  "topic": "12. Fixed Income Securities and the Valuation of Shares, Assets and Enterprises",
+  "question": "If a share's market price is below its intrinsic value, the share is said to be:",
+  "options": {
+   "A": "Fairly priced, so no action is needed",
+   "B": "Worthless, so it should be delisted",
+   "C": "Undervalued, so investors should buy",
+   "D": "Overvalued, so investors should sell"
+  },
+  "answer": "C",
+  "explanation": "Intrinsic value is the 'true' value from expected cash flows. A market price below it means the share is undervalued and is a buy."
+ },
+ {
+  "id": "FIN313-145",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "The merger of two commercial banks is an example of a:",
+  "options": {
+   "A": "Vertical merger",
+   "B": "Reverse split",
+   "C": "Conglomerate merger",
+   "D": "Horizontal merger"
+  },
+  "answer": "D",
+  "explanation": "A horizontal merger joins firms in the same line of business at the same stage, such as two banks. It aims at economies of scale and market share."
+ },
+ {
+  "id": "FIN313-146",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "A brewery that acquires a farm which grows its grain is engaging in:",
+  "options": {
+   "A": "Forward vertical integration",
+   "B": "A conglomerate merger",
+   "C": "A horizontal merger",
+   "D": "Backward vertical integration"
+  },
+  "answer": "D",
+  "explanation": "Moving towards suppliers of inputs is backward vertical integration. Buying distributors or retailers would be forward integration."
+ },
+ {
+  "id": "FIN313-147",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "Synergy in a merger means that:",
+  "options": {
+   "A": "The two firms have exactly the same share price",
+   "B": "The target's managers keep their jobs",
+   "C": "The combined firm is worth more than the two firms separately",
+   "D": "The acquirer pays no premium for the target"
+  },
+  "answer": "C",
+  "explanation": "Synergy exists when V_AB > V_A + V_B ('2 + 2 = 5'), through operating, financial or managerial gains."
+ },
+ {
+  "id": "FIN313-148",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "An acquirer's shares sell at ₦40 and it offers ₦24 for each share of the target, paid in its own shares. The share exchange ratio is:",
+  "options": {
+   "A": "0.6 acquirer share per target share",
+   "B": "0.4 acquirer share per target share",
+   "C": "1.67 acquirer shares per target share",
+   "D": "16 acquirer shares per target share"
+  },
+  "answer": "A",
+  "explanation": "Exchange ratio = price offered per target share ÷ acquirer's share price = 24 ÷ 40 = 0.6."
+ },
+ {
+  "id": "FIN313-149",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "Acquirer earns ₦30m with 15m shares; the target earns ₦6m with 5m shares. The exchange ratio is 0.6. With no synergy, the combined firm's EPS is:",
+  "options": {
+   "A": "₦2.40",
+   "B": "₦1.20",
+   "C": "₦2.00",
+   "D": "₦1.80"
+  },
+  "answer": "C",
+  "explanation": "New shares issued = 5m × 0.6 = 3m. Combined EPS = (30 + 6) ÷ (15 + 3) = 36 ÷ 18 = ₦2.00."
+ },
+ {
+  "id": "FIN313-150",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "A merger is expected to create synergy of ₦50 million. The target is worth ₦60 million alone and the acquirer pays ₦80 million in cash. The NPV of the merger to the acquirer is:",
+  "options": {
+   "A": "₦50 million",
+   "B": "₦20 million",
+   "C": "₦70 million",
+   "D": "₦30 million"
+  },
+  "answer": "D",
+  "explanation": "Premium paid = 80 − 60 = ₦20 million. NPV to the acquirer = synergy − premium = 50 − 20 = ₦30 million. The target's shareholders gain the ₦20 million premium."
+ },
+ {
+  "id": "FIN313-151",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "A target company that seeks a friendlier company to buy it instead of a hostile bidder is using the:",
+  "options": {
+   "A": "White knight defence",
+   "B": "Pac-man defence",
+   "C": "Golden parachute",
+   "D": "Crown jewel defence"
+  },
+  "answer": "A",
+  "explanation": "A white knight is a friendlier buyer found by the target. In a pac-man defence the target bids for the bidder; a crown jewel defence sells the target's best assets."
+ },
+ {
+  "id": "FIN313-152",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "Selling a target's most valuable assets so that it becomes less attractive to a hostile bidder is called the:",
+  "options": {
+   "A": "White knight defence",
+   "B": "Management buy-out",
+   "C": "Crown jewel defence",
+   "D": "Poison pill"
+  },
+  "answer": "C",
+  "explanation": "The crown jewel defence removes the assets the bidder most wants. A poison pill makes the target expensive to buy through special rights to existing shareholders."
+ },
+ {
+  "id": "FIN313-153",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "In Nigeria, the body that reviews mergers for their effect on competition under the FCCPA 2018 is the:",
+  "options": {
+   "A": "Nigeria Deposit Insurance Corporation (NDIC)",
+   "B": "Monetary Policy Committee of the Central Bank",
+   "C": "Corporate Affairs Commission (CAC)",
+   "D": "Federal Competition and Consumer Protection Commission"
+  },
+  "answer": "D",
+  "explanation": "Under the Federal Competition and Consumer Protection Act 2018, the FCCPC reviews and approves notifiable mergers for competition. The SEC regulates mergers involving public companies, and sector regulators such as the CBN approve mergers in their industries."
+ },
+ {
+  "id": "FIN313-154",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "Writing off accumulated losses by reducing the nominal value of shares, while the company continues to exist, is:",
+  "options": {
+   "A": "Internal reconstruction (capital reduction)",
+   "B": "A management buy-out (MBO)",
+   "C": "External reconstruction by a new company",
+   "D": "A conglomerate merger"
+  },
+  "answer": "A",
+  "explanation": "Internal reconstruction keeps the same company and shares the loss among shareholders and creditors. External reconstruction forms a new company to take over the business."
+ },
+ {
+  "id": "FIN313-155",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "When the managers of a business buy it from its owners, often with heavy borrowing, the transaction is a:",
+  "options": {
+   "A": "Reverse split",
+   "B": "Management buy-out",
+   "C": "Rights issue",
+   "D": "Spin-off"
+  },
+  "answer": "B",
+  "explanation": "A management buy-out (MBO) is a form of reorganisation in which managers acquire the business they run, often financed by debt and venture capital."
+ },
+ {
+  "id": "FIN313-156",
+  "topic": "13. Mergers, Acquisitions, Reconstruction and Reorganisation",
+  "question": "Creating a separate new company from a division and giving its shares to the existing shareholders is a:",
+  "options": {
+   "A": "Spin-off (demerger)",
+   "B": "Takeover",
+   "C": "Consolidation",
+   "D": "Sell-off"
+  },
+  "answer": "A",
+  "explanation": "In a spin-off the existing shareholders receive shares in the new company. In a sell-off the division is sold to another firm for cash."
+ },
+ {
+  "id": "FIN313-157",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "Which of the following is an example of systematic (market) risk?",
+  "options": {
+   "A": "The loss of a firm's main customer",
+   "B": "A fire in one firm's warehouse",
+   "C": "A general rise in interest rates",
+   "D": "A strike at one company's factory"
+  },
+  "answer": "C",
+  "explanation": "Systematic risk affects all firms, for example interest rates, inflation, exchange rates and recession. The other events are specific to one firm (unsystematic risk)."
+ },
+ {
+  "id": "FIN313-158",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "Holding a well-diversified portfolio of shares mainly reduces:",
+  "options": {
+   "A": "Systematic (market) risk",
+   "B": "Unsystematic (specific) risk",
+   "C": "The risk-free rate",
+   "D": "Inflation in the economy"
+  },
+  "answer": "B",
+  "explanation": "Diversification offsets firm-specific events, so it reduces unsystematic risk. Systematic risk cannot be diversified away."
+ },
+ {
+  "id": "FIN313-159",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "An investor puts 70% of her funds in a share returning 18% and 30% in a share returning 8%. The expected portfolio return is:",
+  "options": {
+   "A": "12.6%",
+   "B": "15%",
+   "C": "13%",
+   "D": "26%"
+  },
+  "answer": "B",
+  "explanation": "Rp = w₁R₁ + w₂R₂ = 0.7 × 18% + 0.3 × 8% = 12.6% + 2.4% = 15%. 13% is a simple average that ignores the weights."
+ },
+ {
+  "id": "FIN313-160",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "A portfolio is 70% in share X (σ = 25%) and 30% in share Y (σ = 10%). If the correlation coefficient is +1, the portfolio's standard deviation is:",
+  "options": {
+   "A": "35.0%",
+   "B": "17.5%",
+   "C": "14.5%",
+   "D": "20.5%"
+  },
+  "answer": "D",
+  "explanation": "With perfect positive correlation, σp is the weighted average: 0.7 × 25% + 0.3 × 10% = 20.5%. There is no diversification benefit."
+ },
+ {
+  "id": "FIN313-161",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "A portfolio is 50% in share A (σ = 20%) and 50% in share B (σ = 10%). If the correlation coefficient is −1, the portfolio's standard deviation is:",
+  "options": {
+   "A": "10%",
+   "B": "15%",
+   "C": "30%",
+   "D": "5%"
+  },
+  "answer": "D",
+  "explanation": "With ρ = −1, σp = |0.5 × 20% − 0.5 × 10%| = 5%. Perfect negative correlation gives the greatest risk reduction."
+ },
+ {
+  "id": "FIN313-162",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "The risk-free rate is 8%, the market return is 14% and a share's beta is 1.25. Using CAPM, the required return on the share is:",
+  "options": {
+   "A": "17.5%",
+   "B": "15.5%",
+   "C": "25.5%",
+   "D": "13.0%"
+  },
+  "answer": "B",
+  "explanation": "Required return = Rf + β(Rm − Rf) = 8% + 1.25 × 6% = 15.5%."
+ },
+ {
+  "id": "FIN313-163",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "An option that gives the holder the right, but not the obligation, to BUY an asset at a fixed price is a:",
+  "options": {
+   "A": "Interest rate swap",
+   "B": "Forward contract",
+   "C": "Call option",
+   "D": "Put option"
+  },
+  "answer": "C",
+  "explanation": "A call option gives the right to buy; a put option gives the right to sell. A forward contract is an obligation, not a right."
+ },
+ {
+  "id": "FIN313-164",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "Compared with a forward contract, a futures contract is:",
+  "options": {
+   "A": "Standardised and traded on an exchange",
+   "B": "Tailored and arranged privately",
+   "C": "Free of any margin payments",
+   "D": "Not legally binding"
+  },
+  "answer": "A",
+  "explanation": "Futures are standardised, exchange-traded and settled daily through margins and a clearing house. Forwards are private, tailored over-the-counter contracts."
+ },
+ {
+  "id": "FIN313-165",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "Buying an insurance policy against fire damage is an example of risk:",
+  "options": {
+   "A": "Avoidance",
+   "B": "Transfer",
+   "C": "Diversification",
+   "D": "Retention"
+  },
+  "answer": "B",
+  "explanation": "Insurance passes the financial loss to the insurer in return for a premium, so it is risk transfer. Avoidance means not undertaking the activity at all."
+ },
+ {
+  "id": "FIN313-166",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "An importer must pay US$250,000 in three months. It buys the dollars forward at ₦1,600 per dollar. The naira cost it has fixed is:",
+  "options": {
+   "A": "₦4,000,000,000",
+   "B": "₦156,250,000",
+   "C": "₦40,000,000",
+   "D": "₦400,000,000"
+  },
+  "answer": "D",
+  "explanation": "Naira cost = 250,000 × 1,600 = ₦400,000,000. The forward contract fixes this cost whatever the spot rate on the payment date."
+ },
+ {
+  "id": "FIN313-167",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "Which form of market efficiency is defined as prices reflecting all past price information only, so that chart reading cannot beat the market but other information might?",
+  "options": {
+   "A": "Strong-form efficiency",
+   "B": "Weak-form efficiency",
+   "C": "Semi-strong form efficiency",
+   "D": "Allocational efficiency"
+  },
+  "answer": "B",
+  "explanation": "Weak-form efficiency is the form in which prices reflect past price information only, so studying past prices cannot earn abnormal returns, while public or inside information might. Semi-strong and strong-form efficiency go further and also build in public and inside information, so they do not fit 'past prices only'. Allocational efficiency is about funds flowing to their best uses."
+ },
+ {
+  "id": "FIN313-168",
+  "topic": "14. Risk in Finance and Methods of Managing It",
+  "question": "'No investor can earn abnormal returns by using information in published financial statements and the financial press.' This describes:",
+  "options": {
+   "A": "Weak-form efficiency",
+   "B": "Operational efficiency",
+   "C": "Strong-form efficiency",
+   "D": "Semi-strong form efficiency"
+  },
+  "answer": "D",
+  "explanation": "Semi-strong efficiency means prices reflect all publicly available information, such as published accounts and press reports. Strong-form efficiency extends this to insider information."
+ }
+]
