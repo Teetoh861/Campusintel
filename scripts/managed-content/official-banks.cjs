@@ -276,22 +276,31 @@ function planCopy(entry, manifest, banks, earlier = []) {
   const source = earlier.filter(plan => plan.code === entry.copyOf && !plan.copyOf).at(-1)
   const bank = source?.bank ?? bankFor(banks, entry.copyOf)
   assert.ok(bank, `${entry.code}: no committed bank for ${entry.copyOf}`)
-  assert.ok(!source || (source.keep.length === 0 && !source.revises && !source.replaces), `${entry.code}: a copy of a first import`)
+  // A copy made after its source's bank was revised in place (ACS-CM207 of ACS207, owner 1 Dec 2026) is on a new course and is
+  // the bank its source publishes now: each question as its source's last revision publishes it, in the same order, added at
+  // revision one under the copy's own ids. Any other copy is of a first import, whose bank it adds.
+  const revised = Boolean(source && (source.keep.length || source.revises || source.replaces))
+  assert.ok(!revised || (entry.newCourse && source.revises && !source.replaces && source.retire.length === 0
+    && source.keep.length === source.counts.bank), `${entry.code}: a copy of a first import, or on a new course of a bank revised in place`)
+  const questions = revised ? publishedCbt(source).map(record => ({ sourceKey: record.sourceKey, payload: record.payload }))
+    : bank.questions
   if (entry.newCourse) {
     assert.ok(!bankFor(banks, entry.code) && entry.migration > OWNER_RULE_MIGRATION, `${entry.code}: a copy on a new course`)
     const created = newCourseShell(entry, manifest, earlier)
     assert.equal(created.shell.titles.length === 1 && created.shell.titles[0], entry.catalogueTitle, `${entry.code}: catalogue title`)
-    const add = bank.questions.map(question => {
+    const add = questions.map(question => {
       const name = `${created.courseId}|cbt_question|${question.sourceKey}`
       return { itemId: uuidV5(name), questionId: uuidV5(`question:${name}`), sourceKey: question.sourceKey,
         payload: question.payload }
     })
-    const counts = { published: 0, kept: 0, retired: 0, added: add.length, bank: bank.questions.length }
+    const counts = { published: 0, kept: 0, retired: 0, added: add.length, bank: questions.length }
     assert.deepEqual(counts, entry.expected, `${entry.code}: counts differ from ${entry.copyOf}'s bank`)
     return { ...entry, courseId: created.courseId, slug: created.slug, actor: BANK_ACTOR,
       functionName: `official_bank_${entry.code.toLowerCase().replaceAll('-', '_')}`, bank, audited: [], keep: [], retire: [],
-      add, counts, title: null, changed: 0, shell: created.shell, course: created.course, withdrawn: 0 }
+      add, counts, title: null, changed: 0, shell: created.shell, course: created.course, withdrawn: 0,
+      ...(revised ? { sections: source.sections ?? source.bank.topics, copiedFrom: source.migration } : {}) }
   }
+  assert.ok(!revised, `${entry.code}: a copy of a first import`)
   assert.ok(!bankFor(banks, entry.code) && !entry.newCourse, `${entry.code}: a copy has no bank or new course of its own`)
   const course = manifest.courses.find(row => row.contentKey === entry.contentKey)
   assert.ok(course, `${entry.code}: unknown repository course ${entry.contentKey}`)
@@ -1740,10 +1749,10 @@ function behaviourTestSql(plans, rollbacks = [], pending = new Map()) {
     '    (select count(*) from public.managed_content_reviews) reviews,',
     '    (select count(*) from public.managed_content_publications) publications;',
     '',
-    ...(rollbacks.length ? ['-- The layers after the banks that a bank\'s test trips on are rolled back first, latest first: the final pack\'s',
-      '-- theory, which a guide\'s rollback would take for someone else\'s, and its changes to guides on the site (30 Nov 2026),',
-      '-- some to notes a bank revision relinked; then the guides that took the place of a guide whose notes a bank revision',
-      '-- relinked, so those notes stand as the bank revisions left them.',
+    ...(rollbacks.length ? ['-- The layers after the banks that a bank\'s test trips on are rolled back first, latest first: the theory and the',
+      '-- changes to guides on the site of her pack of 1 Dec 2026 and of her final pack (30 Nov 2026): the theory, which a guide\'s',
+      '-- rollback would take for someone else\'s, and the guide changes, some to notes a bank revision relinked; then the guides',
+      '-- that took the place of a guide whose notes a bank revision relinked, so those notes stand as the bank revisions left them.',
       ...rollbacks, ''] : []),
   ]
   const live = course => `(select coalesce(jsonb_object_agg(id::text, published_revision), '{}') from public.managed_content_items

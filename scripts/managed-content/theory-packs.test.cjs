@@ -70,3 +70,48 @@ test('the owner content rule allows her theory packs and refuses any other theor
   assert.ok(theory.courses.every(course => course.items.every(item => /^theory(-answer|-rubric)?:/.test(item.sourceKey))))
   assert.match(THEORY_ACTOR, /^00000000-0000-4000-8000-0000000000\d{2}$/)
 })
+
+test('her pack of 1 Dec 2026: 18 more courses as she wrote them, LAG-FIN341\'s one changed answer, and ACS-CM207 as ACS207', () => {
+  const { PACK_1DEC_THEORY_ACTOR, publishedWithTheory1Dec, theory1DecPlan } = require('./theory-packs.cjs')
+  const plan = theory1DecPlan(banks, theory)
+  // The 18 courses whose files are in the final pack's format, with her checklist's counts, and ACS-CM207's copy of ACS207's.
+  assert.deepEqual(plan.courses.map(course => [course.code, course.items.length / 3, course.copyOf ?? null]), [
+    ['ACS-CM201', 43, null], ['ACS-CM203', 45, null], ['ACS-CM205', 42, null], ['ECO101', 16, null], ['ECO205', 40, null],
+    ['EHR201', 33, null], ['EHR203', 33, null], ['EHR205', 33, null], ['EHR207', 30, null], ['INS-CM205', 18, null], ['INS101', 33, null],
+    ['LAG-EHR210', 34, null], ['LAG-EHR213', 20, null], ['PUL-CM201', 24, null], ['PUL101', 33, null], ['TAX-CM211', 33, null],
+    ['TAX-CM212', 33, null], ['TAX-CM213', 36, null], ['ACS-CM207', 24, 'ACS207']])
+  assert.equal(plan.courses.filter(course => !course.copyOf).reduce((sum, course) => sum + course.items.length / 3, 0), 579)
+  // Her note on where a question came from (`origin`) is not imported; every text goes through the guide parser as before.
+  const file = JSON.parse(fs.readFileSync(path.join(__dirname, 'theory-packs/source-2026-12-01/ECO205/ECO205_Theory_Questions.json'), 'utf8'))
+  assert.ok(file.every(entry => typeof entry.origin === 'string'))
+  assert.ok(plan.courses.every(course => course.items.every(item => !JSON.stringify(item.payload).includes('"origin"'))))
+  const eco205 = plan.courses.find(course => course.code === 'ECO205')
+  assert.deepEqual(eco205.items.filter(item => item.kind === 'theory_question').map(item => item.payload.marks), file.map(entry => entry.marks))
+  // LAG-FIN341: her same 39 questions, one to one; only T039's suggested answer changed, its next revision bound to the question.
+  assert.deepEqual(plan.revisions.map(row => [row.code, row.kind, row.sourceKey, row.base, row.parentRevision]),
+    [['LAG-FIN341', 'model_answer', 'theory-answer:LAG-FIN341-T039', 1, 1]])
+  assert.notEqual(plan.revisions[0].after.body, plan.revisions[0].before.body)
+  // ACS-CM207's items are ACS207's exactly, under ids of its own course.
+  const copy = plan.courses.find(course => course.code === 'ACS-CM207'), source = theory.courses.find(course => course.code === 'ACS207')
+  assert.deepEqual(copy.items.map(item => [item.kind, item.sourceKey, item.position, item.payload]),
+    source.items.map(item => [item.kind, item.sourceKey, item.position, item.payload]))
+  assert.ok(copy.items.every(item => !source.items.some(other => other.itemId === item.itemId)))
+  // The 11 files laid out otherwise wait for her to send them in this format (owner, 1 Dec 2026): none is committed.
+  const committed = fs.readdirSync(path.join(__dirname, 'theory-packs/source-2026-12-01'))
+  for (const code of ['AMS103', 'EHR101', 'LAG-EHR111', 'LAG-EHR113', 'LAG-EHR121', 'PRM101', 'PRM201', 'PRM203', 'PRM205', 'PRM207',
+    'SOC101']) assert.ok(!committed.includes(code), code)
+  // The owner content rule allows this layer exactly: without it, each of its items is refused, and so is an edit of the
+  // answer it revised.
+  const courses = loadSource().courses
+  const state = publishedWithTheory1Dec(after, plan)
+  assert.deepEqual(ownerSourceFailures(state, banks, guides, courses, theory, plan), [])
+  assert.equal(ownerSourceFailures(state, banks, guides, courses, theory).length,
+    plan.courses.reduce((sum, course) => sum + course.items.length, 0) + plan.revisions.length)
+  const fin341 = state.courses.find(course => course.slug === 'monetary-fiscal-policies')
+  const edited = { ...state, courses: state.courses.map(course => course !== fin341 ? course : { ...course, kinds: { ...course.kinds,
+    model_answer: course.kinds.model_answer.map(record => record.itemId === plan.revisions[0].itemId
+      ? { ...record, payload: plan.revisions[0].before } : record) } }) }
+  assert.deepEqual(ownerSourceFailures(edited, banks, guides, courses, theory, plan),
+    [`monetary-fiscal-policies model_answer theory-answer:LAG-FIN341-T039: ${RULES[3]}`])
+  assert.notEqual(PACK_1DEC_THEORY_ACTOR, THEORY_ACTOR)
+})

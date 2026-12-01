@@ -7,8 +7,8 @@ select plan(36);
 
 select is(
   (select count(*)::int from public.courses),
-  93,
-  'the repository content registry contains exactly ninety-three identities: fifteen seeded, seventy-seven official banks (the ACS213, FIN313 and ACS317 copies among them) and one created for its study guide'
+  94,
+  'the repository content registry contains exactly ninety-four identities: fifteen seeded, seventy-eight official banks (the ACS213, FIN313, ACS317 and ACS-CM207 copies among them) and one created for its study guide'
 );
 
 select is(
@@ -115,8 +115,11 @@ select is(
     -- The owner's final pack (20261130123000, 123100): BUA313's and LAG-EHR215's new banks.
     'innovation-management', 'a4e699a0-c9a1-5921-9261-dd283d1f1ebc',
     'labour-administration-inspection', 'ce3e9127-3e8f-5e8c-a590-5adeb133c0ef'
+  ) || jsonb_build_object(
+    -- ACS207's copy under ACS-CM207 (20261201110000, owner 1 Dec 2026).
+    'economics-insurance-acs-cm207', 'eab81f20-a0d7-5e5b-bedd-24ad6b27184e'
   ),
-  'all fifteen seeded identities keep their stable IDs, and the seventy-seven official-bank identities and the study guide course are exact'
+  'all fifteen seeded identities keep their stable IDs, and the seventy-eight official-bank identities and the study guide course are exact'
 );
 
 select is(
@@ -131,7 +134,7 @@ select is(
 
 select is(
   (select count(distinct content_key)::int from public.courses),
-  93,
+  94,
   'repository content keys remain unique'
 );
 
@@ -168,8 +171,8 @@ select is(
     from public.institutional_courses
     where repository_course_id is not null
   ),
-  92,
-  'ninety-two confirmed catalogue-to-content links are established, seventy-seven of them official banks and one a study guide course'
+  93,
+  'ninety-three confirmed catalogue-to-content links are established, seventy-eight of them official banks and one a study guide course'
 );
 
 select is(
@@ -178,7 +181,7 @@ select is(
     from public.institutional_courses
     where repository_course_id is not null
   ),
-  92,
+  93,
   'confirmed content links are one-to-one'
 );
 
@@ -188,7 +191,7 @@ select is(
     from public.institutional_courses
     where repository_course_id is null
   ),
-  82,
+  81,
   'institutional catalogue courses may exist without repository content'
 );
 
@@ -223,6 +226,7 @@ select is(
     'ACS-CM201=differential-calculus-actuarial-science',
     'ACS-CM203=mathematical-statistics-actuarial-science',
     'ACS-CM205=introductory-actuarial-finance',
+    'ACS-CM207=economics-insurance-acs-cm207',
     'ACS101=introduction-actuarial-science',
     'ACS207=economics-insurance',
     'ACS213=mathematics-business-acs213',
@@ -309,7 +313,7 @@ select is(
     'TAX-CM223=business-taxation-2',
     'TAX-CM313=business-law-1-mercantile-law'
   ]::text[],
-  'the ninety-two confirmed content links resolve to the exact repository identities'
+  'the ninety-three confirmed content links resolve to the exact repository identities'
 );
 
 select is(
@@ -636,8 +640,8 @@ select is(
       on institutional_courses.id = course_applicability.institutional_course_id
     where institutional_courses.repository_course_id is not null
   ),
-  167,
-  'the approved links expose existing mappings without adding applicability: 45 before, plus 58 for the nineteen official banks, 2 for the course a study guide created, 9 for the nine Ready Materials batch 2 banks, 30 for the twenty-seven courses of Ready Materials batch 3 and the follow-up pack, 1 for TAX-CM313 on Taxation 300 Level, 20 for the twenty courses of Ready Materials batches 5 and 6, and 2 for BUA313 and LAG-EHR215 of the final pack'
+  168,
+  'the approved links expose existing mappings without adding applicability: 45 before, plus 58 for the nineteen official banks, 2 for the course a study guide created, 9 for the nine Ready Materials batch 2 banks, 30 for the twenty-seven courses of Ready Materials batch 3 and the follow-up pack, 1 for TAX-CM313 on Taxation 300 Level, 20 for the twenty courses of Ready Materials batches 5 and 6, 2 for BUA313 and LAG-EHR215 of the final pack, and 1 for ACS-CM207, ACS207''s copy (1 Dec 2026)'
 );
 
 select is(
@@ -732,6 +736,7 @@ select is(
       'e-commerce',
       'econometrics-finance',
       'economics-insurance',
+      'economics-insurance-acs-cm207',
       'elements-banking',
       'elements-labour-management-relations',
       'entrepreneurship-finance',
@@ -801,7 +806,7 @@ select is(
       'trade-unions-employers-associations'
     ]::text[]
   ),
-  'seeded sharing classifications remain exactly intact; the seventy-seven official-bank identities and the study guide course are unresolved'
+  'seeded sharing classifications remain exactly intact; the seventy-eight official-bank identities and the study guide course are unresolved'
 );
 
 select is(
@@ -825,7 +830,7 @@ select is(
   array[
     'ACC-CM204=unlinked',
     'ACC121=introduction-cost-accounting',
-    'ACS-CM207=unlinked',
+    'ACS-CM207=economics-insurance-acs-cm207',
     'ACS207=economics-insurance',
     'EHR206=unlinked',
     'FIN-CM101=introduction-finance-fin-cm101',
@@ -836,7 +841,7 @@ select is(
     'IRP121=unlinked',
     'LAG-EHR222=unlinked'
   ]::text[],
-  'ambiguous code/title relationships remain separate: FIN101 and ACS207 link to their own official banks, FIN-CM101 to its copy of FIN101 (owner, 28 Nov 2026) and ACC121 to the course made for its study guide; the other eight stay unlinked'
+  'ambiguous code/title relationships remain separate: FIN101 and ACS207 link to their own official banks, FIN-CM101 and ACS-CM207 to their copies of FIN101 and ACS207 (owner, 28 Nov and 1 Dec 2026) and ACC121 to the course made for its study guide; the other seven stay unlinked'
 );
 
 select is(

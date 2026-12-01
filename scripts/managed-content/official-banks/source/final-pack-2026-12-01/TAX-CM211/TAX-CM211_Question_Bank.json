@@ -1,0 +1,1887 @@
+[
+ {
+  "id": "TAX-CM211-001",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "Which jurist defined law as a command of the sovereign, backed by a sanction?",
+  "options": {
+   "A": "Salmond",
+   "B": "H.L.A. Hart",
+   "C": "John Austin",
+   "D": "A.V. Dicey"
+  },
+  "answer": "C",
+  "explanation": "Austin's key words are command, sovereign and sanction. Salmond defined law as the principles recognised and applied by the State in the administration of justice; Hart saw a legal system as a union of primary and secondary rules."
+ },
+ {
+  "id": "TAX-CM211-002",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "Salmond defined law as:",
+  "options": {
+   "A": "A set of moral standards of right and wrong held by society at large",
+   "B": "Principles the State applies in the administration of justice",
+   "C": "A command of the sovereign backed by a sanction",
+   "D": "The union of primary and secondary rules in a system"
+  },
+  "answer": "B",
+  "explanation": "Salmond's definition puts the courts at the centre: law is what the State recognises and applies in administering justice. This fits a common law country like Nigeria."
+ },
+ {
+  "id": "TAX-CM211-003",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "A common criticism of Austin's definition of law is that:",
+  "options": {
+   "A": "Much law, such as wills or contracts, confers powers, not commands",
+   "B": "It ignores the role of sanctions in enforcing law",
+   "C": "It treats customary law as the highest law of the land",
+   "D": "It gives too much weight to the courts and judges, and too little to the sovereign"
+  },
+  "answer": "A",
+  "explanation": "Laws on wills or contracts give people powers rather than ordering anyone, and customary law has no single sovereign who commanded it."
+ },
+ {
+  "id": "TAX-CM211-004",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "According to H.L.A. Hart, a legal system is:",
+  "options": {
+   "A": "The command of a sovereign",
+   "B": "The decisions of the highest court only",
+   "C": "The union of primary rules and secondary rules",
+   "D": "A collection of moral rules"
+  },
+  "answer": "C",
+  "explanation": "In The Concept of Law (1961), Hart describes a legal system as the union of primary (duty-imposing) and secondary (power-conferring) rules."
+ },
+ {
+  "id": "TAX-CM211-005",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "In Hart's theory, primary rules are:",
+  "options": {
+   "A": "Duty-imposing rules, the 'do's and don'ts' addressed to everyone",
+   "B": "Rules for recognising valid law",
+   "C": "Rules of court procedure only",
+   "D": "Power-conferring rules given only to some institutions, such as the courts"
+  },
+  "answer": "A",
+  "explanation": "Primary rules impose duties on everyone, e.g. do not take another person's life. Secondary rules confer powers on some institutions."
+ },
+ {
+  "id": "TAX-CM211-006",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "A rule stating which body has power to make and change laws is, in Hart's terms, a:",
+  "options": {
+   "A": "Primary rule",
+   "B": "Secondary rule",
+   "C": "Moral rule",
+   "D": "Rule of etiquette"
+  },
+  "answer": "B",
+  "explanation": "Secondary rules are power-conferring: they say who makes, changes, recognises and enforces the primary rules."
+ },
+ {
+  "id": "TAX-CM211-007",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "Which of the following is NOT one of Hart's three famous secondary rules?",
+  "options": {
+   "A": "Rule of obedience",
+   "B": "Rule of recognition",
+   "C": "Rule of change",
+   "D": "Rule of adjudication"
+  },
+  "answer": "A",
+  "explanation": "Hart's three secondary rules are recognition, change and adjudication. There is no 'rule of obedience' among them."
+ },
+ {
+  "id": "TAX-CM211-008",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "In Nigeria, what works as the rule of recognition in Hart's sense?",
+  "options": {
+   "A": "The Interpretation Act, section 32",
+   "B": "Customary law of the local community, as proved in court",
+   "C": "The Criminal Code and Penal Code",
+   "D": "The Constitution, made supreme by section 1"
+  },
+  "answer": "D",
+  "explanation": "Section 1 makes the Constitution supreme and voids any inconsistent law, so it is the test for recognising valid law."
+ },
+ {
+  "id": "TAX-CM211-009",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "The rule that motorists must drive on the right side of the road shows that:",
+  "options": {
+   "A": "Some legal rules have nothing to do with morality",
+   "B": "Law covers inner thoughts",
+   "C": "All legal rules are moral rules",
+   "D": "Morality is always enforced through State sanctions and the courts"
+  },
+  "answer": "A",
+  "explanation": "Law and morality overlap but are not the same. Some legal rules (such as the side of the road to drive on) carry no moral content, and some immoral acts (such as a private lie) are not crimes."
+ },
+ {
+  "id": "TAX-CM211-010",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "The fair sharing of benefits and burdens in society, such as taxes and public offices, is:",
+  "options": {
+   "A": "Distributive justice",
+   "B": "Natural justice",
+   "C": "Procedural justice",
+   "D": "Corrective justice"
+  },
+  "answer": "A",
+  "explanation": "Distributive justice concerns fair sharing of benefits and burdens. Corrective justice puts right a wrong between two persons, e.g. damages for a tort."
+ },
+ {
+  "id": "TAX-CM211-011",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "Awarding damages to put right a breach of contract between two persons is an example of:",
+  "options": {
+   "A": "Substantive justice only",
+   "B": "Procedural justice",
+   "C": "Corrective (remedial) justice",
+   "D": "Distributive justice"
+  },
+  "answer": "C",
+  "explanation": "Corrective (remedial) justice puts right a wrong between two persons, e.g. damages for a breach of contract or a tort."
+ },
+ {
+  "id": "TAX-CM211-012",
+  "topic": "1. The Concept of a Legal System and the Definition of Law",
+  "question": "The rule of natural justice 'nemo judex in causa sua' means:",
+  "options": {
+   "A": "Let the earlier decision stand",
+   "B": "No one should be a judge in his own cause",
+   "C": "Hear the other side before deciding",
+   "D": "Equity follows the common law"
+  },
+  "answer": "B",
+  "explanation": "Nemo judex in causa sua forbids bias: no one should be a judge in his own cause. Audi alteram partem means hear the other side. Fair hearing is entrenched in s.36 of the 1999 Constitution."
+ },
+ {
+  "id": "TAX-CM211-013",
+  "topic": "2. Classification of Law",
+  "question": "A slaps B. This single act can be:",
+  "options": {
+   "A": "Neither a crime nor a civil wrong, only a breach of good manners",
+   "B": "Only a civil wrong (tort of battery)",
+   "C": "Both the tort of battery and the crime of assault",
+   "D": "Only a crime (the offence of assault)"
+  },
+  "answer": "C",
+  "explanation": "You cannot tell a crime from a civil wrong by looking only at the act. A slap is both the tort of battery and the crime of assault; the difference lies in the objective and procedure."
+ },
+ {
+  "id": "TAX-CM211-014",
+  "topic": "2. Classification of Law",
+  "question": "The standard of proof in a criminal case is:",
+  "options": {
+   "A": "Prima facie evidence",
+   "B": "Preponderance of witnesses",
+   "C": "Beyond reasonable doubt",
+   "D": "Balance of probabilities"
+  },
+  "answer": "C",
+  "explanation": "In criminal cases the prosecution must prove guilt beyond reasonable doubt, and the accused is presumed innocent. Civil cases are decided on the balance of probabilities."
+ },
+ {
+  "id": "TAX-CM211-015",
+  "topic": "2. Classification of Law",
+  "question": "The main aim of civil proceedings is:",
+  "options": {
+   "A": "Punishment of the offender",
+   "B": "Compensation for the victim",
+   "C": "Collection of fines for the State",
+   "D": "Deterrence of the public"
+  },
+  "answer": "B",
+  "explanation": "Civil proceedings aim at compensation (damages, declaration, injunction and similar remedies). Criminal proceedings aim at punishment."
+ },
+ {
+  "id": "TAX-CM211-016",
+  "topic": "2. Classification of Law",
+  "question": "An accused person is 'discharged and acquitted'. This means that he:",
+  "options": {
+   "A": "Must pay compensation",
+   "B": "Can be charged again later for the same offence",
+   "C": "Must plead for mercy",
+   "D": "Cannot be charged again for the same offence"
+  },
+  "answer": "D",
+  "explanation": "A mere discharge allows a fresh charge for the same offence; a discharge and acquittal does not."
+ },
+ {
+  "id": "TAX-CM211-017",
+  "topic": "2. Classification of Law",
+  "question": "The convicted person's plea for mercy before sentence is called:",
+  "options": {
+   "A": "Counterclaim",
+   "B": "Plea bargain",
+   "C": "Certiorari",
+   "D": "Allocutus"
+  },
+  "answer": "D",
+  "explanation": "Allocutus is the plea for mercy made by a convicted person before sentence. A counterclaim is a separate claim a defendant joins to his defence."
+ },
+ {
+  "id": "TAX-CM211-018",
+  "topic": "2. Classification of Law",
+  "question": "In Nigeria today, can the victim of a crime bring a civil action for damages as well as having the offender prosecuted?",
+  "options": {
+   "A": "Only with the consent of the Attorney-General",
+   "B": "Yes, in any order or at the same time",
+   "C": "Only after the criminal trial is concluded",
+   "D": "No, the old rule in Smith v Selwyn still requires the criminal action first"
+  },
+  "answer": "B",
+  "explanation": "Yes: the victim may sue and have the offender prosecuted in any order or at the same time. The old English rule in Smith v Selwyn (1914) no longer applies. In Ndibe v Ndibe (1998) the Court of Appeal relied on s.5 of the Criminal Code Act and s.8(2) of the Interpretation Act."
+ },
+ {
+  "id": "TAX-CM211-019",
+  "topic": "2. Classification of Law",
+  "question": "Under the Criminal Code (Southern Nigeria), an offence punishable by imprisonment for 2 years is a:",
+  "options": {
+   "A": "Capital offence",
+   "B": "Simple offence",
+   "C": "Misdemeanour",
+   "D": "Felony"
+  },
+  "answer": "C",
+  "explanation": "A felony carries death or 3 years or more; a misdemeanour carries 6 months or more but less than 3 years; any other offence is a simple offence. Two years falls in the misdemeanour band."
+ },
+ {
+  "id": "TAX-CM211-020",
+  "topic": "2. Classification of Law",
+  "question": "An offence punishable with death or imprisonment for 3 years or more is, under the Criminal Code, a:",
+  "options": {
+   "A": "Simple offence",
+   "B": "Felony",
+   "C": "Misdemeanour",
+   "D": "Civil wrong"
+  },
+  "answer": "B",
+  "explanation": "A felony is an offence punishable with death, or imprisonment for 3 years or more."
+ },
+ {
+  "id": "TAX-CM211-021",
+  "topic": "2. Classification of Law",
+  "question": "In a breach of trust, the person to whom the trustee owes duties is the:",
+  "options": {
+   "A": "Cestui que trust (beneficiary)",
+   "B": "Claimant's counsel",
+   "C": "Settlor",
+   "D": "Personal representative"
+  },
+  "answer": "A",
+  "explanation": "A breach of trust is a trustee failing in duties owed to a beneficiary (cestui que trust), with whom he usually made no contract."
+ },
+ {
+  "id": "TAX-CM211-022",
+  "topic": "2. Classification of Law",
+  "question": "The duty to refund money paid for a consideration that failed, to prevent unjust enrichment, is an example of:",
+  "options": {
+   "A": "A crime of obtaining money by false pretences",
+   "B": "Breach of trust by a trustee",
+   "C": "A restitutionary obligation (quasi-contract)",
+   "D": "A tort (civil wrong) of conversion"
+  },
+  "answer": "C",
+  "explanation": "Restitutionary (quasi-contractual) obligations exist to prevent unjust enrichment, e.g. refunding money paid for a failed consideration."
+ },
+ {
+  "id": "TAX-CM211-023",
+  "topic": "2. Classification of Law",
+  "question": "Tax law is classified as public law because:",
+  "options": {
+   "A": "It applies only to companies and firms, never to individuals",
+   "B": "It is part of customary law in each state",
+   "C": "It is made by judges through case law",
+   "D": "The State imposes and collects it, not under any contract"
+  },
+  "answer": "D",
+  "explanation": "Revenue (tax) law is public law: the State imposes and recovers non-contractual charges on incomes, profits or property."
+ },
+ {
+  "id": "TAX-CM211-024",
+  "topic": "2. Classification of Law",
+  "question": "Which of these is an example of PROCEDURAL (adjectival) law?",
+  "options": {
+   "A": "The law of contract",
+   "B": "The law of evidence",
+   "C": "Criminal law defining offences",
+   "D": "The law of tort"
+  },
+  "answer": "B",
+  "explanation": "Procedural law sets out how to obtain a remedy: civil procedure, criminal procedure and the law of evidence. Contract, tort and criminal law set out rights and duties (substantive law)."
+ },
+ {
+  "id": "TAX-CM211-025",
+  "topic": "2. Classification of Law",
+  "question": "Under section 12 of the 1999 Constitution, a treaty becomes part of Nigerian municipal law when:",
+  "options": {
+   "A": "The Supreme Court cites and applies it in a judgment",
+   "B": "It is domesticated by the National Assembly",
+   "C": "Nigeria ratifies it by executive act",
+   "D": "Nigeria's President signs it"
+  },
+  "answer": "B",
+  "explanation": "A treaty becomes part of municipal law only when it is domesticated (enacted) by the National Assembly."
+ },
+ {
+  "id": "TAX-CM211-026",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "Lagos was ceded to the British in:",
+  "options": {
+   "A": "1900",
+   "B": "1874",
+   "C": "1851",
+   "D": "1861"
+  },
+  "answer": "D",
+  "explanation": "Lagos was ceded in 1861. English law was first introduced there by Ordinance No. 3 of 1863."
+ },
+ {
+  "id": "TAX-CM211-027",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "The Supreme Court Ordinance 1876 received English law as it stood on:",
+  "options": {
+   "A": "1 January 1900",
+   "B": "1 October 1954",
+   "C": "1 January 1863",
+   "D": "24 July 1874"
+  },
+  "answer": "D",
+  "explanation": "The 1876 Ordinance received English law as at 24 July 1874. The 1900 Proclamations later moved the date to 1 January 1900."
+ },
+ {
+  "id": "TAX-CM211-028",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "Which date remains the key reception date for statutes of general application in Nigeria?",
+  "options": {
+   "A": "24 July 1874",
+   "B": "1 January 1900",
+   "C": "1 January 1914",
+   "D": "1 October 1960"
+  },
+  "answer": "B",
+  "explanation": "The 1900 Proclamations moved the reception date to 1 January 1900. It was kept after the 1914 amalgamation."
+ },
+ {
+  "id": "TAX-CM211-029",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "Appeals from Nigeria to the Privy Council ended, and the Supreme Court of Nigeria became the final court, in:",
+  "options": {
+   "A": "1963",
+   "B": "1979",
+   "C": "1960",
+   "D": "1976"
+  },
+  "answer": "A",
+  "explanation": "When Nigeria became a Republic on 1 October 1963, appeals to the Privy Council ended."
+ },
+ {
+  "id": "TAX-CM211-030",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "The Court of Appeal (first called the Federal Court of Appeal) was created in:",
+  "options": {
+   "A": "1976",
+   "B": "1963",
+   "C": "1979",
+   "D": "1999"
+  },
+  "answer": "A",
+  "explanation": "The Court of Appeal was created in 1976."
+ },
+ {
+  "id": "TAX-CM211-031",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "The Criminal Code of Southern Nigeria was modelled closely on the code of:",
+  "options": {
+   "A": "British India",
+   "B": "Anglo-Egyptian Sudan",
+   "C": "England and Wales",
+   "D": "Queensland (Australia)"
+  },
+  "answer": "D",
+  "explanation": "The Criminal Code of Southern Nigeria is modelled closely on that of Queensland. The Penal Code of Northern Nigeria copies a code first made for India and then Sudan."
+ },
+ {
+  "id": "TAX-CM211-032",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "In Alli v Okulaja (1970), Beckley J refused to follow a decision of Lord Denning in the English Court of Appeal because:",
+  "options": {
+   "A": "Lord Denning's decision had been overruled on appeal",
+   "B": "Nigeria was now an independent sovereign state",
+   "C": "The English case was decided before 1900",
+   "D": "It concerned a point of customary law"
+  },
+  "answer": "B",
+  "explanation": "Beckley J said Nigeria was now an independent sovereign state, so it was not bound by English decisions. Alli v Okulaja marked the turning point from 'slavishness' to English decisions: they are persuasive, not binding."
+ },
+ {
+  "id": "TAX-CM211-033",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "Which of these is NOT a trait of common law countries such as Nigeria?",
+  "options": {
+   "A": "Case law is a primary source of law",
+   "B": "Heavy reliance on comprehensive codes",
+   "C": "Trials are adversarial",
+   "D": "Legal reasoning is both deductive and inductive"
+  },
+  "answer": "B",
+  "explanation": "Common law countries make little or no use of codes. Heavy codification is typical of civil law systems."
+ },
+ {
+  "id": "TAX-CM211-034",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "Nigeria's legal profession is described as 'fused' because:",
+  "options": {
+   "A": "Lawyers are enrolled as Barristers and Solicitors",
+   "B": "There are separate bars in each state",
+   "C": "Judges and practising lawyers are the same set of people",
+   "D": "Lawyers must also be legislators"
+  },
+  "answer": "A",
+  "explanation": "Nigerian lawyers are enrolled as both Barristers and Solicitors, unlike England's separate professions. There is also one Nigerian Bar, not separate state bars."
+ },
+ {
+  "id": "TAX-CM211-035",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "In the accusatorial (adversary) system used in Nigeria, the judge:",
+  "options": {
+   "A": "Acts as a neutral umpire deciding on the evidence",
+   "B": "Must presume the accused guilty until proved innocent",
+   "C": "Actively investigates the case and calls witnesses",
+   "D": "Prosecutes the accused on behalf of the State"
+  },
+  "answer": "A",
+  "explanation": "In an accusatorial system the judge is a neutral umpire. In an inquisitorial system (civil law countries) the judge actively investigates."
+ },
+ {
+  "id": "TAX-CM211-036",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "Legal pluralism means:",
+  "options": {
+   "A": "Having many lawyers of different fields practising together in one law firm",
+   "B": "Several legal systems operating in one place on the same subject",
+   "C": "A legal system with many judges in each court",
+   "D": "A federation with many states and local councils"
+  },
+  "answer": "B",
+  "explanation": "Legal pluralism exists where more than one system of law operates in the same territory on the same subject, e.g. customary and Islamic law governing personal status beside the general law."
+ },
+ {
+  "id": "TAX-CM211-037",
+  "topic": "3. Historical Development and Nature of the Nigerian Legal System",
+  "question": "During military rule, laws made by the Federal Military Government and by State Military Governments were called, respectively:",
+  "options": {
+   "A": "Ordinances and Bye-laws",
+   "B": "Decrees and Edicts",
+   "C": "Edicts and Decrees",
+   "D": "Acts and Laws"
+  },
+  "answer": "B",
+  "explanation": "The military governed by Decrees (federal) and Edicts (state), often placing them above the Constitution."
+ },
+ {
+  "id": "TAX-CM211-038",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "Which of the following is NOT one of the sources of Nigerian law?",
+  "options": {
+   "A": "Customary law of communities",
+   "B": "Received English law and equity",
+   "C": "Resolutions of a party executive",
+   "D": "Islamic law (Sharia)"
+  },
+  "answer": "C",
+  "explanation": "The sources are Nigerian legislation, received English law, case law, customary law, Islamic law, international law (once domesticated) and opinions of jurists (persuasive). Resolutions of a political party's executive are not a source of law."
+ },
+ {
+  "id": "TAX-CM211-039",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "A law made by a State House of Assembly is called:",
+  "options": {
+   "A": "An Ordinance",
+   "B": "An Act",
+   "C": "A Law",
+   "D": "An Edict"
+  },
+  "answer": "C",
+  "explanation": "An Act is made by the National Assembly; a Law by a State House of Assembly; a Decree by the Federal Military Government; an Edict by a State Military Government."
+ },
+ {
+  "id": "TAX-CM211-040",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "An 'Ordinance' in Nigerian legislative history was a law made by:",
+  "options": {
+   "A": "The colonial-era legislature, before independence",
+   "B": "The National Assembly after the 1999 Constitution",
+   "C": "The Federal Military Government after 1966",
+   "D": "A local government council as a bye-law"
+  },
+  "answer": "A",
+  "explanation": "Ordinances were the laws of the colonial era: made by the central legislature before 1 October 1954, and by the federal legislature from 1954 until independence (e.g. the Central Bank of Nigeria Ordinance 1958). Military governments made Decrees, and the National Assembly makes Acts."
+ },
+ {
+  "id": "TAX-CM211-041",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "Under section 315(1) of the 1999 Constitution, an old military Decree on a federal matter that was in force before the Constitution:",
+  "options": {
+   "A": "Continues in force but takes effect as a state Law",
+   "B": "Must be re-enacted by the National Assembly within 30 days to survive",
+   "C": "Continues in force, modified as needed, and takes effect as an Act",
+   "D": "Is automatically void from 29 May 1999"
+  },
+  "answer": "C",
+  "explanation": "Existing laws continue in force with such modifications as are needed to bring them into line with the Constitution, as if made by the authority now competent. A federal Decree takes effect as an Act; a state Edict as a Law."
+ },
+ {
+  "id": "TAX-CM211-042",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "A regulation made by a minister that goes beyond the powers given by its enabling law is:",
+  "options": {
+   "A": "Superior to the enabling law",
+   "B": "Ultra vires and void",
+   "C": "Valid until the National Assembly objects",
+   "D": "Valid if published in the Gazette"
+  },
+  "answer": "B",
+  "explanation": "Subsidiary legislation is inferior to primary legislation and must stay within the powers of the enabling (parent) law. If it exceeds them it is ultra vires and void."
+ },
+ {
+  "id": "TAX-CM211-043",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "Bye-laws are a form of subsidiary legislation made by:",
+  "options": {
+   "A": "The National Judicial Council",
+   "B": "Local government councils",
+   "C": "The President",
+   "D": "The Supreme Court"
+  },
+  "answer": "B",
+  "explanation": "Examples of subsidiary legislation: regulations and orders by ministers, rules of court by heads of courts, and bye-laws by local government councils."
+ },
+ {
+  "id": "TAX-CM211-044",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "At which stage of a bill's passage is there a debate on its general principles?",
+  "options": {
+   "A": "First reading",
+   "B": "Assent",
+   "C": "Committee stage",
+   "D": "Second reading"
+  },
+  "answer": "D",
+  "explanation": "At first reading only the title is read; second reading debates the general principles; committee stage examines the bill clause by clause."
+ },
+ {
+  "id": "TAX-CM211-045",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "The clause-by-clause examination of a bill, possibly with public hearings, takes place at the:",
+  "options": {
+   "A": "Second reading",
+   "B": "First reading",
+   "C": "Committee stage",
+   "D": "Conference committee"
+  },
+  "answer": "C",
+  "explanation": "The committee stage is the clause-by-clause examination. A conference committee settles differences between the two Houses."
+ },
+ {
+  "id": "TAX-CM211-046",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "Under section 58(4), when a bill is presented to the President for assent, he must assent or withhold assent within:",
+  "options": {
+   "A": "14 days",
+   "B": "90 days",
+   "C": "30 days",
+   "D": "7 days"
+  },
+  "answer": "C",
+  "explanation": "The President must assent or withhold assent within 30 days (s.58(4))."
+ },
+ {
+  "id": "TAX-CM211-047",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "Under section 58(5), if the President withholds assent, the bill becomes law without assent if it is passed again by:",
+  "options": {
+   "A": "Three-quarters of the State Houses of Assembly",
+   "B": "A referendum",
+   "C": "A two-thirds majority of each House",
+   "D": "A simple majority of each House"
+  },
+  "answer": "C",
+  "explanation": "A two-thirds majority of each House overrides the President's veto. At state level the Governor assents under s.100, with the same 30-day rule and two-thirds override."
+ },
+ {
+  "id": "TAX-CM211-048",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "Under section 1(3) of the 1999 Constitution, a law inconsistent with the Constitution is:",
+  "options": {
+   "A": "Superior if made later than the Constitution",
+   "B": "Valid until repealed by the legislature",
+   "C": "Valid in the states, but not federally",
+   "D": "Void to the extent of the inconsistency"
+  },
+  "answer": "D",
+  "explanation": "Section 1(3) voids any law to the extent of its inconsistency with the Constitution. In INEC v Musa (2003) the Supreme Court struck down INEC guidelines on party registration on this basis."
+ },
+ {
+  "id": "TAX-CM211-049",
+  "topic": "4. Sources of Nigerian Law (1): Nigerian Legislation and the Legislative Process",
+  "question": "Books, articles and other writings that explain the law are classified as:",
+  "options": {
+   "A": "Secondary sources",
+   "B": "Binding sources",
+   "C": "Primary sources",
+   "D": "Subsidiary legislation"
+  },
+  "answer": "A",
+  "explanation": "Primary sources are statutes, subsidiary legislation and judicial decisions. Writings that explain the law are secondary sources."
+ },
+ {
+  "id": "TAX-CM211-050",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "Section 32(1) of the Interpretation Act received into Nigeria:",
+  "options": {
+   "A": "Common law, equity and statutes of general application on 1 January 1900",
+   "B": "Only English criminal law and procedure as at 1900",
+   "C": "Only the common law of England, without equity",
+   "D": "All English statutes in force in England today, including recent Acts of Parliament"
+  },
+  "answer": "A",
+  "explanation": "Section 32(1) received three parts of English law: the common law, the doctrines of equity, and statutes of general application in force in England on 1 January 1900."
+ },
+ {
+  "id": "TAX-CM211-051",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "The common law of England is best described as:",
+  "options": {
+   "A": "Law made by Parliament in statutes",
+   "B": "Rules made by the Lord Chancellor in Chancery according to conscience",
+   "C": "The law of the Church and its courts",
+   "D": "Judge-made law built by royal judges after the Norman Conquest"
+  },
+  "answer": "D",
+  "explanation": "The common law was developed by royal judges after 1066, who built uniform rules common to the whole kingdom. It is found in decided cases."
+ },
+ {
+  "id": "TAX-CM211-052",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "A major weakness of the early common law, which led to the rise of equity, was that:",
+  "options": {
+   "A": "It was too flexible and gave judges wide discretion",
+   "B": "A claim that did not fit an existing writ had no remedy",
+   "C": "It was written in a fixed code that the judges could not change",
+   "D": "It offered too many remedies besides damages"
+  },
+  "answer": "B",
+  "explanation": "The common law was rigid and technical: no writ meant no remedy, and the main remedy was damages. Litigants therefore petitioned the King, and the Lord Chancellor decided according to conscience."
+ },
+ {
+  "id": "TAX-CM211-053",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "Which of these is a maxim of equity?",
+  "options": {
+   "A": "He who comes to equity must come with clean hands",
+   "B": "Let the buyer beware (caveat emptor)",
+   "C": "Ignorance of the law is no excuse for anyone at all",
+   "D": "The King can do no wrong in law"
+  },
+  "answer": "A",
+  "explanation": "Maxims of equity include: he who comes to equity must come with clean hands; he who seeks equity must do equity; delay defeats equity; equality is equity; equity looks to the intent, not the form."
+ },
+ {
+  "id": "TAX-CM211-054",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "In the Earl of Oxford's Case (1615), it was settled that where common law and equity conflict:",
+  "options": {
+   "A": "The common law prevails",
+   "B": "Equity prevails",
+   "C": "Both rules are void",
+   "D": "Parliament must decide"
+  },
+  "answer": "B",
+  "explanation": "The Earl of Oxford's Case settled that equity prevails. The Judicature Acts 1873–1875 merged their administration and kept that rule."
+ },
+ {
+  "id": "TAX-CM211-055",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "Which of these is NOT an equitable remedy?",
+  "options": {
+   "A": "Common law damages",
+   "B": "Injunction",
+   "C": "Specific performance",
+   "D": "Rescission"
+  },
+  "answer": "A",
+  "explanation": "Equitable remedies include injunctions, specific performance, rectification and rescission. Damages were the main common law remedy."
+ },
+ {
+  "id": "TAX-CM211-056",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "An English statute of general application was in force in England on 1 January 1900 but was repealed in England in 1920. Its position in Nigeria is that:",
+  "options": {
+   "A": "It was automatically repealed in Nigeria in 1920 as well, with England",
+   "B": "It remains in force until a Nigerian legislature repeals it",
+   "C": "It never applied in Nigeria, being repealed",
+   "D": "It applies only in Lagos, the former colony"
+  },
+  "answer": "B",
+  "explanation": "A repeal in England after 1 January 1900 does not repeal the statute in Nigeria; only a Nigerian legislature can do that. A statute repealed in England before that date was never received."
+ },
+ {
+  "id": "TAX-CM211-057",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "In A-G v John Holt (1910), the court suggested a 'rough but not infallible' test for whether a statute is:",
+  "options": {
+   "A": "Customary law",
+   "B": "Repugnant to natural justice",
+   "C": "Of general application",
+   "D": "A money bill"
+  },
+  "answer": "C",
+  "explanation": "The test for general application is whether the statute applied to all classes of persons in England, not just a section. A-G v John Holt suggested a rough but not infallible test along these lines."
+ },
+ {
+  "id": "TAX-CM211-058",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "In Young v Abina (1940), the West African Court of Appeal held that, to be a statute of general application, a statute:",
+  "options": {
+   "A": "Must have been re-enacted in Nigeria",
+   "B": "Must have applied throughout the United Kingdom",
+   "C": "Must have been passed after 1900",
+   "D": "Need only have been in force in England"
+  },
+  "answer": "D",
+  "explanation": "The court rejected the idea that the statute must have applied throughout the UK; a statute in force in England was enough."
+ },
+ {
+  "id": "TAX-CM211-059",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "In Halliday v Alapatira (1881), the English Bankruptcy Act could not apply because:",
+  "options": {
+   "A": "It conflicted with Islamic law in Lagos",
+   "B": "It was not a statute of general application",
+   "C": "Local institutions to enforce it did not exist",
+   "D": "It had been repealed in England by then"
+  },
+  "answer": "C",
+  "explanation": "One condition for applying received English law is that local circumstances must permit it."
+ },
+ {
+  "id": "TAX-CM211-060",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "In Nigerian Tobacco Co Ltd v Agunanne (1995), the majority of the Supreme Court held that the doctrine of common employment:",
+  "options": {
+   "A": "Applies only in Western Nigeria",
+   "B": "Is no longer part of the common law applied in Nigeria",
+   "C": "Is still part of the received common law applied in Nigeria",
+   "D": "Was received by the Wills Act 1837"
+  },
+  "answer": "B",
+  "explanation": "The majority held the doctrine (abolished in England by the Law Reform (Personal Injuries) Act 1948) no longer part of the received common law. Ogundare JSC dissented."
+ },
+ {
+  "id": "TAX-CM211-061",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "The courts' position on English decisions in Nigeria is that they are:",
+  "options": {
+   "A": "Binding if decided before 1900",
+   "B": "Of no relevance at all",
+   "C": "Persuasive only, not binding",
+   "D": "Binding on all courts below the Supreme Court"
+  },
+  "answer": "C",
+  "explanation": "English decisions are persuasive, not binding: Alli v Okulaja; Elliochin v Mbadiwe; UBA v Akinsanya; Lijadu v Lijadu. Where Nigerian courts have adopted an English principle, it binds through the Nigerian decisions."
+ },
+ {
+  "id": "TAX-CM211-062",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "The Law of England (Application) Law 1959 of Western Nigeria:",
+  "options": {
+   "A": "Abolished equity and kept only the common law",
+   "B": "Made all English decisions binding on the courts of Western Nigeria",
+   "C": "Received all English statutes in force up to 1959",
+   "D": "Received common law and equity only, re-enacting useful statutes"
+  },
+  "answer": "D",
+  "explanation": "Western Nigeria received the common law and equity only, and re-enacted useful SOGA as local laws updated with post-1900 English changes."
+ },
+ {
+  "id": "TAX-CM211-063",
+  "topic": "5. Sources of Nigerian Law (2): Received English Law",
+  "question": "Which of these is given as an example of a statute of general application received in Nigeria?",
+  "options": {
+   "A": "The Child's Rights Act 2003",
+   "B": "The Infants Relief Act 1874",
+   "C": "The Law of Property Act 1925",
+   "D": "The Law Reform (Personal Injuries) Act 1948"
+  },
+  "answer": "B",
+  "explanation": "The Infants Relief Act 1874 was in force in England on 1 January 1900 and is an example of a SOGA. Post-1900 English statutes were not received."
+ },
+ {
+  "id": "TAX-CM211-064",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "The doctrine of stare decisis means:",
+  "options": {
+   "A": "Let the buyer beware when making a purchase",
+   "B": "The law does not compel anyone to do what is impossible to perform",
+   "C": "Stand by what has been decided; do not disturb what is settled",
+   "D": "Hear the other side before deciding a case"
+  },
+  "answer": "C",
+  "explanation": "Stare decisis is short for stare decisis et non quieta movere: stand by what has been decided and do not disturb what is settled."
+ },
+ {
+  "id": "TAX-CM211-065",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "The ratio decidendi of a case is:",
+  "options": {
+   "A": "A remark made by the way by the judge",
+   "B": "The costs awarded to the winning party",
+   "C": "The judge's summary of the material facts of the case",
+   "D": "The principle of law on which the case was decided"
+  },
+  "answer": "D",
+  "explanation": "The ratio is the binding part of a judgment. Goodhart said it is found from the material facts and the decision on those facts."
+ },
+ {
+  "id": "TAX-CM211-066",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "An obiter dictum is:",
+  "options": {
+   "A": "A decision given in ignorance of a binding statute",
+   "B": "A statement of principle binding on all lower courts",
+   "C": "A remark made by the way, not binding though it may persuade",
+   "D": "The final order made by the court at the very end of the whole case"
+  },
+  "answer": "C",
+  "explanation": "Obiter dicta are chance remarks, statements wider than needed or rulings on hypothetical facts. They are not binding but can be persuasive."
+ },
+ {
+  "id": "TAX-CM211-067",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "Which of these is only a PERSUASIVE precedent for a Nigerian High Court?",
+  "options": {
+   "A": "A decision of the Supreme Court",
+   "B": "The ratio of a Supreme Court decision on the same point",
+   "C": "A decision of an English court",
+   "D": "A decision of the Court of Appeal"
+  },
+  "answer": "C",
+  "explanation": "English and Commonwealth decisions, co-ordinate courts' decisions, lower courts' decisions and obiter dicta are persuasive. Supreme Court and Court of Appeal decisions bind a High Court."
+ },
+ {
+  "id": "TAX-CM211-068",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "A decision given in ignorance of a binding statute or precedent is said to be given:",
+  "options": {
+   "A": "Ex parte",
+   "B": "Ultra vires",
+   "C": "Obiter",
+   "D": "Per incuriam"
+  },
+  "answer": "D",
+  "explanation": "Per incuriam means through lack of care. A court may declare its own or a lower court's decision per incuriam, but not that of a higher court."
+ },
+ {
+  "id": "TAX-CM211-069",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "A court avoids following an earlier decision by showing that the material facts of the case before it are different. This is called:",
+  "options": {
+   "A": "Stare decisis",
+   "B": "Overruling",
+   "C": "Reversing",
+   "D": "Distinguishing"
+  },
+  "answer": "D",
+  "explanation": "Distinguishing may be genuine (the old case's material facts are absent, or new facts arise) or restrictive (narrowing the old ratio)."
+ },
+ {
+  "id": "TAX-CM211-070",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "In which case did the Supreme Court overrule a Privy Council decision on a Nigerian appeal, showing that it is not bound by the earlier decisions of Nigeria's highest court?",
+  "options": {
+   "A": "Alli v Okulaja (1970)",
+   "B": "Dalhatu v Turaki (2003)",
+   "C": "Johnson v Lawanson (1971)",
+   "D": "Bakare v NRC (2007)"
+  },
+  "answer": "C",
+  "explanation": "In Johnson v Lawanson (1971) the Supreme Court overruled a Privy Council decision on a Nigerian appeal (a decision of Nigeria's highest court before 1963), and the decisions based on it, as given per incuriam. The Supreme Court is not bound by its own earlier decisions."
+ },
+ {
+  "id": "TAX-CM211-071",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "Which of the following is NOT a ground on which the Supreme Court will depart from its own previous decision?",
+  "options": {
+   "A": "The decision was given per incuriam",
+   "B": "A party simply asks it to reconsider",
+   "C": "The decision was clearly erroneous in law",
+   "D": "The decision is causing a miscarriage of justice"
+  },
+  "answer": "B",
+  "explanation": "In Bakare v NRC (2007) the Court said the request 'is not granted simply by mere asking'. It departs where the decision was per incuriam, clearly erroneous, contrary to public policy or causing injustice."
+ },
+ {
+  "id": "TAX-CM211-072",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "Which of the following is NOT one of the exceptions in Young v Bristol Aeroplane Co Ltd (1944) that allow the Court of Appeal to depart from its own civil decisions?",
+  "options": {
+   "A": "The earlier decision was given per incuriam",
+   "B": "The earlier decision cannot stand with a later Supreme Court decision",
+   "C": "It must choose between two conflicting decisions of its own",
+   "D": "The earlier decision was given more than ten years ago"
+  },
+  "answer": "D",
+  "explanation": "The three exceptions are: per incuriam; two conflicting decisions of its own; and an earlier decision that cannot stand with a later Supreme Court decision. Age of a decision is not an exception."
+ },
+ {
+  "id": "TAX-CM211-073",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "In criminal cases, where a person's liberty is at stake, the Court of Appeal:",
+  "options": {
+   "A": "Is strictly bound by its own decisions",
+   "B": "Is not strictly bound by its own decisions",
+   "C": "Cannot hear appeals",
+   "D": "Must follow English decisions"
+  },
+  "answer": "B",
+  "explanation": "In criminal cases the Court of Appeal is not strictly bound by its own decisions (R v Taylor)."
+ },
+ {
+  "id": "TAX-CM211-074",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "Are Nigerian High Courts bound by their own previous decisions?",
+  "options": {
+   "A": "Yes, but only in criminal cases, and never in civil ones",
+   "B": "Yes, but only if decided by the same judge",
+   "C": "Yes, always, in both civil and criminal cases",
+   "D": "No; those decisions are only persuasive, not binding"
+  },
+  "answer": "D",
+  "explanation": "High Courts are bound by the Supreme Court and Court of Appeal, but not by their own decisions or those of other High Courts."
+ },
+ {
+  "id": "TAX-CM211-075",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "In Dalhatu v Turaki (2003), the Supreme Court described a trial judge's refusal to follow its decision in Onuoha v Okafor as:",
+  "options": {
+   "A": "Gross insubordination",
+   "B": "An obiter dictum",
+   "C": "Per incuriam",
+   "D": "A valid act of distinguishing"
+  },
+  "answer": "A",
+  "explanation": "The Supreme Court condemned it as gross insubordination: 'Its decisions bind every court, authority or person in Nigeria.'"
+ },
+ {
+  "id": "TAX-CM211-076",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "Which of these is a DISADVANTAGE of judicial precedent?",
+  "options": {
+   "A": "It protects vested rights that people built on past decisions",
+   "B": "It can keep a wrong rule alive until it is overruled",
+   "C": "It saves time and cost in similar later cases",
+   "D": "It gives certainty and predictability in the law"
+  },
+  "answer": "B",
+  "explanation": "Precedent can keep a wrong rule alive ('today's judges become slaves of past judges'). The other options are advantages."
+ },
+ {
+  "id": "TAX-CM211-077",
+  "topic": "6. Sources of Nigerian Law (3): Case Law, Judicial Precedent and the Hierarchy of Courts",
+  "question": "When a lower court faces two conflicting Supreme Court decisions, which approach do writers favour?",
+  "options": {
+   "A": "Always follow the earlier of the two Supreme Court decisions",
+   "B": "Leave the conflict for the Supreme Court to resolve",
+   "C": "Pick whichever decision it thinks is correct",
+   "D": "Follow the English Court of Appeal's position"
+  },
+  "answer": "B",
+  "explanation": "Writers favour leaving it to the Supreme Court (Adesokan v Adetunji), since picking and choosing undermines stare decisis and following the later case can perpetuate a per incuriam decision."
+ },
+ {
+  "id": "TAX-CM211-078",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "In Owonyin v Omotosho (1961), customary law was described as:",
+  "options": {
+   "A": "A command of the sovereign",
+   "B": "The law of the Federation",
+   "C": "A body of written rules",
+   "D": "A mirror of accepted usage"
+  },
+  "answer": "D",
+  "explanation": "Owonyin v Omotosho described customary law as 'a mirror of accepted usage'."
+ },
+ {
+  "id": "TAX-CM211-079",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "Which case defined customary law as any system of law, not being the common law and not enacted by a competent legislature in Nigeria, which is enforceable and binding between the parties subject to its sway?",
+  "options": {
+   "A": "Meribe v Egwu (1976)",
+   "B": "Angu v Attah (1916)",
+   "C": "Aoko v Fagbemi (1961)",
+   "D": "Zaidan v Mohssen (1973)"
+  },
+  "answer": "D",
+  "explanation": "This is the Supreme Court's definition in Zaidan v Mohssen (1973)."
+ },
+ {
+  "id": "TAX-CM211-080",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "Why can customary law not create criminal offences in Nigeria?",
+  "options": {
+   "A": "Because customary law is always repugnant to natural justice and equity",
+   "B": "Because only the Supreme Court can create offences",
+   "C": "Because customary courts no longer exist anywhere",
+   "D": "s.36(12) requires offences and penalties to be in a written law"
+  },
+  "answer": "D",
+  "explanation": "Under s.36(12), no one can be convicted unless the offence is defined and its penalty prescribed in a written law. In Aoko v Fagbemi (1961) a conviction for adultery (not an offence under any written law) was quashed."
+ },
+ {
+  "id": "TAX-CM211-081",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "The case in which the Supreme Court noted that customary law must adapt to new situations as society advances is:",
+  "options": {
+   "A": "Ukeje v Ukeje (2014)",
+   "B": "Zaidan v Mohssen (1973)",
+   "C": "Agbai v Okogbue (1991)",
+   "D": "Edet v Essien (1932)"
+  },
+  "answer": "C",
+  "explanation": "Agbai v Okogbue (1991) illustrates that customary law is flexible and dynamic."
+ },
+ {
+  "id": "TAX-CM211-082",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "Customary law is generally treated in court as:",
+  "options": {
+   "A": "A question of fact that the party relying on it must prove",
+   "B": "Superior to statutes made by the legislature",
+   "C": "Binding only if written down in a book",
+   "D": "A question of law that needs no proof by any party before the court"
+  },
+  "answer": "A",
+  "explanation": "Unlike statutes, customary law is generally a question of fact that must be proved, unless it can be judicially noticed."
+ },
+ {
+  "id": "TAX-CM211-083",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "Under section 17 of the Evidence Act 2011, a custom may be judicially noticed if it has been:",
+  "options": {
+   "A": "Proved so often that it is notorious",
+   "B": "Written down in a published book",
+   "C": "Accepted by the local chief and his council of elders",
+   "D": "Adjudicated upon once by a superior court of record"
+  },
+  "answer": "D",
+  "explanation": "Section 17 allows judicial notice of a custom adjudicated upon once by a superior court of record. The older rule (e.g. Angu v Attah) required repeated proof until it became notorious."
+ },
+ {
+  "id": "TAX-CM211-084",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "Under the Evidence Act 2011, books or manuscripts recognised by the indigenous people as legal authorities are admissible to prove a custom under section:",
+  "options": {
+   "A": "18(3)",
+   "B": "17",
+   "C": "70",
+   "D": "16"
+  },
+  "answer": "C",
+  "explanation": "Section 70 covers the opinions of chiefs, traditional rulers and persons with special knowledge, and recognised books or manuscripts. Section 17 is judicial notice; s.18(3) is the public policy and repugnancy bar."
+ },
+ {
+  "id": "TAX-CM211-085",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "A custom must not be repugnant to:",
+  "options": {
+   "A": "Natural justice, equity and good conscience",
+   "B": "The wishes of the local chief or ruler",
+   "C": "English customary law and practice",
+   "D": "Public opinion in the local community"
+  },
+  "answer": "A",
+  "explanation": "The repugnancy test asks whether the custom offends natural justice, equity and good conscience."
+ },
+ {
+  "id": "TAX-CM211-086",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "In Meribe v Egwu (1976), the Supreme Court held which custom repugnant?",
+  "options": {
+   "A": "Denial of daughters' inheritance",
+   "B": "The oli-ekpe custom",
+   "C": "Woman-to-woman marriage",
+   "D": "A dowry custom over another man's children"
+  },
+  "answer": "C",
+  "explanation": "Meribe v Egwu held woman-to-woman marriage repugnant. Mojekwu v Mojekwu dealt with oli-ekpe; Ukeje v Ukeje with daughters' inheritance; Edet v Essien with the dowry custom."
+ },
+ {
+  "id": "TAX-CM211-087",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "In Ukeje v Ukeje (2014), the Supreme Court held an Igbo custom denying daughters a share in their father's estate void because it breached:",
+  "options": {
+   "A": "Section 17 of the Evidence Act 2011 (judicial notice)",
+   "B": "Section 36(12) of the Constitution (offences in written law)",
+   "C": "Section 42 of the Constitution (freedom from discrimination)",
+   "D": "The Wills Act 1837, a statute of general application"
+  },
+  "answer": "C",
+  "explanation": "The custom was incompatible with the Constitution: it breached s.42(1) and (2), including discrimination by circumstances of birth."
+ },
+ {
+  "id": "TAX-CM211-088",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "In Adesubokan v Yinusa (1971), the 'written law in force' for the incompatibility test was held to include:",
+  "options": {
+   "A": "Only Acts and Laws made by Nigerian legislatures, nothing else",
+   "B": "Only the Constitution and its schedules",
+   "C": "Statutes of general application, e.g. the Wills Act 1837",
+   "D": "Islamic law as written in Maliki texts"
+  },
+  "answer": "C",
+  "explanation": "The court held that 'law in force' includes statutes of general application, here the Wills Act 1837."
+ },
+ {
+  "id": "TAX-CM211-089",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "Which provision states that a custom shall not be enforced as law if it is contrary to public policy or not in accordance with natural justice, equity and good conscience?",
+  "options": {
+   "A": "Interpretation Act, s.32(1)",
+   "B": "Constitution, s.36(12)",
+   "C": "Evidence Act 2011, s.17",
+   "D": "Evidence Act 2011, s.18(3)"
+  },
+  "answer": "D",
+  "explanation": "Section 18(3) of the Evidence Act 2011 contains this bar. Public policy is wider and more subjective than the other tests, so courts use it sparingly."
+ },
+ {
+  "id": "TAX-CM211-090",
+  "topic": "7. Sources of Nigerian Law (4): Customary Law",
+  "question": "In Edet v Essien (1932), the custom that a man who had paid dowry on a woman was entitled to her children by another man (because the dowry was not refunded) was held:",
+  "options": {
+   "A": "Contrary to Islamic law",
+   "B": "Incompatible with the Constitution",
+   "C": "Valid",
+   "D": "Repugnant"
+  },
+  "answer": "D",
+  "explanation": "The court held the custom repugnant to natural justice, equity and good conscience."
+ },
+ {
+  "id": "TAX-CM211-091",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "The two PRIMARY sources of Islamic law are:",
+  "options": {
+   "A": "The Qur'an and the Sunnah",
+   "B": "Ijma and Qiyas",
+   "C": "Istihsan and maslaha",
+   "D": "'Urf and Ijma"
+  },
+  "answer": "A",
+  "explanation": "The Qur'an (the first and highest source) and the Sunnah (the Prophet's sayings, practices and approvals, recorded in the Hadith) are primary. Ijma and Qiyas are secondary."
+ },
+ {
+  "id": "TAX-CM211-092",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "Ijma, as a source of Islamic law, means:",
+  "options": {
+   "A": "Analogical reasoning from the Qur'an",
+   "B": "The consensus of Muslim jurists on a point of law",
+   "C": "Juristic preference on grounds of fairness",
+   "D": "Public interest and welfare of Muslims"
+  },
+  "answer": "B",
+  "explanation": "Ijma is the consensus of Muslim jurists. Qiyas is analogical reasoning; istihsan is juristic preference; maslaha is public interest."
+ },
+ {
+  "id": "TAX-CM211-093",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "Applying a rule from the Qur'an or Sunnah to a new case that has the same underlying reason is:",
+  "options": {
+   "A": "Qiyas",
+   "B": "Waqf",
+   "C": "'Urf",
+   "D": "Ijma"
+  },
+  "answer": "A",
+  "explanation": "Qiyas is analogical reasoning."
+ },
+ {
+  "id": "TAX-CM211-094",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "Which school (madhhab) of Islamic law is followed in Nigeria?",
+  "options": {
+   "A": "Maliki",
+   "B": "Hanafi",
+   "C": "Hanbali",
+   "D": "Shafi'i"
+  },
+  "answer": "A",
+  "explanation": "The four main Sunni schools are Maliki, Hanafi, Shafi'i and Hanbali. The Maliki school is followed in Nigeria."
+ },
+ {
+  "id": "TAX-CM211-095",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "The jihad of Usman dan Fodio, which began in 1804, founded:",
+  "options": {
+   "A": "The Oyo empire",
+   "B": "The Benin kingdom",
+   "C": "The Kanem-Bornu empire",
+   "D": "The Sokoto Caliphate"
+  },
+  "answer": "D",
+  "explanation": "The jihad founded the Sokoto Caliphate, where Islamic law of the Maliki school was applied across much of the North."
+ },
+ {
+  "id": "TAX-CM211-096",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "In 1959–1960, Islamic criminal law in the North was replaced by:",
+  "options": {
+   "A": "The Penal Code",
+   "B": "The Sharia penal codes",
+   "C": "The Criminal Code",
+   "D": "The Evidence Act"
+  },
+  "answer": "A",
+  "explanation": "The Penal Code replaced Islamic criminal law in the North, and a Sharia Court of Appeal was set up for civil questions of Islamic personal law."
+ },
+ {
+  "id": "TAX-CM211-097",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "Which state was the first to pass a Sharia penal code after 1999?",
+  "options": {
+   "A": "Sokoto",
+   "B": "Zamfara",
+   "C": "Kano",
+   "D": "Borno"
+  },
+  "answer": "B",
+  "explanation": "Several northern states passed Sharia penal codes for Muslims, starting with Zamfara in 2000."
+ },
+ {
+  "id": "TAX-CM211-098",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "In Alkamawa v Bello (1998), the Supreme Court stressed that Islamic law:",
+  "options": {
+   "A": "Is a form of ethnic customary law",
+   "B": "Is not customary law but a complete, universal system",
+   "C": "Must always be proved by expert witnesses, like any custom",
+   "D": "Has no place in the Nigerian legal system"
+  },
+  "answer": "B",
+  "explanation": "The Court held that Islamic law is not the custom of a particular community; it is a complete system of universal application."
+ },
+ {
+  "id": "TAX-CM211-099",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "Compared with ethnic customary law, Islamic law is:",
+  "options": {
+   "A": "Written, largely uniform for Muslims, and rigid",
+   "B": "Based on community usage and practice",
+   "C": "Different in every village and town",
+   "D": "Largely unwritten, flexible and varying in nature"
+  },
+  "answer": "A",
+  "explanation": "Islamic law is written (Qur'an, Hadith, Maliki texts), largely uniform and rigid. Ethnic customary law is largely unwritten, varies by place, and is flexible."
+ },
+ {
+  "id": "TAX-CM211-100",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "A Sharia Court of Appeal is headed by a:",
+  "options": {
+   "A": "Chief Judge",
+   "B": "President",
+   "C": "Grand Kadi",
+   "D": "Chief Imam"
+  },
+  "answer": "C",
+  "explanation": "It is headed by a Grand Kadi, with other Kadis."
+ },
+ {
+  "id": "TAX-CM211-101",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "The jurisdiction of a Sharia Court of Appeal under the 1999 Constitution is:",
+  "options": {
+   "A": "Appellate civil jurisdiction on Islamic personal law",
+   "B": "Original jurisdiction over presidential election petitions",
+   "C": "Original jurisdiction in all criminal matters",
+   "D": "Jurisdiction over company taxation disputes"
+  },
+  "answer": "A",
+  "explanation": "Under ss.262 and 277 it has appellate and supervisory jurisdiction in civil proceedings involving Islamic personal law: marriage, divorce, guardianship, Muslim wills and succession, waqf and gifts."
+ },
+ {
+  "id": "TAX-CM211-102",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "The Sharia Court of Appeal of the FCT is established by section:",
+  "options": {
+   "A": "275",
+   "B": "260",
+   "C": "315",
+   "D": "6(5)"
+  },
+  "answer": "B",
+  "explanation": "Section 260 establishes the Sharia Court of Appeal of the FCT; s.275 allows any state that wants one to have a Sharia Court of Appeal."
+ },
+ {
+  "id": "TAX-CM211-103",
+  "topic": "8. Sources of Nigerian Law (5): Islamic Law",
+  "question": "Appeals from a Sharia Court of Appeal go to:",
+  "options": {
+   "A": "The Court of Appeal, then the Supreme Court",
+   "B": "The Federal High Court",
+   "C": "Directly to the Supreme Court only",
+   "D": "A State High Court"
+  },
+  "answer": "A",
+  "explanation": "Appeals go to the Court of Appeal, where Justices learned in Islamic law sit, and then to the Supreme Court."
+ },
+ {
+  "id": "TAX-CM211-104",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "The sources of international law are listed in:",
+  "options": {
+   "A": "The African Charter, Article 1",
+   "B": "Section 12 of the 1999 Constitution",
+   "C": "The UN Charter, Article 1",
+   "D": "Article 38(1) of the ICJ Statute"
+  },
+  "answer": "D",
+  "explanation": "Article 38(1) of the ICJ Statute lists treaties, international custom, general principles of law, and judicial decisions and teachings of publicists (subsidiary)."
+ },
+ {
+  "id": "TAX-CM211-105",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "Under Article 38(1) of the ICJ Statute, judicial decisions and the teachings of the most highly qualified publicists are:",
+  "options": {
+   "A": "Not sources of international law at all",
+   "B": "Subsidiary means for determining the law",
+   "C": "The highest sources of international law",
+   "D": "Binding precedents on all States"
+  },
+  "answer": "B",
+  "explanation": "They are subsidiary means for determining the law, behind treaties, custom and general principles."
+ },
+ {
+  "id": "TAX-CM211-106",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "Diplomatic immunity is an example of:",
+  "options": {
+   "A": "A treaty",
+   "B": "Municipal law",
+   "C": "International custom",
+   "D": "A general principle of Nigerian law"
+  },
+  "answer": "C",
+  "explanation": "International custom is a general practice of States accepted as law, e.g. diplomatic immunity."
+ },
+ {
+  "id": "TAX-CM211-107",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "Section 12(1) of the 1999 Constitution provides that no treaty between the Federation and any other country shall have the force of law except to the extent that it has been:",
+  "options": {
+   "A": "Approved by the Supreme Court",
+   "B": "Ratified by the Federal Executive Council",
+   "C": "Enacted into law by the National Assembly",
+   "D": "Signed by the President"
+  },
+  "answer": "C",
+  "explanation": "Section 12(1) requires domestication: the treaty must be enacted into law by the National Assembly."
+ },
+ {
+  "id": "TAX-CM211-108",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "The approach under which a ratified treaty becomes part of national law automatically, without domestication, is:",
+  "options": {
+   "A": "Monism",
+   "B": "Legal pluralism",
+   "C": "Dualism",
+   "D": "Incorporation by statute"
+  },
+  "answer": "A",
+  "explanation": "Under monism a ratified treaty automatically becomes national law. Nigeria follows dualism for treaties."
+ },
+ {
+  "id": "TAX-CM211-109",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "The UN Convention on the Rights of the Child was domesticated in Nigeria through:",
+  "options": {
+   "A": "The Child's Rights Act 2003",
+   "B": "The African Charter (Ratification and Enforcement) Act",
+   "C": "The Interpretation Act",
+   "D": "The Evidence Act 2011"
+  },
+  "answer": "A",
+  "explanation": "The CRC was domesticated through the Child's Rights Act 2003. The African Charter was domesticated by the African Charter (Ratification and Enforcement) Act (1983)."
+ },
+ {
+  "id": "TAX-CM211-110",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "Which of these treaties has Nigeria ratified but not (fully) domesticated, so that it is not directly enforceable in Nigerian courts?",
+  "options": {
+   "A": "The Convention on discrimination against women (CEDAW)",
+   "B": "None; all ratified treaties are enforceable",
+   "C": "The UN Convention on the Rights of the Child",
+   "D": "The African Charter on Human and Peoples' Rights"
+  },
+  "answer": "A",
+  "explanation": "CEDAW has been ratified but not enacted, so it is not directly enforceable in Nigerian courts."
+ },
+ {
+  "id": "TAX-CM211-111",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "In Abacha v Fawehinmi (2000), the Supreme Court held that the domesticated African Charter:",
+  "options": {
+   "A": "Is superior to the Constitution itself",
+   "B": "Is not enforceable in Nigerian courts at all",
+   "C": "Prevails over ordinary statutes but is below the Constitution",
+   "D": "Cannot be amended or repealed by the National Assembly at all"
+  },
+  "answer": "C",
+  "explanation": "The Charter is enforceable; because it carries an international obligation it prevails over a conflicting ordinary statute, but it is below the Constitution and the National Assembly can repeal or amend the Act."
+ },
+ {
+  "id": "TAX-CM211-112",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "In Trendtex Trading Corporation v Central Bank of Nigeria (1977), the English Court of Appeal held that the Central Bank of Nigeria:",
+  "options": {
+   "A": "Was entitled to sovereign immunity in every case brought against it",
+   "B": "Was a private company, not a state body",
+   "C": "Was bound by Nigerian law, not English law",
+   "D": "Could not claim sovereign immunity for a commercial transaction"
+  },
+  "answer": "D",
+  "explanation": "Lord Denning held that customary international law is incorporated into English law and changes as international law changes; the CBN could not claim immunity for a commercial transaction (restrictive immunity)."
+ },
+ {
+  "id": "TAX-CM211-113",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "Ratification of a treaty by the executive, without domestication:",
+  "options": {
+   "A": "Binds Nigeria abroad, but its courts cannot enforce it",
+   "B": "Makes the treaty part of Nigerian law at once",
+   "C": "Makes the treaty superior to the Constitution itself at once",
+   "D": "Has no effect at all, at home or abroad"
+  },
+  "answer": "A",
+  "explanation": "Ratification binds Nigeria internationally; only domestication makes the treaty part of Nigerian law. So Nigeria can be in breach internationally while its courts cannot enforce the treaty."
+ },
+ {
+  "id": "TAX-CM211-114",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "The opinions of jurists and legal writers in Nigerian courts are:",
+  "options": {
+   "A": "Binding on all courts in Nigeria",
+   "B": "Binding on lower courts, but not on appellate ones",
+   "C": "Superior to case law where they conflict",
+   "D": "A persuasive secondary source that binds no court"
+  },
+  "answer": "D",
+  "explanation": "Jurists' opinions explain the law and fill gaps, but never bind. In a common law system the courts' view prevails over academics'."
+ },
+ {
+  "id": "TAX-CM211-115",
+  "topic": "9. Sources of Nigerian Law (6): International Law and the Opinion of Jurists",
+  "question": "Which section of the Constitution directs the State to promote respect for international law and treaty obligations?",
+  "options": {
+   "A": "Section 315",
+   "B": "Section 12",
+   "C": "Section 19",
+   "D": "Section 36"
+  },
+  "answer": "C",
+  "explanation": "Section 19 (foreign policy objectives) directs respect for international law and treaty obligations. Section 12 deals with domestication."
+ },
+ {
+  "id": "TAX-CM211-116",
+  "topic": "10. Interpretation of Statutes",
+  "question": "In interpreting statutes, the judge's office is:",
+  "options": {
+   "A": "Jus dicere: to state the law, not to make it",
+   "B": "To follow the executive's wishes",
+   "C": "To rewrite unclear statutes",
+   "D": "Jus dare: to make the law"
+  },
+  "answer": "A",
+  "explanation": "The aim is to find the intention of the legislature; the judge states the law (jus dicere) and does not make it (jus dare)."
+ },
+ {
+  "id": "TAX-CM211-117",
+  "topic": "10. Interpretation of Statutes",
+  "question": "The presumption against strict criminal liability means that, unless a statute clearly says otherwise:",
+  "options": {
+   "A": "Only the guilty act (actus reus) is needed",
+   "B": "The accused must prove his innocence at trial",
+   "C": "Mens rea is required as well as actus reus",
+   "D": "No offence can be committed by a company"
+  },
+  "answer": "C",
+  "explanation": "Courts presume that mens rea is required as well as actus reus, unless the statute clearly imposes strict liability."
+ },
+ {
+  "id": "TAX-CM211-118",
+  "topic": "10. Interpretation of Statutes",
+  "question": "Marginal notes (side notes) in a statute are:",
+  "options": {
+   "A": "Not strictly part of the statute; at most a pointer",
+   "B": "Always decisive in interpreting the section",
+   "C": "Part of the statute and fully binding on all the courts",
+   "D": "Superior to the long title of the statute"
+  },
+  "answer": "A",
+  "explanation": "Marginal notes are strictly not part of the statute. Headings are used only where the body of the statute is ambiguous."
+ },
+ {
+  "id": "TAX-CM211-119",
+  "topic": "10. Interpretation of Statutes",
+  "question": "Under the Interpretation Act, unless the context requires otherwise:",
+  "options": {
+   "A": "Marginal notes and headings are binding on courts",
+   "B": "The masculine includes the feminine, and singular includes plural",
+   "C": "The plural excludes the singular in every case",
+   "D": "The masculine excludes the feminine, and singular excludes plural"
+  },
+  "answer": "B",
+  "explanation": "The Interpretation Act provides general rules such as these."
+ },
+ {
+  "id": "TAX-CM211-120",
+  "topic": "10. Interpretation of Statutes",
+  "question": "The literal rule, stated by Tindal CJ, comes from:",
+  "options": {
+   "A": "The Sussex Peerage Case (1844)",
+   "B": "Heydon's Case",
+   "C": "Re Sigsworth",
+   "D": "Powell v Kempton Park"
+  },
+  "answer": "A",
+  "explanation": "In the Sussex Peerage Case, Tindal CJ said precise and unambiguous words should be expounded in their natural and ordinary sense."
+ },
+ {
+  "id": "TAX-CM211-121",
+  "topic": "10. Interpretation of Statutes",
+  "question": "Bangaza v R (1960) is used to illustrate:",
+  "options": {
+   "A": "The mischief rule in Heydon's case",
+   "B": "Constitutional interpretation by courts",
+   "C": "The ejusdem generis rule",
+   "D": "The harsh results the literal rule can produce"
+  },
+  "answer": "D",
+  "explanation": "A literal reading of the sentencing provision led to a death sentence on an accused who was under 17 when he committed the offence but over 17 when convicted."
+ },
+ {
+  "id": "TAX-CM211-122",
+  "topic": "10. Interpretation of Statutes",
+  "question": "In Re Sigsworth (1935), a son who murdered his mother could not inherit her estate, though the statute's words would have allowed it. This applied the:",
+  "options": {
+   "A": "Literal rule",
+   "B": "Expressio unius rule",
+   "C": "Ejusdem generis rule",
+   "D": "Golden rule"
+  },
+  "answer": "D",
+  "explanation": "The golden rule lets the court adopt a secondary meaning where the ordinary meaning would lead to absurdity or repugnance."
+ },
+ {
+  "id": "TAX-CM211-123",
+  "topic": "10. Interpretation of Statutes",
+  "question": "The mischief rule, which asks what defect in the common law the statute was meant to remedy, comes from:",
+  "options": {
+   "A": "Heydon's Case (1584)",
+   "B": "Becke v Smith (1836)",
+   "C": "Grey v Pearson (1857)",
+   "D": "Sussex Peerage Case (1844)"
+  },
+  "answer": "A",
+  "explanation": "Heydon's Case asks: the common law before the Act, the mischief, the remedy, and the true reason for the remedy. The court then suppresses the mischief and advances the remedy."
+ },
+ {
+  "id": "TAX-CM211-124",
+  "topic": "10. Interpretation of Statutes",
+  "question": "In Smith v Hughes (1960), prostitutes soliciting from balconies and windows were held to be soliciting 'in a street'. Which rule did the court apply?",
+  "options": {
+   "A": "Mischief rule",
+   "B": "Literal rule",
+   "C": "Golden rule",
+   "D": "Ejusdem generis"
+  },
+  "answer": "A",
+  "explanation": "The Act aimed to stop people being molested by solicitation in the street, so the court read 'in a street' to suppress that mischief."
+ },
+ {
+  "id": "TAX-CM211-125",
+  "topic": "10. Interpretation of Statutes",
+  "question": "In Corkery v Carpenter (1951), a man drunk in charge of a bicycle was guilty because a bicycle was held to be a:",
+  "options": {
+   "A": "Public conveyance",
+   "B": "Locomotive",
+   "C": "Carriage",
+   "D": "Motor vehicle"
+  },
+  "answer": "C",
+  "explanation": "Applying the mischief rule, the court held a bicycle was a 'carriage'."
+ },
+ {
+  "id": "TAX-CM211-126",
+  "topic": "10. Interpretation of Statutes",
+  "question": "In Powell v Kempton Park Racecourse (1899), 'house, office, room or other place' did NOT include an open-air enclosure. This applied:",
+  "options": {
+   "A": "Noscitur a sociis only",
+   "B": "Ut res magis valeat quam pereat",
+   "C": "The literal rule",
+   "D": "The ejusdem generis rule"
+  },
+  "answer": "D",
+  "explanation": "Ejusdem generis: general words following specific words are limited to things of the same kind. The specific words were all indoor places."
+ },
+ {
+  "id": "TAX-CM211-127",
+  "topic": "10. Interpretation of Statutes",
+  "question": "The maxim 'expressio unius est exclusio alterius' means:",
+  "options": {
+   "A": "Of the same kind",
+   "B": "The express mention of one thing excludes others",
+   "C": "The law does not compel the impossible",
+   "D": "A word is known by its companions"
+  },
+  "answer": "B",
+  "explanation": "If a statute lists some items, items not listed are taken to be excluded."
+ },
+ {
+  "id": "TAX-CM211-128",
+  "topic": "10. Interpretation of Statutes",
+  "question": "The maxim 'lex non cogit ad impossibilia' means:",
+  "options": {
+   "A": "Stand by what has been decided",
+   "B": "The express mention of one thing excludes others",
+   "C": "The law does not compel the impossible",
+   "D": "It is better for a thing to have effect than to be void"
+  },
+  "answer": "C",
+  "explanation": "A statute is not read as requiring something impossible."
+ },
+ {
+  "id": "TAX-CM211-129",
+  "topic": "10. Interpretation of Statutes",
+  "question": "Choosing the meaning that makes a provision work rather than fail applies the maxim:",
+  "options": {
+   "A": "Ut res magis valeat quam pereat",
+   "B": "Ejusdem generis",
+   "C": "Expressio unius est exclusio alterius",
+   "D": "Noscitur a sociis"
+  },
+  "answer": "A",
+  "explanation": "Ut res magis valeat quam pereat: it is better for a thing to have effect than to be made void."
+ },
+ {
+  "id": "TAX-CM211-130",
+  "topic": "10. Interpretation of Statutes",
+  "question": "How is the Constitution interpreted, according to Nafiu Rabiu v State (1980)?",
+  "options": {
+   "A": "Narrowly and technically, just like a penal or taxing statute",
+   "B": "Only by reference to English cases",
+   "C": "Only by the literal rule",
+   "D": "Broadly and liberally, so as to give effect to its purpose"
+  },
+  "answer": "D",
+  "explanation": "Udo Udoma JSC said the Constitution should be read to give effect to its purpose, avoiding a narrow, technical approach."
+ },
+ {
+  "id": "TAX-CM211-131",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "In a PERSONAL system of law, different laws apply to different classes of persons. On which bases does Nigeria operate personal systems?",
+  "options": {
+   "A": "Race and religion",
+   "B": "Race and ethnicity",
+   "C": "Ethnicity and religion",
+   "D": "Wealth and residence"
+  },
+  "answer": "C",
+  "explanation": "Personal systems may be based on race, ethnicity or religion. Nigeria uses only ethnicity and religion."
+ },
+ {
+  "id": "TAX-CM211-132",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "Which area of law is governed TERRITORIALLY in Nigeria, applying to everyone alike?",
+  "options": {
+   "A": "Legitimacy of children",
+   "B": "Commercial law, such as companies and banking",
+   "C": "Succession to a deceased's estate",
+   "D": "Marriage contracted under customary law"
+  },
+  "answer": "B",
+  "explanation": "Personal laws apply mainly to matters of status (marriage, succession, legitimacy) and exceptionally to land. Public law and commercial law are territorial."
+ },
+ {
+  "id": "TAX-CM211-133",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "For ethnic customary law, the connecting factor that links a person to it is:",
+  "options": {
+   "A": "Employment",
+   "B": "Residence",
+   "C": "Birth",
+   "D": "Marriage"
+  },
+  "answer": "C",
+  "explanation": "Birth is the connecting factor for ethnic customary law. For religious law it is birth into the religion and remaining an adherent."
+ },
+ {
+  "id": "TAX-CM211-134",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "In the South-West, courts in cases such as Re Alayo and Molade v Ogunmola have mostly applied which law to Yoruba Muslims?",
+  "options": {
+   "A": "Bini customary law",
+   "B": "English law",
+   "C": "Islamic law",
+   "D": "Yoruba customary law"
+  },
+  "answer": "D",
+  "explanation": "The courts mostly held that Yorubaland is not a Muslim area and applied Yoruba customary law. Critics argue the test should be personal."
+ },
+ {
+  "id": "TAX-CM211-135",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "In Olowu v Olowu (1985), the Supreme Court applied Bini customary law to the estate of a Yoruba man because:",
+  "options": {
+   "A": "His wife and children were Bini",
+   "B": "He had become a Bini by naturalisation",
+   "C": "He owned land and houses in Benin",
+   "D": "He died while living in Benin"
+  },
+  "answer": "B",
+  "explanation": "Settlement alone does not change personal law, but a person who has merged with the natives and adopted their customs may come under the local custom."
+ },
+ {
+  "id": "TAX-CM211-136",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "In a dispute between Nigerians, the general rule under the High Court Laws is that customary law applies. Which is an exception?",
+  "options": {
+   "A": "The case is heard in the Lagos State High Court",
+   "B": "The dispute is about land held under a family title",
+   "C": "One party is older than the other party",
+   "D": "The parties agreed that another law would govern"
+  },
+  "answer": "D",
+  "explanation": "Exceptions: agreement that another law governs (e.g. Griffin v Talabi), and a transaction unknown to customary law (e.g. Salau v Aderibigbe)."
+ },
+ {
+  "id": "TAX-CM211-137",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "In Griffin v Talabi (1948), a land sale was governed by English law because:",
+  "options": {
+   "A": "Customary law did not recognise land",
+   "B": "The buyer was an English citizen",
+   "C": "The land was in Northern Nigeria",
+   "D": "It used a written conveyance in English form"
+  },
+  "answer": "D",
+  "explanation": "The written conveyance in English form showed agreement that English law would govern."
+ },
+ {
+  "id": "TAX-CM211-138",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "In Nelson v Nelson (1951), buying land with proceeds from family land:",
+  "options": {
+   "A": "Was illegal",
+   "B": "Did not take the land out of customary law",
+   "C": "Took the land out of customary law",
+   "D": "Made the land Crown land"
+  },
+  "answer": "B",
+  "explanation": "Courts infer agreement to exclude customary law cautiously; this purchase did not remove the land from customary law."
+ },
+ {
+  "id": "TAX-CM211-139",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "In a dispute between a Nigerian and a non-Nigerian, the general rule (Koney v Union Trading Co) is that:",
+  "options": {
+   "A": "The court must refer it to the Supreme Court for directions on the law",
+   "B": "No customary law, unless English law would cause substantial injustice",
+   "C": "Customary law of the Nigerian party applies in full",
+   "D": "Islamic law applies if either party is a Muslim"
+  },
+  "answer": "B",
+  "explanation": "Customary law does not apply between Nigerians and non-Nigerians unless substantial injustice would result from applying English law."
+ },
+ {
+  "id": "TAX-CM211-140",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "In Salau v Aderibigbe (1963), the hire purchase of a motor vehicle was not governed by customary law because:",
+  "options": {
+   "A": "The vehicle was imported from abroad",
+   "B": "Hire purchase was unknown to customary law",
+   "C": "The court had no jurisdiction over it",
+   "D": "The parties were both Muslims"
+  },
+  "answer": "B",
+  "explanation": "A transaction unknown to customary law is an exception to the general rule. The surer reason is that the hire purchase statute governs such transactions territorially."
+ },
+ {
+  "id": "TAX-CM211-141",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "In Adesubokan v Yinusa (1971), a Muslim in Northern Nigeria made a will under the Wills Act 1837 that Islamic law would not allow. The court held the will:",
+  "options": {
+   "A": "Void, because Islamic law prevails over all statutes in the North",
+   "B": "Void, because the Wills Act had been repealed",
+   "C": "Valid, but only for half of the estate",
+   "D": "Valid, because the Wills Act was a written law in force"
+  },
+  "answer": "D",
+  "explanation": "The Wills Act 1837, a statute of general application, was a written law in force, so the will was valid. Note that northern states have since enacted Wills Laws that do not apply to the will of a person subject to Islamic law (e.g. the Wills Law of Kaduna State, s.4), so the decision no longer governs Muslims' wills there."
+ },
+ {
+  "id": "TAX-CM211-142",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "In Tapa v Kuka (1945), the estate of a Nupe man who died in Lagos was governed by:",
+  "options": {
+   "A": "Nupe customary law, the deceased's personal law",
+   "B": "English law",
+   "C": "Yoruba customary law, the law of the place",
+   "D": "Islamic law"
+  },
+  "answer": "A",
+  "explanation": "In succession, the personal law of the deceased applies."
+ },
+ {
+  "id": "TAX-CM211-143",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "In a conflict between different customary laws over land (other than succession), the applicable law is:",
+  "options": {
+   "A": "The personal law of the claimant",
+   "B": "English law as the general law",
+   "C": "The lex situs, the law where the land is",
+   "D": "The law chosen by the court's registrar or clerk"
+  },
+  "answer": "C",
+  "explanation": "For land other than succession, the lex situs applies."
+ },
+ {
+  "id": "TAX-CM211-144",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "Recording customary law as it is, in writing and after careful research, WITHOUT changing it, so it can be known and proved easily, is:",
+  "options": {
+   "A": "Restatement",
+   "B": "Unification",
+   "C": "Codification",
+   "D": "Integration"
+  },
+  "answer": "A",
+  "explanation": "Restatement records customary law without changing it. Codification reduces unwritten law into a code; integration merges systems into one; unification adopts one uniform law for everyone."
+ },
+ {
+  "id": "TAX-CM211-145",
+  "topic": "11. Internal Conflict of Laws and Legal Harmonization",
+  "question": "Adopting one uniform law on a subject for everyone (e.g. a single law of marriage), replacing the different customary laws, is:",
+  "options": {
+   "A": "Integration",
+   "B": "Restatement",
+   "C": "Codification",
+   "D": "Unification"
+  },
+  "answer": "D",
+  "explanation": "Unification replaces the different laws with one uniform law. Codification is illustrated by the Penal Code (1959), which put unwritten criminal law into a written code."
+ }
+]

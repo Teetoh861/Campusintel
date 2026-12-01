@@ -248,6 +248,10 @@ const GUIDE_COPIES = [
     migration: '20261129131900_study_guide_fin313.sql', newCourse: true },
   { code: 'ACS317', copyOf: 'LAG-ACS317', contentKey: 'business-statistics-2', guide: 'study_guide_acs317',
     migration: '20261129132000_study_guide_acs317.sql', newCourse: true },
+  // ACS-CM207 (owner, 1 Dec 2026): ACS207's guide on the course its bank copy creates, each topic as ACS207's publishes it after
+  // the owner's final pack (layers.cjs).
+  { code: 'ACS-CM207', copyOf: 'ACS207', contentKey: 'economics-insurance-acs-cm207', guide: 'study_guide_acs_cm207',
+    migration: '20261201120000_study_guide_acs_cm207.sql', newCourse: true },
 ]
 
 module.exports = { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING, REPLACED_BEFORE_IMPORT }

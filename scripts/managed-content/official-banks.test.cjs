@@ -11,12 +11,17 @@ const { bankFor, convertQuestion, givesAnswerAwayByLength, loadBanks, loadIdenti
 const SOURCE = path.join(__dirname, 'official-banks/source')
 const banks = loadBanks()
 
-test('every committed bank matches MANIFEST.csv: 131 banks of 82 courses, 45,233 questions', () => {
-  assert.equal(banks.size, 131)
+test('every committed bank matches MANIFEST.csv: 141 banks of 82 courses, 46,643 questions', () => {
+  assert.equal(banks.size, 141)
   assert.equal(new Set([...banks.values()].map(bank => bank.code)).size, 82,
     'ENT211 has three banks; the other nine batch 2 courses, the 13 merged banks\' courses and BUA305 two, each in its own batch; '
-      + 'the final pack adds a file for 24 courses and the banks of BUA313 and LAG-EHR215')
-  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 45233)
+      + 'the final pack adds a file for 24 courses and the banks of BUA313 and LAG-EHR215; her pack of 1 Dec a file for 10 courses')
+  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 46643)
+  // Her pack of 1 Dec 2026: her files of 10 banks on the site, reworded, with the same questions and topics.
+  assert.deepEqual([...banks.values()].filter(bank => bank.batch === 'final-pack-2026-12-01')
+    .map(bank => [bank.code, bank.questions.length, bank.topics.length]), [
+    ['ACS-CM203', 164, 14], ['ACS-CM205', 161, 14], ['ECO205', 112, 13], ['EHR201', 127, 11], ['EHR207', 170, 10], ['INS-CM205', 86, 6],
+    ['PUL-CM201', 117, 8], ['TAX-CM211', 145, 11], ['TAX-CM212', 164, 11], ['TAX-CM213', 164, 12]])
   // The owner's final pack (30 Nov 2026): her files of 24 banks on the site, reworded (FIN101's is her FIN-CM101 folder's),
   // and the banks of the two courses with nothing on the site.
   assert.deepEqual([...banks.values()].filter(bank => bank.batch === 'final-pack-2026-11-30')
@@ -406,4 +411,60 @@ test('the copies follow their sources\' revisions: each is its source\'s bank ex
   // FIN313 and ACS317 (Insurance 300 Level) are copies on courses of their own.
   assert.deepEqual(later.filter(plan => ['FIN313', 'ACS317'].includes(plan.code) && !plan.revises).map(plan => [plan.code, plan.copyOf, plan.slug,
     plan.counts.bank]), [['FIN313', 'FIN-CM313', 'financial-management-fin313', 168], ['ACS317', 'LAG-ACS317', 'business-statistics-2', 113]])
+})
+
+test('her pack of 1 Dec 2026: ten banks reworded in place, each question keeping its ids, answer, topic and place', () => {
+  const { buildImports, publishedCbt } = require('./official-banks.cjs')
+  const { plans, copies, later } = buildImports(buildManifest())
+  const all = [...plans, ...copies, ...later]
+  const revisions = later.filter(plan => plan.batch === 'final-pack-2026-12-01')
+  // Questions reworded (text, options or explanation), and how many of each.
+  assert.deepEqual(revisions.map(plan => [plan.code, plan.counts.bank, plan.counts.revised, plan.changes.prompt.length,
+    plan.changes.options.length, plan.changes.explanation.length]), [
+    ['ACS-CM203', 164, 2, 0, 0, 2], ['ACS-CM205', 161, 19, 3, 3, 19], ['ECO205', 112, 5, 0, 4, 1], ['EHR201', 127, 5, 1, 2, 5],
+    ['EHR207', 170, 6, 1, 0, 6], ['INS-CM205', 86, 1, 1, 0, 0], ['PUL-CM201', 117, 6, 5, 1, 5], ['TAX-CM211', 145, 3, 2, 0, 3],
+    ['TAX-CM212', 164, 4, 1, 1, 4], ['TAX-CM213', 164, 10, 5, 2, 5]])
+  for (const plan of revisions) {
+    assert.ok(plan.wording && plan.v2 && plan.migration.startsWith('20261201') && plan.migration > '20261130150000', plan.code)
+    const before = publishedCbt(all.find(entry => entry.migration === plan.previous)), after = publishedCbt(plan)
+    // Every question keeps its item and question id, its place, its topic and its answer among as many options.
+    const fixed = record => [record.itemId, record.questionId, record.sourceKey, record.payload.section, record.payload.correctOption,
+      record.payload.options.length]
+    assert.deepEqual(after.map(fixed), before.map(fixed), `${plan.code}: ids, places, topics and answers`)
+    // A changed question publishes the revision after the one it had; the others stay as they are. Nothing is added or retired,
+    // and no study guide button moves.
+    after.forEach((record, index) => assert.equal(record.revision,
+      before[index].revision + (JSON.stringify(record.payload) === JSON.stringify(before[index].payload) ? 0 : 1), `${plan.code} ${record.sourceKey}`))
+    assert.deepEqual([plan.retire, plan.add, plan.relink ?? null], [[], [], null])
+  }
+  // None of the ten has a copy to follow it.
+  assert.ok(!all.some(plan => plan.copyOf && revisions.some(revision => revision.code === plan.copyOf)))
+})
+
+test('ACS-CM207 is ACS207\'s bank as ACS207 publishes it now, after its two revisions, on a course of its own', () => {
+  const { buildImports, publishedCbt } = require('./official-banks.cjs')
+  const { IMPORTS } = require('./official-banks/imports.cjs')
+  const manifest = buildManifest()
+  const { plans, copies, later } = buildImports(manifest)
+  const all = [...plans, ...copies, ...later]
+  const copy = later.find(plan => plan.code === 'ACS-CM207')
+  const source = later.filter(plan => plan.code === 'ACS207').at(-1)
+  assert.equal(source.migration, '20261130121300_official_bank_acs207_wording_revision.sql')
+  assert.deepEqual([copy.copyOf, copy.slug, copy.counts, copy.copiedFrom, copy.shell.titles, copy.shell.level, copy.course.examMinutes,
+    copy.course.units], ['ACS207', 'economics-insurance-acs-cm207', { published: 0, kept: 0, retired: 0, added: 105, bank: 105 },
+    source.migration, ['Economics of Insurance'], '200-level', 40, undefined])
+  // Each question is ACS207's exactly as it publishes now, in the same order, added at revision one under ids of its own.
+  assert.deepEqual(publishedCbt(copy).map(record => [record.sourceKey, record.payload, record.revision]),
+    publishedCbt(source).map(record => [record.sourceKey, record.payload, 1]))
+  const theirs = new Set(publishedCbt(source).flatMap(record => [record.itemId, record.questionId]))
+  assert.ok(publishedCbt(copy).every(record => !theirs.has(record.itemId) && !theirs.has(record.questionId)))
+  assert.deepEqual(copy.sections, source.sections)
+  // It is not ACS207's first bank: the 28 Nov and 30 Nov revisions reworded questions the copy has as reworded.
+  const first = all.find(plan => plan.code === 'ACS207' && !plan.revises)
+  assert.equal(publishedCbt(first).filter((record, index) => JSON.stringify(record.payload)
+    !== JSON.stringify(publishedCbt(copy)[index].payload)).length, publishedCbt(source).filter(record => record.revision > 1).length)
+  // Only a copy on a new course may be made of a bank revised in place.
+  const entry = IMPORTS.find(row => row.code === 'ACS-CM207')
+  assert.throws(() => planImport({ ...entry, newCourse: undefined }, manifest, banks, loadIdentityMap(),
+    all.filter(plan => plan.migration < entry.migration)), /a copy of a first import/)
 })

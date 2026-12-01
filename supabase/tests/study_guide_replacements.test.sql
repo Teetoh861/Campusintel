@@ -38,6 +38,8 @@ create temporary table snapshots (name text primary key, state jsonb not null) o
 
 -- The later layers are rolled back first, latest first: the final pack's theory, its changes to guides and its bank
 -- revisions (FIN101's and FIN-CM101's among them), so the bank revisions before them stand as they left the notes.
+select is(private.theory_practice_1dec_pack('rollback'), 'rolled-back', 'the theory practice of 1 Dec 2026 (20261201140000) rolled back for this test');
+select is(private.study_guide_1dec_pack_updates('rollback'), 'rolled-back', 'the guide updates of 1 Dec 2026 (20261201130000) rolled back for this test');
 select is(private.theory_practice_final_pack('rollback'), 'rolled-back', 'the theory practice of 30 Nov 2026 (20261130150000) rolled back for this test');
 select is(private.study_guide_final_pack_updates('rollback'), 'rolled-back', 'the final pack''s guide updates (20261130140000) rolled back for this test');
 select is(array[private.official_bank_acs317_wording_revision('rollback'), private.official_bank_fin313_wording_revision('rollback'), private.official_bank_fin_cm101_wording_revision('rollback'),

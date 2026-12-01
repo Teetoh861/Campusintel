@@ -16,9 +16,11 @@ const { GUIDE_UPDATES_ROLLED_BACK, guideUpdateOutputs } = require('./guide-updat
 const { replacementOutputs, replacementsRolledBackForTest } = require('./guide-replacements.cjs')
 const { OFFICIAL_COURSES } = require('./official-banks/decisions.cjs')
 const { checkOwnerSources } = require('./owner-sources.cjs')
-const { FINAL_PACK_GUIDES_ROLLED_BACK, finalPackGuideOutputs } = require('./guide-final-pack.cjs')
+const { FINAL_PACK_GUIDES_ROLLED_BACK, PACK_1DEC_GUIDES_ROLLED_BACK, finalPackGuideOutputs,
+  pack1DecGuideOutputs } = require('./guide-final-pack.cjs')
 const { FINAL_PACK_GUIDE_ACTOR } = require('./study-guides/final-pack.cjs')
-const { THEORY_ROLLED_BACK, publishedWithTheory, theoryOutputs, theoryPlan } = require('./theory-packs.cjs')
+const { PACK_1DEC_THEORY_ROLLED_BACK, THEORY_ROLLED_BACK, publishedWithTheory, publishedWithTheory1Dec, theory1DecOutputs, theory1DecPlan,
+  theoryOutputs, theoryPlan } = require('./theory-packs.cjs')
 const { freeOutputs } = require('./free-courses.cjs')
 const { calculationOutputs } = require('./campus-bot-calculation.cjs')
 
@@ -542,12 +544,15 @@ checkManifest()
 // sources check and the build-time study module read it. `later`: the bank imports after the copies (Ready Materials
 // batch 2), new courses and a replacement, with the guides after the owner content rule (`laterGuides`).
 const { manifest, plans, copies, later, revisions, allGuides, guides, guideCopies, laterGuideCopies, rule, after: guidesAfter,
-  noteRevision, guidesNow, laterGuidesNow, guideCopiesNow, laterGuideCopiesNow, updates, replacements, finalPack } = contentLayers(buildManifest())
-// The owner's theory packs (final pack, 30 Nov 2026), the last layer: what every course publishes after every migration.
+  noteRevision, guidesNow, laterGuidesNow, guideCopiesNow, laterGuideCopiesNow, updates, replacements, finalPack,
+  pack1Dec } = contentLayers(buildManifest())
+// The owner's theory packs (final pack, 30 Nov 2026), then her pack of 1 Dec 2026's, the last layers: what every course
+// publishes after every migration.
 const theory = theoryPlan([...plans, ...copies, ...later])
-const after = publishedWithTheory(guidesAfter, theory)
+const theory1Dec = theory1DecPlan([...plans, ...copies, ...later], theory)
+const after = publishedWithTheory1Dec(publishedWithTheory(guidesAfter, theory), theory1Dec)
 checkOwnerSources(after, [...plans, ...copies, ...later], [...guidesNow, ...guideCopiesNow, ...laterGuideCopiesNow, ...laterGuidesNow],
-  loadSource().courses, theory)
+  loadSource().courses, theory, theory1Dec)
 // A test of the owner content rule, or of a layer before it, rolls the copies back first: the rule refuses otherwise.
 const copiesRolledBack = copiesRolledBackForTest(copies, guideCopies)
 // A test of a layer before a later import it trips on rolls that import back first: a replacement (and a revision of it),
@@ -567,11 +572,15 @@ const emptiedGuides = allGuides.filter(plan => plan.onEmptied)
 const emptiedRolledBack = emptiedGuides.length ? `select is(array[${emptiedGuides.map(plan => `private.study_guide('${plan.guide}', 'rollback')`)
   .join(', ')}],\n  array_fill('rolled-back'::text, array[${emptiedGuides.length}]), 'the ${emptiedGuides.map(plan => `${plan.code} guide (${
   plan.migration.slice(0, 14)})`).join(' and ')}, on a course the owner content rule emptied, rolled back for this test');` : null
-const finalPackRolledBack = [THEORY_ROLLED_BACK, FINAL_PACK_GUIDES_ROLLED_BACK, emptiedRolledBack].filter(Boolean)
+// Her pack of 1 Dec 2026 is later still, so its theory and its guide changes are rolled back before the final pack's.
+const pack1DecRolledBack = [PACK_1DEC_THEORY_ROLLED_BACK, PACK_1DEC_GUIDES_ROLLED_BACK]
+const finalPackRolledBack = [...pack1DecRolledBack, THEORY_ROLLED_BACK, FINAL_PACK_GUIDES_ROLLED_BACK, emptiedRolledBack].filter(Boolean)
 // The final pack's bank revisions alone (its wording, and the copies that follow it), latest first: for a test of a layer
 // between the bank revisions of 29 and 30 Nov 2026 and the final pack (the guide replacements), whose earlier bank revisions
 // must stand as they are.
-const finalPackBanks = later.filter(plan => plan.wording || (plan.copyOf && later.find(other => other.migration === plan.source)?.wording))
+// Her pack of 1 Dec 2026's wording revisions are on other courses, and are not among them.
+const finalPackWording = plan => plan.wording && plan.batch === 'final-pack-2026-11-30'
+const finalPackBanks = later.filter(plan => finalPackWording(plan) || (plan.copyOf && finalPackWording(later.find(other => other.migration === plan.source) ?? {})))
   .sort((left, right) => left.migration < right.migration ? 1 : -1)
 const finalPackBankCalls = finalPackBanks.map(plan => `private.${plan.functionName}('rollback')`)
 const finalPackBanksRolledBack = finalPackBanks.length ? `select is(array[${Array.from({ length: Math.ceil(finalPackBankCalls.length / 3) },
@@ -586,9 +595,9 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
   // The bank test rolls the final pack's theory and guide changes and then the guide replacements back first: the one revised
   // notes a bank revision relinked, which keep its revision as their current one, and the other retired notes FIN101's and
   // FIN-CM101's revisions relinked.
-  ...bankOutputs(manifest, [...plans, ...copies, ...later], { rollbacks: [THEORY_ROLLED_BACK, FINAL_PACK_GUIDES_ROLLED_BACK,
-    replacementsRolledBack].filter(Boolean),
-    pending: new Map(finalPack.items.filter(item => item.kind === 'note').map(item => [item.itemId, item.base + 1])) }),
+  ...bankOutputs(manifest, [...plans, ...copies, ...later], { rollbacks: [...pack1DecRolledBack, THEORY_ROLLED_BACK,
+    FINAL_PACK_GUIDES_ROLLED_BACK, replacementsRolledBack].filter(Boolean),
+    pending: new Map([...finalPack.items, ...pack1Dec.items].filter(item => item.kind === 'note').map(item => [item.itemId, item.base + 1])) }),
   [path.join(MIGRATIONS, OVERVIEW_MIGRATION), overviewMigrationSql(manifest.actor, revisions)],
   systemMigrationOutput(overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR])),
   // The guide imports' test rolls the v2 bank revisions, the guide updates, the later imports, the copies and the owner
@@ -598,18 +607,18 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
     laterRolledBack, copiesRolledBack, ROLLED_BACK_FOR_TEST].filter(Boolean),
     pending: new Map([...pendingAfterRollback(rule), ...updates.filter(item => item.kind === 'course_overview').map(item => [item.itemId, 2]),
       ...replacements.filter(plan => plan.overview).map(plan => [plan.overview.itemId, plan.overview.beforeRevision + 1]),
-      ...finalPack.items.filter(item => item.kind === 'course_overview').map(item => [item.itemId, item.base + 1])]),
+      ...[...finalPack.items, ...pack1Dec.items].filter(item => item.kind === 'course_overview').map(item => [item.itemId, item.base + 1])]),
     pendingNotes: noteRevision }),
   ...[...guideCopies, ...laterGuideCopies].map(plan => [path.join(MIGRATIONS, plan.migration), guideMigrationSql(plan)]),
   ...(copies.length ? [[COPIES_TEST_PATH, copiesTestSql(manifest, [...copies, ...later.filter(plan => plan.copyOf && !plan.revises)],
     [...guideCopiesNow, ...laterGuideCopiesNow], [...plans, ...copies, ...later], [...guidesNow, ...laterGuidesNow], rule,
     beforeRule.filter(line => !finalPackRolledBack.includes(line)).join('\n'), [...guideCopies, ...laterGuideCopies],
-    new Map(theory.courses.filter(course => course.copyOf).map(course => [course.courseId, course.items.length])),
+    new Map([...theory.courses, ...theory1Dec.courses].filter(course => course.copyOf).map(course => [course.courseId, course.items.length])),
     finalPackRolledBack.join('\n'))]] : []),
   // The updates' test rolls the v2 bank revisions back first: some relinked a note an update rewrote, which then keeps that
   // revision as its current one.
-  ...guideUpdateOutputs(updates, OWNER_RULE_MIGRATION, [THEORY_ROLLED_BACK, FINAL_PACK_GUIDES_ROLLED_BACK, replacementsRolledBack,
-    revisionsRolledBack].filter(Boolean),
+  ...guideUpdateOutputs(updates, OWNER_RULE_MIGRATION, [...pack1DecRolledBack, THEORY_ROLLED_BACK, FINAL_PACK_GUIDES_ROLLED_BACK,
+    replacementsRolledBack, revisionsRolledBack].filter(Boolean),
     new Map(updates.filter(item => (noteRevision.get(item.itemId) ?? 2) > 2).map(item => [item.itemId, noteRevision.get(item.itemId)]))),
   [path.join(MIGRATIONS, NOTE_ORDER_MIGRATION), noteOrderSql(manifest)],
   // The rule's test reads the overview the final pack publishes on a course the rule emptied (LAG-BUA221's) at that layer's
@@ -618,16 +627,23 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
     beforeRule, new Map(finalPack.items.filter(item => item.withdrawn).map(item => [item.itemId, item.base + 1]))),
   // The guides that take the place of a whole guide on the site (30 Nov 2026), and their test, which rolls the final pack's
   // theory and guide changes back first: some of the notes are among them, and keep that revision as their current one.
-  ...replacementOutputs(replacements, [...plans, ...copies, ...later], [THEORY_ROLLED_BACK, FINAL_PACK_GUIDES_ROLLED_BACK,
-    finalPackBanksRolledBack].filter(Boolean), noteRevision),
+  ...replacementOutputs(replacements, [...plans, ...copies, ...later], [...pack1DecRolledBack, THEORY_ROLLED_BACK,
+    FINAL_PACK_GUIDES_ROLLED_BACK, finalPackBanksRolledBack].filter(Boolean), noteRevision),
   // The owner's final pack (30 Nov 2026): ENT211's free flag, her changes to guides on the site (after her theory is rolled
   // back in their test), LAG-BUA221's guide on a course the owner content rule emptied, and her theory packs.
   ...freeOutputs(),
   ...calculationOutputs(),
-  ...finalPackGuideOutputs(finalPack, { rollbacks: [THEORY_ROLLED_BACK], clean: finalPack.clean, relinks: finalPack.relinks,
-    updated: finalPack.updated, emptied: emptiedGuides,
-    overviewFunctions: overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR, OWNER_RULE_ACTOR, FINAL_PACK_GUIDE_ACTOR]) }),
-  ...theoryOutputs(theory)]
+  ...finalPackGuideOutputs(finalPack, { rollbacks: [...pack1DecRolledBack, THEORY_ROLLED_BACK], clean: finalPack.clean,
+    relinks: finalPack.relinks, updated: finalPack.updated, emptied: emptiedGuides,
+    overviewFunctions: overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR, OWNER_RULE_ACTOR, FINAL_PACK_GUIDE_ACTOR]),
+    later: pack1Dec.again }),
+  ...theoryOutputs(theory, { rollbacks: [PACK_1DEC_THEORY_ROLLED_BACK],
+    later: new Map(theory1Dec.revisions.map(row => [row.itemId, row.base + 1])) }),
+  // Her pack of 1 Dec 2026: her changes to guides on the site (after her theory of that day is rolled back in their test),
+  // and her theory, with ACS-CM207's copy of ACS207's.
+  ...pack1DecGuideOutputs(pack1Dec, { rollbacks: [PACK_1DEC_THEORY_ROLLED_BACK], clean: pack1Dec.clean, relinks: pack1Dec.relinks,
+    rerunRelinks: pack1Dec.rerunRelinks, updated: pack1Dec.updated, finalPack }),
+  ...theory1DecOutputs(theory1Dec)]
 if (process.argv[2] === '--check') {
   for (const [filename, generated] of outputs) {
     assert.ok(fs.existsSync(filename), `${path.relative(ROOT, filename)} is missing; regenerate from source`)

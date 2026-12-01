@@ -1,0 +1,786 @@
+[
+ {
+  "id": "ACS-CM201-T001",
+  "topic": "1. Relations and Functions",
+  "question": "(a) Distinguish between a relation and a function, and explain what is meant by the domain, the codomain and the range of a relation from a set A to a set B. (5 marks)\n\n(b) Let A = {1, 2, 3, 4}, B = {1, 3, 5, 7, 9} and R = {(a, b) : b = 2a − 1}, a relation from A to B.\n\n(i) List the ordered pairs of R and state its domain, codomain and range.\n\n(ii) Find the number of elements in A × B and the number of different relations from A to B.\n\n(iii) Show that R is a function from A to B, and state, with reasons, whether it is one-to-one and whether it is onto. (8 marks)\n\n(c) Explain, with one example each, what is meant by a one-to-one function, an onto function, a bijective function and a many-to-one function, and state the vertical line test and the horizontal line test. (7 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Relation and function**\n\nThe **Cartesian product** A × B is the set of all ordered pairs (a, b) with a in A and b in B. A **relation** R from A to B is any **subset of A × B**; we write (a, b) ∈ R, or a R b, when a is related to b.\n\nA **function** f from A to B is a relation in which **every element of A is related to exactly one element of B**. \"Every element\" means no element of A is left out; \"exactly one\" means no element has two images. So every function is a relation, but not every relation is a function: {(1, 2), (1, 3), (2, 4)} is a relation but not a function, because 1 has two images.\n\nFor a relation R from A to B:\n\n1. **Domain:** the set of first elements of the pairs in R.\n2. **Codomain:** the set B, the set the second elements are allowed to come from.\n3. **Range:** the set of second elements that actually occur in R. The range is a **subset** of the codomain, and it may be smaller.\n\n**(b) The relation b = 2a − 1**\n\n(i) a = 1 gives b = 1; a = 2 gives b = 3; a = 3 gives b = 5; a = 4 gives b = 7. All of these are in B, so\n\n- R = {(1, 1), (2, 3), (3, 5), (4, 7)}.\n- Domain = {1, 2, 3, 4}; codomain = B = {1, 3, 5, 7, 9}; range = {1, 3, 5, 7}.\n- 9 is in the codomain but not in the range.\n\n(ii) n(A × B) = 4 × 5 = **20**. A relation is any subset of A × B, so the number of relations is 2²⁰ = **1,048,576** (the empty set included).\n\n(iii) Every element of A (1, 2, 3 and 4) appears exactly once as a first element, so R is a **function** from A to B.\n\n- **One-to-one:** yes. Different inputs give different outputs (1, 3, 5, 7 are all different), since 2a₁ − 1 = 2a₂ − 1 only when a₁ = a₂.\n- **Onto:** no. 9 is in the codomain but is not the image of any element of A, so range ≠ codomain.\n\n**(c) Kinds of function**\n\n1. **One-to-one (injective):** different inputs always give different outputs; f(x₁) = f(x₂) only when x₁ = x₂. Example: f(x) = 2x + 1 on ℝ.\n2. **Onto (surjective):** every element of the codomain is an image, so range = codomain. Example: f(x) = 2x + 1 from ℝ to ℝ, since any y comes from x = (y − 1) ÷ 2. Whether a function is onto depends on the codomain chosen: x² from ℝ to {y : y ≥ 0} is onto.\n3. **Bijective:** both one-to-one and onto. Example: f(x) = 2x + 1 from ℝ to ℝ.\n4. **Many-to-one:** two or more inputs share an output. Example: f(x) = x² on ℝ, since f(−3) = f(3) = 9.\n\n- **Vertical line test:** a graph is the graph of a function of x if no vertical line cuts it more than once. The circle x² + y² = 25 fails, since x = 3 meets it at y = 4 and y = −4.\n- **Horizontal line test:** a function is one-to-one if no horizontal line cuts its graph more than once. y = x² fails (the line y = 9 meets it twice).",
+  "marking_points": [
+   "(a) Relation as a subset of A × B; function: every element of A has exactly one image (2 marks)",
+   "(a) Domain, codomain and range explained; range is a subset of the codomain (2 marks)",
+   "(a) Example of a relation that is not a function (1 mark)",
+   "(b) R listed correctly (1.5 marks)",
+   "(b) Domain, codomain and range stated (1.5 marks)",
+   "(b) n(A × B) = 20 and 2²⁰ = 1,048,576 relations (2 marks)",
+   "(b) R is a function (each element of A used exactly once) (1 mark)",
+   "(b) One-to-one with reason; not onto because 9 has no pre-image (2 marks)",
+   "(c) Four kinds of function, each explained with an example (1 mark each) (4 marks)",
+   "(c) Vertical line test stated with an illustration (1.5 marks)",
+   "(c) Horizontal line test stated with an illustration (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T002",
+  "topic": "1. Relations and Functions",
+  "question": "(a) Find the natural domain of each of the following functions, and state the range of (ii) and (iii):\n\n(i) f(x) = (2x − 1) ÷ (x² − 7x + 12)\n\n(ii) g(x) = √(9 − x²)\n\n(iii) h(x) = ln(x − 5) (7 marks)\n\n(b) The function f is defined by f(x) = (3x + 2) ÷ (x − 4), x ≠ 4. Find f⁻¹(x) and state its domain. Show that f(f⁻¹(x)) = x, and find the value of f⁻¹(5). (8 marks)\n\n(c) Explain why the function f(x) = x², x ∈ ℝ, has no inverse function, show how its domain can be restricted so that an inverse exists, and state the relationship between the graphs of a function and its inverse. (5 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Natural domains**\n\nThe natural domain is every real x for which the formula gives a real number. Exclude x values that (1) make a denominator zero, (2) put a negative number under an even root, or (3) make the argument of a logarithm zero or negative.\n\n(i) The denominator x² − 7x + 12 = (x − 3)(x − 4) is zero at x = 3 and x = 4. Domain: **all real x except 3 and 4**.\n\n(ii) We need 9 − x² ≥ 0, so x² ≤ 9. Domain: **−3 ≤ x ≤ 3**, i.e. [−3, 3]. The square root is never negative and is largest (√9 = 3) at x = 0, smallest (0) at x = ±3. Range: **0 ≤ y ≤ 3**.\n\n(iii) We need x − 5 positive. Domain: `x > 5`, i.e. (5, ∞). As x − 5 runs over all positive numbers, ln(x − 5) takes every real value. Range: **all real y**.\n\n**(b) Inverse of f(x) = (3x + 2) ÷ (x − 4)**\n\nSteps: write y = f(x), make x the subject, then write f⁻¹ in terms of x.\n\n- y(x − 4) = 3x + 2, so xy − 4y = 3x + 2.\n- xy − 3x = 4y + 2, so x(y − 3) = 4y + 2.\n- x = (4y + 2) ÷ (y − 3).\n\nSo **f⁻¹(x) = (4x + 2) ÷ (x − 3), x ≠ 3**. The domain of f⁻¹ is the range of f: f takes every real value except 3, which is why 3 is left out.\n\n**Check:** f(f⁻¹(x)) = [3(4x + 2) ÷ (x − 3) + 2] ÷ [(4x + 2) ÷ (x − 3) − 4]. Multiply top and bottom by (x − 3):\n\n- top: 3(4x + 2) + 2(x − 3) = 12x + 6 + 2x − 6 = 14x;\n- bottom: (4x + 2) − 4(x − 3) = 4x + 2 − 4x + 12 = 14.\n- So f(f⁻¹(x)) = 14x ÷ 14 = **x**, as required.\n\n**f⁻¹(5)** = (4 × 5 + 2) ÷ (5 − 3) = 22 ÷ 2 = **11**. Check: f(11) = (3 × 11 + 2) ÷ (11 − 4) = 35 ÷ 7 = 5.\n\n**(c) Why x² on ℝ has no inverse**\n\nAn inverse function exists only when f is **one-to-one**. f(x) = x² is many-to-one: f(−2) = f(2) = 4. Swapping the pairs (−2, 4) and (2, 4) would send 4 to two values, so the inverse relation is not a function.\n\n**Restricting the domain** to x ≥ 0 makes f one-to-one (it passes the horizontal line test there). Its inverse is then f⁻¹(x) = √x, x ≥ 0. (The same idea gives the inverse trigonometric functions.)\n\nThe graph of y = f⁻¹(x) is the **reflection of the graph of y = f(x) in the line y = x**, because every point (a, b) on f becomes the point (b, a) on f⁻¹. Also f⁻¹(f(x)) = x and f(f⁻¹(x)) = x, and f⁻¹(x) does not mean 1 ÷ f(x).",
+  "marking_points": [
+   "(a) Three exclusion rules stated (1 mark)",
+   "(a) (i) Domain all real x except 3 and 4, from factorising (2 marks)",
+   "(a) (ii) Domain [−3, 3] and range [0, 3] (2 marks)",
+   "(a) (iii) Domain x greater than 5 and range all real numbers (2 marks)",
+   "(b) Method: y = f(x) and x made the subject (3 marks)",
+   "(b) f⁻¹(x) = (4x + 2) ÷ (x − 3) with domain x ≠ 3 (range of f) (2 marks)",
+   "(b) f(f⁻¹(x)) simplified to x (2 marks)",
+   "(b) f⁻¹(5) = 11 (1 mark)",
+   "(c) x² is many-to-one, so its inverse relation is not a function (2 marks)",
+   "(c) Restriction to x ≥ 0 gives f⁻¹(x) = √x (1.5 marks)",
+   "(c) Graph of the inverse is the reflection in y = x (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T003",
+  "topic": "1. Relations and Functions",
+  "question": "(a) Let f(x) = 2x + 3 and g(x) = x² − 1. Find f(g(x)) and g(f(x)), evaluate each at x = 1, and hence comment on whether the composition of functions is commutative. Find f⁻¹(x). (6 marks)\n\n(b) Let A = {2, 3, 4} and B = {4, 6, 8, 9}, and let R be the relation \"a divides b\" from A to B.\n\n(i) List the ordered pairs of R and state its domain and range.\n\n(ii) Write down the inverse relation R⁻¹ and state its domain and range.\n\n(iii) State, with reasons, whether R is a function from A to B and whether R⁻¹ is a function. (7 marks)\n\n(c) The function f is defined by f(x) = e^(2x) + 1 for all real x. State the range of f, find f⁻¹(x) and state its domain and range. Explain how this example illustrates that eˣ and ln x are inverse functions. (7 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Composite functions**\n\nThe composite (f ∘ g)(x) = f(g(x)) means \"apply g first, then f\".\n\n- f(g(x)) = 2(x² − 1) + 3 = **2x² + 1**.\n- g(f(x)) = (2x + 3)² − 1 = 4x² + 12x + 9 − 1 = **4x² + 12x + 8**.\n- At x = 1: f(g(1)) = 2 × 1 + 1 = **3**, while g(f(1)) = 4 + 12 + 8 = **24**.\n\nSince 3 ≠ 24, **f ∘ g ≠ g ∘ f**: composition of functions is **not commutative** in general; the order matters.\n\n**Inverse of f:** y = 2x + 3 gives x = (y − 3) ÷ 2, so **f⁻¹(x) = (x − 3) ÷ 2**. Check: f(f⁻¹(x)) = 2 × (x − 3) ÷ 2 + 3 = x.\n\n**(b) The relation \"a divides b\"**\n\n(i) 2 divides 4, 6 and 8; 3 divides 6 and 9; 4 divides 4 and 8. So\n\n- R = {(2, 4), (2, 6), (2, 8), (3, 6), (3, 9), (4, 4), (4, 8)}.\n- Domain = {2, 3, 4}; range = {4, 6, 8, 9}.\n\n(ii) The inverse relation swaps every pair:\n\n- R⁻¹ = {(4, 2), (6, 2), (8, 2), (6, 3), (9, 3), (4, 4), (8, 4)}.\n- Domain of R⁻¹ = range of R = {4, 6, 8, 9}; range of R⁻¹ = domain of R = {2, 3, 4}.\n\n(iii) R is **not a function**: 2 is related to three elements (4, 6 and 8), but a function needs exactly one image for each element. R⁻¹ is **not a function** either: 4 is related to both 2 and 4 (and 6 to both 2 and 3).\n\n**(c) Inverse of f(x) = e^(2x) + 1**\n\ne^(2x) takes every positive value, so the **range of f is y greater than 1**, i.e. (1, ∞).\n\n- y = e^(2x) + 1, so e^(2x) = y − 1.\n- Take natural logarithms: 2x = ln(y − 1), so x = ½ ln(y − 1).\n- **f⁻¹(x) = ½ ln(x − 1)**. Its domain is the range of f: `x > 1`. Its range is the domain of f: **all real numbers**.\n\nf is one-to-one (e^(2x) is always increasing), which is why the inverse exists. The working uses the fact that **ln and the exponential undo each other**: ln(eˣ) = x for all real x, and e^(ln x) = x for x positive. Check: f(f⁻¹(x)) = e^(ln(x − 1)) + 1 = (x − 1) + 1 = x. The graph of ln x is the reflection of the graph of eˣ in the line y = x.",
+  "marking_points": [
+   "(a) f(g(x)) = 2x² + 1 and g(f(x)) = 4x² + 12x + 8 (2 marks)",
+   "(a) Values 3 and 24, and the conclusion that composition is not commutative (2 marks)",
+   "(a) f⁻¹(x) = (x − 3) ÷ 2 (2 marks)",
+   "(b) R listed (7 pairs) with domain and range (2.5 marks)",
+   "(b) R⁻¹ listed, with its domain and range (2 marks)",
+   "(b) R not a function (2 has three images); R⁻¹ not a function (4 has two images) (2.5 marks)",
+   "(c) Range of f is (1, ∞) (1 mark)",
+   "(c) f⁻¹(x) = ½ ln(x − 1) by making x the subject (3 marks)",
+   "(c) Domain x greater than 1 and range all real numbers (1.5 marks)",
+   "(c) eˣ and ln x as inverses: ln(eˣ) = x, e^(ln x) = x, reflection in y = x (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T004",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "(a) Explain what is meant by the statement lim (x → a) f(x) = L, distinguish between the left-hand and right-hand limits of f at x = a, and state the condition for the limit of f at x = a to exist. Illustrate your answer with the function f(x) = |x − 2| ÷ (x − 2) at x = 2. (6 marks)\n\n(b) Evaluate the following limits:\n\n(i) lim (x → 3) (x² − 9) ÷ (x² − 5x + 6)\n\n(ii) lim (x → 4) (√x − 2) ÷ (x − 4)\n\n(iii) lim (h → 0) [(1 + h)⁴ − 1] ÷ h (9 marks)\n\n(c) Evaluate lim (x → ∞) (4x³ − x + 2) ÷ (2x³ + 5x²) and lim (x → ∞) (5x + 3) ÷ (x² + 1), and state the general rule for the limit of a rational function as x → ∞. (5 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Meaning of a limit**\n\n**lim (x → a) f(x) = L** means that f(x) gets as close as we like to L when x is close enough to a, **but not equal to a**. The value f(a) itself does not matter: it may be different from L or not defined at all.\n\n- **Left-hand limit**, lim (x → a⁻) f(x): x approaches a through values less than a.\n- **Right-hand limit**, lim (x → a⁺) f(x): x approaches a through values greater than a.\n- The limit **exists only if both one-sided limits exist and are equal**; their common value is the limit.\n\n**Illustration:** f(x) = |x − 2| ÷ (x − 2).\n\n- For x greater than 2, |x − 2| = x − 2, so f(x) = 1 and the right-hand limit is **1**.\n- For x less than 2, |x − 2| = −(x − 2), so f(x) = −1 and the left-hand limit is **−1**.\n- The one-sided limits differ, so **lim (x → 2) f(x) does not exist** (f(2) is not even defined).\n\n**(b) Limits of the form 0 ÷ 0**\n\nDirect substitution gives 0 ÷ 0 in each case, which is **indeterminate**. We rewrite the expression, cancel the factor causing the zero (allowed because x ≠ a in a limit), then substitute.\n\n(i) **Factorise and cancel:** x² − 9 = (x − 3)(x + 3) and x² − 5x + 6 = (x − 2)(x − 3).\n\n- (x² − 9) ÷ (x² − 5x + 6) = (x + 3) ÷ (x − 2) for x ≠ 3.\n- Limit = (3 + 3) ÷ (3 − 2) = **6**.\n\n(ii) **Rationalise** (multiply top and bottom by the conjugate √x + 2):\n\n- (√x − 2)(√x + 2) = x − 4, so (√x − 2) ÷ (x − 4) = 1 ÷ (√x + 2) for x ≠ 4.\n- Limit = 1 ÷ (√4 + 2) = 1 ÷ 4 = **0.25**.\n\n(iii) **Expand the brackets** (the expansion method): (1 + h)⁴ = 1 + 4h + 6h² + 4h³ + h⁴.\n\n- [(1 + h)⁴ − 1] ÷ h = (4h + 6h² + 4h³ + h⁴) ÷ h = 4 + 6h + 4h² + h³.\n- As h → 0 every term with a power of h vanishes: limit = **4**. (This is the slope of y = x⁴ at x = 1.)\n\n**(c) Limits as x → ∞**\n\nDivide top and bottom by the **highest power of x in the denominator**, and use 1 ÷ xⁿ → 0 for n positive.\n\n- (4x³ − x + 2) ÷ (2x³ + 5x²): divide by x³ to get (4 − 1 ÷ x² + 2 ÷ x³) ÷ (2 + 5 ÷ x), which tends to 4 ÷ 2 = **2**.\n- (5x + 3) ÷ (x² + 1): divide by x² to get (5 ÷ x + 3 ÷ x²) ÷ (1 + 1 ÷ x²), which tends to 0 ÷ 1 = **0**.\n\n**Rule for P(x) ÷ Q(x) as x → ∞:** if the degree of the top is less than the degree of the bottom, the limit is 0; if the degrees are equal, the limit is the ratio of the leading coefficients; if the top has the higher degree, there is no finite limit (it tends to ±∞).",
+  "marking_points": [
+   "(a) Meaning of the limit; the value at a is irrelevant (2 marks)",
+   "(a) Left-hand and right-hand limits; limit exists only when they are equal (2 marks)",
+   "(a) Illustration: one-sided limits 1 and −1, so no limit at x = 2 (2 marks)",
+   "(b) 0 ÷ 0 recognised as indeterminate in each part (1.5 marks)",
+   "(b) (i) Factorised and cancelled; limit 6 (2.5 marks)",
+   "(b) (ii) Rationalised; limit 0.25 (2.5 marks)",
+   "(b) (iii) Expanded (1 + h)⁴; limit 4 (2.5 marks)",
+   "(c) First limit 2 by dividing by x³ (2 marks)",
+   "(c) Second limit 0 by dividing by x² (1.5 marks)",
+   "(c) General rule comparing degrees stated (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T005",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "(a) Explain the expansion method of evaluating limits as x → 0, and write down the standard series expansions of eˣ, sin x, cos x, ln(1 + x) and (1 + x)ⁿ used in the method. (6 marks)\n\n(b) Use the expansion method to evaluate:\n\n(i) lim (x → 0) (e^(2x) − 1 − 2x) ÷ x²\n\n(ii) lim (x → 0) (sin 3x) ÷ x\n\n(iii) lim (x → 0) (1 − cos 2x) ÷ x²\n\n(iv) lim (x → 0) [ln(1 + x) − x] ÷ x²\n\n(v) lim (x → 0) [√(1 + x) − 1 − ½x] ÷ x² (11 marks)\n\n(c) Explain why the standard result lim (x → 0) (sin x) ÷ x = 1 requires x to be measured in radians, and state the value of the limit when x is measured in degrees. (3 marks)",
+  "marks": 20,
+  "model_answer": "**(a) The expansion method**\n\nMany limits as x → 0 give the indeterminate form 0 ÷ 0. In the **expansion method** we replace each function by its series expansion in powers of x, cancel, and then let x → 0:\n\n1. Expand each function far enough to reach the **first non-zero term** after cancelling.\n2. Divide through by the **lowest power of x in the denominator**.\n3. Let x → 0: every remaining term with a positive power of x vanishes.\n\n**Standard series:**\n\n- eˣ = 1 + x + x² ÷ 2! + x³ ÷ 3! + …\n- sin x = x − x³ ÷ 3! + x⁵ ÷ 5! − …\n- cos x = 1 − x² ÷ 2! + x⁴ ÷ 4! − …\n- ln(1 + x) = x − x² ÷ 2 + x³ ÷ 3 − …\n- (1 + x)ⁿ = 1 + nx + n(n − 1)x² ÷ 2! + … (binomial expansion)\n\nWe may replace x by a multiple of x, e.g. e^(2x) = 1 + 2x + (2x)² ÷ 2! + (2x)³ ÷ 3! + … = 1 + 2x + 2x² + 4x³ ÷ 3 + … .\n\n**(b) Evaluations**\n\n(i) e^(2x) − 1 − 2x = 2x² + 4x³ ÷ 3 + … . Dividing by x² gives 2 + 4x ÷ 3 + …, so the limit is **2**.\n\n(ii) sin 3x = 3x − (3x)³ ÷ 3! + … = 3x − 9x³ ÷ 2 + … . Dividing by x gives 3 − 9x² ÷ 2 + …, so the limit is **3**.\n\n(iii) cos 2x = 1 − (2x)² ÷ 2! + (2x)⁴ ÷ 4! − … = 1 − 2x² + 2x⁴ ÷ 3 − … . So 1 − cos 2x = 2x² − 2x⁴ ÷ 3 + …, and dividing by x² gives 2 − 2x² ÷ 3 + …: the limit is **2**.\n\n(iv) ln(1 + x) − x = −x² ÷ 2 + x³ ÷ 3 − … . Dividing by x² gives −½ + x ÷ 3 − …, so the limit is **−½**.\n\n(v) With n = ½: √(1 + x) = 1 + ½x + (½)(−½)x² ÷ 2! + … = 1 + ½x − x² ÷ 8 + … . So √(1 + x) − 1 − ½x = −x² ÷ 8 + …, and the limit is **−1 ÷ 8 = −0.125**.\n\n**(c) Radians**\n\nThe series sin x = x − x³ ÷ 3! + … (and so (sin x) ÷ x = 1 − x² ÷ 6 + … → 1) is derived with x in **radians**; the derivative results d/dx sin x = cos x rest on the same limit. If x is in degrees, then x° = πx ÷ 180 radians, and (sin x°) ÷ x → **π ÷ 180 ≈ 0.01745**, not 1. That is why all calculus with trigonometric functions uses radians.",
+  "marking_points": [
+   "(a) Method: expand, divide by the lowest power, let x → 0 (2.5 marks)",
+   "(a) Five standard series written correctly (3.5 marks)",
+   "(b) Five limits, each with its expansion and correct value (2.2 marks each) (11 marks)",
+   "(c) Series and limit valid only in radians (1.5 marks)",
+   "(c) In degrees the limit is π ÷ 180 ≈ 0.01745 (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T006",
+  "topic": "2. Limits of Functions and the Expansion Method",
+  "question": "(a) State the five limit laws for lim (x → a) of the sum, a constant multiple, the product, the quotient and a power of functions whose limits exist, and use them to evaluate lim (x → 2) (3x² − x + 4). (6 marks)\n\n(b) Two functions are defined by\n\nf(x) = x² + 1 for x less than 2, and f(x) = 3x − 1 for x ≥ 2;\n\ng(x) = 2x + 1 for x less than 1, and g(x) = x² + 3 for x ≥ 1.\n\nFind the left-hand and right-hand limits of f at x = 2 and of g at x = 1, and state whether lim (x → 2) f(x) and lim (x → 1) g(x) exist. (6 marks)\n\n(c) Evaluate:\n\n(i) lim (x → 1) (x⁴ − 1) ÷ (x³ − 1)\n\n(ii) lim (x → 0) [√(4 + x) − 2] ÷ x\n\n(iii) lim (x → ∞) (2x² − 3) ÷ (x − 4x²) (8 marks)",
+  "marks": 20,
+  "model_answer": "**(a) The limit laws**\n\nIf lim f(x) = L and lim g(x) = M both exist as x → a, then:\n\n1. **Sum and difference:** lim [f(x) ± g(x)] = L ± M.\n2. **Constant multiple:** lim [k f(x)] = kL, for a constant k.\n3. **Product:** lim [f(x) g(x)] = LM.\n4. **Quotient:** lim [f(x) ÷ g(x)] = L ÷ M, provided M ≠ 0.\n5. **Power:** lim [f(x)]ⁿ = Lⁿ.\n\nUsing them with lim (x → 2) x = 2 and lim (x → 2) of a constant = that constant:\n\n- lim (x → 2) (3x² − x + 4) = 3 × 2² − 2 + 4 = 12 − 2 + 4 = **14**.\n\nFor polynomials this is the same as direct substitution, because polynomials are continuous.\n\n**(b) One-sided limits**\n\n**f at x = 2:**\n\n- Left-hand limit (x less than 2, use x² + 1): 2² + 1 = **5**.\n- Right-hand limit (x greater than 2, use 3x − 1): 3 × 2 − 1 = **5**.\n- The two are equal, so **lim (x → 2) f(x) exists and equals 5**.\n\n**g at x = 1:**\n\n- Left-hand limit (use 2x + 1): 2 × 1 + 1 = **3**.\n- Right-hand limit (use x² + 3): 1² + 3 = **4**.\n- 3 ≠ 4, so **lim (x → 1) g(x) does not exist** (the graph has a jump at x = 1).\n\n**(c) Evaluations**\n\n(i) Substitution gives 0 ÷ 0. Factorise: x⁴ − 1 = (x − 1)(x + 1)(x² + 1) and x³ − 1 = (x − 1)(x² + x + 1). Cancel (x − 1):\n\n- limit = (1 + 1)(1 + 1) ÷ (1 + 1 + 1) = **4 ÷ 3** (about 1.333).\n\n(ii) Substitution gives 0 ÷ 0. Rationalise with the conjugate √(4 + x) + 2:\n\n- [√(4 + x) − 2][√(4 + x) + 2] = (4 + x) − 4 = x, so the expression equals 1 ÷ [√(4 + x) + 2] for x ≠ 0.\n- limit = 1 ÷ (2 + 2) = **0.25**.\n\n(iii) Divide top and bottom by x², the highest power in the denominator:\n\n- (2 − 3 ÷ x²) ÷ (1 ÷ x − 4) → 2 ÷ (−4) = **−0.5**.\n- The degrees are equal, so the limit is the ratio of the leading coefficients, 2 ÷ (−4).",
+  "marking_points": [
+   "(a) Five limit laws stated, including M ≠ 0 for the quotient (0.8 mark each) (4 marks)",
+   "(a) Limit 14 evaluated with the laws (2 marks)",
+   "(b) f: both one-sided limits 5, so the limit exists (3 marks)",
+   "(b) g: one-sided limits 3 and 4, so no limit (3 marks)",
+   "(c) (i) Factorised and cancelled; 4 ÷ 3 (3 marks)",
+   "(c) (ii) Rationalised; 0.25 (3 marks)",
+   "(c) (iii) Divided by x²; −0.5 (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T007",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "(a) Explain the relationship between the derivative of a function at a point and the slope of the tangent line to its graph at that point. Your answer should refer to the slope of a secant and should state the definition of f′(a). (6 marks)\n\n(b) Find the slope of the curve y = x³ − 2x² + 4 at the point where x = 2, and hence find the equations of the tangent and the normal to the curve at that point. (6 marks)\n\n(c) Differentiate the following with respect to x:\n\n(i) y = 5x⁴ − 3√x + 4 ÷ x³\n\n(ii) y = (x² − 1)(2x + 3), using the product rule\n\n(iii) y = (3x − 1) ÷ (x + 2), using the quotient rule (8 marks)",
+  "marks": 20,
+  "model_answer": "**(a) The derivative as the slope of the tangent**\n\nTake two points on the curve y = f(x): P(a, f(a)) and Q(a + h, f(a + h)). The straight line through them is a **secant**, with slope\n\n- [f(a + h) − f(a)] ÷ h.\n\nAs h → 0, Q slides along the curve towards P, and the secant turns about P until it becomes the **tangent** at P. The slope of the tangent is therefore the limit of the secant slopes:\n\n- **f′(a) = lim (h → 0) [f(a + h) − f(a)] ÷ h**, provided this limit exists.\n\nThis limit is the **derivative** of f at a, written f′(a) (Lagrange's notation) or dy/dx at x = a (Leibniz's notation). When it exists, f is differentiable at a. So the derivative at a point **is** the slope of the tangent there, and it measures the rate of change of y with respect to x. A positive derivative means the curve is rising; negative, falling; zero, a horizontal tangent (stationary point).\n\n**(b) Tangent and normal at x = 2**\n\n- y(2) = 8 − 8 + 4 = **4**, so the point is (2, 4).\n- dy/dx = 3x² − 4x. At x = 2: 3 × 4 − 4 × 2 = 12 − 8 = **4**. The slope of the curve at (2, 4) is 4.\n- **Tangent:** y − 4 = 4(x − 2), i.e. **y = 4x − 4**.\n- **Normal:** perpendicular to the tangent, so its slope is −1 ÷ 4 (the product of the slopes is −1). y − 4 = −¼(x − 2), i.e. 4y − 16 = −x + 2, so **x + 4y = 18**.\n\n**(c) Derivatives**\n\n(i) Write the terms as powers: y = 5x⁴ − 3x^0.5 + 4x⁻³. By the power rule (d/dx xⁿ = nxⁿ⁻¹):\n\n- dy/dx = 20x³ − 1.5x^(−0.5) − 12x⁻⁴ = **20x³ − 3 ÷ (2√x) − 12 ÷ x⁴**.\n\n(ii) **Product rule** (uv)′ = u′v + uv′ with u = x² − 1, v = 2x + 3:\n\n- dy/dx = 2x(2x + 3) + 2(x² − 1) = 4x² + 6x + 2x² − 2 = **6x² + 6x − 2**.\n\n(iii) **Quotient rule** (u ÷ v)′ = (u′v − uv′) ÷ v² with u = 3x − 1, v = x + 2:\n\n- dy/dx = [3(x + 2) − (3x − 1)(1)] ÷ (x + 2)² = (3x + 6 − 3x + 1) ÷ (x + 2)² = **7 ÷ (x + 2)²**.\n\nNote: the derivative of a product is not the product of the derivatives, and in the quotient rule the order u′v − uv′ matters.",
+  "marking_points": [
+   "(a) Secant slope [f(a + h) − f(a)] ÷ h explained (2 marks)",
+   "(a) As h → 0 the secant becomes the tangent (2 marks)",
+   "(a) Definition of f′(a) as the limit; derivative = slope = rate of change (2 marks)",
+   "(b) Point (2, 4) and slope 4 (2 marks)",
+   "(b) Tangent y = 4x − 4 (2 marks)",
+   "(b) Normal x + 4y = 18 using slope −1 ÷ 4 (2 marks)",
+   "(c) (i) 20x³ − 3 ÷ (2√x) − 12 ÷ x⁴ (2.5 marks)",
+   "(c) (ii) Product rule applied; 6x² + 6x − 2 (2.5 marks)",
+   "(c) (iii) Quotient rule applied; 7 ÷ (x + 2)² (3 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T008",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "(a) Explain what is meant by the composite function f ∘ g. Given f(x) = x² + 1 and g(x) = 2x − 3, find (f ∘ g)(x) and (g ∘ f)(x), and evaluate each at x = 2. (5 marks)\n\n(b) State the chain rule, and use it to differentiate:\n\n(i) y = (4x² − 3)⁶\n\n(ii) y = √(2x² + 5)\n\n(iii) y = x³(x² + 1)⁴, giving your answer in factorised form. (9 marks)\n\n(c) A body moves in a straight line so that its distance s metres from a fixed point after t seconds is s = 2t³ − 15t² + 36t. Find its velocity and acceleration at time t, the times at which it is momentarily at rest, and its acceleration and position at each of those times. Explain why d²s/dt² is not the same as (ds/dt)². (6 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Composite functions**\n\nThe **composite** (f ∘ g)(x) = f(g(x)): apply g first, then apply f to the result. Its domain is the set of x in the domain of g for which g(x) is in the domain of f.\n\n- (f ∘ g)(x) = f(2x − 3) = (2x − 3)² + 1 = **4x² − 12x + 10**. At x = 2: 16 − 24 + 10 = **2**.\n- (g ∘ f)(x) = g(x² + 1) = 2(x² + 1) − 3 = **2x² − 1**. At x = 2: 8 − 1 = **7**.\n\nSince 2 ≠ 7, f ∘ g ≠ g ∘ f in general.\n\n**(b) The chain rule**\n\nIf y = f(u) and u = g(x), then **dy/dx = dy/du × du/dx**; equivalently [f(g(x))]′ = f′(g(x)) · g′(x). In words: differentiate the outer function, leaving the inside alone, then multiply by the derivative of the inside. Power form: d/dx [g(x)]ⁿ = n[g(x)]ⁿ⁻¹ g′(x).\n\n(i) Let u = 4x² − 3, so y = u⁶. dy/dx = 6u⁵ × 8x = **48x(4x² − 3)⁵**.\n\n(ii) y = (2x² + 5)^0.5. dy/dx = ½(2x² + 5)^(−0.5) × 4x = **2x ÷ √(2x² + 5)**.\n\n(iii) Product rule with the chain rule:\n\n- dy/dx = 3x²(x² + 1)⁴ + x³ × 4(x² + 1)³ × 2x = 3x²(x² + 1)⁴ + 8x⁴(x² + 1)³.\n- Take out x²(x² + 1)³: dy/dx = x²(x² + 1)³[3(x² + 1) + 8x²] = **x²(x² + 1)³(11x² + 3)**.\n\n**(c) Motion**\n\n- **Velocity** v = ds/dt = 6t² − 30t + 36 = 6(t² − 5t + 6) = 6(t − 2)(t − 3) metres per second.\n- **Acceleration** a = d²s/dt² = **12t − 30** metres per second squared.\n- **At rest** when v = 0: **t = 2 s and t = 3 s**.\n- At t = 2: a = 12 × 2 − 30 = **−6** metres per second squared; position s = 2 × 8 − 15 × 4 + 36 × 2 = 16 − 60 + 72 = **28 m**.\n- At t = 3: a = 12 × 3 − 30 = **6** metres per second squared; position s = 2 × 27 − 15 × 9 + 36 × 3 = 54 − 135 + 108 = **27 m**.\n\nd²s/dt² is the **second derivative**, the rate of change of the velocity; (ds/dt)² is the square of the velocity. They are different: here at t = 2, d²s/dt² = −6 but (ds/dt)² = 0. (For y = x³, d²y/dx² = 6x but (dy/dx)² = 9x⁴.)",
+  "marking_points": [
+   "(a) Meaning of f ∘ g (g first, then f) (1 mark)",
+   "(a) (f ∘ g)(x) = 4x² − 12x + 10 and value 2 (2 marks)",
+   "(a) (g ∘ f)(x) = 2x² − 1 and value 7 (2 marks)",
+   "(b) Chain rule stated (1.5 marks)",
+   "(b) (i) 48x(4x² − 3)⁵ (2 marks)",
+   "(b) (ii) 2x ÷ √(2x² + 5) (2 marks)",
+   "(b) (iii) Product and chain rules; factorised x²(x² + 1)³(11x² + 3) (3.5 marks)",
+   "(c) Velocity 6(t − 2)(t − 3) and acceleration 12t − 30 (2 marks)",
+   "(c) At rest at t = 2 and t = 3, with accelerations −6 and 6 (2 marks)",
+   "(c) Positions 28 m and 27 m (1 mark)",
+   "(c) d²s/dt² is not (ds/dt)², with an illustration (1 mark)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T009",
+  "topic": "3. Differentiation Formulae, the Chain Rule and Higher Derivatives",
+  "question": "(a) State the constant, power, constant multiple, sum, product and quotient rules of differentiation. (6 marks)\n\n(b) Differentiate with respect to x, simplifying your answers:\n\n(i) y = (x² + 3)⁴ ÷ (2x − 1)\n\n(ii) y = x√(1 + x²) (6 marks)\n\n(c) For the curve y = x³ − 3x² − 9x + 5, find the coordinates of the points at which\n\n(i) the tangent is parallel to the x-axis;\n\n(ii) the slope of the tangent is 15. (5 marks)\n\n(d) If y = 1 ÷ (1 + x), find dy/dx, d²y/dx² and d³y/dx³. (3 marks)",
+  "marks": 20,
+  "model_answer": "**(a) The differentiation formulae** (u and v are functions of x, u′ = du/dx, v′ = dv/dx)\n\n| Rule | Function | Derivative |\n|---|---|---|\n| Constant | y = c | 0 |\n| Power (any real n) | y = xⁿ | nxⁿ⁻¹ |\n| Constant multiple | y = k f(x) | k f′(x) |\n| Sum and difference | y = u ± v | u′ ± v′ |\n| Product | y = uv | u′v + uv′ |\n| Quotient | y = u ÷ v | (u′v − uv′) ÷ v² |\n\n**(b) Derivatives**\n\n(i) Quotient rule with u = (x² + 3)⁴, u′ = 4(x² + 3)³ × 2x = 8x(x² + 3)³ (chain rule), v = 2x − 1, v′ = 2:\n\n- dy/dx = [8x(x² + 3)³(2x − 1) − 2(x² + 3)⁴] ÷ (2x − 1)².\n- Take out 2(x² + 3)³: the bracket is 4x(2x − 1) − (x² + 3) = 8x² − 4x − x² − 3 = 7x² − 4x − 3.\n- **dy/dx = 2(x² + 3)³(7x² − 4x − 3) ÷ (2x − 1)²**.\n\n(ii) Product rule with u = x, v = (1 + x²)^0.5, v′ = ½(1 + x²)^(−0.5) × 2x = x ÷ √(1 + x²):\n\n- dy/dx = √(1 + x²) + x² ÷ √(1 + x²) = [(1 + x²) + x²] ÷ √(1 + x²) = **(1 + 2x²) ÷ √(1 + x²)**.\n\n**(c) Points with a given slope**\n\ndy/dx = 3x² − 6x − 9.\n\n(i) Tangent parallel to the x-axis means slope 0: 3x² − 6x − 9 = 0, so x² − 2x − 3 = 0, (x − 3)(x + 1) = 0, x = 3 or x = −1.\n\n- y(3) = 27 − 27 − 27 + 5 = −22; y(−1) = −1 − 3 + 9 + 5 = 10.\n- Points: **(3, −22) and (−1, 10)**.\n\n(ii) Slope 15: 3x² − 6x − 9 = 15, so 3x² − 6x − 24 = 0, x² − 2x − 8 = 0, (x − 4)(x + 2) = 0, x = 4 or x = −2.\n\n- y(4) = 64 − 48 − 36 + 5 = −15; y(−2) = −8 − 12 + 18 + 5 = 3.\n- Points: **(4, −15) and (−2, 3)**.\n\n**(d) Higher derivatives** of y = (1 + x)⁻¹\n\n- dy/dx = −(1 + x)⁻² = **−1 ÷ (1 + x)²**.\n- d²y/dx² = 2(1 + x)⁻³ = **2 ÷ (1 + x)³**.\n- d³y/dx³ = −6(1 + x)⁻⁴ = **−6 ÷ (1 + x)⁴**.",
+  "marking_points": [
+   "(a) Six rules stated correctly (1 mark each) (6 marks)",
+   "(b) (i) Quotient and chain rules; 2(x² + 3)³(7x² − 4x − 3) ÷ (2x − 1)² (3.5 marks)",
+   "(b) (ii) Product rule; (1 + 2x²) ÷ √(1 + x²) (2.5 marks)",
+   "(c) dy/dx = 3x² − 6x − 9 (1 mark)",
+   "(c) (i) Points (3, −22) and (−1, 10) (2 marks)",
+   "(c) (ii) Points (4, −15) and (−2, 3) (2 marks)",
+   "(d) Three derivatives (1 mark each) (3 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T010",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "(a) Distinguish between an explicit function and an implicit function, giving an example of each, and describe the method of implicit differentiation. (5 marks)\n\n(b) Show that the point (1, 2) lies on the curve x² − 3xy + y² = −1. Find dy/dx in terms of x and y, and hence find the equations of the tangent and the normal to the curve at (1, 2). (9 marks)\n\n(c) If x² + y² = 16, show that d²y/dx² = −16 ÷ y³, and find its value at the point (0, 4). (6 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Explicit and implicit functions**\n\nA function is **explicit** when y is given directly in terms of x, e.g. y = x³ + 2x. It is **implicit** when x and y are mixed in an equation that is not solved for y, e.g. x² + y² = 25 or x³ + y³ = 3xy.\n\n**Method of implicit differentiation:**\n\n1. Differentiate **every term on both sides** with respect to x.\n2. For a term in y use the chain rule: d/dx [g(y)] = g′(y) dy/dx, e.g. d/dx (y²) = 2y dy/dx.\n3. For a product of x and y use the product rule: d/dx (xy) = y + x dy/dx.\n4. Collect the dy/dx terms on one side and solve for dy/dx.\n\n**(b) The curve x² − 3xy + y² = −1**\n\n**On the curve:** 1² − 3(1)(2) + 2² = 1 − 6 + 4 = −1. ✓\n\nDifferentiate term by term (−3xy needs the product rule):\n\n- 2x − 3(y + x dy/dx) + 2y dy/dx = 0\n- 2x − 3y − 3x dy/dx + 2y dy/dx = 0\n- dy/dx (2y − 3x) = 3y − 2x\n- **dy/dx = (3y − 2x) ÷ (2y − 3x)**\n\nAt (1, 2): dy/dx = (6 − 2) ÷ (4 − 3) = 4 ÷ 1 = **4**.\n\n- **Tangent:** y − 2 = 4(x − 1), i.e. **y = 4x − 2**.\n- **Normal:** slope −1 ÷ 4. y − 2 = −¼(x − 1), i.e. 4y − 8 = −x + 1, so **x + 4y = 9**.\n\n**(c) Second derivative for x² + y² = 16**\n\nFirst derivative: 2x + 2y dy/dx = 0, so **dy/dx = −x ÷ y**.\n\nDifferentiate again (quotient rule), then substitute dy/dx = −x ÷ y:\n\n- d²y/dx² = −[1 · y − x dy/dx] ÷ y² = −[y − x(−x ÷ y)] ÷ y² = −[y + x² ÷ y] ÷ y² = −(y² + x²) ÷ y³.\n- Since x² + y² = 16: **d²y/dx² = −16 ÷ y³**.\n\nAt (0, 4): d²y/dx² = −16 ÷ 4³ = −16 ÷ 64 = **−0.25**. It is negative, so the upper half of the circle bends downwards there (the top of the circle).",
+  "marking_points": [
+   "(a) Explicit and implicit distinguished with examples (2 marks)",
+   "(a) Method: differentiate both sides, chain rule on y terms, product rule, solve (3 marks)",
+   "(b) (1, 2) shown to lie on the curve (1 mark)",
+   "(b) Implicit differentiation with the product rule on 3xy (3 marks)",
+   "(b) dy/dx = (3y − 2x) ÷ (2y − 3x) and value 4 at (1, 2) (2 marks)",
+   "(b) Tangent y = 4x − 2 (1.5 marks)",
+   "(b) Normal x + 4y = 9 (1.5 marks)",
+   "(c) dy/dx = −x ÷ y (1 mark)",
+   "(c) Second differentiation with dy/dx substituted (3 marks)",
+   "(c) Use of x² + y² = 16 to get −16 ÷ y³; value −0.25 at (0, 4) (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T011",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "(a) State Rolle's theorem and the mean value theorem (law of the mean), explain the geometric meaning of each, and show by an example that Rolle's theorem fails if one of its conditions is not met. (7 marks)\n\n(b) Verify Rolle's theorem for f(x) = x² − 6x + 8 on the interval [2, 4]. (3 marks)\n\n(c) Verify the mean value theorem for f(x) = x³ − x on the interval [0, 3], and find the value of c. (5 marks)\n\n(d) Use the law of the mean to show that 1 ÷ 20 is less than √82 − 9, and √82 − 9 is less than 1 ÷ 18. (5 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Rolle's theorem and the mean value theorem**\n\n**Rolle's theorem.** If f is (1) **continuous** on the closed interval [a, b], (2) **differentiable** on the open interval (a, b), and (3) **f(a) = f(b)**, then there is at least one number c with `a < c < b` such that **f′(c) = 0**.\n\n**Geometric meaning:** a smooth curve that starts and ends at the same height has at least one horizontal tangent in between.\n\n**Mean value theorem (law of the mean).** If f is **continuous on [a, b]** and **differentiable on (a, b)**, then there is at least one c with `a < c < b` such that\n\n- **f′(c) = [f(b) − f(a)] ÷ (b − a)**, or equivalently f(b) = f(a) + (b − a) f′(c).\n\n**Geometric meaning:** somewhere between a and b the tangent is **parallel to the chord** joining (a, f(a)) and (b, f(b)). Rolle's theorem is the special case f(a) = f(b) (the chord is horizontal).\n\n**Failure example:** f(x) = |x| on [−1, 1] has f(−1) = f(1) = 1, but f′(x) is −1 or 1 and never 0. Rolle's theorem does not apply because |x| is **not differentiable at x = 0**. The theorem says c exists; it does not say c is unique.\n\n**(b) Rolle's theorem for x² − 6x + 8 on [2, 4]**\n\n- f is a polynomial, so it is continuous on [2, 4] and differentiable on (2, 4).\n- f(2) = 4 − 12 + 8 = 0 and f(4) = 16 − 24 + 8 = 0, so f(2) = f(4).\n- f′(c) = 2c − 6 = 0 gives **c = 3**, which lies in (2, 4). The theorem is verified.\n\n**(c) Mean value theorem for x³ − x on [0, 3]**\n\n- f is a polynomial, so the conditions hold.\n- f(0) = 0 and f(3) = 27 − 3 = 24. Chord slope = (24 − 0) ÷ (3 − 0) = **8**.\n- f′(c) = 3c² − 1 = 8, so c² = 3 and c = ±√3.\n- Only the positive root lies in (0, 3): **c = √3 ≈ 1.732**. The theorem is verified.\n\n**(d) Estimate of √82 − 9**\n\nTake f(x) = √x on [81, 82]. It is continuous there and differentiable on (81, 82), with f′(x) = 1 ÷ (2√x). By the law of the mean, for some c with `81 < c < 82`:\n\n- √82 − √81 = (82 − 81) f′(c) = 1 ÷ (2√c), i.e. √82 − 9 = 1 ÷ (2√c).\n- Since 81 is less than c, which is less than 82 (and 82 is less than 100), we have 9 less than √c, which is less than 10.\n- So 2√c lies between 18 and 20, and 1 ÷ (2√c) lies between 1 ÷ 20 and 1 ÷ 18.\n\nTherefore **1 ÷ 20 is less than √82 − 9, which is less than 1 ÷ 18** (0.05 and 0.0556). Check: √82 − 9 ≈ 0.0554.",
+  "marking_points": [
+   "(a) Rolle's theorem with its three conditions (2 marks)",
+   "(a) Mean value theorem with its two conditions and formula (2 marks)",
+   "(a) Geometric meanings (horizontal tangent; tangent parallel to chord) (1.5 marks)",
+   "(a) Failure example |x| on [−1, 1] (1.5 marks)",
+   "(b) Conditions checked, f(2) = f(4) = 0, c = 3 (3 marks)",
+   "(c) Chord slope 8 (2 marks)",
+   "(c) 3c² − 1 = 8 solved; c = √3 ≈ 1.732 chosen as the root inside (0, 3) (3 marks)",
+   "(d) f(x) = √x on [81, 82] and √82 − 9 = 1 ÷ (2√c) (2.5 marks)",
+   "(d) Bounds 9 and 10 for √c giving 1 ÷ 20 and 1 ÷ 18 (2.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T012",
+  "topic": "4. Implicit Differentiation and the Law of the Mean",
+  "question": "(a) Find dy/dx for the curve x³ + y³ = 9xy. Verify that the point (2, 4) lies on the curve and find the equation of the tangent there. (8 marks)\n\n(b) Given that x²y + y³ = 10, find the value of dy/dx at the point (1, 2). (5 marks)\n\n(c) Use the mean value theorem to show that, for every positive x, x ÷ (1 + x) is less than ln(1 + x), and ln(1 + x) is less than x. Check the result when x = 0.5. (7 marks)",
+  "marks": 20,
+  "model_answer": "**(a) The curve x³ + y³ = 9xy**\n\n**On the curve:** 2³ + 4³ = 8 + 64 = 72 and 9 × 2 × 4 = 72. ✓\n\nDifferentiate both sides with respect to x (product rule on 9xy):\n\n- 3x² + 3y² dy/dx = 9y + 9x dy/dx\n- dy/dx (3y² − 9x) = 9y − 3x²\n- Divide by 3: **dy/dx = (3y − x²) ÷ (y² − 3x)**.\n\nAt (2, 4): dy/dx = (12 − 4) ÷ (16 − 6) = 8 ÷ 10 = **0.8**.\n\n**Tangent:** y − 4 = 0.8(x − 2). Multiply by 5: 5y − 20 = 4x − 8, so **4x − 5y + 12 = 0** (or y = 0.8x + 2.4).\n\n**(b) x²y + y³ = 10 at (1, 2)**\n\nCheck: 1 × 2 + 8 = 10 ✓. Differentiate (product rule on x²y):\n\n- 2xy + x² dy/dx + 3y² dy/dx = 0\n- dy/dx (x² + 3y²) = −2xy\n- dy/dx = −2xy ÷ (x² + 3y²)\n\nAt (1, 2): dy/dx = −2 × 1 × 2 ÷ (1 + 12) = **−4 ÷ 13** ≈ −0.3077.\n\n**(c) Bounds for ln(1 + x)**\n\nTake f(t) = ln t on the interval [1, 1 + x], x positive. f is continuous on the interval and differentiable inside it, with f′(t) = 1 ÷ t. By the mean value theorem there is a c with `1 < c < 1 + x` such that\n\n- ln(1 + x) − ln 1 = (1 + x − 1) f′(c), i.e. **ln(1 + x) = x ÷ c**.\n\nSince c lies between 1 and 1 + x:\n\n- c is greater than 1, so x ÷ c is less than x: **ln(1 + x) is less than x**;\n- c is less than 1 + x, so x ÷ c is greater than x ÷ (1 + x): **ln(1 + x) is greater than x ÷ (1 + x)**.\n\n**Check at x = 0.5:** x ÷ (1 + x) = 0.5 ÷ 1.5 = 0.3333; ln 1.5 = 0.4055; x = 0.5. Indeed 0.3333 is less than 0.4055, which is less than 0.5.\n\nThis is a use of the law of the mean for **estimates**: the unknown c is trapped between the end points, which bounds the value.",
+  "marking_points": [
+   "(a) (2, 4) shown to lie on the curve (1 mark)",
+   "(a) Implicit differentiation with the product rule on 9xy (3 marks)",
+   "(a) dy/dx = (3y − x²) ÷ (y² − 3x) and 0.8 at (2, 4) (2 marks)",
+   "(a) Tangent 4x − 5y + 12 = 0 (2 marks)",
+   "(b) Implicit differentiation of x²y + y³ = 10 (3 marks)",
+   "(b) dy/dx = −4 ÷ 13 at (1, 2) (2 marks)",
+   "(c) ln t on [1, 1 + x] with conditions; ln(1 + x) = x ÷ c (3 marks)",
+   "(c) Both inequalities from 1 less than c less than 1 + x (3 marks)",
+   "(c) Numerical check at x = 0.5 (1 mark)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T013",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "The function f is defined by f(x) = x³ − 6x² + 9x + 2.\n\n(a) Find the intervals on which f is increasing and the interval on which it is decreasing. (4 marks)\n\n(b) Find the stationary points of f and determine their nature using the second derivative test. (5 marks)\n\n(c) Find the point of inflection and describe the concavity of the curve on each side of it. (4 marks)\n\n(d) Find the absolute maximum and absolute minimum values of f on the closed interval [−1, 5], and explain why the end points of the interval must be examined. (7 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Increasing and decreasing**\n\nf is increasing where f′(x) is positive and decreasing where f′(x) is negative (a consequence of the law of the mean).\n\n- f′(x) = 3x² − 12x + 9 = 3(x² − 4x + 3) = **3(x − 1)(x − 3)**, which is zero at x = 1 and x = 3.\n- Test values: f′(0) = 9 (positive), f′(2) = 12 − 24 + 9 = −3 (negative), f′(4) = 48 − 48 + 9 = 9 (positive).\n\n| Interval | x less than 1 | between 1 and 3 | x greater than 3 |\n|---|---|---|---|\n| Sign of f′(x) | + | − | + |\n| f is | increasing | decreasing | increasing |\n\nSo f is **increasing for x less than 1 and for x greater than 3**, and **decreasing on (1, 3)**.\n\n**(b) Stationary points and their nature**\n\nStationary points are where f′(x) = 0: **x = 1 and x = 3**. f″(x) = 6x − 12.\n\n- x = 1: f(1) = 1 − 6 + 9 + 2 = 6; f″(1) = 6 − 12 = −6, negative: **local maximum at (1, 6)**.\n- x = 3: f(3) = 27 − 54 + 27 + 2 = 2; f″(3) = 18 − 12 = 6, positive: **local minimum at (3, 2)**.\n\n(The first derivative test agrees: f′ changes from + to − at x = 1 and from − to + at x = 3.)\n\n**(c) Point of inflection**\n\nf″(x) = 6x − 12 = 0 at x = 2, and f″ changes sign there (negative for x less than 2, positive for x greater than 2), so the concavity changes.\n\n- f(2) = 8 − 24 + 18 + 2 = 4: **point of inflection at (2, 4)**.\n- **Concave down** (f″ negative, bending like a cap ∩) for x less than 2; **concave up** (f″ positive, like a cup ∪) for x greater than 2.\n- Check with the cubic rule x = −b ÷ (3a) = 6 ÷ 3 = 2.\n\n**(d) Absolute extrema on [−1, 5]**\n\nA continuous function on a closed interval has an absolute maximum and minimum. Evaluate f at the critical points inside the interval **and at the end points**:\n\n| x | −1 | 1 | 3 | 5 |\n|---|---|---|---|---|\n| f(x) | −14 | 6 | 2 | 22 |\n\n- f(−1) = −1 − 6 − 9 + 2 = −14; f(5) = 125 − 150 + 45 + 2 = 22.\n- **Absolute maximum = 22 at x = 5**; **absolute minimum = −14 at x = −1**.\n\nThe end points must be examined because the largest or smallest value on a closed interval may occur at an end point, where f′ need not be zero. Here both absolute extrema are at end points: the local maximum 6 is **not** the absolute maximum, and the local minimum 2 is not the absolute minimum.",
+  "marking_points": [
+   "(a) f′(x) = 3(x − 1)(x − 3) with zeros 1 and 3 (1.5 marks)",
+   "(a) Sign test giving increasing for x less than 1 and x greater than 3, decreasing on (1, 3) (2.5 marks)",
+   "(b) Stationary points x = 1 and x = 3 (1 mark)",
+   "(b) f″(1) = −6: maximum (1, 6) (2 marks)",
+   "(b) f″(3) = 6: minimum (3, 2) (2 marks)",
+   "(c) f″ = 0 at x = 2 with a change of sign (2 marks)",
+   "(c) Inflection (2, 4); concave down for x less than 2, up for x greater than 2 (2 marks)",
+   "(d) f evaluated at −1, 1, 3 and 5 (3 marks)",
+   "(d) Absolute maximum 22 at x = 5 and absolute minimum −14 at x = −1 (2 marks)",
+   "(d) Reason for checking end points; local extrema are not the absolute ones here (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T014",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "(a) Explain what is meant by a critical point and a stationary point of a function, state the first derivative test for a local maximum and a local minimum, and explain, with examples, why the second derivative test fails when f″(c) = 0. (8 marks)\n\n(b) For the curve y = x⁴ − 4x³:\n\n(i) find the stationary points and determine their nature;\n\n(ii) find the points of inflection;\n\n(iii) state the intervals on which the function is increasing and decreasing. (12 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Critical points and the tests**\n\n- A **critical point** of f is a number c in the domain where **f′(c) = 0** or **f′(c) does not exist**. Points where f′(c) = 0 are called **stationary points**: the tangent is horizontal. (f(x) = |x| has a critical point at 0 because f′(0) does not exist.)\n- f has a **local maximum** at c if f(c) ≥ f(x) for all x near c, and a **local minimum** if f(c) ≤ f(x) for all x near c. These occur only at critical points.\n\n**First derivative test** at a critical point c:\n\n1. f′ changes from **+ to −**: local **maximum**.\n2. f′ changes from **− to +**: local **minimum**.\n3. f′ does **not change sign**: neither (for example, a stationary point of inflection).\n\n**Second derivative test** at a stationary point c: f″(c) negative gives a maximum; f″(c) positive gives a minimum; **f″(c) = 0: the test fails**. It fails because a zero second derivative is consistent with every outcome: at x = 0 the functions x⁴, −x⁴ and x³ all have f′(0) = 0 and f″(0) = 0, yet x⁴ has a **minimum**, −x⁴ has a **maximum** and x³ has a **point of inflection**. In that case use the first derivative test.\n\n**(b) The curve y = x⁴ − 4x³**\n\n(i) **Stationary points.** dy/dx = 4x³ − 12x² = **4x²(x − 3)**, which is zero at **x = 0 and x = 3**. d²y/dx² = 12x² − 24x = 12x(x − 2).\n\n- x = 3: y = 81 − 108 = −27; d²y/dx² = 108 − 72 = 36, positive: **minimum at (3, −27)**.\n- x = 0: y = 0; d²y/dx² = 0, so the **second derivative test fails**. Use the first derivative test: dy/dx = 4x²(x − 3). Just left of 0 (x = −1): 4(1)(−4) = −16, negative. Just right of 0 (x = 1): 4(1)(−2) = −8, negative. dy/dx does **not change sign**, so (0, 0) is **neither a maximum nor a minimum: it is a stationary point of inflection**.\n\n(ii) **Points of inflection.** d²y/dx² = 12x(x − 2) = 0 at x = 0 and x = 2. Check the sign of d²y/dx²:\n\n| x | less than 0 | between 0 and 2 | greater than 2 |\n|---|---|---|---|\n| Sign of d²y/dx² | + | − | + |\n| Concavity | up | down | up |\n\nThe concavity changes at both, so the points of inflection are **(0, 0)** and **(2, −16)**, since y(2) = 16 − 32 = −16. (Test values: d²y/dx² at x = −1, 1 and 3 is 36, −12 and 36.)\n\n(iii) **Increasing and decreasing.** 4x² is never negative, so the sign of dy/dx is the sign of (x − 3):\n\n- dy/dx negative for x less than 3 (except x = 0, where it is zero): **decreasing for x less than 3**;\n- dy/dx positive for x greater than 3 (at x = 4 it is 64): **increasing for x greater than 3**.\n\nA zero derivative at the single point x = 0 does not stop the function from decreasing through it.",
+  "marking_points": [
+   "(a) Critical point and stationary point defined (2 marks)",
+   "(a) First derivative test, three cases (3 marks)",
+   "(a) Second derivative test fails at f″(c) = 0, shown with x⁴, −x⁴ and x³ (3 marks)",
+   "(b) (i) dy/dx = 4x²(x − 3); stationary points x = 0 and x = 3 (2 marks)",
+   "(b) (i) Minimum (3, −27) by the second derivative test (2 marks)",
+   "(b) (i) At x = 0 the test fails; first derivative test gives a stationary point of inflection (3 marks)",
+   "(b) (ii) Inflections (0, 0) and (2, −16) with sign changes of d²y/dx² (3 marks)",
+   "(b) (iii) Decreasing for x less than 3, increasing for x greater than 3 (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T015",
+  "topic": "5. Increasing and Decreasing Functions, Maxima, Minima and Concavity",
+  "question": "(a) Outline the steps used to solve an applied maximum or minimum problem with the derivative. (4 marks)\n\n(b) An open box is made from a rectangular sheet of metal 24 cm long and 9 cm wide by cutting equal squares of side x cm from each corner and folding up the sides. Show that the volume of the box is V = 4x³ − 66x² + 216x cm³, state the range of possible values of x, and find the value of x that gives the greatest volume. Find this volume and confirm that it is a maximum. (8 marks)\n\n(c) Company P (illustrative data) sells q units of a product a month at a price of p = 200 − 2q thousand naira per unit. Its total monthly cost is C = 40q + 1,000 thousand naira.\n\n(i) Find the output that maximises monthly profit, and find the maximum profit and the price charged at that output.\n\n(ii) Find the output that maximises revenue and the profit at that output, and comment on the two answers. (8 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Steps in applied optimisation**\n\n1. Name the variables (and draw a diagram if it helps).\n2. Write the quantity to be maximised or minimised as a function of **one** variable.\n3. State the domain of that variable (what values make sense).\n4. Differentiate, set the derivative to zero and solve.\n5. Confirm a maximum or minimum (second derivative test, first derivative test, or by comparing with the end points).\n6. Answer the question actually asked, with units.\n\n**(b) The open box**\n\nAfter cutting squares of side x from each corner, the base is (24 − 2x) cm by (9 − 2x) cm and the height is x cm.\n\n- V = x(24 − 2x)(9 − 2x). Since (24 − 2x)(9 − 2x) = 216 − 48x − 18x + 4x² = 216 − 66x + 4x², we get **V = 4x³ − 66x² + 216x**.\n- **Range:** the width 9 − 2x must be positive, so `0 < x < 4.5`.\n- dV/dx = 12x² − 132x + 216 = 12(x² − 11x + 18) = **12(x − 2)(x − 9)**. dV/dx = 0 at x = 2 or x = 9; only **x = 2** lies in the range.\n- d²V/dx² = 24x − 132; at x = 2: 48 − 132 = **−84**, negative, so V is a **maximum**.\n- **Maximum volume** = 2 × (24 − 4) × (9 − 4) = 2 × 20 × 5 = **200 cm³**.\n\n**(c) Company P** (all money in thousand naira, ₦'000)\n\nRevenue R = pq = (200 − 2q)q = 200q − 2q². Profit = R − C = 200q − 2q² − 40q − 1,000 = **160q − 2q² − 1,000**.\n\n(i) d(Profit)/dq = 160 − 4q = 0 gives **q = 40 units**. The second derivative is −4, negative, so this is a maximum.\n\n- Maximum profit = 160 × 40 − 2 × 1,600 − 1,000 = 6,400 − 3,200 − 1,000 = **2,200** (₦'000), i.e. ₦2.2 million a month.\n- Price = 200 − 2 × 40 = **120** (₦'000 per unit).\n\n(ii) dR/dq = 200 − 4q = 0 gives **q = 50 units** (d²R/dq² = −4, a maximum).\n\n- Maximum revenue = 200 × 50 − 2 × 2,500 = 10,000 − 5,000 = **5,000** (₦'000).\n- Profit at q = 50 = 160 × 50 − 2 × 2,500 − 1,000 = 8,000 − 5,000 − 1,000 = **2,000** (₦'000).\n\n**Comment:** the revenue-maximising output (50) is larger than the profit-maximising output (40). Producing the extra 10 units raises revenue but adds more to cost than to revenue, so profit falls from 2,200 to 2,000. The firm should choose the output that maximises the objective it actually cares about, here profit.",
+  "marking_points": [
+   "(a) Six steps of applied optimisation (4 marks)",
+   "(b) Volume expression derived (2 marks)",
+   "(b) Range 0 to 4.5 (1 mark)",
+   "(b) dV/dx = 12(x − 2)(x − 9); x = 2 chosen (2 marks)",
+   "(b) d²V/dx² = −84 confirms a maximum (1.5 marks)",
+   "(b) Maximum volume 200 cm³ (1.5 marks)",
+   "(c) Profit function 160q − 2q² − 1,000 (2 marks)",
+   "(c) q = 40 with maximum confirmed (1.5 marks)",
+   "(c) Maximum profit 2,200 (₦'000) and price 120 (₦'000) (1.5 marks)",
+   "(c) Revenue maximised at q = 50; revenue 5,000 and profit 2,000 (₦'000) (2 marks)",
+   "(c) Comment comparing the two outputs (1 mark)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T016",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "(a) Write down the derivatives of the six trigonometric functions, use the quotient rule to show that d/dx (tan x) = sec²x, and explain why x must be measured in radians. (6 marks)\n\n(b) Differentiate with respect to x:\n\n(i) y = cos(4x² − 1)\n\n(ii) y = sin²3x\n\n(iii) y = x³ tan x\n\n(iv) y = sec 2x (9 marks)\n\n(c) Show that y = A cos 3x + B sin 3x, where A and B are constants, satisfies the differential equation d²y/dx² + 9y = 0. (5 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Derivatives of the trigonometric functions** (x in radians)\n\n| y | dy/dx |\n|---|---|\n| sin x | cos x |\n| cos x | −sin x |\n| tan x | sec²x |\n| cot x | −cosec²x |\n| sec x | sec x tan x |\n| cosec x | −cosec x cot x |\n\nMemory aid: the derivatives of the \"co\" functions (cos, cot, cosec) all carry a minus sign. With an inside function ax + b, multiply by a, e.g. d/dx sin(ax + b) = a cos(ax + b).\n\n**d/dx (tan x):** tan x = sin x ÷ cos x. By the quotient rule with u = sin x, v = cos x:\n\n- dy/dx = [cos x · cos x − sin x · (−sin x)] ÷ cos²x = (cos²x + sin²x) ÷ cos²x = 1 ÷ cos²x = **sec²x**.\n\n**Radians:** these formulas rest on the limit (sin h) ÷ h → 1 as h → 0, which holds only when h is in radians. In degrees the limit is π ÷ 180, and every derivative would carry that extra factor.\n\n**(b) Derivatives**\n\n(i) Chain rule: dy/dx = −sin(4x² − 1) × 8x = **−8x sin(4x² − 1)**.\n\n(ii) sin²3x = (sin 3x)². Chain rule twice: dy/dx = 2 sin 3x × cos 3x × 3 = 6 sin 3x cos 3x = **3 sin 6x** (using 2 sin θ cos θ = sin 2θ).\n\n(iii) Product rule: dy/dx = 3x² tan x + x³ sec²x = **x²(3 tan x + x sec²x)**.\n\n(iv) Chain rule with sec u → sec u tan u: dy/dx = **2 sec 2x tan 2x**.\n\n**(c) The differential equation**\n\n- y = A cos 3x + B sin 3x\n- dy/dx = −3A sin 3x + 3B cos 3x\n- d²y/dx² = −9A cos 3x − 9B sin 3x = −9(A cos 3x + B sin 3x) = −9y\n\nSo **d²y/dx² + 9y = −9y + 9y = 0**, as required, for every choice of A and B.",
+  "marking_points": [
+   "(a) Six derivatives correct (0.5 mark each) (3 marks)",
+   "(a) Quotient-rule derivation of sec²x (2 marks)",
+   "(a) Reason for radians: sin h ÷ h → 1 only in radians (1 mark)",
+   "(b) Four derivatives correct with the rule used (2.25 marks each) (9 marks)",
+   "(c) First derivative (1.5 marks)",
+   "(c) Second derivative written as −9y (2.5 marks)",
+   "(c) Conclusion d²y/dx² + 9y = 0 (1 mark)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T017",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "(a) Differentiate with respect to x:\n\n(i) y = e^(3x²)\n\n(ii) y = 5ˣ\n\n(iii) y = ln(x² + 4x)\n\n(iv) y = ln[(2x + 1)³ ÷ (x − 2)], using the laws of logarithms first\n\n(v) y = log₂x (8 marks)\n\n(b) Find the stationary points of f(x) = x²e^(−x) and determine their nature. (6 marks)\n\n(c) A fund of ₦1 grows at an effective annual rate of interest i to A(t) = (1 + i)ᵗ after t years. Show that dA/dt = δA(t), where δ = ln(1 + i) is the force of interest. For i = 8%, find δ to six decimal places and the rate at which the fund is growing at t = 2 years. (6 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Derivatives**\n\nRules: d/dx e^(g(x)) = g′(x)e^(g(x)); d/dx aˣ = aˣ ln a; d/dx ln g(x) = g′(x) ÷ g(x); d/dx logₐx = 1 ÷ (x ln a).\n\n(i) dy/dx = 6x × e^(3x²) = **6x e^(3x²)**.\n\n(ii) 5ˣ = e^(x ln 5), so **dy/dx = 5ˣ ln 5** (not x · 5ˣ⁻¹: the power rule is for a variable base).\n\n(iii) dy/dx = **(2x + 4) ÷ (x² + 4x)**.\n\n(iv) First use the laws of logarithms: y = 3 ln(2x + 1) − ln(x − 2). Then\n\n- dy/dx = 3 × 2 ÷ (2x + 1) − 1 ÷ (x − 2) = **6 ÷ (2x + 1) − 1 ÷ (x − 2)**.\n\n(v) log₂x = ln x ÷ ln 2, so **dy/dx = 1 ÷ (x ln 2)**.\n\n**(b) Stationary points of x²e^(−x)**\n\n- f′(x) = 2x e^(−x) − x²e^(−x) = **x(2 − x)e^(−x)**. Since e^(−x) is never zero, f′(x) = 0 at **x = 0 and x = 2**.\n- f″(x) = (2 − 2x)e^(−x) − (2x − x²)e^(−x) = **(x² − 4x + 2)e^(−x)**.\n- x = 0: f(0) = 0; f″(0) = 2, positive: **minimum at (0, 0)**.\n- x = 2: f(2) = 4e^(−2) ≈ 0.5413; f″(2) = (4 − 8 + 2)e^(−2) = −2e^(−2) ≈ −0.2707, negative: **maximum at (2, 4e^(−2))**, about (2, 0.5413).\n\n**(c) Force of interest**\n\nWrite A(t) = (1 + i)ᵗ = e^(t ln(1 + i)). By the chain rule,\n\n- dA/dt = ln(1 + i) × e^(t ln(1 + i)) = ln(1 + i) × (1 + i)ᵗ = **δA(t)**, with δ = ln(1 + i).\n\nSo δ = A′(t) ÷ A(t) is the **instantaneous rate of growth of the fund relative to its size**, and (1 + i)ᵗ = e^(δt).\n\nFor i = 8%:\n\n- δ = ln 1.08 = **0.076961** (about 7.70% a year).\n- A(2) = 1.08² = 1.1664.\n- dA/dt at t = 2 = δ × A(2) = 0.076961 × 1.1664 = **0.089767**: the fund is growing at about ₦0.0898 a year per ₦1 invested at that moment.",
+  "marking_points": [
+   "(a) Five derivatives correct (1.6 marks each) (8 marks)",
+   "(b) f′(x) = x(2 − x)e^(−x); stationary points 0 and 2 (2 marks)",
+   "(b) f″(x) = (x² − 4x + 2)e^(−x) (2 marks)",
+   "(b) Minimum (0, 0) and maximum (2, 4e^(−2)) ≈ (2, 0.5413) (2 marks)",
+   "(c) dA/dt = δA(t) shown via e^(t ln(1 + i)) (3 marks)",
+   "(c) δ = 0.076961 for i = 8% (1.5 marks)",
+   "(c) Growth rate 0.076961 × 1.1664 = 0.089767 at t = 2 (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T018",
+  "topic": "6. Derivatives of Trigonometric, Exponential and Logarithmic Functions",
+  "question": "(a) Differentiate with respect to x:\n\n(i) y = e^(2x) cos 3x\n\n(ii) y = ln(sin 2x)\n\n(iii) y = log₁₀(x² + 1)\n\n(iv) y = 3^(x²) (8 marks)\n\n(b) If y = e^(−x) sin x, show that d²y/dx² + 2 dy/dx + 2y = 0. (6 marks)\n\n(c) Explain, with an example of each, why (i) the derivative of 2ˣ is not x · 2ˣ⁻¹, and (ii) ln(x² + 1) cannot be split as 2 ln x + ln 1. Hence differentiate y = ln[x²(x + 1)³] by first applying the laws of logarithms. (6 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Derivatives**\n\n(i) Product rule: dy/dx = 2e^(2x) cos 3x + e^(2x)(−3 sin 3x) = **e^(2x)(2 cos 3x − 3 sin 3x)**.\n\n(ii) d/dx ln g = g′ ÷ g: dy/dx = 2 cos 2x ÷ sin 2x = **2 cot 2x**.\n\n(iii) log₁₀(x² + 1) = ln(x² + 1) ÷ ln 10, so dy/dx = **2x ÷ [(x² + 1) ln 10]**.\n\n(iv) 3^(x²) = e^(x² ln 3). Chain rule: dy/dx = 2x ln 3 × e^(x² ln 3) = **2x · 3^(x²) ln 3**.\n\n**(b) The differential equation**\n\n- y = e^(−x) sin x.\n- dy/dx = −e^(−x) sin x + e^(−x) cos x = **e^(−x)(cos x − sin x)**.\n- d²y/dx² = −e^(−x)(cos x − sin x) + e^(−x)(−sin x − cos x) = e^(−x)(−cos x + sin x − sin x − cos x) = **−2e^(−x) cos x**.\n\nSubstitute:\n\n- d²y/dx² + 2 dy/dx + 2y = e^(−x)[−2 cos x + 2(cos x − sin x) + 2 sin x] = e^(−x)[−2 cos x + 2 cos x − 2 sin x + 2 sin x] = **0**. ✓\n\n**(c) Two common traps**\n\n(i) The **power rule** d/dx xⁿ = nxⁿ⁻¹ is for a **variable base and a fixed power**. In 2ˣ the base is fixed and the power varies, so we use d/dx aˣ = aˣ ln a: d/dx 2ˣ = **2ˣ ln 2**, not x · 2ˣ⁻¹. (At x = 1 the correct slope is 2 ln 2 ≈ 1.386, but the wrong rule gives 1.)\n\n(ii) The **laws of logarithms** apply to products, quotients and powers: ln(uv) = ln u + ln v, ln(u ÷ v) = ln u − ln v, ln(uⁿ) = n ln u. They do **not** apply to sums, so ln(x² + 1) ≠ 2 ln x + ln 1. Its derivative is found by the chain rule: 2x ÷ (x² + 1).\n\n**Hence:** y = ln[x²(x + 1)³] = 2 ln x + 3 ln(x + 1) (a product and powers, so the laws apply). Then\n\n- **dy/dx = 2 ÷ x + 3 ÷ (x + 1)**, which may be written (5x + 2) ÷ [x(x + 1)].",
+  "marking_points": [
+   "(a) Four derivatives correct (2 marks each) (8 marks)",
+   "(b) dy/dx = e^(−x)(cos x − sin x) (2 marks)",
+   "(b) d²y/dx² = −2e^(−x) cos x (2.5 marks)",
+   "(b) Substitution showing the sum is 0 (1.5 marks)",
+   "(c) (i) Power rule versus aˣ ln a, with an example (2 marks)",
+   "(c) (ii) Log laws apply to products, quotients and powers, not sums (2 marks)",
+   "(c) dy/dx = 2 ÷ x + 3 ÷ (x + 1) (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T019",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "(a) Assuming that f(x) can be expanded as a power series a₀ + a₁x + a₂x² + a₃x³ + …, derive Maclaurin's series for f(x), and state the conditions under which it may be used. (6 marks)\n\n(b) Use Maclaurin's series to obtain the expansions of cos x and ln(1 + x) as far as the term in x⁴, and state the values of x for which each expansion is valid. Explain why ln x itself has no Maclaurin series. (7 marks)\n\n(c) Find the first three non-zero terms of the Maclaurin expansion of e^(−x) cos x. (4 marks)\n\n(d) Use the first four terms of the series for e^(−x) to estimate e^(−0.1) to six decimal places. (3 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Derivation of Maclaurin's series**\n\nSuppose f(x) = a₀ + a₁x + a₂x² + a₃x³ + … + aₙxⁿ + … . Differentiate repeatedly:\n\n- f′(x) = a₁ + 2a₂x + 3a₃x² + …\n- f″(x) = 2a₂ + 3 × 2a₃x + …\n- f‴(x) = 3 × 2 × 1a₃ + …, and in general f⁽ⁿ⁾(x) = n! aₙ + (terms in x).\n\nPut x = 0 in each: f(0) = a₀, f′(0) = a₁, f″(0) = 2! a₂, f‴(0) = 3! a₃, …, f⁽ⁿ⁾(0) = n! aₙ. So aₙ = f⁽ⁿ⁾(0) ÷ n!, and\n\n- **f(x) = f(0) + x f′(0) + x² f″(0) ÷ 2! + x³ f‴(0) ÷ 3! + … + xⁿ f⁽ⁿ⁾(0) ÷ n! + …**\n\n**Conditions:** f and all its derivatives must exist at x = 0, and the series equals f(x) only for the x values where it converges to f (its **range of validity**). It is the Taylor series about the point 0.\n\n**(b) cos x and ln(1 + x)**\n\n**cos x:** f = cos x, f′ = −sin x, f″ = −cos x, f‴ = sin x, f⁽⁴⁾ = cos x. At 0 these are 1, 0, −1, 0, 1. So\n\n- **cos x = 1 − x² ÷ 2! + x⁴ ÷ 4! − …**, valid for **all x**. Only even powers appear (cos(−x) = cos x).\n\n**ln(1 + x):** f = ln(1 + x) → 0; f′ = (1 + x)⁻¹ → 1; f″ = −(1 + x)⁻² → −1; f‴ = 2(1 + x)⁻³ → 2; f⁽⁴⁾ = −6(1 + x)⁻⁴ → −6. So\n\n- ln(1 + x) = 0 + x − x² ÷ 2! + 2x³ ÷ 3! − 6x⁴ ÷ 4! + … = **x − x² ÷ 2 + x³ ÷ 3 − x⁴ ÷ 4 + …**, valid for `−1 < x ≤ 1`.\n\n**ln x** has no Maclaurin series because ln 0 (and every derivative of ln x at 0) is not defined. That is why we expand ln(1 + x) instead.\n\n**(c) e^(−x) cos x**\n\nSubstitute −x in the series for eˣ and multiply, keeping terms up to x³:\n\n- e^(−x) = 1 − x + x² ÷ 2 − x³ ÷ 6 + …; cos x = 1 − x² ÷ 2 + …\n- Product: 1 − x + (½ − ½)x² + (−⅙ + ½)x³ + … = **1 − x + x³ ÷ 3 + …**\n\n(The x² terms cancel, so the third non-zero term is the x³ term.)\n\n**(d) e^(−0.1)**\n\ne^(−0.1) ≈ 1 − 0.1 + 0.01 ÷ 2 − 0.001 ÷ 6, where 0.001 ÷ 6 = 0.000167 (6 d.p.):\n\n- e^(−0.1) ≈ 1 − 0.1 + 0.005 − 0.000167 = **0.904833**.\n- The true value is 0.904837, so the error is only about 0.000004, because x = −0.1 is close to 0.",
+  "marking_points": [
+   "(a) Repeated differentiation and x = 0 giving aₙ = f⁽ⁿ⁾(0) ÷ n! (3 marks)",
+   "(a) Maclaurin's series stated (2 marks)",
+   "(a) Conditions: derivatives exist at 0; valid where the series converges (1 mark)",
+   "(b) cos x series from derivatives; valid for all x (3 marks)",
+   "(b) ln(1 + x) series from derivatives; valid for −1 less than x ≤ 1 (3 marks)",
+   "(b) ln x has no Maclaurin series as ln 0 is undefined (1 mark)",
+   "(c) Series multiplied; x² terms cancel; 1 − x + x³ ÷ 3 (4 marks)",
+   "(d) e^(−0.1) ≈ 0.904833 (3 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T020",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "(a) Explain the linear approximation f(a + h) ≈ f(a) + h f′(a) and the small-change formula δy ≈ (dy/dx) δx. (4 marks)\n\n(b) The side of a cube is measured as 5 cm but is in fact 5.02 cm. Use the small-change formula to estimate the change in the volume of the cube, and compare your estimate with the exact change. (5 marks)\n\n(c) Use the binomial series (1 + x)ⁿ = 1 + nx + n(n − 1)x² ÷ 2! + … to obtain a quadratic approximation for the cube root of (1 + x), and hence estimate the cube root of 1.03 to four decimal places. (5 marks)\n\n(d) The force of interest is δ = ln(1 + i). Use the series for ln(1 + x) as far as the term in x³ to estimate δ when i = 6%, and compare with the true value ln 1.06 = 0.058269. (6 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Linear approximation and small changes**\n\nNear x = a, a smooth curve is very close to its **tangent line**. Replacing the curve by the tangent gives the **linear approximation** (linearisation)\n\n- **f(x) ≈ f(a) + f′(a)(x − a)**, or with x = a + h, **f(a + h) ≈ f(a) + h f′(a)**.\n\nIf x changes by a small amount δx, the change in y is approximately the slope times the change in x:\n\n- **δy ≈ (dy/dx) δx**.\n\nThe approximation is good when δx (or h) is small; adding the term in h² (matching f″ as well) improves it, and carrying on gives the Maclaurin and Taylor series.\n\n**(b) The cube**\n\nV = x³, so dV/dx = 3x². With x = 5 and δx = 0.02:\n\n- δV ≈ 3x² δx = 3 × 25 × 0.02 = **1.5 cm³**.\n- Exact change: 5.02³ − 5³ = 126.506008 − 125 = **1.506008 cm³**.\n\nThe estimate is very close; the small difference comes from the terms in δx² and δx³ that the linear approximation ignores.\n\n**(c) The cube root of (1 + x)**\n\nWith n = ⅓: n(n − 1) ÷ 2! = (⅓)(−⅔) ÷ 2 = −1 ÷ 9. So\n\n- **(1 + x) to the power ⅓ ≈ 1 + x ÷ 3 − x² ÷ 9**, valid for `−1 < x < 1`.\n\nWith x = 0.03: x ÷ 3 = 0.01 and x² ÷ 9 = 0.0009 ÷ 9 = 0.0001. So\n\n- cube root of 1.03 ≈ 1 + 0.01 − 0.0001 = **1.0099**.\n- The true value is 1.009902, so the estimate is correct to four decimal places.\n\n**(d) Force of interest**\n\nln(1 + x) = x − x² ÷ 2 + x³ ÷ 3 − … (valid for `−1 < x ≤ 1`). With x = i = 0.06:\n\n- i² ÷ 2 = 0.0036 ÷ 2 = 0.0018; i³ ÷ 3 = 0.000216 ÷ 3 = 0.000072.\n- δ ≈ 0.06 − 0.0018 + 0.000072 = **0.058272**.\n\nThe true value is ln 1.06 = 0.058269, so the error is only about 0.000003. For small rates the series gives the force of interest very accurately; even the first two terms, i − i² ÷ 2 = 0.0582, are close. Note that δ is always a little less than i.",
+  "marking_points": [
+   "(a) Linear approximation explained as the tangent line (2 marks)",
+   "(a) Small-change formula δy ≈ (dy/dx) δx (2 marks)",
+   "(b) δV ≈ 3x² δx = 1.5 cm³ (2.5 marks)",
+   "(b) Exact change 1.506008 cm³ and comparison (2.5 marks)",
+   "(c) Coefficient −1 ÷ 9; quadratic approximation 1 + x ÷ 3 − x² ÷ 9 (2.5 marks)",
+   "(c) Estimate 1.0099 (2.5 marks)",
+   "(d) Series terms with x = 0.06 (3 marks)",
+   "(d) δ ≈ 0.058272 and comparison with 0.058269 (3 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T021",
+  "topic": "7. Polynomial Approximation and Maclaurin Series",
+  "question": "(a) Obtain the Maclaurin series for tan x as far as the term in x³ by finding the derivatives of tan x at x = 0, and state the range of x for which the series is valid. (6 marks)\n\n(b) Using the series for ln(1 + x) and ln(1 − x), show that ln[(1 + x) ÷ (1 − x)] = 2(x + x³ ÷ 3 + x⁵ ÷ 5 + …) for −1 less than x less than 1. By choosing a suitable value of x, use the first three terms to estimate ln 3 to six decimal places. (7 marks)\n\n(c) Use the binomial series to expand √(1 + 2x) as far as the term in x², and state the values of x for which the expansion is valid. (4 marks)\n\n(d) Explain why the Maclaurin series of sin x contains only odd powers of x while that of cos x contains only even powers. (3 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Series for tan x**\n\n- f = tan x → f(0) = 0.\n- f′ = sec²x → f′(0) = 1.\n- f″ = 2 sec x × sec x tan x = 2 sec²x tan x → f″(0) = 0.\n- f‴ = 4 sec²x tan²x + 2 sec⁴x (product rule) → f‴(0) = 0 + 2 = 2.\n\nBy Maclaurin's series, tan x = 0 + x(1) + x²(0) ÷ 2! + x³(2) ÷ 3! + … = **x + x³ ÷ 3 + …** (the next term is 2x⁵ ÷ 15). It is valid for `−π ÷ 2 < x < π ÷ 2`, i.e. |x| less than π ÷ 2 (tan x is undefined at ±π ÷ 2).\n\n**(b) ln[(1 + x) ÷ (1 − x)]**\n\nFor −1 less than x less than 1 (where both series are valid):\n\n- ln(1 + x) = x − x² ÷ 2 + x³ ÷ 3 − x⁴ ÷ 4 + x⁵ ÷ 5 − …\n- ln(1 − x) = −x − x² ÷ 2 − x³ ÷ 3 − x⁴ ÷ 4 − x⁵ ÷ 5 − … (replace x by −x)\n\nBy the law of logarithms ln[(1 + x) ÷ (1 − x)] = ln(1 + x) − ln(1 − x). Subtracting, the even powers cancel and the odd powers double:\n\n- **ln[(1 + x) ÷ (1 − x)] = 2(x + x³ ÷ 3 + x⁵ ÷ 5 + …)**.\n\n**Estimate of ln 3:** (1 + x) ÷ (1 − x) = 3 gives 1 + x = 3 − 3x, so **x = 0.5**, which is inside the range.\n\n- x³ ÷ 3 = 0.125 ÷ 3 = 0.0416667 and x⁵ ÷ 5 = 0.03125 ÷ 5 = 0.00625 (seven decimal places are carried so that the answer is correct to six).\n- ln 3 ≈ 2 × (0.5 + 0.0416667 + 0.00625) = 2 × 0.5479167 = 1.0958334, so **ln 3 ≈ 1.095833**.\n\nThe true value is 1.098612; more terms are needed for more accuracy because x = 0.5 is not very small. (Using ln(1 + x) with x = 2 directly would fail: that series does not converge for x = 2.)\n\n**(c) √(1 + 2x)**\n\nUse (1 + u)^0.5 = 1 + ½u − ⅛u² + … with u = 2x:\n\n- √(1 + 2x) ≈ 1 + ½(2x) − ⅛(2x)² = **1 + x − x² ÷ 2**.\n- Valid when |2x| is less than 1, i.e. `−0.5 < x < 0.5`.\n\n**(d) Odd and even powers**\n\nsin x is an **odd function**: sin(−x) = −sin x. Its derivatives at 0 cycle 0, 1, 0, −1, so every even-order derivative is zero and only odd powers survive: x − x³ ÷ 3! + x⁵ ÷ 5! − … . cos x is an **even function**: cos(−x) = cos x; its odd-order derivatives at 0 are zero, leaving only even powers: 1 − x² ÷ 2! + x⁴ ÷ 4! − … .",
+  "marking_points": [
+   "(a) Derivatives of tan x at 0: 0, 1, 0, 2 (3 marks)",
+   "(a) tan x = x + x³ ÷ 3 + … (2 marks)",
+   "(a) Valid for |x| less than π ÷ 2 (1 mark)",
+   "(b) Series for ln(1 + x) and ln(1 − x) subtracted (3 marks)",
+   "(b) x = 0.5 chosen to give ln 3 (1.5 marks)",
+   "(b) ln 3 ≈ 1.095833 with the true value 1.098612 (2.5 marks)",
+   "(c) 1 + x − x² ÷ 2 valid for −0.5 less than x less than 0.5 (4 marks)",
+   "(d) Odd and even functions explained via the derivatives at 0 (3 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T022",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "(a) Explain why the sine, cosine and tangent functions must have their domains restricted before inverse functions can be defined, and state the domain and principal range of sin⁻¹x, cos⁻¹x and tan⁻¹x. (6 marks)\n\n(b) Find the exact values of:\n\n(i) sin⁻¹(−½)\n\n(ii) cos⁻¹(−½)\n\n(iii) tan⁻¹(−√3)\n\n(iv) sin⁻¹[sin(5π ÷ 6)]\n\nand verify that sin⁻¹x + cos⁻¹x = π ÷ 2 when x = ½. (6 marks)\n\n(c) Show that d/dx (tan⁻¹x) = 1 ÷ (1 + x²), and use the identity sin⁻¹x + cos⁻¹x = π ÷ 2 together with d/dx (sin⁻¹x) = 1 ÷ √(1 − x²) to find d/dx (cos⁻¹x). (8 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Restricted domains**\n\nAn inverse function exists only for a **one-to-one** function. sin x, cos x and tan x are periodic: they repeat their values (sin 0 = sin π = 0), so they are many-to-one and have no inverse on their whole domain. We **restrict the domain** to an interval on which each is one-to-one and takes all its values once, and invert on that interval.\n\n| Function | Domain | Principal range |\n|---|---|---|\n| sin⁻¹x (arcsin x) | −1 ≤ x ≤ 1 | −π ÷ 2 ≤ y ≤ π ÷ 2 |\n| cos⁻¹x (arccos x) | −1 ≤ x ≤ 1 | 0 ≤ y ≤ π |\n| tan⁻¹x (arctan x) | all real x | strictly between −π ÷ 2 and π ÷ 2 |\n\nSo sin⁻¹x is the angle in [−π ÷ 2, π ÷ 2] whose sine is x, and so on. Note that sin⁻¹x means the inverse sine, not 1 ÷ sin x.\n\n**(b) Exact values**\n\n(i) sin(π ÷ 6) = ½ and sine is odd, so **sin⁻¹(−½) = −π ÷ 6**, which lies in [−π ÷ 2, π ÷ 2].\n\n(ii) cos(2π ÷ 3) = −½ and 2π ÷ 3 lies in [0, π], so **cos⁻¹(−½) = 2π ÷ 3** (not −π ÷ 3, which is outside the range of cos⁻¹).\n\n(iii) tan(π ÷ 3) = √3, so **tan⁻¹(−√3) = −π ÷ 3**.\n\n(iv) sin(5π ÷ 6) = ½, so sin⁻¹[sin(5π ÷ 6)] = sin⁻¹(½) = **π ÷ 6**, not 5π ÷ 6, because sin⁻¹(sin x) = x only when x is in [−π ÷ 2, π ÷ 2].\n\n**Identity at x = ½:** sin⁻¹(½) + cos⁻¹(½) = π ÷ 6 + π ÷ 3 = π ÷ 6 + 2π ÷ 6 = 3π ÷ 6 = **π ÷ 2**. ✓\n\n**(c) Derivatives**\n\n**tan⁻¹x:** let y = tan⁻¹x, so tan y = x with y strictly between −π ÷ 2 and π ÷ 2. Differentiate implicitly:\n\n- sec²y × dy/dx = 1, so dy/dx = 1 ÷ sec²y = 1 ÷ (1 + tan²y) = **1 ÷ (1 + x²)**, for all x.\n\n**cos⁻¹x:** since sin⁻¹x + cos⁻¹x = π ÷ 2 (a constant) for −1 ≤ x ≤ 1, the derivatives add to zero:\n\n- d/dx (sin⁻¹x) + d/dx (cos⁻¹x) = 0, so **d/dx (cos⁻¹x) = −1 ÷ √(1 − x²)**, for x strictly between −1 and 1.\n\nAs with the ordinary trigonometric functions, the \"co\" inverse carries a minus sign.",
+  "marking_points": [
+   "(a) Trigonometric functions are not one-to-one, so the domain is restricted (2 marks)",
+   "(a) Domains and principal ranges of the three functions (4 marks)",
+   "(b) Four exact values with reasons (1 mark each) (4 marks)",
+   "(b) Identity verified at x = ½ (2 marks)",
+   "(c) tan y = x, sec²y dy/dx = 1 (2.5 marks)",
+   "(c) 1 + tan²y = 1 + x² giving 1 ÷ (1 + x²) (2.5 marks)",
+   "(c) Identity differentiated to give −1 ÷ √(1 − x²) (3 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T023",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "(a) Differentiate with respect to x:\n\n(i) sin⁻¹(3x)\n\n(ii) tan⁻¹(2x³)\n\n(iii) x² cos⁻¹x\n\n(iv) tan⁻¹(1 ÷ x), and comment on your answer\n\n(v) sin⁻¹(x ÷ 3) (10 marks)\n\n(b) If y = (sin⁻¹x)², show that (1 − x²) d²y/dx² − x dy/dx = 2. (10 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Derivatives**\n\nChain-rule forms: d/dx sin⁻¹u = u′ ÷ √(1 − u²); d/dx cos⁻¹u = −u′ ÷ √(1 − u²); d/dx tan⁻¹u = u′ ÷ (1 + u²).\n\n(i) u = 3x, u′ = 3: dy/dx = **3 ÷ √(1 − 9x²)**. (The 3 appears twice: on top from the chain rule, and inside the root as (3x)² = 9x².)\n\n(ii) u = 2x³, u′ = 6x²: dy/dx = 6x² ÷ [1 + (2x³)²] = **6x² ÷ (1 + 4x⁶)**.\n\n(iii) Product rule: dy/dx = 2x cos⁻¹x + x² × [−1 ÷ √(1 − x²)] = **2x cos⁻¹x − x² ÷ √(1 − x²)**.\n\n(iv) u = 1 ÷ x = x⁻¹, u′ = −1 ÷ x²:\n\n- dy/dx = (−1 ÷ x²) ÷ (1 + 1 ÷ x²) = (−1 ÷ x²) × x² ÷ (x² + 1) = **−1 ÷ (1 + x²)**.\n- **Comment:** this is the negative of the derivative of tan⁻¹x. So tan⁻¹(1 ÷ x) + tan⁻¹x has zero derivative and is constant on each side of 0 (it equals π ÷ 2 for x positive).\n\n(v) u = x ÷ 3, u′ = ⅓: dy/dx = ⅓ ÷ √(1 − x² ÷ 9) = ⅓ × 3 ÷ √(9 − x²) = **1 ÷ √(9 − x²)**, for |x| less than 3.\n\n**(b) The differential equation for y = (sin⁻¹x)²**\n\n- Chain rule: dy/dx = 2 sin⁻¹x × 1 ÷ √(1 − x²), i.e. **y₁ = 2 sin⁻¹x ÷ √(1 − x²)**.\n- Square and multiply by (1 − x²) to clear the root: (1 − x²) y₁² = 4(sin⁻¹x)² = **4y**.\n- Differentiate both sides with respect to x (product rule on the left):\n\n  (1 − x²) × 2y₁y₂ + (−2x) y₁² = 4y₁.\n\n- Divide every term by 2y₁ (y₁ ≠ 0 for x ≠ 0):\n\n  (1 − x²) y₂ − x y₁ = 2.\n\nThat is, **(1 − x²) d²y/dx² − x dy/dx = 2**, as required. (Squaring first avoids a messy quotient-rule differentiation of y₁.)",
+  "marking_points": [
+   "(a) Five derivatives correct (2 marks each, comment in (iv) included) (10 marks)",
+   "(b) y₁ = 2 sin⁻¹x ÷ √(1 − x²) (2.5 marks)",
+   "(b) (1 − x²)y₁² = 4y (2.5 marks)",
+   "(b) Differentiation with the product rule (3 marks)",
+   "(b) Division by 2y₁ giving the result (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T024",
+  "topic": "8. Inverse Trigonometric Functions and Their Derivatives",
+  "question": "(a) Prove that sin⁻¹x + cos⁻¹x = π ÷ 2 for −1 ≤ x ≤ 1. (5 marks)\n\n(b) By writing y = cos⁻¹x and differentiating implicitly, show that d/dx (cos⁻¹x) = −1 ÷ √(1 − x²), explaining carefully the choice of sign of the square root. (5 marks)\n\n(c) Differentiate with respect to x:\n\n(i) cot⁻¹(x²)\n\n(ii) x sin⁻¹x + √(1 − x²), simplifying your answer\n\n(iii) sin⁻¹(√x), for x between 0 and 1 (6 marks)\n\n(d) Comment on each of the following statements: \"sin⁻¹x = 1 ÷ sin x\" and \"sin⁻¹(sin x) = x for every x\". (4 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Proof of sin⁻¹x + cos⁻¹x = π ÷ 2**\n\nLet θ = sin⁻¹x, so sin θ = x and −π ÷ 2 ≤ θ ≤ π ÷ 2.\n\n- cos(π ÷ 2 − θ) = sin θ = x.\n- Since −π ÷ 2 ≤ θ ≤ π ÷ 2, the angle π ÷ 2 − θ lies in [0, π], the principal range of cos⁻¹.\n- So π ÷ 2 − θ is exactly the angle in [0, π] whose cosine is x: cos⁻¹x = π ÷ 2 − θ = π ÷ 2 − sin⁻¹x.\n\nTherefore **sin⁻¹x + cos⁻¹x = π ÷ 2**. ∎\n\n**(b) Derivative of cos⁻¹x**\n\nLet y = cos⁻¹x, so cos y = x with 0 ≤ y ≤ π.\n\n- Differentiate implicitly: −sin y × dy/dx = 1, so dy/dx = −1 ÷ sin y.\n- sin²y = 1 − cos²y = 1 − x², so sin y = ±√(1 − x²).\n- **Sign:** on the principal range 0 ≤ y ≤ π, sin y is **never negative**, so we take the positive root: sin y = +√(1 − x²).\n\nHence **d/dx (cos⁻¹x) = −1 ÷ √(1 − x²)**, for x strictly between −1 and 1 (at x = ±1 the formula would divide by zero: the graph has vertical tangents there). The restricted range is exactly what fixes the sign.\n\n**(c) Derivatives**\n\n(i) d/dx cot⁻¹u = −u′ ÷ (1 + u²) with u = x²: dy/dx = **−2x ÷ (1 + x⁴)**.\n\n(ii) Product rule on the first term and chain rule on the second:\n\n- d/dx (x sin⁻¹x) = sin⁻¹x + x ÷ √(1 − x²);\n- d/dx √(1 − x²) = −2x ÷ [2√(1 − x²)] = −x ÷ √(1 − x²).\n- Adding, the two fractions cancel: **dy/dx = sin⁻¹x**.\n\n(iii) u = √x, u′ = 1 ÷ (2√x), 1 − u² = 1 − x:\n\n- dy/dx = [1 ÷ (2√x)] ÷ √(1 − x) = **1 ÷ [2√x √(1 − x)]**.\n\n**(d) Two common errors**\n\n1. **\"sin⁻¹x = 1 ÷ sin x\" is false.** sin⁻¹x is the inverse sine (an angle). The reciprocal 1 ÷ sin x is cosec x, which would be written (sin x)⁻¹ if a power were meant. For example sin⁻¹(1) = π ÷ 2, but 1 ÷ sin 1 ≈ 1.188.\n2. **\"sin⁻¹(sin x) = x for every x\" is false.** It holds only when x is in the principal range [−π ÷ 2, π ÷ 2]. For example sin⁻¹(sin π) = sin⁻¹(0) = 0, not π.",
+  "marking_points": [
+   "(a) θ = sin⁻¹x and cos(π ÷ 2 − θ) = sin θ = x (2 marks)",
+   "(a) π ÷ 2 − θ lies in [0, π], so it equals cos⁻¹x (2 marks)",
+   "(a) Conclusion (1 mark)",
+   "(b) Implicit differentiation: dy/dx = −1 ÷ sin y (2 marks)",
+   "(b) sin y = √(1 − x²) with the positive root justified by 0 ≤ y ≤ π (3 marks)",
+   "(c) (i) −2x ÷ (1 + x⁴) (1.5 marks)",
+   "(c) (ii) Terms cancel to give sin⁻¹x (2.5 marks)",
+   "(c) (iii) 1 ÷ [2√x √(1 − x)] (2 marks)",
+   "(d) sin⁻¹x is not cosec x, with an example (2 marks)",
+   "(d) sin⁻¹(sin x) = x only on [−π ÷ 2, π ÷ 2], with an example (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T025",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "(a) Explain what is meant by a curve in parametric form, and show how dy/dx and d²y/dx² are obtained when x = f(t) and y = g(t). (4 marks)\n\n(b) A curve is given by x = 2t + 1, y = t³ − 3t.\n\n(i) Find dy/dx and d²y/dx² in terms of t.\n\n(ii) Find the coordinates of the stationary points and determine their nature.\n\n(iii) Find the equation of the tangent to the curve at the point where t = 2. (9 marks)\n\n(c) Find dy/dx for the ellipse x = a cos θ, y = b sin θ. (3 marks)\n\n(d) A student claims that for the curve in (b), d²y/dx² = (d²y/dt²) ÷ (d²x/dt²). Show that this is wrong. (4 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Parametric form**\n\nA curve is in **parametric form** when x and y are each given in terms of a third variable, the **parameter** (usually t or θ): x = f(t), y = g(t). Each value of t gives one point (x, y).\n\nBy the chain rule, dy/dt = dy/dx × dx/dt, so\n\n- **dy/dx = (dy/dt) ÷ (dx/dt)**, provided dx/dt ≠ 0.\n\ndy/dx is itself a function of t. To differentiate it with respect to x, differentiate with respect to t and divide by dx/dt again:\n\n- **d²y/dx² = [d/dt (dy/dx)] ÷ (dx/dt)**.\n\n**(b) The curve x = 2t + 1, y = t³ − 3t**\n\n(i) dx/dt = 2 and dy/dt = 3t² − 3, so **dy/dx = (3t² − 3) ÷ 2**.\n\nd/dt (dy/dx) = 6t ÷ 2 = 3t, so **d²y/dx² = 3t ÷ 2**.\n\n(ii) Stationary points: dy/dx = 0 gives 3t² − 3 = 0, so t = 1 or t = −1.\n\n- t = 1: x = 3, y = 1 − 3 = −2; d²y/dx² = 3 ÷ 2 = 1.5, positive: **minimum at (3, −2)**.\n- t = −1: x = −1, y = −1 + 3 = 2; d²y/dx² = −1.5, negative: **maximum at (−1, 2)**.\n\n(iii) At t = 2: x = 5, y = 8 − 6 = 2, and dy/dx = (12 − 3) ÷ 2 = 4.5.\n\n- Tangent: y − 2 = 4.5(x − 5), i.e. y = 4.5x − 20.5, or **9x − 2y − 41 = 0**.\n\n**(c) The ellipse**\n\ndx/dθ = −a sin θ and dy/dθ = b cos θ, so dy/dx = b cos θ ÷ (−a sin θ) = **−(b ÷ a) cot θ**. (With a = b this is the circle result −cot θ.)\n\n**(d) The wrong formula**\n\nFor the curve in (b), d²y/dt² = 6t and d²x/dt² = 0, so the claimed formula gives 6t ÷ 0, which is **undefined**, whereas the correct value is 3t ÷ 2. The error is that d²y/dx² means differentiating dy/dx with respect to **x**, not dividing second derivatives with respect to t.\n\n**Check by removing t:** t = (x − 1) ÷ 2, so y = [(x − 1) ÷ 2]³ − 3(x − 1) ÷ 2. Differentiating twice with respect to x gives d²y/dx² = 3(x − 1) ÷ 4 = 3(2t) ÷ 4 = 3t ÷ 2, agreeing with (b)(i).",
+  "marking_points": [
+   "(a) Parametric form explained (1 mark)",
+   "(a) dy/dx = (dy/dt) ÷ (dx/dt) from the chain rule (1.5 marks)",
+   "(a) d²y/dx² = [d/dt (dy/dx)] ÷ (dx/dt) (1.5 marks)",
+   "(b) (i) dy/dx = (3t² − 3) ÷ 2 and d²y/dx² = 3t ÷ 2 (3 marks)",
+   "(b) (ii) Minimum (3, −2) and maximum (−1, 2) (3.5 marks)",
+   "(b) (iii) Tangent 9x − 2y − 41 = 0 (2.5 marks)",
+   "(c) dy/dx = −(b ÷ a) cot θ (3 marks)",
+   "(d) Wrong formula gives 6t ÷ 0; correct value 3t ÷ 2 (2.5 marks)",
+   "(d) Explanation, or the check by eliminating t (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T026",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "(a) State when logarithmic differentiation is used and describe the method. (3 marks)\n\n(b) Use logarithmic differentiation to find dy/dx when\n\n(i) y = x^(2x), x positive, and find its value at x = 1;\n\n(ii) y = (sin x)ˣ, for x strictly between 0 and π;\n\n(iii) y = (x + 2)³(2x − 1)² ÷ (x + 1)⁴. (9 marks)\n\n(c) Differentiate\n\n(i) x⁴ with respect to x²;\n\n(ii) tan x with respect to sec x. (4 marks)\n\n(d) By using the substitution x = tan θ, show that if y = sin⁻¹[2x ÷ (1 + x²)], where −1 less than x less than 1, then dy/dx = 2 ÷ (1 + x²). (4 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Logarithmic differentiation**\n\nIt is used when y has a **variable in the power** (such as xˣ), when neither the power rule nor the aˣ rule applies, or when y is a **long product or quotient** of factors.\n\nMethod: (1) take natural logarithms of both sides and expand with the laws of logarithms; (2) differentiate implicitly, using d/dx (ln y) = (1 ÷ y) dy/dx; (3) multiply by y and substitute y back.\n\n**(b) Derivatives**\n\n(i) ln y = 2x ln x. Then (1 ÷ y) dy/dx = 2 ln x + 2x × (1 ÷ x) = 2 ln x + 2, so\n\n- **dy/dx = x^(2x)(2 ln x + 2) = 2x^(2x)(1 + ln x)**.\n- At x = 1: 1 × (0 + 2) = **2**.\n\n(ii) ln y = x ln(sin x). Then (1 ÷ y) dy/dx = ln(sin x) + x × cos x ÷ sin x, so\n\n- **dy/dx = (sin x)ˣ [ln(sin x) + x cot x]**.\n\n(iii) ln y = 3 ln(x + 2) + 2 ln(2x − 1) − 4 ln(x + 1). Then\n\n- (1 ÷ y) dy/dx = 3 ÷ (x + 2) + 2 × 2 ÷ (2x − 1) − 4 ÷ (x + 1);\n- **dy/dx = [(x + 2)³(2x − 1)² ÷ (x + 1)⁴] × [3 ÷ (x + 2) + 4 ÷ (2x − 1) − 4 ÷ (x + 1)]**.\n\n**(c) One function with respect to another**\n\nTo differentiate u(x) with respect to v(x): **du/dv = (du/dx) ÷ (dv/dx)**, provided dv/dx ≠ 0.\n\n(i) (4x³) ÷ (2x) = **2x²**. Check: with v = x², x⁴ = v², and d/dv (v²) = 2v = 2x².\n\n(ii) d/dx (tan x) = sec²x and d/dx (sec x) = sec x tan x, so the derivative is sec²x ÷ (sec x tan x) = sec x ÷ tan x = (1 ÷ cos x) × (cos x ÷ sin x) = **cosec x**.\n\n**(d) Substitution**\n\nPut x = tan θ. Since −1 less than x less than 1, θ lies strictly between −π ÷ 4 and π ÷ 4.\n\n- 2x ÷ (1 + x²) = 2 tan θ ÷ (1 + tan²θ) = 2 tan θ ÷ sec²θ = 2 tan θ cos²θ = 2 sin θ cos θ = **sin 2θ**.\n- 2θ lies strictly between −π ÷ 2 and π ÷ 2, inside the principal range of sin⁻¹, so y = sin⁻¹(sin 2θ) = 2θ = 2 tan⁻¹x.\n- Therefore **dy/dx = 2 ÷ (1 + x²)**.\n\nThe stated range of x matters: it keeps 2θ in the principal range, so that sin⁻¹(sin 2θ) = 2θ.",
+  "marking_points": [
+   "(a) When it is used and the three-step method (3 marks)",
+   "(b) (i) 2x^(2x)(1 + ln x) and value 2 at x = 1 (3 marks)",
+   "(b) (ii) (sin x)ˣ[ln(sin x) + x cot x] (3 marks)",
+   "(b) (iii) Logs expanded and dy/dx = y × [sum of three terms] (3 marks)",
+   "(c) (i) 2x² (2 marks)",
+   "(c) (ii) cosec x (2 marks)",
+   "(d) Substitution gives sin 2θ (2 marks)",
+   "(d) Range keeps 2θ in the principal range; y = 2 tan⁻¹x; dy/dx = 2 ÷ (1 + x²) (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T027",
+  "topic": "9. Parametric and Logarithmic Differentiation, Differentiating One Function with Respect to Another, and Substitution",
+  "question": "(a) A cycloid is given by x = a(θ − sin θ), y = a(1 − cos θ), where a is a positive constant. Find dy/dx and d²y/dx² in terms of θ, and find their values at θ = π ÷ 2. (8 marks)\n\n(b) Differentiate\n\n(i) sin⁻¹x with respect to √(1 − x²);\n\n(ii) x² with respect to ln x. (4 marks)\n\n(c) Use logarithmic differentiation to show that if y = (1 + 1 ÷ x)ˣ, x positive, then dy/dx = y[ln(1 + 1 ÷ x) − 1 ÷ (x + 1)]. (4 marks)\n\n(d) Using the substitution x = cos θ, find dy/dx when y = cos⁻¹(2x² − 1), for x strictly between 0 and 1. (4 marks)",
+  "marks": 20,
+  "model_answer": "**(a) The cycloid**\n\ndx/dθ = a(1 − cos θ) and dy/dθ = a sin θ, so\n\n- **dy/dx = sin θ ÷ (1 − cos θ)**.\n\nDifferentiate with respect to θ by the quotient rule:\n\n- d/dθ (dy/dx) = [cos θ(1 − cos θ) − sin θ × sin θ] ÷ (1 − cos θ)² = [cos θ − (cos²θ + sin²θ)] ÷ (1 − cos θ)² = (cos θ − 1) ÷ (1 − cos θ)² = −1 ÷ (1 − cos θ).\n\nDivide by dx/dθ:\n\n- **d²y/dx² = −1 ÷ [a(1 − cos θ)²]**.\n\nAt θ = π ÷ 2 (sin θ = 1, cos θ = 0): **dy/dx = 1 ÷ 1 = 1** and **d²y/dx² = −1 ÷ a**. The point is (a(π ÷ 2 − 1), a), and the curve is concave down there.\n\n**(b) One function with respect to another** (du/dv = (du/dx) ÷ (dv/dx))\n\n(i) d/dx sin⁻¹x = 1 ÷ √(1 − x²) and d/dx √(1 − x²) = −x ÷ √(1 − x²). So the derivative is [1 ÷ √(1 − x²)] ÷ [−x ÷ √(1 − x²)] = **−1 ÷ x** (x ≠ 0).\n\n(ii) d/dx x² = 2x and d/dx ln x = 1 ÷ x. So the derivative is 2x ÷ (1 ÷ x) = **2x²**.\n\n**(c) y = (1 + 1 ÷ x)ˣ**\n\nThe variable is in the power, so take logs: ln y = x ln(1 + 1 ÷ x) = x[ln(x + 1) − ln x].\n\n- (1 ÷ y) dy/dx = [ln(x + 1) − ln x] + x[1 ÷ (x + 1) − 1 ÷ x] = ln(1 + 1 ÷ x) + x ÷ (x + 1) − 1.\n- Since x ÷ (x + 1) − 1 = −1 ÷ (x + 1): **dy/dx = y[ln(1 + 1 ÷ x) − 1 ÷ (x + 1)]**. ∎\n\n**(d) Substitution x = cos θ**\n\nFor x strictly between 0 and 1, θ = cos⁻¹x lies strictly between 0 and π ÷ 2.\n\n- 2x² − 1 = 2cos²θ − 1 = **cos 2θ**, and 2θ lies strictly between 0 and π, inside the principal range of cos⁻¹.\n- So y = cos⁻¹(cos 2θ) = 2θ = 2 cos⁻¹x.\n- **dy/dx = 2 × [−1 ÷ √(1 − x²)] = −2 ÷ √(1 − x²)**.",
+  "marking_points": [
+   "(a) dy/dx = sin θ ÷ (1 − cos θ) (2 marks)",
+   "(a) d/dθ (dy/dx) simplified to −1 ÷ (1 − cos θ) (2.5 marks)",
+   "(a) d²y/dx² = −1 ÷ [a(1 − cos θ)²] (2 marks)",
+   "(a) Values 1 and −1 ÷ a at θ = π ÷ 2 (1.5 marks)",
+   "(b) (i) −1 ÷ x (2 marks)",
+   "(b) (ii) 2x² (2 marks)",
+   "(c) Logs taken and differentiated; simplified to the given form (4 marks)",
+   "(d) cos 2θ with 2θ in the principal range; y = 2 cos⁻¹x (2.5 marks)",
+   "(d) dy/dx = −2 ÷ √(1 − x²) (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T028",
+  "topic": "10. Differentiation from First Principles",
+  "question": "(a) State the definition of the derivative of f(x) from first principles, and list the four steps used to differentiate a function from first principles. (4 marks)\n\n(b) Differentiate the following from first principles:\n\n(i) f(x) = 2x² + 3x − 1\n\n(ii) f(x) = 3 ÷ (x − 1)\n\n(iii) f(x) = √(2x + 1) (12 marks)\n\n(c) Use first principles to find the slope of the curve y = x³ at the point where x = 2. (4 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Definition and method**\n\n- **f′(x) = lim (h → 0) [f(x + h) − f(x)] ÷ h**, provided the limit exists. (Some books write δx for h and δy for f(x + δx) − f(x), so dy/dx = lim (δx → 0) δy ÷ δx.)\n\nFour steps:\n\n1. Write down f(x + h).\n2. Find f(x + h) − f(x) and simplify.\n3. Divide by h and cancel h (this removes the 0 ÷ 0 problem; allowed because h ≠ 0 while the limit is taken).\n4. Let h → 0.\n\n\"From first principles\" means this limit must be used; quoting the power rule is not a first-principles derivation.\n\n**(b) First principles**\n\n(i) f(x + h) = 2(x + h)² + 3(x + h) − 1 = 2x² + 4xh + 2h² + 3x + 3h − 1.\n\n- f(x + h) − f(x) = 4xh + 2h² + 3h.\n- Divide by h: 4x + 2h + 3.\n- Let h → 0: **f′(x) = 4x + 3**.\n\n(ii) Combine over a common denominator:\n\n- f(x + h) − f(x) = 3 ÷ (x + h − 1) − 3 ÷ (x − 1) = [3(x − 1) − 3(x + h − 1)] ÷ [(x + h − 1)(x − 1)] = −3h ÷ [(x + h − 1)(x − 1)].\n- Divide by h: −3 ÷ [(x + h − 1)(x − 1)].\n- Let h → 0: **f′(x) = −3 ÷ (x − 1)²**.\n\n(iii) Multiply top and bottom by the conjugate:\n\n- [√(2x + 2h + 1) − √(2x + 1)] ÷ h × [√(2x + 2h + 1) + √(2x + 1)] ÷ [√(2x + 2h + 1) + √(2x + 1)]\n- = [(2x + 2h + 1) − (2x + 1)] ÷ {h[√(2x + 2h + 1) + √(2x + 1)]} = 2h ÷ {h[√(2x + 2h + 1) + √(2x + 1)]}\n- = 2 ÷ [√(2x + 2h + 1) + √(2x + 1)].\n- Let h → 0: 2 ÷ [2√(2x + 1)], so **f′(x) = 1 ÷ √(2x + 1)**.\n\nAll three agree with the power and chain rules.\n\n**(c) Slope of y = x³ at x = 2**\n\nUse f′(2) = lim (h → 0) [f(2 + h) − f(2)] ÷ h:\n\n- (2 + h)³ = 8 + 12h + 6h² + h³, so f(2 + h) − f(2) = 12h + 6h² + h³.\n- Divide by h: 12 + 6h + h².\n- Let h → 0: **f′(2) = 12**. The slope of the tangent at (2, 8) is 12.",
+  "marking_points": [
+   "(a) Definition of f′(x) as the limit (2 marks)",
+   "(a) Four steps listed (2 marks)",
+   "(b) (i) Expansion, cancelling h, result 4x + 3 (4 marks)",
+   "(b) (ii) Common denominator, cancelling h, result −3 ÷ (x − 1)² (4 marks)",
+   "(b) (iii) Conjugate, cancelling h, result 1 ÷ √(2x + 1) (4 marks)",
+   "(c) Expansion of (2 + h)³ and division by h (2.5 marks)",
+   "(c) f′(2) = 12 (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T029",
+  "topic": "10. Differentiation from First Principles",
+  "question": "(a) Given that lim (h → 0) (sin h) ÷ h = 1 and lim (h → 0) (cos h − 1) ÷ h = 0, show from first principles that d/dx (cos x) = −sin x. (7 marks)\n\n(b) Given that lim (h → 0) (eʰ − 1) ÷ h = 1, differentiate e^(2x) from first principles. (5 marks)\n\n(c) Explain what is meant by the left-hand and right-hand derivatives of a function at a point, and when a function is differentiable there. Hence determine whether each of the following functions is differentiable at x = 2:\n\nf(x) = x² for x ≤ 2, and f(x) = 4x − 4 for x greater than 2;\n\ng(x) = x² for x ≤ 2, and g(x) = 3x − 2 for x greater than 2. (8 marks)",
+  "marks": 20,
+  "model_answer": "**(a) d/dx (cos x) from first principles**\n\nLet f(x) = cos x. Using cos(A + B) = cos A cos B − sin A sin B:\n\n- f(x + h) − f(x) = cos x cos h − sin x sin h − cos x = cos x (cos h − 1) − sin x sin h.\n- Divide by h: [f(x + h) − f(x)] ÷ h = cos x × (cos h − 1) ÷ h − sin x × (sin h) ÷ h.\n- Let h → 0, using the two standard limits (x in radians): cos x × 0 − sin x × 1.\n\nSo **d/dx (cos x) = −sin x**. ∎\n\n**(b) d/dx e^(2x) from first principles**\n\n- f(x + h) − f(x) = e^(2x + 2h) − e^(2x) = e^(2x)(e^(2h) − 1).\n- Divide by h: e^(2x) × (e^(2h) − 1) ÷ h = 2e^(2x) × (e^(2h) − 1) ÷ (2h).\n- As h → 0, 2h → 0, so (e^(2h) − 1) ÷ (2h) → 1 by the standard limit (with 2h in place of h).\n\nSo **d/dx e^(2x) = 2e^(2x)**, agreeing with the chain rule.\n\n**(c) One-sided derivatives**\n\nThe **left-hand derivative** at a is lim (h → 0⁻) [f(a + h) − f(a)] ÷ h (h through negative values), and the **right-hand derivative** is the same limit with h → 0⁺. f is **differentiable at a only if both exist and are equal**. (A function must also be continuous at a to be differentiable there.)\n\n**f at x = 2:** f(2) = 2² = 4.\n\n- Continuity: the right-hand piece gives 4 × 2 − 4 = 4 = f(2), so f is continuous at 2.\n- Left derivative: [(2 + h)² − 4] ÷ h = (4h + h²) ÷ h = 4 + h → **4**.\n- Right derivative: [4(2 + h) − 4 − 4] ÷ h = 4h ÷ h → **4**.\n- Equal, so **f is differentiable at x = 2, with f′(2) = 4**. The two pieces join smoothly.\n\n**g at x = 2:** g(2) = 4.\n\n- Continuity: 3 × 2 − 2 = 4 = g(2), so g is continuous at 2.\n- Left derivative: 4 (as for f).\n- Right derivative: [3(2 + h) − 2 − 4] ÷ h = 3h ÷ h → **3**.\n- 4 ≠ 3, so **g is not differentiable at x = 2**: the graph has a corner there, although g is continuous.",
+  "marking_points": [
+   "(a) Expansion of cos(x + h) (2 marks)",
+   "(a) Grouping into (cos h − 1) ÷ h and (sin h) ÷ h (3 marks)",
+   "(a) Limits applied to give −sin x (2 marks)",
+   "(b) e^(2x)(e^(2h) − 1) ÷ h rewritten with 2h (3 marks)",
+   "(b) Limit gives 2e^(2x) (2 marks)",
+   "(c) Left and right derivatives defined; differentiable when equal (2 marks)",
+   "(c) f: continuous, both one-sided derivatives 4, differentiable (3 marks)",
+   "(c) g: continuous, one-sided derivatives 4 and 3, not differentiable (corner) (3 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T030",
+  "topic": "10. Differentiation from First Principles",
+  "question": "(a) Show from first principles that d/dx (sin 2x) = 2 cos 2x, stating the standard limits you use. (6 marks)\n\n(b) Differentiate x⁴ from first principles. (4 marks)\n\n(c) Differentiate 1 ÷ x² from first principles. (5 marks)\n\n(d) Explain, with an example of each, four ways in which a function can fail to be differentiable at a point. (5 marks)",
+  "marks": 20,
+  "model_answer": "**(a) sin 2x**\n\nStandard limits (h in radians): lim (h → 0) (sin h) ÷ h = 1 and lim (h → 0) (cos h − 1) ÷ h = 0.\n\n- sin(2x + 2h) − sin 2x = sin 2x cos 2h + cos 2x sin 2h − sin 2x = sin 2x (cos 2h − 1) + cos 2x sin 2h.\n- Divide by h and write each fraction with 2h underneath:\n\n  [sin(2x + 2h) − sin 2x] ÷ h = 2 sin 2x × (cos 2h − 1) ÷ (2h) + 2 cos 2x × (sin 2h) ÷ (2h).\n\n- As h → 0, 2h → 0, so the fractions tend to 0 and 1: the limit is 2 sin 2x × 0 + 2 cos 2x × 1.\n\nSo **d/dx (sin 2x) = 2 cos 2x**. ∎\n\n**(b) x⁴**\n\n- (x + h)⁴ = x⁴ + 4x³h + 6x²h² + 4xh³ + h⁴ (binomial expansion).\n- f(x + h) − f(x) = 4x³h + 6x²h² + 4xh³ + h⁴.\n- Divide by h: 4x³ + 6x²h + 4xh² + h³.\n- Let h → 0: **f′(x) = 4x³**.\n\n**(c) 1 ÷ x²**\n\n- f(x + h) − f(x) = 1 ÷ (x + h)² − 1 ÷ x² = [x² − (x + h)²] ÷ [x²(x + h)²] = (−2xh − h²) ÷ [x²(x + h)²].\n- Divide by h: (−2x − h) ÷ [x²(x + h)²].\n- Let h → 0: −2x ÷ x⁴, so **f′(x) = −2 ÷ x³**, agreeing with the power rule for x⁻².\n\n**(d) Failures of differentiability**\n\nA function is not differentiable at a point where its graph has:\n\n1. **A corner:** the one-sided derivatives exist but differ. |x| at x = 0 (left derivative −1, right derivative 1).\n2. **A cusp:** the graph comes to a sharp point with the one-sided slopes tending to −∞ and +∞. The cube root of x² at x = 0.\n3. **A vertical tangent:** the slope becomes infinite. The cube root of x at x = 0.\n4. **A break (discontinuity):** a function that is not continuous cannot be differentiable. A step function at its jump.\n\nIn the first three cases the function is still continuous: differentiable implies continuous, but continuous does not imply differentiable.",
+  "marking_points": [
+   "(a) Standard limits stated (1 mark)",
+   "(a) Expansion of sin(2x + 2h) and grouping with 2h (3 marks)",
+   "(a) Limit taken to give 2 cos 2x (2 marks)",
+   "(b) Binomial expansion, division by h, result 4x³ (4 marks)",
+   "(c) Common denominator (−2xh − h²) ÷ [x²(x + h)²] (3 marks)",
+   "(c) Result −2 ÷ x³ (2 marks)",
+   "(d) Four failures, each with an example (1 mark each) (4 marks)",
+   "(d) Continuity versus differentiability remark (1 mark)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T031",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "(i) Find the nth differential coefficient of the following functions:\n\n(a) y = sin x (3 marks)\n\n(b) y = logₑx (4 marks)\n\n(c) y = (x² + 1)e^(2x) (7 marks)\n\n(ii) If f(x) = sin 3x in the interval [a, b] such that a = 0, b = π ÷ 6, find the value of c in the interval [a, b]. (6 marks)",
+  "marks": 20,
+  "model_answer": "**(i)(a) y = sin x**\n\n- y₁ = cos x = sin(x + π ÷ 2)\n- y₂ = cos(x + π ÷ 2) = sin(x + 2π ÷ 2)\n- Each differentiation adds π ÷ 2 to the angle, so\n\n**yₙ = sin(x + nπ ÷ 2)**.\n\n(Check: y₂ = sin(x + π) = −sin x, which is correct.)\n\n**(i)(b) y = logₑx = ln x** (x positive)\n\n- y₁ = 1 ÷ x = x⁻¹\n- y₂ = −x⁻² = −1 ÷ x²\n- y₃ = 2x⁻³ = 2! ÷ x³\n- y₄ = −6x⁻⁴ = −3! ÷ x⁴\n\nThe sign alternates starting with +, and the numbers are (n − 1)!, so\n\n**yₙ = (−1)ⁿ⁻¹ (n − 1)! ÷ xⁿ**.\n\n(This is the formula for ln(ax + b) with a = 1, b = 0.)\n\n**(i)(c) y = (x² + 1)e^(2x)**, by Leibnitz's theorem\n\n(uv)ₙ = uₙv + ⁿC₁uₙ₋₁v₁ + ⁿC₂uₙ₋₂v₂ + … . Take u = e^(2x), so uₖ = 2ᵏe^(2x), and v = x² + 1, so v₁ = 2x, v₂ = 2 and v₃ = 0. Only three terms survive:\n\n- yₙ = 2ⁿe^(2x)(x² + 1) + n × 2ⁿ⁻¹e^(2x) × 2x + [n(n − 1) ÷ 2] × 2ⁿ⁻²e^(2x) × 2.\n- Take out 2ⁿ⁻²e^(2x): yₙ = 2ⁿ⁻²e^(2x)[4(x² + 1) + 4nx + n(n − 1)].\n\n**yₙ = 2ⁿ⁻² e^(2x)[4x² + 4nx + n(n − 1) + 4]**.\n\nCheck n = 1: 2⁻¹e^(2x)(4x² + 4x + 4) = e^(2x)(2x² + 2x + 2), which equals the product rule answer 2e^(2x)(x² + 1) + 2x e^(2x).\n\n**(ii) The value of c**\n\nThis is the **mean value theorem** (law of the mean): f(x) = sin 3x is continuous on [0, π ÷ 6] and differentiable on (0, π ÷ 6), so there is a c strictly between a and b with f′(c) = [f(b) − f(a)] ÷ (b − a). (Rolle's theorem does not apply, because f(0) = 0 but f(π ÷ 6) = sin(π ÷ 2) = 1.)\n\n- Chord slope = (1 − 0) ÷ (π ÷ 6 − 0) = 6 ÷ π ≈ 1.9099.\n- f′(c) = 3 cos 3c, so 3 cos 3c = 6 ÷ π, i.e. cos 3c = 2 ÷ π ≈ 0.6366.\n- c lies in (0, π ÷ 6), so 3c lies in (0, π ÷ 2) and 3c = cos⁻¹(0.6366) ≈ 0.8807 radians.\n- **c ≈ 0.8807 ÷ 3 = 0.2936**, which lies in the interval (0, 0.5236), since π ÷ 6 ≈ 0.5236.",
+  "marking_points": [
+   "(i)(a) Pattern from successive derivatives: yₙ = sin(x + nπ ÷ 2) (3 marks)",
+   "(i)(b) First few derivatives of ln x (2 marks)",
+   "(i)(b) yₙ = (−1)ⁿ⁻¹(n − 1)! ÷ xⁿ (2 marks)",
+   "(i)(c) Leibnitz's theorem with u = e^(2x), v = x² + 1 (2 marks)",
+   "(i)(c) Three surviving terms written correctly (3 marks)",
+   "(i)(c) Simplified result 2ⁿ⁻²e^(2x)[4x² + 4nx + n(n − 1) + 4] (2 marks)",
+   "(ii) Mean value theorem identified with conditions; Rolle does not apply (2 marks)",
+   "(ii) Chord slope 6 ÷ π and 3 cos 3c = 6 ÷ π (2 marks)",
+   "(ii) c ≈ 0.2936, inside the interval (2 marks)"
+  ],
+  "origin": "past paper 2017/2018 (ACS 312 Advanced Mathematics II)"
+ },
+ {
+  "id": "ACS-CM201-T032",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "(a) Show that the nth derivative of sin(ax + b) is aⁿ sin(ax + b + nπ ÷ 2), and that the nth derivative of 1 ÷ (ax + b) is (−1)ⁿ n! aⁿ ÷ (ax + b)ⁿ⁺¹. (6 marks)\n\n(b) Find:\n\n(i) the fifth derivative of e^(−2x);\n\n(ii) the fourth derivative of cos 3x;\n\n(iii) the third derivative of ln(2x + 5);\n\n(iv) the fourth derivative of 1 ÷ (3x − 1). (8 marks)\n\n(c) By expressing 1 ÷ [(x − 1)(x − 3)] in partial fractions, find its nth derivative, and check your answer for n = 1 at x = 0. (6 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Two standard nth derivatives**\n\n**y = sin(ax + b):**\n\n- y₁ = a cos(ax + b) = a sin(ax + b + π ÷ 2), since cos θ = sin(θ + π ÷ 2).\n- Differentiating again multiplies by a and adds another π ÷ 2: y₂ = a² sin(ax + b + 2π ÷ 2), and so on.\n- So **yₙ = aⁿ sin(ax + b + nπ ÷ 2)**.\n\n**y = 1 ÷ (ax + b) = (ax + b)⁻¹:**\n\n- y₁ = −a(ax + b)⁻²\n- y₂ = 2a²(ax + b)⁻³\n- y₃ = −6a³(ax + b)⁻⁴ = (−1)³ 3! a³ (ax + b)⁻⁴\n- Each step multiplies by a and by the next negative power, so **yₙ = (−1)ⁿ n! aⁿ ÷ (ax + b)ⁿ⁺¹**.\n\n**(b) Particular derivatives**\n\n(i) For e^(ax), yₙ = aⁿe^(ax). With a = −2, n = 5: y₅ = (−2)⁵e^(−2x) = **−32e^(−2x)**.\n\n(ii) For cos(ax + b), yₙ = aⁿ cos(ax + b + nπ ÷ 2). With a = 3, n = 4: y₄ = 3⁴ cos(3x + 2π) = **81 cos 3x**.\n\n(iii) For ln(ax + b), yₙ = (−1)ⁿ⁻¹(n − 1)! aⁿ ÷ (ax + b)ⁿ. With a = 2, n = 3: y₃ = (−1)² × 2! × 2³ ÷ (2x + 5)³ = **16 ÷ (2x + 5)³**.\n\n(iv) With a = 3, n = 4 in the formula of (a): y₄ = (−1)⁴ × 4! × 3⁴ ÷ (3x − 1)⁵ = 24 × 81 ÷ (3x − 1)⁵ = **1,944 ÷ (3x − 1)⁵**.\n\n**(c) Partial fractions**\n\n- 1 ÷ [(x − 1)(x − 3)] = A ÷ (x − 3) + B ÷ (x − 1). Then 1 = A(x − 1) + B(x − 3). x = 3 gives A = ½; x = 1 gives B = −½.\n- So y = ½[1 ÷ (x − 3) − 1 ÷ (x − 1)].\n- Apply the 1 ÷ (ax + b) formula (a = 1) to each part:\n\n**yₙ = [(−1)ⁿ n! ÷ 2] × [1 ÷ (x − 3)ⁿ⁺¹ − 1 ÷ (x − 1)ⁿ⁺¹]**.\n\n**Check, n = 1 at x = 0:** formula gives (−1 ÷ 2)[1 ÷ 9 − 1] = (−1 ÷ 2) × (−8 ÷ 9) = 4 ÷ 9. Directly, y = (x² − 4x + 3)⁻¹ gives y₁ = −(2x − 4) ÷ (x² − 4x + 3)², which at x = 0 is 4 ÷ 9. ✓",
+  "marking_points": [
+   "(a) sin(ax + b): pattern of adding π ÷ 2 and multiplying by a (3 marks)",
+   "(a) 1 ÷ (ax + b): first three derivatives and the general formula (3 marks)",
+   "(b) Four derivatives correct (2 marks each) (8 marks)",
+   "(c) Partial fractions ½[1 ÷ (x − 3) − 1 ÷ (x − 1)] (2 marks)",
+   "(c) nth derivative formula (2.5 marks)",
+   "(c) Check for n = 1 at x = 0 gives 4 ÷ 9 (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T033",
+  "topic": "11. Successive Differentiation and Leibnitz's Theorem",
+  "question": "(a) State Leibnitz's theorem for the nth derivative of the product of two functions u and v, and explain how the choice of u and v makes the theorem easy to apply. (4 marks)\n\n(b) Use Leibnitz's theorem to find the nth derivative of x³eˣ. (6 marks)\n\n(c) If y = tan⁻¹x, show that (1 + x²)y₁ = 1, and hence, by Leibnitz's theorem, that\n\n(1 + x²)yₙ₊₁ + 2nxyₙ + n(n − 1)yₙ₋₁ = 0.\n\nDeduce the values of y₃ and y₅ at x = 0, and hence obtain the Maclaurin series of tan⁻¹x as far as the term in x⁵. (10 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Leibnitz's theorem**\n\nIf u and v are functions of x with nth derivatives uₙ and vₙ, then\n\n- **(uv)ₙ = uₙv + ⁿC₁uₙ₋₁v₁ + ⁿC₂uₙ₋₂v₂ + … + ⁿCᵣuₙ₋ᵣvᵣ + … + uvₙ**,\n\nwhere ⁿCᵣ = n! ÷ [r!(n − r)!] are the binomial coefficients (ⁿC₁ = n, ⁿC₂ = n(n − 1) ÷ 2). The pattern is that of the binomial expansion of (a + b)ⁿ; for n = 1 it is the product rule.\n\n**Choice of u and v:** let v be the factor whose derivatives **become zero** quickly (usually a polynomial such as x² or x³), and u the factor whose nth derivative is known (eᵃˣ, sin x, …). Then only the first few terms of the expansion are non-zero.\n\n**(b) nth derivative of x³eˣ**\n\nTake u = eˣ (uₖ = eˣ for every k) and v = x³ (v₁ = 3x², v₂ = 6x, v₃ = 6, v₄ = 0). Four terms survive:\n\n- yₙ = eˣ × x³ + n × eˣ × 3x² + [n(n − 1) ÷ 2] × eˣ × 6x + [n(n − 1)(n − 2) ÷ 6] × eˣ × 6.\n\n**yₙ = eˣ[x³ + 3nx² + 3n(n − 1)x + n(n − 1)(n − 2)]**.\n\nCheck n = 1: eˣ(x³ + 3x²), which is the product rule answer.\n\n**(c) y = tan⁻¹x**\n\ny₁ = 1 ÷ (1 + x²), so **(1 + x²)y₁ = 1**.\n\nDifferentiate this n times by Leibnitz, with u = y₁ and v = 1 + x² (v₁ = 2x, v₂ = 2, v₃ = 0); the right-hand side, a constant, gives 0:\n\n- (1 + x²)yₙ₊₁ + n(2x)yₙ + [n(n − 1) ÷ 2](2)yₙ₋₁ = 0,\n\ni.e. **(1 + x²)yₙ₊₁ + 2nxyₙ + n(n − 1)yₙ₋₁ = 0**. ∎\n\n**Values at x = 0:** putting x = 0 gives yₙ₊₁(0) = −n(n − 1)yₙ₋₁(0). With y(0) = 0 and y₁(0) = 1:\n\n- n = 1: y₂(0) = 0 × y(0) = 0.\n- n = 2: y₃(0) = −2 × 1 × y₁(0) = **−2**.\n- n = 3: y₄(0) = −6 × y₂(0) = 0.\n- n = 4: y₅(0) = −4 × 3 × y₃(0) = −12 × (−2) = **24**.\n\n**Maclaurin series:** tan⁻¹x = y(0) + x y₁(0) + x²y₂(0) ÷ 2! + x³y₃(0) ÷ 3! + x⁴y₄(0) ÷ 4! + x⁵y₅(0) ÷ 5! + …\n\n- = x − 2x³ ÷ 6 + 24x⁵ ÷ 120 + … = **x − x³ ÷ 3 + x⁵ ÷ 5 − …**",
+  "marking_points": [
+   "(a) Leibnitz's theorem stated with binomial coefficients (3 marks)",
+   "(a) Let v be the polynomial so that terms vanish (1 mark)",
+   "(b) u = eˣ, v = x³ with derivatives; four terms (4 marks)",
+   "(b) Simplified yₙ (2 marks)",
+   "(c) (1 + x²)y₁ = 1 (1 mark)",
+   "(c) Leibnitz applied to obtain the relation (3 marks)",
+   "(c) yₙ₊₁(0) = −n(n − 1)yₙ₋₁(0); y₃(0) = −2 and y₅(0) = 24 (3 marks)",
+   "(c) Series x − x³ ÷ 3 + x⁵ ÷ 5 (3 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T034",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "(a) If y = sin(m sin⁻¹x) where m is a constant, show that\n\n(1 − x²) d²y/dx² − x dy/dx + m²y = 0 (10 marks)\n\n(b) Given u = f(x, y), and\n\nx = r cos θ, y = r sin θ\n\nProve that\n\nr ∂u/∂r = x ∂f/∂x + y ∂f/∂y\n\nand\n\n∂u/∂θ = x ∂f/∂y − y ∂f/∂x (10 marks)",
+  "marks": 20,
+  "model_answer": "**(a) y = sin(m sin⁻¹x)**\n\nWrite y₁ = dy/dx and y₂ = d²y/dx².\n\n- Chain rule: y₁ = cos(m sin⁻¹x) × m × 1 ÷ √(1 − x²) = m cos(m sin⁻¹x) ÷ √(1 − x²).\n- Square and multiply by (1 − x²) to clear the root:\n\n  (1 − x²)y₁² = m² cos²(m sin⁻¹x) = m²[1 − sin²(m sin⁻¹x)] = **m²(1 − y²)**.\n\n- Differentiate both sides with respect to x (product rule on the left, chain rule on the right):\n\n  (1 − x²) × 2y₁y₂ − 2x y₁² = m² × (−2y y₁).\n\n- Divide every term by 2y₁ (y₁ ≠ 0):\n\n  (1 − x²)y₂ − x y₁ = −m²y.\n\nHence **(1 − x²) d²y/dx² − x dy/dx + m²y = 0**. ∎\n\n(With m = 1, y = sin(sin⁻¹x) = x, and the equation reduces to −x + x = 0, a quick check. Squaring first avoids differentiating a quotient.)\n\n**(b) Change to polar coordinates**\n\nu = f(x, y) where x and y are themselves functions of r and θ. By the **chain rule for a function of two variables** (the total differential du = (∂f/∂x) dx + (∂f/∂y) dy, divided by a small change in r with θ held constant, and then by a small change in θ with r held constant):\n\n- ∂u/∂r = (∂f/∂x)(∂x/∂r) + (∂f/∂y)(∂y/∂r);\n- ∂u/∂θ = (∂f/∂x)(∂x/∂θ) + (∂f/∂y)(∂y/∂θ).\n\nFrom x = r cos θ and y = r sin θ:\n\n- ∂x/∂r = cos θ, ∂y/∂r = sin θ;\n- ∂x/∂θ = −r sin θ = −y, ∂y/∂θ = r cos θ = x.\n\n**First result:** ∂u/∂r = cos θ ∂f/∂x + sin θ ∂f/∂y. Multiply by r:\n\n- r ∂u/∂r = (r cos θ) ∂f/∂x + (r sin θ) ∂f/∂y = **x ∂f/∂x + y ∂f/∂y**. ∎\n\n**Second result:**\n\n- ∂u/∂θ = (−y) ∂f/∂x + (x) ∂f/∂y = **x ∂f/∂y − y ∂f/∂x**. ∎\n\n**Check** with f = x² + y² = r²: r ∂u/∂r = r × 2r = 2r², and x(2x) + y(2y) = 2(x² + y²) = 2r² ✓; ∂u/∂θ = 0, and x(2y) − y(2x) = 0 ✓.",
+  "marking_points": [
+   "(a) y₁ by the chain rule (3 marks)",
+   "(a) (1 − x²)y₁² = m²(1 − y²) (3 marks)",
+   "(a) Differentiation and division by 2y₁ giving the result (4 marks)",
+   "(b) Chain rule for u = f(x, y) with x, y functions of r and θ (3 marks)",
+   "(b) Partial derivatives of x and y with respect to r and θ (2 marks)",
+   "(b) r ∂u/∂r = x ∂f/∂x + y ∂f/∂y (2.5 marks)",
+   "(b) ∂u/∂θ = x ∂f/∂y − y ∂f/∂x (2.5 marks)"
+  ],
+  "origin": "past paper 2017/2018 (ACS 312 Advanced Mathematics II)"
+ },
+ {
+  "id": "ACS-CM201-T035",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "(a) Define homogeneous function and show that the function defined below:\n\nf(x, y) = (x² + y²) ÷ (4xy) + (y ÷ x) sin(x ÷ y)\n\nis homogeneous of degree 0. (8 marks)\n\n(b) Let u = f(x₁, x₂, …, xₙ) be homogeneous differentiable function of degree m in the independent variables x₁, x₂, x₃, …, xₙ show that\n\nx₁ ∂f/∂x₁ + x₂ ∂f/∂x₂ + … + xₙ ∂f/∂xₙ = mf,\n\nhence show that if f(x, y) = x³ + 4xy² − 3y³\n\nthen x ∂f/∂x + y ∂f/∂y = 3f (12 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Homogeneous functions**\n\nA function f(x, y) is **homogeneous of degree n** if, for all t positive,\n\n- **f(tx, ty) = tⁿ f(x, y)**.\n\n(For several variables: f(tx₁, …, txₙ) = tⁿ f(x₁, …, xₙ).) For a polynomial this means every term has the same total degree n. A homogeneous function of degree n can be written xⁿ g(y ÷ x), so apart from the factor xⁿ it depends only on the ratio y ÷ x.\n\n**The given function.** Replace x by tx and y by ty:\n\n- First term: [(tx)² + (ty)²] ÷ [4(tx)(ty)] = t²(x² + y²) ÷ [t² × 4xy] = (x² + y²) ÷ (4xy).\n- Second term: (ty ÷ tx) sin(tx ÷ ty) = (y ÷ x) sin(x ÷ y), since the t's cancel in each ratio.\n\nSo f(tx, ty) = f(x, y) = **t⁰ f(x, y)**: f is homogeneous of **degree 0**. (Each term is a function of the ratio x ÷ y only.)\n\n**(b) Euler's theorem**\n\n**Proof.** Since f is homogeneous of degree m,\n\n- f(tx₁, tx₂, …, txₙ) = tᵐ f(x₁, x₂, …, xₙ) for all t positive.\n\nWrite Xᵢ = txᵢ, so dXᵢ/dt = xᵢ. Differentiate both sides with respect to t. On the left use the chain rule (each Xᵢ depends on t); the right-hand side is tᵐ times a quantity that does not depend on t:\n\n- x₁ ∂f/∂X₁ + x₂ ∂f/∂X₂ + … + xₙ ∂f/∂Xₙ = m tᵐ⁻¹ f(x₁, x₂, …, xₙ),\n\nwhere the partial derivatives are evaluated at (tx₁, …, txₙ). This holds for every t, so put **t = 1** (then Xᵢ = xᵢ):\n\n- **x₁ ∂f/∂x₁ + x₂ ∂f/∂x₂ + … + xₙ ∂f/∂xₙ = mf**. ∎\n\n**Hence, for f(x, y) = x³ + 4xy² − 3y³.** Every term has total degree 3 (x³; x·y² is 1 + 2; y³), so f is homogeneous of degree 3, and Euler's theorem gives x ∂f/∂x + y ∂f/∂y = 3f. Directly:\n\n- ∂f/∂x = 3x² + 4y²; ∂f/∂y = 8xy − 9y².\n- x ∂f/∂x + y ∂f/∂y = 3x³ + 4xy² + 8xy² − 9y³ = 3x³ + 12xy² − 9y³ = 3(x³ + 4xy² − 3y³) = **3f**. ∎",
+  "marking_points": [
+   "(a) Definition: f(tx, ty) = tⁿ f(x, y) (3 marks)",
+   "(a) Substitution of tx, ty in both terms (3 marks)",
+   "(a) Conclusion: f(tx, ty) = t⁰ f, degree 0 (2 marks)",
+   "(b) Start from f(tx₁, …, txₙ) = tᵐ f (2 marks)",
+   "(b) Differentiation with respect to t by the chain rule (3 marks)",
+   "(b) t = 1 gives the result (2 marks)",
+   "(b) f = x³ + 4xy² − 3y³ is homogeneous of degree 3 (1 mark)",
+   "(b) Partial derivatives and verification x ∂f/∂x + y ∂f/∂y = 3f (4 marks)"
+  ],
+  "origin": "past paper 2017/2018 (ACS 312 Advanced Mathematics II)"
+ },
+ {
+  "id": "ACS-CM201-T036",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "(a) Explain what is meant by the partial derivatives ∂z/∂x and ∂z/∂y of a function z = f(x, y), giving the definition of ∂z/∂x as a limit. (4 marks)\n\n(b) For z = x³y² − 4xy³ + 2x, find ∂z/∂x, ∂z/∂y, ∂²z/∂x², ∂²z/∂y², and the two mixed second partial derivatives, and verify that the mixed derivatives are equal. (8 marks)\n\n(c) Show that z = eˣ sin y satisfies Laplace's equation ∂²z/∂x² + ∂²z/∂y² = 0. (3 marks)\n\n(d) For z = x²y³, use the total differential to estimate the change in z when x increases from 2 to 2.02 and y decreases from 1 to 0.99. Compare the estimate with the exact change. (5 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Partial derivatives**\n\nFor z = f(x, y), the **partial derivative with respect to x**, written ∂z/∂x (or ∂f/∂x, fₓ), is found by differentiating with respect to x while treating **y as a constant**:\n\n- ∂f/∂x = lim (h → 0) [f(x + h, y) − f(x, y)] ÷ h.\n\nSimilarly ∂z/∂y treats x as a constant. ∂f/∂x is the rate of change of f in the x direction when y is held fixed. All the single-variable rules (product, quotient, chain) still apply.\n\n**(b) z = x³y² − 4xy³ + 2x**\n\n- **∂z/∂x = 3x²y² − 4y³ + 2** (y constant).\n- **∂z/∂y = 2x³y − 12xy²** (x constant; the term 2x is a constant, so its derivative is 0).\n- **∂²z/∂x² = 6xy²**.\n- **∂²z/∂y² = 2x³ − 24xy**.\n- ∂²z/∂y∂x = ∂/∂y (3x²y² − 4y³ + 2) = **6x²y − 12y²**.\n- ∂²z/∂x∂y = ∂/∂x (2x³y − 12xy²) = **6x²y − 12y²**.\n\nThe mixed derivatives are **equal**, as expected for a function whose second partial derivatives are continuous. This is a useful check on the working.\n\n**(c) Laplace's equation for z = eˣ sin y**\n\n- ∂z/∂x = eˣ sin y, so ∂²z/∂x² = eˣ sin y.\n- ∂z/∂y = eˣ cos y, so ∂²z/∂y² = −eˣ sin y.\n- ∂²z/∂x² + ∂²z/∂y² = eˣ sin y − eˣ sin y = **0**. ✓\n\n**(d) Total differential for z = x²y³**\n\nδz ≈ (∂z/∂x) δx + (∂z/∂y) δy, with ∂z/∂x = 2xy³ and ∂z/∂y = 3x²y².\n\n- At (2, 1): ∂z/∂x = 2 × 2 × 1 = 4 and ∂z/∂y = 3 × 4 × 1 = 12.\n- δx = 0.02 and δy = −0.01.\n- **δz ≈ 4 × 0.02 + 12 × (−0.01) = 0.08 − 0.12 = −0.04**.\n\n**Exact:** z(2, 1) = 4 and z(2.02, 0.99) = 2.02² × 0.99³ = 4.0804 × 0.970299 = 3.959208. Exact change = 3.959208 − 4 = −0.040792. The estimate −0.04 is close; the difference comes from the second-order terms the total differential ignores.",
+  "marking_points": [
+   "(a) Meaning: differentiate with the other variable held constant (2 marks)",
+   "(a) Limit definition of ∂f/∂x (2 marks)",
+   "(b) Two first partial derivatives (1 mark each) (2 marks)",
+   "(b) Two second derivatives ∂²z/∂x² and ∂²z/∂y² (1 mark each) (2 marks)",
+   "(b) Both mixed derivatives 6x²y − 12y², shown equal (4 marks)",
+   "(c) Second derivatives and their sum 0 (3 marks)",
+   "(d) Total differential formula and partials 4 and 12 at (2, 1) (2 marks)",
+   "(d) Estimate −0.04 (1.5 marks)",
+   "(d) Exact change −0.040792 and comment (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T037",
+  "topic": "12. Partial Differentiation, Homogeneous Functions and Euler's Theorem",
+  "question": "(a) If u = tan⁻¹[(x³ + y³) ÷ (x − y)], show that x ∂u/∂x + y ∂u/∂y = sin 2u. (8 marks)\n\n(b) If u = ln[(x⁴ + y⁴) ÷ (x + y)], show that x ∂u/∂x + y ∂u/∂y = 3. (5 marks)\n\n(c) The production function of Company Q (illustrative) is Q = 5K^0.3 L^0.7, where K is capital and L is labour. Show that Q is homogeneous, state its degree, verify Euler's theorem for Q, and interpret the result in terms of returns to scale and the payment of the inputs. (5 marks)\n\n(d) Explain why Euler's theorem cannot be applied to f(x, y) = x² + y. (2 marks)",
+  "marks": 20,
+  "model_answer": "**(a) u = tan⁻¹[(x³ + y³) ÷ (x − y)]**\n\nu itself is not homogeneous, but **tan u = (x³ + y³) ÷ (x − y)** is: replacing x, y by tx, ty gives t³(x³ + y³) ÷ [t(x − y)] = t² tan u. So tan u is homogeneous of **degree 2**.\n\n- Euler's theorem on tan u: x ∂(tan u)/∂x + y ∂(tan u)/∂y = 2 tan u.\n- Chain rule: ∂(tan u)/∂x = sec²u ∂u/∂x and ∂(tan u)/∂y = sec²u ∂u/∂y.\n- So sec²u (x ∂u/∂x + y ∂u/∂y) = 2 tan u, and\n\n  x ∂u/∂x + y ∂u/∂y = 2 tan u ÷ sec²u = 2 tan u cos²u = 2 sin u cos u = **sin 2u**. ∎\n\n**(b) u = ln[(x⁴ + y⁴) ÷ (x + y)]**\n\neᵘ = (x⁴ + y⁴) ÷ (x + y) is homogeneous of degree 4 − 1 = **3**.\n\n- Euler on eᵘ: x ∂(eᵘ)/∂x + y ∂(eᵘ)/∂y = 3eᵘ.\n- Chain rule: ∂(eᵘ)/∂x = eᵘ ∂u/∂x, so eᵘ(x ∂u/∂x + y ∂u/∂y) = 3eᵘ.\n- Divide by eᵘ (never zero): **x ∂u/∂x + y ∂u/∂y = 3**. ∎\n\n**(c) Cobb-Douglas Q = 5K^0.3 L^0.7**\n\n- Q(tK, tL) = 5t^0.3 K^0.3 t^0.7 L^0.7 = t^(0.3 + 0.7) × 5K^0.3 L^0.7 = t Q. So Q is **homogeneous of degree 1** (0.3 + 0.7 = 1).\n- ∂Q/∂K = 1.5K^(−0.7) L^0.7, so K ∂Q/∂K = 1.5K^0.3 L^0.7 = 0.3Q.\n- ∂Q/∂L = 3.5K^0.3 L^(−0.3), so L ∂Q/∂L = 3.5K^0.3 L^0.7 = 0.7Q.\n- K ∂Q/∂K + L ∂Q/∂L = 0.3Q + 0.7Q = **Q = 1 × Q**, as Euler's theorem with n = 1 requires. ✓\n\n**Interpretation:** degree 1 means **constant returns to scale**: doubling both capital and labour doubles output. Euler's result says that if each input is paid its marginal product (∂Q/∂K per unit of capital, ∂Q/∂L per unit of labour), the payments use up exactly the whole output, with capital receiving 30% and labour 70%.\n\n**(d) Non-homogeneous function**\n\nEuler's theorem applies only to **homogeneous** functions. In x² + y the terms have degrees 2 and 1, so there is no single n with f(tx, ty) = tⁿ f(x, y). Indeed x ∂f/∂x + y ∂f/∂y = x(2x) + y(1) = 2x² + y, which is not a constant multiple of x² + y.",
+  "marking_points": [
+   "(a) tan u homogeneous of degree 2 (2 marks)",
+   "(a) Euler applied to tan u with the chain rule (sec²u) (3 marks)",
+   "(a) Simplified to 2 sin u cos u = sin 2u (3 marks)",
+   "(b) eᵘ homogeneous of degree 3 (2 marks)",
+   "(b) Euler on eᵘ and division by eᵘ (3 marks)",
+   "(c) Degree 1 shown (1.5 marks)",
+   "(c) Euler verified: 0.3Q + 0.7Q = Q (2 marks)",
+   "(c) Constant returns to scale and payment of inputs exhausting output (1.5 marks)",
+   "(d) Not homogeneous (degrees 2 and 1); x ∂f/∂x + y ∂f/∂y = 2x² + y (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T038",
+  "topic": "13. Taylor's Theorem",
+  "question": "(a) State Taylor's theorem for f(a + h) with the Lagrange form of the remainder, write down the equivalent form in powers of (x − a), and show that the Maclaurin series and the law of the mean are special cases of it. (8 marks)\n\n(b) Expand cos x in powers of (x − π ÷ 3) as far as the term in (x − π ÷ 3)³. (6 marks)\n\n(c) Express f(x) = x³ + 2x² − 3x + 4 in powers of (x − 2), explain why the expansion is exact, and use it to find f(2.1). (6 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Taylor's theorem**\n\nIf f and its first n + 1 derivatives are continuous on an interval containing a and a + h, then\n\n- **f(a + h) = f(a) + h f′(a) + h² f″(a) ÷ 2! + … + hⁿ f⁽ⁿ⁾(a) ÷ n! + Rₙ**,\n\nwhere the **Lagrange remainder** is **Rₙ = h^(n + 1) f⁽ⁿ⁺¹⁾(a + θh) ÷ (n + 1)!** for some θ with `0 < θ < 1`.\n\n**In powers of (x − a)** (put h = x − a):\n\n- f(x) = f(a) + (x − a) f′(a) + (x − a)² f″(a) ÷ 2! + … + (x − a)ⁿ f⁽ⁿ⁾(a) ÷ n! + Rₙ, with Rₙ = (x − a)^(n + 1) f⁽ⁿ⁺¹⁾(c) ÷ (n + 1)! for some c between a and x.\n\nIf Rₙ → 0 as n → ∞, f equals its **Taylor series** Σ f⁽ⁿ⁾(a)(x − a)ⁿ ÷ n!.\n\n**Special cases:**\n\n- **a = 0** gives f(x) = f(0) + x f′(0) + x² f″(0) ÷ 2! + …, the **Maclaurin series**.\n- **n = 0** gives f(a + h) = f(a) + h f′(a + θh): with b = a + h and c = a + θh, this is f(b) − f(a) = (b − a) f′(c), the **law of the mean**. Taylor's theorem is the law of the mean extended to higher derivatives.\n\n**(b) cos x about π ÷ 3**\n\n- f = cos x → cos(π ÷ 3) = ½.\n- f′ = −sin x → −sin(π ÷ 3) = −√3 ÷ 2.\n- f″ = −cos x → −½.\n- f‴ = sin x → √3 ÷ 2.\n\nCoefficients f⁽ⁿ⁾(a) ÷ n!: ½, −√3 ÷ 2, (−½) ÷ 2! = −¼, (√3 ÷ 2) ÷ 3! = √3 ÷ 12. So\n\n- **cos x ≈ ½ − (√3 ÷ 2)(x − π ÷ 3) − ¼(x − π ÷ 3)² + (√3 ÷ 12)(x − π ÷ 3)³**.\n\n(Remember to divide by n!: forgetting the factorial is the most common error.)\n\n**(c) Polynomial in powers of (x − 2)**\n\n- f(2) = 8 + 8 − 6 + 4 = 14.\n- f′(x) = 3x² + 4x − 3 → f′(2) = 12 + 8 − 3 = 17.\n- f″(x) = 6x + 4 → f″(2) = 16.\n- f‴(x) = 6, and every higher derivative is 0.\n\nf(x) = 14 + 17(x − 2) + 16(x − 2)² ÷ 2! + 6(x − 2)³ ÷ 3!, i.e.\n\n- **x³ + 2x² − 3x + 4 = 14 + 17(x − 2) + 8(x − 2)² + (x − 2)³**.\n\n**Exact** because the fourth derivative of a cubic is zero, so the remainder R₃ is zero: a polynomial of degree n equals its Taylor polynomial of degree n.\n\n**f(2.1):** x − 2 = 0.1, so f(2.1) = 14 + 17 × 0.1 + 8 × 0.01 + 0.001 = 14 + 1.7 + 0.08 + 0.001 = **15.781**. Directly: 9.261 + 8.82 − 6.3 + 4 = 15.781. ✓",
+  "marking_points": [
+   "(a) Taylor's theorem with the Lagrange remainder (3 marks)",
+   "(a) Form in powers of (x − a) (2 marks)",
+   "(a) a = 0 gives Maclaurin; n = 0 gives the law of the mean (3 marks)",
+   "(b) Four derivatives at π ÷ 3 (3 marks)",
+   "(b) Coefficients divided by n! and the expansion written (3 marks)",
+   "(c) Derivatives at 2: 14, 17, 16, 6 (2 marks)",
+   "(c) Expansion 14 + 17(x − 2) + 8(x − 2)² + (x − 2)³ and why exact (2.5 marks)",
+   "(c) f(2.1) = 15.781 (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T039",
+  "topic": "13. Taylor's Theorem",
+  "question": "(a) Use Taylor's theorem to expand √x in powers of (x − 9) as far as the term in (x − 9)². (6 marks)\n\n(b) Use your expansion to estimate √9.2 to six decimal places, and compare with the true value 3.033150. (4 marks)\n\n(c) Using the Taylor expansion of ln x about x = 1, ln x = (x − 1) − (x − 1)² ÷ 2 + (x − 1)³ ÷ 3 − …, estimate ln 0.9 from the first three terms. (4 marks)\n\n(d) The Maclaurin polynomial of degree 2 is used to approximate e^0.2. Find the approximation, use the Lagrange form of the remainder to find an upper bound for the error, and show that the actual error lies within the bound. (6 marks)",
+  "marks": 20,
+  "model_answer": "**(a) √x about x = 9**\n\n- f(x) = x^0.5 → f(9) = 3.\n- f′(x) = ½x^(−0.5) = 1 ÷ (2√x) → f′(9) = 1 ÷ 6.\n- f″(x) = −¼x^(−1.5) = −1 ÷ (4x√x) → f″(9) = −1 ÷ (4 × 27) = −1 ÷ 108.\n\nThe (x − 9)² coefficient is f″(9) ÷ 2! = −1 ÷ 216. So\n\n- **√x ≈ 3 + (x − 9) ÷ 6 − (x − 9)² ÷ 216**.\n\n**(b) √9.2**\n\nx − 9 = 0.2, so (x − 9) ÷ 6 = 0.2 ÷ 6 = 0.033333 and (x − 9)² ÷ 216 = 0.04 ÷ 216 = 0.000185 (6 d.p.).\n\n- √9.2 ≈ 3 + 0.033333 − 0.000185 = **3.033148**.\n- True value 3.033150: the error is about 0.000002, because x − 9 = 0.2 is small compared with 9.\n\n**(c) ln 0.9**\n\nx − 1 = −0.1. The first term is −0.1; the second is −0.01 ÷ 2 = −0.005; the third is −0.001 ÷ 3 = −0.000333.\n\n- ln 0.9 ≈ −0.1 − 0.005 − 0.000333 = **−0.105333**.\n- The true value is −0.105361; adding the next term, −0.0001 ÷ 4 = −0.000025, would bring the estimate closer.\n\n**(d) e^0.2 and the error bound**\n\nMaclaurin polynomial of degree 2: e^0.2 ≈ 1 + 0.2 + 0.2² ÷ 2 = 1 + 0.2 + 0.02 = **1.22**.\n\nLagrange remainder with n = 2, a = 0, h = 0.2: R₂ = 0.2³ ÷ 3! × e^c for some c between 0 and 0.2.\n\n- e^c is less than e^0.2, which is less than 2, so **|R₂| is less than 2 × 0.008 ÷ 6 = 0.002667**.\n- Actual value e^0.2 = 1.221403, so the actual error = 1.221403 − 1.22 = **0.001403**, which is inside the bound. ✓\n\nThe general bound is |Rₙ| ≤ M|x − a|^(n + 1) ÷ (n + 1)!, where M bounds |f⁽ⁿ⁺¹⁾| between a and x.",
+  "marking_points": [
+   "(a) Derivatives at 9: 3, 1 ÷ 6, −1 ÷ 108 (3 marks)",
+   "(a) Expansion with coefficient −1 ÷ 216 (3 marks)",
+   "(b) √9.2 ≈ 3.033148 with comparison (4 marks)",
+   "(c) Three terms with x − 1 = −0.1; ln 0.9 ≈ −0.105333 (4 marks)",
+   "(d) Approximation 1.22 (1.5 marks)",
+   "(d) Remainder R₂ = 0.2³ e^c ÷ 3! and bound 0.002667 (3 marks)",
+   "(d) Actual error 0.001403 within the bound (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T040",
+  "topic": "13. Taylor's Theorem",
+  "question": "(a) Expand eˣ in powers of (x − 2) as far as the term in (x − 2)³. (5 marks)\n\n(b) Obtain the Taylor expansion of sin x about x = π ÷ 4 as far as the term in (x − π ÷ 4)², and use it to estimate sin 46° to six decimal places. (8 marks)\n\n(c) The quadratic Taylor polynomial of ln x about x = 1 is (x − 1) − (x − 1)² ÷ 2. Use it to estimate ln 1.2, find an upper bound for the error from the Lagrange form of the remainder, and check that the actual error, using ln 1.2 = 0.182322, lies within the bound. (7 marks)",
+  "marks": 20,
+  "model_answer": "**(a) eˣ about x = 2**\n\nEvery derivative of eˣ is eˣ, so every derivative at x = 2 equals e². By Taylor's theorem in powers of (x − 2):\n\n- **eˣ = e²[1 + (x − 2) + (x − 2)² ÷ 2! + (x − 2)³ ÷ 3! + …]**, valid for all x.\n\n**(b) sin x about π ÷ 4 and sin 46°**\n\n- f = sin x → sin(π ÷ 4) = √2 ÷ 2.\n- f′ = cos x → √2 ÷ 2.\n- f″ = −sin x → −√2 ÷ 2, so the (x − π ÷ 4)² coefficient is (−√2 ÷ 2) ÷ 2!.\n\nSo **sin x ≈ (√2 ÷ 2)[1 + (x − π ÷ 4) − (x − π ÷ 4)² ÷ 2]**.\n\nAngles must be in **radians**: 46° = 45° + 1°, and 1° = π ÷ 180 radians. So x − π ÷ 4 = π ÷ 180 = 0.0174533 (seven decimal places are carried so that the answer is correct to six).\n\n- (x − π ÷ 4)² ÷ 2 = 0.0174533² ÷ 2 = 0.0001523.\n- Bracket: 1 + 0.0174533 − 0.0001523 = 1.0173010.\n- √2 ÷ 2 = 0.7071068, so sin 46° ≈ 0.7071068 × 1.0173010 = 0.71934045, i.e. **sin 46° ≈ 0.719340**.\n\nThe true value is 0.719340, so the estimate agrees with it to six decimal places (the error is about 0.0000006).\n\n**(c) ln 1.2 and the error bound**\n\nWith x − 1 = 0.2: ln 1.2 ≈ 0.2 − 0.04 ÷ 2 = 0.2 − 0.02 = **0.18**.\n\nThe polynomial has degree n = 2, so the Lagrange remainder is R₂ = (x − 1)³ f‴(c) ÷ 3! for some c between 1 and 1.2. Here f‴(x) = 2 ÷ x³.\n\n- For c between 1 and 1.2, c³ is greater than 1, so f‴(c) = 2 ÷ c³ is less than 2: take M = 2.\n- **|R₂| ≤ 2 × 0.2³ ÷ 3! = 2 × 0.008 ÷ 6 = 0.002667**.\n- Actual error = 0.182322 − 0.18 = **0.002322**, which is inside the bound. ✓\n\nThe bound is small because |x − 1|³ = 0.008 is small and 3! grows quickly.",
+  "marking_points": [
+   "(a) All derivatives at 2 equal e²; expansion written (5 marks)",
+   "(b) Derivatives at π ÷ 4 and the expansion (3 marks)",
+   "(b) Conversion of 1° to 0.0174533 radians (2 marks)",
+   "(b) sin 46° ≈ 0.719340 with working (3 marks)",
+   "(c) Estimate 0.18 (1.5 marks)",
+   "(c) R₂ with f‴(x) = 2 ÷ x³, M = 2, bound 0.002667 (4 marks)",
+   "(c) Actual error 0.002322 within the bound (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T041",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "(a) Explain what is meant by the convergence and divergence of a sequence, giving examples of the two ways in which a sequence can diverge. State the monotone bounded theorem and the squeeze (sandwich) rule. (6 marks)\n\n(b) Determine whether each of the following sequences converges, and find the limit where it exists:\n\n(i) aₙ = (3n² − n) ÷ (2n² + 5)\n\n(ii) aₙ = (5n + 2) ÷ (n² + 1)\n\n(iii) aₙ = (0.8)ⁿ\n\n(iv) aₙ = (1 + 2 ÷ n)ⁿ\n\n(v) aₙ = (cos n) ÷ n²\n\n(vi) aₙ = (−1)ⁿ (9 marks)\n\n(c) A deposit of ₦1 earns a nominal annual interest rate of 10%, paid in n equal parts during the year. Write down the amount at the end of one year, evaluate it to six decimal places for n = 12 and n = 365, and find its limit as n → ∞. (5 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Convergence of sequences**\n\nA **sequence** is an ordered list a₁, a₂, a₃, …, aₙ, … given by a rule for the nth term. It **converges** to L if aₙ gets as close as we like to L for all large enough n: lim (n → ∞) aₙ = L. Otherwise it **diverges**, in one of two ways:\n\n1. It **grows without bound**: aₙ = n² → ∞.\n2. It **oscillates**: aₙ = (−1)ⁿ gives −1, 1, −1, 1, … and never settles.\n\n- **Monotone bounded theorem:** a sequence that is increasing and bounded above, or decreasing and bounded below, converges. (Boundedness alone is not enough: (−1)ⁿ is bounded but diverges.)\n- **Squeeze rule:** if bₙ ≤ aₙ ≤ cₙ for all n and bₙ and cₙ both tend to L, then aₙ → L.\n\n**(b) Limits**\n\n(i) Divide by n²: (3 − 1 ÷ n) ÷ (2 + 5 ÷ n²) → **3 ÷ 2 = 1.5**. Converges.\n\n(ii) Divide by n²: (5 ÷ n + 2 ÷ n²) ÷ (1 + 1 ÷ n²) → 0 ÷ 1 = **0**. Converges (lower degree on top).\n\n(iii) rⁿ → 0 when |r| is less than 1; here r = 0.8, so aₙ → **0**. Converges.\n\n(iv) (1 + x ÷ n)ⁿ → eˣ; with x = 2, aₙ → **e²** (about 7.389). Converges.\n\n(v) −1 ≤ cos n ≤ 1, so −1 ÷ n² ≤ aₙ ≤ 1 ÷ n². Both bounds tend to 0, so by the squeeze rule aₙ → **0**. Converges.\n\n(vi) aₙ = (−1)ⁿ takes the values −1 and 1 alternately: it **oscillates and diverges** (it is bounded but not monotone).\n\n**(c) Compounding n times a year**\n\nEach of the n parts pays 0.1 ÷ n, so ₦1 grows to **(1 + 0.1 ÷ n)ⁿ** in one year.\n\n- n = 12 (monthly): (1 + 0.1 ÷ 12)¹² = **1.104713**.\n- n = 365 (daily): (1 + 0.1 ÷ 365)³⁶⁵ = **1.105156**.\n- As n → ∞, (1 + x ÷ n)ⁿ → eˣ, so the amount tends to **e^0.1 = 1.105171**: this is **continuous compounding**.\n\nThe amounts increase with n but are bounded above by e^0.1, which is why the sequence converges (monotone and bounded).",
+  "marking_points": [
+   "(a) Convergence and divergence defined; growing without bound and oscillating (3 marks)",
+   "(a) Monotone bounded theorem and squeeze rule (3 marks)",
+   "(b) Six sequences, each correctly classified with the limit (1.5 marks each) (9 marks)",
+   "(c) Amount (1 + 0.1 ÷ n)ⁿ (1 mark)",
+   "(c) Values 1.104713 and 1.105156 (2 marks)",
+   "(c) Limit e^0.1 = 1.105171: continuous compounding (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T042",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "(a) State the three conditions for a function f to be continuous at x = a, and describe, with an example of each, the three types of discontinuity. (6 marks)\n\n(b) The function f is defined by f(x) = kx + 1 for x less than 2, and f(x) = x² − 1 for x ≥ 2. Find the value of k for which f is continuous at x = 2. With this value of k, determine whether f is differentiable at x = 2. (6 marks)\n\n(c) The function g(x) = (x² − 4) ÷ (x − 2) is not defined at x = 2. Show that the discontinuity is removable and state how it can be removed. (3 marks)\n\n(d) Prove that if f is differentiable at x = a then it is continuous there, and show by an example that the converse is false. (5 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Continuity and discontinuity**\n\nf is **continuous at x = a** if all three hold:\n\n1. f(a) is **defined**;\n2. lim (x → a) f(x) **exists**;\n3. **lim (x → a) f(x) = f(a)**.\n\nInformally, the graph can be drawn through x = a without lifting the pen.\n\n**Types of discontinuity:**\n\n1. **Removable:** the limit exists, but f(a) is undefined or different from it. f(x) = (x² − 9) ÷ (x − 3) at x = 3 (limit 6, f(3) undefined).\n2. **Jump:** the left-hand and right-hand limits exist but differ. |x| ÷ x at x = 0 (−1 from the left, 1 from the right).\n3. **Infinite:** f(x) → ±∞ as x → a. 1 ÷ x at x = 0.\n\n**(b) Choosing k**\n\n- f(2) = 2² − 1 = 3, and the right-hand limit is also 3.\n- Left-hand limit: k × 2 + 1 = 2k + 1.\n- Continuity needs 2k + 1 = 3, so **k = 1**.\n\n**Differentiability at x = 2 with k = 1:** left of 2, f(x) = x + 1 has slope 1; right of 2, f(x) = x² − 1 has slope 2x = 4 at x = 2. From first principles: left derivative [(2 + h) + 1 − 3] ÷ h = 1; right derivative [(2 + h)² − 1 − 3] ÷ h = 4 + h → 4. Since 1 ≠ 4, **f is continuous but not differentiable at x = 2** (the graph has a corner).\n\n**(c) Removable discontinuity**\n\nFor x ≠ 2, g(x) = (x − 2)(x + 2) ÷ (x − 2) = x + 2, so lim (x → 2) g(x) = **4**. The limit exists but g(2) is not defined, so the discontinuity is **removable**: **define g(2) = 4**, and the new function (equal to x + 2 everywhere) is continuous.\n\n**(d) Differentiable implies continuous**\n\nSuppose f′(a) exists. For h ≠ 0,\n\n- f(a + h) − f(a) = h × [f(a + h) − f(a)] ÷ h.\n- As h → 0, the fraction tends to f′(a) and h tends to 0, so f(a + h) − f(a) → 0 × f′(a) = 0.\n- Hence lim (h → 0) f(a + h) = f(a): **f is continuous at a**. ∎\n\n**The converse is false:** f(x) = |x| is continuous at 0 (its limit there is 0 = f(0)), but |h| ÷ h is −1 for h negative and +1 for h positive, so the one-sided derivatives differ and |x| is **not differentiable** at 0. Differentiability is the stronger condition.",
+  "marking_points": [
+   "(a) Three conditions for continuity (3 marks)",
+   "(a) Three discontinuities (removable, jump, infinite) with examples (1 mark each) (3 marks)",
+   "(b) Left limit 2k + 1 equated to 3; k = 1 (3 marks)",
+   "(b) One-sided derivatives 1 and 4: not differentiable (3 marks)",
+   "(c) Limit 4; removable; define g(2) = 4 (3 marks)",
+   "(d) Proof via h × difference quotient → 0 (3 marks)",
+   "(d) |x| at 0 as the counter-example (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "ACS-CM201-T043",
+  "topic": "14. Convergence of Sequences, Continuity and L'Hôpital's Rule",
+  "question": "(a) State L'Hôpital's rule, including the conditions under which it may be used, and explain why the form of the limit must be checked before each application. (4 marks)\n\n(b) Evaluate the following limits, using L'Hôpital's rule as many times as necessary:\n\n(i) lim (x → 0) (e^(2x) − 1) ÷ sin x\n\n(ii) lim (x → 0) (eˣ − 1 − x − ½x²) ÷ x³\n\n(iii) lim (x → ∞) x³ ÷ e^(2x)\n\n(iv) lim (x → 2) (x³ − 8) ÷ (x² − x − 2) (9 marks)\n\n(c) By first converting each to the form 0 ÷ 0 or ∞ ÷ ∞, evaluate:\n\n(i) lim (x → 0⁺) x² ln x\n\n(ii) lim (x → ∞) (1 + 3 ÷ x)ˣ\n\n(iii) lim (x → 0) [1 ÷ x − 1 ÷ (eˣ − 1)] (7 marks)",
+  "marks": 20,
+  "model_answer": "**(a) L'Hôpital's rule**\n\nSuppose f and g are differentiable near a (except possibly at a), g′(x) ≠ 0 near a, and lim f(x) ÷ g(x) has the indeterminate form **0 ÷ 0 or ∞ ÷ ∞**. Then\n\n- **lim f(x) ÷ g(x) = lim f′(x) ÷ g′(x)**, provided the limit on the right exists (or is ±∞).\n\nIt holds for x → a, x → a⁺, x → a⁻ and x → ±∞. Differentiate the top and bottom **separately** (not by the quotient rule). If the new limit is still 0 ÷ 0 or ∞ ÷ ∞, apply the rule again.\n\n**Check the form every time:** the rule is valid only for an indeterminate form. For example lim (x → 0) (x + 1) ÷ (x + 2) = ½ by substitution, but wrongly applying the rule gives 1 ÷ 1 = 1.\n\n**(b) Evaluations**\n\n(i) Form 0 ÷ 0. Differentiate: 2e^(2x) ÷ cos x → 2 × 1 ÷ 1 = **2**.\n\n(ii) Form 0 ÷ 0, three applications:\n\n- (eˣ − 1 − x) ÷ 3x²: still 0 ÷ 0;\n- (eˣ − 1) ÷ 6x: still 0 ÷ 0;\n- eˣ ÷ 6 → **1 ÷ 6**.\n\n(iii) Form ∞ ÷ ∞, three applications: 3x² ÷ 2e^(2x) → 6x ÷ 4e^(2x) → 6 ÷ 8e^(2x) → **0**. (e^(2x) grows faster than any power of x.)\n\n(iv) Form 0 ÷ 0 (8 − 8 = 0 and 4 − 2 − 2 = 0). Differentiate: 3x² ÷ (2x − 1) → 12 ÷ 3 = **4**. (Check by factorising: (x − 2)(x² + 2x + 4) ÷ [(x − 2)(x + 1)] → 12 ÷ 3 = 4.)\n\n**(c) Other indeterminate forms**\n\n(i) **0 × (−∞).** Write x² ln x = ln x ÷ (1 ÷ x²), an ∞ ÷ ∞ form:\n\n- (1 ÷ x) ÷ (−2 ÷ x³) = −x² ÷ 2 → **0**.\n\n(ii) **1^∞.** Let y = (1 + 3 ÷ x)ˣ and take logs: ln y = x ln(1 + 3 ÷ x) = ln(1 + 3 ÷ x) ÷ (1 ÷ x), a 0 ÷ 0 form.\n\n- Differentiate top and bottom: [(−3 ÷ x²) ÷ (1 + 3 ÷ x)] ÷ (−1 ÷ x²) = 3 ÷ (1 + 3 ÷ x) → 3.\n- So ln y → 3 and **y → e³** (not 1: the form 1^∞ is indeterminate).\n\n(iii) **∞ − ∞.** Combine into one fraction: [eˣ − 1 − x] ÷ [x(eˣ − 1)], a 0 ÷ 0 form.\n\n- First application: (eˣ − 1) ÷ (eˣ − 1 + x eˣ), still 0 ÷ 0.\n- Second application: eˣ ÷ (2eˣ + x eˣ) → 1 ÷ 2 = **½**.",
+  "marking_points": [
+   "(a) Rule with its conditions (0 ÷ 0 or ∞ ÷ ∞, g′ ≠ 0, limit of f′ ÷ g′ exists) (2.5 marks)",
+   "(a) Form checked before each use, with an illustration (1.5 marks)",
+   "(b) (i) 2 (2 marks)",
+   "(b) (ii) Three applications; 1 ÷ 6 (2.5 marks)",
+   "(b) (iii) Three applications; 0 (2.5 marks)",
+   "(b) (iv) 4 (2 marks)",
+   "(c) (i) Rewritten as ln x ÷ (1 ÷ x²); limit 0 (2 marks)",
+   "(c) (ii) Logs taken; ln y → 3; limit e³ (2.5 marks)",
+   "(c) (iii) Combined fraction; two applications; ½ (2.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ }
+]

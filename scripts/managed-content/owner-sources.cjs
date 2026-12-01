@@ -3,7 +3,8 @@
 //   1. Every published note is a study guide topic.
 //   2. Every published CBT question is in an official bank import's published set.
 //   3. No theory question, model answer or rubric is published but the owner's own theory packs' (theory-packs.cjs, her final
-//      pack of 30 Nov 2026), each exactly as its layer publishes it.
+//      pack of 30 Nov 2026 and her pack of 1 Dec 2026), each exactly as its layer publishes it: at revision one, or at the
+//      revision after it where her pack of 1 Dec revised it.
 //   4. Every published overview key other than the title has a source: a guide course's outcomes, how it is assessed,
 //      and a text that is the guide's examinable line (or AMS 101's line about the exam); a handoff course's paragraph
 //      and syllabus list (and BUA 204's formula sheet). Nothing else.
@@ -36,14 +37,16 @@ const same = (left, right) => JSON.stringify(left) === JSON.stringify(right)
 /** Every way the published content breaks the rule, each naming the course, the kind, the source key (or overview key)
  *  and the rule. `state` is the published state (owner-rule.cjs publishedBefore or publishedAfter); `courses` are the
  *  app's courses with their reading lists; `theory` the owner's theory packs as their layer publishes them
- *  (theory-packs.cjs theoryPlan), the only theory allowed. */
-function ownerSourceFailures(state, bankPlans, guides, courses, theory = null) {
+ *  (theory-packs.cjs theoryPlan) and `theory1Dec` her pack of 1 Dec's (theory1DecPlan), the only theory allowed. */
+function ownerSourceFailures(state, bankPlans, guides, courses, theory = null, theory1Dec = null) {
   const failures = []
   const fail = (slug, kind, key, rule) => failures.push(`${slug} ${kind} ${key}: ${RULES[rule]}`)
   const banks = new Map(bankPlans.map(plan => [plan.courseId, new Map(publishedCbt(plan).map(record => [record.itemId, record]))]))
   const guideByCourse = new Map(guides.map(plan => [plan.courseId, plan]))
   const guideNotes = new Map(guides.flatMap(plan => plan.notes.map(note => [note.itemId, note])))
-  const packItems = new Map((theory?.courses ?? []).flatMap(course => course.items.map(item => [item.itemId, { ...item, courseId: course.courseId }])))
+  const packItems = new Map([...(theory?.courses ?? []), ...(theory1Dec?.courses ?? [])]
+    .flatMap(course => course.items.map(item => [item.itemId, { ...item, courseId: course.courseId }])))
+  const revisedItems = new Map((theory1Dec?.revisions ?? []).map(row => [row.itemId, row]))
   for (const course of state.courses) {
     const { slug } = course
     for (const record of course.kinds.note) {
@@ -61,9 +64,11 @@ function ownerSourceFailures(state, bankPlans, guides, courses, theory = null) {
     }
     for (const kind of ['theory_question', 'model_answer', 'rubric']) {
       for (const record of course.kinds[kind]) {
-        const item = packItems.get(record.itemId)
+        const item = packItems.get(record.itemId), revised = revisedItems.get(record.itemId)
         const theirs = item && item.courseId === course.courseId && item.kind === kind && item.sourceKey === record.sourceKey
-          && (item.parentItemId ?? null) === record.parentItemId && record.revision === 1 && same(item.payload, record.payload)
+          && (item.parentItemId ?? null) === record.parentItemId && (revised
+          ? record.revision === revised.base + 1 && same(revised.after, record.payload)
+          : record.revision === 1 && same(item.payload, record.payload))
         if (!theirs) fail(slug, kind, record.sourceKey, 3)
       }
     }
@@ -99,8 +104,8 @@ function ownerSourceFailures(state, bankPlans, guides, courses, theory = null) {
 }
 
 /** Stop generation, naming every failure, unless everything published comes from the owner's files. */
-function checkOwnerSources(state, bankPlans, guides, courses, theory = null) {
-  const failures = ownerSourceFailures(state, bankPlans, guides, courses, theory)
+function checkOwnerSources(state, bankPlans, guides, courses, theory = null, theory1Dec = null) {
+  const failures = ownerSourceFailures(state, bankPlans, guides, courses, theory, theory1Dec)
   if (failures.length) {
     throw new Error(`Published content that is not from the owner's files (${failures.length}):\n${failures.join('\n')}`)
   }

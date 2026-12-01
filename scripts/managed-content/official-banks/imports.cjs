@@ -22,6 +22,8 @@ const BATCH_5 = 'ready-materials-batch-5'
 const BATCH_6 = 'ready-materials-batch-6'
 // The owner's final pack (30 Nov 2026), which replaces every pack before it.
 const FINAL_PACK = 'final-pack-2026-11-30'
+// Her pack of 1 Dec 2026, which replaces the final pack.
+const PACK_1DEC = 'final-pack-2026-12-01'
 // How many of a copy's questions its revision rewrites: as many as its source's revision does, since a copy published its
 // source's questions exactly.
 const COPY_REVISED = { 'LAG-ACS209': 857, 'LAG-ACS213': 1254, FIN101: 251 }
@@ -366,6 +368,38 @@ const IMPORTS = [
     .map(([code, contentKey, bank], index) => ({ code, contentKey, batch: FINAL_PACK, newCourse: true,
       migration: `20261130${1230 + index}00_official_bank_${code.toLowerCase().replaceAll('-', '_')}.sql`,
       expected: { published: 0, kept: 0, retired: 0, added: bank, bank } })),
+  // Her pack of 1 Dec 2026, which replaces the final pack: for 10 banks on the site her file words some questions, options
+  // or explanations better, with the same ids, answers, topics and order (planWordingRevision), as the final pack's did.
+  // Each revises its course's last import in place; a changed question publishes the revision after the one it has.
+  // `prompts` and `options` name the questions whose text or options change; every other change is to an explanation. None
+  // of these banks has a copy. Her checklist's order.
+  ...[['ACS-CM203', 'mathematical-statistics-actuarial-science', '20261129121500_official_bank_acs_cm203.sql', 164, 2],
+    ['ACS-CM205', 'introductory-actuarial-finance', '20261129121600_official_bank_acs_cm205.sql', 161, 19,
+      ['ACS-CM205-131', 'ACS-CM205-142', 'ACS-CM205-145'], ['ACS-CM205-082', 'ACS-CM205-142', 'ACS-CM205-145']],
+    ['ECO205', 'structure-nigerian-economy', '20261129103600_official_bank_eco205.sql', 112, 5, [],
+      ['ECO205-018', 'ECO205-024', 'ECO205-051', 'ECO205-071']],
+    ['EHR201', 'human-resource-planning-administration', '20261129103800_official_bank_ehr201.sql', 127, 5, ['EHR201-078'],
+      ['EHR201-067', 'EHR201-073']],
+    ['EHR207', 'public-sector-human-resource-management', '20261129104100_official_bank_ehr207.sql', 170, 6, ['EHR207-115']],
+    ['INS-CM205', 'insurance-broking', '20261129102600_official_bank_ins_cm205_revision.sql', 86, 1, ['INS205-070']],
+    ['PUL-CM201', 'constitutional-law-1', '20261129105300_official_bank_pul_cm201.sql', 117, 6,
+      ['PUL-CM201-021', 'PUL-CM201-024', 'PUL-CM201-042', 'PUL-CM201-101', 'PUL-CM201-115'], ['PUL-CM201-062']],
+    ['TAX-CM211', 'nigeria-legal-system-1', '20261129105400_official_bank_tax_cm211.sql', 145, 3, ['TAX-CM211-031', 'TAX-CM211-070']],
+    ['TAX-CM212', 'introduction-taxation-1', '20261129105500_official_bank_tax_cm212.sql', 164, 4, ['TAX-CM212-044'], ['TAX-CM212-123']],
+    ['TAX-CM213', 'business-taxation-1', '20261129105600_official_bank_tax_cm213.sql', 164, 10,
+      ['TAX-CM213-007', 'TAX-CM213-015', 'TAX-CM213-016', 'TAX-CM213-033', 'TAX-CM213-050'], ['TAX-CM213-050', 'TAX-CM213-163']],
+  ].map(([code, contentKey, revises, bank, revised, prompts = [], options = []], index) => ({ code, contentKey,
+    batch: PACK_1DEC, wording: true, revises, prompts, options,
+    migration: `20261201${1000 + index}00_official_bank_${code.toLowerCase().replaceAll('-', '_')}_wording_revision.sql`,
+    expected: { published: bank, kept: bank, revised, retired: 0, added: 0, bank } })),
+  // ACS-CM207 Economics of Insurance (Actuarial Science 200 level) is ACS207 under another code (owner, 1 Dec 2026: the same
+  // title and units, which the catalogue lists as separate identities): a copy of ACS207's bank on a course its migration
+  // creates, linking ACS-CM207's catalogue course, as FIN-CM101 is of FIN101. ACS207's bank has been revised twice
+  // (20261129102200, 20261130121300), so the copy is the bank ACS207 publishes now (official-banks.cjs planCopy); it follows
+  // ACS207's later revisions as the other copies follow theirs. Its title is ACS207's, so its address has its code after it.
+  { code: 'ACS-CM207', catalogueTitle: 'Economics of Insurance', copyOf: 'ACS207', newCourse: true, slugSuffix: 'acs-cm207',
+    contentKey: 'economics-insurance-acs-cm207', migration: '20261201110000_official_bank_acs_cm207.sql',
+    expected: { published: 0, kept: 0, retired: 0, added: 105, bank: 105 } },
 ]
 
 module.exports = { IMPORTS }
