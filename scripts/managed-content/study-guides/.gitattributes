@@ -1,0 +1,4 @@
+# The owner's guide files that her pack of 1 Dec 2026 replaced are kept byte for byte where the earlier layers read them,
+# as her current files and her bank and theory files are (manifest.json pins each), so git does not whitespace-check them:
+# PUL101's T1 of 28 Nov keeps the trailing space her file has always had.
+superseded-2026-12-01/** -whitespace

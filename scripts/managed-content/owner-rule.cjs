@@ -310,12 +310,18 @@ function revisionsRolledBackForTest(laterBanks) {
   const lines = []
   for (let index = 0; index < calls.length; index += 3) lines.push(calls.slice(index, index + 3).join(', '))
   const span = `${rolled.at(-1).migration.slice(0, 14)}-${rolled[0].migration.slice(0, 14)}`
-  // The days they were written on (all in November 2026): "29 Nov 2026", or "29 and 30 Nov 2026".
-  const days = [...new Set(rolled.map(plan => plan.migration.slice(0, 8)))].sort().map(day => String(Number(day.slice(6))))
-  assert.ok(rolled.every(plan => plan.migration.startsWith('202611')), 'the bank revisions are of November 2026')
-  const when = days.length === 1 ? days[0] : `${days.slice(0, -1).join(', ')} and ${days.at(-1)}`
+  // The days they were written on, by month (November and December 2026): "29 Nov 2026", "29 and 30 Nov 2026", or "29 and
+  // 30 Nov and 1 Dec 2026".
+  const MONTHS = { 11: 'Nov', 12: 'Dec' }
+  const months = new Map()
+  for (const day of [...new Set(rolled.map(plan => plan.migration.slice(0, 8)))].sort()) {
+    assert.ok(day.startsWith('2026') && MONTHS[Number(day.slice(4, 6))], 'the bank revisions are of November or December 2026')
+    months.set(day.slice(4, 6), [...(months.get(day.slice(4, 6)) ?? []), String(Number(day.slice(6)))])
+  }
+  const list = days => days.length === 1 ? days[0] : `${days.slice(0, -1).join(', ')} and ${days.at(-1)}`
+  const when = [...months].map(([month, days]) => `${list(days)} ${MONTHS[Number(month)]}`).join(' and ')
   return `select is(array[${lines.join(',\n    ')}],\n  array_fill('rolled-back'::text, array[${rolled.length}]), 'the ${
-    rolled.length} bank revisions of ${when} Nov 2026 (${span}) rolled back for this test');`
+    rolled.length} bank revisions of ${when} 2026 (${span}) rolled back for this test');`
 }
 
 /** For a test of an earlier layer: this rule rolled back first, inside the test's own transaction. */

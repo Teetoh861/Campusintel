@@ -1,0 +1,1120 @@
+[
+ {
+  "id": "INS205-001",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "An insurance intermediary is best described as:",
+  "options": {
+   "A": "A person or firm that reinsures an insurer's risks for a fee",
+   "B": "A government body that licenses and supervises all insurers",
+   "C": "A company that accepts and carries risks from buyers in return for a premium",
+   "D": "A person or firm linking buyer and insurer, arranging insurance for a reward"
+  },
+  "answer": "D",
+  "explanation": "An intermediary is a go-between: it links the buyer of insurance with the insurer and is paid by commission or fee. Accepting risks for premium is what an insurer does, not an intermediary."
+ },
+ {
+  "id": "INS205-002",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "In general, an insurance agent acts on behalf of:",
+  "options": {
+   "A": "The insured",
+   "B": "NAICOM",
+   "C": "The insurer",
+   "D": "The loss adjuster"
+  },
+  "answer": "C",
+  "explanation": "An insurance agent's principal is the insurer: it sells the insurer's products for commission. The broker, by contrast, generally acts for the insured."
+ },
+ {
+  "id": "INS205-003",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "An insurance broker's commission is usually paid by the insurer. In general, whose agent is the broker?",
+  "options": {
+   "A": "The insured's",
+   "B": "The insurer's, because the insurer pays the commission",
+   "C": "Nobody's; the broker is an independent principal",
+   "D": "NAICOM's"
+  },
+  "answer": "A",
+  "explanation": "The broker is generally the agent of the insured (client). Who pays the commission does not decide whose agent the broker is; commission is paid by market custom."
+ },
+ {
+  "id": "INS205-004",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "An agent who sells the products of only one insurer is called:",
+  "options": {
+   "A": "An independent agent",
+   "B": "A tied (exclusive) agent",
+   "C": "A wholesale broker",
+   "D": "A loss assessor"
+  },
+  "answer": "B",
+  "explanation": "A tied or exclusive agent represents one insurer only, which is common in life assurance. An independent agent holds agencies from several insurers."
+ },
+ {
+  "id": "INS205-005",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "Who is normally appointed and paid by the insurer to investigate a claim and recommend the amount payable?",
+  "options": {
+   "A": "Reinsurance broker",
+   "B": "Loss assessor",
+   "C": "Loss adjuster",
+   "D": "Insurance broker"
+  },
+  "answer": "C",
+  "explanation": "A loss adjuster is an independent expert usually appointed by the insurer to investigate and assess a claim. A loss assessor does a similar job but acts for the insured."
+ },
+ {
+  "id": "INS205-006",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "A loss assessor acts for:",
+  "options": {
+   "A": "The insurer",
+   "B": "The insured",
+   "C": "The reinsurer",
+   "D": "NAICOM"
+  },
+  "answer": "B",
+  "explanation": "The loss assessor helps the insured prepare and negotiate its claim. The similarly named loss adjuster usually works for the insurer."
+ },
+ {
+  "id": "INS205-007",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "When a bank sells insurance policies to its customers under an arrangement with an insurer, this is known as:",
+  "options": {
+   "A": "Reinsurance",
+   "B": "Self-insurance",
+   "C": "Co-insurance",
+   "D": "Bancassurance"
+  },
+  "answer": "D",
+  "explanation": "Bancassurance is the distribution of insurance through a bank's customer network on behalf of an insurer."
+ },
+ {
+  "id": "INS205-008",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "Which of these is a role an intermediary performs mainly for the INSURER rather than the buyer?",
+  "options": {
+   "A": "Helping the buyer prepare and present a claim to the insurer after a loss",
+   "B": "Bringing in business and presenting the risk to the underwriter",
+   "C": "Explaining policy wordings and exclusions to the buyer",
+   "D": "Saving the buyer the time of approaching many insurers"
+  },
+  "answer": "B",
+  "explanation": "For insurers, intermediaries provide distribution (new business) and well-presented risk information. Helping with claims, saving the buyer time and explaining wordings are services to the buyer."
+ },
+ {
+  "id": "INS205-009",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "Which of the following is the correct order of the risk management process?",
+  "options": {
+   "A": "Transfer, identify, analyse, control",
+   "B": "Control, identify, transfer, analyse",
+   "C": "Identify, analyse, control, monitor and review",
+   "D": "Analyse, insure, identify, review"
+  },
+  "answer": "C",
+  "explanation": "Risk management starts by identifying risks, then analysing (measuring) them, then controlling them (avoid, reduce, retain or transfer), and finally monitoring and reviewing."
+ },
+ {
+  "id": "INS205-010",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "Buying insurance is an example of which risk control method?",
+  "options": {
+   "A": "Avoidance",
+   "B": "Reduction",
+   "C": "Retention",
+   "D": "Transfer"
+  },
+  "answer": "D",
+  "explanation": "Insurance transfers the financial cost of a loss to an insurer. It is only one method of risk control, alongside avoidance, reduction and retention."
+ },
+ {
+  "id": "INS205-011",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "Setting a deductible that the client pays on each claim is an example of:",
+  "options": {
+   "A": "Risk transfer",
+   "B": "Risk avoidance",
+   "C": "Risk retention",
+   "D": "Co-insurance"
+  },
+  "answer": "C",
+  "explanation": "With a deductible the client bears (retains) the first part of each loss itself. The rest is transferred to the insurer."
+ },
+ {
+  "id": "INS205-012",
+  "topic": "1. Roles of Insurance Intermediaries",
+  "question": "In Nigerian practice, large and complex corporate risks such as oil and gas or a big factory's fire cover are placed mainly through:",
+  "options": {
+   "A": "Insurance brokers",
+   "B": "Tied agents",
+   "C": "Loss adjusters",
+   "D": "Bancassurance"
+  },
+  "answer": "A",
+  "explanation": "Corporate and commercial risks are complex and large, so they are placed mainly through brokers, who search the market and often spread the risk across several insurers. Personal lines go more through agents, banks and online channels."
+ },
+ {
+  "id": "INS205-013",
+  "topic": "2. Insurance Broking Market",
+  "question": "Which statement about an insurance broker is correct?",
+  "options": {
+   "A": "It can deal only with one insurer, which it represents",
+   "B": "It acts independently for the insured and can approach any insurer",
+   "C": "It accepts risks on its own account, like an insurer",
+   "D": "It acts as the agent of the insurer in all matters and at all times"
+  },
+  "answer": "B",
+  "explanation": "A broker is an independent professional intermediary acting for the insured, free to approach the whole market. It does not carry risk itself; insurers do."
+ },
+ {
+  "id": "INS205-014",
+  "topic": "2. Insurance Broking Market",
+  "question": "Under the Nigerian Insurance Industry Reform Act 2025, insurance business is divided into which two categories?",
+  "options": {
+   "A": "Personal and commercial",
+   "B": "Marine and non-marine",
+   "C": "Life and non-life",
+   "D": "Direct and reinsurance"
+  },
+  "answer": "C",
+  "explanation": "NIIRA 2025 divides insurance into two main categories: life and non-life (general)."
+ },
+ {
+  "id": "INS205-015",
+  "topic": "2. Insurance Broking Market",
+  "question": "Which of these motor covers is compulsory in Nigeria?",
+  "options": {
+   "A": "Third-party",
+   "B": "Comprehensive",
+   "C": "Personal accident for the owner",
+   "D": "Third-party fire and theft"
+  },
+  "answer": "A",
+  "explanation": "Third-party motor insurance is compulsory for every vehicle used on the road. Comprehensive cover is optional."
+ },
+ {
+  "id": "INS205-016",
+  "topic": "2. Insurance Broking Market",
+  "question": "A broker who deals with other brokers rather than with the insuring public is a:",
+  "options": {
+   "A": "Retail broker",
+   "B": "Wholesale broker",
+   "C": "Loss adjuster",
+   "D": "Tied agent"
+  },
+  "answer": "B",
+  "explanation": "A wholesale broker serves retail brokers, giving them access to specialist markets. A retail broker deals directly with clients."
+ },
+ {
+  "id": "INS205-017",
+  "topic": "2. Insurance Broking Market",
+  "question": "Which is a benefit of insurance brokers to INSURERS?",
+  "options": {
+   "A": "Lower acquisition cost: commission is paid only on business written",
+   "B": "Prompt indemnity for the insured after a loss occurs",
+   "C": "Access to the whole insurance market for each of the broker's clients",
+   "D": "Peace of mind for the insured about future losses"
+  },
+  "answer": "A",
+  "explanation": "Insurers gain business without keeping a large sales force and pay commission only when business is written. Indemnity, peace of mind and market access are benefits to clients."
+ },
+ {
+  "id": "INS205-018",
+  "topic": "2. Insurance Broking Market",
+  "question": "Which is a benefit of placing insurance through a broker, to the CLIENT?",
+  "options": {
+   "A": "The client avoids NAICOM regulation",
+   "B": "The broker guarantees every claim will be paid",
+   "C": "Access to the whole market and expert advice",
+   "D": "The client need not pay any premium"
+  },
+  "answer": "C",
+  "explanation": "A broker gives expert advice and access to many insurers, and negotiates better terms. It does not guarantee claims and does not remove the need to pay premium."
+ },
+ {
+  "id": "INS205-019",
+  "topic": "2. Insurance Broking Market",
+  "question": "The Nigerian Council of Registered Insurance Brokers (NCRIB) was established by:",
+  "options": {
+   "A": "The Companies and Allied Matters Act",
+   "B": "The NAICOM Act 1997",
+   "C": "The Insurance Act 1976",
+   "D": "The NCRIB Act 2003"
+  },
+  "answer": "D",
+  "explanation": "NCRIB is a statutory body corporate created by the Nigerian Council of Registered Insurance Brokers Act 2003 (Act No. 21 of 2003)."
+ },
+ {
+  "id": "INS205-020",
+  "topic": "2. Insurance Broking Market",
+  "question": "Which body is the trade association of insurance and reinsurance COMPANIES in Nigeria?",
+  "options": {
+   "A": "ILAN",
+   "B": "NCRIB",
+   "C": "CIIN",
+   "D": "NIA"
+  },
+  "answer": "D",
+  "explanation": "The NIA represents insurance and reinsurance companies. NCRIB is for brokers, CIIN is the professional and educational body, and ILAN is for loss adjusters."
+ },
+ {
+  "id": "INS205-021",
+  "topic": "2. Insurance Broking Market",
+  "question": "The British Insurance Brokers' Association (BIBA) is:",
+  "options": {
+   "A": "The main trade association for UK general insurance brokers",
+   "B": "The UK government regulator of insurers and brokers",
+   "C": "The Nigerian brokers' council set up by statute",
+   "D": "A Lloyd's syndicate underwriting marine, energy and aviation risks"
+  },
+  "answer": "A",
+  "explanation": "BIBA is the main UK trade association for general insurance brokers. The UK regulator for brokers is the FCA."
+ },
+ {
+  "id": "INS205-022",
+  "topic": "2. Insurance Broking Market",
+  "question": "Which body represents brokers trading in the London (including Lloyd's) market?",
+  "options": {
+   "A": "NIA",
+   "B": "LIIBA",
+   "C": "PRA",
+   "D": "ILAN"
+  },
+  "answer": "B",
+  "explanation": "The London & International Insurance Brokers' Association (LIIBA) represents brokers in the London market. The PRA is a regulator, and NIA and ILAN are Nigerian bodies."
+ },
+ {
+  "id": "INS205-023",
+  "topic": "2. Insurance Broking Market",
+  "question": "The World Federation of Insurance Intermediaries (WFII) is:",
+  "options": {
+   "A": "A reinsurance company owned jointly by world brokers",
+   "B": "A Nigerian statutory regulator of insurance intermediaries and agents",
+   "C": "A Lloyd's managing agent for several syndicates",
+   "D": "An international federation of national intermediary associations"
+  },
+  "answer": "D",
+  "explanation": "WFII brings together national associations of insurance intermediaries at the international level."
+ },
+ {
+  "id": "INS205-024",
+  "topic": "2. Insurance Broking Market",
+  "question": "Under the NCRIB Act 2003, it is an offence for a person who is not registered to:",
+  "options": {
+   "A": "Work as a salaried employee of an insurance company",
+   "B": "Call themselves a \"Registered Insurance Broker\"",
+   "C": "Sit the CIIN professional examinations",
+   "D": "Buy insurance through a registered broker"
+  },
+  "answer": "B",
+  "explanation": "The NCRIB Act protects the title: falsely calling oneself a Registered Insurance Broker is an offence."
+ },
+ {
+  "id": "INS205-025",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "The process by which a broker gets one or more insurers to accept a client's risk on agreed terms is called:",
+  "options": {
+   "A": "Underwriting",
+   "B": "Placement",
+   "C": "Adjustment",
+   "D": "Subrogation"
+  },
+  "answer": "B",
+  "explanation": "Placement is the broker's job of finding insurers and getting them to accept the risk. Underwriting is the insurer's own decision to accept and price it."
+ },
+ {
+  "id": "INS205-026",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "In the London market, the main document a broker uses to present a risk to underwriters is the:",
+  "options": {
+   "A": "Slip (in Market Reform Contract format)",
+   "B": "Discharge voucher signed by the client after a loss",
+   "C": "Cover note issued after acceptance",
+   "D": "Claim form completed by the insured"
+  },
+  "answer": "A",
+  "explanation": "The broker presents the risk on a slip, now in the standard Market Reform Contract (MRC) format. A cover note is temporary evidence of cover issued after acceptance."
+ },
+ {
+  "id": "INS205-027",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "A cover note is:",
+  "options": {
+   "A": "A claim settlement form signed after a loss",
+   "B": "A reinsurance treaty between two insurers",
+   "C": "A final policy document setting out all terms and conditions",
+   "D": "Temporary evidence of cover until the policy is issued"
+  },
+  "answer": "D",
+  "explanation": "Once cover is bound, a cover note may be issued as temporary evidence of insurance until the full policy is ready."
+ },
+ {
+  "id": "INS205-028",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "When a large risk is shared among several insurers, the insurer that agrees the terms first and takes a share is the:",
+  "options": {
+   "A": "Following insurer",
+   "B": "Cedant",
+   "C": "Reinsurer",
+   "D": "Lead insurer"
+  },
+  "answer": "D",
+  "explanation": "The lead insurer sets the terms and writes the first share; following insurers accept the same terms for their own shares until 100% is placed."
+ },
+ {
+  "id": "INS205-029",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "Under NIIRA 2025, if a broker knowingly or recklessly fails to give the underwriter the required fundamental risk assessment information, the consequence is that:",
+  "options": {
+   "A": "The broker loses its commission and the business is treated as direct",
+   "B": "The policy is automatically void from the very start",
+   "C": "The client must pay double the premium as a penalty to NAICOM",
+   "D": "The insurer's operating licence is cancelled by NAICOM with immediate effect"
+  },
+  "answer": "A",
+  "explanation": "NIIRA 2025 says such a broker is not entitled to earn, deduct or be paid commission, and the business is treated as direct business with the insurer."
+ },
+ {
+  "id": "INS205-030",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "A warehouse worth ₦200,000,000 is insured for ₦150,000,000, subject to average. A fire causes ₦40,000,000 of damage. How much will the insurer pay?",
+  "options": {
+   "A": "₦30,000,000",
+   "B": "₦25,000,000",
+   "C": "₦40,000,000",
+   "D": "₦110,000,000"
+  },
+  "answer": "A",
+  "explanation": "Average pays in proportion: (sum insured ÷ value) × loss = (₦150,000,000 ÷ ₦200,000,000) × ₦40,000,000 = ₦30,000,000. The client bears the remaining ₦10,000,000 because it under-insured."
+ },
+ {
+  "id": "INS205-031",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "A motor claim is agreed at ₦850,000. The policy has an excess of ₦50,000. How much does the insurer pay?",
+  "options": {
+   "A": "₦900,000",
+   "B": "₦850,000",
+   "C": "₦800,000",
+   "D": "₦50,000"
+  },
+  "answer": "C",
+  "explanation": "The excess is the part of each claim the insured bears: ₦850,000 − ₦50,000 = ₦800,000."
+ },
+ {
+  "id": "INS205-032",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "Which is the MOST important reason a broker should not choose an insurer purely because it gives the cheapest quote?",
+  "options": {
+   "A": "Brokers earn no commission at all on cheap policies",
+   "B": "Cheap insurers are never licensed by NAICOM to trade in Nigeria",
+   "C": "A weak insurer or one with a poor claims record may not pay",
+   "D": "NAICOM bans brokers from taking the cheapest quote"
+  },
+  "answer": "C",
+  "explanation": "The broker owes a duty of care in selecting the insurer. Financial strength (security) and claims record matter as much as price, because a weak insurer may fail to pay."
+ },
+ {
+  "id": "INS205-033",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "Under NIIRA 2025, the minimum capital for a non-life insurer (unless its risk-based capital is higher) is:",
+  "options": {
+   "A": "₦3bn",
+   "B": "₦35bn",
+   "C": "₦15bn",
+   "D": "₦10bn"
+  },
+  "answer": "C",
+  "explanation": "NIIRA 2025 sets ₦10bn for life, ₦15bn for non-life and ₦35bn for reinsurance (or the insurer's risk-based capital, if higher). A broker uses capital strength as one test of an insurer's security."
+ },
+ {
+  "id": "INS205-034",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "Under NIIRA 2025, a Nigerian domestic risk may be placed with a foreign insurer only:",
+  "options": {
+   "A": "If the placing broker is an accredited Lloyd's broker",
+   "B": "Whenever the foreign insurer quotes a cheaper premium",
+   "C": "Never, under any circumstances, even with prior NAICOM approval",
+   "D": "After local capacity is fully used and with NAICOM approval"
+  },
+  "answer": "D",
+  "explanation": "The Act allows foreign placement only once local capacity is exhausted, and only with NAICOM's approval."
+ },
+ {
+  "id": "INS205-035",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "The document a claimant signs to accept the agreed claim amount before payment is the:",
+  "options": {
+   "A": "Proposal form",
+   "B": "Discharge voucher",
+   "C": "Cover note",
+   "D": "Slip"
+  },
+  "answer": "B",
+  "explanation": "On settlement the insured signs a discharge voucher accepting the agreed sum, after which payment is made."
+ },
+ {
+  "id": "INS205-036",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "A payment an insurer makes as a goodwill gesture even though it is not legally liable under the policy is called:",
+  "options": {
+   "A": "An ex gratia payment",
+   "B": "A premium refund",
+   "C": "Subrogation",
+   "D": "A deductible"
+  },
+  "answer": "A",
+  "explanation": "An ex gratia payment is made voluntarily, without admitting liability. A broker may seek one for a valued client."
+ },
+ {
+  "id": "INS205-037",
+  "topic": "3. Roles of Brokers in Meeting Client Needs",
+  "question": "Which of the following is NOT one of the broker's tasks in claim negotiation?",
+  "options": {
+   "A": "Notifying the insurer of the loss promptly",
+   "B": "Reviewing the loss adjuster's report on behalf of the client",
+   "C": "Negotiating the amount payable on the claim",
+   "D": "Investigating its own client's claim for the insurer"
+  },
+  "answer": "D",
+  "explanation": "In a claim the broker still acts for the insured. Investigating the client for the insurer would be a conflict of interest. Notifying the insurer, reviewing the adjuster's report and negotiating the amount are part of the broker's claims role."
+ },
+ {
+  "id": "INS205-038",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "Lloyd's of London is best described as:",
+  "options": {
+   "A": "An insurance company owned by the UK government",
+   "B": "A trade association of brokers",
+   "C": "A reinsurance broker",
+   "D": "An insurance market in which syndicates underwrite risks"
+  },
+  "answer": "D",
+  "explanation": "Lloyd's is a market, not a company. Members provide capital through syndicates, which are run by managing agents and accept risks."
+ },
+ {
+  "id": "INS205-039",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "Lloyd's of London grew out of:",
+  "options": {
+   "A": "Edward Lloyd's coffee house in London",
+   "B": "The Bank of England's marine office",
+   "C": "A UK government trade ministry",
+   "D": "A Lagos trading company of the early 1800s"
+  },
+  "answer": "A",
+  "explanation": "Lloyd's began in Edward Lloyd's coffee house in London in the late 1600s, where merchants and ship-owners met underwriters."
+ },
+ {
+  "id": "INS205-040",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "At Lloyd's, the risks are actually accepted (underwritten) by:",
+  "options": {
+   "A": "The FCA",
+   "B": "Lloyd's brokers",
+   "C": "Syndicates",
+   "D": "The Corporation of Lloyd's"
+  },
+  "answer": "C",
+  "explanation": "Syndicates, managed by managing agents, accept the risks. The Corporation of Lloyd's oversees the market but does not underwrite."
+ },
+ {
+  "id": "INS205-041",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "A firm given delegated (binding) authority by a Lloyd's syndicate to accept risks on its behalf is a:",
+  "options": {
+   "A": "Coverholder",
+   "B": "Name (an individual Lloyd's member)",
+   "C": "Cedant",
+   "D": "Loss assessor"
+  },
+  "answer": "A",
+  "explanation": "A coverholder holds a binding authority from a Lloyd's syndicate, usually for a territory or class."
+ },
+ {
+  "id": "INS205-042",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "A reinsurance broker acts on behalf of:",
+  "options": {
+   "A": "The ceding insurer (cedant)",
+   "B": "NAICOM",
+   "C": "The reinsurer",
+   "D": "The original insured"
+  },
+  "answer": "A",
+  "explanation": "The reinsurance broker's client is the insurer buying reinsurance, called the cedant. It is not the agent of the original policyholder."
+ },
+ {
+  "id": "INS205-043",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "Reinsurance arranged one risk at a time, which the reinsurer may accept or decline, is:",
+  "options": {
+   "A": "Treaty reinsurance",
+   "B": "Facultative reinsurance",
+   "C": "Quota share treaty",
+   "D": "Excess of loss treaty"
+  },
+  "answer": "B",
+  "explanation": "Facultative reinsurance is arranged risk by risk. Treaty reinsurance covers a whole class or portfolio automatically."
+ },
+ {
+  "id": "INS205-044",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "Under a 40% quota share treaty, an insurer writes a policy with premium ₦10,000,000 and pays a claim of ₦6,000,000. How much of the claim does the reinsurer pay?",
+  "options": {
+   "A": "₦2,400,000",
+   "B": "₦6,000,000",
+   "C": "₦4,000,000",
+   "D": "₦3,600,000"
+  },
+  "answer": "A",
+  "explanation": "Quota share is proportional: the reinsurer pays 40% × ₦6,000,000 = ₦2,400,000 (and receives 40% × ₦10,000,000 = ₦4,000,000 of the premium)."
+ },
+ {
+  "id": "INS205-045",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "An excess of loss treaty has a retention of ₦50,000,000 and a limit of ₦200,000,000. A loss of ₦120,000,000 occurs. How much does the reinsurer pay?",
+  "options": {
+   "A": "₦120,000,000",
+   "B": "₦80,000,000",
+   "C": "₦70,000,000",
+   "D": "₦50,000,000"
+  },
+  "answer": "C",
+  "explanation": "Under excess of loss the reinsurer pays the part above the retention, up to the limit: ₦120,000,000 − ₦50,000,000 = ₦70,000,000. The insurer keeps ₦50,000,000."
+ },
+ {
+  "id": "INS205-046",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "Under NIIRA 2025, a Nigerian insurance broker that wants to do reinsurance broking must:",
+  "options": {
+   "A": "Register with Lloyd's",
+   "B": "Do nothing extra; its broking licence covers it",
+   "C": "Simply inform NCRIB",
+   "D": "Obtain a separate licence from NAICOM"
+  },
+  "answer": "D",
+  "explanation": "NIIRA 2025 says a broker shall not undertake reinsurance broking without being licensed for it by NAICOM."
+ },
+ {
+  "id": "INS205-047",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "To be licensed for reinsurance broking in Nigeria, at least one partner or director must have at least how many years' middle-management experience in reinsurance broking or an insurer's reinsurance department?",
+  "options": {
+   "A": "Ten years",
+   "B": "Five years",
+   "C": "Seven years",
+   "D": "Fifteen years"
+  },
+  "answer": "C",
+  "explanation": "NIIRA 2025 requires at least seven years' middle-management experience in a reinsurance broking firm or an insurer's reinsurance department. (Three years applies only where an existing insurance broking company adds reinsurance broking.)"
+ },
+ {
+  "id": "INS205-048",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "A wholesale broker is often described as:",
+  "options": {
+   "A": "The broker's broker",
+   "B": "A loss adjuster",
+   "C": "A captive insurer",
+   "D": "The insurer's agent"
+  },
+  "answer": "A",
+  "explanation": "A wholesale broker serves retail brokers, giving them access to specialist markets and expertise, so it is called the broker's broker. Commission is usually shared with the retail broker."
+ },
+ {
+  "id": "INS205-049",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "A captive insurance company is:",
+  "options": {
+   "A": "A government-owned insurer that covers public assets",
+   "B": "An insurer owned by a non-insurance group to insure its own risks",
+   "C": "A Lloyd's syndicate formed by a group of insurance firms",
+   "D": "An insurer owned by an insurance broker to place all its clients' risks"
+  },
+  "answer": "B",
+  "explanation": "A captive is owned by the client group itself (not by a broker or ordinary insurer) to insure its own risks. Brokers may advise on setting it up and manage it."
+ },
+ {
+  "id": "INS205-050",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "Planning how a business will keep running after a major loss such as a fire or IT failure is called:",
+  "options": {
+   "A": "Reinsurance",
+   "B": "Premium remittance",
+   "C": "Average",
+   "D": "Business continuity planning"
+  },
+  "answer": "D",
+  "explanation": "Business continuity planning prepares the firm to keep operating after a major loss. It is one of the specialist risk management services brokers offer."
+ },
+ {
+  "id": "INS205-051",
+  "topic": "4. Other Roles of Insurance Brokers",
+  "question": "Specialist risk management services such as risk surveys and business continuity planning are often charged by:",
+  "options": {
+   "A": "The insured's excess, deducted from each claim paid out",
+   "B": "Reinsurance commission paid by reinsurers",
+   "C": "Fee, because they are not tied to buying a policy",
+   "D": "NAICOM levy, added to the premium"
+  },
+  "answer": "C",
+  "explanation": "Because these services are not tied to placing a policy, brokers often charge a fee for them rather than relying on commission."
+ },
+ {
+  "id": "INS205-052",
+  "topic": "5. Contract and Agency Law",
+  "question": "In the agency relationship in insurance broking, the principal is usually the:",
+  "options": {
+   "A": "Loss adjuster",
+   "B": "Client (insured)",
+   "C": "Reinsurer",
+   "D": "Insurer"
+  },
+  "answer": "B",
+  "explanation": "The client is the principal, the broker is the agent, and the insurer is the third party with whom the broker deals."
+ },
+ {
+  "id": "INS205-053",
+  "topic": "5. Contract and Agency Law",
+  "question": "When a principal later approves an act an agent did without authority, agency is created by:",
+  "options": {
+   "A": "Ratification",
+   "B": "Implied agreement",
+   "C": "Estoppel",
+   "D": "Necessity"
+  },
+  "answer": "A",
+  "explanation": "Ratification is the principal's later approval of an unauthorised act, which makes it binding as if authorised from the start."
+ },
+ {
+  "id": "INS205-054",
+  "topic": "5. Contract and Agency Law",
+  "question": "The authority a principal leads third parties to believe the agent has is called:",
+  "options": {
+   "A": "Implied actual authority",
+   "B": "Delegated authority",
+   "C": "Apparent (ostensible) authority",
+   "D": "Express authority"
+  },
+  "answer": "C",
+  "explanation": "Apparent or ostensible authority arises from what the principal leads third parties to believe, even if actual authority was not given."
+ },
+ {
+  "id": "INS205-055",
+  "topic": "5. Contract and Agency Law",
+  "question": "A broker acts as agent of the INSURER, rather than of the insured, when it:",
+  "options": {
+   "A": "Compares quotations from several insurers on behalf of the client",
+   "B": "Holds a binding authority to accept risks for the insurer",
+   "C": "Advises the client on what cover to buy",
+   "D": "Negotiates a claim for the client after a loss"
+  },
+  "answer": "B",
+  "explanation": "Holding a binding (delegated) authority to accept risks for the insurer is one situation in which the broker acts for the insurer. Advising, comparing quotes and negotiating claims are done for the client."
+ },
+ {
+  "id": "INS205-056",
+  "topic": "5. Contract and Agency Law",
+  "question": "Under NIIRA 2025, a premium the client pays to its licensed broker is:",
+  "options": {
+   "A": "Not effective until the insurer receives it",
+   "B": "Refundable at any time",
+   "C": "Held by NCRIB",
+   "D": "Deemed paid to the insurer"
+  },
+  "answer": "D",
+  "explanation": "NIIRA 2025 deems premium paid to the broker to be premium paid to the insurer, so the client is protected if the broker has not yet passed it on."
+ },
+ {
+  "id": "INS205-057",
+  "topic": "5. Contract and Agency Law",
+  "question": "The standard of care expected of an insurance broker, as shown in Chapman v Walton (1833), is that of:",
+  "options": {
+   "A": "An ordinary member of the public",
+   "B": "A qualified lawyer",
+   "C": "A reasonably competent broker",
+   "D": "The highest possible skill"
+  },
+  "answer": "C",
+  "explanation": "A broker must show the care and skill of a reasonably competent broker, not perfection. It is not an insurer and does not guarantee every claim."
+ },
+ {
+  "id": "INS205-058",
+  "topic": "5. Contract and Agency Law",
+  "question": "If a broker cannot place the cover its client asked for, its duty is to:",
+  "options": {
+   "A": "Place the risk with any unlicensed insurer",
+   "B": "Tell the client promptly so the client is not left uninsured",
+   "C": "Issue its own policy to the client in the meantime as a stopgap",
+   "D": "Say nothing and keep trying until it succeeds"
+  },
+  "answer": "B",
+  "explanation": "Under the duty to obey instructions with care, a broker that cannot obtain the cover must inform the client promptly so it can make other arrangements."
+ },
+ {
+  "id": "INS205-059",
+  "topic": "5. Contract and Agency Law",
+  "question": "\"A delegate cannot delegate\" expresses which duty of an agent?",
+  "options": {
+   "A": "Duty of confidentiality",
+   "B": "Duty to account",
+   "C": "Duty of disclosure",
+   "D": "Duty of personal performance"
+  },
+  "answer": "D",
+  "explanation": "The duty of personal performance means the agent must do the work itself and not hand it to others without authority."
+ },
+ {
+  "id": "INS205-060",
+  "topic": "5. Contract and Agency Law",
+  "question": "A broker that keeps a secret payment from an insurer for steering its clients' business there breaches its duty of:",
+  "options": {
+   "A": "Good faith (no secret profit)",
+   "B": "Confidentiality",
+   "C": "Personal performance",
+   "D": "Obedience"
+  },
+  "answer": "A",
+  "explanation": "The fiduciary duty of good faith forbids secret profits and bribes and requires the broker to avoid conflicts with the client's interest."
+ },
+ {
+  "id": "INS205-061",
+  "topic": "5. Contract and Agency Law",
+  "question": "In Anglo-African Merchants v Bayley (1970), the broker was held to have breached its duty to its client because it:",
+  "options": {
+   "A": "Failed to renew the client's policy before it expired",
+   "B": "Placed the risk at Lloyd's without first obtaining the client's consent",
+   "C": "Got an assessor's report on its client's claim for the underwriters",
+   "D": "Charged the client too high a fee for placing the risk"
+  },
+  "answer": "C",
+  "explanation": "The broker acted for the underwriters by getting an assessor's report on its own client's claim. Acting for both sides is a conflict of interest."
+ },
+ {
+  "id": "INS205-062",
+  "topic": "5. Contract and Agency Law",
+  "question": "Under NIIRA 2025, a broking firm may hold, directly or indirectly, a financial interest in an insurance company of not more than:",
+  "options": {
+   "A": "50%",
+   "B": "25%",
+   "C": "10%",
+   "D": "5%"
+  },
+  "answer": "C",
+  "explanation": "The 10% limit (which also applies to loss-adjusting companies) reduces the conflict of interest that ownership of an insurer would create."
+ },
+ {
+  "id": "INS205-063",
+  "topic": "5. Contract and Agency Law",
+  "question": "Which is the best way for a broker to deal with a conflict of interest that it cannot avoid?",
+  "options": {
+   "A": "Tell only the insurer and keep it from the client",
+   "B": "Ignore it unless the client asks about it directly",
+   "C": "Increase its commission to reflect the extra work and risk involved for it",
+   "D": "Disclose it fully and get the client's informed consent, or stop acting"
+  },
+  "answer": "D",
+  "explanation": "Conflicts should be avoided; if not, fully disclosed with the client's informed consent, managed by internal controls, or the broker should decline to act."
+ },
+ {
+  "id": "INS205-064",
+  "topic": "5. Contract and Agency Law",
+  "question": "A Terms of Business Agreement (TOBA) is a contract between:",
+  "options": {
+   "A": "The insurer and NAICOM",
+   "B": "The client and the loss adjuster",
+   "C": "The broker and the insurer",
+   "D": "The broker and the client"
+  },
+  "answer": "C",
+  "explanation": "A TOBA sets out the terms on which a broker and an insurer do business together. The client is not a party to it, though it can affect the client."
+ },
+ {
+  "id": "INS205-065",
+  "topic": "5. Contract and Agency Law",
+  "question": "Which of these would you NOT expect to find in a TOBA?",
+  "options": {
+   "A": "The broker's authority to bind cover",
+   "B": "Termination and notice period",
+   "C": "Premium remittance terms and commission",
+   "D": "The client's personal medical history"
+  },
+  "answer": "D",
+  "explanation": "A TOBA covers authority, premium handling, commission, claims procedures, compliance and termination. Individual client data such as medical history is not a term of the broker–insurer agreement."
+ },
+ {
+  "id": "INS205-066",
+  "topic": "5. Contract and Agency Law",
+  "question": "The agreement setting out the products, territory, authority limits and commission of an insurer's agent is the:",
+  "options": {
+   "A": "Sub-broking agreement",
+   "B": "Agency agreement",
+   "C": "Reinsurance treaty",
+   "D": "TOBA"
+  },
+  "answer": "B",
+  "explanation": "An agency agreement is between the insurer and its agent. A TOBA is between broker and insurer; a sub-broking agreement is between retail and wholesale brokers."
+ },
+ {
+  "id": "INS205-067",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "The UK Financial Services Authority (FSA) was abolished in 2013 and replaced by:",
+  "options": {
+   "A": "The National Insurance Commission (NAICOM) of Nigeria",
+   "B": "The Council of Lloyd's, acting as the single UK regulator",
+   "C": "The British Insurance Brokers' Association (BIBA) as sole regulator",
+   "D": "The Financial Conduct Authority and Prudential Regulation Authority"
+  },
+  "answer": "D",
+  "explanation": "The Financial Services Act 2012 abolished the FSA on 1 April 2013 and split its work between the FCA (conduct) and the PRA (prudential, part of the Bank of England)."
+ },
+ {
+  "id": "INS205-068",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Today, which body authorises and regulates insurance brokers in the United Kingdom?",
+  "options": {
+   "A": "The Prudential Regulation Authority only",
+   "B": "The Financial Services Authority",
+   "C": "BIBA",
+   "D": "The Financial Conduct Authority"
+  },
+  "answer": "D",
+  "explanation": "Since 2013 the FCA authorises and regulates UK insurance brokers. The FSA no longer exists; the PRA supervises insurers and banks prudentially."
+ },
+ {
+  "id": "INS205-069",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "The Prudential Regulation Authority (PRA) is part of:",
+  "options": {
+   "A": "Lloyd's",
+   "B": "The FCA",
+   "C": "The Bank of England",
+   "D": "HM Revenue and Customs"
+  },
+  "answer": "C",
+  "explanation": "The PRA is part of the Bank of England and is responsible for the safety and soundness of insurers, banks and major investment firms."
+ },
+ {
+  "id": "INS205-070",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Which law currently regulates insurance brokers in Nigeria?",
+  "options": {
+   "A": "Insurance Act 2003 (Cap I17 LFN 2004)",
+   "B": "Marine Insurance Act 1961, as amended",
+   "C": "Insurance Decree 1976 (as amended)",
+   "D": "Nigerian Insurance Industry Reform Act 2025"
+  },
+  "answer": "D",
+  "explanation": "NIIRA 2025 repealed the Insurance Act 2003 and is now the main law for insurers and brokers. The Marine Insurance Act was also repealed by NIIRA."
+ },
+ {
+  "id": "INS205-071",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Which of these laws was NOT repealed by NIIRA 2025 and is still in force?",
+  "options": {
+   "A": "NCRIB Act 2003",
+   "B": "Marine Insurance Act",
+   "C": "Insurance Act 2003",
+   "D": "Motor Vehicles (Third Party Insurance) Act"
+  },
+  "answer": "A",
+  "explanation": "NIIRA repealed the Insurance Act, the Marine Insurance Act and the Motor Vehicles (Third Party Insurance) Act, among others, but not the NCRIB Act 2003 or the NAICOM Act 1997."
+ },
+ {
+  "id": "INS205-072",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Under NIIRA 2025, an insurance broker's licence is renewed every:",
+  "options": {
+   "A": "Ten years",
+   "B": "Three years",
+   "C": "Five years",
+   "D": "Year"
+  },
+  "answer": "C",
+  "explanation": "Licences are renewed every five years (or a longer period set by NAICOM), with renewal applied for within six months before expiry."
+ },
+ {
+  "id": "INS205-073",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "A Nigerian broker earned brokerage income of ₦300,000,000 last year. Under NIIRA 2025, its minimum professional indemnity cover is:",
+  "options": {
+   "A": "₦100,000,000",
+   "B": "₦150,000,000",
+   "C": "₦300,000,000",
+   "D": "₦10,000,000"
+  },
+  "answer": "B",
+  "explanation": "PI cover must be at least ₦100,000,000 or 50% of the previous year's brokerage income, whichever is higher. 50% × ₦300,000,000 = ₦150,000,000, which is higher than ₦100,000,000."
+ },
+ {
+  "id": "INS205-074",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "A smaller broker earned brokerage income of ₦120,000,000 last year. Its minimum PI cover under NIIRA 2025 is:",
+  "options": {
+   "A": "₦120,000,000",
+   "B": "₦60,000,000",
+   "C": "₦100,000,000",
+   "D": "₦10,000,000"
+  },
+  "answer": "C",
+  "explanation": "50% × ₦120,000,000 = ₦60,000,000, which is less than ₦100,000,000, so the higher figure, ₦100,000,000, applies."
+ },
+ {
+  "id": "INS205-075",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Under NIIRA 2025, within what time must a broker pay premium it has received to the insurer?",
+  "options": {
+   "A": "7 days",
+   "B": "20 working days or 30 calendar days",
+   "C": "At the end of the policy year",
+   "D": "90 days"
+  },
+  "answer": "B",
+  "explanation": "The broker must remit within 20 working days or 30 calendar days after receiving the premium (or after the effective or due date of cover, if later)."
+ },
+ {
+  "id": "INS205-076",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "A broker collects a fire premium of ₦8,000,000 and the insurer pays the maximum commission allowed under NIIRA 2025. What net premium must the broker remit?",
+  "options": {
+   "A": "₦6,400,000",
+   "B": "₦1,600,000",
+   "C": "₦8,000,000",
+   "D": "₦7,000,000"
+  },
+  "answer": "A",
+  "explanation": "The cap for other non-life classes such as fire is 20%. Commission = 20% × ₦8,000,000 = ₦1,600,000. Net premium = ₦8,000,000 − ₦1,600,000 = ₦6,400,000."
+ },
+ {
+  "id": "INS205-077",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Using the same figures (commission ₦1,600,000), if the broker remits late, the penalty under NIIRA 2025 (in addition to interest) is:",
+  "options": {
+   "A": "₦3,200,000",
+   "B": "₦500,000",
+   "C": "₦6,400,000",
+   "D": "₦1,600,000"
+  },
+  "answer": "A",
+  "explanation": "The penalty is ₦500,000 or twice the commission earned, whichever is higher. 2 × ₦1,600,000 = ₦3,200,000, which is higher than ₦500,000."
+ },
+ {
+  "id": "INS205-078",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Under NIIRA 2025, the maximum commission an insurer may pay an intermediary on MOTOR insurance is:",
+  "options": {
+   "A": "20%",
+   "B": "12.5%",
+   "C": "15%",
+   "D": "9%"
+  },
+  "answer": "B",
+  "explanation": "Motor commission is capped at 12.5% of premium. 9% is for group life, 15% for workmen's compensation and 20% for other non-life classes."
+ },
+ {
+  "id": "INS205-079",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Under NIIRA 2025, the commission cap for group life business is:",
+  "options": {
+   "A": "12.5%",
+   "B": "20%",
+   "C": "3%",
+   "D": "9%"
+  },
+  "answer": "D",
+  "explanation": "Group life commission is capped at 9%. Single-premium annuities are capped at 3%."
+ },
+ {
+  "id": "INS205-080",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "\"No premium, no cover\" in Nigeria means that:",
+  "options": {
+   "A": "Premium can be paid at any time during the policy year, after cover starts",
+   "B": "Receipt of premium is a condition precedent to a valid contract",
+   "C": "Brokers must pay premium out of their own money",
+   "D": "Only life policies need a premium before cover starts"
+  },
+  "answer": "B",
+  "explanation": "Under NIIRA 2025 (previously s.50 of the Insurance Act 2003), there is no cover unless the premium is paid in advance. The exception is cover for third parties under compulsory insurance."
+ },
+ {
+  "id": "INS205-081",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Under the Insurance Act 2003 (the former law), a broker's minimum professional indemnity cover was:",
+  "options": {
+   "A": "₦10,000,000 or 50% of brokerage income, whichever was greater",
+   "B": "There was no PI requirement under that Act",
+   "C": "₦1,000,000 or 10% of brokerage income, whichever was the lesser",
+   "D": "₦100,000,000, whatever the brokerage income"
+  },
+  "answer": "A",
+  "explanation": "The 2003 Act required ₦10,000,000 or 50% of the previous year's brokerage income. NIIRA 2025 raised the floor to ₦100,000,000."
+ },
+ {
+  "id": "INS205-082",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Which of these is a ground on which NAICOM may cancel a broker's licence under NIIRA 2025?",
+  "options": {
+   "A": "Engaging in loss adjusting",
+   "B": "Belonging to NCRIB",
+   "C": "Earning commission",
+   "D": "Placing business with more than one insurer"
+  },
+  "answer": "A",
+  "explanation": "Engaging in loss adjusting is a listed ground for cancellation, along with being struck off NCRIB, false declarations, fraud and breaches of the Act. Before cancelling, NAICOM must use graduated sanctions."
+ },
+ {
+  "id": "INS205-083",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Under NIIRA 2025, which professional body must a licensed broker be a member of?",
+  "options": {
+   "A": "Institute of Loss Adjusters of Nigeria",
+   "B": "Nigerian Council of Registered Insurance Brokers",
+   "C": "Nigerian Insurers Association",
+   "D": "BIBA"
+  },
+  "answer": "B",
+  "explanation": "A licensed broker must keep evidence of current NCRIB membership, and its chief executive or partner must be an NCRIB member with a membership clearance certificate."
+ },
+ {
+  "id": "INS205-084",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Which of the following is a duty of NCRIB under the NCRIB Act 2003?",
+  "options": {
+   "A": "Licensing insurance companies",
+   "B": "Maintaining the register of insurance brokers",
+   "C": "Supervising banks",
+   "D": "Setting insurers' minimum capital"
+  },
+  "answer": "B",
+  "explanation": "NCRIB keeps the register of insurance brokers, enrols broking companies, promotes education and training, and disciplines members. Licensing and capital rules are NAICOM's job."
+ },
+ {
+  "id": "INS205-085",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Besides an approved qualification and good character, how many years of practical insurance experience does the NCRIB Act 2003 require for registration as a broker?",
+  "options": {
+   "A": "Five",
+   "B": "Ten",
+   "C": "Two",
+   "D": "Three"
+  },
+  "answer": "A",
+  "explanation": "The NCRIB Act requires five years' practical experience in the insurance industry, plus CIIN associateship (or the Council's examination) and good character."
+ },
+ {
+  "id": "INS205-086",
+  "topic": "6. Regulation of Insurance Brokers",
+  "question": "Under NIIRA 2025, a broker must pay all premiums, claims and recoveries received for clients into a:",
+  "options": {
+   "A": "Reinsurance account",
+   "B": "Clients' account",
+   "C": "Personal savings account",
+   "D": "NCRIB account"
+  },
+  "answer": "B",
+  "explanation": "Brokers must maintain a clients' account at all times; breach attracts a penalty of at least ₦1,000,000."
+ }
+]

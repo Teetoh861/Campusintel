@@ -17,6 +17,10 @@ create function pg_temp.published(p_course uuid, p_kind text) returns integer la
     and published_revision is not null $$;
 create temporary table snapshots (name text primary key, state jsonb not null) on commit drop;
 
+-- The later layers are rolled back first, latest first: the theory practice of 1 Dec 2026, which revises some of
+-- this layer's items.
+select is(private.theory_practice_1dec_pack('rollback'), 'rolled-back', 'the theory practice of 1 Dec 2026 (20261201140000) rolled back for this test');
+
 -- ACC-CM203 (corporate-governance-accounting-ethics): 24 questions.
 select is(array[pg_temp.published('08ffa360-5d0b-50f9-8e66-0fd42927f57a'::uuid, 'theory_question'), pg_temp.published('08ffa360-5d0b-50f9-8e66-0fd42927f57a'::uuid, 'model_answer'), pg_temp.published('08ffa360-5d0b-50f9-8e66-0fd42927f57a'::uuid, 'rubric')],
   array[24, 24, 24], 'ACC-CM203: 24 questions, each with its answer and rubric');
@@ -641,7 +645,7 @@ select is(private.theory_practice_final_pack('rollback'), 'rolled-back', 'rollba
 select is((select count(*)::integer from public.managed_content_items where kind in ('theory_question', 'model_answer', 'rubric')
   and published_revision is not null), 0, 'no theory is published anywhere once it is rolled back');
 select is((select count(*)::integer from public.managed_content_items where created_by = '00000000-0000-4000-8000-000000000052' and published_revision is null
-  and published_parent_revision is null and current_revision = 1 and approved_revision = 1), 3318, 'every item is kept, unpublished');
+  and published_parent_revision is null and (current_revision = 1 or id = any (array['7b88085c-b9cb-5de5-90ec-3b1fb5a71c0c']::uuid[])) and approved_revision = 1), 3318, 'every item is kept, unpublished');
 select is(private.theory_practice_final_pack('rollback'), 'unchanged', 'a second rollback is unchanged');
 select is(private.theory_practice_final_pack('apply'), 'applied', 'apply after rollback');
 select is((select count(*)::integer from public.managed_content_items where created_by = '00000000-0000-4000-8000-000000000052' and published_revision = 1), 3318,

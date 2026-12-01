@@ -277,7 +277,7 @@ test('each import is its own migration, after the newest on origin, in statement
   assert.deepEqual(names, ['20261112110000_study_guide_notes.sql', '20261112120000_study_guide_gst111.sql', IMPORTS_MIGRATION,
     ...later.map(plan => plan.migration), ...[...GUIDE_COPIES.map(entry => entry.migration), ...laterGuides.map(plan => plan.migration),
       GUIDE_UPDATE_MIGRATION, ...GUIDE_REPLACEMENTS.map(entry => entry.migration),
-      require('./final-pack.cjs').FINAL_PACK_GUIDE_MIGRATION].sort()],
+      require('./final-pack.cjs').FINAL_PACK_GUIDE_MIGRATION, require('./pack-1dec.cjs').PACK_1DEC_GUIDE_MIGRATION].sort()],
   'no other study guide migration exists')
   assert.deepEqual(GUIDE_IMPORTS.map(entry => entry.migration), [...guides, ...laterGuides].map(plan => plan.migration))
 })
@@ -289,7 +289,9 @@ test('the copies: BUA203, LAG-BUA210, FIN-CM101, ACS213, FIN313 and ACS317 publi
   const built = buildImports(manifest)
   // The first copies; a copy's revision (29 Nov 2026) copies no guide.
   const copies = [...built.copies, ...built.later.filter(plan => plan.copyOf && !plan.revises)]
-  const plans = guideCopyPlans([...guides, ...laterGuides], copies, manifest)
+  // ACS-CM207's copy, made after the final pack, takes ACS207's notes as they publish then (the next test).
+  const plans = guideCopyPlans([...guides, ...laterGuides], copies, manifest,
+    { entries: GUIDE_COPIES.filter(entry => entry.code !== 'ACS-CM207') })
   assert.deepEqual(plans.map(plan => [plan.code, plan.copyOf, plan.slug, plan.notes.length, plan.newCourse ?? false]),
     [['BUA203', 'LAG-ACS209', 'business-statistics', 8, false], ['LAG-BUA210', 'LAG-ACS213', 'business-mathematics', 10, false],
       ['FIN-CM101', 'FIN101', 'introduction-finance-fin-cm101', 7, true], ['ACS213', 'LAG-ACS213', 'mathematics-business-acs213', 10, true],
@@ -314,6 +316,28 @@ test('the copies: BUA203, LAG-BUA210, FIN-CM101, ACS213, FIN313 and ACS317 publi
     assert.ok(!('overview' in guideDocument(plan)) && plan.migration > OWNER_RULE_MIGRATION)
     assert.equal(fs.readFileSync(path.join(root, 'supabase/migrations', plan.migration), 'utf8'), migrationSql(plan))
   }
+})
+
+test('ACS-CM207 publishes ACS207\'s guide topics as ACS207 publishes them after the final pack, on its own course', () => {
+  const { uuidV5 } = require('../source-manifest.cjs')
+  const layers = require('../layers.cjs').contentLayers(manifest)
+  const copy = layers.laterGuideCopies.find(plan => plan.code === 'ACS-CM207')
+  const source = layers.laterGuidesNow.find(plan => plan.code === 'ACS207')
+  assert.ok(copy && source && copy.newCourse && copy.slug === 'economics-insurance-acs-cm207' && copy.copyOf === 'ACS207')
+  // Each note is ACS207's note exactly as it publishes now, in the same place: her final pack (30 Nov 2026) rewrote four of
+  // its eight topics, so those four are not the notes ACS207's guide first published.
+  assert.deepEqual(copy.notes.map(note => [note.sourceKey, note.position, note.payload]),
+    source.notes.map(note => [note.sourceKey, note.position, note.payload]))
+  const imported = guide('ACS207')
+  assert.deepEqual(copy.notes.filter((note, index) => JSON.stringify(note.payload) !== JSON.stringify(imported.notes[index].payload))
+    .map(note => note.position), [1, 2, 3, 6])
+  assert.ok(copy.notes.every(note => note.itemId === uuidV5(`${copy.courseId}|note|${note.sourceKey}`) && !('theory' in note.payload)))
+  // Its buttons open its own bank copy's topics, which are ACS207's; no theory, no overview, nothing retired or kept.
+  const bank = buildImports(manifest).later.find(plan => plan.code === 'ACS-CM207')
+  assert.ok(bank.courseId === copy.courseId && copy.notes.every(note => (note.payload.practice ?? [])
+    .every(entry => bank.sections.includes(entry.topic))))
+  assert.deepEqual([copy.theory, copy.overview, copy.retire, copy.keep], [[], null, [], []])
+  assert.equal(fs.readFileSync(path.join(root, 'supabase/migrations', copy.migration), 'utf8'), migrationSql(copy))
 })
 
 test('Ready Materials batch 2: nine guides after the owner content rule, on the courses their banks created', () => {
@@ -631,4 +655,36 @@ test('the owner\'s final pack (30 Nov 2026): four new guides, and each topic and
     ['ECO101 guide-topic:7@3', 'LAG-BUA221 course-overview@2', 'PUL101 guide-topic:8@2'])
   assert.deepEqual(layers.finalPack.relinks.map(plan => plan.code), ['ECO101'])
   assert.equal(layers.finalPack.updated, true)
+})
+
+test('her pack of 1 Dec 2026: each topic she changed in 13 guides on the site publishes its next revision, nothing else', () => {
+  const { PACK_1DEC_UPDATES } = require('./pack-1dec.cjs')
+  const layers = require('../layers.cjs').contentLayers(manifest)
+  const { items, unchanged } = layers.pack1Dec
+  const files = Object.entries(PACK_1DEC_UPDATES).flatMap(([code, names]) => names.map(name => `${code} ${name}`))
+  assert.equal(files.length, 78)
+  // 76 notes; ACS-CM205's T9 and T14 change only what a note does not show. No home page changes, and no copy follows.
+  assert.equal(items.length, 76)
+  assert.ok(items.every(item => item.kind === 'note' && !item.copyOf))
+  assert.deepEqual(unchanged, ['ACS-CM205 T9.md', 'ACS-CM205 T14.md'])
+  assert.deepEqual(items.map(item => `${item.code} T${item.position}.md`).sort(), files.filter(file => !unchanged.includes(file)).sort())
+  for (const item of items) {
+    assert.ok(item.after.title === item.before.title && JSON.stringify(item.after.practice) === JSON.stringify(item.before.practice)
+      && !('theory' in item.after) && JSON.stringify(item.after) !== JSON.stringify(item.before),
+      `${item.code} ${item.sourceKey}: her new text, same title and buttons, no theory link`)
+  }
+  // Each from the revision it publishes after every earlier layer: PUL101's notes were rewritten by the 28 Nov updates, and
+  // T1, T2 and T7 then relinked by its merged bank (29 Nov); LAG-FIN341's T11 and T14 were rewritten by the final pack. The
+  // rest are at one.
+  assert.deepEqual(items.filter(item => item.base > 1).map(item => `${item.code} ${item.sourceKey}@${item.base}`).sort(), [
+    'LAG-FIN341 guide-topic:11@2', 'LAG-FIN341 guide-topic:14@2', 'PUL101 guide-topic:1@3', 'PUL101 guide-topic:2@3',
+    'PUL101 guide-topic:3@2', 'PUL101 guide-topic:4@2', 'PUL101 guide-topic:5@2', 'PUL101 guide-topic:7@3', 'PUL101 guide-topic:9@2'])
+  // PUL101's merged bank relinked T1, T2, T6 and T7, none of which the final pack changed, so its test reruns that relink.
+  assert.deepEqual(layers.pack1Dec.relinks.map(plan => [plan.code, plan.relink.notes.map(note => note.position)]), [['PUL101', [1, 2, 6, 7]]])
+  assert.deepEqual(layers.pack1Dec.rerunRelinks.map(plan => plan.code), ['PUL101'])
+  assert.equal(layers.pack1Dec.updated, true)
+  assert.deepEqual([...layers.pack1Dec.again.values()], [3, 3])
+  // Every guide it changes whose items publish their import's revision reruns once it is rolled back.
+  assert.deepEqual(layers.pack1Dec.clean.map(plan => plan.code).sort(), ['ACS-CM201', 'ACS-CM205', 'ECO205', 'EHR201', 'EHR203',
+    'EHR207', 'PUL-CM201', 'TAX-CM211', 'TAX-CM212', 'TAX-CM213'])
 })

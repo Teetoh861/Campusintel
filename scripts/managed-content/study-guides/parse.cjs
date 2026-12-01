@@ -12,6 +12,9 @@ const CELL_COMPARISON = /(?<=\b[A-Z]{1,3}\d{1,7})<(?=[A-Z]{1,3}\d{1,7}\b)/g
 // An ampersand inside an abbreviation in capitals followed by a semicolon, such as "FP&C;" or "S&OP;", which is text, not
 // an HTML entity.
 const ABBREVIATION_AMPERSAND = /(?<=[A-Z])&[A-Z]{1,4};/g
+// A bracketed factor times a whole number in brackets, such as [n(n − 1) ÷ 2](2) in Leibnitz's theorem (ACS-CM 201's theory,
+// 1 Dec 2026), which is algebra, not a link: a link's destination is never a bare whole number.
+const BRACKETED_PRODUCT = /\]\((?=\d+\))/g
 
 /** Whether the asterisk at `index` is part of a starred symbol, such as β*, A* or L* (LAG-FIN 343 lesson 6.3 and FIN-CM 317
  *  lesson 6.4, 29 Nov 2026: a hypothesised value, a value that grows with sales), which these guides write without the
@@ -35,7 +38,7 @@ function starredSymbol(points, index) {
 function refuseUnsafe(text, where) {
   const plain = text.replace(/\\./g, '')
   assert.ok(!/<[A-Za-z/!?]/.test(plain.replace(CELL_COMPARISON, '')), `${where}: HTML is not allowed`)
-  assert.ok(!/\]\(/.test(plain) && !/!\[/.test(plain), `${where}: links and images are not allowed`)
+  assert.ok(!/\]\(/.test(plain.replace(BRACKETED_PRODUCT, '')) && !/!\[/.test(plain), `${where}: links and images are not allowed`)
   assert.ok(!/&(#\d+|#x[0-9a-f]+|[a-z]+);/i.test(plain.replace(ABBREVIATION_AMPERSAND, '')), `${where}: HTML entities are not allowed`)
 }
 

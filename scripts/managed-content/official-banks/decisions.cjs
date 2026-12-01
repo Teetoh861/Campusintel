@@ -105,6 +105,9 @@ const OFFICIAL_COURSES = {
   // catalogue, which each guide cover agrees with; units from each cover.
   BUA313: { title: 'Innovation Management', level: '300-level', semesters: ['first-semester'], units: 2 },
   'LAG-EHR215': { title: 'Labour Administration & Inspection', level: '200-level', semesters: ['first-semester'], units: 2 },
+  // A copy of ACS207 under ACS-CM207 (owner, 1 Dec 2026), the code and title of the Actuarial Science 200 level list; level and
+  // semester from its catalogue course. As ACS213, a copy on a course of its own has no units.
+  'ACS-CM207': { title: 'Economics of Insurance', level: '200-level', semesters: ['first-semester'] },
 }
 
 /** Exam length for the new courses: 50 questions; 40 minutes where the bank has calculation questions, 30 otherwise
@@ -152,6 +155,8 @@ const EXAM_MINUTES = {
   // of adopters, years of protection added up, the share of value a firm captures: BUA313-034, -079, -080, -109), so 40
   // minutes; LAG-EHR215's figures are fines, rates and dates to recall, so 30.
   BUA313: 40, 'LAG-EHR215': 30,
+  // ACS-CM207 (1 Dec 2026) as ACS207, whose bank has many calculations.
+  'ACS-CM207': 40,
 }
 
 module.exports = { APPROVED_ANSWER_KEY_CHANGES, EXAM_MINUTES, EXAM_QUESTIONS, OFFICIAL_COURSES }

@@ -1,0 +1,1653 @@
+[
+ {
+  "id": "EHR201-001",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "Human resource planning is best summed up as getting:",
+  "options": {
+   "A": "the cheapest workers available at any time, whatever their skills or experience",
+   "B": "only senior managers in place, leaving other levels to chance",
+   "C": "as many workers as possible, whatever the organisation needs",
+   "D": "the right number and kind of people in the right place at the right time"
+  },
+  "answer": "D",
+  "explanation": "HRP analyses the need for and availability of people so the organisation has the right number and kind of people in the right place at the right time to meet its objectives."
+ },
+ {
+  "id": "EHR201-002",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "Which statement about manpower planning and human resource planning is correct?",
+  "options": {
+   "A": "They are treated as the same thing; manpower planning is the older name",
+   "B": "HRP deals only with numbers, while manpower planning deals with quality",
+   "C": "Manpower planning is only for the public sector",
+   "D": "They are unrelated activities"
+  },
+  "answer": "A",
+  "explanation": "Manpower planning and HRP are treated as the same thing. Manpower planning is the older term; some writers use HRP in a slightly broader sense that includes quality and development."
+ },
+ {
+  "id": "EHR201-003",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "HRP is described as continuous because:",
+  "options": {
+   "A": "it is done only when a vacancy arises in a key post",
+   "B": "plans are reviewed as the business and its environment change",
+   "C": "it is carried out by the HR department alone",
+   "D": "it is done once when the company is formed and then filed away"
+  },
+  "answer": "B",
+  "explanation": "HRP is ongoing, not a one-time event; the plan is revised as conditions change."
+ },
+ {
+  "id": "EHR201-004",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "Which author defined HRP as analysing an organisation's HR needs under changing conditions and developing the activities needed to meet those needs?",
+  "options": {
+   "A": "Megginson",
+   "B": "Armstrong",
+   "C": "Walker",
+   "D": "Dale S. Beach"
+  },
+  "answer": "C",
+  "explanation": "Walker (1980) stressed analysing HR needs under changing conditions and developing activities to meet them."
+ },
+ {
+  "id": "EHR201-005",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "The definition of HRP as \"a quantitative and qualitative process\" guided by mission, goals, objectives, strategies and policies is associated with:",
+  "options": {
+   "A": "Beach",
+   "B": "Walker",
+   "C": "Fajana",
+   "D": "Armstrong"
+  },
+  "answer": "D",
+  "explanation": "Armstrong (2011) describes HRP as both quantitative and qualitative, guided by mission, goals, objectives, strategies and policies."
+ },
+ {
+  "id": "EHR201-006",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "Planning to fill executive positions is called:",
+  "options": {
+   "A": "Succession planning",
+   "B": "Job analysis",
+   "C": "Macro planning",
+   "D": "Employment planning"
+  },
+  "answer": "A",
+  "explanation": "Within employment planning, planning to fill executive posts is succession planning."
+ },
+ {
+  "id": "EHR201-007",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "The qualitative (\"soft\") perspective of HRP is concerned mainly with:",
+  "options": {
+   "A": "the number of new branches to open each year",
+   "B": "the skills, competencies, attitudes and commitment of people",
+   "C": "how many people of which grade are needed and when",
+   "D": "the cost of office equipment, vehicles and other fixed assets"
+  },
+  "answer": "B",
+  "explanation": "The qualitative perspective is about the kind of people: skills, competencies, attitudes, motivation, commitment and culture. Numbers belong to the quantitative (\"hard\") perspective."
+ },
+ {
+  "id": "EHR201-008",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "In the VRIO framework, the \"I\" stands for:",
+  "options": {
+   "A": "Imitability (hard to imitate)",
+   "B": "Innovation (new ideas)",
+   "C": "Integration (joined-up systems)",
+   "D": "Investment (capital spent)"
+  },
+  "answer": "A",
+  "explanation": "VRIO means valuable, rare, hard to imitate and organised. The \"I\" is imitability, not innovation."
+ },
+ {
+  "id": "EHR201-009",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "A unique capability that creates high value and sets a firm apart from competitors is called (Hamel and Prahalad) a:",
+  "options": {
+   "A": "Skills inventory",
+   "B": "Job family",
+   "C": "Core competence",
+   "D": "Replacement chart"
+  },
+  "answer": "C",
+  "explanation": "Hamel and Prahalad's core competence is a unique, high-value capability; HRP must protect and build the people who carry it."
+ },
+ {
+  "id": "EHR201-010",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "Which statement about HRP and recruitment is correct?",
+  "options": {
+   "A": "HRP decides whether recruitment is needed, how many and when",
+   "B": "HRP ends as soon as recruitment begins, so they never overlap",
+   "C": "HRP and recruitment are the same thing under two names",
+   "D": "Recruitment always comes first and HRP then follows it"
+  },
+  "answer": "A",
+  "explanation": "Recruitment is one action that may follow from the plan; HRP decides whether recruitment is needed at all."
+ },
+ {
+  "id": "EHR201-011",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "Of the questions HRP answers, \"How many people will be needed?\" is an example of the:",
+  "options": {
+   "A": "quantitative perspective",
+   "B": "career perspective",
+   "C": "strategic perspective only",
+   "D": "qualitative perspective"
+  },
+  "answer": "A",
+  "explanation": "Questions about how many people are needed, and whether recruitment is necessary, are quantitative."
+ },
+ {
+  "id": "EHR201-012",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "Micro human resource planning is HRP carried out at the level of:",
+  "options": {
+   "A": "the United Nations",
+   "B": "a single organisation (enterprise)",
+   "C": "the whole economy",
+   "D": "a sector of the economy"
+  },
+  "answer": "B",
+  "explanation": "Micro HRP is done at organisational (corporate or enterprise) level, for the organisation's own workforce."
+ },
+ {
+  "id": "EHR201-013",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "Macro human resource planning is best described as:",
+  "options": {
+   "A": "planning for one department within an organisation",
+   "B": "planning by a very large company for all its staff",
+   "C": "planning for the workforce of the whole economy, by government",
+   "D": "planning for one job family across an organisation"
+  },
+  "answer": "C",
+  "explanation": "Macro HRP is economy-wide. A very large firm planning its own staff is still doing micro HRP."
+ },
+ {
+  "id": "EHR201-014",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "A large cement company planning how many engineers and drivers its plants will need over three years is doing:",
+  "options": {
+   "A": "Sectoral planning",
+   "B": "Micro HRP",
+   "C": "National planning",
+   "D": "Macro HRP"
+  },
+  "answer": "B",
+  "explanation": "However big the firm, planning its own workforce is micro HRP."
+ },
+ {
+  "id": "EHR201-015",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "Which is the NARROWEST level of HRP?",
+  "options": {
+   "A": "Job level",
+   "B": "Industry level",
+   "C": "National level",
+   "D": "Departmental level"
+  },
+  "answer": "A",
+  "explanation": "From widest to narrowest the levels are national, sectoral, industry, unit, departmental and job. The job level is narrowest."
+ },
+ {
+  "id": "EHR201-016",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "Arrange these HRP levels from widest to narrowest: unit, sectoral, job, national.",
+  "options": {
+   "A": "Unit, job, national, sectoral",
+   "B": "National, unit, sectoral, job",
+   "C": "Sectoral, national, job, unit",
+   "D": "National, sectoral, unit, job"
+  },
+  "answer": "D",
+  "explanation": "The order is national, sectoral, industry, unit, departmental and job, so of these four: national, sectoral, unit, job."
+ },
+ {
+  "id": "EHR201-017",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "Which is a DIFFERENCE between micro and macro HRP?",
+  "options": {
+   "A": "Only macro HRP aims at the right number of people",
+   "B": "Macro HRP has a shorter time horizon than micro HRP",
+   "C": "Micro HRP is planned by management; macro HRP by government",
+   "D": "Only micro HRP forecasts demand and supply of labour; macro HRP does not"
+  },
+  "answer": "C",
+  "explanation": "Who plans differs: management and the HR department for micro, government and its ministries for macro. Both forecast demand and supply, and macro usually looks further ahead."
+ },
+ {
+  "id": "EHR201-018",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "Which of the following is a SIMILARITY between micro and macro HRP?",
+  "options": {
+   "A": "Both forecast demand and supply of people and act on the gap",
+   "B": "Both use only the personnel records of one firm",
+   "C": "Both are carried out by the government and its agencies alone",
+   "D": "Both cover only one organisation and its staff"
+  },
+  "answer": "A",
+  "explanation": "Both follow the same logic: forecast demand, forecast supply, find the gap, plan action."
+ },
+ {
+  "id": "EHR201-019",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "The National Manpower Board Act 1991 gave the Board functions that include:",
+  "options": {
+   "A": "settling trade disputes between unions and employers",
+   "B": "regulating universities and approving their courses",
+   "C": "determining and advising government on the nation's manpower needs",
+   "D": "collecting the ITF training levy from employers"
+  },
+  "answer": "C",
+  "explanation": "Under the Act, the Board determines and advises government on manpower needs, formulates and coordinates manpower policies, and collects and publishes manpower data. Regulating universities is the NUC's role."
+ },
+ {
+  "id": "EHR201-020",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "Which Nigerian body publishes labour-force and unemployment data used in macro HRP?",
+  "options": {
+   "A": "National Bureau of Statistics",
+   "B": "Industrial Training Fund",
+   "C": "National Universities Commission",
+   "D": "PenCom"
+  },
+  "answer": "A",
+  "explanation": "The National Bureau of Statistics (NBS) publishes labour-force and unemployment data."
+ },
+ {
+  "id": "EHR201-021",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "Macro HRP supports national development mainly through:",
+  "options": {
+   "A": "company payroll systems and staff records",
+   "B": "individual performance appraisals in each firm",
+   "C": "education reform, skills development and geographical mobility",
+   "D": "skills inventories and replacement charts in firms"
+  },
+  "answer": "C",
+  "explanation": "National planning reforms education, promotes vocational and technical skills, and helps workers move to where jobs are. Skills inventories and replacement charts are micro tools."
+ },
+ {
+  "id": "EHR201-022",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "The two broad objectives of HRP are:",
+  "options": {
+   "A": "to recruit graduates every year and train them as future managers",
+   "B": "to cut staff numbers each year and raise the pay of those who remain",
+   "C": "to meet present and future staff needs and to make optimum use of current staff",
+   "D": "to set pay levels for all grades and to handle staff discipline"
+  },
+  "answer": "C",
+  "explanation": "HRP's two broad objectives: meet present and future needs in both quantity and quality, and make optimum use of current staff."
+ },
+ {
+  "id": "EHR201-023",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "Which of the following is NOT one of the further objectives of HRP?",
+  "options": {
+   "A": "Estimate the cost of human resources",
+   "B": "Foresee employee turnover",
+   "C": "Assess surplus or shortage of staff",
+   "D": "Fix the selling price of products"
+  },
+  "answer": "D",
+  "explanation": "The further objectives include recruiting and retaining, foreseeing turnover, assessing surplus or shortage, minimising imbalance and estimating HR cost. Product pricing is not an HRP objective."
+ },
+ {
+  "id": "EHR201-024",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "The old assumption that \"staff can always be found when needed\" worked only for:",
+  "options": {
+   "A": "government ministries with many grades",
+   "B": "large, complex firms facing fast change",
+   "C": "multinationals operating in many countries",
+   "D": "small, stable firms using simple skills"
+  },
+  "answer": "D",
+  "explanation": "That assumption suits small, stable firms with simple skills. Large, complex, fast-changing organisations need formal HRP."
+ },
+ {
+  "id": "EHR201-025",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "HRP helps a federal agency comply with the federal character principle. That principle is found in:",
+  "options": {
+   "A": "the Trade Unions Act",
+   "B": "the Pension Reform Act 2014",
+   "C": "section 20 of the Labour Act",
+   "D": "section 14(3) of the 1999 Constitution"
+  },
+  "answer": "D",
+  "explanation": "Section 14(3) of the 1999 Constitution requires federal government and its agencies to reflect the federal character of Nigeria (the quota system); section 14(4) applies a similar rule to states and local governments."
+ },
+ {
+  "id": "EHR201-026",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "A bank that retrains cashiers as sales officers when automation makes their jobs unnecessary illustrates HRP's importance to workers through:",
+  "options": {
+   "A": "higher turnover as trained staff leave for rival banks",
+   "B": "redeployment and upskilling instead of termination",
+   "C": "closed career paths that block promotion",
+   "D": "pay cuts for all remaining cashiers"
+  },
+  "answer": "B",
+  "explanation": "When staff are in surplus, HRP allows redeployment and retraining instead of termination, protecting job security and morale."
+ },
+ {
+  "id": "EHR201-027",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "Which of the following is a PREREQUISITE for successful HRP?",
+  "options": {
+   "A": "Unplanned outsourcing",
+   "B": "Inaccurate data",
+   "C": "Top management support",
+   "D": "Environmental uncertainty"
+  },
+  "answer": "C",
+  "explanation": "Prerequisites include alignment with strategy, top management support, line-manager participation, attention to competencies, a rolling time horizon, accurate data and flexibility, so top management support is the prerequisite here. Environmental uncertainty, inaccurate data and unplanned outsourcing are constraints that hinder HRP."
+ },
+ {
+  "id": "EHR201-028",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "Which of the following is a CONSTRAINT that hinders HRP?",
+  "options": {
+   "A": "Close alignment of the HR plan with corporate strategy",
+   "B": "Active participation of line managers",
+   "C": "Short lead times for recruiting specialised staff",
+   "D": "A rolling plan reviewed every year"
+  },
+  "answer": "C",
+  "explanation": "Constraints include environmental uncertainty, inaccurate data, short lead times for specialised staff and unplanned outsourcing."
+ },
+ {
+  "id": "EHR201-029",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "A rolling plan is one that:",
+  "options": {
+   "A": "is made once for a fixed five-year period and never revised",
+   "B": "covers only the current month and is redone every week",
+   "C": "is written by the union and handed to management to adopt",
+   "D": "is moved one year forward each year, so it always looks equally far ahead"
+  },
+  "answer": "D",
+  "explanation": "Each year the rolling plan is moved forward one year and revised."
+ },
+ {
+  "id": "EHR201-030",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "If a state civil service holds wrong dates of birth in its records, HRP will fail mainly because of:",
+  "options": {
+   "A": "too many line managers taking part in it",
+   "B": "lack of top management support for the plan",
+   "C": "inaccurate data, so retirements cannot be predicted",
+   "D": "too much flexibility in the planning process and its timetable"
+  },
+  "answer": "C",
+  "explanation": "Accurate, up-to-date data is a prerequisite. Wrong birth dates make retirements unpredictable, so posts fall vacant without replacements."
+ },
+ {
+  "id": "EHR201-031",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "The first broad objective of HRP concerns personnel needs in terms of:",
+  "options": {
+   "A": "quantity only",
+   "B": "quality only",
+   "C": "cost only",
+   "D": "both quantity and quality"
+  },
+  "answer": "D",
+  "explanation": "It is to provide for present and future needs in both quantity and quality; an option offering only quantity is incomplete."
+ },
+ {
+  "id": "EHR201-032",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "What is the FIRST stage of the HRP process?",
+  "options": {
+   "A": "Link HRP to corporate goals and strategy",
+   "B": "Audit and adjust the HR plan and results",
+   "C": "Forecast demand and supply of people",
+   "D": "Recruit and select new staff"
+  },
+  "answer": "A",
+  "explanation": "The process starts by linking HRP to corporate goals and strategy; forecasting is stage 3 and recruitment is an implementation programme in stage 4."
+ },
+ {
+  "id": "EHR201-033",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "In the five-stage HRP process, the main tool for determining the current human resource situation is the:",
+  "options": {
+   "A": "regression equation",
+   "B": "skills inventory",
+   "C": "collective agreement",
+   "D": "exit interview"
+  },
+  "answer": "B",
+  "explanation": "Stage 2 takes stock of current staff (numbers, skills, qualifications, experience), mainly through the skills inventory."
+ },
+ {
+  "id": "EHR201-034",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "Which correctly orders the five stages of the HRP process?",
+  "options": {
+   "A": "Current situation → implementation programmes → link to strategy → forecast and compare → audit and adjust",
+   "B": "Link to strategy → current situation → forecast and compare → implementation programmes → audit and adjust",
+   "C": "Forecast and compare → link to strategy → current situation → audit and adjust → implementation programmes",
+   "D": "Implementation programmes → forecast and compare → audit and adjust → link to strategy → current situation"
+  },
+  "answer": "B",
+  "explanation": "Goals → stock-take → forecast and compare → act → review. The last stage feeds back into the first, which makes HRP continuous."
+ },
+ {
+  "id": "EHR201-035",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "In the strategic HRM process model, studying the education system and government legislation belongs to:",
+  "options": {
+   "A": "HRM strategy formulation",
+   "B": "tactical action plans",
+   "C": "the internal HR audit",
+   "D": "external environment scanning"
+  },
+  "answer": "D",
+  "explanation": "Environmental scanning looks outside at factors such as demographics, competition for labour, the education system, legislation and technology. The internal HR audit looks inside at jobs and people."
+ },
+ {
+  "id": "EHR201-036",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "Under the four tactical action plan areas, collective bargaining and grievance procedures fall under:",
+  "options": {
+   "A": "Procurement and utilisation",
+   "B": "Labour-management relations",
+   "C": "Maintenance and rewards",
+   "D": "Training and development"
+  },
+  "answer": "B",
+  "explanation": "Union recognition, collective bargaining, joint consultation, grievance and dispute procedures, health and safety and redundancy sit under labour-management relations."
+ },
+ {
+  "id": "EHR201-037",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "Retirement and pensions fall under which tactical action plan area?",
+  "options": {
+   "A": "Labour-management relations",
+   "B": "Training and development",
+   "C": "Maintenance and rewards",
+   "D": "Procurement and utilisation"
+  },
+  "answer": "C",
+  "explanation": "Motivation and welfare, remuneration, and retirement and pensions belong to maintenance and rewards."
+ },
+ {
+  "id": "EHR201-038",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "A hospital needs 140 nurses next year. It has 110 now and expects 12 to leave. Its net HR requirement is:",
+  "options": {
+   "A": "18 nurses",
+   "B": "42 nurses",
+   "C": "30 nurses",
+   "D": "−42 nurses"
+  },
+  "answer": "B",
+  "explanation": "Supply = 110 − 12 = 98. Net requirement = demand − supply = 140 − 98 = 42, a shortage. (30 ignores the expected leavers.)"
+ },
+ {
+  "id": "EHR201-039",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "A unit needs 60 clerks next year, has 75 now and expects 5 to leave. The net requirement shows:",
+  "options": {
+   "A": "a surplus of 10",
+   "B": "a balance",
+   "C": "a surplus of 15",
+   "D": "a shortage of 10"
+  },
+  "answer": "A",
+  "explanation": "Supply = 75 − 5 = 70. Net requirement = 60 − 70 = −10. A negative figure means a surplus of 10."
+ },
+ {
+  "id": "EHR201-040",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "In the four-horizon table, a plan covering 2 to 5 years ahead is the:",
+  "options": {
+   "A": "Medium run",
+   "B": "Current horizon",
+   "C": "Short run",
+   "D": "Long run"
+  },
+  "answer": "A",
+  "explanation": "Current is up to 1 year, short run 1 to 2 years, medium run 2 to 5 years, and long run beyond 5 years."
+ },
+ {
+  "id": "EHR201-041",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "Long-run HR plans must state their assumptions because:",
+  "options": {
+   "A": "they cover only one month, so nothing can change",
+   "B": "the further ahead a plan looks, the less certain the forecast",
+   "C": "they are the most accurate and reliable plans an organisation makes",
+   "D": "the Labour Act requires every plan to state them"
+  },
+  "answer": "B",
+  "explanation": "Uncertainty grows with distance, so long-run plans state assumptions (for example about exchange rates or a new plant)."
+ },
+ {
+  "id": "EHR201-042",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "\"Bench strength\" in the strategic workforce planning model refers to:",
+  "options": {
+   "A": "the number of chairs available in the company's training room",
+   "B": "the size of the HR budget for training and pay",
+   "C": "the strength of the trade union in the workplace",
+   "D": "the number of capable people ready to step into key posts"
+  },
+  "answer": "D",
+  "explanation": "Bench strength is the number (and readiness) of capable people available for key posts."
+ },
+ {
+  "id": "EHR201-043",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "In the strategic HRM process model, the internal HR audit audits ______ first, then ______.",
+  "options": {
+   "A": "pay; pensions",
+   "B": "jobs; employees",
+   "C": "employees; jobs",
+   "D": "unions; employers"
+  },
+  "answer": "B",
+  "explanation": "The internal audit looks at jobs first (what jobs exist and whether they are needed), then employees, and then builds a workforce profile."
+ },
+ {
+  "id": "EHR201-044",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "Which set gives the six functions of an HRIS?",
+  "options": {
+   "A": "Collect, delete, print, file, post, sell",
+   "B": "Hire, train, pay, appraise, promote, retire",
+   "C": "Plan, organise, direct, coordinate, control, report",
+   "D": "Acquire, store, manipulate, analyse, retrieve, distribute"
+  },
+  "answer": "D",
+  "explanation": "An HRIS acquires, stores, manipulates, analyses, retrieves and distributes information about the organisation's human resources."
+ },
+ {
+  "id": "EHR201-045",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "Which statement about an HRIS is correct?",
+  "options": {
+   "A": "It is just a payroll system with no other HR modules",
+   "B": "It holds only data on managers, not on other employees",
+   "C": "Payroll is one module among several, such as attendance, benefits and talent",
+   "D": "It is used only by small firms that cannot afford consultants"
+  },
+  "answer": "C",
+  "explanation": "An HRIS is not just payroll; it also has modules for time and attendance, benefits administration, HR management, talent, training and employee self-service."
+ },
+ {
+  "id": "EHR201-046",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "Nigeria's Integrated Personnel and Payroll Information System (IPPIS) helps mainly to:",
+  "options": {
+   "A": "register trade unions in the federal public service",
+   "B": "set the national minimum wage for all workers",
+   "C": "collect pension contributions from private firms",
+   "D": "remove ghost workers by linking each worker's record to payroll"
+  },
+  "answer": "D",
+  "explanation": "IPPIS holds federal personnel and payroll records in one database; linking records to payroll helps remove ghost workers and gives a true headcount."
+ },
+ {
+  "id": "EHR201-047",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "A chart showing, for each key post, the incumbent, likely departure date and ready replacements is a:",
+  "options": {
+   "A": "HR dashboard",
+   "B": "Replacement chart",
+   "C": "Skills inventory",
+   "D": "Applicant tracking system"
+  },
+  "answer": "B",
+  "explanation": "A replacement chart focuses on key positions and their successors. A skills inventory covers all employees."
+ },
+ {
+  "id": "EHR201-048",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "A screen showing key HR measures such as headcount, turnover and vacancies at a glance is called:",
+  "options": {
+   "A": "an HR dashboard",
+   "B": "a manning table",
+   "C": "an RFP",
+   "D": "a workforce profile"
+  },
+  "answer": "A",
+  "explanation": "An HR dashboard displays key HR measures at a glance, drawing on HRIS, pay and recruitment data."
+ },
+ {
+  "id": "EHR201-049",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "The FIRST step in selecting HR technology is:",
+  "options": {
+   "A": "needs analysis",
+   "B": "parallel running",
+   "C": "training users",
+   "D": "contacting vendors"
+  },
+  "answer": "A",
+  "explanation": "Selection starts with needs analysis, then exploring the marketplace, issuing a request for proposal and evaluating proposals."
+ },
+ {
+  "id": "EHR201-050",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "Running the old and new HR systems side by side during implementation is called:",
+  "options": {
+   "A": "parallel running",
+   "B": "e-recruiting",
+   "C": "changeover",
+   "D": "self-service"
+  },
+  "answer": "A",
+  "explanation": "In parallel running, if the new system makes errors, the old one still works correctly while problems are fixed."
+ },
+ {
+  "id": "EHR201-051",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "An applicant tracking system (ATS) is used in:",
+  "options": {
+   "A": "health and safety inspection, to log accidents",
+   "B": "pension administration, to track contributions",
+   "C": "payroll processing, to compute deductions",
+   "D": "e-recruiting, to store and screen applications"
+  },
+  "answer": "D",
+  "explanation": "E-recruiting uses an ATS to store and screen online applications."
+ },
+ {
+  "id": "EHR201-052",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "Which of the following is a LIMITATION of HRIS?",
+  "options": {
+   "A": "Timely, accurate workforce information",
+   "B": "Easier compliance with regulations",
+   "C": "Fear of IT among some managers",
+   "D": "Lower cost of storing records"
+  },
+  "answer": "C",
+  "explanation": "Limitations include fear of IT, the belief that it is unnecessary, cost and complexity, and the need to size it to the organisation, so fear of IT among managers is a limitation. Timely, accurate information, lower record-storage cost and easier compliance are benefits."
+ },
+ {
+  "id": "EHR201-053",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "\"Garbage in, garbage out\" warns that an HRIS:",
+  "options": {
+   "A": "needs no data checks once records are entered",
+   "B": "removes the need for HR staff once it is installed and running smoothly",
+   "C": "must be printed out daily to keep records safe",
+   "D": "is only as good as its data; old records give wrong forecasts"
+  },
+  "answer": "D",
+  "explanation": "Effective HRP needs complete, up-to-date records; poor data produces poor forecasts."
+ },
+ {
+  "id": "EHR201-054",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "In forecasting HR demand, the first step is to forecast:",
+  "options": {
+   "A": "the budget",
+   "B": "projected turnover",
+   "C": "revenue (sales or output)",
+   "D": "new technology"
+  },
+  "answer": "C",
+  "explanation": "Staffing follows activity, so sales or output is forecast first, then the staff needed for that volume, then turnover and other adjustments."
+ },
+ {
+  "id": "EHR201-055",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "The three forecasts on which employment planning rests are:",
+  "options": {
+   "A": "sales targets, profit margins and tax liabilities",
+   "B": "personnel needs, internal supply and external supply of candidates",
+   "C": "union demands, strike days and lock-outs across the whole industry",
+   "D": "pay levels, pension costs and gratuity payments"
+  },
+  "answer": "B",
+  "explanation": "Employment planning rests on forecasts of personnel needs (demand), internal supply and external supply."
+ },
+ {
+  "id": "EHR201-056",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "In the Delphi technique, experts:",
+  "options": {
+   "A": "each estimate only their own unit's needs, which are then simply added up",
+   "B": "are replaced by a regression equation fitted to past data",
+   "C": "give anonymous, separate estimates in rounds until they reach consensus",
+   "D": "meet face to face and vote openly on a single final estimate"
+  },
+  "answer": "C",
+  "explanation": "Delphi (developed at the RAND Corporation) uses anonymous, separate questionnaire rounds with feedback until the experts reach consensus."
+ },
+ {
+  "id": "EHR201-057",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "The forecasting technique in which experts meet face to face, write estimates silently, present them in turn, discuss, then vote or rank privately is the:",
+  "options": {
+   "A": "Nominal group technique",
+   "B": "Delphi technique",
+   "C": "Trend analysis",
+   "D": "Rule of thumb"
+  },
+  "answer": "A",
+  "explanation": "The nominal group technique (Delbecq and Van de Ven) brings experts together face to face. Delphi experts never meet."
+ },
+ {
+  "id": "EHR201-058",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "Unit demand forecasting is described as:",
+  "options": {
+   "A": "bottom-up",
+   "B": "top-down",
+   "C": "a regression method",
+   "D": "a macro technique"
+  },
+  "answer": "A",
+  "explanation": "Each unit manager estimates the unit's needs and HR adds them up for the whole organisation: a bottom-up method."
+ },
+ {
+  "id": "EHR201-059",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "\"Assume present numbers and mix are right and simply replace those who leave\" describes:",
+  "options": {
+   "A": "planning for the status quo",
+   "B": "scenario planning",
+   "C": "Delphi",
+   "D": "regression analysis"
+  },
+  "answer": "A",
+  "explanation": "Planning for the status quo replaces leavers on the assumption that the present mix is right; it suits small, stable organisations."
+ },
+ {
+  "id": "EHR201-060",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "A factory finds Y = 56 + 6X, where Y is the number of employees and X is production in thousands of pieces. How many employees are needed for 9,000 pieces?",
+  "options": {
+   "A": "116",
+   "B": "54,056",
+   "C": "110",
+   "D": "62"
+  },
+  "answer": "C",
+  "explanation": "X is in thousands, so X = 9. Y = 56 + (6 × 9) = 56 + 54 = 110 employees."
+ },
+ {
+  "id": "EHR201-061",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "Past data show 1 worker per 10 units of output. Output is planned at 3,000 units, and 1 supervisor oversees 20 workers. How many supervisors are needed?",
+  "options": {
+   "A": "150",
+   "B": "30",
+   "C": "300",
+   "D": "15"
+  },
+  "answer": "D",
+  "explanation": "Workers = 3,000 ÷ 10 = 300. Supervisors = 300 ÷ 20 = 15."
+ },
+ {
+  "id": "EHR201-062",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "A distributor needs 1 sales representative for every ₦50,000,000 of annual sales. Next year's sales forecast is ₦1,500,000,000 and it has 22 representatives. How many more does it need?",
+  "options": {
+   "A": "8",
+   "B": "22",
+   "C": "3",
+   "D": "30"
+  },
+  "answer": "A",
+  "explanation": "Representatives needed = ₦1,500,000,000 ÷ ₦50,000,000 = 30. Additional = 30 − 22 = 8."
+ },
+ {
+  "id": "EHR201-063",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "A firm had 300, 315, 330, 345 and 360 staff in five successive years. Extending the trend, how many staff will it have three years after the last figure?",
+  "options": {
+   "A": "420",
+   "B": "390",
+   "C": "375",
+   "D": "405"
+  },
+  "answer": "D",
+  "explanation": "Staff rise by 15 each year. Three years on: 360 + (3 × 15) = 360 + 45 = 405."
+ },
+ {
+  "id": "EHR201-064",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "Which tool shows WHETHER a relationship exists between business activity and staff numbers, rather than giving its equation?",
+  "options": {
+   "A": "Delphi technique",
+   "B": "Manning table",
+   "C": "Scatter plot",
+   "D": "Regression analysis"
+  },
+  "answer": "C",
+  "explanation": "A scatter plot shows whether a pattern exists; regression gives the equation Y = a + bX."
+ },
+ {
+  "id": "EHR201-065",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "Which of these is NOT listed as a factor in choosing a forecasting technique?",
+  "options": {
+   "A": "Technical competence of the planners",
+   "B": "The colour of the company logo",
+   "C": "Political climate in the organisation",
+   "D": "Cost"
+  },
+  "answer": "B",
+  "explanation": "The choice depends on the needs the forecast serves, planners' competence, cost, time and the political climate. The colour of the logo has nothing to do with forecasting, so it is not a factor."
+ },
+ {
+  "id": "EHR201-066",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "A firm forecasts staff needs under best-case, worst-case and most-likely assumptions. This is:",
+  "options": {
+   "A": "Trend analysis",
+   "B": "Unit demand forecasting",
+   "C": "Status quo planning",
+   "D": "Scenario (envelope) planning"
+  },
+  "answer": "D",
+  "explanation": "Scenario planning makes forecasts under different assumptions."
+ },
+ {
+  "id": "EHR201-067",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "A firm had 600 staff at the start of the year and 640 at the end; 93 people left during the year. The labour turnover rate is:",
+  "options": {
+   "A": "14.5%",
+   "B": "15%",
+   "C": "93%",
+   "D": "15.5%"
+  },
+  "answer": "B",
+  "explanation": "Average employed = (600 + 640) ÷ 2 = 620. Turnover = 93 ÷ 620 × 100 = 15%. (15.5% wrongly divides by the starting figure of 600.)"
+ },
+ {
+  "id": "EHR201-068",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "Of the 600 staff employed a year ago, 552 are still employed. The stability index is:",
+  "options": {
+   "A": "96%",
+   "B": "8%",
+   "C": "86.25%",
+   "D": "92%"
+  },
+  "answer": "D",
+  "explanation": "Stability index = staff with at least 1 year's service now ÷ staff employed a year ago × 100 = 552 ÷ 600 × 100 = 92%. (86.25% wrongly divides by today's 640.)"
+ },
+ {
+  "id": "EHR201-069",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "A bank hired 40 graduate trainees together; 30 remain after two years. Their survival rate after two years is:",
+  "options": {
+   "A": "133%",
+   "B": "25%",
+   "C": "30%",
+   "D": "75%"
+  },
+  "answer": "D",
+  "explanation": "Survival rate = cohort still employed ÷ cohort hired × 100 = 30 ÷ 40 × 100 = 75%."
+ },
+ {
+  "id": "EHR201-070",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "The \"half-life\" of a cohort of new recruits is:",
+  "options": {
+   "A": "the time it takes for the cohort to fall to half its original size",
+   "B": "the average age of the cohort when they were hired",
+   "C": "half of the annual turnover rate for the whole firm",
+   "D": "half the number hired in the cohort's first year"
+  },
+  "answer": "A",
+  "explanation": "Half-life is a time measure: how long until half the cohort has left."
+ },
+ {
+  "id": "EHR201-071",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "A high stability index together with a high turnover rate suggests that:",
+  "options": {
+   "A": "experienced, long-serving staff are leaving the organisation in large numbers",
+   "B": "the data must be wrong, since the two cannot both be high",
+   "C": "no one has left the organisation during the year",
+   "D": "most experienced staff stay and losses fall mainly on recent recruits"
+  },
+  "answer": "D",
+  "explanation": "A high stability index shows experienced staff are kept, so the high turnover must come mainly from new recruits."
+ },
+ {
+  "id": "EHR201-072",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "In a Markov matrix, 80% of 30 managers stay as managers and 10% of 50 supervisors are promoted to manager each year. Expected managers next year are:",
+  "options": {
+   "A": "35",
+   "B": "24",
+   "C": "30",
+   "D": "29"
+  },
+  "answer": "D",
+  "explanation": "Managers next year = (30 × 0.80) + (50 × 0.10) = 24 + 5 = 29. (24 ignores the promoted supervisors.)"
+ },
+ {
+  "id": "EHR201-073",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "In a Markov transition matrix, each row:",
+  "options": {
+   "A": "sums to the number of employees",
+   "B": "sums to 1 (100%)",
+   "C": "is always zero",
+   "D": "shows pay rates"
+  },
+  "answer": "B",
+  "explanation": "Each row shows where members of one job group are likely to be after the period (stay, move or exit), so the probabilities add up to 1."
+ },
+ {
+  "id": "EHR201-074",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "When forecast supply is greater than forecast demand, the organisation has a:",
+  "options": {
+   "A": "Shortage",
+   "B": "Equilibrium",
+   "C": "Deficit",
+   "D": "Surplus"
+  },
+  "answer": "D",
+  "explanation": "Supply above demand is a surplus; demand above supply is a shortage (deficit). Equilibrium is rare."
+ },
+ {
+  "id": "EHR201-075",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "Which is a remedy for a SHORTAGE of staff?",
+  "options": {
+   "A": "Early retirement",
+   "B": "Job sharing",
+   "C": "Overtime",
+   "D": "Hiring freeze"
+  },
+  "answer": "C",
+  "explanation": "Overtime, recruitment, internal transfers and promotions, and training are shortage remedies. Hiring freezes, early retirement and job sharing deal with surplus."
+ },
+ {
+  "id": "EHR201-076",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "A move to another job of similar status and pay is a:",
+  "options": {
+   "A": "Demotion",
+   "B": "Transfer",
+   "C": "Advancement",
+   "D": "Promotion"
+  },
+  "answer": "B",
+  "explanation": "A transfer is horizontal. Promotion is vertical upward; demotion is downward; advancement is pay increments within a grade."
+ },
+ {
+  "id": "EHR201-077",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "Advancement in HR administration means:",
+  "options": {
+   "A": "moving to another department at the same level",
+   "B": "progress within a grade through pay increments",
+   "C": "moving up to a higher grade with new duties",
+   "D": "dismissal after a poor appraisal"
+  },
+  "answer": "B",
+  "explanation": "Advancement keeps the worker in the same grade with pay increments (automatic, semi-automatic or conditional)."
+ },
+ {
+  "id": "EHR201-078",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "In the federal civil service, the APER form is being replaced by the:",
+  "options": {
+   "A": "Manning table",
+   "B": "Integrated Personnel and Payroll Information System",
+   "C": "Contributory Pension Scheme",
+   "D": "Performance Management System (PMS)"
+  },
+  "answer": "D",
+  "explanation": "The Performance Management System (PMS), rolled out from 2023, is replacing the Annual Performance Evaluation Report (APER) form."
+ },
+ {
+  "id": "EHR201-079",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "Which of these is an EXTERNAL source of HR supply?",
+  "options": {
+   "A": "Searches of the skills inventory",
+   "B": "Educational institutions",
+   "C": "Transfers",
+   "D": "Promotions"
+  },
+  "answer": "B",
+  "explanation": "External sources include schools and universities, agencies, adverts, professional bodies and unsolicited applicants, so educational institutions are external. Promotions, transfers and skills-inventory searches draw on people already inside the organisation, so they are internal."
+ },
+ {
+  "id": "EHR201-080",
+  "topic": "8. Human Resource Audit",
+  "question": "A human resource audit is:",
+  "options": {
+   "A": "a systematic assessment of HR functions, policies and practices",
+   "B": "a census of the national population and labour force",
+   "C": "a check of the company's financial accounts by external auditors",
+   "D": "a disciplinary inquiry into an employee accused of misconduct"
+  },
+  "answer": "A",
+  "explanation": "The HR audit is a diagnostic review of HR systems, policies and practices, not a hunt for individual wrongdoing."
+ },
+ {
+  "id": "EHR201-081",
+  "topic": "8. Human Resource Audit",
+  "question": "The word \"audit\" comes from the Latin audire, meaning:",
+  "options": {
+   "A": "to write",
+   "B": "to check",
+   "C": "to hear (listen)",
+   "D": "to count"
+  },
+  "answer": "C",
+  "explanation": "Audire means to hear; accounts were once checked by hearing them read aloud."
+ },
+ {
+  "id": "EHR201-082",
+  "topic": "8. Human Resource Audit",
+  "question": "Which statement about an HR audit and a financial audit is correct?",
+  "options": {
+   "A": "An HR audit is required by law; a financial audit is not",
+   "B": "A financial audit is required by law; an HR audit is generally not",
+   "C": "Neither is ever carried out",
+   "D": "Both are always required by law"
+  },
+  "answer": "B",
+  "explanation": "Company accounts must be audited by law; an HR audit is generally done because management chooses to."
+ },
+ {
+  "id": "EHR201-083",
+  "topic": "8. Human Resource Audit",
+  "question": "Comparing the organisation's HR practice with a competitor or the industry average is the:",
+  "options": {
+   "A": "Compliance approach",
+   "B": "Comparative approach",
+   "C": "Statistical approach",
+   "D": "MBO approach"
+  },
+  "answer": "B",
+  "explanation": "Benchmarking against competitors or the industry is the comparative approach."
+ },
+ {
+  "id": "EHR201-084",
+  "topic": "8. Human Resource Audit",
+  "question": "Reviewing past HR actions to check that they obeyed the law and company policy is the:",
+  "options": {
+   "A": "Comparative approach",
+   "B": "MBO approach",
+   "C": "Compliance approach",
+   "D": "Outside authority approach"
+  },
+  "answer": "C",
+  "explanation": "The compliance approach looks back at past actions against law and policy. MBO compares results with goals set in advance."
+ },
+ {
+  "id": "EHR201-085",
+  "topic": "8. Human Resource Audit",
+  "question": "Using standards set by an outside consultant as the benchmark is the:",
+  "options": {
+   "A": "Compliance approach",
+   "B": "Outside authority approach",
+   "C": "Statistical approach",
+   "D": "Comparative approach"
+  },
+  "answer": "B",
+  "explanation": "The outside authority approach uses a consultant's or expert body's standards as the yardstick."
+ },
+ {
+  "id": "EHR201-086",
+  "topic": "8. Human Resource Audit",
+  "question": "Auditors find 27 leavers and an average of 300 employees. They compare the resulting turnover rate with an industry average of 6%. The gap is:",
+  "options": {
+   "A": "No gap; it matches the industry",
+   "B": "3 percentage points above the industry",
+   "C": "3 percentage points below the industry",
+   "D": "9 percentage points above the industry"
+  },
+  "answer": "B",
+  "explanation": "Turnover = 27 ÷ 300 × 100 = 9% (statistical approach). Compared with 6% (comparative approach), the gap is 9% − 6% = 3 percentage points above the industry."
+ },
+ {
+  "id": "EHR201-087",
+  "topic": "8. Human Resource Audit",
+  "question": "An HR plan set a target of training 200 supervisors; 150 were trained. Under the MBO approach, achievement is:",
+  "options": {
+   "A": "25%",
+   "B": "50%",
+   "C": "133%",
+   "D": "75%"
+  },
+  "answer": "D",
+  "explanation": "Achievement = 150 ÷ 200 × 100 = 75% of target; 50 supervisors remain."
+ },
+ {
+  "id": "EHR201-088",
+  "topic": "8. Human Resource Audit",
+  "question": "Within HRP, the internal HR audit follows which order?",
+  "options": {
+   "A": "Employees → jobs → workforce profile → workforce changes",
+   "B": "Workforce changes → workforce profile → employees → jobs",
+   "C": "Jobs → employees → workforce changes → workforce profile",
+   "D": "Workforce profile → workforce changes → jobs → employees"
+  },
+  "answer": "C",
+  "explanation": "Jobs are audited first, then employees, then workforce changes, and finally a workforce profile of strengths and deficiencies is compiled."
+ },
+ {
+  "id": "EHR201-089",
+  "topic": "8. Human Resource Audit",
+  "question": "The American Accounting Association Committee (1973) defined human resource accounting as:",
+  "options": {
+   "A": "an internal audit of cash and other company assets",
+   "B": "identifying, measuring and communicating data about human resources",
+   "C": "calculating the pension liability owed to retired staff",
+   "D": "a method of paying wages according to each worker's value"
+  },
+  "answer": "B",
+  "explanation": "The AAA Committee defined HRA as identifying, measuring and communicating data about human resources. Flamholtz stressed measuring the cost and value of people."
+ },
+ {
+  "id": "EHR201-090",
+  "topic": "8. Human Resource Audit",
+  "question": "Which statement about who conducts an HR audit is correct?",
+  "options": {
+   "A": "Only the HR department may conduct it, without outside help",
+   "B": "Only the government, through the Federal Ministry of Labour, may conduct it",
+   "C": "It may use a cross-section team, self-directed surveys or consultants",
+   "D": "Only shareholders, at the annual general meeting, may conduct it"
+  },
+  "answer": "C",
+  "explanation": "HR audits use cross-section teams of line staff, managers and HR staff, self-directed surveys, or outside consultants."
+ },
+ {
+  "id": "EHR201-091",
+  "topic": "9. Career Planning",
+  "question": "Dessler (2008) defines a career as:",
+  "options": {
+   "A": "a single job a person holds for the whole of his or her working life",
+   "B": "a training programme an employer offers new staff",
+   "C": "the occupational positions a person holds over many years",
+   "D": "an employer's succession plan for key positions"
+  },
+  "answer": "C",
+  "explanation": "Dessler: a career is the occupational positions a person holds over many years. Werther and Davis call it all the jobs held in a working life."
+ },
+ {
+  "id": "EHR201-092",
+  "topic": "9. Career Planning",
+  "question": "The deliberate process by which a person becomes aware of his or her skills, interests and motivations, gathers information, sets goals and makes an action plan is:",
+  "options": {
+   "A": "Career management",
+   "B": "Career planning",
+   "C": "Job analysis",
+   "D": "Succession planning"
+  },
+  "answer": "B",
+  "explanation": "That is Dessler's definition of career planning, mainly the individual's activity. Career management is the organisation helping employees."
+ },
+ {
+  "id": "EHR201-093",
+  "topic": "9. Career Planning",
+  "question": "Career management, as distinct from career planning, is the process by which:",
+  "options": {
+   "A": "the government plans national manpower for the whole economy",
+   "B": "the individual alone sets career goals without employer input",
+   "C": "the organisation helps employees understand, develop and use career skills",
+   "D": "the union negotiates pay and promotion terms for members"
+  },
+  "answer": "C",
+  "explanation": "Career management is the organisation's activity, including career-oriented appraisals and formal development."
+ },
+ {
+  "id": "EHR201-094",
+  "topic": "9. Career Planning",
+  "question": "In Super's career stages, which is the correct order?",
+  "options": {
+   "A": "Growth, exploration, establishment, maintenance, decline",
+   "B": "Exploration, growth, maintenance, establishment, decline",
+   "C": "Establishment, growth, exploration, decline, maintenance",
+   "D": "Growth, establishment, exploration, maintenance, decline"
+  },
+  "answer": "A",
+  "explanation": "Super's five stages run growth, exploration, establishment, maintenance and decline."
+ },
+ {
+  "id": "EHR201-095",
+  "topic": "9. Career Planning",
+  "question": "In Super's model, the stage of getting started and settling into a suitable position through work experience is:",
+  "options": {
+   "A": "Growth",
+   "B": "Maintenance",
+   "C": "Exploration",
+   "D": "Establishment"
+  },
+  "answer": "D",
+  "explanation": "Establishment is settling into a suitable position. Exploration is trying out options; maintenance is holding on to and improving one's position."
+ },
+ {
+  "id": "EHR201-096",
+  "topic": "9. Career Planning",
+  "question": "Schein's career anchor is:",
+  "options": {
+   "A": "the first job a person holds after leaving school",
+   "B": "the employer's pension plan that ties staff to the firm for life",
+   "C": "the top rung of the career ladder a person aims for",
+   "D": "a concern or value a person will not give up in career choices"
+  },
+  "answer": "D",
+  "explanation": "Through early work experience, a person discovers a career anchor: a concern or value that will not be given up."
+ },
+ {
+  "id": "EHR201-097",
+  "topic": "9. Career Planning",
+  "question": "An excellent engineer who wants to stay a specialist rather than become a manager has which career anchor?",
+  "options": {
+   "A": "Entrepreneurial creativity",
+   "B": "General managerial (leadership) competence",
+   "C": "Lifestyle",
+   "D": "Technical/functional competence"
+  },
+  "answer": "D",
+  "explanation": "Wanting to remain a specialist is the technical/functional competence anchor. A dual career ladder helps keep such people."
+ },
+ {
+  "id": "EHR201-098",
+  "topic": "9. Career Planning",
+  "question": "Schein's original list of career anchors had how many anchors before more were added?",
+  "options": {
+   "A": "Ten",
+   "B": "Three",
+   "C": "Five",
+   "D": "Eight"
+  },
+  "answer": "C",
+  "explanation": "The original list had five anchors; service, pure challenge and lifestyle were added later, giving eight."
+ },
+ {
+  "id": "EHR201-099",
+  "topic": "9. Career Planning",
+  "question": "Which is NOT one of the benefits of career planning to the organisation listed by Werther et al.?",
+  "options": {
+   "A": "Lowers turnover",
+   "B": "Guarantees promotion to every employee",
+   "C": "Develops promotable employees",
+   "D": "Reduces managers' hoarding of key subordinates"
+  },
+  "answer": "B",
+  "explanation": "Werther et al. list strategy alignment, promotable employees, international placement, diversity, lower turnover, tapping potential, personal growth and less hoarding. Career planning does not guarantee promotion."
+ },
+ {
+  "id": "EHR201-100",
+  "topic": "9. Career Planning",
+  "question": "\"Hoarding\" in career planning refers to:",
+  "options": {
+   "A": "keeping excess stock of materials in the stores",
+   "B": "a manager refusing to release a strong subordinate for promotion",
+   "C": "saving pension money in a personal account for use in retirement",
+   "D": "storing old personnel files after staff have left"
+  },
+  "answer": "B",
+  "explanation": "Hoarding is when a manager keeps a strong subordinate to protect his or her own unit; open career planning reduces it."
+ },
+ {
+  "id": "EHR201-101",
+  "topic": "9. Career Planning",
+  "question": "The manager's key role in employees' career planning is to give:",
+  "options": {
+   "A": "the employee's monthly pension contributions",
+   "B": "a guaranteed promotion each year",
+   "C": "timely and accurate performance feedback",
+   "D": "union membership and protection"
+  },
+  "answer": "C",
+  "explanation": "The manager provides timely and accurate performance feedback, supports development and discusses goals with the employee."
+ },
+ {
+  "id": "EHR201-102",
+  "topic": "9. Career Planning",
+  "question": "The quality of a good career ladder that describes how easily people can move into it or across from one ladder to another is:",
+  "options": {
+   "A": "Predictability",
+   "B": "Breadth",
+   "C": "Permeability",
+   "D": "Length"
+  },
+  "answer": "C",
+  "explanation": "Permeability is ease of entry and movement across ladders. Breadth is the range of jobs at each level; length is the number of rungs to the top."
+ },
+ {
+  "id": "EHR201-103",
+  "topic": "10. Succession Planning and Management",
+  "question": "The FIRST step in succession planning or management is to:",
+  "options": {
+   "A": "review and evaluate the plan",
+   "B": "recruit candidates externally",
+   "C": "develop successors for each post",
+   "D": "identify business-critical roles"
+  },
+  "answer": "D",
+  "explanation": "The process begins by identifying business-critical roles: positions whose sudden vacancy would seriously harm the organisation."
+ },
+ {
+  "id": "EHR201-104",
+  "topic": "10. Succession Planning and Management",
+  "question": "The \"crown prince\" risk in succession planning arises when:",
+  "options": {
+   "A": "no successor is named for the top post at all",
+   "B": "one person is openly named as the heir, demoralising others",
+   "C": "the chief executive retires early without giving the board any notice",
+   "D": "the HRIS fails and succession records are lost"
+  },
+  "answer": "B",
+  "explanation": "Openly naming one heir may demoralise other candidates and make the named person complacent."
+ },
+ {
+  "id": "EHR201-105",
+  "topic": "10. Succession Planning and Management",
+  "question": "The tool that allows all position holders to be considered for higher vacancies, widening opportunity, is the:",
+  "options": {
+   "A": "Manning table",
+   "B": "Replacement chart",
+   "C": "Exit interview",
+   "D": "Targeted succession plan"
+  },
+  "answer": "A",
+  "explanation": "The manning table gives every position holder a chance at higher vacancies, unlike a fixed replacement chart."
+ },
+ {
+  "id": "EHR201-106",
+  "topic": "10. Succession Planning and Management",
+  "question": "A detailed plan for one specific key post, naming candidates and their development actions, is a:",
+  "options": {
+   "A": "Targeted succession plan",
+   "B": "Talent pool",
+   "C": "Manning table",
+   "D": "Skills inventory"
+  },
+  "answer": "A",
+  "explanation": "A targeted succession plan focuses on a single key post."
+ },
+ {
+  "id": "EHR201-107",
+  "topic": "10. Succession Planning and Management",
+  "question": "An organisation has 12 key posts; 9 have at least one \"ready now\" successor. Its bench strength cover is:",
+  "options": {
+   "A": "75%, with 3 posts exposed",
+   "B": "25%, with 9 posts exposed",
+   "C": "9%, with 12 posts exposed",
+   "D": "133%, with no posts exposed"
+  },
+  "answer": "A",
+  "explanation": "Cover = 9 ÷ 12 × 100 = 75%. Posts exposed = 12 − 9 = 3."
+ },
+ {
+  "id": "EHR201-108",
+  "topic": "10. Succession Planning and Management",
+  "question": "Compared with the individual-positions approach, the talent-pool approach:",
+  "options": {
+   "A": "names one successor for each senior job in the structure",
+   "B": "ignores development and relies on external recruitment",
+   "C": "is more rigid, tying each person to a single post",
+   "D": "develops a group of people for a family of related roles"
+  },
+  "answer": "D",
+  "explanation": "Talent pools develop people broadly for families of roles, making them adaptable; not everyone in the pool will be promoted."
+ },
+ {
+  "id": "EHR201-109",
+  "topic": "10. Succession Planning and Management",
+  "question": "Which describes MODERN rather than traditional succession planning?",
+  "options": {
+   "A": "Open, covering critical roles at all levels, linked to talent management",
+   "B": "Top-down, tightly structured and decided by the chief executive acting alone",
+   "C": "Only senior managers considered, with specialists left out",
+   "D": "Confidential lists of named heirs kept by top management"
+  },
+  "answer": "A",
+  "explanation": "Modern succession planning is more open and inclusive and is linked to talent management; traditional schemes were top-down and confidential."
+ },
+ {
+  "id": "EHR201-110",
+  "topic": "10. Succession Planning and Management",
+  "question": "One reason traditional succession schemes declined is:",
+  "options": {
+   "A": "flatter structures with fewer management rungs",
+   "B": "too much certainty in business conditions",
+   "C": "too few changes in business conditions and technology",
+   "D": "skills surpluses in most occupations"
+  },
+  "answer": "A",
+  "explanation": "Decline came from greater uncertainty, faster change, flatter structures and neglect of specialists. Interest later revived because of skills shortages."
+ },
+ {
+  "id": "EHR201-111",
+  "topic": "10. Succession Planning and Management",
+  "question": "The relationship between succession management and talent management is that:",
+  "options": {
+   "A": "they are unrelated activities run by different departments",
+   "B": "succession management is part of talent management, directing talent to critical roles",
+   "C": "succession management deals only with pay and benefits for successors",
+   "D": "talent management replaces succession management entirely"
+  },
+  "answer": "B",
+  "explanation": "Talent management finds and develops capable people; succession management directs that talent to critical roles."
+ },
+ {
+  "id": "EHR201-112",
+  "topic": "10. Succession Planning and Management",
+  "question": "Which statement about succession planning is correct?",
+  "options": {
+   "A": "It is done once and then filed away for the future",
+   "B": "It covers only the chief executive and the board",
+   "C": "It covers key positions, including critical specialist roles",
+   "D": "It is only for public organisations, never for private firms"
+  },
+  "answer": "C",
+  "explanation": "Succession planning covers key posts, which may include critical specialist roles, and must be reviewed continuously."
+ },
+ {
+  "id": "EHR201-113",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "Restructuring that is incremental and stays within the existing mission and strategy is called:",
+  "options": {
+   "A": "Reinforcement (convergence)",
+   "B": "Downsizing (workforce cuts)",
+   "C": "Reorientation (radical change)",
+   "D": "Outsourcing (contracting out)"
+  },
+  "answer": "A",
+  "explanation": "Reinforcement is incremental change within the existing mission; reorientation is radical change that redefines the mission."
+ },
+ {
+  "id": "EHR201-114",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "The term \"downsizing\" was first used:",
+  "options": {
+   "A": "in the British civil service in 1945",
+   "B": "by the International Labour Organisation in its 1919 constitution",
+   "C": "in the US motor industry after the 1973 oil crisis",
+   "D": "in Nigerian banking after consolidation"
+  },
+  "answer": "C",
+  "explanation": "Downsizing first described making cars smaller after the 1973 oil crisis; it was later applied to reducing the workforce."
+ },
+ {
+  "id": "EHR201-115",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "In Cameron, Freeman and Mishra's model, the downsizing strategy that focuses on culture and takes an extended time to show results is:",
+  "options": {
+   "A": "Organisation redesign",
+   "B": "Systemic strategy",
+   "C": "Attrition",
+   "D": "Workforce reduction"
+  },
+  "answer": "B",
+  "explanation": "The systemic strategy focuses on culture and is long-term. Workforce reduction focuses on workers and is quick; organisation redesign focuses on jobs and units."
+ },
+ {
+  "id": "EHR201-116",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "Removing a management layer and merging regional offices is an example of which downsizing strategy?",
+  "options": {
+   "A": "Organisation redesign",
+   "B": "Voluntary redundancy",
+   "C": "Workforce reduction",
+   "D": "Systemic strategy"
+  },
+  "answer": "A",
+  "explanation": "Abolishing functions, merging units and de-layering are organisation redesign."
+ },
+ {
+  "id": "EHR201-117",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "Under s.20(3) of the Labour Act, redundancy means:",
+  "options": {
+   "A": "an involuntary, permanent loss of employment due to excess manpower",
+   "B": "a dismissal of a worker for serious misconduct at work",
+   "C": "a voluntary resignation in exchange for an agreed severance package",
+   "D": "a temporary suspension of work due to a fall in orders"
+  },
+  "answer": "A",
+  "explanation": "Redundancy is involuntary, permanent and caused by excess manpower, not by the worker's misconduct."
+ },
+ {
+  "id": "EHR201-118",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "Under s.20(1) of the Labour Act, in a redundancy the employer must apply:",
+  "options": {
+   "A": "first in, first out, so the longest-serving workers always leave first",
+   "B": "selection by age only, with the oldest workers leaving first",
+   "C": "last in, first out within the category, subject to relative merit",
+   "D": "selection by lottery among all workers in the category affected"
+  },
+  "answer": "C",
+  "explanation": "The employer must apply LIFO within the category affected, subject to relative merit, inform the union of the reasons and extent, and try to negotiate redundancy pay."
+ },
+ {
+  "id": "EHR201-119",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "Which is a drawback of voluntary redundancy?",
+  "options": {
+   "A": "Cuts fall exactly where the business needs them",
+   "B": "It is always cheap",
+   "C": "Survivors feel more secure",
+   "D": "The best, most employable people may leave"
+  },
+  "answer": "D",
+  "explanation": "Drawbacks include random cuts, costly departures of staff near retirement, uneasy survivors, and loss of the best people and experience."
+ },
+ {
+  "id": "EHR201-120",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "Which of the following is one of Cole's remedies for (alternatives to) redundancy?",
+  "options": {
+   "A": "Raise pay for all",
+   "B": "Increase overtime",
+   "C": "Hire more temporary staff",
+   "D": "Restrict recruitment"
+  },
+  "answer": "D",
+  "explanation": "Cole's remedies: restrict overtime, restrict recruitment, release temporary staff, redeploy, retrain, early retirement and voluntary redundancy."
+ },
+ {
+  "id": "EHR201-121",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "A private-sector clerk has 4 years of continuous service. Under s.11 of the Labour Act, his minimum notice is:",
+  "options": {
+   "A": "1 day",
+   "B": "2 weeks",
+   "C": "1 month",
+   "D": "1 week"
+  },
+  "answer": "B",
+  "explanation": "Service of 2 years but less than 5 years attracts at least 2 weeks' notice."
+ },
+ {
+  "id": "EHR201-122",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "For the same clerk, whose weekly money wage (excluding overtime and allowances) is ₦50,000, payment in lieu of notice is:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦25,000",
+   "C": "₦200,000",
+   "D": "₦50,000"
+  },
+  "answer": "A",
+  "explanation": "He is entitled to 2 weeks' notice, so payment in lieu = 2 × ₦50,000 = ₦100,000, based on the money wage only."
+ },
+ {
+  "id": "EHR201-123",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "A federal officer was born on 10 March 1970 and joined the service on 1 July 1993. Under the 60-years-or-35-years rule, he must retire on:",
+  "options": {
+   "A": "10 March 2035",
+   "B": "1 July 2028",
+   "C": "10 March 2030",
+   "D": "1 July 2033"
+  },
+  "answer": "B",
+  "explanation": "Age 60 falls on 10 March 2030; 35 years of service falls on 1 July 2028. Retirement is at whichever is earlier, so he retires on 1 July 2028. (10 March 2030 wrongly takes the later date.)"
+ },
+ {
+  "id": "EHR201-124",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "Monthly basic salary is ₦200,000, housing ₦80,000 and transport ₦40,000. The minimum total monthly contribution under the Pension Reform Act 2014 is:",
+  "options": {
+   "A": "₦57,600",
+   "B": "₦32,000",
+   "C": "₦36,000",
+   "D": "₦25,600"
+  },
+  "answer": "A",
+  "explanation": "Emoluments = 200,000 + 80,000 + 40,000 = ₦320,000. Employee 8% = ₦25,600; employer 10% = ₦32,000; total = ₦57,600 (18% × ₦320,000). (₦36,000 is 18% of basic salary alone.)"
+ },
+ {
+  "id": "EHR201-125",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "Which type of separation occurs when the EMPLOYER ends the contract by notice (or pay in lieu) under its terms, without any misconduct by the employee?",
+  "options": {
+   "A": "Termination",
+   "B": "Resignation",
+   "C": "Dismissal",
+   "D": "Redundancy"
+  },
+  "answer": "A",
+  "explanation": "Termination ends the contract by notice under its terms. Dismissal is a disciplinary penalty; redundancy is caused by excess manpower; resignation is the employee's choice."
+ },
+ {
+  "id": "EHR201-126",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "Unplanned outsourcing is a risk in HRP mainly because it can:",
+  "options": {
+   "A": "remove all legal risk",
+   "B": "increase loyalty",
+   "C": "leave existing staff idle (a surplus)",
+   "D": "create a shortage of contractors"
+  },
+  "answer": "C",
+  "explanation": "Outsourcing must be planned with enough lead time; otherwise in-house staff doing the work may be left idle."
+ },
+ {
+  "id": "EHR201-127",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "An exit interview is held with:",
+  "options": {
+   "A": "a job applicant",
+   "B": "a new recruit",
+   "C": "an employee who is leaving, to learn why",
+   "D": "a union leader during bargaining"
+  },
+  "answer": "C",
+  "explanation": "Exit interviews ask leavers why they are going; they may speak more frankly, though some are guarded."
+ }
+]

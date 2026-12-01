@@ -1,0 +1,2134 @@
+[
+ {
+  "id": "ACS-CM203-001",
+  "topic": "1. Probability and Random Variables",
+  "question": "Which of the following is one of Kolmogorov's axioms of probability?",
+  "options": {
+   "A": "P(S) = 1, where S is the sample space",
+   "B": "P(A ∩ B) = P(A)P(B) for any two events",
+   "C": "P(A | B) = P(A) for any two events",
+   "D": "P(A ∪ B) = P(A) + P(B) for any two events"
+  },
+  "answer": "A",
+  "explanation": "The axioms are P(A) ≥ 0, P(S) = 1, and additivity for mutually exclusive events. Simple addition holds only for mutually exclusive events, and the product rule holds only for independent events."
+ },
+ {
+  "id": "ACS-CM203-002",
+  "topic": "1. Probability and Random Variables",
+  "question": "If P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2, then P(A ∪ B) is:",
+  "options": {
+   "A": "0.5",
+   "B": "0.2",
+   "C": "0.7",
+   "D": "0.9"
+  },
+  "answer": "C",
+  "explanation": "By the addition rule, P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 0.5 + 0.4 − 0.2 = 0.7. Adding without subtracting the overlap gives 0.9, which counts the outcomes in both events twice."
+ },
+ {
+  "id": "ACS-CM203-003",
+  "topic": "1. Probability and Random Variables",
+  "question": "With P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2, the events A and B are:",
+  "options": {
+   "A": "Dependent, since P(A | B) differs from P(A)",
+   "B": "Independent, since P(A ∩ B) = P(A)P(B)",
+   "C": "Exhaustive, since P(A) + P(B) is near 1",
+   "D": "Mutually exclusive, since P(A ∩ B) is small"
+  },
+  "answer": "B",
+  "explanation": "P(A)P(B) = 0.5 × 0.4 = 0.2 = P(A ∩ B), so A and B are independent. Equivalently P(A | B) = 0.2/0.4 = 0.5 = P(A). They are not mutually exclusive, because P(A ∩ B) is not 0."
+ },
+ {
+  "id": "ACS-CM203-004",
+  "topic": "1. Probability and Random Variables",
+  "question": "Two events A and B each have positive probability and are mutually exclusive. Then A and B are:",
+  "options": {
+   "A": "Dependent, because if one occurs the other cannot",
+   "B": "Independent only if P(A) = P(B)",
+   "C": "Independent, because they share no outcomes",
+   "D": "Both independent and exhaustive in every case"
+  },
+  "answer": "A",
+  "explanation": "For mutually exclusive events P(A ∩ B) = 0, but P(A)P(B) > 0, so the product rule fails and they are dependent: knowing A occurred tells you B did not."
+ },
+ {
+  "id": "ACS-CM203-005",
+  "topic": "1. Probability and Random Variables",
+  "question": "Motor policyholders are 20% high risk, 50% medium and 30% low risk, with claim probabilities 0.3, 0.1 and 0.05. The probability that a randomly chosen policyholder claims is:",
+  "options": {
+   "A": "0.450",
+   "B": "0.150",
+   "C": "0.060",
+   "D": "0.125"
+  },
+  "answer": "D",
+  "explanation": "By the law of total probability, P(claim) = 0.2 × 0.3 + 0.5 × 0.1 + 0.3 × 0.05 = 0.06 + 0.05 + 0.015 = 0.125. The value 0.06 is only the high-risk part, and 0.45 just adds the three claim probabilities."
+ },
+ {
+  "id": "ACS-CM203-006",
+  "topic": "1. Probability and Random Variables",
+  "question": "In the same portfolio (P(claim) = 0.125), a policyholder has claimed. The probability that he is high risk is:",
+  "options": {
+   "A": "0.20",
+   "B": "0.06",
+   "C": "0.48",
+   "D": "0.30"
+  },
+  "answer": "C",
+  "explanation": "By Bayes' theorem, P(high | claim) = P(high)P(claim | high) ÷ P(claim) = 0.06 ÷ 0.125 = 0.48. The prior was 0.20, and 0.30 is P(claim | high), the reverse conditional."
+ },
+ {
+  "id": "ACS-CM203-007",
+  "topic": "1. Probability and Random Variables",
+  "question": "In Bayes' theorem, P(Bⱼ | A) is called the:",
+  "options": {
+   "A": "Prior probability of Bⱼ",
+   "B": "Posterior probability of Bⱼ",
+   "C": "Joint probability of A and Bⱼ",
+   "D": "Marginal probability of A"
+  },
+  "answer": "B",
+  "explanation": "P(Bⱼ | A) is the posterior probability: the probability of Bⱼ updated after observing A. P(Bⱼ) before seeing A is the prior."
+ },
+ {
+  "id": "ACS-CM203-008",
+  "topic": "1. Probability and Random Variables",
+  "question": "A random variable is best described as:",
+  "options": {
+   "A": "A variable whose value the researcher chooses",
+   "B": "The set of all possible outcomes of an experiment",
+   "C": "The probability attached to a particular event",
+   "D": "A function assigning a real number to each outcome"
+  },
+  "answer": "D",
+  "explanation": "A random variable is a function from the sample space to the real numbers; chance decides its value. The set of all outcomes is the sample space."
+ },
+ {
+  "id": "ACS-CM203-009",
+  "topic": "1. Probability and Random Variables",
+  "question": "Three fair coins are tossed and X is the number of heads. P(X = 2) is:",
+  "options": {
+   "A": "1/2",
+   "B": "2/3",
+   "C": "1/8",
+   "D": "3/8"
+  },
+  "answer": "D",
+  "explanation": "Of the 8 equally likely outcomes, three (HHT, HTH, THH) give 2 heads, so P(X = 2) = 3/8."
+ },
+ {
+  "id": "ACS-CM203-010",
+  "topic": "1. Probability and Random Variables",
+  "question": "Which of these is most naturally modelled as a continuous random variable?",
+  "options": {
+   "A": "The number of claims reported in a week",
+   "B": "The number of defective items in a batch of 20",
+   "C": "The number of deaths in a portfolio in a year",
+   "D": "The amount of a single motor claim in naira"
+  },
+  "answer": "D",
+  "explanation": "A claim amount is a measurement that can take any value in an interval, so it is modelled as continuous. Weekly claim numbers, deaths in a year and defective items are counts, so they are discrete."
+ },
+ {
+  "id": "ACS-CM203-011",
+  "topic": "1. Probability and Random Variables",
+  "question": "For a continuous random variable X, P(X = 5) equals:",
+  "options": {
+   "A": "F(5), the CDF at 5",
+   "B": "f(5), the height of the pdf at 5",
+   "C": "0",
+   "D": "1 − F(5)"
+  },
+  "answer": "C",
+  "explanation": "For a continuous random variable the probability of any single exact value is 0, because probability is area under the pdf and a single point has no width. f(5) is a density, not a probability."
+ },
+ {
+  "id": "ACS-CM203-012",
+  "topic": "1. Probability and Random Variables",
+  "question": "Two independent policyholders each claim this year with probability 0.1. The probability that at least one claims is:",
+  "options": {
+   "A": "0.81",
+   "B": "0.20",
+   "C": "0.01",
+   "D": "0.19"
+  },
+  "answer": "D",
+  "explanation": "P(at least one) = 1 − P(neither) = 1 − 0.9 × 0.9 = 1 − 0.81 = 0.19. Adding 0.1 + 0.1 = 0.2 double-counts the case where both claim; 0.01 is P(both)."
+ },
+ {
+  "id": "ACS-CM203-013",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "If p(x) = c(x² + 1) for x = 0, 1, 2, 3 is a valid pmf, the value of c is:",
+  "options": {
+   "A": "1/10",
+   "B": "1/14",
+   "C": "1/18",
+   "D": "1/6"
+  },
+  "answer": "C",
+  "explanation": "The probabilities must add to 1: c(1 + 2 + 5 + 10) = 18c = 1, so c = 1/18."
+ },
+ {
+  "id": "ACS-CM203-014",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "Which is NOT a property of every cumulative distribution function F(x)?",
+  "options": {
+   "A": "0 ≤ F(x) ≤ 1 for all x",
+   "B": "F(x) is always a strictly increasing function",
+   "C": "F(x) is continuous from the right",
+   "D": "F(x) tends to 1 as x tends to +∞"
+  },
+  "answer": "B",
+  "explanation": "A CDF is non-decreasing, not necessarily strictly increasing: it is flat where X has no probability (for example between the values of a discrete variable). Every CDF does lie between 0 and 1, tend to 1 as x tends to +∞ and is continuous from the right."
+ },
+ {
+  "id": "ACS-CM203-015",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "A discrete X has F(1) = 0.35 and F(2) = 0.75, and takes no values strictly between 1 and 2. P(X = 2) is:",
+  "options": {
+   "A": "0.35",
+   "B": "0.75",
+   "C": "1.10",
+   "D": "0.40"
+  },
+  "answer": "D",
+  "explanation": "For a discrete variable P(X = 2) is the jump in F at 2: F(2) − F(1) = 0.75 − 0.35 = 0.40."
+ },
+ {
+  "id": "ACS-CM203-016",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "f(x) = kx² for 0 < x < 3 (0 elsewhere) is a pdf. The value of k is:",
+  "options": {
+   "A": "3",
+   "B": "1/27",
+   "C": "1/3",
+   "D": "1/9"
+  },
+  "answer": "D",
+  "explanation": "The total area must be 1: ∫₀³ kx² dx = k × 27/3 = 9k = 1, so k = 1/9."
+ },
+ {
+  "id": "ACS-CM203-017",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "For the pdf f(x) = x²/9 on 0 < x < 3, P(1 < X < 2) is:",
+  "options": {
+   "A": "0.1111",
+   "B": "0.3333",
+   "C": "0.2963",
+   "D": "0.2593"
+  },
+  "answer": "D",
+  "explanation": "P(1 < X < 2) = ∫₁² x²/9 dx = (8 − 1)/27 = 7/27 = 0.2593. The value 0.2963 (8/27) is P(X < 2)."
+ },
+ {
+  "id": "ACS-CM203-018",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "Which statement about a probability density function f(x) is correct?",
+  "options": {
+   "A": "f(x) can be greater than 1 at some points",
+   "B": "f(x) can be negative if the total area is 1",
+   "C": "f(x) must equal 1 at the median",
+   "D": "f(x) is the probability that X equals x"
+  },
+  "answer": "A",
+  "explanation": "A pdf only needs f(x) ≥ 0 and total area 1, so it can exceed 1 (for example f(x) = 2 on 0 < x < 1/2). It is a density, not a probability, and it is never negative."
+ },
+ {
+  "id": "ACS-CM203-019",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "If the CDF of T is F(t) = 1 − e^(−2t) for t > 0, its pdf is:",
+  "options": {
+   "A": "−2e^(−2t)",
+   "B": "1 − 2e^(−2t)",
+   "C": "2e^(−2t)",
+   "D": "e^(−2t)"
+  },
+  "answer": "C",
+  "explanation": "The pdf is the derivative of the CDF: f(t) = F′(t) = 2e^(−2t) for t > 0."
+ },
+ {
+  "id": "ACS-CM203-020",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "With F(t) = 1 − e^(−2t), t > 0, the probability P(T > 1) is:",
+  "options": {
+   "A": "0.6321",
+   "B": "0.8647",
+   "C": "0.1353",
+   "D": "0.3679"
+  },
+  "answer": "C",
+  "explanation": "P(T > 1) = 1 − F(1) = e^(−2) = 0.1353. The value 0.8647 is F(1) = P(T ≤ 1)."
+ },
+ {
+  "id": "ACS-CM203-021",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "For f(x) = x²/9 on 0 < x < 3, with F(x) = x³/27, the median is:",
+  "options": {
+   "A": "2.2500",
+   "B": "2.3811",
+   "C": "2.0801",
+   "D": "1.5000"
+  },
+  "answer": "B",
+  "explanation": "Solve F(m) = 0.5: m³/27 = 0.5, so m³ = 13.5 and m = 2.3811. The value 2.25 is the mean, and 1.5 is just the midpoint of the interval."
+ },
+ {
+  "id": "ACS-CM203-022",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "T has CDF F(t) = 1 − e^(−2t), t > 0. Its median is:",
+  "options": {
+   "A": "0.2500",
+   "B": "0.3466",
+   "C": "0.5000",
+   "D": "0.6931"
+  },
+  "answer": "B",
+  "explanation": "Set 1 − e^(−2m) = 0.5, so e^(−2m) = 0.5 and m = (ln 2)/2 = 0.3466. The value 0.6931 is ln 2 without dividing by 2; 0.5 is the mean."
+ },
+ {
+  "id": "ACS-CM203-023",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "For the pmf p(x) = (x² + 1)/18, x = 0, 1, 2, 3, the value F(1.7) is:",
+  "options": {
+   "A": "1/18",
+   "B": "8/18",
+   "C": "2/18",
+   "D": "3/18"
+  },
+  "answer": "D",
+  "explanation": "F(1.7) = P(X ≤ 1.7) = P(X = 0) + P(X = 1) = 1/18 + 2/18 = 3/18. X takes no values between 1 and 2, so F is flat there."
+ },
+ {
+  "id": "ACS-CM203-024",
+  "topic": "3. Moments of Random Variables",
+  "question": "For f(x) = x²/9 on 0 < x < 3, E(X) is:",
+  "options": {
+   "A": "2.25",
+   "B": "1.50",
+   "C": "2.38",
+   "D": "5.40"
+  },
+  "answer": "A",
+  "explanation": "E(X) = ∫₀³ x × x²/9 dx = 81/36 = 2.25. The value 5.4 is E(X²) and 2.38 is the median."
+ },
+ {
+  "id": "ACS-CM203-025",
+  "topic": "3. Moments of Random Variables",
+  "question": "For f(x) = x²/9 on 0 < x < 3, with E(X) = 2.25 and E(X²) = 5.4, Var(X) is:",
+  "options": {
+   "A": "3.1500",
+   "B": "0.3375",
+   "C": "0.5809",
+   "D": "5.4000"
+  },
+  "answer": "B",
+  "explanation": "Var(X) = E(X²) − [E(X)]² = 5.4 − 2.25² = 5.4 − 5.0625 = 0.3375. The value 3.15 wrongly subtracts E(X) instead of its square, and 0.5809 is the standard deviation."
+ },
+ {
+  "id": "ACS-CM203-026",
+  "topic": "3. Moments of Random Variables",
+  "question": "X has pmf (x² + 1)/18 for x = 0, 1, 2, 3, so E(X) = 7/3 and Var(X) = 7/9. Var(3X − 2) is:",
+  "options": {
+   "A": "5",
+   "B": "7",
+   "C": "19/9",
+   "D": "7/3"
+  },
+  "answer": "B",
+  "explanation": "Var(aX + b) = a²Var(X), so Var(3X − 2) = 9 × 7/9 = 7. The −2 does not affect the spread. The value 5 is E(3X − 2) = 3 × 7/3 − 2."
+ },
+ {
+  "id": "ACS-CM203-027",
+  "topic": "3. Moments of Random Variables",
+  "question": "In terms of raw moments μ′ᵣ = E(Xʳ) and μ = E(X), the third central moment μ₃ equals:",
+  "options": {
+   "A": "μ′₃ − 3μμ′₂ + 2μ³",
+   "B": "μ′₃ − 3μμ′₂ + 3μ³",
+   "C": "μ′₃ − 3μ′₂ + 2μ",
+   "D": "μ′₃ − μ³"
+  },
+  "answer": "A",
+  "explanation": "Expanding E[(X − μ)³] = E(X³) − 3μE(X²) + 3μ²E(X) − μ³ = μ′₃ − 3μμ′₂ + 2μ³."
+ },
+ {
+  "id": "ACS-CM203-028",
+  "topic": "3. Moments of Random Variables",
+  "question": "The coefficient of kurtosis μ₄/σ⁴ of the normal distribution equals:",
+  "options": {
+   "A": "0",
+   "B": "4",
+   "C": "1",
+   "D": "3"
+  },
+  "answer": "D",
+  "explanation": "The normal distribution has kurtosis μ₄/σ⁴ = 3, which is why excess kurtosis is defined as β₂ − 3. Its skewness is 0."
+ },
+ {
+  "id": "ACS-CM203-029",
+  "topic": "3. Moments of Random Variables",
+  "question": "By Chebyshev's inequality, the proportion of any distribution lying within 2 standard deviations of its mean is:",
+  "options": {
+   "A": "At least 0.75",
+   "B": "At least 0.95",
+   "C": "At most 0.25",
+   "D": "Exactly 0.95"
+  },
+  "answer": "A",
+  "explanation": "P(|X − μ| < kσ) ≥ 1 − 1/k² = 1 − 1/4 = 0.75 for k = 2. It is a lower bound for every distribution; 0.95 is the approximate normal figure."
+ },
+ {
+  "id": "ACS-CM203-030",
+  "topic": "3. Moments of Random Variables",
+  "question": "For the Poisson(λ) distribution, the mean and variance are:",
+  "options": {
+   "A": "λ and λ²",
+   "B": "λ and √λ",
+   "C": "Both equal to λ",
+   "D": "1/λ and 1/λ²"
+  },
+  "answer": "C",
+  "explanation": "The Poisson distribution has mean = variance = λ. Mean 1/λ and variance 1/λ² belong to the exponential with rate λ."
+ },
+ {
+  "id": "ACS-CM203-031",
+  "topic": "3. Moments of Random Variables",
+  "question": "An exponential random variable with rate λ = 0.5 per year has mean and variance:",
+  "options": {
+   "A": "0.5 and 4",
+   "B": "0.5 and 0.25",
+   "C": "2 and 2",
+   "D": "2 and 4"
+  },
+  "answer": "D",
+  "explanation": "For the exponential, mean = 1/λ = 2 and variance = 1/λ² = 4."
+ },
+ {
+  "id": "ACS-CM203-032",
+  "topic": "3. Moments of Random Variables",
+  "question": "X is geometric with p = 0.25, counting the trials up to and including the first success. Its mean and variance are:",
+  "options": {
+   "A": "0.25 and 3",
+   "B": "4 and 16",
+   "C": "3 and 12",
+   "D": "4 and 12"
+  },
+  "answer": "D",
+  "explanation": "For the geometric (trials) form, mean = 1/p = 4 and variance = q/p² = 0.75/0.0625 = 12. The mean 3 belongs to the failures form, q/p."
+ },
+ {
+  "id": "ACS-CM203-033",
+  "topic": "3. Moments of Random Variables",
+  "question": "A gamma distribution with shape α = 3 and scale β = 2 has variance:",
+  "options": {
+   "A": "18",
+   "B": "12",
+   "C": "6",
+   "D": "1.5"
+  },
+  "answer": "B",
+  "explanation": "For the gamma(α, β) with scale β, the variance is αβ² = 3 × 4 = 12. The mean is αβ = 6."
+ },
+ {
+  "id": "ACS-CM203-034",
+  "topic": "3. Moments of Random Variables",
+  "question": "The value of Γ(5) is:",
+  "options": {
+   "A": "5",
+   "B": "4",
+   "C": "24",
+   "D": "120"
+  },
+  "answer": "C",
+  "explanation": "For a positive integer n, Γ(n) = (n − 1)!, so Γ(5) = 4! = 24. The value 120 is 5!."
+ },
+ {
+  "id": "ACS-CM203-035",
+  "topic": "3. Moments of Random Variables",
+  "question": "The uniform distribution on (2, 8) has mean and variance:",
+  "options": {
+   "A": "5 and 6",
+   "B": "5 and 12",
+   "C": "5 and 3",
+   "D": "4 and 3"
+  },
+  "answer": "C",
+  "explanation": "For uniform(a, b), mean = (a + b)/2 = 5 and variance = (b − a)²/12 = 36/12 = 3."
+ },
+ {
+  "id": "ACS-CM203-036",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "The joint pmf of X and Y is p(0,0) = 0.10, p(1,0) = 0.20, p(2,0) = 0.10, p(0,1) = 0.20, p(1,1) = 0.30, p(2,1) = 0.10, written p(x, y). The marginal probability P(X = 1) is:",
+  "options": {
+   "A": "0.50",
+   "B": "0.60",
+   "C": "0.30",
+   "D": "0.20"
+  },
+  "answer": "A",
+  "explanation": "Sum the joint pmf over y: P(X = 1) = p(1,0) + p(1,1) = 0.20 + 0.30 = 0.50. The value 0.30 is the single cell p(1,1)."
+ },
+ {
+  "id": "ACS-CM203-037",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "The joint pmf of X and Y is p(0,0) = 0.10, p(1,0) = 0.20, p(2,0) = 0.10, p(0,1) = 0.20, p(1,1) = 0.30, p(2,1) = 0.10, written p(x, y). The marginal probability P(Y = 1) is:",
+  "options": {
+   "A": "0.30",
+   "B": "0.40",
+   "C": "0.60",
+   "D": "0.50"
+  },
+  "answer": "C",
+  "explanation": "Sum over x: P(Y = 1) = 0.20 + 0.30 + 0.10 = 0.60. Then P(Y = 0) = 0.40."
+ },
+ {
+  "id": "ACS-CM203-038",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "The joint pmf of X and Y is p(0,0) = 0.10, p(1,0) = 0.20, p(2,0) = 0.10, p(0,1) = 0.20, p(1,1) = 0.30, p(2,1) = 0.10, written p(x, y). P(X + Y ≤ 1) is:",
+  "options": {
+   "A": "0.80",
+   "B": "0.50",
+   "C": "0.30",
+   "D": "0.60"
+  },
+  "answer": "B",
+  "explanation": "The pairs with x + y ≤ 1 are (0,0), (1,0) and (0,1): 0.10 + 0.20 + 0.20 = 0.50."
+ },
+ {
+  "id": "ACS-CM203-039",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "The joint pmf of X and Y is p(0,0) = 0.10, p(1,0) = 0.20, p(2,0) = 0.10, p(0,1) = 0.20, p(1,1) = 0.30, p(2,1) = 0.10, written p(x, y). P(X > Y) is:",
+  "options": {
+   "A": "0.50",
+   "B": "0.40",
+   "C": "0.20",
+   "D": "0.30"
+  },
+  "answer": "B",
+  "explanation": "The pairs with x > y are (1,0), (2,0) and (2,1): 0.20 + 0.10 + 0.10 = 0.40."
+ },
+ {
+  "id": "ACS-CM203-040",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "The marginal pdf of X is obtained from a joint pdf f(x, y) by:",
+  "options": {
+   "A": "Integrating f(x, y) over all values of x",
+   "B": "Dividing f(x, y) by the marginal pdf of Y",
+   "C": "Differentiating f(x, y) with respect to y",
+   "D": "Integrating f(x, y) over all values of y"
+  },
+  "answer": "D",
+  "explanation": "f_X(x) = ∫ f(x, y) dy: integrate out the other variable. Dividing by f_Y(y) gives a conditional pdf, not a marginal."
+ },
+ {
+  "id": "ACS-CM203-041",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "X and Y have joint pdf f(x, y) = x + y on 0 < x < 1, 0 < y < 1. The marginal pdf of X is:",
+  "options": {
+   "A": "x + 1/2",
+   "B": "2x",
+   "C": "x + y",
+   "D": "x + 1"
+  },
+  "answer": "A",
+  "explanation": "f_X(x) = ∫₀¹ (x + y) dy = x + 1/2 for 0 < x < 1. It integrates to 1/2 + 1/2 = 1, as a pdf must."
+ },
+ {
+  "id": "ACS-CM203-042",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "With f(x, y) = x + y on the unit square, P(X < 1/2, Y < 1/2) is:",
+  "options": {
+   "A": "1/8",
+   "B": "1/4",
+   "C": "3/8",
+   "D": "1/16"
+  },
+  "answer": "A",
+  "explanation": "∫₀^½ ∫₀^½ (x + y) dy dx = ∫₀^½ (x/2 + 1/8) dx = 1/16 + 1/16 = 1/8."
+ },
+ {
+  "id": "ACS-CM203-043",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "f(x, y) = kxy on 0 < x < 1, 0 < y < 1 is a joint pdf. The constant k is:",
+  "options": {
+   "A": "2",
+   "B": "1/4",
+   "C": "4",
+   "D": "1"
+  },
+  "answer": "C",
+  "explanation": "∫₀¹ ∫₀¹ kxy dy dx = k × 1/2 × 1/2 = k/4 = 1, so k = 4."
+ },
+ {
+  "id": "ACS-CM203-044",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "X and Y have joint pdf f(x, y) = 2 on 0 < y < x < 1. The marginal pdf of Y is:",
+  "options": {
+   "A": "2(1 − y) for 0 < y < 1",
+   "B": "1 − y for 0 < y < 1",
+   "C": "2y for 0 < y < 1",
+   "D": "2 for 0 < y < 1"
+  },
+  "answer": "A",
+  "explanation": "For fixed y, x runs from y to 1, so f_Y(y) = ∫ᵧ¹ 2 dx = 2(1 − y). The marginal of X is 2x. The form 1 − y integrates to only 1/2."
+ },
+ {
+  "id": "ACS-CM203-045",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "Claims are motor, fire or marine with probabilities 0.5, 0.3 and 0.2. For 6 independent claims, the probability of 3 motor, 2 fire and 1 marine is:",
+  "options": {
+   "A": "0.270",
+   "B": "0.135",
+   "C": "0.0023",
+   "D": "0.060"
+  },
+  "answer": "B",
+  "explanation": "Multinomial: 6!/(3! 2! 1!) × 0.5³ × 0.3² × 0.2 = 60 × 0.125 × 0.09 × 0.2 = 0.135. Forgetting the 60 arrangements gives 0.00225."
+ },
+ {
+  "id": "ACS-CM203-046",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "In a multinomial distribution with n trials and category probabilities p₁, …, pₖ, the marginal distribution of X₁ is:",
+  "options": {
+   "A": "Binomial with parameters n and p₁",
+   "B": "Multinomial with k − 1 categories",
+   "C": "Poisson with mean np₁",
+   "D": "Uniform on 0, 1, …, n"
+  },
+  "answer": "A",
+  "explanation": "Counting category 1 against all the others is a success/failure split of n independent trials, so X₁ is binomial(n, p₁)."
+ },
+ {
+  "id": "ACS-CM203-047",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "The joint pmf of X and Y is p(0,0) = 0.10, p(1,0) = 0.20, p(2,0) = 0.10, p(0,1) = 0.20, p(1,1) = 0.30, p(2,1) = 0.10, written p(x, y). Are X and Y independent?",
+  "options": {
+   "A": "No: P(X = 1) is larger than P(Y = 0)",
+   "B": "Yes: all the joint probabilities add to 1",
+   "C": "Yes: every marginal probability is positive",
+   "D": "No: p(0,0) = 0.10 but P(X = 0)P(Y = 0) = 0.12"
+  },
+  "answer": "D",
+  "explanation": "No, they are dependent: p(0,0) = 0.10 but P(X = 0)P(Y = 0) = 0.30 × 0.40 = 0.12. Independence needs the product rule for every pair; summing to 1 only shows a valid pmf."
+ },
+ {
+  "id": "ACS-CM203-048",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "The joint pmf of X and Y is p(0,0) = 0.10, p(1,0) = 0.20, p(2,0) = 0.10, p(0,1) = 0.20, p(1,1) = 0.30, p(2,1) = 0.10, written p(x, y). Given E(X) = 0.9, E(Y) = 0.6 and E(XY) = 0.5, Cov(X, Y) is:",
+  "options": {
+   "A": "−0.04",
+   "B": "−0.54",
+   "C": "0.04",
+   "D": "0.50"
+  },
+  "answer": "A",
+  "explanation": "Cov(X, Y) = E(XY) − E(X)E(Y) = 0.5 − 0.54 = −0.04. The value 0.5 is E(XY) alone."
+ },
+ {
+  "id": "ACS-CM203-049",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "Cov(X, Y) = −0.04, Var(X) = 0.49 and Var(Y) = 0.24. The correlation coefficient is:",
+  "options": {
+   "A": "−0.1667",
+   "B": "−0.3401",
+   "C": "−0.0816",
+   "D": "−0.1166"
+  },
+  "answer": "D",
+  "explanation": "ρ = −0.1166: ρ = Cov ÷ (σ_X σ_Y) = −0.04 ÷ √(0.49 × 0.24) = −0.04 ÷ 0.34293 = −0.1166. Dividing by the product of the variances (0.1176) instead gives −0.3401."
+ },
+ {
+  "id": "ACS-CM203-050",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "Var(X) = 0.49, Var(Y) = 0.24 and Cov(X, Y) = −0.04. Var(X + Y) is:",
+  "options": {
+   "A": "0.69",
+   "B": "0.73",
+   "C": "0.65",
+   "D": "0.81"
+  },
+  "answer": "C",
+  "explanation": "Var(X + Y) = Var(X) + Var(Y) + 2Cov(X, Y) = 0.49 + 0.24 − 0.08 = 0.65. Ignoring the covariance gives 0.73."
+ },
+ {
+  "id": "ACS-CM203-051",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "Var(X) = 0.49, Var(Y) = 0.24 and Cov(X, Y) = −0.04. Var(X − 2Y) is:",
+  "options": {
+   "A": "1.45",
+   "B": "0.17",
+   "C": "1.29",
+   "D": "1.61"
+  },
+  "answer": "D",
+  "explanation": "Var(aX + bY) = a²Var(X) + b²Var(Y) + 2abCov: 0.49 + 4(0.24) + 2(1)(−2)(−0.04) = 0.49 + 0.96 + 0.16 = 1.61."
+ },
+ {
+  "id": "ACS-CM203-052",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "X and Y are independent with Var(X) = 9 and Var(Y) = 4. Var(X − Y) is:",
+  "options": {
+   "A": "36",
+   "B": "5",
+   "C": "√13",
+   "D": "13"
+  },
+  "answer": "D",
+  "explanation": "For independent variables the covariance is 0 and the variances add even for a difference: Var(X − Y) = 9 + 4 = 13."
+ },
+ {
+  "id": "ACS-CM203-053",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "X takes −1, 0, 1 with probability 1/3 each, and Y = X². Which statement is correct?",
+  "options": {
+   "A": "Cov(X, Y) = 0, so X and Y are independent",
+   "B": "Cov(X, Y) = 0, yet X and Y are dependent",
+   "C": "Cov(X, Y) < 0, since Y is a function of X",
+   "D": "Cov(X, Y) > 0, since Y rises with X"
+  },
+  "answer": "B",
+  "explanation": "E(X) = 0 and E(XY) = E(X³) = 0, so Cov(X, Y) = 0. But Y is completely determined by X, so they are dependent. Zero correlation does not imply independence."
+ },
+ {
+  "id": "ACS-CM203-054",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "Which joint pdf on the unit square 0 < x < 1, 0 < y < 1 makes X and Y independent?",
+  "options": {
+   "A": "f(x, y) = (2/3)(x + 2y)",
+   "B": "f(x, y) = x + y",
+   "C": "f(x, y) = 4xy",
+   "D": "f(x, y) = (6/5)(x + y²)"
+  },
+  "answer": "C",
+  "explanation": "On a rectangular support, X and Y are independent exactly when f factorises as g(x)h(y). 4xy = (2x)(2y) does; the sums cannot be split into a product."
+ },
+ {
+  "id": "ACS-CM203-055",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "X and Y have joint pdf f(x, y) = 2 on 0 < y < x < 1. They are:",
+  "options": {
+   "A": "Dependent, because the support is not a rectangle",
+   "B": "Independent, because the density is constant",
+   "C": "Independent, because the marginals are both valid",
+   "D": "Uncorrelated, since the density is constant"
+  },
+  "answer": "A",
+  "explanation": "They are dependent, because the support is not a rectangle. On the triangle 0 < y < x < 1, knowing X limits the possible values of Y, even though f is constant."
+ },
+ {
+  "id": "ACS-CM203-056",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "The correlation coefficient ρ between two random variables always satisfies:",
+  "options": {
+   "A": "−∞ < ρ < ∞",
+   "B": "−1 ≤ ρ ≤ 1",
+   "C": "0 ≤ ρ ≤ 1",
+   "D": "ρ ≥ 0"
+  },
+  "answer": "B",
+  "explanation": "ρ lies between −1 and 1, with ±1 only for an exact straight-line relationship. It can be negative."
+ },
+ {
+  "id": "ACS-CM203-057",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "Two claims (₦'000) have variances 400 and 900 and correlation 0.5. The standard deviation of their total is:",
+  "options": {
+   "A": "43.59",
+   "B": "1,900",
+   "C": "50.00",
+   "D": "36.06"
+  },
+  "answer": "A",
+  "explanation": "Cov = 0.5 × 20 × 30 = 300, so Var(total) = 400 + 900 + 600 = 1,900 and SD = √1,900 = 43.59. Ignoring the correlation gives √1,300 = 36.06; 1,900 is the variance."
+ },
+ {
+  "id": "ACS-CM203-058",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "For a random sample of size n from a population with variance σ², Var(X̄) equals:",
+  "options": {
+   "A": "σ/√n",
+   "B": "σ²",
+   "C": "nσ²",
+   "D": "σ²/n"
+  },
+  "answer": "D",
+  "explanation": "Var(X̄) = Var(ΣXᵢ)/n² = nσ²/n² = σ²/n. σ/√n is the standard error (the SD of X̄), and nσ² is the variance of the sum."
+ },
+ {
+  "id": "ACS-CM203-059",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "The MGF of a random variable X is defined as:",
+  "options": {
+   "A": "M(t) = E(Xᵗ)",
+   "B": "M(t) = E(e^(tX))",
+   "C": "M(t) = E(t^X)",
+   "D": "M(t) = e^(tE(X))"
+  },
+  "answer": "B",
+  "explanation": "The moment generating function is M(t) = E(e^(tX)), where it exists near t = 0. E(t^X) is the form of the probability generating function (written with s)."
+ },
+ {
+  "id": "ACS-CM203-060",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "X has MGF M(t) = 0.2 + 0.5e^t + 0.3e^(2t). Var(X) is:",
+  "options": {
+   "A": "1.70",
+   "B": "1.10",
+   "C": "0.49",
+   "D": "0.60"
+  },
+  "answer": "C",
+  "explanation": "Var(X) = 0.49. M′(0) = 0.5 + 0.6 = 1.1 = E(X) and M″(0) = 0.5 + 1.2 = 1.7 = E(X²), so Var(X) = 1.7 − 1.21 = 0.49. The value 1.7 is E(X²), not the variance."
+ },
+ {
+  "id": "ACS-CM203-061",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "A random variable has MGF M(t) = (0.3 + 0.7e^t)¹⁰. Its mean and variance are:",
+  "options": {
+   "A": "3 and 2.1",
+   "B": "7 and 2.1",
+   "C": "10 and 0.21",
+   "D": "7 and 4.9"
+  },
+  "answer": "B",
+  "explanation": "This is the binomial MGF (q + pe^t)ⁿ with n = 10 and p = 0.7, so mean = np = 7 and variance = npq = 10 × 0.7 × 0.3 = 2.1."
+ },
+ {
+  "id": "ACS-CM203-062",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "The MGF M(t) = exp[3(e^t − 1)] belongs to which distribution?",
+  "options": {
+   "A": "Exponential with rate 3",
+   "B": "Binomial with n = 3",
+   "C": "Normal with mean 3",
+   "D": "Poisson with λ = 3"
+  },
+  "answer": "D",
+  "explanation": "exp[λ(e^t − 1)] is the Poisson MGF, here with λ = 3. By uniqueness, X is Poisson(3)."
+ },
+ {
+  "id": "ACS-CM203-063",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "X has MGF M(t) = (1 − 4t)^(−3) for t < 1/4. The variance of X is:",
+  "options": {
+   "A": "36",
+   "B": "48",
+   "C": "144",
+   "D": "12"
+  },
+  "answer": "B",
+  "explanation": "The variance is 48. (1 − βt)^(−α) is the gamma MGF with α = 3 and β = 4, so Var = αβ² = 3 × 16 = 48; the mean is αβ = 12."
+ },
+ {
+  "id": "ACS-CM203-064",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "X has MGF M(t) = e^(5t + 8t²). Then X is normal with:",
+  "options": {
+   "A": "Mean 5 and variance 64",
+   "B": "Mean 5 and variance 8",
+   "C": "Mean 8 and variance 5",
+   "D": "Mean 5 and variance 16"
+  },
+  "answer": "D",
+  "explanation": "X is normal with mean 5 and variance 16. Matching exp(μt + σ²t²/2) gives μ = 5 and σ²/2 = 8, so σ² = 16. Reading the t² coefficient as σ² gives the trap 8."
+ },
+ {
+  "id": "ACS-CM203-065",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "X ~ Poisson(2) and Y ~ Poisson(3) are independent. P(X + Y = 2) is:",
+  "options": {
+   "A": "0.2707",
+   "B": "0.0337",
+   "C": "0.1404",
+   "D": "0.0842"
+  },
+  "answer": "D",
+  "explanation": "P(X + Y = 2) = 0.0842. The product of the MGFs is exp[5(e^t − 1)], so X + Y ~ Poisson(5), and P(X + Y = 2) = e^(−5) × 5²/2! = 0.0842."
+ },
+ {
+  "id": "ACS-CM203-066",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "If Y = aX + b, the MGF of Y is:",
+  "options": {
+   "A": "e^(at) M_X(bt)",
+   "B": "a M_X(t) + b",
+   "C": "M_X(at + b)",
+   "D": "e^(bt) M_X(at)"
+  },
+  "answer": "D",
+  "explanation": "M_Y(t) = E(e^(t(aX + b))) = e^(bt) E(e^((at)X)) = e^(bt) M_X(at)."
+ },
+ {
+  "id": "ACS-CM203-067",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "A count X has PGF G(s) = 0.1 + 0.3s + 0.6s². Its mean is:",
+  "options": {
+   "A": "1.5",
+   "B": "0.6",
+   "C": "1.2",
+   "D": "1.0"
+  },
+  "answer": "A",
+  "explanation": "E(X) = G′(1) = 1.5, since G′(s) = 0.3 + 1.2s. The value 1.2 is G″(1), and 0.6 is P(X = 2)."
+ },
+ {
+  "id": "ACS-CM203-068",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "A count X has PGF G(s) = 0.1 + 0.3s + 0.6s². Its variance is:",
+  "options": {
+   "A": "2.70",
+   "B": "0.75",
+   "C": "0.45",
+   "D": "1.20"
+  },
+  "answer": "C",
+  "explanation": "Var(X) = G″(1) + G′(1) − [G′(1)]² = 1.2 + 1.5 − 2.25 = 0.45. The value 2.7 is E(X²)."
+ },
+ {
+  "id": "ACS-CM203-069",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "X has PGF G(s) = e^(2(s − 1)). P(X = 3), found as G‴(0)/3!, is:",
+  "options": {
+   "A": "0.1353",
+   "B": "0.2707",
+   "C": "1.0827",
+   "D": "0.1804"
+  },
+  "answer": "D",
+  "explanation": "This is the Poisson(2) PGF, and G‴(0)/3! = e^(−2) × 2³/3! = 0.1804. Forgetting to divide by 3! gives 1.0827, which cannot be a probability."
+ },
+ {
+  "id": "ACS-CM203-070",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "Two independent claim counts have PGFs e^(1.5(s − 1)) and e^(2.5(s − 1)). The probability of no claims in total is:",
+  "options": {
+   "A": "0.0067",
+   "B": "0.2231",
+   "C": "0.0821",
+   "D": "0.0183"
+  },
+  "answer": "D",
+  "explanation": "P(no claims) = e^(−4) = 0.0183. The PGF of the sum is the product, e^(4(s − 1)), which is Poisson(4), and P(0) = G(0) = e^(−4)."
+ },
+ {
+  "id": "ACS-CM203-071",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "The joint pmf of X and Y is p(0,0) = 0.10, p(1,0) = 0.20, p(2,0) = 0.10, p(0,1) = 0.20, p(1,1) = 0.30, p(2,1) = 0.10, written p(x, y). The conditional probability P(Y = 1 | X = 1) is:",
+  "options": {
+   "A": "0.40",
+   "B": "0.60",
+   "C": "0.30",
+   "D": "0.50"
+  },
+  "answer": "B",
+  "explanation": "P(Y = 1 | X = 1) = p(1,1) ÷ P(X = 1) = 0.30 ÷ 0.50 = 0.60. The value 0.30 is the joint probability, not the conditional one."
+ },
+ {
+  "id": "ACS-CM203-072",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "The joint pmf of X and Y is p(0,0) = 0.10, p(1,0) = 0.20, p(2,0) = 0.10, p(0,1) = 0.20, p(1,1) = 0.30, p(2,1) = 0.10, written p(x, y). E(Y | X = 0) is:",
+  "options": {
+   "A": "0.20",
+   "B": "1/3",
+   "C": "0.60",
+   "D": "2/3"
+  },
+  "answer": "D",
+  "explanation": "P(X = 0) = 0.30, so p(1 | 0) = 0.20/0.30 = 2/3 and E(Y | X = 0) = 0 × 1/3 + 1 × 2/3 = 2/3."
+ },
+ {
+  "id": "ACS-CM203-073",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "The joint pmf of X and Y is p(0,0) = 0.10, p(1,0) = 0.20, p(2,0) = 0.10, p(0,1) = 0.20, p(1,1) = 0.30, p(2,1) = 0.10, written p(x, y). E(X | Y = 1) is:",
+  "options": {
+   "A": "1",
+   "B": "0.90",
+   "C": "5/6",
+   "D": "1/2"
+  },
+  "answer": "C",
+  "explanation": "E(X | Y = 1) = 5/6. Given Y = 1 (probability 0.60), X takes 0, 1, 2 with probabilities 1/3, 1/2, 1/6, so E(X | Y = 1) = 0 + 1/2 + 2/6 = 5/6. The value 0.9 is the unconditional E(X)."
+ },
+ {
+  "id": "ACS-CM203-074",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "The conditional pdf of Y given X = x is defined as:",
+  "options": {
+   "A": "f_X(x) × f_Y(y)",
+   "B": "f(x, y) ÷ f_X(x)",
+   "C": "f(x, y) × f_X(x)",
+   "D": "f(x, y) ÷ f_Y(y)"
+  },
+  "answer": "B",
+  "explanation": "f(y | x) = f(x, y)/f_X(x): divide the joint pdf by the marginal of the given variable. The product of marginals equals the joint pdf only under independence."
+ },
+ {
+  "id": "ACS-CM203-075",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "X and Y have joint pdf 2 on 0 < y < x < 1, with f_X(x) = 2x. Given X = x, Y is:",
+  "options": {
+   "A": "Exponential with mean x",
+   "B": "Uniform on (x, 1)",
+   "C": "Uniform on (0, 1)",
+   "D": "Uniform on (0, x)"
+  },
+  "answer": "D",
+  "explanation": "f(y | x) = 2/(2x) = 1/x for 0 < y < x, which is the uniform density on (0, x)."
+ },
+ {
+  "id": "ACS-CM203-076",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "In the same model (Y given X = x is uniform on (0, x)), E(Y | X = x) and Var(Y | X = x) are:",
+  "options": {
+   "A": "x and x²/12",
+   "B": "1/2 and 1/12",
+   "C": "x/2 and x²/12",
+   "D": "x/2 and x²/4"
+  },
+  "answer": "C",
+  "explanation": "For a uniform(0, x) variable, mean = x/2 and variance = x²/12."
+ },
+ {
+  "id": "ACS-CM203-077",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "f(x, y) = x + y on the unit square, so f(y | x) = (x + y)/(x + 1/2). P(Y < 1/2 | X = 1/2) is:",
+  "options": {
+   "A": "3/8",
+   "B": "5/8",
+   "C": "1/8",
+   "D": "1/2"
+  },
+  "answer": "A",
+  "explanation": "P(Y < 1/2 | X = 1/2) = 3/8. At x = 1/2, f(y | 1/2) = 1/2 + y, so the probability is ∫₀^½ (1/2 + y) dy = 1/4 + 1/8 = 3/8."
+ },
+ {
+  "id": "ACS-CM203-078",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "The law of total expectation states that:",
+  "options": {
+   "A": "E(Y | X) = E(X | Y)",
+   "B": "E(Y) = E[E(Y | X)]",
+   "C": "E(Y) = E(Y | X) for every x",
+   "D": "E(XY) = E(X)E(Y | X)"
+  },
+  "answer": "B",
+  "explanation": "Averaging the conditional mean over the distribution of X gives the unconditional mean: E(Y) = E[E(Y | X)]. E(Y | X = x) equals E(Y) for every x only under independence."
+ },
+ {
+  "id": "ACS-CM203-079",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "The law of total variance states that Var(Y) equals:",
+  "options": {
+   "A": "E[Var(Y | X)] + Var[E(Y | X)]",
+   "B": "E[Var(Y | X)] only",
+   "C": "E[Var(Y | X)] × Var[E(Y | X)]",
+   "D": "Var[E(Y | X)] − E[Var(Y | X)]"
+  },
+  "answer": "A",
+  "explanation": "Total variance = average within-group variance E[Var(Y | X)] plus the variance of the group means Var[E(Y | X)]."
+ },
+ {
+  "id": "ACS-CM203-080",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "Given Λ = λ, claims N are Poisson(λ). Λ = 1 for 70% of drivers and 3 for 30%. Var(N) is:",
+  "options": {
+   "A": "0.84",
+   "B": "1.60",
+   "C": "2.44",
+   "D": "3.40"
+  },
+  "answer": "C",
+  "explanation": "Var(N) = 2.44. E(N) = E(Λ) = 1.6 and Var(Λ) = 3.4 − 1.6² = 0.84, so Var(N) = E[Var(N | Λ)] + Var[E(N | Λ)] = E(Λ) + Var(Λ) = 1.6 + 0.84 = 2.44."
+ },
+ {
+  "id": "ACS-CM203-081",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "In the same portfolio (Λ = 1 for 70%, Λ = 3 for 30%), a driver makes no claim in a year. The probability that he is a 'bad' (Λ = 3) driver is:",
+  "options": {
+   "A": "0.0149",
+   "B": "0.0548",
+   "C": "0.2725",
+   "D": "0.3000"
+  },
+  "answer": "B",
+  "explanation": "P(bad | N = 0) = 0.0548. P(N = 0) = 0.7e^(−1) + 0.3e^(−3) = 0.25752 + 0.01494 = 0.27246, so by Bayes P(bad | N = 0) = 0.01494 ÷ 0.27246 = 0.0548. A claim-free year lowers the chance of being bad from the prior 0.3."
+ },
+ {
+  "id": "ACS-CM203-082",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "X and Y are independent. Then the conditional distribution of Y given X = x:",
+  "options": {
+   "A": "Equals the marginal distribution of Y for every x",
+   "B": "Depends on x through E(Y | X = x)",
+   "C": "Equals the marginal distribution of X",
+   "D": "Cannot be defined for continuous variables"
+  },
+  "answer": "A",
+  "explanation": "Under independence f(y | x) = f_X(x)f_Y(y)/f_X(x) = f_Y(y): knowing X tells nothing about Y."
+ },
+ {
+  "id": "ACS-CM203-083",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "Claims X ~ N(500, 100²) (₦'000). P(X > 650) is:",
+  "options": {
+   "A": "0.4332",
+   "B": "0.9332",
+   "C": "0.1587",
+   "D": "0.0668"
+  },
+  "answer": "D",
+  "explanation": "z = (650 − 500)/100 = 1.5, so P(X > 650) = 1 − Φ(1.5) = 1 − 0.9332 = 0.0668. The value 0.9332 is P(X < 650)."
+ },
+ {
+  "id": "ACS-CM203-084",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "Claims X ~ N(500, 100²). P(400 < X < 700) is:",
+  "options": {
+   "A": "0.8185",
+   "B": "0.9772",
+   "C": "0.8413",
+   "D": "0.1359"
+  },
+  "answer": "A",
+  "explanation": "P(400 < X < 700) = 0.8185. The z values are −1 and 2, so P = Φ(2) − Φ(−1) = 0.9772 − 0.1587 = 0.8185. The value 0.1359 subtracts areas on the same side, which is wrong here."
+ },
+ {
+  "id": "ACS-CM203-085",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "Claims X ~ N(500, 100²). The 95th percentile of X is:",
+  "options": {
+   "A": "696.0",
+   "B": "595.0",
+   "C": "664.5",
+   "D": "335.5"
+  },
+  "answer": "C",
+  "explanation": "x = μ + z(0.05)σ = 500 + 1.645 × 100 = 664.5. Using 1.96 gives 696, which is the 97.5th percentile."
+ },
+ {
+  "id": "ACS-CM203-086",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "Claims are normal with mean 500, and 2.5% of claims exceed 700. The standard deviation is:",
+  "options": {
+   "A": "78.12",
+   "B": "121.58",
+   "C": "102.04",
+   "D": "200.00"
+  },
+  "answer": "C",
+  "explanation": "P(X > 700) = 0.025 means (700 − 500)/σ = 1.96, so σ = 200/1.96 = 102.04. Using 1.645 gives 121.58."
+ },
+ {
+  "id": "ACS-CM203-087",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "X ~ N(50, 9) and Y ~ N(30, 16) are independent. P(X + Y > 90) is:",
+  "options": {
+   "A": "0.0228",
+   "B": "0.0013",
+   "C": "0.0062",
+   "D": "0.1587"
+  },
+  "answer": "A",
+  "explanation": "X + Y ~ N(80, 9 + 16 = 25), SD 5. z = (90 − 80)/5 = 2, so P = 1 − 0.9772 = 0.0228."
+ },
+ {
+  "id": "ACS-CM203-088",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "X ~ N(50, 9) and Y ~ N(30, 16) are independent. The distribution of X − Y is:",
+  "options": {
+   "A": "N(80, 25)",
+   "B": "N(20, 25)",
+   "C": "N(20, −7)",
+   "D": "N(20, 7)"
+  },
+  "answer": "B",
+  "explanation": "For independent normals X − Y ~ N(μ_X − μ_Y, σ_X² + σ_Y²) = N(20, 25): the means subtract but the variances add."
+ },
+ {
+  "id": "ACS-CM203-089",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "For a random sample of size n from N(μ, σ²), the sample mean X̄ is:",
+  "options": {
+   "A": "Approximately normal only if n ≥ 30",
+   "B": "N(μ, σ²) for every n",
+   "C": "Exactly N(μ, σ²/n) for every n",
+   "D": "N(nμ, nσ²) for every n"
+  },
+  "answer": "C",
+  "explanation": "A linear combination of independent normals is normal, so X̄ ~ N(μ, σ²/n) exactly for any n. The CLT is needed only when the population is not normal."
+ },
+ {
+  "id": "ACS-CM203-090",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "(X, Y) is bivariate normal with μ_X = 60, σ_X = 10, μ_Y = 55, σ_Y = 8, ρ = 0.6. E(Y | X = 70) is:",
+  "options": {
+   "A": "59.8",
+   "B": "60.0",
+   "C": "55.0",
+   "D": "62.5"
+  },
+  "answer": "A",
+  "explanation": "E(Y | X = x) = μ_Y + ρ(σ_Y/σ_X)(x − μ_X) = 55 + 0.6 × 0.8 × 10 = 59.8. The value 62.5 wrongly uses σ_X/σ_Y."
+ },
+ {
+  "id": "ACS-CM203-091",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "In the same bivariate normal (σ_Y = 8, ρ = 0.6), Var(Y | X = 70) is:",
+  "options": {
+   "A": "38.40",
+   "B": "23.04",
+   "C": "40.96",
+   "D": "64.00"
+  },
+  "answer": "C",
+  "explanation": "Var(Y | X = x) = σ_Y²(1 − ρ²) = 64 × 0.64 = 40.96. It does not depend on x. The value 23.04 uses ρ² instead of 1 − ρ²."
+ },
+ {
+  "id": "ACS-CM203-092",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "Given X = 70, Y ~ N(59.8, 6.4²) in the bivariate normal model. P(Y > 65 | X = 70) is:",
+  "options": {
+   "A": "0.7910",
+   "B": "0.2090",
+   "C": "0.1056",
+   "D": "0.2005"
+  },
+  "answer": "B",
+  "explanation": "z = (65 − 59.8)/6.4 = 0.81, so P = 1 − Φ(0.81) = 1 − 0.7910 = 0.2090. The value 0.1056 is the unconditional P(Y > 65)."
+ },
+ {
+  "id": "ACS-CM203-093",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "For a bivariate normal pair (X, Y), ρ = 0 implies that X and Y are:",
+  "options": {
+   "A": "Dependent but uncorrelated",
+   "B": "Identically distributed",
+   "C": "Perfectly negatively related",
+   "D": "Independent"
+  },
+  "answer": "D",
+  "explanation": "For the bivariate normal, ρ = 0 makes the joint pdf factor into the two normal marginals, so zero correlation is equivalent to independence. This is not true for distributions in general."
+ },
+ {
+  "id": "ACS-CM203-094",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "X ~ N₂(μ, Σ) with μ = (10, 20)′ and Σ = [4, 1; 1, 9]. The variance of X₁ + X₂ is:",
+  "options": {
+   "A": "11",
+   "B": "15",
+   "C": "13",
+   "D": "14"
+  },
+  "answer": "B",
+  "explanation": "Var(a′X) = a′Σa with a = (1, 1)′: 4 + 9 + 2 × 1 = 15. Ignoring the covariance gives 13."
+ },
+ {
+  "id": "ACS-CM203-095",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "If Z₁, …, Z₈ are independent N(0, 1), then Z₁² + … + Z₈² has mean and variance:",
+  "options": {
+   "A": "0 and 8",
+   "B": "16 and 8",
+   "C": "8 and 8",
+   "D": "8 and 16"
+  },
+  "answer": "D",
+  "explanation": "The sum is χ²(8), whose mean is r = 8 and variance is 2r = 16."
+ },
+ {
+  "id": "ACS-CM203-096",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "The chi-square distribution with r degrees of freedom is the gamma distribution with:",
+  "options": {
+   "A": "α = r/2 and β = 1/2",
+   "B": "α = r and β = 1",
+   "C": "α = r/2 and β = 2",
+   "D": "α = 2 and β = r/2"
+  },
+  "answer": "C",
+  "explanation": "χ²(r) is gamma(α = r/2, β = 2). Its mean αβ = r and variance αβ² = 2r confirm this."
+ },
+ {
+  "id": "ACS-CM203-097",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "For a random sample of size n from N(μ, σ²), the distribution of (n − 1)S²/σ² is:",
+  "options": {
+   "A": "Chi-square with n − 1 degrees of freedom",
+   "B": "t with n − 1 degrees of freedom",
+   "C": "Standard normal",
+   "D": "Chi-square with n degrees of freedom"
+  },
+  "answer": "A",
+  "explanation": "(n − 1)S²/σ² ~ χ²(n − 1). One degree of freedom is lost because μ is estimated by X̄."
+ },
+ {
+  "id": "ACS-CM203-098",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "A sample of n = 10 is taken from N(μ, 4). Given χ²(0.05, 9) = 16.919, the value c with P(S² > c) = 0.05 is:",
+  "options": {
+   "A": "6.7676",
+   "B": "7.5196",
+   "C": "16.9190",
+   "D": "4.2298"
+  },
+  "answer": "B",
+  "explanation": "9S²/4 ~ χ²(9), so 9c/4 = 16.919 and c = 4 × 16.919/9 = 7.5196. Dividing by 10 instead of 9 gives 6.7676."
+ },
+ {
+  "id": "ACS-CM203-099",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "If Z ~ N(0, 1) and V ~ χ²(r) are independent, then Z/√(V/r) has:",
+  "options": {
+   "A": "A t distribution with r degrees of freedom",
+   "B": "An F distribution with (1, r) degrees of freedom",
+   "C": "A chi-square distribution with r + 1 df",
+   "D": "A standard normal distribution"
+  },
+  "answer": "A",
+  "explanation": "This is the definition of Student's t with r degrees of freedom. Its square, Z²/(V/r), is F(1, r)."
+ },
+ {
+  "id": "ACS-CM203-100",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "The variance of a t distribution with 10 degrees of freedom is:",
+  "options": {
+   "A": "0.80",
+   "B": "10.00",
+   "C": "1.25",
+   "D": "1.00"
+  },
+  "answer": "C",
+  "explanation": "Var(T) = r/(r − 2) = 10/8 = 1.25, which is above 1 because t has heavier tails than N(0, 1)."
+ },
+ {
+  "id": "ACS-CM203-101",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "Compared with the standard normal, the t distribution is:",
+  "options": {
+   "A": "Symmetric about 0 with lighter tails",
+   "B": "Symmetric about 0 with heavier tails",
+   "C": "Defined only for positive values",
+   "D": "Skewed to the right with lighter tails"
+  },
+  "answer": "B",
+  "explanation": "t is symmetric and bell-shaped about 0 but has heavier tails, and it approaches N(0, 1) as the degrees of freedom increase."
+ },
+ {
+  "id": "ACS-CM203-102",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "For a sample of size n from N(μ, σ²), the statistic (X̄ − μ)/(S/√n) has:",
+  "options": {
+   "A": "A t distribution with n df",
+   "B": "A chi-square distribution with n − 1 df",
+   "C": "A t distribution with n − 1 df",
+   "D": "A standard normal distribution"
+  },
+  "answer": "C",
+  "explanation": "Replacing σ by S turns the standard normal pivot into t with n − 1 degrees of freedom."
+ },
+ {
+  "id": "ACS-CM203-103",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "Using upper-tail notation, χ²(0.05, 10) = 18.307. The value with 5% of the χ²(10) distribution to its LEFT is:",
+  "options": {
+   "A": "18.307",
+   "B": "1.645",
+   "C": "−18.307",
+   "D": "3.940"
+  },
+  "answer": "D",
+  "explanation": "The left 5% point is the upper 95% point, χ²(0.95, 10) = 3.940. The chi-square is not symmetric, so it is not the negative of 18.307 (chi-square values are never negative)."
+ },
+ {
+  "id": "ACS-CM203-104",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "Given F(0.05; 10, 4) = 5.96, the lower 5% point of the F(4, 10) distribution is:",
+  "options": {
+   "A": "0.168",
+   "B": "5.960",
+   "C": "0.288",
+   "D": "3.480"
+  },
+  "answer": "A",
+  "explanation": "By the reciprocal rule, the lower point F(0.95; 4, 10) = 1/F(0.05; 10, 4) = 1/5.96 = 0.168. The value 3.48 is the upper 5% point of F(4, 10)."
+ },
+ {
+  "id": "ACS-CM203-105",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "If T has a t distribution with r degrees of freedom, then T² has:",
+  "options": {
+   "A": "An F distribution with (1, r) df",
+   "B": "A chi-square distribution with r df",
+   "C": "An F distribution with (r, 1) df",
+   "D": "A t distribution with r² df"
+  },
+  "answer": "A",
+  "explanation": "T² = Z²/(V/r) = (Z²/1)/(V/r), a ratio of independent chi-squares over their df, so T² ~ F(1, r)."
+ },
+ {
+  "id": "ACS-CM203-106",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "If V₁ ~ χ²(4) and V₂ ~ χ²(6) are independent, then V₁ + V₂ has:",
+  "options": {
+   "A": "A chi-square distribution with 24 df",
+   "B": "A chi-square distribution with 10 df",
+   "C": "A chi-square distribution with 2 df",
+   "D": "An F distribution with (4, 6) df"
+  },
+  "answer": "B",
+  "explanation": "Chi-squares are additive: multiplying the MGFs gives (1 − 2t)^(−10/2), so the sum is χ²(10). The ratio (V₁/4)/(V₂/6) would be F(4, 6)."
+ },
+ {
+  "id": "ACS-CM203-107",
+  "topic": "10. The Central Limit Theorem",
+  "question": "The central limit theorem states that, for large n, the sample mean of a random sample from a population with mean μ and finite variance σ² is approximately:",
+  "options": {
+   "A": "N(μ, σ²/n), whatever the population shape",
+   "B": "N(μ, σ²/n), only if the population is normal",
+   "C": "N(μ, σ²), whatever the population shape",
+   "D": "Poisson with mean μ"
+  },
+  "answer": "A",
+  "explanation": "The CLT says X̄ ≈ N(μ, σ²/n) for large n for any population with finite variance. For a normal population the result is exact for every n."
+ },
+ {
+  "id": "ACS-CM203-108",
+  "topic": "10. The Central Limit Theorem",
+  "question": "Claims have mean 80 and SD 30 (₦'000). For a random sample of 36 claims, P(X̄ > 90) is approximately:",
+  "options": {
+   "A": "0.4772",
+   "B": "0.0228",
+   "C": "0.3707",
+   "D": "0.1587"
+  },
+  "answer": "B",
+  "explanation": "SE = 30/√36 = 5, z = (90 − 80)/5 = 2, so P ≈ 1 − 0.9772 = 0.0228. Using σ instead of σ/√n gives z = 0.33 and 0.3707."
+ },
+ {
+  "id": "ACS-CM203-109",
+  "topic": "10. The Central Limit Theorem",
+  "question": "With the same claims (SE of X̄ = 5), P(70 < X̄ < 90) is approximately:",
+  "options": {
+   "A": "0.9772",
+   "B": "0.9544",
+   "C": "0.4772",
+   "D": "0.6826"
+  },
+  "answer": "B",
+  "explanation": "z values are −2 and 2, so P ≈ Φ(2) − Φ(−2) = 0.9772 − 0.0228 = 0.9544."
+ },
+ {
+  "id": "ACS-CM203-110",
+  "topic": "10. The Central Limit Theorem",
+  "question": "100 independent policies each have expected claim 2 and SD 5 (₦'000). The total S has mean and SD:",
+  "options": {
+   "A": "200 and 50",
+   "B": "2 and 0.5",
+   "C": "200 and 5",
+   "D": "200 and 500"
+  },
+  "answer": "A",
+  "explanation": "E(S) = nμ = 200 and SD(S) = σ√n = 5 × 10 = 50. Multiplying σ by n gives 500; 2 and 0.5 are the mean and SD of the average claim."
+ },
+ {
+  "id": "ACS-CM203-111",
+  "topic": "10. The Central Limit Theorem",
+  "question": "For the total S ~ N(200, 50²) approximately, the total premium P with P(S > P) = 0.05 is:",
+  "options": {
+   "A": "208.23",
+   "B": "282.25",
+   "C": "250.00",
+   "D": "298.00"
+  },
+  "answer": "B",
+  "explanation": "P = nμ + z(0.05)σ√n = 200 + 1.645 × 50 = 282.25. Using 1.96 gives 298, which is the 2.5% level."
+ },
+ {
+  "id": "ACS-CM203-112",
+  "topic": "10. The Central Limit Theorem",
+  "question": "X ~ binomial(100, 0.2). Using the normal approximation with continuity correction, P(X ≤ 25) is about:",
+  "options": {
+   "A": "0.8944",
+   "B": "0.9162",
+   "C": "0.9332",
+   "D": "0.8849"
+  },
+  "answer": "B",
+  "explanation": "P(X ≤ 25) ≈ 0.9162. With μ = 20 and σ = 4, P(X ≤ 25) ≈ P(Y ≤ 25.5) = Φ(1.375, read at 1.38) = 0.9162. Without the correction, Φ(1.25) = 0.8944."
+ },
+ {
+  "id": "ACS-CM203-113",
+  "topic": "10. The Central Limit Theorem",
+  "question": "In the normal approximation to the binomial, P(X < 10) should be replaced by:",
+  "options": {
+   "A": "P(Y ≤ 10.5)",
+   "B": "P(Y ≤ 9.5)",
+   "C": "P(Y ≤ 10)",
+   "D": "P(Y ≥ 9.5)"
+  },
+  "answer": "B",
+  "explanation": "X < 10 means X ≤ 9, and the continuity correction widens 9 to 9.5. P(X ≤ 10) would use 10.5."
+ },
+ {
+  "id": "ACS-CM203-114",
+  "topic": "10. The Central Limit Theorem",
+  "question": "A common rule of thumb for using the normal approximation to the binomial(n, p) is:",
+  "options": {
+   "A": "np ≥ 5 and n(1 − p) ≥ 5",
+   "B": "np < 1",
+   "C": "n ≥ 5 whatever the value of p",
+   "D": "p ≤ 0.05 and n ≥ 100"
+  },
+  "answer": "A",
+  "explanation": "The approximation works well when both np and n(1 − p) are at least 5. Small p with large n calls for the Poisson approximation instead."
+ },
+ {
+  "id": "ACS-CM203-115",
+  "topic": "10. The Central Limit Theorem",
+  "question": "The true renewal proportion is p = 0.3. For a sample of 200 policyholders, P(p̂ > 0.35) is approximately:",
+  "options": {
+   "A": "0.0808",
+   "B": "0.1660",
+   "C": "0.0618",
+   "D": "0.3707"
+  },
+  "answer": "C",
+  "explanation": "SE = √(0.3 × 0.7/200) = 0.0324, z = 0.05/0.0324 = 1.54, so P ≈ 1 − 0.9382 = 0.0618."
+ },
+ {
+  "id": "ACS-CM203-116",
+  "topic": "10. The Central Limit Theorem",
+  "question": "The weak law of large numbers states that, as n increases, the sample mean X̄:",
+  "options": {
+   "A": "Converges in probability to μ",
+   "B": "Becomes exactly normal",
+   "C": "Has variance that increases with n",
+   "D": "Converges to the sample median"
+  },
+  "answer": "A",
+  "explanation": "P(|X̄ − μ| ≥ ε) → 0 for every ε > 0, so X̄ converges in probability to μ. It says nothing about the shape of the distribution; that is the CLT."
+ },
+ {
+  "id": "ACS-CM203-117",
+  "topic": "10. The Central Limit Theorem",
+  "question": "The usual proof of the central limit theorem shows that the MGF of the standardised mean tends to:",
+  "options": {
+   "A": "e^t, the MGF of the constant 1",
+   "B": "(1 − 2t)^(−1/2), the MGF of χ²(1)",
+   "C": "e^(t²/2), the MGF of N(0, 1)",
+   "D": "1/(1 − t), the MGF of the exponential"
+  },
+  "answer": "C",
+  "explanation": "The MGF of (X̄ − μ)/(σ/√n) tends to e^(t²/2), the standard normal MGF, and uniqueness then gives the normal limit."
+ },
+ {
+  "id": "ACS-CM203-118",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "An estimator θ̂ is unbiased for θ if:",
+  "options": {
+   "A": "E(θ̂) tends to 0 as n grows",
+   "B": "Var(θ̂) = 0",
+   "C": "E(θ̂) = θ for all values of θ",
+   "D": "θ̂ = θ for every sample"
+  },
+  "answer": "C",
+  "explanation": "Unbiased means the sampling distribution of θ̂ is centred on θ: E(θ̂) = θ. Individual estimates still vary from sample to sample."
+ },
+ {
+  "id": "ACS-CM203-119",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "Which estimator of σ² is unbiased for a random sample of size n?",
+  "options": {
+   "A": "Σ(Xᵢ − X̄)²/(n − 1)",
+   "B": "Σ(Xᵢ − X̄)/n",
+   "C": "Σ(Xᵢ − X̄)²/(n + 1)",
+   "D": "Σ(Xᵢ − X̄)²/n"
+  },
+  "answer": "A",
+  "explanation": "S² with divisor n − 1 has E(S²) = σ². The divisor-n version has expectation (n − 1)σ²/n, so it is biased downwards."
+ },
+ {
+  "id": "ACS-CM203-120",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "X₁, X₂, X₃ are i.i.d. with variance σ². T₁ = (X₁ + X₂ + X₃)/3 and T₂ = (X₁ + 2X₂ + X₃)/4. The efficiency of T₁ relative to T₂ is:",
+  "options": {
+   "A": "1.333",
+   "B": "1.000",
+   "C": "1.125",
+   "D": "0.889"
+  },
+  "answer": "C",
+  "explanation": "The relative efficiency is 9/8 = 1.125. Var(T₁) = σ²/3 and Var(T₂) = 6σ²/16 = 3σ²/8, so Var(T₂)/Var(T₁) = (3/8)/(1/3) = 1.125 and T₁ is more efficient."
+ },
+ {
+  "id": "ACS-CM203-121",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "An estimator has bias 0.5 and variance 2. Its mean squared error is:",
+  "options": {
+   "A": "2.00",
+   "B": "2.25",
+   "C": "1.50",
+   "D": "2.50"
+  },
+  "answer": "B",
+  "explanation": "MSE = Var + bias² = 2 + 0.25 = 2.25. Adding the bias itself instead of its square gives 2.5."
+ },
+ {
+  "id": "ACS-CM203-122",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "Which condition is enough for θ̂ₙ to be a consistent estimator of θ?",
+  "options": {
+   "A": "θ̂ₙ is the largest observation",
+   "B": "Var(θ̂ₙ) is larger than Var(X̄)",
+   "C": "E(θ̂ₙ) = θ for one particular n",
+   "D": "E(θ̂ₙ) → θ and Var(θ̂ₙ) → 0 as n → ∞"
+  },
+  "answer": "D",
+  "explanation": "If the bias and the variance both tend to 0, the MSE tends to 0, and θ̂ₙ converges in probability to θ."
+ },
+ {
+  "id": "ACS-CM203-123",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "By the factorisation theorem, for a random sample from Poisson(λ), a sufficient statistic for λ is:",
+  "options": {
+   "A": "The sample variance S²",
+   "B": "ΣXᵢ",
+   "C": "The first observation X₁",
+   "D": "The largest observation"
+  },
+  "answer": "B",
+  "explanation": "The joint pmf e^(−nλ) λ^(ΣXᵢ)/Πxᵢ! depends on λ only through ΣXᵢ, with the rest free of λ, so ΣXᵢ (equivalently X̄) is sufficient."
+ },
+ {
+  "id": "ACS-CM203-124",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "A sample from uniform(0, θ) is 1.2, 3.8, 0.6, 4.4, 2.0. The method of moments estimate of θ is:",
+  "options": {
+   "A": "4.4",
+   "B": "5.2",
+   "C": "2.4",
+   "D": "4.8"
+  },
+  "answer": "D",
+  "explanation": "E(X) = θ/2, so θ̃ = 2x̄ = 2 × 2.4 = 4.8. The value 4.4 (the largest observation) is the maximum likelihood estimate."
+ },
+ {
+  "id": "ACS-CM203-125",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "For the same uniform(0, θ) sample (1.2, 3.8, 0.6, 4.4, 2.0), the maximum likelihood estimate of θ is:",
+  "options": {
+   "A": "4.4",
+   "B": "2.2",
+   "C": "4.8",
+   "D": "2.4"
+  },
+  "answer": "A",
+  "explanation": "L(θ) = 1/θ⁵ for θ ≥ 4.4 and 0 otherwise. It is largest at the smallest allowed θ, the largest observation, 4.4."
+ },
+ {
+  "id": "ACS-CM203-126",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "Monthly claim counts 2, 0, 3, 1, 4, 2 come from a Poisson(λ) distribution. The maximum likelihood estimate of P(X = 0) = e^(−λ) is:",
+  "options": {
+   "A": "0.2707",
+   "B": "0.5000",
+   "C": "0.3679",
+   "D": "0.1353"
+  },
+  "answer": "D",
+  "explanation": "The MLE of e^(−λ) is e^(−2) = 0.1353. λ̂ = x̄ = 12/6 = 2, and by the invariance property the MLE of e^(−λ) is e^(−λ̂)."
+ },
+ {
+  "id": "ACS-CM203-127",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "Waiting times 3.0, 5.5, 2.5, 6.0, 3.0 come from an exponential distribution with rate λ. The MLE of λ is:",
+  "options": {
+   "A": "0.25",
+   "B": "4.00",
+   "C": "0.50",
+   "D": "0.20"
+  },
+  "answer": "A",
+  "explanation": "For the exponential with rate λ, λ̂ = 1/x̄ = 1/4 = 0.25. The value 4 is x̄, which estimates the mean 1/λ."
+ },
+ {
+  "id": "ACS-CM203-128",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "Normal data: 4, 7, 5, 8, 6. The maximum likelihood estimate of σ² is:",
+  "options": {
+   "A": "1.4",
+   "B": "2.5",
+   "C": "10.0",
+   "D": "2.0"
+  },
+  "answer": "D",
+  "explanation": "The normal MLE of σ² divides by n: Σ(x − x̄)²/n = 10/5 = 2.0. The unbiased s² divides by n − 1 and gives 2.5."
+ },
+ {
+  "id": "ACS-CM203-129",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "The invariance property of maximum likelihood estimators states that:",
+  "options": {
+   "A": "Every MLE is unbiased whatever the sample size",
+   "B": "MLEs do not change when the data change",
+   "C": "If θ̂ is the MLE of θ, then g(θ̂) is the MLE of g(θ)",
+   "D": "The MLE equals the method of moments estimate"
+  },
+  "answer": "C",
+  "explanation": "The MLE of a function of θ is that function of the MLE. MLEs need not be unbiased (the normal σ̂² is biased) and need not equal moment estimates."
+ },
+ {
+  "id": "ACS-CM203-130",
+  "topic": "12. Confidence Intervals",
+  "question": "n = 25, x̄ = 48.6 and σ = 5 (normal population). The 95% confidence interval for μ is:",
+  "options": {
+   "A": "(46.95, 50.25)",
+   "B": "(46.64, 50.56)",
+   "C": "(47.62, 49.58)",
+   "D": "(38.80, 58.40)"
+  },
+  "answer": "B",
+  "explanation": "x̄ ± 1.96σ/√n = 48.6 ± 1.96 × 5/5 = 48.6 ± 1.96, giving (46.64, 50.56). Using σ without dividing by √n gives the very wide (38.80, 58.40)."
+ },
+ {
+  "id": "ACS-CM203-131",
+  "topic": "12. Confidence Intervals",
+  "question": "n = 10, x̄ = 12.4 and s = 2.1 from a normal population. Using t(0.025, 9) = 2.262, the 95% interval for μ is:",
+  "options": {
+   "A": "(10.898, 13.902)",
+   "B": "(11.098, 13.702)",
+   "C": "(11.124, 13.676)",
+   "D": "(7.650, 17.150)"
+  },
+  "answer": "A",
+  "explanation": "x̄ ± t(0.025, 9)s/√n: margin = 2.262 × 2.1/√10 = 1.502, giving (10.898, 13.902). Using 1.96 instead of the t value gives (11.098, 13.702)."
+ },
+ {
+  "id": "ACS-CM203-132",
+  "topic": "12. Confidence Intervals",
+  "question": "The correct interpretation of a 95% confidence interval for μ is:",
+  "options": {
+   "A": "95% of intervals built this way would contain μ",
+   "B": "There is a 95% probability that μ varies inside it",
+   "C": "95% of the sample values lie inside the interval",
+   "D": "The sample mean lies inside it with probability 0.95"
+  },
+  "answer": "A",
+  "explanation": "μ is fixed; the interval is random. In repeated sampling about 95% of such intervals contain μ. The level describes the method, not one computed interval."
+ },
+ {
+  "id": "ACS-CM203-133",
+  "topic": "12. Confidence Intervals",
+  "question": "For a fixed sample, changing from a 95% to a 99% confidence level makes the confidence interval for μ:",
+  "options": {
+   "A": "Unchanged in width",
+   "B": "Wider",
+   "C": "Centred on a different point",
+   "D": "Narrower"
+  },
+  "answer": "B",
+  "explanation": "A higher confidence level uses a larger critical value (2.576 instead of 1.96), so the margin of error and the width increase. The centre stays at x̄."
+ },
+ {
+  "id": "ACS-CM203-134",
+  "topic": "12. Confidence Intervals",
+  "question": "n = 10 and s² = 4.5 from a normal population. With χ²(0.025, 9) = 19.023 and χ²(0.975, 9) = 2.700, the 95% interval for σ² is:",
+  "options": {
+   "A": "(1.459, 3.873)",
+   "B": "(2.129, 15.000)",
+   "C": "(2.366, 16.667)",
+   "D": "(0.237, 1.667)"
+  },
+  "answer": "B",
+  "explanation": "[(n − 1)s²/χ²(0.025, 9), (n − 1)s²/χ²(0.975, 9)] = (40.5/19.023, 40.5/2.700) = (2.129, 15.000). (1.459, 3.873) is the interval for σ, and using n = 10 instead of 9 gives (2.366, 16.667)."
+ },
+ {
+  "id": "ACS-CM203-135",
+  "topic": "12. Confidence Intervals",
+  "question": "85 of 500 sampled policies had a claim. The approximate 95% confidence interval for the claim proportion is:",
+  "options": {
+   "A": "(0.1532, 0.1868)",
+   "B": "(0.1424, 0.1976)",
+   "C": "(0.1233, 0.2167)",
+   "D": "(0.1371, 0.2029)"
+  },
+  "answer": "D",
+  "explanation": "p̂ = 0.17, SE = √(0.17 × 0.83/500) = 0.0168, margin = 1.96 × 0.0168 = 0.0329, giving (0.1371, 0.2029). The interval (0.1424, 0.1976) uses 1.645 (a 90% interval)."
+ },
+ {
+  "id": "ACS-CM203-136",
+  "topic": "12. Confidence Intervals",
+  "question": "50 policies had a mean of 2.4 claims each, assumed Poisson. The approximate 95% interval for λ is:",
+  "options": {
+   "A": "(1.97, 2.83)",
+   "B": "(1.73, 3.07)",
+   "C": "(−0.64, 5.44)",
+   "D": "(2.33, 2.47)"
+  },
+  "answer": "A",
+  "explanation": "X̄ ≈ N(λ, λ/n), so x̄ ± 1.96√(x̄/n) = 2.4 ± 1.96 × 0.2191 = (1.97, 2.83). Forgetting to divide by n gives the impossible (−0.64, 5.44)."
+ },
+ {
+  "id": "ACS-CM203-137",
+  "topic": "12. Confidence Intervals",
+  "question": "Samples of n₁ = 10 (s₁² = 16) and n₂ = 12 (s₂² = 20) are taken from normal populations with equal variances. The pooled variance is:",
+  "options": {
+   "A": "18.2",
+   "B": "18.5",
+   "C": "16.4",
+   "D": "18.0"
+  },
+  "answer": "A",
+  "explanation": "s_p² = [(n₁ − 1)s₁² + (n₂ − 1)s₂²]/(n₁ + n₂ − 2) = (144 + 220)/20 = 18.2. The simple average of the two variances is 18."
+ },
+ {
+  "id": "ACS-CM203-138",
+  "topic": "12. Confidence Intervals",
+  "question": "A 95% confidence interval for μ₁ − μ₂ is (0.19, 7.81). This means that, at the 5% level:",
+  "options": {
+   "A": "The data show μ₁ and μ₂ differ, as 0 is excluded",
+   "B": "The data show no difference, as 0 is excluded",
+   "C": "μ₁ − μ₂ is exactly 4 with certainty",
+   "D": "The interval proves μ₂ is greater than μ₁"
+  },
+  "answer": "A",
+  "explanation": "An interval for μ₁ − μ₂ that excludes 0 shows a significant difference at that level. Here both limits are positive, so μ₁ appears larger."
+ },
+ {
+  "id": "ACS-CM203-139",
+  "topic": "12. Confidence Intervals",
+  "question": "To estimate μ within ±3 with 95% confidence when σ = 15, the minimum sample size is:",
+  "options": {
+   "A": "10",
+   "B": "96",
+   "C": "97",
+   "D": "68"
+  },
+  "answer": "C",
+  "explanation": "n = (zσ/E)² = (1.96 × 15/3)² = 96.04, which is always rounded up to 97 so the margin is no larger than 3. 68 uses 1.645."
+ },
+ {
+  "id": "ACS-CM203-140",
+  "topic": "12. Confidence Intervals",
+  "question": "An exact confidence interval for the mean of a normal population with σ unknown uses:",
+  "options": {
+   "A": "The F distribution with (1, n) df",
+   "B": "The chi-square distribution with n − 1 df",
+   "C": "The t distribution with n − 1 df",
+   "D": "The standard normal distribution"
+  },
+  "answer": "C",
+  "explanation": "The pivot (X̄ − μ)/(S/√n) has an exact t(n − 1) distribution for a normal population. Chi-square is used for an interval for σ²."
+ },
+ {
+  "id": "ACS-CM203-141",
+  "topic": "13. Hypothesis Testing",
+  "question": "A Type I error occurs when:",
+  "options": {
+   "A": "H₁ is rejected although it is false",
+   "B": "H₀ is rejected although it is true",
+   "C": "The sample size is too small",
+   "D": "H₀ is not rejected although it is false"
+  },
+  "answer": "B",
+  "explanation": "A Type I error is rejecting a true H₀; its probability is α. Not rejecting a false H₀ is a Type II error, with probability β."
+ },
+ {
+  "id": "ACS-CM203-142",
+  "topic": "13. Hypothesis Testing",
+  "question": "The power of a test is:",
+  "options": {
+   "A": "The probability of rejecting H₀ when it is true",
+   "B": "The probability of a Type II error",
+   "C": "The probability of rejecting H₀ when it is false",
+   "D": "The significance level α"
+  },
+  "answer": "C",
+  "explanation": "Power = 1 − β = P(reject H₀ when H₁ is true). The probability of rejecting a true H₀ is α."
+ },
+ {
+  "id": "ACS-CM203-143",
+  "topic": "13. Hypothesis Testing",
+  "question": "The p-value of a test is:",
+  "options": {
+   "A": "The level of significance chosen in advance",
+   "B": "The probability of a Type II error",
+   "C": "The chance under H₀ of a result at least as extreme",
+   "D": "The probability that H₀ is true given the data"
+  },
+  "answer": "C",
+  "explanation": "The p-value is computed assuming H₀ is true: the probability of a test statistic at least as extreme as the one observed. Reject H₀ when it is ≤ α. It is not the probability that H₀ is true."
+ },
+ {
+  "id": "ACS-CM203-144",
+  "topic": "13. Hypothesis Testing",
+  "question": "H₀: μ = 120, H₁: μ ≠ 120, σ = 30, n = 49, x̄ = 129. The test statistic is:",
+  "options": {
+   "A": "z = 2.10",
+   "B": "z = 0.04",
+   "C": "z = 0.30",
+   "D": "z = 1.96"
+  },
+  "answer": "A",
+  "explanation": "z = (x̄ − μ₀)/(σ/√n) = 9/(30/7) = 2.10. Forgetting √n gives 0.30; 1.96 is the 5% two-tailed critical value, not the statistic."
+ },
+ {
+  "id": "ACS-CM203-145",
+  "topic": "13. Hypothesis Testing",
+  "question": "For a two-tailed z test the observed statistic is z = 2.10. The p-value is:",
+  "options": {
+   "A": "0.0179",
+   "B": "0.9821",
+   "C": "0.0358",
+   "D": "0.0500"
+  },
+  "answer": "C",
+  "explanation": "Two-tailed p-value = 2 × P(Z > 2.10) = 2 × (1 − 0.9821) = 0.0358. The one-tail area is 0.0179."
+ },
+ {
+  "id": "ACS-CM203-146",
+  "topic": "13. Hypothesis Testing",
+  "question": "H₀: μ = 10, H₁: μ > 10, n = 12, x̄ = 10.6, s = 1.8 (normal population), α = 0.05, t(0.05, 11) = 1.796. The conclusion is:",
+  "options": {
+   "A": "t = 4.000 > 1.796, so reject H₀",
+   "B": "t = 1.155 < 1.796, so reject H₀",
+   "C": "t = 1.155 < 1.796, so do not reject H₀",
+   "D": "t = 0.333 < 1.796, so reject H₀"
+  },
+  "answer": "C",
+  "explanation": "t = (10.6 − 10)/(1.8/√12) = 0.6/0.5196 = 1.155, which is below the critical value 1.796, so H₀ is not rejected at 5%."
+ },
+ {
+  "id": "ACS-CM203-147",
+  "topic": "13. Hypothesis Testing",
+  "question": "Past lapse rate p₀ = 0.10. This year 52 of 400 policies lapsed. The test statistic for H₁: p > 0.10 is:",
+  "options": {
+   "A": "z = 0.20",
+   "B": "z = 3.00",
+   "C": "z = 1.78",
+   "D": "z = 2.00"
+  },
+  "answer": "D",
+  "explanation": "p̂ = 0.13; SE uses p₀: √(0.1 × 0.9/400) = 0.015. z = 0.03/0.015 = 2.00. Using p̂ in the SE gives 1.78."
+ },
+ {
+  "id": "ACS-CM203-148",
+  "topic": "13. Hypothesis Testing",
+  "question": "H₀: σ² = 4, H₁: σ² > 4, n = 15, s² = 6.5 (normal population). With χ²(0.05, 14) = 23.685, the test gives:",
+  "options": {
+   "A": "χ² = 22.75, reject H₀ at 5%",
+   "B": "χ² = 22.75, do not reject H₀ at 5%",
+   "C": "χ² = 24.38, reject H₀ at 5%",
+   "D": "χ² = 1.63, do not reject H₀"
+  },
+  "answer": "B",
+  "explanation": "χ² = (n − 1)s²/σ₀² = 14 × 6.5/4 = 22.75 < 23.685, so H₀ is not rejected. Using n = 15 instead of 14 gives 24.38."
+ },
+ {
+  "id": "ACS-CM203-149",
+  "topic": "13. Hypothesis Testing",
+  "question": "For a fixed sample size, reducing the significance level α of a test will:",
+  "options": {
+   "A": "Decrease β, the probability of a Type II error",
+   "B": "Leave β unchanged",
+   "C": "Increase the power of the test",
+   "D": "Increase β, the probability of a Type II error"
+  },
+  "answer": "D",
+  "explanation": "A smaller α shrinks the rejection region, so a false H₀ is rejected less often: β rises and power falls. Only a larger n reduces both errors."
+ },
+ {
+  "id": "ACS-CM203-150",
+  "topic": "13. Hypothesis Testing",
+  "question": "H₀: μ = 100, H₁: μ > 100, σ = 8, n = 16, α = 0.05, so H₀ is rejected if x̄ > 103.29. If the true mean is 104, the power is about:",
+  "options": {
+   "A": "0.36",
+   "B": "0.05",
+   "C": "0.64",
+   "D": "0.95"
+  },
+  "answer": "C",
+  "explanation": "β = P(X̄ ≤ 103.29 when μ = 104) = Φ[(103.29 − 104) ÷ 2] = Φ(−0.355). Reading z at −0.36, β = Φ(−0.36) = 0.3594, so power = 1 − 0.3594 = 0.6406, about 0.64. The value 0.36 is β itself."
+ },
+ {
+  "id": "ACS-CM203-151",
+  "topic": "13. Hypothesis Testing",
+  "question": "A two-tailed test of H₀: μ = μ₀ at the 5% level rejects H₀ exactly when:",
+  "options": {
+   "A": "μ₀ lies inside the 95% confidence interval for μ",
+   "B": "The 95% interval is wider than 2σ",
+   "C": "The 95% interval contains the sample mean",
+   "D": "μ₀ lies outside the 95% confidence interval for μ"
+  },
+  "answer": "D",
+  "explanation": "Tests and intervals agree: H₀ is rejected at level α precisely when μ₀ is outside the 100(1 − α)% interval."
+ },
+ {
+  "id": "ACS-CM203-152",
+  "topic": "13. Hypothesis Testing",
+  "question": "The Neyman–Pearson lemma gives the most powerful test of a simple H₀ against a simple H₁ by rejecting H₀ when:",
+  "options": {
+   "A": "The likelihood ratio L(θ₀)/L(θ₁) is large",
+   "B": "The sample mean equals θ₀",
+   "C": "The likelihood ratio L(θ₀)/L(θ₁) is small",
+   "D": "The p-value is above α"
+  },
+  "answer": "C",
+  "explanation": "The best critical region of size α consists of samples where L(θ₀)/L(θ₁) ≤ k: the data are much less likely under H₀ than under H₁."
+ },
+ {
+  "id": "ACS-CM203-153",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "The null hypothesis in a one-way ANOVA with k treatments is:",
+  "options": {
+   "A": "H₀: not all the means are equal",
+   "B": "H₀: σ₁² = σ₂² = … = σₖ²",
+   "C": "H₀: μ₁ = μ₂ = … = μₖ",
+   "D": "H₀: μ₁ > μ₂ > … > μₖ"
+  },
+  "answer": "C",
+  "explanation": "One-way ANOVA tests whether all k treatment means are equal. 'Not all equal' is H₁; equal variances is an assumption, not the hypothesis tested."
+ },
+ {
+  "id": "ACS-CM203-154",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "Which is NOT an assumption of one-way ANOVA?",
+  "options": {
+   "A": "All treatment groups have equal sample sizes",
+   "B": "The populations have a common variance σ²",
+   "C": "Each population is normally distributed",
+   "D": "The observations are independent"
+  },
+  "answer": "A",
+  "explanation": "Equal sample sizes are not an assumption of one-way ANOVA; they are convenient but not required. The assumptions are independent samples, normal populations and equal variances."
+ },
+ {
+  "id": "ACS-CM203-155",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "Settlement times (days) at three branches: A: 12, 15, 14, 11, 13; B: 14, 17, 16, 17; C: 10, 12, 11, 9, 13, 11. The correction factor CF = G²/N is:",
+  "options": {
+   "A": "195",
+   "B": "2,535",
+   "C": "2,621",
+   "D": "13"
+  },
+  "answer": "B",
+  "explanation": "G = 65 + 64 + 66 = 195 and N = 15, so CF = 195²/15 = 2,535. The value 2,621 is ΣΣy², and 195 is G itself."
+ },
+ {
+  "id": "ACS-CM203-156",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "Settlement times (days) at three branches: A: 12, 15, 14, 11, 13; B: 14, 17, 16, 17; C: 10, 12, 11, 9, 13, 11. Given CF = 2,535, the between-branches sum of squares SSTR is:",
+  "options": {
+   "A": "60",
+   "B": "26",
+   "C": "86",
+   "D": "30"
+  },
+  "answer": "A",
+  "explanation": "SSTR = ΣTᵢ²/nᵢ − CF = 845 + 1,024 + 726 − 2,535 = 60. Check: 5(0)² + 4(3)² + 6(−2)² = 60. The value 86 is SST and 26 is SSE."
+ },
+ {
+  "id": "ACS-CM203-157",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "In the branch example SST = 86 and SSTR = 60 with k = 3 and N = 15. The error mean square MSE is:",
+  "options": {
+   "A": "1.8571",
+   "B": "2.1667",
+   "C": "2.0000",
+   "D": "13.0000"
+  },
+  "answer": "B",
+  "explanation": "SSE = 86 − 60 = 26 with N − k = 12 df, so MSE = 26/12 = 2.1667. Using N − 1 = 14 df gives 1.8571."
+ },
+ {
+  "id": "ACS-CM203-158",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "In the branch example MSTR = 30 and MSE = 2.1667, and F(0.05; 2, 12) = 3.89. The conclusion is:",
+  "options": {
+   "A": "F = 27.69 > 3.89, so reject H₀",
+   "B": "F = 0.07 < 3.89, so do not reject H₀",
+   "C": "F = 13.85 > 3.89, so do not reject H₀",
+   "D": "F = 13.85 > 3.89, so reject H₀"
+  },
+  "answer": "D",
+  "explanation": "F = MSTR/MSE = 30/2.1667 = 13.85, above the critical value 3.89, so H₀ is rejected: mean settlement times differ between branches. 0.07 inverts the ratio."
+ },
+ {
+  "id": "ACS-CM203-159",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "In a one-way ANOVA with k = 4 treatments and N = 20 observations, the degrees of freedom for treatments and error are:",
+  "options": {
+   "A": "4 and 16",
+   "B": "4 and 20",
+   "C": "3 and 19",
+   "D": "3 and 16"
+  },
+  "answer": "D",
+  "explanation": "Treatments have k − 1 = 3 df and error has N − k = 16 df; together they give the total N − 1 = 19."
+ },
+ {
+  "id": "ACS-CM203-160",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "Four methods, 5 agents each, have means 20, 23, 25, 20 and variances 6, 5, 7, 6. The F statistic is:",
+  "options": {
+   "A": "20.00",
+   "B": "3.75",
+   "C": "5.00",
+   "D": "0.20"
+  },
+  "answer": "C",
+  "explanation": "F = 5.00. Grand mean 22; SSTR = 5(4 + 1 + 9 + 4) = 90, MSTR = 30; SSE = 4(6 + 5 + 7 + 6) = 96, MSE = 96/16 = 6; F = 30/6 = 5.00. Forgetting the factor nᵢ − 1 = 4 in SSE gives F = 20.00; 3.75 divides SSTR by 4 instead of 3; 0.20 inverts the ratio."
+ },
+ {
+  "id": "ACS-CM203-161",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "In the one-way model Yᵢⱼ = μ + τᵢ + εᵢⱼ, the term τᵢ represents:",
+  "options": {
+   "A": "The random error of observation j",
+   "B": "The overall mean of all observations",
+   "C": "The effect of treatment i",
+   "D": "The variance of treatment i"
+  },
+  "answer": "C",
+  "explanation": "τᵢ is the treatment effect, so the mean of treatment i is μ + τᵢ. The errors εᵢⱼ are independent N(0, σ²)."
+ },
+ {
+  "id": "ACS-CM203-162",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "For x = 1, 2, 3, 4, 5 and y = 3, 5, 6, 8, 11 (Sxx = 10, Sxy = 19), the least squares line is:",
+  "options": {
+   "A": "ŷ = 0.9 + 1.9x",
+   "B": "ŷ = 6.6 + 1.9x",
+   "C": "ŷ = 1.9 + 0.9x",
+   "D": "ŷ = 0.9 + 0.53x"
+  },
+  "answer": "A",
+  "explanation": "β̂₁ = Sxy/Sxx = 19/10 = 1.9 and β̂₀ = ȳ − β̂₁x̄ = 6.6 − 5.7 = 0.9. The slope 0.53 wrongly divides Sxx by Sxy."
+ },
+ {
+  "id": "ACS-CM203-163",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "In the regression example SSR = 36.1 and SSE = 1.1 with n = 5. The F statistic for H₀: β₁ = 0 is:",
+  "options": {
+   "A": "32.82",
+   "B": "98.45",
+   "C": "36.10",
+   "D": "0.03"
+  },
+  "answer": "B",
+  "explanation": "MSR = 36.1/1 and MSE = 1.1/(n − 2) = 0.3667, so F = 98.45 with (1, 3) df. Using n − 1 = 4 df for error gives 131.27, and not dividing SSE at all gives 32.82."
+ },
+ {
+  "id": "ACS-CM203-164",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "In the general linear model Y = Xβ + ε, the least squares estimator of β is:",
+  "options": {
+   "A": "(X′Y)⁻¹X′X",
+   "B": "X′Y(X′X)",
+   "C": "(XX′)⁻¹X′Y",
+   "D": "(X′X)⁻¹X′Y"
+  },
+  "answer": "D",
+  "explanation": "Minimising (Y − Xβ)′(Y − Xβ) gives the normal equations X′Xβ = X′Y, so β̂ = (X′X)⁻¹X′Y when X′X is invertible."
+ }
+]
