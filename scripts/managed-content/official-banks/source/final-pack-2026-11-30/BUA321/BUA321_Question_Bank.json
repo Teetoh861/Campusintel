@@ -1,0 +1,1497 @@
+[
+ {
+  "id": "BUA321-001",
+  "topic": "1. Introducing MSMEs: Definitions, Importance and Challenges in Nigeria",
+  "question": "Under the SMEDAN/NBS (2013) definition used in this course, a micro enterprise has fewer than 10 employees and total assets (excluding land and buildings) of less than:",
+  "options": {
+   "A": "₦10 million",
+   "B": "₦1.5 million",
+   "C": "₦5 million",
+   "D": "₦50 million"
+  },
+  "answer": "C",
+  "explanation": "A micro enterprise has fewer than 10 employees and assets below ₦5 million, excluding land and buildings. ₦50 million is the upper limit for small enterprises, and ₦1.5 million comes from the older 2001 National Council on Industry definition."
+ },
+ {
+  "id": "BUA321-002",
+  "topic": "1. Introducing MSMEs: Definitions, Importance and Challenges in Nigeria",
+  "question": "Under the SMEDAN/NBS (2013) definition, a medium enterprise employs:",
+  "options": {
+   "A": "101 to 300 people",
+   "B": "50 to 249 people",
+   "C": "10 to 49 people",
+   "D": "50 to 199 people"
+  },
+  "answer": "D",
+  "explanation": "Nigeria's medium band is 50 to 199 employees, with assets from ₦50 million to below ₦500 million. The 50 to 249 band is used by the EU, World Bank and OECD, while 101 to 300 is the old 2001 National Council on Industry band."
+ },
+ {
+  "id": "BUA321-003",
+  "topic": "1. Introducing MSMEs: Definitions, Importance and Challenges in Nigeria",
+  "question": "A Nigerian firm has 30 employees and assets of ₦20 million, excluding land and buildings. Under the SMEDAN/NBS (2013) table it is a:",
+  "options": {
+   "A": "Medium enterprise",
+   "B": "Large enterprise",
+   "C": "Small enterprise",
+   "D": "Micro enterprise"
+  },
+  "answer": "C",
+  "explanation": "A small enterprise has 10 to 49 employees and assets of ₦5 million to below ₦50 million. Thirty employees and ₦20 million fall inside both ranges."
+ },
+ {
+  "id": "BUA321-004",
+  "topic": "1. Introducing MSMEs: Definitions, Importance and Challenges in Nigeria",
+  "question": "Which of these is NOT one of the criteria commonly used to define MSMEs?",
+  "options": {
+   "A": "Value of assets",
+   "B": "Number of employees on the payroll",
+   "C": "Age of the business owner",
+   "D": "Annual turnover"
+  },
+  "answer": "C",
+  "explanation": "The age of the business owner is not a size criterion. The usual criteria are number of employees, annual turnover, balance sheet size and value of assets."
+ },
+ {
+  "id": "BUA321-005",
+  "topic": "1. Introducing MSMEs: Definitions, Importance and Challenges in Nigeria",
+  "question": "The main reason there is no universally accepted definition of MSMEs is that:",
+  "options": {
+   "A": "Size is relative to each economy, so each country defines it",
+   "B": "International agencies have banned national definitions",
+   "C": "Only the World Bank may define enterprise sizes",
+   "D": "MSMEs refuse to register with government agencies"
+  },
+  "answer": "A",
+  "explanation": "What counts as small depends on the size of the domestic economy, so countries define MSMEs in their own laws, using criteria such as employees, turnover and assets."
+ },
+ {
+  "id": "BUA321-006",
+  "topic": "1. Introducing MSMEs: Definitions, Importance and Challenges in Nigeria",
+  "question": "According to the SMEDAN/NBS (2013) survey, MSMEs contribute about what share of Nigeria's GDP?",
+  "options": {
+   "A": "48.5%",
+   "B": "7%",
+   "C": "80%",
+   "D": "70%"
+  },
+  "answer": "A",
+  "explanation": "MSMEs contribute about 48.5% of Nigeria's GDP. The 80% figure is their share of employment, and 'over 7%' is their share of exports."
+ },
+ {
+  "id": "BUA321-007",
+  "topic": "1. Introducing MSMEs: Definitions, Importance and Challenges in Nigeria",
+  "question": "In the European Union definition, an SME has fewer than:",
+  "options": {
+   "A": "200 employees and turnover below €43 million",
+   "B": "500 employees and turnover below €100 million",
+   "C": "250 employees and turnover below €50 million",
+   "D": "100 employees and turnover below €10 million"
+  },
+  "answer": "C",
+  "explanation": "The EU defines an SME as having fewer than 250 employees and turnover below €50 million. €43 million is the balance sheet ceiling for medium firms, and €10 million is the ceiling for small firms."
+ },
+ {
+  "id": "BUA321-008",
+  "topic": "1. Introducing MSMEs: Definitions, Importance and Challenges in Nigeria",
+  "question": "The revised National Policy on MSMEs (2021) added a new category of enterprise known as:",
+  "options": {
+   "A": "Informal roadside enterprises",
+   "B": "Nano (homestead) enterprises",
+   "C": "Cottage enterprises",
+   "D": "Mega enterprises"
+  },
+  "answer": "B",
+  "explanation": "The 2021 revised policy added a nano or homestead category of 1 to 2 employees with turnover below ₦3 million, and it classifies firms by employment and turnover instead of assets."
+ },
+ {
+  "id": "BUA321-009",
+  "topic": "1. Introducing MSMEs: Definitions, Importance and Challenges in Nigeria",
+  "question": "The World Bank Enterprise Survey (2010) ranked which problem as the most important hindrance facing African MSMEs?",
+  "options": {
+   "A": "Electricity supply",
+   "B": "Corruption",
+   "C": "Digitalisation",
+   "D": "Religious conflicts"
+  },
+  "answer": "A",
+  "explanation": "Electricity was ranked the most important hindrance. Lack of finance is the most common resource gap in Africa, but the survey ranked electricity first as a hindrance."
+ },
+ {
+  "id": "BUA321-010",
+  "topic": "1. Introducing MSMEs: Definitions, Importance and Challenges in Nigeria",
+  "question": "An MSME owner who pays household bills from the shop's takings, and does not know the sources and uses of the business funds, shows the challenge of:",
+  "options": {
+   "A": "Wrong choice of business",
+   "B": "Inter-tribal conflict",
+   "C": "Poor financial control",
+   "D": "Lack of business connections"
+  },
+  "answer": "C",
+  "explanation": "Poor financial control includes poor knowledge of the sources and uses of funds and mixing personal and business money."
+ },
+ {
+  "id": "BUA321-011",
+  "topic": "1. Introducing MSMEs: Definitions, Importance and Challenges in Nigeria",
+  "question": "Which of these is a capability (strength) of MSMEs?",
+  "options": {
+   "A": "Large brand value built over decades",
+   "B": "Quick response to changes in market trends",
+   "C": "Heavy investment in formal research and development",
+   "D": "Strong control over market prices"
+  },
+  "answer": "B",
+  "explanation": "Quick response to changes in market trends is one of the capabilities of MSMEs, along with flexibility, responsiveness to customers, easier networking and the owner/manager structure. Price control, formal R&D and big brands belong to large firms."
+ },
+ {
+  "id": "BUA321-012",
+  "topic": "2. Theories and Reasons Shaping MSME Formation, Survival and Growth",
+  "question": "According to Knight (1921), a situation with an unknown outcome but a known probability distribution is called:",
+  "options": {
+   "A": "Insolvency",
+   "B": "Ambiguity",
+   "C": "Risk",
+   "D": "Uncertainty"
+  },
+  "answer": "C",
+  "explanation": "Risk means the outcome is unknown but its probabilities are known. Uncertainty means both the outcome and the probabilities are unknown."
+ },
+ {
+  "id": "BUA321-013",
+  "topic": "2. Theories and Reasons Shaping MSME Formation, Survival and Growth",
+  "question": "Uncertainty, as distinguished by Knight, is a situation in which:",
+  "options": {
+   "A": "The outcome is unknown but the probabilities are known",
+   "B": "Both the outcome and its probabilities are fully known",
+   "C": "The outcome is known but the probabilities are unknown",
+   "D": "Both the outcome and its probability distribution are unknown"
+  },
+  "answer": "D",
+  "explanation": "Under uncertainty both the outcome and the probability distribution are unknown. When the probabilities are known but the outcome is not, the situation is risk."
+ },
+ {
+  "id": "BUA321-014",
+  "topic": "2. Theories and Reasons Shaping MSME Formation, Survival and Growth",
+  "question": "Knight's assumption that small businesses buy inputs at a certain price but sell output at an uncertain price describes:",
+  "options": {
+   "A": "Internal uncertainty",
+   "B": "Market uncertainty",
+   "C": "Aspirational uncertainty",
+   "D": "Customer uncertainty"
+  },
+  "answer": "D",
+  "explanation": "Customer uncertainty: the business knows its input costs but not how much it can sell or at what price. Market uncertainty is about market power, and aspirational uncertainty is about the owner's varied goals."
+ },
+ {
+  "id": "BUA321-015",
+  "topic": "2. Theories and Reasons Shaping MSME Formation, Survival and Growth",
+  "question": "The fact that MSME owners pursue goals such as independence, family needs or a hobby, rather than maximum profit, is the dimension of external uncertainty called:",
+  "options": {
+   "A": "Aspirational uncertainty",
+   "B": "Customer uncertainty",
+   "C": "Market uncertainty",
+   "D": "Agency uncertainty"
+  },
+  "answer": "A",
+  "explanation": "Aspirational uncertainty reflects the wide range of motives of small business owners, many unrelated to growth or profit, while large firms usually seek maximum shareholder value."
+ },
+ {
+  "id": "BUA321-016",
+  "topic": "2. Theories and Reasons Shaping MSME Formation, Survival and Growth",
+  "question": "Compared with large enterprises, MSMEs are generally described as:",
+  "options": {
+   "A": "Monopolists in most industries",
+   "B": "Firms with large economies of scale",
+   "C": "Price makers that control market prices",
+   "D": "Price takers with little market power"
+  },
+  "answer": "D",
+  "explanation": "MSMEs lack market power, operate in fragmented markets and compete on price, so they are price takers. Large enterprises, with economies of scale, are price makers."
+ },
+ {
+  "id": "BUA321-017",
+  "topic": "2. Theories and Reasons Shaping MSME Formation, Survival and Growth",
+  "question": "An MSME owner who starts a bakery, a laundry and a phone shop to spread risk is practising:",
+  "options": {
+   "A": "Short-term survival",
+   "B": "Competitive aggressiveness",
+   "C": "Portfolio entrepreneurship",
+   "D": "Limited investment in fixed assets"
+  },
+  "answer": "C",
+  "explanation": "Portfolio entrepreneurship means starting or investing in several enterprises instead of one, so that risk is spread across different ventures."
+ },
+ {
+  "id": "BUA321-018",
+  "topic": "2. Theories and Reasons Shaping MSME Formation, Survival and Growth",
+  "question": "Which of these is NOT one of the ways MSMEs limit uncertainty?",
+  "options": {
+   "A": "Registering as a limited liability company",
+   "B": "Investing heavily in specialised fixed machinery",
+   "C": "Establishing a portfolio of businesses",
+   "D": "Focusing on short-term survival"
+  },
+  "answer": "B",
+  "explanation": "Investing heavily in specialised fixed machinery is not one of the ways; it reduces flexibility. MSMEs limit uncertainty by limited liability, short-term survival, limited investment in fixed assets and portfolio entrepreneurship."
+ },
+ {
+  "id": "BUA321-019",
+  "topic": "2. Theories and Reasons Shaping MSME Formation, Survival and Growth",
+  "question": "Agency cost is generally low in MSMEs because:",
+  "options": {
+   "A": "Employees are paid higher wages than in large firms",
+   "B": "Professional managers own most of the shares",
+   "C": "Shareholders monitor managers through the stock exchange",
+   "D": "The owner is also the manager, so interests align"
+  },
+  "answer": "D",
+  "explanation": "In the owner/manager structure, the person who owns the business also runs it, so there is little conflict of interest and agency cost is low. In large firms, professional managers with small shareholdings raise agency cost."
+ },
+ {
+  "id": "BUA321-020",
+  "topic": "2. Theories and Reasons Shaping MSME Formation, Survival and Growth",
+  "question": "The pecking order theory, which guides the financing pattern of micro and small firms, holds that firms prefer:",
+  "options": {
+   "A": "Government grants first, then equity, with debt last",
+   "B": "Internal funds first, then debt, with outside equity last",
+   "C": "Outside equity first, then debt, with internal funds last",
+   "D": "Debt first, then outside equity, with internal funds last"
+  },
+  "answer": "B",
+  "explanation": "Under the pecking order theory, firms use internal funds first, then debt, and outside equity last. This fits the finding that both start-ups and established small firms avoid equity finance."
+ },
+ {
+  "id": "BUA321-021",
+  "topic": "2. Theories and Reasons Shaping MSME Formation, Survival and Growth",
+  "question": "Which of these is a traditional characteristic of MSMEs?",
+  "options": {
+   "A": "Easy access to large amounts of external capital",
+   "B": "Large market share and strong market power",
+   "C": "A long chain of command and high agency cost",
+   "D": "Business operations are mostly geographically localised"
+  },
+  "answer": "D",
+  "explanation": "Traditionally MSMEs are localised, need little start-up capital, use internal finance, have short chains of command and low agency cost, and have a small market share with little market power."
+ },
+ {
+  "id": "BUA321-022",
+  "topic": "2. Theories and Reasons Shaping MSME Formation, Survival and Growth",
+  "question": "Which of these is listed as a factor leading to the formation of new businesses?",
+  "options": {
+   "A": "The closure of all large enterprises in the area",
+   "B": "The wish to avoid every possible business risk",
+   "C": "The desire to regenerate disadvantaged communities",
+   "D": "A legal requirement that every adult own a business"
+  },
+  "answer": "C",
+  "explanation": "The desire to regenerate or revitalise disadvantaged communities is one of the factors. The others are the desire to be self-employed, the drive to introduce a novel product and unemployment."
+ },
+ {
+  "id": "BUA321-023",
+  "topic": "3. Business Closure in MSMEs: Definition, Importance and Measurement",
+  "question": "Business closure is best defined as the situation in which a business:",
+  "options": {
+   "A": "Moves its operations to a new location",
+   "B": "Stops transacting and does not transfer its ownership",
+   "C": "Is acquired by another firm and keeps trading",
+   "D": "Changes its name and keeps on trading"
+  },
+  "answer": "B",
+  "explanation": "Closure means business activities stop, ownership is not transferred and the business is independent of an existing one. Name changes, acquisitions and relocations are not closures."
+ },
+ {
+  "id": "BUA321-024",
+  "topic": "3. Business Closure in MSMEs: Definition, Importance and Measurement",
+  "question": "A formal legal procedure in which a person or company declares that it can no longer pay its creditors is:",
+  "options": {
+   "A": "Exit",
+   "B": "Insolvency",
+   "C": "Deregistration",
+   "D": "Bankruptcy"
+  },
+  "answer": "D",
+  "explanation": "Bankruptcy is a formal legal procedure. Insolvency is the financial state of being unable to pay debts when due; it is a state, not a procedure."
+ },
+ {
+  "id": "BUA321-025",
+  "topic": "3. Business Closure in MSMEs: Definition, Importance and Measurement",
+  "question": "The financial state in which a debtor cannot pay its debts as and when due is called:",
+  "options": {
+   "A": "Liquidation",
+   "B": "Insolvency",
+   "C": "Bankruptcy",
+   "D": "Failure"
+  },
+  "answer": "B",
+  "explanation": "Insolvency is the state of being unable to pay debts on time. Bankruptcy is a legal procedure, and liquidation is the sale of assets that usually follows."
+ },
+ {
+  "id": "BUA321-026",
+  "topic": "3. Business Closure in MSMEs: Definition, Importance and Measurement",
+  "question": "Selling off the assets of an insolvent or bankrupt company to pay its creditors and shareholders is called:",
+  "options": {
+   "A": "Deregistration",
+   "B": "Factoring",
+   "C": "Liquidation",
+   "D": "Portfolio entrepreneurship"
+  },
+  "answer": "C",
+  "explanation": "Liquidation is usually the aftermath of insolvency or bankruptcy: the assets are sold to pay creditors and shareholders, and it is usually a precursor to closure."
+ },
+ {
+  "id": "BUA321-027",
+  "topic": "3. Business Closure in MSMEs: Definition, Importance and Measurement",
+  "question": "Why is deregistration considered a weak measure of business closure?",
+  "options": {
+   "A": "Deregistration can only be done by large public companies",
+   "B": "Deregistered businesses must legally keep trading for five more years afterwards",
+   "C": "Deregistration records include only profitable businesses",
+   "D": "Many firms stop trading without deregistering, and many were never registered"
+  },
+  "answer": "D",
+  "explanation": "Deregistration counts only firms that ask to be removed from the official register. Many small firms simply stop trading without deregistering, and many informal firms were never registered, so register data understate closures."
+ },
+ {
+  "id": "BUA321-028",
+  "topic": "3. Business Closure in MSMEs: Definition, Importance and Measurement",
+  "question": "When the owners of a business close it down because they have no other option left, the closure is called:",
+  "options": {
+   "A": "A change of ownership",
+   "B": "Failure",
+   "C": "A name change",
+   "D": "Exit by retirement"
+  },
+  "answer": "B",
+  "explanation": "Failure is a forced closure when there is no other option. Exit is the broader term and also covers voluntary closures such as retirement."
+ },
+ {
+  "id": "BUA321-029",
+  "topic": "3. Business Closure in MSMEs: Definition, Importance and Measurement",
+  "question": "Which statement correctly distinguishes business exit from business failure?",
+  "options": {
+   "A": "Every failure is an exit, but not every exit is a failure",
+   "B": "Exit applies to companies; failure applies only to sole traders",
+   "C": "Every exit is a failure, but not every failure is an exit",
+   "D": "Exit and failure always mean exactly the same thing"
+  },
+  "answer": "A",
+  "explanation": "Exit is any closure, voluntary or forced. Failure is a forced closure with no other option, so all failures are exits, while voluntary exits such as retirement are not failures."
+ },
+ {
+  "id": "BUA321-030",
+  "topic": "3. Business Closure in MSMEs: Definition, Importance and Measurement",
+  "question": "Which of these would count as a business closure?",
+  "options": {
+   "A": "A shop is renamed but keeps trading at the same place",
+   "B": "A tailor stops all trading and sells off her machines",
+   "C": "A restaurant moves to a new street and keeps trading",
+   "D": "A larger firm buys a bakery and keeps it running"
+  },
+  "answer": "B",
+  "explanation": "A tailor who stops all trading and sells off her machines has closed: transacting has stopped without a transfer of ownership. A renamed, acquired or relocated business is still trading, so none of those is a closure."
+ },
+ {
+  "id": "BUA321-031",
+  "topic": "3. Business Closure in MSMEs: Definition, Importance and Measurement",
+  "question": "Which of these is a positive reason for business closure?",
+  "options": {
+   "A": "The owner retires or sells the assets at a profit",
+   "B": "Employees lose their livelihoods",
+   "C": "The owner suffers depression after heavy losses",
+   "D": "Creditors are left unpaid"
+  },
+  "answer": "A",
+  "explanation": "Closure is not always bad: retirement or selling business assets at a profit are positive reasons. The other choices are negative consequences that make closure worth studying."
+ },
+ {
+  "id": "BUA321-032",
+  "topic": "3. Business Closure in MSMEs: Definition, Importance and Measurement",
+  "question": "In Jovanovic's (1982) noisy selection model, owners who discover that their entrepreneurial talent is low will most likely:",
+  "options": {
+   "A": "Grow the business rapidly",
+   "B": "Open new branches",
+   "C": "Raise venture capital",
+   "D": "Close the business"
+  },
+  "answer": "D",
+  "explanation": "In the noisy selection model, people learn their talent by running the business; those who find it low close the business, and those who find it high grow. Unforeseen shocks make the process noisy."
+ },
+ {
+  "id": "BUA321-033",
+  "topic": "3. Business Closure in MSMEs: Definition, Importance and Measurement",
+  "question": "The typical order of events in a forced business closure is:",
+  "options": {
+   "A": "Insolvency, bankruptcy, liquidation, closure",
+   "B": "Liquidation, insolvency, closure, bankruptcy",
+   "C": "Bankruptcy, closure, insolvency, liquidation",
+   "D": "Closure, liquidation, bankruptcy, insolvency"
+  },
+  "answer": "A",
+  "explanation": "The business first becomes insolvent (cannot pay debts when due), a bankruptcy procedure may follow, liquidation sells the assets, and then the business closes."
+ },
+ {
+  "id": "BUA321-034",
+  "topic": "4. Working in MSMEs Compared with Large Enterprises",
+  "question": "Compared with large enterprises, absenteeism in MSMEs is usually:",
+  "options": {
+   "A": "Higher",
+   "B": "About the same",
+   "C": "Lower",
+   "D": "Impossible to compare"
+  },
+  "answer": "C",
+  "explanation": "Workplace comparisons show lower absenteeism, higher job satisfaction and higher trust in MSMEs than in large enterprises."
+ },
+ {
+  "id": "BUA321-035",
+  "topic": "4. Working in MSMEs Compared with Large Enterprises",
+  "question": "Which workplace factor is generally HIGHER in MSMEs than in large enterprises?",
+  "options": {
+   "A": "Formal training",
+   "B": "Fringe benefits",
+   "C": "Job satisfaction",
+   "D": "Average pay"
+  },
+  "answer": "C",
+  "explanation": "MSMEs score higher on job satisfaction, trust and informality. Pay, fringe benefits and formal training are higher in large enterprises."
+ },
+ {
+  "id": "BUA321-036",
+  "topic": "4. Working in MSMEs Compared with Large Enterprises",
+  "question": "Recruitment in micro and small enterprises is mostly done through:",
+  "options": {
+   "A": "Formal channels and recruitment agencies",
+   "B": "Competitive public examinations",
+   "C": "Government employment boards only",
+   "D": "Informal channels and procedures"
+  },
+  "answer": "D",
+  "explanation": "Micro and small firms mostly recruit informally and train on the job. Large enterprises use formal recruitment channels and structured training plans."
+ },
+ {
+  "id": "BUA321-037",
+  "topic": "4. Working in MSMEs Compared with Large Enterprises",
+  "question": "Which theory is used to explain why MSMEs often offer a friendlier environment and closer trust between owners and employees?",
+  "options": {
+   "A": "Stewardship theory",
+   "B": "Agency theory",
+   "C": "Neoclassical theory",
+   "D": "Population ecology"
+  },
+  "answer": "A",
+  "explanation": "Stewardship theory explains how the owner/manager structure and short chain of command bring owners and employees close, building trust and a friendlier environment."
+ },
+ {
+  "id": "BUA321-038",
+  "topic": "4. Working in MSMEs Compared with Large Enterprises",
+  "question": "Brand value as a source of competitive advantage is described as:",
+  "options": {
+   "A": "Almost non-existent in MSMEs but major in large firms",
+   "B": "Equally important in MSMEs and large firms",
+   "C": "Irrelevant to both MSMEs and large firms",
+   "D": "Major in MSMEs but almost non-existent in large firms"
+  },
+  "answer": "A",
+  "explanation": "Brand value is almost non-existent in MSMEs, while it is one of the major sources of competitive advantage for large enterprises, which invest in brand awareness."
+ },
+ {
+  "id": "BUA321-039",
+  "topic": "4. Working in MSMEs Compared with Large Enterprises",
+  "question": "Large enterprises are more likely than MSMEs to suffer 'internal uncertainty', which means:",
+  "options": {
+   "A": "Not knowing at what price their output will sell",
+   "B": "Owners pursuing many personal goals that have nothing to do with profit",
+   "C": "Failing to deliver a product consistently across the organisation",
+   "D": "Lacking any access to external sources of finance"
+  },
+  "answer": "C",
+  "explanation": "Internal uncertainty is the inability to deliver a product or service consistently throughout the organisation, often because top decisions are not fully implemented. It is linked to large, hierarchical firms."
+ },
+ {
+  "id": "BUA321-040",
+  "topic": "4. Working in MSMEs Compared with Large Enterprises",
+  "question": "Regarding innovation, MSMEs are more likely to:",
+  "options": {
+   "A": "Invest heavily in formal research and development",
+   "B": "Avoid all forms of non-technological innovation",
+   "C": "Wait for large firms to adopt innovations first",
+   "D": "Commercialise innovations and be market-driven"
+  },
+  "answer": "D",
+  "explanation": "MSMEs are more likely to commercialise innovations, and innovative MSMEs are market-driven rather than research-driven. They rarely invest in formal R&D, which large firms do heavily."
+ },
+ {
+  "id": "BUA321-041",
+  "topic": "4. Working in MSMEs Compared with Large Enterprises",
+  "question": "How do MSMEs gain political influence in Nigeria?",
+  "options": {
+   "A": "Mainly by joining associations such as NASME and NASSI",
+   "B": "They cannot gain any political influence at all",
+   "C": "Mainly by individual lobbying, as each firm is very powerful",
+   "D": "Mainly through full compliance being enforced on them"
+  },
+  "answer": "A",
+  "explanation": "Individually MSMEs have very little political influence, but in groups or associations such as NASME and NASSI they can lobby for policies that create an enabling environment."
+ },
+ {
+  "id": "BUA321-042",
+  "topic": "4. Working in MSMEs Compared with Large Enterprises",
+  "question": "The investment policy of micro and small businesses is to:",
+  "options": {
+   "A": "Buy land and buildings before starting any operations",
+   "B": "Invest mainly in national brand advertising campaigns",
+   "C": "Invest heavily in machinery to achieve cost leadership",
+   "D": "Invest minimally in fixed capital that has few other uses"
+  },
+  "answer": "D",
+  "explanation": "Micro and small firms invest minimally in fixed capital that cannot easily be converted to other uses, so they can respond to market changes. Large firms invest heavily in fixed assets to gain economies of scale."
+ },
+ {
+  "id": "BUA321-043",
+  "topic": "4. Working in MSMEs Compared with Large Enterprises",
+  "question": "The propensity to implement health and safety regulations is:",
+  "options": {
+   "A": "Lower in MSMEs and higher in large enterprises",
+   "B": "The same in MSMEs and large enterprises",
+   "C": "Higher in MSMEs and lower in large enterprises",
+   "D": "Not required in large enterprises"
+  },
+  "answer": "A",
+  "explanation": "MSMEs have a lower propensity to implement health and safety regulations, while large enterprises show stricter adherence."
+ },
+ {
+  "id": "BUA321-044",
+  "topic": "4. Working in MSMEs Compared with Large Enterprises",
+  "question": "Why do large enterprises usually control market prices in their industries?",
+  "options": {
+   "A": "Mostly through economies of scale",
+   "B": "Because they rely on internal finance",
+   "C": "Because they pay lower wages than MSMEs",
+   "D": "Because they avoid formal training"
+  },
+  "answer": "A",
+  "explanation": "Large enterprises control market prices mostly through economies of scale, which lower their costs. MSMEs have minimal control over price."
+ },
+ {
+  "id": "BUA321-045",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "A business that buys goods at wholesale and sells them at retail without changing their form is a:",
+  "options": {
+   "A": "Hybrid business",
+   "B": "Manufacturing business",
+   "C": "Service business",
+   "D": "Merchandising business"
+  },
+  "answer": "D",
+  "explanation": "A merchandising business is a 'buy and sell' business that resells products without changing them. A manufacturer transforms materials into new products."
+ },
+ {
+  "id": "BUA321-046",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "The key difference between a service enterprise and a manufacturing enterprise is:",
+  "options": {
+   "A": "The tangibility of their output",
+   "B": "Whether they make a profit",
+   "C": "The number of owners they have",
+   "D": "Whether they are registered with the CAC"
+  },
+  "answer": "A",
+  "explanation": "Manufacturers produce physical goods that can be seen and touched, while service firms produce intangible output such as consultancy, training or maintenance."
+ },
+ {
+  "id": "BUA321-047",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "Which feature of a sole proprietorship means the owner's personal property can be used to pay business debts?",
+  "options": {
+   "A": "Perpetual succession",
+   "B": "Separate legal personality",
+   "C": "Unlimited liability",
+   "D": "Limited liability"
+  },
+  "answer": "C",
+  "explanation": "A sole proprietor has unlimited liability: if business assets are not enough, personal property can be used to pay business debts."
+ },
+ {
+  "id": "BUA321-048",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "A partner who contributes capital and shares profits but takes no part in day-to-day management is a(n):",
+  "options": {
+   "A": "Active partner",
+   "B": "Partner by holding out",
+   "C": "Sleeping (dormant) partner",
+   "D": "Nominal partner"
+  },
+  "answer": "C",
+  "explanation": "A sleeping or dormant partner contributes capital and shares profits and losses but does not take part in daily management. A nominal partner only lends his or her name."
+ },
+ {
+  "id": "BUA321-049",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "In a cooperative society, members elect the managing committee on the basis of:",
+  "options": {
+   "A": "One member, one vote",
+   "B": "One share, one vote",
+   "C": "The size of each member's capital",
+   "D": "Appointment by the government"
+  },
+  "answer": "A",
+  "explanation": "Cooperatives are managed democratically: each member has one vote, whatever the number of shares held."
+ },
+ {
+  "id": "BUA321-050",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "Under CAMA 2020, the minimum issued share capital of a private company is:",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦10,000",
+   "C": "₦100,000",
+   "D": "₦500,000"
+  },
+  "answer": "C",
+  "explanation": "CAMA 2020 sets the minimum issued share capital at ₦100,000 for a private company and ₦2,000,000 for a public company."
+ },
+ {
+  "id": "BUA321-051",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "Under CAMA 2020, which statement about forming a private company is correct?",
+  "options": {
+   "A": "At least two persons must form a private company",
+   "B": "Only foreign investors can form a private company",
+   "C": "One person can form a private company",
+   "D": "At least seven persons must form a private company"
+  },
+  "answer": "C",
+  "explanation": "CAMA 2020 allows one person to form a private company. A public company needs at least two members."
+ },
+ {
+  "id": "BUA321-052",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "Under CAMA 2020, a limited partnership (LP):",
+  "options": {
+   "A": "Must have at least fifty partners and a company secretary",
+   "B": "Can only be formed by a single sole proprietor",
+   "C": "Is a separate legal body whose partners are never personally liable",
+   "D": "Has no separate legal personality and needs a general and a limited partner"
+  },
+  "answer": "D",
+  "explanation": "An LP has no separate legal personality and needs at least one general partner (fully liable) and one limited partner (liable up to their contribution), with a maximum of 20 partners. The LLP is the separate legal body."
+ },
+ {
+  "id": "BUA321-053",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "A freelance graphic designer who is not an employee and is paid per job by several firms is a(n):",
+  "options": {
+   "A": "Franchisor",
+   "B": "Sleeping partner",
+   "C": "Independent contractor",
+   "D": "Nominal partner"
+  },
+  "answer": "C",
+  "explanation": "An independent contractor is self-employed, not an employee of any organisation, and is paid for services rendered, often to several organisations at once."
+ },
+ {
+  "id": "BUA321-054",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "Which of these is a feature of a start-up or new business?",
+  "options": {
+   "A": "It is an existing business that has simply changed its trading name",
+   "B": "It is a new branch of an existing business",
+   "C": "It is a subsidiary of an existing company",
+   "D": "It was not acquired from others and has its own unique name"
+  },
+  "answer": "D",
+  "explanation": "A new business was not acquired from others and has its own unique name. It also did not exist before, is legally independent, and is not a branch, subsidiary, change of location or change of name."
+ },
+ {
+  "id": "BUA321-055",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "Which of these is an advantage of buying a franchise compared with starting a new business?",
+  "options": {
+   "A": "Full freedom to change the product and brand",
+   "B": "Training and guidance from the franchisor",
+   "C": "Not having to pay any fees or royalties",
+   "D": "Freedom from any outside control"
+  },
+  "answer": "B",
+  "explanation": "Franchisees receive training and guidance, brand-name appeal, a proven track record and help with finance. The costs are fees and royalties and the franchisor's control."
+ },
+ {
+  "id": "BUA321-056",
+  "topic": "5. Forms of MSMEs and an Overview of Start-ups",
+  "question": "A start-up that branches off from a larger parent company to become its own entity is called a(n):",
+  "options": {
+   "A": "Small business start-up",
+   "B": "Offshoot start-up",
+   "C": "Social start-up",
+   "D": "Buyable start-up"
+  },
+  "answer": "B",
+  "explanation": "Offshoot start-ups branch off from larger parent companies. Buyable start-ups are built to be bought out, and social start-ups are non-profits funded by grants and donors."
+ },
+ {
+  "id": "BUA321-057",
+  "topic": "6. Building the Business Plan and Conducting Feasibility Analysis",
+  "question": "Which of these is NOT part of the rationale (purpose) of a business plan?",
+  "options": {
+   "A": "Helping to determine the viability of the venture",
+   "B": "Guiding the entrepreneur in organising activities",
+   "C": "Serving as a tool for obtaining finance",
+   "D": "Guaranteeing that the business will make a profit"
+  },
+  "answer": "D",
+  "explanation": "Guaranteeing profit is not a purpose of a business plan; no plan can guarantee profit. A business plan helps determine viability, guides the entrepreneur and serves as a tool for obtaining finance."
+ },
+ {
+  "id": "BUA321-058",
+  "topic": "6. Building the Business Plan and Conducting Feasibility Analysis",
+  "question": "A feasibility study is best described as:",
+  "options": {
+   "A": "An analysis of a business idea to determine its viability",
+   "B": "A legal document for registering a company",
+   "C": "A detailed roadmap for implementing a chosen venture",
+   "D": "A record of a business's past financial results"
+  },
+  "answer": "A",
+  "explanation": "A feasibility study analyses an idea to answer 'should we proceed?'. The business plan is the roadmap prepared after the venture is found feasible."
+ },
+ {
+  "id": "BUA321-059",
+  "topic": "6. Building the Business Plan and Conducting Feasibility Analysis",
+  "question": "Which statement correctly contrasts a feasibility study with a business plan?",
+  "options": {
+   "A": "The plan is always prepared before the feasibility study",
+   "B": "The study investigates alternatives; the plan deals with one",
+   "C": "Both deal with only one alternative and are identical",
+   "D": "The plan investigates alternatives; the study deals with one"
+  },
+  "answer": "B",
+  "explanation": "The feasibility study is an investigating function that analyses several alternatives and is done first. The business plan is a planning function that deals with one chosen alternative."
+ },
+ {
+  "id": "BUA321-060",
+  "topic": "6. Building the Business Plan and Conducting Feasibility Analysis",
+  "question": "Checking the demand for the product, the target market, competitors and the marketing mix is part of:",
+  "options": {
+   "A": "Financial feasibility",
+   "B": "Market feasibility",
+   "C": "Legal feasibility",
+   "D": "Management feasibility"
+  },
+  "answer": "B",
+  "explanation": "Market feasibility covers demand, target market and customers, competitors (SWOT), the marketing mix and competitive strategy."
+ },
+ {
+  "id": "BUA321-061",
+  "topic": "6. Building the Business Plan and Conducting Feasibility Analysis",
+  "question": "Although it appears first in a business plan, the executive summary is written last because:",
+  "options": {
+   "A": "It must be approved by the CAC first",
+   "B": "It contains only the detailed financial statements and ratios",
+   "C": "Investors never read it",
+   "D": "It draws from and summarises all the other sections"
+  },
+  "answer": "D",
+  "explanation": "The executive summary synthesises the important information from all the other sections, so it can only be written after they are prepared."
+ },
+ {
+  "id": "BUA321-062",
+  "topic": "6. Building the Business Plan and Conducting Feasibility Analysis",
+  "question": "Who makes the go/no-go decision about a proposed business?",
+  "options": {
+   "A": "The feasibility study itself",
+   "B": "The project leaders",
+   "C": "The equipment supplier",
+   "D": "The feasibility consultant"
+  },
+  "answer": "B",
+  "explanation": "The go/no-go decision is the point of no return. It is not the role of the feasibility study or the consultant to decide; the project leaders decide, using the study and consultants' input."
+ },
+ {
+  "id": "BUA321-063",
+  "topic": "6. Building the Business Plan and Conducting Feasibility Analysis",
+  "question": "The final step in conducting a feasibility study is to:",
+  "options": {
+   "A": "Conduct a preliminary analysis",
+   "B": "Conduct a market survey",
+   "C": "Prepare a projected income statement",
+   "D": "Make a go/no-go decision"
+  },
+  "answer": "D",
+  "explanation": "The seven steps begin with a preliminary analysis and end with the go/no-go decision, after reviewing and analysing all the data."
+ },
+ {
+  "id": "BUA321-064",
+  "topic": "6. Building the Business Plan and Conducting Feasibility Analysis",
+  "question": "In the 4 Ps of project conception, 'Partner' refers to:",
+  "options": {
+   "A": "The technology used to make the product",
+   "B": "The shape, size and nature of the product",
+   "C": "A technical or financial collaborator",
+   "D": "The location of the plant"
+  },
+  "answer": "C",
+  "explanation": "The 4 Ps are Product (shape, size, nature), Process (technology), Place (location of the plant) and Partner (technical or financial collaborator)."
+ },
+ {
+  "id": "BUA321-065",
+  "topic": "6. Building the Business Plan and Conducting Feasibility Analysis",
+  "question": "The '3 Ms' an entrepreneur must get right when setting up an MSME are:",
+  "options": {
+   "A": "Men, money and markets",
+   "B": "Money, markets and management",
+   "C": "Machinery, marketing and money",
+   "D": "Men, machinery and materials"
+  },
+  "answer": "D",
+  "explanation": "The 3 Ms are Men (manpower), Machinery and Materials. Getting them right, and timed properly, is a key step in setting up the unit."
+ },
+ {
+  "id": "BUA321-066",
+  "topic": "6. Building the Business Plan and Conducting Feasibility Analysis",
+  "question": "An entrepreneur budgets the owner's salary of ₦200,000 a month for 2 months, wages of ₦255,000 a month for 3 months, annual rent of ₦1,500,000, equipment of ₦2,000,000, starting inventory of ₦800,000 and licences of ₦35,000. The total cash needed to start is:",
+  "options": {
+   "A": "₦4,790,000",
+   "B": "₦5,755,000",
+   "C": "₦5,500,000",
+   "D": "₦4,700,000"
+  },
+  "answer": "C",
+  "explanation": "Salary = 200,000 × 2 = ₦400,000; wages = 255,000 × 3 = ₦765,000. Total = 400,000 + 765,000 + 1,500,000 + 2,000,000 + 800,000 + 35,000 = ₦5,500,000. Using only one month of salary and wages understates the cash needed."
+ },
+ {
+  "id": "BUA321-067",
+  "topic": "6. Building the Business Plan and Conducting Feasibility Analysis",
+  "question": "Which of these is one of the five things market research gathers data on?",
+  "options": {
+   "A": "The colour of the company letterhead",
+   "B": "The founder's school results",
+   "C": "The number of directors on the board",
+   "D": "The appropriate price to charge"
+  },
+  "answer": "D",
+  "explanation": "The appropriate price to charge is one of the five areas. Market research also covers who will buy, the size of the potential market, the distribution channel and the promotion approach."
+ },
+ {
+  "id": "BUA321-068",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "Early-stage entrepreneurs are generally unable to get bank loans mainly because they:",
+  "options": {
+   "A": "Have too many tangible assets",
+   "B": "Lack collateral to secure the loan",
+   "C": "Prefer to pay very high interest",
+   "D": "Are not allowed to open bank accounts"
+  },
+  "answer": "B",
+  "explanation": "Banks want collateral; a new venture has few tangible assets the bank could sell if it failed. So bank debt is not counted as an early-stage source, though it matters for established firms."
+ },
+ {
+  "id": "BUA321-069",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "Funding a business with personal savings, overdrafts and credit cards, and cutting costs by working from home, is called:",
+  "options": {
+   "A": "Venture capital",
+   "B": "Private equity",
+   "C": "Bootstrapping",
+   "D": "Factoring"
+  },
+  "answer": "C",
+  "explanation": "Bootstrapping covers all personal means of funding without outside or PE finance, plus ways of minimising start-up costs such as working from home and borrowing equipment."
+ },
+ {
+  "id": "BUA321-070",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "The main advantage of bootstrapping is that the entrepreneur:",
+  "options": {
+   "A": "Gives up no ownership or equity in the venture",
+   "B": "Never pays interest on any borrowing",
+   "C": "Can grow without any limit at all",
+   "D": "Receives free advice from venture capitalists"
+  },
+  "answer": "A",
+  "explanation": "Bootstrapping lets the entrepreneur keep full ownership. Its limits are that growth must be held in check and high-interest credit card and overdraft debt can build up quickly."
+ },
+ {
+  "id": "BUA321-071",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "Funding from founder, family and friends, often informal and called 'love money', is known as:",
+  "options": {
+   "A": "Invoice discounting",
+   "B": "3F funding",
+   "C": "Seed capital",
+   "D": "Mezzanine finance"
+  },
+  "answer": "B",
+  "explanation": "3F stands for Founder, Family and Friends. It is often informal, and parents may not expect repayment, hence 'love money'."
+ },
+ {
+  "id": "BUA321-072",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "High-net-worth individuals who invest privately in unquoted companies and are the principal source of seed and start-up capital are:",
+  "options": {
+   "A": "Commercial banks",
+   "B": "Private equity funds",
+   "C": "Business angels",
+   "D": "Factors"
+  },
+  "answer": "C",
+  "explanation": "Business angels are wealthy informal investors in unquoted firms and the principal source of seed and start-up capital. PE funds invest in mature businesses."
+ },
+ {
+  "id": "BUA321-073",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "Which statement about private equity (PE) funds is correct?",
+  "options": {
+   "A": "They invest only in companies listed on an exchange",
+   "B": "They focus on mature firms and often take majority stakes",
+   "C": "They mainly fund ideas at the prototype stage",
+   "D": "They usually take small minority stakes in start-ups"
+  },
+  "answer": "B",
+  "explanation": "PE funds invest in existing, mature businesses, use equity and debt, and often take a majority or 100% stake to turn the company around. Business angels and VCs usually take minority stakes."
+ },
+ {
+  "id": "BUA321-074",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "Under leasing, as opposed to hire purchase:",
+  "options": {
+   "A": "Ownership of the asset stays with the lessor",
+   "B": "The business owns the asset after the last payment",
+   "C": "No regular payments are made",
+   "D": "The asset must be land or a building"
+  },
+  "answer": "A",
+  "explanation": "In leasing, ownership always remains with the lessor. In hire purchase, the business becomes the owner once all payments are made."
+ },
+ {
+  "id": "BUA321-075",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "A business sells its unpaid invoices to a third party, which then takes over collecting the debts. This is:",
+  "options": {
+   "A": "Factoring",
+   "B": "Invoice discounting",
+   "C": "Stock finance",
+   "D": "Trade credit"
+  },
+  "answer": "A",
+  "explanation": "Factoring is an outright sale of invoices to a factor, which takes over collection. In invoice discounting the business borrows against invoices but still collects from its debtors."
+ },
+ {
+  "id": "BUA321-076",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "A machine has a cash price of ₦2,400,000. On hire purchase, the buyer pays a deposit of ₦600,000 and 12 monthly instalments of ₦180,000. The hire purchase charge (interest) is:",
+  "options": {
+   "A": "₦2,760,000",
+   "B": "₦360,000",
+   "C": "₦1,800,000",
+   "D": "₦2,160,000"
+  },
+  "answer": "B",
+  "explanation": "HP price = deposit + total instalments = 600,000 + (12 × 180,000) = 600,000 + 2,160,000 = ₦2,760,000. HP charge = HP price − cash price = 2,760,000 − 2,400,000 = ₦360,000."
+ },
+ {
+  "id": "BUA321-077",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "Established small businesses, as distinguished from start-ups, are those that have existed for:",
+  "options": {
+   "A": "Two years or more",
+   "B": "Six months or more",
+   "C": "Twenty years or more",
+   "D": "Ten years or more"
+  },
+  "answer": "A",
+  "explanation": "Established businesses are those in existence for two years and above. They use a wider range of sources, such as asset finance, asset-based finance, term loans, trade credit and credit cards."
+ },
+ {
+  "id": "BUA321-078",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "Which source of finance do both start-ups and established small businesses tend to avoid?",
+  "options": {
+   "A": "Equity finance",
+   "B": "Loans from family and friends",
+   "C": "Trade credit",
+   "D": "Personal savings"
+  },
+  "answer": "A",
+  "explanation": "Both start-ups and established small businesses avoid equity finance, which means giving up part of ownership and control. This fits the pecking order theory."
+ },
+ {
+  "id": "BUA321-079",
+  "topic": "7. Financing MSMEs: Sources, Structure and the Influence of the Economy",
+  "question": "A quick, often convertible loan that helps a company between major funding rounds is a:",
+  "options": {
+   "A": "Term loan",
+   "B": "Mortgage",
+   "C": "Bridge loan",
+   "D": "Trade credit"
+  },
+  "answer": "C",
+  "explanation": "A bridge loan 'bridges the gap' between a company's major funding rounds by providing quick funding."
+ },
+ {
+  "id": "BUA321-080",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "According to Firer, Ross, Westerfield and Jordan, the goal of financial management is to:",
+  "options": {
+   "A": "Maximise the number of employees",
+   "B": "Maximise the wealth of the firm's owners",
+   "C": "Minimise the taxes paid to government",
+   "D": "Maximise the firm's market share at any cost"
+  },
+  "answer": "B",
+  "explanation": "The goal of financial management is to maximise the wealth of the firm's owners, creating and maintaining the economic value of the business."
+ },
+ {
+  "id": "BUA321-081",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "The balance sheet is best described as a statement of a firm's:",
+  "options": {
+   "A": "Assets, liabilities and capital at a particular date",
+   "B": "Sales targets and marketing plans for the next three years",
+   "C": "Cash receipts and payments made each month",
+   "D": "Income and expenses over a whole year"
+  },
+  "answer": "A",
+  "explanation": "The balance sheet summarises assets, liabilities and capital at a point in time. The profit and loss statement covers a period, and the cash flow statement shows sources and uses of cash."
+ },
+ {
+  "id": "BUA321-082",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "A firm has total assets of ₦74,663 and total liabilities of ₦49,748. Its capital (owner's equity) is:",
+  "options": {
+   "A": "₦49,748",
+   "B": "₦74,663",
+   "C": "₦124,411",
+   "D": "₦24,915"
+  },
+  "answer": "D",
+  "explanation": "Capital = total assets − total liabilities = 74,663 − 49,748 = ₦24,915."
+ },
+ {
+  "id": "BUA321-083",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "A firm has current assets of ₦900,000, including inventory of ₦300,000, and current liabilities of ₦450,000. Its quick ratio is:",
+  "options": {
+   "A": "2.67 : 1",
+   "B": "2.00 : 1",
+   "C": "1.33 : 1",
+   "D": "0.33 : 1"
+  },
+  "answer": "C",
+  "explanation": "Quick ratio = (current assets − inventories) ÷ current liabilities = (900,000 − 300,000) ÷ 450,000 = 1.33 : 1. Without deducting inventory you get the current ratio of 2 : 1."
+ },
+ {
+  "id": "BUA321-084",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "As a convention, the current ratio considered satisfactory is:",
+  "options": {
+   "A": "1 : 2",
+   "B": "1 : 1",
+   "C": "4 : 1",
+   "D": "2 : 1"
+  },
+  "answer": "D",
+  "explanation": "A current ratio of 2 : 1 is conventionally satisfactory. A quick ratio of 1 : 1 is considered acceptable."
+ },
+ {
+  "id": "BUA321-085",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "Net working capital is calculated as:",
+  "options": {
+   "A": "Current assets minus current liabilities",
+   "B": "Total assets minus total liabilities",
+   "C": "Fixed assets minus long-term liabilities",
+   "D": "Current assets divided by current liabilities"
+  },
+  "answer": "A",
+  "explanation": "Net working capital is the difference between current assets and current liabilities. Total assets minus total liabilities gives capital (net worth)."
+ },
+ {
+  "id": "BUA321-086",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "A product sells for ₦20 with a variable cost of ₦12 per unit. Fixed costs are ₦800 a year. The break-even point in units is:",
+  "options": {
+   "A": "67 units",
+   "B": "100 units",
+   "C": "40 units",
+   "D": "600 units"
+  },
+  "answer": "B",
+  "explanation": "Contribution per unit = 20 − 12 = ₦8. Break-even units = fixed cost ÷ contribution = 800 ÷ 8 = 100 units. Check: 100 × ₦8 = ₦800, which just covers fixed costs."
+ },
+ {
+  "id": "BUA321-087",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "Using a contribution margin of 40% and fixed costs of ₦800, the sales needed to earn a target profit of ₦8,000 are:",
+  "options": {
+   "A": "₦22,000",
+   "B": "₦2,000",
+   "C": "₦18,000",
+   "D": "₦20,000"
+  },
+  "answer": "A",
+  "explanation": "Required sales = (fixed cost + target profit) ÷ contribution margin = (800 + 8,000) ÷ 0.4 = ₦22,000. Check: 22,000 × 40% = ₦8,800 contribution, less ₦800 fixed cost = ₦8,000 profit."
+ },
+ {
+  "id": "BUA321-088",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "A bakery starts with ₦8,000,000 of the owner's cash and a ₦20,000,000 bank loan. Start-up costs are ₦25,060,000 and first-month operating costs are ₦433,000. The closing cash balance for the month is:",
+  "options": {
+   "A": "₦7,567,000",
+   "B": "₦2,507,000",
+   "C": "₦2,940,000",
+   "D": "₦27,567,000"
+  },
+  "answer": "B",
+  "explanation": "Closing balance = opening balance + inflows − outflows = 0 + 28,000,000 − 25,060,000 − 433,000 = ₦2,507,000. This becomes the next month's opening balance."
+ },
+ {
+  "id": "BUA321-089",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "Setting a high price when a product is introduced and lowering it gradually as competitors arrive is:",
+  "options": {
+   "A": "Penetration pricing",
+   "B": "Price skimming",
+   "C": "Bundle pricing",
+   "D": "Economy pricing"
+  },
+  "answer": "B",
+  "explanation": "Price skimming sets high introductory prices to profit from early adopters, then lowers prices as competitors appear. Penetration pricing does the opposite, starting low to win share."
+ },
+ {
+  "id": "BUA321-090",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "Pricing a watch at ₦299 instead of ₦300 is an example of:",
+  "options": {
+   "A": "Psychological pricing",
+   "B": "Premium pricing",
+   "C": "Cost-plus pricing",
+   "D": "Price skimming"
+  },
+  "answer": "A",
+  "explanation": "Psychological pricing appeals to emotion: buyers notice the first digit, so ₦299 feels much cheaper than ₦300."
+ },
+ {
+  "id": "BUA321-091",
+  "topic": "8. Financial Management, the Financial Plan and Pricing in MSMEs",
+  "question": "Which pricing strategy is described as risky for small businesses because they lack the sales volume of large companies?",
+  "options": {
+   "A": "Psychological pricing",
+   "B": "Economy pricing",
+   "C": "Price skimming",
+   "D": "Premium pricing"
+  },
+  "answer": "B",
+  "explanation": "Economy pricing keeps prices low by cutting marketing and production costs. It works for large firms with big volumes, but small firms may not make enough profit at such low prices."
+ },
+ {
+  "id": "BUA321-092",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "In Greiner's (1972) growth model, growth through creativity ends in a:",
+  "options": {
+   "A": "Autonomy crisis",
+   "B": "Red tape crisis",
+   "C": "Control crisis",
+   "D": "Leadership crisis"
+  },
+  "answer": "D",
+  "explanation": "In Greiner's model: creativity leads to a leadership crisis, direction to an autonomy crisis, delegation to a control crisis, co-ordination to a red tape crisis, and collaboration to a growth crisis."
+ },
+ {
+  "id": "BUA321-093",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "In Greiner's model, the red tape crisis follows growth through:",
+  "options": {
+   "A": "Creativity",
+   "B": "Co-ordination",
+   "C": "Direction",
+   "D": "Delegation"
+  },
+  "answer": "B",
+  "explanation": "Growth through co-ordination ends in the red tape crisis. Delegation ends in a control crisis, and direction in an autonomy crisis."
+ },
+ {
+  "id": "BUA321-094",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "The growth approach that borrows ideas from biology to explain the birth and death of organisations in a population is:",
+  "options": {
+   "A": "The resource-based view",
+   "B": "The cluster approach",
+   "C": "Population ecology",
+   "D": "Absorptive capacity"
+  },
+  "answer": "C",
+  "explanation": "Population ecology explains organisational birth and death by the richness of resources in the environment and the level of competition (density dependence)."
+ },
+ {
+  "id": "BUA321-095",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "In the 'network position' approach (Burt), a business owner grows by:",
+  "options": {
+   "A": "Avoiding all business networks",
+   "B": "Relying only on family and friends",
+   "C": "Having the largest possible number of contacts",
+   "D": "Bridging structural holes between separate networks"
+  },
+  "answer": "D",
+  "explanation": "The network position approach says growth comes from acting as a bridge across structural holes between networks. Network magnitude stresses size, and network closure stresses strong ties."
+ },
+ {
+  "id": "BUA321-096",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "According to Granovetter, family and friends are examples of:",
+  "options": {
+   "A": "Formal sources",
+   "B": "Strong ties",
+   "C": "Structural holes",
+   "D": "Weak ties"
+  },
+  "answer": "B",
+  "explanation": "Strong ties are family and friends (informal sources). Weak ties are formal or loose contacts such as business acquaintances, suppliers and customers."
+ },
+ {
+  "id": "BUA321-097",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "Marshall's advantages of businesses located in clusters include all of the following EXCEPT:",
+  "options": {
+   "A": "Higher prices charged by local suppliers",
+   "B": "Knowledge spillovers between firms",
+   "C": "Lower transport and warehousing costs",
+   "D": "Access to pools of specialist labour"
+  },
+  "answer": "A",
+  "explanation": "Higher prices charged by local suppliers are not an advantage of clustering. Marshall named three advantages: specialist labour, cost advantage (suppliers and customers nearby) and knowledge spillovers."
+ },
+ {
+  "id": "BUA321-098",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "In the resource-based view, the letters VRIN stand for:",
+  "options": {
+   "A": "Variable, Rare, Independent, Negotiable",
+   "B": "Valuable, Renewable, Inexpensive, Neutral",
+   "C": "Valuable, Rare, Imperfectly imitable, Non-substitutable",
+   "D": "Visible, Reliable, Innovative, Newly created by the firm"
+  },
+  "answer": "C",
+  "explanation": "VRIN resources are valuable, rare, imperfectly imitable and non-substitutable. Such resources explain why some firms grow more than others."
+ },
+ {
+  "id": "BUA321-099",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "A firm's ability to identify, value, acquire, assimilate, transform and use new external knowledge is called:",
+  "options": {
+   "A": "Population ecology",
+   "B": "Network closure",
+   "C": "Absorptive capacity",
+   "D": "Dynamic capabilities"
+  },
+  "answer": "C",
+  "explanation": "Absorptive capacity (Cohen and Levinthal) is about learning from the external environment and depends on prior related knowledge. Dynamic capabilities is the broader ability to use competences to address changing environments."
+ },
+ {
+  "id": "BUA321-100",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "In Scott and Bruce's (1987) managerial stages model, the 'watchdog' management style belongs to the:",
+  "options": {
+   "A": "Growth stage",
+   "B": "Maturity stage",
+   "C": "Inception stage",
+   "D": "Survival stage"
+  },
+  "answer": "B",
+  "explanation": "At maturity the management role is decentralisation with a watchdog style. At inception the style is entrepreneurial and individualistic, with direct supervision."
+ },
+ {
+  "id": "BUA321-101",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "Which entrepreneurial orientation dimension means directly and intensely challenging competitors to improve one's position?",
+  "options": {
+   "A": "Proactiveness",
+   "B": "Autonomy",
+   "C": "Innovativeness",
+   "D": "Competitive aggressiveness"
+  },
+  "answer": "D",
+  "explanation": "Competitive aggressiveness is about how a firm relates to competitors. Proactiveness is about seizing market opportunities, and innovativeness is about new products, services or processes."
+ },
+ {
+  "id": "BUA321-102",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "A Nigerian drinks maker takes a product already popular at home into a neighbouring country where it is new. This best illustrates:",
+  "options": {
+   "A": "Competitive aggressiveness",
+   "B": "Proactiveness",
+   "C": "Risk taking through heavy debt",
+   "D": "Autonomy"
+  },
+  "answer": "B",
+  "explanation": "Proactiveness means taking the initiative to pursue new market opportunities, even with existing products in a new, untapped market. Innovativeness would require a new product or process."
+ },
+ {
+  "id": "BUA321-103",
+  "topic": "9. Growth and Management Strategies for MSMEs",
+  "question": "Coad (2007) found that most studies of business growth explain only about what share of the reasons for growth?",
+  "options": {
+   "A": "75%",
+   "B": "10%",
+   "C": "50%",
+   "D": "90%"
+  },
+  "answer": "B",
+  "explanation": "Coad (2007) found that studies explain only about 10% of growth, leaving about 90% unexplained, which supports the view that growth may be largely a matter of luck."
+ },
+ {
+  "id": "BUA321-104",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "SMEDAN, the main federal agency for promoting MSMEs in Nigeria, was established under an Act of:",
+  "options": {
+   "A": "1986",
+   "B": "1989",
+   "C": "2017",
+   "D": "2003"
+  },
+  "answer": "D",
+  "explanation": "SMEDAN was established by the SMEDAN Act of 2003, with its head office in Abuja. NERFUND was set up in 1989, NDE in 1986, and DBN became operational in 2017."
+ },
+ {
+  "id": "BUA321-105",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "The Bank of Industry (BOI) was formed from the merger of:",
+  "options": {
+   "A": "CBN, SEC and NAFDAC",
+   "B": "NDE, SMEDAN and NEPC",
+   "C": "NBCI, NIDB and NERFUND",
+   "D": "NASME, NASSI and MAN"
+  },
+  "answer": "C",
+  "explanation": "BOI was formed from the Nigerian Bank for Commerce and Industry, the Nigerian Industrial Development Bank and the National Economic Reconstruction Fund. It gives long-term finance at cheaper rates than commercial banks."
+ },
+ {
+  "id": "BUA321-106",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "Which statement about the Development Bank of Nigeria (DBN) is correct?",
+  "options": {
+   "A": "It lends directly to individual MSMEs over the counter",
+   "B": "It was established in 1962 for industrial projects",
+   "C": "It is a wholesale lender that funds MSMEs through banks",
+   "D": "It is an association of small-scale industrialists"
+  },
+  "answer": "C",
+  "explanation": "DBN, operational since 2017, is a wholesale development finance institution. It provides funds through participating financial institutions, which lend to MSMEs; it does not lend directly."
+ },
+ {
+  "id": "BUA321-107",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "Under the SMIEIS (SMEEIS), banks were to set aside each year:",
+  "options": {
+   "A": "20% of their deposits as loans to SMEs",
+   "B": "10% of their annual profit for equity in SMEs",
+   "C": "10% of their total assets as grants to SMEs",
+   "D": "5% of their profit after tax as SME loans"
+  },
+  "answer": "B",
+  "explanation": "10% of their annual profit was to be invested as equity in eligible SMEs, removing the burden of interest. The 2001 guidelines say profit before tax; the CBN's scheme page says profit after tax."
+ },
+ {
+  "id": "BUA321-108",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "Which activity was excluded from funding under the SMIEIS?",
+  "options": {
+   "A": "Trading",
+   "B": "Manufacturing",
+   "C": "Construction",
+   "D": "Agro-allied"
+  },
+  "answer": "A",
+  "explanation": "Trading (merchandising) was excluded, and so were financial services. SMIEIS funds went to the real sector and related services such as agro-allied, IT, manufacturing, education, tourism, solid minerals and construction."
+ },
+ {
+  "id": "BUA321-109",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "The SMIEIS was approved by the Bankers' Committee at its 246th meeting held on:",
+  "options": {
+   "A": "21 December 1999",
+   "B": "10 June 2003",
+   "C": "21 August 2001",
+   "D": "9 January 1990"
+  },
+  "answer": "A",
+  "explanation": "It was approved on 21 December 1999 and formally launched on 21 August 2001."
+ },
+ {
+  "id": "BUA321-110",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "NERFUND, set up in 1989, mainly provided:",
+  "options": {
+   "A": "Medium- to long-term loans to SMEs at low rates",
+   "B": "Free grants to all unemployed graduates",
+   "C": "Insurance cover for small rural farmers",
+   "D": "Equity investment funded from bank profits"
+  },
+  "answer": "A",
+  "explanation": "NERFUND provided medium- to long-term loans (5 to 10 years) at concessionary rates after SAP made credit scarce. It was hurt by naira devaluation and was merged into the Bank of Industry."
+ },
+ {
+  "id": "BUA321-111",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "Under the CBN credit guidelines, the minimum share of bank loans to be allocated to SMEs was raised to 20% in:",
+  "options": {
+   "A": "1979/80",
+   "B": "2002",
+   "C": "1988",
+   "D": "1990"
+  },
+  "answer": "D",
+  "explanation": "The minimum share was 10% in 1979/80, raised to 16% in 1988 and 20% in 1990."
+ },
+ {
+  "id": "BUA321-112",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "Which association, formed in 1971, promotes the patronage of Nigerian-made goods and lobbies for industrial policy?",
+  "options": {
+   "A": "Association of Small Business Owners of Nigeria (ASBON)",
+   "B": "Manufacturers Association of Nigeria (MAN)",
+   "C": "National Association of Small and Medium Enterprises (NASME)",
+   "D": "National Association of Small-scale Industrialists (NASSI)"
+  },
+  "answer": "B",
+  "explanation": "MAN was formed in 1971 as a national industrial association that promotes Nigerian-made goods and acts as a pressure group. NASME dates from 1996 and NASSI from 1978."
+ },
+ {
+  "id": "BUA321-113",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "Under the Nigeria Tax Act 2025, a small company pays companies income tax at:",
+  "options": {
+   "A": "30%",
+   "B": "20%",
+   "C": "4%",
+   "D": "0%"
+  },
+  "answer": "D",
+  "explanation": "0%: from 1 January 2026 a small company (gross turnover of ₦100 million or less and fixed assets not exceeding ₦250 million) pays companies income tax at 0%, although it must still file returns. A business providing professional services cannot be a small company (Nigeria Tax Act 2025, s.202)."
+ },
+ {
+  "id": "BUA321-114",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "Which of these is a lingering problem of the SME sub-sector in Nigeria?",
+  "options": {
+   "A": "Multiple taxes and a plethora of regulatory agencies",
+   "B": "Excellent electricity and road networks",
+   "C": "Too much cheap long-term finance offered by commercial banks",
+   "D": "An oversupply of skilled manpower"
+  },
+  "answer": "A",
+  "explanation": "The lingering problems include an overbearing regulatory environment with many agencies and multiple taxes, as well as poor infrastructure, skills shortages and constrained access to finance."
+ },
+ {
+  "id": "BUA321-115",
+  "topic": "10. Government Policies and Agencies Responsible for MSMEs in Nigeria",
+  "question": "Which Nigerian institution, set up in 1956 at Oshodi, promotes industrial research and development?",
+  "options": {
+   "A": "RMRDC",
+   "B": "SMEDAN",
+   "C": "FIIRO",
+   "D": "NEPC"
+  },
+  "answer": "C",
+  "explanation": "The Federal Institute of Industrial Research, Oshodi (FIIRO) was set up in 1956 to promote industrial research and development, and is responsive to MSMEs."
+ }
+]

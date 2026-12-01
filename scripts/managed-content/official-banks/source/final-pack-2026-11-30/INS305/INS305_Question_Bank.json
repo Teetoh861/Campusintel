@@ -1,0 +1,1822 @@
+[
+ {
+  "id": "INS305-001",
+  "topic": "1. Revision of Tort Law: Tort, Contract and Legislation",
+  "question": "Under Winfield's definition, tortious liability arises from the breach of a duty that is:",
+  "options": {
+   "A": "Fixed by the agreement of the parties",
+   "B": "Owed only to the state and enforced by criminal prosecution",
+   "C": "Created by a trust deed for named beneficiaries",
+   "D": "Primarily fixed by law and owed to persons generally"
+  },
+  "answer": "D",
+  "explanation": "Winfield said tortious liability arises from the breach of a duty primarily fixed by law, owed towards persons generally, and redressable by an action for unliquidated damages. A duty fixed by agreement is contractual."
+ },
+ {
+  "id": "INS305-002",
+  "topic": "1. Revision of Tort Law: Tort, Contract and Legislation",
+  "question": "The main remedy for a tort is:",
+  "options": {
+   "A": "Unliquidated damages fixed by the court",
+   "B": "A fine paid to the government",
+   "C": "Liquidated damages agreed in advance by the parties",
+   "D": "Imprisonment of the wrongdoer"
+  },
+  "answer": "A",
+  "explanation": "Tort damages are unliquidated: the court fixes the amount. Liquidated damages are agreed in advance, usually in a contract; fines and imprisonment are criminal penalties."
+ },
+ {
+  "id": "INS305-003",
+  "topic": "1. Revision of Tort Law: Tort, Contract and Legislation",
+  "question": "English law came to Nigeria as received English law. This includes statutes of general application in force in England on:",
+  "options": {
+   "A": "1 January 1900",
+   "B": "1 January 1914",
+   "C": "1 October 1963",
+   "D": "1 October 1960"
+  },
+  "answer": "A",
+  "explanation": "Received English law consists of the common law, the doctrines of equity and the statutes of general application in force in England on 1 January 1900. A later English statute is not part of Nigerian law."
+ },
+ {
+  "id": "INS305-004",
+  "topic": "1. Revision of Tort Law: Tort, Contract and Legislation",
+  "question": "Which of the following torts is actionable per se (without proof of damage)?",
+  "options": {
+   "A": "Trespass to land",
+   "B": "Private nuisance",
+   "C": "Slander in the ordinary case",
+   "D": "Negligence"
+  },
+  "answer": "A",
+  "explanation": "Trespass to land is actionable per se, as are the other forms of trespass and libel. Negligence, private nuisance and ordinary slander need proof of damage."
+ },
+ {
+  "id": "INS305-005",
+  "topic": "1. Revision of Tort Law: Tort, Contract and Legislation",
+  "question": "A fair business rival opens a cheaper shop next door and takes many of your customers. You cannot sue because this is an example of:",
+  "options": {
+   "A": "Res ipsa loquitur",
+   "B": "Volenti non fit injuria",
+   "C": "Damnum sine injuria",
+   "D": "Injuria sine damno"
+  },
+  "answer": "C",
+  "explanation": "Damnum sine injuria is damage without legal injury: a loss that is not actionable because no legal right was infringed. Fair competition causes loss but infringes no right. Injuria sine damno is the opposite: a right infringed without loss."
+ },
+ {
+  "id": "INS305-006",
+  "topic": "1. Revision of Tort Law: Tort, Contract and Legislation",
+  "question": "A paying patient injured by a careless doctor may sue both in contract and in negligence. This is known as:",
+  "options": {
+   "A": "Concurrent liability",
+   "B": "Joint tortfeasance",
+   "C": "Strict liability",
+   "D": "Vicarious liability"
+  },
+  "answer": "A",
+  "explanation": "Concurrent liability means the same facts give rise to liability in both contract and tort. Vicarious liability is liability for another person's tort."
+ },
+ {
+  "id": "INS305-007",
+  "topic": "1. Revision of Tort Law: Tort, Contract and Legislation",
+  "question": "To succeed in an action for breach of statutory duty, the claimant must show, among other things, that:",
+  "options": {
+   "A": "The statute was meant to protect a class of persons that includes him",
+   "B": "The defendant acted with malice towards him personally",
+   "C": "The defendant had first been convicted of a criminal offence under the statute",
+   "D": "He had a contract with the person who broke the duty"
+  },
+  "answer": "A",
+  "explanation": "The claimant must show the statute imposed a duty, was meant to protect a class of persons including him (and give a civil remedy), was broken, and that the breach caused damage of the kind the statute aimed to prevent. No conviction, malice or contract is needed."
+ },
+ {
+  "id": "INS305-008",
+  "topic": "1. Revision of Tort Law: Tort, Contract and Legislation",
+  "question": "Which statement about the aim of damages is correct?",
+  "options": {
+   "A": "Tort damages restore the position before the wrong was done",
+   "B": "Contract damages restore the position before any agreement was made",
+   "C": "Both kinds of damages are meant mainly to punish",
+   "D": "Tort damages give the claimant the benefit of his bargain"
+  },
+  "answer": "A",
+  "explanation": "Tort damages aim to put the claimant back in the position he was in before the wrong. Contract damages aim to give the claimant the benefit of the bargain (expectation). Neither aims mainly to punish."
+ },
+ {
+  "id": "INS305-009",
+  "topic": "1. Revision of Tort Law: Tort, Contract and Legislation",
+  "question": "Liability policies usually exclude liability assumed under contract:",
+  "options": {
+   "A": "In every case, even where liability exists anyway",
+   "B": "Unless the liability would have attached anyway",
+   "C": "Only where the contract is made with a government",
+   "D": "Only where the claim is for bodily injury or death"
+  },
+  "answer": "B",
+  "explanation": "Policies usually exclude liability the insured accepts under a contract unless it would have attached anyway in the absence of the contract. Liability that exists under the general law is still covered."
+ },
+ {
+  "id": "INS305-010",
+  "topic": "1. Revision of Tort Law: Tort, Contract and Legislation",
+  "question": "Special damages in a tort claim are:",
+  "options": {
+   "A": "Exact money losses up to trial, such as medical bills and lost wages",
+   "B": "A small token sum awarded where a right was infringed but no loss followed",
+   "C": "Compensation for pain, suffering and loss of amenity",
+   "D": "Damages meant to punish an outrageous defendant"
+  },
+  "answer": "A",
+  "explanation": "Special damages are exact money losses up to trial, such as medical bills and lost wages, and must be specifically proved. Pain and suffering are general damages; a token sum is nominal damages; punishment is exemplary damages."
+ },
+ {
+  "id": "INS305-011",
+  "topic": "1. Revision of Tort Law: Tort, Contract and Legislation",
+  "question": "Many liability policies exclude fines, penalties and exemplary damages mainly because:",
+  "options": {
+   "A": "They are usually too small to be worth the cost of handling, so insurers ignore them",
+   "B": "They can only arise from breach of contract, which liability policies never cover",
+   "C": "They punish rather than compensate, and insuring them may be against public policy",
+   "D": "They are paid by the state on the insured's behalf, so no indemnity is needed"
+  },
+  "answer": "C",
+  "explanation": "Fines, penalties and exemplary damages punish rather than compensate, and insuring them can be against public policy, so they are commonly excluded."
+ },
+ {
+  "id": "INS305-012",
+  "topic": "2. Negligence",
+  "question": "The four elements a claimant must prove in negligence are:",
+  "options": {
+   "A": "Duty, malice, publication and special damage",
+   "B": "Possession, entry, intention and actual loss",
+   "C": "Duty, breach, causation and damage that is not too remote",
+   "D": "Offer, acceptance, consideration and intention to create legal relations"
+  },
+  "answer": "C",
+  "explanation": "Negligence requires a duty of care, breach of that duty, causation of the damage, and damage that is not too remote (of a reasonably foreseeable kind)."
+ },
+ {
+  "id": "INS305-013",
+  "topic": "2. Negligence",
+  "question": "The case that established a manufacturer's duty of care to the ultimate consumer and Lord Atkin's neighbour principle is:",
+  "options": {
+   "A": "Hedley Byrne v Heller (1964)",
+   "B": "Caparo Industries v Dickman (1990)",
+   "C": "Rylands v Fletcher (1868)",
+   "D": "Donoghue v Stevenson (1932)"
+  },
+  "answer": "D",
+  "explanation": "Donoghue v Stevenson (1932), the snail in the ginger beer case, set out the manufacturer's duty to the ultimate consumer and the neighbour principle."
+ },
+ {
+  "id": "INS305-014",
+  "topic": "2. Negligence",
+  "question": "The three-stage test for a duty of care in Caparo v Dickman (1990) asks whether there is:",
+  "options": {
+   "A": "Control, integration into the business, and economic reality of the work",
+   "B": "Intention to harm, malice towards the claimant, and publication",
+   "C": "Accumulation of a dangerous thing, its escape, and non-natural use of land",
+   "D": "Foreseeability, proximity, and whether a duty is fair, just and reasonable"
+  },
+  "answer": "D",
+  "explanation": "Caparo asks whether damage was reasonably foreseeable, whether there was proximity, and whether it is fair, just and reasonable to impose a duty."
+ },
+ {
+  "id": "INS305-015",
+  "topic": "2. Negligence",
+  "question": "In Bolton v Stone (1951), a cricket ball had been hit out of the ground about six times in some 30 years. The club was not negligent because:",
+  "options": {
+   "A": "The chance of harm was very small",
+   "B": "The ball was owned by a third party",
+   "C": "The claimant had consented to the risk",
+   "D": "Cricket is an activity of great social value"
+  },
+  "answer": "A",
+  "explanation": "Bolton v Stone shows that the lower the likelihood of harm, the less care is needed. The risk was so small that a reasonable person would not have taken further precautions."
+ },
+ {
+  "id": "INS305-016",
+  "topic": "2. Negligence",
+  "question": "Paris v Stepney Borough Council (1951), where a worker blind in one eye was not given goggles, illustrates that the standard of care rises with:",
+  "options": {
+   "A": "The defendant's own experience",
+   "B": "The social value of the activity",
+   "C": "The cost of precautions",
+   "D": "The seriousness of the possible harm"
+  },
+  "answer": "D",
+  "explanation": "Paris v Stepney shows that greater possible harm needs greater care. Losing his good eye would leave the worker totally blind, so goggles were required."
+ },
+ {
+  "id": "INS305-017",
+  "topic": "2. Negligence",
+  "question": "Under the Bolam test (1957), a doctor is not negligent if he acts in accordance with:",
+  "options": {
+   "A": "A practice accepted as proper by a responsible body of medical opinion",
+   "B": "Whatever the reasonable layman with no medical training would expect of him",
+   "C": "The best possible practice used by the leading specialists anywhere in the world",
+   "D": "The wishes of the patient as written down in the hospital's records"
+  },
+  "answer": "A",
+  "explanation": "Bolam judges a professional by the standard of the ordinary skilled member of the profession: acting in line with a practice accepted as proper by a responsible body of medical opinion is not negligent."
+ },
+ {
+  "id": "INS305-018",
+  "topic": "2. Negligence",
+  "question": "In Barnett v Chelsea and Kensington Hospital Management Committee (1969), the hospital was not liable because:",
+  "options": {
+   "A": "The patient was contributorily negligent",
+   "B": "The patient would have died even with proper treatment",
+   "C": "The doctor owed the patient no duty of care",
+   "D": "The claim was brought well outside the limitation period"
+  },
+  "answer": "B",
+  "explanation": "Barnett illustrates the 'but for' test: the man would have died of arsenic poisoning even if the doctor had examined him, so the breach did not cause the death."
+ },
+ {
+  "id": "INS305-019",
+  "topic": "2. Negligence",
+  "question": "The Wagon Mound (No 1) (1961) decided that a defendant in negligence is liable only for damage that:",
+  "options": {
+   "A": "Is a direct result of the act, however unforeseeable",
+   "B": "Is of a kind that was reasonably foreseeable",
+   "C": "Falls below a fixed money limit",
+   "D": "Was intended by the defendant"
+  },
+  "answer": "B",
+  "explanation": "The Wagon Mound (No 1) set the remoteness test: liability is only for damage of a reasonably foreseeable kind. Fire damage from the oil spill was not foreseeable."
+ },
+ {
+  "id": "INS305-020",
+  "topic": "2. Negligence",
+  "question": "Which of these is NOT a condition for applying res ipsa loquitur?",
+  "options": {
+   "A": "The defendant admitted fault soon after the accident",
+   "B": "The thing that caused harm was under the defendant's control",
+   "C": "The accident would not normally happen without negligence",
+   "D": "The actual cause of the accident is unknown"
+  },
+  "answer": "A",
+  "explanation": "Res ipsa loquitur needs control by the defendant, an accident that would not normally happen without negligence, and an unknown actual cause. An admission of fault is not required; if fault were admitted, the doctrine would not be needed."
+ },
+ {
+  "id": "INS305-021",
+  "topic": "2. Negligence",
+  "question": "Hedley Byrne v Heller (1964) is important to professional indemnity insurance because it held that:",
+  "options": {
+   "A": "Pure economic loss is never recoverable in tort, whatever the relationship",
+   "B": "Professionals are strictly liable for all advice they give, even when they take all reasonable care",
+   "C": "Banks can never be sued in negligence over the credit references they give",
+   "D": "A duty of care can arise for negligent advice where there is a special relationship and reliance"
+  },
+  "answer": "D",
+  "explanation": "Hedley Byrne held that a duty of care can arise for negligent misstatements causing financial loss where there is a special relationship and reasonable reliance. Such claims are the core of PI insurance. The bank escaped only because of its disclaimer."
+ },
+ {
+  "id": "INS305-022",
+  "topic": "2. Negligence",
+  "question": "Under the eggshell skull rule, a defendant who causes some foreseeable harm to an unusually vulnerable victim is:",
+  "options": {
+   "A": "Liable only for what an ordinary person would have suffered",
+   "B": "Liable only if he knew of the victim's weakness",
+   "C": "Liable for the full extent of the harm suffered",
+   "D": "Not liable at all because the harm was unusual"
+  },
+  "answer": "C",
+  "explanation": "The defendant takes the victim as he finds him and is liable for the full extent of the harm once some harm of a foreseeable kind occurs (Smith v Leech Brain & Co (1962))."
+ },
+ {
+  "id": "INS305-023",
+  "topic": "3. Nuisance and Trespass",
+  "question": "Private nuisance is best defined as:",
+  "options": {
+   "A": "An unreasonable interference with a person's use or enjoyment of land",
+   "B": "Any act or omission that affects the comfort or convenience of a class of the public",
+   "C": "A direct and intentional entry onto another's land",
+   "D": "A false statement that harms a person's business"
+  },
+  "answer": "A",
+  "explanation": "Private nuisance is an unlawful (unreasonable) interference with a person's use or enjoyment of land. Direct entry is trespass; affecting a class of the public is public nuisance."
+ },
+ {
+  "id": "INS305-024",
+  "topic": "3. Nuisance and Trespass",
+  "question": "St Helen's Smelting Co v Tipping (1865) shows that, where a nuisance causes physical damage to property:",
+  "options": {
+   "A": "Only public nuisance can be claimed",
+   "B": "The character of the locality is not a defence",
+   "C": "The claimant must prove malice",
+   "D": "Damages are limited to nominal damages"
+  },
+  "answer": "B",
+  "explanation": "In St Helen's Smelting, fumes from a copper smelter damaged the claimant's trees. Where there is physical damage to property, the character of the locality is not a defence."
+ },
+ {
+  "id": "INS305-025",
+  "topic": "3. Nuisance and Trespass",
+  "question": "A private person can sue in tort for a public nuisance only if he:",
+  "options": {
+   "A": "Owns or rents land right next to the place of the nuisance",
+   "B": "Has first reported the matter to the police and the local council",
+   "C": "Suffers special damage beyond that of the public generally",
+   "D": "Can show that the defendant created the nuisance deliberately"
+  },
+  "answer": "C",
+  "explanation": "Public nuisance is a crime. A private person may sue in tort only if he suffers special (particular) damage over and above that suffered by the public generally."
+ },
+ {
+  "id": "INS305-026",
+  "topic": "3. Nuisance and Trespass",
+  "question": "A factory owner argues that the claimant moved next to the noisy factory long after it opened. In nuisance this argument:",
+  "options": {
+   "A": "Reduces the damages by half automatically, as shared responsibility",
+   "B": "Is a defence for public nuisance but not for private nuisance",
+   "C": "Is a complete defence, known in law as the defence of prescription",
+   "D": "Is no defence: coming to the nuisance does not bar the claim"
+  },
+  "answer": "D",
+  "explanation": "Coming to the nuisance is no defence (Sturges v Bridgman (1879)). Prescription is a different defence based on long use."
+ },
+ {
+  "id": "INS305-027",
+  "topic": "3. Nuisance and Trespass",
+  "question": "In Hunter v Canary Wharf Ltd (1997), the court confirmed that to sue in private nuisance the claimant generally needs:",
+  "options": {
+   "A": "A contract with the defendant",
+   "B": "Proof of bodily injury",
+   "C": "An interest in the land affected",
+   "D": "A criminal conviction of the defendant"
+  },
+  "answer": "C",
+  "explanation": "Hunter v Canary Wharf confirmed that a claimant in private nuisance generally needs an interest in the land, such as an owner or a tenant in possession."
+ },
+ {
+  "id": "INS305-028",
+  "topic": "3. Nuisance and Trespass",
+  "question": "Trespass differs from nuisance mainly because trespass is:",
+  "options": {
+   "A": "Always a crime as well as a tort",
+   "B": "Limited to interference with goods",
+   "C": "Direct and actionable per se",
+   "D": "Indirect and needs proof of damage"
+  },
+  "answer": "C",
+  "explanation": "Trespass is a direct interference and is actionable per se. Nuisance is usually indirect and private nuisance needs proof of damage."
+ },
+ {
+  "id": "INS305-029",
+  "topic": "3. Nuisance and Trespass",
+  "question": "In Kelsen v Imperial Tobacco Co (1957), an advertising sign projecting over the claimant's shop was held to be:",
+  "options": {
+   "A": "A private nuisance needing proof of damage",
+   "B": "A public nuisance only",
+   "C": "A lawful use because no harm was done",
+   "D": "A trespass to the claimant's airspace"
+  },
+  "answer": "D",
+  "explanation": "Kelsen held that the projecting sign was a trespass to the claimant's airspace. Trespass to land includes intrusion into airspace at a height that interferes with ordinary use."
+ },
+ {
+  "id": "INS305-030",
+  "topic": "3. Nuisance and Trespass",
+  "question": "Raising a clenched fist at a person standing close by, so that he reasonably fears an immediate blow, is the tort of:",
+  "options": {
+   "A": "False imprisonment",
+   "B": "Assault",
+   "C": "Battery",
+   "D": "Nuisance"
+  },
+  "answer": "B",
+  "explanation": "Assault is an act causing reasonable apprehension of immediate unlawful force. Battery is the actual application of force (Stephens v Myers (1830))."
+ },
+ {
+  "id": "INS305-031",
+  "topic": "3. Nuisance and Trespass",
+  "question": "In Tuberville v Savage (1669), there was no assault because:",
+  "options": {
+   "A": "The claimant was not present at the time",
+   "B": "The defendant actually struck the claimant",
+   "C": "The defendant's words showed he would not strike",
+   "D": "The defendant was acting in self-defence"
+  },
+  "answer": "C",
+  "explanation": "The defendant put his hand on his sword but said he would not take such language if it were not assize-time. His words showed he would not strike, so there was no assault."
+ },
+ {
+  "id": "INS305-032",
+  "topic": "3. Nuisance and Trespass",
+  "question": "For false imprisonment to be committed, the restraint of the claimant must be:",
+  "options": {
+   "A": "For at least twenty-four hours",
+   "B": "Known to the claimant at the time",
+   "C": "Partial, blocking only one exit",
+   "D": "Complete, with no reasonable way out"
+  },
+  "answer": "D",
+  "explanation": "False imprisonment needs complete restraint of the claimant's freedom of movement without lawful justification. If there is a reasonable way out, it is not false imprisonment; the claimant need not know of it at the time, and there is no minimum duration."
+ },
+ {
+  "id": "INS305-033",
+  "topic": "3. Nuisance and Trespass",
+  "question": "A public liability policy pays damages for an accidental nuisance, but it normally does not pay:",
+  "options": {
+   "A": "The legal costs of defending the claim with consent",
+   "B": "Damages for injury caused by the nuisance",
+   "C": "The cost of obeying an injunction, such as soundproofing a factory",
+   "D": "The claimant's damages for physical damage to his land and buildings"
+  },
+  "answer": "C",
+  "explanation": "Liability policies pay damages and related costs. The cost of complying with an injunction, such as soundproofing, is not damages for injury or damage, so it is not covered."
+ },
+ {
+  "id": "INS305-034",
+  "topic": "4. Defamation: Libel and Slander",
+  "question": "The test of a defamatory statement in Sim v Stretch (1936) is whether it tends to:",
+  "options": {
+   "A": "Upset the claimant and his close family members, whatever others think",
+   "B": "Cause the claimant to lose money or customers within a year of publication",
+   "C": "Break a contract or business agreement that exists between the claimant and the defendant",
+   "D": "Lower the claimant in the estimation of right-thinking members of society generally"
+  },
+  "answer": "D",
+  "explanation": "Sim v Stretch asks whether the words tend to lower the claimant in the estimation of right-thinking members of society generally. Hurt feelings alone are not the test."
+ },
+ {
+  "id": "INS305-035",
+  "topic": "4. Defamation: Libel and Slander",
+  "question": "The main difference between libel and slander is that libel is:",
+  "options": {
+   "A": "In permanent form and actionable per se",
+   "B": "Always a crime and never a tort",
+   "C": "Only possible against companies",
+   "D": "Spoken and needs proof of special damage"
+  },
+  "answer": "A",
+  "explanation": "Libel is defamation in permanent form (writing, print, pictures, online posts) and is actionable per se. Slander is in transient form and generally needs proof of special damage."
+ },
+ {
+  "id": "INS305-036",
+  "topic": "4. Defamation: Libel and Slander",
+  "question": "A defamatory post on a Facebook page is most likely to be treated as:",
+  "options": {
+   "A": "Slander, because it is informal",
+   "B": "Libel, because it is in permanent form",
+   "C": "No tort at all, because it is on social media",
+   "D": "Injurious falsehood, because it is online"
+  },
+  "answer": "B",
+  "explanation": "An online post is in permanent form, so it is treated as libel."
+ },
+ {
+  "id": "INS305-037",
+  "topic": "4. Defamation: Libel and Slander",
+  "question": "For defamation, 'publication' means communication of the statement to:",
+  "options": {
+   "A": "A newspaper, radio station or TV broadcaster",
+   "B": "At least one person other than the claimant",
+   "C": "A court, the police or another public authority",
+   "D": "The claimant personally, face to face"
+  },
+  "answer": "B",
+  "explanation": "Publication is communication to at least one person other than the claimant. Words said only to the claimant are not published."
+ },
+ {
+  "id": "INS305-038",
+  "topic": "4. Defamation: Libel and Slander",
+  "question": "Words that look harmless but are defamatory because of facts known to those who hear them are defamatory by:",
+  "options": {
+   "A": "Fair comment",
+   "B": "Innuendo",
+   "C": "Malice",
+   "D": "Privilege"
+  },
+  "answer": "B",
+  "explanation": "Innuendo is a defamatory meaning that arises from extra facts known to the listeners, such as knowing that a building someone entered is a brothel."
+ },
+ {
+  "id": "INS305-039",
+  "topic": "4. Defamation: Libel and Slander",
+  "question": "Which of these slanders is actionable without proof of special damage?",
+  "options": {
+   "A": "Calling a guest rude and badly behaved at a party",
+   "B": "Saying a colleague is very bad at playing football",
+   "C": "Saying a doctor is a quack who is unfit to practise",
+   "D": "Saying a neighbour keeps an untidy compound"
+  },
+  "answer": "C",
+  "explanation": "Imputing unfitness or dishonesty in a person's office, profession, calling or trade is one of the exceptions where slander is actionable per se. The other examples would need special damage, if they were defamatory at all."
+ },
+ {
+  "id": "INS305-040",
+  "topic": "4. Defamation: Libel and Slander",
+  "question": "The defence of justification in defamation succeeds where the defendant proves that the statement was:",
+  "options": {
+   "A": "Substantially true",
+   "B": "Made in court",
+   "C": "Made without malice",
+   "D": "An honest opinion"
+  },
+  "answer": "A",
+  "explanation": "Justification means the statement is substantially true. Truth is a complete defence whatever the motive."
+ },
+ {
+  "id": "INS305-041",
+  "topic": "4. Defamation: Libel and Slander",
+  "question": "Statements made by witnesses in judicial proceedings are protected by:",
+  "options": {
+   "A": "Qualified privilege, which malice defeats",
+   "B": "Innocent dissemination",
+   "C": "Fair comment on a matter of public interest",
+   "D": "Absolute privilege, even if false and malicious"
+  },
+  "answer": "D",
+  "explanation": "Statements in judicial proceedings are covered by absolute privilege: no action lies even if they are false and malicious."
+ },
+ {
+  "id": "INS305-042",
+  "topic": "4. Defamation: Libel and Slander",
+  "question": "Qualified privilege and fair comment are both defeated by proof that the defendant:",
+  "options": {
+   "A": "Was a professional writer",
+   "B": "Was actuated by malice",
+   "C": "Repeated the words once",
+   "D": "Did not name the claimant"
+  },
+  "answer": "B",
+  "explanation": "Malice, meaning using the occasion for an improper purpose or knowing the statement is false, defeats both qualified privilege and fair comment."
+ },
+ {
+  "id": "INS305-043",
+  "topic": "4. Defamation: Libel and Slander",
+  "question": "Defamation is generally not covered by a public liability policy because:",
+  "options": {
+   "A": "Defamation claims never involve legal costs or any award of damages",
+   "B": "Only individuals, and never businesses or companies, can ever be sued for defamation in court",
+   "C": "Defamation is always deliberate and criminal, so it can never be insured",
+   "D": "Public liability covers bodily injury and property damage, not injury to reputation"
+  },
+  "answer": "D",
+  "explanation": "Public liability covers legal liability for bodily injury and damage to property. Defamation harms reputation, so it is covered under PI defamation extensions or media liability instead."
+ },
+ {
+  "id": "INS305-044",
+  "topic": "4. Defamation: Libel and Slander",
+  "question": "A professional indemnity policy's libel and slander extension usually covers defamation that is:",
+  "options": {
+   "A": "Punished by a criminal fine imposed by a court on the insured",
+   "B": "Committed deliberately by the insured to harm a business competitor",
+   "C": "Repeated by the insured after the insurer refused its consent",
+   "D": "Unintentional and committed in the conduct of the professional business"
+  },
+  "answer": "D",
+  "explanation": "PI defamation extensions cover unintentional libel and slander in the conduct of the professional business. Deliberate or malicious statements, continued publication against the insurer's wishes and fines are excluded."
+ },
+ {
+  "id": "INS305-045",
+  "topic": "5. Master and Servant, Classification of Liability and Vicarious Liability",
+  "question": "The contract between an employer and an independent contractor is a:",
+  "options": {
+   "A": "Contract of service",
+   "B": "Contract for services",
+   "C": "Contract of indemnity",
+   "D": "Contract of apprenticeship"
+  },
+  "answer": "B",
+  "explanation": "An independent contractor works under a contract for services. An employee works under a contract of service."
+ },
+ {
+  "id": "INS305-046",
+  "topic": "5. Master and Servant, Classification of Liability and Vicarious Liability",
+  "question": "The test that asks whether the employer controls not only what is done but how it is done is the:",
+  "options": {
+   "A": "Control test",
+   "B": "Close connection test",
+   "C": "Integration test",
+   "D": "Multiple test"
+  },
+  "answer": "A",
+  "explanation": "The control test, the oldest test (Yewens v Noakes (1880)), asks whether the employer controls both what is done and how. It is weak for skilled staff."
+ },
+ {
+  "id": "INS305-047",
+  "topic": "5. Master and Servant, Classification of Liability and Vicarious Liability",
+  "question": "Ready Mixed Concrete (South East) Ltd v Minister of Pensions (1968) is associated with the:",
+  "options": {
+   "A": "Multiple (economic reality) test",
+   "B": "Control test only",
+   "C": "Rule in Rylands v Fletcher",
+   "D": "Neighbour principle"
+  },
+  "answer": "A",
+  "explanation": "Ready Mixed Concrete used the multiple or economic reality test, looking at control, payment, tools, financial risk and mutual obligations together."
+ },
+ {
+  "id": "INS305-048",
+  "topic": "5. Master and Servant, Classification of Liability and Vicarious Liability",
+  "question": "In Wilsons and Clyde Coal Co Ltd v English (1938), the employer's duty was described as a duty to provide:",
+  "options": {
+   "A": "High wages, paid annual leave, medical cover and a generous retirement pension",
+   "B": "A written contract of employment, a job title and a uniform",
+   "C": "Competent staff, adequate plant and equipment, and a safe system of work",
+   "D": "Life assurance, health insurance cover and an official car"
+  },
+  "answer": "C",
+  "explanation": "The case described the employer's personal, non-delegable duty in three parts: competent fellow employees, adequate plant and equipment, and a safe system of work with supervision."
+ },
+ {
+  "id": "INS305-049",
+  "topic": "5. Master and Servant, Classification of Liability and Vicarious Liability",
+  "question": "Liability under the rule in Rylands v Fletcher is an example of:",
+  "options": {
+   "A": "Absolute liability, where no defence is allowed",
+   "B": "Vicarious liability for an employee",
+   "C": "Strict liability, where some defences remain",
+   "D": "Fault-based liability for intentional acts"
+  },
+  "answer": "C",
+  "explanation": "Rylands v Fletcher imposes strict liability without proof of fault, but defences such as act of God and act of a stranger remain. Absolute liability allows no defence at all."
+ },
+ {
+  "id": "INS305-050",
+  "topic": "5. Master and Servant, Classification of Liability and Vicarious Liability",
+  "question": "Two careless drivers collide and injure a pedestrian. The pedestrian can recover:",
+  "options": {
+   "A": "Only from the driver whom the court finds more at fault",
+   "B": "His whole loss from either driver, but not more than his total loss",
+   "C": "Only half of his loss from each driver, never the whole amount",
+   "D": "Nothing, because the cause of his injury is shared by two different people"
+  },
+  "answer": "B",
+  "explanation": "Joint and several liability lets the claimant recover the whole loss from any one of the wrongdoers, but not more than his total loss. The one who pays may seek contribution from the other."
+ },
+ {
+  "id": "INS305-051",
+  "topic": "5. Master and Servant, Classification of Liability and Vicarious Liability",
+  "question": "Which is NOT one of the requirements for an employer's vicarious liability?",
+  "options": {
+   "A": "A tort was committed by the employee",
+   "B": "There was an employer and employee relationship",
+   "C": "The employer personally approved the wrongful act",
+   "D": "The tort was committed in the course of employment"
+  },
+  "answer": "C",
+  "explanation": "The requirements are a tort by the employee, an employment relationship and a tort committed in the course of employment. The employer need not be at fault or approve the act; that is what makes the liability vicarious."
+ },
+ {
+  "id": "INS305-052",
+  "topic": "5. Master and Servant, Classification of Liability and Vicarious Liability",
+  "question": "In Century Insurance Co v Northern Ireland Road Transport Board (1942), a tanker driver threw away a lit match while delivering petrol. The employer was:",
+  "options": {
+   "A": "Liable, because it was a careless way of doing his job",
+   "B": "Not liable, because the driver was on a frolic of his own",
+   "C": "Not liable, because smoking was outside the job",
+   "D": "Liable only if it had told him he could smoke"
+  },
+  "answer": "A",
+  "explanation": "The employer was liable: the driver was delivering petrol, his job, and lighting a cigarette was a careless way of doing it, so it was in the course of employment."
+ },
+ {
+  "id": "INS305-053",
+  "topic": "5. Master and Servant, Classification of Liability and Vicarious Liability",
+  "question": "Limpus v London General Omnibus Co (1862), where a driver raced a rival bus against orders, shows that:",
+  "options": {
+   "A": "Employers are never liable for accidents caused by racing on the road",
+   "B": "An express prohibition by the employer always protects it from vicarious liability",
+   "C": "A forbidden mode of doing an authorised act is still in the course of employment",
+   "D": "Only the driver, and never the bus company, can be sued for the accident"
+  },
+  "answer": "C",
+  "explanation": "The prohibition related to the way the job was done, not its scope. Racing was a wrongful mode of doing the authorised act of driving, so the employer was liable."
+ },
+ {
+  "id": "INS305-054",
+  "topic": "5. Master and Servant, Classification of Liability and Vicarious Liability",
+  "question": "The 'close connection' test for vicarious liability was laid down in:",
+  "options": {
+   "A": "Joel v Morison (1834)",
+   "B": "Bolton v Stone (1951)",
+   "C": "Lister v Hesley Hall Ltd (2001)",
+   "D": "Donoghue v Stevenson (1932)"
+  },
+  "answer": "C",
+  "explanation": "Lister v Hesley Hall held the employer liable because the warden's wrongs were so closely connected with his duties that it was fair to hold the employer liable."
+ },
+ {
+  "id": "INS305-055",
+  "topic": "5. Master and Servant, Classification of Liability and Vicarious Liability",
+  "question": "In Lister v Romford Ice and Cold Storage Co Ltd (1957), the employer's insurer:",
+  "options": {
+   "A": "Was barred from any recovery by the limitation period",
+   "B": "Was held liable to pay punitive damages to the negligent employee",
+   "C": "Refused to pay the injured employee anything at all",
+   "D": "Recovered, through subrogation, from the negligent employee"
+  },
+  "answer": "D",
+  "explanation": "The insurer, exercising subrogation in the employer's name, recovered an indemnity from the lorry driver whose negligence had injured a fellow employee. Insurers have since generally agreed not to pursue employees except for collusion or wilful misconduct."
+ },
+ {
+  "id": "INS305-056",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "Volenti non fit injuria succeeds only where the claimant:",
+  "options": {
+   "A": "Knew of the risk, even though he never actually agreed to run it himself",
+   "B": "Was injured while trying to rescue someone in danger",
+   "C": "Freely and voluntarily agreed to run the risk with full knowledge",
+   "D": "Was partly careless for his own safety at the time"
+  },
+  "answer": "C",
+  "explanation": "Volenti needs free and voluntary agreement to run the risk with full knowledge of it. Knowledge alone is not consent (Smith v Baker (1891))."
+ },
+ {
+  "id": "INS305-057",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "In Smith v Baker & Sons (1891), the defence of volenti failed because:",
+  "options": {
+   "A": "The worker knew of the risk but had not agreed to run it",
+   "B": "The claim was brought too late and was statute-barred",
+   "C": "The worker had signed a written waiver of all his rights",
+   "D": "The employer had no knowledge of how the crane was used"
+  },
+  "answer": "A",
+  "explanation": "The quarry worker knew stones were swung over his head, but knowledge of a risk is not consent to it, so volenti failed."
+ },
+ {
+  "id": "INS305-058",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "A court assesses a claimant's full damages at ₦8,000,000 and finds him 25% to blame for not wearing a seat belt. The damages payable are:",
+  "options": {
+   "A": "₦6,000,000",
+   "B": "₦7,500,000",
+   "C": "₦2,000,000",
+   "D": "₦8,000,000"
+  },
+  "answer": "A",
+  "explanation": "Damages payable are full damages × (100% − claimant's share). The reduction is 25% × ₦8,000,000 = ₦2,000,000, so the claimant receives ₦8,000,000 − ₦2,000,000 = ₦6,000,000."
+ },
+ {
+  "id": "INS305-059",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "A claimant's damages are assessed at ₦12,000,000 and he is found 40% to blame. How much does he receive?",
+  "options": {
+   "A": "₦12,000,000",
+   "B": "₦7,200,000",
+   "C": "₦8,000,000",
+   "D": "₦4,800,000"
+  },
+  "answer": "B",
+  "explanation": "Reduction = 40% × ₦12,000,000 = ₦4,800,000. Damages payable = ₦12,000,000 − ₦4,800,000 = ₦7,200,000. The ₦4,800,000 figure is the reduction, not the award."
+ },
+ {
+  "id": "INS305-060",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "In Nigeria, apportionment of damages for contributory negligence applies through:",
+  "options": {
+   "A": "State legislation, such as the Lagos Law Reform (Torts) Law",
+   "B": "The Nigerian Insurance Industry Reform Act 2025",
+   "C": "The Employee's Compensation Act 2010",
+   "D": "The English Law Reform (Contributory Negligence) Act 1945 as received law"
+  },
+  "answer": "A",
+  "explanation": "Apportionment applies in Nigeria through state legislation, such as the Law Reform (Torts) Law in Lagos State. The English 1945 Act is a post-1900 statute and is not part of Nigerian law."
+ },
+ {
+  "id": "INS305-061",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "In Cope v Sharpe (1912), a gamekeeper burnt heather on another's land to stop a fire spreading. His defence to trespass was:",
+  "options": {
+   "A": "Act of God",
+   "B": "Volenti non fit injuria",
+   "C": "Necessity",
+   "D": "Statutory authority"
+  },
+  "answer": "C",
+  "explanation": "Necessity is a reasonable act to prevent a greater harm in a real emergency. It was a defence to trespass in Cope v Sharpe."
+ },
+ {
+  "id": "INS305-062",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "Which of these is generally NOT a defence in tort?",
+  "options": {
+   "A": "Statutory authority",
+   "B": "Necessity",
+   "C": "Inevitable accident",
+   "D": "Mistake"
+  },
+  "answer": "D",
+  "explanation": "Mistake is generally not a defence: a person who enters land believing it to be his own still commits trespass. The others are recognised general defences."
+ },
+ {
+  "id": "INS305-063",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "The defence based on the maxim ex turpi causa non oritur actio, applied in Pitts v Hunt (1991), is:",
+  "options": {
+   "A": "Act of God",
+   "B": "Necessity",
+   "C": "Illegality",
+   "D": "Consent"
+  },
+  "answer": "C",
+  "explanation": "Ex turpi causa is the illegality defence: a claimant may be barred where his claim arises from his own serious illegal act, as with the pillion passenger in Pitts v Hunt."
+ },
+ {
+  "id": "INS305-064",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "Under the English Limitation Act 1980, the general period for a personal injury claim is:",
+  "options": {
+   "A": "1 year from the act",
+   "B": "3 years from accrual or the date of knowledge",
+   "C": "12 years from the injury in all cases",
+   "D": "6 years from the date of the contract"
+  },
+  "answer": "B",
+  "explanation": "Under the English Limitation Act 1980, personal injury claims must be brought within 3 years from accrual or the claimant's date of knowledge, if later. This is English law; Nigerian periods depend on each state's Limitation Law."
+ },
+ {
+  "id": "INS305-065",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "Under the English Limitation Act 1980, the limitation period for defamation is:",
+  "options": {
+   "A": "1 year",
+   "B": "6 years",
+   "C": "15 years",
+   "D": "3 years"
+  },
+  "answer": "A",
+  "explanation": "Defamation has a 1-year period under the English Limitation Act 1980. General tort claims have 6 years and personal injury 3 years."
+ },
+ {
+  "id": "INS305-066",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "Which statement about limitation periods in Nigeria is correct?",
+  "options": {
+   "A": "All tort claims in Nigeria must be brought within one year",
+   "B": "Each state has its own Limitation Law, so periods vary",
+   "C": "The English Limitation Act 1980 applies in every state",
+   "D": "There is no limitation of actions in Nigerian law"
+  },
+  "answer": "B",
+  "explanation": "The English 1980 Act is not Nigerian law. Each state has its own Limitation Law (with federal statutes for some claims), so periods vary and must be checked."
+ },
+ {
+  "id": "INS305-067",
+  "topic": "6. Defences in Tort and Limitation of Actions",
+  "question": "Long-tail liability claims cause difficulty for insurers mainly because:",
+  "options": {
+   "A": "They are always excluded from cover by law in every country",
+   "B": "They emerge many years later, so reserving and pricing are hard",
+   "C": "They are always small, numerous and cheap to settle",
+   "D": "They can only arise under property policies, never under liability policies"
+  },
+  "answer": "B",
+  "explanation": "Long-tail claims (disease, latent defects, professional negligence) emerge years later, so reserving (including IBNR), inflation and tracing old policies are hard. This helped lead to claims-made covers."
+ },
+ {
+  "id": "INS305-068",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "Which is NOT an element of liability under Rylands v Fletcher?",
+  "options": {
+   "A": "Escape from the defendant's land",
+   "B": "Accumulation of something likely to do mischief if it escapes",
+   "C": "Proof that the defendant was negligent",
+   "D": "Non-natural use of land"
+  },
+  "answer": "C",
+  "explanation": "Rylands v Fletcher is strict liability: accumulation, likely mischief, non-natural use, escape and foreseeable damage are needed, but negligence need not be proved."
+ },
+ {
+  "id": "INS305-069",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "Cambridge Water Co v Eastern Counties Leather plc (1994) added to the rule in Rylands v Fletcher the requirement that:",
+  "options": {
+   "A": "The escape must cause bodily injury",
+   "B": "The defendant must own the land absolutely",
+   "C": "The claimant must be a public body",
+   "D": "The type of damage must be reasonably foreseeable"
+  },
+  "answer": "D",
+  "explanation": "Cambridge Water held that the type of damage caused by the escape must be reasonably foreseeable."
+ },
+ {
+  "id": "INS305-070",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "Which of these is a defence to liability under Rylands v Fletcher?",
+  "options": {
+   "A": "Act of a stranger over whom the defendant had no control",
+   "B": "That the defendant took great care to keep the thing in",
+   "C": "That the claimant moved there long after the defendant began the activity",
+   "D": "That the thing escaped only once in many years"
+  },
+  "answer": "A",
+  "explanation": "Defences include act of God, act of a stranger, consent, default of the claimant and statutory authority. Taking care is no defence because liability is strict."
+ },
+ {
+  "id": "INS305-071",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "At common law, the keeper of an animal of a dangerous species (ferae naturae), such as a lion, is:",
+  "options": {
+   "A": "Strictly liable for harm it causes",
+   "B": "Liable only under the law of contract",
+   "C": "Never liable if it escapes at night",
+   "D": "Liable only if he knew of its vicious tendency"
+  },
+  "answer": "A",
+  "explanation": "The keeper of a dangerous species is strictly liable. For tame species (mansuetae naturae), liability depends on knowledge of the animal's vicious tendency (scienter), unless negligence is shown."
+ },
+ {
+  "id": "INS305-072",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "A third party injured by a defective product cannot usually sue the seller in contract because:",
+  "options": {
+   "A": "Manufacturers are never liable to anyone who did not buy directly from them",
+   "B": "Products liability exists only under criminal law, not civil law",
+   "C": "Contract claims about products are always statute-barred at once",
+   "D": "Only the buyer can sue in contract, so the third party must use tort"
+  },
+  "answer": "D",
+  "explanation": "A product claim in contract is open only to the buyer. A third party injured by the product must sue in tort, for example in negligence under Donoghue v Stevenson."
+ },
+ {
+  "id": "INS305-073",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "Conversion is best described as:",
+  "options": {
+   "A": "A careless statement of fact causing another person financial loss",
+   "B": "A threat of immediate unlawful force against another person",
+   "C": "Unreasonable interference with a neighbour's use and enjoyment of land",
+   "D": "A wilful dealing with goods inconsistent with the owner's rights"
+  },
+  "answer": "D",
+  "explanation": "Conversion is a wilful dealing with goods in a manner inconsistent with the rights of the owner, denying or asserting a right inconsistent with them."
+ },
+ {
+  "id": "INS305-074",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "A dealer innocently buys a stolen car and sells it on. In conversion, his innocence is:",
+  "options": {
+   "A": "A defence only if he was a licensed dealer",
+   "B": "A complete defence",
+   "C": "A defence only if he paid a fair price",
+   "D": "No defence, because conversion is strict liability"
+  },
+  "answer": "D",
+  "explanation": "Conversion is strict: an innocent mistake is no defence, so an innocent buyer who sells stolen goods commits conversion."
+ },
+ {
+  "id": "INS305-075",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "In Fouldes v Willoughby (1841), a ferry operator put a passenger's horses ashore. This was not conversion because:",
+  "options": {
+   "A": "The horses were not valuable",
+   "B": "He did not deny the owner's title to the horses",
+   "C": "Horses are not goods",
+   "D": "The passenger had not paid his fare"
+  },
+  "answer": "B",
+  "explanation": "Not every interference with goods is conversion. Putting the horses ashore did not deny the owner's title (it could be trespass to goods)."
+ },
+ {
+  "id": "INS305-076",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "Which statement about detinue is correct?",
+  "options": {
+   "A": "It is simply another name for injurious falsehood about goods",
+   "B": "It needs no demand or refusal for the return of the goods",
+   "C": "It was abolished in Nigeria in 1977 along with detinue in English law",
+   "D": "It remains a separate tort in Nigeria, though abolished in England"
+  },
+  "answer": "D",
+  "explanation": "Detinue, the wrongful retention of goods after demand and refusal, was abolished in England in 1977, but that Act does not apply in Nigeria, so detinue remains a separate tort here."
+ },
+ {
+  "id": "INS305-077",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "Derry v Peek (1889) established that the tort of deceit requires:",
+  "options": {
+   "A": "Physical damage to the claimant's goods or land that is caused by the statement itself",
+   "B": "Only a careless statement of fact, even if made in good faith",
+   "C": "A false statement made knowingly, without belief in its truth, or recklessly",
+   "D": "A defamatory statement published to at least one third party"
+  },
+  "answer": "C",
+  "explanation": "Deceit needs dishonesty: a false statement made knowingly, without belief in its truth, or recklessly. Honest belief, even if careless, is not deceit."
+ },
+ {
+  "id": "INS305-078",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "Enticing an opera singer to break her contract to sing at the claimant's theatre, as in Lumley v Gye (1853), is the tort of:",
+  "options": {
+   "A": "Passing off",
+   "B": "Inducing breach of contract",
+   "C": "Injurious falsehood",
+   "D": "Intimidation"
+  },
+  "answer": "B",
+  "explanation": "Lumley v Gye is the leading case on inducing breach of contract: knowingly and intentionally persuading a party to break a contract with the claimant."
+ },
+ {
+  "id": "INS305-079",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "To succeed in passing off, the claimant must show goodwill, a misrepresentation causing confusion, and:",
+  "options": {
+   "A": "Damage to the claimant",
+   "B": "A criminal conviction",
+   "C": "Physical injury",
+   "D": "A written contract with the defendant"
+  },
+  "answer": "A",
+  "explanation": "Passing off requires goodwill, a misrepresentation that causes confusion, and damage to the claimant."
+ },
+ {
+  "id": "INS305-080",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "Liability insurance mainly protects the insured against:",
+  "options": {
+   "A": "Loss of his own income when he is too ill to work",
+   "B": "Loss of or damage to his own buildings, stock, machinery and other property",
+   "C": "The fall in value of his shares and other investments",
+   "D": "Legal liability to pay damages to third parties, plus related costs"
+  },
+  "answer": "D",
+  "explanation": "Liability insurance indemnifies the insured against legal liability to pay damages to third parties, plus related costs. Own property, income and investments are covered by other insurances, if at all."
+ },
+ {
+  "id": "INS305-081",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "Why do liability policies use a limit of indemnity rather than a sum insured?",
+  "options": {
+   "A": "Liability claims are always small",
+   "B": "No one can know in advance how large a liability claim may be",
+   "C": "The law forbids sums insured in liability cover",
+   "D": "The claimant chooses the limit at the time of the claim"
+  },
+  "answer": "B",
+  "explanation": "A sum insured reflects the value of property. In liability insurance no one can know in advance how large a claim may be, so the insurer sets a limit of indemnity."
+ },
+ {
+  "id": "INS305-082",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "Public liability insurance normally excludes injury to the insured's employees because:",
+  "options": {
+   "A": "They fall under employers' liability or the employees' compensation scheme",
+   "B": "Injuries suffered at the workplace do not count as bodily injuries in law at all",
+   "C": "Employees can never sue their own employers for injury at work",
+   "D": "Injuries to employees are always caused deliberately by them"
+  },
+  "answer": "A",
+  "explanation": "Injury to employees is covered by employers' liability insurance or, in Nigeria, the employees' compensation scheme, so public liability covers members of the public instead."
+ },
+ {
+  "id": "INS305-083",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "The limit of indemnity in a public liability policy is usually expressed as:",
+  "options": {
+   "A": "A fixed percentage of the insured's declared annual turnover for the policy year",
+   "B": "One aggregate figure for all claims in the period only",
+   "C": "Any one occurrence, with an unlimited number of occurrences in the period",
+   "D": "The current market value of the insured's business premises"
+  },
+  "answer": "C",
+  "explanation": "Public liability limits are usually any one occurrence, with no limit on the number of occurrences in the period. Products liability adds an aggregate limit."
+ },
+ {
+  "id": "INS305-084",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "Which of the following is normally excluded from a products liability policy?",
+  "options": {
+   "A": "Injury to a consumer caused by the product",
+   "B": "The cost of recalling the defective products",
+   "C": "Damage to a consumer's property caused by the product",
+   "D": "Legal costs of defending a covered claim"
+  },
+  "answer": "B",
+  "explanation": "Product recall costs are excluded (recall is a separate cover). Injury and property damage caused by the product, and defence costs, are the core of products cover."
+ },
+ {
+  "id": "INS305-085",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "A products liability policy usually has a limit any one occurrence and in the aggregate. The aggregate limit protects the insurer against:",
+  "options": {
+   "A": "Claims arising from motor accidents",
+   "B": "A series of claims arising from one defective batch",
+   "C": "Claims made by the insured's own employees",
+   "D": "Inflation in premium rates"
+  },
+  "answer": "B",
+  "explanation": "The aggregate caps all claims in the period, so a defective batch that injures many people cannot produce unlimited payments."
+ },
+ {
+  "id": "INS305-086",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "Professional indemnity insurance covers the insured's civil liability arising from:",
+  "options": {
+   "A": "Injury to the insured's employees at the workplace only",
+   "B": "Deliberate fraud committed by the insured himself or his partners",
+   "C": "Breach of professional duty, such as a negligent act, error or omission",
+   "D": "Damage to the insured's own office equipment and computers caused by fire"
+  },
+  "answer": "C",
+  "explanation": "PI covers civil liability for breach of professional duty, such as negligent acts, errors or omissions, including pure financial loss. The insured's own fraud is excluded."
+ },
+ {
+  "id": "INS305-087",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "Professional indemnity insurance is almost always written on which basis?",
+  "options": {
+   "A": "Reinstatement",
+   "B": "Losses-occurring",
+   "C": "Claims-made",
+   "D": "First loss"
+  },
+  "answer": "C",
+  "explanation": "PI is almost always claims-made: the policy in force when the claim is first made against the insured and notified responds."
+ },
+ {
+  "id": "INS305-088",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "Which extension is commonly found in a professional indemnity policy?",
+  "options": {
+   "A": "Theft of the insured's motor vehicles",
+   "B": "Product recall expenses",
+   "C": "Damage to the insured's own building by fire",
+   "D": "Libel and slander committed unintentionally"
+  },
+  "answer": "D",
+  "explanation": "Common PI extensions include unintentional libel and slander, loss of documents, employee dishonesty and unintentional infringement of intellectual property."
+ },
+ {
+  "id": "INS305-089",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "Under Nigeria's Employee's Compensation Act 2010, the Employees' Compensation Fund is managed by:",
+  "options": {
+   "A": "The Central Bank of Nigeria",
+   "B": "The National Insurance Commission (NAICOM)",
+   "C": "The Nigeria Social Insurance Trust Fund (NSITF)",
+   "D": "The Nigerian Council of Registered Insurance Brokers"
+  },
+  "answer": "C",
+  "explanation": "The Employees' Compensation Fund is managed by the NSITF. The ECA is a no-fault social insurance scheme separate from NIIRA 2025, which NAICOM administers."
+ },
+ {
+  "id": "INS305-090",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "Under the Employee's Compensation Act 2010, an injured employee who claims from the Fund:",
+  "options": {
+   "A": "Must prove his employer was negligent",
+   "B": "Does not have to prove the employer was negligent",
+   "C": "Must first sue his employer in court",
+   "D": "Can claim only if he was a public servant"
+  },
+  "answer": "B",
+  "explanation": "The ECA is a no-fault scheme covering public and private sector employees: the injured employee does not have to prove the employer was negligent."
+ },
+ {
+  "id": "INS305-091",
+  "topic": "8. Forms of Liability Insurance: Public, Products and Professional Indemnity",
+  "question": "Under NIIRA 2025, builders' liability insurance must be taken out for a building of more than one floor:",
+  "options": {
+   "A": "Only after the building is fully completed and first occupied by tenants",
+   "B": "At any time within five years of completing the building",
+   "C": "As soon as the building plan is approved, before construction begins",
+   "D": "Only if the building is to be used as a public building"
+  },
+  "answer": "C",
+  "explanation": "No one may construct a building of more than one floor without insuring liability for construction risks causing bodily injury or loss of life to workers on the site or members of the public. The cover must be taken out as soon as the building plan is approved, before construction begins."
+ },
+ {
+  "id": "INS305-092",
+  "topic": "9. The Regulatory Environment and Liability Contract Wordings",
+  "question": "Contract certainty is achieved by:",
+  "options": {
+   "A": "Agreeing the premium before inception and leaving the wording to be settled later, at the time of the first claim",
+   "B": "Letting the insurer decide the detailed terms after inception and send them when convenient",
+   "C": "Using the word 'certain' in the schedule so that the courts will treat the cover as final",
+   "D": "Complete and final agreement of all terms before the contract starts, with documents issued promptly"
+  },
+  "answer": "D",
+  "explanation": "Contract certainty is the complete and final agreement of all terms between insured and insurer by the time they enter into the contract, with contract documentation provided promptly thereafter."
+ },
+ {
+  "id": "INS305-093",
+  "topic": "9. The Regulatory Environment and Liability Contract Wordings",
+  "question": "Which practice works AGAINST contract certainty?",
+  "options": {
+   "A": "Issuing policy documents promptly",
+   "B": "Agreeing the full policy wording before the risk actually starts",
+   "C": "Using clear schedules and defined terms",
+   "D": "Leaving the cover 'wording to be agreed' after inception"
+  },
+  "answer": "D",
+  "explanation": "Leaving the wording 'to be agreed' after the risk starts creates uncertainty and disputes. The other practices support contract certainty."
+ },
+ {
+  "id": "INS305-094",
+  "topic": "9. The Regulatory Environment and Liability Contract Wordings",
+  "question": "In Nigeria, the regulator of insurance business is:",
+  "options": {
+   "A": "The Prudential Regulation Authority",
+   "B": "The National Insurance Commission (NAICOM)",
+   "C": "The Financial Conduct Authority",
+   "D": "The Nigeria Social Insurance Trust Fund"
+  },
+  "answer": "B",
+  "explanation": "NAICOM regulates insurance in Nigeria under NIIRA 2025. The PRA and FCA are UK regulators; the NSITF runs the employees' compensation scheme."
+ },
+ {
+  "id": "INS305-095",
+  "topic": "9. The Regulatory Environment and Liability Contract Wordings",
+  "question": "The Nigerian Insurance Industry Reform Act (NIIRA) 2025 replaced:",
+  "options": {
+   "A": "The Employee's Compensation Act 2010",
+   "B": "The Insurance Act 2003",
+   "C": "The Companies and Allied Matters Act",
+   "D": "The UK Insurance Act 2015"
+  },
+  "answer": "B",
+  "explanation": "NIIRA 2025 replaced the Insurance Act 2003 as the main law on insurance business in Nigeria."
+ },
+ {
+  "id": "INS305-096",
+  "topic": "9. The Regulatory Environment and Liability Contract Wordings",
+  "question": "Insurance regulation, as distinct from insurance law, mainly refers to:",
+  "options": {
+   "A": "The rules that courts use when they interpret liability policy wordings",
+   "B": "Supervision of insurers and intermediaries by a public authority",
+   "C": "The insured's duty to notify claims",
+   "D": "The calculation of contributory negligence"
+  },
+  "answer": "B",
+  "explanation": "Insurance regulation is the supervision of insurers and intermediaries (licensing, capital, solvency, conduct) by a public authority. Insurance law is the body of rules governing insurance contracts."
+ },
+ {
+  "id": "INS305-097",
+  "topic": "9. The Regulatory Environment and Liability Contract Wordings",
+  "question": "If an insured breaks a condition precedent to the insurer's liability, such as a strict notification clause, the insurer:",
+  "options": {
+   "A": "Must cancel every policy the insured holds",
+   "B": "Must return all premiums ever paid",
+   "C": "Must pay but may claim damages for prejudice",
+   "D": "Can refuse to pay that particular claim"
+  },
+  "answer": "D",
+  "explanation": "Breach of a condition precedent to liability allows the insurer to refuse the claim. Breach of an ordinary (innominate) condition only gives the insurer damages for prejudice."
+ },
+ {
+  "id": "INS305-098",
+  "topic": "9. The Regulatory Environment and Liability Contract Wordings",
+  "question": "Under the UK Insurance Act 2015, a breach of warranty in business insurance:",
+  "options": {
+   "A": "Ends the cover permanently from the date of breach",
+   "B": "Suspends cover until the breach is remedied",
+   "C": "Has no effect at all on the cover",
+   "D": "Makes the contract void from the start"
+  },
+  "answer": "B",
+  "explanation": "The 2015 Act provides that a breach of warranty suspends cover until it is remedied, rather than ending cover for good. It also abolished basis of the contract clauses."
+ },
+ {
+  "id": "INS305-099",
+  "topic": "9. The Regulatory Environment and Liability Contract Wordings",
+  "question": "The rule that an ambiguous term is read against the party who drafted it is called:",
+  "options": {
+   "A": "Contra proferentem",
+   "B": "Ejusdem generis",
+   "C": "Uberrimae fidei",
+   "D": "Res ipsa loquitur"
+  },
+  "answer": "A",
+  "explanation": "Contra proferentem reads a genuinely ambiguous term against the party who drafted it, usually the insurer. It cannot be used to rewrite a clear term."
+ },
+ {
+  "id": "INS305-100",
+  "topic": "9. The Regulatory Environment and Liability Contract Wordings",
+  "question": "A policy covers 'fire, flood, storm or other peril'. Reading 'other peril' to mean other perils of the same kind applies the rule of:",
+  "options": {
+   "A": "Contra proferentem",
+   "B": "Proximate cause",
+   "C": "Ejusdem generis",
+   "D": "Subrogation"
+  },
+  "answer": "C",
+  "explanation": "Ejusdem generis limits general words after a list of specific items to things of the same kind."
+ },
+ {
+  "id": "INS305-101",
+  "topic": "9. The Regulatory Environment and Liability Contract Wordings",
+  "question": "Where a typed endorsement conflicts with the standard printed wording, the courts generally:",
+  "options": {
+   "A": "Ignore both and apply the general law",
+   "B": "Treat the whole policy as void",
+   "C": "Give effect to the typed endorsement",
+   "D": "Give effect to the printed wording"
+  },
+  "answer": "C",
+  "explanation": "Added words, whether typed, written or endorsed, prevail over standard printed words because they show the parties' particular intention."
+ },
+ {
+  "id": "INS305-102",
+  "topic": "9. The Regulatory Environment and Liability Contract Wordings",
+  "question": "In risk management, buying liability insurance is a method of:",
+  "options": {
+   "A": "Risk retention",
+   "B": "Risk avoidance",
+   "C": "Risk transfer",
+   "D": "Risk identification"
+  },
+  "answer": "C",
+  "explanation": "Liability insurance transfers the financial burden of liability to the insurer. Avoidance stops the activity, retention keeps the risk (for example through deductibles), and identification is the first step of risk management."
+ },
+ {
+  "id": "INS305-103",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "A public liability policy has a limit of ₦50,000,000 any one occurrence. In one year there are two separate occurrences costing ₦30,000,000 and ₦45,000,000. How much does the insurer pay in total?",
+  "options": {
+   "A": "₦75,000,000",
+   "B": "₦80,000,000",
+   "C": "₦45,000,000",
+   "D": "₦50,000,000"
+  },
+  "answer": "A",
+  "explanation": "Under an any-one-occurrence limit with no aggregate, each occurrence has its own ₦50,000,000 limit. Both claims are within it, so the insurer pays ₦30,000,000 + ₦45,000,000 = ₦75,000,000."
+ },
+ {
+  "id": "INS305-104",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "A products liability policy has a limit of ₦50,000,000 any one occurrence and in the aggregate. Two separate claims arise in the year: ₦30,000,000 then ₦45,000,000. How much does the insurer pay on the second claim?",
+  "options": {
+   "A": "₦15,000,000",
+   "B": "₦50,000,000",
+   "C": "₦45,000,000",
+   "D": "₦20,000,000"
+  },
+  "answer": "D",
+  "explanation": "The aggregate limit erodes. After paying ₦30,000,000, only ₦50,000,000 − ₦30,000,000 = ₦20,000,000 remains, so the insurer pays ₦20,000,000 on the second claim and the insured bears the other ₦25,000,000."
+ },
+ {
+  "id": "INS305-105",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "Ten people are injured by one defective batch, each claim ₦2,000,000. The deductible is ₦1,000,000 each and every occurrence and the limit is ₦50,000,000. If all claims count as ONE occurrence, how much do insurers pay?",
+  "options": {
+   "A": "₦9,000,000",
+   "B": "₦19,000,000",
+   "C": "₦10,000,000",
+   "D": "₦20,000,000"
+  },
+  "answer": "B",
+  "explanation": "As one occurrence, total claims are 10 × ₦2,000,000 = ₦20,000,000, less one deductible of ₦1,000,000 = ₦19,000,000. If treated as ten occurrences, ten deductibles would apply and insurers would pay only ₦10,000,000."
+ },
+ {
+  "id": "INS305-106",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "Treating many claims as a single occurrence under an aggregation clause generally:",
+  "options": {
+   "A": "Hurts the insured on both deductibles and limits",
+   "B": "Helps the insured on deductibles but can hurt on the limit",
+   "C": "Has no effect on what the insurer pays",
+   "D": "Helps the insured on both deductibles and limits"
+  },
+  "answer": "B",
+  "explanation": "One occurrence means only one deductible (good for the insured) but also only one limit (bad for the insured where total claims exceed it)."
+ },
+ {
+  "id": "INS305-107",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "A sub-limit in a liability policy is:",
+  "options": {
+   "A": "The amount the insured must bear himself on each and every claim under the policy",
+   "B": "A lower limit for a particular type of claim, forming part of the main limit",
+   "C": "An extra amount of cover added on top of the main limit",
+   "D": "The extra premium charged for each extension to the policy"
+  },
+  "answer": "B",
+  "explanation": "A sub-limit is a lower limit for a particular type of claim or cover. It is part of, not in addition to, the main limit."
+ },
+ {
+  "id": "INS305-108",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "A public liability policy has a limit of ₦100,000,000, a sub-limit of ₦10,000,000 for damage to premises rented by the insured, and a deductible of ₦500,000. The insured damages its rented shop, costing ₦14,000,000. How much does the insurer pay?",
+  "options": {
+   "A": "₦9,500,000",
+   "B": "₦13,500,000",
+   "C": "₦14,000,000",
+   "D": "₦10,000,000"
+  },
+  "answer": "D",
+  "explanation": "After the deductible the claim is ₦14,000,000 − ₦500,000 = ₦13,500,000, but the sub-limit caps payment at ₦10,000,000. The insured bears ₦4,000,000 in total."
+ },
+ {
+  "id": "INS305-109",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "A policy has a deductible of ₦1,000,000 each and every claim, with an annual aggregate deductible of ₦3,000,000. Five claims of ₦2,500,000 each occur. How much do insurers pay in total?",
+  "options": {
+   "A": "₦9,500,000",
+   "B": "₦7,500,000",
+   "C": "₦12,500,000",
+   "D": "₦10,000,000"
+  },
+  "answer": "A",
+  "explanation": "The insured bears ₦1,000,000 on each of the first three claims, reaching the ₦3,000,000 aggregate; the last two are paid in full. Insurers pay 3 × ₦1,500,000 + 2 × ₦2,500,000 = ₦9,500,000 (total ₦12,500,000 − ₦3,000,000). Without the aggregate, they would pay only ₦7,500,000."
+ },
+ {
+  "id": "INS305-110",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "Defence costs under a liability policy are usually covered only if they are:",
+  "options": {
+   "A": "Incurred with the insurer's written consent",
+   "B": "Lower than the deductible",
+   "C": "Incurred after judgment has been given",
+   "D": "Paid in cash by the insured first"
+  },
+  "answer": "A",
+  "explanation": "Defence costs are usually covered only if incurred with the insurer's written consent; the insurer normally conducts the defence."
+ },
+ {
+  "id": "INS305-111",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "Under the rule that 'costs follow the event', a defendant who loses a liability claim usually has to pay:",
+  "options": {
+   "A": "A large part of the claimant's legal costs",
+   "B": "Nothing beyond the damages awarded",
+   "C": "Only his own legal costs",
+   "D": "The court's running costs for the year"
+  },
+  "answer": "A",
+  "explanation": "Costs follow the event: the losing party usually pays a large part of the winner's costs. Liability policies cover these claimant's costs."
+ },
+ {
+  "id": "INS305-112",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "A PI policy has a limit of ₦40,000,000, costs inclusive. Damages are ₦32,000,000 and defence costs ₦12,000,000. How much does the insurer pay?",
+  "options": {
+   "A": "₦32,000,000",
+   "B": "₦40,000,000",
+   "C": "₦36,000,000",
+   "D": "₦44,000,000"
+  },
+  "answer": "B",
+  "explanation": "Costs inclusive means defence costs erode the limit. Total ₦32,000,000 + ₦12,000,000 = ₦44,000,000, capped at ₦40,000,000; the insured bears ₦4,000,000. With costs in addition, the insurer would pay ₦44,000,000."
+ },
+ {
+  "id": "INS305-113",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "A policy has a limit of ₦20,000,000, costs in addition, with a proportionate costs clause. Judgment is ₦30,000,000 and defence costs are ₦6,000,000. How much do insurers pay in total?",
+  "options": {
+   "A": "₦24,000,000",
+   "B": "₦26,000,000",
+   "C": "₦36,000,000",
+   "D": "₦20,000,000"
+  },
+  "answer": "A",
+  "explanation": "Insurers pay damages up to the ₦20,000,000 limit, plus defence costs in the proportion the limit bears to the judgment: 20 ÷ 30 × ₦6,000,000 = ₦4,000,000. Total ₦24,000,000; the insured bears ₦12,000,000."
+ },
+ {
+  "id": "INS305-114",
+  "topic": "10. Limits, Sub-limits, Deductibles and Cover for Costs",
+  "question": "Under a 'pay the limit and withdraw' clause, the insurer may:",
+  "options": {
+   "A": "Charge the insured an extra fee for handling the claim right through to the end",
+   "B": "Pay the limit (less amounts already paid) and give up conduct of the claim",
+   "C": "Refuse all further claims once the limit has been reached",
+   "D": "Increase the limit for the remaining claims in the period"
+  },
+  "answer": "B",
+  "explanation": "The insurer may pay the limit, less sums already paid, and give up conduct of the claim, with no liability for costs incurred after that."
+ },
+ {
+  "id": "INS305-115",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "The principle of utmost good faith in insurance is traced to which case, decided by Lord Mansfield?",
+  "options": {
+   "A": "Smith v Baker (1891)",
+   "B": "Derry v Peek (1889)",
+   "C": "Carter v Boehm (1766)",
+   "D": "Rylands v Fletcher (1868)"
+  },
+  "answer": "C",
+  "explanation": "Carter v Boehm (1766), in which Lord Mansfield explained that the insurer relies on the insured's representation of the facts, is the origin of utmost good faith in insurance."
+ },
+ {
+  "id": "INS305-116",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "Under the old common law, the insurer's remedy for a material non-disclosure that induced the contract was to:",
+  "options": {
+   "A": "Add a new exclusion to the policy from the date of discovery",
+   "B": "Charge an additional premium only, and pay the claim",
+   "C": "Avoid the policy from the start, even for innocent non-disclosure",
+   "D": "Reduce the claim in proportion to the premium actually charged for the risk"
+  },
+  "answer": "C",
+  "explanation": "At common law the insurer could avoid the policy from the start, even if the non-disclosure was innocent. This 'all or nothing' rule is what proportionate remedies and innocent non-disclosure clauses address."
+ },
+ {
+  "id": "INS305-117",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "The duty of fair presentation for business insurance was introduced by:",
+  "options": {
+   "A": "The Nigerian Insurance Industry Reform Act 2025",
+   "B": "The Employee's Compensation Act 2010",
+   "C": "The UK Limitation Act 1980",
+   "D": "The UK Insurance Act 2015"
+  },
+  "answer": "D",
+  "explanation": "The duty of fair presentation comes from the UK Insurance Act 2015, in force from 12 August 2016. It is UK law, studied because London-market wordings are drafted around it."
+ },
+ {
+  "id": "INS305-118",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "Which of these is part of a fair presentation under the UK Insurance Act 2015?",
+  "options": {
+   "A": "Disclosing only the facts the insurer asks about in its form",
+   "B": "Sending the insurer every document and file the company holds, unsorted and unindexed",
+   "C": "Disclosing every fact that reduces the risk being insured",
+   "D": "Disclosing material circumstances in a reasonably clear and accessible way"
+  },
+  "answer": "D",
+  "explanation": "A fair presentation discloses material circumstances (or enough to put the insurer on notice), in a reasonably clear and accessible manner, with substantially correct representations. Data dumping is not fair presentation, and facts that diminish the risk need not be disclosed."
+ },
+ {
+  "id": "INS305-119",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "For a company, what the insured 'knows' for fair presentation purposes includes what is known to:",
+  "options": {
+   "A": "Only the company's external auditors and bankers",
+   "B": "The company's competitors in the same market",
+   "C": "Senior management and those responsible for its insurance",
+   "D": "Every customer who has dealt with the company"
+  },
+  "answer": "C",
+  "explanation": "A company knows what is known to its senior management and to the individuals responsible for its insurance. It also ought to know what a reasonable search would reveal."
+ },
+ {
+  "id": "INS305-120",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "Which circumstance need NOT be disclosed under the duty of fair presentation, unless the insurer asks?",
+  "options": {
+   "A": "A known circumstance that could lead to a claim",
+   "B": "A previous claim by a client",
+   "C": "A change to more hazardous work",
+   "D": "A circumstance that diminishes the risk"
+  },
+  "answer": "D",
+  "explanation": "The insured need not disclose circumstances that diminish the risk, or that the insurer knows, ought to know, is presumed to know, or has waived. Previous claims, hazardous changes and known circumstances are material."
+ },
+ {
+  "id": "INS305-121",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "Under the UK Insurance Act 2015, where a breach of fair presentation was deliberate or reckless, the insurer may:",
+  "options": {
+   "A": "Only reduce the claim proportionately",
+   "B": "Avoid the contract, refuse all claims and keep the premium",
+   "C": "Avoid the contract but must return the premium",
+   "D": "Only add the term it would have imposed"
+  },
+  "answer": "B",
+  "explanation": "For a deliberate or reckless breach, the insurer may avoid the contract, refuse all claims and keep the premium. For other qualifying breaches, the remedies are proportionate."
+ },
+ {
+  "id": "INS305-122",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "Premium charged was ₦1,500,000; with full disclosure the insurer would have charged ₦2,000,000. The breach was neither deliberate nor reckless. A claim of ₦40,000,000 arises. Under the proportionate remedy, the insurer pays:",
+  "options": {
+   "A": "₦20,000,000",
+   "B": "₦40,000,000",
+   "C": "₦10,000,000",
+   "D": "₦30,000,000"
+  },
+  "answer": "D",
+  "explanation": "Amount paid = claim × premium charged ÷ higher premium = ₦40,000,000 × 1,500,000 ÷ 2,000,000 = 75% × ₦40,000,000 = ₦30,000,000."
+ },
+ {
+  "id": "INS305-123",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "Premium charged was ₦900,000; the insurer would have charged ₦1,200,000 with a fair presentation (innocent breach). The claim is ₦24,000,000. How much is paid?",
+  "options": {
+   "A": "₦24,000,000",
+   "B": "₦18,000,000",
+   "C": "₦12,000,000",
+   "D": "₦6,000,000"
+  },
+  "answer": "B",
+  "explanation": "Proportion = ₦900,000 ÷ ₦1,200,000 = 75%. Amount paid = 75% × ₦24,000,000 = ₦18,000,000."
+ },
+ {
+  "id": "INS305-124",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "An innocent non-disclosure clause is a term by which the insurer agrees:",
+  "options": {
+   "A": "To waive all future premiums once a claim has been made under it",
+   "B": "To pay claims arising from the insured's own fraud or dishonesty",
+   "C": "Not to avoid the policy for non-disclosure shown to be innocent and not fraudulent",
+   "D": "To avoid the policy for any non-disclosure or misrepresentation at all, however innocent"
+  },
+  "answer": "C",
+  "explanation": "An INDC stops the insurer avoiding the policy for non-disclosure or misrepresentation that the insured shows was innocent and free of fraudulent intent. It never protects fraud, and the insured may have to pay any extra premium."
+ },
+ {
+  "id": "INS305-125",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "Notifying an insurer of circumstances that may give rise to a claim during a claims-made policy period usually means that:",
+  "options": {
+   "A": "The claimant must then bring the claim within thirty days",
+   "B": "The insurer may cancel the policy at once and return the premium",
+   "C": "The insured automatically loses the right to renew the policy with that insurer",
+   "D": "Any later claim from those circumstances is treated as made in that period"
+  },
+  "answer": "D",
+  "explanation": "Under a deeming provision, a later claim arising from circumstances notified during the period is treated as made in that period, even if it is actually made years later."
+ },
+ {
+  "id": "INS305-126",
+  "topic": "11. Fair Presentation, Innocent Non-disclosure and Notification Clauses",
+  "question": "If a notification clause is an ordinary (innominate) condition and the insured notifies late, the insurer:",
+  "options": {
+   "A": "Can refuse the claim without showing prejudice",
+   "B": "Must pay but can claim damages for any prejudice caused",
+   "C": "Can recover all premiums paid in the past",
+   "D": "Must cancel the policy from inception"
+  },
+  "answer": "B",
+  "explanation": "Breach of an ordinary condition does not defeat the claim; the insurer can claim damages for any prejudice caused by the delay. A condition precedent would allow the insurer to refuse the claim."
+ },
+ {
+  "id": "INS305-127",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "Under a claims-made policy, the policy that responds is the one in force when:",
+  "options": {
+   "A": "The damage or financial loss first occurred",
+   "B": "The insured first started in business as a firm",
+   "C": "The claim is first made against the insured and notified",
+   "D": "The negligent act or omission was committed"
+  },
+  "answer": "C",
+  "explanation": "A claims-made policy responds to claims first made against the insured (and notified) during the period, regardless of when the negligent act or damage occurred, subject to any retroactive date."
+ },
+ {
+  "id": "INS305-128",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "Losses-occurring (occurrence) policies are most commonly used for:",
+  "options": {
+   "A": "Public, products and employers' liability",
+   "B": "Professional indemnity and D&O",
+   "C": "Credit and fidelity covers only",
+   "D": "Life assurance and pensions"
+  },
+  "answer": "A",
+  "explanation": "Public, products and employers' liability are commonly written on a losses-occurring basis, where the policy in force when injury or damage occurred responds. PI and D&O are claims-made."
+ },
+ {
+  "id": "INS305-129",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "A main reason claims-made policies were developed was to:",
+  "options": {
+   "A": "Allow insurers to cover deliberate acts",
+   "B": "Deal with long-tail claims that are hard to price and reserve",
+   "C": "Increase the number of years a claim can be brought",
+   "D": "Remove the need for notification of claims"
+  },
+  "answer": "B",
+  "explanation": "Long-tail claims made occurrence covers hard to price and reserve. Under claims-made, the current year's insurer deals with the claim at today's limits and premiums."
+ },
+ {
+  "id": "INS305-130",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "In a claims-made policy, the retroactive date means:",
+  "options": {
+   "A": "Claims from acts before that date are excluded",
+   "B": "The premium is refunded from that date",
+   "C": "The policy can be cancelled from that date",
+   "D": "Claims made before that date are paid twice"
+  },
+  "answer": "A",
+  "explanation": "Claims-made policies often cover only claims arising from acts or omissions on or after the retroactive date. Work done before it is excluded, so the date should be kept on renewal."
+ },
+ {
+  "id": "INS305-131",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "A policy has a retroactive date of 1 January 2022. A negligent error made on 10 March 2021 leads to a claim during the 2026 policy period. The claim is:",
+  "options": {
+   "A": "Covered by the 2026 policy, because the claim is made then",
+   "B": "Covered only if the claimant agrees to reduce the claim",
+   "C": "Covered by the 2021 policy automatically, whatever its terms",
+   "D": "Excluded, because the error was before the retroactive date"
+  },
+  "answer": "D",
+  "explanation": "The error on 10 March 2021 is before the 1 January 2022 retroactive date, so the claim is excluded even though it is made during the 2026 period."
+ },
+ {
+  "id": "INS305-132",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "Run-off cover is mainly bought by:",
+  "options": {
+   "A": "An insurer that wants to protect its own shareholders' funds and reserves",
+   "B": "A new firm before it has done any professional work at all",
+   "C": "A firm or professional that has stopped trading, for claims on past work",
+   "D": "A claimant who wants faster payment of his damages"
+  },
+  "answer": "C",
+  "explanation": "Run-off cover protects a firm or retired professional that has stopped trading against claims for past work made in later years, because a claims-made policy would otherwise no longer be in force."
+ },
+ {
+  "id": "INS305-133",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "A prior known circumstances exclusion removes cover for claims arising from:",
+  "options": {
+   "A": "Circumstances known to the insured before the policy began",
+   "B": "Circumstances the insured could not possibly have known",
+   "C": "Claims made by the insured's own employees",
+   "D": "Any claim made in the first month of cover"
+  },
+  "answer": "A",
+  "explanation": "It excludes claims arising from circumstances known to the insured before inception (or already notified under earlier policies), to prevent buying cover once a claim is expected."
+ },
+ {
+  "id": "INS305-134",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "The usual test for a prior known circumstances exclusion asks whether the insured actually knew the facts and whether:",
+  "options": {
+   "A": "The insurer had inspected the insured's premises before the cover started",
+   "B": "The facts had been published in a newspaper or online",
+   "C": "The claimant had already started court proceedings against him",
+   "D": "A reasonable person would have seen that they might lead to a claim"
+  },
+  "answer": "D",
+  "explanation": "The test has a subjective limb (actual knowledge of the facts) and an objective limb (a reasonable person would have realised they might give rise to a claim)."
+ },
+ {
+  "id": "INS305-135",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "An insured with claims-made professional indemnity cover knew of a circumstance in Year 1 but did not notify its Year 1 insurer. It moved to a new insurer in Year 2, and the claim arrived in Year 2. The likely result is that:",
+  "options": {
+   "A": "The Year 2 insurer must pay in full because the claim was made in Year 2",
+   "B": "The Year 1 insurer must pay because the error happened then",
+   "C": "Neither policy responds: no notice in Year 1, and Year 2 excludes it",
+   "D": "Both insurers share the claim equally, paying half each"
+  },
+  "answer": "C",
+  "explanation": "The Year 1 claims-made policy does not respond because the circumstance was not notified during Year 1, and the Year 2 policy excludes it as a prior known circumstance, leaving a gap. The lesson is to notify before the policy ends."
+ },
+ {
+  "id": "INS305-136",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "A choice of law clause in a liability policy states:",
+  "options": {
+   "A": "Which lawyer will defend the insured",
+   "B": "Where the injury or damage must happen",
+   "C": "Which courts' judgments against the insured will be paid",
+   "D": "Which country's law will be used to interpret the policy"
+  },
+  "answer": "D",
+  "explanation": "A choice of law (governing law) clause states which country's law interprets the policy and governs disputes between the insured and insurer."
+ },
+ {
+  "id": "INS305-137",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "The difference between territorial limits and jurisdiction limits in a liability policy is that:",
+  "options": {
+   "A": "Territorial limits govern where the event happens; jurisdiction limits govern where the claim is brought",
+   "B": "Both terms mean exactly the same thing",
+   "C": "Territorial limits govern where the claim is brought; jurisdiction limits govern where the event happens",
+   "D": "Territorial limits apply only to property insurance"
+  },
+  "answer": "A",
+  "explanation": "Territorial limits state where the event must happen; jurisdiction limits state the courts in which claims against the insured must be brought, or whose judgments will be paid."
+ },
+ {
+  "id": "INS305-138",
+  "topic": "12. Claims-made Policies, Prior Known Circumstances, and Choice of Law and Jurisdiction",
+  "question": "Insurers often exclude or sub-limit claims brought in the courts of the USA and Canada mainly because:",
+  "options": {
+   "A": "Nigerian products cannot legally be sold or used in either of those countries",
+   "B": "Claims brought there are always fraudulent or exaggerated",
+   "C": "Those courts do not recognise liability insurance",
+   "D": "Courts there can award very high damages, including punitive damages"
+  },
+  "answer": "D",
+  "explanation": "US courts can award very high damages, including punitive damages, with costly litigation such as jury trials and class actions. Exporters must disclose such sales and buy an extension."
+ },
+ {
+  "id": "INS305-139",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "Under the Money Laundering (Prevention and Prohibition) Act 2022, insurers in Nigeria are treated as:",
+  "options": {
+   "A": "Financial institutions with KYC and reporting duties",
+   "B": "Supervised for money laundering by NAPTIP alone",
+   "C": "Exempt from anti-money-laundering rules because they are not banks",
+   "D": "Bound to cover their insureds' money-laundering fines"
+  },
+  "answer": "A",
+  "explanation": "The Money Laundering (Prevention and Prohibition) Act 2022 treats insurers as financial institutions, so they have anti-money-laundering duties such as knowing their customers (KYC) and reporting suspicious transactions, for example premiums paid and quickly refunded. NAPTIP enforces the trafficking law, not money-laundering rules, and liability insurance never pays fines or penalties."
+ },
+ {
+  "id": "INS305-140",
+  "topic": "7. Special Liabilities, Conversion and Torts to Economic Interests",
+  "question": "A business owner is convicted of child trafficking and a victim sues him for damages. His public liability policy will:",
+  "options": {
+   "A": "Pay any fine imposed by the court, but not the victim's damages",
+   "B": "Not respond, as liability from his own deliberate crime is not insurable",
+   "C": "Pay the damages in full, because the victim's claim is a civil claim",
+   "D": "Pay the claim, and NAPTIP will later refund the insurer in full"
+  },
+  "answer": "B",
+  "explanation": "Child trafficking is a crime under the Trafficking in Persons (Prohibition) Enforcement and Administration Act 2015, enforced by NAPTIP. Liability insurance does not cover liability arising from the insured's own deliberate criminal acts, so the policy does not respond. Fines and penalties are also excluded, and NAPTIP does not refund insurers."
+ }
+]

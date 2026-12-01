@@ -1,0 +1,2615 @@
+[
+ {
+  "id": "BUA305-001",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "Financial management is best defined as:",
+  "options": {
+   "A": "The strategic planning, organising, directing, controlling and coordinating of financial resources",
+   "B": "The buying and selling of shares and bonds on the stock exchange for short-term gain",
+   "C": "The recording, classifying and summarising of a firm's financial transactions in its books",
+   "D": "The preparation and filing of the firm's annual tax returns with the tax authorities"
+  },
+  "answer": "A",
+  "explanation": "Financial management is the strategic planning, organising, directing, controlling and coordinating of financial resources to achieve the firm's objectives. Recording transactions is accounting; trading shares and filing taxes are only small activities, not the whole discipline."
+ },
+ {
+  "id": "BUA305-002",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "Finance draws from all of these fields EXCEPT:",
+  "options": {
+   "A": "Economics",
+   "B": "Accounting",
+   "C": "Sociology",
+   "D": "Banking"
+  },
+  "answer": "C",
+  "explanation": "Sociology is not one of the fields finance draws from. Finance draws from three fields: economics, banking and accounting."
+ },
+ {
+  "id": "BUA305-003",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "Which of these is an internal source of finance?",
+  "options": {
+   "A": "Bank loans",
+   "B": "Debentures",
+   "C": "Retained earnings",
+   "D": "Bonds"
+  },
+  "answer": "C",
+  "explanation": "Internal sources come from within the firm: ordinary share capital and retained earnings. Bonds, debentures and borrowings are external."
+ },
+ {
+  "id": "BUA305-004",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "Two sources of a firm's equity capital are:",
+  "options": {
+   "A": "Ordinary share capital and retained earnings",
+   "B": "Ordinary share capital and debentures",
+   "C": "Trade credit and bank overdrafts",
+   "D": "Retained earnings and long-term bank loans"
+  },
+  "answer": "A",
+  "explanation": "Equity belongs to the owners: money they put in (ordinary share capital) and profit kept in the business (retained earnings). Debt is not equity."
+ },
+ {
+  "id": "BUA305-005",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "The nature of finance that deals with gathering and analysing financial data with statistical and mathematical tools is:",
+  "options": {
+   "A": "Theoretical",
+   "B": "Normative",
+   "C": "Empirical",
+   "D": "Descriptive"
+  },
+  "answer": "C",
+  "explanation": "Empirical finance collects and analyses data to make informed decisions. Theoretical uses abstract tools; descriptive explains markets, institutions and the environment."
+ },
+ {
+  "id": "BUA305-006",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "Finance as a field that teaches about financial markets, institutions and the environment in which decisions are made is described as:",
+  "options": {
+   "A": "Empirical",
+   "B": "Theoretical",
+   "C": "Quantitative",
+   "D": "Descriptive"
+  },
+  "answer": "D",
+  "explanation": "That is the descriptive nature of finance: it describes the markets, institutions, regulators and economic conditions."
+ },
+ {
+  "id": "BUA305-007",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "Which of these is a regulator in the Nigerian financial environment?",
+  "options": {
+   "A": "MSME",
+   "B": "DeFi",
+   "C": "ESG",
+   "D": "NDIC"
+  },
+  "answer": "D",
+  "explanation": "NDIC (Nigeria Deposit Insurance Corporation) is a regulator, alongside CBN, SEC, NGX and the Ministry of Finance. MSME is a type of business; ESG and DeFi are 21st-century trends."
+ },
+ {
+  "id": "BUA305-008",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "Which of these belongs to the economic environment, rather than the financial (regulatory) environment?",
+  "options": {
+   "A": "The Central Bank of Nigeria",
+   "B": "The Nigerian Exchange (NGX)",
+   "C": "The exchange rate",
+   "D": "The Securities and Exchange Commission"
+  },
+  "answer": "C",
+  "explanation": "The economic environment is inflation, interest rates, exchange rates, lending rates and forex. SEC, CBN and NGX are part of the regulatory financial environment."
+ },
+ {
+  "id": "BUA305-009",
+  "topic": "2. The Changing Focus of Finance",
+  "question": "In the 1930s, during the Great Depression, the focus of finance was:",
+  "options": {
+   "A": "Foreign direct investment",
+   "B": "Portfolio theory",
+   "C": "Firms' survival",
+   "D": "Dividend decisions"
+  },
+  "answer": "C",
+  "explanation": "With businesses collapsing during the Great Depression, finance focused on how firms could survive."
+ },
+ {
+  "id": "BUA305-010",
+  "topic": "2. The Changing Focus of Finance",
+  "question": "The 1960s focus of finance was:",
+  "options": {
+   "A": "Cash flow management and the firm's liquidity",
+   "B": "Foreign direct and portfolio investment (FDI and FPI)",
+   "C": "Firms' survival during economic depression",
+   "D": "Portfolio theory and diversification of investments"
+  },
+  "answer": "D",
+  "explanation": "Portfolio theory and diversification came in the 1960s. Survival was the 1930s, cash flow the 1940s, FDI and FPI the 1980s."
+ },
+ {
+  "id": "BUA305-011",
+  "topic": "2. The Changing Focus of Finance",
+  "question": "The decade in which finance focused on financing, investment and dividend decisions was the:",
+  "options": {
+   "A": "1950s",
+   "B": "1970s",
+   "C": "1980s",
+   "D": "1940s"
+  },
+  "answer": "B",
+  "explanation": "The 1970s brought the three finance decisions to the centre. The 1940s were cash flow, the 1950s planning and control, the 1980s FDI and FPI."
+ },
+ {
+  "id": "BUA305-012",
+  "topic": "2. The Changing Focus of Finance",
+  "question": "Foreign direct investment (FDI) and foreign portfolio investment (FPI) were the focus of finance in the:",
+  "options": {
+   "A": "1970s",
+   "B": "1980s",
+   "C": "1960s",
+   "D": "1950s"
+  },
+  "answer": "B",
+  "explanation": "The 1980s focus was on cross-border investment: FDI and FPI."
+ },
+ {
+  "id": "BUA305-013",
+  "topic": "2. The Changing Focus of Finance",
+  "question": "In the 1950s, the focus of finance was:",
+  "options": {
+   "A": "Digital currency and fintech",
+   "B": "Portfolio theory and diversification",
+   "C": "Firms' survival in a depression",
+   "D": "Financial planning and control"
+  },
+  "answer": "D",
+  "explanation": "Financial planning and control was the 1950s focus."
+ },
+ {
+  "id": "BUA305-014",
+  "topic": "2. The Changing Focus of Finance",
+  "question": "Value maximisation, the efficient market hypothesis and option pricing are features of finance at the:",
+  "options": {
+   "A": "Early 20th century",
+   "B": "1940s",
+   "C": "End of the 20th century",
+   "D": "Mid 20th century"
+  },
+  "answer": "C",
+  "explanation": "Modern finance theory (value maximisation, efficient markets, dividend theory, option pricing) came at the end of the 20th century."
+ },
+ {
+  "id": "BUA305-015",
+  "topic": "2. The Changing Focus of Finance",
+  "question": "CBDC stands for:",
+  "options": {
+   "A": "Credit Bureau Data Centre",
+   "B": "Commercial Bank Deposit Certificate",
+   "C": "Corporate Bond Debt Capital",
+   "D": "Central Bank Digital Currency"
+  },
+  "answer": "D",
+  "explanation": "CBDC is a Central Bank Digital Currency, discussed under decentralised finance and digital currency."
+ },
+ {
+  "id": "BUA305-016",
+  "topic": "2. The Changing Focus of Finance",
+  "question": "Micro-lending platforms that take finance to rural areas and MSMEs are an example of which 21st-century change?",
+  "options": {
+   "A": "Advanced risk management",
+   "B": "Financial inclusion",
+   "C": "Decentralised finance",
+   "D": "Sustainable finance"
+  },
+  "answer": "B",
+  "explanation": "Financial inclusion is about reaching people and small businesses that were left out of formal finance."
+ },
+ {
+  "id": "BUA305-017",
+  "topic": "2. The Changing Focus of Finance",
+  "question": "ESG, a focus of sustainable finance, stands for:",
+  "options": {
+   "A": "Equity, Securities and Gains",
+   "B": "Economic, Social and Growth",
+   "C": "Environmental, Social and Governance",
+   "D": "Exchange, Savings and Government"
+  },
+  "answer": "C",
+  "explanation": "ESG means Environmental, Social and Governance, linked to climate-risk pricing and global warming."
+ },
+ {
+  "id": "BUA305-018",
+  "topic": "2. The Changing Focus of Finance",
+  "question": "Algorithmic trading, mobile payments and using AI to invest money belong to which 21st-century area of change?",
+  "options": {
+   "A": "Fintech and financial digitalisation",
+   "B": "Dividend policy and share buybacks",
+   "C": "Sustainable finance and ESG investing",
+   "D": "Financial inclusion of the unbanked"
+  },
+  "answer": "A",
+  "explanation": "These are fintech and financial digitalisation, the first of the five 21st-century areas of change."
+ },
+ {
+  "id": "BUA305-019",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "The investment decision is also called the:",
+  "options": {
+   "A": "Capital budgeting decision",
+   "B": "Capital-mix decision",
+   "C": "Profit-allocation decision",
+   "D": "Liquidity decision"
+  },
+  "answer": "A",
+  "explanation": "The investment decision is also called the capital budgeting or asset-mix decision. Capital mix is the financing decision; profit allocation is the dividend decision."
+ },
+ {
+  "id": "BUA305-020",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "Deciding the ratio of equity capital to debt capital is the:",
+  "options": {
+   "A": "Working capital decision",
+   "B": "Dividend decision",
+   "C": "Financing decision",
+   "D": "Investment decision"
+  },
+  "answer": "C",
+  "explanation": "The financing (capital-mix) decision is about internal vs external sources and the mix of equity and debt."
+ },
+ {
+  "id": "BUA305-021",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "A firm that uses only equity capital is:",
+  "options": {
+   "A": "Overtrading",
+   "B": "Over-capitalised",
+   "C": "Unlevered",
+   "D": "Levered"
+  },
+  "answer": "C",
+  "explanation": "An unlevered firm has no debt in its capital. A levered firm uses debt capital."
+ },
+ {
+  "id": "BUA305-022",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "Deciding the percentage of profit to pay as dividend and to keep as retained earnings is the:",
+  "options": {
+   "A": "Financing decision",
+   "B": "Acquisition decision",
+   "C": "Investment decision",
+   "D": "Dividend decision"
+  },
+  "answer": "D",
+  "explanation": "The dividend (profit-allocation) decision splits profit between dividends and retained earnings."
+ },
+ {
+  "id": "BUA305-023",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "The long-run objective of financial management is to:",
+  "options": {
+   "A": "Maximise the firm's share of its market",
+   "B": "Maximise the firm's earnings per share",
+   "C": "Maximise the return on the firm's investment",
+   "D": "Maximise the value of the firm's ordinary shares"
+  },
+  "answer": "D",
+  "explanation": "Shareholder wealth maximisation, shown in the market value of the shares, is the accepted long-run objective."
+ },
+ {
+  "id": "BUA305-024",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "Shareholder wealth in a firm is represented by:",
+  "options": {
+   "A": "The book value of assets less the book value of liabilities",
+   "B": "The salary paid to employees",
+   "C": "The market price per share of the firm's ordinary shares",
+   "D": "The number of people employed by the firm"
+  },
+  "answer": "C",
+  "explanation": "Wealth maximisation means maximising the market price of the shares. Book values are historical accounting figures."
+ },
+ {
+  "id": "BUA305-025",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "Which is a criticism of profit maximisation as the firm's objective?",
+  "options": {
+   "A": "It ignores the time value of money",
+   "B": "It is a long-run approach",
+   "C": "It is reflected in the share price",
+   "D": "It considers risk"
+  },
+  "answer": "A",
+  "explanation": "Profit maximisation ignores when profits arrive (time value of money) and ignores risk. Being a long-run approach, being reflected in the share price and considering risk describe wealth maximisation."
+ },
+ {
+  "id": "BUA305-026",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "Compared with profit maximisation, wealth maximisation is:",
+  "options": {
+   "A": "Unconcerned with risk",
+   "B": "A long-run, forward-looking approach based on cash flows",
+   "C": "A short-run concept based on historical profit",
+   "D": "Dependent on accounting conventions"
+  },
+  "answer": "B",
+  "explanation": "Wealth maximisation looks forward, uses cash flows, considers risk and the time value of money, and is not affected by accounting conventions."
+ },
+ {
+  "id": "BUA305-027",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "A shareholder is an example of a principal, while ________ is an example of an agent.",
+  "options": {
+   "A": "a manager",
+   "B": "a bondholder",
+   "C": "a supplier",
+   "D": "a customer"
+  },
+  "answer": "A",
+  "explanation": "Shareholders (principals) employ managers (agents) to run the firm on their behalf."
+ },
+ {
+  "id": "BUA305-028",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "Dividend decision is based on the ________ objective.",
+  "options": {
+   "A": "Value minimisation",
+   "B": "Wealth maximisation",
+   "C": "Risk management",
+   "D": "Profit maximisation"
+  },
+  "answer": "B",
+  "explanation": "Like the other finance decisions, the dividend decision aims to maximise shareholders' wealth."
+ },
+ {
+  "id": "BUA305-029",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "Which of these is NOT one of the areas covered by financial management?",
+  "options": {
+   "A": "Product design",
+   "B": "Working capital management",
+   "C": "Budgeting",
+   "D": "Risk management"
+  },
+  "answer": "A",
+  "explanation": "Product design is not one of the areas covered by financial management; it is a production/marketing matter. The ten areas include working capital management, financial planning, budgeting, financial reporting, cash flow and risk management."
+ },
+ {
+  "id": "BUA305-030",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "Which of the following is NOT a responsibility of financial management?",
+  "options": {
+   "A": "Designing the firm's advertising campaigns",
+   "B": "Obtaining the best mix of financing alternatives",
+   "C": "Allocation of funds to current and capital assets",
+   "D": "Development of an appropriate dividend policy"
+  },
+  "answer": "A",
+  "explanation": "Advertising is a marketing job. Obtaining the best financing mix, allocating funds to current and capital assets and setting dividend policy are the financing, investment and dividend decisions."
+ },
+ {
+  "id": "BUA305-031",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "Besides investment, financing and dividend decisions, which two other functions of the financial manager are often listed?",
+  "options": {
+   "A": "Acquisition decision and working capital decision",
+   "B": "Production decision and location decision",
+   "C": "Marketing decision and pricing decision",
+   "D": "Recruitment decision and audit decision"
+  },
+  "answer": "A",
+  "explanation": "The five functions of a financial manager are: investment, financing, dividend, acquisition and working capital decisions."
+ },
+ {
+  "id": "BUA305-032",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "Working capital is the capital needed for:",
+  "options": {
+   "A": "Paying off long-term debt such as debentures",
+   "B": "Paying dividends to the firm's shareholders",
+   "C": "Buying land, buildings and other fixed assets",
+   "D": "Day-to-day business transactions and operations"
+  },
+  "answer": "D",
+  "explanation": "Working capital funds daily operations: cash, stock, debtors, less creditors."
+ },
+ {
+  "id": "BUA305-033",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "In finance, net working capital means the same thing as:",
+  "options": {
+   "A": "Current assets plus current liabilities",
+   "B": "Fixed assets minus long-term liabilities",
+   "C": "Total assets minus total liabilities",
+   "D": "Current assets minus current liabilities"
+  },
+  "answer": "D",
+  "explanation": "Net working capital = current assets − current liabilities. Total current assets alone is gross working capital."
+ },
+ {
+  "id": "BUA305-034",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "The total investment in current assets is known as:",
+  "options": {
+   "A": "Net working capital",
+   "B": "Permanent working capital",
+   "C": "Temporary working capital",
+   "D": "Gross working capital"
+  },
+  "answer": "D",
+  "explanation": "Gross working capital is total current assets. Net working capital is current assets minus current liabilities."
+ },
+ {
+  "id": "BUA305-035",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "When total current assets exceed total current liabilities, the difference is:",
+  "options": {
+   "A": "Net working capital",
+   "B": "Capital employed",
+   "C": "Temporary working capital",
+   "D": "Gross working capital"
+  },
+  "answer": "A",
+  "explanation": "CA − CL is net working capital."
+ },
+ {
+  "id": "BUA305-036",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "Umbo Ventures has stock ₦250m, cash ₦350m, debtors ₦300m and creditors ₦200m. Its working capital is:",
+  "options": {
+   "A": "₦700m",
+   "B": "₦1,100m",
+   "C": "₦500m",
+   "D": "₦900m"
+  },
+  "answer": "A",
+  "explanation": "WC = (250 + 350 + 300) − 200 = ₦700m. ₦900m forgets to subtract creditors; ₦1,100m adds them."
+ },
+ {
+  "id": "BUA305-037",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "A firm has cash ₦120m, stock ₦180m, debtors ₦150m, creditors ₦210m and accrued expenses ₦40m. Its working capital is:",
+  "options": {
+   "A": "₦240m",
+   "B": "₦160m",
+   "C": "₦200m",
+   "D": "₦450m"
+  },
+  "answer": "C",
+  "explanation": "CA = 120 + 180 + 150 = ₦450m; CL = 210 + 40 = ₦250m; WC = 450 − 250 = ₦200m. ₦240m forgets accrued expenses."
+ },
+ {
+  "id": "BUA305-038",
+  "topic": "6. Working Capital Ratios",
+  "question": "Using the same firm (CA ₦450m, CL ₦250m, stock ₦180m), its quick (acid-test) ratio is:",
+  "options": {
+   "A": "0.72 : 1",
+   "B": "1.80 : 1",
+   "C": "1.08 : 1",
+   "D": "0.48 : 1"
+  },
+  "answer": "C",
+  "explanation": "Quick ratio = (450 − 180) ÷ 250 = 1.08 : 1. 1.80 is the current ratio; 0.48 is the cash ratio."
+ },
+ {
+  "id": "BUA305-039",
+  "topic": "6. Working Capital Ratios",
+  "question": "Using the same firm (cash ₦120m, CL ₦250m), its cash ratio is:",
+  "options": {
+   "A": "1.80 : 1",
+   "B": "0.48 : 1",
+   "C": "2.08 : 1",
+   "D": "1.08 : 1"
+  },
+  "answer": "B",
+  "explanation": "Cash ratio = cash ÷ current liabilities = 120 ÷ 250 = 0.48 : 1."
+ },
+ {
+  "id": "BUA305-040",
+  "topic": "6. Working Capital Ratios",
+  "question": "A firm's current ratio is 4 : 1 and its net working capital is ₦30,000. Its current assets are:",
+  "options": {
+   "A": "₦24,000",
+   "B": "₦120,000",
+   "C": "₦10,000",
+   "D": "₦40,000"
+  },
+  "answer": "D",
+  "explanation": "CA = 4 × CL, so CA − CL = 3 × CL = 30,000, giving CL = ₦10,000 and CA = ₦40,000."
+ },
+ {
+  "id": "BUA305-041",
+  "topic": "6. Working Capital Ratios",
+  "question": "Which of these is NOT a component of the quick ratio?",
+  "options": {
+   "A": "Creditors",
+   "B": "Debtors",
+   "C": "Stock",
+   "D": "Cash"
+  },
+  "answer": "C",
+  "explanation": "The quick ratio leaves stock out because it is the least liquid current asset: (CA − inventory) ÷ CL. (Creditors appear in the ratio as current liabilities.)"
+ },
+ {
+  "id": "BUA305-042",
+  "topic": "6. Working Capital Ratios",
+  "question": "The difference between the current ratio and the quick ratio is that:",
+  "options": {
+   "A": "The current ratio includes inventories and the quick ratio does not",
+   "B": "The current ratio includes fixed assets",
+   "C": "The quick ratio includes inventories and the current ratio does not",
+   "D": "The quick ratio includes fixed assets"
+  },
+  "answer": "A",
+  "explanation": "Quick ratio = (CA − inventory) ÷ CL; the current ratio uses all current assets."
+ },
+ {
+  "id": "BUA305-043",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "The time between when a firm buys raw materials and when finished goods are sold and cash is received is the:",
+  "options": {
+   "A": "Credit period",
+   "B": "Payback period",
+   "C": "Working capital cycle",
+   "D": "Business cycle"
+  },
+  "answer": "C",
+  "explanation": "This is the working capital (operating) cycle: cash → raw materials → WIP → finished goods → debtors → cash."
+ },
+ {
+  "id": "BUA305-044",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "The conversion of cash into raw materials, work in progress, finished goods, debtors and back to cash is known as the:",
+  "options": {
+   "A": "Inventory cycle",
+   "B": "Operating cycle",
+   "C": "Business cycle",
+   "D": "Trade cycle"
+  },
+  "answer": "B",
+  "explanation": "That sequence is the operating (working capital) cycle."
+ },
+ {
+  "id": "BUA305-045",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "Stock days are 60, debtor days 45 and creditor days 30. The cash conversion cycle is:",
+  "options": {
+   "A": "15 days",
+   "B": "135 days",
+   "C": "45 days",
+   "D": "75 days"
+  },
+  "answer": "D",
+  "explanation": "CCC = stock days + debtor days − creditor days = 60 + 45 − 30 = 75 days. 135 adds creditor days instead of subtracting."
+ },
+ {
+  "id": "BUA305-046",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "Inventory ₦80m, cost of sales ₦584m; debtors ₦60m, credit sales ₦547.5m; creditors ₦42m, credit purchases ₦438m. Using a 365-day year, the cash conversion cycle is:",
+  "options": {
+   "A": "55 days",
+   "B": "125 days",
+   "C": "45 days",
+   "D": "90 days"
+  },
+  "answer": "A",
+  "explanation": "Stock days = 80 ÷ 584 × 365 = 50; debtor days = 60 ÷ 547.5 × 365 = 40; creditor days = 42 ÷ 438 × 365 = 35. CCC = 50 + 40 − 35 = 55 days."
+ },
+ {
+  "id": "BUA305-047",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "A low cash conversion cycle indicates:",
+  "options": {
+   "A": "Overtrading",
+   "B": "High operational efficiency",
+   "C": "Poor liquidity",
+   "D": "High creditor days"
+  },
+  "answer": "B",
+  "explanation": "A low cash conversion cycle shows high operational efficiency: the faster a firm turns stock and debtors into cash, the more efficient it is."
+ },
+ {
+  "id": "BUA305-048",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "Which of these is NOT used to measure the length of the cash cycle?",
+  "options": {
+   "A": "Acid-test days",
+   "B": "Inventory days",
+   "C": "Creditor (payable) days",
+   "D": "Debtor (receivable) days"
+  },
+  "answer": "A",
+  "explanation": "Acid-test days is not used, because there is no such measure. The cash cycle uses stock days + debtor days − creditor days."
+ },
+ {
+  "id": "BUA305-049",
+  "topic": "6. Working Capital Ratios",
+  "question": "Working capital turnover is calculated as:",
+  "options": {
+   "A": "Current assets ÷ current liabilities",
+   "B": "Operating cash flow ÷ net sales",
+   "C": "Net sales ÷ average working capital",
+   "D": "Cost of sales ÷ average inventory"
+  },
+  "answer": "C",
+  "explanation": "WC turnover = net sales ÷ average (net) working capital. The others are the current ratio, cash flow margin and inventory turnover."
+ },
+ {
+  "id": "BUA305-050",
+  "topic": "6. Working Capital Ratios",
+  "question": "Net sales are ₦1.2bn and average working capital ₦300m. The working capital turnover is:",
+  "options": {
+   "A": "0.25 times",
+   "B": "3 times",
+   "C": "40 times",
+   "D": "4 times"
+  },
+  "answer": "D",
+  "explanation": "1,200 ÷ 300 = 4 times: each naira of working capital supports ₦4 of sales."
+ },
+ {
+  "id": "BUA305-051",
+  "topic": "6. Working Capital Ratios",
+  "question": "Operating cash flow is ₦90m on net sales of ₦600m. The cash flow margin is:",
+  "options": {
+   "A": "1.5%",
+   "B": "15%",
+   "C": "66.7%",
+   "D": "6.7%"
+  },
+  "answer": "B",
+  "explanation": "Cash flow margin = operating cash flow ÷ net sales = 90 ÷ 600 = 15%."
+ },
+ {
+  "id": "BUA305-052",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "question": "Overtrading is:",
+  "options": {
+   "A": "Holding too much cash",
+   "B": "A shortage of working capital",
+   "C": "Trading on the stock exchange",
+   "D": "An excess of working capital"
+  },
+  "answer": "B",
+  "explanation": "Overtrading is a shortage of working capital, also called under-capitalisation. An excess is over-capitalisation."
+ },
+ {
+  "id": "BUA305-053",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "question": "Another name for overtrading is:",
+  "options": {
+   "A": "Liquidation",
+   "B": "Recapitalisation",
+   "C": "Under-capitalisation",
+   "D": "Over-capitalisation"
+  },
+  "answer": "C",
+  "explanation": "Overtrading = under-capitalisation (too little capital for the volume of trade)."
+ },
+ {
+  "id": "BUA305-054",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "question": "Overtrading occurs when:",
+  "options": {
+   "A": "Fixed assets exceed current assets",
+   "B": "Current liabilities exceed current assets",
+   "C": "Current assets equal current liabilities",
+   "D": "Current assets exceed current liabilities"
+  },
+  "answer": "B",
+  "explanation": "Overtrading is a shortage of working capital, and it occurs when current liabilities exceed current assets (CL > CA)."
+ },
+ {
+  "id": "BUA305-055",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "question": "Which of these is NOT a sign of overtrading?",
+  "options": {
+   "A": "Low liquidity ratio",
+   "B": "Fast debt collection",
+   "C": "High bank overdraft",
+   "D": "High creditors' payment period"
+  },
+  "answer": "B",
+  "explanation": "A sign of overtrading is SLOW debt collection. Fast collection improves cash."
+ },
+ {
+  "id": "BUA305-056",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "question": "Winning a large contract without adequate capital is a ________ of overtrading.",
+  "options": {
+   "A": "Consequence",
+   "B": "Sign",
+   "C": "Cause",
+   "D": "Solution"
+  },
+  "answer": "C",
+  "explanation": "The four causes: rapid expansion, mismatching WC and CCC, a large contract without capital, and overstocking of slow-moving goods."
+ },
+ {
+  "id": "BUA305-057",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "question": "Which of these is a consequence of overtrading?",
+  "options": {
+   "A": "Excess idle cash",
+   "B": "Severe cash-flow squeeze",
+   "C": "Low bank overdraft",
+   "D": "High liquidity ratio"
+  },
+  "answer": "B",
+  "explanation": "The two consequences of overtrading are stock-out cost and a severe cash-flow squeeze."
+ },
+ {
+  "id": "BUA305-058",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "question": "Which of these is a solution to overtrading?",
+  "options": {
+   "A": "Regularly audit the business to know its financial position",
+   "B": "Take on more short-term debt to fund extra orders",
+   "C": "Extend long credit terms to wholesalers to boost sales",
+   "D": "Accept every large contract offered to grow quickly"
+  },
+  "answer": "A",
+  "explanation": "Regularly auditing the business to know its financial position is one of the five solutions to overtrading, with avoiding excess debt, renegotiating supplier terms, enforcing strict trade rules and avoiding micromanagement. More short-term debt, long credit terms and accepting every large contract would make overtrading worse."
+ },
+ {
+  "id": "BUA305-059",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "question": "The lesson from the case of Madam Cash is that a business should:",
+  "options": {
+   "A": "Borrow as much as possible while interest rates are low",
+   "B": "Never use short-term funds to finance long-term projects",
+   "C": "Avoid share capital and rely on retained profits only",
+   "D": "Keep all its cash in the bank rather than invest it"
+  },
+  "answer": "B",
+  "explanation": "Never use short-term funds to finance long-term projects. Most of Madam Cash's ₦10m was short-term borrowing (6–12 months), which could not be repaid on time if it was tied up in a long-term project."
+ },
+ {
+  "id": "BUA305-060",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "question": "Which is a symptom of over-capitalisation (under-trading)?",
+  "options": {
+   "A": "Rapid growth in current assets",
+   "B": "High liquidity ratios",
+   "C": "High stock turnover",
+   "D": "Low liquidity ratios"
+  },
+  "answer": "B",
+  "explanation": "Over-capitalisation means excess stock, debtors and cash, so liquidity ratios are high and stock turnover is low. Rapid growth in current assets, high stock turnover and low liquidity ratios are symptoms of overtrading."
+ },
+ {
+  "id": "BUA305-061",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "Which of these would increase a firm's working capital requirement?",
+  "options": {
+   "A": "A more liberal credit policy to customers",
+   "B": "Falling prices",
+   "C": "More credit available from suppliers",
+   "D": "A shorter production cycle"
+  },
+  "answer": "A",
+  "explanation": "Liberal credit to customers ties up more money in debtors. A shorter cycle, more supplier credit and falling prices reduce the need."
+ },
+ {
+  "id": "BUA305-062",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "In deciding the appropriate level of current assets, management faces a trade-off between:",
+  "options": {
+   "A": "Equity and debt",
+   "B": "Profitability and risk",
+   "C": "Liquidity and marketability",
+   "D": "Short-term and long-term borrowing"
+  },
+  "answer": "B",
+  "explanation": "More current assets lower the risk of illiquidity but earn less. Fewer raise returns but increase risk."
+ },
+ {
+  "id": "BUA305-063",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "Which of the following would NOT be financed from working capital?",
+  "options": {
+   "A": "Accounts receivable",
+   "B": "Cash float",
+   "C": "A new office computer",
+   "D": "Credit sales"
+  },
+  "answer": "C",
+  "explanation": "A computer is a fixed (non-current) asset, financed by long-term funds."
+ },
+ {
+  "id": "BUA305-064",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "Raw material days 49, WIP days 15, finished goods days 31, debtor days 43 and creditor days 55. The working capital cycle is:",
+  "options": {
+   "A": "83 days",
+   "B": "193 days",
+   "C": "138 days",
+   "D": "28 days"
+  },
+  "answer": "A",
+  "explanation": "WCC = RM + WIP + FG + debtors − creditors = 49 + 15 + 31 + 43 − 55 = 83 days. 193 adds creditor days."
+ },
+ {
+  "id": "BUA305-065",
+  "topic": "8. Cash Management",
+  "question": "The most liquid element of a business is:",
+  "options": {
+   "A": "Debtors",
+   "B": "Plant and machinery",
+   "C": "Cash",
+   "D": "Stock"
+  },
+  "answer": "C",
+  "explanation": "Cash is the most liquid asset; it can be spent immediately."
+ },
+ {
+  "id": "BUA305-066",
+  "topic": "8. Cash Management",
+  "question": "Which of these is a recommended way to manage cash?",
+  "options": {
+   "A": "Avoid documenting transfers between accounts",
+   "B": "Increase cash inflows and reduce cash outflows",
+   "C": "Increase credit sales to raise total revenue",
+   "D": "Increase cash outflows and reduce cash inflows"
+  },
+  "answer": "B",
+  "explanation": "Cash is managed by raising inflows, cutting outflows, reducing credit sales and documenting all transfers."
+ },
+ {
+  "id": "BUA305-067",
+  "topic": "8. Cash Management",
+  "question": "Cash management is primarily NOT concerned with:",
+  "options": {
+   "A": "Deciding the mix of short- and long-term funds that finance current assets",
+   "B": "Managing cash balances held for investment and financing",
+   "C": "Managing the flow of cash within the firm and its divisions",
+   "D": "Managing cash inflows and outflows over the trading period"
+  },
+  "answer": "A",
+  "explanation": "Choosing the short/long-term funding mix for current assets is working capital financing policy, not cash management."
+ },
+ {
+  "id": "BUA305-068",
+  "topic": "8. Cash Management",
+  "question": "Holding cash to meet routine expenses in the ordinary course of business is the:",
+  "options": {
+   "A": "Compensating motive",
+   "B": "Precautionary motive",
+   "C": "Transaction motive",
+   "D": "Speculative motive"
+  },
+  "answer": "C",
+  "explanation": "The transaction motive covers everyday payments. Precautionary is for emergencies; speculative is for opportunities."
+ },
+ {
+  "id": "BUA305-069",
+  "topic": "8. Cash Management",
+  "question": "Which cash model sets upper and lower cash limits?",
+  "options": {
+   "A": "ABC",
+   "B": "Miller–Orr",
+   "C": "EOQ",
+   "D": "Baumol"
+  },
+  "answer": "B",
+  "explanation": "Miller–Orr sets upper and lower limits with a return point, for random cash flows. Baumol assumes steady, predictable cash use."
+ },
+ {
+  "id": "BUA305-070",
+  "topic": "8. Cash Management",
+  "question": "The Baumol cash model assumes that:",
+  "options": {
+   "A": "There are no transaction costs",
+   "B": "Interest rates are zero",
+   "C": "Cash use is steady and predictable",
+   "D": "Cash flows are random"
+  },
+  "answer": "C",
+  "explanation": "Baumol treats cash like stock in the EOQ model, with steady predictable use."
+ },
+ {
+  "id": "BUA305-071",
+  "topic": "8. Cash Management",
+  "question": "A firm needs ₦12m cash in a year. Each transfer costs ₦1,000 and the interest rate is 10%. Using the Baumol model, the optimal cash transfer is about:",
+  "options": {
+   "A": "₦489,898",
+   "B": "₦4,898,979",
+   "C": "₦154,919",
+   "D": "₦48,990"
+  },
+  "answer": "A",
+  "explanation": "C* = √(2 × 12,000,000 × 1,000 ÷ 0.10) = √240,000,000,000 ≈ ₦489,898."
+ },
+ {
+  "id": "BUA305-072",
+  "topic": "8. Cash Management",
+  "question": "Under the Miller–Orr model, when cash reaches the upper limit the firm should:",
+  "options": {
+   "A": "Do nothing until cash returns to the return point",
+   "B": "Buy securities to bring cash down to the return point",
+   "C": "Borrow more to bring cash back up to the return point",
+   "D": "Sell securities to bring cash up to the upper limit"
+  },
+  "answer": "B",
+  "explanation": "At the upper limit, excess cash is invested in securities down to the return point. At the lower limit, securities are sold to bring cash back up."
+ },
+ {
+  "id": "BUA305-073",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Annual demand is 10,000 units, ordering cost ₦500 per order and holding cost ₦40 per unit a year. The EOQ is:",
+  "options": {
+   "A": "500 units",
+   "B": "250 units",
+   "C": "1,000 units",
+   "D": "5,000 units"
+  },
+  "answer": "A",
+  "explanation": "EOQ = √(2DS ÷ H) = √(2 × 10,000 × 500 ÷ 40) = √250,000 = 500 units."
+ },
+ {
+  "id": "BUA305-074",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Annual demand is 24,000 units, ordering cost ₦1,500 and holding cost ₦200 per unit a year. The EOQ is:",
+  "options": {
+   "A": "424 units",
+   "B": "360 units",
+   "C": "6,000 units",
+   "D": "600 units"
+  },
+  "answer": "D",
+  "explanation": "EOQ = √(2 × 24,000 × 1,500 ÷ 200) = √360,000 = 600 units."
+ },
+ {
+  "id": "BUA305-075",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "With an EOQ of 600 units and annual demand of 24,000 units, the number of orders a year is:",
+  "options": {
+   "A": "400",
+   "B": "40",
+   "C": "60",
+   "D": "4"
+  },
+  "answer": "B",
+  "explanation": "Orders a year = D ÷ EOQ = 24,000 ÷ 600 = 40."
+ },
+ {
+  "id": "BUA305-076",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Demand is 200,000 units a year, ordering cost ₦180 per order and holding cost ₦50 per unit a year. At the EOQ, total annual holding cost is:",
+  "options": {
+   "A": "₦15,000",
+   "B": "₦30,000",
+   "C": "₦1,200",
+   "D": "₦60,000"
+  },
+  "answer": "B",
+  "explanation": "Total annual holding cost at the EOQ is ₦30,000. EOQ = √(2 × 200,000 × 180 ÷ 50) = 1,200 units. Holding cost = (EOQ ÷ 2) × H = 600 × 50 = ₦30,000, which equals the ordering cost at the EOQ."
+ },
+ {
+  "id": "BUA305-077",
+  "topic": "9. Inventory (Stock) Management",
+  "question": "At the economic order quantity:",
+  "options": {
+   "A": "Ordering cost is zero",
+   "B": "Holding cost is twice ordering cost",
+   "C": "Total ordering cost equals total holding cost",
+   "D": "Stock-outs are highest"
+  },
+  "answer": "C",
+  "explanation": "Total cost is lowest where annual ordering cost equals annual holding cost."
+ },
+ {
+  "id": "BUA305-078",
+  "topic": "9. Inventory (Stock) Management",
+  "question": "EOQ is the order quantity that, over the planning horizon:",
+  "options": {
+   "A": "Minimises total inventory costs",
+   "B": "Minimises total ordering costs only",
+   "C": "Minimises total carrying costs only",
+   "D": "Maximises sales"
+  },
+  "answer": "A",
+  "explanation": "EOQ balances ordering and holding costs to minimise their total."
+ },
+ {
+  "id": "BUA305-079",
+  "topic": "9. Inventory (Stock) Management",
+  "question": "The order quantity that minimises the total relevant cost of procuring and holding inventory is the:",
+  "options": {
+   "A": "Maximum stock level",
+   "B": "Safety stock",
+   "C": "Re-order level",
+   "D": "Economic order quantity"
+  },
+  "answer": "D",
+  "explanation": "That is the definition of the EOQ."
+ },
+ {
+  "id": "BUA305-080",
+  "topic": "9. Inventory (Stock) Management",
+  "question": "Which is NOT an assumption of the basic EOQ model?",
+  "options": {
+   "A": "Ordering cost is known and constant",
+   "B": "Stock-outs are allowed",
+   "C": "Demand is known and constant",
+   "D": "Replenishment is instantaneous"
+  },
+  "answer": "B",
+  "explanation": "The basic EOQ model assumes no stock-outs, along with known constant demand, costs and price and instantaneous replenishment."
+ },
+ {
+  "id": "BUA305-081",
+  "topic": "9. Inventory (Stock) Management",
+  "question": "In ABC analysis, class A items are:",
+  "options": {
+   "A": "High value",
+   "B": "Obsolete",
+   "C": "Low value",
+   "D": "Moderate value"
+  },
+  "answer": "A",
+  "explanation": "A = high value (tightest control), B = moderate, C = low value."
+ },
+ {
+  "id": "BUA305-082",
+  "topic": "9. Inventory (Stock) Management",
+  "question": "Which inventory method shifts stock-management responsibility to suppliers?",
+  "options": {
+   "A": "Just-in-time ordering (JIT)",
+   "B": "First-in, first-out issue (FIFO)",
+   "C": "ABC analysis of stock value",
+   "D": "Vendor-managed inventory (VMI)"
+  },
+  "answer": "D",
+  "explanation": "Under VMI, the supplier monitors and refills the buyer's stock."
+ },
+ {
+  "id": "BUA305-083",
+  "topic": "9. Inventory (Stock) Management",
+  "question": "Just-in-time (JIT) is used mainly to:",
+  "options": {
+   "A": "Increase buffer stock",
+   "B": "Speed up debt collection",
+   "C": "Increase ordering cost",
+   "D": "Minimise holding cost"
+  },
+  "answer": "D",
+  "explanation": "JIT receives goods only as needed, so little stock is held and holding cost falls."
+ },
+ {
+  "id": "BUA305-084",
+  "topic": "9. Inventory (Stock) Management",
+  "question": "FIFO is used in stock management mainly to:",
+  "options": {
+   "A": "Avoid ordering",
+   "B": "Raise holding cost",
+   "C": "Minimise obsolescence",
+   "D": "Increase pilferage"
+  },
+  "answer": "C",
+  "explanation": "Issuing the oldest stock first keeps goods from expiring or going out of date."
+ },
+ {
+  "id": "BUA305-085",
+  "topic": "9. Inventory (Stock) Management",
+  "question": "Which of these is NOT true if the stock level is too high?",
+  "options": {
+   "A": "More money tied up in stock",
+   "B": "Stock-out cost will be high",
+   "C": "Higher risk of obsolescence",
+   "D": "High cost of storage"
+  },
+  "answer": "B",
+  "explanation": "Stock-out costs arise when stock is too LOW. High stock brings storage costs, obsolescence and money tied up."
+ },
+ {
+  "id": "BUA305-086",
+  "topic": "9. Inventory (Stock) Management",
+  "question": "Which of these is a cost of NOT carrying enough inventory?",
+  "options": {
+   "A": "Higher storage and insurance charges",
+   "B": "Greater risk of obsolescence and expiry",
+   "C": "More money tied up in idle stock",
+   "D": "Lost sales when customers find no stock"
+  },
+  "answer": "D",
+  "explanation": "Lost sales are a stock-out cost: when stock is too low, customers leave, goodwill suffers and workers may stand idle. Storage charges, obsolescence and money tied up are costs of holding too MUCH stock."
+ },
+ {
+  "id": "BUA305-087",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Using a debt factor is a method of managing:",
+  "options": {
+   "A": "Fixed assets",
+   "B": "Debtors",
+   "C": "Creditors",
+   "D": "Stock"
+  },
+  "answer": "B",
+  "explanation": "A factor collects (or buys) the firm's receivables, helping debt recovery."
+ },
+ {
+  "id": "BUA305-088",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Which is a good practice in debtor management?",
+  "options": {
+   "A": "Delay invoicing until the customer asks for a bill",
+   "B": "Grant credit to all customers to increase sales",
+   "C": "Stop sending monthly statements to save paperwork",
+   "D": "Grant credit only to customers with good credit ratings"
+  },
+  "answer": "D",
+  "explanation": "Granting credit only to customers with good credit ratings is sound debtor management. Other good practices are sending reminders and monthly statements and invoicing promptly."
+ },
+ {
+  "id": "BUA305-089",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "In the five Cs of credit, 'capacity' refers to the customer's:",
+  "options": {
+   "A": "Economic conditions",
+   "B": "Security offered",
+   "C": "Ability to pay",
+   "D": "Willingness to pay"
+  },
+  "answer": "C",
+  "explanation": "Character = willingness, capacity = ability, capital = financial condition, collateral = security, conditions = economic environment."
+ },
+ {
+  "id": "BUA305-090",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Which of the five Cs of credit refers to the security a customer offers?",
+  "options": {
+   "A": "Collateral",
+   "B": "Character",
+   "C": "Capital",
+   "D": "Conditions"
+  },
+  "answer": "A",
+  "explanation": "Collateral is the asset pledged as security."
+ },
+ {
+  "id": "BUA305-091",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Credit terms are 2/10 net 45. The annual cost of not taking the cash discount is about:",
+  "options": {
+   "A": "16.22%",
+   "B": "73.00%",
+   "C": "2.04%",
+   "D": "21.28%"
+  },
+  "answer": "D",
+  "explanation": "Cost = (2 ÷ 98) × (365 ÷ (45 − 10)) = 0.0204 × 10.43 ≈ 21.28% a year."
+ },
+ {
+  "id": "BUA305-092",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Credit terms are 2/10 net 60. The annual cost of not taking the cash discount is about:",
+  "options": {
+   "A": "2.00%",
+   "B": "21.28%",
+   "C": "14.90%",
+   "D": "12.41%"
+  },
+  "answer": "C",
+  "explanation": "Cost = (2 ÷ 98) × (365 ÷ 50) ≈ 14.90% a year. 12.41% wrongly uses 60 days instead of 60 − 10 = 50."
+ },
+ {
+  "id": "BUA305-093",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Which is a sound way of managing accounts payable (creditors)?",
+  "options": {
+   "A": "Stop reviewing the payables ledger once it is set up",
+   "B": "Ignore supplier invoices until a reminder is received",
+   "C": "Pay every supplier in full on the day the goods arrive",
+   "D": "Match payments to expected cash inflows and negotiate longer terms"
+  },
+  "answer": "D",
+  "explanation": "Payables are managed by matching payments to inflows, negotiating terms and discounts, and checking invoices against orders."
+ },
+ {
+  "id": "BUA305-094",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Cross-referencing supplier invoices with purchase orders and goods received notes is part of managing:",
+  "options": {
+   "A": "Stock (inventory levels)",
+   "B": "Debtors (accounts receivable)",
+   "C": "Cash forecasts (budgets)",
+   "D": "Creditors (accounts payable)"
+  },
+  "answer": "D",
+  "explanation": "It is a payables control to catch errors and wrong charges."
+ },
+ {
+  "id": "BUA305-095",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Which of the following is NOT a source of short-term finance?",
+  "options": {
+   "A": "Factoring",
+   "B": "Trade credit",
+   "C": "Overdraft",
+   "D": "Hire purchase"
+  },
+  "answer": "D",
+  "explanation": "Hire purchase is medium-term finance (between one and seven years). Overdrafts, factoring and trade credit are short-term."
+ },
+ {
+  "id": "BUA305-096",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "The simple interest on ₦1,000 at 10% per annum for 4 years is:",
+  "options": {
+   "A": "₦1,400",
+   "B": "₦464.10",
+   "C": "₦400",
+   "D": "₦40"
+  },
+  "answer": "C",
+  "explanation": "SI = P × R × T = 1,000 × 0.10 × 4 = ₦400. ₦1,400 is the amount; ₦464.10 is compound interest."
+ },
+ {
+  "id": "BUA305-097",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "The simple interest on ₦2,000 at 5% for 3 years is:",
+  "options": {
+   "A": "₦2,300",
+   "B": "₦300",
+   "C": "₦3,000",
+   "D": "₦30"
+  },
+  "answer": "B",
+  "explanation": "SI = 2,000 × 0.05 × 3 = ₦300. ₦2,300 is the amount."
+ },
+ {
+  "id": "BUA305-098",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "The simple interest on ₦600,000 at 12% per annum for 3 years is:",
+  "options": {
+   "A": "₦816,000",
+   "B": "₦2,160,000",
+   "C": "₦72,000",
+   "D": "₦216,000"
+  },
+  "answer": "D",
+  "explanation": "SI = 600,000 × 0.12 × 3 = ₦216,000."
+ },
+ {
+  "id": "BUA305-099",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "The amount (principal plus interest) on ₦600,000 at 12% simple interest for 3 years is:",
+  "options": {
+   "A": "₦816,000",
+   "B": "₦842,957",
+   "C": "₦216,000",
+   "D": "₦672,000"
+  },
+  "answer": "A",
+  "explanation": "A = P + SI = 600,000 + 216,000 = ₦816,000. (₦842,957 would be compound interest.)"
+ },
+ {
+  "id": "BUA305-100",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "What principal will produce simple interest of ₦100,000 at 10% per annum in 4 years?",
+  "options": {
+   "A": "₦178,571",
+   "B": "₦250,000",
+   "C": "₦40,000",
+   "D": "₦400,000"
+  },
+  "answer": "B",
+  "explanation": "P = SI ÷ (R × T) = 100,000 ÷ (0.10 × 4) = ₦250,000."
+ },
+ {
+  "id": "BUA305-101",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "What sum must be invested now at 10% simple interest to accumulate ₦250,000 in 4 years?",
+  "options": {
+   "A": "₦170,753",
+   "B": "₦178,571",
+   "C": "₦150,000",
+   "D": "₦250,000"
+  },
+  "answer": "B",
+  "explanation": "P = A ÷ (1 + RT) = 250,000 ÷ (1 + 0.10 × 4) = 250,000 ÷ 1.4 = ₦178,571. ₦170,753 would be the compound-interest answer."
+ },
+ {
+  "id": "BUA305-102",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "What sum invested now at 15% simple interest will amount to ₦390,000 in 4 years?",
+  "options": {
+   "A": "₦234,000",
+   "B": "₦222,986",
+   "C": "₦243,750",
+   "D": "₦331,500"
+  },
+  "answer": "C",
+  "explanation": "P = 390,000 ÷ (1 + 0.15 × 4) = 390,000 ÷ 1.6 = ₦243,750."
+ },
+ {
+  "id": "BUA305-103",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "At what rate will ₦250,000 earn simple interest of ₦100,000 in 4 years?",
+  "options": {
+   "A": "4%",
+   "B": "40%",
+   "C": "25%",
+   "D": "10%"
+  },
+  "answer": "D",
+  "explanation": "R = (100 × I) ÷ (P × T) = (100 × 100,000) ÷ (250,000 × 4) = 10%."
+ },
+ {
+  "id": "BUA305-104",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "At what rate will ₦500,000 earn simple interest of ₦150,000 in 5 years?",
+  "options": {
+   "A": "30%",
+   "B": "6%",
+   "C": "15%",
+   "D": "3%"
+  },
+  "answer": "B",
+  "explanation": "R = (100 × 150,000) ÷ (500,000 × 5) = 6% per annum. 30% is the total over 5 years."
+ },
+ {
+  "id": "BUA305-105",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "How long will it take ₦800,000 to earn ₦320,000 simple interest at 8% per annum?",
+  "options": {
+   "A": "5 years",
+   "B": "40 years",
+   "C": "8 years",
+   "D": "4 years"
+  },
+  "answer": "A",
+  "explanation": "T = (100 × I) ÷ (P × R) = (100 × 320,000) ÷ (800,000 × 8) = 5 years."
+ },
+ {
+  "id": "BUA305-106",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "How long will it take ₦250,000 to earn ₦100,000 simple interest at 10% per annum?",
+  "options": {
+   "A": "40 years",
+   "B": "2.5 years",
+   "C": "4 years",
+   "D": "10 years"
+  },
+  "answer": "C",
+  "explanation": "T = (100 × 100,000) ÷ (250,000 × 10) = 4 years."
+ },
+ {
+  "id": "BUA305-107",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "The simple interest on ₦400,000 at 15% per annum for 6 months is:",
+  "options": {
+   "A": "₦30,000",
+   "B": "₦60,000",
+   "C": "₦900,000",
+   "D": "₦360,000"
+  },
+  "answer": "A",
+  "explanation": "The simple interest is ₦30,000. Convert months to years: 6 months = 0.5 year. SI = 400,000 × 0.15 × 0.5 = ₦30,000. ₦360,000 uses 6 years by mistake."
+ },
+ {
+  "id": "BUA305-108",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "Find the simple interest on ₦240,000 at 9% per annum for 8 months.",
+  "options": {
+   "A": "₦14,400",
+   "B": "₦21,600",
+   "C": "₦172,800",
+   "D": "₦17,280"
+  },
+  "answer": "A",
+  "explanation": "The simple interest is ₦14,400. 8 months = 8/12 year. SI = 240,000 × 0.09 × 8/12 = ₦14,400."
+ },
+ {
+  "id": "BUA305-109",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "In simple interest, 'principal' means:",
+  "options": {
+   "A": "The actual amount borrowed or invested",
+   "B": "The total amount repaid",
+   "C": "The rate charged",
+   "D": "The interest earned each year"
+  },
+  "answer": "A",
+  "explanation": "Principal is the original sum borrowed or invested."
+ },
+ {
+  "id": "BUA305-110",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "Interest is best described as:",
+  "options": {
+   "A": "The amount of money originally borrowed",
+   "B": "The price paid for the use of borrowed money",
+   "C": "A tax charged by government on savings",
+   "D": "The period over which a loan is repaid"
+  },
+  "answer": "B",
+  "explanation": "Interest is the price paid (or received) for using borrowed funds."
+ },
+ {
+  "id": "BUA305-111",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "In the formula T = (100 × I) ÷ (P × R), the rate R is entered as:",
+  "options": {
+   "A": "The interest amount",
+   "B": "A whole number, e.g. 10",
+   "C": "A fraction of a month",
+   "D": "A decimal, e.g. 0.10"
+  },
+  "answer": "B",
+  "explanation": "Because the formula already multiplies by 100, R is the whole-number percentage. In SI = P × R × T, R is a decimal."
+ },
+ {
+  "id": "BUA305-112",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "₦150,000 is borrowed at 8% simple interest for 3 years. The total amount repaid is:",
+  "options": {
+   "A": "₦162,000",
+   "B": "₦36,000",
+   "C": "₦186,000",
+   "D": "₦188,957"
+  },
+  "answer": "C",
+  "explanation": "A = P(1 + RT) = 150,000 × (1 + 0.08 × 3) = 150,000 × 1.24 = ₦186,000."
+ },
+ {
+  "id": "BUA305-113",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "₦1,000 is invested at 10% compounded annually for 4 years. The future value is:",
+  "options": {
+   "A": "₦1,464.10",
+   "B": "₦1,400.00",
+   "C": "₦1,491.82",
+   "D": "₦1,331.00"
+  },
+  "answer": "A",
+  "explanation": "FV = 1,000 × (1.10)^4 = ₦1,464.10. ₦1,400 is simple interest; ₦1,331 is 3 years; ₦1,491.82 is continuous compounding."
+ },
+ {
+  "id": "BUA305-114",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "The compound interest earned on ₦1,000 at 10% compounded annually for 4 years is:",
+  "options": {
+   "A": "₦400.00",
+   "B": "₦1,464.10",
+   "C": "₦331.00",
+   "D": "₦464.10"
+  },
+  "answer": "D",
+  "explanation": "CI = FV − P = 1,464.10 − 1,000 = ₦464.10."
+ },
+ {
+  "id": "BUA305-115",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "₦10,000 is invested at 8% compounded annually for 5 years. The future value is:",
+  "options": {
+   "A": "₦14,918.25",
+   "B": "₦14,802.44",
+   "C": "₦14,693.28",
+   "D": "₦14,000.00"
+  },
+  "answer": "C",
+  "explanation": "FV = 10,000 × (1.08)^5 = ₦14,693.28."
+ },
+ {
+  "id": "BUA305-116",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "₦10,000 at 8% for 5 years compounded semi-annually gives:",
+  "options": {
+   "A": "₦14,802.44",
+   "B": "₦14,859.47",
+   "C": "₦21,589.25",
+   "D": "₦14,693.28"
+  },
+  "answer": "A",
+  "explanation": "The future value is ₦14,802.44. Semi-annual: r/m = 0.08 ÷ 2 = 0.04, n × m = 10. FV = 10,000 × (1.04)^10 = ₦14,802.44."
+ },
+ {
+  "id": "BUA305-117",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "₦10,000 at 8% for 5 years compounded quarterly gives:",
+  "options": {
+   "A": "₦11,040.81",
+   "B": "₦14,859.47",
+   "C": "₦14,898.46",
+   "D": "₦14,802.44"
+  },
+  "answer": "B",
+  "explanation": "The future value is ₦14,859.47. Quarterly: r/m = 0.02, nm = 20. FV = 10,000 × (1.02)^20 = ₦14,859.47."
+ },
+ {
+  "id": "BUA305-118",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "₦10,000 at 8% for 5 years compounded continuously gives:",
+  "options": {
+   "A": "₦14,693.28",
+   "B": "₦14,917.59",
+   "C": "₦14,000.00",
+   "D": "₦14,918.25"
+  },
+  "answer": "D",
+  "explanation": "FV = P × e^(rn) = 10,000 × e^0.4 = ₦14,918.25. ₦14,917.59 is daily compounding."
+ },
+ {
+  "id": "BUA305-119",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "For the same principal, rate and time, which compounding frequency gives the highest future value?",
+  "options": {
+   "A": "Monthly",
+   "B": "Annually",
+   "C": "Quarterly",
+   "D": "Continuously"
+  },
+  "answer": "D",
+  "explanation": "The more often interest is compounded, the higher the amount; continuous compounding gives the most."
+ },
+ {
+  "id": "BUA305-120",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "₦10,000 is invested at 10% compounded continuously for 3 years. The future value is:",
+  "options": {
+   "A": "₦13,498.59",
+   "B": "₦13,448.89",
+   "C": "₦13,310.00",
+   "D": "₦13,000.00"
+  },
+  "answer": "A",
+  "explanation": "FV = 10,000 × e^(0.10 × 3) = 10,000 × e^0.3 = ₦13,498.59. ₦13,310 is annual compounding."
+ },
+ {
+  "id": "BUA305-121",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "₦5,000 is invested at 12% compounded annually for 3 years. The future value is:",
+  "options": {
+   "A": "₦5,600.00",
+   "B": "₦7,128.80",
+   "C": "₦6,800.00",
+   "D": "₦7,024.64"
+  },
+  "answer": "D",
+  "explanation": "FV = 5,000 × (1.12)^3 = ₦7,024.64. ₦6,800 is simple interest; ₦7,128.80 is quarterly."
+ },
+ {
+  "id": "BUA305-122",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "₦5,000 is invested at 12% compounded quarterly for 3 years. The future value is:",
+  "options": {
+   "A": "₦7,166.65",
+   "B": "₦5,627.54",
+   "C": "₦7,024.64",
+   "D": "₦7,128.80"
+  },
+  "answer": "D",
+  "explanation": "The future value is ₦7,128.80. r/m = 0.03, nm = 12. FV = 5,000 × (1.03)^12 = ₦7,128.80."
+ },
+ {
+  "id": "BUA305-123",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "₦20,000 is invested at 6% compounded monthly for 2 years. The future value is:",
+  "options": {
+   "A": "₦22,543.20",
+   "B": "₦22,549.94",
+   "C": "₦22,472.00",
+   "D": "₦22,400.00"
+  },
+  "answer": "A",
+  "explanation": "The future value is ₦22,543.20. r/m = 0.06 ÷ 12 = 0.005, nm = 24. FV = 20,000 × (1.005)^24 = ₦22,543.20. ₦22,472 is annual compounding."
+ },
+ {
+  "id": "BUA305-124",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "₦50,000 is invested at 9% compounded continuously for 4 years. The future value is:",
+  "options": {
+   "A": "₦70,579.08",
+   "B": "₦71,666.47",
+   "C": "₦68,000.00",
+   "D": "₦71,412.97"
+  },
+  "answer": "B",
+  "explanation": "FV = 50,000 × e^(0.09 × 4) = 50,000 × e^0.36 = ₦71,666.47. ₦70,579.08 is annual compounding."
+ },
+ {
+  "id": "BUA305-125",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "How much must be invested today at 10% compounded annually to have ₦26,620 in 3 years?",
+  "options": {
+   "A": "₦20,477",
+   "B": "₦18,634",
+   "C": "₦24,200",
+   "D": "₦20,000"
+  },
+  "answer": "D",
+  "explanation": "P = FV ÷ (1 + r)^n = 26,620 ÷ (1.10)^3 = 26,620 ÷ 1.331 = ₦20,000. ₦20,477 is the simple-interest answer."
+ },
+ {
+  "id": "BUA305-126",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "₦8,000 grows to ₦10,648 in 3 years with annual compounding. The annual rate is:",
+  "options": {
+   "A": "33.1%",
+   "B": "11%",
+   "C": "10%",
+   "D": "8%"
+  },
+  "answer": "C",
+  "explanation": "r = (FV ÷ P)^(1/n) − 1 = (10,648 ÷ 8,000)^(1/3) − 1 = (1.331)^(1/3) − 1 = 10%."
+ },
+ {
+  "id": "BUA305-127",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "₦1,000 grows to ₦1,464.10 at 10% compounded annually. The number of years is:",
+  "options": {
+   "A": "3",
+   "B": "4.64",
+   "C": "4",
+   "D": "5"
+  },
+  "answer": "C",
+  "explanation": "n = log(FV ÷ P) ÷ log(1 + r) = log 1.4641 ÷ log 1.10 = 4 years."
+ },
+ {
+  "id": "BUA305-128",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "₦15,000 at 8% compounded annually grows to ₦18,895.68. The number of years is:",
+  "options": {
+   "A": "2",
+   "B": "4",
+   "C": "5",
+   "D": "3"
+  },
+  "answer": "D",
+  "explanation": "n = log(18,895.68 ÷ 15,000) ÷ log 1.08 = log 1.259712 ÷ log 1.08 = 3 years."
+ },
+ {
+  "id": "BUA305-129",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "Bank A offers 10% compounded semi-annually; Bank B offers 9.8% compounded monthly. On ₦100,000 for 1 year:",
+  "options": {
+   "A": "Bank A gives more, by ₦250",
+   "B": "Both give exactly the same",
+   "C": "Bank A gives more, by about ₦2.39",
+   "D": "Bank B gives more, by about ₦2.39"
+  },
+  "answer": "D",
+  "explanation": "Bank B gives more, by about ₦2.39. A: 100,000 × (1.05)^2 = ₦110,250.00. B: 100,000 × (1 + 0.098/12)^12 = ₦110,252.39."
+ },
+ {
+  "id": "BUA305-130",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "A deposit pays 12% a year compounded quarterly. The effective annual rate is about:",
+  "options": {
+   "A": "12.55%",
+   "B": "12.00%",
+   "C": "12.68%",
+   "D": "3.00%"
+  },
+  "answer": "A",
+  "explanation": "EAR = (1 + 0.12/4)^4 − 1 = (1.03)^4 − 1 ≈ 12.55%. 12.68% is monthly compounding."
+ },
+ {
+  "id": "BUA305-131",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "Compounding is the process in which:",
+  "options": {
+   "A": "Future values are discounted back to their value today",
+   "B": "The principal is repaid in equal instalments over the term",
+   "C": "Interest is paid only on the original principal each period",
+   "D": "Interest earned is added to the principal and itself earns interest"
+  },
+  "answer": "D",
+  "explanation": "In compounding, earlier interest is added to the principal and itself earns interest. Paying interest only on principal is simple interest; discounting is the reverse of compounding."
+ },
+ {
+  "id": "BUA305-132",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "A single amount of money agreed to be paid or received for a period of time is a:",
+  "options": {
+   "A": "Coupon",
+   "B": "Lump sum",
+   "C": "Perpetuity",
+   "D": "Annuity"
+  },
+  "answer": "B",
+  "explanation": "A lump sum is a single amount of money paid or received for a period, not a series of payments. An annuity is a series of equal payments."
+ },
+ {
+  "id": "BUA305-133",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "When interest is compounded monthly, the value of m in A = P(1 + r/m)^(nm) is:",
+  "options": {
+   "A": "12",
+   "B": "4",
+   "C": "1",
+   "D": "52"
+  },
+  "answer": "A",
+  "explanation": "m is the number of compounding periods a year: 1 annual, 2 semi-annual, 4 quarterly, 12 monthly, 52 weekly, 365 daily."
+ },
+ {
+  "id": "BUA305-134",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "₦2,000 is invested at 5% compounded annually. The interest earned in year 3 alone is:",
+  "options": {
+   "A": "₦100.00",
+   "B": "₦110.25",
+   "C": "₦105.00",
+   "D": "₦315.25"
+  },
+  "answer": "B",
+  "explanation": "The interest earned in year 3 alone is ₦110.25. Year 1: 2,000 → 2,100. Year 2: 2,100 → 2,205. Year 3 interest = 2,205 × 0.05 = ₦110.25. ₦315.25 is the total over 3 years."
+ },
+ {
+  "id": "BUA305-135",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "₦20,000 is invested for 5 years. Option 1 pays 24% compounded quarterly; Option 2 pays 30% compounded annually. Which is better?",
+  "options": {
+   "A": "Option 1, giving ₦74,258.60",
+   "B": "Both give the same amount",
+   "C": "Option 2, giving ₦74,258.60",
+   "D": "Option 1, giving ₦64,142.71"
+  },
+  "answer": "C",
+  "explanation": "Option 2 is better, giving ₦74,258.60. Option 1: 20,000 × (1.06)^20 = ₦64,142.71. Option 2: 20,000 × (1.30)^5 = ₦74,258.60. The higher rate beats the more frequent compounding here."
+ },
+ {
+  "id": "BUA305-136",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "₦20,000 is placed in a fixed deposit paying 12% a year, compounded annually. After 2 years it will be worth:",
+  "options": {
+   "A": "₦24,800",
+   "B": "₦24,048",
+   "C": "₦25,088",
+   "D": "₦28,032"
+  },
+  "answer": "C",
+  "explanation": "FV = 20,000 × (1.12)^2 = 20,000 × 1.2544 = ₦25,088. ₦24,800 is simple interest."
+ },
+ {
+  "id": "BUA305-137",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "Finance can be defined as the management of:",
+  "options": {
+   "A": "Staff and their welfare",
+   "B": "Money and money claims",
+   "C": "Production and machines",
+   "D": "Customers and their orders"
+  },
+  "answer": "B",
+  "explanation": "Finance is the management of money and money claims: the inflows (sources) and outflows (uses) of funds in a firm. Staff, machines and customers belong to personnel, production and marketing."
+ },
+ {
+  "id": "BUA305-138",
+  "topic": "1. Meaning, Sources and Scope of Financial Management",
+  "question": "Which of these is a factor behind the growth of financial management in recent times?",
+  "options": {
+   "A": "Keen competition among firms",
+   "B": "Fewer firms entering new ventures",
+   "C": "Falling need for long-term funds",
+   "D": "The end of inflation everywhere"
+  },
+  "answer": "A",
+  "explanation": "Keen competition forces firms to manage scarce funds carefully to survive. The other growth factors are diversification into new ventures, rapid expansion, growth in firm size and inflation, so fewer ventures or no inflation would reduce, not increase, the need."
+ },
+ {
+  "id": "BUA305-139",
+  "topic": "2. The Changing Focus of Finance",
+  "question": "In the 1940s, the focus of finance was:",
+  "options": {
+   "A": "Foreign direct and foreign portfolio investment",
+   "B": "Firms' survival during the economic depression",
+   "C": "Portfolio theory and diversification of investments",
+   "D": "Cash inflow and outflow (cash flow management)"
+  },
+  "answer": "D",
+  "explanation": "The 1940s focused on cash inflows and outflows, that is, cash flow management. Survival was the 1930s, portfolio theory the 1960s and FDI/FPI the 1980s."
+ },
+ {
+  "id": "BUA305-140",
+  "topic": "3. Finance Functions and the Objectives of the Firm",
+  "question": "Giving all interest groups (customers, employees, government and shareholders) a satisfactory return for their inputs is the objective of:",
+  "options": {
+   "A": "Survival",
+   "B": "Diversification",
+   "C": "Satisficing",
+   "D": "Market share"
+  },
+  "answer": "C",
+  "explanation": "Satisficing means satisfying all the parties with an interest in the firm so that each gets a satisfactory return. Survival is staying in business; market share is capturing more of the market."
+ },
+ {
+  "id": "BUA305-141",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "Goods that have entered production but are not yet finished are called:",
+  "options": {
+   "A": "Prepaid expenses",
+   "B": "Work in progress",
+   "C": "Finished goods",
+   "D": "Raw materials"
+  },
+  "answer": "B",
+  "explanation": "Work in progress (WIP) is stock that has started production but is not complete. Raw materials have not entered production; finished goods are ready for sale; prepaid expenses are not stock."
+ },
+ {
+  "id": "BUA305-142",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "Other things being equal, which of these would REDUCE a firm's working capital requirement?",
+  "options": {
+   "A": "Rising prices of the raw materials it buys",
+   "B": "A more generous credit policy to customers",
+   "C": "More liberal credit terms from its suppliers",
+   "D": "A longer production cycle for its products"
+  },
+  "answer": "C",
+  "explanation": "Liberal credit from suppliers means the firm pays later, so it needs less of its own working capital. A longer production cycle, rising prices and generous credit to customers all increase the requirement."
+ },
+ {
+  "id": "BUA305-143",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "A manufacturer's average raw material stock is ₦2,000 and its annual purchases are ₦14,600. Using a 365-day year, raw material days are:",
+  "options": {
+   "A": "20 days",
+   "B": "73 days",
+   "C": "50 days",
+   "D": "7.3 days"
+  },
+  "answer": "C",
+  "explanation": "Raw material days = average raw material stock ÷ purchases × 365 = 2,000 ÷ 14,600 × 365 = 50 days. 7.3 days wrongly uses purchases ÷ stock = 14,600 ÷ 2,000 = 7.3, a turnover figure, not days."
+ },
+ {
+  "id": "BUA305-144",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "Debtors are ₦90m and credit sales ₦657m. Using a 365-day year, the debtors (sales) outstanding period is:",
+  "options": {
+   "A": "137 days",
+   "B": "40 days",
+   "C": "7.3 days",
+   "D": "50 days"
+  },
+  "answer": "D",
+  "explanation": "Days sales outstanding = debtors ÷ credit sales × 365 = 90 ÷ 657 × 365 = 50 days. This is how long customers take, on average, to pay."
+ },
+ {
+  "id": "BUA305-145",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "In the working capital cycle, work in progress is next converted into:",
+  "options": {
+   "A": "Debtors",
+   "B": "Finished goods",
+   "C": "Raw materials",
+   "D": "Cash"
+  },
+  "answer": "B",
+  "explanation": "The order is cash → raw materials → work in progress → finished goods → debtors → cash, so work in progress is next converted into finished goods."
+ },
+ {
+  "id": "BUA305-146",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "Stock days are 40, debtor days 35 and creditor days 50. The cash conversion cycle is:",
+  "options": {
+   "A": "25 days",
+   "B": "55 days",
+   "C": "125 days",
+   "D": "75 days"
+  },
+  "answer": "A",
+  "explanation": "CCC = stock days + debtor days − creditor days = 40 + 35 − 50 = 25 days. 125 adds the creditor days instead of subtracting them."
+ },
+ {
+  "id": "BUA305-147",
+  "topic": "6. Working Capital Ratios",
+  "question": "A firm has current assets of ₦600m and current liabilities of ₦400m. Its current ratio is:",
+  "options": {
+   "A": "1.50 : 1",
+   "B": "0.67 : 1",
+   "C": "2.00 : 1",
+   "D": "1.20 : 1"
+  },
+  "answer": "A",
+  "explanation": "Current ratio = current assets ÷ current liabilities = 600 ÷ 400 = 1.50 : 1. 0.67 turns the ratio upside down."
+ },
+ {
+  "id": "BUA305-148",
+  "topic": "6. Working Capital Ratios",
+  "question": "Cost of sales is ₦720m and average inventory ₦180m. The inventory turnover is:",
+  "options": {
+   "A": "2 times",
+   "B": "40 times",
+   "C": "0.25 times",
+   "D": "4 times"
+  },
+  "answer": "D",
+  "explanation": "Inventory turnover = cost of sales ÷ average inventory = 720 ÷ 180 = 4 times a year, so stock is held for about 365 ÷ 4 = 91 days."
+ },
+ {
+  "id": "BUA305-149",
+  "topic": "6. Working Capital Ratios",
+  "question": "Which ratio shows how much cash a firm's operations generate from each naira of sales?",
+  "options": {
+   "A": "Current ratio",
+   "B": "Cash flow margin",
+   "C": "Cash ratio",
+   "D": "Quick ratio"
+  },
+  "answer": "B",
+  "explanation": "Cash flow margin = operating cash flow ÷ net sales, the cash generated per naira of sales. The cash, current and quick ratios measure liquidity against current liabilities."
+ },
+ {
+  "id": "BUA305-150",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "question": "Of the ₦10m Madam Cash raised, how much was her own ordinary share capital?",
+  "options": {
+   "A": "₦6,500,000",
+   "B": "₦2,500,000",
+   "C": "₦1,000,000",
+   "D": "₦5,000,000"
+  },
+  "answer": "C",
+  "explanation": "Her own ordinary share capital was ₦1m; the other ₦9m was borrowed (₦5m microfinance loan, ₦1.5m village meeting loan, ₦2.5m local contribution), mostly repayable within a year."
+ },
+ {
+  "id": "BUA305-151",
+  "topic": "7. Overtrading and Over-capitalisation",
+  "question": "Renegotiating supplier terms to reduce cost is a ________ of overtrading.",
+  "options": {
+   "A": "Solution",
+   "B": "Sign",
+   "C": "Cause",
+   "D": "Consequence"
+  },
+  "answer": "A",
+  "explanation": "It is one of the five solutions to overtrading, with avoiding excess debt, regular audits, strict trade rules and avoiding micromanagement."
+ },
+ {
+  "id": "BUA305-152",
+  "topic": "8. Cash Management",
+  "question": "Which of these is one of the basic steps in cash management?",
+  "options": {
+   "A": "Choosing the long-term capital structure",
+   "B": "Designing the production schedule",
+   "C": "Setting the dividend payout ratio",
+   "D": "Investing idle (surplus) cash"
+  },
+  "answer": "D",
+  "explanation": "Investing idle cash is one of the four steps, with cash planning (the cash budget), managing the cash book and determining the optimum cash balance. Dividends and capital structure are other finance decisions."
+ },
+ {
+  "id": "BUA305-153",
+  "topic": "8. Cash Management",
+  "question": "Sales were ₦50,000 in January, ₦60,000 in February and ₦80,000 in March. Debtors pay 50% in the month of sale, 30% the next month and 20% the month after. Cash collected in March is:",
+  "options": {
+   "A": "₦63,000",
+   "B": "₦68,000",
+   "C": "₦80,000",
+   "D": "₦40,000"
+  },
+  "answer": "B",
+  "explanation": "March collections = 20% × 50,000 + 30% × 60,000 + 50% × 80,000 = 10,000 + 18,000 + 40,000 = ₦68,000. ₦40,000 counts only March's own sales."
+ },
+ {
+  "id": "BUA305-154",
+  "topic": "8. Cash Management",
+  "question": "A firm needs ₦9,000,000 cash a year. Each transfer costs ₦500 and the interest rate is 10%. Using the Baumol model, how many transfers will it make in the year?",
+  "options": {
+   "A": "30",
+   "B": "3",
+   "C": "18",
+   "D": "300"
+  },
+  "answer": "A",
+  "explanation": "C* = √(2 × 9,000,000 × 500 ÷ 0.10) = ₦300,000, so the number of transfers = 9,000,000 ÷ 300,000 = 30 a year."
+ },
+ {
+  "id": "BUA305-155",
+  "topic": "9. Inventory (Stock) Management",
+  "question": "A line drawn round the inside of a stock bin to show when to reorder is used in the:",
+  "options": {
+   "A": "FIFO method",
+   "B": "Red-line method",
+   "C": "ABC analysis",
+   "D": "Monetary cost control"
+  },
+  "answer": "B",
+  "explanation": "In the red-line method, the red line marks the re-order level: when stock falls to it, an order is placed. ABC ranks items by value and FIFO issues the oldest stock first."
+ },
+ {
+  "id": "BUA305-156",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Annual demand is 4,000 tons, ordering cost ₦6 per order, and holding cost is 20% of the purchase price of ₦6 per ton. The EOQ is:",
+  "options": {
+   "A": "200 tons",
+   "B": "63 tons",
+   "C": "2,000 tons",
+   "D": "89 tons"
+  },
+  "answer": "A",
+  "explanation": "The EOQ is 200 tons. H = 0.20 × 6 = ₦1.20 per ton. EOQ = √(2 × 4,000 × 6 ÷ 1.20) = √40,000 = 200 tons. Using ₦6 as H by mistake gives about 89 tons."
+ },
+ {
+  "id": "BUA305-157",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Annual demand is 24,000 units, each order costs ₦1,500 and the firm orders 600 units at a time. The total annual ordering cost is:",
+  "options": {
+   "A": "₦36,000",
+   "B": "₦40,000",
+   "C": "₦60,000",
+   "D": "₦450,000"
+  },
+  "answer": "C",
+  "explanation": "The total annual ordering cost is ₦60,000. Number of orders = 24,000 ÷ 600 = 40. Total ordering cost = 40 × 1,500 = ₦60,000."
+ },
+ {
+  "id": "BUA305-158",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Demand is 200,000 units a year at ₦15 each, ordering cost ₦180 per order and holding cost ₦50 per unit a year. The total material cost at the EOQ is:",
+  "options": {
+   "A": "₦60,000",
+   "B": "₦3,030,000",
+   "C": "₦3,060,000",
+   "D": "₦3,000,000"
+  },
+  "answer": "C",
+  "explanation": "The total material cost at the EOQ is ₦3,060,000. EOQ = √(2 × 200,000 × 180 ÷ 50) = 1,200 units. Ordering cost = (200,000 ÷ 1,200) × 180 = ₦30,000; holding cost = 600 × 50 = ₦30,000; purchase cost = 15 × 200,000 = ₦3,000,000. Total = ₦3,060,000."
+ },
+ {
+  "id": "BUA305-159",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "With annual demand of 200,000 units and an EOQ of 1,200 units, the number of orders a year is about:",
+  "options": {
+   "A": "16",
+   "B": "1,667",
+   "C": "240",
+   "D": "167"
+  },
+  "answer": "D",
+  "explanation": "Orders a year = D ÷ EOQ = 200,000 ÷ 1,200 = 166.67, about 167 orders."
+ },
+ {
+  "id": "BUA305-160",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Demand is 160,000 units a year, ordering cost ₦250 per order, and holding cost is 40% of price. The price is ₦50 for orders of 2,000 units (the EOQ) but ₦45 for orders of 3,500 units or more. Which order size gives the lower total cost?",
+  "options": {
+   "A": "2,000 units, total about ₦8,040,000",
+   "B": "2,000 units, total about ₦7,242,929",
+   "C": "3,500 units, total about ₦8,040,000",
+   "D": "3,500 units, total about ₦7,242,929"
+  },
+  "answer": "D",
+  "explanation": "Ordering 3,500 units gives the lower total cost, about ₦7,242,929. At 2,000 units: 8,000,000 + 20,000 + 20,000 = ₦8,040,000. At 3,500 units (H = ₦18): 7,200,000 + 31,500 + 11,429 = ₦7,242,929. The discount saves far more than the extra holding cost, so order 3,500 units."
+ },
+ {
+  "id": "BUA305-161",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Warehousing costs ₦25 per unit per quarter and insurance is 0.65% of the ₦80 unit cost a year. The annual holding cost per unit is:",
+  "options": {
+   "A": "₦100.52",
+   "B": "₦25.52",
+   "C": "₦77.00",
+   "D": "₦100.00"
+  },
+  "answer": "A",
+  "explanation": "Holding cost must be per unit per year: warehousing 25 × 4 = ₦100, plus insurance 0.0065 × 80 = ₦0.52, giving ₦100.52. ₦25.52 forgets to multiply the quarterly charge by 4."
+ },
+ {
+  "id": "BUA305-162",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Demand is 100,000 units a year and holding cost ₦100.52 per unit. Plan 1 costs ₦40 per order; Plan 2 costs ₦125 per order. At each plan's EOQ, which plan has the lower total ordering and holding cost?",
+  "options": {
+   "A": "Plan 2, about ₦50,130 a year",
+   "B": "Plan 2, about ₦28,358 a year",
+   "C": "Plan 1, about ₦50,130 a year",
+   "D": "Plan 1, about ₦28,358 a year"
+  },
+  "answer": "D",
+  "explanation": "Plan 1: EOQ ≈ 282 units and total cost ≈ ₦28,358. Plan 2: EOQ ≈ 499 units and total cost ≈ ₦50,130. Plan 1 is cheaper: lower ordering cost means smaller orders and less average stock."
+ },
+ {
+  "id": "BUA305-163",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Which of these is one of the four steps in making credit policy decisions?",
+  "options": {
+   "A": "Fixing the staff salary scale",
+   "B": "Choosing the firm's auditors",
+   "C": "Establishing a collection policy",
+   "D": "Setting the dividend per share"
+  },
+  "answer": "C",
+  "explanation": "The four steps are setting credit standards, developing credit terms, evaluating receivables management and establishing a collection policy. Auditors, dividends and salaries are not credit policy."
+ },
+ {
+  "id": "BUA305-164",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Using a 360-day year, the annual cost of not taking a 3/10 net 30 cash discount is about:",
+  "options": {
+   "A": "36.00%",
+   "B": "55.67%",
+   "C": "3.09%",
+   "D": "54.00%"
+  },
+  "answer": "B",
+  "explanation": "Cost = [3 ÷ (100 − 3)] × [360 ÷ (30 − 10)] = 0.0309 × 18 ≈ 55.67% a year. 54% wrongly divides by 100 instead of 97."
+ },
+ {
+  "id": "BUA305-165",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "The time value of money is measured by:",
+  "options": {
+   "A": "The exchange rate",
+   "B": "The inflation index",
+   "C": "The tax rate",
+   "D": "The interest rate"
+  },
+  "answer": "D",
+  "explanation": "The interest rate measures the time value of money: it is the return money today can earn, which is why ₦1 today is worth more than ₦1 later."
+ },
+ {
+  "id": "BUA305-166",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "The simple interest on ₦80,000 at 7.5% per annum for 4 years is:",
+  "options": {
+   "A": "₦104,000",
+   "B": "₦2,400",
+   "C": "₦6,000",
+   "D": "₦24,000"
+  },
+  "answer": "D",
+  "explanation": "SI = P × R × T = 80,000 × 0.075 × 4 = ₦24,000. ₦104,000 is the amount (principal plus interest); ₦6,000 is one year's interest."
+ },
+ {
+  "id": "BUA305-167",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "What sum invested now at 5% simple interest will amount to ₦345,000 in 3 years?",
+  "options": {
+   "A": "₦300,000",
+   "B": "₦2,300,000",
+   "C": "₦298,024",
+   "D": "₦327,750"
+  },
+  "answer": "A",
+  "explanation": "P = A ÷ (1 + RT) = 345,000 ÷ (1 + 0.05 × 3) = 345,000 ÷ 1.15 = ₦300,000. ₦2,300,000 wrongly uses P = SI ÷ RT with the amount in place of the interest."
+ },
+ {
+  "id": "BUA305-168",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "At what simple interest rate will ₦320,000 earn ₦96,000 in 4 years?",
+  "options": {
+   "A": "30%",
+   "B": "7.5%",
+   "C": "3.3%",
+   "D": "12%"
+  },
+  "answer": "B",
+  "explanation": "R = (100 × I) ÷ (P × T) = (100 × 96,000) ÷ (320,000 × 4) = 7.5% per annum. 30% is the total interest over 4 years as a share of principal."
+ },
+ {
+  "id": "BUA305-169",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "How long will it take ₦200,000 to earn ₦15,000 simple interest at 10% per annum?",
+  "options": {
+   "A": "3 months",
+   "B": "7.5 years",
+   "C": "9 months",
+   "D": "1 year 3 months"
+  },
+  "answer": "C",
+  "explanation": "T = (100 × I) ÷ (P × R) = (100 × 15,000) ÷ (200,000 × 10) = 0.75 year, which is 0.75 × 12 = 9 months."
+ },
+ {
+  "id": "BUA305-170",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "₦50,000 is invested at 8% compounded annually for 3 years. The future value is:",
+  "options": {
+   "A": "₦63,561.25",
+   "B": "₦62,000.00",
+   "C": "₦62,985.60",
+   "D": "₦54,000.00"
+  },
+  "answer": "C",
+  "explanation": "FV = 50,000 × (1.08)^3 = 50,000 × 1.259712 = ₦62,985.60. ₦62,000 is simple interest (50,000 × 1.24)."
+ },
+ {
+  "id": "BUA305-171",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "The compound interest on ₦5,000 at 12% compounded annually for 3 years is:",
+  "options": {
+   "A": "₦2,024.64",
+   "B": "₦7,024.64",
+   "C": "₦1,800.00",
+   "D": "₦600.00"
+  },
+  "answer": "A",
+  "explanation": "FV = 5,000 × (1.12)^3 = ₦7,024.64, so compound interest = 7,024.64 − 5,000 = ₦2,024.64. ₦1,800 is simple interest."
+ },
+ {
+  "id": "BUA305-172",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "In a year-by-year compound interest table, each year's interest is calculated on:",
+  "options": {
+   "A": "The interest of the first year",
+   "B": "The amount at the start of that year",
+   "C": "The original principal only",
+   "D": "The final amount at maturity"
+  },
+  "answer": "B",
+  "explanation": "In compounding, interest is added to the principal, so each year's interest is charged on the amount at the start of that year. Interest on the original principal only is simple interest."
+ },
+ {
+  "id": "BUA305-173",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "What is the present value of ₦300,000 to be received in 5 years if money earns 15% a year?",
+  "options": {
+   "A": "₦120,000.00",
+   "B": "₦255,000.00",
+   "C": "₦149,153.02",
+   "D": "₦603,407.16"
+  },
+  "answer": "C",
+  "explanation": "PV = FV ÷ (1 + r)^n = 300,000 ÷ (1.15)^5 = 300,000 ÷ 2.0113572 = ₦149,153.02. ₦603,407.16 compounds instead of discounting."
+ },
+ {
+  "id": "BUA305-174",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "A director can take ₦240,000 now or ₦360,000 in 5 years. He can earn 25% a year. Which should he choose?",
+  "options": {
+   "A": "₦360,000 later, since it is worth ₦732,421.88 today",
+   "B": "Either, since both are worth ₦240,000 today",
+   "C": "₦360,000 later, since ₦360,000 is more than ₦240,000",
+   "D": "₦240,000 now, since the later sum is worth ₦117,964.80 today"
+  },
+  "answer": "D",
+  "explanation": "PV of ₦360,000 in 5 years at 25% = 360,000 ÷ (1.25)^5 = ₦117,964.80, which is less than ₦240,000, so he should take the money now. ₦732,421.88 is what ₦240,000 grows to, not a present value."
+ },
+ {
+  "id": "BUA305-175",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "What is the present value of ₦7,500 due in 5 years if interest is 20% compounded continuously?",
+  "options": {
+   "A": "₦3,750.00",
+   "B": "₦2,759.10",
+   "C": "₦3,014.08",
+   "D": "₦20,387.11"
+  },
+  "answer": "B",
+  "explanation": "Continuous discounting: PV = FV × e^(−rn) = 7,500 × e^(−1) = ₦2,759.10. ₦3,014.08 uses annual discounting, 7,500 ÷ (1.2)^5."
+ },
+ {
+  "id": "BUA305-176",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "How long will it take ₦5,000 to grow to ₦30,000 at 20% compounded annually?",
+  "options": {
+   "A": "6 years",
+   "B": "25 years",
+   "C": "5 years",
+   "D": "9.83 years"
+  },
+  "answer": "D",
+  "explanation": "(1.2)^n = 30,000 ÷ 5,000 = 6, so n = log 6 ÷ log 1.2 = 9.83 years. 25 years is the simple-interest answer."
+ },
+ {
+  "id": "BUA305-177",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "How long will it take an investment to triple at 15% compounded annually?",
+  "options": {
+   "A": "13.33 years",
+   "B": "7.86 years",
+   "C": "4.96 years",
+   "D": "20 years"
+  },
+  "answer": "B",
+  "explanation": "Tripling means FV ÷ P = 3, so n = log 3 ÷ log 1.15 = 7.86 years. 13.33 years is the simple-interest answer (200% ÷ 15%); 4.96 years is the doubling time."
+ },
+ {
+  "id": "BUA305-178",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "What annual interest rate, compounded quarterly, will make ₦5,000 grow to ₦20,000 in 4 years?",
+  "options": {
+   "A": "9.05%",
+   "B": "75.00%",
+   "C": "36.20%",
+   "D": "41.42%"
+  },
+  "answer": "C",
+  "explanation": "(1 + r/4)^16 = 20,000 ÷ 5,000 = 4, so 1 + r/4 = 4^(1/16) = 1.090508; r/4 = 0.090508 and r ≈ 36.20% a year. 9.05% is the quarterly rate, and 41.42% is the annual-compounding rate."
+ },
+ {
+  "id": "BUA305-179",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "Discounting is best described as:",
+  "options": {
+   "A": "Repaying a loan in equal periodic instalments",
+   "B": "Adding interest to the principal each period",
+   "C": "Reducing the price of goods for prompt payment",
+   "D": "Finding today's value of a sum due in the future"
+  },
+  "answer": "D",
+  "explanation": "Discounting is the reverse of compounding: it finds the present value of a future sum, PV = FV ÷ (1 + r)^n. Adding interest to principal is compounding; equal loan repayments are amortisation."
+ },
+ {
+  "id": "BUA305-180",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "A series of equal payments made at regular intervals for a fixed number of periods is:",
+  "options": {
+   "A": "A perpetuity",
+   "B": "A sinking cost",
+   "C": "A lump sum",
+   "D": "An annuity"
+  },
+  "answer": "D",
+  "explanation": "An annuity is a series of equal payments at regular intervals for a fixed period. A lump sum is a single payment; a perpetuity goes on forever."
+ },
+ {
+  "id": "BUA305-181",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "An annuity whose payments are made at the BEGINNING of each period is:",
+  "options": {
+   "A": "An annuity due",
+   "B": "A sinking fund",
+   "C": "An ordinary annuity",
+   "D": "A deferred perpetuity"
+  },
+  "answer": "A",
+  "explanation": "An annuity due has payments at the start of each period. An ordinary annuity has payments at the end of each period."
+ },
+ {
+  "id": "BUA305-182",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "₦5,000 is saved at the end of each year for 3 years at 10% compounded annually. The amount at the end of year 3 is:",
+  "options": {
+   "A": "₦16,550",
+   "B": "₦15,000",
+   "C": "₦18,205",
+   "D": "₦16,500"
+  },
+  "answer": "A",
+  "explanation": "FV of an ordinary annuity = A × [(1 + r)^n − 1] ÷ r = 5,000 × 3.31 = ₦16,550. ₦18,205 treats it as an annuity due (× 1.10); ₦15,000 ignores interest."
+ },
+ {
+  "id": "BUA305-183",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "₦50,000 is deposited at the START of each year for 3 years at 10%. The amount at the end of year 3 is:",
+  "options": {
+   "A": "₦165,500",
+   "B": "₦150,000",
+   "C": "₦199,650",
+   "D": "₦182,050"
+  },
+  "answer": "D",
+  "explanation": "This is an annuity due: FV = 50,000 × [(1.10)^3 − 1] ÷ 0.10 × 1.10 = 165,500 × 1.10 = ₦182,050. ₦165,500 is the ordinary annuity value."
+ },
+ {
+  "id": "BUA305-184",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "What is the present value of ₦100,000 received at the end of each year for 3 years at 10%?",
+  "options": {
+   "A": "₦331,000.00",
+   "B": "₦300,000.00",
+   "C": "₦248,685.20",
+   "D": "₦273,553.72"
+  },
+  "answer": "C",
+  "explanation": "PV of an ordinary annuity = 100,000 × [1 − (1.10)^−3] ÷ 0.10 = 100,000 × 2.486852 = ₦248,685.20. ₦331,000 is the future value; ₦273,553.72 treats it as an annuity due."
+ },
+ {
+  "id": "BUA305-185",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "A mother wants each of her two sons to receive ₦15,000 a year for 5 years, the first payment in one year's time. At 17%, how much must she invest now?",
+  "options": {
+   "A": "₦112,297.05",
+   "B": "₦150,000.00",
+   "C": "₦47,990.19",
+   "D": "₦95,980.38"
+  },
+  "answer": "D",
+  "explanation": "PV for one son = 15,000 × [1 − (1.17)^−5] ÷ 0.17 = ₦47,990.19; for two sons = 2 × 47,990.19 = ₦95,980.38."
+ },
+ {
+  "id": "BUA305-186",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "What is the present value of ₦20,000 a year forever, the first payment in one year, at 10%?",
+  "options": {
+   "A": "₦181,818",
+   "B": "₦220,000",
+   "C": "₦200,000",
+   "D": "₦2,000"
+  },
+  "answer": "C",
+  "explanation": "This is a perpetuity: PV = A ÷ r = 20,000 ÷ 0.10 = ₦200,000. ₦220,000 would apply if the first payment were made today."
+ },
+ {
+  "id": "BUA305-187",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "An annual prize of ₦20,000 is to be paid forever, starting now. At 6%, the sum to set aside today is:",
+  "options": {
+   "A": "₦353,333.33",
+   "B": "₦333,333.33",
+   "C": "₦313,333.33",
+   "D": "₦120,000.00"
+  },
+  "answer": "A",
+  "explanation": "A perpetuity starting now = A + A ÷ r = 20,000 + 20,000 ÷ 0.06 = 20,000 + 333,333.33 = ₦353,333.33. ₦333,333.33 leaves out the payment made today."
+ },
+ {
+  "id": "BUA305-188",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "A claimant is offered a lump sum instead of ₦250 a month for 20 years. Which discount rate (compounded monthly) gives the claimant the bigger lump sum?",
+  "options": {
+   "A": "12%, giving about ₦34,895.19",
+   "B": "6%, giving about ₦34,895.19",
+   "C": "12%, giving about ₦22,704.85",
+   "D": "6%, giving about ₦22,704.85"
+  },
+  "answer": "B",
+  "explanation": "The 6% rate gives the bigger lump sum, about ₦34,895.19. PV = 250 × [1 − (1 + r/12)^−240] ÷ (r/12). At 6% (0.5% a month) PV = ₦34,895.19; at 12% (1% a month) PV = ₦22,704.85. The lower rate gives the higher present value."
+ },
+ {
+  "id": "BUA305-189",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "₦40,000 is received at the START of each year for 4 years. At 12%, the present value is:",
+  "options": {
+   "A": "₦160,000.00",
+   "B": "₦191,173.12",
+   "C": "₦136,073.25",
+   "D": "₦121,493.97"
+  },
+  "answer": "C",
+  "explanation": "Annuity due: PV = 40,000 × [1 − (1.12)^−4] ÷ 0.12 × 1.12 = 121,493.97 × 1.12 = ₦136,073.25. ₦121,493.97 is the ordinary annuity value."
+ },
+ {
+  "id": "BUA305-190",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "A perpetuity is:",
+  "options": {
+   "A": "A loan repaid in equal instalments",
+   "B": "A single payment received at maturity",
+   "C": "An annuity that continues forever",
+   "D": "An annuity paid only for one year"
+  },
+  "answer": "C",
+  "explanation": "A perpetuity is a stream of equal payments with no end. Its present value is A ÷ r; it has no future value because it never ends."
+ },
+ {
+  "id": "BUA305-191",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "A fund into which equal amounts are paid each period, earning interest, so that a known sum is available at a future date is a:",
+  "options": {
+   "A": "Sinking fund",
+   "B": "Lump sum",
+   "C": "Perpetuity",
+   "D": "Cash budget"
+  },
+  "answer": "A",
+  "explanation": "A sinking fund builds up a target sum (for example to replace an asset or repay a debt) through equal periodic payments plus interest."
+ },
+ {
+  "id": "BUA305-192",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "Amortisation of a loan means:",
+  "options": {
+   "A": "Repaying it in equal payments covering interest and principal",
+   "B": "Setting aside equal sums to replace a fixed asset",
+   "C": "Paying only the interest until the loan matures",
+   "D": "Paying the whole principal back in one final sum"
+  },
+  "answer": "A",
+  "explanation": "In amortisation, the borrower repays the loan in equal periodic payments, each containing interest and part of the principal. Setting aside sums to replace an asset is a sinking fund."
+ },
+ {
+  "id": "BUA305-193",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "A motel owner needs ₦500,000 in 5 years to replace fixed assets. If money earns 20% a year, the equal amount to set aside at the end of each year is:",
+  "options": {
+   "A": "₦167,189.85",
+   "B": "₦67,189.85",
+   "C": "₦200,938.79",
+   "D": "₦100,000.00"
+  },
+  "answer": "B",
+  "explanation": "Sinking fund payment = FV ÷ {[(1 + r)^n − 1] ÷ r} = 500,000 ÷ 7.4416 = ₦67,189.85. ₦100,000 ignores interest; ₦167,189.85 is the loan-repayment (present value) instalment."
+ },
+ {
+  "id": "BUA305-194",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "Equipment worth ₦1,600,000 must be replaced in 4 years. If deposits earn 15% a year, the equal annual deposit (at the end of each year) is:",
+  "options": {
+   "A": "₦240,000.00",
+   "B": "₦400,000.00",
+   "C": "₦560,424.56",
+   "D": "₦320,424.56"
+  },
+  "answer": "D",
+  "explanation": "A = 1,600,000 ÷ {[(1.15)^4 − 1] ÷ 0.15} = 1,600,000 ÷ 4.993375 = ₦320,424.56. ₦400,000 ignores interest."
+ },
+ {
+  "id": "BUA305-195",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "What equal annual premium, invested at 18%, will provide ₦85,000 at the end of 10 years?",
+  "options": {
+   "A": "₦18,913.74",
+   "B": "₦8,500.00",
+   "C": "₦3,613.74",
+   "D": "₦16,240.48"
+  },
+  "answer": "C",
+  "explanation": "Premium = 85,000 ÷ {[(1.18)^10 − 1] ÷ 0.18} = 85,000 ÷ 23.52131 = ₦3,613.74. ₦8,500 ignores interest; ₦18,913.74 is the instalment that would repay a ₦85,000 loan."
+ },
+ {
+  "id": "BUA305-196",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "A building costs ₦1,200,000. The buyer pays ₦400,000 down and repays the balance in 4 equal annual instalments at 13%. Each instalment is:",
+  "options": {
+   "A": "₦403,433.04",
+   "B": "₦268,955.36",
+   "C": "₦168,955.36",
+   "D": "₦200,000.00"
+  },
+  "answer": "B",
+  "explanation": "Only the ₦800,000 balance is amortised: A = 800,000 ÷ {[1 − (1.13)^−4] ÷ 0.13} = 800,000 ÷ 2.9744713 = ₦268,955.36. ₦403,433.04 wrongly amortises the full ₦1,200,000."
+ },
+ {
+  "id": "BUA305-197",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "For an ₦800,000 loan at 13% repaid by equal annual instalments of ₦268,955.36, the interest in the first instalment is:",
+  "options": {
+   "A": "₦104,000.00",
+   "B": "₦164,955.36",
+   "C": "₦268,955.36",
+   "D": "₦34,964.20"
+  },
+  "answer": "A",
+  "explanation": "First-year interest = opening balance × r = 800,000 × 0.13 = ₦104,000. The rest of the instalment, ₦164,955.36, repays principal."
+ },
+ {
+  "id": "BUA305-198",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "For an ₦800,000 loan at 13% repaid by equal annual instalments of ₦268,955.36, the balance outstanding after the first instalment is:",
+  "options": {
+   "A": "₦696,000.00",
+   "B": "₦635,044.64",
+   "C": "₦531,044.64",
+   "D": "₦800,000.00"
+  },
+  "answer": "B",
+  "explanation": "Balance = 800,000 − (268,955.36 − 104,000 interest) = 800,000 − 164,955.36 = ₦635,044.64. ₦531,044.64 subtracts the whole instalment and ignores the interest."
+ },
+ {
+  "id": "BUA305-199",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "A ₦175,000 fee is to be repaid in equal monthly instalments over 2 years at 2% interest a month. Each instalment is:",
+  "options": {
+   "A": "₦9,252.44",
+   "B": "₦7,291.67",
+   "C": "₦3,500.00",
+   "D": "₦10,791.67"
+  },
+  "answer": "A",
+  "explanation": "With 24 monthly payments at 2%: A = 175,000 ÷ {[1 − (1.02)^−24] ÷ 0.02} = 175,000 ÷ 18.913926 = ₦9,252.44. ₦7,291.67 ignores interest; ₦10,791.67 adds simple interest of ₦3,500 a month."
+ },
+ {
+  "id": "BUA305-200",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "As a loan is amortised by equal instalments, what happens over time?",
+  "options": {
+   "A": "Both the interest and principal parts stay constant",
+   "B": "The interest part falls and the principal part rises",
+   "C": "The interest part rises and the principal part falls",
+   "D": "The instalment itself falls a little each period"
+  },
+  "answer": "B",
+  "explanation": "Interest is charged on the balance outstanding, which falls after every payment, so the interest part falls and more of each equal instalment repays principal."
+ },
+ {
+  "id": "BUA305-201",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "A ₦200,000 building is bought with ₦90,000 down; the balance is repaid in 5 equal annual instalments at 30%. Each instalment is:",
+  "options": {
+   "A": "₦45,163.97",
+   "B": "₦22,000.00",
+   "C": "₦82,116.31",
+   "D": "₦55,000.00"
+  },
+  "answer": "A",
+  "explanation": "Each instalment is ₦45,163.97. Balance = 200,000 − 90,000 = ₦110,000. A = 110,000 ÷ {[1 − (1.3)^−5] ÷ 0.3} = 110,000 ÷ 2.435570 = ₦45,163.97. ₦82,116.31 wrongly amortises the full ₦200,000."
+ }
+]

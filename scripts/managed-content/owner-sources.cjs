@@ -2,7 +2,8 @@
 // A13): generation fails unless everything published after every migration comes from the owner's files.
 //   1. Every published note is a study guide topic.
 //   2. Every published CBT question is in an official bank import's published set.
-//   3. No theory question, model answer or rubric is published, until the owner's own theory source exists.
+//   3. No theory question, model answer or rubric is published but the owner's own theory packs' (theory-packs.cjs, her final
+//      pack of 30 Nov 2026), each exactly as its layer publishes it.
 //   4. Every published overview key other than the title has a source: a guide course's outcomes, how it is assessed,
 //      and a text that is the guide's examinable line (or AMS 101's line about the exam); a handoff course's paragraph
 //      and syllabus list (and BUA 204's formula sheet). Nothing else.
@@ -25,7 +26,7 @@ const HANDOFF = {
 const RULES = {
   1: 'rule 1: every published note is a study guide topic',
   2: "rule 2: every published CBT question is in an official bank import's published set",
-  3: 'rule 3: no theory question, model answer or rubric is published',
+  3: "rule 3: no theory question, model answer or rubric is published but the owner's theory packs'",
   4: "rule 4: every published overview key other than the title comes from the owner's files",
   5: "rule 5: every course's reading list is empty",
 }
@@ -34,13 +35,15 @@ const same = (left, right) => JSON.stringify(left) === JSON.stringify(right)
 
 /** Every way the published content breaks the rule, each naming the course, the kind, the source key (or overview key)
  *  and the rule. `state` is the published state (owner-rule.cjs publishedBefore or publishedAfter); `courses` are the
- *  app's courses with their reading lists. */
-function ownerSourceFailures(state, bankPlans, guides, courses) {
+ *  app's courses with their reading lists; `theory` the owner's theory packs as their layer publishes them
+ *  (theory-packs.cjs theoryPlan), the only theory allowed. */
+function ownerSourceFailures(state, bankPlans, guides, courses, theory = null) {
   const failures = []
   const fail = (slug, kind, key, rule) => failures.push(`${slug} ${kind} ${key}: ${RULES[rule]}`)
   const banks = new Map(bankPlans.map(plan => [plan.courseId, new Map(publishedCbt(plan).map(record => [record.itemId, record]))]))
   const guideByCourse = new Map(guides.map(plan => [plan.courseId, plan]))
   const guideNotes = new Map(guides.flatMap(plan => plan.notes.map(note => [note.itemId, note])))
+  const packItems = new Map((theory?.courses ?? []).flatMap(course => course.items.map(item => [item.itemId, { ...item, courseId: course.courseId }])))
   for (const course of state.courses) {
     const { slug } = course
     for (const record of course.kinds.note) {
@@ -57,7 +60,12 @@ function ownerSourceFailures(state, bankPlans, guides, courses) {
       }
     }
     for (const kind of ['theory_question', 'model_answer', 'rubric']) {
-      for (const record of course.kinds[kind]) fail(slug, kind, record.sourceKey, 3)
+      for (const record of course.kinds[kind]) {
+        const item = packItems.get(record.itemId)
+        const theirs = item && item.courseId === course.courseId && item.kind === kind && item.sourceKey === record.sourceKey
+          && (item.parentItemId ?? null) === record.parentItemId && record.revision === 1 && same(item.payload, record.payload)
+        if (!theirs) fail(slug, kind, record.sourceKey, 3)
+      }
     }
     for (const record of course.kinds.course_overview) {
       const keys = Object.keys(record.payload).filter(key => key !== 'title')
@@ -91,8 +99,8 @@ function ownerSourceFailures(state, bankPlans, guides, courses) {
 }
 
 /** Stop generation, naming every failure, unless everything published comes from the owner's files. */
-function checkOwnerSources(state, bankPlans, guides, courses) {
-  const failures = ownerSourceFailures(state, bankPlans, guides, courses)
+function checkOwnerSources(state, bankPlans, guides, courses, theory = null) {
+  const failures = ownerSourceFailures(state, bankPlans, guides, courses, theory)
   if (failures.length) {
     throw new Error(`Published content that is not from the owner's files (${failures.length}):\n${failures.join('\n')}`)
   }

@@ -1,5 +1,6 @@
 // Shared theory submission bounds and the published feedback that may cross the client boundary.
 import { z } from 'zod'
+import { guideBlockList, guideInlineText } from '@/lib/operator/editor-contract'
 
 // Client-side draft bounds. Drafts and reflections stay in page state and are never sent.
 export const THEORY_ANSWER_MAX_LENGTH = 20000
@@ -17,6 +18,8 @@ export const theorySubmission = z.object({
 export const theoryQuestion = z.object({
   itemId: z.string().uuid(), publishedRevision: z.number().int().positive(),
   prompt: z.string().min(1).max(20000), examTip: z.string().max(10000).optional(),
+  // The question's total marks, where its source gives them.
+  marks: z.number().min(0.5).max(1000).optional(),
   displayNumber: z.number().int().positive().optional(),
 }).strict()
 
@@ -25,10 +28,14 @@ const publishedText = z.object({
   body: z.string().min(1).max(200000),
 }).strict()
 
+// A model answer's and a rubric's text as a study guide's tree of text, where its source gives it: rendered as the notes
+// are, never as HTML. `pointSpans` holds one line for each of `points`.
 export const theoryFeedback = z.object({
   question: theoryQuestion,
-  modelAnswer: publishedText,
-  rubric: publishedText.extend({ points: z.array(z.string().min(1).max(200000)).min(1) }).strict().nullable(),
+  modelAnswer: publishedText.extend({ blocks: guideBlockList.optional() }).strict(),
+  rubric: publishedText.extend({ points: z.array(z.string().min(1).max(200000)).min(1),
+    pointSpans: z.array(guideInlineText).min(1).optional() }).strict()
+    .refine(rubric => rubric.pointSpans === undefined || rubric.pointSpans.length === rubric.points.length).nullable(),
 }).strict()
 
 export type TheorySubmission = z.infer<typeof theorySubmission>

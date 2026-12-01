@@ -191,8 +191,8 @@ select is((select jsonb_agg(jsonb_build_array(course_code, display_title)) from 
 select is(pg_temp.count('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid, 'cbt_question'), 381, 'FIN-CM101: 381 questions are published');
 select is(pg_temp.count('b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid, 'note'), 8, 'FIN-CM101: 8 notes are published');
 select is((select count(*)::integer from public.managed_content_items where course_id = 'b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid
-  and kind in ('theory_question', 'model_answer', 'rubric', 'course_overview') and published_revision is not null), 0,
-  'FIN-CM101: no theory and no overview are published');
+  and kind in ('theory_question', 'model_answer', 'rubric', 'course_overview') and published_revision is not null), 72,
+  'FIN-CM101: no overview, and FIN101''s 24 theory questions with their answers and rubrics');
 select is((select count(*)::integer from public.managed_content_items where course_id = 'b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid
   and created_by = '00000000-0000-4000-8000-000000000042' and published_revision is null), 0,
   'FIN-CM101: nothing else is on its new course');
@@ -325,8 +325,8 @@ select is((select jsonb_agg(jsonb_build_array(course_code, display_title)) from 
 select is(pg_temp.count('21bb0532-6363-5955-a0d5-a9a85d734e7d'::uuid, 'cbt_question'), 168, 'FIN313: 168 questions are published');
 select is(pg_temp.count('21bb0532-6363-5955-a0d5-a9a85d734e7d'::uuid, 'note'), 14, 'FIN313: 14 notes are published');
 select is((select count(*)::integer from public.managed_content_items where course_id = '21bb0532-6363-5955-a0d5-a9a85d734e7d'::uuid
-  and kind in ('theory_question', 'model_answer', 'rubric', 'course_overview') and published_revision is not null), 0,
-  'FIN313: no theory and no overview are published');
+  and kind in ('theory_question', 'model_answer', 'rubric', 'course_overview') and published_revision is not null), 102,
+  'FIN313: no overview, and FIN-CM313''s 34 theory questions with their answers and rubrics');
 select is((select count(*)::integer from public.managed_content_items where course_id = '21bb0532-6363-5955-a0d5-a9a85d734e7d'::uuid
   and created_by = '00000000-0000-4000-8000-000000000042' and published_revision is null), 0,
   'FIN313: nothing else is on its new course');
@@ -392,8 +392,8 @@ select is((select jsonb_agg(jsonb_build_array(course_code, display_title)) from 
 select is(pg_temp.count('a3fbe0c1-5892-5860-b78f-fbc07ef9627d'::uuid, 'cbt_question'), 113, 'ACS317: 113 questions are published');
 select is(pg_temp.count('a3fbe0c1-5892-5860-b78f-fbc07ef9627d'::uuid, 'note'), 10, 'ACS317: 10 notes are published');
 select is((select count(*)::integer from public.managed_content_items where course_id = 'a3fbe0c1-5892-5860-b78f-fbc07ef9627d'::uuid
-  and kind in ('theory_question', 'model_answer', 'rubric', 'course_overview') and published_revision is not null), 0,
-  'ACS317: no theory and no overview are published');
+  and kind in ('theory_question', 'model_answer', 'rubric', 'course_overview') and published_revision is not null), 87,
+  'ACS317: no overview, and LAG-ACS317''s 29 theory questions with their answers and rubrics');
 select is((select count(*)::integer from public.managed_content_items where course_id = 'a3fbe0c1-5892-5860-b78f-fbc07ef9627d'::uuid
   and created_by = '00000000-0000-4000-8000-000000000042' and published_revision is null), 0,
   'ACS317: nothing else is on its new course');
@@ -449,7 +449,12 @@ select is(public.begin_campus_bot_chat('c0b20000-0000-4000-8000-000000000012', '
 
 -- ---------------------------------------------------------------------------------------------------------------
 -- The owner content rule runs again or rolls back only once the copies are rolled back; then the copies apply again.
+-- The final pack (30 Nov 2026) is rolled back first: its theory and guide changes are on courses the rule audits too.
 -- ---------------------------------------------------------------------------------------------------------------
+select is(private.theory_practice_final_pack('rollback'), 'rolled-back', 'the theory practice of 30 Nov 2026 (20261130150000) rolled back for this test');
+select is(private.study_guide_final_pack_updates('rollback'), 'rolled-back', 'the final pack''s guide updates (20261130140000) rolled back for this test');
+select is(array[private.study_guide('study_guide_lag_bua221', 'rollback')],
+  array_fill('rolled-back'::text, array[1]), 'the LAG-BUA221 guide (20261130130300), on a course the owner content rule emptied, rolled back for this test');
 select throws_ok($$select private.owner_content_rule('apply')$$, 'P0001',
   'Owner content rule: business-statistics cbt_question is not what this rule replaces',
   'while the copies are published, the owner content rule does not run again');
@@ -457,14 +462,23 @@ select throws_ok($$select private.owner_content_rule('rollback')$$, 'P0001',
   'Owner content rule: business-statistics cbt_question is not what this rule published', 'nor roll back');
 select is(array[private.study_guide('study_guide_fin_cm101_replacement', 'rollback'), private.study_guide('study_guide_fin101_replacement', 'rollback')],
   array_fill('rolled-back'::text, array[2]), 'the 2 study guide replacements of 30 Nov 2026 (20261130100200-20261130100300) rolled back for this test');
-select is(array[private.official_bank_fin_cm101_topic_names_revision('rollback'), private.official_bank_fin101_topic_names_revision('rollback'), private.official_bank_bua305_revision('rollback'),
+select is(array[private.official_bank_acs317_wording_revision('rollback'), private.official_bank_fin313_wording_revision('rollback'), private.official_bank_fin_cm101_wording_revision('rollback'),
+    private.official_bank_fin101_wording_revision('rollback'), private.official_bank_tax_cm313_wording_revision('rollback'), private.official_bank_lag_fin203_wording_revision('rollback'),
+    private.official_bank_lag_bua221_wording_revision('rollback'), private.official_bank_ins_cm203_wording_revision('rollback'), private.official_bank_ins_cm201_wording_revision('rollback'),
+    private.official_bank_fin_cm217_wording_revision('rollback'), private.official_bank_fin_cm215_wording_revision('rollback'), private.official_bank_eco203_wording_revision('rollback'),
+    private.official_bank_eco201_wording_revision('rollback'), private.official_bank_acs207_wording_revision('rollback'), private.official_bank_lag_fin343_wording_revision('rollback'),
+    private.official_bank_lag_fin341_wording_revision('rollback'), private.official_bank_lag_fin321_wording_revision('rollback'), private.official_bank_lag_acs317_wording_revision('rollback'),
+    private.official_bank_ins307_wording_revision('rollback'), private.official_bank_ins305_wording_revision('rollback'), private.official_bank_ins303_wording_revision('rollback'),
+    private.official_bank_fin_cm317_wording_revision('rollback'), private.official_bank_fin_cm313_wording_revision('rollback'), private.official_bank_fin_cm305_wording_revision('rollback'),
+    private.official_bank_fin_cm303_wording_revision('rollback'), private.official_bank_bua321_wording_revision('rollback'), private.official_bank_bua305_wording_revision('rollback'),
+    private.official_bank_fin_cm101_topic_names_revision('rollback'), private.official_bank_fin101_topic_names_revision('rollback'), private.official_bank_bua305_revision('rollback'),
     private.official_bank_fin_cm101_revision('rollback'), private.official_bank_acs213_revision('rollback'), private.official_bank_lag_bua210_revision('rollback'),
     private.official_bank_bua203_revision('rollback'), private.official_bank_pul101_revision('rollback'), private.official_bank_lag_acs213_revision('rollback'),
     private.official_bank_ins101_revision('rollback'), private.official_bank_lag_acs209_revision('rollback'), private.official_bank_fin101_revision('rollback'),
     private.official_bank_fin_cm209_revision('rollback'), private.official_bank_eco201_revision('rollback'), private.official_bank_eco101_revision('rollback'),
     private.official_bank_ams103_revision('rollback'), private.official_bank_acs101_revision('rollback'), private.official_bank_acc101_revision('rollback'),
     private.official_bank_acc_cm201_revision('rollback'), private.official_bank_soc101_revision('rollback')],
-  array_fill('rolled-back'::text, array[20]), 'the 20 bank revisions of 29 and 30 Nov 2026 (20261129113100-20261130100100) rolled back for this test');
+  array_fill('rolled-back'::text, array[47]), 'the 47 bank revisions of 29 and 30 Nov 2026 (20261129113100-20261130122600) rolled back for this test');
 select is(array[private.official_bank_lag_bua221('rollback'), private.official_bank_ent211_revision('rollback'), private.official_bank_ent211_replacement('rollback')],
   array_fill('rolled-back'::text, array[3]), 'the LAG-BUA221 bank (20261129104500), ENT211 bank revision (20261129102300) and ENT211 bank replacement (20261129100900) rolled back for this test');
 select is(array[private.study_guide('study_guide_bua203', 'rollback'), private.study_guide('study_guide_lag_bua210', 'rollback'),

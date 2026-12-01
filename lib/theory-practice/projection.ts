@@ -24,10 +24,15 @@ export function projectTheoryPractice(rows: ReadonlyArray<PublishedManagedConten
     const answer = answers[0]!
     const rubric = rubrics[0]
     const body = rubric?.payload.body
+    // Her text as a tree of text too, where it is published: kept only when it lines up with the plain points.
+    const points = typeof body === 'string' ? authoredRubricPoints(body) : []
+    const spans = rubric?.payload.points
     const parsed = theoryFeedback.safeParse({ question,
-      modelAnswer: { itemId: answer.item_id, publishedRevision: answer.revision, body: answer.payload.body },
+      modelAnswer: { itemId: answer.item_id, publishedRevision: answer.revision, body: answer.payload.body,
+        ...(answer.payload.blocks === undefined ? {} : { blocks: answer.payload.blocks }) },
       rubric: rubric && typeof body === 'string'
-        ? { itemId: rubric.item_id, publishedRevision: rubric.revision, body, points: authoredRubricPoints(body) }
+        ? { itemId: rubric.item_id, publishedRevision: rubric.revision, body, points,
+          ...(Array.isArray(spans) && spans.length === points.length ? { pointSpans: spans } : {}) }
         : null,
     })
     if (!parsed.success) return null

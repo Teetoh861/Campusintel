@@ -14,7 +14,7 @@ const everyGuide = () => [...fs.readdirSync(SOURCE_DIR).sort().map(code => [code
 
 const QUESTION = '11111111-1111-4111-8111-111111111111'
 
-test('"What you must know" gains a capital first letter and nothing else, in all 793 topics', () => {
+test('"What you must know" gains a capital first letter and nothing else, in all 835 topics', () => {
   let topics = 0
   for (const [code, guide] of everyGuide()) {
     for (const topic of guide.topics) {
@@ -29,8 +29,8 @@ test('"What you must know" gains a capital first letter and nothing else, in all
       topics++
     }
   }
-  assert.equal(topics, 793, '183 topics, Ready Materials batch 2\'s 69, batch 3\'s 263, INS305\'s 12, batches 5 and 6\'s 250 for BUA 323\'s first 4, '
-    + 'and on 30 Nov 2026 ECO 201\'s 12 and FIN 101\'s new 8')
+  assert.equal(topics, 835, '183 topics, Ready Materials batch 2\'s 69, batch 3\'s 263, INS305\'s 12, batches 5 and 6\'s 250 for BUA 323\'s first 4, '
+    + 'and on 30 Nov 2026 ECO 201\'s 12, FIN 101\'s new 8 and the final pack\'s new guides\' 42')
 })
 
 test('the assessment lines say every topic is examinable without mentioning the guide', () => {

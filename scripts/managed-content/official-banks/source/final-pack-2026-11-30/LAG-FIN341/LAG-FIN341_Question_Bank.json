@@ -1,0 +1,2147 @@
+[
+ {
+  "id": "FIN341-001",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "According to the classical school, the role of government in the economy should be:",
+  "options": {
+   "A": "Full control of prices and wages",
+   "B": "Active management of aggregate demand",
+   "C": "Direct ownership of all industries",
+   "D": "Limited, since the economy corrects itself"
+  },
+  "answer": "D",
+  "explanation": "The classicals believed flexible prices, wages and interest rates make the economy self-correcting, so government should play only a limited role; active demand management is the Keynesian view."
+ },
+ {
+  "id": "FIN341-002",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "Which of the following is a tool of fiscal policy rather than monetary policy?",
+  "options": {
+   "A": "Raising the cash reserve ratio",
+   "B": "Selling treasury bills through OMO",
+   "C": "Raising the rate of company income tax",
+   "D": "Raising the Monetary Policy Rate"
+  },
+  "answer": "C",
+  "explanation": "Changing tax rates is fiscal policy, run by government through the budget. The cash reserve ratio, open market operations and the MPR are CBN monetary tools."
+ },
+ {
+  "id": "FIN341-003",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "A restrictive (tight) monetary policy is most appropriate when the economy faces:",
+  "options": {
+   "A": "High inflation and overheating",
+   "B": "A large budget surplus",
+   "C": "Deep recession and job losses",
+   "D": "Falling prices and weak demand"
+  },
+  "answer": "A",
+  "explanation": "Restrictive policy reduces money supply and raises interest rates to cut aggregate demand, which is the cure for inflation and overheating. Recession and falling prices call for expansionary policy."
+ },
+ {
+  "id": "FIN341-004",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "Which objective of monetary policy is NOT normally shared with fiscal policy?",
+  "options": {
+   "A": "Soundness of the financial sector",
+   "B": "Balance of payments equilibrium",
+   "C": "Economic growth",
+   "D": "Price stability"
+  },
+  "answer": "A",
+  "explanation": "Financial sector soundness is mainly a central bank responsibility. Price stability, growth and balance of payments equilibrium are objectives of both monetary and fiscal policy."
+ },
+ {
+  "id": "FIN341-005",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "Employment generation became a major objective of monetary policy mainly after:",
+  "options": {
+   "A": "The oil boom of the 1970s",
+   "B": "The Second World War ended in 1945",
+   "C": "The CBN Act of 2007 was passed",
+   "D": "The Great Depression of the 1930s"
+  },
+  "answer": "D",
+  "explanation": "Mass unemployment during the Great Depression and Keynes's work made employment an objective of policy. Earlier, the classicals saw inflation as the main problem."
+ },
+ {
+  "id": "FIN341-006",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "Real GDP rises from ₦200 trillion to ₦206 trillion in one year. The growth rate of real GDP is:",
+  "options": {
+   "A": "0.3%",
+   "B": "6%",
+   "C": "3%",
+   "D": "2.9%"
+  },
+  "answer": "C",
+  "explanation": "Growth rate = (206 − 200) ÷ 200 × 100 = 6 ÷ 200 × 100 = 3%. Dividing by the new figure (206) instead of the old one gives the wrong 2.9%."
+ },
+ {
+  "id": "FIN341-007",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "The consumer price index rises from 250 to 290. The inflation rate is:",
+  "options": {
+   "A": "16%",
+   "B": "40%",
+   "C": "13.8%",
+   "D": "14%"
+  },
+  "answer": "A",
+  "explanation": "Inflation = (290 − 250) ÷ 250 × 100 = 40 ÷ 250 × 100 = 16%. Forty is the change in index points, not the percentage; 13.8% comes from wrongly dividing by 290."
+ },
+ {
+  "id": "FIN341-008",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "Under section 2 of the CBN Act 2007, which of these is one of the principal objects of the CBN?",
+  "options": {
+   "A": "Collecting companies income tax",
+   "B": "Preparing the Federal budget estimates",
+   "C": "Managing all Federal Government debt",
+   "D": "Ensuring monetary and price stability"
+  },
+  "answer": "D",
+  "explanation": "Section 2 lists the CBN's objects: monetary and price stability, issuing legal tender, keeping external reserves, promoting a sound financial system, and acting as banker and adviser to the Federal Government. Tax, the budget and debt management belong to other bodies."
+ },
+ {
+  "id": "FIN341-009",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "Under section 12 of the CBN Act 2007, the Monetary Policy Committee has how many members?",
+  "options": {
+   "A": "10",
+   "B": "11",
+   "C": "14",
+   "D": "12"
+  },
+  "answer": "D",
+  "explanation": "The MPC has the Governor (chairman), 4 Deputy Governors, 2 Board members, 3 presidential appointees and 2 appointees of the Governor: 1 + 4 + 2 + 3 + 2 = 12."
+ },
+ {
+  "id": "FIN341-010",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "The section of the CBN Act 2007 that declares the CBN an independent body in the discharge of its functions is:",
+  "options": {
+   "A": "Section 38",
+   "B": "Section 12",
+   "C": "Section 2",
+   "D": "Section 1(3)"
+  },
+  "answer": "D",
+  "explanation": "Section 1(3) states that the Bank shall be an independent body in the discharge of its functions. Section 2 lists its objects, section 12 sets up the MPC and section 38 covers advances to the Federal Government."
+ },
+ {
+  "id": "FIN341-011",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "The Phillips curve shows an inverse relationship between:",
+  "options": {
+   "A": "Inflation and unemployment",
+   "B": "Interest rates and investment",
+   "C": "Money supply and output",
+   "D": "Taxes and government spending"
+  },
+  "answer": "A",
+  "explanation": "A. W. Phillips (1958) found from UK data that lower unemployment came with higher (wage) inflation and vice versa, which is why policy faces a trade-off between the two."
+ },
+ {
+  "id": "FIN341-012",
+  "topic": "1. Monetary Policy as a Stabilisation Measure and Its Objectives",
+  "question": "Because the objectives of monetary policy often conflict, the authorities must:",
+  "options": {
+   "A": "Abandon monetary policy and use only fiscal policy",
+   "B": "Fix the exchange rate permanently",
+   "C": "Make a policy trade-off among objectives",
+   "D": "Pursue every objective equally at once"
+  },
+  "answer": "C",
+  "explanation": "Policy conflict means pursuing one objective can worsen another, so the authorities must choose which objective to prioritise and accept some cost on others. Inflation targeting is one way of resolving this."
+ },
+ {
+  "id": "FIN341-013",
+  "topic": "2. Instruments of Monetary Policy",
+  "question": "In 2006 the CBN replaced the Minimum Rediscount Rate with:",
+  "options": {
+   "A": "The cash reserve ratio",
+   "B": "The treasury bill rate",
+   "C": "The liquidity ratio",
+   "D": "The Monetary Policy Rate"
+  },
+  "answer": "D",
+  "explanation": "The Monetary Policy Rate (MPR) replaced the MRR as the CBN's anchor rate in 2006, together with a standing facilities corridor around it."
+ },
+ {
+  "id": "FIN341-014",
+  "topic": "2. Instruments of Monetary Policy",
+  "question": "At its 21–22 September 2026 meeting, the CBN's Monetary Policy Committee reset the MPR from 26.5% to:",
+  "options": {
+   "A": "23%",
+   "B": "20%",
+   "C": "24.75%",
+   "D": "27%"
+  },
+  "answer": "A",
+  "explanation": "The MPC cut the MPR by 350 basis points, from 26.5% to 23%, in September 2026. 20% is what the Standing Deposit Facility rate became (MPR minus 300 basis points)."
+ },
+ {
+  "id": "FIN341-015",
+  "topic": "2. Instruments of Monetary Policy",
+  "question": "The MPR is 23% and the corridor is +50/−300 basis points. The Standing Lending Facility and Standing Deposit Facility rates are:",
+  "options": {
+   "A": "23.5% and 20%",
+   "B": "26% and 22.5%",
+   "C": "73% and −277%",
+   "D": "23.05% and 22.7%"
+  },
+  "answer": "A",
+  "explanation": "100 basis points = 1 percentage point. SLF = 23% + 0.50% = 23.5%; SDF = 23% − 3.00% = 20%. Treating basis points as whole percentage points (73% and −277%), or as thousandths of a point (23.05% and 22.7%), gives the wrong figures."
+ },
+ {
+  "id": "FIN341-016",
+  "topic": "2. Instruments of Monetary Policy",
+  "question": "Which of these is a limitation of the bank rate (MPR) as a monetary policy tool?",
+  "options": {
+   "A": "It can only be changed once in ten years by law",
+   "B": "It directly fixes the price of every good",
+   "C": "Banks with excess liquidity may not borrow from the CBN",
+   "D": "It has no effect on any other interest rate"
+  },
+  "answer": "C",
+  "explanation": "If banks already hold plenty of cash, they do not need to borrow from the CBN, so changes in the rate have little effect on them. Other limitations include NBFIs outside CBN control and government being the main borrower."
+ },
+ {
+  "id": "FIN341-017",
+  "topic": "2. Instruments of Monetary Policy",
+  "question": "To reduce money supply through open market operations, the CBN should:",
+  "options": {
+   "A": "Cut the Monetary Policy Rate",
+   "B": "Sell government securities to the public",
+   "C": "Buy government securities from the public",
+   "D": "Lower the cash reserve ratio"
+  },
+  "answer": "B",
+  "explanation": "Selling securities transfers cash from banks and the public to the CBN, so bank reserves and money supply fall (sell to soak, buy to boost). The other actions all expand money supply."
+ },
+ {
+  "id": "FIN341-018",
+  "topic": "2. Instruments of Monetary Policy",
+  "question": "A commercial bank has deposits of ₦800 billion and the cash reserve ratio is 45%. The amount it must keep with the CBN is:",
+  "options": {
+   "A": "₦45 billion",
+   "B": "₦800 billion",
+   "C": "₦360 billion",
+   "D": "₦440 billion"
+  },
+  "answer": "C",
+  "explanation": "Required reserves = 0.45 × ₦800 billion = ₦360 billion. ₦440 billion is what remains for other uses."
+ },
+ {
+  "id": "FIN341-019",
+  "topic": "2. Instruments of Monetary Policy",
+  "question": "Which instrument is described as the most passive tool of monetary policy, with no legal backing?",
+  "options": {
+   "A": "Open market operations",
+   "B": "Special deposits",
+   "C": "Moral suasion",
+   "D": "Cash reserve ratio"
+  },
+  "answer": "C",
+  "explanation": "Moral suasion is persuasion of banks, for example through the Bankers' Committee. It has no legal backing and works best when banks fear firmer action. Special deposits and reserve ratios are backed by section 45 of the CBN Act."
+ },
+ {
+  "id": "FIN341-020",
+  "topic": "2. Instruments of Monetary Policy",
+  "question": "When the CBN directs banks to lend a stated share of credit to agriculture, it is using:",
+  "options": {
+   "A": "Open market operations",
+   "B": "Selective credit control",
+   "C": "The liquidity ratio",
+   "D": "The standing deposit facility"
+  },
+  "answer": "B",
+  "explanation": "Selective credit controls (directives) guide the sectoral allocation of bank credit, such as lending to agriculture or small businesses. They are direct rather than market-based tools."
+ },
+ {
+  "id": "FIN341-021",
+  "topic": "2. Instruments of Monetary Policy",
+  "question": "The currency-deposit ratio is 0.2, the reserve-deposit ratio is 0.1 and high-powered money is ₦500 billion. The money supply is:",
+  "options": {
+   "A": "₦2,000 billion",
+   "B": "₦5,000 billion",
+   "C": "₦600 billion",
+   "D": "₦1,500 billion"
+  },
+  "answer": "A",
+  "explanation": "Money multiplier m = (1 + c) ÷ (c + r) = 1.2 ÷ 0.3 = 4. Money supply = m × H = 4 × ₦500 billion = ₦2,000 billion."
+ },
+ {
+  "id": "FIN341-022",
+  "topic": "2. Instruments of Monetary Policy",
+  "question": "With a currency-deposit ratio of 0.2, raising the reserve-deposit ratio from 0.1 to 0.2 changes the money multiplier from:",
+  "options": {
+   "A": "3 to 4",
+   "B": "10 to 5",
+   "C": "4 to 6",
+   "D": "4 to 3"
+  },
+  "answer": "D",
+  "explanation": "m = (1 + c) ÷ (c + r). Before: 1.2 ÷ 0.3 = 4. After: 1.2 ÷ 0.4 = 3. A higher reserve requirement lowers the multiplier and so the money supply."
+ },
+ {
+  "id": "FIN341-023",
+  "topic": "2. Instruments of Monetary Policy",
+  "question": "The bank rate, OMO and reserve requirements, which work by influencing the cost, volume and availability of bank reserves, are known as:",
+  "options": {
+   "A": "Automatic stabilisers in the tax system",
+   "B": "Quantitative (general) tools of monetary policy",
+   "C": "Fiscal instruments of the Federal Government",
+   "D": "Qualitative (selective) tools of monetary policy"
+  },
+  "answer": "B",
+  "explanation": "These are the 'impartial' quantitative tools: they act on bank reserves across the whole system. Qualitative tools such as selective credit controls target particular sectors."
+ },
+ {
+  "id": "FIN341-024",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "Why does the CBN use immediate and intermediate targets instead of aiming directly at GDP?",
+  "options": {
+   "A": "The CBN Act 2007 forbids the CBN from caring about GDP",
+   "B": "GDP figures are never published for the Nigerian economy",
+   "C": "The CBN cannot control GDP directly and policy acts with lags",
+   "D": "GDP responds instantly and fully to every open market operation"
+  },
+  "answer": "C",
+  "explanation": "The CBN controls instruments such as OMO, not GDP, and the chain from OMO to GDP is long and lagged. Breaking it into targets the CBN understands better makes policy manageable."
+ },
+ {
+  "id": "FIN341-025",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "In the chain OMO → bank reserves → money supply → GDP, the money supply is the:",
+  "options": {
+   "A": "Immediate target",
+   "B": "Intermediate target",
+   "C": "Ultimate objective",
+   "D": "Initiating instrument"
+  },
+  "answer": "B",
+  "explanation": "The money supply sits between the immediate target (bank reserves) and the ultimate objective (GDP), so it is the intermediate target. OMO is the instrument."
+ },
+ {
+  "id": "FIN341-026",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "Which of the following is an immediate (operating) target of monetary policy?",
+  "options": {
+   "A": "Long-term interest rate",
+   "B": "Unemployment rate",
+   "C": "GDP growth rate",
+   "D": "Bank reserves"
+  },
+  "answer": "D",
+  "explanation": "Bank reserves (or the short-term interest rate) respond quickly and closely to instruments such as OMO, so they serve as the immediate target. The long-term rate is an intermediate target; GDP and unemployment relate to the ultimate goals."
+ },
+ {
+  "id": "FIN341-027",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "Using multiple targets at both the immediate and intermediate stages is considered impractical because:",
+  "options": {
+   "A": "Interest rates and reserves can never be measured accurately",
+   "B": "Multiple targets are usually incompatible with one another",
+   "C": "The CBN Act allows the Bank to use only one instrument",
+   "D": "The CBN has too few staff to read all the extra data"
+  },
+  "answer": "B",
+  "explanation": "Targets often pull in different directions, and the CBN can effectively manage only one target at a time, so multiple targets are impractical."
+ },
+ {
+  "id": "FIN341-028",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "Monetarists prefer which variable as the intermediate target of monetary policy?",
+  "options": {
+   "A": "The level of GDP",
+   "B": "The money supply",
+   "C": "The exchange rate",
+   "D": "The long-term interest rate"
+  },
+  "answer": "B",
+  "explanation": "Economists in the monetarist camp favour the money supply as intermediate target, while many Keynesians favour the long-term interest rate."
+ },
+ {
+  "id": "FIN341-029",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "The CBN wants 5% GDP growth. Using money supply as intermediate target gives 4% growth; using the long-term interest rate gives 2%. By the minimum-variance principle, the better target is:",
+  "options": {
+   "A": "The money supply",
+   "B": "Neither, since both missed",
+   "C": "The long-term interest rate",
+   "D": "Both together as a mixed target"
+  },
+  "answer": "A",
+  "explanation": "The best intermediate target gives the lowest variance of the goal around its target. Money supply misses by 1 point; the interest rate misses by 3 points, so money supply is better."
+ },
+ {
+  "id": "FIN341-030",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "Business expectations are a poor target of monetary policy mainly because they fail the criterion of:",
+  "options": {
+   "A": "Relatedness",
+   "B": "Controllability",
+   "C": "Measurability in naira",
+   "D": "Political popularity"
+  },
+  "answer": "B",
+  "explanation": "Expectations are related to GDP, but the CBN can do little to control them, so they fail the controllability criterion."
+ },
+ {
+  "id": "FIN341-031",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "The criterion that accurate data on a target must be available quickly is called:",
+  "options": {
+   "A": "Controllability",
+   "B": "Relatedness",
+   "C": "Measurability",
+   "D": "Neutrality"
+  },
+  "answer": "C",
+  "explanation": "Measurability means the CBN must know quickly where the target stands, and which measure (M1, M2 or M3) to use, otherwise it cannot tell what action is needed."
+ },
+ {
+  "id": "FIN341-032",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "An indicator of monetary policy is best described as a variable that:",
+  "options": {
+   "A": "Measures only government spending",
+   "B": "The CBN must hold constant by law",
+   "C": "Records the final effect on output years later",
+   "D": "Shows the direction and force of the current policy stance"
+  },
+  "answer": "D",
+  "explanation": "An indicator, like a car's speedometer, shows whether policy is easing or tightening and by how much. It measures the present stance, not the eventual effect on the goal."
+ },
+ {
+  "id": "FIN341-033",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "GDP is regarded as a perverse indicator of counter-cyclical monetary policy because:",
+  "options": {
+   "A": "Other factors move GDP, and policy eases exactly when GDP falls",
+   "B": "GDP cannot be calculated for a country as large as Nigeria",
+   "C": "GDP always rises immediately whenever the CBN raises the MPR",
+   "D": "GDP is always published a day after each MPC meeting"
+  },
+  "answer": "A",
+  "explanation": "GDP is only partly determined by monetary policy, and the CBN eases precisely when GDP is falling, so falling GDP could wrongly suggest tight policy. A good indicator should show the present stance."
+ },
+ {
+  "id": "FIN341-034",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "Studies tend to favour monetary aggregates over interest rates as indicators because interest rates are:",
+  "options": {
+   "A": "Strongly moved by non-policy credit demand",
+   "B": "Never affected by any action the CBN takes",
+   "C": "Impossible to observe in financial markets",
+   "D": "Fixed permanently by the Nigerian constitution"
+  },
+  "answer": "A",
+  "explanation": "The best indicator is most influenced by policy and least by other factors. Interest rates are heavily affected by private borrowing and lending decisions, especially credit demand, so aggregates are preferred."
+ },
+ {
+  "id": "FIN341-035",
+  "topic": "3. Targets and Indicators of Monetary Policy",
+  "question": "Among monetary aggregates, which is probably the least biased indicator of monetary policy?",
+  "options": {
+   "A": "Currency held abroad",
+   "B": "Time deposits",
+   "C": "Bank reserves",
+   "D": "Broad money M3"
+  },
+  "answer": "C",
+  "explanation": "Bank reserves are most closely and quickly tied to policy instruments, so faster reserve growth signals easier policy and slower growth signals tighter policy."
+ },
+ {
+  "id": "FIN341-036",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "The time between a disturbance occurring and policy makers realising it has occurred is the:",
+  "options": {
+   "A": "Action lag",
+   "B": "Output lag",
+   "C": "Credit market lag",
+   "D": "Recognition lag"
+  },
+  "answer": "D",
+  "explanation": "The recognition lag is the first part of the inside lag: the delay before the authorities recognise the problem."
+ },
+ {
+  "id": "FIN341-037",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "Which of the following is a component of the outside lag of monetary policy?",
+  "options": {
+   "A": "Action lag",
+   "B": "Decision lag",
+   "C": "Credit market lag",
+   "D": "Recognition lag"
+  },
+  "answer": "C",
+  "explanation": "The outside lag runs from implementation to full effect and has two parts: the credit market lag and the output lag. Recognition, decision and action lags are parts of the inside lag."
+ },
+ {
+  "id": "FIN341-038",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "The output lag of monetary policy is the delay between:",
+  "options": {
+   "A": "The occurrence of a disturbance and its recognition by policy makers",
+   "B": "A policy decision and its actual implementation by the CBN",
+   "C": "Recognition of a problem and the taking of a policy decision",
+   "D": "A change in financial conditions and the change in real output"
+  },
+  "answer": "D",
+  "explanation": "The output lag follows the credit market lag: once interest rates and money supply change, it takes time for real output and employment to respond."
+ },
+ {
+  "id": "FIN341-039",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "Using estimates of 3 months for the recognition lag, 0 for the action lag and 1–20 months for the outside lag, the total lag of monetary policy is:",
+  "options": {
+   "A": "3–20 months",
+   "B": "0–3 months",
+   "C": "1–20 months",
+   "D": "4–23 months"
+  },
+  "answer": "D",
+  "explanation": "Total lag = recognition + action + outside = 3 + 0 + 1 = 4 months at the short end and 3 + 0 + 20 = 23 months at the long end."
+ },
+ {
+  "id": "FIN341-040",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "According to the FMP model, after a cut in money supply in a tight period, about what share of the effect is felt within one year?",
+  "options": {
+   "A": "25%",
+   "B": "80%",
+   "C": "100%",
+   "D": "55%"
+  },
+  "answer": "B",
+  "explanation": "The FMP model finds about 80% of the effect within one year and the full effect within two years. The 55% figure refers to a slack-period increase in money supply after two years."
+ },
+ {
+  "id": "FIN341-041",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "An important implication of long and variable lags is that counter-cyclical monetary policy may:",
+  "options": {
+   "A": "Aggravate rather than reduce economic fluctuations",
+   "B": "Remove the need for any targets",
+   "C": "Always stabilise the economy within one month",
+   "D": "Have no effect on prices or output"
+  },
+  "answer": "A",
+  "explanation": "By the time a policy takes effect, conditions may have changed, so a stimulus can add to a boom. This led to the rules versus discretion debate."
+ },
+ {
+  "id": "FIN341-042",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "Milton Friedman proposed that the money supply (M1) should grow at a constant rate of:",
+  "options": {
+   "A": "Whatever rate the MPC chooses",
+   "B": "Zero per cent every year",
+   "C": "3 to 5 per cent a year",
+   "D": "10 to 12 per cent a year"
+  },
+  "answer": "C",
+  "explanation": "Friedman's constant growth rate rule asks for steady M1 growth of 3–5% a year, removing discretion and destabilising expectations."
+ },
+ {
+  "id": "FIN341-043",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "Advocates of discretionary monetary policy argue that under a fixed money growth rule:",
+  "options": {
+   "A": "Inflation could never occur under any circumstances",
+   "B": "Interest rates would become permanently negative",
+   "C": "All monetary policy lags would disappear completely",
+   "D": "Policy could not respond to a recession or an inflation"
+  },
+  "answer": "D",
+  "explanation": "With a fixed rule, money supply grows at the same rate in boom or slump, so policy cannot respond to shocks. Discretion advocates doubt the economy stabilises itself."
+ },
+ {
+  "id": "FIN341-044",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "Using the Taylor rule i = π + r* + 0.5(π − π*) + 0.5y with r* = 2% and π* = 2%, find the policy rate when inflation is 4% and the output gap is +1%.",
+  "options": {
+   "A": "8%",
+   "B": "5.5%",
+   "C": "7.5%",
+   "D": "6.5%"
+  },
+  "answer": "C",
+  "explanation": "i = 4 + 2 + 0.5(4 − 2) + 0.5(1) = 4 + 2 + 1 + 0.5 = 7.5%. Forgetting to add inflation itself, or a gap term, gives the lower figures."
+ },
+ {
+  "id": "FIN341-045",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "With the Taylor rule (r* = 2%, π* = 2%), inflation is 1% and the output gap is −2%. The recommended policy rate is:",
+  "options": {
+   "A": "4.5%",
+   "B": "2.5%",
+   "C": "1.5%",
+   "D": "3%"
+  },
+  "answer": "C",
+  "explanation": "i = 1 + 2 + 0.5(1 − 2) + 0.5(−2) = 1 + 2 − 0.5 − 1 = 1.5%. Both gaps are negative, so they pull the rate below the neutral 4%."
+ },
+ {
+  "id": "FIN341-046",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "Under Taylor's original rule (r* = 2%, π* = 2%), if inflation is exactly on target and the output gap is zero, the policy rate is:",
+  "options": {
+   "A": "6%",
+   "B": "4%",
+   "C": "2%",
+   "D": "0%"
+  },
+  "answer": "B",
+  "explanation": "i = 2 + 2 + 0.5(0) + 0.5(0) = 4%, which is 2% in real terms."
+ },
+ {
+  "id": "FIN341-047",
+  "topic": "4. Lags in Monetary Policy; Rules versus Discretion",
+  "question": "A fixed-rule monetary policy, under which policy variables are set and not changed, is described as:",
+  "options": {
+   "A": "Restrictive monetary policy",
+   "B": "Active monetary policy",
+   "C": "Passive monetary policy",
+   "D": "Expansionary monetary policy"
+  },
+  "answer": "C",
+  "explanation": "Fixed-rule policy is passive because the instruments are not varied with conditions. Discretionary policy, which varies instruments as conditions change, is active."
+ },
+ {
+  "id": "FIN341-048",
+  "topic": "5. Inflation Targeting",
+  "question": "Inflation targeting is best described as a strategy in which the central bank:",
+  "options": {
+   "A": "Announces an inflation target and adjusts policy to hit it",
+   "B": "Fixes the naira exchange rate permanently to the US dollar",
+   "C": "Leaves inflation entirely to market forces and the budget",
+   "D": "Targets a fixed annual growth rate of government spending"
+  },
+  "answer": "A",
+  "explanation": "Under inflation targeting the central bank announces an explicit inflation target and moves its policy instruments, mainly the policy rate, to hit it; inflation becomes the nominal anchor."
+ },
+ {
+  "id": "FIN341-049",
+  "topic": "5. Inflation Targeting",
+  "question": "A mandate that makes price stability the primary objective and subordinates other objectives is called:",
+  "options": {
+   "A": "An implicit mandate",
+   "B": "A hierarchical mandate",
+   "C": "A dual mandate",
+   "D": "A fiscal mandate"
+  },
+  "answer": "B",
+  "explanation": "A hierarchical mandate puts price stability first; a dual mandate puts price stability and full employment on an equal footing."
+ },
+ {
+  "id": "FIN341-050",
+  "topic": "5. Inflation Targeting",
+  "question": "The inflation-targeting framework adopted in the 1990s combines:",
+  "options": {
+   "A": "A hierarchical mandate with an explicit inflation objective",
+   "B": "A dual mandate with an implicit inflation objective",
+   "C": "A fixed exchange rate with capital controls",
+   "D": "A money growth rule with credit ceilings"
+  },
+  "answer": "A",
+  "explanation": "Inflation targeters typically make price stability primary (hierarchical) and publish a numerical target (explicit)."
+ },
+ {
+  "id": "FIN341-051",
+  "topic": "5. Inflation Targeting",
+  "question": "Which country was the first to adopt a formal inflation-targeting regime, in 1990?",
+  "options": {
+   "A": "Canada",
+   "B": "Sweden",
+   "C": "New Zealand",
+   "D": "United Kingdom"
+  },
+  "answer": "C",
+  "explanation": "New Zealand adopted inflation targeting in 1990. Canada followed in 1991, the United Kingdom in 1992, and Australia and Sweden in 1993."
+ },
+ {
+  "id": "FIN341-052",
+  "topic": "5. Inflation Targeting",
+  "question": "Inflation targets in most inflation-targeting countries are centred around:",
+  "options": {
+   "A": "10%",
+   "B": "2%",
+   "C": "5%",
+   "D": "0%"
+  },
+  "answer": "B",
+  "explanation": "Points or range midpoints are generally around 2%, with ranges typically about 2 percentage points wide, such as 1% to 3%."
+ },
+ {
+  "id": "FIN341-053",
+  "topic": "5. Inflation Targeting",
+  "question": "In the UK, if inflation misses the target by more than 1 percentage point, the Governor of the Bank of England must:",
+  "options": {
+   "A": "Fix the pound sterling to the euro",
+   "B": "Write an open letter to the Chancellor",
+   "C": "Resign from office within one month",
+   "D": "Double the policy interest rate at once"
+  },
+  "answer": "B",
+  "explanation": "This open-letter requirement is an example of the accountability element of inflation targeting: the Governor explains the miss and how inflation will return to target."
+ },
+ {
+  "id": "FIN341-054",
+  "topic": "5. Inflation Targeting",
+  "question": "Using L = a(π − π*)² + (1 − a)(y − y*)² with a = 0.5, inflation of 6% against a 2% target and output 2% below potential, the social loss is:",
+  "options": {
+   "A": "10",
+   "B": "6",
+   "C": "20",
+   "D": "4"
+  },
+  "answer": "A",
+  "explanation": "L = 0.5 × (6 − 2)² + 0.5 × (−2)² = 0.5 × 16 + 0.5 × 4 = 8 + 2 = 10. The deviations are squared before weighting."
+ },
+ {
+  "id": "FIN341-055",
+  "topic": "5. Inflation Targeting",
+  "question": "An adverse supply shock such as a sharp rise in oil prices creates a dilemma for monetary policy because it:",
+  "options": {
+   "A": "Lowers inflation and raises output together",
+   "B": "Raises inflation and lowers output at the same time",
+   "C": "Has no effect on prices or output",
+   "D": "Only affects the exchange rate"
+  },
+  "answer": "B",
+  "explanation": "A supply shock pushes inflation up and output down, so tightening fights inflation but deepens the output fall, while easing does the opposite: the inflation-output variability trade-off."
+ },
+ {
+  "id": "FIN341-056",
+  "topic": "5. Inflation Targeting",
+  "question": "Which of these is usually cited as a precondition for successful inflation targeting?",
+  "options": {
+   "A": "Absence of fiscal dominance",
+   "B": "A fixed exchange rate peg",
+   "C": "Central bank financing of all deficits",
+   "D": "Interest rate ceilings set by law"
+  },
+  "answer": "A",
+  "explanation": "IT needs a central bank that is not forced to finance government deficits, together with independence, sound financial markets, good data and a flexible exchange rate. A fixed peg would compete with the inflation target."
+ },
+ {
+  "id": "FIN341-057",
+  "topic": "5. Inflation Targeting",
+  "question": "As at November 2026, which statement best describes Nigeria's monetary policy framework?",
+  "options": {
+   "A": "The CBN abandoned the MPR in favour of credit ceilings",
+   "B": "The CBN is transitioning from monetary targeting to inflation targeting",
+   "C": "The CBN targets only the exchange rate under a fixed peg",
+   "D": "The CBN formally adopted full inflation targeting in 1974 and still uses it"
+  },
+  "answer": "B",
+  "explanation": "The CBN has used monetary targeting since 1974, introduced the MPR in 2006, and is in transition to inflation targeting; it has not yet formally adopted it."
+ },
+ {
+  "id": "FIN341-058",
+  "topic": "5. Inflation Targeting",
+  "question": "In March 2026 the CBN stated a medium-term inflation target range of:",
+  "options": {
+   "A": "0–2%",
+   "B": "1–3%",
+   "C": "6–9%",
+   "D": "15–20%"
+  },
+  "answer": "C",
+  "explanation": "The CBN said its medium-term target is to steer inflation into a single-digit range of 6–9%, barring major external shocks."
+ },
+ {
+  "id": "FIN341-059",
+  "topic": "5. Inflation Targeting",
+  "question": "In which country did the central bank statute allow the Governor to be dismissed if inflation performance was inadequate?",
+  "options": {
+   "A": "United Kingdom",
+   "B": "Canada",
+   "C": "Australia",
+   "D": "New Zealand"
+  },
+  "answer": "D",
+  "explanation": "New Zealand, the first inflation targeter, treated the target as a performance contract: its statute allowed the Governor to be dismissed for inadequate inflation performance."
+ },
+ {
+  "id": "FIN341-060",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "When a rise in the MPR leads banks to raise lending rates and firms to cut investment, monetary policy is working through the:",
+  "options": {
+   "A": "Interest rate channel",
+   "B": "Tax channel",
+   "C": "Exchange rate channel",
+   "D": "Fiscal channel"
+  },
+  "answer": "A",
+  "explanation": "In the interest rate channel, a higher policy rate raises market lending rates, reducing borrowing for investment and consumption and so aggregate demand."
+ },
+ {
+  "id": "FIN341-061",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "In the equation of exchange MV = PY, the symbol V stands for:",
+  "options": {
+   "A": "The value of exports",
+   "B": "The variance of inflation",
+   "C": "The velocity of circulation of money",
+   "D": "The volume of bank reserves"
+  },
+  "answer": "C",
+  "explanation": "V is the velocity of circulation, the average number of times each unit of money is spent in a period. M is money supply, P the price level and Y real output."
+ },
+ {
+  "id": "FIN341-062",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "Money supply grows by 20%, velocity is constant and real output grows by 3%. Using the quantity theory, inflation is approximately:",
+  "options": {
+   "A": "3%",
+   "B": "17%",
+   "C": "20%",
+   "D": "23%"
+  },
+  "answer": "B",
+  "explanation": "%ΔP ≈ %ΔM + %ΔV − %ΔY = 20 + 0 − 3 = 17%. Output growth absorbs part of the extra money."
+ },
+ {
+  "id": "FIN341-063",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "If M = ₦40 trillion, V = 5 and real output Y = ₦100 trillion, the price level P from MV = PY is:",
+  "options": {
+   "A": "12.5",
+   "B": "8",
+   "C": "0.5",
+   "D": "2"
+  },
+  "answer": "D",
+  "explanation": "P = MV ÷ Y = 40 × 5 ÷ 100 = 2."
+ },
+ {
+  "id": "FIN341-064",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "The monetarist view of causation in the equation of exchange is that:",
+  "options": {
+   "A": "Increases in money cause increases in prices",
+   "B": "Increases in prices cause increases in money",
+   "C": "Velocity alone determines prices",
+   "D": "Money and prices are unrelated"
+  },
+  "answer": "A",
+  "explanation": "Monetarists read MV = PY from left to right: continuous money growth beyond output growth causes inflation. Keynesians read it from right to left."
+ },
+ {
+  "id": "FIN341-065",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "Inflation is best defined as:",
+  "options": {
+   "A": "A persistent rise in the general level of prices",
+   "B": "A high level of prices at any single point in time",
+   "C": "A one-off rise in the price of petrol and diesel",
+   "D": "A steady fall in the naira value of exports"
+  },
+  "answer": "A",
+  "explanation": "Inflation is a continuing rise in the general (average) level of prices. A single price rise followed by a fall is a fluctuation, and high prices on their own are not inflation."
+ },
+ {
+  "id": "FIN341-066",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "Inflation that occurs when aggregate demand exceeds aggregate supply at full employment is called:",
+  "options": {
+   "A": "Cost-push inflation",
+   "B": "Suppressed inflation",
+   "C": "Imported inflation",
+   "D": "Demand-pull inflation"
+  },
+  "answer": "D",
+  "explanation": "Demand-pull inflation is 'too much money chasing too few goods'; it shows as a rightward shift of aggregate demand."
+ },
+ {
+  "id": "FIN341-067",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "Inflation that is held back by government price controls, appearing as shortages and queues, is called:",
+  "options": {
+   "A": "Suppressed inflation",
+   "B": "Structural inflation",
+   "C": "Creeping inflation",
+   "D": "Open inflation"
+  },
+  "answer": "A",
+  "explanation": "Under suppressed inflation, controls stop prices from rising openly, so excess demand shows up as shortages instead. Open inflation shows freely in prices."
+ },
+ {
+  "id": "FIN341-068",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "Which group generally gains from unanticipated inflation?",
+  "options": {
+   "A": "Holders of savings deposits",
+   "B": "Pensioners on fixed incomes",
+   "C": "Borrowers",
+   "D": "Lenders"
+  },
+  "answer": "C",
+  "explanation": "Borrowers repay loans with money that has lost value, so they gain at the expense of lenders. Fixed-income earners and savers lose purchasing power."
+ },
+ {
+  "id": "FIN341-069",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "Structural inflation in developing countries is mainly explained by:",
+  "options": {
+   "A": "A sudden rise in spending by a few rich consumers alone",
+   "B": "Rigidities such as inelastic food supply and forex shortages",
+   "C": "Very high and rising productivity in the farming sector",
+   "D": "Too little money in circulation relative to total output"
+  },
+  "answer": "B",
+  "explanation": "Structuralists trace long-run inflation in developing economies to rigidities such as inelastic food supply, foreign exchange constraints and poor infrastructure."
+ },
+ {
+  "id": "FIN341-070",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "A savings account pays 12% interest while inflation is 18%. The approximate real interest rate is:",
+  "options": {
+   "A": "−6%",
+   "B": "6%",
+   "C": "1.5%",
+   "D": "30%"
+  },
+  "answer": "A",
+  "explanation": "Real rate ≈ nominal rate − inflation = 12 − 18 = −6%. Savers lose purchasing power."
+ },
+ {
+  "id": "FIN341-071",
+  "topic": "6. Effects of Monetary Policy on Inflation, Output and Employment",
+  "question": "Which of the following is a fiscal measure for controlling inflation?",
+  "options": {
+   "A": "Raising the Monetary Policy Rate at the next MPC meeting",
+   "B": "Raising taxes and cutting government spending",
+   "C": "Selling treasury bills through OMO",
+   "D": "Raising the cash reserve ratio"
+  },
+  "answer": "B",
+  "explanation": "Fiscal measures act through the budget: higher taxes and lower spending reduce disposable income and excess demand. Selling treasury bills through OMO, raising the cash reserve ratio and raising the MPR are monetary measures run by the CBN."
+ },
+ {
+  "id": "FIN341-072",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "The IS curve shows combinations of interest rate and income at which:",
+  "options": {
+   "A": "Exports equal imports",
+   "B": "Money demand equals money supply in the money market",
+   "C": "Government spending equals taxes",
+   "D": "Investment equals saving in the goods market"
+  },
+  "answer": "D",
+  "explanation": "IS is the locus of goods-market equilibrium (I = S). LM is the locus of money-market equilibrium."
+ },
+ {
+  "id": "FIN341-073",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "The LM curve shows combinations of interest rate and income at which:",
+  "options": {
+   "A": "Investment equals saving in the economy",
+   "B": "The government budget is balanced",
+   "C": "Labour demand equals labour supply",
+   "D": "Money demand equals money supply"
+  },
+  "answer": "D",
+  "explanation": "LM is the money-market equilibrium locus: liquidity preference (L) equals the money supply (M)."
+ },
+ {
+  "id": "FIN341-074",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "An increase in the money supply by the central bank is shown in the IS-LM diagram as:",
+  "options": {
+   "A": "A rightward shift of the LM curve",
+   "B": "A leftward shift of the IS curve",
+   "C": "No shift in either curve",
+   "D": "A rightward shift of the IS curve"
+  },
+  "answer": "A",
+  "explanation": "Monetary policy shifts LM; more money shifts it to the right, lowering the interest rate at each income level. Fiscal policy shifts IS."
+ },
+ {
+  "id": "FIN341-075",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "In the Keynesian range of the LM curve, monetary policy is:",
+  "options": {
+   "A": "Effective only for exports",
+   "B": "Highly effective, because money demand is inelastic",
+   "C": "Ineffective, because of the liquidity trap",
+   "D": "Partially effective, as in the middle range"
+  },
+  "answer": "C",
+  "explanation": "In the Keynesian range LM is horizontal and money demand is perfectly elastic, so extra money is held idle, the interest rate does not fall and income does not change."
+ },
+ {
+  "id": "FIN341-076",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "In the classical range of the LM curve, the LM curve is:",
+  "options": {
+   "A": "Upward sloping, and both policies fail",
+   "B": "Vertical, and monetary policy is highly effective",
+   "C": "Downward sloping, and fiscal policy is ineffective",
+   "D": "Horizontal, and monetary policy is ineffective"
+  },
+  "answer": "B",
+  "explanation": "The classical range is vertical because money demand is perfectly interest-inelastic, so more money lowers the interest rate sharply and raises investment and income the most."
+ },
+ {
+  "id": "FIN341-077",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "The liquidity trap occurs when the demand for money is:",
+  "options": {
+   "A": "Exactly equal to the supply of bonds",
+   "B": "Perfectly interest-elastic at a low rate",
+   "C": "Perfectly interest-inelastic at all rates",
+   "D": "Zero at every possible interest rate"
+  },
+  "answer": "B",
+  "explanation": "At a very low rate people hold any extra money idle, expecting rates to rise, so money demand is perfectly elastic and monetary policy cannot lower rates further. Keynes named this the liquidity trap."
+ },
+ {
+  "id": "FIN341-078",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "The middle (Hicksian) range of the LM curve is the range in which monetary policy is:",
+  "options": {
+   "A": "Completely ineffective",
+   "B": "Irrelevant to income",
+   "C": "Highly effective",
+   "D": "Partially effective"
+  },
+  "answer": "D",
+  "explanation": "In the intermediate range money demand is fairly elastic, so more money lowers interest rates moderately and raises income moderately."
+ },
+ {
+  "id": "FIN341-079",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "Given a normal LM curve, monetary policy is more effective in raising income when the IS curve is:",
+  "options": {
+   "A": "Steep, because investment is interest-inelastic",
+   "B": "Vertical at full employment",
+   "C": "Flat, because investment is highly interest-elastic",
+   "D": "Shifted left by higher taxes"
+  },
+  "answer": "C",
+  "explanation": "With a flat IS curve, a small fall in the interest rate brings a large rise in investment and income. A steep IS curve means investment hardly responds."
+ },
+ {
+  "id": "FIN341-080",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "IS: Y = 2,500 − 100r and LM: Y = 2,000 + 100r. The equilibrium interest rate and income are:",
+  "options": {
+   "A": "r = 2.5, Y = 2,500",
+   "B": "r = 2.5, Y = 2,250",
+   "C": "r = 1.5, Y = 2,350",
+   "D": "r = 5, Y = 2,000"
+  },
+  "answer": "B",
+  "explanation": "Set IS = LM: 2,500 − 100r = 2,000 + 100r, so 200r = 500 and r = 2.5. Then Y = 2,500 − 250 = 2,250."
+ },
+ {
+  "id": "FIN341-081",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "Money demand is L = 0.25Y − 25r and IS is Y = 2,500 − 100r. If money supply rises from 500 to 550, the new equilibrium income is:",
+  "options": {
+   "A": "2,350",
+   "B": "2,300",
+   "C": "2,500",
+   "D": "2,250"
+  },
+  "answer": "A",
+  "explanation": "New LM: 0.25Y − 25r = 550, so Y = 2,200 + 100r. Equate with IS: 2,500 − 100r = 2,200 + 100r, giving r = 1.5 and Y = 2,350, a rise of 100 from 2,250."
+ },
+ {
+  "id": "FIN341-082",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "Investment may not respond to cheaper money in a recession mainly because:",
+  "options": {
+   "A": "Money supply has no link to interest rates",
+   "B": "The central bank cannot lower interest rates",
+   "C": "The marginal efficiency of capital is low",
+   "D": "Taxes are always too high during recessions"
+  },
+  "answer": "C",
+  "explanation": "Investment also depends on the marginal efficiency of capital (expected profitability). If business confidence is low, firms may not borrow even at low rates."
+ },
+ {
+  "id": "FIN341-083",
+  "topic": "7. Relative Efficacy of Monetary Policy",
+  "question": "A steeper LM curve means that the demand for money is:",
+  "options": {
+   "A": "Less interest-elastic, so monetary policy is less effective",
+   "B": "More interest-elastic, so monetary policy is more effective",
+   "C": "Less interest-elastic, so monetary policy is more effective",
+   "D": "More interest-elastic, so fiscal policy has no effect"
+  },
+  "answer": "C",
+  "explanation": "The steeper the LM curve, the less money demand responds to interest rates, so a rise in money supply lowers interest rates more and monetary policy is more effective. The vertical classical range is the extreme case."
+ },
+ {
+  "id": "FIN341-084",
+  "topic": "8. Monetary Policy in Developing Countries",
+  "question": "Which of these is a reason monetary policy has not been very effective in Nigeria?",
+  "options": {
+   "A": "Very deep and active capital markets",
+   "B": "A large non-monetised subsistence sector",
+   "C": "A tiny share of currency in money supply",
+   "D": "Full control of every NBFI by the CBN"
+  },
+  "answer": "B",
+  "explanation": "Much economic activity takes place outside the money economy in subsistence production, so monetary policy cannot reach it. Shallow markets, weak control of NBFIs and a large share of currency outside banks are further problems."
+ },
+ {
+  "id": "FIN341-085",
+  "topic": "8. Monetary Policy in Developing Countries",
+  "question": "High liquidity in commercial banks weakens monetary policy because:",
+  "options": {
+   "A": "It forces the CBN to cut tax rates for banks",
+   "B": "Banks then ignore the CBN's credit policy",
+   "C": "It automatically lowers inflation to zero",
+   "D": "Banks must then close many of their branches"
+  },
+  "answer": "B",
+  "explanation": "Banks with plenty of cash do not need to borrow from the CBN or respond to its credit measures, so tightening has little effect on them."
+ },
+ {
+  "id": "FIN341-086",
+  "topic": "8. Monetary Policy in Developing Countries",
+  "question": "Before the Structural Adjustment Programme of 1986, Nigerian monetary policy relied mainly on:",
+  "options": {
+   "A": "Daily open market operations in a deep and liquid government bond market",
+   "B": "Inflation targeting with a 2% target",
+   "C": "A free-floating naira with no controls",
+   "D": "Direct controls such as credit ceilings and sectoral allocation"
+  },
+  "answer": "D",
+  "explanation": "Direct controls, including credit ceilings, sectoral credit allocation and administered interest rates, dominated before SAP; market-based tools were adopted progressively after deregulation."
+ },
+ {
+  "id": "FIN341-087",
+  "topic": "8. Monetary Policy in Developing Countries",
+  "question": "According to Gurley and Shaw, near monies held with non-bank financial institutions:",
+  "options": {
+   "A": "Make monetary policy far more powerful than before",
+   "B": "Cannot be converted into cash or demand deposits",
+   "C": "Are illegal in most developing countries by law",
+   "D": "Frustrate monetary policy as the CBN does not control them"
+  },
+  "answer": "D",
+  "explanation": "Savings deposits with NBFIs are nearly as liquid as demand deposits. Since the central bank does not control them, the public can convert them into cash when policy tightens, so liquidity does not fall as intended."
+ },
+ {
+  "id": "FIN341-088",
+  "topic": "8. Monetary Policy in Developing Countries",
+  "question": "In the Gurley-Shaw diagram, after the CBN cuts money supply and the interest rate rises to r₁, NBFIs raise deposit rates. The interest rate then:",
+  "options": {
+   "A": "Returns exactly to its original level r₀",
+   "B": "Falls back to r₂, which is below r₁",
+   "C": "Stays fixed at r₁ forever",
+   "D": "Rises further above r₁"
+  },
+  "answer": "B",
+  "explanation": "NBFIs attract funds with higher deposit rates, the public's demand for money falls and the demand curve shifts left, so the rate settles at r₂, below r₁. The tightening is diminished."
+ },
+ {
+  "id": "FIN341-089",
+  "topic": "8. Monetary Policy in Developing Countries",
+  "question": "In Nigeria, NBFIs were brought under the supervision of the CBN by:",
+  "options": {
+   "A": "The Banks and Other Financial Institutions Decree 1991",
+   "B": "The Nigeria Tax Administration Act 2025",
+   "C": "The Debt Management Office (Establishment) Act",
+   "D": "The Fiscal Responsibility Act 2007 and its regulations"
+  },
+  "answer": "A",
+  "explanation": "BOFID 1991 placed NBFIs under the CBN, the policy response the Gurley-Shaw model suggests. It has since been replaced by BOFIA 2020."
+ },
+ {
+  "id": "FIN341-090",
+  "topic": "8. Monetary Policy in Developing Countries",
+  "question": "The law that now governs banks and other financial institutions in Nigeria, replacing BOFID 1991, is:",
+  "options": {
+   "A": "NTAA 2025",
+   "B": "CBN Act 1958",
+   "C": "FRA 2007",
+   "D": "BOFIA 2020"
+  },
+  "answer": "D",
+  "explanation": "The Banks and Other Financial Institutions Act (BOFIA) 2020 replaced the 1991 law."
+ },
+ {
+  "id": "FIN341-091",
+  "topic": "8. Monetary Policy in Developing Countries",
+  "question": "McKinnon and Shaw (1973) describe interest rate ceilings that keep real interest rates below market levels as:",
+  "options": {
+   "A": "Crowding out",
+   "B": "Fiscal dominance",
+   "C": "Financial repression",
+   "D": "Financial deepening"
+  },
+  "answer": "C",
+  "explanation": "Financial repression means controls such as interest ceilings, high reserve requirements and directed credit that hold real rates down and limit saving and investment."
+ },
+ {
+  "id": "FIN341-092",
+  "topic": "8. Monetary Policy in Developing Countries",
+  "question": "According to the McKinnon-Shaw model, raising the real interest rate towards its market level will:",
+  "options": {
+   "A": "Raise saving, investment and investment efficiency",
+   "B": "Cause all private investment to stop completely",
+   "C": "Leave both saving and investment exactly unchanged",
+   "D": "Reduce saving and push up the rate of inflation"
+  },
+  "answer": "A",
+  "explanation": "Higher real rates encourage saving, which allows more investment; low-yield projects drop out, so efficiency and growth rise."
+ },
+ {
+  "id": "FIN341-093",
+  "topic": "8. Monetary Policy in Developing Countries",
+  "question": "Under financial repression in the McKinnon-Shaw model, actual investment is limited by:",
+  "options": {
+   "A": "The demand for investment at that low rate",
+   "B": "The amount of tax revenue the state collects",
+   "C": "The saving available at the repressed rate",
+   "D": "The size of the central bank's paid-up capital"
+  },
+  "answer": "C",
+  "explanation": "At the repressed rate r₁, investment demand is high but saving is low, so actual investment is constrained by available saving and credit must be rationed."
+ },
+ {
+  "id": "FIN341-094",
+  "topic": "8. Monetary Policy in Developing Countries",
+  "question": "Which of the following is a criticism of financial liberalisation?",
+  "options": {
+   "A": "It raises interest rate ceilings and directed credit",
+   "B": "It always pushes real interest rates down sharply",
+   "C": "Without good supervision it has led to banking crises",
+   "D": "It guarantees higher saving in every single country"
+  },
+  "answer": "C",
+  "explanation": "Critics point out that liberalisation without good regulation has led to reckless lending and bank failures, that saving may not respond much to interest rates, and that sequencing matters."
+ },
+ {
+  "id": "FIN341-095",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "A fall in the value of the naira caused by market forces under a floating system is called:",
+  "options": {
+   "A": "Devaluation",
+   "B": "Revaluation",
+   "C": "Appreciation",
+   "D": "Depreciation"
+  },
+  "answer": "D",
+  "explanation": "Depreciation is a market-driven fall under a float; devaluation is an official cut under a fixed system."
+ },
+ {
+  "id": "FIN341-096",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "If the exchange rate moves from ₦1,500 per dollar to ₦1,600 per dollar, the naira has:",
+  "options": {
+   "A": "Depreciated",
+   "B": "Appreciated",
+   "C": "Been revalued",
+   "D": "Stayed unchanged in value"
+  },
+  "answer": "A",
+  "explanation": "Each dollar now costs more naira, so the naira has lost value: it has depreciated."
+ },
+ {
+  "id": "FIN341-097",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "Under a managed (dirty) float, the exchange rate is:",
+  "options": {
+   "A": "Changed only by an Act of the National Assembly",
+   "B": "Fixed permanently by law at one official rate",
+   "C": "Market-determined, with intervention to smooth swings",
+   "D": "Set each year by the IMF for every member country"
+  },
+  "answer": "C",
+  "explanation": "In a managed float, market forces mainly set the rate but the central bank intervenes to limit sharp movements."
+ },
+ {
+  "id": "FIN341-098",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "The impossible trinity states that a country cannot simultaneously have:",
+  "options": {
+   "A": "A fixed rate, free capital flows and independent monetary policy",
+   "B": "A budget surplus, a trade surplus and a capital account surplus",
+   "C": "Direct taxes, indirect taxes and consumer subsidies together",
+   "D": "Low inflation, low unemployment and high economic growth"
+  },
+  "answer": "A",
+  "explanation": "A country can choose only two of the three: a fixed rate, free capital flows and an independent monetary policy."
+ },
+ {
+  "id": "FIN341-099",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "Under a fixed exchange rate with perfect capital mobility, the Mundell-Fleming result says monetary policy is:",
+  "options": {
+   "A": "Ineffective, while fiscal policy is effective",
+   "B": "Ineffective, and fiscal policy too",
+   "C": "Effective, while fiscal policy is ineffective",
+   "D": "Effective, and fiscal policy too"
+  },
+  "answer": "A",
+  "explanation": "Under a fixed rate the central bank must use reserves to defend the peg, undoing changes in money supply; fiscal policy works. Under a float the result reverses."
+ },
+ {
+  "id": "FIN341-100",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "Which section of the CBN Act 2007 requires the CBN to maintain external reserves to safeguard the international value of the naira?",
+  "options": {
+   "A": "Section 30",
+   "B": "Section 2(c)",
+   "C": "Section 45",
+   "D": "Section 1(3)"
+  },
+  "answer": "B",
+  "explanation": "Maintaining external reserves to safeguard the naira's international value is one of the CBN's principal objects under section 2(c)."
+ },
+ {
+  "id": "FIN341-101",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "In June 2023 the CBN moved towards a more market-determined naira exchange rate by:",
+  "options": {
+   "A": "Pegging the naira to gold",
+   "B": "Adopting the US dollar as legal tender",
+   "C": "Joining a currency union",
+   "D": "Unifying its foreign exchange windows"
+  },
+  "answer": "D",
+  "explanation": "In June 2023 the CBN unified its official foreign exchange windows, moving to a more flexible, market-determined rate."
+ },
+ {
+  "id": "FIN341-102",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "The IMF and the World Bank were created at:",
+  "options": {
+   "A": "The Maastricht Treaty of 1992",
+   "B": "The Lagos Plan of Action of 1980",
+   "C": "The Bretton Woods Conference of 1944",
+   "D": "The Paris Peace Conference of 1919"
+  },
+  "answer": "C",
+  "explanation": "Both institutions were created at the Bretton Woods Conference in 1944 to rebuild and stabilise the world economy after the Second World War."
+ },
+ {
+  "id": "FIN341-103",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "Which of the following is a main function of the IMF?",
+  "options": {
+   "A": "Lending only to private companies in poor countries",
+   "B": "Insuring foreign investors against political risk",
+   "C": "Short-term lending for balance of payments problems",
+   "D": "Settling investment disputes between firms and states"
+  },
+  "answer": "C",
+  "explanation": "The IMF provides temporary financial assistance for balance of payments problems, carries out surveillance and creates SDRs. Political risk insurance is MIGA's role, dispute settlement is ICSID's, and private sector finance is the IFC's."
+ },
+ {
+  "id": "FIN341-104",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "The member of the World Bank Group that gives concessional loans and grants to the poorest countries is:",
+  "options": {
+   "A": "IFC",
+   "B": "IDA",
+   "C": "MIGA",
+   "D": "IBRD"
+  },
+  "answer": "B",
+  "explanation": "The International Development Association (IDA) provides very low-interest, long-term loans and grants to the poorest countries. The IBRD lends to middle-income countries."
+ },
+ {
+  "id": "FIN341-105",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "The African Development Bank is headquartered in:",
+  "options": {
+   "A": "Lagos, Nigeria",
+   "B": "Addis Ababa, Ethiopia",
+   "C": "Abidjan, Côte d'Ivoire",
+   "D": "Washington, D.C., USA"
+  },
+  "answer": "C",
+  "explanation": "The AfDB, established in 1964, is headquartered in Abidjan, Côte d'Ivoire. Washington, D.C. hosts the IMF and the World Bank."
+ },
+ {
+  "id": "FIN341-106",
+  "topic": "9. Exchange Rate Regimes, Monetary Policy and International Monetary Organisations",
+  "question": "A common criticism of IMF and World Bank lending to developing countries is that:",
+  "options": {
+   "A": "They have never lent any money to African countries",
+   "B": "Loan conditions reduce policy independence and can hurt the poor",
+   "C": "Their loans carry no conditions of any kind and need no repayment",
+   "D": "They print new money directly for member governments"
+  },
+  "answer": "B",
+  "explanation": "Critics argue that loan conditions (spending cuts, subsidy removal, devaluation) limit national policy choice and can hurt the poor, and that loans add to external debt."
+ },
+ {
+  "id": "FIN341-107",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "The three main tools of fiscal policy are:",
+  "options": {
+   "A": "Exports, imports and the exchange rate",
+   "B": "Wages, prices and profits",
+   "C": "Government expenditure, taxation and public debt",
+   "D": "Bank rate, open market operations and reserve requirements"
+  },
+  "answer": "C",
+  "explanation": "Fiscal policy works through government spending, taxation and public borrowing. Bank rate, OMO and reserve requirements are monetary tools."
+ },
+ {
+  "id": "FIN341-108",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "Which of these is a tool of contractionary fiscal policy?",
+  "options": {
+   "A": "Expanding cash transfers",
+   "B": "Cutting tax rates",
+   "C": "Cutting subsidies",
+   "D": "Raising government spending"
+  },
+  "answer": "C",
+  "explanation": "Contractionary fiscal policy reduces money in people's hands: higher taxes, lower spending and lower subsidies. The other options are expansionary."
+ },
+ {
+  "id": "FIN341-109",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "Progressive income taxes and unemployment benefits that automatically dampen the business cycle are called:",
+  "options": {
+   "A": "Automatic (built-in) stabilisers",
+   "B": "Ways and means advances",
+   "C": "Pump-priming programmes",
+   "D": "Discretionary fiscal measures"
+  },
+  "answer": "A",
+  "explanation": "Automatic stabilisers work without new government decisions: tax receipts rise and transfers fall in booms, and the reverse in recessions."
+ },
+ {
+  "id": "FIN341-110",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "The view that the budget should be judged by its effect on employment and prices rather than by whether it balances is called:",
+  "options": {
+   "A": "Debt repudiation",
+   "B": "Pump priming",
+   "C": "Sound finance",
+   "D": "Functional finance"
+  },
+  "answer": "D",
+  "explanation": "Functional finance, associated with Abba Lerner, accepts deficits in recessions and surpluses in booms. Sound finance (classical) insists on balancing the budget every year."
+ },
+ {
+  "id": "FIN341-111",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "If the marginal propensity to consume is 0.8, a ₦10 billion increase in government spending raises national income by:",
+  "options": {
+   "A": "₦50 billion",
+   "B": "₦12.5 billion",
+   "C": "₦8 billion",
+   "D": "₦40 billion"
+  },
+  "answer": "A",
+  "explanation": "Spending multiplier = 1 ÷ (1 − 0.8) = 5. ΔY = 5 × ₦10 billion = ₦50 billion."
+ },
+ {
+  "id": "FIN341-112",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "With MPC = 0.8, a ₦10 billion increase in taxes changes national income by:",
+  "options": {
+   "A": "−₦40 billion",
+   "B": "+₦10 billion",
+   "C": "−₦8 billion",
+   "D": "−₦50 billion"
+  },
+  "answer": "A",
+  "explanation": "Tax multiplier = −b ÷ (1 − b) = −0.8 ÷ 0.2 = −4. ΔY = −4 × ₦10 billion = −₦40 billion."
+ },
+ {
+  "id": "FIN341-113",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "With MPC = 0.8, government raises both spending and taxes by ₦10 billion. National income rises by:",
+  "options": {
+   "A": "₦10 billion",
+   "B": "₦0",
+   "C": "₦50 billion",
+   "D": "₦90 billion"
+  },
+  "answer": "A",
+  "explanation": "Spending adds 5 × 10 = 50; taxes subtract 4 × 10 = 40; net ΔY = ₦10 billion. The balanced-budget multiplier is 1."
+ },
+ {
+  "id": "FIN341-114",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "Government spends ₦54 trillion, collects ₦40 trillion in revenue and pays ₦13 trillion in interest. The primary deficit is:",
+  "options": {
+   "A": "₦27 trillion",
+   "B": "₦14 trillion",
+   "C": "₦13 trillion",
+   "D": "₦1 trillion"
+  },
+  "answer": "D",
+  "explanation": "Fiscal deficit = 54 − 40 = ₦14 trillion. Primary deficit = fiscal deficit − interest = 14 − 13 = ₦1 trillion."
+ },
+ {
+  "id": "FIN341-115",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "A fiscal deficit of ₦14 trillion and GDP of ₦370 trillion give a deficit-to-GDP ratio of about:",
+  "options": {
+   "A": "3.78%",
+   "B": "2.64%",
+   "C": "26.4%",
+   "D": "37.8%"
+  },
+  "answer": "A",
+  "explanation": "Deficit-to-GDP = 14 ÷ 370 × 100 = 3.78%. That is above the 3% cap in the Fiscal Responsibility Act 2007."
+ },
+ {
+  "id": "FIN341-116",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "Which method of financing a budget deficit is regarded as the most inflationary?",
+  "options": {
+   "A": "Selling government assets",
+   "B": "Borrowing from the central bank",
+   "C": "Borrowing from the non-bank public",
+   "D": "Receiving foreign grants"
+  },
+  "answer": "B",
+  "explanation": "Central bank financing (ways and means advances) creates new money, which expands money supply and fuels inflation. That is why the CBN Act limits it."
+ },
+ {
+  "id": "FIN341-117",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "Government raises spending and cuts taxes in the trough of the business cycle, and does the reverse in prosperity. This is:",
+  "options": {
+   "A": "Sound finance with a balanced budget",
+   "B": "Pro-cyclical fiscal policy",
+   "C": "Compensatory (counter-cyclical) fiscal policy",
+   "D": "Financial repression by the CBN"
+  },
+  "answer": "C",
+  "explanation": "Compensatory fiscal policy varies the budget stance against the cycle: expansion in the trough, contraction in prosperity. Pro-cyclical policy moves with the cycle and deepens swings."
+ },
+ {
+  "id": "FIN341-118",
+  "topic": "10. Fiscal Policy: Meaning, Objectives, Approaches and Techniques",
+  "question": "Seigniorage is best defined as:",
+  "options": {
+   "A": "The tax charged on imported luxury goods",
+   "B": "The difference between the face value of money and its production cost",
+   "C": "The interest paid by government on its bonds",
+   "D": "The difference between the face value and par value of treasury bills"
+  },
+  "answer": "B",
+  "explanation": "Seigniorage is the revenue government earns from creating money: the face value of the money minus the cost of producing it."
+ },
+ {
+  "id": "FIN341-119",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "A government that wants to reduce aggregate demand to fight inflation would:",
+  "options": {
+   "A": "Abolish VAT completely",
+   "B": "Cut tax rates to raise disposable income",
+   "C": "Increase subsidies on consumer goods",
+   "D": "Raise tax rates to cut disposable income"
+  },
+  "answer": "D",
+  "explanation": "Higher taxes reduce disposable income, so consumption and aggregate demand fall. Cutting taxes or raising subsidies does the opposite."
+ },
+ {
+  "id": "FIN341-120",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "Which of the following is a direct tax?",
+  "options": {
+   "A": "Value added tax",
+   "B": "Import duty",
+   "C": "Excise duty",
+   "D": "Companies income tax"
+  },
+  "answer": "D",
+  "explanation": "Companies income tax is levied on company profits and borne by the company. VAT, excise and import duties are indirect taxes on goods and services."
+ },
+ {
+  "id": "FIN341-121",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "The person who finally bears the burden of a tax is said to bear its:",
+  "options": {
+   "A": "Base",
+   "B": "Impact",
+   "C": "Incidence",
+   "D": "Canon"
+  },
+  "answer": "C",
+  "explanation": "Impact falls on whoever pays the tax to government; incidence falls on whoever finally bears it. For indirect taxes the two often differ."
+ },
+ {
+  "id": "FIN341-122",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "A flat levy of ₦20,000 is charged on everyone. It is 2% of a ₦1 million income and 0.4% of a ₦5 million income. This levy is:",
+  "options": {
+   "A": "Neutral",
+   "B": "Progressive",
+   "C": "Regressive",
+   "D": "Proportional"
+  },
+  "answer": "C",
+  "explanation": "The levy takes 2% of the lower income but only 0.4% of the higher one, so it falls more heavily on the poor: it is regressive."
+ },
+ {
+  "id": "FIN341-123",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "Under the Nigeria Tax Act 2025 bands, the first ₦800,000 is taxed at 0%, the next ₦2,200,000 at 15% and the next ₦9,000,000 at 18%. Tax on an income of ₦4,000,000 is:",
+  "options": {
+   "A": "₦600,000",
+   "B": "₦510,000",
+   "C": "₦720,000",
+   "D": "₦450,000"
+  },
+  "answer": "B",
+  "explanation": "Tax = 0 + 15% × 2,200,000 + 18% × 1,000,000 = 330,000 + 180,000 = ₦510,000. Applying 18% to the whole income gives ₦720,000; 15% on the whole gives ₦600,000."
+ },
+ {
+  "id": "FIN341-124",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "The principle that people should pay tax according to their capacity, such as their income or wealth, is the:",
+  "options": {
+   "A": "Benefit principle",
+   "B": "Neutrality principle",
+   "C": "Certainty principle",
+   "D": "Ability-to-pay principle"
+  },
+  "answer": "D",
+  "explanation": "The ability-to-pay principle is the basis of progressive taxation. The benefit principle links tax to the benefit received from public services."
+ },
+ {
+  "id": "FIN341-125",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "Which statement about tax avoidance is correct?",
+  "options": {
+   "A": "It means refusing to file any tax return at all",
+   "B": "It is simply another name for smuggling goods",
+   "C": "It legally uses reliefs and loopholes to cut tax",
+   "D": "It is the illegal concealment of taxable income"
+  },
+  "answer": "C",
+  "explanation": "Tax avoidance arranges affairs within the law to reduce liability. Concealing income, refusing to pay due tax and smuggling are tax evasion, which is illegal."
+ },
+ {
+  "id": "FIN341-126",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "Under the 2025 tax reform laws effective 1 January 2026, the agency that replaces FIRS is the:",
+  "options": {
+   "A": "Debt Management Office",
+   "B": "Fiscal Responsibility Commission",
+   "C": "Joint Revenue Board",
+   "D": "Nigeria Revenue Service"
+  },
+  "answer": "D",
+  "explanation": "The Nigeria Revenue Service (Establishment) Act created the Nigeria Revenue Service to replace FIRS. The Joint Revenue Board is a separate body set up by its own Act."
+ },
+ {
+  "id": "FIN341-127",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "Under the 2026 tax law, VAT revenue is shared among the Federal Government, states and local governments in the ratio:",
+  "options": {
+   "A": "52% : 26% : 22%",
+   "B": "15% : 50% : 35%",
+   "C": "33% : 33% : 34%",
+   "D": "10% : 55% : 35%"
+  },
+  "answer": "D",
+  "explanation": "VAT stays at 7.5%, but its sharing changes from 15/50/35 to Federal 10%, States 55%, LGs 35%."
+ },
+ {
+  "id": "FIN341-128",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "Which of these is collected by local governments in Nigeria?",
+  "options": {
+   "A": "Value added tax",
+   "B": "Development levy",
+   "C": "Companies income tax",
+   "D": "Motor park levies"
+  },
+  "answer": "D",
+  "explanation": "Local governments collect fees and levies such as motor park levies, slaughter slab fees, registration fees and signboard permit fees. CIT, VAT and the development levy are federal."
+ },
+ {
+  "id": "FIN341-129",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "Which of the following is NOT one of Adam Smith's canons of taxation?",
+  "options": {
+   "A": "Economy",
+   "B": "Neutrality",
+   "C": "Convenience",
+   "D": "Certainty"
+  },
+  "answer": "B",
+  "explanation": "Smith's four canons are equity, certainty, convenience and economy. Neutrality is a later principle of taxation, not one of his canons."
+ },
+ {
+  "id": "FIN341-130",
+  "topic": "11. Taxation as an Instrument of Fiscal Policy",
+  "question": "Which of the following is an objective of taxation?",
+  "options": {
+   "A": "To discourage the consumption of merit goods",
+   "B": "To encourage smoking and alcohol use",
+   "C": "To raise the price of healthcare and education",
+   "D": "To discourage the consumption of demerit goods"
+  },
+  "answer": "D",
+  "explanation": "Taxes such as excise duties on tobacco and alcohol are used to discourage consumption of demerit (harmful) goods. Merit goods such as healthcare and education are ones society wants consumed more."
+ },
+ {
+  "id": "FIN341-131",
+  "topic": "12. Lags and Relative Efficacy of Fiscal Policy",
+  "question": "Compared with monetary policy, the inside lag of fiscal policy is usually:",
+  "options": {
+   "A": "Exactly equal to the outside lag of monetary policy",
+   "B": "Longer, as budget changes need legislative approval",
+   "C": "Shorter, because the MPC meets every single week",
+   "D": "Zero, because budgets are passed automatically"
+  },
+  "answer": "B",
+  "explanation": "Fiscal changes go through the budget process and must be passed by the legislature, so the inside lag is long. The outside lag of fiscal policy is usually shorter."
+ },
+ {
+  "id": "FIN341-132",
+  "topic": "12. Lags and Relative Efficacy of Fiscal Policy",
+  "question": "The outside lag of fiscal policy is usually shorter than that of monetary policy because:",
+  "options": {
+   "A": "Fiscal policy works only through exports and imports abroad",
+   "B": "Fiscal policy never needs approval",
+   "C": "Government spending enters aggregate demand directly",
+   "D": "Interest rates respond instantly to taxes"
+  },
+  "answer": "C",
+  "explanation": "Spending is itself part of aggregate demand, so once it starts it affects output quickly, whereas monetary policy works indirectly through interest rates and investment."
+ },
+ {
+  "id": "FIN341-133",
+  "topic": "12. Lags and Relative Efficacy of Fiscal Policy",
+  "question": "In the Keynesian range of the LM curve, an increase in government expenditure raises income by:",
+  "options": {
+   "A": "Nothing at all",
+   "B": "Exactly the fall in private investment",
+   "C": "Less than the increase in spending, since rates rise sharply",
+   "D": "The full multiplier times the increase in spending"
+  },
+  "answer": "D",
+  "explanation": "In the Keynesian range the interest rate does not rise, because idle balances finance the extra transactions, so investment is not reduced and income rises by the full multiplier effect."
+ },
+ {
+  "id": "FIN341-134",
+  "topic": "12. Lags and Relative Efficacy of Fiscal Policy",
+  "question": "In the classical range of the LM curve, expansionary fiscal policy:",
+  "options": {
+   "A": "Raises the interest rate but leaves income unchanged",
+   "B": "Raises income without changing the interest rate",
+   "C": "Raises income by the full multiplier",
+   "D": "Lowers both interest rate and income"
+  },
+  "answer": "A",
+  "explanation": "With a vertical LM curve, higher government spending raises the interest rate and crowds out an equal amount of private investment, so income does not change."
+ },
+ {
+  "id": "FIN341-135",
+  "topic": "12. Lags and Relative Efficacy of Fiscal Policy",
+  "question": "The fall in private investment caused by higher interest rates that follow government borrowing is called:",
+  "options": {
+   "A": "Financial repression",
+   "B": "Crowding out",
+   "C": "Pump priming",
+   "D": "The liquidity trap"
+  },
+  "answer": "B",
+  "explanation": "Crowding out occurs when government borrowing and spending push up interest rates and so reduce interest-sensitive private spending."
+ },
+ {
+  "id": "FIN341-136",
+  "topic": "12. Lags and Relative Efficacy of Fiscal Policy",
+  "question": "In the intermediate range, fiscal policy is more effective than monetary policy when the IS curve is:",
+  "options": {
+   "A": "Flat, because investment is interest-elastic",
+   "B": "Steep, because investment is interest-inelastic",
+   "C": "Horizontal at a fixed interest rate",
+   "D": "Identical to the LM curve"
+  },
+  "answer": "B",
+  "explanation": "If investment hardly responds to interest rates (steep IS), changing rates through monetary policy achieves little, while fiscal policy acts directly on demand. A flat IS favours monetary policy."
+ },
+ {
+  "id": "FIN341-137",
+  "topic": "12. Lags and Relative Efficacy of Fiscal Policy",
+  "question": "Which economists generally favour fiscal policy over monetary policy?",
+  "options": {
+   "A": "Supporters of a vertical LM curve",
+   "B": "Classicals, who assume constant full employment",
+   "C": "Keynesians, who stress the liquidity trap",
+   "D": "Monetarists, who stress money growth rules"
+  },
+  "answer": "C",
+  "explanation": "Keynesians argue that in depressions monetary policy is weak (liquidity trap) while fiscal policy is strong. Classicals and monetarists stress crowding out and favour monetary policy."
+ },
+ {
+  "id": "FIN341-138",
+  "topic": "12. Lags and Relative Efficacy of Fiscal Policy",
+  "question": "With LM: Y = 2,000 + 100r and an initial IS of Y = 2,500 − 100r, government spending rises by 100 and IS becomes Y = 3,000 − 100r. The new equilibrium income is:",
+  "options": {
+   "A": "3,000",
+   "B": "2,500",
+   "C": "2,750",
+   "D": "2,350"
+  },
+  "answer": "B",
+  "explanation": "3,000 − 100r = 2,000 + 100r gives r = 5 and Y = 3,000 − 500 = 2,500, up 250 from the original 2,250."
+ },
+ {
+  "id": "FIN341-139",
+  "topic": "12. Lags and Relative Efficacy of Fiscal Policy",
+  "question": "In that example the spending multiplier is 5, so without any rise in interest rates income would rise by 500. The amount of income crowded out is:",
+  "options": {
+   "A": "250",
+   "B": "100",
+   "C": "50",
+   "D": "500"
+  },
+  "answer": "A",
+  "explanation": "Actual rise = 2,500 − 2,250 = 250. Crowded out = 500 − 250 = 250. Investment falls by 20 × (5 − 2.5) = 50, and 50 × 5 = 250."
+ },
+ {
+  "id": "FIN341-140",
+  "topic": "12. Lags and Relative Efficacy of Fiscal Policy",
+  "question": "To keep the interest rate at 2.5 while income rises to 2,750, with money demand L = 0.25Y − 25r, the money supply must be:",
+  "options": {
+   "A": "687.5",
+   "B": "500",
+   "C": "550",
+   "D": "625"
+  },
+  "answer": "D",
+  "explanation": "M = 0.25 × 2,750 − 25 × 2.5 = 687.5 − 62.5 = 625. This accommodating monetary policy is the policy mix that prevents crowding out."
+ },
+ {
+  "id": "FIN341-141",
+  "topic": "12. Lags and Relative Efficacy of Fiscal Policy",
+  "question": "A monetary-fiscal policy mix to reach full employment without raising interest rates involves:",
+  "options": {
+   "A": "Contractionary fiscal policy with higher interest rates",
+   "B": "Raising taxes and selling securities together",
+   "C": "Expansionary fiscal policy with an increase in money supply",
+   "D": "Expansionary fiscal policy with a cut in money supply"
+  },
+  "answer": "C",
+  "explanation": "Fiscal expansion shifts IS right while open market purchases shift LM right, so income rises to full employment and the interest rate need not rise."
+ },
+ {
+  "id": "FIN341-142",
+  "topic": "13. Public Debt and the Economy",
+  "question": "Public debt owed to lenders outside the country is called:",
+  "options": {
+   "A": "Floating debt",
+   "B": "Domestic debt",
+   "C": "External debt",
+   "D": "Contingent debt"
+  },
+  "answer": "C",
+  "explanation": "External debt is owed to foreign lenders such as the World Bank, IMF, AfDB, Paris Club creditors and Eurobond holders. Domestic debt is owed to lenders within the country."
+ },
+ {
+  "id": "FIN341-143",
+  "topic": "13. Public Debt and the Economy",
+  "question": "Why is servicing external debt considered a real burden on the nation?",
+  "options": {
+   "A": "Resources leave the country, paid in foreign exchange",
+   "B": "It never has to be repaid by the government",
+   "C": "It is only a transfer of money between citizens",
+   "D": "It is always paid in naira to local commercial banks"
+  },
+  "answer": "A",
+  "explanation": "Interest and repayment on external debt leave the country and must be paid in foreign currency. Domestic debt service is largely a transfer within the economy."
+ },
+ {
+  "id": "FIN341-144",
+  "topic": "13. Public Debt and the Economy",
+  "question": "A heavy debt stock that discourages investment because investors fear future tax rises is called:",
+  "options": {
+   "A": "Debt conversion",
+   "B": "Debt overhang",
+   "C": "Debt buy-back",
+   "D": "Debt rescheduling"
+  },
+  "answer": "B",
+  "explanation": "Debt overhang refers to the drag on investment and growth caused by a large debt burden and fears of future taxes or crisis."
+ },
+ {
+  "id": "FIN341-145",
+  "topic": "13. Public Debt and the Economy",
+  "question": "Total public debt is ₦150 trillion and GDP is ₦375 trillion. The debt-to-GDP ratio is:",
+  "options": {
+   "A": "25%",
+   "B": "2.5%",
+   "C": "60%",
+   "D": "40%"
+  },
+  "answer": "D",
+  "explanation": "Debt-to-GDP = 150 ÷ 375 × 100 = 40%."
+ },
+ {
+  "id": "FIN341-146",
+  "topic": "13. Public Debt and the Economy",
+  "question": "The Debt Management Office was established in Nigeria in:",
+  "options": {
+   "A": "June 2023",
+   "B": "May 2007",
+   "C": "January 1986",
+   "D": "October 2000"
+  },
+  "answer": "D",
+  "explanation": "The DMO was set up in October 2000 to coordinate the management of Nigeria's debt centrally."
+ },
+ {
+  "id": "FIN341-147",
+  "topic": "13. Public Debt and the Economy",
+  "question": "Which of these was a problem of debt management in Nigeria before the DMO was created?",
+  "options": {
+   "A": "Too few foreign lenders were willing to lend to Nigeria",
+   "B": "Conflicting figures made creditors' claims hard to verify",
+   "C": "A legal ban on all forms of foreign borrowing",
+   "D": "A single agency kept full and accurate debt records"
+  },
+  "answer": "B",
+  "explanation": "Diffused management across several departments caused conflicting figures, poor records, inefficient servicing with penalties, inadequate manpower and no consistent borrowing strategy."
+ },
+ {
+  "id": "FIN341-148",
+  "topic": "13. Public Debt and the Economy",
+  "question": "Formal deferment of debt service payments with new, extended maturities for the deferred amounts is called:",
+  "options": {
+   "A": "Debt rescheduling",
+   "B": "Debt conversion",
+   "C": "Debt buy-back",
+   "D": "Debt repudiation"
+  },
+  "answer": "A",
+  "explanation": "Debt rescheduling postpones payments and extends maturities. Buy-back is repurchasing debt at a discount; conversion lowers interest; repudiation is refusing to pay."
+ },
+ {
+  "id": "FIN341-149",
+  "topic": "13. Public Debt and the Economy",
+  "question": "Nigeria's 2005 deal with the Paris Club, under which much of the debt was written off and the rest paid off at a discount, illustrates:",
+  "options": {
+   "A": "Debt repudiation",
+   "B": "Deficit financing",
+   "C": "Debt buy-back",
+   "D": "Debt rescheduling"
+  },
+  "answer": "C",
+  "explanation": "A debt buy-back is the repurchase by a debtor of its own debt, usually at a discount, with the creditor receiving a once-and-for-all payment."
+ },
+ {
+  "id": "FIN341-150",
+  "topic": "13. Public Debt and the Economy",
+  "question": "Refusing to repay a valid debt, relying on the fact that a sovereign nation cannot easily be sued, is called:",
+  "options": {
+   "A": "Debt repudiation",
+   "B": "Debt refinancing",
+   "C": "Debt rescheduling",
+   "D": "Debt conversion"
+  },
+  "answer": "A",
+  "explanation": "Debt repudiation means choosing not to repay a valid loan, not because of a legal defence but because a sovereign is hard to sue. It badly damages credit standing."
+ },
+ {
+  "id": "FIN341-151",
+  "topic": "13. Public Debt and the Economy",
+  "question": "A government converts ₦500 billion of debt at 18% interest into a new loan at 12%. The annual interest saving is:",
+  "options": {
+   "A": "₦60 billion",
+   "B": "₦30 billion",
+   "C": "₦90 billion",
+   "D": "₦6 billion"
+  },
+  "answer": "B",
+  "explanation": "Old interest = 18% × 500 = ₦90 billion; new interest = 12% × 500 = ₦60 billion; saving = ₦30 billion a year. This is debt conversion."
+ },
+ {
+  "id": "FIN341-152",
+  "topic": "13. Public Debt and the Economy",
+  "question": "Which of the following is a bilateral, not a multilateral, lender?",
+  "options": {
+   "A": "The Government of China",
+   "B": "The World Bank",
+   "C": "The European Investment Bank",
+   "D": "The African Development Bank"
+  },
+  "answer": "A",
+  "explanation": "A bilateral lender is a single government or its agency, such as China or France. The World Bank, AfDB and European Investment Bank are multilateral lenders owned by many countries."
+ },
+ {
+  "id": "FIN341-153",
+  "topic": "13. Public Debt and the Economy",
+  "question": "Nigeria takes a new, cheaper loan from one creditor to pay off a dearer debt owed to another. This strategy is called:",
+  "options": {
+   "A": "Debt repudiation",
+   "B": "Debt buy-back",
+   "C": "Debt rescheduling",
+   "D": "Debt refinancing"
+  },
+  "answer": "D",
+  "explanation": "Debt refinancing replaces an existing debt with another debt on more favourable terms, such as a lower or fixed rate or a longer maturity."
+ },
+ {
+  "id": "FIN341-154",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "Under section 81 of the 1999 Constitution, the estimates of federal revenue and expenditure are laid before the National Assembly by:",
+  "options": {
+   "A": "The President",
+   "B": "The CBN Governor",
+   "C": "The Auditor-General",
+   "D": "The Senate President"
+  },
+  "answer": "A",
+  "explanation": "Section 81 requires the President to cause the estimates for the next financial year to be prepared and laid before each House of the National Assembly."
+ },
+ {
+  "id": "FIN341-155",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "If the Appropriation Bill has not become law by the start of the year, section 82 of the Constitution allows the President to authorise spending for up to:",
+  "options": {
+   "A": "Six months",
+   "B": "Two years",
+   "C": "One month",
+   "D": "Three years"
+  },
+  "answer": "A",
+  "explanation": "Section 82 permits limited spending for a period not exceeding six months until the Appropriation Act comes into operation."
+ },
+ {
+  "id": "FIN341-156",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "Under the Fiscal Responsibility Act 2007, the Medium-Term Expenditure Framework covers:",
+  "options": {
+   "A": "The next three financial years",
+   "B": "The previous five years",
+   "C": "Only the current month",
+   "D": "The next ten financial years"
+  },
+  "answer": "A",
+  "explanation": "Section 11 requires the Federal Government to lay a Medium-Term Expenditure Framework for the next three financial years before the National Assembly."
+ },
+ {
+  "id": "FIN341-157",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "Which of these is a required part of the MTEF under section 11(3) of the Fiscal Responsibility Act 2007?",
+  "options": {
+   "A": "The CBN's monetary policy communiqué",
+   "B": "The Nigeria Tax Act",
+   "C": "The Auditor-General's report",
+   "D": "A Fiscal Strategy Paper"
+  },
+  "answer": "D",
+  "explanation": "The MTEF contains a macroeconomic framework, a Fiscal Strategy Paper, a revenue and expenditure framework, a consolidated debt statement and a statement on contingent liabilities."
+ },
+ {
+  "id": "FIN341-158",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "Section 12 of the Fiscal Responsibility Act 2007 limits the federal deficit to not more than:",
+  "options": {
+   "A": "1% of external reserves",
+   "B": "5% of last year's revenue",
+   "C": "10% of total spending",
+   "D": "3% of estimated GDP"
+  },
+  "answer": "D",
+  "explanation": "Aggregate expenditure must not exceed estimated revenue plus a deficit of not more than 3% of estimated GDP, unless the President judges there is a threat to national security or sovereignty. The 5% figure is the ways and means limit in the CBN Act 2007 as enacted."
+ },
+ {
+  "id": "FIN341-159",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "Estimated GDP is ₦400 trillion and estimated revenue is ₦35 trillion. Under the 3% deficit rule, maximum aggregate expenditure is:",
+  "options": {
+   "A": "₦12 trillion",
+   "B": "₦47 trillion",
+   "C": "₦38 trillion",
+   "D": "₦35 trillion"
+  },
+  "answer": "B",
+  "explanation": "Maximum deficit = 3% × 400 = ₦12 trillion. Maximum spending = revenue + deficit = 35 + 12 = ₦47 trillion."
+ },
+ {
+  "id": "FIN341-160",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "Section 41 of the Fiscal Responsibility Act 2007 permits government borrowing only for:",
+  "options": {
+   "A": "Financing fuel subsidies",
+   "B": "Paying salaries, pensions and overhead costs",
+   "C": "Capital expenditure and human development",
+   "D": "Buying back shares in banks"
+  },
+  "answer": "C",
+  "explanation": "Under section 41, governments at all tiers may borrow only for capital expenditure and human development, on concessional terms."
+ },
+ {
+  "id": "FIN341-161",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "The body established by section 1 of the Fiscal Responsibility Act 2007 to monitor and enforce the Act is the:",
+  "options": {
+   "A": "Debt Management Office",
+   "B": "Fiscal Responsibility Commission",
+   "C": "Nigeria Revenue Service",
+   "D": "Monetary Policy Committee"
+  },
+  "answer": "B",
+  "explanation": "Section 1 establishes the Fiscal Responsibility Commission. The DMO manages debt, the MPC sets monetary policy and the NRS collects federal taxes."
+ },
+ {
+  "id": "FIN341-162",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "Under section 38(2) of the CBN Act 2007 as enacted, if the Federal Government's actual revenue last year was ₦20 trillion, the maximum outstanding ways and means advances are:",
+  "options": {
+   "A": "₦0.5 trillion",
+   "B": "₦1 trillion",
+   "C": "₦20 trillion",
+   "D": "₦0.6 trillion"
+  },
+  "answer": "B",
+  "explanation": "Section 38(2) limits outstanding ways and means advances to 5% of the previous year's actual revenue: 5% × 20 = ₦1 trillion."
+ },
+ {
+  "id": "FIN341-163",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "Revenue paid into the Federation Account is shared monthly among the three tiers of government by:",
+  "options": {
+   "A": "The DMO",
+   "B": "The IMF",
+   "C": "The MPC",
+   "D": "FAAC"
+  },
+  "answer": "D",
+  "explanation": "The Federation Account Allocation Committee (FAAC) shares Federation Account revenue monthly among federal, state and local governments (Constitution s.162)."
+ },
+ {
+  "id": "FIN341-164",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "Heavy central bank financing of government deficits that undermines price stability is known as:",
+  "options": {
+   "A": "Fiscal dominance",
+   "B": "Financial deepening",
+   "C": "Fiscal drag",
+   "D": "Crowding in"
+  },
+  "answer": "A",
+  "explanation": "Fiscal dominance occurs when deficit financing by the central bank drives money growth and inflation, weakening the central bank's ability to pursue price stability."
+ },
+ {
+  "id": "FIN341-165",
+  "topic": "14. Fiscal Policy in Nigeria",
+  "question": "Which of the following is a major challenge of fiscal policy in Nigeria?",
+  "options": {
+   "A": "Excessively high non-oil tax revenue",
+   "B": "Heavy dependence on volatile oil revenue",
+   "C": "Permanent budget surpluses",
+   "D": "Too many automatic stabilisers"
+  },
+  "answer": "B",
+  "explanation": "Reliance on oil revenue makes budgets swing with oil prices and output. Low non-oil revenue, deficits, rising debt service and poor implementation are other challenges."
+ }
+]

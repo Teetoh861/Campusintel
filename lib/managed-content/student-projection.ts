@@ -15,10 +15,10 @@ const overviewShape = z.object({
   outcomes: z.array(text).optional(),
   assessment: z.array(text).optional(),
 })
-const theoryShape = z.object({ prompt: text, examTip: text.optional() })
+const theoryShape = z.object({ prompt: text, examTip: text.optional(), marks: z.number().optional() })
 
 export type ManagedOverview = z.infer<typeof overviewShape>
-export type ManagedTheoryQuestion = { itemId: string; prompt: string; displayNumber?: number; examTip?: string }
+export type ManagedTheoryQuestion = { itemId: string; prompt: string; displayNumber?: number; examTip?: string; marks?: number }
 /** A published note keeps the exact editor-contract payload beside its managed identity. */
 export type ManagedNote = { itemId: string; publishedRevision: number } & NotePayload
 // CBT questions are not student learning content: they reach a student only inside their own server-run practice
@@ -61,7 +61,8 @@ export function projectStudentLearning(rows: ReadonlyArray<PublishedManagedConte
       const displayNumber = legacyNumber ? Number(legacyNumber[1]) : null
       theoryQuestions.push({ itemId: row.item_id, prompt: parsed.data.prompt,
         ...(displayNumber !== null && Number.isSafeInteger(displayNumber) ? { displayNumber } : {}),
-        ...(parsed.data.examTip === undefined ? {} : { examTip: parsed.data.examTip }) })
+        ...(parsed.data.examTip === undefined ? {} : { examTip: parsed.data.examTip }),
+        ...(parsed.data.marks === undefined ? {} : { marks: parsed.data.marks }) })
     }
   }
   for (const row of rows) {

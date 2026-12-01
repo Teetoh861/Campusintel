@@ -1,0 +1,3 @@
+# The owner's theory packs are kept byte for byte, as the banks are (official-banks/source/.gitattributes), so git neither
+# converts nor whitespace-checks them.
+* -text -whitespace

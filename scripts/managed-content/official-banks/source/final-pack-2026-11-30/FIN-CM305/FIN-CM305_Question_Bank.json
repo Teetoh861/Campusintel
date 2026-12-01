@@ -1,0 +1,2303 @@
+[
+ {
+  "id": "FIN305-001",
+  "topic": "1. The Financial System and Financial Assets",
+  "question": "In the financial system, a 'surplus unit' is best described as a household, firm or government that:",
+  "options": {
+   "A": "Regulates banks and other financial firms",
+   "B": "Spends more than its current income on goods",
+   "C": "Has income greater than its current spending",
+   "D": "Issues currency notes and coins"
+  },
+  "answer": "C",
+  "explanation": "A surplus unit earns more than it spends now, so it has funds to save or lend. A unit whose spending exceeds its income is a deficit unit; regulating banks and issuing currency are roles of the authorities."
+ },
+ {
+  "id": "FIN305-002",
+  "topic": "1. The Financial System and Financial Assets",
+  "question": "Which of the following is NOT one of the four basic parts of a financial system?",
+  "options": {
+   "A": "Financial institutions such as banks",
+   "B": "Regulatory authorities",
+   "C": "Financial markets",
+   "D": "Manufacturing plants and machinery"
+  },
+  "answer": "D",
+  "explanation": "The four parts are financial institutions, financial markets, financial instruments and regulatory authorities. Plant and machinery are real assets of the non-financial (real) sector."
+ },
+ {
+  "id": "FIN305-003",
+  "topic": "1. The Financial System and Financial Assets",
+  "question": "Esusu and ajo contribution groups belong to which part of the Nigerian financial system?",
+  "options": {
+   "A": "The national deposit insurance system",
+   "B": "The informal financial sector",
+   "C": "The formal money market",
+   "D": "The regulated capital market"
+  },
+  "answer": "B",
+  "explanation": "Esusu or ajo rotating savings groups are unregistered and unsupervised, so they form part of the informal sector, together with money lenders and thrift collectors."
+ },
+ {
+  "id": "FIN305-004",
+  "topic": "1. The Financial System and Financial Assets",
+  "question": "When a company sells its own shares directly to members of the public, the funds move through:",
+  "options": {
+   "A": "Direct finance",
+   "B": "Maturity transformation",
+   "C": "Disintermediation by the CBN",
+   "D": "Indirect finance"
+  },
+  "answer": "A",
+  "explanation": "In direct finance the deficit unit sells its primary securities straight to savers, with no intermediary issuing its own claims in between. Indirect finance uses an intermediary that issues secondary securities such as deposits."
+ },
+ {
+  "id": "FIN305-005",
+  "topic": "1. The Financial System and Financial Assets",
+  "question": "A bank deposit held by Mrs Ade is, from the bank's point of view:",
+  "options": {
+   "A": "A real asset",
+   "B": "A liability of the bank",
+   "C": "An asset of the bank",
+   "D": "Part of the bank's share capital"
+  },
+  "answer": "B",
+  "explanation": "A deposit is a claim the customer holds against the bank, so it is the customer's asset and the bank's liability. The loans the bank grants are its assets."
+ },
+ {
+  "id": "FIN305-006",
+  "topic": "1. The Financial System and Financial Assets",
+  "question": "Which characteristic of a financial asset describes how quickly and cheaply it can be turned into cash without loss of value?",
+  "options": {
+   "A": "Liquidity",
+   "B": "Divisibility",
+   "C": "Maturity",
+   "D": "Convertibility"
+  },
+  "answer": "A",
+  "explanation": "Liquidity is the ease of converting an asset to cash at little cost or loss; cash is the most liquid asset. Divisibility is the size of the smallest unit, convertibility is exchange into another asset, and maturity is the time to repayment."
+ },
+ {
+  "id": "FIN305-007",
+  "topic": "1. The Financial System and Financial Assets",
+  "question": "In general, as an asset becomes more liquid, its yield tends to:",
+  "options": {
+   "A": "Remain exactly the same",
+   "B": "Become negative by law",
+   "C": "Rise",
+   "D": "Fall"
+  },
+  "answer": "D",
+  "explanation": "Liquidity and return usually move in opposite directions: investors accept a lower yield for an asset they can easily turn into cash, such as a treasury bill compared with a long-term bond."
+ },
+ {
+  "id": "FIN305-008",
+  "topic": "1. The Financial System and Financial Assets",
+  "question": "Which of the following is a secondary security?",
+  "options": {
+   "A": "A bond issued by the Federal Government",
+   "B": "Shares issued by a telecoms company",
+   "C": "A bond issued by a manufacturing company",
+   "D": "A savings deposit in a commercial bank"
+  },
+  "answer": "D",
+  "explanation": "Secondary securities are claims issued by intermediaries, such as deposits, insurance policies and fund units. Bonds and shares issued by firms or governments are primary securities issued by the ultimate borrowers."
+ },
+ {
+  "id": "FIN305-009",
+  "topic": "1. The Financial System and Financial Assets",
+  "question": "The non-financial (real) sector of the economy is the part that:",
+  "options": {
+   "A": "Sets interest rates and regulates banks",
+   "B": "Produces goods and services such as crops and cars",
+   "C": "Deals only in money, credit and other financial claims",
+   "D": "Issues treasury bills for the government"
+  },
+  "answer": "B",
+  "explanation": "The real sector covers production of goods and services (agriculture, manufacturing, trade, oil, telecoms). The financial sector deals in money and claims, and setting rates and issuing bills are CBN functions."
+ },
+ {
+  "id": "FIN305-010",
+  "topic": "1. The Financial System and Financial Assets",
+  "question": "A rise in non-performing loans in Nigerian banks during an economic downturn mainly illustrates that:",
+  "options": {
+   "A": "Real-sector performance affects loan repayment",
+   "B": "The financial sector never affects output",
+   "C": "Banks can create unlimited money",
+   "D": "Shares always give higher returns than bank deposits"
+  },
+  "answer": "A",
+  "explanation": "When the real sector does badly, borrowers cannot repay, so non-performing loans rise and banks may become distressed. This shows the two-way link between the real and financial sectors."
+ },
+ {
+  "id": "FIN305-011",
+  "topic": "1. The Financial System and Financial Assets",
+  "question": "Which of these is a function of a financial system?",
+  "options": {
+   "A": "Collecting company income tax",
+   "B": "Providing a payments system for exchange",
+   "C": "Fixing the prices of all consumer goods in markets",
+   "D": "Building roads and bridges directly"
+  },
+  "answer": "B",
+  "explanation": "A financial system provides payment facilities (cash, cheques, cards, transfers), mobilises savings, allocates credit, gives liquidity and spreads risk. Price fixing, road building and tax collection are not its functions."
+ },
+ {
+  "id": "FIN305-012",
+  "topic": "2. Classification of Financial Institutions and Financial Structure",
+  "question": "The three basic types of financial institutions in a financial system are:",
+  "options": {
+   "A": "Bank, non-bank and regulatory institutions",
+   "B": "Federal, state and local governments",
+   "C": "Money market, capital market and FX market",
+   "D": "Banks, factories and cooperatives"
+  },
+  "answer": "A",
+  "explanation": "Financial institutions are grouped into bank financial institutions, non-bank financial institutions and regulatory and supervisory institutions. Markets and tiers of government are not types of institutions."
+ },
+ {
+  "id": "FIN305-013",
+  "topic": "2. Classification of Financial Institutions and Financial Structure",
+  "question": "The main feature that distinguishes bank financial institutions from non-bank financial institutions is that banks:",
+  "options": {
+   "A": "Never lend to private businesses",
+   "B": "Do not need a licence to operate",
+   "C": "Issue demand deposits used as money",
+   "D": "Deal only in long-term securities like bonds"
+  },
+  "answer": "C",
+  "explanation": "Banks issue demand deposits accepted as money and can therefore create credit. NBFIs raise funds through premiums, contributions or units, which are not money, and they deal mostly in medium- to long-term funds."
+ },
+ {
+  "id": "FIN305-014",
+  "topic": "2. Classification of Financial Institutions and Financial Structure",
+  "question": "Life insurance companies and pension funds are classified as:",
+  "options": {
+   "A": "Contractual savings institutions",
+   "B": "Money market dealing institutions",
+   "C": "Depository institutions",
+   "D": "Regulatory institutions"
+  },
+  "answer": "A",
+  "explanation": "Contractual savings institutions receive regular payments under long-term contracts, which describes life insurers and pension funds. Depository institutions such as banks raise funds through deposits."
+ },
+ {
+  "id": "FIN305-015",
+  "topic": "2. Classification of Financial Institutions and Financial Structure",
+  "question": "A mutual fund (unit trust) is an example of which type of institution?",
+  "options": {
+   "A": "Contractual savings institution",
+   "B": "Depository institution",
+   "C": "Development finance institution",
+   "D": "Investment-type institution"
+  },
+  "answer": "D",
+  "explanation": "Investment-type institutions raise funds by selling units or shares to investors and invest them in securities; unit trusts, investment trusts and venture capital funds belong here."
+ },
+ {
+  "id": "FIN305-016",
+  "topic": "2. Classification of Financial Institutions and Financial Structure",
+  "question": "In Nigeria, the apex regulator of the capital market is the:",
+  "options": {
+   "A": "National Insurance Commission",
+   "B": "Nigeria Deposit Insurance Corporation",
+   "C": "Central Bank of Nigeria",
+   "D": "Securities and Exchange Commission"
+  },
+  "answer": "D",
+  "explanation": "The SEC is the apex regulator of the capital market. The CBN regulates banks and other financial institutions, NAICOM regulates insurance and NDIC insures deposits."
+ },
+ {
+  "id": "FIN305-017",
+  "topic": "2. Classification of Financial Institutions and Financial Structure",
+  "question": "Which body regulates pension fund administrators and custodians in Nigeria?",
+  "options": {
+   "A": "Central Bank of Nigeria",
+   "B": "National Pension Commission (PenCom)",
+   "C": "The Securities and Exchange Commission",
+   "D": "Federal Mortgage Bank of Nigeria"
+  },
+  "answer": "B",
+  "explanation": "PenCom licenses and supervises pension fund administrators (PFAs) and pension fund custodians (PFCs) under the Pension Reform Act 2014."
+ },
+ {
+  "id": "FIN305-018",
+  "topic": "2. Classification of Financial Institutions and Financial Structure",
+  "question": "If broad money (M2) is ₦120 trillion and GDP is ₦400 trillion, the M2/GDP ratio is:",
+  "options": {
+   "A": "15%",
+   "B": "30%",
+   "C": "3.3%",
+   "D": "33%"
+  },
+  "answer": "B",
+  "explanation": "M2/GDP = 120 ÷ 400 × 100 = 30%. The ratio is a common measure of financial depth; a higher figure suggests a deeper financial system."
+ },
+ {
+  "id": "FIN305-019",
+  "topic": "2. Classification of Financial Institutions and Financial Structure",
+  "question": "Goldsmith's financial interrelations ratio (FIR) is the ratio of:",
+  "options": {
+   "A": "Total financial assets to national wealth",
+   "B": "Share prices to company earnings",
+   "C": "Exports to imports of financial services",
+   "D": "Bank loans to bank deposits"
+  },
+  "answer": "A",
+  "explanation": "Goldsmith (1969) measured financial structure by the financial interrelations ratio: total financial assets divided by national (tangible) wealth. A higher FIR indicates a more developed financial structure."
+ },
+ {
+  "id": "FIN305-020",
+  "topic": "2. Classification of Financial Institutions and Financial Structure",
+  "question": "Germany and Japan are classic examples of which type of financial structure?",
+  "options": {
+   "A": "Market-based",
+   "B": "Currency-board based",
+   "C": "Barter-based",
+   "D": "Bank-based"
+  },
+  "answer": "D",
+  "explanation": "In bank-based systems such as Germany and Japan, firms rely mainly on bank loans. The United States and United Kingdom are classic market-based systems where shares and bonds dominate."
+ },
+ {
+  "id": "FIN305-021",
+  "topic": "2. Classification of Financial Institutions and Financial Structure",
+  "question": "Nigeria's financial structure is best described as largely:",
+  "options": {
+   "A": "Free of any regulation",
+   "B": "Insurance-based",
+   "C": "Market-based",
+   "D": "Bank-based"
+  },
+  "answer": "D",
+  "explanation": "Most business finance in Nigeria comes through banks, and banks are the main players in the money market, so the system is largely bank-based."
+ },
+ {
+  "id": "FIN305-022",
+  "topic": "2. Classification of Financial Institutions and Financial Structure",
+  "question": "Which of these is a regulatory and supervisory institution rather than a financial intermediary?",
+  "options": {
+   "A": "National Insurance Commission",
+   "B": "A commercial bank with branches",
+   "C": "A finance company",
+   "D": "A unit trust"
+  },
+  "answer": "A",
+  "explanation": "NAICOM makes and enforces rules for insurance and does not lend to the public. Commercial banks, unit trusts and finance companies are intermediaries that collect and lend or invest funds."
+ },
+ {
+  "id": "FIN305-023",
+  "topic": "3. Money, Finance and Economic Development",
+  "question": "The main function of money, which removes the need for a double coincidence of wants, is its role as a:",
+  "options": {
+   "A": "Unit of account",
+   "B": "Store of value",
+   "C": "Standard of deferred payment",
+   "D": "Medium of exchange"
+  },
+  "answer": "D",
+  "explanation": "As a medium of exchange, money is accepted in payment for all goods, so a seller need not find a buyer who also has what he wants. The other functions build on this one."
+ },
+ {
+  "id": "FIN305-024",
+  "topic": "3. Money, Finance and Economic Development",
+  "question": "In a barter economy with 1,000 goods, the number of relative prices to keep track of is about:",
+  "options": {
+   "A": "2,000",
+   "B": "499,500",
+   "C": "1,000",
+   "D": "999,000"
+  },
+  "answer": "B",
+  "explanation": "Relative prices = n(n − 1) ÷ 2 = 1,000 × 999 ÷ 2 = 499,500. With money as a unit of account only 1,000 prices are needed."
+ },
+ {
+  "id": "FIN305-025",
+  "topic": "3. Money, Finance and Economic Development",
+  "question": "Financial deepening refers to:",
+  "options": {
+   "A": "Rising government control of interest rates and bank credit",
+   "B": "The collapse of many indigenous banks before the 1952 law",
+   "C": "A steady fall in the number of bank branches and accounts",
+   "D": "Growth in the size, variety and efficiency of the financial system"
+  },
+  "answer": "D",
+  "explanation": "Financial deepening (development) is the growth in size, range and efficiency of institutions, markets and instruments, shown by rising M2/GDP, credit/GDP, market capitalisation and inclusion."
+ },
+ {
+  "id": "FIN305-026",
+  "topic": "3. Money, Finance and Economic Development",
+  "question": "According to Patrick (1966), the 'supply-leading' hypothesis states that:",
+  "options": {
+   "A": "Institutions are set up ahead of demand to stimulate growth",
+   "B": "Finance has no link at all with the growth of real output in an economy",
+   "C": "Finance grows only after the real economy starts to demand it",
+   "D": "Interest rates should be fixed below market levels to help growth"
+  },
+  "answer": "A",
+  "explanation": "Supply-leading finance means institutions are set up in advance of demand to drive growth, which Patrick linked to early stages of development. Demand-following finance grows in response to real-sector growth."
+ },
+ {
+  "id": "FIN305-027",
+  "topic": "3. Money, Finance and Economic Development",
+  "question": "Under Patrick's view, demand-following finance tends to dominate:",
+  "options": {
+   "A": "In the very earliest stage of a country's development",
+   "B": "In the later, more mature stages of development",
+   "C": "Only in barter economies",
+   "D": "Only where there is no central bank"
+  },
+  "answer": "B",
+  "explanation": "Patrick suggested supply-leading finance matters most early on, while demand-following finance takes over as the economy matures and demands more financial services."
+ },
+ {
+  "id": "FIN305-028",
+  "topic": "3. Money, Finance and Economic Development",
+  "question": "McKinnon and Shaw (1973) argued that financial repression harms growth mainly because it:",
+  "options": {
+   "A": "Keeps real interest rates low, discouraging saving and investment",
+   "B": "Raises real interest rates far too high for most borrowers",
+   "C": "Creates too many non-bank financial intermediaries in the system",
+   "D": "Forces central banks to issue too much currency to the public"
+  },
+  "answer": "A",
+  "explanation": "Financial repression (interest ceilings, high reserve requirements, directed credit) holds real interest rates low or negative, so financial saving falls, credit is rationed and investment quality suffers. Their remedy was liberalisation."
+ },
+ {
+  "id": "FIN305-029",
+  "topic": "3. Money, Finance and Economic Development",
+  "question": "Which of the following is an example of financial repression?",
+  "options": {
+   "A": "Interest rate ceilings set by the authorities",
+   "B": "Free entry of new banks into the market",
+   "C": "Lower cash reserve requirements imposed on banks",
+   "D": "Market-determined exchange rates"
+  },
+  "answer": "A",
+  "explanation": "Interest rate ceilings are a classic tool of financial repression, alongside high reserve requirements and directed credit. Free entry, market rates and lower reserves are features of liberalisation."
+ },
+ {
+  "id": "FIN305-030",
+  "topic": "3. Money, Finance and Economic Development",
+  "question": "In Nigeria, deregulation of interest rates and the exchange rate began with the:",
+  "options": {
+   "A": "Banking Ordinance of 1952",
+   "B": "CBN Act of 2007",
+   "C": "The Rural Banking Scheme introduced in 1977",
+   "D": "Structural Adjustment Programme of 1986"
+  },
+  "answer": "D",
+  "explanation": "The Structural Adjustment Programme (SAP) of 1986 began deregulation of interest rates and the exchange rate and relaxed entry into banking, replacing much of the earlier direct control."
+ },
+ {
+  "id": "FIN305-031",
+  "topic": "3. Money, Finance and Economic Development",
+  "question": "A common criticism of financial liberalisation is that:",
+  "options": {
+   "A": "It prevents new banks from entering",
+   "B": "Without strong supervision it can lead to banking crises",
+   "C": "It increases directed credit to sectors favoured by government",
+   "D": "It always lowers real interest rates"
+  },
+  "answer": "B",
+  "explanation": "Liberalisation without strong supervision has often led to reckless lending and bank failures, as in Nigeria's 1990s distress. Critics also stress sequencing and the weak response of saving to interest rates."
+ },
+ {
+  "id": "FIN305-032",
+  "topic": "3. Money, Finance and Economic Development",
+  "question": "The Nigerian creation of the CBN, the money market and development banks in the 1950s–1970s is often cited as an example of:",
+  "options": {
+   "A": "Demand-following finance",
+   "B": "Supply-leading finance",
+   "C": "Financial repression only",
+   "D": "Disintermediation"
+  },
+  "answer": "B",
+  "explanation": "These institutions were built by government to drive development rather than in answer to private demand, which fits Patrick's supply-leading hypothesis."
+ },
+ {
+  "id": "FIN305-033",
+  "topic": "3. Money, Finance and Economic Development",
+  "question": "Economic development differs from economic growth because development also includes:",
+  "options": {
+   "A": "Better living standards, less poverty and structural change",
+   "B": "Only higher share prices on the stock exchange",
+   "C": "Only a rise in nominal GDP, whatever happens to prices",
+   "D": "Only a rise in the money supply and bank deposits"
+  },
+  "answer": "A",
+  "explanation": "Growth is a sustained rise in real output; development is wider, adding improved welfare, lower poverty and structural change in the economy."
+ },
+ {
+  "id": "FIN305-034",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "When a bank pools many small deposits to make one large loan, it is performing:",
+  "options": {
+   "A": "Maturity transformation",
+   "B": "Financial disintermediation by savers",
+   "C": "Credit rationing",
+   "D": "Size (denomination) transformation"
+  },
+  "answer": "D",
+  "explanation": "Pooling small sums into large loans is size or denomination transformation. Maturity transformation is turning short-term deposits into longer-term loans."
+ },
+ {
+  "id": "FIN305-035",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "Turning short-term deposits into longer-term loans is called:",
+  "options": {
+   "A": "Liquidity trap",
+   "B": "Size transformation",
+   "C": "Risk pooling by insurance",
+   "D": "Maturity transformation"
+  },
+  "answer": "D",
+  "explanation": "Maturity transformation lets savers keep short, liquid claims while borrowers get longer-term funds. It is one of the key services of intermediaries."
+ },
+ {
+  "id": "FIN305-036",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "The most basic factor for successful financial intermediation is:",
+  "options": {
+   "A": "High charges on all services",
+   "B": "A large number of branches abroad",
+   "C": "Government ownership of banks",
+   "D": "Public trust and confidence"
+  },
+  "answer": "D",
+  "explanation": "Intermediation feeds on trust: once the public believes its money is safe and can be withdrawn at will, intermediaries thrive. Convenience and price also matter."
+ },
+ {
+  "id": "FIN305-037",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "Financial disintermediation occurs when:",
+  "options": {
+   "A": "The CBN cuts the cash reserve ratio for banks",
+   "B": "Savers withdraw funds from intermediaries",
+   "C": "Firms borrow more from banks",
+   "D": "Banks open many new branches"
+  },
+  "answer": "B",
+  "explanation": "Disintermediation is the flow of funds out of intermediaries, with savers holding cash or lending directly, often after a loss of confidence or because of rate ceilings."
+ },
+ {
+  "id": "FIN305-038",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "A new cash deposit of ₦1,000,000 enters the banking system and the reserve ratio is 20%. The maximum total deposits that can result are:",
+  "options": {
+   "A": "₦200,000",
+   "B": "₦1,200,000",
+   "C": "₦4,000,000",
+   "D": "₦5,000,000"
+  },
+  "answer": "D",
+  "explanation": "Multiplier = 1 ÷ 0.2 = 5. Maximum total deposits = 1,000,000 × 5 = ₦5,000,000. Of this, ₦4,000,000 is new credit created, so ₦4,000,000 is the loans figure, not total deposits."
+ },
+ {
+  "id": "FIN305-039",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "With a new deposit of ₦1,000,000 and a 20% reserve ratio, the maximum new loans (credit created) by the banking system are:",
+  "options": {
+   "A": "₦1,000,000",
+   "B": "₦800,000",
+   "C": "₦4,000,000",
+   "D": "₦5,000,000"
+  },
+  "answer": "C",
+  "explanation": "Total deposits = 1,000,000 ÷ 0.2 = ₦5,000,000. Credit created = total deposits − initial deposit = 5,000,000 − 1,000,000 = ₦4,000,000."
+ },
+ {
+  "id": "FIN305-040",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "If the reserve ratio rises from 20% to 25%, the simple deposit multiplier:",
+  "options": {
+   "A": "Falls from 5 to 2.5",
+   "B": "Rises from 4 to 5",
+   "C": "Falls from 5 to 4",
+   "D": "Stays at 5"
+  },
+  "answer": "C",
+  "explanation": "Multiplier = 1 ÷ r: 1 ÷ 0.2 = 5 and 1 ÷ 0.25 = 4. A higher reserve ratio reduces the banking system's power to create credit."
+ },
+ {
+  "id": "FIN305-041",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "Which of the following limits the credit-creating power of banks?",
+  "options": {
+   "A": "A lower cash reserve ratio",
+   "B": "Cash leakages as the public holds more currency",
+   "C": "Banks holding fewer excess reserves",
+   "D": "More creditworthy borrowers"
+  },
+  "answer": "B",
+  "explanation": "When the public holds more cash, less returns to banks as deposits, so the real multiplier is smaller. A lower reserve ratio, more good borrowers and fewer excess reserves would increase credit creation."
+ },
+ {
+  "id": "FIN305-042",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "Gurley and Shaw (1960) argued that the liabilities of non-bank financial intermediaries are:",
+  "options": {
+   "A": "Exactly the same as currency notes",
+   "B": "Near monies outside central bank control",
+   "C": "Always controlled by reserve ratios",
+   "D": "Completely unrelated to the demand for money"
+  },
+  "answer": "B",
+  "explanation": "Gurley and Shaw saw NBFI claims such as savings deposits and policies as close substitutes for money (near monies) that the central bank did not control, which weakens monetary policy aimed only at banks."
+ },
+ {
+  "id": "FIN305-043",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "According to Gurley and Shaw, when the central bank tightens money supply, NBFIs weaken the policy because:",
+  "options": {
+   "A": "They must buy all new treasury bills",
+   "B": "They attract funds and lend them, so velocity rises",
+   "C": "They are forced to close all their branches",
+   "D": "They cut their own interest rates to zero"
+  },
+  "answer": "B",
+  "explanation": "Higher interest rates let NBFIs attract funds and relend them; the public economises on money, velocity rises and total credit falls less than intended."
+ },
+ {
+  "id": "FIN305-044",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "Nigeria responded to the Gurley–Shaw problem by bringing other financial institutions under CBN supervision through the:",
+  "options": {
+   "A": "Investments and Securities Act 2025",
+   "B": "Banking Ordinance of 1952",
+   "C": "BOFI Decree of 1991, now BOFIA 2020",
+   "D": "Pension Reform Act of 2014"
+  },
+  "answer": "C",
+  "explanation": "The Banks and Other Financial Institutions Decree 1991 extended CBN supervision to non-bank financial institutions; it has been replaced by the Banks and Other Financial Institutions Act 2020."
+ },
+ {
+  "id": "FIN305-045",
+  "topic": "4. Financial Intermediation and the Effectiveness of Monetary Policy",
+  "question": "The 'new view' associated with Tobin (1963) holds that:",
+  "options": {
+   "A": "Banks can create unlimited money from any amount of reserves",
+   "B": "Monetary policy works best when there is a liquidity trap",
+   "C": "Non-bank intermediaries should be abolished to protect banks",
+   "D": "Bank lending is limited by profitability, as for other lenders"
+  },
+  "answer": "D",
+  "explanation": "Tobin argued that banks are not unique money machines: like other intermediaries, how much they lend depends on profitability, loan demand and public preferences, not only on reserves."
+ },
+ {
+  "id": "FIN305-046",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "The first bank in Nigeria, the African Banking Corporation, opened in:",
+  "options": {
+   "A": "1952",
+   "B": "1892",
+   "C": "1912",
+   "D": "1882"
+  },
+  "answer": "B",
+  "explanation": "The African Banking Corporation opened in Lagos in 1892; its business was taken over in 1894 by the Bank of British West Africa, today First Bank of Nigeria."
+ },
+ {
+  "id": "FIN305-047",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "The Bank of British West Africa, which took over the African Banking Corporation in 1894, is today known as:",
+  "options": {
+   "A": "Union Bank of Nigeria",
+   "B": "Wema Bank",
+   "C": "United Bank for Africa",
+   "D": "First Bank of Nigeria"
+  },
+  "answer": "D",
+  "explanation": "BBWA is the forerunner of First Bank of Nigeria. The Colonial Bank (1917) became Barclays DCO and then Union Bank."
+ },
+ {
+  "id": "FIN305-048",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "Which was NOT a reason for the collapse of early indigenous banks in Nigeria?",
+  "options": {
+   "A": "Inadequate capital",
+   "B": "Strict supervision by the CBN",
+   "C": "Insider abuse and fraud",
+   "D": "Untrained and inexperienced staff"
+  },
+  "answer": "B",
+  "explanation": "Early indigenous banks failed in the free banking era, before any banking law or central bank, because of low capital, poor staff, insider abuse, fraud and over-expansion. There was no CBN supervision at the time."
+ },
+ {
+  "id": "FIN305-049",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "Nigeria's first banking law, which followed the Paton Report, was the:",
+  "options": {
+   "A": "BOFI Decree of 1991",
+   "B": "Banking Decree of 1969",
+   "C": "CBN Act of 2007",
+   "D": "Banking Ordinance of 1952"
+  },
+  "answer": "D",
+  "explanation": "The Paton Report (1948) led to the Banking Ordinance 1952, the first banking law, which required licences, minimum capital, reserve funds and bank examination."
+ },
+ {
+  "id": "FIN305-050",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "Which report opposed setting up a central bank in Nigeria on the ground that the financial system was too undeveloped?",
+  "options": {
+   "A": "The Loynes Report of 1957",
+   "B": "The World Bank mission of 1955",
+   "C": "The Paton Report of 1948",
+   "D": "The Fisher Report of 1953"
+  },
+  "answer": "D",
+  "explanation": "The Fisher Report (1953) said Nigeria was not ready for a central bank. The World Bank mission (1955) suggested a state bank first, and the Loynes Report (1957) designed the CBN."
+ },
+ {
+  "id": "FIN305-051",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "The Central Bank of Nigeria began operations on:",
+  "options": {
+   "A": "1 July 1957",
+   "B": "1 October 1960",
+   "C": "1 July 1959",
+   "D": "1 January 1958"
+  },
+  "answer": "C",
+  "explanation": "The CBN was established by the CBN Ordinance (Act) 1958 and began operations on 1 July 1959."
+ },
+ {
+  "id": "FIN305-052",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "The NDIC was established by Decree No. 22 of:",
+  "options": {
+   "A": "1952",
+   "B": "2007",
+   "C": "1988",
+   "D": "1969"
+  },
+  "answer": "C",
+  "explanation": "The Nigeria Deposit Insurance Corporation was set up by Decree No. 22 of 1988 and began operations in 1989. It is now governed by the NDIC Act 2023."
+ },
+ {
+  "id": "FIN305-053",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "The 2004–2005 bank consolidation raised the minimum capital of Nigerian banks from:",
+  "options": {
+   "A": "₦2 billion to ₦25 billion",
+   "B": "₦25 billion to ₦50 billion",
+   "C": "₦500 million to ₦2 billion",
+   "D": "₦50 billion to ₦500 billion"
+  },
+  "answer": "A",
+  "explanation": "Consolidation, announced in July 2004 with a deadline of 31 December 2005, raised minimum capital from ₦2 billion to ₦25 billion, a 12.5-fold increase, and reduced 89 banks to 25."
+ },
+ {
+  "id": "FIN305-054",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "As a result of the 2004–2005 consolidation, the number of banks fell from 89 to:",
+  "options": {
+   "A": "11",
+   "B": "25",
+   "C": "72",
+   "D": "47"
+  },
+  "answer": "B",
+  "explanation": "Mergers and acquisitions reduced 89 banks to 25 by the end of 2005; banks that could not comply lost their licences."
+ },
+ {
+  "id": "FIN305-055",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "Under the CBN circular of 28 March 2024, the minimum capital for a commercial bank with national authorisation is:",
+  "options": {
+   "A": "₦200 billion",
+   "B": "₦25 billion",
+   "C": "₦50 billion",
+   "D": "₦500 billion"
+  },
+  "answer": "A",
+  "explanation": "The 2024 circular set ₦500 billion for international, ₦200 billion for national and ₦50 billion for regional commercial banks, with a deadline of 31 March 2026."
+ },
+ {
+  "id": "FIN305-056",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "The Asset Management Corporation of Nigeria (AMCON) was set up in 2010 mainly to:",
+  "options": {
+   "A": "Buy non-performing loans from banks",
+   "B": "Regulate insurance and pension companies",
+   "C": "Insure bank deposits",
+   "D": "Issue the national currency"
+  },
+  "answer": "A",
+  "explanation": "AMCON was created after the 2009 banking crisis to buy banks' non-performing loans and help restore their balance sheets."
+ },
+ {
+  "id": "FIN305-057",
+  "topic": "5. Evolution and Structure of the Nigerian Financial System",
+  "question": "The Lagos Stock Exchange was renamed the Nigerian Stock Exchange in:",
+  "options": {
+   "A": "2021",
+   "B": "1961",
+   "C": "1979",
+   "D": "1977"
+  },
+  "answer": "D",
+  "explanation": "The Lagos Stock Exchange (trading from 1961) became the Nigerian Stock Exchange in 1977. The SEC was set up in 1979, and the exchange demutualised in 2021."
+ },
+ {
+  "id": "FIN305-058",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "Which of the following is a canon (principle) of central banking?",
+  "options": {
+   "A": "It should maximise profit for shareholders",
+   "B": "It should lend mainly to households",
+   "C": "It should share currency issue with commercial banks",
+   "D": "It should not compete with commercial banks"
+  },
+  "answer": "D",
+  "explanation": "A central bank should act as bankers' bank and government's bank rather than compete with commercial banks for deposits and loans. It aims at public interest, not profit, and should be the sole bank of issue."
+ },
+ {
+  "id": "FIN305-059",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "Under section 1(3) of the CBN Act 2007, the CBN is to be:",
+  "options": {
+   "A": "An independent body in discharging its functions",
+   "B": "A commercial bank owned by private Nigerian investors",
+   "C": "Under the control of the NDIC",
+   "D": "A department of the Ministry of Finance"
+  },
+  "answer": "A",
+  "explanation": "Section 1(3) states that the CBN shall be an independent body in the discharge of its functions, to promote stability and continuity in economic management."
+ },
+ {
+  "id": "FIN305-060",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "Which of these is one of the principal objects of the CBN under section 2 of the CBN Act 2007?",
+  "options": {
+   "A": "Ensure monetary and price stability",
+   "B": "Collect value added tax",
+   "C": "Grant loans directly to farmers",
+   "D": "Regulate insurance companies"
+  },
+  "answer": "A",
+  "explanation": "Section 2 lists: monetary and price stability; issue of legal tender; external reserves; a sound financial system; banker and adviser to the Federal Government. Tax collection and insurance regulation belong to other bodies."
+ },
+ {
+  "id": "FIN305-061",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "If the Federal Government's actual revenue last year was ₦18 trillion, the maximum outstanding ways and means advances allowed by section 38(2) of the CBN Act 2007, as enacted, are:",
+  "options": {
+   "A": "₦0.18 trillion",
+   "B": "₦2.25 trillion",
+   "C": "₦0.9 trillion",
+   "D": "₦1.8 trillion"
+  },
+  "answer": "C",
+  "explanation": "Section 38(2) of the Act as enacted limits outstanding advances to 5% of the previous year's actual FG revenue: 5% × 18 = ₦0.9 trillion, repayable by the end of the financial year. (A 2024 amendment to raise the limit to 10% was passed by the National Assembly, but presidential assent has not been confirmed.)"
+ },
+ {
+  "id": "FIN305-062",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "Ways and means advances granted by the CBN to the Federal Government must be repaid:",
+  "options": {
+   "A": "Only when oil prices and federal revenue rise again",
+   "B": "By the end of the financial year in which they are granted",
+   "C": "Never, because such advances are treated as grants",
+   "D": "Within ten years of the date on which they are granted"
+  },
+  "answer": "B",
+  "explanation": "Section 38(3) requires repayment as soon as possible and in any event by the end of the Federal Government's financial year; unpaid advances block further advances."
+ },
+ {
+  "id": "FIN305-063",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "The CBN acting as lender of last resort means that it:",
+  "options": {
+   "A": "Borrows from banks when it is short",
+   "B": "Guarantees all loans made by commercial banks",
+   "C": "Lends to banks facing liquidity problems",
+   "D": "Lends to individuals refused by banks"
+  },
+  "answer": "C",
+  "explanation": "Section 42(2) allows the CBN to grant loans and other accommodation to any bank having liquidity problems, on terms it decides. This is the lender of last resort function."
+ },
+ {
+  "id": "FIN305-064",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "The chairman of the CBN Monetary Policy Committee is the:",
+  "options": {
+   "A": "Governor of the CBN",
+   "B": "Minister of Finance",
+   "C": "President of Nigeria",
+   "D": "Managing Director of NDIC"
+  },
+  "answer": "A",
+  "explanation": "Under section 12 the MPC consists of the Governor (Chairman), the four Deputy Governors, two Board members, three members appointed by the President and two appointed by the Governor."
+ },
+ {
+  "id": "FIN305-065",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "How many members does the CBN Monetary Policy Committee have under section 12 of the CBN Act 2007?",
+  "options": {
+   "A": "12",
+   "B": "15",
+   "C": "9",
+   "D": "10"
+  },
+  "answer": "A",
+  "explanation": "Governor 1 + Deputy Governors 4 + Board members 2 + presidential appointees 3 + Governor's appointees 2 = 12."
+ },
+ {
+  "id": "FIN305-066",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "Before the CBN, the currency used in Nigeria was issued by the:",
+  "options": {
+   "A": "West African Currency Board",
+   "B": "Nigerian Stock Exchange",
+   "C": "Federal Ministry of Finance",
+   "D": "Bank of British West Africa"
+  },
+  "answer": "A",
+  "explanation": "The West African Currency Board (1912) issued currency for British West Africa, convertible to sterling, until the CBN took over currency issue in 1959."
+ },
+ {
+  "id": "FIN305-067",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "Which of the following is a developmental (rather than traditional) function of the CBN?",
+  "options": {
+   "A": "Acting as banker to the Federal Government",
+   "B": "Operating special credit schemes such as the ACGSF",
+   "C": "Holding the cash reserves of deposit money banks",
+   "D": "Issuing legal tender currency notes and coins"
+  },
+  "answer": "B",
+  "explanation": "Special credit schemes such as the Agricultural Credit Guarantee Scheme Fund are developmental functions of central banks in developing countries. Currency issue, banking for government and holding bank reserves are traditional functions."
+ },
+ {
+  "id": "FIN305-068",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "The Financial Services Regulation Co-ordinating Committee established under section 43 of the CBN Act 2007 is chaired by the:",
+  "options": {
+   "A": "Director-General of SEC",
+   "B": "Commissioner for Insurance",
+   "C": "Minister of Finance",
+   "D": "Governor of the CBN"
+  },
+  "answer": "D",
+  "explanation": "The FSRCC is chaired by the CBN Governor, with the heads of NDIC, SEC, the Commissioner for Insurance, the Registrar-General of the CAC and a Federal Ministry of Finance representative."
+ },
+ {
+  "id": "FIN305-069",
+  "topic": "6. The Central Bank of Nigeria",
+  "question": "The capital of the CBN is held by:",
+  "options": {
+   "A": "Commercial banks in proportion to deposits",
+   "B": "State governments and the FCT",
+   "C": "The Federal Government only",
+   "D": "Members of the public through shares"
+  },
+  "answer": "C",
+  "explanation": "Section 4(2) of the CBN Act 2007 states that all the capital of the Bank shall be subscribed and held only by the Federal Government."
+ },
+ {
+  "id": "FIN305-070",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "A cash reserve requirement imposed on banks falls under which category of regulation?",
+  "options": {
+   "A": "Consumer protection regulation",
+   "B": "Monetary policy regulation",
+   "C": "Investor protection regulation",
+   "D": "Entry regulation"
+  },
+  "answer": "B",
+  "explanation": "Cash reserve and liquidity ratios influence the money supply, so they are monetary policy regulations. Licensing is entry regulation, and rules against lending discrimination are consumer protection."
+ },
+ {
+  "id": "FIN305-071",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "Requiring a minimum capital before a bank licence is granted is an example of:",
+  "options": {
+   "A": "Monetary policy regulation",
+   "B": "Credit allocation regulation",
+   "C": "Entry regulation",
+   "D": "Investor protection regulation"
+  },
+  "answer": "C",
+  "explanation": "Entry regulation works through licensing and minimum requirements to set up a bank. Credit allocation directs lending to priority sectors."
+ },
+ {
+  "id": "FIN305-072",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "Which of these is an objective of bank regulation?",
+  "options": {
+   "A": "Preventing all lending to small and medium-sized firms",
+   "B": "Limiting contagion so one failure does not become systemic",
+   "C": "Guaranteeing that every licensed bank makes a profit each year",
+   "D": "Ensuring that banks pay no tax on their yearly profits"
+  },
+  "answer": "B",
+  "explanation": "Regulation aims to protect depositors, limit contagion, stop illicit funds, ensure fair treatment, promote stability and serve the national interest. It does not guarantee profits."
+ },
+ {
+  "id": "FIN305-073",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "Under BOFIA 2020, a banking licence is granted by the:",
+  "options": {
+   "A": "Managing Director of NDIC",
+   "B": "Minister of Finance alone",
+   "C": "Director-General of SEC",
+   "D": "CBN Governor with CBN Board approval"
+  },
+  "answer": "D",
+  "explanation": "BOFIA 2020 s.3 provides that the Governor grants the licence with the approval of the CBN Board; the Minister of Finance's approval required under the old Act is no longer needed."
+ },
+ {
+  "id": "FIN305-074",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "A major change in BOFIA 2020 is that failing banks are now handled mainly by the:",
+  "options": {
+   "A": "Federal High Court directly",
+   "B": "Securities and Exchange Commission",
+   "C": "NDIC as sole manager",
+   "D": "CBN as resolution authority"
+  },
+  "answer": "D",
+  "explanation": "The old Act made the CBN hand control of a distressed bank to the NDIC; BOFIA 2020 removed this, making the CBN the resolution authority with tools such as bail-in."
+ },
+ {
+  "id": "FIN305-075",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "The maximum NDIC deposit insurance cover for a depositor in a deposit money bank is:",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦500,000",
+   "C": "₦5,000,000",
+   "D": "₦50,000"
+  },
+  "answer": "C",
+  "explanation": "Since May 2024 the NDIC covers up to ₦5,000,000 per depositor in deposit money banks and ₦2,000,000 in microfinance, primary mortgage and payment service banks."
+ },
+ {
+  "id": "FIN305-076",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "A customer has ₦6,500,000 in a failed commercial bank. How much must she claim from the liquidation proceeds after the NDIC pays its maximum?",
+  "options": {
+   "A": "₦1,500,000",
+   "B": "₦4,500,000",
+   "C": "₦6,000,000",
+   "D": "₦500,000"
+  },
+  "answer": "A",
+  "explanation": "NDIC pays the ₦5,000,000 limit. Uninsured balance = 6,500,000 − 5,000,000 = ₦1,500,000, claimed as a creditor from the liquidation proceeds."
+ },
+ {
+  "id": "FIN305-077",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "The current law governing the Securities and Exchange Commission and the capital market is the:",
+  "options": {
+   "A": "SEC Decree 1979",
+   "B": "Investments and Securities Act 2007",
+   "C": "Investments and Securities Act 2025",
+   "D": "Companies Income Tax Act"
+  },
+  "answer": "C",
+  "explanation": "The Investments and Securities Act 2025, signed in March 2025, repealed the ISA 2007 and keeps the SEC as apex regulator of the capital market."
+ },
+ {
+  "id": "FIN305-078",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "Which is a new feature introduced by the Investments and Securities Act 2025?",
+  "options": {
+   "A": "Making Ponzi schemes lawful if registered",
+   "B": "Transferring capital market regulation to the CBN",
+   "C": "Treating virtual and digital assets as securities",
+   "D": "Abolishing the Securities and Exchange Commission"
+  },
+  "answer": "C",
+  "explanation": "ISA 2025 treats virtual and digital assets (and investment contracts) as securities under SEC oversight, bans Ponzi and other unlawful investment schemes, and adds rules for commodities exchanges."
+ },
+ {
+  "id": "FIN305-079",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "Under the Pension Reform Act 2014, an employee with monthly emoluments of ₦300,000 has a total minimum monthly pension contribution of:",
+  "options": {
+   "A": "₦54,000",
+   "B": "₦24,000",
+   "C": "₦45,000",
+   "D": "₦30,000"
+  },
+  "answer": "A",
+  "explanation": "Employer 10% = ₦30,000; employee 8% = ₦24,000; total = ₦54,000 a month into the retirement savings account."
+ },
+ {
+  "id": "FIN305-080",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "NAICOM was established by the:",
+  "options": {
+   "A": "Pension Reform Act 2014",
+   "B": "CBN Act 2007",
+   "C": "NAICOM Act 1997",
+   "D": "Insurance Act 2003"
+  },
+  "answer": "C",
+  "explanation": "The National Insurance Commission was set up by the NAICOM Act 1997. The main insurance law is now the Nigerian Insurance Industry Reform Act 2025, which replaced the Insurance Act 2003."
+ },
+ {
+  "id": "FIN305-081",
+  "topic": "7. Bank Regulation and Regulatory Institutions",
+  "question": "The forerunner bodies of the SEC were the Capital Issues Committee and the:",
+  "options": {
+   "A": "West African Currency Board",
+   "B": "Financial Services Regulatory Council",
+   "C": "Capital Issues Commission (1973)",
+   "D": "National Board for Community Banks"
+  },
+  "answer": "C",
+  "explanation": "The Capital Issues Committee (1962) became the Capital Issues Commission (1973), which was replaced by the SEC under the SEC Decree 1979."
+ },
+ {
+  "id": "FIN305-082",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "Commercial banks are often called retail banks because they:",
+  "options": {
+   "A": "Serve individuals, households, firms and government widely",
+   "B": "Do not accept any deposits from members of the public",
+   "C": "Lend only for periods of more than ten years at a time",
+   "D": "Deal only with large corporate and institutional clients"
+  },
+  "answer": "A",
+  "explanation": "Commercial banks serve all strata of society through wide branch and digital networks, which is retail banking. Merchant banks are wholesale banks dealing mainly with corporates and institutions."
+ },
+ {
+  "id": "FIN305-083",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "Which deposit account is mainly used for payments and is withdrawable on demand by cheque or transfer?",
+  "options": {
+   "A": "Savings account",
+   "B": "Current account",
+   "C": "Retirement savings account",
+   "D": "Fixed (term) account"
+  },
+  "answer": "B",
+  "explanation": "A current (demand) account is payable on demand by cheque or transfer and is used for payments; it pays little or no interest. Fixed accounts are held for an agreed period."
+ },
+ {
+  "id": "FIN305-084",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "A bank discounts a ₦1,000,000 bill due in 90 days by paying the holder ₦960,000. The bank's income at maturity is:",
+  "options": {
+   "A": "₦1,040,000",
+   "B": "₦40,000",
+   "C": "₦960,000",
+   "D": "₦4,000"
+  },
+  "answer": "B",
+  "explanation": "The bank collects the face value at maturity: income = 1,000,000 − 960,000 = ₦40,000, which is 4% of face value."
+ },
+ {
+  "id": "FIN305-085",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "The conflict between liquidity and profitability in a commercial bank arises because:",
+  "options": {
+   "A": "Cash earns nothing while loans earn most but are least liquid",
+   "B": "Loans are always more liquid than cash held in the vault",
+   "C": "Liquidity and profit always rise together in every bank",
+   "D": "Deposits held by the bank earn more than any of its loans"
+  },
+  "answer": "A",
+  "explanation": "Holding cash keeps a bank liquid but earns no income, while loans earn the most but cannot quickly be turned into cash. Good management balances liquidity, profitability and solvency."
+ },
+ {
+  "id": "FIN305-086",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "Which of these is a typical function of a merchant bank?",
+  "options": {
+   "A": "Running a large network of rural branches",
+   "B": "Accepting small savings from petty traders",
+   "C": "Underwriting and issuing house services",
+   "D": "Issuing the national currency"
+  },
+  "answer": "C",
+  "explanation": "Merchant banks provide issuing house and underwriting services, syndicated loans, leasing, acceptances and advisory services to corporate clients. Small retail savings and wide branch networks belong to commercial banks."
+ },
+ {
+  "id": "FIN305-087",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "Compared with commercial banks, merchant banks typically:",
+  "options": {
+   "A": "Have many more branches across the federation",
+   "B": "Depend mainly on current and savings accounts",
+   "C": "Give larger, medium- and long-term loans to corporates",
+   "D": "Serve mostly individuals, households and petty traders"
+  },
+  "answer": "C",
+  "explanation": "Merchant banks are wholesale banks that make bigger, longer loans to firms and institutions, with few offices and mainly large fixed deposits."
+ },
+ {
+  "id": "FIN305-088",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "Universal banking, adopted in Nigeria in 2001, allowed a bank to:",
+  "options": {
+   "A": "Combine banking, insurance and stockbroking under one licence",
+   "B": "Take deposits only from government ministries and agencies",
+   "C": "Issue its own currency notes alongside the CBN naira",
+   "D": "Operate without holding any licence issued by the CBN"
+  },
+  "answer": "A",
+  "explanation": "A universal bank is a one-stop shop offering commercial and merchant banking, insurance, stockbroking and other services under one licence."
+ },
+ {
+  "id": "FIN305-089",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "The CBN ended universal banking in 2010 mainly because:",
+  "options": {
+   "A": "Insurance companies and stockbrokers demanded the change",
+   "B": "Banks had far too little capital to lend to customers",
+   "C": "Depositors' funds were exposed to risky non-bank businesses",
+   "D": "Merchant banks had disappeared from the Nigerian market"
+  },
+  "answer": "C",
+  "explanation": "After the 2008–2009 crisis the CBN found that banks had used depositors' money in risky capital market and other non-bank activities, so it repealed universal banking and required divestment or a holding company structure."
+ },
+ {
+  "id": "FIN305-090",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "Under the 2024 rules, the minimum capital of a merchant bank is:",
+  "options": {
+   "A": "₦500 billion",
+   "B": "₦50 billion",
+   "C": "₦20 billion",
+   "D": "₦200 billion"
+  },
+  "answer": "B",
+  "explanation": "The CBN circular of 28 March 2024 set ₦50 billion for merchant banks, ₦500/₦200/₦50 billion for international/national/regional commercial banks and ₦20/₦10 billion for national/regional non-interest banks."
+ },
+ {
+  "id": "FIN305-091",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "A national commercial bank had paid-up capital and share premium of ₦80 billion in April 2024. How much more did it need to meet the new minimum?",
+  "options": {
+   "A": "₦120 billion",
+   "B": "₦420 billion",
+   "C": "₦30 billion",
+   "D": "₦80 billion"
+  },
+  "answer": "A",
+  "explanation": "The national commercial bank minimum is ₦200 billion. Shortfall = 200 − 80 = ₦120 billion, to be raised by a rights issue, public offer, private placement or merger."
+ },
+ {
+  "id": "FIN305-092",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "A murabaha contract used by a non-interest bank is a:",
+  "options": {
+   "A": "Joint venture partnership",
+   "B": "Lease of equipment",
+   "C": "Cost-plus sale",
+   "D": "Interest-bearing loan"
+  },
+  "answer": "C",
+  "explanation": "In murabaha the bank buys an asset and sells it to the customer at cost plus an agreed mark-up. Musharaka is a partnership and ijara is leasing; non-interest banks do not charge interest."
+ },
+ {
+  "id": "FIN305-093",
+  "topic": "8. Commercial, Merchant and Universal Banks",
+  "question": "Payment service banks in Nigeria are permitted to:",
+  "options": {
+   "A": "Take small deposits and provide payment services",
+   "B": "Act as underwriters of share issues for listed firms",
+   "C": "Grant loans and overdrafts to customers",
+   "D": "Accept foreign currency deposits"
+  },
+  "answer": "A",
+  "explanation": "PSBs exist to deepen financial inclusion by taking small deposits and offering payments and remittances; they may not grant loans or accept foreign currency deposits."
+ },
+ {
+  "id": "FIN305-094",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "The main reason for establishing development banks is to:",
+  "options": {
+   "A": "Issue treasury bills on behalf of government",
+   "B": "Fill the long-term finance gap left by deposit money banks",
+   "C": "Insure deposits in failed banks",
+   "D": "Compete with commercial banks for current accounts"
+  },
+  "answer": "B",
+  "explanation": "Deposit money banks rely on short-term deposits and seek profit, so they avoid long-term, risky or low-return projects. Development banks fill this gap and support key sectors."
+ },
+ {
+  "id": "FIN305-095",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "Development banks in Nigeria have generally been established by:",
+  "options": {
+   "A": "Commercial banks and insurance firms",
+   "B": "Foreign investors alone",
+   "C": "The Federal Government and the CBN",
+   "D": "State governments and community groups"
+  },
+  "answer": "C",
+  "explanation": "Nigeria's development banks were generally set up jointly by the Federal Government and the Central Bank of Nigeria."
+ },
+ {
+  "id": "FIN305-096",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "The Bank of Industry was formed in 2001 by merging:",
+  "options": {
+   "A": "NIDB, FMBN and NACB",
+   "B": "FMBN, UDBN and NEXIM",
+   "C": "NACB, People's Bank and FEAP",
+   "D": "NIDB, NBCI and NERFUND"
+  },
+  "answer": "D",
+  "explanation": "BOI combined the Nigerian Industrial Development Bank, the Nigerian Bank for Commerce and Industry and the National Economic Reconstruction Fund. The NACB, People's Bank and FEAP merged into the agricultural bank."
+ },
+ {
+  "id": "FIN305-097",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "The Nigerian Agricultural Co-operative and Rural Development Bank was renamed Bank of Agriculture in:",
+  "options": {
+   "A": "2000",
+   "B": "2010",
+   "C": "1978",
+   "D": "1972"
+  },
+  "answer": "B",
+  "explanation": "The bank began in 1972 as the Nigerian Agricultural Bank, became NACB in 1978, merged into NACRDB in 2000 and was renamed Bank of Agriculture in 2010."
+ },
+ {
+  "id": "FIN305-098",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "Which institutions merged in 2000 with the NACB to form the NACRDB?",
+  "options": {
+   "A": "The NIDB and the NBCI",
+   "B": "The NEXIM and NERFUND",
+   "C": "People's Bank and FEAP",
+   "D": "The FMBN and the UDBN"
+  },
+  "answer": "C",
+  "explanation": "The NACB merged with the People's Bank of Nigeria and the Family Economic Advancement Programme to form the NACRDB, later the Bank of Agriculture."
+ },
+ {
+  "id": "FIN305-099",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "The National Housing Fund, managed by the FMBN, was established by:",
+  "options": {
+   "A": "The CBN Act 2007",
+   "B": "Act No. 38 of 1991",
+   "C": "Act No. 3 of 1992",
+   "D": "Decree No. 22 of 1988"
+  },
+  "answer": "C",
+  "explanation": "The NHF was set up by Act No. 3 of 1992 to pool long-term funds for concessionary housing loans; contributors now pay 2.5% of monthly income (originally basic salary). Act 38 of 1991 established NEXIM."
+ },
+ {
+  "id": "FIN305-100",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "NEXIM is best described as Nigeria's:",
+  "options": {
+   "A": "Central securities depository",
+   "B": "Apex mortgage institution",
+   "C": "Export credit agency",
+   "D": "Deposit insurer"
+  },
+  "answer": "C",
+  "explanation": "NEXIM was established by Act No. 38 of 1991 as an export credit agency providing export finance, risk-bearing services, market information and advice. It does not take deposits."
+ },
+ {
+  "id": "FIN305-101",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "How does the Development Bank of Nigeria mainly reach small businesses?",
+  "options": {
+   "A": "By buying the listed shares of firms on the stock exchange",
+   "B": "Through participating financial institutions that on-lend",
+   "C": "By lending directly to firms from its own branch network",
+   "D": "By issuing special currency notes to small firms"
+  },
+  "answer": "B",
+  "explanation": "DBN is a wholesale DFI: it provides longer-term funds and partial credit guarantees to participating financial institutions, which then lend to MSMEs."
+ },
+ {
+  "id": "FIN305-102",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "Under the SMIEIS, a bank with profit before tax of ₦18 billion would set aside for SME equity investment:",
+  "options": {
+   "A": "₦0.18 billion",
+   "B": "₦3.6 billion",
+   "C": "₦18 billion",
+   "D": "₦1.8 billion"
+  },
+  "answer": "D",
+  "explanation": "Under its 2001 guidelines, SMIEIS required banks to set aside 10% of profit before tax: 10% × 18 = ₦1.8 billion."
+ },
+ {
+  "id": "FIN305-103",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "Housing finance is a classic case for a development bank because housing is:",
+  "options": {
+   "A": "Outside the scope of government development policy",
+   "B": "Socially desirable but often commercially unattractive to DMBs",
+   "C": "A short-term investment that is usually repaid in weeks",
+   "D": "Always highly profitable for commercial banks in the short run"
+  },
+  "answer": "B",
+  "explanation": "Housing is vital to welfare but involves long, low-return lending that DMBs avoid, hence the FMBN and the National Housing Fund."
+ },
+ {
+  "id": "FIN305-104",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "Which of these is a common problem of development banks in Nigeria?",
+  "options": {
+   "A": "Lack of demand for long-term loans",
+   "B": "Too much private capital to invest",
+   "C": "Excessive profits paid to shareholders",
+   "D": "High loan default and political interference"
+  },
+  "answer": "D",
+  "explanation": "Development banks have suffered from inadequate capital, high default, political interference, weak management and macroeconomic instability."
+ },
+ {
+  "id": "FIN305-105",
+  "topic": "9. Development Banks and Development Finance Institutions",
+  "question": "The Nigerian Industrial Development Bank grew out of which earlier body, set up in 1959?",
+  "options": {
+   "A": "The Investment Company of Nigeria (ICON)",
+   "B": "The Nigerian Agricultural Credit Bank",
+   "C": "The Nigerian Bank for Commerce and Industry",
+   "D": "The National Economic Reconstruction Fund"
+  },
+  "answer": "A",
+  "explanation": "The Investment Company of Nigeria (ICON), set up in 1959, was the forerunner of the NIDB. The NBCI came later (1973), and in 2001 NIDB, NBCI and NERFUND were merged to form the Bank of Industry."
+ },
+ {
+  "id": "FIN305-106",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "The CBN's Rural Banking Scheme was introduced in:",
+  "options": {
+   "A": "2005",
+   "B": "1952",
+   "C": "1977",
+   "D": "1989"
+  },
+  "answer": "C",
+  "explanation": "The Rural Banking Scheme began in 1977, when the CBN required commercial banks to open branches in rural areas to mobilise savings and lend locally. Its first phase ran from 1977 to 1980."
+ },
+ {
+  "id": "FIN305-107",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "Which was an objective of the Rural Banking Scheme?",
+  "options": {
+   "A": "Ending all bank lending to farmers and rural traders",
+   "B": "Mobilising rural savings and encouraging the banking habit",
+   "C": "Closing down existing bank branches in rural areas",
+   "D": "Raising the minimum paid-up capital of commercial banks"
+  },
+  "answer": "B",
+  "explanation": "The scheme aimed to mobilise rural savings, encourage the banking habit, provide credit to farmers and small firms and reduce rural–urban migration."
+ },
+ {
+  "id": "FIN305-108",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "The first two phases of the Rural Banking Scheme (1977–1980 and 1980–1983) targeted a total of how many rural branches?",
+  "options": {
+   "A": "266",
+   "B": "466",
+   "C": "774",
+   "D": "200"
+  },
+  "answer": "B",
+  "explanation": "Phase one (1977–1980) targeted 200 branches and phase two (1980–1983) targeted 266, a total of 200 + 266 = 466."
+ },
+ {
+  "id": "FIN305-109",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "The People's Bank of Nigeria, set up in 1989, mainly lent to:",
+  "options": {
+   "A": "State governments for infrastructure",
+   "B": "Large corporations against property",
+   "C": "Foreign exporters in hard currency",
+   "D": "Low-income people in groups without collateral"
+  },
+  "answer": "D",
+  "explanation": "The People's Bank served low-income urban and rural people with small loans to members of groups, using peer pressure instead of collateral, and charged a service charge instead of interest."
+ },
+ {
+  "id": "FIN305-110",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "Community banks in Nigeria were owned by:",
+  "options": {
+   "A": "The Federal Ministry of Finance",
+   "B": "The communities they served",
+   "C": "The CBN directly",
+   "D": "Foreign banks"
+  },
+  "answer": "B",
+  "explanation": "Community banks were community-owned banks under CBN supervision, serving their local areas. They were not a CBN-owned scheme."
+ },
+ {
+  "id": "FIN305-111",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "Under the 2005 Microfinance Policy, existing community banks were required to:",
+  "options": {
+   "A": "Close and refund all deposits",
+   "B": "Convert into microfinance banks",
+   "C": "Become merchant banks",
+   "D": "Join the clearing house as commercial banks"
+  },
+  "answer": "B",
+  "explanation": "The Microfinance Policy required licensed community banks to convert into microfinance banks by meeting new capital and other requirements, or lose their licences."
+ },
+ {
+  "id": "FIN305-112",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "The CBN launched the Microfinance Policy, Regulatory and Supervisory Framework on:",
+  "options": {
+   "A": "1 January 1977",
+   "B": "28 March 2024",
+   "C": "1 July 1959",
+   "D": "15 December 2005"
+  },
+  "answer": "D",
+  "explanation": "The Microfinance Policy, Regulatory and Supervisory Framework was launched on 15 December 2005."
+ },
+ {
+  "id": "FIN305-113",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "Which of these is an objective of the Microfinance Policy?",
+  "options": {
+   "A": "Bringing informal microfinance into the formal system",
+   "B": "Ending all lending to small and micro enterprises",
+   "C": "Raising the interest rates charged to poor borrowers",
+   "D": "Making all microfinance banks members of the clearing house"
+  },
+  "answer": "A",
+  "explanation": "The policy aims to widen access to financial services, bring informal providers into the formal system, promote linkages with other banks and support MSMEs and poverty reduction."
+ },
+ {
+  "id": "FIN305-114",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "The three categories of microfinance banks in Nigeria are:",
+  "options": {
+   "A": "Commercial, merchant and specialised",
+   "B": "Unit, state and national",
+   "C": "Primary, secondary and tertiary",
+   "D": "Retail, wholesale and merchant"
+  },
+  "answer": "B",
+  "explanation": "MFBs are licensed as unit (limited area), state (one state or the FCT) or national (nationwide) banks, each with its own minimum capital."
+ },
+ {
+  "id": "FIN305-115",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "Which of the following is a problem of microfinance banks in Nigeria?",
+  "options": {
+   "A": "Too little demand for small loans from poor households",
+   "B": "Excessively high deposit insurance cover for MFB savers",
+   "C": "Being forced by law to lend only to large corporate firms",
+   "D": "High operating costs of serving small, scattered customers"
+  },
+  "answer": "D",
+  "explanation": "MFBs face high costs, loan default, inadequate capital, weak governance, low public confidence and competition from banks and fintechs."
+ },
+ {
+  "id": "FIN305-116",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "A major problem of mortgage financing in Nigeria is:",
+  "options": {
+   "A": "Difficulty and cost of obtaining land titles",
+   "B": "Very low building costs",
+   "C": "Quick and easy foreclosure processes",
+   "D": "Too many long-term funds chasing borrowers"
+  },
+  "answer": "A",
+  "explanation": "Mortgage finance is held back by land titling problems under the Land Use Act, short-term funds, high interest rates, weak foreclosure, low incomes and high building costs."
+ },
+ {
+  "id": "FIN305-117",
+  "topic": "10. Specialised Banks, Microfinance and Rural Banking",
+  "question": "Primary mortgage banks in Nigeria are regulated by the:",
+  "options": {
+   "A": "National Pension Commission",
+   "B": "Central Bank of Nigeria",
+   "C": "National Insurance Commission",
+   "D": "Securities and Exchange Commission"
+  },
+  "answer": "B",
+  "explanation": "Primary mortgage banks (formerly PMIs) are deposit-taking mortgage lenders regulated by the CBN; earlier they were regulated by the FMBN."
+ },
+ {
+  "id": "FIN305-118",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "Non-bank financial institutions differ from banks mainly because they:",
+  "options": {
+   "A": "Are never regulated by any authority",
+   "B": "Deal only in very short-term funds of a few days",
+   "C": "Do not accept demand deposits or create money",
+   "D": "Issue the national currency"
+  },
+  "answer": "C",
+  "explanation": "NBFIs raise funds through premiums, contributions, units or borrowings, not demand deposits, so they do not create money. They invest mostly in medium- and long-term assets and are regulated by NAICOM, PenCom, SEC or the CBN."
+ },
+ {
+  "id": "FIN305-119",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "The payment an insured person makes to an insurer for cover is called a:",
+  "options": {
+   "A": "Coupon",
+   "B": "Dividend",
+   "C": "Premium",
+   "D": "Discount"
+  },
+  "answer": "C",
+  "explanation": "The premium is the price of insurance cover. A coupon is bond interest, a dividend is a share of company profit and a discount is the difference between face value and price of a bill."
+ },
+ {
+  "id": "FIN305-120",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "Which principle does NOT apply to life assurance in the same way as to non-life insurance?",
+  "options": {
+   "A": "Insurable interest",
+   "B": "Indemnity",
+   "C": "Utmost good faith",
+   "D": "Proximate cause"
+  },
+  "answer": "B",
+  "explanation": "Life assurance pays the agreed sum, so it is not a contract of indemnity. Utmost good faith and insurable interest apply to both life and non-life insurance."
+ },
+ {
+  "id": "FIN305-121",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "Under NIIRA 2025, the minimum capital of a non-life insurer is:",
+  "options": {
+   "A": "₦10 billion",
+   "B": "₦500 billion",
+   "C": "₦35 billion",
+   "D": "₦15 billion"
+  },
+  "answer": "D",
+  "explanation": "NIIRA 2025 set ₦10 billion for life, ₦15 billion for non-life and ₦35 billion for reinsurance companies, or higher risk-based capital set by NAICOM."
+ },
+ {
+  "id": "FIN305-122",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "Under the Contributory Pension Scheme, pension assets are held (kept in custody) by:",
+  "options": {
+   "A": "The employees themselves",
+   "B": "The CBN",
+   "C": "Pension fund custodians",
+   "D": "Pension fund administrators"
+  },
+  "answer": "C",
+  "explanation": "PFAs manage and invest the funds while pension fund custodians hold the assets. This separation protects contributors."
+ },
+ {
+  "id": "FIN305-123",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "An employee earns monthly emoluments of ₦250,000. The total minimum yearly pension contribution (employer plus employee) is:",
+  "options": {
+   "A": "₦240,000",
+   "B": "₦300,000",
+   "C": "₦45,000",
+   "D": "₦540,000"
+  },
+  "answer": "D",
+  "explanation": "Employer 10% + employee 8% = 18% × 250,000 = ₦45,000 a month; × 12 = ₦540,000 a year."
+ },
+ {
+  "id": "FIN305-124",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "A unit trust has assets of ₦5.2 billion, liabilities of ₦0.2 billion and 500 million units. Its net asset value per unit is:",
+  "options": {
+   "A": "₦10.40",
+   "B": "₦25",
+   "C": "₦10",
+   "D": "₦9.60"
+  },
+  "answer": "C",
+  "explanation": "NAV per unit = (5.2 − 0.2) ÷ 0.5 = ₦10. Using total assets without deducting liabilities would give the wrong figure of ₦10.40."
+ },
+ {
+  "id": "FIN305-125",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "An open-ended unit trust differs from a closed-ended investment trust because it:",
+  "options": {
+   "A": "Issues and redeems units on demand at NAV",
+   "B": "Cannot invest in shares or bonds",
+   "C": "Is regulated by NAICOM",
+   "D": "Has a fixed number of shares traded on the exchange"
+  },
+  "answer": "A",
+  "explanation": "A unit trust creates new units and redeems units on demand at net asset value. A closed-ended investment trust has a fixed number of shares traded in the market, sometimes at a premium or discount."
+ },
+ {
+  "id": "FIN305-126",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "Finance companies in Nigeria are not allowed to:",
+  "options": {
+   "A": "Engage in equipment leasing",
+   "B": "Accept deposits from the public",
+   "C": "Borrow from other institutions",
+   "D": "Provide hire purchase finance"
+  },
+  "answer": "B",
+  "explanation": "Finance companies raise funds by borrowing and lend for consumer credit, hire purchase and leasing, but they are prohibited from accepting public deposits. They are supervised by the CBN."
+ },
+ {
+  "id": "FIN305-127",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "Bureaux de change were introduced in Nigeria in 1989 mainly to:",
+  "options": {
+   "A": "Issue treasury bills to the public",
+   "B": "Lend long-term to large manufacturing firms",
+   "C": "Serve small users of foreign exchange",
+   "D": "Insure bank deposits"
+  },
+  "answer": "C",
+  "explanation": "BDCs were set up to cater for small users of foreign exchange, absorb the parallel market and improve statistics on FX flows. They are regulated by the CBN."
+ },
+ {
+  "id": "FIN305-128",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "What happened to most Nigerian discount houses?",
+  "options": {
+   "A": "Some converted to merchant banks and others failed",
+   "B": "They became pension fund administrators",
+   "C": "They merged to form the CBN",
+   "D": "They became the official regulators of the money market"
+  },
+  "answer": "A",
+  "explanation": "Discount houses disappeared: some converted to merchant banks (e.g. First Securities Discount House became FSDH Merchant Bank) while others failed."
+ },
+ {
+  "id": "FIN305-129",
+  "topic": "11. Insurance Companies, Investment Companies and Other Non-Bank Financial Institutions",
+  "question": "Venture capital firms mainly provide:",
+  "options": {
+   "A": "Savings and deposit accounts to small rural savers",
+   "B": "Short-term loans to the Federal Government through treasury bills",
+   "C": "Insurance cover for exporters against non-payment by buyers",
+   "D": "Equity and management support to new or growing unlisted firms"
+  },
+  "answer": "D",
+  "explanation": "Venture capital and private equity firms invest equity in young or growing unlisted firms and add management support, expecting high returns when they exit."
+ },
+ {
+  "id": "FIN305-130",
+  "topic": "12. The Nigerian Money Market",
+  "question": "The money market is the market for financial instruments with maturities of:",
+  "options": {
+   "A": "Exactly ten years",
+   "B": "Above five years",
+   "C": "No fixed maturity",
+   "D": "Up to one year"
+  },
+  "answer": "D",
+  "explanation": "The money market deals in short-term instruments and funds of up to one year. Longer-term securities belong to the capital market."
+ },
+ {
+  "id": "FIN305-131",
+  "topic": "12. The Nigerian Money Market",
+  "question": "Before the CBN was established, Nigerian surplus funds were mainly invested in:",
+  "options": {
+   "A": "Nigerian treasury bills",
+   "B": "Local discount houses",
+   "C": "The London money market",
+   "D": "The Nigerian Stock Exchange"
+  },
+  "answer": "C",
+  "explanation": "Nigeria had no money market before the CBN, so surplus funds were repatriated abroad for investment, mainly in the London money market."
+ },
+ {
+  "id": "FIN305-132",
+  "topic": "12. The Nigerian Money Market",
+  "question": "Which of these was a rationale for establishing the Nigerian money market?",
+  "options": {
+   "A": "To fix the exchange rate of the naira against the pound",
+   "B": "To replace the Nigerian capital market completely",
+   "C": "To abolish the issue of treasury bills by government",
+   "D": "To help government bridge gaps between spending and revenue"
+  },
+  "answer": "D",
+  "explanation": "Treasury bills traded in the money market let government even out the gap between its spending needs and revenue that arrives at intervals. Other reasons include Nigerianisation of credit and working capital finance."
+ },
+ {
+  "id": "FIN305-133",
+  "topic": "12. The Nigerian Money Market",
+  "question": "Nigeria's first treasury bills were issued in:",
+  "options": {
+   "A": "1960",
+   "B": "1968",
+   "C": "2001",
+   "D": "1975"
+  },
+  "answer": "A",
+  "explanation": "Treasury bills were first issued in 1960. Treasury certificates followed in 1968, certificates of deposit in 1975 and CBN certificates in 2001."
+ },
+ {
+  "id": "FIN305-134",
+  "topic": "12. The Nigerian Money Market",
+  "question": "Treasury certificates differ from treasury bills mainly because they:",
+  "options": {
+   "A": "Are issued by commercial banks",
+   "B": "Have no fixed maturity date",
+   "C": "Are unsecured company promissory notes",
+   "D": "Have longer maturities of one to two years"
+  },
+  "answer": "D",
+  "explanation": "Treasury certificates are like treasury bills in all respects except that they have longer maturities (one to two years) and therefore higher returns."
+ },
+ {
+  "id": "FIN305-135",
+  "topic": "12. The Nigerian Money Market",
+  "question": "A short-term unsecured promissory note issued at a discount by a creditworthy company is a:",
+  "options": {
+   "A": "Bankers' acceptance",
+   "B": "Certificate of deposit",
+   "C": "Treasury bill",
+   "D": "Commercial paper"
+  },
+  "answer": "D",
+  "explanation": "Commercial paper is an unsecured company note backed only by the issuer's reputation, with maturities up to 270 days. A bankers' acceptance is a bill accepted by a bank."
+ },
+ {
+  "id": "FIN305-136",
+  "topic": "12. The Nigerian Money Market",
+  "question": "A negotiable certificate of deposit differs from a non-negotiable one because it:",
+  "options": {
+   "A": "Can be sold to another investor before maturity",
+   "B": "Has a maturity of more than ten years",
+   "C": "Must be issued only by the CBN to banks",
+   "D": "Pays no interest at all to the holder"
+  },
+  "answer": "A",
+  "explanation": "A negotiable CD can be disposed of before maturity, while a non-negotiable CD must be held to maturity."
+ },
+ {
+  "id": "FIN305-137",
+  "topic": "12. The Nigerian Money Market",
+  "question": "The CBN-run call money scheme was introduced into the Nigerian money market in:",
+  "options": {
+   "A": "1968",
+   "B": "1962",
+   "C": "1975",
+   "D": "1986"
+  },
+  "answer": "B",
+  "explanation": "The call money scheme began in 1962 to help banks meet unforeseen cash needs; the inter-bank market later replaced it as banks' first line of defence. Treasury certificates came in 1968 and certificates of deposit in 1975."
+ },
+ {
+  "id": "FIN305-138",
+  "topic": "12. The Nigerian Money Market",
+  "question": "A 91-day treasury bill of face value ₦1,000,000 is bought for ₦950,000. Its annual discount rate (on face value) is about:",
+  "options": {
+   "A": "5.00%",
+   "B": "5.26%",
+   "C": "21.11%",
+   "D": "20.05%"
+  },
+  "answer": "D",
+  "explanation": "Discount = ₦50,000. Discount rate = 50,000 ÷ 1,000,000 × 365 ÷ 91 = 20.05%. The true yield on the amount invested is higher, 21.11%."
+ },
+ {
+  "id": "FIN305-139",
+  "topic": "12. The Nigerian Money Market",
+  "question": "For the same 91-day treasury bill (face value ₦1,000,000, price ₦950,000), the true annual yield on the amount invested is about:",
+  "options": {
+   "A": "20.05%",
+   "B": "19.00%",
+   "C": "21.11%",
+   "D": "5.26%"
+  },
+  "answer": "C",
+  "explanation": "True yield = 50,000 ÷ 950,000 × 365 ÷ 91 = 21.11%. It exceeds the discount rate (20.05%) because the investor pays less than face value."
+ },
+ {
+  "id": "FIN305-140",
+  "topic": "12. The Nigerian Money Market",
+  "question": "Which of these is a factor that enhanced the growth of the Nigerian money market?",
+  "options": {
+   "A": "Government policy of Nigerianisation of the credit base",
+   "B": "The absence of a central bank in the country",
+   "C": "A legal ban on new money market instruments",
+   "D": "Very low government financing needs at the time"
+  },
+  "answer": "A",
+  "explanation": "Growth was helped by the CBN's establishment, the Nigerianisation policy, faster communication for transfers, permissive legislation and government's financing needs."
+ },
+ {
+  "id": "FIN305-141",
+  "topic": "12. The Nigerian Money Market",
+  "question": "In appraising the Nigerian money market, the function it has performed most effectively is:",
+  "options": {
+   "A": "Stopping all capital flight",
+   "B": "Providing short-term funds for government",
+   "C": "Serving as banks' perfect first line of defence",
+   "D": "Eliminating all idle funds in the economy"
+  },
+  "answer": "B",
+  "explanation": "The market has been most effective as a source of short-term funds for government; government needs have dominated issues. It has been weaker at removing idle funds and as a first line of defence."
+ },
+ {
+  "id": "FIN305-142",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "The market for new issues of securities, where funds go to the issuer, is the:",
+  "options": {
+   "A": "Secondary market",
+   "B": "Primary market",
+   "C": "Inter-bank market",
+   "D": "Money market"
+  },
+  "answer": "B",
+  "explanation": "The primary market deals in new issues and funds go to the issuing company or government. The secondary market is for trading existing securities among investors."
+ },
+ {
+  "id": "FIN305-143",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "The main benefit of the secondary market is that it:",
+  "options": {
+   "A": "Provides new capital directly to companies",
+   "B": "Replaces the need for banks",
+   "C": "Fixes the dividend of every company",
+   "D": "Gives long-term securities liquidity"
+  },
+  "answer": "D",
+  "explanation": "By letting investors sell existing securities, the secondary market makes long-term securities liquid, which encourages people to buy them in the primary market."
+ },
+ {
+  "id": "FIN305-144",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "Which holders are the real owners of a company and normally carry voting rights?",
+  "options": {
+   "A": "Preference shareholders",
+   "B": "Bondholders",
+   "C": "Debenture holders",
+   "D": "Ordinary shareholders"
+  },
+  "answer": "D",
+  "explanation": "Ordinary shares represent ownership with voting rights and dividends from profits. Preference shareholders usually have no vote, and debenture and bond holders are creditors."
+ },
+ {
+  "id": "FIN305-145",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "A ₦1,000 nominal 12% loan stock is trading at ₦960. Its current yield is:",
+  "options": {
+   "A": "12%",
+   "B": "12.5%",
+   "C": "11.5%",
+   "D": "9.6%"
+  },
+  "answer": "B",
+  "explanation": "Annual coupon = 12% × 1,000 = ₦120. Current yield = 120 ÷ 960 × 100 = 12.5%. The price fell, so the yield rose above the coupon rate."
+ },
+ {
+  "id": "FIN305-146",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "When existing shareholders sell their shares to the public through a prospectus and no new shares are created, the method is:",
+  "options": {
+   "A": "Rights issue",
+   "B": "Offer for subscription",
+   "C": "Offer for sale",
+   "D": "Bonus issue"
+  },
+  "answer": "C",
+  "explanation": "In an offer for sale, existing shareholders sell to the public and receive the proceeds; no new shares are issued. An offer for subscription issues new shares and the company gets the money."
+ },
+ {
+  "id": "FIN305-147",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "A company with 400 million shares makes a 1-for-4 rights issue at ₦8 per share. The amount raised is:",
+  "options": {
+   "A": "₦400 million",
+   "B": "₦100 million",
+   "C": "₦800 million",
+   "D": "₦3,200 million"
+  },
+  "answer": "C",
+  "explanation": "New shares = 400 ÷ 4 = 100 million. Amount raised = 100 million × ₦8 = ₦800 million."
+ },
+ {
+  "id": "FIN305-148",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "Which of these is an advantage of private placement?",
+  "options": {
+   "A": "The company can choose its new shareholders",
+   "B": "It gives existing shareholders a legal right to buy",
+   "C": "It always raises more money than a public offer",
+   "D": "It needs no regulatory approval"
+  },
+  "answer": "A",
+  "explanation": "Private placement saves the cost of a public issue and lets the company choose who its new shareholders will be. It still needs regulatory approval."
+ },
+ {
+  "id": "FIN305-149",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "The body that settles disputes in the Nigerian capital market is the:",
+  "options": {
+   "A": "Nigerian Exchange Limited",
+   "B": "National Insurance Commission",
+   "C": "Investments and Securities Tribunal",
+   "D": "Central Securities Clearing System"
+  },
+  "answer": "C",
+  "explanation": "The Investments and Securities Tribunal resolves capital market disputes. CSCS is the depository and clearing house, and NGX runs the exchange."
+ },
+ {
+  "id": "FIN305-150",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "The Central Securities Clearing System (CSCS) mainly helps the market by:",
+  "options": {
+   "A": "Speeding up settlement and reducing share certificate fraud",
+   "B": "Underwriting all new share issues on the exchange",
+   "C": "Setting the monetary policy rate for the banking system",
+   "D": "Insuring investors' bank deposits against bank failure"
+  },
+  "answer": "A",
+  "explanation": "CSCS holds shares electronically and clears and settles trades, which speeds up transactions and reduces malpractices such as theft of share certificates."
+ },
+ {
+  "id": "FIN305-151",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "Demutualisation of a stock exchange means converting it from:",
+  "options": {
+   "A": "A member-owned mutual into a shareholder-owned company",
+   "B": "A for-profit firm into a charity",
+   "C": "A private company into a government agency run by the SEC",
+   "D": "A stock exchange into a commercial bank"
+  },
+  "answer": "A",
+  "explanation": "Demutualisation turns a mutual, member-owned, not-for-profit exchange into a for-profit company owned by shareholders, separating ownership from trading rights."
+ },
+ {
+  "id": "FIN305-152",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "After demutualisation in 2021, the Nigerian Stock Exchange became:",
+  "options": {
+   "A": "FMDQ Securities Exchange",
+   "B": "Lagos Stock Exchange Limited",
+   "C": "Nigerian Exchange Group Plc",
+   "D": "Securities and Exchange Commission"
+  },
+  "answer": "C",
+  "explanation": "The NSE demutualised into Nigerian Exchange Group Plc, with Nigerian Exchange Limited running the exchange, NGX Regulation Limited handling regulation and NGX Real Estate Limited."
+ },
+ {
+  "id": "FIN305-153",
+  "topic": "13. The Nigerian Capital Market",
+  "question": "Which is a benefit of demutualisation?",
+  "options": {
+   "A": "Easier capital raising and better governance",
+   "B": "The exchange can no longer list its shares",
+   "C": "Regulation and commercial roles are merged",
+   "D": "Members keep exclusive control of ownership"
+  },
+  "answer": "A",
+  "explanation": "Demutualisation makes it easier to raise capital, improves governance, separates regulatory from commercial roles, speeds up decisions and technology investment, and allows the exchange to list its own shares."
+ },
+ {
+  "id": "FIN305-154",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "The fact that a bank service cannot be seen or touched before it is bought describes:",
+  "options": {
+   "A": "Intangibility",
+   "B": "Inseparability",
+   "C": "Perishability",
+   "D": "Heterogeneity"
+  },
+  "answer": "A",
+  "explanation": "Intangibility means a service has no physical form, so banks use tangible cues such as branding, branches and cards. Perishability means unused capacity cannot be stored."
+ },
+ {
+  "id": "FIN305-155",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "Idle teller time that cannot be stored for later use illustrates which feature of bank services?",
+  "options": {
+   "A": "Divisibility",
+   "B": "Perishability",
+   "C": "Fiduciary responsibility",
+   "D": "Intangibility"
+  },
+  "answer": "B",
+  "explanation": "Perishability means service capacity that is not used at a given time is lost; banks respond by managing queues and peak periods and using digital channels."
+ },
+ {
+  "id": "FIN305-156",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "In the 7Ps of bank marketing, ATMs, POS terminals, mobile banking and agent banking belong to:",
+  "options": {
+   "A": "Physical evidence",
+   "B": "Price",
+   "C": "Place (distribution)",
+   "D": "Promotion"
+  },
+  "answer": "C",
+  "explanation": "Place covers the channels through which services reach customers: branches, ATMs, POS, internet and mobile banking, USSD and agents."
+ },
+ {
+  "id": "FIN305-157",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "Relationship marketing in banking focuses on:",
+  "options": {
+   "A": "Cutting all deposit interest rates",
+   "B": "Avoiding regular contact with existing customers",
+   "C": "Building long-term relationships with customers",
+   "D": "Making only one-off transactions"
+  },
+  "answer": "C",
+  "explanation": "Relationship marketing builds long-term ties through relationship managers, loyalty and cross-selling, because keeping a customer costs less than winning a new one."
+ },
+ {
+  "id": "FIN305-158",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "A bank selling insurance products to its own customers through a partner insurer is called:",
+  "options": {
+   "A": "Bancassurance",
+   "B": "Securitisation",
+   "C": "Disintermediation",
+   "D": "Reinsurance"
+  },
+  "answer": "A",
+  "explanation": "Bancassurance is the sale of insurance through a bank's customer base, an example of cross-selling."
+ },
+ {
+  "id": "FIN305-159",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "The eNaira, Nigeria's central bank digital currency, was launched in:",
+  "options": {
+   "A": "June 2026",
+   "B": "January 2012",
+   "C": "October 2021",
+   "D": "March 2024"
+  },
+  "answer": "C",
+  "explanation": "The eNaira was launched in October 2021. In June 2026 the CBN's Payments System Vision 2028 repositioned it within the payment infrastructure."
+ },
+ {
+  "id": "FIN305-160",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "A key difference between a CBDC such as the eNaira and a cryptocurrency such as Bitcoin is that the CBDC:",
+  "options": {
+   "A": "Has a highly volatile market price",
+   "B": "Is issued by the central bank and is legal tender",
+   "C": "Cannot be used for payments",
+   "D": "Is created by a decentralised network of computers"
+  },
+  "answer": "B",
+  "explanation": "A CBDC is issued and backed by the central bank, is legal tender and holds a stable value equal to cash. A cryptocurrency is issued by a decentralised network, is not legal tender and is highly volatile."
+ },
+ {
+  "id": "FIN305-161",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "Under the CBN cash policy effective 1 January 2026, the weekly cash withdrawal limit for an individual is:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦1,000,000",
+   "C": "₦5,000,000",
+   "D": "₦500,000"
+  },
+  "answer": "D",
+  "explanation": "From 1 January 2026 the weekly withdrawal limits are ₦500,000 for individuals and ₦5 million for corporates."
+ },
+ {
+  "id": "FIN305-162",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "Open banking, for which the CBN issued operational guidelines in 2023, allows:",
+  "options": {
+   "A": "Customers to withdraw any amount of cash without weekly limits",
+   "B": "Banks to stop paying deposit insurance premiums",
+   "C": "Secure, consent-based sharing of customer data through APIs",
+   "D": "Banks to open branches without CBN approval"
+  },
+  "answer": "C",
+  "explanation": "Open banking lets customers' data be shared securely, with their consent, through application programming interfaces so third parties can offer new services."
+ },
+ {
+  "id": "FIN305-163",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "In July 2026 the CBN revoked the licences of 46:",
+  "options": {
+   "A": "Insurance companies",
+   "B": "Pension fund administrators",
+   "C": "Microfinance banks",
+   "D": "Commercial banks"
+  },
+  "answer": "C",
+  "explanation": "The CBN revoked the licences of 46 microfinance banks in July 2026 for persistent regulatory breaches, a sign that weak MFBs remain a supervisory concern."
+ },
+ {
+  "id": "FIN305-164",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "Since the end of universal banking in 2010, many Nigerian banks operate under a:",
+  "options": {
+   "A": "Government ownership model",
+   "B": "Currency board arrangement",
+   "C": "Holding company structure",
+   "D": "Single unit-bank office"
+  },
+  "answer": "C",
+  "explanation": "Banks that wanted to keep non-bank businesses had to divest them or adopt a holding company (HoldCo) that owns the bank and separate non-bank subsidiaries."
+ },
+ {
+  "id": "FIN305-165",
+  "topic": "14. Marketing of Bank Services and Current Trends in Banking",
+  "question": "Which of these is a problem of bank marketing in Nigeria?",
+  "options": {
+   "A": "Low public trust after past bank failures",
+   "B": "Excessive financial literacy among customers",
+   "C": "Too few banks competing for customers",
+   "D": "Very low cost of doing business"
+  },
+  "answer": "A",
+  "explanation": "Bank marketing faces low trust after failures and fraud, high charges, poor service quality, low literacy, poor rural infrastructure and cybercrime."
+ },
+ {
+  "id": "FIN305-166",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "A banking system in which each bank is a single office with no branches is called:",
+  "options": {
+   "A": "Unit banking",
+   "B": "Universal banking",
+   "C": "Correspondent banking",
+   "D": "Branch banking"
+  },
+  "answer": "A",
+  "explanation": "Unit banking means each bank operates from a single office, as was common historically in the United States. Branch banking uses many branches, as in the UK and Nigeria."
+ },
+ {
+  "id": "FIN305-167",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "A merit of branch banking over unit banking is:",
+  "options": {
+   "A": "It prevents any concentration of banking power",
+   "B": "Banks remain small and specialised",
+   "C": "Decisions are always made locally",
+   "D": "Better diversification of risk across areas"
+  },
+  "answer": "D",
+  "explanation": "Branch banking spreads risk across many areas, gives economies of scale and eases transfer of funds. Local decision-making and less concentration are merits of unit banking."
+ },
+ {
+  "id": "FIN305-168",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "In the United States, the Glass–Steagall Act separated commercial and investment banking from 1933 until it was repealed by the:",
+  "options": {
+   "A": "Federal Reserve Act of 1913",
+   "B": "Banking Ordinance of 1952",
+   "C": "Bretton Woods Agreement of 1944",
+   "D": "Gramm–Leach–Bliley Act of 1999"
+  },
+  "answer": "D",
+  "explanation": "Glass–Steagall (1933) separated commercial and investment banking until the Gramm–Leach–Bliley Act of 1999. The Federal Reserve was created in 1913."
+ },
+ {
+  "id": "FIN305-169",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "Germany's banking system is a classic example of:",
+  "options": {
+   "A": "Universal banking",
+   "B": "Narrow banking",
+   "C": "Free banking",
+   "D": "Unit banking"
+  },
+  "answer": "A",
+  "explanation": "German banks combine commercial and investment banking (universal banking), with three pillars: private banks, public savings banks and co-operative banks."
+ },
+ {
+  "id": "FIN305-170",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "In Islamic banking, a partnership in which one party provides capital and the other manages the business is:",
+  "options": {
+   "A": "Mudaraba",
+   "B": "Ijara",
+   "C": "Sukuk",
+   "D": "Murabaha"
+  },
+  "answer": "A",
+  "explanation": "In mudaraba one party provides capital and the other manages; profits are shared and capital loss falls on the provider. Murabaha is cost-plus sale, ijara is leasing and sukuk are Islamic bonds."
+ },
+ {
+  "id": "FIN305-171",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "A non-interest bank buys a machine for ₦4,000,000 and sells it to a customer under murabaha for ₦4,600,000. The mark-up as a percentage of cost is:",
+  "options": {
+   "A": "6%",
+   "B": "60%",
+   "C": "13%",
+   "D": "15%"
+  },
+  "answer": "D",
+  "explanation": "Mark-up = 4,600,000 − 4,000,000 = ₦600,000; as a percentage of cost = 600,000 ÷ 4,000,000 × 100 = 15%. It is profit on a sale, fixed at the start, not interest."
+ },
+ {
+  "id": "FIN305-172",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "The IMF and the World Bank were created at the:",
+  "options": {
+   "A": "Khartoum meeting of 1963",
+   "B": "A Lagos conference held in March 1961",
+   "C": "Abuja meeting of 1993",
+   "D": "Bretton Woods conference of 1944"
+  },
+  "answer": "D",
+  "explanation": "The Bretton Woods conference (1944) set up the IMF and the IBRD (World Bank). The AfDB was established at Khartoum in 1963 and Afreximbank at Abuja in 1993."
+ },
+ {
+  "id": "FIN305-173",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "Which institution mainly provides temporary balance of payments support to member countries?",
+  "options": {
+   "A": "International Finance Corporation",
+   "B": "International Development Association",
+   "C": "International Monetary Fund",
+   "D": "African Export-Import Bank"
+  },
+  "answer": "C",
+  "explanation": "The IMF gives temporary balance of payments support, carries out surveillance and allocates SDRs. The IFC invests in private firms, IDA lends concessionally to the poorest countries and Afreximbank finances trade."
+ },
+ {
+  "id": "FIN305-174",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "The member of the World Bank Group that invests in the private sector is the:",
+  "options": {
+   "A": "International Monetary Fund (IMF)",
+   "B": "International Finance Corporation (IFC)",
+   "C": "Multilateral Investment Guarantee Agency (MIGA)",
+   "D": "International Development Association (IDA)"
+  },
+  "answer": "B",
+  "explanation": "The IFC invests in private sector firms. IDA gives concessional loans and grants to the poorest countries, MIGA provides political risk insurance, and the IMF is not part of the World Bank Group."
+ },
+ {
+  "id": "FIN305-175",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "The Nigeria Trust Fund, part of the African Development Bank Group, was established in:",
+  "options": {
+   "A": "1976",
+   "B": "1993",
+   "C": "1972",
+   "D": "1963"
+  },
+  "answer": "A",
+  "explanation": "The Nigeria Trust Fund was set up in 1976 by the Federal Government of Nigeria to give concessional finance to low-income African countries. The AfDB dates from 1963 and the African Development Fund from 1972."
+ },
+ {
+  "id": "FIN305-176",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "In May 2025, Nigeria and the AfDB signed a replenishment of the Nigeria Trust Fund of:",
+  "options": {
+   "A": "$50 million for 5 years",
+   "B": "$500 million for 15 years",
+   "C": "$5 billion for 50 years",
+   "D": "$100 million for 10 years"
+  },
+  "answer": "B",
+  "explanation": "The May 2025 protocol committed $500 million and extended the Nigeria Trust Fund for 15 years, to 2040."
+ },
+ {
+  "id": "FIN305-177",
+  "topic": "15. Comparative Banking and the International Financial System",
+  "question": "The African Export-Import Bank (Afreximbank) has its headquarters in:",
+  "options": {
+   "A": "Washington",
+   "B": "Abuja",
+   "C": "Cairo",
+   "D": "Abidjan"
+  },
+  "answer": "C",
+  "explanation": "Afreximbank was formally established in October 1993 at a shareholders' meeting in Abuja, but its headquarters is in Cairo. The AfDB is headquartered in Abidjan."
+ }
+]

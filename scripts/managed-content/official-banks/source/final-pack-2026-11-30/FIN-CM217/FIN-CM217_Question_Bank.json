@@ -1,0 +1,1666 @@
+[
+ {
+  "id": "FIN-CM217-001",
+  "topic": "1. Negotiable Instruments",
+  "question": "The statute that governs bills of exchange, cheques and promissory notes in Nigeria is the:",
+  "options": {
+   "A": "Negotiable Instruments Act 1881",
+   "B": "Companies and Allied Matters Act 2020",
+   "C": "Bills of Exchange Act, Cap B8 LFN 2004",
+   "D": "Banks and Other Financial Institutions Act 2020"
+  },
+  "answer": "C",
+  "explanation": "Nigeria's law is the Bills of Exchange Act, Cap B8 LFN 2004, modelled on the English Act of 1882. The Negotiable Instruments Act 1881 is an Indian statute."
+ },
+ {
+  "id": "FIN-CM217-002",
+  "topic": "1. Negotiable Instruments",
+  "question": "Which document is NOT a negotiable instrument?",
+  "options": {
+   "A": "A dividend warrant",
+   "B": "A cheque",
+   "C": "A promissory note",
+   "D": "A postal order"
+  },
+  "answer": "D",
+  "explanation": "Money orders and postal orders can be transferred, but the transferee gets no better title than the transferor, so they are not negotiable. Cheques, promissory notes and dividend warrants are negotiable."
+ },
+ {
+  "id": "FIN-CM217-003",
+  "topic": "1. Negotiable Instruments",
+  "question": "A thief steals a bearer cheque and gives it to Ada, who pays full value in good faith without knowing of the theft. Ada:",
+  "options": {
+   "A": "Can only claim the value she paid back from the thief",
+   "B": "Must return the cheque to the drawer at once, unpaid",
+   "C": "Gets a good title, as she took it in good faith and for value",
+   "D": "Gets no title, because the thief had no title of his own to pass on"
+  },
+  "answer": "C",
+  "explanation": "This is the second test of negotiability: a person who takes in good faith and for value gets title free from defects in earlier holders' titles. With a share certificate, she would get no better title than the thief."
+ },
+ {
+  "id": "FIN-CM217-004",
+  "topic": "1. Negotiable Instruments",
+  "question": "Which of these makes an instrument conditional and therefore NOT a valid negotiable instrument?",
+  "options": {
+   "A": "Payable 60 days after date",
+   "B": "Payable 30 days after the death of Mr Okafor",
+   "C": "Payable on Mr Okafor's marriage",
+   "D": "Payable on demand"
+  },
+  "answer": "C",
+  "explanation": "Marriage may never happen, so payment is conditional. Death is certain to happen (only its date is unknown), so '30 days after death' is a determinable future time."
+ },
+ {
+  "id": "FIN-CM217-005",
+  "topic": "1. Negotiable Instruments",
+  "question": "Under the Bills of Exchange Act, a cheque is:",
+  "options": {
+   "A": "A deposit receipt issued by a bank",
+   "B": "An unconditional promise in writing by a banker",
+   "C": "A bill of exchange drawn on a banker payable on demand",
+   "D": "A bill of exchange drawn on anyone, payable at a fixed future time"
+  },
+  "answer": "C",
+  "explanation": "A cheque is a bill of exchange drawn on a banker payable on demand. So all cheques are bills, but not all bills are cheques."
+ },
+ {
+  "id": "FIN-CM217-006",
+  "topic": "1. Negotiable Instruments",
+  "question": "A promissory note differs from a bill of exchange because a promissory note:",
+  "options": {
+   "A": "Is an unconditional order with three parties (drawer, drawee, payee)",
+   "B": "Is an unconditional promise with two parties (maker and payee)",
+   "C": "Must always be accepted by the drawee before it is valid",
+   "D": "Is always drawn on a banker and payable on demand"
+  },
+  "answer": "B",
+  "explanation": "A bill is an order with three parties (drawer, drawee, payee); a note is a promise with two parties (maker, payee) and needs no acceptance."
+ },
+ {
+  "id": "FIN-CM217-007",
+  "topic": "1. Negotiable Instruments",
+  "question": "On a bill of exchange, the drawee becomes the acceptor when he:",
+  "options": {
+   "A": "Endorses the bill over to a third party",
+   "B": "Signs his assent to the drawer's order on the bill",
+   "C": "Pays the stamp duty charged on the bill at a bank branch",
+   "D": "Receives the bill by post from the drawer"
+  },
+  "answer": "B",
+  "explanation": "Acceptance is the drawee's signed assent to the drawer's order, written on the bill; his signature alone is enough."
+ },
+ {
+  "id": "FIN-CM217-008",
+  "topic": "1. Negotiable Instruments",
+  "question": "Which of these is NOT one of the five conditions for a holder in due course?",
+  "options": {
+   "A": "He received it as a gift from the payee",
+   "B": "He took it before it was overdue",
+   "C": "He took it in good faith and for value",
+   "D": "The bill was complete and regular on its face"
+  },
+  "answer": "A",
+  "explanation": "A holder in due course must give value. The conditions are: complete and regular, not overdue, no notice of previous dishonour, good faith and value, and no notice of any defect in title."
+ },
+ {
+  "id": "FIN-CM217-009",
+  "topic": "1. Negotiable Instruments",
+  "question": "Ngozi signs only her name on the back of a cheque payable to her. This is a:",
+  "options": {
+   "A": "Blank endorsement, making the cheque payable to bearer",
+   "B": "Restrictive endorsement, stopping further negotiation",
+   "C": "Special endorsement, making it payable to a named person",
+   "D": "Qualified acceptance, limiting the drawee's liability"
+  },
+  "answer": "A",
+  "explanation": "A blank endorsement names no endorsee, so the cheque becomes payable to bearer and passes by delivery. A special endorsement names the endorsee; a restrictive one stops further negotiation."
+ },
+ {
+  "id": "FIN-CM217-010",
+  "topic": "1. Negotiable Instruments",
+  "question": "\"Pay Bank P for collection\" written on the back of a cheque is a:",
+  "options": {
+   "A": "Blank endorsement",
+   "B": "Restrictive endorsement",
+   "C": "General crossing",
+   "D": "Special crossing"
+  },
+  "answer": "B",
+  "explanation": "A restrictive endorsement prohibits further negotiation or makes the endorsee a mere agent, as here for collection."
+ },
+ {
+  "id": "FIN-CM217-011",
+  "topic": "1. Negotiable Instruments",
+  "question": "A bill dated 5 May 2027 is payable '30 days after date'. Allowing days of grace, and assuming no holiday falls on the due date, it is due on:",
+  "options": {
+   "A": "5 June 2027",
+   "B": "4 June 2027",
+   "C": "8 June 2027",
+   "D": "7 June 2027"
+  },
+  "answer": "D",
+  "explanation": "Exclude the day of the date and count 30 days: 4 June 2027. Then add the three days of grace for a bill not payable on demand: 7 June 2027 (a Monday). (4 June forgets the days of grace.)"
+ },
+ {
+  "id": "FIN-CM217-012",
+  "topic": "1. Negotiable Instruments",
+  "question": "On dishonour, who is entitled to notice of dishonour?",
+  "options": {
+   "A": "The drawer and each endorser",
+   "B": "No one, for an inland bill",
+   "C": "Only the maker of a note",
+   "D": "Only the acceptor"
+  },
+  "answer": "A",
+  "explanation": "Notice must go to the drawer and each endorser; anyone not given notice is discharged. The acceptor (and the maker of a note) is primarily liable and needs no notice."
+ },
+ {
+  "id": "FIN-CM217-013",
+  "topic": "1. Negotiable Instruments",
+  "question": "When a foreign bill is dishonoured:",
+  "options": {
+   "A": "It automatically becomes a cheque payable on demand by the holder",
+   "B": "Protest is optional, as it is for an inland bill",
+   "C": "It must be protested, or drawer and endorsers are discharged",
+   "D": "No notice of dishonour of any kind needs to be given"
+  },
+  "answer": "C",
+  "explanation": "Protest is optional for an inland bill, but a dishonoured foreign bill must be protested."
+ },
+ {
+  "id": "FIN-CM217-014",
+  "topic": "1. Negotiable Instruments",
+  "question": "A cheque crossed 'not negotiable':",
+  "options": {
+   "A": "Cannot be transferred to anyone, not even by endorsement",
+   "B": "Is transferable, but the taker gets no better title than the transferor",
+   "C": "Must be paid in cash over the counter to the named payee",
+   "D": "Is void, so the paying bank must refuse to pay it whenever it is presented"
+  },
+  "answer": "B",
+  "explanation": "'Not negotiable' does not stop transfer; it stops the transferee getting a better title than the transferor."
+ },
+ {
+  "id": "FIN-CM217-015",
+  "topic": "1. Negotiable Instruments",
+  "question": "Which statement about stamping a bill of exchange is correct?",
+  "options": {
+   "A": "Stamping replaces the need for the drawer's signature",
+   "B": "Only cheques, and not other bills, must be stamped to be legally valid",
+   "C": "An unstamped bill is always void and cannot be enforced",
+   "D": "Stamping is not one of the statutory requirements for a valid bill"
+  },
+  "answer": "D",
+  "explanation": "The statutory definition of a bill does not require a stamp. Stamp duty is a tax matter (now under the Nigeria Tax Act 2025), not part of validity."
+ },
+ {
+  "id": "FIN-CM217-016",
+  "topic": "2. Securities for Banker's Advances",
+  "question": "A bank sees security mainly as:",
+  "options": {
+   "A": "An asset the bank intends to keep permanently",
+   "B": "A replacement for checking the borrower's ability to repay the loan",
+   "C": "A second line of defence, to be sold if the borrower defaults",
+   "D": "The main reason for granting any loan"
+  },
+  "answer": "C",
+  "explanation": "The first line of defence is the borrower's ability to repay from income or cash flow. Security is taken so it can be sold if things go wrong, not to be kept."
+ },
+ {
+  "id": "FIN-CM217-017",
+  "topic": "2. Securities for Banker's Advances",
+  "question": "A property is valued at ₦50,000,000 and the bank lends ₦35,000,000 against it. The margin is:",
+  "options": {
+   "A": "₦85,000,000",
+   "B": "₦15,000,000 (42.9% of value)",
+   "C": "₦35,000,000 (70% of value)",
+   "D": "₦15,000,000 (30% of value)"
+  },
+  "answer": "D",
+  "explanation": "Margin = market value − loan = 50,000,000 − 35,000,000 = ₦15,000,000. As a share of value: 15,000,000 ÷ 50,000,000 × 100 = 30%. (42.9% wrongly divides by the loan.)"
+ },
+ {
+  "id": "FIN-CM217-018",
+  "topic": "2. Securities for Banker's Advances",
+  "question": "A bank wants a 40% margin on quoted shares worth ₦8,000,000. The most it will lend is:",
+  "options": {
+   "A": "₦5,714,286",
+   "B": "₦3,200,000",
+   "C": "₦8,000,000",
+   "D": "₦4,800,000"
+  },
+  "answer": "D",
+  "explanation": "Lendable portion = 100% − 40% = 60%. Maximum loan = 8,000,000 × 60% = ₦4,800,000. Check: margin = 3,200,000, which is 40% of 8,000,000. (₦3,200,000 is the margin itself.)"
+ },
+ {
+  "id": "FIN-CM217-019",
+  "topic": "2. Securities for Banker's Advances",
+  "question": "An asset already charged to another lender gives the bank only a second claim. Which characteristic of a good security is missing?",
+  "options": {
+   "A": "Non-encumbrance",
+   "B": "Income generation",
+   "C": "Marketability",
+   "D": "Liquidity"
+  },
+  "answer": "A",
+  "explanation": "Non-encumbrance means the asset is free of disputes and other lenders' charges."
+ },
+ {
+  "id": "FIN-CM217-020",
+  "topic": "2. Securities for Banker's Advances",
+  "question": "The characteristic of a good security that asks how quickly it can be turned into cash with little or no loss is:",
+  "options": {
+   "A": "Legal acceptability",
+   "B": "Marketability",
+   "C": "Adequacy",
+   "D": "Liquidity"
+  },
+  "answer": "D",
+  "explanation": "Liquidity is about speed and loss on conversion to cash. Marketability asks whether there is a buyer at all."
+ },
+ {
+  "id": "FIN-CM217-021",
+  "topic": "2. Securities for Banker's Advances",
+  "question": "Which of these is a personal security?",
+  "options": {
+   "A": "A mortgage of land",
+   "B": "A guarantee",
+   "C": "A pledge of goods",
+   "D": "A charge over shares"
+  },
+  "answer": "B",
+  "explanation": "A guarantee is personal security: it rests on the guarantor's promise. Land, goods, shares, debentures and life policies (taken by assignment) are non-personal securities."
+ },
+ {
+  "id": "FIN-CM217-022",
+  "topic": "2. Securities for Banker's Advances",
+  "question": "An ordinary (particular) lien gives the creditor the right to:",
+  "options": {
+   "A": "Use the goods in its own business until paid",
+   "B": "Sell the goods at once without giving the debtor any notice",
+   "C": "Take full legal ownership of the goods at once",
+   "D": "Hold the goods until the debt is paid, but not sell them"
+  },
+  "answer": "D",
+  "explanation": "An ordinary lien is a right to retain only. The banker's lien is a general lien treated as an implied pledge, so the banker may sell after reasonable notice."
+ },
+ {
+  "id": "FIN-CM217-023",
+  "topic": "2. Securities for Banker's Advances",
+  "question": "Which item is NOT covered by a banker's lien?",
+  "options": {
+   "A": "Cheques paid in for collection",
+   "B": "Bills of exchange held as banker",
+   "C": "Bonds received by the bank in the ordinary course of banking business",
+   "D": "Jewellery left in a safe deposit box for safe custody"
+  },
+  "answer": "D",
+  "explanation": "Items left for safe custody are held as bailee, not as banker, which is inconsistent with a lien."
+ },
+ {
+  "id": "FIN-CM217-024",
+  "topic": "2. Securities for Banker's Advances",
+  "question": "A bank's agent keeps the key to the warehouse holding a borrower's 4,000 bags of rice. The goods never move. This creates:",
+  "options": {
+   "A": "A legal mortgage of the goods",
+   "B": "A hypothecation of the rice by the borrower",
+   "C": "An ordinary (particular) lien",
+   "D": "A pledge by constructive delivery"
+  },
+  "answer": "D",
+  "explanation": "Delivery is essential to a pledge but may be constructive: control passes to the bank (the key) without moving the goods."
+ },
+ {
+  "id": "FIN-CM217-025",
+  "topic": "2. Securities for Banker's Advances",
+  "question": "In hypothecation:",
+  "options": {
+   "A": "Both ownership and possession pass to the lender at once",
+   "B": "Neither ownership nor possession passes to the lender",
+   "C": "Ownership passes but possession does not",
+   "D": "Possession passes but ownership does not"
+  },
+  "answer": "B",
+  "explanation": "Hypothecation creates an equitable charge while the borrower keeps and uses the goods, so it is the least safe for the bank; it may have to sue to get the goods."
+ },
+ {
+  "id": "FIN-CM217-026",
+  "topic": "2. Securities for Banker's Advances",
+  "question": "Which precaution should a bank take when lending against hypothecated stock?",
+  "options": {
+   "A": "Take the goods into its own warehouse at once",
+   "B": "Lend only on luxury goods with high resale value",
+   "C": "Register the borrower as a shareholder of the bank",
+   "D": "Inspect the goods regularly and get periodic stock statements"
+  },
+  "answer": "D",
+  "explanation": "Because the borrower keeps the goods, the bank lends only to reputable borrowers, inspects regularly and asks for stock statements."
+ },
+ {
+  "id": "FIN-CM217-027",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "Authority that a principal, by words or conduct, has led a third party to believe the agent has, even though the agent has none in fact, is:",
+  "options": {
+   "A": "Apparent (ostensible) authority",
+   "B": "Authority coupled with an interest",
+   "C": "Actual express authority",
+   "D": "Actual implied authority"
+  },
+  "answer": "A",
+  "explanation": "Apparent authority rests on the principal's representation to the third party. Express authority is given in words; implied authority is reasonably incidental or usual."
+ },
+ {
+  "id": "FIN-CM217-028",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "A transporter carrying spoiling tomatoes is stranded for a week, cannot contact the owner, and sells them at the best price available. This is agency by:",
+  "options": {
+   "A": "Express appointment",
+   "B": "Ratification",
+   "C": "Estoppel",
+   "D": "Necessity"
+  },
+  "answer": "D",
+  "explanation": "Agency of necessity needs a genuine emergency, impossibility of contacting the principal, good faith, and reasonable action."
+ },
+ {
+  "id": "FIN-CM217-029",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "Ratification of an agent's unauthorised act:",
+  "options": {
+   "A": "Takes effect only from the date of ratification",
+   "B": "Can cover only the parts of the transaction the principal likes",
+   "C": "Is possible even if the principal did not exist when the act was done",
+   "D": "Is retrospective: the act is treated as authorised from the start"
+  },
+  "answer": "D",
+  "explanation": "Ratification relates back. The principal must have existed and had capacity, must know the material facts, and must ratify the whole transaction within a reasonable time."
+ },
+ {
+  "id": "FIN-CM217-030",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "Which is NOT a condition for valid ratification?",
+  "options": {
+   "A": "The principal existed when the act was done",
+   "B": "The principal ratifies the whole transaction",
+   "C": "The agent was paid a commission",
+   "D": "The act is not void or illegal"
+  },
+  "answer": "C",
+  "explanation": "Payment of commission is irrelevant. The conditions include: acting for that principal, principal's existence and capacity, knowledge of facts, whole transaction, reasonable time, and not void or illegal."
+ },
+ {
+  "id": "FIN-CM217-031",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "The rule 'delegatus non potest delegare' means that an agent:",
+  "options": {
+   "A": "Must hand over all money received for the principal",
+   "B": "May always appoint a sub-agent without consent",
+   "C": "Must act personally and may not delegate, save in limited cases",
+   "D": "Must keep the principal's affairs confidential"
+  },
+  "answer": "C",
+  "explanation": "The duty of personal performance allows delegation only for clerical acts, by trade custom, in an emergency or with consent."
+ },
+ {
+  "id": "FIN-CM217-032",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "An agent told to sell a customer's 100,000 shares secretly buys them himself at ₦20 each and resells next day at ₦26. The secret profit he must hand to the principal is:",
+  "options": {
+   "A": "₦60,000",
+   "B": "₦2,600,000",
+   "C": "₦2,000,000",
+   "D": "₦600,000"
+  },
+  "answer": "D",
+  "explanation": "Secret profit = (26 − 20) × 100,000 = ₦600,000. Making a secret profit breaches the agent's duty of good faith, so he must account for it."
+ },
+ {
+  "id": "FIN-CM217-033",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "Which is a duty of the PRINCIPAL to the agent?",
+  "options": {
+   "A": "Keeping proper accounts of money received",
+   "B": "Personal performance of the agency work",
+   "C": "Indemnity for expenses properly incurred",
+   "D": "Avoiding conflicts of interest"
+  },
+  "answer": "C",
+  "explanation": "The principal owes remuneration and indemnity, and the agent has a lien. Avoiding conflicts of interest, keeping proper accounts and personal performance are duties of the agent."
+ },
+ {
+  "id": "FIN-CM217-034",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "Which of these ends an agency by operation of law, not by act of the parties?",
+  "options": {
+   "A": "Death of the principal",
+   "B": "Renunciation by the agent",
+   "C": "Revocation by the principal",
+   "D": "Mutual agreement"
+  },
+  "answer": "A",
+  "explanation": "By operation of law: death, insanity, bankruptcy, frustration, subsequent illegality. Revocation, renunciation, agreement, performance and expiry are acts of the parties."
+ },
+ {
+  "id": "FIN-CM217-035",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "An agent's authority given to secure a benefit to the agent himself (e.g. authority to sell goods and repay himself from the proceeds) is:",
+  "options": {
+   "A": "Irrevocable, surviving the principal's death or insanity",
+   "B": "Revocable by the principal at any time, without any notice",
+   "C": "Automatically ended by the principal's death",
+   "D": "Void, because an agent cannot benefit himself"
+  },
+  "answer": "A",
+  "explanation": "Authority coupled with an interest cannot be revoked by the principal and survives his death or insanity."
+ },
+ {
+  "id": "FIN-CM217-036",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "When does a bank act as its customer's AGENT rather than simply as debtor?",
+  "options": {
+   "A": "When the customer has only opened the account",
+   "B": "When holding a credit balance on current account",
+   "C": "When collecting cheques for the customer",
+   "D": "When the customer is overdrawn"
+  },
+  "answer": "C",
+  "explanation": "The basic relationship is debtor–creditor; the bank acts as agent when collecting and paying cheques, paying standing orders, and buying or selling securities on instructions."
+ },
+ {
+  "id": "FIN-CM217-037",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "Under the Bills of Exchange Act s.75, a bank's authority to pay a customer's cheque ends on:",
+  "options": {
+   "A": "The cheque being more than three days old",
+   "B": "The bank's annual internal audit of the customer's account",
+   "C": "The customer's change of address or phone number",
+   "D": "Countermand of payment or notice of the customer's death"
+  },
+  "answer": "D",
+  "explanation": "Countermand is revocation by the principal; notice of death is termination by operation of law."
+ },
+ {
+  "id": "FIN-CM217-038",
+  "topic": "3. Principal–Agent Relationship in Banking",
+  "question": "In agency theory applied to a company, the principals and agents are:",
+  "options": {
+   "A": "Shareholders (principals) and managers (agents)",
+   "B": "Managers (principals) and shareholders (agents)",
+   "C": "Customers (principals) and suppliers (agents)",
+   "D": "Regulators (principals) and auditors (agents)"
+  },
+  "answer": "A",
+  "explanation": "Managers may pursue their own interests rather than shareholders'. In banks depositors are also principals but cannot monitor management."
+ },
+ {
+  "id": "FIN-CM217-039",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "Partnership is defined as the relation which exists between persons:",
+  "options": {
+   "A": "Owning property jointly as co-owners of land",
+   "B": "Running a club for the benefit of its members",
+   "C": "Holding shares in the same registered company",
+   "D": "Carrying on a business in common with a view of profit"
+  },
+  "answer": "D",
+  "explanation": "The three ingredients are a business, carried on in common, with a view of profit. A club or charity with no profit motive is not a partnership."
+ },
+ {
+  "id": "FIN-CM217-040",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "Which statement about an ordinary partnership is correct?",
+  "options": {
+   "A": "It is not a separate legal person; the firm is the partners",
+   "B": "It is a body corporate with perpetual succession",
+   "C": "It must have at least seven members to be formed",
+   "D": "Its partners always have limited liability for the firm's debts"
+  },
+  "answer": "A",
+  "explanation": "Only an LLP is a separate legal person. In an ordinary partnership the firm is simply the partners, each with unlimited liability."
+ },
+ {
+  "id": "FIN-CM217-041",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "Sharing profits of a business:",
+  "options": {
+   "A": "Always makes a person a partner, whatever the facts",
+   "B": "Makes the person a limited partner in the firm",
+   "C": "Is never relevant to whether a partnership exists",
+   "D": "Is prima facie evidence of partnership but not conclusive proof"
+  },
+  "answer": "D",
+  "explanation": "A lender paid interest varying with profits, or an employee paid a share of profits, is not a partner for that reason alone."
+ },
+ {
+  "id": "FIN-CM217-042",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "Where the partnership deed is silent, partners share profits:",
+  "options": {
+   "A": "In proportion to hours worked",
+   "B": "In proportion to capital contributed",
+   "C": "As decided by the senior partner",
+   "D": "Equally"
+  },
+  "answer": "D",
+  "explanation": "Default rules: equal sharing of capital, profits and losses; no salary; 5% interest on advances beyond agreed capital; unanimous consent to admit a new partner."
+ },
+ {
+  "id": "FIN-CM217-043",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "A sleeping (dormant) partner in an ordinary partnership:",
+  "options": {
+   "A": "Is in law the same as a limited partner, with limited liability",
+   "B": "Has liability limited to the capital he contributed",
+   "C": "Takes no part in management but still has unlimited liability",
+   "D": "Is not liable for any debts because he does not manage"
+  },
+  "answer": "C",
+  "explanation": "Not taking part in management does not limit liability in an ordinary partnership. Limited liability exists only for a limited partner in a limited partnership."
+ },
+ {
+  "id": "FIN-CM217-044",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "A newly admitted (incoming) partner is liable for:",
+  "options": {
+   "A": "No debts at all until a year after he joined",
+   "B": "Debts incurred after he joined, not those incurred before",
+   "C": "Only the debts he personally signed for the firm",
+   "D": "All debts of the firm, both those before and those after he joined"
+  },
+  "answer": "B",
+  "explanation": "An incoming partner is not liable for debts incurred before he became a partner. A retiring partner stays liable for debts incurred before he retired."
+ },
+ {
+  "id": "FIN-CM217-045",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "In a limited partnership, a limited partner who takes part in management:",
+  "options": {
+   "A": "Becomes a designated partner of the firm by law",
+   "B": "Keeps full limited liability for all the firm's debts at all times",
+   "C": "Becomes liable like a general partner for debts during that time",
+   "D": "Automatically dissolves the limited partnership"
+  },
+  "answer": "C",
+  "explanation": "Taking part in management costs the limited partner his protection for debts incurred during that period. Every limited partnership must also have at least one general partner."
+ },
+ {
+  "id": "FIN-CM217-046",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "Unless the deed provides otherwise, which event dissolves a partnership automatically?",
+  "options": {
+   "A": "The admission of a new partner",
+   "B": "A partner falling ill for a week",
+   "C": "A change of bankers",
+   "D": "The death of a partner"
+  },
+  "answer": "D",
+  "explanation": "Death or bankruptcy of any partner dissolves the firm unless the deed provides otherwise. Permanent unsound mind is a ground for the court to dissolve, not automatic dissolution."
+ },
+ {
+  "id": "FIN-CM217-047",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "On dissolution, assets realise ₦12,000,000. Outside creditors ₦6,000,000; Musa's loan to the firm ₦1,000,000; capital Musa ₦2,000,000 and Ngozi ₦2,000,000; profit ratio 3:2. Musa's share of the residue is:",
+  "options": {
+   "A": "₦600,000",
+   "B": "₦400,000",
+   "C": "₦3,600,000",
+   "D": "₦1,000,000"
+  },
+  "answer": "A",
+  "explanation": "Order: outside creditors, then partners' advances, then capital, then residue. 12,000,000 − 6,000,000 − 1,000,000 − 4,000,000 = ₦1,000,000 residue. Musa: 1,000,000 × 3 ÷ 5 = ₦600,000. (₦400,000 is Ngozi's share.)"
+ },
+ {
+  "id": "FIN-CM217-048",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "Why does a bank 'break' (stop) an overdrawn partnership account when a partner dies or retires?",
+  "options": {
+   "A": "Because the overdraft automatically becomes interest-free on the change",
+   "B": "Because under Clayton's Case later credits would discharge the outgoing partner's debt",
+   "C": "Because the law forbids any further banking with the firm or its partners after the change",
+   "D": "Because the deceased's estate must open the new account for the firm"
+  },
+  "answer": "B",
+  "explanation": "In a running account the first payment in clears the first debit out. Stopping the account fixes the estate's or retired partner's liability; new dealings go through a fresh account."
+ },
+ {
+  "id": "FIN-CM217-049",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "A bank holding a partnership account receives a stop order from one partner on a cheque signed by another partner. The bank should:",
+  "options": {
+   "A": "Obey the stop order",
+   "B": "Ignore it unless all partners sign it",
+   "C": "Pay the cheque and inform the partners later",
+   "D": "Close the account"
+  },
+  "answer": "A",
+  "explanation": "A countermand from any one partner should be obeyed, even if another partner signed the cheque."
+ },
+ {
+  "id": "FIN-CM217-050",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "Chidi is owed ₦1,500 and Tunde ₦900 by the same debtor. Under the Bankruptcy Act, which is correct?",
+  "options": {
+   "A": "Only jointly, because together ₦2,400 is not less than ₦2,000",
+   "B": "Only Tunde can petition, as he is owed the smaller sum",
+   "C": "Neither can petition, even jointly, as each debt is too small",
+   "D": "Chidi alone can petition, as ₦1,500 is above the minimum"
+  },
+  "answer": "A",
+  "explanation": "A creditor's petition needs a debt (or total debts of the petitioning creditors) of not less than ₦2,000. ₦1,500 alone is too small; together ₦1,500 + ₦900 = ₦2,400."
+ },
+ {
+  "id": "FIN-CM217-051",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "Under the Bankruptcy Act, an act of bankruptcy relied on in a creditor's petition must have occurred within:",
+  "options": {
+   "A": "1 year (12 months) before the petition",
+   "B": "3 months before the petition",
+   "C": "14 days before the petition",
+   "D": "5 years before the petition"
+  },
+  "answer": "B",
+  "explanation": "The conditions are: debt of at least ₦2,000, a liquidated sum, an act of bankruptcy within 3 months before the petition, and a debtor ordinarily resident or carrying on business in Nigeria."
+ },
+ {
+  "id": "FIN-CM217-052",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "Which statement about a receiving order is correct?",
+  "options": {
+   "A": "It protects the estate, but the debtor is not yet bankrupt",
+   "B": "It releases the debtor from all his debts at once",
+   "C": "It can be made against a registered company as well as an individual",
+   "D": "It is the same as adjudication of bankruptcy"
+  },
+  "answer": "A",
+  "explanation": "Adjudication comes later. Companies cannot be made bankrupt; they are wound up under CAMA 2020."
+ },
+ {
+  "id": "FIN-CM217-053",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "Automatic discharge from bankruptcy occurs after 5 years counted from:",
+  "options": {
+   "A": "The date of adjudication",
+   "B": "The date of the receiving order",
+   "C": "The date of the first meeting of creditors",
+   "D": "The date of the petition"
+  },
+  "answer": "B",
+  "explanation": "Automatic discharge counts from the receiving order, not from adjudication. Discharge does not release debts arising from fraud."
+ },
+ {
+  "id": "FIN-CM217-054",
+  "topic": "4. Partnership Law; Bankruptcy and Procedures",
+  "question": "When a receiving order is made against a customer, the bank should:",
+  "options": {
+   "A": "Pay the balance to the customer in cash at once",
+   "B": "Keep paying the customer's cheques as usual for now",
+   "C": "Transfer the balance to the customer's spouse or children for safekeeping",
+   "D": "Stop (freeze) the account; the balance is held for the estate"
+  },
+  "answer": "D",
+  "explanation": "On a receiving order the account is frozen. After adjudication the balance belongs to the trustee and is paid only on the trustee's or Official Receiver's instructions."
+ },
+ {
+  "id": "FIN-CM217-055",
+  "topic": "5. Essentials of Contract",
+  "question": "Goods displayed on supermarket shelves with price tags are, in law:",
+  "options": {
+   "A": "An invitation to treat",
+   "B": "A completed contract",
+   "C": "An acceptance",
+   "D": "An offer"
+  },
+  "answer": "A",
+  "explanation": "Display of goods is an invitation to treat (Boots, 1953; Fisher v Bell, 1961). The customer makes the offer at the till and the cashier accepts."
+ },
+ {
+  "id": "FIN-CM217-056",
+  "topic": "5. Essentials of Contract",
+  "question": "In Carlill v Carbolic Smoke Ball Co, the advertisement promising £100 was held to be:",
+  "options": {
+   "A": "A counter-offer made to the company's customers",
+   "B": "An offer to the whole world, accepted by doing the act",
+   "C": "A mere advertising puff with no legal effect",
+   "D": "An invitation to treat that no member of the public could accept"
+  },
+  "answer": "B",
+  "explanation": "An offer can be made to the whole world and accepted by conduct, as by using the smoke ball as directed and catching influenza."
+ },
+ {
+  "id": "FIN-CM217-057",
+  "topic": "5. Essentials of Contract",
+  "question": "Emeka offers his car to Kemi for ₦3,500,000. Kemi replies, \"I'll take it for ₦3,000,000.\" Kemi's reply is:",
+  "options": {
+   "A": "A counter-offer that kills the original offer",
+   "B": "A request for information about the car",
+   "C": "An acceptance at a lower price",
+   "D": "An invitation to treat from Kemi"
+  },
+  "answer": "A",
+  "explanation": "Acceptance must mirror the offer. A counter-offer rejects and kills the original offer (Hyde v Wrench), so Kemi cannot later accept at ₦3,500,000 unless Emeka renews it."
+ },
+ {
+  "id": "FIN-CM217-058",
+  "topic": "5. Essentials of Contract",
+  "question": "Under the postal rule, an acceptance sent by post is complete when it is:",
+  "options": {
+   "A": "Received by the offeror",
+   "B": "Posted",
+   "C": "Read by the offeror",
+   "D": "Acknowledged by the offeror"
+  },
+  "answer": "B",
+  "explanation": "Where post is a reasonable means, acceptance is complete on posting, even if lost (Adams v Lindsell). Revocation by post works only on receipt; instant methods take effect on receipt."
+ },
+ {
+  "id": "FIN-CM217-059",
+  "topic": "5. Essentials of Contract",
+  "question": "An offeror writes, \"If I hear nothing from you, I shall take it that you accept.\" The offeree says nothing. Is there a contract?",
+  "options": {
+   "A": "Yes, because the offeror said so",
+   "B": "No, because silence is not acceptance",
+   "C": "Yes, after 7 days",
+   "D": "Only if the offeree is a company"
+  },
+  "answer": "B",
+  "explanation": "Silence cannot amount to acceptance (Felthouse v Bindley)."
+ },
+ {
+  "id": "FIN-CM217-060",
+  "topic": "5. Essentials of Contract",
+  "question": "After Musa repaired his neighbour's generator, the neighbour promised him ₦20,000. Musa cannot enforce the promise because:",
+  "options": {
+   "A": "Past consideration is no consideration",
+   "B": "The amount is too small",
+   "C": "There was no offer",
+   "D": "Consideration must be adequate"
+  },
+  "answer": "A",
+  "explanation": "Something done before the promise was made does not support it (Re McArdle)."
+ },
+ {
+  "id": "FIN-CM217-061",
+  "topic": "5. Essentials of Contract",
+  "question": "Halima agrees to sell her laptop worth ₦800,000 to Tobi for ₦50,000. The contract is:",
+  "options": {
+   "A": "Unenforceable, because every sale of goods must be made in writing",
+   "B": "Void, because the price is far below the laptop's value",
+   "C": "Valid, as consideration need be sufficient but not adequate",
+   "D": "Voidable for undue influence because the price is low"
+  },
+  "answer": "C",
+  "explanation": "The law looks for some value, not a fair price (Chappell v Nestlé; Thomas v Thomas)."
+ },
+ {
+  "id": "FIN-CM217-062",
+  "topic": "5. Essentials of Contract",
+  "question": "In Balfour v Balfour, a husband's promise of a monthly allowance to his wife was not enforceable because:",
+  "options": {
+   "A": "It was an illegal contract against public policy",
+   "B": "Domestic agreements are presumed not to be legally binding",
+   "C": "There was no clear offer made by the husband",
+   "D": "The wife was a minor and lacked capacity"
+  },
+  "answer": "B",
+  "explanation": "Domestic agreements are presumed not binding; commercial agreements are presumed binding unless clear words rebut it."
+ },
+ {
+  "id": "FIN-CM217-063",
+  "topic": "5. Essentials of Contract",
+  "question": "A contract induced by a false statement of fact (misrepresentation) is:",
+  "options": {
+   "A": "Voidable",
+   "B": "Valid and fully enforceable",
+   "C": "Void from the start",
+   "D": "Unenforceable but valid"
+  },
+  "answer": "A",
+  "explanation": "Misrepresentation, duress and undue influence make a contract voidable: valid until the innocent party sets it aside. Illegality or operative mistake make it void."
+ },
+ {
+  "id": "FIN-CM217-064",
+  "topic": "5. Essentials of Contract",
+  "question": "A guarantee that is not evidenced in writing is:",
+  "options": {
+   "A": "Void",
+   "B": "Unenforceable",
+   "C": "Voidable",
+   "D": "Illegal"
+  },
+  "answer": "B",
+  "explanation": "An unenforceable contract is valid but cannot be enforced in court; an oral guarantee is the standard example."
+ },
+ {
+  "id": "FIN-CM217-065",
+  "topic": "5. Essentials of Contract",
+  "question": "A minor is bound by contracts for:",
+  "options": {
+   "A": "Loans from banks and other lenders",
+   "B": "All contracts he signs, whatever their terms or purpose",
+   "C": "No contracts at all until he turns 18",
+   "D": "Necessaries and beneficial contracts of service"
+  },
+  "answer": "D",
+  "explanation": "Minors are bound for necessaries (at a reasonable price) and beneficial contracts of service such as apprenticeship. That is why banks should not lend to minors."
+ },
+ {
+  "id": "FIN-CM217-066",
+  "topic": "5. Essentials of Contract",
+  "question": "According to Foley v Hill, when a customer deposits money in a current account, the bank becomes the customer's:",
+  "options": {
+   "A": "Trustee",
+   "B": "Debtor",
+   "C": "Agent",
+   "D": "Bailee"
+  },
+  "answer": "B",
+  "explanation": "The money becomes the bank's own; the bank owes the customer an equal sum. It is not a trustee of the deposit."
+ },
+ {
+  "id": "FIN-CM217-067",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "A person becomes a bank's customer:",
+  "options": {
+   "A": "Only after six months of dealings",
+   "B": "By cashing a single cheque over the counter without an account",
+   "C": "Only after taking a loan",
+   "D": "Once an account is opened, however short the relationship"
+  },
+  "answer": "D",
+  "explanation": "Duration does not matter (Commissioners of Taxation v English, Scottish and Australian Bank). Someone who only cashes a cheque without an account is not a customer."
+ },
+ {
+  "id": "FIN-CM217-068",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "In Joachimson v Swiss Bank Corporation, it was held that:",
+  "options": {
+   "A": "The bank need only repay on demand at the branch keeping the account",
+   "B": "The bank holds customers' deposits in trust for them",
+   "C": "The customer must check bank statements every month",
+   "D": "The bank may disclose account details freely to others"
+  },
+  "answer": "A",
+  "explanation": "Unlike an ordinary debtor, the bank need only repay on demand at the branch where the account is kept."
+ },
+ {
+  "id": "FIN-CM217-069",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "Which is NOT one of the four Tournier exceptions to the bank's duty of secrecy?",
+  "options": {
+   "A": "Duty to the public at large",
+   "B": "Interest of the bank itself",
+   "C": "Request by the customer's neighbour",
+   "D": "Compulsion by law (e.g. a court order)"
+  },
+  "answer": "C",
+  "explanation": "The four exceptions are compulsion by law, duty to the public, the bank's own interest, and the customer's express or implied consent."
+ },
+ {
+  "id": "FIN-CM217-070",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "A bank sues its customer to recover an overdraft and discloses the account balance in court. This is allowed under which exception?",
+  "options": {
+   "A": "Interest of the bank",
+   "B": "Customer's consent",
+   "C": "Duty to the public",
+   "D": "Compulsion by law"
+  },
+  "answer": "A",
+  "explanation": "Disclosure needed to protect the bank's own interest, such as suing for an overdraft, is permitted."
+ },
+ {
+  "id": "FIN-CM217-071",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "In Balogun v National Bank of Nigeria Ltd (Supreme Court, 1978), the bank was held liable because it:",
+  "options": {
+   "A": "Closed the account without notice to the customer",
+   "B": "Paid out on a cheque that bore a forged signature of the drawer",
+   "C": "Refused to pay a cheque when the customer had enough funds",
+   "D": "Disclosed the customer's account to a third party"
+  },
+  "answer": "C",
+  "explanation": "Wrongful dishonour is a breach of contract. The customer did not need to prove special loss to get more than nominal damages."
+ },
+ {
+  "id": "FIN-CM217-072",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "A customer draws a cheque leaving a blank space, and a clerk turns ₦20,000 into ₦120,000. Who bears the loss?",
+  "options": {
+   "A": "The payee who received the cheque",
+   "B": "The customer and bank split it equally",
+   "C": "The bank, because it paid the cheque",
+   "D": "The customer, for drawing the cheque carelessly"
+  },
+  "answer": "D",
+  "explanation": "The customer must draw cheques carefully so as not to make forgery easy (London Joint Stock Bank v Macmillan and Arthur)."
+ },
+ {
+  "id": "FIN-CM217-073",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "In Greenwood v Martins Bank, the customer could not recover money paid on forged cheques because he:",
+  "options": {
+   "A": "Did not check his monthly bank statements",
+   "B": "Knew of the forgeries and failed to tell the bank",
+   "C": "Used crossed cheques for all payments",
+   "D": "Had an overdraft on the account"
+  },
+  "answer": "B",
+  "explanation": "A customer must tell the bank at once of any forgery he knows of. There is no general common-law duty to check statements."
+ },
+ {
+  "id": "FIN-CM217-074",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "Money paid by a bank on a cheque bearing a FORGED drawer's signature:",
+  "options": {
+   "A": "Is protected by statute as a payment in due course to the holder",
+   "B": "Is the bank's loss, because a forged signature is no mandate",
+   "C": "Is recovered from the NDIC deposit insurance fund",
+   "D": "Is the customer's loss, as the account holder"
+  },
+  "answer": "B",
+  "explanation": "The statutory protections for paying bankers cover forged or missing endorsements, not a forged drawer's signature."
+ },
+ {
+  "id": "FIN-CM217-075",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "Which of these does NOT end a bank's authority to pay a customer's cheque?",
+  "options": {
+   "A": "The customer moving house",
+   "B": "A garnishee order attaching the account",
+   "C": "Countermand of payment",
+   "D": "Notice of the customer's death"
+  },
+  "answer": "A",
+  "explanation": "Authority ends on countermand or notice of death (BEA s.75), and under general law on notice of mental incapacity, bankruptcy or winding up, or a garnishee order."
+ },
+ {
+  "id": "FIN-CM217-076",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "A cheque is paid by the bank after the drawer has died, but before the bank learns of the death. The payment is:",
+  "options": {
+   "A": "Void, because death ends authority at once",
+   "B": "An offence committed by the bank and its staff",
+   "C": "Good, because only notice of death ends the bank's authority",
+   "D": "Recoverable from the payee in all cases by the deceased's estate"
+  },
+  "answer": "C",
+  "explanation": "Under BEA s.75 it is notice of death, not death itself, that ends the authority to pay."
+ },
+ {
+  "id": "FIN-CM217-077",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "Under BEA s.74, if a cheque is not presented within a reasonable time:",
+  "options": {
+   "A": "The drawer is discharged only to the extent of loss from the delay",
+   "B": "The cheque becomes void and must be reissued",
+   "C": "The drawer is fully discharged from all liability on it, whatever the loss",
+   "D": "The bank must pay the holder double the face amount"
+  },
+  "answer": "A",
+  "explanation": "If the drawer suffers no loss (e.g. the bank is still sound), delay alone does not free him. Where the bank fails, the holder becomes a creditor of the bank in the drawer's place."
+ },
+ {
+  "id": "FIN-CM217-078",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "A general crossing on a cheque means it must be paid:",
+  "options": {
+   "A": "Only after 30 days from its date",
+   "B": "Only to a banker, not over the counter",
+   "C": "Only in cash at the counter",
+   "D": "Only to the drawer in person"
+  },
+  "answer": "B",
+  "explanation": "A general crossing (two parallel transverse lines) tells the paying bank to pay only to a banker, that is into a bank account, never in cash over the counter. A special crossing adds a named banker, who alone may be paid."
+ },
+ {
+  "id": "FIN-CM217-079",
+  "topic": "6. Banker/Customer Relationship and Duties of the Paying Banker",
+  "question": "A collecting banker that receives payment for a customer of a cheque to which the customer had no title is protected against the true owner if it acted:",
+  "options": {
+   "A": "In good faith and without negligence",
+   "B": "Through the CBN",
+   "C": "Within 24 hours",
+   "D": "With the drawer's written consent"
+  },
+  "answer": "A",
+  "explanation": "The protection applies only to a banker acting for a customer, in good faith and without negligence."
+ },
+ {
+  "id": "FIN-CM217-080",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "A cash reserve ratio imposed on banks falls under which category of bank regulation?",
+  "options": {
+   "A": "Consumer protection",
+   "B": "Monetary policy",
+   "C": "Entry",
+   "D": "Safety and soundness"
+  },
+  "answer": "B",
+  "explanation": "Cash reserve and liquidity ratios are monetary-policy tools. Licensing is entry; minimum capital and deposit insurance are safety and soundness."
+ },
+ {
+  "id": "FIN-CM217-081",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "Regulations made under an Act:",
+  "options": {
+   "A": "Are made only by the courts when interpreting the Act",
+   "B": "Can override and amend the very Act that gave the power to make them",
+   "C": "Are detailed rules made under the Act's power, with the force of law",
+   "D": "Have no legal force unless a court approves them"
+  },
+  "answer": "C",
+  "explanation": "Statutes are made by the legislature; regulations are made under powers in the statute to apply it, and are binding."
+ },
+ {
+  "id": "FIN-CM217-082",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "The Paton Report of 1948 led to:",
+  "options": {
+   "A": "The Central Bank of Nigeria Act 2007, the CBN's statute",
+   "B": "The establishment of the NDIC in 1988 to insure deposits",
+   "C": "The Failed Banks Decree 1994, for recovering bad debts",
+   "D": "The Banking Ordinance 1952, Nigeria's first banking law"
+  },
+  "answer": "D",
+  "explanation": "The 1952 Ordinance set minimum standards, reserve funds and bank examination after a free banking era with many bank failures."
+ },
+ {
+  "id": "FIN-CM217-083",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "The Central Bank of Nigeria was established by law in 1958 and began full operations on:",
+  "options": {
+   "A": "1 July 1952",
+   "B": "1 July 1959",
+   "C": "1 January 1957",
+   "D": "1 October 1960"
+  },
+  "answer": "B",
+  "explanation": "Law 1958; operations 1 July 1959. It is now governed by the CBN Act 2007."
+ },
+ {
+  "id": "FIN-CM217-084",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "Under BOFIA 2020, a banking licence is granted by:",
+  "options": {
+   "A": "The Corporate Affairs Commission (CAC)",
+   "B": "The Minister of Finance acting alone",
+   "C": "The CBN Governor, with the CBN Board's approval",
+   "D": "The NDIC with the Minister's approval"
+  },
+  "answer": "C",
+  "explanation": "BOFIA 2020 removed the old requirement for the Minister of Finance's approval. The Governor may refuse without giving reasons."
+ },
+ {
+  "id": "FIN-CM217-085",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "Under BOFIA 2020, which body is now the resolution authority for a failing bank?",
+  "options": {
+   "A": "The Federal High Court",
+   "B": "The CBN",
+   "C": "AMCON",
+   "D": "The NDIC"
+  },
+  "answer": "B",
+  "explanation": "The old Act made the CBN hand control of a distressed bank to the NDIC; BOFIA 2020 deleted this, so the CBN now resolves failing banks."
+ },
+ {
+  "id": "FIN-CM217-086",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "Which is NOT one of the NDIC's four functions under the NDIC Act 2023?",
+  "options": {
+   "A": "Liquidate failed insured institutions",
+   "B": "Issue the naira currency",
+   "C": "Guarantee deposit liabilities of licensed institutions",
+   "D": "Resolve failing insured institutions with CBN concurrence"
+  },
+  "answer": "B",
+  "explanation": "The NDIC guarantees deposits, supervises and resolves (with CBN concurrence) and liquidates. Issuing currency is a CBN object."
+ },
+ {
+  "id": "FIN-CM217-087",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "Using the NDIC cover limits announced in May 2024 (₦5,000,000 per depositor for deposit money banks), Mrs Okoro has ₦7,200,000 in a failed deposit money bank. Her uninsured balance, to be claimed as a creditor in the liquidation, is:",
+  "options": {
+   "A": "₦5,200,000",
+   "B": "₦5,000,000",
+   "C": "₦2,200,000",
+   "D": "₦7,200,000"
+  },
+  "answer": "C",
+  "explanation": "The NDIC pays the insured ₦5,000,000; the remaining 7,200,000 − 5,000,000 = ₦2,200,000 is claimed from liquidation proceeds. (₦5,200,000 would be the uninsured balance in a microfinance bank, where cover is ₦2,000,000.)"
+ },
+ {
+  "id": "FIN-CM217-088",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "The Failed Banks (Recovery of Debts) and Financial Malpractices in Banks Act was made as Decree No. 18 of:",
+  "options": {
+   "A": "1994",
+   "B": "2006",
+   "C": "1988",
+   "D": "1995"
+  },
+  "answer": "A",
+  "explanation": "It is often misdated 1995. Its purposes were speedy recovery of debts owed to failed banks and speedy trial of malpractice offences."
+ },
+ {
+  "id": "FIN-CM217-089",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "'The system by which companies are directed and controlled' is the definition of corporate governance given by:",
+  "options": {
+   "A": "The CBN Code 2014",
+   "B": "BOFIA 2020",
+   "C": "The OECD (and the Cadbury Report)",
+   "D": "The Institute of Company Secretaries of India"
+  },
+  "answer": "C",
+  "explanation": "The 'directed and controlled' wording is the OECD and Cadbury definition, not the CBN's."
+ },
+ {
+  "id": "FIN-CM217-090",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "Under the CBN Corporate Governance Guidelines 2023 (effective 1 August 2023), the board of a commercial bank must have:",
+  "options": {
+   "A": "At least 25 members",
+   "B": "5 to 10 members",
+   "C": "A maximum of 20 members",
+   "D": "7 to 15 members"
+  },
+  "answer": "D",
+  "explanation": "The 2023 Guidelines set 7 to 15 for commercial, merchant and non-interest banks (7 to 13 for payment service banks). The older Code's maximum of 20 no longer applies."
+ },
+ {
+  "id": "FIN-CM217-091",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "Under the CBN Corporate Governance Guidelines 2023, the maximum tenure of a bank's MD/CEO is:",
+  "options": {
+   "A": "10 years",
+   "B": "24 years",
+   "C": "8 years",
+   "D": "12 years"
+  },
+  "answer": "D",
+  "explanation": "The MD/CEO, EDs and DMDs may serve up to 12 years (the older Code said 10). Total time on the same board is capped at 24 years."
+ },
+ {
+  "id": "FIN-CM217-092",
+  "topic": "7. Banking Regulation and Corporate Governance Regulations",
+  "question": "Which is one of the OECD's original (1999) five principles of corporate governance?",
+  "options": {
+   "A": "Maximisation of executive pay",
+   "B": "Disclosure and transparency",
+   "C": "Government ownership of banks",
+   "D": "Secrecy of board decisions"
+  },
+  "answer": "B",
+  "explanation": "The five principles: rights of shareholders; equitable treatment of shareholders; role of stakeholders; disclosure and transparency; responsibilities of the board."
+ },
+ {
+  "id": "FIN-CM217-093",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "Under the Land Use Act 1978, s.1, all land in a state is vested in:",
+  "options": {
+   "A": "The President",
+   "B": "The Local Government",
+   "C": "The Governor of the state",
+   "D": "The traditional ruler"
+  },
+  "answer": "C",
+  "explanation": "Land is held by the Governor in trust for all Nigerians. Since then no private person owns an absolute freehold; the highest interest is a right of occupancy."
+ },
+ {
+  "id": "FIN-CM217-094",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "A statutory right of occupancy is granted by:",
+  "options": {
+   "A": "The Local Government",
+   "B": "The Governor",
+   "C": "The bank",
+   "D": "The Lands Registry"
+  },
+  "answer": "B",
+  "explanation": "Statutory rights (mostly urban land) are granted by the Governor (s.5); customary rights by the Local Government (s.6)."
+ },
+ {
+  "id": "FIN-CM217-095",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "A Certificate of Occupancy (C of O) is:",
+  "options": {
+   "A": "Absolute and final proof of freehold ownership of the land",
+   "B": "Evidence of a right of occupancy, not the title itself",
+   "C": "A building permit issued by the local council",
+   "D": "A mortgage deed registered in favour of a bank"
+  },
+  "answer": "B",
+  "explanation": "The C of O is issued by the Governor as evidence of title; a bank still searches the Lands Registry to confirm the right is genuine and free of charges."
+ },
+ {
+  "id": "FIN-CM217-096",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "A mortgage is an interest in property securing a loan which is:",
+  "options": {
+   "A": "Defeasible (ends) on repayment of the money secured",
+   "B": "Transferred to the government on repayment",
+   "C": "Permanent even after repayment",
+   "D": "Created only by court order"
+  },
+  "answer": "A",
+  "explanation": "The mortgagor keeps the equity of redemption: the right to get the property back free once the debt is paid."
+ },
+ {
+  "id": "FIN-CM217-097",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "An equitable mortgage of land is usually created by:",
+  "options": {
+   "A": "A deed passing the legal estate",
+   "B": "Registration at the Corporate Affairs Commission",
+   "C": "An oral promise",
+   "D": "Deposit of title deeds (e.g. the C of O) with the bank"
+  },
+  "answer": "D",
+  "explanation": "An equitable mortgage passes no legal estate; it is quick and cheap but less safe, and enforcement usually needs the court. A legal mortgage is by deed."
+ },
+ {
+  "id": "FIN-CM217-098",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "Under s.22 of the Land Use Act, the Governor's consent to mortgage a statutory right of occupancy is required for:",
+  "options": {
+   "A": "Equitable mortgages only",
+   "B": "Both legal and equitable mortgages",
+   "C": "Neither type",
+   "D": "Legal mortgages only"
+  },
+  "answer": "B",
+  "explanation": "s.22 says 'mortgage' without limit. 'An equitable mortgage needs no consent' is a common wrong answer."
+ },
+ {
+  "id": "FIN-CM217-099",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "In Savannah Bank of Nigeria Ltd v Ajilo (Supreme Court, 1989), a mortgage made without the Governor's consent was held to be:",
+  "options": {
+   "A": "Voidable at the bank's option",
+   "B": "Valid for deemed grants only",
+   "C": "Void",
+   "D": "Valid but unregistered"
+  },
+  "answer": "C",
+  "explanation": "Under s.26 a transaction in breach of the Act is null and void; the Court also held that s.22 applies to deemed grants (land held before 1978)."
+ },
+ {
+  "id": "FIN-CM217-100",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "Which is a proviso to s.22 under which the Governor's consent is NOT needed?",
+  "options": {
+   "A": "Reconveying to the borrower after repaying a consented mortgage",
+   "B": "Creating a first legal mortgage over an urban plot in favour of a bank",
+   "C": "Sub-leasing the property to a tenant for a term of 20 years",
+   "D": "Selling the right of occupancy outright to a stranger for cash"
+  },
+  "answer": "A",
+  "explanation": "Consent is not needed to reconvey after repayment of a consented mortgage, or to turn a consented equitable mortgage into a legal one with the same lender."
+ },
+ {
+  "id": "FIN-CM217-101",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "Mrs Okafor borrows ₦30,000,000 against her house valued at ₦50,000,000. The bank's margin is:",
+  "options": {
+   "A": "₦50,000,000",
+   "B": "₦80,000,000",
+   "C": "₦20,000,000",
+   "D": "₦30,000,000"
+  },
+  "answer": "C",
+  "explanation": "Margin = market value − loan = 50,000,000 − 30,000,000 = ₦20,000,000."
+ },
+ {
+  "id": "FIN-CM217-102",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "A loan whose principal or interest is overdue by how long is generally treated as non-performing?",
+  "options": {
+   "A": "30 days or more",
+   "B": "5 years or more",
+   "C": "7 days or more",
+   "D": "90 days or more"
+  },
+  "answer": "D",
+  "explanation": "A loan 90 days or more overdue is generally classed as non-performing."
+ },
+ {
+  "id": "FIN-CM217-103",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "The CBN's Global Standing Instruction (GSI) allows a bank to:",
+  "options": {
+   "A": "Cancel the borrower's BVN",
+   "B": "Sell the borrower's land without consent",
+   "C": "Debit a defaulting borrower's accounts in other banks",
+   "D": "Seize the borrower's property and assets without a court order"
+  },
+  "answer": "C",
+  "explanation": "GSI lets a lender recover from the defaulting borrower's accounts held in other banks. A bank cannot simply seize property without a valid security or court order."
+ },
+ {
+  "id": "FIN-CM217-104",
+  "topic": "8. Land as Security and Loan Recovery",
+  "question": "AMCON, set up by the AMCON Act 2010, was created mainly to:",
+  "options": {
+   "A": "Issue currency notes and coins for the CBN",
+   "B": "Insure bank deposits against bank failure",
+   "C": "License new banks and supervise them",
+   "D": "Buy non-performing loans from banks and recover them"
+  },
+  "answer": "D",
+  "explanation": "AMCON bought bad loans to clean banks' balance sheets. NDIC insures deposits; the CBN licenses banks and issues currency."
+ },
+ {
+  "id": "FIN-CM217-105",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "While the borrower is alive, a bank measures the value of a life policy held as security by its:",
+  "options": {
+   "A": "Surrender value, as confirmed by the insurer",
+   "B": "Sum assured, which is paid only on death or at maturity",
+   "C": "Value of the borrower's house and land",
+   "D": "Total of all the premiums paid so far"
+  },
+  "answer": "A",
+  "explanation": "The surrender value is the cash the insurer will pay if the policy is ended before it matures, so it is the bank's real measure of the policy's value while the borrower is alive. The sum assured is paid only on death or maturity."
+ },
+ {
+  "id": "FIN-CM217-106",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "The statute that now governs life policies used as security in Nigeria is the:",
+  "options": {
+   "A": "Bills of Exchange Act, Cap B8",
+   "B": "Insurance Act 2003 (as amended)",
+   "C": "Nigerian Insurance Industry Reform Act 2025",
+   "D": "Companies and Allied Matters Act 2020"
+  },
+  "answer": "C",
+  "explanation": "NIIRA 2025 (signed 5 August 2025) repealed the Insurance Act 2003."
+ },
+ {
+  "id": "FIN-CM217-107",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "Which type of life policy has NO surrender value and is therefore weak as security?",
+  "options": {
+   "A": "Endowment",
+   "B": "Term assurance",
+   "C": "All three have the same surrender value",
+   "D": "Whole life"
+  },
+  "answer": "B",
+  "explanation": "Term assurance pays only if death occurs within the term. Endowment policies usually have the highest surrender value."
+ },
+ {
+  "id": "FIN-CM217-108",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "Under NIIRA 2025, a life policy taken out by someone with no insurable interest is:",
+  "options": {
+   "A": "Valid",
+   "B": "Voidable",
+   "C": "Void",
+   "D": "Valid only for half the sum assured"
+  },
+  "answer": "C",
+  "explanation": "A policy is void if the beneficiary has no insurable interest or it is a wager (s.66)."
+ },
+ {
+  "id": "FIN-CM217-109",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "A bank insures a borrower's life for ₦20,000,000 when the debt is ₦12,000,000. On the borrower's death, the bank can receive:",
+  "options": {
+   "A": "₦12,000,000, with ₦8,000,000 going to the borrower's estate",
+   "B": "₦8,000,000",
+   "C": "Nothing, because a creditor has no insurable interest in a debtor's life",
+   "D": "₦20,000,000"
+  },
+  "answer": "A",
+  "explanation": "A creditor has insurable interest in the debtor's life up to the debt, and NIIRA s.70 caps receipt at the value of the interest: ₦12,000,000. The balance, 20,000,000 − 12,000,000 = ₦8,000,000, goes to the estate."
+ },
+ {
+  "id": "FIN-CM217-110",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "Two banks each take an assignment of the same life policy. Priority between them is fixed by:",
+  "options": {
+   "A": "Which bank physically holds the original policy",
+   "B": "The size of each loan secured on the policy",
+   "C": "When the insurer receives written notice of each assignment",
+   "D": "The date on which each assignment was signed by the life assured"
+  },
+  "answer": "C",
+  "explanation": "Under NIIRA s.72(2), priority goes by the date the insurer receives notice, not the order in which assignments were made."
+ },
+ {
+  "id": "FIN-CM217-111",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "An assignee of a life policy who sues the insurer:",
+  "options": {
+   "A": "Can sue only after 10 years",
+   "B": "Cannot have a better title than the insured",
+   "C": "Always gets a better title than the insured",
+   "D": "Need not give the insurer any notice"
+  },
+  "answer": "B",
+  "explanation": "The assignee takes subject to defects in the insured's title (s.71), so a policy avoided for non-disclosure leaves the bank with nothing."
+ },
+ {
+  "id": "FIN-CM217-112",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "Which is a disadvantage of a life policy as security?",
+  "options": {
+   "A": "It is hard to value",
+   "B": "It needs the Governor's consent",
+   "C": "It can lapse if premiums are not paid",
+   "D": "Its value always falls over time"
+  },
+  "answer": "C",
+  "explanation": "Risks include lapse, avoidance for non-disclosure, low early surrender value and no surrender value on term policies. Its value is easy to get from the insurer and usually grows."
+ },
+ {
+  "id": "FIN-CM217-113",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "A legal mortgage of shares is created by:",
+  "options": {
+   "A": "An oral promise by the shareholder to the bank's manager",
+   "B": "A registered transfer of the shares into the bank's (or nominee's) name",
+   "C": "Depositing the share certificate with the bank with a signed blank transfer form",
+   "D": "Registering the shares as a charge at the Lands Registry"
+  },
+  "answer": "B",
+  "explanation": "A legal mortgage makes the bank the registered holder; an equitable mortgage leaves the borrower registered and is created by deposit of the certificate."
+ },
+ {
+  "id": "FIN-CM217-114",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "For dematerialised quoted shares held at the CSCS, a bank takes security by:",
+  "options": {
+   "A": "Hypothecation of the shares by letter to the bank",
+   "B": "A mortgage deed registered at the Lands Registry",
+   "C": "Depositing the paper share certificate with the lending bank",
+   "D": "A CSCS lien placing the shares in a reserved lien account"
+  },
+  "answer": "D",
+  "explanation": "Quoted shares are held electronically, so the lien is noted by CSCS; only the lender can instruct CSCS to lift it."
+ },
+ {
+  "id": "FIN-CM217-115",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "Shares worth ₦10,000,000 secure a loan at a 40% margin. If the share price then falls by 30%, the remaining cover above the loan is:",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦4,000,000",
+   "C": "Nil; the loan is uncovered",
+   "D": "₦1,000,000"
+  },
+  "answer": "D",
+  "explanation": "Loan = 10,000,000 × 60% = ₦6,000,000. After a 30% fall the shares are worth ₦7,000,000. Cover above the loan = 7,000,000 − 6,000,000 = ₦1,000,000."
+ },
+ {
+  "id": "FIN-CM217-116",
+  "topic": "9. Life Policies, Stocks and Shares as Security",
+  "question": "Under BOFIA 2020 s.20(2), a bank that acquires shares in satisfaction of a debt needs:",
+  "options": {
+   "A": "No approval",
+   "B": "The CBN's prior written approval to hold them",
+   "C": "The NDIC's approval",
+   "D": "The approval of the company's other shareholders"
+  },
+  "answer": "B",
+  "explanation": "BOFIA 2020 s.20(2) requires the CBN's prior written approval for a bank to hold shares it acquires in satisfaction of a debt, for example on enforcing a share mortgage."
+ },
+ {
+  "id": "FIN-CM217-117",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "The three parties to a guarantee are:",
+  "options": {
+   "A": "Guarantor, creditor and principal debtor",
+   "B": "Drawer, drawee and payee",
+   "C": "Mortgagor, mortgagee and Governor",
+   "D": "Maker and payee only"
+  },
+  "answer": "A",
+  "explanation": "The guarantor promises the creditor (the bank) to answer for the principal debtor's debt if the debtor fails to pay."
+ },
+ {
+  "id": "FIN-CM217-118",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "A guarantee covering an overdraft whose balance rises and falls is a:",
+  "options": {
+   "A": "Specific guarantee",
+   "B": "Floating charge",
+   "C": "Continuing guarantee",
+   "D": "Indemnity"
+  },
+  "answer": "C",
+  "explanation": "A continuing guarantee covers a series of transactions; a specific guarantee covers one debt, such as a term loan."
+ },
+ {
+  "id": "FIN-CM217-119",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "Chidi gives notice revoking his continuing guarantee of his brother's overdraft when ₦4,200,000 is owed. Afterwards the brother draws a further ₦500,000. Chidi is liable for:",
+  "options": {
+   "A": "₦4,700,000",
+   "B": "Nothing",
+   "C": "₦500,000",
+   "D": "₦4,200,000"
+  },
+  "answer": "D",
+  "explanation": "Revocation ends liability for future advances only; Chidi stays liable for the ₦4,200,000 already owed but not for later drawings."
+ },
+ {
+  "id": "FIN-CM217-120",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "Which statement correctly distinguishes a guarantee from an indemnity?",
+  "options": {
+   "A": "A guarantor's liability is secondary; an indemnifier's is primary",
+   "B": "An indemnity must be in writing, while a guarantee need not be in writing",
+   "C": "Both create only secondary liability for another's debt",
+   "D": "A guarantee has two parties; an indemnity has three"
+  },
+  "answer": "A",
+  "explanation": "A guarantee has three parties, secondary liability and must be in writing and signed to be enforceable. An indemnity has two parties, primary liability, and need not be in writing."
+ },
+ {
+  "id": "FIN-CM217-121",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "A guarantor who pays the bank in full may then take over the bank's rights and securities against the debtor. This right is called:",
+  "options": {
+   "A": "Crystallisation",
+   "B": "Set-off",
+   "C": "Ratification",
+   "D": "Subrogation"
+  },
+  "answer": "D",
+  "explanation": "After paying, the guarantor has a right of indemnity from the debtor and is subrogated to the bank's rights and securities."
+ },
+ {
+  "id": "FIN-CM217-122",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "A debenture holder is:",
+  "options": {
+   "A": "A director of the company with a seat on its board",
+   "B": "Entitled to dividends only in years when the company makes profits",
+   "C": "A creditor, paid interest even if the company makes no profit",
+   "D": "A part-owner of the company, just like a shareholder"
+  },
+  "answer": "C",
+  "explanation": "A debenture acknowledges a debt, usually secured by a charge; the holder is a creditor, not a shareholder."
+ },
+ {
+  "id": "FIN-CM217-123",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "A debenture with no fixed redemption date is a:",
+  "options": {
+   "A": "Perpetual debenture",
+   "B": "Naked debenture",
+   "C": "Bearer debenture",
+   "D": "Convertible debenture"
+  },
+  "answer": "A",
+  "explanation": "Redeemable debentures are repaid on a set date; perpetual ones have none. Convertible debentures can become shares; naked ones are unsecured."
+ },
+ {
+  "id": "FIN-CM217-124",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "Which assets are typically covered by a floating charge?",
+  "options": {
+   "A": "Only plant and machinery identified in the deed",
+   "B": "A changing class of assets such as stock, debtors and cash",
+   "C": "Only the directors' personal property",
+   "D": "Specific land and buildings only"
+  },
+  "answer": "B",
+  "explanation": "A floating charge covers the whole or a class of present and future assets, and the company may deal with them in the ordinary course of business until crystallisation."
+ },
+ {
+  "id": "FIN-CM217-125",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "Which of these does NOT cause a floating charge to crystallise?",
+  "options": {
+   "A": "The company selling stock in the ordinary course of business",
+   "B": "Appointment of a receiver under the terms of the debenture deed",
+   "C": "The company going into liquidation (winding up)",
+   "D": "Appointment of a receiver by the court on application"
+  },
+  "answer": "A",
+  "explanation": "Selling stock in the ordinary course is the very freedom a floating charge allows. It crystallises on a receiver appointed under the debenture or by the court, or on liquidation."
+ },
+ {
+  "id": "FIN-CM217-126",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "As between a fixed charge and a floating charge over the same property, which ranks first (ignoring any registered negative pledge)?",
+  "options": {
+   "A": "They rank equally",
+   "B": "Whichever is larger",
+   "C": "The fixed charge",
+   "D": "The floating charge"
+  },
+  "answer": "C",
+  "explanation": "A fixed charge ranks ahead of a floating charge on the same property, unless the floating charge contains a registered negative pledge."
+ },
+ {
+  "id": "FIN-CM217-127",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "A company creates a floating charge in favour of its bank on 1 March. Under CAMA 2020 s.222, particulars must be delivered to the CAC within 90 days after creation, that is, by:",
+  "options": {
+   "A": "30 May",
+   "B": "31 May",
+   "C": "1 June",
+   "D": "29 May"
+  },
+  "answer": "A",
+  "explanation": "Counting 90 days after 1 March: 2–31 March = 30 days, April = 30 days (60), and the remaining 30 days run to 30 May."
+ },
+ {
+  "id": "FIN-CM217-128",
+  "topic": "10. Guarantees, Debentures and Other Securities",
+  "question": "If a charge created by a company is not registered with the CAC within the time allowed, the charge is:",
+  "options": {
+   "A": "Valid against everyone, including a later liquidator",
+   "B": "Automatically converted into a fixed charge over all assets",
+   "C": "Void against the liquidator and creditors; the debt is payable at once",
+   "D": "Void against everyone, and the underlying debt itself is cancelled as well"
+  },
+  "answer": "C",
+  "explanation": "The debt remains but the security fails against the liquidator and creditors, so the bank would rank as an unsecured creditor. Registration perfects the charge; it does not create it."
+ }
+]

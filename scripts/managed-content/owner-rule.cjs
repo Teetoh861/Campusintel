@@ -77,7 +77,9 @@ function jsonbText(value) {
     })
     return `{${keys.map(key => `${JSON.stringify(key)}: ${jsonbText(value[key])}`).join(', ')}}`
   }
-  assert.ok(value === null || ['string', 'boolean'].includes(typeof value) || Number.isSafeInteger(value), 'a plain JSON value')
+  // A number is an integer, or a plain decimal such as a theory question's 17.5 marks, which PostgreSQL prints as JSON does.
+  assert.ok(value === null || ['string', 'boolean'].includes(typeof value) || Number.isSafeInteger(value)
+    || (Number.isFinite(value) && /^-?\d+\.\d+$/.test(String(value))), 'a plain JSON value')
   return JSON.stringify(value)
 }
 const md5 = text => crypto.createHash('md5').update(text, 'utf8').digest('hex')
@@ -262,7 +264,9 @@ function publishedWithLater(after, laterBanks, laterGuides) {
     const bank = laterBanks.filter(plan => plan.courseId === course.courseId).at(-1)
     const items = guide.items.filter(item => item.courseId === course.courseId)
     if (!bank && !items.length) return course
-    assert.ok(!items.length || created.includes(course) || (course.created && course.kinds.note.length === 0
+    // Or, after the final pack (30 Nov 2026), on a course this rule emptied (LAG-BUA221's on consumer-behaviour).
+    const emptied = laterGuides.some(plan => plan.courseId === course.courseId && plan.onEmptied) && NOTES_RETIRED.includes(course.slug)
+    assert.ok(!items.length || created.includes(course) || ((course.created || emptied) && course.kinds.note.length === 0
       && course.kinds.course_overview.length === 0), `${course.slug}: a later guide is on a course a bank created, with no notes or overview`)
     const kinds = { ...course.kinds, ...(bank ? { cbt_question: publishedCbt(bank).sort(bySourceKey) } : {}) }
     for (const family of FAMILIES.filter(family => family !== 'cbt_question')) {
@@ -730,7 +734,7 @@ const groupDigest = items => md5([...items].sort((left, right) => left.itemId < 
  *  deleting nothing; a second rollback changes nothing; the rule applies again reusing what it wrote; and the published
  *  read and the practice pool hold none of what it withdrew. `rollbacks` undo what migrations after the rule published on
  *  the courses it audits (the copies), first, inside the test's own transaction. */
-function ruleTestSql(plan, seedActor, rollbacks = []) {
+function ruleTestSql(plan, seedActor, rollbacks = [], pending = new Map()) {
   const fn = `private.${RULE}`
   const revised = plan.overviews.filter(row => row.after), withdrawn = plan.overviews.filter(row => !row.after)
   const total = plan.groups.reduce((sum, row) => sum + row.items.length, 0)
@@ -818,7 +822,7 @@ function ruleTestSql(plan, seedActor, rollbacks = []) {
         OVERVIEWS.find(spec => spec.slug === row.slug).change === 'guide' ? ', the examinable line as its text, the outcomes and how it is assessed' : ''}`)});`)
   }
   for (const row of withdrawn) {
-    lines.push(`select is(pg_temp.pointers(${item(row)}), '[null, ${row.beforeRevision}, ${row.beforeRevision}]'::jsonb,`,
+    lines.push(`select is(pg_temp.pointers(${item(row)}), '[null, ${pending.get(row.itemId) ?? row.beforeRevision}, ${row.beforeRevision}]'::jsonb,`,
       `  ${sqlText(`${row.code}: the overview is unpublished, and kept`)});`)
   }
   lines.push(
@@ -918,7 +922,7 @@ function ruleTestSql(plan, seedActor, rollbacks = []) {
       `select is(md5(pg_temp.payload(${item(row)})::text), '${jsonbMd5(row.before)}', ${sqlText(`${row.code}: with the text it had`)});`)
   }
   for (const row of withdrawn) {
-    lines.push(`select is(pg_temp.pointers(${item(row)}), '[${row.beforeRevision}, ${row.beforeRevision}, ${row.beforeRevision}]'::jsonb,`,
+    lines.push(`select is(pg_temp.pointers(${item(row)}), '[${row.beforeRevision}, ${pending.get(row.itemId) ?? row.beforeRevision}, ${row.beforeRevision}]'::jsonb,`,
       `  ${sqlText(`${row.code}: the overview is published again`)});`,
       `select is(md5(pg_temp.payload(${item(row)})::text), '${jsonbMd5(row.before)}', ${sqlText(`${row.code}: with the text it had`)});`)
   }
@@ -964,7 +968,7 @@ function ruleTestSql(plan, seedActor, rollbacks = []) {
       `  ${sqlText(`${row.code}: the overview publishes revision ${row.revision} again`)});`)
   }
   for (const row of withdrawn) {
-    lines.push(`select is(pg_temp.pointers(${item(row)}), '[null, ${row.beforeRevision}, ${row.beforeRevision}]'::jsonb,`,
+    lines.push(`select is(pg_temp.pointers(${item(row)}), '[null, ${pending.get(row.itemId) ?? row.beforeRevision}, ${row.beforeRevision}]'::jsonb,`,
       `  ${sqlText(`${row.code}: the overview is unpublished again`)});`)
   }
   lines.push(`select is(${fn}('apply'), 'unchanged', 'and a rerun is unchanged');`, '',
@@ -1004,9 +1008,9 @@ const RULE_TEST = path.join(ROOT, 'supabase/tests/owner_content_rule.test.sql')
 
 /** The rule's generated outputs: its migration, its pgTAP test (which first runs `rollbacks`, ruleTestSql) and the
  *  build-time study module of what every course publishes after every migration (`after`). */
-function ownerRuleOutputs(plan, after, overviewFunctions, seedActor, rollbacks = []) {
+function ownerRuleOutputs(plan, after, overviewFunctions, seedActor, rollbacks = [], pending = new Map()) {
   return [[path.join(MIGRATIONS, OWNER_RULE_MIGRATION), ruleMigrationSql(plan, overviewFunctions)],
-    [RULE_TEST, ruleTestSql(plan, seedActor, rollbacks)], [PUBLISHED_STUDY, publishedStudyModule(after)]]
+    [RULE_TEST, ruleTestSql(plan, seedActor, rollbacks, pending)], [PUBLISHED_STUDY, publishedStudyModule(after)]]
 }
 
 module.exports = { NOTES_RETIRED, OVERVIEWS, OWNER_RULE_ACTOR, OWNER_RULE_MIGRATION, PRACTICE_RETIRED, RETIRED, ROLLED_BACK_FOR_TEST, RULE,

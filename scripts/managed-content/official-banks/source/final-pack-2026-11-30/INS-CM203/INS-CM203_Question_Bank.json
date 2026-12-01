@@ -1,0 +1,1783 @@
+[
+ {
+  "id": "INS203-001",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "In life assurance, the person whose death triggers payment of the sum assured is the:",
+  "options": {
+   "A": "policyholder",
+   "B": "assignee",
+   "C": "life assured",
+   "D": "beneficiary"
+  },
+  "answer": "C",
+  "explanation": "The life assured is the person whose life is covered; the policy pays on his or her death. The policyholder owns the contract and may be a different person, and the beneficiary is the one who receives the money."
+ },
+ {
+  "id": "INS203-002",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "The word \"assurance\" is used for life cover mainly because:",
+  "options": {
+   "A": "the policy is always a contract of indemnity for loss",
+   "B": "death, the event insured, is certain; only its timing is uncertain",
+   "C": "the insurer assures a guaranteed profit to every policyholder",
+   "D": "the premium is guaranteed never to change over the term"
+  },
+  "answer": "B",
+  "explanation": "Assurance covers an event that is certain to happen, death, where only the timing is unknown. Insurance covers events that may never happen, such as fire or theft."
+ },
+ {
+  "id": "INS203-003",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "Which of the following statements about life assurance is FALSE?",
+  "options": {
+   "A": "Life assurance contracts are usually long term",
+   "B": "Life assurance is a contract of indemnity",
+   "C": "Subrogation does not apply to life assurance",
+   "D": "A person may hold several life policies and each pays in full"
+  },
+  "answer": "B",
+  "explanation": "Life assurance is not a contract of indemnity: it pays an agreed sum, because a human life cannot be valued in money. That is also why subrogation and contribution do not apply and why several policies can all pay in full."
+ },
+ {
+  "id": "INS203-004",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "Why do many life policies with level premiums build up a reserve in their early years?",
+  "options": {
+   "A": "Because commission is refunded to the policyholder in the early years",
+   "B": "Because early premiums exceed the cost of cover, as death risk rises with age",
+   "C": "Because the insurer charges a penalty for early payment of premiums",
+   "D": "Because the law requires every premium to be saved in full in a separate reserve"
+  },
+  "answer": "B",
+  "explanation": "The risk of death rises each year but the premium stays level, so in the early years premiums exceed the cost of cover. The excess is held in a reserve (the life fund) to meet the higher cost later, which is why many policies have a surrender value."
+ },
+ {
+  "id": "INS203-005",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "Under the Nigerian Insurance Industry Reform Act 2025, which of these is NOT one of the four classes of life business?",
+  "options": {
+   "A": "Annuity",
+   "B": "Group life assurance business",
+   "C": "Fire insurance business",
+   "D": "Health insurance business"
+  },
+  "answer": "C",
+  "explanation": "Section 3(2) lists four life classes: individual life assurance, group life assurance, annuity and health insurance business. Fire insurance is non-life business."
+ },
+ {
+  "id": "INS203-006",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "Under NIIRA 2025, what is the fixed minimum capital for a life insurer (unless NAICOM's risk-based capital is higher)?",
+  "options": {
+   "A": "₦15 billion",
+   "B": "₦2 billion",
+   "C": "₦10 billion",
+   "D": "₦35 billion"
+  },
+  "answer": "C",
+  "explanation": "NIIRA s.15 sets the higher of ₦10 billion or risk-based capital for life business. ₦15 billion is the non-life figure and ₦35 billion is for reinsurance."
+ },
+ {
+  "id": "INS203-007",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "The first life assurance company, founded in London in 1706, was the:",
+  "options": {
+   "A": "Society for Equitable Assurances on Lives and Survivorship",
+   "B": "Royal Exchange Assurance",
+   "C": "African Insurance Company Ltd",
+   "D": "Amicable Society for a Perpetual Assurance Office"
+  },
+  "answer": "D",
+  "explanation": "The Amicable Society (1706) was the first life assurance company; all members paid the same contribution whatever their age. The Equitable (1762) came later and was the first to grade premiums by age. Royal Exchange Assurance (1921) and the African Insurance Company Ltd (1958) belong to Nigerian insurance history: the first insurance company in Nigeria and the first indigenous one."
+ },
+ {
+  "id": "INS203-008",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "The Equitable (1762) is important in life assurance history because it was the first life office to:",
+  "options": {
+   "A": "charge premiums based on age and mortality",
+   "B": "operate as a life office in Nigeria",
+   "C": "sell term assurance by post and online",
+   "D": "be owned by shareholders, not members"
+  },
+  "answer": "A",
+  "explanation": "The Society for Equitable Assurances on Lives and Survivorship was the first mutual office to charge premiums graded by age and mortality, the basis of modern life pricing."
+ },
+ {
+  "id": "INS203-009",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "Who produced the mortality table of 1693 that made scientific life pricing possible?",
+  "options": {
+   "A": "Edward Rowe Mores",
+   "B": "Thomas Allen",
+   "C": "Edmond Halley",
+   "D": "William Gybbons"
+  },
+  "answer": "C",
+  "explanation": "Edmond Halley produced a mortality (life) table in 1693, showing how many people of each age are expected to die. William Gybbons was the life assured under the earliest recorded English life policy (1583)."
+ },
+ {
+  "id": "INS203-010",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "A company insures the life of its chief engineer, whose death would sharply reduce profits. This is an example of:",
+  "options": {
+   "A": "key person (keyman) assurance",
+   "B": "family income benefit",
+   "C": "mortgage protection",
+   "D": "an annuity"
+  },
+  "answer": "A",
+  "explanation": "Key person assurance is taken out by a business on a vital employee whose death would cut profits. It is one of the business-protection roles of life assurance in financial planning."
+ },
+ {
+  "id": "INS203-011",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "Which risk does an annuity protect against in financial planning?",
+  "options": {
+   "A": "Liability to third parties for injury",
+   "B": "Loss of property by fire or theft",
+   "C": "Living too long and outliving one's savings",
+   "D": "Dying too soon and leaving dependants without income"
+  },
+  "answer": "C",
+  "explanation": "An annuity turns a lump sum into an income that lasts for life, so it protects against living too long. Life assurance, by contrast, protects dependants against the breadwinner dying too soon."
+ },
+ {
+  "id": "INS203-012",
+  "topic": "1. Introduction to Life Assurance",
+  "question": "Ada's family would need about ₦3,000,000 a year of her income for 10 years if she died. Ignoring interest, roughly how much life cover does she need?",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦30,000,000",
+   "C": "₦13,000,000",
+   "D": "₦40,000,000"
+  },
+  "answer": "B",
+  "explanation": "A simple human life value estimate multiplies the yearly income the family would lose by the number of years: ₦3,000,000 × 10 = ₦30,000,000."
+ },
+ {
+  "id": "INS203-013",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "A policy that pays only if the life assured dies within a fixed period, and pays nothing on survival, is:",
+  "options": {
+   "A": "term assurance",
+   "B": "whole life assurance",
+   "C": "endowment assurance",
+   "D": "pure endowment"
+  },
+  "answer": "A",
+  "explanation": "Term assurance pays the sum assured only if death occurs within the term; if the life assured survives, nothing is paid. It is pure protection and the cheapest form of life cover."
+ },
+ {
+  "id": "INS203-014",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "Which type of term assurance is most suitable for protecting a repayment mortgage whose balance falls over time?",
+  "options": {
+   "A": "Level term",
+   "B": "Convertible term",
+   "C": "Decreasing term",
+   "D": "Increasing term"
+  },
+  "answer": "C",
+  "explanation": "Decreasing term has a sum assured that falls each year, following the falling balance of a repayment loan, so it is used for mortgage protection."
+ },
+ {
+  "id": "INS203-015",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "A convertible term policy allows the policyholder to:",
+  "options": {
+   "A": "increase the cover each year in line with inflation",
+   "B": "receive a regular monthly income instead of a lump sum",
+   "C": "change it to whole life or endowment with no new medical evidence",
+   "D": "cancel it at any time and receive a large guaranteed surrender value"
+  },
+  "answer": "C",
+  "explanation": "Convertible term can be converted to a whole life or endowment policy without medical evidence; the new premium is based on the age at conversion."
+ },
+ {
+  "id": "INS203-016",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "A decreasing term policy starts at ₦20,000,000 and falls by ₦2,000,000 a year. What is paid if the life assured dies in year 4?",
+  "options": {
+   "A": "₦16,000,000",
+   "B": "₦14,000,000",
+   "C": "₦12,000,000",
+   "D": "₦20,000,000"
+  },
+  "answer": "B",
+  "explanation": "Year 1 cover is ₦20,000,000; by year 4 it has fallen three times: ₦20,000,000 − 3 × ₦2,000,000 = ₦14,000,000."
+ },
+ {
+  "id": "INS203-017",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "A family income benefit policy pays ₦300,000 a month to the end of a 20-year term. The life assured dies at the end of year 12. What is the total income paid?",
+  "options": {
+   "A": "₦3,600,000",
+   "B": "₦72,000,000",
+   "C": "₦28,800,000",
+   "D": "₦43,200,000"
+  },
+  "answer": "C",
+  "explanation": "8 years remain (20 − 12). Total = 8 × 12 months × ₦300,000 = ₦28,800,000, paid monthly rather than as one lump sum."
+ },
+ {
+  "id": "INS203-018",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "A policy that pays the sum assured on death whenever it occurs, and not before, is:",
+  "options": {
+   "A": "endowment assurance",
+   "B": "decreasing term assurance",
+   "C": "pure endowment",
+   "D": "whole life assurance"
+  },
+  "answer": "D",
+  "explanation": "Whole life assurance pays on death whenever it happens. Because death is certain, a claim is certain and the policy builds a surrender value."
+ },
+ {
+  "id": "INS203-019",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "Endowment assurance pays the sum assured:",
+  "options": {
+   "A": "only on death within the term",
+   "B": "only on survival to the end of the term, never on death",
+   "C": "at the end of a fixed term or on earlier death",
+   "D": "as a regular income for life"
+  },
+  "answer": "C",
+  "explanation": "Endowment assurance pays at maturity or on earlier death, combining protection with saving; that is why it is the dearest of the basic types. Payment only on survival describes a pure endowment."
+ },
+ {
+  "id": "INS203-020",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "A ₦2,000,000 with-profits endowment earns a simple reversionary bonus of 4% a year for 15 years and a terminal bonus of 10% of the sum assured. What is the maturity value?",
+  "options": {
+   "A": "₦3,400,000",
+   "B": "₦2,200,000",
+   "C": "₦3,200,000",
+   "D": "₦3,600,000"
+  },
+  "answer": "A",
+  "explanation": "Yearly bonus = 4% × ₦2,000,000 = ₦80,000; over 15 years = ₦1,200,000. Terminal bonus = 10% × ₦2,000,000 = ₦200,000. Maturity value = ₦2,000,000 + ₦1,200,000 + ₦200,000 = ₦3,400,000."
+ },
+ {
+  "id": "INS203-021",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "A ₦1,000,000 policy earns a 3% compound reversionary bonus. What is the total of sum assured and bonuses after 2 years?",
+  "options": {
+   "A": "₦1,060,000",
+   "B": "₦1,030,000",
+   "C": "₦1,090,000",
+   "D": "₦1,060,900"
+  },
+  "answer": "D",
+  "explanation": "Compound bonus is a percentage of the sum assured plus bonuses already added. Year 1: 3% × ₦1,000,000 = ₦30,000. Year 2: 3% × ₦1,030,000 = ₦30,900. Total = ₦1,060,900. ₦1,060,000 would be the simple-bonus answer."
+ },
+ {
+  "id": "INS203-022",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "Which statement about a terminal bonus is correct?",
+  "options": {
+   "A": "It applies only to term assurance policies written without profits",
+   "B": "It is a percentage of the basic sum assured added monthly",
+   "C": "It is added once, at claim, and is not guaranteed in advance",
+   "D": "It is added every year and can never be removed"
+  },
+  "answer": "C",
+  "explanation": "A terminal bonus is a one-off addition made when a with-profits policy becomes a claim, reflecting investment growth; it is not guaranteed in advance. Reversionary bonuses are the ones added yearly and, once added, cannot be taken away."
+ },
+ {
+  "id": "INS203-023",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "A guaranteed 10-year annuity pays ₦1,200,000 a year. The annuitant dies after 4 years. How much more is paid to the estate?",
+  "options": {
+   "A": "₦7,200,000",
+   "B": "Nothing",
+   "C": "₦4,800,000",
+   "D": "₦12,000,000"
+  },
+  "answer": "A",
+  "explanation": "The guarantee keeps the income going for the minimum 10 years. 6 years remain: 6 × ₦1,200,000 = ₦7,200,000."
+ },
+ {
+  "id": "INS203-024",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "An annuity that continues until the second of two people dies is a:",
+  "options": {
+   "A": "single life deferred annuity",
+   "B": "joint life, last survivor annuity",
+   "C": "single life escalating annuity",
+   "D": "single life immediate annuity"
+  },
+  "answer": "B",
+  "explanation": "A joint life, last survivor annuity (for example for a husband and wife) keeps paying until the second death."
+ },
+ {
+  "id": "INS203-025",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "A unit-linked premium of ₦500,000 buys units at an offer price of ₦125. Later the bid price is ₦150. What is the policy value?",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦600,000",
+   "C": "₦750,000",
+   "D": "₦625,000"
+  },
+  "answer": "B",
+  "explanation": "Units bought = ₦500,000 ÷ ₦125 = 4,000. Units are valued at the bid price: 4,000 × ₦150 = ₦600,000."
+ },
+ {
+  "id": "INS203-026",
+  "topic": "2. Types of Life Assurance Policies",
+  "question": "In a unit-linked life policy, the investment risk is borne by:",
+  "options": {
+   "A": "the policyholder",
+   "B": "the reassurer",
+   "C": "NAICOM",
+   "D": "the insurer"
+  },
+  "answer": "A",
+  "explanation": "The value of a unit-linked policy moves directly with the unit price, so the policyholder bears the investment risk. Under a non-profit policy the benefit is guaranteed, so the insurer bears it."
+ },
+ {
+  "id": "INS203-027",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "In forming a life assurance contract, the completed proposal form is normally:",
+  "options": {
+   "A": "an invitation to treat",
+   "B": "the acceptance",
+   "C": "the offer",
+   "D": "the consideration"
+  },
+  "answer": "C",
+  "explanation": "The proposer's completed proposal form is normally the offer; the insurer accepts it by issuing acceptance or the policy. Adverts and quotations are only invitations to treat."
+ },
+ {
+  "id": "INS203-028",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "An insurer replies to a proposal: \"accepted at a 50% extra premium\". In contract law this is:",
+  "options": {
+   "A": "a repudiation",
+   "B": "a counter-offer that the proposer must accept",
+   "C": "an acceptance creating a binding contract at once",
+   "D": "an invitation to treat"
+  },
+  "answer": "B",
+  "explanation": "Acceptance on different terms is a counter-offer. No contract exists until the proposer agrees to the higher premium."
+ },
+ {
+  "id": "INS203-029",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "The consideration given by the proposer in a life assurance contract is the:",
+  "options": {
+   "A": "premium",
+   "B": "proposal form",
+   "C": "medical report",
+   "D": "policy document"
+  },
+  "answer": "A",
+  "explanation": "Consideration is the price given for the other party's promise: the proposer pays the premium in exchange for the insurer's promise to pay."
+ },
+ {
+  "id": "INS203-030",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "Under NIIRA 2025 s.66, a life policy made where the person for whose benefit it is made has no insurable interest is:",
+  "options": {
+   "A": "void",
+   "B": "voidable at the policyholder's option",
+   "C": "valid but unenforceable",
+   "D": "valid if the premium is paid"
+  },
+  "answer": "A",
+  "explanation": "Section 66 makes a policy void if the beneficiary has no insurable interest, or if it is made by way of gaming or wagering."
+ },
+ {
+  "id": "INS203-031",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "In life assurance, insurable interest must exist:",
+  "options": {
+   "A": "at the start of the policy",
+   "B": "only when the claim is paid",
+   "C": "at the time of death only",
+   "D": "at both the start and every renewal"
+  },
+  "answer": "A",
+  "explanation": "Life assurance needs insurable interest at inception; it need not exist at the date of death. So a later divorce does not make a policy on a former spouse void."
+ },
+ {
+  "id": "INS203-032",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "A cooperative lends Bayo ₦6,000,000 and insures his life for ₦9,000,000. On his death, how much can the cooperative receive under NIIRA s.70?",
+  "options": {
+   "A": "₦15,000,000",
+   "B": "₦3,000,000",
+   "C": "₦6,000,000",
+   "D": "₦9,000,000"
+  },
+  "answer": "C",
+  "explanation": "Section 70 limits a person with insurable interest to the value of that interest, here the ₦6,000,000 debt. The balance, ₦9,000,000 − ₦6,000,000 = ₦3,000,000, goes to Bayo's estate."
+ },
+ {
+  "id": "INS203-033",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "Which person has an UNLIMITED insurable interest in a life?",
+  "options": {
+   "A": "A creditor in the debtor's life",
+   "B": "A partner in a co-partner's life",
+   "C": "A husband in his wife's life",
+   "D": "An employer in a key employee's life"
+  },
+  "answer": "C",
+  "explanation": "A person has unlimited insurable interest in his own life and spouses in each other's lives. A creditor, employer or partner is limited to the financial loss the death would cause."
+ },
+ {
+  "id": "INS203-034",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "Under NIIRA s.64, information that the proposal form does not specifically ask for is:",
+  "options": {
+   "A": "material if the proposer is over 50",
+   "B": "material only if the insurer later says so",
+   "C": "always material",
+   "D": "deemed not material"
+  },
+  "answer": "D",
+  "explanation": "Section 64 requires the form to ask about matters the insurer treats as material; information not specifically asked for is deemed not material."
+ },
+ {
+  "id": "INS203-035",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "A proposer tells the insurer's agent, acting within his authority, about a past heart operation, but the agent leaves it off the form. Under NIIRA s.64:",
+  "options": {
+   "A": "the disclosure is treated as made to the insurer",
+   "B": "the agent becomes the policyholder",
+   "C": "the proposer is guilty of non-disclosure",
+   "D": "the policy is void for lack of insurable interest"
+  },
+  "answer": "A",
+  "explanation": "Section 64 treats a disclosure made to an agent acting within his authority as a disclosure to the insurer, so the insurer is taken to know the fact."
+ },
+ {
+  "id": "INS203-036",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "A ₦5,000,000 policy was priced at ₦50,000 a year on a misstated age. The premium at the true age is ₦62,500. What sum assured is paid?",
+  "options": {
+   "A": "₦6,250,000",
+   "B": "₦4,000,000",
+   "C": "₦5,000,000",
+   "D": "Nothing, because the policy is void"
+  },
+  "answer": "B",
+  "explanation": "A misstated age adjusts the benefit to what the premium paid would buy at the true age: ₦5,000,000 × ₦50,000 ÷ ₦62,500 = ₦4,000,000. Misstated age is not a ground for avoiding the policy."
+ },
+ {
+  "id": "INS203-037",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "Under NIIRA s.65, an insurer may repudiate a contract for breach of a term only where the breach is:",
+  "options": {
+   "A": "a breach discovered more than five years later",
+   "B": "any breach of any condition",
+   "C": "fraud or breach of a fundamental term",
+   "D": "a late change-of-address notice"
+  },
+  "answer": "C",
+  "explanation": "Section 65(2) allows repudiation only for fraud or breach of a fundamental term; and under s.65(1) a breach gives any right or defence only if the term is material and relevant to the risk."
+ },
+ {
+  "id": "INS203-038",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "Which of the following is NOT a ground for repudiating a life policy?",
+  "options": {
+   "A": "No insurable interest at inception",
+   "B": "Misstatement of age",
+   "C": "Fraud by the proposer",
+   "D": "Material non-disclosure of a fact asked about"
+  },
+  "answer": "B",
+  "explanation": "A misstated age is dealt with by adjusting the benefit, not by avoiding the contract. Fraud and material non-disclosure make the policy voidable, and lack of insurable interest makes it void."
+ },
+ {
+  "id": "INS203-039",
+  "topic": "3. Ingredients of a Valid Life Assurance Contract",
+  "question": "Under NIIRA s.60, receipt of the premium is:",
+  "options": {
+   "A": "optional for life policies but required for all others",
+   "B": "needed only for group life policies of employers",
+   "C": "required only within 90 days of the contract",
+   "D": "a condition precedent to a valid insurance contract"
+  },
+  "answer": "D",
+  "explanation": "Section 60 makes receipt of the premium a condition precedent to a valid contract: no premium, no cover. A premium paid to a broker counts as paid to the insurer."
+ },
+ {
+  "id": "INS203-040",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "The tendency of people who know they are higher risk to seek more life cover, or to hide facts, is called:",
+  "options": {
+   "A": "moral hazard",
+   "B": "retrocession",
+   "C": "anti-selection",
+   "D": "subrogation"
+  },
+  "answer": "C",
+  "explanation": "Anti-selection (adverse selection) is when higher-risk people buy more cover or conceal facts while low-risk people buy less. Underwriting guards against it."
+ },
+ {
+  "id": "INS203-041",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "Which is a main aim of life underwriting?",
+  "options": {
+   "A": "To replace the need for reassurance of large risks",
+   "B": "To avoid paying any death claims at all on the policies it issues",
+   "C": "To ensure every proposer pays exactly the same premium",
+   "D": "To achieve equity, so each person pays a premium fitting his risk"
+  },
+  "answer": "D",
+  "explanation": "Underwriting aims at equity between policyholders: premiums fit the risk, so healthy lives do not subsidise high-risk lives. It also protects the life fund and fights anti-selection."
+ },
+ {
+  "id": "INS203-042",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "Which underwriting decision is most suitable for a temporary or uncertain condition, such as recent major surgery?",
+  "options": {
+   "A": "Postpone",
+   "B": "Accept with a permanent exclusion",
+   "C": "Decline",
+   "D": "Accept at standard rates"
+  },
+  "answer": "A",
+  "explanation": "Postponement is used where a condition is temporary or its outcome uncertain; the person may reapply later."
+ },
+ {
+  "id": "INS203-043",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "Under the numerical rating system, a proposer has debits of +50 (blood pressure) and +25 (overweight) and a credit of −15 (good family history). The rating is:",
+  "options": {
+   "A": "150",
+   "B": "160",
+   "C": "175",
+   "D": "90"
+  },
+  "answer": "B",
+  "explanation": "A standard life is 100. Add debits and subtract credits: 100 + 50 + 25 − 15 = 160, i.e. 160% of standard mortality."
+ },
+ {
+  "id": "INS203-044",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "A ₦10,000,000 policy carries a lien (debt) of 50% in year 1 and 25% in year 2. What is paid on death in year 2?",
+  "options": {
+   "A": "₦10,000,000",
+   "B": "₦5,000,000",
+   "C": "₦2,500,000",
+   "D": "₦7,500,000"
+  },
+  "answer": "D",
+  "explanation": "A lien reduces the benefit on early death. In year 2 the reduction is 25%: ₦10,000,000 − 25% × ₦10,000,000 = ₦7,500,000. From year 3 the full ₦10,000,000 would be paid."
+ },
+ {
+  "id": "INS203-045",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "Charging a substandard life the premium for an older age is called:",
+  "options": {
+   "A": "a flat extra",
+   "B": "an exclusion",
+   "C": "age rating",
+   "D": "a lien"
+  },
+  "answer": "C",
+  "explanation": "Age rating accepts a substandard life by charging the premium of an older age. A flat extra is an amount per ₦1,000 sum assured; a lien reduces early death benefits; an exclusion removes a specific cause of death."
+ },
+ {
+  "id": "INS203-046",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "Which method best suits a proposer whose only extra risk is a hazardous sport such as diving?",
+  "options": {
+   "A": "A debt (lien) over the first 20 years",
+   "B": "Age rating, adding 20 years to his actual age",
+   "C": "Decline the proposal outright",
+   "D": "An exclusion of death from that activity"
+  },
+  "answer": "D",
+  "explanation": "An exclusion suits a specific extra hazard: the cover simply excludes death from that activity. A loading suits a general increase in risk."
+ },
+ {
+  "id": "INS203-047",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "Non-medical limits are usually:",
+  "options": {
+   "A": "set by the proposer on the proposal form",
+   "B": "the same for all ages and all sums assured",
+   "C": "higher for older lives and lower for younger lives",
+   "D": "higher for younger lives and lower for older lives"
+  },
+  "answer": "D",
+  "explanation": "Non-medical limits are the largest sums an office will accept without medical evidence. They are higher for younger lives because the risk of hidden illness rises with age."
+ },
+ {
+  "id": "INS203-048",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "A policy sold with a few yes-or-no health questions, no medical examination, smaller sums and somewhat higher premiums is a:",
+  "options": {
+   "A": "fully underwritten policy",
+   "B": "simplified issue policy",
+   "C": "group life policy",
+   "D": "guaranteed issue policy"
+  },
+  "answer": "B",
+  "explanation": "Simplified issue uses a short list of health questions, no medical and smaller sums assured, with higher premiums for the reduced information. Guaranteed issue asks no health questions at all."
+ },
+ {
+  "id": "INS203-049",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "How does a guaranteed issue (guaranteed acceptance) policy usually control anti-selection?",
+  "options": {
+   "A": "By requiring a full medical examination before acceptance",
+   "B": "By paying only a return of premiums on natural death in a waiting period",
+   "C": "By refusing everyone over 30 years of age at entry",
+   "D": "By asking for a full report from the proposer's doctor"
+  },
+  "answer": "B",
+  "explanation": "Guaranteed issue accepts everyone in the age band with no health questions, so it usually pays only a return of premiums or a reduced benefit for natural death during a waiting period, and premiums are high."
+ },
+ {
+  "id": "INS203-050",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "Financial underwriting is mainly concerned with:",
+  "options": {
+   "A": "whether the sum assured is reasonable against income and wealth",
+   "B": "the proposer's blood pressure and medical history",
+   "C": "the reassurer's treaty limits and the cedant's retention levels",
+   "D": "the proposer's hobbies and dangerous sports"
+  },
+  "answer": "A",
+  "explanation": "Financial underwriting compares the sum assured with income and wealth to detect over-insurance and moral hazard."
+ },
+ {
+  "id": "INS203-051",
+  "topic": "4. Risk Assessment and Underwriting in Life Assurance",
+  "question": "Which of these is a source of MEDICAL underwriting evidence?",
+  "options": {
+   "A": "The policy schedule issued at inception",
+   "B": "The bordereau sent to the reassurer",
+   "C": "The receipt for the first premium",
+   "D": "A report from the proposer's own doctor"
+  },
+  "answer": "D",
+  "explanation": "Medical evidence includes the proposal form's health answers, a medical examination, a report from the proposer's own doctor, special tests and supplementary questionnaires."
+ },
+ {
+  "id": "INS203-052",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "The part of a life policy that contains the insurer's promise to pay the sum assured on the stated event is the:",
+  "options": {
+   "A": "attestation",
+   "B": "operative clause",
+   "C": "schedule",
+   "D": "recital"
+  },
+  "answer": "B",
+  "explanation": "The operative clause is the insurer's promise to pay on death or maturity, on proof of the event and title. The recital states that the proposal is the basis of the contract; the attestation is the signature clause."
+ },
+ {
+  "id": "INS203-053",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "The recital (preamble) of a life policy states that:",
+  "options": {
+   "A": "the policy has been assigned to a named bank as loan security",
+   "B": "the sum assured is payable in yearly instalments to the family",
+   "C": "the insurer has reassured part of the risk with a reassurer",
+   "D": "the proposal is the basis of the contract and the premium is or will be paid"
+  },
+  "answer": "D",
+  "explanation": "The recital records that the proposer completed a proposal and declaration, which is the basis of the contract, and has paid or agreed to pay the premium."
+ },
+ {
+  "id": "INS203-054",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "Where an endorsement conflicts with the printed wording of a life policy:",
+  "options": {
+   "A": "the printed wording prevails",
+   "B": "the endorsement prevails",
+   "C": "NAICOM decides",
+   "D": "the policy is void"
+  },
+  "answer": "B",
+  "explanation": "An endorsement is a later written change attached to the policy, and it overrides the printed wording where they conflict."
+ },
+ {
+  "id": "INS203-055",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "After a life policy has started, the life assured develops diabetes. He must:",
+  "options": {
+   "A": "do nothing, as the duty of disclosure ended when the contract was made",
+   "B": "pay an extra premium automatically from the next due date",
+   "C": "surrender the policy and take out a fresh one, with full disclosure of it",
+   "D": "tell the insurer at once, or the policy becomes void"
+  },
+  "answer": "A",
+  "explanation": "The duty of disclosure ends when the contract is made (it revives only at alteration or reinstatement), so a new illness after inception need not be reported."
+ },
+ {
+  "id": "INS203-056",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "A ₦40,000 premium is due on 1 March with 30 days of grace. The life assured dies on 20 March without paying. Sum assured ₦4,000,000. The claim is:",
+  "options": {
+   "A": "₦3,960,000",
+   "B": "₦4,040,000",
+   "C": "₦4,000,000",
+   "D": "Nothing, the policy lapsed"
+  },
+  "answer": "A",
+  "explanation": "Cover continues during the days of grace; the claim is paid less the unpaid premium: ₦4,000,000 − ₦40,000 = ₦3,960,000."
+ },
+ {
+  "id": "INS203-057",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "A non-forfeiture option in which the insurer lends the unpaid premium against the surrender value to keep full cover in force is:",
+  "options": {
+   "A": "an automatic premium loan",
+   "B": "a surrender",
+   "C": "a paid-up policy",
+   "D": "reinstatement"
+  },
+  "answer": "A",
+  "explanation": "An automatic premium loan uses the policy's cash value to pay the missed premium as a loan, keeping full cover in force."
+ },
+ {
+  "id": "INS203-058",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "To reinstate (revive) a lapsed policy, the policyholder usually must:",
+  "options": {
+   "A": "wait until the maturity date, when the cover restarts by itself",
+   "B": "pay the arrears, usually with interest, and show good health",
+   "C": "only sign a discharge form, with no payment or evidence",
+   "D": "take out a new policy at the original premium rate"
+  },
+  "answer": "B",
+  "explanation": "Reinstatement within the permitted period needs payment of the arrears, usually with interest, and satisfactory evidence of health."
+ },
+ {
+  "id": "INS203-059",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "Which is the main reason surrender values are low in the early years of a policy?",
+  "options": {
+   "A": "Early premiums go to meet initial expenses such as commission",
+   "B": "Bonuses already added are deducted from the value",
+   "C": "The life assured is younger, so the risk is lower",
+   "D": "NAICOM fixes them at zero for the first ten years of every policy"
+  },
+  "answer": "A",
+  "explanation": "Early premiums pay initial expenses (commission, underwriting, medical fees, set-up costs) and the cost of cover already given, so little cash value has built up."
+ },
+ {
+  "id": "INS203-060",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "Which type of policy usually has NO surrender value?",
+  "options": {
+   "A": "Term assurance",
+   "B": "With-profits endowment",
+   "C": "Endowment",
+   "D": "Whole life"
+  },
+  "answer": "A",
+  "explanation": "Term assurance is pure protection with no savings element, so it usually has no surrender value."
+ },
+ {
+  "id": "INS203-061",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "A policy's surrender value is ₦1,500,000. There is a policy loan of ₦400,000 with ₦50,000 interest. What net cash is paid on surrender?",
+  "options": {
+   "A": "₦1,100,000",
+   "B": "₦1,500,000",
+   "C": "₦1,050,000",
+   "D": "₦1,950,000"
+  },
+  "answer": "C",
+  "explanation": "The loan and its interest are deducted from the surrender value: ₦1,500,000 − ₦400,000 − ₦50,000 = ₦1,050,000."
+ },
+ {
+  "id": "INS203-062",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "A 20-year endowment (₦2,000,000, yearly premiums) becomes paid-up after 8 premiums, with ₦240,000 bonuses already attached. Using the proportionate method, what is payable at maturity?",
+  "options": {
+   "A": "₦800,000",
+   "B": "₦1,200,000",
+   "C": "₦2,240,000",
+   "D": "₦1,040,000"
+  },
+  "answer": "D",
+  "explanation": "Paid-up sum assured = ₦2,000,000 × 8 ÷ 20 = ₦800,000. Attached bonuses are kept: ₦800,000 + ₦240,000 = ₦1,040,000. ₦800,000 alone ignores the attached bonuses."
+ },
+ {
+  "id": "INS203-063",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "60 monthly premiums have been paid out of 180 payable on a ₦3,000,000 endowment. The proportionate paid-up sum assured (ignoring bonuses) is:",
+  "options": {
+   "A": "₦1,800,000",
+   "B": "₦1,000,000",
+   "C": "₦600,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "B",
+  "explanation": "Paid-up sum assured = ₦3,000,000 × 60 ÷ 180 = ₦1,000,000, i.e. one-third of the sum assured, because 60 of the 180 premiums have been paid."
+ },
+ {
+  "id": "INS203-064",
+  "topic": "5. Policy Documentation and Administration",
+  "question": "What is the difference between a lapsed policy and a paid-up policy?",
+  "options": {
+   "A": "A lapsed policy pays its full surrender value automatically at once",
+   "B": "A lapsed policy has no cover; a paid-up policy keeps reduced cover",
+   "C": "There is no difference; both end all cover at once",
+   "D": "A paid-up policy pays more than the original sum assured"
+  },
+  "answer": "B",
+  "explanation": "A lapsed policy has ended and gives no cover. A paid-up policy stays in force for a reduced sum assured on the original claim event, with no further premiums."
+ },
+ {
+  "id": "INS203-065",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "When a life policy is assigned, which of the following changes?",
+  "options": {
+   "A": "The ownership of the policy rights",
+   "B": "The life assured",
+   "C": "The date of birth recorded on the policy",
+   "D": "The insurer"
+  },
+  "answer": "A",
+  "explanation": "Assignment transfers the ownership (rights and benefits) of the policy from the assignor to the assignee. The life assured does not change."
+ },
+ {
+  "id": "INS203-066",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "Under NIIRA s.72(1), an assignee cannot sue for the policy money unless:",
+  "options": {
+   "A": "the assignor has died and probate has been granted",
+   "B": "the policy has matured and the insurer has paid the assignor",
+   "C": "written notice of the assignment's date and purport is given to the insurer",
+   "D": "NAICOM has approved the assignment in writing in advance"
+  },
+  "answer": "C",
+  "explanation": "Section 72(1) requires written notice of the date and purport of the assignment, given to the insurer at its principal business address, before the assignee can sue."
+ },
+ {
+  "id": "INS203-067",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "Ola assigns his policy to Bank A on 1 May and to Bank B on 10 May. The insurer receives Bank B's notice on 12 May and Bank A's on 20 May. Who has priority?",
+  "options": {
+   "A": "Bank A, because its assignment was made first",
+   "B": "Neither, because a policy cannot be assigned twice",
+   "C": "They share equally",
+   "D": "Bank B, because its notice was received first"
+  },
+  "answer": "D",
+  "explanation": "Under NIIRA s.72(2) the date on which the insurer receives notice decides priority between assignees, so Bank B ranks first even though its assignment was later."
+ },
+ {
+  "id": "INS203-068",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "Under NIIRA s.73, the insurer's acknowledgement of a notice of assignment is:",
+  "options": {
+   "A": "a new contract of insurance made with the assignee",
+   "B": "optional and of no legal effect at all",
+   "C": "a form of reassurance of the assigned policy",
+   "D": "conclusive evidence that the notice was received"
+  },
+  "answer": "D",
+  "explanation": "Section 73 requires the insurer to acknowledge the notice, and the acknowledgement is conclusive evidence of receipt."
+ },
+ {
+  "id": "INS203-069",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "Under NIIRA s.71, an assignee of a life policy:",
+  "options": {
+   "A": "gets a better title than the assignor",
+   "B": "must be a bank",
+   "C": "takes no better title than the assignor",
+   "D": "cannot be affected by the assignor's non-disclosure"
+  },
+  "answer": "C",
+  "explanation": "An assignee may sue for the policy money but takes no better title than the assignor, so if the policy could be avoided against the assignor (for example for non-disclosure) it can be avoided against the assignee."
+ },
+ {
+  "id": "INS203-070",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "A bank takes a life policy as security for a loan, with a promise to transfer it back when the loan is repaid. This is:",
+  "options": {
+   "A": "assignment by operation of law",
+   "B": "a conditional (collateral) assignment",
+   "C": "a discretionary trust",
+   "D": "an absolute assignment"
+  },
+  "answer": "B",
+  "explanation": "A conditional assignment passes rights only as security; it includes a proviso for reassignment when the loan is repaid."
+ },
+ {
+  "id": "INS203-071",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "A borrower dies owing ₦3,000,000 to a lender holding a conditional assignment of his ₦5,000,000 policy. How is the ₦5,000,000 shared?",
+  "options": {
+   "A": "Lender ₦2,000,000; estate ₦3,000,000",
+   "B": "Lender ₦3,000,000; estate ₦2,000,000",
+   "C": "Lender ₦5,000,000; estate nil",
+   "D": "Estate ₦5,000,000; lender nil"
+  },
+  "answer": "B",
+  "explanation": "Under a conditional assignment the lender takes only what it is owed, ₦3,000,000, and the balance of ₦5,000,000 − ₦3,000,000 = ₦2,000,000 goes to the borrower's estate."
+ },
+ {
+  "id": "INS203-072",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "On the death of a policyholder who has not assigned the policy or placed it in trust, the policy rights pass to his personal representatives by:",
+  "options": {
+   "A": "absolute assignment",
+   "B": "a flexible trust",
+   "C": "assignment by operation of law",
+   "D": "conditional assignment"
+  },
+  "answer": "C",
+  "explanation": "Assignment by operation of law happens automatically: on death the rights pass to the personal representatives; on bankruptcy, to the trustee in bankruptcy."
+ },
+ {
+  "id": "INS203-073",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "Which is a main advantage of writing a life policy in trust?",
+  "options": {
+   "A": "Trustees can claim quickly without waiting for probate or administration",
+   "B": "The premium becomes fully tax-free for the policyholder",
+   "C": "The life assured's cover can never lapse for non-payment",
+   "D": "The insurer pays double the sum assured on any death claim made by trustees"
+  },
+  "answer": "A",
+  "explanation": "A trust lets trustees claim with the death certificate and their own proof of title, without waiting for the estate to be administered; the money also stays outside the estate and away from its creditors."
+ },
+ {
+  "id": "INS203-074",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "In a life assurance trust, the person who creates the trust is the:",
+  "options": {
+   "A": "settlor",
+   "B": "trustee",
+   "C": "beneficiary",
+   "D": "assignee"
+  },
+  "answer": "A",
+  "explanation": "The settlor (usually the policyholder) creates the trust; trustees hold the policy; beneficiaries benefit from it."
+ },
+ {
+  "id": "INS203-075",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "A trust in which the beneficiaries and their shares are fixed at the start and cannot be changed is a(n):",
+  "options": {
+   "A": "flexible trust",
+   "B": "absolute (bare) trust",
+   "C": "discretionary trust",
+   "D": "statutory reassurance"
+  },
+  "answer": "B",
+  "explanation": "An absolute (bare) trust fixes the beneficiaries and their shares at the outset. A flexible trust has a power of appointment, and a discretionary trust lets trustees decide who benefits and how much."
+ },
+ {
+  "id": "INS203-076",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "Under NIIRA s.68(3), a group life assurance policy must state:",
+  "options": {
+   "A": "the NAICOM chairman as trustee for the employees",
+   "B": "the reassurer as beneficiary and the employer as payer",
+   "C": "the employer as trustee and the employees as lives assured",
+   "D": "the employees as trustees and the employer as life assured"
+  },
+  "answer": "C",
+  "explanation": "Section 68(3) requires a group life policy to state clearly the employer as trustee and the employees as the lives assured."
+ },
+ {
+  "id": "INS203-077",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "Which is a duty of a trustee of a life policy trust?",
+  "options": {
+   "A": "To ignore the trust deed whenever it is inconvenient",
+   "B": "To make a personal profit from the trust money",
+   "C": "To change the life assured whenever the trustees wish",
+   "D": "To act in the beneficiaries' best interests and keep proper records"
+  },
+  "answer": "D",
+  "explanation": "Trustees must follow the trust deed, act in the beneficiaries' best interests, be impartial, avoid personal profit, claim promptly, invest prudently and keep records."
+ },
+ {
+  "id": "INS203-078",
+  "topic": "6. Assignment and Trusts in Life Assurance",
+  "question": "A minor named as beneficiary of a life policy cannot give the insurer a valid receipt. This is one reason for:",
+  "options": {
+   "A": "assigning the policy to a bank as security",
+   "B": "surrendering the policy for its cash value",
+   "C": "making the policy paid-up until the minor reaches 18",
+   "D": "appointing trustees to hold the money for the minor"
+  },
+  "answer": "D",
+  "explanation": "Trustees can give a valid discharge and hold and invest the money for the minor until he or she comes of age."
+ },
+ {
+  "id": "INS203-079",
+  "topic": "7. Life Reassurance",
+  "question": "In life reassurance, the direct life office that passes part of its risk to another insurer is the:",
+  "options": {
+   "A": "reassurer",
+   "B": "policyholder",
+   "C": "ceding office (cedant)",
+   "D": "retrocessionaire"
+  },
+  "answer": "C",
+  "explanation": "The ceding office (cedant) passes part of its risk to the reassurer. A retrocessionaire reinsures the reassurer."
+ },
+ {
+  "id": "INS203-080",
+  "topic": "7. Life Reassurance",
+  "question": "The amount of risk a life office keeps for its own account on any one life is its:",
+  "options": {
+   "A": "retrocession",
+   "B": "cession",
+   "C": "retention",
+   "D": "bordereau"
+  },
+  "answer": "C",
+  "explanation": "Retention is the amount kept by the ceding office; the part passed on is the cession."
+ },
+ {
+  "id": "INS203-081",
+  "topic": "7. Life Reassurance",
+  "question": "A ₦50,000,000 policy holds a reserve of ₦8,000,000. What is the sum at risk?",
+  "options": {
+   "A": "₦42,000,000",
+   "B": "₦58,000,000",
+   "C": "₦50,000,000",
+   "D": "₦8,000,000"
+  },
+  "answer": "A",
+  "explanation": "Sum at risk = sum assured − policy reserve = ₦50,000,000 − ₦8,000,000 = ₦42,000,000."
+ },
+ {
+  "id": "INS203-082",
+  "topic": "7. Life Reassurance",
+  "question": "If a reassurer fails, the ceding office:",
+  "options": {
+   "A": "passes the claim to NAICOM",
+   "B": "is released from the policy",
+   "C": "must still pay the policyholder in full",
+   "D": "pays only its retention"
+  },
+  "answer": "C",
+  "explanation": "The policyholder's contract is only with the original insurer, so the ceding office must still pay in full even if the reassurer cannot pay its share."
+ },
+ {
+  "id": "INS203-083",
+  "topic": "7. Life Reassurance",
+  "question": "Which of these is a reason a life office buys reassurance?",
+  "options": {
+   "A": "To transfer its policyholders' contracts to the reassurer",
+   "B": "To accept sums assured larger than it could carry alone",
+   "C": "To avoid paying tax on the premiums it receives",
+   "D": "To stop the need for its own underwriting"
+  },
+  "answer": "B",
+  "explanation": "Reassurance gives capacity to accept large sums assured; it also spreads risk, stabilises results, gives catastrophe protection and brings technical and financial support."
+ },
+ {
+  "id": "INS203-084",
+  "topic": "7. Life Reassurance",
+  "question": "Africa Re (African Reinsurance Corporation) is headquartered in:",
+  "options": {
+   "A": "Johannesburg",
+   "B": "Lagos",
+   "C": "Accra",
+   "D": "Nairobi"
+  },
+  "answer": "B",
+  "explanation": "Africa Re (African Reinsurance Corporation) is a regional reinsurer headquartered in Lagos. Other regional and national reinsurers include Nigeria Re, Continental Reinsurance and WAICA Re."
+ },
+ {
+  "id": "INS203-085",
+  "topic": "7. Life Reassurance",
+  "question": "Under NIIRA 2025 s.204, domestic risks may be placed with foreign insurers or reinsurers:",
+  "options": {
+   "A": "never, even when local capacity is exhausted",
+   "B": "freely at any time, without telling NAICOM",
+   "C": "only through brokers registered abroad, without any NAICOM approval",
+   "D": "only after local capacity is used up, and with NAICOM approval"
+  },
+  "answer": "D",
+  "explanation": "Section 204 allows foreign placement only after local capacity is fully utilised and with the approval of NAICOM."
+ },
+ {
+  "id": "INS203-086",
+  "topic": "7. Life Reassurance",
+  "question": "Reassurance in which each risk is offered individually and the reassurer is free to accept or decline is:",
+  "options": {
+   "A": "treaty",
+   "B": "quota share",
+   "C": "stop loss",
+   "D": "facultative"
+  },
+  "answer": "D",
+  "explanation": "Facultative reassurance is arranged case by case, with both sides free to decide. Under a treaty the cedant must cede and the reassurer must accept within agreed limits."
+ },
+ {
+  "id": "INS203-087",
+  "topic": "7. Life Reassurance",
+  "question": "Under a facultative-obligatory arrangement:",
+  "options": {
+   "A": "the reassurer chooses which risks to take from the cedant",
+   "B": "the cedant may choose to cede, but if it does, the reassurer must accept",
+   "C": "only catastrophe losses are covered",
+   "D": "both sides are free to decide"
+  },
+  "answer": "B",
+  "explanation": "Facultative-obligatory gives the cedant the choice; once it cedes a risk within the terms, the reassurer is bound to accept it."
+ },
+ {
+  "id": "INS203-088",
+  "topic": "7. Life Reassurance",
+  "question": "Under a 40% quota share treaty, how much of a ₦10,000,000 policy does the cedant keep?",
+  "options": {
+   "A": "₦10,000,000",
+   "B": "₦400,000",
+   "C": "₦4,000,000",
+   "D": "₦6,000,000"
+  },
+  "answer": "D",
+  "explanation": "The reassurer takes 40% × ₦10,000,000 = ₦4,000,000, so the cedant keeps ₦10,000,000 − ₦4,000,000 = ₦6,000,000. Premiums and claims are shared in the same proportions."
+ },
+ {
+  "id": "INS203-089",
+  "topic": "7. Life Reassurance",
+  "question": "A surplus treaty has a retention of ₦5,000,000 and 9 lines. What is the total capacity for one life (retention plus treaty)?",
+  "options": {
+   "A": "₦45,000,000",
+   "B": "₦9,000,000",
+   "C": "₦14,000,000",
+   "D": "₦50,000,000"
+  },
+  "answer": "D",
+  "explanation": "Treaty capacity = 9 × ₦5,000,000 = ₦45,000,000. Total = ₦5,000,000 + ₦45,000,000 = ₦50,000,000."
+ },
+ {
+  "id": "INS203-090",
+  "topic": "7. Life Reassurance",
+  "question": "A surplus treaty has a retention of ₦5,000,000 and 9 lines. How is a ₦30,000,000 policy shared?",
+  "options": {
+   "A": "Cedant ₦30,000,000; nothing ceded",
+   "B": "Cedant ₦5,000,000; reassurer ₦25,000,000",
+   "C": "Cedant ₦3,000,000; reassurer ₦27,000,000",
+   "D": "Cedant ₦15,000,000; reassurer ₦15,000,000"
+  },
+  "answer": "B",
+  "explanation": "The cedant keeps its retention of ₦5,000,000 and the surplus of ₦30,000,000 − ₦5,000,000 = ₦25,000,000 goes to the reassurer, which is within the ₦45,000,000 treaty limit."
+ },
+ {
+  "id": "INS203-091",
+  "topic": "7. Life Reassurance",
+  "question": "Under a surplus treaty with a ₦50,000,000 total capacity, a ₦65,000,000 policy is accepted. How should the extra ₦15,000,000 be handled?",
+  "options": {
+   "A": "It is automatically covered by the treaty",
+   "B": "The policy is void",
+   "C": "It is paid by NAICOM",
+   "D": "It must be placed facultatively (or retained)"
+  },
+  "answer": "D",
+  "explanation": "Only ₦50,000,000 is covered by retention plus treaty; the excess of ₦65,000,000 − ₦50,000,000 = ₦15,000,000 needs facultative placement."
+ },
+ {
+  "id": "INS203-092",
+  "topic": "7. Life Reassurance",
+  "question": "On the risk premium basis of life reassurance, the reassurer:",
+  "options": {
+   "A": "pays only catastrophe claims",
+   "B": "covers only the sum at risk in return for a yearly risk premium",
+   "C": "buys units in the cedant's fund",
+   "D": "shares the policy on exactly the original terms and holds a share of the reserve"
+  },
+  "answer": "B",
+  "explanation": "On the risk premium basis the reassurer covers the sum at risk for a yearly risk premium; the cedant keeps the reserves. On original terms (coinsurance) the reassurer shares the policy on the same terms and holds its share of the reserve."
+ },
+ {
+  "id": "INS203-093",
+  "topic": "7. Life Reassurance",
+  "question": "Lists sent periodically by the cedant to the reassurer showing risks ceded, premiums and claims are called:",
+  "options": {
+   "A": "bordereaux",
+   "B": "endorsements",
+   "C": "discharge vouchers",
+   "D": "statutory declarations"
+  },
+  "answer": "A",
+  "explanation": "Bordereaux are periodic lists of risks ceded, premiums due and claims, used in reassurance administration and accounting."
+ },
+ {
+  "id": "INS203-094",
+  "topic": "7. Life Reassurance",
+  "question": "In handling a reassured death claim, the usual order is:",
+  "options": {
+   "A": "the reassurer pays the family directly, then bills the cedant",
+   "B": "NAICOM pays the family and recovers from both companies",
+   "C": "the family claims separately from the cedant and from the reassurer for each share",
+   "D": "the cedant pays the claimant in full, then recovers the reassurer's share"
+  },
+  "answer": "D",
+  "explanation": "The cedant handles the claim under its own policy, notifies the reassurer (promptly for large claims), pays the claimant in full and then recovers the reassurer's share."
+ },
+ {
+  "id": "INS203-095",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "A maturity claim arises when:",
+  "options": {
+   "A": "the life assured survives to the end of an endowment's term",
+   "B": "the life assured dies during the term of the endowment policy",
+   "C": "the policyholder cancels the policy for cash",
+   "D": "the policy lapses for non-payment of premiums"
+  },
+  "answer": "A",
+  "explanation": "A maturity claim is made when the life assured survives to the end of the term of an endowment (or pure endowment). Cancelling for cash is a surrender."
+ },
+ {
+  "id": "INS203-096",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "Where a deceased policyholder left a will and the policy was not assigned or in trust, title to the policy money is usually proved by:",
+  "options": {
+   "A": "a discharge voucher",
+   "B": "probate",
+   "C": "a bordereau",
+   "D": "letters of administration"
+  },
+  "answer": "B",
+  "explanation": "Personal representatives prove title with probate where there is a will, or letters of administration where there is no will."
+ },
+ {
+  "id": "INS203-097",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "A with-profits whole life policy: sum assured ₦6,000,000; reversionary bonuses ₦1,800,000; terminal bonus ₦300,000; policy loan and interest ₦900,000; unpaid premium ₦60,000. The death claim is:",
+  "options": {
+   "A": "₦6,000,000",
+   "B": "₦7,200,000",
+   "C": "₦8,100,000",
+   "D": "₦7,140,000"
+  },
+  "answer": "D",
+  "explanation": "Claim = sum assured + bonuses − loans and interest − unpaid premiums = ₦6,000,000 + ₦1,800,000 + ₦300,000 − ₦900,000 − ₦60,000 = ₦7,140,000."
+ },
+ {
+  "id": "INS203-098",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "Under NIIRA 2025 s.210, an admitted claim must be settled within:",
+  "options": {
+   "A": "6 months of maturity",
+   "B": "30 days of notification",
+   "C": "60 days of notification",
+   "D": "90 days of the death"
+  },
+  "answer": "C",
+  "explanation": "Section 210(3) requires an admitted claim to be settled within 60 days of notification."
+ },
+ {
+  "id": "INS203-099",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "Under NIIRA s.210, an insurer that declines liability on a claim must:",
+  "options": {
+   "A": "refund all the premiums paid, with interest added",
+   "B": "say nothing, and wait for the claimant to go to court",
+   "C": "refer the claim to the reassurer for a final and binding decision",
+   "D": "give written reasons within 60 days of the claim being delivered"
+  },
+  "answer": "D",
+  "explanation": "Section 210(6) requires a written statement of reasons within 60 days where the insurer declines liability or the documents are incomplete."
+ },
+ {
+  "id": "INS203-100",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "A life insurer that fails to settle a claim within the NIIRA time limit is liable to:",
+  "options": {
+   "A": "a warning letter from NAICOM only, with no fine",
+   "B": "pay double the sum assured to the claimant as a statutory penalty",
+   "C": "a ₦500,000 penalty, plus the claim with monthly compound interest",
+   "D": "loss of its licence automatically, without any hearing"
+  },
+  "answer": "C",
+  "explanation": "Section 210(7) imposes a ₦500,000 penalty and requires the claim to be paid with monthly compound interest at the prevailing bank rate."
+ },
+ {
+  "id": "INS203-101",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "Under NIIRA s.210, if a claim remains unpaid, the insured may ask NAICOM to pay it from the insurer's:",
+  "options": {
+   "A": "Policyholders Protection Fund levy",
+   "B": "share capital account at a commercial bank",
+   "C": "statutory deposit",
+   "D": "reassurance recoveries"
+  },
+  "answer": "C",
+  "explanation": "Section 210(2) lets the insured refer an unpaid claim to the Commission for payment out of the insurer's statutory deposit."
+ },
+ {
+  "id": "INS203-102",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "A healthy person takes the medical examination in place of the proposer. This life assurance fraud is called:",
+  "options": {
+   "A": "impersonation",
+   "B": "retrocession",
+   "C": "layering",
+   "D": "backdating"
+  },
+  "answer": "A",
+  "explanation": "Impersonation at the medical hides the real proposer's health, so the policy is obtained by fraud."
+ },
+ {
+  "id": "INS203-103",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "Which of the following is a red flag that a death claim should be investigated?",
+  "options": {
+   "A": "The named beneficiary is the life assured's spouse of many years",
+   "B": "The policy has been in force for 25 years without a claim",
+   "C": "Premiums were always paid on time by monthly direct debit",
+   "D": "Death soon after inception, with a sum assured far above income"
+  },
+  "answer": "D",
+  "explanation": "Early death, a sum assured out of line with income, several recent policies and a recent change to an unrelated beneficiary are classic warning signs. Red flags call for investigation, not automatic rejection."
+ },
+ {
+  "id": "INS203-104",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "In money laundering, moving funds through many transactions to hide their source is called:",
+  "options": {
+   "A": "integration",
+   "B": "underwriting",
+   "C": "layering",
+   "D": "placement"
+  },
+  "answer": "C",
+  "explanation": "The three stages are placement (into the system), layering (many transactions to hide the source) and integration (back as apparently clean money)."
+ },
+ {
+  "id": "INS203-105",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "Under the Money Laundering (Prevention and Prohibition) Act 2022, a suspicious transaction must be reported to the:",
+  "options": {
+   "A": "Central Bank of Nigeria only",
+   "B": "Federal High Court",
+   "C": "Nigerian Financial Intelligence Unit (NFIU)",
+   "D": "Nigeria Data Protection Commission"
+  },
+  "answer": "C",
+  "explanation": "Section 7 requires a financial institution to report a suspicious transaction to the NFIU immediately, and in writing within 24 hours of the transaction."
+ },
+ {
+  "id": "INS203-106",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "Under the MLPPA 2022, records of transactions must be kept for at least:",
+  "options": {
+   "A": "ten years",
+   "B": "one year",
+   "C": "three years",
+   "D": "five years"
+  },
+  "answer": "D",
+  "explanation": "Section 8 requires records to be kept for at least five years after the transaction or after the business relationship ends."
+ },
+ {
+  "id": "INS203-107",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "Under the MLPPA 2022, the cash payment limit for an individual (other than through a financial institution) is:",
+  "options": {
+   "A": "₦20,000,000",
+   "B": "₦5,000,000",
+   "C": "₦10,000,000",
+   "D": "₦1,000,000"
+  },
+  "answer": "B",
+  "explanation": "Section 2 limits cash payments to ₦5,000,000 for an individual and ₦10,000,000 for a body corporate, except through a financial institution."
+ },
+ {
+  "id": "INS203-108",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "An insurance employee warns a customer that a suspicious transaction report has been filed about him. This is the offence of:",
+  "options": {
+   "A": "tipping off",
+   "B": "anti-selection",
+   "C": "layering",
+   "D": "impersonation"
+  },
+  "answer": "A",
+  "explanation": "Section 19 of the MLPPA 2022 makes it an offence to warn the owner of the funds that a report has been made (tipping off)."
+ },
+ {
+  "id": "INS203-109",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "The NIIRA 2025 Insurance Policyholders Protection Fund is financed mainly by:",
+  "options": {
+   "A": "0.25% of insurers' and reinsurers' gross premium income",
+   "B": "deductions from claims paid to policyholders",
+   "C": "annual grants from the federal government",
+   "D": "fines collected by the FCCPC from insurers"
+  },
+  "answer": "A",
+  "explanation": "Section 212 funds it with 0.25% of each insurer's and reinsurer's gross premium income; it helps resolve insurer distress and pays admitted claims left unpaid by insolvency or licence cancellation."
+ },
+ {
+  "id": "INS203-110",
+  "topic": "8. Claims and Consumer Protection",
+  "question": "Under NIIRA s.209, inducing a person to take out insurance by a misleading or false statement, promise or forecast is:",
+  "options": {
+   "A": "a matter for the reassurer",
+   "B": "allowed if the agent believes it",
+   "C": "only a breach of contract",
+   "D": "an offence"
+  },
+  "answer": "D",
+  "explanation": "Section 209 makes misleading inducement an offence, punishable by a fine, imprisonment or both. It protects consumers against mis-selling."
+ },
+ {
+  "id": "INS203-111",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "The UK Insurance Companies Act 1982 has been:",
+  "options": {
+   "A": "repealed and replaced by the Nigerian Insurance Act 2003",
+   "B": "repealed and replaced by the Financial Services and Markets Act 2000",
+   "C": "repealed and replaced by the Data Protection Act 2018",
+   "D": "amended several times, and it is still the main UK insurance law today"
+  },
+  "answer": "B",
+  "explanation": "The Insurance Companies Act 1982 was repealed on 1 December 2001, when the Financial Services and Markets Act 2000 took over the regulation of insurers."
+ },
+ {
+  "id": "INS203-112",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "Which of these was a provision of the Insurance Companies Act 1982?",
+  "options": {
+   "A": "Long-term business assets and liabilities had to be kept separate",
+   "B": "Insurers could freely combine life funds with motor and other claims",
+   "C": "Life policies needed no insurable interest at all",
+   "D": "Every life policy had to be sold online or by post"
+  },
+  "answer": "A",
+  "explanation": "The ICA 1982 required the separation of long-term (life) business assets and liabilities, alongside authorisation, an appointed actuary, solvency margins, intervention powers and conduct rules."
+ },
+ {
+  "id": "INS203-113",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "Under the Insurance Companies Act 1982, buyers of long-term policies received a statutory notice and:",
+  "options": {
+   "A": "an automatic annuity",
+   "B": "a guaranteed bonus",
+   "C": "a free medical",
+   "D": "a right to withdraw (cancel)"
+  },
+  "answer": "D",
+  "explanation": "The Insurance Companies Act 1982 required a statutory notice to buyers of long-term policies and gave them a right to withdraw (cancel) from the transaction."
+ },
+ {
+  "id": "INS203-114",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "The Policyholders Protection Act 1975 set up the Policyholders Protection Board, which for long-term (life) policies of a failed authorised insurer secured:",
+  "options": {
+   "A": "90% of benefits",
+   "B": "100% of benefits",
+   "C": "nothing",
+   "D": "50% of benefits"
+  },
+  "answer": "A",
+  "explanation": "For long-term policies the Board secured 90% of the benefits; it secured the full amount only for compulsory insurances such as third-party motor."
+ },
+ {
+  "id": "INS203-115",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "The UK Policyholders Protection Board has been replaced by the:",
+  "options": {
+   "A": "Financial Services Compensation Scheme",
+   "B": "Securities and Investments Board",
+   "C": "Financial Ombudsman Service",
+   "D": "Information Commissioner"
+  },
+  "answer": "A",
+  "explanation": "Compensation for customers of failed firms now comes from the Financial Services Compensation Scheme, set up under FSMA 2000 and operating from 2001."
+ },
+ {
+  "id": "INS203-116",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "Under the UK Financial Services Act 1986, the body at the top of the regulatory system was the:",
+  "options": {
+   "A": "Insurance Ombudsman Bureau",
+   "B": "Policyholders Protection Board",
+   "C": "Securities and Investments Board (SIB)",
+   "D": "Financial Conduct Authority"
+  },
+  "answer": "C",
+  "explanation": "The 1986 Act set up a two-tier system: the Securities and Investments Board at the top, with self-regulating organisations below it."
+ },
+ {
+  "id": "INS203-117",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "LAUTRO, a self-regulating organisation under the Financial Services Act 1986, regulated the marketing of:",
+  "options": {
+   "A": "banking deposits and loans",
+   "B": "motor and household insurance",
+   "C": "marine cargo and aviation",
+   "D": "life assurance and unit trusts"
+  },
+  "answer": "D",
+  "explanation": "LAUTRO, the Life Assurance and Unit Trust Regulatory Organisation, regulated the marketing of life assurance and unit trusts."
+ },
+ {
+  "id": "INS203-118",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "In 2013, the UK Financial Services Authority was replaced by:",
+  "options": {
+   "A": "the Financial Conduct Authority and Prudential Regulation Authority",
+   "B": "the Securities and Investments Board (SIB) and LAUTRO",
+   "C": "the National Insurance Commission (NAICOM) of Nigeria",
+   "D": "the Insurance Ombudsman Bureau, revived as the main statutory regulator"
+  },
+  "answer": "A",
+  "explanation": "FSMA 2000 created the Financial Services Authority as the single regulator; in 2013 it was split into the FCA and the PRA."
+ },
+ {
+  "id": "INS203-119",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "The UK Data Protection Act 1998 has been replaced by:",
+  "options": {
+   "A": "the Financial Services Act 1986, as amended",
+   "B": "the Nigeria Data Protection Act 2023 and the NDPR",
+   "C": "the Data Protection Act 2018 and the GDPR (now UK GDPR)",
+   "D": "nothing; it is still fully in force in the UK"
+  },
+  "answer": "C",
+  "explanation": "The DPA 1998 was replaced in the UK by the Data Protection Act 2018 and the General Data Protection Regulation, now the UK GDPR."
+ },
+ {
+  "id": "INS203-120",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "Which of the following was one of the eight data protection principles of the UK Data Protection Act 1998?",
+  "options": {
+   "A": "Health data needs no special protection at all",
+   "B": "Personal data may be sold freely to buyers abroad",
+   "C": "Personal data must be adequate, relevant and not excessive",
+   "D": "Personal data may be kept forever, just in case"
+  },
+  "answer": "C",
+  "explanation": "The principles required data to be processed fairly and lawfully, for specified purposes, adequate, relevant and not excessive, accurate, not kept longer than necessary, processed in line with subjects' rights, secure, and not transferred outside the EEA without adequate protection."
+ },
+ {
+  "id": "INS203-121",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "The UK Insurance Ombudsman Bureau's awards were:",
+  "options": {
+   "A": "binding on the complainant only, and never on the insurer",
+   "B": "advisory only, and binding on neither party in any case",
+   "C": "binding on both the insurer and the policyholder, without any financial limit",
+   "D": "binding on the insurer only, up to £100,000, if the complainant accepted"
+  },
+  "answer": "D",
+  "explanation": "IOB awards bound the member insurer, up to £100,000, if the complainant accepted them; the complainant was not bound and could still go to court."
+ },
+ {
+  "id": "INS203-122",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "The Insurance Ombudsman Bureau began operating in 1981. Membership for insurers was:",
+  "options": {
+   "A": "compulsory by law",
+   "B": "limited to life offices",
+   "C": "limited to Lloyd's",
+   "D": "voluntary"
+  },
+  "answer": "D",
+  "explanation": "IOB membership was voluntary, though most insurers joined. Its successor, the Financial Ombudsman Service, is a single compulsory scheme under FSMA 2000."
+ },
+ {
+  "id": "INS203-123",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "Which law repealed the Nigerian Insurance Act 2003?",
+  "options": {
+   "A": "Money Laundering (Prevention and Prohibition) Act 2022",
+   "B": "Nigerian Insurance Industry Reform Act 2025",
+   "C": "National Insurance Commission Act 1997",
+   "D": "Federal Competition and Consumer Protection Act 2018"
+  },
+  "answer": "B",
+  "explanation": "Section 229 of NIIRA 2025 repealed the Insurance Act 2003 (Cap I17 LFN 2004). NAICOM was set up by the NAICOM Act 1997, which NIIRA did not repeal."
+ },
+ {
+  "id": "INS203-124",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "The Nigeria Data Protection Act 2023 established the:",
+  "options": {
+   "A": "Nigerian Financial Intelligence Unit",
+   "B": "Insurance Policyholders Protection Fund",
+   "C": "Nigeria Data Protection Commission",
+   "D": "FCCPC"
+  },
+  "answer": "C",
+  "explanation": "The NDPA 2023, signed on 12 June 2023, set up the Nigeria Data Protection Commission."
+ },
+ {
+  "id": "INS203-125",
+  "topic": "9. Regulatory Framework and Compliance",
+  "question": "Under NIIRA s.210(9), disputes arising from insurance contracts go to:",
+  "options": {
+   "A": "the Federal High Court or an insurance tribunal",
+   "B": "the Insurance Ombudsman Bureau in London",
+   "C": "the Information Commissioner's Office",
+   "D": "the FCCPC alone, as a consumer body"
+  },
+  "answer": "A",
+  "explanation": "Section 210(9) sends insurance contract disputes to the Federal High Court or an insurance tribunal. The IOB was a UK body."
+ },
+ {
+  "id": "INS203-126",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "The system that holds every policy's details and processes alterations, assignments and beneficiary changes is the:",
+  "options": {
+   "A": "underwriting rules engine",
+   "B": "policy administration system",
+   "C": "reassurance bordereau",
+   "D": "customer relationship management system"
+  },
+  "answer": "B",
+  "explanation": "The policy administration system is the core record of each policy and processes changes to it. A CRM system manages interactions with customers."
+ },
+ {
+  "id": "INS203-127",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "Which is a benefit of a central database in a life office?",
+  "options": {
+   "A": "It removes the need for any data security controls or audits",
+   "B": "It makes the quality of the stored data irrelevant to the life office",
+   "C": "A single customer view, with all one customer's policies together",
+   "D": "The same data must be re-entered separately in each department"
+  },
+  "answer": "C",
+  "explanation": "A central database means data is entered once and shared, gives a single customer view, speeds reporting and allows controlled access."
+ },
+ {
+  "id": "INS203-128",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "A life office uses software to record every interaction with customers, track complaints and spot policies at risk of lapse. This is a:",
+  "options": {
+   "A": "reassurance bordereau",
+   "B": "automated underwriting rules engine",
+   "C": "policy administration system",
+   "D": "customer relationship management (CRM) system"
+  },
+  "answer": "D",
+  "explanation": "A CRM system records and manages every customer interaction, supporting leads, service, complaints, cross-selling, retention and segmentation."
+ },
+ {
+  "id": "INS203-129",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "Offering an annuity to a customer whose endowment is about to mature is an example of using CRM for:",
+  "options": {
+   "A": "reassurance",
+   "B": "cross-selling",
+   "C": "underwriting",
+   "D": "fraud detection"
+  },
+  "answer": "B",
+  "explanation": "Cross-selling offers a further product to an existing customer at the right life event, here reinvesting a maturity value into an annuity."
+ },
+ {
+  "id": "INS203-130",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "In digital underwriting, simple clean cases accepted instantly without a human underwriter are handled by:",
+  "options": {
+   "A": "straight-through processing",
+   "B": "facultative reassurance",
+   "C": "tele-underwriting",
+   "D": "a lien"
+  },
+  "answer": "A",
+  "explanation": "Straight-through processing lets the rules engine accept simple cases at once; complex or high-risk cases are referred to a human underwriter."
+ },
+ {
+  "id": "INS203-131",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "Online application questions where a \"yes\" answer opens further follow-up questions are called:",
+  "options": {
+   "A": "reflexive (dynamic) questions",
+   "B": "red flags",
+   "C": "operative clauses",
+   "D": "bordereaux"
+  },
+  "answer": "A",
+  "explanation": "Reflexive or dynamic questions adapt to the applicant's answers, opening follow-ups only where needed."
+ },
+ {
+  "id": "INS203-132",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "Tele-underwriting means:",
+  "options": {
+   "A": "a trained interviewer asking the health questions by phone",
+   "B": "underwriting done by a reassurer's staff based abroad",
+   "C": "underwriting with no health questions asked at all",
+   "D": "sending the policy document to the client by phone text message"
+  },
+  "answer": "A",
+  "explanation": "In tele-underwriting a trained interviewer asks the health questions by phone, often in place of a paper form or a medical."
+ },
+ {
+  "id": "INS203-133",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "Under NIIRA 2025 s.201, carrying on web, internet or electronic-based insurance business requires:",
+  "options": {
+   "A": "approval from the NFIU",
+   "B": "no permission",
+   "C": "registration with the Nigeria Data Protection Commission only",
+   "D": "a licence from NAICOM"
+  },
+  "answer": "D",
+  "explanation": "Section 201 prohibits web, internet or electronic-based insurance business without a licence from the Commission, which issues regulations for it."
+ },
+ {
+  "id": "INS203-134",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "Which is a disadvantage of selling life assurance online?",
+  "options": {
+   "A": "Instant quotes for customers on almost any device, at any time",
+   "B": "Customers may buy without advice and choose the wrong product",
+   "C": "Availability 24 hours a day, seven days a week",
+   "D": "Lower distribution costs for the insurer and customer"
+  },
+  "answer": "B",
+  "explanation": "Online sales lack personal advice, so customers may buy unsuitable products or misunderstand questions; there are also fraud and cyber risks. Lower costs, round-the-clock access and instant quotes are advantages."
+ },
+ {
+  "id": "INS203-135",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "Which identification numbers must an individual give on a proposal form under NIIRA s.64, including for online sales?",
+  "options": {
+   "A": "TIN and passport number",
+   "B": "BVN and NIN",
+   "C": "Pension PIN only",
+   "D": "Voter's card and driver's licence"
+  },
+  "answer": "B",
+  "explanation": "Section 64 requires individuals' BVN and NIN on proposal forms; these support KYC and anti-money laundering checks online and offline."
+ },
+ {
+  "id": "INS203-136",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "Which of these is a cyber security control for an online life assurance platform?",
+  "options": {
+   "A": "Turning off backups",
+   "B": "Storing medical data in unprotected spreadsheets",
+   "C": "Sharing one password among all staff",
+   "D": "Two-factor login and encryption"
+  },
+  "answer": "D",
+  "explanation": "Encryption, strong passwords with two-factor login, firewalls, staff training, backups and a breach-response plan protect the platform and customers' data."
+ },
+ {
+  "id": "INS203-137",
+  "topic": "10. Information Technology in Life Assurance",
+  "question": "Selling a life policy online:",
+  "options": {
+   "A": "does not remove the duty of utmost good faith on either side",
+   "B": "means data protection law no longer applies",
+   "C": "removes the proposer's duty of utmost good faith",
+   "D": "means no premium is needed before cover starts"
+  },
+  "answer": "A",
+  "explanation": "Online selling changes the channel, not the law: the proposer must still answer truthfully, the insurer must describe the product fairly, s.60 still requires the premium before cover, and the NDPA 2023 still applies."
+ }
+]
