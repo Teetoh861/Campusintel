@@ -15,6 +15,9 @@ const { guideCopyPlans, guidePlans, guideRelink, guideRelinkV2 } = require('./st
 const { guideUpdatePlans, guideUpdateStateSql, guidesWithUpdates, publishedWithGuideUpdates } = require('./guide-updates.cjs')
 const { guideReplacementPlans, guidesWithReplacements, publishedWithGuideReplacements } = require('./guide-replacements.cjs')
 const { REVISION_ACTOR } = require('./official-banks.cjs')
+const { GUIDE_ACTOR } = require('./study-guides.cjs')
+const { GUIDE_REPLACEMENT_ACTOR } = require('./study-guides/replacements.cjs')
+const { finalPackGuidePlan, guidesWithFinalPack, publishedWithFinalPackGuides } = require('./guide-final-pack.cjs')
 const { GUIDE_UPDATE_MIGRATION } = require('./study-guides/updates.cjs')
 const { OWNER_RULE_MIGRATION, ownerRulePlan, publishedAfter, publishedBefore, publishedWithCopies,
   publishedWithLater } = require('./owner-rule.cjs')
@@ -59,6 +62,15 @@ function contentLayers(manifest = buildManifest()) {
   const v2 = later.filter(plan => plan.v2)
   assert.ok(v2.every(plan => plan.migration > GUIDE_UPDATE_MIGRATION), 'the v2 revisions follow the study guide updates')
   for (const plan of [...v2].sort((left, right) => left.migration < right.migration ? -1 : 1)) {
+    // A revision of wording only (the final pack, 30 Nov 2026), and a copy's that follows one, changes no topic, so no
+    // button moves: it relinks nothing.
+    const followed = plan.copyOf ? later.find(other => other.migration === plan.source) : plan
+    if (followed.wording) {
+      const before = later.find(other => other.migration === plan.previous) ?? [...plans, ...copies].find(other => other.migration === plan.previous)
+      assert.deepEqual(plan.sections, before.sections ?? before.bank.topics, `${plan.code}: a revision of wording only keeps its topics`)
+      assert.ok(!plan.guidePractice, `${plan.code}: a revision of wording only moves no button`)
+      continue
+    }
     const guide = [...allGuides, ...allGuideCopies].find(entry => entry.courseId === plan.courseId && entry.migration < plan.migration)
     let spec = plan.guidePractice
     if (plan.copyOf && guide) {
@@ -89,16 +101,61 @@ ${guideUpdateStateSql([REVISION_ACTOR])}`].filter(Boolean).join('\n')
   // The guides that take the place of a whole guide on the site (30 Nov 2026), after every bank revision before them: each
   // retires the notes of the guide it replaces at the revision each publishes then, and its own notes publish revision one.
   const replacements = guideReplacementPlans([...allGuides, ...allGuideCopies], [...plans, ...copies, ...later], noteState, updates)
-  assert.ok(replacements.every(plan => later.every(bank => bank.migration < plan.migration)), 'the guide replacements follow every bank import')
+  // They follow every bank import that moves guide buttons; the final pack's banks (30 Nov 2026) come after them and move none.
+  assert.ok(replacements.every(plan => later.filter(bank => bank.relink || bank.migration < plan.migration)
+    .every(bank => bank.migration < plan.migration)), 'the guide replacements follow every bank import that relinks guide notes')
   for (const plan of replacements) for (const note of plan.notes) noteState.set(note.itemId, { payload: note.payload, revision: 1 })
+  // The owner's final pack (30 Nov 2026) for guides on the site (guide-final-pack.cjs): each topic and home page she changed,
+  // from the revision it publishes after every layer before it, and the copies following their sources. A guide a
+  // replacement took the place of is the replacement, whose actor created its notes.
+  const replacedBy = new Map(replacements.map(plan => [plan.migration, plan]))
+  const current = list => guidesWithReplacements(guidesWithUpdates(list, updates), replacements).map(plan => {
+    const replacement = plan.replacedBy ? replacedBy.get(plan.replacedBy) : null
+    return { ...plan, notes: plan.notes.map(note => ({ ...note, payload: noteState.get(note.itemId).payload })),
+      creator: replacement ? GUIDE_REPLACEMENT_ACTOR : GUIDE_ACTOR, ...(replacement ? { guide: replacement.guide, migration: replacement.migration } : {}) }
+  })
+  const overviewRevision = new Map()
+  for (const plan of allGuides) {
+    if (plan.overview) overviewRevision.set(plan.overview.itemId, plan.overview.create ? 1 : plan.overview.beforeRevision + 1)
+  }
+  for (const item of updates.filter(entry => entry.kind === 'course_overview')) overviewRevision.set(item.itemId, 2)
+  for (const plan of replacements) if (plan.overview) overviewRevision.set(plan.overview.itemId, plan.overview.beforeRevision + 1)
+  const currentGuides = current(allGuides), currentCopies = current(allGuideCopies)
+  // A guide on a course the owner content rule emptied (LAG-BUA221): the course's one overview, as the rule withdrew it.
+  const { OVERVIEWS, jsonbMd5 } = require('./owner-rule.cjs')
+  const emptiedOverviews = allGuides.filter(plan => plan.onEmptied).map(guide => {
+    const item = manifest.items.find(entry => entry.courseId === guide.courseId && entry.kind === 'course_overview')
+    const revised = item && revisions.find(row => row.itemId === item.itemId)
+    const spec = OVERVIEWS.find(row => row.slug === guide.slug && row.change === 'withdraw')
+    const before = revised ? revised.after : item?.payload
+    assert.ok(item && spec && spec.now[0] === (revised ? 2 : 1) && jsonbMd5(before) === spec.md5,
+      `${guide.code}: the overview the owner content rule withdrew, as it withdrew it`)
+    return { guide, overview: { itemId: item.itemId, revision: spec.now[0], before, createdBy: manifest.actor } }
+  })
+  const finalPack = finalPackGuidePlan(currentGuides, currentCopies, noteState, overviewRevision, emptiedOverviews)
+  // The guides it changes that publish their import's own revision of every item, which rerun unchanged once it is rolled back.
+  const finalIds = new Set(finalPack.items.map(item => item.itemId))
+  const ownRevision = plan => plan.notes.every(note => noteState.get(note.itemId).revision === 1)
+    && (!plan.overview || overviewRevision.get(plan.overview.itemId) === (plan.overview.create ? 1 : plan.overview.beforeRevision + 1))
+  finalPack.clean = [...currentGuides, ...currentCopies].filter(plan => plan.migration > OWNER_RULE_MIGRATION
+    && (plan.notes.some(note => finalIds.has(note.itemId)) || finalIds.has(plan.overview?.itemId)) && ownRevision(plan))
+  // The bank revisions that relinked a note it changes, whose state it defines again, and whether it changes an item the
+  // 28 Nov updates changed.
+  finalPack.relinks = later.filter(plan => (plan.relink?.notes ?? []).some(note => finalIds.has(note.itemId)))
+  assert.ok(finalPack.relinks.every(plan => plan.v2), 'the final pack changes no note an earlier kind of relink moved')
+  finalPack.updated = updates.some(item => finalIds.has(item.itemId))
+  for (const item of finalPack.items.filter(entry => entry.kind === 'note')) {
+    noteState.set(item.itemId, { payload: item.after, revision: item.base + 1 })
+  }
   const before = publishedBefore(manifest, plans, revisions, guides)
   const rule = ownerRulePlan(before, guides)
   // The later imports before the updates, the updates, the later imports after them, then the replacements.
   const earlierLater = plan => plan.migration < GUIDE_UPDATE_MIGRATION
   const laterGuidesAll = [...laterGuides, ...laterGuideCopies]
-  const after = publishedWithGuideReplacements(publishedWithLater(publishedWithGuideUpdates(publishedWithLater(publishedWithCopies(
-    publishedAfter(before, rule), copies, guideCopies), later.filter(earlierLater), laterGuidesAll.filter(earlierLater)), updates),
-  later.filter(plan => !earlierLater(plan)), laterGuidesAll.filter(plan => !earlierLater(plan))), replacements)
+  const after = publishedWithFinalPackGuides(publishedWithGuideReplacements(publishedWithLater(publishedWithGuideUpdates(
+    publishedWithLater(publishedWithCopies(publishedAfter(before, rule), copies, guideCopies), later.filter(earlierLater),
+      laterGuidesAll.filter(earlierLater)), updates),
+  later.filter(plan => !earlierLater(plan)), laterGuidesAll.filter(plan => !earlierLater(plan))), replacements), finalPack)
   // Every note at the revision its last layer published; the relinked ones are those a bank import moved.
   const noteRevision = new Map([...noteState].filter(([, state]) => state.revision > 1).map(([id, state]) => [id, state.revision]))
   const relinkIds = new Set(later.flatMap(plan => (plan.relink?.notes ?? []).map(note => note.itemId)))
@@ -107,11 +164,12 @@ ${guideUpdateStateSql([REVISION_ACTOR])}`].filter(Boolean).join('\n')
   // A guide a replacement took the place of publishes the replacement's notes now (guide-replacements.cjs).
   const now = list => guidesWithReplacements(list, replacements)
     .map(plan => ({ ...plan, notes: plan.notes.map(note => ({ ...note, payload: noteState.get(note.itemId).payload })) }))
-  const guidesNow = now(guidesWithUpdates(guides, updates))
-  const laterGuidesNow = now(guidesWithUpdates(laterGuides, updates))
+  // An overview the final pack changed publishes its revision, with her line about the exam as its text.
+  const guidesNow = guidesWithFinalPack(now(guidesWithUpdates(guides, updates)), finalPack)
+  const laterGuidesNow = guidesWithFinalPack(now(guidesWithUpdates(laterGuides, updates)), finalPack)
   return { manifest, banks, plans, copies, later, revisions, allGuides, guides, laterGuides, guideCopies, laterGuideCopies,
     before, rule, after, relinked, relinkedRevision, noteRevision, guidesNow, laterGuidesNow,
-    guideCopiesNow: now(guideCopies), laterGuideCopiesNow: now(laterGuideCopies), updates, replacements }
+    guideCopiesNow: now(guideCopies), laterGuideCopiesNow: now(laterGuideCopies), updates, replacements, finalPack, overviewRevision }
 }
 
 module.exports = { contentLayers }

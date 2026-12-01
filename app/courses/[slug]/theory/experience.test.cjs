@@ -289,3 +289,22 @@ test('a refusal\'s way on comes back to the same question', async () => fixture(
   const page = `/courses/${slug}/theory?question=${question.itemId}`
   assert.equal(getSafeReturnPath(page), page, 'sign-in keeps the question')
 }))
+
+test('her total marks show under the question\'s place; her answer and key points render as the notes do, never as HTML', async () => fixture(async f => {
+  const practice = f.mount(f.TheoryPractice, { questions: [{ question: { ...question, marks: 17.5 }, practicable: false }],
+    courseSlug: slug, continuityToken: 'page-token' })
+  assert.match(renderToStaticMarkup(practice.render()), /<p class="student-meta">17\.5 marks<\/p>/)
+  const blocks = [{ type: 'paragraph', text: [{ text: 'Innovation', bold: true }, { text: ' <script>alert(1)</script> is an invention put to use.' }] },
+    { type: 'list', ordered: true, start: 1, items: [{ text: [{ text: 'Idea' }] }, { text: [{ text: 'Market' }] }] }]
+  const pointSpans = [[{ text: 'Define management', bold: true }, { text: ' (2 marks).' }], [{ text: 'Explain its purpose (3 marks).' }]]
+  const assessment = f.mount(f.SelfAssessment, { feedback: { ...feedback, modelAnswer: { ...feedback.modelAnswer, blocks },
+    rubric: { ...feedback.rubric, pointSpans } }, answer: 'My own answer', courseSlug: slug, onRetry() {} })
+  const markup = renderToStaticMarkup(assessment.render())
+  assert.match(markup, /<p class="student-guide-p"><span><strong>Innovation<\/strong><\/span>/)
+  assert.match(markup, /&lt;script&gt;alert\(1\)&lt;\/script&gt;/, 'text stays text')
+  assert.doesNotMatch(markup, /<script>/)
+  assert.match(markup, /<ol class="student-guide-list" start="1"><li><span>Idea<\/span><\/li><li><span>Market<\/span><\/li><\/ol>/)
+  assert.match(markup, /<ol class="student-guide-list"><li><span><strong>Define management<\/strong><\/span><span> \(2 marks\)\.<\/span><\/li>/)
+  assert.doesNotMatch(markup, /Published official model answer|Marking guidance/, 'the plain text is not shown twice')
+  assert.equal(f.nodes(assessment.render()).filter(node => node.type === 'select').length, 2, 'each point is still rated')
+}))

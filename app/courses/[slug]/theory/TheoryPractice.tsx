@@ -1,6 +1,7 @@
 'use client'
 // app/courses/[slug]/theory/TheoryPractice.tsx — Theory practice, one question at a time: its place in the set
-// ("Question 3 of 15"), the question, its exam tip and, where a suggested answer is published, the answer box and its
+// ("Question 3 of 15") and its total marks where its source gives them, the question, its exam tip and, where a suggested
+// answer is published, the answer box and its
 // reveal; then Previous and Next. Every question stays mounted while another shows, so a draft, a revealed answer and
 // its ratings are still there on the way back. No list of the questions is shown.
 
@@ -45,6 +46,7 @@ export function TheoryPractice({ questions, courseSlug, continuityToken }: {
             className="student-practice-position student-anchor focus:outline-none">
             Question {index + 1} <span>of {total}</span>
           </h2>
+          {question.marks !== undefined && <p className="student-meta">{question.marks} {question.marks === 1 ? 'mark' : 'marks'}</p>}
           <p className="student-practice-prompt">{question.prompt}</p>
         </div>
         {question.examTip && <p className="student-meta whitespace-pre-wrap [overflow-wrap:anywhere]">

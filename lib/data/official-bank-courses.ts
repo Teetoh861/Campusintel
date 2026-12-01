@@ -154,6 +154,10 @@ export const OFFICIAL_BANK_COURSES: Course[] = [
     title: "Financial Management", level: 300, semester: 1, textbooks: [], topics: [], examFocus: [], resources: [] },
   { id: "bank-ACS317", contentKey: "business-statistics-2", slug: "business-statistics-2", code: "ACS317",
     title: "Business Statistics II", level: 300, semester: 1, textbooks: [], topics: [], examFocus: [], resources: [] },
+  { id: "bank-BUA313", contentKey: "innovation-management", slug: "innovation-management", code: "BUA313",
+    title: "Innovation Management", level: 300, semester: 1, credits: 2, textbooks: [], topics: [], examFocus: [], resources: [] },
+  { id: "bank-LAG-EHR215", contentKey: "labour-administration-inspection", slug: "labour-administration-inspection", code: "LAG-EHR215",
+    title: "Labour Administration & Inspection", level: 200, semester: 1, credits: 2, textbooks: [], topics: [], examFocus: [], resources: [] },
 ]
 
 export const OFFICIAL_BANK_QUIZZES: Readonly<Record<string, { courseSlug: string; courseCode: string; title: string;
@@ -308,4 +312,8 @@ export const OFFICIAL_BANK_QUIZZES: Readonly<Record<string, { courseSlug: string
     maxQuizQuestions: 50, quizDurationMinutes: 40 },
   "business-statistics-2": { courseSlug: "business-statistics-2", courseCode: "ACS317", title: "Business Statistics II",
     maxQuizQuestions: 50, quizDurationMinutes: 40 },
+  "innovation-management": { courseSlug: "innovation-management", courseCode: "BUA313", title: "Innovation Management",
+    maxQuizQuestions: 50, quizDurationMinutes: 40 },
+  "labour-administration-inspection": { courseSlug: "labour-administration-inspection", courseCode: "LAG-EHR215", title: "Labour Administration & Inspection",
+    maxQuizQuestions: 50, quizDurationMinutes: 30 },
 }

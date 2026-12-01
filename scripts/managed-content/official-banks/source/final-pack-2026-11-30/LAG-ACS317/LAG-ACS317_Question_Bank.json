@@ -1,0 +1,1471 @@
+[
+ {
+  "id": "ACS317-001",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "A number that describes a characteristic of a population, such as μ or σ, is called a:",
+  "options": {
+   "A": "Point estimate",
+   "B": "Statistic",
+   "C": "Sampling frame",
+   "D": "Parameter"
+  },
+  "answer": "D",
+  "explanation": "A parameter describes the population and is a fixed (usually unknown) constant, usually written with Greek letters such as μ and σ. A statistic, such as x̄, is calculated from a sample."
+ },
+ {
+  "id": "ACS317-002",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "In systematic sampling from a list of 1,200 customers, a sample of 60 is required. The sampling interval k is:",
+  "options": {
+   "A": "12",
+   "B": "60",
+   "C": "20",
+   "D": "120"
+  },
+  "answer": "C",
+  "explanation": "The sampling interval is k = N ÷ n = 1,200 ÷ 60 = 20, so every 20th customer is taken after a random start between 1 and 20."
+ },
+ {
+  "id": "ACS317-003",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "A faculty has 600, 300 and 100 students in three levels. With proportional stratified sampling and a total sample of 50, how many come from the level with 300 students?",
+  "options": {
+   "A": "30",
+   "B": "17",
+   "C": "10",
+   "D": "15"
+  },
+  "answer": "D",
+  "explanation": "Proportional allocation gives nₕ = (Nₕ ÷ N) × n = (300 ÷ 1,000) × 50 = 15."
+ },
+ {
+  "id": "ACS317-004",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "In quota sampling, interviewers fill set numbers from each group, but choose the people within each group by:",
+  "options": {
+   "A": "Simple random selection from a list",
+   "B": "Selecting every k-th person on a frame",
+   "C": "Selecting whole clusters at random",
+   "D": "Convenience, without random selection"
+  },
+  "answer": "D",
+  "explanation": "Quota sampling is non-probability sampling: the quotas fix how many come from each group, but individuals are picked by convenience, so it is like stratified sampling without the random selection."
+ },
+ {
+  "id": "ACS317-005",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "The absolute difference between a sample statistic and the population parameter it estimates, |x̄ − μ|, is called:",
+  "options": {
+   "A": "Measurement error",
+   "B": "Sampling error",
+   "C": "Coverage bias",
+   "D": "Non-response error"
+  },
+  "answer": "B",
+  "explanation": "Sampling error is the discrepancy between the sample value and the population value; it arises only because a sample, not the whole population, was studied."
+ },
+ {
+  "id": "ACS317-006",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "Which of the following is a non-sampling error?",
+  "options": {
+   "A": "False answers given by respondents and mistakes made when coding the data",
+   "B": "The gap between x̄ and μ that comes from studying only part of the population",
+   "C": "The natural spread of x̄ from one random sample to the next",
+   "D": "The smaller standard error obtained by taking a larger sample"
+  },
+  "answer": "A",
+  "explanation": "Non-sampling errors come from the survey procedure, not from sampling: incorrect responses, measurement and processing errors, non-response and biased selection. They can occur even in a census."
+ },
+ {
+  "id": "ACS317-007",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "Five months' sales (units) were 94, 100, 85, 94 and 92. The point estimate of the population standard deviation is about:",
+  "options": {
+   "A": "5.39",
+   "B": "93.00",
+   "C": "29.00",
+   "D": "4.82"
+  },
+  "answer": "A",
+  "explanation": "s = √[Σ(x − x̄)² ÷ (n − 1)]. With x̄ = 93 the squared deviations sum to 116, so s² = 116 ÷ 4 = 29 and s = √29 ≈ 5.39. Dividing by n instead (4.82) is not the usual point estimate; the n − 1 divisor makes s² an unbiased estimator of σ²."
+ },
+ {
+  "id": "ACS317-008",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "A population has σ = 35. For random samples of size 9, the standard error of the mean is about:",
+  "options": {
+   "A": "3.89",
+   "B": "105.00",
+   "C": "13.67",
+   "D": "11.67"
+  },
+  "answer": "D",
+  "explanation": "σx̄ = σ ÷ √n = 35 ÷ 3 ≈ 11.67."
+ },
+ {
+  "id": "ACS317-009",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "A population has μ = 200 and σ = 50. For samples of 100, what is the probability that x̄ lies within ±10 of μ?",
+  "options": {
+   "A": "0.9545",
+   "B": "0.6827",
+   "C": "0.9973",
+   "D": "0.8664"
+  },
+  "answer": "A",
+  "explanation": "σx̄ = 50 ÷ √100 = 5, so ±10 is ±2 standard errors: P(−2 ≤ z ≤ 2) = 0.9545. The CLT applies because n ≥ 30."
+ },
+ {
+  "id": "ACS317-010",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "From the population 6, 8, 10, 12, 14 (σ = 2.828), samples of size 2 are drawn WITHOUT replacement. The standard error of the mean is about:",
+  "options": {
+   "A": "2.828",
+   "B": "1.414",
+   "C": "1.732",
+   "D": "2.000"
+  },
+  "answer": "C",
+  "explanation": "Without replacement from a finite population, σx̄ = (σ ÷ √n) × √[(N − n) ÷ (N − 1)] = (2.828 ÷ √2) × √(3/4) = 2 × 0.866 ≈ 1.732. With replacement it would be 2."
+ },
+ {
+  "id": "ACS317-011",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "If the population proportion is p = 0.40 and n = 200, the standard error of the sample proportion p̄ is about:",
+  "options": {
+   "A": "0.2400",
+   "B": "0.0346",
+   "C": "0.0012",
+   "D": "0.0490"
+  },
+  "answer": "B",
+  "explanation": "σp̄ = √[p(1 − p) ÷ n] = √(0.40 × 0.60 ÷ 200) = √0.0012 ≈ 0.0346."
+ },
+ {
+  "id": "ACS317-012",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "The central limit theorem states that, for a large sample (n ≥ 30), the sampling distribution of x̄ is approximately:",
+  "options": {
+   "A": "Normal only if the population itself is normal",
+   "B": "Normal, whatever the shape of the population",
+   "C": "Skewed in the same direction as the population",
+   "D": "Uniform, with every value of x̄ equally likely"
+  },
+  "answer": "B",
+  "explanation": "The CLT says the sampling distribution of x̄ is approximately normal for large n regardless of the population's shape. If the population is normal, x̄ is normal for any n."
+ },
+ {
+  "id": "ACS317-013",
+  "topic": "2. Interval Estimation",
+  "question": "The z value used for a 99% confidence interval is about:",
+  "options": {
+   "A": "1.960",
+   "B": "1.645",
+   "C": "2.576",
+   "D": "2.326"
+  },
+  "answer": "C",
+  "explanation": "For 99% confidence, α = 0.01 and α/2 = 0.005 is left in each tail, so z₀.₀₀₅ ≈ 2.576."
+ },
+ {
+  "id": "ACS317-014",
+  "topic": "2. Interval Estimation",
+  "question": "A sample of 49 customers is taken and the population standard deviation is ₦5 (in ₦'00). At 95% confidence the margin of error is:",
+  "options": {
+   "A": "2.40",
+   "B": "0.20",
+   "C": "1.40",
+   "D": "1.96"
+  },
+  "answer": "C",
+  "explanation": "E = z × σ/√n = 1.96 × 5 ÷ 7 = 1.40."
+ },
+ {
+  "id": "ACS317-015",
+  "topic": "2. Interval Estimation",
+  "question": "For the same 49 customers (σ = 5, margin of error 1.40), the sample mean is 24.80. The 95% confidence interval is:",
+  "options": {
+   "A": "21.40 to 28.20",
+   "B": "23.84 to 25.76",
+   "C": "23.40 to 26.20",
+   "D": "22.40 to 27.20"
+  },
+  "answer": "C",
+  "explanation": "Interval = x̄ ± E = 24.80 ± 1.40, giving 23.40 to 26.20."
+ },
+ {
+  "id": "ACS317-016",
+  "topic": "2. Interval Estimation",
+  "question": "A sample of 100 stores has x̄ = 82 (₦'000) and σ = 20. The 95% confidence interval for μ is:",
+  "options": {
+   "A": "78.08 to 85.92",
+   "B": "77.00 to 87.00",
+   "C": "80.04 to 83.96",
+   "D": "74.16 to 89.84"
+  },
+  "answer": "A",
+  "explanation": "Standard error = 20 ÷ √100 = 2; E = 1.96 × 2 = 3.92; interval = 82 ± 3.92 = 78.08 to 85.92."
+ },
+ {
+  "id": "ACS317-017",
+  "topic": "2. Interval Estimation",
+  "question": "A sample of 16 gives x̄ = 54 and s = 8 (σ unknown, population normal). Using t₀.₀₂₅,₁₅ = 2.131, the 95% interval is:",
+  "options": {
+   "A": "45.48 to 62.52",
+   "B": "51.87 to 56.13",
+   "C": "49.74 to 58.26",
+   "D": "50.08 to 57.92"
+  },
+  "answer": "C",
+  "explanation": "With σ unknown use t with n − 1 = 15 df: standard error = 8 ÷ √16 = 2; E = 2.131 × 2 = 4.26; interval = 54 ± 4.26 = 49.74 to 58.26."
+ },
+ {
+  "id": "ACS317-018",
+  "topic": "2. Interval Estimation",
+  "question": "When σ is unknown and the sample is small, the confidence interval for μ uses the t distribution with degrees of freedom equal to:",
+  "options": {
+   "A": "n − 2",
+   "B": "n − 1",
+   "C": "n + 1",
+   "D": "n"
+  },
+  "answer": "B",
+  "explanation": "The t distribution used with the sample standard deviation s has n − 1 degrees of freedom."
+ },
+ {
+  "id": "ACS317-019",
+  "topic": "2. Interval Estimation",
+  "question": "Which statement about the t distribution is correct?",
+  "options": {
+   "A": "It has more spread than z and approaches z as df increases",
+   "B": "It has less spread than z and becomes more skewed as df rises",
+   "C": "Its shape is fixed and does not depend on the degrees of freedom",
+   "D": "It can only be used when the population standard deviation σ is known"
+  },
+  "answer": "A",
+  "explanation": "The t distribution is a family indexed by degrees of freedom. It is symmetric with thicker tails (more spread) than z, and gets closer to the standard normal as df increases."
+ },
+ {
+  "id": "ACS317-020",
+  "topic": "2. Interval Estimation",
+  "question": "σ = 15. What sample size gives a margin of error of 5 at 95% confidence?",
+  "options": {
+   "A": "30",
+   "B": "34",
+   "C": "36",
+   "D": "35"
+  },
+  "answer": "D",
+  "explanation": "n = z²σ² ÷ E² = 1.96² × 225 ÷ 25 = 34.57, which is always rounded UP to 35 so that the margin of error is no bigger than 5."
+ },
+ {
+  "id": "ACS317-021",
+  "topic": "2. Interval Estimation",
+  "question": "In a survey of 400 students, 120 use a certain bank app. The 95% confidence interval for the population proportion is about:",
+  "options": {
+   "A": "0.2400 to 0.3600",
+   "B": "0.2551 to 0.3449",
+   "C": "0.2623 to 0.3377",
+   "D": "0.2771 to 0.3229"
+  },
+  "answer": "B",
+  "explanation": "p̄ = 120/400 = 0.30; standard error = √(0.30 × 0.70 ÷ 400) = 0.0229; E = 1.96 × 0.0229 = 0.0449; interval = 0.30 ± 0.0449 = 0.2551 to 0.3449."
+ },
+ {
+  "id": "ACS317-022",
+  "topic": "2. Interval Estimation",
+  "question": "No planning value of p is available. What sample size gives a margin of error of 0.03 at 95% confidence?",
+  "options": {
+   "A": "897",
+   "B": "385",
+   "C": "1,067",
+   "D": "1,068"
+  },
+  "answer": "D",
+  "explanation": "Use p′ = 0.5 (the worst case): n = 1.96² × 0.5 × 0.5 ÷ 0.03² = 1,067.11, rounded up to 1,068."
+ },
+ {
+  "id": "ACS317-023",
+  "topic": "2. Interval Estimation",
+  "question": "For the same sample data, increasing the confidence level from 95% to 99% will:",
+  "options": {
+   "A": "Leave the width unchanged",
+   "B": "Widen the interval",
+   "C": "Narrow the interval",
+   "D": "Change the point estimate"
+  },
+  "answer": "B",
+  "explanation": "A higher confidence level uses a larger z (2.576 instead of 1.96), so the margin of error and the interval width increase. The point estimate stays the same."
+ },
+ {
+  "id": "ACS317-024",
+  "topic": "3. Hypothesis Testing",
+  "question": "A statement accepted when the sample gives enough evidence that the null hypothesis is false is the:",
+  "options": {
+   "A": "Simple hypothesis",
+   "B": "Alternative hypothesis",
+   "C": "Composite hypothesis",
+   "D": "Statistical constant"
+  },
+  "answer": "B",
+  "explanation": "The alternative (research) hypothesis H₁ is what we conclude when H₀ is rejected."
+ },
+ {
+  "id": "ACS317-025",
+  "topic": "3. Hypothesis Testing",
+  "question": "Whether a test is one-tailed or two-tailed is decided by the:",
+  "options": {
+   "A": "Null hypothesis",
+   "B": "Sample size",
+   "C": "Alternative hypothesis",
+   "D": "Level of confidence"
+  },
+  "answer": "C",
+  "explanation": "The alternative hypothesis sets the tail: H₁ with < or > gives a one-tailed test; H₁ with ≠ gives a two-tailed test."
+ },
+ {
+  "id": "ACS317-026",
+  "topic": "3. Hypothesis Testing",
+  "question": "A hypothesis that specifies the value of the parameter completely, such as μ = 50, is called a:",
+  "options": {
+   "A": "One-tailed hypothesis",
+   "B": "Composite hypothesis",
+   "C": "Research hypothesis",
+   "D": "Simple hypothesis"
+  },
+  "answer": "D",
+  "explanation": "A simple hypothesis fixes the parameter at one value. A composite hypothesis allows a range, such as μ > 50."
+ },
+ {
+  "id": "ACS317-027",
+  "topic": "3. Hypothesis Testing",
+  "question": "The probability of rejecting the null hypothesis when it is true is called the:",
+  "options": {
+   "A": "Level of significance",
+   "B": "Power of the test",
+   "C": "Level of confidence",
+   "D": "Type II error rate"
+  },
+  "answer": "A",
+  "explanation": "α = P(Type I error) = P(reject H₀ | H₀ true) is the level of significance, also called the size of the test."
+ },
+ {
+  "id": "ACS317-028",
+  "topic": "3. Hypothesis Testing",
+  "question": "A Type II error occurs when we:",
+  "options": {
+   "A": "Reject a false null hypothesis",
+   "B": "Fail to reject a false null hypothesis",
+   "C": "Use a one-tailed test by mistake",
+   "D": "Reject a true null hypothesis"
+  },
+  "answer": "B",
+  "explanation": "A Type II error is failing to reject (accepting) H₀ when it is false; its probability is β."
+ },
+ {
+  "id": "ACS317-029",
+  "topic": "3. Hypothesis Testing",
+  "question": "The power of a test is:",
+  "options": {
+   "A": "β",
+   "B": "1 − β",
+   "C": "α",
+   "D": "1 − α"
+  },
+  "answer": "B",
+  "explanation": "Power = 1 − β, the probability of correctly rejecting a false null hypothesis."
+ },
+ {
+  "id": "ACS317-030",
+  "topic": "3. Hypothesis Testing",
+  "question": "A teacher wants to show that a new method of teaching mathematics is more effective than the old one. The appropriate test is:",
+  "options": {
+   "A": "A goodness of fit test",
+   "B": "A two-tailed test",
+   "C": "A one-tailed (upper-tail) test",
+   "D": "A point estimate only"
+  },
+  "answer": "C",
+  "explanation": "The claim to be proved (more effective) goes in H₁: μ_new > μ_old, which gives a one-tailed test in the upper tail."
+ },
+ {
+  "id": "ACS317-031",
+  "topic": "3. Hypothesis Testing",
+  "question": "A bottling plant targets μ = 500 ml with σ = 6 ml. A sample of 36 bottles gives x̄ = 498.2 ml. At α = 0.05 (two-tailed), the test statistic and decision are:",
+  "options": {
+   "A": "z = −1.80; do not reject H₀",
+   "B": "z = −1.80; reject H₀",
+   "C": "z = −0.30; do not reject H₀",
+   "D": "z = −10.80; reject H₀"
+  },
+  "answer": "A",
+  "explanation": "z = (498.2 − 500) ÷ (6/√36) = −1.8 ÷ 1 = −1.80. The two-tailed critical values are ±1.96, and −1.80 lies between them, so H₀ is not rejected (p-value ≈ 0.072)."
+ },
+ {
+  "id": "ACS317-032",
+  "topic": "3. Hypothesis Testing",
+  "question": "Thirteen sprinkler activation times give x̄ = 27.923 s and s = 5.619 s. Testing H₀: μ ≤ 25 against H₁: μ > 25 at α = 0.05 (t₀.₀₅,₁₂ = 1.782), the result is:",
+  "options": {
+   "A": "t = 1.88; do not reject H₀",
+   "B": "t = 1.88; reject H₀",
+   "C": "t = 0.52; do not reject H₀",
+   "D": "t = 6.77; reject H₀"
+  },
+  "answer": "B",
+  "explanation": "t = (27.923 − 25) ÷ (5.619/√13) = 2.923 ÷ 1.5584 ≈ 1.88. Since 1.88 > 1.782, H₀ is rejected: the mean activation time exceeds 25 seconds."
+ },
+ {
+  "id": "ACS317-033",
+  "topic": "3. Hypothesis Testing",
+  "question": "A factory assumes 8% of batteries are defective. In a sample of 600, 70 are defective. The z statistic for testing H₀: p ≤ 0.08 is about:",
+  "options": {
+   "A": "3.31",
+   "B": "0.90",
+   "C": "1.65",
+   "D": "2.82"
+  },
+  "answer": "A",
+  "explanation": "p̄ = 70/600 = 0.1167. z = (p̄ − p₀) ÷ √[p₀(1 − p₀)/n] = 0.0367 ÷ √(0.08 × 0.92 ÷ 600) = 0.0367 ÷ 0.01108 ≈ 3.31. The standard error uses p₀, not p̄."
+ },
+ {
+  "id": "ACS317-034",
+  "topic": "3. Hypothesis Testing",
+  "question": "In the p-value approach, the null hypothesis is rejected when:",
+  "options": {
+   "A": "The p-value is less than or equal to α",
+   "B": "The p-value equals the test statistic",
+   "C": "The p-value is greater than α",
+   "D": "The p-value is greater than 1 − α"
+  },
+  "answer": "A",
+  "explanation": "The p-value is the probability, if H₀ is true, of a result at least as extreme as the one observed. Reject H₀ when p-value ≤ α."
+ },
+ {
+  "id": "ACS317-035",
+  "topic": "3. Hypothesis Testing",
+  "question": "H₀: μ ≤ 50 vs H₁: μ > 50, σ = 10, n = 25, α = 0.05, so H₀ is rejected if x̄ > 53.29. If the true mean is 55, the probability of a Type II error is about:",
+  "options": {
+   "A": "0.804",
+   "B": "0.196",
+   "C": "0.355",
+   "D": "0.050"
+  },
+  "answer": "B",
+  "explanation": "β = P(x̄ ≤ 53.29 when μ = 55) = P(z ≤ (53.29 − 55) ÷ 2) = P(z ≤ −0.855) ≈ 0.196. The power is 1 − 0.196 = 0.804."
+ },
+ {
+  "id": "ACS317-036",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "Sample 1: n₁ = 40, σ₁ = 10; sample 2: n₂ = 50, σ₂ = 12. The standard error of x̄₁ − x̄₂ is about:",
+  "options": {
+   "A": "5.380",
+   "B": "2.319",
+   "C": "1.581",
+   "D": "3.464"
+  },
+  "answer": "B",
+  "explanation": "σ(x̄₁ − x̄₂) = √(σ₁²/n₁ + σ₂²/n₂) = √(100/40 + 144/50) = √(2.50 + 2.88) = √5.38 ≈ 2.319."
+ },
+ {
+  "id": "ACS317-037",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "With x̄₁ − x̄₂ = 4 and a standard error of 2.319, the two-tailed test of H₀: μ₁ = μ₂ at α = 0.05 gives:",
+  "options": {
+   "A": "z = 0.58; do not reject H₀",
+   "B": "z = 9.28; reject H₀",
+   "C": "z = 1.72; reject H₀",
+   "D": "z = 1.72; do not reject H₀"
+  },
+  "answer": "D",
+  "explanation": "z = 4 ÷ 2.319 ≈ 1.72, which is below the critical value 1.96, so H₀ is not rejected. The 95% interval (−0.55 to 8.55) also contains 0."
+ },
+ {
+  "id": "ACS317-038",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "Two independent samples: n₁ = 12, s₁ = 6; n₂ = 10, s₂ = 5. Assuming equal variances, the pooled variance s_p² is:",
+  "options": {
+   "A": "28.23",
+   "B": "30.50",
+   "C": "31.05",
+   "D": "5.57"
+  },
+  "answer": "C",
+  "explanation": "s_p² = [(n₁ − 1)s₁² + (n₂ − 1)s₂²] ÷ (n₁ + n₂ − 2) = (11 × 36 + 9 × 25) ÷ 20 = 621 ÷ 20 = 31.05."
+ },
+ {
+  "id": "ACS317-039",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "For the pooled t test with n₁ = 12 and n₂ = 10, the degrees of freedom are:",
+  "options": {
+   "A": "21",
+   "B": "11",
+   "C": "22",
+   "D": "20"
+  },
+  "answer": "D",
+  "explanation": "The pooled t test uses df = n₁ + n₂ − 2 = 12 + 10 − 2 = 20."
+ },
+ {
+  "id": "ACS317-040",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "Six workers' outputs rise after training by 4, 2, 5, 3, 6 and 4 units (d̄ = 4, s_d = 1.414). The paired t statistic is about:",
+  "options": {
+   "A": "2.83",
+   "B": "6.93",
+   "C": "4.00",
+   "D": "16.97"
+  },
+  "answer": "B",
+  "explanation": "For matched samples, t = d̄ ÷ (s_d/√n) = 4 ÷ (1.414/√6) = 4 ÷ 0.577 ≈ 6.93, with n − 1 = 5 df."
+ },
+ {
+  "id": "ACS317-041",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "Which situation calls for a matched (paired) samples procedure?",
+  "options": {
+   "A": "Comparing the mean salaries of two different banks' randomly chosen staff",
+   "B": "Comparing the same workers' output before and after a training course",
+   "C": "Comparing three fertilisers applied to fifteen randomly chosen plots",
+   "D": "Comparing the proportions of male and female smokers in two cities"
+  },
+  "answer": "B",
+  "explanation": "Matched samples pair each item in one sample with an item in the other, such as the same worker measured before and after training. The analysis then works with the differences."
+ },
+ {
+  "id": "ACS317-042",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "Lagos: 120 of 400 prefer brand X. Ibadan: 125 of 500. The pooled proportion used to test H₀: p₁ = p₂ is about:",
+  "options": {
+   "A": "0.2500",
+   "B": "0.2750",
+   "C": "0.3000",
+   "D": "0.2722"
+  },
+  "answer": "D",
+  "explanation": "Pooled p̄ = (x₁ + x₂) ÷ (n₁ + n₂) = (120 + 125) ÷ (400 + 500) = 245 ÷ 900 ≈ 0.2722. The simple average of 0.30 and 0.25 (0.275) ignores the different sample sizes."
+ },
+ {
+  "id": "ACS317-043",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "A sample of 25 gives s² = 6.2. The chi-square statistic for testing H₀: σ² ≤ 4 is:",
+  "options": {
+   "A": "38.75",
+   "B": "1.55",
+   "C": "35.65",
+   "D": "37.20"
+  },
+  "answer": "D",
+  "explanation": "χ² = (n − 1)s² ÷ σ₀² = 24 × 6.2 ÷ 4 = 37.2, with 24 df. Since 37.2 > χ²₀.₀₅ = 36.415, H₀ is rejected."
+ },
+ {
+  "id": "ACS317-044",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "To compare the variances of two normal populations from independent samples, the test statistic is:",
+  "options": {
+   "A": "χ² = Σ(O − E)² ÷ E",
+   "B": "t = (x̄₁ − x̄₂) ÷ s_p",
+   "C": "F = s₁² ÷ s₂²",
+   "D": "z = (p̄₁ − p̄₂) ÷ SE"
+  },
+  "answer": "C",
+  "explanation": "Two variances are compared with F = s₁² ÷ s₂² on (n₁ − 1, n₂ − 1) df, usually with the larger sample variance on top."
+ },
+ {
+  "id": "ACS317-045",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "s₁² = 48 (n₁ = 16) and s₂² = 20 (n₂ = 21). Testing H₁: σ₁² > σ₂² at α = 0.05 with F₀.₀₅(15, 20) = 2.20 gives:",
+  "options": {
+   "A": "F = 2.40; reject H₀",
+   "B": "F = 2.40; do not reject H₀",
+   "C": "F = 0.42; do not reject H₀",
+   "D": "F = 1.20; do not reject H₀"
+  },
+  "answer": "A",
+  "explanation": "F = 48 ÷ 20 = 2.40 on (15, 20) df. Since 2.40 > 2.20, H₀ is rejected: population 1 is more variable."
+ },
+ {
+  "id": "ACS317-046",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "The chi-square statistic is calculated as:",
+  "options": {
+   "A": "Σ(O − E)² ÷ O",
+   "B": "Σ(O − E) ÷ E",
+   "C": "Σ(O − E)² ÷ E",
+   "D": "Σ(E − O) ÷ O"
+  },
+  "answer": "C",
+  "explanation": "χ² = Σ(O − E)² ÷ E, where O is the observed and E the expected frequency in each category."
+ },
+ {
+  "id": "ACS317-047",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "If every observed frequency equals its expected frequency, the value of χ² is:",
+  "options": {
+   "A": "Zero",
+   "B": "Infinite",
+   "C": "Equal to the df",
+   "D": "One"
+  },
+  "answer": "A",
+  "explanation": "Each (O − E)² term is 0 when O = E, so χ² = 0, a perfect fit."
+ },
+ {
+  "id": "ACS317-048",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "A goodness of fit test has 6 categories. The degrees of freedom are:",
+  "options": {
+   "A": "6",
+   "B": "4",
+   "C": "5",
+   "D": "7"
+  },
+  "answer": "C",
+  "explanation": "For a goodness of fit test, df = k − 1 = 6 − 1 = 5."
+ },
+ {
+  "id": "ACS317-049",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "For a contingency table with 3 rows and 4 columns, the degrees of freedom for the test of independence are:",
+  "options": {
+   "A": "5",
+   "B": "7",
+   "C": "12",
+   "D": "6"
+  },
+  "answer": "D",
+  "explanation": "df = (r − 1)(c − 1) = (3 − 1)(4 − 1) = 2 × 3 = 6."
+ },
+ {
+  "id": "ACS317-050",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "Which is an assumption of the chi-square test?",
+  "options": {
+   "A": "The data must be measured on a ratio scale",
+   "B": "Every observed frequency must be at least 10",
+   "C": "Every expected frequency should be at least 5",
+   "D": "The two samples must be matched in pairs"
+  },
+  "answer": "C",
+  "explanation": "The standard assumptions are a random sample, independent observations and expected counts of at least 5. The rule concerns expected, not observed, counts."
+ },
+ {
+  "id": "ACS317-051",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "A survey claims 60%, 28% and 12% of dog owners have one, two and three or more dogs. A sample of 129 owners gives 73, 38 and 18. The χ² statistic is about:",
+  "options": {
+   "A": "5.991",
+   "B": "2.250",
+   "C": "0.758",
+   "D": "7.580"
+  },
+  "answer": "C",
+  "explanation": "Expected = 77.40, 36.12, 15.48. χ² = (73 − 77.4)²/77.4 + (38 − 36.12)²/36.12 + (18 − 15.48)²/15.48 = 0.250 + 0.098 + 0.410 ≈ 0.758. (5.991 is the 5% critical value for 2 df.)"
+ },
+ {
+  "id": "ACS317-052",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "In the dog-owner test (χ² = 0.758, df = 2), at α = 0.05 the conclusion is:",
+  "options": {
+   "A": "Do not reject H₀: the sample agrees with the survey",
+   "B": "The test cannot be done because df is too small",
+   "C": "Reject H₀: the sample does not fit the survey",
+   "D": "Reject H₀ because χ² is less than 1"
+  },
+  "answer": "A",
+  "explanation": "The critical value χ²₀.₀₅ with 2 df is 5.991. Since 0.758 < 5.991, H₀ is not rejected: the data are consistent with the survey proportions."
+ },
+ {
+  "id": "ACS317-053",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "It is claimed that male drivers cause 65% of accidents. In 85 accidents, 46 involved male drivers. The χ² value is about 4.42 with 1 df. At α = 0.05 (critical value 3.841):",
+  "options": {
+   "A": "Reject H₀ because the expected counts are below 5",
+   "B": "Reject H₀: the data do not support the 65% claim",
+   "C": "Do not reject H₀: the data support the 65% claim",
+   "D": "Do not reject H₀ because χ² exceeds the critical value"
+  },
+  "answer": "B",
+  "explanation": "Expected counts are 55.25 and 29.75, giving χ² = 1.549 + 2.876 ≈ 4.42. Since 4.42 > 3.841, H₀ is rejected."
+ },
+ {
+  "id": "ACS317-054",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "In a 2 × 2 table, the 'Like' row total is 50, the 'Male' column total is 66 and the grand total is 105. The expected frequency for Like–Male is about:",
+  "options": {
+   "A": "33.00",
+   "B": "18.57",
+   "C": "34.57",
+   "D": "31.43"
+  },
+  "answer": "D",
+  "explanation": "Expected frequency = row total × column total ÷ grand total = 50 × 66 ÷ 105 ≈ 31.43."
+ },
+ {
+  "id": "ACS317-055",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "For the gender and TV-preference table (36, 14 / 30, 25), χ² ≈ 3.42 with 1 df. At the 5% level the conclusion is:",
+  "options": {
+   "A": "The table has 4 degrees of freedom",
+   "B": "The test needs a two-tailed rejection region",
+   "C": "No significant link between gender and preference",
+   "D": "Gender and preference are related"
+  },
+  "answer": "C",
+  "explanation": "The 5% critical value for 1 df is 3.841. Since 3.42 < 3.841, H₀ of independence is not rejected: there is no significant association between gender and liking the programme at this level. This does not prove independence; the data are only consistent with it."
+ },
+ {
+  "id": "ACS317-056",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "A die thrown 120 times gives 25, 17, 15, 23, 24 and 16. The χ² statistic for testing fairness is:",
+  "options": {
+   "A": "11.07",
+   "B": "100.0",
+   "C": "5.0",
+   "D": "2.5"
+  },
+  "answer": "C",
+  "explanation": "Each expected count is 120 ÷ 6 = 20. χ² = (25 + 9 + 25 + 9 + 16 + 16) ÷ 20 = 100 ÷ 20 = 5.0, below the 5% critical value of 11.070 for 5 df."
+ },
+ {
+  "id": "ACS317-057",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "Analysis of variance (ANOVA) is used to test whether:",
+  "options": {
+   "A": "A regression slope is equal to one",
+   "B": "Three or more population means are equal",
+   "C": "Two categorical variables are independent",
+   "D": "Two population variances are equal"
+  },
+  "answer": "B",
+  "explanation": "One-way ANOVA tests H₀: μ₁ = μ₂ = … = μ_k against the alternative that not all the means are equal."
+ },
+ {
+  "id": "ACS317-058",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "In an experiment comparing three assembly methods, the 'methods' are the:",
+  "options": {
+   "A": "Treatments",
+   "B": "Response variable",
+   "C": "Experimental units",
+   "D": "Blocks"
+  },
+  "answer": "A",
+  "explanation": "The factor is the assembly method, and its levels (methods A, B and C) are the treatments. The workers are the experimental units and output is the response."
+ },
+ {
+  "id": "ACS317-059",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "A design in which treatments are assigned to experimental units completely at random is a:",
+  "options": {
+   "A": "Completely randomized design",
+   "B": "Matched samples design",
+   "C": "Randomized block design",
+   "D": "Factorial experiment"
+  },
+  "answer": "A",
+  "explanation": "In a completely randomized design (CRD) the treatments are assigned to the experimental units entirely at random."
+ },
+ {
+  "id": "ACS317-060",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "Which is NOT an assumption of one-way ANOVA?",
+  "options": {
+   "A": "Each population is normally distributed",
+   "B": "The populations have equal variances",
+   "C": "The observations are independent",
+   "D": "The sample means are all equal"
+  },
+  "answer": "D",
+  "explanation": "ANOVA assumes normal populations, equal variances and independent observations. Equality of means is what is being tested (H₀), not an assumption."
+ },
+ {
+  "id": "ACS317-061",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "A factorial experiment is useful because it:",
+  "options": {
+   "A": "Uses blocks to replace the experimental units entirely",
+   "B": "Allows only one factor to be studied at each level",
+   "C": "Studies two or more factors at once and can reveal interaction",
+   "D": "Removes the need to assign treatments at random to units"
+  },
+  "answer": "C",
+  "explanation": "A factorial experiment studies two or more factors at the same time, using every combination of levels, so it can show interaction between the factors."
+ },
+ {
+  "id": "ACS317-062",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "Three treatments with 5 observations each have means 62, 66 and 52 (grand mean 60). The sum of squares between treatments (SSTR) is:",
+  "options": {
+   "A": "104",
+   "B": "340",
+   "C": "860",
+   "D": "520"
+  },
+  "answer": "D",
+  "explanation": "SSTR = Σnⱼ(x̄ⱼ − x̿)² = 5[(62 − 60)² + (66 − 60)² + (52 − 60)²] = 5(4 + 36 + 64) = 520."
+ },
+ {
+  "id": "ACS317-063",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "The sample variances of the three treatments (5 observations each) are 27.5, 26.5 and 31.0. The sum of squares due to error (SSE) is:",
+  "options": {
+   "A": "340",
+   "B": "85",
+   "C": "28.33",
+   "D": "425"
+  },
+  "answer": "A",
+  "explanation": "SSE = Σ(nⱼ − 1)sⱼ² = 4(27.5) + 4(26.5) + 4(31.0) = 110 + 106 + 124 = 340."
+ },
+ {
+  "id": "ACS317-064",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "With SSTR = 520, SSE = 340, k = 3 and n_T = 15, the mean square error (MSE) is about:",
+  "options": {
+   "A": "28.33",
+   "B": "260.00",
+   "C": "24.29",
+   "D": "113.33"
+  },
+  "answer": "A",
+  "explanation": "MSE = SSE ÷ (n_T − k) = 340 ÷ 12 ≈ 28.33. (MSTR = 520 ÷ 2 = 260.)"
+ },
+ {
+  "id": "ACS317-065",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "Using MSTR = 260 and MSE = 28.33 with F₀.₀₅(2, 12) = 3.89, the F statistic and decision are:",
+  "options": {
+   "A": "F = 1.53; do not reject H₀",
+   "B": "F = 9.18; do not reject H₀",
+   "C": "F = 0.11; do not reject H₀",
+   "D": "F = 9.18; reject H₀"
+  },
+  "answer": "D",
+  "explanation": "F = MSTR ÷ MSE = 260 ÷ 28.33 ≈ 9.18. Since 9.18 > 3.89, H₀ is rejected: not all treatment means are equal."
+ },
+ {
+  "id": "ACS317-066",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "In a one-way ANOVA with k = 4 treatments and n_T = 20 observations, the degrees of freedom for the F test are:",
+  "options": {
+   "A": "(4, 16)",
+   "B": "(4, 20)",
+   "C": "(3, 16)",
+   "D": "(3, 19)"
+  },
+  "answer": "C",
+  "explanation": "Numerator df = k − 1 = 3 and denominator df = n_T − k = 20 − 4 = 16."
+ },
+ {
+  "id": "ACS317-067",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "In ANOVA, the total sum of squares is related to the other sums of squares by:",
+  "options": {
+   "A": "SST = MSTR + MSE",
+   "B": "SST = SSTR × SSE",
+   "C": "SST = SSTR − SSE",
+   "D": "SST = SSTR + SSE"
+  },
+  "answer": "D",
+  "explanation": "Total variation splits into between-treatments and within-treatments (error) variation: SST = SSTR + SSE."
+ },
+ {
+  "id": "ACS317-068",
+  "topic": "7. Correlation Analysis",
+  "question": "A correlation coefficient of zero between two variables means there is:",
+  "options": {
+   "A": "No linear relationship between them",
+   "B": "A positive relationship between them",
+   "C": "A perfect negative relationship",
+   "D": "A strong relationship between them"
+  },
+  "answer": "A",
+  "explanation": "r = 0 means no linear relationship. There could still be a curved (non-linear) relationship."
+ },
+ {
+  "id": "ACS317-069",
+  "topic": "7. Correlation Analysis",
+  "question": "All the following statements about the correlation coefficient r are true EXCEPT:",
+  "options": {
+   "A": "It is +1 for perfect positive correlation",
+   "B": "It is −1 for perfect negative correlation",
+   "C": "Its value lies between −1 and +1",
+   "D": "It is always zero for inverse correlation"
+  },
+  "answer": "D",
+  "explanation": "Inverse (negative) correlation gives a negative r, not zero. r ranges from −1 to +1, with −1 and +1 for perfect negative and positive correlation."
+ },
+ {
+  "id": "ACS317-070",
+  "topic": "7. Correlation Analysis",
+  "question": "An analyst finds r = 0.80 between X and Y. The percentage of the total variation in Y explained by X is:",
+  "options": {
+   "A": "64%",
+   "B": "80%",
+   "C": "20%",
+   "D": "40%"
+  },
+  "answer": "A",
+  "explanation": "The coefficient of determination is r² = 0.80² = 0.64, so 64% of the variation is explained."
+ },
+ {
+  "id": "ACS317-071",
+  "topic": "7. Correlation Analysis",
+  "question": "Correlation in which more than two variables are recognised, but only two are studied while the others are held constant, is called:",
+  "options": {
+   "A": "Non-linear correlation",
+   "B": "Multiple correlation",
+   "C": "Simple correlation",
+   "D": "Partial correlation"
+  },
+  "answer": "D",
+  "explanation": "Partial correlation studies two variables while keeping the effect of the other variables constant. Multiple correlation studies three or more variables together."
+ },
+ {
+  "id": "ACS317-072",
+  "topic": "7. Correlation Analysis",
+  "question": "A disadvantage of the scatter diagram method of studying correlation is that it:",
+  "options": {
+   "A": "Can only be used for negative correlation",
+   "B": "Is very hard to draw",
+   "C": "Is badly distorted by extreme values",
+   "D": "Does not give a precise degree of correlation"
+  },
+  "answer": "D",
+  "explanation": "A scatter diagram shows the general pattern but gives no exact measure of correlation and cannot be treated further mathematically. It is easy to draw, and extreme points stay isolated."
+ },
+ {
+  "id": "ACS317-073",
+  "topic": "7. Correlation Analysis",
+  "question": "For 10 pairs, Σ(x − x̄)(y − ȳ) = 64, Σ(x − x̄)² = 58 and Σ(y − ȳ)² = 86. Pearson's r is about:",
+  "options": {
+   "A": "0.954",
+   "B": "0.906",
+   "C": "0.744",
+   "D": "0.821"
+  },
+  "answer": "B",
+  "explanation": "r = Σ(x − x̄)(y − ȳ) ÷ √[Σ(x − x̄)² Σ(y − ȳ)²] = 64 ÷ √(58 × 86) = 64 ÷ 70.63 ≈ 0.906."
+ },
+ {
+  "id": "ACS317-074",
+  "topic": "7. Correlation Analysis",
+  "question": "For 7 couples, nΣxy − ΣxΣy = 1,400, nΣx² − (Σx)² = 1,120 and nΣy² − (Σy)² = 2,960. The correlation coefficient is about:",
+  "options": {
+   "A": "0.769",
+   "B": "0.591",
+   "C": "1.250",
+   "D": "0.473"
+  },
+  "answer": "A",
+  "explanation": "r = 1,400 ÷ √(1,120 × 2,960) = 1,400 ÷ 1,820.77 ≈ 0.769. (0.591 is r².)"
+ },
+ {
+  "id": "ACS317-075",
+  "topic": "7. Correlation Analysis",
+  "question": "For 8 pairs of ranks, ΣD² = 4. Spearman's rank correlation coefficient is about:",
+  "options": {
+   "A": "0.952",
+   "B": "0.500",
+   "C": "0.976",
+   "D": "0.881"
+  },
+  "answer": "A",
+  "explanation": "R = 1 − 6ΣD² ÷ [n(n² − 1)] = 1 − 24 ÷ (8 × 63) = 1 − 0.048 ≈ 0.952."
+ },
+ {
+  "id": "ACS317-076",
+  "topic": "7. Correlation Analysis",
+  "question": "In rank correlation, if the 3rd and 4th largest values are equal, each is given the rank:",
+  "options": {
+   "A": "3.5",
+   "B": "3",
+   "C": "7",
+   "D": "4"
+  },
+  "answer": "A",
+  "explanation": "Tied values share the average of the ranks they occupy: (3 + 4) ÷ 2 = 3.5."
+ },
+ {
+  "id": "ACS317-077",
+  "topic": "7. Correlation Analysis",
+  "question": "Two variables that move in opposite directions, such as price and quantity demanded, show:",
+  "options": {
+   "A": "Zero correlation",
+   "B": "Negative correlation",
+   "C": "Partial correlation",
+   "D": "Positive correlation"
+  },
+  "answer": "B",
+  "explanation": "Negative (inverse) correlation means an increase in one variable goes with a decrease in the other."
+ },
+ {
+  "id": "ACS317-078",
+  "topic": "7. Correlation Analysis",
+  "question": "Which statement about correlation is correct?",
+  "options": {
+   "A": "A high correlation proves that X causes Y",
+   "B": "Correlation can only be computed for ranked data",
+   "C": "Correlation measures the strength and direction of association",
+   "D": "Correlation gives the equation used to predict Y from X"
+  },
+  "answer": "C",
+  "explanation": "Correlation analysis measures the degree and direction of association; it does not prove cause and effect and does not give a prediction equation, which is the job of regression."
+ },
+ {
+  "id": "ACS317-079",
+  "topic": "8. Simple Linear Regression",
+  "question": "A human resource manager finds that revenue y (₦'000) and number of people trained x are related by y = 20 + 3x. The expected revenue when 10 people are trained is:",
+  "options": {
+   "A": "₦50,000",
+   "B": "₦5,000",
+   "C": "₦230,000",
+   "D": "₦500"
+  },
+  "answer": "A",
+  "explanation": "y = 20 + 3(10) = 50 thousand naira = ₦50,000."
+ },
+ {
+  "id": "ACS317-080",
+  "topic": "8. Simple Linear Regression",
+  "question": "The regression coefficient b in ŷ = a + bX is:",
+  "options": {
+   "A": "The average change in X per unit change in Y",
+   "B": "The predicted value of Y when X equals zero",
+   "C": "The average change in Y per unit change in X",
+   "D": "The total change in Y over the whole data range"
+  },
+  "answer": "C",
+  "explanation": "The slope b is the average change in the dependent variable Y for a one-unit change in the independent variable X. The predicted Y at X = 0 is the intercept a."
+ },
+ {
+  "id": "ACS317-081",
+  "topic": "8. Simple Linear Regression",
+  "question": "The least squares regression line is the line that minimises:",
+  "options": {
+   "A": "Σ(y − ŷ)",
+   "B": "Σ(y − ŷ)²",
+   "C": "Σ|x − y|",
+   "D": "Σ(x − x̄)²"
+  },
+  "answer": "B",
+  "explanation": "Least squares chooses a and b to minimise the sum of squared deviations between observed and predicted values, Σ(y − ŷ)²."
+ },
+ {
+  "id": "ACS317-082",
+  "topic": "8. Simple Linear Regression",
+  "question": "For five observations, n = 5, Σx = 26, Σy = 17, Σx² = 158 and Σxy = 100. The slope b of the regression of y on x is about:",
+  "options": {
+   "A": "0.5088",
+   "B": "0.4054",
+   "C": "1.9655",
+   "D": "0.6538"
+  },
+  "answer": "A",
+  "explanation": "b = [nΣxy − ΣxΣy] ÷ [nΣx² − (Σx)²] = (500 − 442) ÷ (790 − 676) = 58 ÷ 114 ≈ 0.5088."
+ },
+ {
+  "id": "ACS317-083",
+  "topic": "8. Simple Linear Regression",
+  "question": "Using b = 0.50877, x̄ = 5.2 and ȳ = 3.4, the intercept a is about:",
+  "options": {
+   "A": "3.4704",
+   "B": "0.7544",
+   "C": "1.4544",
+   "D": "2.6457"
+  },
+  "answer": "B",
+  "explanation": "a = ȳ − b x̄ = 3.4 − 0.50877 × 5.2 = 3.4 − 2.6456 ≈ 0.7544."
+ },
+ {
+  "id": "ACS317-084",
+  "topic": "8. Simple Linear Regression",
+  "question": "Using a = 0.7544 and b = 0.50877, the predicted y when x = 4 is about:",
+  "options": {
+   "A": "5.106",
+   "B": "2.035",
+   "C": "3.400",
+   "D": "2.789"
+  },
+  "answer": "D",
+  "explanation": "ŷ = 0.7544 + 0.50877 × 4 = 0.7544 + 2.03508 ≈ 2.789."
+ },
+ {
+  "id": "ACS317-085",
+  "topic": "8. Simple Linear Regression",
+  "question": "A demand equation is estimated as ŷ = 288.419 − 14.1544x, where x is price (₦) and y is demand ('000 units). Predicted demand at ₦15 is about:",
+  "options": {
+   "A": "500.73 thousand units",
+   "B": "212.32 thousand units",
+   "C": "76.10 thousand units",
+   "D": "66.62 thousand units"
+  },
+  "answer": "C",
+  "explanation": "ŷ = 288.419 − 14.1544 × 15 = 288.419 − 212.316 ≈ 76.10 thousand units."
+ },
+ {
+  "id": "ACS317-086",
+  "topic": "8. Simple Linear Regression",
+  "question": "Which of the following is TRUE of the t statistic for the slope in simple regression?",
+  "options": {
+   "A": "It measures the share of variation that is explained",
+   "B": "It equals the coefficient divided by its standard error",
+   "C": "It always has n − 1 degrees of freedom",
+   "D": "It tests whether the slope b is equal to one"
+  },
+  "answer": "B",
+  "explanation": "t = b ÷ s_b, the regression coefficient divided by its standard error, tests H₀: β₁ = 0 with n − 2 df. A significant t means X makes a significant contribution to predicting Y."
+ },
+ {
+  "id": "ACS317-087",
+  "topic": "8. Simple Linear Regression",
+  "question": "In regression, SST = 11.2 and SSE = 5.298. The coefficient of determination r² is about:",
+  "options": {
+   "A": "0.527",
+   "B": "2.114",
+   "C": "0.726",
+   "D": "0.473"
+  },
+  "answer": "A",
+  "explanation": "SSR = SST − SSE = 5.902, so r² = SSR ÷ SST = 5.902 ÷ 11.2 ≈ 0.527: about 53% of the variation in y is explained."
+ },
+ {
+  "id": "ACS317-088",
+  "topic": "8. Simple Linear Regression",
+  "question": "The regression coefficient of Y on X is 0.5088 and of X on Y is 1.0357. The correlation coefficient is about:",
+  "options": {
+   "A": "0.772",
+   "B": "0.527",
+   "C": "0.726",
+   "D": "1.544"
+  },
+  "answer": "C",
+  "explanation": "b_yx × b_xy = r², so r = √(0.5088 × 1.0357) = √0.527 ≈ 0.726, positive because both coefficients are positive."
+ },
+ {
+  "id": "ACS317-089",
+  "topic": "8. Simple Linear Regression",
+  "question": "The two regression lines (Y on X and X on Y) intersect at the point:",
+  "options": {
+   "A": "(0, 0)",
+   "B": "(1, r)",
+   "C": "(a, b)",
+   "D": "(x̄, ȳ)"
+  },
+  "answer": "D",
+  "explanation": "Both least squares lines pass through the point of means (x̄, ȳ), so that is where they cross."
+ },
+ {
+  "id": "ACS317-090",
+  "topic": "9. Index Numbers",
+  "question": "Laspeyres' index = 110 and Paasche's index = 108. Fisher's ideal index is about:",
+  "options": {
+   "A": "100.0",
+   "B": "109.0",
+   "C": "108.0",
+   "D": "110.0"
+  },
+  "answer": "B",
+  "explanation": "Fisher's index is the geometric mean of Laspeyres and Paasche: √(110 × 108) = √11,880 ≈ 109.0."
+ },
+ {
+  "id": "ACS317-091",
+  "topic": "9. Index Numbers",
+  "question": "The purchasing power of money is best measured with the help of the:",
+  "options": {
+   "A": "Fisher's ideal index",
+   "B": "Quantity index",
+   "C": "Simple aggregative index",
+   "D": "Consumer price index"
+  },
+  "answer": "D",
+  "explanation": "Purchasing power = 1 ÷ CPI × 100, so the consumer price (cost of living) index is used."
+ },
+ {
+  "id": "ACS317-092",
+  "topic": "9. Index Numbers",
+  "question": "Laspeyres' price index uses as weights the:",
+  "options": {
+   "A": "Average of base and current quantities",
+   "B": "Prices of the current year",
+   "C": "Current-year quantities",
+   "D": "Base-year quantities"
+  },
+  "answer": "D",
+  "explanation": "Laspeyres: Σp₁q₀ ÷ Σp₀q₀ × 100, weighted by base-year quantities. Paasche uses current-year quantities."
+ },
+ {
+  "id": "ACS317-093",
+  "topic": "9. Index Numbers",
+  "question": "Given Σp₀q₀ = 156, Σp₀q₁ = 142, Σp₁q₀ = 209 and Σp₁q₁ = 183, Paasche's price index is about:",
+  "options": {
+   "A": "131.42",
+   "B": "117.31",
+   "C": "133.97",
+   "D": "128.87"
+  },
+  "answer": "D",
+  "explanation": "Paasche = Σp₁q₁ ÷ Σp₀q₁ × 100 = 183 ÷ 142 × 100 ≈ 128.87. (133.97 is Laspeyres and 117.31 is the value index.)"
+ },
+ {
+  "id": "ACS317-094",
+  "topic": "9. Index Numbers",
+  "question": "Using the same totals (156, 142, 209, 183), the Marshall-Edgeworth price index is about:",
+  "options": {
+   "A": "128.87",
+   "B": "131.54",
+   "C": "133.97",
+   "D": "131.40"
+  },
+  "answer": "B",
+  "explanation": "Marshall-Edgeworth = (Σp₁q₀ + Σp₁q₁) ÷ (Σp₀q₀ + Σp₀q₁) × 100 = 392 ÷ 298 × 100 ≈ 131.54. (131.40 is Fisher.)"
+ },
+ {
+  "id": "ACS317-095",
+  "topic": "9. Index Numbers",
+  "question": "Prices of four items total ₦50 in the base year and ₦68 in the current year. The simple aggregative price index is:",
+  "options": {
+   "A": "118",
+   "B": "73.5",
+   "C": "136",
+   "D": "68"
+  },
+  "answer": "C",
+  "explanation": "Simple aggregative index = Σp₁ ÷ Σp₀ × 100 = 68 ÷ 50 × 100 = 136, a 36% rise."
+ },
+ {
+  "id": "ACS317-096",
+  "topic": "9. Index Numbers",
+  "question": "If the price index is 120 and the quantity index is 110 (same base), the value index is:",
+  "options": {
+   "A": "132",
+   "B": "115",
+   "C": "109",
+   "D": "230"
+  },
+  "answer": "A",
+  "explanation": "Value index = price index × quantity index ÷ 100 = 120 × 110 ÷ 100 = 132."
+ },
+ {
+  "id": "ACS317-097",
+  "topic": "9. Index Numbers",
+  "question": "Which test of adequacy is satisfied by Fisher's index but by neither Laspeyres' nor Paasche's?",
+  "options": {
+   "A": "The circular test",
+   "B": "The factor reversal test",
+   "C": "The base selection test",
+   "D": "The unit test"
+  },
+  "answer": "B",
+  "explanation": "Fisher's index satisfies both the time reversal and the factor reversal tests, which is why it is called ideal. Laspeyres and Paasche fail both. Fisher does not satisfy the circular test."
+ },
+ {
+  "id": "ACS317-098",
+  "topic": "9. Index Numbers",
+  "question": "A worker earns ₦50,000 when the consumer price index is 160. The real wage (base-year naira) is:",
+  "options": {
+   "A": "₦31,250",
+   "B": "₦50,160",
+   "C": "₦30,000",
+   "D": "₦80,000"
+  },
+  "answer": "A",
+  "explanation": "Real wage = money wage ÷ CPI × 100 = 50,000 ÷ 160 × 100 = ₦31,250."
+ },
+ {
+  "id": "ACS317-099",
+  "topic": "9. Index Numbers",
+  "question": "A price rises from ₦65 in one year to ₦72 the next. The link relative for the second year is about:",
+  "options": {
+   "A": "120.00",
+   "B": "90.28",
+   "C": "110.77",
+   "D": "107.00"
+  },
+  "answer": "C",
+  "explanation": "Link relative = current price ÷ previous year's price × 100 = 72 ÷ 65 × 100 ≈ 110.77."
+ },
+ {
+  "id": "ACS317-100",
+  "topic": "9. Index Numbers",
+  "question": "Which formula fails the unit test because it is affected by the units in which prices are quoted?",
+  "options": {
+   "A": "Simple aggregative index",
+   "B": "Laspeyres' index",
+   "C": "Paasche's index",
+   "D": "Fisher's ideal index"
+  },
+  "answer": "A",
+  "explanation": "The simple aggregative index Σp₁/Σp₀ depends on the units of quotation (per kg, per litre); all the other formulas discussed satisfy the unit test."
+ },
+ {
+  "id": "ACS317-101",
+  "topic": "9. Index Numbers",
+  "question": "When choosing a base period for an index number, the base year should be:",
+  "options": {
+   "A": "A normal year that is not too far in the past",
+   "B": "The earliest year for which any data at all exist",
+   "C": "Any year, because the choice makes no difference",
+   "D": "A year of war or famine, to show the full range of changes"
+  },
+  "answer": "A",
+  "explanation": "The base period should be a normal period of relative stability, free of extraordinary events, and should not be in the too-distant past."
+ },
+ {
+  "id": "ACS317-102",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "A fall in factory output during a two-week workers' strike is an example of which time series component?",
+  "options": {
+   "A": "Secular trend",
+   "B": "Seasonal variation",
+   "C": "Irregular variation",
+   "D": "Cyclical variation"
+  },
+  "answer": "C",
+  "explanation": "A strike is an unforeseen, unpredictable event, so its effect is an irregular (random) variation."
+ },
+ {
+  "id": "ACS317-103",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "A need to increase wheat production steadily because the population keeps growing is associated with:",
+  "options": {
+   "A": "Irregular variation",
+   "B": "Seasonal variation",
+   "C": "Secular trend",
+   "D": "Cyclical variation"
+  },
+  "answer": "C",
+  "explanation": "A long-term general tendency to increase is the secular trend."
+ },
+ {
+  "id": "ACS317-104",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "Recession, as a phase of the business cycle, is part of which component?",
+  "options": {
+   "A": "Seasonal variation",
+   "B": "Cyclical variation",
+   "C": "Secular trend",
+   "D": "Irregular variation"
+  },
+  "answer": "B",
+  "explanation": "The business cycle (prosperity, recession, depression, recovery) is the cyclical component."
+ },
+ {
+  "id": "ACS317-105",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "The multiplicative model of a time series is written as:",
+  "options": {
+   "A": "Y = (T + C) ÷ (S + I)",
+   "B": "Y = T + C + S + I",
+   "C": "Y = T + C × S + I",
+   "D": "Y = T × C × S × I"
+  },
+  "answer": "D",
+  "explanation": "The multiplicative model is Y = T × C × S × I, which assumes the components interact. The additive model is Y = T + C + S + I."
+ },
+ {
+  "id": "ACS317-106",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "A sequence has 200 numbers. How many values will a moving average of order 5 produce?",
+  "options": {
+   "A": "198",
+   "B": "195",
+   "C": "200",
+   "D": "196"
+  },
+  "answer": "D",
+  "explanation": "A moving average of order k on n values gives n − k + 1 averages: 200 − 5 + 1 = 196."
+ },
+ {
+  "id": "ACS317-107",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "The values 1,200, 1,500 and 1,400 are three consecutive years' wages. Their 3-year moving average, placed at the middle year, is about:",
+  "options": {
+   "A": "4,100.00",
+   "B": "1,366.67",
+   "C": "1,450.00",
+   "D": "1,400.00"
+  },
+  "answer": "B",
+  "explanation": "3-year moving average = (1,200 + 1,500 + 1,400) ÷ 3 = 4,100 ÷ 3 ≈ 1,366.67, placed at the middle year."
+ },
+ {
+  "id": "ACS317-108",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "Consecutive 4-year moving totals are 5,120 and 5,270. The centred 4-year moving average is:",
+  "options": {
+   "A": "1,317.50",
+   "B": "1,298.75",
+   "C": "1,280.00",
+   "D": "2,597.50"
+  },
+  "answer": "B",
+  "explanation": "Centring: add the two 4-year totals and divide by 8: (5,120 + 5,270) ÷ 8 = 10,390 ÷ 8 = 1,298.75."
+ },
+ {
+  "id": "ACS317-109",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "Seven years' profits are coded X = −3 to 3, giving ΣY = 532, ΣXY = 136 and ΣX² = 28. The trend equation is:",
+  "options": {
+   "A": "Y = 76 + 19.43X",
+   "B": "Y = 4.857 + 76X",
+   "C": "Y = 76 + 4.857X",
+   "D": "Y = 532 + 4.857X"
+  },
+  "answer": "C",
+  "explanation": "With ΣX = 0: a = ΣY ÷ n = 532 ÷ 7 = 76 and b = ΣXY ÷ ΣX² = 136 ÷ 28 ≈ 4.857."
+ },
+ {
+  "id": "ACS317-110",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "Using Y = 76 + 4.857X (X = 0 at the middle of seven years), the forecast three years after the last year (X = 6) is about:",
+  "options": {
+   "A": "90.57",
+   "B": "105.14",
+   "C": "110.00",
+   "D": "80.86"
+  },
+  "answer": "B",
+  "explanation": "The last year is X = 3, so three years later X = 6: Y = 76 + 4.857 × 6 = 76 + 29.14 ≈ 105.14."
+ },
+ {
+  "id": "ACS317-111",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "Six years of data are coded X = −5, −3, −1, 1, 3, 5 for a least squares trend. Moving forward by one year changes X by:",
+  "options": {
+   "A": "2",
+   "B": "6",
+   "C": "1",
+   "D": "0.5"
+  },
+  "answer": "A",
+  "explanation": "With an even number of years and this coding, one unit of X is half a year, so one year adds 2 to X."
+ },
+ {
+  "id": "ACS317-112",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "Using exponential smoothing with α = 0.5, the previous smoothed value is 168 and the new observation is 158. The new smoothed value is:",
+  "options": {
+   "A": "160",
+   "B": "158",
+   "C": "166",
+   "D": "163"
+  },
+  "answer": "D",
+  "explanation": "Sₜ = αyₜ + (1 − α)Sₜ₋₁ = 0.5 × 158 + 0.5 × 168 = 79 + 84 = 163."
+ },
+ {
+  "id": "ACS317-113",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "A disadvantage of the freehand (graphic) method of fitting a trend is that it is:",
+  "options": {
+   "A": "Unable to show the direction of any trend",
+   "B": "Only usable when the data are seasonal",
+   "C": "Subjective: different people draw different lines",
+   "D": "Too heavy in calculation for most users"
+  },
+  "answer": "C",
+  "explanation": "The freehand method needs no calculation, but it is subjective, so different people may draw lines in different positions and slopes."
+ }
+]

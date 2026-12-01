@@ -12,12 +12,16 @@ const { blocksToPlain, parseCover, parseTopic, plainInline } = require('./study-
 const { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING, REPLACED_BEFORE_IMPORT } = require('./study-guides/imports.cjs')
 const { EXAM_LINE: EXAM_LINE_2026, GUIDE_UPDATES } = require('./study-guides/updates.cjs')
 const { GUIDE_REPLACEMENTS } = require('./study-guides/replacements.cjs')
+const { FINAL_PACK_UPDATES } = require('./study-guides/final-pack.cjs')
 
 const GUIDE_DIR = path.join(__dirname, 'study-guides')
 const SOURCE_DIR = path.join(GUIDE_DIR, 'source')
 // The files a later update replaced (study-guides/updates.cjs), and every file of a guide a later guide replaced whole
 // (study-guides/replacements.cjs), as the guide's import read them.
 const SUPERSEDED_DIR = path.join(GUIDE_DIR, 'superseded')
+// The files the owner's final pack (30 Nov 2026) replaced, as they were the day before (study-guides/final-pack.cjs).
+const FINAL_PACK_SUPERSEDED = 'superseded-2026-11-30'
+const FINAL_PACK_SUPERSEDED_DIR = path.join(GUIDE_DIR, FINAL_PACK_SUPERSEDED)
 /** The files of a course's guide that a later guide replaced whole, which its import read: null when none did. */
 const replacedFiles = code => GUIDE_REPLACEMENTS.find(entry => entry.code === code && !entry.copyOf)?.superseded ?? null
 const MANIFEST_PATH = path.join(GUIDE_DIR, 'manifest.json')
@@ -46,6 +50,8 @@ const OVERVIEW_TEXT = { AMS101: EXAM_LINE,
     'BUA303', 'BUA305', 'BUA310', 'BUA319', 'BUA321', 'BUA323', 'ACS-CM201', 'ACS-CM203', 'ACS-CM205', 'INS307',
     // ECO 201's first guide (30 Nov 2026): her new line too.
     'ECO201',
+    // The final pack's new guides (30 Nov 2026): her new line too. LAG-BUA221's guide creates no overview (GUIDE_IMPORTS).
+    'BUA313', 'LAG-EHR215', 'ECO203',
   ].map(code => [code, EXAM_LINE_2026])),
   INS301: 'Expect theory questions, where you define, list, explain and distinguish, as well as objective questions and short calculations (risk value, matrix scores, frequency and severity, expected loss).',
   INS303: 'A final comprehensive exam or project. Be ready for objective questions and theory questions where you define, explain and calculate (average, business interruption, reinsurance shares).' }
@@ -59,8 +65,12 @@ const COVER_TITLES = { EHR201: 'Human Resource Planning and Administration', EHR
   BUA323: 'Supply Chain Management (Logistics and Supply Chain Management)',
   // ECO 201's cover (owner, 30 Nov 2026) numbers the course; her course list and the catalogue do not, and the course keeps
   // their title. Only this cover may add the numeral (NUMBERED_COVERS).
-  ECO201: 'Introduction to Microeconomics I' }
-const NUMBERED_COVERS = ['ECO201']
+  ECO201: 'Introduction to Microeconomics I',
+  // The final pack (30 Nov 2026): BUA 313's old code in brackets, as BUA305's; "and" for LAG-EHR215's "&"; and ECO 203's
+  // cover numbers the course as ECO 201's does.
+  BUA313: 'Innovation Management (formerly BUS 329)', 'LAG-EHR215': 'Labour Administration and Inspection',
+  ECO203: 'Introduction to Macroeconomics I' }
+const NUMBERED_COVERS = ['ECO201', 'ECO203']
 const titleWords = title => title.replace(/ \([^()]*\)$/, '').replaceAll(' & ', ' and ').replaceAll("'", '').toLowerCase()
 const sameTitle = (left, right) => titleWords(left) === titleWords(right)
 const COURSES_MODULE = path.join(__dirname, '../../lib/data/study-guide-courses.ts')
@@ -87,11 +97,20 @@ function sourceDigests(dir = SOURCE_DIR) {
 
 /** The committed manifest, which must list exactly the committed files with their digests: the guides' current files and
  *  the files an update replaced. */
-function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersededDir = SUPERSEDED_DIR) {
+function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersededDir = SUPERSEDED_DIR,
+  finalPackDir = FINAL_PACK_SUPERSEDED_DIR) {
   const committed = JSON.parse(fs.readFileSync(manifestPath, 'utf8'))
   assert.deepEqual(committed, { algorithm: 'sha256', files: sourceDigests(dir),
-    ...(fs.existsSync(supersededDir) ? { superseded: sourceDigests(supersededDir) } : {}) },
+    ...(fs.existsSync(supersededDir) ? { superseded: sourceDigests(supersededDir) } : {}),
+    ...(fs.existsSync(finalPackDir) ? { [FINAL_PACK_SUPERSEDED]: sourceDigests(finalPackDir) } : {}) },
     'study guide sources differ from scripts/managed-content/study-guides/manifest.json')
+  // The final pack's superseded files are exactly the files it names, each different from her current file.
+  const finalPack = committed[FINAL_PACK_SUPERSEDED] ?? {}
+  assert.deepEqual(Object.keys(finalPack).sort(), Object.entries(FINAL_PACK_UPDATES)
+    .flatMap(([code, files]) => files.map(file => `${code}/${file}`)).sort(), `${FINAL_PACK_SUPERSEDED}/: the files the final pack replaced`)
+  for (const name of Object.keys(finalPack)) {
+    assert.notEqual(finalPack[name], committed.files[name], `${FINAL_PACK_SUPERSEDED}/${name}: the same as the current file`)
+  }
   // Every superseded file is one an update names, one a guide never imported had, which a later guide replaced, or one of a
   // guide a later guide replaced whole; and it differs from the current file.
   for (const name of Object.keys(committed.superseded ?? {})) {
@@ -108,17 +127,21 @@ function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersede
   return committed
 }
 
-/** A guide file as the guide's import read it: the current file, or the one an update or a whole replacement replaced
- *  (study-guides/updates.cjs, study-guides/replacements.cjs) when `imported` and it names it. */
+/** A guide file as the guide's import read it (`imported` true): the one an update or a whole replacement replaced
+ *  (study-guides/updates.cjs, study-guides/replacements.cjs) when it names it. With `imported` false, as it was before the
+ *  final pack (the file the 28 Nov updates and FIN 101's replacement guide read); with 'current', her current file. A file
+ *  the final pack replaced (study-guides/final-pack.cjs) is in superseded-2026-11-30/ as it was the day before. */
 function guideFile(code, name, imported) {
-  const replaced = imported && (GUIDE_UPDATES[code]?.includes(name) || replacedFiles(code)?.includes(name))
-  return fs.readFileSync(path.join(replaced ? SUPERSEDED_DIR : SOURCE_DIR, code, name), 'utf8')
+  const replaced = imported === true && (GUIDE_UPDATES[code]?.includes(name) || replacedFiles(code)?.includes(name))
+  const finalPack = imported !== 'current' && FINAL_PACK_UPDATES[code]?.includes(name)
+  return fs.readFileSync(path.join(replaced ? SUPERSEDED_DIR : finalPack ? FINAL_PACK_SUPERSEDED_DIR : SOURCE_DIR, code, name), 'utf8')
 }
 
-/** A guide's cover and topics, as its import read them, or with `imported` false as its current files have them. A guide
- *  a later guide replaced whole has the topics of its superseded files. */
+/** A guide's cover and topics, as its import read them, with `imported` false as its files were before the final pack, or
+ *  with 'current' as her current files have them. A guide a later guide replaced whole has the topics of its superseded
+ *  files. */
 function readGuide(code, imported = true) {
-  const whole = imported ? replacedFiles(code) : null
+  const whole = imported === true ? replacedFiles(code) : null
   const names = (whole ?? fs.readdirSync(path.join(SOURCE_DIR, code))).filter(name => /^T[1-9]\d*\.md$/.test(name))
     .sort((a, b) => Number(a.slice(1, -3)) - Number(b.slice(1, -3)))
   const topics = names.map((name, index) => {
@@ -206,10 +229,19 @@ function guidePlan(entry, manifest, bankPlans, overviewRevisions) {
   const course = guideCourse(entry, manifest, bankPlan)
   const { courseId } = course
   const { cover, topics } = readGuide(entry.code)
+  // A guide on a course the owner content rule emptied (`onEmptied`: LAG-BUA221 on consumer-behaviour, 30 Nov 2026): the
+  // rule withdrew the course's own notes and overview, so it publishes nothing the guide replaces or keeps. The course keeps
+  // its one overview, withdrawn, so the guide creates none.
+  const emptied = entry.onEmptied === true
+  if (emptied) {
+    const { NOTES_RETIRED, OWNER_RULE_MIGRATION } = require('./owner-rule.cjs')
+    assert.ok(NOTES_RETIRED.includes(course.slug) && entry.migration > OWNER_RULE_MIGRATION && !course.created,
+      `${entry.code}: a guide on a course the owner content rule emptied, after the rule`)
+  }
   // Today's published study items. Replacing them is a decision recorded on the import: the notes (replacesNotes) and
   // the theory questions with their answers (replacesTheory). Theory the import does not replace stays published
   // exactly as it is.
-  const today = manifest.items.filter(item => item.courseId === courseId && STUDY_KINDS.includes(item.kind))
+  const today = emptied ? [] : manifest.items.filter(item => item.courseId === courseId && STUDY_KINDS.includes(item.kind))
   const todayNotes = today.filter(item => item.kind === 'note')
   assert.equal(todayNotes.length, entry.replacesNotes ?? 0,
     `${entry.code}: the course publishes ${todayNotes.length} notes today; replacing them is a decision (replacesNotes)`)
@@ -272,7 +304,10 @@ function guidePlan(entry, manifest, bankPlans, overviewRevisions) {
   const lists = { outcomes: cover.outcomes.map(plainInline), assessment: assessmentLines(entry.code, cover.assessment) }
   const overviewItem = manifest.items.find(item => item.courseId === courseId && item.kind === 'course_overview')
   let overview
-  if (overviewItem) {
+  if (emptied) {
+    assert.ok(overviewItem, `${entry.code}: the course keeps the overview the owner content rule withdrew`)
+    overview = null
+  } else if (overviewItem) {
     // The overview gains the outcomes and how the course is assessed, on top of what it publishes today.
     const revised = overviewRevisions.find(row => row.itemId === overviewItem.itemId)
     const before = revised ? revised.after : overviewItem.payload
@@ -512,8 +547,9 @@ function migrationSql(plan) {
     ...(plan.retired.theory_question.length ? [`-- So are its own ${plan.retired.theory_question.length} theory questions and their answers: the guide's ${
       plan.theory.length} replace them.`] : []),
     ...(plan.keep.length ? [`-- Its own ${plan.before.theory_question.length} theory questions and their answers stay published as they are.`] : []),
-    plan.overview.create ? '-- The course has no overview: one is created with its outcomes and how it is assessed.'
-      : '-- The course overview gains its outcomes and how the course is assessed.',
+    plan.overview === null ? `-- The owner content rule withdrew the course's own notes and overview (${require('./owner-rule.cjs').OWNER_RULE_MIGRATION.slice(0, 14)}), so it publishes\n-- nothing this import replaces. A course has one overview, so the guide creates none.`
+      : plan.overview.create ? '-- The course has no overview: one is created with its outcomes and how it is assessed.'
+        : '-- The course overview gains its outcomes and how the course is assessed.',
     "-- private.study_guide(guide, 'rollback') unpublishes the guide's items again and brings back what the course",
     '-- published before; nothing is deleted.',
   ])
@@ -615,19 +651,21 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
     const answerKeys = plan.theory.map(question => question.answer.sourceKey)
     // A guide imported after the owner content rule has no theory question, so no answer either.
     const t = plan.theory.length
-    const own = n + t * 2 + (plan.overview.create ? 1 : 0)
+    // A guide on a course the owner content rule emptied (LAG-BUA221) has no overview of its own (`plan.overview` null).
+    const o = plan.overview ? 1 : 0
+    const own = n + t * 2 + (plan.overview?.create ? 1 : 0)
     // An item whose current revision is a later layer's, left in the history when that layer was rolled back for this test
     // (a bank replacement's or revision's relink of a note, a new home page's overview), is at revision one in every
     // other way.
     const pendingNotes = later.pendingNotes ?? new Map()
-    const created = plan.overview.create ? later.pending.get(plan.overview.itemId) : undefined
+    const created = plan.overview?.create ? later.pending.get(plan.overview.itemId) : undefined
     const pendingItems = [...plan.notes.filter(note => pendingNotes.has(note.itemId)).map(note => [note.itemId, pendingNotes.get(note.itemId)]),
       ...(created === undefined ? [] : [[plan.overview.itemId, created]])]
     const pendingRevisions = [...new Set(pendingItems.map(([, revision]) => revision))].sort()
     const revisionOne = pendingRevisions.length ? `(current_revision = 1${pendingRevisions.map(revision => ` or (id = any (${
       sqlArray(pendingItems.filter(([, other]) => other === revision).map(([id]) => id), 'uuid')}) and current_revision = ${revision})`).join('')})`
       : 'current_revision = 1'
-    const overview = `'${plan.overview.itemId}'::uuid`
+    const overview = plan.overview ? `'${plan.overview.itemId}'::uuid` : null
     // After the import the course publishes the guide's items and the theory of its own that the import keeps.
     const keptKeys = kind => plan.before[kind].filter(key => !plan.retired[kind].includes(key))
     const afterKeys = { note: noteKeys, theory_question: [...keptKeys('theory_question'), ...theoryKeys],
@@ -640,7 +678,7 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
     lines.push(
       '-- ---------------------------------------------------------------------------------------------------------------',
       `-- ${plan.code} (${plan.slug}): ${n} topics${replacing.length ? `, replacing ${replacing.join(' and ')}` : ''}${
-        plan.keep.length ? `, keeping ${plan.keep.length} theory items` : ''}${plan.overview.create ? ', a new overview' : ''}${
+        plan.keep.length ? `, keeping ${plan.keep.length} theory items` : ''}${plan.overview?.create ? ', a new overview' : ''}${
         plan.created ? ', a new course' : ''}.`,
       '-- ---------------------------------------------------------------------------------------------------------------',
       ...published(afterKeys, 'after the import'),
@@ -678,7 +716,10 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
         `  and source_key = any (${sqlArray([...plan.before.theory_question, ...plan.before.model_answer, ...plan.before.rubric])})`,
         `  and published_revision = 1 and created_by <> '${GUIDE_ACTOR}'), ${plan.keep.length}, ${label("the course's own theory questions and answers are untouched")});`)
     }
-    if (plan.overview.create) {
+    if (!plan.overview) {
+      lines.push(`select is((select count(*)::integer from public.managed_content_items where course_id = ${course} and kind = 'course_overview'`,
+        `  and published_revision is null), 1, ${label('the overview the owner content rule withdrew stays withdrawn, and the guide creates none')});`)
+    } else if (plan.overview.create) {
       lines.push(`select is(pg_temp.pointers(${overview}), '[1, ${created ?? 1}, 1]'::jsonb, ${label('a new overview is published at revision one')});`,
         `select is(pg_temp.payload(${overview}), ${sqlJson(plan.overview.after)},`,
         `  ${label('the overview: the official title, the examinable line as its text, the outcomes and the rest of how the course is assessed')});`,
@@ -695,7 +736,7 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
         `  where now_published.item_id = ${overview} and now_published.revision = ${revision}), true, ${label('the rest of the overview is unchanged')});`)
     }
     lines.push(`select is((select count(*)::integer from public.managed_content_publications p join public.managed_content_items i on i.id = p.item_id`,
-      `  where i.course_id = ${course} and p.acted_by = '${GUIDE_ACTOR}' and p.action = 'publish'), ${n + t * 2 + 1}, ${label('every publication is in the history')});`,
+      `  where i.course_id = ${course} and p.acted_by = '${GUIDE_ACTOR}' and p.action = 'publish'), ${n + t * 2 + o}, ${label('every publication is in the history')});`,
       `select is((select count(*)::integer from public.managed_content_publications p join public.managed_content_items i on i.id = p.item_id`,
       `  where i.course_id = ${course} and p.acted_by = '${GUIDE_ACTOR}' and p.action = 'unpublish'), ${plan.retire.length}, ${label('and so is every unpublication')});`)
     if (plan.created) {
@@ -810,7 +851,9 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
         `    and p.acted_by = '${GUIDE_ACTOR}' and p.action = 'publish'),`,
         `  ${retiredTheory.length}, ${label('through the publish history')});`)
     }
-    if (plan.overview.create) {
+    if (!plan.overview) {
+      // Nothing of an overview to check: it never had one of its own.
+    } else if (plan.overview.create) {
       lines.push(`select is(pg_temp.pointers(${overview}), '[null, ${created ?? 1}, 1]'::jsonb, ${label('the overview it created is unpublished and kept')});`)
     } else {
       lines.push(`select is((select published_revision from public.managed_content_items where id = ${overview}), ${plan.overview.beforeRevision},`,
@@ -822,17 +865,17 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
         `  ${label('the course and its catalogue link stay, as a rolled-back bank leaves them')});`)
     }
     lines.push(`select is(private.study_guide(${guide}, 'rollback'), 'unchanged', ${label('a second rollback is unchanged')});`, save('rolled back'),
-      'savepoint edited_overview;',
-      'insert into public.managed_content_revisions (item_id, revision, payload, authored_by)',
-      `  select id, current_revision + 1, '{"title":"Edited","body":"Edited"}'::jsonb, '${OPERATOR}' from public.managed_content_items where id = ${overview};`,
-      plan.overview.create
-        ? `update public.managed_content_items set current_revision = current_revision + 1, lock_version = lock_version + 1 where id = ${overview};`
-        : `update public.managed_content_items set current_revision = current_revision + 1, approved_revision = current_revision + 1,\n`
-          + `  published_revision = current_revision + 1, lock_version = lock_version + 3 where id = ${overview};`,
-      save('edited overview'),
-      `select throws_ok($$select private.study_guide(${guide}, 'apply')$$, 'P0001', ${refused('apply')}, ${label('an edited overview is refused')});`,
-      `select is(${state}, ${snapshot('edited overview')}, ${label('and nothing changed')});`,
-      'rollback to savepoint edited_overview;',
+      ...(overview ? ['savepoint edited_overview;',
+        'insert into public.managed_content_revisions (item_id, revision, payload, authored_by)',
+        `  select id, current_revision + 1, '{"title":"Edited","body":"Edited"}'::jsonb, '${OPERATOR}' from public.managed_content_items where id = ${overview};`,
+        plan.overview.create
+          ? `update public.managed_content_items set current_revision = current_revision + 1, lock_version = lock_version + 1 where id = ${overview};`
+          : `update public.managed_content_items set current_revision = current_revision + 1, approved_revision = current_revision + 1,\n`
+            + `  published_revision = current_revision + 1, lock_version = lock_version + 3 where id = ${overview};`,
+        save('edited overview'),
+        `select throws_ok($$select private.study_guide(${guide}, 'apply')$$, 'P0001', ${refused('apply')}, ${label('an edited overview is refused')});`,
+        `select is(${state}, ${snapshot('edited overview')}, ${label('and nothing changed')});`,
+        'rollback to savepoint edited_overview;'] : []),
       'savepoint added_note;',
       'insert into public.managed_content_items (id, course_id, kind, source_key, current_revision, approved_revision,',
       '    published_revision, lock_version, created_by)',
@@ -846,10 +889,10 @@ function importsTestSql(plans, later = { rollbacks: [], pending: new Map() }) {
     lines.push(`select is(private.study_guide(${guide}, 'apply'), 'applied', ${label('apply after rollback')});`,
       ...published(afterKeys, 'applied again'),
       `select is((select count(*)::integer from public.managed_content_revisions r join public.managed_content_items i on i.id = r.item_id`,
-      `  where i.course_id = ${course} and r.authored_by = '${GUIDE_ACTOR}'), ${n + t * 2 + 1}, ${label('no revision was written twice')});`,
-      `select is(pg_temp.pointers(${overview}), '${plan.overview.create ? `[1, ${created ?? 1}, 1]` : `[${plan.overview.beforeRevision + 1}, ${
+      `  where i.course_id = ${course} and r.authored_by = '${GUIDE_ACTOR}'), ${n + t * 2 + o}, ${label('no revision was written twice')});`,
+      ...(overview ? [`select is(pg_temp.pointers(${overview}), '${plan.overview.create ? `[1, ${created ?? 1}, 1]` : `[${plan.overview.beforeRevision + 1}, ${
         later.pending.get(plan.overview.itemId) ?? plan.overview.beforeRevision + 1}, ${plan.overview.beforeRevision + 1}]`}'::jsonb,`,
-      `  ${label("the guide's overview is published again")});`, '')
+      `  ${label("the guide's overview is published again")});`] : []), '')
   }
   lines.push('-- Every apply, rerun, refusal and rollback above leaves the course lists exactly as the migrations left them.',
     'select ok((select count(*) from applicability_start) = (select count(*) from public.course_applicability)',
@@ -886,7 +929,9 @@ function coursesModule(plans) {
  *  of every import after the pilot (`later` as importsTestSql takes it). */
 function guideOutputs(plans, later) {
   return [...plans.map(plan => [path.join(__dirname, '../../supabase/migrations', plan.migration), migrationSql(plan)]),
-    [COURSES_MODULE, coursesModule(plans)], [IMPORTS_TEST, importsTestSql(plans.filter(plan => plan.code !== PILOT), later)]]
+    // A guide on a course the owner content rule emptied (LAG-BUA221) is tested with the rule in place
+    // (guide-final-pack.cjs), since the rule refuses to roll back while it is published.
+    [COURSES_MODULE, coursesModule(plans)], [IMPORTS_TEST, importsTestSql(plans.filter(plan => plan.code !== PILOT && !plan.onEmptied), later)]]
 }
 
 /** What each guide publishes, for the parity test: its notes and theory items, the overview it revises or creates,
@@ -911,4 +956,5 @@ function guidePublished(plans) {
 
 module.exports = { EXAMINABLE_LINES, GUIDE_ACTOR, IMPORTS_MIGRATION, OVERVIEW_TEXT, capitalised, systemMigrationOutput, guideTopicPayload, MANIFEST_PATH, SOURCE_DIR,
   SYSTEM_MIGRATION, assessmentLines, checkManifest, coursesModule, guideCopyPlans, guideDocument, guideOutputs, guidePlan, guidePlans,
-  guidePublished, guideRelink, guideRelinkV2, importsTestSql, jsonbBytes, migrationSql, readGuide, sourceDigests, SUPERSEDED_DIR }
+  guidePublished, guideRelink, guideRelinkV2, importsTestSql, jsonbBytes, migrationSql, readGuide, sourceDigests, SUPERSEDED_DIR,
+  FINAL_PACK_SUPERSEDED, FINAL_PACK_SUPERSEDED_DIR }

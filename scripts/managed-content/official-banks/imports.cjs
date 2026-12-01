@@ -20,6 +20,8 @@ const finalBatch = code => (FOLLOW_UP.includes(code) ? FOLLOW_UP_BATCH : 'final-
 const MERGED_BATCH = 'merged-banks-2026-11-29'
 const BATCH_5 = 'ready-materials-batch-5'
 const BATCH_6 = 'ready-materials-batch-6'
+// The owner's final pack (30 Nov 2026), which replaces every pack before it.
+const FINAL_PACK = 'final-pack-2026-11-30'
 // How many of a copy's questions its revision rewrites: as many as its source's revision does, since a copy published its
 // source's questions exactly.
 const COPY_REVISED = { 'LAG-ACS209': 857, 'LAG-ACS213': 1254, FIN101: 251 }
@@ -313,6 +315,57 @@ const IMPORTS = [
   { code: 'FIN-CM101', copyOf: 'FIN101', contentKey: 'introduction-finance-fin-cm101',
     revises: '20261129114700_official_bank_fin_cm101_revision.sql', migration: '20261130100100_official_bank_fin_cm101_topic_names_revision.sql',
     expected: { published: 381, kept: 381, revised: 220, retired: 0, added: 0, bank: 381 } },
+  // The owner's final pack (30 Nov 2026), which replaces every pack before it: for 24 banks on the site her file words some
+  // questions, options or explanations better (figures to more places, "÷" for "/", a case or a name corrected), with the
+  // same ids, answers, topics and order (official-banks.cjs planWordingRevision). Each revises its course's last import in
+  // place; a changed question publishes the revision after the one it has. `prompts` and `options` name the questions whose
+  // text or options change, as she changed them; every other change is to an explanation. FIN-CM217-105 is her new question
+  // on a life policy held as security (its surrender value), in place of one whose answer her corrected explanation of
+  // FIN-CM217-021 says was wrong; its answer stays A. Her FIN-CM101 folder is FIN101's bank. The order is her list's.
+  ...[['BUA305', 'financial-management', '20261129114800_official_bank_bua305_revision.sql', 201, 3],
+    ['BUA321', 'business-start-up', '20261129121200_official_bank_bua321.sql', 115, 2],
+    ['FIN-CM303', 'principles-finance', '20261129120400_official_bank_fin_cm303.sql', 194, 5],
+    ['FIN-CM305', 'financial-systems-nigeria', '20261129120500_official_bank_fin_cm305.sql', 177, 2],
+    ['FIN-CM313', 'financial-management-fin-cm313', '20261129120600_official_bank_fin_cm313.sql', 168, 4],
+    ['FIN-CM317', 'entrepreneurship-finance', '20261129120800_official_bank_fin_cm317.sql', 127, 1, [], ['FIN317-100']],
+    ['INS303', 'property-pecuniary-insurance-1', '20261129103300_official_bank_ins303.sql', 143, 5],
+    ['INS305', 'liability-insurance', '20261129112700_official_bank_ins305.sql', 140, 2],
+    ['INS307', 'motor-insurance', '20261129121700_official_bank_ins307.sql', 144, 3],
+    ['LAG-ACS317', 'statistics-2', '20261129120000_official_bank_lag_acs317.sql', 113, 3, ['ACS317-032', 'ACS317-083', 'ACS317-084']],
+    ['LAG-FIN321', 'research-methods-finance', '20261129120100_official_bank_lag_fin321.sql', 172, 2],
+    ['LAG-FIN341', 'monetary-fiscal-policies', '20261129120200_official_bank_lag_fin341.sql', 165, 3],
+    ['LAG-FIN343', 'econometrics-finance', '20261129120300_official_bank_lag_fin343.sql', 168, 6, ['LAG-FIN343-040', 'LAG-FIN343-076']],
+    ['ACS207', 'economics-insurance', '20261129102200_official_bank_acs207_revision.sql', 105, 4, ['ACS207-032'], ['ACS207-023', 'ACS207-070']],
+    ['ECO201', 'introduction-microeconomics', '20261129113700_official_bank_eco201_revision.sql', 859, 13],
+    ['ECO203', 'introduction-macroeconomics', '20261129103500_official_bank_eco203.sql', 177, 3, [], ['ECO203-107']],
+    ['FIN-CM215', 'applications-computer-finance', '20261129104300_official_bank_fin_cm215.sql', 129, 2],
+    ['FIN-CM217', 'law-banking', '20261129104400_official_bank_fin_cm217.sql', 128, 4, ['FIN-CM217-010', 'FIN-CM217-105'], ['FIN-CM217-105']],
+    ['INS-CM201', 'law-tort', '20261129102400_official_bank_ins_cm201_revision.sql', 111, 3, ['INS201-028', 'INS201-088']],
+    ['INS-CM203', 'life-assurance', '20261129102500_official_bank_ins_cm203_revision.sql', 137, 5, ['INS203-048']],
+    ['LAG-BUA221', 'consumer-behaviour', '20261129104500_official_bank_lag_bua221.sql', 119, 1],
+    ['LAG-FIN203', 'financial-planning-control', '20261129104700_official_bank_lag_fin203.sql', 140, 3, ['LAG-FIN203-065']],
+    ['TAX-CM313', 'business-law-1-mercantile-law', '20261129103000_official_bank_tax_cm313_revision.sql', 109, 1],
+    ['FIN101', 'introduction-finance', '20261130100000_official_bank_fin101_topic_names_revision.sql', 381, 2, ['FIN101-146']],
+  ].map(([code, contentKey, revises, bank, revised, prompts = [], options = []], index) => ({ code, contentKey,
+    batch: FINAL_PACK, wording: true, revises, prompts, options,
+    migration: `20261130${1200 + index}00_official_bank_${code.toLowerCase().replaceAll('-', '_')}_wording_revision.sql`,
+    expected: { published: bank, kept: bank, revised, retired: 0, added: 0, bank } })),
+  // The copies follow their sources' wording revisions: FIN-CM101 is FIN101 (owner, 29 Nov 2026), FIN313 is FIN-CM313 and
+  // ACS317 is LAG-ACS317 (owner, 29 Nov 2026), each its source's bank exactly with ids of its own.
+  ...[['FIN-CM101', 'FIN101', 'introduction-finance-fin-cm101', '20261130100100_official_bank_fin_cm101_topic_names_revision.sql', 381, 2],
+    ['FIN313', 'FIN-CM313', 'financial-management-fin313', '20261129121800_official_bank_fin313.sql', 168, 4],
+    ['ACS317', 'LAG-ACS317', 'business-statistics-2', '20261129121900_official_bank_acs317.sql', 113, 3],
+  ].map(([code, copyOf, contentKey, revises, bank, revised], index) => ({ code, copyOf, contentKey, revises,
+    migration: `20261130${1224 + index}00_official_bank_${code.toLowerCase().replaceAll('-', '_')}_wording_revision.sql`,
+    expected: { published: bank, kept: bank, revised, retired: 0, added: 0, bank } })),
+  // BUA313 Innovation Management (Business Administration 300 level) and LAG-EHR215 Labour Administration and Inspection
+  // (Employment and Human Resource Management 200 level), the final pack's two courses with nothing on the site: each a new
+  // course created by its bank, which links the catalogue course already there. Their study guides follow
+  // (study-guides/imports.cjs).
+  ...[['BUA313', 'innovation-management', 119], ['LAG-EHR215', 'labour-administration-inspection', 147]]
+    .map(([code, contentKey, bank], index) => ({ code, contentKey, batch: FINAL_PACK, newCourse: true,
+      migration: `20261130${1230 + index}00_official_bank_${code.toLowerCase().replaceAll('-', '_')}.sql`,
+      expected: { published: 0, kept: 0, retired: 0, added: bank, bank } })),
 ]
 
 module.exports = { IMPORTS }

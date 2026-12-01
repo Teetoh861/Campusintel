@@ -1,0 +1,1913 @@
+[
+ {
+  "id": "EHR215-001",
+  "topic": "1. Introduction to Labour Administration and Inspection",
+  "question": "ILO Convention No. 150 defines labour administration as:",
+  "options": {
+   "A": "public administration activities in the field of national labour policy",
+   "B": "the management of staff records and payroll inside a private company's HR unit",
+   "C": "the collection of union dues by employers through check-off",
+   "D": "the settlement of trade disputes by the National Industrial Court"
+  },
+  "answer": "A",
+  "explanation": "C150 (1978), Article 1, defines labour administration as public administration activities in the field of national labour policy. It is a public function, so a private HR department or a court's dispute work is not labour administration in this sense."
+ },
+ {
+  "id": "EHR215-002",
+  "topic": "1. Introduction to Labour Administration and Inspection",
+  "question": "The Labour Administration Convention (No. 150) was adopted in:",
+  "options": {
+   "A": "1998",
+   "B": "1978",
+   "C": "1947",
+   "D": "1969"
+  },
+  "answer": "B",
+  "explanation": "C150 was adopted in 1978, together with Recommendation No. 158. 1947 is C81 (labour inspection), 1969 is C129 (agricultural inspection) and 1998 is the Declaration on Fundamental Principles and Rights at Work."
+ },
+ {
+  "id": "EHR215-003",
+  "topic": "1. Introduction to Labour Administration and Inspection",
+  "question": "Which of these is NOT one of the three functions of a labour inspection system under Article 3(1) of Convention No. 81?",
+  "options": {
+   "A": "Bringing defects or abuses not covered by existing law to the authorities",
+   "B": "Fixing the national minimum wage through tripartite negotiation",
+   "C": "Securing the enforcement of legal provisions on conditions of work",
+   "D": "Supplying technical information and advice to employers and workers"
+  },
+  "answer": "B",
+  "explanation": "Fixing the minimum wage is a wider labour administration task, not an inspection function under C81. The three inspection functions are enforcement of the law, advice and information to employers and workers, and reporting defects or abuses not covered by the law."
+ },
+ {
+  "id": "EHR215-004",
+  "topic": "1. Introduction to Labour Administration and Inspection",
+  "question": "The relationship between labour inspection and labour administration is best described as:",
+  "options": {
+   "A": "the two terms mean exactly the same thing and are used interchangeably by the ILO",
+   "B": "inspection is done only by employers' associations and administration only by trade unions",
+   "C": "inspection is one function within labour administration and its main enforcement tool",
+   "D": "labour administration is one small function carried out inside labour inspection"
+  },
+  "answer": "C",
+  "explanation": "Labour inspection is one part of the wider labour administration system and is its main tool for enforcing labour standards. Labour administration also covers policy, employment services, dispute settlement, social security and research."
+ },
+ {
+  "id": "EHR215-005",
+  "topic": "1. Introduction to Labour Administration and Inspection",
+  "question": "Under Article 3(2) of Convention No. 81, any further duties given to labour inspectors must:",
+  "options": {
+   "A": "not interfere with their main duties or prejudice their authority and impartiality",
+   "B": "be limited to conciliation of trade disputes between unions and employers",
+   "C": "always include the collection of company taxes from employers during inspection visits",
+   "D": "be approved in advance by the ILO Director-General in Geneva"
+  },
+  "answer": "A",
+  "explanation": "Article 3(2) allows other duties only if they do not interfere with effective performance of the main duties or harm the inspectors' authority and impartiality. No ILO approval is needed, and conciliation is not required."
+ },
+ {
+  "id": "EHR215-006",
+  "topic": "1. Introduction to Labour Administration and Inspection",
+  "question": "A system of labour administration, in the ILO sense, covers:",
+  "options": {
+   "A": "all public administration bodies responsible for or engaged in labour administration",
+   "B": "only the ministry of labour's headquarters, excluding its agencies and field offices",
+   "C": "the private consultants that employers hire to manage their workforce",
+   "D": "all trade unions and employers' associations registered in the country"
+  },
+  "answer": "A",
+  "explanation": "A system of labour administration covers all public administration bodies responsible for or engaged in labour administration, such as a ministry, its departments and agencies, plus coordination and consultation arrangements. Unions and private consultants are partners or private actors, not public bodies."
+ },
+ {
+  "id": "EHR215-007",
+  "topic": "1. Introduction to Labour Administration and Inspection",
+  "question": "Article 5 of Convention No. 150 requires each state to ensure, within its system of labour administration:",
+  "options": {
+   "A": "consultation, cooperation and negotiation with employers' and workers' organisations",
+   "B": "the abolition of employers' organisations in favour of direct control by the federal state",
+   "C": "that only government officials take part in decisions on labour policy",
+   "D": "that all labour disputes are settled by compulsory arbitration in the courts"
+  },
+  "answer": "A",
+  "explanation": "C150 Article 5 calls for consultation, cooperation and negotiation between public authorities and the most representative employers' and workers' organisations at national, regional and local levels. This is tripartism in labour administration."
+ },
+ {
+  "id": "EHR215-008",
+  "topic": "1. Introduction to Labour Administration and Inspection",
+  "question": "Which of the following is a main function of labour administration but NOT a core labour inspection activity?",
+  "options": {
+   "A": "Reporting a gap in the law noticed during a workplace visit",
+   "B": "Advising an employer on how to comply with safety provisions",
+   "C": "Visiting workplaces to check compliance with working-time rules",
+   "D": "Running public employment services and vocational guidance"
+  },
+  "answer": "D",
+  "explanation": "Running public employment services belongs to the employment function of labour administration. Workplace visits, advice on compliance and reporting gaps in the law are the inspection functions under C81."
+ },
+ {
+  "id": "EHR215-009",
+  "topic": "1. Introduction to Labour Administration and Inspection",
+  "question": "Labour administration and inspection help law-abiding employers mainly by:",
+  "options": {
+   "A": "allowing them to dismiss union members without giving any notice",
+   "B": "exempting them from paying the national minimum wage to new staff",
+   "C": "guaranteeing them government contracts in every single sector of the economy",
+   "D": "ensuring fair competition so they are not undercut by firms that cheat"
+  },
+  "answer": "D",
+  "explanation": "Enforcement creates a level playing field: employers who obey the law are not undercut by firms that cheat on wages or safety. Inspection does not grant exemptions or contracts, and it protects rather than removes union rights."
+ },
+ {
+  "id": "EHR215-010",
+  "topic": "1. Introduction to Labour Administration and Inspection",
+  "question": "Nigeria's highest tripartite body on labour matters, bringing together government, NECA, the NLC and the TUC, is the:",
+  "options": {
+   "A": "National Labour Advisory Council",
+   "B": "Industrial Arbitration Panel",
+   "C": "National Directorate of Employment",
+   "D": "Nigeria Social Insurance Trust Fund"
+  },
+  "answer": "A",
+  "explanation": "The National Labour Advisory Council (NLAC) is Nigeria's highest tripartite body on labour matters. The IAP arbitrates trade disputes, the NDE handles employment programmes and the NSITF runs the Employees' Compensation Fund."
+ },
+ {
+  "id": "EHR215-011",
+  "topic": "1. Introduction to Labour Administration and Inspection",
+  "question": "Under Article 10 of Convention No. 150, labour administration staff should be:",
+  "options": {
+   "A": "suitably qualified and independent of improper external influences",
+   "B": "replaced at every change of government to ensure loyalty",
+   "C": "appointed only from the ranks of trade union officials",
+   "D": "paid by the employers whose workplaces they supervise"
+  },
+  "answer": "A",
+  "explanation": "C150 Article 10 requires staff to be suitably qualified, independent of improper external influences, and to have the status, material means and financial resources they need. Being paid by supervised employers or replaced at each change of government would undermine independence."
+ },
+ {
+  "id": "EHR215-012",
+  "topic": "2. Labour Laws and Regulations",
+  "question": "Which section of the 1999 Constitution provides that no person shall be required to perform forced or compulsory labour?",
+  "options": {
+   "A": "Section 12(1)",
+   "B": "Section 254C(2)",
+   "C": "Section 34(1)(c)",
+   "D": "Section 42(1)(a)"
+  },
+  "answer": "C",
+  "explanation": "Section 34(1)(c) protects people from forced or compulsory labour. Section 12(1) is about domesticating treaties, and s.254C(2) lets the National Industrial Court apply ratified labour conventions."
+ },
+ {
+  "id": "EHR215-013",
+  "topic": "2. Labour Laws and Regulations",
+  "question": "Under section 7 of the Labour Act, an employer must give a worker a written statement of the main terms of employment:",
+  "options": {
+   "A": "only if the worker belongs to a trade union",
+   "B": "not later than three months after work begins",
+   "C": "before the worker is shortlisted for interview",
+   "D": "within twelve months of the worker's first leave"
+  },
+  "answer": "B",
+  "explanation": "Section 7 requires a written statement of the main terms not later than three months after the worker starts. It applies to workers generally, not only union members."
+ },
+ {
+  "id": "EHR215-014",
+  "topic": "2. Labour Laws and Regulations",
+  "question": "Under the Labour Act, which of these people falls OUTSIDE the definition of a \"worker\"?",
+  "options": {
+   "A": "A clerk who keeps records in a transport company",
+   "B": "A machine operator in a bottling factory",
+   "C": "A cleaner employed by a private hospital",
+   "D": "A finance manager performing executive functions"
+  },
+  "answer": "D",
+  "explanation": "The Labour Act protects workers doing manual or clerical work. People exercising administrative, executive, technical or professional functions, such as a finance manager, fall outside its definition of worker."
+ },
+ {
+  "id": "EHR215-015",
+  "topic": "2. Labour Laws and Regulations",
+  "question": "Under the Labour Act, total deductions from a worker's wages in a month must not exceed:",
+  "options": {
+   "A": "one half of the wages",
+   "B": "one third of the wages",
+   "C": "one quarter of the wages",
+   "D": "two thirds of the wages"
+  },
+  "answer": "B",
+  "explanation": "Section 5 limits total monthly deductions to one third of the wages, so a worker always keeps most of the pay."
+ },
+ {
+  "id": "EHR215-016",
+  "topic": "2. Labour Laws and Regulations",
+  "question": "In the Labour Act (s.91), the word \"child\" means a young person under the age of:",
+  "options": {
+   "A": "16 years",
+   "B": "15 years",
+   "C": "18 years",
+   "D": "12 years"
+  },
+  "answer": "D",
+  "explanation": "The Labour Act defines a child as a young person under 12, and a young person as anyone under 18. The Child's Rights Act 2003 and C182 use under 18 for a child, which is a common exam trap."
+ },
+ {
+  "id": "EHR215-017",
+  "topic": "2. Labour Laws and Regulations",
+  "question": "The Factories Act now in force in Nigeria is cited as:",
+  "options": {
+   "A": "Cap F1, Laws of the Federation of Nigeria 2004",
+   "B": "Cap T8, Laws of the Federation of Nigeria 2004",
+   "C": "Cap L1, Laws of the Federation of Nigeria 2004",
+   "D": "Cap T14, Laws of the Federation of Nigeria 2004"
+  },
+  "answer": "A",
+  "explanation": "The Factories Act, made in 1987, is Cap F1 LFN 2004. Cap L1 is the Labour Act, Cap T8 the Trade Disputes Act and Cap T14 the Trade Unions Act."
+ },
+ {
+  "id": "EHR215-018",
+  "topic": "2. Labour Laws and Regulations",
+  "question": "Under the Employees' Compensation Act 2010, employers paid a minimum contribution in the first two years of:",
+  "options": {
+   "A": "10% of each worker's basic salary",
+   "B": "1% of total monthly payroll",
+   "C": "5% of total monthly payroll",
+   "D": "8% of each worker's gross salary"
+  },
+  "answer": "B",
+  "explanation": "Section 33 of the ECA 2010 set a minimum contribution of 1% of total monthly payroll into the Employees' Compensation Fund, and the employer may not deduct it from workers' pay. The 8% and 10% figures belong to the pension scheme."
+ },
+ {
+  "id": "EHR215-019",
+  "topic": "2. Labour Laws and Regulations",
+  "question": "The Employees' Compensation Act 2010 repealed which earlier law?",
+  "options": {
+   "A": "The Pension Reform Act",
+   "B": "The Workmen's Compensation Act",
+   "C": "The Factories Act",
+   "D": "The Trade Disputes Act"
+  },
+  "answer": "B",
+  "explanation": "The ECA 2010 repealed the Workmen's Compensation Act and replaced it with a no-fault compensation scheme run by the NSITF. The Factories Act, Trade Disputes Act and Pension Reform Act remain in force."
+ },
+ {
+  "id": "EHR215-020",
+  "topic": "2. Labour Laws and Regulations",
+  "question": "The National Minimum Wage (Amendment) Act 2024 fixed the national minimum wage at:",
+  "options": {
+   "A": "₦70,000 a month",
+   "B": "₦250,000 a month",
+   "C": "₦30,000 a month",
+   "D": "₦62,000 a month"
+  },
+  "answer": "A",
+  "explanation": "The 2024 Act, signed on 29 July 2024, raised the national minimum wage from ₦30,000 to ₦70,000 a month and cut the review period to three years."
+ },
+ {
+  "id": "EHR215-021",
+  "topic": "2. Labour Laws and Regulations",
+  "question": "Under the Pension Reform Act 2014, the minimum contributions to the contributory pension scheme are:",
+  "options": {
+   "A": "1% by the employee and 1% by the employer",
+   "B": "5% by the employee and 5% by the employer",
+   "C": "10% by the employee and 8% by the employer",
+   "D": "8% by the employee and 10% by the employer"
+  },
+  "answer": "D",
+  "explanation": "The Pension Reform Act 2014 requires at least 8% of pay from the employee and 10% from the employer."
+ },
+ {
+  "id": "EHR215-022",
+  "topic": "2. Labour Laws and Regulations",
+  "question": "Which statement about Nigeria's labour law reform bills is correct, as at late 2026?",
+  "options": {
+   "A": "The Factories Act was repealed in 2025, and no OSH law of any kind now covers Nigerian workplaces",
+   "B": "The Labour Act was replaced in 2024 by the National Minimum Wage (Amendment) Act",
+   "C": "Until any new bill is passed and signed, the Labour Act and Factories Act remain the main laws",
+   "D": "Labour laws are now made only by state Houses of Assembly under the Concurrent List"
+  },
+  "answer": "C",
+  "explanation": "Bills such as a Labour Standards Bill, a Collective Labour Relations Bill and an OSH Bill have been proposed, but until any becomes law the Labour Act and Factories Act remain the main laws. The minimum wage law amended only the wage, and labour is on the Exclusive Legislative List."
+ },
+ {
+  "id": "EHR215-023",
+  "topic": "3. Labour Inspection Systems",
+  "question": "Nigeria ratified the Labour Inspection Convention (No. 81) in 1960:",
+  "options": {
+   "A": "excluding Part I, which covers industry",
+   "B": "together with the Protocol of 1995",
+   "C": "together with Convention No. 129 on agriculture",
+   "D": "excluding Part II, which covers commerce"
+  },
+  "answer": "D",
+  "explanation": "Nigeria ratified C81 on 17 October 1960 but excluded Part II on commercial workplaces, as Article 25 allows. The 1995 Protocol came much later, and Nigeria has not ratified C129."
+ },
+ {
+  "id": "EHR215-024",
+  "topic": "3. Labour Inspection Systems",
+  "question": "The Protocol of 1995 to Convention No. 81 extends labour inspection to:",
+  "options": {
+   "A": "ships, fishing vessels and offshore rigs at sea",
+   "B": "agricultural undertakings and plantations",
+   "C": "the private homes of domestic workers' employers",
+   "D": "non-commercial services, such as public services"
+  },
+  "answer": "D",
+  "explanation": "The 1995 Protocol extends C81 to non-commercial services, meaning workplaces that are neither industrial nor commercial. A state may exclude categories such as the armed services, police and prison services where special problems arise. Agriculture is covered by C129."
+ },
+ {
+  "id": "EHR215-025",
+  "topic": "3. Labour Inspection Systems",
+  "question": "Under Article 6 of Convention No. 81, labour inspectors should be:",
+  "options": {
+   "A": "public officials independent of changes of government and improper external influences",
+   "B": "political appointees who leave office when the government changes",
+   "C": "trade union officers elected by workers in each workplace",
+   "D": "private consultants hired on short contracts by employers' organisations"
+  },
+  "answer": "A",
+  "explanation": "Article 6 requires inspectors to be public officials with status and conditions of service that assure stable employment and make them independent of changes of government and improper external influences."
+ },
+ {
+  "id": "EHR215-026",
+  "topic": "3. Labour Inspection Systems",
+  "question": "Article 9 of Convention No. 81 requires that inspection of safety and health be supported by qualified technical experts in fields such as:",
+  "options": {
+   "A": "music, sports, tourism and fashion design",
+   "B": "medicine, engineering, electricity and chemistry",
+   "C": "law, theology, history and literature",
+   "D": "accounting, marketing, banking and insurance"
+  },
+  "answer": "B",
+  "explanation": "C81 Article 9 calls for duly qualified technical experts and specialists, including in medicine, engineering, electricity and chemistry, because many safety and health hazards need technical judgement."
+ },
+ {
+  "id": "EHR215-027",
+  "topic": "3. Labour Inspection Systems",
+  "question": "Under Article 15 of Convention No. 81, a labour inspector must treat as absolutely confidential:",
+  "options": {
+   "A": "the name of the factory inspected",
+   "B": "the source of any complaint",
+   "C": "the inspector's own name and office",
+   "D": "the date of the inspection visit"
+  },
+  "answer": "B",
+  "explanation": "Article 15(c) requires inspectors to treat the source of any complaint as absolutely confidential and not to tell the employer that a visit follows a complaint. This protects workers from victimisation."
+ },
+ {
+  "id": "EHR215-028",
+  "topic": "3. Labour Inspection Systems",
+  "question": "Under Article 20 of Convention No. 81, the central inspection authority must publish an annual general report within:",
+  "options": {
+   "A": "30 days of the end of the year it covers",
+   "B": "6 years of the end of the year it covers",
+   "C": "12 months of the end of the year it covers",
+   "D": "3 months of the end of the calendar year it covers"
+  },
+  "answer": "C",
+  "explanation": "The annual report must be published within 12 months of the end of the year it covers, and a copy sent to the ILO Director-General within 3 months of publication."
+ },
+ {
+  "id": "EHR215-029",
+  "topic": "3. Labour Inspection Systems",
+  "question": "Article 10 of Convention No. 81 requires the number of labour inspectors to be:",
+  "options": {
+   "A": "fixed by the ILO Governing Body for each member state each year",
+   "B": "exactly one inspector for every ten thousand workers in every country",
+   "C": "equal to the number of registered trade unions in the country",
+   "D": "sufficient, considering workplaces, workers, the law and the means available"
+  },
+  "answer": "D",
+  "explanation": "C81 Article 10 requires a sufficient number of inspectors, taking account of the number, nature, size and situation of workplaces, the number of workers, the complexity of the law and the means available. The 2022 Guidelines warn against using a ratio of inspectors to workers alone as a benchmark."
+ },
+ {
+  "id": "EHR215-030",
+  "topic": "3. Labour Inspection Systems",
+  "question": "The ILO Guidelines on general principles of labour inspection were approved by the Governing Body in:",
+  "options": {
+   "A": "June 1969",
+   "B": "June 1998",
+   "C": "November 1947",
+   "D": "March 2022"
+  },
+  "answer": "D",
+  "explanation": "A tripartite meeting of experts validated the Guidelines in December 2021, and the Governing Body approved them at its 344th Session in March 2022. They are non-binding and explain the principles of C81 and C129."
+ },
+ {
+  "id": "EHR215-031",
+  "topic": "3. Labour Inspection Systems",
+  "question": "Which statement about the ILO Guidelines on general principles of labour inspection is correct?",
+  "options": {
+   "A": "They forbid unannounced inspection visits and require notice to every employer",
+   "B": "They replace Convention No. 81, which was withdrawn when they were adopted",
+   "C": "They are a binding convention that each ILO member state must ratify within twelve months",
+   "D": "They are non-binding and say the inspection mandate covers the formal and informal economy"
+  },
+  "answer": "D",
+  "explanation": "The Guidelines are a non-binding instrument. They say the mandate covers both the formal and informal economy and that unannounced visits are the general rule. C81 remains in force."
+ },
+ {
+  "id": "EHR215-032",
+  "topic": "3. Labour Inspection Systems",
+  "question": "A labour inspection system in which a single inspectorate checks wages, hours, safety, child labour and labour relations in one visit is called:",
+  "options": {
+   "A": "a private, voluntary compliance system",
+   "B": "a generalist (integrated) system",
+   "C": "a tripartite bargaining system",
+   "D": "a specialised system"
+  },
+  "answer": "B",
+  "explanation": "A generalist or integrated system uses one inspectorate for all labour matters. A specialised system splits subjects between separate inspectorates, such as factory inspectors for safety and labour officers for conditions of work."
+ },
+ {
+  "id": "EHR215-033",
+  "topic": "3. Labour Inspection Systems",
+  "question": "Which pair correctly matches the convention with its subject?",
+  "options": {
+   "A": "C129: labour inspection in agriculture",
+   "B": "C129: tripartite consultation on standards",
+   "C": "C150: labour inspection in agriculture",
+   "D": "C81: labour administration as a whole"
+  },
+  "answer": "A",
+  "explanation": "C129 (1969) covers labour inspection in agriculture. C81 (1947) covers inspection in industry and commerce, C150 (1978) covers labour administration as a whole, and C144 covers tripartite consultation."
+ },
+ {
+  "id": "EHR215-034",
+  "topic": "4. Labour Inspection Procedures",
+  "question": "Under Article 12(1)(a) of Convention No. 81, inspectors may enter any workplace liable to inspection:",
+  "options": {
+   "A": "only with a court warrant obtained from a magistrate",
+   "B": "only by day and only after giving the employer seven days' notice",
+   "C": "only when accompanied by a representative of the employers' association",
+   "D": "freely and without previous notice at any hour of the day or night"
+  },
+  "answer": "D",
+  "explanation": "Article 12(1)(a) allows entry freely and without previous notice at any hour of the day or night to workplaces liable to inspection. Entry to other premises they believe to be liable to inspection is by day (12(1)(b))."
+ },
+ {
+  "id": "EHR215-035",
+  "topic": "4. Labour Inspection Procedures",
+  "question": "On an inspection visit, C81 Article 12(2) requires inspectors to notify the employer of their presence:",
+  "options": {
+   "A": "at least 48 hours before arriving, in writing and by registered post",
+   "B": "unless they consider that the notification may be prejudicial to their duties",
+   "C": "only after they have finished the visit and written their report",
+   "D": "only if workers' representatives first give their written consent"
+  },
+  "answer": "B",
+  "explanation": "Article 12(2) says inspectors shall notify the employer or representative of their presence, unless they consider that doing so may be prejudicial to the performance of their duties."
+ },
+ {
+  "id": "EHR215-036",
+  "topic": "4. Labour Inspection Procedures",
+  "question": "Under C81 Article 13, where there is imminent danger to the health or safety of workers, inspectors may order:",
+  "options": {
+   "A": "measures with immediate executory force",
+   "B": "payment of compensation directly to the inspector",
+   "C": "a strike by workers until the danger is removed",
+   "D": "the permanent closure of the employer's whole business"
+  },
+  "answer": "A",
+  "explanation": "Article 13 allows inspectors to order measures with immediate executory force in the event of imminent danger, for example stopping a machine at once, subject to any right of appeal."
+ },
+ {
+  "id": "EHR215-037",
+  "topic": "4. Labour Inspection Procedures",
+  "question": "Under C81 Article 17, persons who violate legal provisions enforceable by inspectors:",
+  "options": {
+   "A": "are liable to prompt legal proceedings, but inspectors may choose to warn and advise instead",
+   "B": "can never be prosecuted, because inspectors may only give advice under the Convention",
+   "C": "may be fined on the spot by inspectors, with the fine paid into the ILO budget",
+   "D": "must always be prosecuted immediately, and inspectors have no discretion at all to give warnings"
+  },
+  "answer": "A",
+  "explanation": "Article 17 makes violators liable to prompt legal proceedings without previous warning, subject to exceptions in national law, but leaves inspectors discretion to give warnings and advice instead of starting proceedings."
+ },
+ {
+  "id": "EHR215-038",
+  "topic": "4. Labour Inspection Procedures",
+  "question": "Under section 77 of the Labour Act, authorised labour officers are authorised by:",
+  "options": {
+   "A": "the Director-General of NECA",
+   "B": "the National Industrial Court",
+   "C": "the Minister, in writing",
+   "D": "the President of the NLC"
+  },
+  "answer": "C",
+  "explanation": "Section 77 lets the Minister authorise public officers in writing as authorised labour officers. Courts, unions and employers' bodies do not appoint them."
+ },
+ {
+  "id": "EHR215-039",
+  "topic": "4. Labour Inspection Procedures",
+  "question": "A person who obstructs an authorised labour officer under the Labour Act is liable to a fine of up to ₦1,000 or imprisonment of up to:",
+  "options": {
+   "A": "six months, or both",
+   "B": "three months, or both",
+   "C": "two years, or both",
+   "D": "ten years, or both"
+  },
+  "answer": "C",
+  "explanation": "Section 78(3) of the Labour Act punishes obstruction, or failure to obey a direction, with a fine up to ₦1,000 or imprisonment up to two years, or both. Six months is the term for obstructing a factory inspector under the Factories Act."
+ },
+ {
+  "id": "EHR215-040",
+  "topic": "4. Labour Inspection Procedures",
+  "question": "A person given a direction by an authorised labour officer under section 78 of the Labour Act may appeal to the Minister within:",
+  "options": {
+   "A": "7 days",
+   "B": "30 days",
+   "C": "14 days",
+   "D": "90 days"
+  },
+  "answer": "C",
+  "explanation": "Section 78(2) allows an appeal to the Minister within 14 days, or a shorter period stated in the direction."
+ },
+ {
+  "id": "EHR215-041",
+  "topic": "4. Labour Inspection Procedures",
+  "question": "Which statement correctly compares prosecution powers under the Labour Act and the Factories Act?",
+  "options": {
+   "A": "Neither a labour officer nor a factory inspector may ever take part in prosecuting an offender",
+   "B": "Both must hand every case to the NLC, which conducts all prosecutions under labour laws",
+   "C": "A labour officer prosecutes freely; a factory inspector needs the Chief Justice's written consent",
+   "D": "A labour officer needs the Minister's written consent; a factory inspector may prosecute without being a lawyer"
+  },
+  "answer": "D",
+  "explanation": "Under s.78(1)(j) of the Labour Act a labour officer may prosecute with the Minister's written consent. Under s.66 of the Factories Act an inspector may prosecute or defend cases even if not a legal practitioner."
+ },
+ {
+  "id": "EHR215-042",
+  "topic": "4. Labour Inspection Procedures",
+  "question": "A follow-up inspection (re-inspection) is carried out mainly to:",
+  "options": {
+   "A": "investigate a new complaint from a worker",
+   "B": "train employers' associations in safety law",
+   "C": "register a new factory before it starts work",
+   "D": "confirm that defects found earlier have been corrected"
+  },
+  "answer": "D",
+  "explanation": "A follow-up visit checks whether an employer has complied with an earlier direction or notice. Complaint visits respond to complaints, and registration is a separate procedure."
+ },
+ {
+  "id": "EHR215-043",
+  "topic": "4. Labour Inspection Procedures",
+  "question": "Why do inspectors often interview workers away from managers during an inspection?",
+  "options": {
+   "A": "The law forbids managers from being on the premises during any inspection visit at all",
+   "B": "Managers are not allowed to answer questions under Convention No. 81",
+   "C": "Interviews with workers must always be secret recordings without consent",
+   "D": "Workers are more likely to give honest answers about pay, hours and harassment"
+  },
+  "answer": "D",
+  "explanation": "Workers speak more freely when the manager is not present, especially about pay, hours or harassment. C81 allows interrogation of the employer or staff alone or in the presence of witnesses."
+ },
+ {
+  "id": "EHR215-044",
+  "topic": "4. Labour Inspection Procedures",
+  "question": "Under the Factories Act, which person CANNOT act as a factory inspector?",
+  "options": {
+   "A": "A public officer with a certificate of appointment",
+   "B": "A qualified engineer in the public service",
+   "C": "An employee of the factory being inspected",
+   "D": "A registered medical practitioner"
+  },
+  "answer": "C",
+  "explanation": "Section 64(4) of the Factories Act bars occupiers, persons directly interested in the factory and its employees from acting as inspectors. Doctors and engineers in the public service can be appointed, and medical inspectors may carry out medical examinations."
+ },
+ {
+  "id": "EHR215-045",
+  "topic": "5. Occupational Safety and Health",
+  "question": "In occupational safety and health, a hazard is best defined as:",
+  "options": {
+   "A": "anything with the potential to cause harm",
+   "B": "a fine imposed for unsafe conditions",
+   "C": "the likelihood and severity of harm occurring",
+   "D": "an injury that has already been reported"
+  },
+  "answer": "A",
+  "explanation": "A hazard is anything with the potential to cause harm, such as an unguarded machine or a toxic chemical. Risk is the likelihood that harm will occur and how severe it would be."
+ },
+ {
+  "id": "EHR215-046",
+  "topic": "5. Occupational Safety and Health",
+  "question": "Which control sits at the BOTTOM of the hierarchy of controls as the least effective?",
+  "options": {
+   "A": "Substitution with a safer material",
+   "B": "Engineering controls such as guards",
+   "C": "Personal protective equipment",
+   "D": "Elimination of the hazard"
+  },
+  "answer": "C",
+  "explanation": "Personal protective equipment is the last line of defence. The hierarchy runs from elimination, substitution and engineering controls to administrative controls, with PPE last."
+ },
+ {
+  "id": "EHR215-047",
+  "topic": "5. Occupational Safety and Health",
+  "question": "Replacing a toxic solvent with a water-based cleaner is an example of:",
+  "options": {
+   "A": "elimination",
+   "B": "personal protective equipment",
+   "C": "substitution",
+   "D": "an administrative control"
+  },
+  "answer": "C",
+  "explanation": "Substitution means replacing a hazard with something less dangerous. Elimination would remove the need for the cleaner altogether."
+ },
+ {
+  "id": "EHR215-048",
+  "topic": "5. Occupational Safety and Health",
+  "question": "Under Article 13 of Convention No. 155, a worker who removes himself from a work situation that he reasonably believes presents an imminent and serious danger:",
+  "options": {
+   "A": "must be protected from undue consequences",
+   "B": "must be dismissed for leaving his post",
+   "C": "must pay for the cost of the lost production",
+   "D": "loses his right to compensation under law"
+  },
+  "answer": "A",
+  "explanation": "C155 Article 13 protects a worker who leaves a situation he has reasonable justification to believe presents an imminent and serious danger to his life or health from undue consequences."
+ },
+ {
+  "id": "EHR215-049",
+  "topic": "5. Occupational Safety and Health",
+  "question": "Under Article 21 of Convention No. 155, occupational safety and health measures shall:",
+  "options": {
+   "A": "be paid for by workers through monthly deductions",
+   "B": "be paid for equally by workers and employers",
+   "C": "not involve any expenditure for the workers",
+   "D": "be financed entirely by the ILO in developing countries"
+  },
+  "answer": "C",
+  "explanation": "Article 21 says OSH measures shall not involve any expenditure for the workers. Employers bear the cost of making workplaces safe."
+ },
+ {
+  "id": "EHR215-050",
+  "topic": "5. Occupational Safety and Health",
+  "question": "Convention No. 187 (2006) requires member states to establish:",
+  "options": {
+   "A": "a single global inspectorate controlled by the ILO",
+   "B": "a minimum age of 18 for all employment in factories and mines",
+   "C": "a tripartite minimum wage council for each sector",
+   "D": "a national OSH policy, a national OSH system and a national OSH programme"
+  },
+  "answer": "D",
+  "explanation": "C187, the Promotional Framework for OSH Convention, requires a national OSH policy, a national OSH system and a national OSH programme, building a preventative safety and health culture."
+ },
+ {
+  "id": "EHR215-051",
+  "topic": "5. Occupational Safety and Health",
+  "question": "In which year did a safe and healthy working environment become a fundamental principle and right at work?",
+  "options": {
+   "A": "1998",
+   "B": "2022",
+   "C": "1981",
+   "D": "2019"
+  },
+  "answer": "B",
+  "explanation": "The International Labour Conference added a safe and healthy working environment to the fundamental principles in 2022, making C155 and C187 fundamental conventions. 1998 is the original Declaration and 1981 the year of C155."
+ },
+ {
+  "id": "EHR215-052",
+  "topic": "5. Occupational Safety and Health",
+  "question": "Nigeria ratified the Occupational Safety and Health Convention (No. 155) in:",
+  "options": {
+   "A": "2022",
+   "B": "1994",
+   "C": "1960",
+   "D": "2002"
+  },
+  "answer": "B",
+  "explanation": "Nigeria ratified C155 in 1994 and C187 in 2022. 1960 is when it ratified C81, C87, C98, C29 and C105, and 2002 when it ratified C111, C138 and C182."
+ },
+ {
+  "id": "EHR215-053",
+  "topic": "5. Occupational Safety and Health",
+  "question": "Under the Factories Act (s.61), persons employed in a factory must:",
+  "options": {
+   "A": "register the factory with the Director of Factories themselves",
+   "B": "use the safety appliances provided and not wilfully misuse them",
+   "C": "pay for their own first-aid boxes and protective clothing",
+   "D": "inspect all of the factory machinery every month as competent persons"
+  },
+  "answer": "B",
+  "explanation": "Section 61 requires workers not to wilfully interfere with or misuse safety appliances, to use the safety equipment provided, and not to wilfully endanger themselves or others. Registration is the occupier's duty."
+ },
+ {
+  "id": "EHR215-054",
+  "topic": "5. Occupational Safety and Health",
+  "question": "Which of the following is a psychosocial hazard at work?",
+  "options": {
+   "A": "Stress from excessive workload",
+   "B": "Noise from a diesel generator on site",
+   "C": "Dust from cutting cement blocks",
+   "D": "Bacteria in hospital waste"
+  },
+  "answer": "A",
+  "explanation": "Psychosocial hazards include stress, violence and harassment, and excessive workload. Dust is a chemical or physical hazard, noise a physical hazard and bacteria a biological hazard."
+ },
+ {
+  "id": "EHR215-055",
+  "topic": "5. Occupational Safety and Health",
+  "question": "Which department of the Federal Ministry of Labour and Employment enforces the Factories Act and registers factories?",
+  "options": {
+   "A": "The Occupational Safety and Health Department",
+   "B": "The Productivity Measurement and Standards Department",
+   "C": "The Social Security and Cooperatives Department",
+   "D": "The Employment and Wages Department"
+  },
+  "answer": "A",
+  "explanation": "The Occupational Safety and Health Department enforces the Factories Act through inspections, audits and investigations, and registers factories. It also supervises the National Industrial Safety Council of Nigeria."
+ },
+ {
+  "id": "EHR215-056",
+  "topic": "6. Labour Relations and Collective Bargaining",
+  "question": "Under ILO Convention No. 154, collective bargaining means negotiations between employers or their organisations and:",
+  "options": {
+   "A": "individual workers acting alone",
+   "B": "the Minister of Labour and the courts",
+   "C": "the ILO and the national government",
+   "D": "one or more workers' organisations"
+  },
+  "answer": "D",
+  "explanation": "C154 defines collective bargaining as negotiations between an employer, a group of employers or employers' organisations and one or more workers' organisations, to determine working conditions and regulate their relations."
+ },
+ {
+  "id": "EHR215-057",
+  "topic": "6. Labour Relations and Collective Bargaining",
+  "question": "Convention No. 87 gives workers and employers the right to establish and join organisations of their own choosing:",
+  "options": {
+   "A": "only after approval by the Minister",
+   "B": "only if the employer agrees in writing",
+   "C": "without previous authorisation",
+   "D": "only in the public sector"
+  },
+  "answer": "C",
+  "explanation": "C87 (1948) gives workers and employers, without distinction, the right to establish and join organisations of their own choosing without previous authorisation. Organisations may not be dissolved or suspended by administrative authority."
+ },
+ {
+  "id": "EHR215-058",
+  "topic": "6. Labour Relations and Collective Bargaining",
+  "question": "Protection of workers against anti-union discrimination, such as dismissal for union membership, is a main feature of:",
+  "options": {
+   "A": "Convention No. 155",
+   "B": "Convention No. 100",
+   "C": "Convention No. 98",
+   "D": "Convention No. 138"
+  },
+  "answer": "C",
+  "explanation": "C98 (1949) protects workers against anti-union discrimination, protects organisations against interference and promotes voluntary collective bargaining. C100 is equal pay, C138 minimum age and C155 OSH."
+ },
+ {
+  "id": "EHR215-059",
+  "topic": "6. Labour Relations and Collective Bargaining",
+  "question": "Nigeria ratified Conventions No. 87 and No. 98 in:",
+  "options": {
+   "A": "1994",
+   "B": "1960",
+   "C": "1974",
+   "D": "2002"
+  },
+  "answer": "B",
+  "explanation": "Nigeria ratified C87 and C98 on 17 October 1960, the year of independence. 1974 is C100, 1994 is C155 and C144, and 2002 is C111, C138 and C182."
+ },
+ {
+  "id": "EHR215-060",
+  "topic": "6. Labour Relations and Collective Bargaining",
+  "question": "Under the Trade Disputes Act, how many copies of a collective agreement must the parties deposit with the Minister of Labour?",
+  "options": {
+   "A": "At least five",
+   "B": "At least one",
+   "C": "At least three",
+   "D": "At least twelve"
+  },
+  "answer": "C",
+  "explanation": "Section 3 of the Trade Disputes Act requires at least three copies of a collective agreement to be deposited with the Minister, who may order its terms to be binding."
+ },
+ {
+  "id": "EHR215-061",
+  "topic": "6. Labour Relations and Collective Bargaining",
+  "question": "Under the Trade Disputes Act, an Industrial Arbitration Panel tribunal must make its award within:",
+  "options": {
+   "A": "7 days of its constitution",
+   "B": "21 days of its constitution",
+   "C": "90 days of its constitution",
+   "D": "42 days of its constitution"
+  },
+  "answer": "B",
+  "explanation": "The IAP award is due within 21 days of the tribunal's constitution (the Minister may extend this), and it is sent to the Minister, not to the parties."
+ },
+ {
+  "id": "EHR215-062",
+  "topic": "6. Labour Relations and Collective Bargaining",
+  "question": "After the Minister publishes an IAP award, a party that objects within the time allowed causes the dispute to be referred to the:",
+  "options": {
+   "A": "National Labour Advisory Council",
+   "B": "National Industrial Court",
+   "C": "Federal High Court",
+   "D": "Supreme Court of Nigeria"
+  },
+  "answer": "B",
+  "explanation": "If there is an objection, the Minister refers the dispute at once to the National Industrial Court (s.14). The NICN has exclusive jurisdiction over labour matters."
+ },
+ {
+  "id": "EHR215-063",
+  "topic": "6. Labour Relations and Collective Bargaining",
+  "question": "Which principle of collective bargaining means the parties negotiate freely, with the state encouraging but not dictating outcomes?",
+  "options": {
+   "A": "Check-off",
+   "B": "Voluntarism",
+   "C": "Compulsory arbitration",
+   "D": "Paternalism"
+  },
+  "answer": "B",
+  "explanation": "Voluntarism means bargaining is free and voluntary; the state promotes it (C98 Article 4) but does not impose the outcome. Compulsory arbitration is the opposite approach."
+ },
+ {
+  "id": "EHR215-064",
+  "topic": "6. Labour Relations and Collective Bargaining",
+  "question": "National Joint Industrial Councils (NJICs) in Nigeria are examples of collective bargaining at the:",
+  "options": {
+   "A": "industry (sector) level",
+   "B": "enterprise (house) level",
+   "C": "international level",
+   "D": "individual level"
+  },
+  "answer": "A",
+  "explanation": "NJICs bring together an employers' association and an industrial union for an entire sector, so they are industry-level bargaining. House bargaining happens at one company."
+ },
+ {
+  "id": "EHR215-065",
+  "topic": "6. Labour Relations and Collective Bargaining",
+  "question": "Nigeria's Inspectorate Department contributes to sound labour relations through preventive mediation, which means:",
+  "options": {
+   "A": "banning strikes in every sector of the economy",
+   "B": "collecting and analysing information to address potential conflicts early",
+   "C": "collecting union dues on behalf of the central labour organisations",
+   "D": "deciding trade disputes as a superior court of record"
+  },
+  "answer": "B",
+  "explanation": "Preventive mediation means gathering and analysing information so that potential labour-management conflicts are tackled before they become disputes. Courts decide disputes; the Inspectorate does not ban strikes or collect dues."
+ },
+ {
+  "id": "EHR215-066",
+  "topic": "6. Labour Relations and Collective Bargaining",
+  "question": "Why does C81 Article 3(2) matter when inspectors are given dispute conciliation duties?",
+  "options": {
+   "A": "Extra duties must not interfere with main duties or harm inspectors' impartiality",
+   "B": "It forbids inspectors from ever speaking to trade union officials",
+   "C": "It makes conciliation the first and main duty of every labour inspector",
+   "D": "It requires all conciliation to be done by ILO officials instead"
+  },
+  "answer": "A",
+  "explanation": "Article 3(2) allows extra duties only if they do not interfere with inspection or prejudice inspectors' authority and impartiality. Acting as mediator can make it harder to be seen as a neutral enforcer, so many systems separate the two roles."
+ },
+ {
+  "id": "EHR215-067",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "Under Convention No. 138, the general minimum age for admission to employment should be not less than the end of compulsory schooling and not less than:",
+  "options": {
+   "A": "18 years",
+   "B": "21 years",
+   "C": "12 years",
+   "D": "15 years"
+  },
+  "answer": "D",
+  "explanation": "C138 sets the general minimum age at not less than the end of compulsory schooling and in any case not less than 15 (a less developed country may first specify 14). Hazardous work needs 18."
+ },
+ {
+  "id": "EHR215-068",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "What minimum age did Nigeria specify when it ratified Convention No. 138 in 2002?",
+  "options": {
+   "A": "12 years",
+   "B": "15 years",
+   "C": "16 years",
+   "D": "14 years"
+  },
+  "answer": "B",
+  "explanation": "Nigeria ratified C138 on 2 October 2002 and specified a minimum age of 15 years."
+ },
+ {
+  "id": "EHR215-069",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "Under Convention No. 182, a \"child\" means every person under the age of:",
+  "options": {
+   "A": "15",
+   "B": "12",
+   "C": "18",
+   "D": "14"
+  },
+  "answer": "C",
+  "explanation": "C182 Article 2 defines a child as every person under 18. This differs from the Labour Act, where a child is under 12 and a young person under 18."
+ },
+ {
+  "id": "EHR215-070",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "Which of the following is listed as a worst form of child labour under Convention No. 182?",
+  "options": {
+   "A": "A child helping parents with light chores at home",
+   "B": "A 16-year-old in an approved apprenticeship",
+   "C": "A child doing homework after school hours",
+   "D": "Using a child to produce and traffic drugs"
+  },
+  "answer": "D",
+  "explanation": "C182 Article 3 includes the use of a child for illicit activities, in particular producing and trafficking drugs. Light chores, approved apprenticeships and homework are not worst forms of child labour."
+ },
+ {
+  "id": "EHR215-071",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "Under the Labour Act, no young person under the age of ______ shall be employed in any industrial undertaking (except approved work in technical schools).",
+  "options": {
+   "A": "12",
+   "B": "18",
+   "C": "15",
+   "D": "14"
+  },
+  "answer": "C",
+  "explanation": "Section 59(2) bars young persons under 15 from industrial undertakings, except approved work in technical schools. Under-12s (children) are barred from employment except light family work approved by the Minister."
+ },
+ {
+  "id": "EHR215-072",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "Under section 62 of the Labour Act, an employer of young persons in an industrial undertaking must:",
+  "options": {
+   "A": "obtain a licence from NAPTIP before employing anyone under 21",
+   "B": "send all young workers to the National Industrial Court for prior approval",
+   "C": "keep a register of their ages and work and produce it to a labour officer",
+   "D": "pay each young person double the national minimum wage"
+  },
+  "answer": "C",
+  "explanation": "Section 62 requires a register showing the young persons' ages, dates of employment and conditions and nature of work, to be produced on request to an authorised labour officer."
+ },
+ {
+  "id": "EHR215-073",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "Convention No. 29 defines forced labour as work or service exacted under the menace of a penalty and:",
+  "options": {
+   "A": "for which the person has not offered himself voluntarily",
+   "B": "for which the person is paid below the national minimum wage",
+   "C": "which is done by people without written contracts",
+   "D": "which is done for more than eight hours a day"
+  },
+  "answer": "A",
+  "explanation": "C29 Article 2(1) defines forced labour by two elements: menace of a penalty and absence of voluntary consent. Low pay, long hours or no written contract alone do not make work forced labour."
+ },
+ {
+  "id": "EHR215-074",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "Which of the following is an exception under Convention No. 29 and is therefore NOT forced labour?",
+  "options": {
+   "A": "Work exacted in an emergency such as a flood or epidemic",
+   "B": "Work by a migrant threatened with violence if he leaves",
+   "C": "Work by a domestic worker whose passport is held by the employer",
+   "D": "Work by a debtor forced to work until an inflated debt is paid"
+  },
+  "answer": "A",
+  "explanation": "C29 Article 2(2) excludes work exacted in emergencies such as war, fire, flood or epidemics. Retaining documents, debt bondage and threats of violence are indicators of forced labour."
+ },
+ {
+  "id": "EHR215-075",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "Convention No. 105 (1957) forbids the use of forced labour for all of these purposes EXCEPT:",
+  "options": {
+   "A": "punishment for holding political views",
+   "B": "punishment for taking part in strikes",
+   "C": "mobilising labour for economic development",
+   "D": "normal civic obligations of citizens"
+  },
+  "answer": "D",
+  "explanation": "Normal civic obligations are an exception under C29, not a purpose banned by C105. C105 bans forced labour as political coercion or punishment, for economic development, as labour discipline, as punishment for strikes and as discrimination."
+ },
+ {
+  "id": "EHR215-076",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "Under section 73 of the Labour Act, a person who imposes forced labour is liable to a fine of up to ₦1,000 or imprisonment of up to:",
+  "options": {
+   "A": "life imprisonment",
+   "B": "two years, or both",
+   "C": "five years, or both",
+   "D": "six months, or both"
+  },
+  "answer": "B",
+  "explanation": "Section 73 makes imposing forced labour an offence punishable by a fine up to ₦1,000 or imprisonment up to two years, or both. Trafficking for forced labour is also punished under the Trafficking in Persons Act 2015."
+ },
+ {
+  "id": "EHR215-077",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "Which agency enforces Nigeria's Trafficking in Persons (Prohibition) Enforcement and Administration Act 2015?",
+  "options": {
+   "A": "NECA",
+   "B": "NSITF",
+   "C": "MINILS",
+   "D": "NAPTIP"
+  },
+  "answer": "D",
+  "explanation": "The National Agency for the Prohibition of Trafficking in Persons (NAPTIP) enforces the 2015 Act. The NSITF runs employees' compensation, NECA represents employers and MINILS trains in labour studies."
+ },
+ {
+  "id": "EHR215-078",
+  "topic": "7. Child Labour and Forced Labour",
+  "question": "Which of the following is one of the ILO indicators of forced labour?",
+  "options": {
+   "A": "A written contract signed by both parties",
+   "B": "Payment of wages by bank transfer",
+   "C": "Retention of identity documents",
+   "D": "Membership of a registered trade union"
+  },
+  "answer": "C",
+  "explanation": "Retention of identity documents is an ILO forced labour indicator, along with deception, withholding of wages, debt bondage, threats and isolation. Bank payment, written contracts and union membership are normal features of free employment."
+ },
+ {
+  "id": "EHR215-079",
+  "topic": "8. Labour Inspection in Specific Sectors",
+  "question": "The ILO convention that deals specifically with safety and health in construction is:",
+  "options": {
+   "A": "C129 (1969)",
+   "B": "C167 (1988)",
+   "C": "C176 (1995)",
+   "D": "C184 (2001)"
+  },
+  "answer": "B",
+  "explanation": "C167, Safety and Health in Construction, was adopted in 1988. C176 covers mines, C184 agriculture, and C129 labour inspection in agriculture."
+ },
+ {
+  "id": "EHR215-080",
+  "topic": "8. Labour Inspection in Specific Sectors",
+  "question": "Convention No. 129 applies to agricultural undertakings in which there are:",
+  "options": {
+   "A": "only family members of the operator",
+   "B": "employees or apprentices",
+   "C": "no workers apart from the owner",
+   "D": "only cooperative members working for themselves"
+  },
+  "answer": "B",
+  "explanation": "C129 applies to agricultural undertakings with employees or apprentices (Article 4). A state may extend it by declaration to tenants, sharecroppers, cooperative members and the operator's family (Article 5)."
+ },
+ {
+  "id": "EHR215-081",
+  "topic": "8. Labour Inspection in Specific Sectors",
+  "question": "Under Convention No. 129, an agricultural labour inspector may NOT enter which place without consent or special authorisation?",
+  "options": {
+   "A": "A plantation where employees are working",
+   "B": "A farm store where pesticides are kept",
+   "C": "The private home of the operator of the undertaking",
+   "D": "A field where apprentices are harvesting"
+  },
+  "answer": "C",
+  "explanation": "C129 lets inspectors enter workplaces liable to inspection freely and without notice, but they may not enter the private home of the operator without consent or special authorisation."
+ },
+ {
+  "id": "EHR215-082",
+  "topic": "8. Labour Inspection in Specific Sectors",
+  "question": "Under Convention No. 129, measures ordered in case of imminent danger in agriculture can go as far as:",
+  "options": {
+   "A": "halting the work",
+   "B": "jailing the farmer without trial",
+   "C": "banning all exports from the country",
+   "D": "seizing the farm permanently"
+  },
+  "answer": "A",
+  "explanation": "C129 Article 18 allows measures with immediate executory force in case of imminent danger, which can go as far as halting the work."
+ },
+ {
+  "id": "EHR215-083",
+  "topic": "8. Labour Inspection in Specific Sectors",
+  "question": "Under Convention No. 81, national law may exempt which undertakings from the general labour inspection system, since they often have their own inspectorates?",
+  "options": {
+   "A": "Banking and insurance undertakings",
+   "B": "Hotels and restaurants",
+   "C": "Mining and transport undertakings",
+   "D": "Schools and universities"
+  },
+  "answer": "C",
+  "explanation": "C81 Article 2(2) allows national laws to exempt mining and transport undertakings, which commonly have specialist inspectorates."
+ },
+ {
+  "id": "EHR215-084",
+  "topic": "8. Labour Inspection in Specific Sectors",
+  "question": "In the Labour Act, an \"industrial undertaking\" includes all of these EXCEPT:",
+  "options": {
+   "A": "mines and quarries",
+   "B": "construction works",
+   "C": "manufacturing",
+   "D": "agricultural undertakings"
+  },
+  "answer": "D",
+  "explanation": "Section 91 of the Labour Act includes mines and quarries, manufacturing, construction and transport in industrial undertakings, but excludes commercial and agricultural undertakings."
+ },
+ {
+  "id": "EHR215-085",
+  "topic": "8. Labour Inspection in Specific Sectors",
+  "question": "A major challenge for labour inspection in the construction sector is:",
+  "options": {
+   "A": "the absence of any hazards on building sites",
+   "B": "sites that never change during the project",
+   "C": "workers who are all permanent staff with signed written contracts",
+   "D": "long subcontracting chains that blur who is responsible"
+  },
+  "answer": "D",
+  "explanation": "Construction sites use long chains of subcontractors and many casual workers, so responsibility is unclear. Sites are temporary and change fast, and hazards such as falls and collapses are severe."
+ },
+ {
+  "id": "EHR215-086",
+  "topic": "8. Labour Inspection in Specific Sectors",
+  "question": "Timing agricultural inspections to planting and harvest seasons is mainly done because:",
+  "options": {
+   "A": "farms are legally closed at all other times",
+   "B": "inspectors are only paid during those two seasons",
+   "C": "many seasonal and casual workers are present at those times",
+   "D": "Convention No. 129 bans inspections in the dry season"
+  },
+  "answer": "C",
+  "explanation": "Agricultural work is seasonal, so the most workers, including casual and child workers, are on farms during planting and harvest. Visiting then reaches the most people at risk."
+ },
+ {
+  "id": "EHR215-087",
+  "topic": "8. Labour Inspection in Specific Sectors",
+  "question": "In manufacturing, inspectors check that boilers and lifting equipment have been examined by:",
+  "options": {
+   "A": "a competent person",
+   "B": "the company's external auditor",
+   "C": "the factory's sales manager",
+   "D": "a trade union shop steward"
+  },
+  "answer": "A",
+  "explanation": "Boilers, pressure vessels and lifting equipment must be examined by competent persons, and Nigeria's OSH Department certifies competent persons for such third-party inspections."
+ },
+ {
+  "id": "EHR215-088",
+  "topic": "8. Labour Inspection in Specific Sectors",
+  "question": "The Factories Act applies to premises where people are employed in a manual-labour process for making or adapting articles for sale, where the number employed is:",
+  "options": {
+   "A": "one or more (ten or more for some listed premises)",
+   "B": "at least 500 persons in every case, in all sectors",
+   "C": "only family members of the owner",
+   "D": "at least 50 persons working on day shifts only"
+  },
+  "answer": "A",
+  "explanation": "The Factories Act defines a factory as premises where one or more persons are employed in such processes, with some listed premises treated as factories only where ten or more are employed. A normal office is not covered."
+ },
+ {
+  "id": "EHR215-089",
+  "topic": "8. Labour Inspection in Specific Sectors",
+  "question": "The Lagos State body that inspects and enforces safety standards in Lagos is the:",
+  "options": {
+   "A": "National Directorate of Employment",
+   "B": "Industrial Arbitration Panel",
+   "C": "Lagos State Safety Commission",
+   "D": "National Industrial Safety Council of Nigeria"
+  },
+  "answer": "C",
+  "explanation": "The Lagos State Safety Commission inspects and enforces safety standards in Lagos. The National Industrial Safety Council of Nigeria is supervised by the federal OSH Department, and the IAP and NDE have other roles."
+ },
+ {
+  "id": "EHR215-090",
+  "topic": "9. Labour Administration and Inspection in Nigeria",
+  "question": "Which of these is an agency (parastatal) under Nigeria's Federal Ministry of Labour and Employment?",
+  "options": {
+   "A": "Nigerian Investment Promotion Commission",
+   "B": "Michael Imoudu National Institute for Labour Studies",
+   "C": "National Agency for Food and Drug Administration and Control",
+   "D": "Corporate Affairs Commission"
+  },
+  "answer": "B",
+  "explanation": "MINILS is one of the Ministry's agencies, with the NDE, NPC, NSITF and IAP. The others listed fall under other ministries."
+ },
+ {
+  "id": "EHR215-091",
+  "topic": "9. Labour Administration and Inspection in Nigeria",
+  "question": "Which department of the Federal Ministry of Labour and Employment conducts labour inspection of industrial, agricultural and commercial workplaces under the Labour Act?",
+  "options": {
+   "A": "The Finance and Accounts Department",
+   "B": "The Skills Development and Certification Department",
+   "C": "The Procurement Department",
+   "D": "The Inspectorate Department"
+  },
+  "answer": "D",
+  "explanation": "The Inspectorate Department conducts labour inspection of industrial, agricultural and commercial workplaces, enforces the child labour policy, gives compliance advice and handles labour complaints."
+ },
+ {
+  "id": "EHR215-092",
+  "topic": "9. Labour Administration and Inspection in Nigeria",
+  "question": "Which of these cities has a Zonal Labour Office of the Federal Ministry of Labour and Employment?",
+  "options": {
+   "A": "Calabar",
+   "B": "Kano",
+   "C": "Ibadan",
+   "D": "Kaduna"
+  },
+  "answer": "D",
+  "explanation": "Kaduna hosts the North-West Zonal Labour Office. The Ministry has six zonal offices, one per geopolitical zone (Lagos, Enugu, Rivers, Bauchi, Kaduna, Benue), plus 36 State Labour Offices and the FCT. Ibadan, Kano and Calabar are not among the six zonal office locations."
+ },
+ {
+  "id": "EHR215-093",
+  "topic": "9. Labour Administration and Inspection in Nigeria",
+  "question": "Which institution runs the Employees' Compensation Fund under the ECA 2010?",
+  "options": {
+   "A": "Nigeria Social Insurance Trust Fund",
+   "B": "Industrial Arbitration Panel",
+   "C": "National Labour Advisory Council (NLAC)",
+   "D": "National Productivity Centre"
+  },
+  "answer": "A",
+  "explanation": "The NSITF manages the Employees' Compensation Fund. The NPC promotes productivity, the IAP arbitrates disputes and the NLAC is the tripartite advisory body."
+ },
+ {
+  "id": "EHR215-094",
+  "topic": "9. Labour Administration and Inspection in Nigeria",
+  "question": "Which ILO conventions on labour inspection and labour administration has Nigeria NOT ratified?",
+  "options": {
+   "A": "C129 and C150",
+   "B": "C87 and C98",
+   "C": "C155 and C187",
+   "D": "C81 and C144"
+  },
+  "answer": "A",
+  "explanation": "Nigeria has not ratified C129 (labour inspection in agriculture) or C150 (labour administration). It has ratified C81 (1960), C144 and C155 (1994), C187 (2022), and C87 and C98 (1960)."
+ },
+ {
+  "id": "EHR215-095",
+  "topic": "9. Labour Administration and Inspection in Nigeria",
+  "question": "About what share of employment in Nigeria is informal (2024)?",
+  "options": {
+   "A": "About 10%",
+   "B": "About 50%",
+   "C": "About 93%",
+   "D": "About 25%"
+  },
+  "answer": "C",
+  "explanation": "About 93% of employment in Nigeria is informal, mostly outside the reach of labour inspection. This is one of the biggest challenges for labour administration."
+ },
+ {
+  "id": "EHR215-096",
+  "topic": "9. Labour Administration and Inspection in Nigeria",
+  "question": "Nigeria's model of having one department for general labour conditions and another for factory safety is an example of:",
+  "options": {
+   "A": "a specialised inspection system",
+   "B": "an ILO-run inspection system",
+   "C": "a fully privatised inspection system",
+   "D": "a generalist inspection system"
+  },
+  "answer": "A",
+  "explanation": "Splitting inspection between the Inspectorate Department (Labour Act) and the OSH Department (Factories Act) is a specialised model. A generalist model would have one inspectorate for all matters."
+ },
+ {
+  "id": "EHR215-097",
+  "topic": "9. Labour Administration and Inspection in Nigeria",
+  "question": "Nigeria's first National Industrial Relations Policy, launched on 6 May 2026, rests on three pillars:",
+  "options": {
+   "A": "recruitment; promotion; retirement and pensions",
+   "B": "social dialogue; rights at work; productivity",
+   "C": "privatisation; deregulation; currency devaluation",
+   "D": "taxation; customs duties; immigration control"
+  },
+  "answer": "B",
+  "explanation": "The National Industrial Relations Policy launched on 6 May 2026 has three pillars: social dialogue, rights at work, and productivity and competitiveness."
+ },
+ {
+  "id": "EHR215-098",
+  "topic": "9. Labour Administration and Inspection in Nigeria",
+  "question": "Which of these is a challenge facing labour inspectors in Nigeria?",
+  "options": {
+   "A": "Very low fines, such as ₦1,000 for obstructing a labour officer",
+   "B": "A very small informal economy that is easy to reach",
+   "C": "Laws that are updated every year to match new hazards",
+   "D": "Too many vehicles and too much fuel for field visits"
+  },
+  "answer": "A",
+  "explanation": "Penalties set decades ago, like the ₦1,000 fine for obstruction, are too small to deter. Inspectors in fact lack vehicles and fuel, laws are old, and the informal economy is huge."
+ },
+ {
+  "id": "EHR215-099",
+  "topic": "9. Labour Administration and Inspection in Nigeria",
+  "question": "The court with exclusive jurisdiction over labour matters in Nigeria under section 254C of the Constitution is the:",
+  "options": {
+   "A": "National Industrial Court of Nigeria",
+   "B": "Federal High Court",
+   "C": "Magistrate Court",
+   "D": "Customary Court of Appeal"
+  },
+  "answer": "A",
+  "explanation": "Section 254C gives the National Industrial Court of Nigeria jurisdiction over labour matters, and s.254C(2) lets it apply ratified international labour conventions."
+ },
+ {
+  "id": "EHR215-100",
+  "topic": "9. Labour Administration and Inspection in Nigeria",
+  "question": "Which reform would most directly address the weak deterrent effect of Nigeria's labour laws?",
+  "options": {
+   "A": "Reducing the number of factory inspectors",
+   "B": "Abolishing the requirement to register factories",
+   "C": "Raising penalties to deterrent levels through law reform",
+   "D": "Stopping all reports to the ILO"
+  },
+  "answer": "C",
+  "explanation": "Raising penalties through law reform makes breaking the law costlier than complying. Fewer inspectors, no registration and no reporting would weaken enforcement further."
+ },
+ {
+  "id": "EHR215-101",
+  "topic": "10. International Labour Standards",
+  "question": "Which ILO instrument is never ratified and is not binding?",
+  "options": {
+   "A": "A fundamental convention",
+   "B": "A recommendation",
+   "C": "A convention",
+   "D": "A protocol"
+  },
+  "answer": "B",
+  "explanation": "Recommendations are non-binding guidelines that are never ratified. Conventions and protocols bind a state once it ratifies them."
+ },
+ {
+  "id": "EHR215-102",
+  "topic": "10. International Labour Standards",
+  "question": "Which of these is one of the four ILO governance (priority) conventions?",
+  "options": {
+   "A": "C81, Labour Inspection",
+   "B": "C138, Minimum Age",
+   "C": "C155, Occupational Safety and Health",
+   "D": "C100, Equal Remuneration"
+  },
+  "answer": "A",
+  "explanation": "The governance conventions are C81, C129, C122 and C144. C100, C138 and C155 are fundamental conventions."
+ },
+ {
+  "id": "EHR215-103",
+  "topic": "10. International Labour Standards",
+  "question": "Since the 2022 amendment, the ILO Declaration on Fundamental Principles and Rights at Work has:",
+  "options": {
+   "A": "three principles and six fundamental conventions",
+   "B": "five principles and ten fundamental conventions",
+   "C": "four principles and eight fundamental conventions",
+   "D": "six principles and twelve fundamental conventions"
+  },
+  "answer": "B",
+  "explanation": "In 2022 a safe and healthy working environment was added, giving five principles and ten fundamental conventions. Before 2022 there were four principles and eight conventions."
+ },
+ {
+  "id": "EHR215-104",
+  "topic": "10. International Labour Standards",
+  "question": "Under the 1998 Declaration, ILO member states that have NOT ratified the fundamental conventions:",
+  "options": {
+   "A": "have no obligations at all until they ratify each fundamental convention",
+   "B": "are automatically expelled from the ILO after five years",
+   "C": "must still respect, promote and realise the principles by virtue of membership",
+   "D": "are bound by every article of the conventions as if ratified"
+  },
+  "answer": "C",
+  "explanation": "Every member must respect, promote and realise the fundamental principles simply by being a member. The conventions themselves bind a country only after ratification."
+ },
+ {
+  "id": "EHR215-105",
+  "topic": "10. International Labour Standards",
+  "question": "Convention No. 100 requires equal remuneration for men and women workers for:",
+  "options": {
+   "A": "work done in the public sector only",
+   "B": "work done by union members only",
+   "C": "work of equal value",
+   "D": "exactly identical work only"
+  },
+  "answer": "C",
+  "explanation": "C100 (1951) requires equal remuneration for work of equal value, which is wider than identical work: different jobs of equal value must be paid equally."
+ },
+ {
+  "id": "EHR215-106",
+  "topic": "10. International Labour Standards",
+  "question": "Which of these is NOT a ground of discrimination listed in Convention No. 111?",
+  "options": {
+   "A": "Social origin",
+   "B": "Religion",
+   "C": "Level of formal education",
+   "D": "Political opinion"
+  },
+  "answer": "C",
+  "explanation": "C111 lists race, colour, sex, religion, political opinion, national extraction and social origin. Level of education is not one of the listed grounds."
+ },
+ {
+  "id": "EHR215-107",
+  "topic": "10. International Labour Standards",
+  "question": "Nigeria ratified Convention No. 100 (Equal Remuneration) in:",
+  "options": {
+   "A": "1960",
+   "B": "1974",
+   "C": "2002",
+   "D": "2022"
+  },
+  "answer": "B",
+  "explanation": "Nigeria ratified C100 in 1974 and C111 in 2002. 2022 is the year of C187 and C190."
+ },
+ {
+  "id": "EHR215-108",
+  "topic": "10. International Labour Standards",
+  "question": "Reports on ratified fundamental and governance conventions under Article 22 of the ILO Constitution are due every:",
+  "options": {
+   "A": "10 years",
+   "B": "3 years",
+   "C": "6 years",
+   "D": "1 year"
+  },
+  "answer": "B",
+  "explanation": "Fundamental and governance conventions are reported on every 3 years, and technical conventions every 6 years."
+ },
+ {
+  "id": "EHR215-109",
+  "topic": "10. International Labour Standards",
+  "question": "The ILO body that can examine freedom of association complaints even where the country has not ratified C87 or C98 is the:",
+  "options": {
+   "A": "Commission of Inquiry under Article 26",
+   "B": "Conference Committee on the Application of Standards",
+   "C": "Committee of Experts (CEACR)",
+   "D": "Committee on Freedom of Association"
+  },
+  "answer": "D",
+  "explanation": "The CFA can examine complaints whether or not the country has ratified the freedom of association conventions, because freedom of association is a constitutional principle of the ILO."
+ },
+ {
+  "id": "EHR215-110",
+  "topic": "10. International Labour Standards",
+  "question": "An inspector who finds that a factory dismisses every worker who joins a union is dealing with a breach of which fundamental principle?",
+  "options": {
+   "A": "Freedom of association and collective bargaining",
+   "B": "Safe and healthy working environment",
+   "C": "Elimination of forced labour",
+   "D": "Elimination of child labour"
+  },
+  "answer": "A",
+  "explanation": "Dismissal for union membership is anti-union discrimination, a breach of freedom of association and the right to collective bargaining (C87 and C98)."
+ },
+ {
+  "id": "EHR215-111",
+  "topic": "10. International Labour Standards",
+  "question": "By 2026, the newest ILO convention was C193, which deals with:",
+  "options": {
+   "A": "violence and harassment in the world of work",
+   "B": "biological hazards in the working environment",
+   "C": "labour inspection in agriculture",
+   "D": "decent work in the platform economy"
+  },
+  "answer": "D",
+  "explanation": "C193 (2026) covers decent work in the platform economy. C192 (2025) covers biological hazards, C190 (2019) violence and harassment, and C129 (1969) agricultural inspection."
+ },
+ {
+  "id": "EHR215-112",
+  "topic": "10. International Labour Standards",
+  "question": "Which constitutional provision lets the National Industrial Court apply international labour conventions ratified by Nigeria?",
+  "options": {
+   "A": "Section 4(2)",
+   "B": "Section 12(1)",
+   "C": "Section 34(1)(c)",
+   "D": "Section 254C(2)"
+  },
+  "answer": "D",
+  "explanation": "Section 254C(2), added in 2010, lets the NICN apply ratified labour conventions. Section 12(1) requires treaties to be domesticated by the National Assembly."
+ },
+ {
+  "id": "EHR215-113",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "Which ILO provision requires adequate penalties for violations of labour law and for obstructing inspectors?",
+  "options": {
+   "A": "Article 18 of Convention No. 81",
+   "B": "Article 13 of Convention No. 155",
+   "C": "Article 22 of the ILO Constitution",
+   "D": "Article 5 of Convention No. 150"
+  },
+  "answer": "A",
+  "explanation": "C81 Article 18 requires adequate penalties for violations and for obstructing inspectors, effectively enforced. Article 22 of the Constitution is about reporting, and C155 Article 13 protects workers who leave dangerous situations."
+ },
+ {
+  "id": "EHR215-114",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "The enforcement pyramid of responsive regulation is associated with:",
+  "options": {
+   "A": "Ayres and Braithwaite",
+   "B": "Fayol and Taylor",
+   "C": "Dunlop and Kerr",
+   "D": "Webb and Webb"
+  },
+  "answer": "A",
+  "explanation": "The enforcement pyramid comes from the responsive regulation idea of Ayres and Braithwaite: start with persuasion at the base and escalate to warnings, penalties, prosecution and licence revocation."
+ },
+ {
+  "id": "EHR215-115",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "At the BASE of the enforcement pyramid, most cases are handled through:",
+  "options": {
+   "A": "revocation of registration",
+   "B": "imprisonment of managers",
+   "C": "criminal prosecution",
+   "D": "persuasion and advice"
+  },
+  "answer": "D",
+  "explanation": "Most cases are handled at the base with persuasion and advice. The inspector escalates up the pyramid only if the employer resists."
+ },
+ {
+  "id": "EHR215-116",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "Under the Factories Act, using premises as a factory without registration attracts a fine of up to:",
+  "options": {
+   "A": "₦5,000 or 2 years' imprisonment, or both together",
+   "B": "₦2,000 or 12 months' imprisonment, or both",
+   "C": "₦500 or 3 months' imprisonment, or both",
+   "D": "₦100 per day with no prison term at all"
+  },
+  "answer": "B",
+  "explanation": "Section 3 makes using unregistered premises as a factory an offence punishable by up to ₦2,000 or 12 months, or both. ₦500 or 3 months is the general penalty and ₦5,000 or 2 years applies where a breach causes death or injury."
+ },
+ {
+  "id": "EHR215-117",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "Under section 71 of the Factories Act, where a contravention causes death or bodily injury, the occupier or owner is liable to:",
+  "options": {
+   "A": "up to ₦500 or 3 months' imprisonment, or both",
+   "B": "up to ₦2,000 or 12 months' imprisonment, or both",
+   "C": "up to ₦5,000 or 2 years' imprisonment, or both",
+   "D": "up to ₦1,000 or 6 months' imprisonment, or both"
+  },
+  "answer": "C",
+  "explanation": "Section 71 provides up to ₦5,000 or two years, or both, where a contravention causes death or bodily injury."
+ },
+ {
+  "id": "EHR215-118",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "The general penalty under section 70 of the Factories Act, where no other penalty is stated, is up to ₦500 or 3 months, or both, plus up to:",
+  "options": {
+   "A": "₦1,000 for each week the breach continues",
+   "B": "₦100 for each day the breach continues",
+   "C": "₦10 for each worker affected by the breach",
+   "D": "₦5,000 for each month the breach continues"
+  },
+  "answer": "B",
+  "explanation": "Section 70 adds a further fine of up to ₦100 for each day a contravention continues."
+ },
+ {
+  "id": "EHR215-119",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "Under section 69 of the Factories Act, when a company commits an offence, its directors and managers are also liable unless they prove:",
+  "options": {
+   "A": "the inspector had not given seven days' notice first",
+   "B": "it happened without their knowledge, consent, connivance or neglect",
+   "C": "the workers had not joined a trade union",
+   "D": "the company had made a profit that year"
+  },
+  "answer": "B",
+  "explanation": "Under s.69(5), directors, managers and similar officers are liable unless they prove the offence happened without their knowledge, consent, connivance or neglect."
+ },
+ {
+  "id": "EHR215-120",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "The ILO Guidelines (2022) say penalties should be proportionate, meaning they should reflect:",
+  "options": {
+   "A": "the gravity of the offence and other relevant factors",
+   "B": "the political party of the business owner or the manager",
+   "C": "the number of years the inspector has worked",
+   "D": "the inspector's personal opinion of the employer"
+  },
+  "answer": "A",
+  "explanation": "Proportionality means penalties reflect the gravity of the offence, aggravating and mitigating factors and the offender's characteristics."
+ },
+ {
+  "id": "EHR215-121",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "Which approach to enforcement starts with advice and escalates to sanctions only if the employer does not comply?",
+  "options": {
+   "A": "The pure deterrence approach",
+   "B": "The self-regulation-only approach",
+   "C": "The laissez-faire approach",
+   "D": "The responsive (mixed) approach"
+  },
+  "answer": "D",
+  "explanation": "The responsive approach combines advice and sanctions, escalating when advice fails. Pure deterrence relies mainly on punishment, while laissez-faire leaves compliance to the market."
+ },
+ {
+  "id": "EHR215-122",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "An inspector finds an unguarded machine that could kill a worker today. The most appropriate response is:",
+  "options": {
+   "A": "a friendly letter asking for a guard within a year",
+   "B": "no action until a worker is actually injured",
+   "C": "an immediate prohibition stopping use of the machine",
+   "D": "an awareness radio campaign in the next financial year"
+  },
+  "answer": "C",
+  "explanation": "Where there is imminent danger, inspectors can order measures with immediate executory force, such as a prohibition notice stopping the machine. Advice alone is not enough for an immediate risk to life."
+ },
+ {
+  "id": "EHR215-123",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "Which of these is a major obstacle to effective enforcement of labour laws in Nigeria?",
+  "options": {
+   "A": "Too many inspectors for the number of workplaces",
+   "B": "Fines too small to deter and slow courts",
+   "C": "Too many successful prosecutions each year",
+   "D": "Employers who always welcome inspectors"
+  },
+  "answer": "B",
+  "explanation": "Small fines and slow courts make enforcement weak. Nigeria in fact has few inspectors and few completed prosecutions."
+ },
+ {
+  "id": "EHR215-124",
+  "topic": "11. Labour Inspection and Enforcement",
+  "question": "Why is careful documentation of evidence important for labour inspectors?",
+  "options": {
+   "A": "So that workers' complaints can be published by name",
+   "B": "So that employers can sell the records",
+   "C": "So that inspectors can avoid making any decisions",
+   "D": "So that prosecutions succeed when cases reach court"
+  },
+  "answer": "D",
+  "explanation": "Photographs, copies of records and statements allow cases to succeed in court. Complainants' identities must stay confidential."
+ },
+ {
+  "id": "EHR215-125",
+  "topic": "12. Emerging Trends in Labour Administration and Inspection",
+  "question": "The ILO Centenary Declaration for the Future of Work (2019) calls for:",
+  "options": {
+   "A": "a single global minimum wage in US dollars",
+   "B": "the replacement of trade unions by digital platforms",
+   "C": "a human-centred approach to the future of work",
+   "D": "the abolition of labour inspection in all countries"
+  },
+  "answer": "C",
+  "explanation": "The 2019 Centenary Declaration calls for a human-centred approach to the future of work."
+ },
+ {
+  "id": "EHR215-126",
+  "topic": "12. Emerging Trends in Labour Administration and Inspection",
+  "question": "The strategic compliance model of labour inspection is described by the ILO as:",
+  "options": {
+   "A": "voluntary, leaving compliance entirely to employers",
+   "B": "limited to prosecutions with no advice or education",
+   "C": "reactive and routine, based on visiting firms at random",
+   "D": "proactive, targeted and tailored, engaging multiple stakeholders"
+  },
+  "answer": "D",
+  "explanation": "Strategic compliance is proactive, targeted and tailored and engages multiple stakeholders, aiming at sustained compliance. The traditional model relied on reactive and routine inspections."
+ },
+ {
+  "id": "EHR215-127",
+  "topic": "12. Emerging Trends in Labour Administration and Inspection",
+  "question": "How many steps does the ILO strategic compliance planning approach have?",
+  "options": {
+   "A": "Six",
+   "B": "Ten",
+   "C": "Three",
+   "D": "Four"
+  },
+  "answer": "A",
+  "explanation": "The approach has six steps: explore the inspectorate, explore issues and targets, explore influences, explore stakeholders, explore interventions, and operationalise the plan."
+ },
+ {
+  "id": "EHR215-128",
+  "topic": "12. Emerging Trends in Labour Administration and Inspection",
+  "question": "In strategic compliance planning, the step \"explore influences\" means:",
+  "options": {
+   "A": "counting how many visits inspectors made last year",
+   "B": "drafting the annual report to the ILO",
+   "C": "diagnosing why enterprises do or do not comply",
+   "D": "choosing which inspectors to promote"
+  },
+  "answer": "C",
+  "explanation": "Exploring influences means diagnosing the reasons for compliance and non-compliance, so interventions tackle the real causes."
+ },
+ {
+  "id": "EHR215-129",
+  "topic": "12. Emerging Trends in Labour Administration and Inspection",
+  "question": "The main performance measure of strategic compliance planning is:",
+  "options": {
+   "A": "the number of inspectors hired",
+   "B": "the number of fines collected",
+   "C": "the number of visits made",
+   "D": "sustained compliance"
+  },
+  "answer": "D",
+  "explanation": "Strategic compliance measures success by sustained compliance with labour law, not simply by how many visits or fines there were."
+ },
+ {
+  "id": "EHR215-130",
+  "topic": "12. Emerging Trends in Labour Administration and Inspection",
+  "question": "According to the ILO Guidelines (2022), ICT should be used by labour inspectorates to:",
+  "options": {
+   "A": "publish the names of workers who complain",
+   "B": "improve services and reduce the administrative burden",
+   "C": "replace all physical inspection visits completely",
+   "D": "collect workers' personal data without any privacy safeguards"
+  },
+  "answer": "B",
+  "explanation": "The Guidelines say ICT should improve services and reduce administrative burden, and that uses like analysis of electronic records need privacy safeguards. Physical visits remain essential."
+ },
+ {
+  "id": "EHR215-131",
+  "topic": "12. Emerging Trends in Labour Administration and Inspection",
+  "question": "A limitation of e-administration in labour inspection in Nigeria is:",
+  "options": {
+   "A": "poor internet and power, and many informal firms being offline",
+   "B": "workers having no complaints to make",
+   "C": "too much reliable broadband in rural areas",
+   "D": "the ILO forbidding inspectorates from using computers"
+  },
+  "answer": "A",
+  "explanation": "Cost, poor internet and power, and the digital divide (many small and informal firms are offline) limit e-administration. ICT supports but cannot replace visits."
+ },
+ {
+  "id": "EHR215-132",
+  "topic": "12. Emerging Trends in Labour Administration and Inspection",
+  "question": "Which ILO instrument (2015) guides the transition from the informal to the formal economy?",
+  "options": {
+   "A": "Recommendation No. 158",
+   "B": "Convention No. 187",
+   "C": "Convention No. 81",
+   "D": "Recommendation No. 204"
+  },
+  "answer": "D",
+  "explanation": "R204 (2015) guides the transition from the informal to the formal economy. R158 accompanies C150 on labour administration."
+ },
+ {
+  "id": "EHR215-133",
+  "topic": "12. Emerging Trends in Labour Administration and Inspection",
+  "question": "Which of these is an approach to formalisation and compliance?",
+  "options": {
+   "A": "Banning informal workers from joining any association",
+   "B": "Simplifying registration and extending social protection",
+   "C": "Imposing heavy fines on every small firm at first contact",
+   "D": "Raising registration costs to discourage new firms"
+  },
+  "answer": "B",
+  "explanation": "Simplified, cheaper registration, incentives, social protection, awareness and advice-first inspection encourage formalisation. Heavy fines alone can push small firms deeper into hiding."
+ },
+ {
+  "id": "EHR215-134",
+  "topic": "12. Emerging Trends in Labour Administration and Inspection",
+  "question": "Nigeria ratified the Violence and Harassment Convention (No. 190) in:",
+  "options": {
+   "A": "2019",
+   "B": "2010",
+   "C": "2022",
+   "D": "1998"
+  },
+  "answer": "C",
+  "explanation": "C190 was adopted in 2019 and Nigeria ratified it in 2022."
+ },
+ {
+  "id": "EHR215-135",
+  "topic": "12. Emerging Trends in Labour Administration and Inspection",
+  "question": "Which of these is an OPPORTUNITY that emerging trends present to labour inspectorates?",
+  "options": {
+   "A": "Workplaces becoming mobile or virtual",
+   "B": "Employment relationships becoming harder to identify",
+   "C": "Data and ICT make it possible to target high-risk workplaces",
+   "D": "Laws lagging behind new forms of work"
+  },
+  "answer": "C",
+  "explanation": "ICT and data allow smarter, risk-based targeting. Blurred employment relationships, mobile workplaces and outdated laws are challenges."
+ },
+ {
+  "id": "EHR215-136",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "Under section 51 of the Factories Act, an accident must be reported to the inspector forthwith if it causes death or disables a person for more than:",
+  "options": {
+   "A": "three days",
+   "B": "one day",
+   "C": "thirty days",
+   "D": "seven days"
+  },
+  "answer": "A",
+  "explanation": "Section 51 requires written notice forthwith of an accident causing death or disabling a person for more than three days. If a disabled person later dies, that must be notified too."
+ },
+ {
+  "id": "EHR215-137",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "Under the Employees' Compensation Act 2010, an employer must report a work-related injury to the NSITF Board within:",
+  "options": {
+   "A": "3 months",
+   "B": "30 days",
+   "C": "7 days",
+   "D": "14 days"
+  },
+  "answer": "C",
+  "explanation": "Section 5 of the ECA requires the employer to report a work-related injury to the NSITF Board (and the nearest state office of the National Council for Occupational Safety and Health) within 7 days, an occupational disease to the Board within 7 days of being told, and a death immediately. The worker's 14-day period is for telling the employer."
+ },
+ {
+  "id": "EHR215-138",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "Under the ECA 2010, an injured worker (or a dependant in a fatal case) must inform the employer within:",
+  "options": {
+   "A": "one year",
+   "B": "14 days",
+   "C": "3 days",
+   "D": "7 days"
+  },
+  "answer": "B",
+  "explanation": "Section 4 gives the worker 14 days to inform the employer. The employer then has 7 days to report to the NSITF Board."
+ },
+ {
+  "id": "EHR215-139",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "Which ILO provision requires that the labour inspectorate be notified of industrial accidents and cases of occupational disease?",
+  "options": {
+   "A": "Article 4 of Convention No. 98",
+   "B": "Article 1 of Convention No. 150",
+   "C": "Article 3 of Convention No. 138",
+   "D": "Article 14 of Convention No. 81"
+  },
+  "answer": "D",
+  "explanation": "C81 Article 14 requires notification of industrial accidents and occupational diseases to the inspectorate as national law prescribes. C155 Article 11(c) also calls for notification procedures."
+ },
+ {
+  "id": "EHR215-140",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "In an investigation of a fall from scaffolding, \"no risk assessment was ever done for the job\" is an example of:",
+  "options": {
+   "A": "an immediate unsafe act",
+   "B": "an immediate unsafe condition",
+   "C": "a root (underlying) cause",
+   "D": "a dangerous occurrence"
+  },
+  "answer": "C",
+  "explanation": "A missing risk assessment is a management or system failure, so it is a root cause. The missing guard-rail is an unsafe condition and the worker not clipping on is an unsafe act."
+ },
+ {
+  "id": "EHR215-141",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "Investigating occupational diseases is harder than investigating accidents mainly because:",
+  "options": {
+   "A": "diseases always appear on the same day as exposure",
+   "B": "medical evidence is never needed for diseases",
+   "C": "occupational diseases are never covered by compensation laws",
+   "D": "diseases often appear long after exposure and may have several causes"
+  },
+  "answer": "D",
+  "explanation": "Diseases often have a long latency, several possible causes and need medical evidence and exposure history, and many are under-reported."
+ },
+ {
+  "id": "EHR215-142",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "Why should an investigator visit an accident scene promptly?",
+  "options": {
+   "A": "The law fixes every investigation to the same day",
+   "B": "Insurance companies require the inspector's signature",
+   "C": "Evidence disappears as scenes are cleaned and machines repaired",
+   "D": "Workers must be dismissed before the visit ends"
+  },
+  "answer": "C",
+  "explanation": "Evidence is lost quickly: scenes are cleaned, machines repaired and witnesses forget or are pressured."
+ },
+ {
+  "id": "EHR215-143",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "Temporary agency work creates a \"triangular\" relationship between:",
+  "options": {
+   "A": "the worker, the ILO and the government",
+   "B": "the employer, the bank and the tax office",
+   "C": "the agency, the worker and the user firm",
+   "D": "the union, the court and the Minister"
+  },
+  "answer": "C",
+  "explanation": "In agency work, the agency employs or places the worker, who works for a user firm. The three parties make the relationship triangular."
+ },
+ {
+  "id": "EHR215-144",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "Recommendation No. 198 (2006) helps identify an employment relationship mainly through:",
+  "options": {
+   "A": "the primacy of facts about how the work is done",
+   "B": "the title written on the contract document",
+   "C": "the wishes of the employer alone",
+   "D": "the worker's level of education"
+  },
+  "answer": "A",
+  "explanation": "R198 uses the primacy of facts: how the work is actually performed and paid decides whether there is an employment relationship, not the label in the contract."
+ },
+ {
+  "id": "EHR215-145",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "Nigeria registered its ratification of the Private Employment Agencies Convention (No. 181) in:",
+  "options": {
+   "A": "2026",
+   "B": "2006",
+   "C": "1997",
+   "D": "2023"
+  },
+  "answer": "D",
+  "explanation": "Nigeria's ratification of C181 was registered with the ILO in 2023. C181 itself was adopted in 1997."
+ },
+ {
+  "id": "EHR215-146",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "Which is a key challenge that platform work poses for labour inspection?",
+  "options": {
+   "A": "Platform workers always work in one factory building",
+   "B": "Work is allocated by apps, with no fixed workplace to visit",
+   "C": "Platform workers are all covered by the Factories Act",
+   "D": "Platforms keep no digital records of any kind"
+  },
+  "answer": "B",
+  "explanation": "Platform work is managed by algorithms and done in many places, so there is no fixed workplace and evidence is digital. Factory-based laws often do not fit it."
+ },
+ {
+  "id": "EHR215-147",
+  "topic": "13. Investigation of Occupational Accidents and Diseases, and New Forms of Employment",
+  "question": "Convention No. 193 (2026) protects platform workers:",
+  "options": {
+   "A": "only if they are permanent employees",
+   "B": "regardless of their employment status",
+   "C": "only if they work in the public service",
+   "D": "only if they are members of a union"
+  },
+  "answer": "B",
+  "explanation": "C193 extends fundamental rights, OSH, protection on deactivation, data protection and safeguards on algorithms to platform workers regardless of their employment status. Like any convention, it binds Nigeria only once Nigeria ratifies it."
+ }
+]

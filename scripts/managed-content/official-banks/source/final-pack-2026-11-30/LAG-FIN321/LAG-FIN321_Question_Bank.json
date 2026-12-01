@@ -1,0 +1,2238 @@
+[
+ {
+  "id": "FIN321-001",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "Research is best described as:",
+  "options": {
+   "A": "The planned, systematic collection, analysis and interpretation of data to reach dependable solutions",
+   "B": "The gathering of opinions from friends and experts about how a particular problem should be solved",
+   "C": "Any search on the internet for information about an issue that happens to interest the researcher personally",
+   "D": "A careful reading of textbooks in order to memorise what earlier authors concluded on a topic"
+  },
+  "answer": "A",
+  "explanation": "Research is the process of arriving at dependable solutions to problems through the planned and systematic collection, analysis and interpretation of data. Casual searching, collecting opinions or memorising what others wrote lacks the systematic scientific procedure."
+ },
+ {
+  "id": "FIN321-002",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "Kenneth accepts that Lagos is Nigeria's largest commercial city only because his teacher told him so. His knowledge is based on:",
+  "options": {
+   "A": "Science",
+   "B": "Mysticism",
+   "C": "Rationalism",
+   "D": "Authority"
+  },
+  "answer": "D",
+  "explanation": "Knowledge based on authority is accepted because an expert, teacher, book or report says so, without the person checking the facts personally. Mystical knowledge comes from a supernatural source; rational knowledge from reasoning alone."
+ },
+ {
+  "id": "FIN321-003",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "The source of knowledge that relies on reason and deductive logic alone, treating sense experience as unimportant, is:",
+  "options": {
+   "A": "Scientific knowledge",
+   "B": "Knowledge based on authority",
+   "C": "Mystical knowledge",
+   "D": "Rational knowledge"
+  },
+  "answer": "D",
+  "explanation": "Rational knowledge rests on reason and deductive thinking; rationalists hold that knowledge is obtained a priori, free from sensory experience. Scientific knowledge, by contrast, insists on empirical evidence."
+ },
+ {
+  "id": "FIN321-004",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "Which of the following is a characteristic of scientific knowledge?",
+  "options": {
+   "A": "Infallibility",
+   "B": "Falsifiability",
+   "C": "Subjectivity",
+   "D": "Revelation"
+  },
+  "answer": "B",
+  "explanation": "Scientific knowledge is replicable, precise, falsifiable and parsimonious. The scientific method is self-correcting and stresses falsifiability; it does not claim infallibility, rely on revelation or depend on personal beliefs."
+ },
+ {
+  "id": "FIN321-005",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "Scientific knowledge is concerned mainly with:",
+  "options": {
+   "A": "What a respected authority has declared to be true",
+   "B": "What ought to be, based on the moral values of the researcher",
+   "C": "What a higher power has revealed to a chosen group",
+   "D": "What is, based on observation and experience"
+  },
+  "answer": "D",
+  "explanation": "The scientific method is anchored on empiricism, observation and experience: it deals with what is, not what ought to be. Declarations by authorities or revelation are non-scientific sources."
+ },
+ {
+  "id": "FIN321-006",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "A study whose objective is to determine how often something occurs, or how often it is associated with something else, is called:",
+  "options": {
+   "A": "A descriptive study",
+   "B": "An exploratory study",
+   "C": "A diagnostic study",
+   "D": "A hypothesis-testing study"
+  },
+  "answer": "C",
+  "explanation": "A diagnostic study determines the frequency with which something occurs or with which it is associated with something else. Exploratory studies seek new insight, descriptive studies portray characteristics, and hypothesis-testing studies test causal relationships."
+ },
+ {
+  "id": "FIN321-007",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "A study designed to test a hypothesis of a causal relationship between variables is known as:",
+  "options": {
+   "A": "An exploratory (formulative) study",
+   "B": "A hypothesis-testing study",
+   "C": "A descriptive study",
+   "D": "A diagnostic study"
+  },
+  "answer": "B",
+  "explanation": "Studies that test a hypothesis of a causal relationship between variables are hypothesis-testing (experimental) studies. Exploratory studies only seek familiarity or new insights."
+ },
+ {
+  "id": "FIN321-008",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "Which of the following is NOT a feature of research?",
+  "options": {
+   "A": "It is impressionistic",
+   "B": "It ends with a report",
+   "C": "It has set objectives",
+   "D": "It is systematic in nature"
+  },
+  "answer": "A",
+  "explanation": "Research is not impressionistic: its findings come from the scientific process of collecting, analysing and interpreting data, not from a wish to please anyone or from personal values. Being systematic, having set objectives and ending with a report are all features of research."
+ },
+ {
+  "id": "FIN321-009",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "The findings of a completed research study later serve other researchers as:",
+  "options": {
+   "A": "Secondary data",
+   "B": "Primary data",
+   "C": "Raw data",
+   "D": "Experimental data"
+  },
+  "answer": "A",
+  "explanation": "One feature of research is that its outcome becomes secondary data for other researchers: the primary data used by one researcher are secondary data for those who later study a related area."
+ },
+ {
+  "id": "FIN321-010",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "Which of the following is one of the qualities of a good researcher?",
+  "options": {
+   "A": "A strong theoretical base",
+   "B": "Haste in concluding",
+   "C": "Reliance on opinion",
+   "D": "Indifference to theory"
+  },
+  "answer": "A",
+  "explanation": "A good researcher needs sound imagination, a strong theoretical base, endurance and determination. Theory gives the framework for explaining what is studied; haste and reliance on opinion work against good research."
+ },
+ {
+  "id": "FIN321-011",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "The science of how research is done, which explains why particular methods are chosen and what results mean, is called:",
+  "options": {
+   "A": "Research method",
+   "B": "Research methodology",
+   "C": "Research instrument",
+   "D": "Research technique"
+  },
+  "answer": "B",
+  "explanation": "Research methodology is the science of studying how research is done scientifically; it covers why a method is chosen, not just the method itself. Research methods are the tools (interview, questionnaire), and techniques are how the instruments are used."
+ },
+ {
+  "id": "FIN321-012",
+  "topic": "1. Introduction to Research and the Scientific Method",
+  "question": "Which of the following is a statistical package commonly used to analyse research data?",
+  "options": {
+   "A": "A plagiarism checker",
+   "B": "E-Views",
+   "C": "JSTOR",
+   "D": "Google Scholar"
+  },
+  "answer": "B",
+  "explanation": "E-Views, like SPSS and STATA, is a statistical package used to analyse data. Google Scholar and JSTOR are used to find literature, and a plagiarism checker is used when writing."
+ },
+ {
+  "id": "FIN321-013",
+  "topic": "2. Types of Research",
+  "question": "The main aim of basic (fundamental) research is to:",
+  "options": {
+   "A": "Prepare a report for a decision maker's immediate use",
+   "B": "Test whether a new product will sell in a market",
+   "C": "Solve a pressing practical problem in a named firm",
+   "D": "Advance knowledge and build or expand theory"
+  },
+  "answer": "D",
+  "explanation": "Basic research is concerned with advancing knowledge for its own sake and with building theory; it is not designed to solve a particular practical problem. Solving a pressing practical problem is the aim of applied research."
+ },
+ {
+  "id": "FIN321-014",
+  "topic": "2. Types of Research",
+  "question": "Research aimed at finding a solution to an immediate, practical problem is called:",
+  "options": {
+   "A": "Pure research",
+   "B": "Fundamental research",
+   "C": "Applied research",
+   "D": "Conceptual research"
+  },
+  "answer": "C",
+  "explanation": "Applied research (which Kothari also calls action research) aims to discover a solution for a pressing practical problem and tests the usefulness of ideas or theories in practice. Fundamental and pure research are other names for basic research."
+ },
+ {
+  "id": "FIN321-015",
+  "topic": "2. Types of Research",
+  "question": "Research that describes the present state of affairs as it exists, without the researcher having any control over the variables, is:",
+  "options": {
+   "A": "Descriptive research",
+   "B": "Experimental research",
+   "C": "Analytical research",
+   "D": "Applied research"
+  },
+  "answer": "A",
+  "explanation": "Descriptive research describes the state of affairs as it exists at present; the researcher has no control over the variables and only reports what has happened or is happening. Experimental research, by contrast, manipulates variables."
+ },
+ {
+  "id": "FIN321-016",
+  "topic": "2. Types of Research",
+  "question": "In which type of research does the researcher use facts or information already available and analyse them to make a critical evaluation?",
+  "options": {
+   "A": "Descriptive research",
+   "B": "Analytical research",
+   "C": "Applied research",
+   "D": "Exploratory research"
+  },
+  "answer": "B",
+  "explanation": "In analytical research the researcher uses facts or information already available and analyses them to make a critical evaluation of the material. Descriptive research simply describes the present state of affairs."
+ },
+ {
+  "id": "FIN321-017",
+  "topic": "2. Types of Research",
+  "question": "Research that is related to some abstract ideas or theory is called:",
+  "options": {
+   "A": "Field research",
+   "B": "Empirical research",
+   "C": "Conceptual research",
+   "D": "Applied research"
+  },
+  "answer": "C",
+  "explanation": "Conceptual research is related to abstract ideas or theory; philosophers and thinkers use it to develop new concepts or reinterpret existing ones. Empirical research is data-based."
+ },
+ {
+  "id": "FIN321-018",
+  "topic": "2. Types of Research",
+  "question": "Research that is data-based and reaches conclusions capable of being verified by observation or experiment is:",
+  "options": {
+   "A": "Historical research",
+   "B": "Fundamental research",
+   "C": "Conceptual research",
+   "D": "Empirical research"
+  },
+  "answer": "D",
+  "explanation": "Empirical research is data-based research that comes up with conclusions capable of being verified by observation or experiment. Conceptual research deals with abstract ideas."
+ },
+ {
+  "id": "FIN321-019",
+  "topic": "2. Types of Research",
+  "question": "Research based on the measurement of quantity or amount is:",
+  "options": {
+   "A": "Conceptual research",
+   "B": "Historical research",
+   "C": "Qualitative research",
+   "D": "Quantitative research"
+  },
+  "answer": "D",
+  "explanation": "Quantitative research is based on the measurement of quantity or amount and applies to phenomena that can be expressed in numbers. Qualitative research is concerned with quality or kind."
+ },
+ {
+  "id": "FIN321-020",
+  "topic": "2. Types of Research",
+  "question": "Which type of research is least concerned with generalising its findings to a population?",
+  "options": {
+   "A": "Survey research",
+   "B": "Experimental research",
+   "C": "Quantitative research",
+   "D": "Qualitative research"
+  },
+  "answer": "D",
+  "explanation": "Qualitative research seeks depth and meaning from a few cases and is least concerned with generalisation. Quantitative research, including surveys and experiments, aims to generalise to a population."
+ },
+ {
+  "id": "FIN321-021",
+  "topic": "2. Types of Research",
+  "question": "The objective of exploratory research is mainly:",
+  "options": {
+   "A": "The precise measurement of the frequency of events",
+   "B": "The development of hypotheses rather than their testing",
+   "C": "The confirmation of an established causal theory",
+   "D": "The testing of hypotheses with large samples"
+  },
+  "answer": "B",
+  "explanation": "Exploratory research explores the main aspects of an under-researched problem; its objective is the development of hypotheses rather than their testing."
+ },
+ {
+  "id": "FIN321-022",
+  "topic": "2. Types of Research",
+  "question": "Inductive research aims to:",
+  "options": {
+   "A": "Develop a theory from observations",
+   "B": "Prove a theory is true for all time",
+   "C": "Describe events without any data",
+   "D": "Test an existing theory with data"
+  },
+  "answer": "A",
+  "explanation": "Inductive research moves from specific observations to a general conclusion, so it develops theory from data. Deductive research starts from a theory and tests it with data."
+ },
+ {
+  "id": "FIN321-023",
+  "topic": "2. Types of Research",
+  "question": "In social science and business research, the term 'ex post facto research' is often used for:",
+  "options": {
+   "A": "Simulation research",
+   "B": "Descriptive research",
+   "C": "Experimental research",
+   "D": "Conceptual research"
+  },
+  "answer": "B",
+  "explanation": "Ex post facto research is a term often used for descriptive research studies in social science and business: the events have already happened, and the researcher has no control over the variables."
+ },
+ {
+  "id": "FIN321-024",
+  "topic": "2. Types of Research",
+  "question": "The simulation approach to research involves:",
+  "options": {
+   "A": "Describing the present state of affairs exactly as it exists in a real setting",
+   "B": "Constructing an artificial environment in which relevant data can be generated",
+   "C": "Studying past events through written records, archives and old documents",
+   "D": "Interviewing a small group of experts to explore a new and unfamiliar problem"
+  },
+  "answer": "B",
+  "explanation": "The simulation approach, one of the quantitative approaches, involves building an artificial environment within which relevant information and data can be generated. Using old records is historical research."
+ },
+ {
+  "id": "FIN321-025",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "Which of the following is the first step in starting the research process?",
+  "options": {
+   "A": "Identification of the problem",
+   "B": "Collection of data",
+   "C": "Survey of related literature",
+   "D": "Searching for solutions to the problem"
+  },
+  "answer": "A",
+  "explanation": "The research process begins with identifying the problem; reviewing the literature, clarifying the problem, defining terms and collecting data come after."
+ },
+ {
+  "id": "FIN321-026",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "In the eight-step research process, which step comes immediately after reviewing the literature?",
+  "options": {
+   "A": "Define the population",
+   "B": "Analyse data",
+   "C": "Clarify the problem",
+   "D": "Collect data"
+  },
+  "answer": "C",
+  "explanation": "The steps are: identify the problem, review literature, clarify the problem, define terms and concepts, define the population, develop the instrumentation plan, collect data and analyse data. Clarifying the problem follows the literature review."
+ },
+ {
+  "id": "FIN321-027",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "A research problem refers to:",
+  "options": {
+   "A": "A testable statement of the relationship expected between two or more variables in a population",
+   "B": "The overall plan for collecting, measuring and analysing the data of a study",
+   "C": "A list of all the items in the population from which the sample will be drawn",
+   "D": "Some difficulty that a researcher experiences in either a theoretical or a practical situation"
+  },
+  "answer": "D",
+  "explanation": "A research problem is some difficulty a researcher experiences in a theoretical or practical situation and wants to solve. A testable statement of a relationship is a hypothesis; the overall plan is the research design; the list of items is the sampling frame."
+ },
+ {
+  "id": "FIN321-028",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "Which of the following is NOT a component of a research problem?",
+  "options": {
+   "A": "An objective to be attained",
+   "B": "Alternative means of reaching it",
+   "C": "A finished report of findings",
+   "D": "An environment the difficulty relates to"
+  },
+  "answer": "C",
+  "explanation": "A research problem has an individual or group with a difficulty, objectives, alternative means, doubt about which alternative is best, and an environment. A finished report comes at the end of research, not as part of the problem."
+ },
+ {
+  "id": "FIN321-029",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "Which kind of question cannot be answered by empirical research?",
+  "options": {
+   "A": "Which factors help predict loan default among bank customers",
+   "B": "Whether a higher lending rate reduces loan demand among SMEs",
+   "C": "How often customers switch banks after a rise in bank charges",
+   "D": "Whether it is morally right for banks to charge interest at all"
+  },
+  "answer": "D",
+  "explanation": "Questions of values and morality, such as whether charging interest is right or wrong, cannot be answered empirically. The other questions can be answered with data."
+ },
+ {
+  "id": "FIN321-030",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "The statement of the problem in a study is best described as:",
+  "options": {
+   "A": "The list of references the researcher intends to consult",
+   "B": "A summary of the findings and recommendations of the study",
+   "C": "The time schedule showing when each step will be finished",
+   "D": "A description of an existing issue that needs to be addressed"
+  },
+  "answer": "D",
+  "explanation": "The statement of the problem describes an issue that currently exists and needs to be addressed; it is the focal point of the research and generates the questions to be answered."
+ },
+ {
+  "id": "FIN321-031",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "'Firm performance is measured as profit after tax divided by total assets.' This is an example of:",
+  "options": {
+   "A": "An operational definition",
+   "B": "A theoretical framework",
+   "C": "A conceptual definition",
+   "D": "A research hypothesis"
+  },
+  "answer": "A",
+  "explanation": "An operational definition states how a concept will be measured or observed in the study, so anyone can measure it the same way. A conceptual definition only explains a concept using other concepts."
+ },
+ {
+  "id": "FIN321-032",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "A concept that is deliberately invented for a particular scientific purpose, such as 'investor confidence', is called:",
+  "options": {
+   "A": "A fact",
+   "B": "A law",
+   "C": "A constant",
+   "D": "A construct"
+  },
+  "answer": "D",
+  "explanation": "A construct is a concept deliberately invented for a scientific purpose; it is often abstract and not directly observable."
+ },
+ {
+  "id": "FIN321-033",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "In defining a research problem, which step comes immediately after understanding the nature of the problem?",
+  "options": {
+   "A": "Rephrasing it into a working proposition",
+   "B": "Writing the research report",
+   "C": "Surveying the available literature",
+   "D": "Stating the problem in a general way"
+  },
+  "answer": "C",
+  "explanation": "The steps are: state the problem generally, understand its nature, survey the available literature, develop ideas through discussion, and rephrase the problem into a working proposition."
+ },
+ {
+  "id": "FIN321-034",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "In the fuller sequence of research steps, what comes immediately after the extensive literature survey?",
+  "options": {
+   "A": "Developing the working hypothesis",
+   "B": "Collecting the data",
+   "C": "Testing the hypotheses",
+   "D": "Preparing the final report"
+  },
+  "answer": "A",
+  "explanation": "The sequence is: formulate the problem, extensive literature survey, develop the working hypothesis, prepare the research design, determine the sample design, collect data, execute the project, analyse data, test hypotheses, generalise and interpret, then prepare the report."
+ },
+ {
+  "id": "FIN321-035",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "When a researcher has no hypothesis to start with and explains the findings on the basis of some theory, this is known as:",
+  "options": {
+   "A": "Tabulation",
+   "B": "Replication",
+   "C": "Generalisation",
+   "D": "Interpretation"
+  },
+  "answer": "D",
+  "explanation": "If there was no hypothesis, the researcher explains the findings on the basis of some theory; this is interpretation. Generalisation is building a theory from a hypothesis tested and upheld several times."
+ },
+ {
+  "id": "FIN321-036",
+  "topic": "3. The Research Process and the Research Problem",
+  "question": "A good qualitative problem statement:",
+  "options": {
+   "A": "Conveys a sense of an emerging design",
+   "B": "Specifies a research hypothesis to be tested",
+   "C": "States the expected relationship between variables",
+   "D": "Defines the independent and dependent variables precisely"
+  },
+  "answer": "A",
+  "explanation": "A qualitative problem statement conveys a sense of an emerging design: it states the issue to be explored without fixing variables in advance. Naming variables and expected relationships belongs to a quantitative statement."
+ },
+ {
+  "id": "FIN321-037",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "Every research topic is derived from:",
+  "options": {
+   "A": "A sampling frame",
+   "B": "A research problem",
+   "C": "A list of references",
+   "D": "A statistical package"
+  },
+  "answer": "B",
+  "explanation": "A research topic summarises the main idea of a research problem and turns it into a researchable statement, so every topic comes from a research problem."
+ },
+ {
+  "id": "FIN321-038",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "Which of the following is NOT something a good research title must clearly show?",
+  "options": {
+   "A": "The key variables in the study",
+   "B": "The target population of the study",
+   "C": "The statistical package to be used",
+   "D": "The relationship between the variables"
+  },
+  "answer": "C",
+  "explanation": "A title must clearly show the key variables, the type of relationship between them and the target population. The statistical package belongs in the methodology, not the title."
+ },
+ {
+  "id": "FIN321-039",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "A guideline for the length of a research topic in this course is:",
+  "options": {
+   "A": "Between 3 and 6 words",
+   "B": "Any length, as long as it is clear",
+   "C": "Between 10 and 19 words",
+   "D": "Between 25 and 40 words"
+  },
+  "answer": "C",
+  "explanation": "A good topic should not be too long; the guideline used is between 10 and 19 words."
+ },
+ {
+  "id": "FIN321-040",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "The student researcher must identify ______ before framing a topic to suit it.",
+  "options": {
+   "A": "The final recommendations",
+   "B": "The supervisor's interest",
+   "C": "The statistical tools",
+   "D": "The research problem"
+  },
+  "answer": "D",
+  "explanation": "One guideline for choosing a topic is to identify the problem first and then frame the topic to suit it."
+ },
+ {
+  "id": "FIN321-041",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "A researchable project topic must reflect all the following features EXCEPT:",
+  "options": {
+   "A": "Number of characters (letters)",
+   "B": "Unit of study",
+   "C": "Dependent variable",
+   "D": "Word count"
+  },
+  "answer": "A",
+  "explanation": "A researchable topic shows its variables (including the dependent variable), the unit or setting of study and a sensible word count. The number of letters (characters) is not one of the features a researchable topic must show."
+ },
+ {
+  "id": "FIN321-042",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "A research proposal is best defined as:",
+  "options": {
+   "A": "The final chapter of the project, which presents the conclusions",
+   "B": "A concise and coherent summary of your proposed research",
+   "C": "A list of all the books consulted during the research",
+   "D": "A record of the raw data collected in the field"
+  },
+  "answer": "B",
+  "explanation": "A research proposal is a concise and coherent summary of the proposed research: it sets out the central issues, the area of study and the current state of knowledge, and outlines the research process."
+ },
+ {
+  "id": "FIN321-043",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "Which of the following is NOT a role of a research proposal?",
+  "options": {
+   "A": "Serving as a chapter of the final project",
+   "B": "Serving as an action plan for the research",
+   "C": "Acting as an agreement with the supervisor",
+   "D": "Communicating the research plan to the supervisor"
+  },
+  "answer": "A",
+  "explanation": "A proposal communicates the questions and plan, serves as an action plan and works as an agreement between researcher and supervisor or sponsor. It is not itself a chapter of the final project."
+ },
+ {
+  "id": "FIN321-044",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "Among the five Cs of writing a literature review, which one asks which arguments and methods are most persuasive or reliable, and why?",
+  "options": {
+   "A": "Cite",
+   "B": "Connect",
+   "C": "Critique",
+   "D": "Compare"
+  },
+  "answer": "C",
+  "explanation": "To critique the literature is to judge which arguments are more persuasive and which approaches, findings and methods seem most reliable or valid, and why."
+ },
+ {
+  "id": "FIN321-045",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "A list that contains only the works actually cited in a proposal is called:",
+  "options": {
+   "A": "An abstract",
+   "B": "A bibliography",
+   "C": "References",
+   "D": "An appendix"
+  },
+  "answer": "C",
+  "explanation": "References list only the literature actually used or cited. A bibliography lists everything used or cited plus other key sources relevant to the problem."
+ },
+ {
+  "id": "FIN321-046",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "In a research proposal, the section that breaks the money needed for the study into heads and sub-heads is the:",
+  "options": {
+   "A": "Work plan",
+   "B": "Financial budget",
+   "C": "Scope of the study",
+   "D": "Research method"
+  },
+  "answer": "B",
+  "explanation": "The financial budget states the money needed to carry out the research, broken into heads and sub-heads. The work plan shows the time needed for each step."
+ },
+ {
+  "id": "FIN321-047",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "In the topic 'Credit Risk Management and Profitability of Deposit Money Banks in Nigeria', the dependent variable is:",
+  "options": {
+   "A": "Profitability",
+   "B": "Credit risk management",
+   "C": "Deposit money banks",
+   "D": "Nigeria"
+  },
+  "answer": "A",
+  "explanation": "Profitability is the outcome being explained, so it is the dependent variable; credit risk management is the independent variable, and deposit money banks in Nigeria are the population."
+ },
+ {
+  "id": "FIN321-048",
+  "topic": "4. Research Topic Selection and the Research Proposal",
+  "question": "Which of the following is a characteristic of a good research topic?",
+  "options": {
+   "A": "It repeats a study already done in the same way",
+   "B": "It is broad enough to cover several disciplines",
+   "C": "It is chosen before any problem is identified",
+   "D": "It shows the independent and dependent variables"
+  },
+  "answer": "D",
+  "explanation": "A good topic depicts the independent and dependent variables, gives focus and direction, shows the design and purpose and allows a contribution to knowledge. It should fall within one discipline, be original and come from an identified problem."
+ },
+ {
+  "id": "FIN321-049",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "A condition or characteristic that can take on different values or categories is called:",
+  "options": {
+   "A": "A parameter",
+   "B": "A constant",
+   "C": "A hypothesis",
+   "D": "A variable"
+  },
+  "answer": "D",
+  "explanation": "A variable is a characteristic or condition that can take on different values or categories. A constant does not vary."
+ },
+ {
+  "id": "FIN321-050",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "In research, something that does not vary is called:",
+  "options": {
+   "A": "A constant",
+   "B": "A control group",
+   "C": "A method",
+   "D": "A variable"
+  },
+  "answer": "A",
+  "explanation": "A constant is something that does not vary in the study; it is the opposite of a variable."
+ },
+ {
+  "id": "FIN321-051",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "A variable that is presumed to cause a change in another variable is called:",
+  "options": {
+   "A": "A dependent variable",
+   "B": "A categorical variable",
+   "C": "An independent variable",
+   "D": "An intervening variable"
+  },
+  "answer": "C",
+  "explanation": "The independent variable is the input or presumed cause that influences the outcome; the dependent variable is the outcome that is measured."
+ },
+ {
+  "id": "FIN321-052",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "In the question 'How does stress affect heart rate?', the predictor variable is:",
+  "options": {
+   "A": "A constant",
+   "B": "The control group",
+   "C": "Heart rate",
+   "D": "Stress"
+  },
+  "answer": "D",
+  "explanation": "Stress is the presumed cause, so it is the predictor (independent) variable; heart rate is the outcome (dependent variable)."
+ },
+ {
+  "id": "FIN321-053",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "A variable that changes the strength of the relationship between an independent and a dependent variable is a:",
+  "options": {
+   "A": "Constant",
+   "B": "Intervening variable",
+   "C": "Dependent variable",
+   "D": "Moderating variable"
+  },
+  "answer": "D",
+  "explanation": "A moderating variable has a conditional influence that changes the strength (or direction) of the relationship between the independent and dependent variables. An intervening variable is the link through which the effect passes."
+ },
+ {
+  "id": "FIN321-054",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "In the chain 'good management practices → job satisfaction → high staff productivity', job satisfaction is:",
+  "options": {
+   "A": "A moderating variable",
+   "B": "An extraneous variable",
+   "C": "An intervening variable",
+   "D": "A dichotomous variable"
+  },
+  "answer": "C",
+  "explanation": "Job satisfaction comes after the independent variable and before the dependent variable and explains how management practices affect productivity, so it is an intervening (mediating) variable."
+ },
+ {
+  "id": "FIN321-055",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "Any variable that is not being investigated but can still affect the outcome of a study is:",
+  "options": {
+   "A": "An extraneous variable",
+   "B": "A dummy variable",
+   "C": "A dependent variable",
+   "D": "An independent variable"
+  },
+  "answer": "A",
+  "explanation": "An extraneous variable is one the researcher is not investigating that can still affect the dependent variable; if uncontrolled, it leads to wrong conclusions."
+ },
+ {
+  "id": "FIN321-056",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "A variable with only two categories, such as gender (male or female), is a:",
+  "options": {
+   "A": "Dichotomous variable",
+   "B": "Continuous variable",
+   "C": "Ratio variable",
+   "D": "Interval variable"
+  },
+  "answer": "A",
+  "explanation": "A dichotomous variable has only two categories or levels, as with gender or staff cadre (senior or junior)."
+ },
+ {
+  "id": "FIN321-057",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "Which of the following is a ratio variable?",
+  "options": {
+   "A": "Temperature in degrees Celsius",
+   "B": "Income group (low, middle, high)",
+   "C": "Religion",
+   "D": "Monthly income in naira"
+  },
+  "answer": "D",
+  "explanation": "Income in naira has equal intervals and a true zero (zero income means no income), so it is a ratio variable. Celsius has no true zero (interval), religion is nominal, and income group is ordinal."
+ },
+ {
+  "id": "FIN321-058",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "Which of the following is a discrete variable?",
+  "options": {
+   "A": "Return on assets in %",
+   "B": "Age of employees",
+   "C": "Number of bank branches",
+   "D": "Height of customers"
+  },
+  "answer": "C",
+  "explanation": "A discrete variable takes whole-number values, like the number of branches. Height, return in % and age can take decimal values, so they are continuous."
+ },
+ {
+  "id": "FIN321-059",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "Which of the following is a null hypothesis?",
+  "options": {
+   "A": "Inflation and stock returns of listed firms are positively related",
+   "B": "Higher inflation reduces the stock returns of listed firms significantly",
+   "C": "Inflation has no significant effect on the stock returns of listed firms",
+   "D": "Inflation has a significant effect on the stock returns of listed firms"
+  },
+  "answer": "C",
+  "explanation": "A null hypothesis states no effect, no relationship or no difference; it is the statement actually tested. The other statements say an effect or relationship exists, so they are alternative hypotheses."
+ },
+ {
+  "id": "FIN321-060",
+  "topic": "5. Variables, Research Questions and Hypotheses",
+  "question": "In qualitative research studies, hypotheses are usually:",
+  "options": {
+   "A": "Stated after the report has been published",
+   "B": "Tested only with large random samples",
+   "C": "Generated as the data are collected and analysed",
+   "D": "Stated very specifically before the study begins"
+  },
+  "answer": "C",
+  "explanation": "In qualitative studies, hypotheses are usually generated during data collection and analysis rather than stated in advance."
+ },
+ {
+  "id": "FIN321-061",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "Which of the following is NOT true about a literature review?",
+  "options": {
+   "A": "It is a survey of existing published knowledge on a topic",
+   "B": "It is an analysis of a single work of literature",
+   "C": "It is a survey of scholarly sources on a selected topic",
+   "D": "It involves systematic identification, location and analysis of documents"
+  },
+  "answer": "B",
+  "explanation": "A literature review surveys existing scholarly writings on a topic through systematic identification, location and analysis of documents. It is not an analysis of a single work of literature."
+ },
+ {
+  "id": "FIN321-062",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "Which of the following is a purpose of a literature review?",
+  "options": {
+   "A": "Avoiding all reference to earlier studies",
+   "B": "Revealing gaps in existing knowledge",
+   "C": "Replacing the need for data collection",
+   "D": "Fixing the sample size for the study"
+  },
+  "answer": "B",
+  "explanation": "A literature review reveals gaps, helps define the problem, guides the methodology, helps explain findings and avoids duplication. It does not replace data collection or set the sample size."
+ },
+ {
+  "id": "FIN321-063",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "A collection of interrelated concepts, like a theory but not necessarily so well worked out, that guides research by determining what to measure and what statistical relationships to look for, is the:",
+  "options": {
+   "A": "Conceptual framework",
+   "B": "Empirical framework",
+   "C": "Theoretical framework",
+   "D": "Sampling frame"
+  },
+  "answer": "C",
+  "explanation": "This is the theoretical framework: interrelated concepts drawn from theory that guide what is measured and which relationships are tested. A conceptual framework is a network of linked concepts that gives understanding rather than prediction."
+ },
+ {
+  "id": "FIN321-064",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "A network of interlinked concepts that together provide a comprehensive understanding of a phenomenon is the:",
+  "options": {
+   "A": "Research design",
+   "B": "Conceptual framework",
+   "C": "Empirical framework",
+   "D": "Theoretical framework"
+  },
+  "answer": "B",
+  "explanation": "A conceptual framework is a network of interlinked concepts that gives a comprehensive understanding of a phenomenon, often shown as a diagram of how the variables relate."
+ },
+ {
+  "id": "FIN321-065",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "A summary of previous empirical studies on a subject, showing their data, methods and findings, is the:",
+  "options": {
+   "A": "Statement of the problem",
+   "B": "Abstract",
+   "C": "Theoretical framework",
+   "D": "Empirical review"
+  },
+  "answer": "D",
+  "explanation": "The empirical framework (empirical review) summarises research conducted in the past on the subject: who studied what, where, with what data and methods, and what they found."
+ },
+ {
+  "id": "FIN321-066",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "All the following are strategies for developing an effective theoretical framework EXCEPT:",
+  "options": {
+   "A": "Examining your project title and research problem",
+   "B": "Listing the variables that might be irrelevant to your study",
+   "C": "Discussing the assumptions of the theory and their relevance",
+   "D": "Reviewing related literature for answers to your research questions"
+  },
+  "answer": "B",
+  "explanation": "The strategy is to list the variables that might be relevant to the study and group them into independent and dependent variables, not the irrelevant ones. Examining the title, reviewing literature and discussing assumptions are all part of the process."
+ },
+ {
+  "id": "FIN321-067",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "The act of presenting someone else's work or ideas as your own, by incorporating it into your work without full acknowledgement, is called:",
+  "options": {
+   "A": "Plagiarism",
+   "B": "Replication",
+   "C": "Paraphrasing",
+   "D": "Citation"
+  },
+  "answer": "A",
+  "explanation": "Plagiarism is presenting someone else's work or ideas as your own, with or without their consent, without full acknowledgement. Paraphrasing with a citation is legitimate."
+ },
+ {
+  "id": "FIN321-068",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "Which practice does NOT help a researcher avoid plagiarism?",
+  "options": {
+   "A": "Putting copied words in quotation marks with a citation",
+   "B": "Paraphrasing a source without citing it",
+   "C": "Citing every source used in the work",
+   "D": "Running the work through a plagiarism checker"
+  },
+  "answer": "B",
+  "explanation": "A paraphrase must still be cited; paraphrasing without a citation is a form of plagiarism. Citing sources, quoting with citation and using a checker all help to avoid it."
+ },
+ {
+  "id": "FIN321-069",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "A research gap is best described as:",
+  "options": {
+   "A": "The missing link between what has been studied and what still needs study",
+   "B": "The difference between the sample size and the population size",
+   "C": "The time between submitting a proposal and starting data collection",
+   "D": "The space left on a questionnaire for respondents to add comments"
+  },
+  "answer": "A",
+  "explanation": "A research gap is the missing link between what has already been researched and what still needs study, such as a variable, period, sector or method not yet covered."
+ },
+ {
+  "id": "FIN321-070",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "Which statement about a conceptual framework is correct?",
+  "options": {
+   "A": "It enables precise prediction of future outcomes",
+   "B": "It must always be a mathematical model",
+   "C": "It provides understanding rather than prediction",
+   "D": "It is simply a list of unrelated concepts"
+  },
+  "answer": "C",
+  "explanation": "A conceptual framework offers understanding and an interpretive approach rather than a theoretical explanation; it does not enable prediction, and each concept in it plays an integral role."
+ },
+ {
+  "id": "FIN321-071",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "Which of the following is a correct APA in-text citation?",
+  "options": {
+   "A": "(2021 Adeyemi pp.)",
+   "B": "(Adeyemi, 2021)",
+   "C": "[Adeyemi: page 2021]",
+   "D": "{Adeyemi-2021}"
+  },
+  "answer": "B",
+  "explanation": "APA uses the author-date style: the author's surname and the year, as in (Adeyemi, 2021) or 'Adeyemi (2021) found that…'."
+ },
+ {
+  "id": "FIN321-072",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "In the Harvard referencing style, the title of a journal article in the reference list is usually written:",
+  "options": {
+   "A": "In capital letters, with no journal name or page numbers given",
+   "B": "In italics, with the journal name in single quotation marks after it",
+   "C": "In single quotation marks, followed by the journal name in italics",
+   "D": "In square brackets, followed by the year of publication in bold"
+  },
+  "answer": "C",
+  "explanation": "Harvard puts the article title in single quotation marks and the journal name in italics, for example Adeyemi, A. (2021) 'Title of article', Journal Name, 12(3), pp. 45-60. Capitals, square brackets or italicised article titles are not the Harvard form."
+ },
+ {
+  "id": "FIN321-073",
+  "topic": "6. Literature Review, Frameworks and Plagiarism",
+  "question": "Under APA style, a work written by three or more authors is cited in the text as:",
+  "options": {
+   "A": "(et al. Adeyemi, 2021)",
+   "B": "(Adeyemi et al., 2021)",
+   "C": "(Adeyemi, Bello, 2021 et al.)",
+   "D": "(Adeyemi and others 2021)"
+  },
+  "answer": "B",
+  "explanation": "APA shortens a work by three or more authors to the first author's surname plus 'et al.' and the year: (Adeyemi et al., 2021). Two authors are both named: (Adeyemi & Bello, 2021)."
+ },
+ {
+  "id": "FIN321-074",
+  "topic": "7. Research Design",
+  "question": "Research design is best described as:",
+  "options": {
+   "A": "The list of all items in the population from which a sample is drawn",
+   "B": "The final written report that presents the results of the study",
+   "C": "The blueprint for the collection, measurement and analysis of data",
+   "D": "The statistical package chosen for analysing the collected data"
+  },
+  "answer": "C",
+  "explanation": "Research design is the overall strategy and blueprint for the collection, measurement and analysis of data; Kothari calls it the conceptual structure within which research is conducted."
+ },
+ {
+  "id": "FIN321-075",
+  "topic": "7. Research Design",
+  "question": "'The arrangement of conditions for the collection and analysis of data in a manner that aims to combine relevance to the research purpose with economy in procedure' defines:",
+  "options": {
+   "A": "Research problem",
+   "B": "Research design",
+   "C": "Sampling design",
+   "D": "Literature review"
+  },
+  "answer": "B",
+  "explanation": "This classic definition is of research design: it arranges the conditions for collecting and analysing data so as to combine relevance with economy."
+ },
+ {
+  "id": "FIN321-076",
+  "topic": "7. Research Design",
+  "question": "Which of the following should determine the type of research design used?",
+  "options": {
+   "A": "The research problem",
+   "B": "The length of the title",
+   "C": "The number of references",
+   "D": "The supervisor's hobby"
+  },
+  "answer": "A",
+  "explanation": "The research problem determines the type of design to use, not the other way round."
+ },
+ {
+  "id": "FIN321-077",
+  "topic": "7. Research Design",
+  "question": "The part of a research design that deals with the method of selecting items to be observed is the:",
+  "options": {
+   "A": "Observational design",
+   "B": "Sampling design",
+   "C": "Statistical design",
+   "D": "Operational design"
+  },
+  "answer": "B",
+  "explanation": "Sampling design deals with the method of selecting items. Observational design covers the conditions of observation, statistical design how many items and how data are analysed, and operational design the techniques for carrying out the procedures."
+ },
+ {
+  "id": "FIN321-078",
+  "topic": "7. Research Design",
+  "question": "The part of a research design concerned with how many items will be observed and how the data will be analysed is the:",
+  "options": {
+   "A": "Operational design",
+   "B": "Sampling design",
+   "C": "Statistical design",
+   "D": "Observational design"
+  },
+  "answer": "C",
+  "explanation": "Statistical design deals with the number of items to be observed and how the information and data gathered are to be analysed."
+ },
+ {
+  "id": "FIN321-079",
+  "topic": "7. Research Design",
+  "question": "A correlational research design:",
+  "options": {
+   "A": "Collects data only once from a single respondent chosen for convenience",
+   "B": "Studies one unit in depth using many sources of evidence over a long time",
+   "C": "Establishes whether two or more variables are related, without manipulating them",
+   "D": "Manipulates the independent variable to establish cause and effect directly in a laboratory"
+  },
+  "answer": "C",
+  "explanation": "Correlational design is non-experimental: it establishes whether variables are related and needs at least two sets of data, but it does not prove cause and effect. Manipulating the independent variable is experimental design."
+ },
+ {
+  "id": "FIN321-080",
+  "topic": "7. Research Design",
+  "question": "What is the key defining characteristic of experimental research?",
+  "options": {
+   "A": "Use of open-ended questions only",
+   "B": "Manipulation of the independent variable",
+   "C": "A positive correlation usually exists",
+   "D": "Extraneous variables are never present"
+  },
+  "answer": "B",
+  "explanation": "In experimental research the researcher manipulates the independent variable and observes its effect on the dependent variable."
+ },
+ {
+  "id": "FIN321-081",
+  "topic": "7. Research Design",
+  "question": "Which type of research provides the strongest evidence of a cause-and-effect relationship?",
+  "options": {
+   "A": "Correlational research",
+   "B": "Historical research",
+   "C": "Experimental research",
+   "D": "Descriptive research"
+  },
+  "answer": "C",
+  "explanation": "Experimental research gives the strongest evidence of cause and effect because the researcher controls the independent variable and other conditions. Correlational research only shows that variables move together."
+ },
+ {
+  "id": "FIN321-082",
+  "topic": "7. Research Design",
+  "question": "A design that involves repeated observations of the same variables over a period of time is:",
+  "options": {
+   "A": "A cross-sectional study",
+   "B": "A one-off ad hoc survey",
+   "C": "A longitudinal study",
+   "D": "A pilot study"
+  },
+  "answer": "C",
+  "explanation": "A longitudinal study involves repeated observations of the same variables over short or long periods; it deals with long-term research. A cross-sectional study collects data at one point in time."
+ },
+ {
+  "id": "FIN321-083",
+  "topic": "7. Research Design",
+  "question": "A one-time questionnaire administered to 300 insurance policyholders in 2026 is an example of:",
+  "options": {
+   "A": "A longitudinal design",
+   "B": "A cohort design",
+   "C": "A cross-sectional design",
+   "D": "A cross-sequential design"
+  },
+  "answer": "C",
+  "explanation": "Data collected from a sample at one specific point in time make a cross-sectional design."
+ },
+ {
+  "id": "FIN321-084",
+  "topic": "7. Research Design",
+  "question": "In an experiment, the group exposed to the usual conditions, for comparison, is called the:",
+  "options": {
+   "A": "Focus group",
+   "B": "Control group",
+   "C": "Treatment group",
+   "D": "Experimental group"
+  },
+  "answer": "B",
+  "explanation": "The control group is exposed to usual conditions; the experimental group receives the novel or special condition (the treatment)."
+ },
+ {
+  "id": "FIN321-085",
+  "topic": "7. Research Design",
+  "question": "The three phases of a diagnostic research design are:",
+  "options": {
+   "A": "Sampling, observation and statistical analysis of results",
+   "B": "Exploration, description and prediction of the outcome",
+   "C": "Literature search, hypothesis testing and report writing",
+   "D": "Problem inception, problem diagnosis and problem solution"
+  },
+  "answer": "D",
+  "explanation": "A diagnostic design examines the underlying cause of a situation in three phases: problem inception, problem diagnosis and problem solution."
+ },
+ {
+  "id": "FIN321-086",
+  "topic": "8. Measurement and Scaling",
+  "question": "______ is a systematic process of assigning numbers or descriptions to the characteristics of objects according to prescribed rules.",
+  "options": {
+   "A": "Sampling",
+   "B": "Coding",
+   "C": "Scaling",
+   "D": "Measurement"
+  },
+  "answer": "D",
+  "explanation": "Measurement is the systematic, replicable process of assigning numbers or descriptions to characteristics of objects according to specific rules."
+ },
+ {
+  "id": "FIN321-087",
+  "topic": "8. Measurement and Scaling",
+  "question": "The creation of a continuum on which objects are placed to show their relative positions, a logical extension of measurement, is called:",
+  "options": {
+   "A": "Coding",
+   "B": "Tabulation",
+   "C": "Scaling",
+   "D": "Measurement"
+  },
+  "answer": "C",
+  "explanation": "Scaling creates a continuum (using the assigned numbers or descriptions) on which objects are placed to specify their positions; it is a logical extension of measurement."
+ },
+ {
+  "id": "FIN321-088",
+  "topic": "8. Measurement and Scaling",
+  "question": "A scale used to label or tag objects so the researcher can classify or identify them is the:",
+  "options": {
+   "A": "Ordinal scale",
+   "B": "Interval scale",
+   "C": "Ratio scale",
+   "D": "Nominal scale"
+  },
+  "answer": "D",
+  "explanation": "The nominal scale only labels or tags objects for classification or identification; it has no order, no distance and no true zero."
+ },
+ {
+  "id": "FIN321-089",
+  "topic": "8. Measurement and Scaling",
+  "question": "Which of the following is an example of a nominal scale?",
+  "options": {
+   "A": "Monthly income",
+   "B": "Colour",
+   "C": "Temperature in °C",
+   "D": "Performance ranking"
+  },
+  "answer": "B",
+  "explanation": "Colour is a category with no natural order, so it is measured on a nominal scale. Temperature in °C is interval, income is ratio and a performance ranking is ordinal."
+ },
+ {
+  "id": "FIN321-090",
+  "topic": "8. Measurement and Scaling",
+  "question": "Categorising employee performance into excellent, good or poor is an example of:",
+  "options": {
+   "A": "An interval scale",
+   "B": "An ordinal scale",
+   "C": "A nominal scale",
+   "D": "A ratio scale"
+  },
+  "answer": "B",
+  "explanation": "Excellent, good and poor are ranked categories: order matters, but the distances between them are not equal, so this is an ordinal scale."
+ },
+ {
+  "id": "FIN321-091",
+  "topic": "8. Measurement and Scaling",
+  "question": "Temperature measured in degrees Celsius is on which scale?",
+  "options": {
+   "A": "Ratio",
+   "B": "Ordinal",
+   "C": "Nominal",
+   "D": "Interval"
+  },
+  "answer": "D",
+  "explanation": "Celsius has equal intervals but no absolute zero (0 °C is not 'no temperature'), so it is an interval scale. That is why 30 °C is not 'twice as hot' as 15 °C."
+ },
+ {
+  "id": "FIN321-092",
+  "topic": "8. Measurement and Scaling",
+  "question": "The only scale of measurement that has an absolute (true) zero point is the:",
+  "options": {
+   "A": "Interval scale",
+   "B": "Nominal scale",
+   "C": "Ratio scale",
+   "D": "Ordinal scale"
+  },
+  "answer": "C",
+  "explanation": "The ratio scale has all the properties of the interval scale plus an absolute zero, which allows statements such as 'X is twice Y'."
+ },
+ {
+  "id": "FIN321-093",
+  "topic": "8. Measurement and Scaling",
+  "question": "The most appropriate measure of central tendency for nominal data is the:",
+  "options": {
+   "A": "Standard deviation",
+   "B": "Mode",
+   "C": "Mean",
+   "D": "Median"
+  },
+  "answer": "B",
+  "explanation": "Nominal data are only labels, so the mode (most frequent category) is the suitable average. The median needs order and the mean needs equal intervals."
+ },
+ {
+  "id": "FIN321-094",
+  "topic": "8. Measurement and Scaling",
+  "question": "A Likert scale asks respondents to indicate:",
+  "options": {
+   "A": "How strongly they agree or disagree with statements",
+   "B": "The order in which they would rank a set of brands",
+   "C": "Their exact income and age in numbers",
+   "D": "Which of two bipolar adjectives best describes an object"
+  },
+  "answer": "A",
+  "explanation": "A Likert scale, popularised by Rensis Likert, asks how strongly respondents agree or disagree with statements, usually on 5 or 7 points with neutral in the middle. Bipolar adjectives describe the semantic differential."
+ },
+ {
+  "id": "FIN321-095",
+  "topic": "8. Measurement and Scaling",
+  "question": "A scale on which respondents rate an object at points between two bipolar adjectives, such as 'reliable … unreliable', is the:",
+  "options": {
+   "A": "Nominal scale",
+   "B": "Likert scale",
+   "C": "Side-by-side matrix",
+   "D": "Semantic differential scale"
+  },
+  "answer": "D",
+  "explanation": "The semantic differential scale, developed by Charles Osgood and colleagues, places points (usually 7) between two bipolar adjectives to measure the meaning or image of an object."
+ },
+ {
+  "id": "FIN321-096",
+  "topic": "8. Measurement and Scaling",
+  "question": "On a 5-point Likert scale coded 1 (strongly disagree) to 5 (strongly agree), the neutral point is:",
+  "options": {
+   "A": "4",
+   "B": "3",
+   "C": "5",
+   "D": "1"
+  },
+  "answer": "B",
+  "explanation": "With five points, the middle (neutral) value is 3, 'neither agree nor disagree'. On a 7-point scale the neutral value is 4."
+ },
+ {
+  "id": "FIN321-097",
+  "topic": "8. Measurement and Scaling",
+  "question": "An error that occurs consistently in the same direction every time a measurement is taken is:",
+  "options": {
+   "A": "Sampling error",
+   "B": "Coding error",
+   "C": "Random error",
+   "D": "Systematic error"
+  },
+  "answer": "D",
+  "explanation": "Systematic error (bias) is consistent and does not cancel out; it shifts the mean. Random error is occasional and tends to cancel out over many measurements."
+ },
+ {
+  "id": "FIN321-098",
+  "topic": "8. Measurement and Scaling",
+  "question": "A scale built by having a panel of judges sort many statements into 11 piles from least to most favourable (the method of equal-appearing intervals) is the:",
+  "options": {
+   "A": "Semantic differential scale",
+   "B": "Guttman scale",
+   "C": "Stapel scale",
+   "D": "Thurstone scale"
+  },
+  "answer": "D",
+  "explanation": "The Thurstone scale uses judges to give each statement a scale value (its median judge rating) on equal-appearing intervals; respondents' scores are the mean or median value of the statements they agree with. Guttman is the cumulative scale."
+ },
+ {
+  "id": "FIN321-099",
+  "topic": "8. Measurement and Scaling",
+  "question": "A cumulative scale in which a respondent who agrees with a stronger statement also agrees with all the weaker ones is the:",
+  "options": {
+   "A": "Itemised rating scale",
+   "B": "Thurstone scale",
+   "C": "Stapel scale",
+   "D": "Guttman scale"
+  },
+  "answer": "D",
+  "explanation": "The Guttman (cumulative, scalogram) scale orders statements so the total score shows exactly which items were endorsed; a coefficient of reproducibility of about 0.90 or more indicates a valid Guttman scale."
+ },
+ {
+  "id": "FIN321-100",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "Reliability of a measuring instrument refers to:",
+  "options": {
+   "A": "The consistency and stability of the results it gives",
+   "B": "How quickly respondents can complete it",
+   "C": "Whether it measures exactly what it is intended to measure",
+   "D": "How cheaply it can be administered to a large sample"
+  },
+  "answer": "A",
+  "explanation": "Reliability is the extent to which an instrument gives stable and consistent results. Measuring what it is intended to measure is validity."
+ },
+ {
+  "id": "FIN321-101",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "Validity of a research instrument refers to:",
+  "options": {
+   "A": "The extent to which it measures what it is intended to measure",
+   "B": "The extent to which it gives the same result when repeated",
+   "C": "The number of items it contains on each construct",
+   "D": "The length of time it takes to administer"
+  },
+  "answer": "A",
+  "explanation": "Validity is the extent to which an instrument measures what it is intended to measure; consistency of results is reliability."
+ },
+ {
+  "id": "FIN321-102",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "Giving the same questionnaire to the same respondents at two different times and correlating the scores tests:",
+  "options": {
+   "A": "Content validity",
+   "B": "Split-half reliability",
+   "C": "Test-retest reliability",
+   "D": "Predictive validity"
+  },
+  "answer": "C",
+  "explanation": "Test-retest reliability administers the same instrument to the same people on two occasions and correlates the two sets of scores."
+ },
+ {
+  "id": "FIN321-103",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "Administering an instrument once and correlating scores on its odd-numbered items with its even-numbered items tests:",
+  "options": {
+   "A": "Split-half reliability",
+   "B": "Test-retest reliability",
+   "C": "Inter-rater reliability",
+   "D": "Face validity"
+  },
+  "answer": "A",
+  "explanation": "Split-half reliability uses one administration and splits the items into two halves (for example odd and even items), then correlates the halves."
+ },
+ {
+  "id": "FIN321-104",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "The most popular measure of internal consistency reliability is:",
+  "options": {
+   "A": "Spearman's rank correlation",
+   "B": "The coefficient of variation",
+   "C": "The chi-square statistic",
+   "D": "Cronbach's alpha"
+  },
+  "answer": "D",
+  "explanation": "Internal consistency checks whether all items in a scale measure the same construct; the most popular measure is Cronbach's alpha."
+ },
+ {
+  "id": "FIN321-105",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "A common rule of thumb treats a Cronbach's alpha of ______ or above as acceptable.",
+  "options": {
+   "A": "0.05",
+   "B": "0.30",
+   "C": "0.70",
+   "D": "0.10"
+  },
+  "answer": "C",
+  "explanation": "Cronbach's alpha normally lies between 0 and 1; a common rule of thumb (Nunnally) treats 0.70 or above as acceptable internal consistency."
+ },
+ {
+  "id": "FIN321-106",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "An entrance test that accurately forecasts students' later academic grades shows:",
+  "options": {
+   "A": "Content validity",
+   "B": "Face validity",
+   "C": "Split-half reliability",
+   "D": "Predictive validity"
+  },
+  "answer": "D",
+  "explanation": "Predictive validity is shown when a measure predicts a future outcome. Face validity is about appearance; content validity about covering the whole domain."
+ },
+ {
+  "id": "FIN321-107",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "The extent to which the items of an instrument adequately cover all aspects of the concept being measured is:",
+  "options": {
+   "A": "Test-retest reliability",
+   "B": "Content validity",
+   "C": "External validity",
+   "D": "Concurrent validity"
+  },
+  "answer": "B",
+  "explanation": "Content validity is about whether the items cover the full domain of the concept."
+ },
+ {
+  "id": "FIN321-108",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "Which statement about reliability and validity is correct?",
+  "options": {
+   "A": "A measure can be reliable without being valid",
+   "B": "A measure can be valid without being reliable",
+   "C": "A reliable measure is always a valid one too",
+   "D": "Reliability and validity mean exactly the same thing"
+  },
+  "answer": "A",
+  "explanation": "A measure can give consistent but consistently wrong results, so it can be reliable without being valid. It cannot be valid unless it is reliable: reliability is necessary but not sufficient for validity."
+ },
+ {
+  "id": "FIN321-109",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "A small-scale trial run of a study, carried out to detect errors or ambiguity in the instrument before the main study, is a:",
+  "options": {
+   "A": "Case study",
+   "B": "Census",
+   "C": "Cohort study",
+   "D": "Pilot study"
+  },
+  "answer": "D",
+  "explanation": "A pilot study is a small trial run used to detect errors or ambiguity in the instrument and procedures and to test reliability before the main study."
+ },
+ {
+  "id": "FIN321-110",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "The extent to which research findings can be generalised to other people, settings and times is:",
+  "options": {
+   "A": "Inter-rater reliability",
+   "B": "Internal validity",
+   "C": "Face validity",
+   "D": "External validity"
+  },
+  "answer": "D",
+  "explanation": "External validity concerns generalisation of findings. Internal validity is confidence that the independent variable, not something else, caused the change in the dependent variable."
+ },
+ {
+  "id": "FIN321-111",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "The authenticity of a research finding comes from its:",
+  "options": {
+   "A": "Tangibility",
+   "B": "Length",
+   "C": "Objectivity",
+   "D": "Popularity"
+  },
+  "answer": "C",
+  "explanation": "Objectivity means the findings do not depend on the researcher's personal views or values; this is what makes findings credible or authentic. Length, popularity and tangibility have no bearing on it."
+ },
+ {
+  "id": "FIN321-112",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "The correlation between the two halves of a test is 0.6. Using the Spearman-Brown formula, the reliability of the full test is:",
+  "options": {
+   "A": "0.36",
+   "B": "0.75",
+   "C": "0.60",
+   "D": "0.30"
+  },
+  "answer": "B",
+  "explanation": "Spearman-Brown steps up the half-test correlation: r_full = 2r_half ÷ (1 + r_half) = 1.2 ÷ 1.6 = 0.75. The half-test value of 0.60 understates the reliability of the whole test."
+ },
+ {
+  "id": "FIN321-113",
+  "topic": "9. Reliability, Validity and the Pilot Study",
+  "question": "On the widely quoted George and Mallery guide, a Cronbach's alpha of 0.85 is described as:",
+  "options": {
+   "A": "Excellent",
+   "B": "Good",
+   "C": "Poor",
+   "D": "Questionable"
+  },
+  "answer": "B",
+  "explanation": "On that guide 0.85 falls in the 0.8 to 0.9 band, which is good (0.9 or more is excellent, 0.7 or more acceptable, 0.6 or more questionable, 0.5 or more poor)."
+ },
+ {
+  "id": "FIN321-114",
+  "topic": "10. Methods of Data Collection",
+  "question": "The term 'data' could best be described as:",
+  "options": {
+   "A": "The process of collecting figures from either primary or secondary sources",
+   "B": "The total number of items about which information is sought",
+   "C": "A set of numerical figures usually obtained by measurement or counting",
+   "D": "A reasonable number of objects selected from the population"
+  },
+  "answer": "C",
+  "explanation": "Data are best described as a set of numerical figures usually obtained by measurement or counting. The total number of items is the population, the process is data gathering, and a selected number of objects is a sample."
+ },
+ {
+  "id": "FIN321-115",
+  "topic": "10. Methods of Data Collection",
+  "question": "Primary data sources include all the following EXCEPT:",
+  "options": {
+   "A": "Performing experiments",
+   "B": "Direct observation of events",
+   "C": "Responses to a survey questionnaire",
+   "D": "Annual reports of companies"
+  },
+  "answer": "D",
+  "explanation": "A company's annual report was produced for another purpose and is a secondary source for a researcher. Observation, experiments and questionnaires produce primary data."
+ },
+ {
+  "id": "FIN321-116",
+  "topic": "10. Methods of Data Collection",
+  "question": "Data that were originally collected at an earlier time by a different person for a different purpose are:",
+  "options": {
+   "A": "Secondary data",
+   "B": "Primary data",
+   "C": "Field notes",
+   "D": "Experimental data"
+  },
+  "answer": "A",
+  "explanation": "Secondary data were collected earlier by someone else for another purpose, such as government statistics or annual reports."
+ },
+ {
+  "id": "FIN321-117",
+  "topic": "10. Methods of Data Collection",
+  "question": "All the following would aid the collection of good data EXCEPT:",
+  "options": {
+   "A": "Well-defined and measured variables",
+   "B": "An appropriately defined population",
+   "C": "A well-defined, representative sample",
+   "D": "Improperly grouped and coded data"
+  },
+  "answer": "D",
+  "explanation": "Good data need a well-defined population, a well-defined representative sample, well-defined variables, and data properly coded, classified and tabulated. Improperly grouped and coded data spoil collection."
+ },
+ {
+  "id": "FIN321-118",
+  "topic": "10. Methods of Data Collection",
+  "question": "Observation as a method of data gathering has the following merits EXCEPT:",
+  "options": {
+   "A": "Data are collected where and when an event is occurring",
+   "B": "It is susceptible to observer bias",
+   "C": "The observer sees what people do rather than what they say",
+   "D": "It does not rely on people's willingness to provide information"
+  },
+  "answer": "B",
+  "explanation": "Susceptibility to observer bias is a demerit of observation, not a merit. The other statements are genuine advantages."
+ },
+ {
+  "id": "FIN321-119",
+  "topic": "10. Methods of Data Collection",
+  "question": "Which of the following is NOT an advantage of the survey questionnaire as a method of data collection?",
+  "options": {
+   "A": "Low response rate",
+   "B": "Reduction in the chances of evaluator bias",
+   "C": "Relatively inexpensive administration",
+   "D": "Many people are familiar with surveys"
+  },
+  "answer": "A",
+  "explanation": "A low response rate, especially for mailed questionnaires, is a disadvantage. Low cost, less evaluator bias and familiarity are advantages."
+ },
+ {
+  "id": "FIN321-120",
+  "topic": "10. Methods of Data Collection",
+  "question": "An item that directs participants to different follow-up questions depending on their response is called a:",
+  "options": {
+   "A": "Probe",
+   "B": "Semantic differential",
+   "C": "Response set",
+   "D": "Contingency question"
+  },
+  "answer": "D",
+  "explanation": "A contingency (filter) question routes respondents to different follow-up questions depending on their answer, for example 'If yes, go to question 8'."
+ },
+ {
+  "id": "FIN321-121",
+  "topic": "10. Methods of Data Collection",
+  "question": "Open-ended questions mainly provide:",
+  "options": {
+   "A": "Secondary data from earlier studies",
+   "B": "Qualitative data in the respondent's own words",
+   "C": "Experimental data from manipulated variables",
+   "D": "Quantitative data in predetermined categories"
+  },
+  "answer": "B",
+  "explanation": "Open-ended questions let respondents answer in their own words, producing qualitative data. Closed-ended questions give quantitative data in predetermined categories."
+ },
+ {
+  "id": "FIN321-122",
+  "topic": "10. Methods of Data Collection",
+  "question": "The main difference between a questionnaire and a schedule is that a schedule is:",
+  "options": {
+   "A": "Answered without any questions being asked at all",
+   "B": "Filled in by trained enumerators who ask respondents the questions",
+   "C": "Always sent to respondents by post and returned by them",
+   "D": "Used only for secondary data drawn from published reports"
+  },
+  "answer": "B",
+  "explanation": "A schedule is filled in by trained enumerators who put the questions to respondents and record the replies; a questionnaire is completed by respondents themselves."
+ },
+ {
+  "id": "FIN321-123",
+  "topic": "10. Methods of Data Collection",
+  "question": "'Are the bank's charges fair and its staff friendly?' is a poor question mainly because it is:",
+  "options": {
+   "A": "Open-ended",
+   "B": "A contingency question",
+   "C": "Double-barrelled",
+   "D": "Too short"
+  },
+  "answer": "C",
+  "explanation": "It asks about two things (charges and staff) in one question, so it is double-barrelled; it should be split into two questions."
+ },
+ {
+  "id": "FIN321-124",
+  "topic": "10. Methods of Data Collection",
+  "question": "Before using secondary data, a researcher should check them for:",
+  "options": {
+   "A": "Colour, length and font size",
+   "B": "Popularity, price and publisher",
+   "C": "Novelty, humour and brevity",
+   "D": "Reliability, suitability and adequacy"
+  },
+  "answer": "D",
+  "explanation": "Secondary data must be checked for reliability (who collected them and how), suitability (definitions and coverage) and adequacy (enough coverage and detail)."
+ },
+ {
+  "id": "FIN321-125",
+  "topic": "11. Sampling and Sample Size",
+  "question": "The list of all items in the population from which a sample is drawn is the:",
+  "options": {
+   "A": "Sampling frame",
+   "B": "Sampling error",
+   "C": "Sample size",
+   "D": "Sampling unit"
+  },
+  "answer": "A",
+  "explanation": "The sampling frame (source list) contains the names of all items of the population from which the sample is drawn."
+ },
+ {
+  "id": "FIN321-126",
+  "topic": "11. Sampling and Sample Size",
+  "question": "A characteristic of a population, such as the population mean, is called a:",
+  "options": {
+   "A": "Variable",
+   "B": "Constant",
+   "C": "Parameter",
+   "D": "Statistic"
+  },
+  "answer": "C",
+  "explanation": "A parameter describes the population; a statistic describes a sample and is used to estimate the parameter."
+ },
+ {
+  "id": "FIN321-127",
+  "topic": "11. Sampling and Sample Size",
+  "question": "A 300-level class has both male and female students. A researcher studying student performance samples only the female students. The sample is:",
+  "options": {
+   "A": "Representative",
+   "B": "Stratified",
+   "C": "Random",
+   "D": "Biased"
+  },
+  "answer": "D",
+  "explanation": "The sample leaves out a characteristic of the population (male students), so it does not reflect the population: it is biased."
+ },
+ {
+  "id": "FIN321-128",
+  "topic": "11. Sampling and Sample Size",
+  "question": "The sampling technique in which every element of the population has an equal chance of being selected is:",
+  "options": {
+   "A": "Snowball sampling",
+   "B": "Simple random sampling",
+   "C": "Quota sampling",
+   "D": "Convenience sampling"
+  },
+  "answer": "B",
+  "explanation": "In simple random sampling every element has an equal chance of selection, using methods such as the lottery method or a table of random numbers."
+ },
+ {
+  "id": "FIN321-129",
+  "topic": "11. Sampling and Sample Size",
+  "question": "The sampling interval (every kth item) must be computed if you are to select a ______ sample.",
+  "options": {
+   "A": "Systematic",
+   "B": "Judgmental",
+   "C": "Convenience",
+   "D": "Snowball"
+  },
+  "answer": "A",
+  "explanation": "Systematic sampling needs the sampling interval k = N ÷ n; after a random start, every kth item is selected."
+ },
+ {
+  "id": "FIN321-130",
+  "topic": "11. Sampling and Sample Size",
+  "question": "A ______ sample can be selected proportionately or disproportionately.",
+  "options": {
+   "A": "Stratified",
+   "B": "Systematic",
+   "C": "Convenience",
+   "D": "Judgmental"
+  },
+  "answer": "A",
+  "explanation": "In stratified sampling the population is divided into strata, and allocation of the sample to strata can be proportionate or disproportionate."
+ },
+ {
+  "id": "FIN321-131",
+  "topic": "11. Sampling and Sample Size",
+  "question": "In quota sampling:",
+  "options": {
+   "A": "Whole clusters are selected at random and all elements studied",
+   "B": "Every kth element is chosen after a random starting point",
+   "C": "Interviewers fill set quotas but choose the individuals themselves",
+   "D": "Every element in the population has an exactly equal chance of selection"
+  },
+  "answer": "C",
+  "explanation": "In quota sampling, interviewers are given quotas for each group but the actual selection of individuals is left to their judgement, so quota samples are usually judgement samples, not random ones."
+ },
+ {
+  "id": "FIN321-132",
+  "topic": "11. Sampling and Sample Size",
+  "question": "Using the Taro Yamane formula, find the sample size for a population of 2,000 at 5% precision.",
+  "options": {
+   "A": "400",
+   "B": "334",
+   "C": "200",
+   "D": "322"
+  },
+  "answer": "B",
+  "explanation": "n = N ÷ (1 + N e²) = 2,000 ÷ (1 + 2,000 × 0.0025) = 2,000 ÷ 6 = 333.3, rounded up to 334."
+ },
+ {
+  "id": "FIN321-133",
+  "topic": "11. Sampling and Sample Size",
+  "question": "Using Cochran's formula with z = 1.96, p = 0.5 and a margin of error of 0.05, the required sample size is:",
+  "options": {
+   "A": "196",
+   "B": "385",
+   "C": "250",
+   "D": "400"
+  },
+  "answer": "B",
+  "explanation": "n₀ = z²pq ÷ e² = (1.96² × 0.5 × 0.5) ÷ 0.05² = 0.9604 ÷ 0.0025 = 384.16, rounded up to 385."
+ },
+ {
+  "id": "FIN321-134",
+  "topic": "11. Sampling and Sample Size",
+  "question": "A researcher wants a systematic sample of 60 from a list of 600 policyholders. The sampling interval is:",
+  "options": {
+   "A": "6",
+   "B": "36",
+   "C": "60",
+   "D": "10"
+  },
+  "answer": "D",
+  "explanation": "The sampling interval k = N ÷ n = 600 ÷ 60 = 10; after a random start between 1 and 10, every 10th policyholder is selected."
+ },
+ {
+  "id": "FIN321-135",
+  "topic": "11. Sampling and Sample Size",
+  "question": "A bank has 500 staff: 100 senior, 150 middle and 250 junior. Using proportionate stratified sampling with a total sample of 80, how many junior staff are selected?",
+  "options": {
+   "A": "40",
+   "B": "50",
+   "C": "25",
+   "D": "20"
+  },
+  "answer": "A",
+  "explanation": "Junior share = (250 ÷ 500) × 80 = 40. Senior get 16 and middle 24, making 80 in total."
+ },
+ {
+  "id": "FIN321-136",
+  "topic": "11. Sampling and Sample Size",
+  "question": "With a 5% level of precision, the Taro Yamane sample size can never exceed:",
+  "options": {
+   "A": "400",
+   "B": "100",
+   "C": "1,000",
+   "D": "385"
+  },
+  "answer": "A",
+  "explanation": "As N grows, n = N ÷ (1 + N e²) approaches 1 ÷ e² = 1 ÷ 0.0025 = 400; even for N = 14,368,000 the result is 399.99, rounded to 400."
+ },
+ {
+  "id": "FIN321-137",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "Techniques used to organise, summarise and present the data that have been collected are called:",
+  "options": {
+   "A": "Sampling techniques",
+   "B": "Inferential statistics",
+   "C": "Population parameters",
+   "D": "Descriptive statistics"
+  },
+  "answer": "D",
+  "explanation": "Descriptive statistics organise, summarise and present the data collected; inferential statistics draw conclusions about a population from a sample."
+ },
+ {
+  "id": "FIN321-138",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "A graph obtained by plotting cumulative frequency against the upper class boundary is called a(n):",
+  "options": {
+   "A": "Frequency polygon",
+   "B": "Pie chart",
+   "C": "Ogive",
+   "D": "Histogram"
+  },
+  "answer": "C",
+  "explanation": "An ogive (cumulative frequency curve) plots cumulative frequency against the upper class boundary (a less-than ogive; a more-than ogive uses lower boundaries) and is used to read the median and quartiles."
+ },
+ {
+  "id": "FIN321-139",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "The ______ is often the preferred measure of central tendency when the data are severely skewed.",
+  "options": {
+   "A": "Median",
+   "B": "Mean",
+   "C": "Mode",
+   "D": "Range"
+  },
+  "answer": "A",
+  "explanation": "The median is the middle value and is not much affected by extreme scores, so it is preferred for severely skewed data. The mean is pulled towards the long tail."
+ },
+ {
+  "id": "FIN321-140",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "Which of the following is NOT a measure of central tendency?",
+  "options": {
+   "A": "Range",
+   "B": "Median",
+   "C": "Mean",
+   "D": "Mode"
+  },
+  "answer": "A",
+  "explanation": "The range (highest minus lowest) is a measure of spread. Mean, median and mode are measures of central tendency."
+ },
+ {
+  "id": "FIN321-141",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "The monthly returns (%) of a stock over 8 months are 4, 8, 6, 5, 3, 7, 9 and 6. The arithmetic mean return is:",
+  "options": {
+   "A": "6.5%",
+   "B": "5.5%",
+   "C": "6%",
+   "D": "8%"
+  },
+  "answer": "C",
+  "explanation": "Mean = sum ÷ number of values = 48 ÷ 8 = 6%."
+ },
+ {
+  "id": "FIN321-142",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "Find the median of 7, 3, 9, 4, 12 and 5.",
+  "options": {
+   "A": "6.67",
+   "B": "5",
+   "C": "6",
+   "D": "7"
+  },
+  "answer": "C",
+  "explanation": "Ordered: 3, 4, 5, 7, 9, 12. With an even count, the median is the average of the two middle values: (5 + 7) ÷ 2 = 6. The mean would be 40 ÷ 6 ≈ 6.67."
+ },
+ {
+  "id": "FIN321-143",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "For the returns 3, 4, 5, 6, 6, 7, 8 and 9 (mean 6), the sample standard deviation is:",
+  "options": {
+   "A": "2",
+   "B": "4",
+   "C": "3.5",
+   "D": "1.5"
+  },
+  "answer": "A",
+  "explanation": "Squared deviations: 9, 4, 1, 0, 0, 1, 4, 9 = 28. Sample variance = 28 ÷ (8 − 1) = 4, so the standard deviation = √4 = 2. (1.5 is the mean absolute deviation; 3.5 is the population variance.)"
+ },
+ {
+  "id": "FIN321-144",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "Marks of 1, 2, 3 and 4 occur with frequencies 2, 3, 4 and 1. Their mean is 2.4. The mean absolute deviation is:",
+  "options": {
+   "A": "0.8",
+   "B": "0.4",
+   "C": "1.2",
+   "D": "2.4"
+  },
+  "answer": "A",
+  "explanation": "Σf|x − 2.4| = 2(1.4) + 3(0.4) + 4(0.6) + 1(1.6) = 2.8 + 1.2 + 2.4 + 1.6 = 8.0. MAD = 8.0 ÷ 10 = 0.8."
+ },
+ {
+  "id": "FIN321-145",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "Using the median of each half, the interquartile range of 3, 4, 5, 6, 6, 7, 8, 9 is:",
+  "options": {
+   "A": "1.5",
+   "B": "6",
+   "C": "3",
+   "D": "4.5"
+  },
+  "answer": "C",
+  "explanation": "Lower half 3, 4, 5, 6 gives Q1 = 4.5; upper half 6, 7, 8, 9 gives Q3 = 7.5. IQR = Q3 − Q1 = 7.5 − 4.5 = 3. (6 is the range.)"
+ },
+ {
+  "id": "FIN321-146",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "When the mean, median and mode of a distribution are equal, the distribution is said to be:",
+  "options": {
+   "A": "Negatively skewed",
+   "B": "Symmetrical",
+   "C": "Positively skewed",
+   "D": "Leptokurtic"
+  },
+  "answer": "B",
+  "explanation": "In a symmetrical (bell-shaped) distribution, mean = median = mode. Skewed distributions pull the mean towards the long tail."
+ },
+ {
+  "id": "FIN321-147",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "In a positively skewed distribution:",
+  "options": {
+   "A": "The mean, median and mode are equal",
+   "B": "The mean is greater than the median",
+   "C": "The mean is smaller than the median",
+   "D": "The mode is greater than the mean"
+  },
+  "answer": "B",
+  "explanation": "Positive skew has a long right tail that pulls the mean up, so mean > median > mode."
+ },
+ {
+  "id": "FIN321-148",
+  "topic": "12. Descriptive Data Analysis",
+  "question": "Which correlation coefficient shows the strongest relationship?",
+  "options": {
+   "A": "+0.90",
+   "B": "−0.95",
+   "C": "−0.40",
+   "D": "+0.10"
+  },
+  "answer": "B",
+  "explanation": "Strength depends on the size of the coefficient, not its sign; −0.95 is closest to ±1, so it is the strongest (a strong negative relationship)."
+ },
+ {
+  "id": "FIN321-149",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "A single value computed from sample data to estimate a population parameter is a(n):",
+  "options": {
+   "A": "Point estimate",
+   "B": "Confidence level",
+   "C": "Interval estimate",
+   "D": "Critical value"
+  },
+  "answer": "A",
+  "explanation": "A point estimate is a single value (such as the sample mean) used to estimate a parameter; an interval estimate is a range."
+ },
+ {
+  "id": "FIN321-150",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "A Type I error occurs when a researcher:",
+  "options": {
+   "A": "Chooses a two-tailed test",
+   "B": "Uses a sample that is too large",
+   "C": "Rejects a null hypothesis that is true",
+   "D": "Fails to reject a null hypothesis that is false"
+  },
+  "answer": "C",
+  "explanation": "A Type I error is rejecting a true null hypothesis; its probability is the significance level α."
+ },
+ {
+  "id": "FIN321-151",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "A Type II error occurs when a researcher:",
+  "options": {
+   "A": "Uses a non-parametric test",
+   "B": "Computes the mean incorrectly",
+   "C": "Fails to reject a null hypothesis that is false",
+   "D": "Rejects a null hypothesis that is true"
+  },
+  "answer": "C",
+  "explanation": "A Type II error is accepting (failing to reject) a false null hypothesis; its probability is β."
+ },
+ {
+  "id": "FIN321-152",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "Using the p-value approach, the null hypothesis is rejected when:",
+  "options": {
+   "A": "The sample size is below 30",
+   "B": "The p-value is less than the significance level",
+   "C": "The p-value is greater than the significance level",
+   "D": "The p-value equals one"
+  },
+  "answer": "B",
+  "explanation": "Reject H₀ if the p-value is smaller than α (for example p < 0.05 at 5%)."
+ },
+ {
+  "id": "FIN321-153",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "How many degrees of freedom does a chi-square test on a 3 × 4 contingency table have?",
+  "options": {
+   "A": "5",
+   "B": "7",
+   "C": "12",
+   "D": "6"
+  },
+  "answer": "D",
+  "explanation": "For a contingency table, df = (r − 1)(c − 1) = (3 − 1)(4 − 1) = 2 × 3 = 6."
+ },
+ {
+  "id": "FIN321-154",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "Of 100 investors, 60 prefer option X and 40 prefer option Y. If there were no preference, 50 would choose each. The chi-square statistic is:",
+  "options": {
+   "A": "20.0",
+   "B": "0.4",
+   "C": "4.0",
+   "D": "2.0"
+  },
+  "answer": "C",
+  "explanation": "χ² = Σ(O − E)² ÷ E = (60 − 50)² ÷ 50 + (40 − 50)² ÷ 50 = 2 + 2 = 4.0. With 1 degree of freedom this exceeds the 5% critical value of 3.841, so H₀ is rejected."
+ },
+ {
+  "id": "FIN321-155",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "A sample of 100 has a mean of 6 and a standard deviation of 2. The 95% confidence interval for the population mean is:",
+  "options": {
+   "A": "5.608 to 6.392",
+   "B": "2.08 to 9.92",
+   "C": "5.80 to 6.20",
+   "D": "4.04 to 7.96"
+  },
+  "answer": "A",
+  "explanation": "Standard error = 2 ÷ √100 = 0.2. CI = 6 ± 1.96 × 0.2 = 6 ± 0.392, giving 5.608 to 6.392. (2.08 to 9.92 wrongly uses the standard deviation instead of the standard error; 4.04 to 7.96 adds and subtracts 1.96 without multiplying it by the standard error.)"
+ },
+ {
+  "id": "FIN321-156",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "A sample of 64 firms has a mean ROE of 53% and a standard deviation of 8%. The t statistic for testing H₀: μ = 50% is:",
+  "options": {
+   "A": "6.0",
+   "B": "0.375",
+   "C": "24.0",
+   "D": "3.0"
+  },
+  "answer": "D",
+  "explanation": "Standard error = 8 ÷ √64 = 1; t = (53 − 50) ÷ 1 = 3.0, which exceeds the two-tailed 5% critical value of about 2.00, so H₀ is rejected."
+ },
+ {
+  "id": "FIN321-157",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "Which of the following is NOT an assumption of parametric tests?",
+  "options": {
+   "A": "Data are measured on a nominal scale",
+   "B": "Observations are independent",
+   "C": "Groups have equal variances",
+   "D": "Data are normally distributed"
+  },
+  "answer": "A",
+  "explanation": "Parametric tests need at least interval-level data, normality, equal variances and independence. Nominal data call for non-parametric tests such as chi-square."
+ },
+ {
+  "id": "FIN321-158",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "The non-parametric alternative to one-way ANOVA for comparing three or more independent groups is the:",
+  "options": {
+   "A": "Paired t-test",
+   "B": "Pearson correlation",
+   "C": "Kruskal-Wallis test",
+   "D": "z-test"
+  },
+  "answer": "C",
+  "explanation": "The Kruskal-Wallis test compares three or more independent groups without assuming normality; Mann-Whitney is the two-group alternative."
+ },
+ {
+  "id": "FIN321-159",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "In regression output, R² (the coefficient of determination) shows:",
+  "options": {
+   "A": "Whether each individual coefficient is statistically significant on its own merits",
+   "B": "The proportion of variation in the dependent variable explained by the model",
+   "C": "The number of observations used in estimating the model",
+   "D": "The expected sign of each coefficient based on economic theory"
+  },
+  "answer": "B",
+  "explanation": "R² is the proportion of the variation in the dependent variable explained by the independent variables, from 0 to 1. Individual significance is shown by t-statistics or p-values; expected signs are the a priori expectations."
+ },
+ {
+  "id": "FIN321-160",
+  "topic": "13. Hypothesis Testing and Inferential Analysis",
+  "question": "In a finance research model, the a priori expectation refers to:",
+  "options": {
+   "A": "The expected signs of the coefficients based on theory",
+   "B": "The p-value obtained after the model is estimated",
+   "C": "The final conclusion reached at the end of the study",
+   "D": "The sample size chosen before any data are collected"
+  },
+  "answer": "A",
+  "explanation": "A priori expectations are the signs theory leads us to expect for each coefficient before estimation, for example a negative sign for leverage if theory says it lowers profitability."
+ },
+ {
+  "id": "FIN321-161",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "The end matter of a research report includes:",
+  "options": {
+   "A": "Acknowledgements and the abstract",
+   "B": "The statement of the problem",
+   "C": "The background to the study",
+   "D": "References and appendices"
+  },
+  "answer": "D",
+  "explanation": "The end matter contains the references (or bibliography) and appendices such as the questionnaire and data. Acknowledgements and the abstract are preliminary pages; background and problem are in chapter one."
+ },
+ {
+  "id": "FIN321-162",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "Chapter five of a research project normally contains:",
+  "options": {
+   "A": "Summary, conclusion and recommendations",
+   "B": "Background and statement of the problem",
+   "C": "Model specification and a priori expectation",
+   "D": "Theoretical and empirical review"
+  },
+  "answer": "A",
+  "explanation": "Chapter five gives the summary of findings, conclusion, recommendations based on the findings and suggestions for further research."
+ },
+ {
+  "id": "FIN321-163",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "Which of the following belongs in chapter three of an econometric (secondary data) study?",
+  "options": {
+   "A": "Model specification and estimation technique",
+   "B": "Summary of findings and recommendations",
+   "C": "Background to the study and its scope",
+   "D": "Acknowledgements and dedication"
+  },
+  "answer": "A",
+  "explanation": "For econometric studies, chapter three covers the theoretical foundation, model specification, a priori expectation, estimation technique and sources of data."
+ },
+ {
+  "id": "FIN321-164",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "Ideally, the research participant's identity is not known even to the researcher. This is called:",
+  "options": {
+   "A": "Deception",
+   "B": "Desensitising",
+   "C": "Anonymity",
+   "D": "Confidentiality"
+  },
+  "answer": "C",
+  "explanation": "Anonymity means the identity of the participant is not known even to the researcher. Confidentiality means the researcher knows it but does not reveal it."
+ },
+ {
+  "id": "FIN321-165",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "When participants' identities are known to the researcher but not revealed to anyone except the researcher and staff, this is:",
+  "options": {
+   "A": "Debriefing",
+   "B": "Discretion",
+   "C": "Confidentiality",
+   "D": "Anonymity"
+  },
+  "answer": "C",
+  "explanation": "Confidentiality means identities are known to the researcher and staff but are not disclosed to anyone else."
+ },
+ {
+  "id": "FIN321-166",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "Which of the following is necessary in obtaining informed consent?",
+  "options": {
+   "A": "A list of the researcher's recent publications",
+   "B": "A description of the statistical analyses to be used",
+   "C": "The reliability coefficients of the instruments",
+   "D": "A description of the purpose of the research"
+  },
+  "answer": "D",
+  "explanation": "Informed consent requires telling participants the purpose, what they will do, risks and benefits, and that participation is voluntary. Statistical details and publication lists are not needed."
+ },
+ {
+  "id": "FIN321-167",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "When doing research with children, the researcher should obtain:",
+  "options": {
+   "A": "Only the child's own signature on a consent form, with no adult involved",
+   "B": "Consent from a parent or guardian plus the child's assent where capable",
+   "C": "Only the approval of the child's class teacher or school head",
+   "D": "No consent at all, because children are not able to refuse"
+  },
+  "answer": "B",
+  "explanation": "Research with children needs informed consent from a parent or guardian and assent from the child if the child is capable of giving it."
+ },
+ {
+  "id": "FIN321-168",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "A post-study interview in which all aspects of the study are revealed, reasons for any deception are given and participants' questions are answered is called:",
+  "options": {
+   "A": "Deploying",
+   "B": "Dehoaxing",
+   "C": "Desensitising",
+   "D": "Debriefing"
+  },
+  "answer": "D",
+  "explanation": "Debriefing is the post-study interview that reveals all aspects of the study, explains any deception and answers questions; dehoaxing and desensitising are parts of it."
+ },
+ {
+  "id": "FIN321-169",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "Which approach says ethical issues should be judged on the basis of some universal code?",
+  "options": {
+   "A": "Utilitarian approach",
+   "B": "Deontological approach",
+   "C": "Ontological approach",
+   "D": "Ethical scepticism"
+  },
+  "answer": "B",
+  "explanation": "The deontological approach judges ethical issues by a universal code: some actions are always right or wrong."
+ },
+ {
+  "id": "FIN321-170",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "The approach that weighs the benefits of a study against its costs, and is mainly used by ethics review boards, is:",
+  "options": {
+   "A": "Utilitarianism",
+   "B": "Ethical scepticism",
+   "C": "Comparativism",
+   "D": "Deontology"
+  },
+  "answer": "A",
+  "explanation": "Utilitarianism judges research by weighing benefits against costs; it is the main approach used by Institutional Review Boards."
+ },
+ {
+  "id": "FIN321-171",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "Publishing the same data and results in more than one journal is known as:",
+  "options": {
+   "A": "Deception",
+   "B": "Duplicate publication",
+   "C": "Partial publication",
+   "D": "Replication"
+  },
+  "answer": "B",
+  "explanation": "Duplicate publication is publishing the same data and results in more than one journal; it is unethical."
+ },
+ {
+  "id": "FIN321-172",
+  "topic": "14. The Research Report and Research Ethics",
+  "question": "Which of the following is NOT an ethical guideline for research with human participants?",
+  "options": {
+   "A": "Telling participants they must continue to the end",
+   "B": "Getting the informed consent of each participant",
+   "C": "Avoiding harm to the participants",
+   "D": "Keeping participants' identities protected"
+  },
+  "answer": "A",
+  "explanation": "Participants have the right to withdraw at any time, so telling them they must continue is unethical. Informed consent, protecting identities and avoiding harm are ethical guidelines."
+ }
+]

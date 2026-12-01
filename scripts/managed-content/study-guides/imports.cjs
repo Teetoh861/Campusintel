@@ -206,12 +206,19 @@ const GUIDE_IMPORTS = [
   // FIN 101's new guide takes the place of its guide of 20261113101100 (study-guides/replacements.cjs).
   { code: 'ECO201', contentKey: 'introduction-microeconomics', guide: 'study_guide_eco201',
     migration: '20261130100400_study_guide_eco201.sql', practice: 'by-number' },
+  // The owner's final pack (30 Nov 2026), after its banks (20261130120000-123100): BUA 313's and LAG-EHR 215's guides on the
+  // courses their banks create, and the first guides of ECO 203 and LAG-BUA 221, whose banks are on the site. Each guide topic
+  // opens its bank's topic of the same number and name. LAG-BUA 221's bank is on consumer-behaviour, whose own notes and
+  // overview the owner content rule withdrew (onEmptied): the guide's topics are its notes, and it creates no overview.
+  ...[['BUA313', 'innovation-management', '130000'], ['LAG-EHR215', 'labour-administration-inspection', '130100'],
+    ['ECO203', 'introduction-macroeconomics', '130200']].map(([code, contentKey, time]) => byNumber(code, contentKey, time, '20261130')),
+  { ...byNumber('LAG-BUA221', 'consumer-behaviour', '130300', '20261130'), onEmptied: true },
 ]
 
 /** A guide whose topics are its bank's, by number and name. */
-function byNumber(code, contentKey, time) {
+function byNumber(code, contentKey, time, day = '20261129') {
   const name = code.toLowerCase().replaceAll('-', '_')
-  return { code, contentKey, guide: `study_guide_${name}`, migration: `20261129${time}_study_guide_${name}.sql`, practice: 'by-number' }
+  return { code, contentKey, guide: `study_guide_${name}`, migration: `${day}${time}_study_guide_${name}.sql`, practice: 'by-number' }
 }
 
 // No guide waits. BUA 323's first guide covered weeks 1 to 4 only, so it was committed and parsed but not imported; its

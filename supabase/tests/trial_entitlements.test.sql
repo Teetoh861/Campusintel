@@ -5,6 +5,9 @@
 -- Time is simulated by moving grant timestamps: now() is fixed for the whole transaction.
 begin;
 select no_plan();
+-- ENT211 is free for every student since the owner's final pack (20261130110000); these cases use it as a course a
+-- plan or pass unlocks, so its free flag is rolled back first.
+select is(private.ent211_free('rollback'), 'rolled-back', 'ENT211''s free flag (20261130110000) rolled back for this test');
 -- Claims and the claim-key registry are global: this transaction starts from an empty ledger (rolled back at the end),
 -- so what other sessions of this database have activated with their own keys cannot change these outcomes.
 delete from private.discovery_pass_claims;

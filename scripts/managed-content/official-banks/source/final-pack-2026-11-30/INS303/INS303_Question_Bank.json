@@ -1,0 +1,1861 @@
+[
+ {
+  "id": "INS303-001",
+  "topic": "1. Introduction to Property and Pecuniary Insurance",
+  "question": "Risk, as used in insurance, is best defined as:",
+  "options": {
+   "A": "The uncertainty of loss",
+   "B": "The loss itself",
+   "C": "The cause of a loss",
+   "D": "A loss that is certain to happen"
+  },
+  "answer": "A",
+  "explanation": "Risk is the chance or uncertainty of loss, not the loss itself. A loss that is certain (a phone wearing out) is not a risk, and the cause of a loss is a peril."
+ },
+ {
+  "id": "INS303-002",
+  "topic": "1. Introduction to Property and Pecuniary Insurance",
+  "question": "The main function of insurance is to:",
+  "options": {
+   "A": "Eliminate every peril that causes loss",
+   "B": "Substitute certainty for uncertainty of loss",
+   "C": "Replace government social insurance programmes",
+   "D": "Make the insured richer after every loss"
+  },
+  "answer": "B",
+  "explanation": "Insurance swaps a small, certain premium for the uncertain cost of a large loss, so its main function is to substitute certainty for uncertainty. It does not remove perils or allow profit from loss."
+ },
+ {
+  "id": "INS303-003",
+  "topic": "1. Introduction to Property and Pecuniary Insurance",
+  "question": "Under the functional classification, fidelity guarantee, credit insurance and consequential loss are insurances of:",
+  "options": {
+   "A": "The person",
+   "B": "Pecuniary interests",
+   "C": "Property",
+   "D": "Liability"
+  },
+  "answer": "B",
+  "explanation": "These covers protect financial interests (money, income, debts) rather than physical objects or third-party claims, so they are insurances of pecuniary interests."
+ },
+ {
+  "id": "INS303-004",
+  "topic": "1. Introduction to Property and Pecuniary Insurance",
+  "question": "Which of these is a pecuniary loss rather than a property loss?",
+  "options": {
+   "A": "A flooded warehouse building and its stock",
+   "B": "A burnt oven in a fire-damaged bakery",
+   "C": "A delivery van stolen from the depot",
+   "D": "Profit lost while a burnt bakery is closed"
+  },
+  "answer": "D",
+  "explanation": "Lost profit is an intangible financial loss, insured under business interruption. The oven, building and van are physical property losses."
+ },
+ {
+  "id": "INS303-005",
+  "topic": "1. Introduction to Property and Pecuniary Insurance",
+  "question": "The Nigeria Deposit Insurance Corporation (NDIC) is an example of:",
+  "options": {
+   "A": "A private insurance arrangement",
+   "B": "Liability insurance for bank directors",
+   "C": "A public benefit guarantee programme",
+   "D": "A social insurance programme"
+  },
+  "answer": "C",
+  "explanation": "NDIC insures bank deposits up to a limit if a licensed bank fails, which is a public benefit guarantee programme in Vaughan and Vaughan's classification."
+ },
+ {
+  "id": "INS303-006",
+  "topic": "1. Introduction to Property and Pecuniary Insurance",
+  "question": "The main insurance law in Nigeria today is the:",
+  "options": {
+   "A": "Companies and Allied Matters Act 1990",
+   "B": "Marine Insurance Act 1961",
+   "C": "Nigerian Insurance Industry Reform Act 2025",
+   "D": "Insurance Act 2003"
+  },
+  "answer": "C",
+  "explanation": "The Nigerian Insurance Industry Reform Act 2025 (NIIRA 2025) is the main insurance law. It replaced the Insurance Act 2003."
+ },
+ {
+  "id": "INS303-007",
+  "topic": "1. Introduction to Property and Pecuniary Insurance",
+  "question": "Loss of profit caused by market price fluctuations is generally uninsurable mainly because of which limitation?",
+  "options": {
+   "A": "Insurable interest (a legally recognised interest)",
+   "B": "Legality (the insurance must be lawful)",
+   "C": "Inherent vice (loss from the property's own nature)",
+   "D": "Knowledge (enough data to forecast and rate it)"
+  },
+  "answer": "D",
+  "explanation": "Insurers cannot forecast market fluctuations accurately enough to rate them, so the limitation is knowledge. The risk is lawful and the trader has an interest in his profit."
+ },
+ {
+  "id": "INS303-008",
+  "topic": "1. Introduction to Property and Pecuniary Insurance",
+  "question": "Which exclusion is NOT one of the risks excluded by market agreement among insurers?",
+  "options": {
+   "A": "War",
+   "B": "Lightning",
+   "C": "Radioactive contamination",
+   "D": "Sonic bangs"
+  },
+  "answer": "B",
+  "explanation": "War, sonic bangs (pressure waves from supersonic aircraft) and radioactive contamination are excluded by market agreement because they are too big for private insurers. Lightning is a standard fire peril."
+ },
+ {
+  "id": "INS303-009",
+  "topic": "1. Introduction to Property and Pecuniary Insurance",
+  "question": "The law of large numbers requires that an insurable risk should have:",
+  "options": {
+   "A": "Only one large exposure unit",
+   "B": "Many homogeneous exposure units",
+   "C": "A very high premium per unit",
+   "D": "No chance of loss at all"
+  },
+  "answer": "B",
+  "explanation": "Losses can be predicted only when there are many roughly similar exposure units subject to the same perils."
+ },
+ {
+  "id": "INS303-010",
+  "topic": "1. Introduction to Property and Pecuniary Insurance",
+  "question": "In deciding whether a person is an enemy alien for contract purposes, the test is the person's:",
+  "options": {
+   "A": "Place of residence",
+   "B": "Place of birth",
+   "C": "Religion",
+   "D": "Nationality"
+  },
+  "answer": "A",
+  "explanation": "The test is where the person resides, not his nationality. A person living in an enemy country in wartime is an enemy alien."
+ },
+ {
+  "id": "INS303-011",
+  "topic": "1. Introduction to Property and Pecuniary Insurance",
+  "question": "A contract of insurance made by a minor is generally:",
+  "options": {
+   "A": "Illegal under insurance law, so it can never be enforced by anyone",
+   "B": "Void in all cases, whatever the terms of the policy",
+   "C": "Enforceable, unless the premium takes nearly all his income",
+   "D": "Valid only if his parents or guardians sign it as well"
+  },
+  "answer": "C",
+  "explanation": "Contracts for necessaries and for the minor's benefit, which include insurance, can be enforced against a minor; but a policy whose premium drains practically all his income is voidable at his option."
+ },
+ {
+  "id": "INS303-012",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "Indemnity means:",
+  "options": {
+   "A": "Paying the full sum insured on every claim, whatever the actual loss",
+   "B": "Paying the insured more than the loss to reward loyalty",
+   "C": "Replacing old items with brand-new ones at no extra cost",
+   "D": "Restoring the insured to his exact pre-loss financial position"
+  },
+  "answer": "D",
+  "explanation": "Indemnity is exact financial compensation that restores the insured's pre-loss position without profit."
+ },
+ {
+  "id": "INS303-013",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "An item that would cost ₦80,000 to replace today is 30% depreciated. Using replacement cost less depreciation, the indemnity is:",
+  "options": {
+   "A": "₦56,000",
+   "B": "₦104,000",
+   "C": "₦24,000",
+   "D": "₦80,000"
+  },
+  "answer": "A",
+  "explanation": "Actual cash value = replacement cost − depreciation = ₦80,000 × (1 − 0.30) = ₦56,000. ₦24,000 is only the depreciation."
+ },
+ {
+  "id": "INS303-014",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "Which of the following is NOT a method insurers use to provide indemnity?",
+  "options": {
+   "A": "Repair of the damaged item",
+   "B": "Abandonment to the insurer",
+   "C": "Reinstatement of the property",
+   "D": "Cash payment to the insured"
+  },
+  "answer": "B",
+  "explanation": "Insurers indemnify by cash, repair, replacement or reinstatement. Outside marine insurance the insured cannot abandon property to the insurer."
+ },
+ {
+  "id": "INS303-015",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "A clause under which nothing is paid unless the loss exceeds a stated amount, but once it does the whole loss is paid, is:",
+  "options": {
+   "A": "A franchise",
+   "B": "A deductible",
+   "C": "An item limit",
+   "D": "An excess"
+  },
+  "answer": "A",
+  "explanation": "A franchise is a threshold; once passed it disappears and the full loss is paid. An excess and a deductible are taken off every claim."
+ },
+ {
+  "id": "INS303-016",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "A shop is insured with Insurer A for ₦6,000,000 and Insurer B for ₦4,000,000. A loss of ₦2,000,000 occurs. Under rateable proportion by sum insured, Insurer A pays:",
+  "options": {
+   "A": "₦800,000",
+   "B": "₦2,000,000",
+   "C": "₦1,200,000",
+   "D": "₦1,000,000"
+  },
+  "answer": "C",
+  "explanation": "A's share = 6 ÷ (6 + 4) × ₦2,000,000 = ₦1,200,000; B pays ₦800,000, so the insured receives exactly ₦2,000,000."
+ },
+ {
+  "id": "INS303-017",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "The principle under which an insurer, having paid a claim, takes over the insured's rights against a negligent third party is:",
+  "options": {
+   "A": "Contribution",
+   "B": "Utmost good faith",
+   "C": "Subrogation",
+   "D": "Proximate cause"
+  },
+  "answer": "C",
+  "explanation": "Subrogation lets the insurer step into the insured's rights and remedies against third parties after indemnifying him. Contribution operates between insurers."
+ },
+ {
+  "id": "INS303-018",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "Which of these is NOT a condition for contribution to apply?",
+  "options": {
+   "A": "All policies must be with the same insurer",
+   "B": "The same subject matter and the same peril",
+   "C": "Two or more policies of indemnity",
+   "D": "The same interest"
+  },
+  "answer": "A",
+  "explanation": "Contribution needs two or more indemnity policies covering the same interest, subject matter and peril. They are normally with different insurers."
+ },
+ {
+  "id": "INS303-019",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "In property insurance, insurable interest must exist:",
+  "options": {
+   "A": "Only when the claim is paid",
+   "B": "At the time of loss",
+   "C": "Only when the policy is issued",
+   "D": "Only at renewal"
+  },
+  "answer": "B",
+  "explanation": "In property insurance insurable interest must exist at the time of loss (and normally when the policy is taken out)."
+ },
+ {
+  "id": "INS303-020",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "A condition that increases the chance or size of a loss, such as faulty wiring, is called a:",
+  "options": {
+   "A": "Peril",
+   "B": "Risk",
+   "C": "Loss",
+   "D": "Hazard"
+  },
+  "answer": "D",
+  "explanation": "A hazard is a condition that makes loss more likely or larger. The peril is the cause (e.g. fire)."
+ },
+ {
+  "id": "INS303-021",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "Installing sprinklers so that a fire does less damage is an example of:",
+  "options": {
+   "A": "Loss prevention",
+   "B": "Loss reduction",
+   "C": "Risk avoidance",
+   "D": "Risk retention"
+  },
+  "answer": "B",
+  "explanation": "Sprinklers cut the severity of a fire once it starts, which is loss reduction. Prevention cuts frequency; avoidance means not doing the activity."
+ },
+ {
+  "id": "INS303-022",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "A risk with low frequency but high severity is usually best treated by:",
+  "options": {
+   "A": "Ignoring it",
+   "B": "Transfer through insurance",
+   "C": "Prevention only",
+   "D": "Retention"
+  },
+  "answer": "B",
+  "explanation": "Rare but severe losses are what insurance is for, so the usual treatment is transfer. Low-frequency, low-severity risks are retained."
+ },
+ {
+  "id": "INS303-023",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "After buying theft insurance, a shop owner stops locking the back door. This illustrates:",
+  "options": {
+   "A": "Physical hazard",
+   "B": "Moral hazard",
+   "C": "Adverse selection",
+   "D": "Subrogation"
+  },
+  "answer": "B",
+  "explanation": "Moral hazard is careless or dishonest behaviour after buying insurance because the insurer now bears the cost. Adverse selection is about who chooses to buy cover."
+ },
+ {
+  "id": "INS303-024",
+  "topic": "2. Principles of Insurance and Risk Management",
+  "question": "When only high-risk people tend to buy insurance at an average rate, the problem is:",
+  "options": {
+   "A": "Indemnity",
+   "B": "Contribution",
+   "C": "Adverse selection",
+   "D": "Moral hazard"
+  },
+  "answer": "C",
+  "explanation": "Adverse selection occurs when higher risks are more likely to buy, so the pool fills with bad risks. Risk-based rating and underwriting control it."
+ },
+ {
+  "id": "INS303-025",
+  "topic": "3. Types of Property Insurance",
+  "question": "The three perils covered by the standard fire policy are:",
+  "options": {
+   "A": "Fire, lightning and limited explosion",
+   "B": "Fire, riot and earthquake",
+   "C": "Fire, storm and burglary",
+   "D": "Fire, flood and theft"
+  },
+  "answer": "A",
+  "explanation": "The standard fire policy covers fire, lightning and explosion only of domestic boilers and domestic gas. The others are special perils or separate covers."
+ },
+ {
+  "id": "INS303-026",
+  "topic": "3. Types of Property Insurance",
+  "question": "Which explosion is covered by the standard fire policy?",
+  "options": {
+   "A": "Explosion of an industrial steam boiler in a manufacturing factory",
+   "B": "Domestic gas explosion in a building not part of a gas works",
+   "C": "Explosion of gas in a building that is part of a gas works",
+   "D": "Any explosion caused by riot or civil commotion"
+  },
+  "answer": "B",
+  "explanation": "Only explosion of boilers used for domestic purposes only and of domestic gas in a building not forming part of a gas works is standard cover."
+ },
+ {
+  "id": "INS303-027",
+  "topic": "3. Types of Property Insurance",
+  "question": "Under the standard fire policy, lightning damage is covered:",
+  "options": {
+   "A": "Only as a special peril",
+   "B": "Only if fire follows",
+   "C": "Whether or not fire follows",
+   "D": "Never"
+  },
+  "answer": "C",
+  "explanation": "Lightning is a standard peril and is covered even where no fire results."
+ },
+ {
+  "id": "INS303-028",
+  "topic": "3. Types of Property Insurance",
+  "question": "Which is NOT one of the tests for 'fire' under a fire policy?",
+  "options": {
+   "A": "Ignition of something that ought not to be on fire",
+   "B": "The fire must start inside the insured building",
+   "C": "The fire must be accidental from the insured's point of view",
+   "D": "Actual ignition"
+  },
+  "answer": "B",
+  "explanation": "The three tests are actual ignition, of something that ought not to be on fire, and accidental. The fire may start inside or outside the insured premises."
+ },
+ {
+  "id": "INS303-029",
+  "topic": "3. Types of Property Insurance",
+  "question": "Stored coal heats spontaneously and ignites, damaging nearby goods. Under the standard fire policy:",
+  "options": {
+   "A": "Only the coal is covered",
+   "B": "The nearby goods are covered but the coal itself is not",
+   "C": "Neither is covered",
+   "D": "Both the coal and the nearby goods are covered"
+  },
+  "answer": "B",
+  "explanation": "Property damaged by its own spontaneous heating is excluded, but fire damage it spreads to other property is covered."
+ },
+ {
+  "id": "INS303-030",
+  "topic": "3. Types of Property Insurance",
+  "question": "Which of the following is an incidental loss covered by a fire policy?",
+  "options": {
+   "A": "Theft during an ordinary night burglary",
+   "B": "Loss of profit while the shop is closed",
+   "C": "Wear and tear of the roof over the years",
+   "D": "Damage by water used by the fire brigade"
+  },
+  "answer": "D",
+  "explanation": "Damage by water and other extinguishing agents is an incidental loss covered. Loss of profit needs business interruption cover; theft and wear and tear are not fire losses."
+ },
+ {
+  "id": "INS303-031",
+  "topic": "3. Types of Property Insurance",
+  "question": "In the grouping of special perils into chemical, social, nature and miscellaneous perils, riot and malicious damage are:",
+  "options": {
+   "A": "Perils of nature",
+   "B": "Chemical perils",
+   "C": "Social perils",
+   "D": "Miscellaneous perils"
+  },
+  "answer": "C",
+  "explanation": "Riot, civil commotion and malicious damage are social perils. Earthquake and storm are perils of nature; spontaneous heating is chemical."
+ },
+ {
+  "id": "INS303-032",
+  "topic": "3. Types of Property Insurance",
+  "question": "In the grouping of special perils into dry perils, wet perils and sprinkler leakage, which is a wet peril?",
+  "options": {
+   "A": "Impact",
+   "B": "Aircraft",
+   "C": "Earthquake",
+   "D": "Burst pipes"
+  },
+  "answer": "D",
+  "explanation": "Wet perils include storm, flood and burst pipes. Aircraft, impact and earthquake are dry perils."
+ },
+ {
+  "id": "INS303-033",
+  "topic": "3. Types of Property Insurance",
+  "question": "Under the traditional definition used in fire policies (and in Nigerian criminal law), a riot requires at least:",
+  "options": {
+   "A": "Ten persons",
+   "B": "Fifty persons",
+   "C": "Two persons",
+   "D": "Three persons"
+  },
+  "answer": "D",
+  "explanation": "Under the traditional definition, a riot is a disturbance by three or more persons with a common purpose, using force in a way that alarms a person of reasonable firmness. In the UK the Public Order Act 1986 now requires 12 or more for riot."
+ },
+ {
+  "id": "INS303-034",
+  "topic": "3. Types of Property Insurance",
+  "question": "A business theft (burglary) policy normally requires that the theft involve:",
+  "options": {
+   "A": "A loss of more than ₦1,000,000",
+   "B": "Shoplifting during opening hours",
+   "C": "Forcible and violent entry or exit",
+   "D": "Dishonesty by one of the employees"
+  },
+  "answer": "C",
+  "explanation": "Business theft cover applies to theft involving forcible and violent entry or exit. Shoplifting and theft by employees without forcible entry are excluded."
+ },
+ {
+  "id": "INS303-035",
+  "topic": "3. Types of Property Insurance",
+  "question": "A policy that covers all loss or damage except what is specifically excluded is a(n):",
+  "options": {
+   "A": "Valued policy",
+   "B": "Named-perils policy",
+   "C": "First loss policy",
+   "D": "All risks policy"
+  },
+  "answer": "D",
+  "explanation": "An all risks policy covers everything not excluded; a named-perils policy covers only the listed perils."
+ },
+ {
+  "id": "INS303-036",
+  "topic": "3. Types of Property Insurance",
+  "question": "In engineering insurance, 'collapse' of a boiler means:",
+  "options": {
+   "A": "Sudden and violent rending of the plant by force of internal pressure",
+   "B": "Fire breaking out inside the boiler furnace",
+   "C": "Sudden, dangerous distortion from crushing steam or fluid pressure",
+   "D": "Slow corrosion and wear of the boiler shell over time"
+  },
+  "answer": "C",
+  "explanation": "Collapse is sudden and dangerous distortion from crushing stress; explosion is sudden and violent rending by internal pressure."
+ },
+ {
+  "id": "INS303-037",
+  "topic": "3. Types of Property Insurance",
+  "question": "Contractors' All Risks (CAR) insurance mainly covers:",
+  "options": {
+   "A": "Contract works, plant and third-party liability",
+   "B": "Aircraft and their passengers in flight",
+   "C": "Bad debts owed by the project's clients",
+   "D": "Dishonesty of the contractor's employees"
+  },
+  "answer": "A",
+  "explanation": "CAR covers construction projects for damage to the works, materials and plant during the project, with third-party liability."
+ },
+ {
+  "id": "INS303-038",
+  "topic": "3. Types of Property Insurance",
+  "question": "In marine insurance, 'freight' refers to:",
+  "options": {
+   "A": "The ship itself, including its hull and machinery",
+   "B": "The carrier's earnings for carrying goods",
+   "C": "The goods carried on board the ship",
+   "D": "The wages paid to the ship's crew"
+  },
+  "answer": "B",
+  "explanation": "Freight is the carrier's earnings for carrying the goods; hull is the ship and cargo is the goods."
+ },
+ {
+  "id": "INS303-039",
+  "topic": "3. Types of Property Insurance",
+  "question": "A named-peril hail policy has a sum insured of ₦10,000,000. Half the field has no damage and half has 40% damage. With a deductible of 5% of the sum insured, the indemnity is:",
+  "options": {
+   "A": "₦1,800,000",
+   "B": "₦1,500,000",
+   "C": "₦2,000,000",
+   "D": "₦3,500,000"
+  },
+  "answer": "B",
+  "explanation": "Damage = 0.5 × 0% + 0.5 × 40% = 20%, so the loss is ₦2,000,000. Less 5% of the sum insured (₦500,000) gives ₦1,500,000. ₦1,800,000 would be the answer with a deductible of 10% of the loss."
+ },
+ {
+  "id": "INS303-040",
+  "topic": "3. Types of Property Insurance",
+  "question": "Under a multiple peril crop policy, the guaranteed yield is 7 tonnes/ha, the actual yield 3.5 tonnes/ha, the price ₦100,000 per tonne and the area 100 hectares. The indemnity is:",
+  "options": {
+   "A": "₦3,500,000",
+   "B": "₦70,000,000",
+   "C": "₦0",
+   "D": "₦35,000,000"
+  },
+  "answer": "D",
+  "explanation": "Indemnity = (guaranteed − actual yield) × price × area = (7 − 3.5) × ₦100,000 × 100 = ₦35,000,000."
+ },
+ {
+  "id": "INS303-041",
+  "topic": "3. Types of Property Insurance",
+  "question": "An agricultural insurance product that pays according to measured rainfall rather than the actual loss on the farm is:",
+  "options": {
+   "A": "Crop revenue insurance",
+   "B": "Multiple peril crop insurance",
+   "C": "Named peril insurance",
+   "D": "Index-based insurance"
+  },
+  "answer": "D",
+  "explanation": "Index-based insurance pays by an index (rainfall, temperature, area yield) highly correlated with losses and outside the insured's control."
+ },
+ {
+  "id": "INS303-042",
+  "topic": "3. Types of Property Insurance",
+  "question": "A householders (contents) policy, as distinct from a homeowners policy, typically:",
+  "options": {
+   "A": "Covers only the motor vehicles kept at home",
+   "B": "Covers contents and liability, not the building",
+   "C": "Covers business interruption losses for shops and offices",
+   "D": "Covers the building only, not its contents"
+  },
+  "answer": "B",
+  "explanation": "Householders cover is for contents and liability without building cover, so it suits tenants. Homeowners cover adds the building."
+ },
+ {
+  "id": "INS303-043",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "Business interruption insurance pays for:",
+  "options": {
+   "A": "Money stolen through employee dishonesty",
+   "B": "Bad debts from customers who become insolvent",
+   "C": "Physical damage to the building and machinery",
+   "D": "Loss of gross profit and increased cost of working"
+  },
+  "answer": "D",
+  "explanation": "BI pays the loss of gross profit from reduced turnover plus increased cost of working, less savings. The physical damage is a material damage claim."
+ },
+ {
+  "id": "INS303-044",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "The material damage proviso in a business interruption policy requires that:",
+  "options": {
+   "A": "The business must have made a profit in each of the last three years",
+   "B": "The physical damage must cost more than ₦1 million to repair",
+   "C": "The damage is insured and the insurer has paid or admitted liability",
+   "D": "The insured must close the business for at least a year"
+  },
+  "answer": "C",
+  "explanation": "BI pays only if there is a valid material damage claim, so the property is insured and can be restored."
+ },
+ {
+  "id": "INS303-045",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "Turnover ₦120m, opening stock ₦10m, closing stock ₦12m, purchases ₦80m and other uninsured working expenses ₦6m. Gross profit on the difference basis is:",
+  "options": {
+   "A": "₦46m",
+   "B": "₦40m",
+   "C": "₦36m",
+   "D": "₦30m"
+  },
+  "answer": "C",
+  "explanation": "Gross profit = turnover + closing stock − opening stock − uninsured working expenses = ₦120m + ₦12m − ₦10m − ₦86m = ₦36m."
+ },
+ {
+  "id": "INS303-046",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "In business interruption insurance, the indemnity period:",
+  "options": {
+   "A": "Starts at the beginning of the insured's financial year and lasts twelve months",
+   "B": "Lasts from the damage until the insurer finally pays the claim",
+   "C": "Is always the same as the policy period stated in the schedule",
+   "D": "Runs from the damage until results recover, capped by the maximum period"
+  },
+  "answer": "D",
+  "explanation": "The indemnity period runs from the date of damage until trading results recover, but not beyond the maximum indemnity period chosen."
+ },
+ {
+  "id": "INS303-047",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "If the maximum indemnity period of a BI policy is 24 months, the sum insured should be about:",
+  "options": {
+   "A": "The annual turnover",
+   "B": "Twice the annual gross profit",
+   "C": "The annual gross profit",
+   "D": "Half the annual gross profit"
+  },
+  "answer": "B",
+  "explanation": "When the maximum indemnity period exceeds 12 months, the sum insured is the annual gross profit multiplied in proportion: 24 months means twice the annual figure."
+ },
+ {
+  "id": "INS303-048",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "'Standard turnover' in a BI policy means turnover:",
+  "options": {
+   "A": "In the matching period of the 12 months following the damage",
+   "B": "Budgeted for the next financial year by management",
+   "C": "In the insured's best ever trading year on record",
+   "D": "In the matching period of the 12 months before the damage"
+  },
+  "answer": "D",
+  "explanation": "Standard turnover is the turnover in the matching period of the previous 12 months, adjusted for trend by the other circumstances clause."
+ },
+ {
+  "id": "INS303-049",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "A fidelity guarantee policy covering all employees without naming them, up to a total limit, is a:",
+  "options": {
+   "A": "Blanket policy",
+   "B": "Positions policy",
+   "C": "Individual policy",
+   "D": "Collective policy"
+  },
+  "answer": "A",
+  "explanation": "A blanket policy covers all employees, unnamed, up to a total limit. A positions policy covers whoever holds stated posts."
+ },
+ {
+  "id": "INS303-050",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "Under a fidelity guarantee policy, cover on a particular employee usually:",
+  "options": {
+   "A": "Ends once the employer discovers any dishonesty by him",
+   "B": "Continues as before even after dishonesty is discovered",
+   "C": "Doubles automatically after the first claim is paid",
+   "D": "Applies only to his first year of employment"
+  },
+  "answer": "A",
+  "explanation": "Cover on an employee ends from the discovery of dishonesty by him, so the employer cannot knowingly keep a dishonest person insured."
+ },
+ {
+  "id": "INS303-051",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "Trade credit insurance protects a seller against:",
+  "options": {
+   "A": "The buyer not paying because of insolvency or protracted default",
+   "B": "Theft of goods or money by the seller's own employees",
+   "C": "Fire damage to stock held in the seller's warehouse",
+   "D": "A contractor's failure to finish a project on time and to standard"
+  },
+  "answer": "A",
+  "explanation": "Credit insurance covers trade debts unpaid because the buyer is insolvent or defaults for a long time."
+ },
+ {
+  "id": "INS303-052",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "In a surety bond, the party who must perform the obligation is the:",
+  "options": {
+   "A": "Reinsurer",
+   "B": "Principal",
+   "C": "Surety",
+   "D": "Obligee"
+  },
+  "answer": "B",
+  "explanation": "The principal (e.g. the contractor) must perform; the obligee is protected; the surety guarantees performance."
+ },
+ {
+  "id": "INS303-053",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "A bond guaranteeing that a winning bidder will sign the contract is a:",
+  "options": {
+   "A": "Payment bond",
+   "B": "Advance payment bond",
+   "C": "Bid (tender) bond",
+   "D": "Performance bond"
+  },
+  "answer": "C",
+  "explanation": "A bid bond guarantees the bidder will enter into the contract if awarded the job."
+ },
+ {
+  "id": "INS303-054",
+  "topic": "4. Types of Pecuniary Insurance",
+  "question": "One way a surety bond differs from ordinary insurance is that:",
+  "options": {
+   "A": "It covers only fire damage to the principal's property",
+   "B": "The surety expects many losses and prices for them",
+   "C": "The surety can recover what it pays from the principal",
+   "D": "It has only two parties, the insurer and the insured"
+  },
+  "answer": "C",
+  "explanation": "A bond has three parties and the surety has a right of recourse against the principal, who must reimburse it. The surety does not expect losses."
+ },
+ {
+  "id": "INS303-055",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "The part of a policy that personalises it, showing the insured's name, period, property, sums insured and premium, is the:",
+  "options": {
+   "A": "Exclusions",
+   "B": "Insuring agreement",
+   "C": "Conditions",
+   "D": "Declarations (schedule)"
+  },
+  "answer": "D",
+  "explanation": "The declarations or schedule personalise the policy. The insuring agreement states the insurer's promise."
+ },
+ {
+  "id": "INS303-056",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "A requirement to give prompt notice of a loss before the insurer will pay is a:",
+  "options": {
+   "A": "Condition subsequent",
+   "B": "Condition precedent to liability",
+   "C": "Recital clause",
+   "D": "Condition precedent to the contract"
+  },
+  "answer": "B",
+  "explanation": "Conditions precedent to liability must be met before a claim is paid. Conditions precedent to the contract apply before cover starts; conditions subsequent apply while it runs."
+ },
+ {
+  "id": "INS303-057",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "Under a fire policy, the insured must normally deliver a written claim within:",
+  "options": {
+   "A": "60 days",
+   "B": "7 days",
+   "C": "30 days",
+   "D": "12 months"
+  },
+  "answer": "C",
+  "explanation": "The claims condition requires a written claim, with details and other insurances, within 30 days of the loss."
+ },
+ {
+  "id": "INS303-058",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "Under the reinstatement memorandum, average applies only if the sum insured is below what percentage of the reinstatement value at the time of reinstatement?",
+  "options": {
+   "A": "85%",
+   "B": "75%",
+   "C": "100%",
+   "D": "50%"
+  },
+  "answer": "A",
+  "explanation": "Under the reinstatement memorandum average applies only when the sum insured is less than 85% of the full reinstatement value at the time of reinstatement."
+ },
+ {
+  "id": "INS303-059",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "A building with a reinstatement value of ₦200,000,000 is insured under a reinstatement memorandum for ₦160,000,000. A loss costs ₦20,000,000 to reinstate. The amount payable is:",
+  "options": {
+   "A": "₦15,000,000",
+   "B": "₦16,000,000",
+   "C": "₦20,000,000",
+   "D": "₦17,000,000"
+  },
+  "answer": "B",
+  "explanation": "160 ÷ 200 = 80%, which is below 85%, so average applies: 160 ÷ 200 × ₦20,000,000 = ₦16,000,000."
+ },
+ {
+  "id": "INS303-060",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "A first loss policy is best described as:",
+  "options": {
+   "A": "A policy with no excess on any claim",
+   "B": "A policy that pays the first claim only",
+   "C": "An agreed under-insurance below full value",
+   "D": "An agreed over-insurance above full value"
+  },
+  "answer": "C",
+  "explanation": "First loss is an agreed under-insurance: the sum insured is less than full value by agreement, and the full value is also declared. It is common in theft insurance."
+ },
+ {
+  "id": "INS303-061",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "A valued (agreed value) policy is typically used for:",
+  "options": {
+   "A": "Motor fleets",
+   "B": "Works of art and jewellery",
+   "C": "Stock in trade",
+   "D": "Buildings under construction"
+  },
+  "answer": "B",
+  "explanation": "Valued policies agree the value at inception, which suits items hard to value after loss, such as paintings, jewellery and heirlooms."
+ },
+ {
+  "id": "INS303-062",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "A stock declaration policy has a sum insured of ₦50,000,000 at 0.25%, with a 75% provisional premium. The average of the declarations is ₦34,000,000. The return premium is:",
+  "options": {
+   "A": "₦85,000",
+   "B": "₦8,750",
+   "C": "₦93,750",
+   "D": "₦31,250"
+  },
+  "answer": "B",
+  "explanation": "Provisional premium = ₦50,000,000 × 0.25% × 75% = ₦93,750. Earned premium = ₦34,000,000 × 0.25% = ₦85,000. Return = ₦93,750 − ₦85,000 = ₦8,750."
+ },
+ {
+  "id": "INS303-063",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "A clause that automatically increases stock cover during peak trading months, such as November and December, is a:",
+  "options": {
+   "A": "Purchaser's interest clause",
+   "B": "Contract price clause",
+   "C": "Long-term agreement",
+   "D": "Seasonal increase clause"
+  },
+  "answer": "D",
+  "explanation": "Seasonal increase gives higher stock cover in peak months for pro rata extra premium."
+ },
+ {
+  "id": "INS303-064",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "Under a valuation-linked scheme, a building's base value is ₦1,000,000 and compound inflation provisions are 20%, 25% and 20%. The sum insured is:",
+  "options": {
+   "A": "₦1,700,000",
+   "B": "₦2,000,000",
+   "C": "₦1,650,000",
+   "D": "₦1,800,000"
+  },
+  "answer": "D",
+  "explanation": "Provisions: 20% × ₦1,000,000 = ₦200,000; 25% × ₦1,200,000 = ₦300,000; 20% × ₦1,500,000 = ₦300,000. Sum insured = ₦1,800,000. ₦1,650,000 adds the simple percentages without compounding."
+ },
+ {
+  "id": "INS303-065",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "Buildings in the course of erection are usually insured for the full completed value, with premium charged on:",
+  "options": {
+   "A": "Twice the completed value for the contract term",
+   "B": "The value of the land for the contract term",
+   "C": "Half the completed value for the contract term",
+   "D": "The contractor's expected profit on the contract"
+  },
+  "answer": "C",
+  "explanation": "The sum insured is the full completed value but the premium is charged on half of it, reflecting the value growing during construction."
+ },
+ {
+  "id": "INS303-066",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "The rule that an ambiguity in a policy is interpreted against the party who drafted it is:",
+  "options": {
+   "A": "Plain meaning",
+   "B": "Contra proferentem",
+   "C": "Ejusdem generis",
+   "D": "Proximate cause"
+  },
+  "answer": "B",
+  "explanation": "Contra proferentem reads ambiguity against the drafter, usually the insurer, so in the insured's favour."
+ },
+ {
+  "id": "INS303-067",
+  "topic": "5. Policy Structure and Documentation",
+  "question": "Under the rules of interpretation, where typed or handwritten words conflict with printed words in a policy:",
+  "options": {
+   "A": "The standard printed words prevail",
+   "B": "The insurer chooses which words apply",
+   "C": "The whole policy becomes void at once",
+   "D": "The typed or handwritten words prevail"
+  },
+  "answer": "D",
+  "explanation": "Written or typed words override printed words because they show the parties' specific intention."
+ },
+ {
+  "id": "INS303-068",
+  "topic": "6. Underwriting and Premium Determination",
+  "question": "The term 'underwriter' comes from:",
+  "options": {
+   "A": "The underwriting of new company shares issued on the stock exchange",
+   "B": "Insurers writing the premium under the policy number",
+   "C": "17th-century people who wrote their names under marine contracts",
+   "D": "The name of the government licence issued to insurers"
+  },
+  "answer": "C",
+  "explanation": "Individuals who accepted proportions of marine risks wrote their names under the contract wording, so they became known as underwriters."
+ },
+ {
+  "id": "INS303-069",
+  "topic": "6. Underwriting and Premium Determination",
+  "question": "When an underwriter accepts a high risk but charges a higher premium, limits benefits or adds exclusions, the risk is treated as:",
+  "options": {
+   "A": "Rejected",
+   "B": "Substandard",
+   "C": "Standard",
+   "D": "Preferred"
+  },
+  "answer": "B",
+  "explanation": "Substandard risks are accepted on special terms: higher premium, limited benefits or exclusions."
+ },
+ {
+  "id": "INS303-070",
+  "topic": "6. Underwriting and Premium Determination",
+  "question": "Refusing cover or charging more purely because of a geographic area is called:",
+  "options": {
+   "A": "Retrocession",
+   "B": "Subrogation",
+   "C": "Experience rating",
+   "D": "Redlining"
+  },
+  "answer": "D",
+  "explanation": "Redlining is geographic discrimination in rates or availability of cover; some regulators frown on it."
+ },
+ {
+  "id": "INS303-071",
+  "topic": "6. Underwriting and Premium Determination",
+  "question": "In assessing a fire risk, a restaurant with grills and ovens compared with an office building is likely to be rated:",
+  "options": {
+   "A": "Free of charge",
+   "B": "Higher, because of its more hazardous occupancy",
+   "C": "The same, because occupancy does not matter",
+   "D": "Lower, because restaurants are busy"
+  },
+  "answer": "B",
+  "explanation": "Occupancy affects the fire rating: cooking equipment makes a restaurant more hazardous than an office."
+ },
+ {
+  "id": "INS303-072",
+  "topic": "6. Underwriting and Premium Determination",
+  "question": "A factory is insured for ₦250,000,000 at a rate of 0.15%. The premium is:",
+  "options": {
+   "A": "₦37,500,000",
+   "B": "₦375,000",
+   "C": "₦3,750,000",
+   "D": "₦37,500"
+  },
+  "answer": "B",
+  "explanation": "Premium = rate × sum insured = ₦250,000,000 × 0.15 ÷ 100 = ₦375,000."
+ },
+ {
+  "id": "INS303-073",
+  "topic": "6. Underwriting and Premium Determination",
+  "question": "The factory premium of ₦375,000 receives a 20% discount for approved fire-fighting appliances. The premium payable is:",
+  "options": {
+   "A": "₦450,000",
+   "B": "₦75,000",
+   "C": "₦300,000",
+   "D": "₦355,000"
+  },
+  "answer": "C",
+  "explanation": "Discounted premium = ₦375,000 × (1 − 0.20) = ₦300,000. ₦450,000 would be a 20% loading."
+ },
+ {
+  "id": "INS303-074",
+  "topic": "6. Underwriting and Premium Determination",
+  "question": "2,000 shops are insured. Expected claims are 40, averaging ₦1,500,000. If expenses and profit take 25% of the gross premium, the gross premium per shop is:",
+  "options": {
+   "A": "₦60,000",
+   "B": "₦30,000",
+   "C": "₦40,000",
+   "D": "₦37,500"
+  },
+  "answer": "C",
+  "explanation": "Pure premium = (40 × ₦1,500,000) ÷ 2,000 = ₦30,000. Gross = ₦30,000 ÷ 0.75 = ₦40,000. ₦37,500 wrongly adds 25% to the pure premium."
+ },
+ {
+  "id": "INS303-075",
+  "topic": "6. Underwriting and Premium Determination",
+  "question": "Using credibility theory with Z = 0.4, an insured's own experience rate of 0.5% and a class rate of 0.3%, the credibility-weighted rate is:",
+  "options": {
+   "A": "0.32%",
+   "B": "0.40%",
+   "C": "0.42%",
+   "D": "0.38%"
+  },
+  "answer": "D",
+  "explanation": "Rate = Z × own + (1 − Z) × class = 0.4 × 0.5% + 0.6 × 0.3% = 0.20% + 0.18% = 0.38%."
+ },
+ {
+  "id": "INS303-076",
+  "topic": "6. Underwriting and Premium Determination",
+  "question": "The loss ratio is:",
+  "options": {
+   "A": "Premiums earned ÷ claims incurred",
+   "B": "Profit ÷ claims",
+   "C": "Expenses ÷ premiums",
+   "D": "Claims incurred ÷ premiums earned"
+  },
+  "answer": "D",
+  "explanation": "Loss ratio = claims incurred ÷ premiums earned; 65% means ₦65 of claims for every ₦100 of premium."
+ },
+ {
+  "id": "INS303-077",
+  "topic": "6. Underwriting and Premium Determination",
+  "question": "Catastrophe models are used mainly to estimate:",
+  "options": {
+   "A": "The probable maximum loss (PML) from extreme events",
+   "B": "Agents' commission on new business written",
+   "C": "The average time taken to settle routine claims",
+   "D": "Staff salaries and bonuses for the next year"
+  },
+  "answer": "A",
+  "explanation": "Catastrophe models simulate disasters and estimate potential losses, including the PML."
+ },
+ {
+  "id": "INS303-078",
+  "topic": "6. Underwriting and Premium Determination",
+  "question": "A technique that runs thousands of random scenarios to measure the uncertainty of future losses is:",
+  "options": {
+   "A": "Quota share",
+   "B": "Experience rating",
+   "C": "Redlining",
+   "D": "Monte Carlo simulation"
+  },
+  "answer": "D",
+  "explanation": "Monte Carlo simulation uses random sampling to model many possible loss outcomes."
+ },
+ {
+  "id": "INS303-079",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "Under NIIRA 2025, an admitted claim must be settled within:",
+  "options": {
+   "A": "60 days of notification",
+   "B": "90 days of the claim form",
+   "C": "30 days of the loss",
+   "D": "12 months of the loss"
+  },
+  "answer": "A",
+  "explanation": "NIIRA 2025 requires an admitted claim to be settled within 60 days of notification, with penalties for delay."
+ },
+ {
+  "id": "INS303-080",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "The basis of indemnity for a retailer's stock destroyed by fire is normally:",
+  "options": {
+   "A": "The selling price",
+   "B": "The insurer's estimate of profit",
+   "C": "The price the retailer hoped to get for the stock next year",
+   "D": "The cost (wholesale) price, less trade discounts"
+  },
+  "answer": "D",
+  "explanation": "Retailer's stock is settled at cost price from invoices, not selling price, because a fire policy does not indemnify profit."
+ },
+ {
+  "id": "INS303-081",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "For a manufacturer's unsold finished goods, the basis of indemnity is:",
+  "options": {
+   "A": "Replacement cost plus the manufacturer's profit",
+   "B": "Raw material cost only, excluding labour",
+   "C": "Cost of production, or market value if lower",
+   "D": "The full selling price charged to customers"
+  },
+  "answer": "C",
+  "explanation": "Manufacturer's stock is valued at cost of production (materials, labour, overheads), or market value if that is lower."
+ },
+ {
+  "id": "INS303-082",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "A factory worth ₦7,500,000 is insured for ₦5,000,000 subject to pro rata average. A fire causes a loss of ₦3,000,000. The insurer pays:",
+  "options": {
+   "A": "₦5,000,000",
+   "B": "₦2,000,000",
+   "C": "₦1,000,000",
+   "D": "₦3,000,000"
+  },
+  "answer": "B",
+  "explanation": "Payable = (sum insured ÷ value) × loss = 5 ÷ 7.5 × ₦3,000,000 = ₦2,000,000. The insured bears ₦1,000,000."
+ },
+ {
+  "id": "INS303-083",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "Value at risk ₦10,000,000, sum insured ₦8,000,000, loss ₦2,000,000 and excess ₦50,000. Applying average first, the claim payable is:",
+  "options": {
+   "A": "₦1,560,000",
+   "B": "₦1,600,000",
+   "C": "₦1,550,000",
+   "D": "₦1,950,000"
+  },
+  "answer": "C",
+  "explanation": "After average: 0.8 × ₦2,000,000 = ₦1,600,000; less the ₦50,000 excess = ₦1,550,000. ₦1,560,000 wrongly deducts the excess before average."
+ },
+ {
+  "id": "INS303-084",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "The special condition of average (75% condition) applies to:",
+  "options": {
+   "A": "Private dwellings",
+   "B": "Money in transit",
+   "C": "Agricultural produce on farms",
+   "D": "Machinery breakdown"
+  },
+  "answer": "C",
+  "explanation": "The special condition of average applies only to agricultural produce on farms."
+ },
+ {
+  "id": "INS303-085",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "Farm produce worth ₦10,000,000 is insured for ₦6,000,000 under the special condition of average. A loss of ₦3,000,000 occurs. The insurer pays:",
+  "options": {
+   "A": "₦1,800,000",
+   "B": "₦2,250,000",
+   "C": "₦6,000,000",
+   "D": "₦3,000,000"
+  },
+  "answer": "A",
+  "explanation": "6 ÷ 10 = 60%, below 75%, so full pro rata average applies: 0.6 × ₦3,000,000 = ₦1,800,000."
+ },
+ {
+  "id": "INS303-086",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "Farm produce worth ₦10,000,000 is insured for ₦8,000,000 under the special condition of average. A loss of ₦3,000,000 occurs. The insurer pays:",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦2,250,000",
+   "C": "₦8,000,000",
+   "D": "₦2,400,000"
+  },
+  "answer": "A",
+  "explanation": "8 ÷ 10 = 80%, which is at least 75%, so average does not apply and the ₦3,000,000 loss is paid in full (it is within the sum insured). ₦2,400,000 wrongly applies pro rata average."
+ },
+ {
+  "id": "INS303-087",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "Livestock insured for ₦150,000 in total is worth ₦250,000, with a limit of ₦5,000 per animal. An animal worth ₦12,000 dies in a fire. The insurer pays:",
+  "options": {
+   "A": "₦12,000",
+   "B": "₦7,200",
+   "C": "₦3,000",
+   "D": "₦5,000"
+  },
+  "answer": "D",
+  "explanation": "Average would give 150 ÷ 250 × ₦12,000 = ₦7,200, but the per-animal limit of ₦5,000 caps the payment, so ₦5,000 is paid."
+ },
+ {
+  "id": "INS303-088",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "Under the two conditions of average, where a specific policy and a more general policy cover the same property:",
+  "options": {
+   "A": "The more specific policy pays first; the general one pays any balance",
+   "B": "Neither policy pays, because the covers overlap",
+   "C": "Both policies pay equally, regardless of their cover",
+   "D": "The more general policy pays first; the specific one pays any balance"
+  },
+  "answer": "A",
+  "explanation": "Condition 2 makes the more specific policy pay first; the general policy pays what remains, subject to pro rata average (condition 1)."
+ },
+ {
+  "id": "INS303-089",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "Policy 1 covers building A (worth ₦1,000,000) for ₦1,000,000. Policy 2 covers A and B for ₦1,000,000; B is worth ₦1,500,000. A loss of ₦500,000 occurs in building B. Under the two conditions of average, Policy 2 pays about:",
+  "options": {
+   "A": "₦333,333",
+   "B": "₦1,000,000",
+   "C": "₦500,000",
+   "D": "₦200,000"
+  },
+  "answer": "A",
+  "explanation": "Policy 1 does not cover B. Policy 2 protects ₦2,500,000 − ₦1,000,000 (already fully covered by Policy 1) = ₦1,500,000, so it pays 1 ÷ 1.5 × ₦500,000 ≈ ₦333,333. ₦200,000 wrongly uses the full ₦2,500,000."
+ },
+ {
+  "id": "INS303-090",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "Once an insurer has elected to reinstate a damaged building, it:",
+  "options": {
+   "A": "Can apply average to reduce its cost",
+   "B": "Is bound by its election even if reinstatement becomes more expensive",
+   "C": "Can still switch to a cash payment if reinstatement becomes much dearer",
+   "D": "Is not liable for bad workmanship"
+  },
+  "answer": "B",
+  "explanation": "Having elected to reinstate, the insurer must perform or pay damages, even if it becomes dearer (Brown v Royal Insurance, 1859); average cannot then be applied."
+ },
+ {
+  "id": "INS303-091",
+  "topic": "7. Claims Management in Property Insurance",
+  "question": "Which is a typical red flag for possible property claims fraud?",
+  "options": {
+   "A": "A recent large increase in cover just before the loss",
+   "B": "A long claims-free history with the same insurer",
+   "C": "Prompt notice of loss with full and accurate supporting records",
+   "D": "A modest claim supported by genuine invoices"
+  },
+  "answer": "A",
+  "explanation": "A recent increase in cover, financial trouble, late notice and missing records are red flags. The others suggest a genuine claim."
+ },
+ {
+  "id": "INS303-092",
+  "topic": "8. Claims Management in Pecuniary Insurance",
+  "question": "A firm's rate of gross profit is 30%. Turnover in the matching 4 months of last year was ₦40m, with a trend of +10%. Actual turnover in the 4-month indemnity period was ₦14m. The loss of gross profit is:",
+  "options": {
+   "A": "₦13,200,000",
+   "B": "₦30,000,000",
+   "C": "₦9,000,000",
+   "D": "₦7,800,000"
+  },
+  "answer": "C",
+  "explanation": "Standard turnover = ₦40m × 1.10 = ₦44m. Shortage = ₦44m − ₦14m = ₦30m. Loss of gross profit = 30% × ₦30m = ₦9m (₦9,000,000). ₦7,800,000 ignores the trend; ₦30,000,000 is the shortage in turnover, not profit."
+ },
+ {
+  "id": "INS303-093",
+  "topic": "8. Claims Management in Pecuniary Insurance",
+  "question": "Increased cost of working in a BI policy is payable only up to:",
+  "options": {
+   "A": "The sum insured on the buildings under the fire policy",
+   "B": "The insured's total annual wages and salaries bill",
+   "C": "Twice the loss of gross profit for the whole indemnity period",
+   "D": "The gross profit on the turnover the extra spending saved"
+  },
+  "answer": "D",
+  "explanation": "The economic limit: ICOW is paid only up to rate of gross profit × turnover saved by the spending."
+ },
+ {
+  "id": "INS303-094",
+  "topic": "8. Claims Management in Pecuniary Insurance",
+  "question": "With a 30% rate of gross profit, a shop spends ₦2,400,000 on temporary premises, which saves ₦5,000,000 of turnover. The increased cost of working payable is:",
+  "options": {
+   "A": "₦5,000,000",
+   "B": "₦720,000",
+   "C": "₦2,400,000",
+   "D": "₦1,500,000"
+  },
+  "answer": "D",
+  "explanation": "Economic limit = 30% × ₦5,000,000 = ₦1,500,000, which is less than ₦2,400,000 spent, so only ₦1,500,000 is payable."
+ },
+ {
+  "id": "INS303-095",
+  "topic": "8. Claims Management in Pecuniary Insurance",
+  "question": "A BI claim before average is ₦10,800,000. The rate of gross profit is 30% and adjusted annual turnover is ₦132,000,000. The sum insured is ₦33,000,000. The amount payable is:",
+  "options": {
+   "A": "₦33,000,000",
+   "B": "₦8,100,000",
+   "C": "₦9,000,000",
+   "D": "₦10,800,000"
+  },
+  "answer": "C",
+  "explanation": "Gross profit that should be insured = 30% × ₦132m = ₦39.6m. Average = 33 ÷ 39.6 × ₦10,800,000 = ₦9,000,000."
+ },
+ {
+  "id": "INS303-096",
+  "topic": "8. Claims Management in Pecuniary Insurance",
+  "question": "In BI insurance, 'annual turnover' used for average is turnover in:",
+  "options": {
+   "A": "The best of the last five years",
+   "B": "The calendar year of the policy",
+   "C": "The 12 months immediately before the damage",
+   "D": "The indemnity period"
+  },
+  "answer": "C",
+  "explanation": "Annual turnover is turnover in the 12 months immediately before the damage, adjusted for trend."
+ },
+ {
+  "id": "INS303-097",
+  "topic": "8. Claims Management in Pecuniary Insurance",
+  "question": "A cashier guaranteed for ₦5,000,000 steals ₦4,500,000. The employer still holds ₦300,000 of his unpaid salary. The fidelity guarantee claim is:",
+  "options": {
+   "A": "₦4,500,000",
+   "B": "₦4,800,000",
+   "C": "₦5,000,000",
+   "D": "₦4,200,000"
+  },
+  "answer": "D",
+  "explanation": "Money due to the dishonest employee held by the employer is deducted: ₦4,500,000 − ₦300,000 = ₦4,200,000, within the ₦5,000,000 guarantee."
+ },
+ {
+  "id": "INS303-098",
+  "topic": "8. Claims Management in Pecuniary Insurance",
+  "question": "Under a fidelity guarantee policy, the insured must notify the insurer:",
+  "options": {
+   "A": "Only at the next renewal, when the premium is reviewed",
+   "B": "As soon as dishonesty is discovered, within the discovery period",
+   "C": "Only after the employee has been tried and convicted in a criminal court",
+   "D": "Within five years of the date the loss actually occurred"
+  },
+  "answer": "B",
+  "explanation": "Fidelity policies require prompt notice on discovery, and losses must be discovered within the policy's discovery period."
+ },
+ {
+  "id": "INS303-099",
+  "topic": "8. Claims Management in Pecuniary Insurance",
+  "question": "The accountants clause in a BI policy provides that:",
+  "options": {
+   "A": "Auditors' certified figures are accepted as prima facie evidence",
+   "B": "No accounts or books are needed to support the claim",
+   "C": "Accountants' fees for negotiating the claim are always paid in full",
+   "D": "The insurer's own accountant decides all claims finally"
+  },
+  "answer": "A",
+  "explanation": "Under the accountants clause, particulars certified by the insured's auditors are prima facie evidence. Fees for producing particulars (not negotiating) are often covered."
+ },
+ {
+  "id": "INS303-100",
+  "topic": "8. Claims Management in Pecuniary Insurance",
+  "question": "Under a credit insurance policy, when a buyer owing a debt becomes insolvent, the insurer:",
+  "options": {
+   "A": "Pays the insured percentage and takes over the right to recover",
+   "B": "Pays twice the debt and leaves recovery to the insured",
+   "C": "Pays nothing, because buyer insolvency is excluded from the cover",
+   "D": "Pays the buyer directly so that it can settle the debt"
+  },
+  "answer": "A",
+  "explanation": "Credit insurers pay the agreed percentage of the insured loss within the credit limit and are subrogated to the insured's right to recover the debt."
+ },
+ {
+  "id": "INS303-101",
+  "topic": "8. Claims Management in Pecuniary Insurance",
+  "question": "When a contractor defaults on a performance bond and the surety pays the obligee, the surety then:",
+  "options": {
+   "A": "Recovers from the principal under its counter-indemnity",
+   "B": "Recovers the payment from the obligee it has paid",
+   "C": "Has no further rights against anyone in the matter",
+   "D": "Claims only from its reinsurer, with no other recovery open to it"
+  },
+  "answer": "A",
+  "explanation": "The surety has a right of recourse and recovers what it paid from the principal."
+ },
+ {
+  "id": "INS303-102",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "The insurer that passes part of its risk to a reinsurer is called the:",
+  "options": {
+   "A": "Broker",
+   "B": "Cedant (ceding company)",
+   "C": "Obligee",
+   "D": "Retrocessionaire"
+  },
+  "answer": "B",
+  "explanation": "The cedant cedes risk to the reinsurer. Retrocession is when a reinsurer itself reinsures."
+ },
+ {
+  "id": "INS303-103",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "When a reinsurer reinsures part of the business it has accepted, this is called:",
+  "options": {
+   "A": "Retrocession",
+   "B": "Co-insurance",
+   "C": "Retention",
+   "D": "Cession"
+  },
+  "answer": "A",
+  "explanation": "Retrocession is reinsurance of a reinsurer's accepted business."
+ },
+ {
+  "id": "INS303-104",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "Reinsurance arranged risk by risk, with each party free to offer or accept, is:",
+  "options": {
+   "A": "Facultative reinsurance",
+   "B": "Stop loss",
+   "C": "Quota share",
+   "D": "Treaty reinsurance"
+  },
+  "answer": "A",
+  "explanation": "Facultative reinsurance deals with one risk at a time, and both sides have a choice. Treaty cessions are automatic."
+ },
+ {
+  "id": "INS303-105",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "Under facultative-obligatory reinsurance:",
+  "options": {
+   "A": "The cedant must cede everything and the reinsurer must accept it",
+   "B": "The reinsurer may choose to accept, but the cedant must cede",
+   "C": "The cedant may choose to cede, but the reinsurer must accept",
+   "D": "Neither party has any obligation to cede or to accept"
+  },
+  "answer": "C",
+  "explanation": "In fac-oblig the cedant has the option, while the reinsurer is obliged to accept."
+ },
+ {
+  "id": "INS303-106",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "Under a 40% quota share treaty, a loss of ₦50,000,000 occurs on a covered policy. The reinsurer pays:",
+  "options": {
+   "A": "₦50,000,000",
+   "B": "₦10,000,000",
+   "C": "₦30,000,000",
+   "D": "₦20,000,000"
+  },
+  "answer": "D",
+  "explanation": "Quota share cedes a fixed share of every loss: 40% × ₦50,000,000 = ₦20,000,000."
+ },
+ {
+  "id": "INS303-107",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "A cedant's line (retention) is ₦100,000,000 and it has a 4-line surplus treaty. Its total capacity per risk is:",
+  "options": {
+   "A": "₦500,000,000",
+   "B": "₦600,000,000",
+   "C": "₦100,000,000",
+   "D": "₦400,000,000"
+  },
+  "answer": "A",
+  "explanation": "Capacity = retention + treaty = ₦100,000,000 + 4 × ₦100,000,000 = ₦500,000,000. ₦400,000,000 is the treaty alone."
+ },
+ {
+  "id": "INS303-108",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "With a ₦100,000,000 line and a 4-line surplus treaty, a ₦350,000,000 risk suffers a ₦70,000,000 loss. The reinsurer pays:",
+  "options": {
+   "A": "₦70,000,000",
+   "B": "₦50,000,000",
+   "C": "₦56,000,000",
+   "D": "₦20,000,000"
+  },
+  "answer": "B",
+  "explanation": "The cedant keeps ₦100m and cedes ₦250m, so the reinsurer's share is 250 ÷ 350. Recovery = 250 ÷ 350 × ₦70,000,000 = ₦50,000,000."
+ },
+ {
+  "id": "INS303-109",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "A risk excess of loss treaty provides ₦750m in excess of ₦250m. A single loss of ₦600m occurs. The reinsurer pays:",
+  "options": {
+   "A": "₦600m",
+   "B": "₦350m",
+   "C": "₦250m",
+   "D": "₦750m"
+  },
+  "answer": "B",
+  "explanation": "The reinsurer pays the loss above the ₦250m retention: ₦600m − ₦250m = ₦350m, which is within the ₦750m limit."
+ },
+ {
+  "id": "INS303-110",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "Under the same ₦750m xs ₦250m treaty, a loss of ₦1,200m occurs. The amount the cedant bears is:",
+  "options": {
+   "A": "₦750m",
+   "B": "₦950m",
+   "C": "₦450m",
+   "D": "₦250m"
+  },
+  "answer": "C",
+  "explanation": "The reinsurer pays its full ₦750m limit. The cedant bears ₦1,200m − ₦750m = ₦450m (its ₦250m retention plus ₦200m above the layer)."
+ },
+ {
+  "id": "INS303-111",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "Reinsurance that protects against the total of many losses arising from one event, such as a flood, is:",
+  "options": {
+   "A": "Facultative reinsurance",
+   "B": "Surplus treaty reinsurance",
+   "C": "Catastrophe excess of loss",
+   "D": "Quota share reinsurance"
+  },
+  "answer": "C",
+  "explanation": "Catastrophe excess of loss covers the aggregate of losses from one event above a retention."
+ },
+ {
+  "id": "INS303-112",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "A stop loss cover pays losses between a 75% and 105% loss ratio. Premium income is ₦1,000m and claims are ₦950m. The reinsurer pays:",
+  "options": {
+   "A": "₦200m",
+   "B": "₦50m",
+   "C": "₦250m",
+   "D": "₦300m"
+  },
+  "answer": "A",
+  "explanation": "The cover attaches at 75% × ₦1,000m = ₦750m. Claims of ₦950m exceed it by ₦200m, which is within the cover up to ₦1,050m."
+ },
+ {
+  "id": "INS303-113",
+  "topic": "9. Reinsurance in Property and Pecuniary Insurance",
+  "question": "A reinsurance layer with a limit of ₦750,000,000 costs ₦30,000,000. The rate on line is:",
+  "options": {
+   "A": "2.5%",
+   "B": "25%",
+   "C": "40%",
+   "D": "4%"
+  },
+  "answer": "D",
+  "explanation": "Rate on line = premium ÷ limit = ₦30m ÷ ₦750m = 4%."
+ },
+ {
+  "id": "INS303-114",
+  "topic": "10. Legal and Regulatory Frameworks",
+  "question": "The main regulator of the Nigerian insurance industry is the:",
+  "options": {
+   "A": "National Insurance Commission (NAICOM)",
+   "B": "Central Bank of Nigeria",
+   "C": "Securities and Exchange Commission",
+   "D": "Corporate Affairs Commission"
+  },
+  "answer": "A",
+  "explanation": "NAICOM licenses insurers and supervises solvency, market conduct, reinsurance arrangements and products. The SEC regulates listed insurers on the capital market."
+ },
+ {
+  "id": "INS303-115",
+  "topic": "10. Legal and Regulatory Frameworks",
+  "question": "Under NIIRA 2025, the minimum capital for a non-life insurer is:",
+  "options": {
+   "A": "₦25 billion",
+   "B": "₦15 billion",
+   "C": "₦10 billion",
+   "D": "₦35 billion"
+  },
+  "answer": "B",
+  "explanation": "NIIRA 2025 sets ₦15 billion for non-life (or NAICOM's risk-based capital if higher). ₦10 billion is for life and ₦25 billion for a composite."
+ },
+ {
+  "id": "INS303-116",
+  "topic": "10. Legal and Regulatory Frameworks",
+  "question": "Under NIIRA 2025, public buildings must be insured against:",
+  "options": {
+   "A": "Collapse, fire, earthquake, storm and flood",
+   "B": "Theft, burglary and malicious damage only",
+   "C": "Motor accidents and third-party injury",
+   "D": "Business interruption and loss of rent"
+  },
+  "answer": "A",
+  "explanation": "NIIRA 2025 requires public buildings to be insured against collapse, fire, earthquake, storm and flood (and other risks NAICOM may name)."
+ },
+ {
+  "id": "INS303-117",
+  "topic": "10. Legal and Regulatory Frameworks",
+  "question": "Under NIIRA 2025, before constructing a building of more than one floor, the owner or contractor must take out:",
+  "options": {
+   "A": "Marine cargo insurance on imported building materials",
+   "B": "Fidelity guarantee insurance against dishonesty by site staff and managers",
+   "C": "Liability insurance for injury or death to site workers and the public",
+   "D": "Credit insurance against non-payment by the building's buyers"
+  },
+  "answer": "C",
+  "explanation": "NIIRA 2025 requires anyone constructing a building of more than one floor to insure his liability for construction risks caused by negligence that result in bodily injury or loss of life to workers on site or members of the public, taken out as soon as the building plan is approved. Fidelity, credit and marine cargo insurance are not required by this rule."
+ },
+ {
+  "id": "INS303-118",
+  "topic": "10. Legal and Regulatory Frameworks",
+  "question": "The Insurance Act 2003:",
+  "options": {
+   "A": "Was replaced by NIIRA 2025",
+   "B": "Was replaced by the NAICOM Act",
+   "C": "Is still the main insurance law",
+   "D": "Applies only to life insurance"
+  },
+  "answer": "A",
+  "explanation": "NIIRA 2025 replaced the Insurance Act 2003, so older section references to the 2003 Act are no longer current."
+ },
+ {
+  "id": "INS303-119",
+  "topic": "10. Legal and Regulatory Frameworks",
+  "question": "Which body protects consumers against misleading advertising and unfair contract terms across sectors in Nigeria?",
+  "options": {
+   "A": "CAC",
+   "B": "NDIC",
+   "C": "FRC",
+   "D": "FCCPC"
+  },
+  "answer": "D",
+  "explanation": "The Federal Competition and Consumer Protection Commission (FCCPC) enforces consumer protection law against misleading advertising and unfair terms."
+ },
+ {
+  "id": "INS303-120",
+  "topic": "10. Legal and Regulatory Frameworks",
+  "question": "Which is NOT a principle of fair claims handling?",
+  "options": {
+   "A": "Fair, impartial investigation",
+   "B": "Prompt acknowledgement of claims",
+   "C": "Written reasons given when a claim is declined",
+   "D": "Delaying payment to earn investment income"
+  },
+  "answer": "D",
+  "explanation": "Fair claims practice requires prompt acknowledgement, fair investigation, timely payment and written reasons for decline. Deliberate delay is unfair."
+ },
+ {
+  "id": "INS303-121",
+  "topic": "10. Legal and Regulatory Frameworks",
+  "question": "Insurers' duty to identify customers and report suspicious transactions is part of:",
+  "options": {
+   "A": "Risk-based pricing of premiums by insurers",
+   "B": "The pro rata condition of average",
+   "C": "Anti-money laundering (AML) and KYC rules",
+   "D": "The principle of subrogation after a claim"
+  },
+  "answer": "C",
+  "explanation": "AML and KYC rules require customer identification and reporting of suspicious transactions."
+ },
+ {
+  "id": "INS303-122",
+  "topic": "10. Legal and Regulatory Frameworks",
+  "question": "A broker or loss assessor who has links with the claimant faces an ethical problem of:",
+  "options": {
+   "A": "Contribution",
+   "B": "Moral hazard",
+   "C": "Conflict of interest",
+   "D": "Adverse selection"
+  },
+  "answer": "C",
+  "explanation": "Links to one side create a conflict of interest, one of the common ethical dilemmas in property and pecuniary insurance."
+ },
+ {
+  "id": "INS303-123",
+  "topic": "10. Legal and Regulatory Frameworks",
+  "question": "Matching capital and supervision to each insurer's risk profile is called:",
+  "options": {
+   "A": "Risk-based supervision",
+   "B": "Co-insurance",
+   "C": "Redlining",
+   "D": "Experience rating"
+  },
+  "answer": "A",
+  "explanation": "Risk-based supervision matches capital and supervisory attention to an insurer's risk profile."
+ },
+ {
+  "id": "INS303-124",
+  "topic": "11. Emerging Issues in Property and Pecuniary Insurance",
+  "question": "Which is an effect of climate change on property insurance?",
+  "options": {
+   "A": "Higher premiums and possible withdrawal of cover in high-risk areas",
+   "B": "Lower premiums and deductibles for coastal property",
+   "C": "No change at all in reinsurance terms or in catastrophe pricing models",
+   "D": "Fewer floods and storms in most parts of the world"
+  },
+  "answer": "A",
+  "explanation": "More frequent and severe catastrophes lead to higher premiums and deductibles, reinsurer pressure and withdrawal of cover in very high-risk zones."
+ },
+ {
+  "id": "INS303-125",
+  "topic": "11. Emerging Issues in Property and Pecuniary Insurance",
+  "question": "Parametric insurance pays:",
+  "options": {
+   "A": "Only after a court has given judgment on the loss",
+   "B": "The exact loss measured on site by an adjuster",
+   "C": "A pre-agreed amount once a measured trigger is reached",
+   "D": "Only for cyber losses after a data breach"
+  },
+  "answer": "C",
+  "explanation": "Parametric (index) insurance pays a pre-agreed amount once the trigger is reached, without assessing the actual loss."
+ },
+ {
+  "id": "INS303-126",
+  "topic": "11. Emerging Issues in Property and Pecuniary Insurance",
+  "question": "The main disadvantage of parametric insurance is:",
+  "options": {
+   "A": "Unclear trigger terms that cause disputes",
+   "B": "Basis risk: payout may not match the actual loss",
+   "C": "High claims-handling costs for the insurer",
+   "D": "Slow payment after a long loss adjustment"
+  },
+  "answer": "B",
+  "explanation": "Parametric cover pays fast with low costs and clear terms, but the payout may differ from the real loss (basis risk)."
+ },
+ {
+  "id": "INS303-127",
+  "topic": "11. Emerging Issues in Property and Pecuniary Insurance",
+  "question": "A rainfall index pays ₦50,000 for every millimetre of rain below 100 mm. Actual rainfall is 80 mm. The payout is:",
+  "options": {
+   "A": "₦1,000,000",
+   "B": "₦400,000",
+   "C": "₦4,000,000",
+   "D": "₦5,000,000"
+  },
+  "answer": "A",
+  "explanation": "Payout = (100 − 80) × ₦50,000 = ₦1,000,000, regardless of the farmer's actual loss."
+ },
+ {
+  "id": "INS303-128",
+  "topic": "11. Emerging Issues in Property and Pecuniary Insurance",
+  "question": "'Silent cyber' refers to:",
+  "options": {
+   "A": "Cyber losses not clearly covered or excluded by traditional policies",
+   "B": "Cyber attacks that are never reported to the police or to the regulator",
+   "C": "A cyber policy issued without any premium being charged",
+   "D": "Cyber insurance sold only to banks and fintech firms"
+  },
+  "answer": "A",
+  "explanation": "Silent (non-affirmative) cyber is the ambiguity where traditional policies are silent on cyber losses."
+ },
+ {
+  "id": "INS303-129",
+  "topic": "11. Emerging Issues in Property and Pecuniary Insurance",
+  "question": "Which is a first-party cyber insurance cover?",
+  "options": {
+   "A": "Defence costs for third-party suits",
+   "B": "Regulatory investigations of other firms",
+   "C": "Data recovery and loss of income",
+   "D": "Legal liability to customers"
+  },
+  "answer": "C",
+  "explanation": "First-party covers are the insured's own losses: data recovery, extortion, loss of income and response costs. Liability to customers is third-party."
+ },
+ {
+  "id": "INS303-130",
+  "topic": "11. Emerging Issues in Property and Pecuniary Insurance",
+  "question": "A single attack on a cloud provider that causes losses for many insureds at once illustrates:",
+  "options": {
+   "A": "Accumulation risk",
+   "B": "Adverse selection",
+   "C": "Subrogation",
+   "D": "Average"
+  },
+  "answer": "A",
+  "explanation": "Accumulation risk is the danger of many losses from one systemic event."
+ },
+ {
+  "id": "INS303-131",
+  "topic": "11. Emerging Issues in Property and Pecuniary Insurance",
+  "question": "How does inflation commonly affect property insurance?",
+  "options": {
+   "A": "It makes fixed sums insured inadequate, causing under-insurance",
+   "B": "It lowers claims costs, so insurers can cut premiums",
+   "C": "It steadily reduces rebuilding and replacement costs for insurers over time",
+   "D": "It removes the need to revalue sums insured each year"
+  },
+  "answer": "A",
+  "explanation": "Rising rebuilding costs make old sums insured too low, so partial claims are cut by average unless sums insured are updated."
+ },
+ {
+  "id": "INS303-132",
+  "topic": "11. Emerging Issues in Property and Pecuniary Insurance",
+  "question": "A warehouse insured for ₦100,000,000 now costs ₦150,000,000 to rebuild. If the sum insured is not updated, average reduces each partial claim to:",
+  "options": {
+   "A": "One-third",
+   "B": "One-half",
+   "C": "Three-quarters",
+   "D": "Two-thirds"
+  },
+  "answer": "D",
+  "explanation": "Claim fraction = sum insured ÷ value = 100 ÷ 150 = two-thirds."
+ },
+ {
+  "id": "INS303-133",
+  "topic": "11. Emerging Issues in Property and Pecuniary Insurance",
+  "question": "Insurance sold inside another purchase, such as within a fintech app, is called:",
+  "options": {
+   "A": "Co-insurance",
+   "B": "Embedded insurance",
+   "C": "Retrocession",
+   "D": "Facultative insurance"
+  },
+  "answer": "B",
+  "explanation": "Embedded insurance is cover sold as part of another product or purchase."
+ },
+ {
+  "id": "INS303-134",
+  "topic": "12. Case Studies and Practical Applications",
+  "question": "A warehouse worth ₦40,000,000 is insured for ₦30,000,000. A fire causes an ₦8,000,000 loss and the excess is ₦100,000. The claim payable is:",
+  "options": {
+   "A": "₦5,900,000",
+   "B": "₦6,000,000",
+   "C": "₦5,925,000",
+   "D": "₦7,900,000"
+  },
+  "answer": "A",
+  "explanation": "Average: 30 ÷ 40 × ₦8,000,000 = ₦6,000,000; less the ₦100,000 excess = ₦5,900,000. ₦5,925,000 wrongly deducts the excess before average."
+ },
+ {
+  "id": "INS303-135",
+  "topic": "12. Case Studies and Practical Applications",
+  "question": "A factory's industrial steam boiler explodes and a fire follows. Under a standard fire policy:",
+  "options": {
+   "A": "Neither the explosion nor the fire damage is covered",
+   "B": "Both the explosion damage and the fire damage are covered",
+   "C": "Fire damage is covered, but not the explosion damage",
+   "D": "Explosion damage is covered, but not the fire damage"
+  },
+  "answer": "C",
+  "explanation": "The policy covers fire whether resulting from explosion or otherwise, but only domestic boiler and domestic gas explosions are standard perils, so the concussion damage from an industrial boiler is not covered."
+ },
+ {
+  "id": "INS303-136",
+  "topic": "12. Case Studies and Practical Applications",
+  "question": "Goods vanish from a shop during opening hours with no sign of forced entry. Under a business theft policy the claim:",
+  "options": {
+   "A": "Fails, as theft cover needs forcible entry or exit",
+   "B": "Is paid by the fire insurer instead of the theft insurer",
+   "C": "Is paid at half value, as a compromise settlement",
+   "D": "Is paid in full, since the goods were stolen"
+  },
+  "answer": "A",
+  "explanation": "Business theft cover requires forcible and violent entry or exit and excludes shoplifting."
+ },
+ {
+  "id": "INS303-137",
+  "topic": "12. Case Studies and Practical Applications",
+  "question": "A building is insured under a reinstatement memorandum for ₦180,000,000; its reinstatement value is ₦200,000,000. A partial loss costs ₦30,000,000 to reinstate. The insurer pays:",
+  "options": {
+   "A": "₦18,000,000",
+   "B": "₦30,000,000",
+   "C": "₦25,500,000",
+   "D": "₦27,000,000"
+  },
+  "answer": "B",
+  "explanation": "180 ÷ 200 = 90%, not below 85%, so no average applies, and the full reinstatement cost of ₦30,000,000 is paid without deduction for wear and tear. ₦27,000,000 wrongly applies average."
+ },
+ {
+  "id": "INS303-138",
+  "topic": "12. Case Studies and Practical Applications",
+  "question": "A buyer owing ₦10,000,000 becomes insolvent. The credit insurance policy pays 90% of insured losses. The insured recovers:",
+  "options": {
+   "A": "₦1,000,000",
+   "B": "₦8,000,000",
+   "C": "₦10,000,000",
+   "D": "₦9,000,000"
+  },
+  "answer": "D",
+  "explanation": "90% × ₦10,000,000 = ₦9,000,000; the insured bears the remaining ₦1,000,000."
+ },
+ {
+  "id": "INS303-139",
+  "topic": "12. Case Studies and Practical Applications",
+  "question": "An accountant's fraud is discovered 18 months after he resigned. The fidelity policy requires losses to be discovered within 12 months of the employee leaving. The claim:",
+  "options": {
+   "A": "Succeeds because the fraud happened during employment",
+   "B": "Fails because it was discovered outside the discovery period",
+   "C": "Must be paid by the auditors",
+   "D": "Is paid at half value"
+  },
+  "answer": "B",
+  "explanation": "Fidelity cover depends on discovery within the policy's discovery period; 18 months is outside a 12-month period."
+ },
+ {
+  "id": "INS303-140",
+  "topic": "12. Case Studies and Practical Applications",
+  "question": "The clause that covers architects', surveyors' and consulting engineers' fees needed to reinstate a building is the:",
+  "options": {
+   "A": "Public authorities clause",
+   "B": "Removal of debris clause",
+   "C": "Contract price clause",
+   "D": "Professional fees clause"
+  },
+  "answer": "D",
+  "explanation": "The professional fees clause covers fees needed for reinstatement. The public authorities clause covers the extra cost of meeting building regulations."
+ },
+ {
+  "id": "INS303-141",
+  "topic": "12. Case Studies and Practical Applications",
+  "question": "The extra cost of complying with building regulations and local authority requirements when rebuilding is covered by the:",
+  "options": {
+   "A": "Purchaser's interest clause",
+   "B": "Escalator clause",
+   "C": "Public authorities clause",
+   "D": "Professional fees clause"
+  },
+  "answer": "C",
+  "explanation": "The public authorities clause covers the additional cost of meeting regulations such as development plans and street widening."
+ },
+ {
+  "id": "INS303-142",
+  "topic": "12. Case Studies and Practical Applications",
+  "question": "The removal of debris clause covers:",
+  "options": {
+   "A": "Architects' and surveyors' fees for the rebuilding",
+   "B": "Loss of profit while the damaged site is cleared and rebuilt",
+   "C": "Theft of materials from the site during rebuilding",
+   "D": "Debris removal, demolition and shoring up before rebuilding"
+  },
+  "answer": "D",
+  "explanation": "It covers removing debris, dismantling or demolishing, and shoring up or propping before work can start."
+ },
+ {
+  "id": "INS303-143",
+  "topic": "12. Case Studies and Practical Applications",
+  "question": "In solving a claims case study, which step should come first?",
+  "options": {
+   "A": "Calculate contribution",
+   "B": "Write the conclusion",
+   "C": "Apply the excess",
+   "D": "Establish the facts of the loss"
+  },
+  "answer": "D",
+  "explanation": "Start with the facts, then check cover, exclusions and conditions, proximate cause, measure of loss, adjustments (average then excess), other parties and the conclusion."
+ }
+]

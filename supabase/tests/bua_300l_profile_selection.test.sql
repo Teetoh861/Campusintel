@@ -48,8 +48,8 @@ select is((select array_agg(course_code order by course_code) from selected_cour
 select is((select display_title from selected_courses where course_code = 'BUA303'), 'Management Theory',
   'the profile selects Management Theory under its distinct BUA303 identity');
 select is((select array_agg(course_code order by course_code) from selected_courses where repository_course_id is not null),
-  array['BUA303', 'BUA305', 'BUA310', 'BUA319', 'BUA321', 'BUA323']::text[],
-  'the new selection invents no available content: only the courses with official banks link them (BUA305 20261129103400; the rest 20261129120900-121300)');
+  array['BUA303', 'BUA305', 'BUA310', 'BUA313', 'BUA319', 'BUA321', 'BUA323']::text[],
+  'the new selection invents no available content: only the courses with official banks link them (BUA305 20261129103400; the rest 20261129120900-121300; BUA313 20261130123000)');
 
 select lives_ok($sql$
   update public.profiles set academic_level_id = (select id from public.academic_levels where key = '200-level')

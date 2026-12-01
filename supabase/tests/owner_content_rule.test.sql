@@ -9,16 +9,29 @@ select no_plan();
 
 -- What migrations after the rule published on the courses it audits is rolled back first: the rule refuses to
 -- run again or roll back while it is published.
+select is(private.theory_practice_final_pack('rollback'), 'rolled-back', 'the theory practice of 30 Nov 2026 (20261130150000) rolled back for this test');
+select is(private.study_guide_final_pack_updates('rollback'), 'rolled-back', 'the final pack''s guide updates (20261130140000) rolled back for this test');
+select is(array[private.study_guide('study_guide_lag_bua221', 'rollback')],
+  array_fill('rolled-back'::text, array[1]), 'the LAG-BUA221 guide (20261130130300), on a course the owner content rule emptied, rolled back for this test');
 select is(array[private.study_guide('study_guide_fin_cm101_replacement', 'rollback'), private.study_guide('study_guide_fin101_replacement', 'rollback')],
   array_fill('rolled-back'::text, array[2]), 'the 2 study guide replacements of 30 Nov 2026 (20261130100200-20261130100300) rolled back for this test');
-select is(array[private.official_bank_fin_cm101_topic_names_revision('rollback'), private.official_bank_fin101_topic_names_revision('rollback'), private.official_bank_bua305_revision('rollback'),
+select is(array[private.official_bank_acs317_wording_revision('rollback'), private.official_bank_fin313_wording_revision('rollback'), private.official_bank_fin_cm101_wording_revision('rollback'),
+    private.official_bank_fin101_wording_revision('rollback'), private.official_bank_tax_cm313_wording_revision('rollback'), private.official_bank_lag_fin203_wording_revision('rollback'),
+    private.official_bank_lag_bua221_wording_revision('rollback'), private.official_bank_ins_cm203_wording_revision('rollback'), private.official_bank_ins_cm201_wording_revision('rollback'),
+    private.official_bank_fin_cm217_wording_revision('rollback'), private.official_bank_fin_cm215_wording_revision('rollback'), private.official_bank_eco203_wording_revision('rollback'),
+    private.official_bank_eco201_wording_revision('rollback'), private.official_bank_acs207_wording_revision('rollback'), private.official_bank_lag_fin343_wording_revision('rollback'),
+    private.official_bank_lag_fin341_wording_revision('rollback'), private.official_bank_lag_fin321_wording_revision('rollback'), private.official_bank_lag_acs317_wording_revision('rollback'),
+    private.official_bank_ins307_wording_revision('rollback'), private.official_bank_ins305_wording_revision('rollback'), private.official_bank_ins303_wording_revision('rollback'),
+    private.official_bank_fin_cm317_wording_revision('rollback'), private.official_bank_fin_cm313_wording_revision('rollback'), private.official_bank_fin_cm305_wording_revision('rollback'),
+    private.official_bank_fin_cm303_wording_revision('rollback'), private.official_bank_bua321_wording_revision('rollback'), private.official_bank_bua305_wording_revision('rollback'),
+    private.official_bank_fin_cm101_topic_names_revision('rollback'), private.official_bank_fin101_topic_names_revision('rollback'), private.official_bank_bua305_revision('rollback'),
     private.official_bank_fin_cm101_revision('rollback'), private.official_bank_acs213_revision('rollback'), private.official_bank_lag_bua210_revision('rollback'),
     private.official_bank_bua203_revision('rollback'), private.official_bank_pul101_revision('rollback'), private.official_bank_lag_acs213_revision('rollback'),
     private.official_bank_ins101_revision('rollback'), private.official_bank_lag_acs209_revision('rollback'), private.official_bank_fin101_revision('rollback'),
     private.official_bank_fin_cm209_revision('rollback'), private.official_bank_eco201_revision('rollback'), private.official_bank_eco101_revision('rollback'),
     private.official_bank_ams103_revision('rollback'), private.official_bank_acs101_revision('rollback'), private.official_bank_acc101_revision('rollback'),
     private.official_bank_acc_cm201_revision('rollback'), private.official_bank_soc101_revision('rollback')],
-  array_fill('rolled-back'::text, array[20]), 'the 20 bank revisions of 29 and 30 Nov 2026 (20261129113100-20261130100100) rolled back for this test');
+  array_fill('rolled-back'::text, array[47]), 'the 47 bank revisions of 29 and 30 Nov 2026 (20261129113100-20261130122600) rolled back for this test');
 select is(array[private.official_bank_lag_bua221('rollback'), private.official_bank_ent211_revision('rollback'), private.official_bank_ent211_replacement('rollback')],
   array_fill('rolled-back'::text, array[3]), 'the LAG-BUA221 bank (20261129104500), ENT211 bank revision (20261129102300) and ENT211 bank replacement (20261129100900) rolled back for this test');
 select is(array[private.study_guide('study_guide_bua203', 'rollback'), private.study_guide('study_guide_lag_bua210', 'rollback'),
@@ -254,7 +267,7 @@ select is(pg_temp.pointers('58dca9fe-1102-567a-bae2-6dec6a9b89a2'::uuid), '[null
   'BUA203: the overview is unpublished, and kept');
 select is(pg_temp.pointers('2cbcad08-271c-5705-9194-0da63d3d965c'::uuid), '[null, 2, 2]'::jsonb,
   'LAG-BUA210: the overview is unpublished, and kept');
-select is(pg_temp.pointers('5aad5fe7-ca39-5228-9fd8-a71a4aa69e1c'::uuid), '[null, 2, 2]'::jsonb,
+select is(pg_temp.pointers('5aad5fe7-ca39-5228-9fd8-a71a4aa69e1c'::uuid), '[null, 3, 2]'::jsonb,
   'BUA221: the overview is unpublished, and kept');
 select is((select count(*)::integer from public.managed_content_revisions where authored_by = '00000000-0000-4000-8000-000000000046'), 12,
   'one new revision for each of the 12 overviews it revises, written by the rule');
@@ -538,7 +551,7 @@ select is(md5(pg_temp.payload('58dca9fe-1102-567a-bae2-6dec6a9b89a2'::uuid)::tex
 select is(pg_temp.pointers('2cbcad08-271c-5705-9194-0da63d3d965c'::uuid), '[2, 2, 2]'::jsonb,
   'LAG-BUA210: the overview is published again');
 select is(md5(pg_temp.payload('2cbcad08-271c-5705-9194-0da63d3d965c'::uuid)::text), '7ebe4ad994875885fbe5dcddba675e55', 'LAG-BUA210: with the text it had');
-select is(pg_temp.pointers('5aad5fe7-ca39-5228-9fd8-a71a4aa69e1c'::uuid), '[2, 2, 2]'::jsonb,
+select is(pg_temp.pointers('5aad5fe7-ca39-5228-9fd8-a71a4aa69e1c'::uuid), '[2, 3, 2]'::jsonb,
   'BUA221: the overview is published again');
 select is(md5(pg_temp.payload('5aad5fe7-ca39-5228-9fd8-a71a4aa69e1c'::uuid)::text), 'e7ccff3ccb47aad7671a5f8354d85906', 'BUA221: with the text it had');
 select is((pg_temp.state()->>'count')::integer, ((select state from snapshots where name = 'applied')->>'count')::integer, 'nothing was deleted');
@@ -604,7 +617,7 @@ select is(pg_temp.pointers('58dca9fe-1102-567a-bae2-6dec6a9b89a2'::uuid), '[null
   'BUA203: the overview is unpublished again');
 select is(pg_temp.pointers('2cbcad08-271c-5705-9194-0da63d3d965c'::uuid), '[null, 2, 2]'::jsonb,
   'LAG-BUA210: the overview is unpublished again');
-select is(pg_temp.pointers('5aad5fe7-ca39-5228-9fd8-a71a4aa69e1c'::uuid), '[null, 2, 2]'::jsonb,
+select is(pg_temp.pointers('5aad5fe7-ca39-5228-9fd8-a71a4aa69e1c'::uuid), '[null, 3, 2]'::jsonb,
   'BUA221: the overview is unpublished again');
 select is(private.owner_content_rule('apply'), 'unchanged', 'and a rerun is unchanged');
 
