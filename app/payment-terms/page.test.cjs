@@ -37,7 +37,7 @@ test('every section in order, ending with Changes; no older wording', async () =
   const order = ['Paying', 'When your plan starts', 'How long it lasts', 'Your courses', 'Campus Bot has a 5-hour limit',
     'Your account', 'Refunds', 'Wrong amount', 'Changes'].map(heading => words.indexOf(heading))
   assert.ok(order.every((position, index) => position > 0 && (index === 0 || position > order[index - 1])), JSON.stringify(order))
-  assert.match(words, /Paid too much\? Your plan starts and we refund the extra\. Paid too little\? It’s refunded in full\./)
+  assert.match(words, /Paid more than the amount shown at checkout\? Your plan starts and we refund the extra\. Paid too little\? It’s refunded in full\./)
   assert.match(words, /A plan you’ve already paid for keeps its price and end date\.$/)
   assert.doesNotMatch(words, /5–7 working days|Our mistakes|PENDING|Help & Support$/)
 })

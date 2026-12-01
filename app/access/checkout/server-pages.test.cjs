@@ -278,11 +278,12 @@ test('a receipt shows our order\'s plan, amount, date, reference and status; any
 test('Payment terms state the approved terms in plain words', async () => {
   const words = text((await page('../../payment-terms/page.tsx', undefined, {})).html)
   for (const line of [/Standard ₦4,000 ₦7,000 Plus ₦6,000 ₦11,000/,
-    /Full refund within 48 hours of paying, as long as you haven't: started an exam made a Campus Bot question set or flashcards answered more than 10 practice questions opened more than 3 study guide topics had more than 10 Campus Bot replies/,
+    /Pay once by card or bank transfer\. A processing fee is added at checkout: 1\.5% for bank transfer, 2% for card\./,
+    /Full refund of the plan price within 48 hours of paying, as long as you haven't: started an exam made a Campus Bot question set or flashcards answered more than 10 practice questions opened more than 3 study guide topics had more than 10 Campus Bot replies/,
     /GST courses don't count, and you can get one refund this way\./,
     /If a problem on our side stops you using your plan, we'll refund you\./,
-    /The money goes back to the card or account you paid with, and your plan ends once it's refunded\./,
-    /Paid too much\? Your plan starts and we refund the extra\. Paid too little\? It’s refunded in full\./,
+    /The money goes back to the card or account you paid with, and your plan ends once it's refunded\. The processing fee isn't refunded\./,
+    /Paid more than the amount shown at checkout\? Your plan starts and we refund the extra\. Paid too little\? It’s refunded in full\./,
     /Prices may change for future plans\. A plan you’ve already paid for keeps its price and end date\./]) {
     assert.match(words, line)
   }
