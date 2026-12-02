@@ -9,6 +9,7 @@ const USER = '63000000-0000-4000-8000-000000000001'
 const SESSION = '63000000-0000-4000-8000-000000000002'
 const DOC = '64000000-0000-4000-8000-000000000001'
 const REQUEST = '64000000-0000-4000-8000-000000000002'
+const REPOSITORY = '65000000-0000-4000-8000-000000000001'
 const RETIRED = [
   ['50000000-0000-4000-8000-000000000145', 'BUA302', 'Human Behaviour in Organisations'],
   ['50000000-0000-4000-8000-000000000149', 'BUA325', 'Research Methodology for Business'],
@@ -16,6 +17,8 @@ const RETIRED = [
 const OFFERED = ['50000000-0000-4000-8000-000000000150', 'BUA303', 'Management Theory']
 const reserve = courseId => ({ operation: 'reserve-upload', courseId, fileName: 'notes.txt',
   mediaType: 'text/plain', byteSize: 100 })
+const linkCourse = course => Object.assign(course, { repository_course_id: REPOSITORY,
+  repository: { id: REPOSITORY, content_key: 'principles-business-administration', is_shared: false } })
 
 function offering() {
   const ref = (id, display_name) => ({ id, display_name, is_active: true })
@@ -32,6 +35,10 @@ async function fixture(run) {
     '../../../lib/ai-practice/student-flow.ts', '../../../lib/ai-practice/supabase-env.ts'].map(file => require.resolve(file))
   const saved = files.map(file => require.cache[file])
   const state = {
+    access: 'own-list',
+    published: { status: 'ok', content: [{ item_id: '65000000-0000-4000-8000-000000000002', course_id: REPOSITORY,
+      kind: 'note', question_id: null, source_key: null, parent_item_id: null, revision: 1,
+      payload: { title: 'Management', body: 'Published study guide material.' } }] },
     courses: new Map([...RETIRED, OFFERED].map(([id, course_code, display_title]) => [id, {
       id, course_code, display_title, is_free: false, repository_course_id: null, repository: null,
       applicability: id === OFFERED[0] ? [offering()] : [],
@@ -86,6 +93,20 @@ async function fixture(run) {
       if (name === '@/lib/supabase/server') return { createClient: async () => client }
       if (name === '@/lib/auth/student-state') return { getStudentSessionContext: async () => ({ user: { id: USER }, sessionId: SESSION }) }
       if (name === '@/lib/auth/account-continuity') return { matchesAccountContinuityToken: token => token === 'page-token' }
+      if (name === '@/lib/courses/access') return { getCourseAccessForVerifiedStudent: async (supplied, ids) => {
+        assert.equal(supplied, client)
+        return { status: 'ok', decisions: new Map(ids.map(id => [id, { institutional_course_id: id,
+          allowed: state.access === 'own-list', reason: state.access, on_list: state.access !== 'outside-list',
+          team_added: false, ends_at: null }])) }
+      } }
+      if (name === '@/lib/managed-content/published') return {
+        getPublishedManagedContentWithVerifiedClient: async (supplied, id) => {
+          assert.equal(supplied, client); assert.equal(id, REPOSITORY); return state.published
+        },
+        getPublishedCbtBankSizesWithVerifiedClient: async (supplied, ids) => {
+          assert.equal(supplied, client); return { status: 'ok', sizes: new Map(ids.map(id => [id, 0])) }
+        },
+      }
       if (name === '@supabase/supabase-js') return { createClient: () => service }
       if (name === './config' && parent?.filename.endsWith('/lib/ai-practice/supabase-env.ts')) return {
         isAiPracticeAvailable: () => true, readAiPracticeConfig: () => ({ status: 'enabled', timeoutMs: 5000 }),
@@ -135,6 +156,26 @@ test('a direct request for an active unbuilt BUA303 course reserves an upload', 
   assert.equal(response.status, 200)
   assert.deepEqual(await response.json(), { status: 'upload-reserved', documentId: DOC, uploadUrl: 'https://storage.test/upload' })
   assert.deepEqual(f.effects, ['get_my_ai_allowance', 'create_ai_practice_document', 'sign-upload'])
+}))
+
+test('a direct request for an open course with a published guide reserves an upload through the same API', async () => fixture(async f => {
+  linkCourse(f.state.courses.get(OFFERED[0]))
+  const response = await f.post(reserve(OFFERED[0]))
+  assert.equal(response.status, 200)
+  assert.deepEqual(await response.json(), { status: 'upload-reserved', documentId: DOC, uploadUrl: 'https://storage.test/upload' })
+  assert.deepEqual(f.effects, ['get_my_ai_allowance', 'create_ai_practice_document', 'sign-upload'])
+}))
+
+test('locked, uncovered and temporarily unavailable courses still answer 403 before upload side effects', async () => fixture(async f => {
+  linkCourse(f.state.courses.get(OFFERED[0]))
+  for (const access of ['needs-plan', 'outside-list', 'own-list']) {
+    f.state.access = access
+    if (access === 'own-list') f.state.published = { status: 'unavailable' }
+    const response = await f.post(reserve(OFFERED[0]))
+    assert.equal(response.status, 403, access)
+    assert.deepEqual(await response.json(), { status: 'not-eligible' })
+    assert.deepEqual(f.effects, [])
+  }
 }))
 
 test('direct requests reject inactive dimensions but accept a remaining offering elsewhere', async () => fixture(async f => {

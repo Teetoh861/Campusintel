@@ -20,6 +20,8 @@ const elsewhere = { ...mine, academicLevel: reference('22222222-2222-4222-8222-2
 const course = (overrides = {}) => ({ institutionalCourseId: COURSE, code: 'GST102', title: 'Philosophy and Logic',
   isFree: true, applicability: [mine], repository: { state: 'unlinked' }, content: { state: 'not-built', reason: 'unlinked' },
   ...overrides })
+const linkedCourse = content => course({ repository: { state: 'shelved', repositoryCourseId: COURSE, contentKey: 'logic',
+  isShared: false, route: { slug: 'logic', href: '/courses/logic', course: {} } }, content })
 // get_my_course_access answers a free course before it looks at the student's list: on_list is never set.
 const decision = (reason, extra = {}) => ({ institutional_course_id: COURSE, reason,
   allowed: ['free', 'operator', 'own-list', 'team-added'].includes(reason), on_list: false, team_added: false,
@@ -208,4 +210,37 @@ test('with Campus Bot switched off the student’s own free course says so, and 
     'one line, then the way back')
   assert.match(html, /href="\/my-courses"/)
   assert.doesNotMatch(html, /data-campus-bot/)
+}))
+
+test('open courses with published material show the upload workspace without redirecting', async () => fixture(async f => {
+  for (const study of [{ notes: true, cbtPractice: false }, { notes: false, cbtPractice: true }]) {
+    f.state.course = linkedCourse({ state: 'ready', study })
+    const props = await f.workspace()
+    assert.equal(props.canGenerate, true)
+    assert.equal(props.courseId, COURSE)
+    assert.equal(props.courseHref, '/courses/logic')
+    assert.deepEqual(props.recentSets, [])
+  }
+}))
+
+test('only a locked course with no saved sets redirects to its course page', async () => fixture(async f => {
+  f.state.course = linkedCourse({ state: 'locked' })
+  await assert.rejects(f.open(), /^Error: redirect:\/courses\/logic$/)
+  f.state.sets = [savedSet]
+  const props = await f.workspace()
+  assert.equal(props.canGenerate, false, 'saved sets remain readable without opening new uploads')
+  assert.deepEqual(props.recentSets, [savedSet])
+}))
+
+test('temporary and unoffered courses show the existing unavailable notice instead of the upload', async () => fixture(async f => {
+  f.state.decision = decision('own-list', { on_list: true })
+  for (const unavailable of [
+    linkedCourse({ state: 'temporarily-unavailable', reason: 'projection-failed' }),
+    { ...linkedCourse({ state: 'ready', study: { notes: true } }), applicability: [] },
+  ]) {
+    f.state.course = unavailable
+    const html = renderToStaticMarkup(await f.open())
+    assert.match(html, /This course isn’t available right now\./)
+    assert.doesNotMatch(html, /data-campus-bot/)
+  }
 }))

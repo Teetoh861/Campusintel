@@ -1,4 +1,4 @@
-// app/courses/ai-practice/[courseId]/page.tsx — Personal AI practice for a course without verified content (PRD 4.3).
+// app/courses/ai-practice/[courseId]/page.tsx — Personal AI practice for an open course or one without material.
 // Deliberately secondary: its own route, the Campus Bot label on every question set, and no official scoring.
 import Link from 'next/link'
 import { notFound, redirect } from 'next/navigation'
@@ -16,7 +16,7 @@ import { aiPracticePath } from '@/lib/ai-practice/routes'
 import { isAiPracticeEligible } from '@/lib/ai-practice/student-flow'
 import { listPersonalSetsForCourse, readAllowance } from '@/lib/ai-practice/supabase-env'
 import { getStudentSessionContext } from '@/lib/auth/student-state'
-import { getStudentCourseByIdForVerifiedStudent, isActionableStudentCourse, isLockedStudentCourse }
+import { getStudentCourseByIdForVerifiedStudent, isLockedStudentCourse }
   from '@/lib/courses/read-model'
 import { freeMonthClaim, trialWording } from '@/lib/entitlements/presentation'
 import { readEntitlementForVerifiedStudent } from '@/lib/entitlements/server'
@@ -68,9 +68,8 @@ async function AiPracticeCourse({ courseId, continuityToken }: { courseId: strin
   if (!enabled && sets.length === 0) {
     return <Unavailable title="Campus Bot is unavailable." />
   }
-  // A course with verified content always sends students to it; AI practice never competes with it.
-  // A locked course is built too: its page explains how to unlock it.
-  if (sets.length === 0 && (isActionableStudentCourse(course) || isLockedStudentCourse(course))) redirect(course.repository.route.href)
+  // A locked course's page explains how to unlock it; published material no longer blocks uploads.
+  if (sets.length === 0 && isLockedStudentCourse(course)) redirect(course.repository.route.href)
   if (sets.length === 0 && !isAiPracticeEligible(course)) {
     return <Unavailable title="This course isn’t available right now." message="Try again in a few minutes." />
   }

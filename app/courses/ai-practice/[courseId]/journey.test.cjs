@@ -93,15 +93,39 @@ test('a rejected file shows the specific reason and stops before generation', as
 })
 
 test('a failed generation keeps the document so retry does not re-upload', async () => {
-  const { deps } = harness([{ status: 200, json: { status: 'generation-failed', allowance: null } }])
+  const { deps, requests } = harness([{ status: 200, json: { status: 'generation-failed', allowance: null } },
+    { status: 200, json: { status: 'generated', set, allowance: null } }])
   const outcome = await generateFromDocument(DOC, deps)
   assert.equal(outcome.documentId, DOC)
-  assert.deepEqual([outcome.title, outcome.message], ['We couldn’t create your questions.', 'Try again.'],
-    'the title says what happened; the line under it only what to do')
+  assert.equal(outcome.retry, 'same-file')
+  assert.deepEqual([outcome.title, outcome.message], ['We couldn’t create your questions.',
+    'The problem was on our side. This did not use any of your Campus Bot allowance, and your notes are still here. Try again in a few minutes.'])
+  assert.equal((await generateFromDocument(outcome.documentId, deps)).kind, 'generated')
+  assert.deepEqual(requests.map(request => request.body), [
+    { operation: 'generate', documentId: DOC, requestId: 'r1' },
+    { operation: 'generate', documentId: DOC, requestId: 'r2' },
+  ], 'retry uses the stored notes and a new request after the recorded failure')
+})
+
+test('an unclear reserve or process reply asks for the file again without offering a generation retry', async () => {
+  const reserved = { status: 200, json: { status: 'upload-reserved', documentId: DOC, uploadUrl: 'https://s/u' } }
+  for (const prefix of [[], [reserved, { status: 200 }]]) {
+    for (const unclear of [new TypeError('offline'), { status: 502, json: 'not an object' },
+      { status: 503, json: { status: 'unavailable' } }]) {
+      const { deps, requests, phases } = harness([...prefix, unclear])
+      const outcome = await runUploadJourney(file(), deps)
+      assert.deepEqual([outcome.title, outcome.message, outcome.retry], ['Campus Bot couldn’t prepare your questions.',
+        'Check your connection and choose your file again.', 'new-file'])
+      assert.equal(outcome.documentId, undefined, 'there is no Try again button before generation')
+      assert.equal(phases.includes('generating'), false)
+      assert.equal(requests.some(request => request.body.operation === 'generate'), false)
+    }
+  }
 })
 
 test('a reply lost after the server committed is retried as the same request: one provider call, one charge', async () => {
-  for (const loss of [new TypeError('Failed to fetch'), { status: 504, json: 'gateway timeout page' }]) {
+  for (const loss of [new TypeError('Failed to fetch'), { status: 504, json: 'gateway timeout page' },
+    { status: 503, json: { status: 'unavailable' } }]) {
     const server = ledger()
     let first = true
     const { deps, requests } = harness(body => {
@@ -113,11 +137,42 @@ test('a reply lost after the server committed is retried as the same request: on
     const lost = await generateFromDocument(DOC, deps)
     assert.equal(lost.kind, 'problem')
     assert.equal(lost.documentId, DOC, 'the student is offered "Try again" on the same file')
+    assert.deepEqual([lost.title, lost.message, lost.retry], ['We couldn’t confirm your questions.',
+      'Try again to check. If they were made, they’ll open without using your Campus Bot allowance again.', 'same-file'])
     const retried = await generateFromDocument(DOC, deps)
     assert.deepEqual(retried, { kind: 'generated', set: { ...set, generationId: 'g1' }, allowance: null })
     assert.deepEqual(requests.map(request => request.body.requestId), ['r1', 'r1'], 'the original id is kept')
     assert.deepEqual(server.state, { providerCalls: 1, charged: 1 })
   }
+})
+
+test('every default generation reply keeps the document and request id until a recorded outcome', async () => {
+  for (const status of ['unavailable', 'unknown-reply']) {
+    const { deps, requests } = harness([{ status: 503, json: { status } },
+      { status: 200, json: { status: 'generated', set, allowance: null } }])
+    const outcome = await generateFromDocument(DOC, deps)
+    assert.equal(outcome.title, 'We couldn’t confirm your questions.')
+    assert.equal(outcome.documentId, DOC)
+    assert.equal((await generateFromDocument(outcome.documentId, deps)).kind, 'generated')
+    assert.deepEqual(requests.map(request => request.body.requestId), ['r1', 'r1'], status)
+  }
+})
+
+test('an invalid request asks for the file again and clears the generation request id', async () => {
+  const invalid = { status: 'invalid-request' }
+  const expected = { kind: 'problem', tone: 'error', title: 'Campus Bot couldn’t prepare your questions.',
+    message: 'Choose your file again.', retry: 'new-file' }
+  for (const stage of ['upload', 'generation']) {
+    assert.deepEqual(describeResult(invalid, undefined, false, undefined, stage), expected, stage)
+  }
+  const { deps, requests } = harness([{ status: 400, json: invalid },
+    { status: 200, json: { status: 'generated', set, allowance: null } }])
+  const outcome = await generateFromDocument(DOC, deps)
+  assert.deepEqual(outcome, expected)
+  assert.equal(outcome.documentId, undefined, 'there is no Try again button for a deliberate rejection')
+  assert.equal((await generateFromDocument(DOC, deps)).kind, 'generated')
+  assert.deepEqual(requests.map(request => [request.body.documentId, request.body.requestId]),
+    [[DOC, 'r1'], [DOC, 'r2']], 'a later generation for the same document gets a new request id')
 })
 
 test('a busy reply keeps the request id until the running generation is recorded', async () => {
@@ -163,7 +218,7 @@ test('every server result has student-safe copy; unknown or broken replies degra
     'capacity', 'upload-limit', 'not-eligible', 'session-changed', 'disabled', 'not-found', 'unavailable', 'invalid-request']) {
     const outcome = describeResult({ status, allowance: null })
     assert.equal(outcome.kind, 'problem')
-    // A title that says it all has no second line: where Campus Bot opens, a course with its own materials, and a
+    // A title that says it all has no second line: where Campus Bot opens, an ineligible course, and a
     // changed sign-in (the page loads again, as it does when signed out).
     const oneLine = ['not-entitled', 'not-eligible', 'session-changed'].includes(status)
     assert.ok(outcome.title.length > 0, status)
@@ -183,8 +238,8 @@ test('every server result has student-safe copy; unknown or broken replies degra
   assert.deepEqual(said('capacity'), ['Campus Bot is busy.', 'Try again in a few minutes.'])
   assert.deepEqual(said('not-found'), ['We couldn’t find your file.', 'Choose it again.'])
   assert.deepEqual(said('upload-rejected', { reason: 'empty' })[0], 'We couldn’t use this file.')
-  // A course with its own study materials: one line, and a link to that course when the page knows it.
-  assert.deepEqual(said('not-eligible'), ['This course has study materials.', ''])
+  // A locked, temporary or unoffered course: one line, and a link to that course when the page knows it.
+  assert.deepEqual(said('not-eligible'), ['Campus Bot isn’t available for this course.', ''])
   assert.equal(describeResult({ status: 'not-eligible' }).link, undefined)
   assert.deepEqual(describeResult({ status: 'not-eligible' }, undefined, false, '/courses/business-statistics').link,
     { label: 'Go to course', href: '/courses/business-statistics' })
@@ -245,7 +300,8 @@ test('every server result has student-safe copy; unknown or broken replies degra
     assert.doesNotMatch(notEntitled(wording) + notEntitled(wording, true), /Early Access/)
   }
   const broken = await generateFromDocument(DOC, harness([{ status: 502, json: 'not an object' }]).deps)
-  assert.equal(broken.title, 'Campus Bot couldn’t prepare your questions.')
+  assert.equal(broken.title, 'We couldn’t confirm your questions.')
+  assert.equal(broken.documentId, DOC)
 })
 
 test('Campus Bot limits replace the generic allowance message: session, week and undelivered, with reset times', () => {

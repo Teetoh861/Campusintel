@@ -97,9 +97,9 @@ const problem = (title: string, message: string, retry: 'same-file' | 'new-file'
   tone: 'error' | 'info' = 'error'): Extract<JourneyOutcome, { kind: 'problem' }> =>
   ({ kind: 'problem', tone, title, message, retry })
 
-/** Map any non-success result to what the student should read and do next. */
+/** Map a result to what the student should read and do next; an unclear generation can replay the same request. */
 export function describeResult(result: AiPracticeResult, trial: TrialWording = NEUTRAL_TRIAL_WORDING,
-  plansOnSale: boolean = false, courseHref?: string): JourneyOutcome {
+  plansOnSale: boolean = false, courseHref?: string, stage: 'upload' | 'generation' = 'upload'): JourneyOutcome {
   switch (result.status) {
     case 'generated': return { kind: 'generated', set: result.set, allowance: result.allowance }
     case 'upload-rejected': return problem('We couldn’t use this file.', UPLOAD_REJECTION_MESSAGES[result.reason])
@@ -109,7 +109,9 @@ export function describeResult(result: AiPracticeResult, trial: TrialWording = N
     // Each title says what happened; the line under it says only what is new.
     case 'flagged-for-review': return { ...problem('We couldn’t use this file.',
       'Upload clear study notes for this course.', 'new-file', 'info'), allowance: result.allowance }
-    case 'generation-failed': return { ...problem('We couldn’t create your questions.', 'Try again.', 'same-file'),
+    case 'generation-failed': return { ...problem('We couldn’t create your questions.',
+      'The problem was on our side. This did not use any of your Campus Bot allowance, and your notes are still here. ' +
+      'Try again in a few minutes.', 'same-file'),
       allowance: result.allowance }
     case 'allowance-exhausted': return { ...problem('You’ve used your Campus Bot allowance.',
       'Your course materials stay available.', 'none', 'info'), allowance: result.allowance }
@@ -127,14 +129,18 @@ export function describeResult(result: AiPracticeResult, trial: TrialWording = N
     case 'capacity': return problem('Campus Bot is busy.', 'Try again in a few minutes.', 'same-file', 'info')
     case 'upload-limit': return problem('Daily upload limit reached.', 'Try again tomorrow.', 'none', 'info')
     case 'pass-upload-limit': return problem('Free pass uploads used.', '', 'none', 'info')
-    case 'not-eligible': return { ...problem('This course has study materials.', '', 'none', 'info'),
+    case 'not-eligible': return { ...problem('Campus Bot isn’t available for this course.', '', 'none', 'info'),
       ...(courseHref === undefined ? {} : { link: { label: 'Go to course', href: courseHref } }) }
     case 'signed-out': return { ...problem('You’ve been signed out.', 'Sign in again to continue.', 'none'), signedOut: true }
     // The page loads again for the current sign-in, as it does when signed out.
     case 'session-changed': return { ...problem(SIGNED_IN_ON_ANOTHER_TAB, '', 'none'), signedOut: true }
     case 'disabled': return problem('Campus Bot is unavailable.', 'Try again later.', 'none', 'info')
     case 'not-found': return problem('We couldn’t find your file.', 'Choose it again.')
-    default: return problem('Campus Bot couldn’t prepare your questions.', 'Check your connection and try again.', 'same-file')
+    case 'invalid-request': return problem('Campus Bot couldn’t prepare your questions.', 'Choose your file again.')
+    default: return stage === 'generation'
+      ? problem('We couldn’t confirm your questions.',
+        'Try again to check. If they were made, they’ll open without using your Campus Bot allowance again.', 'same-file')
+      : problem('Campus Bot couldn’t prepare your questions.', 'Check your connection and choose your file again.')
   }
 }
 
@@ -189,6 +195,6 @@ export async function generateFromDocument(documentId: string, deps: JourneyDeps
   const result = await command(deps, { operation: 'generate', documentId,
     requestId: deps.requests.requestIdFor(documentId) })
   deps.requests.settle(documentId, result)
-  const outcome = describeResult(result, deps.trial, deps.plansOnSale, deps.courseHref)
+  const outcome = describeResult(result, deps.trial, deps.plansOnSale, deps.courseHref, 'generation')
   return outcome.kind === 'problem' && outcome.retry === 'same-file' ? { ...outcome, documentId } : outcome
 }
