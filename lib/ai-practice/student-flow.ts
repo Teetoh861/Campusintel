@@ -2,7 +2,7 @@
 // Callers verify the session first; everything here acts only for env.userId and never trusts client identity.
 import 'server-only'
 import type { CourseDecision } from '@/lib/courses/access'
-import { getStudentCourseUnavailability, hasActiveCourseOffering } from '@/lib/courses/read-model'
+import { getStudentCourseUnavailability, hasActiveCourseOffering, isActionableStudentCourse } from '@/lib/courses/read-model'
 import type { StudentCourse, StudentCourseByIdResult } from '@/lib/courses/read-model'
 import { AI_PRACTICE_LIMITS } from './contract'
 import type { GenerationOutcome } from './contract'
@@ -81,9 +81,11 @@ export type AiPracticeEnv = {
   reportProviderProblem(code: ProviderErrorCode, diagnostic: ProviderDiagnostic): void
 }
 
-/** PRD 4.3: AI practice requires an active offering whose content is honestly not built. */
+/** Owner decision, 1 December 2026: open or honestly missing material replaces PRD 4.3's "content not built" rule.
+ *  An active offering is still required, and AI-made sets stay personal and unverified. */
 export function isAiPracticeEligible(course: StudentCourse): boolean {
-  return hasActiveCourseOffering(course) && getStudentCourseUnavailability(course) === 'missing'
+  return hasActiveCourseOffering(course) &&
+    (isActionableStudentCourse(course) || getStudentCourseUnavailability(course) === 'missing')
 }
 
 type SavedSelection = { department: { id: string }; academicLevel: { id: string }; academicPeriod: { id: string } }
