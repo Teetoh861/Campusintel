@@ -1,0 +1,3 @@
+# The owner's theory packs of 1 Dec 2026 are kept byte for byte, as batch 6's (source/.gitattributes) and the banks are, so
+# git neither converts nor whitespace-checks them.
+* -text -whitespace

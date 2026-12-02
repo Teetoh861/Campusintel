@@ -13,6 +13,7 @@ const { GUIDE_COPIES, GUIDE_IMPORTS, GUIDES_WAITING, REPLACED_BEFORE_IMPORT } = 
 const { EXAM_LINE: EXAM_LINE_2026, GUIDE_UPDATES } = require('./study-guides/updates.cjs')
 const { GUIDE_REPLACEMENTS } = require('./study-guides/replacements.cjs')
 const { FINAL_PACK_UPDATES } = require('./study-guides/final-pack.cjs')
+const { PACK_1DEC_UPDATES } = require('./study-guides/pack-1dec.cjs')
 
 const GUIDE_DIR = path.join(__dirname, 'study-guides')
 const SOURCE_DIR = path.join(GUIDE_DIR, 'source')
@@ -22,6 +23,9 @@ const SUPERSEDED_DIR = path.join(GUIDE_DIR, 'superseded')
 // The files the owner's final pack (30 Nov 2026) replaced, as they were the day before (study-guides/final-pack.cjs).
 const FINAL_PACK_SUPERSEDED = 'superseded-2026-11-30'
 const FINAL_PACK_SUPERSEDED_DIR = path.join(GUIDE_DIR, FINAL_PACK_SUPERSEDED)
+// The files the owner's pack of 1 Dec 2026 replaced, as they were the day before (study-guides/pack-1dec.cjs).
+const PACK_1DEC_SUPERSEDED = 'superseded-2026-12-01'
+const PACK_1DEC_SUPERSEDED_DIR = path.join(GUIDE_DIR, PACK_1DEC_SUPERSEDED)
 /** The files of a course's guide that a later guide replaced whole, which its import read: null when none did. */
 const replacedFiles = code => GUIDE_REPLACEMENTS.find(entry => entry.code === code && !entry.copyOf)?.superseded ?? null
 const MANIFEST_PATH = path.join(GUIDE_DIR, 'manifest.json')
@@ -98,19 +102,25 @@ function sourceDigests(dir = SOURCE_DIR) {
 /** The committed manifest, which must list exactly the committed files with their digests: the guides' current files and
  *  the files an update replaced. */
 function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersededDir = SUPERSEDED_DIR,
-  finalPackDir = FINAL_PACK_SUPERSEDED_DIR) {
+  finalPackDir = FINAL_PACK_SUPERSEDED_DIR, pack1DecDir = PACK_1DEC_SUPERSEDED_DIR) {
   const committed = JSON.parse(fs.readFileSync(manifestPath, 'utf8'))
   assert.deepEqual(committed, { algorithm: 'sha256', files: sourceDigests(dir),
     ...(fs.existsSync(supersededDir) ? { superseded: sourceDigests(supersededDir) } : {}),
-    ...(fs.existsSync(finalPackDir) ? { [FINAL_PACK_SUPERSEDED]: sourceDigests(finalPackDir) } : {}) },
+    ...(fs.existsSync(finalPackDir) ? { [FINAL_PACK_SUPERSEDED]: sourceDigests(finalPackDir) } : {}),
+    ...(fs.existsSync(pack1DecDir) ? { [PACK_1DEC_SUPERSEDED]: sourceDigests(pack1DecDir) } : {}) },
     'study guide sources differ from scripts/managed-content/study-guides/manifest.json')
-  // The final pack's superseded files are exactly the files it names, each different from her current file.
-  const finalPack = committed[FINAL_PACK_SUPERSEDED] ?? {}
-  assert.deepEqual(Object.keys(finalPack).sort(), Object.entries(FINAL_PACK_UPDATES)
-    .flatMap(([code, files]) => files.map(file => `${code}/${file}`)).sort(), `${FINAL_PACK_SUPERSEDED}/: the files the final pack replaced`)
-  for (const name of Object.keys(finalPack)) {
-    assert.notEqual(finalPack[name], committed.files[name], `${FINAL_PACK_SUPERSEDED}/${name}: the same as the current file`)
-  }
+  // Each pack's superseded files are exactly the files it names, each different from the file that replaced it: her file
+  // of the next pack that changes it, or her current file.
+  const packs = [[FINAL_PACK_SUPERSEDED, FINAL_PACK_UPDATES], [PACK_1DEC_SUPERSEDED, PACK_1DEC_UPDATES]]
+  packs.forEach(([folder, updates], index) => {
+    const replaced = committed[folder] ?? {}
+    assert.deepEqual(Object.keys(replaced).sort(), Object.entries(updates)
+      .flatMap(([code, files]) => files.map(file => `${code}/${file}`)).sort(), `${folder}/: the files the pack replaced`)
+    for (const name of Object.keys(replaced)) {
+      const next = packs.slice(index + 1).find(([later]) => Object.hasOwn(committed[later] ?? {}, name))
+      assert.notEqual(replaced[name], next ? committed[next[0]][name] : committed.files[name], `${folder}/${name}: the same as the file that replaced it`)
+    }
+  })
   // Every superseded file is one an update names, one a guide never imported had, which a later guide replaced, or one of a
   // guide a later guide replaced whole; and it differs from the current file.
   for (const name of Object.keys(committed.superseded ?? {})) {
@@ -129,17 +139,22 @@ function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersede
 
 /** A guide file as the guide's import read it (`imported` true): the one an update or a whole replacement replaced
  *  (study-guides/updates.cjs, study-guides/replacements.cjs) when it names it. With `imported` false, as it was before the
- *  final pack (the file the 28 Nov updates and FIN 101's replacement guide read); with 'current', her current file. A file
- *  the final pack replaced (study-guides/final-pack.cjs) is in superseded-2026-11-30/ as it was the day before. */
+ *  final pack (the file the 28 Nov updates and FIN 101's replacement guide read); with '2026-11-30', as her final pack of 30
+ *  Nov had it; with 'current', her current file. A file the final pack replaced (study-guides/final-pack.cjs) is in
+ *  superseded-2026-11-30/ as it was the day before, and one her pack of 1 Dec replaced (study-guides/pack-1dec.cjs) in
+ *  superseded-2026-12-01/ as it was the day before that pack. */
 function guideFile(code, name, imported) {
+  assert.ok([true, false, '2026-11-30', 'current'].includes(imported), `${code}/${name}: which version of the file`)
   const replaced = imported === true && (GUIDE_UPDATES[code]?.includes(name) || replacedFiles(code)?.includes(name))
-  const finalPack = imported !== 'current' && FINAL_PACK_UPDATES[code]?.includes(name)
-  return fs.readFileSync(path.join(replaced ? SUPERSEDED_DIR : finalPack ? FINAL_PACK_SUPERSEDED_DIR : SOURCE_DIR, code, name), 'utf8')
+  const finalPack = (imported === true || imported === false) && FINAL_PACK_UPDATES[code]?.includes(name)
+  const pack1Dec = imported !== 'current' && PACK_1DEC_UPDATES[code]?.includes(name)
+  return fs.readFileSync(path.join(replaced ? SUPERSEDED_DIR : finalPack ? FINAL_PACK_SUPERSEDED_DIR
+    : pack1Dec ? PACK_1DEC_SUPERSEDED_DIR : SOURCE_DIR, code, name), 'utf8')
 }
 
-/** A guide's cover and topics, as its import read them, with `imported` false as its files were before the final pack, or
- *  with 'current' as her current files have them. A guide a later guide replaced whole has the topics of its superseded
- *  files. */
+/** A guide's cover and topics, as its import read them, with `imported` false as its files were before the final pack, with
+ *  '2026-11-30' as her final pack had them, or with 'current' as her current files have them. A guide a later guide
+ *  replaced whole has the topics of its superseded files. */
 function readGuide(code, imported = true) {
   const whole = imported === true ? replacedFiles(code) : null
   const names = (whole ?? fs.readdirSync(path.join(SOURCE_DIR, code))).filter(name => /^T[1-9]\d*\.md$/.test(name))
@@ -367,11 +382,14 @@ function guidePlans(manifest, bankPlans, overviewRevisions) {
 /** The copies (imports.cjs GUIDE_COPIES): each publishes its source guide's topics as notes on its own course, after the
  *  owner content rule withdrew that course's own notes. A note is its source's note exactly, but for the source's link
  *  to its theory question, which the rule withdrew and a guide imported after the rule never has; its practice buttons
- *  name the source bank's topics, which the course's bank copy publishes. No theory, no overview, nothing retired. */
-function guideCopyPlans(guides, bankCopies, manifest) {
+ *  name the source bank's topics, which the course's bank copy publishes. No theory, no overview, nothing retired.
+ *  `entries` are the copies to plan; `payloadOf` gives each source note's payload as the copy takes it: as the source's
+ *  import published it, or, for a copy made after later layers changed the source's notes (ACS-CM207, 1 Dec 2026), as the
+ *  note publishes now (layers.cjs). */
+function guideCopyPlans(guides, bankCopies, manifest, { entries = GUIDE_COPIES, payloadOf = note => note.payload } = {}) {
   const { NOTES_RETIRED, OWNER_RULE_MIGRATION } = require('./owner-rule.cjs')
   const none = Object.fromEntries(STUDY_KINDS.map(kind => [kind, []]))
-  const plans = GUIDE_COPIES.map(entry => {
+  const plans = entries.map(entry => {
     const source = guides.find(plan => plan.code === entry.copyOf)
     const bank = bankCopies.find(plan => plan.code === entry.code)
     // A copy on a new course (ACS213) is on the course its bank copy created; the others are on repository courses.
@@ -387,7 +405,7 @@ function guideCopyPlans(guides, bankCopies, manifest) {
     assert.equal(entry.migration.slice(15, -4), entry.guide, `${entry.code}: migration name`)
     const notes = source.notes.map(note => ({ kind: 'note', itemId: uuidV5(`${course.courseId}|note|${note.sourceKey}`),
       sourceKey: note.sourceKey, position: note.position,
-      payload: Object.fromEntries(Object.entries(note.payload).filter(([key]) => key !== 'theory')) }))
+      payload: Object.fromEntries(Object.entries(payloadOf(note)).filter(([key]) => key !== 'theory')) }))
     return { ...entry, courseId: course.courseId, slug: course.slug, created: null, notes, theory: [], overview: null,
       retire: [], retired: none, keep: [], before: none }
   })
@@ -957,4 +975,4 @@ function guidePublished(plans) {
 module.exports = { EXAMINABLE_LINES, GUIDE_ACTOR, IMPORTS_MIGRATION, OVERVIEW_TEXT, capitalised, systemMigrationOutput, guideTopicPayload, MANIFEST_PATH, SOURCE_DIR,
   SYSTEM_MIGRATION, assessmentLines, checkManifest, coursesModule, guideCopyPlans, guideDocument, guideOutputs, guidePlan, guidePlans,
   guidePublished, guideRelink, guideRelinkV2, importsTestSql, jsonbBytes, migrationSql, readGuide, sourceDigests, SUPERSEDED_DIR,
-  FINAL_PACK_SUPERSEDED, FINAL_PACK_SUPERSEDED_DIR }
+  FINAL_PACK_SUPERSEDED, FINAL_PACK_SUPERSEDED_DIR, PACK_1DEC_SUPERSEDED, PACK_1DEC_SUPERSEDED_DIR }

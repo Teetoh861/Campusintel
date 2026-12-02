@@ -165,6 +165,15 @@ test('HTML, links, images and entities are refused anywhere, code spans included
   assert.deepEqual(parseInline('x < 5 and \\[y\\]', 't'), [{ text: 'x < 5 and [y]' }])
 })
 
+test('a bracketed factor times a bracketed whole number is algebra, not a link; any other destination is refused', () => {
+  // ACS-CM 201's theory (1 Dec 2026), Leibnitz's theorem: [n(n − 1) ÷ 2](2)yₙ₋₁.
+  assert.deepEqual(parseInline('(1 + x²)yₙ₊₁ + n(2x)yₙ + [n(n − 1) ÷ 2](2)yₙ₋₁ = 0,', 't'),
+    [{ text: '(1 + x²)yₙ₊₁ + n(2x)yₙ + [n(n − 1) ÷ 2](2)yₙ₋₁ = 0,' }])
+  for (const bad of ['[a](2x)', '[a](https://example.com)', '[a](2) and [b](c)', '[a]( 2)', '![a](2)']) {
+    assert.throws(() => parseInline(bad, 't'), /not allowed/, bad)
+  }
+})
+
 test('a topic out of shape is refused', () => {
   const topic = fs.readFileSync(path.join(SOURCE, 'GST111', 'T1.md'), 'utf8')
   assert.throws(() => parseTopic(topic.replace('[[NUDGE:1]]', '[[NUDGE:2]]'), 't'), /practice link/)

@@ -6,7 +6,9 @@
 // to guides already on the site (new home pages, and three whole guides); and the imports after those (the merged banks'
 // revisions, which relink guide notes from the revision they publish then, the copies' revisions, and Ready Materials
 // batches 5 and 6; the owner's guides of 30 Nov 2026: FIN101's topic names restored in its bank and its copy's, ECO201's
-// first guide); and last the guides that take the place of a whole guide on the site (FIN101's, and FIN-CM101's copy).
+// first guide); and last the guides that take the place of a whole guide on the site (FIN101's, and FIN-CM101's copy); the
+// owner's final pack of 30 Nov 2026 for guides on the site; the guide copies made after it (ACS-CM207's of ACS207, 1 Dec 2026),
+// each note as its source publishes it then; and her pack of 1 Dec 2026 for guides on the site.
 const assert = require('node:assert/strict')
 const { buildManifest } = require('./source-manifest.cjs')
 const { buildImports } = require('./official-banks.cjs')
@@ -17,8 +19,10 @@ const { guideReplacementPlans, guidesWithReplacements, publishedWithGuideReplace
 const { REVISION_ACTOR } = require('./official-banks.cjs')
 const { GUIDE_ACTOR } = require('./study-guides.cjs')
 const { GUIDE_REPLACEMENT_ACTOR } = require('./study-guides/replacements.cjs')
-const { finalPackGuidePlan, guidesWithFinalPack, publishedWithFinalPackGuides } = require('./guide-final-pack.cjs')
+const { PACK_1DEC, finalPackGuidePlan, guidesWithFinalPack, publishedWithFinalPackGuides } = require('./guide-final-pack.cjs')
 const { GUIDE_UPDATE_MIGRATION } = require('./study-guides/updates.cjs')
+const { FINAL_PACK_GUIDE_MIGRATION } = require('./study-guides/final-pack.cjs')
+const { GUIDE_COPIES } = require('./study-guides/imports.cjs')
 const { OWNER_RULE_MIGRATION, ownerRulePlan, publishedAfter, publishedBefore, publishedWithCopies,
   publishedWithLater } = require('./owner-rule.cjs')
 
@@ -44,7 +48,11 @@ function contentLayers(manifest = buildManifest()) {
   }
   // The copies follow the owner content rule; the rule is written against what comes before them. A guide copy on a new
   // course (ACS213, FIN313) follows its bank copy among the later imports. A copy's revision copies no guide.
-  const allGuideCopies = guideCopyPlans(allGuides, [...copies, ...later.filter(plan => plan.copyOf && !plan.revises)], manifest)
+  // A guide copy made after the owner's final pack (ACS-CM207, 1 Dec 2026) is planned once that pack's notes are known, below.
+  const bankCopies = [...copies, ...later.filter(plan => plan.copyOf && !plan.revises)]
+  const lateCopyEntries = GUIDE_COPIES.filter(entry => entry.migration > FINAL_PACK_GUIDE_MIGRATION)
+  const allGuideCopies = guideCopyPlans(allGuides, bankCopies, manifest,
+    { entries: GUIDE_COPIES.filter(entry => !lateCopyEntries.includes(entry)) })
   const guideCopies = allGuideCopies.filter(plan => !plan.newCourse)
   const laterGuideCopies = allGuideCopies.filter(plan => plan.newCourse)
   const updates = guideUpdatePlans(allGuides)
@@ -147,15 +155,45 @@ ${guideUpdateStateSql([REVISION_ACTOR])}`].filter(Boolean).join('\n')
   for (const item of finalPack.items.filter(entry => entry.kind === 'note')) {
     noteState.set(item.itemId, { payload: item.after, revision: item.base + 1 })
   }
+  for (const item of finalPack.items.filter(entry => entry.kind === 'course_overview')) overviewRevision.set(item.itemId, item.base + 1)
+  // The guide copies made after the final pack (ACS-CM207 of ACS207, owner 1 Dec 2026): each note is its source's as it
+  // publishes now, at the copy's own revision one. No replacement took the place of their sources.
+  assert.ok(lateCopyEntries.every(entry => !replacements.some(plan => plan.code === entry.copyOf)), 'a late copy of a guide on the site')
+  const lateGuideCopies = guideCopyPlans(allGuides, bankCopies, manifest,
+    { entries: lateCopyEntries, payloadOf: note => noteState.get(note.itemId).payload })
+  for (const plan of lateGuideCopies) for (const note of plan.notes) noteState.set(note.itemId, { payload: note.payload, revision: 1 })
+  // Her pack of 1 Dec 2026 for guides on the site (guide-final-pack.cjs, PACK_1DEC): each topic she changed, from the revision
+  // it publishes after the final pack, the copies following their sources.
+  const atFinal = list => guidesWithFinalPack(current(list), finalPack)
+  const pack1Dec = finalPackGuidePlan(atFinal(allGuides), atFinal([...allGuideCopies, ...lateGuideCopies]), noteState, overviewRevision,
+    [], PACK_1DEC)
+  const pack1DecIds = new Set(pack1Dec.items.map(item => item.itemId))
+  const ownRevisionNow = plan => plan.notes.every(note => noteState.get(note.itemId).revision === 1)
+    && (!plan.overview || overviewRevision.get(plan.overview.itemId) === (plan.overview.create ? 1 : plan.overview.beforeRevision + 1))
+  pack1Dec.clean = [...currentGuides, ...currentCopies].filter(plan => plan.migration > OWNER_RULE_MIGRATION
+    && (plan.notes.some(note => pack1DecIds.has(note.itemId)) || pack1DecIds.has(plan.overview?.itemId)) && ownRevisionNow(plan))
+  pack1Dec.relinks = later.filter(plan => (plan.relink?.notes ?? []).some(note => pack1DecIds.has(note.itemId)))
+  assert.ok(pack1Dec.relinks.every(plan => plan.v2), 'her pack of 1 Dec changes no note an earlier kind of relink moved')
+  // Its test keeps the final pack applied, so it reruns only the relinks none of whose notes the final pack changed.
+  pack1Dec.rerunRelinks = pack1Dec.relinks.filter(plan => plan.relink.notes.every(note => !finalIds.has(note.itemId)))
+  pack1Dec.updated = updates.some(item => pack1DecIds.has(item.itemId))
+  // The items the final pack changed that her pack of 1 Dec changes again, at the revision its rollback leaves as theirs.
+  pack1Dec.again = new Map(pack1Dec.items.filter(item => finalIds.has(item.itemId)).map(item => [item.itemId, item.base + 1]))
+  for (const item of pack1Dec.items.filter(entry => entry.kind === 'note')) {
+    noteState.set(item.itemId, { payload: item.after, revision: item.base + 1 })
+  }
+  for (const item of pack1Dec.items.filter(entry => entry.kind === 'course_overview')) overviewRevision.set(item.itemId, item.base + 1)
   const before = publishedBefore(manifest, plans, revisions, guides)
   const rule = ownerRulePlan(before, guides)
   // The later imports before the updates, the updates, the later imports after them, then the replacements.
   const earlierLater = plan => plan.migration < GUIDE_UPDATE_MIGRATION
-  const laterGuidesAll = [...laterGuides, ...laterGuideCopies]
-  const after = publishedWithFinalPackGuides(publishedWithGuideReplacements(publishedWithLater(publishedWithGuideUpdates(
-    publishedWithLater(publishedWithCopies(publishedAfter(before, rule), copies, guideCopies), later.filter(earlierLater),
-      laterGuidesAll.filter(earlierLater)), updates),
-  later.filter(plan => !earlierLater(plan)), laterGuidesAll.filter(plan => !earlierLater(plan))), replacements), finalPack)
+  // A late guide copy is published with the later imports, on the course its bank copy creates: no layer before it touches
+  // that course.
+  const laterGuidesAll = [...laterGuides, ...laterGuideCopies, ...lateGuideCopies]
+  const after = publishedWithFinalPackGuides(publishedWithFinalPackGuides(publishedWithGuideReplacements(publishedWithLater(
+    publishedWithGuideUpdates(publishedWithLater(publishedWithCopies(publishedAfter(before, rule), copies, guideCopies),
+      later.filter(earlierLater), laterGuidesAll.filter(earlierLater)), updates),
+  later.filter(plan => !earlierLater(plan)), laterGuidesAll.filter(plan => !earlierLater(plan))), replacements), finalPack), pack1Dec)
   // Every note at the revision its last layer published; the relinked ones are those a bank import moved.
   const noteRevision = new Map([...noteState].filter(([, state]) => state.revision > 1).map(([id, state]) => [id, state.revision]))
   const relinkIds = new Set(later.flatMap(plan => (plan.relink?.notes ?? []).map(note => note.itemId)))
@@ -164,12 +202,16 @@ ${guideUpdateStateSql([REVISION_ACTOR])}`].filter(Boolean).join('\n')
   // A guide a replacement took the place of publishes the replacement's notes now (guide-replacements.cjs).
   const now = list => guidesWithReplacements(list, replacements)
     .map(plan => ({ ...plan, notes: plan.notes.map(note => ({ ...note, payload: noteState.get(note.itemId).payload })) }))
-  // An overview the final pack changed publishes its revision, with her line about the exam as its text.
-  const guidesNow = guidesWithFinalPack(now(guidesWithUpdates(guides, updates)), finalPack)
-  const laterGuidesNow = guidesWithFinalPack(now(guidesWithUpdates(laterGuides, updates)), finalPack)
-  return { manifest, banks, plans, copies, later, revisions, allGuides, guides, laterGuides, guideCopies, laterGuideCopies,
-    before, rule, after, relinked, relinkedRevision, noteRevision, guidesNow, laterGuidesNow,
-    guideCopiesNow: now(guideCopies), laterGuideCopiesNow: now(laterGuideCopies), updates, replacements, finalPack, overviewRevision }
+  // An overview the final pack changed publishes its revision, with her line about the exam as its text; a note her pack of
+  // 1 Dec changed again publishes that pack's text.
+  const packs = list => guidesWithFinalPack(guidesWithFinalPack(list, finalPack), pack1Dec)
+  const guidesNow = packs(now(guidesWithUpdates(guides, updates)))
+  const laterGuidesNow = packs(now(guidesWithUpdates(laterGuides, updates)))
+  const allLaterGuideCopies = [...laterGuideCopies, ...lateGuideCopies]
+  return { manifest, banks, plans, copies, later, revisions, allGuides, guides, laterGuides, guideCopies,
+    laterGuideCopies: allLaterGuideCopies, before, rule, after, relinked, relinkedRevision, noteRevision, guidesNow, laterGuidesNow,
+    guideCopiesNow: now(guideCopies), laterGuideCopiesNow: now(allLaterGuideCopies), updates, replacements, finalPack,
+    pack1Dec, overviewRevision }
 }
 
 module.exports = { contentLayers }

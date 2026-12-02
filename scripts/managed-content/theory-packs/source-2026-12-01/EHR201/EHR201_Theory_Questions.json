@@ -1,0 +1,537 @@
+[
+ {
+  "id": "EHR201-T001",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "\"Human resource planning is not recruitment; it decides whether recruitment is needed at all.\"\n\n(a) Explain the meaning of human resource planning (HRP), citing the views of any three authors. (7.5 marks)\n\n(b) Examine the quantitative, qualitative and strategic perspectives of HRP, giving an example of each. (10 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Meaning of HRP**\n\nHuman resource planning is the process of analysing and identifying the **need for** and the **availability of** human resources so that the organisation can meet its objectives. In short, it is getting the **right number** and the **right kind** of people in the **right place** at the **right time**. Manpower planning is the older name for the same thing, and HRP is a **continuous** process, not a one-off event.\n\nViews of authors:\n\n- **Dale S. Beach:** deciding and ensuring that the organisation has an **adequate number of qualified people** in the **right jobs** at the **right times**, meeting the needs of the enterprise and satisfying the individuals.\n- **Walker (1980):** **analysing** an organisation's HR **needs under changing conditions** and **developing the activities** needed to meet those needs.\n- **Fajana (2002):** **forecasting and planning** for the right number and kinds of people at the right places and times, so that the organisation meets its **objectives** and its members **satisfy their needs**.\n- (Others: Megginson (1977), an **integrated approach** to the planning side of the personnel function; Armstrong (2011), a **quantitative and qualitative** process guided by mission, goals, objectives, strategies and policies.)\n\nCommon to the definitions: a **future** orientation, **quantity and quality** of people, **timing and placement**, and a link to **organisational objectives**. HRP is not the same as recruitment: recruitment is only one action that may follow from the plan, while HRP decides **whether** recruitment is needed, how many, of what kind and when.\n\n**(b) Perspectives of HRP**\n\n1. **Quantitative (\"hard\") perspective:** concerned with **numbers**: how many people, of which grade, and when. It relies on data, ratios and forecasts. *Example:* a telecoms firm forecasts that it needs 40 more network engineers in three years.\n2. **Qualitative (\"soft\") perspective:** concerned with the **kind** of people: skills, competencies, attitudes, motivation, commitment and culture. *Example:* the same firm decides the engineers must have 5G and cybersecurity skills and fit a customer-first culture. Armstrong's definition combines the two: HRP is **quantitative and qualitative**.\n3. **Strategic perspective:** HRP is **linked to corporate strategy**; the HR plan exists to deliver the business plan. It draws on **strategic HRM** (HR policies, processes and practices that help the organisation reach its goals through its employees), **core competence** (Hamel and Prahalad: a unique capability that sets the firm apart) and **VRIO** (Barney and Wright: people give competitive advantage when they are valuable, rare, hard to imitate and organised). *Example:* a manufacturer that decides to export to other ECOWAS countries must add export-sales staff, French-speaking customer-service officers and quality-control specialists. The business strategy drives the HR plan.\n\n**Conclusion:** a sound HR plan combines all three: the right numbers, the right quality, and both tied to where the organisation is going.",
+  "marking_points": [
+   "(a) Meaning of HRP: need for and availability of HR to meet objectives; right number, kind, place, time (1.5 marks)",
+   "(a) Three authors correctly cited (e.g. Beach, Walker, Fajana), 1.5 marks each (4.5 marks)",
+   "(a) Common elements / HRP is continuous and is not recruitment (1.5 marks)",
+   "(b) Quantitative (hard) perspective explained with example (3 marks)",
+   "(b) Qualitative (soft) perspective explained with example; Armstrong combines both (3 marks)",
+   "(b) Strategic perspective: link to corporate strategy, SHRM, core competence, VRIO (3 marks)",
+   "(b) Example of strategy driving the HR plan / conclusion (1 mark)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T002",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "HRP has been described as a continuous process rather than a one-off event.\n\n(a) Discuss seven questions that HRP seeks to answer for an organisation. (10.5 marks)\n\n(b) Explain why HRP must be continuous, and show how an organisation without HRP is likely to behave. (7 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Questions HRP answers**\n\nHRP is the process of analysing and identifying the need for and the availability of human resources so the organisation can meet its objectives. It tries to answer these questions:\n\n1. **How many people will be needed?** The quantitative question: the number and grades of staff required for the expected level of activity.\n2. **What skills, knowledge and competencies will they need?** The qualitative question: new products, technology or markets change the kind of people required.\n3. **Can existing staff meet these needs?** Before looking outside, the plan checks the skills, experience and potential of present employees.\n4. **Do employees need further training or development, and in what areas?** Gaps between present and required competencies point to training.\n5. **Is recruitment necessary?** Only after steps 3 and 4 does the plan decide whether, how many and when to hire.\n6. **Should the organisation right-size, and by what strategy?** Cost-cutting or lower activity may call for a hiring freeze, redeployment or other reductions; this links HRP to downsizing and restructuring.\n7. **How should productivity and commitment be managed?** Having the right people is not enough; they must be used well and kept committed.\n\nQuestions 1 and 5 are quantitative; 2, 4 and 7 are qualitative; 6 links HRP to downsizing.\n\n**(b) Why HRP must be continuous**\n\n- The business and its environment keep changing (competition, technology, the economy and government regulation), so a plan made once quickly goes out of date. The plan must be **reviewed and revised regularly**, usually as a **rolling plan** that is moved one year forward each year.\n- The HRP process itself ends with **audit and adjustment**: results are measured against the plan, deviations are corrected and forecasts are updated, which feeds back into the next round.\n\n**Organisation without HRP:** it reacts only when a vacancy appears. This leads to **rushed hiring**, **key posts left vacant**, and **wasted money** (for example, costly emergency hiring followed later by layoffs). HRP lets it act **before** the problem arrives: for instance, a food processor that expects a slow season can plan to cut overtime, freeze hiring or redeploy staff instead of recruiting.",
+  "marking_points": [
+   "(a) Seven questions (how many; skills; existing staff; training; recruitment; right-sizing; productivity and commitment), 1.5 marks each with brief explanation (10.5 marks)",
+   "(b) Environment and business change; plan reviewed regularly / rolling plan (2.5 marks)",
+   "(b) Audit-and-adjust stage feeds back into the process (1.5 marks)",
+   "(b) Without HRP: reacts only to vacancies; rushed hiring, vacant key posts, wasted money; example (3 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T003",
+  "topic": "1. The Concept of Human Resource Planning",
+  "question": "Company P (illustrative), a packaged-food manufacturer in Ogun State, has decided to begin exporting to other West African countries within three years. Its managing director says that \"HR will find staff when the time comes.\"\n\n(a) Using the ideas of strategic human resource management, core competence and VRIO, advise the managing director why Company P's HR plan must flow from its business strategy. (10 marks)\n\n(b) Explain how an HRM strategy serves as a blueprint for Company P, and outline the planning cycle it should follow. (7.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Why the HR plan must flow from the strategy**\n\nThe managing director is relying on the old assumption that staff can always be found when needed, which suits only small, stable firms using simple skills. Under the **strategic perspective**, HRP is linked to corporate strategy: the HR plan exists to deliver the business plan.\n\n- **Strategy** means deciding the organisation's key goals and the actions needed to reach them. Company P's goal (exporting within three years) creates new people needs: export-sales staff, French-speaking customer-service officers and quality-control specialists. These are not available \"off the shelf\" at short notice.\n- **Strategic human resource management (SHRM)** is all the HR policies, processes and practices that help the organisation reach its goals **through its employees**. Recruitment, training and pay must be designed now so that the export plan has the people it needs when it starts.\n- **Core competence** (Hamel and Prahalad) is a unique capability that creates high value and sets the firm apart. If Company P's competence is, say, consistent product quality, HRP must protect and build the people who carry it (quality-control and production specialists) before expansion stretches them.\n- **VRIO** (Barney and Wright): people are a source of competitive advantage when they are **valuable**, **rare**, hard to **imitate** and **organised** (the firm is organised to use them). Skilled export staff are rare in the labour market; waiting until \"the time comes\" means competing for them at a premium, or not getting them at all.\n\n**Advice:** start the HR plan now, from the export strategy: forecast the numbers and skills needed, check which current staff can be trained or transferred, and plan recruitment with enough lead time.\n\n**(b) HRM strategy as a blueprint**\n\nAn HRM strategy is a **blueprint** showing:\n\n1. **where employees will come from** (internal promotion and transfer, or external recruitment);\n2. **when** they will be needed (in step with the export timetable); and\n3. **what training** they will need (for example language, export documentation and quality standards).\n\n**Planning cycle:** **analysis → setting objectives → deciding actions → committing resources → checking outcomes**, then repeating, so the plan is revised as the export project develops.",
+  "marking_points": [
+   "(a) Old \"staff can always be found\" assumption rejected; HR plan delivers the business plan (2 marks)",
+   "(a) Strategy and SHRM explained and applied to the export plan (3 marks)",
+   "(a) Core competence (Hamel and Prahalad) applied (2 marks)",
+   "(a) VRIO (Barney and Wright) explained and applied (2 marks)",
+   "(a) Clear advice to the managing director (1 mark)",
+   "(b) Blueprint: where employees come from, when needed, what training (1.5 marks each) (4.5 marks)",
+   "(b) Planning cycle: analysis, objectives, actions, resources, checking outcomes (3 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T004",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "(a) Distinguish between micro and macro human resource planning on any six bases. (12 marks)\n\n(b) Highlight two similarities between micro and macro HRP and explain how the two depend on each other. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\n**Micro HRP** is HRP done at the **organisational (corporate or enterprise) level**: a single organisation plans the number and kind of people it needs, and how to get, develop and use them. **Macro HRP** is HRP for the **workforce of the whole economy**: the economist's or government's perspective, forecasting the nation's demand for and supply of skilled people and shaping education, training and employment policy to match.\n\n**(a) Differences**\n\n| Basis | Micro HRP | Macro HRP |\n|---|---|---|\n| Level | Organisation (enterprise, department, job) | Nation or sector of the economy |\n| Who plans | Management, HR department, line managers | Government, its ministries and planning agencies |\n| Scope | One organisation's workforce | The whole labour force of the economy |\n| Main purpose | Meet the organisation's objectives (output, profit, service) | National economic and social development; employment; matching education to jobs |\n| Typical tools | Skills inventories, replacement charts, ratio and trend analysis, recruitment, training, redeployment | Labour-force statistics, education and training policy, employment policy, scholarships, migration policy |\n| Time horizon | Usually shorter (current year to about five years) | Usually longer (many years ahead) |\n| Data used | Personnel records, sales forecasts, turnover rates | National population, employment and education data |\n\nNote that \"macro\" does not mean \"a big company\": a very large firm planning its own staff is still doing micro HRP.\n\n**(b) Similarities and interdependence**\n\n1. Both **forecast the demand for and supply of** people and act on the **gap**.\n2. Both aim at the **right number and quality** of people at the right time.\n\n**Interdependence:** firms draw their staff from the national pool of skills, which macro planning shapes (through education, training and mobility policies); in turn, national plans rely on what employers report they need. A shortage of engineers in the national pool, for example, limits every firm's micro plan, while employers' forecasts tell government how many engineers to train.",
+  "marking_points": [
+   "(a) Definitions of micro and macro HRP (2 marks)",
+   "(a) Six valid bases of distinction (level, who plans, scope, purpose, tools, time horizon or data), 1.5 marks each (9 marks)",
+   "(a) A large firm planning its own staff is still micro HRP (1 mark)",
+   "(b) Two similarities (forecast demand and supply; right number and quality), 1.5 marks each (3 marks)",
+   "(b) Interdependence explained (national skills pool and employers' reported needs) (2.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T005",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "Human resource planning can be carried out at several levels, from the nation down to a single job.\n\n(a) Discuss six levels of HRP, using the health sector in Nigeria to illustrate each level. (12 marks)\n\n(b) Indicate which of these levels are macro and which are micro in nature, and explain where industry-level planning sits. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Levels of HRP (widest to narrowest)**\n\n1. **National level:** the central government forecasts the **nation's** demand for and supply of human resources. *Health illustration:* estimating how many doctors, nurses and other health workers the whole country will need in future.\n2. **Sectoral level:** planning for a **sector** of the economy, such as agriculture, industry or services. *Illustration:* planning for the health sector as a whole.\n3. **Industry level:** planning for one **industry**. *Illustration:* planning the workforce of private hospitals.\n4. **Unit (enterprise) level:** planning by a **single organisation** for its own workforce. *Illustration:* one teaching hospital planning its staff.\n5. **Departmental level:** planning for one **department**. *Illustration:* the hospital's nursing department.\n6. **Job level:** planning for a **job family** within a department. *Illustration:* the number of theatre nurses needed.\n\nThe levels are **nested**: job plans add up to the department plan, department plans to the unit plan, and many organisations together make up an industry, a sector and the nation. The job level is the narrowest; the national level is the widest.\n\n**(b) Macro or micro**\n\n- **National and sectoral** planning are **macro** in nature: they cover the workforce of the economy or a whole sector and are done by government and its agencies.\n- **Unit, departmental and job** planning are **micro**: they are done by an organisation for its own workforce.\n- **Industry-level** planning **sits between the two**: it covers many organisations (wider than any one firm) but only one industry (narrower than a sector or the nation).",
+  "marking_points": [
+   "(a) Six levels named in the correct order and explained, with a health-sector illustration, 2 marks each (12 marks)",
+   "(b) National and sectoral = macro (1.5 marks)",
+   "(b) Unit, departmental and job = micro (1.5 marks)",
+   "(b) Industry level sits between the two, with reason (2.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T006",
+  "topic": "2. Types of Human Resource Planning: Micro and Macro",
+  "question": "\"Macro human resource planning is the economist's view of manpower.\"\n\n(a) Examine three ways in which macro HRP supports national economic development, naming Nigerian bodies whose work contributes to it. (7.5 marks)\n\n(b) Discuss any five factors that shape macro HRP, and explain why macro planners must look far ahead. (10 marks)",
+  "marks": 17.5,
+  "model_answer": "**Introduction:** macro HRP is HRP for the **workforce of the whole economy**: government forecasts the country's demand for and supply of skilled people and shapes education, training and employment policy to match them.\n\n**(a) Support for national development**\n\n1. **Reforming education** so that schools and universities produce the skills employers need. In Nigeria the **National Universities Commission (NUC)** regulates universities and approves programmes, shaping the supply of graduates.\n2. **Skills development** through vocational and technical training. The **Industrial Training Fund (ITF)** funds and promotes skills training for industry.\n3. **Geographical mobility**: helping workers move to where the jobs are, so that shortages in one area and surpluses in another are reduced.\n\nPlanners also need data: the **National Bureau of Statistics (NBS)** publishes labour-force and unemployment data used in macro planning, and the **Federal Ministry of Labour and Employment** leads employment policy.\n\n**(b) Factors that shape macro HRP**\n\n1. **Technological change:** new technology changes the skills the economy needs and can reduce some jobs.\n2. **Demographic shifts:** population growth, age structure and migration change the size and make-up of the labour force.\n3. **Skill shortages:** gaps in key occupations must be planned for through training and education.\n4. **Government regulation:** policies and rules on employment and training affect both demand and supply.\n5. **Laws on layoffs:** rules on redundancy and dismissal affect how quickly employers can adjust their workforce.\n6. **Pressure groups:** unions and other groups influence employment and training policy.\n\n**Why look far ahead:** these factors **move slowly but powerfully**. Training a doctor or an engineer takes many years, and population changes take a generation to work through, so macro plans must cover a **long time horizon** (many years ahead) to have any effect.",
+  "marking_points": [
+   "(a) Education reform with NUC as example (2.5 marks)",
+   "(a) Skills development with ITF as example (2.5 marks)",
+   "(a) Geographical mobility explained (data from NBS / Ministry of Labour credited where used) (2.5 marks)",
+   "(b) Any five factors (technology, demographics, skill shortages, regulation, layoff laws, pressure groups), 1.5 marks each (7.5 marks)",
+   "(b) Long horizon: factors move slowly but powerfully; training takes years (2.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T007",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "\"The old assumption that staff can always be found when they are needed no longer holds.\"\n\n(a) State the two broad objectives of human resource planning. (3 marks)\n\n(b) Discuss six reasons why HRP is important to a modern organisation. (9 marks)\n\n(c) Explain five ways in which HRP benefits the workers themselves, with an example. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Two broad objectives**\n\n1. To provide for **present and future personnel needs** in both **quantity and quality**.\n2. To ensure the **optimum use of people already employed**.\n\n**(b) Importance to the organisation**\n\nThe assumption that staff can always be found worked only for **small, stable** firms using **simple** skills. Modern organisations are large, complex and change fast, so they need formal HRP.\n\n1. **Determines future personnel needs**, avoiding both shortage and surplus.\n2. **Helps the organisation cope with change**: competition, technology and government regulation.\n3. **Keeps scarce skills** by planning to attract and retain them.\n4. **Integrates** people plans with **strategic (corporate) planning**.\n5. **Provides the basis for recruitment**, selection, training and other HR programmes.\n6. **Helps meet government rules**, such as equal-opportunity requirements and, in Nigeria's public sector, the **federal character principle** (section 14(3) of the 1999 Constitution), which requires the federal government and its agencies to reflect the federal character of Nigeria so that no few states or ethnic groups dominate.\n\nOther benefits include better use of people, economies in hiring and coordination of HR activities with other units.\n\n**(c) Benefits to workers**\n\n1. **Career paths:** HRP identifies career paths and development avenues, showing employees where they can grow.\n2. **Training and development:** it identifies competency gaps, so training goes to those who need it.\n3. **Job security and redeployment:** when staff are in surplus, it allows **redeployment and upskilling instead of termination**.\n4. **Retention:** spotting turnover risks early helps keep skilled staff (pay review, career moves, development).\n5. **Fair procedures:** orderly recruitment, placement and promotion, so workers are not overloaded by understaffing or left idle by overstaffing.\n\n*Example:* a bank that automates cash counting and no longer needs 40 cashiers can, because HRP saw the change a year ahead, retrain them as sales and customer-relationship officers instead of laying them off.",
+  "marking_points": [
+   "(a) Present and future needs in quantity and quality (1.5 marks)",
+   "(a) Optimum use of people already employed (1.5 marks)",
+   "(b) Six reasons (future needs; coping with change; scarce skills; link to strategy; basis for HR programmes; government rules / federal character), 1.5 marks each (9 marks)",
+   "(c) Five benefits to workers (career paths; training; redeployment instead of termination; retention; fair procedures), 1 mark each (5 marks)",
+   "(c) Relevant example (0.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T008",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "The civil service of State Q (illustrative) prepared a manpower plan in 2019 and has not reviewed it since. The plan was drawn up by the HR directorate alone without consulting heads of department, it counts heads but says nothing about skills, and the permanent secretaries show little interest in it. Many staff records carry wrong dates of birth, so retirements cannot be predicted and posts fall vacant without replacements.\n\n(a) Identify five prerequisites for successful HRP that State Q has ignored, explaining each in relation to the case, and state two further prerequisites the service should observe. (9.5 marks)\n\n(b) Discuss four constraints that can hinder HRP in an organisation such as State Q. (8 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Prerequisites ignored**\n\n1. **Accurate, up-to-date data (personnel records):** wrong dates of birth mean planners cannot predict retirements, so posts fall vacant without replacements. Every forecast starts from accurate data on current staff.\n2. **Participation of line managers and experienced staff:** heads of department know the work and its staffing needs; a plan drawn up by the HR directorate alone misses this knowledge. HRP is not the job of the HR department alone.\n3. **Attention to competencies, not just headcount:** the plan counts heads but ignores skills, so it cannot show training needs or skill gaps.\n4. **An appropriate time horizon, usually a rolling plan:** a 2019 plan never reviewed is out of date. A rolling plan is extended one year ahead each year so the service always looks the same distance into the future.\n5. **Top management support:** without the interest of the permanent secretaries the plan has no authority or resources.\n\n**Two further prerequisites:**\n\n- **Alignment with organisational goals and strategy:** the plan should start from the government's programmes and policies.\n- **Flexibility:** the plan must respond to changes in technology, globalisation and strategy.\n\n**(b) Constraints that hinder HRP**\n\n1. **Environmental uncertainty:** economic, political and technological change can upset forecasts; for example, a sudden currency devaluation can make a planned expansion unaffordable, so the plan must be revised.\n2. **Inaccurate or incomplete data:** as in State Q, poor records make every forecast unreliable.\n3. **Short lead times for recruiting specialised staff:** some skills take long to find or train, so needs identified late cannot be met in time.\n4. **Unplanned outsourcing:** contracting work out without planning can leave existing staff idle (a surplus).\n\n**Conclusion:** State Q should clean its records, involve heads of department, plan for skills, win top management support and roll the plan forward every year.",
+  "marking_points": [
+   "(a) Accurate data linked to wrong dates of birth (1.5 marks)",
+   "(a) Line-manager participation linked to HR-only plan (1.5 marks)",
+   "(a) Competencies, not just headcount (1.5 marks)",
+   "(a) Rolling plan / appropriate time horizon linked to unreviewed 2019 plan (1.5 marks)",
+   "(a) Top management support (1.5 marks)",
+   "(a) Two further prerequisites (alignment with strategy; flexibility), 1 mark each (2 marks)",
+   "(b) Four constraints (uncertainty; poor data; short lead times; unplanned outsourcing), 2 marks each with explanation (8 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T009",
+  "topic": "3. Objectives and Importance of Human Resource Planning",
+  "question": "\"Every objective of human resource planning comes down to forecasting, balancing, using and keeping people.\"\n\n(a) Discuss the seven aims of human resource planning. (10.5 marks)\n\n(b) With the aid of an example, show how foreseeing employee turnover helps an organisation to control its human resource cost. (7 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Seven aims of HRP**\n\n1. **Obtain people with the right skills, expertise and competencies** when they are needed.\n2. **Forecast the types of human resources needed** at different times, so the organisation is not caught unprepared.\n3. **Have replacements available and prepared** to fill vacancies as they arise.\n4. **Develop and retain a trained, flexible workforce** able to adapt to change.\n5. **Make optimal use of the available workforce**, avoiding idle or overloaded staff.\n6. **Ensure recruitment policies match** present and future job numbers and requirements.\n7. **Support personnel procedures**: recruitment, placement, learning, development and career planning.\n\nThese aims follow the pattern in the quotation: **forecasting** (aims 2 and 6), **balancing** (aims 1 and 3), **using** (aim 5) and **developing and keeping** people (aims 4 and 7).\n\n**(b) Foreseeing turnover to control HR cost**\n\nForeseeing employee turnover is one of the further objectives of HRP, together with assessing surplus or shortage and **estimating the cost** of human resources.\n\n*Example:* an oil-services firm in Port Harcourt knows from its records that 15 senior technicians will retire within two years. Because it has foreseen this turnover:\n\n- it can **train juniors now** so that replacements are prepared when the seniors leave (aim 3);\n- it avoids **paying high fees to hire expatriates** at short notice later, so it estimates and controls its HR cost;\n- it avoids a gap in output while the posts are vacant; and\n- the juniors see a career path, which helps retention.\n\nWithout the forecast, the firm would face the same retirements as a surprise and pay emergency recruitment costs. Foreseeing turnover therefore turns an unplanned cost into a planned, cheaper programme.",
+  "marking_points": [
+   "(a) Seven aims correctly stated and explained, 1.5 marks each (10.5 marks)",
+   "(b) Foreseeing turnover and estimating HR cost identified as HRP objectives (1.5 marks)",
+   "(b) Suitable example of foreseen departures (1.5 marks)",
+   "(b) Cost control explained: prepared replacements, no emergency/expatriate hiring, no output gap (3 marks)",
+   "(b) Conclusion: planned programme cheaper than reaction (1 mark)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T010",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "Discuss the five stages of the human resource planning process, illustrating each stage with an example from a Nigerian organisation.",
+  "marks": 17.5,
+  "model_answer": "**Introduction:** HRP is a **process**: a sequence of linked stages repeated continuously. The last stage feeds back into the first. To illustrate, take a Lagos fintech company with 150 staff that plans to open offices in Abuja and Port Harcourt.\n\n**1. Link HRP to corporate goals and strategy.** The plan starts from what the organisation wants to achieve (expansion, new products, cost cutting); HR plans must serve the business plan. *Example:* the fintech's decision to open two new offices is the starting point.\n\n**2. Determine the current human resource situation.** Take stock of the people already employed: numbers, jobs, qualifications, skills, experience, age and performance. The main tool is the **skills inventory**. *Example:* HR counts its 150 staff and records their skills.\n\n**3. Forecast demand and supply, then compare them.** Estimate how many and what kind of people will be **needed** (demand) and how many will be **available** (supply). Comparing the two shows a **shortage**, a **surplus** or **balance**. *Example:* it forecasts that it needs 40 more software engineers and that 10 current engineers will leave: a shortage of 40 + 10 = 50.\n\n**4. Design and carry out implementation programmes.** Act on the gap through recruitment, selection, placement, appraisal, promotion, transfer, training, compensation, or layoff and redeployment. *Example:* it runs graduate recruitment and upskills support staff.\n\n**5. Audit and adjust (control and evaluation).** Measure progress against the plan, correct deviations, and update the skills inventory and forecasts. *Example:* each quarter it checks hires against target and revises the plan.\n\n**Conclusion:** stage 5 feeds back into stage 1, which makes HRP continuous. Recruitment is an implementation programme (stage 4), not the start of HRP. Other models, such as the strategic HRM process model (corporate strategy, external environment scanning, internal HR audit, HRM strategy, tactical action plans), follow the same logic in more detail.",
+  "marking_points": [
+   "Introduction: HRP is a continuous process of linked stages (1.5 marks)",
+   "Stage 1 link to corporate goals and strategy, explained with example (3 marks)",
+   "Stage 2 current HR situation / skills inventory, explained with example (3 marks)",
+   "Stage 3 forecast demand and supply and compare (shortage, surplus, balance), with example (3 marks)",
+   "Stage 4 implementation programmes, with example (3 marks)",
+   "Stage 5 audit and adjust, with example (3 marks)",
+   "Conclusion: feedback loop; correct order; another model mentioned (1 mark)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T011",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "(a) Explain the strategic HRM process model of human resource planning, distinguishing clearly between environmental scanning and the internal HR audit. (8.5 marks)\n\n(b) Place each of the following activities under the correct area of tactical HR action plans: (i) job analysis; (ii) collective bargaining; (iii) retirement and pensions; (iv) career planning and development; (v) placement and socialisation; (vi) grievance and dispute procedures; (vii) remuneration; (viii) management development. (4 marks)\n\n(c) Explain the \"consistency rule\" that governs tactical HR policies, with an example. (5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Strategic HRM process model**\n\nThe model places HRP inside the organisation's wider strategy. Its five steps:\n\n1. **Corporate strategy and policies:** the starting point.\n2. **External environment scanning:** studying outside factors that affect the supply of and demand for labour: demographic trends; employment patterns, workforce composition and work patterns; competition for labour from other employers; the education system; government employment initiatives and legislation; technology and mechanisation; and alternative work schedules such as flexitime.\n3. **Internal HR audit:** auditing **jobs** (what jobs exist, staffing levels, reporting lines, whether each job is still needed), then **employees** (capabilities, age, sex, experience), then drawing up a **workforce profile** of strengths and weaknesses.\n4. **HRM strategy formulation:** deciding the overall HR direction that fits the corporate strategy.\n5. **Tactical HR action plans** in four areas: procurement and utilisation; training and development; maintenance and rewards; labour-management relations.\n\n**Scanning vs audit:** environmental scanning looks **outside** (labour market, law, technology, education system); the HR audit looks **inside** (the organisation's own jobs and people). For example, \"legislation\" is external scanning, while an \"inventory of employees' skills\" is part of the internal audit.\n\n**(b) Tactical action plan areas**\n\n| Activity | Area |\n|---|---|\n| (i) Job analysis | Procurement and utilisation |\n| (ii) Collective bargaining | Labour-management relations |\n| (iii) Retirement and pensions | Maintenance and rewards |\n| (iv) Career planning and development | Training and development |\n| (v) Placement and socialisation | Procurement and utilisation |\n| (vi) Grievance and dispute procedures | Labour-management relations |\n| (vii) Remuneration | Maintenance and rewards |\n| (viii) Management development | Training and development |\n\n**(c) Consistency rule**\n\nTactical policies must fit **each other** and fit the **business strategy**. Recruitment, training, pay and employee-relations policies should pull in the same direction as the corporate plan. *Example:* a firm that plans to compete on **quality** cannot recruit cheaply, skip training and pay below the market; its tactics would contradict its strategy and each other. It should instead recruit skilled staff, train them well and pay competitively to keep them.",
+  "marking_points": [
+   "(a) Five steps of the model in order, 1.5 marks each (7.5 marks)",
+   "(a) Scanning looks outside, audit looks inside, with an example (1 mark)",
+   "(b) Eight activities correctly placed, 0.5 mark each (4 marks)",
+   "(c) Tactical policies must fit each other and the business strategy (2.5 marks)",
+   "(c) Suitable example (e.g. quality strategy vs cheap recruitment, no training, low pay) (2.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T012",
+  "topic": "4. Stages of the HRP Process and Models of HRP",
+  "question": "Hospital H (illustrative) has prepared the following data for next year:\n\n| Staff group | Demand next year | Present staff | Expected leavers |\n|---|---|---|---|\n| Nurses | 150 | 128 | 14 |\n| Laboratory scientists | 24 | 20 | 3 |\n| Records officers | 30 | 38 | 2 |\n\n(a) Using the net human resource requirement model, compute the supply and the net requirement for each staff group and state whether each shows a shortage or a surplus. (7 marks)\n\n(b) Recommend one suitable action for each staff group. (4.5 marks)\n\n(c) Explain the four time horizons of HRP and state the horizon into which each of the following falls: (i) filling next month's vacancies on a ward; (ii) staffing a new wing that will open in four years. (6 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Net requirement**\n\nThe net HR requirement model has four steps: determine **demand**; determine **supply** (internal and external, including skills); determine the **net requirement = demand − supply**; and implement programmes to deal with the **shortage or surplus**. Here supply = present staff − expected leavers.\n\n| Staff group | Demand | Supply (present − leavers) | Net requirement (demand − supply) | Result |\n|---|---|---|---|---|\n| Nurses | 150 | 128 − 14 = 114 | 150 − 114 = 36 | Shortage of 36 |\n| Laboratory scientists | 24 | 20 − 3 = 17 | 24 − 17 = 7 | Shortage of 7 |\n| Records officers | 30 | 38 − 2 = 36 | 30 − 36 = −6 | Surplus of 6 |\n\nA **positive** net requirement is a **shortage**; a **negative** one is a **surplus**.\n\n**(b) Actions**\n\n- **Nurses (shortage of 36):** recruitment and selection (for example from nursing schools and adverts), supported by overtime in the short term.\n- **Laboratory scientists (shortage of 7):** promote or transfer qualified staff from within, or recruit; training to upgrade existing laboratory staff.\n- **Records officers (surplus of 6):** freeze recruitment into the grade and retrain and redeploy the extra officers to other jobs (for example to a unit that is short of staff), before considering any exits.\n\n**(c) Time horizons**\n\n| Horizon | Period covered | Nature |\n|---|---|---|\n| Current | Up to 1 year | Immediate staffing; most accurate |\n| Short run | 1 to 2 years beyond the current year | Near-term needs from known plans |\n| Medium run | 2 to 5 years | Planned growth, new projects |\n| Long run | Beyond 5 years | Broad direction, based on stated assumptions |\n\n(i) Filling next month's vacancies on a ward is a **current** plan.\n\n(ii) Staffing a new wing that opens in four years is a **medium-run** plan.\n\nThe further ahead the plan, the less certain the forecast, so long-run plans must state their assumptions and the plan should be rolled forward each year.",
+  "marking_points": [
+   "(a) Model steps / net requirement = demand − supply (1 mark)",
+   "(a) Supply for nurses 114, laboratory scientists 17, records officers 36 (1 mark each) (3 marks)",
+   "(a) Net: shortage 36, shortage 7, surplus 6 (1 mark each) (3 marks)",
+   "(b) Suitable action for each group, 1.5 marks each (shortage remedies for nurses and scientists; surplus remedy for records officers) (4.5 marks)",
+   "(c) Four horizons with periods, 1 mark each (4 marks)",
+   "(c) (i) current; (ii) medium run, 1 mark each (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T013",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "Human Resource Planning precedes other functions of Human Resource Management. Discuss the role of Human Resource Information System in the effectiveness of this function.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nHuman resource planning (HRP) is the process of analysing and identifying the need for and the availability of human resources so that the organisation can meet its objectives. It comes before the other HR functions because it decides whether, how many, of what kind and when people should be recruited, trained, promoted, redeployed or released.\n\nA **human resource information system (HRIS)**, also called a human resource management system (HRMS), is a system used to **acquire, store, manipulate, analyse, retrieve and distribute** information about an organisation's human resources (Kavanagh, Gueutal and Tannenbaum, 1990). It brings HRM and information technology together and follows an employee from first interest in joining until exit. Its subsystems include recruitment, personnel, **manpower planning**, training, health, appraisal, payroll and personnel statistics information.\n\n**Role of HRIS in effective HRP**\n\n1. **Accurate, up-to-date records as the base of every forecast:** effective HRP needs a comprehensive HR information system, because every forecast starts from accurate data on current staff. An HRIS keeps complete records (for example, correct dates of birth, so retirements can be predicted).\n2. **Skills inventories:** records of each employee's qualifications, skills, training, experience and performance, used to find internal candidates and skill gaps (internal supply).\n3. **Management inventories:** the same for managers, plus promotion readiness.\n4. **Replacement charts:** for each key post, the incumbent, likely departure date and ready replacements.\n5. **Succession planning:** tracking potential successors and their development.\n6. **Workforce analytics:** analysing data to spot trends, such as **predicting turnover** in a department.\n7. **Workforce scheduling:** matching staff to shifts and workloads.\n8. **HR dashboards:** key HR measures at a glance (headcount, turnover, vacancies, training, pay costs), used to monitor the plan in the audit-and-adjust stage.\n\n*Example:* a bank's HRIS shows that 30% of branch managers are within three years of retirement and the replacement chart shows only four ready successors, so HR plans an accelerated management programme. The HRIS has turned raw records into a planning decision. In Nigeria's federal service, the **Integrated Personnel and Payroll Information System (IPPIS)** links each worker's record to payroll, which helps remove \"ghost workers\" and gives a true headcount for planning.\n\n**Limits to note:** an HRIS is only as good as its data (\"garbage in, garbage out\"); it involves cost, complexity and time, must be sized to the organisation, and personal data must be kept secure.\n\n**Conclusion:** because HRP precedes and guides other HR functions, its quality depends on the quality of HR information. A well-maintained HRIS makes forecasting faster and more accurate and lets the plan be monitored and adjusted continuously.",
+  "marking_points": [
+   "HRP defined and why it precedes other HR functions (2 marks)",
+   "HRIS defined (acquire, store, manipulate, analyse, retrieve, distribute) with subsystems (2.5 marks)",
+   "Accurate, up-to-date records as the base of forecasting (2 marks)",
+   "Skills and management inventories (internal supply) (2 marks)",
+   "Replacement charts and succession planning (2 marks)",
+   "Workforce analytics (turnover prediction) and scheduling (2 marks)",
+   "Dashboards for monitoring the plan (1.5 marks)",
+   "Example (e.g. bank retirement data; IPPIS headcount) (1.5 marks)",
+   "Limits (data quality, cost, security) and conclusion (2 marks)"
+  ],
+  "origin": "past paper 2018/2019 (IRP 322)"
+ },
+ {
+  "id": "EHR201-T014",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "A federal agency (illustrative) still keeps all its personnel records in paper files and wants to install a human resource information system.\n\n(a) Explain what an HRIS does, naming its six functions and any four of its subsystems. (8 marks)\n\n(b) Advise the agency on the steps it should follow to select and then to implement the technology. (9.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) What an HRIS does**\n\nA human resource information system (HRIS), also called a human resource management system (HRMS), is a system used to handle information about an organisation's human resources. It is usually one database or a set of linked databases, bringing HRM and information technology together, and it follows an employee from the moment they show interest in joining until they exit.\n\n**Six functions:** it **acquires**, **stores**, **manipulates**, **analyses**, **retrieves** and **distributes** HR information (Kavanagh, Gueutal and Tannenbaum, 1990).\n\n**Subsystems (any four):**\n\n1. **Recruitment information:** vacancies, applicants, selection results.\n2. **Personnel information:** personal records, transfers, increments, promotions.\n3. **Manpower planning information:** staff mobilisation, career and succession planning, skills.\n4. **Training information:** courses attended, training needs.\n5. **Health information:** medical records, sickness absence.\n6. **Appraisal information:** performance ratings.\n7. **Payroll information:** pay, deductions, allowances.\n8. **Personnel statistics:** headcount, turnover, absence figures.\n\nAn HRIS is not just payroll; payroll is one module among several.\n\n**(b) Advice on selection and implementation**\n\n*Selecting the technology:*\n\n1. **Needs analysis (first step):** decide what problems the system must solve, and for whom (for example accurate headcount, retirement forecasting, leave records).\n2. **Explore the marketplace:** identify vendors and products.\n3. **Request for proposal (RFP):** invite vendors to bid, often in two parts: what the agency needs, and what the vendor must state about its product and price.\n4. **Evaluate the proposals** and choose.\n\n*Implementing it:*\n\n1. Decide whether to **adapt the technology to existing processes or change the processes**.\n2. Appoint a **project manager** and team.\n3. **Plan** the project and **train** users (HR staff, managers and, for self-service, employees).\n4. **Install** and **test** the system.\n5. Run the old and new systems side by side (**parallel running**): if the new system makes errors, the old one still works correctly (for example, staff are still paid) while the problem is fixed.\n6. **Change over** to the new system.\n\nThe agency should also convert its paper records carefully, because outdated or wrong data loaded into the new system will give wrong results.",
+  "marking_points": [
+   "(a) Meaning of HRIS/HRMS (1 mark)",
+   "(a) Six functions, 0.5 mark each (3 marks)",
+   "(a) Any four subsystems explained, 1 mark each (4 marks)",
+   "(b) Selection: needs analysis first, marketplace, RFP (two parts), evaluation, 1 mark each (4 marks)",
+   "(b) Implementation: adapt or change processes; project manager and team; plan and train; install and test, 1 mark each (4 marks)",
+   "(b) Parallel running with reason, then changeover (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T015",
+  "topic": "5. HR Management Systems: HRIS and HR Records",
+  "question": "\"A human resource information system is only as good as the data fed into it.\"\n\n(a) Discuss five benefits an organisation can gain from an HRIS. (7.5 marks)\n\n(b) Examine four limitations of an HRIS. (6 marks)\n\n(c) Explain why complete and up-to-date records are vital to human resource planning, and why HR data must be kept secure. (4 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Benefits of HRIS (any five)**\n\n1. **Timely, accurate information on the workforce**, so decisions rest on facts rather than guesses.\n2. **Lower cost of storing records**, with less paper.\n3. **Faster problem-solving and decisions**, because data can be retrieved and analysed quickly.\n4. **Better career planning and counselling**, using records of skills, training and performance.\n5. **Links performance, reward and training**, so appraisal results feed pay and development.\n6. **Training planned to match real needs.**\n7. **Easier compliance with changing regulations.**\n8. **Clearer HR goals** and **clear performance standards** for HR work.\n9. **Raises HR's strategic standing** in the organisation.\n\n**(b) Limitations**\n\n1. **Fear of IT** among some managers, who resist using the system.\n2. **Belief that it is unnecessary**, so mainly large organisations adopt it.\n3. **Cost, complexity and time** to install and run.\n4. It must be **sized to the organisation**: a system too big for a small firm wastes money.\n\n**(c) Records and security**\n\n- Effective HRP needs a comprehensive HR management information system, and **complete, up-to-date employee records are vital** because every forecast starts from accurate data on current staff. Outdated records give wrong forecasts (\"garbage in, garbage out\"); for example, wrong dates of birth make retirements impossible to predict.\n- **Data security:** HR records hold personal data, so access must be controlled to protect employees and the organisation.",
+  "marking_points": [
+   "(a) Five benefits explained, 1.5 marks each (7.5 marks)",
+   "(b) Four limitations (fear of IT; seen as unnecessary; cost, complexity, time; must fit size), 1.5 marks each (6 marks)",
+   "(c) Complete, up-to-date records as base of forecasts; garbage in, garbage out; example (2.5 marks)",
+   "(c) Personal data: access controlled (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T016",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "Firm R (illustrative), a distribution company, has the following information.\n\n| Year | 2021 | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|---|\n| Total staff | 310 | 325 | 340 | 355 | 370 |\n\nHistorically, Firm R has needed one sales representative for every ₦40,000,000 of annual sales. Sales next year are forecast at ₦1,400,000,000. It now has 29 sales representatives, and each sales supervisor oversees 7 representatives. For its warehouse, a regression study gives Y = 40 + 5X, where Y is the number of warehouse employees and X is the volume handled in thousands of cartons.\n\n(a) Using trend analysis, forecast Firm R's total staff for 2026 and 2028. (4 marks)\n\n(b) Using ratio analysis, compute the number of sales representatives needed next year, the number of additional representatives to be found, and the number of supervisors required. (6.5 marks)\n\n(c) Using the regression equation, forecast the warehouse staff needed to handle (i) 12,000 cartons and (ii) 15,000 cartons, and explain the meaning of the figures 40 and 5. (4 marks)\n\n(d) Explain two weaknesses common to these quantitative techniques. (3 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Trend analysis**\n\nTrend analysis studies employment levels over past years and extends the trend forward.\n\n- Yearly change: 325 − 310 = 15, and every later year also rises by 15.\n- Forecast for 2026: 370 + 15 = **385 staff**.\n- Forecast for 2028 (three years after 2025): 370 + (3 × 15) = **415 staff**.\n\n**(b) Ratio analysis**\n\nRatio analysis uses the past ratio between a business factor (sales) and staff numbers.\n\n- Representatives needed: ₦1,400,000,000 ÷ ₦40,000,000 = **35**.\n- Additional representatives: 35 − 29 = **6** (before allowing for anyone who leaves during the year).\n- Supervisors at one per 7 representatives: 35 ÷ 7 = **5 supervisors**.\n\n**(c) Regression**\n\nRegression fits a straight line Y = a + bX linking staff (Y) to a business factor (X). X must be in the units stated (thousands of cartons).\n\n(i) 12,000 cartons: X = 12, so Y = 40 + (5 × 12) = 40 + 60 = **100 employees**.\n\n(ii) 15,000 cartons: X = 15, so Y = 40 + (5 × 15) = 40 + 75 = **115 employees**.\n\n**40** is the fixed core staff needed at any volume; **5** is the extra staff needed for each additional 1,000 cartons.\n\n**(d) Weaknesses**\n\n1. All these methods **assume the past relationship continues**, so they fail when technology or productivity changes (for example, if Firm R automates its warehouse, fewer staff will be needed per 1,000 cartons).\n2. They need **good data and technical skill**, and on their own they ignore managers' judgement; firms therefore often combine them with judgemental methods.",
+  "marking_points": [
+   "(a) Yearly change of 15 identified (1 mark)",
+   "(a) 2026 forecast 385 (1.5 marks)",
+   "(a) 2028 forecast 415 (1.5 marks)",
+   "(b) Representatives needed 35 with working (2 marks)",
+   "(b) Additional representatives 6 (1.5 marks)",
+   "(b) Supervisors 5 with working (2 marks)",
+   "(b) Note that leavers must still be allowed for (1 mark)",
+   "(c) (i) 100 employees with X = 12 (1.5 marks)",
+   "(c) (ii) 115 employees with X = 15 (1.5 marks)",
+   "(c) Meaning of 40 (core staff) and 5 (extra staff per 1,000 cartons) (1 mark)",
+   "(d) Two weaknesses (past relationship assumed to continue; need for data and skill / ignores judgement), 1.5 marks each (3 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T017",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "(a) Explain the Delphi technique and the nominal group technique of forecasting human resource demand. (10 marks)\n\n(b) In a tabular format, distinguish between the two techniques on three bases. (4.5 marks)\n\n(c) State which of the two is better suited to a long-term, uncertain forecast, and why. (3 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) The two techniques**\n\nBoth are **judgemental (qualitative)** techniques that rely on the opinions of experts.\n\n**Delphi technique:** developed at the **RAND Corporation** in the 1950s.\n\n1. A panel of experts gives estimates of future staffing needs **independently** and **anonymously**, by **questionnaire**, without meeting.\n2. A moderator summarises the answers and sends the summary back to the experts.\n3. The experts revise their estimates in the light of the summary.\n4. The rounds are repeated until **consensus** is reached.\n\nAnonymity prevents strong personalities from dominating, and the feedback rounds narrow the range of estimates.\n\n**Nominal group technique (NGT):** developed by **Delbecq and Van de Ven**. Experts (for example, supervisors) meet **face to face**:\n\n1. each **silently writes** an estimate;\n2. each presents it in turn, with reasons;\n3. the group discusses and clarifies the estimates;\n4. members **revise and vote or rank privately**, and the pooled result is the forecast.\n\n**(b) Distinctions**\n\n| Basis | Delphi | Nominal group |\n|---|---|---|\n| Do experts meet? | No, they work apart | Yes, face to face |\n| Anonymity | Yes, throughout | Ideas shared openly; only the final vote or ranking is private |\n| Process | Questionnaire rounds, feedback, repeat | Write silently, present in turn, discuss, vote or rank |\n\n**(c) Long-term, uncertain forecasts**\n\nThe **Delphi technique** is better suited. Although expert estimation in general covers about 1 to 2 years, Delphi is especially useful for **long-term, uncertain** forecasts, because it pools the independent judgement of many experts over several rounds without the pressure of a meeting.",
+  "marking_points": [
+   "(a) Both are judgemental techniques (1 mark)",
+   "(a) Delphi: RAND origin; independent, anonymous questionnaire; moderator summary and feedback; rounds to consensus (4.5 marks)",
+   "(a) NGT: Delbecq and Van de Ven; face to face; write silently, present, discuss, vote or rank privately (4.5 marks)",
+   "(b) Three bases tabulated (meeting, anonymity, process), 1.5 marks each (4.5 marks)",
+   "(c) Delphi chosen (1 mark)",
+   "(c) Reason: suited to long-term uncertain forecasts; independent pooled judgement over rounds (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T018",
+  "topic": "6. Forecasting Human Resource Demand",
+  "question": "\"Staffing follows activity.\"\n\n(a) In the light of this statement, discuss the steps in forecasting human resource demand. (6 marks)\n\n(b) Examine the environmental, demographic and technological factors that affect demand forecasts. (6 marks)\n\n(c) Discuss five considerations that should guide an organisation's choice of forecasting technique. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Steps in forecasting demand**\n\nDemand forecasting estimates the number and kind of people the organisation will need in future. Staffing follows activity, so the forecast starts from the business plan:\n\n1. **Forecast revenue (sales or output) first.** A cement firm expecting output to rise by 20% will need more drivers and plant operators.\n2. **Estimate the staff needed to produce that volume**, using ratios, trends or managers' judgement.\n3. **Allow for projected turnover**: people expected to leave must be replaced.\n4. **Adjust for other changes**: quality or product upgrades, new technology or administrative changes, and the **budget** (financial resources) available. *Example:* a bank that forecasts 60 new tellers from customer growth but plans more ATMs and mobile-banking features revises the figure down.\n\n**(b) Factors affecting forecasts**\n\n1. **Environmental:** the state of the economy, globalisation, and political and legislative change can raise or cut the activity on which staffing depends.\n2. **Demographic:** the labour market, migration, education levels, diversity and generational differences affect who is available and what they expect.\n3. **Technological:** new technology changes the **skills** needed and often the **headcount**.\n\n**(c) Choosing a technique**\n\n1. The **needs** the forecast must serve (short-term staffing or long-term strategy).\n2. The **technical competence** of the planners: statistical methods need skill.\n3. **Cost.**\n4. **Time** available.\n5. The **political climate** in the organisation: how far managers will accept the method.\n\nSmall firms and short horizons favour simple judgemental methods (status quo, rule of thumb); large firms with good data can use ratio, trend and regression analysis, often **combined** with managers' judgement; Delphi and scenario planning suit long-range, uncertain forecasts.",
+  "marking_points": [
+   "(a) Four steps in order (sales first; staff for volume; turnover; adjustments for upgrades, technology, budget), 1.5 marks each (6 marks)",
+   "(b) Environmental, demographic and technological factors explained, 2 marks each (6 marks)",
+   "(c) Five considerations (needs, competence, cost, time, political climate), 1 mark each (5 marks)",
+   "(c) Note that firms often combine methods (0.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T019",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "Firm L (illustrative) had 560 employees on 1 January and 640 on 31 December of the same year. During the year 72 employees left the firm. Of the 560 employees in post on 1 January, 42 left during the year; the remaining leavers were new recruits who joined and left within the year. Separately, Firm L hired a cohort of 80 graduate trainees two years ago, and 60 of them are still employed.\n\n(a) Calculate Firm L's labour turnover (wastage) rate for the year. (5 marks)\n\n(b) Calculate the stability index. (4 marks)\n\n(c) Comment on the two results and advise management. (3 marks)\n\n(d) Calculate the survival rate of the graduate cohort and explain what its half-life would mean. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Labour turnover rate**\n\nLabour turnover (%) = number of leavers in the period ÷ average number employed in the period × 100.\n\n- Average number employed = (560 + 640) ÷ 2 = 1,200 ÷ 2 = **600**.\n- Turnover = 72 ÷ 600 × 100 = **12%**.\n\n**(b) Stability index**\n\nStability index (%) = employees with 1 year's service or more now ÷ number employed exactly 1 year ago × 100.\n\n- Employees with at least 1 year's service on 31 December = 560 − 42 = **518**.\n- Stability index = 518 ÷ 560 × 100 = **92.5%**.\n\nCheck: recruits during the year = 640 − 560 + 72 = 152; recruits who left = 72 − 42 = 30; recruits still employed = 152 − 30 = 122; 518 + 122 = 640, the year-end total.\n\n**(c) Comment and advice**\n\nA turnover rate of 12% means that 12 out of every 100 of the average workforce left during the year, which looks worrying on its own. But the stability index of 92.5% shows that most experienced staff stayed; of the 72 leavers, 30 were recruits of the same year. The losses therefore fall mainly on **new recruits**. Management should review **recruitment, induction and early-career support** rather than the whole workforce. The turnover index alone cannot show **who** is leaving, which is why both measures are used.\n\n**(d) Survival rate and half-life**\n\nSurvival rate = cohort still employed ÷ cohort hired × 100 = 60 ÷ 80 × 100 = **75%** after two years.\n\nThe **half-life** is the time it takes for a cohort to fall to **half** its original size: here, the time until only 80 ÷ 2 = **40** of the trainees remain. A short half-life shows that trainees leave quickly and that the graduate scheme is losing its investment early.",
+  "marking_points": [
+   "(a) Formula stated (1 mark)",
+   "(a) Average employed 600 (2 marks)",
+   "(a) Turnover 12% (2 marks)",
+   "(b) Staff with 1 year's service 518 (1.5 marks)",
+   "(b) Stability index 92.5% (divides by number employed a year ago) (2.5 marks)",
+   "(c) Interpretation: experienced staff kept; losses among recent recruits (2 marks)",
+   "(c) Advice: review recruitment, induction, early-career support (1 mark)",
+   "(d) Survival rate formula (1 mark)",
+   "(d) Survival rate 75% (2 marks)",
+   "(d) Half-life explained (time until 40 remain) and its meaning (2.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T020",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "Company M (illustrative) has 25 managers, 60 supervisors and 300 operatives. Its records show the following average annual movements:\n\n| Now / Next year | Manager | Supervisor | Operative | Exit |\n|---|---|---|---|---|\n| Manager (25) | 0.80 | 0 | 0 | 0.20 |\n| Supervisor (60) | 0.10 | 0.70 | 0 | 0.20 |\n| Operative (300) | 0 | 0.10 | 0.75 | 0.15 |\n\nNext year the company will need 30 managers, 65 supervisors and 260 operatives.\n\n(a) Using Markov analysis, forecast the internal supply of managers, supervisors and operatives next year, and the number of exits. (8 marks)\n\n(b) Compare the forecast supply with next year's demand and state the shortage or surplus in each grade. (4.5 marks)\n\n(c) Recommend suitable actions for the gaps you have found. (3 marks)\n\n(d) State two limitations of Markov analysis. (2 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Markov forecast**\n\nMarkov analysis uses historical rates at which people stay in a job, move between jobs or leave, set out as probabilities in a **transition matrix**; each row adds up to 1. Multiplying current numbers by the probabilities gives expected internal supply.\n\n- Managers = (25 × 0.80) + (60 × 0.10) = 20 + 6 = **26**.\n- Supervisors = (60 × 0.70) + (300 × 0.10) = 42 + 30 = **72**.\n- Operatives = 300 × 0.75 = **225**.\n- Exits = (25 × 0.20) + (60 × 0.20) + (300 × 0.15) = 5 + 12 + 45 = **62**.\n- Check: 26 + 72 + 225 + 62 = 385 = 25 + 60 + 300.\n\n**(b) Comparison with demand**\n\n| Grade | Demand | Forecast supply | Demand − supply | Result |\n|---|---|---|---|---|\n| Manager | 30 | 26 | 30 − 26 = 4 | Shortage of 4 |\n| Supervisor | 65 | 72 | 65 − 72 = −7 | Surplus of 7 |\n| Operative | 260 | 225 | 260 − 225 = 35 | Shortage of 35 |\n\n**(c) Actions**\n\n- **Managers (shortage of 4):** promote from the surplus supervisors where they are ready, or recruit.\n- **Supervisors (surplus of 7):** promotion of supervisors into management absorbs part of the surplus; also freeze promotions into supervision and retrain and redeploy the rest.\n- **Operatives (shortage of 35):** recruitment and selection, with overtime in the short term.\n\nA surplus in one grade and a shortage in another can exist at the same time; promotion, retraining and transfer can address both.\n\n**(d) Limitations**\n\n1. It **assumes past movement rates continue**, which may not hold if the business changes.\n2. It works best with **large groups**; with few people (for example, a handful of managers) the probabilities are unreliable.",
+  "marking_points": [
+   "(a) Transition matrix explained (rows sum to 1) (1 mark)",
+   "(a) Managers 26 (1.5 marks)",
+   "(a) Supervisors 72 (1.5 marks)",
+   "(a) Operatives 225 (1.5 marks)",
+   "(a) Exits 62 (1.5 marks)",
+   "(a) Check that totals agree (1 mark)",
+   "(b) Shortage 4, surplus 7, shortage 35, 1.5 marks each (4.5 marks)",
+   "(c) Suitable action for each grade, 1 mark each (3 marks)",
+   "(d) Two limitations, 1 mark each (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T021",
+  "topic": "7. Forecasting Human Resource Supply and Balancing Supply with Demand",
+  "question": "Internal movements of staff are an important part of human resource administration.\n\n(a) Distinguish between promotion, transfer, advancement and demotion. (8 marks)\n\n(b) Discuss seniority and merit as bases for promotion, showing how merit may be judged. (5 marks)\n\n(c) Explain the three forms of advancement through pay increments. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Internal movements**\n\n1. **Promotion:** a **vertical** move to a job of **higher** status, responsibility and usually pay. Eligibility depends on personal qualifications and service status.\n2. **Transfer:** a **horizontal** move to another job of **similar** status and pay. Reasons include business needs, the employee's request, or improving performance.\n3. **Advancement:** progress **within a grade** through **pay increments**. The worker stays in the same grade; advancement is not promotion.\n4. **Demotion:** a move to a job of **lower** status and pay. Causes include restructuring, incompetence, technological change, ageing and discipline.\n\n**(b) Seniority vs merit**\n\n- **Seniority (length of service):** objective and reduces favouritism, but may promote the less able.\n- **Merit (ability):** rewards ability, but can be seen as subjective.\n\nMerit may be judged through:\n\n1. the **head's judgement**, using promotion boards, appeals and appraisal reports;\n2. **promotion examinations**: open competitive, limited competitive or pass examinations; and\n3. **efficiency ratings**.\n\n**(c) Forms of advancement**\n\n1. **Automatic:** increments are earned by **service only**.\n2. **Semi-automatic:** increments depend on **service plus certified efficiency**.\n3. **Conditional:** increments depend on **efficiency only**.",
+  "marking_points": [
+   "(a) Promotion, transfer, advancement and demotion each correctly explained, 2 marks each (8 marks)",
+   "(b) Seniority: meaning, merit and weakness (1.5 marks)",
+   "(b) Merit: meaning, merit and weakness (1.5 marks)",
+   "(b) Ways of judging merit (head's judgement, promotion examinations, efficiency ratings) (2 marks)",
+   "(c) Automatic, semi-automatic and conditional increments, 1.5 marks each (4.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T022",
+  "topic": "8. Human Resource Audit",
+  "question": "\"The word audit comes from the Latin audire, to hear.\"\n\n(a) Explain the meaning of a human resource audit and show how it differs from a financial audit. (4 marks)\n\n(b) Discuss five objectives or benefits of a human resource audit. (7.5 marks)\n\n(c) Examine four factors that may trigger a human resource audit in an organisation. (6 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Meaning**\n\nA **human resource (HR) audit** is a **systematic assessment** of an organisation's **HR functions, policies and practices**, to find their **strengths, weaknesses (limitations) and future needs**, so that HR supports the organisation's plans and strategy. It systematically verifies every area of people management, from job analysis and recruitment to remuneration, welfare, safety and industrial relations. \"Audit\" comes from the Latin **audire**, \"to hear\", because accounts were once checked by hearing them read aloud. It is a **diagnostic tool**: it shows the current status of HR and the gaps between what is done and what should be done.\n\n**Difference from a financial audit:** a financial audit of a company's accounts is **required by law**; an HR audit is generally **not legally required** and is done because management chooses to. An HR audit also reviews **systems, policies and practices**, not individual wrongdoing.\n\n**(b) Objectives and benefits (any five)**\n\n1. **Legal compliance:** confirms that HR practice obeys labour laws and regulations.\n2. **Competitive advantage:** better people practices than rivals.\n3. **Efficient documentation and technology:** records and HR systems are complete and up to date.\n4. **Finds strengths and weaknesses**, for example in training, communication and employment practice.\n5. **Assesses the effectiveness** of the HR function.\n6. **Diagnoses the causes** of present and likely future people problems.\n7. **Shows the investment** made in staff and the **return** expected from it.\n\n**(c) Triggers**\n\n1. **Concern from top management**, for example about rising turnover.\n2. **External pressure** from unions, regulators or a court case.\n3. **International or market change**, such as a merger or new technology.\n4. **Growing professionalism** of HR staff who want evidence of their contribution.\n\n*Example:* a fintech company that loses 30 software engineers in one year may order an audit; it finds pay below market, no appraisals in 18 months and exit interviews never analysed, so the audit diagnoses the cause.",
+  "marking_points": [
+   "(a) Meaning: systematic assessment of HR functions, policies and practices; strengths, weaknesses, future needs; diagnostic (2.5 marks)",
+   "(a) Financial audit required by law; HR audit generally not (1.5 marks)",
+   "(b) Five objectives or benefits explained, 1.5 marks each (7.5 marks)",
+   "(c) Four triggers explained, 1.5 marks each (6 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T023",
+  "topic": "8. Human Resource Audit",
+  "question": "(a) Explain five approaches to conducting a human resource audit. (10 marks)\n\n(b) In the year under review, Company K (illustrative) had 27 leavers and an average of 300 employees. The average labour turnover rate in its industry is 6%. Calculate Company K's turnover rate, compare it with the industry figure, and name the audit approaches being used. (4 marks)\n\n(c) Company K's HR plan set a target of training 80 supervisors during the year; 68 were trained. Calculate the percentage of the target achieved and name the audit approach this illustrates. (3.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Five approaches**\n\n1. **Comparative approach:** auditors compare the organisation's HR practice with a **competitor** or the **industry** (benchmarking).\n2. **Outside authority approach:** standards set by an **outside consultant** or expert body are used as the benchmark.\n3. **Statistical approach:** **measures (ratios and rates) built from the company's own data**, such as turnover, absence and accident rates, are used to judge HR performance.\n4. **Compliance approach:** a review of **past actions** to check that they obeyed **the law and company policy**.\n5. **Management by objectives (MBO) approach:** actual HR performance is compared with **specific goals** set earlier.\n\nThe compliance approach looks backwards at past actions; MBO looks at goals set in advance.\n\n**(b) Turnover comparison**\n\n- Turnover rate = (27 ÷ 300) × 100 = **9%**.\n- Gap over the industry: 9% − 6% = **3 percentage points**, a weakness to explain.\n- Calculating 9% from the company's own records is the **statistical** approach; comparing it with the industry average is the **comparative** approach.\n\n**(c) Training target**\n\n- Achievement = (68 ÷ 80) × 100 = **85%** of target, so 80 − 68 = **12** supervisors remain to be trained.\n- Comparing actual results with a goal set in advance is the **MBO** approach.",
+  "marking_points": [
+   "(a) Five approaches correctly explained, 2 marks each (10 marks)",
+   "(b) Turnover 9% (1.5 marks)",
+   "(b) Gap of 3 percentage points (1 mark)",
+   "(b) Statistical and comparative approaches named (1.5 marks)",
+   "(c) Achievement 85% and 12 remaining (2 marks)",
+   "(c) MBO approach named (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T024",
+  "topic": "8. Human Resource Audit",
+  "question": "Firm F (illustrative), a cement company, has installed digital weighbridges and automated parts of its packing line. Management wants an internal human resource audit before it revises its HR plan.\n\n(a) Describe, in the correct order, the four steps of the internal HR audit, applying each to Firm F. (10 marks)\n\n(b) Discuss who may conduct the audit, and compare the merits of using the organisation's own people with those of outside consultants. (7.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Steps of the internal HR audit**\n\nIn the strategic HRP process the internal HR audit comes **after** environmental scanning and **before** the HRM strategy is formulated. It answers: \"What human resources do we have now, and how well are they used?\"\n\n1. **Audit the jobs:** what each job needs, the **staffing level** for each job, **reporting relationships**, whether each job is **still essential**, and what **new jobs** are needed. *Firm F:* manual weighbridge clerk posts and some packing posts may no longer be essential; new jobs such as maintenance technicians for the automated line may be needed.\n2. **Inventory the employees:** their **capabilities**, **age**, **sex**, **work experience** and other relevant characteristics. *Firm F:* the inventory may show that several clerks hold accounting diplomas, or that some packers have mechanical skills.\n3. **Analyse workforce changes:** turnover, **problem areas**, and **losses to other organisations**. *Firm F:* which grades are losing staff, and to whom.\n4. **Compile a workforce profile:** a summary of the workforce's **strengths and deficiencies**. *Firm F:* a **surplus** of clerks and packers but **usable skills**, so the HR plan can retrain and redeploy them (for example clerks into the accounts department) instead of laying them off.\n\nOrder matters: jobs first, then people, then changes, then the profile. Auditing people before jobs would show who the firm has without knowing what work is needed. The findings feed supply forecasting and succession planning.\n\n**(b) Who conducts the audit**\n\n1. A **cross-section team** of the organisation's own people: line staff, middle and upper managers, and HR staff.\n2. **Self-directed surveys**, where managers and employees answer structured questionnaires.\n3. **Outside consultants**, who bring independence and comparisons with other organisations.\n\n**Insiders vs outsiders:**\n\n| Own people | Outside consultants |\n|---|---|\n| Know the organisation | Need time to learn the organisation |\n| Cost less | Cost more |\n| May hide their own weaknesses | More objective |\n| Limited outside comparison | Can benchmark against other organisations |\n\nHR audit is not the job of the HR department alone; line managers' views are needed because they use HR services every day. A mixed team, supported by a consultant, often works best.",
+  "marking_points": [
+   "(a) Position of the audit in HRP (after scanning, before HRM strategy) (1 mark)",
+   "(a) Audit the jobs, applied (2.5 marks)",
+   "(a) Inventory the employees, applied (2 marks)",
+   "(a) Analyse workforce changes, applied (2 marks)",
+   "(a) Workforce profile, applied (surplus but usable skills) (2.5 marks)",
+   "(b) Cross-section team, self-directed surveys, outside consultants, 1 mark each (3 marks)",
+   "(b) Merits and drawbacks of insiders vs consultants compared (3.5 marks)",
+   "(b) Line managers must be involved / mixed team (1 mark)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T025",
+  "topic": "9. Career Planning",
+  "question": "\"Career planning should not be left entirely to the manager or the employer.\"\n\n(a) Distinguish between career planning, career management and career development. (7.5 marks)\n\n(b) Discuss the roles of the employee, the manager and the employer in career planning. (7.5 marks)\n\n(c) Explain how career planning is linked to human resource planning. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**Introduction:** a **career** is the occupational positions a person holds over many years (Dessler, 2008), or all the jobs a person holds during a working life, planned for some and largely luck for others (Werther and Davis, 1996).\n\n**(a) Distinctions**\n\n- **Career planning (Dessler, 2008):** the **deliberate process** by which a person (1) becomes aware of his or her own skills, interests, knowledge and motivations; (2) gathers information about opportunities and choices; (3) sets career goals; and (4) draws up an action plan to reach them. It is **mainly the individual's** activity.\n- **Career management (Dessler, 2008):** the process by which the **organisation helps employees** understand and develop their career skills and interests and use them effectively, both inside and outside the company. It includes career-oriented appraisals and formal development activities.\n- **Career development:** the **lifelong** series of activities that support a person's career exploration, establishment, success and fulfilment; it involves **both** the individual and the organisation.\n\n| Term | Whose activity? | Focus |\n|---|---|---|\n| Career planning | Mainly the individual | Self-assessment, goals, action plan |\n| Career management | The organisation | Helping staff develop and use career skills |\n| Career development | Both, over a lifetime | Exploration to fulfilment |\n\n**(b) Shared roles**\n\n- **Employee:** owns the career plan: assesses own skills and interests, seeks information and feedback, sets goals and takes development opportunities.\n- **Manager:** gives **timely and accurate performance feedback**, supports development (for example assignments and coaching), and discusses the employee's goals with him or her.\n- **Employer (organisation):** provides information on career paths and openings, development programmes, career-oriented appraisals and, in some organisations, career counselling.\n\n*Example:* a graduate trainee in a bank who assesses her strengths, learns that the risk department will expand and plans professional examinations and a rotation into risk is doing career planning; the bank's rotation scheme and development-focused appraisal are career management.\n\n**(c) Link with HRP**\n\nHRP identifies career paths and development avenues for staff and future leaders. Career planning in turn supplies **internal candidates**, which forms part of **internal supply** and of **succession planning**; promotion and transfer move people along these paths.",
+  "marking_points": [
+   "(a) Career planning (individual; four elements, Dessler) (3 marks)",
+   "(a) Career management (organisation helps) (2.5 marks)",
+   "(a) Career development (lifelong, both parties) (2 marks)",
+   "(b) Employee role (2.5 marks)",
+   "(b) Manager role, especially timely and accurate feedback (2.5 marks)",
+   "(b) Employer role (2.5 marks)",
+   "(c) Link: career paths identified by HRP; internal supply and succession (2.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T026",
+  "topic": "9. Career Planning",
+  "question": "(a) Discuss Donald Super's five career stages, indicating what each stage implies for human resource management. (10 marks)\n\n(b) Explain Edgar Schein's career anchors, and show why an organisation may need a dual career ladder. (7.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Super's career stages**\n\nSuper saw a career as unfolding through five stages, each tied to a person's developing **self-concept**.\n\n| Stage | Approximate ages | What happens | HR implication |\n|---|---|---|---|\n| 1. Growth | Birth to 14 | Self-concept, attitudes and needs form; a general idea of the world of work develops | Mainly before employment |\n| 2. Exploration | 15 to 24 | Trying out options through school, work and hobbies; tentative choices; building skills | Young staff want variety and job rotation |\n| 3. Establishment | 25 to 44 | Getting started and settling into a suitable position through work experience | Staff want promotion and recognition |\n| 4. Maintenance | 45 to 64 | Holding on to and improving one's position; adjusting to stay current | Update skills; may mentor others |\n| 5. Decline | 65 and over | Output and work load reduce; preparing for and entering retirement | Pre-retirement counselling |\n\nThe ages are **approximate**: Super held that people **recycle** through the stages at career transitions; a 40-year-old who changes profession re-enters exploration.\n\n**(b) Schein's career anchors**\n\nThrough early work experience a person discovers a **career anchor**: a concern or value that he or she will **not give up** when making career choices. The anchors are:\n\n1. **Technical/functional competence** (wants to stay a specialist);\n2. **General managerial competence** (wants to manage and carry responsibility);\n3. **Autonomy and independence** (wants freedom from organisational rules);\n4. **Security and stability** (wants long-term job security);\n5. **Entrepreneurial creativity** (wants to build something of his or her own);\n6. **Service or dedication to a cause**;\n7. **Pure challenge**; and\n8. **Lifestyle** (balancing work with family and personal life).\n\nSchein's **original** list had **five** anchors (the first five); service, pure challenge and lifestyle were added later, giving **eight**.\n\n**Dual career ladder:** promoting an excellent engineer whose anchor is **technical competence** into a general manager's post may make him unhappy and cost the firm a good specialist. A **dual career ladder**, a technical route alongside the managerial route, lets such people progress in status and pay without leaving their specialism, so the organisation keeps them.",
+  "marking_points": [
+   "(a) Five stages with correct approximate ages and content, 1.5 marks each (7.5 marks)",
+   "(a) HR implications of the stages / recycling noted (2.5 marks)",
+   "(b) Meaning of a career anchor (1 mark)",
+   "(b) Eight anchors named, 0.5 mark each (4 marks)",
+   "(b) Original five, later eight (0.5 marks)",
+   "(b) Dual career ladder explained with example (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T027",
+  "topic": "9. Career Planning",
+  "question": "(a) Discuss the eight benefits of career planning to an organisation identified by Werther and others. (8 marks)\n\n(b) Examine the qualities of a good career ladder. (7.5 marks)\n\n(c) Explain the trade-off an organisation faces in deciding how permeable its career ladders should be. (2 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Benefits of career planning to the organisation (Werther et al., 1996)**\n\n1. **Aligns strategy with internal staffing requirements:** the organisation develops the people its plans will need.\n2. **Develops promotable employees**, so more vacancies can be filled from within.\n3. **Facilitates international placement** of staff.\n4. **Assists with workforce diversity.**\n5. **Lowers turnover:** staff who can see a future inside the organisation are less likely to leave; since replacing a skilled employee is costly (recruitment, training, lost output), this benefit has a clear money value.\n6. **Taps employee potential.**\n7. **Furthers personal growth.**\n8. **Reduces hoarding** of key subordinates: \"hoarding\" is a manager refusing to release a strong subordinate for promotion or transfer elsewhere; an open career-planning system makes it visible and harder.\n\n**(b) Qualities of a good career ladder**\n\nA career ladder (career path) is an ordered sequence of positions through which an employee can progress.\n\n1. **Length:** enough rungs from entry to the top to give a long career.\n2. **Breadth:** a reasonably wide range of jobs at each level, so people are not trapped in one narrow line.\n3. **Permeability:** how easily people can move into the ladder or across from one ladder to another, rather than only climbing from the bottom rung.\n4. **Predictability and clarity:** employees know what is required to move up and roughly when. If staff do not know whether promotion depends on service, examinations or performance, rumours and complaints follow.\n5. **Adequate number of steps:** neither too few (long waits with no progress) nor too many (meaningless tiny moves). A firm with only officer, manager and director grades leaves officers stuck for years.\n\n**(c) Permeability trade-off**\n\nA very permeable ladder, with much outside entry at senior levels, brings in **fresh talent** but can **frustrate insiders** waiting for promotion. A closed ladder **rewards loyalty** but may breed **stagnation**. A good ladder balances the two.",
+  "marking_points": [
+   "(a) Eight benefits explained, 1 mark each (8 marks)",
+   "(b) Five qualities explained, 1.5 marks each (7.5 marks)",
+   "(c) Fresh talent vs frustrated insiders; loyalty vs stagnation; balance (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T028",
+  "topic": "10. Succession Planning and Management",
+  "question": "Company S (illustrative), an insurance company, has identified eight business-critical posts. Its replacement chart shows the readiness of the two possible successors for each post:\n\n| Key post | Successor A | Successor B |\n|---|---|---|\n| Chief Finance Officer | Ready now | Ready in 2 years |\n| Head of Claims | Ready now | Needs development |\n| Head of Underwriting | None ready | Needs development |\n| Head of Sales | Ready now | Ready now |\n| Head of IT | None ready | Ready in 1 to 2 years |\n| Head of Human Resources | Ready now | Needs development |\n| Head of Internal Audit | Ready in 1 to 2 years | Needs development |\n| Head of Legal | Ready now | None ready |\n\n(a) Explain the meaning of succession planning and of succession management, and state the first step in the process. (4.5 marks)\n\n(b) The board's policy is that every key post should have at least one successor who is ready now. Calculate Company S's bench strength cover against this policy. (3 marks)\n\n(c) Identify the exposed posts and advise the company on how to deal with them. (5 marks)\n\n(d) Explain the \"crown prince\" risk of replacement charts and the alternative offered by a manning table. (5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Meaning**\n\n**Succession planning** is the plans an organisation makes to **fill its most important (key) positions**, especially executive positions, when the holders leave or change roles (for example by promotion, retirement, resignation or death), often by giving likely successors tailored work experience in advance. **Succession management** is the **continuing, organisation-wide process** of identifying, developing and reviewing successors and talent, not just drawing up a list once. The **first step** is to identify the **business-critical roles**: positions whose sudden vacancy would seriously harm the organisation. Company S has done this by naming eight key posts.\n\n**(b) Bench strength cover**\n\nBench strength is the number and readiness of capable internal candidates available to step into key roles.\n\n- Posts with at least one \"ready now\" successor = **5** of 8.\n- Bench strength cover = (5 ÷ 8) × 100 = **62.5%**.\n- Posts exposed = 8 − 5 = **3**.\n\n**(c) Exposed posts and advice**\n\nThe exposed posts are **Head of Underwriting, Head of IT and Head of Internal Audit**: none has a successor who is ready now.\n\n- Prepare a **targeted succession plan** for each: a detailed plan for one key post naming candidates and their development actions. For example, Successor B for Head of IT (ready in 1 to 2 years) can be given acting appointments and training to speed up readiness; for Head of Underwriting (no one ready, one who needs development), send the candidate on an underwriting course and rotate him or her through related sections.\n- Use development tools: job rotation, secondments, mentoring and coaching, training and acting appointments.\n- Where no internal candidate can be ready in time, **plan to recruit externally** before the post falls vacant.\n- Build a **bench strength plan** and review the chart regularly, stored in the HRIS.\n\n**(d) Crown prince risk and manning table**\n\nIf the chart openly names one person as the designated successor (the \"**crown prince**\"), **others are demoralised** and may leave, and the named person may become complacent. A **manning table** lists positions and allows **all position holders** to be considered for **higher vacancies**, giving wider opportunity for advancement than a fixed replacement chart. Publishing the criteria and avoiding a single named heir combines openness with fairness.",
+  "marking_points": [
+   "(a) Succession planning defined (1.5 marks)",
+   "(a) Succession management (continuing process) defined (1.5 marks)",
+   "(a) First step: identify business-critical roles (1.5 marks)",
+   "(b) 5 of 8 posts covered (1 mark)",
+   "(b) Cover 62.5% with working; 3 exposed (2 marks)",
+   "(c) Three exposed posts correctly identified (1.5 marks)",
+   "(c) Targeted succession plans and development actions (2 marks)",
+   "(c) External recruitment where needed; bench strength plan; regular review (1.5 marks)",
+   "(d) Crown prince risk explained (others demoralised; heir complacent) (2.5 marks)",
+   "(d) Manning table: all position holders considered for higher vacancies (2.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T029",
+  "topic": "10. Succession Planning and Management",
+  "question": "(a) Distinguish between the individual-position approach and the talent-pool approach to succession planning. (8 marks)\n\n(b) Compare traditional and modern succession planning. (6 marks)\n\n(c) Explain why traditional succession schemes declined and why interest in succession planning later revived. (3.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Individual positions vs talent pools**\n\n| | Individual positions | Talent pools |\n|---|---|---|\n| Unit of planning | Specific senior jobs | Roles, grouped by function or level |\n| Successors | Named short-term and long-term successors for each job | A pool of people developed for a family of roles |\n| Development | Planned job moves, secondments | Broad experience to make people adaptable |\n| Strength | Simple and manageable; large firms can run local versions | Flexible; suits fast change and flatter structures |\n| Weakness | Rigid if the job changes or disappears | Pools are usually larger than the number of posts, so not all will be promoted |\n\n*Example of a talent pool:* a telecom company selects 25 high-potential engineers for a \"future leaders\" pool to feed about 8 senior technical posts over five years; not all 25 will get those posts, but all become more capable.\n\n**(b) Traditional vs modern**\n\n| Traditional | Modern |\n|---|---|\n| Structured, top-down | Broader and more open |\n| Confidential lists | More transparent; more people can apply |\n| Fixed career paths to senior management | Linked to talent management |\n| Mainly senior managers | Inclusive: critical roles at all levels, including specialists |\n| Narrow, similar candidates | Encourages diverse candidates |\n\n**(c) Decline and revival**\n\nTraditional schemes declined because of greater **uncertainty**, **faster change** (the job planned for may not exist in five years), **flatter structures** with fewer management rungs, and neglect of **non-managerial specialists**. Interest revived because of **skills shortages** and doubts about whether enough people with **leadership potential** are coming through.",
+  "marking_points": [
+   "(a) Four bases of distinction (unit, successors, development, strengths and weaknesses), 2 marks each (8 marks)",
+   "(b) Four valid points of comparison, 1.5 marks each (6 marks)",
+   "(c) Reasons for decline (2 marks)",
+   "(c) Reasons for revival (1.5 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T030",
+  "topic": "10. Succession Planning and Management",
+  "question": "\"Talent management finds and develops capable people; succession management directs that talent to business-critical roles.\"\n\n(a) Discuss five reasons why succession planning matters to an organisation. (7.5 marks)\n\n(b) Examine the steps in a succession management process, using the expected retirement of a university bursar to illustrate them. (10 marks)",
+  "marks": 17.5,
+  "model_answer": "**Introduction:** **talent management** is attracting, identifying, developing, engaging and retaining people of high value to the organisation. Modern **succession management** is part of, and linked to, talent management: it directs that talent to **business-critical roles**.\n\n**(a) Why succession planning matters**\n\n1. **Continuity** of leadership and operations when a key person leaves.\n2. **Lower cost and risk** than emergency external hiring: without a successor the firm may run a costly search, pay a premium for an outsider or leave the post vacant.\n3. **Motivation and retention:** staff see a future inside the organisation.\n4. **Knowledge retention:** successors learn from incumbents before they go.\n5. **Confidence** of investors, customers, regulators and staff.\n\n**(b) Steps, illustrated by a bursar retiring in three years**\n\n1. **Identify business-critical roles (always first):** the university marks the bursar's post as critical.\n2. **Define what each role needs:** competencies, experience and qualifications; for the bursar, public-sector accounting, budgeting and leadership.\n3. **Assess current staff and identify potential successors**, using appraisals, assessment centres and HR records: the university assesses its two deputy bursars.\n4. **Develop successors** through job rotation, secondments, mentoring and coaching, training and acting appointments: each deputy is given an acting role during the bursar's leave.\n5. **Review and update the plan regularly** as people and jobs change: progress is reviewed every year.\n\n**Conclusion:** succession planning is continuous; a chart prepared once and filed away is not succession management. Good practice combines openness with fairness, includes women and minority groups, and links succession to career planning so that staff own their development.",
+  "marking_points": [
+   "(a) Five reasons explained, 1.5 marks each (7.5 marks)",
+   "(b) Five steps in order, applied to the bursar case, 2 marks each (10 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T031",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "Company V (illustrative), a bottling plant in Lagos, has lost a major contract and now has more machine operators than it needs. The managing director wants to issue termination letters tomorrow to the operators he regards as having \"a poor attitude\", without telling anyone in advance.\n\n(a) Explain the meaning of redundancy under the Labour Act. (2.5 marks)\n\n(b) Advise the managing director on the employer's duties under section 20 of the Labour Act, and note which employees the Act protects. (8 marks)\n\n(c) Discuss seven alternatives to redundancy that Company V could consider. (7 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Meaning of redundancy**\n\nUnder **section 20(3) of the Labour Act, Cap L1, LFN 2004**, redundancy means **\"an involuntary and permanent loss of employment caused by an excess of manpower\"**. It is caused by excess manpower, not by the worker's misconduct; a worker dismissed for misconduct is not redundant. Company V's situation (loss of a contract leaving surplus operators) is a redundancy situation.\n\n**(b) Advice on section 20**\n\nThe managing director's plan is unlawful as described. Under **s.20(1)** the employer must:\n\n1. **Inform the trade union or workers' representative** concerned of the **reasons for and the extent** of the anticipated redundancy, before the cuts. Telling no one in advance breaches this duty.\n2. Apply the principle of **\"last in, first out\" (LIFO)** within the particular category of workers affected, **subject to factors of relative merit, including skill, ability and reliability**. Selection by a vague \"poor attitude\" is not LIFO; relative merit can justify keeping, say, a newer operator with a scarce skill, but it must rest on skill, ability and reliability, not personal preference.\n3. Use its **best endeavours to negotiate redundancy payments** for workers who are not protected by regulations made under s.20(2).\n\nUnder **s.20(2)** the **Minister** may make regulations providing for the compulsory payment of redundancy allowances.\n\n**Who is protected:** the Act protects \"workers\" as defined in **s.91**: people employed for **manual or clerical** work; it excludes those exercising **administrative, executive, technical or professional** functions. Machine operators are manual workers, so the Act applies to them; managerial and professional staff rely mainly on their contracts of employment.\n\n**(c) Alternatives to redundancy (Cole, 1997)**\n\n1. **Restrict overtime**, sharing the remaining work among existing operators.\n2. **Restrict recruitment**, using natural attrition (not replacing leavers).\n3. **Release short-term (temporary) staff** first.\n4. **Redeploy** operators to other jobs; this works when alternative jobs exist and staff already have some relevant skills.\n5. **Retrain** them for those jobs.\n6. **Retirement or early retirement** for those close to retirement.\n7. **Voluntary redundancy**, inviting volunteers with an attractive package (though cuts become random and the best people may leave).\n\nGood HR planning foresees surpluses early so these softer options can be used before compulsory redundancy, which should be avoided where possible.",
+  "marking_points": [
+   "(a) Section 20(3) definition: involuntary, permanent, excess of manpower (2.5 marks)",
+   "(b) Duty to inform union or workers' representative of reasons and extent (applied) (2 marks)",
+   "(b) LIFO subject to relative merit (skill, ability, reliability), applied to \"poor attitude\" (2 marks)",
+   "(b) Best endeavours to negotiate redundancy payments (2 marks)",
+   "(b) Section 20(2) Minister's regulations (1 mark)",
+   "(b) Section 91: manual or clerical workers protected (1 mark)",
+   "(c) Seven alternatives (Cole), 1 mark each (7 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T032",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "\"Quick, grenade-type cuts in headcount rarely succeed.\"\n\n(a) Examine the three downsizing strategies identified by Cameron, Freeman and Mishra. (9 marks)\n\n(b) Discuss the effects of downsizing, with particular reference to the employees who remain. (4.5 marks)\n\n(c) Distinguish between reinforcement and reorientation as types of organisational change. (4 marks)",
+  "marks": 17.5,
+  "model_answer": "**Introduction:** \"downsizing\" was first used in the **US motor industry** after the **1973 oil crisis**, for making cars smaller, and was later applied to reducing the workforce. It is a **deliberate** organisational strategy (a form of restructuring) to reduce the size of the workforce, and often to redesign work, in order to improve efficiency, effectiveness and competitiveness. Cameron (1994) found that quick \"grenade-type\" cuts rarely succeed; layoffs are only one tactic.\n\n**(a) Three strategies (Cameron, Freeman and Mishra)**\n\n| | Workforce reduction | Organisation redesign | Systemic |\n|---|---|---|---|\n| Focus | Workers (headcount) | Jobs and units | Culture (attitudes, values) |\n| Time to show results | Quick, short-term | Moderate | Extended, long-term |\n| Examples | Attrition, hiring freeze, early retirement, buyouts, layoffs, retrenchment | Abolishing functions, merging units, redesigning jobs, de-layering, cutting hours | Involving staff, simplifying processes, bottom-up change, continuous improvement |\n\n*Illustration:* a bank that closes 20 branches after moving customers to mobile banking may lay off staff (**workforce reduction**), merge regional offices and remove a management layer (**organisation redesign**), and train the remaining staff to suggest process improvements (**systemic**).\n\n**(b) Effects**\n\nDownsizing is pursued to cut costs (Cascio, 1993), raise efficiency and productivity (Gandolfi, 2002), improve competitiveness (Cameron, 1994) and improve performance (Thornhill and Saunders, 1998). Its effects, however, are frequently **negative**: financial, organisational and social costs (Morris et al., 1999), often caused by poor planning. **Survivors** (those who stay) are often neglected (Doherty and Horsted, 1995) and become anxious, overloaded and less committed: the \"**survivor syndrome**\".\n\n**(c) Reinforcement vs reorientation (Cameron et al., 1993; Freeman, 1994)**\n\n- **Reinforcement (convergence):** **incremental** change **within** the existing mission and strategy; the organisation does what it already does, better. *Example:* a supermarket chain merges its two warehouse teams to speed deliveries.\n- **Reorientation:** **discontinuous (radical)** change that **redefines** the mission, strategy and structure. *Example:* a newspaper company turns itself into a digital media firm.\n\nBoth create surpluses in some jobs and shortages in others, so restructuring must be planned through HRP.",
+  "marking_points": [
+   "(a) Workforce reduction: focus, timing, examples (3 marks)",
+   "(a) Organisation redesign: focus, timing, examples (3 marks)",
+   "(a) Systemic: focus, timing, examples (3 marks)",
+   "(b) Reasons and generally negative effects (Morris et al.) (2 marks)",
+   "(b) Survivor syndrome explained (Doherty and Horsted) (2.5 marks)",
+   "(c) Reinforcement explained with example (2 marks)",
+   "(c) Reorientation explained with example (2 marks)"
+  ],
+  "origin": "CampusIntell"
+ },
+ {
+  "id": "EHR201-T033",
+  "topic": "11. Restructuring, Downsizing, Outsourcing and Separation",
+  "question": "(a) Explain six types of separation from employment. (6 marks)\n\n(b) Two officers in the federal civil service, to whom the general federal retirement rule applies, have the following records:\n\n| Officer | Date of birth | Date of first appointment |\n|---|---|---|\n| Officer A | 14 March 1970 | 2 June 1992 |\n| Officer B | 20 July 1967 | 1 November 1999 |\n\nDetermine the date on which each officer must retire, showing your working. (4 marks)\n\n(c) Mr D, a clerk in a private company, has worked continuously for 6 years. His monthly money wage is ₦180,000, and he also earns about ₦25,000 a month in overtime. His employer wishes to end his contract by paying him in lieu of notice. Under section 11 of the Labour Act, state the minimum notice due to him and compute the payment in lieu. (3.5 marks)\n\n(d) An employee's monthly basic salary is ₦210,000, housing allowance ₦84,000 and transport allowance ₦42,000. Compute the minimum monthly pension contributions by the employee and the employer under the Pension Reform Act 2014. (4 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Types of separation**\n\nSeparation is the ending of the employment relationship.\n\n1. **Resignation:** the employee leaves voluntarily.\n2. **Retirement:** **voluntary** (the employee chooses to retire early under the rules) or **compulsory** (on reaching the set age or length of service).\n3. **Dismissal:** for misconduct, incompetence or incapacity; for gross misconduct it may be without notice (summary dismissal).\n4. **Retrenchment / redundancy:** loss of jobs because of excess manpower.\n5. **Termination:** the contract is ended by notice (or pay in lieu) under its terms; no misconduct is needed.\n6. **Rationalisation:** reorganising to remove duplicated or unnecessary posts.\n\n**(b) Retirement dates**\n\nRule: compulsory retirement at **60 years of age or 35 years of pensionable service, whichever is earlier**. This is the general rule that applies to both officers; some groups differ (for example, teachers retire at 65 years of age or 40 years of pensionable service, whichever is earlier, under the Harmonised Retirement Age for Teachers in Nigeria Act 2022).\n\n*Officer A:*\n\n- Age 60: 14 March 1970 + 60 years = 14 March 2030.\n- 35 years of service: 2 June 1992 + 35 years = 2 June 2027.\n- The earlier date is **2 June 2027**: Officer A retires on completing 35 years of service, aged 57.\n\n*Officer B:*\n\n- Age 60: 20 July 1967 + 60 years = 20 July 2027.\n- 35 years of service: 1 November 1999 + 35 years = 1 November 2034.\n- The earlier date is **20 July 2027**: Officer B retires at 60, after about 27 years 8 months of service.\n\n**(c) Notice and pay in lieu**\n\nUnder **s.11** of the Labour Act, where a contract has continued for **5 years or more**, the minimum notice is **one month**. Mr D has 6 years' service, so he is entitled to at least **one month's notice**, which must be **in writing** (notice of one week or more). Payment in lieu is worked out on the **money wage only, excluding overtime and other allowances**, so the overtime is ignored:\n\n- Payment in lieu = 1 × ₦180,000 = **₦180,000**.\n\n**(d) Pension contributions**\n\nUnder the Pension Reform Act 2014, the minimum contribution is **18%** of monthly emoluments (not less than basic + housing + transport): employee at least **8%**, employer at least **10%**, paid into the employee's **Retirement Savings Account (RSA)** with a **Pension Fund Administrator (PFA)** of his or her choice.\n\n- Monthly emoluments = ₦210,000 + ₦84,000 + ₦42,000 = **₦336,000**.\n- Employee: 8% × ₦336,000 = **₦26,880**.\n- Employer: 10% × ₦336,000 = **₦33,600**.\n- Total = ₦26,880 + ₦33,600 = **₦60,480** (check: 18% × ₦336,000 = ₦60,480).",
+  "marking_points": [
+   "(a) Six types of separation explained, 1 mark each (6 marks)",
+   "(b) Rule: 60 years of age or 35 years of service, whichever is earlier (1 mark)",
+   "(b) Officer A: 2 June 2027 (35 years of service) with working (1.5 marks)",
+   "(b) Officer B: 20 July 2027 (age 60) with working (1.5 marks)",
+   "(c) Five years or more: one month's notice, in writing (1.5 marks)",
+   "(c) Payment in lieu ₦180,000, overtime excluded (2 marks)",
+   "(d) Emoluments ₦336,000 (basic + housing + transport) (1 mark)",
+   "(d) Employee 8% = ₦26,880 (1 mark)",
+   "(d) Employer 10% = ₦33,600 (1 mark)",
+   "(d) Total ₦60,480 = 18%; RSA with chosen PFA (1 mark)"
+  ],
+  "origin": "CampusIntell"
+ }
+]

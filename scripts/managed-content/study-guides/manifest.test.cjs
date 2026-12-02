@@ -5,9 +5,10 @@ const assert = require('node:assert/strict')
 const fs = require('node:fs')
 const os = require('node:os')
 const path = require('node:path')
-const { FINAL_PACK_SUPERSEDED, FINAL_PACK_SUPERSEDED_DIR, MANIFEST_PATH, SOURCE_DIR, SUPERSEDED_DIR, checkManifest,
-  sourceDigests } = require('../study-guides.cjs')
+const { FINAL_PACK_SUPERSEDED, FINAL_PACK_SUPERSEDED_DIR, MANIFEST_PATH, PACK_1DEC_SUPERSEDED, PACK_1DEC_SUPERSEDED_DIR, SOURCE_DIR,
+  SUPERSEDED_DIR, checkManifest, sourceDigests } = require('../study-guides.cjs')
 const { FINAL_PACK_UPDATES } = require('./final-pack.cjs')
+const { PACK_1DEC_UPDATES } = require('./pack-1dec.cjs')
 
 test('the manifest lists every committed guide file with its SHA-256', () => {
   const manifest = checkManifest()
@@ -28,6 +29,12 @@ test('the manifest lists every committed guide file with its SHA-256', () => {
   // The files the owner's final pack replaced (30 Nov 2026), as they were the day before: 135 in 27 guides.
   assert.equal(Object.keys(manifest[FINAL_PACK_SUPERSEDED]).length, 135, 'the final pack\'s 135 changed files')
   assert.deepEqual(fs.readdirSync(FINAL_PACK_SUPERSEDED_DIR).sort(), Object.keys(FINAL_PACK_UPDATES).sort())
+  // The files her pack of 1 Dec 2026 replaced, as they were the day before: 78 in 13 guides, two of them (LAG-FIN341's T11 and
+  // T14) files her final pack had replaced too, whose final pack versions these are.
+  assert.equal(Object.keys(manifest[PACK_1DEC_SUPERSEDED]).length, 78, 'her pack of 1 Dec\'s 78 changed files')
+  assert.deepEqual(fs.readdirSync(PACK_1DEC_SUPERSEDED_DIR).sort(), Object.keys(PACK_1DEC_UPDATES).sort())
+  assert.deepEqual(Object.keys(manifest[PACK_1DEC_SUPERSEDED]).filter(name => Object.hasOwn(manifest[FINAL_PACK_SUPERSEDED], name)),
+    ['LAG-FIN341/T11.md', 'LAG-FIN341/T14.md'])
 })
 
 test('a changed, missing or extra source file is refused', () => {

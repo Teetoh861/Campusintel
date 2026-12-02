@@ -1,0 +1,2134 @@
+[
+ {
+  "id": "TAX-CM213-001",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "Under ss.42 and 868 of the Companies and Allied Matters Act 2020, a company comes into existence in Nigeria:",
+  "options": {
+   "A": "From the date of registration",
+   "B": "From the date it starts trading",
+   "C": "From the date it obtains a Tax ID",
+   "D": "From the date its first accounts are approved"
+  },
+  "answer": "A",
+  "explanation": "A company exists from the date of registration. Trading may start later, and a Tax ID is a separate tax registration."
+ },
+ {
+  "id": "TAX-CM213-002",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "Under CAMA s.78, a foreign company that wishes to carry on business in Nigeria must:",
+  "options": {
+   "A": "Register with the Tax Appeal Tribunal as a taxpayer",
+   "B": "Incorporate a Nigerian entity before it carries on business",
+   "C": "Appoint a Nigerian director only, without registering any entity",
+   "D": "Pay a 10% entry tax on its first year's profits"
+  },
+  "answer": "B",
+  "explanation": "CAMA s.78 requires a foreign company to incorporate a Nigerian entity before it carries on business in Nigeria."
+ },
+ {
+  "id": "TAX-CM213-003",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "Delta Ventures Ltd is incorporated in England, but its board meets in Lagos and all key decisions are taken there. Which statement is correct?",
+  "options": {
+   "A": "It was a Nigerian company under CITA but is foreign under the Nigeria Tax Act 2025",
+   "B": "It is a Nigerian company only for VAT",
+   "C": "It was a foreign company under CITA and is a Nigerian company under the Nigeria Tax Act 2025",
+   "D": "It is a foreign company under both laws"
+  },
+  "answer": "C",
+  "explanation": "CITA used only the incorporation test, so an English-registered company was foreign. The NTA adds the central and effective place of management or control tests, so a company run from Lagos is a Nigerian company, taxed on worldwide profits."
+ },
+ {
+  "id": "TAX-CM213-004",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "Ikeja Foods Ltd, a Nigerian company, makes ₦50,000,000 profit in Ghana and leaves it in a Ghanaian bank. Under NTA s.6(1) the ₦50,000,000 is:",
+  "options": {
+   "A": "Taxable only in Ghana, where it arose",
+   "B": "Exempt as foreign-source income",
+   "C": "Taxable in Nigeria, wherever the profit arises",
+   "D": "Not taxable until it is brought into Nigeria"
+  },
+  "answer": "C",
+  "explanation": "Under the NTA a Nigerian company is taxed on worldwide profits, whether or not they are brought into or received in Nigeria. Credit for foreign tax is a separate matter."
+ },
+ {
+  "id": "TAX-CM213-005",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "Under the controlled foreign company (CFC) rule in NTA s.6(2), where a foreign company controlled by a Nigerian company does not distribute its profits:",
+  "options": {
+   "A": "The Nigerian company pays a 15% penalty on the profits",
+   "B": "Its share of distributable profit is deemed distributed and taxed",
+   "C": "Nothing is taxed until a dividend is actually declared and paid out",
+   "D": "The foreign company becomes a Nigerian company for tax"
+  },
+  "answer": "B",
+  "explanation": "The CFC rule stops a Nigerian company parking profits in a foreign company it controls by simply not declaring dividends: the distributable share is treated as distributed."
+ },
+ {
+  "id": "TAX-CM213-006",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "A Nigerian parent's foreign subsidiary pays tax that gives it an effective tax rate of 9%. Under NTA s.6(3), the Nigerian parent:",
+  "options": {
+   "A": "Pays a top-up of 6 percentage points to reach the 15% minimum",
+   "B": "Pays nothing, since the subsidiary is foreign",
+   "C": "Pays the full 30% Nigerian rate on all of the subsidiary's profit",
+   "D": "Must close or sell the foreign subsidiary"
+  },
+  "answer": "A",
+  "explanation": "Where a non-resident subsidiary's effective tax rate is below the 15% minimum, the Nigerian parent pays the difference: 6 percentage points (15% less 9%)."
+ },
+ {
+  "id": "TAX-CM213-007",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "Company ZH Ltd issues bonus shares with a nominal value of ₦5,000,000 to its shareholders. For tax purposes:",
+  "options": {
+   "A": "The bonus issue is not income",
+   "B": "Only half the nominal value is a dividend",
+   "C": "₦5,000,000 is a dividend",
+   "D": "The bonus issue is a chargeable gain of the company"
+  },
+  "answer": "C",
+  "explanation": "Under s.4(6)(b), a dividend includes profits distributed in any form, including the nominal value of bonus shares awarded to shareholders."
+ },
+ {
+  "id": "TAX-CM213-008",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "Which of the following is a \"money instrument\" under NTA s.4(6)(d)?",
+  "options": {
+   "A": "A motor vehicle",
+   "B": "A treasury bill",
+   "C": "A building",
+   "D": "A patent"
+  },
+  "answer": "B",
+  "explanation": "Money instruments are money-market instruments such as government securities, treasury bills, commercial papers, certificates of deposit and treasury bonds."
+ },
+ {
+  "id": "TAX-CM213-009",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "A transfer of securities under a regulated securities-lending transaction, where the securities are later returned, is:",
+  "options": {
+   "A": "Taxed as a dividend",
+   "B": "A disposal giving rise to a chargeable gain",
+   "C": "Exempt only for banks",
+   "D": "Not a disposal"
+  },
+  "answer": "D",
+  "explanation": "Under s.4(6)(e), a transfer under a regulated securities-lending transaction is not a disposal, provided the securities are returned."
+ },
+ {
+  "id": "TAX-CM213-010",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "Under NTA s.5, a company may be charged to tax in the name of its principal officer, attorney, agent or representative in Nigeria:",
+  "options": {
+   "A": "At half the amount due from the company",
+   "B": "Only if the company itself is Nigerian",
+   "C": "Only after the company is wound up",
+   "D": "In the same manner and amount as the company itself"
+  },
+  "answer": "D",
+  "explanation": "Charging a Nigerian agent or principal officer \"in the same manner and amount\" means the tax can still be collected, for example from a foreign company with no assets in Nigeria."
+ },
+ {
+  "id": "TAX-CM213-011",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "\"Persons chargeable\" (NTA s.5) answers which question?",
+  "options": {
+   "A": "Who is assessed to the tax",
+   "B": "At what rate tax is charged",
+   "C": "When the tax is payable",
+   "D": "What income is taxed"
+  },
+  "answer": "A",
+  "explanation": "Persons chargeable is about who is assessed (the company, its agent, its liquidator). Income chargeable (s.4) is about what is taxed."
+ },
+ {
+  "id": "TAX-CM213-012",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "Under the old CITA s.9(1), companies' profits were taxed if they were:",
+  "options": {
+   "A": "Declared as dividends in Nigeria",
+   "B": "Above ₦25,000,000 in annual turnover in Nigeria",
+   "C": "Earned anywhere in the world by any company at all, resident or not",
+   "D": "Accruing in, derived from, brought into, or received in Nigeria"
+  },
+  "answer": "D",
+  "explanation": "CITA s.9(1) charged profits \"accruing in, derived from, brought into, or received in, Nigeria\", which set a territorial limit on the charge."
+ },
+ {
+  "id": "TAX-CM213-013",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "In Toufic Karam v Commissioner of Income Tax, the phrase \"brought into\" Nigeria was held to catch a Nigerian company's profits from transactions outside Nigeria:",
+  "options": {
+   "A": "Never, since they arose abroad",
+   "B": "Only to the extent actually brought into Nigeria",
+   "C": "In full, whether or not they were brought in",
+   "D": "Only if the company was managed abroad"
+  },
+  "answer": "B",
+  "explanation": "Hooper J held that \"brought into\" taxes foreign profits only to the extent actually imported. NTA s.6(1) removed that shelter by taxing a Nigerian company's profits wherever they arise."
+ },
+ {
+  "id": "TAX-CM213-014",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "Under s.56 of the Nigeria Tax Act 2025, companies income tax is charged at:",
+  "options": {
+   "A": "A flat 30% for all companies",
+   "B": "0%, 20% and 30% by size",
+   "C": "0% for a small company and 30% for any other company",
+   "D": "15% for small companies and 30% for all other companies"
+  },
+  "answer": "C",
+  "explanation": "The NTA has two rates: small company 0% and every other company 30%. The old 20% medium band has been removed."
+ },
+ {
+  "id": "TAX-CM213-015",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "The Nigeria Tax Act 2025 provides that the 30% companies income tax rate may fall to 25%. When does 25% apply?",
+  "options": {
+   "A": "From a date set by Presidential Order, not yet made",
+   "B": "For companies with annual turnover above ₦50 billion",
+   "C": "For the first year of every new company",
+   "D": "From 1 January 2026, automatically for all"
+  },
+  "answer": "A",
+  "explanation": "The reduction applies only from a date set by Presidential Order. None has been made, so the rate to use is 30%."
+ },
+ {
+  "id": "TAX-CM213-016",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "Under the Nigeria Tax Act 2025, a small company is one with:",
+  "options": {
+   "A": "Fewer than 50 employees, whatever its turnover",
+   "B": "Total fixed assets below ₦1,000,000,000 only, whatever its annual turnover",
+   "C": "Turnover of ₦100,000,000 or less and fixed assets not over ₦250,000,000",
+   "D": "Gross turnover below ₦25,000,000, whatever its assets"
+  },
+  "answer": "C",
+  "explanation": "Both conditions must be met: turnover of ₦100,000,000 or less a year and total fixed assets not exceeding ₦250,000,000. A business providing professional services cannot be small."
+ },
+ {
+  "id": "TAX-CM213-017",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "A Surulere law firm has turnover of ₦40,000,000 and fixed assets of ₦20,000,000. For companies income tax it is:",
+  "options": {
+   "A": "Small, because both figures are within the limits",
+   "B": "Small, but it pays 20%",
+   "C": "Not small, because it provides professional services",
+   "D": "Small only for the development levy"
+  },
+  "answer": "C",
+  "explanation": "A business providing professional services is excluded from small-company status whatever its size, so the firm pays 30%."
+ },
+ {
+  "id": "TAX-CM213-018",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "An Ibadan haulage firm has turnover of ₦30,000,000 and fixed assets of ₦300,000,000. It is:",
+  "options": {
+   "A": "Small, because fixed assets do not count",
+   "B": "Small, because its turnover is tiny",
+   "C": "Not small, as its fixed assets exceed ₦250,000,000",
+   "D": "Exempt from companies income tax entirely"
+  },
+  "answer": "C",
+  "explanation": "Both tests must be met. Fixed assets of ₦300,000,000 exceed the ₦250,000,000 limit, so the firm is not small."
+ },
+ {
+  "id": "TAX-CM213-019",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "A company has turnover of exactly ₦100,000,000 and fixed assets of exactly ₦250,000,000 (no professional services). Under the current definition it is:",
+  "options": {
+   "A": "Small, because the Act says \"or less\" and \"not exceeding\"",
+   "B": "Not small, because both figures must be strictly below the limits",
+   "C": "Not small, because assets equal the limit",
+   "D": "Small for turnover but not for assets"
+  },
+  "answer": "A",
+  "explanation": "The Act says turnover of ₦100,000,000 or less and fixed assets not exceeding ₦250,000,000, so a company exactly at both limits is small."
+ },
+ {
+  "id": "TAX-CM213-020",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "An Aba shoe maker has turnover of ₦80,000,000, fixed assets of ₦200,000,000 and total profits of ₦12,000,000. Under current law its companies income tax is:",
+  "options": {
+   "A": "₦0",
+   "B": "₦2,400,000",
+   "C": "₦1,800,000",
+   "D": "₦3,600,000"
+  },
+  "answer": "A",
+  "explanation": "Turnover (₦80,000,000) is within ₦100,000,000 and fixed assets (₦200,000,000) within ₦250,000,000, so it is a small company taxed at 0%: CIT = ₦0. ₦3,600,000 would be 30%, and ₦2,400,000 the old 20% medium rate."
+ },
+ {
+  "id": "TAX-CM213-021",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "Under s.57 (current law), a company that is not part of a multinational group falls under the 15% minimum effective tax rate rule if its turnover is:",
+  "options": {
+   "A": "₦50,000,000,000 or more",
+   "B": "Any amount, if it makes a loss",
+   "C": "₦1,000,000,000 or more",
+   "D": "₦100,000,000 or more"
+  },
+  "answer": "A",
+  "explanation": "Outside MNE groups, the rule applies to companies with aggregate turnover of ₦50 billion or more in the year."
+ },
+ {
+  "id": "TAX-CM213-022",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "Ilorin Steel Plc (turnover ₦90 billion, not in an MNE group) has audited profit before tax of ₦20,000,000,000 and covered taxes of ₦2,400,000,000. Under current law (ETR = covered taxes ÷ audited profit before tax), the additional top-up tax is:",
+  "options": {
+   "A": "₦3,000,000,000",
+   "B": "₦0",
+   "C": "₦600,000,000",
+   "D": "₦360,000,000"
+  },
+  "answer": "C",
+  "explanation": "ETR = ₦2,400,000,000 ÷ ₦20,000,000,000 = 12%, below 15%. Tax needed at 15% = ₦3,000,000,000. Top-up = ₦3,000,000,000 − ₦2,400,000,000 = ₦600,000,000."
+ },
+ {
+  "id": "TAX-CM213-023",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "For the minimum effective tax rate (current law), the ETR is measured as covered taxes divided by:",
+  "options": {
+   "A": "Gross turnover for the year",
+   "B": "Total profits after capital allowances and losses",
+   "C": "Assessable profits before losses are deducted",
+   "D": "Audited profit before tax (with specified exclusions)"
+  },
+  "answer": "D",
+  "explanation": "The base is accounting profit (net income in the audited financial statements), not the tax-adjusted total profits used for the 30% rate."
+ },
+ {
+  "id": "TAX-CM213-024",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "Which of the following is NOT a \"covered tax\" for the minimum effective tax rate?",
+  "options": {
+   "A": "Companies income tax",
+   "B": "Development levy",
+   "C": "Hydrocarbon tax",
+   "D": "Value added tax"
+  },
+  "answer": "D",
+  "explanation": "Covered taxes are CIT, petroleum profits tax and hydrocarbon tax, the development levy, and priority sector tax credits. VAT is a consumption tax collected from customers, not a covered tax."
+ },
+ {
+  "id": "TAX-CM213-025",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "Under the old CITA s.33 (as amended by the Finance Act 2019), a company with gross turnover of ₦200,000,000, no franked investment income and a tax loss paid a minimum tax of:",
+  "options": {
+   "A": "₦1,000,000",
+   "B": "₦500,000",
+   "C": "₦2,000,000",
+   "D": "₦6,000,000"
+  },
+  "answer": "A",
+  "explanation": "The old minimum tax was 0.5% of gross turnover less franked investment income: 0.5% × ₦200,000,000 = ₦1,000,000. This minimum tax is abolished and replaced by the s.57 minimum effective tax rate."
+ },
+ {
+  "id": "TAX-CM213-026",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "What is the difference between NTA s.57 and NTA s.6(3)?",
+  "options": {
+   "A": "Both apply only to small companies with low profits",
+   "B": "s.57 is a 30% rate only; s.6(3) is a 15% rate for foreign subsidiaries",
+   "C": "s.57 tops up its own ETR; s.6(3) tops up a foreign subsidiary's tax",
+   "D": "s.57 applies to individuals; s.6(3) applies to companies"
+  },
+  "answer": "C",
+  "explanation": "s.57 is about the Nigerian company's own effective tax rate; s.6(3) makes the Nigerian parent pay the shortfall of a non-resident subsidiary or group member."
+ },
+ {
+  "id": "TAX-CM213-027",
+  "topic": "3. Allowable Deductions",
+  "question": "The old deduction test known as WREN required expenses to be:",
+  "options": {
+   "A": "Written, recorded, examined and noted",
+   "B": "Wholly, regularly, exactly and normally incurred",
+   "C": "Wholly, reasonably, efficiently and necessarily incurred",
+   "D": "Wholly, reasonably, exclusively and necessarily incurred"
+  },
+  "answer": "D",
+  "explanation": "WREN = wholly, reasonably, exclusively and necessarily. It applied under CITA s.24, PITA s.20 and PPTA s.10 before 1 January 2026."
+ },
+ {
+  "id": "TAX-CM213-028",
+  "topic": "3. Allowable Deductions",
+  "question": "Under NTA s.20 (current law), an expense is deductible if it is:",
+  "options": {
+   "A": "Wholly and exclusively incurred in producing the income",
+   "B": "Reasonable in amount",
+   "C": "Approved in advance by the NRS",
+   "D": "Wholly, reasonably, exclusively and necessarily incurred"
+  },
+  "answer": "A",
+  "explanation": "The NTA keeps only \"wholly and exclusively\"; the words \"reasonably\" and \"necessarily\" are dropped."
+ },
+ {
+  "id": "TAX-CM213-029",
+  "topic": "3. Allowable Deductions",
+  "question": "A company with turnover of ₦300,000,000 spends ₦20,000,000 on research and development. The amount to add back in the tax computation is:",
+  "options": {
+   "A": "₦0",
+   "B": "₦20,000,000",
+   "C": "₦15,000,000",
+   "D": "₦5,000,000"
+  },
+  "answer": "D",
+  "explanation": "R&D is deductible only up to 5% of turnover: 5% × ₦300,000,000 = ₦15,000,000. The excess, ₦20,000,000 − ₦15,000,000 = ₦5,000,000, is added back."
+ },
+ {
+  "id": "TAX-CM213-030",
+  "topic": "3. Allowable Deductions",
+  "question": "A loan made to a company's sister company goes bad and is written off. For tax:",
+  "options": {
+   "A": "Half is deductible as a bad debt",
+   "B": "It is deductible only up to 5% of the company's turnover",
+   "C": "Not deductible, as related-party bad debts are excluded",
+   "D": "It is deductible in full as a bad debt"
+  },
+  "answer": "C",
+  "explanation": "s.20(1)(h)(i) allows debts that became bad in the basis period, other than bad debts owed by related parties."
+ },
+ {
+  "id": "TAX-CM213-031",
+  "topic": "3. Allowable Deductions",
+  "question": "In 2026 a company wrote off and claimed a ₦3,000,000 trade debt. In 2027 the customer pays ₦1,000,000. For tax:",
+  "options": {
+   "A": "Nothing happens, because the debt was written off",
+   "B": "The ₦1,000,000 is taxable profit in 2027",
+   "C": "The 2026 claim is reopened and reduced",
+   "D": "The full ₦3,000,000 is taxable in 2027"
+  },
+  "answer": "B",
+  "explanation": "Under s.20(2), recoveries of debts previously written off or allowed are added to profits in the period of recovery."
+ },
+ {
+  "id": "TAX-CM213-032",
+  "topic": "3. Allowable Deductions",
+  "question": "Apapa Traders Ltd deducted the ₦4,000,000 cost of stock bought on credit. The supplier later forgives the ₦4,000,000. Under s.20(3):",
+  "options": {
+   "A": "Nothing is taxable, because no cash was received",
+   "B": "₦4,000,000 is Apapa's income on the day of the waiver",
+   "C": "Only 30% of ₦4,000,000 is income of the year",
+   "D": "The ₦4,000,000 is a chargeable gain on the day of the waiver"
+  },
+  "answer": "B",
+  "explanation": "Where a deduction was already allowed for a liability that is later waived, the amount is income on the day of the waiver. If the waived liability had been capital in nature (say, for a van), it would be a chargeable gain."
+ },
+ {
+  "id": "TAX-CM213-033",
+  "topic": "3. Allowable Deductions",
+  "question": "A service bill of US$10,000 is booked at ₦1,700 to the dollar (₦17,000,000). The official CBN rate for that date is ₦1,550 to the dollar. The deductible amount is:",
+  "options": {
+   "A": "₦17,000,000",
+   "B": "₦16,250,000",
+   "C": "₦1,500,000",
+   "D": "₦15,500,000"
+  },
+  "answer": "D",
+  "explanation": "Under s.20(4), a foreign-currency expense is deductible only at its naira equivalent at the official CBN rate: 10,000 × ₦1,550 = ₦15,500,000. The ₦1,500,000 excess is disallowed."
+ },
+ {
+  "id": "TAX-CM213-034",
+  "topic": "3. Allowable Deductions",
+  "question": "A Nigerian subsidiary (not a bank or insurer) has EBITDA of ₦200,000,000 and pays ₦75,000,000 interest to its foreign parent. Under the Third Schedule interest cap, the interest disallowed is:",
+  "options": {
+   "A": "₦0",
+   "B": "₦60,000,000",
+   "C": "₦75,000,000",
+   "D": "₦15,000,000"
+  },
+  "answer": "D",
+  "explanation": "Interest to a connected person is deductible only up to 30% of EBITDA: 30% × ₦200,000,000 = ₦60,000,000. Disallowed = ₦75,000,000 − ₦60,000,000 = ₦15,000,000, which may be carried forward for up to five years."
+ },
+ {
+  "id": "TAX-CM213-035",
+  "topic": "3. Allowable Deductions",
+  "question": "The 30%-of-EBITDA cap on connected-party interest does NOT apply to:",
+  "options": {
+   "A": "A company with tax losses in the year",
+   "B": "Interest paid in naira to a connected party",
+   "C": "A foreign-owned Nigerian bank or insurance subsidiary",
+   "D": "Any manufacturing company in Nigeria, whatever its size"
+  },
+  "answer": "C",
+  "explanation": "The Third Schedule excludes Nigerian subsidiaries of foreign companies in banking or insurance. Disallowed excess interest of other companies may be carried forward for up to five years of assessment."
+ },
+ {
+  "id": "TAX-CM213-036",
+  "topic": "3. Allowable Deductions",
+  "question": "Oshodi Bakery Ltd paid ₦2,000,000 for market research in March 2024 and started trading on 1 February 2026. The research cost is:",
+  "options": {
+   "A": "Capital expenditure",
+   "B": "Deductible as if incurred on 1 February 2026",
+   "C": "Not deductible, because it was incurred before trading",
+   "D": "Deductible only in 2024"
+  },
+  "answer": "B",
+  "explanation": "s.20(1)(j): pre-commencement expenditure incurred within six years before commencement, which would otherwise be deductible, is treated as incurred on the first day of business."
+ },
+ {
+  "id": "TAX-CM213-037",
+  "topic": "3. Allowable Deductions",
+  "question": "A company (turnover ₦200,000,000) has profit before tax of ₦20,000,000 after charging depreciation ₦4,000,000, R&D ₦12,000,000, a bad debt owed by a related company ₦1,000,000 and the MD's family holiday ₦500,000. Its adjusted profit is:",
+  "options": {
+   "A": "₦27,500,000",
+   "B": "₦24,000,000",
+   "C": "₦25,500,000",
+   "D": "₦37,500,000"
+  },
+  "answer": "A",
+  "explanation": "Add back depreciation ₦4,000,000; excess R&D over 5% of turnover (₦12,000,000 − ₦10,000,000) ₦2,000,000; related-party bad debt ₦1,000,000; private holiday ₦500,000. Adjusted profit = 20,000,000 + 4,000,000 + 2,000,000 + 1,000,000 + 500,000 = ₦27,500,000."
+ },
+ {
+  "id": "TAX-CM213-038",
+  "topic": "3. Allowable Deductions",
+  "question": "In Gulf Oil v FBIR and Shell v FBIR, the Nigerian courts held that \"wholly, exclusively and necessarily\" mean:",
+  "options": {
+   "A": "\"Reasonable in amount\" for the business",
+   "B": "\"Incurred in cash\" during the basis period",
+   "C": "\"Solely\" or \"entirely\"; \"necessary\" means inevitable",
+   "D": "\"Approved by the Board\" before payment"
+  },
+  "answer": "C",
+  "explanation": "The Nigerian approach treats the words as meaning solely or entirely, and reads \"necessary\" as inevitable and unquestionable for the company's successful operations."
+ },
+ {
+  "id": "TAX-CM213-039",
+  "topic": "3. Allowable Deductions",
+  "question": "Under the English approach in Bentleys, Stokes & Lowless v Beeson, \"wholly\" and \"exclusively\" refer respectively to:",
+  "options": {
+   "A": "Its timing and its legality",
+   "B": "Its necessity and its reasonableness",
+   "C": "Its purpose and its amount",
+   "D": "The amount of the expenditure and its purpose"
+  },
+  "answer": "D",
+  "explanation": "In English case law \"wholly\" refers to the quantum (amount) of the expenditure and \"exclusively\" to its purpose or motive. \"Necessary\" implies an obligation to incur it."
+ },
+ {
+  "id": "TAX-CM213-040",
+  "topic": "3. Allowable Deductions",
+  "question": "Which of the following is NOT deductible under NTA s.21?",
+  "options": {
+   "A": "Salaries of employees in Nigeria",
+   "B": "Rent paid for the company's business premises",
+   "C": "An expense on which VAT was due but not charged",
+   "D": "Repairs of plant and machinery"
+  },
+  "answer": "C",
+  "explanation": "s.21 disallows any expense on which VAT was due but not charged (or import duty or levy not paid). Salaries, rent and repairs are allowed by s.20(1)."
+ },
+ {
+  "id": "TAX-CM213-041",
+  "topic": "4. Exempt Income",
+  "question": "How does exempt income differ from a deductible expense?",
+  "options": {
+   "A": "Exempt income must always be added back to profit before tax is computed",
+   "B": "Exempt income is taxed at 0.5%; a deduction at 30%",
+   "C": "Exempt income leaves the tax base; a deduction reduces taxed profit",
+   "D": "They are the same thing under the Act"
+  },
+  "answer": "C",
+  "explanation": "An exemption takes income out of the charge to tax altogether, while a deduction under s.20 reduces the profit on which tax is charged."
+ },
+ {
+  "id": "TAX-CM213-042",
+  "topic": "4. Exempt Income",
+  "question": "A registered church receives ₦40,000,000 in offerings and makes ₦25,000,000 profit from a commercially run bookshop. Which is taxable?",
+  "options": {
+   "A": "Both",
+   "B": "Neither",
+   "C": "The ₦25,000,000 bookshop profit only",
+   "D": "The ₦40,000,000 offerings only"
+  },
+  "answer": "C",
+  "explanation": "Bodies engaged in religious, educational or charitable activities of a public character are exempt only on profits not derived from a trade or business they carry on."
+ },
+ {
+  "id": "TAX-CM213-043",
+  "topic": "4. Exempt Income",
+  "question": "Dividends distributed by an authorised collective investment scheme (such as a unit trust) are:",
+  "options": {
+   "A": "Exempt only up to ₦10,000,000",
+   "B": "Taxable at 30%",
+   "C": "Taxable at 10%",
+   "D": "Exempt"
+  },
+  "answer": "D",
+  "explanation": "Dividends distributed by an authorised CIS are exempt income."
+ },
+ {
+  "id": "TAX-CM213-044",
+  "topic": "4. Exempt Income",
+  "question": "A real estate investment company earns rental income of ₦200,000,000 for its shareholders and distributes ₦140,000,000 within 12 months of the year-end. The REIC:",
+  "options": {
+   "A": "Is taxed, because it distributed only 70%, below 75%",
+   "B": "Is taxed only on ₦60,000,000",
+   "C": "Is exempt, because rental income of an REIC is always exempt",
+   "D": "Is exempt, because it distributed more than half"
+  },
+  "answer": "A",
+  "explanation": "The exemption needs at least 75% distributed within 12 months. ₦140,000,000 ÷ ₦200,000,000 = 70%, below 75%, so the exemption fails. Had it paid out ₦160,000,000 (80%), it would be exempt."
+ },
+ {
+  "id": "TAX-CM213-045",
+  "topic": "4. Exempt Income",
+  "question": "Even where a REIC meets the 75% distribution test, which of the following remains taxable?",
+  "options": {
+   "A": "None of its income",
+   "B": "The rental income distributed to shareholders on their behalf",
+   "C": "Dividend income received for shareholders",
+   "D": "The REIC's own management fees"
+  },
+  "answer": "D",
+  "explanation": "The exemption covers dividend and rental income received for shareholders. The REIC's own management fees and other own-account income stay taxable, as do the dividends in the shareholders' hands."
+ },
+ {
+  "id": "TAX-CM213-046",
+  "topic": "4. Exempt Income",
+  "question": "A venture capitalist sells its shares in a labelled startup after holding them in Nigeria for 18 months. The gain is:",
+  "options": {
+   "A": "Exempt only if reinvested",
+   "B": "Not exempt, because the holding period is below 24 months",
+   "C": "Exempt, because the company is a labelled startup under the Act",
+   "D": "Exempt up to ₦10,000,000"
+  },
+  "answer": "B",
+  "explanation": "The startup exemption requires both a labelled startup and a holding period of at least 24 months in Nigeria."
+ },
+ {
+  "id": "TAX-CM213-047",
+  "topic": "4. Exempt Income",
+  "question": "Which of the following is exempt income under NTA s.162(1)?",
+  "options": {
+   "A": "Interest on a corporate bond or debenture",
+   "B": "Rent from an office building in Lagos",
+   "C": "Income from Federal or State Government bonds",
+   "D": "Interest on a bank fixed deposit account"
+  },
+  "answer": "C",
+  "explanation": "Income from State or Federal Government bonds is exempt; interest on a corporate bond is taxable."
+ },
+ {
+  "id": "TAX-CM213-048",
+  "topic": "4. Exempt Income",
+  "question": "A Nigerian citizen employed as a driver at a foreign consulate in Lagos earns a salary. The consular exemption:",
+  "options": {
+   "A": "Covers him only if he is paid in foreign currency",
+   "B": "Covers his salary in full, as consular staff",
+   "C": "Covers only half of his salary as a driver",
+   "D": "Does not cover him; such local staff are excluded"
+  },
+  "answer": "D",
+  "explanation": "Consular fees and consular officers' pay are exempt, but not employees engaged in domestic duties or staff who ordinarily reside in Nigeria and are not nationals of the foreign State."
+ },
+ {
+  "id": "TAX-CM213-049",
+  "topic": "4. Exempt Income",
+  "question": "Income of a company engaged in an agricultural business listed in the Thirteenth Schedule is exempt for:",
+  "options": {
+   "A": "As long as it remains a small company",
+   "B": "The first three years after commencement",
+   "C": "Ten years from incorporation",
+   "D": "The first five years after the business commences"
+  },
+  "answer": "D",
+  "explanation": "s.162(1)(p) exempts income of companies in agricultural businesses (crop production, livestock, aquaculture, forestry, dairy and others listed) for the first five years after commencement."
+ },
+ {
+  "id": "TAX-CM213-050",
+  "topic": "4. Exempt Income",
+  "question": "A retiring employee receives a gratuity granted under the Pension Reform Act 2014. Under NTA s.162(1), the gratuity is:",
+  "options": {
+   "A": "Exempt income, under s.162(1)(i) of the Act",
+   "B": "Taxable in full as employment income of the year",
+   "C": "Taxable as a chargeable gain of the employee",
+   "D": "Exempt only if it is paid in instalments"
+  },
+  "answer": "A",
+  "explanation": "s.162(1)(i) exempts pension, gratuity or retirement benefits granted under the Pension Reform Act; pension funds and assets created under the Pension Reform Act 2014 are exempt under s.162(1)(h)."
+ },
+ {
+  "id": "TAX-CM213-051",
+  "topic": "4. Exempt Income",
+  "question": "Which of the following company profits is exempt under NTA s.162(1)?",
+  "options": {
+   "A": "Profits of a law or accounting firm",
+   "B": "Profits of a commercial bank",
+   "C": "Profits of a company in sporting activities",
+   "D": "Profits of an oil marketing company"
+  },
+  "answer": "C",
+  "explanation": "s.162(1)(r) exempts the profits of a company engaged in sporting activities."
+ },
+ {
+  "id": "TAX-CM213-052",
+  "topic": "4. Exempt Income",
+  "question": "A company (not small) has total profits from trade after capital allowances of ₦180,000,000, dividends from an authorised CIS of ₦10,000,000 and interest on Federal Government bonds of ₦20,000,000. Its companies income tax is:",
+  "options": {
+   "A": "₦54,000,000",
+   "B": "₦63,000,000",
+   "C": "₦57,000,000",
+   "D": "₦60,000,000"
+  },
+  "answer": "A",
+  "explanation": "Both the CIS dividends and the FGN bond interest are exempt, so only ₦180,000,000 is chargeable: 30% × ₦180,000,000 = ₦54,000,000. ₦63,000,000 wrongly taxes the exempt income."
+ },
+ {
+  "id": "TAX-CM213-053",
+  "topic": "4. Exempt Income",
+  "question": "The employment income of a person who earns the national minimum wage or less from that employment is:",
+  "options": {
+   "A": "Taxed at 7.5%",
+   "B": "Exempt",
+   "C": "Taxed by the employer only",
+   "D": "Taxed at 15%"
+  },
+  "answer": "B",
+  "explanation": "s.162(1)(t) exempts the employment income of a person earning the national minimum wage or less from that employment."
+ },
+ {
+  "id": "TAX-CM213-054",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "The development levy under NTA s.59 is charged at:",
+  "options": {
+   "A": "4% of total assessable profits, before losses and allowances",
+   "B": "3% of assessable profits, before losses",
+   "C": "4% of total profits, computed after losses and capital allowances",
+   "D": "1% of profit before tax, as in the accounts"
+  },
+  "answer": "A",
+  "explanation": "The development levy is 4% of total assessable profits, computed before losses and capital allowances; 4% of total profits wrongly uses the CIT base, which is after them. 3% of assessable profit was the old Tertiary Education Tax, and 1% of profit before tax the old NITDA levy."
+ },
+ {
+  "id": "TAX-CM213-055",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "Which of the following does NOT pay the development levy?",
+  "options": {
+   "A": "A Nigerian bank",
+   "B": "A midstream petroleum company",
+   "C": "A large Nigerian manufacturing company",
+   "D": "A non-resident company"
+  },
+  "answer": "D",
+  "explanation": "Small companies and non-resident companies are excluded, and the levy is not charged on assessable profits computed for hydrocarbon tax."
+ },
+ {
+  "id": "TAX-CM213-056",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "A company (not small, not non-resident) has assessable profits of ₦250,000,000 and capital allowances of ₦50,000,000, with no losses. Its development levy is:",
+  "options": {
+   "A": "₦7,500,000",
+   "B": "₦8,000,000",
+   "C": "₦60,000,000",
+   "D": "₦10,000,000"
+  },
+  "answer": "D",
+  "explanation": "The levy is charged on total assessable profits, before capital allowances: 4% × ₦250,000,000 = ₦10,000,000. CIT is separately charged on total profits: 30% × (₦250,000,000 − ₦50,000,000) = ₦60,000,000. ₦8,000,000 wrongly uses the after-allowance figure."
+ },
+ {
+  "id": "TAX-CM213-057",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "Oduduwa Manufacturing Ltd (not small) has assessable profit of ₦180,000,000 and capital allowances of ₦40,000,000. Its total of companies income tax plus development levy is:",
+  "options": {
+   "A": "₦61,200,000",
+   "B": "₦49,200,000",
+   "C": "₦47,600,000",
+   "D": "₦42,000,000"
+  },
+  "answer": "B",
+  "explanation": "Total profits = 180,000,000 − 40,000,000 = ₦140,000,000; CIT = 30% × ₦140,000,000 = ₦42,000,000. Levy = 4% × ₦180,000,000 = ₦7,200,000. Total = ₦49,200,000."
+ },
+ {
+  "id": "TAX-CM213-058",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "A company's development levy is ₦7,200,000. The share that goes to the Tertiary Education Trust Fund (TETFund) is:",
+  "options": {
+   "A": "₦3,600,000",
+   "B": "₦2,880,000",
+   "C": "₦720,000",
+   "D": "₦1,080,000"
+  },
+  "answer": "A",
+  "explanation": "TETFund receives 50% of the levy: 50% × ₦7,200,000 = ₦3,600,000. ₦1,080,000 is the Education Loan Fund's 15%, and ₦720,000 the Defence and Security Fund's 10%."
+ },
+ {
+  "id": "TAX-CM213-059",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "Taken together, the education beneficiaries of the development levy (TETFund and the Education Loan Fund) receive:",
+  "options": {
+   "A": "80%",
+   "B": "65%",
+   "C": "20%",
+   "D": "50%"
+  },
+  "answer": "B",
+  "explanation": "TETFund 50% + Education Loan 15% = 65%. Technology and science (NITDF 8%, NASENI 8%, NBTI 4%) take 20%, and security (Defence 10%, Cybersecurity 5%) takes 15%."
+ },
+ {
+  "id": "TAX-CM213-060",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "Which of the following was NOT replaced by the development levy from 1 January 2026?",
+  "options": {
+   "A": "Value added tax",
+   "B": "Tertiary Education Tax",
+   "C": "NITDA levy",
+   "D": "Police Trust Fund levy"
+  },
+  "answer": "A",
+  "explanation": "The single 4% levy replaced the Tertiary Education Tax, the NITDA levy, the NASENI levy and the Police Trust Fund levy. VAT continues as a separate tax."
+ },
+ {
+  "id": "TAX-CM213-061",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "Before 1 January 2026, the Tertiary Education Tax (as set by the Finance Act 2023) was charged at:",
+  "options": {
+   "A": "3% of assessable profit",
+   "B": "4% of assessable profit",
+   "C": "1% of profit before tax",
+   "D": "2% of total profits"
+  },
+  "answer": "A",
+  "explanation": "The Tertiary Education Tax was 3% of assessable profit under the Finance Act 2023 (2.5% under the Finance Act 2021, and 2% before that)."
+ },
+ {
+  "id": "TAX-CM213-062",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "Who collects the development levy, and where is it paid?",
+  "options": {
+   "A": "The Nigeria Revenue Service, into a special account",
+   "B": "TETFund directly",
+   "C": "The Central Bank of Nigeria, into the Federation Account",
+   "D": "Each State IRS, into the State treasury"
+  },
+  "answer": "A",
+  "explanation": "Under s.59(2) the NRS collects the levy and pays it into a special account, from which it is shared among the seven beneficiaries."
+ },
+ {
+  "id": "TAX-CM213-063",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "A trading company has turnover of ₦45,000,000 and fixed assets of ₦100,000,000 and does not provide professional services. For the year it pays:",
+  "options": {
+   "A": "0% companies income tax but the 4% levy",
+   "B": "30% companies income tax but no levy",
+   "C": "30% companies income tax and the 4% levy",
+   "D": "0% companies income tax and no development levy"
+  },
+  "answer": "D",
+  "explanation": "It is a small company (turnover within ₦100,000,000 and fixed assets within ₦250,000,000), so it pays 0% CIT and is excluded from the development levy."
+ },
+ {
+  "id": "TAX-CM213-064",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "A non-resident company taxed on the profits of its Nigerian permanent establishment pays:",
+  "options": {
+   "A": "Both CIT and the development levy in full",
+   "B": "CIT on attributable profits but no development levy",
+   "C": "Neither CIT nor the development levy",
+   "D": "Development levy only, at 4% of profits"
+  },
+  "answer": "B",
+  "explanation": "Non-resident companies are excluded from the development levy, but they still pay CIT on profits attributable to their Nigerian permanent establishment."
+ },
+ {
+  "id": "TAX-CM213-065",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "Under NTA s.17(3), a non-resident company's trading profits are taxable in Nigeria in three instances. Which of the following is NOT one of them?",
+  "options": {
+   "A": "It has a permanent establishment or significant economic presence in Nigeria",
+   "B": "It has Nigerian shareholders",
+   "C": "A Nigerian resident pays it insurance premiums for risks insured from Nigeria",
+   "D": "A Nigerian resident pays it for services furnished from outside Nigeria"
+  },
+  "answer": "B",
+  "explanation": "The three instances are (a) PE or SEP, to the extent profit is attributable; (b) payments by a Nigerian resident or PE for services from abroad; (c) insurance premiums or risks insured from Nigeria. Having Nigerian shareholders is not a basis."
+ },
+ {
+  "id": "TAX-CM213-066",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "For a permanent establishment, \"a place\" in Nigeria counts:",
+  "options": {
+   "A": "Only if registered with CAC",
+   "B": "Irrespective of how long it is used",
+   "C": "Only if used for at least 6 months",
+   "D": "Only if owned by the non-resident"
+  },
+  "answer": "B",
+  "explanation": "\"A place\" is any location owned, rented, leased or otherwise available to the non-resident, irrespective of how long it is used. \"At its disposal\" is a low bar."
+ },
+ {
+  "id": "TAX-CM213-067",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "In Saipem Contracting Nigeria Ltd v FIRS (Court of Appeal, 2018), a contract with offshore and onshore parts was held to be:",
+  "options": {
+   "A": "Two separate contracts, so the offshore part was not taxed",
+   "B": "A contract of employment for offshore staff",
+   "C": "One contract, since the parts were inseparably intertwined",
+   "D": "Exempt as a project in the national interest"
+  },
+  "answer": "C",
+  "explanation": "The court treated intimately related, intertwined offshore and onshore parts as one contract. NTA s.17(9)(a)(iv) now puts this into the statute: splitting a project does not keep the offshore part out of tax."
+ },
+ {
+  "id": "TAX-CM213-068",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "An Indian firm sends engineers to a Port Harcourt site for three weeks, with no office in Nigeria. Under the Nigeria Tax Act 2025 the firm:",
+  "options": {
+   "A": "Has no PE, because it has no office in Nigeria",
+   "B": "Has a PE through its employees furnishing services here",
+   "C": "Is exempt as a foreign service provider",
+   "D": "Has a PE only after 183 days in a year"
+  },
+  "answer": "B",
+  "explanation": "A non-resident has a PE where it furnishes any service in Nigeria through employees, agents or subcontractors. There is no minimum time, so it pays full income tax on attributable profits."
+ },
+ {
+  "id": "TAX-CM213-069",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "A foreign streaming platform with no office in Nigeria earns subscription income from Nigerian users. It has:",
+  "options": {
+   "A": "An SEP, through digital content transmitted to Nigeria",
+   "B": "A PE through its Nigerian subscribers and their devices",
+   "C": "A taxable presence only if it employs Nigerians",
+   "D": "No taxable presence in Nigeria at all"
+  },
+  "answer": "A",
+  "explanation": "SEP covers non-residents that transmit signals, data or digital content to Nigeria electronically (e-commerce, digital content, online adverts, cloud computing and so on) where profit can be attributed."
+ },
+ {
+  "id": "TAX-CM213-070",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "A UK software firm employs a developer in Ibadan who writes code only for the firm's European clients. This alone:",
+  "options": {
+   "A": "Makes the UK firm a Nigerian company for all tax purposes here",
+   "B": "No PE or SEP: the duties are not mainly for Nigerian customers",
+   "C": "Creates a PE through the employee",
+   "D": "Creates an SEP through the developer's work"
+  },
+  "answer": "B",
+  "explanation": "Under s.17(9)(c), employing Nigerian residents does not by itself create a PE or SEP unless their duties are performed primarily for customers in Nigeria."
+ },
+ {
+  "id": "TAX-CM213-071",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "The Ghana branch of a Lagos company hires a Ghanaian consultant and bears the fee itself. For Nigerian tax on the consultant:",
+  "options": {
+   "A": "The consultant has a Nigerian PE through the Lagos company's branch",
+   "B": "The payment is caught as a service from abroad",
+   "C": "No Nigerian tax, as a foreign PE of a Nigerian resident bears it",
+   "D": "WHT at 10% is deducted as a final tax"
+  },
+  "answer": "C",
+  "explanation": "The services rule has three exceptions: payments to an employee under a contract of employment; payments by an individual for teaching in or by an educational institution; and payments by a foreign PE of a Nigerian resident that bears the expense."
+ },
+ {
+  "id": "TAX-CM213-072",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "A Nigerian bank pays a Dubai agency (no PE or SEP in Nigeria) for a campaign designed in Dubai, deducting WHT. For the agency, the WHT is:",
+  "options": {
+   "A": "Payable at double the normal rate",
+   "B": "The final tax",
+   "C": "An advance tax, refunded at year-end",
+   "D": "Not required, since marketing is not a technical service"
+  },
+  "answer": "B",
+  "explanation": "Under the NTA any service from abroad is caught (not only technical, management, consultancy or professional services as under CITA). Under s.17(4), WHT on such payments is the final tax unless the payment is attributable to a PE or SEP."
+ },
+ {
+  "id": "TAX-CM213-073",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "Under the 2024 WHT Regulations, the rate on consultancy or professional fees paid to a non-resident company is:",
+  "options": {
+   "A": "10%",
+   "B": "20%",
+   "C": "15%",
+   "D": "5%"
+  },
+  "answer": "A",
+  "explanation": "Commission, consultancy, technical, management and professional fees to a non-resident company suffer 10%. Directors' fees to non-residents are 20%."
+ },
+ {
+  "id": "TAX-CM213-074",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "Rhine Engineering GmbH has a Nigerian PE. Income from Nigeria is ₦500,000,000; profit it attributes to the PE is ₦20,000,000; its audited EBIT ÷ revenue is 12%. No WHT applies. Its tax payable is:",
+  "options": {
+   "A": "₦18,000,000",
+   "B": "₦20,000,000",
+   "C": "₦6,000,000",
+   "D": "₦60,000,000"
+  },
+  "answer": "B",
+  "explanation": "Profit margin result = 12% × ₦500,000,000 = ₦60,000,000, which is higher than the ₦20,000,000 attributed, so total profits = ₦60,000,000 and tax at 30% = ₦18,000,000. The minimum is 4% × ₦500,000,000 = ₦20,000,000. Tax payable is the higher: ₦20,000,000."
+ },
+ {
+  "id": "TAX-CM213-075",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "Sky Air (non-resident, home country taxes on a similar basis): global carriage revenue ₦60bn; global profit before depreciation ₦9bn; global depreciation ₦3bn; Nigerian gross revenue ₦4bn. Its Nigerian tax payable is:",
+  "options": {
+   "A": "₦80,000,000",
+   "B": "₦400,000,000",
+   "C": "₦180,000,000",
+   "D": "₦120,000,000"
+  },
+  "answer": "D",
+  "explanation": "Global adjusted profit ratio = ₦9,000,000,000 ÷ ₦60,000,000,000 = 15%; global depreciation ratio = ₦3,000,000,000 ÷ ₦60,000,000,000 = 5%. Assessable profit = 15% × ₦4,000,000,000 = ₦600,000,000, less depreciation in place of capital allowances 5% × ₦4,000,000,000 = ₦200,000,000, giving ₦400,000,000. Tax at 30% = ₦120,000,000. The minimum is 2% × ₦4,000,000,000 = ₦80,000,000, so ₦120,000,000 is payable."
+ },
+ {
+  "id": "TAX-CM213-076",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "For non-resident shipping and airline companies, the minimum tax under s.18(6) is:",
+  "options": {
+   "A": "0.5% of gross turnover from all routes, paid yearly",
+   "B": "30% of global profits from all routes, paid yearly",
+   "C": "4% of total income, paid annually",
+   "D": "2% of gross Nigerian carriage revenue, paid monthly"
+  },
+  "answer": "D",
+  "explanation": "Tax is not less than 2% of gross revenue from Nigerian carriage, computed, assessed and paid monthly."
+ },
+ {
+  "id": "TAX-CM213-077",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "Goods brought into Nigeria by a non-resident shipping company only for trans-shipment are:",
+  "options": {
+   "A": "Excluded from the s.18 charge",
+   "B": "Taxed as carriage from Nigeria",
+   "C": "Taxed at double rate",
+   "D": "Taxed at 2% only"
+  },
+  "answer": "A",
+  "explanation": "s.18 charges profits from passengers, mail, livestock or goods shipped or loaded in Nigeria; items brought in only for trans-shipment or transfer between craft are excluded."
+ },
+ {
+  "id": "TAX-CM213-078",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "Under the old CITA, payments from Nigeria to non-residents for services were taxable only for:",
+  "options": {
+   "A": "Technical, management, consultancy or professional (TMCP) services",
+   "B": "Insurance and reinsurance premiums only",
+   "C": "Services performed physically inside Nigeria by non-resident persons",
+   "D": "All services of any kind, wherever done"
+  },
+  "answer": "A",
+  "explanation": "CITA caught only TMCP services. The NTA now catches any service furnished from outside Nigeria to a Nigerian resident or PE, with three exceptions."
+ },
+ {
+  "id": "TAX-CM213-079",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "For a general (non-life) insurance company, the tax computation starts with:",
+  "options": {
+   "A": "Claims paid in the year only",
+   "B": "Shareholders' funds at the year-end",
+   "C": "Gross premium and other income, less reinsurance",
+   "D": "Investment income plus other income only"
+  },
+  "answer": "C",
+  "explanation": "A general insurer starts from gross premium plus other income, less reinsurance, then deducts the reserve for unexpired risks, outstanding claims and other allowable expenses."
+ },
+ {
+  "id": "TAX-CM213-080",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "For a life insurance company, the tax base is:",
+  "options": {
+   "A": "Total policy liabilities shown in the life fund at year-end",
+   "B": "Claims paid less premiums received",
+   "C": "Gross premiums received in the year",
+   "D": "Investment and other income, less management expenses"
+  },
+  "answer": "D",
+  "explanation": "Most of a life premium is held for future policy benefits, so the Act taxes what the life fund earns (investment and other income) less the cost of running it."
+ },
+ {
+  "id": "TAX-CM213-081",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A 12-month policy with premium ₦120,000,000 starts on 1 October; the insurer's year ends on 31 December. The reserve for unexpired risks on a time-apportionment basis is:",
+  "options": {
+   "A": "₦120,000,000",
+   "B": "₦60,000,000",
+   "C": "₦30,000,000",
+   "D": "₦90,000,000"
+  },
+  "answer": "D",
+  "explanation": "Cover used = 3 months; cover still to run = 9 months. Reserve = ₦120,000,000 × 9 ÷ 12 = ₦90,000,000. ₦30,000,000 is the earned part."
+ },
+ {
+  "id": "TAX-CM213-082",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "Any part of a general insurer's outstanding claims reserve that is not used to settle claims is:",
+  "options": {
+   "A": "Added back to total profits of the following year",
+   "B": "Written off as an allowable expense",
+   "C": "Transferred to the life fund of the insurer",
+   "D": "Exempt from tax as a reserve"
+  },
+  "answer": "A",
+  "explanation": "Under s.61(9), any amount of the outstanding claims reserve not used to settle claims is added back to total profits of the following year."
+ },
+ {
+  "id": "TAX-CM213-083",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A life insurer has gross premium earned of ₦2,000,000,000 and net profit of ₦300,000,000. Its deductible transfer to the special reserve fund is:",
+  "options": {
+   "A": "₦200,000,000",
+   "B": "₦30,000,000",
+   "C": "₦50,000,000",
+   "D": "₦20,000,000"
+  },
+  "answer": "B",
+  "explanation": "The special reserve is 1% of gross premium or 10% of net profits, whichever is greater: 1% × ₦2,000,000,000 = ₦20,000,000; 10% × ₦300,000,000 = ₦30,000,000. The greater is ₦30,000,000."
+ },
+ {
+  "id": "TAX-CM213-084",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A reinsurance company with gross profit of ₦500,000,000 has a general reserve fund below the statutory minimum paid-up capital. The maximum it may transfer to the reserve as a deduction is:",
+  "options": {
+   "A": "₦250,000,000",
+   "B": "₦125,000,000",
+   "C": "₦50,000,000",
+   "D": "₦500,000,000"
+  },
+  "answer": "A",
+  "explanation": "A reinsurer may deduct up to 50% of gross profits while the fund is below minimum paid-up capital (50% × ₦500,000,000 = ₦250,000,000), and up to 25% (₦125,000,000) once it equals or exceeds it."
+ },
+ {
+  "id": "TAX-CM213-085",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A company carries on both life and non-life insurance business and makes a loss in its life business. The loss:",
+  "options": {
+   "A": "Is lost",
+   "B": "Can be carried forward only against future profits of the life business",
+   "C": "Can be carried back one year",
+   "D": "Can be set against its non-life profits of the same year"
+  },
+  "answer": "B",
+  "explanation": "Each class needs separate funds, books and returns and is assessed separately. A loss in one class cannot be set off against the other class but can be carried forward against the same class."
+ },
+ {
+  "id": "TAX-CM213-086",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A general insurer has gross premium ₦900m, other income ₦60m, reinsurance ceded ₦150m, unexpired risks reserve ₦180m, outstanding claims reserve ₦120m, claims paid and other allowable expenses ₦330m, and ₦30m unused from last year's claims reserve. Its taxable profit (no capital allowances or losses) is:",
+  "options": {
+   "A": "₦180,000,000",
+   "B": "₦360,000,000",
+   "C": "₦210,000,000",
+   "D": "₦240,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦900,000,000 + ₦60,000,000 − ₦150,000,000 = ₦810,000,000; ₦810,000,000 − ₦180,000,000 − ₦120,000,000 − ₦330,000,000 = ₦180,000,000; add back the unused claims reserve: ₦180,000,000 + ₦30,000,000 = ₦210,000,000. CIT at 30% = ₦63,000,000. ₦180,000,000 forgets the add-back."
+ },
+ {
+  "id": "TAX-CM213-087",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "Under NTA s.63, an authorised collective investment scheme (unit trust) is taxed by treating:",
+  "options": {
+   "A": "The fund manager as the taxpayer on all income",
+   "B": "The scheme as exempt from all tax on its investment income each year",
+   "C": "Each unit holder as a partner in the scheme",
+   "D": "Trustees as a company, units as shares, payouts as dividends"
+  },
+  "answer": "D",
+  "explanation": "The \"company\" fiction lets the ordinary company rules apply: trustees = a company, units = shares, distributions = dividends."
+ },
+ {
+  "id": "TAX-CM213-088",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A money market fund earns ₦150,000,000 from its investments and pays ₦30,000,000 in management expenses, including the managers' fee. Its profit under s.63(2) is:",
+  "options": {
+   "A": "₦120,000,000",
+   "B": "₦30,000,000",
+   "C": "₦150,000,000",
+   "D": "₦180,000,000"
+  },
+  "answer": "A",
+  "explanation": "Profit = income from all investments less management expenses including the managers' remuneration: 150,000,000 − 30,000,000 = ₦120,000,000."
+ },
+ {
+  "id": "TAX-CM213-089",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A mutual general insurer, owned by its policyholders, is:",
+  "options": {
+   "A": "Exempt because it is owned by policyholders",
+   "B": "Taxed as a partnership",
+   "C": "Taxed only on investment income",
+   "D": "Still taxed under s.61"
+  },
+  "answer": "D",
+  "explanation": "General insurers are taxed under s.61 whether proprietary (owned by shareholders) or mutual (owned by policyholders)."
+ },
+ {
+  "id": "TAX-CM213-090",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "How is a Nigerian bank taxed under the Nigeria Tax Act 2025?",
+  "options": {
+   "A": "Like any large company: 30% CIT plus the 4% levy",
+   "B": "Only on interest income from loans",
+   "C": "Under a special bank tax at 40% of profits",
+   "D": "It is exempt from CIT but pays the levy"
+  },
+  "answer": "A",
+  "explanation": "The NTA has no separate charging section for banks. The general rules apply, with some that matter most for banks: bad and doubtful debts, recoveries and the interest-cap carve-out."
+ },
+ {
+  "id": "TAX-CM213-091",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A bank wrote off a ₦12,000,000 loan in 2025 and recovers ₦5,000,000 of it in 2026. The tax effect is:",
+  "options": {
+   "A": "Nothing, since the loan was written off",
+   "B": "₦5,000,000 is taxable income in 2026",
+   "C": "The 2025 deduction is reversed in full",
+   "D": "₦12,000,000 is taxable in 2026"
+  },
+  "answer": "B",
+  "explanation": "Under s.20(2), amounts recovered on debts already written off are added to profits in the year recovered."
+ },
+ {
+  "id": "TAX-CM213-092",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "Within what period after an actuarial revaluation must a life insurer give the tax authority full particulars and the actuary's certificate?",
+  "options": {
+   "A": "Six months",
+   "B": "Three months",
+   "C": "One month",
+   "D": "Twelve months"
+  },
+  "answer": "B",
+  "explanation": "s.61(6) requires the particulars and the actuary's certificate within three months of the revaluation. Any revaluation surplus paid out as a dividend is part of total profits."
+ },
+ {
+  "id": "TAX-CM213-093",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "An acquisition of control, usually of a public company, through an offer made to its shareholders is a:",
+  "options": {
+   "A": "Merger",
+   "B": "Restructuring by hive-down",
+   "C": "Takeover",
+   "D": "Part disposal"
+  },
+  "answer": "C",
+  "explanation": "A takeover is an acquisition of control through an offer to the target's shareholders, and it can be friendly or hostile. In a merger, businesses combine so that one survives or a new one emerges."
+ },
+ {
+  "id": "TAX-CM213-094",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "On a merger of two businesses under NTA s.189(1)(a), which of the following does NOT happen?",
+  "options": {
+   "A": "WHT credits pass to the merged business",
+   "B": "Unabsorbed losses of the merged business pass over",
+   "C": "Unutilised capital allowances pass to the surviving business",
+   "D": "Tax on chargeable gains is charged on the assets transferred"
+  },
+  "answer": "D",
+  "explanation": "A merger is tax-neutral: no cessation or commencement, no tax on chargeable gains, assets move at residue, and allowances, losses and WHT credits carry over."
+ },
+ {
+  "id": "TAX-CM213-095",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "Alpha Ltd merges into Beta Ltd. Alpha's plant cost ₦100,000,000 and has had two years' allowances at 20% of cost. Beta takes over the plant and claims annual allowances of:",
+  "options": {
+   "A": "₦30,000,000",
+   "B": "₦20,000,000",
+   "C": "₦100,000,000",
+   "D": "₦12,000,000"
+  },
+  "answer": "B",
+  "explanation": "Allowances claimed = 2 × 20% × ₦100,000,000 = ₦40,000,000, so residue = ₦60,000,000. Beta takes the plant at residue and claims it over the remaining 3 years of its 5-year life: ₦60,000,000 ÷ 3 = ₦20,000,000 a year."
+ },
+ {
+  "id": "TAX-CM213-096",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "Epsilon Ltd sells its whole bakery business to an unrelated buyer and stops trading. Which statement is correct?",
+  "options": {
+   "A": "The buyer claims allowances on Epsilon's residue",
+   "B": "Cessation rules apply; gains are chargeable; buyer uses price paid",
+   "C": "The buyer takes over Epsilon's unutilised allowances and tax losses",
+   "D": "No chargeable gain arises because it is a restructuring"
+  },
+  "answer": "B",
+  "explanation": "On a sale that results in cessation (s.189(1)(b)), the cessation rules apply, gains are taxed, the buyer recognises the assets at the price paid, and losses, allowances and WHT credits do not pass."
+ },
+ {
+  "id": "TAX-CM213-097",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "Gamma Ltd sells a machine to Delta Ltd without ceasing business. The residue is ₦30,000,000 and unutilised allowance on the machine is ₦4,000,000. The price is ₦32,000,000. Under s.189(1)(c):",
+  "options": {
+   "A": "The ordinary sale rules apply because the price exceeds the residue",
+   "B": "Gamma keeps the ₦4,000,000 unutilised allowance",
+   "C": "Delta uses the ₦30,000,000 residue and ₦4,000,000 allowance; no gain",
+   "D": "Delta claims allowances on ₦32,000,000 and Gamma has a ₦2,000,000 gain"
+  },
+  "answer": "C",
+  "explanation": "The relief applies where the price does not exceed residue + unutilised allowance = ₦34,000,000. ₦32,000,000 is within it, so allowances continue on the residue, the buyer gets the unutilised allowance, and no gain arises."
+ },
+ {
+  "id": "TAX-CM213-098",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "In the same case (residue ₦30,000,000, unutilised allowance ₦4,000,000), if the price were ₦40,000,000:",
+  "options": {
+   "A": "Delta would still claim allowances on the residue",
+   "B": "s.189(1)(c) would not apply; ordinary sale rules would",
+   "C": "No gain could ever arise on the sale",
+   "D": "The machine would be treated as merged into Delta's own business"
+  },
+  "answer": "B",
+  "explanation": "₦40,000,000 exceeds the limit of ₦34,000,000 (residue plus unutilised allowance), so the special relief does not apply."
+ },
+ {
+  "id": "TAX-CM213-099",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "Under NTA s.189(4), the tax authority must be told of a restructuring:",
+  "options": {
+   "A": "In the next annual return",
+   "B": "Within 6 months after completion",
+   "C": "Before the arrangement starts",
+   "D": "Only if the deal exceeds ₦1 billion"
+  },
+  "answer": "C",
+  "explanation": "The current rule is to notify the relevant tax authority before the restructuring begins. The old CITA required prior direction and clearance."
+ },
+ {
+  "id": "TAX-CM213-100",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "A business is transferred as a going concern to a VAT-registered buyer who uses the assets in the same kind of business. For VAT, the transfer is:",
+  "options": {
+   "A": "Zero-rated only if under ₦100,000,000",
+   "B": "A taxable supply at 7.5%",
+   "C": "Not a supply",
+   "D": "Exempt only for small companies"
+  },
+  "answer": "C",
+  "explanation": "Under s.189(6)–(7), no VAT arises on a restructuring under the Act, and a going-concern transfer to a registered buyer is not a supply for VAT."
+ },
+ {
+  "id": "TAX-CM213-101",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "Under NTA s.190, a transaction between connected persons that is not at arm's length is:",
+  "options": {
+   "A": "Exempt if both companies are Nigerian",
+   "B": "Deemed artificial, so the authority may adjust it",
+   "C": "Taxed at double the normal companies rate",
+   "D": "Automatically void between the parties"
+  },
+  "answer": "B",
+  "explanation": "The authority may disregard or adjust an artificial or fictitious transaction that reduces tax; a non-arm's-length deal between connected persons is deemed artificial. The taxpayer may object and appeal."
+ },
+ {
+  "id": "TAX-CM213-102",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "Company A buys 100% of the shares of Company B. For tax purposes:",
+  "options": {
+   "A": "Company A must pay tax on B's assets at once",
+   "B": "B keeps its own tax history; only its shareholders change",
+   "C": "Company B ceases and recommences for tax",
+   "D": "Company B's unused tax losses pass to Company A immediately"
+  },
+  "answer": "B",
+  "explanation": "In a share deal the target company continues; its former shareholders deal with any gain on their shares. In an asset deal, s.189 decides what moves with the business."
+ },
+ {
+  "id": "TAX-CM213-103",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "A Dutch holding company sells its shares in a Mauritius company that owns a Lagos subsidiary. Under NTA s.47, the gain is:",
+  "options": {
+   "A": "Not taxable in Nigeria, because no Nigerian shares were sold",
+   "B": "Taxable only in Mauritius, where the shares sit",
+   "C": "Exempt if below ₦150,000,000",
+   "D": "Chargeable in Nigeria as an indirect transfer"
+  },
+  "answer": "D",
+  "explanation": "s.47 makes a non-resident's share disposal chargeable if it changes the ownership structure or group membership of a Nigerian company (an indirect transfer)."
+ },
+ {
+  "id": "TAX-CM213-104",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "Two companies holding economic development incentive certificates merge. Their incentive status:",
+  "options": {
+   "A": "Passes automatically to the merged company",
+   "B": "Ends on the merger date; the new company may apply afresh",
+   "C": "Converts automatically to pioneer status",
+   "D": "Is extended by a further five years for the merged company"
+  },
+  "answer": "B",
+  "explanation": "Incentive status ends on the merger date; the new company may apply afresh, but its certificate cannot run past the later expiry date of the merging companies."
+ },
+ {
+  "id": "TAX-CM213-105",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "\"Pioneer legislation\" in Nigeria refers to the:",
+  "options": {
+   "A": "Industrial Development (Income Tax Relief) Act (IDITRA)",
+   "B": "Companies and Allied Matters Act (CAMA) 2020",
+   "C": "Petroleum Industry Act (PIA) 2021",
+   "D": "Nigeria Tax Administration Act (NTAA) 2025"
+  },
+  "answer": "A",
+  "explanation": "Pioneer legislation is IDITRA (1971), which granted pioneer status: a tax holiday for companies in industries or products declared pioneer."
+ },
+ {
+  "id": "TAX-CM213-106",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "A company was granted pioneer relief under IDITRA before the Nigeria Tax Act 2025 came into force. After IDITRA's repeal, the company:",
+  "options": {
+   "A": "Pays back the tax saved",
+   "B": "Must convert to the new incentive at once",
+   "C": "Loses the relief immediately",
+   "D": "Keeps the relief for its unexpired period"
+  },
+  "answer": "D",
+  "explanation": "IDITRA is repealed, but a company already granted pioneer relief keeps it for the unexpired period."
+ },
+ {
+  "id": "TAX-CM213-107",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "Under the Nigeria Tax Act 2025, the Pioneer Status Incentive has been replaced by the:",
+  "options": {
+   "A": "Economic Development Incentive",
+   "B": "Export expansion grant",
+   "C": "Investment allowance",
+   "D": "Small company exemption"
+  },
+  "answer": "A",
+  "explanation": "The Economic Development Incentive (Chapter Eight, Part II) replaces pioneer status. It is a tax credit tied to a certificate, a minimum investment and Tenth Schedule priority sectors, not a tax holiday."
+ },
+ {
+  "id": "TAX-CM213-108",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "An application for an economic development incentive certificate on qualifying capital expenditure of ₦10,000,000,000 carries a non-refundable fee of:",
+  "options": {
+   "A": "₦5,000,000",
+   "B": "₦1,000,000",
+   "C": "₦10,000,000",
+   "D": "₦100,000,000"
+  },
+  "answer": "A",
+  "explanation": "The fee is 0.1% of qualifying capital expenditure, capped at ₦5,000,000. 0.1% × ₦10,000,000,000 = ₦10,000,000, so the cap applies: ₦5,000,000. On ₦2,000,000,000 the fee would be ₦2,000,000."
+ },
+ {
+  "id": "TAX-CM213-109",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "An economic development incentive certificate cannot be issued without the approval of the:",
+  "options": {
+   "A": "Nigeria Revenue Service",
+   "B": "Industrial Inspectorate Department",
+   "C": "President",
+   "D": "Tax Appeal Tribunal"
+  },
+  "answer": "C",
+  "explanation": "The application goes to the Executive Secretary of the NIPC, who recommends to the Minister, who recommends to the President. No certificate is issued without the President's approval."
+ },
+ {
+  "id": "TAX-CM213-110",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "The economic development incentive period runs for:",
+  "options": {
+   "A": "Three years, extendable once to five years",
+   "B": "Five years from production day, extendable once by five years",
+   "C": "Ten years from the date of incorporation",
+   "D": "For as long as the company remains in a Tenth Schedule priority sector"
+  },
+  "answer": "B",
+  "explanation": "The incentive period is five years from production day, with one further five years (and no more) if the company reinvests 100% of its profits in expanding the same product(s)."
+ },
+ {
+  "id": "TAX-CM213-111",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "The economic development tax credit can offset tax payable in the priority period EXCEPT:",
+  "options": {
+   "A": "The top-up tax under the 15% minimum effective tax rate",
+   "B": "Tax for the first year",
+   "C": "Tax on non-priority profits in the same year",
+   "D": "Companies income tax"
+  },
+  "answer": "A",
+  "explanation": "The credit cannot be used against the minimum-ETR top-up tax under s.57; that top-up is always payable in cash."
+ },
+ {
+  "id": "TAX-CM213-112",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "A priority company fails to keep separate books, certified by an auditor, for its priority and non-priority business. The result is:",
+  "options": {
+   "A": "Nothing happens, as long as it files its tax returns on time",
+   "B": "It pays a ₦5,000,000 fine but keeps the credit",
+   "C": "Its tax credit is halved for that year",
+   "D": "All its income is treated as non-priority, with no credit"
+  },
+  "answer": "D",
+  "explanation": "If priority and non-priority business are not separately recorded and audited, all income is treated as non-priority and no credit is given."
+ },
+ {
+  "id": "TAX-CM213-113",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "For a manufacturing company, \"production day\" is the date it:",
+  "options": {
+   "A": "Receives its incentive certificate from the agency",
+   "B": "First buys plant and machinery",
+   "C": "Begins producing the priority product commercially",
+   "D": "Is incorporated with the CAC"
+  },
+  "answer": "C",
+  "explanation": "For manufacturing, processing, mining and agriculture, production day is when the company begins producing the priority product in commercial quantities. For services, it is when it is ready to provide the service on a commercial scale."
+ },
+ {
+  "id": "TAX-CM213-114",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "After an incentive certificate is cancelled, the credit already granted may be withdrawn within:",
+  "options": {
+   "A": "Three years, even for fraud",
+   "B": "It can never be withdrawn",
+   "C": "Six years, with no time limit for fraud",
+   "D": "One year"
+  },
+  "answer": "C",
+  "explanation": "Withdrawal of the credit may take place within six years after cancellation; there is no time limit where there was fraud."
+ },
+ {
+  "id": "TAX-CM213-115",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "Ogun Farms Ltd starts a poultry farm on 1 March 2026. Its farming income is exempt until:",
+  "options": {
+   "A": "28 February 2031",
+   "B": "31 December 2031",
+   "C": "28 February 2029",
+   "D": "31 December 2028"
+  },
+  "answer": "A",
+  "explanation": "Agricultural businesses are exempt for the first five years after commencement: 1 March 2026 to 28 February 2031."
+ },
+ {
+  "id": "TAX-CM213-116",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "A farm buys a tractor for ₦40,000,000 and spends ₦30,000,000 on clearing and planting a plantation. The annual capital allowances are:",
+  "options": {
+   "A": "Tractor ₦8,000,000; plantation ₦6,000,000",
+   "B": "Tractor ₦4,000,000; plantation ₦6,000,000",
+   "C": "Tractor ₦10,000,000; plantation ₦3,000,000",
+   "D": "Tractor ₦8,000,000; plantation ₦3,000,000"
+  },
+  "answer": "D",
+  "explanation": "Agricultural equipment is 20% a year: 20% × ₦40,000,000 = ₦8,000,000. Agricultural (plantation) expenditure is 10%: 10% × ₦30,000,000 = ₦3,000,000."
+ },
+ {
+  "id": "TAX-CM213-117",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "A company that processes cassava into flour claims the five-year agricultural exemption. It is:",
+  "options": {
+   "A": "Not entitled, as flour processing is not a listed activity",
+   "B": "Entitled if it qualifies as a small company",
+   "C": "Entitled, but only for three years",
+   "D": "Entitled, because cassava is an agricultural crop grown locally"
+  },
+  "answer": "A",
+  "explanation": "The definition of agricultural trade covers primary production only, and cassava processing is not among the Thirteenth Schedule activities, so no exemption is available."
+ },
+ {
+  "id": "TAX-CM213-118",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "For VAT, the purchase, hire or lease of tractors, ploughs and other agricultural equipment is:",
+  "options": {
+   "A": "Outside VAT only if imported",
+   "B": "Zero-rated only for small farms",
+   "C": "Exempt",
+   "D": "Standard-rated at 7.5%"
+  },
+  "answer": "C",
+  "explanation": "Agricultural equipment is VAT-exempt. Fertilisers, animal feeds, live cattle, goats, sheep and poultry, and seeds and seedlings are zero-rated."
+ },
+ {
+  "id": "TAX-CM213-119",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Under the Nigeria Tax Act 2025, a large company's chargeable gain is taxed at:",
+  "options": {
+   "A": "10% under the Capital Gains Tax Act",
+   "B": "15% minimum tax",
+   "C": "30%, as part of total profits",
+   "D": "20%, the old medium-company rate"
+  },
+  "answer": "C",
+  "explanation": "The CGT Act (10%) is repealed. A company's gains are part of total profits (s.27(1)) and taxed at the company rate under s.56: 30%, or 0% for a small company. (The gain also forms part of total assessable profits, so a company that is not small or non-resident pays the separate 4% development levy on it as well.)"
+ },
+ {
+  "id": "TAX-CM213-120",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "A small company makes a chargeable gain of ₦8,000,000. The tax on the gain is:",
+  "options": {
+   "A": "₦2,400,000",
+   "B": "₦0",
+   "C": "₦320,000",
+   "D": "₦800,000"
+  },
+  "answer": "B",
+  "explanation": "A small company pays 0% on total profits, and its chargeable gains are part of total profits, so they also bear 0%."
+ },
+ {
+  "id": "TAX-CM213-121",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Which of the following is a chargeable asset under s.34?",
+  "options": {
+   "A": "Goodwill built up by the company itself",
+   "B": "Nigerian currency",
+   "C": "None, unless the asset is located in Nigeria",
+   "D": "Only land in Nigeria"
+  },
+  "answer": "A",
+  "explanation": "Chargeable assets include property created by the person disposing of it or owned without being acquired (such as self-generated goodwill), all property whether in Nigeria or not, shares, digital assets and any currency other than the naira."
+ },
+ {
+  "id": "TAX-CM213-122",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "A company receives an insurance payout for a warehouse destroyed by fire. For chargeable-gains purposes, this is:",
+  "options": {
+   "A": "Trading income of the year",
+   "B": "Not a disposal, because nobody acquired the warehouse",
+   "C": "Exempt income of the company",
+   "D": "A disposal, as insurance sums for lost assets count"
+  },
+  "answer": "D",
+  "explanation": "s.35(2): a disposal can happen even where nobody acquires the asset, for example sums received under an insurance policy for damage or loss, compensation for loss of office, or for surrendering a right."
+ },
+ {
+  "id": "TAX-CM213-123",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Under a conditional contract, the date of disposal is:",
+  "options": {
+   "A": "The date payment is completed",
+   "B": "The date the condition is satisfied",
+   "C": "The end of the year of assessment",
+   "D": "The date the contract is signed"
+  },
+  "answer": "B",
+  "explanation": "s.38: the date of disposal is when there is an enforceable right or binding duty; for a conditional contract, when the condition is satisfied; for an option, when it is exercised."
+ },
+ {
+  "id": "TAX-CM213-124",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "A liability of a capital nature owed by a company is waived by the creditor. The amount waived is:",
+  "options": {
+   "A": "A deductible expense",
+   "B": "Ignored for tax",
+   "C": "Exempt",
+   "D": "A chargeable gain"
+  },
+  "answer": "D",
+  "explanation": "Where a liability or expenditure of a capital nature is waived, the amount waived is a chargeable gain. A waived revenue liability already deducted is income instead."
+ },
+ {
+  "id": "TAX-CM213-125",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Ikeja Foods Ltd (not small) bought land for ₦40,000,000 and sells it for ₦95,000,000, paying agent and legal fees of ₦3,000,000. The tax on the gain is:",
+  "options": {
+   "A": "₦16,500,000",
+   "B": "₦5,200,000",
+   "C": "₦15,600,000",
+   "D": "₦5,500,000"
+  },
+  "answer": "C",
+  "explanation": "Gain = 95,000,000 − 3,000,000 − 40,000,000 = ₦52,000,000. Tax at 30% = ₦15,600,000, charged as part of total profits. ₦5,200,000 is the old 10% CGT figure."
+ },
+ {
+  "id": "TAX-CM213-126",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Plant cost ₦20,000,000 and capital allowances of ₦12,000,000 have been given. It is sold for ₦25,000,000. The chargeable gain is:",
+  "options": {
+   "A": "₦13,000,000",
+   "B": "₦5,000,000",
+   "C": "₦25,000,000",
+   "D": "₦17,000,000"
+  },
+  "answer": "D",
+  "explanation": "Where allowances were claimed, deduct the residue: ₦20,000,000 − ₦12,000,000 = ₦8,000,000. Gain = ₦25,000,000 − ₦8,000,000 = ₦17,000,000 (₦12,000,000 of allowances clawed back plus ₦5,000,000 real growth)."
+ },
+ {
+  "id": "TAX-CM213-127",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Land cost ₦60,000,000. Part is sold for ₦45,000,000 and the part kept is worth ₦75,000,000. The chargeable gain on the part sold is:",
+  "options": {
+   "A": "₦15,000,000",
+   "B": "₦22,500,000",
+   "C": "₦0",
+   "D": "₦37,500,000"
+  },
+  "answer": "B",
+  "explanation": "Cost of part sold = 60,000,000 × 45,000,000 ÷ (45,000,000 + 75,000,000) = ₦22,500,000. Gain = 45,000,000 − 22,500,000 = ₦22,500,000. The remaining ₦37,500,000 of cost stays with the land kept."
+ },
+ {
+  "id": "TAX-CM213-128",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "A company (not small) has assessable profits of ₦180,000,000, capital allowances of ₦30,000,000 and a chargeable gain of ₦52,000,000. Its companies income tax is:",
+  "options": {
+   "A": "₦45,000,000",
+   "B": "₦69,600,000",
+   "C": "₦60,600,000",
+   "D": "₦50,200,000"
+  },
+  "answer": "C",
+  "explanation": "Total profits = 180,000,000 − 30,000,000 + 52,000,000 = ₦202,000,000. CIT at 30% = ₦60,600,000."
+ },
+ {
+  "id": "TAX-CM213-129",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Lekki Holdings Ltd sells shares in a Nigerian company within 12 months for proceeds of ₦160,000,000 at a gain of ₦8,000,000, reinvesting nothing. The gain is:",
+  "options": {
+   "A": "Chargeable only on ₦10,000,000",
+   "B": "Exempt, because shares are never chargeable",
+   "C": "Chargeable, because proceeds are not below ₦150,000,000",
+   "D": "Exempt, because the gain is below ₦10,000,000"
+  },
+  "answer": "C",
+  "explanation": "The exemption needs both proceeds below ₦150,000,000 and a gain of ₦10,000,000 or less in 12 months (or reinvestment). Proceeds of ₦160,000,000 fail the proceeds test."
+ },
+ {
+  "id": "TAX-CM213-130",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Under s.46(f), shares in a foreign entity are deemed located in Nigeria if, at any time in the 365 days before disposal:",
+  "options": {
+   "A": "The entity had a Nigerian director on its board",
+   "B": "Any Nigerian resident owned any of them",
+   "C": "Over 50% of their value came from Nigerian chargeable assets",
+   "D": "They were traded on the Nigerian Exchange at any time in that period"
+  },
+  "answer": "C",
+  "explanation": "This is the indirect-transfer value test. With s.47, it makes an offshore sale taxable in Nigeria where the value comes mainly from Nigerian assets."
+ },
+ {
+  "id": "TAX-CM213-131",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "A company mortgages its building to a bank as security for a loan. For chargeable gains:",
+  "options": {
+   "A": "It is a disposal only when the loan is repaid",
+   "B": "This is not a disposal",
+   "C": "This is a disposal at market value",
+   "D": "It is a part disposal"
+  },
+  "answer": "B",
+  "explanation": "Under s.36(5), transfers by way of security (a mortgage and the re-transfer on repayment) are not disposals."
+ },
+ {
+  "id": "TAX-CM213-132",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Compensation for a destroyed asset is used to replace it. For the relief under s.43, the replacement must be made within:",
+  "options": {
+   "A": "Three years",
+   "B": "Six years",
+   "C": "Five years",
+   "D": "One year"
+  },
+  "answer": "A",
+  "explanation": "Compensation must be used within three years. If compensation plus scrap value exceeds the replacement cost, the excess is a chargeable gain."
+ },
+ {
+  "id": "TAX-CM213-133",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "Which tax authority has exclusive responsibility for companies income tax?",
+  "options": {
+   "A": "The Nigeria Revenue Service (NRS)",
+   "B": "The Joint Revenue Board",
+   "C": "The State Internal Revenue Service",
+   "D": "The Tax Appeal Tribunal"
+  },
+  "answer": "A",
+  "explanation": "Under NTAA s.3(1)(a), the NRS (which replaced the FIRS) has exclusive responsibility for taxes on companies."
+ },
+ {
+  "id": "TAX-CM213-134",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "A company with accounts to 31 December 2025 is assessed on those profits for the year of assessment:",
+  "options": {
+   "A": "2026",
+   "B": "2025",
+   "C": "2027",
+   "D": "2024"
+  },
+  "answer": "A",
+  "explanation": "On the preceding year basis (NTA s.22), assessable profits for a year of assessment are those of the accounting period immediately preceding it."
+ },
+ {
+  "id": "TAX-CM213-135",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "A company that has been in business for several years has an accounting year ending 31 December 2025. Its self-assessment return is due by:",
+  "options": {
+   "A": "31 March 2026",
+   "B": "30 June 2026",
+   "C": "30 September 2026",
+   "D": "31 December 2026"
+  },
+  "answer": "B",
+  "explanation": "NTAA s.11(5): a company in business for more than 18 months files within 6 months after the end of its accounting year."
+ },
+ {
+  "id": "TAX-CM213-136",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "A company was incorporated on 1 March 2025, and its first accounts end on 31 December 2025. Its first return is due by:",
+  "options": {
+   "A": "31 August 2026",
+   "B": "31 December 2026",
+   "C": "1 March 2026",
+   "D": "30 June 2026"
+  },
+  "answer": "D",
+  "explanation": "A new company files within 18 months of incorporation (31 August 2026) or 6 months after its first accounting period ends (30 June 2026), whichever is earlier: 30 June 2026."
+ },
+ {
+  "id": "TAX-CM213-137",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "A company files its return 4 months late. Under NTAA s.101, the administrative penalty is:",
+  "options": {
+   "A": "₦400,000",
+   "B": "₦200,000",
+   "C": "₦250,000",
+   "D": "₦100,000"
+  },
+  "answer": "C",
+  "explanation": "The penalty is ₦100,000 for the first month and ₦50,000 for each further month: 100,000 + 3 × 50,000 = ₦250,000."
+ },
+ {
+  "id": "TAX-CM213-138",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "A small company taxed at 0% asks whether it must file an annual return. The correct answer is:",
+  "options": {
+   "A": "No, because a company taxed at 0% has nothing to pay",
+   "B": "Only every three years, when audited",
+   "C": "Yes; every company files yearly, even if no tax is due",
+   "D": "Only if its turnover exceeds ₦50,000,000 in the tax year"
+  },
+  "answer": "C",
+  "explanation": "Every company must file a self-assessment return at least once a year whether or not it is liable. A small company may file accounts attested by itself instead of audited accounts."
+ },
+ {
+  "id": "TAX-CM213-139",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "On receiving a self-assessment return, the tax authority may do all of the following EXCEPT:",
+  "options": {
+   "A": "Accept it and raise an additional assessment",
+   "B": "Accept it",
+   "C": "Reject it and assess to the best of its judgement",
+   "D": "Treat it as final and bar any later audit"
+  },
+  "answer": "D",
+  "explanation": "Under NTAA s.34(4) the authority may accept, accept and raise an additional assessment, or reject and assess to the best of its judgement. Additional assessments are possible within 6 years."
+ },
+ {
+  "id": "TAX-CM213-140",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "An additional assessment must normally be raised within 6 years of an assessment. This limit does NOT apply where there was:",
+  "options": {
+   "A": "A late return",
+   "B": "A loss",
+   "C": "A change of accounting date",
+   "D": "A deliberate misstatement"
+  },
+  "answer": "D",
+  "explanation": "NTAA s.36: there is no time limit for a deliberate misstatement."
+ },
+ {
+  "id": "TAX-CM213-141",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "Where a non-resident's profit cannot be ascertained, a deemed-profit assessment under NTAA s.38 uses:",
+  "options": {
+   "A": "Its Nigerian capital expenditure for the year",
+   "B": "Its profit margin (EBIT ÷ revenue) × its Nigerian turnover",
+   "C": "4% of its global profits for the year",
+   "D": "A fair percentage of its worldwide turnover"
+  },
+  "answer": "B",
+  "explanation": "For a non-resident the deemed profit is its profit margin times its turnover from Nigeria; for a resident it is a fair and reasonable percentage of gross income."
+ },
+ {
+  "id": "TAX-CM213-142",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "An assessment of ₦18,000,000 is served on 10 April 2026. The company objects to ₦10,000,000 of it and pays nothing by 10 May 2026. The late-payment penalty (before interest) is:",
+  "options": {
+   "A": "₦0",
+   "B": "₦1,000,000",
+   "C": "₦800,000",
+   "D": "₦1,800,000"
+  },
+  "answer": "C",
+  "explanation": "Collection of the disputed part is held in abeyance, but the undisputed ₦8,000,000 is payable within 30 days. Late payment attracts a 10% penalty: 10% × ₦8,000,000 = ₦800,000, plus interest."
+ },
+ {
+  "id": "TAX-CM213-143",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "A notice of objection to an assessment must be given:",
+  "options": {
+   "A": "To the Federal High Court within 30 days",
+   "B": "To the tax authority within 30 days of service",
+   "C": "To the Tax Ombud within 90 days",
+   "D": "To the Tax Appeal Tribunal within 60 days"
+  },
+  "answer": "B",
+  "explanation": "The objection goes to the tax authority (not the Tribunal) within 30 days of service. The authority must reply within 90 days, otherwise the objection is upheld."
+ },
+ {
+  "id": "TAX-CM213-144",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "If the tax authority does not respond to a valid objection within 90 days:",
+  "options": {
+   "A": "The assessment becomes final",
+   "B": "The objection is upheld",
+   "C": "The taxpayer must appeal to the Federal High Court",
+   "D": "The tax doubles"
+  },
+  "answer": "B",
+  "explanation": "NTAA s.41(6): the authority must respond within 90 days, otherwise the objection is upheld."
+ },
+ {
+  "id": "TAX-CM213-145",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "Which of the following is NOT required for a valid notice of objection?",
+  "options": {
+   "A": "The amendment sought and its justification",
+   "B": "The profits and tax admitted",
+   "C": "A letter of support from the company's bankers",
+   "D": "The specific issues disputed and their amounts"
+  },
+  "answer": "C",
+  "explanation": "A valid objection states the issues and amounts disputed, the amendment sought, the justification, the profits admitted and the tax admitted (or that none is admitted)."
+ },
+ {
+  "id": "TAX-CM213-146",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "After an unresolved objection, the correct order of appeal is:",
+  "options": {
+   "A": "Federal High Court → Tax Appeal Tribunal → Court of Appeal → Supreme Court",
+   "B": "Tax Ombud → Tax Appeal Tribunal → Federal High Court → Court of Appeal",
+   "C": "Court of Appeal → Tax Appeal Tribunal → Federal High Court → Supreme Court",
+   "D": "Tax Appeal Tribunal → Federal High Court → Court of Appeal → Supreme Court"
+  },
+  "answer": "D",
+  "explanation": "Appeal to the TAT within 30 days, then to the Federal High Court on a point of law within 30 days, then the Court of Appeal and the Supreme Court."
+ },
+ {
+  "id": "TAX-CM213-147",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "Under NTAA s.141, a tax dispute may NOT be settled by agreement where:",
+  "options": {
+   "A": "It involves intentional evasion or fraud",
+   "B": "It is at the objection stage",
+   "C": "The amount is below ₦1,000,000",
+   "D": "The taxpayer is a company"
+  },
+  "answer": "A",
+  "explanation": "Settlement may happen at any stage, in writing and final, but not for intentional evasion or fraud or where the public interest needs a court ruling."
+ },
+ {
+  "id": "TAX-CM213-148",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "The Office of the Tax Ombud can:",
+  "options": {
+   "A": "Issue assessments and demand notices",
+   "B": "Determine a taxpayer's final tax liability",
+   "C": "Investigate and mediate complaints against tax authorities",
+   "D": "Hear and decide appeals from the Federal High Court on tax"
+  },
+  "answer": "C",
+  "explanation": "The Tax Ombud is an independent body that resolves complaints, including by mediation, and makes recommendations. It cannot determine tax liability or issue assessments."
+ },
+ {
+  "id": "TAX-CM213-149",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "A claim for a refund of overpaid tax must be made in writing within:",
+  "options": {
+   "A": "30 days of the assessment",
+   "B": "6 years after the year of assessment",
+   "C": "1 year",
+   "D": "90 days of payment"
+  },
+  "answer": "B",
+  "explanation": "Refund claims must be made within 6 years after the year of assessment; the refund is paid within 90 days of the authority's decision, or set off against other tax."
+ },
+ {
+  "id": "TAX-CM213-150",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "Before 1 January 2026, the profits of companies in upstream petroleum operations were taxed under the:",
+  "options": {
+   "A": "Petroleum Profits Tax Act",
+   "B": "Industrial Development (Income Tax Relief) Act",
+   "C": "Capital Gains Tax Act",
+   "D": "Companies Income Tax Act"
+  },
+  "answer": "A",
+  "explanation": "CITA taxed companies generally but excluded upstream petroleum; the PPTA taxed profits from petroleum operations."
+ },
+ {
+  "id": "TAX-CM213-151",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "Under petroleum profits tax, a new company that has not fully amortised its pre-production costs pays, for no more than 5 years:",
+  "options": {
+   "A": "30%",
+   "B": "65.75%",
+   "C": "85%",
+   "D": "50%"
+  },
+  "answer": "B",
+  "explanation": "PPT is 85% of chargeable profits, but 65.75% for a new company until its pre-production costs are amortised (no more than 5 years). Deep offshore and inland basin PSCs pay 50%."
+ },
+ {
+  "id": "TAX-CM213-152",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "The Petroleum Industry Act 2021 introduced, for converted licences and leases:",
+  "options": {
+   "A": "A 10% capital gains tax on licence transfers",
+   "B": "A flat 85% tax on all oil and gas profits",
+   "C": "Exemption from all income taxes for ten years",
+   "D": "Hydrocarbon tax plus companies income tax"
+  },
+  "answer": "D",
+  "explanation": "Under the PIA, converted licences and leases pay hydrocarbon tax plus CIT; PPT continued only for unconverted oil prospecting licences and oil mining leases."
+ },
+ {
+  "id": "TAX-CM213-153",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "Under current law, petroleum taxation is found in:",
+  "options": {
+   "A": "CITA s.24",
+   "B": "The Petroleum Industry Act's Fifth Schedule",
+   "C": "Chapter Three of the Nigeria Tax Act 2025",
+   "D": "The Petroleum Profits Tax Act, which still applies"
+  },
+  "answer": "C",
+  "explanation": "CITA and the PPTA are repealed and the PIA's tax provisions deleted. Petroleum taxation now sits in NTA Chapter Three."
+ },
+ {
+  "id": "TAX-CM213-154",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "Hydrocarbon tax on crude-oil profits under a petroleum mining lease (onshore and shallow water) is charged at:",
+  "options": {
+   "A": "50%",
+   "B": "85%",
+   "C": "15%",
+   "D": "30%"
+  },
+  "answer": "D",
+  "explanation": "Hydrocarbon tax is 30% for petroleum mining leases (onshore and shallow water) and 15% for petroleum prospecting licences and the other listed cases. It does not apply to natural gas."
+ },
+ {
+  "id": "TAX-CM213-155",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "In computing a petroleum company's companies income tax under Chapter Two, hydrocarbon tax paid is:",
+  "options": {
+   "A": "Fully deductible",
+   "B": "Not deductible",
+   "C": "Deductible up to 50%",
+   "D": "Treated as a capital allowance"
+  },
+  "answer": "B",
+  "explanation": "Under s.78(3), HT is not deductible in the CIT computation, and gains on disposal of assets are included."
+ },
+ {
+  "id": "TAX-CM213-156",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "A person carrying on upstream, midstream and downstream petroleum operations must:",
+  "options": {
+   "A": "Use a separate company for each stream",
+   "B": "Combine them in one company",
+   "C": "Register each stream as a partnership",
+   "D": "Pay PPT on all three"
+  },
+  "answer": "A",
+  "explanation": "s.79 requires a separate company for each stream. Midstream and downstream companies pay CIT under Chapter Two."
+ },
+ {
+  "id": "TAX-CM213-157",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "The 4% development levy is NOT charged on:",
+  "options": {
+   "A": "Assessable profits computed for hydrocarbon tax",
+   "B": "Assessable profits of a downstream oil marketer",
+   "C": "Assessable profits of a manufacturer",
+   "D": "Assessable profits of a bank"
+  },
+  "answer": "A",
+  "explanation": "s.59(4): the levy is not charged on assessable profits computed for hydrocarbon tax, though a petroleum company's other assessable profits can still bear it."
+ },
+ {
+  "id": "TAX-CM213-158",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "A chargeable crude-oil profit of ₦400,000,000 would bear PPT under an unconverted lease of:",
+  "options": {
+   "A": "₦200,000,000",
+   "B": "₦120,000,000",
+   "C": "₦340,000,000",
+   "D": "₦263,000,000"
+  },
+  "answer": "C",
+  "explanation": "PPT at 85% × ₦400,000,000 = ₦340,000,000. Hydrocarbon tax at 30% under a PIA mining lease would be ₦120,000,000 (plus CIT on Chapter Two profit): the gap is the incentive to convert."
+ },
+ {
+  "id": "TAX-CM213-159",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "CIT for 2026 is ₦27,000,000. Last year's provision was ₦12,000,000 but ₦13,500,000 was finally paid, and the deferred tax liability rose by ₦2,000,000. Under IAS 12 the tax expense is:",
+  "options": {
+   "A": "₦27,000,000",
+   "B": "₦30,500,000",
+   "C": "₦27,500,000",
+   "D": "₦29,000,000"
+  },
+  "answer": "B",
+  "explanation": "Tax expense = current tax + under-provision + increase in deferred tax = 27,000,000 + 1,500,000 + 2,000,000 = ₦30,500,000."
+ },
+ {
+  "id": "TAX-CM213-160",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "Plant has a carrying amount of ₦50,000,000 and a tax base (residue) of ₦40,000,000. At 30%, the deferred tax liability is:",
+  "options": {
+   "A": "₦15,000,000",
+   "B": "₦12,000,000",
+   "C": "₦10,000,000",
+   "D": "₦3,000,000"
+  },
+  "answer": "D",
+  "explanation": "Taxable temporary difference = ₦50,000,000 − ₦40,000,000 = ₦10,000,000. Deferred tax liability = 30% × ₦10,000,000 = ₦3,000,000."
+ },
+ {
+  "id": "TAX-CM213-161",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "Under IAS 12, an over-provision of last year's tax is:",
+  "options": {
+   "A": "Deducted from this year's tax expense",
+   "B": "Added to this year's tax expense",
+   "C": "Shown as a deferred tax asset",
+   "D": "Ignored"
+  },
+  "answer": "A",
+  "explanation": "An under-provision is added to the current year's tax expense; an over-provision is deducted from it."
+ },
+ {
+  "id": "TAX-CM213-162",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "In the statement of financial position, a deferred tax liability is presented under:",
+  "options": {
+   "A": "Current liabilities",
+   "B": "Equity",
+   "C": "Current assets",
+   "D": "Non-current liabilities"
+  },
+  "answer": "D",
+  "explanation": "Current tax payable sits under current liabilities; a deferred tax liability sits under non-current liabilities."
+ },
+ {
+  "id": "TAX-CM213-163",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "The income tax expense in profit or loss is:",
+  "options": {
+   "A": "Profit before tax multiplied by 4%",
+   "B": "Only the deferred tax charge for the year",
+   "C": "Always equal to the tax actually paid in cash during the year",
+   "D": "Current tax ± under- or over-provision ± change in deferred tax"
+  },
+  "answer": "D",
+  "explanation": "Under IAS 12 the income tax expense is the current tax for the year, adjusted for any under- or over-provision of earlier years and for the change in deferred tax. So it is not the same as the tax paid in cash."
+ },
+ {
+  "id": "TAX-CM213-164",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "Under the Nigeria Tax Administration Act 2025, an upstream petroleum company pays its tax:",
+  "options": {
+   "A": "In one lump sum 6 months after year-end",
+   "B": "Only after the Tax Appeal Tribunal confirms it",
+   "C": "Every five years",
+   "D": "Monthly, with the first instalment by the third month"
+  },
+  "answer": "D",
+  "explanation": "Upstream companies file estimated and actual returns and pay in monthly instalments, the first due by the third month of the accounting period (NTAA s.50)."
+ }
+]

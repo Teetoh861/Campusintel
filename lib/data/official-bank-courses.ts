@@ -158,6 +158,8 @@ export const OFFICIAL_BANK_COURSES: Course[] = [
     title: "Innovation Management", level: 300, semester: 1, credits: 2, textbooks: [], topics: [], examFocus: [], resources: [] },
   { id: "bank-LAG-EHR215", contentKey: "labour-administration-inspection", slug: "labour-administration-inspection", code: "LAG-EHR215",
     title: "Labour Administration & Inspection", level: 200, semester: 1, credits: 2, textbooks: [], topics: [], examFocus: [], resources: [] },
+  { id: "bank-ACS-CM207", contentKey: "economics-insurance-acs-cm207", slug: "economics-insurance-acs-cm207", code: "ACS-CM207",
+    title: "Economics of Insurance", level: 200, semester: 1, textbooks: [], topics: [], examFocus: [], resources: [] },
 ]
 
 export const OFFICIAL_BANK_QUIZZES: Readonly<Record<string, { courseSlug: string; courseCode: string; title: string;
@@ -316,4 +318,6 @@ export const OFFICIAL_BANK_QUIZZES: Readonly<Record<string, { courseSlug: string
     maxQuizQuestions: 50, quizDurationMinutes: 40 },
   "labour-administration-inspection": { courseSlug: "labour-administration-inspection", courseCode: "LAG-EHR215", title: "Labour Administration & Inspection",
     maxQuizQuestions: 50, quizDurationMinutes: 30 },
+  "economics-insurance-acs-cm207": { courseSlug: "economics-insurance-acs-cm207", courseCode: "ACS-CM207", title: "Economics of Insurance",
+    maxQuizQuestions: 50, quizDurationMinutes: 40 },
 }
