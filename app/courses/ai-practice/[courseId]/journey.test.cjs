@@ -147,7 +147,7 @@ test('a reply lost after the server committed is retried as the same request: on
 })
 
 test('every default generation reply keeps the document and request id until a recorded outcome', async () => {
-  for (const status of ['unavailable', 'invalid-request', 'unknown-reply']) {
+  for (const status of ['unavailable', 'unknown-reply']) {
     const { deps, requests } = harness([{ status: 503, json: { status } },
       { status: 200, json: { status: 'generated', set, allowance: null } }])
     const outcome = await generateFromDocument(DOC, deps)
@@ -156,6 +156,23 @@ test('every default generation reply keeps the document and request id until a r
     assert.equal((await generateFromDocument(outcome.documentId, deps)).kind, 'generated')
     assert.deepEqual(requests.map(request => request.body.requestId), ['r1', 'r1'], status)
   }
+})
+
+test('an invalid request asks for the file again and clears the generation request id', async () => {
+  const invalid = { status: 'invalid-request' }
+  const expected = { kind: 'problem', tone: 'error', title: 'Campus Bot couldn’t prepare your questions.',
+    message: 'Choose your file again.', retry: 'new-file' }
+  for (const stage of ['upload', 'generation']) {
+    assert.deepEqual(describeResult(invalid, undefined, false, undefined, stage), expected, stage)
+  }
+  const { deps, requests } = harness([{ status: 400, json: invalid },
+    { status: 200, json: { status: 'generated', set, allowance: null } }])
+  const outcome = await generateFromDocument(DOC, deps)
+  assert.deepEqual(outcome, expected)
+  assert.equal(outcome.documentId, undefined, 'there is no Try again button for a deliberate rejection')
+  assert.equal((await generateFromDocument(DOC, deps)).kind, 'generated')
+  assert.deepEqual(requests.map(request => [request.body.documentId, request.body.requestId]),
+    [[DOC, 'r1'], [DOC, 'r2']], 'a later generation for the same document gets a new request id')
 })
 
 test('a busy reply keeps the request id until the running generation is recorded', async () => {

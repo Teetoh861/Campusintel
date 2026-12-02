@@ -31,7 +31,7 @@ export type GenerationRequests = {
 // Outcomes stored against the request id: retrying that id would only replay them, so the student's next attempt
 // is a new generation with a new id. Every other result, including no result at all, keeps the id.
 const RECORDED_OUTCOMES: ReadonlySet<AiPracticeResult['status']> = new Set(['generated', 'generation-failed',
-  'insufficient-source', 'flagged-for-review'])
+  'insufficient-source', 'flagged-for-review', 'invalid-request'])
 
 export function createGenerationRequests(newId: () => string): GenerationRequests {
   const pending = new Map<string, string>()
@@ -136,6 +136,7 @@ export function describeResult(result: AiPracticeResult, trial: TrialWording = N
     case 'session-changed': return { ...problem(SIGNED_IN_ON_ANOTHER_TAB, '', 'none'), signedOut: true }
     case 'disabled': return problem('Campus Bot is unavailable.', 'Try again later.', 'none', 'info')
     case 'not-found': return problem('We couldn’t find your file.', 'Choose it again.')
+    case 'invalid-request': return problem('Campus Bot couldn’t prepare your questions.', 'Choose your file again.')
     default: return stage === 'generation'
       ? problem('We couldn’t confirm your questions.',
         'Try again to check. If they were made, they’ll open without using your Campus Bot allowance again.', 'same-file')
