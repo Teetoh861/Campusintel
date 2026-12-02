@@ -2,6 +2,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { cache } from 'react'
+import { FileUp } from 'lucide-react'
 import { StudentAccessGate } from '@/components/auth/StudentAccessGate'
 import { btnGhost, btnNavy } from '@/components/chrome/ui'
 import { DiscoveryOffer, discoveryOffers } from '@/components/student/DiscoveryOffer'
@@ -14,9 +15,13 @@ import { StudentPage } from '@/components/student/StudentPage'
 import { redirectForStudentState } from '@/components/student/result-state'
 import { STUDY_COPY } from '@/components/student/study-families'
 import { studentAction, studentFocusDark } from '@/components/student/ui'
+import { readCampusBotCourses } from '@/lib/ai-practice/campus-bot-courses'
+import { isAiPracticeAvailable } from '@/lib/ai-practice/config'
+import { aiPracticePath } from '@/lib/ai-practice/routes'
 import { getStudentSessionContext } from '@/lib/auth/student-state'
 import { buildTimeStudy } from '@/lib/courses/build-time-study'
-import { getStudentCourseBySlugForVerifiedStudent, hasActiveCourseOffering } from '@/lib/courses/read-model'
+import { getStudentCourseBySlugForVerifiedStudent, hasActiveCourseOffering, isActionableStudentCourse }
+  from '@/lib/courses/read-model'
 import { courses } from '@/lib/data/courses'
 import { discoveryOffered } from '@/lib/entitlements/contract'
 import { freeMonthClaim, trialWording } from '@/lib/entitlements/presentation'
@@ -97,6 +102,7 @@ async function CourseDetail({ slug, continuityToken }: { slug: string; continuit
   // The course's practice topics with this student's progress. A topic read that fails leaves Exam mode only, never the
   // page unavailable.
   let topics: PracticeTopicRow[] = []
+  let campusBotHref: string | null = null
   try {
     const { client, context, result: read } = await readCourse(slug)
     result = read
@@ -116,10 +122,15 @@ async function CourseDetail({ slug, continuityToken }: { slug: string; continuit
       const { repositoryCourseId, route } = result.course.repository
       topics = await readTopicRows(client, context.sessionId, { slug: route.slug, repositoryCourseId }) ?? []
     }
+    if (context !== null && result.status === 'ok' && isActionableStudentCourse(result.course) &&
+        hasActiveCourseOffering(result.course) && isAiPracticeAvailable()) {
+      const covered = await readCampusBotCourses(client, context.user, [result.course]).catch(() => new Set<string>())
+      if (covered.has(result.course.institutionalCourseId)) campusBotHref = aiPracticePath(result.course.institutionalCourseId)
+    }
   } catch { result = { status: 'unavailable' } }
   if (result.status === 'ok' || result.status === 'repository-only') {
     return <CourseStudyHub result={result} pass={pass} passHours={passHours} topics={topics}
-      continuityToken={continuityToken} plansOnSale={plansOnSale} freeMonth={freeMonth} />
+      continuityToken={continuityToken} plansOnSale={plansOnSale} freeMonth={freeMonth} campusBotHref={campusBotHref} />
   }
   if (result.status === 'not-found') return notFound()
   if (result.status === 'signed-out') return redirectForStudentState('signed-out', `/courses/${slug}`)
@@ -144,9 +155,9 @@ function RequestMaterialLink({ href, prominent = false }: { href: string; promin
 }
 
 /** Compose institutional or repository identity, availability and the study families from central truth. */
-function CourseStudyHub({ result, pass, passHours, topics, continuityToken, plansOnSale, freeMonth }: {
+function CourseStudyHub({ result, pass, passHours, topics, continuityToken, plansOnSale, freeMonth, campusBotHref }: {
   result: ResolvedCourse; pass: DiscoveryPass | null; passHours: number | null; topics: ReadonlyArray<PracticeTopicRow>
-  continuityToken: string; plansOnSale: boolean; freeMonth: FreeMonthClaim | null
+  continuityToken: string; plansOnSale: boolean; freeMonth: FreeMonthClaim | null; campusBotHref: string | null
 }): ReactElement {
   const { learning, practice } = result
   const { repository, content } = result.course
@@ -173,6 +184,10 @@ function CourseStudyHub({ result, pass, passHours, topics, continuityToken, plan
       context={<p>{institutional ? <>{code}{institutional.isFree && ' · Free'}</> : <>{REPOSITORY_COURSE_LABEL} · {code}</>}</p>}
       aside={<div className="student-band-actions">
         {content.state === 'ready' ? <RequestMaterialLink href={materialsHref} /> : <span />}
+        {campusBotHref !== null && <Link href={campusBotHref} prefetch={false}
+          className={studentAction(btnGhost, 'bg-student-surface')}>
+          <FileUp aria-hidden="true" size={18} strokeWidth={1.75} /> Practise from your notes
+        </Link>}
         <BookmarkButton slug={route.slug} code={route.course.code} name={institutional?.code ?? title}
           contentKey={repository.contentKey} catalog={BOOKMARK_CATALOG} />
       </div>} />

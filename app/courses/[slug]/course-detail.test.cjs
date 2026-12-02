@@ -46,11 +46,12 @@ const text = html => html.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ')
 
 async function fixture(run) {
   const load = Module._load, tsx = Module._extensions['.tsx'], cache = new Map(Object.entries(require.cache))
-  const calls = [], planReads = [], client = { name: 'verified detail client' }
+  const calls = [], planReads = [], campusBotReads = [], client = { name: 'verified detail client' }
   // topics: the course's topic list as published_cbt_topics returns it (null: unreadable); progress per topic.
   // plan: what the entitlement read answers for a locked course; revision: the profile revision the page reads with it.
   const state = { result: full(), signedOut: false, sessionError: false, clientError: false, topics: [], progress: null,
-    topicError: false, buildTime: { notes: true, cbtPractice: true, theory: false }, plan: { status: 'unavailable' }, revision: 4 }
+    topicError: false, buildTime: { notes: true, cbtPractice: true, theory: false }, plan: { status: 'unavailable' }, revision: 4,
+    campusBotEnabled: false, campusBotCovered: true, campusBotReadFails: false }
   function StudentAccessGate() { return null }
   try {
     Module._extensions['.tsx'] = (module, file) => module._compile(ts.transpileModule(fs.readFileSync(file, 'utf8'), {
@@ -81,6 +82,15 @@ async function fixture(run) {
           calls.push(['lookup', slug]); assert.equal(supplied, client); return state.result
         },
       }
+      if (name === '@/lib/ai-practice/config') return { isAiPracticeAvailable: () => state.campusBotEnabled }
+      if (name === '@/lib/ai-practice/campus-bot-courses') return { readCampusBotCourses: async (supplied, owner, courses) => {
+        assert.equal(supplied, client)
+        assert.equal(owner.id, 'verified-student')
+        assert.deepEqual(courses, [state.result.course], 'coverage is checked for this student and this course only')
+        campusBotReads.push(courses[0].institutionalCourseId)
+        if (state.campusBotReadFails) throw new Error('private provider details')
+        return new Set(state.campusBotCovered ? [courses[0].institutionalCourseId] : [])
+      } }
       // What a locked course publishes, from build-time data (lib/courses/build-time-study.test.cjs covers the real sources).
       if (name === '@/lib/courses/build-time-study') return { buildTimeStudy: () => state.buildTime }
       if (name === '@/lib/practice/server') return { practicePolicyFor: slug => {
@@ -126,7 +136,7 @@ async function fixture(run) {
       return child.type(child.props)
     }
     const html = async slug => renderToStaticMarkup(await granted(slug))
-    await run({ state, calls, planReads, granted, html, loading, metadata })
+    await run({ state, calls, planReads, campusBotReads, granted, html, loading, metadata })
   } finally {
     Module._load = load
     if (tsx) Module._extensions['.tsx'] = tsx; else delete Module._extensions['.tsx']
@@ -635,4 +645,54 @@ test('owner decision D5 (25 Nov 2026): the bookmark control is named by the cata
   f.state.result = { status: 'repository-only', course: repositoryOnly({ state: 'not-available' }), learning: null, practice: null }
   await f.html()
   assert.deepEqual([f.state.bookmark.name, f.state.bookmark.code], ['Static repository title', 'STATIC 999'])
+}))
+
+test('an open course covered by Campus Bot has one secondary action to practise from the student’s notes', async () => fixture(async f => {
+  f.state.campusBotEnabled = true
+  for (const flags of [{ notes: true }, { cbtPractice: true }, { notes: true, cbtPractice: true, theory: true }]) {
+    f.state.result = { status: 'ok', course: institutional(ready(flags)), learning, practice }
+    const html = await f.html()
+    const actions = anchors(html).filter(link => text(link).trim() === 'Practise from your notes')
+    assert.equal(actions.length, 1)
+    assert.match(actions[0], /href="\/courses\/ai-practice\/inst-id"/)
+    assert.match(actions[0], /bg-student-surface/)
+    assert.doesNotMatch(actions[0], /bg-student-primary/)
+    assert.match(actions[0], /lucide-file-up/)
+    assert.match(html, /href="\/courses\/central-route\/materials"/)
+    assert.equal((html.match(/Bookmark control/g) || []).length, 1)
+  }
+  assert.deepEqual(f.campusBotReads, ['inst-id', 'inst-id', 'inst-id'])
+}))
+
+test('the notes upload action follows the feature switch and student coverage, and a failed coverage read keeps the guide open', async () => fixture(async f => {
+  assert.doesNotMatch(await f.html(), /Practise from your notes/)
+  assert.deepEqual(f.campusBotReads, [], 'the feature is off, so no coverage read is needed')
+  f.state.campusBotEnabled = true
+  f.state.campusBotCovered = false
+  assert.doesNotMatch(await f.html(), /Practise from your notes/)
+  f.state.campusBotCovered = true
+  f.state.campusBotReadFails = true
+  const html = await f.html()
+  assert.doesNotMatch(html, /Practise from your notes|private provider details|We couldn’t load this course/)
+  assert.match(html, /id="notes"/)
+}))
+
+test('missing, locked, temporary, unoffered and repository-only course pages keep their existing content without the new action', async () => fixture(async f => {
+  const unavailable = [
+    { ...full(), course: institutional({ state: 'no-published-learning', study: study({}) }), learning: null, practice: null },
+    { ...full(), course: institutional({ state: 'locked' }), learning: null, practice: null },
+    { ...full(), course: institutional({ state: 'temporarily-unavailable', reason: 'projection-failed' }), learning: null, practice: null },
+    { ...full(), course: { ...institutional(ready({ notes: true })), applicability: [] } },
+    { status: 'repository-only', course: repositoryOnly(ready({ notes: true })), learning, practice: null },
+  ]
+  for (const result of unavailable) {
+    f.state.result = result
+    f.state.campusBotEnabled = false
+    const before = await f.html()
+    f.state.campusBotEnabled = true
+    const after = await f.html()
+    assert.equal(after, before, result.course.content.state)
+    assert.doesNotMatch(after, /Practise from your notes/)
+  }
+  assert.deepEqual(f.campusBotReads, [])
 }))
