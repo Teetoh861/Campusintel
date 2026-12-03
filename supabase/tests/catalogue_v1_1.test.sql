@@ -205,8 +205,8 @@ select is(
    where department_key in ('accounting', 'business-administration', 'ehrm',
                             'finance', 'insurance', 'taxation')
      and level_key in ('100-level', '200-level')),
-  188,
-  'all six predecessor departments retain their 100L and 200L applicability'
+  189,
+  'all six predecessor departments retain their 188 mappings, plus Finance 200L First Semester LAG-ACS213 (3 Dec 2026)'
 );
 
 select * from finish();
