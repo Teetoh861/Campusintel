@@ -38,8 +38,9 @@ export default async function AiPracticePage({ params }: PageProps): Promise<Rea
   </StudentAccessGate>
 }
 
-function Unavailable({ title, message }: { title: string; message?: string }): ReactElement {
-  return <StudentPage band={<PageBand title="Practise from your notes" />}>
+function Unavailable({ title, message, course }: { title: string; message?: string;
+  course?: Parameters<typeof PageBand>[0]['course'] }): ReactElement {
+  return <StudentPage band={<PageBand title="Practise from your notes" course={course} />}>
     <Notice title={title} tone="info" action={<Link href={STUDENT_DESTINATIONS.myCourses.href} prefetch={false}
       className={studentAction(btnGhost)}>{STUDENT_DESTINATIONS.myCourses.label}</Link>}>{message}</Notice>
   </StudentPage>
@@ -59,6 +60,7 @@ async function AiPracticeCourse({ courseId, continuityToken }: { courseId: strin
     </StudentPage>
   }
   const { course } = result
+  const trailCourse = course.repository.state === 'shelved' ? { code: course.code, href: course.repository.route.href } : undefined
   // The link on a course row is shown by this same read and rule, so it never leads to the redirect below.
   const scoped = (await readCampusBotCourses(client, context.user, [course])).has(course.institutionalCourseId)
   // Already generated personal sets remain the owner's when course or AI access ends.
@@ -66,12 +68,12 @@ async function AiPracticeCourse({ courseId, continuityToken }: { courseId: strin
   if (!opensCampusBot(scoped, sets.length > 0)) redirect(STUDENT_DESTINATIONS.myCourses.href)
   const enabled = isAiPracticeAvailable()
   if (!enabled && sets.length === 0) {
-    return <Unavailable title="Campus Bot is unavailable." />
+    return <Unavailable title="Campus Bot is unavailable." course={trailCourse} />
   }
   // A locked course's page explains how to unlock it; published material no longer blocks uploads.
   if (sets.length === 0 && isLockedStudentCourse(course)) redirect(course.repository.route.href)
   if (sets.length === 0 && !isAiPracticeEligible(course)) {
-    return <Unavailable title="This course isn’t available right now." message="Try again in a few minutes." />
+    return <Unavailable title="This course isn’t available right now." message="Try again in a few minutes." course={trailCourse} />
   }
   // AI copy names the student's own grant (a Discovery Pass, or a seven-day trial issued before it) and offers a pass
   // only when this account can still start one; a read failure stays neutral. The free month is offered only when the
@@ -83,6 +85,7 @@ async function AiPracticeCourse({ courseId, continuityToken }: { courseId: strin
   const trial = trialWording(entitlement)
   const freeMonth = entitlement === null ? null : freeMonthClaim(entitlement, continuityToken, profileRevision)
   return <StudentPage band={<PageBand title="Practise from your notes"
+    course={trailCourse}
     context={<p className="ai-practice-context"><b>{course.code}</b> · {course.title}</p>} />}>
     {/* Keyed by what Campus Bot currently allows, so a month claimed here opens the upload form on the next read. */}
     <AiPracticeClient key={`${allowance?.state ?? 'unread'}:${allowance?.source ?? ''}`}

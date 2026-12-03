@@ -1,7 +1,5 @@
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { StudentAccessGate } from '@/components/auth/StudentAccessGate'
-import { btnGhost } from '@/components/chrome/ui'
 import { LockedCourseNotice } from '@/components/student/LockedCourseNotice'
 import { readPlansOnSale } from '@/lib/entitlements/server'
 import { Notice } from '@/components/student/Notice'
@@ -9,7 +7,6 @@ import { PageBand } from '@/components/student/PageBand'
 import { ResultNotice } from '@/components/student/ResultNotice'
 import { StudentPage } from '@/components/student/StudentPage'
 import { redirectForStudentState } from '@/components/student/result-state'
-import { studentAction } from '@/components/student/ui'
 import { STUDY_COPY } from '@/components/student/study-families'
 import { THEORY_QUESTION_PATH } from '@/lib/auth/redirect'
 import { getStudentSessionContext } from '@/lib/auth/student-state'
@@ -54,6 +51,7 @@ async function Theory({ slug, returnPath, continuityToken }: { slug: string; ret
   if (result.status === 'not-found') return notFound()
   if (result.status === 'signed-out') return redirectForStudentState('signed-out', returnPath)
   if (result.status === 'locked') return <StudentPage band={<PageBand title="Theory practice"
+    course={{ code: result.course.code, href: `/courses/${encodeURIComponent(slug)}` }}
     context={<p>{result.course.code} · {result.course.title}</p>} />}>
     <LockedCourseNotice outsideList={result.outsideList} reason={result.reason} backHref={`/courses/${encodeURIComponent(slug)}`} backLabel="Back to course"
       plansOnSale={await readPlansOnSale(await createClient()).catch(() => false)} has={buildTimeStudy(result.course.slug)} />
@@ -69,8 +67,7 @@ async function Theory({ slug, returnPath, continuityToken }: { slug: string; ret
   const { course, materials } = result
   // Every published question, in the published order: one with a suggested answer is practised, one without is read.
   return <StudentPage band={<PageBand title="Theory practice"
-    context={<p>{course.code} · {course.title}</p>}
-    aside={<Link href={course.href} prefetch={false} className={studentAction(btnGhost, 'bg-student-surface')}>Back to course</Link>} />}>
+    course={course} context={<p>{course.code} · {course.title}</p>} />}>
     {materials.length === 0 ? <Notice tone="info" title="Theory practice isn’t available for this course." />
       : <TheoryPractice courseSlug={course.slug} continuityToken={continuityToken}
         questions={materials.map(({ question, feedbackAvailable }) => ({ question, practicable: feedbackAvailable }))} />}

@@ -102,7 +102,7 @@ async function Preview({ slug, kind, continuityToken }: { slug: string; kind: Di
   const quiz = pinned !== null && features?.topicSets === true && noteWords(pinned.note) >= AI_PRACTICE_LIMITS.minSourceWords
   const passLine = quiz ? await readQuizPassLine(client) : null
   const signInHref = `${AUTH_PATHS.login}?next=${encodeURIComponent(returnPath)}`
-  const band = <PageBand title={TITLE[kind]} lede={`${course.code} · ${course.title}`}
+  const band = <PageBand title={TITLE[kind]} course={course} lede={`${course.code} · ${course.title}`}
     context={endsAt !== null && <p>{DISCOVERY_PASS_LABEL} · ends {formatAccessDate(endsAt)}</p>} />
   // The exam owns its way out: Exit (which ends it) while it runs, Back to course under its result.
   const exam = result.status === 'ready' && result.preview.kind === 'cbt'

@@ -82,7 +82,7 @@ export function ReviewScreen(props: Props): ReactElement {
   })
   const labels: Record<ReviewFilter, string> = { all: `All ${total}`, 'to-review': `To review ${toReview}`, correct: `Correct ${correctCount}` }
 
-  return <StudentPage band={<PageBand title="Answer review" lede={`${correctCount} of ${total} correct`} context={<p>{identity.context}</p>} />}>
+  return <StudentPage band={<PageBand course={{ code: props.courseCode }} title="Answer review" lede={`${correctCount} of ${total} correct`} context={<p>{identity.context}</p>} />}>
     <div className="max-w-[760px]">
       <div className="student-practice-filters">
         <fieldset className="student-practice-choice">

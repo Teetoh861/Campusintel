@@ -30,7 +30,7 @@ type Props = {
 /** No readiness checkbox: the student agreed to these conditions when the attempt started. */
 export function ResumeScreen(props: Props): ReactElement {
   const identity = practiceIdentity(props.courseCode, props.courseTitle, props.repositoryOnly, 'exam')
-  return <StudentPage band={<PageBand title={PRACTICE_COPY.examMode} context={<p>{identity.context}</p>} />}>
+  return <StudentPage band={<PageBand trail={false} title={PRACTICE_COPY.examMode} context={<p>{identity.context}</p>} />}>
     <div className="max-w-[720px]">
       <Notice tone="info" title={PRACTICE_COPY.resumeTitle} action={<>
         <button type="button" className={studentAction(btnNavy, studentFocusDark)} disabled={props.opening}

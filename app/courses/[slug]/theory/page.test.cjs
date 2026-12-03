@@ -22,7 +22,8 @@ async function fixture(run) {
     try {
       Module._load = function(name, ...args) {
         if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
-        if (name === 'next/navigation') return { notFound: () => { throw new Error('notFound') },
+        if (name === '@/components/auth/NavigationSession') return { useNavigationSession: () => ({ signedIn: !state.signedOut }) }
+        if (name === 'next/navigation') return { usePathname: () => `/courses/${slug}/theory`, notFound: () => { throw new Error('notFound') },
           redirect: path => { throw new Error('redirect:' + path) } }
         if (name === '@/lib/supabase/server') return { createClient: async () => { calls.push('client'); return client } }
         if (name === '@/lib/auth/student-state') return { getStudentSessionContext: async (_, supplied) => {
@@ -61,7 +62,7 @@ test('the initial server page sends only question prompts to clients and keeps o
   assert.ok(html.includes(question.prompt))
   assert.ok(!html.includes(modelAnswer.body) && !html.includes(rubric.body))
   assert.match(html, /INST201 · Institutional theory title/)
-  assert.match(html, new RegExp(`href="/courses/${slug}"[^>]*>Back to course`))
+  assert.match(html, new RegExp(`href="/courses/${slug}"[^>]*>INST201`))
   assert.doesNotMatch(html, /self-assessment|not verified|graded|attempt history|CampusIntell\./i)
   assert.doesNotMatch(html, /compare it with the suggested answer|Choose a question to start|student-page-band-lede/)
   assert.doesNotMatch(html, /<details|<summary|<ol|<ul|<li/, 'no list of questions')
@@ -168,7 +169,8 @@ test('theory selection recovery renders the matching single action without a pla
     const html = renderToStaticMarkup(tree)
     assert.ok(html.includes(title))
     assert.ok(html.includes('>' + action + '</a>'))
-    assert.equal((html.match(/<a\b/g) || []).length, 1)
+    const workspace = html.split('student-page-workspace')[1]
+    assert.equal((workspace.match(/<a\b/g) || []).length, 1)
     assert.doesNotMatch(html, /Included with a plan|Discovery|data-practice|textarea|Explain management/)
     if (reason === 'needs-selection') assert.ok(html.includes('href="/profile-selection"'))
   }

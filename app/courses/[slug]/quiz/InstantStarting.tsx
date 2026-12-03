@@ -26,7 +26,7 @@ type Props = {
 
 export function InstantStarting(props: Props): ReactElement {
   const identity = practiceIdentity(props.courseCode, props.courseTitle, props.repositoryOnly)
-  return <StudentPage band={<PageBand title={props.topic} context={<p>{identity.context}</p>} />}>
+  return <StudentPage band={<PageBand course={{ code: props.courseCode }} title={props.topic} context={<p>{identity.context}</p>} />}>
     {props.error ? <div className="max-w-[720px]">
       <ProblemNotice problem={props.error} busy={props.busy} onRetry={props.onRetry} />
       <div className="student-practice-row">

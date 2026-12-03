@@ -63,7 +63,7 @@ export function ResultsScreen(props: Props): ReactElement {
   // Entered in place of the exam, the result ignores taps for a moment: a double tap's second tap presses nothing here.
   const tapGuard = useTapGuard()
 
-  return <StudentPage band={<PageBand title={PRACTICE_COPY.examResultTitle} lede={lede} context={<p>{identity.context}</p>} titleRef={heading} />}>
+  return <StudentPage band={<PageBand course={{ code: props.courseCode }} title={PRACTICE_COPY.examResultTitle} lede={lede} context={<p>{identity.context}</p>} titleRef={heading} />}>
     {/* Time running out is in the line under the title; a notice only when it cost the student answers. */}
     {timedOut && props.unsentAtDeadline ? <div className="mb-6 max-w-[720px]">
       <Notice tone="info" title={PRACTICE_COPY.unsentAtDeadline} />

@@ -34,7 +34,7 @@ export function IntroScreen({ courseCode, courseTitle, courseHref, repositoryOnl
   const minutes = minutesOf(brief.durationSeconds)
   const identity = practiceIdentity(courseCode, courseTitle, repositoryOnly, 'exam')
 
-  return <StudentPage band={<PageBand title={PRACTICE_COPY.examMode} context={<p>{identity.context}</p>} />}>
+  return <StudentPage band={<PageBand course={{ code: courseCode, href: courseHref }} title={PRACTICE_COPY.examMode} context={<p>{identity.context}</p>} />}>
     <p className="border-y border-student-border py-4 font-semibold text-student-primary">
       {bankSize > brief.questionCount ? `${brief.questionCount} questions from a bank of ${bankSize}` : `${bankSize} questions`} · {minutes} min
     </p>
