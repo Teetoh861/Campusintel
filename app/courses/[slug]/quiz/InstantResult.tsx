@@ -19,6 +19,7 @@ import type { ReactElement } from 'react'
 type Props = {
   courseCode: string
   courseTitle: string
+  courseHref: string
   // The Practise by topic page, where this topic's progress now shows.
   topicsHref: string
   repositoryOnly: boolean
@@ -44,7 +45,7 @@ export function InstantResult(props: Props): ReactElement {
   const heading = useRef<HTMLHeadingElement>(null)
   useEffect(() => { heading.current?.focus() }, [])
 
-  return <StudentPage band={<PageBand course={{ code: props.courseCode }} title={instantScoreLine(attempt.result.score, answered)} lede={lede}
+  return <StudentPage band={<PageBand course={{ code: props.courseCode, href: props.courseHref }} title={instantScoreLine(attempt.result.score, answered)} lede={lede}
     context={<p>{attempt.topic ?? identity.context}</p>} titleRef={heading} />}>
     {props.error ? <div className="mb-6 max-w-[720px]"><ProblemNotice problem={props.error} busy={props.starting}
       onRetry={props.onRetry} /></div> : null}

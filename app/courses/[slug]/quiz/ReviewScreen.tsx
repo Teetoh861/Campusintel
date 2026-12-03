@@ -22,6 +22,7 @@ const FILTERS: ReadonlyArray<ReviewFilter> = ['all', 'to-review', 'correct']
 type Props = {
   courseCode: string
   courseTitle: string
+  courseHref: string
   repositoryOnly: boolean
   // The graded attempt's questions: correct options and explanations exist only once the server has graded it.
   questions: ReadonlyArray<GradedQuestion>
@@ -82,7 +83,7 @@ export function ReviewScreen(props: Props): ReactElement {
   })
   const labels: Record<ReviewFilter, string> = { all: `All ${total}`, 'to-review': `To review ${toReview}`, correct: `Correct ${correctCount}` }
 
-  return <StudentPage band={<PageBand course={{ code: props.courseCode }} title="Answer review" lede={`${correctCount} of ${total} correct`} context={<p>{identity.context}</p>} />}>
+  return <StudentPage band={<PageBand course={{ code: props.courseCode, href: props.courseHref }} title="Answer review" lede={`${correctCount} of ${total} correct`} context={<p>{identity.context}</p>} />}>
     <div className="max-w-[760px]">
       <div className="student-practice-filters">
         <fieldset className="student-practice-choice">

@@ -51,15 +51,15 @@ async function Theory({ slug, returnPath, continuityToken }: { slug: string; ret
   if (result.status === 'not-found') return notFound()
   if (result.status === 'signed-out') return redirectForStudentState('signed-out', returnPath)
   if (result.status === 'locked') return <StudentPage band={<PageBand title="Theory practice"
-    course={{ code: result.course.code, href: `/courses/${encodeURIComponent(slug)}` }}
+    course={result.course}
     context={<p>{result.course.code} · {result.course.title}</p>} />}>
     <LockedCourseNotice outsideList={result.outsideList} reason={result.reason} backHref={`/courses/${encodeURIComponent(slug)}`} backLabel="Back to course"
       plansOnSale={await readPlansOnSale(await createClient()).catch(() => false)} has={buildTimeStudy(result.course.slug)} />
   </StudentPage>
-  if (result.status === 'unavailable' && result.notAvailable) return <StudentPage band={<PageBand title="Theory practice" />}>
+  if (result.status === 'unavailable' && result.notAvailable) return <StudentPage band={<PageBand title="Theory practice" course={result.course} />}>
     <Notice tone="info" title={STUDY_COPY.notYetAvailable}>{null}</Notice>
   </StudentPage>
-  if (result.status !== 'ready') return <StudentPage band={<PageBand title="Theory practice" />}>
+  if (result.status !== 'ready') return <StudentPage band={<PageBand title="Theory practice" course={result.status === 'unavailable' ? result.course : undefined} />}>
     <ResultNotice state={result.status === 'invariant-failure' ? 'course-invariant' : 'course-unavailable'}
       retryHref={`/courses/${encodeURIComponent(slug)}/theory`} />
   </StudentPage>

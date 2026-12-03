@@ -33,7 +33,9 @@ async function fixture(run) {
     const central = require(path.join(root, 'lib/courses/read-model.ts'))
     Module._load = function(name, ...args) {
       if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
+      if (name === '@/components/auth/NavigationSession') return { useNavigationSession: () => ({ signedIn: !state.signedOut }) }
       if (name === 'next/navigation') return {
+        usePathname: () => '/courses/business-mathematics/materials',
         redirect: destination => { throw new Error('redirect:' + destination) },
         notFound: () => { throw new Error('notFound') },
       }
@@ -69,7 +71,8 @@ test('the page and both emails name the catalogue course, LAG-BUA210 Business Ma
   const html = await f.html()
   assert.deepEqual(f.state.lookups, [['business-mathematics', { readRepositoryOnly: false }]])
   assert.match(html, /<h1[^>]*>Business Mathematics<\/h1>/)
-  assert.match(html, /<a [^>]*href="\/courses\/business-mathematics"[^>]*>LAG-BUA210<\/a>/, 'the breadcrumb')
+  assert.match(html, /<a [^>]*href="\/courses\/business-mathematics"[^>]*><span aria-hidden="true">‹<\/span> Back to course<\/a>/, 'the verified way back')
+  assert.match(html, /href="\/dashboard"[^>]*>Go to Dashboard<\/a>/)
   assert.match(html, />LAG-BUA210<\/div>/)
   assert.match(html, /aria-label="Request study material for LAG-BUA210 by email"/)
   assert.match(html, /aria-label="Share study material for LAG-BUA210 by email"/)

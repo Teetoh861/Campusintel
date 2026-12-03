@@ -35,47 +35,88 @@ async function fixture(run) {
   } finally { Module._load = original }
 }
 
-test('student root pages and loading bands have only Dashboard; deep course bands also have their verified code', async () => fixture(({ state, band }) => {
-  for (const pathname of routes) {
-    state.pathname = pathname
-    assert.deepEqual(anchors(band()), [['/dashboard', 'Dashboard']], pathname)
+const course = { code: 'INS-CM201', href: '/courses/insurance' }
+const dashboard = [['/dashboard', '‹ Back to Dashboard']]
+const inside = [[course.href, '‹ Back to course'], ['/dashboard', 'Go to Dashboard']]
+
+test('inside a verified course: the course comes first and Dashboard is a separate jump', async () => fixture(({ state, band }) => {
+  for (const suffix of [...deep, 'materials']) {
+    state.pathname = '/courses/insurance/' + suffix.split('?')[0]
+    assert.deepEqual(anchors(band({ course })), inside, suffix)
   }
-  for (const suffix of deep) {
-    state.pathname = '/courses/business-mathematics/' + suffix.split('?')[0]
-    assert.deepEqual(anchors(band({ course: { code: 'MATHEMATICS221' } })),
-      [['/dashboard', 'Dashboard'], ['/courses/business-mathematics', 'MATHEMATICS221']], suffix)
-    assert.deepEqual(anchors(band()), [['/dashboard', 'Dashboard']], 'unavailable course identity: ' + suffix)
-  }
-  state.pathname = '/courses/ai-practice/institutional-course'
-  assert.deepEqual(anchors(band({ course: { code: 'BUS221', href: '/courses/business-mathematics' } })),
-    [['/dashboard', 'Dashboard'], ['/courses/business-mathematics', 'BUS221']])
-  assert.deepEqual(anchors(band({ course: { code: 'BUS221' } })), [['/dashboard', 'Dashboard']], 'no course page')
+  // A different address cannot invent or override the page's verified destination.
+  state.pathname = '/courses/untrusted-slug/notes'
+  assert.deepEqual(anchors(band({ course })), inside)
 }))
 
-test('signed-out, unknown-session, Dashboard, admin, error and active-attempt bands have no trail', async () => fixture(({ state, band }) => {
-  for (const pathname of [...routes, ...deep.map(p => '/courses/business-mathematics/' + p), '/courses/ai-practice/course']) {
+test('the course page itself has only Back to Dashboard, even with a verified course', async () => fixture(({ state, band }) => {
+  for (const pathname of ['/courses/insurance', '/courses/insurance/']) {
     state.pathname = pathname
-    state.signedIn = false
-    assert.deepEqual(anchors(band({ course: { code: 'BUS221', href: '/courses/business-mathematics' } })), [], pathname)
+    assert.deepEqual(anchors(band({ course })), dashboard)
   }
-  state.signedIn = true
+}))
+
+test('pages outside a course and loading bands have only Back to Dashboard', async () => fixture(({ state, band }) => {
+  for (const pathname of routes) {
+    state.pathname = pathname
+    assert.deepEqual(anchors(band()), dashboard, pathname)
+  }
+  for (const pathname of ['/account', '/bookmarks', '/access']) {
+    state.pathname = pathname
+    assert.deepEqual(anchors(band({ course })), dashboard, pathname)
+  }
+}))
+
+test('Dashboard and admin pages have no trail', async () => fixture(({ state, band }) => {
   for (const pathname of ['/dashboard', '/admin', '/admin/content']) {
     state.pathname = pathname
-    assert.deepEqual(anchors(band()), [], pathname)
+    assert.deepEqual(anchors(band({ course })), [], pathname)
   }
-  state.pathname = '/courses/business-mathematics/quiz'
-  assert.deepEqual(anchors(band({ trail: false, course: { code: 'BUS221' } })), [])
+}))
+
+test('signed-out and unknown sessions have no trail', async () => fixture(({ state, band }) => {
+  for (const signedIn of [false, undefined, null]) {
+    state.signedIn = signedIn
+    for (const pathname of [...routes, '/courses/insurance/practice', '/courses/ai-practice/institutional-course']) {
+      state.pathname = pathname
+      assert.deepEqual(anchors(band({ course })), [], pathname)
+    }
+  }
+}))
+
+test('Campus Bot uses its verified course, including institutional-course addresses', async () => fixture(({ state, band }) => {
+  for (const pathname of ['/courses/insurance/campus-bot/set', '/courses/ai-practice/institutional-course']) {
+    state.pathname = pathname
+    assert.deepEqual(anchors(band({ course })), inside, pathname)
+  }
+}))
+
+test('Campus Bot and other course pages without a verified destination return to Dashboard', async () => fixture(({ state, band }) => {
+  for (const pathname of ['/courses/insurance/campus-bot/set', '/courses/ai-practice/institutional-course', '/courses/insurance/notes']) {
+    state.pathname = pathname
+    for (const supplied of [undefined, { code: course.code }, { href: course.href }]) {
+      assert.deepEqual(anchors(band({ course: supplied })), dashboard, pathname)
+    }
+  }
+}))
+
+test('error and active-attempt bands still opt out, and an unknown pathname renders no trail', async () => fixture(({ state, band }) => {
+  state.pathname = '/courses/insurance/quiz'
+  assert.deepEqual(anchors(band({ trail: false, course })), [])
+  state.pathname = null
+  assert.deepEqual(anchors(band({ course })), [])
   for (const file of ['app/error.tsx', 'app/global-error.tsx', 'app/not-found.tsx',
     'app/courses/[slug]/quiz/ResumeScreen.tsx', 'app/courses/[slug]/quiz/loading.tsx']) {
     assert.match(fs.readFileSync(path.join(root, file), 'utf8'), /<PageBand trail=\{false\}/, file)
   }
 }))
 
-test('the trail keeps the slash separator and preserves full code text and keyboard links', async () => fixture(({ state, band }) => {
-  state.pathname = '/courses/business-mathematics/notes/1'
-  const html = band({ course: { code: 'LONGEST-COURSE-CODE-221' } })
+test('labelled links keep the navigation label, a decorative chevron and keyboard focus controls', async () => fixture(({ state, band }) => {
+  state.pathname = '/courses/insurance/notes/1'
+  const html = band({ course: { ...course, code: 'LONGEST-COURSE-CODE-221' } })
   assert.match(html, /aria-label="Back to"/)
-  assert.match(html, /<span aria-hidden="true">\/<\/span>/)
-  assert.match(html, /title="LONGEST-COURSE-CODE-221"/)
+  assert.match(html, /<span aria-hidden="true">‹<\/span>/)
+  assert.doesNotMatch(html, /LONGEST-COURSE-CODE-221|title=|>\/<\/span>/)
   assert.equal((html.match(/student-focus-control/g) ?? []).length, 2)
+  assert.match(html, /student-page-trail-jump/)
 }))
