@@ -5,6 +5,8 @@
 -- had, deleting nothing; and the replacement applies again, reusing what it wrote.
 begin;
 select no_plan();
+select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', '2 Dec INS-CM201 theory rolled back for this earlier-layer test');
+select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', '2 Dec INS-CM201 guide rolled back for this earlier-layer test');
 
 create function pg_temp.pointers(p_item uuid) returns jsonb language sql stable as $$
   select jsonb_build_array(published_revision, current_revision, approved_revision) from public.managed_content_items

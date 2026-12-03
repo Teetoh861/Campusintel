@@ -5,6 +5,8 @@
 -- Time is simulated by moving timestamps. Everything rolls back.
 begin;
 select no_plan();
+select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', 'the theory practice of 2 Dec 2026 (20261202140000) rolled back for this test');
+select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', 'the guide updates of 2 Dec 2026 (20261202130000) rolled back for this test');
 
 -- Pin the original feature-test reservation; launch_batch_2.test.sql covers the shipped 18000/1500 caps.
 update private.campus_bot_request_caps set read_tokens_max=14000,written_tokens_max=800 where step='chat';

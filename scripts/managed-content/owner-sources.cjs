@@ -10,7 +10,8 @@
 //      and syllabus list (and BUA 204's formula sheet). Nothing else.
 //   5. Every course's reading list is empty, until the owner supplies checked titles.
 const { publishedCbt } = require('./official-banks.cjs')
-const { EXAMINABLE_LINES, OVERVIEW_TEXT } = require('./study-guides.cjs')
+const { EXAMINABLE_LINES, OVERVIEW_TEXT, readGuide } = require('./study-guides.cjs')
+const { coverExamFocus } = require('./cover-exam-focus.cjs')
 
 // The handoff courses, whose overview paragraph and syllabus list come from the owner's handoff document for the course.
 // The names of the 7 handoff documents are recorded below, in `document`.
@@ -87,7 +88,12 @@ function ownerSourceFailures(state, bankPlans, guides, courses, theory = null, t
         for (const key of keys) {
           const sourced = key === 'body' ? text && lines.includes(body)
             : key === 'outcomes' ? same(record.payload.outcomes, after.outcomes)
-              : key === 'assessment' ? same(record.payload.assessment, lines.filter(line => line !== body)) : false
+              : key === 'assessment' ? same(record.payload.assessment, lines.filter(line => line !== body))
+                : key === 'examFocus' ? (() => {
+                  // Inherited overview fields are not evidence. Read the owner's parsed cover section itself.
+                  const expected = coverExamFocus(readGuide(guide.code, 'current').cover)
+                  return expected.length > 0 && same(record.payload.examFocus, expected)
+                })() : false
           if (!sourced) fail(slug, 'course_overview', key, 4)
         }
       } else {

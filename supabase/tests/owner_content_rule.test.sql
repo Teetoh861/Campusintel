@@ -6,6 +6,8 @@
 -- applies again, reusing the revisions it wrote. The published read and the practice pool hold none of it.
 begin;
 select no_plan();
+select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', '2 Dec INS-CM201 theory rolled back for this earlier-layer test');
+select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', '2 Dec INS-CM201 guide rolled back for this earlier-layer test');
 
 -- What migrations after the rule published on the courses it audits is rolled back first: the rule refuses to
 -- run again or roll back while it is published.

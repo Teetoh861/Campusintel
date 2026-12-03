@@ -7,6 +7,8 @@
 -- Time is simulated by moving attempt timestamps (the practice functions decide on clock_timestamp()).
 begin;
 select no_plan();
+select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', 'the theory practice of 2 Dec 2026 (20261202140000) rolled back for this test');
+select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', 'the guide updates of 2 Dec 2026 (20261202130000) rolled back for this test');
 
 -- The owner content rule (20261122120000) withdraws content this test uses as fixtures. It is rolled back here, inside
 -- this test's transaction, so the content stands as the earlier migrations left it.

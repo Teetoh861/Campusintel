@@ -27,7 +27,7 @@ const FINAL_PACK = { updates: FINAL_PACK_UPDATES, mode: '2026-11-30', actor: FIN
   migration: FINAL_PACK_GUIDE_MIGRATION, test: 'study_guide_final_pack.test.sql', doc: 'study_guide_final_pack_updates',
   state: 'private.study_guide_final_pack_state', delimiter: '$final_pack_guides$', body: '$final_pack$',
   label: 'Study guide final pack' }
-const PACK_1DEC = { updates: PACK_1DEC_UPDATES, mode: 'current', actor: PACK_1DEC_GUIDE_ACTOR,
+const PACK_1DEC = { updates: PACK_1DEC_UPDATES, mode: '2026-12-01', actor: PACK_1DEC_GUIDE_ACTOR,
   migration: PACK_1DEC_GUIDE_MIGRATION, test: 'study_guide_1dec_pack.test.sql', doc: 'study_guide_1dec_pack_updates',
   state: 'private.study_guide_1dec_pack_state', delimiter: '$pack_1dec_guides$', body: '$pack_1dec$',
   label: 'Study guide pack of 1 Dec' }
@@ -695,4 +695,4 @@ function pack1DecGuideOutputs(plan, { rollbacks = [], clean = [], relinks = [], 
 }
 
 module.exports = { FINAL_PACK, FINAL_PACK_GUIDES_ROLLED_BACK, PACK_1DEC, PACK_1DEC_GUIDES_ROLLED_BACK, finalPackGuideOutputs,
-  finalPackGuidePlan, guidesWithFinalPack, pack1DecGuideOutputs, publishedWithFinalPackGuides }
+  finalPackGuidePlan, guidesWithFinalPack, pack1DecGuideOutputs, publishedWithFinalPackGuides, layerFunctionsSql, finalPackStateWithLater }

@@ -9,6 +9,8 @@
 -- tolerance (pg_temp.near).
 begin;
 select no_plan();
+select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', 'the theory practice of 2 Dec 2026 (20261202140000) rolled back for this test');
+select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', 'the guide updates of 2 Dec 2026 (20261202130000) rolled back for this test');
 -- ENT211 is free for every student since the owner's final pack (20261130110000); these cases use it as a course a
 -- plan or pass unlocks, so its free flag is rolled back first.
 select is(private.ent211_free('rollback'), 'rolled-back', 'ENT211''s free flag (20261130110000) rolled back for this test');
