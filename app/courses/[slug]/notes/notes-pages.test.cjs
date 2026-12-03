@@ -106,10 +106,10 @@ test('the topic list links every topic to its own page, in order', async () => p
   ])
   assert.match(html, /<h1[^>]*>Study guide<\/h1>/)
   assert.match(text(html), /GST111 · Communication in English/)
-  assert.ok(anchors(html).some(link => link.includes('href="/courses/use-of-english"') && /GST111/.test(link)))
+  assert.ok(anchors(html).some(link => link.includes('href="/courses/use-of-english"') && /Back to course/.test(link)))
   const band = html.match(/<header class="student-page-band">[\s\S]*?<\/header>/)[0]
   assert.equal((band.match(/href="\/courses\/use-of-english"/g) ?? []).length, 1)
-  assert.doesNotMatch(band, /Back to course/)
+  assert.match(band, /Back to course/)
   assert.doesNotMatch(html, /data-note-item/, 'the list counts nothing as opened')
 }))
 
@@ -248,3 +248,34 @@ test('a table folds its text to fit its box before it scrolls, and never splits 
   assert.deepEqual(declared('.student-guide-table th, .student-guide-table td', phone), ['padding: 8px'])
   assert.deepEqual(declared('.student-guide-table tr > :first-child', phone), ['max-width: 8.5rem'])
 })
+
+test('locked and unavailable notes preserve only a successfully verified course for both bands', async () => pages(async ({ state, list, topic }) => {
+  for (const status of ['ok', 'repository-only']) {
+    const expected = { slug: route.slug, href: route.href,
+      code: status === 'ok' ? 'GST111' : route.course.code,
+      title: status === 'ok' ? 'Communication in English' : route.course.title }
+    for (const contentState of ['locked', 'not-available', 'temporarily-unavailable', 'no-published-learning']) {
+      state.result = { ...full(), status, course: course({ state: contentState }), learning: null, practice: null }
+      const { getNotesForVerifiedStudent } = require('./load.ts')
+      const result = await getNotesForVerifiedStudent({}, 'use-of-english')
+      assert.deepEqual(result.course, expected, status + ':' + contentState)
+      for (const html of [await list(), await topic('1')]) {
+        const band = html.match(/<header class="student-page-band">[\s\S]*?<\/header>/)[0]
+        assert.ok(anchors(band).some(link => link.includes('href="' + route.href + '"') && /Back to course/.test(link)))
+        assert.ok(anchors(band).some(link => /href="\/dashboard"/.test(link) && /Go to Dashboard/.test(link)))
+        assert.doesNotMatch(html, /data-note-item|Listening Skills/)
+      }
+    }
+  }
+  for (const status of ['unavailable', 'invariant-failure']) {
+    state.result = { status }
+    const { getNotesForVerifiedStudent } = require('./load.ts')
+    assert.deepEqual(await getNotesForVerifiedStudent({}, 'use-of-english'), { status })
+    for (const html of [await list(), await topic('1')]) {
+      const band = html.match(/<header class="student-page-band">[\s\S]*?<\/header>/)[0]
+      assert.equal(anchors(band).length, 1)
+      assert.match(band, /Back to Dashboard/)
+      assert.doesNotMatch(band, /Back to course|Go to Dashboard/)
+    }
+  }
+}))

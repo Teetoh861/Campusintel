@@ -1,7 +1,7 @@
 // Course materials (/courses/[slug]/materials) — server-rendered, course-aware.
 // Requests and contributions are private, course-specific email handoffs. They name the student's own course, its
 // catalogue code and title as the course page shows them, never the course list's code.
-import Link from 'next/link'
+import { StudentTrail } from '@/components/student/StudentTrail'
 import { notFound } from 'next/navigation'
 import { StudentAccessGate } from '@/components/auth/StudentAccessGate'
 import { PageBand } from '@/components/student/PageBand'
@@ -69,23 +69,15 @@ async function CourseMaterials({ slug }: { slug: string }): Promise<ReactElement
     <>
       <header className="bg-ci-navy text-white" data-screen-label="Materials">
         <div className={cx(WRAP, 'py-14 min-[900px]:py-[72px]')}>
-          <nav
-            className="mb-9 flex flex-wrap items-center gap-[10px] text-[13.5px] font-medium text-ci-blue-200"
-            aria-label="Breadcrumb"
-          >
-            <Link href={STUDENT_DESTINATIONS.dashboard.href} className="transition-colors hover:text-white">{STUDENT_DESTINATIONS.dashboard.label}</Link>
-            <span className="text-white/35">/</span>
-            <Link href={STUDENT_DESTINATIONS.courses.href} className="transition-colors hover:text-white">{STUDENT_DESTINATIONS.courses.label}</Link>
-            <span className="text-white/35">/</span>
-            <Link
-              href={`${STUDENT_DESTINATIONS.courses.href}/${route.slug}`}
-              className="transition-colors hover:text-white"
-            >
-              {name}
-            </Link>
-            <span className="text-white/35">/</span>
-            <span className="text-white">Materials</span>
-          </nav>
+          <div className="student-material-trail mb-9">
+            {/* Keep the former breadcrumb's space so the course heading stays in place at every width. */}
+            <div aria-hidden="true" className="invisible flex flex-wrap items-center gap-[10px] text-[13.5px] font-medium">
+              <span>{STUDENT_DESTINATIONS.dashboard.label}</span><span>/</span>
+              <span>{STUDENT_DESTINATIONS.courses.label}</span><span>/</span>
+              <span>{name}</span><span>/</span><span>Materials</span>
+            </div>
+            <StudentTrail code={code ?? route.course.code} courseHref={route.href} />
+          </div>
 
           {code && <div className="text-[13px] font-bold uppercase tracking-[0.14em] text-ci-accent">
             {code}

@@ -5,7 +5,7 @@ import type { ReactElement, ReactNode, Ref } from 'react'
 /** Present a page's verified context, identity and optional supporting action. */
 export function PageBand({ title, lede, context, aside, titleRef, course, trail = true }: {
   title: string
-  course?: { code: string; href?: string }
+  course?: { code: string; href: string }
   trail?: boolean
   lede?: string
   context?: ReactNode
