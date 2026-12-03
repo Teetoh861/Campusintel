@@ -39,7 +39,7 @@ export function ScoreOnly(props: Props) {
       : copy.answersLine
   // Confirm courses comes back to this result after the save.
   const confirmHref = profileSelectionHref(`${props.courseHref}/quiz?attempt=${attempt.id}`)
-  return <StudentPage band={<PageBand title={exam ? PRACTICE_COPY.examResultTitle : PRACTICE_COPY.practiceResultTitle}
+  return <StudentPage band={<PageBand course={{ code: props.courseCode }} title={exam ? PRACTICE_COPY.examResultTitle : PRACTICE_COPY.practiceResultTitle}
     context={<p>{identity.context}</p>} />}>
     <div className="max-w-[720px] space-y-5">
       <p className="text-2xl font-bold tabular-nums">{attempt.result.score} of {attempt.result.total} correct</p>

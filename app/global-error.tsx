@@ -15,7 +15,7 @@ export default function GlobalError({ retry }: { error: Error & { digest?: strin
     <body className="flex min-h-dvh flex-col font-sans">
       <title>We couldn’t load this page | CampusIntell</title>
       <main id="top" className="flex-1">
-        <StudentPage band={<PageBand title="We couldn’t load this page" />}>
+        <StudentPage band={<PageBand trail={false} title="We couldn’t load this page" />}>
           <button type="button" className={studentAction(btnNavy, studentFocusDark)} onClick={() => retry()}>Try again</button>
         </StudentPage>
       </main>

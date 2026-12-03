@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: 'Page not found | CampusIntell', robo
 
 /** Say plainly that the page isn't there; the header keeps the rest of the app one tap away. */
 export default function NotFound(): ReactElement {
-  return <StudentPage band={<PageBand title="We can’t find that page." />}>
+  return <StudentPage band={<PageBand trail={false} title="We can’t find that page." />}>
     <WayBack />
   </StudentPage>
 }

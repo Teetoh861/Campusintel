@@ -68,7 +68,8 @@ async function pages(run) {
       const central = require(path.join(root, 'lib/courses/read-model.ts'))
       Module._load = function(name, ...args) {
         if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
-        if (name === 'next/navigation') return {
+        if (name === '@/components/auth/NavigationSession') return { useNavigationSession: () => ({ signedIn: !state.signedOut }) }
+        if (name === 'next/navigation') return { usePathname: () => state.pathname,
           redirect: destination => { throw new Error('redirect:' + destination) }, notFound: () => { throw new Error('notFound') } }
         if (name === '@/lib/supabase/server') return { createClient: async () => ({ name: 'client' }) }
         if (name === '@/lib/auth/student-state') return { getStudentSessionContext: async () =>
@@ -80,6 +81,7 @@ async function pages(run) {
       const list = require('./page.tsx').default
       const topic = require('./[topic]/page.tsx').default
       const render = async (element, returnPath) => {
+        state.pathname = returnPath
         const gated = await element
         assert.equal(gated.type, StudentAccessGate)
         assert.equal(gated.props.returnPath, returnPath)
@@ -104,7 +106,10 @@ test('the topic list links every topic to its own page, in order', async () => p
   ])
   assert.match(html, /<h1[^>]*>Study guide<\/h1>/)
   assert.match(text(html), /GST111 · Communication in English/)
-  assert.ok(anchors(html).some(link => link.includes('href="/courses/use-of-english"') && /Back to course/.test(link)))
+  assert.ok(anchors(html).some(link => link.includes('href="/courses/use-of-english"') && /GST111/.test(link)))
+  const band = html.match(/<header class="student-page-band">[\s\S]*?<\/header>/)[0]
+  assert.equal((band.match(/href="\/courses\/use-of-english"/g) ?? []).length, 1)
+  assert.doesNotMatch(band, /Back to course/)
   assert.doesNotMatch(html, /data-note-item/, 'the list counts nothing as opened')
 }))
 

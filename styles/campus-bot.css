@@ -19,6 +19,11 @@
 .student-campus-bot-actions { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; min-width: 0; }
 .student-campus-bot-wide { flex: 1 0 100%; min-width: 0; }
 
+/* Reserve a right-hand lane for the topic's floating action, including beside its text and pager. */
+.student-page-root:has(.student-ask-inline) .student-page-workspace { padding-right: calc(64px + env(safe-area-inset-right, 0px)); }
+.student-ask-floating { position: fixed; z-index: 40; right: calc(12px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; padding: 0; border: 1px solid var(--student-primary); border-radius: 50%; color: var(--student-primary-text); background: var(--student-primary); box-shadow: 0 4px 12px rgb(0 0 0 / .16); cursor: pointer; }
+.student-ask-floating:hover { background: var(--student-link); }
+
 /* Ask Campus Bot: the chat. */
 
 .student-ask-sheet { display: flex; flex-direction: column; gap: 0; padding: 0; color: var(--student-text-primary); background: var(--student-surface); border-color: var(--student-border); }

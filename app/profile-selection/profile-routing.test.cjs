@@ -170,7 +170,8 @@ test('Profile uses the Student App band and shows real personal/academic details
   const bandNodes = nodes(band.type(band.props))
   assert.equal(bandNodes.find(node => node.type === 'h1')?.props.children, 'Profile', 'the page is named as its tab is')
   assert.equal(band.props.lede, undefined, 'the sections say what the page holds; no line repeats it')
-  assert.equal(bandNodes.find(node => node.props?.children === 'Dashboard')?.props.href, '/dashboard')
+  assert.ok(bandNodes.some(node => node.type?.name === 'StudentTrail'))
+  assert.equal(band.props.aside, undefined, 'the trail owns the Dashboard link')
   const sections = frameNodes.filter(node => node.type === 'section')
   // Signing out has no heading: its line and its button say it.
   assert.deepEqual(sections.map(section => nodes(section).find(node => node.type === 'h2')?.props.children),

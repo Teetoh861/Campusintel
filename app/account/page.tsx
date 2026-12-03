@@ -13,7 +13,7 @@ import { StudentPage } from '@/components/student/StudentPage'
 import { PageBand } from '@/components/student/PageBand'
 import { studentAction } from '@/components/student/ui'
 import { isStudentAuthEnabled } from '@/lib/auth/config'
-import { AUTH_PATHS, STUDENT_HOME_PATH } from '@/lib/auth/constants'
+import { AUTH_PATHS } from '@/lib/auth/constants'
 import { getStudentSessionContext } from '@/lib/auth/student-state'
 import { issueAccountContinuityToken } from '@/lib/auth/account-continuity'
 import { getCurrentStudentProfileForVerifiedStudent } from '@/lib/profile/student-profile'
@@ -53,8 +53,7 @@ export default async function AccountPage(): Promise<ReactElement> {
   if (profile.status === 'signed-out') redirect(AUTH_PATHS.login)
   if (profile.status === 'incomplete') redirect(PROFILE_SELECTION_PATH)
   return <><AuthFlowSync signedIn continuityToken={continuityToken} />
-    <StudentPage band={<PageBand title="Profile"
-      aside={<Link href={STUDENT_HOME_PATH} className={studentAction(btnGhost)}>Dashboard</Link>} />}>
+    <StudentPage band={<PageBand title="Profile" />}>
       <div className="grid min-w-0 gap-4 tablet:grid-cols-[minmax(0,1.5fr)_minmax(240px,0.9fr)] desktop:gap-6">
         <div className="grid min-w-0 content-start gap-4">
           <section aria-labelledby="personal-details-heading" className="student-surface student-surface-raised">

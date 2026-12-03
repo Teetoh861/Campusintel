@@ -1,13 +1,7 @@
-// app/courses/[slug]/notes/AskCampusBot.tsx — "Ask a question" in a topic's Campus Bot area (CampusBotArea), and the
-// chat it opens about the topic being read: a sheet from the bottom on a phone, a panel at the side on a desktop that
-// the page makes room for, so the notes stay readable beside it. The chat lives in this page only: closing the sheet
-// keeps it, leaving the page ends it. Each message travels with the last few turns and an id of its own, so trying
-// again after a lost answer repeats the same message. Under Campus Bot's newest turn sit its buttons (owner decisions
-// B5 and B6, mock 8): Explain again and Make flashcards are chat requests of their own, and Quiz me on this topic does
-// what the area's button does, with the same request id.
+// app/courses/[slug]/notes/AskCampusBot.tsx — The topic's Ask chat and its inline and floating triggers.
 'use client'
 
-import { CircleCheck, CircleX, Send } from 'lucide-react'
+import { CircleCheck, CircleX, MessageCircle, Send } from 'lucide-react'
 import { useRouter } from 'next/navigation'
 import { Fragment, useCallback, useEffect, useRef, useState } from 'react'
 import { btnGhost } from '@/components/chrome/ui'
@@ -35,8 +29,7 @@ type Props = {
   continuityToken: string
   signInHref: string
   reloadHref: string
-  /** The buttons this topic offers under Campus Bot's replies: Make flashcards (enough notes for them) and Quiz me on
-   *  this topic (the page's own quiz condition). Explain again needs nothing more than the chat. */
+  /** The topic enables flashcards and its own quiz; Explain again needs only the chat. */
   offers: ChatOffersAllowed
   /** Injected in tests. */
   send?: typeof sendChatMessage
@@ -44,10 +37,7 @@ type Props = {
   quizDeps?: QuizDeps
 }
 
-/** A turn of the chat. A Campus Bot turn carries how it marked the answer before it, the check question it asks next
- *  and a memory trick; a turn kept from before replies were marked has none of them. A student's turn from a button
- *  names its action; Campus Bot's flashcards are a turn of their own, with the cards and no text. A reply to Explain
- *  again never carries a check question, so a question that was waiting ends with it. */
+/** A chat turn keeps its check question and verdict; flashcards carry cards instead of text. */
 export type Turn = { id: string; role: 'student' | 'bot'; text: string; inNotes?: boolean; verdict?: ChatVerdict
   check?: string | null; memoryTrick?: string | null; action?: ChatAction; cards?: ReadonlyArray<Flashcard> }
 
@@ -61,7 +51,6 @@ export function chatHistory(turns: ReadonlyArray<Turn>): Extract<CampusBotComman
 }
 
 const VERDICT_BADGE = {
-  // The library's icons for a correct and a wrong answer: the icon and the word tell them apart, never the colour.
   correct: { label: CAMPUS_BOT_COPY.correct, Icon: CircleCheck },
   'not-quite': { label: CAMPUS_BOT_COPY.notQuite, Icon: CircleX },
 } as const
@@ -80,18 +69,13 @@ export function replyParagraphs(text: string, verdict: ChatVerdict | undefined):
   return split && (split[1]!.split('**').length % 2 === 1) ? [split[1]!, split[2]!] : [text]
 }
 
-/** Whether the chat is waiting for the student's answer: the latest Campus Bot reply shows a check question. Flashcards
- *  are not part of the conversation, so a check question shown before them still waits. */
+/** A pending check question waits across flashcard turns, until the next text reply. */
 export function awaitingAnswer(turns: ReadonlyArray<Turn>): boolean {
   const lastBot = [...turns].reverse().find(turn => turn.role === 'bot' && !turn.cards)
   return Boolean(lastBot?.check)
 }
 
-/** The chat so far (mock 8): Campus Bot's turns as cards, the student's as bubbles on the right, the names for screen
- *  readers only. A Campus Bot card opens with its verdict (an icon and a word in a pill, never colour alone) or, unmarked,
- *  with the line for an answer from outside the notes; then the reply, its memory trick, and its check question in a
- *  card of its own. Flashcards are a Campus Bot card of their own. Then the wait or the notice for whatever stopped the
- *  last message (`action` names a button's request), and the quiz's wait or notice. */
+/** Show each turn, its verdict, check question and memory trick, then the pending request or notice. */
 export function ChatLog({ turns, answering, action, problem, onRetry, quiz, onQuizRetry, signInHref, reloadHref }: {
   turns: ReadonlyArray<Turn>; answering: boolean; action?: ChatAction; problem: CampusBotProblem | null
   onRetry?: () => void; quiz?: QuizView; onQuizRetry?: () => void; signInHref: string; reloadHref: string
@@ -139,8 +123,7 @@ export function ChatLog({ turns, answering, action, problem, onRetry, quiz, onQu
         reloadHref={reloadHref} onRetry={onQuizRetry} /> : null}
   </>
 }
-/** The field and Send. While a check question waits, the field asks for the answer, and its label for screen readers
- *  says the same. */
+/** The field and Send; a waiting check question asks for an answer. */
 export function ChatForm({ turns, topicTitle, draft, closed, answering, fieldRef, onDraft, onSubmit }: {
   turns: ReadonlyArray<Turn>; topicTitle: string; draft: string; closed: boolean; answering: boolean
   fieldRef?: Ref<HTMLInputElement>; onDraft: (value: string) => void; onSubmit: (event: FormEvent<HTMLFormElement>) => void
@@ -168,6 +151,25 @@ export function AskCampusBot({ courseSlug, itemId, topicTitle, continuityToken, 
   const desktop = useIsDesktop()
   const router = useRouter()
   const [open, setOpen] = useState(false)
+  const [askVisible, setAskVisible] = useState<boolean | null>(null)
+  const askButton = useRef<HTMLButtonElement>(null)
+  const floatingButton = useRef<HTMLButtonElement>(null)
+  useEffect(() => {
+    const button = askButton.current
+    if (!button || typeof IntersectionObserver === 'undefined') return
+    let observer: IntersectionObserver | undefined
+    const observe = () => {
+      observer?.disconnect()
+      const headerHeight = getComputedStyle(document.documentElement).getPropertyValue('--student-header-height').trim() || '0px'
+      observer = new IntersectionObserver(([entry]) => {
+        if (entry) setAskVisible(entry.isIntersecting)
+      }, { rootMargin: `-${headerHeight} 0px 0px 0px` })
+      observer.observe(button)
+    }
+    observe()
+    window.addEventListener('resize', observe)
+    return () => { observer?.disconnect(); window.removeEventListener('resize', observe) }
+  }, [])
   const [turns, setTurns] = useState<ReadonlyArray<Turn>>([])
   const [draft, setDraft] = useState('')
   const [pending, setPending] = useState<Pending | null>(null)
@@ -181,7 +183,6 @@ export function AskCampusBot({ courseSlug, itemId, topicTitle, continuityToken, 
   const log = useRef<HTMLDivElement>(null)
   const field = useRef<HTMLInputElement>(null)
   useEffect(() => () => { run.current += 1; quizRun.current += 1 }, [])
-  // The newest turn, the wait and any notice stay in view.
   useEffect(() => { log.current?.scrollTo({ top: log.current.scrollHeight }) }, [turns, answering, problem, quiz])
   // Beside the notes on a desktop, the page keeps clear of the panel while it is open, so nothing it covers is lost.
   useEffect(() => {
@@ -195,8 +196,7 @@ export function AskCampusBot({ courseSlug, itemId, topicTitle, continuityToken, 
     const mine = ++run.current
     setAnswering(true)
     setProblem(null)
-    // Each Campus Bot turn travels with its check question, so the reply to an answer can mark it. Flashcards are
-    // written from the notes alone, so nothing of the chat goes with them.
+    // Flashcard requests omit the chat; text replies carry its pending check question.
     const history = message.action === 'flashcards' ? [] : chatHistory(earlier)
     for (let attempt = 0; ; attempt += 1) {
       const result = await send({ operation: 'ask', courseSlug, itemId, requestId: message.requestId,
@@ -222,8 +222,7 @@ export function AskCampusBot({ courseSlug, itemId, topicTitle, continuityToken, 
     }
   }, [courseSlug, itemId, continuityToken, send])
 
-  // A new message replaces one still waiting for Try again: its turn stays in the chat, unanswered. A button's turn
-  // shows the button's words; the server asks what the button means.
+  // A new message replaces a pending retry; action requests keep the button words.
   const ask = (message: string, action?: ChatAction) => {
     const next: Pending = { requestId: newId(), message, ...(action ? { action } : {}) }
     const earlier = turns
@@ -239,8 +238,7 @@ export function AskCampusBot({ courseSlug, itemId, topicTitle, continuityToken, 
     setDraft('')
     ask(message)
   }
-  // Quiz me on this topic, as the area's button does it: the same request id for this topic, so a tap here and one in
-  // the area never write two sets. The wait stays on screen until the set's page opens.
+  // Share the topic request id with the area; wait until its set page opens.
   const startQuiz = async () => {
     const mine = ++quizRun.current
     setQuiz({ writing: true, problem: null })
@@ -259,18 +257,28 @@ export function AskCampusBot({ courseSlug, itemId, topicTitle, continuityToken, 
   // Try again repeats the waiting message with its own id: an answer already written comes back at no cost.
   const retry = pending === null ? undefined
     : () => { void deliver(pending, turns.filter(turn => turn.id !== pending.requestId)) }
-  // Nothing more can be sent from here until the student has what the notice asks for.
   const closed = problem !== null && ['not-entitled', 'limit', 'locked', 'exam-open', 'signed-out', 'session-changed',
     'disabled'].includes(problem.status)
 
   return <Sheet open={open} onOpenChange={setOpen} modal={!desktop}>
     <SheetTrigger asChild>
       {/* Ghost, like every button of the Campus Bot area: the topic's own practice stays the main action. */}
-      <button type="button" className={studentAction(btnGhost, 'bg-student-surface')}>{CAMPUS_BOT_COPY.ask}</button>
+      <button ref={askButton} type="button" className={studentAction(btnGhost, 'bg-student-surface', 'student-ask-inline')}>{CAMPUS_BOT_COPY.ask}</button>
     </SheetTrigger>
+    {askVisible === false && !open ? <SheetTrigger asChild>
+      <button ref={floatingButton} type="button" className={`student-ask-floating ${studentFocusDark}`}
+        aria-label="Ask Campus Bot">
+        <MessageCircle aria-hidden="true" size={24} strokeWidth={1.75} />
+      </button>
+    </SheetTrigger> : null}
     <SheetContent side={desktop ? 'right' : 'bottom'} className="student-ask-sheet z-[70]" data-side={desktop ? 'right' : 'bottom'}
       // Beside the notes on a desktop: reading, scrolling and selecting them never closes the chat.
       onInteractOutside={event => { if (desktop) event.preventDefault() }}
+      onCloseAutoFocus={event => {
+        event.preventDefault()
+        const target = askVisible === false ? floatingButton.current : askButton.current
+        target?.focus({ preventScroll: true })
+      }}
       onOpenAutoFocus={event => { event.preventDefault(); field.current?.focus() }}>
       <SheetHeader className="student-ask-head">
         <SheetTitle className="student-ask-title">{CAMPUS_BOT_COPY.name}</SheetTitle>

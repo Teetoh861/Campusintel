@@ -20,6 +20,18 @@
 .student-page-band-inner { display: grid; gap: 16px; align-items: end; padding-block: 16px 20px; }
 .student-page-band-body,
 .student-page-band-aside { min-width: 0; }
+/* The way back stays on one line, with full keyboard and touch targets. */
+.student-page-trail { display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; margin: -8px 0 4px; white-space: nowrap; color: var(--student-link); font-size: 14px; font-weight: 600; }
+.student-page-trail a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; border-radius: 6px; }
+.student-page-trail a:first-child, .student-page-trail > span { flex: 0 0 auto; }
+.student-page-trail a:last-child:not(:first-child) { display: block; min-width: 44px; overflow: hidden; text-overflow: ellipsis; line-height: 44px; }
+/* A topic link that falls back to the course stays available while practice hides the trail. */
+.student-page-band:has(.student-page-trail) [data-trail-duplicate] { display: none; }
+.student-page-root:has(.ai-practice-run):not(:has(.ai-practice-summary)) [data-trail-duplicate] { display: inline-flex; }
+/* These workspaces retain their band while their existing attempt UI changes in place. */
+.student-page-root:has([data-exam-open]) .student-page-trail,
+.student-page-root:has(.ai-practice-run):not(:has(.ai-practice-summary)) .student-page-trail,
+.student-page-root:has(.student-page-workspace > div > div:not([hidden]) textarea) .student-page-trail { display: none; }
 .student-page-band-context { color: var(--student-primary); font-size: 13px; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
 .student-context-inactive { display: block; margin-top: 4px; color: var(--student-text-secondary); font-weight: 400; }
 .student-page-band-title { margin-top: 4px; min-width: 0; overflow-wrap: anywhere; text-wrap: balance; color: var(--student-primary); font-size: clamp(1.75rem, 1.585rem + .674vw, 2.125rem); line-height: 1.12; font-weight: 750; letter-spacing: -.02em; }

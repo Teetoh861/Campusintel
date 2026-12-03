@@ -2,10 +2,8 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { StudentAccessGate } from '@/components/auth/StudentAccessGate'
-import { btnGhost } from '@/components/chrome/ui'
 import { PageBand } from '@/components/student/PageBand'
 import { StudentPage } from '@/components/student/StudentPage'
-import { studentAction } from '@/components/student/ui'
 import { mixesNoteTypes, notesBlocked, resolve, topicLine } from './shared'
 import type { ReactElement } from 'react'
 
@@ -26,8 +24,7 @@ async function Notes({ slug }: { slug: string }): Promise<ReactElement> {
   if (result.status !== 'ready') return notFound()
   const { course, notes } = result
   const showType = mixesNoteTypes(notes)
-  return <StudentPage band={<PageBand title="Study guide" context={<p>{course.code} · {course.title}</p>}
-    aside={<Link href={course.href} prefetch={false} className={studentAction(btnGhost, 'bg-student-surface')}>Back to course</Link>} />}>
+  return <StudentPage band={<PageBand title="Study guide" course={course} context={<p>{course.code} · {course.title}</p>} />}>
     <ol className="student-topic-list" aria-label="Topics">
       {notes.map((note, index) => {
         const line = topicLine(note, showType)
