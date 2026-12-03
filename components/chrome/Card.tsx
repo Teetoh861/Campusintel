@@ -69,7 +69,7 @@ export function Card({
     <article
       className={cx(
         'relative flex flex-col rounded-ci-card border p-[var(--student-card-padding)] transition-[transform,box-shadow,border-color] duration-150',
-        'hover:-translate-y-[2px] hover:shadow-ci-card hover:border-student-border-hover motion-reduce:transform-none motion-reduce:transition-none',
+        'hover:-translate-y-[2px] hover:shadow-ci-card hover:border-student-border-hover active:scale-[.99] motion-reduce:transform-none motion-reduce:transition-none',
         critical
           ? 'border-student-accent-border bg-[linear-gradient(180deg,var(--student-accent-surface),var(--student-elevated-surface)_38%)]'
           : 'border-student-border bg-student-elevated-surface',
@@ -146,7 +146,7 @@ export function Card({
           {secondaryCta ? (
             <Link
               href={secondaryCta.href}
-              className="relative z-10 inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap rounded-ci-btn-sm bg-student-accent px-3 py-2 text-[13px] font-bold text-student-accent-text transition-colors duration-150 hover:bg-student-accent-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-student-focus motion-reduce:transition-none"
+              className="relative z-10 inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap rounded-ci-btn-sm bg-student-accent px-3 py-2 text-[13px] font-bold text-student-accent-text transition-colors duration-150 hover:bg-student-accent-hover active:bg-student-accent-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-student-focus motion-reduce:transition-none"
             >
               {secondaryCta.label}
             </Link>

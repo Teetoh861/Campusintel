@@ -8,12 +8,18 @@
 /* A card with two choices (Practise by topic, Exam mode): one card, a line between its rows. */
 .student-topic-choices { border: 1px solid var(--student-border); border-radius: 16px; background: var(--student-surface); }
 .student-topic-choices > .student-topic-row { border: 0; background: transparent; }
-.student-topic-choices > .student-topic-row:hover { background: var(--student-surface-muted); }
+@media (hover: hover) and (pointer: fine) {
+  .student-topic-choices > .student-topic-row:hover { background: var(--student-surface-muted); }
+}
+.student-topic-choices > .student-topic-row:active:where(:not(:disabled):not([aria-disabled="true"])) { background: var(--student-surface-muted); }
 .student-topic-choices > .student-topic-row:first-child { border-radius: 15px 15px 0 0; }
 .student-topic-choices > .student-topic-row:last-child { border-radius: 0 0 15px 15px; }
 .student-topic-choices > .student-topic-row + .student-topic-row { border-top: 1px solid var(--student-border); }
 .student-topic-row { display: flex; align-items: center; gap: 16px; min-height: 64px; padding: 16px; border: 1px solid var(--student-border); border-radius: 16px; background: var(--student-surface); color: var(--student-primary); text-decoration: none; }
-.student-topic-row:hover { background: var(--student-surface-muted); border-color: var(--student-border-hover); }
+@media (hover: hover) and (pointer: fine) {
+  .student-topic-row:hover { background: var(--student-surface-muted); border-color: var(--student-border-hover); }
+}
+.student-topic-row:active:where(:not(:disabled):not([aria-disabled="true"])) { background: var(--student-surface-muted); border-color: var(--student-border-hover); }
 .student-topic-number { flex: none; min-width: 24px; color: var(--student-text-muted); font-size: 14px; font-weight: 650; font-variant-numeric: tabular-nums; }
 .student-topic-text { display: grid; flex: 1; gap: 2px; min-width: 0; }
 .student-topic-text > b { font-size: 16px; font-weight: 650; line-height: 1.35; overflow-wrap: anywhere; }

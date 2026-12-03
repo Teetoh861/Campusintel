@@ -260,7 +260,7 @@ select is(
 
 select is(
   (select count(*)::int from public.course_applicability),
-  288,
+  289,
   'authenticated students can read institutional applicability'
 );
 

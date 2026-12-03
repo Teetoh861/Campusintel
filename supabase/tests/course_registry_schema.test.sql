@@ -349,8 +349,8 @@ select is(
 
 select is(
   (select count(*)::int from public.course_applicability),
-  288,
-  'the BUA correction replaces two mappings with five, the 300 Level courses add twelve, the Finance 300 Level courses nine, and all faculty-wide GST tuples are preserved'
+  289,
+  'the BUA correction replaces two mappings with five, the 300 Level courses add twelve, Finance 300 Level adds nine, Finance 200 Level adds LAG-ACS213, and all faculty-wide GST tuples are preserved'
 );
 
 select is(
@@ -442,12 +442,12 @@ select is(
     'actuarial-science=31',
     'business-administration=41',
     'ehrm=32',
-    'finance=40',
+    'finance=41',
     'insurance=40',
     'procurement=40',
     'taxation=35'
   ]::text[],
-  'department totals preserve the six prior sections, add the v1.1 source rows and the owner''s 300 Level First Semester rows for Insurance (10) and Taxation (2) (20261129102000) and Finance (9) (20261129113000)'
+  'department totals preserve the six prior sections, add the v1.1 source rows and the owner''s 300 Level First Semester rows for Insurance (10) and Taxation (2) (20261129102000) and Finance (9) (20261129113000), plus Finance 200 Level LAG-ACS213 (20261203100000)'
 );
 
 select is(
@@ -640,8 +640,8 @@ select is(
       on institutional_courses.id = course_applicability.institutional_course_id
     where institutional_courses.repository_course_id is not null
   ),
-  168,
-  'the approved links expose existing mappings without adding applicability: 45 before, plus 58 for the nineteen official banks, 2 for the course a study guide created, 9 for the nine Ready Materials batch 2 banks, 30 for the twenty-seven courses of Ready Materials batch 3 and the follow-up pack, 1 for TAX-CM313 on Taxation 300 Level, 20 for the twenty courses of Ready Materials batches 5 and 6, 2 for BUA313 and LAG-EHR215 of the final pack, and 1 for ACS-CM207, ACS207''s copy (1 Dec 2026)'
+  169,
+  'the approved links and Finance 200 Level LAG-ACS213 expose mappings: 45 before, plus 58 for the nineteen official banks, 2 for the course a study guide created, 9 for the nine Ready Materials batch 2 banks, 30 for the twenty-seven courses of Ready Materials batch 3 and the follow-up pack, 1 for TAX-CM313 on Taxation 300 Level, 20 for the twenty courses of Ready Materials batches 5 and 6, 2 for BUA313 and LAG-EHR215 of the final pack, 1 for ACS-CM207, ACS207''s copy (1 Dec 2026), and 1 for Finance 200 Level LAG-ACS213 (3 Dec 2026)'
 );
 
 select is(
