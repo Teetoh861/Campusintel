@@ -38,7 +38,7 @@ export function CoursePicker({ repositories, institutional, selectedCourseId, bu
           <div className="mt-2 space-y-2">{matchingRepositories.map(course => (
             <button key={course.id} type="button" disabled={busy} onClick={() => onOpen(course.id)}
               aria-pressed={selectedCourseId === course.id}
-              className="w-full rounded-lg border border-slate-200 p-3 text-left hover:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-700 disabled:opacity-60 aria-pressed:border-blue-700 aria-pressed:bg-blue-50">
+              className="w-full rounded-lg border border-slate-200 p-3 text-left hover:border-blue-400 enabled:active:[&:not([aria-pressed=true])]:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-700 disabled:opacity-60 aria-pressed:border-blue-700 aria-pressed:bg-blue-50">
               <span className="block font-medium text-slate-900">{course.content_key}</span>
               <span className="text-xs text-slate-600">{course.is_shared === true ? 'Shared/general content' : course.is_shared === false ? 'Course-specific content' : 'Classification unresolved'}</span>
             </button>
@@ -48,7 +48,7 @@ export function CoursePicker({ repositories, institutional, selectedCourseId, bu
           <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-500">Linked institutional courses · {linked.length}</h3>
           <div className="mt-2 space-y-2">{linked.map(course => (
             <button key={course.id} type="button" disabled={busy} onClick={() => { if (course.repository_course_id) onOpen(course.repository_course_id) }}
-              className="w-full rounded-lg border border-slate-200 p-3 text-left hover:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-700 disabled:opacity-60">
+              className="w-full rounded-lg border border-slate-200 p-3 text-left hover:border-blue-400 enabled:active:[&:not([aria-pressed=true])]:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-700 disabled:opacity-60">
               <span className="block font-medium text-slate-900">{course.course_code} · {course.display_title}</span>
               <span className="text-xs text-slate-600">Linked to {repositoryById.get(course.repository_course_id ?? '')?.content_key ?? 'an unavailable repository identity'}</span>
             </button>
@@ -61,7 +61,7 @@ export function CoursePicker({ repositories, institutional, selectedCourseId, bu
               <p className="font-medium text-slate-900">{course.course_code} · {course.display_title}</p>
               <p className="text-xs text-slate-600">Institutional catalogue only</p>
               <button type="button" disabled={busy} onClick={() => onProvision(course)}
-                className="mt-2 rounded-md bg-blue-900 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:ring-offset-2 disabled:opacity-60">
+                className="mt-2 rounded-md bg-blue-900 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-800 enabled:active:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:ring-offset-2 disabled:opacity-60">
                 Create repository identity
               </button>
             </div>

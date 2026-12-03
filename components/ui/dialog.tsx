@@ -48,7 +48,7 @@ const DialogContent = React.forwardRef<
           Keyboard focus draws a 2px outline in the shared student-focus token (defined on :root in app/globals.css);
           the shadcn ring tokens have no definition in the loaded stylesheets and rendered nothing. The outline sits
           inside the box, so consumers that clip overflow (CommandDialog) still show the whole indicator. */}
-      <DialogPrimitive.Close className="absolute right-0.5 top-0.5 inline-flex h-11 w-11 items-center justify-center rounded-sm opacity-70 transition-opacity hover:opacity-100 focus-visible:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-student-focus disabled:pointer-events-none data-[state=open]:bg-accent data-[state=open]:text-muted-foreground">
+      <DialogPrimitive.Close className="absolute right-0.5 top-0.5 inline-flex h-11 w-11 items-center justify-center rounded-sm opacity-70 transition-opacity hover:opacity-100 active:opacity-100 focus-visible:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-student-focus disabled:pointer-events-none data-[state=open]:bg-accent data-[state=open]:text-muted-foreground">
         <X className="h-4 w-4" />
         <span className="sr-only">Close</span>
       </DialogPrimitive.Close>

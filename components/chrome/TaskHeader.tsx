@@ -20,7 +20,7 @@ export function TaskHeader({ title, description, label, count, meta, crumbs }: P
         {crumbs.map((crumb, index) => <span key={crumb.label} className="inline-flex items-center gap-2">
           {index > 0 && <span aria-hidden="true">/</span>}
           {crumb.href ? <Link href={crumb.href}
-            className="inline-flex min-h-11 items-center rounded-ci-btn-sm hover:text-student-navigation-text focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-student-focus-inverse">
+            className="inline-flex min-h-11 items-center rounded-ci-btn-sm hover:text-student-navigation-text active:text-student-navigation-text focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-student-focus-inverse">
             {crumb.label}
           </Link> : <span aria-current="page">{crumb.label}</span>}
         </span>)}

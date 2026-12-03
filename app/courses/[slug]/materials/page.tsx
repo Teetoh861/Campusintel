@@ -73,13 +73,13 @@ async function CourseMaterials({ slug }: { slug: string }): Promise<ReactElement
             className="mb-9 flex flex-wrap items-center gap-[10px] text-[13.5px] font-medium text-ci-blue-200"
             aria-label="Breadcrumb"
           >
-            <Link href={STUDENT_DESTINATIONS.dashboard.href} className="transition-colors hover:text-white">{STUDENT_DESTINATIONS.dashboard.label}</Link>
+            <Link href={STUDENT_DESTINATIONS.dashboard.href} className="transition-colors hover:text-white active:text-white">{STUDENT_DESTINATIONS.dashboard.label}</Link>
             <span className="text-white/35">/</span>
-            <Link href={STUDENT_DESTINATIONS.courses.href} className="transition-colors hover:text-white">{STUDENT_DESTINATIONS.courses.label}</Link>
+            <Link href={STUDENT_DESTINATIONS.courses.href} className="transition-colors hover:text-white active:text-white">{STUDENT_DESTINATIONS.courses.label}</Link>
             <span className="text-white/35">/</span>
             <Link
               href={`${STUDENT_DESTINATIONS.courses.href}/${route.slug}`}
-              className="transition-colors hover:text-white"
+              className="transition-colors hover:text-white active:text-white"
             >
               {name}
             </Link>

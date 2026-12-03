@@ -55,7 +55,7 @@ export function Nav({ variant = 'blue' }: Props): ReactElement {
       className={cx(
         'student-nav-link inline-flex min-h-11 items-center rounded-ci-btn-sm px-2 text-[14px] font-semibold transition-colors',
         active ? 'bg-student-navigation-current text-student-navigation-text' :
-          'text-student-navigation-text-muted hover:bg-student-navigation-hover hover:text-student-navigation-text',
+          'text-student-navigation-text-muted hover:bg-student-navigation-hover hover:text-student-navigation-text active:bg-student-navigation-hover active:text-student-navigation-text',
         FOCUS_ON_BLUE,
       )}
     >
@@ -73,7 +73,7 @@ export function Nav({ variant = 'blue' }: Props): ReactElement {
       className={cx(
         'student-nav-row flex min-h-12 items-center rounded-ci-btn-sm px-3 text-[16px] font-semibold transition-colors',
         active ? 'bg-student-brand-surface text-student-primary' :
-          'text-student-text hover:bg-student-surface-muted',
+          'text-student-text hover:bg-student-surface-muted active:bg-student-surface-muted',
         FOCUS_ON_PAPER,
       )}
       onClick={close}
@@ -104,7 +104,7 @@ export function Nav({ variant = 'blue' }: Props): ReactElement {
             </div>}
 
             {signedIn && <SheetTrigger asChild><button type="button"
-              className={cx('ml-auto inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-ci-btn-sm border border-student-navigation-divider hover:bg-student-navigation-hover desktop:hidden',
+              className={cx('ml-auto inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-ci-btn-sm border border-student-navigation-divider hover:bg-student-navigation-hover active:bg-student-navigation-hover desktop:hidden',
                 FOCUS_ON_BLUE)}
               aria-label="Open menu"
             >
@@ -120,7 +120,7 @@ export function Nav({ variant = 'blue' }: Props): ReactElement {
       {signedIn && <SheetContent side="right"
         className="z-[80] h-dvh w-full max-w-sm overflow-y-auto overscroll-contain border-student-border bg-student-surface px-5 py-6 text-student-text shadow-ci-card"
         overlayClassName="z-[70] bg-student-scrim"
-        closeClassName={cx('right-3 top-3 flex h-11 w-11 items-center justify-center rounded-ci-btn-sm text-student-primary opacity-100 hover:bg-student-brand-surface focus:ring-0', studentFocusControl)}>
+        closeClassName={cx('right-3 top-3 flex h-11 w-11 items-center justify-center rounded-ci-btn-sm text-student-primary opacity-100 hover:bg-student-brand-surface active:bg-student-brand-surface focus:ring-0', studentFocusControl)}>
         <SheetTitle className="pr-12 text-xl font-bold text-student-text-primary">Menu</SheetTitle>
         <SheetDescription className="sr-only">Your pages and profile.</SheetDescription>
         <div className="mt-6">
