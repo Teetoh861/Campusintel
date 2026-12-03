@@ -240,7 +240,7 @@ export function OverviewSection({ overview }: { overview: ManagedOverview; numbe
     {examFocus.length > 0 && <div className="student-detail-group">
       <h3>Exam focus</h3>
       <ol className="student-detail-numbered student-surface">
-        {examFocus.map((line, index) => <li key={index}><span>{pad2(index + 1)}</span><p className="student-detail-strong">{line}</p></li>)}
+        {examFocus.map((line, index) => <li key={index}><span>{pad2(index + 1)}</span><p className="student-detail-prose">{line}</p></li>)}
       </ol>
     </div>}
     {formulaSheet.length > 0 && <div className="student-detail-group">

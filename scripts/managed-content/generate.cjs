@@ -12,6 +12,7 @@ const { NOTE_ORDER_MIGRATION, noteOrderSql } = require('./seeded-note-order.cjs'
 const { OWNER_RULE_ACTOR, OWNER_RULE_MIGRATION, PRACTICE_RETIRED, ROLLED_BACK_FOR_TEST, copiesRolledBackForTest, laterRolledBackForTest,
   ownerRuleOutputs, pendingAfterRollback, revisionsRolledBackForTest } = require('./owner-rule.cjs')
 const { contentLayers } = require('./layers.cjs')
+const batch8 = require('./ins-cm201-2dec.cjs')
 const { GUIDE_UPDATES_ROLLED_BACK, guideUpdateOutputs } = require('./guide-updates.cjs')
 const { replacementOutputs, replacementsRolledBackForTest } = require('./guide-replacements.cjs')
 const { OFFICIAL_COURSES } = require('./official-banks/decisions.cjs')
@@ -543,16 +544,28 @@ checkManifest()
 // Every layer, and what every course publishes after every migration (`after`), computed once: the parity test, the owner
 // sources check and the build-time study module read it. `later`: the bank imports after the copies (Ready Materials
 // batch 2), new courses and a replacement, with the guides after the owner content rule (`laterGuides`).
+const layers = contentLayers(buildManifest())
 const { manifest, plans, copies, later, revisions, allGuides, guides, guideCopies, laterGuideCopies, rule, after: guidesAfter,
   noteRevision, guidesNow, laterGuidesNow, guideCopiesNow, laterGuideCopiesNow, updates, replacements, finalPack,
-  pack1Dec } = contentLayers(buildManifest())
+  pack1Dec } = layers
 // The owner's theory packs (final pack, 30 Nov 2026), then her pack of 1 Dec 2026's, the last layers: what every course
 // publishes after every migration.
 const theory = theoryPlan([...plans, ...copies, ...later])
 const theory1Dec = theory1DecPlan([...plans, ...copies, ...later], theory)
-const after = publishedWithTheory1Dec(publishedWithTheory(guidesAfter, theory), theory1Dec)
-checkOwnerSources(after, [...plans, ...copies, ...later], [...guidesNow, ...guideCopiesNow, ...laterGuideCopiesNow, ...laterGuidesNow],
-  loadSource().courses, theory, theory1Dec)
+const beforeBatch8 = publishedWithTheory1Dec(publishedWithTheory(guidesAfter, theory), theory1Dec)
+const replacement = batch8.replacementPlan(layers, beforeBatch8)
+const after = batch8.publishedWithReplacement(beforeBatch8, replacement)
+const nowGuides = [...guidesNow, ...guideCopiesNow, ...laterGuideCopiesNow, ...laterGuidesNow].map(guide => {
+  if (guide.courseId !== replacement.courseId) return guide
+  const byId = new Map(replacement.guide.items.map(item => [item.itemId, item.after]))
+  return { ...guide, notes: guide.notes.map(note => ({ ...note, payload: byId.get(note.itemId) })),
+    overviewText: byId.get(guide.overview.itemId).body,
+    overview: { ...guide.overview, after: byId.get(guide.overview.itemId) } }
+})
+const allowedTheory = { courses: [...theory1Dec.courses, { courseId: replacement.courseId,
+  items: replacement.theory.items.filter(item => !item.base).map(item => ({ ...item, payload: item.after })) }],
+  revisions: [...theory1Dec.revisions, ...replacement.theory.items.filter(item => item.base)] }
+checkOwnerSources(after, [...plans, ...copies, ...later], nowGuides, loadSource().courses, theory, allowedTheory)
 // A test of the owner content rule, or of a layer before it, rolls the copies back first: the rule refuses otherwise.
 const copiesRolledBack = copiesRolledBackForTest(copies, guideCopies)
 // A test of a layer before a later import it trips on rolls that import back first: a replacement (and a revision of it),
@@ -597,7 +610,7 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
   // FIN-CM101's revisions relinked.
   ...bankOutputs(manifest, [...plans, ...copies, ...later], { rollbacks: [...pack1DecRolledBack, THEORY_ROLLED_BACK,
     FINAL_PACK_GUIDES_ROLLED_BACK, replacementsRolledBack].filter(Boolean),
-    pending: new Map([...finalPack.items, ...pack1Dec.items].filter(item => item.kind === 'note').map(item => [item.itemId, item.base + 1])) }),
+    pending: new Map([...finalPack.items, ...pack1Dec.items, ...replacement.guide.items].filter(item => item.kind === 'note').map(item => [item.itemId, item.base + 1])) }),
   [path.join(MIGRATIONS, OVERVIEW_MIGRATION), overviewMigrationSql(manifest.actor, revisions)],
   systemMigrationOutput(overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR])),
   // The guide imports' test rolls the v2 bank revisions, the guide updates, the later imports, the copies and the owner
@@ -607,8 +620,8 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
     laterRolledBack, copiesRolledBack, ROLLED_BACK_FOR_TEST].filter(Boolean),
     pending: new Map([...pendingAfterRollback(rule), ...updates.filter(item => item.kind === 'course_overview').map(item => [item.itemId, 2]),
       ...replacements.filter(plan => plan.overview).map(plan => [plan.overview.itemId, plan.overview.beforeRevision + 1]),
-      ...[...finalPack.items, ...pack1Dec.items].filter(item => item.kind === 'course_overview').map(item => [item.itemId, item.base + 1])]),
-    pendingNotes: noteRevision }),
+      ...[...finalPack.items, ...pack1Dec.items, ...replacement.guide.items].filter(item => item.kind === 'course_overview').map(item => [item.itemId, item.base + 1])]),
+    pendingNotes: new Map([...noteRevision, ...replacement.guide.items.filter(i => i.kind === 'note').map(i => [i.itemId, i.base + 1])]) }),
   ...[...guideCopies, ...laterGuideCopies].map(plan => [path.join(MIGRATIONS, plan.migration), guideMigrationSql(plan)]),
   ...(copies.length ? [[COPIES_TEST_PATH, copiesTestSql(manifest, [...copies, ...later.filter(plan => plan.copyOf && !plan.revises)],
     [...guideCopiesNow, ...laterGuideCopiesNow], [...plans, ...copies, ...later], [...guidesNow, ...laterGuidesNow], rule,
@@ -619,7 +632,7 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
   // revision as its current one.
   ...guideUpdateOutputs(updates, OWNER_RULE_MIGRATION, [...pack1DecRolledBack, THEORY_ROLLED_BACK, FINAL_PACK_GUIDES_ROLLED_BACK,
     replacementsRolledBack, revisionsRolledBack].filter(Boolean),
-    new Map(updates.filter(item => (noteRevision.get(item.itemId) ?? 2) > 2).map(item => [item.itemId, noteRevision.get(item.itemId)]))),
+    new Map([...updates.filter(item => (noteRevision.get(item.itemId) ?? 2) > 2).map(item => [item.itemId, noteRevision.get(item.itemId)]), ...replacement.guide.items.filter(i => updates.some(u => u.itemId === i.itemId)).map(i => [i.itemId, i.base + 1])])),
   [path.join(MIGRATIONS, NOTE_ORDER_MIGRATION), noteOrderSql(manifest)],
   // The rule's test reads the overview the final pack publishes on a course the rule emptied (LAG-BUA221's) at that layer's
   // revision, which its rollback leaves as the current one.
@@ -636,14 +649,20 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
   ...finalPackGuideOutputs(finalPack, { rollbacks: [...pack1DecRolledBack, THEORY_ROLLED_BACK], clean: finalPack.clean,
     relinks: finalPack.relinks, updated: finalPack.updated, emptied: emptiedGuides,
     overviewFunctions: overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR, OWNER_RULE_ACTOR, FINAL_PACK_GUIDE_ACTOR]),
-    later: pack1Dec.again }),
+    later: new Map([...pack1Dec.again, ...replacement.guide.items.filter(item => finalPack.items.some(old => old.itemId === item.itemId)).map(item => [item.itemId, item.base + 1])]) }),
   ...theoryOutputs(theory, { rollbacks: [PACK_1DEC_THEORY_ROLLED_BACK],
-    later: new Map(theory1Dec.revisions.map(row => [row.itemId, row.base + 1])) }),
+    later: new Map([...theory1Dec.revisions, ...replacement.theory.items.filter(item => item.base)].map(row => [row.itemId, row.base + 1])) }),
   // Her pack of 1 Dec 2026: her changes to guides on the site (after her theory of that day is rolled back in their test),
   // and her theory, with ACS-CM207's copy of ACS207's.
   ...pack1DecGuideOutputs(pack1Dec, { rollbacks: [PACK_1DEC_THEORY_ROLLED_BACK], clean: pack1Dec.clean, relinks: pack1Dec.relinks,
     rerunRelinks: pack1Dec.rerunRelinks, updated: pack1Dec.updated, finalPack }),
-  ...theory1DecOutputs(theory1Dec)]
+  ...theory1DecOutputs(theory1Dec), ...batch8.outputs(replacement, layers)]
+// Earlier-layer tests first undo this pack inside their transaction. Historical migrations remain byte-identical.
+for (const output of outputs) {
+  if (output[0].includes('/supabase/tests/') && output[0] !== TEST_PATH && !output[0].endsWith('/ins_cm201_2dec.test.sql')) {
+    output[1] = output[1].replace('select no_plan();', 'select no_plan();\n' + batch8.ROLLBACKS)
+  }
+}
 if (process.argv[2] === '--check') {
   for (const [filename, generated] of outputs) {
     assert.ok(fs.existsSync(filename), `${path.relative(ROOT, filename)} is missing; regenerate from source`)

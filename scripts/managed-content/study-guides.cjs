@@ -26,6 +26,9 @@ const FINAL_PACK_SUPERSEDED_DIR = path.join(GUIDE_DIR, FINAL_PACK_SUPERSEDED)
 // The files the owner's pack of 1 Dec 2026 replaced, as they were the day before (study-guides/pack-1dec.cjs).
 const PACK_1DEC_SUPERSEDED = 'superseded-2026-12-01'
 const PACK_1DEC_SUPERSEDED_DIR = path.join(GUIDE_DIR, PACK_1DEC_SUPERSEDED)
+const PACK_2DEC_SUPERSEDED = 'superseded-2026-12-02'
+const PACK_2DEC_SUPERSEDED_DIR = path.join(GUIDE_DIR, PACK_2DEC_SUPERSEDED)
+const PACK_2DEC_UPDATES = { 'INS-CM201': Array.from({ length: 9 }, (_, n) => `T${n}.md`) }
 /** The files of a course's guide that a later guide replaced whole, which its import read: null when none did. */
 const replacedFiles = code => GUIDE_REPLACEMENTS.find(entry => entry.code === code && !entry.copyOf)?.superseded ?? null
 const MANIFEST_PATH = path.join(GUIDE_DIR, 'manifest.json')
@@ -107,11 +110,13 @@ function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersede
   assert.deepEqual(committed, { algorithm: 'sha256', files: sourceDigests(dir),
     ...(fs.existsSync(supersededDir) ? { superseded: sourceDigests(supersededDir) } : {}),
     ...(fs.existsSync(finalPackDir) ? { [FINAL_PACK_SUPERSEDED]: sourceDigests(finalPackDir) } : {}),
-    ...(fs.existsSync(pack1DecDir) ? { [PACK_1DEC_SUPERSEDED]: sourceDigests(pack1DecDir) } : {}) },
+    ...(fs.existsSync(pack1DecDir) ? { [PACK_1DEC_SUPERSEDED]: sourceDigests(pack1DecDir) } : {}),
+    [PACK_2DEC_SUPERSEDED]: sourceDigests(PACK_2DEC_SUPERSEDED_DIR) },
     'study guide sources differ from scripts/managed-content/study-guides/manifest.json')
   // Each pack's superseded files are exactly the files it names, each different from the file that replaced it: her file
   // of the next pack that changes it, or her current file.
-  const packs = [[FINAL_PACK_SUPERSEDED, FINAL_PACK_UPDATES], [PACK_1DEC_SUPERSEDED, PACK_1DEC_UPDATES]]
+  const packs = [[FINAL_PACK_SUPERSEDED, FINAL_PACK_UPDATES], [PACK_1DEC_SUPERSEDED, PACK_1DEC_UPDATES],
+    [PACK_2DEC_SUPERSEDED, PACK_2DEC_UPDATES]]
   packs.forEach(([folder, updates], index) => {
     const replaced = committed[folder] ?? {}
     assert.deepEqual(Object.keys(replaced).sort(), Object.entries(updates)
@@ -144,12 +149,13 @@ function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersede
  *  superseded-2026-11-30/ as it was the day before, and one her pack of 1 Dec replaced (study-guides/pack-1dec.cjs) in
  *  superseded-2026-12-01/ as it was the day before that pack. */
 function guideFile(code, name, imported) {
-  assert.ok([true, false, '2026-11-30', 'current'].includes(imported), `${code}/${name}: which version of the file`)
+  assert.ok([true, false, '2026-11-30', '2026-12-01', 'current'].includes(imported), `${code}/${name}: which version of the file`)
   const replaced = imported === true && (GUIDE_UPDATES[code]?.includes(name) || replacedFiles(code)?.includes(name))
   const finalPack = (imported === true || imported === false) && FINAL_PACK_UPDATES[code]?.includes(name)
-  const pack1Dec = imported !== 'current' && PACK_1DEC_UPDATES[code]?.includes(name)
+  const pack1Dec = imported !== 'current' && imported !== '2026-12-01' && PACK_1DEC_UPDATES[code]?.includes(name)
+  const pack2Dec = imported !== 'current' && PACK_2DEC_UPDATES[code]?.includes(name)
   return fs.readFileSync(path.join(replaced ? SUPERSEDED_DIR : finalPack ? FINAL_PACK_SUPERSEDED_DIR
-    : pack1Dec ? PACK_1DEC_SUPERSEDED_DIR : SOURCE_DIR, code, name), 'utf8')
+    : pack1Dec ? PACK_1DEC_SUPERSEDED_DIR : pack2Dec ? PACK_2DEC_SUPERSEDED_DIR : SOURCE_DIR, code, name), 'utf8')
 }
 
 /** A guide's cover and topics, as its import read them, with `imported` false as its files were before the final pack, with

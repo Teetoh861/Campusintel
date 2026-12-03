@@ -4,6 +4,8 @@
 -- the course exactly as it was, and the guide applies again.
 begin;
 select no_plan();
+select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', 'the theory practice of 2 Dec 2026 (20261202140000) rolled back for this test');
+select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', 'the guide updates of 2 Dec 2026 (20261202130000) rolled back for this test');
 
 -- The owner content rule (20261122120000) withdraws the guide's theory questions and publishes the overview's revision
 -- four. It is rolled back here, inside this test's transaction, so the course stands as the guide left it. Its revision

@@ -3,6 +3,8 @@
 -- nothing; a setting someone else wrote is refused; rollback removes the setting, and it applies again.
 begin;
 select no_plan();
+select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', '2 Dec INS-CM201 theory rolled back for this earlier-layer test');
+select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', '2 Dec INS-CM201 guide rolled back for this earlier-layer test');
 
 select is((select count(*)::integer from private.campus_bot_courses b join public.courses c on c.id = b.course_id
   where b.calculation and c.content_key in ('economics-insurance-acs-cm207')), 1, 'ACS-CM207 is a calculation course');

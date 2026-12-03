@@ -7,6 +7,8 @@
 -- finish_campus_bot_chat as the server reports it. Everything rolls back.
 begin;
 select no_plan();
+select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', 'the theory practice of 2 Dec 2026 (20261202140000) rolled back for this test');
+select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', 'the guide updates of 2 Dec 2026 (20261202130000) rolled back for this test');
 
 -- These legacy behavior scenarios use their original scale; launch defaults are asserted in launch_batch_2.test.sql.
 -- Keep the multi-request/overrun fixtures independent of later owner changes to live budgets.

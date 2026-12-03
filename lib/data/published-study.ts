@@ -57,7 +57,7 @@ export const PUBLISHED_STUDY: Readonly<Record<string, { readonly notes: number; 
   "labour-administration-inspection": { notes: 13, cbt: 147, theory: 38 },
   "labour-history": { notes: 6, cbt: 112, theory: 0 },
   "law-banking": { notes: 10, cbt: 128, theory: 29 },
-  "law-tort": { notes: 8, cbt: 111, theory: 24 },
+  "law-tort": { notes: 8, cbt: 111, theory: 31 },
   "leadership-governance": { notes: 8, cbt: 688, theory: 0 },
   "legal-methods-1": { notes: 9, cbt: 651, theory: 33 },
   "liability-insurance": { notes: 12, cbt: 140, theory: 32 },

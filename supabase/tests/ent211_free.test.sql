@@ -3,6 +3,8 @@
 -- department reads its notes; a rerun changes nothing; rollback locks it again, and it applies again.
 begin;
 select no_plan();
+select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', '2 Dec INS-CM201 theory rolled back for this earlier-layer test');
+select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', '2 Dec INS-CM201 guide rolled back for this earlier-layer test');
 
 select is((select array_agg(course_code order by course_code) from public.institutional_courses where is_free), array['ENT211', 'GST102', 'GST111', 'GST112', 'GST212']::text[],
   'ENT211 is free, with the GST courses, and nothing else is');

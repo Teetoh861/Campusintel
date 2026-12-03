@@ -5,6 +5,8 @@
 -- before, deleting nothing; and the guide applies again, reusing what it wrote.
 begin;
 select no_plan();
+select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', '2 Dec INS-CM201 theory rolled back for this earlier-layer test');
+select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', '2 Dec INS-CM201 guide rolled back for this earlier-layer test');
 
 -- What the migrations after the guides changed is rolled back first, so the courses stand as the guides left them.
 select is(private.theory_practice_1dec_pack('rollback'), 'rolled-back', 'the theory practice of 1 Dec 2026 (20261201140000) rolled back for this test');
@@ -2076,8 +2078,8 @@ select is((select count(*)::integer from public.managed_content_items a join pub
   where a.course_id = '8c7a2c13-6461-5530-9b48-510705b72906'::uuid and a.kind = 'model_answer' and a.published_parent_revision = q.published_revision
     and a.source_key = replace(q.source_key, 'guide-theory', 'guide-answer')), 0, 'INS-CM201: and there is no answer');
 select is((select count(*)::integer from public.managed_content_items where course_id = '8c7a2c13-6461-5530-9b48-510705b72906'::uuid and created_by = '00000000-0000-4000-8000-000000000045'
-  and (current_revision = 1 or (id = any (array['480a3475-9151-57c4-b7c4-a80810b48b39', 'c4bd0cfe-e9e1-514f-93c3-7b1c64213659', 'd24413f2-a8e6-5dc2-9c21-273a6d0f469a', 'c4a627de-426f-51b1-9606-67ddd9f7f240']::uuid[]) and current_revision = 2)) and approved_revision = 1 and published_revision = 1), 9, 'INS-CM201: every guide item is published at revision one, with the import as its author');
-select is(pg_temp.pointers('c4a627de-426f-51b1-9606-67ddd9f7f240'::uuid), '[1, 2, 1]'::jsonb, 'INS-CM201: a new overview is published at revision one');
+  and (current_revision = 1 or (id = any (array['cb28bd58-de81-58e2-907a-ecdf2ed74e06', 'ac1d36ed-3819-53a8-b05d-804cf12586cd', 'dc7d7184-083b-54f7-93ad-daede1ddedb7', 'f5072d67-02fc-51f1-9efd-34538106c014', '79665186-bc97-5f9c-a5fa-03c8fd33782c']::uuid[]) and current_revision = 2) or (id = any (array['480a3475-9151-57c4-b7c4-a80810b48b39', 'c4bd0cfe-e9e1-514f-93c3-7b1c64213659', 'd24413f2-a8e6-5dc2-9c21-273a6d0f469a', 'c4a627de-426f-51b1-9606-67ddd9f7f240']::uuid[]) and current_revision = 3)) and approved_revision = 1 and published_revision = 1), 9, 'INS-CM201: every guide item is published at revision one, with the import as its author');
+select is(pg_temp.pointers('c4a627de-426f-51b1-9606-67ddd9f7f240'::uuid), '[1, 3, 1]'::jsonb, 'INS-CM201: a new overview is published at revision one');
 select is(pg_temp.payload('c4a627de-426f-51b1-9606-67ddd9f7f240'::uuid), $expected${"title":"Law of Tort","body":"The exam is mostly objective (CBT). Be ready for some theory questions too, where you define, list and explain.","outcomes":["Define a tort, trace its history, distinguish it from crime and contract, and explain the general defences.","Explain the elements of assault, battery, false imprisonment and intentional infliction of harm, and their defences.","Explain trespass to land and to chattels, the remedies for trespass, and the defences of licence, necessity and authority.","Distinguish conversion and detinue from trespass to chattels and state their remedies and defences.","Explain the duty of care in negligence and the standard of care expected of ordinary people and professionals.","Apply the rules on causation, res ipsa loquitur, nervous shock and the defences to negligence.","Apply contributory negligence, the types of damages, remoteness of damage and mitigation of loss.","Explain the duty owed by occupiers to visitors and trespassers under the common law and Nigerian statute."],"assessment":["Continuous assessment (tests and assignments): 30 to 40 marks.","Final exam: 60 to 70 marks, lasting 2 to 3 hours.","You need at least 65% lecture attendance to sit the exam."]}$expected$::jsonb,
   'INS-CM201: the overview: the official title, the examinable line as its text, the outcomes and the rest of how the course is assessed');
 select is((select count(*)::integer from public.managed_content_items where course_id = '8c7a2c13-6461-5530-9b48-510705b72906'::uuid and kind = 'course_overview'), 1, 'INS-CM201: one overview');
@@ -2117,8 +2119,8 @@ select is(pg_temp.keys('8c7a2c13-6461-5530-9b48-510705b72906'::uuid, 'theory_que
 select is(pg_temp.keys('8c7a2c13-6461-5530-9b48-510705b72906'::uuid, 'model_answer'), array[]::text[], 'INS-CM201: after a rollback, exactly what the course published before: model answers');
 select is(pg_temp.keys('8c7a2c13-6461-5530-9b48-510705b72906'::uuid, 'rubric'), array[]::text[], 'INS-CM201: after a rollback, exactly what the course published before: rubrics');
 select is((select count(*)::integer from public.managed_content_items where course_id = '8c7a2c13-6461-5530-9b48-510705b72906'::uuid and created_by = '00000000-0000-4000-8000-000000000045'
-  and published_revision is null and (current_revision = 1 or (id = any (array['480a3475-9151-57c4-b7c4-a80810b48b39', 'c4bd0cfe-e9e1-514f-93c3-7b1c64213659', 'd24413f2-a8e6-5dc2-9c21-273a6d0f469a', 'c4a627de-426f-51b1-9606-67ddd9f7f240']::uuid[]) and current_revision = 2)) and approved_revision = 1), 9, 'INS-CM201: every guide item is unpublished, and none was deleted');
-select is(pg_temp.pointers('c4a627de-426f-51b1-9606-67ddd9f7f240'::uuid), '[null, 2, 1]'::jsonb, 'INS-CM201: the overview it created is unpublished and kept');
+  and published_revision is null and (current_revision = 1 or (id = any (array['cb28bd58-de81-58e2-907a-ecdf2ed74e06', 'ac1d36ed-3819-53a8-b05d-804cf12586cd', 'dc7d7184-083b-54f7-93ad-daede1ddedb7', 'f5072d67-02fc-51f1-9efd-34538106c014', '79665186-bc97-5f9c-a5fa-03c8fd33782c']::uuid[]) and current_revision = 2) or (id = any (array['480a3475-9151-57c4-b7c4-a80810b48b39', 'c4bd0cfe-e9e1-514f-93c3-7b1c64213659', 'd24413f2-a8e6-5dc2-9c21-273a6d0f469a', 'c4a627de-426f-51b1-9606-67ddd9f7f240']::uuid[]) and current_revision = 3)) and approved_revision = 1), 9, 'INS-CM201: every guide item is unpublished, and none was deleted');
+select is(pg_temp.pointers('c4a627de-426f-51b1-9606-67ddd9f7f240'::uuid), '[null, 3, 1]'::jsonb, 'INS-CM201: the overview it created is unpublished and kept');
 select is(private.study_guide('study_guide_ins_cm201', 'rollback'), 'unchanged', 'INS-CM201: a second rollback is unchanged');
 insert into snapshots values ('INS-CM201 rolled back', pg_temp.state('8c7a2c13-6461-5530-9b48-510705b72906'::uuid));
 savepoint edited_overview;
@@ -2146,7 +2148,7 @@ select is(pg_temp.keys('8c7a2c13-6461-5530-9b48-510705b72906'::uuid, 'model_answ
 select is(pg_temp.keys('8c7a2c13-6461-5530-9b48-510705b72906'::uuid, 'rubric'), array[]::text[], 'INS-CM201: applied again: rubrics');
 select is((select count(*)::integer from public.managed_content_revisions r join public.managed_content_items i on i.id = r.item_id
   where i.course_id = '8c7a2c13-6461-5530-9b48-510705b72906'::uuid and r.authored_by = '00000000-0000-4000-8000-000000000045'), 9, 'INS-CM201: no revision was written twice');
-select is(pg_temp.pointers('c4a627de-426f-51b1-9606-67ddd9f7f240'::uuid), '[1, 2, 1]'::jsonb,
+select is(pg_temp.pointers('c4a627de-426f-51b1-9606-67ddd9f7f240'::uuid), '[1, 3, 1]'::jsonb,
   'INS-CM201: the guide''s overview is published again');
 
 -- ---------------------------------------------------------------------------------------------------------------

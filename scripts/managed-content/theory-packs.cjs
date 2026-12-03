@@ -990,4 +990,4 @@ function theory1DecOutputs(plan) {
 
 module.exports = { PACK_1DEC_THEORY_ACTOR, PACK_1DEC_THEORY_MIGRATION, PACK_1DEC_THEORY_ROLLED_BACK, THEORY_ACTOR, THEORY_KINDS,
   THEORY_MIGRATION, THEORY_ROLLED_BACK, loadTheoryPacks, publishedWithTheory, publishedWithTheory1Dec, theory1DecOutputs,
-  theory1DecPlan, theoryOutputs, theoryPlan }
+  theory1DecPlan, theoryOutputs, theoryPlan, courseItems, courseStateSql }
