@@ -24,7 +24,10 @@
 /* unsave control appended into the locked card footer (JS) — quiet, mono */
 .course .bm-cf-right{display:flex;align-items:center;gap:14px;}
 .bm-unsave{font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--n-600);background:transparent;border:0;cursor:pointer;padding:6px 0;display:inline-flex;align-items:center;gap:6px;transition:color .14s;}
-.bm-unsave:hover{color:var(--r-700);}
+@media (hover: hover) and (pointer: fine) {
+  .bm-unsave:hover{color:var(--r-700);}
+}
+.bm-unsave:active:where(:not(:disabled):not([aria-disabled="true"])) {color:var(--r-700);}
 .bm-unsave .x{font-size:12px;}
 
 /* ============================================================
@@ -75,8 +78,14 @@
 .contact-row .cr-k{display:flex;align-items:center;gap:9px;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--n-600);}
 .contact-row .cr-v{font-family:var(--mono);font-size:clamp(17px,3.5vw,21px);font-weight:500;letter-spacing:.01em;color:var(--n-900);margin-top:9px;word-break:break-word;}
 .contact-row .cr-go{flex:none;font-family:var(--mono);font-size:12px;color:var(--n-500);transition:transform .14s,color .14s;}
-.contact-row:hover{background:var(--n-50);}
-.contact-row:hover .cr-go{color:var(--n-900);transform:translateX(3px);}
+@media (hover: hover) and (pointer: fine) {
+  .contact-row:hover{background:var(--n-50);}
+}
+.contact-row:active:where(:not(:disabled):not([aria-disabled="true"])) {background:var(--n-50);}
+@media (hover: hover) and (pointer: fine) {
+  .contact-row:hover .cr-go{color:var(--n-900);transform:translateX(3px);}
+}
+.contact-row:active:where(:not(:disabled):not([aria-disabled="true"])) .cr-go {color:var(--n-900);transform:translateX(3px);}
 /* the primary WhatsApp entry — the one teal signal */
 .contact-row.primary{padding:24px;margin:0 -24px;background:var(--t-50);border:1px solid var(--t-600);}
 .contact-row.primary .cr-k{color:var(--t-700);}

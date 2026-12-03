@@ -308,7 +308,12 @@ body {
     text-underline-offset: .18em;
   }
 
-  .student-link:hover {
+  @media (hover: hover) and (pointer: fine) {
+    .student-link:hover {
+      color: var(--student-primary);
+    }
+  }
+  .student-link:active:where(:not(:disabled):not([aria-disabled="true"])) {
     color: var(--student-primary);
   }
 

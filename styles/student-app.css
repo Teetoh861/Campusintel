@@ -58,7 +58,9 @@
 .student-course-row-locked { display: flex; align-items: flex-start; gap: 7px; color: var(--student-text-secondary); }
 .student-course-row-locked > svg { flex: none; margin-top: 2px; }
 .student-course-row-link { transition: background-color 140ms ease; }
-.student-course-row-link:hover { background: var(--student-surface-muted); }
+@media (hover: hover) and (pointer: fine) {
+  .student-course-row-link:hover { background: var(--student-surface-muted); }
+}
 .student-course-row-link:active { background: var(--student-brand-surface); }
 .student-register-request { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 16px; padding-inline: 8px; }
 .student-register-request > p { color: var(--student-text-muted); font-size: 14px; line-height: 1.4; }
@@ -163,7 +165,10 @@
 .student-status-rail[data-status='waitlist']::before { background: var(--student-primary); }
 .student-status-rail[data-status='unavailable']::before { background: transparent; box-shadow: inset 0 0 0 1.5px var(--student-text-muted); }
 .student-bookmark-toggle { display: inline-flex; align-items: center; justify-content: center; flex: none; gap: 8px; min-width: 44px; min-height: 44px; padding: 10px; border: 1px solid var(--student-border-strong); border-radius: 11px; background: var(--student-surface); color: var(--student-text-secondary); font-size: 15px; font-weight: 700; transition: background-color var(--student-motion-card), border-color var(--student-motion-card); }
-.student-bookmark-toggle:hover { background: var(--student-brand-surface); border-color: var(--student-border-hover); }
+@media (hover: hover) and (pointer: fine) {
+  .student-bookmark-toggle:hover { background: var(--student-brand-surface); border-color: var(--student-border-hover); }
+}
+.student-bookmark-toggle:active:where(:not(:disabled):not([aria-disabled="true"])) { background: var(--student-brand-surface); border-color: var(--student-border-hover); }
 .student-bookmark-toggle[data-tone='dark'] { background: transparent; border-color: var(--student-navigation-outline); color: var(--student-navigation-text); }
 .student-bookmark-toggle[aria-pressed='true'] { background: var(--student-brand-surface); border-color: var(--student-border-hover); color: var(--ci-brand-blue); }
 .student-bookmark-toggle:disabled { opacity: .65; cursor: wait; }
@@ -273,10 +278,12 @@
   .student-interactive-card,
   .dashboard-practice-action,
   .student-bookmark-toggle { transition: none; }
-  .student-interactive-card:hover,
   .student-interactive-card:active,
-  .dashboard-practice-action:hover,
   .dashboard-practice-action:active { transform: none; }
+  @media (hover: hover) and (pointer: fine) {
+    .student-interactive-card:hover,
+    .dashboard-practice-action:hover { transform: none; }
+  }
 }
 @media (forced-colors: active) {
   .student-focus-control:focus-visible,
@@ -374,7 +381,9 @@
   .student-detail-nav-label { display: block; margin-bottom: 12px; }
   .student-detail-nav > ol { display: grid; gap: 0; border-top: 1px solid var(--student-border); }
   .student-detail-rail .student-detail-nav-link { width: 100%; justify-content: flex-start; gap: 12px; padding-inline: 4px; border-color: transparent; border-bottom-color: var(--student-border); border-radius: 0; background: transparent; }
-  .student-detail-rail .student-detail-nav-link:hover { background: var(--student-brand-surface); }
+  @media (hover: hover) and (pointer: fine) {
+    .student-detail-rail .student-detail-nav-link:hover { background: var(--student-brand-surface); }
+  }
 }
 
 /* Practice / CBT — locked Practice primitives only; everything else is the shared Student App system. */
@@ -412,12 +421,18 @@ body:has([data-exam-open]) > footer { display: none; }
 .student-practice-position span { font-weight: 500; color: var(--student-text-muted); }
 .student-practice-prompt { margin: 12px 0 0; color: var(--student-primary); font-size: 19px; font-weight: 500; line-height: 1.5; overflow-wrap: anywhere; text-wrap: pretty; white-space: pre-line; }
 .student-practice-flag { display: inline-flex; flex: none; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border: 1px solid transparent; border-radius: 11px; background: none; color: var(--student-link); font-size: 14px; font-weight: 600; white-space: nowrap; cursor: pointer; }
-.student-practice-flag:hover { background: var(--student-surface-muted); }
+@media (hover: hover) and (pointer: fine) {
+  .student-practice-flag:hover { background: var(--student-surface-muted); }
+}
+.student-practice-flag:active:where(:not(:disabled):not([aria-disabled="true"])) { background: var(--student-surface-muted); }
 .student-practice-flag[aria-pressed='true'] { background: var(--student-brand-surface); border-color: var(--student-border-strong); color: var(--student-primary); font-weight: 700; }
 .student-practice-flag[aria-pressed='true'] > svg { fill: currentColor; }
 .student-practice-options { display: flex; flex-direction: column; gap: 10px; margin: 24px 0 0; padding: 0; border: 0; min-width: 0; }
 .student-practice-option { position: relative; display: flex; align-items: flex-start; gap: 14px; min-height: 56px; padding: 13px 12px 13px 14px; border: 1px solid var(--student-control-border); border-radius: 11px; background: var(--student-surface); cursor: pointer; }
-.student-practice-option:hover { background: var(--student-surface-muted); border-color: var(--student-border-hover); }
+@media (hover: hover) and (pointer: fine) {
+  .student-practice-option:hover { background: var(--student-surface-muted); border-color: var(--student-border-hover); }
+}
+.student-practice-option:active:where(:not(:disabled):not([aria-disabled="true"])) { background: var(--student-surface-muted); border-color: var(--student-border-hover); }
 .student-practice-option-mark { display: grid; flex: none; place-items: center; width: 30px; height: 30px; border: 1px solid var(--student-control-border); border-radius: 8px; background: var(--student-surface); color: var(--student-primary); font-size: 14px; font-weight: 650; line-height: 1; }
 .student-practice-option-text { flex: 1; min-width: 0; padding-top: 4px; color: var(--student-text-primary); font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; white-space: pre-line; }
 .student-practice-option-check { display: flex; flex: none; align-items: center; gap: 4px; padding-top: 5px; color: var(--student-primary); font-size: 13px; font-weight: 650; line-height: 1; visibility: hidden; }
@@ -437,7 +452,10 @@ body:has([data-exam-open]) > footer { display: none; }
 .student-practice-count { margin: 4px 0 16px; color: var(--student-text-muted); font-size: 13px; }
 .student-practice-nav { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 14px 8px; margin: 0; padding: 0 0 4px; list-style: none; }
 .student-practice-cell { position: relative; display: grid; place-items: center; width: 100%; height: 44px; padding: 0; border: 1px solid var(--student-control-border); border-radius: 10px; background: var(--student-surface); color: var(--student-text-primary); font-size: 15px; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; cursor: pointer; }
-.student-practice-cell:hover { background: var(--student-surface-muted); border-color: var(--student-border-hover); }
+@media (hover: hover) and (pointer: fine) {
+  .student-practice-cell:hover { background: var(--student-surface-muted); border-color: var(--student-border-hover); }
+}
+.student-practice-cell:active:where(:not(:disabled):not([aria-disabled="true"])) { background: var(--student-surface-muted); border-color: var(--student-border-hover); }
 .student-practice-cell[data-answered='true'] { background: var(--student-primary); border-color: var(--student-primary); color: var(--student-primary-text); }
 .student-practice-cell > svg { position: absolute; top: 3px; right: 3px; width: 12px; height: 12px; fill: currentColor; color: var(--student-primary); }
 .student-practice-cell[data-answered='true'] > svg { color: var(--student-primary-text); }
@@ -490,7 +508,10 @@ body:has([data-exam-open]) > footer { display: none; }
 .student-practice-review > li { border-top: 1px solid var(--student-border); }
 .student-practice-review-heading { margin: 0; }
 .student-practice-review-toggle { display: flex; flex-direction: column; gap: 8px; width: 100%; padding: 16px 12px 14px 16px; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
-.student-practice-review-toggle:hover { background: var(--student-surface-muted); }
+@media (hover: hover) and (pointer: fine) {
+  .student-practice-review-toggle:hover { background: var(--student-surface-muted); }
+}
+.student-practice-review-toggle:active:where(:not(:disabled):not([aria-disabled="true"])) { background: var(--student-surface-muted); }
 .student-practice-review-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
 .student-practice-status { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 650; line-height: 1.2; }
 .student-practice-status[data-status='correct'] { color: var(--student-success); }

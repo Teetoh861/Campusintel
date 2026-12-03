@@ -27,14 +27,14 @@ export function ContentList({ items, selectedId, busy, onSelect, onNew }: Props)
     <div className="flex flex-wrap items-center justify-between gap-3">
       <h3 id="content-list-heading" className="text-xl font-semibold text-blue-950">Managed content</h3>
       <button type="button" onClick={onNew} disabled={busy}
-        className="rounded-md bg-blue-900 px-3 py-2 text-sm font-medium text-white hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:ring-offset-2 disabled:opacity-60">
+        className="rounded-md bg-blue-900 px-3 py-2 text-sm font-medium text-white hover:bg-blue-800 enabled:active:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:ring-offset-2 disabled:opacity-60">
         New content
       </button>
     </div>
     {items.length === 0 ? <p className="mt-4 rounded-md bg-slate-50 p-4 text-sm text-slate-700">No managed content yet. Create a draft to begin.</p> :
       <ul className="mt-4 grid gap-2 sm:grid-cols-2">{items.map(item => <li key={item.item_id}>
         <button type="button" disabled={busy} aria-pressed={selectedId === item.item_id} onClick={() => onSelect(item)}
-          className="h-full w-full rounded-lg border border-slate-200 p-3 text-left hover:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-700 disabled:opacity-60 aria-pressed:border-blue-700 aria-pressed:bg-blue-50">
+          className="h-full w-full rounded-lg border border-slate-200 p-3 text-left hover:border-blue-400 enabled:active:[&:not([aria-pressed=true])]:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-700 disabled:opacity-60 aria-pressed:border-blue-700 aria-pressed:bg-blue-50">
           <span className="block text-xs font-semibold uppercase tracking-wide text-blue-900">{labels[item.kind]}</span>
           <span className="mt-1 block break-words font-medium text-slate-900">{itemTitle(item)}</span>
           <span className="mt-2 block text-xs text-slate-600">
