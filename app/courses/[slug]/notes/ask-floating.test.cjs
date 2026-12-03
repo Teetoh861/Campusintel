@@ -46,7 +46,7 @@ async function fixture(run, observerAvailable = true) {
         const tree = AskCampusBot({ courseSlug: 'course', itemId: 'topic', topicTitle: 'Demand', continuityToken: 'page-token',
           signInHref: '/login', reloadHref: '/topic', offers: { quiz: false, flashcards: false },
           send: async () => { requests++; throw new Error('opening a chat cannot send a request') } })
-        const nodes = [...elementNodes(tree)]
+        const nodes = [...elementNodes(tree, { expand: ['FloatingAskTrigger'] })]
         const inline = nodes.find(node => typeof node.props.className === 'string' && node.props.className.includes('student-ask-inline'))
         const floating = nodes.find(node => node.props['aria-label'] === 'Ask Campus Bot')
         inline.props.ref.current = { focus: options => focused.push(['inline', options]) }

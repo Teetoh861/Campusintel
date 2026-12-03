@@ -7,7 +7,7 @@
 // what the area's button does, with the same request id.
 'use client'
 
-import { CircleCheck, CircleX, MessageCircle, Send } from 'lucide-react'
+import { CircleCheck, CircleX, Send } from 'lucide-react'
 import { useRouter } from 'next/navigation'
 import { Fragment, useCallback, useEffect, useRef, useState } from 'react'
 import { btnGhost } from '@/components/chrome/ui'
@@ -22,6 +22,8 @@ import { CAMPUS_BOT_COPY } from '@/lib/campus-bot/copy'
 import { boldSpans } from '@/lib/campus-bot/reply-text'
 import { ChatFlashcards } from './ChatFlashcards'
 import { chatOffers, ChatOffers } from './ChatOffers'
+import { FloatingAskTrigger, focusAskTrigger } from './FloatingAskTrigger'
+import { useOffscreen } from './use-offscreen'
 import { DEFAULT_DEPS as DEFAULT_QUIZ_DEPS, runQuiz } from './QuizMe'
 import type { ChatOffer, ChatOffersAllowed } from './ChatOffers'
 import type { QuizDeps, QuizView } from './QuizMe'
@@ -168,25 +170,9 @@ export function AskCampusBot({ courseSlug, itemId, topicTitle, continuityToken, 
   const desktop = useIsDesktop()
   const router = useRouter()
   const [open, setOpen] = useState(false)
-  const [askVisible, setAskVisible] = useState<boolean | null>(null)
   const askButton = useRef<HTMLButtonElement>(null)
+  const askOffscreen = useOffscreen(askButton)
   const floatingButton = useRef<HTMLButtonElement>(null)
-  useEffect(() => {
-    const button = askButton.current
-    if (!button || typeof IntersectionObserver === 'undefined') return
-    let observer: IntersectionObserver | undefined
-    const observe = () => {
-      observer?.disconnect()
-      const headerHeight = getComputedStyle(document.documentElement).getPropertyValue('--student-header-height').trim() || '0px'
-      observer = new IntersectionObserver(([entry]) => {
-        if (entry) setAskVisible(entry.isIntersecting)
-      }, { rootMargin: `-${headerHeight} 0px 0px 0px` })
-      observer.observe(button)
-    }
-    observe()
-    window.addEventListener('resize', observe)
-    return () => { observer?.disconnect(); window.removeEventListener('resize', observe) }
-  }, [])
   const [turns, setTurns] = useState<ReadonlyArray<Turn>>([])
   const [draft, setDraft] = useState('')
   const [pending, setPending] = useState<Pending | null>(null)
@@ -287,20 +273,11 @@ export function AskCampusBot({ courseSlug, itemId, topicTitle, continuityToken, 
       {/* Ghost, like every button of the Campus Bot area: the topic's own practice stays the main action. */}
       <button ref={askButton} type="button" className={studentAction(btnGhost, 'bg-student-surface', 'student-ask-inline')}>{CAMPUS_BOT_COPY.ask}</button>
     </SheetTrigger>
-    {askVisible === false && !open ? <SheetTrigger asChild>
-      <button ref={floatingButton} type="button" className={`student-ask-floating ${studentFocusDark}`}
-        aria-label="Ask Campus Bot">
-        <MessageCircle aria-hidden="true" size={24} strokeWidth={1.75} />
-      </button>
-    </SheetTrigger> : null}
+    {askOffscreen === true && !open ? <FloatingAskTrigger buttonRef={floatingButton} /> : null}
     <SheetContent side={desktop ? 'right' : 'bottom'} className="student-ask-sheet z-[70]" data-side={desktop ? 'right' : 'bottom'}
       // Beside the notes on a desktop: reading, scrolling and selecting them never closes the chat.
       onInteractOutside={event => { if (desktop) event.preventDefault() }}
-      onCloseAutoFocus={event => {
-        event.preventDefault()
-        const target = askVisible === false ? floatingButton.current : askButton.current
-        target?.focus({ preventScroll: true })
-      }}
+      onCloseAutoFocus={event => focusAskTrigger(event, askOffscreen === true ? floatingButton.current : askButton.current)}
       onOpenAutoFocus={event => { event.preventDefault(); field.current?.focus() }}>
       <SheetHeader className="student-ask-head">
         <SheetTitle className="student-ask-title">{CAMPUS_BOT_COPY.name}</SheetTitle>
