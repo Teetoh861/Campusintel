@@ -127,3 +127,24 @@ test('launch batch 4, item 5: beside Join quiz the Dashboard card\'s Game PIN bo
   assert.ok(input.includes('w-full') && input.includes('tablet:w-[calc(6ch+2.5rem)]') && input.includes('tabular-nums'), input.join(' '))
   assert.match(html,/maxLength="6"/)
 }))
+
+test('event host preview is present only before the lobby opens',async () => fixture(async () => {
+  const { HostQuestions }=require('./HostQuestions.tsx')
+  const state={ questions:[{ id:event,ordinal:1,category:'general',spare:false,prompt:'Which option?',options:['First','Second'],correct:0,current:false,used:false }] }
+  assert.match(renderToStaticMarkup(React.createElement(HostQuestions,{ state:{ ...state,phase:'draft' } })),/First.*Correct/)
+  for(const phase of ['lobby','live','ended','off']) assert.equal(renderToStaticMarkup(React.createElement(HostQuestions,{ state:{ ...state,phase } })),'')
+}))
+test('an ineligible player sees the fresher restriction and the dashboard card stays hidden',async () => fixture(async () => {
+  const { OrientationPhone }=require('./OrientationPhone.tsx')
+  const { QuizCardClient }=require('./QuizCardClient.tsx')
+  const initial={ status:'ineligible' }
+  const html=renderToStaticMarkup(React.createElement(OrientationPhone,{ initial,eventId:event,token:'rendered-session' }))
+  assert.match(html,/This quiz is for 100 and 200 level students\./)
+  assert.match(html,/Continue to CampusIntell/); assert.doesNotMatch(html,/<form/)
+  assert.equal(renderToStaticMarkup(React.createElement(QuizCardClient,{ initial })),'')
+}))
+test('six-character prize codes group in threes and legacy codes retain groups of four',async () => fixture(async () => {
+  const { formatClaimCode }=require('../../lib/orientation/clock.ts')
+  assert.equal(formatClaimCode('K7P3XM'),'K7P 3XM')
+  assert.equal(formatClaimCode('0123456789ABCDEF'),'0123 4567 89AB CDEF')
+}))

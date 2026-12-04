@@ -3,10 +3,12 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { Users } from 'lucide-react'
 import { playerPollInterval, MESSAGES, ORIENTATION_PATH, playerStateSchema } from '@/lib/orientation/contract'
-import type { PlayerState } from '@/lib/orientation/contract'
+import type { PlayerState, Rating } from '@/lib/orientation/contract'
 import { quizRequest, QuizRequestError } from '@/lib/orientation/client'
 import { optionLetter } from '@/lib/orientation/clock'
 import { useQuizPoll } from './useQuizPoll'
+import { EventPhone } from './EventPhone'
+import { useKeepAwake } from './useKeepAwake'
 import { JoinQuiz } from './JoinQuiz'
 import { StartCountdown } from './StartCountdown'
 import { PhoneQuestion } from './PhoneQuestion'
@@ -22,6 +24,7 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
   const lock = useRef(false)
   const path = '/api/orientation' + (eventId ? '?event=' + eventId : '')
   const poll = useQuizPoll(initial,playerStateSchema,path,playerPollInterval)
+  useKeepAwake(poll.data?.status==='ok' && (poll.data.phase==='live'||poll.data.phase==='ended'))
   const currentQuestion = poll.data?.status === 'ok' ? poll.data.question?.id : null
   const current = useRef(currentQuestion); current.current = currentQuestion
   useEffect(() => { setNotice(''); setChoice(null); setReceipt(null) },[currentQuestion])
@@ -32,7 +35,7 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
     try {
       const value = await quizRequest('/api/orientation',{ action: 'join',pin,firstName,surname },token)
       const parsed = playerStateSchema.safeParse(value)
-      if (parsed.success && parsed.data.status === 'inactive') { poll.adopt(parsed.data,sentAt) }
+      if (parsed.success && (parsed.data.status === 'inactive' || parsed.data.status === 'ineligible')) { poll.adopt(parsed.data,sentAt) }
       else if (parsed.success && parsed.data.status === 'ok') {
         setEventId(parsed.data.eventId); poll.adopt(parsed.data,sentAt)
         window.history.replaceState(window.history.state,'',ORIENTATION_PATH + '/' + parsed.data.eventId)
@@ -57,14 +60,28 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
       else if (current.current === q.id) setChoice({ questionId: q.id,option: nextOption,uncertain: true })
     } finally { lock.current = false; setPending(false); poll.refresh() }
   }
+  async function rate(rating: Rating) {
+    if(lock.current || poll.data?.status!=='ok') return
+    lock.current=true; setPending(true); setNotice('')
+    const sentAt=performance.now()
+    try {
+      const value=await quizRequest('/api/orientation',{action:'rate',eventId:poll.data.eventId,rating},token)
+      const parsed=playerStateSchema.safeParse(value)
+      if(parsed.success) poll.adopt(parsed.data,sentAt)
+      else setNotice('Your rating could not be updated. Try again.')
+    } catch { setNotice('Your rating could not be confirmed. Try again.') }
+    finally { lock.current=false; setPending(false) }
+  }
   if (authLost || poll.signedOut) return <SignedOut />
   const data = poll.data
   if (data === null) return <div className="grid gap-4"><p role="status">{poll.error || 'Loading the quiz…'}</p><button className={quizButton} onClick={poll.refresh}>Try again</button></div>
-  if (data.status === 'inactive') return <div className="grid gap-4"><h1 className="text-2xl font-bold">The quiz isn’t open</h1><Link className={quizSecondary} href="/dashboard">Dashboard</Link></div>
+  if (data.status === 'ineligible') return <div className="grid gap-4"><h1 className="text-2xl font-bold">This quiz is for 100 and 200 level students.</h1><Link className={quizSecondary} href="/dashboard">Continue to CampusIntell</Link></div>
+  if (data.status === 'inactive') return <div className="grid gap-4"><h1 className="text-2xl font-bold">The quiz isn’t open</h1><Link className={quizSecondary} href="/dashboard">Continue to CampusIntell</Link></div>
   if (data.status === 'join') return <JoinQuiz firstName={data.firstName} pending={pending} error={notice || poll.error} onJoin={(...args) => { void join(...args) }} />
   const q = data.question
   const selected = q ? receipt?.questionId === q.id ? receipt.option : q.selected : null
   const result = q && q.correct !== null
+  if(data.room) return <EventPhone data={data} sentAt={poll.sentAt} receivedAt={poll.receivedAt} selected={selected} pending={pending || Boolean(choice && q && choice.questionId===q.id && !choice.uncertain)} uncertain={Boolean(choice?.questionId===q?.id && choice?.uncertain)} disconnected={Boolean(poll.error)} notice={notice} onAnswer={option=>{ void answer(option) }} onRate={rating=>{ void rate(rating) }} />
   return <div className="grid gap-6">
     {poll.error && <p role="status" className="rounded-ci-btn border border-student-border bg-student-brand-surface p-3">{poll.error}</p>}
     {data.kind === 'practice' && <p className="text-sm font-semibold text-student-text-secondary">Practice quiz</p>}
@@ -73,7 +90,7 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
       <p className="text-xl font-semibold">{data.me.claimCode ? `${data.me.score} correct` : `Position ${data.me.position} · ${data.me.score} correct`}</p>
       {data.drawPending && <p role="status">The host is drawing for the prizes.</p>}
       <Claim me={data.me} /><Leaders rows={data.top} />
-      <Link className={quizSecondary} href="/dashboard">Dashboard</Link>
+      <Link className={quizSecondary} href="/dashboard">Continue to CampusIntell</Link>
     </> : data.phase === 'live' && !q ? <StartCountdown startsAt={data.startsAt} serverNow={data.serverNow} receivedAt={poll.receivedAt} /> : data.phase === 'lobby' || !q ? <>
       <h1 className="text-2xl font-bold">You’re in</h1><p className="break-words text-lg font-semibold">{data.me.name}</p>
       <p>Waiting for the host.</p><p className="flex items-center gap-2 text-student-text-secondary"><Users size={20} aria-hidden="true" />{data.joined} joined</p>

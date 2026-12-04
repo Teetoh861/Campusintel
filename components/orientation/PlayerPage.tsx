@@ -1,5 +1,4 @@
 import { StudentAccessGate } from '@/components/auth/StudentAccessGate'
-import { StudentPage } from '@/components/student/StudentPage'
 import { initialPlayerState } from '@/lib/orientation/poll-server'
 import { OrientationPhone } from './OrientationPhone'
 
@@ -9,7 +8,7 @@ async function PlayerGame({ eventId, token }: { eventId: string | null; token: s
 /** Use the normal verified-account and completed-profile guard, with no event exception. */
 export function PlayerPage({ eventId = null }: { eventId?: string | null }) {
   const path = '/orientation' + (eventId ? '/' + eventId : '')
-  return <StudentPage><StudentAccessGate returnPath={path}>{token => <PlayerGame eventId={eventId} token={token} />}</StudentAccessGate>
+  return <div className="orientation-phone" data-student-app data-orientation-game><StudentAccessGate returnPath={path}>{token => <PlayerGame eventId={eventId} token={token} />}</StudentAccessGate>
     <noscript><p>Open the quiz in Chrome or Safari.</p></noscript>
-  </StudentPage>
+  </div>
 }
