@@ -33,7 +33,8 @@ async function fixture(run) {
       Module._load = function(name, ...args) {
         if (name === 'server-only') return {}
         if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
-        if (name === 'next/navigation') return { redirect: destination => { throw new Error('redirect:' + destination) },
+        if (name === '@/components/auth/NavigationSession') return { useNavigationSession: () => ({ signedIn: state.showTrail === true }) }
+        if (name === 'next/navigation') return { usePathname: () => '/courses/central-route/practice', redirect: destination => { throw new Error('redirect:' + destination) },
           notFound: () => { throw new Error('notFound') } }
         if (name === '@/lib/supabase/server') return { createClient: async () => {
           calls.push('client'); if (state.clientError) throw new Error('private provider details'); return client
@@ -74,6 +75,7 @@ async function fixture(run) {
 }
 
 test('the topics in order, each with its count before practice and its progress after, and no arrow icons', async () => fixture(async f => {
+  f.state.showTrail = true
   f.state.progress = new Map([['Configured first', { practised: 8, lastScore: { score: 6, total: 8 } }],
     ['Third', { practised: 3, lastScore: null }]])
   const html = await f.html()
@@ -93,7 +95,7 @@ test('the topics in order, each with its count before practice and its progress 
   assert.doesNotMatch(html, /<svg|student-topic-go/, 'no arrow icons, like the notes topic list')
   // One way back, and nothing else to choose: Exam mode starts from the course page's card.
   assert.deepEqual(anchors(html).filter(link => !link.includes('student-topic-row')).map(link => [link.match(/href="([^"]+)"/)[1], text(link)]),
-    [['/courses/central-route', 'Back to course']])
+    [['/courses/central-route', '‹ Back to course'], ['/dashboard', 'Go to Dashboard']])
   assert.doesNotMatch(html, /Exam mode|mode=exam|Pick a topic/)
   assert.match(text(html), /111 questions in the bank/, 'the full bank size is shown with topic counts')
   assert.deepEqual(f.metadata, { title: 'Practise by topic | CampusIntell', robots: { index: false, follow: false } })

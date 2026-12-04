@@ -7,7 +7,8 @@ const assert = require('node:assert/strict')
 const { buildManifest, loadSource } = require('./source-manifest.cjs')
 const { buildImports } = require('./official-banks.cjs')
 const { overviewRevisions } = require('./overview-revisions.cjs')
-const { guidePlans } = require('./study-guides.cjs')
+const { guidePlans, readGuide } = require('./study-guides.cjs')
+const { coverExamFocus } = require('./cover-exam-focus.cjs')
 const { ownerRulePlan, publishedAfter, publishedBefore } = require('./owner-rule.cjs')
 const { HANDOFF, RULES, checkOwnerSources, ownerSourceFailures } = require('./owner-sources.cjs')
 
@@ -93,4 +94,22 @@ test('each rule fails on a fixture, naming the course, the kind, the key and the
 test('every course\'s reading list is empty, until the owner supplies checked titles', () => {
   assert.deepEqual(courses.filter(course => course.textbooks.length).map(course => course.slug), [])
   assert.equal(courses.length, 15)
+})
+
+test('legacy Exam focus gives a guide course none when its parsed cover has no exam section', () => {
+  const slug = 'financial-accounting-1'
+  const prior = before.courses.find(course => course.slug === slug).kinds.course_overview[0]
+  const guide = guides.find(guide => guide.slug === slug)
+  assert.ok(prior.payload.examFocus.length > 0, 'the course really has legacy Exam focus')
+  const cover = readGuide(guide.code, 'current').cover
+  assert.equal('examFocus' in cover, false)
+  assert.deepEqual(coverExamFocus(cover), [], 'no list can be inherited from overview metadata')
+  const published = after.courses.find(course => course.slug === slug).kinds.course_overview[0]
+  assert.equal('examFocus' in published.payload, false, 'the owner rule publishes none')
+  const inherited = clone(after)
+  inherited.courses.find(course => course.slug === slug).kinds.course_overview[0].payload.examFocus = prior.payload.examFocus
+  const metadata = guides.map(candidate => candidate === guide ? { ...guide, overview: { ...guide.overview,
+    after: { ...guide.overview.after, examFocus: prior.payload.examFocus } } } : candidate)
+  assert.deepEqual(ownerSourceFailures(inherited, banks, metadata, courses),
+    [`${slug} course_overview examFocus: ${RULES[4]}`], 'matching inherited metadata stays rejected')
 })

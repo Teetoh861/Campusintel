@@ -57,7 +57,7 @@ async function Topic({ slug, topic, continuityToken }: { slug: string; topic: st
   const path = `/courses/${slug}/notes/${topic}`
   const signInHref = `${AUTH_PATHS.login}?next=${encodeURIComponent(path)}`
   const theoryId = guide?.theory?.itemId
-  return <StudentPage band={<PageBand title={note.title}
+  return <StudentPage band={<PageBand title={note.title} course={course}
     context={<p>{course.code} · Topic {index + 1} of {notes.length}</p>}
     aside={<Link href={`${course.href}/notes`} prefetch={false} className={studentAction(btnGhost, 'bg-student-surface')}>All topics</Link>} />}>
     <div id="notes" className="student-stack min-w-0">

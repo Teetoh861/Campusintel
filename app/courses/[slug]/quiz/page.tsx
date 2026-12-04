@@ -84,7 +84,8 @@ async function Quiz({ slug, continuityToken, entry }: { slug: string; continuity
   const { route } = course.repository
   const context = practiceContext(result)
   // Exam mode names its own screens; every other state on this page belongs to Practice.
-  const band = <PageBand title={entry.exam ? PRACTICE_COPY.examMode : PRACTICE_COPY.title} context={<p>{context.context}</p>} />
+  const band = <PageBand title={entry.exam ? PRACTICE_COPY.examMode : PRACTICE_COPY.title}
+    course={{ code: context.code, href: route.href }} context={<p>{context.context}</p>} />
   const backToCourse = <Link href={route.href} prefetch={false} className={studentAction(btnGhost, 'bg-student-surface')}>
     {PRACTICE_COPY.backToCourse}
   </Link>

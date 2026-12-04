@@ -5,6 +5,8 @@
 -- it wrote.
 begin;
 select no_plan();
+select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', '2 Dec INS-CM201 theory rolled back for this earlier-layer test');
+select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', '2 Dec INS-CM201 guide rolled back for this earlier-layer test');
 
 create function pg_temp.state() returns jsonb language sql as $$
   select jsonb_build_object('items', (select md5(string_agg(format('%s:%s:%s:%s:%s', id, current_revision, approved_revision,

@@ -61,14 +61,14 @@ async function PracticeTopics({ slug }: { slug: string }): Promise<ReactElement>
   const backToCourse = <Link href={route.href} prefetch={false} className={studentAction(btnGhost, 'bg-student-surface')}>
     {PRACTICE_COPY.backToCourse}
   </Link>
-  const retry = <StudentPage band={<PageBand title={PRACTICE_COPY.byTopic} context={context} />}>
+  const retry = <StudentPage band={<PageBand title={PRACTICE_COPY.byTopic} context={context} course={{ code: practiceContext(result).code, href: route.href }} />}>
     <Notice title={PRACTICE_COPY.topicsFailedTitle} action={<>
       <a href={`${route.href}/practice`} className={studentAction(btnNavy, studentFocusDark)}>{PRACTICE_COPY.tryAgain}</a>
       {backToCourse}
     </>} />
   </StudentPage>
   if (course.content.state === 'locked') {
-    return <StudentPage band={<PageBand title={PRACTICE_COPY.byTopic} context={context} />}>
+    return <StudentPage band={<PageBand title={PRACTICE_COPY.byTopic} context={context} course={{ code: practiceContext(result).code, href: route.href }} />}>
       <LockedCourseNotice reason={course.content.reason} backHref={route.href} backLabel={PRACTICE_COPY.backToCourse}
         plansOnSale={await readPlansOnSale(client).catch(() => false)} has={buildTimeStudy(route.slug)} />
     </StudentPage>
@@ -81,7 +81,7 @@ async function PracticeTopics({ slug }: { slug: string }): Promise<ReactElement>
   if (topics === null) return retry
   // A course without topics practises in Exam mode, which starts from the course page's Practice card.
   if (topics.length === 0) redirect(`${route.href}#cbtPractice`)
-  return <StudentPage band={<PageBand title={PRACTICE_COPY.byTopic} context={context} aside={backToCourse} />}>
+  return <StudentPage band={<PageBand title={PRACTICE_COPY.byTopic} context={context} course={{ code: practiceContext(result).code, href: route.href }} />}>
     <p className="student-meta mb-3">{practice.bankSize} questions in the bank</p>
     <ol className="student-topic-list" aria-label="Topics">
       {topics.map(row => <li key={row.topic}>

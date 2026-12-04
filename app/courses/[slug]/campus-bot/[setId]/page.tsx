@@ -56,9 +56,9 @@ async function TopicSet({ slug, setId }: { slug: string; setId: string }): Promi
     ? notes.notes.findIndex(note => note.itemId === set.view.topic.itemId) : -1
   const topicHref = index >= 0 ? `${route.href}/notes/${index + 1}`
     : set.pinned ? `${route.href}/preview/${PREVIEW_SEGMENT.study_guide}` : route.href
-  return <StudentPage band={<PageBand title={set.view.topic.title}
+  return <StudentPage band={<PageBand title={set.view.topic.title} course={{ code, href: route.href }}
     context={<p>{index >= 0 ? `${code} · Topic ${index + 1}` : code}</p>}
-    aside={<Link href={topicHref} prefetch={false} className={studentAction(btnGhost, 'bg-student-surface')}>
+    aside={<Link href={topicHref} data-trail-duplicate={topicHref === route.href || undefined} prefetch={false} className={studentAction(btnGhost, 'bg-student-surface')}>
       {CAMPUS_BOT_COPY.quiz.backToTopic}</Link>} />}>
     <TopicSetPractice set={set.view} finishHref={topicHref} />
   </StudentPage>

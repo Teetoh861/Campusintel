@@ -229,7 +229,9 @@ test('the build-time study module lists what every course publishes after every 
   const { publishedWithTheory, publishedWithTheory1Dec, theory1DecPlan, theoryPlan } = require('./theory-packs.cjs')
   const banks = [...layers.plans, ...layers.copies, ...layers.later]
   const theory = theoryPlan(banks)
-  assert.equal(module, publishedStudyModule(publishedWithTheory1Dec(publishedWithTheory(layers.after, theory), theory1DecPlan(banks, theory))))
+  const batch8 = require('./ins-cm201-2dec.cjs')
+  const baseline = publishedWithTheory1Dec(publishedWithTheory(layers.after, theory), theory1DecPlan(banks, theory))
+  assert.equal(module, publishedStudyModule(batch8.publishedWithReplacement(baseline, batch8.replacementPlan(layers, baseline))))
   const guideCopies = guideCopyPlans(layers.allGuides, [...copies, ...later.filter(plan => plan.copyOf && !plan.revises)], manifest)
     .filter(plan => !plan.newCourse)
   assert.deepEqual(publishedWithCopies(after, copies, guideCopies).courses.map(course => course.slug),

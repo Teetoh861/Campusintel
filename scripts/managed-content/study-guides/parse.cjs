@@ -493,6 +493,7 @@ function topicToMarkdown(topic) {
 // read, so the round trip proves nothing was lost, but no overview field holds it and the course page does not show it
 // (EST, 28 Nov 2026): every topic gives the old and new law where they differ.
 const LAW_CHANGES = '## Old law and new law at a glance'
+const EXAM_FOCUS = '## What to know for the exam'
 
 /** T0.md: the cover lines, the outline table, the outcomes, how students are assessed and how to use the guide. */
 function parseCover(source, where) {
@@ -500,8 +501,11 @@ function parseCover(source, where) {
   const lines = source.replace(/\n+$/, '').split('\n')
   const heads = lines.map((line, index) => [line, index]).filter(([line]) => line.startsWith('## '))
   const sections = ['## Course outline', '## Course outcomes', '## How you are assessed', '## How to use this guide']
-  const law = heads.length === 5 && heads[2][0] === LAW_CHANGES
-  assert.deepEqual(heads.map(([line]) => line).filter((line, index) => !law || index !== 2), sections, `${where}: the four sections`)
+  const law = heads[2]?.[0] === LAW_CHANGES
+  const exam = heads.some(([line]) => line === EXAM_FOCUS)
+  const expected = [...sections.slice(0, 2), ...(law ? [LAW_CHANGES] : []), sections[2],
+    ...(exam ? [EXAM_FOCUS] : []), sections[3]]
+  assert.deepEqual(heads.map(([line]) => line), expected, `${where}: the four sections and optional law and exam sections`)
   const at = name => heads.findIndex(([line]) => line === name)
   const between = name => lines.slice(heads[at(name)][1] + 1, at(name) + 1 < heads.length ? heads[at(name) + 1][1] : undefined)
   const cover = lines.slice(0, heads[0][1]).filter(line => line.trim())
@@ -516,13 +520,17 @@ function parseCover(source, where) {
     `${where}: the old and new law are a paragraph and a table`)
   const assessed = parseBlocks(between(sections[2]), `${where} assessed`)
   assert.ok(assessed.length === 1 && assessed[0].type === 'list' && !assessed[0].ordered, `${where}: assessment is a list`)
+  const examFocus = exam ? parseBlocks(between(EXAM_FOCUS), `${where} exam focus`) : null
+  assert.ok(!exam || (examFocus.length === 1 || (examFocus.length === 2 && examFocus[0].type === 'paragraph'))
+    && examFocus.at(-1).type === 'list'
+    && examFocus.at(-1).items.every(item => !item.blocks), `${where}: exam focus is an optional paragraph and one flat list`)
   const howTo = parseBlocks(between(sections[3]), `${where} how to use`)
   assert.ok(howTo.length === 1 && howTo[0].type === 'list', `${where}: how to use is a list`)
   for (const list of [outcomes[1], assessed[0], howTo[0]]) {
     assert.ok(list.items.every(item => !item.blocks), `${where}: flat lists only`)
   }
   return { cover, outline: outline[0], outcomesIntro: outcomes[0].text, outcomes: outcomes[1].items.map(item => item.text),
-    ...(lawChanges ? { lawChanges } : {}), assessment: assessed[0].items.map(item => item.text),
+    ...(lawChanges ? { lawChanges } : {}), ...(examFocus ? { examFocus } : {}), assessment: assessed[0].items.map(item => item.text),
     howToUse: howTo[0].items.map(item => item.text) }
 }
 
@@ -531,6 +539,7 @@ function coverToMarkdown(cover) {
     inlineToMarkdown(cover.outcomesIntro), ...cover.outcomes.map((text, index) => `${index + 1}. ${inlineToMarkdown(text)}`),
     ...(cover.lawChanges ? [LAW_CHANGES, ...blocksToMarkdown(cover.lawChanges)] : []),
     '## How you are assessed', ...cover.assessment.map(text => `- ${inlineToMarkdown(text)}`),
+    ...(cover.examFocus ? [EXAM_FOCUS, ...blocksToMarkdown(cover.examFocus)] : []),
     '## How to use this guide', ...cover.howToUse.map(text => `- ${inlineToMarkdown(text)}`)]
 }
 

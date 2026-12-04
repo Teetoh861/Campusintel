@@ -22,6 +22,8 @@ import { CAMPUS_BOT_COPY } from '@/lib/campus-bot/copy'
 import { boldSpans } from '@/lib/campus-bot/reply-text'
 import { ChatFlashcards } from './ChatFlashcards'
 import { chatOffers, ChatOffers } from './ChatOffers'
+import { FloatingAskTrigger, focusAskTrigger } from './FloatingAskTrigger'
+import { useOffscreen } from './use-offscreen'
 import { DEFAULT_DEPS as DEFAULT_QUIZ_DEPS, runQuiz } from './QuizMe'
 import type { ChatOffer, ChatOffersAllowed } from './ChatOffers'
 import type { QuizDeps, QuizView } from './QuizMe'
@@ -168,6 +170,9 @@ export function AskCampusBot({ courseSlug, itemId, topicTitle, continuityToken, 
   const desktop = useIsDesktop()
   const router = useRouter()
   const [open, setOpen] = useState(false)
+  const askButton = useRef<HTMLButtonElement>(null)
+  const askOffscreen = useOffscreen(askButton)
+  const floatingButton = useRef<HTMLButtonElement>(null)
   const [turns, setTurns] = useState<ReadonlyArray<Turn>>([])
   const [draft, setDraft] = useState('')
   const [pending, setPending] = useState<Pending | null>(null)
@@ -266,11 +271,13 @@ export function AskCampusBot({ courseSlug, itemId, topicTitle, continuityToken, 
   return <Sheet open={open} onOpenChange={setOpen} modal={!desktop}>
     <SheetTrigger asChild>
       {/* Ghost, like every button of the Campus Bot area: the topic's own practice stays the main action. */}
-      <button type="button" className={studentAction(btnGhost, 'bg-student-surface')}>{CAMPUS_BOT_COPY.ask}</button>
+      <button ref={askButton} type="button" className={studentAction(btnGhost, 'bg-student-surface', 'student-ask-inline')}>{CAMPUS_BOT_COPY.ask}</button>
     </SheetTrigger>
+    {askOffscreen === true && !open ? <FloatingAskTrigger buttonRef={floatingButton} /> : null}
     <SheetContent side={desktop ? 'right' : 'bottom'} className="student-ask-sheet z-[70]" data-side={desktop ? 'right' : 'bottom'}
       // Beside the notes on a desktop: reading, scrolling and selecting them never closes the chat.
       onInteractOutside={event => { if (desktop) event.preventDefault() }}
+      onCloseAutoFocus={event => focusAskTrigger(event, askOffscreen === true ? floatingButton.current : askButton.current)}
       onOpenAutoFocus={event => { event.preventDefault(); field.current?.focus() }}>
       <SheetHeader className="student-ask-head">
         <SheetTitle className="student-ask-title">{CAMPUS_BOT_COPY.name}</SheetTitle>

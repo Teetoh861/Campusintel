@@ -13,7 +13,7 @@ const WRAP = 'app-container'
 const LANDING_PATH = '/'
 
 const linkClass =
-  `inline-flex min-h-11 items-center text-[13.5px] font-medium leading-5 text-student-text-secondary transition-colors hover:text-student-primary tablet:text-[14px] ${studentFocusRow}`
+  `inline-flex min-h-11 items-center text-[13.5px] font-medium leading-5 text-student-text-secondary transition-colors hover:text-student-primary active:text-student-primary tablet:text-[14px] ${studentFocusRow}`
 
 /** Match Student App identity while preserving anonymous brand/support presentation. */
 export function Footer({ year }: { year: number }): ReactElement {

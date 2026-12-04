@@ -15,6 +15,7 @@ import type { ReactElement } from 'react'
 type Props = {
   courseCode: string
   courseTitle: string
+  courseHref: string
   // The Practise by topic page: the way on when this topic's start fails.
   topicsHref: string
   repositoryOnly: boolean
@@ -26,7 +27,7 @@ type Props = {
 
 export function InstantStarting(props: Props): ReactElement {
   const identity = practiceIdentity(props.courseCode, props.courseTitle, props.repositoryOnly)
-  return <StudentPage band={<PageBand title={props.topic} context={<p>{identity.context}</p>} />}>
+  return <StudentPage band={<PageBand course={{ code: props.courseCode, href: props.courseHref }} title={props.topic} context={<p>{identity.context}</p>} />}>
     {props.error ? <div className="max-w-[720px]">
       <ProblemNotice problem={props.error} busy={props.busy} onRetry={props.onRetry} />
       <div className="student-practice-row">

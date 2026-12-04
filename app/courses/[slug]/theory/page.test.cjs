@@ -22,7 +22,8 @@ async function fixture(run) {
     try {
       Module._load = function(name, ...args) {
         if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
-        if (name === 'next/navigation') return { notFound: () => { throw new Error('notFound') },
+        if (name === '@/components/auth/NavigationSession') return { useNavigationSession: () => ({ signedIn: !state.signedOut }) }
+        if (name === 'next/navigation') return { usePathname: () => `/courses/${slug}/theory`, notFound: () => { throw new Error('notFound') },
           redirect: path => { throw new Error('redirect:' + path) } }
         if (name === '@/lib/supabase/server') return { createClient: async () => { calls.push('client'); return client } }
         if (name === '@/lib/auth/student-state') return { getStudentSessionContext: async (_, supplied) => {
@@ -61,7 +62,7 @@ test('the initial server page sends only question prompts to clients and keeps o
   assert.ok(html.includes(question.prompt))
   assert.ok(!html.includes(modelAnswer.body) && !html.includes(rubric.body))
   assert.match(html, /INST201 · Institutional theory title/)
-  assert.match(html, new RegExp(`href="/courses/${slug}"[^>]*>Back to course`))
+  assert.match(html, new RegExp(`href="/courses/${slug}"[^>]*><span aria-hidden="true">‹</span> Back to course`))
   assert.doesNotMatch(html, /self-assessment|not verified|graded|attempt history|CampusIntell\./i)
   assert.doesNotMatch(html, /compare it with the suggested answer|Choose a question to start|student-page-band-lede/)
   assert.doesNotMatch(html, /<details|<summary|<ol|<ul|<li/, 'no list of questions')
@@ -140,7 +141,7 @@ test('signing in returns to the question in the address when it is a valid id, o
 }))
 
 test('a locked course renders the unlock notice and no question, prompt or attempt field', async () => fixture(async f => {
-  f.state.result = { status: 'locked', course: { slug, code: 'INST201', title: 'Institutional theory title' } }
+  f.state.result = { status: 'locked', course: { slug, href: `/courses/${slug}`, code: 'INST201', title: 'Institutional theory title' } }
   const html = await f.html()
   assert.match(html, /<p>INST201 · Institutional theory title<\/p>/, 'the course name, as on the ready page')
   assert.doesNotMatch(html, /Explain management|data-practice|textarea/)
@@ -162,13 +163,14 @@ test('theory selection recovery renders the matching single action without a pla
     ['needs-selection', 'Confirm your courses for this semester.', 'Confirm your courses'],
     ['selection-locked', 'Not in your courses this semester.', 'Message us'],
   ]) {
-    f.state.result = { status: 'locked', reason, course: { slug, code: 'INST201', title: 'Institutional theory title' } }
+    f.state.result = { status: 'locked', reason, course: { slug, href: `/courses/${slug}`, code: 'INST201', title: 'Institutional theory title' } }
     const tree = await f.workspace()
     assert.equal(elementNodes(tree).find(node => node.type?.name === 'LockedCourseNotice').props.reason, reason)
     const html = renderToStaticMarkup(tree)
     assert.ok(html.includes(title))
     assert.ok(html.includes('>' + action + '</a>'))
-    assert.equal((html.match(/<a\b/g) || []).length, 1)
+    const workspace = html.split('student-page-workspace')[1]
+    assert.equal((workspace.match(/<a\b/g) || []).length, 1)
     assert.doesNotMatch(html, /Included with a plan|Discovery|data-practice|textarea|Explain management/)
     if (reason === 'needs-selection') assert.ok(html.includes('href="/profile-selection"'))
   }
@@ -180,4 +182,19 @@ test('unavailable repository theory has the existing unavailable copy with no ad
   assert.match(html, /Study materials are not available./)
   assert.doesNotMatch(html, /Message us|Included with a plan|See how to unlock|data-practice|textarea/)
   assert.ok(!html.includes('href="/access"'))
+}))
+
+test('theory bands use verified course destinations in locked and unavailable states, with Dashboard when lookup failed', async () => fixture(async f => {
+  const course = { slug, href: '/courses/verified-theory', code: 'INST201', title: 'Institutional theory title' }
+  for (const result of [{ status: 'locked', course }, { status: 'unavailable', course, notAvailable: true },
+    { status: 'unavailable', course }, { status: 'unavailable' }, { status: 'invariant-failure' }]) {
+    f.state.result = result
+    const tree = await f.workspace()
+    const band = elementNodes(tree).find(node => node.type?.name === 'PageBand')
+    assert.deepEqual(band.props.course, result.course)
+    const html = renderToStaticMarkup(band)
+    assert.match(html, result.course ? /Back to course/ : /Back to Dashboard/)
+    assert.equal(html.includes('href="' + course.href + '"'), Boolean(result.course))
+    assert.doesNotMatch(html, /data-practice|textarea|Explain management/)
+  }
 }))
