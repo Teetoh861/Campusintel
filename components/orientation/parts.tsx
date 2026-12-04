@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { Trophy } from 'lucide-react'
 import { btnNavy, btnGhost } from '@/components/chrome/ui'
 import { studentAction } from '@/components/student/ui'
+import { formatClaimCode } from '@/lib/orientation/clock'
 import { ORIENTATION_PATH } from '@/lib/orientation/contract'
 import type { PlayerState } from '@/lib/orientation/contract'
 
@@ -23,7 +24,7 @@ export function Claim({ me }: { me: Extract<PlayerState,{ status: 'ok' }>['me'] 
     <p className="break-words text-xl font-bold">{me.name}</p>
     <p className="break-words text-lg font-semibold">{me.prize}</p>
     {me.collected && <p role="status" className="font-bold">Collected</p>}
-    {!me.collected && <><code className="break-words font-mono text-2xl font-bold leading-relaxed">{me.claimCode.match(/.{1,4}/g)?.join(' ')}</code><p>Collect your prize at the CampusIntell table.</p></>}
+    {!me.collected && <><code className="break-words font-mono text-2xl font-bold leading-relaxed">{formatClaimCode(me.claimCode)}</code><p>Collect your prize at the CampusIntell table.</p></>}
   </section>
 }
 /** Recover through the existing signed-in account flow. */

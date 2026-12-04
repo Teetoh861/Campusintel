@@ -28,7 +28,7 @@ export function JoinQuiz({ firstName, pending, error, onJoin }: {
     <label className="grid gap-2 font-semibold">Game PIN<input className={quizInput} value={pin} inputMode="numeric" pattern="[0-9]{6}" maxLength={6} minLength={6} required autoComplete="off" onChange={event => setPin(event.target.value.replace(/\D/g,''))} disabled={pending} /></label>
     <label className="grid gap-2 font-semibold">First name<input className={quizInput} value={given} required maxLength={80} autoComplete="given-name" onChange={event => setGiven(event.target.value)} disabled={pending} /></label>
     <label className="grid gap-2 font-semibold">Surname<input className={quizInput} value={surname} required maxLength={80} autoComplete="family-name" onChange={event => setSurname(event.target.value)} disabled={pending} /></label>
-    <p className="text-sm text-student-text-secondary">Your name will appear on the leaderboard.</p>
+    <p className="text-sm text-student-text-secondary">Your name will appear on the leaderboard and on the big screen.</p>
     {error && <p role="alert" className="text-student-error">{error}</p>}
     <button className={quizButton} disabled={pending}>{pending ? 'Joining…' : 'Join quiz'}</button>
   </form>

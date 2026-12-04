@@ -2,6 +2,40 @@
 
 Players use `/orientation` (or the quiz card on their Dashboard). The host uses `/admin/orientation`, prize collection staff use `/orientation/collect`, and the printable joining poster is `/admin/orientation/poster`. Every route keeps the normal account guards; the database checks the live account, the completed profile, the operator role or the event's staff list again on every request.
 
+## Choose the setup on the day
+
+The official quiz admits only verified profiles at **100 or 200 level** (including direct entry). Practice events admit every level. The PIN, 15 questions, scoring, time tie-break and recorded prize draw are the same in both setups.
+
+| Setup | Set on the host | What players see | MC laptop |
+| --- | --- | --- | --- |
+| With a working projector | **Big screen: On** | Their question, answer marks and personal position; **Look at the screen** for room cards and the finale. | Open **Open presentation**, mirror it, then click **Start** for fullscreen, sound and the wake lock. |
+| Without a projector | **Big screen: Off** (the default) | The complete game: their answer and position, facts, top 10, podium, departments and winners. | The presentation remains the MC's view and plays sound. The host console also controls the game. |
+
+Choose **On** only after a player can read the projected question and every option from the back of the room. Change the switch at any time; phones follow on their next live poll (about two seconds). Only the presentation plays sound. **Sound: On/Off** follows the event; the presentation's volume is local to that device and remembered. After a reload click **Click to resume**. A staff account assigned to this event can open the presentation without any game controls.
+
+### Operator run sheet
+
+1. Check the question preview, prizes and staff before opening the lobby. The preview disappears when the lobby opens.
+2. **Open lobby**. Read the PIN and allow time for the joined count to settle. Students confirm that their names may appear on the leaderboard and big screen.
+3. Click **Start quiz**, check the player count in the confirmation and confirm. Space cannot start the quiz. The ten-second countdown leads into four seconds of get-ready.
+4. During get-ready and answering, press nothing. The main button is disabled. The question ends when everyone in the game has answered, including someone admitted while it is open, or at 15 seconds.
+5. The answer is marked on the same question. Six seconds later the next step becomes available. Click **Next question** or press Space once. Repeats and a stale press from another operator page are ignored.
+6. Facts appear automatically after 2, 4, 6, 8, 12 and 14; top 10 after 5 and 10. Other marked questions stay on screen. A card stays until Next. After 15, the final board shows only 4th to 10th.
+7. Click **End quiz** and confirm once that final board is showing. Space cannot End. If required, click **Start draw** and confirm; it runs once.
+8. Leave the finale alone: 3rd, 2nd and 1st appear five seconds apart, followed by departments for ten seconds, then prize winners. Ratings and the official result share image become available on phones. Keep the quiz open for ratings and collection.
+9. Staff enter six-character codes such as `k7p 3xm`; spaces, dashes and lower case work. Legacy 16-character codes still work. Collection is recorded once.
+10. **Switch off** after collection. Ratings can no longer change; existing winners continue to receive their collection status. A practice reset keeps its original confirmation and removes the run.
+
+The presentation's operator bar appears on pointer movement or keyboard focus and hides after three seconds. Its one main button and Space follow exactly the same rules as the host console. The presentation's **Other controls** disclosure also offers Skip, Switch off and practice Reset; their command responses contain only a status. The host's other controls remain below the pinned console: **Skip to a spare**, **Switch off** and **Reset practice quiz** retain confirmations; **Hide name** remains in the player list.
+
+### Equipment failure during play
+
+- **Projector fails:** switch **Big screen: Off**. Keep the current event running; every phone has the complete game within a poll. Keep using the presentation for the MC and sound.
+- **Presentation tab reloads:** reopen the same event and click **Click to resume**. Server timestamps select the current card or podium stage; no operator timing is needed.
+- **Laptop fails:** use a backup laptop with its own operator account, open the same event, then the presentation. The current question still closes on time; its answer or card waits for the operator. Check the shown question number before pressing Next. Do not reset the event or open a second game.
+- **Connection drops:** the last view stays and timers continue from the last server clock. Controls show **Reconnecting…** and pause. When it returns, check the status before acting; a lost command may already have succeeded. Use the backup laptop if needed.
+- **Sound fails:** continue the game and announce the transitions. Sound never determines answer acceptance, scoring or when Next becomes available.
+
 ## Day-of runbook
 
 ### Before the day
@@ -11,6 +45,8 @@ Players use `/orientation` (or the quiz card on their Dashboard). The host uses 
    - `20261128300100_orientation_host_rehearsal.sql`: End freezes the stored standings, practice reset;
    - `20261128300200_orientation_purge.sql`: the retention purge;
    - `20261128300300_auth_signup_surge.sql`: the sign-up surge window.
+   - Event upgrade: admission/codes, early finish/flow, stored event stats and the room projection follow in the `20261204100000`–`20261204100400` migrations.
+   - Push the compatible app first (it accepts phase-2 responses and legacy codes), then apply the new migrations in order while the lobby is closed, then rehearse. New switches, cards and ratings appear only with the new room projection.
 2. **Supabase Auth settings** (Supabase dashboard, the event's project; the test project too before the load test). A venue network, or one mobile carrier address, puts the whole hall behind one address, so the per-address limits must rise for the day:
 
    | Where | Setting | Default | Event day | Why |
@@ -52,8 +88,8 @@ Players use `/orientation` (or the quiz card on their Dashboard). The host uses 
 | T−60 min | Supabase and Vercel status pages clear; `signup-surge-status` shows the window; dashboards open. | Host laptop signed in; official quiz selected; prizes and staff list checked. | Signed in on `/orientation/collect`; the quiz title shows. |
 | T−30 min | Watch sign-ups (Auth logs) as students arrive. | **Open lobby**; read the PIN aloud; the poster QR brings students in. The joined count rises. | Help students sign up and set up their profile. |
 | Start | Watch the dashboards. | **Start quiz** when the room is in: a 10-second countdown, then question 1. | — |
-| Each question | — | When the time reaches 0 the phones show the answer and the Top 5. Press **Next question**. **Skip to a spare** replaces a broken question, which then doesn't count. | — |
-| After question 15 | — | **End quiz**. If a draw is needed, **Start draw** once. Winners and claim codes appear. | Check each winner's code against their phone, then **Mark collected**. |
+| Each question | — | When everyone answers or the timer ends, the same question marks its answer. Wait six seconds, then press **Next question** or Space; scheduled cards appear automatically. **Skip to a spare** replaces a broken question, which then doesn't count. | — |
+| After question 15 | — | Click and confirm **End quiz** after the final 4th–10th board. If needed, click and confirm **Start draw** once. The finale runs automatically. | Check each winner's code against their phone, then **Mark collected**. |
 | Collection done | **End** the surge window when sign-ups are over: `signup-surge-end --project production --actor EST --reason "Orientation over"`. | **Switch off**. Winners still see their prize status. | — |
 
 ### What to watch
@@ -92,10 +128,10 @@ It removes the players, answers, results, claim codes, the draw, the stored stan
 Run from the repository root, with the test project's `NEXT_PUBLIC_SUPABASE_URL` (`https://znwluaiylogqapansuht.supabase.co`), `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` and `SUPABASE_SECRET_KEY` in the environment, as for the operator commands. Name an operator account on the test project; the run asks for its password with a hidden prompt (or reads one line from a pipe), never from the command line or the environment:
 
 ```sh
-ORIENTATION_OPERATOR_EMAIL=<an operator account on the test project> node scripts/orientation/load.cjs --direct --players 300 --report ~/orientation-load-report.json
+ORIENTATION_OPERATOR_EMAIL=<an operator account on the test project> node scripts/orientation/load.cjs --direct --players 300 --results-seconds 7 --report ~/orientation-load-report.json
 ```
 
-`--direct` sends nothing to the site. It creates 300 players, signs them in (spread over test addresses when IP forwarding is on), completes each player's profile with its own session, hosts with the operator account (its other sessions stay signed in; the run signs only its own session out), and plays the shared practice event "Orientation load test": each player calls `orientation_join`, `orientation_poll` and `orientation_answer`, and the host `orientation_host_state` and `orientation_host_command`, on the Data API with its own session, as the routes forward them. Players arrive over 60 seconds and join 5 to 20 seconds later, poll every 5 seconds in the lobby and every 2 seconds in play with ±10% jitter, and answer every question (most within 5 seconds, some near the deadline). Afterwards it switches the game off, purges it and deletes every account it created, also after a failure or Ctrl-C; a run that was killed outright is cleaned by the next run, or by `--clean-only`. It prints p50, p95 and p99 per request type with error counts, and checks that every final score equals that player's own correct answers. It refuses every project but the test one and never runs through a hosted site. It needs no installed packages.
+`--direct` sends nothing to the site. It creates 300 players, signs them in (spread over test addresses when IP forwarding is on), completes each player's profile with its own session, hosts with the operator account (its other sessions stay signed in; the run signs only its own session out), and plays the shared practice event "Orientation load test": each player calls `orientation_join`, `orientation_poll` and `orientation_answer`, and the host `orientation_host_state` and `orientation_host_command`, on the Data API with its own session, as the routes forward them. Players arrive over 60 seconds and join 5 to 20 seconds later, poll every 5 seconds in the lobby and every 2 seconds in play with ±10% jitter, and answer every question (most within 5 seconds, some near the deadline). Afterwards it switches the game off, purges it and deletes every account it created, also after a failure or Ctrl-C; a run that was killed outright is cleaned by the next run, or by `--clean-only`. It prints p50, p95 and p99 per request type with error counts, and checks that every final score equals that player's own correct answers. Use `--results-seconds 7` for the six-second reveal gate. It refuses every project but the test one and never runs through a hosted site. It needs no installed packages.
 
 ## How it works
 
@@ -124,7 +160,7 @@ The signed-in operator is checked again inside the import function. Repeating th
 
 Choose the imported quiz, preview its questions, save a prize for each winning position, and open the lobby. The number of prizes sets the number of winners; at least one saved prize is required before Start, and Start refuses fewer players than prizes. Players confirm their first name and surname before entering. Play needs no projector.
 
-Start, Next, Skip, End and Reset carry the current round ID. Skip voids that round and uses any unused independent spare; a skipped round contributes no score or answer time. Next waits for the current deadline. End becomes available after the fifteenth question closes. An exact tie requires Start draw when its positions would receive different saved prize names, including a position with no prize; ties wholly inside identical prizes, and ties outside the prizes, need no draw. One host action resolves every affected group and records its full order, the operator and the time (shown in Lagos time). Prize names and the prize list can be edited until End, which freezes their snapshot with the final scores. Winners see their awarded position, full name, prize and claim code.
+Start, Next, Skip, End and Reset carry the current round ID. Skip voids that round and uses any unused independent spare; a skipped round contributes no score or answer time. Next waits until six seconds after the question closes, including an early close. End becomes available on the final board after that same reveal pause. An exact tie requires Start draw when its positions would receive different saved prize names, including a position with no prize; ties wholly inside identical prizes, and ties outside the prizes, need no draw. One host action resolves every affected group and records its full order, the operator and the time (shown in Lagos time). Prize names and the prize list can be edited until End, which freezes their snapshot with the final scores. Winners see their awarded position, full name, prize and claim code.
 
 Operators can collect on the host screen or `/orientation/collect`. The host can add a confirmed account by email to this event's staff list; no email is sent and no account role changes. Staff can only look up and collect this event's codes. Host and staff collection share one atomic receipt; repeating a collection leaves the first receipt unchanged; removing a staff account revokes future access at once.
 
@@ -132,11 +168,11 @@ Switch off moves the event to `off`, stopping joining and play; existing winners
 
 ### Timing and polling
 
-Start schedules a ten-second countdown before question 1's four-second get-ready, so the first answer window opens fourteen seconds after Start. Each later round has a four-second get-ready. Every answer window lasts exactly fifteen seconds. No question is in a phone's response before the host moves to it, and no correct option before its question closes. The database records `clock_timestamp()` after the event, round and player locks and accepts only `opens_at <= accepted_at < closes_at`. A retry returns the first stored choice, including after the deadline; one answer per player per question. Scores count correct answers; only their elapsed time breaks ties.
+Start schedules a ten-second countdown before question 1's four-second get-ready, so the first answer window opens fourteen seconds after Start. Each later round has a four-second get-ready. Every answer window lasts at most fifteen seconds and closes early when all admitted players have answered. No question is in a phone's response before the host moves to it, and no correct option before its question closes. The database records `clock_timestamp()` after the event and player locks and accepts only `opens_at <= accepted_at < closes_at`. A retry returns the first stored choice, including after the deadline; one answer per player per question. Scores count correct answers; only their elapsed time breaks ties.
 
 Phones poll about every five seconds in the lobby and every two seconds in play, with jitter and one request in flight; the host polls every second. Each poll sends the selected HttpOnly session cookie to a same-origin route, which forwards only its access token to one PostgREST RPC. PostgREST verifies the token; SQL rechecks the live session, account, setup or operator role. Polls never refresh a token or call Supabase Auth. If a poll is refused (an expired one-hour session, for example), the page reloads once, at most once in two minutes: the site's normal page guard renews a live session or shows its sign-in. Answers renew a session about to expire on their own.
 
-**Phase 2 poll cost.** A poll takes no row locks: it reads the event, its current round and question, and the latest closed counted round in one statement against one clock reading, and checks the account without locking it. Scores change only when a question closes, so the first request that needs a closed question's standings stores them (`orientation_tallies` and `orientation_tally_scores`); every later poll reads its own row and the five leaders from them, and End freezes them as the final results, which the draw then uses. A late joiner changes the roster, so the standings are stored again for the new roster. Answers hold their round's advisory key from before their accepted time until they commit, and storing a round's standings takes that key exclusively, so no answer accepted before the close is missed. The stored tables have no foreign keys: a request storing standings must never lock the event row, or it could deadlock with a host command waiting behind an answer; removing players drops the event's stored standings by trigger. Phase 1's live computation remains (`orientation_standings`) and the tests compare the stored standings with it.
+**Phase 2 poll cost.** A poll takes no row locks: it reads the event, its current round and question, and the latest closed counted round against one clock reading, and checks the account without locking it. Scores change only when a question closes, so the first request that needs a closed question's standings stores them (`orientation_tallies` and `orientation_tally_scores`); every later poll reads its own row and the stored leaders and event facts from them, and End freezes them as the final results, which the draw then uses. A late joiner changes the roster, so the standings are stored again for the new roster. Answers hold their round's advisory key from before their accepted time until they commit, and storing a round's standings takes that key exclusively, so no answer accepted before the close is missed. The stored tables have no foreign keys: a request storing standings must never lock the event row, or it could deadlock with a host command waiting behind an answer; removing players drops the event's stored standings by trigger. Phase 1's live computation remains (`orientation_standings`) and the tests compare the stored standings with it.
 
 ### Answers and Supabase Auth
 
@@ -153,13 +189,13 @@ The window lives in `private.auth_surge_windows`, set and ended only with the se
 Focused tests without a database:
 
 ```sh
-node --require ./lib/auth/test-loader.cjs scripts/dev-workflow/run-tests.cjs scripts/orientation/pack.test.cjs scripts/orientation/ops.test.cjs scripts/orientation/load.test.cjs lib/orientation/transport.test.cjs lib/orientation/poll-server.test.cjs lib/orientation/answer-server.test.cjs components/orientation/owner-changes.test.cjs
+node --require ./lib/auth/test-loader.cjs scripts/dev-workflow/run-tests.cjs scripts/orientation/pack.test.cjs scripts/orientation/import.test.cjs scripts/orientation/ops.test.cjs scripts/orientation/load.test.cjs lib/orientation/transport.test.cjs lib/orientation/poll-server.test.cjs lib/orientation/answer-server.test.cjs lib/orientation/screen-server.test.cjs components/orientation/owner-changes.test.cjs components/orientation/event-ui.test.cjs lib/orientation/event-flow.test.cjs lib/orientation/sound.test.cjs
 ```
 
 Database tests are opt-in and use the released local stack only (`ORIENTATION_DB_CONTAINER` names its database container; default `supabase_db_Campusintel`). They create and remove disposable local accounts and events.
 
 ```sh
-ORIENTATION_DB_TEST=1 node --require ./lib/auth/test-loader.cjs scripts/dev-workflow/run-tests.cjs lib/orientation/orientation.database.test.cjs lib/orientation/security.database.test.cjs lib/orientation/ties.database.test.cjs lib/orientation/standings.database.test.cjs
+ORIENTATION_DB_TEST=1 node --require ./lib/auth/test-loader.cjs scripts/dev-workflow/run-tests.cjs lib/orientation/orientation.database.test.cjs lib/orientation/security.database.test.cjs lib/orientation/ties.database.test.cjs lib/orientation/standings.database.test.cjs lib/orientation/event-admission.database.test.cjs lib/orientation/event.database.test.cjs
 supabase test db
 ```
 
@@ -169,17 +205,27 @@ Local load tests run against a local stack with raised local Auth limits and a l
 
 ```sh
 NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321 NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=<local> SUPABASE_SECRET_KEY=<local> \
-ORIENTATION_OPERATOR_EMAIL=<local operator> node scripts/orientation/load.cjs --direct --local --players 300
-ORIENTATION_OPERATOR_EMAIL=<local operator> node scripts/orientation/load.cjs --local --site http://localhost:3000 --players 300
+ORIENTATION_OPERATOR_EMAIL=<local operator> node scripts/orientation/load.cjs --direct --local --players 300 --results-seconds 7
+ORIENTATION_OPERATOR_EMAIL=<local operator> node scripts/orientation/load.cjs --local --site http://localhost:3000 --players 300 --results-seconds 7
 ```
 
 ## Local game checklist
 
-After the stack is released, use the synthetic pack with every correct answer at A. Run the normal sign-in and setup for an operator and three players, with a separate confirmed staff account. Save two named prizes before Start.
+Use the **production build** and a synthetic official pack with every correct answer at A, an operator and separate event staff. Prepare four player accounts: A at 100 level in Finance; B at 200 level in Business Administration; C at 100 level in Business Administration; D at 300 level. Finance has only A. D must receive the fresher-only message on joining and no dashboard quiz card. Repeat the eligibility check with a practice event, which admits D.
 
-Player A answers A on odd-numbered questions and B on even-numbered questions. Player B answers B throughout. Player C joins at question 2 and answers B throughout. After question n, A has ceil(n / 2) correct; B and C have zero. Before the draw the scores are 8, 0, 0 and ranks are 1, 2, 2. After the draw the chosen player has position 2 and the other has position 3. Only A has any correct-answer time. The tie at the two-prize cut-off needs one recorded draw.
+Save two different prizes. A answers A on odd questions and B on even questions; B and C answer B, with at least one missed answer (no answer). A finishes with eight correct; B and C finish with zero, so the second prize needs the recorded draw. Skip one question and answer its spare according to its original question number. Include an early finish and a question that reaches 15 seconds because one player has not answered.
 
-Change a prize during play, then verify the final prize matches that change and cannot be edited after End. Add the staff account by email. Check a winning code on the staff phone against that winner's phone, then collect it and retry collection. Verify the same receipt on host and staff, with the original actor and time. Record each score, position, prize, code match and receipt result. Use the same checks whenever the game is rehearsed again.
+- Run all 15 questions using only the presentation bar for the main actions. Press Next and Space during get-ready and answering: both must leave the question unchanged. Check the six-second gate after timeout and early finish, a repeated Next, and the same stale press from a second operator page.
+- Check the marked question stays in place; facts after 2, 4, 6, 8, 12, 14; top 10 after 5 and 10; only 4th–10th after 15. Advance from every card with Space. End and draw require clicks and confirmations.
+- Switch **Big screen: On** and **Off** during play. Check phones in both setups. Their personal answer marks and position stay; room cards and the finale are on the phone with Off and use **Look at the screen** with On.
+- Check the three podium stages, departments and lasting prize winners. Before first place no private final position or code is visible. After first, verify the player's finish and prize; during departments verify their own department's rank. Finance must be included despite having only one player.
+- Check sound only on the presentation, event mute within a poll, remembered local volume, a reconnect without repeated cues, and reload followed by **Click to resume**. Check reduced motion.
+- Staff check a code typed in lower case with a space, collect concurrently from two staff/operator pages and confirm the same receipt and actor. Verify an old 16-character code too.
+- Tap a rating, change it, check host counts/percentages, then switch off and verify it cannot change. Share the official result image: approved logo, only this player's position and correct count, website; no other name. Practice has no share action.
+- At 1920×1080 and 1280×720 inspect every presentation stage, including long prompts/options and the visible bar. The presentation must not scroll. Inspect host at 1280 and iPhone/Android at 375. Save and **look at every screenshot**: console during play; phone answer, facts, top 10 and finale with each switch setting; each presentation stage. Report unreadable, overlapping or cut-off content.
+- Run the focused, opt-in and full SQL suites on this task's own stack, the app suite, TypeScript, production build and copy guard. Run the 300-player direct local load test with `--results-seconds 7`. Record live poll database time from `pg_stat_statements` beside phase 2's approximately 2 ms and the request percentiles below.
+
+Before starting the local stack, check `docker ps` and active test/build processes. Start only when both are idle, using `supabase start -x logflare,vector,studio,postgres-meta,mailpit,edge-runtime,realtime,supavisor`; never stop another task's stack. If storage is unhealthy, stop this stack, wait one minute and retry once. A second startup failure requires the last 40 log lines, `docker system df` and `docker stats --no-stream`; continue app-only checks. Stop this task's stack when finished.
 
 ## Verification history
 
@@ -228,3 +274,76 @@ Local 300-player load test (laptop: 300 simulated phones, the site and the datab
 The same 300-player game with `--direct` (players straight to the local Data API, no site), on a calm machine: 300 joined, 4,499 answers locked and 1 too late, 0 failed, 0 score mismatches, 0 rank inversions, 0 request errors; live polls p50 24 ms, p95 662 ms, p99 1,697 ms; answers p50 62 ms, p95 853 ms, p99 1,504 ms; host commands p50 44 ms, p95 937 ms. Two earlier `--direct` attempts, at a load average of 40 to 130 from other work on the machine, met the local Data API's 10-connection pool (504, `PGRST003`) and two refused profile updates; the run now confirms a lost host reply against the game's state and retries setup requests.
 
 Another project's database ran on the machine during the site run above (load average 10 to 15). An earlier run on a calmer machine gave live polls p95 90 ms and p99 793 ms, answers p95 218 ms and p99 744 ms, with no errors in play; its page loads and final reads, all fired in the same instant, hit the local Docker gateway's limit (a plain health check fired 300 times at once also had 55 connections reset). Database time per call: a poll about 2 ms, an answer about 2 ms, a host poll 9 to 13 ms. The hosted test project's run is the measure for the day.
+
+### Event upgrade, base e950969, 3–4 December 2026 (local)
+
+**Readiness: BLOCKED by loaded database poll time.** The last 300-player run passed answer, score, rank, error-rate and HTTP latency checks, but its 3.249 ms mean database RPC time remains above the approximately 2 ms target. The performance stop condition was applied; the implementation is left for review without marking that check passed.
+
+The uncommitted upgrade was checked in `feature/orientation-event`, at HEAD `e95096963f12a0daf289cad80e80f8a130268f1b`. Only orientation files changed. No dependencies, audio files or image files were added. The app uses the existing CampusIntell mark for the generated result image.
+
+| New database coverage | Result | Evidence |
+| --- | --- | --- |
+| Admission | PASS | Official 100/200 join; 300 refused; practice open; poll status and dashboard card checked. |
+| Early finish | PASS | Concurrent different players and duplicate final answers close once; one missing keeps 15 seconds; a mid-question joiner counts; skipped answers do not count. |
+| Next | PASS | Refused while open and before six seconds after timeout or early finish; simultaneous operator requests return one success and one stale response. |
+| End | PASS | Refused before the final question closes and its reveal pause completes. |
+| Presentation projection | PASS | Operators control; assigned staff view only; players refused; no early answers, codes, staff, emails or full roster; final board contains only 4th–10th before the podium. |
+| Switches | PASS | Operator-only changes appear in player and presentation polls. |
+| Stats | PASS | Skip/miss streaks, question/board movement, three-place climber threshold, fastest answer, below-40% boundary, everyone-correct/early-finish moments and facts priority. |
+| Departments | PASS | Frozen profile department; average correct; solo department ranked; equal displayed averages with different player counts tie and skip the next place; no-answer players omitted. |
+| Codes and collection | PASS | Six-character alphabet, event uniqueness, forced collision retry, legacy codes, lower case/spaces/dashes, and simultaneous collection recorded once. |
+| Ratings and retention | PASS | One changeable rating per player; closed after switch-off; purge removes ratings, stats, department snapshots and display state. |
+
+| Verification | Result | Details |
+| --- | --- | --- |
+| Focused orientation app tests | PASS | 77 tests passed using the README command. |
+| Opt-in orientation database tests | PASS | All 35 tests passed together on the final code: 21 original and 14 new, including cached-facts, cached-leader privacy and hidden-name regressions. |
+| Full SQL suite | PASS | All 77 files and 13,642 checks passed together. After the final display-cache refinements, all four orientation SQL files and 80 checks passed again. The earlier run and isolated Discovery retry remain in the evidence directory. |
+| Full app suite | PASS after isolated retries | 273 files; 2,307 tests: 2,049 passed, 258 optional skips, zero remaining failures/cancellations. Dashboard and stored-content files passed alone after watchdog stalls. The latest UI and sound cases passed again; the two new cache cases passed in the opt-in database run. |
+| CI recovery database tests | PASS | All ten opt-in recovery isolation tests passed separately. |
+| TypeScript | PASS | Explicit tsc --noEmit --incremental false passed. Application TypeScript is unchanged since the final production build. |
+| Production build | PASS | Final build includes both presentation URLs and their account guards. |
+| Student copy guard | PASS | 11 copy-guard tests passed; stored-content copy checks also passed. |
+| Production browser rehearsal | PASS | Official quiz, four player accounts, 100/200 admission and 300 refusal, two departments including one solo player; all 15 questions, right/wrong/no answer, early finish, timeout, spare, facts, boards, draw, finale, collection and rating. Main actions used the presentation bar alone. |
+| Presentation and phones | PASS | Every hall stage at 1920×1080 and 1280×720; host at 1280; iPhone/Android browser profiles at 375 in both setups. Full ten-row/final seven-row boards, long questions/options, reduced motion, and Space protection on End/Draw were also checked. |
+| Text contrast | PASS | New tile, hall-answer and medal palettes have a minimum measured contrast of 6.08:1; letters and shapes accompany tile colours. |
+| Sound playback | PASS | Real Web Audio context running; 216 oscillator cues and 48 podium noise bursts; measured non-zero output peak 0.1193. Event mute reached the audio gain in 513 ms; volume 0.3 survived reload; resume and reconnect cue deduplication passed. |
+| Share image | PASS | Real 1200×1200 PNG downloaded and inspected; logo, this player's rank/correct total and campusintell.com only. Native file-share payload checked with a browser stub; an operating-system share sheet was not exercised. |
+| Native operating-system share sheet | NOT RUN | File payload checked with a browser stub; the real PNG download was inspected. |
+| 300-player direct local load | PASS (HTTP and scoring) | 300 joined; all 4,500 answers locked, none late, failed or missed; all 300 answered all 15. All 300 final results read; zero score mismatches or rank inversions; 0 request errors in 69,090 requests. The database poll-time gate below remains failed. |
+| Poll database time | FAIL | 3.249 ms mean across 59,220 live orientation_poll RPC calls versus phase 2's approximately 2 ms. Isolated warm cached reads measured 1.280 ms across 1,500 calls. The loaded result does not clear the timing guard; readiness remains blocked. |
+| Scope and whitespace | PASS | 50 changed/new orientation files; no staged files; original checkout clean; git diff --check passed. |
+
+The presentation sign-in return uses `/orientation/screen/<event UUID>` so the selected event survives the shared auth guard without a query string. The original query URL remains supported. The screen-route 503 was the test mock missing the request parser's relative `./config` import; only that mock was fixed. Existing assertions were preserved. Practice reset starts a fresh sound-countdown key while reconnects retain consumed cues.
+
+The first complete load run had correct scores and ranks and zero request errors, but its mean poll database time was 6.52 ms under detailed nested SQL tracing. The display path was then improved: fact text is stored once with the closed question and updated when a name is hidden; cached room reads skip a redundant tally lookup; streaks use the previous stored streak plus the newly closed answer; the personal display uses one prepared indexed query; the compatibility board reuses the stored leaders for an unchanged roster. Roster changes and frozen/drawn results retain the original board path. Score, time, position and prize calculations are unchanged. The final run below uses normal top-level query timing; the earlier runs and tracing profile remain in the evidence directory. Another attempt coincided with a host load average of 213 and failed with network/timeouts; later complete runs had zero request errors and mismatches but still measured 3.17 and 3.53 ms before the final cache improvements.
+
+| Request | Count | p50 ms | p95 ms | p99 ms | Errors |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| answer | 4,500 | 14 | 355 | 678 | 0 |
+| host command | 20 | 29 | 170 | 304 | 0 |
+| host poll | 465 | 25 | 194 | 360 | 0 |
+| join | 300 | 12 | 21 | 46 | 0 |
+| poll (live) | 59,211 | 13 | 183 | 365 | 0 |
+| poll (lobby) | 3,761 | 9 | 46 | 54 | 0 |
+| poll (results) | 833 | 61 | 184 | 262 | 0 |
+
+The direct load used `--direct --local --players 300 --results-seconds 7`, with no site server, browser, test runner or build running alongside it. It exercised the Data API, not a hosted site. Query instrumentation used the local stack administrator and was restored afterward. Temporary SQL-suite memory settings were also restored before the load. Compared with phase 2's calm direct run: live poll p95 183 ms versus 662 ms, answer p95 355 ms versus 853 ms, host-command p95 170 ms versus 937 ms. The HTTP latency gates passed, but the loaded database mean remains above the required budget. Background indexing and system scanning were active around this run; their exact contribution is unproven. An idle-machine confirmation or a decision about the measured budget is still needed. Earlier machine-sleep and saturation failures are preserved; no assertion or game duration was weakened.
+
+Browser evidence is in `/private/tmp/orientation-event-evidence/screenshots/`; the complete list and visual review record are in `screenshots-reviewed.json` beside it. All **77 screenshots** and the downloaded share image were viewed. Hall content fits both sizes without scrolling, overlap or clipping. Phone answer/final pages use ordinary vertical scrolling at 375 px. Initial transition captures of pending draw/third place have clear stable `layout-pending-draw-*` and `layout-third-*` replacements. The share image is `/private/tmp/orientation-event-evidence/downloads/campusintell-orientation.png`.
+
+The local evidence directory also contains `focused-app.log`, `orientation-database.log`, `original-only-database.log`, `event-only-database.log`, `database-suite-final.log`, `orientation-sql-final.log`, `database-suite.log` (earlier run), `discovery-only-sql.log`, `app-summary.json`, the 69 app batch logs and isolated reruns, `typescript.log`, `production-build.log`, `rehearsal.json`, `browser-extras.json`, `practice-browser.json`, `layout-browser.json`, `sound-switch.json`, `share-download.json`, `load-report.json`, `live-poll-timing.json`, `poll-timing.json`, and the final `git-status.txt`. Local account credentials are private and are not part of the report or repository.
+
+Files changed: the orientation API command route and new screen API; orientation/admin layouts and presentation pages; existing host/phone/join/card/result/question components plus the new console, phone views, tiles, room cards, presentation and browser hooks; the contract, polling/clock helpers, event flow, personal copy, sound and share utilities; their orientation app/database tests and fixture; `styles/orientation.css`; the two new orientation SQL tests and phase-2 fixture timing; the five migrations below; this README. `git-status.txt` records every path.
+
+Once the timing gate is resolved, apply in this order with the lobby closed:
+
+1. Push the compatible app first: old database responses and legacy claim codes remain accepted.
+2. Apply `20261204100000_orientation_admission_codes.sql`.
+3. Apply `20261204100100_orientation_early_finish_flow.sql`.
+4. Apply `20261204100200_orientation_event_stats.sql`.
+5. Apply `20261204100300_orientation_event_projection.sql`.
+6. Apply `20261204100400_orientation_screen_controls.sql`.
+7. Rehearse before opening the official lobby. All five migrations were applied locally for this verification.
+
+The owned Supabase stack, production server and test browser are stopped; Docker is empty. Work memory was restored to 4 MB and query tracking to top before shutdown. All changes remain uncommitted and unstaged; nothing was pushed, deployed, linked or run against a hosted project.

@@ -65,7 +65,7 @@ begin
   perform pg_temp.act(p_tag);
   return public.orientation_answer(p_event, (select current_round from private.orientation_events where id = p_event), p_option);
 end $$;
--- Moves the current round so it opened p_seconds ago (16 closes it), as the phase 1 database fixture does.
+-- Moves the current round so it opened p_seconds ago (22 leaves its close seven seconds ago, beyond the event reveal gate).
 create function pg_temp.age(p_event uuid, p_seconds numeric) returns void language plpgsql as $$
 begin
   update private.orientation_events set starts_at = least(starts_at, clock_timestamp() - interval '60 seconds') where id = p_event;
@@ -98,7 +98,7 @@ begin
       then 2000000 else 1000000 end
     from private.orientation_players pl
     where pl.id = a.player_id and a.round_id = (select current_round from private.orientation_events where id = p_event);
-  perform pg_temp.age(p_event, 16);
+  perform pg_temp.age(p_event, 22);
 end $$;
 create function pg_temp.expected_top(p_event uuid) returns jsonb language sql as $$
   select coalesce(jsonb_agg(jsonb_build_object('position', x.position, 'score', x.score, 'name', x.name)
