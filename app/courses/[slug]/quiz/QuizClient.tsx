@@ -315,7 +315,7 @@ export function QuizClient(props: Props): ReactElement | null {
   if (view.screen === 'review') {
     const { attempt } = view
     return <>
-      <ReviewScreen {...identity} questions={attempt.questions} correctCount={attempt.result.score} reported={reported}
+      <ReviewScreen {...identity} courseHref={props.courseHref} questions={attempt.questions} correctCount={attempt.result.score} reported={reported}
         reporting={report ? report.index : null}
         explain={props.explainAvailable === true ? { attemptId: attempt.id, continuityToken, courseHref: props.courseHref,
           signInHref: signInToAttemptHref(props.courseHref, attempt.id), reloadHref: attemptHref(props.courseHref, attempt.id) } : null}
@@ -345,7 +345,7 @@ export function QuizClient(props: Props): ReactElement | null {
       const { topic } = attempt
       const next = topic === null ? -1 : props.topics.indexOf(topic) + 1
       const nextTopic = next > 0 ? props.topics[next] ?? null : null
-      return <InstantResult {...identity} topicsHref={topicsHref} attempt={attempt}
+      return <InstantResult {...identity} courseHref={props.courseHref} topicsHref={topicsHref} attempt={attempt}
         canStartNew={canStartNew && canPractiseTopicAgain(topic, props.topics)} nextTopic={canStartNew ? nextTopic : null}
         starting={busy} error={problem} onRetry={retry}
         onPractiseAgain={() => { if (topic !== null) startInstant(topic) }}
@@ -363,7 +363,7 @@ export function QuizClient(props: Props): ReactElement | null {
   // The page renders a start only when a fresh attempt may start, so a missing brief renders nothing here.
   if (brief === null) return null
   if (view.screen === 'starting') {
-    return <InstantStarting {...identity} topicsHref={topicsHref} topic={view.topic} error={problem} busy={busy}
+    return <InstantStarting {...identity} courseHref={props.courseHref} topicsHref={topicsHref} topic={view.topic} error={problem} busy={busy}
       onRetry={retry} />
   }
   return <IntroScreen {...identity} courseHref={props.courseHref} brief={brief} bankSize={bankSize}

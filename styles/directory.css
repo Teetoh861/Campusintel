@@ -23,7 +23,10 @@
 .dsearch input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:var(--mono);font-size:14px;letter-spacing:.02em;color:var(--n-900);}
 .dsearch input::placeholder{color:var(--n-500);font-family:var(--mono);letter-spacing:.04em;}
 .dsearch .clearx{flex:none;display:none;width:30px;height:30px;align-items:center;justify-content:center;background:transparent;border:0;cursor:pointer;color:var(--n-500);font-family:var(--mono);font-size:15px;line-height:1;}
-.dsearch .clearx:hover{color:var(--n-900);}
+@media (hover: hover) and (pointer: fine) {
+  .dsearch .clearx:hover{color:var(--n-900);}
+}
+.dsearch .clearx:active:where(:not(:disabled):not([aria-disabled="true"])) {color:var(--n-900);}
 .dsearch.has-val .clearx{display:inline-flex;}
 
 /* filter row: groups of monochrome segmented toggles + live count */
@@ -33,7 +36,10 @@
 .seg{display:inline-flex;border:1px solid var(--n-300);background:var(--n-0);}
 .seg button{appearance:none;background:transparent;border:0;border-right:1px solid var(--n-200);cursor:pointer;font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--n-700);padding:0 13px;min-height:40px;transition:background .14s,color .14s;}
 .seg button:last-child{border-right:0;}
-.seg button:hover{background:var(--n-50);color:var(--n-900);}
+@media (hover: hover) and (pointer: fine) {
+  .seg button:hover{background:var(--n-50);color:var(--n-900);}
+}
+.seg button:active:where(:not(:disabled):not([aria-disabled="true"])) {background:var(--n-50);color:var(--n-900);}
 .seg button[aria-pressed="true"]{background:var(--n-900);color:var(--n-0);}
 
 /* live results count + reset */
@@ -41,7 +47,10 @@
 .fcount .rc{font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--n-600);}
 .fcount .rc b{color:var(--n-900);font-weight:600;}
 .fcount .reset{display:none;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--p-600);background:transparent;border:0;cursor:pointer;padding:6px 0;}
-.fcount .reset:hover{color:var(--p-700);}
+@media (hover: hover) and (pointer: fine) {
+  .fcount .reset:hover{color:var(--p-700);}
+}
+.fcount .reset:active:where(:not(:disabled):not([aria-disabled="true"])) {color:var(--p-700);}
 .fcount.filtered .reset{display:inline-flex;}
 
 /* ---------- the grid section ---------- */

@@ -35,7 +35,7 @@ export function BlueCover({ crumbs, kicker, title, lede }: Props) {
             <span key={i} className="inline-flex items-center gap-[10px]">
               {i > 0 ? <span className="text-student-navigation-text-muted">/</span> : null}
               {c.href ? (
-                <Link href={c.href} className="inline-flex min-h-11 items-center transition-colors hover:text-student-navigation-text focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-student-focus-inverse">{c.label}</Link>
+                <Link href={c.href} className="inline-flex min-h-11 items-center transition-colors hover:text-student-navigation-text active:text-student-navigation-text focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-student-focus-inverse">{c.label}</Link>
               ) : (
                 <span className="text-student-navigation-text">{c.label}</span>
               )}

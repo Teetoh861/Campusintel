@@ -95,7 +95,7 @@ test('the topics in order, each with its count before practice and its progress 
   assert.doesNotMatch(html, /<svg|student-topic-go/, 'no arrow icons, like the notes topic list')
   // One way back, and nothing else to choose: Exam mode starts from the course page's card.
   assert.deepEqual(anchors(html).filter(link => !link.includes('student-topic-row')).map(link => [link.match(/href="([^"]+)"/)[1], text(link)]),
-    [['/dashboard', 'Dashboard'], ['/courses/central-route', 'INST101']])
+    [['/courses/central-route', '‹ Back to course'], ['/dashboard', 'Go to Dashboard']])
   assert.doesNotMatch(html, /Exam mode|mode=exam|Pick a topic/)
   assert.match(text(html), /111 questions in the bank/, 'the full bank size is shown with topic counts')
   assert.deepEqual(f.metadata, { title: 'Practise by topic | CampusIntell', robots: { index: false, follow: false } })

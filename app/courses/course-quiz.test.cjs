@@ -130,7 +130,8 @@ async function fixture(quiz, run) {
               timerSeconds: usable.timerSeconds } : null }
         },
       }
-      if (name === 'next/navigation') return { notFound: () => { throw new Error('notFound') },
+      if (name === '@/components/auth/NavigationSession') return { useNavigationSession: () => ({ signedIn: true }) }
+      if (name === 'next/navigation') return { usePathname: () => `/courses/${course.slug}/materials`, notFound: () => { throw new Error('notFound') },
         redirect: href => { throw new Error(`redirect:${href}`) } }
       if (name === './QuizClient') return { QuizClient: function QuizClient() { return null } }
       // Gate behaviour is covered in components/auth; these tests exercise the granted content.
@@ -165,22 +166,20 @@ const graded = (courseId = '40000000-0000-4000-8000-000000000007') => ({ status:
     deadlineAt: '2026-10-24T10:30:00Z', durationSeconds: 1800, questionCount: 50, bankSize: 150, questions: [],
     result: { score: 7, total: 50, timedOut: false, finishedAt: '2026-10-24T10:20:00Z' } } })
 
-test('material breadcrumbs consume canonical Dashboard and All Courses destinations', async () => fixture(validQuiz, async f => {
-  const breadcrumbLinks = element => {
+test('material back links use the verified course and canonical Dashboard destination', async () => fixture(validQuiz, async f => {
+  const links = element => {
     const html = renderToStaticMarkup(element)
-    const breadcrumb = html.match(/<nav\b[^>]*aria-label="Breadcrumb"[^>]*>(.*?)<\/nav>/s)?.[1]
-    assert.ok(breadcrumb, 'course breadcrumb landmark')
-    return [...breadcrumb.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>(.*?)<\/a>/gs)]
-      .map(([, href, label]) => [label, href])
+    const nav = html.match(/<nav\b[^>]*aria-label="Back to"[^>]*>(.*?)<\/nav>/s)?.[1]
+    assert.ok(nav, 'labelled back navigation')
+    return [...nav.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>(.*?)<\/a>/gs)]
+      .map(([, href, label]) => [label.replace(/<[^>]*>/g, '').trim(), href])
   }
-  const expected = [['Dashboard', '/dashboard'], ['All Courses', '/courses']]
-  assert.deepEqual(breadcrumbLinks(await f.materials(params)), [...expected, [course.code, `/courses/${course.slug}`]])
+  assert.deepEqual(links(await f.materials(params)), [['‹ Back to course', `/courses/${course.slug}`], ['Go to Dashboard', '/dashboard']])
 
-  // A changed canonical contract must flow through, without local labels or hrefs.
   f.destinations.dashboard = { id: 'dashboard', href: '/home-regression', label: 'Student home' }
   f.destinations.courses = { id: 'courses', href: '/library-regression', label: 'Course library' }
-  const updated = [['Student home', '/home-regression'], ['Course library', '/library-regression']]
-  assert.deepEqual(breadcrumbLinks(await f.materials(params)), [...updated, [course.code, `/library-regression/${course.slug}`]])
+  assert.deepEqual(links(await f.materials(params)), [['‹ Back to course', `/courses/${course.slug}`], ['Go to Student home', '/home-regression']],
+    'the verified course destination stays intact when a directory destination changes')
 }))
 
 test('fixture restores loaders and the module cache after success and failure', async () => {

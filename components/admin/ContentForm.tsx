@@ -166,7 +166,7 @@ export function ContentForm({ courseId, item, allItems, busy, onSave }: Props): 
         {!sourceValid && <p role="alert" className="text-sm text-red-700">This item has invalid or unsupported stored fields. Editing is unavailable.</p>}
         {validation && <p role="alert" className="text-sm text-red-700">{validation}</p>}
         <button type="submit" disabled={busy || !sourceValid || (dependent && !item && theoryOptions.length === 0)}
-          className="rounded-md bg-blue-900 px-4 py-2 font-medium text-white hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:ring-offset-2 disabled:opacity-60">
+          className="rounded-md bg-blue-900 px-4 py-2 font-medium text-white hover:bg-blue-800 enabled:active:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:ring-offset-2 disabled:opacity-60">
           {busy ? 'Saving…' : item ? 'Save new revision' : 'Create draft'}
         </button>
       </form>

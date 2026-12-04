@@ -44,15 +44,15 @@ export async function notesBlocked(result: NotesResult, slug: string, path: stri
   if (result.status === 'ready') return null
   if (result.status === 'not-found') return notFound()
   if (result.status === 'signed-out') return redirectForStudentState('signed-out', path)
-  if (result.status === 'locked') return <StudentPage band={<PageBand title={title} />}>
+  if (result.status === 'locked') return <StudentPage band={<PageBand title={title} course={result.course} />}>
     <LockedCourseNotice outsideList={result.outsideList} reason={result.reason}
       backHref={`/courses/${encodeURIComponent(slug)}`} backLabel="Back to course"
       plansOnSale={await readPlansOnSale(await createClient()).catch(() => false)} has={buildTimeStudy(slug)} />
   </StudentPage>
-  if (result.status === 'unavailable' && result.notAvailable) return <StudentPage band={<PageBand title={title} />}>
+  if (result.status === 'unavailable' && result.notAvailable) return <StudentPage band={<PageBand title={title} course={result.course} />}>
     <Notice tone="info" title={STUDY_COPY.notYetAvailable}>{null}</Notice>
   </StudentPage>
-  return <StudentPage band={<PageBand title={title} />}>
+  return <StudentPage band={<PageBand title={title} course={result.status === 'unavailable' ? result.course : undefined} />}>
     <ResultNotice state={result.status === 'invariant-failure' ? 'course-invariant' : 'course-unavailable'} retryHref={path} />
   </StudentPage>
 }

@@ -55,7 +55,8 @@ async function fixture(run) {
     try {
       Module._load = function(name, ...args) {
         if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
-        if (name === 'next/navigation') return { notFound: () => { throw new Error('notFound') },
+        if (name === '@/components/auth/NavigationSession') return { useNavigationSession: () => ({ signedIn: true }) }
+        if (name === 'next/navigation') return { usePathname: () => `/courses/ai-practice/${COURSE}`, notFound: () => { throw new Error('notFound') },
           redirect: destination => { throw new Error('redirect:' + destination) } }
         if (name === '@/lib/supabase/server') return { createClient: async () => client }
         if (name === '@/lib/auth/student-state') return { getStudentSessionContext: async (_, supplied) => {
@@ -65,7 +66,7 @@ async function fixture(run) {
           // The real predicates; only the verified read is the fixture's.
           ...original.call(this, local('lib/courses/read-model.ts'), ...args),
           getStudentCourseByIdForVerifiedStudent: async (supplied, id) => {
-            assert.equal(supplied, client); assert.equal(id, COURSE); return { status: 'ok', course: state.course }
+            assert.equal(supplied, client); assert.equal(id, COURSE); return state.lookupStatus ? { status: state.lookupStatus } : { status: 'ok', course: state.course }
           },
         }
         if (name === '@/lib/courses/access') return { getCourseAccessForVerifiedStudent: async (supplied, ids) => {
@@ -243,4 +244,24 @@ test('temporary and unoffered courses show the existing unavailable notice inste
     assert.match(html, /This course isn’t available right now\./)
     assert.doesNotMatch(html, /data-campus-bot/)
   }
+}))
+
+test('Campus Bot bands use the verified course page, or only Dashboard when no course page was verified', async () => fixture(async f => {
+  const destinations = html => {
+    const nav = html.match(/<nav aria-label="Back to"[^>]*>([\s\S]*?)<\/nav>/)[1]
+    return [...nav.matchAll(/<a[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
+      .map(([, href, label]) => [href, label.replace(/<[^>]*>/g, '').trim()])
+  }
+  const dashboard = [['/dashboard', '‹ Back to Dashboard']]
+  const linked = [['/courses/logic', '‹ Back to course'], ['/dashboard', 'Go to Dashboard']]
+  assert.deepEqual(destinations(renderToStaticMarkup(await f.open())), dashboard, 'unlinked course')
+  f.state.course = linkedCourse({ state: 'ready', study: { notes: true } })
+  assert.deepEqual(destinations(renderToStaticMarkup(await f.open())), linked, 'verified course on an institutional address')
+  f.state.enabled = false
+  assert.deepEqual(destinations(renderToStaticMarkup(await f.open())), linked, 'disabled Campus Bot keeps the course')
+  f.state.enabled = true
+  f.state.course = linkedCourse({ state: 'temporarily-unavailable', reason: 'projection-failed' })
+  assert.deepEqual(destinations(renderToStaticMarkup(await f.open())), linked, 'course verified, content unavailable')
+  f.state.lookupStatus = 'unavailable'
+  assert.deepEqual(destinations(renderToStaticMarkup(await f.open())), dashboard, 'course lookup failed')
 }))
