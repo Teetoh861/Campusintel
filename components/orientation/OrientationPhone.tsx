@@ -81,7 +81,7 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
   const q = data.question
   const selected = q ? receipt?.questionId === q.id ? receipt.option : q.selected : null
   const result = q && q.correct !== null
-  if(data.room) return <EventPhone data={data} sentAt={poll.sentAt} receivedAt={poll.receivedAt} selected={selected} pending={pending || Boolean(choice && q && choice.questionId===q.id && !choice.uncertain)} uncertain={Boolean(choice?.questionId===q?.id && choice?.uncertain)} disconnected={Boolean(poll.error)} notice={notice} onAnswer={option=>{ void answer(option) }} onRate={rating=>{ void rate(rating) }} />
+  if(data.room) return <EventPhone data={data} sentAt={poll.sentAt} receivedAt={poll.receivedAt} selected={selected} choice={choice?.questionId===q?.id?choice?.option:null} pending={pending || Boolean(choice && q && choice.questionId===q.id && !choice.uncertain)} uncertain={Boolean(choice?.questionId===q?.id && choice?.uncertain)} disconnected={Boolean(poll.error)} notice={notice} onAnswer={option=>{ void answer(option) }} onRate={rating=>{ void rate(rating) }} />
   return <div className="grid gap-6">
     {poll.error && <p role="status" className="rounded-ci-btn border border-student-border bg-student-brand-surface p-3">{poll.error}</p>}
     {data.kind === 'practice' && <p className="text-sm font-semibold text-student-text-secondary">Practice quiz</p>}

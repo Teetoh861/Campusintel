@@ -14,6 +14,8 @@ import { HostResults } from './HostResults'
 import { HostPrizes } from './HostPrizes'
 import { HostJoining } from './HostJoining'
 import { HostStaff } from './HostStaff'
+import { OperatorPlay } from './OperatorPlay'
+import { HostPlayTools } from './HostPlayTools'
 import { quizButton, quizInput, quizSecondary } from './parts'
 
 const interval=()=>HOST_POLL_MS
@@ -22,12 +24,14 @@ export function OrientationHost({ token,initial=null }: { token: string; initial
   const [eventId,setEventId]=useState<string|null>(null)
   const [pending,setPending]=useState(false), [notice,setNotice]=useState(''), [prizesDirty,setPrizesDirty]=useState(false)
   const [origin,setOrigin]=useState('')
+  const [prizeDraft,setPrizeDraft]=useState<string[]|undefined>()
   const lock=useRef(false)
   const poll=useQuizPoll(initial,hostStateSchema,'/api/orientation/host'+(eventId?'?event='+eventId:''),interval)
   const data=poll.data, room=data?hostRoom(data):null
   const now=useEventClock(room?.serverNow,poll.receivedAt)
   useEffect(()=>setOrigin(window.location.origin),[])
-  useEffect(()=>setPrizesDirty(false),[data?.eventId])
+  useEffect(()=>{ setPrizesDirty(false); setPrizeDraft(undefined) },[data?.eventId])
+  useEffect(()=>{ if(data?.phase==='draft') { setPrizesDirty(false); setPrizeDraft(undefined) } },[data?.phase])
   useEffect(()=>{ if(eventId===null && data?.eventId) setEventId(data.eventId) },[eventId,data?.eventId])
   async function command(action: EventCommand,target?: string,extra: { prizes?: string[]; email?: string }={}): Promise<boolean> {
     if(lock.current || !data?.eventId) return false
@@ -49,6 +53,10 @@ export function OrientationHost({ token,initial=null }: { token: string; initial
   const selected=!eventId || data.eventId===eventId
   const disabled=pending || Boolean(poll.error) || !selected
   const q=room?.question
+  if(room && selected && data.phase!=='draft') return <OperatorPlay data={data} room={room} now={now} sentAt={poll.sentAt} receivedAt={poll.receivedAt} pending={pending} disabled={disabled} notice={poll.error||notice}
+    finalizeBlocked={prizesDirty || (data.phase==='lobby' && !data.winnerCount)} origin={origin} onCommand={action=>{ void command(action) }}
+    tools={<HostPlayTools data={data} eventId={eventId} origin={origin} pending={disabled} onSelect={setEventId} prizeDraft={prizeDraft} prizesDirty={prizesDirty} onDraft={setPrizeDraft}
+      onDirty={dirty=>{ setPrizesDirty(dirty); if(!dirty) setPrizeDraft(undefined) }} command={command} />} />
   return <div className="orientation-host grid gap-6">
     {room && selected && <EventConsole room={room} now={now} disabled={disabled} pending={pending} notice={poll.error||notice}
       switchesAvailable={Boolean(data.room)} finalizeBlocked={prizesDirty || (data.phase==='lobby' && !data.winnerCount)}
@@ -58,7 +66,8 @@ export function OrientationHost({ token,initial=null }: { token: string; initial
       <div className="mt-4 grid gap-5"><label className="grid max-w-xl gap-2 font-semibold">Imported quiz<select className={quizInput} value={eventId??data.eventId??''} disabled={pending} onChange={event=>setEventId(event.target.value)}>
         {data.events.map(event=><option key={event.id} value={event.id}>{event.title} · {event.kind} · {event.phase}</option>)}
       </select></label>
-      {selected && <><HostPrizes key={data.eventId} state={data} pending={disabled} onDirty={setPrizesDirty} save={prizes=>command('prizes',undefined,{ prizes })} />
+      {selected && <><HostPrizes key={data.eventId} state={data} pending={disabled} draft={prizeDraft} initialDirty={prizesDirty} onDraft={setPrizeDraft}
+        onDirty={dirty=>{ setPrizesDirty(dirty); if(!dirty) setPrizeDraft(undefined) }} save={prizes=>command('prizes',undefined,{ prizes })} />
         <HostStaff key={'staff-'+data.eventId} state={data} pending={disabled} add={email=>command('staff-add',undefined,{ email })} remove={id=>{ void command('staff-remove',id) }} />
         <HostJoining origin={origin} pin={data.pin} /><HostQuestions state={data} /></>}
       </div>

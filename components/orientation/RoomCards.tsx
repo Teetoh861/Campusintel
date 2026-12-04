@@ -2,13 +2,13 @@ import { WINNERS_PER_PAGE } from '@/lib/orientation/contract'
 import type { Room } from '@/lib/orientation/contract'
 import type { EventStage } from '@/lib/orientation/event-flow'
 /** Public result fragments are shared by the hall and the no-projector phone view. */
-export function RoomAnswer({ room }: { room: Room }) {
+export function RoomAnswer({ room,brief=false }: { room: Room; brief?: boolean }) {
   const q=room.question
   if(!q || q.correct===null) return null
   return <div className="orientation-room-answer">
     {q.right!==null && <p className="font-bold">{q.right} of {q.players} got it right</p>}
-    {q.fastest && <p>Fastest: {q.fastest.name} · {q.fastest.seconds.toFixed(2)} s</p>}
-    {room.moments.map((moment,index)=><p className="font-semibold" key={index}>{moment}</p>)}
+    {!brief && q.fastest && <p>Fastest: {q.fastest.name} · {q.fastest.seconds.toFixed(2)} s</p>}
+    {!brief && room.moments.map((moment,index)=><p className="font-semibold" key={index}>{moment}</p>)}
   </div>
 }
 export function RoomFacts({ room }: { room: Room }) {
@@ -20,7 +20,7 @@ export function RoomTop({ room,final=false }: { room: Room; final?: boolean }) {
     {final && <p className="orientation-board-note">4th to 10th · The podium is next</p>}
     <ol>{rows.map((row,index)=><li key={index} data-place={row.position<=3?row.position:undefined} data-me={row.isMe||undefined}>
       <b>{row.position}</b><span>{row.name}{row.isMe?<small> · You</small>:null}</span><strong>{row.score}</strong>
-      <span className="orientation-movement">{row.movement===null?'':row.movement>0?`▲ ${row.movement}`:row.movement<0?`▼ ${-row.movement}`:'—'}</span>
+      <span className="orientation-movement">{row.movement===null||row.movement===0?'':`${row.movement>0?'Up':'Down'} ${Math.abs(row.movement)}`}</span>
     </li>)}</ol>
   </section>
 }

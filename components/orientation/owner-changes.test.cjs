@@ -40,7 +40,7 @@ test('winner phone presents awarded position, full name, prize and then a large 
   const html=renderToStaticMarkup(React.createElement(Claim,{ me }))
   assert.match(html,/Position 1/);assert.match(html,/Amara Okafor/);assert.match(html,/Book voucher/)
   assert.ok(html.indexOf('Book voucher')<html.indexOf('0123 4567 89AB CDEF'))
-  assert.match(html,/text-2xl/)
+  assert.match(html,/orientation-ticket-code/)
   const collected=renderToStaticMarkup(React.createElement(Claim,{ me:{ ...me,collected:true } }))
   for (const text of ['Position 1','Amara Okafor','Book voucher','Collected']) assert.ok(collected.includes(text))
   assert.ok(!collected.includes('0123 4567'))
@@ -107,11 +107,11 @@ test('a phone waiting for the draw refreshes on its own and offers no Check priz
 }))
 
 test('only a practice quiz that has started offers Reset; an official quiz never does',async () => fixture(async () => {
-  const { OrientationHost }=require('./OrientationHost.tsx')
+  const { HostPlayTools }=require('./HostPlayTools.tsx')
   const base={ status:'ok',events:[{ id:event,title:'Orientation quiz',kind:'practice',phase:'ended' }],eventId:event,title:'Orientation quiz',
     pin:null,prizes:['Book voucher'],winnerCount:1,startsAt:null,staff:[],serverNow:'2026-12-07T12:00:00Z',questionId:null,number:null,
     opensAt:null,closesAt:null,answered:0,questions:[],players:[],ties:null,draw:null,winners:[] }
-  const render=state=>renderToStaticMarkup(React.createElement(OrientationHost,{ token:'rendered-session',initial:state }))
+  const render=state=>renderToStaticMarkup(React.createElement(HostPlayTools,{ data:state,eventId:event,origin:'',pending:false,prizesDirty:false,onSelect(){},onDirty(){},onDraft(){},command:async()=>true }))
   for (const phase of ['lobby','live','ended','off']) assert.match(render({ ...base,kind:'practice',phase }),/Reset practice quiz/,phase)
   assert.doesNotMatch(render({ ...base,kind:'practice',phase:'draft' }),/Reset practice quiz/)
   for (const phase of ['draft','lobby','live','ended','off']) assert.doesNotMatch(render({ ...base,kind:'official',phase }),/Reset/,phase)

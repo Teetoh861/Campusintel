@@ -17,7 +17,7 @@ export function EventConsole({ room,now,disabled,pending,notice,onCommand,compac
     const press=(event: KeyboardEvent)=>{
       if (event.code!=='Space') return
       const target=event.target instanceof HTMLElement?event.target:null
-      const editing=Boolean(target?.closest('input,textarea,select,[contenteditable]'))
+      const editing=Boolean(target?.closest('input,textarea,select,[contenteditable],[role="dialog"]'))
       if (editing) return
       event.preventDefault()
       // Suppress native Space clicks on Start, End, Draw, switches and disclosure controls.
