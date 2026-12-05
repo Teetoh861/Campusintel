@@ -12,7 +12,7 @@ export function RoomAnswer({ room }: { room: Room }) {
   </div>
 }
 export function RoomFacts({ room }: { room: Room }) {
-  return <section className="orientation-facts" data-long={room.facts.some(fact=>fact.length>150)||undefined}><h2>Facts</h2>{room.facts.map((fact,index)=><p key={index}>{fact}</p>)}</section>
+  return <section className="orientation-facts" data-long={room.facts.some(fact=>fact.text.length>150)||undefined}><h2>Facts</h2>{room.facts.map((fact,index)=><p key={index}>{fact.text}</p>)}</section>
 }
 export function RoomTop({ room,final=false }: { room: Room; final?: boolean }) {
   const rows=final?room.top.filter(row=>row.position>=4 && row.position<=10):room.top
