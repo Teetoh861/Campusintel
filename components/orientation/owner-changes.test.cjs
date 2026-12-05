@@ -9,12 +9,14 @@ const event = crypto.randomUUID(), other = crypto.randomUUID()
 
 async function fixture(run) {
   const load = Module._load, extension = Module._extensions['.tsx'], cache = new Set(Object.keys(require.cache))
-  const state = { status:'ready',events:[{ id:event,title:'Orientation quiz' }],calls:[],props:null,failure:false,mockStaff:false }
+  const state = { notice:null,status:'ready',events:[{ id:event,title:'Orientation quiz' }],calls:[],props:null,failure:false,mockStaff:false }
   try {
     Module._extensions['.tsx'] = (module,file) => module._compile(ts.transpileModule(fs.readFileSync(file,'utf8'),{
       compilerOptions:{ module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,jsx:ts.JsxEmit.ReactJSX,esModuleInterop:true },
     }).outputText,file)
     Module._load = function(name,...args) {
+      if (name === 'next/navigation') return { redirect:href => { throw Error('redirect:'+href) } }
+      if (name.endsWith('QuizNoticeProvider')) return { useQuizNotice:() => state.notice }
       if (name === 'next/link') return { __esModule:true,default:({ children,...props }) => React.createElement('a',props,children) }
       if (name === '@/components/student/StudentPage') return { StudentPage:({ children }) => React.createElement('main',null,children) }
       if (name === '@/components/auth/AuthShell') return { AuthUnavailable:() => React.createElement('p',null,'Unavailable') }
@@ -47,27 +49,14 @@ test('winner phone presents awarded position, full name, prize and then a large 
 }))
 test('single-event staff form shows only its assigned event and code task',async () => fixture(async () => {
   const { StaffCollection } = require('./StaffCollection.tsx')
-  const html=renderToStaticMarkup(React.createElement(StaffCollection,{ events:[{ id:event,title:'Orientation quiz' }],initialEvent:event,token:'rendered-session' }))
-  for (const text of ['Prize collection','Orientation quiz','Claim code','Check code']) assert.ok(html.includes(text))
+  const html=renderToStaticMarkup(React.createElement(StaffCollection,{ event:{ id:event,title:'Orientation quiz' },token:'rendered-session' }))
+  for (const text of ['Claim code','Check code']) assert.ok(html.includes(text))
   assert.doesNotMatch(html,/<select|Start quiz|Question preview|Staff account email|Book voucher/)
 }))
-test('staff page authorizes from the session through its event RPC and refuses accounts with no event membership',async () => fixture(async state => {
-  state.mockStaff=true;state.events=[]
+test('the retired collection page redirects to the Dashboard without reading events or codes',async () => fixture(async state => {
   const page=require('../../app/orientation/collect/page.tsx').default
-  const html=renderToStaticMarkup(await page({ searchParams:Promise.resolve({ event:other }) }))
-  assert.match(html,/Staff access required/);assert.ok(!html.includes('Collection form'))
-  assert.deepEqual(state.calls,[['orientation_staff_events']])
-}))
-test('staff page never selects an unassigned event from a URL, and signed-out or unavailable accounts get no codes',async () => fixture(async state => {
-  state.mockStaff=true
-  const page=require('../../app/orientation/collect/page.tsx').default
-  renderToStaticMarkup(await page({ searchParams:Promise.resolve({ event:other }) }))
-  assert.equal(state.props.initialEvent,event);assert.deepEqual(state.props.events,[{ id:event,title:'Orientation quiz' }])
-  state.calls=[];state.status='signed-out'
-  assert.match(renderToStaticMarkup(await page({ searchParams:Promise.resolve({}) })),/Sign in to continue/)
+  assert.throws(() => page(),/redirect:\/dashboard/)
   assert.deepEqual(state.calls,[])
-  state.status='ready';state.failure=true
-  assert.match(renderToStaticMarkup(await page({ searchParams:Promise.resolve({}) })),/Unavailable/)
 }))
 
 test('prize names can be edited before End; ended and off events show the frozen names without edit controls',async () => fixture(async () => {
@@ -116,11 +105,11 @@ test('only a practice quiz that has started offers Reset; an official quiz never
   assert.doesNotMatch(render({ ...base,kind:'practice',phase:'draft' }),/Reset practice quiz/)
   for (const phase of ['draft','lobby','live','ended','off']) assert.doesNotMatch(render({ ...base,kind:'official',phase }),/Reset/,phase)
 }))
-test('launch batch 4, item 5: beside Join quiz the Dashboard card\'s Game PIN box is sized for its 6 digits, not the card\'s width',async () => fixture(async () => {
+test('launch batch 4, item 5: beside Join quiz the Dashboard card\'s Game PIN box is sized for its 6 digits, not the card\'s width',async () => fixture(async state => {
   const { QuizCardClient } = require('./QuizCardClient.tsx')
-  const initial = { status:'join',eventId:event,title:'Orientation quiz',phase:'lobby',firstName:'Ada' }
-  const html = renderToStaticMarkup(React.createElement(QuizCardClient,{ initial }))
-  const form = html.match(/<form class="([^"]*)"/)[1].split(' '), input = html.match(/<input class="([^"]*)"/)[1].split(' ')
+  state.notice = { status:'open',eventId:event,title:'Orientation quiz',recheckAfter:20,staff:null }
+  const html = renderToStaticMarkup(React.createElement(QuizCardClient))
+  const form = html.match(/<form class="([^"]*)"/)[1].split(' '), input = html.match(/<input[^>]* class="([^"]*)"/)[1].split(' ')
   // Phones: the box and the button each take the card's width. From tablet up they sit side by side at their own widths.
   assert.ok(form.includes('grid') && !form.some(name => /^grid-cols/.test(name)), 'stacked on a phone')
   assert.ok(form.includes('tablet:grid-cols-[auto_auto]') && form.includes('tablet:justify-start'), form.join(' '))
@@ -141,7 +130,7 @@ test('an ineligible player sees the fresher restriction and the dashboard card s
   const html=renderToStaticMarkup(React.createElement(OrientationPhone,{ initial,eventId:event,token:'rendered-session' }))
   assert.match(html,/This quiz is for 100 and 200 level students\./)
   assert.match(html,/Continue to CampusIntell/); assert.doesNotMatch(html,/<form/)
-  assert.equal(renderToStaticMarkup(React.createElement(QuizCardClient,{ initial })),'')
+  assert.equal(renderToStaticMarkup(React.createElement(QuizCardClient)),'')
 }))
 test('six-character prize codes group in threes and legacy codes retain groups of four',async () => fixture(async () => {
   const { formatClaimCode }=require('../../lib/orientation/clock.ts')
