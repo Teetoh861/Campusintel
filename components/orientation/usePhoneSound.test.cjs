@@ -1,0 +1,152 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),Module=require('node:module'),path=require('node:path')
+const start=Date.parse('2026-12-07T10:00:00Z'),at=ms=>new Date(start+ms).toISOString()
+const HOOK=path.join(__dirname,'usePhoneSound.ts'),UNLOCKS=['touchend','pointerup','click','keydown']
+function playing(number=1,extra={}){
+  const opens=(number-1)*30000
+  const q={id:'q-'+number,number,prompt:'Which?',options:['A','B','C','D'],opensAt:at(opens),closesAt:at(opens+15000),selected:null,correct:null}
+  return {status:'ok',eventId:'event-1',serverNow:at(opens),question:q,room:{phase:'live',question:q,startsAt:at(-4000),facts:[],sound:true},...extra}
+}
+const same=(a,b)=>Array.isArray(a)&&Array.isArray(b)&&a.length===b.length&&a.every((value,i)=>Object.is(value,b[i]))
+/** A small React stand-in: hooks keep slots in call order, effects run after each render, a changed state renders again. */
+function world(stored=null){
+  const w={slots:[],pending:[],cursor:0,dirty:false,setStates:0,clock:1000,hidden:false,listeners:[],intervals:[],contexts:[],
+    store:stored===null?{}:{'orientation-phone-muted':stored}}
+  w.react={
+    useState(initial){const i=w.cursor++;w.slots[i]??={value:initial};const slot=w.slots[i]
+      return [slot.value,value=>{w.setStates++;const next=typeof value==='function'?value(slot.value):value;if(!Object.is(next,slot.value)){slot.value=next;w.dirty=true}}]},
+    useRef(initial){const i=w.cursor++;w.slots[i]??={current:initial};return w.slots[i]},
+    useCallback(fn,deps){const i=w.cursor++;if(!w.slots[i]||!same(w.slots[i].deps,deps))w.slots[i]={fn,deps};return w.slots[i].fn},
+    useEffect(fn,deps){const i=w.cursor++,slot=w.slots[i];if(!slot||!same(slot.deps,deps)){w.pending.push({i,fn});w.slots[i]={deps,cleanup:slot?.cleanup,effect:true}}},
+  }
+  class Context {
+    constructor(){Object.assign(this,{state:'suspended',sampleRate:48000,currentTime:0,destination:{},tones:[],silent:0,closed:false});w.contexts.push(this)}
+    createBuffer(channels,length,rate){return {channels,length,rate}}
+    createBufferSource(){const context=this;return {connect(){},disconnect(){},start(){context.silent++}}}
+    createOscillator(){const context=this,tone={};return Object.assign(tone,{frequency:{setValueAtTime(hz){if(tone.hz===undefined){tone.hz=hz;context.tones.push(hz)}},exponentialRampToValueAtTime(){}},
+      connect(){},disconnect(){},start(){},stop(){}})}
+    createGain(){return {gain:{setValueAtTime(){},exponentialRampToValueAtTime(){}},connect(){},disconnect(){}}}
+    resume(){this.state='running';return Promise.resolve()}
+    close(){this.closed=true;this.state='closed';return Promise.resolve()}
+  }
+  w.globals={
+    document:{get hidden(){return w.hidden},addEventListener(name,fn,options){w.listeners.push({name,fn,options})},
+      removeEventListener(name,fn,options){const i=w.listeners.findIndex(l=>l.name===name&&l.fn===fn&&Boolean(l.options?.capture)===Boolean(options?.capture));if(i>=0)w.listeners.splice(i,1)}},
+    localStorage:{getItem(key){return key in w.store?w.store[key]:null},setItem(key,value){w.store[key]=String(value)}},
+    AudioContext:Context,
+    setInterval(fn,ms){const timer={fn,ms,cleared:false};w.intervals.push(timer);return timer},
+    clearInterval(timer){if(timer)timer.cleared=true},
+    performance:{now:()=>w.clock},
+  }
+  w.dispatch=name=>{for(const listener of w.listeners.filter(l=>l.name===name))listener.fn({type:name})}
+  w.running=()=>w.intervals.filter(timer=>!timer.cleared)
+  w.advance=(from,to)=>{for(let ms=from;ms<=to;ms+=50){w.clock=ms;for(const timer of w.running())timer.fn()}}
+  return w
+}
+/** Install the stand-ins only for the synchronous body of one test, then restore every global. */
+function withHook(w,run){
+  const saved=Object.fromEntries(Object.keys(w.globals).map(key=>[key,Object.getOwnPropertyDescriptor(globalThis,key)])),load=Module._load
+  for(const [key,value] of Object.entries(w.globals)) Object.defineProperty(globalThis,key,{value,configurable:true,writable:true})
+  Module._load=function(name,...args){return name==='react'?w.react:load.call(this,name,...args)}
+  delete require.cache[HOOK]
+  try {
+    const {usePhoneSound,PHONE_SOUND_CHECK_MS}=require(HOOK)
+    const flush=()=>{for(const {i,fn} of w.pending.splice(0)){w.slots[i].cleanup?.();w.slots[i].cleanup=fn()}}
+    const render=(...args)=>{let result,rounds=0;do{w.dirty=false;w.cursor=0;result=usePhoneSound(...args);flush()}while(w.dirty&&++rounds<5);return result}
+    const unmount=()=>{for(const slot of w.slots) if(slot?.effect&&typeof slot.cleanup==='function'){slot.cleanup();slot.cleanup=undefined}}
+    run({render,unmount,PHONE_SOUND_CHECK_MS})
+  } finally {
+    Module._load=load;delete require.cache[HOOK]
+    for(const [key,descriptor] of Object.entries(saved)) if(descriptor)Object.defineProperty(globalThis,key,descriptor);else delete globalThis[key]
+  }
+}
+test('before joining nothing listens; the Join tap unlocks one context with a silent frame; a joined phone hears only real taps',()=>{
+  const w=world()
+  withHook(w,({render,PHONE_SOUND_CHECK_MS})=>{
+    let sound=render(null,null,null,null,false)
+    assert.equal(sound.available,false);assert.equal(sound.muted,false)
+    assert.equal(w.listeners.length,0);assert.equal(w.intervals.length,0)
+    sound.unlock();sound.unlock()
+    assert.equal(w.contexts.length,1);assert.equal(w.contexts[0].state,'running');assert.equal(w.contexts[0].silent,1)
+    const lobby=playing();lobby.phase=lobby.room.phase='lobby';lobby.question=null;lobby.room.question=null
+    sound=render(lobby,1000,1000,null,false)
+    assert.equal(sound.available,true)
+    assert.deepEqual(w.listeners.filter(l=>l.name!=='visibilitychange').map(l=>l.name).sort(),[...UNLOCKS].sort())
+    for(const listener of w.listeners.filter(l=>l.name!=='visibilitychange')) assert.deepEqual(listener.options,{capture:true,passive:true},listener.name)
+    assert.equal(w.listeners.some(l=>['pointerdown','touchstart'].includes(l.name)),false,'a touch pointerdown or touchstart cannot unlock audio')
+    assert.equal(w.running().length,1);assert.equal(w.running()[0].ms,50);assert.equal(PHONE_SOUND_CHECK_MS,50)
+    assert.equal(w.contexts.length,1);assert.deepEqual(w.contexts[0].tones,[],'the lobby is silent')
+  })
+})
+test('a whole question through the hook: fifteen soft ticks, the last five higher, one mark, and no re-render from the sound clock',()=>{
+  const w=world()
+  withHook(w,({render})=>{
+    render(null,null,null,null,false).unlock()
+    const data=playing(),tones=w.contexts[0].tones
+    render(data,1000,1000,null,false)
+    assert.deepEqual(tones,[740],'the open question ticks its first second at once')
+    const before=w.setStates
+    w.advance(1000,16000)
+    assert.deepEqual(tones,[...Array(10).fill(740),...Array(5).fill(880)])
+    assert.equal(w.setStates,before,'sound checks never set state, so the game is not re-rendered by them')
+    const marked=playing(1,{serverNow:at(15200)});marked.question.correct=2
+    w.clock=16300;render(marked,16100,16300,null,false)
+    assert.deepEqual(tones.slice(15),[330],'no answer: the not-right tone, once')
+    w.advance(16300,24000);assert.equal(tones.length,16)
+    const next=playing(2);w.clock=40000;render(next,40000,40000,null,false);assert.deepEqual(tones.slice(16),[740])
+    render(next,40000,40000,null,true);w.advance(41000,41000);assert.equal(tones.length,17,'the answer tap stops the ticks')
+    render(next,40000,40000,1,false);w.advance(42000,54000);assert.equal(tones.length,17,'the receipt keeps them stopped')
+    const right=playing(2,{serverNow:at(45000)});right.question.correct=1
+    w.clock=55100;render(right,55000,55100,1,false);assert.deepEqual(tones.slice(17),[660],'a right answer has its own tone')
+  })
+})
+test('after a reload the first real tap unlocks; cues before it pass silently and never replay',()=>{
+  const w=world()
+  withHook(w,({render})=>{
+    render(playing(),1000,1000,null,false)
+    w.advance(1000,1500)
+    assert.equal(w.contexts.length,0,'no audio before a tap')
+    w.dispatch('touchend')
+    assert.equal(w.contexts.length,1);assert.equal(w.contexts[0].state,'running');assert.equal(w.contexts[0].silent,1)
+    w.advance(1550,1950);assert.deepEqual(w.contexts[0].tones,[],'the second that passed in silence is not replayed')
+    w.advance(2000,2000);assert.deepEqual(w.contexts[0].tones,[740])
+    w.dispatch('click');w.dispatch('pointerup');assert.equal(w.contexts.length,1,'later taps reuse the same context')
+  })
+})
+test('the device remembers its mute; the operator switch, a hidden page and the finished game each silence the phone',()=>{
+  const w=world('true')
+  withHook(w,({render})=>{
+    let data=playing(),sound=render(data,1000,1000,null,false)
+    assert.equal(sound.muted,true,'a stored mute survives the reload');assert.equal(sound.available,true)
+    w.dispatch('touchend');const tones=w.contexts[0].tones
+    w.advance(1000,3000);assert.deepEqual(tones,[])
+    sound.toggle();sound=render(data,1000,1000,null,false)
+    assert.equal(sound.muted,false);assert.equal(w.store['orientation-phone-muted'],'false');assert.deepEqual(tones,[],'unmuting never replays')
+    w.advance(4000,4000);assert.deepEqual(tones,[740])
+    sound.toggle();sound=render(data,1000,1000,null,false);assert.equal(sound.muted,true);assert.equal(w.store['orientation-phone-muted'],'true')
+    w.advance(5000,5000);assert.equal(tones.length,1,'muted at once')
+    sound.toggle();sound=render(data,1000,1000,null,false)
+    data=playing();data.room.sound=false
+    sound=render(data,1000,1000,null,false);assert.equal(sound.available,false,'no button while the operator has Sound off')
+    w.advance(6000,7000);assert.equal(tones.length,1)
+    data=playing();sound=render(data,1000,1000,null,false);assert.equal(sound.available,true)
+    w.advance(7050,7950);assert.equal(tones.length,1,'switching Sound back on never replays');w.advance(8000,8000);assert.equal(tones.length,2)
+    w.hidden=true;w.dispatch('visibilitychange');w.advance(9000,9000);assert.equal(tones.length,2,'a hidden page is silent')
+    // The clock started at 1000, so 10000 is second 6 and 11000 is second 5, the first of the higher last five.
+    w.hidden=false;w.dispatch('visibilitychange');w.advance(9050,9950);assert.equal(tones.length,2,'showing the page never replays')
+    w.advance(10000,11000);assert.deepEqual(tones.slice(2),[740,880])
+    for(const phase of ['ended','off']) {
+      const done=playing();done.phase=done.room.phase=phase
+      sound=render(done,1000,1000,null,false);assert.equal(sound.available,false,phase)
+      assert.equal(w.listeners.length,0,`${phase}: no listeners`);assert.equal(w.running().length,0,`${phase}: no sound clock`)
+    }
+  })
+})
+test('unmounting removes every listener, stops the sound clock and closes the context',()=>{
+  const w=world()
+  withHook(w,({render,unmount})=>{
+    render(playing(),1000,1000,null,false);w.dispatch('touchend')
+    assert.ok(w.listeners.length>0);assert.equal(w.running().length,1)
+    unmount()
+    assert.equal(w.listeners.length,0);assert.equal(w.running().length,0);assert.equal(w.contexts[0].closed,true)
+  })
+})

@@ -15,6 +15,10 @@ Choose **On** only after a player can read the projected question and every opti
 
 ### Operator run sheet
 
+The host's play view keeps the controls, MC panel and phone preview together. **MC panel: On/Off** is remembered in this browser on this laptop; On is the default. Off removes the panel and widens the controls and phone preview. It never changes the event or a student's screen. **Big screen: On/Off** remains the separate event switch described above.
+
+Use **Quiz setup and results** for prizes, staff, players, collection and other controls. Unsaved prize edits survive closing and reopening this dialog and still prevent Start or End until saved. A practice reset clears the old draft. The phone preview uses shared room content; personal answers, positions and prize codes remain on each student's phone. Only the separate presentation plays sound.
+
 1. Check the question preview, prizes and staff before opening the lobby. The preview disappears when the lobby opens.
 2. **Open lobby**. Read the PIN and allow time for the joined count to settle. Students confirm that their names may appear on the leaderboard and big screen.
 3. Click **Start quiz**, check the player count in the confirmation and confirm. Space cannot start the quiz. The ten-second countdown leads into four seconds of get-ready.
@@ -531,3 +535,66 @@ All changes live in this one worktree/branch and remain **uncommitted and unstag
 ```
 
 HEAD remains `0366c670226369dfb06a95c17d3821af5d35c882`. The exact facts-assertion and fixture diffs are [facts-assertions.patch](/private/tmp/orientation-facts-evidence/facts-assertions.patch) and [facts-fixtures.patch](/private/tmp/orientation-facts-evidence/facts-fixtures.patch). The complete local diff, including new SQL files, is `/private/tmp/orientation-facts-evidence/facts-source.patch`.
+<!-- BEGIN ORIENTATION UI POLISH REPORT -->
+### MC panel and phone polish, base 0366c67, 4 December 2026 (local)
+
+Implemented the laptop-only MC panel preference and the phone/operator presentation changes on `feature/orientation-ui-polish`, in `/private/tmp/campusintel-orientation-polish`. The panel defaults to On, validates remembered On/Off values, and remains usable when storage is blocked. It never sends an event command. Off removes the panel and expands the controls and phone preview.
+
+The phone has a stable header/timer area, centred waiting/countdown views, a draining answer timer, letter/shape/colour tiles, an explicit locked choice with dimmed alternatives, a focused personal result, clean room cards, the student's top-10 highlight and a prize ticket. Answers and room results use disclosures. The operator's main action stays at y=674 px with an 88 px target in the checked 1280×800 stages, in both MC modes; its PIN is 56 px. Unsaved prize drafts survive the setup dialog and still block Start/End; practice reset clears them.
+
+**The existing loaded database poll-time gate remains BLOCKED.** No new load measurement is claimed. This change adds no migration, API call, polling stream, dependency or generated product image. Authentication, scoring, answer acceptance, round transitions and event-wide screen/sound switches retain their existing guards.
+
+The [review report with embedded before-and-after screenshots](/private/tmp/orientation-ui-evidence/report.html) includes every requested phone state, both MC layouts through play and full-page finale screenshots. The canonical screenshot directories are `/private/tmp/orientation-ui-evidence/before/` and `after/`.
+
+| Check | Result | Evidence |
+| --- | --- | --- |
+| Focused orientation tests | PASS | 78 tests; `focused.log`. |
+| Device preference and UI interactions | PASS | `after-controls-checks.json`: default On, Off across reload, invalid/blocked storage, zero switch mutations, 11-to-8 timer drain, locked/dimmed choices, reduced motion and retained prize draft. |
+| Operator layout | PASS | `after-checks.json`: 18 captures at 1280×800, unchanged main-button position/height, no panel scrolling or tile text overflow. |
+| Selection layout | PASS | `after-targeted-checks.json`: every tile keeps its position and height after a choice. |
+| Full application/workflow/TypeScript checks | PASS | 2,016 app tests passed, 270 optional skips; 43 workflow tests passed; TypeScript passed. |
+| Production build and landing page | PASS after setup recovery | Normal frozen-lockfile dependencies; `build.log` and `landing-static.log`. The initial linked-dependency failure remains in `verification.log`. |
+| Database/load/native share rehearsal | NOT RUN | UI-only scope; prior timing blocker retained. |
+
+```text
+PASS    Application tests — 2016 passed, 0 failed, 270 skipped
+PASS    Workflow tests — 43 passed, 0 failed, 0 skipped
+PASS    TypeScript — pnpm exec tsc --noEmit
+PASS    Diff whitespace — tracked and untracked changes
+PASS    Focused orientation tests — 78 passed, 0 failed
+PASS    Production build — direct Node 22 pnpm build after normal frozen-lockfile install
+PASS    The landing page (/) is a static page: built once, never re-rendered, 88.1 KB of HTML.
+PASS    Browser controls and reviewed layouts
+UI work: ready for review
+Launch readiness: prior loaded database timing gate remains BLOCKED
+```
+
+Customer review used the real components with schema-validated synthetic projections for Ada Okafor, 287 joined players, right/wrong/missed answers, a personal top-10 row, own department, and winning/collected prizes. Chromium used the complete application stylesheet set and local font. This is UI evidence, not a new signed-in database rehearsal or a native Safari/share-sheet check.
+
+Visual findings: the baseline host heading was overlapped by its sticky controls at 1280×800. The first polish pass cut off the longest question's last tile at 375×812, hid the bottom top-10 rows in the operator preview, and overflowed the MC answer tile; each was corrected. The final linked captures were visually inspected. Winner and collected phone content continues below the first viewport through normal vertical scrolling, with full-page evidence. No unreadable, overlapping or clipped content remained in the final checked play views.
+
+| Phone state at 375 px | Before | After |
+| --- | --- | --- |
+| Lobby | [Before](/private/tmp/orientation-ui-evidence/before/phone-lobby-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-lobby-375.png) |
+| Start countdown | [Before](/private/tmp/orientation-ui-evidence/before/phone-start-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-start-375.png) |
+| Get ready | [Before](/private/tmp/orientation-ui-evidence/before/phone-ready-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-ready-375.png) |
+| Question | [Before](/private/tmp/orientation-ui-evidence/before/phone-question-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-question-375.png) |
+| Long question | [Before](/private/tmp/orientation-ui-evidence/before/phone-long-question-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-long-question-375.png) |
+| Answer locked in | [Before](/private/tmp/orientation-ui-evidence/before/phone-locked-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-locked-375.png) |
+| Correct result | [Before](/private/tmp/orientation-ui-evidence/before/phone-correct-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-correct-375.png) |
+| Incorrect result | [Before](/private/tmp/orientation-ui-evidence/before/phone-incorrect-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-incorrect-375.png) |
+| No answer | [Before](/private/tmp/orientation-ui-evidence/before/phone-no-answer-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-no-answer-375.png) |
+| Facts | [Before](/private/tmp/orientation-ui-evidence/before/phone-facts-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-facts-375.png) |
+| Top 10 | [Before](/private/tmp/orientation-ui-evidence/before/phone-top-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-top-375.png) |
+| Final top 10 | [Before](/private/tmp/orientation-ui-evidence/before/phone-final-top-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-final-top-375.png) |
+| Waiting for the draw | [Before](/private/tmp/orientation-ui-evidence/before/phone-draw-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-draw-375.png) |
+| Podium reveal | [Before](/private/tmp/orientation-ui-evidence/before/phone-third-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-third-375.png) |
+| Department result | [Before](/private/tmp/orientation-ui-evidence/before/phone-departments-375.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-departments-375.png) |
+| Finale | [Before](/private/tmp/orientation-ui-evidence/before/phone-finale-375-full.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-finale-375-full.png) |
+| Prize ticket | [Before](/private/tmp/orientation-ui-evidence/before/phone-winner-375-full.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-winner-375-full.png) |
+| Prize collected | [Before](/private/tmp/orientation-ui-evidence/before/phone-collected-375-full.png) | [After](/private/tmp/orientation-ui-evidence/after/phone-collected-375-full.png) |
+
+The browser harness initially omitted shared styles, then retained a prior Off preference between sessions; the reported evidence uses the complete stylesheet set and operator labels matching the rendered state. The first controls-only retry hit a CDP navigation timeout alongside the full suite; its isolated follow-up is recorded without changing product timing or acceptance assertions.
+
+All changes remain unstaged and uncommitted for review. The original checkout remains unchanged; nothing was pushed, deployed, linked or run against hosted data. The temporary browser and preview server are stopped.
+<!-- END ORIENTATION UI POLISH REPORT -->

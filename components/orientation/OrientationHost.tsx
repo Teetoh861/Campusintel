@@ -14,6 +14,9 @@ import { HostResults } from './HostResults'
 import { HostPrizes } from './HostPrizes'
 import { HostJoining } from './HostJoining'
 import { HostStaff } from './HostStaff'
+import { OperatorPlay } from './OperatorPlay'
+import { HostPlayTools } from './HostPlayTools'
+import { ConfirmAction } from './ConfirmAction'
 import { quizButton, quizInput, quizSecondary } from './parts'
 
 const interval=()=>HOST_POLL_MS
@@ -22,12 +25,14 @@ export function OrientationHost({ token,initial=null }: { token: string; initial
   const [eventId,setEventId]=useState<string|null>(null)
   const [pending,setPending]=useState(false), [notice,setNotice]=useState(''), [prizesDirty,setPrizesDirty]=useState(false)
   const [origin,setOrigin]=useState('')
+  const [prizeDraft,setPrizeDraft]=useState<string[]|undefined>()
   const lock=useRef(false)
   const poll=useQuizPoll(initial,hostStateSchema,'/api/orientation/host'+(eventId?'?event='+eventId:''),interval)
   const data=poll.data, room=data?hostRoom(data):null
   const now=useEventClock(room?.serverNow,poll.receivedAt)
   useEffect(()=>setOrigin(window.location.origin),[])
-  useEffect(()=>setPrizesDirty(false),[data?.eventId])
+  useEffect(()=>{ setPrizesDirty(false); setPrizeDraft(undefined) },[data?.eventId])
+  useEffect(()=>{ if(data?.phase==='draft') { setPrizesDirty(false); setPrizeDraft(undefined) } },[data?.phase])
   useEffect(()=>{ if(eventId===null && data?.eventId) setEventId(data.eventId) },[eventId,data?.eventId])
   async function command(action: EventCommand,target?: string,extra: { prizes?: string[]; email?: string }={}): Promise<boolean> {
     if(lock.current || !data?.eventId) return false
@@ -49,6 +54,10 @@ export function OrientationHost({ token,initial=null }: { token: string; initial
   const selected=!eventId || data.eventId===eventId
   const disabled=pending || Boolean(poll.error) || !selected
   const q=room?.question
+  if(room && selected && data.phase!=='draft') return <OperatorPlay data={data} room={room} now={now} sentAt={poll.sentAt} receivedAt={poll.receivedAt} pending={pending} disabled={disabled} notice={poll.error||notice}
+    finalizeBlocked={prizesDirty || (data.phase==='lobby' && !data.winnerCount)} origin={origin} onCommand={action=>{ void command(action) }}
+    tools={<HostPlayTools data={data} eventId={eventId} origin={origin} pending={disabled} onSelect={setEventId} prizeDraft={prizeDraft} prizesDirty={prizesDirty} onDraft={setPrizeDraft}
+      onDirty={dirty=>{ setPrizesDirty(dirty); if(!dirty) setPrizeDraft(undefined) }} command={command} />} />
   return <div className="orientation-host grid gap-6">
     {room && selected && <EventConsole room={room} now={now} disabled={disabled} pending={pending} notice={poll.error||notice}
       switchesAvailable={Boolean(data.room)} finalizeBlocked={prizesDirty || (data.phase==='lobby' && !data.winnerCount)}
@@ -58,7 +67,8 @@ export function OrientationHost({ token,initial=null }: { token: string; initial
       <div className="mt-4 grid gap-5"><label className="grid max-w-xl gap-2 font-semibold">Imported quiz<select className={quizInput} value={eventId??data.eventId??''} disabled={pending} onChange={event=>setEventId(event.target.value)}>
         {data.events.map(event=><option key={event.id} value={event.id}>{event.title} · {event.kind} · {event.phase}</option>)}
       </select></label>
-      {selected && <><HostPrizes key={data.eventId} state={data} pending={disabled} onDirty={setPrizesDirty} save={prizes=>command('prizes',undefined,{ prizes })} />
+      {selected && <><HostPrizes key={data.eventId} state={data} pending={disabled} draft={prizeDraft} initialDirty={prizesDirty} onDraft={setPrizeDraft}
+        onDirty={dirty=>{ setPrizesDirty(dirty); if(!dirty) setPrizeDraft(undefined) }} save={prizes=>command('prizes',undefined,{ prizes })} />
         <HostStaff key={'staff-'+data.eventId} state={data} pending={disabled} add={email=>command('staff-add',undefined,{ email })} remove={id=>{ void command('staff-remove',id) }} />
         <HostJoining origin={origin} pin={data.pin} /><HostQuestions state={data} /></>}
       </div>
@@ -75,9 +85,9 @@ export function OrientationHost({ token,initial=null }: { token: string; initial
         {data.ratings.map(row=><p key={row.rating}>{row.rating==='loved'?'Loved it':row.rating==='okay'?'It was okay':'Not for me'} · {row.count} ({row.percentage.toFixed(1)}%)</p>)}
       </section>}
       <details className="student-surface"><summary className="min-h-11 cursor-pointer text-xl font-bold">Other controls</summary><div className="mt-4 grid gap-3">
-        {data.phase==='live' && <button className={quizSecondary} disabled={disabled} onClick={()=>{ if(window.confirm('Replace this question with an unused spare? This question will not count.')) void command('skip') }}>Skip to a spare</button>}
-        {data.phase!=='off' && <button className={quizSecondary} disabled={disabled} onClick={()=>{ if(window.confirm(data.ties?.needed?'The prize draw is still pending. Switch off and cancel the prizes?':'Switch off this quiz? Joining and play will stop.')) void command('off') }}>Switch off</button>}
-        {data.kind==='practice' && data.phase!=='draft' && <button className={quizSecondary} disabled={disabled} onClick={()=>{ if(window.confirm('Reset this practice quiz? Everyone who joined, their answers and the results are removed. The questions, prizes and staff stay.')) void command('reset') }}>Reset practice quiz</button>}
+        {data.phase==='live' && <ConfirmAction key={'skip-'+data.questionId} action="skip" disabled={disabled} onConfirm={()=>{ void command('skip') }}><button className={quizSecondary} disabled={disabled}>Skip to a spare</button></ConfirmAction>}
+        {data.phase!=='off' && <ConfirmAction action="off" disabled={disabled} drawPending={data.ties?.needed} onConfirm={()=>{ void command('off') }}><button className={quizSecondary} disabled={disabled}>Switch off</button></ConfirmAction>}
+        {data.kind==='practice' && data.phase!=='draft' && <ConfirmAction action="reset" disabled={disabled} onConfirm={()=>{ void command('reset') }}><button className={quizSecondary} disabled={disabled}>Reset practice quiz</button></ConfirmAction>}
       </div></details>
     </>}
   </div>

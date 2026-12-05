@@ -1,45 +1,52 @@
 'use client'
+import Link from 'next/link'
 import type { PlayerState, Rating } from '@/lib/orientation/contract'
 import { eventStage } from '@/lib/orientation/event-flow'
-import { nudgeLine } from '@/lib/orientation/personal'
+import { CircleCheck, Clock3, Users } from 'lucide-react'
+import { personalFinalVisible } from '@/lib/orientation/event-flow'
 import { useEventClock } from './useEventClock'
 import { EventQuestion } from './EventQuestion'
 import { StartCountdown } from './StartCountdown'
-import { RoomAnswer, RoomFacts, RoomFinale, RoomTop } from './RoomCards'
+import { RoomFacts, RoomFinale, RoomTop } from './RoomCards'
 import { PhoneFinal } from './PhoneFinal'
+import { PhoneHeader } from './PhoneHeader'
+import { PhoneResult } from './PhoneResult'
+import { quizSecondary } from './parts'
 /** Personal information leads; room cards are local when the projector switch is off. */
-export function EventPhone({ data,sentAt,receivedAt,selected,pending,uncertain,disconnected,notice,onAnswer,onRate }: {
+export function EventPhone({ data,sentAt,receivedAt,selected,choice=null,pending,uncertain,disconnected,notice,onAnswer,onRate,sound }: {
   data: Extract<PlayerState,{status:'ok'}>; sentAt: number|null; receivedAt: number|null; selected: number|null
-  pending: boolean; uncertain: boolean; disconnected: boolean; notice: string
+  choice?: number|null; pending: boolean; uncertain: boolean; disconnected: boolean; notice: string
   onAnswer: (option: number)=>void; onRate: (rating: Rating)=>void
+  sound?: { muted: boolean; available: boolean; toggle: () => void }
 }) {
   const now=useEventClock(data.serverNow,receivedAt), room=data.room
   if(!room) return null
   const stage=eventStage(room,now), q=data.question
-  const card=['facts','top','final-top'].includes(stage)
   const finale=room.phase==='ended'||room.phase==='off'
   const marked=q && q.correct!==null && Date.parse(data.serverNow)>=Date.parse(q.closesAt)
-  const movement=data.personal?.movement, streak=data.personal?.streak??0, nudge=nudgeLine(data)
-  return <div className="orientation-phone-game grid gap-5">
+  const answering=stage==='answering' && q
+  const remaining=answering?Math.max(0,Date.parse(q.closesAt)-now-Math.max(0,(receivedAt??0)-(sentAt??0))):null
+  return <div className="orientation-phone-game">
+    <PhoneHeader number={finale?undefined:q?.number} remaining={remaining} practice={data.kind==='practice'} sound={sound} />
+    <div className="orientation-phone-stage" key={`${q?.id??room.eventId}:${stage}:${Boolean(marked)}`} data-stage={stage}>
     {disconnected && <p role="status" className="orientation-reconnecting">Reconnecting…</p>}
-    {data.kind==='practice' && <p className="font-semibold text-student-text-secondary">Practice</p>}
     {finale?<>
-      {room.phase==='off' && room.finalizedAt?<><RoomFinale room={room} stage="first" /><RoomFinale room={room} stage="departments" /><RoomFinale room={room} stage="winners" /></>:room.bigScreen && room.phase!=='off'?<p className="text-xl font-bold">Look at the screen</p>:stage==='off'?<h1 className="text-2xl font-bold">The quiz has ended</h1>:<RoomFinale room={room} stage={stage} />}
-      <PhoneFinal data={data} room={room} now={now} stage={stage} pending={pending} onRate={onRate} />
+      {stage==='off'?<div className="orientation-phone-centre"><h1>The quiz has ended</h1><Link className={quizSecondary} href="/dashboard">Continue to CampusIntell</Link></div>:personalFinalVisible(room,now)?<PhoneFinal data={data} room={room} now={now} stage={stage} pending={pending} onRate={onRate} />
+        :room.bigScreen?<div className="orientation-phone-centre"><h1>Look at the screen</h1></div>:<RoomFinale room={room} stage={stage} />}
     </>:stage==='lobby'?<>
-      <h1 className="text-2xl font-bold">You’re in</h1><p className="text-xl font-semibold">{data.me.name}</p>
-      <p>Waiting for the host.</p><p className="font-semibold">{data.joined} joined</p>
+      <section className="orientation-phone-centre orientation-phone-lobby"><CircleCheck className="orientation-lobby-check" aria-hidden="true" />
+        <h1>You’re in</h1><p className="orientation-player-name">{data.me.name}</p>
+        <p className="orientation-player-count"><Users aria-hidden="true" />{data.joined} joined</p>
+        <p className="orientation-waiting" role="status"><Clock3 aria-hidden="true" />Waiting for the host</p>
+      </section>
     </>:stage==='start'||!q?<StartCountdown startsAt={data.startsAt} serverNow={data.serverNow} receivedAt={receivedAt} />:<>
-      <EventQuestion key={q.id} q={q} serverNow={data.serverNow} sentAt={sentAt} receivedAt={receivedAt} selected={selected}
-        busy={pending} uncertain={uncertain} disconnected={disconnected} onAnswer={onAnswer} compact={card} />
-      {marked && <div className="orientation-personal grid gap-2" aria-label="Your position">
-        <p className="text-xl font-bold">Position {data.me.position}{movement!==null && movement!==undefined && movement!==0?<span> · {movement>0?'▲':'▼'} {Math.abs(movement)} {Math.abs(movement)===1?'place':'places'}</span>:null}</p>
-        {streak>=2 && <p className="font-bold">{streak} in a row</p>}
-        {nudge && <p>{nudge}</p>}
-      </div>}
-      {marked && !room.bigScreen && !card && <RoomAnswer room={room} />}
-      {card && (room.bigScreen?<p className="text-xl font-bold">Look at the screen</p>:stage==='facts'?<RoomFacts room={room} />:<RoomTop room={room} final={stage==='final-top'} />)}
+      {stage==='ready'?<section className="orientation-phone-centre orientation-phone-ready"><h1>Get ready</h1><p role="timer">{Math.ceil(Math.max(0,Date.parse(q.opensAt)-now)/1000)}</p></section>
+        :['facts','top','final-top'].includes(stage)?room.bigScreen?<div className="orientation-phone-centre"><h1>Look at the screen</h1></div>:stage==='facts'?<RoomFacts room={room} />:<RoomTop room={room} final={stage==='final-top'} />
+        :marked?<PhoneResult data={data} q={q} room={room} selected={selected} />
+        :<EventQuestion q={q} serverNow={data.serverNow} sentAt={sentAt} receivedAt={receivedAt} selected={selected} choice={choice}
+          busy={pending} uncertain={uncertain} disconnected={disconnected} onAnswer={onAnswer} />}
     </>}
     {notice && <p role="status">{notice}</p>}
+    </div>
   </div>
 }

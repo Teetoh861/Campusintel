@@ -1,26 +1,30 @@
-import { WINNERS_PER_PAGE } from '@/lib/orientation/contract'
+import { QUESTION_COUNT, WINNERS_PER_PAGE } from '@/lib/orientation/contract'
 import type { Room } from '@/lib/orientation/contract'
 import type { EventStage } from '@/lib/orientation/event-flow'
+import { factHeading } from '@/lib/orientation/facts'
 /** Public result fragments are shared by the hall and the no-projector phone view. */
-export function RoomAnswer({ room }: { room: Room }) {
+export function RoomAnswer({ room,brief=false }: { room: Room; brief?: boolean }) {
   const q=room.question
   if(!q || q.correct===null) return null
   return <div className="orientation-room-answer">
     {q.right!==null && <p className="font-bold">{q.right} of {q.players} got it right</p>}
-    {q.fastest && <p>Fastest: {q.fastest.name} · {q.fastest.seconds.toFixed(2)} s</p>}
-    {room.moments.map((moment,index)=><p className="font-semibold" key={index}>{moment}</p>)}
+    {!brief && q.fastest && <p>Fastest: {q.fastest.name} · {q.fastest.seconds.toFixed(2)} s</p>}
+    {!brief && room.moments.map((moment,index)=><p className="font-semibold" key={index}>{moment}</p>)}
   </div>
 }
 export function RoomFacts({ room }: { room: Room }) {
-  return <section className="orientation-facts" data-long={room.facts.some(fact=>fact.text.length>150)||undefined}><h2>Facts</h2>{room.facts.map((fact,index)=><p key={index}>{fact.text}</p>)}</section>
+  const fact=room.facts[0]
+  if(!fact) return null
+  const heading=factHeading(fact)
+  return <section className="orientation-facts" data-long={fact.text.length>150||undefined}>{heading && <h2>{heading}</h2>}<p>{fact.text}</p></section>
 }
 export function RoomTop({ room,final=false }: { room: Room; final?: boolean }) {
   const rows=final?room.top.filter(row=>row.position>=4 && row.position<=10):room.top
-  return <section className="orientation-board"><h2>{final?'The final top 10':'Top 10'}</h2>
-    {final && <p className="orientation-board-note">4th to 10th · The podium is next</p>}
+  return <section className="orientation-board"><h2>{final?'Just off the podium':'As it stands'}</h2>
+    <p className="orientation-board-note">{final?'The top 3 are next':`${QUESTION_COUNT-(room.question?.number??0)} questions to go`}</p>
     <ol>{rows.map((row,index)=><li key={index} data-place={row.position<=3?row.position:undefined} data-me={row.isMe||undefined}>
       <b>{row.position}</b><span>{row.name}{row.isMe?<small> · You</small>:null}</span><strong>{row.score}</strong>
-      <span className="orientation-movement">{row.movement===null?'':row.movement>0?`▲ ${row.movement}`:row.movement<0?`▼ ${-row.movement}`:'—'}</span>
+      <span className="orientation-movement">{row.movement===null||row.movement===0?'':`${row.movement>0?'Up':'Down'} ${Math.abs(row.movement)}`}</span>
     </li>)}</ol>
   </section>
 }

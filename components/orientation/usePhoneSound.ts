@@ -1,0 +1,58 @@
+'use client'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import type { PlayerState } from '@/lib/orientation/contract'
+import { PHONE_MUTE_KEY, PHONE_UNLOCK_EVENTS, PhoneAudio, PhoneCueLedger, audibleCues, phoneMuted, phoneSoundOn } from '@/lib/orientation/phone-sound'
+
+/** How often a phone checks its own clock for a due cue, so a tick lands within this of its second. */
+export const PHONE_SOUND_CHECK_MS = 50
+const UNLOCK_OPTIONS: AddEventListenerOptions = { capture: true, passive: true }
+
+/**
+ * The Join tap, or any later tap or key press (after a reload too), unlocks audio. Checks read the latest reply from a ref,
+ * so the game is not re-rendered by the sound clock. The device remembers its own mute.
+ */
+export function usePhoneSound(data: PlayerState | null, sentAt: number | null, receivedAt: number | null, selected: number | null, choosing: boolean) {
+  const [muted, setMuted] = useState(false)
+  const engine = useRef<PhoneAudio | null>(null), ledger = useRef<PhoneCueLedger | null>(null)
+  const input = useRef({ data, sentAt, receivedAt, selected, choosing, muted })
+  input.current = { data, sentAt, receivedAt, selected, choosing, muted }
+  // Listeners and the sound clock run only while a cue can still come: the lobby and the live game.
+  const room = data?.status === 'ok' ? data.room : undefined, playing = room?.phase === 'lobby' || room?.phase === 'live'
+  const check = useCallback(() => {
+    const value = { ...input.current, hidden: document.hidden }
+    ledger.current ??= new PhoneCueLedger()
+    engine.current?.mute(!phoneSoundOn(value))
+    for (const cue of audibleCues(value, performance.now(), ledger.current)) engine.current?.play(cue.kind)
+  }, [])
+  const unlock = useCallback(() => {
+    try {
+      engine.current ??= new PhoneAudio(new AudioContext())
+      void engine.current.unlock().catch(() => {})
+    } catch { /* Audio is optional; play and answers stay available. */ }
+  }, [])
+  useEffect(() => {
+    try { setMuted(phoneMuted(localStorage)) } catch { /* The mute still works for this visit. */ }
+    return () => { void engine.current?.context.close().catch(() => {}); engine.current = null }
+  }, [])
+  // A new reply, answer or mute is checked at once; between replies the phone's own clock is checked.
+  useEffect(() => { check() }, [check, data, sentAt, receivedAt, selected, choosing, muted])
+  useEffect(() => {
+    if (!playing) return
+    const timer = setInterval(check, PHONE_SOUND_CHECK_MS)
+    document.addEventListener('visibilitychange', check)
+    for (const name of PHONE_UNLOCK_EVENTS) document.addEventListener(name, unlock, UNLOCK_OPTIONS)
+    return () => {
+      clearInterval(timer); document.removeEventListener('visibilitychange', check)
+      for (const name of PHONE_UNLOCK_EVENTS) document.removeEventListener(name, unlock, UNLOCK_OPTIONS)
+    }
+  }, [playing, check, unlock])
+  const toggle = useCallback(() => {
+    const value = !input.current.muted
+    input.current = { ...input.current, muted: value }
+    setMuted(value); check()
+    try { localStorage.setItem(PHONE_MUTE_KEY, JSON.stringify(value)) } catch { /* The mute still works for this visit. */ }
+  }, [check])
+  // The button exists only while a sound can follow: the operator's Sound is on and the game has not finished.
+  const available = Boolean(room?.sound) && playing
+  return { unlock, toggle, muted, available }
+}

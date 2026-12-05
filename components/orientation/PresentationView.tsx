@@ -22,8 +22,8 @@ export function PresentationView({room,now,joinUrl}: {room: Room; now: number; j
       {room.pin && room.phase==='live' && <span className="orientation-late-join">{joinUrl.replace(/^https?:\/\//,'')} · PIN {room.pin}</span>}
     </header>
     {stage==='lobby'||stage==='draft'?<section className="orientation-lobby">
-      <div className="orientation-lobby-main"><div><h1>{room.title}</h1><p>{joinUrl.replace(/^https?:\/\//,'')}</p><p className="orientation-pin">{room.pin??'Lobby opens soon'}</p><p className="orientation-joined">{room.joined} joined</p></div>
-        {qr && <svg viewBox="0 0 45 45" role="img" aria-label="Join the orientation quiz with its PIN" shapeRendering="crispEdges"><path d={qr} fill="#061c3e" /></svg>}</div>
+      <div className="orientation-lobby-main"><div><h1>{room.title}</h1><p>Open CampusIntell. The quiz is the first card on your Dashboard.</p><p className="orientation-pin">{room.pin??'Lobby opens soon'}</p><p className="orientation-joined">{room.joined} joined</p></div>
+        {qr && <svg viewBox="0 0 45 45" role="img" aria-label="Join the orientation quiz with its PIN" shapeRendering="crispEdges"><path d={qr} fill="var(--student-text-primary)" /></svg>}</div>
       <div className="orientation-joiners" aria-label="Recent joiners">{room.joiners.map((name,index)=><span key={index}>{name}</span>)}</div>
     </section>:stage==='start'?<section className="orientation-countdown"><h1>The quiz is starting</h1><p role="timer">{startLeft}</p></section>
       :question && q?<section className="orientation-hall-question">
