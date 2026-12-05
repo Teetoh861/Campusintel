@@ -55,10 +55,11 @@ begin
             if staff then insert into private.orientation_staff(event_id,user_id,added_by) values(event,actor,other_user); end if;
 
             expected := jsonb_build_object('status','none','recheckAfter',300,'staff',null);
-            if kind = 'official' and level <> '300-level' then
-              if phase in ('draft','lobby','live') then expected := expected || '{"recheckAfter":20}'::jsonb; end if;
+            if kind = 'official' then
+              if (level <> '300-level' and phase in ('draft','lobby','live')) or
+                (staff and phase in ('draft','lobby','live','ended')) then expected := expected || '{"recheckAfter":20}'::jsonb; end if;
               if staff and phase in ('ended','off') then expected := expected || jsonb_build_object('staff',jsonb_build_object('eventId',event,'title','Hall orientation')); end if;
-              if phase in ('lobby','live') or (joined and phase = 'ended') then
+              if level <> '300-level' and (phase in ('lobby','live') or (joined and phase = 'ended')) then
                 expected := expected || jsonb_build_object('status',case when joined then 'joined' else 'open' end,'eventId',event,'title','Hall orientation');
                 if joined then expected := expected || jsonb_build_object('phase',phase); end if;
               end if;
@@ -74,6 +75,21 @@ begin
   end loop;
 end $$;
 select * from pg_temp.matrix();
+
+-- Non-playing staff must wait for finalized winners, but keep the short check through End.
+update private.orientation_events set kind = 'official',phase = 'ended',winners_finalized = false
+  where id = 'd0412000-0000-4000-8000-000000000001';
+select is(pg_temp.notice(),'{"status":"none","recheckAfter":20,"staff":null}'::jsonb,
+  '300-level staff keep checking while ended winners are not finalized');
+update private.orientation_events set phase = 'off' where id = 'd0412000-0000-4000-8000-000000000001';
+select is(pg_temp.notice(),'{"status":"none","recheckAfter":300,"staff":null}'::jsonb,
+  '300-level staff see no collection entry for unfinalized off winners');
+update private.orientation_events set phase = 'ended',winners_finalized = true
+  where id = 'd0412000-0000-4000-8000-000000000001';
+update public.profiles set first_name = null where id = (select uid from people where tag = 'student');
+select is(pg_temp.notice(),'{"status":"none","recheckAfter":300,"staff":null}'::jsonb,
+  '300-level staff still need a complete profile before seeing collection');
+update public.profiles set first_name = 'Notice student' where id = (select uid from people where tag = 'student');
 
 -- A joined practice event cannot mask a playable official lobby, even if practice is newer.
 delete from private.orientation_events where id = 'd0412000-0000-4000-8000-000000000001';

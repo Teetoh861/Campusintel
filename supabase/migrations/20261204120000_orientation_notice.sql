@@ -14,6 +14,7 @@ declare
   now_at timestamptz := clock_timestamp();
   used integer;
   recheck integer := 300;
+  playable boolean;
   selected record;
   collection jsonb := null;
   result jsonb;
@@ -29,11 +30,18 @@ begin
   result := jsonb_build_object('status','none','recheckAfter',recheck,'staff',null);
   if not exists (select 1 from public.profiles where id = actor and first_name is not null
     and department_id is not null and academic_level_id is not null and academic_period_id is not null
-    and selection_confirmed_at is not null) or not private.orientation_can_play(actor,'official') then
+    and selection_confirmed_at is not null) then
     return result;
   end if;
 
-  if exists (select 1 from private.orientation_events where kind = 'official' and phase in ('draft','lobby','live')) then
+  playable := private.orientation_can_play(actor,'official');
+  -- Staff keep checking through End, even when they cannot enter the game.
+  if exists (select 1 from private.orientation_events e where e.kind = 'official' and (
+    (playable and e.phase in ('draft','lobby','live')) or
+    (e.phase in ('draft','lobby','live','ended') and exists (
+      select 1 from private.orientation_staff s where s.event_id = e.id and s.user_id = actor
+    ))
+  )) then
     recheck := 20;
   end if;
 
@@ -43,6 +51,10 @@ begin
     where e.kind = 'official' and e.phase in ('ended','off') and e.winners_finalized
       and exists (select 1 from private.orientation_winners w where w.event_id = e.id)
     order by e.created_at desc,e.id limit 1;
+
+  if not playable then
+    return jsonb_build_object('status','none','recheckAfter',recheck,'staff',collection);
+  end if;
 
   select e.id,e.title,e.phase,(p.user_id is not null) as joined into selected
     from private.orientation_events e
