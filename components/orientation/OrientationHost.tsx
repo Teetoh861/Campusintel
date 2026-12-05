@@ -16,6 +16,7 @@ import { HostJoining } from './HostJoining'
 import { HostStaff } from './HostStaff'
 import { OperatorPlay } from './OperatorPlay'
 import { HostPlayTools } from './HostPlayTools'
+import { ConfirmAction } from './ConfirmAction'
 import { quizButton, quizInput, quizSecondary } from './parts'
 
 const interval=()=>HOST_POLL_MS
@@ -84,9 +85,9 @@ export function OrientationHost({ token,initial=null }: { token: string; initial
         {data.ratings.map(row=><p key={row.rating}>{row.rating==='loved'?'Loved it':row.rating==='okay'?'It was okay':'Not for me'} · {row.count} ({row.percentage.toFixed(1)}%)</p>)}
       </section>}
       <details className="student-surface"><summary className="min-h-11 cursor-pointer text-xl font-bold">Other controls</summary><div className="mt-4 grid gap-3">
-        {data.phase==='live' && <button className={quizSecondary} disabled={disabled} onClick={()=>{ if(window.confirm('Replace this question with an unused spare? This question will not count.')) void command('skip') }}>Skip to a spare</button>}
-        {data.phase!=='off' && <button className={quizSecondary} disabled={disabled} onClick={()=>{ if(window.confirm(data.ties?.needed?'The prize draw is still pending. Switch off and cancel the prizes?':'Switch off this quiz? Joining and play will stop.')) void command('off') }}>Switch off</button>}
-        {data.kind==='practice' && data.phase!=='draft' && <button className={quizSecondary} disabled={disabled} onClick={()=>{ if(window.confirm('Reset this practice quiz? Everyone who joined, their answers and the results are removed. The questions, prizes and staff stay.')) void command('reset') }}>Reset practice quiz</button>}
+        {data.phase==='live' && <ConfirmAction key={'skip-'+data.questionId} action="skip" disabled={disabled} onConfirm={()=>{ void command('skip') }}><button className={quizSecondary} disabled={disabled}>Skip to a spare</button></ConfirmAction>}
+        {data.phase!=='off' && <ConfirmAction action="off" disabled={disabled} drawPending={data.ties?.needed} onConfirm={()=>{ void command('off') }}><button className={quizSecondary} disabled={disabled}>Switch off</button></ConfirmAction>}
+        {data.kind==='practice' && data.phase!=='draft' && <ConfirmAction action="reset" disabled={disabled} onConfirm={()=>{ void command('reset') }}><button className={quizSecondary} disabled={disabled}>Reset practice quiz</button></ConfirmAction>}
       </div></details>
     </>}
   </div>

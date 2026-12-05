@@ -9,6 +9,7 @@ import { useKeepAwake } from './useKeepAwake'
 import { usePresentationSound } from './usePresentationSound'
 import { EventConsole } from './EventConsole'
 import { PresentationView } from './PresentationView'
+import { ConfirmAction } from './ConfirmAction'
 import { quizButton, quizSecondary, SignedOut } from './parts'
 const interval=()=>SCREEN_POLL_MS
 /** One laptop can drive the event from this page; staff receive the room without any controls. */
@@ -62,9 +63,9 @@ export function OrientationScreen({initial,token,eventId}: {initial: ScreenState
     </section>:!room?<section className="orientation-screen-start">{poll.signedOut?<SignedOut/>:<h1>No quiz is open</h1>}</section>:<>
       {operator && <div className="orientation-screen-controls" ref={bar}><EventConsole compact room={room} now={now} disabled={Boolean(poll.error)||poll.signedOut} pending={pending} notice={notice} onCommand={action=>{ void command(action) }} />
         <div className="orientation-device-row"><details className="orientation-operator-more"><summary>Other controls</summary><div className="orientation-operator-menu">
-          {room.phase==='live' && <button className={quizSecondary} disabled={pending||Boolean(poll.error)} onClick={event=>{if(window.confirm('Replace this question with an unused spare? This question will not count.'))void command('skip');event.currentTarget.closest('details')?.removeAttribute('open')}}>Skip to a spare</button>}
-          {room.phase!=='off' && <button className={quizSecondary} disabled={pending||Boolean(poll.error)} onClick={event=>{if(window.confirm(room.drawPending?'The prize draw is still pending. Switch off and cancel the prizes?':'Switch off this quiz? Joining and play will stop.'))void command('off');event.currentTarget.closest('details')?.removeAttribute('open')}}>Switch off</button>}
-          {room.kind==='practice' && room.phase!=='draft' && <button className={quizSecondary} disabled={pending||Boolean(poll.error)||(!poll.data?.questionId&&!room.question)} onClick={event=>{if(window.confirm('Reset this practice quiz? Everyone who joined, their answers and the results are removed. The questions, prizes and staff stay.'))void command('reset');event.currentTarget.closest('details')?.removeAttribute('open')}}>Reset practice quiz</button>}
+          {room.phase==='live' && <ConfirmAction key={'skip-'+room.question?.id} action="skip" disabled={pending||Boolean(poll.error)} onConfirm={()=>{ void command('skip') }}><button className={quizSecondary} disabled={pending||Boolean(poll.error)}>Skip to a spare</button></ConfirmAction>}
+          {room.phase!=='off' && <ConfirmAction action="off" disabled={pending||Boolean(poll.error)} drawPending={room.drawPending} onConfirm={()=>{ void command('off') }}><button className={quizSecondary} disabled={pending||Boolean(poll.error)}>Switch off</button></ConfirmAction>}
+          {room.kind==='practice' && room.phase!=='draft' && <ConfirmAction action="reset" disabled={pending||Boolean(poll.error)||(!poll.data?.questionId&&!room.question)} onConfirm={()=>{ void command('reset') }}><button className={quizSecondary} disabled={pending||Boolean(poll.error)||(!poll.data?.questionId&&!room.question)}>Reset practice quiz</button></ConfirmAction>}
         </div></details><label className="orientation-volume">Volume on this device <input type="range" min="0" max="1" step="0.05" value={sound.volume} onChange={event=>sound.changeVolume(Number(event.target.value))}/></label></div>
       </div>}
       {!operator && <details className="orientation-device-controls"><summary>Volume on this device</summary><input aria-label="Volume on this device" type="range" min="0" max="1" step="0.05" value={sound.volume} onChange={event=>sound.changeVolume(Number(event.target.value))}/></details>}

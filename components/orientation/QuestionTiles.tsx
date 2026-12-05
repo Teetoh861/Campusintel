@@ -1,9 +1,9 @@
 import { Check, X, Triangle, Diamond, Circle, Square } from 'lucide-react'
 import { optionLetter } from '@/lib/orientation/clock'
 /** The same letters, shapes and colours identify options on every device. */
-export function QuestionTiles({ options,correct=null,selected=null,confirmed=true,disabled=true,onAnswer,counts,compact=false }: {
+export function QuestionTiles({ options,correct=null,selected=null,confirmed=true,disabled=true,onAnswer,counts,compact=false,relevantOnly=false }: {
   options: string[]; correct?: number|null; selected?: number|null; disabled?: boolean
-  onAnswer?: (index: number)=>void; counts?: number[]|null; compact?: boolean; confirmed?: boolean
+  onAnswer?: (index: number)=>void; counts?: number[]|null; compact?: boolean; confirmed?: boolean; relevantOnly?: boolean
 }) {
   const tile=(text: string,index: number)=>{
     const mark=correct===index?'correct':correct!==null && selected===index?'incorrect':undefined
@@ -17,6 +17,7 @@ export function QuestionTiles({ options,correct=null,selected=null,confirmed=tru
       {counts && correct!==null && <span className="orientation-tile-count">{counts[index]??0}</span>}
     </button>
   }
+  if(relevantOnly && correct!==null) return <div className="orientation-tiles">{options.map((text,index)=>index===correct||index===selected?tile(text,index):null)}</div>
   if(compact && correct!==null) return <div className="grid gap-3">
     <div className="orientation-tiles">{options.map((text,index)=>index===correct||index===selected?tile(text,index):null)}</div>
     <details><summary className="min-h-11 cursor-pointer font-semibold">All answers</summary><div className="orientation-tiles mt-3">{options.map(tile)}</div></details>

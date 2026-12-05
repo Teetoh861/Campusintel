@@ -32,11 +32,12 @@ function phone(data) {
   const { EventPhone }=require('./EventPhone.tsx')
   return renderToStaticMarkup(React.createElement(EventPhone,{data,sentAt:null,receivedAt:null,selected:data.question?.selected??null,pending:false,uncertain:false,disconnected:false,notice:'',onAnswer(){},onRate(){}}))
 }
-test('personal result leads with the outcome, position, streak and room line; answer details are closed',async()=>fixture(()=>{
+test('personal result shows the outcome, movement, streak, moment, nudge and both relevant options without disclosure',async()=>fixture(()=>{
   const data=game();data.serverNow=data.room.serverNow=at(17000)
+  data.room.moments=['Tough one!']
   const html=phone(data)
-  for(const text of ['Not this time','data-mark="correct"','data-mark="incorrect"','Up','4','places','3 in a row','2 more correct puts you level with 10th','180 of 287 got it right']) assert.ok(html.includes(text),text)
-  assert.match(html,/<details class="orientation-answer-details"><summary>Show answer/)
+  for(const text of ['Not this time','data-mark="correct"','data-mark="incorrect"','You’re 12th, up 4 places','3 in a row','2 more right could put you in the top 10','180 of 287 got it right','Tough one!']) assert.ok(html.includes(text),text)
+  assert.doesNotMatch(html,/<details|Show answer|Third|Fourth/)
   assert.ok(html.indexOf('Not this time')<html.indexOf('orientation-result-position'))
   assert.ok(html.indexOf('orientation-result-position')<html.indexOf('3 in a row'))
   assert.ok(html.indexOf('3 in a row')<html.indexOf('180 of 287 got it right'))
@@ -74,9 +75,15 @@ test('finale conceals the private result and code until first place, then shows 
 test('nudges respect remaining questions and result-image text contains no other names',()=>{
   const { nudgeLine }=require('../../lib/orientation/personal.ts'), { resultLines }=require('../../lib/orientation/share.ts')
   const data=game()
-  assert.equal(nudgeLine(data),'2 more correct puts you level with 10th')
-  data.question.number=14; assert.equal(nudgeLine(data),null)
-  data.personal.tenthScore=6; assert.equal(nudgeLine(data),'Level with 10th on correct answers: speed decides')
+  assert.equal(nudgeLine(data),'2 more right could put you in the top 10')
+  data.question.number=14; assert.equal(nudgeLine(data),'You still got this')
+  data.personal.tenthScore=6; assert.equal(nudgeLine(data),'Level with 10th. Be quick!')
+  data.me.position=10;assert.equal(nudgeLine(data),null)
+  data.me.position=11;data.personal.tenthScore=null;assert.equal(nudgeLine(data),'You still got this')
+  data.personal.tenthScore=7;data.question.number=14;assert.equal(nudgeLine(data),'1 more right could put you in the top 10')
+  // After the last question nothing is left to play for, so no nudge; "Be quick!" would be wrong advice.
+  for(const tenth of [7,6,null]){data.personal.tenthScore=tenth;data.question.number=15;assert.equal(nudgeLine(data),null,String(tenth))}
+  data.question=null;assert.equal(nudgeLine(data),null)
   assert.deepEqual(resultLines({position:12,total:287,correct:11,otherName:'Bola'}),['Orientation quiz','I finished 12th of 287','11 of 15 correct','campusintell.com'])
 })
 
@@ -151,8 +158,8 @@ test('hall shows no answer marks before the question closes and filters the fina
 }))
 
 test('Space suppresses native Start, End and Draw clicks and advances only an eligible Next',async()=>fixture(()=>{
-  const load=Module._load, previousWindow=global.window, previousElement=global.HTMLElement
-  let handler, cleanup, calls=[]
+  const load=Module._load, previousWindow=global.window, previousElement=global.HTMLElement, previousDocument=global.document
+  let handler, cleanup, calls=[], dialogOpen=false
   class Element {
     constructor(kind){this.kind=kind}
     closest(selector){
@@ -163,6 +170,7 @@ test('Space suppresses native Start, End and Draw clicks and advances only an el
     }
   }
   global.HTMLElement=Element
+  global.document={querySelector(){return dialogOpen?{}:null}}
   global.window={addEventListener(name,fn){if(name==='keydown')handler=fn},removeEventListener(){}}
   Module._load=function(name,...args) {
     if(name==='react') return {...React,useRef:value=>({current:value}),useEffect:fn=>{cleanup=fn()}}
@@ -174,7 +182,8 @@ test('Space suppresses native Start, End and Draw clicks and advances only an el
     const press=(kind,repeat=false)=>{let prevented=false;handler({code:'Space',target:new Element(kind),repeat,preventDefault(){prevented=true}});return prevented}
     const data=game()
     mount(data.room,t+1000);assert.equal(press('body'),true);assert.equal(calls.length,0)
-    mount(data.room,t+21000);assert.equal(press('body'),true);assert.deepEqual(calls,['next'])
+    mount(data.room,t+26000);assert.equal(press('body'),true);assert.deepEqual(calls,['next'])
+    dialogOpen=true;assert.equal(press('body'),true);assert.equal(calls.length,1);dialogOpen=false
     assert.equal(press('body',true),true);assert.equal(calls.length,1)
     assert.equal(press('input'),false);assert.equal(calls.length,1)
     assert.equal(press('switch'),true);assert.equal(calls.length,1)
@@ -186,5 +195,129 @@ test('Space suppresses native Start, End and Draw clicks and advances only an el
     }
     data.room.phase='live';data.room.question.number=15;mount(data.room,t+21000)
     assert.equal(press('end'),true);assert.equal(calls.length,2)
-  } finally {cleanup?.();Module._load=load;global.window=previousWindow;global.HTMLElement=previousElement}
+  } finally {cleanup?.();Module._load=load;global.window=previousWindow;global.HTMLElement=previousElement;global.document=previousDocument}
+}))
+
+test('rank lines use ordinals and singular movement; right and missed answers show only the relevant options',async()=>fixture(()=>{
+  const data=game();data.serverNow=data.room.serverNow=at(17000);data.me.position=4
+  for(const [movement,line]of [[2,'You’re 4th, up 2 places'],[-1,'You’re 4th, down 1 place'],[0,'You’re 4th']]) {
+    data.personal.movement=movement;assert.ok(phone(data).includes(line),line)
+  }
+  data.question.selected=0
+  let html=phone(data);assert.match(html,/>Correct</);assert.doesNotMatch(html,/Your answer|Second|Show answer/)
+  data.question.selected=null
+  html=phone(data);assert.match(html,/No answer/);assert.match(html,/data-mark="correct"/);assert.doesNotMatch(html,/Your answer|Second|Show answer/)
+}))
+test('top cards show the remaining questions and keep the podium hidden',async()=>fixture(()=>{
+  const {RoomTop}=require('./RoomCards.tsx'), data=game()
+  for(const number of [5,10,15]) {
+    data.room.question.number=number
+    const html=renderToStaticMarkup(React.createElement(RoomTop,{room:data.room,final:number===15}))
+    assert.ok(html.includes(number===15?'Just off the podium':'As it stands'))
+    assert.ok(html.includes(number===15?'The top 3 are next':`${15-number} questions to go`))
+  }
+}))
+test('all fact kinds share their heading across the phone, preview and MC panel; legacy text has none',async()=>fixture(()=>{
+  const load=Module._load
+  Module._load=function(name,...args){if(name==='next/image')return {__esModule:true,default:({priority,...props})=>React.createElement('img',props)};return load.call(this,name,...args)}
+  try {
+    const {RoomFacts}=require('./RoomCards.tsx'),{RoomPhonePreview}=require('./RoomPhonePreview.tsx'),{PresentationView}=require('./PresentationView.tsx')
+    const headings={department:'What a department!',toughest:'Quite tough!',perfect:'Still perfect',close:'Neck and neck',climber:'Big climb',streak:'On a roll',fastest:'Lightning fast',trend_up:'Warming up',trend_down:'Getting tougher',stakes:'All to play for'}
+    const data=game()
+    for(const [kind,heading]of Object.entries(headings)) {
+      data.room.facts=[{kind,text:'The chosen fact'},{kind:'stakes',text:'Must stay hidden'}]
+      for(const element of [React.createElement(RoomFacts,{room:data.room}),React.createElement(RoomPhonePreview,{room:data.room,now:t+21000,sentAt:null,receivedAt:null}),React.createElement(PresentationView,{room:data.room,now:t+21000,joinUrl:''})]) {
+        const html=renderToStaticMarkup(element);assert.ok(html.includes(heading),kind);assert.match(html,/The chosen fact/);assert.doesNotMatch(html,/Must stay hidden/)
+      }
+    }
+    data.room.facts=[{kind:null,text:'Legacy wording'}]
+    const html=renderToStaticMarkup(React.createElement(RoomFacts,{room:data.room}))
+    assert.match(html,/Legacy wording/);assert.doesNotMatch(html,/<h[12]/)
+    data.room.facts=[];assert.equal(renderToStaticMarkup(React.createElement(RoomFacts,{room:data.room})),'')
+    data.room.phase='lobby'
+    const lobby=renderToStaticMarkup(React.createElement(PresentationView,{room:data.room,now:t,joinUrl:'https://campusintell.com/orientation'}))
+    assert.match(lobby,/Open CampusIntell\. The quiz is the first card on your Dashboard\./);assert.doesNotMatch(lobby,/>campusintell.com\/orientation</)
+  } finally {Module._load=load}
+}))
+test('each confirmation cancels safely, refuses Space and only dispatches once on a deliberate confirmation',async()=>fixture(()=>{
+  const load=Module._load
+  let closed=0,commands=0
+  Module._load=function(name,...args){
+    if(name==='react')return {...React,useRef:()=>({current:null}),useState:()=>[true,value=>{if(!value)closed++}]}
+    if(name==='@/components/ui/dialog')return Object.fromEntries(['Dialog','DialogContent','DialogDescription','DialogFooter','DialogHeader','DialogTitle','DialogTrigger'].map(key=>[key,({children})=>React.createElement('div',null,children)]))
+    return load.call(this,name,...args)
+  }
+  try {
+    const {ConfirmAction}=require('./ConfirmAction.tsx')
+    const copy={start:['Start the quiz?','38 players have joined.','Start quiz'],end:['End the quiz?','The results will be frozen.','End quiz'],
+      draw:['Start the draw?','This draw decides the tied positions and prizes and can only happen once.','Start draw'],
+      skip:['Skip to a spare?','This question will not count and an unused spare will replace it.','Skip question'],
+      off:['Switch off the quiz?','The prize draw is still pending; switching off cancels the prizes.','Switch off'],
+      reset:['Reset this practice quiz?','Players, answers and results will be removed; questions, prizes and staff will stay.','Reset quiz'],
+      collect:['Mark this prize as collected?','Ada Okafor · Book voucher','Mark collected']}
+    for(const action of ['start','end','draw','skip','off','reset','collect']) {
+      const props={action,children:React.createElement('button',null,'Trigger'),disabled:false,joined:38,name:'Ada Okafor',prize:'Book voucher',drawPending:true,onConfirm(){commands++}}
+      const tree=ConfirmAction(props), content=tree.props.children[1], footer=content.props.children[1], [cancel,confirm]=footer.props.children
+      let prevented=0,stopped=0
+      const key=(code,keyName)=>({code,key:keyName,preventDefault(){prevented++},stopPropagation(){stopped++}})
+      // A focused button is pressed by Space on keyup, so both halves stop inside the dialog; other keys pass.
+      content.props.onKeyDownCapture(key('Space',' '));content.props.onKeyUpCapture(key('Space',' '))
+      assert.equal(prevented,2);assert.equal(stopped,2);assert.equal(commands,0)
+      content.props.onKeyDownCapture(key('Enter','Enter'));content.props.onKeyUpCapture(key('Escape','Escape'))
+      assert.equal(prevented,2);assert.equal(stopped,2)
+      cancel.props.onClick();assert.equal(commands,0)
+      confirm.props.onClick();assert.equal(commands,1);commands=0
+      const blocked=ConfirmAction({...props,disabled:true}).props.children[1].props.children[1].props.children[1]
+      blocked.props.onClick();assert.equal(commands,0)
+      const html=renderToStaticMarkup(tree), [title,body,button]=copy[action]
+      for(const text of [title,body,`>${button}</button>`,'>Not yet</button>']) assert.ok(html.includes(text),`${action}: ${text}`)
+      assert.ok(html.indexOf('>Not yet<')<html.indexOf(`>${button}<`),'the safe choice comes first')
+    }
+    assert.equal(closed,14)
+    const render=props=>renderToStaticMarkup(ConfirmAction({action:'collect',children:React.createElement('button'),disabled:false,onConfirm(){},...props}))
+    const unnamed=render({name:'Ada Okafor'});assert.match(unnamed,/>Ada Okafor</);assert.doesNotMatch(unnamed,/ · /)
+    assert.match(render({action:'start',joined:1}),/1 player has joined\./)
+    assert.match(render({action:'off',drawPending:false}),/Joining and play will stop\./)
+  } finally {Module._load=load}
+}))
+test('the operator timer and the main button count down to the same unlock through the answer and its hold',async()=>fixture(()=>{
+  const load=Module._load
+  Module._load=function(name,...args){
+    if(name==='@/components/ui/dialog')return Object.fromEntries(['Dialog','DialogContent','DialogDescription','DialogFooter','DialogHeader','DialogTitle','DialogTrigger'].map(key=>[key,['Dialog','DialogTrigger'].includes(key)?({children})=>children:()=>null]))
+    return load.call(this,name,...args)
+  }
+  try {
+    const {EventConsole}=require('./EventConsole.tsx')
+    const render=(room,now)=>renderToStaticMarkup(React.createElement(EventConsole,{room,now,disabled:false,pending:false,notice:'',onCommand(){}}))
+    const shows=(html,label,timer)=>{
+      assert.ok(html.includes(`>${label}</button>`),label)
+      if(timer===null) assert.doesNotMatch(html,/role="timer"/,label); else assert.ok(html.includes(`<span role="timer">${timer}</span>`),`${label}: ${timer}`)
+    }
+    const data=game()
+    // Round 2 with a fact: answer for 6 s, then the fact for 5 s; one countdown runs through both.
+    for(const [ms,label,timer] of [[1000,'Waiting for answers · 14 s','14 s'],[15000,'Answer shown · 11 s','11 s'],[17500,'Answer shown · 9 s','9 s'],
+      [21000,'Fact shown · 5 s','5 s'],[25001,'Fact shown · 1 s','1 s'],[26000,'Next question (3 of 15)',null]]) shows(render(data.room,t+ms),label,timer)
+    assert.match(render(data.room,t+21000),/<strong>Fact<\/strong>/)
+    data.room.question.correct=null
+    shows(render(data.room,t+23000),'Answer shown · 3 s','3 s');shows(render(data.room,t+26000),'Answer shown',null)
+    data.room.question.correct=0
+    data.room.facts=[];shows(render(data.room,t+15000),'Answer shown · 6 s','6 s');shows(render(data.room,t+21000),'Next question (3 of 15)',null)
+    data.room.question.number=5;shows(render(data.room,t+21000),'As it stands · 8 s','8 s');shows(render(data.room,t+29000),'Next question (6 of 15)',null)
+    data.room.question.number=15;shows(render(data.room,t+21000),'Just off the podium · 8 s','8 s');shows(render(data.room,t+29000),'End quiz',null)
+    assert.match(render(data.room,t+21000),/<strong>Just off the podium<\/strong>/)
+  } finally {Module._load=load}
+}))
+test('the phone sound button names its state in visible text and is absent when no sound can follow',async()=>fixture(()=>{
+  const {PhoneHeader}=require('./PhoneHeader.tsx'), toggle=()=>{}
+  const render=sound=>renderToStaticMarkup(React.createElement(PhoneHeader,{number:3,remaining:9000,sound}))
+  for(const [muted,text] of [[false,'Sound on'],[true,'Sound off']]) {
+    const html=render({muted,available:true,toggle}), button=html.match(/<button[\s\S]*?<\/button>/)?.[0]
+    assert.ok(button,text);assert.ok(button.includes(`<span>${text}</span>`),text);assert.match(button,/type="button"/)
+    // The visible words are the accessible name; no hidden label or pressed state can disagree with them.
+    assert.doesNotMatch(button,/aria-label|aria-pressed|disabled/)
+    assert.match(html,/data-sound=""/)
+  }
+  const hidden=render({muted:false,available:false,toggle});assert.doesNotMatch(hidden,/<button/);assert.match(hidden,/data-sound=""/)
+  const none=render(undefined);assert.doesNotMatch(none,/<button|data-sound/)
+  assert.match(none,/Question 3 of 15/);assert.match(none,/>9 s</)
 }))

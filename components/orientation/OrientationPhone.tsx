@@ -9,6 +9,7 @@ import { optionLetter } from '@/lib/orientation/clock'
 import { useQuizPoll } from './useQuizPoll'
 import { EventPhone } from './EventPhone'
 import { useKeepAwake } from './useKeepAwake'
+import { usePhoneSound } from './usePhoneSound'
 import { JoinQuiz } from './JoinQuiz'
 import { StartCountdown } from './StartCountdown'
 import { PhoneQuestion } from './PhoneQuestion'
@@ -27,9 +28,13 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
   useKeepAwake(poll.data?.status==='ok' && (poll.data.phase==='live'||poll.data.phase==='ended'))
   const currentQuestion = poll.data?.status === 'ok' ? poll.data.question?.id : null
   const current = useRef(currentQuestion); current.current = currentQuestion
+  const soundQuestion = poll.data?.status === 'ok' ? poll.data.question : null
+  const soundSelected = soundQuestion ? receipt?.questionId === soundQuestion.id ? receipt.option : soundQuestion.selected : null
+  const sound = usePhoneSound(poll.data,poll.sentAt,poll.receivedAt,soundSelected,Boolean(choice && choice.questionId===currentQuestion))
   useEffect(() => { setNotice(''); setChoice(null); setReceipt(null) },[currentQuestion])
   const join = useCallback(async (pin: string, firstName: string, surname: string) => {
     if (lock.current) return
+    void sound.unlock()
     lock.current = true; setPending(true); setNotice('')
     const sentAt = performance.now()
     try {
@@ -43,7 +48,7 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
       } else setNotice(value && typeof value === 'object' && 'status' in value && typeof value.status === 'string' ? MESSAGES[value.status] ?? 'We couldn’t join the quiz. Try again.' : 'We couldn’t join the quiz. Try again.')
     } catch (failure) { if (failure instanceof QuizRequestError && failure.signedOut) setAuthLost(true); else setNotice('We couldn’t join the quiz. Try again.') }
     finally { lock.current = false; setPending(false) }
-  },[token,poll.adopt])
+  },[token,poll.adopt,sound.unlock])
   async function answer(option: number) {
     if (lock.current || poll.data?.status !== 'ok' || !poll.data.question) return
     const q = poll.data.question, nextOption = option < 0 ? choice?.option : option
@@ -81,7 +86,7 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
   const q = data.question
   const selected = q ? receipt?.questionId === q.id ? receipt.option : q.selected : null
   const result = q && q.correct !== null
-  if(data.room) return <EventPhone data={data} sentAt={poll.sentAt} receivedAt={poll.receivedAt} selected={selected} choice={choice?.questionId===q?.id?choice?.option:null} pending={pending || Boolean(choice && q && choice.questionId===q.id && !choice.uncertain)} uncertain={Boolean(choice?.questionId===q?.id && choice?.uncertain)} disconnected={Boolean(poll.error)} notice={notice} onAnswer={option=>{ void answer(option) }} onRate={rating=>{ void rate(rating) }} />
+  if(data.room) return <EventPhone data={data} sentAt={poll.sentAt} receivedAt={poll.receivedAt} selected={selected} choice={choice?.questionId===q?.id?choice?.option:null} pending={pending || Boolean(choice && q && choice.questionId===q.id && !choice.uncertain)} uncertain={Boolean(choice?.questionId===q?.id && choice?.uncertain)} disconnected={Boolean(poll.error)} notice={notice} onAnswer={option=>{ void answer(option) }} onRate={rating=>{ void rate(rating) }} sound={sound} />
   return <div className="grid gap-6">
     {poll.error && <p role="status" className="rounded-ci-btn border border-student-border bg-student-brand-surface p-3">{poll.error}</p>}
     {data.kind === 'practice' && <p className="text-sm font-semibold text-student-text-secondary">Practice quiz</p>}

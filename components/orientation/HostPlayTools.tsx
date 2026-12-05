@@ -5,6 +5,7 @@ import { HostJoining } from './HostJoining'
 import { HostQuestions } from './HostQuestions'
 import { HostResults } from './HostResults'
 import { quizInput, quizSecondary } from './parts'
+import { ConfirmAction } from './ConfirmAction'
 
 /** Preserve setup, collection and recovery controls without crowding the live console. */
 export function HostPlayTools({ data, eventId, origin, pending, onSelect, onDirty, command, prizeDraft, prizesDirty, onDraft }: {
@@ -23,9 +24,9 @@ export function HostPlayTools({ data, eventId, origin, pending, onSelect, onDirt
     <details><summary className="min-h-11 cursor-pointer font-bold">Players and results</summary><HostResults state={data} pending={pending} showDrawAction={false} command={(action, target) => { void command(action, target) }} /></details>
     {data.ratings && <section><h2 className="text-xl font-bold">Quiz ratings</h2>{data.ratings.map(row => <p key={row.rating}>{row.rating === 'loved' ? 'Loved it' : row.rating === 'okay' ? 'It was okay' : 'Not for me'} · {row.count} ({row.percentage.toFixed(1)}%)</p>)}</section>}
     <details><summary className="min-h-11 cursor-pointer font-bold">Other controls</summary><div className="grid gap-3">
-      {data.phase === 'live' && <button className={quizSecondary} disabled={pending} onClick={() => { if (window.confirm('Replace this question with an unused spare? This question will not count.')) void command('skip') }}>Skip to a spare</button>}
-      {data.phase !== 'off' && <button className={quizSecondary} disabled={pending} onClick={() => { if (window.confirm(data.ties?.needed ? 'The prize draw is still pending. Switch off and cancel the prizes?' : 'Switch off this quiz? Joining and play will stop.')) void command('off') }}>Switch off</button>}
-      {data.kind === 'practice' && data.phase !== 'draft' && <button className={quizSecondary} disabled={pending} onClick={() => { if (window.confirm('Reset this practice quiz? Everyone who joined, their answers and the results are removed. The questions, prizes and staff stay.')) void command('reset') }}>Reset practice quiz</button>}
+      {data.phase === 'live' && <ConfirmAction key={'skip-'+data.questionId} action="skip" disabled={pending} onConfirm={() => { void command('skip') }}><button className={quizSecondary} disabled={pending}>Skip to a spare</button></ConfirmAction>}
+      {data.phase !== 'off' && <ConfirmAction action="off" disabled={pending} drawPending={data.ties?.needed} onConfirm={() => { void command('off') }}><button className={quizSecondary} disabled={pending}>Switch off</button></ConfirmAction>}
+      {data.kind === 'practice' && data.phase !== 'draft' && <ConfirmAction action="reset" disabled={pending} onConfirm={() => { void command('reset') }}><button className={quizSecondary} disabled={pending}>Reset practice quiz</button></ConfirmAction>}
     </div></details>
   </div>
 }

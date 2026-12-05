@@ -3,6 +3,8 @@ import type { HostState, Room } from './contract'
 
 export const FACT_QUESTIONS = [2,4,6,8,12,14]
 export const TOP_QUESTIONS = [5,10]
+export const FACT_HOLD_MS = 5_000
+export const TOP_HOLD_MS = 8_000
 export type EventStage = 'draft'|'lobby'|'start'|'ready'|'answering'|'answer'|'facts'|'top'|'final-top'|'draw'|'third'|'second'|'first'|'departments'|'winners'|'off'
 /** Stages advance on the device; the operator alone starts a new question. */
 export function eventStage(room: Room, now: number): EventStage {
@@ -23,9 +25,21 @@ export function eventStage(room: Room, now: number): EventStage {
   if (now < Date.parse(q.closesAt)) return 'answering'
   if (q.correct === null || now < Date.parse(q.closesAt) + ANSWER_REVEAL_MS) return 'answer'
   if (q.number === QUESTION_COUNT) return 'final-top'
-  if (FACT_QUESTIONS.includes(q.number)) return 'facts'
+  if (FACT_QUESTIONS.includes(q.number) && room.facts.length > 0) return 'facts'
   if (TOP_QUESTIONS.includes(q.number)) return 'top'
   return 'answer'
+}
+/** App-only display hold after the answer: a shown fact, the standings after 5 and 10, the final standings after 15. */
+export function displayHold(room: Room): number {
+  const number=room.question?.number
+  if (number===undefined) return 0
+  if (number===QUESTION_COUNT || TOP_QUESTIONS.includes(number)) return TOP_HOLD_MS
+  return FACT_QUESTIONS.includes(number) && room.facts.length>0 ? FACT_HOLD_MS : 0
+}
+/** When Next (End after the last question) unlocks: the actual close, the answer reveal, then the display hold. */
+export function nextUnlockAt(room: Room): number|null {
+  const q=room.question
+  return room.phase==='live' && q ? Date.parse(q.closesAt)+ANSWER_REVEAL_MS+displayHold(room) : null
 }
 /** A single action for both consoles; destructive/finalizing actions always need a click and confirmation. */
 export function nextControl(room: Room, now: number): { action: 'lobby'|'start'|'next'|'end'|'draw'|null; label: string; disabled: boolean } {
@@ -37,7 +51,14 @@ export function nextControl(room: Room, now: number): { action: 'lobby'|'start'|
   if (!q || stage==='start') return { action:null,label:'The quiz is starting',disabled:true }
   const seconds=Math.ceil(Math.max(0,Date.parse(stage==='ready'?q.opensAt:q.closesAt)-now)/1000)
   if (stage==='ready' || stage==='answering') return { action:null,label:`${stage==='ready'?'Get ready':'Waiting for answers'} · ${seconds} s`,disabled:true }
-  if (q.correct===null || now<Date.parse(q.closesAt)+ANSWER_REVEAL_MS) return { action:null,label:'Answer shown',disabled:true }
+  const revealAt = Date.parse(q.closesAt) + ANSWER_REVEAL_MS
+  const unlockAt = revealAt + displayHold(room)
+  // The countdown runs on the actual close even while the reveal poll is late; Next still waits for that poll.
+  if (now < unlockAt) {
+    const label = now < revealAt || q.correct === null ? 'Answer shown' : q.number === QUESTION_COUNT ? 'Just off the podium' : TOP_QUESTIONS.includes(q.number) ? 'As it stands' : 'Fact shown'
+    return { action:null,label:`${label} · ${Math.ceil((unlockAt-now)/1000)} s`,disabled:true }
+  }
+  if (q.correct===null) return { action:null,label:'Answer shown',disabled:true }
   return q.number===QUESTION_COUNT
     ? { action:'end',label:'End quiz',disabled:false }
     : { action:'next',label:`Next question (${q.number+1} of ${QUESTION_COUNT})`,disabled:false }
@@ -51,7 +72,7 @@ export function spaceCanAdvance(room: Room, now: number, repeat: boolean, editin
 export function stageLabel(room: Room, now: number): string {
   const stage=eventStage(room,now), number=room.question?.number
   if (stage==='ready' || stage==='answering' || stage==='answer') return `Question ${number} · ${stage==='ready'?'get ready':stage==='answer'?'answer shown':'answering'}`
-  return ({ draft:'Ready to open',lobby:'Lobby',start:'Start countdown',facts:'Facts',top:'Top 10','final-top':'Final top 10',
+  return ({ draft:'Ready to open',lobby:'Lobby',start:'Start countdown',facts:'Fact',top:'As it stands','final-top':'Just off the podium',
     draw:'Confirming the final positions',third:'Podium · 3rd place',second:'Podium · 2nd place',first:'Podium · 1st place',
     departments:'Top departments',winners:'Prize winners',off:'Quiz switched off' } as Partial<Record<EventStage,string>>)[stage] ?? 'Quiz'
 }

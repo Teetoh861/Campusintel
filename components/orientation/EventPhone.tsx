@@ -13,10 +13,11 @@ import { PhoneHeader } from './PhoneHeader'
 import { PhoneResult } from './PhoneResult'
 import { quizSecondary } from './parts'
 /** Personal information leads; room cards are local when the projector switch is off. */
-export function EventPhone({ data,sentAt,receivedAt,selected,choice=null,pending,uncertain,disconnected,notice,onAnswer,onRate }: {
+export function EventPhone({ data,sentAt,receivedAt,selected,choice=null,pending,uncertain,disconnected,notice,onAnswer,onRate,sound }: {
   data: Extract<PlayerState,{status:'ok'}>; sentAt: number|null; receivedAt: number|null; selected: number|null
   choice?: number|null; pending: boolean; uncertain: boolean; disconnected: boolean; notice: string
   onAnswer: (option: number)=>void; onRate: (rating: Rating)=>void
+  sound?: { muted: boolean; available: boolean; toggle: () => void }
 }) {
   const now=useEventClock(data.serverNow,receivedAt), room=data.room
   if(!room) return null
@@ -26,7 +27,7 @@ export function EventPhone({ data,sentAt,receivedAt,selected,choice=null,pending
   const answering=stage==='answering' && q
   const remaining=answering?Math.max(0,Date.parse(q.closesAt)-now-Math.max(0,(receivedAt??0)-(sentAt??0))):null
   return <div className="orientation-phone-game">
-    <PhoneHeader number={finale?undefined:q?.number} remaining={remaining} practice={data.kind==='practice'} />
+    <PhoneHeader number={finale?undefined:q?.number} remaining={remaining} practice={data.kind==='practice'} sound={sound} />
     <div className="orientation-phone-stage" key={`${q?.id??room.eventId}:${stage}:${Boolean(marked)}`} data-stage={stage}>
     {disconnected && <p role="status" className="orientation-reconnecting">Reconnecting…</p>}
     {finale?<>
