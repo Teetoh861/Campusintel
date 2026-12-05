@@ -26,6 +26,10 @@ const leader = z.object({ name: z.string(), position: z.number().int(), score: z
 
 export const ratingSchema = z.enum(['loved','okay','not-for-me'])
 const roomLeader = leader.extend({ movement: z.number().int().nullable(), isMe: z.boolean().optional() }).strict()
+// Preserve the fact kind; legacy text has no known kind.
+const fact = z.union([z.string().transform(text => ({ kind: null, text })), z.object({
+  kind: z.enum(['department','toughest','perfect','close','climber','streak','fastest','trend_up','trend_down','stakes']).nullable(), text: z.string(),
+}).strict()])
 const department = z.object({ name: z.string(), position: z.number().int(), players: z.number().int(), average: z.number() }).strict()
 export const roomQuestionSchema = z.object({
   id: uuid, number: z.number().int().min(1).max(QUESTION_COUNT), prompt: z.string(), options: z.string().array().min(2).max(4),
@@ -38,7 +42,7 @@ export const roomSchema = z.object({
   eventId: uuid, title: z.string(), kind: z.enum(['official','practice']), phase,
   pin: z.string().nullable(), joined: z.number().int(), joiners: z.string().array().max(20), serverNow: timestamp,
   startsAt: timestamp.nullable(), finalizedAt: timestamp.nullable(), bigScreen: z.boolean(), sound: z.boolean(),
-  question: roomQuestionSchema.nullable(), top: roomLeader.array().max(10), facts: z.string().array().max(3),
+  question: roomQuestionSchema.nullable(), top: roomLeader.array().max(10), facts: fact.array().max(3),
   moments: z.string().array().max(3), podium: leader.array().max(10), departments: department.array(),
   winners: z.object({ position: z.number().int(), name: z.string(), prize: z.string() }).strict().array().max(300),
   drawPending: z.boolean(),

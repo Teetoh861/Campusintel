@@ -356,3 +356,178 @@ Once the timing gate is resolved, apply in this order with the lobby closed:
 7. Rehearse before opening the official lobby. All five migrations were applied locally for this verification.
 
 The owned Supabase stack, production server and test browser are stopped; Docker is empty. Work memory was restored to 4 MB and query tracking to top before shutdown. All changes remain uncommitted and unstaged; nothing was pushed, deployed, linked or run against a hosted project.
+
+
+## Stored fact pool
+
+Migration: `supabase/migrations/20261204130000_orientation_facts.sql`.
+
+Ship the compatible app first, then apply this migration with the lobby closed. The database sends facts as `[{kind,text}]` or `[]`; the contract also accepts the previous array of up to three strings. Every parsed fact keeps `{kind,text}`; a legacy string becomes `{kind:null,text}`. The app can select its heading from the kind. No styles, Dashboard, scoring, answers, timers, prizes or finale code change.
+
+Each closed round stores at most one fact. Only the scheduled facts screens after 2, 4, 6, 8, 12 and 14 affect repeat filtering. A candidate cannot repeat the last nonempty facts screen's kind, named person or department, including a named person's department. Empty rounds and ordinary answer screens do not reset those exclusions. If every eligible candidate is excluded, the stored array is empty. Polls read the cache; hiding a name rewrites the fact and its public cache from private subject metadata without rereading answers. Existing historical fact caches are converted once in round order by the migration; all other stored stats stay intact.
+
+| Kind | Qualification | Final text template |
+| --- | --- | --- |
+| department | Highest correct share across at least two playing departments; missed answers remain in the denominator | {department} students have {percentage}% right so far, the best in the hall. |
+| toughest | The current or previous counted question has the lowest share so far, strictly below 50% | Only {percentage}% got question {number} right, the toughest so far. |
+| perfect | At least one player, fewer than the room total, has every counted answer right | 1 player hasn't missed a question yet. / {players} players haven't missed a question yet. |
+| close | The top two are level on correct answers or one answer apart | The top 2 are level on {score} correct. Speed decides. / The top 2 are just 1 correct answer apart. |
+| climber | Biggest rise across two counted questions; at least 2 places and at least 5% of the room, rounded up | {name} jumped {movement} places. |
+| streak | Longest current streak, at least 4 | {name} has {streak} right in a row. |
+| fastest | A strict new game record in the current or previous counted question; matching an older record does not qualify | {name} got question {number} right in {seconds} s, the fastest of the game. |
+| trend_up | Latest two questions against the two before; increase of at least 15 percentage points before rounding | {percentage}% got the last two right, up from {before}%. |
+| trend_down | The same comparison; decrease of at least 15 percentage points before rounding | {percentage}% got the last two right, down from {before}%. |
+| stakes | Question 14 only; uses the existing correct-count/time ranking for the leader or exact top tie | {tied} players are tied at the top going into the final question. / {name} leads with {score} correct going into the final question. |
+
+Names use the existing consented public name or `Name hidden`. Percentages display as whole numbers; eligibility thresholds use the unrounded shares. Seconds keep up to two decimal places without trailing zeroes. A single perfect player uses "1 player hasn't missed a question yet." Public fact objects contain only `kind` and `text`; subject IDs and department IDs remain private.
+
+Selection uses measured interest rather than a fixed list: tougher recent questions and larger trends score higher; a rarer perfect group, a larger climb, a longer streak, a bigger department lead and a faster new record are more interesting. Stakes has the highest score at 14. Repeat exclusions apply before interest ranking. Equal interest is resolved deterministically by kind and subject, so polls never reshuffle a fact.
+
+### Facts assertion changes
+
+Only facts assertions in `lib/orientation/event.database.test.cjs` change. An AST audit confirms 119 original assertions remain verbatim. Two name-privacy assertions change only their text-field extraction; their expected names and masking rules remain identical. Eleven facts-content assertions now check the new format/rules. Raw cache-equality, score, movement and moments checks remain unchanged. The hook emits byte-for-byte identical JavaScript after its approved type-signature/import change. Evidence: `/private/tmp/orientation-facts-evidence/assertion-audit.json`. The two affected test titles describe the new facts behavior.
+
+| Old assertion | New assertion |
+| --- | --- |
+| Question 3: first fact matches `students are on a roll` | At most one fact, with an allowed kind and exactly `kind`/`text` fields |
+| Question 3: second fact matches `Biggest climbers:` | Exactly one fact qualifies in this fixture |
+| Question 3: second fact contains `Alpha Local ▲ 7` | The selected fact describes Alpha's new 0.5 s game record on question 3 |
+| Question 3: second fact contains `Golf Local ▲ 3` | The selected kind differs from the previous facts screen |
+| Question 3: second fact excludes Foxtrot | The selected person and department differ from the previous facts screen; climbers require 2 places and 5% of the room |
+| Question 3: third fact matches `in a row` | The selected kind is `fastest`; a selected streak must be at least 4 |
+| Question 14: first string mentions the final question | The single fact is `stakes`, its text mentions the final question, and the repeat checks hold |
+| Everyone-correct fixture: first fact is a department fact | At most one valid fact; exactly one qualifies in this fixture |
+| Everyone-correct fixture: second fact says 2 players are still perfect | The selected kind is `fastest`, rather than requiring an unselected perfect candidate |
+| Everyone-correct fixture: third fact starts `Fastest:` | The selected text describes a game record on question 1 or 2 |
+| Cached-facts fixture: text starts `Fastest: Amara Local` | The fact text names Amara Local and matches the full new question-1 game-record wording |
+
+Exact old/new code for every changed facts assertion and the added assertion helper is saved in [facts-assertions.patch](/private/tmp/orientation-facts-evidence/facts-assertions.patch).
+
+### Privacy/cache block: each changed line
+
+The first line keeps the raw cache comparison and updates the facts-content expectation to the new fastest wording. The second keeps both name-privacy expectations and its raw cache comparison.
+
+Cached fact text, old line 254:
+
+```js
+assert.deepEqual(cached(),poll.room.facts);assert.match(cached().join(' '),/Fastest: Amara Local/)
+```
+
+New line 271:
+
+```js
+assert.deepEqual(cached(),poll.room.facts);assert.match(cached().map(fact=>fact.text).join(' '),/Amara Local got question 1 right in [0-9.]+ s, the fastest of the game\./)
+```
+
+Hidden fact text, old line 258:
+
+```js
+assert.deepEqual(hidden,cached());assert.doesNotMatch(hidden.join(' '),/Amara Local/);assert.match(hidden.join(' '),/Name hidden/)
+```
+
+New line 275:
+
+```js
+assert.deepEqual(hidden,cached());assert.doesNotMatch(hidden.map(fact=>fact.text).join(' '),/Amara Local/);assert.match(hidden.map(fact=>fact.text).join(' '),/Name hidden/)
+```
+
+
+### Facts fixture changes
+
+Only `components/orientation/event-ui.test.cjs:10` needed a fixture normalization. Every assertion in that file is unchanged. The exact entire-file comparison and assertion audit pass. No other nonempty facts string fixtures were found in the app/component/library/script tests; empty arrays already match both formats.
+
+Old:
+
+```js
+facts:['Taxation students are on a roll: 88% correct so far']
+```
+
+New (the parsed form of the same legacy string):
+
+```js
+facts:[{kind:null,text:'Taxation students are on a roll: 88% correct so far'}]
+```
+
+### Facts verification — 5 December 2026
+
+**Readiness: BLOCKED by the inherited loaded database poll-mean target.** The fact pool is implemented and all requested functional, app, SQL, runtime, upgrade and HTTP/scoring load checks pass. Loaded database poll time is **2.319 ms mean**, above the approximately **2 ms** target. That budget has not been relaxed or marked passed; the remaining mean-time gap was not isolated by this task.
+
+Worktree: `/Users/moon/Desktop/Campusintel-worktrees/orientation-facts`
+Branch: `feature/orientation-facts`
+HEAD/base: `0366c670226369dfb06a95c17d3821af5d35c882`
+
+The migration is `supabase/migrations/20261204130000_orientation_facts.sql`. Apply the compatible app first, then this migration with the lobby closed. Nothing was applied to a hosted project. RoomFacts remains the temporary two-read adaptation; its heading is unchanged for replacement by the other task at merge.
+
+| Check | Result | Evidence |
+| --- | --- | --- |
+| Each kind qualifying and not; thresholds | PASS | All 78 new facts SQL checks pass, including 50%, 2-place/5%, 4-streak and 15-point boundaries, stale/equal fastest records and stakes at 14 only |
+| No repeated kind/person/department; at most one fact; empty rounds | PASS | SQL tests plus all 15 stored rounds and six facts screens in the 300-player run |
+| Hide-name rewrite and public shape | PASS | All named kinds tested; public objects contain only kind/text; existing privacy expectations and raw cache comparisons retained |
+| Existing orientation SQL | PASS | 80 existing checks; with the new facts checks, 5 files and 158 checks passed together; `orientation-sql.log` |
+| Existing orientation runtime database tests | PASS | All 35 passed, zero skips/failures/cancellations; `runtime.log` |
+| Full SQL suite | PASS | **79 files, 13,737 checks**, 774 seconds; `sql.log` |
+| Legacy-cache migration rehearsal | PASS | **18 additional checks** execute the exact migration against old three-fact/string caches with the new column initially absent; scores, timing, other stats and event/finale fields preserved; masking and repeat rules work. Rolled back, with private function definitions and grants restored exactly; `upgrade.log`, `upgrade-summary.json`, `upgrade-check.sql` |
+| Full app suite | PASS | **2,016 passed, 270 optional skips**, zero failures/cancellations; 2,286 tests total; `app.log` |
+| TypeScript | PASS | `tsc --noEmit --incremental false`; `typescript.log` |
+| Production build | PASS | Node 22 / `pnpm build`, including TypeScript and page generation; `production-build.log` |
+| Focused orientation UI | PASS | All 9 checks, every original assertion unchanged; `ui.log` |
+| Contract compatibility and kind retention | PASS | All ten kinds preserved, legacy strings become kind:null, normalized objects parse again, empty arrays and strict field validation; `/private/tmp/orientation-facts-contract-check.cjs` |
+| Assertion and scope audits | PASS | 119 assertions verbatim, two privacy text-input adaptations preserve expectations, raw cache equality retained; hook runtime unchanged; RoomCards differs only in the two reads; UI fixture differs only in shape. Non-fact stats computation prefix is verbatim; `assertion-audit.json`, `sql-preservation-audit.json` |
+| 300-player direct local load | PASS — HTTP/scoring/facts | `--direct --local --players 300 --results-seconds 15`; `load-report.json`, `load.log`, `load-facts.json` |
+| Loaded database poll mean, inherited approximately 2 ms budget | **FAIL** | **2.319 ms across 77,522 RPC calls** in the final-close capture; `live-poll-timing.json` |
+
+### Load figures
+
+All **300 players joined** and answered all 15 questions. **4,500 answers locked**, none late, failed or missed. All **300 final results** were read, with **zero score mismatches or rank inversions**. There were **0 request errors in 87,428 measured requests** and **no refused/retried Next messages**. The game lasted 522 seconds with the requested 15-second results pause.
+
+| Request | Count | p95 ms | Errors |
+| --- | ---: | ---: | ---: |
+| answer | 4,500 | 164.464 | 0 |
+| host command | 19 | 172.013 | 0 |
+| host poll | 586 | 90.860 | 0 |
+| join | 300 | 17.594 | 0 |
+| poll (live) | 77,507 | 77.420 | 0 |
+| poll (lobby) | 3,672 | 13.270 | 0 |
+| poll (results) | 844 | 150.661 | 0 |
+
+Live poll p95 **77.42 ms** clears the 800 ms HTTP bar. Answer, join and host-command p95 values clear their 1,500 ms bars. The database mean above is a separate measurement and remains over its inherited target.
+
+`orientation_store_event_stats` ran **15 times for 15 closed rounds**: **1366.637 ms total**, **91.109 ms mean per closed round** (also per call in this run). This is inclusive stats-function time, not time per poll. It was measured with PostgreSQL PL-function counters and normal top-level query tracking, without nested SQL tracing.
+
+The stored-fact audit found a maximum of one fact per round, matching public caches and no repeated kind/person/department on consecutive nonempty facts screens. Actual displayed kinds were fastest (2), perfect (4), climber (6), perfect (8), climber (12), close (14).
+
+Before the load, Docker contained only the owned stack and no other test/build process was detected. **22 process snapshots at 30-second intervals** during the run found no other active build/test. This supports the recorded isolation; it is not a continuous process trace. Evidence: `load-preflight.json`, `load-isolation.jsonl`.
+
+### Cleanup and delivery
+
+The owned `orientation_facts` stack was stopped. The final Docker snapshot contains no running containers. A separate task’s `orientation_join_staff` stack was briefly observed during cleanup and was left alone. All 300 load accounts and the temporary operator were deleted. Before shutdown, the database had zero players, auth users and round-stat rows remaining; the upgrade rehearsal was rolled back. SQL-test work memory was restored from 128 MB to **4 MB**, function tracking to **none**, and query tracking to **top**. Evidence: `sql-memory.json`, `final-settings.json`, `stack.json`, `shutdown.log`.
+
+All evidence is local in `/private/tmp/orientation-facts-evidence/`. The initial standalone upgrade-harness setup lacked pgTAP initialization; that test-only setup was corrected and all 18 rehearsal checks then passed. No application code or assertion was weakened for that retry.
+
+### Files changed
+
+| File | Change |
+| --- | --- |
+| `supabase/migrations/20261204130000_orientation_facts.sql` | Private subject metadata, interest-ranked fact pool, stored single-fact cache, hide-name rewriting and one-time conversion of historical facts |
+| `supabase/tests/orientation_facts.test.sql` | 78 new checks covering kinds, thresholds, exclusions, empty facts, privacy and stored reads |
+| `lib/orientation/contract.ts` | Both input formats normalize to objects while preserving kind; legacy strings use kind:null |
+| `lib/orientation/event.database.test.cjs` | Facts assertions updated as listed above; protected scoring/movement/moments/cache checks retained and name-privacy expectations unchanged |
+| `components/orientation/RoomCards.tsx` | Exactly the two approved RoomFacts text reads; no heading or other component change |
+| `components/orientation/useQuizPoll.ts` | ZodTypeDef import and schema input type only; emitted JavaScript identical |
+| `components/orientation/event-ui.test.cjs` | One facts fixture normalized; every assertion unchanged |
+| `scripts/orientation/README.md` | Rollout instructions, final text templates, old/new assertions and fixtures, and this report |
+
+All changes live in this one worktree/branch and remain **uncommitted and unstaged**. Nothing was pushed, merged, deployed, linked or run against a hosted project. Final `git status --short` has eight entries:
+
+```text
+ M components/orientation/RoomCards.tsx
+ M components/orientation/event-ui.test.cjs
+ M components/orientation/useQuizPoll.ts
+ M lib/orientation/contract.ts
+ M lib/orientation/event.database.test.cjs
+ M scripts/orientation/README.md
+?? supabase/migrations/20261204130000_orientation_facts.sql
+?? supabase/tests/orientation_facts.test.sql
+```
+
+HEAD remains `0366c670226369dfb06a95c17d3821af5d35c882`. The exact facts-assertion and fixture diffs are [facts-assertions.patch](/private/tmp/orientation-facts-evidence/facts-assertions.patch) and [facts-fixtures.patch](/private/tmp/orientation-facts-evidence/facts-fixtures.patch). The complete local diff, including new SQL files, is `/private/tmp/orientation-facts-evidence/facts-source.patch`.

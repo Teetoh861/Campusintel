@@ -1,11 +1,11 @@
 'use client'
 import { useCallback, useEffect, useRef, useState } from 'react'
-import type { ZodType } from 'zod'
+import type { ZodType, ZodTypeDef } from 'zod'
 import { quizRequest, QuizRequestError, reloadOnceForSession } from '@/lib/orientation/client'
 
 type Pollable = { status: string; serverNow?: string; phase?: string }
 /** One request at a time, randomized cadence, and generation cancellation for obsolete responses. */
-export function useQuizPoll<T extends Pollable>(initial: T | null, schema: ZodType<T>, path: string,
+export function useQuizPoll<T extends Pollable>(initial: T | null, schema: ZodType<T, ZodTypeDef, unknown>, path: string,
   interval: (data: T | null) => number | null) {
   const [reading,setReading] = useState<{ data: T | null; sentAt: number | null; receivedAt: number | null }>({ data: initial,sentAt: null,receivedAt: null })
   const [error,setError] = useState('')

@@ -7,7 +7,7 @@ const id='90000000-0000-4000-8000-000000000001', qid='90000000-0000-4000-8000-00
 function game(extra={}) {
   const question={id:qid,number:2,prompt:'Which option?',options:['First','Second','Third','Fourth'],opensAt:at(0),closesAt:at(15000),selected:1,correct:0,gotIt:false}
   const room={eventId:id,title:'Orientation quiz',kind:'official',phase:'live',pin:'123456',joined:287,joiners:[],serverNow:at(21000),startsAt:at(-4000),finalizedAt:null,bigScreen:false,sound:true,drawPending:false,
-    question:{...question,answered:250,players:287,counts:[180,30,20,20],right:180,fastest:{name:'Bola A.',seconds:1.21},closedEarly:false},top:[],facts:['Taxation students are on a roll: 88% correct so far'],moments:[],podium:[],
+    question:{...question,answered:250,players:287,counts:[180,30,20,20],right:180,fastest:{name:'Bola A.',seconds:1.21},closedEarly:false},top:[],facts:[{kind:null,text:'Taxation students are on a roll: 88% correct so far'}],moments:[],podium:[],
     departments:[{name:'Taxation',position:1,average:11.5,players:2}],winners:[]}
   delete room.question.selected; delete room.question.gotIt
   return {status:'ok',eventId:id,title:'Orientation quiz',kind:'official',phase:'live',serverNow:at(21000),startsAt:at(-4000),joined:287,question,
