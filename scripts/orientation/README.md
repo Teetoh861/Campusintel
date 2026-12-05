@@ -133,10 +133,10 @@ It removes the players, answers, results, claim codes, the draw, the stored stan
 Run from the repository root, with the test project's `NEXT_PUBLIC_SUPABASE_URL` (`https://znwluaiylogqapansuht.supabase.co`), `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` and `SUPABASE_SECRET_KEY` in the environment, as for the operator commands. Name an operator account on the test project; the run asks for its password with a hidden prompt (or reads one line from a pipe), never from the command line or the environment:
 
 ```sh
-ORIENTATION_OPERATOR_EMAIL=<an operator account on the test project> node scripts/orientation/load.cjs --direct --players 300 --results-seconds 7 --report ~/orientation-load-report.json
+ORIENTATION_OPERATOR_EMAIL=<an operator account on the test project> node scripts/orientation/load.cjs --direct --players 300 --results-seconds 15 --report ~/orientation-load-report.json
 ```
 
-`--direct` sends nothing to the site. It creates 300 players, signs them in (spread over test addresses when IP forwarding is on), completes each player's profile with its own session, hosts with the operator account (its other sessions stay signed in; the run signs only its own session out), and plays the shared practice event "Orientation load test": each player calls `orientation_join`, `orientation_poll` and `orientation_answer`, and the host `orientation_host_state` and `orientation_host_command`, on the Data API with its own session, as the routes forward them. Players arrive over 60 seconds and join 5 to 20 seconds later, poll every 5 seconds in the lobby and every 2 seconds in play with ±10% jitter, and answer every question (most within 5 seconds, some near the deadline). Afterwards it switches the game off, purges it and deletes every account it created, also after a failure or Ctrl-C; a run that was killed outright is cleaned by the next run, or by `--clean-only`. It prints p50, p95 and p99 per request type with error counts, and checks that every final score equals that player's own correct answers. Use `--results-seconds 7` for the six-second reveal gate. It refuses every project but the test one and never runs through a hosted site. It needs no installed packages.
+`--direct` sends nothing to the site. It creates 300 players, signs them in (spread over test addresses when IP forwarding is on), completes each player's profile with its own session, hosts with the operator account (its other sessions stay signed in; the run signs only its own session out), and plays the shared practice event "Orientation load test": each player calls `orientation_join`, `orientation_poll` and `orientation_answer`, and the host `orientation_host_state` and `orientation_host_command`, on the Data API with its own session, as the routes forward them. Players arrive over 60 seconds and join 5 to 20 seconds later, poll every 5 seconds in the lobby and every 2 seconds in play with ±10% jitter, and answer every question (most within 5 seconds, some near the deadline). Afterwards it switches the game off, purges it and deletes every account it created, also after a failure or Ctrl-C; a run that was killed outright is cleaned by the next run, or by `--clean-only`. It prints p50, p95 and p99 per request type with error counts, and checks that every final score equals that player's own correct answers. Use `--results-seconds 15` for the answer reveal and the subsequent fact or standings screen. It refuses every project but the test one and never runs through a hosted site. It needs no installed packages.
 
 ## How it works
 
@@ -177,7 +177,9 @@ Start schedules a ten-second countdown before question 1's four-second get-ready
 
 Phones poll about every five seconds in the lobby and every two seconds in play, with jitter and one request in flight; the host polls every second. Each poll sends the selected HttpOnly session cookie to a same-origin route, which forwards only its access token to one PostgREST RPC. PostgREST verifies the token; SQL rechecks the live session, account, setup or operator role. Polls never refresh a token or call Supabase Auth. If a poll is refused (an expired one-hour session, for example), the page reloads once, at most once in two minutes: the site's normal page guard renews a live session or shows its sign-in. Answers renew a session about to expire on their own.
 
-**Phase 2 poll cost.** A poll takes no row locks: it reads the event, its current round and question, and the latest closed counted round against one clock reading, and checks the account without locking it. Scores change only when a question closes, so the first request that needs a closed question's standings stores them (`orientation_tallies` and `orientation_tally_scores`); every later poll reads its own row and the stored leaders and event facts from them, and End freezes them as the final results, which the draw then uses. A late joiner changes the roster, so the standings are stored again for the new roster. Answers hold their round's advisory key from before their accepted time until they commit, and storing a round's standings takes that key exclusively, so no answer accepted before the close is missed. The stored tables have no foreign keys: a request storing standings must never lock the event row, or it could deadlock with a host command waiting behind an answer; removing players drops the event's stored standings by trigger. Phase 1's live computation remains (`orientation_standings`) and the tests compare the stored standings with it.
+**Closed-round poll cost.** Polls read without row locks. A transaction can store a closed round's standings and display stats only after a nonblocking exclusive claim on the round's existing advisory key. Answers keep their shared claim until commit, so a tally never misses an accepted answer. If an answer or another computation holds the key, the poll returns the last committed standings; the answer and the player's own right/wrong result are still revealed directly from the closed round. Counts, moments, facts and the room's top 10 appear once stored. A failed transaction rolls back its claim and writes, allowing a later poll to retry. Display stats also defer when a predecessor is unfinished, preserving streaks and movement. A late joiner still receives a new roster tally; End retains its original authoritative final-score path. Stored display tables have no event/player foreign keys that could lock the event row.
+
+The display update binds each previous-tally lookup to both its tally and player through the existing primary key. This avoids repeated scans of a newly created tally when the planner estimates it as one row. No score, correct-answer time, rank, answer-acceptance, prize-code or finale calculation changes. The SQL-only fix is `supabase/migrations/20261205100000_orientation_stats_nowait.sql`; the deployed app already accepts missing room stats, so no app-first rollout is needed.
 
 ### Dashboard discovery and collection
 
@@ -208,7 +210,7 @@ node --require ./lib/auth/test-loader.cjs scripts/dev-workflow/run-tests.cjs scr
 Database tests are opt-in and use the released local stack only (`ORIENTATION_DB_CONTAINER` names its database container; default `supabase_db_Campusintel`). They create and remove disposable local accounts and events.
 
 ```sh
-ORIENTATION_DB_TEST=1 node --require ./lib/auth/test-loader.cjs scripts/dev-workflow/run-tests.cjs lib/orientation/orientation.database.test.cjs lib/orientation/security.database.test.cjs lib/orientation/ties.database.test.cjs lib/orientation/standings.database.test.cjs lib/orientation/event-admission.database.test.cjs lib/orientation/event.database.test.cjs
+ORIENTATION_DB_TEST=1 node --require ./lib/auth/test-loader.cjs scripts/dev-workflow/run-tests.cjs lib/orientation/orientation.database.test.cjs lib/orientation/security.database.test.cjs lib/orientation/ties.database.test.cjs lib/orientation/standings.database.test.cjs lib/orientation/stats-nowait.database.test.cjs lib/orientation/event-admission.database.test.cjs lib/orientation/event.database.test.cjs
 supabase test db
 ```
 
@@ -218,8 +220,8 @@ Local load tests run against a local stack with raised local Auth limits and a l
 
 ```sh
 NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321 NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=<local> SUPABASE_SECRET_KEY=<local> \
-ORIENTATION_OPERATOR_EMAIL=<local operator> node scripts/orientation/load.cjs --direct --local --players 300 --results-seconds 7
-ORIENTATION_OPERATOR_EMAIL=<local operator> node scripts/orientation/load.cjs --local --site http://localhost:3000 --players 300 --results-seconds 7
+ORIENTATION_OPERATOR_EMAIL=<local operator> node scripts/orientation/load.cjs --direct --local --players 300 --results-seconds 15
+ORIENTATION_OPERATOR_EMAIL=<local operator> node scripts/orientation/load.cjs --local --site http://localhost:3000 --players 300 --results-seconds 15
 ```
 
 ## Local game checklist
@@ -236,7 +238,7 @@ Save two different prizes. A answers A on odd questions and B on even questions;
 - Staff check a code typed in lower case with a space, collect concurrently from two staff/operator pages and confirm the same receipt and actor. Verify an old 16-character code too.
 - Tap a rating, change it, check host counts/percentages, then switch off and verify it cannot change. Share the official result image: approved logo, only this player's position and correct count, website; no other name. Practice has no share action.
 - At 1920×1080 and 1280×720 inspect every presentation stage, including long prompts/options and the visible bar. The presentation must not scroll. Inspect host at 1280 and iPhone/Android at 375. Save and **look at every screenshot**: console during play; phone answer, facts, top 10 and finale with each switch setting; each presentation stage. Report unreadable, overlapping or cut-off content.
-- Run the focused, opt-in and full SQL suites on this task's own stack, the app suite, TypeScript, production build and copy guard. Run the 300-player direct local load test with `--results-seconds 7`. Record live poll database time from `pg_stat_statements` beside phase 2's approximately 2 ms and the request percentiles below.
+- Run the focused, opt-in and full SQL suites on this task's own stack, the app suite, TypeScript, production build and copy guard. Run the 300-player direct local load test with `--results-seconds 15`. Record live poll database time from `pg_stat_statements` beside phase 2's approximately 2 ms and the request percentiles below.
 
 Before starting the local stack, check `docker ps` and active test/build processes. Start only when both are idle, using `supabase start -x logflare,vector,studio,postgres-meta,mailpit,edge-runtime,realtime,supavisor`; never stop another task's stack. If storage is unhealthy, stop this stack, wait one minute and retry once. A second startup failure requires the last 40 log lines, `docker system df` and `docker stats --no-stream`; continue app-only checks. Stop this task's stack when finished.
 
@@ -368,7 +370,7 @@ Migration: `supabase/migrations/20261204130000_orientation_facts.sql`.
 
 Ship the compatible app first, then apply this migration with the lobby closed. The database sends facts as `[{kind,text}]` or `[]`; the contract also accepts the previous array of up to three strings. Every parsed fact keeps `{kind,text}`; a legacy string becomes `{kind:null,text}`. The app can select its heading from the kind. No styles, Dashboard, scoring, answers, timers, prizes or finale code change.
 
-Each closed round stores at most one fact. Only the scheduled facts screens after 2, 4, 6, 8, 12 and 14 affect repeat filtering. A candidate cannot repeat the last nonempty facts screen's kind, named person or department, including a named person's department. Empty rounds and ordinary answer screens do not reset those exclusions. If every eligible candidate is excluded, the stored array is empty. Polls read the cache; hiding a name rewrites the fact and its public cache from private subject metadata without rereading answers. Existing historical fact caches are converted once in round order by the migration; all other stored stats stay intact.
+Only rounds 2, 4, 6, 8, 12 and 14 compute and store a fact, at most one each; all other rounds store empty fact arrays and subject metadata. Those facts screens also determine repeat filtering. A candidate cannot repeat the last nonempty facts screen's kind, named person or department, including a named person's department. Empty rounds and ordinary answer screens do not reset those exclusions. If every eligible candidate is excluded, the stored array is empty. Polls read the cache; hiding a name rewrites the fact and its public cache from private subject metadata without rereading answers. Existing historical fact caches are converted once in round order by the migration; all other stored stats stay intact.
 
 | Kind | Qualification | Final text template |
 | --- | --- | --- |
@@ -598,3 +600,89 @@ The browser harness initially omitted shared styles, then retained a prior Off p
 
 All changes remain unstaged and uncommitted for review. The original checkout remains unchanged; nothing was pushed, deployed, linked or run against hosted data. The temporary browser and preview server are stopped.
 <!-- END ORIENTATION UI POLISH REPORT -->
+
+
+### Stats do not queue polls, 5 December 2026 (local)
+
+Worktree: `/Users/moon/Desktop/Campusintel-worktrees/orientation-stats-nowait`. Branch: `fix/orientation-stats-nowait`. HEAD: `54eb55101be28b8a0aa0356f9c2efc3b1b5e543f`.
+
+The new migration is `supabase/migrations/20261205100000_orientation_stats_nowait.sql`. Both the base tally and stats computation use the existing answer key through `pg_try_advisory_xact_lock`. A losing poll returns committed standings. An unfinished predecessor defers display writes so a later poll can store complete streaks and movement. Only questions 2, 4, 6, 8, 12 and 14 select facts; historical non-fact caches are cleared without rewriting other stats. The deployed app already supports missing counts and empty room arrays. No app or student-facing text changed, and no app-first rollout is required. The applied `20261204130000_orientation_facts.sql` is untouched.
+
+**The clean-answer load check remains FAIL:** the final run had 4,499 locked answers and one `closed` response. All 300 players joined before Start, all final results were read, and there were zero request errors, score mismatches or rank inversions. Answer acceptance was retained. The earlier approximately 2 ms database-poll comparison also remains FAIL; its threshold was not relaxed.
+
+| Check | Result | Evidence |
+| --- | --- | --- |
+| Two transactions storing the same stats; second does not wait | PASS | Real transactions, 250 ms lock timeout and 1,500 ms statement timeout; uncommitted first writer remains invisible |
+| Missing stats: player, host and screen | PASS | Actual projections parse with current schemas; correct answer and own result visible; counts/facts/moments/leaders absent until committed; host Next succeeds |
+| Retry after failed stats computation | PASS | Injected insert failure rolls back claim, readiness and partial streak writes; next poll stores stats |
+| Busy base tally and predecessor | PASS | Previously accepted answer is included after commit; prior committed standings remain visible; deferred streak/movement catches up |
+| Facts only on scheduled rounds | PASS | SQL replacement raises if selection is attempted on a non-fact round; all fifteen rounds still store other stats; six facts in final load |
+| Existing orientation checks | PASS | 7 SQL files / 525 checks; all 40 opt-in runtime checks pass together, including five new transaction cases |
+| Full SQL suite | PASS | 81 files / 14,104 checks, 1,464 seconds; `sql.log` |
+| Full app suite | PASS | 2,055 passed, 275 optional skips, zero failures/cancellations; `app.log` |
+| Original stats parity | PASS | Same 4,500 score rows, 15 tallies and all non-fact fields across 15 snapshots; six scheduled facts identical; nine other rounds empty; `preservation.json` |
+| EXPLAIN ANALYZE, questions 4 and 14 | PASS | Complete fact query and stats call, plus nested analyzed plans; `explain-summary.json` and `before/after-q*-*.log` |
+| 300-player direct local load: complete clean-answer gate | FAIL | 4,499 locked / one closed / zero other or missed; 299 players answered all 15; extra strict harness exits 1 |
+| Load transport, final scoring and request p95 budgets | PASS | Zero request errors in 81,061 requests; 300 final results; zero score mismatches/rank inversions; 3 winners |
+| Loaded database poll mean, prior approximately 2 ms comparison | FAIL | 4.723 ms mean, 227.068 ms max across 75,725 top-level RPCs; includes lobby/live/results; `load-db-poll-timing.json` |
+| TypeScript / production build | NOT RUN | No app code changed; conditional checks in this task |
+| Hosted checks or deployment | NOT RUN | Local only; never linked, pushed, merged or deployed |
+| Cleanup | PASS | Timing function/table removed; zero disposable users/players/answers/tallies/stats; local config and gateway restored; owned stack stopped |
+
+Final load: `--direct --local --players 300 --results-seconds 15`, original 60-second arrivals. Game and final-results read: 528 seconds. The PostgREST pool stayed at 10 connections.
+
+| Request | Count | p95 ms | Max ms | Errors |
+| --- | ---: | ---: | ---: | ---: |
+| answer | 4,500 | 1085.551 | 1826.761 | 0 |
+| host command | 20 | 848.379 | 918.594 | 0 |
+| host poll | 516 | 643.752 | 1366.466 | 0 |
+| join | 300 | 20.936 | 68.581 | 0 |
+| poll (live) | 71,212 | 634.810 | 2101.040 | 0 |
+| poll (lobby) | 3,729 | 14.051 | 109.965 | 0 |
+| poll (results) | 784 | 536.135 | 774.839 | 0 |
+
+Stats duration is the winning `orientation_store_event_stats` call from entry through its cache insert, measured once per question with a temporary private timing insert. It is not per-poll time. The measurement insert is excluded and the instrumentation is removed afterward.
+
+| Question | Stats ms | Stored facts |
+| --- | ---: | ---: |
+| 1 | 23.811 | 0 |
+| 2 | 63.270 | 1 |
+| 3 | 71.925 | 0 |
+| 4 | 137.417 | 1 |
+| 5 | 76.855 | 0 |
+| 6 | 147.197 | 1 |
+| 7 | 68.258 | 0 |
+| 8 | 141.168 | 1 |
+| 9 | 33.772 | 0 |
+| 10 | 42.247 | 0 |
+| 11 | 29.089 | 0 |
+| 12 | 67.507 | 1 |
+| 13 | 92.673 | 0 |
+| 14 | 59.533 | 1 |
+| 15 | 100.476 | 0 |
+
+EXPLAIN used a deterministic 300-player / 4,500-answer fixture. Stats-call totals include nested plan tracing; compare the table separately from the loaded durations above.
+
+| Question | Fact pool before → after ms | Stats call before → after ms | Display update before → after ms |
+| --- | ---: | ---: | ---: |
+| 4 | 5.561 → 5.332 | 42.341 → 42.519 | 3.851 → 4.797 |
+| 14 | 12.193 → 11.214 | 190.102 → 48.034 | 146.152 → 6.631 |
+
+The question-14 bottleneck was the display update: four nested scans each read an average of 150 tally-score rows for each of 300 players, rejecting 44,850 join pairs per scan. The rewrite correlates each lookup to both primary-key columns and reads one row per player. The existing index suffices. The fact pool was not the dominant query and stays unchanged; only its six-round invocation gate changes.
+
+Two earlier local loads are preserved in `attempt-1/` and `attempt-2/`. They failed with socket errors. The second captured `UND_ERR_SOCKET: other side closed` alongside Kong warnings that its implicit 512 worker connections were exhausted. For the final run only, the owned local gateway used `worker_connections 4096`; PostgreSQL stayed at a 10-connection API pool. The final gateway log contains no connection-limit warnings. The original gateway configuration was restored and the stack stopped. No production or hosted configuration changed.
+
+The first SQL regression run exposed a fixture double-counting its initial answer counter; its setup was corrected. Existing facts fixtures now check question 3's record on the question-4 facts screen and question 1's cached-name masking on the question-2 screen. Original movement, name-privacy, cache, score and timing assertions are retained. The previous wait expectation now requires an immediate poll and the same eventual accepted-answer standings.
+
+Changed files: the new migration; `supabase/tests/orientation_stats_nowait.test.sql`; `lib/orientation/stats-nowait.database.test.cjs`; `lib/orientation/standings.database.test.cjs`; `lib/orientation/event.database.test.cjs`; this README.
+
+All evidence and reproducible local harnesses are in `/private/tmp/orientation-stats-nowait-evidence/`. `cleanup-audit.log` verifies removal of test data and instrumentation. All six repository changes remain unstaged and uncommitted.
+
+```text
+ M lib/orientation/event.database.test.cjs
+ M lib/orientation/standings.database.test.cjs
+ M scripts/orientation/README.md
+?? lib/orientation/stats-nowait.database.test.cjs
+?? supabase/migrations/20261205100000_orientation_stats_nowait.sql
+?? supabase/tests/orientation_stats_nowait.test.sql
+```
