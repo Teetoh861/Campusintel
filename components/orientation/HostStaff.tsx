@@ -1,6 +1,6 @@
 'use client'
 import { useState } from 'react'
-import Link from 'next/link'
+import { PrizeCollectionDialog } from './PrizeCollectionDialog'
 import { ChevronDown } from 'lucide-react'
 import type { HostState } from '@/lib/orientation/contract'
 import { quizButton, quizInput, quizSecondary } from './parts'
@@ -11,7 +11,7 @@ export function HostStaff({ state,pending,add,remove }: {
   const [email,setEmail] = useState('')
   return <section className="student-surface"><details className="group" open={!state.staff?.length && ['draft','lobby'].includes(state.phase ?? '') || undefined}>
     <summary className="flex min-h-11 cursor-pointer items-center gap-2 text-xl font-bold"><ChevronDown size={20} className="shrink-0 group-open:rotate-180" aria-hidden="true" />Prize collection staff ({state.staff?.length ?? 0})</summary><div className="mt-4 grid gap-4">
-    <Link className={quizSecondary} href={'/orientation/collect?event=' + state.eventId}>Open staff collection page</Link>
+    {state.eventId && <PrizeCollectionDialog event={{ id: state.eventId,title: state.title ?? 'Orientation quiz' }} />}
     <form className="grid gap-3" onSubmit={async event => { event.preventDefault(); if (await add(email)) setEmail('') }}>
       <label className="grid gap-2 font-semibold">Staff account email<input className={quizInput} type="email" value={email} maxLength={254} required autoComplete="off" disabled={pending} onChange={event => setEmail(event.target.value)} /></label>
       <button className={quizButton} disabled={pending}>Add staff</button>

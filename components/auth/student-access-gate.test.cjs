@@ -224,7 +224,7 @@ test('completed students reach every existing surface with page account continui
   }
   const detail = await f.visit(PROTECTED[1][0], PROTECTED[1][1]())
   const child = detail.result.props.children[1]
-  const nodes = element => elementNodes(element, { expand: true, skip: ['BookmarkButton', 'CourseViewTracker', 'StudentTrail'] })
+  const nodes = element => elementNodes(element, { expand: true, skip: ['BookmarkButton', 'CourseViewTracker', 'StudentTrail', 'QuizNotice', 'QuizNoticeProvider'] })
   assert.ok(nodes(await child.type(child.props)).some(node => node.type?.name === 'BookmarkButton'))
   const quiz = await f.visit(PROTECTED[2][0], PROTECTED[2][1]())
   const quizChild = quiz.result.props.children[1]

@@ -1,6 +1,6 @@
 # Orientation quiz
 
-Players use `/orientation` (or the quiz card on their Dashboard). The host uses `/admin/orientation`, prize collection staff use `/orientation/collect`, and the printable joining poster is `/admin/orientation/poster`. Every route keeps the normal account guards; the database checks the live account, the completed profile, the operator role or the event's staff list again on every request.
+Students enter the official quiz from the first card on their Dashboard. Eligible signed-in students (100 or 200 level) also see a dismissible notice on other student pages. Practice quizzes never appear there: testers scan the QR on the host page. The host uses `/admin/orientation`; host and event staff open **Prize collection** as a modal, from the host page or their Dashboard card. `/orientation/collect` redirects to `/dashboard`. The printable joining poster is `/admin/orientation/poster`. Every route keeps the normal account guards; the database checks the live account, the completed profile, the operator role or the event's staff list again on every request.
 
 ## Choose the setup on the day
 
@@ -44,7 +44,8 @@ The presentation's operator bar appears on pointer movement or keyboard focus an
    - `20261128300000_orientation_stored_standings.sql`: lock-free polls and standings stored once per closed question;
    - `20261128300100_orientation_host_rehearsal.sql`: End freezes the stored standings, practice reset;
    - `20261128300200_orientation_purge.sql`: the retention purge;
-   - `20261128300300_auth_signup_surge.sql`: the sign-up surge window.
+   - `20261128300300_auth_signup_surge.sql`: the sign-up surge window;
+   - `20261204120000_orientation_notice.sql`: the private official-quiz notice and per-account check limit.
    - Event upgrade: admission/codes, early finish/flow, stored event stats and the room projection follow in the `20261204100000`–`20261204100400` migrations.
    - Push the compatible app first (it accepts phase-2 responses and legacy codes), then apply the new migrations in order while the lobby is closed, then rehearse. New switches, cards and ratings appear only with the new room projection.
 2. **Supabase Auth settings** (Supabase dashboard, the event's project; the test project too before the load test). A venue network, or one mobile carrier address, puts the whole hall behind one address, so the per-address limits must rise for the day:
@@ -69,8 +70,8 @@ The presentation's operator bar appears on pointer movement or keyboard focus an
    The site itself (pages, the polling route, the answer route and the phones' screens) is not touched by the direct run: the rehearsal in step 5 covers it.
 5. **Rehearse on the test site with 20 to 30 real phones**, using a practice event (import a pack with `"kind": "practice"`). After each run, **Reset practice quiz** on the host screen: players, answers, results and the draw go, and the questions, prizes and staff stay. Open the lobby again for a new PIN. An official event never resets.
 6. **The official event.** Generate an event ID once and keep it (the purge needs it): `node -e "console.log(crypto.randomUUID())"`. Import the private pack as an operator (Import, below) with `--url https://<project-ref>.supabase.co --allow-hosted`. On the host screen choose it, open **Prizes**, add one prize per winning position and **Save prizes** (editable until End).
-7. **Staff.** Each staff member signs up and confirms a normal account in advance. Under **Prize collection staff** the host adds each email; staff open `/orientation/collect` (the host screen links to it) on their own phone. Staff stay signed in on one phone: signing in elsewhere signs the other device out.
-8. **Poster and PIN.** Print the poster from `/admin/orientation/poster`: a QR and link to `/orientation`, with no PIN. The six-digit PIN appears on the host screen when the lobby opens; the host reads it out (the host screen also shows a QR that carries it). Wrong PINs are limited to five tries per student per five minutes.
+7. **Staff.** Each staff member signs up and confirms a normal account in advance. Under **Prize collection staff** the host adds each email; staff open **Prize collection** on their Dashboard card when prizes are ready, on their own phone. Staff stay signed in on one phone: signing in elsewhere signs the other device out.
+8. **Poster and PIN.** Print the poster from `/admin/orientation/poster`: it directs students to CampusIntell's Dashboard, with no QR, address or PIN. The six-digit PIN appears on the host screen when the lobby opens; the host reads it out (the host screen also shows a QR that carries it). Wrong PINs are limited to five tries per student per five minutes.
 9. **Host device.** The host account stays on one device: signing in anywhere else signs the host laptop out. Sign in once on the host laptop, on power, with sleep off; never sign in with the host account on a phone. A second operator account signed in on a backup laptop can take over the same event at any point.
 10. **Sign-up surge window.** Set the day's window (at most 12 hours, times in Lagos). The operator commands take `--project production` for the live site and `--project test` for the test site, with that project's `NEXT_PUBLIC_SUPABASE_URL` and `SUPABASE_SECRET_KEY` in the environment, as for every `scripts/entitlements/ops.cjs` command:
 
@@ -85,8 +86,8 @@ The presentation's operator bar appears on pointer movement or keyboard focus an
 
 | When | EST | Host | Staff |
 | --- | --- | --- | --- |
-| T−60 min | Supabase and Vercel status pages clear; `signup-surge-status` shows the window; dashboards open. | Host laptop signed in; official quiz selected; prizes and staff list checked. | Signed in on `/orientation/collect`; the quiz title shows. |
-| T−30 min | Watch sign-ups (Auth logs) as students arrive. | **Open lobby**; read the PIN aloud; the poster QR brings students in. The joined count rises. | Help students sign up and set up their profile. |
+| T−60 min | Supabase and Vercel status pages clear; `signup-surge-status` shows the window; dashboards open. | Host laptop signed in; official quiz selected; prizes and staff list checked. | Signed in on their Dashboard; staff access checked on the host screen. |
+| T−30 min | Watch sign-ups (Auth logs) as students arrive. | **Open lobby**; read the PIN aloud; the Dashboard card and in-app notice appear within about 20 seconds. The joined count rises. | Help students sign up and set up their profile. |
 | Start | Watch the dashboards. | **Start quiz** when the room is in: a 10-second countdown, then question 1. | — |
 | Each question | — | When everyone answers or the timer ends, the same question marks its answer. Wait six seconds, then press **Next question** or Space; scheduled cards appear automatically. **Skip to a spare** replaces a broken question, which then doesn't count. | — |
 | After question 15 | — | Click and confirm **End quiz** after the final 4th–10th board. If needed, click and confirm **Start draw** once. The finale runs automatically. | Check each winner's code against their phone, then **Mark collected**. |
@@ -162,7 +163,7 @@ Choose the imported quiz, preview its questions, save a prize for each winning p
 
 Start, Next, Skip, End and Reset carry the current round ID. Skip voids that round and uses any unused independent spare; a skipped round contributes no score or answer time. Next waits until six seconds after the question closes, including an early close. End becomes available on the final board after that same reveal pause. An exact tie requires Start draw when its positions would receive different saved prize names, including a position with no prize; ties wholly inside identical prizes, and ties outside the prizes, need no draw. One host action resolves every affected group and records its full order, the operator and the time (shown in Lagos time). Prize names and the prize list can be edited until End, which freezes their snapshot with the final scores. Winners see their awarded position, full name, prize and claim code.
 
-Operators can collect on the host screen or `/orientation/collect`. The host can add a confirmed account by email to this event's staff list; no email is sent and no account role changes. Staff can only look up and collect this event's codes. Host and staff collection share one atomic receipt; repeating a collection leaves the first receipt unchanged; removing a staff account revokes future access at once.
+Operators open the **Prize collection** modal on the host screen; assigned event staff open the same modal from their Dashboard card. The host can add a confirmed account by email to this event's staff list; no email is sent and no account role changes. Staff can only look up and collect this event's codes. Host and staff collection share one atomic receipt; repeating a collection leaves the first receipt unchanged; removing a staff account revokes future access at once.
 
 Switch off moves the event to `off`, stopping joining and play; existing winners still see their prize status. A practice event can then be reset to a draft and run again any number of times (its questions, prizes and staff stay); an official event cannot be reset, so import a new event UUID for another official run.
 
@@ -173,6 +174,14 @@ Start schedules a ten-second countdown before question 1's four-second get-ready
 Phones poll about every five seconds in the lobby and every two seconds in play, with jitter and one request in flight; the host polls every second. Each poll sends the selected HttpOnly session cookie to a same-origin route, which forwards only its access token to one PostgREST RPC. PostgREST verifies the token; SQL rechecks the live session, account, setup or operator role. Polls never refresh a token or call Supabase Auth. If a poll is refused (an expired one-hour session, for example), the page reloads once, at most once in two minutes: the site's normal page guard renews a live session or shows its sign-in. Answers renew a session about to expire on their own.
 
 **Phase 2 poll cost.** A poll takes no row locks: it reads the event, its current round and question, and the latest closed counted round against one clock reading, and checks the account without locking it. Scores change only when a question closes, so the first request that needs a closed question's standings stores them (`orientation_tallies` and `orientation_tally_scores`); every later poll reads its own row and the stored leaders and event facts from them, and End freezes them as the final results, which the draw then uses. A late joiner changes the roster, so the standings are stored again for the new roster. Answers hold their round's advisory key from before their accepted time until they commit, and storing a round's standings takes that key exclusively, so no answer accepted before the close is missed. The stored tables have no foreign keys: a request storing standings must never lock the event row, or it could deadlock with a host command waiting behind an answer; removing players drops the event's stored standings by trigger. Phase 1's live computation remains (`orientation_standings`) and the tests compare the stored standings with it.
+
+### Dashboard discovery and collection
+
+StudentPage shares one GET to `/api/orientation/notice` between the first Dashboard card and the in-app banner. One cookie-token RPC checks the live account, completed profile, official admission and only that account's player/staff membership. It returns `none`, `open` (event ID/title), or `joined` (event ID/title/phase), plus `recheckAfter` in seconds and a nullable `staff` collection entry containing only its event ID/title. The staff entry requires an official ended/off quiz, a finalized winner and that account on its staff list. No PIN, roster, prize code or other student's data enters this response.
+
+Checks repeat every 20 seconds while an eligible official quiz is draft/lobby/live, otherwise every 300 seconds. Hidden tabs cancel their request and timer, then check on return. Thirty checks per account per minute allow navigation without grouping a hall behind one address. The app hides both entry points and waits five minutes if the route/RPC is not available yet. The banner stays in page flow, excludes Dashboard/admin/game/account-entry pages, reuses the active-attempt back-link markers and remembers dismissal for that quiz in the current tab. Join goes to the Dashboard card and focuses its PIN field.
+
+Collection uses the existing claim endpoint unchanged: code, winner/place/prize/status, **Check name**, “Does the name on their phone match?”, **Mark collected**, then **Check another code**. The modal resets when closed and can never change events mid-lookup. A collected code shows **Already collected** without another collection action.
 
 ### Answers and Supabase Auth
 
@@ -189,7 +198,7 @@ The window lives in `private.auth_surge_windows`, set and ended only with the se
 Focused tests without a database:
 
 ```sh
-node --require ./lib/auth/test-loader.cjs scripts/dev-workflow/run-tests.cjs scripts/orientation/pack.test.cjs scripts/orientation/import.test.cjs scripts/orientation/ops.test.cjs scripts/orientation/load.test.cjs lib/orientation/transport.test.cjs lib/orientation/poll-server.test.cjs lib/orientation/answer-server.test.cjs lib/orientation/screen-server.test.cjs components/orientation/owner-changes.test.cjs components/orientation/event-ui.test.cjs lib/orientation/event-flow.test.cjs lib/orientation/sound.test.cjs
+node --require ./lib/auth/test-loader.cjs scripts/dev-workflow/run-tests.cjs scripts/orientation/pack.test.cjs scripts/orientation/import.test.cjs scripts/orientation/ops.test.cjs scripts/orientation/load.test.cjs lib/orientation/transport.test.cjs lib/orientation/poll-server.test.cjs lib/orientation/answer-server.test.cjs lib/orientation/screen-server.test.cjs components/orientation/owner-changes.test.cjs components/orientation/join-ui.test.cjs lib/orientation/notice-server.test.cjs lib/orientation/notice-poll.test.cjs components/orientation/event-ui.test.cjs lib/orientation/event-flow.test.cjs lib/orientation/sound.test.cjs
 ```
 
 Database tests are opt-in and use the released local stack only (`ORIENTATION_DB_CONTAINER` names its database container; default `supabase_db_Campusintel`). They create and remove disposable local accounts and events.

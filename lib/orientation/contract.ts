@@ -127,3 +127,16 @@ export const staffClaimSchema = z.discriminatedUnion('status',[
 ])
 export type StaffClaim = z.infer<typeof staffClaimSchema>
 export const staffRequestSchema = z.object({ eventId: uuid,code: z.string().min(1).max(80),collect: z.boolean() }).strict()
+
+// Official-quiz discovery is intentionally separate from the private game and host projections.
+export const QUIZ_NOTICE_IDLE_MS = 300_000
+export const QUIZ_CARD_ID = 'orientation-quiz'
+export const QUIZ_CARD_HREF = '/dashboard#' + QUIZ_CARD_ID
+export const quizNoticeStaffSchema = z.object({ eventId: uuid,title: z.string().min(1).max(100) }).strict()
+export const quizNoticeSchema = z.discriminatedUnion('status',[
+  z.object({ status: z.literal('none'),recheckAfter: z.union([z.literal(20),z.literal(300)]),staff: quizNoticeStaffSchema.nullable() }).strict(),
+  z.object({ status: z.literal('open'),eventId: uuid,title: z.string().min(1).max(100),recheckAfter: z.literal(20),staff: quizNoticeStaffSchema.nullable() }).strict(),
+  z.object({ status: z.literal('joined'),eventId: uuid,title: z.string().min(1).max(100),phase: z.enum(['lobby','live','ended']),recheckAfter: z.union([z.literal(20),z.literal(300)]),staff: quizNoticeStaffSchema.nullable() }).strict(),
+])
+export type QuizNotice = z.infer<typeof quizNoticeSchema>
+export const QUIZ_NOTICE_NONE: QuizNotice = { status: 'none',recheckAfter: 300,staff: null }

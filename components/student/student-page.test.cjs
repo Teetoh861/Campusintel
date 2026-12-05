@@ -21,7 +21,9 @@ test('StudentPage owns the root attribute, band slot and one bounded workspace, 
   assert.match(custom, /class="student-workspace student-page-workspace dashboard-workspace"/)
   assert.doesNotMatch(custom, /<header/)
   const source = fs.readFileSync(path.join(__dirname, 'StudentPage.tsx'), 'utf8')
-  assert.doesNotMatch(source, /role=|aria-|Notice|Feedback|redirect|Skeleton|status/, 'no auth, error or loading behavior in the root')
+  assert.doesNotMatch(source, /role=|aria-|Feedback|redirect|Skeleton|status/, 'no auth, error or loading behavior in the root')
+  assert.equal((source.match(/<QuizNoticeProvider>/g) || []).length,1,'one discovery poll owner')
+  assert.equal((source.match(/<QuizNotice [^>]*>/g) || []).length,1,'one optional notice in the page flow')
 })
 
 test('StudentLoadingState is exactly one polite busy live region with one announcement and hidden visuals', async () => {
