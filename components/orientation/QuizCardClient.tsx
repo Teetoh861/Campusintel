@@ -1,30 +1,45 @@
 'use client'
-import { useState } from 'react'
+
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
-import { Users } from 'lucide-react'
-import { playerStateSchema, LOBBY_POLL_MS, LIVE_POLL_MS } from '@/lib/orientation/contract'
-import type { PlayerState } from '@/lib/orientation/contract'
-import { StartCountdown } from './StartCountdown'
-import { useQuizPoll } from './useQuizPoll'
+import { QUIZ_CARD_ID } from '@/lib/orientation/contract'
+import { useQuizNotice } from './QuizNoticeProvider'
+import { PrizeCollectionDialog } from './PrizeCollectionDialog'
 import { quizButton, quizInput } from './parts'
-// Six digits in the input's own font (tabular, so every digit is one `ch`), plus its padding, border and a little room.
+
+// Six tabular digits, padding and border; phones retain a full-width field.
 const PIN_WIDTH = 'tabular-nums tablet:w-[calc(6ch+2.5rem)]'
-const interval = (data: PlayerState | null) => data?.status === 'inactive' || data?.status === 'ineligible' || (data?.status === 'ok' && data.phase === 'off') ? null : data?.status === 'ok' && data.phase === 'live' ? LIVE_POLL_MS : LOBBY_POLL_MS
-/** A PIN entry or the student's current game; the hall's actual PIN is never disclosed here. */
-export function QuizCardClient({ initial }: { initial: PlayerState | null }) {
+
+/** Only the student's official quiz and their own collection entry reach this card. */
+export function QuizCardClient() {
   const [pin,setPin] = useState('')
-  const poll = useQuizPoll(initial,playerStateSchema,'/api/orientation',interval)
-  const data = poll.data
-  if (!data || poll.signedOut || data.status === 'inactive' || data.status === 'ineligible' || (data.status === 'ok' && data.phase === 'off')) return null
-  return <section className="student-surface mb-5 grid gap-4 border-student-primary" aria-labelledby="orientation-card-title">
-    <h2 id="orientation-card-title" className="text-xl font-bold">Orientation quiz</h2>
-    {/* Beside its button (tablet and up) the PIN box is sized for its 6 digits instead of the card's width. */}
-    {data.status === 'join' ? <form className="grid gap-3 tablet:grid-cols-[auto_auto] tablet:justify-start tablet:items-end" onSubmit={event => {
-      event.preventDefault(); window.location.assign('/orientation#pin=' + pin)
-    }}><label className="grid gap-2 font-semibold">Game PIN<input className={`${quizInput} ${PIN_WIDTH}`} value={pin} inputMode="numeric" pattern="[0-9]{6}" minLength={6} maxLength={6} required autoComplete="off" onChange={event => setPin(event.target.value.replace(/\D/g,''))} /></label>
-      <button className={quizButton}>Join quiz</button></form>
-      : <>{data.phase === 'live' && !data.question ? <StartCountdown heading="h3" compact startsAt={data.startsAt} serverNow={data.serverNow} receivedAt={poll.receivedAt} /> : <p>{data.phase === 'lobby' ? 'Waiting for the host.' : data.phase === 'ended' ? 'Your final result is ready.' : data.question === null ? 'The quiz is starting.' : 'The quiz is live.'}</p>}
-        {data.phase === 'lobby' && <p className="flex items-center gap-2"><Users size={18} aria-hidden="true" />{data.joined} joined</p>}
-        <Link className={quizButton} href={'/orientation/' + data.eventId}>Open quiz</Link></>}
+  const input = useRef<HTMLInputElement>(null)
+  const data = useQuizNotice()
+  const eventId = data && data.status !== 'none' ? data.eventId : null
+  const status = data?.status
+  useEffect(() => {
+    const focus = () => {
+      if (status === 'open' && window.location.hash === '#' + QUIZ_CARD_ID) {
+        input.current?.scrollIntoView({ block: 'center' }); input.current?.focus({ preventScroll: true })
+      }
+    }
+    focus(); window.addEventListener('hashchange',focus)
+    return () => window.removeEventListener('hashchange',focus)
+  },[eventId,status])
+  if (!data || (data.status === 'none' && !data.staff)) return null
+  const title = data.status === 'none' ? data.staff?.title : data.title
+  return <section id={QUIZ_CARD_ID} className="dashboard-offer scroll-mt-6" aria-labelledby="orientation-card-title" data-orientation-card>
+    <div className="min-w-0">
+      {data.status === 'open' && <p className="mb-1 text-sm font-bold text-student-link">Open now</p>}
+      <h2 id="orientation-card-title" className="break-words text-xl font-extrabold leading-tight text-student-primary">{title}</h2>
+    </div>
+    <div className="grid min-w-0 gap-3">
+      {data.status === 'open' && <form className="grid gap-3 tablet:grid-cols-[auto_auto] tablet:justify-start tablet:items-end" onSubmit={event => {
+        event.preventDefault(); window.location.assign('/orientation#pin=' + pin)
+      }}><label className="grid gap-2 text-sm font-semibold">Game PIN<input id="orientation-quiz-pin" ref={input} className={`${quizInput} ${PIN_WIDTH}`} value={pin} inputMode="numeric" pattern="[0-9]{6}" minLength={6} maxLength={6} required autoComplete="off" onChange={event => setPin(event.target.value.replace(/\D/g,''))} /></label>
+        <button className={quizButton}>Join quiz</button></form>}
+      {data.status === 'joined' && <Link className={quizButton} prefetch={false} href={'/orientation/' + data.eventId}>{data.phase === 'ended' ? 'See your result' : 'Open quiz'}</Link>}
+      {data.staff && <PrizeCollectionDialog key={data.staff.eventId} event={{ id: data.staff.eventId,title: data.staff.title }} />}
+    </div>
   </section>
 }
