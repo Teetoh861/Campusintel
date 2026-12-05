@@ -32,23 +32,30 @@ function phone(data) {
   const { EventPhone }=require('./EventPhone.tsx')
   return renderToStaticMarkup(React.createElement(EventPhone,{data,sentAt:null,receivedAt:null,selected:data.question?.selected??null,pending:false,uncertain:false,disconnected:false,notice:'',onAnswer(){},onRate(){}}))
 }
-test('phone keeps personal answer marks, movement, streak and reachable nudge before no-projector facts',async()=>fixture(()=>{
-  const html=phone(game())
-  for(const text of ['Not this time','data-mark="correct"','data-mark="incorrect"','Position 12','▲','4','places','3 in a row','2 more correct puts you level with 10th','Taxation students are on a roll']) assert.ok(html.includes(text),text)
-  assert.ok(html.indexOf('Position 12')<html.indexOf('Taxation students are on a roll'))
+test('personal result leads with the outcome, position, streak and room line; answer details are closed',async()=>fixture(()=>{
+  const data=game();data.serverNow=data.room.serverNow=at(17000)
+  const html=phone(data)
+  for(const text of ['Not this time','data-mark="correct"','data-mark="incorrect"','Up','4','places','3 in a row','2 more correct puts you level with 10th','180 of 287 got it right']) assert.ok(html.includes(text),text)
+  assert.match(html,/<details class="orientation-answer-details"><summary>Show answer/)
+  assert.ok(html.indexOf('Not this time')<html.indexOf('orientation-result-position'))
+  assert.ok(html.indexOf('orientation-result-position')<html.indexOf('3 in a row'))
+  assert.ok(html.indexOf('3 in a row')<html.indexOf('180 of 287 got it right'))
   assert.doesNotMatch(html,/Look at the screen/)
 }))
-test('projector setup keeps personal parts and replaces the facts and top 10 with Look at the screen',async()=>fixture(()=>{
+test('facts are one clean card; the projector setup replaces it with Look at the screen',async()=>fixture(()=>{
   const data=game();data.room.bigScreen=true
   const html=phone(data)
-  assert.match(html,/Look at the screen/); assert.match(html,/Position 12/); assert.match(html,/data-mark="incorrect"/)
+  assert.match(html,/Look at the screen/)
   assert.doesNotMatch(html,/Taxation students are on a roll/)
+  data.room.bigScreen=false
+  const facts=phone(data);assert.match(facts,/Taxation students are on a roll/)
+  assert.doesNotMatch(facts,/orientation-result-position|data-mark="incorrect"/)
 }))
 test('final top 10 never renders positions one to three, even if supplied by an older projection',async()=>fixture(()=>{
   const { RoomTop }=require('./RoomCards.tsx'), data=game()
   data.room.top=[{position:1,name:'Secret podium',score:15,movement:null},{position:4,name:'Dayo A.',score:11,movement:3,isMe:true}]
   const html=renderToStaticMarkup(React.createElement(RoomTop,{room:data.room,final:true}))
-  assert.doesNotMatch(html,/Secret podium/); assert.match(html,/Dayo A\./); assert.match(html,/data-me="true"/); assert.match(html,/▲ 3/)
+  assert.doesNotMatch(html,/Secret podium/); assert.match(html,/Dayo A\./); assert.match(html,/data-me="true"/); assert.match(html,/Up 3/)
 }))
 test('finale conceals the private result and code until first place, then shows prizes, department, rating and official share',async()=>fixture(()=>{
   const data=game(); data.phase=data.room.phase='ended';data.room.finalizedAt=at(0)
@@ -56,13 +63,13 @@ test('finale conceals the private result and code until first place, then shows 
   data.serverNow=data.room.serverNow=at(5000)
   let html=phone(data); assert.doesNotMatch(html,/You finished|K7P|Share my result|How was the quiz/)
   data.serverNow=data.room.serverNow=at(10000)
-  html=phone(data);assert.match(html,/You finished 12th of 287/);assert.match(html,/K7P 3XM/)
+  html=phone(data);assert.match(html,/12th/);assert.match(html,/of 287/);assert.match(html,/K7P 3XM/)
   data.serverNow=data.room.serverNow=at(15000)
   html=phone(data);assert.match(html,/Finance/);assert.match(html,/3rd of 23 departments/)
   data.serverNow=data.room.serverNow=at(25000)
   html=phone(data);for(const text of ['Loved it','It was okay','Not for me','Share my result','Continue to CampusIntell']) assert.ok(html.includes(text),text)
   data.kind=data.room.kind='practice';assert.doesNotMatch(phone(data),/Share my result/)
-  data.phase=data.room.phase='off';data.serverNow=data.room.serverNow=at(5000);assert.match(phone(data),/You finished 12th of 287/)
+  data.phase=data.room.phase='off';data.serverNow=data.room.serverNow=at(5000);assert.match(phone(data),/Your result/)
 }))
 test('nudges respect remaining questions and result-image text contains no other names',()=>{
   const { nudgeLine }=require('../../lib/orientation/personal.ts'), { resultLines }=require('../../lib/orientation/share.ts')
@@ -72,6 +79,13 @@ test('nudges respect remaining questions and result-image text contains no other
   data.personal.tenthScore=6; assert.equal(nudgeLine(data),'Level with 10th on correct answers: speed decides')
   assert.deepEqual(resultLines({position:12,total:287,correct:11,otherName:'Bola'}),['Orientation quiz','I finished 12th of 287','11 of 15 correct','campusintell.com'])
 })
+
+test('switching off before finalization gives a neutral exit instead of a final position',async()=>fixture(()=>{
+  const data=game();data.phase=data.room.phase='off';data.room.finalizedAt=null
+  const html=phone(data)
+  assert.match(html,/The quiz has ended/);assert.match(html,/href="\/dashboard"/)
+  assert.doesNotMatch(html,/Your result|12th|Prize code/)
+}))
 
 test('presentation page uses its room-only RPC, keeps staff view-only, and refuses players on the server',async()=>fixture(async()=>{
   const load=Module._load, calls=[], state={operator:false,error:null}
