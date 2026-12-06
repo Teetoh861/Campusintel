@@ -23,11 +23,9 @@
   color:var(--show-text);
 }
 .orientation-show :focus-visible { outline-color:var(--student-focus-inverse); }
-/* The navy fills the whole screen behind the page; the C pattern is one decorative image at 7%, top right. */
-.orientation-phone-game.orientation-show::before,
-.orientation-phone-game.orientation-show::after { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; }
-.orientation-phone-game.orientation-show::before { background:var(--student-primary); }
-.orientation-phone-game.orientation-show::after { opacity:.07; background:url('../public/brand/c-pattern-white.png') no-repeat right -120px top 150px / 460px 460px; }
+/* The navy fills the whole screen behind the page; the brand C texture (CBrandTexture) stays fixed over its right side. */
+.orientation-phone-game.orientation-show::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; background:var(--student-primary); }
+.orientation-phone-game.orientation-show > .student-c-texture { position:fixed; z-index:-1; }
 :root:has(.orientation-phone-game.orientation-show),body:has(.orientation-phone-game.orientation-show) { background-color:var(--student-primary); }
 
 /* Header: the current white header with the timer, or its navy variant with the white wordmark and no timer. */

@@ -180,8 +180,8 @@ test('the main controls offer a confirmed reset for either kind only when resetA
     p.data.resetAllowed=resetAllowed
     const html=renderToStaticMarkup(React.createElement(OperatorPlay,p))
     const canReset=resetAllowed===true&&['ended','off'].includes(phase)
-    assert.equal(html.includes('>Reset practice quiz</button>'),canReset,`${kind} ${phase}`)
-    if(canReset)assert.match(html,/<div class="orientation-operator-controls">[\s\S]*>Reset practice quiz<\/button>/)
+    assert.equal(html.includes('>Reset quiz</button>'),canReset,`${kind} ${phase}`)
+    if(canReset)assert.match(html,/<div class="orientation-operator-controls">[\s\S]*>Reset quiz<\/button>/)
     const switches={room:r,resetAllowed,disabled:false,mc:true,toggleMC(){},onCommand:action=>calls.push(action)}
     const reset=elementNodes(OperatorSwitches(switches)).find(n=>n.type?.name==='ConfirmAction'&&n.props.action==='reset')
     assert.equal(Boolean(reset),canReset);assert.deepEqual(calls,[])
@@ -235,10 +235,10 @@ test('after the finale the host main area is prize collection: the winners, how 
   const ended=room({phase:'ended',finalizedAt:at(0)})
   let html=render(ended,t+30000)
   for(const text of ['Prize collection','Type the code on the winner&#x27;s phone.','Prize code','Check code','Winners','1 of 2 collected','Ada','Books','Collected','Tobi','Not yet','When everyone has collected, switch the quiz off.','Switch off quiz'])assert.ok(html.includes(text),text)
-  assert.doesNotMatch(html,/K7P|Q2R|On phones now|Phone sound|aria-label="MC line"|Game PIN|Reset practice quiz/)
+  assert.doesNotMatch(html,/K7P|Q2R|On phones now|Phone sound|aria-label="MC line"|Game PIN|Reset quiz/)
   html=render(ended,t+29999);assert.doesNotMatch(html,/Type the code on the winner/);assert.match(html,/On phones now/);assert.match(html,/Prize collection opens when it ends\./)
   html=render(room({phase:'off',finalizedAt:at(0)}),t);assert.match(html,/Prize collection/);assert.doesNotMatch(html,/Switch off quiz/)
-  html=render(room({phase:'off',finalizedAt:at(0),kind:'practice'}),t,{resetAllowed:true});assert.match(html,/>Reset practice quiz<\/button>/)
+  html=render(room({phase:'off',finalizedAt:at(0),kind:'practice'}),t,{resetAllowed:true});assert.match(html,/>Reset quiz<\/button>/)
 }))
 test('after question 15 the laptop sends End once when the final standings end, retries once after a failure, then offers the button; Draw follows the same rule',()=>{
   const timers=[]

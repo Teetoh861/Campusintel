@@ -7,6 +7,7 @@ import { CircleCheck, Clock3, Users, Volume2 } from 'lucide-react'
 import { finaleAt, personalFinalVisible, timeline } from '@/lib/orientation/event-flow'
 import type { QuestionClock } from '@/lib/orientation/question-clock'
 import { phoneChangeAt, phoneStage, questionOpen, questionRemaining } from '@/lib/orientation/question-clock'
+import { CBrandTexture } from '@/components/student/CBrandTexture'
 import { useEventClock } from './useEventClock'
 import { EventQuestion } from './EventQuestion'
 import { StartCountdown } from './StartCountdown'
@@ -61,6 +62,7 @@ export function EventPhone({ data,receivedAt,clock,selected,choice=null,pending,
   const barKey=clock && clock.id===id?`${id}:${Math.round(clock.close)}`:null
   const label=finale?stage==='off'?'Orientation quiz':'Final results':room.question && room.phase==='live' && stage!=='start'?`Question ${room.question.number} of ${QUESTION_COUNT}`:'Orientation quiz'
   return <div className={play?'orientation-phone-game':'orientation-phone-game orientation-show'} data-look={play?'play':'show'}>
+    {!play && <CBrandTexture />}
     <PhoneHeader look={play?'play':'show'} label={label} remaining={remaining} barKey={barKey} practice={data.kind==='practice'} sound={sound} />
     <div className="orientation-phone-stage" key={page} data-stage={personal?'personal':stage}>
       {disconnected && <p role="status" className="orientation-reconnecting">Reconnecting…</p>}

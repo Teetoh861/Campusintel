@@ -24,7 +24,7 @@ export function ConfirmAction({ action, children, disabled, onConfirm, joined = 
     skip: { title: 'Skip to a spare?', body: 'This question will not count and an unused spare will replace it.', button: 'Skip question' },
     off: { title: 'Switch off the quiz?', body: drawPending ? 'The prize draw is still pending; switching off cancels the prizes.'
       : finished ? 'Winners keep their prize codes, and you can still collect prizes.' : 'Joining and play will stop.', button: 'Switch off' },
-    reset: { title: 'Reset this practice quiz?', body: 'Players, answers and results will be removed; questions, prizes and staff will stay.', button: 'Reset quiz' },
+    reset: { title: 'Reset this quiz?', body: 'Players, answers and results will be removed; questions, prizes and staff will stay.', button: 'Reset quiz' },
     // Name the winner and the prize so the operator can check they picked the right row.
     collect: { title: 'Mark this prize as collected?', body: prize ? `${name} · ${prize}` : name, button: 'Mark collected' },
   }[action]

@@ -37,7 +37,7 @@ export function HostCollection({ data, room, token, disabled, notice, onCommand 
           </ConfirmAction></>}
         {/* A practice run can be reset from here, as from the live controls. */}
         {data.resetAllowed && <ConfirmAction action="reset" disabled={disabled} onConfirm={() => onCommand('reset')}>
-          <button className={quizSecondary} disabled={disabled}>Reset practice quiz</button>
+          <button className={quizSecondary} disabled={disabled}>Reset quiz</button>
         </ConfirmAction>}
       </section>}
       {notice && <p className="orientation-operator-notice" role="status">{notice}</p>}
