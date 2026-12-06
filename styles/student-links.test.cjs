@@ -85,9 +85,7 @@ test('no stylesheet where students go underlines a link', () => {
     files.includes('components/landing/landing.module.css'), 'discover the student stylesheets')
   const underlined = files.flatMap(file => underlinedRules(fs.readFileSync(path.join(root, file), 'utf8'), file)
     .map(selector => `${file}: ${selector}`))
-  // The one underline left is a button, not a link: "Square version" on the quiz's last phone screen and the
-  // operator's row actions, as the approved orientation design draws them.
-  assert.deepEqual(underlined, ['styles/orientation-phone.css: .orientation-text-button'])
+  assert.deepEqual(underlined, [])
 })
 
 test('a link in running text is navy and bold, with no underline', () => {
