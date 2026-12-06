@@ -7,7 +7,10 @@ import { HostResults } from './HostResults'
 import { quizSecondary } from './parts'
 import { ConfirmAction } from './ConfirmAction'
 
-/** Preserve setup, collection and recovery controls without crowding the live console. */
+/**
+ * Setup, results and recovery controls, kept out of the live console. Once the quiz has ended the host collects prizes on
+ * the main screen, so the staff section is hidden then.
+ */
 export function HostPlayTools({ data, origin, pending, onDirty, command, prizeDraft, prizesDirty, onDraft }: {
   data: HostState; origin: string; pending: boolean
   onDirty: (dirty: boolean) => void
@@ -18,7 +21,7 @@ export function HostPlayTools({ data, origin, pending, onDirty, command, prizeDr
   return <div className="grid gap-5">
     <p>{data.title} · {data.kind === 'practice' ? 'Practice' : 'Official'} · {phase}</p>
     <HostPrizes key={data.eventId} state={data} pending={pending} onDirty={onDirty} draft={prizeDraft} initialDirty={prizesDirty} onDraft={onDraft} save={prizes => command('prizes', undefined, { prizes })} />
-    <HostStaff key={'staff-' + data.eventId} state={data} pending={pending} add={email => command('staff-add', undefined, { email })} remove={id => { void command('staff-remove', id) }} />
+    {data.phase !== 'ended' && data.phase !== 'off' && <HostStaff key={'staff-' + data.eventId} state={data} pending={pending} add={email => command('staff-add', undefined, { email })} remove={id => { void command('staff-remove', id) }} />}
     <HostJoining origin={origin} pin={data.phase==='lobby'?data.pin:null} /><HostQuestions state={data} />
     <details><summary className="min-h-11 cursor-pointer font-bold">Players and results</summary><HostResults state={data} pending={pending} showDrawAction={false} command={(action, target) => { void command(action, target) }} /></details>
     {data.ratings && <section><h2 className="text-xl font-bold">Quiz ratings</h2>{data.ratings.map(row => <p key={row.rating}>{row.rating === 'loved' ? 'Loved it' : row.rating === 'okay' ? 'It was okay' : 'Not for me'} · {row.count} ({row.percentage.toFixed(1)}%)</p>)}</section>}

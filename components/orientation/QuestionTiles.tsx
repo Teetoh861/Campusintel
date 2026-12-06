@@ -1,26 +1,33 @@
-import { CircleCheck, Lock, X } from 'lucide-react'
+import { CircleCheck, CircleX, Lock } from 'lucide-react'
 import { optionLetter } from '@/lib/orientation/clock'
-/** Practice-style letter boxes keep every option neutral; words and icons mark the result. */
-export function QuestionTiles({ options,correct=null,selected=null,confirmed=true,disabled=true,onAnswer,counts,compact=false,relevantOnly=false }: {
-  options: string[]; correct?: number|null; selected?: number|null; disabled?: boolean
-  onAnswer?: (index: number)=>void; counts?: number[]|null; compact?: boolean; confirmed?: boolean; relevantOnly?: boolean
+
+type TileState = 'idle' | 'picked' | 'muted' | 'correct' | 'wrong'
+const ICONS = {
+  picked: { Icon: Lock, label: 'Locked in' },
+  correct: { Icon: CircleCheck, label: 'Correct answer' },
+  wrong: { Icon: CircleX, label: 'Your answer, not correct' },
+}
+/**
+ * One row per option. A pick locks in; after the close only the correct row and the player's own wrong pick are marked.
+ * The laptop's answer card (`everyWrong`) marks every wrong option and shows how many chose each one.
+ */
+export function QuestionTiles({ options, correct = null, selected = null, confirmed = true, disabled = true, onAnswer, counts = null, everyWrong = false }: {
+  options: string[]; correct?: number | null; selected?: number | null; confirmed?: boolean; disabled?: boolean
+  onAnswer?: (index: number) => void; counts?: number[] | null; everyWrong?: boolean
 }) {
-  const tile=(text: string,index: number)=>{
-    const mark=correct===index?'correct':correct!==null && selected===index?'incorrect':undefined
-    return <button key={index} type="button" disabled={disabled || correct!==null} aria-pressed={selected===index} onClick={()=>onAnswer?.(index)}
-      className="orientation-tile" data-mark={mark} data-picked={selected===index||undefined}>
+  const total = counts ? Math.max(1, counts.reduce((sum, count) => sum + count, 0)) : 1
+  return <div className="orientation-tiles" data-marked={correct !== null || undefined}>{options.map((text, index) => {
+    const state: TileState = correct !== null ? index === correct ? 'correct' : everyWrong || index === selected ? 'wrong' : 'muted'
+      : selected === null ? 'idle' : index === selected ? 'picked' : 'muted'
+    const icon = state === 'picked' ? confirmed ? ICONS.picked : null : state === 'correct' || state === 'wrong' ? ICONS[state] : null
+    return <button key={index} type="button" className="orientation-tile" data-state={state} disabled={disabled || correct !== null}
+      aria-pressed={selected === index} onClick={() => onAnswer?.(index)}>
       <span className="orientation-tile-id">{optionLetter(index)}</span>
-      <span className="orientation-tile-text">{text}
-        {mark && <span className="orientation-tile-tag">{mark==='correct'?<CircleCheck aria-hidden="true" />:<X aria-hidden="true" />}{mark==='correct'?'Correct answer':'Your answer'}</span>}
-        {correct===null && selected===index && <span className="orientation-tile-locked"><Lock aria-hidden="true" />{confirmed?'Locked in':'Your choice'}</span>}
-        {counts && correct!==null && <span className="orientation-option-count"><span className="orientation-option-track"><span style={{width:`${Math.min(100,(counts[index]??0)/Math.max(1,counts.reduce((sum,count)=>sum+count,0))*100)}%`}} /></span><strong>{counts[index]??0}</strong></span>}
+      <span className="orientation-tile-text">
+        <span className="orientation-tile-line"><span>{text}</span>
+          {icon && <span className="orientation-tile-icon" role="img" aria-label={everyWrong && state === 'wrong' ? 'Not correct' : icon.label}><icon.Icon aria-hidden="true" /></span>}</span>
+        {counts && correct !== null && <span className="orientation-option-count"><span className="orientation-option-track"><span style={{ transform: `scaleX(${(counts[index] ?? 0) / total})` }} /></span><strong>{counts[index] ?? 0}</strong></span>}
       </span>
     </button>
-  }
-  if(relevantOnly && correct!==null) return <div className="orientation-tiles">{options.map((text,index)=>index===correct||index===selected?tile(text,index):null)}</div>
-  if(compact && correct!==null) return <div className="grid gap-3">
-    <div className="orientation-tiles">{options.map((text,index)=>index===correct||index===selected?tile(text,index):null)}</div>
-    <details><summary className="min-h-11 cursor-pointer font-semibold">All answers</summary><div className="orientation-tiles mt-3">{options.map(tile)}</div></details>
-  </div>
-  return <div className="orientation-tiles" data-has-choice={selected!==null||undefined}>{options.map(tile)}</div>
+  })}</div>
 }

@@ -1,18 +1,19 @@
 'use client'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import { Users } from 'lucide-react'
 import { playerPollInterval, MESSAGES, ORIENTATION_PATH, playerStateSchema } from '@/lib/orientation/contract'
 import type { PlayerState, Rating } from '@/lib/orientation/contract'
 import { quizRequest, QuizRequestError } from '@/lib/orientation/client'
 import { optionLetter } from '@/lib/orientation/clock'
+import type { QuestionClock } from '@/lib/orientation/question-clock'
+import { questionSample, updateQuestionClock } from '@/lib/orientation/question-clock'
 import { useQuizPoll } from './useQuizPoll'
 import { EventPhone } from './EventPhone'
 import { useKeepAwake } from './useKeepAwake'
 import { usePhoneSound } from './usePhoneSound'
 import { JoinQuiz } from './JoinQuiz'
-import { StartCountdown } from './StartCountdown'
-import { PhoneQuestion } from './PhoneQuestion'
+import { PhoneQuestion, LegacyCountdown } from './PhoneQuestion'
 import { Leaders, Claim, SignedOut, quizButton, quizSecondary } from './parts'
 
 /** Phone-complete game. Only validated private projections are adopted; receipts stay bound to their round. */
@@ -25,12 +26,22 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
   const lock = useRef(false)
   const path = '/api/orientation' + (eventId ? '?event=' + eventId : '')
   const poll = useQuizPoll(initial,playerStateSchema,path,playerPollInterval)
+  // This phone's own open and close for the current question, updated once per reply. A reply can only tighten them before
+  // the question opens here, so ordinary polls never move the countdown. With no measured exchange (the first render, or a
+  // page that was hidden, whose monotonic clock may have paused) the next reply starts the clock again.
+  const clockRef = useRef<QuestionClock | null>(null)
+  const clock = useMemo(() => {
+    if (poll.receivedAt === null) return clockRef.current = null
+    const sample = poll.data?.status === 'ok' ? questionSample(poll.data.room,poll.sentAt,poll.receivedAt) : null
+    if (sample) clockRef.current = updateQuestionClock(clockRef.current,sample,performance.now())
+    return clockRef.current
+  },[poll.data,poll.sentAt,poll.receivedAt])
   useKeepAwake(poll.data?.status==='ok' && (poll.data.phase==='live'||poll.data.phase==='ended'))
   const currentQuestion = poll.data?.status === 'ok' ? poll.data.question?.id : null
   const current = useRef(currentQuestion); current.current = currentQuestion
   const soundQuestion = poll.data?.status === 'ok' ? poll.data.question : null
   const soundSelected = soundQuestion ? receipt?.questionId === soundQuestion.id ? receipt.option : soundQuestion.selected : null
-  const sound = usePhoneSound(poll.data,poll.sentAt,poll.receivedAt,soundSelected,Boolean(choice && choice.questionId===currentQuestion))
+  const sound = usePhoneSound(poll.data,poll.receivedAt,clock,soundSelected,Boolean(choice && choice.questionId===currentQuestion))
   useEffect(() => { setNotice(''); setChoice(null); setReceipt(null) },[currentQuestion])
   const join = useCallback(async (pin: string, firstName: string, surname: string) => {
     if (lock.current) return
@@ -63,7 +74,8 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
     } catch (failure) {
       if (failure instanceof QuizRequestError && failure.signedOut) setAuthLost(true)
       else if (current.current === q.id) setChoice({ questionId: q.id,option: nextOption,uncertain: true })
-    } finally { lock.current = false; setPending(false); poll.refresh() }
+    // No extra poll: the receipt shows at once and the next regular poll carries the answer.
+    } finally { lock.current = false; setPending(false) }
   }
   async function rate(rating: Rating) {
     if(lock.current || poll.data?.status!=='ok') return
@@ -86,7 +98,7 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
   const q = data.question
   const selected = q ? receipt?.questionId === q.id ? receipt.option : q.selected : null
   const result = q && q.correct !== null
-  if(data.room) return <EventPhone data={data} sentAt={poll.sentAt} receivedAt={poll.receivedAt} selected={selected} choice={choice?.questionId===q?.id?choice?.option:null} pending={pending || Boolean(choice && q && choice.questionId===q.id && !choice.uncertain)} uncertain={Boolean(choice?.questionId===q?.id && choice?.uncertain)} disconnected={Boolean(poll.error)} notice={notice} onAnswer={option=>{ void answer(option) }} onRate={rating=>{ void rate(rating) }} sound={sound} />
+  if(data.room) return <EventPhone data={data} receivedAt={poll.receivedAt} clock={clock} selected={selected} choice={choice?.questionId===q?.id?choice?.option:null} pending={pending || Boolean(choice && q && choice.questionId===q.id && !choice.uncertain)} uncertain={Boolean(choice?.questionId===q?.id && choice?.uncertain)} disconnected={Boolean(poll.error)} notice={notice} onAnswer={option=>{ void answer(option) }} onRate={rating=>{ void rate(rating) }} sound={sound} />
   return <div className="grid gap-6">
     {poll.error && <p role="status" className="rounded-ci-btn border border-student-border bg-student-brand-surface p-3">{poll.error}</p>}
     {data.kind === 'practice' && <p className="text-sm font-semibold text-student-text-secondary">Practice quiz</p>}
@@ -96,7 +108,7 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
       {data.drawPending && <p role="status">The host is drawing for the prizes.</p>}
       <Claim me={data.me} /><Leaders rows={data.top} />
       <Link className={quizSecondary} href="/dashboard">Continue to CampusIntell</Link>
-    </> : data.phase === 'live' && !q ? <StartCountdown startsAt={data.startsAt} serverNow={data.serverNow} receivedAt={poll.receivedAt} /> : data.phase === 'lobby' || !q ? <>
+    </> : data.phase === 'live' && !q ? <LegacyCountdown startsAt={data.startsAt} serverNow={data.serverNow} receivedAt={poll.receivedAt} /> : data.phase === 'lobby' || !q ? <>
       <h1 className="text-2xl font-bold">You’re in</h1><p className="break-words text-lg font-semibold">{data.me.name}</p>
       <p>Waiting for the host.</p><p className="flex items-center gap-2 text-student-text-secondary"><Users size={20} aria-hidden="true" />{data.joined} joined</p>
     </> : result ? <>

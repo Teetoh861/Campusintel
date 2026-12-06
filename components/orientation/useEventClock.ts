@@ -1,8 +1,20 @@
 'use client'
-import { useEffect, useState } from 'react'
-/** A monotonic clock continues through a dropped connection without trusting the device's wall clock. */
-export function useEventClock(serverNow: string | undefined, receivedAt: number | null): number {
-  const [tick,setTick]=useState<number|null>(null)
-  useEffect(()=>{ const update=()=>setTick(performance.now()); update(); const timer=setInterval(update,100); return ()=>clearInterval(timer) },[])
-  return Date.parse(serverNow??'') + (tick!==null && receivedAt!==null ? Math.max(0,tick-receivedAt) : 0)
+import { useEffect, useReducer } from 'react'
+
+/**
+ * Server time from the last reply (parsed once per reply by the caller) plus monotonic time since it arrived, so a
+ * dropped connection never trusts the device's wall clock. The page re-renders only at the next instant `due` names,
+ * a stage boundary or a shown second, never on a fixed loop.
+ */
+export function useEventClock(serverNow: number | null, receivedAt: number | null, due: (now: number) => number | null): number {
+  const [, wake] = useReducer((count: number) => count + 1, 0)
+  const now = serverNow === null ? 0 : serverNow + (receivedAt === null ? 0 : Math.max(0, performance.now() - receivedAt))
+  // Without a fresh exchange the clock waits for the next reply instead of guessing.
+  const next = serverNow !== null && receivedAt !== null ? due(now) : null
+  useEffect(() => {
+    if (next === null) return
+    const timer = setTimeout(wake, Math.max(0, next - now) + 1)
+    return () => clearTimeout(timer)
+  }, [next, now])
+  return now
 }

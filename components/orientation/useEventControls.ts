@@ -1,8 +1,8 @@
 'use client'
 import { useEffect, useRef } from 'react'
 import type { EventCommand, Room } from '@/lib/orientation/contract'
-import { DEPARTMENT_MS, PODIUM_STEP_MS, WINNERS_PAGE_MS } from '@/lib/orientation/contract'
-import { eventStage, nextControl, nextUnlockAt, spaceCanAdvance } from '@/lib/orientation/event-flow'
+import { ANSWER_REVEAL_MS } from '@/lib/orientation/contract'
+import { eventStage, finaleAt, nextControl, nextUnlockAt, spaceCanAdvance, timeline } from '@/lib/orientation/event-flow'
 
 /** One command gate and Space handler shared by the host and the retained presentation route. */
 export function useEventControls({room,now,disabled,pending,onCommand,finalizeBlocked=false}: {
@@ -26,17 +26,17 @@ export function useEventControls({room,now,disabled,pending,onCommand,finalizeBl
     window.addEventListener('keydown',press)
     return ()=>window.removeEventListener('keydown',press)
   },[])
-  const control=nextControl(room,now), stage=eventStage(room,now), q=room.question, unlockAt=nextUnlockAt(room)
+  const control=nextControl(room,now), stage=eventStage(room,now), t=timeline(room), unlockAt=nextUnlockAt(room)
+  // The large timer counts down what the phones show now: the start countdown, Get ready, the question, the answer on it,
+  // then the page after it until Next unlocks, and each finale page.
   let deadline: number|null=null
-  if (stage==='start' && room.startsAt) deadline=Date.parse(room.startsAt)
-  else if (stage==='ready' && q) deadline=Date.parse(q.opensAt)
-  else if (stage==='answering' && q) deadline=Date.parse(q.closesAt)
-  // The large timer and the main button count down to the same unlock, through the answer and its display hold.
-  else if (unlockAt!==null && now<unlockAt && ['answer','facts','top','final-top'].includes(stage)) deadline=unlockAt
-  else if (room.finalizedAt && ['third','second','first','departments','winners'].includes(stage)) {
-    const offset=stage==='third'?PODIUM_STEP_MS:stage==='second'?PODIUM_STEP_MS*2:stage==='first'?PODIUM_STEP_MS*3:stage==='departments'?PODIUM_STEP_MS*3+DEPARTMENT_MS:PODIUM_STEP_MS*3+DEPARTMENT_MS+WINNERS_PAGE_MS
-    deadline=Date.parse(room.finalizedAt)+offset
-  }
+  if (stage==='start') deadline=t.startsAt
+  else if (stage==='ready') deadline=t.opensAt
+  else if (stage==='answering') deadline=t.closesAt
+  else if (stage==='answer' && t.closesAt!==null) deadline=t.closesAt+ANSWER_REVEAL_MS
+  else if (stage==='stats' || stage==='top' || stage==='final-top') deadline=unlockAt
+  else if (room.phase==='ended' && !room.drawPending && t.finalizedAt!==null) deadline=finaleAt(room,now).endsAt
+  if (deadline!==null && deadline<=now) deadline=null
   function click() {
     if (disabled || pending || control.disabled || !control.action) return
     const action=control.action

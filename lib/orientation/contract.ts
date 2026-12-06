@@ -8,12 +8,20 @@ export const LIVE_POLL_MS = 2_000
 export const HOST_POLL_MS = 1_000
 export const QUESTION_COUNT = 15
 export const ORIENTATION_BODY_MAX_BYTES = 200_000
+/** The start countdown leads straight into question 1: the server opens it when the countdown ends. */
 export const START_COUNTDOWN_MS = 10_000
-export const GET_READY_MS = 4_000
+/** From question 2, the server opens each question this long after Next. */
+export const GET_READY_MS = 3_000
 export const ANSWERING_MS = 15_000
-export const ANSWER_REVEAL_MS = 6_000
-export const PODIUM_STEP_MS = 5_000
-export const DEPARTMENT_MS = 10_000
+/** The answer shows on its question page for this long, then the page that follows the question. */
+export const ANSWER_REVEAL_MS = 3_000
+/** The server accepts Next and End from this long after the close; every page hold ends later. */
+export const NEXT_GATE_MS = 6_000
+export const PODIUM_STEP_MS = 4_000
+export const GAME_STAT_MS = 5_000
+export const DEPARTMENT_MS = 8_000
+/** The server accepts ratings from this long after the results are final; the shortest finale is longer. */
+export const RATING_OPENS_MS = 25_000
 export const CONTROLS_HIDE_MS = 3_000
 export const SCREEN_POLL_MS = 1_000
 export const WINNERS_PAGE_MS = 10_000
@@ -31,6 +39,20 @@ const fact = z.union([z.string().transform(text => ({ kind: null, text })), z.ob
   kind: z.enum(['department','toughest','perfect','close','climber','streak','fastest','trend_up','trend_down','stakes']).nullable(), text: z.string(),
 }).strict()])
 const department = z.object({ name: z.string(), position: z.number().int(), players: z.number().int(), average: z.number() }).strict()
+const statQuestion = z.number().int().min(1).max(QUESTION_COUNT)
+/** One finale Quiz stats page each. Names are public; account ids never reach the room. */
+export const gameStatSchema = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('toughest'), number: statQuestion, percentage: z.number().int().min(0).max(100) }).strict(),
+  z.object({ kind: z.literal('fastest'), name: z.string(), number: statQuestion, seconds: z.number().nonnegative() }).strict(),
+  z.object({ kind: z.literal('streak'), name: z.string(), streak: z.number().int().positive() }).strict(),
+  z.object({ kind: z.literal('perfect'), count: z.number().int().positive() }).strict(),
+])
+export type GameStat = z.infer<typeof gameStatSchema>
+/** Older databases send no list. An unreadable item is dropped and an unreadable list shows no stats pages, never a broken room. */
+const gameStats = z.unknown().array().transform(rows => rows.flatMap(row => {
+  const parsed = gameStatSchema.safeParse(row)
+  return parsed.success ? [parsed.data] : []
+}).slice(0, 3)).optional().catch(undefined)
 export const roomQuestionSchema = z.object({
   id: uuid, number: z.number().int().min(1).max(QUESTION_COUNT), prompt: z.string(), options: z.string().array().min(2).max(4),
   opensAt: timestamp, closesAt: timestamp, answered: z.number().int(), players: z.number().int(),
@@ -45,7 +67,7 @@ export const roomSchema = z.object({
   question: roomQuestionSchema.nullable(), top: roomLeader.array().max(10), facts: fact.array().max(3),
   moments: z.string().array().max(3), podium: leader.array().max(10), departments: department.array(),
   winners: z.object({ position: z.number().int(), name: z.string(), prize: z.string() }).strict().array().max(300),
-  drawPending: z.boolean(),
+  gameStats, drawPending: z.boolean(),
 }).strict()
 export type Room = z.infer<typeof roomSchema>
 export type RoomQuestion = z.infer<typeof roomQuestionSchema>
@@ -125,7 +147,8 @@ export const MESSAGES: Record<string, string> = {
 export const staffEventsSchema = z.object({ events: z.object({ id: uuid,title: z.string() }).strict().array() }).strict()
 export const staffClaimSchema = z.discriminatedUnion('status',[
   z.object({ status: z.literal('missing') }).strict(),
-  z.object({ status: z.literal('ok'),winner: z.object({ name: z.string(),position: z.number().int(),prize: z.string(),collectedAt: timestamp.nullable() }).strict() }).strict(),
+  // A department is shown once the claim reply carries one; today's database sends none.
+  z.object({ status: z.literal('ok'),winner: z.object({ name: z.string(),position: z.number().int(),prize: z.string(),department: z.string().nullable().optional(),collectedAt: timestamp.nullable() }).strict() }).strict(),
 ])
 export type StaffClaim = z.infer<typeof staffClaimSchema>
 export const staffRequestSchema = z.object({ eventId: uuid,code: z.string().min(1).max(80),collect: z.boolean() }).strict()

@@ -12,7 +12,10 @@ export function EventConsole({ room,now,disabled,pending,notice,onCommand,compac
   onCommand: (action: EventCommand) => void; compact?: boolean; finalizeBlocked?: boolean; switchesAvailable?: boolean
 }) {
   const controls=useEventControls({room,now,disabled,pending,onCommand,finalizeBlocked})
-  const {deadline}=controls, q=room.question
+  const {stage,unlockAt}=controls, q=room.question
+  // The bar's timer counts to the same unlock as its button through the answer and the page after it.
+  const held=stage==='answer'||stage==='stats'||stage==='top'||stage==='final-top'
+  const deadline=held?unlockAt!==null && unlockAt>now?unlockAt:null:controls.deadline
   return <section className={compact?'orientation-console orientation-console-compact':'orientation-console'} aria-label="Quiz controls">
     <div className="orientation-console-status"><strong>{stageLabel(room,now)}</strong>
       {deadline!==null && <span role="timer">{Math.ceil(Math.max(0,deadline-now)/1000)} s</span>}
