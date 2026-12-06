@@ -87,6 +87,7 @@ export type Question = z.infer<typeof questionSchema>
 const tieGroup = z.object({ position: z.number().int().positive(),candidates: uuid.array().min(2),
   places: z.number().int().positive(),prizes: z.string().nullable().array().min(2) }).strict()
 export const hostStateSchema = z.object({ status: z.enum(['empty','ok']),
+  resetAllowed: z.boolean().optional(),
   events: z.object({ id: uuid, title: z.string(), kind: z.string(), phase }).strict().array(),
   eventId: uuid.optional(), title: z.string().optional(), kind: z.string().optional(), phase: phase.optional(),
   pin: z.string().nullable().optional(), prizes: prizeSchema.array().max(300).optional(),
@@ -117,6 +118,7 @@ export const MESSAGES: Record<string, string> = {
   'too-few-players': 'There are fewer players than prizes.', 'not-finished': 'Finish all fifteen questions first.',
   frozen: 'The prizes are frozen with the results.', 'prizes-required': 'Save at least one prize before starting.',
   'staff-missing': 'No confirmed account with this email.', official: 'The official quiz can’t be reset.',
+  'reset-off': 'Reset is only available on the test site.',
   finish: 'All fifteen questions are complete. End the quiz to choose the winners.',
 }
 

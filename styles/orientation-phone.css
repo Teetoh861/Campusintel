@@ -148,7 +148,7 @@
 .orientation-rating button { background:var(--student-surface); min-height:48px; padding:8px 4px; font-size:14px; }
 .orientation-rating button[aria-pressed="true"] { border-color:var(--student-primary); background:var(--student-brand-surface); box-shadow:inset 0 0 0 1px var(--student-primary); }
 .orientation-final-actions { display:grid; gap:10px; }
-.orientation-text-button { justify-self:center; min-height:44px; padding:0 12px; color:var(--student-primary); font-size:15px; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+.orientation-text-button { justify-self:center; min-height:44px; padding:0 12px; color:var(--student-primary); font-size:15px; font-weight:700; text-decoration:none; }
 .orientation-final-actions > button:not(.orientation-text-button) { min-height:52px; border-radius:12px; font-size:17px; font-weight:800; }
 .orientation-final-actions > a,.orientation-phone-centre > a { min-height:52px; border-radius:12px; background:var(--student-surface); font-size:16px; font-weight:700; }
 .orientation-department-place { white-space:nowrap; }
