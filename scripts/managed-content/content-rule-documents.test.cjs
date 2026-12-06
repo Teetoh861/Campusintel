@@ -6,7 +6,7 @@ const fs = require('node:fs')
 const path = require('node:path')
 
 const MIGRATIONS = path.resolve(__dirname, '../../supabase/migrations')
-const MINIMUM_DOCUMENTS = 7
+const MINIMUM_DOCUMENTS = 9
 const hash = text => crypto.createHash('sha256').update(text, 'utf8').digest('hex')
 
 function validate(head, chunks) {
@@ -33,9 +33,11 @@ function documents() {
     assert.ok(chunks.every(chunk => heads.some(head => head.rule === chunk.rule)), `${file}: every chunk has a head`)
     for (const head of heads) found.push({ head, chunks: chunks.filter(chunk => chunk.rule === head.rule) })
   }
-  assert.ok(found.length >= MINIMUM_DOCUMENTS, 'all seven current content-rule documents were discovered')
+  assert.ok(found.length >= MINIMUM_DOCUMENTS, 'all nine current content-rule documents were discovered')
   assert.ok(found.some(entry => entry.head.rule === 'ins_cm201_2dec_guide'))
   assert.ok(found.some(entry => entry.head.rule === 'ins_cm201_2dec_theory'))
+  assert.ok(found.some(entry => entry.head.rule === 'bua305_6dec_guide'))
+  assert.ok(found.some(entry => entry.head.rule === 'bua305_6dec_theory'))
   return found
 }
 
