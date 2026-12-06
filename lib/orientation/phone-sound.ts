@@ -1,5 +1,7 @@
 import type { PlayerState } from './contract'
-import { eventStage, nextChangeAt, timeline } from './event-flow'
+import { timeline } from './event-flow'
+import type { QuestionClock } from './question-clock'
+import { phoneChangeAt, phoneStage, questionRemaining } from './question-clock'
 
 export const PHONE_MUTE_KEY = 'orientation-phone-muted'
 /** Events that count as a tap or key press on a phone. A touch pointerdown or touchstart never does, so neither is listed. */
@@ -7,9 +9,9 @@ export const PHONE_UNLOCK_EVENTS = ['touchend', 'pointerup', 'click', 'keydown']
 const CUE_LIMIT = 256
 const URGENT_SECONDS = 5
 export type PhoneCue = { key: string; kind: 'tick' | 'urgent' | 'right' | 'not-right' }
-/** What one phone knows when it checks for a sound: its last reply, its own answer and its device settings. */
+/** What one phone knows when it checks for a sound: its last reply, its own clock for the question, its answer and its device settings. */
 export type PhoneSoundInput = {
-  data: PlayerState | null; sentAt: number | null; receivedAt: number | null
+  data: PlayerState | null; receivedAt: number | null; clock: QuestionClock | null
   selected: number | null; choosing: boolean; muted: boolean; hidden: boolean
 }
 
@@ -18,13 +20,17 @@ export function phoneMuted(storage: Pick<Storage, 'getItem'> | null): boolean {
   try { return JSON.parse(storage?.getItem(PHONE_MUTE_KEY) ?? 'false') === true } catch { return false }
 }
 
-/** Only the present second or newly marked answer can sound; never schedule a backlog. */
-export function phoneCues(data: PlayerState | null, now: number, selected: number | null, choosing: boolean, latency = 0): PhoneCue[] {
+/**
+ * Only the present second or newly marked answer can sound; never schedule a backlog. The stage is the one the phone shows
+ * (the latest reply's, `now`, server clock); the ticks count the same seconds as its timer, on its own clock for the
+ * question (`local`).
+ */
+export function phoneCues(data: PlayerState | null, now: number, selected: number | null, choosing: boolean, clock: QuestionClock | null, local: number): PhoneCue[] {
   if (data?.status !== 'ok' || !data.room || !data.question || data.room.phase !== 'live') return []
-  const q = data.question, t = timeline(data.room), stage = eventStage(data.room, now), prefix = data.eventId + ':' + q.id
+  const q = data.question, t = timeline(data.room), stage = phoneStage(data.room, now, clock, local), prefix = data.eventId + ':' + q.id
   if (t.closesAt === null) return []
   if (stage === 'answering' && q.correct === null && selected === null && !choosing) {
-    const seconds = Math.ceil((t.closesAt - now - Math.max(0, latency)) / 1000)
+    const left = questionRemaining(clock, q.id, local), seconds = left === null ? 0 : Math.ceil(left / 1000)
     if (seconds > 0) return [{ key: prefix + ':tick:' + seconds, kind: seconds <= URGENT_SECONDS ? 'urgent' : 'tick' }]
   }
   if (stage === 'answer' && q.correct !== null && t.serverNow >= t.closesAt) {
@@ -34,11 +40,10 @@ export function phoneCues(data: PlayerState | null, now: number, selected: numbe
 }
 
 /** Milliseconds until the next moment a cue can fall due on this phone's clock, or null until the next reply. */
-export function phoneSoundDelay(input: Pick<PhoneSoundInput, 'data' | 'sentAt' | 'receivedAt'>, monotonicNow: number): number | null {
+export function phoneSoundDelay(input: Pick<PhoneSoundInput, 'data' | 'receivedAt' | 'clock'>, monotonicNow: number): number | null {
   if (input.data?.status !== 'ok' || !input.data.room || input.receivedAt === null || input.data.room.phase !== 'live') return null
   const room = input.data.room, now = timeline(room).serverNow + Math.max(0, monotonicNow - input.receivedAt)
-  const latency = input.sentAt === null ? 0 : Math.max(0, input.receivedAt - input.sentAt)
-  const due = nextChangeAt(room, now, { latency })
+  const due = phoneChangeAt(room, now, input.clock, input.receivedAt)
   return due === null ? null : Math.max(0, due - now) + 1
 }
 
@@ -48,15 +53,14 @@ export function phoneSoundOn(input: PhoneSoundInput): boolean {
 }
 
 /**
- * One check on the phone's own clock (the reply's server time plus monotonic time since it arrived), using the same
- * round-trip charge as the phone's timer. Every due cue is consumed, so silenced cues never replay; only audible ones return.
+ * One check: stages from the latest reply (its server time plus monotonic time since it arrived), ticks from the same
+ * question clock as the phone's timer. Every due cue is consumed, so silenced cues never replay; only audible ones return.
  */
 export function audibleCues(input: PhoneSoundInput, monotonicNow: number, ledger: PhoneCueLedger): PhoneCue[] {
   if (input.data?.status !== 'ok' || !input.data.room || input.receivedAt === null) return []
-  const now = timeline(input.data.room).serverNow + Math.max(0, monotonicNow - input.receivedAt)
-  const latency = input.sentAt === null ? 0 : Math.max(0, input.receivedAt - input.sentAt)
+  const local = Math.max(input.receivedAt, monotonicNow), now = timeline(input.data.room).serverNow + (local - input.receivedAt)
   const audible = phoneSoundOn(input), cues: PhoneCue[] = []
-  for (const cue of phoneCues(input.data, now, input.selected, input.choosing, latency)) if (ledger.take(cue.key) && audible) cues.push(cue)
+  for (const cue of phoneCues(input.data, now, input.selected, input.choosing, input.clock, local)) if (ledger.take(cue.key) && audible) cues.push(cue)
   return cues
 }
 

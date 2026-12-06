@@ -1,19 +1,21 @@
 'use client'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { PlayerState } from '@/lib/orientation/contract'
+import type { QuestionClock } from '@/lib/orientation/question-clock'
 import { PHONE_MUTE_KEY, PHONE_UNLOCK_EVENTS, PhoneAudio, PhoneCueLedger, audibleCues, phoneMuted, phoneSoundDelay, phoneSoundOn } from '@/lib/orientation/phone-sound'
 
 const UNLOCK_OPTIONS: AddEventListenerOptions = { capture: true, passive: true }
 
 /**
  * The Join tap, or any later tap or key press (after a reload too), unlocks audio. Checks read the latest reply from a ref,
- * so the game is not re-rendered by the sound clock. The device remembers its own mute.
+ * so the game is not re-rendered by the sound clock. Ticks follow the phone's own clock for the question, the same one its
+ * timer shows. The device remembers its own mute.
  */
-export function usePhoneSound(data: PlayerState | null, sentAt: number | null, receivedAt: number | null, selected: number | null, choosing: boolean) {
+export function usePhoneSound(data: PlayerState | null, receivedAt: number | null, clock: QuestionClock | null, selected: number | null, choosing: boolean) {
   const [muted, setMuted] = useState(false)
   const engine = useRef<PhoneAudio | null>(null), ledger = useRef<PhoneCueLedger | null>(null)
-  const input = useRef({ data, sentAt, receivedAt, selected, choosing, muted })
-  input.current = { data, sentAt, receivedAt, selected, choosing, muted }
+  const input = useRef({ data, receivedAt, clock, selected, choosing, muted })
+  input.current = { data, receivedAt, clock, selected, choosing, muted }
   // Listeners and the sound clock run only while a cue can still come: the lobby and the live game.
   const room = data?.status === 'ok' ? data.room : undefined, playing = room?.phase === 'lobby' || room?.phase === 'live'
   const check = useCallback(() => {
@@ -43,7 +45,7 @@ export function usePhoneSound(data: PlayerState | null, sentAt: number | null, r
     }
     run()
     return () => clearTimeout(timer)
-  }, [check, playing, data, sentAt, receivedAt, selected, choosing, muted])
+  }, [check, playing, data, receivedAt, clock, selected, choosing, muted])
   useEffect(() => {
     if (!playing) return
     document.addEventListener('visibilitychange', check)

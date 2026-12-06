@@ -34,7 +34,7 @@ function phone(data) {
   const { EventPhone }=require('./EventPhone.tsx')
   // Every poll brings a new room object, so a test can change the server time between renders.
   const reply={...data,room:data.room&&{...data.room}}
-  return renderToStaticMarkup(React.createElement(EventPhone,{data:reply,sentAt:null,receivedAt:null,selected:data.question?.selected??null,pending:false,uncertain:false,disconnected:false,notice:'',onAnswer(){},onRate(){}}))
+  return renderToStaticMarkup(React.createElement(EventPhone,{data:reply,receivedAt:null,clock:null,selected:data.question?.selected??null,pending:false,uncertain:false,disconnected:false,notice:'',onAnswer(){},onRate(){}}))
 }
 test('the answer shows on its question for 3 s: the correct row, your own wrong pick and a hidden outcome, nothing written underneath',async()=>fixture(()=>{
   const data=game();data.serverNow=data.room.serverNow=at(17000);data.room.moments=['Tough one!']
@@ -364,7 +364,7 @@ test('standings animate from previous positions with one CSS offset and pin only
 }))
 test('the lobby alone offers the sound test when available; answer tiles use letters with explicit result marks',async()=>fixture(()=>{
   const {EventPhone}=require('./EventPhone.tsx'),data=game()
-  const render=(available=true)=>renderToStaticMarkup(React.createElement(EventPhone,{data,sentAt:null,receivedAt:null,selected:null,pending:false,uncertain:false,disconnected:false,notice:'',onAnswer(){},onRate(){},sound:{available,muted:false,toggle(){},test(){}}}))
+  const render=(available=true)=>renderToStaticMarkup(React.createElement(EventPhone,{data,receivedAt:null,clock:null,selected:null,pending:false,uncertain:false,disconnected:false,notice:'',onAnswer(){},onRate(){},sound:{available,muted:false,toggle(){},test(){}}}))
   data.phase=data.room.phase='lobby'
   const lobby=render()
   assert.match(lobby,/Test sound/);assert.match(lobby,/Volume up, silent mode off\./);assert.match(lobby,/How it works/);assert.match(lobby,/Waiting for the host/)
@@ -389,7 +389,8 @@ test('a rapid answer tap dispatches once and the receipt renders Locked in on th
   const load=Module._load,data=game();data.serverNow=data.room.serverNow=at(1000);data.question.correct=data.room.question.correct=null;data.question.selected=null
   let slots=[],index=0,requests=0,confirm
   const poll={data,sentAt:1000,receivedAt:1000,error:'',signedOut:false,refresh(){},adopt(){}}
-  const hooks={useState(initial){const i=index++;slots[i]??={value:initial};return [slots[i].value,v=>{slots[i].value=v}]},useRef(value){const i=index++;return slots[i]??={current:value}},useEffect(){},useCallback:fn=>fn}
+  const hooks={useState(initial){const i=index++;slots[i]??={value:initial};return [slots[i].value,v=>{slots[i].value=v}]},useRef(value){const i=index++;return slots[i]??={current:value}},useEffect(){},useCallback:fn=>fn,
+    useMemo(fn){const i=index++;return (slots[i]??={value:fn()}).value}}
   Module._load=function(name,...args){
     if(name==='react')return {...React,...hooks}
     if(name==='./useQuizPoll')return {useQuizPoll:()=>poll}
@@ -406,4 +407,117 @@ test('a rapid answer tap dispatches once and the receipt renders Locked in on th
     const result=render();assert.equal(result.props.selected,1)
     assert.match(renderToStaticMarkup(result),/Locked in/)
   }finally{Module._load=load}
+}))
+
+/** Runs OrientationPhone on stand-in hooks over a scripted run of replies, with the phone's performance.now() under test control. */
+async function phoneRun(run) {
+  const load=Module._load,saved=Object.getOwnPropertyDescriptor(globalThis,'performance'),same=(a,b)=>a.length===b.length&&a.every((v,i)=>Object.is(v,b[i]))
+  const state={local:0,poll:null,slots:[],index:0,headers:[],questions:[]}
+  const hooks={useState(initial){const i=state.index++;state.slots[i]??={value:initial};return [state.slots[i].value,v=>{state.slots[i].value=typeof v==='function'?v(state.slots[i].value):v}]},
+    useRef(value){const i=state.index++;return state.slots[i]??={current:value}},useEffect(){},useCallback:fn=>fn,
+    useMemo(fn,deps){const i=state.index++;if(!state.slots[i]||!same(state.slots[i].deps,deps))state.slots[i]={deps,value:fn()};return state.slots[i].value}}
+  // The phone page OrientationPhone returns renders with React's own hooks, as in the browser; its header and question
+  // are wrapped to record the props each render gives them.
+  Module._load=function(name,parent,...rest){
+    const from=parent?.filename??''
+    if(name==='react'&&from.endsWith('OrientationPhone.tsx'))return {...React,...hooks}
+    if(name==='./useQuizPoll')return {useQuizPoll:()=>state.poll}
+    if(name==='./useKeepAwake')return {useKeepAwake(){}}
+    if(name==='./usePhoneSound')return {usePhoneSound:()=>({unlock(){},toggle(){},test(){},muted:false,available:false})}
+    if(name==='@/lib/orientation/client')return {quizRequest:async()=>({}),QuizRequestError:class extends Error{}}
+    if(from.endsWith('EventPhone.tsx')&&(name==='./PhoneHeader'||name==='./EventQuestion')) {
+      const real=load.call(this,name,parent,...rest),key=name.slice(2),log=key==='PhoneHeader'?state.headers:state.questions
+      return {...real,[key]:props=>{log.push(props);return React.createElement(real[key],props)}}
+    }
+    return load.call(this,name,parent,...rest)
+  }
+  Object.defineProperty(globalThis,'performance',{value:{now:()=>state.local},configurable:true,writable:true})
+  try { return await run(state,require('./OrientationPhone.tsx').OrientationPhone) }
+  finally { Module._load=load; if(saved) Object.defineProperty(globalThis,'performance',saved); else delete globalThis.performance }
+}
+// Local time is server time + 10000: Next at 7000, the true open at 10000 and the true close at 25000.
+const TRUE_OPEN=10000,TRUE_CLOSE=25000
+function served(stamp) {
+  const data=game(),closed=stamp>=TRUE_CLOSE
+  data.serverNow=data.room.serverNow=at(stamp-TRUE_OPEN)
+  data.question.selected=null;data.question.gotIt=null;data.question.correct=data.room.question.correct=closed?0:null
+  if(!closed) Object.assign(data.room.question,{counts:null,right:null,fastest:null})
+  return data
+}
+/**
+ * One question on one phone: each exchange is [sent, up, down] on the phone's clock. The page renders at every arrival
+ * and every 50 ms; each render is checked against the true open and close.
+ */
+function playQuestion(state,OrientationPhone,exchanges,label) {
+  state.slots=[];state.poll=null
+  const arrivals=new Map(exchanges.map(([sent,up,down])=>[sent+up+down,{sent,stamp:sent+up}]))
+  const first=Math.min(...arrivals.keys()),times=new Set(arrivals.keys())
+  for(let time=first;time<=TRUE_CLOSE+2500;time+=50) times.add(time)
+  let firstBar=null,barKey=null,lastSeconds=Infinity,opened=0,clock=null
+  for(const time of [...times].sort((a,b)=>a-b)) {
+    state.local=time
+    const exchange=arrivals.get(time)
+    if(exchange) state.poll={data:served(exchange.stamp),sentAt:exchange.sent,receivedAt:time,error:'',signedOut:false,refresh(){},adopt(){}}
+    state.index=0
+    const page=OrientationPhone({initial:null,eventId:id,token:'session'}),questions=state.questions.length
+    const html=renderToStaticMarkup(page),header=state.headers.at(-1),question=state.questions.length>questions?state.questions.at(-1):null
+    const stage=html.match(/data-stage="([^"]+)"/)?.[1],seconds=html.match(/<span role="timer">(\d+) s<\/span>/)?.[1]
+    clock=page.props.clock
+    if(clock && (clock.open<TRUE_OPEN || clock.close>TRUE_CLOSE)) assert.fail(`${label}: clock ${clock.open}-${clock.close} outside the true question`)
+    if(question?.open) { opened++; if(time<TRUE_OPEN||time>=TRUE_CLOSE) assert.fail(`${label}: taps open at ${time}`) }
+    if(seconds!==undefined && (stage==='answering'||stage==='answer')) {
+      if(Number(seconds)>lastSeconds) assert.fail(`${label}: the seconds went up from ${lastSeconds} to ${seconds} at ${time}`)
+      lastSeconds=Number(seconds)
+    }
+    // From the moment the bar first shows until this phone's close, every render shows it under the same key.
+    const bar=header.look==='play' && header.remaining!==null && header.remaining>0
+    if(bar) {
+      firstBar??=time; barKey??=header.barKey
+      if(stage!=='answering') assert.fail(`${label}: the bar on the ${stage} page at ${time}`)
+      if(header.barKey!==barKey) assert.fail(`${label}: the bar restarted at ${time}`)
+    } else if(firstBar!==null && time<clock.close) assert.fail(`${label}: the bar left the ${stage} page at ${time}, before the close at ${clock.close}`)
+  }
+  assert.ok(firstBar!==null && barKey,`${label}: the bar showed`)
+  assert.ok(clock.close-firstBar>=13000,`${label}: the bar ran ${clock.close-firstBar} ms`)
+  assert.ok(opened>0,`${label}: taps opened`)
+  assert.equal(lastSeconds,0,`${label}: the count ended at 0`)
+  return {firstBar,clock}
+}
+test('replies with latency varying from 80 to 900 ms leave the bar mounted, and the shown seconds never go up while the question is open',async()=>fixture(()=>phoneRun((state,OrientationPhone)=>{
+  // Scripted: the first reply is quick, so the phone opens at 10040; the next was stamped 100 ms before the true open but
+  // arrives at 10760, after it. Followed alone, that reply would put Get ready back until 10860 and restart the bar.
+  const scripted=[[7100,40,40],[9860,40,860],[12800,300,300],[15400,80,800],[18200,450,450],[21100,20,60],[23200,800,100],[26100,100,100]]
+  const {firstBar,clock}=playQuestion(state,OrientationPhone,scripted,'scripted')
+  assert.deepEqual(clock,{id:qid,open:10040,close:24960})
+  assert.ok(firstBar>=clock.open && firstBar<clock.open+50,`the bar shows at the first render after this phone's open: ${firstBar}`)
+  // Random runs on hall Wi-Fi: every round trip from 80 to 900 ms, split unevenly, polls every 1.8 to 2.2 s.
+  const random=seed=>()=>{seed=(seed+0x6D2B79F5)|0;let x=Math.imul(seed^(seed>>>15),1|seed);x=(x+Math.imul(x^(x>>>7),61|x))^x;return ((x^(x>>>14))>>>0)/4294967296}
+  for(let run=1;run<=24;run++) {
+    const r=random(run),exchanges=[]
+    for(let sent=7000+Math.floor(r()*1000);sent<TRUE_CLOSE+1500;) {
+      const latency=80+Math.floor(r()*821),up=Math.floor(latency*(0.05+0.9*r()))
+      exchanges.push([sent,up,latency-up]);sent+=latency+Math.floor(2000*(0.9+0.2*r()))
+    }
+    playQuestion(state,OrientationPhone,exchanges,`run ${run}`)
+  }
+})))
+test('a tap counts only inside this phone\'s own open and close for the question, even from a render made earlier',async()=>fixture(()=>{
+  const saved=Object.getOwnPropertyDescriptor(globalThis,'performance')
+  let local=0
+  Object.defineProperty(globalThis,'performance',{value:{now:()=>local},configurable:true,writable:true})
+  try {
+    const {EventQuestion}=require('./EventQuestion.tsx'),data=game(),clock={id:qid,open:10040,close:24900}
+    data.question.selected=null;data.question.correct=null
+    const press=(props,moments)=>{
+      const taps=[],tree=EventQuestion({q:data.question,open:true,clock,selected:null,busy:false,uncertain:true,disconnected:false,...props,onAnswer:option=>taps.push([local,option])})
+      const [,tiles,,retry]=tree.props.children
+      for(const time of moments) { local=time; tiles.props.onAnswer(1); retry?.props.children[1]?.props?.onClick() }
+      return taps
+    }
+    // One render made while taps were open; its buttons are pressed before, during and after this phone's window.
+    assert.deepEqual(press({},[10039,10040,24899,24900,30000]),[[10040,1],[10040,-1],[24899,1],[24899,-1]])
+    assert.deepEqual(press({open:false},[12000]),[],'a closed render takes no tap')
+    assert.deepEqual(press({clock:null},[12000]),[],'no tap without the phone\'s own clock')
+    assert.deepEqual(press({clock:{...clock,id:'another'}},[12000]),[],'nor with another question\'s')
+  } finally { if(saved) Object.defineProperty(globalThis,'performance',saved); else delete globalThis.performance }
 }))

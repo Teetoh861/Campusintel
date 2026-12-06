@@ -59,9 +59,20 @@ function withHook(w,run){
     for(const [key,descriptor] of Object.entries(saved)) if(descriptor)Object.defineProperty(globalThis,key,descriptor);else delete globalThis[key]
   }
   try {
-    const {usePhoneSound}=require(HOOK)
+    const {usePhoneSound}=require(HOOK),{questionSample,updateQuestionClock}=require('../../lib/orientation/question-clock.ts')
     const flush=()=>{for(const {i,fn} of w.pending.splice(0)){w.slots[i].cleanup?.();w.slots[i].cleanup=fn()}}
-    const render=(...args)=>{let result,rounds=0;do{w.dirty=false;w.cursor=0;result=usePhoneSound(...args);flush()}while(w.dirty&&++rounds<5);return result}
+    // As OrientationPhone does: one clock per question from each reply, gone when a reply has no measured exchange.
+    let clock=null
+    const own=(data,sentAt,receivedAt)=>{
+      if(receivedAt===null) return clock=null
+      const sample=data?.status==='ok'?questionSample(data.room,sentAt,receivedAt):null
+      if(sample) clock=updateQuestionClock(clock,sample,w.clock)
+      return clock
+    }
+    const render=(data,sentAt,receivedAt,selected,choosing)=>{
+      const value=own(data,sentAt,receivedAt)
+      let result,rounds=0;do{w.dirty=false;w.cursor=0;result=usePhoneSound(data,receivedAt,value,selected,choosing);flush()}while(w.dirty&&++rounds<5);return result
+    }
     const unmount=()=>{for(const slot of w.slots) if(slot?.effect&&typeof slot.cleanup==='function'){slot.cleanup();slot.cleanup=undefined}}
     const result=run({render,unmount})
     if(result?.then)return result.finally(restore)

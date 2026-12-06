@@ -6,7 +6,7 @@ import { Volume2, VolumeX } from 'lucide-react'
 import Image from 'next/image'
 
 type BarStyle = CSSProperties & { '--orientation-timer-from': number }
-/** The bar's start and length are fixed when it mounts; a new estimate of the close mounts a new bar. */
+/** The bar's start and length are fixed when it mounts, once per question. */
 function TimerBar({ remaining }: { remaining: number }) {
   const [shape] = useState(() => ({ from: Math.min(1, remaining / ANSWERING_MS), duration: remaining }))
   const style: BarStyle = { transform: `scaleX(${Math.min(1, remaining / ANSWERING_MS)})`, animationDuration: `${shape.duration}ms`, '--orientation-timer-from': shape.from }
@@ -15,7 +15,7 @@ function TimerBar({ remaining }: { remaining: number }) {
 
 /**
  * Play pages keep the white header with the timer; show pages use the navy header with the white wordmark and no timer.
- * `remaining` is the phone's own count (it charges the round trip); `barKey` changes only when that estimate moves.
+ * `remaining` is the phone's own count for the question; `barKey` names the question, so the bar mounts once for it.
  */
 export function PhoneHeader({ look, label, remaining = null, barKey = null, practice = false, sound }: {
   look: 'play' | 'show'; label: string; remaining?: number | null; barKey?: string | null; practice?: boolean

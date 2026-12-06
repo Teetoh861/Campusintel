@@ -153,9 +153,10 @@ export function secondsDue(target: number, now: number): number|null {
 }
 /**
  * The next server time at which this room's view changes by itself, or null when only a reply can change it.
- * Phones wake for stage boundaries and the counts they show; the host also counts down every stage and the unlock.
+ * Phones wake for stage boundaries and the start and Get ready counts; their question countdown runs on their own clock
+ * (question-clock.ts). The host and the hall screen also count down the question, every stage and the unlock.
  */
-export function nextChangeAt(room: Room, now: number, { latency=0, host=false }: { latency?: number; host?: boolean }={}): number|null {
+export function nextChangeAt(room: Room, now: number, { host=false }: { host?: boolean }={}): number|null {
   const t=timeline(room), q=room.question, stage=eventStage(room,now)
   let next: number|null=null
   const add=(value: number|null) => { if (value!==null && value>now && (next===null || value<next)) next=value }
@@ -163,8 +164,7 @@ export function nextChangeAt(room: Room, now: number, { latency=0, host=false }:
     if (stage==='start' && t.startsAt!==null) add(secondsDue(t.startsAt,now))
     if (q && t.opensAt!==null && t.closesAt!==null) {
       if (stage==='start' || stage==='ready') add(secondsDue(t.opensAt,now))
-      // The phone's own count charges the full round trip, so it reaches zero before the server's close.
-      if (stage==='answering') { add(secondsDue(t.closesAt-Math.max(0,latency),now)); add(t.closesAt) }
+      if (stage==='answering') { if (host) add(secondsDue(t.closesAt,now)); add(t.closesAt) }
       if (q.correct!==null) add(t.closesAt+ANSWER_REVEAL_MS)
       if (host) { const unlockAt=nextUnlockAt(room); if (unlockAt!==null) add(secondsDue(unlockAt,now)) }
     }
