@@ -23,8 +23,9 @@ export function EventQuestion({ q,serverNow,sentAt,receivedAt,selected,choice=nu
     {!compact && <h2 data-length={q.prompt.length>LONG_PROMPT_CHARACTERS?'long':undefined}>{q.prompt}</h2>}
     {preparing && !marked?<p className="text-xl font-semibold" role="status">Get ready</p>:<QuestionTiles options={q.options} correct={marked?q.correct:null} selected={selected??choice} confirmed={selected!==null} compact={compact}
       disabled={!open || disconnected || busy || uncertain || selected!==null} onAnswer={onAnswer} />}
-    {!marked && <div className="orientation-answer-status">{selected!==null?<p role="status" className="sr-only">Answer locked in</p>
+    {!marked && <div className="orientation-answer-status">{selected!==null?<p role="status">The answer shows when time is up</p>
       :busy?<p role="status">Checking your answer…</p>:!synced?<p role="status">Checking the time…</p>:!preparing && !open?<p role="status">Time’s up.</p>:null}
+      {open && selected===null && !busy && !uncertain && <p>Your first tap locks in your answer.</p>}
       {uncertain && selected===null && <p role="status">Your answer hasn’t been confirmed.</p>}
       {uncertain && selected===null && open && !disconnected && <button className={quizSecondary} onClick={()=>onAnswer(-1)}>Try this answer again</button>}
     </div>}

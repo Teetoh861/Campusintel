@@ -25,6 +25,7 @@ async function fixture(run,{realProvider=false}={}) {
   global.window={location:{hash:'',assign:url=>state.assigned.push(url)},addEventListener(){},removeEventListener(){},sessionStorage:{getItem:key=>storage.get(key)??null,setItem:(key,value)=>storage.set(key,value)}}
   global.requestAnimationFrame=fn=>{fn();return 1}
   Module._load=function(name,...args){
+    if(name.endsWith('.css'))return {}
     if(name==='react')return {...React,...hooks}
     if(name==='next/navigation')return {usePathname:()=>state.path,redirect:href=>{throw Error('redirect:'+href)}}
     if(name==='@/components/auth/NavigationSession')return {useNavigationSession:()=>state.session}
@@ -53,8 +54,8 @@ test('the first Dashboard card uses its shared frame and offers only a PIN join,
   assert.equal(f.render(QuizCardClient),null)
   f.state.notice={status:'none',recheckAfter:300,staff:null};assert.equal(f.render(QuizCardClient),null)
   f.state.notice=open;const tree=f.render(QuizCardClient)
-  assert.match(tree.props.className,/dashboard-offer/);assert.equal(tree.props.id,'orientation-quiz')
-  assert.equal(f.input().props.maxLength,6);assert.match(f.input().props.className,/tabular-nums tablet:w-\[calc\(6ch\+2.5rem\)\]/)
+  assert.match(tree.props.className,/rounded-2xl border border-student-border/);assert.equal(tree.props.id,'orientation-quiz')
+  assert.equal(f.input().props.maxLength,6);assert.match(f.input().props.className,/tabular-nums tablet:w-\[calc\(6ch\+4rem\)\]/)
   assert.equal(f.input().props.value,'');assert.equal(f.text().includes('Welcome to CampusIntell'),true)
   f.input().props.onChange({target:{value:'12a3456'}});f.render(QuizCardClient)
   f.form().props.onSubmit({preventDefault(){}});assert.deepEqual(f.state.assigned,['/orientation#pin=123456'])
@@ -124,10 +125,10 @@ test('one StudentPage provider is shared, never polls signed-out/admin/game page
 
 test('collection flows from code to winner to in-dialog name check, one collection, success and another code',()=>fixture(async f=>{
   const {StaffCollection}=require('./StaffCollection.tsx'),props={event:{id:event,title:'Orientation quiz'},token:'rendered-session'}
-  f.render(StaffCollection,props);assert.match(f.input().props.className,/min-h-16.*font-mono !text-2xl/)
+  f.render(StaffCollection,props);assert.match(f.input().props.className,/orientation-staff-code/)
   f.input().props.onChange({target:{value:'K7P 3XM'}});f.render(StaffCollection,props)
   f.state.answers.push(winner);f.form().props.onSubmit({preventDefault(){}});await flush();f.render(StaffCollection,props)
-  for(const phrase of ['Position 1','Ada Okafor','Book voucher','Not collected'])assert.ok(f.text().includes(phrase))
+  for(const phrase of ['1st place','Ada Okafor','Book voucher','Not collected'])assert.ok(f.text().includes(phrase))
   assert.equal(f.nodes().some(n=>n.type==='button'&&text(n)==='Mark collected'),false)
   f.button('Check name').props.onClick();f.render(StaffCollection,props);assert.match(f.text(),/Does the name on their phone match\?/)
   f.state.answers.push({...winner,winner:{...winner.winner,collectedAt:'2026-12-07T12:00:00Z'}})

@@ -20,7 +20,7 @@ export function HostPlayTools({ data, eventId, origin, pending, onSelect, onDirt
     </select></label>
     <HostPrizes key={data.eventId} state={data} pending={pending} onDirty={onDirty} draft={prizeDraft} initialDirty={prizesDirty} onDraft={onDraft} save={prizes => command('prizes', undefined, { prizes })} />
     <HostStaff key={'staff-' + data.eventId} state={data} pending={pending} add={email => command('staff-add', undefined, { email })} remove={id => { void command('staff-remove', id) }} />
-    <HostJoining origin={origin} pin={data.pin} /><HostQuestions state={data} />
+    <HostJoining origin={origin} pin={data.phase==='lobby'?data.pin:null} /><HostQuestions state={data} />
     <details><summary className="min-h-11 cursor-pointer font-bold">Players and results</summary><HostResults state={data} pending={pending} showDrawAction={false} command={(action, target) => { void command(action, target) }} /></details>
     {data.ratings && <section><h2 className="text-xl font-bold">Quiz ratings</h2>{data.ratings.map(row => <p key={row.rating}>{row.rating === 'loved' ? 'Loved it' : row.rating === 'okay' ? 'It was okay' : 'Not for me'} · {row.count} ({row.percentage.toFixed(1)}%)</p>)}</section>}
     <details><summary className="min-h-11 cursor-pointer font-bold">Other controls</summary><div className="grid gap-3">

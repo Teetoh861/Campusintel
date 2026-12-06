@@ -83,20 +83,25 @@ export class PhoneAudio {
   }
   play(kind: PhoneCue['kind']) {
     if (this.muted || this.context.state !== 'running') return
-    const tick = kind === 'tick' || kind === 'urgent'
-    const frequency = kind === 'tick' ? 740 : kind === 'urgent' ? 880 : kind === 'right' ? 660 : 330
-    const duration = tick ? 0.035 : 0.11, gain = tick ? 0.012 : 0.018
-    const start = this.context.currentTime, end = start + duration
-    const voice = this.context.createOscillator(), envelope = this.context.createGain()
-    voice.type = 'sine'
-    voice.frequency.setValueAtTime(frequency, start)
-    voice.frequency.exponentialRampToValueAtTime(tick ? frequency : kind === 'right' ? 790 : 280, end)
-    envelope.gain.setValueAtTime(0.0001, start)
-    envelope.gain.exponentialRampToValueAtTime(gain, start + 0.005)
-    envelope.gain.exponentialRampToValueAtTime(0.0001, end)
-    voice.connect(envelope); envelope.connect(this.context.destination)
-    this.voices.add(voice)
-    voice.onended = () => { this.voices.delete(voice); voice.disconnect(); envelope.disconnect() }
-    voice.start(start); voice.stop(end)
+    const shape = {
+      tick: { frequencies: [740], duration: 0.04, peak: 0.08 },
+      urgent: { frequencies: [880], duration: 0.05, peak: 0.11 },
+      right: { frequencies: [660, 880], duration: 0.09, peak: 0.22 },
+      'not-right': { frequencies: [392, 330], duration: 0.11, peak: 0.18 },
+    }[kind]
+    const at = this.context.currentTime
+    shape.frequencies.forEach((frequency, index) => {
+      const start = at + index * shape.duration, end = start + shape.duration
+      const voice = this.context.createOscillator(), envelope = this.context.createGain()
+      voice.type = 'sine'
+      voice.frequency.setValueAtTime(frequency, start)
+      envelope.gain.setValueAtTime(0.0001, start)
+      envelope.gain.exponentialRampToValueAtTime(shape.peak, start + 0.005)
+      envelope.gain.exponentialRampToValueAtTime(0.0001, end)
+      voice.connect(envelope); envelope.connect(this.context.destination)
+      this.voices.add(voice)
+      voice.onended = () => { this.voices.delete(voice); voice.disconnect(); envelope.disconnect() }
+      voice.start(start); voice.stop(end)
+    })
   }
 }

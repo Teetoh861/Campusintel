@@ -20,6 +20,8 @@ async function fixture(run) {
     module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,jsx:ts.JsxEmit.ReactJSX,esModuleInterop:true
   }}).outputText,file)
   Module._load=function(name,...args) {
+    if(name.endsWith('.css')) return {}
+    if(name==='next/image') return {__esModule:true,default:({priority,...props})=>React.createElement('img',props)}
     if(name==='next/link') return {__esModule:true,default:({children,...props})=>React.createElement('a',props,children)}
     return original.call(this,name,...args)
   }
@@ -36,21 +38,21 @@ test('personal result shows the outcome, movement, streak, moment, nudge and bot
   const data=game();data.serverNow=data.room.serverNow=at(17000)
   data.room.moments=['Tough one!']
   const html=phone(data)
-  for(const text of ['Not this time','data-mark="correct"','data-mark="incorrect"','You’re 12th, up 4 places','3 in a row','2 more right could put you in the top 10','180 of 287 got it right','Tough one!']) assert.ok(html.includes(text),text)
+  for(const text of ['Not this time','data-mark="correct"','data-mark="incorrect"',"You're 12th",'Up 4 places','3 right in a row' ,'180 of 287 got it right','Tough one!']) assert.ok(html.includes(text.replaceAll("'",'&#x27;')),text)
   assert.doesNotMatch(html,/<details|Show answer|Third|Fourth/)
   assert.ok(html.indexOf('Not this time')<html.indexOf('orientation-result-position'))
-  assert.ok(html.indexOf('orientation-result-position')<html.indexOf('3 in a row'))
-  assert.ok(html.indexOf('3 in a row')<html.indexOf('180 of 287 got it right'))
+  assert.ok(html.indexOf('orientation-result-position')<html.indexOf('3 right in a row'))
+  assert.ok(html.indexOf('3 right in a row')<html.indexOf('180 of 287 got it right'))
   assert.doesNotMatch(html,/Look at the screen/)
 }))
-test('facts are one clean card; the projector setup replaces it with Look at the screen',async()=>fixture(()=>{
-  const data=game();data.room.bigScreen=true
-  const html=phone(data)
-  assert.match(html,/Look at the screen/)
-  assert.doesNotMatch(html,/Taxation students are on a roll/)
-  data.room.bigScreen=false
-  const facts=phone(data);assert.match(facts,/Taxation students are on a roll/)
-  assert.doesNotMatch(facts,/orientation-result-position|data-mark="incorrect"/)
+test('facts stay on the phone with either bigScreen setting',async()=>fixture(()=>{
+  const data=game()
+  for(const bigScreen of [true,false]) {
+    data.room.bigScreen=bigScreen
+    const html=phone(data)
+    assert.match(html,/Taxation students are on a roll/)
+    assert.doesNotMatch(html,/Look at the screen|orientation-result-position|data-mark="incorrect"/)
+  }
 }))
 test('final top 10 never renders positions one to three, even if supplied by an older projection',async()=>fixture(()=>{
   const { RoomTop }=require('./RoomCards.tsx'), data=game()
@@ -58,19 +60,25 @@ test('final top 10 never renders positions one to three, even if supplied by an 
   const html=renderToStaticMarkup(React.createElement(RoomTop,{room:data.room,final:true}))
   assert.doesNotMatch(html,/Secret podium/); assert.match(html,/Dayo A\./); assert.match(html,/data-me="true"/); assert.match(html,/Up 3/)
 }))
-test('finale conceals the private result and code until first place, then shows prizes, department, rating and official share',async()=>fixture(()=>{
-  const data=game(); data.phase=data.room.phase='ended';data.room.finalizedAt=at(0)
+test('every public finale precedes the private winner result until 35 seconds, even with bigScreen on',async()=>fixture(()=>{
+  const data=game();data.phase=data.room.phase='ended';data.room.finalizedAt=at(0);data.room.bigScreen=true
   data.me.claimCode='K7P3XM';data.me.prize='Book voucher';data.me.prizePosition=2
-  data.serverNow=data.room.serverNow=at(5000)
-  let html=phone(data); assert.doesNotMatch(html,/You finished|K7P|Share my result|How was the quiz/)
-  data.serverNow=data.room.serverNow=at(10000)
-  html=phone(data);assert.match(html,/12th/);assert.match(html,/of 287/);assert.match(html,/K7P 3XM/)
-  data.serverNow=data.room.serverNow=at(15000)
-  html=phone(data);assert.match(html,/Finance/);assert.match(html,/3rd of 23 departments/)
-  data.serverNow=data.room.serverNow=at(25000)
-  html=phone(data);for(const text of ['Loved it','It was okay','Not for me','Share my result','Continue to CampusIntell']) assert.ok(html.includes(text),text)
-  data.kind=data.room.kind='practice';assert.doesNotMatch(phone(data),/Share my result/)
-  data.phase=data.room.phase='off';data.serverNow=data.room.serverNow=at(5000);assert.match(phone(data),/Your result/)
+  data.room.podium=[{name:'Ada',position:1,score:14},{name:'Tobi',position:2,score:13},{name:'Chidi',position:3,score:12}]
+  data.room.winners=[{name:'Ada',position:1,prize:'Books'}]
+  for(const [ms,line] of [[0,'3rd place'],[5000,'2nd place'],[10000,'1st place'],[15000,'Top departments'],[25000,'Prize winners'],[34900,'Prize winners']]) {
+    data.serverNow=data.room.serverNow=at(ms)
+    const html=phone(data);assert.ok(html.includes(line),line)
+    assert.doesNotMatch(html,/Look at the screen|K7P|Share my result|How was the quiz|You won a prize|Room results/)
+    assert.match(html,/Final results/)
+  }
+  data.serverNow=data.room.serverNow=at(35000)
+  let html=phone(data)
+  for(const line of ['You won a prize','Book voucher','Amara Okafor','K7P 3XM','12th of 287','Final standings','Top department','Your department','Finance','3rd of 23','Loved it','Share my result','Square version'])assert.ok(html.includes(line),line)
+  assert.ok(html.indexOf('orientation-final-prize')<html.indexOf('orientation-final-position'))
+  assert.doesNotMatch(html,/Room results/)
+  data.me.collected=true;html=phone(data);assert.match(html,/Collected/);assert.doesNotMatch(html,/K7P 3XM/);assert.match(html,/lucide-circle-check/)
+  data.kind=data.room.kind='practice';assert.doesNotMatch(phone(data),/Share my result|Square version/)
+  data.phase=data.room.phase='off';data.serverNow=data.room.serverNow=at(5000);assert.match(phone(data),/You won a prize/)
 }))
 test('nudges respect remaining questions and result-image text contains no other names',()=>{
   const { nudgeLine }=require('../../lib/orientation/personal.ts'), { resultLines }=require('../../lib/orientation/share.ts')
@@ -84,7 +92,7 @@ test('nudges respect remaining questions and result-image text contains no other
   // After the last question nothing is left to play for, so no nudge; "Be quick!" would be wrong advice.
   for(const tenth of [7,6,null]){data.personal.tenthScore=tenth;data.question.number=15;assert.equal(nudgeLine(data),null,String(tenth))}
   data.question=null;assert.equal(nudgeLine(data),null)
-  assert.deepEqual(resultLines({position:12,total:287,correct:11,otherName:'Bola'}),['Orientation quiz','I finished 12th of 287','11 of 15 correct','campusintell.com'])
+  assert.deepEqual(resultLines({position:12,total:287,correct:11,winner:false,otherName:'Bola'}),['I just competed in the','CampusIntell','Orientation Quiz','12th','out of 287 players','11 of 15 correct','campusintell.com'])
 })
 
 test('switching off before finalization gives a neutral exit instead of a final position',async()=>fixture(()=>{
@@ -200,8 +208,8 @@ test('Space suppresses native Start, End and Draw clicks and advances only an el
 
 test('rank lines use ordinals and singular movement; right and missed answers show only the relevant options',async()=>fixture(()=>{
   const data=game();data.serverNow=data.room.serverNow=at(17000);data.me.position=4
-  for(const [movement,line]of [[2,'You’re 4th, up 2 places'],[-1,'You’re 4th, down 1 place'],[0,'You’re 4th']]) {
-    data.personal.movement=movement;assert.ok(phone(data).includes(line),line)
+  for(const [movement,line]of [[2,'Up 2 places'],[-1,'Down 1 place'],[0,"You're 4th"]]) {
+    data.personal.movement=movement;assert.ok(phone(data).includes(line.replaceAll("'",'&#x27;')),line)
   }
   data.question.selected=0
   let html=phone(data);assert.match(html,/>Correct</);assert.doesNotMatch(html,/Your answer|Second|Show answer/)
@@ -221,12 +229,12 @@ test('all fact kinds share their heading across the phone, preview and MC panel;
   const load=Module._load
   Module._load=function(name,...args){if(name==='next/image')return {__esModule:true,default:({priority,...props})=>React.createElement('img',props)};return load.call(this,name,...args)}
   try {
-    const {RoomFacts}=require('./RoomCards.tsx'),{RoomPhonePreview}=require('./RoomPhonePreview.tsx'),{PresentationView}=require('./PresentationView.tsx')
+    const {RoomFacts}=require('./RoomCards.tsx'),{OnPhonesNow}=require('./OnPhonesNow.tsx'),{PresentationView}=require('./PresentationView.tsx')
     const headings={department:'What a department!',toughest:'Quite tough!',perfect:'Still perfect',close:'Neck and neck',climber:'Big climb',streak:'On a roll',fastest:'Lightning fast',trend_up:'Warming up',trend_down:'Getting tougher',stakes:'All to play for'}
     const data=game()
     for(const [kind,heading]of Object.entries(headings)) {
       data.room.facts=[{kind,text:'The chosen fact'},{kind:'stakes',text:'Must stay hidden'}]
-      for(const element of [React.createElement(RoomFacts,{room:data.room}),React.createElement(RoomPhonePreview,{room:data.room,now:t+21000,sentAt:null,receivedAt:null}),React.createElement(PresentationView,{room:data.room,now:t+21000,joinUrl:''})]) {
+      for(const element of [React.createElement(RoomFacts,{room:data.room}),React.createElement(OnPhonesNow,{room:data.room,now:t+21000,origin:'',joinAddress:'/orientation'}),React.createElement(PresentationView,{room:data.room,now:t+21000,joinUrl:''})]) {
         const html=renderToStaticMarkup(element);assert.ok(html.includes(heading),kind);assert.match(html,/The chosen fact/);assert.doesNotMatch(html,/Must stay hidden/)
       }
     }
@@ -307,17 +315,77 @@ test('the operator timer and the main button count down to the same unlock throu
     assert.match(render(data.room,t+21000),/<strong>Just off the podium<\/strong>/)
   } finally {Module._load=load}
 }))
-test('the phone sound button names its state in visible text and is absent when no sound can follow',async()=>fixture(()=>{
+test('the phone sound button names its action in visible text and is absent when no sound can follow',async()=>fixture(()=>{
   const {PhoneHeader}=require('./PhoneHeader.tsx'), toggle=()=>{}
   const render=sound=>renderToStaticMarkup(React.createElement(PhoneHeader,{number:3,remaining:9000,sound}))
-  for(const [muted,text] of [[false,'Sound on'],[true,'Sound off']]) {
+  for(const [muted,text] of [[false,'Mute'],[true,'Unmute']]) {
     const html=render({muted,available:true,toggle}), button=html.match(/<button[\s\S]*?<\/button>/)?.[0]
     assert.ok(button,text);assert.ok(button.includes(`<span>${text}</span>`),text);assert.match(button,/type="button"/)
     // The visible words are the accessible name; no hidden label or pressed state can disagree with them.
     assert.doesNotMatch(button,/aria-label|aria-pressed|disabled/)
-    assert.match(html,/data-sound=""/)
   }
-  const hidden=render({muted:false,available:false,toggle});assert.doesNotMatch(hidden,/<button/);assert.match(hidden,/data-sound=""/)
+  const hidden=render({muted:false,available:false,toggle});assert.doesNotMatch(hidden,/<button/)
   const none=render(undefined);assert.doesNotMatch(none,/<button|data-sound/)
   assert.match(none,/Question 3 of 15/);assert.match(none,/>9 s</)
+}))
+
+test('standings animate from previous positions with one CSS offset and pin only a player outside the top ten',async()=>fixture(()=>{
+  const data=game();data.question.number=data.room.question.number=5
+  data.me.position=34;data.personal.movement=6
+  data.room.top=[{name:'A',position:1,score:5,movement:1},{name:'B',position:2,score:4,movement:1},{name:'C',position:3,score:4,movement:-2},{name:'D',position:4,score:3,movement:10}]
+  let html=phone(data)
+  const offsets=[...html.matchAll(/style="--orientation-row-from:([^"]+)"/g)].map(match=>match[1])
+  assert.deepEqual(offsets,['44px','44px','-88px','44px'])
+  assert.match(html,/data-new="true"/);assert.match(html,/orientation-pinned-player/);assert.match(html,/aria-label="Up 6"/)
+  assert.match(html,/Amara Okafor<small> · You/)
+  data.me.position=4;data.room.top[3].isMe=true;data.room.top[3].name=data.me.name
+  html=phone(data);assert.doesNotMatch(html,/orientation-pinned-player/);assert.match(html,/data-me="true"/)
+  data.room.bigScreen=true;assert.doesNotMatch(phone(data),/Look at the screen/)
+  data.question.number=data.room.question.number=15;assert.doesNotMatch(phone(data),/Look at the screen/)
+  const css=fs.readFileSync('styles/orientation-phone.css','utf8')
+  assert.match(css,/650ms cubic-bezier\(0.2,0,0,1\) 400ms backwards/)
+  assert.match(css,/200ms ease-out 1050ms backwards/)
+  assert.match(css,/@media \(prefers-reduced-motion:reduce\)/)
+  assert.doesNotMatch(fs.readFileSync('components/orientation/Leaderboard.tsx','utf8'),/setTimeout|setInterval|getBoundingClientRect/)
+}))
+test('the lobby alone offers the sound test when available; answer tiles use letters with explicit result marks',async()=>fixture(()=>{
+  const {EventPhone}=require('./EventPhone.tsx'),data=game()
+  const render=(available=true)=>renderToStaticMarkup(React.createElement(EventPhone,{data,sentAt:null,receivedAt:null,selected:null,pending:false,uncertain:false,disconnected:false,notice:'',onAnswer(){},onRate(){},sound:{available,muted:false,toggle(){},test(){}}}))
+  data.phase=data.room.phase='lobby'
+  assert.match(render(),/Test sound/);assert.match(render(),/Turn your volume up and silent mode off/)
+  assert.doesNotMatch(render(false),/Test sound/)
+  data.phase=data.room.phase='live';assert.doesNotMatch(render(),/Test sound/)
+  const {QuestionTiles}=require('./QuestionTiles.tsx')
+  let html=renderToStaticMarkup(React.createElement(QuestionTiles,{options:['First','Second'],selected:1,correct:null}))
+  assert.match(html,/Locked in/);assert.match(html,/lucide-lock/);assert.doesNotMatch(html,/data-option|lucide-(triangle|diamond|square|circle)\b/)
+  html=renderToStaticMarkup(React.createElement(QuestionTiles,{options:['First','Second'],selected:1,correct:0,relevantOnly:true}))
+  assert.match(html,/Correct answer/);assert.match(html,/Your answer/);assert.match(html,/data-mark="correct"/);assert.match(html,/data-mark="incorrect"/)
+}))
+test('Join quiz has the exact leaderboard-only name notice',async()=>fixture(()=>{
+  const {JoinQuiz}=require('./JoinQuiz.tsx')
+  const html=renderToStaticMarkup(React.createElement(JoinQuiz,{firstName:null,pending:false,error:'',onJoin(){}}))
+  assert.match(html,/Your name will appear on the leaderboard\./);assert.doesNotMatch(html,/big screen/)
+}))
+
+test('a rapid answer tap dispatches once and the receipt renders Locked in on the new phone screen',async()=>fixture(async()=>{
+  const load=Module._load,data=game();data.serverNow=data.room.serverNow=at(1000);data.question.correct=data.room.question.correct=null;data.question.selected=null
+  let slots=[],index=0,requests=0,confirm
+  const poll={data,sentAt:1000,receivedAt:1000,error:'',signedOut:false,refresh(){},adopt(){}}
+  const hooks={useState(initial){const i=index++;slots[i]??={value:initial};return [slots[i].value,v=>{slots[i].value=v}]},useRef(value){const i=index++;return slots[i]??={current:value}},useEffect(){},useCallback:fn=>fn}
+  Module._load=function(name,...args){
+    if(name==='react')return {...React,...hooks}
+    if(name==='./useQuizPoll')return {useQuizPoll:()=>poll}
+    if(name==='./useKeepAwake')return {useKeepAwake(){}}
+    if(name==='./usePhoneSound')return {usePhoneSound:()=>({unlock(){},toggle(){},test(){},muted:false,available:true})}
+    if(name==='@/lib/orientation/client')return {quizRequest:()=>{requests++;return new Promise(resolve=>{confirm=resolve})},QuizRequestError:class extends Error{}}
+    return load.call(this,name,...args)
+  }
+  try{
+    const {OrientationPhone}=require('./OrientationPhone.tsx')
+    const render=()=>{index=0;return OrientationPhone({initial:data,eventId:id,token:'rendered-session'})}
+    const first=render();first.props.onAnswer(1);first.props.onAnswer(1);assert.equal(requests,1)
+    confirm({status:'locked',selected:1});await new Promise(resolve=>setImmediate(resolve))
+    const result=render();assert.equal(result.props.selected,1)
+    assert.match(renderToStaticMarkup(result),/Locked in/)
+  }finally{Module._load=load}
 }))

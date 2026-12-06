@@ -2,6 +2,8 @@
 
 import { useRef, useState } from 'react'
 import Link from 'next/link'
+import { CircleCheck, Clock3 } from 'lucide-react'
+import { ordinal } from '@/lib/orientation/personal'
 import { quizRequest, QuizRequestError } from '@/lib/orientation/client'
 import { staffClaimSchema } from '@/lib/orientation/contract'
 import type { StaffClaim } from '@/lib/orientation/contract'
@@ -39,24 +41,23 @@ export function StaffCollection({ event,token }: { event: { id: string; title: s
   }
 
   if (signedOut) return <div className="grid gap-4"><p role="alert">Sign in to continue</p><Link className={quizButton} href="/login?next=/dashboard">Sign in</Link></div>
-  return <div className="grid gap-5" aria-busy={pending}>
+  return <div className="orientation-staff-collection grid gap-4 [&_button]:min-h-[52px] [&_button]:rounded-xl" aria-busy={pending}>
     {(!result || result.status === 'missing') && <form className="grid gap-4" onSubmit={submit => { submit.preventDefault(); void lookup(false) }}>
-      <label className="grid gap-2 font-semibold">Claim code<input ref={input} className={quizInput + ' min-h-16 text-center font-mono !text-2xl uppercase tracking-[.12em]'} value={code} maxLength={80} required autoComplete="off" autoCapitalize="characters" spellCheck={false} disabled={pending} onChange={change => { setCode(change.target.value); setResult(null); setNotice('') }} /></label>
+      <label className="grid gap-1.5 text-sm font-bold">Claim code<input ref={input} className={quizInput + ' orientation-staff-code !min-h-[52px] !text-2xl !font-extrabold tracking-[.18em] tabular-nums uppercase'} value={code} maxLength={80} required autoComplete="off" autoCapitalize="characters" spellCheck={false} disabled={pending} onChange={change => { setCode(change.target.value); setResult(null); setNotice('') }} /></label>
       <button className={quizButton} disabled={pending}>{pending ? 'Checking…' : 'Check code'}</button>
     </form>}
-    {notice && <p role="alert" className="rounded-xl border border-student-border bg-student-warning-surface p-3 text-sm font-semibold">{notice}</p>}
-    {result?.status === 'missing' && <p role="status" className="rounded-xl border border-student-border bg-student-warning-surface p-3 font-semibold">No winner with this code.</p>}
+    {notice && <p role="alert" className="text-sm font-semibold">{notice}</p>}
+    {result?.status === 'missing' && <p role="status" className="font-semibold">No winner with this code.</p>}
     {result?.status === 'ok' && <>
-      <section className="grid gap-3 rounded-xl border border-student-border bg-student-brand-surface p-4" aria-label="Winner">
-        <p className="font-semibold text-student-primary">Position {result.winner.position}</p>
-        <h3 ref={heading} tabIndex={-1} className="break-words text-2xl font-extrabold leading-tight text-student-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-student-focus">{result.winner.name}</h3>
-        <p className="break-words text-xl font-bold text-student-primary">{result.winner.prize}</p>
-        <p role="status" className="font-semibold">{result.winner.collectedAt ? justCollected ? 'Prize collected' : 'Already collected' : 'Not collected'}</p>
+      <section className="orientation-staff-winner grid gap-1 rounded-xl border border-student-border bg-student-surface p-4" aria-label="Winner">
+        <h3 ref={heading} tabIndex={-1} className="break-words text-xl font-extrabold leading-tight text-student-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-student-focus">{result.winner.name}</h3>
+        <p className="break-words text-[15px] font-semibold text-student-text-secondary">{result.winner.prize} · {ordinal(result.winner.position)} place</p>
+        <p role="status" className={'orientation-collection-status mt-1 inline-flex items-center gap-1.5 text-sm font-bold '+(result.winner.collectedAt?'text-student-success':'text-student-text-secondary')} data-collected={Boolean(result.winner.collectedAt)}>{result.winner.collectedAt?<CircleCheck size={18} aria-hidden="true" />:<Clock3 size={18} aria-hidden="true" />}{result.winner.collectedAt ? justCollected ? 'Prize collected' : 'Already collected' : 'Not collected'}</p>
       </section>
-      {!result.winner.collectedAt && (checkingName ? <section className="grid gap-3" aria-label="Check the name">
-        <p className="text-lg font-bold">Does the name on their phone match?</p>
-        <button type="button" className={quizButton} disabled={pending} onClick={() => { void lookup(true) }}>{pending ? 'Marking collected…' : 'Mark collected'}</button>
-        <button type="button" className={quizSecondary} disabled={pending} onClick={() => setCheckingName(false)}>Back</button>
+      {!result.winner.collectedAt && (checkingName ? <section className="orientation-staff-name-check grid grid-cols-2 gap-3" aria-label="Check the name">
+        <p className="col-span-2 text-lg font-bold">Does the name on their phone match?</p>
+        <button type="button" className={quizButton+' col-start-2 row-start-2'} disabled={pending} onClick={() => { void lookup(true) }}>{pending ? 'Marking collected…' : 'Mark collected'}</button>
+        <button type="button" className={quizSecondary+' col-start-1 row-start-2'} disabled={pending} onClick={() => setCheckingName(false)}>Back</button>
       </section> : <button type="button" className={quizButton} onClick={() => setCheckingName(true)}>Check name</button>)}
       <button type="button" className={quizSecondary} disabled={pending} onClick={another}>Check another code</button>
     </>}

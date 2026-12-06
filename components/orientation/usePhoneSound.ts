@@ -27,8 +27,8 @@ export function usePhoneSound(data: PlayerState | null, sentAt: number | null, r
   const unlock = useCallback(() => {
     try {
       engine.current ??= new PhoneAudio(new AudioContext())
-      void engine.current.unlock().catch(() => {})
-    } catch { /* Audio is optional; play and answers stay available. */ }
+      return engine.current.unlock().catch(() => {})
+    } catch { return Promise.resolve() /* Audio is optional; play and answers stay available. */ }
   }, [])
   useEffect(() => {
     try { setMuted(phoneMuted(localStorage)) } catch { /* The mute still works for this visit. */ }
@@ -52,7 +52,21 @@ export function usePhoneSound(data: PlayerState | null, sentAt: number | null, r
     setMuted(value); check()
     try { localStorage.setItem(PHONE_MUTE_KEY, JSON.stringify(value)) } catch { /* The mute still works for this visit. */ }
   }, [check])
+  const test = useCallback(() => {
+    const value = input.current.data
+    if (value?.status !== 'ok' || value.room?.phase !== 'lobby' || !value.room.sound) return
+    // Resume is requested inside this tap. Unmuting and remembering happen before the one test cue.
+    const ready = unlock()
+    input.current = { ...input.current, muted: false }
+    setMuted(false)
+    try { localStorage.setItem(PHONE_MUTE_KEY, 'false') } catch { /* Remembering is optional. */ }
+    engine.current?.mute(false)
+    return ready.then(() => {
+      const latest = input.current
+      if (latest.data?.status === 'ok' && latest.data.room?.phase === 'lobby' && phoneSoundOn({ ...latest, hidden: document.hidden })) engine.current?.play('right')
+    }).catch(() => {})
+  }, [unlock])
   // The button exists only while a sound can follow: the operator's Sound is on and the game has not finished.
   const available = Boolean(room?.sound) && playing
-  return { unlock, toggle, muted, available }
+  return { unlock, toggle, muted, available, test }
 }

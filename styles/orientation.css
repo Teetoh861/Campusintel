@@ -5,9 +5,6 @@
 .orientation-phone-bar { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 16px; border-radius:12px; background:var(--student-primary); color:var(--student-primary-text); font-variant-numeric:tabular-nums; }
 .orientation-tiles { display:grid; gap:12px; }
 .orientation-tile { --option-bg:var(--student-primary); display:flex; position:relative; align-items:center; gap:12px; width:100%; min-height:68px; margin:0; padding:16px; border:2px solid transparent; border-radius:12px; background:var(--option-bg); color:var(--student-primary-text); text-align:left; font-size:18px; font-weight:600; line-height:1.35; overflow-wrap:anywhere; }
-.orientation-tile[data-option="1"] { --option-bg:var(--student-link); }
-.orientation-tile[data-option="2"] { --option-bg:var(--ci-accent-600); }
-.orientation-tile[data-option="3"] { --option-bg:var(--student-navigation-deep); }
 .orientation-tile:disabled { cursor:default; opacity:1; }
 .orientation-tile:focus-visible { outline:3px solid var(--student-focus); outline-offset:3px; }
 .orientation-tile[data-picked="true"]:not([data-mark]) { border-color:var(--student-primary-text); box-shadow:0 0 0 2px var(--student-primary); }
