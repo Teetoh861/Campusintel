@@ -265,23 +265,31 @@ select pg_temp.setup(15,1);
 update private.orientation_events set phase='lobby',current_round=null,starts_at=null,prizes='["Book voucher"]' where id=(select event_id from fixture);
 delete from private.orientation_rounds where event_id=(select event_id from fixture);
 insert into private.orientation_questions(event_id,ordinal,category,spare,prompt,options,correct)
-  select event_id,16,'general',true,'Local timing spare','["First","Second"]',0 from fixture;
+  select event_id,n,'general',true,'Local timing spare ' || n,'["First","Second"]',0
+    from fixture cross join generate_series(16,17) n;
 create temporary table commands(action text,before_at timestamptz,after_at timestamptz,result jsonb);
-create function pg_temp.command(p_action text) returns void language plpgsql as $$
+create function pg_temp.command(p_action text,p_label text default null) returns void language plpgsql as $$
 declare ev uuid:=(select event_id from fixture); previous uuid; started timestamptz; result jsonb;
 begin
   select current_round into previous from private.orientation_events where id=ev;
   started:=clock_timestamp();
   result:=public.orientation_host_command(ev,p_action,previous);
-  insert into commands values(p_action,started,clock_timestamp(),result);
+  insert into commands values(coalesce(p_label,p_action),started,clock_timestamp(),result);
 end $$;
 select pg_temp.command('start');
 select is((select r.opens_at from private.orientation_events e join private.orientation_rounds r on r.id=e.current_round where e.id=(select event_id from fixture)),
   (select starts_at from private.orientation_events where id=(select event_id from fixture)),'question 1 opens exactly when the start countdown ends');
 select is((select starts_at-started_at from private.orientation_events where id=(select event_id from fixture)),interval '10 seconds','the start countdown remains ten seconds');
-select pg_temp.command('skip');
+select pg_temp.command('skip','skip-countdown');
+select ok(after_at+interval '3 seconds'<(result->>'startsAt')::timestamptz,
+  'the countdown skip runs more than three seconds before starts_at') from commands where action='skip-countdown';
+select is((result->>'opensAt')::timestamptz,(result->>'startsAt')::timestamptz,
+  'a skip during the start countdown opens the spare exactly at starts_at') from commands where action='skip-countdown';
+-- Advance beyond the countdown without sleeping; later commands keep their three-second lead-in.
+update private.orientation_events set starts_at=clock_timestamp()-interval '1 minute' where id=(select event_id from fixture);
+select pg_temp.command('skip','skip-after-countdown');
 select ok((result->>'opensAt')::timestamptz between before_at+interval '3 seconds' and after_at+interval '3 seconds',
-  'skip opens its question three seconds after the command, even during the start countdown') from commands where action='skip';
+  'a skip after the countdown opens its spare three seconds after the command') from commands where action='skip-after-countdown';
 with moment as (select clock_timestamp() as at) update private.orientation_rounds r set opens_at=moment.at-interval '16 seconds',
   closes_at=moment.at-interval '1 second' from moment where r.id=(select current_round from private.orientation_events where id=(select event_id from fixture));
 select is(public.orientation_host_command((select event_id from fixture),'next',(select current_round from private.orientation_events where id=(select event_id from fixture)))->>'status',

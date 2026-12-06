@@ -403,7 +403,7 @@ begin
       e.starts_at := at_time + interval '10 seconds';
       update private.orientation_events set started_at = at_time,starts_at = e.starts_at where id = e.id;
     end if;
-    opening := case when p_action = 'start' then e.starts_at else at_time + interval '3 seconds' end;
+    opening := case when p_action = 'start' then e.starts_at else greatest(at_time + interval '3 seconds', e.starts_at) end;
     insert into private.orientation_rounds(event_id,question_id,number,opens_at,closes_at)
       values(e.id,next_q,next_number,opening,opening + interval '15 seconds') returning id into next_round;
     update private.orientation_events set phase = 'live',current_round = next_round where id = e.id;

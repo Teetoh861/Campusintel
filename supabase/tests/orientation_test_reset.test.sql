@@ -18,7 +18,7 @@ select throws_ok($$update private.orientation_settings set reset_allowed = null$
 -- authorized opening/reset-cache changes and reset guard; every other byte must still match.
 select is(md5(replace(replace(replace((select prosrc from pg_proc where oid =
   'public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
-  $new_opening$    opening := case when p_action = 'start' then e.starts_at else at_time + interval '3 seconds' end;$new_opening$,
+  $new_opening$    opening := case when p_action = 'start' then e.starts_at else greatest(at_time + interval '3 seconds', e.starts_at) end;$new_opening$,
   $old_opening$    opening := greatest(at_time,e.starts_at) + interval '4 seconds';$old_opening$),
   $new_cleanup$      big_screen = false,sound = true,finalized_at = null,department_board = null,
       podium = null,final_top = null,public_winners = null,ratings_summary = null,
