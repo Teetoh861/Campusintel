@@ -11,8 +11,7 @@ import { EventPhone } from './EventPhone'
 import { useKeepAwake } from './useKeepAwake'
 import { usePhoneSound } from './usePhoneSound'
 import { JoinQuiz } from './JoinQuiz'
-import { StartCountdown } from './StartCountdown'
-import { PhoneQuestion } from './PhoneQuestion'
+import { PhoneQuestion, LegacyCountdown } from './PhoneQuestion'
 import { Leaders, Claim, SignedOut, quizButton, quizSecondary } from './parts'
 
 /** Phone-complete game. Only validated private projections are adopted; receipts stay bound to their round. */
@@ -63,7 +62,8 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
     } catch (failure) {
       if (failure instanceof QuizRequestError && failure.signedOut) setAuthLost(true)
       else if (current.current === q.id) setChoice({ questionId: q.id,option: nextOption,uncertain: true })
-    } finally { lock.current = false; setPending(false); poll.refresh() }
+    // No extra poll: the receipt shows at once and the next regular poll carries the answer.
+    } finally { lock.current = false; setPending(false) }
   }
   async function rate(rating: Rating) {
     if(lock.current || poll.data?.status!=='ok') return
@@ -96,7 +96,7 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
       {data.drawPending && <p role="status">The host is drawing for the prizes.</p>}
       <Claim me={data.me} /><Leaders rows={data.top} />
       <Link className={quizSecondary} href="/dashboard">Continue to CampusIntell</Link>
-    </> : data.phase === 'live' && !q ? <StartCountdown startsAt={data.startsAt} serverNow={data.serverNow} receivedAt={poll.receivedAt} /> : data.phase === 'lobby' || !q ? <>
+    </> : data.phase === 'live' && !q ? <LegacyCountdown startsAt={data.startsAt} serverNow={data.serverNow} receivedAt={poll.receivedAt} /> : data.phase === 'lobby' || !q ? <>
       <h1 className="text-2xl font-bold">You’re in</h1><p className="break-words text-lg font-semibold">{data.me.name}</p>
       <p>Waiting for the host.</p><p className="flex items-center gap-2 text-student-text-secondary"><Users size={20} aria-hidden="true" />{data.joined} joined</p>
     </> : result ? <>

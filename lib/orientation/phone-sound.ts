@@ -1,5 +1,5 @@
 import type { PlayerState } from './contract'
-import { eventStage } from './event-flow'
+import { eventStage, nextChangeAt, timeline } from './event-flow'
 
 export const PHONE_MUTE_KEY = 'orientation-phone-muted'
 /** Events that count as a tap or key press on a phone. A touch pointerdown or touchstart never does, so neither is listed. */
@@ -21,15 +21,25 @@ export function phoneMuted(storage: Pick<Storage, 'getItem'> | null): boolean {
 /** Only the present second or newly marked answer can sound; never schedule a backlog. */
 export function phoneCues(data: PlayerState | null, now: number, selected: number | null, choosing: boolean, latency = 0): PhoneCue[] {
   if (data?.status !== 'ok' || !data.room || !data.question || data.room.phase !== 'live') return []
-  const q = data.question, stage = eventStage(data.room, now), prefix = data.eventId + ':' + q.id
+  const q = data.question, t = timeline(data.room), stage = eventStage(data.room, now), prefix = data.eventId + ':' + q.id
+  if (t.closesAt === null) return []
   if (stage === 'answering' && q.correct === null && selected === null && !choosing) {
-    const seconds = Math.ceil((Date.parse(q.closesAt) - now - Math.max(0, latency)) / 1000)
+    const seconds = Math.ceil((t.closesAt - now - Math.max(0, latency)) / 1000)
     if (seconds > 0) return [{ key: prefix + ':tick:' + seconds, kind: seconds <= URGENT_SECONDS ? 'urgent' : 'tick' }]
   }
-  if (stage === 'answer' && q.correct !== null && Date.parse(data.serverNow) >= Date.parse(q.closesAt)) {
+  if (stage === 'answer' && q.correct !== null && t.serverNow >= t.closesAt) {
     return [{ key: prefix + ':result', kind: selected === q.correct ? 'right' : 'not-right' }]
   }
   return []
+}
+
+/** Milliseconds until the next moment a cue can fall due on this phone's clock, or null until the next reply. */
+export function phoneSoundDelay(input: Pick<PhoneSoundInput, 'data' | 'sentAt' | 'receivedAt'>, monotonicNow: number): number | null {
+  if (input.data?.status !== 'ok' || !input.data.room || input.receivedAt === null || input.data.room.phase !== 'live') return null
+  const room = input.data.room, now = timeline(room).serverNow + Math.max(0, monotonicNow - input.receivedAt)
+  const latency = input.sentAt === null ? 0 : Math.max(0, input.receivedAt - input.sentAt)
+  const due = nextChangeAt(room, now, { latency })
+  return due === null ? null : Math.max(0, due - now) + 1
 }
 
 /** The operator's Sound switch, the device mute and a hidden page each silence this phone. */
@@ -42,8 +52,8 @@ export function phoneSoundOn(input: PhoneSoundInput): boolean {
  * round-trip charge as the phone's timer. Every due cue is consumed, so silenced cues never replay; only audible ones return.
  */
 export function audibleCues(input: PhoneSoundInput, monotonicNow: number, ledger: PhoneCueLedger): PhoneCue[] {
-  if (input.data?.status !== 'ok' || input.receivedAt === null) return []
-  const now = Date.parse(input.data.serverNow) + Math.max(0, monotonicNow - input.receivedAt)
+  if (input.data?.status !== 'ok' || !input.data.room || input.receivedAt === null) return []
+  const now = timeline(input.data.room).serverNow + Math.max(0, monotonicNow - input.receivedAt)
   const latency = input.sentAt === null ? 0 : Math.max(0, input.receivedAt - input.sentAt)
   const audible = phoneSoundOn(input), cues: PhoneCue[] = []
   for (const cue of phoneCues(input.data, now, input.selected, input.choosing, latency)) if (ledger.take(cue.key) && audible) cues.push(cue)

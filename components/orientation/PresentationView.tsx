@@ -1,21 +1,21 @@
 import Image from 'next/image'
 import type { Room } from '@/lib/orientation/contract'
-import { ANSWERING_MS, DEPARTMENT_MS, PODIUM_STEP_MS, WINNERS_PAGE_MS, WINNERS_PER_PAGE } from '@/lib/orientation/contract'
-import { eventStage } from '@/lib/orientation/event-flow'
+import { ANSWERING_MS, WINNERS_PAGE_MS, WINNERS_PER_PAGE } from '@/lib/orientation/contract'
+import { eventStage, finaleAt, timeline } from '@/lib/orientation/event-flow'
 import { quizQrPath } from '@/lib/orientation/qr'
 import { QuestionTiles } from './QuestionTiles'
-import { RoomAnswer, RoomFacts, RoomFinale, RoomTop } from './RoomCards'
+import { RoomAnswer, RoomFinale, RoomStats, RoomTop } from './RoomCards'
 /** Everything here comes from the room-only projection. No operator or player records are accepted. */
 export function PresentationView({room,now,joinUrl}: {room: Room; now: number; joinUrl: string}) {
-  const stage=eventStage(room,now), q=room.question
+  const stage=eventStage(room,now), q=room.question, t=timeline(room)
   const qr=room.pin && joinUrl?quizQrPath(joinUrl+'#pin='+room.pin):null
-  const startLeft=room.startsAt?Math.ceil(Math.max(0,Date.parse(room.startsAt)-now)/1000):0
-  const readyLeft=q?Math.ceil(Math.max(0,Date.parse(q.opensAt)-now)/1000):0
-  const answerLeft=q?Math.ceil(Math.max(0,Date.parse(q.closesAt)-now)/1000):0
+  const left=(target: number|null)=>target===null?0:Math.ceil(Math.max(0,target-now)/1000)
+  const startLeft=left(t.startsAt), readyLeft=left(t.opensAt), answerLeft=left(t.closesAt)
   const question=stage==='ready'||stage==='answering'||stage==='answer'
+  const finale=t.finalizedAt!==null && (room.phase==='ended'||room.phase==='off')?finaleAt(room,now):null
   const pages=Math.max(1,Math.ceil(room.winners.length/WINNERS_PER_PAGE))
-  const winnersAt=Date.parse(room.finalizedAt??room.serverNow)+PODIUM_STEP_MS*3+DEPARTMENT_MS
-  const page=Math.floor(Math.max(0,now-winnersAt)/WINNERS_PAGE_MS)%pages
+  // Prize winners pages turn every WINNERS_PAGE_MS from the moment that page starts.
+  const page=finale?.stage==='winners'?Math.floor(Math.max(0,now-(finale.endsAt-WINNERS_PAGE_MS))/WINNERS_PAGE_MS)%pages:0
   return <div className="orientation-hall" data-stage={stage}>
     <header className="orientation-hall-header"><span className="orientation-hall-brand"><Image src="/brand/campusintell-mark.png" alt="" width={60} height={60} priority /><b>CampusIntell</b></span>
       {room.kind==='practice' && <strong>Practice</strong>}
@@ -31,9 +31,9 @@ export function PresentationView({room,now,joinUrl}: {room: Room; now: number; j
           <span role="timer">{stage==='ready'?`Get ready · ${readyLeft} s`:stage==='answering'?`${answerLeft} s`:'Answer shown'}</span></div>
         <h1 data-length={q.prompt.length>190?'long':q.prompt.length>85?'medium':'short'}>{q.prompt}</h1>
         {stage==='ready'?<p className="orientation-ready-number" role="timer">{readyLeft}</p>:<QuestionTiles options={q.options} correct={stage==='answer'?q.correct:null} counts={stage==='answer'?q.counts:null} />}
-        <footer className="orientation-hall-question-footer">{stage==='answer' && q.correct!==null?<RoomAnswer room={room}/>:<><p>{q.answered} of {q.players} answered</p><div className="orientation-time-track"><span style={{width:Math.max(0,Math.min(100,(Date.parse(q.closesAt)-now)/ANSWERING_MS*100))+'%'}} /></div></>}</footer>
-      </section>:stage==='facts'?<RoomFacts room={room}/>:stage==='top'||stage==='final-top'?<RoomTop room={room} final={stage==='final-top'}/>
+        <footer className="orientation-hall-question-footer">{stage==='answer' && q.correct!==null?<RoomAnswer room={room}/>:<><p>{q.answered} of {q.players} answered</p><div className="orientation-time-track"><span style={{transform:`scaleX(${t.closesAt===null?0:Math.max(0,Math.min(1,(t.closesAt-now)/ANSWERING_MS))})`}} /></div></>}</footer>
+      </section>:stage==='stats'?<RoomStats room={room}/>:stage==='top'||stage==='final-top'?<RoomTop room={room} final={stage==='final-top'}/>
         :stage==='off'?<section className="orientation-finale"><h1>The quiz has ended</h1></section>
-        :<RoomFinale room={room} stage={stage} page={page}/>}
+        :<RoomFinale room={room} stage={stage} index={finale?.index??0} page={page}/>}
   </div>
 }

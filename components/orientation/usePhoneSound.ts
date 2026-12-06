@@ -1,10 +1,8 @@
 'use client'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { PlayerState } from '@/lib/orientation/contract'
-import { PHONE_MUTE_KEY, PHONE_UNLOCK_EVENTS, PhoneAudio, PhoneCueLedger, audibleCues, phoneMuted, phoneSoundOn } from '@/lib/orientation/phone-sound'
+import { PHONE_MUTE_KEY, PHONE_UNLOCK_EVENTS, PhoneAudio, PhoneCueLedger, audibleCues, phoneMuted, phoneSoundDelay, phoneSoundOn } from '@/lib/orientation/phone-sound'
 
-/** How often a phone checks its own clock for a due cue, so a tick lands within this of its second. */
-export const PHONE_SOUND_CHECK_MS = 50
 const UNLOCK_OPTIONS: AddEventListenerOptions = { capture: true, passive: true }
 
 /**
@@ -34,15 +32,24 @@ export function usePhoneSound(data: PlayerState | null, sentAt: number | null, r
     try { setMuted(phoneMuted(localStorage)) } catch { /* The mute still works for this visit. */ }
     return () => { void engine.current?.context.close().catch(() => {}); engine.current = null }
   }, [])
-  // A new reply, answer or mute is checked at once; between replies the phone's own clock is checked.
-  useEffect(() => { check() }, [check, data, sentAt, receivedAt, selected, choosing, muted])
+  // A new reply, answer or mute is checked at once. Between replies one timeout wakes the phone at the next moment a cue
+  // can fall due (a shown second or a stage change), so nothing runs in between.
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout> | undefined
+    const run = () => {
+      check()
+      const delay = playing ? phoneSoundDelay(input.current, performance.now()) : null
+      timer = delay === null ? undefined : setTimeout(run, delay)
+    }
+    run()
+    return () => clearTimeout(timer)
+  }, [check, playing, data, sentAt, receivedAt, selected, choosing, muted])
   useEffect(() => {
     if (!playing) return
-    const timer = setInterval(check, PHONE_SOUND_CHECK_MS)
     document.addEventListener('visibilitychange', check)
     for (const name of PHONE_UNLOCK_EVENTS) document.addEventListener(name, unlock, UNLOCK_OPTIONS)
     return () => {
-      clearInterval(timer); document.removeEventListener('visibilitychange', check)
+      document.removeEventListener('visibilitychange', check)
       for (const name of PHONE_UNLOCK_EVENTS) document.removeEventListener(name, unlock, UNLOCK_OPTIONS)
     }
   }, [playing, check, unlock])

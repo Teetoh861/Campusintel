@@ -44,7 +44,7 @@ function hostFixture(initial,run) {return fixture(async()=>{
       return {data:state.data,error:'',signedOut:false,receivedAt:null,refresh(){state.refreshes++},adopt(...args){state.adopted.push(args)}}
     }}
     if(name==='@/lib/orientation/client')return {quizRequest:async(...args)=>{state.requests.push(args);return state.reply}}
-    if(name==='./useEventClock')return {useEventClock:()=>t+35000}
+    if(name==='./useEventClock')return {useEventClock:()=>state.now??t+35000}
     if(name==='./OperatorPlay')return {OperatorPlay:({data})=>React.createElement('main',null,data.title)}
     return load.call(this,name,...args)
   }
@@ -124,27 +124,40 @@ test('MC switch hides and restores the line; live views never read the host ques
   state.mc=true;assert.match(render(),/aria-label="MC line"/)
 },{fakeMC:true}))
 test('room card never marks a correct answer before both the close and the room reveal, then shows counts and fastest',()=>fixture(()=>{
-  const {OnPhonesNow}=require('./OnPhonesNow.tsx'),r=room()
-  const render=now=>renderToStaticMarkup(React.createElement(OnPhonesNow,{room:r,now,origin:'http://localhost:3000',joinAddress:'localhost:3000/orientation'}))
-  assert.doesNotMatch(render(t+1000),/Correct answer|Fastest correct|214<\/strong>/)
-  r.question.correct=null;assert.doesNotMatch(render(t+17000),/Correct answer|Fastest correct/)
-  r.question.correct=0;r.serverNow=at(14999);assert.doesNotMatch(render(t+17000),/Correct answer|Fastest correct/)
-  r.serverNow=at(15000);let html=render(t+17000)
-  for(const line of ['Correct answer','214','294 of 300 answered','Fastest correct: Ada, 2.1 s'])assert.ok(html.includes(line),line)
-  r.phase='lobby';assert.match(render(t),/Scan to join/);assert.match(render(t),/localhost:3000\/orientation/)
-  r.phase='ended';r.finalizedAt=at(0);assert.doesNotMatch(render(t),/Scan to join| · You/)
+  const {OnPhonesNow}=require('./OnPhonesNow.tsx')
+  // Every poll brings a new room, so each case builds its own.
+  const render=(r,now)=>renderToStaticMarkup(React.createElement(OnPhonesNow,{room:r,now,origin:'http://localhost:3000',joinAddress:'localhost:3000/orientation'}))
+  const question=changes=>({...room().question,...changes})
+  assert.doesNotMatch(render(room(),t+1000),/Correct answer|Fastest correct|214<\/strong>/)
+  assert.doesNotMatch(render(room({question:question({correct:null})}),t+17000),/Correct answer|Fastest correct/)
+  assert.doesNotMatch(render(room({serverNow:at(14999)}),t+17000),/Correct answer|Fastest correct/,'a reply from before the close')
+  let html=render(room({serverNow:at(15000)}),t+17000)
+  for(const line of ['Correct answer','214','294 of 300 answered','Fastest correct: Ada, 2.1 s',' · Answer for question 6'])assert.ok(html.includes(line),line)
+  assert.equal(html.match(/aria-label="Not correct"/g)?.length,3,'the laptop marks every wrong option')
+  html=render(room({serverNow:at(18000)}),t+18000);assert.match(html,/As it stands/);assert.match(html,/class="orientation-room-stage orientation-show"/)
+  assert.match(render(room({phase:'lobby'}),t),/Scan to join/);assert.match(render(room({phase:'lobby'}),t),/localhost:3000\/orientation/)
+  assert.doesNotMatch(render(room({phase:'ended',finalizedAt:at(0)}),t),/Scan to join| · You/)
 }))
-test('main button keeps its next-action label while locked, with the existing unlock deadline and confirmations',()=>fixture(()=>{
+test('main button keeps its next-action label while locked; the timer counts what the phones show and the unlock has its own line',()=>fixture(()=>{
   const {OperatorPlay}=require('./OperatorPlay.tsx')
   const render=(r,now,extra={})=>renderToStaticMarkup(React.createElement(OperatorPlay,{...props(r,now),...extra}))
   let html=render(room(),t+17500)
   assert.match(html,/disabled=""[^>]*>Next question \(7 of 15\)<\/button>/)
-  assert.match(html,/Unlocks in 9 s\./);assert.match(html,/role="timer">9 s/)
+  assert.match(html,/Unlocks in 9 s\./);assert.match(html,/role="timer">1 s/);assert.match(html,/Then As it stands for 8 s/)
+  html=render(room({serverNow:at(18000)}),t+18000);assert.match(html,/role="timer">8 s/);assert.match(html,/Unlocks in 8 s\./)
   html=render(room(),t+26000);assert.match(html,/data-orientation-next="true"/);assert.doesNotMatch(html,/Unlocks in/)
   html=render(room({phase:'lobby'}),t);assert.match(html,/>Start quiz<\/button>/)
   html=render(room({phase:'lobby'}),t,{finalizeBlocked:true});assert.match(html,/disabled=""[^>]*>Start quiz/)
+  // Question 1 opens as the countdown ends, with no Get ready before it.
   html=render(room({question:null,startsAt:at(10000),serverNow:at(1000)}),t+1000)
-  assert.match(html,/disabled=""[^>]*>Next question \(2 of 15\)<\/button>/);assert.doesNotMatch(html,/>Start quiz<\/button>/)
+  assert.match(html,/disabled=""[^>]*>Next question \(2 of 15\)<\/button>/);assert.doesNotMatch(html,/>Start quiz<\/button>|Get ready/)
+  assert.match(html,/Then question 1 for 15 s/);assert.match(html,/role="timer">9 s/)
+  // After question 15 nothing is pressed: the laptop ends the quiz by itself, and offers the button only if that fails twice.
+  const last=room({question:{...room().question,number:15},serverNow:at(18000)})
+  html=render(last,t+18000);assert.match(html,/Then the quiz ends by itself\./);assert.doesNotMatch(html,/<button[^>]*>(End quiz|Next question)/)
+  html=render(last,t+23000,{finishing:'auto'});assert.match(html,/Ending the quiz…/);assert.doesNotMatch(html,/>End quiz<\/button>/)
+  html=render(last,t+23000,{finishing:'auto',finalizeBlocked:true});assert.match(html,/Save or discard the prize changes, then the quiz ends\./)
+  html=render(last,t+23000,{finishing:'stuck'});assert.match(html,/The quiz did not end by itself\./);assert.match(html,/>End quiz<\/button>/)
   const {OperatorSwitches}=require('./OperatorSwitches.tsx'),calls=[]
   const tree=OperatorSwitches({room:room(),disabled:false,mc:true,toggleMC(){},onCommand:action=>calls.push(action)})
   const confirms=elementNodes(tree).filter(n=>n.type?.name==='ConfirmAction')
@@ -189,11 +202,18 @@ test('Square version and setup View/Edit share a navy, bold, un-underlined 44px 
   assert.match(rule,/min-height:\s*44px\s*;/)
   assert.doesNotMatch(rule,/text-decoration:\s*underline|text-underline-offset/)
 })
-test('finale replaces the button with all steps and public podium names',()=>fixture(()=>{
-  const {OperatorPlay}=require('./OperatorPlay.tsx'),r=room({phase:'ended',finalizedAt:at(0)})
-  const html=renderToStaticMarkup(React.createElement(OperatorPlay,props(r,t+11000)))
-  for(const text of ['3rd place','2nd place','1st place','Top departments','Prize winners','Each phone shows its own result','Nothing to press.'])assert.ok(html.includes(text),text)
-  assert.match(html,/aria-current="step"/);assert.doesNotMatch(html,/>End quiz<\/button>|>Quiz ended<\/button>|K7P/)
+test('the finale side card lists every step with its time while the panel shows the public pages; nothing is pressed',()=>fixture(()=>{
+  const {OperatorPlay}=require('./OperatorPlay.tsx')
+  const render=(r,now)=>renderToStaticMarkup(React.createElement(OperatorPlay,props(r,now)))
+  let html=render(room({phase:'ended',finalizedAt:at(0)}),t+9000)
+  for(const text of ['Finale','The quiz ended by itself. The finale plays on every phone. Prize collection opens when it ends.','Final standings','Top departments','Prize winners','Each phone shows its own result','1st place','Ada'])assert.ok(html.includes(text),text)
+  assert.match(html,/<li data-current="true" aria-current="step"><span class="orientation-step-square" aria-hidden="true"><\/span><span>Podium<\/span><small role="timer">3 s<\/small>/)
+  assert.match(html,/<span>Top departments<\/span><small>8 s<\/small>/);assert.match(html,/<span>Prize winners<\/span><small>10 s<\/small>/)
+  assert.doesNotMatch(html,/Quiz stats|<button[^>]*>(End quiz|Quiz ended|Start draw)|K7P/)
+  const gameStats=[{kind:'toughest',number:7,percentage:18},{kind:'perfect',count:2},{kind:'streak',name:'Ada',streak:9}]
+  html=render(room({phase:'ended',finalizedAt:at(0),gameStats}),t+9000);assert.match(html,/<span>Quiz stats<\/span><small>3 × 5 s<\/small>/)
+  html=render(room({phase:'ended',finalizedAt:at(0),gameStats}),t+13000)
+  assert.match(html,/<span>Quiz stats<\/span><small role="timer">14 s<\/small>/);assert.match(html,/Quiz stats · 1 of 3/);assert.match(html,/Toughest question/)
 }))
 test('MC preference defaults on, validates optional storage, and writes only its new key',()=>fixture(()=>{
   const load=Module._load,stored=Object.getOwnPropertyDescriptor(globalThis,'localStorage'),writes=[]
@@ -207,3 +227,46 @@ test('MC preference defaults on, validates optional storage, and writes only its
     raw='malformed';effect();assert.equal(useMCLine()[0],true)
   }finally{Module._load=load;if(stored)Object.defineProperty(globalThis,'localStorage',stored);else delete globalThis.localStorage}
 }))
+test('after the finale the host main area is prize collection: the winners, how many collected, no codes, and Switch off',()=>fixture(()=>{
+  const {OperatorPlay}=require('./OperatorPlay.tsx')
+  const winners=[{playerId:'90000000-0000-4000-8000-000000000011',position:1,prize:'Books',name:'Ada',code:'K7P3XM',collectedAt:'2026-12-07T10:20:00Z'},
+    {playerId:'90000000-0000-4000-8000-000000000012',position:2,prize:'Voucher',name:'Tobi',code:'Q2R8ZT',collectedAt:null}]
+  const render=(r,now,extra={})=>{const p=props(r,now);Object.assign(p.data,{winners},extra);return renderToStaticMarkup(React.createElement(OperatorPlay,p))}
+  const ended=room({phase:'ended',finalizedAt:at(0)})
+  let html=render(ended,t+30000)
+  for(const text of ['Prize collection','Type the code on the winner&#x27;s phone.','Prize code','Check code','Winners','1 of 2 collected','Ada','Books','Collected','Tobi','Not yet','When everyone has collected, switch the quiz off.','Switch off quiz'])assert.ok(html.includes(text),text)
+  assert.doesNotMatch(html,/K7P|Q2R|On phones now|Phone sound|aria-label="MC line"|Game PIN|Reset practice quiz/)
+  html=render(ended,t+29999);assert.doesNotMatch(html,/Type the code on the winner/);assert.match(html,/On phones now/);assert.match(html,/Prize collection opens when it ends\./)
+  html=render(room({phase:'off',finalizedAt:at(0)}),t);assert.match(html,/Prize collection/);assert.doesNotMatch(html,/Switch off quiz/)
+  html=render(room({phase:'off',finalizedAt:at(0),kind:'practice'}),t,{resetAllowed:true});assert.match(html,/>Reset practice quiz<\/button>/)
+}))
+test('after question 15 the laptop sends End once when the final standings end, retries once after a failure, then offers the button; Draw follows the same rule',()=>{
+  const timers=[]
+  const due=()=>timers.filter(timer=>!timer.cleared&&!timer.ran)
+  const fire=timer=>{timer.ran=true;timer.fn()}
+  const flush=()=>new Promise(resolve=>setImmediate(resolve))
+  const live=room({question:{...room().question,number:15}})
+  const data={...props(live).data,events:[{id,title:'Orientation quiz',kind:'official',phase:'live'}],eventId:id,title:'Orientation quiz',kind:'official',phase:'live',room:live}
+  return hostFixture(data,async state=>{
+    // Timers are captured only inside this block, so the host's End and its retry are fired by hand.
+    const realSet=global.setTimeout,realClear=global.clearTimeout
+    global.setTimeout=(fn,ms)=>{timers.push({fn,ms,cleared:false});return timers.length}
+    global.clearTimeout=handle=>{if(timers[handle-1])timers[handle-1].cleared=true}
+    try {
+      state.reply={status:'not-ready'}
+      state.now=t+22999;state.settle();assert.equal(due().length,0,'nothing is sent before the final standings end')
+      state.now=t+23000;state.settle()
+      assert.deepEqual(due().map(timer=>timer.ms),[0]);fire(due()[0]);await flush();state.settle()
+      assert.deepEqual(state.requests.map(request=>request[1].action),['end'])
+      assert.equal(state.tree.props.finishing,'auto')
+      assert.deepEqual(due().map(timer=>timer.ms),[2000],'one retry, two seconds later');fire(due()[0]);await flush();state.settle()
+      assert.deepEqual(state.requests.map(request=>request[1].action),['end','end'])
+      assert.equal(due().length,0,'no third try');assert.equal(state.tree.props.finishing,'stuck')
+      // The draw the room asks for next has its own single try and retry.
+      state.data={...data,phase:'ended',room:room({phase:'ended',drawPending:true,question:{...room().question,number:15}})}
+      state.settle();assert.deepEqual(due().map(timer=>timer.ms),[0]);fire(due()[0]);await flush();state.settle()
+      assert.deepEqual(state.requests.map(request=>request[1].action),['end','end','draw'])
+      assert.ok(state.intervals.every(interval=>interval(state.data)===1000),'the host poll keeps its 1 s cadence')
+    } finally {global.setTimeout=realSet;global.clearTimeout=realClear}
+  })
+})

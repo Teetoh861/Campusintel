@@ -1,4 +1,5 @@
-import { eventStage } from './event-flow'
+import { eventStage, timeline } from './event-flow'
+import { GET_READY_MS } from './contract'
 import type { Room } from './contract'
 export type CueKind='countdown'|'open'|'tick'|'urgent'|'time-up'|'everyone'|'reveal'|'swoosh'|'podium-3'|'podium-2'|'podium-1'
 export type Cue={key: string; kind: CueKind}
@@ -22,21 +23,22 @@ export class CueLedger {
 }
 /** Only the currently visible stage emits cues; reconnecting never plays missed stages in a burst. */
 export function stageCues(room: Room,now: number): Cue[] {
-  const stage=eventStage(room,now), q=room.question, prefix=room.eventId+':'+(q?.id??('start:'+room.startsAt)), cues: Cue[]=[]
-  if(stage==='start' && room.startsAt) {
-    const second=Math.ceil((Date.parse(room.startsAt)-now)/1000)
+  const stage=eventStage(room,now), q=room.question, t=timeline(room), prefix=room.eventId+':'+(q?.id??('start:'+room.startsAt)), cues: Cue[]=[]
+  // The start countdown leads straight into question 1; only later questions count down a Get ready.
+  if(stage==='start' && t.startsAt!==null) {
+    const second=Math.ceil((t.startsAt-now)/1000)
     if(second>0 && second<=10) cues.push({key:prefix+':start:'+second,kind:'countdown'})
   }
-  if(stage==='ready' && q) {
-    const second=Math.ceil((Date.parse(q.opensAt)-now)/1000)
-    if(second>0 && second<=4) cues.push({key:prefix+':ready:'+second,kind:'countdown'})
+  if(stage==='ready' && q && t.opensAt!==null) {
+    const second=Math.ceil((t.opensAt-now)/1000)
+    if(second>0 && second<=GET_READY_MS/1000) cues.push({key:prefix+':ready:'+second,kind:'countdown'})
   }
-  if(stage==='answering' && q) {
-    const second=Math.ceil((Date.parse(q.closesAt)-now)/1000)
+  if(stage==='answering' && q && t.closesAt!==null) {
+    const second=Math.ceil((t.closesAt-now)/1000)
     cues.push({key:prefix+':open',kind:'open'},{key:prefix+':tick:'+second,kind:second<=5?'urgent':'tick'})
   }
   if(stage==='answer' && q?.correct!==null && q) cues.push({key:prefix+':close',kind:q.closedEarly?'everyone':'time-up'},{key:prefix+':reveal',kind:'reveal'})
-  if(stage==='facts'||stage==='top'||stage==='final-top') cues.push({key:prefix+':'+stage,kind:'swoosh'})
+  if(stage==='stats'||stage==='top'||stage==='final-top') cues.push({key:prefix+':'+stage,kind:'swoosh'})
   if(stage==='third'||stage==='second'||stage==='first') cues.push({key:room.eventId+':'+room.finalizedAt+':'+stage,kind:stage==='third'?'podium-3':stage==='second'?'podium-2':'podium-1'})
   return cues
 }
