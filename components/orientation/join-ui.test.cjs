@@ -123,22 +123,28 @@ test('one StudentPage provider is shared, never polls signed-out/admin/game page
   assert.equal(tree.props.value,null,'an empty initial reading is safe even with an older chrome fixture')
 },{realProvider:true}))
 
-test('collection flows from code to winner to in-dialog name check, one collection, success and another code',()=>fixture(async f=>{
-  const {StaffCollection}=require('./StaffCollection.tsx'),props={event:{id:event,title:'Orientation quiz'},token:'rendered-session'}
-  f.render(StaffCollection,props);assert.match(f.input().props.className,/orientation-staff-code/)
+test('collection flows from code to the matched winner and its name check, one collection, then an empty field for the next code',()=>fixture(async f=>{
+  const {StaffCollection}=require('./StaffCollection.tsx'),checking=[]
+  const props={event:{id:event,title:'Orientation quiz'},token:'rendered-session',onChecking:value=>checking.push(value)}
+  f.render(StaffCollection,props);assert.match(f.input().props.className,/orientation-staff-code/);assert.match(f.text(),/Prize code/)
   f.input().props.onChange({target:{value:'K7P 3XM'}});f.render(StaffCollection,props)
   f.state.answers.push(winner);f.form().props.onSubmit({preventDefault(){}});await flush();f.render(StaffCollection,props)
-  for(const phrase of ['1st place','Ada Okafor','Book voucher','Not collected'])assert.ok(f.text().includes(phrase))
-  assert.equal(f.nodes().some(n=>n.type==='button'&&text(n)==='Mark collected'),false)
-  f.button('Check name').props.onClick();f.render(StaffCollection,props);assert.match(f.text(),/Does the name on their phone match\?/)
+  for(const phrase of ['Ada Okafor','Book voucher · 1st place','Does the name on their phone match?'])assert.ok(f.text().includes(phrase),phrase)
+  assert.deepEqual(checking.at(-1),winner.winner,'the host winners list shows this winner as being checked')
   f.state.answers.push({...winner,winner:{...winner.winner,collectedAt:'2026-12-07T12:00:00Z'}})
   const mark=f.button('Mark collected');mark.props.onClick();mark.props.onClick();await flush();f.render(StaffCollection,props)
-  assert.match(f.text(),/Prize collected/);assert.equal(f.state.requests.length,2)
+  assert.match(f.text(),/Prize collected/);assert.match(f.text(),/Ada Okafor/);assert.equal(f.state.requests.length,2);assert.equal(checking.at(-1),null)
   assert.deepEqual(f.state.requests.map(r=>r.slice(0,3)),[
     ['/api/orientation/claim',{eventId:event,code:'K7P 3XM',collect:false},'rendered-session'],
     ['/api/orientation/claim',{eventId:event,code:'K7P 3XM',collect:true},'rendered-session'],
   ])
-  f.button('Check another code').props.onClick();f.render(StaffCollection,props);assert.equal(f.input().props.value,'');assert.doesNotMatch(f.text(),/Ada Okafor/)
+  assert.equal(f.input().props.value,'','the field is ready for the next code');assert.equal(f.nodes().some(n=>n.type==='button'&&text(n)==='Mark collected'),false)
+  // Typing the next code clears the last card; Not them clears the match and the code without collecting.
+  f.input().props.onChange({target:{value:'Q2R 8ZT'}});f.render(StaffCollection,props);assert.doesNotMatch(f.text(),/Ada Okafor/)
+  f.state.answers.push({...winner,winner:{...winner.winner,department:'Finance'}});f.form().props.onSubmit({preventDefault(){}});await flush();f.render(StaffCollection,props)
+  assert.match(f.text(),/Book voucher · 1st place · Finance/)
+  f.button('Not them').props.onClick();f.render(StaffCollection,props)
+  assert.equal(f.input().props.value,'');assert.doesNotMatch(f.text(),/Ada Okafor|Mark collected/);assert.equal(f.state.requests.length,3);assert.equal(checking.at(-1),null)
 }))
 
 test('not found, already collected, staff revocation and a failed collection each have a safe explicit state',()=>fixture(async f=>{
@@ -151,10 +157,11 @@ test('not found, already collected, staff revocation and a failed collection eac
     f.reset();f.render(StaffCollection,props);f.input().props.onChange({target:{value:'K7P3XM'}});f.render(StaffCollection,props)
     f.state.answers.push(answer);f.form().props.onSubmit({preventDefault(){}});await flush();f.render(StaffCollection,props)
     assert.ok(f.text().includes(label),label);assert.equal(f.nodes().some(n=>n.type==='button'&&text(n)==='Mark collected'),false)
+    assert.equal(f.input().props.value,'K7P3XM',label)
   }
   f.reset();f.render(StaffCollection,props);f.input().props.onChange({target:{value:'K7P3XM'}});f.render(StaffCollection,props)
   f.state.answers.push(winner);f.form().props.onSubmit({preventDefault(){}});await flush();f.render(StaffCollection,props)
-  f.button('Check name').props.onClick();f.render(StaffCollection,props);f.state.answers.push(Error('offline'));f.button('Mark collected').props.onClick();await flush();f.render(StaffCollection,props)
+  f.state.answers.push(Error('offline'));f.button('Mark collected').props.onClick();await flush();f.render(StaffCollection,props)
   assert.match(f.text(),/Check the code again before handing over the prize/)
   assert.equal(f.nodes().some(n=>n.type==='button'&&text(n)==='Mark collected'),false)
   assert.equal(f.input().props.value,'K7P3XM')
@@ -170,6 +177,8 @@ test('the shared project dialog opens the event task, resets it when closed and 
   f.nodes().find(n=>n.props['data-orientation-collection']!==undefined).props.onKeyDown({stopPropagation(){stopped=true}})
   assert.equal(stopped,true,'modal keys never reach host game shortcuts')
   f.nodes()[0].props.onOpenChange(false);f.render(PrizeCollectionDialog,props);assert.equal(f.nodes().some(n=>n.type?.name==='StaffCollection'),false)
-  const host=fs.readFileSync('components/orientation/HostStaff.tsx','utf8');assert.match(host,/PrizeCollectionDialog/);assert.doesNotMatch(host,/orientation\/collect|Open staff collection page/)
+  // The host collects on its main screen after the finale; its staff section only manages who else can collect.
+  const host=fs.readFileSync('components/orientation/HostStaff.tsx','utf8');assert.doesNotMatch(host,/PrizeCollectionDialog|orientation\/collect|Open staff collection page/)
+  assert.match(fs.readFileSync('components/orientation/HostCollection.tsx','utf8'),/<StaffCollection /)
   assert.match(fs.readFileSync('components/ui/dialog.tsx','utf8'),/bg-black\/80 motion-reduce:!animate-none/)
 }))

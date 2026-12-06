@@ -3,6 +3,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import type { EventCommand, ScreenState } from '@/lib/orientation/contract'
 import { CONTROLS_HIDE_MS, MESSAGES, SCREEN_POLL_MS, screenStateSchema } from '@/lib/orientation/contract'
 import { quizRequest } from '@/lib/orientation/client'
+import { nextChangeAt, timeline } from '@/lib/orientation/event-flow'
 import { useQuizPoll } from './useQuizPoll'
 import { useEventClock } from './useEventClock'
 import { useKeepAwake } from './useKeepAwake'
@@ -16,7 +17,7 @@ const interval=()=>SCREEN_POLL_MS
 export function OrientationScreen({initial,token,eventId}: {initial: ScreenState; token: string; eventId: string|null}) {
   const poll=useQuizPoll(initial,screenStateSchema,'/api/orientation/screen'+(eventId?'?event='+eventId:''),interval)
   const room=poll.data?.room??null, operator=poll.data?.operator??false
-  const now=useEventClock(room?.serverNow,poll.receivedAt)
+  const now=useEventClock(room?timeline(room).serverNow:null,poll.receivedAt,at=>room?nextChangeAt(room,at,{host:true}):null)
   const sound=usePresentationSound(room,now)
   const [entered,setEntered]=useState(false), [resume,setResume]=useState(false), [controls,setControls]=useState(true)
   const [barHeight,setBarHeight]=useState(0), [pending,setPending]=useState(false), [notice,setNotice]=useState(''), [joinUrl,setJoinUrl]=useState('')

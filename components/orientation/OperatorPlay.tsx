@@ -1,12 +1,14 @@
 'use client'
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import type { ReactNode } from 'react'
 import Image from 'next/image'
 import { CircleCheck, Mic, Settings2 } from 'lucide-react'
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog'
 import type { EventCommand, HostState, Room } from '@/lib/orientation/contract'
+import { personalFinalVisible } from '@/lib/orientation/event-flow'
 import { mcLine } from '@/lib/orientation/mc-line'
 import { EventMainAction } from './EventMainAction'
+import { HostCollection } from './HostCollection'
 import { OnPhonesNow } from './OnPhonesNow'
 import { OperatorProgress } from './OperatorProgress'
 import { OperatorSwitches } from './OperatorSwitches'
@@ -15,15 +17,18 @@ import { useMCLine } from './useMCLine'
 import { quizSecondary } from './parts'
 
 /** One coordinated host screen in every selected phase, with setup and results behind one dialog. */
-export function OperatorPlay({ data, room, now, pending, disabled, notice, finalizeBlocked, origin, onCommand, tools }: {
-  data: HostState; room: Room; now: number; pending: boolean; disabled: boolean; notice: string
-  finalizeBlocked: boolean; origin: string; onCommand: (action: EventCommand) => void; tools: ReactNode
+export function OperatorPlay({ data, room, now, token, pending, disabled, notice, finalizeBlocked, finishing = null, origin, onCommand, tools }: {
+  data: HostState; room: Room; now: number; token: string; pending: boolean; disabled: boolean; notice: string
+  finalizeBlocked: boolean; finishing?: 'auto' | 'stuck' | null; origin: string; onCommand: (action: EventCommand) => void; tools: ReactNode
 }) {
   const [mc, toggleMC] = useMCLine(), [setupOpen, setSetupOpen] = useState(false)
   const controls = useEventControls({room,now,disabled,pending,onCommand,finalizeBlocked})
-  const roomView = { ...room, top: room.top.map(row => ({ ...row, isMe: false })) }
+  // The host is not a player: no row is theirs. Rebuilt once per reply, not on every render.
+  const roomView = useMemo(() => ({ ...room, top: room.top.map(row => ({ ...row, isMe: false })) }), [room])
   const joinAddress = origin.replace(/^https?:\/\//, '') + '/orientation'
-  const line = mcLine(roomView, now, joinAddress)
+  // Once the finale has played, the main area is prize collection (also after the quiz is switched off).
+  const collecting = Boolean(room.finalizedAt) && (room.phase === 'ended' || room.phase === 'off') && personalFinalVisible(room, now)
+  const line = collecting ? null : mcLine(roomView, now, joinAddress)
   const switches = <OperatorSwitches room={room} resetAllowed={data.resetAllowed} disabled={disabled || pending || !data.room} mc={mc} toggleMC={toggleMC} onCommand={onCommand} />
   const spareCount = room.phase === 'draft' ? data.questions?.filter(q=>q.spare).length ?? 0 : 0
   const setupRows = room.phase === 'draft' ? [
@@ -36,7 +41,7 @@ export function OperatorPlay({ data, room, now, pending, disabled, notice, final
       <header className="orientation-operator-header">
         <div className="orientation-operator-brand"><Image src="/brand/campusintell-mark.png" width={28} height={28} alt="" /><strong>CampusIntell</strong></div>
         <span className="orientation-operator-title">Orientation quiz host</span>
-        {room.phase !== 'draft' && room.pin && <div className="orientation-operator-pin"><span>Game PIN</span><strong>{room.pin}</strong></div>}
+        {room.phase !== 'draft' && !collecting && room.pin && <div className="orientation-operator-pin"><span>Game PIN</span><strong>{room.pin}</strong></div>}
         <DialogTrigger asChild><button className={quizSecondary}><Settings2 aria-hidden="true" />Quiz setup and results</button></DialogTrigger>
       </header>
       {room.phase === 'draft' ? <main className="orientation-operator-setup">
@@ -47,13 +52,14 @@ export function OperatorPlay({ data, room, now, pending, disabled, notice, final
         <EventMainAction room={room} pending={pending} controls={controls} label="Open lobby" />
         <p>Students can join once the lobby opens. Nothing starts until you press Start quiz.</p>
         {notice && <p role="status">{notice}</p>}
-      </main> : <main className="orientation-operator-grid">
-          <div className="orientation-operator-content">
-            {mc && line && <section className="orientation-mc-line" key={`${room.question?.id}:${controls.stage}`} aria-label="MC line"><h2><Mic aria-hidden="true" />MC line</h2><p>{line}</p></section>}
-            <OnPhonesNow room={roomView} now={now} origin={origin} joinAddress={joinAddress} />
-          </div>
-          <div className="orientation-operator-controls"><OperatorProgress room={room} now={now} pending={pending} controls={controls} />{switches}
-            {notice && <p className="orientation-operator-notice" role="status">{notice}</p>}
+      </main> : collecting ? <HostCollection data={data} room={room} token={token} disabled={disabled} notice={notice} onCommand={onCommand} />
+        : <main className="orientation-operator-main">
+          {mc && line && <section className="orientation-mc-line" key={`${room.question?.id}:${controls.stage}`} aria-label="MC line"><h2><Mic aria-hidden="true" />MC line</h2><p>{line}</p></section>}
+          <div className="orientation-operator-grid">
+            <div className="orientation-operator-content"><OnPhonesNow room={roomView} now={now} origin={origin} joinAddress={joinAddress} /></div>
+            <div className="orientation-operator-controls"><OperatorProgress room={room} now={now} pending={pending} controls={controls} finishing={finishing} finalizeBlocked={finalizeBlocked} />{switches}
+              {notice && <p className="orientation-operator-notice" role="status">{notice}</p>}
+            </div>
           </div>
         </main>}
     </div>

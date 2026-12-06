@@ -52,7 +52,9 @@ test('winner phone presents awarded position, full name, prize and then a large 
 test('single-event staff form shows only its assigned event and code task',async () => fixture(async () => {
   const { StaffCollection } = require('./StaffCollection.tsx')
   const html=renderToStaticMarkup(React.createElement(StaffCollection,{ event:{ id:event,title:'Orientation quiz' },token:'rendered-session' }))
-  for (const text of ['Claim code','Check code']) assert.ok(html.includes(text))
+  // The field names the code the way the winner's phone does.
+  for (const text of ['Prize code','Check code']) assert.ok(html.includes(text),text)
+  assert.doesNotMatch(html,/Claim code/)
   assert.doesNotMatch(html,/<select|Start quiz|Question preview|Staff account email|Book voucher/)
 }))
 test('the retired collection page redirects to the Dashboard without reading events or codes',async () => fixture(async state => {

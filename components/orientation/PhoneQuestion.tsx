@@ -1,22 +1,34 @@
 'use client'
-import { useEffect, useState } from 'react'
+import { useMemo } from 'react'
 import { Check, Clock } from 'lucide-react'
-import { optionLetter, quizRemaining } from '@/lib/orientation/clock'
+import { optionLetter } from '@/lib/orientation/clock'
 import type { Question } from '@/lib/orientation/contract'
+import { secondsDue } from '@/lib/orientation/event-flow'
 import { studentAction } from '@/components/student/ui'
 import { btnGhost, btnNavy } from '@/components/chrome/ui'
+import { useEventClock } from './useEventClock'
+import { StartCountdown } from './StartCountdown'
+
+const earliest = (...values: (number | null)[]) => values.reduce<number | null>((low, value) => value === null || (low !== null && low <= value) ? low : value, null)
+
+/** Older databases send no room: the same server times drive this plain view, re-rendered at each shown second. */
+export function LegacyCountdown({ startsAt, serverNow, receivedAt }: { startsAt: string | null; serverNow: string; receivedAt: number | null }) {
+  const start = useMemo(() => startsAt ? Date.parse(startsAt) : null, [startsAt]), base = useMemo(() => Date.parse(serverNow), [serverNow])
+  const now = useEventClock(base, receivedAt, at => start === null ? null : secondsDue(start, at))
+  return <StartCountdown seconds={start === null || receivedAt === null ? null : Math.ceil(Math.max(0, start - now) / 1000)} />
+}
 
 /** Shared server timestamps drive both phases; options remain disabled without a fresh clock exchange. */
 export function PhoneQuestion({ question: q, serverNow, sentAt, receivedAt, selected, busy, uncertain, disconnected, onAnswer }: {
   question: Question; serverNow: string; sentAt: number | null; receivedAt: number | null; selected: number | null; busy: boolean; uncertain: boolean
   disconnected: boolean; onAnswer: (option: number) => void
 }) {
-  const [now,setNow] = useState<number | null>(null)
-  useEffect(() => { const tick = () => setNow(performance.now()); tick(); const timer = setInterval(tick,100); return () => clearInterval(timer) },[])
-  const synced = sentAt !== null && receivedAt !== null && now !== null
+  const times = useMemo(() => ({ base: Date.parse(serverNow), opensAt: Date.parse(q.opensAt), closesAt: Date.parse(q.closesAt) }), [serverNow, q.opensAt, q.closesAt])
+  const synced = sentAt !== null && receivedAt !== null, latency = synced ? Math.max(0, receivedAt - sentAt) : 0
+  const now = useEventClock(times.base, receivedAt, at => earliest(secondsDue(times.opensAt, at), secondsDue(times.closesAt - latency, at)))
   // Receipt time gives a lower bound for opening; send time gives an upper bound for closing.
-  const ready = synced ? quizRemaining(serverNow,q.opensAt,receivedAt,now) : null
-  const remaining = synced ? quizRemaining(serverNow,q.closesAt,sentAt,now) : null
+  const ready = synced ? Math.max(0, times.opensAt - now) : null
+  const remaining = synced ? Math.max(0, times.closesAt - now - latency) : null
   const preparing = ready !== null && ready > 0
   const open = ready === 0 && remaining !== null && remaining > 0
   return <section className="grid gap-5" aria-labelledby="quiz-question">

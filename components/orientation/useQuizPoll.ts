@@ -12,10 +12,13 @@ export function useQuizPoll<T extends Pollable>(initial: T | null, schema: ZodTy
   const [signedOut,setSignedOut] = useState(false)
   const latest = useRef(initial)
   const generation = useRef(0)
+  // A refresh asks for a reply now; an adopted reply is already fresh, so the next poll keeps the normal cadence.
+  const restart = useRef<{ generation: number; cadence: boolean }>({ generation: 0,cadence: false })
   const [revision,setRevision] = useState(0)
-  const refresh = useCallback(() => { generation.current++; setRevision(value => value + 1) },[])
+  const refresh = useCallback(() => { restart.current = { generation: ++generation.current,cadence: false }; setRevision(value => value + 1) },[])
   const adopt = useCallback((data: T, sentAt: number) => {
-    generation.current++; latest.current = data; setReading({ data,sentAt,receivedAt: performance.now() }); setError(''); setRevision(value => value + 1)
+    restart.current = { generation: ++generation.current,cadence: true }
+    latest.current = data; setReading({ data,sentAt,receivedAt: performance.now() }); setError(''); setRevision(value => value + 1)
   },[])
   useEffect(() => {
     const version = generation.current
@@ -42,7 +45,8 @@ export function useQuizPoll<T extends Pollable>(initial: T | null, schema: ZodTy
       const delay = interval(last)
       if (!controller.signal.aborted && delay !== null) timer = setTimeout(() => { void tick() },delay * (0.9 + Math.random() * 0.2))
     }
-    timer = setTimeout(() => { void tick() },Math.random() * 250)
+    const first = restart.current.generation === version && restart.current.cadence ? interval(last) : undefined
+    if (first !== null) timer = setTimeout(() => { void tick() },first === undefined ? Math.random() * 250 : first * (0.9 + Math.random() * 0.2))
     const resume = () => { if (!document.hidden) { setReading(value => ({ ...value,sentAt: null,receivedAt: null })); refresh() } }
     document.addEventListener('visibilitychange',resume)
     window.addEventListener('online',resume)
