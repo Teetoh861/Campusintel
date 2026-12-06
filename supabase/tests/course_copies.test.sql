@@ -6,6 +6,8 @@
 -- and Campus Bot names the course the student is on. The rule runs again only once the copies are rolled back.
 begin;
 select no_plan();
+select is(private.bua305_6dec_theory('rollback'), 'rolled-back', '6 Dec BUA305 theory rolled back for this earlier-layer test');
+select is(private.bua305_6dec_guide('rollback'), 'rolled-back', '6 Dec BUA305 guide rolled back for this earlier-layer test');
 select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', '2 Dec INS-CM201 theory rolled back for this earlier-layer test');
 select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', '2 Dec INS-CM201 guide rolled back for this earlier-layer test');
 

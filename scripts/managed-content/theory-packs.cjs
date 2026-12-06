@@ -18,6 +18,9 @@ const { blocksToPlain, parseBlocks, parseInline, plainInline } = require('./stud
 
 const ROOT = path.resolve(__dirname, '../..')
 const SOURCE_DIR = path.join(__dirname, 'theory-packs/source')
+// Her file her correction of 6 Dec 2026 changed in place (bua305-6dec.cjs), as her final pack had it: the final pack's
+// layer reads it from here, pinned by this folder's own MANIFEST.csv.
+const SUPERSEDED_DIR = path.join(__dirname, 'theory-packs/superseded-2026-12-06')
 /** A migration provenance marker, never an Auth account. */
 const THEORY_ACTOR = '00000000-0000-4000-8000-000000000052'
 const THEORY_MIGRATION = '20261130150000_theory_practice_final_pack.sql'
@@ -63,16 +66,30 @@ function blocksOf(text, where) {
 
 /** Every committed theory pack of a source set (batch 6's by default), checked byte for byte against its manifest and
  *  against her checklist: `courses` and `checklist` are the set's. `notes` are fields she adds to a question about where it
- *  came from (her pack of 1 Dec 2026: `origin`), which are text and are not imported, as a bank question's are not. */
-function loadTheoryPacks(dir = SOURCE_DIR, { courses = THEORY_COURSES, checklist = CHECKLIST, notes = [] } = {}) {
+ *  came from (her pack of 1 Dec 2026: `origin`), which are text and are not imported, as a bank question's are not.
+ *  `superseded` is a folder of files a later correction changed in place (SUPERSEDED_DIR), read as they were instead. */
+function loadTheoryPacks(dir = SOURCE_DIR, { courses = THEORY_COURSES, checklist = CHECKLIST, notes = [], superseded = null } = {}) {
   const CHECKLIST = checklist
   const manifest = readCsv(path.join(dir, 'MANIFEST.csv'))
   const packs = manifest.filter(row => row.file.endsWith('_Theory_Questions.json'))
-  const committed = fs.readdirSync(dir, { recursive: true }).map(String).filter(name => name.endsWith('.json')).map(name => name.split(path.sep).join('/'))
+  const jsonIn = folder => fs.readdirSync(folder, { recursive: true }).map(String).filter(name => name.endsWith('.json'))
+    .map(name => name.split(path.sep).join('/'))
+  const committed = jsonIn(dir)
   assert.deepEqual(committed.sort(), packs.map(row => row.file).sort(), 'committed theory packs must be exactly the manifest\'s')
   assert.deepEqual(packs.map(row => row.file.split('/')[0]).sort(), [...courses].sort(), 'a pack for every course her checklist marks theory (new)')
-  return packs.map(row => {
-    const bytes = fs.readFileSync(path.join(dir, row.file))
+  // Each superseded file is one of these packs, pinned by its folder's manifest, and differs from the file that replaced it.
+  const pinned = superseded ? readCsv(path.join(superseded, 'MANIFEST.csv')) : []
+  if (superseded) {
+    assert.deepEqual(jsonIn(superseded).sort(), pinned.map(row => row.file).sort(), 'superseded theory packs must be exactly its manifest\'s')
+    for (const row of pinned) {
+      const now = packs.find(pack => pack.file === row.file)
+      assert.ok(now && now.course === row.course && now.sha256 !== row.sha256, `${row.file}: a pack a later correction changed`)
+    }
+  }
+  return packs.map(listed => {
+    const pin = pinned.find(row => row.file === listed.file)
+    const row = pin ?? listed
+    const bytes = fs.readFileSync(path.join(pin ? superseded : dir, row.file))
     assert.equal(bytes.length, Number(row.bytes), `${row.file}: size differs from MANIFEST.csv`)
     assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'), row.sha256, `${row.file}: SHA-256 differs from MANIFEST.csv`)
     const folder = row.file.split('/')[0]
@@ -121,9 +138,10 @@ function courseItems(courseId, questions) {
   })
 }
 
-/** The layer: every course's items. `banks` are every bank import, whose last plan on a course names it. */
+/** The layer: every course's items. `banks` are every bank import, whose last plan on a course names it. Her files as her final
+ *  pack had them: a file a later correction changed in place is read as it was (SUPERSEDED_DIR). */
 function theoryPlan(banks) {
-  const packs = loadTheoryPacks()
+  const packs = loadTheoryPacks(SOURCE_DIR, { superseded: SUPERSEDED_DIR })
   const lastBank = code => banks.filter(plan => plan.code === code).sort((a, b) => a.migration < b.migration ? -1 : 1).at(-1)
   const courses = packs.map(pack => {
     const bank = lastBank(pack.code)
@@ -990,4 +1008,4 @@ function theory1DecOutputs(plan) {
 
 module.exports = { PACK_1DEC_THEORY_ACTOR, PACK_1DEC_THEORY_MIGRATION, PACK_1DEC_THEORY_ROLLED_BACK, THEORY_ACTOR, THEORY_KINDS,
   THEORY_MIGRATION, THEORY_ROLLED_BACK, loadTheoryPacks, publishedWithTheory, publishedWithTheory1Dec, theory1DecOutputs,
-  theory1DecPlan, theoryOutputs, theoryPlan, courseItems, courseStateSql }
+  theory1DecPlan, theoryOutputs, theoryPlan, courseItems, courseStateSql, SOURCE_DIR, SUPERSEDED_DIR }
