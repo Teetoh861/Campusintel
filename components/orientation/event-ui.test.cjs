@@ -77,8 +77,17 @@ test('every public finale precedes the private winner result until 35 seconds, e
   assert.ok(html.indexOf('orientation-final-prize')<html.indexOf('orientation-final-position'))
   assert.doesNotMatch(html,/Room results/)
   data.me.collected=true;html=phone(data);assert.match(html,/Collected/);assert.doesNotMatch(html,/K7P 3XM/);assert.match(html,/lucide-circle-check/)
-  data.kind=data.room.kind='practice';assert.doesNotMatch(phone(data),/Share my result|Square version/)
+  data.kind=data.room.kind='practice';html=phone(data);assert.match(html,/Share my result/);assert.match(html,/Square version/)
   data.phase=data.room.phase='off';data.serverNow=data.room.serverNow=at(5000);assert.match(phone(data),/You won a prize/)
+}))
+test('practice players get both share buttons on their own final result after the finale',async()=>fixture(()=>{
+  const data=game({kind:'practice',phase:'ended'});data.room.kind='practice';data.room.phase='ended';data.room.finalizedAt=at(0)
+  data.serverNow=data.room.serverNow=at(34900)
+  assert.doesNotMatch(phone(data),/Share my result|Square version/)
+  data.serverNow=data.room.serverNow=at(35000)
+  const html=phone(data)
+  assert.match(html,/>Share my result<\/button>/);assert.match(html,/>Square version<\/button>/)
+  assert.match(html,/Your result/);assert.doesNotMatch(html,/Prize code|orientation-claim-code/)
 }))
 test('nudges respect remaining questions and result-image text contains no other names',()=>{
   const { nudgeLine }=require('../../lib/orientation/personal.ts'), { resultLines }=require('../../lib/orientation/share.ts')

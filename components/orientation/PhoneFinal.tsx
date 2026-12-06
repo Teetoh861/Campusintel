@@ -54,8 +54,8 @@ export function PhoneFinal({ data,room,now,pending,onRate }: {
         onClick={()=>onRate(rating)}>{data.rating===rating && <Check size={18} aria-hidden="true" />}{rating==='loved'?'Loved it':rating==='okay'?'It was okay':'Not for me'}</button>)}
     </div>{pending && <p role="status">Updating your rating…</p>}</section>
     <div className="orientation-final-actions">
-      {data.kind==='official' && <><button className={quizButton} disabled={sharing} onClick={()=>{void share('story')}}><Share2 aria-hidden="true" />{sharing?'Creating your image…':'Share my result'}</button>
-        <button className="orientation-text-button" disabled={sharing} onClick={()=>{void share('square')}}>Square version</button></>}
+      <button className={quizButton} disabled={sharing} onClick={()=>{void share('story')}}><Share2 aria-hidden="true" />{sharing?'Creating your image…':'Share my result'}</button>
+      <button className="orientation-text-button" disabled={sharing} onClick={()=>{void share('square')}}>Square version</button>
       {notice && <p role="status">{notice}</p>}
       <Link className={quizSecondary} href="/dashboard">Continue to CampusIntell</Link>
     </div>

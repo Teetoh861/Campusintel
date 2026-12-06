@@ -5,8 +5,8 @@ import { ConfirmAction } from './ConfirmAction'
 import { quizSecondary } from './parts'
 
 /** Event sound and the local MC preference stay beside the existing confirmed recovery controls. */
-export function OperatorSwitches({ room, disabled, mc, toggleMC, onCommand }: {
-  room: Room; disabled: boolean; mc: boolean; toggleMC: () => void; onCommand: (action: EventCommand) => void
+export function OperatorSwitches({ room, resetAllowed = false, disabled, mc, toggleMC, onCommand }: {
+  room: Room; resetAllowed?: boolean; disabled: boolean; mc: boolean; toggleMC: () => void; onCommand: (action: EventCommand) => void
 }) {
   return <section className="orientation-operator-switches" aria-label="Host preferences">
     <div className="orientation-switch-row"><label htmlFor="orientation-phone-sound">Phone sound</label><span>{room.sound ? 'On' : 'Off'}</span>
@@ -23,5 +23,8 @@ export function OperatorSwitches({ room, disabled, mc, toggleMC, onCommand }: {
         <button className={quizSecondary} disabled={disabled}><Power aria-hidden="true" />Switch off</button>
       </ConfirmAction>
     </div></div>}
+    {resetAllowed && (room.phase === 'ended' || room.phase === 'off') && <ConfirmAction action="reset" disabled={disabled} onConfirm={() => onCommand('reset')}>
+      <button className={quizSecondary} disabled={disabled}>Reset practice quiz</button>
+    </ConfirmAction>}
   </section>
 }

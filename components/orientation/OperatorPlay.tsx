@@ -24,7 +24,7 @@ export function OperatorPlay({ data, room, now, pending, disabled, notice, final
   const roomView = { ...room, top: room.top.map(row => ({ ...row, isMe: false })) }
   const joinAddress = origin.replace(/^https?:\/\//, '') + '/orientation'
   const line = mcLine(roomView, now, joinAddress)
-  const switches = <OperatorSwitches room={room} disabled={disabled || pending || !data.room} mc={mc} toggleMC={toggleMC} onCommand={onCommand} />
+  const switches = <OperatorSwitches room={room} resetAllowed={data.resetAllowed} disabled={disabled || pending || !data.room} mc={mc} toggleMC={toggleMC} onCommand={onCommand} />
   const spareCount = room.phase === 'draft' ? data.questions?.filter(q=>q.spare).length ?? 0 : 0
   const setupRows = room.phase === 'draft' ? [
     {label:`${data.questions?.filter(q=>!q.spare).length ?? 0} questions and ${spareCount} ${spareCount === 1 ? 'spare' : 'spares'}`,action:'View'},
@@ -45,7 +45,7 @@ export function OperatorPlay({ data, room, now, pending, disabled, notice, final
           <CircleCheck aria-hidden="true" /><span>{row.label}</span><button className="orientation-text-button" onClick={()=>setSetupOpen(true)}>{row.action}</button>
         </div>)}{switches}</div>
         <EventMainAction room={room} pending={pending} controls={controls} label="Open lobby" />
-        <p>Students can join once the lobby opens. Nothing starts until you press Start quiz. Rehearsals and past quizzes are under Quiz setup and results.</p>
+        <p>Students can join once the lobby opens. Nothing starts until you press Start quiz.</p>
         {notice && <p role="status">{notice}</p>}
       </main> : <main className="orientation-operator-grid">
           <div className="orientation-operator-content">

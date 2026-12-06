@@ -5,6 +5,7 @@ const fs = require('node:fs')
 const ts = require('typescript')
 const React = require('react')
 const { renderToStaticMarkup } = require('react-dom/server')
+const { elementNodes } = require('../../lib/test/element-walker.cjs')
 const event = crypto.randomUUID(), other = crypto.randomUUID()
 
 async function fixture(run) {
@@ -96,15 +97,35 @@ test('a phone waiting for the draw refreshes on its own and offers no Check priz
   assert.doesNotMatch(html,/Check prizes/)
 }))
 
-test('only a practice quiz that has started offers Reset; an official quiz never does',async () => fixture(async () => {
+test('the dialog names one quiz and exposes only the confirmed controls allowed in its phase',async () => fixture(async () => {
   const { HostPlayTools }=require('./HostPlayTools.tsx')
-  const base={ status:'ok',events:[{ id:event,title:'Orientation quiz',kind:'practice',phase:'ended' }],eventId:event,title:'Orientation quiz',
+  const base={ status:'ok',events:[{ id:other,title:'Older quiz must stay hidden',kind:'official',phase:'off' }],eventId:event,title:'Orientation quiz',
     pin:null,prizes:['Book voucher'],winnerCount:1,startsAt:null,staff:[],serverNow:'2026-12-07T12:00:00Z',questionId:null,number:null,
-    opensAt:null,closesAt:null,answered:0,questions:[],players:[],ties:null,draw:null,winners:[] }
-  const render=state=>renderToStaticMarkup(React.createElement(HostPlayTools,{ data:state,eventId:event,origin:'',pending:false,prizesDirty:false,onSelect(){},onDirty(){},onDraft(){},command:async()=>true }))
-  for (const phase of ['lobby','live','ended','off']) assert.match(render({ ...base,kind:'practice',phase }),/Reset practice quiz/,phase)
-  assert.doesNotMatch(render({ ...base,kind:'practice',phase:'draft' }),/Reset practice quiz/)
-  for (const phase of ['draft','lobby','live','ended','off']) assert.doesNotMatch(render({ ...base,kind:'official',phase }),/Reset/,phase)
+    opensAt:null,closesAt:null,answered:0,questions:[],players:[],ties:{needed:true,groups:[]},draw:null,winners:[] }
+  const phases={draft:'Ready to open',lobby:'Lobby open',live:'In progress',ended:'Ended',off:'Switched off'}
+  for (const kind of ['practice','official']) for (const resetAllowed of [true,false,undefined]) for (const [phase,label] of Object.entries(phases)) {
+    const calls=[],props={ data:{...base,kind,phase,resetAllowed},origin:'',pending:false,prizesDirty:false,onDirty(){},onDraft(){},command:async action=>{calls.push(action);return true} }
+    const tree=HostPlayTools(props),nodes=elementNodes(tree),html=renderToStaticMarkup(tree)
+    assert.ok(html.includes(`Orientation quiz · ${kind==='practice'?'Practice':'Official'} · ${label}</p>`),`${kind} ${phase}`)
+    assert.doesNotMatch(html,/<select|<option|Imported quiz|Older quiz must stay hidden|Other controls/)
+    const details=nodes.filter(n=>n.type==='details'),confirms=nodes.filter(n=>n.type?.name==='ConfirmAction')
+    assert.equal(details.length,1);assert.match(renderToStaticMarkup(details[0]),/Players and results/)
+    assert.ok(confirms.every(n=>!elementNodes(details[0]).includes(n)),'controls are outside the closed results section')
+    const expected=[...(phase==='live'?['skip']:[]),...(phase!=='off'?['off']:[]),...(resetAllowed===true&&phase!=='draft'?['reset']:[])]
+    assert.deepEqual(confirms.map(n=>n.props.action),expected,`${kind} ${phase}`)
+    for (const [action,text] of [['skip','Skip to a spare'],['off','Switch off'],['reset','Reset practice quiz']]) {
+      assert.equal(html.includes(`>${text}</button>`),expected.includes(action),`${kind} ${phase}: ${text}`)
+    }
+    assert.deepEqual(calls,[],'rendering never dispatches a command')
+    for (const confirm of confirms) {
+      assert.equal(confirm.props.children.type,'button');assert.equal(confirm.props.children.props.onClick,undefined)
+      if(confirm.props.action==='off')assert.equal(confirm.props.drawPending,true)
+      confirm.props.onConfirm()
+    }
+    assert.deepEqual(calls,expected,'each control dispatches its existing command after confirmation')
+    const blocked=elementNodes(HostPlayTools({...props,pending:true})).filter(n=>n.type?.name==='ConfirmAction')
+    assert.ok(blocked.every(n=>n.props.disabled&&n.props.children.props.disabled))
+  }
 }))
 test('launch batch 4, item 5: beside Join quiz the Dashboard card\'s Game PIN box is sized for its 6 digits, not the card\'s width',async () => fixture(async state => {
   const { QuizCardClient } = require('./QuizCardClient.tsx')
