@@ -3,6 +3,7 @@ import type { Room } from '@/lib/orientation/contract'
 import type { EventStage } from '@/lib/orientation/event-flow'
 import { eventStage, finaleAt, stageLabel, timeline } from '@/lib/orientation/event-flow'
 import { quizQrPath } from '@/lib/orientation/qr'
+import { CBrandTexture } from '@/components/student/CBrandTexture'
 import { QuestionTiles } from './QuestionTiles'
 import { RoomFinale, RoomStats, RoomTop } from './RoomCards'
 
@@ -23,6 +24,7 @@ export function OnPhonesNow({ room, now, origin, joinAddress }: { room: Room; no
   return <section className="orientation-on-phones" aria-label="On phones now">
     <p className="orientation-on-phones-label">On phones now<span> · {stageLabel(room, now)}</span></p>
     <div className={SHOW.includes(stage) ? 'orientation-room-stage orientation-show' : 'orientation-room-stage'} key={page} data-stage={stage}>
+      {SHOW.includes(stage) && <CBrandTexture />}
       {stage === 'lobby' ? <div className="orientation-operator-lobby">
         <div className="orientation-operator-join">
           {qr && <div className="orientation-operator-qr"><svg viewBox="0 0 45 45" width="180" height="180" role="img" aria-label="Join the orientation quiz with its PIN" shapeRendering="crispEdges"><path d={qr} fill="currentColor" /></svg><p>Scan to join</p></div>}

@@ -10,8 +10,8 @@ export const QUESTION_COUNT = 15
 export const ORIENTATION_BODY_MAX_BYTES = 200_000
 /** The start countdown leads straight into question 1: the server opens it when the countdown ends. */
 export const START_COUNTDOWN_MS = 10_000
-/** From question 2, the server opens each question this long after Next. */
-export const GET_READY_MS = 3_000
+/** From question 2, the server opens each question this long after Next. Phones also receive question 1 this long before it opens. */
+export const GET_READY_MS = 5_000
 export const ANSWERING_MS = 15_000
 /** The answer shows on its question page for this long, then the page that follows the question. */
 export const ANSWER_REVEAL_MS = 3_000

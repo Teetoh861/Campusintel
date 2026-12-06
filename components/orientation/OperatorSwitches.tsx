@@ -24,7 +24,7 @@ export function OperatorSwitches({ room, resetAllowed = false, disabled, mc, tog
       </ConfirmAction>
     </div></div>}
     {resetAllowed && (room.phase === 'ended' || room.phase === 'off') && <ConfirmAction action="reset" disabled={disabled} onConfirm={() => onCommand('reset')}>
-      <button className={quizSecondary} disabled={disabled}>Reset practice quiz</button>
+      <button className={quizSecondary} disabled={disabled}>Reset quiz</button>
     </ConfirmAction>}
   </section>
 }

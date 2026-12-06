@@ -11,14 +11,14 @@ select ok(not has_table_privilege(role,'private.orientation_events','SELECT'),ro
 
 -- Undo only the authorized preload gate and public cache read; all other hot-path bytes must match.
 select is(md5(replace((select prosrc from pg_proc where oid='public.orientation_poll(uuid)'::regprocedure),
-  $new_gate$now_at >= e.starts_at - interval '3 seconds'$new_gate$,$old_gate$now_at >= e.starts_at$old_gate$)),
+  $new_gate$now_at >= e.starts_at - interval '5 seconds'$new_gate$,$old_gate$now_at >= e.starts_at$old_gate$)),
   '1ce05f293a8a8b6cceea601ee30cada6','orientation_poll changes only its preload gate, with no added query, join, count or lock');
 select is(md5((select prosrc from pg_proc where oid='public.orientation_answer(uuid,uuid,integer)'::regprocedure)),
   'ea1b6cc7b8846d3db0551af1f5844c93','answer admission and timing checks are unchanged');
 select is(md5(replace(replace((select prosrc from pg_proc where oid=
   'private.orientation_room(private.orientation_events,private.orientation_rounds,private.orientation_questions,uuid,uuid,integer,timestamp with time zone)'::regprocedure),
   $cache_read$    'gameStats',case when p_e.finalized_at is not null then coalesce(p_e.public_game_stats,'[]'::jsonb) else '[]'::jsonb end,
-$cache_read$,''),$new_gate$p_now >= p_e.starts_at - interval '3 seconds'$new_gate$,$old_gate$p_now >= p_e.starts_at$old_gate$)),
+$cache_read$,''),$new_gate$p_now >= p_e.starts_at - interval '5 seconds'$new_gate$,$old_gate$p_now >= p_e.starts_at$old_gate$)),
   'd44803ba2aac99689614390d2c3f7cd7','room changes only its preload gate and public cache read, without per-poll JSON processing');
 
 create temporary table people as select n,gen_random_uuid() as user_id,gen_random_uuid() as session_id from generate_series(0,4) n;
@@ -281,15 +281,15 @@ select is((select r.opens_at from private.orientation_events e join private.orie
   (select starts_at from private.orientation_events where id=(select event_id from fixture)),'question 1 opens exactly when the start countdown ends');
 select is((select starts_at-started_at from private.orientation_events where id=(select event_id from fixture)),interval '10 seconds','the start countdown remains ten seconds');
 select pg_temp.command('skip','skip-countdown');
-select ok(after_at+interval '3 seconds'<(result->>'startsAt')::timestamptz,
-  'the countdown skip runs more than three seconds before starts_at') from commands where action='skip-countdown';
+select ok(after_at+interval '5 seconds'<(result->>'startsAt')::timestamptz,
+  'the countdown skip runs more than five seconds before starts_at') from commands where action='skip-countdown';
 select is((result->>'opensAt')::timestamptz,(result->>'startsAt')::timestamptz,
   'a skip during the start countdown opens the spare exactly at starts_at') from commands where action='skip-countdown';
--- Advance beyond the countdown without sleeping; later commands keep their three-second lead-in.
+-- Advance beyond the countdown without sleeping; later commands keep their five-second lead-in.
 update private.orientation_events set starts_at=clock_timestamp()-interval '1 minute' where id=(select event_id from fixture);
 select pg_temp.command('skip','skip-after-countdown');
-select ok((result->>'opensAt')::timestamptz between before_at+interval '3 seconds' and after_at+interval '3 seconds',
-  'a skip after the countdown opens its spare three seconds after the command') from commands where action='skip-after-countdown';
+select ok((result->>'opensAt')::timestamptz between before_at+interval '5 seconds' and after_at+interval '5 seconds',
+  'a skip after the countdown opens its spare five seconds after the command') from commands where action='skip-after-countdown';
 with moment as (select clock_timestamp() as at) update private.orientation_rounds r set opens_at=moment.at-interval '16 seconds',
   closes_at=moment.at-interval '1 second' from moment where r.id=(select current_round from private.orientation_events where id=(select event_id from fixture));
 select is(public.orientation_host_command((select event_id from fixture),'next',(select current_round from private.orientation_events where id=(select event_id from fixture)))->>'status',
@@ -297,8 +297,8 @@ select is(public.orientation_host_command((select event_id from fixture),'next',
 with moment as (select clock_timestamp() as at) update private.orientation_rounds r set opens_at=moment.at-interval '22 seconds',
   closes_at=moment.at-interval '7 seconds' from moment where r.id=(select current_round from private.orientation_events where id=(select event_id from fixture));
 select pg_temp.command('next');
-select ok((result->>'opensAt')::timestamptz between before_at+interval '3 seconds' and after_at+interval '3 seconds',
-  'next opens its question three seconds after the command') from commands where action='next';
+select ok((result->>'opensAt')::timestamptz between before_at+interval '5 seconds' and after_at+interval '5 seconds',
+  'next opens its question five seconds after the command') from commands where action='next';
 select is((result->>'closesAt')::timestamptz-(result->>'opensAt')::timestamptz,interval '15 seconds',
   action || ' keeps a fifteen-second answering window') from commands order by before_at;
 with moment as (select clock_timestamp() as at) update private.orientation_rounds r set number=15,opens_at=moment.at-interval '16 seconds',
@@ -317,13 +317,13 @@ select pg_temp.answer(1,1);
 select pg_temp.store();
 update private.orientation_events e set starts_at=r.opens_at from private.orientation_rounds r where r.id=e.current_round
   and e.id=(select event_id from fixture);
-select is(pg_temp.room_when(starts_at-interval '3 seconds 1 microsecond')->'question','null'::jsonb,
+select is(pg_temp.room_when(starts_at-interval '5 seconds 1 microsecond')->'question','null'::jsonb,
   'room omits question 1 one microsecond before the preload boundary') from private.orientation_events where id=(select event_id from fixture);
-select is(pg_temp.room_when(starts_at-interval '3 seconds')->'question'->>'id',current_round::text,
-  'room includes question 1 exactly three seconds before starts_at') from private.orientation_events where id=(select event_id from fixture);
+select is(pg_temp.room_when(starts_at-interval '5 seconds')->'question'->>'id',current_round::text,
+  'room includes question 1 exactly five seconds before starts_at') from private.orientation_events where id=(select event_id from fixture);
 select is(jsonb_build_array(question->'prompt',question->'options',question->'correct',question->'counts',question->'right'),
   '["Local question 1",["First","Second"],null,null,null]'::jsonb,'preloading includes the question and options but withholds correct, counts and right')
-  from (select pg_temp.room_when(starts_at-interval '3 seconds')->'question' as question
+  from (select pg_temp.room_when(starts_at-interval '5 seconds')->'question' as question
     from private.orientation_events where id=(select event_id from fixture)) x;
 select is(jsonb_build_array(question->'correct',question->'counts',question->'right'),'[null,null,null]'::jsonb,
   'cached results stay hidden until the final microsecond before closes_at')
@@ -334,7 +334,7 @@ select is(jsonb_build_array(question->'correct',question->'counts',question->'ri
   from (select pg_temp.room_when(r.closes_at)->'question' as question
     from private.orientation_rounds r where r.id=(select current_round from private.orientation_events where id=(select event_id from fixture))) x;
 
--- Capture actual RPC clocks together, before assertions consume any of the three-second window.
+-- Capture actual RPC clocks together, before assertions consume any of the five-second window.
 create temporary table preload(stage text,projection text,now_at timestamptz,starts_at timestamptz,question jsonb);
 create temporary table preload_answer(at_time timestamptz,opens_at timestamptz,result jsonb);
 create function pg_temp.capture_preload(p_stage text,p_lead interval) returns void language plpgsql as $$
@@ -363,11 +363,11 @@ begin
 end $$;
 select pg_temp.setup(1,1);
 select pg_temp.capture_preload('before',interval '1 hour');
-select ok(bool_and(now_at<starts_at-interval '3 seconds'),'all RPC snapshots precede the preload boundary') from preload where stage='before';
-select is(question,'null'::jsonb,projection || ' omits the round before starts_at minus three seconds') from preload where stage='before' order by projection;
-select pg_temp.capture_preload('window',interval '3 seconds');
-select ok(bool_and(now_at>=starts_at-interval '3 seconds' and now_at<starts_at),
-  'all RPC snapshots are inside the last three seconds, before opens_at') from preload where stage='window';
+select ok(bool_and(now_at<starts_at-interval '5 seconds'),'all RPC snapshots precede the preload boundary') from preload where stage='before';
+select is(question,'null'::jsonb,projection || ' omits the round before starts_at minus five seconds') from preload where stage='before' order by projection;
+select pg_temp.capture_preload('window',interval '5 seconds');
+select ok(bool_and(now_at>=starts_at-interval '5 seconds' and now_at<starts_at),
+  'all RPC snapshots are inside the last five seconds, before opens_at') from preload where stage='window';
 select is(question->>'id',(select current_round::text from private.orientation_events where id=(select event_id from fixture)),
   projection || ' includes question 1 in the preload window') from preload where stage='window' order by projection;
 select is(question->'correct','null'::jsonb,projection || ' still conceals correct during preload') from preload where stage='window' order by projection;

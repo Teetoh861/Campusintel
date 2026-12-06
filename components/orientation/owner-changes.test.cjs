@@ -115,7 +115,7 @@ test('the dialog names one quiz and exposes only the confirmed controls allowed 
     assert.ok(confirms.every(n=>!elementNodes(details[0]).includes(n)),'controls are outside the closed results section')
     const expected=[...(phase==='live'?['skip']:[]),...(phase!=='off'?['off']:[]),...(resetAllowed===true&&phase!=='draft'?['reset']:[])]
     assert.deepEqual(confirms.map(n=>n.props.action),expected,`${kind} ${phase}`)
-    for (const [action,text] of [['skip','Skip to a spare'],['off','Switch off'],['reset','Reset practice quiz']]) {
+    for (const [action,text] of [['skip','Skip to a spare'],['off','Switch off'],['reset','Reset quiz']]) {
       assert.equal(html.includes(`>${text}</button>`),expected.includes(action),`${kind} ${phase}: ${text}`)
     }
     assert.deepEqual(calls,[],'rendering never dispatches a command')
