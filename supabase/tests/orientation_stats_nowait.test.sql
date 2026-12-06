@@ -6,7 +6,7 @@ select no_plan();
 create or replace function private.orientation_choose_fact(p_event uuid,p_round uuid,p_tally bigint,p_right integer) returns jsonb
 language plpgsql stable security definer set search_path = '' as $$
 begin
-  if (select number from private.orientation_rounds where id = p_round) not in (2,4,6,8,12,14) then
+  if (select number from private.orientation_rounds where id = p_round) not in (2,4,8,10,14) then
     raise exception 'Fact computation on a non-fact round';
   end if;
   return jsonb_build_object('kind','close','score',1,'gap',0);
@@ -39,7 +39,7 @@ end $$;
 select pg_temp.play();
 
 select is((select count(*) from fixture),15::bigint,'all fifteen rounds store standings and stats');
-select is(jsonb_array_length(s.facts),case when f.number in (2,4,6,8,12,14) then 1 else 0 end,
+select is(jsonb_array_length(s.facts),case when f.number in (2,4,8,10,14) then 1 else 0 end,
     'question ' || f.number || ': fact selection only on a facts screen')
   from fixture f join private.orientation_round_stats s on s.round_id=f.round_id order by f.number;
 select is(s.public_facts,s.facts,'question ' || f.number || ': cached public facts match')
