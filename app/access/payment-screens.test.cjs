@@ -421,6 +421,8 @@ test('still confirming after 30 minutes offers Message us with the reference', a
     const still = html()
     assert.match(text(still), /Paid but still waiting\? Message us/)
     assert.match(still, /wa\.me[^"]*3F2C9A1B7D/)
+    // A link in the sentence: navy and bold, never underlined (owner, 6 Dec 2026).
+    assert.match(still, /<a [^>]*class="font-bold text-student-primary">Message us<\/a><\/p>/)
   })
 })
 

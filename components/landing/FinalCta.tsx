@@ -33,7 +33,7 @@ export function FinalCta({ communityUrl, waitlistUrl }: { communityUrl: string |
             {waitlistUrl && (
               <p className={styles.faculty}>
                 {cta.facultyLead}{' '}
-                <a href={waitlistUrl} target="_blank" rel="noopener noreferrer" className={`${TEXT_LINK} underline underline-offset-4`}>
+                <a href={waitlistUrl} target="_blank" rel="noopener noreferrer" className={buttonClassName(TEXT_LINK, 'font-bold')}>
                   {cta.waitlist}<span className="sr-only"> {landingContent.newTab}</span>
                 </a>
               </p>

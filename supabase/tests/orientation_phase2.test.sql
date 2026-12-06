@@ -1,5 +1,5 @@
 -- Orientation quiz phase 2: stored standings match phase 1's live computation at every closed round (ties, a late
--- joiner, a skip after the close, a hidden name, End and the draw); practice reset; official events never reset; purge.
+-- joiner, a skip after the close, a hidden name, End and the draw); test-site reset; reset is refused when disabled; purge.
 begin;
 select no_plan();
 
@@ -65,7 +65,7 @@ begin
   perform pg_temp.act(p_tag);
   return public.orientation_answer(p_event, (select current_round from private.orientation_events where id = p_event), p_option);
 end $$;
--- Moves the current round so it opened p_seconds ago (16 closes it), as the phase 1 database fixture does.
+-- Moves the current round so it opened p_seconds ago (22 leaves its close seven seconds ago, beyond the event reveal gate).
 create function pg_temp.age(p_event uuid, p_seconds numeric) returns void language plpgsql as $$
 begin
   update private.orientation_events set starts_at = least(starts_at, clock_timestamp() - interval '60 seconds') where id = p_event;
@@ -98,7 +98,7 @@ begin
       then 2000000 else 1000000 end
     from private.orientation_players pl
     where pl.id = a.player_id and a.round_id = (select current_round from private.orientation_events where id = p_event);
-  perform pg_temp.age(p_event, 16);
+  perform pg_temp.age(p_event, 22);
 end $$;
 create function pg_temp.expected_top(p_event uuid) returns jsonb language sql as $$
   select coalesce(jsonb_agg(jsonb_build_object('position', x.position, 'score', x.score, 'name', x.name)
@@ -236,7 +236,8 @@ select is(pg_temp.poll('E','d0000000-0000-4000-8000-000000000001')->'top',
 select is((select jsonb_agg(w->>'position' order by w->>'position') from drawn, jsonb_array_elements(state->'winners') w),
   '["1","2","3"]'::jsonb, 'three winners at positions 1, 2 and 3');
 
--- A practice reset clears the run and keeps the questions, prizes and staff.
+-- A test-site reset clears the run and keeps the questions, prizes and staff.
+update private.orientation_settings set reset_allowed = true where id;
 do $$ begin
   perform pg_temp.act('host');
   perform public.orientation_host_command('d0000000-0000-4000-8000-000000000001', 'staff-add', null, null, null,
@@ -276,7 +277,8 @@ do $$ begin perform pg_temp.host('d0000000-0000-4000-8000-000000000001', 'off');
 select is(public.admin_orientation_purge('d0000000-0000-4000-8000-000000000001', 'EST', 'Retention check')->'removed'->>'players', '3',
   'a switched-off practice event is purged');
 
--- An official event never resets; its purge removes players, codes, staff and PIN attempts, and keeps the questions.
+-- With reset disabled, an official event keeps its run; purge still keeps its questions.
+update private.orientation_settings set reset_allowed = false where id;
 do $$ begin
   perform pg_temp.act('host');
   perform public.orientation_import('d0000000-0000-4000-8000-000000000002', pg_temp.pack('official'));
@@ -292,7 +294,7 @@ insert into private.orientation_pin_attempts(user_id, window_start, attempts)
   values (pg_temp.uid('G'), clock_timestamp() - interval '10 minutes', 2)
   on conflict (user_id) do update set window_start = excluded.window_start, attempts = excluded.attempts;
 update private.orientation_pin_attempts set window_start = clock_timestamp() where user_id = pg_temp.uid('E');
-select is(pg_temp.host('d0000000-0000-4000-8000-000000000002', 'reset')->>'status', 'official', 'an official event can never be reset');
+select is(pg_temp.host('d0000000-0000-4000-8000-000000000002', 'reset')->>'status', 'reset-off', 'an official event cannot reset when the setting is off');
 select is((select phase from private.orientation_events where id = 'd0000000-0000-4000-8000-000000000002'), 'lobby',
   'the refused reset changed nothing');
 select is(public.admin_orientation_purge('d0000000-0000-4000-8000-000000000002', 'EST', 'Retention check')->>'state', 'running',

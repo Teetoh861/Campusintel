@@ -74,7 +74,7 @@ export default async function AccountPage(): Promise<ReactElement> {
               <div className="mt-3"><SelectionChangeHelp /></div>
             </> : <div className="mt-3"><Feedback tone="error" message={profile.status === 'missing-profile' || profile.status === 'invariant-failure'
               ? <>{profile.status === 'missing-profile' ? 'We couldn’t find your profile.' : 'We couldn’t load your profile.'}{' '}
-                <Link href={STUDENT_DESTINATIONS.contact.href} prefetch={false} className="whitespace-nowrap underline underline-offset-2">
+                <Link href={STUDENT_DESTINATIONS.contact.href} prefetch={false} className="whitespace-nowrap font-bold text-student-primary">
                   {STUDENT_DESTINATIONS.contact.label}</Link></> : authUnavailableMessage('/account', null, diagnostic)} /></div>}
           </section>
         </div>
@@ -91,7 +91,7 @@ export default async function AccountPage(): Promise<ReactElement> {
           {deletionAllowed ? <DeleteAccountForm continuityToken={continuityToken} /> : <section className="student-surface">
             <p className="text-sm text-student-text-secondary">This account can’t be deleted here.{' '}
               <Link href={STUDENT_DESTINATIONS.contact.href} prefetch={false}
-                className="whitespace-nowrap underline underline-offset-2">Message us</Link> for help.</p>
+                className="whitespace-nowrap font-bold text-student-primary">Message us</Link> for help.</p>
           </section>}
         </div>
       </div>

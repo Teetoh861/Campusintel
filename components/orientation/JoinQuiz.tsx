@@ -1,6 +1,7 @@
 'use client'
 import { useEffect, useState } from 'react'
 import { PIN_PATTERN } from '@/lib/orientation/contract'
+import Image from 'next/image'
 import { quizButton, quizInput } from './parts'
 
 /** QR fragments stay out of request URLs; storage is optional, bounded and never trusted as admission. */
@@ -23,13 +24,14 @@ export function JoinQuiz({ firstName, pending, error, onJoin }: {
     }
     if (next && PIN_PATTERN.test(next)) setPin(next)
   },[])
-  return <form className="grid gap-4" onSubmit={event => { event.preventDefault(); onJoin(pin,given,surname) }}>
-    <h1 className="text-2xl font-bold">Join the quiz</h1>
+  return <div className="orientation-join"><div className="orientation-phone-brand"><Image src="/brand/campusintell-mark.png" width={24} height={24} alt="" /><strong>CampusIntell</strong></div>
+    <form className="grid gap-4" onSubmit={event => { event.preventDefault(); onJoin(pin,given,surname) }}>
+    <div><p>Orientation quiz</p><h1>Join the quiz</h1></div>
     <label className="grid gap-2 font-semibold">Game PIN<input className={quizInput} value={pin} inputMode="numeric" pattern="[0-9]{6}" maxLength={6} minLength={6} required autoComplete="off" onChange={event => setPin(event.target.value.replace(/\D/g,''))} disabled={pending} /></label>
     <label className="grid gap-2 font-semibold">First name<input className={quizInput} value={given} required maxLength={80} autoComplete="given-name" onChange={event => setGiven(event.target.value)} disabled={pending} /></label>
     <label className="grid gap-2 font-semibold">Surname<input className={quizInput} value={surname} required maxLength={80} autoComplete="family-name" onChange={event => setSurname(event.target.value)} disabled={pending} /></label>
-    <p className="text-sm text-student-text-secondary">Your name will appear on the leaderboard.</p>
+    <p>Your name will appear on the leaderboard.</p>
     {error && <p role="alert" className="text-student-error">{error}</p>}
     <button className={quizButton} disabled={pending}>{pending ? 'Joining…' : 'Join quiz'}</button>
-  </form>
+  </form></div>
 }

@@ -6,6 +6,8 @@
 -- applies again, reusing the revisions it wrote. The published read and the practice pool hold none of it.
 begin;
 select no_plan();
+select is(private.bua305_6dec_theory('rollback'), 'rolled-back', '6 Dec BUA305 theory rolled back for this earlier-layer test');
+select is(private.bua305_6dec_guide('rollback'), 'rolled-back', '6 Dec BUA305 guide rolled back for this earlier-layer test');
 select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', '2 Dec INS-CM201 theory rolled back for this earlier-layer test');
 select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', '2 Dec INS-CM201 guide rolled back for this earlier-layer test');
 

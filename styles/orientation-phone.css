@@ -1,0 +1,275 @@
+/*
+ * Phones have two looks. Play (white): Get ready, the question and its answer. Show (navy): every other page.
+ * Show content also renders in the laptop's navy "On phones now" panel, so it is styled under `.orientation-show`.
+ * Only transform and opacity animate; with reduced motion every change is instant.
+ */
+.orientation-phone[data-student-app] { padding:max(0px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left)); }
+.orientation-phone-game { position:relative; isolation:isolate; display:flex; flex-direction:column; min-height:calc(100svh - env(safe-area-inset-top) - max(24px,env(safe-area-inset-bottom))); color:var(--student-text-primary); font-size:16px; line-height:1.45; }
+.orientation-phone-game :is(button,a) { transition-property:transform,opacity; }
+:is(.orientation-phone-game,.orientation-on-phones) :is(h1,h2,h3,p) { margin:0; overflow-wrap:anywhere; }
+.orientation-phone-game a { text-decoration:none; }
+:is(.orientation-phone-game,.orientation-join,.orientation-staff-collection) :is(button,a,input):focus-visible { outline:2px solid var(--student-focus); outline-offset:3px; }
+
+/* Show: white on the brand navy, glass rows and cards, the player's own row or card solid white. */
+.orientation-show {
+  --show-text:var(--student-primary-text);
+  --show-secondary:color-mix(in srgb,var(--student-primary-text) 72%,transparent);
+  --show-faint:color-mix(in srgb,var(--student-primary-text) 56%,transparent);
+  --show-glass:color-mix(in srgb,var(--student-primary-text) 8%,transparent);
+  --show-glass-border:color-mix(in srgb,var(--student-primary-text) 14%,transparent);
+  --show-icon:color-mix(in srgb,var(--student-primary-text) 12%,transparent);
+  --show-outline:color-mix(in srgb,var(--student-primary-text) 40%,transparent);
+  --show-divider:color-mix(in srgb,var(--student-primary-text) 16%,transparent);
+  color:var(--show-text);
+}
+.orientation-show :focus-visible { outline-color:var(--student-focus-inverse); }
+/* The navy fills the whole screen behind the page; the brand C texture (CBrandTexture) stays fixed over its right side. */
+.orientation-phone-game.orientation-show::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; background:var(--student-primary); }
+.orientation-phone-game.orientation-show > .student-c-texture { position:fixed; z-index:-1; }
+:root:has(.orientation-phone-game.orientation-show),body:has(.orientation-phone-game.orientation-show) { background-color:var(--student-primary); }
+
+/* Header: the current white header with the timer, or its navy variant with the white wordmark and no timer. */
+.orientation-phone-header { position:sticky; top:0; z-index:10; display:grid; align-content:start; gap:10px; padding:14px 0 12px; background:var(--student-page-surface); }
+.orientation-phone-header[data-look="show"] { background:var(--student-primary); }
+.orientation-phone-brand { display:flex; align-items:center; gap:8px; min-height:44px; color:var(--student-primary); }
+.orientation-phone-brand > img { flex:none; width:24px; height:24px; }
+.orientation-phone-brand > img.orientation-phone-wordmark { width:auto; height:22px; }
+.orientation-phone-brand > strong { font-size:16px; font-weight:800; letter-spacing:-.01em; }
+.orientation-phone-brand > span { color:var(--student-text-secondary); font-size:13px; font-weight:600; }
+.orientation-phone-sound { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:44px; margin-left:auto; padding:0 12px; border:1px solid var(--student-border); border-radius:10px; background:var(--student-surface); color:var(--student-primary); font-size:14px; font-weight:600; }
+.orientation-phone-sound > svg { width:18px; height:18px; flex:none; }
+.orientation-phone-meta { display:flex; justify-content:space-between; align-items:baseline; gap:12px; min-height:20px; color:var(--student-text-secondary); font-size:14px; font-weight:600; }
+.orientation-phone-meta > [role="timer"] { color:var(--student-text-primary); font-size:15px; font-weight:800; font-variant-numeric:tabular-nums; }
+[data-look="show"] .orientation-phone-brand > span,[data-look="show"] .orientation-phone-meta { color:var(--show-secondary); }
+[data-look="show"] .orientation-phone-sound { border-color:color-mix(in srgb,var(--student-primary-text) 32%,transparent); background:transparent; color:var(--show-text); }
+.orientation-phone-timer { height:6px; overflow:hidden; border-radius:6px; background:var(--student-signal-track); }
+/* The bar is scaled, never resized: from the remaining fraction to zero, linearly, over the remaining time. */
+.orientation-phone-timer > span { display:block; height:100%; border-radius:6px; background:var(--student-primary); transform-origin:left center; }
+.orientation-phone-timer > span[data-running] { animation:orientation-timer linear forwards; }
+@keyframes orientation-timer { from { transform:scaleX(var(--orientation-timer-from)); } to { transform:scaleX(0); } }
+
+.orientation-phone-stage { flex:1; display:flex; flex-direction:column; gap:20px; min-width:0; padding-block:20px 12px; }
+.orientation-show > .orientation-phone-stage { padding-top:6px; }
+.orientation-reconnecting { align-self:center; }
+.orientation-phone-notice { color:var(--student-text-secondary); font-size:15px; font-weight:600; text-align:center; }
+.orientation-show .orientation-phone-notice { color:var(--show-secondary); }
+
+/* Centred pages: the start countdown, Get ready, Confirming the final positions and the ended page. */
+.orientation-phone-centre { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; padding:6px 4px 96px; text-align:center; }
+.orientation-phone-centre > :is(h1,h2) { font-size:28px; line-height:1.15; font-weight:800; letter-spacing:-.02em; }
+.orientation-phone-centre > p[role="timer"] { font-size:140px; line-height:1; font-weight:800; letter-spacing:-.05em; font-variant-numeric:tabular-nums; }
+.orientation-phone-ready { padding-bottom:110px; }
+.orientation-phone-ready > p[role="timer"] { color:var(--student-primary); }
+.orientation-phone-ended > :is(h1,h2) { font-size:30px; }
+.orientation-phone-ended > p { margin-bottom:12px; color:var(--show-secondary); font-size:16px; }
+.orientation-phone-ended > a { width:100%; }
+
+/* Lobby */
+.orientation-phone-lobby { flex:1; display:flex; flex-direction:column; gap:18px; }
+.orientation-lobby-intro { display:flex; flex-direction:column; align-items:center; gap:6px; padding-top:12px; text-align:center; }
+.orientation-lobby-intro > .orientation-lobby-check { width:48px; height:48px; color:var(--show-text); }
+.orientation-lobby-intro > h1 { margin-top:6px; color:var(--show-secondary); font-size:18px; font-weight:700; }
+.orientation-player-name { max-width:100%; font-size:34px; line-height:1.1; font-weight:800; letter-spacing:-.025em; }
+.orientation-player-count { display:flex; align-items:center; gap:8px; margin-top:4px; color:var(--show-secondary); font-size:16px; font-weight:700; }
+.orientation-player-count > svg { width:18px; height:18px; flex:none; color:var(--show-text); }
+.orientation-rules { display:flex; flex-direction:column; gap:4px; padding:14px 18px 6px; border:1px solid var(--show-glass-border); border-radius:16px; background:var(--show-glass); }
+.orientation-rules > h2 { color:var(--show-secondary); font-size:15px; font-weight:800; }
+.orientation-rules > ul { margin:0; padding:0; list-style:none; }
+.orientation-rules li { padding:11px 0; font-size:16px; line-height:1.4; font-weight:600; }
+.orientation-rules li + li { border-top:1px solid var(--show-glass-border); }
+.orientation-test-sound { display:flex; flex-direction:column; gap:8px; }
+.orientation-test-sound > p { color:var(--show-faint); text-align:center; font-size:14px; }
+.orientation-waiting { display:flex; align-items:center; justify-content:center; gap:8px; margin-top:auto; color:var(--show-secondary); font-size:15px; font-weight:600; }
+.orientation-waiting > svg { width:18px; height:18px; flex:none; color:var(--show-text); }
+
+/* Buttons on navy: solid white, white outline, or a white text button. */
+.orientation-show-button { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:52px; padding:0 16px; border:1px solid var(--show-outline); border-radius:12px; background:transparent; color:var(--show-text); font-size:17px; line-height:1.2; font-weight:800; text-align:center; text-decoration:none; cursor:pointer; }
+.orientation-show-button > svg { width:18px; height:18px; flex:none; }
+.orientation-show-button[data-variant="solid"] { border-color:var(--student-surface); background:var(--student-surface); color:var(--student-primary); }
+.orientation-show-button:disabled { cursor:default; opacity:.6; }
+.orientation-text-button { justify-self:center; align-self:center; min-height:44px; padding:0 12px; border:0; background:transparent; color:var(--student-primary); font-size:15px; font-weight:700; text-decoration:none; cursor:pointer; }
+.orientation-show .orientation-text-button { color:var(--show-text); }
+
+/* The question: rows change in place from the pick to the answer. */
+.orientation-phone-question { display:flex; flex-direction:column; gap:24px; }
+.orientation-phone-question > h1 { font-size:26px; line-height:1.25; font-weight:800; letter-spacing:-.02em; }
+.orientation-phone-question > h1[data-length="long"] { font-size:22px; line-height:1.3; }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tiles { display:flex; flex-direction:column; gap:10px; }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tile { display:flex; align-items:center; gap:14px; width:100%; min-height:60px; margin:0; padding:13px 14px; border:1px solid var(--student-control-border); border-radius:12px; background:var(--student-surface); box-shadow:none; color:var(--student-text-primary); text-align:left; font-size:17px; line-height:1.35; font-weight:600; }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tile-id { display:inline-flex; align-items:center; justify-content:center; flex:none; width:32px; min-width:32px; height:32px; border:1px solid var(--student-control-border); border-radius:8px; background:var(--student-surface); color:var(--student-primary); font-size:15px; font-weight:700; }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tile-text { display:flex; flex:1; flex-direction:column; gap:8px; min-width:0; padding:0; }
+.orientation-tile-line { display:flex; align-items:center; gap:10px; }
+.orientation-tile-line > span:first-child { flex:1; min-width:0; overflow-wrap:anywhere; }
+.orientation-tile-icon { display:inline-flex; flex:none; }
+.orientation-tile-icon > svg { width:22px; height:22px; }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tile[data-state="picked"] { border-color:var(--student-primary); background:var(--student-brand-surface); box-shadow:inset 0 0 0 1px var(--student-primary); }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tile[data-state="picked"] .orientation-tile-id { border-color:var(--student-primary); background:var(--student-primary); color:var(--student-primary-text); }
+.orientation-tile[data-state="picked"] .orientation-tile-icon { color:var(--student-primary); }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tile[data-state="muted"] { border-color:var(--student-border); color:var(--student-text-secondary); }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tile[data-state="muted"] .orientation-tile-id { border-color:var(--student-border); color:var(--student-text-muted); }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tile[data-state="correct"] { border-color:var(--student-success); background:var(--student-success-surface); box-shadow:inset 0 0 0 1px var(--student-success); }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tile[data-state="correct"] .orientation-tile-id { border-color:var(--student-success); background:var(--student-success); color:var(--student-primary-text); }
+.orientation-tile[data-state="correct"] .orientation-tile-icon { color:var(--student-success); }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tile[data-state="wrong"] { border-color:var(--student-error); background:var(--student-error-surface); box-shadow:inset 0 0 0 1px var(--student-error); }
+:is(.orientation-phone-game,.orientation-on-phones) .orientation-tile[data-state="wrong"] .orientation-tile-id { border-color:var(--student-error); background:var(--student-error); color:var(--student-primary-text); }
+.orientation-tile[data-state="wrong"] .orientation-tile-icon { color:var(--student-error); }
+.orientation-answer-retry { display:grid; gap:10px; color:var(--student-text-secondary); font-size:15px; font-weight:600; text-align:center; }
+
+/* Stats: the fastest correct answer (or the same empty space), the share who got it right, then a fact when there is one. */
+.orientation-stats { flex:1; display:flex; flex-direction:column; gap:16px; }
+.orientation-stats-top { min-height:74px; }
+.orientation-stats-fastest { display:flex; align-items:center; gap:12px; padding:14px 16px; border:1px solid var(--show-glass-border); border-radius:14px; background:var(--show-glass); }
+.orientation-show-icon { display:inline-flex; align-items:center; justify-content:center; flex:none; width:44px; height:44px; border-radius:50%; background:var(--show-icon); color:var(--show-text); }
+.orientation-show-icon > svg { width:22px; height:22px; }
+.orientation-stats-fastest > span:last-child { display:flex; flex-direction:column; gap:2px; min-width:0; }
+.orientation-stats-fastest > span:last-child > span { color:var(--show-secondary); font-size:14px; font-weight:700; }
+.orientation-stats-fastest strong { font-size:18px; font-weight:800; overflow-wrap:anywhere; }
+.orientation-stats-centre { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; text-align:center; }
+.orientation-stats-centre > p { font-size:24px; font-weight:800; }
+.orientation-stats-centre > .orientation-stats-figure { font-size:120px; line-height:1; letter-spacing:-.05em; font-variant-numeric:tabular-nums; }
+.orientation-stats-centre > .orientation-stats-none { font-size:32px; line-height:1.15; letter-spacing:-.02em; }
+.orientation-stats-fact { display:flex; flex-direction:column; gap:6px; padding:18px; border:1px solid var(--show-glass-border); border-radius:16px; background:var(--show-glass); }
+.orientation-stats-fact > h2 { font-size:22px; line-height:1.2; font-weight:800; }
+.orientation-stats-fact > p { color:var(--show-secondary); font-size:16px; line-height:1.45; font-weight:600; }
+
+/* As it stands, Just off the podium, Top departments and Prize winners. */
+.orientation-board { display:flex; flex-direction:column; gap:10px; }
+.orientation-board > h2 { font-size:30px; line-height:1.15; font-weight:800; letter-spacing:-.02em; }
+.orientation-board-note { display:flex; align-items:center; gap:6px; margin:2px 0 6px; color:var(--show-secondary); font-size:16px; font-weight:600; }
+.orientation-board-note > svg { width:18px; height:18px; flex:none; color:var(--show-text); }
+.orientation-leaderboard { display:flex; flex-direction:column; gap:8px; min-width:0; }
+.orientation-leaderboard > ol { display:flex; flex-direction:column; gap:6px; margin:0; padding:0; list-style:none; }
+.orientation-leader { display:grid; grid-template-columns:26px minmax(0,1fr) auto 36px; align-items:center; gap:10px; height:44px; padding:0 14px; border:1px solid var(--show-glass-border); border-radius:12px; background:var(--show-glass); color:var(--show-text); font-size:16px; }
+.orientation-leaderboard:not([data-movement]) .orientation-leader { grid-template-columns:26px minmax(0,1fr) auto; }
+.orientation-leader > b { color:var(--show-secondary); font-size:15px; font-weight:800; font-variant-numeric:tabular-nums; }
+.orientation-leader[data-place] > b { color:var(--show-text); }
+.orientation-leader-name { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:700; }
+.orientation-leader > strong { font-weight:800; font-variant-numeric:tabular-nums; }
+.orientation-movement { display:inline-flex; justify-self:end; align-items:center; gap:1px; color:var(--show-text); font-size:13px; font-weight:700; white-space:nowrap; }
+.orientation-movement > svg { width:14px; height:14px; flex:none; }
+.orientation-leader[data-me] { border-color:var(--student-surface); background:var(--student-surface); color:var(--student-text-primary); }
+.orientation-leader[data-me] > b,.orientation-leader[data-me] small { color:var(--student-primary); }
+.orientation-leader[data-me] small { font:inherit; }
+.orientation-leader[data-me] .orientation-leader-name { font-weight:800; }
+.orientation-leader[data-me] .orientation-movement[data-direction="up"] { color:var(--student-success); }
+.orientation-leader[data-me] .orientation-movement[data-direction="down"] { color:var(--student-error); }
+.orientation-pinned-player .orientation-leader { height:46px; }
+.orientation-board-gap { color:var(--show-faint); text-align:center; font-size:16px; line-height:1; }
+.orientation-departments,.orientation-winners { gap:4px; }
+.orientation-departments > .orientation-board-note { margin-bottom:8px; }
+:is(.orientation-departments,.orientation-winners) > ol { display:flex; flex-direction:column; gap:8px; margin:0; padding:0; list-style:none; }
+.orientation-winners > ol { margin-top:10px; }
+:is(.orientation-departments,.orientation-winners) li { display:grid; grid-template-columns:26px minmax(0,1fr) auto; align-items:center; gap:10px; padding:11px 14px; border:1px solid var(--show-glass-border); border-radius:12px; background:var(--show-glass); color:var(--show-text); }
+.orientation-departments li > b { color:var(--show-secondary); font-size:15px; font-weight:800; font-variant-numeric:tabular-nums; }
+.orientation-departments li[data-place] > b { color:var(--show-text); }
+:is(.orientation-departments,.orientation-winners) li > span { display:flex; flex-direction:column; gap:2px; min-width:0; }
+.orientation-departments li > span > strong { font-size:16px; font-weight:700; overflow-wrap:anywhere; }
+.orientation-departments li small { color:var(--show-faint); font-size:13px; font-weight:500; }
+.orientation-departments li > strong { font-size:20px; font-weight:800; font-variant-numeric:tabular-nums; }
+.orientation-departments li[data-me] { border-color:var(--student-surface); background:var(--student-surface); color:var(--student-text-primary); }
+.orientation-departments li[data-me] :is(b,small),.orientation-departments li[data-me] > strong { color:var(--student-primary); }
+.orientation-departments li[data-me] small { font-weight:700; }
+.orientation-departments li[data-me] > span > strong { font-weight:800; }
+.orientation-winners li { grid-template-columns:26px minmax(0,1fr); gap:12px; padding:14px; }
+.orientation-winners li > b { font-size:17px; font-weight:800; }
+.orientation-winners li strong { font-size:18px; font-weight:800; overflow-wrap:anywhere; }
+.orientation-winners li > span > span { color:var(--show-secondary); font-size:15px; font-weight:600; overflow-wrap:anywhere; }
+.orientation-winners-note { display:flex; align-items:flex-start; gap:10px; margin-top:16px; color:var(--show-secondary); font-size:15px; line-height:1.45; font-weight:600; }
+.orientation-winners-note > svg { width:20px; height:20px; flex:none; color:var(--show-text); }
+
+/* Podium: the current block is solid white; earlier ones stay at 14%. Blocks rise with scaleY from the bottom. */
+.orientation-podium { flex:1; display:flex; flex-direction:column; gap:10px; }
+.orientation-podium-reveal { display:flex; flex-direction:column; align-items:center; gap:10px; padding-top:24px; text-align:center; }
+.orientation-podium-reveal > div { display:flex; flex-direction:column; align-items:center; gap:10px; }
+.orientation-podium-place { display:flex; align-items:center; gap:6px; color:var(--show-secondary); font-size:16px; font-weight:700; }
+.orientation-podium-place > svg { width:20px; height:20px; flex:none; color:var(--show-text); }
+.orientation-podium-reveal h2 { font-size:42px; line-height:1.05; font-weight:800; letter-spacing:-.03em; }
+.orientation-podium-reveal > div > p { color:var(--show-secondary); font-size:18px; font-weight:600; }
+.orientation-podium-blocks { display:flex; align-items:flex-end; gap:8px; width:100%; margin-top:auto; padding-top:24px; }
+.orientation-podium-column { flex:1; display:flex; flex-direction:column; align-items:center; gap:8px; min-width:0; }
+.orientation-podium-column > span { min-height:20px; font-size:14px; font-weight:700; text-align:center; overflow-wrap:anywhere; opacity:0; }
+.orientation-podium-column > div { display:flex; justify-content:center; width:100%; height:170px; padding-top:12px; border-radius:12px 12px 0 0; background:var(--show-glass-border); color:var(--show-text); font-size:28px; font-weight:800; transform:scaleY(0); transform-origin:bottom; }
+.orientation-podium-column[data-position="2"] > div { height:120px; }
+.orientation-podium-column[data-position="3"] > div { height:90px; }
+.orientation-podium-column[data-shown] > span { opacity:1; }
+.orientation-podium-column[data-shown] > div { transform:scaleY(1); }
+.orientation-podium-column[data-current] > div { background:var(--student-surface); color:var(--student-primary); }
+
+/* Quiz stats */
+.orientation-game-stat { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:6px 4px 96px; text-align:center; }
+.orientation-game-stat-count { color:var(--show-faint); font-size:15px; font-weight:700; }
+.orientation-game-stat > .orientation-show-icon { width:72px; height:72px; background:color-mix(in srgb,var(--student-primary-text) 10%,transparent); }
+.orientation-game-stat > .orientation-show-icon > svg { width:34px; height:34px; }
+.orientation-game-stat > h2 { margin-top:6px; font-size:22px; font-weight:800; }
+.orientation-game-stat > .orientation-game-stat-figure { font-size:96px; line-height:1; font-weight:800; letter-spacing:-.04em; font-variant-numeric:tabular-nums; }
+.orientation-game-stat > p:last-child { margin-top:4px; color:var(--show-secondary); font-size:19px; line-height:1.35; font-weight:600; }
+
+/* Your result */
+.orientation-phone-final { display:flex; flex-direction:column; gap:22px; }
+.orientation-final-position { display:flex; flex-direction:column; align-items:center; gap:4px; text-align:center; }
+.orientation-final-position > h1 { color:var(--show-secondary); font-size:16px; font-weight:700; }
+.orientation-final-position > strong { font-size:84px; line-height:1; font-weight:800; letter-spacing:-.04em; }
+.orientation-final-position > p { color:var(--show-secondary); font-size:17px; font-weight:600; }
+.orientation-final-position[data-winner] { gap:6px; }
+.orientation-final-position[data-winner] > .orientation-prize-icon { width:44px; height:44px; color:var(--show-text); }
+.orientation-final-position[data-winner] > h1 { color:var(--show-text); font-size:32px; line-height:1.15; font-weight:800; letter-spacing:-.02em; }
+.orientation-final-position[data-winner] > p { font-size:16px; }
+.orientation-final-prize { display:flex; flex-direction:column; gap:4px; padding:18px 20px; border-radius:16px; background:var(--student-surface); color:var(--student-text-primary); text-align:center; }
+.orientation-final-prize .orientation-prize-label { color:var(--student-text-secondary); font-size:14px; font-weight:700; }
+.orientation-final-prize .orientation-prize-name { font-size:20px; font-weight:800; }
+.orientation-final-prize .orientation-ticket-owner { color:var(--student-text-secondary); font-size:15px; font-weight:700; }
+.orientation-final-prize .orientation-ticket-code { display:flex; flex-direction:column; align-items:center; gap:2px; margin-top:12px; padding-top:12px; border-top:1px solid var(--student-border); }
+.orientation-ticket-code > span { color:var(--student-text-secondary); font-size:14px; font-weight:700; }
+.orientation-final-prize .orientation-claim-code { color:var(--student-primary); font-size:44px; line-height:1.1; font-weight:800; letter-spacing:.18em; font-variant-numeric:tabular-nums; }
+.orientation-final-prize .orientation-prize-instruction { margin-top:8px; color:var(--student-text-secondary); font-size:14px; line-height:1.45; }
+.orientation-collected { display:inline-flex; align-items:center; gap:6px; color:var(--student-success); font-size:17px; font-weight:800; }
+.orientation-collected > svg { width:20px; height:20px; flex:none; }
+.orientation-final-standings,.orientation-rating { display:flex; flex-direction:column; gap:10px; }
+.orientation-final-standings { gap:8px; }
+.orientation-final-standings > h2,.orientation-rating > h2 { font-size:18px; font-weight:800; }
+.orientation-final-departments { margin:6px 0 0; }
+.orientation-final-departments > div { display:flex; justify-content:space-between; gap:12px; padding:10px 0; border-top:1px solid var(--show-divider); font-size:15px; }
+.orientation-final-departments dt { flex:none; color:var(--show-secondary); font-weight:600; }
+.orientation-final-departments dd { margin:0; font-weight:800; text-align:right; overflow-wrap:anywhere; }
+.orientation-department-place { white-space:nowrap; }
+.orientation-rating > div { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+.orientation-rating .orientation-show-button { min-height:48px; padding:8px 4px; border-radius:10px; font-size:14px; font-weight:700; }
+.orientation-rating .orientation-show-button[aria-pressed="true"] { border-color:var(--student-surface); background:var(--student-surface); color:var(--student-primary); }
+.orientation-rating > p { color:var(--show-secondary); font-size:14px; }
+.orientation-final-actions { display:flex; flex-direction:column; gap:10px; }
+.orientation-final-actions > p { color:var(--show-secondary); font-size:14px; text-align:center; }
+
+/* Join */
+.orientation-join { display:grid; gap:12px; }
+.orientation-join > .orientation-phone-brand { padding-block:14px; }
+.orientation-join h1 { color:var(--student-primary); font-size:30px; line-height:1.15; font-weight:800; letter-spacing:-.02em; }
+.orientation-join p { color:var(--student-text-secondary); font-size:15px; line-height:1.45; }
+.orientation-join form { gap:18px; }
+.orientation-join label { gap:6px; font-size:14px; font-weight:700; }
+.orientation-join input { min-height:52px; border-radius:10px; font-size:17px; font-weight:600; }
+.orientation-join input[inputmode="numeric"] { font-size:22px; font-weight:800; letter-spacing:.16em; font-variant-numeric:tabular-nums; }
+.orientation-join button { min-height:52px; border-radius:12px; font-size:17px; font-weight:800; }
+
+@media (hover:hover) and (pointer:fine) {
+  .orientation-phone-sound:hover { background:var(--student-brand-surface); }
+  [data-look="show"] .orientation-phone-sound:hover,.orientation-show-button:not(:disabled):not([data-variant="solid"]):hover { background:var(--show-glass); }
+  .orientation-phone-game .orientation-tile:not(:disabled):hover { border-color:var(--student-primary); }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .orientation-phone-stage { animation:orientation-stage-in 220ms ease-out; }
+  .orientation-podium-reveal > div { animation:orientation-stage-in 300ms ease-out; }
+  .orientation-podium-column[data-current] > div { animation:orientation-rise 700ms cubic-bezier(.2,0,0,1) backwards; }
+  .orientation-podium-column[data-current] > span { animation:orientation-fade-in 400ms ease-out 300ms backwards; }
+  /* Rows slide from their earlier places after a 400 ms hold; arrows fade in after the slide. */
+  .orientation-leaderboard[data-animate] > ol:first-child > li { animation:orientation-rank-slide 650ms cubic-bezier(.2,0,0,1) 400ms backwards; }
+  .orientation-leaderboard[data-animate] > ol:first-child > li[data-new] { animation-name:orientation-rank-enter; }
+  .orientation-leaderboard[data-animate] .orientation-movement { animation:orientation-fade-in 200ms ease-out 1050ms backwards; }
+  @keyframes orientation-stage-in { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes orientation-fade-in { from { opacity:0; } to { opacity:1; } }
+  @keyframes orientation-rise { from { transform:scaleY(0); } to { transform:scaleY(1); } }
+  @keyframes orientation-rank-slide { from { transform:translateY(var(--orientation-row-from)); } to { transform:translateY(0); } }
+  @keyframes orientation-rank-enter { from { transform:translateY(var(--orientation-row-from)); opacity:0; } to { transform:translateY(0); opacity:1; } }
+}
+@media (prefers-reduced-motion:reduce) {
+  :is(.orientation-phone-game,.orientation-on-phones,.orientation-staff-collection) * { animation:none !important; transition:none !important; scroll-behavior:auto; }
+}

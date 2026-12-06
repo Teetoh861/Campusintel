@@ -1,82 +1,70 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
-import { HOST_POLL_MS, GET_READY_MS, hostStateSchema, MESSAGES } from '@/lib/orientation/contract'
-import type { HostState } from '@/lib/orientation/contract'
+import { HOST_POLL_MS, hostStateSchema, MESSAGES } from '@/lib/orientation/contract'
+import type { EventCommand, HostState } from '@/lib/orientation/contract'
 import { quizRequest } from '@/lib/orientation/client'
-import { optionLetter, quizRemaining } from '@/lib/orientation/clock'
+import { finishAction, nextChangeAt, timeline } from '@/lib/orientation/event-flow'
 import { useQuizPoll } from './useQuizPoll'
-import { HostQuestions } from './HostQuestions'
-import { HostResults } from './HostResults'
-import { HostPrizes } from './HostPrizes'
-import { HostJoining } from './HostJoining'
-import { HostStaff } from './HostStaff'
-import { StartCountdown } from './StartCountdown'
-import { quizButton, quizInput, quizSecondary } from './parts'
+import { useEventClock } from './useEventClock'
+import { OperatorPlay } from './OperatorPlay'
+import { HostPlayTools } from './HostPlayTools'
+import { quizButton } from './parts'
 
-const interval = () => HOST_POLL_MS
-type Command = 'lobby'|'start'|'next'|'skip'|'hide'|'end'|'draw'|'collect'|'off'|'prizes'|'staff-add'|'staff-remove'|'reset'
-/** Operator-only controller. Transitions name their round; all authority, times and awards come from SQL. */
-export function OrientationHost({ token, initial = null }: { token: string; initial?: HostState | null }) {
-  const [eventId,setEventId] = useState<string | null>(null)
-  const [pending,setPending] = useState(false), [notice,setNotice] = useState(''), [prizesDirty,setPrizesDirty] = useState(false)
-  const [origin,setOrigin] = useState(''), [now,setNow] = useState<number | null>(null)
-  const lock = useRef(false)
-  const poll = useQuizPoll<HostState>(initial,hostStateSchema,'/api/orientation/host' + (eventId ? '?event=' + eventId : ''),interval)
-  const data = poll.data
-  useEffect(() => { setOrigin(window.location.origin); const timer = setInterval(() => setNow(performance.now()),200); return () => clearInterval(timer) },[])
-  useEffect(() => { setPrizesDirty(false) },[data?.eventId])
-  useEffect(() => { if (eventId === null && data?.eventId) setEventId(data.eventId) },[eventId,data?.eventId])
-  async function command(action: Command, target?: string, extra: { prizes?: string[]; email?: string } = {}): Promise<boolean> {
-    if (lock.current || !data?.eventId) return false
-    lock.current = true; setPending(true); setNotice('')
-    const sentAt = performance.now()
+const interval=()=>HOST_POLL_MS
+/** End and Draw after question 15 are sent once each, with one retry this long after a failure. */
+const FINISH_RETRY_MS=2_000
+const FINISH_TRIES=2
+/** Commands retain their round ID; stale replies are harmless when two operator pages are open. */
+export function OrientationHost({ token,initial=null }: { token: string; initial?: HostState|null }) {
+  const [pending,setPending]=useState(false), [notice,setNotice]=useState(''), [prizesDirty,setPrizesDirty]=useState(false)
+  const [origin,setOrigin]=useState('')
+  const [prizeDraft,setPrizeDraft]=useState<string[]|undefined>()
+  const [finish,setFinish]=useState({ key:'',tries:0 })
+  const lock=useRef(false)
+  const poll=useQuizPoll(initial,hostStateSchema,'/api/orientation/host',interval)
+  const data=poll.data, room=data?.room??null
+  const now=useEventClock(room?timeline(room).serverNow:null,poll.receivedAt,at=>room?nextChangeAt(room,at,{host:true}):null)
+  useEffect(()=>setOrigin(window.location.origin),[])
+  useEffect(()=>{ setPrizesDirty(false); setPrizeDraft(undefined) },[data?.eventId])
+  useEffect(()=>{ if(data?.phase==='draft') { setPrizesDirty(false); setPrizeDraft(undefined) } },[data?.phase])
+  async function command(action: EventCommand,target?: string,extra: { prizes?: string[]; email?: string }={}): Promise<boolean> {
+    if(lock.current || !data?.eventId) return false
+    lock.current=true; setPending(true); setNotice('')
+    const sentAt=performance.now()
     try {
-      const value = await quizRequest('/api/orientation',{ action,eventId: data.eventId,questionId: data.questionId ?? null,target,...extra },token)
-      const parsed = hostStateSchema.safeParse(value)
-      if (parsed.success) { poll.adopt(parsed.data,sentAt); return true }
-      setNotice(value && typeof value === 'object' && 'status' in value && typeof value.status === 'string' ? MESSAGES[value.status] ?? 'The command was not completed. Check the current quiz.' : 'The command was not completed.')
+      const value=await quizRequest('/api/orientation',{ action,eventId:data.eventId,questionId:data.questionId??null,target,...extra },token)
+      const parsed=hostStateSchema.safeParse(value)
+      if(parsed.success) { poll.adopt(parsed.data,sentAt); return true }
+      if(value && typeof value==='object' && 'status' in value && value.status==='stale') return false
+      setNotice(value && typeof value==='object' && 'status' in value && typeof value.status==='string'
+        ? MESSAGES[value.status]??'The command was not completed. Check the current quiz.':'The command was not completed.')
     } catch { setNotice('The command could not be confirmed. Check the current quiz before trying again.') }
-    finally { lock.current = false; setPending(false); poll.refresh() }
+    finally { lock.current=false; setPending(false); poll.refresh() }
     return false
   }
-  if (poll.signedOut) return <div className="grid gap-4"><h1 className="text-2xl font-bold">Host access required</h1><Link className={quizButton} href="/login?next=/admin">Sign in</Link></div>
-  if (!data) return <p role="status">{poll.error || 'Loading the host screen…'}</p>
-  const selected = !eventId || data.eventId === eventId
-  const disabled = pending || Boolean(poll.error) || !selected
-  const remaining = data.serverNow && data.closesAt && poll.sentAt !== null && now !== null ? quizRemaining(data.serverNow,data.closesAt,poll.sentAt,now) : null
-  const ready = data.serverNow && data.opensAt && poll.receivedAt !== null && now !== null ? quizRemaining(data.serverNow,data.opensAt,poll.receivedAt,now) : null
-  const current = data.questions?.find(question => question.current)
-  return <div className="grid gap-6">
-    <h1 className="text-3xl font-bold">Orientation quiz host</h1>
-    <label className="grid max-w-xl gap-2 font-semibold">Imported quiz<select className={quizInput} value={eventId ?? data.eventId ?? ''} disabled={pending} onChange={event => setEventId(event.target.value)}>
-      {data.events.map(event => <option key={event.id} value={event.id}>{event.title} · {event.kind} · {event.phase}</option>)}
-    </select></label>
-    {poll.error && <p role="alert">{poll.error} Controls are paused.</p>}
-    {notice && <p role="status" className="rounded-ci-btn border border-student-border bg-student-brand-surface p-3">{notice}</p>}
-    {data.status === 'empty' ? <p>Import a checked question pack with scripts/orientation/import.cjs, then reload this page.</p> : !selected ? <p role="status">Loading the selected quiz…</p> : <>
-      <div className="grid items-start gap-6 desktop:grid-cols-2"><div className="grid gap-6"><section className="student-surface grid gap-5">
-        <div><h2 className="break-words text-2xl font-bold">{data.title}</h2><p className="mt-2 font-semibold">{data.kind} · {data.phase} · {data.players?.length ?? 0} joined</p></div>
-        {data.pin && ['lobby','live'].includes(data.phase ?? '') && <>
-          <div><p className="text-lg font-semibold">Game PIN</p><p className="font-mono text-6xl font-bold tracking-wider">{data.pin}</p></div>
-        </>}
-        {current && data.phase === 'live' && data.serverNow && (ready !== null && ready > GET_READY_MS ? <StartCountdown heading="h2" startsAt={data.startsAt ?? null} serverNow={data.serverNow} receivedAt={poll.receivedAt} /> : <div className="grid gap-2"><p className="font-semibold">Question {data.number} of 15 · {data.answered} answered</p><p className="break-words text-xl font-bold">{current.prompt}</p><ol className="grid gap-2">{current.options.map((text,index) => <li key={index}>{optionLetter(index)}. {text}{index === current.correct && <strong> · Correct</strong>}</li>)}</ol>
-          <p role="timer" className="text-lg font-semibold">{ready && ready > 0 ? `Get ready · ${Math.ceil(ready / 1000)} s` : `Time left · ${Math.ceil((remaining ?? 0) / 1000)} s`}</p></div>)}
-        <div className="grid gap-3 tablet:grid-cols-2">
-          {data.phase === 'draft' && <button className={quizButton} disabled={disabled} onClick={() => { void command('lobby') }}>Open lobby</button>}
-          {data.phase === 'lobby' && <button className={quizButton} disabled={disabled || prizesDirty || !data.winnerCount} onClick={() => { void command('start') }}>Start quiz</button>}
-          {data.phase === 'live' && <>
-            <button className={quizButton} disabled={disabled || remaining === null || remaining > 0 || data.number === 15} onClick={() => { void command('next') }}>Next question</button>
-            <button className={quizSecondary} disabled={disabled} onClick={() => { if (window.confirm('Replace this question with an unused spare? This question will not count.')) void command('skip') }}>Skip to a spare</button>
-            <button className={quizButton} disabled={disabled || prizesDirty || data.number !== 15 || remaining === null || remaining > 0} onClick={() => { void command('end') }}>End quiz</button>
-          </>}
-          {data.phase !== 'off' && <button className={quizSecondary} disabled={disabled} onClick={() => { if (window.confirm(data.ties?.needed ? 'The prize draw is still pending. Switch off and cancel the prizes?' : 'Switch off this quiz? Joining and play will stop.')) void command('off') }}>Switch off</button>}
-          {data.kind === 'practice' && data.phase !== 'draft' && <button className={quizSecondary} disabled={disabled} onClick={() => { if (window.confirm('Reset this practice quiz? Everyone who joined, their answers and the results are removed. The questions, prizes and staff stay.')) void command('reset') }}>Reset practice quiz</button>}
-        </div>
-      </section><HostResults state={data} pending={disabled} command={(action,target) => { void command(action,target) }} /></div><div className="grid gap-6"><HostPrizes key={data.eventId} state={data} pending={disabled} onDirty={setPrizesDirty} save={prizes => command('prizes',undefined,{ prizes })} />
-        <HostStaff key={'staff-' + data.eventId} state={data} pending={disabled} add={email => command('staff-add',undefined,{ email })} remove={id => { void command('staff-remove',id) }} />
-        {data.phase !== 'ended' && data.phase !== 'off' && <><HostJoining origin={origin} pin={data.pin} /><HostQuestions state={data} /></>}
-      </div></div>
-    </>}
+  const send=useRef(command)
+  send.current=command
+  // After question 15 nothing is pressed: End goes once the final standings hold ends, and Draw once the room asks for one.
+  // Each is sent at most twice (once, then one retry); after that the host gets the button.
+  const finalizeBlocked=prizesDirty || (data?.phase==='lobby' && !data.winnerCount)
+  const finishing=room?finishAction(room,now):null, finishKey=room && finishing?`${room.eventId}:${finishing}`:''
+  const tries=finish.key===finishKey?finish.tries:0
+  const waiting=!finishing || tries>=FINISH_TRIES || pending || Boolean(poll.error) || finalizeBlocked
+  useEffect(()=>{
+    if(waiting || !finishing) return
+    const timer=setTimeout(()=>{ setFinish({ key:finishKey,tries:tries+1 }); void send.current(finishing) },tries===0?0:FINISH_RETRY_MS)
+    return ()=>clearTimeout(timer)
+  },[waiting,finishing,finishKey,tries])
+  if(poll.signedOut) return <div className="grid gap-4"><h1 className="text-2xl font-bold">Host access required</h1><Link className={quizButton} href="/login?next=/admin">Sign in</Link></div>
+  if(!data) return <p role="status">{poll.error||'Loading the host screen…'}</p>
+  const disabled=pending || Boolean(poll.error)
+  if(room) return <OperatorPlay data={data} room={room} now={now} token={token} pending={pending} disabled={disabled} notice={poll.error||notice}
+    finalizeBlocked={finalizeBlocked} finishing={finishing?tries>=FINISH_TRIES && !pending?'stuck':'auto':null} origin={origin} onCommand={action=>{ void command(action) }}
+    tools={<HostPlayTools data={data} origin={origin} pending={disabled} prizeDraft={prizeDraft} prizesDirty={prizesDirty} onDraft={setPrizeDraft}
+      onDirty={dirty=>{ setPrizesDirty(dirty); if(!dirty) setPrizeDraft(undefined) }} command={command} />} />
+  if(data.status==='empty') return <div className="orientation-host grid gap-6"><h1 className="text-3xl font-bold">Orientation quiz host</h1>
+    <p>Import a checked question pack with scripts/orientation/import.cjs, then reload this page.</p>
   </div>
+  return <p role="status">{poll.error||'Loading the host screen…'}</p>
 }

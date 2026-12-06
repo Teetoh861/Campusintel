@@ -181,6 +181,10 @@ test('selection changes go through support, and error recovery retains canonical
   assert.equal(anchor(html, '/profile-selection'), undefined)
   assert.ok(anchor(html, '/contact#your-courses'))
   assert.match(html, /Picked the wrong department, level or semester\?/)
+  // The line stays here (the Dashboard no longer has it), its link navy and bold with a 44px target, never underlined.
+  const contact = new Set(/class="([^"]+)"/.exec(anchor(html, '/contact#your-courses'))[1].split(/\s+/))
+  for (const token of ['inline-flex', 'min-h-11', 'font-bold', 'text-student-primary', 'student-focus-control']) assert.ok(contact.has(token), token)
+  assert.ok(![...contact].some(token => /underline/.test(token)), [...contact].join(' '))
   for (const field of ['department', 'academicLevel', 'academicPeriod']) {
     f.state.profile = { ...profile, selection: { ...profile.selection,
       [field]: { ...profile.selection[field], isActive: false } } }

@@ -424,10 +424,12 @@ test('the closing section has its actions, the community link and one waitlist l
   match(closing, /<p class="faculty">Not in Management Sciences\? <a /)
   // The page lists no faculties, so the line does not speak of a list.
   noMatch(visibleText(html), /not listed/i)
-  // The waitlist is a text link on the Navy card: no mark of its own, and no picture in the section but the community mark.
+  // The waitlist is a bold text link on the Navy card, never underlined (owner, 6 Dec 2026): no mark of its own, and no
+  // picture in the section but the community mark.
   const waitlist = anchors(closing).find(link => link.text.startsWith('Join the waitlist'))
   noMatch(waitlist.inner, /<img/)
-  match(waitlist.attributes, /underline/)
+  noMatch(waitlist.attributes, /underline/)
+  match(waitlist.attributes, /\bfont-bold\b/)
   assert.deepEqual(imageTags(closing).map(srcOf), ['/landing/icons/whatsapp-glyph-white.png'])
   assert.deepEqual(hrefsFor(html.slice(html.lastIndexOf('<footer')), 'Join the WhatsApp community (opens in a new tab)'),
     [CONFIGURED.NEXT_PUBLIC_WHATSAPP_COMMUNITY_URL])
@@ -674,6 +676,13 @@ test('the FAQ email address stays whole: the help card gives it a line of its ow
   const email = anchors(help).find(link => link.href.startsWith('mailto:'))
   assert.equal(email.text, 'hello@campusintell.com')
   match(email.attributes, /\bwhitespace-nowrap\b/)
+  // Both help links are running-text links: navy and bold, never underlined (owner, 6 Dec 2026). The .student-link rule
+  // itself is checked in styles/student-links.test.cjs.
+  assert.deepEqual(anchors(help).map(link => link.text), ['Instagram (opens in a new tab)', 'hello@campusintell.com'])
+  for (const link of anchors(help)) {
+    match(link.attributes, /\bstudent-link\b/)
+    noMatch(link.attributes, /underline/)
+  }
   noMatch(email.attributes, /overflow-wrap|break-(?:all|words)/)
   // The words sit beside the picture while they have the address's width, and below it when they do not.
   const css = landingCss()

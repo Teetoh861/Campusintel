@@ -36,6 +36,7 @@ export async function POST(request: Request) {
       p_pin: command.pin,p_first_name: command.firstName,p_surname: command.surname })
     else if (command.action === 'answer') result = await access.context.client.rpc('orientation_answer',{
       p_event: command.eventId,p_question: command.questionId,p_option: command.option })
+    else if (command.action === 'rate') result = await access.context.client.rpc('orientation_rate',{ p_event: command.eventId,p_rating: command.rating })
     else result = await access.context.client.rpc('orientation_host_command',{
       p_event: command.eventId,p_action: command.action,p_question: command.questionId,
       p_target: command.target ?? null,p_prizes: command.prizes ?? null,p_email: command.email ?? null })
