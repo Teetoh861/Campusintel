@@ -309,6 +309,8 @@ test('failed, unavailable, invalid and revoked saves have controlled outcomes', 
     // The page's name never breaks across two lines, however narrow the screen.
     for (const link of elementNodes(f.notice()).filter(node => node.props?.href === '/contact')) {
       assert.match(link.props.className, /(?:^| )whitespace-nowrap(?: |$)/, body.status)
+      // Navy and bold, never underlined (owner, 6 Dec 2026).
+      assert.equal(link.props.className, 'whitespace-nowrap font-bold text-student-primary', body.status)
     }
     assert.equal(nodes(f.render()).find(node => node.type === 'button' && node.props.type === 'submit').props.disabled, false)
   }
@@ -555,6 +557,8 @@ test('item 6: "My department isn’t listed" sits under the department list whil
   assert.ok(link, 'offered while setting up')
   assert.equal(textOf(link.props.children), 'My department isn’t listed')
   assert.match(link.props.className, /min-h-11/, 'a 44 px touch target')
+  // The running-text link: navy and bold, never underlined (.student-link, in styles/student-links.test.cjs).
+  assert.equal(link.props.className, 'student-link inline-flex min-h-11 items-center text-sm font-bold')
   const at = node => all.indexOf(node)
   assert.ok(at(f.select('department')) < at(link) && at(link) < at(all.find(node => node.props?.id === 'academic-level')),
     'right under the department list, before the level')

@@ -1,6 +1,7 @@
-// app/dashboard/dashboard.test.cjs — Personalized course-file navigation, unchanged private Continue behavior, and free
-// access: one card at the top while this student can claim it (one who tapped Not now after sign-up), then a small tag
-// beside the student's name with its last day ("Free until {day}") and, in its last 7 days, a notice with View plans.
+// app/dashboard/dashboard.test.cjs — Personalized course-file navigation, unchanged private Continue behavior, the plan the
+// student has now as a field of the identity card (owner, 6 Dec 2026: every student has one, Free without other access),
+// and free access: one card at the top while this student can claim it (one who tapped Not now after sign-up), then the
+// Plan field names it Early Access and, in its last 7 days, a notice with View plans.
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
 const fs = require('node:fs')
@@ -24,6 +25,22 @@ const planRead = ({ free_month = null, ...overrides } = {}) => ({ status: 'ok', 
   early_access: { status: 'not-listed', starts_at: null, ends_at: null, enrollment_closes_at: END },
   ...overrides }), free_month } })
 const hoursFromNow = hours => new Date(Date.parse(NOW) + hours * 3_600_000).toISOString()
+// The value styles/student-app.css gives `property` on rules written exactly as `selector`, at a viewport `width`.
+const studentCss = require('postcss').parse(fs.readFileSync(path.join(root, 'styles/student-app.css'), 'utf8'))
+function cssAt(selector, property, width) {
+  let value
+  studentCss.walkRules(rule => {
+    if (!rule.selectors.includes(selector)) return
+    for (let parent = rule.parent; parent; parent = parent.parent) {
+      if (parent.type !== 'atrule' || parent.name !== 'media') continue
+      const min = /min-width:\s*(\d+)px/.exec(parent.params)
+      const max = /max-width:\s*(\d+)px/.exec(parent.params)
+      if ((min && width < Number(min[1])) || (max && width > Number(max[1]))) return
+    }
+    rule.walkDecls(property, item => { value = item.value })
+  })
+  return value
+}
 
 async function fixture(run) {
   const load = Module._load, tsx = Module._extensions['.tsx'], cache = { ...require.cache }
@@ -113,24 +130,28 @@ test('sprint plan 23 Oct item 2: home is a real personalized command centre with
   assert.doesNotMatch(fs.readFileSync(path.join(__dirname, 'page.tsx'), 'utf8'), /CourseRow|use client|cache\(|unstable_cache|use cache/)
 }))
 
-test('only verified tester access keeps Dashboard Change; ordinary students use the selection support panel', async () => fixture(async f => {
+// The course-change line ("Picked the wrong department, level or semester? Contact us …") and its no-longer-available
+// variant, in any form the Dashboard could render them.
+const COURSE_CHANGE = /Picked the wrong department|no longer available|change it for you|href="\/contact#your-courses"|dashboard-selection-help/
+
+test('owner, 6 Dec 2026: no course-change line on the Dashboard, for any plan or selection; only tester access keeps Change', async () => fixture(async f => {
   for (const source of ['paid', 'early_access', 'tester']) {
     f.state.plan = planRead({ tier: 'full', access: { source, ends_at: hoursFromNow(24 * 20) } })
     const html = await f.html()
     assert.equal(html.includes('href="/profile-selection"'), source === 'tester', source)
-    assert.equal(html.includes('href="/contact#your-courses"'), source !== 'tester', source)
-    assert.equal(html.includes('Picked the wrong department, level or semester?'), source !== 'tester', source)
+    assert.doesNotMatch(html, COURSE_CHANGE, source)
   }
   f.state.plan = { status: 'unavailable' }
   assert.doesNotMatch(await f.html(), /href="\/profile-selection"/)
+  assert.doesNotMatch(await f.html(), COURSE_CHANGE)
+  // Not even when the saved department, level or semester is no longer offered: My Courses and Profile say so.
   for (const field of ['department', 'academicLevel', 'academicPeriod']) {
     f.state.profile.selection[field].isActive = false
-    const html = await f.html()
-    assert.equal((html.match(/Your department, level or semester is no longer available\./g) || []).length, 1)
-    assert.match(html, /href="\/contact#your-courses"/)
-    assert.doesNotMatch(html, /Picked the wrong department|Update your profile/)
+    assert.doesNotMatch(await f.html(), COURSE_CHANGE, field)
     f.state.profile.selection[field].isActive = true
   }
+  assert.doesNotMatch(fs.readFileSync(path.join(root, 'components/dashboard/StudentIdentity.tsx'), 'utf8'), /SelectionChangeHelp/)
+  assert.doesNotMatch(fs.readFileSync(path.join(root, 'styles/student-app.css'), 'utf8'), /dashboard-selection-help/)
 }))
 
 test('Practice describes Campus Bot practice according to its availability, separate from material requests', async () => fixture(async f => {
@@ -241,26 +262,31 @@ const running = (endsAt, now = NOW) => planRead({ now, tier: 'full', access: { s
   trial: { status: 'not-offered', policy: null, starts_at: null, ends_at: null, available_from: null },
   early_access: { status: 'active', starts_at: hoursFromNow(-24), ends_at: endsAt, enrollment_closes_at: null } })
 
-// The identity band's tag, and the notice, as the page renders them.
-const tagOf = html => html.match(/<p class="dashboard-tag" data-free-month="active">([^<]*)<\/p>/)?.[1] ?? null
+// The identity card's Plan field as the page renders it, [name, second line], or null when there is none; and the notice.
+const planOf = html => {
+  const field = html.match(/<div class="dashboard-plan"><dt>Plan<\/dt><dd>([^<]*)<\/dd>(?:<dd class="dashboard-plan-expiry">([^<]*)<\/dd>)?<\/div>/)
+  return field ? [field[1], field[2] ?? null] : null
+}
 const noticeOf = html => { const notice = html.match(/<div data-access-notice="access-ending">[\s\S]*?<\/div><\/div><\/div>/)
   return notice ? words(notice[0]) : null }
 
-test('owner item D7: running free access is a small tag beside the name, not a box; 7 days before its end a notice adds View plans', async () => fixture(async f => {
+test('owner, 6 Dec 2026: running free access is the Plan field after Semester, as Early Access, with nothing beside the name; 7 days before its end a notice adds View plans', async () => fixture(async f => {
   // A claim made under the old rule keeps its own end, which is not at a Lagos midnight (D2).
   f.state.plan = running(hoursFromNow(24 * 20))
   let html = await f.html()
-  assert.equal(tagOf(html), 'Free until 16 November')
-  assert.match(html, /<div class="dashboard-greeting-row"><h1 class="dashboard-greeting">Hi, Ọlá<\/h1><p class="dashboard-tag" data-free-month="active">Free until 16 November<\/p><\/div>/,
-    'the tag sits beside the greeting, in the identity band')
-  assert.ok(html.indexOf('data-free-month="active"') < html.indexOf('dashboard-workspace'), 'above the workspace, not in it')
-  assert.equal((html.match(/Free until|free access/gi) || []).length, 1, 'said once')
-  assert.doesNotMatch(html, /dashboard-free-month|data-free-month="offer"|data-access-notice|Early Access|Get free access|free month/i,
-    'no large box, no offer and no notice yet')
-  // Seven days and an hour before the end: still the tag only.
+  assert.deepEqual(planOf(html), ['Early Access', 'Expires 16 Nov'])
+  assert.match(html, /<div><dt>Semester<\/dt><dd>First Semester<\/dd><\/div><div class="dashboard-plan">/, 'the field after Semester')
+  assert.match(html, /<p class="dashboard-eyebrow">University of Lagos<\/p><h1 class="dashboard-greeting">Hi, Ọlá<\/h1><\/div>/,
+    'no "Free until" tag beside the name')
+  assert.ok(html.indexOf('dashboard-plan') < html.indexOf('dashboard-workspace'), 'in the identity band, above the workspace')
+  // Rule 2's one exception: the name is said once, by the field, and the page says nothing else about it yet.
+  assert.equal((html.match(/Early Access/gi) || []).length, 1, 'named once, by the field')
+  assert.doesNotMatch(html, /dashboard-tag|data-free-month|Free until|free access|data-access-notice|Get free access|free month/i,
+    'no tag, no offer and no notice yet')
+  // Seven days and an hour before the end: still the field only.
   f.state.plan = running(hoursFromNow(24 * 7 + 1))
   assert.equal(noticeOf(await f.html()), null)
-  // Within the last 7 days, by the database's clock: the notice says when it ends and offers the plans; the tag stays.
+  // Within the last 7 days, by the database's clock: the notice says when it ends and offers the plans; the field stays.
   for (const hours of [24 * 7, 24 * 3, 11]) {
     f.state.plan = running(hoursFromNow(hours))
     html = await f.html()
@@ -268,20 +294,23 @@ test('owner item D7: running free access is a small tag beside the name, not a b
       year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(hoursFromNow(hours)))
     assert.equal(noticeOf(html), `Your free access ends ${end}. After that, only GST courses stay free. View plans`, `${hours} h`)
     assert.match(html, /<a [^>]*href="\/access"[^>]*>View plans<\/a>/, `${hours} h: View plans opens Plan & Access`)
-    assert.ok(tagOf(html), `${hours} h: the tag stays beside the name`)
+    assert.equal(planOf(html)?.[0], 'Early Access', `${hours} h: the field stays`)
+    assert.equal((html.match(/Early Access/gi) || []).length, 1, `${hours} h: the notice says "free access", in a sentence`)
   }
-  // Once it has ended, the Dashboard says nothing about it (Plan & Access does, once).
+  // Once it has ended, the plan is Free and the Dashboard says nothing more about it (Plan & Access does, once).
   f.state.plan = planRead({ trial: { status: 'not-offered', policy: null, starts_at: null, ends_at: null, available_from: null },
     early_access: { status: 'ended', starts_at: hoursFromNow(-24 * 31), ends_at: hoursFromNow(-1), enrollment_closes_at: null } })
-  assert.doesNotMatch(await f.html(), /Free until|free access|data-free-month|data-access-notice/i)
+  html = await f.html()
+  assert.deepEqual(planOf(html), ['Free', null])
+  assert.doesNotMatch(html, /Free until|free access|Early Access|data-free-month|data-access-notice/i)
 }))
 
-test('free access to the end of 20 December: the tag reads "Free until 20 December", never the 21st; from 14 December the notice names the end day', async () => fixture(async f => {
-  // 1 Dec, and a moment more than 7 days before the end (13 Dec, 23:59:59.999 Lagos): the tag only.
+test('free access to the end of 20 December: the Plan field reads "Expires 20 Dec", never the 21st; from 14 December the notice names the end day', async () => fixture(async f => {
+  // 1 Dec, and a moment more than 7 days before the end (13 Dec, 23:59:59.999 Lagos): the field only.
   for (const now of ['2026-12-01T08:00:00.000Z', '2026-12-13T22:59:59.999Z']) {
     f.state.plan = running(END, now)
     const html = await f.html()
-    assert.equal(tagOf(html), 'Free until 20 December', now)
+    assert.deepEqual(planOf(html), ['Early Access', 'Expires 20 Dec'], now)
     assert.doesNotMatch(html, /data-access-notice|21 Dec/, now)
   }
   // From the start of 14 December (Lagos), exactly 7 days before the end, to the eve of its last day: the end day.
@@ -289,7 +318,7 @@ test('free access to the end of 20 December: the tag reads "Free until 20 Decemb
     f.state.plan = running(END, now)
     const html = await f.html()
     assert.equal(noticeOf(html), 'Your free access ends at the end of Sun, 20 Dec 2026. After that, only GST courses stay free. View plans', now)
-    assert.equal(tagOf(html), 'Free until 20 December', now)
+    assert.deepEqual(planOf(html), ['Early Access', 'Expires 20 Dec'], now)
     assert.doesNotMatch(html, /21 Dec|00:00/, now)
   }
   // On its last Lagos day, to its end, by the database's clock: "at midnight tonight", which never reads as the 21st.
@@ -297,6 +326,7 @@ test('free access to the end of 20 December: the tag reads "Free until 20 Decemb
     f.state.plan = running(END, now)
     const html = await f.html()
     assert.equal(noticeOf(html), 'Your free access ends at midnight tonight. After that, only GST courses stay free. View plans', now)
+    assert.deepEqual(planOf(html), ['Early Access', 'Expires 20 Dec'], now)
     assert.doesNotMatch(html, /21 Dec|00:00/, now)
   }
   // At its end the database reports it ended and offers nothing: the Dashboard says nothing about it.
@@ -310,13 +340,99 @@ test('owner item D7: a student who tapped Not now still has the offer card; the 
   f.state.plan = planRead({ free_month: MONTH })
   const html = await f.html()
   assert.ok(offerCard(html), 'the card stays while the database says this student can claim')
-  assert.equal(tagOf(html), null, 'no tag before free access runs')
+  assert.deepEqual(planOf(html), ['Free', null], 'Free, with no day, before free access runs')
+  assert.doesNotMatch(html, /Early Access/, 'the offer never names it')
   // My Courses keeps the database's notice window (12 hours) and its own action: only the Dashboard is 7 days ahead.
   const { accessNotice } = require(path.join(root, 'lib/entitlements/presentation.ts'))
   const plan = running(END, '2026-12-17T08:00:00.000Z').entitlement
   assert.equal(accessNotice(plan), null)
   assert.equal(accessNotice(plan, { freeAccessDays: 7 }).action, 'View plans')
 }))
+
+// A paid plan as the database reports it: our order (`paid`) and the grant running now (`access`). The First Semester ends
+// at the end of 8 March 2027 (Lagos), the exclusive midnight after it; a Second Semester, when set, at the end of 1 August.
+const FIRST_END = '2027-03-08T23:00:00+00:00'
+const SECOND_END = '2027-08-01T23:00:00+00:00'
+const paidPlan = (tier, period, { secondEndsAt = null } = {}) => planRead({ tier: 'full', access: { source: 'paid', ends_at: FIRST_END },
+  trial: { status: 'not-offered', policy: null, starts_at: null, ends_at: null, available_from: null },
+  paid: { plan: `${tier}_${period}`, tier, period, order_id: '3f2c9a1b-7d00-4000-8000-000000000001', amount_kobo: 400000,
+    paid_at: hoursFromNow(-24), first_ends_at: FIRST_END, second_starts_at: period === 'session' ? FIRST_END : null,
+    second_ends_at: secondEndsAt, term_session_label: '2026/2027' } })
+// A free pass running until `endsAt`: no full access, the pass active.
+const pass = endsAt => planRead({ trial: { status: 'active', policy: 'discovery', starts_at: hoursFromNow(-1), ends_at: endsAt,
+  available_from: null } })
+
+test('owner, 6 Dec 2026: every student\'s Plan field names their plan and its last Lagos day; testers and operator grants have none', async () => fixture(async f => {
+  const ended = { status: 'ended', policy: 'discovery', starts_at: hoursFromNow(-80), ends_at: hoursFromNow(-8), available_from: null }
+  for (const [name, plan, expected] of [
+    ['free access', running(END), ['Early Access', 'Expires 20 Dec']],
+    ['Standard', paidPlan('standard', 'semester'), ['Standard', 'Expires 8 Mar']],
+    ['Plus', paidPlan('plus', 'semester'), ['Plus', 'Expires 8 Mar']],
+    // A Session plan lasts until its Second Semester ends; until that semester's dates are set, no day is given.
+    ['Plus Session', paidPlan('plus', 'session', { secondEndsAt: SECOND_END }), ['Plus', 'Expires 1 Aug']],
+    ['Standard Session, Second Semester not set', paidPlan('standard', 'session'), ['Standard', null]],
+    // A free pass ends at its own time: the Lagos day (the 30th here, the 29th in UTC); an end at Lagos midnight names
+    // the day before it.
+    ['free pass', pass('2026-10-29T23:30:00.000Z'), ['Free pass', 'Expires 30 Oct']],
+    ['free pass ending at Lagos midnight', pass('2026-10-29T23:00:00.000Z'), ['Free pass', 'Expires 29 Oct']],
+    // Without other access, the plan is Free: before a free pass, after one, and before or after free access.
+    ['no access', planRead(), ['Free', null]],
+    ['free pass ended', planRead({ trial: ended }), ['Free', null]],
+    ['free pass not started', planRead({ trial: { status: 'available', policy: 'discovery', starts_at: null, ends_at: null,
+      available_from: null } }), ['Free', null]],
+    // Not plans: a tester account and an operator's grant.
+    ['tester', planRead({ tier: 'full', access: { source: 'tester', ends_at: hoursFromNow(24 * 20) } }), null],
+    ['operator grant', planRead({ tier: 'full', access: { source: 'manual', ends_at: hoursFromNow(24 * 20) } }), null],
+    // Full access the summary cannot name is never called Free: a seven-day trial from before the free pass, and a
+    // paid grant without its order. Nor is a plan that could not be read.
+    ['seven-day trial', planRead({ tier: 'full', access: { source: 'trial', ends_at: hoursFromNow(24 * 3) } }), null],
+    ['paid grant without its order', planRead({ tier: 'full', access: { source: 'paid', ends_at: FIRST_END } }), null],
+    ['plan unreadable', { status: 'unavailable' }, null],
+  ]) {
+    f.state.plan = plan
+    const html = await f.html()
+    assert.deepEqual(planOf(html), expected, name)
+    assert.match(html, new RegExp(`class="dashboard-record" data-can-change="${name === 'tester'}" data-plan="${expected !== null}">`), name)
+    assert.doesNotMatch(html, /dashboard-tag|Free until/, `${name}: no tag`)
+    // Rule 2's one exception: "Early Access" only as the plan's name, in the field, and only for free access.
+    assert.equal((html.match(/Early Access/gi) || []).length, name === 'free access' ? 1 : 0, name)
+  }
+  // Only what the page already read: one plan read per render, and the card itself reads nothing.
+  f.state.planReads = []
+  await f.html()
+  assert.deepEqual(f.state.planReads, [{ freeMonth: true }])
+  assert.doesNotMatch(fs.readFileSync(path.join(root, 'components/dashboard/StudentIdentity.tsx'), 'utf8'),
+    /\basync\b|\bawait\b|supabase|rpc\(|fetch\(|entitlements\/server/)
+}))
+
+test('owner, 6 Dec 2026: with the Plan field the identity card is two rows of two on phones and one row from tablet up', () => {
+  const PLAN = '.dashboard-record[data-plan="true"] .dashboard-record-fields'
+  for (const width of [360, 390]) {
+    assert.equal(cssAt('.dashboard-record-fields', 'grid-template-columns', width), 'repeat(2,minmax(0,1fr))', `${width}px`)
+    assert.equal(cssAt('.dashboard-record-fields .dashboard-department', 'grid-column', width), '1 / -1',
+      `${width}px: without a plan the department has a row of its own`)
+    assert.equal(cssAt(`${PLAN} .dashboard-department`, 'grid-column', width), 'auto', `${width}px: with it, two by two`)
+    assert.equal(cssAt(`${PLAN} > div:nth-child(2)`, 'border-bottom', width), '1px solid var(--student-border)', `${width}px`)
+  }
+  for (const width of [768, 1199, 1280]) {
+    assert.equal(cssAt('.dashboard-record-fields', 'grid-template-columns', width), 'minmax(0,1.6fr) minmax(0,.65fr) minmax(0,1fr)',
+      `${width}px: one row`)
+    assert.equal(cssAt(PLAN, 'grid-template-columns', width), 'minmax(0,1.6fr) minmax(0,.65fr) minmax(0,1fr) minmax(0,1fr)',
+      `${width}px: the Plan field a fourth column`)
+    assert.equal(cssAt('.dashboard-record-fields .dashboard-department', 'grid-column', width), 'auto', `${width}px`)
+    assert.equal(cssAt(`${PLAN} > div:nth-child(2)`, 'border-bottom', width), '0', `${width}px`)
+  }
+  // The greeting sits above the record on a tablet, so the row has the band's width, and beside it on a desktop.
+  assert.equal(cssAt('.dashboard-identity-layout', 'grid-template-columns', 768), undefined)
+  assert.equal(cssAt('.dashboard-identity-layout', 'grid-template-columns', 1280), 'minmax(0,max-content) minmax(0,1fr)')
+  // The quiz card keeps the width of one column of the study cards below it, never the page's.
+  assert.equal(cssAt('.dashboard-workspace > [data-orientation-card]', 'width', 390), undefined, 'the card\'s width on a phone')
+  for (const [width, gap] of [[768, '20px'], [1280, '32px']]) {
+    assert.equal(cssAt('.dashboard-primary-grid', 'gap', width), gap, `${width}px`)
+    assert.equal(cssAt('.dashboard-workspace > [data-orientation-card]', 'width', width), `calc((100% - ${gap}) / 2)`, `${width}px`)
+  }
+  assert.doesNotMatch(fs.readFileSync(path.join(root, 'styles/student-app.css'), 'utf8'), /\.dashboard-tag|\.dashboard-greeting-row/)
+})
 
 test('Courses and material retains personal Bookmarks first and quiet icon-led help/account destinations', async () => fixture(async f => {
   const html = await f.html()
@@ -695,26 +811,11 @@ test('course-file CSS restores the reference tab, focus and equal-height cards w
     css.indexOf('[data-student-app] .student-focus-card:focus-visible'), 'course-file focus overrides the shared card focus')
 })
 
-test('Dashboard uses its section gap after the plan notice and Continue at phone and desktop widths', () => {
-  const css = require('postcss').parse(fs.readFileSync(path.join(__dirname, '../../styles/student-app.css'), 'utf8'))
-  function declaration(selector, property, width) {
-    let value
-    css.walkRules(rule => {
-      if (!rule.selectors.includes(selector)) return
-      for (let parent = rule.parent; parent; parent = parent.parent) {
-        if (parent.type !== 'atrule' || parent.name !== 'media') continue
-        const min = /min-width:\s*(\d+)px/.exec(parent.params)
-        const max = /max-width:\s*(\d+)px/.exec(parent.params)
-        if ((min && width < Number(min[1])) || (max && width > Number(max[1]))) return
-      }
-      rule.walkDecls(property, item => { value = item.value })
-    })
-    return value
-  }
+test('Dashboard uses its section gap after the quiz card, the plan notice and Continue at phone and desktop widths', () => {
   function margin(selector, property, width) {
-    const value = declaration(selector, property, width)
+    const value = cssAt(selector, property, width)
     const variable = /^var\((--[^,)]+)/.exec(value ?? '')
-    return Number.parseFloat(variable ? declaration('.dashboard-workspace', variable[1], width) : value)
+    return Number.parseFloat(variable ? cssAt('.dashboard-workspace', variable[1], width) : value)
   }
   for (const [width, expected] of [[375, 32], [1199, 32], [1200, 36], [1280, 36]]) {
     const section = margin('.dashboard-section', 'margin-top', width)
@@ -722,5 +823,8 @@ test('Dashboard uses its section gap after the plan notice and Continue at phone
     assert.equal(margin('.dashboard-workspace > [data-access-notice]', 'margin-bottom', width), section,
       `gap after the plan notice at ${width}px`)
     assert.equal(margin('.dashboard-continue', 'margin-bottom', width), section, `gap after Continue at ${width}px`)
+    // The quiz card at the top has no margin of its own, so the rule gives it the gap before the next card.
+    assert.equal(margin('.dashboard-workspace > [data-orientation-card]', 'margin-bottom', width), section,
+      `gap after the quiz card at ${width}px`)
   }
 })

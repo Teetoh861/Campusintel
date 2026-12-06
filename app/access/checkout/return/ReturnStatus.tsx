@@ -123,7 +123,7 @@ export function ReturnStatus({ orderId, initial, courseCount, features }: { orde
           {still && failedCheck}
           {still && waitedLong ? <p className="text-sm text-student-text-secondary">{RETURN_COPY.stillWaiting}{' '}
             <a href={buildWhatsAppUrl(paymentSupportMessage(order.order_id))} target="_blank" rel="noopener noreferrer"
-              className="font-semibold text-student-primary underline underline-offset-2">{RETURN_COPY.messageUs}</a></p> : null}
+              className="font-bold text-student-primary">{RETURN_COPY.messageUs}</a></p> : null}
         </>} />
     }
     case 'paid': {

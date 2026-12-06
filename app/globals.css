@@ -302,19 +302,11 @@ body {
     line-height: 1.4;
   }
 
+  /* A link in running text: navy and bold, never underlined. */
   .student-link {
-    color: var(--student-link);
-    text-decoration: underline;
-    text-underline-offset: .18em;
-  }
-
-  @media (hover: hover) and (pointer: fine) {
-    .student-link:hover {
-      color: var(--student-primary);
-    }
-  }
-  .student-link:active:where(:not(:disabled):not([aria-disabled="true"])) {
     color: var(--student-primary);
+    font-weight: 700;
+    text-decoration: none;
   }
 
   .student-link:focus-visible {

@@ -149,8 +149,11 @@ test('missing, invariant, unavailable and disabled states remain controlled', as
       const message = nodes(page).find(node => node.type?.name === 'Feedback').props.message
       assert.ok(textOf(message).includes(expected), `${status}: ${textOf(message)}`)
       if (status === 'unavailable') assert.equal(textOf(message), 'We couldn’t complete your request right now. Please try again in a minute.')
-      // A profile only support can fix links to support, in the message itself.
+      // A profile only support can fix links to support, in the message itself: navy and bold, never underlined.
       assert.deepEqual(hrefsOf(message), status === 'unavailable' ? [] : ['/contact'], status)
+      for (const link of nodes(message).filter(node => typeof node.props?.href === 'string')) {
+        assert.equal(link.props.className, 'whitespace-nowrap font-bold text-student-primary', status)
+      }
     }
   }
   f.state.enabled = false
@@ -204,6 +207,7 @@ test('Profile uses the Student App band and shows real personal/academic details
   const last = nodes(operator).filter(node => node.type === 'section').at(-1)
   assert.equal(textOf(last), 'This account can’t be deleted here. Message us for help.')
   assert.deepEqual(hrefsOf(last), ['/contact'])
+  assert.equal(nodes(last).find(node => node.props?.href === '/contact').props.className, 'whitespace-nowrap font-bold text-student-primary')
 }))
 
 test('Profile selection uses the student workspace for incomplete, complete and error states', async () => fixture(async f => {
@@ -237,6 +241,7 @@ test('an unknown course lock withholds the form and asks for a refresh', async (
     const message = nodes(page).find(node => node.type?.name === 'Feedback')?.props.message
     assert.equal(textOf(message), COURSES_UNREADABLE)
     assert.deepEqual(hrefsOf(message), ['/profile-selection'])
+    assert.equal(nodes(message).find(node => node.props?.href === '/profile-selection').props.className, 'font-bold text-student-primary')
   }
 }))
 

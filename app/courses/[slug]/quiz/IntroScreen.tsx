@@ -48,7 +48,7 @@ export function IntroScreen({ courseCode, courseTitle, courseHref, repositoryOnl
     {starting ? <p role="status" className="student-practice-help">{PRACTICE_COPY.starting}</p> : null}
     {error ? <div className="mt-5"><ProblemNotice problem={error} busy={starting} onRetry={onRetry} /></div> : null}
     {lastResultHref ? <p className="student-practice-help mt-5">
-      <Link href={lastResultHref} prefetch={false} className="underline">{PRACTICE_COPY.lastResult}</Link>
+      <Link href={lastResultHref} prefetch={false} className="font-bold text-student-primary">{PRACTICE_COPY.lastResult}</Link>
     </p> : null}
   </StudentPage>
 }

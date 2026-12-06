@@ -10,7 +10,7 @@
 .student-campus-bot-name { margin: 0 0 6px; color: var(--student-primary); font-size: 13px; font-weight: 700; line-height: 1.3; }
 .student-campus-bot-text { margin: 0; color: var(--student-text-primary); font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; white-space: pre-line; }
 .student-campus-bot-source { margin: 10px 0 0; color: var(--student-text-secondary); font-size: 14px; line-height: 1.4; overflow-wrap: anywhere; }
-.student-campus-bot-source a { color: var(--student-link); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.student-campus-bot-source a { color: var(--student-primary); font-weight: 700; text-decoration: none; }
 
 /* A topic's Campus Bot area, under its own practice buttons: the label, then one button per thing Campus Bot does
    with the topic. A child marked student-campus-bot-wide takes a row of its own under the buttons. */

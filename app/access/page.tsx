@@ -39,7 +39,7 @@ export const dynamic = 'force-dynamic'
 export const metadata = { title: 'Plan & Access | CampusIntell', robots: { index: false, follow: false } }
 
 const PATH = STUDENT_DESTINATIONS.access.href
-const LINK = 'inline-flex min-h-11 items-center font-semibold text-student-primary underline underline-offset-2'
+const LINK = 'inline-flex min-h-11 items-center font-bold text-student-primary'
 // How long after paying the refund rule is shown beside the plan (the rule itself is on Payment terms).
 const REFUND_WINDOW_MS = 48 * 60 * 60 * 1000
 
