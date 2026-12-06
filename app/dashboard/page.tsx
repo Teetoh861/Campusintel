@@ -1,7 +1,7 @@
 // app/dashboard/page.tsx — Request-scoped Student App home with course-file navigation and personal Continue practice.
 // At the top, only for a student the database says can claim it now (one who tapped Not now after sign-up, say): the free
-// access card. Once claimed, a small tag beside the student's name gives its last day, and in its last 7 days a notice
-// says when it ends, with the way to the plans.
+// access card. The identity card names the plan the student has now, with its last day, and in the last 7 days of free
+// access a notice says when it ends, with the way to the plans.
 import Link from 'next/link'
 import { FreeMonthCard } from '@/app/access/FreeMonthOffer'
 import { AuthFlowSync } from '@/components/auth/AuthFlowSync'
@@ -23,7 +23,7 @@ import { getStudentSessionContext } from '@/lib/auth/student-state'
 import { getCurrentStudentCoursesForVerifiedStudent, getStudentCourseBySlugForVerifiedStudent } from '@/lib/courses/read-model'
 import { homeCoursesFrom, offListOpenCourse } from '@/lib/dashboard/home-courses'
 import type { CourseLabels } from '@/lib/dashboard/home-courses'
-import { FREE_ACCESS_NOTICE_DAYS, FREE_MONTH_COPY, formatFreeMonthDay, freeMonthClaim } from '@/lib/entitlements/presentation'
+import { FREE_ACCESS_NOTICE_DAYS, freeMonthClaim } from '@/lib/entitlements/presentation'
 import { readEntitlementForVerifiedStudent } from '@/lib/entitlements/server'
 import { readPracticeProgress } from '@/lib/practice/progress'
 import { readProfileRevision } from '@/lib/profile/course-selection'
@@ -93,11 +93,8 @@ export default async function DashboardPage(): Promise<ReactElement> {
   // The free month card, only when the database says this student can claim it now. Without the revision the month
   // could set courses the student did not see (D7), so nothing is offered.
   const freeMonth = plan === null ? null : freeMonthClaim(plan, continuityToken, profileRevision)
-  // Free access that is running, by the last day the database's end covers: a tag beside the student's name.
-  const freeUntil = plan !== null && plan.paid === null && plan.access?.source === 'early_access'
-    ? FREE_MONTH_COPY.active(formatFreeMonthDay(plan.access.ends_at)) : undefined
   return <>{continuity}<StudentPage band={<StudentIdentity profile={profile} canChange={plan?.access?.source === 'tester'}
-    freeUntil={freeUntil} />} workspaceClassName="dashboard-workspace">
+    entitlement={plan} />} workspaceClassName="dashboard-workspace">
     {await import('@/components/orientation/QuizCard').then(({ QuizCard }) => <QuizCard />)}
     {freeMonth !== null && <FreeMonthCard {...freeMonth} />}
     <AccessNotice entitlement={plan} freeAccessDays={FREE_ACCESS_NOTICE_DAYS} />

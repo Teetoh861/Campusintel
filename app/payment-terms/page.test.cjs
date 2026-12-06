@@ -47,4 +47,10 @@ test('each "message us" is the message-us link: WhatsApp when configured, otherw
   assert.equal((chat.match(/<a href="https:\/\/wa\.me\/2348000000000" target="_blank" rel="noopener noreferrer"[^>]*>[Mm]essage us<\/a>/g) || []).length, 3)
   const fallback = await render(null)
   assert.equal((fallback.match(/<a href="\/contact"[^>]*>[Mm]essage us<\/a>/g) || []).length, 3)
+  // Navy and bold, never underlined (owner, 6 Dec 2026), keeping a 44px target.
+  for (const html of [chat, fallback]) {
+    const links = [...html.matchAll(/<a [^>]*class="([^"]*)"[^>]*>[Mm]essage us<\/a>/g)].map(match => match[1])
+    assert.equal(links.length, 3)
+    for (const names of links) assert.equal(names, 'inline-flex min-h-11 items-center font-bold text-student-primary')
+  }
 })

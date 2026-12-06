@@ -198,6 +198,8 @@ test('Exam mode starts from the server brief and the timer rule, with one button
   assert.match(changed, /role="alert"[\s\S]*The exam has changed/)
   const last = render({ lastResultHref: '/courses/bua-216/quiz?attempt=a' })
   assert.match(last, /href="\/courses\/bua-216\/quiz\?attempt=a"[^>]*>See your last result</)
+  // Navy and bold, never underlined (owner, 6 Dec 2026).
+  assert.equal(/<a [^>]*class="([^"]*)"[^>]*>See your last result<\/a>/.exec(last)?.[1], 'font-bold text-student-primary')
   for (const out of [html, whole, smaller, repository, starting, changed]) {
     assert.doesNotMatch(out, /repository|published|question bank|random|new set|fresh set|shuffl|order each|try it more than once|timer has not started/i)
   }

@@ -139,6 +139,10 @@ test('Explain: Campus Bot’s block names itself, shows the explanation as text 
   const unchecked = show({ status: 'check-failed', topic: { number: 5, title: 'Break-even' } })
   assert.equal(text(unchecked), 'Campus Bot This question is from Break-even. Open study guide')
   assert.deepEqual(links(unchecked), [['/courses/principles-economics-1/notes/5', 'Open study guide']])
+  // Both links sit in the source line, whose links are navy and bold, never underlined (styles/student-links.test.cjs).
+  for (const html of [explained, unchecked]) {
+    assert.match(html, /<p class="student-campus-bot-source">[^<]*<a [^>]*class="student-focus-control"[^>]*>/)
+  }
   assert.equal(text(show({ status: 'check-failed', topic: null })), 'Campus Bot The study guide for this course doesn’t cover this question.')
 
   const panel = renderToStaticMarkup(h(ExplainPanel, { attemptId: 'a', questionId: 'q', continuityToken: 't',

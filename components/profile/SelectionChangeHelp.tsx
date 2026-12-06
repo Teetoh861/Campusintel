@@ -10,7 +10,7 @@ export function SelectionChangeHelp({ inactive = false }: { inactive?: boolean }
   return <p className="max-w-prose text-sm text-student-text-secondary">
     {inactive ? INACTIVE_SELECTION_COPY.sentence : 'Picked the wrong department, level or semester?'}{' '}
     <Link href={SELECTION_SUPPORT_HREF} prefetch={false}
-      className={`inline-flex min-h-11 items-center rounded-ci-btn underline underline-offset-2 ${studentFocusControl}`}>
+      className={`inline-flex min-h-11 items-center rounded-ci-btn font-bold text-student-primary ${studentFocusControl}`}>
       Contact us
     </Link>{" and we'll change it for you."}
   </p>

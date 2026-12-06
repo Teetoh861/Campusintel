@@ -10,7 +10,7 @@ import type { ReactElement } from 'react'
 
 export const metadata = { title: 'Payment terms | CampusIntell' }
 
-const LINK = 'inline-flex min-h-11 items-center font-semibold text-student-primary underline underline-offset-2'
+const LINK = 'inline-flex min-h-11 items-center font-bold text-student-primary'
 
 /** The app's message-us link: WhatsApp when a number is configured, otherwise Help & Support. */
 function MessageUs({ text }: { text: string }): ReactElement {

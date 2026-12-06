@@ -133,7 +133,7 @@ async function ConfirmCourses({ plan, continuityToken, here }: { plan: PlanKey; 
         {sessionOffer !== null && <p className="text-sm text-student-text-secondary">
           {sessionUpgradeLine(sessionOffer.price_kobo, prices.savingKobo)}{' '}
           <Link href={checkoutHref(sessionOffer.plan)} prefetch={false}
-            className="inline-flex min-h-11 items-center font-semibold text-student-primary underline underline-offset-2">
+            className="inline-flex min-h-11 items-center font-bold text-student-primary">
             {PLAN_COPY.switchToSession}</Link>
         </p>}
         {/* The last thing above Pay. Paying stays possible. */}

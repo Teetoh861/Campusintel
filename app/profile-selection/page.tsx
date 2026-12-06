@@ -95,12 +95,12 @@ export default async function ProfileSelectionPage({ searchParams }: { searchPar
     <AuthFlowSync signedIn continuityToken={continuityToken} />
     {read === null ? <div className="student-surface">
       <Feedback tone="error" message={<>We couldn’t load your courses. <a href={PROFILE_SELECTION_PATH}
-        className="underline underline-offset-2">Reload</a></>} />
+        className="font-bold text-student-primary">Reload</a></>} />
     </div> : profile.status === 'incomplete' || complete ? <ProfileSelectionForm initial={profile} continuityToken={continuityToken}
       mode={read.mode} returnPath={returnPath} freeAccessNext={steps} /> : <div className="student-surface space-y-3">
       <Feedback tone="error" message={profile.status === 'missing-profile' || profile.status === 'invariant-failure' ? <>
         {profile.status === 'missing-profile' ? 'We couldn’t find your profile.' : 'We couldn’t load your profile.'}{' '}
-        <Link href={STUDENT_DESTINATIONS.contact.href} prefetch={false} className="whitespace-nowrap underline underline-offset-2">
+        <Link href={STUDENT_DESTINATIONS.contact.href} prefetch={false} className="whitespace-nowrap font-bold text-student-primary">
           {STUDENT_DESTINATIONS.contact.label}</Link></> : authUnavailableMessage('/profile-selection', null, diagnostic)} />
       <Link href={AUTH_PATHS.account} className={buttonClassName(btnBase, btnSm, btnGhost, studentFocusControl)}>Back to profile</Link>
     </div>}

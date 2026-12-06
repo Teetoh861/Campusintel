@@ -139,6 +139,32 @@ test('launch batch 4, item 5: beside Join quiz the Dashboard card\'s Game PIN bo
   assert.match(html,/maxLength="6"/)
 }))
 
+test('owner, 6 Dec 2026: the Dashboard quiz card follows the approved card design; from tablet up nothing stretches',async () => fixture(async state => {
+  const { QuizCardClient } = require('./QuizCardClient.tsx')
+  const classes = (html, pattern) => (html.match(pattern)?.[1] ?? '').split(' ')
+  const has = (list, names, what) => { for (const name of names) assert.ok(list.includes(name), `${what}: ${name} in ${list.join(' ')}`) }
+  state.notice = { status:'open',eventId:event,title:'Orientation quiz',recheckAfter:20,staff:null }
+  const html = renderToStaticMarkup(React.createElement(QuizCardClient))
+  // The design (orientation-design/Main.dc.html): a white card with a 20px inset, 16px corners and 12px between its lines.
+  has(classes(html, /<section[^>]* class="([^"]*)"/), ['grid','gap-3','rounded-2xl','border','border-student-border','bg-student-surface','p-5'], 'card')
+  assert.match(html, /<div class="grid min-w-0 gap-3"><p class="text-sm font-bold text-student-primary">Open now<\/p><h2 id="orientation-card-title" class="([^"]*)">Orientation quiz<\/h2><p class="text-\[15px\] leading-\[1\.45\] text-student-text-secondary">15 questions\. Get the PIN from the MC\.<\/p><\/div>/)
+  has(classes(html, /<h2[^>]* class="([^"]*)"/), ['text-[22px]','font-extrabold','leading-[1.2]','tracking-[-0.02em]','text-student-primary'], 'title')
+  has(classes(html, /<label class="([^"]*)"/), ['mt-1','grid','gap-1.5','text-sm','font-bold'], 'Game PIN label')
+  has(classes(html, /<input[^>]* class="([^"]*)"/), ['!min-h-[52px]','!px-3.5','!text-[22px]','font-extrabold','tracking-[.16em]','rounded-ci-btn'], 'PIN box')
+  has(classes(html, /<button class="([^"]*)"/), ['w-full','!min-h-[52px]','!rounded-xl','!text-[17px]','!font-extrabold'], 'Join quiz')
+  // From tablet up the PIN box and Join quiz sit side by side at their own widths, their 52px bottoms on one line.
+  has(classes(html, /<form class="([^"]*)"/), ['tablet:grid-cols-[auto_auto]','tablet:justify-start','tablet:items-end'], 'form')
+  for (const [phase, label] of [['live','Open quiz'],['ended','See your result']]) {
+    state.notice = { status:'joined',eventId:event,title:'Orientation quiz',phase,recheckAfter:20,staff:null }
+    const joined = renderToStaticMarkup(React.createElement(QuizCardClient))
+    const link = joined.match(/<a class="([^"]*)" href="\/orientation\/[^"]+">([^<]*)<\/a>/)
+    assert.equal(link?.[2], label, phase)
+    // The card's one action keeps the design's button: Open quiz looks as Join quiz did.
+    has(link[1].split(' '), ['w-full','!min-h-[52px]','!rounded-xl','!text-[17px]','!font-extrabold','tablet:w-auto',
+      'tablet:justify-self-start'], `${label}: the card's button, full width on a phone only`)
+  }
+}))
+
 test('event host preview is present only before the lobby opens',async () => fixture(async () => {
   const { HostQuestions }=require('./HostQuestions.tsx')
   const state={ questions:[{ id:event,ordinal:1,category:'general',spare:false,prompt:'Which option?',options:['First','Second'],correct:0,current:false,used:false }] }

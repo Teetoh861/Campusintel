@@ -46,7 +46,7 @@ async function render(wire, eligible = true, { revision = 4, current = myCourses
     try {
       Module._load = function(name, ...args) {
         if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
-        if (name === 'next/link') return { __esModule: true, default: props => React.createElement('a', { href: props.href }, props.children) }
+        if (name === 'next/link') return { __esModule: true, default: props => React.createElement('a', { href: props.href, className: props.className }, props.children) }
         if (name === '@/lib/supabase/server') return { createClient: async () => ({}) }
         if (name === '@/lib/auth/student-state') return { getStudentSessionContext: async () => ({ user: { id: 'student' }, sessionId: 's' }) }
         if (name === '@/lib/entitlements/server') return { readEntitlementForVerifiedStudent: async (_client, options) => {
@@ -281,7 +281,7 @@ test('plans show only while sales are open, with the payment, refund and terms l
   assert.match(html, /data-plans="plus_session:1100000,plus_semester:600000,standard_session:700000,standard_semester:400000"/)
   assert.match(html, /<p>Pay by card or bank transfer\. A processing fee is added at checkout: 1\.5% for bank transfer, 2% for card\.<\/p>/)
   assert.doesNotMatch(html, /payment partner/)
-  assert.match(html, /Full refund of the plan price within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan\. The processing fee isn’t refunded\. <a href="\/payment-terms">Payment terms<\/a>/)
+  assert.match(html, /Full refund of the plan price within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan\. The processing fee isn’t refunded\. <a href="\/payment-terms" class="inline-flex min-h-11 items-center font-bold text-student-primary">Payment terms<\/a>/)
   assert.equal((strip(html).match(/GST/g) || []).length, 1, 'GST is named once, in Your plan')
   assert.doesNotMatch(strip(html), /Department courses open when you subscribe/)
   assert.match(strip(html), /Your other 3 courses: Included when you subscribe/)
@@ -307,6 +307,11 @@ test('a paid plan is the access card: plan name, dates, refund line; no plans of
   assert.doesNotMatch(text, /are set until|Department, Level and Semester/, 'the rule is not repeated after paying')
   assert.doesNotMatch(html, /plan-chooser|data-activation|Free pass/)
   assert.match(html, new RegExp(`href="/access/receipts/${ORDER}"`))
+  // Its links are navy and bold, never underlined (owner, 6 Dec 2026), each with a 44px target.
+  for (const label of ['View your courses', 'Message us', 'Payment terms']) {
+    const link = new RegExp(`<a [^>]*class="([^"]*)"[^>]*>${label}</a>`).exec(html)
+    assert.equal(link?.[1], 'inline-flex min-h-11 items-center font-bold text-student-primary', label)
+  }
   assert.match(text, /Standard · Session · ₦7,000/)
   assert.match(text, /Ref 3F2C9A1B7D/)
 })

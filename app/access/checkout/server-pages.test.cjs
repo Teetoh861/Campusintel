@@ -55,7 +55,7 @@ async function page(file, args, state = {}) {
     try {
       Module._load = function(name, ...args) {
         if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
-        if (name === 'next/link') return { __esModule: true, default: props => React.createElement('a', { href: props.href }, props.children) }
+        if (name === 'next/link') return { __esModule: true, default: props => React.createElement('a', { href: props.href, className: props.className }, props.children) }
         if (name === 'next/navigation') return { redirect: to => { throw new Redirect(to) }, notFound: () => { throw new Redirect('404') } }
         if (name === '@/components/student/result-state') return { redirectForStudentState: (kind, here) => { throw new Redirect(`${kind}:${here}`) } }
         if (name === '@/lib/supabase/server') return { createClient: async () => client }
@@ -101,7 +101,8 @@ test('the Session alternative appears only for a Semester tier with its own Sess
   for (const [tier, price, saving] of [['standard', '₦7,000', '₦1,000'], ['plus', '₦11,000', '₦1,000']]) {
     const { html } = await confirm(`${tier}_semester`, {})
     assert.ok(text(html).includes(`Pay for the whole session instead: ${price} for both semesters, save ${saving}.`))
-    assert.match(html, new RegExp(`href="/access/checkout\\?plan=${tier}_session"[^>]*>Switch to Session</a>`))
+    // Navy and bold with a 44px target, never underlined (owner, 6 Dec 2026).
+    assert.match(html, new RegExp(`href="/access/checkout\\?plan=${tier}_session" class="inline-flex min-h-11 items-center font-bold text-student-primary">Switch to Session</a>`))
     assert.match(html, /<checkout-form/, 'the alternative never replaces or blocks paying')
     const session = await confirm(`${tier}_session`, {})
     assert.doesNotMatch(session.html, /Pay for the whole session|Switch to Session/)

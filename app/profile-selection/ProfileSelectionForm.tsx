@@ -237,7 +237,7 @@ export function ProfileSelectionForm({ initial, continuityToken, mode = 'open', 
         </select>
         {fieldError('departmentId')}
         {!initial.selection && <Link href={FREE_COURSES_PATH} prefetch={false} data-department-missing=""
-          className="student-link inline-flex min-h-11 items-center text-sm font-semibold">My department isn’t listed</Link>}
+          className="student-link inline-flex min-h-11 items-center text-sm font-bold">My department isn’t listed</Link>}
       </div>
       <div className="space-y-1">
         <label htmlFor="academic-level" className="block font-semibold text-student-text-primary">Level</label>
@@ -281,7 +281,7 @@ export function ProfileSelectionForm({ initial, continuityToken, mode = 'open', 
         is not on screen, with the reload that brings the choices back once they can change. */}
     {notice && (!notice.field || offScreen) && <div className="space-y-1">
       <Feedback compact tone="error" message={notice.support ? <>{notice.message} <Link href={STUDENT_DESTINATIONS.contact.href}
-        prefetch={false} className="whitespace-nowrap underline underline-offset-2">{STUDENT_DESTINATIONS.contact.label}</Link></> : notice.message} />
+        prefetch={false} className="whitespace-nowrap font-bold text-student-primary">{STUDENT_DESTINATIONS.contact.label}</Link></> : notice.message} />
       {(notice.reload || offScreen) && <button type="button" className={buttonClassName(btnBase, btnSm, btnGhost, focusRingNavy)} onClick={() => window.location.reload()}>Reload</button>}
     </div>}
     {mode === 'first-pick' && !locked && <p className="text-sm text-student-text-secondary" data-first-pick="">{FIRST_PICK_WARNING}</p>}
