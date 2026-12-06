@@ -1,4 +1,4 @@
-import { ANSWER_REVEAL_MS, DEPARTMENT_MS, PODIUM_STEP_MS, QUESTION_COUNT } from './contract'
+import { ANSWER_REVEAL_MS, DEPARTMENT_MS, PODIUM_STEP_MS, QUESTION_COUNT, WINNERS_PAGE_MS } from './contract'
 import type { HostState, Room } from './contract'
 
 export const FACT_QUESTIONS = [2,4,6,8,12,14]
@@ -90,7 +90,7 @@ export function hostRoom(state: HostState): Room | null {
       answered:state.answered??0,players:state.players?.length??0,correct:closed?current.correct:null,counts:null,right:null,fastest:null,closedEarly:false,
     }:null,top:[],facts:[],moments:[],podium:[],departments:[],winners:[] }
 }
-/** No personal result precedes the first-place reveal, including after a reconnect. */
+/** Every phone finishes the podium, departments and prize winners before its private result. */
 export function personalFinalVisible(room: Room, now: number): boolean {
-  return room.phase==='off' || Boolean(room.finalizedAt && now>=Date.parse(room.finalizedAt)+PODIUM_STEP_MS*2)
+  return room.phase==='off' || Boolean(room.finalizedAt && now>=Date.parse(room.finalizedAt)+PODIUM_STEP_MS*3+DEPARTMENT_MS+WINNERS_PAGE_MS)
 }

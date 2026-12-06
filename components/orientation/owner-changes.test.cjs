@@ -15,6 +15,7 @@ async function fixture(run) {
       compilerOptions:{ module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,jsx:ts.JsxEmit.ReactJSX,esModuleInterop:true },
     }).outputText,file)
     Module._load = function(name,...args) {
+      if (name.endsWith('.css')) return {}
       if (name === 'next/navigation') return { redirect:href => { throw Error('redirect:'+href) } }
       if (name.endsWith('QuizNoticeProvider')) return { useQuizNotice:() => state.notice }
       if (name === 'next/link') return { __esModule:true,default:({ children,...props }) => React.createElement('a',props,children) }
@@ -113,7 +114,7 @@ test('launch batch 4, item 5: beside Join quiz the Dashboard card\'s Game PIN bo
   // Phones: the box and the button each take the card's width. From tablet up they sit side by side at their own widths.
   assert.ok(form.includes('grid') && !form.some(name => /^grid-cols/.test(name)), 'stacked on a phone')
   assert.ok(form.includes('tablet:grid-cols-[auto_auto]') && form.includes('tablet:justify-start'), form.join(' '))
-  assert.ok(input.includes('w-full') && input.includes('tablet:w-[calc(6ch+2.5rem)]') && input.includes('tabular-nums'), input.join(' '))
+  assert.ok(input.includes('w-full') && input.includes('tablet:w-[calc(6ch+4rem)]') && input.includes('tabular-nums'), input.join(' '))
   assert.match(html,/maxLength="6"/)
 }))
 
