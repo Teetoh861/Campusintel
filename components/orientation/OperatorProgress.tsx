@@ -12,7 +12,7 @@ export function OperatorProgress({ room, now, pending, controls }: {
   const { stage, deadline, unlockAt } = controls, q = room.question
   const finale = room.phase === 'ended' && !room.drawPending && Boolean(room.finalizedAt)
   const seconds = deadline === null ? null : Math.ceil(Math.max(0, deadline - now) / 1000)
-  const label = room.phase === 'live' ? q ? q.number === QUESTION_COUNT ? 'End quiz' : `Next question (${q.number + 1} of ${QUESTION_COUNT})` : 'Start quiz' : controls.control.label
+  const label = room.phase === 'live' ? q?.number === QUESTION_COUNT ? 'End quiz' : `Next question (${(q?.number ?? 1) + 1} of ${QUESTION_COUNT})` : controls.control.label
   return <section className="orientation-operator-progress" aria-label="Quiz controls">
     {finale ? <><h2>Finale</h2><p>Plays on every phone by itself. Nothing to press.</p><FinaleSteps room={room} now={now} /></> : <>
       <div className="orientation-operator-status"><h2>{stage === 'lobby' ? 'Students joined' : stage === 'answering' ? 'Waiting for answers' : stage === 'answer' ? 'Answer shown' : stageLabel(room, now)}</h2>
