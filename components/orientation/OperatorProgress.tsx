@@ -1,6 +1,6 @@
 import { Check } from 'lucide-react'
 import type { Room } from '@/lib/orientation/contract'
-import { ANSWER_REVEAL_MS, ANSWERING_MS, DEPARTMENT_MS, GAME_STAT_MS, PODIUM_STEP_MS, QUESTION_COUNT, WINNERS_PAGE_MS } from '@/lib/orientation/contract'
+import { ANSWER_REVEAL_MS, ANSWERING_MS, DEPARTMENTS_ENABLED, DEPARTMENT_MS, GAME_STAT_MS, PODIUM_STEP_MS, QUESTION_COUNT, WINNERS_PAGE_MS } from '@/lib/orientation/contract'
 import type { EventStage } from '@/lib/orientation/event-flow'
 import { FINAL_TOP_HOLD_MS, gameStatsOf, holdAfter, pageAfter, stageLabel, timeline } from '@/lib/orientation/event-flow'
 import { EventMainAction } from './EventMainAction'
@@ -66,7 +66,7 @@ function FinaleSteps({ room, now }: { room: Room; now: number }) {
   const steps: { label: string; length: number; time?: string }[] = [
     { label: 'Podium', length: PODIUM_STEP_MS * 3 },
     ...(stats ? [{ label: 'Quiz stats', length: stats * GAME_STAT_MS, time: stats > 1 ? `${stats} × ${seconds(GAME_STAT_MS)}` : seconds(GAME_STAT_MS) }] : []),
-    { label: 'Top departments', length: DEPARTMENT_MS },
+    ...(DEPARTMENTS_ENABLED ? [{ label: 'Top departments', length: DEPARTMENT_MS }] : []),
     { label: 'Prize winners', length: WINNERS_PAGE_MS },
   ]
   let start = 0

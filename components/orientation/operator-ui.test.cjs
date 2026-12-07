@@ -206,9 +206,9 @@ test('the finale side card lists every step with its time while the panel shows 
   const {OperatorPlay}=require('./OperatorPlay.tsx')
   const render=(r,now)=>renderToStaticMarkup(React.createElement(OperatorPlay,props(r,now)))
   let html=render(room({phase:'ended',finalizedAt:at(0)}),t+9000)
-  for(const text of ['Finale','The quiz ended by itself. The finale plays on every phone. Prize collection opens when it ends.','Final standings','Top departments','Prize winners','Each phone shows its own result','1st place','Ada'])assert.ok(html.includes(text),text)
+  for(const text of ['Finale','The quiz ended by itself. The finale plays on every phone. Prize collection opens when it ends.','Final standings','Prize winners','Each phone shows its own result','1st place','Ada'])assert.ok(html.includes(text),text)
   assert.match(html,/<li data-current="true" aria-current="step"><span class="orientation-step-square" aria-hidden="true"><\/span><span>Podium<\/span><small role="timer">3 s<\/small>/)
-  assert.match(html,/<span>Top departments<\/span><small>8 s<\/small>/);assert.match(html,/<span>Prize winners<\/span><small>10 s<\/small>/)
+  assert.doesNotMatch(html,/Top departments/);assert.match(html,/<span>Prize winners<\/span><small>10 s<\/small>/)
   assert.doesNotMatch(html,/Quiz stats|<button[^>]*>(End quiz|Quiz ended|Start draw)|K7P/)
   const gameStats=[{kind:'toughest',number:7,percentage:18},{kind:'perfect',count:2},{kind:'streak',name:'Ada',streak:9}]
   html=render(room({phase:'ended',finalizedAt:at(0),gameStats}),t+9000);assert.match(html,/<span>Quiz stats<\/span><small>3 × 5 s<\/small>/)
@@ -233,10 +233,10 @@ test('after the finale the host main area is prize collection: the winners, how 
     {playerId:'90000000-0000-4000-8000-000000000012',position:2,prize:'Voucher',name:'Tobi',code:'Q2R8ZT',collectedAt:null}]
   const render=(r,now,extra={})=>{const p=props(r,now);Object.assign(p.data,{winners},extra);return renderToStaticMarkup(React.createElement(OperatorPlay,p))}
   const ended=room({phase:'ended',finalizedAt:at(0)})
-  let html=render(ended,t+30000)
+  let html=render(ended,t+22000)
   for(const text of ['Prize collection','Type the code on the winner&#x27;s phone.','Prize code','Check code','Winners','1 of 2 collected','Ada','Books','Collected','Tobi','Not yet','When everyone has collected, switch the quiz off.','Switch off quiz'])assert.ok(html.includes(text),text)
   assert.doesNotMatch(html,/K7P|Q2R|On phones now|Phone sound|aria-label="MC line"|Game PIN|Reset quiz/)
-  html=render(ended,t+29999);assert.doesNotMatch(html,/Type the code on the winner/);assert.match(html,/On phones now/);assert.match(html,/Prize collection opens when it ends\./)
+  html=render(ended,t+21999);assert.doesNotMatch(html,/Type the code on the winner/);assert.match(html,/On phones now/);assert.match(html,/Prize collection opens when it ends\./)
   html=render(room({phase:'off',finalizedAt:at(0)}),t);assert.match(html,/Prize collection/);assert.doesNotMatch(html,/Switch off quiz/)
   html=render(room({phase:'off',finalizedAt:at(0),kind:'practice'}),t,{resetAllowed:true});assert.match(html,/>Reset quiz<\/button>/)
 }))
