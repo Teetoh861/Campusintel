@@ -262,10 +262,14 @@ const running = (endsAt, now = NOW) => planRead({ now, tier: 'full', access: { s
   trial: { status: 'not-offered', policy: null, starts_at: null, ends_at: null, available_from: null },
   early_access: { status: 'active', starts_at: hoursFromNow(-24), ends_at: endsAt, enrollment_closes_at: null } })
 
-// The identity card's Plan field as the page renders it, [name, second line], or null when there is none; and the notice.
+// The identity card's Plan field has only its label and name, or is absent; and the notice.
 const planOf = html => {
-  const field = html.match(/<div class="dashboard-plan"><dt>Plan<\/dt><dd>([^<]*)<\/dd>(?:<dd class="dashboard-plan-expiry">([^<]*)<\/dd>)?<\/div>/)
-  return field ? [field[1], field[2] ?? null] : null
+  assert.doesNotMatch(html, /Expires/, 'no expiry line anywhere on the Dashboard')
+  const field = html.match(/<div class="dashboard-plan">([\s\S]*?)<\/div>/)?.[1]
+  if (field === undefined) return null
+  const value = field.match(/^<dt>Plan<\/dt><dd>([^<]*)<\/dd>$/)
+  assert.ok(value, 'Plan has only its label and one value')
+  return value[1]
 }
 const noticeOf = html => { const notice = html.match(/<div data-access-notice="access-ending">[\s\S]*?<\/div><\/div><\/div>/)
   return notice ? words(notice[0]) : null }
@@ -274,7 +278,7 @@ test('owner, 6 Dec 2026: running free access is the Plan field after Semester, a
   // A claim made under the old rule keeps its own end, which is not at a Lagos midnight (D2).
   f.state.plan = running(hoursFromNow(24 * 20))
   let html = await f.html()
-  assert.deepEqual(planOf(html), ['Early Access', 'Expires 16 Nov'])
+  assert.equal(planOf(html), 'Early Access')
   assert.match(html, /<div><dt>Semester<\/dt><dd>First Semester<\/dd><\/div><div class="dashboard-plan">/, 'the field after Semester')
   assert.match(html, /<p class="dashboard-eyebrow">University of Lagos<\/p><h1 class="dashboard-greeting">Hi, Ọlá<\/h1><\/div>/,
     'no "Free until" tag beside the name')
@@ -294,23 +298,23 @@ test('owner, 6 Dec 2026: running free access is the Plan field after Semester, a
       year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(hoursFromNow(hours)))
     assert.equal(noticeOf(html), `Your free access ends ${end}. After that, only GST courses stay free. View plans`, `${hours} h`)
     assert.match(html, /<a [^>]*href="\/access"[^>]*>View plans<\/a>/, `${hours} h: View plans opens Plan & Access`)
-    assert.equal(planOf(html)?.[0], 'Early Access', `${hours} h: the field stays`)
+    assert.equal(planOf(html), 'Early Access', `${hours} h: the field stays`)
     assert.equal((html.match(/Early Access/gi) || []).length, 1, `${hours} h: the notice says "free access", in a sentence`)
   }
   // Once it has ended, the plan is Free and the Dashboard says nothing more about it (Plan & Access does, once).
   f.state.plan = planRead({ trial: { status: 'not-offered', policy: null, starts_at: null, ends_at: null, available_from: null },
     early_access: { status: 'ended', starts_at: hoursFromNow(-24 * 31), ends_at: hoursFromNow(-1), enrollment_closes_at: null } })
   html = await f.html()
-  assert.deepEqual(planOf(html), ['Free', null])
+  assert.equal(planOf(html), 'Free')
   assert.doesNotMatch(html, /Free until|free access|Early Access|data-free-month|data-access-notice/i)
 }))
 
-test('free access to the end of 20 December: the Plan field reads "Expires 20 Dec", never the 21st; from 14 December the notice names the end day', async () => fixture(async f => {
+test('free access to the end of 20 December: the Plan field stays Early Access; from 14 December the notice names the end day', async () => fixture(async f => {
   // 1 Dec, and a moment more than 7 days before the end (13 Dec, 23:59:59.999 Lagos): the field only.
   for (const now of ['2026-12-01T08:00:00.000Z', '2026-12-13T22:59:59.999Z']) {
     f.state.plan = running(END, now)
     const html = await f.html()
-    assert.deepEqual(planOf(html), ['Early Access', 'Expires 20 Dec'], now)
+    assert.equal(planOf(html), 'Early Access', now)
     assert.doesNotMatch(html, /data-access-notice|21 Dec/, now)
   }
   // From the start of 14 December (Lagos), exactly 7 days before the end, to the eve of its last day: the end day.
@@ -318,7 +322,7 @@ test('free access to the end of 20 December: the Plan field reads "Expires 20 De
     f.state.plan = running(END, now)
     const html = await f.html()
     assert.equal(noticeOf(html), 'Your free access ends at the end of Sun, 20 Dec 2026. After that, only GST courses stay free. View plans', now)
-    assert.deepEqual(planOf(html), ['Early Access', 'Expires 20 Dec'], now)
+    assert.equal(planOf(html), 'Early Access', now)
     assert.doesNotMatch(html, /21 Dec|00:00/, now)
   }
   // On its last Lagos day, to its end, by the database's clock: "at midnight tonight", which never reads as the 21st.
@@ -326,7 +330,7 @@ test('free access to the end of 20 December: the Plan field reads "Expires 20 De
     f.state.plan = running(END, now)
     const html = await f.html()
     assert.equal(noticeOf(html), 'Your free access ends at midnight tonight. After that, only GST courses stay free. View plans', now)
-    assert.deepEqual(planOf(html), ['Early Access', 'Expires 20 Dec'], now)
+    assert.equal(planOf(html), 'Early Access', now)
     assert.doesNotMatch(html, /21 Dec|00:00/, now)
   }
   // At its end the database reports it ended and offers nothing: the Dashboard says nothing about it.
@@ -340,7 +344,7 @@ test('owner item D7: a student who tapped Not now still has the offer card; the 
   f.state.plan = planRead({ free_month: MONTH })
   const html = await f.html()
   assert.ok(offerCard(html), 'the card stays while the database says this student can claim')
-  assert.deepEqual(planOf(html), ['Free', null], 'Free, with no day, before free access runs')
+  assert.equal(planOf(html), 'Free', 'Free, with no day, before free access runs')
   assert.doesNotMatch(html, /Early Access/, 'the offer never names it')
   // My Courses keeps the database's notice window (12 hours) and its own action: only the Dashboard is 7 days ahead.
   const { accessNotice } = require(path.join(root, 'lib/entitlements/presentation.ts'))
@@ -362,24 +366,23 @@ const paidPlan = (tier, period, { secondEndsAt = null } = {}) => planRead({ tier
 const pass = endsAt => planRead({ trial: { status: 'active', policy: 'discovery', starts_at: hoursFromNow(-1), ends_at: endsAt,
   available_from: null } })
 
-test('owner, 6 Dec 2026: every student\'s Plan field names their plan and its last Lagos day; testers and operator grants have none', async () => fixture(async f => {
+test('owner, 6 Dec 2026: every student\'s Plan field names only their plan; testers and operator grants have none', async () => fixture(async f => {
   const ended = { status: 'ended', policy: 'discovery', starts_at: hoursFromNow(-80), ends_at: hoursFromNow(-8), available_from: null }
   for (const [name, plan, expected] of [
-    ['free access', running(END), ['Early Access', 'Expires 20 Dec']],
-    ['Standard', paidPlan('standard', 'semester'), ['Standard', 'Expires 8 Mar']],
-    ['Plus', paidPlan('plus', 'semester'), ['Plus', 'Expires 8 Mar']],
-    // A Session plan lasts until its Second Semester ends; until that semester's dates are set, no day is given.
-    ['Plus Session', paidPlan('plus', 'session', { secondEndsAt: SECOND_END }), ['Plus', 'Expires 1 Aug']],
-    ['Standard Session, Second Semester not set', paidPlan('standard', 'session'), ['Standard', null]],
-    // A free pass ends at its own time: the Lagos day (the 30th here, the 29th in UTC); an end at Lagos midnight names
-    // the day before it.
-    ['free pass', pass('2026-10-29T23:30:00.000Z'), ['Free pass', 'Expires 30 Oct']],
-    ['free pass ending at Lagos midnight', pass('2026-10-29T23:00:00.000Z'), ['Free pass', 'Expires 29 Oct']],
+    ['free access', running(END), 'Early Access'],
+    ['Standard', paidPlan('standard', 'semester'), 'Standard'],
+    ['Plus', paidPlan('plus', 'semester'), 'Plus'],
+    // Session plans show their tier whether or not the Second Semester's dates are set.
+    ['Plus Session', paidPlan('plus', 'session', { secondEndsAt: SECOND_END }), 'Plus'],
+    ['Standard Session, Second Semester not set', paidPlan('standard', 'session'), 'Standard'],
+    // The free pass has the same name regardless of when it ends.
+    ['free pass', pass('2026-10-29T23:30:00.000Z'), 'Free pass'],
+    ['free pass ending at Lagos midnight', pass('2026-10-29T23:00:00.000Z'), 'Free pass'],
     // Without other access, the plan is Free: before a free pass, after one, and before or after free access.
-    ['no access', planRead(), ['Free', null]],
-    ['free pass ended', planRead({ trial: ended }), ['Free', null]],
+    ['no access', planRead(), 'Free'],
+    ['free pass ended', planRead({ trial: ended }), 'Free'],
     ['free pass not started', planRead({ trial: { status: 'available', policy: 'discovery', starts_at: null, ends_at: null,
-      available_from: null } }), ['Free', null]],
+      available_from: null } }), 'Free'],
     // Not plans: a tester account and an operator's grant.
     ['tester', planRead({ tier: 'full', access: { source: 'tester', ends_at: hoursFromNow(24 * 20) } }), null],
     ['operator grant', planRead({ tier: 'full', access: { source: 'manual', ends_at: hoursFromNow(24 * 20) } }), null],
@@ -391,7 +394,7 @@ test('owner, 6 Dec 2026: every student\'s Plan field names their plan and its la
   ]) {
     f.state.plan = plan
     const html = await f.html()
-    assert.deepEqual(planOf(html), expected, name)
+    assert.equal(planOf(html), expected, name)
     assert.match(html, new RegExp(`class="dashboard-record" data-can-change="${name === 'tester'}" data-plan="${expected !== null}">`), name)
     assert.doesNotMatch(html, /dashboard-tag|Free until/, `${name}: no tag`)
     // Rule 2's one exception: "Early Access" only as the plan's name, in the field, and only for free access.
