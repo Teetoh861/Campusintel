@@ -8,8 +8,13 @@ import { ordinal } from './personal'
 /** One Quiz stats page, read aloud the way the phones word it. */
 export function gameStatLine(stat: GameStat): string {
   if (stat.kind === 'toughest') return `Toughest question: ${stat.percentage}% got question ${stat.number} right.`
+  if (stat.kind === 'easiest') return `Easiest question: ${stat.percentage}% got question ${stat.number} right.`
   if (stat.kind === 'fastest') return `Fastest answer: ${stat.name}, ${stat.seconds.toFixed(1)} seconds on question ${stat.number}.`
   if (stat.kind === 'streak') return `Longest run: ${stat.streak} right in a row, by ${stat.name}.`
+  if (stat.kind === 'climb') return `Biggest climb: ${stat.name} moved up ${stat.places} ${stat.places === 1 ? 'place' : 'places'}.`
+  if (stat.kind === 'close_finish') return stat.gap === 0 ? '1st and 2nd finished level on points.' : `Close finish: ${stat.gap} ${stat.gap === 1 ? 'point' : 'points'} between 1st and 2nd.`
+  if (stat.kind === 'quickest') return `Quickest on average: ${stat.name}, ${stat.seconds.toFixed(1)} seconds per right answer.`
+  if (stat.kind === 'answers') return `Answers given: ${stat.count} ${stat.count === 1 ? 'answer' : 'answers'} across the quiz.`
   return `Perfect scores: ${stat.count} ${stat.count === 1 ? 'player' : 'players'} got every question right.`
 }
 
@@ -31,7 +36,7 @@ export function mcLine(room: Room, now: number, joinAddress: string): string | n
   }
   if (stage === 'stats' && q) {
     const fact = statsFact(room)
-    if (fact) return [factHeading(fact), fact.text].filter(Boolean).join(' ')
+    if (fact) return [factHeading(fact, q.number), fact.text].filter(Boolean).join(' ')
     if (q.players === 0) return 'Nobody answered.'
     return q.right === null ? null : `${Math.floor(q.right * 100 / q.players)}% got it right.`
   }

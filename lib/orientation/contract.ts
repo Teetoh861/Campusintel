@@ -20,7 +20,9 @@ export const NEXT_GATE_MS = 6_000
 export const PODIUM_STEP_MS = 4_000
 export const GAME_STAT_MS = 5_000
 export const DEPARTMENT_MS = 8_000
-/** The server accepts ratings from this long after the results are final; the shortest finale is longer. */
+/** Enable department facts, the public finale page and personal department results for a faculty-wide quiz. */
+export const DEPARTMENTS_ENABLED = false
+/** The server accepts ratings from this long after the results are final. */
 export const RATING_OPENS_MS = 25_000
 export const CONTROLS_HIDE_MS = 3_000
 export const SCREEN_POLL_MS = 1_000
@@ -34,18 +36,25 @@ const leader = z.object({ name: z.string(), position: z.number().int(), score: z
 
 export const ratingSchema = z.enum(['loved','okay','not-for-me'])
 const roomLeader = leader.extend({ movement: z.number().int().nullable(), isMe: z.boolean().optional() }).strict()
-// Preserve the fact kind; legacy text has no known kind.
+// Preserve unknown kinds so a new database fact can still show its text; legacy text has no known kind.
 const fact = z.union([z.string().transform(text => ({ kind: null, text })), z.object({
-  kind: z.enum(['department','toughest','perfect','close','climber','streak','fastest','trend_up','trend_down','stakes']).nullable(), text: z.string(),
+  kind: z.string().nullable(), text: z.string(),
 }).strict()])
 const department = z.object({ name: z.string(), position: z.number().int(), players: z.number().int(), average: z.number() }).strict()
 const statQuestion = z.number().int().min(1).max(QUESTION_COUNT)
+const statPercentage = z.number().int().min(0).max(100)
+const statSeconds = z.number().finite().nonnegative().multipleOf(0.1)
 /** One finale Quiz stats page each. Names are public; account ids never reach the room. */
 export const gameStatSchema = z.discriminatedUnion('kind', [
-  z.object({ kind: z.literal('toughest'), number: statQuestion, percentage: z.number().int().min(0).max(100) }).strict(),
-  z.object({ kind: z.literal('fastest'), name: z.string(), number: statQuestion, seconds: z.number().nonnegative() }).strict(),
+  z.object({ kind: z.literal('toughest'), number: statQuestion, percentage: statPercentage }).strict(),
+  z.object({ kind: z.literal('fastest'), name: z.string(), number: statQuestion, seconds: statSeconds }).strict(),
   z.object({ kind: z.literal('streak'), name: z.string(), streak: z.number().int().positive() }).strict(),
   z.object({ kind: z.literal('perfect'), count: z.number().int().positive() }).strict(),
+  z.object({ kind: z.literal('easiest'), number: statQuestion, percentage: statPercentage }).strict(),
+  z.object({ kind: z.literal('climb'), name: z.string(), places: z.number().int().positive() }).strict(),
+  z.object({ kind: z.literal('close_finish'), gap: z.number().int().nonnegative() }).strict(),
+  z.object({ kind: z.literal('quickest'), name: z.string(), seconds: statSeconds }).strict(),
+  z.object({ kind: z.literal('answers'), count: z.number().int().positive() }).strict(),
 ])
 export type GameStat = z.infer<typeof gameStatSchema>
 /** Older databases send no list. An unreadable item is dropped and an unreadable list shows no stats pages, never a broken room. */

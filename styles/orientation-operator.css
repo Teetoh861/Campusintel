@@ -234,14 +234,31 @@ body:has(.orientation-confirm) > [data-state][class~="bg-black/80"] { z-index:94
  * to the board rather than crossing the heading. Long names wrap onto a second line rather than being cut short.
  */
 @media (any-pointer:coarse) and (orientation:landscape) {
-  .orientation-operator-main > .orientation-mc-line { margin-top:10px; }
-  .orientation-operator-main > .orientation-operator-grid { grid-template-columns:minmax(0,1fr) 320px; gap:10px; padding-block:10px; }
-  .orientation-operator-main .orientation-operator-controls { top:calc(var(--orientation-operator-header-height) + 10px); gap:10px; }
-  .orientation-operator-main .orientation-operator-progress { padding:14px 20px; }
-  .orientation-operator-main .orientation-operator-progress > button { margin-top:10px; }
-  .orientation-operator-main .orientation-operator-switches { padding:4px 20px 12px; }
-  .orientation-operator-main .orientation-recovery { margin-top:4px; padding-top:10px; }
-  .orientation-operator-main .orientation-on-phones .orientation-tiles { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; }
+  /* Spacing tight enough, with the MC line's label at the start of its text, for a question to fit 1024 x 680 unscrolled. */
+  .orientation-operator-main > .orientation-mc-line { margin-top:8px; padding:8px 20px 10px; }
+  .orientation-operator-main .orientation-mc-line > h2 { float:left; margin:0 12px 0 0; line-height:30px; }
+  .orientation-operator-main .orientation-mc-line > p { line-height:1.25; }
+  .orientation-operator-main > .orientation-operator-grid { grid-template-columns:minmax(0,1fr) 320px; gap:10px; padding-block:8px; }
+  .orientation-operator-main .orientation-operator-controls { top:calc(var(--orientation-operator-header-height) + 8px); gap:8px; }
+  .orientation-operator-main .orientation-operator-progress { padding:10px 20px; }
+  .orientation-operator-main .orientation-operator-progress > button { min-height:48px; margin-top:8px; }
+  .orientation-operator-main .orientation-operator-answers { margin-top:8px; }
+  .orientation-operator-main .orientation-unlocks { margin-top:4px; }
+  .orientation-operator-main .orientation-operator-switches { padding:2px 20px 8px; }
+  .orientation-operator-main .orientation-recovery { gap:6px; margin-top:2px; padding-top:6px; }
+  .orientation-operator-main .orientation-on-phones { gap:6px; padding-block:12px; }
+  .orientation-operator-main .orientation-operator-question > h2 { margin-bottom:8px; line-height:1.15; }
+  /* The answered line stays at the bottom of the screen when the card runs past it, edged with a line only while it is stuck there. */
+  .orientation-operator-main .orientation-operator-question > footer { position:sticky; bottom:0; z-index:1; padding-top:6px; background:var(--student-surface); container-type:scroll-state; }
+  @container scroll-state(stuck:bottom) {
+    .orientation-operator-main .orientation-operator-question > footer::before { content:""; position:absolute; inset:0 0 auto; border-top:1px solid var(--student-border); }
+  }
+  .orientation-operator-main .orientation-on-phones .orientation-tiles { display:grid; grid-template-columns:minmax(0,1fr); gap:6px; }
+  .orientation-operator-main .orientation-on-phones .orientation-tile { padding-block:7px; line-height:1.2; }
+  .orientation-operator-main .orientation-on-phones .orientation-tile-id { width:30px; min-width:30px; height:30px; }
+  .orientation-operator-main .orientation-on-phones .orientation-tile-text { padding-top:4px; }
+  .orientation-operator-main .orientation-on-phones .orientation-tile:has(.orientation-option-count) { grid-template-columns:30px minmax(0,max-content) minmax(48px,1fr) auto auto; }
+  .orientation-operator-main .orientation-on-phones .orientation-tile:has(.orientation-option-count) .orientation-tile-line > span:first-child { padding-top:4px; }
   .orientation-operator-main .orientation-on-phones .orientation-leaderboard > ol:has(> li:nth-child(6)) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:repeat(5,auto); grid-auto-flow:column; column-gap:12px; overflow:hidden; }
   .orientation-operator-main .orientation-on-phones .orientation-leader { height:auto; min-height:44px; padding-block:6px; }
   .orientation-operator-main .orientation-on-phones .orientation-leader-name { overflow:visible; white-space:normal; text-overflow:clip; overflow-wrap:anywhere; line-height:1.25; }
