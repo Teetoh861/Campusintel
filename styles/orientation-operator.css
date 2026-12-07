@@ -211,6 +211,22 @@ body:has(.orientation-confirm) > [data-state][class~="bg-black/80"] { z-index:94
   .orientation-operator-main .orientation-on-phones .orientation-tile:has(.orientation-option-count) .orientation-option-track { grid-column:3; grid-row:1; }
   .orientation-operator-main .orientation-on-phones .orientation-tile:has(.orientation-option-count) .orientation-option-count > strong { grid-column:4; grid-row:1; }
   .orientation-operator-main .orientation-on-phones .orientation-tile:has(.orientation-option-count) .orientation-tile-icon { grid-column:5; grid-row:1; }
+  /*
+   * Prize collection: one card per row at full width when upright, spaced like the cards above. In the prize code
+   * card the label sits above the field, the field spans the card, and the buttons follow in a row under it; a button
+   * takes a row of its own only when the row cannot fit it. A result follows the buttons.
+   */
+  .orientation-operator-grid[data-view="collection"] { grid-template-columns:minmax(0,1fr); align-content:start; gap:12px; padding:12px 20px; }
+  .orientation-operator-grid[data-view="collection"] > .orientation-operator-controls { display:contents; }
+  .orientation-operator-grid[data-view="collection"] :is(.orientation-collection,.orientation-collection-winners,.orientation-collection-off) { padding:16px 20px; }
+  .orientation-collection > p { margin-bottom:12px; }
+  .orientation-collection .orientation-staff-collection { gap:12px; }
+  .orientation-collection .orientation-staff-form { grid-template-columns:minmax(0,1fr); }
+  .orientation-collection .orientation-staff-form > button { justify-self:start; white-space:nowrap; }
+  .orientation-collection .orientation-staff-winner { padding:16px 20px; }
+  .orientation-collection .orientation-staff-actions { display:flex; flex-wrap:wrap; gap:12px; }
+  .orientation-collection .orientation-staff-actions > button { flex:1 1 0; width:auto; min-width:max-content; white-space:nowrap; }
+  .orientation-collection .orientation-staff-actions > button:last-child { flex-grow:2; }
 }
 /*
  * On its side: the controls column beside the room, narrower and a little tighter, the options in one column, and a
@@ -229,6 +245,9 @@ body:has(.orientation-confirm) > [data-state][class~="bg-black/80"] { z-index:94
   .orientation-operator-main .orientation-on-phones .orientation-leaderboard > ol:has(> li:nth-child(6)) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:repeat(5,auto); grid-auto-flow:column; column-gap:12px; overflow:hidden; }
   .orientation-operator-main .orientation-on-phones .orientation-leader { height:auto; min-height:44px; padding-block:6px; }
   .orientation-operator-main .orientation-on-phones .orientation-leader-name { overflow:visible; white-space:normal; text-overflow:clip; overflow-wrap:anywhere; line-height:1.25; }
+  /* Prize collection: winners beside the code card, which takes the larger share; its field stays 420 px or wider. */
+  .orientation-operator-grid[data-view="collection"] { grid-template-columns:minmax(462px,55fr) minmax(0,45fr); gap:10px; padding-block:10px; }
+  .orientation-operator-grid[data-view="collection"] > .orientation-operator-controls { top:calc(var(--orientation-operator-header-height) + 10px); display:grid; gap:10px; }
 }
 /* Upright: one column; the main action docks at the bottom of the screen and the switches follow it. */
 @media (any-pointer:coarse) and (orientation:portrait) {
@@ -243,7 +262,6 @@ body:has(.orientation-confirm) > [data-state][class~="bg-black/80"] { z-index:94
   .orientation-operator-main .orientation-operator-progress > button { grid-column:3; grid-row:1 / span 3; margin-top:0; }
   .orientation-operator-main .orientation-operator-progress > .orientation-unlocks { grid-column:3; margin-top:6px; }
   .orientation-operator-main .orientation-operator-progress > .orientation-operator-answers { margin-top:8px; }
-  .orientation-operator-main .orientation-finale-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:16px; }
   .orientation-operator-main .orientation-operator-switches { display:grid; grid-template-columns:max-content minmax(0,1fr); align-content:center; column-gap:20px; }
   .orientation-operator-main .orientation-switch-row { grid-column:1; }
   .orientation-operator-main .orientation-recovery { grid-column:2; grid-row:1 / span 2; align-content:center; margin-top:0; padding:0 0 0 20px; border-top:0; border-left:1px solid var(--student-border); }
