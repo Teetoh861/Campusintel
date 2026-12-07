@@ -73,7 +73,7 @@ test('every public finale page precedes the private winner result, even with big
   data.me.claimCode='K7P3XM';data.me.prize='Book voucher';data.me.prizePosition=2
   data.room.podium=[{name:'Ada',position:1,score:14},{name:'Tobi',position:2,score:13},{name:'Chidi',position:3,score:12}]
   data.room.winners=[{name:'Ada',position:1,prize:'Books'}]
-  for(const [ms,line] of [[0,'3rd place'],[4000,'2nd place'],[8000,'1st place'],[12000,'Top departments'],[20000,'Prize winners'],[29999,'Prize winners']]) {
+  for(const [ms,line] of [[0,'3rd place'],[4000,'2nd place'],[8000,'1st place'],[12000,'Prize winners'],[20000,'Prize winners'],[21999,'Prize winners']]) {
     data.serverNow=data.room.serverNow=at(ms)
     const html=phone(data);assert.ok(html.includes(line),line)
     assert.match(html,/data-look="show"/);assert.match(html,/Final results/)
@@ -81,9 +81,9 @@ test('every public finale page precedes the private winner result, even with big
   }
   data.serverNow=data.room.serverNow=at(30000)
   let html=phone(data)
-  for(const line of ['You won a prize','Book voucher','Amara Okafor','K7P 3XM','12th of 287','Final standings','Top department','Your department','Finance','3rd of 23','Loved it','Share my result','Square version',"We'll check your name."])assert.ok(html.includes(line.replaceAll("'",'&#x27;')),line)
+  for(const line of ['You won a prize','Book voucher','Amara Okafor','K7P 3XM','12th of 287','Final standings','Loved it','Share my result','Square version',"We'll check your name."])assert.ok(html.includes(line.replaceAll("'",'&#x27;')),line)
   assert.ok(html.indexOf('orientation-final-position')<html.indexOf('orientation-final-prize'),'the result heads the prize card')
-  assert.doesNotMatch(html,/Room results/)
+  assert.doesNotMatch(html,/Room results|Top department|Your department|Finance|Taxation|3rd of 23/)
   data.me.collected=true;html=phone(data);assert.match(html,/Collected/);assert.doesNotMatch(html,/K7P 3XM/);assert.match(html,/lucide-circle-check/)
   data.kind=data.room.kind='practice';html=phone(data);assert.match(html,/Share my result/);assert.match(html,/Square version/)
   data.phase=data.room.phase='off';data.serverNow=data.room.serverNow=at(5000);assert.match(phone(data),/You won a prize/)
@@ -92,13 +92,13 @@ test('every public finale page precedes the private winner result, even with big
   const shown=ms=>{stats.serverNow=stats.room.serverNow=at(ms);return phone(stats)}
   html=shown(12000);assert.match(html,/Quiz stats · 1 of 2/);assert.match(html,/Toughest question/);assert.match(html,/>18%</);assert.match(html,/got question 7 right/)
   html=shown(17000);assert.match(html,/Quiz stats · 2 of 2/);assert.match(html,/Longest run/);assert.match(html,/right in a row, by Tobi A\./)
-  assert.match(shown(22000),/Top departments/);assert.doesNotMatch(shown(39999),/You won a prize/);assert.match(shown(40000),/You won a prize/)
+  assert.match(shown(22000),/Prize winners/);assert.doesNotMatch(shown(31999),/You won a prize/);assert.match(shown(32000),/You won a prize/)
 }))
 test('practice players get both share buttons on their own final result after the finale',async()=>fixture(()=>{
   const data=game({kind:'practice',phase:'ended'});data.room.kind='practice';data.room.phase='ended';data.room.finalizedAt=at(0)
-  data.serverNow=data.room.serverNow=at(29999)
+  data.serverNow=data.room.serverNow=at(21999)
   assert.doesNotMatch(phone(data),/Share my result|Square version/)
-  data.serverNow=data.room.serverNow=at(30000)
+  data.serverNow=data.room.serverNow=at(22000)
   const html=phone(data)
   assert.match(html,/>Share my result<\/button>/);assert.match(html,/>Square version<\/button>/)
   assert.match(html,/Your result/);assert.doesNotMatch(html,/Prize code|orientation-claim-code/)
@@ -243,7 +243,7 @@ test('all fact kinds share their heading on the phone Stats page, the laptop and
   Module._load=function(name,...args){if(name==='next/image')return {__esModule:true,default:({priority,...props})=>React.createElement('img',props)};return load.call(this,name,...args)}
   try {
     const {RoomStats}=require('./RoomCards.tsx'),{OnPhonesNow}=require('./OnPhonesNow.tsx'),{PresentationView}=require('./PresentationView.tsx')
-    const headings={department:'What a department!',toughest:'Quite tough!',perfect:'Still perfect',close:'Neck and neck',climber:'Big climb',streak:'On a roll',fastest:'Lightning fast',trend_up:'Warming up',trend_down:'Getting tougher',stakes:'All to play for'}
+    const headings={toughest:'Quite tough!',perfect:'Still perfect',close:'Neck and neck',climber:'Big climb',streak:'On a roll',fastest:'Lightning fast',trend_up:'Warming up',trend_down:'Getting tougher',stakes:'All to play for',new_leader:'A new leader!',only_one:'One of a kind',clean_sweep:'Everyone got it!',popular_wrong:'A popular pick'}
     const data=game()
     for(const [kind,heading]of Object.entries(headings)) {
       const room={...data.room,facts:[{kind,text:'The chosen fact'},{kind:'stakes',text:'Must stay hidden'}]}
@@ -254,8 +254,8 @@ test('all fact kinds share their heading on the phone Stats page, the laptop and
     let html=renderToStaticMarkup(React.createElement(RoomStats,{room:{...data.room,facts:[{kind:null,text:'Legacy wording'}]}}))
     assert.match(html,/Legacy wording/);assert.doesNotMatch(html,/<h[12]/)
     html=renderToStaticMarkup(React.createElement(RoomStats,{room:{...data.room,facts:[]}}));assert.doesNotMatch(html,/orientation-stats-fact/)
-    // Only Stats after questions 2, 4, 8, 10 and 14 carries the fact.
-    html=renderToStaticMarkup(React.createElement(RoomStats,{room:{...data.room,question:{...data.room.question,number:7}}}));assert.doesNotMatch(html,/Taxation students|orientation-stats-fact/)
+    // Standings pages never carry a Stats fact.
+    html=renderToStaticMarkup(React.createElement(RoomStats,{room:{...data.room,question:{...data.room.question,number:6}}}));assert.doesNotMatch(html,/Taxation students|orientation-stats-fact/)
     const lobby=renderToStaticMarkup(React.createElement(PresentationView,{room:{...data.room,phase:'lobby'},now:t,joinUrl:'https://campusintell.com/orientation'}))
     assert.match(lobby,/Open CampusIntell\. The quiz is the first card on your Dashboard\./);assert.doesNotMatch(lobby,/>campusintell.com\/orientation</)
   } finally {Module._load=load}

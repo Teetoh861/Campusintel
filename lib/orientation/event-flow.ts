@@ -1,8 +1,8 @@
-import { ANSWER_REVEAL_MS, DEPARTMENT_MS, GAME_STAT_MS, PODIUM_STEP_MS, QUESTION_COUNT, WINNERS_PAGE_MS } from './contract'
+import { ANSWER_REVEAL_MS, DEPARTMENTS_ENABLED, DEPARTMENT_MS, GAME_STAT_MS, PODIUM_STEP_MS, QUESTION_COUNT, RATING_OPENS_MS, WINNERS_PAGE_MS } from './contract'
 import type { GameStat, HostState, Room } from './contract'
 
 /** Stats after these questions carries the room's fact when it has one. */
-export const FACT_QUESTIONS = [2,4,8,10,14]
+export const FACT_QUESTIONS = [1,2,4,5,7,8,10,11,13,14]
 /** As it stands follows these questions, Just off the podium follows the last, and Stats follows every other one. */
 export const TOP_QUESTIONS = [3,6,9,12]
 export const STATS_HOLD_MS = 6_000
@@ -40,7 +40,8 @@ export function pageTitle(page: Page): string {
 /** The fact on this question's Stats page, if the room has one. */
 export function statsFact(room: Room): Room['facts'][number] | null {
   const number = room.question?.number
-  return number !== undefined && FACT_QUESTIONS.includes(number) ? room.facts[0] ?? null : null
+  return number !== undefined && FACT_QUESTIONS.includes(number)
+    ? room.facts.find(fact => DEPARTMENTS_ENABLED || fact.kind !== 'department') ?? null : null
 }
 
 /** Stages advance on the device from server times; the operator alone starts a new question. */
@@ -126,9 +127,9 @@ export function hostRoom(state: HostState): Room | null {
     }:null,top:[],facts:[],moments:[],podium:[],departments:[],winners:[] }
 }
 
-/** The finale's length from the frozen result time: podium, one page per Quiz stat, Top departments, Prize winners. */
+/** The finale's length from the frozen result time; the department page is optional. */
 export function finaleLength(room: Room): number {
-  return PODIUM_STEP_MS*3 + gameStatsOf(room).length*GAME_STAT_MS + DEPARTMENT_MS + WINNERS_PAGE_MS
+  return PODIUM_STEP_MS*3 + gameStatsOf(room).length*GAME_STAT_MS + (DEPARTMENTS_ENABLED ? DEPARTMENT_MS : 0) + WINNERS_PAGE_MS
 }
 /** The finale page at `now`, its Quiz stats index and when it ends. Prize winners stays once the finale is over. */
 export function finaleAt(room: Room, now: number): { stage: FinaleStage; index: number; endsAt: number } {
@@ -136,8 +137,10 @@ export function finaleAt(room: Room, now: number): { stage: FinaleStage; index: 
   for (const stage of ['third','second','first'] as const) { at+=PODIUM_STEP_MS; if (now<at) return { stage,index:0,endsAt:at } }
   const stats=gameStatsOf(room).length
   for (let index=0; index<stats; index++) { at+=GAME_STAT_MS; if (now<at) return { stage:'game-stat',index,endsAt:at } }
-  at+=DEPARTMENT_MS
-  if (now<at) return { stage:'departments',index:0,endsAt:at }
+  if (DEPARTMENTS_ENABLED) {
+    at+=DEPARTMENT_MS
+    if (now<at) return { stage:'departments',index:0,endsAt:at }
+  }
   return { stage:'winners',index:0,endsAt:at+WINNERS_PAGE_MS }
 }
 /** Every phone finishes the public finale before its private result. */
@@ -172,6 +175,8 @@ export function nextChangeAt(room: Room, now: number, { host=false }: { host?: b
   if (room.phase==='ended' && !room.drawPending && t.finalizedAt!==null) {
     const end=t.finalizedAt+finaleLength(room)
     if (now<end) add(host ? secondsDue(end,now) : finaleAt(room,now).endsAt)
+    // With no stats the private result arrives before ratings open; wake the phone for that gate too.
+    if (!host && now>=end) add(t.finalizedAt+RATING_OPENS_MS)
   }
   return next
 }
