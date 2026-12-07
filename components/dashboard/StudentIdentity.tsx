@@ -11,21 +11,12 @@ import type { ReactElement } from 'react'
 
 type Profile = Extract<StudentProfileState, { status: 'complete' }>
 
-const EXPIRY_DAY = new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Lagos', day: 'numeric', month: 'short' })
-
-/** The last Lagos day an end covers ("20 Dec"). Ends are exclusive instants, so an end at Lagos midnight names the day
- *  before it. The instant is always the database's, formatted on the server. */
-function lastDay(iso: string | null): string | null {
-  const end = iso === null ? Number.NaN : Date.parse(iso)
-  return Number.isNaN(end) ? null : EXPIRY_DAY.format(new Date(end - 1))
-}
-
 // The Plan field's own names. Free access is "Early Access" here and nowhere else: docs/student-copy.md, rule 2.
 const EARLY_ACCESS_PLAN = 'Early Access'
 const FREE_PLAN = 'Free'
 
-/** The Plan field: the plan's name and the last day it covers, when that day is known. */
-type PlanField = { name: string; expiresOn: string | null }
+/** The Plan field shows only the plan's name. */
+type PlanField = { name: string }
 
 /**
  * The plan the student has now, from the summary the Dashboard already read. Every student has one: a paid plan by its
@@ -37,15 +28,13 @@ function planField(entitlement: EntitlementSummary | null): PlanField | null {
   if (entitlement === null) return null
   const { access, paid, trial } = entitlement
   if (access !== null) {
-    // A Session plan lasts until its Second Semester ends; until that semester's dates are set, no day is shown.
-    if (access.source === 'paid' && paid !== null) return { name: PLAN_TIER_NAME[paid.tier],
-      expiresOn: lastDay(paid.period === 'session' ? paid.second_ends_at : access.ends_at) }
-    return access.source === 'early_access' ? { name: EARLY_ACCESS_PLAN, expiresOn: lastDay(access.ends_at) } : null
+    if (access.source === 'paid' && paid !== null) return { name: PLAN_TIER_NAME[paid.tier] }
+    return access.source === 'early_access' ? { name: EARLY_ACCESS_PLAN } : null
   }
   if (trial.status === 'active' && trial.policy === 'discovery') {
-    return { name: DISCOVERY_PASS_LABEL, expiresOn: lastDay(trial.ends_at) }
+    return { name: DISCOVERY_PASS_LABEL }
   }
-  return { name: FREE_PLAN, expiresOn: null }
+  return { name: FREE_PLAN }
 }
 
 /** Introduce the student's study space without inferring identity from email or inventing data. */
@@ -67,8 +56,7 @@ export function StudentIdentity({ profile, canChange = false, entitlement = null
           <div className="dashboard-department"><dt>Department</dt><dd>{selection.department.label}</dd></div>
           <div><dt>Level</dt><dd>{selection.academicLevel.label}</dd></div>
           <div><dt>Semester</dt><dd>{selection.academicPeriod.label}</dd></div>
-          {plan !== null && <div className="dashboard-plan"><dt>Plan</dt><dd>{plan.name}</dd>
-            {plan.expiresOn !== null && <dd className="dashboard-plan-expiry">Expires {plan.expiresOn}</dd>}</div>}
+          {plan !== null && <div className="dashboard-plan"><dt>Plan</dt><dd>{plan.name}</dd></div>}
         </dl>
         {canChange && <Link href={PROFILE_SELECTION_PATH} prefetch={false} className={studentAction(btnGhost, 'dashboard-change')}>
           Change<span className="sr-only"> first name and academic details</span>

@@ -128,7 +128,6 @@
 /* With the Plan field, phones show two rows of two: Department and Level, then Semester and Plan. */
 .dashboard-record[data-plan="true"] .dashboard-record-fields .dashboard-department { grid-column: auto; }
 .dashboard-record[data-plan="true"] .dashboard-record-fields > div:nth-child(2) { border-bottom: 1px solid var(--student-border); border-left: 1px solid var(--student-border); }
-.dashboard-record-fields .dashboard-plan-expiry { margin-top: 2px; color: var(--student-text-secondary); font-size: 13px; font-weight: 600; }
 .dashboard-change { position: absolute; right: 10px; top: 9px; }
 .dashboard-primary-grid { display: grid; grid-auto-rows: 1fr; gap: 20px; align-items: stretch; }
 .dashboard-course-file { display: flex; flex-direction: column; min-width: 0; text-decoration: none; color: var(--student-navigation-text); border-radius: 14px 18px 18px 18px; }
