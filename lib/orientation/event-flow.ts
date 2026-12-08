@@ -1,12 +1,13 @@
-import { ANSWER_REVEAL_MS, DEPARTMENTS_ENABLED, DEPARTMENT_MS, GAME_STAT_MS, PODIUM_STEP_MS, QUESTION_COUNT, RATING_OPENS_MS, WINNERS_PAGE_MS } from './contract'
+import { ANSWER_REVEAL_MS, DEPARTMENTS_ENABLED, DEPARTMENT_MS, GAME_STAT_MS, NEXT_GATE_MS, PODIUM_STEP_MS, QUESTION_COUNT, RATING_OPENS_MS, WINNERS_PAGE_MS } from './contract'
 import type { GameStat, HostState, Room } from './contract'
 
-/** Stats after these questions carries the room's fact when it has one. */
-export const FACT_QUESTIONS = [1,2,4,5,7,8,10,11,13,14]
-/** As it stands follows these questions, Just off the podium follows the last, and Stats follows every other one. */
-export const TOP_QUESTIONS = [3,6,9,12]
-export const STATS_HOLD_MS = 6_000
-export const TOP_HOLD_MS = 8_000
+/** Stats follows these questions, with the room's fact when it has one. */
+export const STATS_QUESTIONS = [2,8,12]
+export const FACT_QUESTIONS = STATS_QUESTIONS
+/** As it stands follows these questions and Just off the podium follows the last. After every other question the answer stays until Next. */
+export const TOP_QUESTIONS = [5,10]
+export const STATS_HOLD_MS = 4_000
+export const TOP_HOLD_MS = 6_000
 export const FINAL_TOP_HOLD_MS = 5_000
 export type EventStage = 'draft'|'lobby'|'start'|'ready'|'answering'|'answer'|'stats'|'top'|'final-top'|'draw'|'third'|'second'|'first'|'game-stat'|'departments'|'winners'|'off'
 export type FinaleStage = Extract<EventStage,'third'|'second'|'first'|'game-stat'|'departments'|'winners'>
@@ -27,12 +28,18 @@ export function timeline(room: Room): Timeline {
   return value
 }
 export function gameStatsOf(room: Room): GameStat[] { return room.gameStats ?? [] }
-export function pageAfter(number: number): Page {
-  return number >= QUESTION_COUNT ? 'final-top' : TOP_QUESTIONS.includes(number) ? 'top' : 'stats'
+/** The page after this question, or null when its answer stays on screen until Next. */
+export function pageAfter(number: number): Page|null {
+  return number >= QUESTION_COUNT ? 'final-top' : TOP_QUESTIONS.includes(number) ? 'top' : STATS_QUESTIONS.includes(number) ? 'stats' : null
 }
+/** How long the page after this question holds; 0 when there is no page. */
 export function holdAfter(number: number): number {
   const page = pageAfter(number)
-  return page === 'final-top' ? FINAL_TOP_HOLD_MS : page === 'top' ? TOP_HOLD_MS : STATS_HOLD_MS
+  return page === 'final-top' ? FINAL_TOP_HOLD_MS : page === 'top' ? TOP_HOLD_MS : page === 'stats' ? STATS_HOLD_MS : 0
+}
+/** From the close to Next: the answer, then the page hold; never before the server accepts Next. */
+export function unlockAfter(number: number): number {
+  return Math.max(NEXT_GATE_MS, ANSWER_REVEAL_MS + holdAfter(number))
 }
 export function pageTitle(page: Page): string {
   return page === 'final-top' ? 'Just off the podium' : page === 'top' ? 'As it stands' : 'Stats'
@@ -56,16 +63,16 @@ export function eventStage(room: Room, now: number): EventStage {
   if (now < t.opensAt) return 'ready'
   if (now < t.closesAt) return 'answering'
   if (q.correct === null || now < t.closesAt + ANSWER_REVEAL_MS) return 'answer'
-  return pageAfter(q.number)
+  return pageAfter(q.number) ?? 'answer'
 }
 /** The hold of the page after the current question. */
 export function displayHold(room: Room): number {
   return room.question ? holdAfter(room.question.number) : 0
 }
-/** When Next unlocks (or the laptop ends the quiz after 15): the actual close, the answer on the question, then the page hold. */
+/** When Next unlocks (or the laptop ends the quiz after 15): the actual close, the answer on the question, then any page hold. */
 export function nextUnlockAt(room: Room): number|null {
   const closesAt = timeline(room).closesAt
-  return room.phase === 'live' && room.question && closesAt !== null ? closesAt + ANSWER_REVEAL_MS + displayHold(room) : null
+  return room.phase === 'live' && room.question && closesAt !== null ? closesAt + unlockAfter(room.question.number) : null
 }
 /** A single action for both consoles; destructive/finalizing actions always need a click and confirmation. */
 export function nextControl(room: Room, now: number): { action: 'lobby'|'start'|'next'|'end'|'draw'|null; label: string; disabled: boolean } {
@@ -79,10 +86,10 @@ export function nextControl(room: Room, now: number): { action: 'lobby'|'start'|
     const seconds=Math.ceil(Math.max(0,(stage==='ready'?t.opensAt:t.closesAt)-now)/1000)
     return { action:null,label:`${stage==='ready'?'Get ready':'Waiting for answers'} · ${seconds} s`,disabled:true }
   }
-  const revealEnd=t.closesAt+ANSWER_REVEAL_MS, unlockAt=revealEnd+holdAfter(q.number)
+  const revealEnd=t.closesAt+ANSWER_REVEAL_MS, unlockAt=t.closesAt+unlockAfter(q.number), page=pageAfter(q.number)
   // The countdown runs on the actual close even while the reveal poll is late; Next still waits for that poll.
   if (now < unlockAt) {
-    const label=now<revealEnd || q.correct===null ? 'Answer shown' : pageTitle(pageAfter(q.number))
+    const label=now<revealEnd || q.correct===null || page===null ? 'Answer shown' : pageTitle(page)
     return { action:null,label:`${label} · ${Math.ceil((unlockAt-now)/1000)} s`,disabled:true }
   }
   if (q.correct===null) return { action:null,label:'Answer shown',disabled:true }

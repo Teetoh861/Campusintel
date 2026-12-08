@@ -315,12 +315,16 @@ test('the operator timer and the main button count down to the same unlock throu
       if(timer===null) assert.doesNotMatch(html,/role="timer"/,label); else assert.ok(html.includes(`<span role="timer">${timer}</span>`),`${label}: ${timer}`)
     }
     const data=game(), question=changes=>({...data.room,question:{...data.room.question,...changes}})
-    // Question 2: the answer shows for 3 s, then Stats for 6 s; one countdown runs through both.
-    for(const [ms,label,timer] of [[1000,'Waiting for answers · 14 s','14 s'],[15000,'Answer shown · 9 s','9 s'],[17500,'Answer shown · 7 s','7 s'],
-      [18000,'Stats · 6 s','6 s'],[23001,'Stats · 1 s','1 s'],[24000,'Next question (3 of 15)',null]]) shows(render(data.room,t+ms),label,timer)
+    // Question 2: the answer shows for 3 s, then Stats for 4 s; one countdown runs through both.
+    for(const [ms,label,timer] of [[1000,'Waiting for answers · 14 s','14 s'],[15000,'Answer shown · 7 s','7 s'],[17500,'Answer shown · 5 s','5 s'],
+      [18000,'Stats · 4 s','4 s'],[21001,'Stats · 1 s','1 s'],[22000,'Next question (3 of 15)',null]]) shows(render(data.room,t+ms),label,timer)
     assert.match(render(data.room,t+18000),/<strong>Stats for question 2<\/strong>/)
-    shows(render(question({correct:null}),t+21000),'Answer shown · 3 s','3 s');shows(render(question({correct:null}),t+24000),'Answer shown',null)
-    shows(render(question({number:3}),t+18000),'As it stands · 8 s','8 s');shows(render(question({number:3}),t+26000),'Next question (4 of 15)',null)
+    shows(render(question({correct:null}),t+21000),'Answer shown · 1 s','1 s');shows(render(question({correct:null}),t+22000),'Answer shown',null)
+    shows(render(question({number:5}),t+18000),'As it stands · 6 s','6 s');shows(render(question({number:5}),t+24000),'Next question (6 of 15)',null)
+    // Question 3 has no page after it: the answer stays, and one countdown runs to the server's gate 6 s after the close.
+    for(const [ms,label,timer] of [[15000,'Answer shown · 6 s','6 s'],[18000,'Answer shown · 3 s','3 s'],[20001,'Answer shown · 1 s','1 s'],
+      [21000,'Next question (4 of 15)',null]]) shows(render(question({number:3}),t+ms),label,timer)
+    assert.match(render(question({number:3}),t+20000),/<strong>Answer for question 3<\/strong>/)
     shows(render(question({number:15}),t+18000),'Just off the podium · 5 s','5 s');shows(render(question({number:15}),t+23000),'End quiz',null)
     assert.match(render(question({number:15}),t+18000),/<strong>Just off the podium<\/strong>/)
   } finally {Module._load=load}
@@ -343,11 +347,11 @@ test('the phone sound button names its action in visible text and is absent when
 }))
 
 test('standings animate from previous positions with one CSS offset and pin only a player outside the top ten',async()=>fixture(()=>{
-  const data=game();data.question.number=data.room.question.number=6
+  const data=game();data.question.number=data.room.question.number=5
   data.me.position=34;data.personal.movement=6
   data.room.top=[{name:'A',position:1,score:5,movement:1},{name:'B',position:2,score:4,movement:1},{name:'C',position:3,score:4,movement:-2},{name:'D',position:4,score:3,movement:10}]
   let html=phone(data)
-  assert.match(html,/As it stands/);assert.match(html,/9 questions to go/)
+  assert.match(html,/As it stands/);assert.match(html,/10 questions to go/)
   const offsets=[...html.matchAll(/style="--orientation-row-from:([^"]+)"/g)].map(match=>match[1])
   assert.deepEqual(offsets,['50px','50px','-100px','50px'])
   assert.match(html,/data-new="true"/);assert.match(html,/orientation-pinned-player/);assert.match(html,/aria-label="Up 6"/)
