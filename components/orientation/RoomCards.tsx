@@ -73,7 +73,7 @@ function statFigure(stat: GameStat): [string,string] {
   if(stat.kind==='fastest') return [`${stat.seconds.toFixed(1)} s`,`${stat.name}, question ${stat.number}`]
   if(stat.kind==='streak') return [String(stat.streak),`right in a row, by ${stat.name}`]
   if(stat.kind==='climb') return [String(stat.places),`${stat.places===1?'place':'places'} gained by ${stat.name}`]
-  if(stat.kind==='close_finish') return [String(stat.gap),stat.gap===0?'1st and 2nd finished level on points.':`${stat.gap===1?'point':'points'} between 1st and 2nd`]
+  if(stat.kind==='close_finish') return stat.gap===0?['Level','1st and 2nd finished level on correct answers.']:[String(stat.gap),`${stat.gap===1?'correct answer':'correct answers'} between 1st and 2nd`]
   if(stat.kind==='quickest') return [`${stat.seconds.toFixed(1)} s`,`${stat.name}, per right answer`]
   if(stat.kind==='answers') return [String(stat.count),`${stat.count===1?'answer':'answers'} across the quiz`]
   return [String(stat.count),`${stat.count===1?'player':'players'} got every question right`]

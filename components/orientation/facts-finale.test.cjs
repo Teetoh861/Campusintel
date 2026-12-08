@@ -5,7 +5,7 @@ const {playerStateSchema}=require('../../lib/orientation/contract.ts')
 const {mcLine,gameStatLine}=require('../../lib/orientation/mc-line.ts')
 const t=Date.parse('2026-12-07T10:00:00Z'),at=ms=>new Date(t+ms).toISOString()
 const id='90000000-0000-4000-8000-000000000001',qid='90000000-0000-4000-8000-000000000002'
-function game({number=1,ms=18000,phase='live',facts=[],gameStats,bigScreen=false,prize=null}={}) {
+function game({number=2,ms=18000,phase='live',facts=[],gameStats,bigScreen=false,prize=null}={}) {
   const question={id:qid,number,prompt:'Which option?',options:['First','Second','Third','Fourth'],opensAt:at(0),closesAt:at(15000),selected:0,correct:0,gotIt:true}
   return playerStateSchema.parse({status:'ok',eventId:id,title:'Orientation quiz',kind:'official',phase,serverNow:at(ms),startsAt:at(-600000),joined:287,
     question,me:{name:'Amara Okafor',position:2,score:13,prize,prizePosition:prize?2:null,claimCode:prize?'K7P3XM':null,collected:prize?false:null},top:[],drawPending:false,rating:null,
@@ -46,7 +46,7 @@ function host(data) {
 test('every Stats page shows the supplied fact and the same question-selected heading on phone, host and hall',()=>fixture(()=>{
   const headings={perfect:['Still perfect','No misses yet'],new_leader:['A new leader!','Taking the lead'],only_one:['One of a kind','One sharp answer'],
     clean_sweep:['Everyone got it!','All correct!'],popular_wrong:['A popular pick','A tricky choice']}
-  for(const number of [1,2,4,5,7,8,10,11,13,14])for(const [kind,choices]of Object.entries(headings))for(const bigScreen of [false,true]) {
+  for(const number of [2,8,12])for(const [kind,choices]of Object.entries(headings))for(const bigScreen of [false,true]) {
     const heading=choices[number%choices.length],text='The database chose this fact.'
     const data=game({number,bigScreen,facts:[{kind,text}]})
     for(const html of views(data)) {
@@ -54,12 +54,29 @@ test('every Stats page shows the supplied fact and the same question-selected he
       assert.equal(html.split(text).length-1,1,'the fact appears once')
       assert.match(html,/Fastest correct/);assert.match(html,/>62%</)
     }
-    assert.equal(mcLine(data.room,t+18000,''),`${heading} ${text}`)
+    // Read aloud as two sentences: a heading without end punctuation takes a full stop.
+    assert.equal(mcLine(data.room,t+18000,''),`${heading.endsWith('!')?heading:heading+'.'} ${text}`)
+  }
+  assert.equal(mcLine(game({facts:[{kind:'perfect',text:'Two players have every answer right.'}]}).room,t+18000,''),'Still perfect. Two players have every answer right.')
+  assert.equal(mcLine(game({facts:[{kind:'new_leader',text:'Ada leads.'}]}).room,t+18000,''),'A new leader! Ada leads.')
+}))
+
+test('phones, host and hall agree on the page after each of the 15 questions; a fact shows only on Stats',()=>fixture(()=>{
+  const facts=[{kind:'perfect',text:'The database chose this fact.'}]
+  for(let number=1;number<=15;number++) {
+    const page=[2,8,12].includes(number)?'stats':[5,10].includes(number)?'top':number===15?'final-top':'answer'
+    const data=game({number,facts,ms:18000})
+    for(const html of [...views(data),host(data)]) {
+      assert.ok(html.includes(`data-stage="${page}"`),`question ${number}: ${page}`)
+      assert.equal(html.includes('The database chose this fact.'),page==='stats',`question ${number} fact`)
+    }
+    // With no page after the question, the answer stays on every view long after the close.
+    if(page==='answer') for(const html of views(game({number,facts,ms:60000}))) assert.ok(html.includes('data-stage="answer"'),`question ${number} later`)
   }
 }))
 
 test('extra Stats pages keep their existing stats and no fact until the database sends one',()=>fixture(()=>{
-  for(const number of [1,5,7,11,13])for(const html of views(game({number}))) {
+  for(const number of [2,8,12])for(const html of views(game({number}))) {
     assert.match(html,/Fastest correct/);assert.match(html,/Bola A\. · 1\.2 s/);assert.match(html,/>62%</)
     assert.doesNotMatch(html,/orientation-stats-fact/)
   }
@@ -83,9 +100,9 @@ test('each new finale stat appears in the same card on every view and in its MC 
   const cases=[
     [{kind:'easiest',number:4,percentage:96},'Easiest question','96%','got question 4 right','Easiest question: 96% got question 4 right.'],
     [{kind:'climb',name:'Amara Okafor',places:12},'Biggest climb','12','places gained by Amara Okafor','Biggest climb: Amara Okafor moved up 12 places.'],
-    [{kind:'close_finish',gap:0},'Close finish','0','1st and 2nd finished level on points.','1st and 2nd finished level on points.'],
-    [{kind:'close_finish',gap:1},'Close finish','1','point between 1st and 2nd','Close finish: 1 point between 1st and 2nd.'],
-    [{kind:'close_finish',gap:4},'Close finish','4','points between 1st and 2nd','Close finish: 4 points between 1st and 2nd.'],
+    [{kind:'close_finish',gap:0},'Close finish','Level','1st and 2nd finished level on correct answers.','1st and 2nd finished level on correct answers.'],
+    [{kind:'close_finish',gap:1},'Close finish','1','correct answer between 1st and 2nd','Just 1 correct answer between 1st and 2nd.'],
+    [{kind:'close_finish',gap:4},'Close finish','4','correct answers between 1st and 2nd','Close finish: 4 correct answers between 1st and 2nd.'],
     [{kind:'quickest',name:'Bola A.',seconds:23.4},'Quickest on average','23.4 s','Bola A., per right answer','Quickest on average: Bola A., 23.4 seconds per right answer.'],
     [{kind:'answers',count:4305},'Answers given','4305','answers across the quiz','Answers given: 4305 answers across the quiz.'],
   ]
@@ -103,7 +120,7 @@ test('each new finale stat appears in the same card on every view and in its MC 
   }
   for(const [stat,line]of [
     [{kind:'climb',name:'Amara',places:1},'Biggest climb: Amara moved up 1 place.'],
-    [{kind:'close_finish',gap:1},'Close finish: 1 point between 1st and 2nd.'],
+    [{kind:'close_finish',gap:1},'Just 1 correct answer between 1st and 2nd.'],
     [{kind:'answers',count:1},'Answers given: 1 answer across the quiz.'],
   ])assert.equal(gameStatLine(stat),line)
 }))

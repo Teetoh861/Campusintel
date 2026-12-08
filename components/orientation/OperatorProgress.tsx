@@ -12,9 +12,11 @@ function thenLine(room: Room, stage: EventStage): string | null {
   const q = room.question
   if (stage === 'start') return `Then question 1 for ${seconds(ANSWERING_MS)}`
   if (stage === 'ready' && q) return `Then question ${q.number} for ${seconds(ANSWERING_MS)}`
-  if (stage === 'answering') return `Then the answer for ${seconds(ANSWER_REVEAL_MS)}`
+  const page = q ? pageAfter(q.number) : null
+  // After a question with no page of its own, the answer stays on the phones until Next.
+  if (stage === 'answering') return page ? `Then the answer for ${seconds(ANSWER_REVEAL_MS)}` : 'Then the answer until you press Next'
   if (stage === 'answer' && q) {
-    const page = pageAfter(q.number)
+    if (!page) return `Then question ${q.number + 1} when you press Next`
     return `Then ${page === 'stats' ? 'stats' : page === 'top' ? 'As it stands' : 'Just off the podium'} for ${seconds(holdAfter(q.number))}`
   }
   if (stage === 'final-top') return 'Then the quiz ends by itself.'

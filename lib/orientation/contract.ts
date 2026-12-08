@@ -3,13 +3,13 @@ import { z } from 'zod'
 export const ORIENTATION_PATH = '/orientation'
 export const ORIENTATION_HOST_PATH = '/admin/orientation'
 export const PIN_PATTERN = /^[0-9]{6}$/
-export const LOBBY_POLL_MS = 5_000
+export const LOBBY_POLL_MS = 3_000
 export const LIVE_POLL_MS = 2_000
 export const HOST_POLL_MS = 1_000
 export const QUESTION_COUNT = 15
 export const ORIENTATION_BODY_MAX_BYTES = 200_000
 /** The start countdown leads straight into question 1: the server opens it when the countdown ends. */
-export const START_COUNTDOWN_MS = 10_000
+export const START_COUNTDOWN_MS = 5_000
 /** From question 2, the server opens each question this long after Next. Phones also receive question 1 this long before it opens. */
 export const GET_READY_MS = 5_000
 export const ANSWERING_MS = 15_000

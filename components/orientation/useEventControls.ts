@@ -2,7 +2,7 @@
 import { useEffect, useRef } from 'react'
 import type { EventCommand, Room } from '@/lib/orientation/contract'
 import { ANSWER_REVEAL_MS } from '@/lib/orientation/contract'
-import { eventStage, finaleAt, nextControl, nextUnlockAt, spaceCanAdvance, timeline } from '@/lib/orientation/event-flow'
+import { eventStage, finaleAt, nextControl, nextUnlockAt, pageAfter, spaceCanAdvance, timeline } from '@/lib/orientation/event-flow'
 
 /** One command gate and Space handler shared by the host and the retained presentation route. */
 export function useEventControls({room,now,disabled,pending,onCommand,finalizeBlocked=false}: {
@@ -28,11 +28,12 @@ export function useEventControls({room,now,disabled,pending,onCommand,finalizeBl
   },[])
   const control=nextControl(room,now), stage=eventStage(room,now), t=timeline(room), unlockAt=nextUnlockAt(room)
   // The large timer counts down what the phones show now: the start countdown, Get ready, the question, the answer on it,
-  // then the page after it until Next unlocks, and each finale page.
+  // then the page after it until Next unlocks (the answer itself when no page follows), and each finale page.
   let deadline: number|null=null
   if (stage==='start') deadline=t.startsAt
   else if (stage==='ready') deadline=t.opensAt
   else if (stage==='answering') deadline=t.closesAt
+  else if (stage==='answer' && room.question && pageAfter(room.question.number)===null) deadline=unlockAt
   else if (stage==='answer' && t.closesAt!==null) deadline=t.closesAt+ANSWER_REVEAL_MS
   else if (stage==='stats' || stage==='top' || stage==='final-top') deadline=unlockAt
   else if (room.phase==='ended' && !room.drawPending && t.finalizedAt!==null) deadline=finaleAt(room,now).endsAt
