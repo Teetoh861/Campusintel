@@ -72,12 +72,12 @@ update private.orientation_players set department_id = (select id from public.de
   where id = pg_temp.player(1);
 select pg_temp.scores(2);
 update private.orientation_tally_scores set score = 4 where tally_id = (select tally_id from fixture) and player_id = pg_temp.player(1);
-select is(pg_temp.pool('department')->>'department','Finance','highest share wins even for a solo department');
-select is(pg_temp.pool('department')->>'percentage','100','department share divides by all counted opportunities');
-select is(private.orientation_fact_text(pg_temp.pool('department')),'Finance students have 100% right so far, the best in the hall.','department copy');
-update private.orientation_tally_scores set score = 1 where tally_id = (select tally_id from fixture) and player_id = pg_temp.player(1);
-select is(pg_temp.pool('department')->>'department','Business Administration','a lower share cannot win by department identity');
-select is(pg_temp.pool('department')->>'percentage','50','misses count in the department denominator');
+-- The department fact is never sent again (20261207120000), even when one department clearly leads.
+select is(pg_temp.pool('department'),null::jsonb,'a leading department never becomes a fact');
+select ok(not exists(select 1 from fixture f cross join lateral private.orientation_fact_pool(f.event_id,f.round_id,f.tally_id,
+    (select right_count from private.orientation_round_stats where round_id = f.round_id)) x
+    where x.fact ? 'departmentId' or x.fact ? 'department'),'no candidate fact carries a department');
+select is(private.orientation_fact_text('{"kind":"department","department":"Finance","percentage":100}'),'','no department sentence is rendered again');
 
 select pg_temp.setup();
 select pg_temp.shares(array[6,6,2,4]);

@@ -2,13 +2,13 @@ begin;
 select no_plan();
 
 -- The override is visible only in this transaction and rolls back with the fixture.
--- It raises if a non-fact round even attempts selection, rather than only checking its output.
+-- It records every round that attempts selection, rather than only checking its output. (A failed selection is
+-- now caught by the close, so raising here would no longer fail the test.)
+create temporary table fact_calls(number integer);
 create or replace function private.orientation_choose_fact(p_event uuid,p_round uuid,p_tally bigint,p_right integer) returns jsonb
-language plpgsql stable security definer set search_path = '' as $$
+language plpgsql volatile security definer set search_path = '' as $$
 begin
-  if (select number from private.orientation_rounds where id = p_round) not in (2,4,8,10,14) then
-    raise exception 'Fact computation on a non-fact round';
-  end if;
+  insert into pg_temp.fact_calls select number from private.orientation_rounds where id = p_round;
   return jsonb_build_object('kind','close','score',1,'gap',0);
 end $$;
 
@@ -39,9 +39,11 @@ end $$;
 select pg_temp.play();
 
 select is((select count(*) from fixture),15::bigint,'all fifteen rounds store standings and stats');
-select is(jsonb_array_length(s.facts),case when f.number in (2,4,8,10,14) then 1 else 0 end,
+select is(jsonb_array_length(s.facts),case when f.number in (1,2,4,5,7,8,10,11,13,14) then 1 else 0 end,
     'question ' || f.number || ': fact selection only on a facts screen')
   from fixture f join private.orientation_round_stats s on s.round_id=f.round_id order by f.number;
+select is((select array_agg(number order by number) from fact_calls),array[1,2,4,5,7,8,10,11,13,14],
+  'only facts screens attempt fact selection, once each');
 select is(s.public_facts,s.facts,'question ' || f.number || ': cached public facts match')
   from fixture f join private.orientation_round_stats s on s.round_id=f.round_id order by f.number;
 select is(jsonb_build_array(s.answered,s.right_count,s.counts,s.players),
