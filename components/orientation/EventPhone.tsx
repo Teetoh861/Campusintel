@@ -68,7 +68,7 @@ export function EventPhone({ data,receivedAt,clock,selected,choice=null,pending,
       {disconnected && <p role="status" className="orientation-reconnecting">Reconnecting…</p>}
       {stage==='off'?<section className="orientation-phone-centre orientation-phone-ended"><h1>The quiz has ended</h1><p>Thanks for playing.</p>
           <Link className="orientation-show-button" href="/dashboard">Continue to CampusIntell</Link></section>
-        :personal?<PhoneFinal data={data} room={room} pending={pending} onRate={onRate} />
+        :personal?<PhoneFinal data={data} room={room} now={now} pending={pending} onRate={onRate} />
         :finale?<RoomFinale room={room} stage={stage} index={step} department={data.personal?.department?.name} />
         :stage==='lobby'?<PhoneLobby name={data.me.name} joined={data.joined} sound={sound} />
         :stage==='start' || !q?<StartCountdown seconds={t.startsAt===null?null:Math.ceil(Math.max(0,t.startsAt-now)/1000)} />

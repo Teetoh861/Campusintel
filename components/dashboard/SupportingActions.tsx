@@ -23,7 +23,7 @@ export function SupportingActions(): ReactElement {
         </Link>
         <Link href={destinations.materials.href} className={`dashboard-material-card dashboard-request-card student-interactive-card ${studentFocusCard}`}>
           <h3>{destinations.materials.label}</h3>
-          <span className="dashboard-action-label">Send a request</span>
+          <span className="dashboard-action-label">Tell us what you need</span>
         </Link>
       </div>
     </section>

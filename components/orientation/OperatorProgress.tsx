@@ -1,6 +1,6 @@
 import { Check } from 'lucide-react'
 import type { Room } from '@/lib/orientation/contract'
-import { ANSWER_REVEAL_MS, ANSWERING_MS, DEPARTMENT_MS, GAME_STAT_MS, PODIUM_STEP_MS, QUESTION_COUNT, WINNERS_PAGE_MS } from '@/lib/orientation/contract'
+import { ANSWER_REVEAL_MS, ANSWERING_MS, DEPARTMENTS_ENABLED, DEPARTMENT_MS, GAME_STAT_MS, PODIUM_STEP_MS, QUESTION_COUNT, WINNERS_PAGE_MS } from '@/lib/orientation/contract'
 import type { EventStage } from '@/lib/orientation/event-flow'
 import { FINAL_TOP_HOLD_MS, gameStatsOf, holdAfter, pageAfter, stageLabel, timeline } from '@/lib/orientation/event-flow'
 import { EventMainAction } from './EventMainAction'
@@ -12,9 +12,11 @@ function thenLine(room: Room, stage: EventStage): string | null {
   const q = room.question
   if (stage === 'start') return `Then question 1 for ${seconds(ANSWERING_MS)}`
   if (stage === 'ready' && q) return `Then question ${q.number} for ${seconds(ANSWERING_MS)}`
-  if (stage === 'answering') return `Then the answer for ${seconds(ANSWER_REVEAL_MS)}`
+  const page = q ? pageAfter(q.number) : null
+  // After a question with no page of its own, the answer stays on the phones until Next.
+  if (stage === 'answering') return page ? `Then the answer for ${seconds(ANSWER_REVEAL_MS)}` : 'Then the answer until you press Next'
   if (stage === 'answer' && q) {
-    const page = pageAfter(q.number)
+    if (!page) return `Then question ${q.number + 1} when you press Next`
     return `Then ${page === 'stats' ? 'stats' : page === 'top' ? 'As it stands' : 'Just off the podium'} for ${seconds(holdAfter(q.number))}`
   }
   if (stage === 'final-top') return 'Then the quiz ends by itself.'
@@ -66,7 +68,7 @@ function FinaleSteps({ room, now }: { room: Room; now: number }) {
   const steps: { label: string; length: number; time?: string }[] = [
     { label: 'Podium', length: PODIUM_STEP_MS * 3 },
     ...(stats ? [{ label: 'Quiz stats', length: stats * GAME_STAT_MS, time: stats > 1 ? `${stats} × ${seconds(GAME_STAT_MS)}` : seconds(GAME_STAT_MS) }] : []),
-    { label: 'Top departments', length: DEPARTMENT_MS },
+    ...(DEPARTMENTS_ENABLED ? [{ label: 'Top departments', length: DEPARTMENT_MS }] : []),
     { label: 'Prize winners', length: WINNERS_PAGE_MS },
   ]
   let start = 0

@@ -80,6 +80,9 @@ $$;
 create function pg_temp.public_stats() returns jsonb language sql as $$
   select public_game_stats from private.orientation_events where id=(select event_id from fixture);
 $$;
+create function pg_temp.candidate(p_kind text) returns jsonb language sql as $$
+  select c.fact from private.orientation_game_stat_candidates((select event_id from fixture)) c where c.fact->>'kind'=p_kind;
+$$;
 create function pg_temp.room(p_finalized boolean default true) returns jsonb language sql as $$
   select private.orientation_room(case when p_finalized then e else jsonb_populate_record(e,'{"finalized_at":null}') end,
     r,q,r.id,null,(select count(*)::integer from private.orientation_players where event_id=e.id),clock_timestamp())
@@ -97,7 +100,7 @@ begin
     values(ev,rd,p_player,0,opening+interval '0.001 seconds',1000);
 end $$;
 
--- Real answers move the order between each relevant snapshot, including questions 9/10 and 10/12.
+-- Real answers move the order between each standings page (after 5, 10 and 15) and the final standings.
 select pg_temp.setup(15,4);
 select pg_temp.answer(w.n,q.n,case when
   (w.n=1 and q.n=any(array[1,2,3,4,11,12,13])) or
@@ -108,7 +111,7 @@ select pg_temp.answer(w.n,q.n,case when
 select pg_temp.store();
 select ok((select bool_and(s.top_movement is null) from private.orientation_tally_scores s
   join private.orientation_tallies t on t.id=s.tally_id join private.orientation_rounds r on r.id=t.round_id
-  where r.event_id=(select event_id from fixture) and r.number=3),'question 3 has no prior As it stands movement');
+  where r.event_id=(select event_id from fixture) and r.number=5),'question 5 has no prior As it stands movement');
 select results_eq(format($query$
   select s.player_id,s.top_movement from private.orientation_round_stats rs
     join private.orientation_rounds r on r.id=rs.round_id join private.orientation_tally_scores s on s.tally_id=rs.tally_id
@@ -119,33 +122,43 @@ select results_eq(format($query$
     join private.orientation_rounds previous on previous.event_id=r.event_id and previous.number=%s and not previous.voided
     join private.orientation_round_stats old_rs on old_rs.round_id=previous.id
     join private.orientation_tally_scores old_score on old_score.tally_id=old_rs.tally_id and old_score.player_id=now_score.player_id
-    where r.event_id=%L and r.number=%s order by now_score.player_id$query$,n-3,(select event_id from fixture),n),
-  'question ' || n || ' movement uses the tally at question ' || (n-3)) from unnest(array[6,9,12,15]) n;
+    where r.event_id=%L and r.number=%s order by now_score.player_id$query$,n-5,(select event_id from fixture),n),
+  'question ' || n || ' movement uses the tally at question ' || (n-5)) from unnest(array[10,15]) n;
 select is((select array_agg(r.number order by r.number) from private.orientation_round_stats s
   join private.orientation_rounds r on r.id=s.round_id where s.event_id=(select event_id from fixture) and s.facts<>'[]'),
-  array[2,4,8,10,14],'facts are stored only after questions 2, 4, 8, 10 and 14');
+  array[2,8,12],'facts are stored only after questions 2, 8 and 12');
 select is(pg_temp.stats(),null::jsonb,'the private game cache is null before finalization');
 select is(pg_temp.public_stats(),null::jsonb,'the public game cache is null before finalization');
 select is(pg_temp.room()->'gameStats','[]'::jsonb,'a live room has no game statistics');
 
--- A stale fact at question 12 must not replace the actual preceding facts screen at 10.
-update private.orientation_round_stats s set facts='[{"kind":"stakes","text":"Earlier fact"}]',fact_context='{"kind":"stakes"}'
-  from private.orientation_rounds r where r.id=s.round_id and r.event_id=(select event_id from fixture) and r.number=10;
-update private.orientation_round_stats s set facts='[{"kind":"close","text":"Ignored old cadence"}]',fact_context='{"kind":"close"}'
-  from private.orientation_rounds r where r.id=s.round_id and r.event_id=(select event_id from fixture) and r.number=12;
-select isnt((select private.orientation_choose_fact(r.event_id,r.id,s.tally_id,s.right_count)->>'kind'
-  from private.orientation_rounds r join private.orientation_round_stats s on s.round_id=r.id
-  where r.event_id=(select event_id from fixture) and r.number=14),'stakes','previous-fact lookup uses question 10 and ignores question 12');
+-- A stale fact at question 11 must not replace the actual preceding facts page at 8 when question 12 picks its fact.
+create function pg_temp.fact_at(p_number integer) returns text language sql as $$
+  select private.orientation_choose_fact(r.event_id,r.id,s.tally_id,s.right_count)->>'kind'
+    from private.orientation_rounds r join private.orientation_round_stats s on s.round_id=r.id
+    where r.event_id=(select event_id from fixture) and r.number=p_number;
+$$;
+create function pg_temp.store_fact(p_number integer,p_kind text) returns void language sql as $$
+  update private.orientation_round_stats s set facts=jsonb_build_array(jsonb_build_object('kind',p_kind,'text','Earlier fact')),
+    fact_context=jsonb_build_object('kind',p_kind)
+    from private.orientation_rounds r where r.id=s.round_id and r.event_id=(select event_id from fixture) and r.number=p_number;
+$$;
+create temporary table question_12 as select pg_temp.fact_at(12) as kind;
+select isnt((select kind from question_12),null::text,'question 12 has a fact to choose');
+select pg_temp.store_fact(11,(select kind from question_12));
+select is(pg_temp.fact_at(12),(select kind from question_12),'previous-fact lookup ignores a stale fact at question 11');
+select pg_temp.store_fact(8,(select kind from question_12));
+select ok(pg_temp.fact_at(12) is not null and pg_temp.fact_at(12)<>(select kind from question_12),
+  'previous-fact lookup uses question 8, so question 12 picks another kind');
 select pg_temp.finalize();
 select results_eq($query$
   select (x.value->>'playerId')::uuid,(x.value->>'movement')::integer
     from private.orientation_events e cross join lateral jsonb_array_elements(e.final_top) x(value)
     where e.id=(select event_id from fixture) order by 1$query$,
   $query$select f.player_id,s.position-f.position from private.orientation_final_scores f
-    join private.orientation_rounds r on r.event_id=f.event_id and r.number=12 and not r.voided
+    join private.orientation_rounds r on r.event_id=f.event_id and r.number=10 and not r.voided
     join private.orientation_round_stats rs on rs.round_id=r.id
     join private.orientation_tally_scores s on s.tally_id=rs.tally_id and s.player_id=f.player_id
-    where f.event_id=(select event_id from fixture) order by 1$query$,'final_top movement uses question 12');
+    where f.event_id=(select event_id from fixture) order by 1$query$,'final_top movement uses question 10');
 select is(pg_temp.room(false)->'gameStats','[]'::jsonb,'a populated cache is withheld when finalized_at is null');
 select is(pg_temp.room()->'gameStats',pg_temp.public_stats(),'a finalized room returns the stored public cache');
 select ok(pg_temp.room()::text not like '%"playerId"%','the entire room carries no playerId');
@@ -165,10 +178,13 @@ select pg_temp.void_round(3,pg_temp.player(3));
 create temporary table fastest_expected as select id,first_name || ' ' || surname as name from private.orientation_players
   where event_id=(select event_id from fixture) order by id offset 1 limit 1;
 select pg_temp.finalize();
-select is(pg_temp.stats(),jsonb_build_array(
+select is(jsonb_build_array(pg_temp.candidate('toughest'),pg_temp.candidate('fastest'),pg_temp.candidate('perfect'),pg_temp.candidate('streak')),
+  jsonb_build_array(
   jsonb_build_object('kind','toughest','number',3,'percentage',66),
   jsonb_build_object('kind','fastest','playerId',(select id from fastest_expected),'name',(select name from fastest_expected),'number',1,'seconds',1.0),
-  jsonb_build_object('kind','perfect','count',2)), 'the ordered game cache has exact values, ignores wrong/voided speeds, and perfect replaces streak');
+  jsonb_build_object('kind','perfect','count',2),null), 'game results have exact values, ignore wrong/voided speeds, and perfect replaces streak');
+select is(jsonb_path_query_array(pg_temp.stats(),'$[0 to 1]'),jsonb_build_array(jsonb_build_object('kind','perfect','count',2),
+  jsonb_build_object('kind','close_finish','gap',0)),'the stored finale leads with its most interesting results');
 select is(pg_temp.public_stats(),(select jsonb_agg(x.value-'playerId' order by x.ordinality)
   from jsonb_array_elements(pg_temp.stats()) with ordinality x(value,ordinality)),'the public copy removes only playerId and keeps the order');
 
@@ -179,7 +195,7 @@ update private.orientation_answers set elapsed_us=500000 where event_id=(select 
   and player_id=(select max(id::text)::uuid from private.orientation_players where event_id=(select event_id from fixture));
 select pg_temp.void_round(2,pg_temp.player(1));
 select pg_temp.finalize();
-select is(pg_temp.stats()->2,jsonb_build_object('kind','streak','playerId',p.id,'name',p.first_name || ' ' || p.surname,'streak',4),
+select is(pg_temp.candidate('streak'),jsonb_build_object('kind','streak','playerId',p.id,'name',p.first_name || ' ' || p.surname,'streak',4),
   'equal longest historical runs prefer the better final position before player id')
   from private.orientation_players p where p.id=(select max(id::text)::uuid from private.orientation_players where event_id=(select event_id from fixture));
 create temporary table frozen as select game_stats,public_game_stats,finalized_at from private.orientation_events where id=(select event_id from fixture);
@@ -192,8 +208,9 @@ drop trigger no_cache_write on private.orientation_events;
 select is((select jsonb_build_array(e.game_stats,e.public_game_stats,e.finalized_at) from private.orientation_events e where e.id=(select event_id from fixture)),
   (select jsonb_build_array(game_stats,public_game_stats,finalized_at) from frozen),'repeat finalization preserves both caches and their origin');
 update private.orientation_players set hidden=true where id=(pg_temp.stats()->2->>'playerId')::uuid;
-select is((select count(*) from jsonb_array_elements(pg_temp.stats()) x where x->>'name'='Name hidden'),2::bigint,
-  'hiding masks both fastest and streak entries for that player');
+select ok(masked=named and named>0,'hiding masks every entry for that player') from (
+  select count(*) filter(where x->>'name'='Name hidden') as masked,count(*) filter(where p.hidden) as named
+    from jsonb_array_elements(pg_temp.stats()) x left join private.orientation_players p on p.id::text=x->>'playerId') y;
 select is(pg_temp.public_stats(),(select jsonb_agg(x.value-'playerId' order by x.ordinality)
   from jsonb_array_elements(pg_temp.stats()) with ordinality x(value,ordinality)),'hiding refreshes the public copy in order');
 select is(pg_temp.room()->'gameStats',pg_temp.public_stats(),'the room immediately reads the masked public copy');
@@ -201,9 +218,9 @@ select is(pg_temp.room()->'gameStats',pg_temp.public_stats(),'the room immediate
 select pg_temp.setup(6,3);
 select pg_temp.answer(w.n,q.n) from generate_series(1,4) q(n) cross join generate_series(1,3) w(n);
 select pg_temp.finalize();
-select is(pg_temp.stats()->2->>'playerId',(select min(id::text) from private.orientation_players where event_id=(select event_id from fixture)),
+select is(pg_temp.candidate('streak')->>'playerId',(select min(id::text) from private.orientation_players where event_id=(select event_id from fixture)),
   'equal longest runs and equal final positions prefer player id');
-select is(pg_temp.stats()->2->>'streak','4','the longest run is retained after unanswered rounds');
+select is(pg_temp.candidate('streak')->>'streak','4','the longest run is retained after unanswered rounds');
 select is(public.admin_orientation_purge((select event_id from fixture),'Local tests','Game cache retention check')->>'state','purged','purge succeeds');
 select ok((select game_stats is null and public_game_stats is null and podium is null and final_top is null
   and public_winners is null and ratings_summary is null from private.orientation_events where id=(select event_id from fixture)),
@@ -212,8 +229,8 @@ select ok((select game_stats is null and public_game_stats is null and podium is
 select pg_temp.setup(5,1);
 select pg_temp.answer(1,n) from unnest(array[1,2,4,5]) n;
 select pg_temp.finalize();
-select is((select array_agg(x.value->>'kind' order by x.ordinality) from jsonb_array_elements(pg_temp.stats()) with ordinality x(value,ordinality)),
-  array['toughest','fastest'],'an unanswered round breaks a run, and a streak below 3 is omitted');
+select is((select array_agg(c.fact->>'kind' order by c.n) from private.orientation_game_stat_candidates((select event_id from fixture)) c),
+  array['toughest','fastest','quickest','easiest','answers'],'an unanswered round breaks a run, and a streak below 3 is omitted');
 
 select pg_temp.setup(4,1);
 select pg_temp.answer(1,n) from unnest(array[1,2,3]) n;
@@ -221,7 +238,7 @@ select pg_temp.store();
 update private.orientation_round_stats s set players=0 from private.orientation_rounds r
   where r.id=s.round_id and r.event_id=(select event_id from fixture) and r.number=4;
 select pg_temp.finalize();
-select is(pg_temp.stats()->0,jsonb_build_object('kind','toughest','number',1,'percentage',100),'a round with zero players is excluded from toughest');
+select is(pg_temp.candidate('toughest'),jsonb_build_object('kind','toughest','number',1,'percentage',100),'a round with zero players is excluded from toughest');
 select is(pg_temp.stats()->2->>'streak','3','a run of exactly three qualifies');
 
 select pg_temp.setup(3,1);
@@ -230,7 +247,7 @@ update private.orientation_players set hidden=true where id=pg_temp.player(1);
 select pg_temp.finalize();
 select is(pg_temp.stats()->1->>'name','Name hidden','a player hidden before finalization stays hidden');
 select is(pg_temp.public_stats()->1->>'name','Name hidden','the initial public cache also masks an already hidden player');
-select is(pg_temp.stats()->2,jsonb_build_object('kind','perfect','count',1),'one perfect player is counted');
+select is(pg_temp.stats()->0,jsonb_build_object('kind','perfect','count',1),'one perfect player is counted');
 
 -- Reset is authenticated and must remove every old display name as well as both new caches.
 select set_config('request.jwt.claims',(select jsonb_build_object('sub',user_id,'session_id',session_id,'role','authenticated')::text from people where n=0),true);
@@ -279,12 +296,12 @@ end $$;
 select pg_temp.command('start');
 select is((select r.opens_at from private.orientation_events e join private.orientation_rounds r on r.id=e.current_round where e.id=(select event_id from fixture)),
   (select starts_at from private.orientation_events where id=(select event_id from fixture)),'question 1 opens exactly when the start countdown ends');
-select is((select starts_at-started_at from private.orientation_events where id=(select event_id from fixture)),interval '10 seconds','the start countdown remains ten seconds');
+select is((select starts_at-started_at from private.orientation_events where id=(select event_id from fixture)),interval '5 seconds','the start countdown is five seconds');
 select pg_temp.command('skip','skip-countdown');
-select ok(after_at+interval '5 seconds'<(result->>'startsAt')::timestamptz,
-  'the countdown skip runs more than five seconds before starts_at') from commands where action='skip-countdown';
-select is((result->>'opensAt')::timestamptz,(result->>'startsAt')::timestamptz,
-  'a skip during the start countdown opens the spare exactly at starts_at') from commands where action='skip-countdown';
+select ok(after_at<(result->>'startsAt')::timestamptz,'the countdown skip runs before starts_at') from commands where action='skip-countdown';
+select ok((result->>'opensAt')::timestamptz between before_at+interval '5 seconds' and after_at+interval '5 seconds'
+    and (result->>'opensAt')::timestamptz>(result->>'startsAt')::timestamptz,
+  'a skip during the five-second countdown opens the spare five seconds after the skip, after starts_at') from commands where action='skip-countdown';
 -- Advance beyond the countdown without sleeping; later commands keep their five-second lead-in.
 update private.orientation_events set starts_at=clock_timestamp()-interval '1 minute' where id=(select event_id from fixture);
 select pg_temp.command('skip','skip-after-countdown');

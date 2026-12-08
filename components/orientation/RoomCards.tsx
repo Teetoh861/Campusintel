@@ -1,5 +1,5 @@
 import { Flame, Gift, Star, Target, Trophy, Zap } from 'lucide-react'
-import { QUESTION_COUNT, WINNERS_PER_PAGE } from '@/lib/orientation/contract'
+import { DEPARTMENTS_ENABLED, QUESTION_COUNT, WINNERS_PER_PAGE } from '@/lib/orientation/contract'
 import type { GameStat, Room } from '@/lib/orientation/contract'
 import type { EventStage } from '@/lib/orientation/event-flow'
 import { gameStatsOf, statsFact } from '@/lib/orientation/event-flow'
@@ -21,7 +21,7 @@ export function RoomAnswer({ room }: { room: Room }) {
 export function RoomStats({ room }: { room: Room }) {
   const q=room.question
   if(!q) return null
-  const fact=statsFact(room), heading=fact?factHeading(fact):null
+  const fact=statsFact(room), heading=fact?factHeading(fact,q.number):null
   return <section className="orientation-stats" aria-label={`Stats for question ${q.number}`}>
     <div className="orientation-stats-top">{q.fastest && <div className="orientation-stats-fastest">
       <span className="orientation-show-icon"><Zap aria-hidden="true" /></span>
@@ -62,11 +62,20 @@ const GAME_STAT = {
   fastest: { Icon: Zap, heading: 'Fastest answer' },
   streak: { Icon: Flame, heading: 'Longest run' },
   perfect: { Icon: Star, heading: 'Perfect scores' },
+  easiest: { Icon: Target, heading: 'Easiest question' },
+  climb: { Icon: Trophy, heading: 'Biggest climb' },
+  close_finish: { Icon: Trophy, heading: 'Close finish' },
+  quickest: { Icon: Zap, heading: 'Quickest on average' },
+  answers: { Icon: Target, heading: 'Answers given' },
 }
 function statFigure(stat: GameStat): [string,string] {
-  if(stat.kind==='toughest') return [`${stat.percentage}%`,`got question ${stat.number} right`]
+  if(stat.kind==='toughest'||stat.kind==='easiest') return [`${stat.percentage}%`,`got question ${stat.number} right`]
   if(stat.kind==='fastest') return [`${stat.seconds.toFixed(1)} s`,`${stat.name}, question ${stat.number}`]
   if(stat.kind==='streak') return [String(stat.streak),`right in a row, by ${stat.name}`]
+  if(stat.kind==='climb') return [String(stat.places),`${stat.places===1?'place':'places'} gained by ${stat.name}`]
+  if(stat.kind==='close_finish') return stat.gap===0?['Level','1st and 2nd finished level on correct answers.']:[String(stat.gap),`${stat.gap===1?'correct answer':'correct answers'} between 1st and 2nd`]
+  if(stat.kind==='quickest') return [`${stat.seconds.toFixed(1)} s`,`${stat.name}, per right answer`]
+  if(stat.kind==='answers') return [String(stat.count),`${stat.count===1?'answer':'answers'} across the quiz`]
   return [String(stat.count),`${stat.count===1?'player':'players'} got every question right`]
 }
 export function RoomGameStat({ room,index }: { room: Room; index: number }) {
@@ -81,6 +90,7 @@ export function RoomGameStat({ room,index }: { room: Room; index: number }) {
 }
 
 export function RoomDepartments({ room,department }: { room: Room; department?: string | null }) {
+  if(!DEPARTMENTS_ENABLED) return null
   return <section className="orientation-board orientation-departments"><h2>Top departments</h2><p className="orientation-board-note">Average right answers per player</p>
     <ol>{room.departments.slice(0,10).map((row,index)=><li key={index} data-me={row.name===department||undefined} data-place={row.position<=3?row.position:undefined}>
       <b>{row.position}</b><span><strong>{row.name}</strong><small>{row.name===department?'Your department · ':''}{row.players} {row.players===1?'player':'players'}</small></span><strong>{row.average.toFixed(1)}</strong>
