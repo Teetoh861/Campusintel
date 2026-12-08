@@ -1,6 +1,6 @@
 // Course materials (/courses/[slug]/materials) — server-rendered, course-aware.
-// Requests and contributions are private, course-specific email handoffs. They name the student's own course, its
-// catalogue code and title as the course page shows them, never the course list's code.
+// Specific requests and contributions are private, course-specific email handoffs. They name the student's own course,
+// its catalogue code and title as the course page shows them, never the course list's code.
 import { StudentTrail } from '@/components/student/StudentTrail'
 import { notFound } from 'next/navigation'
 import { StudentAccessGate } from '@/components/auth/StudentAccessGate'
@@ -8,15 +8,13 @@ import { PageBand } from '@/components/student/PageBand'
 import { ResultNotice } from '@/components/student/ResultNotice'
 import { StudentPage } from '@/components/student/StudentPage'
 import { redirectForStudentState } from '@/components/student/result-state'
+import { MaterialRequestForm } from '@/app/materials/MaterialRequestForm'
 import { getStudentSessionContext } from '@/lib/auth/student-state'
 import { getStudentCourseBySlugForVerifiedStudent } from '@/lib/courses/read-model'
 import { STUDENT_DESTINATIONS } from '@/lib/product/student-navigation'
 import { createClient } from '@/lib/supabase/server'
-import { btnAccent, btnBase, btnNavy, cx } from '@/components/chrome/ui'
-import {
-  buildMaterialRequestEmailUrl,
-  buildMaterialShareEmailUrl,
-} from '@/lib/material-email'
+import { btnBase, btnNavy, cx } from '@/components/chrome/ui'
+import { buildMaterialShareEmailUrl } from '@/lib/material-email'
 import type { StudentCourseLookupResult } from '@/lib/courses/read-model'
 import type { ReactElement } from 'react'
 
@@ -26,7 +24,7 @@ const WRAP = 'mx-auto w-full max-w-ci-content px-6 min-[900px]:px-10'
 
 // Account-gated per student; never prerender or share across viewers.
 export const dynamic = 'force-dynamic'
-export const metadata = { title: 'Request material | CampusIntell', robots: { index: false, follow: false } }
+export const metadata = { title: `${STUDENT_DESTINATIONS.materials.label} | CampusIntell`, robots: { index: false, follow: false } }
 
 /** Cross the student account boundary before the course request surface renders. */
 export default async function CourseMaterialsPage({ params }: PageProps) {
@@ -51,7 +49,7 @@ async function CourseMaterials({ slug }: { slug: string }): Promise<ReactElement
   if (result.status === 'not-found') notFound()
   if (result.status === 'signed-out') return redirectForStudentState('signed-out', `/courses/${slug}/materials`)
   if (result.status !== 'ok' && result.status !== 'repository-only') {
-    return <StudentPage band={<PageBand title="Request material" />}>
+    return <StudentPage band={<PageBand title={STUDENT_DESTINATIONS.materials.label} />}>
       <ResultNotice state={result.status === 'invariant-failure' ? 'course-invariant' : 'course-unavailable'}
         retryHref={`/courses/${encodeURIComponent(slug)}/materials`} />
     </StudentPage>
@@ -62,7 +60,6 @@ async function CourseMaterials({ slug }: { slug: string }): Promise<ReactElement
   const title = result.status === 'ok' ? result.course.title : route.course.title
   const name = code ?? title
   const courseContext = code ? `${code} — ${title}` : title
-  const requestUrl = buildMaterialRequestEmailUrl(courseContext)
   const shareUrl = buildMaterialShareEmailUrl(courseContext)
 
   return (
@@ -91,14 +88,7 @@ async function CourseMaterials({ slug }: { slug: string }): Promise<ReactElement
       <section className="py-14 min-[900px]:py-[72px]" data-screen-label="Material options">
         <div className={WRAP}>
           <div className="mx-auto max-w-[720px] rounded-[18px] border border-ci-border bg-ci-white p-6 shadow-ci-card min-[680px]:p-8">
-            <div className="grid grid-cols-1 gap-3 min-[600px]:grid-cols-2">
-              <a
-                className={cx(btnBase, btnAccent, 'w-full')}
-                href={requestUrl}
-                aria-label={`Request study material for ${name} by email`}
-              >
-                Request material
-              </a>
+            <MaterialRequestForm course={{ name, context: courseContext }} share={
               <a
                 className={cx(btnBase, btnNavy, 'w-full')}
                 href={shareUrl}
@@ -106,7 +96,7 @@ async function CourseMaterials({ slug }: { slug: string }): Promise<ReactElement
               >
                 Send materials
               </a>
-            </div>
+            } />
           </div>
         </div>
       </section>

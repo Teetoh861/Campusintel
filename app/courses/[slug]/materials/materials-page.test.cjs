@@ -1,5 +1,6 @@
-// app/courses/[slug]/materials/materials-page.test.cjs — Request material names the student's own course: its verified
-// catalogue code and title, on the page and in the email, never the course list's code (owner decision D5, 25 Nov 2026).
+// app/courses/[slug]/materials/materials-page.test.cjs — Ask for specific material names the student's own course: its
+// verified catalogue code and title, on the page and in the email, never the course list's code (owner decision D5, 25 Nov
+// 2026). The request names the kind of material and the details too (owner, 8 Dec 2026).
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
 const fs = require('node:fs')
@@ -7,6 +8,8 @@ const Module = require('node:module')
 const path = require('node:path')
 const ts = require('typescript')
 const { renderToStaticMarkup } = require('react-dom/server')
+const { findElement } = require('../../../../lib/test/element-walker.cjs')
+const { driveRequestForm, readable } = require('../../../materials/material-request.fixture.cjs')
 
 const root = path.join(__dirname, '../../../..')
 // The course list calls LAG-BUA210 "BUA210"; the catalogue course is LAG-BUA210 Business Mathematics.
@@ -52,14 +55,17 @@ async function fixture(run) {
       return load.call(this, name, ...args)
     }
     const page = require('./page.tsx').default
-    const html = async (slug = 'business-mathematics') => {
+    const tree = async (slug = 'business-mathematics') => {
       const gated = await page({ params: Promise.resolve({ slug }) })
       assert.equal(gated.type, StudentAccessGate)
       assert.equal(gated.props.returnPath, `/courses/${slug}/materials`)
       const child = gated.props.children
-      return renderToStaticMarkup(await child.type(child.props))
+      return child.type(child.props)
     }
-    await run({ state, html })
+    const html = async slug => renderToStaticMarkup(await tree(slug))
+    // The request form as this page hands it its course and Send materials.
+    const form = async () => findElement(await tree(), 'MaterialRequestForm').props
+    await run({ state, html, form })
   } finally {
     Module._load = load
     if (tsx) Module._extensions['.tsx'] = tsx; else delete Module._extensions['.tsx']
@@ -67,19 +73,22 @@ async function fixture(run) {
   }
 }
 
-test('the page and both emails name the catalogue course, LAG-BUA210 Business Mathematics, never the course list', async () => fixture(async f => {
+test('the page, its request and both emails name the catalogue course, LAG-BUA210 Business Mathematics, never the course list', async () => fixture(async f => {
   const html = await f.html()
   assert.deepEqual(f.state.lookups, [['business-mathematics', { readRepositoryOnly: false }]])
   assert.match(html, /<h1[^>]*>Business Mathematics<\/h1>/)
   assert.match(html, /<a [^>]*href="\/courses\/business-mathematics"[^>]*><span aria-hidden="true">‹<\/span> Back to course<\/a>/, 'the verified way back')
   assert.match(html, /href="\/dashboard"[^>]*>Go to Dashboard<\/a>/)
   assert.match(html, />LAG-BUA210<\/div>/)
-  assert.match(html, /aria-label="Request study material for LAG-BUA210 by email"/)
+  assert.match(html, /<p class="[^"]*">Tell us exactly what you need, and we’ll try to find it\.<\/p>/)
+  assert.match(html, /<button type="submit" aria-label="Ask for specific material for LAG-BUA210 by email" class="[^"]*">Ask for specific material<\/button>/)
   assert.match(html, /aria-label="Share study material for LAG-BUA210 by email"/)
+  assert.doesNotMatch(html, /Request material|study material request/)
+  // Send materials is exactly as it was; the request's email opens only from the form, once it names a kind.
   assert.deepEqual(mailtos(html), [
-    'campusintell@gmail.com?subject=LAG-BUA210 — Business Mathematics — study material request&body=Hi, I’d like to request study material for LAG-BUA210 — Business Mathematics.',
     'campusintell@gmail.com?subject=LAG-BUA210 — Business Mathematics — material to share&body=Hi, I’d like to share study material for LAG-BUA210 — Business Mathematics.',
   ])
+  assert.deepEqual((await f.form()).course, { name: 'LAG-BUA210', context: 'LAG-BUA210 — Business Mathematics' })
   assert.doesNotMatch(decode(html), /(?<!LAG-)BUA210|course list/)
 }))
 
@@ -87,13 +96,34 @@ test('a course no catalogue course owns is named by its title alone', async () =
   f.state.result = repositoryOnly()
   const html = await f.html()
   assert.match(html, /<h1[^>]*>Business Mathematics \(course list\)<\/h1>/)
-  assert.match(html, /aria-label="Request study material for Business Mathematics \(course list\) by email"/)
+  assert.match(html, /aria-label="Ask for specific material for Business Mathematics \(course list\) by email"/)
   assert.deepEqual(mailtos(html).map(link => link.split('&body=')[0]), [
-    'campusintell@gmail.com?subject=Business Mathematics (course list) — study material request',
     'campusintell@gmail.com?subject=Business Mathematics (course list) — material to share',
   ])
+  assert.deepEqual((await f.form()).course, { name: 'Business Mathematics (course list)', context: 'Business Mathematics (course list)' })
   assert.doesNotMatch(html, /BUA210/)
 }))
+
+test('on a course\'s materials page a kind is required, Something else needs details, and the email names the course', async () => {
+  let props
+  await fixture(async f => { props = await f.form() })
+  await driveRequestForm(props, async student => {
+    student.ask()
+    assert.deepEqual(student.errors(), [['material-kind-error', 'Pick a kind of material.']])
+    student.pick('something-else')
+    student.ask()
+    assert.deepEqual(student.errors(), [['material-details-error', 'Add details for Something else.']])
+    assert.deepEqual(student.opened, [], 'nothing opens until the request is complete')
+    student.pick('past-questions')
+    student.write('2023 exam')
+    student.ask()
+    assert.deepEqual(student.errors(), [])
+    assert.deepEqual(readable(student.opened), ['mailto:campusintell@gmail.com?subject=LAG-BUA210 — past questions request&body=' +
+      'Hi, I’d like to request past questions for LAG-BUA210 — Business Mathematics. Details: 2023 exam.'])
+    // Send materials sits beside the request, exactly as the page draws it.
+    assert.match(student.html(), /<\/button><a class="[^"]*" href="mailto:campusintell@gmail.com\?subject=LAG-BUA210[^"]*" aria-label="Share study material for LAG-BUA210 by email">Send materials<\/a><\/div><\/form>$/)
+  })
+})
 
 test('a course that cannot be read now shows its notice and no email; an unknown one is not found', async () => fixture(async f => {
   for (const status of ['unavailable', 'invariant-failure']) {

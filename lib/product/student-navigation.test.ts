@@ -16,7 +16,7 @@ test('current destinations have unique semantic IDs and independent canonical hr
     tutors: { id: 'tutors', href: '/tutors', label: 'Tutor waitlist' },
     contact: { id: 'contact', href: '/contact', label: 'Contact & Support' },
     account: { id: 'account', href: '/account', label: 'Profile' },
-    materials: { id: 'materials', href: '/materials', label: 'Request material' },
+    materials: { id: 'materials', href: '/materials', label: 'Ask for specific material' },
     access: { id: 'access', href: '/access', label: 'Plan & Access' },
   })
   const ids = Object.values(STUDENT_DESTINATIONS).map(destination => destination.id)

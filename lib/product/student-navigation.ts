@@ -11,7 +11,7 @@ export const STUDENT_DESTINATIONS = {
   tutors: { id: 'tutors', href: '/tutors', label: 'Tutor waitlist' },
   contact: { id: 'contact', href: '/contact', label: 'Contact & Support' },
   account: { id: 'account', href: '/account', label: 'Profile' },
-  materials: { id: 'materials', href: '/materials', label: 'Request material' },
+  materials: { id: 'materials', href: '/materials', label: 'Ask for specific material' },
   // Contextual only (Profile, Dashboard, locked courses); the locked navigation groups do not list it.
   access: { id: 'access', href: '/access', label: 'Plan & Access' },
 } as const satisfies {

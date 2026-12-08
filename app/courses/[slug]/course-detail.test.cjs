@@ -165,7 +165,10 @@ test('the gated page reads central truth once and institutional identity wins ov
   assert.doesNotMatch(html, /Start CBT practice|Questions available|student-topic-list|student-topic-choices|Instant feedback/)
   assert.doesNotMatch(html, /Practise by topic|\/practice"/, 'no way to a topic list the course does not have')
   assert.ok(anchors(html).some(link => link.includes('href="/courses/central-route/theory"') && link.includes('Start theory practice')))
-  assert.ok(anchors(html).some(link => link.includes('href="/courses/central-route/materials"') && link.includes('Request material')))
+  // Owner, 8 Dec 2026: a course with content offers no way to ask for material; only a course with nothing published does.
+  assert.doesNotMatch(html, /\/materials"|Ask for specific material/)
+  // The bookmark keeps its place at the end of the row, as on a course with nothing published.
+  assert.match(html, /<div class="student-band-actions"><span><\/span><button type="button" data-bookmark="central-key">/)
   assert.ok(html.indexOf('id="notes"') < html.indexOf('id="cbtPractice"') && html.indexOf('id="cbtPractice"') < html.indexOf('id="theory"') &&
     html.indexOf('id="theory"') < html.indexOf('id="overview"') && html.indexOf('id="overview"') < html.indexOf('id="reading"'))
   assert.match(html, /Core reading/)
@@ -296,7 +299,7 @@ test('theory is one card: how many questions and Start theory practice; no quest
   assert.match(text(await f.html()), /Start theory practice 1 question /)
 }))
 
-test('overview-only stays no-published-learning: identity, context and prominent Request Material, no Practice', async () => fixture(async f => {
+test('overview-only stays no-published-learning: identity, context and prominent Ask for specific material, no Practice', async () => fixture(async f => {
   f.state.result = { status: 'ok', course: institutional({ state: 'no-published-learning', study: study({}) }),
     learning: { overview: learning.overview, notes: [], theoryQuestions: [], theoryPractice: false }, practice: null }
   const html = await f.html()
@@ -307,11 +310,11 @@ test('overview-only stays no-published-learning: identity, context and prominent
   assert.doesNotMatch(html, /id="notes"|id="cbtPractice"|id="theory"|\/quiz[?"]/)
   const requests = anchors(html).filter(link => link.includes('href="/courses/central-route/materials"'))
   assert.equal(requests.length, 1)
-  assert.match(requests[0], /Request material/)
+  assert.match(requests[0], />Ask for specific material<\/a>/)
   assert.equal((html.match(/Bookmark control/g) || []).length, 1)
 }))
 
-test('temporary publication failure keeps confirmed identity and offers retry plus Request Material', async () => fixture(async f => {
+test('temporary publication failure keeps confirmed identity and offers retry only', async () => fixture(async f => {
   f.state.result = { status: 'ok', course: institutional({ state: 'temporarily-unavailable', reason: 'publication-read-failed' }),
     learning: null, practice: null }
   const html = await f.html()
@@ -320,7 +323,8 @@ test('temporary publication failure keeps confirmed identity and offers retry pl
   assert.match(html, /Study materials are temporarily unavailable\./)
   assert.match(html, /role="alert"/)
   assert.ok(anchors(html).some(link => link.includes('href="/courses/central-route"') && link.includes('Try again')))
-  assert.ok(anchors(html).some(link => link.includes('href="/courses/central-route/materials"')))
+  // Owner, 8 Dec 2026: its material exists, so the notice offers Try again and no way to ask for material.
+  assert.doesNotMatch(html, /\/materials"|Ask for specific material/)
   assert.doesNotMatch(html, /id="notes"|id="cbtPractice"|id="theory"|id="overview"|\/quiz[?"]/)
   assert.equal((html.match(/Bookmark control/g) || []).length, 1)
   assert.match(html, /data-course-view-slug="central-route"/)
@@ -551,7 +555,8 @@ test('signed-out, not-found, unavailable and invariant failures never fall back 
   }
   assert.ok(anchors(await f.html()).some(link => link.includes('href="/materials"')) === false, 'invariant failure routes to support, not material')
   f.state.result = { status: 'unavailable' }
-  assert.ok(anchors(await f.html()).some(link => link.includes('href="/materials"')), 'global Request Material without a confirmed course')
+  // Owner, 8 Dec 2026: an error is not missing material, so a course that cannot load offers only Try again.
+  assert.doesNotMatch(await f.html(), /href="\/materials"|Ask for specific material/, 'no way to ask for material when a course cannot load')
   f.state.clientError = true
   assert.match(await f.html(), /We couldn’t load this course\./)
   f.state.clientError = false
@@ -633,7 +638,7 @@ test('repository-only detail shows not-available without material sections or pl
   const html = await f.html()
   assert.match(html, /Static repository title|Additional study material/)
   assert.match(html, /Study materials are not available./)
-  assert.doesNotMatch(html, /Message us|Included with a plan|See how to unlock|Core reading|id="notes"|id="reading"|Request material/)
+  assert.doesNotMatch(html, /Message us|Included with a plan|See how to unlock|Core reading|id="notes"|id="reading"|Ask for specific material/)
   assert.deepEqual(f.calls, ['client', 'verify', ['lookup', 'central-route']])
 }))
 
@@ -658,7 +663,8 @@ test('an open course covered by Campus Bot has one secondary action to practise 
     assert.match(actions[0], /bg-student-surface/)
     assert.doesNotMatch(actions[0], /bg-student-primary/)
     assert.match(actions[0], /lucide-file-up/)
-    assert.match(html, /href="\/courses\/central-route\/materials"/)
+    assert.doesNotMatch(html, /href="\/courses\/central-route\/materials"/, 'a course with content offers no way to ask for material')
+    assert.match(html, /<div class="student-band-actions"><a [^>]*href="\/courses\/ai-practice\/inst-id"/, 'the action leads the row')
     assert.equal((html.match(/Bookmark control/g) || []).length, 1)
   }
   assert.deepEqual(f.campusBotReads, ['inst-id', 'inst-id', 'inst-id'])
