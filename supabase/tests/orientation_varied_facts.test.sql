@@ -4,8 +4,11 @@ select no_plan();
 -- Varied facts and finale statistics (20261207120000). Stored snapshots isolate each rule; real answers through
 -- the unchanged tally cover the close and the finale end to end. Overrides that make a step fail come last.
 
--- The close and the finale change only in their fact and game-statistics blocks.
-select is(md5(replace((select prosrc from pg_proc where oid='private.orientation_store_event_stats(uuid,uuid,bigint)'::regprocedure),$new_fact_1$
+-- The close and the finale change only in their fact and game-statistics blocks. The quicker pacing
+-- (20261208100000) changed only their facts cadence and standings baselines; those lines are put back first.
+select is(md5(replace(replace(replace((select prosrc from pg_proc where oid='private.orientation_store_event_stats(uuid,uuid,bigint)'::regprocedure),
+  $pacing_top$    and number = ((r.number - 1) / 5) * 5$pacing_top$,$varied_top$    and number = ((r.number - 1) / 3) * 3$varied_top$),
+  $pacing_fact$  if r.number in (2,8,12) then$pacing_fact$,$varied_fact$  if r.number in (1,2,4,5,7,8,10,11,13,14) then$varied_fact$),$new_fact_1$
   -- A failed fact leaves this question without one; its results and standings are stored as always.
   if r.number in (1,2,4,5,7,8,10,11,13,14) then
     begin
@@ -28,7 +31,8 @@ $new_fact_1$,$old_fact_1$
   end if;
 $old_fact_1$)),
   '63fbf36fc390728d91028de14209d11d','the close changes only its fact block: with the old block back it is today''s function byte for byte');
-select is(md5(replace(replace((select prosrc from pg_proc where oid='private.orientation_finalize(uuid,boolean)'::regprocedure),$new_stats_1$    select * from ranked order by position,player_id limit 10
+select is(md5(replace(replace(replace((select prosrc from pg_proc where oid='private.orientation_finalize(uuid,boolean)'::regprocedure),
+  $pacing_final$r.number = 10 and not r.voided$pacing_final$,$varied_final$r.number = 12 and not r.voided$varied_final$),$new_stats_1$    select * from ranked order by position,player_id limit 10
   )
 $new_stats_1$,$old_stats_1$    select * from ranked order by position,player_id limit 10
   ), rounds as materialized (
@@ -369,29 +373,33 @@ select is(fact->>'playerId',(select p.id::text from private.orientation_players 
 select ok(not exists(select 1 from rich where fact ? 'departmentId' or fact ? 'department' or fact->>'kind' = 'department'),
   'no fact carries a department');
 
--- Stakes stays on top; rare moments rank above common ones.
-select is(pg_temp.chosen()->>'kind','stakes','stakes is chosen at question 14');
+-- Stakes stays on top of the pool, but question 14 has no Stats page, so no fact is chosen there. Rare moments rank
+-- above common ones.
+select is((select x.fact->>'kind' from fixture f join private.orientation_round_stats s on s.round_id = f.round_id
+    cross join lateral private.orientation_fact_pool(f.event_id,f.round_id,f.tally_id,s.right_count) x order by x.interest desc limit 1),
+  'stakes','stakes is still the most interesting fact at question 14');
+select is(pg_temp.chosen(),null::jsonb,'no fact is chosen at question 14, so the stakes is never shown');
 select pg_temp.setup(14,40);
 select pg_temp.old_record();
 select pg_temp.answers((select array_agg(case when i = 7 then 0 else 1 end order by i) from generate_series(1,40) i));
-select is(pg_temp.chosen()->>'kind','stakes','stakes beats even only one right answer in a full room');
-select pg_temp.setup(13,40);
+select is(pg_temp.interest('stakes') > pg_temp.interest('only_one'),true,'stakes still ranks above even only one right answer in a full room');
+select pg_temp.setup(12,40);
 select pg_temp.old_record();
 select pg_temp.answers((select array_agg(case when i = 7 then 0 else 1 end order by i) from generate_series(1,40) i));
 select is(pg_temp.interest('only_one') > pg_temp.interest('toughest') and pg_temp.interest('toughest') > pg_temp.interest('popular_wrong'),true,
   'only one (110) ranks above the toughest question (102.5), which ranks above a popular wrong answer (90)');
 select is(pg_temp.chosen()->>'kind','only_one','only one right answer is chosen over the toughest question so far');
-select pg_temp.setup(13,40);
+select pg_temp.setup(12,40);
 select pg_temp.old_record();
-select pg_temp.standing(n,13,1) from generate_series(1,5) n;
+select pg_temp.standing(n,12,1) from generate_series(1,5) n;
 select pg_temp.answers((select array_agg(0) from generate_series(1,40)));
 select is(pg_temp.chosen()->>'kind','clean_sweep','a clean sweep of 40 answers is chosen over perfect scores and a level top two');
-select pg_temp.setup(5);
+select pg_temp.setup(8);
 select pg_temp.standing(1,5,2,-1);
 select pg_temp.standing(2,5,1,1);
 select is(pg_temp.chosen()->>'kind','new_leader','a new leader is chosen over a level top two');
 
--- Cadence: a fact after Stats questions 1, 2, 4, 5, 7, 8, 10, 11, 13 and 14 only, even when every question has one.
+-- Cadence: a fact after Stats questions 2, 8 and 12 only, even when every question has one.
 select pg_temp.setup(15);
 update private.orientation_tally_scores s set score = 3 from private.orientation_tallies t
   where t.id = s.tally_id and t.event_id = (select event_id from fixture) and s.player_id in (pg_temp.player(1),pg_temp.player(2));
@@ -401,16 +409,25 @@ select is((select count(distinct r.number) from private.orientation_rounds r joi
 select is((select array_agg(r.number order by r.number) from private.orientation_rounds r
     join private.orientation_round_stats s on s.round_id = r.id where r.event_id = (select event_id from fixture)
       and private.orientation_choose_fact(r.event_id,r.id,s.tally_id,s.right_count) is not null),
-  array[1,2,4,5,7,8,10,11,13,14],'a fact is chosen after Stats questions 1, 2, 4, 5, 7, 8, 10, 11, 13 and 14 only');
+  array[2,8,12],'a fact is chosen after Stats questions 2, 8 and 12 only');
 
--- Variety at question 13. Candidates: climber (player 4, 90), perfect (76) and streak (player 3, 57).
+-- Variety at question 12, the third fact: the facts after 8 and 2 are the last two shown. Candidates: climber
+-- (player 4, 90), perfect (76) and streak (player 3, 57).
 create function pg_temp.variety() returns void language plpgsql as $$
 begin
-  perform pg_temp.setup(13);
-  perform pg_temp.standing(1,13,1);
-  perform pg_temp.standing(2,11,2);
+  perform pg_temp.setup(12);
+  perform pg_temp.standing(1,12,1);
+  perform pg_temp.standing(2,10,2);
   perform pg_temp.standing(3,5,3,0,6);
   perform pg_temp.standing(4,5,3,0,1,5);
+end $$;
+-- The same room with nobody perfect and no streak: only the climber applies.
+create function pg_temp.only_climber() returns void language plpgsql as $$
+begin
+  perform pg_temp.variety();
+  perform pg_temp.standing(1,11,1);
+  perform pg_temp.standing(2,9,2);
+  perform pg_temp.standing(3,5,3);
 end $$;
 select pg_temp.variety();
 select is((select jsonb_agg(x.fact->>'kind' order by x.interest desc) from fixture f join private.orientation_round_stats s on s.round_id = f.round_id
@@ -418,98 +435,67 @@ select is((select jsonb_agg(x.fact->>'kind' order by x.interest desc) from fixtu
   'the variety room offers climber, perfect and streak, in that order');
 select is(pg_temp.chosen(),jsonb_build_object('kind','climber','playerId',pg_temp.player(4),'name','Player 4 Local','movement',5,'sentence',1),
   'with nothing shown the most interesting fact is chosen with its first sentence');
-select pg_temp.shown(11,'toughest');
-select pg_temp.shown(10,'trend_up');
-select pg_temp.shown(8,'climber',9);
-select is(pg_temp.chosen()->>'kind','perfect','a kind from 3 facts back is not repeated');
+select pg_temp.shown(8,'toughest');
+select pg_temp.shown(2,'climber',9);
+select is(pg_temp.chosen()->>'kind','perfect','a kind from 2 facts back is not repeated');
 select pg_temp.variety();
-select pg_temp.shown(11,'toughest');
-select pg_temp.shown(10,'trend_up');
-select pg_temp.shown(8,'trend_down');
-select pg_temp.shown(7,'climber',9);
-select is(pg_temp.chosen()->>'kind','climber','a kind from 4 facts back may return');
-select pg_temp.variety();
-select pg_temp.shown(11,'only_one',4);
+select pg_temp.shown(8,'only_one',4);
 select is(pg_temp.chosen()->>'kind','perfect','the person just named is not named again');
 select pg_temp.variety();
-select pg_temp.shown(11,'toughest');
-select pg_temp.shown(10,'only_one',4);
+select pg_temp.shown(8,'toughest');
+select pg_temp.shown(2,'only_one',4);
 select is(pg_temp.chosen()->>'kind','perfect','a person from 2 facts back is not named again');
 select pg_temp.variety();
-select pg_temp.shown(11,'toughest');
-select pg_temp.shown(10,'trend_up');
-select pg_temp.shown(8,'only_one',4);
-select is(pg_temp.chosen()->>'kind','climber','a person from 3 facts back may be named again');
-select pg_temp.variety();
-select pg_temp.shown(11,'perfect');
-select pg_temp.shown(10,'climber',3);
+select pg_temp.shown(8,'perfect');
+select pg_temp.shown(2,'climber',3);
 select is(pg_temp.chosen(),jsonb_build_object('kind','streak','playerId',pg_temp.player(3),'name','Player 3 Local','streak',6,'sentence',1),
   'when nothing passes, the same person comes back before an older kind');
 select pg_temp.variety();
-select pg_temp.shown(11,'streak',5);
-select pg_temp.shown(10,'perfect');
-select pg_temp.shown(8,'climber',4);
+select pg_temp.standing(1,11,1);
+select pg_temp.standing(2,9,2);
+select pg_temp.shown(8,'streak',5);
+select pg_temp.shown(2,'climber',4);
 select is(pg_temp.chosen(),jsonb_build_object('kind','climber','playerId',pg_temp.player(4),'name','Player 4 Local','movement',5,'sentence',2),
-  'then a kind from 2 or 3 facts back comes back, with its next sentence');
-select pg_temp.variety();
-select pg_temp.standing(1,12,1);
-select pg_temp.standing(2,10,2);
-select pg_temp.standing(3,5,3);
-select pg_temp.shown(11,'climber',9);
+  'then a kind from 2 facts back comes back, with its next sentence');
+select pg_temp.only_climber();
+select pg_temp.shown(8,'climber',9);
 select is(pg_temp.chosen(),null::jsonb,'the kind just shown never repeats, even when nothing else applies');
-select pg_temp.shown(11,'toughest');
-select pg_temp.shown(10,'climber',9);
+select pg_temp.shown(8,'toughest');
+select pg_temp.shown(2,'climber',9);
 select is(pg_temp.chosen()->>'kind','climber','a kind from 2 facts back returns when nothing else applies');
-select pg_temp.setup(14);
-select pg_temp.standing(4,5,3,0,1,5);
-select pg_temp.shown(13,'new_leader',1);
-select is(pg_temp.chosen()->>'kind','stakes','stakes may name the leader the previous fact named');
+select pg_temp.only_climber();
+select pg_temp.shown(2,'climber',9);
+select is(pg_temp.chosen(),null::jsonb,'a Stats question without a fact does not count as a fact shown');
 select pg_temp.variety();
-select pg_temp.shown(10,'toughest');
-select pg_temp.shown(8,'trend_up');
-select pg_temp.shown(7,'climber',9);
-select is(pg_temp.chosen()->>'kind','perfect','a Stats question without a fact does not count as a fact shown');
-select pg_temp.variety();
-select pg_temp.shown(12,'climber',9);
-select pg_temp.shown(11,'toughest');
-select pg_temp.shown(10,'trend_up');
-select pg_temp.shown(8,'trend_down');
+select pg_temp.shown(11,'climber',9);
+select pg_temp.shown(8,'toughest');
+select pg_temp.shown(2,'trend_up');
 select is(pg_temp.chosen()->>'kind','climber','a fact stored after a non-Stats question is ignored');
 select pg_temp.variety();
-select pg_temp.shown(11,'climber',9);
-update private.orientation_rounds set voided = true where event_id = (select event_id from fixture) and number = 11;
+select pg_temp.shown(8,'climber',9);
+update private.orientation_rounds set voided = true where event_id = (select event_id from fixture) and number = 8;
 select is(pg_temp.chosen()->>'kind','climber','a fact from a skipped question is ignored');
 select pg_temp.variety();
-select pg_temp.shown(11,'department',null,null);
+select pg_temp.shown(8,'department',null,null);
 select is(pg_temp.chosen(),jsonb_build_object('kind','climber','playerId',pg_temp.player(4),'name','Player 4 Local','movement',5,'sentence',1),
   'a department fact shown before this change blocks no kind and no person');
 
--- Sentences rotate: a returning kind takes the next of its three; the most recent fact of the kind decides.
+-- Sentences rotate: a returning kind takes the next of its three. With three facts a quiz, a kind returns only
+-- from 2 facts back, when nothing else applies.
 create temporary table rotation(previous integer,next integer);
 do $$ declare k integer; begin
   foreach k in array array[1,2,3] loop
-    perform pg_temp.variety();
-    perform pg_temp.shown(11,'toughest');
-    perform pg_temp.shown(10,'trend_up');
-    perform pg_temp.shown(8,'trend_down');
-    perform pg_temp.shown(7,'climber',9,k);
+    perform pg_temp.only_climber();
+    perform pg_temp.shown(8,'toughest');
+    perform pg_temp.shown(2,'climber',9,k);
     insert into rotation select k,(pg_temp.chosen()->>'sentence')::integer;
   end loop;
 end $$;
 select is(array_agg(next order by previous),array[2,3,1],'after sentence 1, 2 or 3 a returning kind uses 2, 3 or 1') from rotation;
-select pg_temp.variety();
-select pg_temp.shown(11,'toughest');
-select pg_temp.shown(10,'trend_up');
-select pg_temp.shown(8,'trend_down');
-select pg_temp.shown(7,'climber',9,null);
+select pg_temp.only_climber();
+select pg_temp.shown(8,'toughest');
+select pg_temp.shown(2,'climber',9,null);
 select is(pg_temp.chosen()->>'sentence','2','a fact stored before sentences counts as the first sentence');
-select pg_temp.variety();
-select pg_temp.shown(11,'toughest');
-select pg_temp.shown(10,'trend_up');
-select pg_temp.shown(8,'trend_down');
-select pg_temp.shown(7,'climber',9,1);
-select pg_temp.shown(5,'climber',8,3);
-select is(pg_temp.chosen()->>'sentence','2','the most recent fact of the kind decides the next sentence');
 
 -- Hiding a name re-renders the stored sentence with "Name hidden" and leaves every other stat as it was.
 create temporary table masking(kind text,sentence integer,expected text,shown_text text,kept boolean);
@@ -762,8 +748,8 @@ create temporary table quiz_facts as
   select r.number,s.facts,s.public_facts,s.fact_context,row_number() over(order by r.number) as ordinal
   from private.orientation_round_stats s join private.orientation_rounds r on r.id = s.round_id
   where r.event_id = (select event_id from game) and s.facts <> '[]'::jsonb;
-select is((select array_agg(number order by number) from quiz_facts),array[1,2,4,5,7,8,10,11,13,14],
-  'real answers give a fact after every Stats question and none after 3, 6, 9, 12 or 15');
+select is((select array_agg(number order by number) from quiz_facts),array[2,8,12],
+  'real answers give a fact after questions 2, 8 and 12 and none after any other');
 select ok(bool_and(facts = public_facts and facts = jsonb_build_array(jsonb_build_object('kind',fact_context->>'kind',
     'text',private.orientation_fact_text(fact_context))) and facts->0->>'text' <> ''),
   'each stored sentence is its stored pick rendered, and the public copy matches') from quiz_facts;
@@ -775,8 +761,8 @@ select ok(bool_and(n.fact_context->>'kind' = 'stakes' or not exists(select 1 fro
 select ok(bool_and(n.fact_context->>'sentence' = case (select o.fact_context->>'sentence' from quiz_facts o where o.ordinal < n.ordinal
     and o.fact_context->>'kind' = n.fact_context->>'kind' order by o.ordinal desc limit 1) when '1' then '2' when '2' then '3' when '3' then '1' else '1' end),
   'a returning kind takes its next sentence') from quiz_facts n;
-select is((select fact_context->>'kind' from quiz_facts where number = 14),'stakes','the last Stats question shows the stakes');
-select ok((select count(distinct fact_context->>'kind') >= 6 from quiz_facts),'a full quiz shows at least six kinds of fact');
+select ok(not exists(select 1 from quiz_facts where fact_context->>'kind' = 'stakes'),'the stakes is never shown: question 14 has no Stats page');
+select is((select count(distinct fact_context->>'kind') from quiz_facts),3::bigint,'the three facts of a full quiz are three different kinds');
 select pg_temp.end_game();
 select is(jsonb_array_length(pg_temp.stats()),3,'a full quiz finale shows three results');
 select is(pg_temp.public_stats(),pg_temp.without_ids(pg_temp.stats()),'the full quiz public copy drops only playerId');
@@ -822,20 +808,20 @@ begin
       s.facts,s.public_facts,s.fact_context,(select event_stats_ready from private.orientation_tallies where id = tid)
     from private.orientation_round_stats s where s.round_id = rid;
 end $$;
-select lives_ok($$select pg_temp.reclose('normal',13)$$,'question 13 closes again');
+select lives_ok($$select pg_temp.reclose('normal',12)$$,'question 12 closes again');
 select ok(facts = facts_before and jsonb_array_length(facts) = 1 and stats_after = stats_before and scores_after = scores_before,
-  'closing question 13 again stores the same fact and results') from reclosed where label = 'normal';
+  'closing question 12 again stores the same fact and results') from reclosed where label = 'normal';
 create or replace function private.orientation_fact_text(p_fact jsonb) returns text
 language plpgsql immutable security definer set search_path = '' as $$ begin return ''; end $$;
-select lives_ok($$select pg_temp.reclose('no sentence',13)$$,'question 13 still closes when its sentence is missing');
-select is(jsonb_build_array(facts,public_facts,fact_context),'[[],[],{}]'::jsonb,'without a sentence question 13 closes with no fact')
+select lives_ok($$select pg_temp.reclose('no sentence',12)$$,'question 12 still closes when its sentence is missing');
+select is(jsonb_build_array(facts,public_facts,fact_context),'[[],[],{}]'::jsonb,'without a sentence question 12 closes with no fact')
   from reclosed where label = 'no sentence';
 select ok(stats_after = stats_before and scores_after = scores_before and ready,
   'without a sentence every other result, the standings, streaks and movement are stored as before') from reclosed where label = 'no sentence';
 create or replace function private.orientation_choose_fact(p_event uuid,p_round uuid,p_tally bigint,p_right integer) returns jsonb
 language plpgsql stable security definer set search_path = '' as $$ begin raise exception 'Local fact failure'; end $$;
-select lives_ok($$select pg_temp.reclose('failed fact',14)$$,'question 14 still closes when its fact fails');
-select is(jsonb_build_array(facts,public_facts,fact_context),'[[],[],{}]'::jsonb,'a failed fact leaves question 14 without one')
+select lives_ok($$select pg_temp.reclose('failed fact',8)$$,'question 8 still closes when its fact fails');
+select is(jsonb_build_array(facts,public_facts,fact_context),'[[],[],{}]'::jsonb,'a failed fact leaves question 8 without one')
   from reclosed where label = 'failed fact';
 select ok(jsonb_array_length(facts_before) = 1 and stats_after = stats_before and scores_after = scores_before and ready,
   'a failed fact leaves every other result, the standings, streaks and movement as before') from reclosed where label = 'failed fact';
