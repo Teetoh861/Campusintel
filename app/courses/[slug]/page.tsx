@@ -137,20 +137,18 @@ async function CourseDetail({ slug, continuityToken }: { slug: string; continuit
   return <CourseUnavailable status={result.status} slug={slug} />
 }
 
-/** Fail closed without any unverified course identity. */
+/** Fail closed without any unverified course identity. An error is not missing material: no way to ask for it here. */
 function CourseUnavailable({ status, slug }: { status: 'unavailable' | 'invariant-failure'; slug: string }): ReactElement {
   return <StudentPage band={<PageBand title="Course" />}>
     <ResultNotice state={status === 'invariant-failure' ? 'course-invariant' : 'course-unavailable'}
-      retryHref={`/courses/${encodeURIComponent(slug)}`}
-      extra={status === 'unavailable' && <Link href={STUDENT_DESTINATIONS.materials.href} prefetch={false}
-        className={studentAction(btnGhost, 'bg-student-surface')}>{STUDENT_DESTINATIONS.materials.label}</Link>} />
+      retryHref={`/courses/${encodeURIComponent(slug)}`} />
   </StudentPage>
 }
 
-function RequestMaterialLink({ href, prominent = false }: { href: string; prominent?: boolean }): ReactElement {
-  return <Link href={href} prefetch={false}
-    className={prominent ? studentAction(btnNavy, studentFocusDark) : studentAction(btnGhost, 'bg-student-surface')}>
-    Request material
+/** Asking for material is offered only by a course with nothing published yet. */
+function RequestMaterialLink({ href }: { href: string }): ReactElement {
+  return <Link href={href} prefetch={false} className={studentAction(btnNavy, studentFocusDark)}>
+    {STUDENT_DESTINATIONS.materials.label}
   </Link>
 }
 
@@ -183,8 +181,7 @@ function CourseStudyHub({ result, pass, passHours, topics, continuityToken, plan
     <PageBand title={title}
       context={<p>{institutional ? <>{code}{institutional.isFree && ' · Free'}</> : <>{REPOSITORY_COURSE_LABEL} · {code}</>}</p>}
       aside={<div className="student-band-actions">
-        {content.state === 'ready' ? <RequestMaterialLink href={materialsHref} /> : <span />}
-        {campusBotHref !== null && <Link href={campusBotHref} prefetch={false}
+        {campusBotHref === null ? <span /> : <Link href={campusBotHref} prefetch={false}
           className={studentAction(btnGhost, 'bg-student-surface')}>
           <FileUp aria-hidden="true" size={18} strokeWidth={1.75} /> Practise from your notes
         </Link>}
@@ -199,13 +196,11 @@ function CourseStudyHub({ result, pass, passHours, topics, continuityToken, plan
       {locked && (!offered || pass === null ? <LockedCourseNotice passHours={passHours} reason={content.reason}
         plansOnSale={plansOnSale} has={has} freeMonth={scopeNotice ? null : freeMonth} />
         : <DiscoveryOffer pass={pass} contentKey={repository.contentKey} courseHref={route.href} has={has} />)}
-      {content.state === 'temporarily-unavailable' && <Notice title={STUDY_COPY.temporarilyUnavailable} action={<>
-        <a href={route.href} className={studentAction(btnGhost, 'bg-student-surface')}>Try again</a>
-        <RequestMaterialLink href={materialsHref} />
-      </>} />}
+      {content.state === 'temporarily-unavailable' && <Notice title={STUDY_COPY.temporarilyUnavailable}
+        action={<a href={route.href} className={studentAction(btnGhost, 'bg-student-surface')}>Try again</a>} />}
       {content.state === 'not-available' && <Notice tone="info" title={STUDY_COPY.notYetAvailable}>{null}</Notice>}
       {content.state === 'no-published-learning' && <Notice tone="info" title={STUDY_COPY.notYetAvailable}
-        action={<RequestMaterialLink href={materialsHref} prominent />} />}
+        action={<RequestMaterialLink href={materialsHref} />} />}
       {sections.includes('notes') && learning && <NotesCard notes={learning.notes} href={`${route.href}/notes`}
         number={number('notes')} />}
       {sections.includes('cbtPractice') && practice && <PracticeCard practice={practice} topics={topics}

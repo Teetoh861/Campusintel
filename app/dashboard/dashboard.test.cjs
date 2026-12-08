@@ -119,7 +119,7 @@ test('sprint plan 23 Oct item 2: home is a real personalized command centre with
   f.state.current.courses = [mappedCourse(0, 'ready')]
   const html = await f.html()
   for (const text of ['Hi, Ọlá', 'Business Administration', '200 Level', 'First Semester',
-    'My Courses', 'Practice', 'All Courses', 'Bookmarks', 'Request material', 'Contact &amp; Support', 'Profile', 'Tutor waitlist']) assert.ok(html.includes(text), text)
+    'My Courses', 'Practice', 'All Courses', 'Bookmarks', 'Ask for specific material', 'Contact &amp; Support', 'Profile', 'Tutor waitlist']) assert.ok(html.includes(text), text)
   assert.doesNotMatch(html, /Welcome back|Your study space/, 'a first visit is greeted like any other, with no filler beside the university')
   assert.doesNotMatch(html, /streak|GPA|credits remaining|Tobi|not-a-name@|Saved files/)
   assert.match(courseCard(html), /<h2 id="my-courses-title">My Courses<\/h2>/)
@@ -445,7 +445,7 @@ test('Courses and material retains personal Bookmarks first and quiet icon-led h
   assert.deepEqual([...material.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(match => match[1]),
     ['/bookmarks', '/courses', '/materials'])
   assert.deepEqual([...material.matchAll(/<h3>(.*?)<\/h3>/g)].map(match => match[1]),
-    ['Bookmarks', 'All Courses', 'Request material'])
+    ['Bookmarks', 'All Courses', 'Ask for specific material'])
   assert.doesNotMatch(material, /<p\b/, 'each card is its name and its action, with no sentence between')
   assert.match(material, /dashboard-bookmark-card/)
   const utilities = html.match(/<section aria-labelledby="utilities-title"[\s\S]*?<\/section>/)?.[0]
@@ -467,7 +467,7 @@ test('Dashboard actions stay arrow-free with their labels, destinations and keyb
   const expected = [
     ['/my-courses', 'View your courses', 'card'], ['/my-courses', 'Choose a course', 'control'],
     ['/bookmarks', 'Open bookmarks', 'card'], ['/courses', 'Browse all courses', 'card'],
-    ['/materials', 'Send a request', 'card'], ['/tutors', 'Tutor waitlist', 'row'],
+    ['/materials', 'Tell us what you need', 'card'], ['/tutors', 'Tutor waitlist', 'row'],
     ['/contact', 'Contact &amp; Support', 'row'], ['/account', 'Profile', 'row'],
   ]
   assert.equal(actions.length, expected.length)
