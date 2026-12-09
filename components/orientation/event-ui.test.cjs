@@ -273,7 +273,7 @@ test('each confirmation cancels safely, refuses Space and only dispatches once o
       draw:['Start the draw?','This draw decides the tied positions and prizes and can only happen once.','Start draw'],
       skip:['Skip to a spare?','This question will not count and an unused spare will replace it.','Skip question'],
       off:['Switch off the quiz?','The prize draw is still pending; switching off cancels the prizes.','Switch off'],
-      reset:['Reset this quiz?','Players, answers and results will be removed; questions, prizes and staff will stay.','Reset quiz'],
+      reset:['Reset this quiz?','Players, answers, results and winners will be removed; questions, prizes and staff will stay.','Reset quiz'],
       collect:['Mark this prize as collected?','Ada Okafor · Book voucher','Mark collected']}
     for(const action of ['start','end','draw','skip','off','reset','collect']) {
       const props={action,children:React.createElement('button',null,'Trigger'),disabled:false,joined:38,name:'Ada Okafor',prize:'Book voucher',drawPending:true,onConfirm(){commands++}}

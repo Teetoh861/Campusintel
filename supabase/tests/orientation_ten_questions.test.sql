@@ -5,8 +5,11 @@ select no_plan();
 -- the close, the end after question 10, standings pages after 2, 4, 6 and 8 with the final standings against 8, no
 -- facts and no finale statistics, and packs of exactly ten main questions with optional spares.
 
--- Putting the changed lines back gives each previous definition byte for byte.
-select is(md5(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid='public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
+-- Putting the changed lines back gives each previous definition byte for byte. The host command's reset guard, changed
+-- since by 20261209150000, goes back first.
+select is(md5(replace(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid='public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
+  $after_end$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase not in ('ended','off') then return jsonb_build_object('status','reset-off'); end if;$after_end$,
+  $guard$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) then return jsonb_build_object('status','reset-off'); end if;$guard$),
   $new$      if p_action = 'next' and clock_timestamp() < r.closes_at + interval '4 seconds' then$new$,
   $old$      if p_action = 'next' and clock_timestamp() < r.closes_at + interval '6 seconds' then$old$),
   $new$      if next_number > 10 then return jsonb_build_object('status','finish'); end if;$new$,
