@@ -91,7 +91,7 @@ test('a reset-off command reply shows the host message without adopting an incom
   assert.equal(done,false);assert.deepEqual(state.adopted,[]);assert.equal(state.refreshes,1)
   assert.deepEqual(state.requests[0].slice(0,2),['/api/orientation',{action:'reset',eventId:newest,questionId:null,target:undefined}])
   state.settle()
-  assert.equal(state.tree.props.notice,'Reset is only available on the test site.')
+  assert.equal(state.tree.props.notice,'You can reset a quiz once it has ended or been switched off.')
 }))
 test('every selected phase including draft uses one coordinated screen, with no retired panels or presentation links',()=>fixture(()=>{
   const {OperatorPlay}=require('./OperatorPlay.tsx'),{OrientationHost}=require('./OrientationHost.tsx')
@@ -202,6 +202,55 @@ test('the main controls offer a confirmed reset for either kind only when resetA
       assert.equal(blocked.props.disabled,true);assert.equal(blocked.props.children.props.disabled,true)
     }
   }
+}))
+/** The big screen with its poll, clock, sound and requests stubbed; its own state runs, so Start is pressed as on the laptop. */
+function screenFixture(run) {return fixture(async()=>{
+  const load=Module._load,oldDocument=global.document,state={data:null,requests:[]}
+  let slots=[],index=0
+  const hooks={
+    useState(initial){const slot=index++;slots[slot]??={value:initial};return [slots[slot].value,value=>{slots[slot].value=typeof value==='function'?value(slots[slot].value):value}]},
+    useRef(value){const slot=index++;return slots[slot]??={current:value}},
+    useCallback(callback){index++;return callback},
+    useEffect(){index++},
+  }
+  global.document={fullscreenElement:null,documentElement:{}}
+  Module._load=function(name,...args){
+    if(name==='react')return {...React,...hooks}
+    if(name==='./useQuizPoll')return {useQuizPoll:()=>({data:state.data,error:'',signedOut:false,receivedAt:null,refresh(){}})}
+    if(name==='./useEventClock')return {useEventClock:()=>t+35000}
+    if(name==='./usePresentationSound')return {usePresentationSound:()=>({enable:async()=>{},volume:1,changeVolume(){}})}
+    if(name==='./useKeepAwake')return {useKeepAwake(){}}
+    if(name==='@/lib/orientation/client')return {quizRequest:async(...args)=>{state.requests.push(args);return {status:'ok'}}}
+    return load.call(this,name,...args)
+  }
+  try {
+    const {OrientationScreen}=require('./OrientationScreen.tsx')
+    state.render=()=>{index=0;return OrientationScreen({initial:state.data,token:'rendered-session',eventId:null})}
+    await run(state)
+  }finally{Module._load=load;if(oldDocument===undefined)delete global.document;else global.document=oldDocument}
+})}
+test('the big screen offers Reset only once the quiz has ended or been switched off, for either kind',()=>screenFixture(async state=>{
+  const flush=()=>new Promise(resolve=>setImmediate(resolve))
+  const screen=(kind,phase,asked=!['draft','lobby'].includes(phase))=>({status:'ok',operator:true,questionId:asked?room().question.id:null,
+    room:room({kind,phase,finalizedAt:['ended','off'].includes(phase)?at(0):null,question:asked?room().question:null})})
+  state.data=screen('official','draft')
+  elementNodes(state.render()).find(n=>n.type==='button'&&n.props.children==='Start').props.onClick();await flush()
+  const menu=()=>elementNodes(state.render()).filter(n=>n.type?.name==='ConfirmAction')
+  for(const kind of ['practice','official'])for(const phase of ['draft','lobby','live','ended','off']) {
+    state.data=screen(kind,phase)
+    // Skip and Switch off are as before; Reset joins them only after the end or a switch-off.
+    assert.deepEqual(menu().map(n=>n.props.action),[...(phase==='live'?['skip']:[]),...(phase!=='off'?['off']:[]),
+      ...(['ended','off'].includes(phase)?['reset']:[])],`${kind} ${phase}`)
+  }
+  state.data=screen('official','ended')
+  const reset=menu().find(n=>n.props.action==='reset')
+  assert.equal(reset.props.disabled,false);assert.equal(reset.props.children.props.children,'Reset quiz')
+  assert.equal(reset.props.children.props.onClick,undefined);assert.deepEqual(state.requests,[])
+  reset.props.onConfirm();await flush()
+  assert.deepEqual(state.requests,[['/api/orientation/screen',{action:'reset',eventId:id,questionId:room().question.id},'rendered-session']])
+  // Unchanged: with no question yet (switched off in the lobby) the big screen's Reset stays disabled.
+  state.data=screen('practice','off',false)
+  assert.equal(menu().find(n=>n.props.action==='reset').props.disabled,true)
 }))
 test('Square version and setup View/Edit share a navy, bold, un-underlined 44px text-button style',()=>{
   const css=require('node:fs').readFileSync(require('node:path').join(__dirname,'../../styles/orientation-phone.css'),'utf8')

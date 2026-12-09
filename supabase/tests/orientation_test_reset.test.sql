@@ -15,10 +15,12 @@ select throws_ok($$insert into private.orientation_settings default values$$,'23
 select throws_ok($$update private.orientation_settings set reset_allowed = null$$,'23502',null,'reset permission cannot be null');
 
 -- Exact source-body fingerprints from 20261204100300_orientation_event_projection.sql. Undo only the
--- authorized start/opening/reset-cache changes, reset guard and ten-question pacing (20261209090000: Next and
--- End gates, last question, answer time); every other byte must still match.
-select is(md5(replace(replace(replace(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid =
+-- authorized start/opening/reset-cache changes, reset guard (with its 20261209150000 reset-after-end form) and
+-- ten-question pacing (20261209090000: Next and End gates, last question, answer time); every other byte must still match.
+select is(md5(replace(replace(replace(replace(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid =
   'public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
+  $after_end$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase not in ('ended','off') then return jsonb_build_object('status','reset-off'); end if;$after_end$,
+  $new_guard$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) then return jsonb_build_object('status','reset-off'); end if;$new_guard$),
   $new_gate$      if p_action = 'next' and clock_timestamp() < r.closes_at + interval '4 seconds' then$new_gate$,
   $old_gate$      if p_action = 'next' and clock_timestamp() < r.closes_at + interval '6 seconds' then$old_gate$),
   $new_finish$      if next_number > 10 then return jsonb_build_object('status','finish'); end if;$new_finish$,
@@ -38,7 +40,9 @@ select is(md5(replace(replace(replace(replace(replace(replace(replace(replace((s
   $new_guard$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) then return jsonb_build_object('status','reset-off'); end if;$new_guard$,
   $old_guard$    if e.kind <> 'practice' then return jsonb_build_object('status','official'); end if;$old_guard$)),
   '031c586fb9ef1d6fe3b59a520317d42a','host command differs only in the reset guard, authorized start and opening offsets, reset caches and ten-question pacing');
-select is(md5(replace((select prosrc from pg_proc where oid = 'public.orientation_host_state(uuid)'::regprocedure),
+select is(md5(replace(replace((select prosrc from pg_proc where oid = 'public.orientation_host_state(uuid)'::regprocedure),
+  $after_end$  state := state || jsonb_build_object('resetAllowed',coalesce((select reset_allowed from private.orientation_settings where id),false) or coalesce(state->>'phase' in ('ended','off'),false));$after_end$,
+  $setting$  state := state || jsonb_build_object('resetAllowed',coalesce((select reset_allowed from private.orientation_settings where id),false));$setting$),
   $reset_line$  state := state || jsonb_build_object('resetAllowed',coalesce((select reset_allowed from private.orientation_settings where id),false));
 $reset_line$,'')), '2c560d4c4d1e330c78d9cdbfb96dfb91','host state differs only by resetAllowed');
 
@@ -134,11 +138,10 @@ select is(array[
 select pg_temp.act('host');
 select is(public.orientation_host_state('e6190000-0000-4000-8000-000000000000')->'resetAllowed','false'::jsonb,
   'an empty host state also reports reset disabled');
-select is(public.orientation_host_state(event_id)->'resetAllowed','false'::jsonb,kind || ' host state reports reset disabled') from runs;
-select is(public.orientation_host_command(event_id,'reset',(state->'event'->>'current_round')::uuid)->>'status','reset-off',
-  kind || ' ' || phase || ' cannot reset with the setting off') from runs join before_reset using(event_id);
-select is(pg_temp.snapshot(event_id),state,kind || ' ' || phase || ' is entirely unchanged after refused reset')
-  from runs join before_reset using(event_id);
+-- Since 20261209150000 a quiz that has ended or been switched off can be reset with the setting off too, and every
+-- earlier phase is still refused: orientation_reset_after_end.test.sql covers that rule. These runs stay intact here.
+select is(public.orientation_host_state(event_id)->'resetAllowed','true'::jsonb,
+  kind || ' ' || phase || ' host state offers reset with the setting off') from runs;
 
 update private.orientation_settings set reset_allowed = true where id;
 select is(public.orientation_host_state(event_id)->'resetAllowed','true'::jsonb,kind || ' host state reports reset enabled') from runs;

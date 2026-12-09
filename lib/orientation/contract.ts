@@ -155,7 +155,7 @@ export const MESSAGES: Record<string, string> = {
   'too-few-players': 'There are fewer players than prizes.', 'not-finished': 'Finish all ten questions first.',
   frozen: 'The prizes are frozen with the results.', 'prizes-required': 'Save at least one prize before starting.',
   'staff-missing': 'No confirmed account with this email.', official: 'The official quiz can’t be reset.',
-  'reset-off': 'Reset is only available on the test site.',
+  'reset-off': 'You can reset a quiz once it has ended or been switched off.',
   finish: 'All ten questions are complete. End the quiz to choose the winners.',
 }
 

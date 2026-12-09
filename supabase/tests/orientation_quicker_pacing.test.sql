@@ -4,8 +4,10 @@ select no_plan();
 -- Quicker pacing (20261208100000): question 1 opens 5 s after Start and reaches phones at Start. The ten-question
 -- quiz (20261209090000) then set answers to 12 s, standings movement against the previous standings page (the
 -- previous even question), the final standings against question 8, and no facts. Putting the changed lines of both
--- back gives each previous definition.
-select is(md5(replace(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid='public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
+-- back gives each previous definition. The host command's reset guard, changed since by 20261209150000, goes back first.
+select is(md5(replace(replace(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid='public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
+  $after_end$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase not in ('ended','off') then return jsonb_build_object('status','reset-off'); end if;$after_end$,
+  $guard$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) then return jsonb_build_object('status','reset-off'); end if;$guard$),
   $ten$      if p_action = 'next' and clock_timestamp() < r.closes_at + interval '4 seconds' then$ten$,
   $new$      if p_action = 'next' and clock_timestamp() < r.closes_at + interval '6 seconds' then$new$),
   $ten$      if next_number > 10 then return jsonb_build_object('status','finish'); end if;$ten$,
