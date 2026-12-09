@@ -1,4 +1,4 @@
--- supabase/migrations/20261210100000_admin_foundations.sql — Admin site PR 2 (docs/admin-site/PLAN.md, sections 3, 5
+-- supabase/migrations/20261209154500_admin_foundations.sql — Admin site PR 2 (docs/admin-site/PLAN.md, sections 3, 5
 -- and 7): closed, unused foundations for dedicated work accounts, the action pipeline and the audit log.
 -- Every object is new and lives in private, which the Data API does not expose. Each table starts with RLS on and no
 -- policy, and every privilege on it is revoked from PUBLIC, anon, authenticated and service_role; the functions are
