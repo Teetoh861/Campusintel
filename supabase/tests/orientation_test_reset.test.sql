@@ -15,12 +15,21 @@ select throws_ok($$insert into private.orientation_settings default values$$,'23
 select throws_ok($$update private.orientation_settings set reset_allowed = null$$,'23502',null,'reset permission cannot be null');
 
 -- Exact source-body fingerprints from 20261204100300_orientation_event_projection.sql. Undo only the
--- authorized start/opening/reset-cache changes and reset guard; every other byte must still match.
-select is(md5(replace(replace(replace(replace((select prosrc from pg_proc where oid =
+-- authorized start/opening/reset-cache changes, reset guard and ten-question pacing (20261209090000: Next and
+-- End gates, last question, answer time); every other byte must still match.
+select is(md5(replace(replace(replace(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid =
   'public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
+  $new_gate$      if p_action = 'next' and clock_timestamp() < r.closes_at + interval '4 seconds' then$new_gate$,
+  $old_gate$      if p_action = 'next' and clock_timestamp() < r.closes_at + interval '6 seconds' then$old_gate$),
+  $new_finish$      if next_number > 10 then return jsonb_build_object('status','finish'); end if;$new_finish$,
+  $old_finish$      if next_number > 15 then return jsonb_build_object('status','finish'); end if;$old_finish$),
+  $new_window$opening + interval '12 seconds') returning id into next_round;$new_window$,
+  $old_window$opening + interval '15 seconds') returning id into next_round;$old_window$),
+  $new_end$    if e.phase <> 'live' or r.number <> 10 or r.voided or clock_timestamp() < r.closes_at + interval '4 seconds' then$new_end$,
+  $old_end$    if e.phase <> 'live' or r.number <> 15 or r.voided or clock_timestamp() < r.closes_at + interval '6 seconds' then$old_end$),
   $new_start$      e.starts_at := at_time + interval '5 seconds';$new_start$,
   $old_start$      e.starts_at := at_time + interval '10 seconds';$old_start$),
-  $new_opening$    opening := case when p_action = 'start' then e.starts_at else greatest(at_time + interval '5 seconds', e.starts_at) end;$new_opening$,
+  $new_opening$    opening := case when p_action = 'start' then e.starts_at else greatest(at_time + interval '3 seconds', e.starts_at) end;$new_opening$,
   $old_opening$    opening := greatest(at_time,e.starts_at) + interval '4 seconds';$old_opening$),
   $new_cleanup$      big_screen = false,sound = true,finalized_at = null,department_board = null,
       podium = null,final_top = null,public_winners = null,ratings_summary = null,
@@ -28,7 +37,7 @@ select is(md5(replace(replace(replace(replace((select prosrc from pg_proc where 
   $old_cleanup$      big_screen = false,sound = true,finalized_at = null,department_board = null where id = e.id;$old_cleanup$),
   $new_guard$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) then return jsonb_build_object('status','reset-off'); end if;$new_guard$,
   $old_guard$    if e.kind <> 'practice' then return jsonb_build_object('status','official'); end if;$old_guard$)),
-  '031c586fb9ef1d6fe3b59a520317d42a','host command differs only in the reset guard, authorized start and opening offsets and reset caches');
+  '031c586fb9ef1d6fe3b59a520317d42a','host command differs only in the reset guard, authorized start and opening offsets, reset caches and ten-question pacing');
 select is(md5(replace((select prosrc from pg_proc where oid = 'public.orientation_host_state(uuid)'::regprocedure),
   $reset_line$  state := state || jsonb_build_object('resetAllowed',coalesce((select reset_allowed from private.orientation_settings where id),false));
 $reset_line$,'')), '2c560d4c4d1e330c78d9cdbfb96dfb91','host state differs only by resetAllowed');

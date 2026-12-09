@@ -9,14 +9,16 @@ select col_is_null('private','orientation_events','public_game_stats','the publi
 select ok(not has_table_privilege(role,'private.orientation_events','SELECT'),role || ' cannot read the private event caches')
   from unnest(array['anon','authenticated','service_role']) role;
 
--- Undo only the authorized preload gate and public cache read; all other hot-path bytes must match.
+-- Undo only the authorized preload gate and public cache read, and the room's last question (now 10, from
+-- 20261209090000); all other hot-path bytes must match.
 select is(md5(replace((select prosrc from pg_proc where oid='public.orientation_poll(uuid)'::regprocedure),
   $new_gate$now_at >= e.starts_at - interval '5 seconds'$new_gate$,$old_gate$now_at >= e.starts_at$old_gate$)),
   '1ce05f293a8a8b6cceea601ee30cada6','orientation_poll changes only its preload gate, with no added query, join, count or lock');
 select is(md5((select prosrc from pg_proc where oid='public.orientation_answer(uuid,uuid,integer)'::regprocedure)),
   'ea1b6cc7b8846d3db0551af1f5844c93','answer admission and timing checks are unchanged');
-select is(md5(replace(replace((select prosrc from pg_proc where oid=
+select is(md5(replace(replace(replace((select prosrc from pg_proc where oid=
   'private.orientation_room(private.orientation_events,private.orientation_rounds,private.orientation_questions,uuid,uuid,integer,timestamp with time zone)'::regprocedure),
+  'coalesce(p_r.number = 10,false)','coalesce(p_r.number = 15,false)'),
   $cache_read$    'gameStats',case when p_e.finalized_at is not null then coalesce(p_e.public_game_stats,'[]'::jsonb) else '[]'::jsonb end,
 $cache_read$,''),$new_gate$p_now >= p_e.starts_at - interval '5 seconds'$new_gate$,$old_gate$p_now >= p_e.starts_at$old_gate$)),
   'd44803ba2aac99689614390d2c3f7cd7','room changes only its preload gate and public cache read, without per-poll JSON processing');
@@ -100,18 +102,18 @@ begin
     values(ev,rd,p_player,0,opening+interval '0.001 seconds',1000);
 end $$;
 
--- Real answers move the order between each standings page (after 5, 10 and 15) and the final standings.
-select pg_temp.setup(15,4);
+-- Real answers move the order between the standings pages (after 2, 4, 6 and 8) and the final standings.
+select pg_temp.setup(10,4);
 select pg_temp.answer(w.n,q.n,case when
-  (w.n=1 and q.n=any(array[1,2,3,4,11,12,13])) or
-  (w.n=2 and q.n=any(array[2,3,4,5,6,7,8,14])) or
+  (w.n=1 and q.n=any(array[1,2,3,4])) or
+  (w.n=2 and q.n=any(array[2,3,4,5,6,7,8])) or
   (w.n=3 and q.n>=4) or (w.n=4 and q.n%2=1) then 0 else 1 end,
   (array[3000000,2000000,1000000,5000000])[w.n])
-  from generate_series(1,15) q(n) cross join generate_series(1,4) w(n);
+  from generate_series(1,10) q(n) cross join generate_series(1,4) w(n);
 select pg_temp.store();
 select ok((select bool_and(s.top_movement is null) from private.orientation_tally_scores s
   join private.orientation_tallies t on t.id=s.tally_id join private.orientation_rounds r on r.id=t.round_id
-  where r.event_id=(select event_id from fixture) and r.number=5),'question 5 has no prior As it stands movement');
+  where r.event_id=(select event_id from fixture) and r.number=2),'question 2 has no prior As it stands movement');
 select results_eq(format($query$
   select s.player_id,s.top_movement from private.orientation_round_stats rs
     join private.orientation_rounds r on r.id=rs.round_id join private.orientation_tally_scores s on s.tally_id=rs.tally_id
@@ -122,43 +124,24 @@ select results_eq(format($query$
     join private.orientation_rounds previous on previous.event_id=r.event_id and previous.number=%s and not previous.voided
     join private.orientation_round_stats old_rs on old_rs.round_id=previous.id
     join private.orientation_tally_scores old_score on old_score.tally_id=old_rs.tally_id and old_score.player_id=now_score.player_id
-    where r.event_id=%L and r.number=%s order by now_score.player_id$query$,n-5,(select event_id from fixture),n),
-  'question ' || n || ' movement uses the tally at question ' || (n-5)) from unnest(array[10,15]) n;
-select is((select array_agg(r.number order by r.number) from private.orientation_round_stats s
-  join private.orientation_rounds r on r.id=s.round_id where s.event_id=(select event_id from fixture) and s.facts<>'[]'),
-  array[2,8,12],'facts are stored only after questions 2, 8 and 12');
+    where r.event_id=%L and r.number=%s order by now_score.player_id$query$,n-2,(select event_id from fixture),n),
+  'question ' || n || ' movement uses the tally at question ' || (n-2)) from unnest(array[4,6,8,10]) n;
+select is((select count(*) from private.orientation_round_stats s where s.event_id=(select event_id from fixture)
+    and (s.facts<>'[]' or s.public_facts<>'[]' or s.fact_context<>'{}')),0::bigint,'no fact is stored after any question');
 select is(pg_temp.stats(),null::jsonb,'the private game cache is null before finalization');
 select is(pg_temp.public_stats(),null::jsonb,'the public game cache is null before finalization');
 select is(pg_temp.room()->'gameStats','[]'::jsonb,'a live room has no game statistics');
 
--- A stale fact at question 11 must not replace the actual preceding facts page at 8 when question 12 picks its fact.
-create function pg_temp.fact_at(p_number integer) returns text language sql as $$
-  select private.orientation_choose_fact(r.event_id,r.id,s.tally_id,s.right_count)->>'kind'
-    from private.orientation_rounds r join private.orientation_round_stats s on s.round_id=r.id
-    where r.event_id=(select event_id from fixture) and r.number=p_number;
-$$;
-create function pg_temp.store_fact(p_number integer,p_kind text) returns void language sql as $$
-  update private.orientation_round_stats s set facts=jsonb_build_array(jsonb_build_object('kind',p_kind,'text','Earlier fact')),
-    fact_context=jsonb_build_object('kind',p_kind)
-    from private.orientation_rounds r where r.id=s.round_id and r.event_id=(select event_id from fixture) and r.number=p_number;
-$$;
-create temporary table question_12 as select pg_temp.fact_at(12) as kind;
-select isnt((select kind from question_12),null::text,'question 12 has a fact to choose');
-select pg_temp.store_fact(11,(select kind from question_12));
-select is(pg_temp.fact_at(12),(select kind from question_12),'previous-fact lookup ignores a stale fact at question 11');
-select pg_temp.store_fact(8,(select kind from question_12));
-select ok(pg_temp.fact_at(12) is not null and pg_temp.fact_at(12)<>(select kind from question_12),
-  'previous-fact lookup uses question 8, so question 12 picks another kind');
 select pg_temp.finalize();
 select results_eq($query$
   select (x.value->>'playerId')::uuid,(x.value->>'movement')::integer
     from private.orientation_events e cross join lateral jsonb_array_elements(e.final_top) x(value)
     where e.id=(select event_id from fixture) order by 1$query$,
   $query$select f.player_id,s.position-f.position from private.orientation_final_scores f
-    join private.orientation_rounds r on r.event_id=f.event_id and r.number=10 and not r.voided
+    join private.orientation_rounds r on r.event_id=f.event_id and r.number=8 and not r.voided
     join private.orientation_round_stats rs on rs.round_id=r.id
     join private.orientation_tally_scores s on s.tally_id=rs.tally_id and s.player_id=f.player_id
-    where f.event_id=(select event_id from fixture) order by 1$query$,'final_top movement uses question 10');
+    where f.event_id=(select event_id from fixture) order by 1$query$,'final_top movement uses question 8');
 select is(pg_temp.room(false)->'gameStats','[]'::jsonb,'a populated cache is withheld when finalized_at is null');
 select is(pg_temp.room()->'gameStats',pg_temp.public_stats(),'a finalized room returns the stored public cache');
 select ok(pg_temp.room()::text not like '%"playerId"%','the entire room carries no playerId');
@@ -183,10 +166,8 @@ select is(jsonb_build_array(pg_temp.candidate('toughest'),pg_temp.candidate('fas
   jsonb_build_object('kind','toughest','number',3,'percentage',66),
   jsonb_build_object('kind','fastest','playerId',(select id from fastest_expected),'name',(select name from fastest_expected),'number',1,'seconds',1.0),
   jsonb_build_object('kind','perfect','count',2),null), 'game results have exact values, ignore wrong/voided speeds, and perfect replaces streak');
-select is(jsonb_path_query_array(pg_temp.stats(),'$[0 to 1]'),jsonb_build_array(jsonb_build_object('kind','perfect','count',2),
-  jsonb_build_object('kind','close_finish','gap',0)),'the stored finale leads with its most interesting results');
-select is(pg_temp.public_stats(),(select jsonb_agg(x.value-'playerId' order by x.ordinality)
-  from jsonb_array_elements(pg_temp.stats()) with ordinality x(value,ordinality)),'the public copy removes only playerId and keeps the order');
+select is(jsonb_build_array(pg_temp.stats(),pg_temp.public_stats()),'[[],[]]'::jsonb,
+  'the finale stores no game statistics, private or public');
 
 -- A historical run wins even if it has ended; a voided round does not break it.
 select pg_temp.setup(8,3);
@@ -207,13 +188,9 @@ select lives_ok('select pg_temp.room()','room reads do not write or recompute th
 drop trigger no_cache_write on private.orientation_events;
 select is((select jsonb_build_array(e.game_stats,e.public_game_stats,e.finalized_at) from private.orientation_events e where e.id=(select event_id from fixture)),
   (select jsonb_build_array(game_stats,public_game_stats,finalized_at) from frozen),'repeat finalization preserves both caches and their origin');
-update private.orientation_players set hidden=true where id=(pg_temp.stats()->2->>'playerId')::uuid;
-select ok(masked=named and named>0,'hiding masks every entry for that player') from (
-  select count(*) filter(where x->>'name'='Name hidden') as masked,count(*) filter(where p.hidden) as named
-    from jsonb_array_elements(pg_temp.stats()) x left join private.orientation_players p on p.id::text=x->>'playerId') y;
-select is(pg_temp.public_stats(),(select jsonb_agg(x.value-'playerId' order by x.ordinality)
-  from jsonb_array_elements(pg_temp.stats()) with ordinality x(value,ordinality)),'hiding refreshes the public copy in order');
-select is(pg_temp.room()->'gameStats',pg_temp.public_stats(),'the room immediately reads the masked public copy');
+update private.orientation_players set hidden=true where id=pg_temp.player(3);
+select is(jsonb_build_array(pg_temp.stats(),pg_temp.public_stats()),'[[],[]]'::jsonb,'hiding a player leaves the empty game statistics empty');
+select is(pg_temp.room()->'gameStats',pg_temp.public_stats(),'the room reads the stored public copy');
 
 select pg_temp.setup(6,3);
 select pg_temp.answer(w.n,q.n) from generate_series(1,4) q(n) cross join generate_series(1,3) w(n);
@@ -239,15 +216,15 @@ update private.orientation_round_stats s set players=0 from private.orientation_
   where r.id=s.round_id and r.event_id=(select event_id from fixture) and r.number=4;
 select pg_temp.finalize();
 select is(pg_temp.candidate('toughest'),jsonb_build_object('kind','toughest','number',1,'percentage',100),'a round with zero players is excluded from toughest');
-select is(pg_temp.stats()->2->>'streak','3','a run of exactly three qualifies');
+select is(pg_temp.candidate('streak')->>'streak','3','a run of exactly three qualifies');
 
 select pg_temp.setup(3,1);
 select pg_temp.answer(1,n) from generate_series(1,3) n;
 update private.orientation_players set hidden=true where id=pg_temp.player(1);
 select pg_temp.finalize();
-select is(pg_temp.stats()->1->>'name','Name hidden','a player hidden before finalization stays hidden');
-select is(pg_temp.public_stats()->1->>'name','Name hidden','the initial public cache also masks an already hidden player');
-select is(pg_temp.stats()->0,jsonb_build_object('kind','perfect','count',1),'one perfect player is counted');
+select is(jsonb_build_array(pg_temp.stats(),pg_temp.public_stats()),'[[],[]]'::jsonb,
+  'with a player hidden before finalization the finale still stores no game statistics');
+select is(pg_temp.candidate('perfect'),jsonb_build_object('kind','perfect','count',1),'one perfect player is counted');
 
 -- Reset is authenticated and must remove every old display name as well as both new caches.
 select set_config('request.jwt.claims',(select jsonb_build_object('sub',user_id,'session_id',session_id,'role','authenticated')::text from people where n=0),true);
@@ -272,13 +249,13 @@ select pg_temp.finalize();
 select is(pg_temp.stats(),'[]'::jsonb,'a quiz with no rounds does not invent a perfect player');
 select pg_temp.setup(3,1);
 select pg_temp.finalize();
-select is(pg_temp.stats(),jsonb_build_array(jsonb_build_object('kind','toughest','number',1,'percentage',0)),
+select is(private.orientation_game_stats((select event_id from fixture)),jsonb_build_array(jsonb_build_object('kind','toughest','number',1,'percentage',0)),
   'a quiz with no correct answers omits fastest, perfect and short streaks');
-select ok((select bool_and(jsonb_array_length(game_stats)<=3) from private.orientation_events where finalized_at is not null),
-  'every finalized fixture stores at most three game statistics');
+select ok((select bool_and(game_stats='[]'::jsonb and public_game_stats='[]'::jsonb) from private.orientation_events
+    where finalized_at is not null and title='Local new order check'),'every finalized fixture stores no game statistics');
 
 -- Exercise the actual host timing commands with a valid operator session and local roster.
-select pg_temp.setup(15,1);
+select pg_temp.setup(10,1);
 update private.orientation_events set phase='lobby',current_round=null,starts_at=null,prizes='["Book voucher"]' where id=(select event_id from fixture);
 delete from private.orientation_rounds where event_id=(select event_id from fixture);
 insert into private.orientation_questions(event_id,ordinal,category,spare,prompt,options,correct)
@@ -299,29 +276,28 @@ select is((select r.opens_at from private.orientation_events e join private.orie
 select is((select starts_at-started_at from private.orientation_events where id=(select event_id from fixture)),interval '5 seconds','the start countdown is five seconds');
 select pg_temp.command('skip','skip-countdown');
 select ok(after_at<(result->>'startsAt')::timestamptz,'the countdown skip runs before starts_at') from commands where action='skip-countdown';
-select ok((result->>'opensAt')::timestamptz between before_at+interval '5 seconds' and after_at+interval '5 seconds'
-    and (result->>'opensAt')::timestamptz>(result->>'startsAt')::timestamptz,
-  'a skip during the five-second countdown opens the spare five seconds after the skip, after starts_at') from commands where action='skip-countdown';
--- Advance beyond the countdown without sleeping; later commands keep their five-second lead-in.
+select ok((result->>'opensAt')::timestamptz=(result->>'startsAt')::timestamptz and after_at+interval '3 seconds'<(result->>'startsAt')::timestamptz,
+  'a skip early in the five-second countdown opens the spare when the countdown ends') from commands where action='skip-countdown';
+-- Advance beyond the countdown without sleeping; later commands keep their three-second lead-in.
 update private.orientation_events set starts_at=clock_timestamp()-interval '1 minute' where id=(select event_id from fixture);
 select pg_temp.command('skip','skip-after-countdown');
-select ok((result->>'opensAt')::timestamptz between before_at+interval '5 seconds' and after_at+interval '5 seconds',
-  'a skip after the countdown opens its spare five seconds after the command') from commands where action='skip-after-countdown';
+select ok((result->>'opensAt')::timestamptz between before_at+interval '3 seconds' and after_at+interval '3 seconds',
+  'a skip after the countdown opens its spare three seconds after the command') from commands where action='skip-after-countdown';
 with moment as (select clock_timestamp() as at) update private.orientation_rounds r set opens_at=moment.at-interval '16 seconds',
   closes_at=moment.at-interval '1 second' from moment where r.id=(select current_round from private.orientation_events where id=(select event_id from fixture));
 select is(public.orientation_host_command((select event_id from fixture),'next',(select current_round from private.orientation_events where id=(select event_id from fixture)))->>'status',
-  'answer-shown','next still requires the six-second answer reveal');
+  'answer-shown','next still requires the four-second answer reveal');
 with moment as (select clock_timestamp() as at) update private.orientation_rounds r set opens_at=moment.at-interval '22 seconds',
   closes_at=moment.at-interval '7 seconds' from moment where r.id=(select current_round from private.orientation_events where id=(select event_id from fixture));
 select pg_temp.command('next');
-select ok((result->>'opensAt')::timestamptz between before_at+interval '5 seconds' and after_at+interval '5 seconds',
-  'next opens its question five seconds after the command') from commands where action='next';
-select is((result->>'closesAt')::timestamptz-(result->>'opensAt')::timestamptz,interval '15 seconds',
-  action || ' keeps a fifteen-second answering window') from commands order by before_at;
-with moment as (select clock_timestamp() as at) update private.orientation_rounds r set number=15,opens_at=moment.at-interval '16 seconds',
+select ok((result->>'opensAt')::timestamptz between before_at+interval '3 seconds' and after_at+interval '3 seconds',
+  'next opens its question three seconds after the command') from commands where action='next';
+select is((result->>'closesAt')::timestamptz-(result->>'opensAt')::timestamptz,interval '12 seconds',
+  action || ' keeps a twelve-second answering window') from commands order by before_at;
+with moment as (select clock_timestamp() as at) update private.orientation_rounds r set number=10,opens_at=moment.at-interval '16 seconds',
   closes_at=moment.at-interval '1 second' from moment where r.id=(select current_round from private.orientation_events where id=(select event_id from fixture));
 select is(public.orientation_host_command((select event_id from fixture),'end',(select current_round from private.orientation_events where id=(select event_id from fixture)))->>'status',
-  'not-finished','end still requires the six-second answer reveal');
+  'not-finished','end still requires the four-second answer reveal');
 
 -- Exercise the exact preload boundary without sleeping or racing the database clock.
 create function pg_temp.room_when(p_now timestamptz) returns jsonb language sql as $$

@@ -144,7 +144,7 @@ ORIENTATION_OPERATOR_EMAIL=<an operator account on the test project> node script
 
 Keep the real question pack outside version control. The root object has `title` (up to 100 characters), `kind` (`official` or `practice`), and `questions`.
 
-Each question has `category` (`orientation`, `general`, or `campusintell`), `spare` (boolean), `prompt` (up to 240 characters), and `options`. Each of its two to four options has `text` (up to 120 characters) and `correct` (boolean). Exactly one option must be correct, and option text must be distinct. Each category needs five main questions. There must also be at least three spares, all from the general or CampusIntell categories and independent of the talks. Any unused spare can replace any main question. Main questions keep their source order; spares follow them. At most 45 questions are accepted.
+Each question has `category` (`orientation`, `general`, or `campusintell`), `spare` (boolean), `prompt` (up to 240 characters), and `options`. Each of its two to four options has `text` (up to 120 characters) and `correct` (boolean). Exactly one option must be correct, and option text must be distinct. A pack has exactly ten main questions, in any mix of categories. Spares are optional; each must be from the general or CampusIntell categories and independent of the talks. Any unused spare can replace any main question. Main questions keep their source order; spares follow them. At most 45 questions are accepted.
 
 Validate without credentials or a database:
 
