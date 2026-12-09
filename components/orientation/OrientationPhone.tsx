@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import { Users } from 'lucide-react'
-import { playerPollInterval, MESSAGES, ORIENTATION_PATH, playerStateSchema } from '@/lib/orientation/contract'
+import { playerPollInterval, MESSAGES, ORIENTATION_PATH, playerStateSchema, QUESTION_COUNT } from '@/lib/orientation/contract'
 import type { PlayerState, Rating } from '@/lib/orientation/contract'
 import { quizRequest, QuizRequestError } from '@/lib/orientation/client'
 import { optionLetter } from '@/lib/orientation/clock'
@@ -112,7 +112,7 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
       <h1 className="text-2xl font-bold">You’re in</h1><p className="break-words text-lg font-semibold">{data.me.name}</p>
       <p>Waiting for the host.</p><p className="flex items-center gap-2 text-student-text-secondary"><Users size={20} aria-hidden="true" />{data.joined} joined</p>
     </> : result ? <>
-      <p className="font-semibold text-student-text-secondary">Question {q.number} of 15</p>
+      <p className="font-semibold text-student-text-secondary">Question {q.number} of {QUESTION_COUNT}</p>
       <h1 className="text-2xl font-bold">{q.gotIt ? 'Correct' : q.selected === null ? 'No answer' : 'Not this time'}</h1>
       <p className="break-words text-lg font-semibold">{optionLetter(q.correct!)}. {q.options[q.correct!]}</p>
       <p className="text-lg">{data.me.score} correct · Position {data.me.position}</p>

@@ -46,20 +46,19 @@ test('the answer shows on its question for 3 s: the correct row, your own wrong 
   assert.match(html,/<p class="sr-only" role="status">Not this time<\/p>/)
   assert.match(html,/<span role="timer">0 s<\/span>/)
   assert.doesNotMatch(html,/You&#x27;re 12th|Up 4 places|3 right in a row|180 of 287|Tough one!|Look at the screen|Next question soon|<details|Show answer/)
-  // Stats follows: the fastest correct answer, the share who got it right and, after question 2, the fact. Nothing else.
+  // As it stands follows question 2: the standings only, with no Stats page and no fact.
   data.serverNow=data.room.serverNow=at(18000)
-  const stats=phone(data)
-  assert.match(stats,/data-look="show"/);assert.match(stats,/Fastest correct/);assert.match(stats,/Bola A\. · 1\.2 s/)
-  assert.match(stats,/>62%</);assert.match(stats,/>got it right</);assert.match(stats,/Taxation students are on a roll/)
-  assert.doesNotMatch(stats,/data-state=|Second|Third|You&#x27;re|Tough one!|Next question soon|orientation-option|180 of 287/)
+  const top=phone(data)
+  assert.match(top,/data-look="show"/);assert.match(top,/As it stands/);assert.match(top,/8 questions to go/)
+  assert.doesNotMatch(top,/Fastest correct|>62%<|got it right|Taxation students are on a roll|data-state=|Second|Third|You&#x27;re|Tough one!|Next question soon|orientation-option|180 of 287/)
 }))
-test('facts stay on the phone with either bigScreen setting',async()=>fixture(()=>{
+test('no fact shows on the phone with either bigScreen setting, and the phone keeps its own page',async()=>fixture(()=>{
   const data=game()
   for(const bigScreen of [true,false]) {
     data.room.bigScreen=bigScreen
     const html=phone(data)
-    assert.match(html,/Taxation students are on a roll/)
-    assert.doesNotMatch(html,/Look at the screen|orientation-result-position|data-mark="incorrect"/)
+    assert.match(html,/As it stands/)
+    assert.doesNotMatch(html,/Taxation students are on a roll|Look at the screen|orientation-result-position|data-mark="incorrect"/)
   }
 }))
 test('final top 10 never renders positions one to three, even if supplied by an older projection',async()=>fixture(()=>{
@@ -87,12 +86,14 @@ test('every public finale page precedes the private winner result, even with big
   data.me.collected=true;html=phone(data);assert.match(html,/Collected/);assert.doesNotMatch(html,/K7P 3XM/);assert.match(html,/lucide-circle-check/)
   data.kind=data.room.kind='practice';html=phone(data);assert.match(html,/Share my result/);assert.match(html,/Square version/)
   data.phase=data.room.phase='off';data.serverNow=data.room.serverNow=at(5000);assert.match(phone(data),/You won a prize/)
-  // Each Quiz stats item adds one 5 s page after the podium, and the private result waits for them all.
+  // Quiz stats in a reply are ignored: the prize winners follow the podium, and the private result waits only for them.
   const stats={...data,phase:'ended',room:{...data.room,phase:'ended',gameStats:[{kind:'toughest',number:7,percentage:18},{kind:'streak',name:'Tobi A.',streak:9}]}}
   const shown=ms=>{stats.serverNow=stats.room.serverNow=at(ms);return phone(stats)}
-  html=shown(12000);assert.match(html,/Quiz stats · 1 of 2/);assert.match(html,/Toughest question/);assert.match(html,/>18%</);assert.match(html,/got question 7 right/)
-  html=shown(17000);assert.match(html,/Quiz stats · 2 of 2/);assert.match(html,/Longest run/);assert.match(html,/right in a row, by Tobi A\./)
-  assert.match(shown(22000),/Prize winners/);assert.doesNotMatch(shown(31999),/You won a prize/);assert.match(shown(32000),/You won a prize/)
+  for(const ms of [12000,17000,21999]) {
+    html=shown(ms);assert.match(html,/Prize winners/,`${ms} ms`)
+    assert.doesNotMatch(html,/Quiz stats|Toughest question|Longest run|You won a prize/,`${ms} ms`)
+  }
+  assert.match(shown(22000),/You won a prize/)
 }))
 test('practice players get both share buttons on their own final result after the finale',async()=>fixture(()=>{
   const data=game({kind:'practice',phase:'ended'});data.room.kind='practice';data.room.phase='ended';data.room.finalizedAt=at(0)
@@ -105,7 +106,7 @@ test('practice players get both share buttons on their own final result after th
 }))
 test('result-image text contains no other names',()=>{
   const { resultLines }=require('../../lib/orientation/share.ts')
-  assert.deepEqual(resultLines({position:12,total:287,correct:11,winner:false,otherName:'Bola'}),['I just competed in the','CampusIntell','Orientation Quiz','12th','out of 287 players','11 of 15 correct','campusintell.com'])
+  assert.deepEqual(resultLines({position:12,total:287,correct:9,winner:false,otherName:'Bola'}),['I just competed in the','CampusIntell','Orientation Quiz','12th','out of 287 players','9 of 10 correct','campusintell.com'])
 })
 
 test('switching off before finalization gives a neutral exit instead of a final position',async()=>fixture(()=>{
@@ -231,31 +232,29 @@ test('right and missed answers mark only the correct row and your own pick; the 
 }))
 test('top cards show the remaining questions and keep the podium hidden',async()=>fixture(()=>{
   const {RoomTop}=require('./RoomCards.tsx'), data=game()
-  for(const number of [5,10,15]) {
+  for(const number of [2,4,6,8,10]) {
     data.room.question.number=number
-    const html=renderToStaticMarkup(React.createElement(RoomTop,{room:data.room,final:number===15}))
-    assert.ok(html.includes(number===15?'Just off the podium':'As it stands'))
-    assert.ok(html.includes(number===15?'The top 3 are next':`${15-number} questions to go`))
+    const html=renderToStaticMarkup(React.createElement(RoomTop,{room:data.room,final:number===10}))
+    assert.ok(html.includes(number===10?'Just off the podium':'As it stands'))
+    assert.ok(html.includes(number===10?'The top 3 are next':`${10-number} questions to go`))
   }
 }))
-test('all fact kinds share their heading on the phone Stats page, the laptop and the hall; legacy text has none',async()=>fixture(()=>{
+test('no fact of any kind shows on the phone, the laptop or the hall after any question; the lobby line stays',async()=>fixture(()=>{
   const load=Module._load
   Module._load=function(name,...args){if(name==='next/image')return {__esModule:true,default:({priority,...props})=>React.createElement('img',props)};return load.call(this,name,...args)}
   try {
-    const {RoomStats}=require('./RoomCards.tsx'),{OnPhonesNow}=require('./OnPhonesNow.tsx'),{PresentationView}=require('./PresentationView.tsx')
+    const {OnPhonesNow}=require('./OnPhonesNow.tsx'),{PresentationView}=require('./PresentationView.tsx')
     const headings={toughest:'Quite tough!',perfect:'Still perfect',close:'Neck and neck',climber:'Big climb',streak:'On a roll',fastest:'Lightning fast',trend_up:'Warming up',trend_down:'Getting tougher',stakes:'All to play for',new_leader:'A new leader!',only_one:'One of a kind',clean_sweep:'Everyone got it!',popular_wrong:'A popular pick'}
     const data=game()
-    for(const [kind,heading]of Object.entries(headings)) {
-      const room={...data.room,facts:[{kind,text:'The chosen fact'},{kind:'stakes',text:'Must stay hidden'}]}
-      for(const element of [React.createElement(RoomStats,{room}),React.createElement(OnPhonesNow,{room,now:t+18000,origin:'',joinAddress:'/orientation'}),React.createElement(PresentationView,{room,now:t+18000,joinUrl:''})]) {
-        const html=renderToStaticMarkup(element);assert.ok(html.includes(heading),kind);assert.match(html,/The chosen fact/);assert.doesNotMatch(html,/Must stay hidden/)
+    for(let number=1;number<=10;number++) for(const [kind,heading] of [...Object.entries(headings),[null,null]]) {
+      const room={...data.room,serverNow:at(18000),question:{...data.room.question,number},facts:[{kind,text:'The chosen fact'}]}
+      for(const html of [phone({...data,serverNow:at(18000),question:{...data.question,number},room}),
+        renderToStaticMarkup(React.createElement(OnPhonesNow,{room,now:t+18000,origin:'',joinAddress:'/orientation'})),
+        renderToStaticMarkup(React.createElement(PresentationView,{room,now:t+18000,joinUrl:''}))]) {
+        assert.doesNotMatch(html,/The chosen fact|orientation-stats-fact|Stats for question/,`${kind}, question ${number}`)
+        if(heading) assert.ok(!html.includes(heading),`${kind}, question ${number}`)
       }
     }
-    let html=renderToStaticMarkup(React.createElement(RoomStats,{room:{...data.room,facts:[{kind:null,text:'Legacy wording'}]}}))
-    assert.match(html,/Legacy wording/);assert.doesNotMatch(html,/<h[12]/)
-    html=renderToStaticMarkup(React.createElement(RoomStats,{room:{...data.room,facts:[]}}));assert.doesNotMatch(html,/orientation-stats-fact/)
-    // Standings pages never carry a Stats fact.
-    html=renderToStaticMarkup(React.createElement(RoomStats,{room:{...data.room,question:{...data.room.question,number:6}}}));assert.doesNotMatch(html,/Taxation students|orientation-stats-fact/)
     const lobby=renderToStaticMarkup(React.createElement(PresentationView,{room:{...data.room,phase:'lobby'},now:t,joinUrl:'https://campusintell.com/orientation'}))
     assert.match(lobby,/Open CampusIntell\. The quiz is the first card on your Dashboard\./);assert.doesNotMatch(lobby,/>campusintell.com\/orientation</)
   } finally {Module._load=load}
@@ -315,18 +314,18 @@ test('the operator timer and the main button count down to the same unlock throu
       if(timer===null) assert.doesNotMatch(html,/role="timer"/,label); else assert.ok(html.includes(`<span role="timer">${timer}</span>`),`${label}: ${timer}`)
     }
     const data=game(), question=changes=>({...data.room,question:{...data.room.question,...changes}})
-    // Question 2: the answer shows for 3 s, then Stats for 4 s; one countdown runs through both.
-    for(const [ms,label,timer] of [[1000,'Waiting for answers · 14 s','14 s'],[15000,'Answer shown · 7 s','7 s'],[17500,'Answer shown · 5 s','5 s'],
-      [18000,'Stats · 4 s','4 s'],[21001,'Stats · 1 s','1 s'],[22000,'Next question (3 of 15)',null]]) shows(render(data.room,t+ms),label,timer)
-    assert.match(render(data.room,t+18000),/<strong>Stats for question 2<\/strong>/)
-    shows(render(question({correct:null}),t+21000),'Answer shown · 1 s','1 s');shows(render(question({correct:null}),t+22000),'Answer shown',null)
-    shows(render(question({number:5}),t+18000),'As it stands · 6 s','6 s');shows(render(question({number:5}),t+24000),'Next question (6 of 15)',null)
-    // Question 3 has no page after it: the answer stays, and one countdown runs to the server's gate 6 s after the close.
-    for(const [ms,label,timer] of [[15000,'Answer shown · 6 s','6 s'],[18000,'Answer shown · 3 s','3 s'],[20001,'Answer shown · 1 s','1 s'],
-      [21000,'Next question (4 of 15)',null]]) shows(render(question({number:3}),t+ms),label,timer)
-    assert.match(render(question({number:3}),t+20000),/<strong>Answer for question 3<\/strong>/)
-    shows(render(question({number:15}),t+18000),'Just off the podium · 5 s','5 s');shows(render(question({number:15}),t+23000),'End quiz',null)
-    assert.match(render(question({number:15}),t+18000),/<strong>Just off the podium<\/strong>/)
+    // Question 2: the answer shows for 3 s, then As it stands for 5 s; one countdown runs through both.
+    for(const [ms,label,timer] of [[1000,'Waiting for answers · 14 s','14 s'],[15000,'Answer shown · 8 s','8 s'],[17500,'Answer shown · 6 s','6 s'],
+      [18000,'As it stands · 5 s','5 s'],[22001,'As it stands · 1 s','1 s'],[23000,'Next question (3 of 10)',null]]) shows(render(data.room,t+ms),label,timer)
+    assert.match(render(data.room,t+18000),/<strong>As it stands<\/strong>/)
+    shows(render(question({correct:null}),t+22000),'Answer shown · 1 s','1 s');shows(render(question({correct:null}),t+23000),'Answer shown',null)
+    shows(render(question({number:4}),t+18000),'As it stands · 5 s','5 s');shows(render(question({number:4}),t+23000),'Next question (5 of 10)',null)
+    // Question 3 has no page after it: the answer stays, and one countdown runs to the server's gate 4 s after the close.
+    for(const [ms,label,timer] of [[15000,'Answer shown · 4 s','4 s'],[17500,'Answer shown · 2 s','2 s'],[18001,'Answer shown · 1 s','1 s'],
+      [19000,'Next question (4 of 10)',null]]) shows(render(question({number:3}),t+ms),label,timer)
+    assert.match(render(question({number:3}),t+18000),/<strong>Answer for question 3<\/strong>/)
+    shows(render(question({number:10}),t+18000),'Just off the podium · 5 s','5 s');shows(render(question({number:10}),t+23000),'End quiz',null)
+    assert.match(render(question({number:10}),t+18000),/<strong>Just off the podium<\/strong>/)
   } finally {Module._load=load}
 }))
 test('the phone sound button names its action in visible text and is absent when no sound can follow',async()=>fixture(()=>{
@@ -347,11 +346,11 @@ test('the phone sound button names its action in visible text and is absent when
 }))
 
 test('standings animate from previous positions with one CSS offset and pin only a player outside the top ten',async()=>fixture(()=>{
-  const data=game();data.question.number=data.room.question.number=5
+  const data=game();data.question.number=data.room.question.number=4
   data.me.position=34;data.personal.movement=6
   data.room.top=[{name:'A',position:1,score:5,movement:1},{name:'B',position:2,score:4,movement:1},{name:'C',position:3,score:4,movement:-2},{name:'D',position:4,score:3,movement:10}]
   let html=phone(data)
-  assert.match(html,/As it stands/);assert.match(html,/10 questions to go/)
+  assert.match(html,/As it stands/);assert.match(html,/6 questions to go/)
   const offsets=[...html.matchAll(/style="--orientation-row-from:([^"]+)"/g)].map(match=>match[1])
   assert.deepEqual(offsets,['50px','50px','-100px','50px'])
   assert.match(html,/data-new="true"/);assert.match(html,/orientation-pinned-player/);assert.match(html,/aria-label="Up 6"/)
@@ -359,7 +358,7 @@ test('standings animate from previous positions with one CSS offset and pin only
   data.me.position=4;data.room.top[3].isMe=true;data.room.top[3].name=data.me.name
   html=phone(data);assert.doesNotMatch(html,/orientation-pinned-player/);assert.match(html,/data-me="true"/)
   data.room.bigScreen=true;assert.doesNotMatch(phone(data),/Look at the screen/)
-  data.question.number=data.room.question.number=15;assert.doesNotMatch(phone(data),/Look at the screen|Next question soon/)
+  data.question.number=data.room.question.number=10;assert.doesNotMatch(phone(data),/Look at the screen|Next question soon/)
   const css=fs.readFileSync('styles/orientation-phone.css','utf8')
   assert.match(css,/650ms cubic-bezier\(\.2,0,0,1\) 400ms backwards/)
   assert.match(css,/200ms ease-out 1050ms backwards/)
@@ -372,7 +371,7 @@ test('the lobby alone offers the sound test when available; answer tiles use let
   data.phase=data.room.phase='lobby'
   const lobby=render()
   assert.match(lobby,/Test sound/);assert.match(lobby,/Volume up, silent mode off\./);assert.match(lobby,/How it works/);assert.match(lobby,/Waiting for the host/)
-  for(const rule of ['There are 15 questions, with 15 seconds for each.','Your first answer is final.','The highest score wins. Ties go to the fastest player.','Prizes go to the top players.']) assert.ok(lobby.includes(rule),rule)
+  for(const rule of ['There are 10 questions, with 12 seconds for each.','Your first answer is final.','The highest score wins. Ties go to the fastest player.','Prizes go to the top players.']) assert.ok(lobby.includes(rule),rule)
   assert.doesNotMatch(render(false),/Test sound/)
   data.phase=data.room.phase='live';assert.doesNotMatch(render(),/Test sound/)
   const {QuestionTiles}=require('./QuestionTiles.tsx')

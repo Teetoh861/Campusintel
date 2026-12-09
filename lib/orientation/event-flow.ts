@@ -1,13 +1,13 @@
-import { ANSWER_REVEAL_MS, DEPARTMENTS_ENABLED, DEPARTMENT_MS, GAME_STAT_MS, NEXT_GATE_MS, PODIUM_STEP_MS, QUESTION_COUNT, RATING_OPENS_MS, WINNERS_PAGE_MS } from './contract'
+import { ANSWER_REVEAL_MS, DEPARTMENTS_ENABLED, DEPARTMENT_MS, GAME_STATS_ENABLED, GAME_STAT_MS, NEXT_GATE_MS, PODIUM_STEP_MS, QUESTION_COUNT, RATING_OPENS_MS, WINNERS_PAGE_MS } from './contract'
 import type { GameStat, HostState, Room } from './contract'
 
-/** Stats follows these questions, with the room's fact when it has one. */
-export const STATS_QUESTIONS = [2,8,12]
+/** Stats would follow these questions, with the room's fact when it has one. None does: no Stats page and no fact. */
+export const STATS_QUESTIONS: number[] = []
 export const FACT_QUESTIONS = STATS_QUESTIONS
 /** As it stands follows these questions and Just off the podium follows the last. After every other question the answer stays until Next. */
-export const TOP_QUESTIONS = [5,10]
+export const TOP_QUESTIONS = [2,4,6,8]
 export const STATS_HOLD_MS = 4_000
-export const TOP_HOLD_MS = 6_000
+export const TOP_HOLD_MS = 5_000
 export const FINAL_TOP_HOLD_MS = 5_000
 export type EventStage = 'draft'|'lobby'|'start'|'ready'|'answering'|'answer'|'stats'|'top'|'final-top'|'draw'|'third'|'second'|'first'|'game-stat'|'departments'|'winners'|'off'
 export type FinaleStage = Extract<EventStage,'third'|'second'|'first'|'game-stat'|'departments'|'winners'>
@@ -27,7 +27,8 @@ export function timeline(room: Room): Timeline {
   }
   return value
 }
-export function gameStatsOf(room: Room): GameStat[] { return room.gameStats ?? [] }
+/** The finale's Quiz stats: none while they are switched off, whatever the reply carries. */
+export function gameStatsOf(room: Room): GameStat[] { return GAME_STATS_ENABLED ? room.gameStats ?? [] : [] }
 /** The page after this question, or null when its answer stays on screen until Next. */
 export function pageAfter(number: number): Page|null {
   return number >= QUESTION_COUNT ? 'final-top' : TOP_QUESTIONS.includes(number) ? 'top' : STATS_QUESTIONS.includes(number) ? 'stats' : null
@@ -69,7 +70,7 @@ export function eventStage(room: Room, now: number): EventStage {
 export function displayHold(room: Room): number {
   return room.question ? holdAfter(room.question.number) : 0
 }
-/** When Next unlocks (or the laptop ends the quiz after 15): the actual close, the answer on the question, then any page hold. */
+/** When Next unlocks (or the laptop ends the quiz after the last question): the actual close, the answer on the question, then any page hold. */
 export function nextUnlockAt(room: Room): number|null {
   const closesAt = timeline(room).closesAt
   return room.phase === 'live' && room.question && closesAt !== null ? closesAt + unlockAfter(room.question.number) : null
@@ -97,7 +98,7 @@ export function nextControl(room: Room, now: number): { action: 'lobby'|'start'|
     ? { action:'end',label:'End quiz',disabled:false }
     : { action:'next',label:`Next question (${q.number+1} of ${QUESTION_COUNT})`,disabled:false }
 }
-/** After question 15 nothing is pressed: the laptop sends End once the final standings hold ends, and Draw when the room asks for one. */
+/** After the last question nothing is pressed: the laptop sends End once the final standings hold ends, and Draw when the room asks for one. */
 export function finishAction(room: Room, now: number): 'end'|'draw'|null {
   const control=nextControl(room,now)
   return (control.action==='end' || control.action==='draw') && !control.disabled ? control.action : null

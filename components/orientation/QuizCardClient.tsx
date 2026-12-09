@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
-import { QUIZ_CARD_ID } from '@/lib/orientation/contract'
+import { QUESTION_COUNT, QUIZ_CARD_ID } from '@/lib/orientation/contract'
 import { useQuizNotice } from './QuizNoticeProvider'
 import { PrizeCollectionDialog } from './PrizeCollectionDialog'
 import { quizButton, quizInput } from './parts'
@@ -34,7 +34,7 @@ export function QuizCardClient() {
     <div className="grid min-w-0 gap-3">
       {data.status === 'open' && <p className="text-sm font-bold text-student-primary">Open now</p>}
       <h2 id="orientation-card-title" className="break-words text-[22px] font-extrabold leading-[1.2] tracking-[-0.02em] text-student-primary">{title}</h2>
-      {data.status === 'open' && <p className="text-[15px] leading-[1.45] text-student-text-secondary">15 questions. Get the PIN from the MC.</p>}
+      {data.status === 'open' && <p className="text-[15px] leading-[1.45] text-student-text-secondary">{`${QUESTION_COUNT} questions. Get the PIN from the MC.`}</p>}
     </div>
     <div className="grid min-w-0 gap-3">
       {data.status === 'open' && <form className="grid gap-3 tablet:grid-cols-[auto_auto] tablet:justify-start tablet:items-end" onSubmit={event => {

@@ -149,7 +149,7 @@ test('owner, 6 Dec 2026: the Dashboard quiz card follows the approved card desig
   const html = renderToStaticMarkup(React.createElement(QuizCardClient))
   // The design (orientation-design/Main.dc.html): a white card with a 20px inset, 16px corners and 12px between its lines.
   has(classes(html, /<section[^>]* class="([^"]*)"/), ['grid','gap-3','rounded-2xl','border','border-student-border','bg-student-surface','p-5'], 'card')
-  assert.match(html, /<div class="grid min-w-0 gap-3"><p class="text-sm font-bold text-student-primary">Open now<\/p><h2 id="orientation-card-title" class="([^"]*)">Orientation quiz<\/h2><p class="text-\[15px\] leading-\[1\.45\] text-student-text-secondary">15 questions\. Get the PIN from the MC\.<\/p><\/div>/)
+  assert.match(html, /<div class="grid min-w-0 gap-3"><p class="text-sm font-bold text-student-primary">Open now<\/p><h2 id="orientation-card-title" class="([^"]*)">Orientation quiz<\/h2><p class="text-\[15px\] leading-\[1\.45\] text-student-text-secondary">10 questions\. Get the PIN from the MC\.<\/p><\/div>/)
   has(classes(html, /<h2[^>]* class="([^"]*)"/), ['text-[22px]','font-extrabold','leading-[1.2]','tracking-[-0.02em]','text-student-primary'], 'title')
   has(classes(html, /<label class="([^"]*)"/), ['mt-1','grid','gap-1.5','text-sm','font-bold'], 'Game PIN label')
   has(classes(html, /<input[^>]* class="([^"]*)"/), ['!min-h-[52px]','!px-3.5','!text-[22px]','font-extrabold','tracking-[.16em]','rounded-ci-btn'], 'PIN box')
