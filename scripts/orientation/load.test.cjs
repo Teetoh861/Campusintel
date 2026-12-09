@@ -146,7 +146,7 @@ test('percentiles, answer timing and options', () => {
 
 test('the load-test pack is a valid practice pack and identical every run, so its event is reused', () => {
   const pack = validatePack(loadPack())
-  assert.equal(pack.kind, 'practice'); assert.equal(pack.questions.length, 18)
+  assert.equal(pack.kind, 'practice'); assert.equal(pack.questions.length, 13)
   assert.deepEqual(loadPack(), loadPack())
 })
 

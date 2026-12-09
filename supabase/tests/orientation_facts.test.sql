@@ -230,16 +230,16 @@ update private.orientation_round_stats set facts = '[]',fact_context = '{}' wher
 update private.orientation_tally_scores set score = 4 where tally_id = (select tally_id from fixture) and player_id = pg_temp.player(1);
 select is(pg_temp.chosen(),null::jsonb,'an empty facts round does not cause the last shown kind to repeat');
 
--- Exercise the real once-only write path and the unchanged projection's stored read path, at Stats question 8.
+-- Exercise the real once-only write path and the unchanged projection's stored read path, at question 8, which
+-- has no fact since 20261209090000.
 select pg_temp.setup(8);
 delete from private.orientation_round_stats where round_id = (select round_id from fixture);
 update private.orientation_tallies set event_stats_ready = false where id = (select tally_id from fixture);
 select private.orientation_store_event_stats(event_id,round_id,tally_id) from fixture;
 select ok((select jsonb_array_length(facts) <= 1 and facts = public_facts from private.orientation_round_stats
   where round_id = (select round_id from fixture)),'the write path stores at most one fact and the same public cache');
-select ok((select bool_and((select array_agg(key order by key) from jsonb_object_keys(f.value) key) = array['kind','text'])
-  from private.orientation_round_stats s cross join lateral jsonb_array_elements(s.public_facts) f(value)
-  where s.round_id = (select round_id from fixture)),'public facts expose exactly kind and text');
+select is((select jsonb_build_array(facts,public_facts,fact_context) from private.orientation_round_stats
+  where round_id = (select round_id from fixture)),'[[],[],{}]'::jsonb,'the write path stores no fact, even at question 8');
 create temporary table original as select to_jsonb(s) as snapshot from private.orientation_round_stats s where round_id = (select round_id from fixture);
 select private.orientation_store_event_stats(event_id,round_id,tally_id) from fixture;
 select is((select to_jsonb(s) from private.orientation_round_stats s where round_id = (select round_id from fixture)),

@@ -6,7 +6,11 @@ select no_plan();
 
 -- The close and the finale change only in their fact and game-statistics blocks. The quicker pacing
 -- (20261208100000) changed only their facts cadence and standings baselines; those lines are put back first.
-select is(md5(replace(replace(replace((select prosrc from pg_proc where oid='private.orientation_store_event_stats(uuid,uuid,bigint)'::regprocedure),
+-- Before those, the ten-question quiz (20261209090000): the standings baselines again, the fact step turned off
+-- and no game statistics.
+select is(md5(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid='private.orientation_store_event_stats(uuid,uuid,bigint)'::regprocedure),
+  $ten_top$    and number = ((r.number - 1) / 2) * 2$ten_top$,$pacing_top$    and number = ((r.number - 1) / 5) * 5$pacing_top$),
+  $ten_fact$  if false then$ten_fact$,$pacing_fact$  if r.number in (2,8,12) then$pacing_fact$),
   $pacing_top$    and number = ((r.number - 1) / 5) * 5$pacing_top$,$varied_top$    and number = ((r.number - 1) / 3) * 3$varied_top$),
   $pacing_fact$  if r.number in (2,8,12) then$pacing_fact$,$varied_fact$  if r.number in (1,2,4,5,7,8,10,11,13,14) then$varied_fact$),$new_fact_1$
   -- A failed fact leaves this question without one; its results and standings are stored as always.
@@ -31,7 +35,9 @@ $new_fact_1$,$old_fact_1$
   end if;
 $old_fact_1$)),
   '63fbf36fc390728d91028de14209d11d','the close changes only its fact block: with the old block back it is today''s function byte for byte');
-select is(md5(replace(replace(replace((select prosrc from pg_proc where oid='private.orientation_finalize(uuid,boolean)'::regprocedure),
+select is(md5(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid='private.orientation_finalize(uuid,boolean)'::regprocedure),
+  $ten_final$r.number = 8 and not r.voided$ten_final$,$pacing_final$r.number = 10 and not r.voided$pacing_final$),
+  $ten_stats$    v_game_stats := jsonb_build_array();$ten_stats$,$pacing_stats$    v_game_stats := private.orientation_game_stats(p_event);$pacing_stats$),
   $pacing_final$r.number = 10 and not r.voided$pacing_final$,$varied_final$r.number = 12 and not r.voided$varied_final$),$new_stats_1$    select * from ranked order by position,player_id limit 10
   )
 $new_stats_1$,$old_stats_1$    select * from ranked order by position,player_id limit 10
@@ -645,13 +651,13 @@ select is(pg_temp.candidates(),jsonb_build_array(
     jsonb_build_object('kind','easiest','number',1,'percentage',100),
     jsonb_build_object('kind','answers','count',12)),
   'every result that applies, once each: equal toughest questions keep the earlier one and percentages round down');
-select is(pg_temp.stats(),jsonb_build_array(
+select is(private.orientation_game_stats((select event_id from game)),jsonb_build_array(
     jsonb_build_object('kind','perfect','count',2),
     jsonb_build_object('kind','close_finish','gap',0),
     jsonb_build_object('kind','fastest','playerId',pg_temp.gplayer(1),'name','Player 1 Local','number',1,'seconds',1.2)),
-  'the finale stores the three most interesting results, most interesting first');
-select is(pg_temp.public_stats(),pg_temp.without_ids(pg_temp.stats()),'the public copy drops only playerId and keeps the order');
-select is(private.orientation_game_stats((select event_id from game)),pg_temp.stats(),'the pick is the same when worked out again');
+  'the game statistics helper picks the three most interesting results, most interesting first');
+select is(jsonb_build_array(pg_temp.stats(),pg_temp.public_stats()),'[[],[]]'::jsonb,
+  'the finale stores none of them (20261209090000), private or public');
 select is(private.orientation_game_stats((select event_id from game)),private.orientation_game_stats((select event_id from game)),
   'the pick is the same every time');
 
@@ -667,16 +673,14 @@ select is(pg_temp.candidates(),jsonb_build_array(
     jsonb_build_object('kind','easiest','number',2,'percentage',75),
     jsonb_build_object('kind','answers','count',12)),
   'climb counts from the lowest standing, quickest needs half right, and skipped answers count for nothing');
-select is(pg_temp.stats(),jsonb_build_array(
+select is(private.orientation_game_stats((select event_id from game)),jsonb_build_array(
     jsonb_build_object('kind','climb','playerId',pg_temp.gplayer(4),'name','Player 4 Local','places',3),
     jsonb_build_object('kind','close_finish','gap',1),
     jsonb_build_object('kind','fastest','playerId',pg_temp.gplayer(4),'name','Player 4 Local','number',3,'seconds',1.0)),
-  'a big climb leads the finale');
+  'a big climb leads the helper''s pick');
 create temporary table normal_finale as select pg_temp.results() as results;
 update private.orientation_players set hidden = true where id = pg_temp.gplayer(4);
-select is((select jsonb_agg(x->>'name') from jsonb_array_elements(pg_temp.stats()) x where x ? 'playerId'),'["Name hidden","Name hidden"]'::jsonb,
-  'hiding a player masks both of their finale results');
-select is(pg_temp.public_stats(),pg_temp.without_ids(pg_temp.stats()),'hiding refreshes the public copy in order');
+select is(jsonb_build_array(pg_temp.stats(),pg_temp.public_stats()),'[[],[]]'::jsonb,'hiding a player leaves the finale without game statistics');
 
 -- Thresholds and ties for each result.
 select pg_temp.game(2,4);
@@ -723,11 +727,11 @@ select is(pg_temp.candidate('perfect'),jsonb_build_object('kind','perfect','coun
 select pg_temp.game(2,2);
 select pg_temp.play(n,q,1) from generate_series(1,2) n cross join generate_series(1,2) q;
 select pg_temp.end_game();
-select is(pg_temp.stats(),jsonb_build_array(jsonb_build_object('kind','toughest','number',1,'percentage',0),
+select is(private.orientation_game_stats((select event_id from game)),jsonb_build_array(jsonb_build_object('kind','toughest','number',1,'percentage',0),
     jsonb_build_object('kind','answers','count',4)),
-  'with no right answers only the toughest question and the answer count apply, so the finale shows two');
+  'with no right answers only the toughest question and the answer count apply, so the helper picks two');
 
--- A full quiz with real answers: 20 players, 15 questions, answers from a fixed hash.
+-- A long game with real answers: 20 players, 15 rounds (more than a quiz has now), answers from a fixed hash.
 create function pg_temp.h(i integer,n integer,tag text) returns float8 language sql immutable as $$
   select ('x' || substr(md5(i || ':' || n || ':' || tag),1,8))::bit(32)::bigint / 4294967296.0;
 $$;
@@ -744,33 +748,17 @@ insert into private.orientation_answers(event_id,round_id,player_id,option,accep
   join private.orientation_players p on p.event_id = r.event_id join people w on w.user_id = p.user_id
   where r.event_id = (select event_id from game) and pg_temp.h(w.n,r.number,'a') >= 0.05;
 select pg_temp.close_all();
-create temporary table quiz_facts as
-  select r.number,s.facts,s.public_facts,s.fact_context,row_number() over(order by r.number) as ordinal
-  from private.orientation_round_stats s join private.orientation_rounds r on r.id = s.round_id
-  where r.event_id = (select event_id from game) and s.facts <> '[]'::jsonb;
-select is((select array_agg(number order by number) from quiz_facts),array[2,8,12],
-  'real answers give a fact after questions 2, 8 and 12 and none after any other');
-select ok(bool_and(facts = public_facts and facts = jsonb_build_array(jsonb_build_object('kind',fact_context->>'kind',
-    'text',private.orientation_fact_text(fact_context))) and facts->0->>'text' <> ''),
-  'each stored sentence is its stored pick rendered, and the public copy matches') from quiz_facts;
-select ok(bool_and(fact_context->>'sentence' in ('1','2','3')),'each fact stores its sentence') from quiz_facts;
-select ok(bool_and(not exists(select 1 from quiz_facts o where o.ordinal between n.ordinal - 3 and n.ordinal - 1
-    and o.fact_context->>'kind' = n.fact_context->>'kind')),'no kind repeats within 3 facts') from quiz_facts n;
-select ok(bool_and(n.fact_context->>'kind' = 'stakes' or not exists(select 1 from quiz_facts o where o.ordinal between n.ordinal - 2 and n.ordinal - 1
-    and o.fact_context->>'playerId' = n.fact_context->>'playerId')),'no person is named twice within 2 facts') from quiz_facts n;
-select ok(bool_and(n.fact_context->>'sentence' = case (select o.fact_context->>'sentence' from quiz_facts o where o.ordinal < n.ordinal
-    and o.fact_context->>'kind' = n.fact_context->>'kind' order by o.ordinal desc limit 1) when '1' then '2' when '2' then '3' when '3' then '1' else '1' end),
-  'a returning kind takes its next sentence') from quiz_facts n;
-select ok(not exists(select 1 from quiz_facts where fact_context->>'kind' = 'stakes'),'the stakes is never shown: question 14 has no Stats page');
-select is((select count(distinct fact_context->>'kind') from quiz_facts),3::bigint,'the three facts of a full quiz are three different kinds');
+select is((select count(*) from private.orientation_round_stats s join private.orientation_rounds r on r.id = s.round_id
+    where r.event_id = (select event_id from game)),15::bigint,'every round stores its results');
+select is((select count(*) from private.orientation_round_stats s join private.orientation_rounds r on r.id = s.round_id
+    where r.event_id = (select event_id from game) and (s.facts <> '[]'::jsonb or s.public_facts <> '[]'::jsonb or s.fact_context <> '{}'::jsonb)),
+  0::bigint,'real answers give no fact after any question');
 select pg_temp.end_game();
-select is(jsonb_array_length(pg_temp.stats()),3,'a full quiz finale shows three results');
-select is(pg_temp.public_stats(),pg_temp.without_ids(pg_temp.stats()),'the full quiz public copy drops only playerId');
+select is(jsonb_array_length(private.orientation_game_stats((select event_id from game))),3,'the helper still picks three results for a long game');
+select is(jsonb_build_array(pg_temp.stats(),pg_temp.public_stats()),'[[],[]]'::jsonb,'the long game''s finale stores no game statistics');
 
--- Every finale in this file: at most one of each kind, three or fewer, the most interesting first, agreed fields only.
-select ok(bool_and(jsonb_array_length(e.game_stats) = least(3,(select count(*) from seen s where s.event_id = e.id))
-    and (select count(distinct x->>'kind') from jsonb_array_elements(e.game_stats) x) = jsonb_array_length(e.game_stats)),
-  'each finale shows three results, or every result when fewer apply, never two of a kind')
+-- Every finale in this file stores no game statistics; the helper's candidates: at most one of each kind, agreed fields only.
+select ok(bool_and(e.game_stats = '[]'::jsonb and e.public_game_stats = '[]'::jsonb),'every finale stores no game statistics')
   from private.orientation_events e where e.id in (select event_id from seen);
 select ok(bool_and((select count(*) from seen s where s.event_id = e.id) = (select count(distinct s.fact->>'kind') from seen s where s.event_id = e.id)),
   'each kind has at most one candidate') from private.orientation_events e where e.id in (select event_id from seen);
@@ -792,6 +780,7 @@ select ok(bool_and((not fact ? 'number' or fact->>'number' ~ '^([1-9]|1[0-5])$')
   from seen;
 
 -- Safety, last: overrides live only in this transaction. A failed fact or statistic is left out; nothing else changes.
+-- Since 20261209090000 neither step runs, so these confirm that the close and the finale are otherwise unchanged.
 create temporary table reclosed(label text,number integer,stats_before jsonb,scores_before jsonb,facts_before jsonb,
   stats_after jsonb,scores_after jsonb,facts jsonb,public_facts jsonb,fact_context jsonb,ready boolean);
 create function pg_temp.reclose(p_label text,p_number integer) returns void language plpgsql as $$
@@ -809,8 +798,8 @@ begin
     from private.orientation_round_stats s where s.round_id = rid;
 end $$;
 select lives_ok($$select pg_temp.reclose('normal',12)$$,'question 12 closes again');
-select ok(facts = facts_before and jsonb_array_length(facts) = 1 and stats_after = stats_before and scores_after = scores_before,
-  'closing question 12 again stores the same fact and results') from reclosed where label = 'normal';
+select ok(facts = facts_before and facts = '[]'::jsonb and stats_after = stats_before and scores_after = scores_before,
+  'closing question 12 again stores no fact and the same results') from reclosed where label = 'normal';
 create or replace function private.orientation_fact_text(p_fact jsonb) returns text
 language plpgsql immutable security definer set search_path = '' as $$ begin return ''; end $$;
 select lives_ok($$select pg_temp.reclose('no sentence',12)$$,'question 12 still closes when its sentence is missing');
@@ -823,8 +812,9 @@ language plpgsql stable security definer set search_path = '' as $$ begin raise 
 select lives_ok($$select pg_temp.reclose('failed fact',8)$$,'question 8 still closes when its fact fails');
 select is(jsonb_build_array(facts,public_facts,fact_context),'[[],[],{}]'::jsonb,'a failed fact leaves question 8 without one')
   from reclosed where label = 'failed fact';
-select ok(jsonb_array_length(facts_before) = 1 and stats_after = stats_before and scores_after = scores_before and ready,
-  'a failed fact leaves every other result, the standings, streaks and movement as before') from reclosed where label = 'failed fact';
+select ok(facts_before = '[]'::jsonb and stats_after = stats_before and scores_after = scores_before and ready,
+  'with the fact step off, a failing fact helper changes nothing: every result, the standings, streaks and movement are as before')
+  from reclosed where label = 'failed fact';
 create or replace function private.orientation_game_stats(p_event uuid) returns jsonb
 language plpgsql stable security definer set search_path = '' as $$ begin raise exception 'Local game statistics failure'; end $$;
 select pg_temp.climb_game();

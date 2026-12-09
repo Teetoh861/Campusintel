@@ -39,11 +39,11 @@ end $$;
 select pg_temp.play();
 
 select is((select count(*) from fixture),15::bigint,'all fifteen rounds store standings and stats');
-select is(jsonb_array_length(s.facts),case when f.number in (2,8,12) then 1 else 0 end,
-    'question ' || f.number || ': fact selection only on a facts screen')
+select is(jsonb_array_length(s.facts),0,
+    'question ' || f.number || ': no fact is stored (no question has a facts screen since 20261209090000)')
   from fixture f join private.orientation_round_stats s on s.round_id=f.round_id order by f.number;
-select is((select array_agg(number order by number) from fact_calls),array[2,8,12],
-  'only facts screens attempt fact selection, once each');
+select is((select count(*) from fact_calls),0::bigint,
+  'no question attempts fact selection');
 select is(s.public_facts,s.facts,'question ' || f.number || ': cached public facts match')
   from fixture f join private.orientation_round_stats s on s.round_id=f.round_id order by f.number;
 select is(jsonb_build_array(s.answered,s.right_count,s.counts,s.players),

@@ -13,8 +13,9 @@ async function main(args, { env = process.env, readPassword = readHidden, connec
   if (stat.size > 100_000) throw new Error('Question pack is too large.')
   let pack
   try { pack = validatePack(JSON.parse(fs.readFileSync(file, 'utf8'))) }
-  catch { throw new Error('Invalid pack: check categories, lengths, fifteen main questions, three general or CampusIntell spares, and one correct option per question.') }
-  if (action === 'validate') { write(`PASS: 15 main questions and ${pack.questions.length - 15} spares.\n`); return }
+  catch { throw new Error('Invalid pack: check categories, lengths, ten main questions, spares only from general or CampusIntell, and one correct option per question.') }
+  const spares = pack.questions.length - 10
+  if (action === 'validate') { write(`PASS: 10 main questions and ${spares} ${spares === 1 ? 'spare' : 'spares'}.\n`); return }
   const get = name => { const i = flags.indexOf(name); return i < 0 ? undefined : flags[i + 1] }
   const id = get('--event-id'), target = get('--url')
   if (!id || !/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(id) || !target) throw new Error('An explicit event UUID and Supabase URL are required.')

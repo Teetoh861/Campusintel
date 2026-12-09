@@ -30,7 +30,8 @@ const { readHidden } = require('./prompt.cjs')
 
 const TEST_PROJECT_REF = 'znwluaiylogqapansuht'
 const LOOPBACK = ['127.0.0.1', 'localhost', '[::1]']
-const DEFAULT_EVENT = '6f0c2a4e-9d1b-4c7a-8e35-2b7d9f1a0c64'
+// A new event for the ten-question pack: an event keeps the first pack imported into it.
+const DEFAULT_EVENT = 'ac09defd-598f-49fd-9f9d-42d85b88918e'
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 const LOAD_ACCOUNT = /^orientation-load-[0-9a-f]{8}-\d+@example\.test$/
 // What the run is doing now: named in the failure report if the run ever stops before it finishes.
@@ -145,11 +146,11 @@ function parseArgs(argv) {
   return opts
 }
 
-/** A disposable practice pack: 15 questions (5 per category) and 3 spares, the first option always correct. */
+/** A disposable practice pack: 10 main questions (mixed categories) and 3 spares, the first option always correct. */
 function loadPack() {
   const options = ['First option', 'Second option', 'Third option', 'Fourth option'].map((text, i) => ({ text, correct: i === 0 }))
   const categories = ['orientation', 'general', 'campusintell']
-  const questions = Array.from({ length: 15 }, (_, i) => ({ category: categories[Math.floor(i / 5)], spare: false,
+  const questions = Array.from({ length: 10 }, (_, i) => ({ category: categories[i % 3], spare: false,
     prompt: `Load test question ${i + 1}: choose the first option.`, options }))
   for (const category of ['general', 'general', 'campusintell']) questions.push({ category, spare: true, prompt: `Load test spare (${category}).`, options })
   return { title: 'Orientation load test', kind: 'practice', questions }
@@ -471,7 +472,7 @@ async function main(argv = process.argv.slice(2), env = process.env, { readPassw
       if (host.state?.phase !== 'live') throw new Error('the host could not start the game')
     }
     log(`started with ${joined} players`)
-    for (let number = 1; number <= 15 && !stop.signal.aborted; number++) {
+    for (let number = 1; number <= 10 && !stop.signal.aborted; number++) {
       currentStep = `question ${number}`
       // Wait for the host's own view of this question's close, plus the results pause.
       const deadline = performance.now() + 90_000
@@ -485,8 +486,8 @@ async function main(argv = process.argv.slice(2), env = process.env, { readPassw
         await sleep(250, stop.signal)
       }
       // Next and End carry the current question, so a lost reply is checked against the host's state before one retry.
-      const action = number === 15 ? 'end' : 'next'
-      const moved = () => number === 15 ? host.state?.phase === 'ended' : host.state?.number === number + 1
+      const action = number === 10 ? 'end' : 'next'
+      const moved = () => number === 10 ? host.state?.phase === 'ended' : host.state?.number === number + 1
       const reply = await host.command(action)
       if (reply?.status !== 'ok') {
         await host.poll()
@@ -529,7 +530,7 @@ async function main(argv = process.argv.slice(2), env = process.env, { readPassw
     const report = {
       target: { supabase: target.supabase.hostname, mode: opts.direct ? 'direct' : target.site.origin }, players: opts.players, joined,
       gameSeconds: Math.round((performance.now() - started) / 1000),
-      answers: { ...outcomes, everyQuestionAnswered: rows.filter(row => row.answered === 15).length },
+      answers: { ...outcomes, everyQuestionAnswered: rows.filter(row => row.answered === 10).length },
       checks: { finalResultsRead: rows.length, scoreMismatches, rankInversions, winners: host.state?.winners?.length ?? null },
       ...metrics.summary(),
     }
@@ -547,7 +548,7 @@ async function main(argv = process.argv.slice(2), env = process.env, { readPassw
 function printReport(report) {
   const lines = ['', `Players ${report.players}, joined ${report.joined}, game ${report.gameSeconds} s (${report.target.mode})`,
     `Answers: ${report.answers.locked} locked, ${report.answers.closed} too late, ${report.answers.other} failed, ${report.answers.missed} missed;` +
-      ` ${report.answers.everyQuestionAnswered} players answered all 15`,
+      ` ${report.answers.everyQuestionAnswered} players answered all 10`,
     `Checks: ${report.checks.finalResultsRead} final results read, ${report.checks.scoreMismatches} score mismatches, ${report.checks.rankInversions} rank inversions, ${report.checks.winners} winners`,
     '', 'request            count     p50 ms    p95 ms    p99 ms    max ms   errors']
   for (const [type, row] of Object.entries(report.requests)) {

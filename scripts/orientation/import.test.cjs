@@ -51,6 +51,6 @@ test('nothing is asked or sent for a refused target, a missing email or an empty
     await assert.rejects(h.run(['import', h.file, '--event-id', EVENT, '--url', 'http://127.0.0.1:54321'], env, ''), /No operator password was entered/)
     assert.deepEqual(h.calls, [], 'an empty password sends nothing')
     await h.run(['validate', h.file], {})
-    assert.equal(h.asked.length, 1); assert.match(h.output.join(''), /PASS: 15 main questions and 3 spares/)
+    assert.equal(h.asked.length, 1); assert.match(h.output.join(''), /PASS: 10 main questions and 3 spares/)
   } finally { h.cleanup() }
 })

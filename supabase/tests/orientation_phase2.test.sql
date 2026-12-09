@@ -37,9 +37,9 @@ create function pg_temp.pack(p_kind text) returns jsonb language sql as $$
       'prompt', 'Local check question ' || n || ': choose the first option.',
       'options', jsonb_build_array(jsonb_build_object('text','First option','correct',true),
         jsonb_build_object('text','Second option','correct',false))) as q
-    from generate_series(1, 15) n
+    from generate_series(1, 10) n
     union all
-    select 15 + k, jsonb_build_object('category', (array['general','general','campusintell'])[k], 'spare', true,
+    select 10 + k, jsonb_build_object('category', (array['general','general','campusintell'])[k], 'spare', true,
       'prompt', 'Local spare ' || k || ': choose the first option.',
       'options', jsonb_build_array(jsonb_build_object('text','First option','correct',true),
         jsonb_build_object('text','Second option','correct',false)))
@@ -74,8 +74,8 @@ begin
     closes_at = moment.at - make_interval(secs => p_seconds) + interval '15 seconds'
     from moment where r.id = (select current_round from private.orientation_events where id = p_event);
 end $$;
--- Who answers question n, and whether correctly (null: no answer). Ada 15, Bola 13, Chidi 13 (an exact tie with
--- Bola), Funmi 11 (joins at question 2), Dayo 7, Emeka none.
+-- Who answers question n, and whether correctly (null: no answer). Ada 10, Bola 8, Chidi 8 (an exact tie with
+-- Bola), Funmi 7 (joins at question 2), Dayo 5, Emeka none.
 create function pg_temp.correct(p_tag text, p_number integer) returns boolean language sql immutable as $$
   select case p_tag when 'A' then true when 'B' then p_number not in (1, 2) when 'C' then p_number not in (3, 4)
     when 'D' then p_number % 2 = 0 when 'F' then p_number % 5 <> 0 else null end
@@ -186,7 +186,7 @@ do $$ begin
   perform pg_temp.host('d0000000-0000-4000-8000-000000000001', 'hide', pg_temp.pid('D', 'd0000000-0000-4000-8000-000000000001'));
   perform pg_temp.play('d0000000-0000-4000-8000-000000000001', 8);
   perform pg_temp.compare('d0000000-0000-4000-8000-000000000001', 'question 8, name hidden');
-  for n in 9..15 loop
+  for n in 9..10 loop
     perform pg_temp.host('d0000000-0000-4000-8000-000000000001', 'next');
     perform pg_temp.play('d0000000-0000-4000-8000-000000000001', n);
     perform pg_temp.compare('d0000000-0000-4000-8000-000000000001', 'question ' || n);
@@ -194,8 +194,8 @@ do $$ begin
 end $$;
 select ok((pg_temp.poll('B','d0000000-0000-4000-8000-000000000001')->'top') @> '[{"name":"Name hidden"}]'::jsonb,
   'a hidden name stays hidden in the stored leaders');
-select is((select count(*)::integer from private.orientation_tallies where event_id = 'd0000000-0000-4000-8000-000000000001'), 17,
-  'one stored standings per closed round and roster: 15 rounds, the voided round, and question 1 again for the late joiner');
+select is((select count(*)::integer from private.orientation_tallies where event_id = 'd0000000-0000-4000-8000-000000000001'), 12,
+  'one stored standings per closed round and roster: 10 rounds, the voided round, and question 1 again for the late joiner');
 select is((select count(*)::integer from mismatches), 0, 'polls and host scores matched phase 1 at every closed round');
 select is((select jsonb_agg(m) from mismatches m), null, 'no mismatch details');
 
@@ -248,7 +248,7 @@ select is((select row(phase, pin, started_at, starts_at, current_round, ended_at
   from private.orientation_events where id = 'd0000000-0000-4000-8000-000000000001'), '(draft,,,,,,,f)', 'the run state is cleared');
 select is((select prizes from private.orientation_events where id = 'd0000000-0000-4000-8000-000000000001'),
   '["Prize one","Prize two","Prize three"]'::jsonb, 'the prizes stay');
-select is((select count(*)::integer from private.orientation_questions where event_id = 'd0000000-0000-4000-8000-000000000001'), 18,
+select is((select count(*)::integer from private.orientation_questions where event_id = 'd0000000-0000-4000-8000-000000000001'), 13,
   'the questions stay');
 select is((select count(*)::integer from private.orientation_staff where event_id = 'd0000000-0000-4000-8000-000000000001'), 1,
   'the staff stay');
@@ -316,7 +316,7 @@ select is((select count(*)::integer from private.orientation_pin_attempts where 
   'another student''s current PIN window is kept');
 select is((select row(phase, pin)::text from private.orientation_events where id = 'd0000000-0000-4000-8000-000000000002'), '(off,)',
   'the event stays switched off and its PIN is released');
-select is((select count(*)::integer from private.orientation_questions where event_id = 'd0000000-0000-4000-8000-000000000002'), 18,
+select is((select count(*)::integer from private.orientation_questions where event_id = 'd0000000-0000-4000-8000-000000000002'), 13,
   'the questions hold no personal data and stay');
 select is((select count(*)::integer from private.orientation_purges
   where event_id in ('d0000000-0000-4000-8000-000000000001','d0000000-0000-4000-8000-000000000002')), 2, 'each purge is recorded');
