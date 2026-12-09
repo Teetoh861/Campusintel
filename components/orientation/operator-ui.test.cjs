@@ -22,9 +22,9 @@ async function fixture(run,{fakeMC=false}={}) {
 function props(r,now=t+17000) {
   return {room:r,now,data:{status:'ok',events:[],eventId:id,phase:r.phase,room:r,questions:[{spare:false},{spare:false},{spare:true}],prizes:['Books','Voucher'],staff:[{}]},pending:false,disabled:false,notice:'',finalizeBlocked:false,origin:'http://localhost:3000',onCommand(){},tools:React.createElement('p',null,'Setup')}
 }
-/** Drive host selection effects and polling replies without mounting unrelated controls. */
-function hostFixture(initial,run) {return fixture(async()=>{
-  const load=Module._load,oldWindow=global.window,state={data:initial,paths:[],frames:[],intervals:[],requests:[],reply:{status:'reset-off'},adopted:[],refreshes:0}
+/** Drive host selection effects and polling replies without mounting unrelated controls; `search` is the page address's query. */
+function hostFixture(initial,run,{search=''}={}) {return fixture(async()=>{
+  const load=Module._load,oldWindow=global.window,state={data:initial,paths:[],frames:[],intervals:[],requests:[],reply:{status:'reset-off'},adopted:[],refreshes:0,addresses:[]}
   let slots=[],index=0,effects=[],changed=false
   const hooks={
     useState(initial){const slot=index++;slots[slot]??={value:typeof initial==='function'?initial():initial};return [slots[slot].value,value=>{
@@ -34,7 +34,11 @@ function hostFixture(initial,run) {return fixture(async()=>{
     useRef(value){const slot=index++;return slots[slot]??={current:value}},
     useEffect(effect,deps){const slot=index++,prior=slots[slot];if(!prior||deps.some((d,i)=>!Object.is(d,prior.deps[i])))effects.push(()=>{slots[slot]={deps};effect()})},
   }
-  global.window={location:{origin:'http://localhost:3000'}}
+  const location={origin:'http://localhost:3000',pathname:'/admin/orientation',search,hash:'',get href(){return this.origin+this.pathname+this.search+this.hash}}
+  // An address write leaves the router's own record of the entry alone (null state); each one is kept for the assertions.
+  global.window={location,history:{replaceState(data,unused,url){
+    assert.equal(data,null);const next=new URL(url,location.href);location.search=next.search;state.addresses.push(next.pathname+next.search)
+  }}}
   Module._load=function(name,...args){
     if(name==='react')return {...React,...hooks}
     if(name==='./useQuizPoll')return {useQuizPoll:(initial,schema,path,interval)=>{
@@ -93,6 +97,113 @@ test('a reset-off command reply shows the host message without adopting an incom
   state.settle()
   assert.equal(state.tree.props.notice,'Reset is only available on the test site.')
 }))
+const missing='90000000-0000-4000-8000-000000000005',nextTask=()=>new Promise(resolve=>setTimeout(resolve))
+test('the quiz picker shows only with two or more quizzes, and never from the lobby until the finale is over',async()=>{
+  for(const phase of ['draft','lobby','live','ended','off'])for(const count of [1,2,3]) {
+    const events=quizList.slice(0,count).map((quiz,index)=>index===0?{...quiz,phase}:quiz)
+    await hostFixture(hostData(events),state=>{
+      state.settle()
+      assert.equal(Boolean(state.tree.props.picker),count>=2&&!['lobby','live'].includes(phase),`${count} quizzes, ${phase}`)
+    })
+  }
+  // An ended quiz's finale still plays on every phone: the picker comes with prize collection.
+  const {finaleLength}=require('../../lib/orientation/event-flow.ts')
+  await hostFixture(hostData(quizList,quizList[1]),state=>{
+    const over=t+finaleLength(state.data.room)
+    for(const [now,shown] of [[t,false],[over-1,false],[over,true]]){state.now=now;state.settle();assert.equal(Boolean(state.tree.props.picker),shown,`finale, ${now-t} ms`)}
+  })
+  // Nor while its prize draw is pending, which the page still sends by itself.
+  const drawing=hostData(quizList,quizList[1]);drawing.room={...drawing.room,finalizedAt:null,drawPending:true}
+  await hostFixture(drawing,async state=>{
+    state.settle();assert.equal(state.tree.props.picker,null)
+    await nextTask();assert.deepEqual(state.requests.map(([,body])=>[body.action,body.eventId]),[['draw',id]])
+  })
+})
+test('the picker line sits between the header and the page, in line with the setup column before the lobby opens; with no picker the page is unchanged',()=>fixture(()=>{
+  const {OperatorPlay}=require('./OperatorPlay.tsx'),{HostQuizPicker}=require('./HostQuizPicker.tsx')
+  const picker=React.createElement(HostQuizPicker,{quizzes:quizList,value:newest,disabled:false,onChoose(){}})
+  for(const phase of ['draft','lobby','live','ended','off']) {
+    const p=props(room({phase,finalizedAt:['ended','off'].includes(phase)?at(0):null}),t+35000)
+    // Generated ids below the line are compared too: the page keeps its place in the tree.
+    const page=renderToStaticMarkup(React.createElement(OperatorPlay,p))
+    assert.equal(renderToStaticMarkup(React.createElement(OperatorPlay,{...p,picker:null})),page,phase)
+    assert.doesNotMatch(page,/<select/)
+    const html=renderToStaticMarkup(React.createElement(OperatorPlay,{...p,picker}))
+    const line=/<\/header><div class="([^"]*)"><label[^>]*><span[^>]*>Quiz<\/span>[\s\S]*?<\/select>[\s\S]*?<\/label><\/div><main /.exec(html)
+    assert.ok(line,phase);assert.equal(line[1].split(' ').includes('max-w-[696px]'),phase==='draft',phase)
+    assert.equal(html.replace(line[0],'</header><main '),page,'the line adds nothing else to the page')
+  }
+}))
+test('each option names the quiz and its kind, then how far it has gone; newest first, with the quiz on screen selected',()=>fixture(()=>{
+  const {HostQuizPicker}=require('./HostQuizPicker.tsx')
+  const quizzes=[{id:imported,title:'Orientation quiz',kind:'official',phase:'draft'},{id:newest,title:'Practice copy',kind:'practice',phase:'lobby'},
+    {id,title:'Monday rehearsal',kind:'practice',phase:'live'},{id:oldest,title:'Past quiz',kind:'official',phase:'ended'},{id:missing,title:'First run',kind:'practice',phase:'off'}]
+  const html=renderToStaticMarkup(React.createElement(HostQuizPicker,{quizzes,value:oldest,disabled:false,onChoose(){}}))
+  const options=[...html.matchAll(/<option value="([^"]+)"( selected="")?>([^<]*)<\/option>/g)]
+  assert.deepEqual(options.map(option=>option[3]),['Orientation quiz · Official','Practice copy · Practice · Lobby open','Monday rehearsal · Practice · In progress',
+    'Past quiz · Official · Ended','First run · Practice · Switched off'])
+  assert.deepEqual(options.map(option=>option[1]),quizzes.map(quiz=>quiz.id),'newest first, as the server lists them')
+  assert.deepEqual(options.filter(option=>option[2]).map(option=>option[1]),[oldest],'the quiz on screen is the one selected')
+  assert.match(html,/^<label[^>]*><span[^>]*>Quiz<\/span>/);assert.equal(html.match(/<select/g).length,1)
+  assert.doesNotMatch(html,/<button|role="(radio|tab)/,'a native select, no pills')
+  const chosen=[],select=elementNodes(HostQuizPicker({quizzes,value:oldest,disabled:false,onChoose:value=>chosen.push(value)})).find(node=>node.type==='select')
+  select.props.onChange({target:{value:newest}});select.props.onChange({target:{value:'90000000-0000-4000-8000-000000000099'}})
+  assert.deepEqual(chosen,[newest],'only a listed quiz can be chosen')
+}))
+test('by default the page shows the newest quiz and leaves the address alone; the picker waits while a command is sent',()=>hostFixture(hostData(quizList),async state=>{
+  state.settle()
+  assert.deepEqual(state.paths,['/api/orientation/host']);assert.equal(state.tree.props.data.eventId,newest)
+  assert.equal(state.tree.props.picker.props.value,newest);assert.equal(state.tree.props.picker.props.disabled,false)
+  const sent=state.tree.props.tools.props.command('prizes',undefined,{prizes:['Books']})
+  state.settle();assert.equal(state.tree.props.picker.props.disabled,true)
+  await sent;state.settle();assert.equal(state.tree.props.picker.props.disabled,false)
+  await nextTask();assert.deepEqual(state.addresses,[])
+}))
+test('choosing another quiz polls it straight away and keeps it in the address; every command then names it, and a reload opens it again',async()=>{
+  await hostFixture(hostData(quizList),async state=>{
+    state.settle()
+    state.tree.props.picker.props.onChoose(oldest);state.settle()
+    assert.deepEqual(state.paths,['/api/orientation/host','/api/orientation/host?event='+oldest]);assert.equal(state.refreshes,1,'asked for at once')
+    assert.deepEqual(state.addresses,['/admin/orientation?event='+oldest])
+    // Until its reply arrives, the page keeps the quiz it had and sends nothing for either.
+    assert.equal(state.tree.props.data.eventId,newest);assert.equal(state.tree.props.picker.props.value,oldest);assert.equal(state.tree.props.disabled,true)
+    assert.equal(await state.tree.props.tools.props.command('off'),false);state.tree.props.onCommand('off');assert.deepEqual(state.requests,[])
+    state.data=hostData(quizList,quizList[2]);assert.match(state.settle(),/Past quiz/)
+    assert.equal(state.tree.props.disabled,false);assert.equal(state.tree.props.picker.props.value,oldest)
+    await state.tree.props.tools.props.command('prizes',undefined,{prizes:['Books']});state.settle()
+    await state.tree.props.tools.props.command('staff-add',undefined,{email:'staff@example.com'});state.settle()
+    state.tree.props.onCommand('off');await nextTask()
+    assert.deepEqual(state.requests.map(([,body])=>[body.action,body.eventId]),[['prizes',oldest],['staff-add',oldest],['off',oldest]])
+    assert.ok(state.frames.every(frame=>frame.eventId===newest||frame.eventId===oldest))
+  })
+  // A reload, also of an address whose id is in capitals, asks for that quiz in the form the server answers with.
+  const lettered={id:'9000000a-0000-4000-8000-00000000000b',title:'Lettered quiz',kind:'practice',phase:'off'},listed=[...quizList,lettered]
+  for(const [quiz,search] of [[quizList[2],'?event='+oldest],[lettered,'?event='+lettered.id.toUpperCase()]])await hostFixture(null,state=>{
+    state.settle();assert.equal(state.paths.at(-1),'/api/orientation/host?event='+quiz.id)
+    state.data=hostData(listed,quiz);assert.match(state.settle(),new RegExp(quiz.title))
+    assert.equal(state.tree.props.disabled,false);assert.equal(state.tree.props.picker.props.value,quiz.id);assert.deepEqual(state.addresses,[])
+  },{search})
+})
+test('a refused or unknown quiz in the address opens the newest quiz with no error, and leaves the address',async()=>{
+  await hostFixture(hostData(quizList),async state=>{
+    assert.match(state.settle(),/Switched-off quiz/);assert.deepEqual(state.paths,['/api/orientation/host'],'a refused id is never asked for')
+    assert.equal(state.tree.props.notice,'');assert.deepEqual(state.addresses,[],'the router takes the history first')
+    await nextTask();assert.deepEqual(state.addresses,['/admin/orientation'])
+  },{search:'?event=not-a-quiz'})
+  await hostFixture(null,state=>{
+    state.settle();assert.equal(state.paths.at(-1),'/api/orientation/host?event='+missing)
+    // The server knows no such quiz: its reply lists the others and the page asks for the newest, saying only that it is loading.
+    state.data={status:'empty',events:quizList,resetAllowed:false}
+    const html=state.settle()
+    assert.equal(html,'<p role="status">Loading the host screen…</p>')
+    assert.equal(state.paths.at(-1),'/api/orientation/host');assert.deepEqual(state.addresses,['/admin/orientation'])
+    state.data=hostData(quizList);assert.match(state.settle(),/Switched-off quiz/)
+    assert.equal(state.tree.props.notice,'');assert.equal(state.tree.props.picker.props.value,newest)
+  },{search:'?event='+missing})
+  await hostFixture({status:'empty',events:[],resetAllowed:false},state=>{
+    assert.match(state.settle(),/Import a checked question pack/,'with nothing imported the page still says so')
+  })
+})
 test('every selected phase including draft uses one coordinated screen, with no retired panels or presentation links',()=>fixture(()=>{
   const {OperatorPlay}=require('./OperatorPlay.tsx'),{OrientationHost}=require('./OrientationHost.tsx')
   for(const phase of ['draft','lobby','live','ended','off']) {

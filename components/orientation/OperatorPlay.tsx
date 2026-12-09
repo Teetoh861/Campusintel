@@ -16,10 +16,15 @@ import { useEventControls } from './useEventControls'
 import { useMCLine } from './useMCLine'
 import { quizSecondary } from './parts'
 
+/** The quiz picker's line lines up with the page below it: the setup column before the lobby opens, the full width after. */
+const QUIZ_LINE = 'flex-none px-7 pt-5 max-tablet:px-4 max-tablet:pt-4 [@media(any-pointer:coarse)]:px-5 [@media(any-pointer:coarse)]:pt-3'
+const QUIZ_LINE_SETUP = 'mx-auto w-full max-w-[696px] flex-none px-7 pt-5 [@media(any-pointer:coarse)]:pt-3'
+
 /** One coordinated host screen in every selected phase, with setup and results behind one dialog. */
-export function OperatorPlay({ data, room, now, token, pending, disabled, notice, finalizeBlocked, finishing = null, origin, onCommand, tools }: {
+export function OperatorPlay({ data, room, now, token, pending, disabled, notice, finalizeBlocked, finishing = null, origin, onCommand, tools, picker = null }: {
   data: HostState; room: Room; now: number; token: string; pending: boolean; disabled: boolean; notice: string
   finalizeBlocked: boolean; finishing?: 'auto' | 'stuck' | null; origin: string; onCommand: (action: EventCommand) => void; tools: ReactNode
+  picker?: ReactNode
 }) {
   const [mc, toggleMC] = useMCLine(), [setupOpen, setSetupOpen] = useState(false)
   const controls = useEventControls({room,now,disabled,pending,onCommand,finalizeBlocked})
@@ -38,12 +43,14 @@ export function OperatorPlay({ data, room, now, token, pending, disabled, notice
   ] : []
   return <Dialog open={setupOpen} onOpenChange={setSetupOpen}>
     <div className="orientation-operator" data-student-app data-orientation-game>
-      <header className="orientation-operator-header">
+      {/* The header and the picker line share one place, so the page below keeps its own (and its generated ids). */}
+      <><header className="orientation-operator-header">
         <div className="orientation-operator-brand"><Image src="/brand/campusintell-mark.png" width={28} height={28} alt="" /><strong>CampusIntell</strong></div>
         <span className="orientation-operator-title">Orientation quiz host</span>
         {room.phase !== 'draft' && !collecting && room.pin && <div className="orientation-operator-pin"><span>Game PIN</span><strong>{room.pin}</strong></div>}
         <DialogTrigger asChild><button className={quizSecondary}><Settings2 aria-hidden="true" />Quiz setup and results</button></DialogTrigger>
       </header>
+      {picker && <div className={room.phase === 'draft' ? QUIZ_LINE_SETUP : QUIZ_LINE}>{picker}</div>}</>
       {room.phase === 'draft' ? <main className="orientation-operator-setup">
         <div><p>{room.kind === 'official' ? 'Official quiz' : 'Practice quiz'} · Ready to open</p><h1>{room.title}</h1></div>
         <div className="orientation-before-open"><h2>Before you open</h2>{setupRows.map(row=><div className="orientation-setup-row" key={row.label}>
