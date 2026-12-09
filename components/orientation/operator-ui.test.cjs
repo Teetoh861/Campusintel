@@ -134,10 +134,10 @@ test('room card never marks a correct answer before both the close and the room 
   let html=render(room({serverNow:at(15000)}),t+17000)
   for(const line of ['Correct answer','214','294 of 300 answered','Fastest correct: Ada, 2.1 s',' · Answer for question 6'])assert.ok(html.includes(line),line)
   assert.equal(html.match(/aria-label="Not correct"/g)?.length,3,'the laptop marks every wrong option')
-  // Question 6 has no page after it: the marked answer stays on the phones.
-  html=render(room({serverNow:at(18000)}),t+18000);assert.match(html,/ · Answer for question 6/);assert.match(html,/Fastest correct: Ada, 2\.1 s/)
+  // Question 5 has no page after it: the marked answer stays on the phones.
+  html=render(room({serverNow:at(18000),question:question({number:5})}),t+18000);assert.match(html,/ · Answer for question 5/);assert.match(html,/Fastest correct: Ada, 2\.1 s/)
   assert.doesNotMatch(html,/As it stands|orientation-show/)
-  html=render(room({serverNow:at(18000),question:question({number:5})}),t+18000);assert.match(html,/As it stands/);assert.match(html,/class="orientation-room-stage orientation-show"/)
+  html=render(room({serverNow:at(18000)}),t+18000);assert.match(html,/As it stands/);assert.match(html,/class="orientation-room-stage orientation-show"/)
   assert.match(render(room({phase:'lobby'}),t),/Scan to join/);assert.match(render(room({phase:'lobby'}),t),/localhost:3000\/orientation/)
   assert.doesNotMatch(render(room({phase:'ended',finalizedAt:at(0)}),t),/Scan to join| · You/)
 }))
@@ -145,25 +145,26 @@ test('main button keeps its next-action label while locked; the timer counts wha
   const {OperatorPlay}=require('./OperatorPlay.tsx')
   const render=(r,now,extra={})=>renderToStaticMarkup(React.createElement(OperatorPlay,{...props(r,now),...extra}))
   const fifth=extra=>{ const r=room(extra);r.question.number=5;return r }
-  let html=render(fifth(),t+17500)
-  assert.match(html,/disabled=""[^>]*>Next question \(6 of 15\)<\/button>/)
-  assert.match(html,/Unlocks in 7 s\./);assert.match(html,/role="timer">1 s/);assert.match(html,/Then As it stands for 6 s/)
-  html=render(fifth({serverNow:at(18000)}),t+18000);assert.match(html,/role="timer">6 s/);assert.match(html,/Unlocks in 6 s\./)
-  html=render(fifth(),t+24000);assert.match(html,/data-orientation-next="true"/);assert.doesNotMatch(html,/Unlocks in/)
-  // Question 6 has no page after it: the answer stays, and the timer counts to Next 6 s after the close.
-  html=render(room(),t+12000);assert.match(html,/Then the answer until you press Next/)
-  html=render(room(),t+17500);assert.match(html,/disabled=""[^>]*>Next question \(7 of 15\)<\/button>/)
-  assert.match(html,/Unlocks in 4 s\./);assert.match(html,/role="timer">4 s/);assert.match(html,/Then question 7 when you press Next/)
-  html=render(room({serverNow:at(18000)}),t+19000);assert.match(html,/role="timer">2 s/);assert.match(html,/<h2>Answer shown<\/h2>/)
-  html=render(room(),t+21000);assert.match(html,/data-orientation-next="true"/);assert.doesNotMatch(html,/Unlocks in|role="timer"/)
+  // Question 6 has As it stands after it: the answer for 3 s, then the standings for 5 s, and Next 8 s after the close.
+  let html=render(room(),t+17500)
+  assert.match(html,/disabled=""[^>]*>Next question \(7 of 10\)<\/button>/)
+  assert.match(html,/Unlocks in 6 s\./);assert.match(html,/role="timer">1 s/);assert.match(html,/Then As it stands for 5 s/)
+  html=render(room({serverNow:at(18000)}),t+18000);assert.match(html,/role="timer">5 s/);assert.match(html,/Unlocks in 5 s\./)
+  html=render(room(),t+23000);assert.match(html,/data-orientation-next="true"/);assert.doesNotMatch(html,/Unlocks in/)
+  // Question 5 has no page after it: the answer stays, and the timer counts to Next 4 s after the close.
+  html=render(fifth(),t+12000);assert.match(html,/Then the answer until you press Next/)
+  html=render(fifth(),t+17500);assert.match(html,/disabled=""[^>]*>Next question \(6 of 10\)<\/button>/)
+  assert.match(html,/Unlocks in 2 s\./);assert.match(html,/role="timer">2 s/);assert.match(html,/Then question 6 when you press Next/)
+  html=render(fifth({serverNow:at(18000)}),t+18000);assert.match(html,/role="timer">1 s/);assert.match(html,/<h2>Answer shown<\/h2>/)
+  html=render(fifth(),t+19000);assert.match(html,/data-orientation-next="true"/);assert.doesNotMatch(html,/Unlocks in|role="timer"/)
   html=render(room({phase:'lobby'}),t);assert.match(html,/>Start quiz<\/button>/)
   html=render(room({phase:'lobby'}),t,{finalizeBlocked:true});assert.match(html,/disabled=""[^>]*>Start quiz/)
   // Question 1 opens as the countdown ends, with no Get ready before it.
   html=render(room({question:null,startsAt:at(10000),serverNow:at(1000)}),t+1000)
-  assert.match(html,/disabled=""[^>]*>Next question \(2 of 15\)<\/button>/);assert.doesNotMatch(html,/>Start quiz<\/button>|Get ready/)
-  assert.match(html,/Then question 1 for 15 s/);assert.match(html,/role="timer">9 s/)
-  // After question 15 nothing is pressed: the laptop ends the quiz by itself, and offers the button only if that fails twice.
-  const last=room({question:{...room().question,number:15},serverNow:at(18000)})
+  assert.match(html,/disabled=""[^>]*>Next question \(2 of 10\)<\/button>/);assert.doesNotMatch(html,/>Start quiz<\/button>|Get ready/)
+  assert.match(html,/Then question 1 for 12 s/);assert.match(html,/role="timer">9 s/)
+  // After question 10 nothing is pressed: the laptop ends the quiz by itself, and offers the button only if that fails twice.
+  const last=room({question:{...room().question,number:10},serverNow:at(18000)})
   html=render(last,t+18000);assert.match(html,/Then the quiz ends by itself\./);assert.doesNotMatch(html,/<button[^>]*>(End quiz|Next question)/)
   html=render(last,t+23000,{finishing:'auto'});assert.match(html,/Ending the quiz…/);assert.doesNotMatch(html,/>End quiz<\/button>/)
   html=render(last,t+23000,{finishing:'auto',finalizeBlocked:true});assert.match(html,/Save or discard the prize changes, then the quiz ends\./)
@@ -176,7 +177,7 @@ test('main button keeps its next-action label while locked; the timer counts wha
   const sound=elementNodes(tree).find(n=>n.props.id==='orientation-phone-sound')
   sound.props.onCheckedChange(false);assert.equal(calls.at(-1),'sound-off')
   const {EventMainAction}=require('./EventMainAction.tsx')
-  for(const [phase,number,drawPending,action] of [['lobby',6,false,'start'],['live',15,false,'end'],['ended',15,true,'draw']]) {
+  for(const [phase,number,drawPending,action] of [['lobby',6,false,'start'],['live',10,false,'end'],['ended',10,true,'draw']]) {
     const r=room({phase,drawPending});r.question.number=number
     const control={action,disabled:false,label:action},controls={control,blocked:false,click(){}}
     const element=EventMainAction({room:r,pending:false,controls})
@@ -220,10 +221,12 @@ test('the finale side card lists every step with its time while the panel shows 
   assert.match(html,/<li data-current="true" aria-current="step"><span class="orientation-step-square" aria-hidden="true"><\/span><span>Podium<\/span><small role="timer">3 s<\/small>/)
   assert.doesNotMatch(html,/Top departments/);assert.match(html,/<span>Prize winners<\/span><small>10 s<\/small>/)
   assert.doesNotMatch(html,/Quiz stats|<button[^>]*>(End quiz|Quiz ended|Start draw)|K7P/)
+  // Quiz stats in the reply are ignored: the side card goes from the podium to the prize winners.
   const gameStats=[{kind:'toughest',number:7,percentage:18},{kind:'perfect',count:2},{kind:'streak',name:'Ada',streak:9}]
-  html=render(room({phase:'ended',finalizedAt:at(0),gameStats}),t+9000);assert.match(html,/<span>Quiz stats<\/span><small>3 × 5 s<\/small>/)
+  html=render(room({phase:'ended',finalizedAt:at(0),gameStats}),t+9000);assert.doesNotMatch(html,/Quiz stats/);assert.match(html,/<span>Prize winners<\/span><small>10 s<\/small>/)
   html=render(room({phase:'ended',finalizedAt:at(0),gameStats}),t+13000)
-  assert.match(html,/<span>Quiz stats<\/span><small role="timer">14 s<\/small>/);assert.match(html,/Quiz stats · 1 of 3/);assert.match(html,/Toughest question/)
+  assert.match(html,/<li data-current="true" aria-current="step"><span class="orientation-step-square" aria-hidden="true"><\/span><span>Prize winners<\/span><small role="timer">9 s<\/small>/)
+  assert.doesNotMatch(html,/Quiz stats|Toughest question/)
 }))
 test('MC preference defaults on, validates optional storage, and writes only its new key',()=>fixture(()=>{
   const load=Module._load,stored=Object.getOwnPropertyDescriptor(globalThis,'localStorage'),writes=[]
@@ -250,12 +253,12 @@ test('after the finale the host main area is prize collection: the winners, how 
   html=render(room({phase:'off',finalizedAt:at(0)}),t);assert.match(html,/Prize collection/);assert.doesNotMatch(html,/Switch off quiz/)
   html=render(room({phase:'off',finalizedAt:at(0),kind:'practice'}),t,{resetAllowed:true});assert.match(html,/>Reset quiz<\/button>/)
 }))
-test('after question 15 the laptop sends End once when the final standings end, retries once after a failure, then offers the button; Draw follows the same rule',()=>{
+test('after question 10 the laptop sends End once when the final standings end, retries once after a failure, then offers the button; Draw follows the same rule',()=>{
   const timers=[]
   const due=()=>timers.filter(timer=>!timer.cleared&&!timer.ran)
   const fire=timer=>{timer.ran=true;timer.fn()}
   const flush=()=>new Promise(resolve=>setImmediate(resolve))
-  const live=room({question:{...room().question,number:15}})
+  const live=room({question:{...room().question,number:10}})
   const data={...props(live).data,events:[{id,title:'Orientation quiz',kind:'official',phase:'live'}],eventId:id,title:'Orientation quiz',kind:'official',phase:'live',room:live}
   return hostFixture(data,async state=>{
     // Timers are captured only inside this block, so the host's End and its retry are fired by hand.
@@ -273,7 +276,7 @@ test('after question 15 the laptop sends End once when the final standings end, 
       assert.deepEqual(state.requests.map(request=>request[1].action),['end','end'])
       assert.equal(due().length,0,'no third try');assert.equal(state.tree.props.finishing,'stuck')
       // The draw the room asks for next has its own single try and retry.
-      state.data={...data,phase:'ended',room:room({phase:'ended',drawPending:true,question:{...room().question,number:15}})}
+      state.data={...data,phase:'ended',room:room({phase:'ended',drawPending:true,question:{...room().question,number:10}})}
       state.settle();assert.deepEqual(due().map(timer=>timer.ms),[0]);fire(due()[0]);await flush();state.settle()
       assert.deepEqual(state.requests.map(request=>request[1].action),['end','end','draw'])
       assert.ok(state.intervals.every(interval=>interval(state.data)===1000),'the host poll keeps its 1 s cadence')

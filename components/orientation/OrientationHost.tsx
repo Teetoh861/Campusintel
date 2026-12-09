@@ -12,7 +12,7 @@ import { HostPlayTools } from './HostPlayTools'
 import { quizButton } from './parts'
 
 const interval=()=>HOST_POLL_MS
-/** End and Draw after question 15 are sent once each, with one retry this long after a failure. */
+/** End and Draw after the last question are sent once each, with one retry this long after a failure. */
 const FINISH_RETRY_MS=2_000
 const FINISH_TRIES=2
 /** Commands retain their round ID; stale replies are harmless when two operator pages are open. */
@@ -45,7 +45,7 @@ export function OrientationHost({ token,initial=null }: { token: string; initial
   }
   const send=useRef(command)
   send.current=command
-  // After question 15 nothing is pressed: End goes once the final standings hold ends, and Draw once the room asks for one.
+  // After the last question nothing is pressed: End goes once the final standings hold ends, and Draw once the room asks for one.
   // Each is sent at most twice (once, then one retry); after that the host gets the button.
   const finalizeBlocked=prizesDirty || (data?.phase==='lobby' && !data.winnerCount)
   const finishing=room?finishAction(room,now):null, finishKey=room && finishing?`${room.eventId}:${finishing}`:''

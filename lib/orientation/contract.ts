@@ -6,22 +6,28 @@ export const PIN_PATTERN = /^[0-9]{6}$/
 export const LOBBY_POLL_MS = 3_000
 export const LIVE_POLL_MS = 2_000
 export const HOST_POLL_MS = 1_000
-export const QUESTION_COUNT = 15
+export const QUESTION_COUNT = 10
+/** Earlier quizzes had 15 questions, and a finished quiz keeps its last one: their rooms must still parse. */
+const ROOM_QUESTION_LIMIT = 15
 export const ORIENTATION_BODY_MAX_BYTES = 200_000
 /** The start countdown leads straight into question 1: the server opens it when the countdown ends. */
 export const START_COUNTDOWN_MS = 5_000
-/** From question 2, the server opens each question this long after Next. Phones also receive question 1 this long before it opens. */
-export const GET_READY_MS = 5_000
-export const ANSWERING_MS = 15_000
+/** Phones receive question 1 at Start, this long before it opens. */
+export const QUESTION_ONE_LEAD_MS = 5_000
+/** From question 2, the server opens each question this long after Next. */
+export const GET_READY_MS = 3_000
+export const ANSWERING_MS = 12_000
 /** The answer shows on its question page for this long, then the page that follows the question. */
 export const ANSWER_REVEAL_MS = 3_000
 /** The server accepts Next and End from this long after the close; every page hold ends later. */
-export const NEXT_GATE_MS = 6_000
+export const NEXT_GATE_MS = 4_000
 export const PODIUM_STEP_MS = 4_000
 export const GAME_STAT_MS = 5_000
 export const DEPARTMENT_MS = 8_000
 /** Enable department facts, the public finale page and personal department results for a faculty-wide quiz. */
 export const DEPARTMENTS_ENABLED = false
+/** Enable the finale's Quiz stats pages. Off, the finale goes from the podium to the prize winners and any stats a reply carries are ignored. */
+export const GAME_STATS_ENABLED = false
 /** The server accepts ratings from this long after the results are final. */
 export const RATING_OPENS_MS = 25_000
 export const CONTROLS_HIDE_MS = 3_000
@@ -41,7 +47,7 @@ const fact = z.union([z.string().transform(text => ({ kind: null, text })), z.ob
   kind: z.string().nullable(), text: z.string(),
 }).strict()])
 const department = z.object({ name: z.string(), position: z.number().int(), players: z.number().int(), average: z.number() }).strict()
-const statQuestion = z.number().int().min(1).max(QUESTION_COUNT)
+const statQuestion = z.number().int().min(1).max(ROOM_QUESTION_LIMIT)
 const statPercentage = z.number().int().min(0).max(100)
 const statSeconds = z.number().finite().nonnegative().multipleOf(0.1)
 /** One finale Quiz stats page each. Names are public; account ids never reach the room. */
@@ -63,7 +69,7 @@ const gameStats = z.unknown().array().transform(rows => rows.flatMap(row => {
   return parsed.success ? [parsed.data] : []
 }).slice(0, 3)).optional().catch(undefined)
 export const roomQuestionSchema = z.object({
-  id: uuid, number: z.number().int().min(1).max(QUESTION_COUNT), prompt: z.string(), options: z.string().array().min(2).max(4),
+  id: uuid, number: z.number().int().min(1).max(ROOM_QUESTION_LIMIT), prompt: z.string(), options: z.string().array().min(2).max(4),
   opensAt: timestamp, closesAt: timestamp, answered: z.number().int(), players: z.number().int(),
   correct: z.number().int().nullable(), counts: z.number().int().array().nullable(), right: z.number().int().nullable(),
   fastest: z.object({ name: z.string(), seconds: z.number() }).strict().nullable(), closedEarly: z.boolean(),
@@ -146,11 +152,11 @@ export const MESSAGES: Record<string, string> = {
   closed: 'Time’s up.', 'not-joined': 'Join the quiz to answer.', stale: 'The quiz has moved on.',
   'answer-shown': 'Wait for the answer reveal to finish.', 'not-ready': 'The quiz is still finishing.',
   'still-open': 'This question is still open.', 'no-spare': 'There are no unused spares.',
-  'too-few-players': 'There are fewer players than prizes.', 'not-finished': 'Finish all fifteen questions first.',
+  'too-few-players': 'There are fewer players than prizes.', 'not-finished': 'Finish all ten questions first.',
   frozen: 'The prizes are frozen with the results.', 'prizes-required': 'Save at least one prize before starting.',
   'staff-missing': 'No confirmed account with this email.', official: 'The official quiz can’t be reset.',
   'reset-off': 'Reset is only available on the test site.',
-  finish: 'All fifteen questions are complete. End the quiz to choose the winners.',
+  finish: 'All ten questions are complete. End the quiz to choose the winners.',
 }
 
 export const staffEventsSchema = z.object({ events: z.object({ id: uuid,title: z.string() }).strict().array() }).strict()

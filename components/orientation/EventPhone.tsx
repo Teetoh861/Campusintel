@@ -2,7 +2,7 @@
 import { useEffect } from 'react'
 import Link from 'next/link'
 import type { PlayerState, Rating } from '@/lib/orientation/contract'
-import { QUESTION_COUNT } from '@/lib/orientation/contract'
+import { ANSWERING_MS, QUESTION_COUNT } from '@/lib/orientation/contract'
 import { CircleCheck, Clock3, Users, Volume2 } from 'lucide-react'
 import { finaleAt, personalFinalVisible, timeline } from '@/lib/orientation/event-flow'
 import type { QuestionClock } from '@/lib/orientation/question-clock'
@@ -15,7 +15,7 @@ import { RoomFinale, RoomStats, RoomTop } from './RoomCards'
 import { PhoneFinal } from './PhoneFinal'
 import { PhoneHeader } from './PhoneHeader'
 
-const RULES = ['There are 15 questions, with 15 seconds for each.','Your first answer is final.','The highest score wins. Ties go to the fastest player.','Prizes go to the top players.']
+const RULES = [`There are ${QUESTION_COUNT} questions, with ${ANSWERING_MS / 1000} seconds for each.`,'Your first answer is final.','The highest score wins. Ties go to the fastest player.','Prizes go to the top players.']
 type Sound = { muted: boolean; available: boolean; toggle: () => void; test: () => void }
 
 function PhoneLobby({ name, joined, sound }: { name: string; joined: number; sound?: Sound }) {

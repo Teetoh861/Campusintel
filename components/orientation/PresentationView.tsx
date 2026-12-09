@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import type { Room } from '@/lib/orientation/contract'
-import { ANSWERING_MS, WINNERS_PAGE_MS, WINNERS_PER_PAGE } from '@/lib/orientation/contract'
+import { ANSWERING_MS, QUESTION_COUNT, WINNERS_PAGE_MS, WINNERS_PER_PAGE } from '@/lib/orientation/contract'
 import { eventStage, finaleAt, timeline } from '@/lib/orientation/event-flow'
 import { quizQrPath } from '@/lib/orientation/qr'
 import { QuestionTiles } from './QuestionTiles'
@@ -27,7 +27,7 @@ export function PresentationView({room,now,joinUrl}: {room: Room; now: number; j
       <div className="orientation-joiners" aria-label="Recent joiners">{room.joiners.map((name,index)=><span key={index}>{name}</span>)}</div>
     </section>:stage==='start'?<section className="orientation-countdown"><h1>The quiz is starting</h1><p role="timer">{startLeft}</p></section>
       :question && q?<section className="orientation-hall-question">
-        <div className="orientation-hall-question-bar"><strong>{q.number===15?'Final question':`Question ${q.number} of 15`}</strong>
+        <div className="orientation-hall-question-bar"><strong>{q.number===QUESTION_COUNT?'Final question':`Question ${q.number} of ${QUESTION_COUNT}`}</strong>
           <span role="timer">{stage==='ready'?`Get ready · ${readyLeft} s`:stage==='answering'?`${answerLeft} s`:'Answer shown'}</span></div>
         <h1 data-length={q.prompt.length>190?'long':q.prompt.length>85?'medium':'short'}>{q.prompt}</h1>
         {stage==='ready'?<p className="orientation-ready-number" role="timer">{readyLeft}</p>:<QuestionTiles options={q.options} correct={stage==='answer'?q.correct:null} counts={stage==='answer'?q.counts:null} />}
