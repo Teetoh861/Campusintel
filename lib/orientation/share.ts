@@ -1,3 +1,4 @@
+import { QUESTION_COUNT } from './contract'
 import { ordinal } from './personal'
 
 export const SHARE_SIZES = { story: { width: 1080, height: 1920 }, square: { width: 1080, height: 1080 } } as const
@@ -16,7 +17,7 @@ const TROPHY_PATHS = [
 /** Only aggregate result fields enter the artwork; personal names and prize codes are never read. */
 export function resultLines(result: ShareResult): string[] {
   return ['I just competed in the', 'CampusIntell', 'Orientation Quiz', ...(result.winner ? ['Prize winner'] : []),
-    ordinal(result.position), `out of ${result.total} players`, `${result.correct} of 15 correct`, 'campusintell.com']
+    ordinal(result.position), `out of ${result.total} players`, `${result.correct} of ${QUESTION_COUNT} correct`, 'campusintell.com']
 }
 
 /** Draw on demand, after the app's body font and the two approved brand assets are ready. */
@@ -63,14 +64,14 @@ export async function resultImage(result: ShareResult, format: ShareFormat = 'st
     text(ordinal(result.position), padding, 830, 210, 800, WHITE, rightX - padding - 40, -10.5)
     context.textAlign = 'right'
     text(`out of ${result.total} players`, width - padding, 828, 42, 600, PALE, rightWidth)
-    text(`${result.correct} of 15 correct`, width - padding, 884, 42, 800, WHITE, rightWidth)
+    text(`${result.correct} of ${QUESTION_COUNT} correct`, width - padding, 884, 42, 800, WHITE, rightWidth)
     text('campusintell.com', width - padding, 966, 32, 700, PALE, rightWidth)
   } else {
     const resultY = result.winner ? 1082 : 976
     if (result.winner) winnerLine(976)
     text(ordinal(result.position), padding, resultY, 300, 800, WHITE, width - padding * 2, -15)
     text(`out of ${result.total} players`, padding, resultY + 300, 56, 600, PALE)
-    text(`${result.correct} of 15 correct`, padding, resultY + 378, 56, 800)
+    text(`${result.correct} of ${QUESTION_COUNT} correct`, padding, resultY + 378, 56, 800)
     text('campusintell.com', padding, height - padding - 52, 40, 700, PALE)
   }
   return new Promise((resolve, reject) => canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error('Image unavailable')), 'image/png'))

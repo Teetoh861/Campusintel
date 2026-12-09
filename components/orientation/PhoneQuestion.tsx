@@ -3,6 +3,7 @@ import { useMemo } from 'react'
 import { Check, Clock } from 'lucide-react'
 import { optionLetter } from '@/lib/orientation/clock'
 import type { Question } from '@/lib/orientation/contract'
+import { QUESTION_COUNT } from '@/lib/orientation/contract'
 import { secondsDue } from '@/lib/orientation/event-flow'
 import { studentAction } from '@/components/student/ui'
 import { btnGhost, btnNavy } from '@/components/chrome/ui'
@@ -33,7 +34,7 @@ export function PhoneQuestion({ question: q, serverNow, sentAt, receivedAt, sele
   const open = ready === 0 && remaining !== null && remaining > 0
   return <section className="grid gap-5" aria-labelledby="quiz-question">
     <div className="sticky top-0 z-10 flex min-h-11 items-center justify-between gap-3 rounded-ci-btn bg-student-primary px-4 py-3 font-bold text-student-primary-text">
-      <span>Question {q.number} of 15</span><span className="flex items-center gap-2" role="timer" aria-label={preparing ? 'Get ready' : 'Time left'}><Clock size={18} aria-hidden="true" />{!synced ? '…' : Math.ceil((preparing ? ready : remaining ?? 0) / 1000)} s</span>
+      <span>Question {q.number} of {QUESTION_COUNT}</span><span className="flex items-center gap-2" role="timer" aria-label={preparing ? 'Get ready' : 'Time left'}><Clock size={18} aria-hidden="true" />{!synced ? '…' : Math.ceil((preparing ? ready : remaining ?? 0) / 1000)} s</span>
     </div>
     <h1 id="quiz-question" className="break-words text-xl font-bold leading-relaxed">{q.prompt}</h1>
     {preparing ? <p role="status" className="text-lg font-semibold">Get ready</p> : <div className="grid gap-3">

@@ -25,8 +25,8 @@ function thenLine(room: Room, stage: EventStage): string | null {
 const HEADINGS: Partial<Record<EventStage, string>> = { lobby: 'Students joined', answering: 'Waiting for answers', answer: 'Answer shown' }
 
 /**
- * The host presses Next for questions 1 to 14, once the page after the answer has had its time. After question 15 nothing
- * is pressed: the laptop ends the quiz and runs any draw by itself, and offers the button only if both tries fail.
+ * The host presses Next after every question but the last, once the page after the answer has had its time. After the last
+ * question nothing is pressed: the laptop ends the quiz and runs any draw by itself, and offers the button only if both tries fail.
  */
 export function OperatorProgress({ room, now, pending, controls, finishing = null, finalizeBlocked = false }: {
   room: Room; now: number; pending: boolean; controls: ReturnType<typeof useEventControls>

@@ -1,4 +1,5 @@
 import type { Question } from '@/lib/orientation/contract'
+import { QUESTION_COUNT } from '@/lib/orientation/contract'
 import type { QuestionClock } from '@/lib/orientation/question-clock'
 import { questionOpen } from '@/lib/orientation/question-clock'
 import { QuestionTiles } from './QuestionTiles'
@@ -16,7 +17,7 @@ export function EventQuestion({ q, open, clock, selected, choice = null, busy, u
   const answer = (option: number) => { if (open && questionOpen(clock, q.id, performance.now())) onAnswer(option) }
   const marked = q.correct !== null
   const outcome = !marked ? '' : selected === q.correct ? 'Correct' : selected === null ? 'No answer' : 'Not this time'
-  return <section className="orientation-phone-question" aria-label={q.number === 15 ? 'Final question' : `Question ${q.number}`}>
+  return <section className="orientation-phone-question" aria-label={q.number === QUESTION_COUNT ? 'Final question' : `Question ${q.number}`}>
     <h1 data-length={q.prompt.length > LONG_PROMPT_CHARACTERS ? 'long' : undefined}>{q.prompt}</h1>
     <QuestionTiles options={q.options} correct={q.correct} selected={selected ?? choice} confirmed={selected !== null}
       disabled={!open || disconnected || busy || uncertain || selected !== null} onAnswer={answer} />
