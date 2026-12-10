@@ -8,6 +8,13 @@
     "start": "next start",
     "lint": "next lint"
   },
+  "browserslist": [
+    "chrome 111",
+    "edge 111",
+    "firefox 111",
+    "safari 15",
+    "ios_saf 15"
+  ],
   "dependencies": {
     "@anthropic-ai/sdk": "^0.135.0",
     "@hookform/resolvers": "^3.9.1",
