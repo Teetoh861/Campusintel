@@ -223,15 +223,18 @@ test('the build-time study module lists what every course publishes after every 
   // 6 add 20 courses (two of them the FIN313 and ACS317 copies) and revise BUA305's bank. On 30 Nov 2026 FIN101's 8-topic
   // guide takes the place of its 7-topic guide (FIN-CM101's copy follows), and ECO201 gets its first guide; the owner's
   // final pack adds BUA313 and LAG-EHR215, first guides for ECO203 and LAG-BUA221, and her theory for 33 courses. On 1 Dec
-  // 2026 her pack adds theory for 18 more courses, and ACS-CM207 publishes ACS207's guide, bank and theory as a copy.
+  // 2026 her pack adds theory for 18 more courses, and ACS-CM207 publishes ACS207's guide, bank and theory as a copy. On 10
+  // Dec 2026 her LAG-FIN343 update adds 20 questions and seven theory questions.
   const { copies, later } = buildImports(manifest)
   const layers = require('./layers.cjs').contentLayers(manifest)
   const { publishedWithTheory, publishedWithTheory1Dec, theory1DecPlan, theoryPlan } = require('./theory-packs.cjs')
   const banks = [...layers.plans, ...layers.copies, ...layers.later]
   const theory = theoryPlan(banks)
-  const batch8 = require('./ins-cm201-2dec.cjs')
+  const batch8 = require('./ins-cm201-2dec.cjs'), batch9 = require('./bua305-6dec.cjs'), batch10 = require('./lag-fin343-10dec.cjs')
   const baseline = publishedWithTheory1Dec(publishedWithTheory(layers.after, theory), theory1DecPlan(banks, theory))
-  assert.equal(module, publishedStudyModule(batch8.publishedWithReplacement(baseline, batch8.replacementPlan(layers, baseline))))
+  const afterBatch8 = batch8.publishedWithReplacement(baseline, batch8.replacementPlan(layers, baseline))
+  const afterBatch9 = batch9.publishedWithCorrection(afterBatch8, batch9.correctionPlan(layers, afterBatch8))
+  assert.equal(module, publishedStudyModule(batch10.publishedWithUpdate(afterBatch9, batch10.updatePlan(layers, afterBatch9))))
   const guideCopies = guideCopyPlans(layers.allGuides, [...copies, ...later.filter(plan => plan.copyOf && !plan.revises)], manifest)
     .filter(plan => !plan.newCourse)
   assert.deepEqual(publishedWithCopies(after, copies, guideCopies).courses.map(course => course.slug),

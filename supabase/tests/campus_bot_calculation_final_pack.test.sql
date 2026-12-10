@@ -3,6 +3,9 @@
 -- nothing; a setting someone else wrote is refused; rollback removes the setting, and it applies again.
 begin;
 select no_plan();
+select is(private.lag_fin343_10dec_theory('rollback'), 'rolled-back', '10 Dec LAG-FIN343 theory rolled back for this earlier-layer test');
+select is(private.lag_fin343_10dec_guide('rollback'), 'rolled-back', '10 Dec LAG-FIN343 guide rolled back for this earlier-layer test');
+select is(private.official_bank_lag_fin343_10dec_revision('rollback'), 'rolled-back', '10 Dec LAG-FIN343 bank revision rolled back for this earlier-layer test');
 select is(private.bua305_6dec_theory('rollback'), 'rolled-back', '6 Dec BUA305 theory rolled back for this earlier-layer test');
 select is(private.bua305_6dec_guide('rollback'), 'rolled-back', '6 Dec BUA305 guide rolled back for this earlier-layer test');
 select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', '2 Dec INS-CM201 theory rolled back for this earlier-layer test');

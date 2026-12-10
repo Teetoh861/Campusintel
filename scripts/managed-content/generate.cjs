@@ -14,6 +14,7 @@ const { OWNER_RULE_ACTOR, OWNER_RULE_MIGRATION, PRACTICE_RETIRED, ROLLED_BACK_FO
 const { contentLayers } = require('./layers.cjs')
 const batch8 = require('./ins-cm201-2dec.cjs')
 const batch9 = require('./bua305-6dec.cjs')
+const batch10 = require('./lag-fin343-10dec.cjs')
 const { GUIDE_UPDATES_ROLLED_BACK, guideUpdateOutputs } = require('./guide-updates.cjs')
 const { replacementOutputs, replacementsRolledBackForTest } = require('./guide-replacements.cjs')
 const { OFFICIAL_COURSES } = require('./official-banks/decisions.cjs')
@@ -556,18 +557,23 @@ const theory1Dec = theory1DecPlan([...plans, ...copies, ...later], theory)
 const beforeBatch8 = publishedWithTheory1Dec(publishedWithTheory(guidesAfter, theory), theory1Dec)
 const replacement = batch8.replacementPlan(layers, beforeBatch8)
 const afterBatch8 = batch8.publishedWithReplacement(beforeBatch8, replacement)
-// The owner's BUA305 correction of 6 Dec 2026, the last layer: one sentence, in one note and one suggested answer.
+// The owner's BUA305 correction of 6 Dec 2026: one sentence, in one note and one suggested answer.
 const correction = batch9.correctionPlan(layers, afterBatch8)
-const after = batch9.publishedWithCorrection(afterBatch8, correction)
-const nowGuides = batch9.guidesWithCorrection([...guidesNow, ...guideCopiesNow, ...laterGuideCopiesNow, ...laterGuidesNow].map(guide => {
+const afterBatch9 = batch9.publishedWithCorrection(afterBatch8, correction)
+// The owner's LAG-FIN343 update of 10 Dec 2026, the last layer: five new lessons and seven new theory questions, after her
+// bank revision of that day (an official bank import, among `later`).
+const update = batch10.updatePlan(layers, afterBatch9)
+const after = batch10.publishedWithUpdate(afterBatch9, update)
+const nowGuides = batch10.guidesWithUpdate(batch9.guidesWithCorrection([...guidesNow, ...guideCopiesNow, ...laterGuideCopiesNow, ...laterGuidesNow].map(guide => {
   if (guide.courseId !== replacement.courseId) return guide
   const byId = new Map(replacement.guide.items.map(item => [item.itemId, item.after]))
   return { ...guide, notes: guide.notes.map(note => ({ ...note, payload: byId.get(note.itemId) })),
     overviewText: byId.get(guide.overview.itemId).body,
     overview: { ...guide.overview, after: byId.get(guide.overview.itemId) } }
-}), correction)
+}), correction), update)
 const allowedTheory = { courses: [...theory1Dec.courses, { courseId: replacement.courseId,
-  items: replacement.theory.items.filter(item => !item.base).map(item => ({ ...item, payload: item.after })) }],
+  items: replacement.theory.items.filter(item => !item.base).map(item => ({ ...item, payload: item.after })) },
+  { courseId: update.courseId, items: update.theory.items.map(item => ({ ...item, payload: item.after })) }],
   revisions: [...theory1Dec.revisions, ...replacement.theory.items.filter(item => item.base), ...correction.theory.items] }
 checkOwnerSources(after, [...plans, ...copies, ...later], nowGuides, loadSource().courses, theory, allowedTheory)
 // A test of the owner content rule, or of a layer before it, rolls the copies back first: the rule refuses otherwise.
@@ -577,7 +583,9 @@ const copiesRolledBack = copiesRolledBackForTest(copies, guideCopies)
 const laterRolledBack = laterRolledBackForTest(later)
 // And a test of a layer before the v2 bank revisions of 29 Nov 2026 rolls them back first of all, as the latest layer: their
 // banks and copies, and the guide notes they moved, then stand as the earlier layers left them.
-const revisionsRolledBack = revisionsRolledBackForTest(later)
+// The LAG-FIN343 bank revision of 10 Dec 2026 is not among them: every earlier layer's test rolls it back first with the
+// rest of her update (batch10.ROLLBACKS).
+const revisionsRolledBack = revisionsRolledBackForTest(later.filter(plan => plan.migration !== batch10.BANK.migration))
 // Before them all, the guides that took the place of a whole guide on the site (30 Nov 2026): the notes and overview they
 // replaced, which the bank revisions relinked, then stand as those revisions left them.
 const replacementsRolledBack = replacementsRolledBackForTest(replacements)
@@ -614,7 +622,7 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
   // FIN-CM101's revisions relinked.
   ...bankOutputs(manifest, [...plans, ...copies, ...later], { rollbacks: [...pack1DecRolledBack, THEORY_ROLLED_BACK,
     FINAL_PACK_GUIDES_ROLLED_BACK, replacementsRolledBack].filter(Boolean),
-    pending: new Map([...finalPack.items, ...pack1Dec.items, ...replacement.guide.items, ...correction.guide.items].filter(item => item.kind === 'note').map(item => [item.itemId, item.base + 1])) }),
+    pending: new Map([...finalPack.items, ...pack1Dec.items, ...replacement.guide.items, ...correction.guide.items, ...update.guide.items].filter(item => item.kind === 'note').map(item => [item.itemId, item.base + 1])) }),
   [path.join(MIGRATIONS, OVERVIEW_MIGRATION), overviewMigrationSql(manifest.actor, revisions)],
   systemMigrationOutput(overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR])),
   // The guide imports' test rolls the v2 bank revisions, the guide updates, the later imports, the copies and the owner
@@ -625,7 +633,7 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
     pending: new Map([...pendingAfterRollback(rule), ...updates.filter(item => item.kind === 'course_overview').map(item => [item.itemId, 2]),
       ...replacements.filter(plan => plan.overview).map(plan => [plan.overview.itemId, plan.overview.beforeRevision + 1]),
       ...[...finalPack.items, ...pack1Dec.items, ...replacement.guide.items].filter(item => item.kind === 'course_overview').map(item => [item.itemId, item.base + 1])]),
-    pendingNotes: new Map([...noteRevision, ...[...replacement.guide.items, ...correction.guide.items].filter(i => i.kind === 'note').map(i => [i.itemId, i.base + 1])]) }),
+    pendingNotes: new Map([...noteRevision, ...[...replacement.guide.items, ...correction.guide.items, ...update.guide.items].filter(i => i.kind === 'note').map(i => [i.itemId, i.base + 1])]) }),
   ...[...guideCopies, ...laterGuideCopies].map(plan => [path.join(MIGRATIONS, plan.migration), guideMigrationSql(plan)]),
   ...(copies.length ? [[COPIES_TEST_PATH, copiesTestSql(manifest, [...copies, ...later.filter(plan => plan.copyOf && !plan.revises)],
     [...guideCopiesNow, ...laterGuideCopiesNow], [...plans, ...copies, ...later], [...guidesNow, ...laterGuidesNow], rule,
@@ -653,7 +661,7 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
   ...finalPackGuideOutputs(finalPack, { rollbacks: [...pack1DecRolledBack, THEORY_ROLLED_BACK], clean: finalPack.clean,
     relinks: finalPack.relinks, updated: finalPack.updated, emptied: emptiedGuides,
     overviewFunctions: overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR, OWNER_RULE_ACTOR, FINAL_PACK_GUIDE_ACTOR]),
-    later: new Map([...pack1Dec.again, ...replacement.guide.items.filter(item => finalPack.items.some(old => old.itemId === item.itemId)).map(item => [item.itemId, item.base + 1])]) }),
+    later: new Map([...pack1Dec.again, ...[...replacement.guide.items, ...update.guide.items].filter(item => finalPack.items.some(old => old.itemId === item.itemId)).map(item => [item.itemId, item.base + 1])]) }),
   ...theoryOutputs(theory, { rollbacks: [PACK_1DEC_THEORY_ROLLED_BACK],
     later: new Map([...theory1Dec.revisions, ...replacement.theory.items.filter(item => item.base), ...correction.theory.items].map(row => [row.itemId, row.base + 1])) }),
   // Her pack of 1 Dec 2026: her changes to guides on the site (after her theory of that day is rolled back in their test),
@@ -674,6 +682,15 @@ for (const output of outputs) {
   }
 }
 outputs.push(...batch9.outputs(correction))
+// The LAG-FIN343 update of 10 Dec 2026 is later still: every earlier layer's test, the 2 and 6 Dec layers' included, undoes
+// it first. The bank test tests its bank revision itself, so it undoes only the guide and the theory.
+for (const output of outputs) {
+  if (output[0].includes('/supabase/tests/') && output[0] !== TEST_PATH) {
+    output[1] = output[1].replace('select no_plan();', 'select no_plan();\n'
+      + (output[0].endsWith('/official_banks.test.sql') ? batch10.LAYER_ROLLBACKS : batch10.ROLLBACKS))
+  }
+}
+outputs.push(...batch10.outputs(update))
 if (process.argv[2] === '--check') {
   for (const [filename, generated] of outputs) {
     assert.ok(fs.existsSync(filename), `${path.relative(ROOT, filename)} is missing; regenerate from source`)

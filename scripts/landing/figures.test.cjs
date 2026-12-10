@@ -56,8 +56,9 @@ test('the figures equal what the content pipeline publishes for courses on the c
   // new courses (952 questions) and ENT211's 389 questions in place of its 620; then the final banks of batches 3 and 4
   // (28 Nov 2026): 25 more courses (3,513 questions) and LAG-EHR111's 19 new questions; then the follow-up pack (29 Nov
   // 2026): INS305 (140 questions). The FIN-CM101 and ACS213 copies are counted under FIN101 and LAG-ACS213. Then the owner's
-  // final pack (30 Nov 2026): BUA313 (119 questions) and LAG-EHR215 (147); her other banks reword questions they had.
-  assert.deepEqual(figures, { courses: 82, questions: 28472, departments: 8 }, 'the figures after the owner\'s final pack')
+  // final pack (30 Nov 2026): BUA313 (119 questions) and LAG-EHR215 (147); her other banks reword questions they had. Then
+  // her LAG-FIN343 update (10 Dec 2026): 20 new questions on a course already counted.
+  assert.deepEqual(figures, { courses: 82, questions: 28492, departments: 8 }, 'the figures after the owner\'s LAG-FIN343 update of 10 Dec 2026')
 })
 
 test('the catalogue is changed only by the migrations the figures were checked against', () => {
