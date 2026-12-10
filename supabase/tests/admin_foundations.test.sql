@@ -1,5 +1,6 @@
 -- Admin site PR 2 (docs/admin-site/PLAN.md, sections 3, 5 and 7): the work-account, action and audit foundations
--- exist, are closed to every API role, are used by nothing else, and keep their rules even for the table owner.
+-- exist, are closed to every API role, are used only by PR 3a's work access, and keep their rules even for the table
+-- owner.
 begin;
 select no_plan();
 
@@ -116,13 +117,29 @@ select is((select array_agg(role || ': ' || command || ' -> ' || state order by 
   'anon, authenticated and service_role are refused every read and write');
 
 -- ---------------------------------------------------------------------------
--- Unused: no other function names a new table, and the guards sit on the new tables only.
+-- Used only by work access: apart from PR 3a's work functions (20261209184428, tested in work_access.test.sql), no
+-- function names a new table, and the guards sit on the work-access tables only.
 -- ---------------------------------------------------------------------------
-select is((select array_agg(p.oid::regprocedure::text order by 1) from pg_proc p
+create temporary table work_access_functions (f regprocedure primary key);
+insert into work_access_functions values ('private.work_principal(uuid)'), ('private.work_principal_by_email(text)'),
+  ('private.work_audit(text,uuid,text,uuid,text,uuid,jsonb)'), ('private.work_active_admin(uuid)'),
+  ('private.work_owner_may_restore()'), ('private.work_invitation_state(private.team_invitations)'),
+  ('private.work_earlier_request(uuid,uuid,text,text,uuid,text)'),
+  ('private.work_record_request(uuid,uuid,uuid,text,text,uuid,text)'),
+  ('private.work_use_proof(uuid,uuid,uuid,text,text,uuid,text,text)'), ('private.work_check(uuid,uuid,text,text,uuid)'),
+  ('private.work_issue_owner_invitation(text)'), ('public.work_start_session(uuid,text)'),
+  ('public.work_issue_proof(uuid,uuid,text,text,uuid,jsonb)'), ('public.work_join_check(text,text,text)'),
+  ('public.work_join_link_account(text,uuid)'), ('public.work_join_add_factor(uuid,text,uuid)'),
+  ('public.work_accept_invitation(uuid,text,text)'), ('public.work_create_invitation(uuid,text,text)'),
+  ('public.work_revoke_invitation(uuid,text,uuid)'), ('public.work_home(boolean)'), ('public.work_team()'),
+  ('public.work_security_events()');
+select set_eq(
+  $$select p.oid::regprocedure::text from pg_proc p
     where p.oid not in (select f from new_functions) and p.pronamespace <> pg_my_temp_schema()
       and p.prosrc ~ '(admin_principals|team_memberships|team_role_assignments|team_invitations|action_requests'
-        '|step_up_proofs|action_approvals|admin_audit_events)'), null::text[],
-  'no other function reads or writes the new records');
+        '|step_up_proofs|action_approvals|admin_audit_events)'$$,
+  $$select f::text from work_access_functions$$,
+  'only PR 3a''s work functions read or write the new records');
 select set_eq(
   $$select tgrelid::regclass::text || ' ' || tgname || ' ' || tgfoid::regproc::text || ' ' || tgtype
     from pg_trigger where not tgisinternal
@@ -134,8 +151,17 @@ select set_eq(
     ('private.action_approvals action_approvals_append_only private.refuse_change 27'),
     ('private.action_approvals action_approvals_no_truncate private.refuse_change 34'),
     ('private.admin_audit_events admin_audit_events_append_only private.refuse_change 27'),
-    ('private.admin_audit_events admin_audit_events_no_truncate private.refuse_change 34')$$,
-  'each guard is a before-trigger on its own new table, and none is on an existing table');
+    ('private.admin_audit_events admin_audit_events_no_truncate private.refuse_change 34'),
+    ('private.team_invitations team_invitations_guard private.team_invitations_guard 31'),
+    ('private.team_invitations team_invitations_no_truncate private.refuse_change 34'),
+    ('private.team_memberships team_memberships_restore_guard private.team_memberships_restore_guard 19'),
+    ('private.action_requests action_requests_guard private.action_requests_guard 27'),
+    ('private.action_requests action_requests_no_truncate private.refuse_change 34'),
+    ('private.step_up_proofs step_up_proofs_guard private.step_up_proofs_guard 27'),
+    ('private.step_up_proofs step_up_proofs_no_truncate private.refuse_change 34'),
+    ('private.work_factors work_factors_no_truncate private.refuse_change 34'),
+    ('private.work_sessions work_sessions_no_truncate private.refuse_change 34')$$,
+  'each guard is a before-trigger on a work-access table, and none is on an existing table');
 select is((select count(*)::integer from pg_class where oid in (select t from new_tables)
     and relowner <> (select oid from pg_roles where rolname = current_user)), 0,
   'this test runs as the owner of every new table, so the guards, not privileges, refuse what follows');
@@ -265,10 +291,14 @@ select throws_ok(format($$insert into private.team_invitations (token_hash, emai
   from (values (6, 'staff', '{}'), (7, 'staff', '{support,support}'), (8, 'staff', '{support,admin}'),
     (9, 'staff', '{support,NULL}'), (10, 'staff', '{{support},{content}}'), (11, 'admin', '{support}'),
     (12, 'owner', '{}')) v(n, account_class, roles);
-select lives_ok($$update private.team_invitations set consumed_at = created_at + interval '1 hour'
-    where id = 'd0000000-0000-4000-8000-000000000001'$$, 'an invitation is consumed before it expires');
+-- Two refusals: the expiry check refuses consuming at expiry, and PR 3a's guard refuses consuming a used invitation
+-- again. The expiry case runs first: once an invitation is used, the guard refuses before the check is reached.
 select throws_ok($$update private.team_invitations set consumed_at = expires_at
     where id = 'd0000000-0000-4000-8000-000000000001'$$, '23514', null, 'an expired invitation cannot be consumed');
+select lives_ok($$update private.team_invitations set consumed_at = created_at + interval '1 hour'
+    where id = 'd0000000-0000-4000-8000-000000000001'$$, 'an invitation is consumed before it expires');
+select throws_ok($$update private.team_invitations set consumed_at = created_at + interval '2 hours'
+    where id = 'd0000000-0000-4000-8000-000000000001'$$, '42501', null, 'a used invitation is never consumed again');
 
 -- ---------------------------------------------------------------------------
 -- Action requests, step-up proofs and decisions.
