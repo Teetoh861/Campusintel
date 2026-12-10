@@ -161,6 +161,23 @@ node scripts/orientation/import.cjs import /path/to/private-pack.json --event-id
 
 The signed-in operator is checked again inside the import function. Repeating the same UUID and checked pack returns the existing event; a different pack under that UUID is refused. Imports create a draft. Hosted targets require HTTPS and `--allow-hosted`.
 
+### Question bank
+
+Instead of importing a pack, the host can make an official quiz on the host screen: under **New quiz**, choose the department and press **Create quiz**. New quiz is there when no quiz exists yet and once the newest quiz is switched off; creating is refused while any official quiz is in its lobby or live. The new quiz is a draft like an imported one, titled "{Department} Orientation Quiz" and limited to that department: check the questions, add prizes and staff, then **Open lobby**.
+
+Each quiz has ten questions and no spares. Question 1 is one of the department's openers, or a UNILAG question when it has none. Then come up to two of the department's own questions, one CampusIntell question, one question from each general group not yet in the quiz, and general questions to make ten. The other nine are in random order, the correct answers are spread across A to D, `keep` questions keep their order and `firstFixed` questions keep their first option at A. A question never appears twice in one quiz; earlier quizzes' questions can come up again.
+
+Keep the bank file outside version control. It is `{ "version": 1, "questions": [...] }`; each question has a unique `key` (up to 80 characters), a `group`, a `prompt` (up to 240 characters), four different `options` (each `text`, up to 120 characters, and `correct`, exactly one true) and an `order` (`shuffle`, `keep` or `firstFixed`). Groups are `unilag`, `lagos`, `nigeria`, `africa`, `world`, `entertainment`, `campusintell`, `opener` and `department`. Only opener and department questions have `departments`, a list of department keys such as `accounting` or `business-administration`. A bank needs a CampusIntell question, a question in each of the six general groups and at least nine general questions, and no two questions may share a key or a prompt.
+
+Validate without credentials, then load it as an operator, with that project's `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` and `ORIENTATION_OPERATOR_EMAIL` in the environment (the password is asked for as for imports). A load replaces the whole bank in one step, or changes nothing and names the question number to fix. It prints each group's count and, for each department, its openers and department questions. Apply the bank migration (`20261210083000_orientation_bank.sql`) to a project before its first load.
+
+```sh
+node scripts/orientation/bank-import.cjs validate /path/to/private-bank.json
+node scripts/orientation/bank-import.cjs import /path/to/private-bank.json --url http://127.0.0.1:54321
+node scripts/orientation/bank-import.cjs import /path/to/private-bank.json --url https://znwluaiylogqapansuht.supabase.co --allow-hosted  # test site
+node scripts/orientation/bank-import.cjs import /path/to/private-bank.json --url https://ckhkrognfftrqsjtablr.supabase.co --allow-hosted  # live site
+```
+
 ### Run, rehearse and switch off
 
 Choose the imported quiz, preview its questions, save a prize for each winning position, and open the lobby. The number of prizes sets the number of winners; at least one saved prize is required before Start, and Start refuses fewer players than prizes. Players confirm their first name and surname before entering. Play needs no projector.

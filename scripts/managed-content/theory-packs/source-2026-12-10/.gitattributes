@@ -1,0 +1,3 @@
+# The owner's theory pack of her LAG-FIN343 update of 10 Dec 2026 is kept byte for byte, as her other theory packs are
+# (source/.gitattributes), so git neither converts nor whitespace-checks it.
+* -text -whitespace

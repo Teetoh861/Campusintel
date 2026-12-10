@@ -16,7 +16,7 @@ export const PUBLISHED_STUDY: Readonly<Record<string, { readonly notes: number; 
   "corporate-governance-accounting-ethics": { notes: 8, cbt: 98, theory: 24 },
   "differential-calculus-actuarial-science": { notes: 14, cbt: 168, theory: 43 },
   "e-commerce": { notes: 10, cbt: 117, theory: 30 },
-  "econometrics-finance": { notes: 14, cbt: 168, theory: 35 },
+  "econometrics-finance": { notes: 14, cbt: 188, theory: 42 },
   "economics-insurance": { notes: 8, cbt: 105, theory: 24 },
   "economics-insurance-acs-cm207": { notes: 8, cbt: 105, theory: 24 },
   "elements-banking": { notes: 15, cbt: 1274, theory: 0 },

@@ -11,12 +11,13 @@ const { bankFor, convertQuestion, givesAnswerAwayByLength, loadBanks, loadIdenti
 const SOURCE = path.join(__dirname, 'official-banks/source')
 const banks = loadBanks()
 
-test('every committed bank matches MANIFEST.csv: 141 banks of 82 courses, 46,643 questions', () => {
-  assert.equal(banks.size, 141)
+test('every committed bank matches MANIFEST.csv: 142 banks of 82 courses, 46,831 questions', () => {
+  assert.equal(banks.size, 142)
   assert.equal(new Set([...banks.values()].map(bank => bank.code)).size, 82,
     'ENT211 has three banks; the other nine batch 2 courses, the 13 merged banks\' courses and BUA305 two, each in its own batch; '
-      + 'the final pack adds a file for 24 courses and the banks of BUA313 and LAG-EHR215; her pack of 1 Dec a file for 10 courses')
-  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 46643)
+      + 'the final pack adds a file for 24 courses and the banks of BUA313 and LAG-EHR215; her pack of 1 Dec a file for 10 courses; '
+      + 'her LAG-FIN343 update of 10 Dec a file for one')
+  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 46831)
   // Her pack of 1 Dec 2026: her files of 10 banks on the site, reworded, with the same questions and topics.
   assert.deepEqual([...banks.values()].filter(bank => bank.batch === 'final-pack-2026-12-01')
     .map(bank => [bank.code, bank.questions.length, bank.topics.length]), [

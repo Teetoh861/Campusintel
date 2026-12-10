@@ -620,7 +620,10 @@ function planTopicNamesRevision(entry, manifest, banks, earlier) {
  *  added. No topic changes, so no study guide button moves. Its own function, under the revision actor. It defines again the
  *  function of the import it follows when it revises a question that import revised, so that the revision it writes, which
  *  its rollback leaves in the history, is not taken for an edit: a v2 revision's (priorRevisionRedefinedSql) or an earlier
- *  revision's (priorImportRedefinedSql). */
+ *  revision's (priorImportRedefinedSql). Her update of a bank (LAG-FIN343, 10 Dec 2026) may also add questions: `added` names
+ *  them, each under an id the site has never published, in one of the site's topics, added at revision one as a merged
+ *  revision adds one; every other question is the bank the site publishes, in the same order. With `explanations`, the
+ *  entry also names the questions whose explanation changes. */
 function planWordingRevision(entry, manifest, banks, earlier) {
   const bank = bankFor(banks, entry.code, entry.batch)
   assert.ok(bank, `${entry.code}: no committed bank in ${entry.batch}`)
@@ -631,11 +634,20 @@ function planWordingRevision(entry, manifest, banks, earlier) {
     && previous.bank.file !== bank.file, `${entry.code}: revises ${entry.revises}, the last import on its course, with another file of the bank`)
   const live = publishedCbt(previous)
   const ids = publishedBankIds(previous)
-  assert.deepEqual(bank.questions.map(question => question.id), live.map(record => ids.get(record.itemId)),
+  const added = entry.added ?? []
+  const onSite = new Set(ids.values())
+  assert.ok(added.every(id => !onSite.has(id)), `${entry.code}: a new question has an id the site has never published`)
+  assert.deepEqual(bank.questions.map(question => question.id).filter(id => !added.includes(id)), live.map(record => ids.get(record.itemId)),
     `${entry.code}: her file is the bank the site publishes, question for question, in the same order`)
   // Her topics are the ones the site's practice topics are, in the same order.
   const sections = previous.sections ?? previous.bank.topics
   assert.deepEqual(bank.topics, sections, `${entry.code}: her topics are the site's, in the same order`)
+  const add = bank.questions.filter(question => added.includes(question.id)).map(question => {
+    assert.ok(sections.includes(question.payload.section), `${entry.code} ${question.id}: in one of the site's topics`)
+    const name = `${previous.courseId}|cbt_question|${question.sourceKey}`
+    return { itemId: uuidV5(name), questionId: uuidV5(`question:${name}`), sourceKey: question.sourceKey, payload: question.payload }
+  })
+  assert.deepEqual(add.map(row => row.sourceKey.split(':').slice(2).join(':')), added, `${entry.code}: the questions it adds, in her order`)
   const hers = new Map(bank.questions.map(question => [question.id, question.payload]))
   const creators = questionCreators(previous.courseId, manifest, earlier)
   const changes = { prompt: [], options: [], explanation: [], section: [] }
@@ -656,16 +668,19 @@ function planWordingRevision(entry, manifest, banks, earlier) {
   })
   assert.deepEqual(changes.prompt, entry.prompts, `${entry.code}: the questions whose text changes`)
   assert.deepEqual(changes.options, entry.options, `${entry.code}: the questions whose options change`)
+  assert.ok(!entry.explanations || jsonEqual(changes.explanation, entry.explanations), `${entry.code}: the questions whose explanation changes`)
   const counts = { published: live.length, kept: keep.length, revised: keep.filter(row => row.revise).length, retired: 0,
-    added: 0, bank: bank.questions.length }
+    added: add.length, bank: bank.questions.length }
   assert.deepEqual(counts, entry.expected, `${entry.code}: counts differ from the banks`)
-  assert.match(entry.migration, /^\d{14}_official_bank_[a-z0-9_]+_wording_revision\.sql$/)
+  assert.equal(counts.kept + counts.added, counts.bank)
+  assert.match(entry.migration, added.length ? /^\d{14}_official_bank_[a-z0-9_]+_revision\.sql$/
+    : /^\d{14}_official_bank_[a-z0-9_]+_wording_revision\.sql$/)
   // The import it follows takes a question it revised and this one revised again, left in the history by a rollback of this
   // one, for an edit, unless its function is defined again: a v2 revision's after the SQL it writes, an earlier one's here.
   const revisedThere = previous.v2 || previous.revises ? keep.some(row => row.revise && row.from >= 2) : false
   return { ...entry, v2: true, courseId: previous.courseId, slug: previous.slug, actor: REVISION_ACTOR, keptActor: previous.actor,
     functionName: entry.migration.slice(15, -4), bank, sections,
-    audited: live.map(record => ({ itemId: record.itemId, revision: record.revision })), keep, retire: [], retireRows: [], add: [],
+    audited: live.map(record => ({ itemId: record.itemId, revision: record.revision })), keep, retire: [], retireRows: [], add,
     counts, title: null, changed: counts.revised, changes, notOnSite: [], shell: null, course: null, previous: previous.migration,
     // Written when the migration is, as planTopicNamesRevision's: the import it follows has its relink by then (layers.cjs).
     ...(revisedThere && previous.v2 ? { redefines: previous, extraRevoke: `private.${previous.functionName}(text)` } : {}),
@@ -1037,6 +1052,9 @@ function revisionV2Sql(plan) {
 -- (scripts/managed-content/official-banks/${path.posix.join('source', plan.bank.file)}). Do not edit by hand.
 ${plan.copyOf ? `-- ${plan.code} is ${plan.copyOf} under another code, and follows its revision (${plan.source}): correct that source file,
 -- never this copy alone.
+` : plan.wording && plan.add.length ? `-- It publishes her update of the bank ${plan.revises} published (${plan.batch}): ${plan.changed} questions
+-- are worded as her file words them and ${plan.counts.added} new questions join their topics. Every question on the site keeps its item
+-- and question id, its topic, options, answer and explanation, in the same order.
 ` : plan.wording ? `-- It words the questions ${plan.revises} published as her final pack does (owner, 30 Nov 2026):
 -- ${plan.changed} questions change their text, options or explanation, and nothing else changes. Every question keeps its item
 -- and question id, its topic and its answer, in the same order.
