@@ -117,8 +117,9 @@ select is((select array_agg(role || ': ' || command || ' -> ' || state order by 
   'anon, authenticated and service_role are refused every read and write');
 
 -- ---------------------------------------------------------------------------
--- Used only by work access: apart from PR 3a's work functions (20261209184428, tested in work_access.test.sql), no
--- function names a new table, and the guards sit on the work-access tables only.
+-- Used only by work access: apart from PR 3a's work functions (20261209184428, tested in work_access.test.sql) and
+-- PR 3b-1's unlinking of a deleted team account (20261210090037), no function names a new table, and the guards sit on
+-- the work-access tables only.
 -- ---------------------------------------------------------------------------
 create temporary table work_access_functions (f regprocedure primary key);
 insert into work_access_functions values ('private.work_principal(uuid)'), ('private.work_principal_by_email(text)'),
@@ -132,14 +133,14 @@ insert into work_access_functions values ('private.work_principal(uuid)'), ('pri
   ('public.work_join_link_account(text,uuid)'), ('public.work_join_add_factor(uuid,text,uuid)'),
   ('public.work_accept_invitation(uuid,text,text)'), ('public.work_create_invitation(uuid,text,text)'),
   ('public.work_revoke_invitation(uuid,text,uuid)'), ('public.work_home(boolean)'), ('public.work_team()'),
-  ('public.work_security_events()');
+  ('public.work_security_events()'), ('private.work_account_deleted()');
 select set_eq(
   $$select p.oid::regprocedure::text from pg_proc p
     where p.oid not in (select f from new_functions) and p.pronamespace <> pg_my_temp_schema()
       and p.prosrc ~ '(admin_principals|team_memberships|team_role_assignments|team_invitations|action_requests'
         '|step_up_proofs|action_approvals|admin_audit_events)'$$,
   $$select f::text from work_access_functions$$,
-  'only PR 3a''s work functions read or write the new records');
+  'only the work functions read or write the new records');
 select set_eq(
   $$select tgrelid::regclass::text || ' ' || tgname || ' ' || tgfoid::regproc::text || ' ' || tgtype
     from pg_trigger where not tgisinternal
