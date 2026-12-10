@@ -182,6 +182,48 @@ test('an ineligible player sees the fresher restriction and the dashboard card s
   assert.match(html,/Continue to CampusIntell/); assert.doesNotMatch(html,/<form/)
   assert.equal(renderToStaticMarkup(React.createElement(QuizCardClient)),'')
 }))
+test('a quiz for one department names it to a student from another department',async () => fixture(async () => {
+  const { OrientationPhone }=require('./OrientationPhone.tsx')
+  const initial={ status:'ineligible',department:'Accounting' }
+  const html=renderToStaticMarkup(React.createElement(OrientationPhone,{ initial,eventId:event,token:'rendered-session' }))
+  assert.match(html,/This quiz is for Accounting students\./)
+  assert.match(html,/Continue to CampusIntell/); assert.doesNotMatch(html,/<form|100 and 200 level/)
+}))
+test('a refused join stays on screen: a later poll cannot bring the PIN form back',async () => fixture(async () => {
+  const outer=Module._load,join={ status:'join',eventId:event,title:'Accounting quiz',phase:'lobby',firstName:'Ada' }
+  let slots=[],index=0,interval=null,reply=null
+  const poll={ data:join,sentAt:null,receivedAt:null,error:'',signedOut:false,refresh(){},adopt(data){ poll.data=data } }
+  // The phone runs on stand-in hooks so the test can press Join and then deliver the next poll.
+  const hooks={ useState(initial){ const i=index++; slots[i]??={ value:initial }; return [slots[i].value,value => { slots[i].value=typeof value==='function'?value(slots[i].value):value }] },
+    useRef(value){ const i=index++; return slots[i]??={ current:value } },useMemo(make){ const i=index++; return (slots[i]??={ value:make() }).value },
+    useEffect(){},useCallback:fn => fn }
+  Module._load=function(name,parent,...rest) {
+    if (name==='react' && parent?.filename?.endsWith('OrientationPhone.tsx')) return { ...React,...hooks }
+    if (name==='./useQuizPoll') return { useQuizPoll:(initial,schema,path,every) => { interval=every; return poll } }
+    if (name==='./useKeepAwake') return { useKeepAwake(){} }
+    if (name==='./usePhoneSound') return { usePhoneSound:() => ({ unlock(){},toggle(){},test(){},muted:false,available:false }) }
+    if (name==='@/lib/orientation/client') return { quizRequest:async () => reply,QuizRequestError:class extends Error {} }
+    return outer.call(this,name,parent,...rest)
+  }
+  try {
+    const { OrientationPhone }=require('./OrientationPhone.tsx'),{ JoinQuiz }=require('./JoinQuiz.tsx')
+    const { LOBBY_POLL_MS }=require('../../lib/orientation/contract.ts')
+    const render=() => { index=0; return OrientationPhone({ initial:join,eventId:null,token:'rendered-session' }) }
+    const attempt=async answer => {
+      slots=[]; poll.data=join; reply=answer
+      const form=render()
+      assert.equal(form.type,JoinQuiz); assert.equal(interval(join),LOBBY_POLL_MS,'the PIN form polls as before')
+      form.props.onJoin('718201','Ada','Obi'); await new Promise(resolve => setImmediate(resolve))
+      poll.data=join // The next poll still offers the PIN form: the poll does not check the department.
+      return render()
+    }
+    const html=renderToStaticMarkup(await attempt({ status:'ineligible',department:'Accounting' }))
+    assert.match(html,/This quiz is for Accounting students\./); assert.match(html,/Continue to CampusIntell/)
+    assert.doesNotMatch(html,/<form|Game PIN|100 and 200 level/)
+    assert.equal(interval(join),null,'no more polls after a refused join')
+    assert.equal((await attempt({ status:'inactive' })).type,JoinQuiz,'a quiz that is not open still hands back to the poll, as before')
+  } finally { Module._load=outer }
+}))
 test('six-character prize codes group in threes and legacy codes retain groups of four',async () => fixture(async () => {
   const { formatClaimCode }=require('../../lib/orientation/clock.ts')
   assert.equal(formatClaimCode('K7P3XM'),'K7P 3XM')

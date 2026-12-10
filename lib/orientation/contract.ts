@@ -104,7 +104,8 @@ const player = z.object({ name: z.string(), score: z.number().int(), position: z
   claimCode: z.string().nullable(), collected: z.boolean().nullable() }).strict()
 export const playerStateSchema = z.discriminatedUnion('status', [
   z.object({ status: z.literal('inactive') }).strict(),
-  z.object({ status: z.literal('ineligible') }).strict(),
+  // A quiz limited to one department names it when join refuses a student from another department.
+  z.object({ status: z.literal('ineligible'), department: z.string().min(1).max(100).optional() }).strict(),
   z.object({ status: z.literal('join'), eventId: uuid, title: z.string(), phase, firstName: z.string().nullable() }).strict(),
   z.object({ status: z.literal('ok'), eventId: uuid, title: z.string(), kind: z.enum(['official','practice']), phase,
     serverNow: timestamp, startsAt: timestamp.nullable(), joined: z.number().int(), question: questionSchema.nullable(), me: player,

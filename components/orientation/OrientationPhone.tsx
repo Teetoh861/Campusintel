@@ -24,8 +24,11 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
   const [receipt,setReceipt] = useState<{ questionId: string; option: number } | null>(null)
   const [choice,setChoice] = useState<{ questionId: string; option: number; uncertain: boolean } | null>(null)
   const lock = useRef(false)
+  // A refused join stays on screen: polls don't check the department, so they would bring the PIN form back.
+  const [refused,setRefused] = useState<Extract<PlayerState,{ status: 'ineligible' }> | null>(null)
+  const pollInterval = useCallback((data: PlayerState | null) => refused ? null : playerPollInterval(data),[refused])
   const path = '/api/orientation' + (eventId ? '?event=' + eventId : '')
-  const poll = useQuizPoll(initial,playerStateSchema,path,playerPollInterval)
+  const poll = useQuizPoll(initial,playerStateSchema,path,pollInterval)
   // This phone's own open and close for the current question, updated once per reply. A reply can only tighten them before
   // the question opens here, so ordinary polls never move the countdown. With no measured exchange (the first render, or a
   // page that was hidden, whose monotonic clock may have paused) the next reply starts the clock again.
@@ -51,7 +54,10 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
     try {
       const value = await quizRequest('/api/orientation',{ action: 'join',pin,firstName,surname },token)
       const parsed = playerStateSchema.safeParse(value)
-      if (parsed.success && (parsed.data.status === 'inactive' || parsed.data.status === 'ineligible')) { poll.adopt(parsed.data,sentAt) }
+      if (parsed.success && (parsed.data.status === 'inactive' || parsed.data.status === 'ineligible')) {
+        if (parsed.data.status === 'ineligible') setRefused(parsed.data)
+        poll.adopt(parsed.data,sentAt)
+      }
       else if (parsed.success && parsed.data.status === 'ok') {
         setEventId(parsed.data.eventId); poll.adopt(parsed.data,sentAt)
         window.history.replaceState(window.history.state,'',ORIENTATION_PATH + '/' + parsed.data.eventId)
@@ -90,9 +96,9 @@ export function OrientationPhone({ initial, eventId: initialEvent, token }: { in
     finally { lock.current=false; setPending(false) }
   }
   if (authLost || poll.signedOut) return <SignedOut />
-  const data = poll.data
+  const data = refused ?? poll.data
   if (data === null) return <div className="grid gap-4"><p role="status">{poll.error || 'Loading the quiz…'}</p><button className={quizButton} onClick={poll.refresh}>Try again</button></div>
-  if (data.status === 'ineligible') return <div className="grid gap-4"><h1 className="text-2xl font-bold">This quiz is for 100 and 200 level students.</h1><Link className={quizSecondary} href="/dashboard">Continue to CampusIntell</Link></div>
+  if (data.status === 'ineligible') return <div className="grid gap-4"><h1 className="text-2xl font-bold">{data.department ? `This quiz is for ${data.department} students.` : 'This quiz is for 100 and 200 level students.'}</h1><Link className={quizSecondary} href="/dashboard">Continue to CampusIntell</Link></div>
   if (data.status === 'inactive') return <div className="grid gap-4"><h1 className="text-2xl font-bold">The quiz isn’t open</h1><Link className={quizSecondary} href="/dashboard">Continue to CampusIntell</Link></div>
   if (data.status === 'join') return <JoinQuiz firstName={data.firstName} pending={pending} error={notice || poll.error} onJoin={(...args) => { void join(...args) }} />
   const q = data.question
