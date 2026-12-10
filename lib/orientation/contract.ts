@@ -145,6 +145,8 @@ export const mutationSchema = z.discriminatedUnion('action', [
   z.object({ action: z.literal('join'), pin: z.string().regex(PIN_PATTERN), firstName: z.string().trim().min(1).max(80), surname: z.string().trim().min(1).max(80) }).strict(),
   z.object({ action: z.literal('rate'), eventId: uuid, rating: ratingSchema }).strict(),
   z.object({ action: z.literal('answer'), eventId: uuid, questionId: uuid, option: z.number().int().min(0).max(3) }).strict(),
+  /** An operator draws a new official quiz for one department from the question bank. */
+  z.object({ action: z.literal('create'), department: uuid }).strict(),
   z.object({ action: z.enum(['lobby','start','next','skip','hide','end','draw','collect','off','prizes','staff-add','staff-remove','reset','big-screen-on','big-screen-off','sound-on','sound-off']), eventId: uuid,
     questionId: uuid.nullable(), target: uuid.optional(), prizes: prizeSchema.array().max(300).optional(), email: z.string().trim().email().max(254).optional() }).strict(),
 ])
