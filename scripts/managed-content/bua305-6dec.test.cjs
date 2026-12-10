@@ -130,7 +130,11 @@ test('the generated layer: one item each, guarded, applied once, and the earlier
   assert.match(theorySql, new RegExp(`'${batch8.THEORY.actor}', '${batch9.THEORY.actor}'\\)`))
   assert.match(testSql, /select is\(private\.bua305_6dec_guide\('apply'\), 'unchanged'/)
   assert.match(testSql, /select is\(private\.bua305_6dec_theory\('rollback'\), 'rolled-back'/)
-  for (const [file, text] of outputs) assert.equal(fs.readFileSync(file, 'utf8'), text, `${path.basename(file)} is current`)
+  // generate.cjs opens the test with the later layer's rollbacks (the LAG-FIN343 update of 10 Dec 2026), as it does every
+  // earlier layer's test.
+  const { ROLLBACKS: later } = require('./lag-fin343-10dec.cjs')
+  const written = (file, text) => file.endsWith('/bua305_6dec.test.sql') ? text.replace('select no_plan();', 'select no_plan();\n' + later) : text
+  for (const [file, text] of outputs) assert.equal(fs.readFileSync(file, 'utf8'), written(file, text), `${path.basename(file)} is current`)
 })
 
 test('a payload that changes anything but her sentence is refused', () => {

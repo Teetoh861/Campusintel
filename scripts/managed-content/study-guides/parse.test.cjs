@@ -33,8 +33,9 @@ test('all 78 guides and their 828 topics parse, and each written back equals its
   // pack's new guides, BUA 313's 10 topics (40 lessons), LAG-EHR 215's 13 (65), ECO 203's 11 (49) and LAG-BUA 221's 8 (41).
   // Her changed topics keep their lessons (612 either way).
   assert.equal(topics, 828)
-  assert.equal(lessons, 4029, '1,000 and Ready Materials batch 2\'s 316, then batch 3\'s 1,206, the updated guides\' one more and INS305\'s 60; '
-    + 'then batches 5 and 6\'s 1,212, BUA 323\'s new guide in place of its first guide\'s 19; then ECO 201\'s 51; then the final pack\'s 195 and the 2 Dec INS-CM201 revision\'s seven additional lessons')
+  assert.equal(lessons, 4034, '1,000 and Ready Materials batch 2\'s 316, then batch 3\'s 1,206, the updated guides\' one more and INS305\'s 60; '
+    + 'then batches 5 and 6\'s 1,212, BUA 323\'s new guide in place of its first guide\'s 19; then ECO 201\'s 51; then the final pack\'s 195 and the 2 Dec INS-CM201 revision\'s seven additional lessons; '
+    + 'then the 10 Dec LAG-FIN343 update\'s five new lessons')
 })
 
 test('the parse keeps the guide structure: lessons, folded detail, tables, nested lists, the theory question', () => {
