@@ -17,9 +17,11 @@ import { useMCLine } from './useMCLine'
 import { quizSecondary } from './parts'
 
 /** One coordinated host screen in every selected phase, with setup and results behind one dialog. */
-export function OperatorPlay({ data, room, now, token, pending, disabled, notice, finalizeBlocked, finishing = null, origin, onCommand, tools }: {
+export function OperatorPlay({ data, room, now, token, pending, disabled, notice, finalizeBlocked, finishing = null, origin, onCommand, tools, newQuiz = null }: {
   data: HostState; room: Room; now: number; token: string; pending: boolean; disabled: boolean; notice: string
   finalizeBlocked: boolean; finishing?: 'auto' | 'stuck' | null; origin: string; onCommand: (action: EventCommand) => void; tools: ReactNode
+  /** Creating the next quiz, shown above the main area once this one is switched off. */
+  newQuiz?: ReactNode
 }) {
   const [mc, toggleMC] = useMCLine(), [setupOpen, setSetupOpen] = useState(false)
   const controls = useEventControls({room,now,disabled,pending,onCommand,finalizeBlocked})
@@ -44,6 +46,7 @@ export function OperatorPlay({ data, room, now, token, pending, disabled, notice
         {room.phase !== 'draft' && !collecting && room.pin && <div className="orientation-operator-pin"><span>Game PIN</span><strong>{room.pin}</strong></div>}
         <DialogTrigger asChild><button className={quizSecondary}><Settings2 aria-hidden="true" />Quiz setup and results</button></DialogTrigger>
       </header>
+      {newQuiz}
       {room.phase === 'draft' ? <main className="orientation-operator-setup">
         <div><p>{room.kind === 'official' ? 'Official quiz' : 'Practice quiz'} · Ready to open</p><h1>{room.title}</h1></div>
         <div className="orientation-before-open"><h2>Before you open</h2>{setupRows.map(row=><div className="orientation-setup-row" key={row.label}>

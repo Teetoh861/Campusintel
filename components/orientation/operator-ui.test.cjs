@@ -8,6 +8,8 @@ function room(extra={}) {
     facts:[{kind:'perfect',text:'Two players are still perfect.'}],top:[{name:'Ada',position:1,score:5,movement:1,isMe:true}],moments:[],
     podium:[{name:'Ada',position:1,score:14},{name:'Tobi',position:2,score:13},{name:'Chidi',position:3,score:12}],departments:[{name:'Finance',position:1,players:48,average:9.2}],winners:[{name:'Ada',position:1,prize:'Books'}],...extra}
 }
+const DEPARTMENTS=[{id:'10000000-0000-4000-8000-000000000001',name:'Accounting'},{id:'10000000-0000-4000-8000-000000000008',name:'Finance'}]
+class StubRequestError extends Error {constructor(signedOut,message,status){super(message);this.signedOut=signedOut;this.status=status}}
 async function fixture(run,{fakeMC=false}={}) {
   const load=Module._load,state={mc:true}
   Module._load=function(name,...args){
@@ -24,7 +26,7 @@ function props(r,now=t+17000) {
 }
 /** Drive host selection effects and polling replies without mounting unrelated controls. */
 function hostFixture(initial,run) {return fixture(async()=>{
-  const load=Module._load,oldWindow=global.window,state={data:initial,paths:[],frames:[],intervals:[],requests:[],reply:{status:'reset-off'},adopted:[],refreshes:0}
+  const load=Module._load,oldWindow=global.window,state={data:initial,paths:[],frames:[],intervals:[],requests:[],reply:{status:'reset-off'},adopted:[],refreshes:0,departments:DEPARTMENTS}
   let slots=[],index=0,effects=[],changed=false
   const hooks={
     useState(initial){const slot=index++;slots[slot]??={value:typeof initial==='function'?initial():initial};return [slots[slot].value,value=>{
@@ -43,7 +45,8 @@ function hostFixture(initial,run) {return fixture(async()=>{
       assert.equal(interval(state.data),1000,'host polling keeps its existing cadence')
       return {data:state.data,error:'',signedOut:false,receivedAt:null,refresh(){state.refreshes++},adopt(...args){state.adopted.push(args)}}
     }}
-    if(name==='@/lib/orientation/client')return {quizRequest:async(...args)=>{state.requests.push(args);return state.reply}}
+    if(name==='@/lib/orientation/client')return {QuizRequestError:StubRequestError,quizRequest:async(...args)=>{
+      state.requests.push(args);if(state.reply instanceof Error)throw state.reply;return state.reply}}
     if(name==='./useEventClock')return {useEventClock:()=>state.now??t+35000}
     if(name==='./OperatorPlay')return {OperatorPlay:({data})=>React.createElement('main',null,data.title)}
     return load.call(this,name,...args)
@@ -53,7 +56,7 @@ function hostFixture(initial,run) {return fixture(async()=>{
     state.settle=()=>{
       for(let turn=0;turn<10;turn++){
         index=0;effects=[];changed=false
-        const tree=OrientationHost({token:'rendered-session',initial}),html=renderToStaticMarkup(tree)
+        const tree=OrientationHost({token:'rendered-session',initial,departments:state.departments}),html=renderToStaticMarkup(tree)
         state.tree=tree
         state.frames.push({html,eventId:tree.props.data?.eventId??null})
         for(const effect of effects)effect()
@@ -108,9 +111,78 @@ test('every selected phase including draft uses one coordinated screen, with no 
       assert.doesNotMatch(html,/aria-label="MC line"|On phones now|Rehearsals and past quizzes/)
     }
     else assert.match(html,/On phones now/)
-    const host=renderToStaticMarkup(React.createElement(OrientationHost,{token:'rendered-session',initial:p.data}))
-    assert.match(host,/orientation-operator/);assert.doesNotMatch(host,/<select/)
+    const host=renderToStaticMarkup(React.createElement(OrientationHost,{token:'rendered-session',initial:p.data,departments:DEPARTMENTS}))
+    assert.match(host,/orientation-operator/)
+    // The host screen's one select is a new quiz's department, offered once the quiz is switched off; never a list of quizzes.
+    assert.equal((host.match(/<select/g)||[]).length,phase==='off'?1:0,phase)
+    if(phase==='off')assert.match(host,/<select id="orientation-new-quiz-department"/)
   }
+}))
+test('a new quiz is offered before any quiz exists and once the newest is switched off, never while one is in progress',()=>hostFixture({status:'empty',events:[]},state=>{
+  const html=state.settle()
+  assert.match(html,/<h1 class="text-3xl font-bold">Orientation quiz host<\/h1><section class="orientation-new-quiz" aria-labelledby="orientation-new-quiz-title"><h2 id="orientation-new-quiz-title">New quiz<\/h2>/)
+  assert.match(html,/<label for="orientation-new-quiz-department" class="student-filter-label">Department<\/label>/)
+  assert.match(html,/<option value="" disabled="" selected="">Choose department<\/option><option value="10000000-0000-4000-8000-000000000001">Accounting<\/option><option value="10000000-0000-4000-8000-000000000008">Finance<\/option><\/select>/)
+  assert.match(html,/<button type="submit" [^>]*disabled="">Create quiz<\/button>/)
+  assert.doesNotMatch(html,/Import a checked question pack|scripts\/orientation|role="status"/)
+  for(const phase of ['draft','lobby','live','ended','off']) {
+    state.data=hostData([{id:newest,title:'Accounting Orientation Quiz',kind:'official',phase}]);state.settle()
+    assert.equal(state.tree.props.newQuiz?.type?.name??null,phase==='off'?'NewQuiz':null,phase)
+  }
+  state.departments=[];state.data={status:'empty',events:[]}
+  const none=state.settle();assert.match(none,/<p>Reload this page to choose a department\.<\/p>/);assert.doesNotMatch(none,/<select|Create quiz/)
+}))
+test('Create quiz sends only the department, shows the new draft at once and refreshes; a second press while it is sending does nothing',()=>hostFixture(hostData(quizList),async state=>{
+  state.settle()
+  const created='90000000-0000-4000-8000-000000000005'
+  const draft={status:'ok',events:[{id:created,title:'Accounting Orientation Quiz',kind:'official',phase:'draft'},...quizList],eventId:created,
+    title:'Accounting Orientation Quiz',kind:'official',phase:'draft',pin:null,prizes:[],staff:[]}
+  state.reply=draft
+  const create=state.tree.props.newQuiz.props.onCreate
+  create(DEPARTMENTS[0].id);create(DEPARTMENTS[1].id)
+  state.settle();assert.equal(state.tree.props.newQuiz.props.creating,true);assert.equal(state.tree.props.newQuiz.props.disabled,true)
+  await new Promise(resolve=>setImmediate(resolve))
+  assert.deepEqual(state.requests,[['/api/orientation',{action:'create',department:DEPARTMENTS[0].id},'rendered-session']])
+  assert.equal(state.adopted.length,1);assert.deepEqual(state.adopted[0][0],draft);assert.equal(state.refreshes,1)
+  state.settle();assert.equal(state.tree.props.newQuiz.props.creating,false);assert.equal(state.tree.props.newQuiz.props.notice,'');assert.equal(state.tree.props.notice,'')
+}))
+test('when nothing is created the new quiz card says why, and nothing else on the host screen changes',()=>hostFixture(hostData(quizList),async state=>{
+  const cases=[[{status:'quiz-open'},'Another quiz is open. Try again once it has ended.'],[{status:'no-bank'},'The question bank isn’t loaded yet.'],
+    [{status:'no-department'},'That department isn’t available. Choose another.'],[{status:'invalid'},'The quiz was not created. Try again.'],
+    [new StubRequestError(false,'We couldn’t reach the quiz. Try again.',503),'The quiz was not created. Try again.'],
+    [new StubRequestError(false,'Reload this page to continue.',409),'Reload this page to continue.'],
+    [new TypeError('Failed to fetch'),'The quiz could not be confirmed. Check this page before trying again.']]
+  for(const [reply,message] of cases) {
+    state.reply=reply;state.settle();state.tree.props.newQuiz.props.onCreate(DEPARTMENTS[1].id)
+    await new Promise(resolve=>setImmediate(resolve));state.settle()
+    const card=state.tree.props.newQuiz.props
+    assert.equal(card.notice,message);assert.equal(card.creating,false);assert.equal(card.disabled,false);assert.equal(state.tree.props.notice,'')
+  }
+  assert.deepEqual(state.adopted,[]);assert.equal(state.refreshes,cases.length,'each attempt refreshes, so a quiz made despite a lost reply appears')
+  assert.ok(state.requests.every(request=>request[1].action==='create'&&request[1].department===DEPARTMENTS[1].id))
+}))
+test('the new quiz card sends the chosen department once, and nothing before one is chosen, while disabled or once it is gone',()=>fixture(()=>{
+  const load=Module._load,slots=[];let index=0
+  Module._load=function(name,...args){
+    if(name==='react')return {...React,useState(initial){const slot=index++;slots[slot]??={value:initial};return [slots[slot].value,value=>{slots[slot].value=value}]}}
+    return load.call(this,name,...args)
+  }
+  try {
+    const {NewQuiz}=require('./NewQuiz.tsx'),sent=[],submit=tree=>find(tree,'form').props.onSubmit({preventDefault(){}})
+    const render=(extra={})=>{index=0;return NewQuiz({departments:DEPARTMENTS,creating:false,disabled:false,notice:'',onCreate:department=>sent.push(department),...extra})}
+    const find=(tree,type)=>elementNodes(tree).find(node=>node.type===type)
+    let tree=render()
+    assert.equal(find(tree,'button').props.disabled,true,'nothing chosen yet');submit(tree);assert.deepEqual(sent,[])
+    find(tree,'select').props.onChange({target:{value:DEPARTMENTS[1].id}})
+    tree=render();assert.equal(find(tree,'select').props.value,DEPARTMENTS[1].id);assert.equal(find(tree,'button').props.disabled,false)
+    submit(tree);assert.deepEqual(sent,[DEPARTMENTS[1].id])
+    tree=render({disabled:true});assert.equal(find(tree,'button').props.disabled,true);assert.equal(find(tree,'select').props.disabled,true);submit(tree)
+    tree=render({departments:[DEPARTMENTS[0]]});assert.equal(find(tree,'select').props.value,'');submit(tree)
+    assert.deepEqual(sent,[DEPARTMENTS[1].id])
+    const html=renderToStaticMarkup(React.createElement(NewQuiz,{departments:DEPARTMENTS,creating:true,disabled:true,notice:'Another quiz is open. Try again once it has ended.',onCreate(){}}))
+    assert.match(html,/<select id="orientation-new-quiz-department" class="student-filter-select student-focus-control" disabled="">/)
+    assert.match(html,/>Creating…<\/button><\/form><p role="status">Another quiz is open\. Try again once it has ended\.<\/p><\/section>$/)
+  } finally {Module._load=load}
 }))
 test('MC switch hides and restores the line; live views never read the host question pack',()=>fixture(state=>{
   const {OperatorPlay}=require('./OperatorPlay.tsx'),{OperatorSwitches}=require('./OperatorSwitches.tsx')
