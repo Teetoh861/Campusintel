@@ -24,6 +24,8 @@ const BATCH_6 = 'ready-materials-batch-6'
 const FINAL_PACK = 'final-pack-2026-11-30'
 // Her pack of 1 Dec 2026, which replaces the final pack.
 const PACK_1DEC = 'final-pack-2026-12-01'
+// Her LAG-FIN343 update of 10 Dec 2026.
+const UPDATE_10DEC = 'update-2026-12-10'
 // How many of a copy's questions its revision rewrites: as many as its source's revision does, since a copy published its
 // source's questions exactly.
 const COPY_REVISED = { 'LAG-ACS209': 857, 'LAG-ACS213': 1254, FIN101: 251 }
@@ -400,6 +402,15 @@ const IMPORTS = [
   { code: 'ACS-CM207', catalogueTitle: 'Economics of Insurance', copyOf: 'ACS207', newCourse: true, slugSuffix: 'acs-cm207',
     contentKey: 'economics-insurance-acs-cm207', migration: '20261201110000_official_bank_acs_cm207.sql',
     expected: { published: 0, kept: 0, retired: 0, added: 105, bank: 105 } },
+  // Her LAG-FIN343 update of 10 Dec 2026 (owner): her file of the bank its last import publishes, in which six questions are
+  // worded to stand on their own ("question context") and 20 new questions, LAG-FIN343-169 to 188, join their topics. Every
+  // question on the site keeps its ids, topic, options, answer and explanation (planWordingRevision with `added`).
+  { code: 'LAG-FIN343', contentKey: 'econometrics-finance', batch: UPDATE_10DEC, wording: true,
+    revises: '20261130121200_official_bank_lag_fin343_wording_revision.sql',
+    prompts: ['LAG-FIN343-040', 'LAG-FIN343-042', 'LAG-FIN343-077', 'LAG-FIN343-079', 'LAG-FIN343-103', 'LAG-FIN343-150'],
+    options: [], explanations: [], added: Array.from({ length: 20 }, (_, n) => `LAG-FIN343-${169 + n}`),
+    migration: '20261210210000_official_bank_lag_fin343_10dec_revision.sql',
+    expected: { published: 168, kept: 168, revised: 6, retired: 0, added: 20, bank: 188 } },
 ]
 
 module.exports = { IMPORTS }
