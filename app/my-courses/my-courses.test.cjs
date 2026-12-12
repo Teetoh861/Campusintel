@@ -53,7 +53,7 @@ async function fixture(run) {
       cbtBankSizes: new Map() },
     progressError: null, progressReads: [], progress: { status: 'ok', now: '2026-10-29T09:00:00.000Z',
       open: null, latest: null, courses: new Map() },
-    profile, domainCalls: [], profileReads: 0, clientReads: 0, contextReads: 0,
+    profile, domainCalls: [], domainOptions: [], profileReads: 0, clientReads: 0, contextReads: 0,
     client: { source: 'request-scoped RLS client' },
   }
   const local = relative => path.join(__dirname, '../..', relative)
@@ -93,10 +93,11 @@ async function fixture(run) {
           assert.equal(client, state.client)
           return { status: 'ok', courses: state.result.courses }
         },
-        getCurrentStudentCoursesForVerifiedStudent: async (client, user) => {
+        getCurrentStudentCoursesForVerifiedStudent: async (client, user, options) => {
           assert.equal(client, state.client)
           assert.equal(user, state.context.user)
           state.domainCalls.push([client, user])
+          state.domainOptions.push(options)
           return state.result
         },
       }
@@ -137,6 +138,7 @@ test('verified student sees the PageBand, real context/counts and every course i
   const tree = await f.page(), html = renderToStaticMarkup(tree)
   assert.equal(nodes(tree).find(node => node.type?.name === 'AuthFlowSync').props.continuityToken, 'page:current-student:live-session')
   assert.deepEqual(f.state.domainCalls, [[f.state.client, f.state.context.user]])
+  assert.deepEqual(f.state.domainOptions, [{ directEntry: true }], 'My Courses alone asks for Direct Entry courses')
   assert.deepEqual(f.state.progressReads, ['live-session'])
   assert.doesNotMatch(html, FIGURES)
   assert.deepEqual([f.state.clientReads, f.state.contextReads, f.state.profileReads], [1, 1, 1])
@@ -442,4 +444,46 @@ test('a rejected practice read also leaves the page usable without figures or pr
   assert.ok(anchor(html, '/courses/resolved-slug'))
   assert.doesNotMatch(html, FIGURES)
   assert.doesNotMatch(html, /provider failure|We couldn’t load your courses|role="alert"/)
+}))
+
+test('Direct Entry: a 200 Level list gets one line directly under it, Add before any pick and Change after', async () => fixture(async f => {
+  const offer = added => [
+    { institutionalCourseId: 'gst102-id', code: 'GST102', title: 'GST102 institutional title', added: false },
+    { institutionalCourseId: 'gst111-id', code: 'GST111', title: 'GST111 institutional title', added },
+  ]
+  const line = /<div class="student-register-request" data-direct-entry="">([\s\S]*?)<\/div>/
+  f.state.result = { status: 'ok', selection, courses: [ready, unbuilt], cbtBankSizes: new Map(), directEntry: offer(false) }
+  let html = await f.render()
+  assert.equal(line.exec(html)[1].replace(/<[^>]+>/g, ''), 'Direct Entry student? Add your first-year GST courses.Add')
+  const add = anchor(html, '/my-courses/direct-entry')
+  assert.match(add, /aria-label="Add first-year GST courses"/)
+  assert.match(add, /student-register-request-link/)
+  assert.match(add, />Add<\/a>$/)
+  assert.equal((html.match(/data-direct-entry/g) || []).length, 1)
+  assert.ok(html.indexOf('</ul>') < html.indexOf('data-direct-entry') &&
+    html.indexOf('data-direct-entry') < html.indexOf('Missing material'), 'directly under the list, above the materials line')
+  assert.doesNotMatch(html, /100 Level GST for Direct Entry students/, 'nothing added yet, so no row carries the line')
+
+  f.state.result = { status: 'ok', selection, courses: [ready, { ...gst111, isFree: true, directEntry: true }, unbuilt],
+    cbtBankSizes: new Map(), directEntry: offer(true) }
+  html = await f.render()
+  assert.equal(line.exec(html)[1].replace(/<[^>]+>/g, ''), 'First-year GST courses for Direct EntryChange')
+  const change = anchor(html, '/my-courses/direct-entry')
+  assert.match(change, /aria-label="Change first-year GST courses"/)
+  assert.match(change, />Change<\/a>$/)
+  const courseRows = rows(html)
+  assert.equal(courseRows.length, 3)
+  assert.match(courseRows[1], /GST111 institutional title<\/h3><p class="student-course-row-progress">100 Level GST for Direct Entry students<\/p>/)
+  assert.equal((html.match(/100 Level GST for Direct Entry students/g) || []).length, 1)
+  assert.match(html, /3 courses · 2 ready to study/, 'an added course counts on the list')
+  assert.ok(anchor(html, '/courses/use-of-english'), 'and opens as normal')
+
+  // 100 and 300 Level (nothing offered), a failed read, and a read that did not ask: the page as it was.
+  for (const directEntry of [[], null, undefined]) {
+    f.state.result = { status: 'ok', selection, courses: [ready, unbuilt], cbtBankSizes: new Map(),
+      ...(directEntry === undefined ? {} : { directEntry }) }
+    html = await f.render()
+    assert.doesNotMatch(html, /Direct Entry|direct-entry/)
+    assert.match(html, /Missing material for one of your courses\?/)
+  }
 }))

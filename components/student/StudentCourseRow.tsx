@@ -15,7 +15,7 @@ export function presentStudentCourseRow(course: PresentableStudentCourse,
   CourseRowPresentation {
   // A repository-only identity never gains an institutional code; its title is the shelved route's.
   const identity: CourseRowIdentity = isInstitutionalStudentCourse(course)
-    ? { code: course.code, title: course.title }
+    ? { code: course.code, title: course.title, ...(course.directEntry ? { directEntry: true } : {}) }
     : { repositoryOnly: true, title: course.repository.route.course.title }
   if (isLockedStudentCourse(course)) return { ...identity, href: course.repository.route.href, locked: true,
     ...(course.content.reason ? { lockReason: course.content.reason } : {}),
