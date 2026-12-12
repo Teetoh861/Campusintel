@@ -94,7 +94,7 @@ test('a reset-off command reply shows the host message without adopting an incom
   assert.equal(done,false);assert.deepEqual(state.adopted,[]);assert.equal(state.refreshes,1)
   assert.deepEqual(state.requests[0].slice(0,2),['/api/orientation',{action:'reset',eventId:newest,questionId:null,target:undefined}])
   state.settle()
-  assert.equal(state.tree.props.notice,'You can reset a quiz once it has ended or been switched off.')
+  assert.equal(state.tree.props.notice,'You can reset a quiz after it has ended and before it is switched off.')
 }))
 test('every selected phase including draft uses one coordinated screen, with no retired panels or presentation links',()=>fixture(()=>{
   const {OperatorPlay}=require('./OperatorPlay.tsx'),{OrientationHost}=require('./OrientationHost.tsx')
@@ -104,12 +104,14 @@ test('every selected phase including draft uses one coordinated screen, with no 
     assert.match(html,/orientation-operator/);assert.match(html,/Orientation quiz host/);assert.match(html,/Quiz setup and results/)
     assert.doesNotMatch(html,/MC panel|Phone preview|Big screen|Open presentation|\/orientation\/screen/)
     assert.doesNotMatch(html,/<select|K7P 3XM/)
-    assert.equal((html.match(/role="switch"/g)||[]).length,2)
-    assert.match(html,/Phone sound/);assert.match(html,/MC line/)
+    // A switched-off quiz's screen is the start screen, with none of its controls (see the start screen test).
+    assert.equal((html.match(/role="switch"/g)||[]).length,phase==='off'?0:2)
+    if(phase!=='off'){assert.match(html,/Phone sound/);assert.match(html,/MC line/)}
     if(phase==='draft'){
       for(const label of ['2 questions and 1 spare','2 prizes set','1 staff can collect prizes','Open lobby','Students can join once the lobby opens. Nothing starts until you press Start quiz.'])assert.ok(html.includes(label),label)
       assert.doesNotMatch(html,/aria-label="MC line"|On phones now|Rehearsals and past quizzes/)
     }
+    else if(phase==='off')assert.match(html,/<main class="orientation-operator-start">/)
     else assert.match(html,/On phones now/)
     const host=renderToStaticMarkup(React.createElement(OrientationHost,{token:'rendered-session',initial:p.data,departments:DEPARTMENTS}))
     assert.match(host,/orientation-operator/)
@@ -256,13 +258,14 @@ test('main button keeps its next-action label while locked; the timer counts wha
     assert.equal(element.type.name,'ConfirmAction');assert.equal(element.props.action,action)
   }
 }))
-test('the main controls offer a confirmed reset for either kind only when resetAllowed is true and the phase is ended or off',()=>fixture(()=>{
+test('the main controls offer a confirmed reset for either kind only when resetAllowed is true and the quiz has ended, never once it is switched off',()=>fixture(()=>{
   const {OperatorPlay}=require('./OperatorPlay.tsx'),{OperatorSwitches}=require('./OperatorSwitches.tsx')
   for(const kind of ['practice','official'])for(const resetAllowed of [true,false,undefined])for(const phase of ['draft','lobby','live','ended','off']) {
     const r=room({kind,phase,finalizedAt:['ended','off'].includes(phase)?at(0):null}),calls=[],p=props(r,t+35000)
     p.data.resetAllowed=resetAllowed
     const html=renderToStaticMarkup(React.createElement(OperatorPlay,p))
-    const canReset=resetAllowed===true&&['ended','off'].includes(phase)
+    // An off quiz offers none even if a server still says resetAllowed, as one without this rule would.
+    const canReset=resetAllowed===true&&phase==='ended'
     assert.equal(html.includes('>Reset quiz</button>'),canReset,`${kind} ${phase}`)
     if(canReset)assert.match(html,/<div class="orientation-operator-controls">[\s\S]*>Reset quiz<\/button>/)
     const switches={room:r,resetAllowed,disabled:false,mc:true,toggleMC(){},onCommand:action=>calls.push(action)}
@@ -301,7 +304,7 @@ function screenFixture(run) {return fixture(async()=>{
     await run(state)
   }finally{Module._load=load;if(oldDocument===undefined)delete global.document;else global.document=oldDocument}
 })}
-test('the big screen offers Reset only once the quiz has ended or been switched off, for either kind',()=>screenFixture(async state=>{
+test('the big screen offers Reset only once the quiz has ended, for either kind, and never once it is switched off',()=>screenFixture(async state=>{
   const flush=()=>new Promise(resolve=>setImmediate(resolve))
   const screen=(kind,phase,asked=!['draft','lobby'].includes(phase))=>({status:'ok',operator:true,questionId:asked?room().question.id:null,
     room:room({kind,phase,finalizedAt:['ended','off'].includes(phase)?at(0):null,question:asked?room().question:null})})
@@ -310,9 +313,9 @@ test('the big screen offers Reset only once the quiz has ended or been switched 
   const menu=()=>elementNodes(state.render()).filter(n=>n.type?.name==='ConfirmAction')
   for(const kind of ['practice','official'])for(const phase of ['draft','lobby','live','ended','off']) {
     state.data=screen(kind,phase)
-    // Skip and Switch off are as before; Reset joins them only after the end or a switch-off.
+    // Skip and Switch off are as before; Reset joins them only after the end, and is gone once the quiz is switched off.
     assert.deepEqual(menu().map(n=>n.props.action),[...(phase==='live'?['skip']:[]),...(phase!=='off'?['off']:[]),
-      ...(['ended','off'].includes(phase)?['reset']:[])],`${kind} ${phase}`)
+      ...(phase==='ended'?['reset']:[])],`${kind} ${phase}`)
   }
   state.data=screen('official','ended')
   const reset=menu().find(n=>n.props.action==='reset')
@@ -320,9 +323,9 @@ test('the big screen offers Reset only once the quiz has ended or been switched 
   assert.equal(reset.props.children.props.onClick,undefined);assert.deepEqual(state.requests,[])
   reset.props.onConfirm();await flush()
   assert.deepEqual(state.requests,[['/api/orientation/screen',{action:'reset',eventId:id,questionId:room().question.id},'rendered-session']])
-  // Unchanged: with no question yet (switched off in the lobby) the big screen's Reset stays disabled.
+  // A quiz switched off in its lobby, with no question yet, offers no control at all.
   state.data=screen('practice','off',false)
-  assert.equal(menu().find(n=>n.props.action==='reset').props.disabled,true)
+  assert.deepEqual(menu(),[])
 }))
 test('Square version and setup View/Edit share a navy, bold, un-underlined 44px text-button style',()=>{
   const css=require('node:fs').readFileSync(require('node:path').join(__dirname,'../../styles/orientation-phone.css'),'utf8')
@@ -371,8 +374,88 @@ test('after the finale the host main area is prize collection: the winners, how 
   for(const text of ['Prize collection','Type the code on the winner&#x27;s phone.','Prize code','Check code','Winners','1 of 2 collected','Ada','Books','Collected','Tobi','Not yet','When everyone has collected, switch the quiz off.','Switch off quiz'])assert.ok(html.includes(text),text)
   assert.doesNotMatch(html,/K7P|Q2R|On phones now|Phone sound|aria-label="MC line"|Game PIN|Reset quiz/)
   html=render(ended,t+21999);assert.doesNotMatch(html,/Type the code on the winner/);assert.match(html,/On phones now/);assert.match(html,/Prize collection opens when it ends\./)
-  html=render(room({phase:'off',finalizedAt:at(0)}),t);assert.match(html,/Prize collection/);assert.doesNotMatch(html,/Switch off quiz/)
-  html=render(room({phase:'off',finalizedAt:at(0),kind:'practice'}),t,{resetAllowed:true});assert.match(html,/>Reset quiz<\/button>/)
+}))
+const lateWinners=[{playerId:'90000000-0000-4000-8000-000000000011',position:1,prize:'Books',name:'Ada',code:'K7P3XM',collectedAt:'2026-12-07T10:20:00Z'},
+  {playerId:'90000000-0000-4000-8000-000000000012',position:2,prize:'Voucher',name:'Tobi',code:'Q2R8ZT',collectedAt:null}]
+test('once the quiz is switched off the host page is a start screen: New quiz, one line for that quiz, and none of its run or controls',()=>fixture(()=>{
+  const {OperatorPlay}=require('./OperatorPlay.tsx'),{HostPlayTools}=require('./HostPlayTools.tsx')
+  const newQuiz=React.createElement('section',{className:'orientation-new-quiz'},React.createElement('h2',null,'New quiz'))
+  for(const kind of ['practice','official'])for(const resetAllowed of [true,false,undefined])for(const finalizedAt of [at(0),null])for(const won of [true,false]) {
+    // Switched off after the finale or during the lobby or questions, with or without winners.
+    const r=room({kind,phase:'off',finalizedAt}),p=props(r,t+35000),label=`${kind} ${resetAllowed} ${finalizedAt?'finalized':'early'} ${won?'winners':'none'}`
+    Object.assign(p.data,{resetAllowed,winners:won?lateWinners:[]})
+    const html=renderToStaticMarkup(React.createElement(OperatorPlay,{...p,newQuiz}))
+    assert.match(html,/<\/header><main class="orientation-operator-start"><section class="orientation-new-quiz"><h2>New quiz<\/h2><\/section><div class="orientation-last-quiz"><p><strong>Orientation quiz<\/strong> · Switched off<\/p>/,label)
+    assert.equal(html.includes('>Prize collection</button>'),won,label)
+    assert.match(html,/>Quiz setup and results<\/button>/,label)
+    assert.doesNotMatch(html,/On phones now|role="switch"|Phone sound|MC line|Game PIN|482913|orientation-operator-progress|Switch off|Skip to a spare|Reset quiz|Type the code|Prize code|K7P|Q2R/,label)
+    // Quiz setup and results keeps the quiz's results, and offers no Reset either.
+    const tools=renderToStaticMarkup(React.createElement(HostPlayTools,{data:{...p.data,title:'Orientation quiz',kind},origin:'',pending:false,prizesDirty:false,
+      onDirty(){},onDraft(){},command:async()=>true}))
+    assert.match(tools,/Orientation quiz · (Practice|Official) · Switched off<\/p>/,label);assert.match(tools,/Players and results/,label)
+    assert.doesNotMatch(tools,/Reset quiz|Switch off<\/button>/,label)
+  }
+  const html=renderToStaticMarkup(React.createElement(OperatorPlay,{...props(room({phase:'off'})),newQuiz,notice:'The quiz is unavailable. Try again.'}))
+  assert.match(html,/· Switched off<\/p><\/div><p class="orientation-operator-notice" role="status">The quiz is unavailable\. Try again\.<\/p><\/main>/)
+}))
+test('Prize collection opens the collection view for winners who come late, and Back to New quiz returns to the start screen',()=>fixture(()=>{
+  // The page's own state runs; hooks are slots, so each render reads what the last press set.
+  const load=Module._load,slots=[];let index=0
+  Module._load=function(name,...args){
+    if(name==='react')return {...React,
+      useState(initial){const slot=index++;slots[slot]??={value:typeof initial==='function'?initial():initial}
+        return [slots[slot].value,value=>{slots[slot].value=typeof value==='function'?value(slots[slot].value):value}]},
+      useRef(value){const slot=index++;return slots[slot]??={current:value}},useMemo(make){index++;return make()},useEffect(){index++}}
+    return load.call(this,name,...args)
+  }
+  try {
+    const {OperatorPlay}=require('./OperatorPlay.tsx')
+    const newQuiz=React.createElement('section',{className:'orientation-new-quiz'},'New quiz')
+    const off=room({phase:'off',finalizedAt:at(0)}),p=props(off,t+35000)
+    Object.assign(p.data,{resetAllowed:true,winners:lateWinners})
+    const render=(extra={})=>{index=0;return elementNodes(OperatorPlay({...p,token:'rendered-session',newQuiz,...extra}))}
+    const collection=nodes=>nodes.filter(n=>n.type?.name==='HostCollection')
+    const opener=nodes=>nodes.find(n=>n.type==='button'&&n.props.children==='Prize collection')
+    let nodes=render()
+    assert.ok(nodes.includes(newQuiz));assert.deepEqual(collection(nodes),[]);assert.equal(opener(nodes).props.autoFocus,false,'nothing takes focus at first')
+    opener(nodes).props.onClick()
+    for(let poll=0;poll<2;poll++){
+      nodes=render()
+      assert.equal(collection(nodes).length,1,'the collection view stays open across polls');assert.ok(!nodes.includes(newQuiz),'in place of the start screen')
+    }
+    const [view]=collection(nodes)
+    assert.equal(view.props.room,off);assert.equal(view.props.data,p.data);assert.equal(view.props.token,'rendered-session')
+    // The view's way back is the page's own, and takes focus when the view opens.
+    const back=elementNodes(view,{expand:['HostCollection']}).find(n=>n.type==='button'&&[n.props.children].flat().includes('Back to New quiz'))
+    assert.equal(back.props.onClick,view.props.onBack);assert.equal(back.props.autoFocus,true)
+    view.props.onBack()
+    nodes=render()
+    assert.deepEqual(collection(nodes),[]);assert.ok(nodes.includes(newQuiz),'Back to New quiz returns to the start screen')
+    assert.equal(opener(nodes).props.autoFocus,true,'focus returns to Prize collection')
+    // Another quiz, once it is switched off, starts on its own start screen; the way back is only for a switched-off quiz.
+    opener(nodes).props.onClick()
+    const next=room({eventId:newest,phase:'off',finalizedAt:at(0)})
+    nodes=render({room:next,data:{...p.data,eventId:newest,room:next}})
+    assert.deepEqual(collection(nodes),[]);assert.equal(opener(nodes).props.autoFocus,false)
+    const ended=room({phase:'ended',finalizedAt:at(0)})
+    nodes=render({room:ended,data:{...p.data,phase:'ended',room:ended}})
+    assert.equal(collection(nodes).length,1);assert.equal(collection(nodes)[0].props.onBack,undefined)
+  } finally {Module._load=load}
+}))
+test('opened late, the collection view still collects codes and offers the way back, but no Reset or Switch off',()=>fixture(()=>{
+  const {HostCollection}=require('./HostCollection.tsx')
+  const off=room({phase:'off',finalizedAt:at(0)})
+  for(const resetAllowed of [true,false,undefined]) {
+    const view={data:{...props(off).data,resetAllowed,winners:lateWinners},room:off,token:'rendered-session',disabled:false,notice:'',onCommand(){},onBack(){}}
+    const html=renderToStaticMarkup(React.createElement(HostCollection,view))
+    assert.match(html,/^<main class="orientation-operator-grid" data-view="collection"><div class="orientation-collection-back"><button type="button"[^>]*><svg[^>]*>[\s\S]*?<\/svg>Back to New quiz<\/button><\/div><section class="orientation-collection"/)
+    for(const text of ['Prize collection','Type the code on the winner&#x27;s phone.','Prize code','Check code','Winners','1 of 2 collected','Ada','Collected','Tobi','Not yet'])assert.ok(html.includes(text),text)
+    assert.doesNotMatch(html,/Reset quiz|Switch off quiz|orientation-collection-off|K7P|Q2R/,String(resetAllowed))
+  }
+  // After the finale of an ended quiz the view is as before: no way back, Switch off, and Reset where allowed.
+  const ended=room({phase:'ended',finalizedAt:at(0)})
+  const html=renderToStaticMarkup(React.createElement(HostCollection,{data:{...props(ended).data,resetAllowed:true,winners:lateWinners},room:ended,token:'rendered-session',disabled:false,notice:'',onCommand(){}}))
+  assert.doesNotMatch(html,/Back to New quiz/);assert.match(html,/>Switch off quiz<\/button>/);assert.match(html,/>Reset quiz<\/button>/)
 }))
 test('after question 10 the laptop sends End once when the final standings end, retries once after a failure, then offers the button; Draw follows the same rule',()=>{
   const timers=[]

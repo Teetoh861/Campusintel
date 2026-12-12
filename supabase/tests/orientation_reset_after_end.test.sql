@@ -1,15 +1,22 @@
 -- Reset after the end (20261209150000). With the setting off (the live site) the host can reset a quiz once it has
--- ended or been switched off, practice and official alike, and the database refuses it in draft, the lobby and during
--- the questions. With the setting on (the test site) reset works as before. What a reset removes and keeps is unchanged.
+-- ended, practice and official alike, and the database refuses it in draft, the lobby and during the questions. With
+-- the setting on (the test site) reset works as before. What a reset removes and keeps is unchanged. Since
+-- 20261211200000 a switched-off quiz is never reset, whatever the setting: orientation_no_reset_after_off.test.sql
+-- covers that rule, and the switched-off quizzes below are refused.
 begin;
 select no_plan();
 
--- Putting each changed line back gives the previous definition byte for byte.
-select is(md5(replace((select prosrc from pg_proc where oid='public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
+-- Putting each changed line back gives the previous definition byte for byte. Each line, changed since by
+-- 20261211200000, goes back first.
+select is(md5(replace(replace((select prosrc from pg_proc where oid='public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
+  $no_off$    if e.phase = 'off' or (not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase <> 'ended') then return jsonb_build_object('status','reset-off'); end if;$no_off$,
+  $new$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase not in ('ended','off') then return jsonb_build_object('status','reset-off'); end if;$new$),
   $new$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase not in ('ended','off') then return jsonb_build_object('status','reset-off'); end if;$new$,
   $old$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) then return jsonb_build_object('status','reset-off'); end if;$old$)),
   'd4983b58478868c3b11c25f698e0d639','the host command changes only its reset guard');
-select is(md5(replace((select prosrc from pg_proc where oid='public.orientation_host_state(uuid)'::regprocedure),
+select is(md5(replace(replace((select prosrc from pg_proc where oid='public.orientation_host_state(uuid)'::regprocedure),
+  $no_off$  state := state || jsonb_build_object('resetAllowed',state->>'phase' is distinct from 'off' and (coalesce((select reset_allowed from private.orientation_settings where id),false) or coalesce(state->>'phase' = 'ended',false)));$no_off$,
+  $new$  state := state || jsonb_build_object('resetAllowed',coalesce((select reset_allowed from private.orientation_settings where id),false) or coalesce(state->>'phase' in ('ended','off'),false));$new$),
   $new$  state := state || jsonb_build_object('resetAllowed',coalesce((select reset_allowed from private.orientation_settings where id),false) or coalesce(state->>'phase' in ('ended','off'),false));$new$,
   $old$  state := state || jsonb_build_object('resetAllowed',coalesce((select reset_allowed from private.orientation_settings where id),false));$old$)),
   'bf37f71c5228379a94c373c72d526517','the host state changes only resetAllowed');
@@ -209,38 +216,36 @@ select is(pg_temp.join('A',e.pin)->>'phase','lobby','a player joins with the new
   from official_before b join private.orientation_events e on e.id = b.event_id;
 select is(pg_temp.host(event_id,'reset'),'{"status":"reset-off"}'::jsonb,'reset is refused in the new lobby') from official_before;
 
--- The practice quiz is switched off during its questions, then reset from the big screen.
+-- The practice quiz is switched off during its questions. Since 20261211200000 the big screen's reset is refused.
 create temporary table practice as select event_id,pg_temp.host(event_id,'off')->>'phase' as phase from quiz where kind = 'practice';
 select is((select phase from practice),'off','the practice quiz is switched off during question 1');
-select is(pg_temp.offered(event_id),'true'::jsonb,'the switched-off practice quiz offers reset') from practice;
+select is(pg_temp.offered(event_id),'false'::jsonb,'the switched-off practice quiz offers no reset') from practice;
 create temporary table practice_before as select event_id,pg_temp.snapshot(event_id) as state from practice;
-select is(pg_temp.screen(event_id,'reset'),'{"status":"ok"}'::jsonb,'the big screen resets the switched-off practice quiz') from practice;
-select ok(pg_temp.cleared(state,pg_temp.snapshot(event_id)),'the switched-off practice quiz keeps only its setup')
-  from practice_before;
-select is(pg_temp.host(event_id,'lobby')->>'phase','lobby','the practice lobby opens again') from practice;
-select ok(e.pin ~ '^[0-9]{6}$' and e.pin is distinct from (b.state->'event'->>'pin'),'the practice lobby has a new PIN')
-  from practice_before b join private.orientation_events e on e.id = b.event_id;
+select is(pg_temp.screen(event_id,'reset'),'{"status":"reset-off"}'::jsonb,'the big screen cannot reset the switched-off practice quiz')
+  from practice;
+select is(pg_temp.snapshot(event_id),state,'the switched-off practice quiz keeps its run') from practice_before;
 
--- A quiz switched off in its lobby has no question, and resets with none.
+-- A quiz switched off in its lobby has no question; since 20261211200000 its reset is refused too.
 create temporary table lobby_off as select pg_temp.quiz('official','lobby off') as event_id;
 select pg_temp.open_lobby(event_id) from lobby_off;
 select is(pg_temp.host(event_id,'off')->>'phase','off','the official quiz is switched off in its lobby') from lobby_off;
+select is(pg_temp.offered(event_id),'false'::jsonb,'the switched-off lobby offers no reset') from lobby_off;
 create temporary table lobby_off_before as select event_id,pg_temp.snapshot(event_id) as state from lobby_off;
-select is(pg_temp.offered(event_id),'true'::jsonb,'the switched-off lobby offers reset') from lobby_off;
 select pg_temp.act('host');
-select is(public.orientation_host_command(event_id,'reset',null)->>'phase','draft','it resets without a question') from lobby_off;
-select ok(pg_temp.cleared(state,pg_temp.snapshot(event_id)),'its players go and its setup stays') from lobby_off_before;
+select is(public.orientation_host_command(event_id,'reset',null),'{"status":"reset-off"}'::jsonb,'its reset without a question is refused')
+  from lobby_off;
+select is(pg_temp.snapshot(event_id),state,'its players and setup stay') from lobby_off_before;
 
--- A practice quiz that ended and was switched off after prize collection also resets.
+-- A practice quiz that ended and was switched off after prize collection: since 20261211200000 it is not reset either.
 create temporary table ended_off as select pg_temp.quiz('practice','ended then off') as event_id;
 select pg_temp.open_lobby(event_id) from ended_off;
 select pg_temp.play_first(event_id) from ended_off;
 select is(pg_temp.finish(event_id)->>'phase','ended','the practice quiz ends') from ended_off;
 select is(pg_temp.host(event_id,'off')->>'phase','off','it is switched off after the end') from ended_off;
+select is(pg_temp.offered(event_id),'false'::jsonb,'the switched-off ended quiz offers no reset') from ended_off;
 create temporary table ended_off_before as select event_id,pg_temp.snapshot(event_id) as state from ended_off;
-select is(pg_temp.offered(event_id),'true'::jsonb,'the switched-off ended quiz offers reset') from ended_off;
-select is(pg_temp.host(event_id,'reset')->>'phase','draft','the switched-off ended quiz resets') from ended_off;
-select ok(pg_temp.cleared(state,pg_temp.snapshot(event_id)),'its run goes and its setup stays') from ended_off_before;
+select is(pg_temp.host(event_id,'reset'),'{"status":"reset-off"}'::jsonb,'the switched-off ended quiz is not reset') from ended_off;
+select is(pg_temp.snapshot(event_id),state,'its run and setup stay') from ended_off_before;
 
 -- The test site: with the setting on, reset is offered in every phase and works as before.
 update private.orientation_settings set reset_allowed = true where id;
@@ -262,15 +267,16 @@ select is(pg_temp.screen(event_id,'reset'),'{"status":"ok"}'::jsonb,'the big scr
   from test_live;
 select ok(pg_temp.cleared(state,pg_temp.snapshot(event_id)),'the live official quiz keeps only its setup') from test_live;
 
--- Without a settings row the live rule applies: refused in the lobby, allowed once switched off.
+-- Without a settings row the live rule applies: refused in the lobby, and since 20261211200000 once switched off too.
 delete from private.orientation_settings where id;
 create temporary table no_setting as select pg_temp.quiz('practice','no setting') as event_id;
 select pg_temp.open_lobby(event_id) from no_setting;
 select is(pg_temp.offered(event_id),'false'::jsonb,'with no settings row the lobby offers no reset') from no_setting;
 select is(pg_temp.host(event_id,'reset'),'{"status":"reset-off"}'::jsonb,'with no settings row a lobby reset is refused') from no_setting;
 select is(pg_temp.host(event_id,'off')->>'phase','off','the quiz is switched off') from no_setting;
-select is(pg_temp.offered(event_id),'true'::jsonb,'with no settings row the switched-off quiz offers reset') from no_setting;
-select is(pg_temp.host(event_id,'reset')->>'phase','draft','with no settings row the switched-off quiz resets') from no_setting;
+select is(pg_temp.offered(event_id),'false'::jsonb,'with no settings row the switched-off quiz offers no reset') from no_setting;
+select is(pg_temp.host(event_id,'reset'),'{"status":"reset-off"}'::jsonb,'with no settings row the switched-off quiz is not reset')
+  from no_setting;
 
 select * from finish();
 rollback;

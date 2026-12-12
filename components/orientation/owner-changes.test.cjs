@@ -113,7 +113,8 @@ test('the dialog names one quiz and exposes only the confirmed controls allowed 
     const details=nodes.filter(n=>n.type==='details'),confirms=nodes.filter(n=>n.type?.name==='ConfirmAction')
     assert.equal(details.length,1);assert.match(renderToStaticMarkup(details[0]),/Players and results/)
     assert.ok(confirms.every(n=>!elementNodes(details[0]).includes(n)),'controls are outside the closed results section')
-    const expected=[...(phase==='live'?['skip']:[]),...(phase!=='off'?['off']:[]),...(resetAllowed===true&&phase!=='draft'?['reset']:[])]
+    // A switched-off quiz is finished for good: no Reset, even where the site allows reset.
+    const expected=[...(phase==='live'?['skip']:[]),...(phase!=='off'?['off']:[]),...(resetAllowed===true&&!['draft','off'].includes(phase)?['reset']:[])]
     assert.deepEqual(confirms.map(n=>n.props.action),expected,`${kind} ${phase}`)
     for (const [action,text] of [['skip','Skip to a spare'],['off','Switch off'],['reset','Reset quiz']]) {
       assert.equal(html.includes(`>${text}</button>`),expected.includes(action),`${kind} ${phase}: ${text}`)

@@ -15,10 +15,13 @@ select throws_ok($$insert into private.orientation_settings default values$$,'23
 select throws_ok($$update private.orientation_settings set reset_allowed = null$$,'23502',null,'reset permission cannot be null');
 
 -- Exact source-body fingerprints from 20261204100300_orientation_event_projection.sql. Undo only the
--- authorized start/opening/reset-cache changes, reset guard (with its 20261209150000 reset-after-end form) and
--- ten-question pacing (20261209090000: Next and End gates, last question, answer time); every other byte must still match.
-select is(md5(replace(replace(replace(replace(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid =
+-- authorized start/opening/reset-cache changes, reset guard (with its 20261209150000 reset-after-end and
+-- 20261211200000 no-reset-after-off forms), resetAllowed (with the same two forms) and ten-question pacing
+-- (20261209090000: Next and End gates, last question, answer time); every other byte must still match.
+select is(md5(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid =
   'public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
+  $no_off$    if e.phase = 'off' or (not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase <> 'ended') then return jsonb_build_object('status','reset-off'); end if;$no_off$,
+  $after_end$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase not in ('ended','off') then return jsonb_build_object('status','reset-off'); end if;$after_end$),
   $after_end$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase not in ('ended','off') then return jsonb_build_object('status','reset-off'); end if;$after_end$,
   $new_guard$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) then return jsonb_build_object('status','reset-off'); end if;$new_guard$),
   $new_gate$      if p_action = 'next' and clock_timestamp() < r.closes_at + interval '4 seconds' then$new_gate$,
@@ -40,7 +43,9 @@ select is(md5(replace(replace(replace(replace(replace(replace(replace(replace(re
   $new_guard$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) then return jsonb_build_object('status','reset-off'); end if;$new_guard$,
   $old_guard$    if e.kind <> 'practice' then return jsonb_build_object('status','official'); end if;$old_guard$)),
   '031c586fb9ef1d6fe3b59a520317d42a','host command differs only in the reset guard, authorized start and opening offsets, reset caches and ten-question pacing');
-select is(md5(replace(replace((select prosrc from pg_proc where oid = 'public.orientation_host_state(uuid)'::regprocedure),
+select is(md5(replace(replace(replace((select prosrc from pg_proc where oid = 'public.orientation_host_state(uuid)'::regprocedure),
+  $no_off$  state := state || jsonb_build_object('resetAllowed',state->>'phase' is distinct from 'off' and (coalesce((select reset_allowed from private.orientation_settings where id),false) or coalesce(state->>'phase' = 'ended',false)));$no_off$,
+  $after_end$  state := state || jsonb_build_object('resetAllowed',coalesce((select reset_allowed from private.orientation_settings where id),false) or coalesce(state->>'phase' in ('ended','off'),false));$after_end$),
   $after_end$  state := state || jsonb_build_object('resetAllowed',coalesce((select reset_allowed from private.orientation_settings where id),false) or coalesce(state->>'phase' in ('ended','off'),false));$after_end$,
   $setting$  state := state || jsonb_build_object('resetAllowed',coalesce((select reset_allowed from private.orientation_settings where id),false));$setting$),
   $reset_line$  state := state || jsonb_build_object('resetAllowed',coalesce((select reset_allowed from private.orientation_settings where id),false));
@@ -138,13 +143,17 @@ select is(array[
 select pg_temp.act('host');
 select is(public.orientation_host_state('e6190000-0000-4000-8000-000000000000')->'resetAllowed','false'::jsonb,
   'an empty host state also reports reset disabled');
--- Since 20261209150000 a quiz that has ended or been switched off can be reset with the setting off too, and every
--- earlier phase is still refused: orientation_reset_after_end.test.sql covers that rule. These runs stay intact here.
-select is(public.orientation_host_state(event_id)->'resetAllowed','true'::jsonb,
-  kind || ' ' || phase || ' host state offers reset with the setting off') from runs;
+-- Since 20261209150000 a quiz that has ended can be reset with the setting off too, and every earlier phase is still
+-- refused: orientation_reset_after_end.test.sql covers that rule. Since 20261211200000 a switched-off quiz is never
+-- reset, whatever the setting: orientation_no_reset_after_off.test.sql covers that rule. These runs stay intact here.
+select is(public.orientation_host_state(event_id)->'resetAllowed',to_jsonb(phase = 'ended'),
+  kind || ' ' || phase || ' host state ' || case when phase = 'ended' then 'offers' else 'offers no' end || ' reset with the setting off')
+  from runs;
 
 update private.orientation_settings set reset_allowed = true where id;
-select is(public.orientation_host_state(event_id)->'resetAllowed','true'::jsonb,kind || ' host state reports reset enabled') from runs;
+select is(public.orientation_host_state(event_id)->'resetAllowed',to_jsonb(phase = 'ended'),
+  kind || ' ' || phase || ' host state ' || case when phase = 'ended' then 'reports reset enabled' else 'still offers no reset' end)
+  from runs;
 select pg_temp.act('A');
 select throws_ok(format('select public.orientation_host_command(%L,''reset'',%L)',event_id,state->'event'->>'current_round'),
   '42501',null,kind || ' rejects reset by an ordinary student') from runs join before_reset using(event_id);
@@ -158,31 +167,36 @@ select ok(not has_function_privilege(role,'public.orientation_host_command(uuid,
 
 select pg_temp.act('host');
 select is(public.orientation_host_command(event_id,'reset',(state->'event'->>'current_round')::uuid)->>'phase','draft',
-  kind || ' ' || phase || ' resets when the setting is on') from runs join before_reset using(event_id);
+  kind || ' ' || phase || ' resets when the setting is on') from runs join before_reset using(event_id) where phase = 'ended';
+select is(public.orientation_host_command(event_id,'reset',(state->'event'->>'current_round')::uuid),'{"status":"reset-off"}'::jsonb,
+  kind || ' ' || phase || ' is refused when the setting is on') from runs join before_reset using(event_id) where phase = 'off';
 create temporary table after_reset as select event_id,pg_temp.snapshot(event_id) as cleared from runs;
+select is(cleared,state,kind || ' ' || phase || ' keeps its whole run')
+  from runs join before_reset using(event_id) join after_reset using(event_id) where phase = 'off';
 select is(cleared->'orientation_questions',state->'orientation_questions',kind || ' keeps every question')
-  from runs join before_reset using(event_id) join after_reset using(event_id);
+  from runs join before_reset using(event_id) join after_reset using(event_id) where phase = 'ended';
 select is(cleared->'orientation_staff',state->'orientation_staff',kind || ' keeps its staff')
-  from runs join before_reset using(event_id) join after_reset using(event_id);
+  from runs join before_reset using(event_id) join after_reset using(event_id) where phase = 'ended';
 select is(cleared->'event'->'prizes',state->'event'->'prizes',kind || ' keeps its prizes')
-  from runs join before_reset using(event_id) join after_reset using(event_id);
+  from runs join before_reset using(event_id) join after_reset using(event_id) where phase = 'ended';
 select is(cleared->'event'->'kind',state->'event'->'kind',kind || ' keeps its quiz kind')
-  from runs join before_reset using(event_id) join after_reset using(event_id);
+  from runs join before_reset using(event_id) join after_reset using(event_id) where phase = 'ended';
 select is(cleared - array['event','orientation_questions','orientation_staff'],jsonb_build_object(
     'orientation_players','[]'::jsonb,'orientation_rounds','[]'::jsonb,'orientation_answers','[]'::jsonb,
     'orientation_final_scores','[]'::jsonb,'orientation_winners','[]'::jsonb,'orientation_draws','[]'::jsonb,
     'orientation_tallies','[]'::jsonb,'orientation_tally_scores','[]'::jsonb,'orientation_round_stats','[]'::jsonb,
     'orientation_ratings','[]'::jsonb),kind || ' clears all players, answers, winners, rounds, tallies, draws, ratings and caches')
-  from runs join after_reset using(event_id);
+  from runs join after_reset using(event_id) where phase = 'ended';
 select is(cleared->'event',state->'event' || jsonb_build_object('phase','draft','pin',null,'started_at',null,'starts_at',null,
     'current_round',null,'ended_at',null,'frozen_prizes',null,'winners_finalized',false,'big_screen',false,'sound',true,
     'finalized_at',null,'department_board',null,'podium',null,'final_top',null,'public_winners',null,'ratings_summary',null),
   kind || ' clears exactly the previous reset fields and display caches')
-  from runs join before_reset using(event_id) join after_reset using(event_id);
+  from runs join before_reset using(event_id) join after_reset using(event_id) where phase = 'ended';
 
--- An absent settings row also fails closed, even when the quiz is already a draft.
+-- An absent settings row also fails closed, for the drafts reset above and for the quizzes still switched off.
 delete from private.orientation_settings where id;
 select is(public.orientation_host_state(event_id)->'resetAllowed','false'::jsonb,'missing settings hide reset') from runs;
-select is(public.orientation_host_command(event_id,'reset',null)->>'status','reset-off','missing settings refuse reset') from runs;
+select is(public.orientation_host_command(event_id,'reset',e.current_round)->>'status','reset-off','missing settings refuse reset')
+  from runs join private.orientation_events e on e.id = runs.event_id;
 select * from finish();
 rollback;

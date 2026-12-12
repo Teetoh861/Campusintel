@@ -23,7 +23,8 @@ export function OperatorSwitches({ room, resetAllowed = false, disabled, mc, tog
         <button className={quizSecondary} disabled={disabled}><Power aria-hidden="true" />Switch off</button>
       </ConfirmAction>
     </div></div>}
-    {resetAllowed && (room.phase === 'ended' || room.phase === 'off') && <ConfirmAction action="reset" disabled={disabled} onConfirm={() => onCommand('reset')}>
+    {/* Only after the end: a switched-off quiz is finished for good and is never reset. */}
+    {resetAllowed && room.phase === 'ended' && <ConfirmAction action="reset" disabled={disabled} onConfirm={() => onCommand('reset')}>
       <button className={quizSecondary} disabled={disabled}>Reset quiz</button>
     </ConfirmAction>}
   </section>
