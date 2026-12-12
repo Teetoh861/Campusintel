@@ -51,8 +51,8 @@ export async function verifyOrder(deps: VerifyDeps, orderId: string, source: Ful
   if (decision.action === 'fulfil') {
     const result = await call(deps.rpc, 'fulfil_payment', { p_order_id: order.id, p_provider: provider.id,
       p_provider_payment_id: decision.paymentId, p_provider_status: decision.status, p_amount_kobo: decision.amountKobo,
-      p_currency: decision.currency, p_method: decision.method, p_provider_paid_at: decision.paidAt, p_source: source,
-      p_actor: actor }, fulfilResult, source === 'operator' ? { timeoutMs: OPERATOR_WRITE_TIMEOUT_MS } : undefined)
+      p_requested_kobo: decision.requestedKobo, p_currency: decision.currency, p_method: decision.method,
+      p_provider_paid_at: decision.paidAt, p_source: source, p_actor: actor }, fulfilResult, source === 'operator' ? { timeoutMs: OPERATOR_WRITE_TIMEOUT_MS } : undefined)
     return { state: 'fulfilment', outcome: result.outcome ?? null, orderStatus: result.order_status ?? null, result }
   }
   if (decision.action === 'outcome' && OPEN.has(order.status)) {

@@ -539,13 +539,15 @@ select is((select count(*)::int from private.campus_bot_replies where user_id = 
 
 -- 9. Payments: the functions are exactly as they were ---------------------------------------------------------------------
 -- Expected values: md5(pg_get_functiondef) recorded from the database before this migration was applied
--- (supabase/tests/fixtures/owner_tester_access_functiondefs.json, "unchanged").
+-- (supabase/tests/fixtures/owner_tester_access_functiondefs.json, "unchanged"), except fulfil_payment, refund_assessment
+-- and refund_order: 20261212110000_payment_fee_not_overpaid.sql redefines them (Bachs' processing fee), and theirs are
+-- recorded from the database after it (12 Dec 2026, Supabase CLI 2.109.1).
 select is(md5(pg_get_functiondef(x.fn::regprocedure)), x.expected, x.fn || ' is byte-identical')
   from (values
     ('public.attach_payment_checkout(uuid,text,text,text,timestamp with time zone)', '44c7b7c3838cdf311073d0546ae22ec0'),
     ('public.claim_payment_checks(integer,boolean,uuid)', 'a8c71a05c3ce0d551f3753fa9a7fbbc4'),
     ('public.create_payment_order(uuid,text,bigint,uuid,text,text)', 'c732344dee71e1eb66081153378ba39b'),
-    ('public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamp with time zone,text,text)', '192355fbaad804000e1a67b582b95808'),
+    ('public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamp with time zone,text,text,bigint)', 'a502c2dde780117c9f7da46999184a1f'),
     ('public.get_my_payment_order(uuid)', '43e297e6f22f1e96e48c805140dda649'),
     ('public.plans_on_sale()', 'a92ab56296d74f046ab2d42ae74b8df0'),
     ('private.course_selection_state_for(uuid,uuid,timestamp with time zone,timestamp with time zone)', '4671132487086bb7dc04fc1d06773b88'),
@@ -553,14 +555,14 @@ select is(md5(pg_get_functiondef(x.fn::regprocedure)), x.expected, x.fn || ' is 
     ('private.has_current_paid_plan(uuid,timestamp with time zone)', 'c3ed6b857fd1211daffa45dfa1fbda86'),
     ('private.mark_plan_use(uuid,text,uuid,text,timestamp with time zone)', '4440c34cace05978a9be32673a424587'),
     ('private.plan_use_events_guard()', '9a54cbe23a0368025ed93e6329aae665'),
-    ('private.refund_assessment(private.payment_orders,private.payment_fulfilments,text[],timestamp with time zone)', '09373aceace63856d30391dc4b8e07df'),
+    ('private.refund_assessment(private.payment_orders,private.payment_fulfilments,text[],timestamp with time zone)', '004e0ae0e0d14153818ee16b8c106fd8'),
     ('public.record_payment_check(uuid,text,uuid)', '289cb631c35da3b3070f8d8c94b7a3c3'),
     ('public.record_payment_event(text,text,text,uuid,text)', '54cee0fbe9d81711d7e8824c5a17c5ef'),
     ('public.record_payment_outcome(uuid,text,text,text)', 'b17d154f162a1bc00d2a41983c16b901'),
     ('public.record_plan_use(uuid,text,uuid,text)', 'a18ddb169965f44908a681e4a95231f2'),
     ('public.record_refund_result(uuid,text,text,text,text,text)', 'a635517167f25ebbf120f176be599e6b'),
     ('public.refund_eligibility(uuid,text[],timestamp with time zone,uuid)', 'b0cd7713c12f9e2f20e358380d220259'),
-    ('public.refund_order(uuid,text,uuid,text[],text,text,timestamp with time zone,uuid)', '3f1d8364717659b2e5466ff4fd233722')) x(fn, expected);
+    ('public.refund_order(uuid,text,uuid,text[],text,text,timestamp with time zone,uuid)', '1746c195a6ddcf68298f7b0af359bc19')) x(fn, expected);
 
 -- 10. Account deletion: the tester row goes with the account, the audit stays --------------------------------------------
 select is((select confdeltype::text from pg_constraint where conrelid = 'private.tester_accounts'::regclass and contype = 'f'),
