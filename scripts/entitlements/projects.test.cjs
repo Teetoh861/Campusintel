@@ -10,7 +10,7 @@ const COMMANDS = ['status', 'grant', 'change-grant', 'early-access-report', 'con
   'payment-fulfil', 'refund', 'refund-retry', 'reconcile-now', 'tester-grant', 'tester-revoke', 'tester-status']
 COMMANDS.push('campus-bot-feature', 'campus-bot-reply-limits', 'campus-bot-checker', 'campus-bot-set-checker',
   'campus-bot-course', 'campus-bot-clear-explanations', 'campus-bot-status', 'campus-bot-explanations',
-  'import-early-access', 'member', 'reconcile-early-access')
+  'import-early-access', 'member', 'reconcile-early-access', 'promo-code', 'promo-uses')
 
 test('every command refuses a missing, invalid or mismatched project before reading a key or sending anything', async () => {
   let reads = 0, sent = 0

@@ -202,6 +202,17 @@ test('Confirm and pay posts the plan, revision, request id and token only, and i
       listeners.get('pageshow')({ persisted: true })
       assert.match(html(), /<button type="submit" aria-busy="false"/, 'Back from the payment page lets the student pay again')
     })
+    // An applied promo code goes with the form (the order checks it again); Pay shows the price after it.
+    await drive('./checkout/CheckoutForm.tsx', 'CheckoutForm', { plan: 'plus_session', priceKobo: 1050000,
+      promoCode: 'LEGACY500', expectedRevision: 7, requestId: 'b7c6d5e4-0000-4000-8000-000000000001',
+      continuityToken: 'page-token' },
+    async ({ html }) => {
+      const markup = html()
+      const fields = [...markup.matchAll(/<input type="hidden" name="([^"]+)" value="([^"]*)"/g)].map(m => m[1])
+      assert.deepEqual(fields, ['plan', 'expected_profile_revision', 'request_id', 'return_path', 'continuity', 'promo_code'])
+      assert.match(markup, /name="promo_code" value="LEGACY500"/)
+      assert.match(text(markup), /Pay ₦10,500 Secure payment by Bachs\. A processing fee is added at checkout/)
+    })
   } finally { delete global.window }
 })
 
@@ -210,10 +221,14 @@ test('the checkout reason is read in the browser and shows once: never in the fi
     'checkout-expired': 'Your payment session expired. Please try again.',
     'selection-changed': 'Your courses changed. Check the list below, then try again.',
     'session-changed': 'Reload this page to continue.', 'invalid-request': "Payment couldn’t start. Refresh the page and try again.",
-    'something-new': 'Payment couldn’t start. Please try again.' }
+    'something-new': 'Payment couldn’t start. Please try again.',
+    // The code changed between showing the price and Pay (the route drops it from the address).
+    'promo-invalid': 'That code isn’t valid.', 'promo-ended': 'This promo has ended.',
+    'promo-used': 'You’ve already used this code.', 'promo-not-for-plan': 'This code doesn’t apply to this plan.' }
   const line = lines.unavailable
   const CheckoutForm = props => React.createElement('checkout-form', { 'data-plan': props.plan, 'data-price': String(props.priceKobo),
     'data-revision': String(props.expectedRevision), 'data-request': props.requestId, 'data-token': props.continuityToken })
+  const PromoCode = props => React.createElement('promo-code', { 'data-code': props.code ?? '' })
   /** One mount of the screen at `location`; the browser's replace changes that address, as a real one would. */
   async function screen(location, run) {
     const listeners = new Map(), replaced = [], timers = []
@@ -224,8 +239,9 @@ test('the checkout reason is read in the browser and shows once: never in the fi
     try {
       await drive('./checkout/ConfirmAndPay.tsx', 'ConfirmAndPay', { plan: 'plus_session', priceKobo: 1100000,
         expectedRevision: 7, requestId: 'b7c6d5e4-0000-4000-8000-000000000001', continuityToken: 'page-token',
-        children: React.createElement('course-list') },
-      ({ render, html }) => run({ render, html, listeners, replaced, timers }), { './CheckoutForm': { CheckoutForm } })
+        promo: { code: null, applied: null, problem: null, appliedCode: null }, children: React.createElement('course-list') },
+      ({ render, html }) => run({ render, html, listeners, replaced, timers }),
+      { './CheckoutForm': { CheckoutForm }, './PromoCode': { PromoCode } })
     } finally { delete global.window }
   }
   const at = search => ({ href: `https://campusintell.test/access/checkout${search}` })
@@ -247,7 +263,8 @@ test('the checkout reason is read in the browser and shows once: never in the fi
     const paying = html()
     assert.ok(!paying.includes(line), 'paying again hides the last attempt\'s reason')
     assert.doesNotMatch(paying, /role="alert"/)
-    assert.match(paying, /<course-list><\/course-list><checkout-form /)
+    assert.match(paying, /<course-list><\/course-list><promo-code data-code=""><\/promo-code><checkout-form /,
+      'the courses, the promo code, then Pay')
   })
   // Back to this entry after an in-app link mounts the screen again: the address has no reason now, so none shows.
   assert.equal(location.href, 'https://campusintell.test/access/checkout?plan=plus_session')
@@ -272,6 +289,21 @@ test('the checkout reason is read in the browser and shows once: never in the fi
       assert.doesNotMatch(shown, /charged/i, status)
     })
   }
+  // Editing the promo code clears a reason about it.
+  await screen(at('?plan=plus_session&status=promo-ended'), async ({ render, html }) => {
+    html()
+    assert.ok(html().includes('This promo has ended.'))
+    find(render(), node => node.type === PromoCode).props.onEdit()
+    assert.ok(!html().includes('This promo has ended.'), 'the reason goes as the student edits the code')
+    assert.equal(find(render(), node => node.type === CheckoutForm).props.promoCode, null, 'Pay sends no code')
+  })
+  // Refused for the student's department: the page opens at the promo field, which says why; nothing at the top.
+  await screen(at('?plan=plus_session&code=LEGACY500&status=promo-not-for-department#promo'), async ({ html, timers, replaced }) => {
+    html()
+    assert.doesNotMatch(html(), /role="alert"/)
+    timers[0]()
+    assert.deepEqual(replaced, [[null, '/access/checkout?plan=plus_session&code=LEGACY500#promo']], 'the code and the field stay')
+  })
   // A status with no line of its own (already-paid) still leaves the address; a clean address is left alone.
   await screen(at('?plan=plus_session&status=already-paid'), async ({ html, replaced, timers }) => {
     html()
@@ -284,6 +316,39 @@ test('the checkout reason is read in the browser and shows once: never in the fi
     assert.match(html(), /<checkout-form /)
     assert.deepEqual(replaced, [])
     assert.equal(timers.length, 0)
+  })
+})
+
+test('Have a promo code?: closed until there is something to say; Apply reloads the page with the code; editing clears the message', async () => {
+  const props = { plan: 'standard_semester', code: null, applied: null, problem: null }
+  await drive('./checkout/PromoCode.tsx', 'PromoCode', props, async ({ html }) => {
+    const markup = html()
+    assert.match(markup, /^<details id="promo"><summary [^>]*>Have a promo code\?<\/summary>/, 'closed, one link')
+    assert.match(markup, /<form [^>]*action="\/access\/checkout#promo" method="get"><input type="hidden" name="plan" value="standard_semester"\/>/)
+    assert.match(markup, /<label for="promo-code"[^>]*>Promo code<\/label>/)
+    assert.match(markup, /<input id="promo-code" type="text" maxLength="32" autoCapitalize="characters" autoCorrect="off" autoComplete="off" spellCheck="false" aria-invalid="false" [^>]*name="code" value=""\/>/)
+    assert.match(markup, /<button type="submit"[^>]*>Apply<\/button>/)
+    assert.doesNotMatch(markup, /required|promo-code-message/, 'an empty Apply takes the code away')
+  })
+  await drive('./checkout/PromoCode.tsx', 'PromoCode', { ...props, code: 'LEGACY500',
+    applied: '₦500 off with the LEGACY500 promo.' }, async ({ html }) => {
+    const markup = html()
+    assert.match(markup, /^<details id="promo"><summary [^>]*>₦500 off with the LEGACY500 promo\.<\/summary>/,
+      'applied: the line names the promo, the field one tap away')
+    assert.match(markup, /name="code" value="LEGACY500"/)
+  })
+  const edits = []
+  await drive('./checkout/PromoCode.tsx', 'PromoCode', { ...props, code: 'LEGACY500', problem: 'This promo has ended.',
+    onEdit: () => edits.push(1) }, async ({ render, html }) => {
+    const markup = html()
+    assert.match(markup, /^<details id="promo" open=""><summary [^>]*>Have a promo code\?<\/summary>/, 'open to say why')
+    assert.match(markup, /aria-invalid="true" aria-describedby="promo-code-message"/)
+    assert.match(markup, /<p id="promo-code-message"[^>]*>This promo has ended\.<\/p><\/form><\/details>$/)
+    find(render(), node => node.type === 'input' && node.props.name === 'code').props.onChange()
+    const edited = html()
+    assert.doesNotMatch(edited, /This promo has ended|promo-code-message/)
+    assert.match(edited, /aria-invalid="false"/)
+    assert.deepEqual(edits, [1], 'the confirm screen hears the edit')
   })
 })
 

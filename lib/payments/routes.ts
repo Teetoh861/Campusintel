@@ -7,6 +7,8 @@ import { timingSafeEqual } from 'node:crypto'
 import { NextResponse } from 'next/server'
 import { z } from 'zod'
 import { PLAN_KEYS, startCheckout } from './checkout'
+import { PROMO_ANCHOR, PROMO_PARAM } from './paths'
+import { PROMO_CODE } from './promo'
 import type { PaymentProvider } from './provider'
 import type { PaymentRpc } from './rpc'
 import { reconcileOrders, takeReturnVerifySlot, verifyOrder } from './verify'
@@ -37,6 +39,8 @@ const checkoutForm = z.object({
   request_id: z.string().regex(UUID),
   return_path: z.string().regex(RETURN_PATH).optional(),
   continuity: z.string().min(1).max(512),
+  // The promo code the confirm screen applied, never an amount: the database checks it again.
+  promo_code: z.string().regex(PROMO_CODE).optional(),
 })
 
 function privateJson(body: unknown, status: number, headers?: Headers): Response {
@@ -58,10 +62,15 @@ function seeOther(location: string, carrier?: Headers): Response {
   return new Response(null, { status: 303, headers })
 }
 
-function confirmScreen(origin: string, status: string, plan?: string): string {
+function confirmScreen(origin: string, status: string, plan?: string, promoCode?: string): string {
   const url = new URL('/access/checkout', origin)
   if (plan) url.searchParams.set('plan', plan)
+  // An applied code stays applied, unless the code itself is the reason. A code refused for the student's department
+  // stays too: the page checks it again and says at the field, where it opens, which department the code is for.
+  const department = status === 'promo-not-for-department'
+  if (promoCode && (!status.startsWith('promo-') || department)) url.searchParams.set(PROMO_PARAM, promoCode)
   url.searchParams.set('status', status)
+  if (department) url.hash = PROMO_ANCHOR
   return url.toString()
 }
 
@@ -90,17 +99,17 @@ export async function handleCheckout(request: Request, deps: RouteDeps): Promise
   try {
     const student = await deps.resolveStudent(carrier, input.continuity)
     if (student === 'signed-out' || student === 'session-changed') {
-      return seeOther(confirmScreen(deps.origin, student, input.plan), carrier.headers)
+      return seeOther(confirmScreen(deps.origin, student, input.plan, input.promo_code), carrier.headers)
     }
     const result = await startCheckout({ rpc: deps.rpc, provider: deps.checkoutProvider, origin: deps.origin, now: deps.now },
       student.sessionId, { plan: input.plan, expectedRevision: input.expected_profile_revision, requestId: input.request_id,
-        returnPath: input.return_path ?? null })
+        returnPath: input.return_path ?? null, promoCode: input.promo_code ?? null })
     if (result.state === 'redirect') return seeOther(result.url, carrier.headers)
-    return seeOther(confirmScreen(deps.origin, result.state === 'refused' ? result.reason : 'unavailable', input.plan),
-      carrier.headers)
+    return seeOther(confirmScreen(deps.origin, result.state === 'refused' ? result.reason : 'unavailable', input.plan,
+      input.promo_code), carrier.headers)
   } catch (error) {
     console.error('payments: checkout failed', error instanceof Error ? error.name : 'unknown')
-    return seeOther(confirmScreen(deps.origin, 'unavailable', input.plan), carrier.headers)
+    return seeOther(confirmScreen(deps.origin, 'unavailable', input.plan, input.promo_code), carrier.headers)
   }
 }
 

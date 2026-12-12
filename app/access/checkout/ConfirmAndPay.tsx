@@ -1,12 +1,14 @@
 'use client'
 // app/access/checkout/ConfirmAndPay.tsx — The confirm screen around its pay form: the reason the checkout route sent
-// back, then the page's own content, then the form. The reason is read here, in the browser, and never rendered by the
-// server, so the router's copy of this page has none and Back can't bring it back. It shows once: it leaves the address
-// straight away, so a reload starts clean, and it goes when the student presses Pay again.
+// back, then the page's own content, then the promo code and the form. The reason is read here, in the browser, and
+// never rendered by the server, so the router's copy of this page has none and Back can't bring it back. It shows once:
+// it leaves the address straight away, so a reload starts clean, and it goes when the student presses Pay again or
+// edits the promo code.
 import { useEffect, useState } from 'react'
 import { Notice } from '@/components/student/Notice'
 import { CHECKOUT_PROBLEM } from '@/lib/entitlements/presentation'
 import { CheckoutForm } from './CheckoutForm'
+import { PromoCode } from './PromoCode'
 import type { PlanKey } from '@/lib/entitlements/contract'
 import type { ReactElement, ReactNode } from 'react'
 
@@ -15,14 +17,22 @@ const STATUS_PARAM = 'status'
 
 /** The line for a reason in the address. already-paid has none: only the server's paid summary decides that. */
 function problemFor(status: string | null): string | null {
-  if (status === null || status === 'already-paid') return null
+  // A code refused for the student's department is explained at the promo field, where the page opens.
+  if (status === null || status === 'already-paid' || status === 'promo-not-for-department') return null
   return CHECKOUT_PROBLEM[status] ?? CHECKOUT_PROBLEM.unavailable!
 }
 
-export function ConfirmAndPay({ children, plan, priceKobo, expectedRevision, requestId, continuityToken }: {
+/** The promo code above Pay, as the server drew it: the code in the address, the line naming an applied promo, why a
+ *  code takes nothing off, and the code Pay sends (only when it is applied). */
+export type PromoField = {
+  code: string | null; applied: string | null; problem: string | null; appliedCode: string | null
+}
+
+export function ConfirmAndPay({ children, plan, priceKobo, promo, expectedRevision, requestId, continuityToken }: {
   // What the server rendered between the reason and the form: the study context, the courses and the notice.
   children: ReactNode
-  plan: PlanKey; priceKobo: number; expectedRevision: number; requestId: string; continuityToken: string
+  plan: PlanKey; priceKobo: number; promo: PromoField
+  expectedRevision: number; requestId: string; continuityToken: string
 }): ReactElement {
   const [problem, setProblem] = useState<string | null>(null)
   useEffect(() => {
@@ -44,7 +54,10 @@ export function ConfirmAndPay({ children, plan, priceKobo, expectedRevision, req
   return <>
     {problem !== null && <Notice tone="error" title={problem}>{null}</Notice>}
     {children}
-    <CheckoutForm plan={plan} priceKobo={priceKobo} expectedRevision={expectedRevision} requestId={requestId}
-      continuityToken={continuityToken} onSubmitStart={() => setProblem(null)} />
+    {/* A new answer from the server draws the field afresh. */}
+    <PromoCode key={`${plan}:${promo.code}:${promo.problem}`} plan={plan} code={promo.code} applied={promo.applied}
+      problem={promo.problem} onEdit={() => setProblem(null)} />
+    <CheckoutForm plan={plan} priceKobo={priceKobo} promoCode={promo.appliedCode} expectedRevision={expectedRevision}
+      requestId={requestId} continuityToken={continuityToken} onSubmitStart={() => setProblem(null)} />
   </>
 }
