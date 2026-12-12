@@ -23,7 +23,10 @@ export type CheckoutSnapshot = {
   payment: null | {
     id: string
     status: string
+    /** What arrived. */
     amountKobo: number | null
+    /** What the provider asked for, its processing fee included; absent or null when it did not say. */
+    requestedKobo?: number | null
     currency: string | null
     method: PaymentMethod | 'other' | null
     paidAt: string | null
@@ -39,7 +42,8 @@ export type WebhookEvent = {
 }
 export type WebhookCheck = { ok: true; event: WebhookEvent } | { ok: false; reason: 'malformed' | 'timestamp' | 'signature' }
 
-/** amountKobo: a partial refund (an overpayment's excess); omitted, the whole payment. A payment takes one refund. */
+/** amountKobo: a partial refund (an overpayment's excess, or a standard refund that keeps the processing fee); omitted,
+ *  the whole payment. A payment takes one refund. */
 export type RefundRequest = { paymentId: string; reference: string; idempotencyKey: string; reason: string;
   amountKobo?: number }
 export type RefundSnapshot = { refundId: string; reference: string | null; status: 'pending' | 'refunded' | 'failed' }
@@ -70,7 +74,7 @@ const PAID = new Set(['succeeded', 'accepted', 'overpaid'])
 
 export type CheckoutDecision =
   | { action: 'fulfil'; paymentId: string; status: 'succeeded' | 'accepted' | 'overpaid'; amountKobo: number;
-      currency: string; method: PaymentMethod; paidAt: string | null }
+      requestedKobo: number | null; currency: string; method: PaymentMethod; paidAt: string | null }
   | { action: 'outcome'; outcome: 'cancelled' | 'expired'; providerStatus: string }
   | { action: 'wait'; providerStatus: string }
   | { action: 'review'; reason: 'reference-mismatch' | 'unsupported-method' | 'unreadable-amount' }
@@ -78,8 +82,10 @@ export type CheckoutDecision =
 /**
  * Fulfil only a completed checkout for this order whose payment is succeeded, accepted or overpaid, with an exact
  * amount and a card or bank-transfer method. Amount and currency are compared with the order by fulfil_payment (part
- * 1's rules), never here. A failed attempt leaves the checkout open for another try, so it is a wait, not an ending;
- * an expired checkout can still be paid late, which a later check fulfils.
+ * 1's rules), never here; the amount the provider asked for travels with them, so its processing fee is not counted
+ * as an overpayment, and an unreadable one is left out rather than holding the payment. A failed attempt leaves the
+ * checkout open for another try, so it is a wait, not an ending; an expired checkout can still be paid late, which a
+ * later check fulfils.
  */
 export function decideCheckout(snapshot: CheckoutSnapshot, orderId: string): CheckoutDecision {
   if (snapshot.reference !== orderId) return { action: 'review', reason: 'reference-mismatch' }
@@ -89,8 +95,10 @@ export function decideCheckout(snapshot: CheckoutSnapshot, orderId: string): Che
     if (payment.amountKobo === null || payment.amountKobo <= 0 || payment.currency === null) {
       return { action: 'review', reason: 'unreadable-amount' }
     }
+    const requested = payment.requestedKobo
     return { action: 'fulfil', paymentId: payment.id, status: payment.status as 'succeeded' | 'accepted' | 'overpaid',
-      amountKobo: payment.amountKobo, currency: payment.currency, method: payment.method, paidAt: payment.paidAt }
+      amountKobo: payment.amountKobo, requestedKobo: typeof requested === 'number' && requested > 0 ? requested : null,
+      currency: payment.currency, method: payment.method, paidAt: payment.paidAt }
   }
   if (snapshot.status === 'cancelled') return { action: 'outcome', outcome: 'cancelled', providerStatus: 'cancelled' }
   if (snapshot.status === 'expired') return { action: 'outcome', outcome: 'expired', providerStatus: 'expired' }

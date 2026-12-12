@@ -20,6 +20,7 @@ import { isStudentAuthEnabled } from '@/lib/auth/config'
 import { issueAccountContinuityToken } from '@/lib/auth/account-continuity'
 import { getStudentSessionContext } from '@/lib/auth/student-state'
 import { readEntitlementForVerifiedStudent } from '@/lib/entitlements/server'
+import { DIRECT_ENTRY_PATH } from '@/lib/courses/direct-entry'
 import { getCurrentStudentCoursesForVerifiedStudent, getStudentCourseUnavailability,
   isActionableStudentCourse } from '@/lib/courses/read-model'
 import { formatCourseProgress, homeCoursesFrom } from '@/lib/dashboard/home-courses'
@@ -71,6 +72,18 @@ function SemesterContext({ selection, total, ready }: {
     </div>} />
 }
 
+/** Direct Entry students join at 200 Level and still take first-year GST courses (owner, 12 Dec 2026): one line under
+ * a 200 Level list, to add them or change the ones added. */
+function DirectEntryLine({ added }: { added: boolean }): ReactElement {
+  return <div className="student-register-request" data-direct-entry="">
+    <p>{added ? 'First-year GST courses for Direct Entry' : 'Direct Entry student? Add your first-year GST courses.'}</p>
+    <Link href={DIRECT_ENTRY_PATH} prefetch={false} className={studentAction('student-register-request-link')}
+      aria-label={added ? 'Change first-year GST courses' : 'Add first-year GST courses'}>
+      {added ? 'Change' : 'Add'}
+    </Link>
+  </div>
+}
+
 /** Render only the current session owner's persisted institutional semester. */
 export default async function MyCoursesPage(): Promise<ReactElement> {
   if (!isStudentAuthEnabled()) return <StudentPage band={<MyCoursesBand />}>
@@ -93,7 +106,8 @@ export default async function MyCoursesPage(): Promise<ReactElement> {
   if (verified === null) redirectForStudentState('signed-out', MY_COURSES_PATH)
   const { client, context, continuityToken } = verified
 
-  const [result, entitlement, progress] = await Promise.all([getCurrentStudentCoursesForVerifiedStudent(client, context.user),
+  const [result, entitlement, progress] = await Promise.all([
+    getCurrentStudentCoursesForVerifiedStudent(client, context.user, { directEntry: true }),
     readEntitlementForVerifiedStudent(client),
     readPracticeProgress(context.sessionId).catch(() => ({ status: 'unavailable' as const }))])
   if (result.status === 'signed-out' || result.status === 'incomplete') redirectForStudentState(result.status, MY_COURSES_PATH)
@@ -128,6 +142,8 @@ export default async function MyCoursesPage(): Promise<ReactElement> {
             progress={progressByCourse.get(course.institutionalCourseId)} campusBotLinks={campusBotLinks}
             plansOnSale={entitlement.status === 'ok' && entitlement.entitlement.plans_on_sale} />)}
         </CourseRegister>
+        {result.directEntry && result.directEntry.length > 0 &&
+          <DirectEntryLine added={result.directEntry.some(course => course.added)} />}
         {result.courses.some(course => getStudentCourseUnavailability(course) === 'missing') &&
           <div className="student-register-request">
             <p>Missing material for one of your courses?</p>

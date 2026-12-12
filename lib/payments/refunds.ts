@@ -36,7 +36,8 @@ export function orphanOrderIdentity(orderId: string): string[] {
 export const pendingRefund = z.object({ state: z.literal('refund-pending'), refund_id: z.string().uuid(),
   order_id: z.string().uuid(), refund_class: z.string(), amount_kobo: z.number(), currency: z.string(),
   method: z.enum(['card', 'bank_transfer']), provider: z.string(), provider_payment_id: z.string(),
-  idempotency_key: z.string().uuid(), refund_status: z.string().optional(), payment_id: z.string().uuid().optional() })
+  idempotency_key: z.string().uuid(), refund_status: z.string().optional(), payment_id: z.string().uuid().optional(),
+  payment_amount_kobo: z.number().optional() })
   .passthrough()
 export type PendingRefund = z.infer<typeof pendingRefund>
 const settled = z.object({ state: z.string(), refund_status: z.string().optional() }).passthrough()
@@ -85,11 +86,14 @@ export async function settleRefund(deps: RefundDeps, refund: PendingRefund, opti
   const provider = deps.providerFor(refund.provider)
   if (provider === null) return { state: 'provider-unavailable' }
   if (provider.refund === undefined) return { state: 'manual-required', reason: 'no-refund-api' }
+  // Less than the whole payment (a standard refund keeps Bachs' processing fee) names its amount; the whole payment is
+  // left to Bachs, which then refunds the full remaining balance. A refund without the payment's amount names its own.
+  const partial = refund.payment_amount_kobo === undefined || refund.amount_kobo < refund.payment_amount_kobo
   let answer
   try {
     answer = await provider.refund({ paymentId: refund.provider_payment_id, reference: refund.refund_id,
       idempotencyKey: refund.idempotency_key, reason: options.reason,
-      ...(refund.refund_class === 'excess' ? { amountKobo: refund.amount_kobo } : {}) })
+      ...(partial ? { amountKobo: refund.amount_kobo } : {}) })
   } catch (error) {
     // Uncertain or refused: the refund stays pending (access is already gone) until refund-retry or a webhook.
     if (error instanceof ProviderUnavailableError) return { state: 'provider-unavailable' }
@@ -145,7 +149,7 @@ export async function planRefundRetry(rpc: PaymentRpc, orderId: string): Promise
   }
   return { state: 'resend', refund: pendingRefund.parse({ state: 'refund-pending', refund_id: latest.id,
     order_id: order.id, payment_id: latest.payment_id, refund_class: latest.refund_class, amount_kobo: latest.amount_kobo,
-    currency: payment.currency,
+    payment_amount_kobo: payment.amount_kobo, currency: payment.currency,
     method: payment.method, provider: payment.provider, provider_payment_id: payment.provider_payment_id,
     idempotency_key: latest.request_id, refund_status: 'pending' }) }
 }

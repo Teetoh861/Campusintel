@@ -69,6 +69,8 @@ export type StudentCourse = {
   applicability: StudentCourseApplicability[]
   repository: StudentCourseRepository
   content: StudentCourseContent
+  /** A first-year course this 200 Level student added to their list for Direct Entry; never a course of their own list. */
+  directEntry?: true
 }
 
 type LinkedRepository = Exclude<StudentCourseRepository, { state: 'unlinked' }>
@@ -84,10 +86,21 @@ export type StudentCatalogueResult =
   | { status: 'ok'; courses: StudentCourse[] }
   | { status: 'signed-out' | 'unavailable' | 'invariant-failure' }
 
+/** A first-year course a 200 Level student may add to their list for Direct Entry this semester (owner, 12 Dec 2026):
+ * free, and on their department and semester at 100 Level. The database derives the offer (get_my_direct_entry_courses). */
+export type DirectEntryCourse = { institutionalCourseId: string; code: string; title: string; added: boolean }
+
+export type DirectEntryCoursesResult =
+  | { status: 'ok'; courses: DirectEntryCourse[] }
+  | { status: 'signed-out' | 'unavailable' | 'invariant-failure' }
+
 export type CurrentStudentCoursesResult =
   | { status: 'ok'; selection: SelectionIds; courses: StudentCourse[]
       // Practice bank size (published_cbt_summary) by institutional course id, for courses that offer CBT practice now.
-      cbtBankSizes: ReadonlyMap<string, number> }
+      cbtBankSizes: ReadonlyMap<string, number>
+      // Only when asked for ({ directEntry: true }): this semester's Direct Entry offer, empty below or above 200 Level,
+      // or null when it could not be read (the list then holds the student's own courses only).
+      directEntry?: DirectEntryCourse[] | null }
   | { status: 'signed-out' | 'missing-profile' | 'incomplete' | 'unavailable' | 'invariant-failure' }
 
 /** Course Detail payload: the validated managed bodies behind the one-course availability flags. */
@@ -138,6 +151,8 @@ const CATALOGUE_COLUMNS = `${IDENTITY_COLUMNS},
   applicability:course_applicability!course_applicability_institutional_course_id_fkey(${APPLICABILITY_COLUMNS})`
 const CURRENT_STUDENT_COLUMNS = `institutional_course_id,${APPLICABILITY_COLUMNS},
   institutional:institutional_courses!course_applicability_institutional_course_id_fkey(${IDENTITY_COLUMNS})`
+// The offer's rows are applicability rows; `added` is the database's computed field for the signed-in student.
+const DIRECT_ENTRY_COLUMNS = `${CURRENT_STUDENT_COLUMNS},added:direct_entry_added`
 // PostgREST silently caps a result at supabase/config.toml `max_rows`; a capped catalogue is not the catalogue.
 const STRUCTURAL_ROW_CAP = 1000
 
@@ -166,6 +181,8 @@ const currentStudentRow = applicabilityRow.extend({
   institutional_course_id: uuid,
   institutional: identityRow,
 }).strict()
+const directEntryRow = currentStudentRow.extend({ added: z.boolean() }).strict()
+type DirectEntryRow = z.infer<typeof directEntryRow>
 
 type IdentityRow = z.infer<typeof identityRow>
 type ApplicabilityRow = z.infer<typeof applicabilityRow>
@@ -562,9 +579,72 @@ export async function getStudentCourseByIdForVerifiedStudent(
   }
 }
 
-/** Read the verified student's saved selection and its institutional courses on the same client. */
+/** This semester's Direct Entry offer with each course's added flag, in one call on the verified client. The database
+ *  derives the offer and answers for the signed-in student only; it is empty for a student at any level but 200. */
+async function readDirectEntryRows(
+  client: StudentClient,
+): Promise<DirectEntryRow[] | 'signed-out' | 'unavailable' | 'invariant-failure'> {
+  try {
+    const result = await client.rpc('get_my_direct_entry_courses').select(DIRECT_ENTRY_COLUMNS)
+    if (result.error?.code === '42501') return 'signed-out'
+    if (result.error || result.data === null) return 'unavailable'
+    const parsed = directEntryRow.array().safeParse(result.data)
+    if (!parsed.success || parsed.data.length >= STRUCTURAL_ROW_CAP) return 'invariant-failure'
+    const seen = new Set<string>()
+    for (const row of parsed.data) {
+      // Free courses only, so adding one never changes what the student may open.
+      if (row.institutional_course_id !== row.institutional.id || seen.has(row.institutional.id) ||
+          !row.institutional.is_free) return 'invariant-failure'
+      seen.add(row.institutional.id)
+    }
+    return parsed.data
+  } catch {
+    return 'unavailable'
+  }
+}
+
+function toDirectEntryCourse(row: DirectEntryRow): DirectEntryCourse {
+  return { institutionalCourseId: row.institutional.id, code: row.institutional.course_code,
+    title: row.institutional.display_title, added: row.added }
+}
+
+function compareDirectEntry(a: DirectEntryCourse, b: DirectEntryCourse): number {
+  return compareIds(a.code, b.code) || compareIds(a.institutionalCourseId, b.institutionalCourseId)
+}
+
+/** The Direct Entry courses the student may add this semester, each with whether they added it, in course-code order. */
+export async function getDirectEntryCoursesForVerifiedStudent(client: StudentClient): Promise<DirectEntryCoursesResult> {
+  if (!isStudentAuthEnabled()) return { status: 'unavailable' }
+  const rows = await readDirectEntryRows(client)
+  return typeof rows === 'string' ? { status: rows }
+    : { status: 'ok', courses: rows.map(toDirectEntryCourse).sort(compareDirectEntry) }
+}
+
+type DirectEntryPart = { offer: DirectEntryCourse[]; added: Structure[] }
+
+/** The offer as the student's list uses it: each row on their department and semester at another level, never a course
+ *  of their own list; the added ones join the list. Anything else drops the Direct Entry part only (null). */
+function deriveDirectEntry(
+  rows: ReadonlyArray<DirectEntryRow>, selection: SelectionIds, own: ReadonlySet<string>,
+): DirectEntryPart | null {
+  const added: Structure[] = []
+  for (const row of rows) {
+    const { institutional_course_id: institutionalCourseId, institutional, added: isAdded, ...tuple } = row
+    if (tuple.department_id !== selection.departmentId || tuple.academic_period_id !== selection.academicPeriodId ||
+        tuple.academic_level_id === selection.academicLevelId || own.has(institutionalCourseId)) return null
+    if (!isAdded) continue
+    const structure = deriveStructure(institutional, [tuple])
+    if (structure === null) return null
+    added.push({ ...structure, directEntry: true })
+  }
+  return { offer: rows.map(toDirectEntryCourse).sort(compareDirectEntry), added }
+}
+
+/** Read the verified student's saved selection and its institutional courses on the same client. With
+ *  { directEntry: true } (My Courses only), a 200 Level student's list also holds the first-year courses they added for
+ *  Direct Entry, read in one call made alongside the list's own query. */
 export async function getCurrentStudentCoursesForVerifiedStudent(
-  client: StudentClient, user: User,
+  client: StudentClient, user: User, { directEntry = false }: { directEntry?: boolean } = {},
 ): Promise<CurrentStudentCoursesResult> {
   if (!isStudentAuthEnabled()) return { status: 'unavailable' }
   try {
@@ -577,11 +657,15 @@ export async function getCurrentStudentCoursesForVerifiedStudent(
     if (stored.kind === 'incomplete') return { status: 'incomplete' }
 
     const selection = stored.ids
-    const result = await client.from('course_applicability')
-      .select(CURRENT_STUDENT_COLUMNS)
-      .eq('department_id', selection.departmentId)
-      .eq('academic_level_id', selection.academicLevelId)
-      .eq('academic_period_id', selection.academicPeriodId)
+    const [result, directEntryRows] = await Promise.all([
+      client.from('course_applicability')
+        .select(CURRENT_STUDENT_COLUMNS)
+        .eq('department_id', selection.departmentId)
+        .eq('academic_level_id', selection.academicLevelId)
+        .eq('academic_period_id', selection.academicPeriodId),
+      directEntry ? readDirectEntryRows(client) : null,
+    ])
+    if (directEntryRows === 'signed-out') return { status: 'signed-out' }
     if (result.error || result.data === null) return { status: 'unavailable' }
     const parsed = currentStudentRow.array().safeParse(result.data)
     if (!parsed.success) return { status: 'invariant-failure' }
@@ -601,9 +685,12 @@ export async function getCurrentStudentCoursesForVerifiedStudent(
       if (structure === null) return { status: 'invariant-failure' }
       structures.push(structure)
     }
-    const resolved = await resolveCourses(client, structures)
+    const part = directEntryRows === null || typeof directEntryRows === 'string' ? null
+      : deriveDirectEntry(directEntryRows, selection, seen)
+    const resolved = await resolveCourses(client, part === null ? structures : [...structures, ...part.added])
     if (resolved === 'signed-out') return { status: 'signed-out' }
-    return { status: 'ok', selection, courses: resolved.courses, cbtBankSizes: resolved.cbtBankSizes }
+    return { status: 'ok', selection, courses: resolved.courses, cbtBankSizes: resolved.cbtBankSizes,
+      ...(directEntry ? { directEntry: part?.offer ?? null } : {}) }
   } catch {
     return { status: 'unavailable' }
   }

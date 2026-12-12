@@ -4,6 +4,7 @@
 // the local fake.
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
+const { randomUUID } = require('node:crypto')
 const { run } = require('./ops.cjs')
 const paymentConfig = require('../../lib/payments/config.ts')
 const { localFakeProvider } = paymentConfig
@@ -121,6 +122,23 @@ test('refund --confirm records first, then settles: manual bank transfer, bank t
   assert.equal(extra.requests.at(-1).body.p_payment_id, PAYMENT)
 })
 
+test('a card refund that keeps Bachs\' processing fee names its amount; the whole payment is left to Bachs', async () => {
+  const fake = localFakeProvider()
+  // [class, amount refunded, amount paid (absent: unknown), amount asked of Bachs (undefined: its full balance)]
+  const cases = [['standard', 400000, 408000, 400000], ['our-fault', 408000, 408000, undefined],
+    ['standard', 400000, undefined, 400000]]
+  for (const [refundClass, amount, paid, asked] of cases) {
+    const key = randomUUID()
+    const recorded = { ...pending('card'), refund_class: refundClass, amount_kobo: amount, idempotency_key: key,
+      ...(paid === undefined ? {} : { payment_amount_kobo: paid }) }
+    const h = harness({ admin_payment_status: orderStatus({ payments: [payment('card', { amount_kobo: 408000 })] }),
+      refund_order: recorded })
+    await h.run(['refund', '--order', ORDER, '--class', refundClass, '--request', key, '--confirm', ...NOTE])
+    assert.ok(fake.refundAmounts.has(key), `${refundClass}: Bachs was asked`)
+    assert.equal(fake.refundAmounts.get(key), asked, `${refundClass}, paid ${paid}`)
+  }
+})
+
 test('a deleted account cannot take a standard refund; our-fault uses the order alone as identity', async () => {
   const h = harness({ admin_payment_status: orderStatus({ user_id: null }) })
   await assert.rejects(h.run(['refund', '--order', ORDER, '--class', 'standard', ...NOTE]), /account is deleted/)
@@ -131,13 +149,15 @@ test('a deleted account cannot take a standard refund; our-fault uses the order 
 
 test('payment-verify asks the provider and fulfils as the operator; manual evidence is refused', async () => {
   localFakeProvider().setCheckout(fakeCheckoutId(ORDER), { status: 'completed', reference: ORDER, payment: { id: 'ch_77',
-    status: 'succeeded', amountKobo: 400000, currency: 'NGN', method: 'card', paidAt: '2026-11-02T12:10:00Z' } })
+    status: 'succeeded', amountKobo: 408000, requestedKobo: 408000, currency: 'NGN', method: 'card',
+    paidAt: '2026-11-02T12:10:00Z' } })
   const h = harness({ admin_payment_status: orderStatus(), fulfil_payment: { state: 'recorded', outcome: 'fulfilled',
     order_status: 'paid' } })
   await h.run(['payment-verify', '--order', ORDER, ...NOTE])
   assert.deepEqual(h.requests.at(-1), { fn: 'fulfil_payment', body: { p_order_id: ORDER, p_provider: 'fake',
-    p_provider_payment_id: 'ch_77', p_provider_status: 'succeeded', p_amount_kobo: 400000, p_currency: 'NGN',
-    p_method: 'card', p_provider_paid_at: '2026-11-02T12:10:00Z', p_source: 'operator', p_actor: 'operator:ops' } })
+    p_provider_payment_id: 'ch_77', p_provider_status: 'succeeded', p_amount_kobo: 408000, p_requested_kobo: 408000,
+    p_currency: 'NGN', p_method: 'card', p_provider_paid_at: '2026-11-02T12:10:00Z', p_source: 'operator',
+    p_actor: 'operator:ops' } })
   await assert.rejects(h.run(['payment-fulfil', '--order', ORDER, '--manual-evidence', 'screenshot', '--confirm', ...NOTE]),
     /manual-evidence fulfilment is not available/)
   await assert.rejects(h.run(['payment-fulfil', '--order', ORDER, ...NOTE]), /--provider-ref is required/)

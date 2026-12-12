@@ -28,7 +28,8 @@ export function HostPlayTools({ data, origin, pending, onDirty, command, prizeDr
     <div className="grid gap-3">
       {data.phase === 'live' && <ConfirmAction key={'skip-'+data.questionId} action="skip" disabled={pending} onConfirm={() => { void command('skip') }}><button className={quizSecondary} disabled={pending}>Skip to a spare</button></ConfirmAction>}
       {data.phase !== 'off' && <ConfirmAction action="off" disabled={pending} drawPending={data.ties?.needed} onConfirm={() => { void command('off') }}><button className={quizSecondary} disabled={pending}>Switch off</button></ConfirmAction>}
-      {data.resetAllowed && data.phase !== 'draft' && <ConfirmAction action="reset" disabled={pending} onConfirm={() => { void command('reset') }}><button className={quizSecondary} disabled={pending}>Reset quiz</button></ConfirmAction>}
+      {/* A switched-off quiz is finished for good: never reset, even where the site allows reset. */}
+      {data.resetAllowed && data.phase !== 'draft' && data.phase !== 'off' && <ConfirmAction action="reset" disabled={pending} onConfirm={() => { void command('reset') }}><button className={quizSecondary} disabled={pending}>Reset quiz</button></ConfirmAction>}
     </div>
   </div>
 }
