@@ -12,9 +12,9 @@ and `app/api/payments/` (part 2a). Screens come in part 3; Campus Bot enforcemen
 ## How a payment flows
 
 1. The confirm screen posts a form to `POST /api/payments/checkout` with a plan key, the profile revision it showed,
-   a request id and a return path. The server never reads an amount from the client.
+   a request id, a return path and any promo code the page applied. The server never reads an amount from the client.
 2. `create_payment_order` checks the session, sales, the course selection and the semester, and copies the price and
-   allowances onto the order. The server then creates a Bachs checkout for that order (our order id is the checkout
+   allowances onto the order, less a valid promo code's discount (see Promo codes). The server then creates a Bachs checkout for that order (our order id is the checkout
    reference and the idempotency key) and answers `303` to Bachs' hosted page. A double tap gets the same order and
    link.
 3. Bachs sends the student back to `/access/checkout/return?order=<id>`. The page ignores every Bachs query parameter
@@ -115,6 +115,8 @@ node -r ./lib/auth/test-loader.cjs scripts/entitlements/ops.cjs <command> --proj
 | `refund --project production ... --request <uuid> --confirm --manual-reference <transfer ref> --account-last4 <4 digits> --destination-confirmed` | Bank transfers only: the same, settled as a transfer you made from our bank to the account that paid. Refused for card payments, before anything is recorded. Re-running the same `--request` with these settles a refund recorded earlier. |
 | `refund-retry --project production --order <uuid> --actor --reason [--manual-reference <ref> --account-last4 <4 digits> --destination-confirmed]` | A pending refund: sends it again with the same key. A failed refund: records a new one for the same payment, class and request time, then refunds. Repeating it never refunds twice. Asks Bachs. |
 | `open-sales --project production --actor --reason` / `close-sales --project production --actor --reason` | The sales switch. |
+| `promo-code --project production --code <CODE> --state on\|off --actor --reason` | Switches a promo code on or off for new orders. Orders already made keep their price. |
+| `promo-uses --project production --code <CODE>` | A promo code's setting and its paid uses, for the report (see Promo codes). |
 | `reconcile-now --project production` | A bounded reconcile run now. Asks Bachs. |
 | `campus-bot-model --project production --model <name> --weight <n> --actor --reason` | A model's price weight (Haiku = 1). Pending owner approval. |
 | `campus-bot-cap --project production --step writing\|check\|explain\|explain-check\|chat [--read <n>] [--written <n>] --actor --reason` | Per-request token caps. Pending owner approval. `explain`, `explain-check` and `chat` are Explain, its check and Ask Campus Bot ([Campus Bot Explain and Ask](campus-bot-explain-ask.md)). |
@@ -228,6 +230,47 @@ screen means 60% of the note in view, or the note filling at least 60% of the sc
 too). The time adds up while the student stays on the page, and nothing counts while the tab is hidden. Scrolling past a topic never counts. Each topic is sent at most once per visit (one background request, which
 the page does not wait for) and recorded at most once per order.
 
+## Promo codes
+
+`20261212120000_promo_codes.sql`. LEGACY500 takes NGN 500 off any paid plan for Accounting students, once per student
+account, until an operator switches it off. It is seeded on. A code can be limited to one department (LEGACY500's is
+found by the key `accounting`); a code without one applies to every student. The department is the one on the
+student's own profile, read by the database, never sent by the browser.
+
+- On the confirm screen, "Have a promo code?" opens one field. Apply reloads the page with `?code=`, and the database
+  checks the code for this student and plan (`promo_code_quote`). A valid code strikes through the catalogue price,
+  shows the price to pay and names the promo once, above Pay. Pay sends the code, and `create_payment_order` checks it
+  again. The order's `amount_kobo` is the discounted price, so Bachs is asked for that plus its fee. The order also
+  keeps the catalogue price (`list_price_kobo`), the code and the discount.
+- An unknown code, one switched off, one for another department, one this account has used, or one not for this plan
+  refuses the order (`promo-invalid`, `promo-ended`, `promo-not-for-department`, `promo-used`, `promo-not-for-plan`),
+  and nothing is created. A student in another department reads "This code is for Accounting students." at the field;
+  if Pay is ever refused for it, the page reopens at the field with the code. A checkout without a code is unchanged.
+- Switching a code off stops new orders at once. An order made before keeps its price and can still be paid.
+- A use is recorded when the payment is fulfilled, in `private.promo_code_uses`. It records the plan, the department and
+  level the plan was granted for, the catalogue price, the discount, the amount and the time. A `paid-duplicate` or
+  `amount-mismatch` payment records none. Uses can't be changed or deleted. A deleted account's link is cleared, and the
+  use stays for the report.
+- The return page, receipts and Plan & Access show what the student paid (NGN 3,500), with no promo line.
+
+**The report.** `promo-uses --project production --code LEGACY500` gives the code's department, `use_count` and one row
+per paid use: order id, plan, department, level, catalogue price, discount, amount, time and the order's status now, so
+refunds show. A code for one department reports only uses in that department. It never includes a student id, name or
+email. Sending the report to the student association is not automated.
+
+**A department change between ordering and paying.** The price was decided when the order was made, so it stays
+NGN 3,500, and paying it still grants the plan, for the new department. The order is flagged `selection-changed` and
+shows in `payments-health` under `needs_support`, as for any selection changed after ordering. The code is used, and
+the use is recorded with the new department, so the report leaves it out and lists it under `other_department_orders`
+for support. A change before Pay is refused as `selection-changed`, and the page then checks the code again.
+
+**Refunds.** The order amount is the discounted price. A standard refund returns NGN 3,500 and keeps the fee; an
+our-fault refund returns everything paid. The code stays used: once per account, refunded or not.
+
+**Release order.** Push the migration before the app. The app already live keeps working: `create_payment_order` gains
+`p_promo_code` (default null), and its old six-argument call reaches the new function. `fulfil_payment` keeps its
+arguments. The new app sends a code only when the page applied one.
+
 ## Support playbook
 
 **Paid but no plan.** Run `payment-status --project production --user <uuid>`.
@@ -299,3 +342,8 @@ request id once the excess has settled; keep the student's original `--requested
 shows in `payments-health --project production`. Refund it the same day with `refund --project production --order <id> --class duplicate --request <uuid>
 --confirm`. A second payment on the same order is flagged `extra-payment`; refund that payment the same way, adding
 `--payment <payment id>` from `payment-status --project production`.
+
+**`promo-reused`.** A student opened two promo orders, paid one, had it refunded, then paid the other. The second
+payment is granted, because the student paid what we asked, and the order is flagged `promo-reused` with no second
+use. It shows in `payments-health --project production` under `needs_support` and in `promo-uses` under
+`reused_orders`. Decide with the owner; nothing happens automatically.

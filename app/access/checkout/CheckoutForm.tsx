@@ -1,8 +1,8 @@
 'use client'
 // app/access/checkout/CheckoutForm.tsx — Confirm and pay: a plain form POST to /api/payments/checkout (the server answers
 // 303 to our payment partner's page, or back here with a reason). It carries the plan, the profile revision this page
-// showed, one request id and the page token; never an amount. The button is disabled while submitting, so a double tap
-// sends one request, and the server's request id reuses the same order if it ever sends two.
+// showed, one request id, the page token and an applied promo code; never an amount. The button is disabled while
+// submitting, so a double tap sends one request, and the server's request id reuses the same order if it ever sends two.
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { LoaderCircle } from 'lucide-react'
@@ -15,8 +15,11 @@ import type { ReactElement } from 'react'
 
 export const CHECKOUT_ACTION = '/api/payments/checkout'
 
-export function CheckoutForm({ plan, priceKobo, expectedRevision, requestId, continuityToken, onSubmitStart }: {
+export function CheckoutForm({ plan, priceKobo, promoCode = null, expectedRevision, requestId, continuityToken,
+  onSubmitStart }: {
   plan: PlanKey; priceKobo: number; expectedRevision: number; requestId: string; continuityToken: string
+  // The promo code the page applied; the order checks it again.
+  promoCode?: string | null
   // Called once as a payment attempt starts, so the confirm screen can clear the last attempt's reason.
   onSubmitStart?: () => void
 }): ReactElement {
@@ -34,6 +37,7 @@ export function CheckoutForm({ plan, priceKobo, expectedRevision, requestId, con
     <input type="hidden" name="request_id" value={requestId} />
     <input type="hidden" name="return_path" value={STUDENT_DESTINATIONS.access.href} />
     <input type="hidden" name="continuity" value={continuityToken} />
+    {promoCode !== null && <input type="hidden" name="promo_code" value={promoCode} />}
     <div className="flex items-start justify-end gap-2">
       <Link href={STUDENT_DESTINATIONS.access.href} prefetch={false}
         className={studentAction(btnGhost, 'bg-student-surface')}>{CONFIRM_COPY.notNow}</Link>

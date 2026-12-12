@@ -46,7 +46,7 @@ async function page(file, args, state = {}) {
     function StudentAccessGate() { return null }
     function CheckoutForm(props) { return React.createElement('checkout-form', { 'data-plan': props.plan,
       'data-price': String(props.priceKobo), 'data-revision': String(props.expectedRevision), 'data-request': props.requestId,
-      'data-token': props.continuityToken }) }
+      'data-token': props.continuityToken, 'data-promo': props.promoCode ?? '' }) }
     function ReturnStatus(props) { return React.createElement('return-status', { 'data-order': props.orderId ?? '',
       'data-read': props.initial.kind === 'order' ? props.initial.order.state : props.initial.kind,
       'data-courses': String(props.courseCount),
@@ -95,7 +95,7 @@ async function page(file, args, state = {}) {
   })
 }
 
-const confirm = (plan, state, status) => page('./page.tsx', { searchParams: Promise.resolve({ plan, status }) }, state)
+const confirm = (plan, state, status, code) => page('./page.tsx', { searchParams: Promise.resolve({ plan, status, code }) }, state)
 
 test('the Session alternative appears only for a Semester tier with its own Session plan on sale', async () => {
   for (const [tier, price, saving] of [['standard', '₦7,000', '₦1,000'], ['plus', '₦11,000', '₦1,000']]) {
@@ -228,6 +228,60 @@ test('an unknown plan goes back to Plan & Access; signed out goes to sign-in and
   const out = await confirm('plus_session', { signedOut: true })
   assert.equal(out.redirect, 'signed-out:/access/checkout?plan=plus_session')
   assert.equal(out.returnPath, '/access/checkout?plan=plus_session')
+})
+
+const QUOTE = { state: 'valid', code: 'LEGACY500', discount_kobo: 50000, list_price_kobo: 400000, amount_kobo: 350000 }
+
+test('a valid promo code: the price struck through, the promo named above Pay, Pay for the new price; links keep the code', async () => {
+  const { html, rpcCalls } = await confirm('standard_semester', { rpc: { data: QUOTE, error: null } }, undefined, ' legacy500 ')
+  assert.deepEqual(rpcCalls, [['promo_code_quote', { p_plan: 'standard_semester', p_code: 'LEGACY500' }]])
+  assert.match(html, /<p>Standard · Semester · <span class="sr-only">₦3,500, was ₦4,000<\/span><span aria-hidden="true"><s>₦4,000<\/s> ₦3,500<\/span><\/p>/,
+    'screen readers hear the new price first')
+  assert.match(html, /<details id="promo"><summary [^>]*>₦500 off with the LEGACY500 promo\.<\/summary>/)
+  assert.match(html, /name="code" value="LEGACY500"/)
+  const form = html.match(/<checkout-form[^>]*>/)[0]
+  assert.match(form, /data-plan="standard_semester" data-price="350000" data-revision="7"[^>]*data-promo="LEGACY500"/)
+  assert.ok(html.indexOf('<details id="promo"') < html.indexOf('<checkout-form'), 'just above Pay')
+  assert.match(html, /href="\/access\/checkout\?plan=standard_session&amp;code=LEGACY500" class="inline-flex min-h-11 items-center font-bold text-student-primary">Switch to Session<\/a>/)
+  assert.match(html, /href="\/profile-selection\?return=%2Faccess%2Fcheckout%3Fplan%3Dstandard_semester%26code%3DLEGACY500"/,
+    'Change comes back with the code')
+  assert.equal((text(html).match(/LEGACY500/g) ?? []).length, 1, 'the promo is named once')
+  const out = await confirm('plus_session', { signedOut: true }, undefined, 'LEGACY500')
+  assert.equal(out.redirect, 'signed-out:/access/checkout?plan=plus_session&code=LEGACY500')
+  assert.equal(out.returnPath, '/access/checkout?plan=plus_session&code=LEGACY500')
+})
+
+test('a promo code that takes nothing off says why under the open field; the price and Pay stay as they were', async () => {
+  for (const [state, line] of [['invalid', 'That code isn’t valid.'], ['ended', 'This promo has ended.'],
+    ['used', 'You’ve already used this code.'], ['not-for-plan', 'This code doesn’t apply to this plan.']]) {
+    const { html } = await confirm('standard_semester', { rpc: { data: { state }, error: null } }, undefined, 'LEGACY500')
+    assert.match(html, /<details id="promo" open=""><summary [^>]*>Have a promo code\?<\/summary>/, state)
+    assert.ok(html.includes(`<p id="promo-code-message" class="text-sm font-semibold leading-5 text-student-error">${line}</p>`), state)
+    assert.match(text(html), /Standard · Semester · ₦4,000/, state)
+    assert.doesNotMatch(html, /<s>/, state)
+    assert.match(html.match(/<checkout-form[^>]*>/)[0], /data-price="400000"[^>]*data-promo=""/, state)
+    assert.match(html, /href="\/access\/checkout\?plan=standard_session" /,
+      `${state}: Switch to Session carries only a code that takes money off`)
+  }
+  // Accounting only (owner, 12 Dec 2026): another department hears which department the code is for, by its name.
+  const elsewhere = await confirm('standard_semester', { rpc: { data: { state: 'not-for-department', department: 'Accounting' },
+    error: null } }, undefined, 'LEGACY500')
+  assert.match(elsewhere.html, /<details id="promo" open=""><summary [^>]*>Have a promo code\?<\/summary>/)
+  assert.ok(elsewhere.html.includes('>This code is for Accounting students.</p>'))
+  assert.match(text(elsewhere.html), /Standard · Semester · ₦4,000/)
+  assert.match(elsewhere.html.match(/<checkout-form[^>]*>/)[0], /data-price="400000"[^>]*data-promo=""/)
+  const down = await confirm('standard_semester', { rpc: { data: null, error: { message: 'down' } } }, undefined, 'LEGACY500')
+  assert.ok(down.html.includes('>Couldn’t check. Try again.</p>'), 'a failed check says so, never that the code is wrong')
+  assert.match(down.html.match(/<checkout-form[^>]*>/)[0], /data-price="400000"[^>]*data-promo=""/)
+  const odd = await confirm('standard_semester', {}, undefined, 'LEGACY-500!')
+  assert.deepEqual(odd.rpcCalls, [], 'not shaped like a code: no database call')
+  assert.ok(odd.html.includes('>That code isn’t valid.</p>'))
+  assert.match(odd.html, /href="\/profile-selection\?return=%2Faccess%2Fcheckout%3Fplan%3Dstandard_semester"/,
+    'and the page\'s own address drops it')
+  const none = await confirm('standard_semester', {})
+  assert.deepEqual(none.rpcCalls, [])
+  assert.match(none.html, /<details id="promo"><summary [^>]*>Have a promo code\?<\/summary>/, 'no code: one closed link')
+  assert.doesNotMatch(none.html, /promo-code-message|<s>/)
 })
 
 const returned = (order, state) => page('./return/page.tsx', { searchParams: Promise.resolve({ order }) }, state)

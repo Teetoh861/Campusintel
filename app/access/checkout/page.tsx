@@ -1,7 +1,9 @@
 // app/access/checkout/page.tsx — Confirm your courses: every Pay comes here first. The plan and its catalogue price, the
 // student's study context and course list, then one form that posts to /api/payments/checkout. No amount ever comes
 // from the browser; the server copies the price onto the order. A reason the checkout route sent back (?status=) is
-// never rendered here: ConfirmAndPay reads it in the browser, shows it once and takes it out of the address.
+// never rendered here: ConfirmAndPay reads it in the browser, shows it once and takes it out of the address. A promo
+// code in the address (?code=) is checked by the database for this student and plan; a valid one strikes through the
+// price, names the promo above Pay and goes with the form, and the order checks it again.
 import { randomUUID } from 'node:crypto'
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
@@ -14,11 +16,13 @@ import { redirectForStudentState } from '@/components/student/result-state'
 import { studentAction, studentFocusDark } from '@/components/student/ui'
 import { getStudentSessionContext } from '@/lib/auth/student-state'
 import { getCurrentStudentCoursesForVerifiedStudent } from '@/lib/courses/read-model'
-import { CHECKOUT_PROBLEM, CONFIRM_COPY, FREE_MONTH_COPY, RETURN_COPY, formatAccessLastDay, freeMonthClaim,
-  naira, paidPlanName, planName, planOf, sessionUpgradeLine, tierPrices, PLAN_COPY }
+import { CHECKOUT_PROBLEM, CONFIRM_COPY, FREE_MONTH_COPY, PROMO_COPY, PROMO_PROBLEM, RETURN_COPY, formatAccessLastDay,
+  freeMonthClaim, naira, paidPlanName, planName, planOf, sessionUpgradeLine, tierPrices, PLAN_COPY }
   from '@/lib/entitlements/presentation'
 import { readEntitlementForVerifiedStudent } from '@/lib/entitlements/server'
-import { CHECKOUT_PATH, checkoutHref } from '@/lib/payments/paths'
+import { checkoutHref } from '@/lib/payments/paths'
+import { PROMO_CODE, readPromoQuote, typedPromoCode } from '@/lib/payments/promo'
+import type { PromoQuote } from '@/lib/payments/promo'
 import { readCourseSelection, readProfileRevision } from '@/lib/profile/course-selection'
 import { profileSelectionHref } from '@/lib/profile/paths'
 import { getCurrentStudentProfileForVerifiedStudent } from '@/lib/profile/student-profile'
@@ -26,6 +30,7 @@ import { STUDENT_DESTINATIONS } from '@/lib/product/student-navigation'
 import { createClient } from '@/lib/supabase/server'
 import { FreeMonthInstead } from '../FreeMonthOffer'
 import { ConfirmAndPay } from './ConfirmAndPay'
+import type { PromoField } from './ConfirmAndPay'
 import type { PlanKey } from '@/lib/entitlements/contract'
 import type { ReactElement } from 'react'
 
@@ -33,35 +38,45 @@ export const dynamic = 'force-dynamic'
 export const metadata = { title: 'Confirm your courses | CampusIntell', robots: { index: false, follow: false } }
 
 const PLANS: ReadonlySet<string> = new Set(['standard_semester', 'standard_session', 'plus_semester', 'plus_session'])
-type Search = { plan?: string }
+type Search = { plan?: string; code?: string | string[] }
+type Offer = Extract<PromoQuote, { state: 'valid' }>
 
 export default async function ConfirmCoursesPage({ searchParams }: { searchParams: Promise<Search> }): Promise<ReactElement> {
-  const { plan } = await searchParams
+  const { plan, code } = await searchParams
   if (typeof plan !== 'string' || !PLANS.has(plan)) redirect(STUDENT_DESTINATIONS.access.href)
-  const here = `${CHECKOUT_PATH}?plan=${plan}`
+  const promoCode = typedPromoCode(code)
+  // This page's own address keeps a code only when it is shaped like one.
+  const here = checkoutHref(plan as PlanKey, promoCode !== null && PROMO_CODE.test(promoCode) ? promoCode : null)
   return <StudentAccessGate returnPath={here}>
-    {continuityToken => <ConfirmCourses plan={plan as PlanKey} continuityToken={continuityToken} here={here} />}
+    {continuityToken => <ConfirmCourses plan={plan as PlanKey} promoCode={promoCode} continuityToken={continuityToken}
+      here={here} />}
   </StudentAccessGate>
 }
 
-async function ConfirmCourses({ plan, continuityToken, here }: { plan: PlanKey; continuityToken: string; here: string }):
-  Promise<ReactElement> {
+async function ConfirmCourses({ plan, promoCode, continuityToken, here }: {
+  plan: PlanKey; promoCode: string | null; continuityToken: string; here: string
+}): Promise<ReactElement> {
   const client = await createClient()
   const context = await getStudentSessionContext(undefined, client)
   if (context === null) return redirectForStudentState('signed-out', here)
-  const [read, current, profile, selection, revision] = await Promise.all([
+  const [read, current, profile, selection, revision, quote] = await Promise.all([
     readEntitlementForVerifiedStudent(client, { discoveryEligibility: false, freeMonth: true }),
     getCurrentStudentCoursesForVerifiedStudent(client, context.user).catch(() => null),
     getCurrentStudentProfileForVerifiedStudent(client, context.user).catch(() => null),
-    readCourseSelection(client), readProfileRevision(client, context.user.id)])
+    readCourseSelection(client), readProfileRevision(client, context.user.id),
+    promoCode === null ? null : readPromoQuote(client, plan, promoCode)])
   if (read.status === 'signed-out') return redirectForStudentState('signed-out', here)
   const { tier, period } = planOf(plan)
   const back = <Link href={STUDENT_DESTINATIONS.access.href} prefetch={false}
     className={studentAction(btnGhost, 'bg-student-surface')}>{RETURN_COPY.backToAccess}</Link>
   const entitlement = read.status === 'ok' ? read.entitlement : null
   const onSale = entitlement?.plans.find(item => item.plan === plan) ?? null
-  const band = (lede?: string) => <PageBand title={CONFIRM_COPY.title} lede={lede}
-    context={onSale !== null ? <p>{planName(tier, period)} · {naira(onSale.price_kobo)}</p> : <p>{planName(tier, period)}</p>} />
+  // With a code that takes money off, the catalogue price is struck through beside the price to pay.
+  const band = (lede?: string, offer: Offer | null = null) => <PageBand title={CONFIRM_COPY.title} lede={lede}
+    context={onSale === null ? <p>{planName(tier, period)}</p> : offer === null
+      ? <p>{planName(tier, period)} · {naira(onSale.price_kobo)}</p>
+      : <p>{planName(tier, period)} · <span className="sr-only">{PROMO_COPY.price(offer.amountKobo, offer.listPriceKobo)}</span>
+        <span aria-hidden="true"><s>{naira(offer.listPriceKobo)}</s> {naira(offer.amountKobo)}</span></p>} />
 
   if (entitlement === null) return <StudentPage band={band()}>
     <Notice title="We couldn’t load your plan." action={<a href={here} className={studentAction(btnGhost)}>Try again</a>} />
@@ -104,10 +119,15 @@ async function ConfirmCourses({ plan, continuityToken, here }: { plan: PlanKey; 
   const freeMonth = freeMonthClaim(entitlement, continuityToken, revision)
   const prices = tierPrices(entitlement.plans, tier)
   const sessionOffer = period === 'semester' && entitlement.plans_on_sale ? prices.session : null
-  return <StudentPage band={band(lede)}>
+  const offer = quote?.state === 'valid' ? quote : null
+  const promo: PromoField = { code: promoCode, appliedCode: offer?.code ?? null,
+    applied: offer === null ? null : PROMO_COPY.applied(offer.discountKobo, offer.code),
+    problem: quote === null || quote.state === 'valid' ? null
+      : quote.state === 'not-for-department' ? PROMO_COPY.forDepartment(quote.department) : PROMO_PROBLEM[quote.state] }
+  return <StudentPage band={band(lede, offer)}>
     <div className="mx-auto grid w-full max-w-[680px] gap-6">
-      <ConfirmAndPay plan={plan} priceKobo={onSale.price_kobo} expectedRevision={revision}
-        requestId={randomUUID()} continuityToken={continuityToken}>
+      <ConfirmAndPay plan={plan} priceKobo={offer?.amountKobo ?? onSale.price_kobo} promo={promo}
+        expectedRevision={revision} requestId={randomUUID()} continuityToken={continuityToken}>
         <div className="student-surface flex items-center justify-between gap-3 bg-student-brand-surface py-2">
           <p className="min-w-0 font-semibold text-student-text-primary">{studyContext}</p>
           {selection.state === 'open' && <Link href={profileSelectionHref(here)} prefetch={false}
@@ -132,11 +152,11 @@ async function ConfirmCourses({ plan, continuityToken, here }: { plan: PlanKey; 
         </Notice>
         {sessionOffer !== null && <p className="text-sm text-student-text-secondary">
           {sessionUpgradeLine(sessionOffer.price_kobo, prices.savingKobo)}{' '}
-          <Link href={checkoutHref(sessionOffer.plan)} prefetch={false}
+          <Link href={checkoutHref(sessionOffer.plan, offer?.code ?? null)} prefetch={false}
             className="inline-flex min-h-11 items-center font-bold text-student-primary">
             {PLAN_COPY.switchToSession}</Link>
         </p>}
-        {/* The last thing above Pay. Paying stays possible. */}
+        {/* The last thing above the promo code and Pay. Paying stays possible. */}
         {freeMonth !== null && <FreeMonthInstead {...freeMonth} />}
       </ConfirmAndPay>
     </div>

@@ -197,6 +197,28 @@ export const CONFIRM_COPY = {
   confirmCourses: 'Confirm your courses',
 } as const
 
+/** Why a promo code takes nothing off, under its field and, after Pay, at the top (owner-approved, 12 Dec 2026). */
+export const PROMO_PROBLEM = {
+  'invalid': 'That code isn’t valid.',
+  'ended': 'This promo has ended.',
+  'used': 'You’ve already used this code.',
+  'not-for-plan': 'This code doesn’t apply to this plan.',
+  // The code could not be checked: nothing was decided about it.
+  'unavailable': 'Couldn’t check. Try again.',
+} as const
+
+/** The promo code above Pay, on the confirm screen only (owner-approved, 12 Dec 2026). */
+export const PROMO_COPY = {
+  open: 'Have a promo code?',
+  label: 'Promo code',
+  apply: 'Apply',
+  applied: (discountKobo: number, code: string) => `${naira(discountKobo)} off with the ${code} promo.`,
+  // A code for one department, to a student in another (owner, 12 Dec 2026): the department's own name.
+  forDepartment: (department: string) => `This code is for ${department} students.`,
+  // What a screen reader hears for the struck-through price.
+  price: (amountKobo: number, listPriceKobo: number) => `${naira(amountKobo)}, was ${naira(listPriceKobo)}`,
+} as const
+
 /** Why the payment page could not open, by the reason the checkout route sent back (never a promise about charges). */
 export const CHECKOUT_PROBLEM: Record<string, string> = {
   'unavailable': 'Payment couldn’t start. Please try again.',
@@ -208,6 +230,11 @@ export const CHECKOUT_PROBLEM: Record<string, string> = {
   'account-restricted': 'Plans can’t be bought while this account is scheduled for deletion.',
   'session-changed': SIGNED_IN_ON_ANOTHER_TAB,
   'invalid-request': 'Payment couldn’t start. Refresh the page and try again.',
+  // Pay was refused because the code changed after the page showed it.
+  'promo-invalid': PROMO_PROBLEM.invalid,
+  'promo-ended': PROMO_PROBLEM.ended,
+  'promo-used': PROMO_PROBLEM.used,
+  'promo-not-for-plan': PROMO_PROBLEM['not-for-plan'],
 }
 
 export const RETURN_COPY = {

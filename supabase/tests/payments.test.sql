@@ -100,7 +100,7 @@ select ok((select bool_and(relrowsecurity) from pg_class where oid in ('private.
   'RLS is on for every payment table');
 select ok(has_function_privilege('service_role',f,'EXECUTE') and not has_function_privilege('authenticated',f,'EXECUTE')
   and not has_function_privilege('anon',f,'EXECUTE'),'service role only: '||f) from unnest(array[
-  'public.create_payment_order(uuid,text,bigint,uuid,text,text)',
+  'public.create_payment_order(uuid,text,bigint,uuid,text,text,text)',
   'public.attach_payment_checkout(uuid,text,text,text,timestamptz)',
   'public.record_payment_event(text,text,text,uuid,text)',
   'public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamptz,text,text,bigint)',

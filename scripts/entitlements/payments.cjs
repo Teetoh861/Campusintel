@@ -7,6 +7,8 @@
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 const REFUND_CLASSES = /^(standard|our-fault|duplicate|excess)$/
 const COURSE_KEY = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
+// A promo code as students type it; the database takes it in capitals (20261212120000_promo_codes.sql).
+const PROMO_CODE = /^[A-Za-z0-9]{3,32}$/
 const AUTH_TIMEOUT_MS = 30_000
 // Operator writes may wait behind account locks: 15 seconds (lib/payments/timeouts.ts OPERATOR_WRITE_TIMEOUT_MS). A write
 // that times out may still have been recorded: check payment-status, then refund-retry (docs/payments-operations.md).
@@ -138,6 +140,12 @@ function paymentCommand(command, opts, ctx) {
     case 'payments-health': return async () => ctx.rpc('admin_payments_health', {})
     case 'open-sales': return async () => ctx.rpc('admin_set_sales_open', { p_open: true, ...note() })
     case 'close-sales': return async () => ctx.rpc('admin_set_sales_open', { p_open: false, ...note() })
+    // A promo code on or off for new orders (orders already made keep their price), and its paid uses for the report.
+    case 'promo-code': return async () => ctx.rpc('admin_set_promo_code', {
+      p_code: required(opts, 'code', PROMO_CODE).toUpperCase(), p_active: required(opts, 'state', /^(on|off)$/) === 'on',
+      ...note() })
+    case 'promo-uses': return async () => ctx.rpc('admin_promo_code_uses', {
+      p_code: required(opts, 'code', PROMO_CODE).toUpperCase() })
     case 'campus-bot-model': return async () => ctx.rpc('admin_set_campus_bot_model', {
       p_model: required(opts, 'model', /^[a-z][a-z0-9-]{0,39}$/), p_price_weight: integer(opts, 'weight'), ...note() })
     case 'campus-bot-cap': return async () => ctx.rpc('admin_set_campus_bot_request_cap', {
