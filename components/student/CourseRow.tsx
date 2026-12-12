@@ -9,8 +9,12 @@ import type { CSSProperties, ReactElement, ReactNode } from 'react'
 /** Exact identity line for a shelved repository course no institutional course has confirmed. */
 export const REPOSITORY_COURSE_LABEL = 'Additional study material'
 
-/** Confirmed institutional code, or the honest repository-only mark; never a fabricated code. */
-export type CourseRowIdentity = { title: string } & (
+/** The one secondary line on a first-year course a 200 Level student added to their list for Direct Entry. */
+export const DIRECT_ENTRY_COURSE_LINE = '100 Level GST for Direct Entry students'
+
+/** Confirmed institutional code, or the honest repository-only mark; never a fabricated code. `directEntry` marks a
+ * course the student added for Direct Entry. */
+export type CourseRowIdentity = { title: string; directEntry?: true } & (
   | { code: string; repositoryOnly?: never }
   | { code?: never; repositoryOnly: true }
 )
@@ -41,6 +45,7 @@ export function CourseRow(props: CourseRowProps): ReactElement {
       ? <p className="student-course-row-code" data-identity="repository">{REPOSITORY_COURSE_LABEL}</p>
       : <p className="student-course-row-code">{props.code}</p>}
     <h3 className="student-course-row-title">{props.title}</h3>
+    {props.directEntry && <p className="student-course-row-progress">{DIRECT_ENTRY_COURSE_LINE}</p>}
     {props.progress !== undefined && props.unavailable !== 'missing' && <p className="student-course-row-progress">{props.progress}</p>}
     <div className="student-course-row-meta">
       {props.unavailable === 'missing' ? <p>{STUDY_COPY.rowNoMaterials}</p>

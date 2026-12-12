@@ -162,3 +162,30 @@ test('repository-only missing materials open their own page without any inline a
   assert.match(html, /href="\/courses\/repo-unavailable"/)
   assert.doesNotMatch(html, /<button\b|Included with a plan|Message us|Practise from your notes|Campus Bot|underline/)
 })
+
+test('a course added for Direct Entry carries one plain secondary line under its title; no other row does', async () => {
+  const { presentStudentCourseRow } = await subject()
+  const added = { ...course('GST111', shelved('use-of-english'), { state: 'ready', study: study({ notes: true }) }),
+    isFree: true, directEntry: true }
+  assert.deepEqual(presentStudentCourseRow(added), { code: 'GST111', title: 'GST111 institutional title', directEntry: true,
+    href: '/courses/use-of-english', learningTypes: ['Study guide'] })
+  const html = await render(added)
+  const line = '<p class="student-course-row-progress">100 Level GST for Direct Entry students</p>'
+  assert.equal(html.split(line).length - 1, 1, 'one line, in the existing secondary style')
+  assert.ok(html.indexOf('GST111 institutional title</h3>') < html.indexOf(line) &&
+    html.indexOf(line) < html.indexOf('student-course-row-meta'), 'under the title, above the study line')
+  assert.doesNotMatch(html, /badge|pill|rounded-full|<svg\b/)
+  assert.equal(anchors(html).length, 1, 'it opens as normal')
+  // An added course without material still says so, with the same line.
+  const missing = { ...course('GST102', { state: 'unlinked' }, { state: 'not-built', reason: 'unlinked' }), isFree: true,
+    directEntry: true }
+  assert.deepEqual(presentStudentCourseRow(missing), { code: 'GST102', title: 'GST102 institutional title', directEntry: true,
+    unavailable: 'missing' })
+  const missingHtml = await render(missing)
+  assert.ok(missingHtml.includes(line))
+  assert.match(missingHtml, /No study materials yet/)
+  for (const item of [ready, unbuilt, unshelved, noLearning, unavailable]) {
+    assert.doesNotMatch(await render(item), /Direct Entry/)
+    assert.equal('directEntry' in presentStudentCourseRow(item), false)
+  }
+})
