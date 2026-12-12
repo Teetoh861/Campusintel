@@ -79,6 +79,23 @@ test('status, health, the sales switch and Campus Bot settings call narrow funct
   await assert.rejects(h.run(['payment-status']), /--user is required/)
 })
 
+test('the promo switch and its report call narrow functions; the switch needs on or off, an actor and a reason', async () => {
+  const h = harness()
+  await h.run(['promo-code', '--code', 'legacy500', '--state', 'off', ...NOTE])
+  await h.run(['promo-code', '--code', 'LEGACY500', '--state', 'on', ...NOTE])
+  await h.run(['promo-uses', '--code', 'Legacy500'])
+  assert.deepEqual(h.requests, [
+    { fn: 'admin_set_promo_code', body: { p_code: 'LEGACY500', p_active: false, p_actor: 'ops', p_reason: 'support ticket 42' } },
+    { fn: 'admin_set_promo_code', body: { p_code: 'LEGACY500', p_active: true, p_actor: 'ops', p_reason: 'support ticket 42' } },
+    { fn: 'admin_promo_code_uses', body: { p_code: 'LEGACY500' } },
+  ])
+  await assert.rejects(h.run(['promo-code', '--code', 'LEGACY500', '--state', 'off']), /--actor is required/)
+  await assert.rejects(h.run(['promo-code', '--code', 'LEGACY500', '--state', 'paused', ...NOTE]), /--state is required/)
+  await assert.rejects(h.run(['promo-code', '--state', 'off', ...NOTE]), /--code is required/)
+  await assert.rejects(h.run(['promo-uses', '--code', 'LEGACY-500']), /--code is required/)
+  assert.equal(h.requests.length, 3, 'a refused command sends nothing')
+})
+
 test('refund is a dry run by default: eligibility with keyed identity hashes, no email anywhere, nothing written', async () => {
   const h = harness({ admin_payment_status: orderStatus(), refund_eligibility: { standard_allowed: true } })
   await h.run(['refund', '--order', ORDER, '--class', 'standard', '--requested-at', '2026-11-02T12:30:00Z', ...NOTE])

@@ -1,8 +1,9 @@
 // lib/payments/checkout.ts — Start (or resume) a provider checkout for the verified session's own order.
-// The client names a plan key, the profile revision it showed, a request id and where to come back to; the price,
-// currency and allowances come from the order part 1 copied out of the catalogue. Three separate steps, each its own
-// transaction or call: create_payment_order, the provider call, attach_payment_checkout. A double tap or a retry reuses
-// the same order (request id) and the provider's Idempotency-Key returns the same session, so it gets the same link.
+// The client names a plan key, the profile revision it showed, a request id, where to come back to and any promo code
+// it applied; the price, currency and allowances come from the order part 1 copied out of the catalogue, less the
+// discount of a code the database accepts. Three separate steps, each its own transaction or call:
+// create_payment_order, the provider call, attach_payment_checkout. A double tap or a retry reuses the same order
+// (request id) and the provider's Idempotency-Key returns the same session, so it gets the same link.
 import 'server-only'
 import { z } from 'zod'
 import { ProviderRejectedError, ProviderUnavailableError } from './provider'
@@ -13,7 +14,8 @@ import type { PaymentRpc } from './rpc'
 export const PLAN_KEYS = ['standard_semester', 'standard_session', 'plus_semester', 'plus_session'] as const
 export type PlanKey = (typeof PLAN_KEYS)[number]
 
-export type CheckoutInput = { plan: PlanKey; expectedRevision: number; requestId: string; returnPath: string | null }
+export type CheckoutInput = { plan: PlanKey; expectedRevision: number; requestId: string; returnPath: string | null
+  promoCode: string | null }
 export type CheckoutDeps = { rpc: PaymentRpc; provider: PaymentProvider | null; origin: string; now?: () => number }
 export type CheckoutResult =
   | { state: 'redirect'; url: string; orderId: string }
@@ -43,9 +45,11 @@ export async function startCheckout(deps: CheckoutDeps, sessionId: string, input
   const provider = deps.provider
   if (provider === null) return { state: 'unavailable' }
   const now = deps.now ?? Date.now
+  // The code is sent only when there is one, so a checkout without one runs as before 20261212120000.
   const answer = await call(deps.rpc, 'create_payment_order', { p_session_id: sessionId, p_plan: input.plan,
     p_expected_profile_revision: input.expectedRevision, p_request_id: input.requestId,
-    p_return_path: input.returnPath, p_provider: provider.id }, created)
+    p_return_path: input.returnPath, p_provider: provider.id,
+    ...(input.promoCode ? { p_promo_code: input.promoCode } : {}) }, created)
   const order = answer.order
   if ((answer.state !== 'created' && answer.state !== 'existing') || order === undefined) {
     return { state: 'refused', reason: answer.state }

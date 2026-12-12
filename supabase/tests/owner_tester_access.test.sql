@@ -541,13 +541,15 @@ select is((select count(*)::int from private.campus_bot_replies where user_id = 
 -- Expected values: md5(pg_get_functiondef) recorded from the database before this migration was applied
 -- (supabase/tests/fixtures/owner_tester_access_functiondefs.json, "unchanged"), except fulfil_payment, refund_assessment
 -- and refund_order: 20261212110000_payment_fee_not_overpaid.sql redefines them (Bachs' processing fee), and theirs are
--- recorded from the database after it (12 Dec 2026, Supabase CLI 2.109.1).
+-- recorded from the database after it (12 Dec 2026, Supabase CLI 2.109.1). 20261212120000_promo_codes.sql then gives
+-- create_payment_order a promo code argument and has fulfil_payment record the code's use; both are recorded from the
+-- database after it (12 Dec 2026, Supabase CLI 2.109.1).
 select is(md5(pg_get_functiondef(x.fn::regprocedure)), x.expected, x.fn || ' is byte-identical')
   from (values
     ('public.attach_payment_checkout(uuid,text,text,text,timestamp with time zone)', '44c7b7c3838cdf311073d0546ae22ec0'),
     ('public.claim_payment_checks(integer,boolean,uuid)', 'a8c71a05c3ce0d551f3753fa9a7fbbc4'),
-    ('public.create_payment_order(uuid,text,bigint,uuid,text,text)', 'c732344dee71e1eb66081153378ba39b'),
-    ('public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamp with time zone,text,text,bigint)', 'a502c2dde780117c9f7da46999184a1f'),
+    ('public.create_payment_order(uuid,text,bigint,uuid,text,text,text)', '9a79a6b94e2e6698e932369932b1e2f2'),
+    ('public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamp with time zone,text,text,bigint)', '74eca8a3dc328b1a7b41a431fcd2aade'),
     ('public.get_my_payment_order(uuid)', '43e297e6f22f1e96e48c805140dda649'),
     ('public.plans_on_sale()', 'a92ab56296d74f046ab2d42ae74b8df0'),
     ('private.course_selection_state_for(uuid,uuid,timestamp with time zone,timestamp with time zone)', '4671132487086bb7dc04fc1d06773b88'),
