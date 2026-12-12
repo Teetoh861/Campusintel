@@ -641,7 +641,7 @@ function deriveDirectEntry(
 }
 
 /** Read the verified student's saved selection and its institutional courses on the same client. With
- *  { directEntry: true } (My Courses only), a 200 Level student's list also holds the first-year courses they added for
+ *  { directEntry: true } (My Courses and the Dashboard ask for it), a 200 Level student's list also holds the first-year courses they added for
  *  Direct Entry, read in one call made alongside the list's own query. */
 export async function getCurrentStudentCoursesForVerifiedStudent(
   client: StudentClient, user: User, { directEntry = false }: { directEntry?: boolean } = {},

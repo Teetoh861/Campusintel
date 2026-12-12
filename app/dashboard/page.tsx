@@ -75,9 +75,10 @@ export default async function DashboardPage(): Promise<ReactElement> {
         <Link href={STUDENT_DESTINATIONS.contact.href} className={studentAction(btnGhost, 'mt-3')}>{STUDENT_DESTINATIONS.contact.label}</Link>
       </>}
   </StudentPage></>
-  // One practice read for every course, for this verified session only.
+  // One practice read for every course, for this verified session only. The course list is My Courses' own, with the
+  // first-year GST courses a 200 Level student added for Direct Entry, so the card counts what My Courses lists.
   const [current, entitlement, progress, profileRevision] = await Promise.all([
-    getCurrentStudentCoursesForVerifiedStudent(client, context.user),
+    getCurrentStudentCoursesForVerifiedStudent(client, context.user, { directEntry: true }),
     readEntitlementForVerifiedStudent(client, { freeMonth: true }), readPracticeProgress(context.sessionId),
     readProfileRevision(client, context.user.id)])
   if (current.status === 'signed-out' || current.status === 'incomplete') redirectForStudentState(current.status, STUDENT_HOME_PATH)
