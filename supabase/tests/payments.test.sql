@@ -103,7 +103,7 @@ select ok(has_function_privilege('service_role',f,'EXECUTE') and not has_functio
   'public.create_payment_order(uuid,text,bigint,uuid,text,text)',
   'public.attach_payment_checkout(uuid,text,text,text,timestamptz)',
   'public.record_payment_event(text,text,text,uuid,text)',
-  'public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamptz,text,text)',
+  'public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamptz,text,text,bigint)',
   'public.record_payment_outcome(uuid,text,text,text)',
   'public.record_payment_check(uuid,text,uuid)','public.claim_payment_checks(integer,boolean,uuid)',
   'public.refund_eligibility(uuid,text[],timestamptz,uuid)',
@@ -125,8 +125,9 @@ select ok(not has_function_privilege(r,f,'EXECUTE'),'private helper closed to '|
   from unnest(array['anon','authenticated','service_role']) r, unnest(array[
   'private.mark_plan_use(uuid,text,uuid,text,timestamptz)','private.grant_effective_end(public.entitlement_grants)',
   'private.refund_assessment(private.payment_orders,private.payment_fulfilments,text[],timestamptz)',
-  'private.log_payment_event(uuid,text,text,jsonb)']) f;
-select ok(obj_description('public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamptz,text,text)'::regprocedure)
+  'private.log_payment_event(uuid,text,text,jsonb)','private.payment_due_kobo(bigint,text,bigint,bigint)',
+  'private.payment_fee_and_excess(private.payment_orders,private.payment_fulfilments)']) f;
+select ok(obj_description('public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamptz,text,text,bigint)'::regprocedure)
   ~ 'cannot call Bachs','fulfil_payment says the database cannot call the provider');
 select ok(exists(select 1 from pg_indexes where indexname=i),'unique key exists: '||i) from unnest(array[
   'payment_fulfilments_payment_unique','payment_fulfilments_one_per_order','entitlement_grants_order_part_idx',
@@ -1054,6 +1055,127 @@ select throws_ok($$update private.plan_use_events set occurred_at=occurred_at-in
 select throws_ok($$update private.plan_use_events set user_id=null, ref='x' where user_id=pg_temp.u(61)$$,'42501',null,
   'nor unlinked together with another change');
 select is((select count(*)::int from private.plan_use_events where user_id=pg_temp.u(61)),1,'the live student''s use is intact');
+
+-- ---------------------------------------------------------------------------
+-- Bachs' processing fee (20261212110000). Since 1 Dec 2026 students pay it on top of the price, so paying what Bachs
+-- asked for is more than the order amount and is no overpayment. Only more than Bachs asked for is an excess. A
+-- standard refund keeps the fee; an our-fault refund returns everything paid.
+-- ---------------------------------------------------------------------------
+create function pg_temp.pay_asked(o uuid, pay text, amount bigint, status text, asked bigint,
+  method text default 'bank_transfer') returns jsonb language sql as
+  $$select public.fulfil_payment(o,'fake',pay,status,amount,'NGN',method,clock_timestamp(),'webhook','test',asked)$$;
+create function pg_temp.fee_order(n int, plan text default 'standard_semester') returns uuid language plpgsql as $$
+declare o uuid;
+begin
+  perform pg_temp.student(n);
+  o := pg_temp.oid(pg_temp.buy(n,plan,pg_temp.req(800+n)));
+  perform pg_temp.attach(o);
+  return o;
+end$$;
+create function pg_temp.listed(o uuid, list text) returns boolean language sql stable as
+  $$select exists(select 1 from jsonb_array_elements(public.admin_payments_health()->list) e where e->>'order_id'=o::text)$$;
+
+-- The 12 Dec order as it was recorded: NGN 7,105 for a NGN 7,000 plan by bank transfer, Bachs succeeded, no requested
+-- amount kept.
+create temporary table fee80 as select pg_temp.fee_order(80,'standard_session') id;
+select is(pg_temp.pay((select id from fee80),'ch_fee80',710500,'webhook','succeeded','NGN','bank_transfer')->>'outcome',
+  'fulfilled','12 Dec: NGN 7,105 for a NGN 7,000 plan, Bachs succeeded, no requested amount: granted');
+select is((pg_temp.order_row((select id from fee80))).flags,'{}'::text[],'and not flagged overpaid');
+select ok(not pg_temp.listed((select id from fee80),'overpaid_excess_due'),'and not listed as excess due');
+-- Recorded before 20261212110000, the order also carries the old 'overpaid' label: history that puts it on no list.
+update private.payment_orders set flags = array['overpaid'] where id = (select id from fee80);
+select ok(not pg_temp.listed((select id from fee80),'overpaid_excess_due')
+  and not pg_temp.listed((select id from fee80),'needs_support'),'its old overpaid label puts it on no list');
+select is((select jsonb_build_array(e->'classes_allowed',e->'excess_kobo',e->'fee_kobo') from
+  (select pg_temp.elig((select id from fee80),pg_temp.ids(80)) e) x),'[["standard","our-fault"],0,10500]'::jsonb,
+  'no excess refund is offered: the NGN 105 is the fee');
+select is((select jsonb_build_array(res->>'state',res->'amount_kobo',res->'payment_amount_kobo') from
+  (select pg_temp.refund((select id from fee80),'standard',pg_temp.req(880),pg_temp.ids(80)) res) x),
+  '["refund-pending",700000,710500]'::jsonb,'a standard refund returns the plan price and keeps the fee');
+
+-- The same payment with Bachs' requested amount, as the app now reports it.
+create temporary table fee81 as select pg_temp.fee_order(81,'standard_session') id;
+select is(pg_temp.pay_asked((select id from fee81),'ch_fee81',710500,'succeeded',710500)->>'outcome','fulfilled',
+  'the same payment with Bachs'' requested amount is granted');
+select is((select requested_kobo from private.payment_fulfilments where order_id=(select id from fee81)),710500::bigint,
+  'the amount Bachs asked for is kept with the payment');
+select is((pg_temp.order_row((select id from fee81))).flags,'{}'::text[],'and not flagged overpaid');
+select is((select jsonb_build_array(res->>'state',res->'amount_kobo') from
+  (select pg_temp.refund((select id from fee81),'our-fault',pg_temp.req(881),pg_temp.ids(81)) res) x),
+  '["refund-pending",710500]'::jsonb,'an our-fault refund returns everything the student paid, fee included');
+
+-- A genuine overpayment: more than Bachs asked for (NGN 4,000 and its NGN 60 fee).
+create temporary table fee82 as select pg_temp.fee_order(82) id;
+select is(pg_temp.pay_asked((select id from fee82),'ch_fee82',450000,'overpaid',406000)->>'outcome','fulfilled',
+  'NGN 4,500 paid where Bachs asked for NGN 4,060: granted');
+select ok('overpaid'=any((pg_temp.order_row((select id from fee82))).flags),'and flagged overpaid');
+select is((select e->'excess_kobo' from jsonb_array_elements(public.admin_payments_health()->'overpaid_excess_due') e
+  where e->>'order_id'=(select id::text from fee82)),'44000'::jsonb,'listed with the NGN 440 above what Bachs asked for');
+select is((select jsonb_build_array(e->'classes_allowed',e->'excess_kobo',e->'fee_kobo') from
+  (select pg_temp.elig((select id from fee82),pg_temp.ids(82)) e) x),
+  '[["standard","our-fault","excess"],44000,6000]'::jsonb,'the excess can be refunded; the fee is not part of it');
+create temporary table rf82 as select pg_temp.refund((select id from fee82),'excess',pg_temp.req(882),pg_temp.ids(82)) res;
+select is((select res->'amount_kobo' from rf82),'44000'::jsonb,
+  'an excess refund returns only what was paid above what Bachs asked for');
+select is(public.record_refund_result((select (res->>'refund_id')::uuid from rf82),'refunded',null,'GTB-EX-82','Ops','8282')
+  ->>'refund_status','refunded','the excess is settled');
+select ok(not pg_temp.listed((select id from fee82),'overpaid_excess_due'),'and the order leaves the list');
+select is((select jsonb_build_array(res->>'state',res->'amount_kobo') from
+  (select pg_temp.refund((select id from fee82),'standard',pg_temp.req(883),pg_temp.ids(82)) res) x),
+  '["refund-pending",400000]'::jsonb,'a standard refund then returns the plan price: the payment less the fee and the excess');
+
+-- A plan refund with no excess refund first returns the excess too (not the fee), and settles it.
+create temporary table fee83 as select pg_temp.fee_order(83) id;
+select pg_temp.pay_asked((select id from fee83),'ch_fee83',450000,'overpaid',406000);
+create temporary table rf83 as select pg_temp.refund((select id from fee83),'standard',pg_temp.req(884),pg_temp.ids(83)) res;
+select is((select res->'amount_kobo' from rf83),'444000'::jsonb,
+  'a standard refund with no excess refund first returns the excess too, but not the fee');
+select ok(pg_temp.listed((select id from fee83),'overpaid_excess_due'),'the order stays listed while that refund is pending');
+select is(public.record_refund_result((select (res->>'refund_id')::uuid from rf83),'refunded',null,'GTB-PL-83','Ops','8383')
+  ->>'refund_status','refunded','the plan refund is paid');
+select ok(not pg_temp.listed((select id from fee83),'overpaid_excess_due'),'and the excess it returned leaves the list');
+select is(pg_temp.refund((select id from fee83),'excess',gen_random_uuid(),pg_temp.ids(83))->>'state','already-refunding',
+  'no excess refund after a plan refund');
+
+-- Accepted: Bachs took less than it asked for, or more.
+create temporary table fee84 as select pg_temp.fee_order(84) id;
+select is(pg_temp.pay_asked((select id from fee84),'ch_fee84',400000,'accepted',406000)->>'outcome','fulfilled',
+  'Bachs accepted the plan price without its fee: granted');
+select is((pg_temp.order_row((select id from fee84))).flags,'{}'::text[],'not flagged');
+select is((select jsonb_build_array(e->'excess_kobo',e->'fee_kobo') from
+  (select pg_temp.elig((select id from fee84),pg_temp.ids(84)) e) x),'[0,0]'::jsonb,'no excess and no fee');
+create temporary table fee85 as select pg_temp.fee_order(85) id;
+select pg_temp.pay_asked((select id from fee85),'ch_fee85',410000,'accepted',406000);
+select ok('overpaid'=any((pg_temp.order_row((select id from fee85))).flags),'an accepted overpayment is flagged');
+select is((select jsonb_build_array(e->'excess_kobo',e->'fee_kobo') from
+  (select pg_temp.elig((select id from fee85),pg_temp.ids(85)) e) x),'[4000,6000]'::jsonb,
+  'its excess is what was paid above what Bachs asked for');
+
+-- A card payment with Bachs' 2% is no card excess, and a standard card refund is less than the whole payment.
+create temporary table fee86 as select pg_temp.fee_order(86) id;
+select pg_temp.pay_asked((select id from fee86),'ch_fee86',408000,'succeeded',408000,'card');
+select ok(not pg_temp.listed((select id from fee86),'card_excess_contact_bachs_support'),
+  'a card payment with Bachs'' 2% is no card excess');
+select is((select jsonb_build_array(res->'amount_kobo',res->'payment_amount_kobo') from
+  (select pg_temp.refund((select id from fee86),'standard',pg_temp.req(886),pg_temp.ids(86)) res) x),
+  '[400000,408000]'::jsonb,'a standard card refund is the plan price, less than the whole payment');
+
+-- What Bachs asked for never counts below the order amount.
+create temporary table fee87 as select pg_temp.fee_order(87) id;
+select pg_temp.pay_asked((select id from fee87),'ch_fee87',450000,'overpaid',300000);
+select is(pg_temp.elig((select id from fee87),pg_temp.ids(87))->'excess_kobo','50000'::jsonb,
+  'a requested amount below the order amount counts as the order amount');
+
+-- The new parameter: checked, optional, and the only fulfil_payment.
+create temporary table fee88 as select pg_temp.fee_order(88) id;
+select throws_ok(format($$select pg_temp.pay_asked(%L,'ch_fee88',400000,'succeeded',0)$$,(select id from fee88)),'22023',
+  null,'a requested amount must be positive');
+select is((select count(*)::int from pg_proc where proname='fulfil_payment' and pronamespace='public'::regnamespace),1,
+  'one fulfil_payment: the old signature is gone');
+select is(pg_temp.pay((select id from fee88),'ch_fee88',400000)->>'outcome','fulfilled',
+  'a call without the requested amount (the app before this change) still fulfils');
+select is((select requested_kobo from private.payment_fulfilments where order_id=(select id from fee88)),null::bigint,
+  'and keeps no requested amount');
 
 select * from finish();
 rollback;

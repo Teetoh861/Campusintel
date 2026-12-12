@@ -140,7 +140,10 @@ export function createBachsProvider(options: BachsOptions): PaymentProvider {
         // What arrived, not what was asked: an overpayment is granted and flagged, an underpayment is not granted.
         const received = typeof charge.amount_paid === 'string' ? charge.amount_paid
           : paymentStatus === 'succeeded' ? charge.amount : null
+        // What was asked: the charge's "Requested amount", Bachs' processing fee included (read 12 December 2026).
+        // Only a payment above it is an overpayment.
         payment = { id, status: paymentStatus, amountKobo: decimalToKobo(received),
+          requestedKobo: decimalToKobo(charge.amount),
           currency: typeof charge.currency === 'string' && /^[A-Z]{3}$/.test(charge.currency) ? charge.currency : null,
           method: methodOf(charge.payment_method ?? json.payment_method),
           paidAt: typeof charge.completed_at === 'string' && !Number.isNaN(Date.parse(charge.completed_at)) ? charge.completed_at : null }

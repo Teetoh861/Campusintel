@@ -26,8 +26,11 @@ and `app/api/payments/` (part 2a). Screens come in part 3; Campus Bot enforcemen
    `succeeded`, `accepted` or `overpaid` on a completed checkout for this order, with the amount and currency
    checked against the order. Part 1's unique keys make every replay, retry or race produce one fulfilment.
 
-Less than the order is `amount-mismatch` (no grant). More is granted and flagged `overpaid`. A bank-transfer excess
-is refunded separately; a reported card excess goes through Bachs support (see Overpayments). Card and bank transfer are the only payment methods offered.
+Bachs adds its processing fee on top of the price, so a student who pays what Bachs asked for pays more than the
+order amount. That is not an overpayment. Less than the order is `amount-mismatch` (no grant). More than Bachs asked for
+is granted and flagged `overpaid`: Bachs reports it as `overpaid` (or an `accepted` overpayment), and the excess is what
+was paid above Bachs' requested amount. A bank-transfer excess is refunded separately; a reported card excess goes
+through Bachs support (see Overpayments). Card and bank transfer are the only payment methods offered.
 
 ## Setup
 
@@ -266,19 +269,30 @@ Then record when they asked; that time is the `--requested-at` below.
 Our-fault (outage, wrong content, a billing error) and duplicate refunds are allowed at any time and never count
 against the student's one standard refund.
 
-**Overpayments.** A bank-transfer payment above the price is granted as usual and listed in `payments-health --project production` under
-`overpaid_excess_due` until the excess is refunded. Refund it with `refund --project production --order <id> --class excess --request <uuid>
---confirm`, at any time: it returns only the amount above the price, never counts toward the student's one standard
-refund, and changes no access. Send it by bank transfer to the account that paid, as in step 3 above.
+**What a refund returns.** A standard refund returns the plan price: Bachs' processing fee isn't refunded (Payment
+terms). Our-fault and duplicate refunds return everything the student paid, fee included. Every refund subtracts an
+excess already refunded. A card refund of less than the whole payment asks Bachs for that amount; a whole payment is
+left to Bachs, which refunds its full remaining balance.
 
-**Card excess goes through Bachs support.** Cards are charged the exact server catalogue amount. If Bachs reports
+**Overpayments.** A bank-transfer payment above what Bachs asked for (the price and its processing fee) is granted as
+usual and listed in `payments-health --project production` under `overpaid_excess_due` until the excess, or a plan
+refund that returned it, has been paid. Refund it with `refund --project production --order <id> --class excess --request <uuid>
+--confirm`, at any time: it returns only the amount above what Bachs asked for, never counts toward the student's one
+standard refund, and changes no access. Send it by bank transfer to the account that paid, as in step 3 above.
+
+**Payments before the fee fix (migration 20261212110000).** Orders paid from 1 Dec 2026 until that release carry an
+`overpaid` flag for Bachs' fee alone. Nothing acts on it: a payment Bachs reports as `succeeded` never has an excess. A
+genuine overpayment recorded before that release has no requested amount, so its excess is counted from the order price
+and includes the fee; refunding that excess returns the fee too.
+
+**Card excess goes through Bachs support.** Cards are charged the order amount plus Bachs' fee. If Bachs reports
 a card excess, contact Bachs support; do not issue an `excess` refund. Both the command and database refuse it before
 recording anything. This preserves the card's one Bachs refund for a standard or our-fault plan refund.
 
 **Settle the excess first.** A bank-transfer plan refund is refused while an excess refund is pending or failed
 (`excess-unsettled`), without recording a plan refund or revoking access. Settle a pending excess, or run
 `refund-retry --project production` on a failed excess and settle it, before requesting the plan refund. The plan refund then returns only
-the payment less the settled excess. A plan refund attempted while the excess is pending can be re-run with the same
+the payment less the settled excess (and, for a standard refund, less the fee). A plan refund attempted while the excess is pending can be re-run with the same
 request id once the excess has settled; keep the student's original `--requested-at` for a standard refund.
 
 **Duplicates.** Two payments for the same semester: the second order becomes `paid-duplicate` (no second grant) and
