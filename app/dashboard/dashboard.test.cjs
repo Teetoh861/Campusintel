@@ -52,6 +52,8 @@ async function fixture(run) {
     } }, profileReads: 0, courseReads: 0, current: { status: 'ok',
       selection: { departmentId: 'dept', academicLevelId: 'level', academicPeriodId: 'period' },
       courses: [], cbtBankSizes: new Map() },
+    // What the page asked the course read for, and a promise the course read waits on before it answers, when set.
+    courseOptions: [], courseGate: null,
     progressReads: [], progress: { status: 'ok', now: NOW, open: null, latest: null, courses: new Map() },
     // What the plan read and the profile revision read answer, and what the page asked the plan read for.
     plan: { status: 'unavailable' }, revision: 4, planReads: [],
@@ -96,9 +98,11 @@ async function fixture(run) {
       if (name === '@/lib/courses/read-model') return {
         // Real central predicates; only the verified-student read is replaced by fixture state.
         ...load.call(this, path.join(__dirname, '../../lib/courses/read-model.ts'), ...args),
-        getCurrentStudentCoursesForVerifiedStudent: async (client, user) => {
+        getCurrentStudentCoursesForVerifiedStudent: async (client, user, options) => {
           assert.equal(client, state.client); assert.equal(user, state.context.user)
-          state.courseReads++; return state.current
+          state.courseReads++; state.courseOptions.push(options)
+          await state.courseGate
+          return state.current
         },
         getStudentCourseBySlugForVerifiedStudent: async (client, slug, options) => {
           assert.equal(client, state.client); state.slugReads.push([slug, options]); return state.bySlug(slug)
@@ -774,6 +778,96 @@ test('sprint plan 23 Oct item 2: empty, unavailable and changed selections list 
     assert.doesNotMatch(html, /Continue practising|practised/)
   }
 }))
+
+// Direct Entry (owner, 12 Dec 2026): a 200 Level student may add their semester's first-year GST courses (GST111 and GST102
+// in First Semester) to My Courses, and the course read then returns them in the list, marked directEntry. Six courses of
+// their own, five ready to study, as the course file counted them before.
+const ownCourses = () => ['ready', 'ready', 'ready', 'ready', 'ready', 'not-built'].map((state, index) => mappedCourse(index, state))
+const gst111 = { ...mappedCourse(6, 'ready'), institutionalCourseId: 'gst111', code: 'GST111', title: 'Communication in English',
+  isFree: true, directEntry: true, repository: { ...shelved(6), repositoryCourseId: 'repository-gst111', contentKey: 'use-of-english',
+    route: { slug: 'use-of-english', href: '/courses/use-of-english', course: { slug: 'use-of-english', contentKey: 'use-of-english',
+      code: 'GST111', title: 'Communication in English' } } } }
+const gst102 = { ...mappedCourse(7, 'not-built'), institutionalCourseId: 'gst102', code: 'GST102',
+  title: 'Philosophy & Logic of Science', isFree: true, directEntry: true }
+// The offer the read returns beside the list, each course with whether the student added it.
+const offer = added => [gst102, gst111].map(({ institutionalCourseId, code, title }) => ({ institutionalCourseId, code, title, added }))
+// GST111 as its course page reads it from the catalogue: the same course, without the list's mark.
+const { directEntry: _listMark, ...gst111Catalogue } = gst111
+const openInGst111 = () => ({ courseId: 'repository-gst111', contentKey: 'use-of-english', deadlineAt: minutesFromNow(20) })
+
+test('Direct Entry (owner, 12 Dec 2026): the course file counts the GST courses a 200 Level student added, as My Courses does',
+  async () => fixture(async f => {
+    f.state.current = { ...f.state.current, courses: [...ownCourses(), gst102, gst111], directEntry: offer(true) }
+    let release
+    f.state.courseGate = new Promise(resolve => { release = resolve })
+    const rendering = f.html()
+    await new Promise(resolve => setImmediate(resolve))
+    const asked = [...f.state.courseOptions], alongside = [f.state.planReads.length, f.state.progressReads.length]
+    release()
+    const html = await rendering
+    assert.deepEqual(asked, [{ directEntry: true }], 'the read My Courses makes, asked for once')
+    assert.deepEqual(alongside, [1, 1], 'the plan and practice reads run while the course read is still open')
+    assert.match(courseCard(html), /class="dashboard-file-tab">8 courses · 6 ready to study<\/span>/,
+      'six of their own (five ready) and the two added (GST111 ready)')
+    // Only the figures change: the Dashboard names no course and says nothing about Direct Entry.
+    assert.doesNotMatch(html, /GST1\d\d|Communication in English|Philosophy|Direct Entry|direct-entry/)
+    for (const file of ['components/dashboard/PrimaryCards.tsx', 'components/dashboard/ContinueCard.tsx']) {
+      assert.doesNotMatch(fs.readFileSync(path.join(root, file), 'utf8'), /['"]use client['"]/, `${file}: the list stays on the server`)
+    }
+  }))
+
+test('Direct Entry: at other levels, with nothing added, or when the Direct Entry read fails, the Dashboard is exactly today\'s',
+  async () => fixture(async f => {
+    f.state.current.cbtBankSizes = new Map([['course-0', 40]])
+    // An exam left open in GST111, which is not on this list: named by its catalogue course, read once, as today.
+    f.state.progress = { ...f.state.progress, open: openInGst111() }
+    f.state.bySlug = () => ({ status: 'ok', learning: null, practice: null, course: gst111Catalogue })
+    // Today's read: the student's own list, with no Direct Entry part at all.
+    f.state.current = { ...f.state.current, courses: ownCourses() }
+    const today = await f.html()
+    assert.match(courseCard(today), />6 courses · 5 ready to study</)
+    assert.match(continueCard(today), />Resume your exam: GST111, 20 min left</)
+    // Nothing offered (100 or 300 Level), nothing added, and a failed read, whose additions the read model drops.
+    for (const [label, directEntry] of [['another level', []], ['nothing added', offer(false)], ['a failed read', null]]) {
+      f.state.slugReads = []
+      f.state.current = { ...f.state.current, courses: ownCourses(), directEntry }
+      assert.equal(await f.html(), today, label)
+      assert.deepEqual(f.state.slugReads, [['use-of-english', { readRepositoryOnly: false }]], label)
+    }
+  }))
+
+test('Direct Entry: a GST course the student added is on their list, so Continue names it by its own row and can continue it',
+  async () => fixture(async f => {
+    // The read with GST111 added, and the same read when the Direct Entry part fails: the student's own list only.
+    const listed = { ...f.state.current, courses: [...ownCourses(), gst102, gst111], directEntry: offer(true),
+      cbtBankSizes: new Map([['course-0', 40], ['gst111', 650]]) }
+    const offList = { ...f.state.current, courses: ownCourses(), directEntry: null, cbtBankSizes: new Map([['course-0', 40]]) }
+    f.state.current = listed
+    const card = courseCard(await f.html())
+    // An exam left open in it: resumed as before, named by the student's row instead of a read for a course off the list.
+    f.state.progress = { ...f.state.progress, open: openInGst111() }
+    const resume = continueCard(await f.html())
+    assert.match(resume, /href="\/courses\/use-of-english\/quiz"/)
+    assert.match(resume, />Resume your exam: GST111, 20 min left</)
+    assert.match(resume, />Communication in English</)
+    assert.deepEqual(f.state.slugReads, [])
+    // The same card as off the list (before, or when the Direct Entry read fails), where it takes that one read.
+    f.state.bySlug = () => ({ status: 'ok', learning: null, practice: null, course: gst111Catalogue })
+    f.state.current = offList
+    assert.equal(continueCard(await f.html()), resume)
+    assert.deepEqual(f.state.slugReads, [['use-of-english', { readRepositoryOnly: false }]])
+    // Its latest graded attempt: continued like any course on the list that offers practice now. Off the list, a graded
+    // attempt offers no Continue card.
+    f.state.current = listed
+    f.state.progress = { ...f.state.progress, open: null, latest: { courseId: 'repository-gst111', contentKey: 'use-of-english' } }
+    started(f, [['repository-gst111', { practised: 8, lastScore: { score: 6, total: 8 } }]])
+    const html = await f.html()
+    assert.match(continueCard(html), />Continue practising GST111</)
+    assert.match(continueCard(html), /href="\/courses\/use-of-english#cbtPractice"/)
+    assert.equal(courseCard(html), card, 'practice changes nothing on the course file')
+    f.state.current = offList
+    assert.equal(continueCard(await f.html()), undefined)
+  }))
 
 test('sprint plan 23 Oct item 2: home reads courses and figures only through the shared models', () => {
   const source = fs.readFileSync(path.join(__dirname, '../../components/dashboard/PrimaryCards.tsx'), 'utf8')

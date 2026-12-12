@@ -138,7 +138,7 @@ test('verified student sees the PageBand, real context/counts and every course i
   const tree = await f.page(), html = renderToStaticMarkup(tree)
   assert.equal(nodes(tree).find(node => node.type?.name === 'AuthFlowSync').props.continuityToken, 'page:current-student:live-session')
   assert.deepEqual(f.state.domainCalls, [[f.state.client, f.state.context.user]])
-  assert.deepEqual(f.state.domainOptions, [{ directEntry: true }], 'My Courses alone asks for Direct Entry courses')
+  assert.deepEqual(f.state.domainOptions, [{ directEntry: true }], 'My Courses and the Dashboard ask for Direct Entry courses')
   assert.deepEqual(f.state.progressReads, ['live-session'])
   assert.doesNotMatch(html, FIGURES)
   assert.deepEqual([f.state.clientReads, f.state.contextReads, f.state.profileReads], [1, 1, 1])
