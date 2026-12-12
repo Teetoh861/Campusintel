@@ -1,19 +1,27 @@
 'use client'
 import { useState } from 'react'
-import { CircleCheck, Clock3, Power } from 'lucide-react'
+import { ChevronLeft, CircleCheck, Clock3, Power } from 'lucide-react'
 import type { EventCommand, HostState, Room } from '@/lib/orientation/contract'
 import { ConfirmAction } from './ConfirmAction'
 import { StaffCollection } from './StaffCollection'
 import type { ClaimWinner } from './StaffCollection'
 import { quizSecondary } from './parts'
 
-/** After the finale the host's main area is prize collection, with the event's winners beside it. */
-export function HostCollection({ data, room, token, disabled, notice, onCommand }: {
+/**
+ * After the finale the host's main area is prize collection, with the event's winners beside it. Once the quiz is
+ * switched off the host opens it from the start screen for winners who come late, and `onBack` returns there.
+ */
+export function HostCollection({ data, room, token, disabled, notice, onCommand, onBack }: {
   data: HostState; room: Room; token: string; disabled: boolean; notice: string; onCommand: (action: EventCommand) => void
+  onBack?: () => void
 }) {
   const [checking, setChecking] = useState<ClaimWinner | null>(null)
   const winners = data.winners ?? [], collected = winners.filter(row => row.collectedAt).length
+  // A switched-off quiz is finished for good: it is never reset, even where the site allows reset.
+  const resetOffered = data.resetAllowed === true && room.phase !== 'off'
   return <main className="orientation-operator-grid" data-view="collection">
+    {/* Focus lands here when the host opens collection, so the keyboard continues from this view. */}
+    {onBack && <div className="orientation-collection-back"><button type="button" autoFocus onClick={onBack}><ChevronLeft aria-hidden="true" />Back to New quiz</button></div>}
     <section className="orientation-collection" aria-labelledby="orientation-collection-title">
       <h2 id="orientation-collection-title">Prize collection</h2>
       <p>Type the code on the winner&apos;s phone.</p>
@@ -30,13 +38,13 @@ export function HostCollection({ data, room, token, disabled, notice, onCommand 
           </li>
         })}</ol>
       </section>
-      {(room.phase === 'ended' || data.resetAllowed) && <section className="orientation-collection-off">
+      {(room.phase === 'ended' || resetOffered) && <section className="orientation-collection-off">
         {room.phase === 'ended' && <><p>When everyone has collected, switch the quiz off.</p>
           <ConfirmAction action="off" finished disabled={disabled} onConfirm={() => onCommand('off')}>
             <button className={quizSecondary} disabled={disabled}><Power aria-hidden="true" />Switch off quiz</button>
           </ConfirmAction></>}
-        {/* A practice run can be reset from here, as from the live controls. */}
-        {data.resetAllowed && <ConfirmAction action="reset" disabled={disabled} onConfirm={() => onCommand('reset')}>
+        {/* An ended quiz can be reset from here, as from the live controls. */}
+        {resetOffered && <ConfirmAction action="reset" disabled={disabled} onConfirm={() => onCommand('reset')}>
           <button className={quizSecondary} disabled={disabled}>Reset quiz</button>
         </ConfirmAction>}
       </section>}

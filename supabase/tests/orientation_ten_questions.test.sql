@@ -6,8 +6,10 @@ select no_plan();
 -- facts and no finale statistics, and packs of exactly ten main questions with optional spares.
 
 -- Putting the changed lines back gives each previous definition byte for byte. The host command's reset guard, changed
--- since by 20261209150000, goes back first.
-select is(md5(replace(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid='public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
+-- since by 20261209150000 and then by 20261211200000, goes back first.
+select is(md5(replace(replace(replace(replace(replace(replace(replace((select prosrc from pg_proc where oid='public.orientation_host_command(uuid,text,uuid,uuid,jsonb,text)'::regprocedure),
+  $no_off$    if e.phase = 'off' or (not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase <> 'ended') then return jsonb_build_object('status','reset-off'); end if;$no_off$,
+  $after_end$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase not in ('ended','off') then return jsonb_build_object('status','reset-off'); end if;$after_end$),
   $after_end$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) and e.phase not in ('ended','off') then return jsonb_build_object('status','reset-off'); end if;$after_end$,
   $guard$    if not coalesce((select reset_allowed from private.orientation_settings where id),false) then return jsonb_build_object('status','reset-off'); end if;$guard$),
   $new$      if p_action = 'next' and clock_timestamp() < r.closes_at + interval '4 seconds' then$new$,
