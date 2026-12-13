@@ -124,6 +124,8 @@ node -r ./lib/auth/test-loader.cjs scripts/entitlements/ops.cjs <command> --proj
 | `open-sales --project production --actor --reason` / `close-sales --project production --actor --reason` | The sales switch. |
 | `promo-code --project production --code <CODE> --state on\|off --actor --reason` | Switches a promo code on or off for new orders. Orders already made keep their price. |
 | `promo-uses --project production --code <CODE>` | A promo code's setting and its paid uses, for the report (see Promo codes). |
+| `promo-report-to --project production --code <CODE> --to <address>[,<address>]\|none --actor --reason` | Replaces the whole weekly-report recipient list (up to five addresses). `none` stops reports. |
+| `promo-report-exclude --project production --order <uuid> --actor --reason` | Permanently leaves an in-house test payment out of report counts. The order must have a recorded promo use. Repeating it changes nothing. |
 | `reconcile-now --project production` | A bounded reconcile run now. Asks Bachs. |
 | `campus-bot-model --project production --model <name> --weight <n> --actor --reason` | A model's price weight (Haiku = 1). Pending owner approval. |
 | `campus-bot-cap --project production --step writing\|check\|explain\|explain-check\|chat [--read <n>] [--written <n>] --actor --reason` | Per-request token caps. Pending owner approval. `explain`, `explain-check` and `chat` are Explain, its check and Ask Campus Bot ([Campus Bot Explain and Ask](campus-bot-explain-ask.md)). |
@@ -263,7 +265,62 @@ student's own profile, read by the database, never sent by the browser.
 **The report.** `promo-uses --project production --code LEGACY500` gives the code's department, `use_count` and one row
 per paid use: order id, plan, department, level, catalogue price, discount, amount, time and the order's status now, so
 refunds show. A code for one department reports only uses in that department. It never includes a student id, name or
-email. Sending the report to the student association is not automated.
+email belonging to a student. Additional keys show `report_to`, `report_last_sent` (per address), `reports_unsent`
+(attempts, next try and last error), and `report_excluded_uses` (order id and each reason). The original `use_count`
+and `uses` remain the support record of paid uses; the email's counts leave out the entries marked in
+`report_excluded_uses`.
+
+**Weekly association email.** `20261213200000_promo_weekly_report.sql` adds the report queue. No addresses are seeded:
+after releasing the migration and application, an operator sets the team inbox first. The approved support inbox is
+shown here; use another verified team inbox if needed:
+
+```sh
+node scripts/entitlements/ops.cjs promo-report-to --project production --code LEGACY500 \
+  --to hello@campusintell.com --actor <name> --reason 'Check weekly reports before association handover'
+```
+
+When the association supplies its address, run the same command with `--to <association-address>`. It replaces the
+whole list, so the team inbox stops receiving reports unless explicitly included, separated by a comma. Addresses
+are lowercased and format-checked, with no duplicates and at most five. `--to none` stops the report. Every change
+requires `--actor` and `--reason` and is audited. Removal cancels everything unsent to that address. If a send already
+holds a two-minute lease, this command waits up to 125 seconds before changing the list, so removal cannot overtake
+that send. A failed wait leaves the list unchanged; repeat the command. Re-adding an address does not revive cancelled
+reports or resend a week already queued for it; it resumes with the next due week.
+
+The existing five-minute reconcile job queues only the most recent week due, Monday–Sunday in Lagos, from Monday
+08:00. It never creates an older backlog, and never reports a week ending before the code started. A new address gets
+that week on the next run, including every counted payment through Sunday under “Payments since …”; later reports
+list that week's payments. Reports continue while addresses are set, even with the code off or no payments. A pending
+report stays frozen and is delivered before another week is queued for that address.
+
+Counts use only the code's department (all students for a code without one). Refunded orders (`refunded`), operator
+profiles, tester accounts (including expired/revoked ones), and any admin-site team membership are left out. A deleted
+team/test account keeps its exclusion. For an in-house payment made using a student account:
+
+```sh
+node scripts/entitlements/ops.cjs promo-report-exclude --project production --order <uuid> \
+  --actor <name> --reason 'In-house checkout test'
+```
+
+This never changes the append-only use, the payment or the refund. Relative to that address's previous sent report,
+an earlier counted payment now refunded or otherwise excluded lowers the total and adds an anonymous correction
+line. Counts, discounts, payment dates/plans/amounts, subject and plain-text body freeze together when queued; a change
+after queueing is reflected in a later report. No name, student email/id, order id, level, time of day or provider
+detail enters the stored content or email. Internal use ids for comparing totals are kept separately.
+
+The report uses the existing `PAYMENT_ALERTS_RESEND_KEY` alone, the approved sender
+`CampusIntell <no-reply@auth.campusintell.com>`, and `Reply-To: hello@campusintell.com`. No new environment setting or
+Vercel change is needed. Without the key, reports queue and wait without an attempt (as on the test site). The report
+id is the Resend idempotency key and its stored text never changes on retry. A claim lasts two minutes; failures retry
+after five minutes per attempt, capped at one hour. Before Resend's 24-hour idempotency retention ends, an unconfirmed
+report is held at 23 hours with `delivery-unknown`. Check Resend privately before deciding what happened; it is never
+automatically resent with an expired key. It remains visible in `promo-uses`, and later weeks can proceed from the
+last confirmed sent report. This conservative hold avoids duplicate reimbursement evidence.
+
+Reports run after refund alerts in their own cancellable six-second slot, capped at 56 seconds from request entry.
+The existing checks and alert budgets and results are unchanged. The reconcile response adds `promo_reports`; a
+report failure appears there as `unavailable` and never fails the checks or alerts. An exhausted slot defers work to
+the next run. `reconcile-now` retains its existing checks-only behaviour.
 
 **A department change between ordering and paying.** The price was decided when the order was made, so it stays
 NGN 3,500, and paying it still grants the plan, for the new department. The order is flagged `selection-changed` and

@@ -26,7 +26,10 @@
 //       A student's course selection and the semester calendar: see scripts/entitlements/course-selection.cjs.
 //   node scripts/entitlements/ops.cjs payment-status --project <test|production> | payments-health | open-sales | close-sales | campus-bot-model |
 //       campus-bot-cap | campus-bot-writer | campus-bot-refill | ai-limits | payment-verify | payment-fulfil | refund | refund-retry |
-//       reconcile-now | promo-code | promo-uses ...
+//       reconcile-now | promo-code | promo-uses | promo-report-to | promo-report-exclude ...
+//   node scripts/entitlements/ops.cjs promo-report-to --project <test|production> --code LEGACY500
+//       --to <address>[,<address>] | none --actor <name> --reason <text>
+//   node scripts/entitlements/ops.cjs promo-report-exclude --project <test|production> --order <uuid> --actor <name> --reason <text>
 //       Plan payments: see scripts/entitlements/payments.cjs and docs/payments-operations.md.
 //   node scripts/entitlements/ops.cjs tester-grant --project <test|production> | tester-revoke | tester-status ...
 //       Owner tester access on the test site only: see scripts/entitlements/tester.cjs.
