@@ -46,7 +46,9 @@ export type WebhookCheck = { ok: true; event: WebhookEvent } | { ok: false; reas
  *  the whole payment. A payment takes one refund. */
 export type RefundRequest = { paymentId: string; reference: string; idempotencyKey: string; reason: string;
   amountKobo?: number }
-export type RefundSnapshot = { refundId: string; reference: string | null; status: 'pending' | 'refunded' | 'failed' }
+/** chargeId: the payment Bachs refunded (our provider payment id), so a refund that isn't ours is matched to its order. */
+export type RefundSnapshot = { refundId: string; reference: string | null; status: 'pending' | 'refunded' | 'failed';
+  chargeId: string | null }
 
 export interface PaymentProvider {
   readonly id: ProviderId
@@ -56,18 +58,32 @@ export interface PaymentProvider {
   /** Absent when the provider cannot refund; refunds are then settled manually with our bank reference. */
   refund?(input: RefundRequest): Promise<RefundSnapshot>
   getRefund?(refundId: string): Promise<RefundSnapshot>
+  /** Whether the provider says this payment can still be refunded; null when it didn't say or couldn't be asked. */
+  paymentRefundable?(paymentId: string): Promise<boolean | null>
 }
 
 /** A provider call that failed in a way worth retrying (timeout, 5xx, rate limit, uncertain write). */
 export class ProviderUnavailableError extends Error {
   constructor(message: string) { super(message); this.name = 'ProviderUnavailableError' }
 }
-/** A provider call the provider refused for good (4xx other than 408/409/429), or an answer we cannot trust. */
+/** A provider call the provider refused for good (4xx other than 408/429), or an answer we cannot trust. `detail` is
+ *  the provider's own reason, already cleaned (safeProviderMessage); it is kept with a refund, never logged. */
 export class ProviderRejectedError extends Error {
-  constructor(message: string, readonly code: string | null = null, readonly status: number | null = null) {
+  constructor(message: string, readonly code: string | null = null, readonly status: number | null = null,
+    readonly detail: string | null = null) {
     super(message)
     this.name = 'ProviderRejectedError'
   }
+}
+
+/** The provider's words as the team may keep them, by the database's rule (private.safe_provider_message): whitespace
+ *  collapsed, at most 200 characters, and nothing at all when they hold an email address, a control character or a long
+ *  number (seven digits, with single spaces, dots or dashes between). */
+export function safeProviderMessage(value: unknown): string | null {
+  if (typeof value !== 'string') return null
+  const text = value.replace(/\s+/g, ' ').trim()
+  if (text === '' || /[@\u0000-\u001f\u007f-\u009f]/.test(text) || /[0-9](?:[ .-]?[0-9]){6}/.test(text)) return null
+  return text.slice(0, 200).trim()
 }
 
 const PAID = new Set(['succeeded', 'accepted', 'overpaid'])

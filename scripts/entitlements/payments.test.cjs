@@ -126,12 +126,18 @@ test('refund --confirm records first, then settles: manual bank transfer, bank t
   const transfer = harness({ admin_payment_status: orderStatus(), refund_order: pending('bank_transfer') })
   await transfer.run(['refund', '--order', ORDER, '--class', 'standard', '--request', REQUEST, '--confirm', ...NOTE])
   assert.deepEqual(transfer.printed().settlement, { state: 'manual-required', reason: 'bank-transfer' })
-  const card = harness({ admin_payment_status: orderStatus(), refund_order: pending('card') })
+  const card = harness({ admin_payment_status: orderStatus(), refund_order: pending('card'), route_refund: { state: 'send' } })
   const fake = localFakeProvider()
   const before = fake.calls.refund
   await card.run(['refund', '--order', ORDER, '--class', 'standard', '--request', REQUEST, '--confirm', ...NOTE])
   assert.equal(fake.calls.refund, before + 1)
   assert.deepEqual(card.printed().settlement, { state: 'pending', providerRefundId: `fref_${REQUEST}` })
+  // The route is decided before Bachs is asked; Bachs' acceptance is recorded, so the student hears it's on its way.
+  assert.deepEqual(card.requests.map(request => request.fn).slice(-3), ['refund_order', 'route_refund', 'record_refund_result'])
+  assert.deepEqual(card.requests.at(-2).body, { p_refund_id: pending().refund_id, p_route: 'bachs', p_refundable: true,
+    p_created: true, p_actor: 'ops' })
+  assert.deepEqual(card.requests.at(-1).body, { p_refund_id: pending().refund_id, p_outcome: 'accepted',
+    p_provider_refund_id: `fref_${REQUEST}`, p_manual_reference: null, p_actor: 'ops' })
   await assert.rejects(card.run(['refund', '--order', ORDER, '--class', 'standard', '--confirm', ...NOTE]), /--request is required/)
   await assert.rejects(card.run(['refund', '--order', ORDER, '--class', 'partial', ...NOTE]), /--class is required/)
   const extra = harness({ admin_payment_status: orderStatus() })
@@ -149,7 +155,7 @@ test('a card refund that keeps Bachs\' processing fee names its amount; the whol
     const recorded = { ...pending('card'), refund_class: refundClass, amount_kobo: amount, idempotency_key: key,
       ...(paid === undefined ? {} : { payment_amount_kobo: paid }) }
     const h = harness({ admin_payment_status: orderStatus({ payments: [payment('card', { amount_kobo: 408000 })] }),
-      refund_order: recorded })
+      refund_order: recorded, route_refund: { state: 'send' } })
     await h.run(['refund', '--order', ORDER, '--class', refundClass, '--request', key, '--confirm', ...NOTE])
     assert.ok(fake.refundAmounts.has(key), `${refundClass}: Bachs was asked`)
     assert.equal(fake.refundAmounts.get(key), asked, `${refundClass}, paid ${paid}`)
@@ -197,13 +203,176 @@ test('reconcile-now runs one bounded batch through the same fulfil path', async 
 test('manual settlement: refused for card payments and without the paying account, before anything is recorded', async () => {
   const card = harness({ admin_payment_status: orderStatus({ payments: [payment('card')] }), refund_order: pending('card') })
   await assert.rejects(card.run(['refund', '--order', ORDER, '--class', 'our-fault', '--request', REQUEST, '--confirm',
-    '--manual-reference', 'GTB-1', '--account-last4', '1234', '--destination-confirmed', ...NOTE]), /card refunds go only through Bachs/)
+    '--manual-reference', 'GTB-1', '--account-last4', '1234', '--destination-confirmed', ...NOTE]),
+  /a card refund is paid by hand only once it is routed by hand/)
   assert.equal(card.requests.some(request => request.fn === 'refund_order'), false, 'nothing recorded, no access revoked')
   const transfer = harness({ admin_payment_status: orderStatus({ payments: [payment('bank_transfer')] }) })
   await assert.rejects(transfer.run(['refund', '--order', ORDER, '--class', 'our-fault', '--request', REQUEST, '--confirm',
     '--manual-reference', 'GTB-1', '--destination-confirmed', ...NOTE]), /--account-last4/)
   await assert.rejects(transfer.run(['refund', '--order', ORDER, '--class', 'our-fault', '--request', REQUEST, '--confirm',
     '--manual-reference', 'GTB-1', '--account-last4', '1234', ...NOTE]), /--destination-confirmed/)
+  assert.equal(transfer.requests.some(request => request.fn === 'refund_order'), false)
+})
+
+const REFUND = pending().refund_id
+const failedCard = (extra = {}) => ({ id: REFUND, payment_id: PAYMENT, refund_class: 'standard', request_id: REQUEST,
+  amount_kobo: 400000, requested_at: '2026-11-02T12:20:00Z', status: 'failed', reason: 'changed course',
+  created_at: '2026-11-02T12:21:00Z', route: 'bachs', by_hand_reason: null, provider_refund_id: null,
+  provider_accepted_at: null, provider_error_status: 400, provider_error_code: 'BAD_REQUEST',
+  provider_error_message: 'Refunds are not supported for this charge', approved_by: null, ...extra })
+const byHandCard = (extra = {}) => failedCard({ status: 'pending', route: 'by-hand', by_hand_reason: 'not-refundable',
+  provider_error_status: null, provider_error_code: null, provider_error_message: null, ...extra })
+const SETTLE = ['--manual-reference', 'GTB-REF-0091', '--account-last4', '0091', '--destination-confirmed',
+  '--account-name-confirmed', '--approved-by', 'owner']
+
+test('refund dry run: for a card\'s first refund, whether Bachs can refund it, and nothing else from Bachs', async t => {
+  const fake = localFakeProvider()
+  t.after(() => fake.setRefundable(true))
+  const dryRun = async (refundable, extra = {}) => {
+    fake.setRefundable(refundable)
+    const h = harness({ admin_payment_status: orderStatus({ payments: [payment('card')], ...extra }),
+      refund_eligibility: { standard_allowed: true } })
+    await h.run(['refund', '--order', ORDER, '--class', 'standard', ...NOTE])
+    assert.equal(h.requests.some(request => ['refund_order', 'route_refund'].includes(request.fn)), false, 'nothing written')
+    return h.printed()
+  }
+  assert.deepEqual((await dryRun(true)).card, { bachs_will_refund: true })
+  assert.deepEqual((await dryRun(false)).card, { bachs_will_refund: false, next: 'Bachs won\'t refund this card. Ask the ' +
+    'student for a bank account in the cardholder\'s name. The owner approves before any transfer.' })
+  assert.deepEqual((await dryRun(null)).card, { bachs_will_refund: 'unknown',
+    next: 'Couldn\'t check. The refund goes to Bachs as today.' })
+  // A later refund of the same payment isn't decided by it: no card block, and Bachs isn't asked.
+  const asked = fake.calls.refundable
+  assert.equal('card' in await dryRun(false, { refunds: [failedCard()] }), false)
+  assert.equal(fake.calls.refundable, asked)
+  // A bank transfer has no card to ask about.
+  const transfer = harness({ admin_payment_status: orderStatus({ payments: [payment('bank_transfer')] }),
+    refund_eligibility: { standard_allowed: true } })
+  await transfer.run(['refund', '--order', ORDER, '--class', 'standard', ...NOTE])
+  assert.equal('card' in transfer.printed(), false)
+})
+
+test('refund --confirm on a card Bachs can\'t refund: routed by hand, and Bachs is never asked for a refund', async t => {
+  const fake = localFakeProvider()
+  t.after(() => fake.setRefundable(true))
+  fake.setRefundable(false)
+  const before = fake.calls.refund
+  const h = harness({ admin_payment_status: orderStatus({ payments: [payment('card')] }), refund_order: pending('card'),
+    route_refund: body => body.p_refundable === false ? { state: 'by-hand', reason: 'not-refundable' } : { state: 'send' } })
+  await h.run(['refund', '--order', ORDER, '--class', 'standard', '--request', REQUEST, '--confirm', ...NOTE])
+  assert.equal(fake.calls.refund, before)
+  assert.deepEqual(h.printed().settlement, { state: 'manual-required', reason: 'card-by-hand' })
+  assert.deepEqual(h.requests.at(-1), { fn: 'route_refund', body: { p_refund_id: REFUND, p_route: 'bachs',
+    p_refundable: false, p_created: true, p_actor: 'ops' } })
+  assert.equal(h.requests.some(request => request.fn === 'record_refund_result'), false)
+})
+
+test('a Bachs refusal is recorded and printed with its status, code and words', async t => {
+  const fake = localFakeProvider()
+  t.after(() => fake.setRefundOutcome('pending'))
+  fake.setRefundOutcome('refused')
+  const key = randomUUID()
+  const h = harness({ admin_payment_status: orderStatus({ payments: [payment('card')] }),
+    refund_order: { ...pending('card'), idempotency_key: key }, route_refund: { state: 'send' },
+    record_refund_result: { state: 'recorded', refund_status: 'failed' } })
+  await h.run(['refund', '--order', ORDER, '--class', 'standard', '--request', key, '--confirm', ...NOTE])
+  const bachs = { status: 400, code: 'BAD_REQUEST', message: 'Refunds are not supported for this charge' }
+  assert.deepEqual(h.printed().settlement, { state: 'failed', bachs })
+  assert.deepEqual(h.requests.at(-1).body, { p_refund_id: REFUND, p_outcome: 'failed', p_provider_refund_id: null,
+    p_manual_reference: null, p_actor: 'ops', p_error_code: 'BAD_REQUEST', p_error_status: 400,
+    p_error_message: 'Refunds are not supported for this charge' })
+})
+
+test('refund-retry --by-hand: a dry run shows the refusal; --confirm renews the refund routed by hand, never sent', async () => {
+  const reply = { admin_payment_status: orderStatus({ status: 'refund-failed', payments: [payment('card')],
+    refunds: [failedCard()] }), refund_order: body => ({ ...pending('card'), refund_id: '0d1e2f3a-4b5c-4d6e-8f70-81a2b3c4d5e6',
+    idempotency_key: body.p_request_id }), route_refund: { state: 'routed', reason: 'bachs-refused' } }
+  const fake = localFakeProvider()
+  const before = { refund: fake.calls.refund, refundable: fake.calls.refundable }
+  const dry = harness(reply)
+  await dry.run(['refund-retry', '--order', ORDER, '--by-hand', ...NOTE])
+  assert.deepEqual(dry.printed(), { dryRun: true, renew: { class: 'standard', payment_id: PAYMENT },
+    bachs: { status: 400, code: 'BAD_REQUEST', message: 'Refunds are not supported for this charge' }, by_hand_allowed: true,
+    project: 'test' })
+  assert.equal(dry.requests.some(request => ['refund_order', 'route_refund'].includes(request.fn)), false, 'nothing written')
+  const confirmed = harness(reply)
+  await confirmed.run(['refund-retry', '--order', ORDER, '--by-hand', '--confirm', ...NOTE])
+  assert.deepEqual(confirmed.requests.map(request => request.fn).slice(-2), ['refund_order', 'route_refund'])
+  assert.deepEqual(confirmed.requests.at(-1).body, { p_refund_id: '0d1e2f3a-4b5c-4d6e-8f70-81a2b3c4d5e6', p_route: 'by-hand',
+    p_refundable: null, p_created: true, p_actor: 'ops' })
+  assert.deepEqual(confirmed.printed().route, { state: 'routed', reason: 'bachs-refused' })
+  assert.deepEqual({ refund: fake.calls.refund, refundable: fake.calls.refundable }, before, 'Bachs is never asked')
+  // A 409 (another refund holds the payment), a 401 or a refusal without a status: not by hand, nothing renewed.
+  for (const extra of [{ provider_error_status: 409, provider_error_code: 'CONFLICT' }, { provider_error_status: 401 },
+    { provider_error_status: null, provider_error_code: null, provider_error_message: null }]) {
+    const refused = harness({ ...reply, admin_payment_status: orderStatus({ status: 'refund-failed',
+      payments: [payment('card')], refunds: [failedCard(extra)] }) })
+    await assert.rejects(refused.run(['refund-retry', '--order', ORDER, '--by-hand', '--confirm', ...NOTE]),
+      /run refund-retry without --by-hand first/, JSON.stringify(extra))
+    assert.equal(refused.requests.some(request => request.fn === 'refund_order'), false)
+  }
+  // Failed after Bachs accepted it: by hand is allowed.
+  const accepted = harness({ ...reply, admin_payment_status: orderStatus({ status: 'refund-failed', payments: [payment('card')],
+    refunds: [failedCard({ provider_error_status: null, provider_error_code: null, provider_error_message: null,
+      provider_refund_id: 'rfnd_1' })] }) })
+  await accepted.run(['refund-retry', '--order', ORDER, '--by-hand', '--confirm', ...NOTE])
+  assert.equal(accepted.requests.at(-1).fn, 'route_refund')
+  // Bank transfers are paid by hand already; --by-hand is a card option, and a refund option nowhere else.
+  const transfer = harness({ ...reply, admin_payment_status: orderStatus({ status: 'refund-failed',
+    payments: [payment('bank_transfer')], refunds: [failedCard()] }) })
+  await assert.rejects(transfer.run(['refund-retry', '--order', ORDER, '--by-hand', '--confirm', ...NOTE]),
+    /only for a card refund Bachs refused or failed/)
+  await assert.rejects(harness(reply).run(['refund', '--order', ORDER, '--class', 'standard', '--by-hand', ...NOTE]),
+    /--by-hand is a refund-retry option/)
+})
+
+test('a refund routed by hand: refund-retry never sends it; paying it needs the owner\'s approval and both checks', async () => {
+  const reply = { admin_payment_status: orderStatus({ status: 'refund-pending', payments: [payment('card')],
+    refunds: [byHandCard()] }), record_refund_result: { state: 'recorded', refund_status: 'refunded' } }
+  const fake = localFakeProvider()
+  const before = { refund: fake.calls.refund, refundable: fake.calls.refundable }
+  const waiting = harness(reply)
+  await waiting.run(['refund-retry', '--order', ORDER, ...NOTE])
+  assert.deepEqual(waiting.printed(), { state: 'by-hand', refund_id: REFUND, amount_kobo: 400000, reason: 'not-refundable',
+    project: 'test' })
+  const dry = harness(reply)
+  await dry.run(['refund-retry', '--order', ORDER, ...SETTLE, ...NOTE])
+  assert.deepEqual(dry.printed(), { dryRun: true, settle: { refund_id: REFUND, amount_kobo: 400000, reason: 'not-refundable' },
+    approved_by: 'owner', project: 'test' })
+  assert.equal(dry.requests.some(request => request.fn === 'record_refund_result'), false)
+  const paid = harness(reply)
+  await paid.run(['refund-retry', '--order', ORDER, ...SETTLE, '--confirm', ...NOTE])
+  assert.deepEqual(paid.requests.at(-1), { fn: 'record_refund_result', body: { p_refund_id: REFUND, p_outcome: 'refunded',
+    p_provider_refund_id: null, p_manual_reference: 'GTB-REF-0091', p_actor: 'ops', p_account_last4: '0091',
+    p_approved_by: 'owner' } })
+  assert.deepEqual(paid.printed().settlement, { state: 'refunded' })
+  assert.deepEqual({ refund: fake.calls.refund, refundable: fake.calls.refundable }, before, 'Bachs is never asked')
+  const without = (flag, count = 1) => {
+    const at = SETTLE.indexOf(flag)
+    return [...SETTLE.slice(0, at), ...SETTLE.slice(at + count)]
+  }
+  for (const [args, refusal] of [[without('--approved-by', 2), /--approved-by is required/],
+    [without('--account-name-confirmed'), /--account-name-confirmed is required/],
+    [without('--destination-confirmed'), /--destination-confirmed is required/],
+    [[...without('--approved-by', 2), '--approved-by', 'finance'], /--approved-by must be owner/],
+    [without('--account-last4', 2), /--account-last4/]]) {
+    const h = harness(reply)
+    await assert.rejects(h.run(['refund-retry', '--order', ORDER, ...args, '--confirm', ...NOTE]), refusal)
+    assert.equal(h.requests.some(request => request.fn === 'record_refund_result'), false, String(refusal))
+  }
+  // The owner can't approve their own refund.
+  const own = harness(reply)
+  await assert.rejects(own.run(['refund-retry', '--order', ORDER, ...SETTLE, '--confirm', '--actor', 'Owner', '--reason', 'ticket']),
+    /--approved-by must be someone other than --actor/)
+  await assert.rejects(harness(reply).run(['refund-retry', '--order', ORDER, '--by-hand', '--confirm', ...NOTE]),
+    /already routed by hand/)
+  // Bank transfers keep their own checks: no approver, no cardholder name.
+  const transfer = harness({ admin_payment_status: orderStatus({ payments: [payment('bank_transfer')] }),
+    refund_order: pending('bank_transfer') })
+  await assert.rejects(transfer.run(['refund', '--order', ORDER, '--class', 'standard', '--request', REQUEST, '--confirm',
+    ...SETTLE, ...NOTE]), /--approved-by and --account-name-confirmed are for card refunds paid by hand/)
+  await assert.rejects(transfer.run(['refund', '--order', ORDER, '--class', 'standard', '--approved-by', 'owner', ...NOTE]),
+    /go with --manual-reference/)
   assert.equal(transfer.requests.some(request => request.fn === 'refund_order'), false)
 })
 

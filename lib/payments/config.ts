@@ -37,6 +37,30 @@ function webhookSecrets(env: Env): string[] {
       && secret.length >= MIN_WEBHOOK_SECRET_LENGTH)
 }
 
+/** The refund alert channel (lib/payments/alerts.ts): a sending-only Resend key and the team's inbox, and which project
+ *  this deployment serves, so an alert names the command to run. */
+export type AlertSettings = { apiKey: string; to: string[]; project: 'production' | 'test' | null }
+const RESEND_KEY = /^re_[A-Za-z0-9_-]{8,200}$/
+const INBOX = /^[^\s@,<>"()]{1,64}@[A-Za-z0-9-]{1,63}(?:\.[A-Za-z0-9-]{1,63})+$/
+const MAX_ALERT_INBOXES = 5
+
+/** PAYMENT_ALERTS_RESEND_KEY and PAYMENT_ALERTS_TO (one address, or up to five separated by commas). Without both, null:
+ *  nothing is sent and the alerts wait, listed by payments-health. A malformed one is refused the same way, and neither
+ *  value is ever logged. */
+export function readAlertSettings(env: Env = process.env): AlertSettings | null {
+  const apiKey = env.PAYMENT_ALERTS_RESEND_KEY ?? ''
+  const list = env.PAYMENT_ALERTS_TO ?? ''
+  if (apiKey.trim() === '' || list.trim() === '') return null
+  const to = list.split(',').map(inbox => inbox.trim())
+  if (!RESEND_KEY.test(apiKey) || to.length > MAX_ALERT_INBOXES || !to.every(inbox => INBOX.test(inbox))) {
+    console.error('payments: alert settings refused')
+    return null
+  }
+  const project = matchesSupabaseProject('production', env.NEXT_PUBLIC_SUPABASE_URL) ? 'production'
+    : matchesSupabaseProject('test', env.NEXT_PUBLIC_SUPABASE_URL) ? 'test' : null
+  return { apiKey, to, project }
+}
+
 export function readPaymentsConfig(env: Env = process.env, options: { fetch?: typeof fetch; fake?: FakeProvider } = {}):
   PaymentsConfig {
   const key = env.BACHS_API_KEY ?? ''

@@ -330,17 +330,43 @@ test('a receipt shows our order\'s plan, amount, date, reference and status; any
   assert.match(text(bad.html), /We couldn’t find that payment/)
 })
 
+test('a refunding or refunded receipt says where the money is, under the rows; the status stays short', async () => {
+  const base = { order_id: ORDER, plan: 'plus_semester', tier: 'plus', period: 'semester', amount_kobo: 600000,
+    created_at: NOW, paid_at: '2026-11-03T10:01:00+01:00', ends_at: null, second_starts_at: null, second_ends_at: null }
+  for (const [state, refund, line] of [
+    ['refund-pending', { stage: 'to-card', amount_kobo: 600000, refunded_at: null },
+      'Status Refund in progress Your refund of ₦6,000 is on its way to your card. Banks usually take a few working days to show it. Save or print'],
+    ['refund-pending', { stage: 'to-account', amount_kobo: 600000, refunded_at: null },
+      'Status Refund in progress We’re sending ₦6,000 back to the account you paid from. Save or print'],
+    ['refund-pending', { stage: 'delayed', amount_kobo: 600000, refunded_at: null },
+      'Status Refund in progress Your refund is taking longer than usual. We’re on it. Save or print'],
+    ['refunded', { stage: 'refunded', amount_kobo: 600000, refunded_at: '2026-11-04T09:00:00+01:00' },
+      'Status Refunded Your payment of ₦6,000 was refunded on Wed, 4 Nov 2026. Save or print'],
+    // A database from before it: still never "on its way".
+    ['refund-pending', undefined, 'Status Refund in progress Your refund is taking longer than usual. We’re on it. Save or print']]) {
+    const html = (await receipt(ORDER, { rpc: { data: { ...base, state, ...(refund ? { refund } : {}) }, error: null } })).html
+    assert.ok(text(html).includes(line), `${state} ${refund?.stage}: ${text(html)}`)
+    assert.match(html, /data-refund-line=""/)
+    // The date never breaks across lines.
+    if (refund?.refunded_at) assert.match(html, /refunded on Wed,\u00a04\u00a0Nov\u00a02026\./)
+  }
+  const paid = (await receipt(ORDER, { rpc: { data: { ...base, state: 'paid' }, error: null } })).html
+  assert.doesNotMatch(paid, /data-refund-line/)
+})
+
 test('Payment terms state the approved terms in plain words', async () => {
   const words = text((await page('../../payment-terms/page.tsx', undefined, {})).html)
   for (const line of [/Standard ₦4,000 ₦7,000 Plus ₦6,000 ₦11,000/,
     /Pay once by card or bank transfer\. A processing fee is added at checkout: 1\.5% for bank transfer, 2% for card\./,
-    /Full refund of the plan price within 48 hours of paying, as long as you haven't: started an exam made a Campus Bot question set or flashcards answered more than 10 practice questions opened more than 3 study guide topics had more than 10 Campus Bot replies/,
-    /GST courses don't count, and you can get one refund this way\./,
-    /If a problem on our side stops you using your plan, we'll refund you\./,
-    /The money goes back to the card or account you paid with, and your plan ends once it's refunded\. The processing fee isn't refunded\./,
+    /Full refund of the plan price within 48 hours of paying, as long as you haven’t: started an exam made a Campus Bot question set or flashcards answered more than 10 practice questions opened more than 3 study guide topics had more than 10 Campus Bot replies/,
+    /GST courses don’t count, and you can get one refund this way\./,
+    /If a problem on our side stops you using your plan, we’ll refund you\./,
+    /please don’t use your plan while we process it\. Your plan ends when your refund starts\. The money goes back to the card or account you paid with\. If your card can’t take the refund, we’ll send it to a bank account in the cardholder’s name\. The processing fee isn’t refunded\./,
     /Paid more than the amount shown at checkout\? Your plan starts and we refund the extra\. Paid too little\? It’s refunded in full\./,
     /Prices may change for future plans\. A plan you’ve already paid for keeps its price and end date\./]) {
     assert.match(words, line)
   }
   assert.doesNotMatch(words, /token|order_|status/i)
+  // The Refunds text uses curly apostrophes, like the rest of the page.
+  assert.doesNotMatch(words.slice(words.indexOf('Refunds'), words.indexOf('Wrong amount')), /'/)
 })

@@ -349,14 +349,32 @@ test('a Semester plan bought for the Second Semester is labelled with that semes
   assert.match(strip(await render(first)), /First Semester Until Mon, 8 Mar 2027/)
 })
 
-test('after a refund the free card says so, and the receipt is marked; never "subscribed"', async () => {
-  const refunding = { ...onSale, receipts: [{ order_id: ORDER, plan: 'plus_semester', amount_kobo: 600000,
-    paid_at: '2026-10-29T10:00:00+00:00', status: 'refund-pending' }] }
-  const text = strip(await render(refunding, false))
-  assert.match(text, /Your refund of ₦6,000 is being processed\. Your plan has ended\./)
-  assert.doesNotMatch(text, /Subscribed|You’re subscribed/)
-  const refunded = { ...refunding, receipts: [{ ...refunding.receipts[0], status: 'refunded' }] }
-  assert.match(strip(await render(refunded, false)), /Your payment was refunded\. Your plan has ended\./)
+test('after a refund the free card says where the money is, and the receipt is marked; never "subscribed"', async () => {
+  const receipt = { order_id: ORDER, plan: 'plus_semester', amount_kobo: 600000, paid_at: '2026-10-29T10:00:00+00:00',
+    status: 'refund-pending' }
+  const card = async (status, refund) => {
+    const text = strip(await render({ ...onSale, receipts: [{ ...receipt, status, ...(refund ? { refund } : {}) }] }, false))
+    assert.doesNotMatch(text, /Subscribed|You’re subscribed|Your plan has ended/)
+    return text
+  }
+  assert.match(await card('refund-pending', { stage: 'to-card', amount_kobo: 600000, refunded_at: null }),
+    /Free GST courses Your refund of ₦6,000 is on its way to your card\. Banks usually take a few working days to show it\. Your other/)
+  assert.match(await card('refund-pending', { stage: 'to-account', amount_kobo: 600000, refunded_at: null }),
+    /Free GST courses We’re sending ₦6,000 back to the account you paid from\. Your other/)
+  assert.match(await card('refund-pending', { stage: 'delayed', amount_kobo: 600000, refunded_at: null }),
+    /Free GST courses Your refund is taking longer than usual\. We’re on it\. Your other/)
+  const refunded = await card('refunded', { stage: 'refunded', amount_kobo: 600000, refunded_at: '2026-10-30T09:00:00+00:00' })
+  assert.match(refunded, /Free GST courses Your payment of ₦6,000 was refunded on Fri, 30 Oct 2026\. Your other/)
+  // The receipts list keeps its short status: the line is said once.
+  assert.match(refunded, /Ref 3F2C9A1B7D · Refunded/)
+  assert.equal(refunded.split('was refunded on').length, 2)
+  // The date never breaks across lines.
+  assert.match(await render({ ...onSale, receipts: [{ ...receipt, status: 'refunded',
+    refund: { stage: 'refunded', amount_kobo: 600000, refunded_at: '2026-10-30T09:00:00+00:00' } }] }, false),
+    /refunded on Fri,\u00a030\u00a0Oct\u00a02026\./)
+  // From a database before the refund object: never "on its way".
+  assert.match(await card('refund-pending'), /Your refund is taking longer than usual\. We’re on it\./)
+  assert.match(await card('refunded'), /Your payment of ₦6,000 was refunded\. Your other/)
 })
 
 test('Campus Bot usage replaces the AI line in token mode: two bars with reset times, no numbers', async () => {

@@ -35,8 +35,17 @@ const paidPlan = z.object({ plan: planKey, tier: z.enum(PLAN_TIERS), period: z.e
   // The semester the plan was bought for (20261104120000); absent from databases before that migration.
   period_key: z.string().min(1).nullable().optional().default(null),
   period_name: z.string().min(1).nullable().optional().default(null) })
+// The student's refund (20261213100000): where their money is, by our own record, and the refund's own amount. An
+// unknown stage reads as delayed, so no screen says money is on its way unless the database does; an unreadable refund,
+// or a database from before it, gives none.
+export const REFUND_STAGES = ['to-card', 'to-account', 'delayed', 'refunded'] as const
+export type RefundStage = (typeof REFUND_STAGES)[number]
+export const studentRefund = z.object({ stage: z.enum(REFUND_STAGES).catch('delayed'), amount_kobo: kobo,
+  refunded_at: timestamp.nullable().catch(null) })
+export type StudentRefund = z.infer<typeof studentRefund>
 const receipt = z.object({ order_id: z.string().uuid(), plan: planKey, amount_kobo: kobo, paid_at: timestamp,
-  status: z.enum(['paid', 'paid-duplicate', 'refund-pending', 'refunded']) })
+  status: z.enum(['paid', 'paid-duplicate', 'refund-pending', 'refunded']),
+  refund: studentRefund.nullable().optional().catch(null) })
 
 const discoverySummary = z.object({
   cbt_questions: z.number().int().positive(),

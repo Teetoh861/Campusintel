@@ -124,6 +124,8 @@ select is(pg_temp.ent(2)->'access','null'::jsonb,'and no access');
 -- A refund that failed is still in progress for the student.
 update private.payment_orders set status='refund-failed' where id=(select id from o1);
 select is(pg_temp.ent(1)->'receipts'->0->>'status','refund-pending','a failed refund reads as in progress');
+select is(pg_temp.ent(1)->'receipts'->0->'refund','{"stage":"delayed","amount_kobo":400000,"refunded_at":null}'::jsonb,
+  'taking longer than usual, never on its way (20261213100000)');
 select is(pg_temp.ent(1)->'paid','null'::jsonb,'a refunding order is not a paid plan');
 update private.payment_orders set status='paid' where id=(select id from o1);
 

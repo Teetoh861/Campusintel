@@ -2,11 +2,13 @@
 // Checkout: POST /v1/checkout-sessions priced from our order (never the client) as an exact NGN decimal string,
 // card and bank transfer only, our order id as the reference (unique for good on Bachs' side) and in metadata, and an
 // Idempotency-Key tied to the order, so a retry or a double tap gets the same session. Verify: GET the session.
-// Refund: POST /v1/refunds, one per payment; bank transfers cannot be refunded through Bachs. Error messages carry
-// Bachs' error_code only: response bodies can hold customer details and are never logged or stored.
+// Refund: POST /v1/refunds, one per payment; bank transfers cannot be refunded through Bachs. Before a card's first
+// refund, GET /v1/payments/{id} says whether it can take one: only its is_refundable is read, and the rest of that body
+// (cardholder, customer and account details) is dropped unread. Error messages carry Bachs' error_code only: response
+// bodies can hold customer details and are never logged. A refusal's reason (detail) is cleaned and kept with the refund.
 import 'server-only'
 import { decimalToKobo, koboToDecimal } from './money'
-import { parseEventEnvelope, ProviderRejectedError, ProviderUnavailableError } from './provider'
+import { parseEventEnvelope, ProviderRejectedError, ProviderUnavailableError, safeProviderMessage } from './provider'
 import type { CheckoutRequest, CheckoutSnapshot, CreatedCheckout, PaymentMethod, PaymentProvider, RefundRequest,
   RefundSnapshot, WebhookCheck } from './provider'
 import { SIGNATURE_HEADER, verifySignature } from './signature'
@@ -80,13 +82,15 @@ export function createBachsProvider(options: BachsOptions): PaymentProvider {
       throw new ProviderUnavailableError(`Bachs ${method} ${response.status}${code ? ` ${code}` : ''}`)
     }
     if (response.ok) throw new ProviderUnavailableError(`Bachs ${method} returned an unreadable body`)
-    throw new ProviderRejectedError(`Bachs ${method} refused (${response.status}${code ? ` ${code}` : ''})`, code, response.status)
+    throw new ProviderRejectedError(`Bachs ${method} refused (${response.status}${code ? ` ${code}` : ''})`, code, response.status,
+      safeProviderMessage(json?.detail))
   }
 
   function refundSnapshot(json: Record<string, unknown>): RefundSnapshot {
     const refundId = opaque(json.refund_id)
     if (refundId === null) throw new ProviderRejectedError('Bachs refund without a usable id')
-    return { refundId, reference: typeof json.reference === 'string' ? json.reference : null, status: refundStatus(json.status) }
+    return { refundId, reference: typeof json.reference === 'string' ? json.reference : null, status: refundStatus(json.status),
+      chargeId: opaque(json.charge_id) }
   }
 
   return {
@@ -164,7 +168,10 @@ export function createBachsProvider(options: BachsOptions): PaymentProvider {
         if (!(error instanceof ProviderRejectedError) || error.status !== 409) throw error
         const { json } = await request('GET', `/v1/refunds/by-charge/${encodeURIComponent(input.paymentId)}`, TIMEOUTS.read)
         const existing = refundSnapshot(json)
-        if (existing.reference !== input.reference) throw new ProviderRejectedError('This payment already has another refund')
+        // Another refund already holds this payment: kept as a 409 CONFLICT, which never opens the by-hand route.
+        if (existing.reference !== input.reference) {
+          throw new ProviderRejectedError('This payment already has another refund', 'CONFLICT', 409, error.detail)
+        }
         return existing
       }
     },
@@ -172,6 +179,17 @@ export function createBachsProvider(options: BachsOptions): PaymentProvider {
     async getRefund(refundId: string): Promise<RefundSnapshot> {
       if (opaque(refundId) === null) throw new ProviderRejectedError('Invalid refund id')
       return refundSnapshot((await request('GET', `/v1/refunds/${encodeURIComponent(refundId)}`, TIMEOUTS.read)).json)
+    },
+
+    // True or false only when Bachs says so; any other answer, a refusal or a timeout is null (the refund goes to Bachs).
+    async paymentRefundable(paymentId: string): Promise<boolean | null> {
+      if (opaque(paymentId) === null) return null
+      try {
+        const { json } = await request('GET', `/v1/payments/${encodeURIComponent(paymentId)}`, TIMEOUTS.read)
+        return typeof json.is_refundable === 'boolean' ? json.is_refundable : null
+      } catch {
+        return null
+      }
     },
   }
 }
