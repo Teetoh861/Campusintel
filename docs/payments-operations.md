@@ -293,9 +293,10 @@ that week on the next run, including every counted payment through Sunday under 
 list that week's payments. Reports continue while addresses are set, even with the code off or no payments. A pending
 report stays frozen and is delivered before another week is queued for that address.
 
-Counts use only the code's department (all students for a code without one). Refunded orders (`refunded`), operator
-profiles, tester accounts (including expired/revoked ones), and any admin-site team membership are left out. A deleted
-team/test account keeps its exclusion. For an in-house payment made using a student account:
+Counts use only the code's department (all students for a code without one). Refunded orders (`refunded`) are left out.
+Automatic account exclusions cover only operator profiles and tester accounts (including expired/revoked ones).
+A deleted operator/tester account keeps its exclusion. Everything else, such as an admin work account or an in-house
+test paid from a student account, is left out with `promo-report-exclude`:
 
 ```sh
 node scripts/entitlements/ops.cjs promo-report-exclude --project production --order <uuid> \

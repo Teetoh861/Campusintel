@@ -85,15 +85,13 @@ select pg_temp.use(8,'2026-12-17 12:00+01');
 insert into private.tester_accounts (user_id,starts_at,expires_at,set_by,reason,updated_at,revoked_at,revoked_by)
   values (pg_temp.uid(8),now()-interval '9 days',now()-interval '2 days','Ops','test account',now(),now(),'Ops');
 select pg_temp.use(9,'2026-12-17 12:00+01');
-insert into private.admin_principals (id,user_id) values (pg_temp.uid(90),pg_temp.uid(9));
-insert into private.team_memberships (principal_id,account_class,state,bootstrap)
-  values (pg_temp.uid(90),'admin','removed',true);
+update public.profiles set role='operator' where id=pg_temp.uid(9);
+delete from auth.users where id=pg_temp.uid(9);
 select pg_temp.use(10,'2026-12-17 12:00+01');
 select pg_temp.use(11,'2027-01-20 12:00+01');
 select pg_temp.use(12,'2026-12-17 12:00+01');
-insert into private.admin_principals (id,user_id) values (pg_temp.uid(91),pg_temp.uid(12));
-insert into private.team_memberships (principal_id,account_class,invited_by)
-  values (pg_temp.uid(91),'staff',pg_temp.uid(90));
+insert into private.tester_accounts (user_id,starts_at,expires_at,set_by,reason,updated_at)
+  values (pg_temp.uid(12),now()-interval '1 day',now()+interval '1 day','Ops','test account',now());
 delete from auth.users where id=pg_temp.uid(12);
 select pg_temp.use(13,'2026-12-13 10:00+01');
 delete from auth.users where id=pg_temp.uid(13);
@@ -108,8 +106,10 @@ select is(public.admin_exclude_promo_report_order(pg_temp.oid(10),'Other','diffe
 select is((select count(*)::int from private.entitlement_events where event='payment.promo-report-exclude'),1,'audited once');
 select is((select actor||':'||reason from private.promo_report_exclusions where order_id=pg_temp.oid(10)),
   'operator:Ops:in-house test','first actor and reason retained');
-select is((select kind from private.promo_report_exclusions where order_id=pg_temp.oid(12)),'team',
-  'deleted team account remains excluded');
+select is((select kind from private.promo_report_exclusions where order_id=pg_temp.oid(9)),'operator',
+  'deleted operator account remains excluded');
+select is((select kind from private.promo_report_exclusions where order_id=pg_temp.oid(12)),'tester',
+  'deleted tester account remains excluded');
 
 select is(pg_temp.snap('team@example.test','2026-12-21 06:59:59Z')->>'week_start','2026-12-07',
   'Monday before 08 Lagos still has the previous due week');
@@ -127,7 +127,7 @@ select ok(pg_temp.snap()->>'content' !~* 'PRIVATE-STUDENT|@|ba[12]00000|user_id|
   'snapshot content contains no student identity, order id, level, time or provider detail');
 select is((select jsonb_agg(e->'reasons' order by e->>'order_id') from jsonb_array_elements(
   public.admin_promo_code_uses('LEGACY500')->'report_excluded_uses') e),
-  '[["refunded"],["other-department"],["operator"],["tester"],["team"],["manual"],["team"]]'::jsonb,
+  '[["refunded"],["other-department"],["operator"],["tester"],["operator"],["manual"],["tester"]]'::jsonb,
   'promo-uses marks every omitted use and why, including other departments');
 select throws_ok($$update private.promo_code_uses set amount_kobo=amount_kobo where order_id=pg_temp.oid(10)$$,
   '42501',null,'uses stay append-only');
@@ -145,6 +145,8 @@ select is((select count(*)::int from private.promo_reports),1,'one code/address/
 select ok((select content::text !~* 'PRIVATE-STUDENT|@|ba[12]00000|user_id|order_id|level|[0-9]{2}:[0-9]{2}|bachs'
   from private.promo_reports),'stored content is anonymous too');
 select throws_ok($$update private.promo_reports set body='changed' where code='LEGACY500'$$,'42501',null,'queued text frozen');
+select throws_ok($$truncate private.promo_reports$$,'42501','Promo reports cannot be truncated',
+  'report-specific guard refuses truncate');
 
 create temporary table first_claim as select * from public.claim_promo_report('ba300000-0000-4000-8000-000000000001');
 select is((select count(*)::int from first_claim),1,'first run claims one report');

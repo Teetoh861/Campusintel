@@ -9,11 +9,11 @@ create table private.promo_report_recipients (
   primary key (code, email)
 );
 
--- Separate from append-only uses. Automatic entries preserve the classification of a deleted team/test account,
+-- Separate from append-only uses. Automatic entries preserve the classification of a deleted operator/tester account,
 -- whose profile/tester row and use.user_id would otherwise disappear. No student identifier is copied here.
 create table private.promo_report_exclusions (
   order_id uuid primary key references private.promo_code_uses (order_id) on delete restrict,
-  kind text not null check (kind in ('manual', 'operator', 'tester', 'team')),
+  kind text not null check (kind in ('manual', 'operator', 'tester')),
   excluded_at timestamptz not null default clock_timestamp(),
   actor text not null check (char_length(btrim(actor)) between 1 and 120),
   reason text not null check (char_length(btrim(reason)) between 3 and 500)
@@ -57,8 +57,14 @@ end;
 $$;
 create trigger promo_report_frozen before update or delete on private.promo_reports
   for each row execute function private.promo_report_frozen();
+create function private.promo_report_no_truncate() returns trigger
+language plpgsql set search_path = '' as $$
+begin
+  raise exception 'Promo reports cannot be truncated' using errcode = '42501';
+end;
+$$;
 create trigger promo_reports_no_truncate before truncate on private.promo_reports
-  for each statement execute function private.refuse_change();
+  for each statement execute function private.promo_report_no_truncate();
 
 alter table private.promo_report_recipients enable row level security;
 alter table private.promo_report_exclusions enable row level security;
@@ -70,9 +76,7 @@ create function private.promo_report_account_kind(p_user uuid) returns text
 language sql stable set search_path = '' as $$
   select case
     when exists (select 1 from public.profiles where id = p_user and role = 'operator') then 'operator'
-    when exists (select 1 from private.tester_accounts where user_id = p_user) then 'tester'
-    when exists (select 1 from private.admin_principals p join private.team_memberships m on m.principal_id = p.id
-      where p.user_id = p_user) then 'team' end;
+    when exists (select 1 from private.tester_accounts where user_id = p_user) then 'tester' end;
 $$;
 
 create function private.promo_report_keep_account_exclusions() returns trigger
@@ -81,7 +85,7 @@ declare v_kind text := private.promo_report_account_kind(old.id);
 begin
   if v_kind is not null then
     insert into private.promo_report_exclusions (order_id, kind, actor, reason)
-      select order_id, v_kind, 'system:account-deletion', 'Team or test account removed'
+      select order_id, v_kind, 'system:account-deletion', 'Operator or tester account removed'
       from private.promo_code_uses where user_id = old.id on conflict (order_id) do nothing;
   end if;
   return old;
@@ -327,7 +331,7 @@ language sql stable security definer set search_path = '' as $$
 $$;
 
 revoke all on function private.promo_report_account_kind(uuid), private.promo_report_keep_account_exclusions(),
-  private.promo_report_frozen(),
+  private.promo_report_frozen(), private.promo_report_no_truncate(),
   private.promo_report_omissions(private.promo_code_uses), private.promo_report_snapshot(text, text, timestamptz),
   private.enqueue_promo_report(jsonb, text, text, timestamptz),
   public.admin_set_promo_report_to(text, text[], text, text), public.admin_exclude_promo_report_order(uuid, text, text),
