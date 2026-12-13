@@ -90,13 +90,14 @@ create function pg_temp.elig(o uuid, ids text[] default null, at timestamptz def
 -- ---------------------------------------------------------------------------
 select is((select count(*)::int from unnest(array['private.campus_bot_tiers','private.campus_bot_models','private.campus_bot_request_caps','private.plan_catalogue','private.payment_policy',
     'private.payment_orders','private.payment_events','private.payment_fulfilments','private.payment_refunds',
-    'private.plan_use_events']) t, unnest(array['anon','authenticated','service_role']) r,
+    'private.plan_use_events','private.payment_alerts']) t, unnest(array['anon','authenticated','service_role']) r,
     unnest(array['SELECT','INSERT','UPDATE','DELETE']) p where has_table_privilege(r,t,p)),
   0,'no API role reads or writes any payment table');
 select ok((select bool_and(relrowsecurity) from pg_class where oid in ('private.campus_bot_tiers'::regclass,
   'private.campus_bot_models'::regclass,'private.campus_bot_request_caps'::regclass,'private.plan_catalogue'::regclass,
   'private.payment_policy'::regclass,'private.payment_orders'::regclass,'private.payment_events'::regclass,
-  'private.payment_fulfilments'::regclass,'private.payment_refunds'::regclass,'private.plan_use_events'::regclass)),
+  'private.payment_fulfilments'::regclass,'private.payment_refunds'::regclass,'private.plan_use_events'::regclass,
+  'private.payment_alerts'::regclass)),
   'RLS is on for every payment table');
 select ok(has_function_privilege('service_role',f,'EXECUTE') and not has_function_privilege('authenticated',f,'EXECUTE')
   and not has_function_privilege('anon',f,'EXECUTE'),'service role only: '||f) from unnest(array[
@@ -108,7 +109,10 @@ select ok(has_function_privilege('service_role',f,'EXECUTE') and not has_functio
   'public.record_payment_check(uuid,text,uuid)','public.claim_payment_checks(integer,boolean,uuid)',
   'public.refund_eligibility(uuid,text[],timestamptz,uuid)',
   'public.refund_order(uuid,text,uuid,text[],text,text,timestamptz,uuid)',
-  'public.record_refund_result(uuid,text,text,text,text,text)','public.admin_set_sales_open(boolean,text,text)',
+  'public.record_refund_result(uuid,text,text,text,text,text,text,text,integer,text)',
+  'public.route_refund(uuid,text,boolean,boolean,text)','public.record_foreign_refund(text,text,text,text)',
+  'public.claim_payment_alerts(integer,uuid)','public.finish_payment_alert(uuid,uuid,boolean,text)',
+  'public.admin_set_sales_open(boolean,text,text)',
   'public.admin_set_plan(text,integer,integer,boolean,text,text)',
   'public.admin_set_campus_bot_tier(text,integer,integer,integer,integer,integer,text,text)',
   'public.admin_set_campus_bot_model(text,integer,text,text)',
@@ -126,7 +130,9 @@ select ok(not has_function_privilege(r,f,'EXECUTE'),'private helper closed to '|
   'private.mark_plan_use(uuid,text,uuid,text,timestamptz)','private.grant_effective_end(public.entitlement_grants)',
   'private.refund_assessment(private.payment_orders,private.payment_fulfilments,text[],timestamptz)',
   'private.log_payment_event(uuid,text,text,jsonb)','private.payment_due_kobo(bigint,text,bigint,bigint)',
-  'private.payment_fee_and_excess(private.payment_orders,private.payment_fulfilments)']) f;
+  'private.payment_fee_and_excess(private.payment_orders,private.payment_fulfilments)',
+  'private.queue_payment_alert(text,text,uuid,uuid)','private.safe_provider_message(text)',
+  'private.student_refund(uuid)']) f;
 select ok(obj_description('public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamptz,text,text,bigint)'::regprocedure)
   ~ 'cannot call Bachs','fulfil_payment says the database cannot call the provider');
 select ok(exists(select 1 from pg_indexes where indexname=i),'unique key exists: '||i) from unnest(array[

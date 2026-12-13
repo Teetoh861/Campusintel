@@ -16,11 +16,14 @@ export type FakeProvider = PaymentProvider & {
   /** Set what the provider will report for a checkout from now on. */
   setCheckout(checkoutId: string, answer: Pick<CheckoutSnapshot, 'status'> & { payment?: FakePayment | null;
     reference?: string | null }): void
-  setRefundOutcome(outcome: RefundSnapshot['status'] | 'unavailable'): void
+  /** What a new refund gets from now on; 'refused' is a 400 with Bachs' code and words. */
+  setRefundOutcome(outcome: RefundSnapshot['status'] | 'unavailable' | 'refused'): void
+  /** What the payment read says about is_refundable from now on (null: it doesn't say). */
+  setRefundable(value: boolean | null): void
   failNextRead(times?: number): void
   /** A signed delivery for the webhook route, as Bachs would send it. */
   signedDelivery(event: Record<string, unknown>, timestamp?: number): { body: string; headers: Headers }
-  readonly calls: { create: number; read: number; refund: number }
+  readonly calls: { create: number; read: number; refund: number; refundable: number }
   /** The amount asked for by each refund, by idempotency key (undefined: the whole payment). */
   readonly refundAmounts: Map<string, number | undefined>
 }
@@ -33,9 +36,10 @@ export function createFakeProvider(options: { now?: () => number } = {}): FakePr
   const now = options.now ?? Date.now
   const sessions = new Map<string, CheckoutSnapshot>()
   const refunds = new Map<string, RefundSnapshot>()
-  const calls = { create: 0, read: 0, refund: 0 }
+  const calls = { create: 0, read: 0, refund: 0, refundable: 0 }
   const refundAmounts = new Map<string, number | undefined>()
-  let refundOutcome: RefundSnapshot['status'] | 'unavailable' = 'pending'
+  let refundOutcome: RefundSnapshot['status'] | 'unavailable' | 'refused' = 'pending'
+  let refundable: boolean | null = true
   let failingReads = 0
 
   return {
@@ -67,7 +71,11 @@ export function createFakeProvider(options: { now?: () => number } = {}): FakePr
       if (refundOutcome === 'unavailable') throw new ProviderUnavailableError('fake refund unavailable')
       const existing = refunds.get(input.idempotencyKey)
       if (existing) return { ...existing }
-      const refund = { refundId: `fref_${input.idempotencyKey}`, reference: input.reference, status: refundOutcome }
+      if (refundOutcome === 'refused') {
+        throw new ProviderRejectedError('fake refund refused', 'BAD_REQUEST', 400, 'Refunds are not supported for this charge')
+      }
+      const refund = { refundId: `fref_${input.idempotencyKey}`, reference: input.reference, status: refundOutcome,
+        chargeId: input.paymentId }
       refunds.set(input.idempotencyKey, refund)
       refundAmounts.set(input.idempotencyKey, input.amountKobo)
       return { ...refund }
@@ -83,7 +91,12 @@ export function createFakeProvider(options: { now?: () => number } = {}): FakePr
         reference: answer.reference !== undefined ? answer.reference : current?.reference ?? null,
         payment: answer.payment !== undefined ? answer.payment : current?.payment ?? null })
     },
+    async paymentRefundable(): Promise<boolean | null> {
+      calls.refundable += 1
+      return refundable
+    },
     setRefundOutcome(outcome) { refundOutcome = outcome },
+    setRefundable(value) { refundable = value },
     failNextRead(times = 1) { failingReads = times },
     signedDelivery(event, timestamp = Math.floor(now() / 1000)) {
       const body = JSON.stringify(event)

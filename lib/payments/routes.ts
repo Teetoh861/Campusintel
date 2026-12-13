@@ -1,12 +1,15 @@
 // lib/payments/routes.ts — Request handling for the payment routes, with every outside dependency injected.
 // Checkout is a same-origin form POST (a 303 to the hosted page is a top-level navigation, which is what the CSP
 // form-action entry allows); the order route answers the order's own student only, from our database; the webhook
-// takes no session; reconcile takes the cron bearer only.
+// takes no session; reconcile takes the cron bearer only, and also sends the team's refund alerts (lib/payments/alerts.ts).
 import 'server-only'
 import { timingSafeEqual } from 'node:crypto'
 import { NextResponse } from 'next/server'
 import { z } from 'zod'
+import { sendPaymentAlerts } from './alerts'
+import type { AlertRun } from './alerts'
 import { PLAN_KEYS, startCheckout } from './checkout'
+import { readAlertSettings } from './config'
 import { PROMO_ANCHOR, PROMO_PARAM } from './paths'
 import { PROMO_CODE } from './promo'
 import type { PaymentProvider } from './provider'
@@ -24,11 +27,17 @@ export type RouteDeps = {
   cronSecret: string | undefined
   isTrustedOrigin?(origin: string | null): boolean
   now?: () => number
+  /** Sends due refund alerts until the deadline; by default with this deployment's alert settings. */
+  sendAlerts?(deadline: number): Promise<AlertRun>
 }
 
 const FORM_MAX_BYTES = 2048
 const MIN_CRON_SECRET_BYTES = 32
 const RECONCILE_BUDGET_MS = 40_000
+// Refund alerts get their own slot after the checks: none starts later than this after the checks' budget, so a
+// backlog of checks never holds them up for long. Each send is bounded (lib/payments/alerts.ts), so the run still ends
+// inside the route's 60-second limit.
+const ALERT_BUDGET_MS = 10_000
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 // The same rule the database applies (payment_return_path_ok), checked first so a bad path is a refusal, not an error.
 const RETURN_PATH = /^(?!.*\/\/)(?!.*\\)(?![^?#]*:)\/[^\s\u0000-\u001f\u007f]{0,199}$/
@@ -159,14 +168,28 @@ export async function handleReconcile(request: Request, deps: RouteDeps): Promis
     return privateJson({ status: 'unauthorized' }, 401)
   }
   const now = deps.now ?? Date.now
+  const deadline = now() + RECONCILE_BUDGET_MS
   try {
     // The daily run includes the late check; a frequent schedule passes ?late=0 so it runs once a day only.
     const includeLate = new URL(request.url).searchParams.get('late') !== '0'
     const summary = await reconcileOrders({ rpc: deps.rpc, providerFor: deps.providerFor },
-      { includeLate, deadline: now() + RECONCILE_BUDGET_MS, now })
-    return privateJson({ status: 'ok', ...summary }, 200)
+      { includeLate, deadline, now })
+    const alerts = await sendAlerts(deps, Math.min(now() + ALERT_BUDGET_MS, deadline + ALERT_BUDGET_MS))
+    return privateJson({ status: 'ok', ...summary, alerts }, 200)
   } catch (error) {
     console.error('payments: reconcile failed', error instanceof Error ? error.name : 'unknown')
     return privateJson({ status: 'unavailable' }, 503)
+  }
+}
+
+/** The refund alerts, after the checks. A failure here never fails the checks' answer: unsent alerts wait for the next
+ *  run. */
+async function sendAlerts(deps: RouteDeps, deadline: number): Promise<AlertRun | { state: 'unavailable' }> {
+  try {
+    return await (deps.sendAlerts ?? (until => sendPaymentAlerts({ rpc: deps.rpc, settings: readAlertSettings(),
+      now: deps.now }, until)))(deadline)
+  } catch (error) {
+    console.error('payments: alerts failed', error instanceof Error ? error.name : 'unknown')
+    return { state: 'unavailable' }
   }
 }

@@ -506,9 +506,10 @@ test('each settled state has its own screen; failed never promises no charge', a
       /href="\/access\/checkout\?plan=standard_semester"[^>]*>Try again</],
     cancelled: [/Payment not completed No plan was added\./, /Try again/],
     'paid-duplicate': [/You’re already subscribed We received two payments for this plan\. We’ll refund the extra one\./, /Go to your courses/],
-    'refund-pending': [/Your refund is being processed ₦4,000 is on its way back to you\. Your plan has ended, and GST courses stay free\./,
+    // Without the database's refund (a database before it), never "on its way".
+    'refund-pending': [/Your refund is being processed Your refund is taking longer than usual\. We’re on it\. Plan/,
       /Back to Plan &amp; Access/],
-    refunded: [/Your payment was refunded Your plan has ended\. GST courses stay free\./, /Back to Plan &amp; Access/],
+    refunded: [/Your refund is complete Your payment of ₦4,000 was refunded\. Plan/, /Back to Plan &amp; Access/],
     'amount-mismatch': [/Payment didn’t match the plan price We’ll refund the full amount\. You can then pay for your plan again\./,
       /Back to Plan &amp; Access/],
   }
@@ -519,6 +520,25 @@ test('each settled state has its own screen; failed never promises no charge', a
       assert.match(markup, action, state)
       assert.doesNotMatch(markup, /You’re subscribed|haven’t been charged|not been charged/, state)
       assert.equal(intervals.length, 0, `${state}: nothing to poll`)
+    })
+  }
+  // Each refund stage in the same words as Plan & Access and the receipt; no code, badge or Bachs word.
+  for (const [state, refund, line] of [
+    ['refund-pending', { stage: 'to-card', amount_kobo: 400000, refunded_at: null },
+      'Your refund is being processed Your refund of ₦4,000 is on its way to your card. Banks usually take a few working days to show it. Plan'],
+    ['refund-pending', { stage: 'to-account', amount_kobo: 400000, refunded_at: null },
+      'Your refund is being processed We’re sending ₦4,000 back to the account you paid from. Plan'],
+    ['refund-pending', { stage: 'delayed', amount_kobo: 400000, refunded_at: null },
+      'Your refund is being processed Your refund is taking longer than usual. We’re on it. Plan'],
+    ['refunded', { stage: 'refunded', amount_kobo: 400000, refunded_at: '2026-11-04T09:00:00+01:00' },
+      'Your refund is complete Your payment of ₦4,000 was refunded on Wed, 4 Nov 2026. Plan']]) {
+    await returnPage({ kind: 'order', order: order(state, { refund }) }, async ({ html, intervals }) => {
+      const words = text(html())
+      assert.ok(words.includes(line), `${refund.stage}: ${words}`)
+      assert.doesNotMatch(words, /Bachs|by hand|to-card|to-account|delayed|GST courses stay free|Your plan has ended/, refund.stage)
+      // The date never breaks across lines.
+      if (refund.refunded_at) assert.match(html(), /refunded on Wed,\u00a04\u00a0Nov\u00a02026\./)
+      assert.equal(intervals.length, 0)
     })
   }
   // The wrong-amount page shows what was actually received, never the plan price as if it were paid.

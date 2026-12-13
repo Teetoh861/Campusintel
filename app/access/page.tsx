@@ -18,7 +18,7 @@ import { getCurrentStudentCoursesForVerifiedStudent } from '@/lib/courses/read-m
 import { discoveryOffered } from '@/lib/entitlements/contract'
 import { ACCESS_SOURCE_LABEL, DISCOVERY_PASS_LABEL, FREE_MONTH_COPY, FREE_PASS_COPY, PLAN_COPY, RECEIPT_STATUS_LINE,
   accessCopy, formatAccessDay, formatAccessLastDay, formatFreeMonthDay, freeMonthClaim, naira, paidPlanName, paymentReference, planName,
-  planOf, trialWording } from '@/lib/entitlements/presentation'
+  planOf, refundLine, trialWording } from '@/lib/entitlements/presentation'
 import { readEntitlementForVerifiedStudent } from '@/lib/entitlements/server'
 import { PAYMENT_TERMS_PATH, RECEIPTS_PATH } from '@/lib/payments/paths'
 import { readProfileRevision } from '@/lib/profile/course-selection'
@@ -153,8 +153,7 @@ function yourPlanCard(entitlement: EntitlementSummary, lockedCount: number | nul
       {FREE_MONTH_COPY.ended}</p>}
     <h3 className="font-bold text-student-text-primary">Free GST courses</h3>
     {refund && <p className="mt-2 text-sm text-student-text-secondary" data-refund={refund.status}>
-      {refund.status === 'refund-pending' ? `Your refund of ${naira(refund.amount_kobo)} is being processed. Your plan has ended.`
-        : 'Your payment was refunded. Your plan has ended.'}</p>}
+      {refundLine(refund.status, refund.refund, refund.amount_kobo)}</p>}
     {lockedCount !== null && lockedCount > 0 && <p className="mt-3 flex items-start gap-2 border-t border-student-border pt-3
       text-sm font-semibold text-student-text-primary">
       <Lock aria-hidden="true" size={20} strokeWidth={1.75} className="shrink-0" />

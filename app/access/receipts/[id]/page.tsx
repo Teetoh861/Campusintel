@@ -9,7 +9,7 @@ import { StudentPage } from '@/components/student/StudentPage'
 import { redirectForStudentState } from '@/components/student/result-state'
 import { studentAction, studentFocusDark } from '@/components/student/ui'
 import { getStudentSessionContext } from '@/lib/auth/student-state'
-import { RETURN_COPY, formatAccessDate, naira, paymentReference, planName } from '@/lib/entitlements/presentation'
+import { RETURN_COPY, formatAccessDate, naira, paymentReference, planName, refundLine } from '@/lib/entitlements/presentation'
 import { readOrderAnswer } from '@/lib/payments/order-view'
 import { RECEIPTS_PATH } from '@/lib/payments/paths'
 import { STUDENT_DESTINATIONS } from '@/lib/product/student-navigation'
@@ -63,6 +63,9 @@ async function Receipt({ id, here }: { id: string; here: string }): Promise<Reac
           <dd className="break-all text-right font-semibold text-student-text-primary">{value}</dd>
         </div>)}
       </dl>
+      {/* Where the refund is, under the rows: a sentence, never squeezed into the right-aligned Status cell. */}
+      {(order.state === 'refund-pending' || order.state === 'refunded') && <p className="text-sm text-student-text-secondary"
+        data-refund-line="">{refundLine(order.state, order.refund, order.amount_kobo)}</p>}
       <div className="grid gap-2 tablet:flex print:hidden">
         <PrintReceipt className={studentAction(btnNavy, studentFocusDark)} />
         {back}

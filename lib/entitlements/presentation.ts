@@ -3,8 +3,8 @@
 import { discoveryOffered } from './contract'
 import { DISCOVERY_KINDS } from './discovery-contract'
 import { SIGNED_IN_ON_ANOTHER_TAB } from '@/lib/auth/constants'
-import type { AccessSource, EntitlementSummary, PaidPlan, PlanKey, PlanOnSale, PlanPeriod, PlanTier, Receipt, TrialPolicy }
-  from './contract'
+import type { AccessSource, EntitlementSummary, PaidPlan, PlanKey, PlanOnSale, PlanPeriod, PlanTier, Receipt, StudentRefund,
+  TrialPolicy } from './contract'
 import type { DiscoveryKind } from './discovery-contract'
 
 const HOUR_MS = 3_600_000
@@ -174,6 +174,26 @@ export const RECEIPT_STATUS_LINE: Record<Receipt['status'], string | null> = {
   'paid': null, 'paid-duplicate': 'Paid twice, extra being refunded', 'refund-pending': 'Refund in progress', 'refunded': 'Refunded',
 }
 
+/** Where a student's refund is, in the same words on every screen (owner-approved). The amount is the refund's own. */
+export const REFUND_LINE = {
+  toCard: (kobo: number) => `Your refund of ${naira(kobo)} is on its way to your card. Banks usually take a few working days to show it.`,
+  toAccount: (kobo: number) => `We’re sending ${naira(kobo)} back to the account you paid from.`,
+  delayed: 'Your refund is taking longer than usual. We’re on it.',
+  // The date never breaks across lines: its own spaces are no-break spaces.
+  refunded: (kobo: number, refundedAt: string | null) => refundedAt === null ? `Your payment of ${naira(kobo)} was refunded.`
+    : `Your payment of ${naira(kobo)} was refunded on ${formatAccessDay(refundedAt).replace(/ /g, '\u00a0')}.`,
+} as const
+
+/** The line for a refunding or refunded payment. Money is on its way only when our record says so; anything else still
+ *  open is "taking longer". `amountKobo` stands in only when the database sent no refund. */
+export function refundLine(status: string, refund: StudentRefund | null | undefined, amountKobo: number): string {
+  const kobo = refund?.amount_kobo ?? amountKobo
+  if (status === 'refunded') return REFUND_LINE.refunded(kobo, refund?.refunded_at ?? null)
+  if (refund?.stage === 'to-card') return REFUND_LINE.toCard(kobo)
+  if (refund?.stage === 'to-account') return REFUND_LINE.toAccount(kobo)
+  return REFUND_LINE.delayed
+}
+
 /** The student's own paid plan, as Plan & Access names it. */
 export function paidPlanName(paid: PaidPlan): string {
   return planName(paid.tier, paid.period)
@@ -256,7 +276,7 @@ export const RETURN_COPY = {
   alreadyTitle: 'You’re already subscribed',
   duplicateBody: 'We received two payments for this plan. We’ll refund the extra one. You don’t need to do anything.',
   refundPendingTitle: 'Your refund is being processed',
-  refundedTitle: 'Your payment was refunded',
+  refundedTitle: 'Your refund is complete',
   notFoundTitle: 'We couldn’t find that payment',
   // Our order couldn't be read. Never worded as a missing payment: nothing is known about it yet.
   unavailableTitle: 'We couldn’t check your payment right now',
@@ -441,12 +461,13 @@ export const TERMS_COPY = {
     { heading: 'Campus Bot', body: 'Campus Bot has a 5-hour limit and a weekly limit. Your usage bar shows what’s left and ' +
       'when it resets. Plus doubles both limits, and Campus Bot remembers up to the last 12 messages of a chat instead of 6.' },
     { heading: 'Your account', body: 'Your plan is just for you, and you can be signed in on one device at a time.' },
-    { heading: 'Refunds', body: "Full refund of the plan price within 48 hours of paying, as long as you haven't:",
+    { heading: 'Refunds', body: "Full refund of the plan price within 48 hours of paying, as long as you haven’t:",
       points: ['started an exam', 'made a Campus Bot question set or flashcards', 'answered more than 10 practice questions',
         'opened more than 3 study guide topics', 'had more than 10 Campus Bot replies'],
-      after: "GST courses don't count, and you can get one refund this way. Message us to ask, and please don't use your plan " +
-        "while we process it. The money goes back to the card or account you paid with, and your plan ends once it's refunded. " +
-        "The processing fee isn't refunded. If a problem on our side stops you using your plan, we'll refund you." },
+      after: "GST courses don’t count, and you can get one refund this way. Message us to ask, and please don’t use your plan " +
+        "while we process it. Your plan ends when your refund starts. The money goes back to the card or account you paid " +
+        "with. If your card can’t take the refund, we’ll send it to a bank account in the cardholder’s name. The processing " +
+        "fee isn’t refunded. If a problem on our side stops you using your plan, we’ll refund you." },
     { heading: 'Wrong amount', body: 'Paid more than the amount shown at checkout? Your plan starts and we refund the extra. Paid too little? It’s ' +
       'refunded in full.' },
     { heading: 'Changes', body: 'Prices may change for future plans. A plan you’ve already paid for keeps its price and end date.' },
