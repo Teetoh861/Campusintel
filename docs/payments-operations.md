@@ -44,6 +44,8 @@ Environment variables (names only; set values in the hosting dashboard, never in
 | `CRON_SECRET` | Bearer secret for `GET /api/payments/reconcile`, at least 32 random bytes (`openssl rand -hex 32`). Shared with the AI practice cleanup. |
 | `ENTITLEMENT_CLAIM_HASH_KEYS` | Already set for the Discovery Pass. Refund commands use it for the refund identity hash. |
 | `PAYMENTS_PROVIDER` | Local development and tests only: `fake`. Refused anywhere that is not a verified local environment. |
+| `PAYMENT_ALERTS_RESEND_KEY` | A Resend API key with sending access only, for refund alerts (see Refund alerts). Without it, or without `PAYMENT_ALERTS_TO`, nothing is sent and the alerts wait in `payments-health`. A malformed value is refused the same way and never logged. |
+| `PAYMENT_ALERTS_TO` | The team inbox for refund alerts: one address, or up to five separated by commas. |
 
 Without a valid key and at least one webhook secret, nothing is sold (the checkout answers "unavailable").
 
@@ -93,6 +95,9 @@ Bachs dashboard and use `payment-fulfil --project production --provider-ref` if 
 `payments-health --project production` reports `checks_overdue_6h`, the number of orders due (or failing) for more than six hours; investigate
 a nonzero count rather than assuming the schedule drained the queue.
 
+After the checks, the same run sends refund alerts (see Refund alerts): up to ten a run, in their own slot of at most
+10 seconds, starting no later than 50 seconds after the run began. A failure there never fails the run.
+
 ## Operator commands
 
 All in `scripts/entitlements/ops.cjs`, with `NEXT_PUBLIC_SUPABASE_URL` and `SUPABASE_SECRET_KEY` set. Every change
@@ -107,13 +112,15 @@ node -r ./lib/auth/test-loader.cjs scripts/entitlements/ops.cjs <command> --proj
 | Command | Does |
 | --- | --- |
 | `payment-status --project production --order <uuid>` or `--user <uuid>` | Orders, events, payments, refunds and grants. |
-| `payments-health --project production` | Orders pending over 30 minutes, orders needing support (mismatch, duplicate, unfulfilled, refund failed, any flag except `overpaid`), bank-transfer overpayments whose excess is not yet refunded (`overpaid_excess_due`), card overpayments to raise with Bachs (`card_excess_contact_bachs_support`: contact Bachs support; a payment already refunded in full is not listed), pending refunds, orders due or failing for more than 6 hours (`checks_overdue_6h`), orders whose checks stopped for review (`checks_stopped_for_review`), paid grants still unbound after 7 days. |
+| `payments-health --project production` | Orders pending over 30 minutes, orders needing support (mismatch, duplicate, unfulfilled, refund failed, any flag except `overpaid`), bank-transfer overpayments whose excess is not yet refunded (`overpaid_excess_due`), card overpayments to raise with Bachs (`card_excess_contact_bachs_support`: contact Bachs support; a payment already refunded in full is not listed), pending refunds, refunds a person must act on (`refunds_need_person`: card refunds routed by hand, and refused or failed refunds not yet renewed, with Bachs' status, code and words), refund alerts not yet sent (`alerts_unsent`), orders due or failing for more than 6 hours (`checks_overdue_6h`), orders whose checks stopped for review (`checks_stopped_for_review`), paid grants still unbound after 7 days. |
 | `payment-verify --project production --order <uuid> --actor --reason` | Asks Bachs now and fulfils if it confirms the payment. The normal fix. Asks Bachs. |
 | `payment-fulfil --project production --order <uuid> --provider-ref <checkout id> --actor --reason` | The same, for an order whose checkout id we never stored. Bachs must still confirm a payment whose checkout reference is this order. Asks Bachs. |
-| `refund --project production --order <uuid> --class standard\|our-fault\|duplicate\|excess --actor --reason [--requested-at <ISO>] [--payment <uuid>]` | Dry run: what the database would decide, with every count. Nothing changes. |
-| `refund --project production ... --request <uuid> --confirm` | Records the refund (a plan refund first revokes every grant of the order, in the same transaction), then refunds a card payment through Bachs with the request id as the idempotency key. Asks Bachs. A bank transfer is left for a manual settlement. |
+| `refund --project production --order <uuid> --class standard\|our-fault\|duplicate\|excess --actor --reason [--requested-at <ISO>] [--payment <uuid>]` | Dry run: what the database would decide, with every count. For a card payment's first plan refund it also asks Bachs whether the card can take a refund (`card`: `bachs_will_refund` true, false or `unknown`, with what happens next). Nothing changes. |
+| `refund --project production ... --request <uuid> --confirm` | Records the refund (a plan refund first revokes every grant of the order, in the same transaction), then decides its route once (`route_refund`) and refunds a card payment through Bachs with the request id as the idempotency key. If Bachs says the card can't take the payment's first refund, it is routed by hand instead and never sent (`manual-required`, `card-by-hand`, with a `refund-needs-person` alert). Asks Bachs. A bank transfer is left for a manual settlement. |
 | `refund --project production ... --request <uuid> --confirm --manual-reference <transfer ref> --account-last4 <4 digits> --destination-confirmed` | Bank transfers only: the same, settled as a transfer you made from our bank to the account that paid. Refused for card payments, before anything is recorded. Re-running the same `--request` with these settles a refund recorded earlier. |
-| `refund-retry --project production --order <uuid> --actor --reason [--manual-reference <ref> --account-last4 <4 digits> --destination-confirmed]` | A pending refund: sends it again with the same key. A failed refund: records a new one for the same payment, class and request time, then refunds. Repeating it never refunds twice. Asks Bachs. |
+| `refund-retry --project production --order <uuid> --actor --reason [--manual-reference <ref> --account-last4 <4 digits> --destination-confirmed]` | A pending refund: sends it again with the same key. A failed refund: records a new one for the same payment, class and request time, then refunds. Repeating it never refunds twice. Asks Bachs. A refund routed by hand is never sent: it prints `by-hand` with the amount. |
+| `refund-retry --project production --order <uuid> --by-hand --actor --reason [--confirm]` | A failed card refund that Bachs refused (400) or accepted and then failed: a dry run shows Bachs' answer; `--confirm` records the new refund routed by hand, never sent. Refused for anything else, such as a 409 (another refund already holds the payment). |
+| `refund-retry --project production --order <uuid> --manual-reference <ref> --account-last4 <4 digits> --destination-confirmed --account-name-confirmed --approved-by owner --actor --reason [--confirm]` | A card refund routed by hand, paid from our bank: a dry run, then `--confirm` records it. Only the owner approves (`--approved-by owner`, never the `--actor`). See Card refunds paid by hand. |
 | `open-sales --project production --actor --reason` / `close-sales --project production --actor --reason` | The sales switch. |
 | `promo-code --project production --code <CODE> --state on\|off --actor --reason` | Switches a promo code on or off for new orders. Orders already made keep their price. |
 | `promo-uses --project production --code <CODE>` | A promo code's setting and its paid uses, for the report (see Promo codes). |
@@ -299,18 +306,60 @@ Then record when they asked; that time is the `--requested-at` below.
    as `campus_bot_sets`, Campus Bot replies as `campus_bot_messages`, `exams_started`, `practice_answers` with theory
    reveals, `notes_topics`), and the standard refunds already used by this person.
 2. If allowed, run it again with `--request <new uuid> --confirm`. Access ends immediately, before the money moves.
-3. Card payments are refunded through Bachs only; the refund settles when Bachs reports it (`refund.paid`). Bank
+3. Card payments are refunded through Bachs; the refund settles when Bachs reports it (`refund.paid`). A card Bachs
+   can't refund is paid by hand instead (see Card refunds paid by hand). Bank
    transfers cannot be refunded through Bachs. Open the payment in the Bachs dashboard and note the sender's account.
    Send the money from our bank to that same account, and nowhere else. Then re-run the same command with
    `--manual-reference <our transfer reference> --account-last4 <last four digits of that account>
    --destination-confirmed`. We keep only the reference and the last four digits.
-4. A refund Bachs refuses shows as `refund-failed` in `payments-health --project production`; fix the cause and run `refund-retry --project production`.
+4. A refund Bachs refuses shows as `refund-failed` in `payments-health --project production`, under `refunds_need_person`
+   with Bachs' status, code and words, and sends a `refund-failed` alert. Fix the cause and run `refund-retry --project production`. If Bachs
+   refused it with a 400 (the card can't take it) or accepted it and then failed it, it can be paid by hand: see Card
+   refunds paid by hand. A 409 `CONFLICT` means another refund already holds the payment: never pay that by hand; find
+   that refund in the Bachs dashboard first.
 5. A refund command that times out (operator writes allow 15 seconds) may still have been recorded, with access
    already ended. Run `payment-status --project production --order <id>` first: if the refund is there and pending, run `refund-retry --project production`; if
    it isn't, run the same `refund --project production ... --request <same uuid> --confirm` again.
 
 Our-fault (outage, wrong content, a billing error) and duplicate refunds are allowed at any time and never count
 against the student's one standard refund.
+
+**Card refunds paid by hand.** Don't pay a card refund by hand until you can check the cardholder's name in the Bachs
+dashboard. Only these are paid by hand: a card Bachs said can't take the refund before we asked
+(`refund-needs-person` alert), and a renewal made with `refund-retry --by-hand --confirm`. The route is decided once:
+a refund sent to Bachs is never paid by hand, and a refund routed by hand is never sent.
+
+1. Ask the student for a bank account in the cardholder's name.
+2. Check that name against the cardholder's name in the Bachs dashboard. Never copy it into a command, a ticket or a
+   chat; no command prints it.
+3. Only the owner approves a card refund paid by hand. The owner's written approval is kept in the same thread as the
+   student's request.
+4. Send the refund from our bank to that account.
+5. Record it: `refund-retry --project production --order <id> --manual-reference <our transfer reference> --account-last4
+   <last four digits> --destination-confirmed --account-name-confirmed --approved-by owner`, first as a dry run, then
+   with `--confirm`. The `--actor` is you, never the owner.
+
+Never refund a card from the Bachs dashboard: our record wouldn't know, and Bachs' report of it is flagged as a
+conflict.
+
+**`refund-conflict`.** Bachs reported a refund that doesn't match our record: a result for a refund routed by hand,
+a different result for a refund already final, another Bachs refund id for one of ours, or a refund on our payment
+without our reference. Nothing changes automatically. The order is flagged and shows in
+`payments-health --project production` under `needs_support`; `payment-status --project production --order <id>` shows
+the `refund.conflict` or `refund.foreign` event. Compare it with the Bachs
+dashboard and decide with the owner, especially if the student may have been refunded twice.
+
+**Refund alerts.** The reconcile run emails the team about three things, once each: `Refund failed` (Bachs refused or
+failed a refund), `Refund needs a person` (a card Bachs can't refund, routed by hand) and `Refund conflict`. Each email
+names the payment reference and the `payment-status` command to run, and nothing else: no name, email, amount or
+Bachs' words. Each is sent with its alert id as Resend's idempotency key, so a retry within Resend's 24 hours never
+sends it twice. A failed send is tried again 5 minutes later per attempt, at most hourly. Unsent alerts are listed in
+`payments-health --project production` under `alerts_unsent`, with the last error; check that list if the settings are
+missing or an email didn't arrive.
+
+**What to give Bachs in a dispute.** The payment reference (the order id's first ten letters and digits, in capitals),
+Bachs' own payment and refund ids from `payment-status --project production`, and the dates. Never the student's email or bank details, and never the
+cardholder's name.
 
 **What a refund returns.** A standard refund returns the plan price: Bachs' processing fee isn't refunded (Payment
 terms). Our-fault and duplicate refunds return everything the student paid, fee included. Every refund subtracts an

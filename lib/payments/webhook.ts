@@ -53,13 +53,21 @@ function logRejection(reason: string, now: number = Date.now()): void {
 const recorded = z.object({ state: z.enum(['recorded', 'duplicate']) }).passthrough()
 const refundResult = z.object({ state: z.string() }).passthrough()
 
+/** Our refund id is the reference we gave Bachs: pending means Bachs accepted it (the student is told their money is on
+ *  its way), and paid or failed settles it. A refund without one of our references, on a payment of ours, is someone
+ *  else's: record_foreign_refund flags it. The database decides every conflict; nothing here compares. */
 async function handleRefundEvent(deps: WebhookDeps, provider: PaymentProvider, event: WebhookEvent): Promise<void> {
   if (event.refundId === null || provider.getRefund === undefined) return
   const refund = await provider.getRefund(event.refundId)
-  // Our refund id is the reference we gave Bachs; anything else is not one of ours to settle.
-  if (refund.status === 'pending' || refund.reference === null || !UUID.test(refund.reference)) return
-  await call(deps.rpc, 'record_refund_result', { p_refund_id: refund.reference, p_outcome: refund.status,
-    p_provider_refund_id: refund.refundId, p_manual_reference: null, p_actor: 'system:webhook' }, refundResult)
+  if (refund.reference !== null && UUID.test(refund.reference)) {
+    const answer = await call(deps.rpc, 'record_refund_result', { p_refund_id: refund.reference,
+      p_outcome: refund.status === 'pending' ? 'accepted' : refund.status, p_provider_refund_id: refund.refundId,
+      p_manual_reference: null, p_actor: 'system:webhook' }, refundResult)
+    if (answer.state !== 'not-found') return
+  }
+  if (refund.chargeId === null) return
+  await call(deps.rpc, 'record_foreign_refund', { p_provider: provider.id, p_provider_payment_id: refund.chargeId,
+    p_provider_refund_id: refund.refundId, p_outcome: refund.status }, refundResult)
 }
 
 export async function handleDelivery(deps: WebhookDeps, request: Request): Promise<WebhookAnswer> {

@@ -4,6 +4,9 @@
 // server's code in lib/payments, so they run with the TypeScript loader:
 //   node -r ./lib/auth/test-loader.cjs scripts/entitlements/ops.cjs <command> ...
 // and read BACHS_API_KEY from the environment (a live key only with NODE_ENV=production). See docs/payments-operations.md.
+// A card refund Bachs can't make is paid by hand only once it is routed by hand (refund-retry), with the owner's written
+// approval (--approved-by owner) and the account checked against the cardholder's name. Nothing from Bachs' payment
+// record is printed except whether it can take a refund.
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 const REFUND_CLASSES = /^(standard|our-fault|duplicate|excess)$/
 const COURSE_KEY = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
@@ -14,6 +17,8 @@ const AUTH_TIMEOUT_MS = 30_000
 // that times out may still have been recorded: check payment-status, then refund-retry (docs/payments-operations.md).
 const OPERATOR_WRITE_TIMEOUT_MS = 15_000
 const operatorWrite = () => ({ signal: AbortSignal.timeout(OPERATOR_WRITE_TIMEOUT_MS) })
+// Only the owner approves a card refund paid by hand; their written approval is kept in the student's support thread.
+const APPROVER = /^owner$/i
 
 function paymentsLib() {
   if (!require.extensions['.ts']) {
@@ -44,15 +49,49 @@ function refundPayment(order, paymentId) {
   return payments.find(item => paymentId ? item.id === paymentId : item.outcome !== 'extra-payment') ?? null
 }
 
-/** --manual-reference with the paying account's last four digits and the operator's confirmation, or null. Checked
- *  against the payment before anything is recorded: a card payment is never settled manually. */
-function manualSettlement(opts, order, paymentId) {
-  if (opts['manual-reference'] === undefined) return null
+/** --manual-reference with the account's last four digits and the operator's confirmations, or null. Checked against
+ *  the payment before anything is recorded: a card refund is paid by hand only once routed by hand, with the owner's
+ *  approval and the cardholder's name checked. */
+function manualSettlement(opts, order, paymentId, routedByHand = false) {
+  if (opts['manual-reference'] === undefined) {
+    if (opts['approved-by'] !== undefined || opts['account-name-confirmed'] === true) {
+      throw new Error('--approved-by and --account-name-confirmed go with --manual-reference')
+    }
+    return null
+  }
+  const approvedBy = opts['approved-by'] === undefined ? null : String(opts['approved-by']).trim()
+  if (approvedBy !== null && !APPROVER.test(approvedBy)) {
+    throw new Error('--approved-by must be owner: only the owner approves a card refund paid by hand')
+  }
   const manual = { reference: String(opts['manual-reference']), accountLast4: String(opts['account-last4'] ?? ''),
-    destinationConfirmed: opts['destination-confirmed'] === true }
+    destinationConfirmed: opts['destination-confirmed'] === true, accountNameConfirmed: opts['account-name-confirmed'] === true,
+    approvedBy: approvedBy === null ? null : approvedBy.toLowerCase() }
   const payment = refundPayment(order, paymentId)
-  paymentsLib().refunds.checkManualSettlement(payment ? payment.method : 'unknown', manual)
+  paymentsLib().refunds.checkManualSettlement(payment ? payment.method : 'unknown', manual,
+    { routedByHand, actor: typeof opts.actor === 'string' ? opts.actor : '' })
   return manual
+}
+
+/** Whether Bachs says this card payment can take a refund, for the dry run only: nothing else from its payment record is
+ *  read or printed. Asked only for the payment's first refund of its kind, the one the answer decides. */
+async function cardCheck(ctx, order, payment, refundClass) {
+  if (!payment || payment.method !== 'card' || refundClass === 'excess') return undefined
+  const earlier = (Array.isArray(order.refunds) ? order.refunds : []).some(item => item.payment_id === payment.id
+    && (item.refund_class === 'excess') === (refundClass === 'excess'))
+  if (earlier) return undefined
+  const provider = providers(ctx)(payment.provider)
+  const refundable = provider && provider.paymentRefundable ? await provider.paymentRefundable(payment.provider_payment_id) : null
+  if (refundable === true) return { bachs_will_refund: true }
+  if (refundable === false) {
+    return { bachs_will_refund: false, next: 'Bachs won\'t refund this card. Ask the student for a bank account in the ' +
+      'cardholder\'s name. The owner approves before any transfer.' }
+  }
+  return { bachs_will_refund: 'unknown', next: 'Couldn\'t check. The refund goes to Bachs as today.' }
+}
+
+/** Bachs' refusal as recorded with a failed refund. */
+function bachsRefusal(failed) {
+  return { status: failed.bachs.status, code: failed.bachs.code, message: failed.bachs.message }
 }
 
 /** Refund identity: keyed hashes of the student's confirmed email (never printed), or the order alone when the account
@@ -85,14 +124,18 @@ async function refund(opts, ctx) {
   // A second payment on one order (extra-payment) is refunded by naming that payment's id from payment-status.
   const paymentId = opts.payment !== undefined ? required(opts, 'payment', UUID) : null
   const payment = paymentId !== null ? { p_payment_id: paymentId } : {}
+  if (opts['by-hand'] === true) throw new Error('--by-hand is a refund-retry option')
   const order = await readOrderRecord(ctx.rpc, orderId)
   paymentsLib().refunds.checkRefundMethod(refundClass, refundPayment(order, paymentId)?.method ?? 'unknown')
   const manual = manualSettlement(opts, order, paymentId)
   const identity = await refundIdentity(ctx, order, refundClass)
   if (opts.confirm !== true) {
-    // Dry run: what the database would decide, with every count. Nothing is written and no money moves.
-    return { dryRun: true, eligibility: await ctx.rpc('refund_eligibility', { p_order_id: orderId,
-      p_identity_hashes: identity, ...(requestedAt ? { p_requested_at: requestedAt } : {}), ...payment }) }
+    // Dry run: what the database would decide, with every count, and for a card's first refund whether Bachs can make
+    // it. Nothing is written and no money moves.
+    const eligibility = await ctx.rpc('refund_eligibility', { p_order_id: orderId,
+      p_identity_hashes: identity, ...(requestedAt ? { p_requested_at: requestedAt } : {}), ...payment })
+    const card = await cardCheck(ctx, order, refundPayment(order, paymentId), refundClass)
+    return { dryRun: true, eligibility, ...(card ? { card } : {}) }
   }
   const { refunds } = paymentsLib()
   const recorded = await ctx.rpc('refund_order', { p_order_id: orderId, p_class: refundClass,
@@ -111,12 +154,35 @@ async function refundRetry(opts, ctx) {
   const plan = await refunds.planRefundRetry(ctx.rpc, orderId)
   const deps = { rpc: ctx.rpc, providerFor: providers(ctx) }
   const order = await readOrderRecord(ctx.rpc, orderId)
-  const paymentId = plan.state === 'resend' ? plan.refund.payment_id ?? null
+  const paymentId = plan.state === 'resend' || plan.state === 'by-hand' ? plan.refund.payment_id ?? null
     : plan.state === 'renew' ? plan.failed.paymentId : null
-  if (plan.state === 'resend') refunds.checkRefundMethod(plan.refund.refund_class, plan.refund.method)
+  if (plan.state === 'resend' || plan.state === 'by-hand') refunds.checkRefundMethod(plan.refund.refund_class, plan.refund.method)
   if (plan.state === 'renew') refunds.checkRefundMethod(plan.failed.refundClass, plan.failed.method)
-  const manual = manualSettlement(opts, order, paymentId)
-  const settle = pending => refunds.settleRefund(deps, pending, { manual, actor: note().p_actor, reason: note().p_reason })
+  const byHand = opts['by-hand'] === true
+  const manual = manualSettlement(opts, order, paymentId, plan.state === 'by-hand')
+  const settle = (pending, routedByHand = false) => refunds.settleRefund(deps, pending,
+    { manual, actor: note().p_actor, reason: note().p_reason, routedByHand })
+  if (plan.state === 'by-hand') {
+    // Routed by hand: never sent to Bachs. A person pays it, then records it here with the owner's approval.
+    if (byHand) throw new Error('this refund is already routed by hand: pay it, then record it with --manual-reference')
+    const refund = { refund_id: plan.refund.refund_id, amount_kobo: plan.refund.amount_kobo, reason: plan.reason }
+    if (manual === null) return { state: 'by-hand', ...refund }
+    if (opts.confirm !== true) return { dryRun: true, settle: refund, approved_by: manual.approvedBy }
+    return { settled: 'by-hand', settlement: await settle(plan.refund, true) }
+  }
+  if (byHand) {
+    if (plan.state !== 'renew' || plan.failed.method !== 'card') {
+      throw new Error('--by-hand is only for a card refund Bachs refused or failed')
+    }
+    const renew = { class: plan.failed.refundClass, payment_id: plan.failed.paymentId }
+    if (opts.confirm !== true) {
+      return { dryRun: true, renew, bachs: bachsRefusal(plan.failed), by_hand_allowed: plan.failed.byHandAllowed }
+    }
+    if (!plan.failed.byHandAllowed) {
+      throw new Error('Bachs didn\'t refuse this refund (a 400) or fail it after accepting it: run refund-retry without ' +
+        '--by-hand first')
+    }
+  }
   if (plan.state === 'resend') return { retried: 'resend', settlement: await settle(plan.refund) }
   if (plan.state !== 'renew') return plan
   const identity = await refundIdentity(ctx, order, plan.failed.refundClass)
@@ -125,7 +191,12 @@ async function refundRetry(opts, ctx) {
     p_request_id: plan.failed.requestId, p_identity_hashes: identity, ...note(), p_requested_at: plan.failed.requestedAt,
     p_payment_id: plan.failed.paymentId }, operatorWrite())
   const pending = refunds.pendingRefund.safeParse(recorded)
-  return pending.success ? { retried: 'renew', refund: recorded, settlement: await settle(pending.data) } : { refund: recorded }
+  if (!pending.success) return { refund: recorded }
+  if (!byHand) return { retried: 'renew', refund: recorded, settlement: await settle(pending.data) }
+  // Routed by hand and never sent: only a refund this call has just created, as the database checks again.
+  const route = await ctx.rpc('route_refund', { p_refund_id: pending.data.refund_id, p_route: 'by-hand', p_refundable: null,
+    p_created: pending.data.refund_status === undefined, p_actor: note().p_actor }, operatorWrite())
+  return { retried: 'renew', refund: recorded, route }
 }
 
 /** The payment command for ops.cjs, or null when the command is not a payment command. */

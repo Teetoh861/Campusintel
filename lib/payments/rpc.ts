@@ -20,8 +20,13 @@ const orderRow = z.object({
   created_at: z.string(),
   payments: z.array(z.object({ id: uuid, provider: z.string(), provider_payment_id: z.string(), method: z.string(),
     outcome: z.string(), amount_kobo: z.number(), currency: z.string() })),
+  // Route, Bachs' acceptance and refusal, and the approver (20261213100000): absent from databases before it.
   refunds: z.array(z.object({ id: uuid, payment_id: uuid, refund_class: z.string(), request_id: uuid,
-    amount_kobo: z.number(), requested_at: z.string(), status: z.string(), reason: z.string(), created_at: z.string() })),
+    amount_kobo: z.number(), requested_at: z.string(), status: z.string(), reason: z.string(), created_at: z.string(),
+    route: z.string().nullable().optional(), by_hand_reason: z.string().nullable().optional(),
+    provider_refund_id: z.string().nullable().optional(), provider_accepted_at: z.string().nullable().optional(),
+    provider_error_status: z.number().int().nullable().optional(), provider_error_code: z.string().nullable().optional(),
+    provider_error_message: z.string().nullable().optional(), approved_by: z.string().nullable().optional() })),
 })
 const statusRow = z.object({ policy: z.object({ checkout_minutes: z.number().int() }), orders: z.array(orderRow) })
 export type OrderRecord = z.infer<typeof orderRow>

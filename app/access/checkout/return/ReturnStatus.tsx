@@ -9,8 +9,8 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Check, CircleAlert, CircleCheck, LoaderCircle } from 'lucide-react'
 import { btnGhost, btnNavy } from '@/components/chrome/ui'
 import { studentAction, studentFocusDark } from '@/components/student/ui'
-import { CAMPUS_BOT_PLAN_LINE, RETURN_COPY, naira, paymentReference, paymentSupportMessage, planName, subscribedBody }
-  from '@/lib/entitlements/presentation'
+import { CAMPUS_BOT_PLAN_LINE, RETURN_COPY, naira, paymentReference, paymentSupportMessage, planName, refundLine,
+  subscribedBody } from '@/lib/entitlements/presentation'
 import { readOrderAnswer } from '@/lib/payments/order-view'
 import { RECEIPTS_PATH, checkoutHref } from '@/lib/payments/paths'
 import { STUDENT_DESTINATIONS } from '@/lib/product/student-navigation'
@@ -164,10 +164,9 @@ export function ReturnStatus({ orderId, initial, courseCount, features }: { orde
     case 'paid-duplicate': return <Outcome icon="check" title={RETURN_COPY.alreadyTitle} body={RETURN_COPY.duplicateBody}
       order={order} actions={courses} />
     case 'refund-pending': return <Outcome icon="check" title={RETURN_COPY.refundPendingTitle}
-      body={`${naira(order.amount_kobo)} is on its way back to you. Your plan has ended, and GST courses stay free.`}
-      order={order} actions={back} />
+      body={refundLine(order.state, order.refund, order.amount_kobo)} order={order} actions={back} />
     case 'refunded': return <Outcome icon="check" title={RETURN_COPY.refundedTitle}
-      body="Your plan has ended. GST courses stay free." order={order} actions={back} />
+      body={refundLine(order.state, order.refund, order.amount_kobo)} order={order} actions={back} />
   }
 }
 

@@ -75,7 +75,7 @@ function options(args) {
     const name = arg.slice(2)
     if (name === 'project' && Object.hasOwn(parsed, name)) throw new Error('--project may be given only once')
     if (['dry-run', 'confirm-public-launch', 'allow-short-claim-window', 'allow-empty', 'confirm', 'destination-confirmed',
-      'everyone'].includes(name)) { parsed[name] = true; continue }
+      'everyone', 'by-hand', 'account-name-confirmed'].includes(name)) { parsed[name] = true; continue }
     const value = args[index + 1]
     if (value === undefined || value.startsWith('--')) throw new Error(`--${name} needs a value`)
     parsed[name] = value
