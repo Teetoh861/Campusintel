@@ -12,6 +12,8 @@ import { PLAN_KEYS, startCheckout } from './checkout'
 import { readAlertSettings } from './config'
 import { PROMO_ANCHOR, PROMO_PARAM } from './paths'
 import { PROMO_CODE } from './promo'
+import { readPromoReportKey, sendPromoReports } from './promo-report'
+import type { PromoReportRun } from './promo-report'
 import type { PaymentProvider } from './provider'
 import type { PaymentRpc } from './rpc'
 import { reconcileOrders, takeReturnVerifySlot, verifyOrder } from './verify'
@@ -29,6 +31,8 @@ export type RouteDeps = {
   now?: () => number
   /** Sends due refund alerts until the deadline; by default with this deployment's alert settings. */
   sendAlerts?(deadline: number): Promise<AlertRun>
+  /** Anonymous promo reports, in a separately bounded slot after the alerts. */
+  sendPromoReports?(deadline: number): Promise<PromoReportRun>
 }
 
 const FORM_MAX_BYTES = 2048
@@ -38,6 +42,8 @@ const RECONCILE_BUDGET_MS = 40_000
 // backlog of checks never holds them up for long. Each send is bounded (lib/payments/alerts.ts), so the run still ends
 // inside the route's 60-second limit.
 const ALERT_BUDGET_MS = 10_000
+// At most 56 seconds from entry, leaving 4 seconds under maxDuration. Neither existing budget changes.
+const PROMO_REPORT_BUDGET_MS = 6_000
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 // The same rule the database applies (payment_return_path_ok), checked first so a bad path is a refusal, not an error.
 const RETURN_PATH = /^(?!.*\/\/)(?!.*\\)(?![^?#]*:)\/[^\s\u0000-\u001f\u007f]{0,199}$/
@@ -175,7 +181,9 @@ export async function handleReconcile(request: Request, deps: RouteDeps): Promis
     const summary = await reconcileOrders({ rpc: deps.rpc, providerFor: deps.providerFor },
       { includeLate, deadline, now })
     const alerts = await sendAlerts(deps, Math.min(now() + ALERT_BUDGET_MS, deadline + ALERT_BUDGET_MS))
-    return privateJson({ status: 'ok', ...summary, alerts }, 200)
+    const promo_reports = await sendReports(deps,
+      Math.min(now() + PROMO_REPORT_BUDGET_MS, deadline + ALERT_BUDGET_MS + PROMO_REPORT_BUDGET_MS))
+    return privateJson({ status: 'ok', ...summary, alerts, promo_reports }, 200)
   } catch (error) {
     console.error('payments: reconcile failed', error instanceof Error ? error.name : 'unknown')
     return privateJson({ status: 'unavailable' }, 503)
@@ -190,6 +198,17 @@ async function sendAlerts(deps: RouteDeps, deadline: number): Promise<AlertRun |
       now: deps.now }, until)))(deadline)
   } catch (error) {
     console.error('payments: alerts failed', error instanceof Error ? error.name : 'unknown')
+    return { state: 'unavailable' }
+  }
+}
+
+/** Report failures never change reconciliation or refund alerts. The report sender bounds all of its own I/O. */
+async function sendReports(deps: RouteDeps, deadline: number): Promise<PromoReportRun | { state: 'unavailable' }> {
+  try {
+    return await (deps.sendPromoReports ?? (until => sendPromoReports({ rpc: deps.rpc, apiKey: readPromoReportKey(),
+      now: deps.now }, until)))(deadline)
+  } catch (error) {
+    console.error('payments: promo reports failed', error instanceof Error ? error.name : 'unknown')
     return { state: 'unavailable' }
   }
 }
