@@ -7,9 +7,10 @@ import { usePathname } from 'next/navigation'
 import { useLogoutAction } from '@/components/auth/LogoutButton'
 import { useNavigationSession } from '@/components/auth/NavigationSession'
 import { Sheet, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
-import { isStudentDestinationActive, STUDENT_NAVIGATION_GROUPS } from '@/lib/product/student-navigation'
+import { isStudentDestinationActive, STUDENT_NAVIGATION_GROUPS, withCampusBot } from '@/lib/product/student-navigation'
 import { STUDENT_HOME_PATH } from '@/lib/auth/constants'
 import { studentFocusDark, studentFocusRow, studentFocusControl } from '@/components/student/ui'
+import { CampusBotMark } from '@/components/student/campus-bot/CampusBotMark'
 import { BrandMark, Wordmark } from './Logo'
 import { NavigationAccountControls } from './NavigationAccountControls'
 import { cx } from './ui'
@@ -31,7 +32,7 @@ export function Nav({ variant = 'blue' }: Props): ReactElement {
   const pathname = usePathname()
   const [open, setOpen] = useState(false)
   const close = () => setOpen(false)
-  const { status, signedIn, version } = useNavigationSession()
+  const { status, signedIn, version, campusBot } = useNavigationSession()
   const logout = useLogoutAction()
 
   useEffect(() => { setOpen(false) }, [pathname, version])
@@ -45,6 +46,10 @@ export function Nav({ variant = 'blue' }: Props): ReactElement {
   // The public landing page at / carries its own header for signed-out visitors.
   if (!signedIn && pathname === LANDING_PATH) return <></>
 
+  // Campus Bot carries its image beside its name, in the bar and in the drawer.
+  const label = (link: StudentDestination) => link.id === 'campusBot'
+    ? <><CampusBotMark size={20} />{link.label}</> : link.label
+
   const topLink = (link: StudentDestination) => {
     const active = isStudentDestinationActive(pathname, link)
     return <Link
@@ -53,13 +58,13 @@ export function Nav({ variant = 'blue' }: Props): ReactElement {
       prefetch={false}
       aria-current={active ? 'page' : undefined}
       className={cx(
-        'student-nav-link inline-flex min-h-11 items-center rounded-ci-btn-sm px-2 text-[14px] font-semibold transition-colors',
+        'student-nav-link inline-flex min-h-11 items-center gap-2 rounded-ci-btn-sm px-2 text-[14px] font-semibold transition-colors',
         active ? 'bg-student-navigation-current text-student-navigation-text' :
           'text-student-navigation-text-muted hover:bg-student-navigation-hover hover:text-student-navigation-text active:bg-student-navigation-hover active:text-student-navigation-text',
         FOCUS_ON_BLUE,
       )}
     >
-      {link.label}
+      {label(link)}
     </Link>
   }
 
@@ -71,14 +76,14 @@ export function Nav({ variant = 'blue' }: Props): ReactElement {
       prefetch={false}
       aria-current={active ? 'page' : undefined}
       className={cx(
-        'student-nav-row flex min-h-12 items-center rounded-ci-btn-sm px-3 text-[16px] font-semibold transition-colors',
+        'student-nav-row flex min-h-12 items-center gap-2 rounded-ci-btn-sm px-3 text-[16px] font-semibold transition-colors',
         active ? 'bg-student-brand-surface text-student-primary' :
           'text-student-text hover:bg-student-surface-muted active:bg-student-surface-muted',
         FOCUS_ON_PAPER,
       )}
       onClick={close}
     >
-      {link.label}
+      {label(link)}
     </Link>
   }
 
@@ -95,7 +100,7 @@ export function Nav({ variant = 'blue' }: Props): ReactElement {
             </Link>
 
             {signedIn && <div className="ml-auto hidden items-center gap-1 desktop:flex">
-              {STUDENT_NAVIGATION_GROUPS.desktop.map(topLink)}
+              {withCampusBot(STUDENT_NAVIGATION_GROUPS.desktop, campusBot).map(topLink)}
             </div>}
 
             {/* An unknown first render shows neither account entry nor student navigation until the lookup answers. */}
@@ -124,7 +129,7 @@ export function Nav({ variant = 'blue' }: Props): ReactElement {
         <SheetTitle className="pr-12 text-xl font-bold text-student-text-primary">Menu</SheetTitle>
         <SheetDescription className="sr-only">Your pages and profile.</SheetDescription>
         <div className="mt-6">
-          {STUDENT_NAVIGATION_GROUPS.menu.map(drawerLink)}
+          {withCampusBot(STUDENT_NAVIGATION_GROUPS.menu, campusBot).map(drawerLink)}
         </div>
       </SheetContent>}
     </Sheet>

@@ -256,10 +256,11 @@ function paymentCommand(command, opts, ctx) {
       p_written_tokens_max: opts.written !== undefined ? integer(opts, 'written') : null, ...note() })
     case 'campus-bot-writer': return async () => ctx.rpc('admin_set_campus_bot_writing_model', {
       p_model: required(opts, 'model', /^[a-z][a-z0-9-]{0,39}$/), ...note() })
-    // Campus Bot Explain and Ask Campus Bot (20261117100000_campus_bot_explain_ask.sql). A course is named by its
-    // content key, the last part of its address on the site.
+    // Campus Bot Explain and Ask Campus Bot (20261117100000_campus_bot_explain_ask.sql), topic sets, and the Campus
+    // Bot page's course chats (20261214100000_campus_bot_page.sql). A course is named by its content key, the last part
+    // of its address on the site.
     case 'campus-bot-feature': return async () => ctx.rpc('admin_set_campus_bot_feature', {
-      p_feature: required(opts, 'feature', /^(explain|ask|topic-sets)$/),
+      p_feature: required(opts, 'feature', /^(explain|ask|topic-sets|course-chat)$/),
       p_enabled: required(opts, 'state', /^(on|off)$/) === 'on',
       ...note() })
     case 'campus-bot-reply-limits': {

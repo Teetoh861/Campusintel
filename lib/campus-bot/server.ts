@@ -1,42 +1,34 @@
-// lib/campus-bot/server.ts — Supabase-backed Explain and Ask Campus Bot, and the verified request entry point.
+// lib/campus-bot/server.ts — Supabase-backed Explain and Ask Campus Bot, and the verified request entry point for every
+// Campus Bot command (the Campus Bot page's chat is lib/campus-bot/course-chat-server.ts).
 // Every database call is a service-role function given the verified session id, so the database derives the student
 // itself (20261117100000_campus_bot_explain_ask.sql): the attempt check, course access, funding, limits, the notes and
-// every charge are decided there. The student's own client is used only to find the course behind a slug and to
-// choose the line a student without Campus Bot reads.
+// every charge are decided there. The student's own client is used only to find the course behind a slug, to choose
+// the line a student without Campus Bot reads, and to delete one of their own saved chats.
 import 'server-only'
-import { createClient as createServiceClient } from '@supabase/supabase-js'
-import type { SupabaseClient } from '@supabase/supabase-js'
 import { z } from 'zod'
 import { AI_ADMISSION_TIMEOUT_MS, AI_SETTLEMENT_TIMEOUT_MS, withAiDeadline } from '@/lib/ai-practice/lifetime'
-import { formatProviderDiagnostic } from '@/lib/ai-practice/provider'
 import { matchesAccountContinuityToken } from '@/lib/auth/account-continuity'
-import { getAuthSecretKey, getSupabaseConfig, isStudentAuthEnabled } from '@/lib/auth/config'
+import { isStudentAuthEnabled } from '@/lib/auth/config'
 import { getStudentSessionContext } from '@/lib/auth/student-state'
 import { getStudentCourseBySlugForVerifiedStudent } from '@/lib/courses/read-model'
-import { trialWording } from '@/lib/entitlements/presentation'
-import { readEntitlementForVerifiedStudent, readPlansOnSale } from '@/lib/entitlements/server'
 import { createClient } from '@/lib/supabase/server'
 import { fundedByTesterOffSite } from '@/lib/tester/site.cjs'
 import { askCampusBot, CHAT_TIMEOUT_MS } from './ask'
 import { campusBotCommandSchema, CHAT_LIMITS, chatVerdict, flashcardsSchema } from './contract'
+import { courseChat } from './course-chat'
+import { createSupabaseCourseChatEnv, deleteSavedChat } from './course-chat-server'
 import { explainQuestion, EXPLAIN_CHECK_TIMEOUT_MS, EXPLAIN_WRITE_TIMEOUT_MS } from './explain'
 import { notesContextFromSearch, notesContextFromTopic } from './notes-context'
 import { campusBotProvider } from './provider'
+import { createCampusBotServiceClient, courseLabel, limitRow, limits, outlasts, sharedEnv, usageJson, uuid }
+  from './service'
 import type { NextResponse } from 'next/server'
-import type { UsageReport } from '@/lib/ai-practice/contract'
-import type { ProviderDiagnostic, ProviderErrorCode, QuestionGenerationProvider } from '@/lib/ai-practice/provider'
+import type { QuestionGenerationProvider } from '@/lib/ai-practice/provider'
 import type { AskBegin, AskEnv, AskSettlement } from './ask'
-import type { AskResult, CampusBotNoticeKind, ExplainResult } from './contract'
+import type { CampusBotResult } from './contract'
 import type { ExplainBegin, ExplainEnv, ExplainSettlement, SavedExplanation } from './explain'
+import type { ServiceClient, StudentClient } from './service'
 
-type StudentClient = Awaited<ReturnType<typeof createClient>>
-type ServiceClient = SupabaseClient
-
-const uuid = z.string().uuid()
-const providerModel = z.string().regex(/^claude-[a-z0-9-]{1,60}$/)
-const limits = z.object({ model: providerModel, max_input_tokens: z.number().int().min(1).max(1_000_000),
-  max_output_tokens: z.number().int().min(1).max(1_000_000) })
-const courseLabel = z.object({ code: z.string().nullable(), title: z.string().nullable() })
 const topic = z.object({ item_id: uuid, number: z.number().int().positive(), title: z.string().min(1) }).nullable()
 const saved = z.object({ outcome: z.enum(['explained', 'not-covered', 'check-failed']), body: z.string().nullable(),
   topic })
@@ -44,7 +36,6 @@ const PLAIN_EXPLAIN = ['signed-out', 'disabled', 'not-found', 'not-answered', 'e
   'busy', 'undelivered-limit', 'pass-limit', 'capacity'] as const
 const PLAIN_ASK = ['signed-out', 'disabled', 'not-found', 'exam-open', 'locked', 'not-entitled', 'busy',
   'undelivered-limit', 'pass-limit', 'capacity'] as const
-const limitRow = z.object({ state: z.enum(['session-limit', 'week-limit']), resets_at: z.string().min(1).nullable() })
 
 const explainBegin = z.union([
   limits.extend({ state: z.literal('started'), reply_id: uuid, reservation_seconds: z.number().int().positive(),
@@ -88,43 +79,6 @@ function savedFrom(row: z.infer<typeof saved>): SavedExplanation | null {
   if (row.outcome === 'not-covered') return { outcome: 'not-covered' }
   if (row.outcome === 'check-failed') return { outcome: 'check-failed', topic: link }
   return row.body === null || row.body.trim() === '' ? null : { outcome: 'explained', body: row.body, topic: link }
-}
-
-function usageJson(usage: UsageReport | null): Record<string, unknown> | null {
-  return usage === null ? null : { ...usage }
-}
-
-function createCampusBotServiceClient(): ServiceClient {
-  // Server-only client for the Campus Bot RPCs; mirrors lib/practice/server.ts.
-  return createServiceClient(getSupabaseConfig().url, getAuthSecretKey(), {
-    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
-  })
-}
-
-type Shared = Pick<ExplainEnv, 'provider' | 'notice' | 'plansOnSale' | 'reportProviderProblem'>
-
-function sharedEnv(client: StudentClient, provider: QuestionGenerationProvider | null): Shared {
-  return {
-    provider,
-    async notice(): Promise<CampusBotNoticeKind> {
-      // Plans on sale: subscribe. A free pass this student can still start: the pass. Otherwise, or unread: a plan.
-      const read = await readEntitlementForVerifiedStudent(client).catch(() => null)
-      if (read === null || read.status !== 'ok') return 'plan'
-      if (read.entitlement.plans_on_sale) return 'subscribe'
-      return trialWording(read.entitlement).passAvailable ? 'free-pass' : 'plan'
-    },
-    plansOnSale: () => readPlansOnSale(client).catch(() => false),
-    reportProviderProblem(code: ProviderErrorCode, diagnostic: ProviderDiagnostic) {
-      // Private operator signal: failure class, HTTP status, error type and request id. No student data or secret.
-      console.error(`campus-bot: provider failure ${formatProviderDiagnostic(code, diagnostic)}`)
-    },
-  }
-}
-
-// A reservation must outlast everything the request can still do, or a slow request could be charged after its
-// reservation was released to another.
-function outlasts(reservationSeconds: number, callsMs: number): boolean {
-  return reservationSeconds * 1000 > AI_ADMISSION_TIMEOUT_MS + callsMs + AI_SETTLEMENT_TIMEOUT_MS
 }
 
 export function createSupabaseExplainEnv(client: StudentClient, userId: string, sessionId: string,
@@ -216,7 +170,7 @@ export function createSupabaseAskEnv(client: StudentClient, userId: string, sess
 
 /** Verify the live session and page continuity, then run one command for that student only. */
 export async function runCampusBotRequest(input: unknown, response: NextResponse, pageToken: string | null):
-  Promise<ExplainResult | AskResult> {
+  Promise<CampusBotResult> {
   if (!isStudentAuthEnabled()) return { status: 'disabled' }
   try {
     const client = await createClient(response)
@@ -233,12 +187,20 @@ export async function runCampusBotRequest(input: unknown, response: NextResponse
       return await explainQuestion(createSupabaseExplainEnv(client, context.user.id, context.sessionId, provider),
         command)
     }
+    if (command.operation === 'delete-chat') return await deleteSavedChat(client, command.chatId)
     // The course behind the slug, on the student's own client. Access to it is the database's decision at admission.
     const course = await getStudentCourseBySlugForVerifiedStudent(client, command.courseSlug)
     if (course.status === 'signed-out' || course.status === 'not-found') return { status: course.status }
     if (course.status !== 'ok' && course.status !== 'repository-only') return { status: 'unavailable' }
+    const courseId = course.course.repository.repositoryCourseId
+    if (command.operation === 'course-chat') {
+      return await courseChat(createSupabaseCourseChatEnv(client, context.user.id, context.sessionId, provider), {
+        courseId, chatId: command.chatId, requestId: command.requestId, message: command.message,
+        ...(command.topicItemId ? { topicItemId: command.topicItemId } : {}),
+        ...(command.action ? { action: command.action } : {}), ...(command.mode ? { mode: command.mode } : {}) })
+    }
     return await askCampusBot(createSupabaseAskEnv(client, context.user.id, context.sessionId, provider), {
-      courseId: course.course.repository.repositoryCourseId, itemId: command.itemId, requestId: command.requestId,
+      courseId, itemId: command.itemId, requestId: command.requestId,
       message: command.message, history: command.history, ...(command.action ? { action: command.action } : {}) })
   } catch (error) {
     console.error('campus-bot: request failed', error instanceof Error ? error.name : 'unknown')

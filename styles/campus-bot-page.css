@@ -1,0 +1,125 @@
+/* The Campus Bot page (app/campus-bot): the course list, the chat pages and the chat. A phone shows one column: the list
+   on its own page, a chat with its message box pinned to the foot. From 834px the list sits beside the open chat, and
+   the chat is at most 720px wide. */
+
+/* The band: the Campus Bot image before its title's words, and a chat's Delete on the title's line. */
+.student-page-band-title[data-icon] { display: flex; align-items: center; gap: 10px; }
+.student-campus-bot-mark { flex: none; }
+/* The image's face is see-through and its crescent dark blue, drawn for paper: on the dark bar it sits on a white disc. */
+.student-nav-link .student-campus-bot-mark { border-radius: 9999px; background: #fff; }
+.student-page-band-title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; min-width: 0; }
+.student-page-band-title-row > .student-page-band-title { flex: 1 1 auto; }
+.campus-bot-delete { flex: none; min-width: 44px; padding-inline: 10px; }
+.campus-bot-delete-label { display: none; }
+.campus-bot-delete-failed { margin: 0; color: var(--student-error); font-size: 14px; font-weight: 600; line-height: 1.4; }
+
+/* The way back from a chat: Campus Bot (phone only), the course and the Dashboard, in one row at 375px. */
+.student-page-trail.campus-bot-trail { gap: 12px; }
+/* A quiz opened from a chat keeps its trail while a run hides the others: the chat and the Dashboard stay one tap away. */
+.student-page-root:has(.ai-practice-run):not(:has(.ai-practice-summary)) .student-page-trail[data-trail-back] { display: flex; }
+.campus-bot-trail .campus-bot-trail-wide { display: none; }
+
+/* The list: "Your courses", a folder per course, Earlier courses, and the kept-for line. */
+.campus-bot-courses { display: grid; gap: 12px; min-width: 0; max-width: 720px; }
+.campus-bot-courses-heading { margin: 0; color: var(--student-primary); font-size: 18px; font-weight: 700; line-height: 1.3; }
+.campus-bot-folder { min-width: 0; border: 1px solid var(--student-border); border-radius: 14px; background: var(--student-elevated-surface); overflow: hidden; }
+.campus-bot-folder-summary,
+.campus-bot-earlier-summary { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 10px 14px 10px 16px; cursor: pointer; list-style: none; }
+.campus-bot-folder-summary::-webkit-details-marker,
+.campus-bot-earlier-summary::-webkit-details-marker { display: none; }
+.campus-bot-folder-name { display: grid; flex: 1 1 auto; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
+.campus-bot-folder-code { color: var(--student-link); font-size: 13px; font-weight: 600; letter-spacing: .02em; line-height: 1.25; }
+.campus-bot-folder-title { color: var(--student-primary); font-size: 16px; font-weight: 700; line-height: 1.25; }
+.campus-bot-chevron { flex: none; color: var(--student-text-secondary); transition: transform 150ms ease; }
+details[open] > summary > .campus-bot-chevron { transform: rotate(180deg); }
+/* One column no wider than the folder, so a long title ends in an ellipsis and its date stays whole. */
+.campus-bot-folder-chats { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; margin: 0; padding: 8px; list-style: none; border-top: 1px solid var(--student-border); }
+.campus-bot-chat-link { display: flex; align-items: center; gap: 10px; min-width: 0; min-height: 44px; padding: 8px 10px; border-radius: 10px; color: var(--student-text-primary); font-size: 15px; line-height: 1.35; text-decoration: none; }
+.campus-bot-chat-link[aria-current='page'] { background: var(--student-brand-surface); box-shadow: inset 3px 0 0 var(--student-signal); font-weight: 600; }
+.campus-bot-new-chat { color: var(--student-link); font-weight: 600; }
+.campus-bot-chat-title { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.campus-bot-chat-date { flex: none; color: var(--student-text-secondary); font-size: 13px; font-variant-numeric: tabular-nums; }
+.campus-bot-earlier { display: grid; gap: 12px; min-width: 0; }
+.campus-bot-earlier-summary { min-height: 44px; padding: 0; color: var(--student-primary); font-size: 16px; font-weight: 700; }
+.campus-bot-earlier-summary > span { flex: 1 1 auto; }
+.campus-bot-keep { margin: 4px 0 0; color: var(--student-text-secondary); font-size: 13px; line-height: 1.45; }
+.campus-bot-flash { margin: 0; color: var(--student-text-primary); font-size: 15px; font-weight: 600; line-height: 1.4; }
+.campus-bot-flash:not(:empty) { margin-bottom: 12px; }
+
+/* A chat page fills the screen under the menu: the band, then the chat, whose turns scroll above the message box. */
+.student-page-root:has(.campus-bot-shell) { display: flex; flex-direction: column; height: calc(100dvh - var(--student-header-height)); min-height: 440px; padding-bottom: 0; }
+.student-page-root:has(.campus-bot-shell) > .student-page-band { flex: none; }
+.student-page-root:has(.campus-bot-shell) .student-page-band-inner { gap: 8px; padding-block: 8px 12px; }
+.student-page-root:has(.campus-bot-shell) .student-page-band-title { display: -webkit-box; margin-top: 0; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font-size: 20px; line-height: 1.25; }
+.student-page-root:has(.campus-bot-shell) .student-page-band-lede { font-size: 14px; line-height: 1.45; }
+.student-page-root:has(.campus-bot-shell) > .student-page-workspace { display: flex; flex: 1 1 auto; flex-direction: column; min-height: 0; padding-top: 0; }
+.campus-bot-shell { display: grid; flex: 1 1 auto; grid-template-columns: minmax(0, 1fr); min-height: 0; }
+.campus-bot-side { display: none; }
+.campus-bot-main { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.campus-bot-chat { display: flex; flex: 1 1 auto; flex-direction: column; width: 100%; max-width: 720px; min-height: 0; margin-inline: auto; }
+.campus-bot-log { display: flex; flex: 1 1 auto; flex-direction: column; gap: 12px; min-height: 0; padding-block: 16px; overflow-y: auto; overscroll-behavior: contain; }
+.campus-bot-log .student-practice-help { margin: 0; }
+.campus-bot-turns { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.campus-bot-turns:empty { display: none; }
+
+/* Campus Bot's turns are white cards; the student's are navy bubbles on the right. */
+.campus-bot-turn { max-width: 100%; padding: 12px 14px; border: 1px solid var(--student-border); border-radius: 12px; background: var(--student-elevated-surface); }
+.campus-bot-turn[data-role='student'] { align-self: flex-end; max-width: 88%; border-color: var(--student-primary); background: var(--student-primary); }
+.campus-bot-turn[data-role='student'] .campus-bot-text { color: var(--student-primary-text); }
+.campus-bot-verdict { display: flex; align-items: center; gap: 6px; margin: 0 0 6px; color: var(--student-primary); font-size: 14px; font-weight: 700; line-height: 1.4; }
+.campus-bot-outside { margin: 0 0 6px; color: var(--student-text-secondary); font-size: 13px; font-weight: 600; line-height: 1.4; }
+.campus-bot-text { margin: 0; color: var(--student-text-primary); font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; white-space: pre-line; }
+.campus-bot-text + .campus-bot-text { margin-top: 8px; }
+.campus-bot-text strong { font-weight: 700; }
+.campus-bot-eyebrow { margin: 0 0 4px; color: var(--student-signal); font-size: 12px; font-weight: 700; letter-spacing: .08em; line-height: 1.4; text-transform: uppercase; }
+.campus-bot-source { margin: 10px 0 0; padding-top: 8px; border-top: 1px solid var(--student-border); color: var(--student-text-secondary); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+/* A lesson or topic number is a short link, navy and bold like Ask's source links: its tap area reaches past the number
+   without moving the line. */
+.campus-bot-source-link { margin: 0 -6px; padding: 12px 6px; color: var(--student-primary); font-weight: 700; text-decoration: none; }
+
+/* The buttons under the newest turn, and a new chat's starters and topics: plain buttons that wrap on a phone. */
+.campus-bot-offers,
+.campus-bot-starter-row { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; }
+.campus-bot-starters { display: grid; gap: 12px; min-width: 0; }
+.campus-bot-picker { display: grid; gap: 8px; min-width: 0; }
+.campus-bot-picker-heading { margin: 0; color: var(--student-primary); font-size: 15px; font-weight: 700; line-height: 1.4; }
+.campus-bot-topics { display: grid; gap: 2px; margin: 0; padding: 4px; list-style: none; border: 1px solid var(--student-border); border-radius: 12px; background: var(--student-elevated-surface); }
+.campus-bot-topic { display: block; width: 100%; min-height: 44px; padding: 10px 12px; border: 0; border-radius: 8px; color: var(--student-text-primary); background: transparent; font: inherit; font-size: 15px; line-height: 1.4; text-align: left; overflow-wrap: anywhere; cursor: pointer; }
+
+/* The message box: it grows to five lines; 16px so iOS never zooms the page when it takes focus. */
+.campus-bot-composer,
+.campus-bot-closed { flex: none; padding: 12px 0 calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--student-border); background: var(--student-surface); }
+.campus-bot-composer { display: flex; align-items: flex-end; gap: 8px; }
+.campus-bot-field { flex: 1 1 auto; min-width: 0; min-height: 44px; max-height: 136px; padding: 10px 12px; border: 1px solid var(--student-border-strong); border-radius: 10px; color: var(--student-text-primary); background: var(--student-surface); font: inherit; font-size: 16px; line-height: 1.4; resize: none; overflow-y: auto; }
+.campus-bot-field::placeholder { color: var(--student-text-muted); opacity: 1; }
+.campus-bot-field:disabled { background: var(--student-surface-muted); }
+.campus-bot-send { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid transparent; border-radius: 10px; color: var(--student-primary-text); background: var(--student-primary); cursor: pointer; }
+.campus-bot-send:disabled { color: var(--student-disabled); background: var(--student-disabled-surface); cursor: not-allowed; }
+
+@media (hover: hover) and (pointer: fine) {
+  .campus-bot-chat-link:hover,
+  .campus-bot-topic:hover { background: var(--student-brand-surface); }
+}
+
+@media (min-width: 834px) {
+  .campus-bot-trail .campus-bot-trail-phone { display: none; }
+  .campus-bot-trail .campus-bot-trail-wide { display: inline; }
+  .campus-bot-delete-label { display: inline; }
+  .campus-bot-delete { padding-inline: 14px; }
+  .student-page-root:has(.campus-bot-shell) .student-page-band-title { font-size: 24px; }
+  .campus-bot-shell { grid-template-columns: 280px minmax(0, 1fr); gap: 32px; }
+  .campus-bot-side { display: block; min-height: 0; padding: 16px 12px 16px 0; overflow-y: auto; border-right: 1px solid var(--student-border); }
+  .campus-bot-side .campus-bot-courses-heading { font-size: 15px; }
+  .campus-bot-side .campus-bot-folder-summary { min-height: 56px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .campus-bot-chevron { transition: none; }
+}
+
+@media (forced-colors: active) {
+  .campus-bot-turn, .campus-bot-folder, .campus-bot-field, .campus-bot-topics { border: 1px solid CanvasText; }
+  .campus-bot-chat-link[aria-current='page'] { outline: 2px solid Highlight; box-shadow: none; }
+  .campus-bot-send { border: 1px solid ButtonText; color: ButtonText; }
+  .campus-bot-send:disabled { border-color: GrayText; color: GrayText; }
+}

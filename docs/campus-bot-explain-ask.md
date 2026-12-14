@@ -24,11 +24,12 @@ Both are **off** until the human review below signs off.
 ## Switches and settings
 
 All settings live in `private.campus_bot_settings` and change through `scripts/entitlements/ops.cjs` (every change needs
-`--actor` and `--reason` and is audited). Pages read the switches through `get_campus_bot_features()`.
+`--actor` and `--reason` and is audited). Pages read the switches through `get_campus_bot_features()`; the Campus Bot
+page's switch is read through `get_campus_bot_page()` (cached for up to 60 seconds by the menu and the page).
 
 | Setting | Launch value | Command |
 | --- | --- | --- |
-| Explain, Ask Campus Bot, topic sets | off, off, off | `campus-bot-feature --project production --feature explain\|ask\|topic-sets --state on\|off` |
+| Explain, Ask Campus Bot, topic sets, Campus Bot page | off, off, off, off | `campus-bot-feature --project production --feature explain\|ask\|topic-sets\|course-chat --state on\|off` |
 | Free pass explanations / messages | 5 / 10 per pass | `campus-bot-reply-limits --project production --pass-explanations <n> --pass-messages <n>` |
 | Platform explanations / messages per UTC day | 3,000 / 10,000 | `campus-bot-reply-limits --project production --daily-explanations <n> --daily-messages <n>` |
 | Undelivered replies per student per UTC day | 20 | `campus-bot-reply-limits --project production --undelivered-per-day <n>` |
@@ -82,7 +83,8 @@ problem; `campus-bot-explanations --project production --course <key>` lists the
 
 ## Chats
 
-The chat lives in the page: nothing a student types is stored. Each message is sent with at most the 6 latest turns (600
+Ask Campus Bot's chat lives in the topic page: nothing a student types there is stored (the Campus Bot page's chats are
+saved; see below). Each message is sent with at most the 6 latest turns (600
 characters each, and a Campus Bot turn's check question of up to 300) and is at most 500 characters. Email addresses and
 Nigerian phone numbers are removed before anything is sent. A reply is marked only when the last Campus Bot turn sent
 with it asked a check question; the server removes a verdict word or praise phrase the reply opens with and a label the
@@ -217,6 +219,40 @@ published note, or the free pass's pinned topic as pinned), `private.campus_bot_
 `lib/campus-bot/notes-context.ts` (passages into a prompt), `lib/campus-bot/model-call.ts` (the one provider call shape),
 the step names in `lib/campus-bot/steps.ts`, the `topic_sets` switch, `CampusBotArea` on the topic pages and
 `CampusBotStatus` for its states.
+
+## The Campus Bot page (13 December 2026)
+
+`20261214100000_campus_bot_page.sql`, the pages under `app/campus-bot/` and `lib/campus-bot/course-chat*.ts`. A student
+chats with Campus Bot about one of their current courses (as the Dashboard lists them, Direct Entry included, with a
+study guide), and their chats are saved.
+
+- **Switch.** `course_chat_enabled`, off at launch: `campus-bot-feature --project production --feature course-chat
+  --state on|off`. While it is off, `/campus-bot` and its pages are not found and the menu has no Campus Bot entry. It
+  stays off in production until the privacy policy is live. The Dashboard card is unchanged (it still opens My courses).
+- **Storage.** `private.campus_bot_chats` and `private.campus_bot_chat_messages`: row security on, no policies, every
+  privilege revoked. A student reads, lists and deletes only their own chats through `list_my_campus_bot_chats()`,
+  `get_my_campus_bot_chat(id)` and `delete_my_campus_bot_chat(id)`, each starting with `require_live_account()`; another
+  student's chat answers as a missing one. A message is saved with its reply only when the reply is delivered, never
+  the check question's answer. Usage stays in `campus_bot_replies` (`chat_id`, not a foreign key), so deleting a chat
+  never refunds or frees anything.
+- **Sending.** `begin_campus_bot_course_chat` and `finish_campus_bot_course_chat` (service role, the verified session)
+  repeat Ask's admission step by step: the same settings, model, caps, funding, windows, free pass count, daily count and
+  one reply in flight per student. Beyond Ask: an exam in any course refuses the message (saved chats stay readable),
+  the course must be readable, and the caps below are checked before anything is reserved. The chat so far is read from
+  the database (the last 6 messages, 12 for Plus and testers), never sent by the browser. Retrying a request id answers
+  busy while it is in flight, `saved` once delivered, and starts again once released.
+- **Passages.** A starter or a reply's button sends its whole topic, as Ask does. A typed message searches the course's
+  passages (`campus_bot_course_passages`, the same search as `note_search`) for the message and the previous student
+  message: the top 8 within 12,000 characters, after up to 2 passages the last reply drew on. The model names the
+  passages it used; the server checks them and builds the source line ("From the ACC101 study guide · Lesson 5.3"). A
+  reply that claims the study guide but names no passage is shown as not covered.
+- **Caps.** 100 messages per chat, 50 chats per course, 5,000 saved messages per student.
+- **Keep periods.** 12 months after a chat's last message with a paid Plus plan, 6 months with a paid plan or Early
+  Access, otherwise 90 days (free pass, Free, testers). For 30 days after a paid plan or Early Access ends, its keep
+  period still applies; refunded or revoked plans count as ended. `private.purge_campus_bot_chats(2000)` runs daily at
+  02:41 UTC (`campusintell-campus-bot-chat-purge`): empty chats a failed first message left, then up to 2,000 students'
+  chats past their period, oldest first, skipping any chat with a reply being written. Running it again deletes nothing
+  more; usage rows are never touched. Deleting the account deletes every chat.
 
 ## Launch limits and chat memory (27 November 2026)
 

@@ -53,7 +53,9 @@ test('chat memory is the database-admitted plan allowance, never a browser plan 
 async function fixture(run) {
   const original = Module._load
   const files = ['./route.ts', '../../../lib/auth/request.ts', '../../../lib/campus-bot/server.ts',
-    '../../../lib/campus-bot/explain.ts', '../../../lib/campus-bot/ask.ts'].map(file => require.resolve(file))
+    '../../../lib/campus-bot/explain.ts', '../../../lib/campus-bot/ask.ts', '../../../lib/campus-bot/service.ts',
+    '../../../lib/campus-bot/course-chat-server.ts', '../../../lib/campus-bot/course-chat.ts',
+    '../../../lib/campus-bot/course-chat-prompt.ts'].map(file => require.resolve(file))
   const saved = files.map(file => require.cache[file])
   const state = { replies: {}, script: {}, provider: true, entitlement: { status: 'ok', entitlement: { plans_on_sale: true } },
     signedIn: true }
@@ -76,7 +78,13 @@ async function fixture(run) {
       if (name === '@/lib/auth/config' || (name === './config' && parent?.filename.endsWith('/lib/auth/request.ts'))) {
         return authConfig
       }
-      if (name === '@/lib/supabase/server') return { createClient: async () => ({ name: 'student-client' }) }
+      // The student's own client deletes one of their chats; every other database call is the service's.
+      if (name === '@/lib/supabase/server') return { createClient: async () => ({ name: 'student-client',
+        async rpc(name, args) {
+          calls.push({ name, args, client: 'student' })
+          const reply = state.studentReplies?.[name]
+          return { data: reply ?? null, error: null }
+        } }) }
       if (name === '@/lib/auth/student-state') return { getStudentSessionContext: async () =>
         state.signedIn ? { user: { id: USER }, sessionId: SESSION } : null }
       if (name === '@/lib/auth/account-continuity') return { matchesAccountContinuityToken: token => token === 'page-token' }
@@ -379,4 +387,122 @@ test('a tester-funded admission reaching a server off the test site never calls 
     if (saved === undefined) delete process.env.NEXT_PUBLIC_SUPABASE_URL
     else process.env.NEXT_PUBLIC_SUPABASE_URL = saved
   }
+}))
+
+// The Campus Bot page ---------------------------------------------------------------------------------------------------
+const CHAT = '72000000-0000-4000-8000-000000000007'
+const ITEM2 = '72000000-0000-4000-8000-000000000008'
+const COURSE_CHAT = { operation: 'course-chat', courseSlug: 'principles-economics-1', chatId: null, requestId: REQUEST,
+  message: 'What shifts the demand curve?' }
+const courseStarted = (extra = {}) => ({ state: 'started', reply_id: REPLY, chat_id: CHAT, model: 'claude-haiku-5-5',
+  max_input_tokens: 18000, max_output_tokens: 1500, reservation_seconds: 180,
+  course: { code: 'ECO101', title: 'Principles of Economics I' }, topic: null, history: [],
+  passages: [{ item_id: ITEM, ordinal: 2, topic_number: 3, topic_title: 'Demand', heading: '3.2 Shifts in demand',
+    body: 'Income and tastes shift the whole demand curve. A rise in income moves demand for normal goods to the right, '
+      + 'while a change in tastes can move it either way at every price.' },
+  { item_id: ITEM2, ordinal: 0, topic_number: 5, topic_title: 'Supply', heading: 'What you must know',
+    body: 'When price rises, quantity supplied rises. Sellers offer more at higher prices because each extra unit '
+      + 'becomes worth producing, so the supply curve slopes upward.' }], ...extra })
+
+test('the page’s chat: the course from the slug, the chat and the search from the database, the reply saved with its source before it is shown', async () => fixture(async f => {
+  f.state.replies = { begin_campus_bot_course_chat: courseStarted(),
+    finish_campus_bot_course_chat: { state: 'finished', outcome: 'answered', chat_id: CHAT, chat_deleted: false } }
+  const response = await f.post(COURSE_CHAT)
+  assert.equal(response.status, 200)
+  assert.equal(response.headers.get('cache-control'), 'private, no-store')
+  const body = await response.json()
+  assert.equal(body.status, 'answered')
+  assert.equal(body.chatId, CHAT)
+  assert.deepEqual(body.sources, [{ itemId: ITEM, topicNumber: 3, lesson: '3.2' }])
+  assert.doesNotMatch(JSON.stringify(body), new RegExp([USER, SESSION, REPLY, COURSE, REQUEST].join('|')),
+    'only the chat and the topic it came from reach the browser')
+  assert.deepEqual(f.calls.map(call => call.name), ['begin_campus_bot_course_chat', 'provider',
+    'finish_campus_bot_course_chat'])
+  assert.deepEqual(f.calls[0].args, { p_session_id: SESSION, p_request_id: REQUEST, p_course_id: COURSE, p_chat_id: null,
+    p_item_id: null, p_query: 'What shifts the demand curve?', p_generate: true })
+  assert.match(f.calls[1].user, /<passage id="N1" topic="Demand" heading="3\.2 Shifts in demand">/)
+  const finish = f.calls[2].args
+  assert.deepEqual(Object.keys(finish).sort(), ['p_action', 'p_message', 'p_mode', 'p_outcome', 'p_prompt_version',
+    'p_reply', 'p_reply_id', 'p_sources', 'p_usage', 'p_user_id'])
+  assert.deepEqual([finish.p_user_id, finish.p_reply_id, finish.p_outcome, finish.p_message, finish.p_action, finish.p_mode,
+    finish.p_prompt_version], [USER, REPLY, 'answered', 'What shifts the demand curve?', null, null, 'course-chat-v1'])
+  assert.deepEqual(Object.keys(finish.p_reply).sort(), ['check', 'in_notes', 'memory_trick', 'text', 'verdict'])
+  assert.deepEqual(finish.p_sources, [{ kind: 'guide', item_id: ITEM, ordinal: 2, topic_number: 3, lesson: '3.2' }])
+  assert.equal(typeof finish.p_usage.inputTokens, 'number')
+}))
+
+test('the page’s chat: a starter names its topic; flashcards are kept as a set with Ask’s prompt version', async () => fixture(async f => {
+  f.state.replies = { begin_campus_bot_course_chat: courseStarted({ chat_id: CHAT,
+    topic: { item_id: ITEM, number: 3, title: 'Demand' } }),
+  finish_campus_bot_course_chat: { state: 'finished', outcome: 'answered', chat_id: CHAT, chat_deleted: false } }
+  const cards = await f.post({ ...COURSE_CHAT, chatId: CHAT, message: 'Make flashcards for Demand', action: 'flashcards',
+    topicItemId: ITEM })
+  assert.equal(cards.status, 200)
+  assert.equal((await cards.json()).status, 'flashcards')
+  assert.deepEqual([f.calls[0].args.p_item_id, f.calls[0].args.p_query, f.calls[0].args.p_chat_id], [ITEM, '', CHAT])
+  const finish = f.calls.at(-1).args
+  assert.deepEqual([finish.p_action, finish.p_prompt_version, finish.p_sources], ['flashcards', 'explain-ask-v1', []])
+  assert.ok(Array.isArray(finish.p_reply.cards))
+  f.calls.length = 0
+  const explain = await f.post({ ...COURSE_CHAT, message: 'Explain Demand simply', action: 'explain-topic',
+    topicItemId: ITEM, mode: 'reading' })
+  assert.equal(explain.status, 200)
+  assert.deepEqual([f.calls.at(-1).args.p_action, f.calls.at(-1).args.p_mode], ['explain-topic', 'reading'])
+  // A topic request the database answers with no passages is never sent.
+  f.calls.length = 0
+  f.state.replies.begin_campus_bot_course_chat = courseStarted({ topic: { item_id: ITEM, number: 3, title: 'Demand' },
+    passages: [] })
+  assert.equal((await f.post({ ...COURSE_CHAT, action: 'explain-topic', topicItemId: ITEM })).status, 503)
+  assert.equal(f.calls.some(call => call.name === 'provider'), false)
+}))
+
+test('the page’s chat: what stops a message has its own status, and the body cannot name the student, the chat so far or a limit', async () => fixture(async f => {
+  for (const [state, status] of [['chat-deleted', 404], ['chat-full', 409], ['course-full', 409], ['saved-full', 409],
+    ['exam-open', 409], ['not-found', 404], ['busy', 409], ['capacity', 503]]) {
+    f.calls.length = 0
+    f.state.replies = { begin_campus_bot_course_chat: { state } }
+    const response = await f.post(COURSE_CHAT)
+    assert.equal(response.status, status, state)
+    assert.equal(f.calls.some(call => call.name === 'provider'), false, state)
+  }
+  f.state.replies = { begin_campus_bot_course_chat: { state: 'saved', chat_id: CHAT } }
+  assert.deepEqual(await (await f.post(COURSE_CHAT)).json(), { status: 'saved', chatId: CHAT })
+  f.calls.length = 0
+  for (const extra of [{ history: [] }, { userId: USER }, { courseId: COURSE }, { chatId: 'x' }, { maxInputTokens: 1 },
+    { message: 'x'.repeat(501) }]) {
+    assert.equal((await f.post({ ...COURSE_CHAT, ...extra })).status, 400, JSON.stringify(extra))
+  }
+  assert.deepEqual(f.calls, [])
+  // The database's reservation must outlast the call; a shorter one is never trusted.
+  f.state.replies = { begin_campus_bot_course_chat: courseStarted({ reservation_seconds: 30 }) }
+  assert.equal((await f.post(COURSE_CHAT)).status, 503)
+  assert.equal(f.calls.some(call => call.name === 'provider'), false)
+  // A chat deleted while its reply was written: nothing is shown.
+  f.calls.length = 0
+  f.state.replies = { begin_campus_bot_course_chat: courseStarted(),
+    finish_campus_bot_course_chat: { state: 'finished', outcome: 'failed', chat_id: null, chat_deleted: true } }
+  assert.deepEqual(await (await f.post(COURSE_CHAT)).json(), { status: 'failed' })
+}))
+
+test('delete a chat: only its id, on the student’s own client; another student’s chat answers as a missing one', async () => fixture(async f => {
+  f.state.studentReplies = { delete_my_campus_bot_chat: { state: 'deleted' } }
+  const deleted = await f.post({ operation: 'delete-chat', chatId: CHAT })
+  assert.equal(deleted.status, 200)
+  assert.deepEqual(await deleted.json(), { status: 'deleted' })
+  assert.deepEqual(f.calls, [{ name: 'delete_my_campus_bot_chat', args: { p_chat_id: CHAT }, client: 'student' }])
+  f.state.studentReplies = { delete_my_campus_bot_chat: { state: 'not-found' } }
+  const missing = await f.post({ operation: 'delete-chat', chatId: CHAT })
+  assert.equal(missing.status, 404)
+  assert.deepEqual(await missing.json(), { status: 'not-found' })
+  f.state.studentReplies = { delete_my_campus_bot_chat: { state: 'deleted', user_id: USER } }
+  assert.equal((await f.post({ operation: 'delete-chat', chatId: CHAT })).status, 503, 'an answer it cannot read')
+  f.calls.length = 0
+  for (const command of [{ operation: 'delete-chat' }, { operation: 'delete-chat', chatId: 'x' },
+    { operation: 'delete-chat', chatId: CHAT, userId: USER }]) {
+    assert.equal((await f.post(command)).status, 400)
+  }
+  assert.equal((await f.post({ operation: 'delete-chat', chatId: CHAT }, { [AUTH_CONTINUITY_HEADER]: 'other' })).status, 409)
+  f.state.signedIn = false
+  assert.equal((await f.post({ operation: 'delete-chat', chatId: CHAT })).status, 401)
+  assert.deepEqual(f.calls, [])
 }))
