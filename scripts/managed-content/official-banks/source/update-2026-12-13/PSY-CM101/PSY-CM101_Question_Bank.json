@@ -1,0 +1,3408 @@
+[
+ {
+  "id": "PSY-CM101-01-001",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Psychology is best defined as the scientific study of:",
+  "options": {
+   "A": "Behaviour and mental processes",
+   "B": "The soul only",
+   "C": "Mental illness only",
+   "D": "Society and social groups"
+  },
+  "answer": "A",
+  "explanation": "Psychology is the scientific study of behaviour and mental processes. It covers normal as well as abnormal behaviour, and it focuses mainly on individuals rather than on society as a whole."
+ },
+ {
+  "id": "PSY-CM101-01-002",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "The word 'psychology' comes from two roots in which language?",
+  "options": {
+   "A": "Latin",
+   "B": "Greek",
+   "C": "German",
+   "D": "French"
+  },
+  "answer": "B",
+  "explanation": "The word comes from the Greek roots psyche and logos."
+ },
+ {
+  "id": "PSY-CM101-01-003",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "In the word 'psychology', 'psyche' means:",
+  "options": {
+   "A": "Behaviour",
+   "B": "Study",
+   "C": "Soul or mind",
+   "D": "Brain"
+  },
+  "answer": "C",
+  "explanation": "Psyche is the Greek word for soul or mind. 'Logos' is the part that means study."
+ },
+ {
+  "id": "PSY-CM101-01-004",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "In the word 'psychology', 'logos' means:",
+  "options": {
+   "A": "Soul",
+   "B": "Mind",
+   "C": "Life",
+   "D": "Word, study or knowledge"
+  },
+  "answer": "D",
+  "explanation": "Logos means word, study or knowledge, so psychology originally meant the study of the soul or mind."
+ },
+ {
+  "id": "PSY-CM101-01-005",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Which of the following is an example of behaviour, as psychologists use the term?",
+  "options": {
+   "A": "Crying",
+   "B": "Remembering",
+   "C": "Dreaming",
+   "D": "Thinking"
+  },
+  "answer": "A",
+  "explanation": "Behaviour is any overt, observable response, and crying can be seen. Remembering, dreaming and thinking are private mental processes."
+ },
+ {
+  "id": "PSY-CM101-01-006",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Which of the following is a mental process?",
+  "options": {
+   "A": "Walking",
+   "B": "Perceiving",
+   "C": "Fighting",
+   "D": "Talking"
+  },
+  "answer": "B",
+  "explanation": "Perceiving is a private, inner experience, so it is a mental process. Walking, fighting and talking are observable behaviours."
+ },
+ {
+  "id": "PSY-CM101-01-007",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Behaviour, in psychology, refers to:",
+  "options": {
+   "A": "Only good conduct",
+   "B": "Only thoughts and feelings",
+   "C": "Any overt and observable response or activity of an organism",
+   "D": "Only actions of humans, not animals"
+  },
+  "answer": "C",
+  "explanation": "Behaviour is any overt, observable response or activity of an organism, human or animal. Thoughts and feelings are mental processes."
+ },
+ {
+  "id": "PSY-CM101-01-008",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Mental processes differ from behaviour because mental processes are:",
+  "options": {
+   "A": "Always conscious",
+   "B": "Always abnormal",
+   "C": "Easy to measure with a ruler",
+   "D": "Private and cannot be observed directly"
+  },
+  "answer": "D",
+  "explanation": "Mental processes such as thinking and remembering are inner, private experiences that cannot be observed directly. They have to be inferred from behaviour or self-reports."
+ },
+ {
+  "id": "PSY-CM101-01-009",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Psychology studies:",
+  "options": {
+   "A": "Both differences and similarities between people",
+   "B": "Only differences between people",
+   "C": "Only similarities between people",
+   "D": "Only people with mental illness"
+  },
+  "answer": "A",
+  "explanation": "Psychology studies how people differ (for example in personality) and how they are alike (for example in how all people learn and remember)."
+ },
+ {
+  "id": "PSY-CM101-01-010",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "The four goals of psychology are to:",
+  "options": {
+   "A": "Observe, punish, reward and cure behaviour",
+   "B": "Describe, explain, predict and control behaviour",
+   "C": "Define, measure, publish and teach behaviour",
+   "D": "Diagnose, treat, prescribe and discharge"
+  },
+  "answer": "B",
+  "explanation": "Scientific psychology aims to describe, explain, predict and control (change or influence) behaviour and mental processes."
+ },
+ {
+  "id": "PSY-CM101-01-011",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Which goal of psychology answers the question 'Why is it happening?'",
+  "options": {
+   "A": "Describe",
+   "B": "Predict",
+   "C": "Explain",
+   "D": "Control"
+  },
+  "answer": "C",
+  "explanation": "Explaining means finding the causes of behaviour: why it happens. Describing answers what happens, predicting answers when it will happen, and control is about changing it."
+ },
+ {
+  "id": "PSY-CM101-01-012",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "A psychologist records how often children fight during break time. Which goal is being pursued?",
+  "options": {
+   "A": "Explain",
+   "B": "Predict",
+   "C": "Control",
+   "D": "Describe"
+  },
+  "answer": "D",
+  "explanation": "Describing means recording what is happening, such as how often a behaviour occurs. No cause, forecast or change is involved yet."
+ },
+ {
+  "id": "PSY-CM101-01-013",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "A teacher removes violent cartoons from the classroom to reduce fighting. Which goal of psychology does this illustrate?",
+  "options": {
+   "A": "Control",
+   "B": "Describe",
+   "C": "Explain",
+   "D": "Predict"
+  },
+  "answer": "A",
+  "explanation": "Control means changing or influencing behaviour. Removing the cartoons is an attempt to change how often fights happen."
+ },
+ {
+  "id": "PSY-CM101-01-014",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Expecting more fights on days when violent cartoons are shown illustrates which goal?",
+  "options": {
+   "A": "Describe",
+   "B": "Predict",
+   "C": "Explain",
+   "D": "Control"
+  },
+  "answer": "B",
+  "explanation": "Predicting means stating when a behaviour is likely to occur, based on what is known about its causes."
+ },
+ {
+  "id": "PSY-CM101-01-015",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "'Control' as a goal of psychology means:",
+  "options": {
+   "A": "Forcing people to obey psychologists",
+   "B": "Keeping people in laboratories",
+   "C": "Changing or influencing behaviour, for example through therapy or teaching",
+   "D": "Stopping all research on behaviour"
+  },
+  "answer": "C",
+  "explanation": "In psychology, control means changing or influencing behaviour for good, for example in therapy, teaching or behaviour modification."
+ },
+ {
+  "id": "PSY-CM101-01-016",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Psychological knowledge is based on empirical evidence, which means evidence gained from:",
+  "options": {
+   "A": "Personal opinion",
+   "B": "Religious authority",
+   "C": "Common sayings",
+   "D": "Direct observation and measurement"
+  },
+  "answer": "D",
+  "explanation": "Empirical evidence comes from direct observation and measurement using the scientific method. Opinion, authority and sayings are not empirical."
+ },
+ {
+  "id": "PSY-CM101-01-017",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Which of these is an example of pseudo-psychology?",
+  "options": {
+   "A": "Astrology",
+   "B": "Experimental psychology",
+   "C": "Developmental psychology",
+   "D": "Clinical psychology"
+  },
+  "answer": "A",
+  "explanation": "Astrology makes claims about personality and behaviour without scientific evidence, so it is pseudo-psychology. The others are real fields of psychology."
+ },
+ {
+  "id": "PSY-CM101-01-018",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "One reason for studying psychology is to:",
+  "options": {
+   "A": "Learn to read people's minds",
+   "B": "Evaluate common beliefs and misconceptions about behaviour scientifically",
+   "C": "Avoid studying evidence",
+   "D": "Replace medicine"
+  },
+  "answer": "B",
+  "explanation": "Psychology helps us test common beliefs about behaviour against evidence instead of relying on guesswork or hearsay."
+ },
+ {
+  "id": "PSY-CM101-01-019",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Early psychologists such as Wilhelm Wundt defined psychology as the scientific study of:",
+  "options": {
+   "A": "Observable behaviour only",
+   "B": "The unconscious",
+   "C": "Conscious experience",
+   "D": "Social groups"
+  },
+  "answer": "C",
+  "explanation": "Wundt defined psychology as the scientific study of conscious experience. Behaviourists later limited it to observable behaviour."
+ },
+ {
+  "id": "PSY-CM101-01-020",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Which statement about psychology and common sense is correct?",
+  "options": {
+   "A": "Psychology is the same as common sense",
+   "B": "Common sense is always right",
+   "C": "Psychology ignores everyday behaviour",
+   "D": "Psychology tests common-sense ideas against evidence"
+  },
+  "answer": "D",
+  "explanation": "Common sense can contradict itself ('birds of a feather flock together' vs 'opposites attract'). Psychology uses evidence to find out which ideas are true and when."
+ },
+ {
+  "id": "PSY-CM101-01-021",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "Do psychologists study animals?",
+  "options": {
+   "A": "Yes, for example much of what we know about learning came from studies of dogs, rats and pigeons",
+   "B": "No, psychology studies only humans",
+   "C": "No, animals have no behaviour",
+   "D": "Only animals, never humans"
+  },
+  "answer": "A",
+  "explanation": "Psychologists study animals as well as humans. Much of what is known about learning came from studies of dogs, rats and pigeons."
+ },
+ {
+  "id": "PSY-CM101-01-022",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "The modern definition of psychology includes:",
+  "options": {
+   "A": "Mental processes only",
+   "B": "Both behaviour and mental processes",
+   "C": "Observable behaviour only",
+   "D": "The soul only"
+  },
+  "answer": "B",
+  "explanation": "The modern definition combines both: observable behaviour and inner mental processes."
+ },
+ {
+  "id": "PSY-CM101-01-023",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "The goal of psychology that answers 'What is happening?' is:",
+  "options": {
+   "A": "Explain",
+   "B": "Predict",
+   "C": "Describe",
+   "D": "Control"
+  },
+  "answer": "C",
+  "explanation": "Description records what is happening. It is the first goal, on which explanation, prediction and control build."
+ },
+ {
+  "id": "PSY-CM101-01-024",
+  "topic": "1. Meaning, Aims and Goals of Psychology",
+  "question": "According to its full definition, behaviour and mental processes are affected by a person's:",
+  "options": {
+   "A": "Star sign",
+   "B": "Surname",
+   "C": "Blood group only",
+   "D": "Physical state, mental state and external environment"
+  },
+  "answer": "D",
+  "explanation": "Psychology studies how behaviour and mental processes are affected by an organism's physical state, mental state and external environment."
+ },
+ {
+  "id": "PSY-CM101-02-001",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Psychology has its roots mainly in:",
+  "options": {
+   "A": "Philosophy and physiology",
+   "B": "Astrology and religion",
+   "C": "Mathematics and accounting",
+   "D": "Chemistry and geology"
+  },
+  "answer": "A",
+  "explanation": "Psychology grew out of philosophy (questions about the mind) and physiology (studies of the nervous system)."
+ },
+ {
+  "id": "PSY-CM101-02-002",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Who is often called the originator of psychology and the first known writer of a systematic work on psychology?",
+  "options": {
+   "A": "Plato",
+   "B": "Aristotle",
+   "C": "Wilhelm Wundt",
+   "D": "Sigmund Freud"
+  },
+  "answer": "B",
+  "explanation": "Aristotle was the first to discuss fundamentally psychological issues such as sensation, memory and sleep, so he is often called the originator of psychology."
+ },
+ {
+  "id": "PSY-CM101-02-003",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Aristotle was born in:",
+  "options": {
+   "A": "1879",
+   "B": "1832",
+   "C": "384 BC",
+   "D": "1596"
+  },
+  "answer": "C",
+  "explanation": "Aristotle was born in 384 BC. 1879 is when Wundt opened his laboratory, 1832 is Wundt's birth year and 1596 is Descartes's."
+ },
+ {
+  "id": "PSY-CM101-02-004",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Aristotle was the student of:",
+  "options": {
+   "A": "Descartes",
+   "B": "Wundt",
+   "C": "John Locke",
+   "D": "Plato"
+  },
+  "answer": "D",
+  "explanation": "Aristotle was Plato's student. Descartes and Wundt lived many centuries later."
+ },
+ {
+  "id": "PSY-CM101-02-005",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Aristotle's book on psychological issues is:",
+  "options": {
+   "A": "On the Soul (De Anima)",
+   "B": "The Principles of Psychology",
+   "C": "Principles of Physiological Psychology",
+   "D": "On the Origin of Species"
+  },
+  "answer": "A",
+  "explanation": "Aristotle wrote On the Soul (De Anima). The Principles of Psychology is by William James, Principles of Physiological Psychology by Wundt and On the Origin of Species by Darwin."
+ },
+ {
+  "id": "PSY-CM101-02-006",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Aristotle used the word 'psyche' to refer to:",
+  "options": {
+   "A": "The brain",
+   "B": "The essence of life",
+   "C": "Behaviour",
+   "D": "The nervous system"
+  },
+  "answer": "B",
+  "explanation": "Aristotle used psyche for the essence of life. It is translated as soul or mind and is closely linked in meaning to 'breath'."
+ },
+ {
+  "id": "PSY-CM101-02-007",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Which topics did Aristotle discuss?",
+  "options": {
+   "A": "Classical conditioning",
+   "B": "The phi phenomenon",
+   "C": "Sensation, memory and sleep",
+   "D": "Reaction time"
+  },
+  "answer": "C",
+  "explanation": "Aristotle discussed sensation, memory, sleep and dreams, and stressed systematic observation. The other topics came much later."
+ },
+ {
+  "id": "PSY-CM101-02-008",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Plato is described as a dualist because he held that:",
+  "options": {
+   "A": "Mind and body are the same thing",
+   "B": "Only the body exists",
+   "C": "Only behaviour should be studied",
+   "D": "Mind and body are separate"
+  },
+  "answer": "D",
+  "explanation": "Dualism is the view that mind and body are separate, and Plato held this view."
+ },
+ {
+  "id": "PSY-CM101-02-009",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Which philosopher proposed the 'doctrine of innate ideas', that we are born with certain ideas?",
+  "options": {
+   "A": "René Descartes",
+   "B": "John Locke",
+   "C": "William James",
+   "D": "John B. Watson"
+  },
+  "answer": "A",
+  "explanation": "Descartes proposed the doctrine of innate ideas. Locke held the opposite view, that the mind starts as a blank slate."
+ },
+ {
+  "id": "PSY-CM101-02-010",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "René Descartes lived from:",
+  "options": {
+   "A": "1832 to 1920",
+   "B": "1596 to 1650",
+   "C": "1842 to 1910",
+   "D": "384 to 322 BC"
+  },
+  "answer": "B",
+  "explanation": "Descartes lived from 1596 to 1650. 1832 to 1920 are Wundt's dates and 1842 to 1910 are William James's."
+ },
+ {
+  "id": "PSY-CM101-02-011",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Under dualism, which can be studied scientifically?",
+  "options": {
+   "A": "The mind",
+   "B": "The soul",
+   "C": "The body",
+   "D": "Neither mind nor body"
+  },
+  "answer": "C",
+  "explanation": "Dualism holds that the body is physical and follows natural laws, so it can be studied scientifically. The mind is non-physical, so dualists argued it cannot."
+ },
+ {
+  "id": "PSY-CM101-02-012",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "John Locke described the mind at birth as:",
+  "options": {
+   "A": "Full of innate ideas",
+   "B": "A computer",
+   "C": "A structure of elements",
+   "D": "A tabula rasa (blank slate)"
+  },
+  "answer": "D",
+  "explanation": "Locke said the mind at birth is a tabula rasa, a blank slate, and all knowledge comes from experience. This view is called empiricism."
+ },
+ {
+  "id": "PSY-CM101-02-013",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "The view that all knowledge comes from experience is called:",
+  "options": {
+   "A": "Empiricism",
+   "B": "Structuralism",
+   "C": "Dualism",
+   "D": "Nativism"
+  },
+  "answer": "A",
+  "explanation": "Empiricism holds that knowledge comes from experience, as in Locke's tabula rasa. Nativism holds that some knowledge is inborn."
+ },
+ {
+  "id": "PSY-CM101-02-014",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "In which century did psychology begin to emerge as a science alongside studies of the nervous system?",
+  "options": {
+   "A": "5th century BC",
+   "B": "19th century",
+   "C": "14th century",
+   "D": "21st century"
+  },
+  "answer": "B",
+  "explanation": "Psychology emerged as a science in the 19th century, alongside physiological studies of the nervous system."
+ },
+ {
+  "id": "PSY-CM101-02-015",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Who founded psychophysics, the study of the link between physical stimuli and the sensations they produce?",
+  "options": {
+   "A": "Sigmund Freud",
+   "B": "Carl Rogers",
+   "C": "Gustav Fechner",
+   "D": "Ivan Pavlov"
+  },
+  "answer": "C",
+  "explanation": "Gustav Fechner founded psychophysics, showing that sensations could be measured."
+ },
+ {
+  "id": "PSY-CM101-02-016",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Hermann von Helmholtz is known in the history of psychology for:",
+  "options": {
+   "A": "Founding behaviourism",
+   "B": "Developing client-centred therapy",
+   "C": "Writing On the Origin of Species",
+   "D": "Measuring the speed of the nerve impulse"
+  },
+  "answer": "D",
+  "explanation": "Helmholtz measured the speed of the nerve impulse, showing that mental events could be measured."
+ },
+ {
+  "id": "PSY-CM101-02-017",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Who is called the father of experimental psychology?",
+  "options": {
+   "A": "Wilhelm Wundt",
+   "B": "William James",
+   "C": "G. Stanley Hall",
+   "D": "Aristotle"
+  },
+  "answer": "A",
+  "explanation": "Wilhelm Wundt, who opened the first psychology laboratory, is called the father of experimental psychology."
+ },
+ {
+  "id": "PSY-CM101-02-018",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "The first laboratory for the study of psychology was established in:",
+  "options": {
+   "A": "1890",
+   "B": "1879",
+   "C": "1913",
+   "D": "1859"
+  },
+  "answer": "B",
+  "explanation": "Wundt established the first psychology laboratory in 1879. 1890 is when James published his Principles, 1913 is when Watson founded behaviourism and 1859 is when Darwin published On the Origin of Species."
+ },
+ {
+  "id": "PSY-CM101-02-019",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Wundt's first psychology laboratory was at the University of:",
+  "options": {
+   "A": "Harvard, USA",
+   "B": "Vienna, Austria",
+   "C": "Leipzig, Germany",
+   "D": "Johns Hopkins, USA"
+  },
+  "answer": "C",
+  "explanation": "Wundt set up the first laboratory at the University of Leipzig in Germany."
+ },
+ {
+  "id": "PSY-CM101-02-020",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Many historians treat which event as the formal beginning of psychology as a science?",
+  "options": {
+   "A": "Freud's move to Vienna",
+   "B": "Darwin's voyage on the Beagle",
+   "C": "The founding of the APA",
+   "D": "Wundt's opening of his laboratory at Leipzig in 1879"
+  },
+  "answer": "D",
+  "explanation": "Wundt's laboratory at Leipzig in 1879 is widely treated as the formal beginning of scientific psychology."
+ },
+ {
+  "id": "PSY-CM101-02-021",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Wilhelm Wundt lived from:",
+  "options": {
+   "A": "1832 to 1920",
+   "B": "1856 to 1939",
+   "C": "1844 to 1924",
+   "D": "1867 to 1927"
+  },
+  "answer": "A",
+  "explanation": "Wundt lived from 1832 to 1920. 1856 to 1939 are Freud's dates, 1844 to 1924 Hall's and 1867 to 1927 Titchener's."
+ },
+ {
+  "id": "PSY-CM101-02-022",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "In 1874 Wundt published:",
+  "options": {
+   "A": "The Principles of Psychology",
+   "B": "Principles of Physiological Psychology",
+   "C": "Beyond Freedom and Dignity",
+   "D": "On the Soul"
+  },
+  "answer": "B",
+  "explanation": "Wundt published Principles of Physiological Psychology in 1874, linking physiology and psychology."
+ },
+ {
+  "id": "PSY-CM101-02-023",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Wundt's main method of studying conscious experience was:",
+  "options": {
+   "A": "Free association",
+   "B": "Dream interpretation",
+   "C": "Introspection",
+   "D": "Operant conditioning"
+  },
+  "answer": "C",
+  "explanation": "Wundt used introspection: careful, systematic self-observation of one's own conscious experience. Free association and dream interpretation are Freud's methods."
+ },
+ {
+  "id": "PSY-CM101-02-024",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Introspection means:",
+  "options": {
+   "A": "Observing animals in the wild",
+   "B": "Interpreting dreams",
+   "C": "Measuring nerve impulses",
+   "D": "Careful, systematic self-observation of one's own conscious experience"
+  },
+  "answer": "D",
+  "explanation": "Introspection is looking inward: trained observers carefully and systematically report their own conscious experience."
+ },
+ {
+  "id": "PSY-CM101-02-025",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Wundt measured how long it took a person to detect the sight and sound of a bell. He was measuring:",
+  "options": {
+   "A": "Reaction time",
+   "B": "Intelligence",
+   "C": "Personality",
+   "D": "Unconscious conflict"
+  },
+  "answer": "A",
+  "explanation": "Wundt studied simple mental processes such as reaction time, the time taken to respond to a stimulus."
+ },
+ {
+  "id": "PSY-CM101-02-026",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Wundt's work led to the first school of psychological thought, called:",
+  "options": {
+   "A": "Functionalism",
+   "B": "Structuralism",
+   "C": "Behaviourism",
+   "D": "Gestalt psychology"
+  },
+  "answer": "B",
+  "explanation": "Wundt's work gave rise to structuralism, the first school of thought in psychology."
+ },
+ {
+  "id": "PSY-CM101-02-027",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Wundt defined psychology as the scientific study of:",
+  "options": {
+   "A": "Observable behaviour",
+   "B": "Unconscious conflict",
+   "C": "Conscious experience",
+   "D": "Adaptation"
+  },
+  "answer": "C",
+  "explanation": "Wundt defined psychology as the scientific study of conscious experience."
+ },
+ {
+  "id": "PSY-CM101-02-028",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Wundt established the first psychological journal in:",
+  "options": {
+   "A": "1879",
+   "B": "1890",
+   "C": "1913",
+   "D": "1881"
+  },
+  "answer": "D",
+  "explanation": "Wundt established the first psychological journal in 1881, two years after opening his laboratory."
+ },
+ {
+  "id": "PSY-CM101-02-029",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Which of Wundt's students brought psychology to America?",
+  "options": {
+   "A": "G. Stanley Hall",
+   "B": "Sigmund Freud",
+   "C": "Max Wertheimer",
+   "D": "Ivan Pavlov"
+  },
+  "answer": "A",
+  "explanation": "G. Stanley Hall, one of Wundt's students, was vital in bringing psychology to America."
+ },
+ {
+  "id": "PSY-CM101-02-030",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "G. Stanley Hall started America's first psychology research laboratory in 1883 at:",
+  "options": {
+   "A": "Harvard University",
+   "B": "Johns Hopkins University",
+   "C": "University of Leipzig",
+   "D": "University of Vienna"
+  },
+  "answer": "B",
+  "explanation": "Hall started America's first psychology research laboratory at Johns Hopkins University in 1883."
+ },
+ {
+  "id": "PSY-CM101-02-031",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Who founded the American Psychological Association and became its first president?",
+  "options": {
+   "A": "William James",
+   "B": "B. F. Skinner",
+   "C": "G. Stanley Hall",
+   "D": "Carl Rogers"
+  },
+  "answer": "C",
+  "explanation": "G. Stanley Hall founded the APA and was its first president."
+ },
+ {
+  "id": "PSY-CM101-02-032",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Which is NOT a reason given for studying the history of psychology?",
+  "options": {
+   "A": "To make connections in a diverse field",
+   "B": "To critique our current thinking",
+   "C": "To understand ethical issues in research",
+   "D": "To prove that today's theories can never change"
+  },
+  "answer": "D",
+  "explanation": "Studying history helps us question whether today's ideas will be refined or replaced, so it does not prove theories can never change. The other three are reasons given."
+ },
+ {
+  "id": "PSY-CM101-02-033",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Psychology was not considered a separate area of study until the:",
+  "options": {
+   "A": "1870s",
+   "B": "1590s",
+   "C": "1950s",
+   "D": "1990s"
+  },
+  "answer": "A",
+  "explanation": "Psychology became a separate area of study in the 1870s, when the methods of science were applied to questions from philosophy and physiology."
+ },
+ {
+  "id": "PSY-CM101-02-034",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "Which of these were BOTH dualists?",
+  "options": {
+   "A": "Locke and Watson",
+   "B": "Plato and Descartes",
+   "C": "Skinner and Pavlov",
+   "D": "James and Hall"
+  },
+  "answer": "B",
+  "explanation": "Plato and Descartes both held that mind and body are separate."
+ },
+ {
+  "id": "PSY-CM101-02-035",
+  "topic": "2. Historical Roots of Psychology",
+  "question": "During the 17th century, which change affected how people understood the world?",
+  "options": {
+   "A": "Religion replaced science",
+   "B": "Philosophy was banned",
+   "C": "Science displaced religion as the main authority",
+   "D": "Psychology laboratories spread across Europe"
+  },
+  "answer": "C",
+  "explanation": "In the 17th century, science displaced religion as the main authority for understanding the world, and ideas about the mind grew out of empirical and rational philosophy."
+ },
+ {
+  "id": "PSY-CM101-03-001",
+  "topic": "3. Early Schools of Psychology",
+  "question": "A school of thought in psychology is:",
+  "options": {
+   "A": "A university department",
+   "B": "A type of laboratory",
+   "C": "A single experiment",
+   "D": "A group of psychologists who share the same assumptions, subject matter and methods"
+  },
+  "answer": "D",
+  "explanation": "A school of thought is a group of psychologists who share the same assumptions, subject matter and methods, such as the structuralists or the behaviourists."
+ },
+ {
+  "id": "PSY-CM101-03-002",
+  "topic": "3. Early Schools of Psychology",
+  "question": "The first major school of psychology was:",
+  "options": {
+   "A": "Structuralism",
+   "B": "Functionalism",
+   "C": "Behaviourism",
+   "D": "Humanism"
+  },
+  "answer": "A",
+  "explanation": "Structuralism, which grew from Wundt's work, was the first major school."
+ },
+ {
+  "id": "PSY-CM101-03-003",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Structuralism was led and named by Wundt's student:",
+  "options": {
+   "A": "William James",
+   "B": "Edward Bradford Titchener",
+   "C": "John B. Watson",
+   "D": "Max Wertheimer"
+  },
+  "answer": "B",
+  "explanation": "Titchener, Wundt's student, led structuralism and took it to America."
+ },
+ {
+  "id": "PSY-CM101-03-004",
+  "topic": "3. Early Schools of Psychology",
+  "question": "The aim of structuralism was to:",
+  "options": {
+   "A": "Study only observable behaviour",
+   "B": "Uncover unconscious conflicts",
+   "C": "Analyse consciousness into its basic elements",
+   "D": "Study how the mind helps us adapt"
+  },
+  "answer": "C",
+  "explanation": "Structuralists tried to break conscious experience into basic elements, such as sensations, feelings and images, and study how they combine."
+ },
+ {
+  "id": "PSY-CM101-03-005",
+  "topic": "3. Early Schools of Psychology",
+  "question": "The elements of consciousness studied by structuralists included:",
+  "options": {
+   "A": "Stimuli and responses",
+   "B": "The id, ego and superego",
+   "C": "Genes and hormones",
+   "D": "Sensations, feelings and images"
+  },
+  "answer": "D",
+  "explanation": "Structuralists studied sensations, feelings (emotions) and images as the building blocks of consciousness."
+ },
+ {
+  "id": "PSY-CM101-03-006",
+  "topic": "3. Early Schools of Psychology",
+  "question": "A major weakness of introspection was that:",
+  "options": {
+   "A": "It was private and subjective, so reports could not be checked",
+   "B": "It was too cheap",
+   "C": "It used animals",
+   "D": "It relied on brain scans"
+  },
+  "answer": "A",
+  "explanation": "Introspection depends on private self-reports. Two observers could report different things and nobody could check who was right."
+ },
+ {
+  "id": "PSY-CM101-03-007",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Functionalism became popular after William James published The Principles of Psychology in:",
+  "options": {
+   "A": "1879",
+   "B": "1890",
+   "C": "1913",
+   "D": "1859"
+  },
+  "answer": "B",
+  "explanation": "William James published The Principles of Psychology in 1890, which made functionalism popular."
+ },
+ {
+  "id": "PSY-CM101-03-008",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Functionalism focused on:",
+  "options": {
+   "A": "The structure of consciousness",
+   "B": "Observable behaviour only",
+   "C": "The function or purpose of consciousness and behaviour",
+   "D": "The whole being greater than its parts"
+  },
+  "answer": "C",
+  "explanation": "Functionalism asked what the mind is for: how and why it works, and how behaviour helps us adapt."
+ },
+ {
+  "id": "PSY-CM101-03-009",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Functionalism was heavily influenced by:",
+  "options": {
+   "A": "Freud's theory of the unconscious",
+   "B": "Pavlov's dogs",
+   "C": "Gestalt psychology",
+   "D": "Charles Darwin's theory of natural selection"
+  },
+  "answer": "D",
+  "explanation": "Functionalists applied Darwin's idea of natural selection, asking how consciousness helps humans survive and adapt."
+ },
+ {
+  "id": "PSY-CM101-03-010",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Who founded functionalism?",
+  "options": {
+   "A": "William James",
+   "B": "Wilhelm Wundt",
+   "C": "Sigmund Freud",
+   "D": "Kurt Koffka"
+  },
+  "answer": "A",
+  "explanation": "William James founded functionalism. Wundt's work led to structuralism."
+ },
+ {
+  "id": "PSY-CM101-03-011",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Which question best captures functionalism?",
+  "options": {
+   "A": "What is the mind made of?",
+   "B": "What is the mind for?",
+   "C": "What unconscious wishes drive behaviour?",
+   "D": "Which stimulus causes which response?"
+  },
+  "answer": "B",
+  "explanation": "Functionalism asks what the mind is for. 'What is the mind made of?' is the structuralist question."
+ },
+ {
+  "id": "PSY-CM101-03-012",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Compared with structuralism, functionalism:",
+  "options": {
+   "A": "Stayed only in the laboratory",
+   "B": "Studied only sensation",
+   "C": "Applied psychology to practical settings such as education and mental testing",
+   "D": "Rejected Darwin"
+  },
+  "answer": "C",
+  "explanation": "Functionalism broadened psychology into practical areas such as mental testing, education and adolescent development."
+ },
+ {
+  "id": "PSY-CM101-03-013",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Structuralists focused their work in:",
+  "options": {
+   "A": "Schools and factories",
+   "B": "Mental hospitals",
+   "C": "Animal training",
+   "D": "The laboratory, on sensation and perception"
+  },
+  "answer": "D",
+  "explanation": "Structuralists worked in the laboratory, mainly on sensation and perception."
+ },
+ {
+  "id": "PSY-CM101-03-014",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Gestalt psychology was founded by:",
+  "options": {
+   "A": "Max Wertheimer",
+   "B": "John B. Watson",
+   "C": "Edward Titchener",
+   "D": "Carl Rogers"
+  },
+  "answer": "A",
+  "explanation": "Max Wertheimer founded Gestalt psychology, with Wolfgang Köhler and Kurt Koffka."
+ },
+ {
+  "id": "PSY-CM101-03-015",
+  "topic": "3. Early Schools of Psychology",
+  "question": "The German word 'Gestalt' means:",
+  "options": {
+   "A": "Structure",
+   "B": "Whole, form or pattern",
+   "C": "Behaviour",
+   "D": "Soul"
+  },
+  "answer": "B",
+  "explanation": "Gestalt means whole, form or pattern, reflecting the school's focus on whole experiences."
+ },
+ {
+  "id": "PSY-CM101-03-016",
+  "topic": "3. Early Schools of Psychology",
+  "question": "The central idea of Gestalt psychology is that:",
+  "options": {
+   "A": "Only behaviour can be studied",
+   "B": "Behaviour is driven by the unconscious",
+   "C": "The whole is different from (greater than) the sum of its parts",
+   "D": "Consciousness is made of elements"
+  },
+  "answer": "C",
+  "explanation": "Gestalt psychologists argued that we perceive whole patterns, and the whole is greater than the sum of its parts."
+ },
+ {
+  "id": "PSY-CM101-03-017",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Gestalt psychology arose mainly as a reaction against:",
+  "options": {
+   "A": "Humanism",
+   "B": "Cognitive psychology",
+   "C": "Evolutionary psychology",
+   "D": "Structuralism"
+  },
+  "answer": "D",
+  "explanation": "Structuralism broke experience into pieces. Gestalt psychologists argued that experience should be studied as a whole."
+ },
+ {
+  "id": "PSY-CM101-03-018",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Which of these was a Gestalt psychologist?",
+  "options": {
+   "A": "Wolfgang Köhler",
+   "B": "B. F. Skinner",
+   "C": "William James",
+   "D": "G. Stanley Hall"
+  },
+  "answer": "A",
+  "explanation": "Wolfgang Köhler, with Wertheimer and Koffka, was a founder of Gestalt psychology."
+ },
+ {
+  "id": "PSY-CM101-03-019",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Seeing smooth movement in a film made of still pictures is an example studied by Gestalt psychologists, known as:",
+  "options": {
+   "A": "Classical conditioning",
+   "B": "The phi phenomenon",
+   "C": "Free association",
+   "D": "Introspection"
+  },
+  "answer": "B",
+  "explanation": "The phi phenomenon is apparent movement seen in a series of still images. Wertheimer studied it."
+ },
+ {
+  "id": "PSY-CM101-03-020",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Gestalt psychologists mainly studied:",
+  "options": {
+   "A": "Mental illness",
+   "B": "Reaction time only",
+   "C": "Perception and problem-solving",
+   "D": "Unconscious conflicts"
+  },
+  "answer": "C",
+  "explanation": "Gestalt psychology focused on perception and on problem-solving through insight."
+ },
+ {
+  "id": "PSY-CM101-03-021",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Behaviourism was founded by:",
+  "options": {
+   "A": "B. F. Skinner",
+   "B": "Ivan Pavlov",
+   "C": "Sigmund Freud",
+   "D": "John B. Watson"
+  },
+  "answer": "D",
+  "explanation": "John B. Watson founded behaviourism in 1913. Pavlov and Skinner are key figures associated with it."
+ },
+ {
+  "id": "PSY-CM101-03-022",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Behaviourism was founded in:",
+  "options": {
+   "A": "1913",
+   "B": "1879",
+   "C": "1890",
+   "D": "1859"
+  },
+  "answer": "A",
+  "explanation": "Watson founded behaviourism in 1913."
+ },
+ {
+  "id": "PSY-CM101-03-023",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Behaviourists argued that psychology should study:",
+  "options": {
+   "A": "Consciousness through introspection",
+   "B": "Only observable behaviour",
+   "C": "The unconscious",
+   "D": "The soul"
+  },
+  "answer": "B",
+  "explanation": "Behaviourists said consciousness is private and cannot be objectively verified, so psychology should study only observable behaviour."
+ },
+ {
+  "id": "PSY-CM101-03-024",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Why did behaviourists reject the study of consciousness?",
+  "options": {
+   "A": "Because it was too easy to study",
+   "B": "Because Freud had already explained it",
+   "C": "Because consciousness is private and cannot be objectively verified",
+   "D": "Because it only exists in animals"
+  },
+  "answer": "C",
+  "explanation": "Conscious experiences are private events that others cannot check, so behaviourists said they could not be studied scientifically."
+ },
+ {
+  "id": "PSY-CM101-03-025",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Behaviourism is also called S–R psychology. 'S–R' stands for:",
+  "options": {
+   "A": "Structure–reaction",
+   "B": "Sensation–reason",
+   "C": "Self–reality",
+   "D": "Stimulus–response"
+  },
+  "answer": "D",
+  "explanation": "S–R stands for stimulus and response. Behaviourists explained behaviour as responses to stimuli in the environment."
+ },
+ {
+  "id": "PSY-CM101-03-026",
+  "topic": "3. Early Schools of Psychology",
+  "question": "In behaviourism, a stimulus is:",
+  "options": {
+   "A": "Any detectable input from the environment",
+   "B": "An unconscious wish",
+   "C": "A personality trait",
+   "D": "A gene"
+  },
+  "answer": "A",
+  "explanation": "A stimulus is any detectable input from the environment, such as a sound or a light."
+ },
+ {
+  "id": "PSY-CM101-03-027",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Ivan Pavlov is known for discovering:",
+  "options": {
+   "A": "Operant conditioning",
+   "B": "Classical conditioning",
+   "C": "Psychoanalysis",
+   "D": "The phi phenomenon"
+  },
+  "answer": "B",
+  "explanation": "Pavlov, a Russian physiologist, discovered classical conditioning with dogs. Skinner developed operant conditioning."
+ },
+ {
+  "id": "PSY-CM101-03-028",
+  "topic": "3. Early Schools of Psychology",
+  "question": "B. F. Skinner showed that organisms tend to:",
+  "options": {
+   "A": "Repeat responses that lead to negative outcomes",
+   "B": "Behave randomly",
+   "C": "Repeat responses that lead to positive outcomes",
+   "D": "Act only on unconscious wishes"
+  },
+  "answer": "C",
+  "explanation": "Skinner's principle is that responses followed by positive outcomes (reinforcement) are repeated, and those followed by negative outcomes are not."
+ },
+ {
+  "id": "PSY-CM101-03-029",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Skinner used which animals in his studies?",
+  "options": {
+   "A": "Dogs and cats",
+   "B": "Monkeys and apes",
+   "C": "Snakes and frogs",
+   "D": "Rats and pigeons"
+  },
+  "answer": "D",
+  "explanation": "Skinner controlled the behaviour of rats and pigeons with remarkable consistency. Pavlov used dogs."
+ },
+ {
+  "id": "PSY-CM101-03-030",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Skinner's principle of reinforcement became the foundation of:",
+  "options": {
+   "A": "Behaviour modification",
+   "B": "Psychoanalysis",
+   "C": "Introspection",
+   "D": "Gestalt therapy"
+  },
+  "answer": "A",
+  "explanation": "Behaviour modification, used in schools, prisons, factories and hospitals, is based on Skinner's principle of reinforcement."
+ },
+ {
+  "id": "PSY-CM101-03-031",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Skinner's book that sparked debate on free will and determinism is:",
+  "options": {
+   "A": "The Principles of Psychology",
+   "B": "Beyond Freedom and Dignity",
+   "C": "On the Origin of Species",
+   "D": "On the Soul"
+  },
+  "answer": "B",
+  "explanation": "In Beyond Freedom and Dignity, Skinner argued that behaviour is determined by the environment, which sparked the free will versus determinism debate."
+ },
+ {
+  "id": "PSY-CM101-03-032",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Behaviourism gained greater influence in the 1950s through the work of:",
+  "options": {
+   "A": "Wilhelm Wundt",
+   "B": "Edward Titchener",
+   "C": "B. F. Skinner",
+   "D": "Max Wertheimer"
+  },
+  "answer": "C",
+  "explanation": "Behaviourism gained greater influence in the 1950s through Skinner's work."
+ },
+ {
+  "id": "PSY-CM101-03-033",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Psychoanalysis was founded by:",
+  "options": {
+   "A": "Carl Rogers",
+   "B": "John B. Watson",
+   "C": "William James",
+   "D": "Sigmund Freud"
+  },
+  "answer": "D",
+  "explanation": "Sigmund Freud, an Austrian doctor in Vienna, founded psychoanalysis."
+ },
+ {
+  "id": "PSY-CM101-03-034",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Freud sought the causes of behaviour in the:",
+  "options": {
+   "A": "Unconscious",
+   "B": "Environment only",
+   "C": "Elements of consciousness",
+   "D": "Genes only"
+  },
+  "answer": "A",
+  "explanation": "Freud looked for causes of behaviour that are unconscious, hidden from a person's awareness."
+ },
+ {
+  "id": "PSY-CM101-03-035",
+  "topic": "3. Early Schools of Psychology",
+  "question": "According to Freud, glimpses of the unconscious can be seen in:",
+  "options": {
+   "A": "Reaction times",
+   "B": "Dreams and slips of the tongue",
+   "C": "Nerve impulse speed",
+   "D": "Rats' lever presses"
+  },
+  "answer": "B",
+  "explanation": "Freud believed the unconscious shows itself in dreams, memory blocks, slips of the tongue and humour."
+ },
+ {
+  "id": "PSY-CM101-03-036",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Which techniques did Freud develop to explore the unconscious?",
+  "options": {
+   "A": "Introspection and reaction time",
+   "B": "Classical and operant conditioning",
+   "C": "Free association and dream interpretation",
+   "D": "Twin and adoption studies"
+  },
+  "answer": "C",
+  "explanation": "Freud developed free association and dream interpretation. Introspection was Wundt's method; conditioning belongs to behaviourism."
+ },
+ {
+  "id": "PSY-CM101-03-037",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Psychoanalysis emphasised the role of which factor in shaping behaviour and personality?",
+  "options": {
+   "A": "Rewards and punishments",
+   "B": "Self-actualisation",
+   "C": "Natural selection",
+   "D": "Unconscious conflicts"
+  },
+  "answer": "D",
+  "explanation": "Psychoanalysis holds that unconscious conflicts shape behaviour and personality, and can lead to psychological disorders when extreme."
+ },
+ {
+  "id": "PSY-CM101-03-038",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Freud described the parts of personality as:",
+  "options": {
+   "A": "Id, ego and superego",
+   "B": "Stimulus, response and reinforcement",
+   "C": "Sensation, feeling and image",
+   "D": "Describe, explain and predict"
+  },
+  "answer": "A",
+  "explanation": "Freud described personality as the id (basic drives), ego (reality) and superego (conscience)."
+ },
+ {
+  "id": "PSY-CM101-03-039",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Sigmund Freud was a:",
+  "options": {
+   "A": "Philosopher in ancient Greece",
+   "B": "Physician (medical doctor) in Vienna",
+   "C": "Physiologist in Russia",
+   "D": "Professor at Johns Hopkins"
+  },
+  "answer": "B",
+  "explanation": "Freud was an Austrian physician who worked in Vienna. Pavlov was the Russian physiologist."
+ },
+ {
+  "id": "PSY-CM101-03-040",
+  "topic": "3. Early Schools of Psychology",
+  "question": "A common criticism of psychoanalysis is that:",
+  "options": {
+   "A": "It studied only rats",
+   "B": "It ignored the unconscious",
+   "C": "Many of its ideas are hard to test scientifically",
+   "D": "It used only introspection"
+  },
+  "answer": "C",
+  "explanation": "Psychoanalysis grew from clinical work with patients, and many of its ideas, such as unconscious conflicts, are hard to test scientifically."
+ },
+ {
+  "id": "PSY-CM101-03-041",
+  "topic": "3. Early Schools of Psychology",
+  "question": "Which pairing of school and founder is correct?",
+  "options": {
+   "A": "Functionalism: Wilhelm Wundt",
+   "B": "Gestalt: Sigmund Freud",
+   "C": "Psychoanalysis: William James",
+   "D": "Behaviourism: John B. Watson"
+  },
+  "answer": "D",
+  "explanation": "Watson founded behaviourism. Functionalism was James's, Gestalt was Wertheimer's and psychoanalysis was Freud's."
+ },
+ {
+  "id": "PSY-CM101-04-001",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "A perspective (approach) in psychology:",
+  "options": {
+   "A": "Decides which questions a psychologist asks and what explanation he or she looks for",
+   "B": "Is a type of laboratory equipment",
+   "C": "Is a mental illness",
+   "D": "Is the same as a research method"
+  },
+  "answer": "A",
+  "explanation": "A perspective is a way of looking at behaviour. It shapes the questions asked and the kind of explanation sought."
+ },
+ {
+  "id": "PSY-CM101-04-002",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Using ideas from several perspectives together is called an:",
+  "options": {
+   "A": "Introspective approach",
+   "B": "Eclectic approach",
+   "C": "Archival approach",
+   "D": "Dualist approach"
+  },
+  "answer": "B",
+  "explanation": "Most psychologists today combine perspectives, which is called an eclectic approach."
+ },
+ {
+  "id": "PSY-CM101-04-003",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "The humanistic perspective emphasises:",
+  "options": {
+   "A": "Unconscious conflicts",
+   "B": "Stimulus–response links",
+   "C": "Each person's unique potential for growth and self-direction",
+   "D": "Brain chemistry"
+  },
+  "answer": "C",
+  "explanation": "Humanistic psychology stresses each person's unique potential for psychological growth, free will and choice."
+ },
+ {
+  "id": "PSY-CM101-04-004",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "The major advocates of the humanistic perspective were:",
+  "options": {
+   "A": "Pavlov and Skinner",
+   "B": "Wundt and Titchener",
+   "C": "Wertheimer and Köhler",
+   "D": "Carl Rogers and Abraham Maslow"
+  },
+  "answer": "D",
+  "explanation": "Carl Rogers and Abraham Maslow championed humanistic psychology."
+ },
+ {
+  "id": "PSY-CM101-04-005",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Humanism arose as a direct reaction against:",
+  "options": {
+   "A": "Psychoanalysis and behaviourism, which it saw as stripping humans of free will",
+   "B": "Gestalt psychology",
+   "C": "Cognitive psychology",
+   "D": "The evolutionary perspective"
+  },
+  "answer": "A",
+  "explanation": "Humanists objected that psychoanalysis (the unconscious) and behaviourism (the environment) left no room for free will."
+ },
+ {
+  "id": "PSY-CM101-04-006",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Humanistic psychology is often called the:",
+  "options": {
+   "A": "First school of psychology",
+   "B": "Third force in psychology",
+   "C": "Cognitive revolution",
+   "D": "Psychology of the unconscious"
+  },
+  "answer": "B",
+  "explanation": "Coming after psychoanalysis and behaviourism, humanism is often called the third force in psychology."
+ },
+ {
+  "id": "PSY-CM101-04-007",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "According to Rogers and Maslow, human behaviour is shaped by a person's:",
+  "options": {
+   "A": "Conditioned reflexes",
+   "B": "Id",
+   "C": "Self-concept",
+   "D": "Genes alone"
+  },
+  "answer": "C",
+  "explanation": "Both believed behaviour is shaped by the self-concept, which seeks to grow, and that problems arise when this growth is blocked."
+ },
+ {
+  "id": "PSY-CM101-04-008",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "At the top of Maslow's hierarchy of needs is:",
+  "options": {
+   "A": "Hunger",
+   "B": "Safety",
+   "C": "Reinforcement",
+   "D": "Self-actualisation"
+  },
+  "answer": "D",
+  "explanation": "Self-actualisation, fulfilling one's full potential, is at the top of Maslow's hierarchy of needs."
+ },
+ {
+  "id": "PSY-CM101-04-009",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Client-centred (person-centred) therapy was developed by:",
+  "options": {
+   "A": "Carl Rogers",
+   "B": "Sigmund Freud",
+   "C": "B. F. Skinner",
+   "D": "Abraham Maslow"
+  },
+  "answer": "A",
+  "explanation": "Carl Rogers developed client-centred therapy. Maslow is known for the hierarchy of needs."
+ },
+ {
+  "id": "PSY-CM101-04-010",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Which concepts are central to the humanistic perspective?",
+  "options": {
+   "A": "Determinism and reinforcement",
+   "B": "Free will, self-determination and choice",
+   "C": "Natural selection and genes",
+   "D": "The id and superego"
+  },
+  "answer": "B",
+  "explanation": "Humanists see free will, self-determination and choice as central to psychological growth."
+ },
+ {
+  "id": "PSY-CM101-04-011",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "The cognitive perspective holds that behaviour is performed because of:",
+  "options": {
+   "A": "Unconscious conflicts",
+   "B": "Rewards only",
+   "C": "Ideas and thoughts",
+   "D": "Hormones only"
+  },
+  "answer": "C",
+  "explanation": "The cognitive perspective says how we think shapes how we act."
+ },
+ {
+  "id": "PSY-CM101-04-012",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "The cognitive perspective focuses on processes such as:",
+  "options": {
+   "A": "Free association and dreams",
+   "B": "Natural selection and inheritance",
+   "C": "Attraction and aggression",
+   "D": "Perception, memory and thinking"
+  },
+  "answer": "D",
+  "explanation": "Cognitive psychology studies mental processes such as perception, memory, thinking, problem-solving and language."
+ },
+ {
+  "id": "PSY-CM101-04-013",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Cognitive psychologists often compare the mind to a:",
+  "options": {
+   "A": "Computer",
+   "B": "Blank slate",
+   "C": "Machine that only reacts to rewards",
+   "D": "Steam engine driven by the unconscious"
+  },
+  "answer": "A",
+  "explanation": "Cognitive psychologists often compare the mind to a computer: information is taken in, processed, stored and retrieved."
+ },
+ {
+  "id": "PSY-CM101-04-014",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "The growth of the cognitive perspective in the 1950s and 1960s is known as the:",
+  "options": {
+   "A": "Renaissance",
+   "B": "Cognitive revolution",
+   "C": "Third force",
+   "D": "Gestalt movement"
+  },
+  "answer": "B",
+  "explanation": "The rise of cognitive psychology in the 1950s and 1960s is called the cognitive revolution."
+ },
+ {
+  "id": "PSY-CM101-04-015",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Which perspective studies how the brain, hormones and genes affect behaviour?",
+  "options": {
+   "A": "Humanistic",
+   "B": "Social",
+   "C": "Biological (biopsychological)",
+   "D": "Psychodynamic"
+  },
+  "answer": "C",
+  "explanation": "The biological perspective studies how biological factors such as the brain, nervous system, hormones and genes affect behaviour and mental processes."
+ },
+ {
+  "id": "PSY-CM101-04-016",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "The study of how drugs affect behaviour, which comes from the biological perspective, is called:",
+  "options": {
+   "A": "Psychophysics",
+   "B": "Psychoanalysis",
+   "C": "Phrenology",
+   "D": "Psychopharmacology"
+  },
+  "answer": "D",
+  "explanation": "Psychopharmacology studies the effects of drugs on behaviour and mental processes."
+ },
+ {
+  "id": "PSY-CM101-04-017",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "The evolutionary perspective explains behaviour using:",
+  "options": {
+   "A": "The principles of evolution and natural selection",
+   "B": "Introspection",
+   "C": "Unconscious conflict",
+   "D": "Self-actualisation"
+  },
+  "answer": "A",
+  "explanation": "The evolutionary perspective explains many behaviours as having helped our ancestors survive and reproduce."
+ },
+ {
+  "id": "PSY-CM101-04-018",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Charles Darwin published On the Origin of Species by Means of Natural Selection in:",
+  "options": {
+   "A": "1879",
+   "B": "1859",
+   "C": "1890",
+   "D": "1913"
+  },
+  "answer": "B",
+  "explanation": "Darwin published On the Origin of Species in 1859."
+ },
+ {
+  "id": "PSY-CM101-04-019",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Darwin formed his theory of natural selection by observing animals during his voyage on the:",
+  "options": {
+   "A": "Titanic",
+   "B": "Mayflower",
+   "C": "Beagle",
+   "D": "Victoria"
+  },
+  "answer": "C",
+  "explanation": "Darwin developed his ideas while travelling on HMS Beagle, described in The Voyage of the Beagle."
+ },
+ {
+  "id": "PSY-CM101-04-020",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Natural selection is the process whereby organisms:",
+  "options": {
+   "A": "Choose their own genes",
+   "B": "Learn by reinforcement",
+   "C": "Develop a self-concept",
+   "D": "Better adapted to their environment tend to survive and produce more offspring"
+  },
+  "answer": "D",
+  "explanation": "Natural selection means organisms better adapted to their environment are more likely to survive and reproduce."
+ },
+ {
+  "id": "PSY-CM101-04-021",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Which of these is one of the four main components of natural selection?",
+  "options": {
+   "A": "Variation",
+   "B": "Introspection",
+   "C": "Reinforcement",
+   "D": "Debriefing"
+  },
+  "answer": "A",
+  "explanation": "The four components are variation, inheritance, a high rate of population growth, and differential survival and reproduction."
+ },
+ {
+  "id": "PSY-CM101-04-022",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Which of the following is NOT one of the four components of natural selection?",
+  "options": {
+   "A": "Inheritance",
+   "B": "Self-actualisation",
+   "C": "High rate of population growth",
+   "D": "Differential survival and reproduction"
+  },
+  "answer": "B",
+  "explanation": "Self-actualisation is a humanistic idea from Maslow. The others are components of natural selection."
+ },
+ {
+  "id": "PSY-CM101-04-023",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "According to Darwin's theory, evolutionary change is:",
+  "options": {
+   "A": "Sudden and fast",
+   "B": "Impossible",
+   "C": "Gradual and slow",
+   "D": "Decided by the organism"
+  },
+  "answer": "C",
+  "explanation": "Darwin's theory holds that species change over time, gradually and slowly, and that all organisms share common ancestors."
+ },
+ {
+  "id": "PSY-CM101-04-024",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "An evolutionary psychologist explains our quick fear of snakes by saying:",
+  "options": {
+   "A": "We were punished for touching snakes",
+   "B": "Snakes symbolise unconscious wishes",
+   "C": "We think snakes are beautiful",
+   "D": "Ancestors who feared snakes were more likely to survive and pass on their genes"
+  },
+  "answer": "D",
+  "explanation": "The evolutionary perspective explains such fears as adaptations that helped our ancestors survive."
+ },
+ {
+  "id": "PSY-CM101-04-025",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "The social psychological perspective focuses on:",
+  "options": {
+   "A": "Interpersonal behaviour and the role of social forces",
+   "B": "The structure of consciousness",
+   "C": "Brain chemistry",
+   "D": "Reaction time"
+  },
+  "answer": "A",
+  "explanation": "Social psychology studies how social forces govern behaviour, through topics such as attitudes, prejudice, conformity and group behaviour."
+ },
+ {
+  "id": "PSY-CM101-04-026",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Which topic belongs to the social psychological perspective?",
+  "options": {
+   "A": "Neurotransmitters",
+   "B": "Conformity",
+   "C": "Introspection",
+   "D": "Natural selection"
+  },
+  "answer": "B",
+  "explanation": "Conformity is a classic social psychology topic, along with attitudes, prejudice, attraction, aggression and behaviour in groups."
+ },
+ {
+  "id": "PSY-CM101-04-027",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "The socio-cultural perspective adds the influence of:",
+  "options": {
+   "A": "Genes only",
+   "B": "Rats and pigeons",
+   "C": "Culture, such as values, customs and language",
+   "D": "The id"
+  },
+  "answer": "C",
+  "explanation": "The socio-cultural perspective looks at how culture shapes behaviour."
+ },
+ {
+  "id": "PSY-CM101-04-028",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "A psychologist says a student is aggressive because aggression was rewarded in the past. This is the:",
+  "options": {
+   "A": "Humanistic perspective",
+   "B": "Evolutionary perspective",
+   "C": "Biological perspective",
+   "D": "Behavioural perspective"
+  },
+  "answer": "D",
+  "explanation": "Explaining behaviour by past rewards is the behavioural perspective."
+ },
+ {
+  "id": "PSY-CM101-04-029",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "A psychologist says a student is aggressive because he sees the exam as a threat. This is the:",
+  "options": {
+   "A": "Cognitive perspective",
+   "B": "Behavioural perspective",
+   "C": "Psychodynamic perspective",
+   "D": "Biological perspective"
+  },
+  "answer": "A",
+  "explanation": "Explaining behaviour by how a person interprets or thinks about a situation is the cognitive perspective."
+ },
+ {
+  "id": "PSY-CM101-04-030",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "A psychologist says aggression is linked to stress hormones and brain activity. This is the:",
+  "options": {
+   "A": "Humanistic perspective",
+   "B": "Biological perspective",
+   "C": "Social perspective",
+   "D": "Cognitive perspective"
+  },
+  "answer": "B",
+  "explanation": "Explaining behaviour through hormones and brain activity is the biological perspective."
+ },
+ {
+  "id": "PSY-CM101-04-031",
+  "topic": "4. Modern Perspectives in Psychology",
+  "question": "Which perspective currently exerts a strong influence in psychology, focusing on thought processes?",
+  "options": {
+   "A": "Structuralist",
+   "B": "Introspective",
+   "C": "Cognitive",
+   "D": "Phrenological"
+  },
+  "answer": "C",
+  "explanation": "The cognitive perspective currently exerts a strong influence in psychology."
+ },
+ {
+  "id": "PSY-CM101-05-001",
+  "topic": "5. Fields of Psychology",
+  "question": "Research that seeks knowledge for its own sake is called:",
+  "options": {
+   "A": "Applied research",
+   "B": "Clinical research",
+   "C": "Archival research",
+   "D": "Basic (pure) research"
+  },
+  "answer": "D",
+  "explanation": "Basic research seeks to understand how behaviour works, for its own sake. Applied research solves practical problems."
+ },
+ {
+  "id": "PSY-CM101-05-002",
+  "topic": "5. Fields of Psychology",
+  "question": "Applied research in psychology aims to:",
+  "options": {
+   "A": "Solve practical problems",
+   "B": "Seek knowledge only for its own sake",
+   "C": "Avoid real-life settings",
+   "D": "Study only the soul"
+  },
+  "answer": "A",
+  "explanation": "Applied research uses psychological knowledge to solve practical problems in hospitals, schools, workplaces and courts."
+ },
+ {
+  "id": "PSY-CM101-05-003",
+  "topic": "5. Fields of Psychology",
+  "question": "Which field assesses, diagnoses and treats psychological disorders?",
+  "options": {
+   "A": "Educational psychology",
+   "B": "Clinical psychology",
+   "C": "Industrial psychology",
+   "D": "Experimental psychology"
+  },
+  "answer": "B",
+  "explanation": "Clinical psychology assesses, diagnoses and treats psychological disorders such as depression and anxiety."
+ },
+ {
+  "id": "PSY-CM101-05-004",
+  "topic": "5. Fields of Psychology",
+  "question": "Which field helps people with everyday adjustment problems such as career choice and relationships?",
+  "options": {
+   "A": "Forensic psychology",
+   "B": "Biological psychology",
+   "C": "Counselling psychology",
+   "D": "Experimental psychology"
+  },
+  "answer": "C",
+  "explanation": "Counselling psychology helps people with normal adjustment problems of everyday life."
+ },
+ {
+  "id": "PSY-CM101-05-005",
+  "topic": "5. Fields of Psychology",
+  "question": "Developmental psychology studies:",
+  "options": {
+   "A": "Behaviour in the workplace",
+   "B": "The legal system",
+   "C": "Buying decisions",
+   "D": "Changes in behaviour and mental processes across the lifespan"
+  },
+  "answer": "D",
+  "explanation": "Developmental psychology studies changes from conception through childhood and adolescence to old age."
+ },
+ {
+  "id": "PSY-CM101-05-006",
+  "topic": "5. Fields of Psychology",
+  "question": "Which field studies how people learn and are taught?",
+  "options": {
+   "A": "Educational psychology",
+   "B": "Clinical psychology",
+   "C": "Forensic psychology",
+   "D": "Health psychology"
+  },
+  "answer": "A",
+  "explanation": "Educational psychology studies learning and teaching and how to improve them."
+ },
+ {
+  "id": "PSY-CM101-05-007",
+  "topic": "5. Fields of Psychology",
+  "question": "Industrial and organisational (I/O) psychology studies:",
+  "options": {
+   "A": "Behaviour in sport",
+   "B": "Behaviour in the workplace",
+   "C": "Mental illness in hospitals",
+   "D": "Brain structure"
+  },
+  "answer": "B",
+  "explanation": "I/O psychology studies the workplace: recruitment and selection, training, motivation, job satisfaction, leadership and productivity."
+ },
+ {
+  "id": "PSY-CM101-05-008",
+  "topic": "5. Fields of Psychology",
+  "question": "A psychologist designing a staff recruitment test for a bank works in:",
+  "options": {
+   "A": "Clinical psychology",
+   "B": "Developmental psychology",
+   "C": "Industrial and organisational psychology",
+   "D": "Sport psychology"
+  },
+  "answer": "C",
+  "explanation": "Recruitment and selection of staff is a core part of industrial and organisational psychology."
+ },
+ {
+  "id": "PSY-CM101-05-009",
+  "topic": "5. Fields of Psychology",
+  "question": "Social psychology studies:",
+  "options": {
+   "A": "How the brain is structured",
+   "B": "How children grow physically",
+   "C": "How drugs affect the body",
+   "D": "How people think about, influence and relate to one another"
+  },
+  "answer": "D",
+  "explanation": "Social psychology studies attitudes, conformity, prejudice and group behaviour: how people influence one another."
+ },
+ {
+  "id": "PSY-CM101-05-010",
+  "topic": "5. Fields of Psychology",
+  "question": "Which field uses experiments to study basic processes such as sensation, perception, learning and memory?",
+  "options": {
+   "A": "Experimental psychology",
+   "B": "Counselling psychology",
+   "C": "Forensic psychology",
+   "D": "Consumer psychology"
+  },
+  "answer": "A",
+  "explanation": "Experimental psychology uses experiments to study basic psychological processes."
+ },
+ {
+  "id": "PSY-CM101-05-011",
+  "topic": "5. Fields of Psychology",
+  "question": "Forensic psychology applies psychology to:",
+  "options": {
+   "A": "Sport and exercise",
+   "B": "The legal and criminal justice system",
+   "C": "Schools",
+   "D": "Advertising"
+  },
+  "answer": "B",
+  "explanation": "Forensic psychology works with courts, prisons, police and offenders."
+ },
+ {
+  "id": "PSY-CM101-05-012",
+  "topic": "5. Fields of Psychology",
+  "question": "Health psychology studies:",
+  "options": {
+   "A": "How people buy goods",
+   "B": "How the environment affects noise",
+   "C": "How behaviour and mental processes affect physical health and illness",
+   "D": "How children learn to read"
+  },
+  "answer": "C",
+  "explanation": "Health psychology looks at how factors such as stress, smoking and diet affect physical health."
+ },
+ {
+  "id": "PSY-CM101-05-013",
+  "topic": "5. Fields of Psychology",
+  "question": "Which field studies how individuals differ in their characteristic patterns of thinking, feeling and behaving?",
+  "options": {
+   "A": "Environmental psychology",
+   "B": "Sport psychology",
+   "C": "School psychology",
+   "D": "Personality psychology"
+  },
+  "answer": "D",
+  "explanation": "Personality psychology studies individual differences in characteristic patterns of thinking, feeling and behaving."
+ },
+ {
+  "id": "PSY-CM101-05-014",
+  "topic": "5. Fields of Psychology",
+  "question": "Which field studies how noise, crowding and buildings affect behaviour?",
+  "options": {
+   "A": "Environmental psychology",
+   "B": "Clinical psychology",
+   "C": "Educational psychology",
+   "D": "Cognitive psychology"
+  },
+  "answer": "A",
+  "explanation": "Environmental psychology studies how the physical environment affects behaviour."
+ },
+ {
+  "id": "PSY-CM101-05-015",
+  "topic": "5. Fields of Psychology",
+  "question": "Which field studies buying decisions and is used in marketing and advertising?",
+  "options": {
+   "A": "Forensic psychology",
+   "B": "Consumer psychology",
+   "C": "Developmental psychology",
+   "D": "Neuropsychology"
+  },
+  "answer": "B",
+  "explanation": "Consumer psychology studies how people make buying decisions."
+ },
+ {
+  "id": "PSY-CM101-05-016",
+  "topic": "5. Fields of Psychology",
+  "question": "Which field studies the brain, nervous system, hormones and genes in relation to behaviour?",
+  "options": {
+   "A": "Social psychology",
+   "B": "Counselling psychology",
+   "C": "Biological (physiological) psychology",
+   "D": "Consumer psychology"
+  },
+  "answer": "C",
+  "explanation": "Biological or physiological psychology, including neuropsychology, studies the biological bases of behaviour."
+ },
+ {
+  "id": "PSY-CM101-05-017",
+  "topic": "5. Fields of Psychology",
+  "question": "Which field assesses and helps pupils with learning, emotional or behavioural problems within schools?",
+  "options": {
+   "A": "Forensic psychology",
+   "B": "Industrial psychology",
+   "C": "Environmental psychology",
+   "D": "School psychology"
+  },
+  "answer": "D",
+  "explanation": "School psychologists work within schools, assessing and helping pupils with learning, emotional or behavioural problems."
+ },
+ {
+  "id": "PSY-CM101-05-018",
+  "topic": "5. Fields of Psychology",
+  "question": "Which field studies psychological factors in sport and exercise performance?",
+  "options": {
+   "A": "Sport psychology",
+   "B": "Health psychology",
+   "C": "Clinical psychology",
+   "D": "Social psychology"
+  },
+  "answer": "A",
+  "explanation": "Sport psychology studies how psychological factors affect sport and exercise performance."
+ },
+ {
+  "id": "PSY-CM101-05-019",
+  "topic": "5. Fields of Psychology",
+  "question": "The main difference between clinical and counselling psychology is that clinical psychology deals more with:",
+  "options": {
+   "A": "Normal adjustment problems",
+   "B": "Serious psychological disorders",
+   "C": "Workplace productivity",
+   "D": "Advertising"
+  },
+  "answer": "B",
+  "explanation": "Clinical psychology deals more with serious disorders; counselling psychology deals more with everyday adjustment problems."
+ },
+ {
+  "id": "PSY-CM101-05-020",
+  "topic": "5. Fields of Psychology",
+  "question": "A psychiatrist differs from a psychologist mainly because a psychiatrist:",
+  "options": {
+   "A": "Studies only animals",
+   "B": "Never treats patients",
+   "C": "Is a medical doctor and can prescribe drugs",
+   "D": "Uses only introspection"
+  },
+  "answer": "C",
+  "explanation": "A psychiatrist is a medical doctor specialising in mental illness, so he or she can prescribe drugs. A psychologist is trained in psychology, not medicine."
+ },
+ {
+  "id": "PSY-CM101-05-021",
+  "topic": "5. Fields of Psychology",
+  "question": "A clinical psychologist treats disorders mainly through:",
+  "options": {
+   "A": "Surgery",
+   "B": "Prescribing drugs",
+   "C": "Legal judgments",
+   "D": "Psychological assessment and therapy"
+  },
+  "answer": "D",
+  "explanation": "Clinical psychologists treat disorders mainly through psychological assessment and therapy. Prescribing drugs is for psychiatrists."
+ },
+ {
+  "id": "PSY-CM101-05-022",
+  "topic": "5. Fields of Psychology",
+  "question": "A therapist trained in Freud's methods is called a:",
+  "options": {
+   "A": "Psychoanalyst",
+   "B": "Psychiatrist",
+   "C": "Behaviourist",
+   "D": "Counsellor"
+  },
+  "answer": "A",
+  "explanation": "A psychoanalyst is a therapist trained in Freud's psychoanalytic methods."
+ },
+ {
+  "id": "PSY-CM101-05-023",
+  "topic": "5. Fields of Psychology",
+  "question": "Which field is closest to personnel (human resource) management?",
+  "options": {
+   "A": "Forensic psychology",
+   "B": "Industrial and organisational psychology",
+   "C": "Developmental psychology",
+   "D": "Neuropsychology"
+  },
+  "answer": "B",
+  "explanation": "I/O psychology deals with recruitment, training, motivation and leadership, which are also personnel management concerns."
+ },
+ {
+  "id": "PSY-CM101-05-024",
+  "topic": "5. Fields of Psychology",
+  "question": "A psychologist studying how children's thinking changes between ages 2 and 12 works in:",
+  "options": {
+   "A": "Industrial psychology",
+   "B": "Forensic psychology",
+   "C": "Developmental psychology",
+   "D": "Consumer psychology"
+  },
+  "answer": "C",
+  "explanation": "Changes across the lifespan, including childhood, are the subject of developmental psychology."
+ },
+ {
+  "id": "PSY-CM101-05-025",
+  "topic": "5. Fields of Psychology",
+  "question": "A psychologist who gives evidence in court about an offender works in:",
+  "options": {
+   "A": "Sport psychology",
+   "B": "Consumer psychology",
+   "C": "Educational psychology",
+   "D": "Forensic psychology"
+  },
+  "answer": "D",
+  "explanation": "Forensic psychology applies psychology to the legal and criminal justice system."
+ },
+ {
+  "id": "PSY-CM101-05-026",
+  "topic": "5. Fields of Psychology",
+  "question": "A psychologist studying how stress affects the risk of heart disease works in:",
+  "options": {
+   "A": "Health psychology",
+   "B": "Environmental psychology",
+   "C": "Social psychology",
+   "D": "School psychology"
+  },
+  "answer": "A",
+  "explanation": "Health psychology studies how behaviour and mental processes, such as stress, affect physical health."
+ },
+ {
+  "id": "PSY-CM101-05-027",
+  "topic": "5. Fields of Psychology",
+  "question": "A psychologist studying why people conform to group pressure works in:",
+  "options": {
+   "A": "Biological psychology",
+   "B": "Social psychology",
+   "C": "Clinical psychology",
+   "D": "Forensic psychology"
+  },
+  "answer": "B",
+  "explanation": "Conformity is a core topic of social psychology."
+ },
+ {
+  "id": "PSY-CM101-06-001",
+  "topic": "6. Psychology as a Science",
+  "question": "Psychology is regarded as a science mainly because it:",
+  "options": {
+   "A": "Studies the soul",
+   "B": "Uses common sense",
+   "C": "Uses the scientific method and relies on empirical evidence",
+   "D": "Depends on authority"
+  },
+  "answer": "C",
+  "explanation": "Psychology is a science because it studies behaviour and mental processes using the scientific method and empirical evidence."
+ },
+ {
+  "id": "PSY-CM101-06-002",
+  "topic": "6. Psychology as a Science",
+  "question": "Which of these is a feature of science that psychology shares?",
+  "options": {
+   "A": "Reliance on personal opinion",
+   "B": "Secrecy of findings",
+   "C": "Acceptance of claims without testing",
+   "D": "Replicability"
+  },
+  "answer": "D",
+  "explanation": "Science is replicable: other researchers can repeat a study and check the result. The other options are the opposite of science."
+ },
+ {
+  "id": "PSY-CM101-06-003",
+  "topic": "6. Psychology as a Science",
+  "question": "The scientific method consists of:",
+  "options": {
+   "A": "Orderly, systematic procedures for identifying a problem, designing a study, collecting and analysing data, drawing conclusions and communicating findings",
+   "B": "Guessing an answer and defending it",
+   "C": "Reading old books only",
+   "D": "Asking an authority for the answer"
+  },
+  "answer": "A",
+  "explanation": "The scientific method is a set of orderly, systematic procedures from identifying a problem through to communicating findings."
+ },
+ {
+  "id": "PSY-CM101-06-004",
+  "topic": "6. Psychology as a Science",
+  "question": "In the classical approach to science, a problem moves through which stages to become a law?",
+  "options": {
+   "A": "Opinion and belief",
+   "B": "Hypothesis and theory",
+   "C": "Rumour and fact",
+   "D": "Dream and interpretation"
+  },
+  "answer": "B",
+  "explanation": "Through experimentation and prediction, a problem moves through the hypothesis and theory stages and may become a scientific law."
+ },
+ {
+  "id": "PSY-CM101-06-005",
+  "topic": "6. Psychology as a Science",
+  "question": "A hypothesis is:",
+  "options": {
+   "A": "A proven law",
+   "B": "A personal opinion that cannot be tested",
+   "C": "A testable prediction about the relationship between variables",
+   "D": "A summary of results after a study"
+  },
+  "answer": "C",
+  "explanation": "A hypothesis is a testable prediction, an educated guess that a study can support or reject."
+ },
+ {
+  "id": "PSY-CM101-06-006",
+  "topic": "6. Psychology as a Science",
+  "question": "A theory is:",
+  "options": {
+   "A": "A wild guess",
+   "B": "A single observation",
+   "C": "The same thing as a hypothesis",
+   "D": "A broad, well-tested explanation that organises many facts and generates new hypotheses"
+  },
+  "answer": "D",
+  "explanation": "A theory is broader than a hypothesis: it explains and organises many facts and produces new hypotheses to test."
+ },
+ {
+  "id": "PSY-CM101-06-007",
+  "topic": "6. Psychology as a Science",
+  "question": "A scientific law is:",
+  "options": {
+   "A": "A relationship confirmed so consistently that it is accepted as generally true",
+   "B": "A rule made by government",
+   "C": "An untested idea",
+   "D": "The first step of research"
+  },
+  "answer": "A",
+  "explanation": "A law states a relationship confirmed so consistently that it is accepted as generally true."
+ },
+ {
+  "id": "PSY-CM101-06-008",
+  "topic": "6. Psychology as a Science",
+  "question": "What is the first step of the scientific method?",
+  "options": {
+   "A": "Reporting findings",
+   "B": "Identifying the problem (asking a question)",
+   "C": "Analysing the data",
+   "D": "Drawing conclusions"
+  },
+  "answer": "B",
+  "explanation": "Research starts by identifying the problem, then forming a hypothesis, collecting and analysing data, drawing conclusions and reporting."
+ },
+ {
+  "id": "PSY-CM101-06-009",
+  "topic": "6. Psychology as a Science",
+  "question": "What is the final step of the scientific method?",
+  "options": {
+   "A": "Forming a hypothesis",
+   "B": "Collecting data",
+   "C": "Reporting (communicating) the findings",
+   "D": "Identifying the problem"
+  },
+  "answer": "C",
+  "explanation": "The final step is to report or communicate the findings so others can examine and replicate them."
+ },
+ {
+  "id": "PSY-CM101-06-010",
+  "topic": "6. Psychology as a Science",
+  "question": "An operational definition states:",
+  "options": {
+   "A": "The dictionary meaning of a word",
+   "B": "The conclusion of a study",
+   "C": "Who funded the research",
+   "D": "Exactly how a variable will be measured"
+  },
+  "answer": "D",
+  "explanation": "An operational definition states how a variable will be measured, for example 'stress' as a score on a stress questionnaire."
+ },
+ {
+  "id": "PSY-CM101-06-011",
+  "topic": "6. Psychology as a Science",
+  "question": "Repeating a study to see whether the same results occur is called:",
+  "options": {
+   "A": "Replication",
+   "B": "Introspection",
+   "C": "Debriefing",
+   "D": "Correlation"
+  },
+  "answer": "A",
+  "explanation": "Replication means repeating a study. A finding that cannot be replicated is not trusted."
+ },
+ {
+  "id": "PSY-CM101-06-012",
+  "topic": "6. Psychology as a Science",
+  "question": "Which statement is a testable hypothesis?",
+  "options": {
+   "A": "Some people are just lucky",
+   "B": "Students who sleep eight hours before an exam will score higher than students who sleep four hours",
+   "C": "Dreams come from the spirit world",
+   "D": "Life is beautiful"
+  },
+  "answer": "B",
+  "explanation": "It is testable because both sleep and exam scores can be measured."
+ },
+ {
+  "id": "PSY-CM101-06-013",
+  "topic": "6. Psychology as a Science",
+  "question": "Critical thinking means assessing claims on the basis of:",
+  "options": {
+   "A": "Emotional reactions",
+   "B": "Anecdotes",
+   "C": "Well-supported reasons and evidence",
+   "D": "What most people believe"
+  },
+  "answer": "C",
+  "explanation": "Critical thinking assesses claims using well-supported reasons and evidence, not emotional or anecdotal reasoning."
+ },
+ {
+  "id": "PSY-CM101-06-014",
+  "topic": "6. Psychology as a Science",
+  "question": "Which is one of the elements of scientific thinking?",
+  "options": {
+   "A": "Avoiding all questions",
+   "B": "Relying on gut feelings",
+   "C": "Treating opinion as evidence",
+   "D": "Tolerating uncertainty"
+  },
+  "answer": "D",
+  "explanation": "Scientific thinkers tolerate uncertainty, because sometimes evidence is unclear or does not yet exist."
+ },
+ {
+  "id": "PSY-CM101-06-015",
+  "topic": "6. Psychology as a Science",
+  "question": "'My uncle smoked and lived to 90, so smoking is safe.' This is an example of:",
+  "options": {
+   "A": "Anecdotal evidence",
+   "B": "Empirical research",
+   "C": "A controlled experiment",
+   "D": "Replication"
+  },
+  "answer": "A",
+  "explanation": "A single personal story is anecdotal evidence. One case cannot prove a general rule."
+ },
+ {
+  "id": "PSY-CM101-06-016",
+  "topic": "6. Psychology as a Science",
+  "question": "Which of the following goes AGAINST scientific thinking?",
+  "options": {
+   "A": "Defining terms clearly",
+   "B": "Letting emotional conviction settle an argument",
+   "C": "Analysing assumptions and biases",
+   "D": "Considering other interpretations"
+  },
+  "answer": "B",
+  "explanation": "Scientific thinking avoids emotional reasoning. Emotional conviction does not settle arguments."
+ },
+ {
+  "id": "PSY-CM101-06-017",
+  "topic": "6. Psychology as a Science",
+  "question": "According to scientific thinking, the best interpretation is the one that:",
+  "options": {
+   "A": "Is the most popular",
+   "B": "Is the simplest, whatever the evidence",
+   "C": "Is supported by the most evidence and explains the most",
+   "D": "Was proposed first"
+  },
+  "answer": "C",
+  "explanation": "The best interpretation is the one supported by the most evidence and explaining the most variables."
+ },
+ {
+  "id": "PSY-CM101-06-018",
+  "topic": "6. Psychology as a Science",
+  "question": "Avoiding oversimplification means recognising that:",
+  "options": {
+   "A": "The obvious answer is always right",
+   "B": "Anecdotes are enough",
+   "C": "Questions should not be asked",
+   "D": "The obvious answer is often wrong"
+  },
+  "answer": "D",
+  "explanation": "Scientific thinkers avoid oversimplification because the obvious answer is often wrong and misleading."
+ },
+ {
+  "id": "PSY-CM101-06-019",
+  "topic": "6. Psychology as a Science",
+  "question": "Which question is described as one of the most important in scientific thinking?",
+  "options": {
+   "A": "Why?",
+   "B": "Who cares?",
+   "C": "Who said so?",
+   "D": "How much does it cost?"
+  },
+  "answer": "A",
+  "explanation": "Scientific thinking involves asking questions, and one of the most important is 'Why?'."
+ },
+ {
+  "id": "PSY-CM101-06-020",
+  "topic": "6. Psychology as a Science",
+  "question": "A special difficulty psychology faces as a science is that:",
+  "options": {
+   "A": "Behaviour can never be measured",
+   "B": "People may change their behaviour when they know they are being observed",
+   "C": "It has no methods",
+   "D": "It studies only rocks"
+  },
+  "answer": "B",
+  "explanation": "People often behave differently when they know they are being studied, which makes research harder."
+ },
+ {
+  "id": "PSY-CM101-06-021",
+  "topic": "6. Psychology as a Science",
+  "question": "Mental processes create a difficulty for scientific study because they:",
+  "options": {
+   "A": "Are always visible",
+   "B": "Do not exist",
+   "C": "Are private and must be inferred from behaviour or self-reports",
+   "D": "Can be weighed"
+  },
+  "answer": "C",
+  "explanation": "Mental processes cannot be observed directly, so psychologists infer them from behaviour or self-reports."
+ },
+ {
+  "id": "PSY-CM101-06-022",
+  "topic": "6. Psychology as a Science",
+  "question": "Predictions in psychology are usually stated as:",
+  "options": {
+   "A": "Certainties for every individual",
+   "B": "Guesses with no evidence",
+   "C": "Laws that never change",
+   "D": "Probabilities ('most people will...')"
+  },
+  "answer": "D",
+  "explanation": "Because human behaviour has many causes, psychology predicts what is likely, not what is certain for every person."
+ },
+ {
+  "id": "PSY-CM101-06-023",
+  "topic": "6. Psychology as a Science",
+  "question": "The objective feature of science means that researchers:",
+  "options": {
+   "A": "Try to keep personal feelings and bias out of their work",
+   "B": "Always agree with each other",
+   "C": "Never publish findings",
+   "D": "Use only their own opinions"
+  },
+  "answer": "A",
+  "explanation": "Objectivity means keeping personal feelings and bias out of research."
+ },
+ {
+  "id": "PSY-CM101-06-024",
+  "topic": "6. Psychology as a Science",
+  "question": "Which feature of science means that findings are published so others can examine them?",
+  "options": {
+   "A": "Private",
+   "B": "Public",
+   "C": "Anecdotal",
+   "D": "Emotional"
+  },
+  "answer": "B",
+  "explanation": "Science is public: findings are communicated so that others can examine and check them."
+ },
+ {
+  "id": "PSY-CM101-06-025",
+  "topic": "6. Psychology as a Science",
+  "question": "Ethics limit psychology as a science because:",
+  "options": {
+   "A": "Psychologists have no rules",
+   "B": "Animals cannot be studied",
+   "C": "Some experiments cannot be done on people without harming them",
+   "D": "Ethics forbid all research"
+  },
+  "answer": "C",
+  "explanation": "Ethical rules prevent experiments that would harm people, which limits what can be studied experimentally."
+ },
+ {
+  "id": "PSY-CM101-07-001",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Which of these is an experimental method?",
+  "options": {
+   "A": "Case study",
+   "B": "Survey",
+   "C": "Naturalistic observation",
+   "D": "Field experiment"
+  },
+  "answer": "D",
+  "explanation": "Experimental methods include the laboratory, field and quasi-experiment. Case studies, surveys and observation are non-experimental."
+ },
+ {
+  "id": "PSY-CM101-07-002",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Which of these is a non-experimental method?",
+  "options": {
+   "A": "Case study",
+   "B": "Laboratory experiment",
+   "C": "Field experiment",
+   "D": "Quasi-experiment"
+  },
+  "answer": "A",
+  "explanation": "The case study is a non-experimental method, as are observation, survey and interview."
+ },
+ {
+  "id": "PSY-CM101-07-003",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Experimental methods mainly produce:",
+  "options": {
+   "A": "Only qualitative data",
+   "B": "Measurable quantitative data",
+   "C": "No data",
+   "D": "Only dreams"
+  },
+  "answer": "B",
+  "explanation": "Experiments produce measurable, numerical (quantitative) data."
+ },
+ {
+  "id": "PSY-CM101-07-004",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Information from non-experimental methods is more likely to be:",
+  "options": {
+   "A": "Always numerical",
+   "B": "Cause-and-effect",
+   "C": "Descriptive or qualitative",
+   "D": "Experimental"
+  },
+  "answer": "C",
+  "explanation": "Non-experimental methods can give numbers, but their information is more likely to be descriptive or qualitative."
+ },
+ {
+  "id": "PSY-CM101-07-005",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Observing behaviour in its natural environment without interfering is called:",
+  "options": {
+   "A": "A laboratory experiment",
+   "B": "A case study",
+   "C": "Archival research",
+   "D": "Naturalistic observation"
+  },
+  "answer": "D",
+  "explanation": "Naturalistic observation watches behaviour where it naturally occurs, without interfering."
+ },
+ {
+  "id": "PSY-CM101-07-006",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Naturalistic observation often involves:",
+  "options": {
+   "A": "Counting behaviours, such as the number of smiles or aggressive acts",
+   "B": "Giving participants drugs",
+   "C": "Manipulating an independent variable",
+   "D": "Reading old records"
+  },
+  "answer": "A",
+  "explanation": "Observational research often counts how often behaviours occur."
+ },
+ {
+  "id": "PSY-CM101-07-007",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "In participant observation, the researcher:",
+  "options": {
+   "A": "Studies only one person",
+   "B": "Joins the group being studied",
+   "C": "Reads hospital records",
+   "D": "Manipulates variables"
+  },
+  "answer": "B",
+  "explanation": "In participant observation, the researcher becomes part of the group being observed."
+ },
+ {
+  "id": "PSY-CM101-07-008",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "'Seeing what you expect to see' in observational research is called:",
+  "options": {
+   "A": "Random assignment",
+   "B": "Debriefing",
+   "C": "Observer bias",
+   "D": "Replication"
+  },
+  "answer": "C",
+  "explanation": "Observer bias is the tendency of observers to see what they expect to see."
+ },
+ {
+  "id": "PSY-CM101-07-009",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "The observer effect refers to:",
+  "options": {
+   "A": "Observers getting tired",
+   "B": "Errors in old records",
+   "C": "Random sampling",
+   "D": "People behaving differently because they know they are being watched"
+  },
+  "answer": "D",
+  "explanation": "The observer effect happens when people change their behaviour because they know they are being observed."
+ },
+ {
+  "id": "PSY-CM101-07-010",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "A case study is:",
+  "options": {
+   "A": "An in-depth study of one individual or a small group",
+   "B": "A study of thousands of people by questionnaire",
+   "C": "An analysis of census data",
+   "D": "A controlled experiment"
+  },
+  "answer": "A",
+  "explanation": "A case study examines one individual or a small group in depth, using interviews, tests, observation and records."
+ },
+ {
+  "id": "PSY-CM101-07-011",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "The main weakness of the case study is that:",
+  "options": {
+   "A": "It gives too little detail",
+   "B": "Its findings cannot be generalised to everyone",
+   "C": "It is always too expensive",
+   "D": "It always involves deception"
+  },
+  "answer": "B",
+  "explanation": "A case study describes one person or group in detail, so its findings may not apply to everyone."
+ },
+ {
+  "id": "PSY-CM101-07-012",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Which method is most useful for studying a rare condition?",
+  "options": {
+   "A": "Survey",
+   "B": "Archival research of national data",
+   "C": "Case study",
+   "D": "Laboratory experiment with large groups"
+  },
+  "answer": "C",
+  "explanation": "Case studies give rich detail and are especially useful for rare conditions, where few people can be studied."
+ },
+ {
+  "id": "PSY-CM101-07-013",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Phineas Gage, whose personality changed after an iron rod passed through the front of his brain, is a famous example of a:",
+  "options": {
+   "A": "Survey",
+   "B": "Field experiment",
+   "C": "Correlational study",
+   "D": "Case study"
+  },
+  "answer": "D",
+  "explanation": "The Phineas Gage case is a classic case study suggesting that the front of the brain is involved in personality and self-control."
+ },
+ {
+  "id": "PSY-CM101-07-014",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Freud built psychoanalysis largely on:",
+  "options": {
+   "A": "Case studies",
+   "B": "Laboratory experiments with rats",
+   "C": "Archival census data",
+   "D": "Surveys of thousands of people"
+  },
+  "answer": "A",
+  "explanation": "Freud developed psychoanalysis mainly from case studies of his patients."
+ },
+ {
+  "id": "PSY-CM101-07-015",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "A survey gathers information by:",
+  "options": {
+   "A": "Studying one person in depth",
+   "B": "Asking a large number of people questions by questionnaire or interview",
+   "C": "Manipulating an independent variable",
+   "D": "Analysing existing records only"
+  },
+  "answer": "B",
+  "explanation": "Surveys ask many people about their attitudes, opinions or behaviour, using questionnaires or interviews."
+ },
+ {
+  "id": "PSY-CM101-07-016",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "In research, the whole group of interest is the:",
+  "options": {
+   "A": "Sample",
+   "B": "Control group",
+   "C": "Population",
+   "D": "Variable"
+  },
+  "answer": "C",
+  "explanation": "The population is the whole group the researcher is interested in. The sample is the part actually studied."
+ },
+ {
+  "id": "PSY-CM101-07-017",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "The part of the population actually studied is the:",
+  "options": {
+   "A": "Population",
+   "B": "Archive",
+   "C": "Hypothesis",
+   "D": "Sample"
+  },
+  "answer": "D",
+  "explanation": "The sample is the subset of the population actually studied."
+ },
+ {
+  "id": "PSY-CM101-07-018",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "A random sample is one in which:",
+  "options": {
+   "A": "Everyone in the population has an equal chance of being selected",
+   "B": "Only volunteers are selected",
+   "C": "Only the researcher's friends are selected",
+   "D": "Participants choose their group"
+  },
+  "answer": "A",
+  "explanation": "In a random sample everyone has an equal chance of selection, so the sample is representative of the population."
+ },
+ {
+  "id": "PSY-CM101-07-019",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "A major weakness of surveys is that:",
+  "options": {
+   "A": "They cannot gather much data",
+   "B": "People may give dishonest or socially acceptable answers",
+   "C": "They study only one person",
+   "D": "They require brain scans"
+  },
+  "answer": "B",
+  "explanation": "Respondents may lie, give socially acceptable answers or misremember."
+ },
+ {
+  "id": "PSY-CM101-07-020",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Archival research analyses:",
+  "options": {
+   "A": "Live behaviour in a laboratory",
+   "B": "Dreams",
+   "C": "Existing records such as hospital records, census data and crime statistics",
+   "D": "Brain waves"
+  },
+  "answer": "C",
+  "explanation": "Archival research uses existing records, so data are already available and the past can be studied."
+ },
+ {
+  "id": "PSY-CM101-07-021",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "A weakness of archival research is that:",
+  "options": {
+   "A": "It needs new participants",
+   "B": "It always harms participants",
+   "C": "It is the same as an experiment",
+   "D": "Records may be incomplete and the researcher has no control over how they were collected"
+  },
+  "answer": "D",
+  "explanation": "Existing records may be incomplete, and the researcher could not control how they were collected."
+ },
+ {
+  "id": "PSY-CM101-07-022",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "The purpose of a correlational study is to determine:",
+  "options": {
+   "A": "Whether a relationship exists between variables, and its direction and strength",
+   "B": "Cause and effect",
+   "C": "The structure of consciousness",
+   "D": "Unconscious wishes"
+  },
+  "answer": "A",
+  "explanation": "A correlational study finds whether variables are related, the direction of the relationship and how strong it is."
+ },
+ {
+  "id": "PSY-CM101-07-023",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Correlation means:",
+  "options": {
+   "A": "Cause",
+   "B": "Relationship",
+   "C": "Experiment",
+   "D": "Observation"
+  },
+  "answer": "B",
+  "explanation": "Correlation means relationship. It does not mean cause."
+ },
+ {
+  "id": "PSY-CM101-07-024",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "The more hours students study, the higher their scores. This is a:",
+  "options": {
+   "A": "Negative correlation",
+   "B": "Zero correlation",
+   "C": "Positive correlation",
+   "D": "Causal experiment"
+  },
+  "answer": "C",
+  "explanation": "A positive correlation means both variables move in the same direction."
+ },
+ {
+  "id": "PSY-CM101-07-025",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "The more hours students watch TV, the lower their scores. This is a:",
+  "options": {
+   "A": "Positive correlation",
+   "B": "Zero correlation",
+   "C": "Perfect positive correlation",
+   "D": "Negative correlation"
+  },
+  "answer": "D",
+  "explanation": "A negative correlation means the variables move in opposite directions."
+ },
+ {
+  "id": "PSY-CM101-07-026",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "The correlation coefficient ranges from:",
+  "options": {
+   "A": "−1.00 to +1.00",
+   "B": "0 to 100",
+   "C": "−10 to +10",
+   "D": "0 to 1 only"
+  },
+  "answer": "A",
+  "explanation": "The correlation coefficient runs from −1.00 to +1.00. The sign shows direction and the size shows strength."
+ },
+ {
+  "id": "PSY-CM101-07-027",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Which correlation coefficient shows the strongest relationship?",
+  "options": {
+   "A": "+0.30",
+   "B": "−0.90",
+   "C": "0.00",
+   "D": "+0.10"
+  },
+  "answer": "B",
+  "explanation": "Strength depends on how close the number is to 1, whatever its sign. −0.90 is closest to 1, so it is the strongest."
+ },
+ {
+  "id": "PSY-CM101-07-028",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "The main limitation of a correlational study is that it:",
+  "options": {
+   "A": "Cannot show a relationship",
+   "B": "Cannot use numbers",
+   "C": "Cannot show cause and effect",
+   "D": "Always harms participants"
+  },
+  "answer": "C",
+  "explanation": "Correlation does not prove causation. A third variable may cause both, so a correlational study cannot show cause and effect."
+ },
+ {
+  "id": "PSY-CM101-07-029",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Ice cream sales and drownings both rise in hot weather. This shows that:",
+  "options": {
+   "A": "Ice cream causes drowning",
+   "B": "Drowning causes ice cream sales",
+   "C": "Correlation proves causation",
+   "D": "A third variable can explain a correlation"
+  },
+  "answer": "D",
+  "explanation": "Hot weather is a third variable that increases both, so the correlation does not mean one causes the other."
+ },
+ {
+  "id": "PSY-CM101-07-030",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Which method can show cause-and-effect relationships?",
+  "options": {
+   "A": "The experiment",
+   "B": "The correlational study",
+   "C": "The survey",
+   "D": "Naturalistic observation"
+  },
+  "answer": "A",
+  "explanation": "Only the experiment, in which the researcher manipulates one variable under controlled conditions, can show cause and effect."
+ },
+ {
+  "id": "PSY-CM101-07-031",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "In an experiment, the variable that the researcher manipulates is the:",
+  "options": {
+   "A": "Dependent variable",
+   "B": "Independent variable",
+   "C": "Confounding variable",
+   "D": "Correlation coefficient"
+  },
+  "answer": "B",
+  "explanation": "The independent variable is the one the experimenter manipulates (the presumed cause)."
+ },
+ {
+  "id": "PSY-CM101-07-032",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "In an experiment, the outcome variable that is measured is the:",
+  "options": {
+   "A": "Independent variable",
+   "B": "Control group",
+   "C": "Dependent variable",
+   "D": "Sample"
+  },
+  "answer": "C",
+  "explanation": "The dependent variable is the measured outcome. The experimenter wants to know if it depends on the independent variable."
+ },
+ {
+  "id": "PSY-CM101-07-033",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "A study tests whether music improves memory. The independent variable is:",
+  "options": {
+   "A": "The number of words recalled",
+   "B": "The participants' ages",
+   "C": "The room temperature",
+   "D": "Whether music is played"
+  },
+  "answer": "D",
+  "explanation": "Music (present or absent) is what the researcher manipulates, so it is the independent variable. Words recalled is the dependent variable."
+ },
+ {
+  "id": "PSY-CM101-07-034",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "In the same music and memory study, the dependent variable is:",
+  "options": {
+   "A": "The number of words recalled",
+   "B": "Whether music is played",
+   "C": "The researcher's opinion",
+   "D": "The type of room"
+  },
+  "answer": "A",
+  "explanation": "The number of words recalled is the outcome being measured, so it is the dependent variable."
+ },
+ {
+  "id": "PSY-CM101-07-035",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "A variable is:",
+  "options": {
+   "A": "A fixed fact that never changes",
+   "B": "A factor that can change in observable and measurable ways",
+   "C": "A research participant",
+   "D": "A type of ethics rule"
+  },
+  "answer": "B",
+  "explanation": "A variable is any factor that can change in observable and measurable ways."
+ },
+ {
+  "id": "PSY-CM101-07-036",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "The group that receives the treatment in an experiment is the:",
+  "options": {
+   "A": "Control group",
+   "B": "Population",
+   "C": "Experimental group",
+   "D": "Archive"
+  },
+  "answer": "C",
+  "explanation": "The experimental group is randomly assigned to receive the treatment."
+ },
+ {
+  "id": "PSY-CM101-07-037",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "The control group in an experiment:",
+  "options": {
+   "A": "Receives a double dose of the treatment",
+   "B": "Designs the experiment",
+   "C": "Is the whole population",
+   "D": "Does not receive the treatment and is used for comparison"
+  },
+  "answer": "D",
+  "explanation": "The control group does not receive the treatment. Comparing it with the experimental group shows whether the treatment had an effect."
+ },
+ {
+  "id": "PSY-CM101-07-038",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Random assignment means:",
+  "options": {
+   "A": "Each participant has an equal chance of being placed in either group",
+   "B": "Participants choose their group",
+   "C": "The researcher picks friends for the experimental group",
+   "D": "Only men are in one group"
+  },
+  "answer": "A",
+  "explanation": "Random assignment gives every participant an equal chance of being in either group, so the groups start out equal."
+ },
+ {
+  "id": "PSY-CM101-07-039",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Other factors that could affect the dependent variable and spoil an experiment are called:",
+  "options": {
+   "A": "Independent variables",
+   "B": "Confounding (extraneous) variables",
+   "C": "Coefficients",
+   "D": "Samples"
+  },
+  "answer": "B",
+  "explanation": "Confounding variables are other factors that could affect the outcome. Good experiments control them."
+ },
+ {
+  "id": "PSY-CM101-07-040",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "A placebo is:",
+  "options": {
+   "A": "A real drug",
+   "B": "A type of survey",
+   "C": "A fake treatment, such as a sugar pill",
+   "D": "The dependent variable"
+  },
+  "answer": "C",
+  "explanation": "A placebo is a fake treatment given to the control group so that expectations are the same in both groups."
+ },
+ {
+  "id": "PSY-CM101-07-041",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "In a double-blind study:",
+  "options": {
+   "A": "Only the participants know their group",
+   "B": "Only the researchers are blindfolded",
+   "C": "Everyone knows who is in which group",
+   "D": "Neither the participants nor the researchers dealing with them know who is in which group"
+  },
+  "answer": "D",
+  "explanation": "In a double-blind study neither participants nor the researchers who deal with them know the group assignments, which guards against experimenter bias."
+ },
+ {
+  "id": "PSY-CM101-07-042",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "A quasi-experiment differs from a true experiment because:",
+  "options": {
+   "A": "Participants are not randomly assigned to groups",
+   "B": "It has no variables",
+   "C": "It always takes place in a laboratory",
+   "D": "It never measures anything"
+  },
+  "answer": "A",
+  "explanation": "In a quasi-experiment the groups already exist (for example men and women), so participants are not randomly assigned."
+ },
+ {
+  "id": "PSY-CM101-07-043",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "An experiment carried out in a real-life setting is a:",
+  "options": {
+   "A": "Laboratory experiment",
+   "B": "Field experiment",
+   "C": "Case study",
+   "D": "Archival study"
+  },
+  "answer": "B",
+  "explanation": "A field experiment takes place in a natural, real-life setting. It is more natural but gives less control."
+ },
+ {
+  "id": "PSY-CM101-07-044",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "A strength of the laboratory experiment is that it:",
+  "options": {
+   "A": "Is always natural",
+   "B": "Studies only rare conditions",
+   "C": "Gives a high degree of control",
+   "D": "Needs no participants"
+  },
+  "answer": "C",
+  "explanation": "Laboratory experiments are highly controlled, although the setting may feel artificial."
+ },
+ {
+  "id": "PSY-CM101-07-045",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Ethical principles in psychological research aim to promote:",
+  "options": {
+   "A": "Fast results at any cost",
+   "B": "The researcher's fame",
+   "C": "Profit for sponsors",
+   "D": "Individual dignity, human welfare and scientific integrity"
+  },
+  "answer": "D",
+  "explanation": "Research ethics aim to protect individual dignity, human welfare and scientific integrity."
+ },
+ {
+  "id": "PSY-CM101-07-046",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Informed consent means that participants:",
+  "options": {
+   "A": "Agree to take part after being told what the study involves",
+   "B": "Are forced to take part",
+   "C": "Are never told anything",
+   "D": "Must pay to take part"
+  },
+  "answer": "A",
+  "explanation": "Informed consent means participants agree to take part after being told what the study involves."
+ },
+ {
+  "id": "PSY-CM101-07-047",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Telling participants the true purpose of a study after it ends is called:",
+  "options": {
+   "A": "Deception",
+   "B": "Debriefing",
+   "C": "Confidentiality",
+   "D": "Replication"
+  },
+  "answer": "B",
+  "explanation": "Debriefing means explaining the study's true purpose afterwards, especially if deception was used."
+ },
+ {
+  "id": "PSY-CM101-07-048",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Keeping participants' information private is the ethical principle of:",
+  "options": {
+   "A": "Debriefing",
+   "B": "Deception",
+   "C": "Confidentiality",
+   "D": "Random assignment"
+  },
+  "answer": "C",
+  "explanation": "Confidentiality means participants' information is kept private."
+ },
+ {
+  "id": "PSY-CM101-07-049",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Which statement about deception in research is correct?",
+  "options": {
+   "A": "It is never allowed under any circumstances",
+   "B": "It can be used to cause harm",
+   "C": "It replaces informed consent completely",
+   "D": "It is used only when necessary and justified, and participants must be debriefed"
+  },
+  "answer": "D",
+  "explanation": "Deception is allowed only when necessary and justified, never to cause harm, and participants must be debriefed afterwards."
+ },
+ {
+  "id": "PSY-CM101-07-050",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Psychological research is usually overseen by:",
+  "options": {
+   "A": "Ethical review committees",
+   "B": "The police",
+   "C": "Advertising agencies",
+   "D": "Sports teams"
+  },
+  "answer": "A",
+  "explanation": "Ethical review committees and ethical standards boards oversee research to make sure it is ethical."
+ },
+ {
+  "id": "PSY-CM101-07-051",
+  "topic": "7. Research Methods and Ethics in Psychology",
+  "question": "Which is NOT an ethical principle of psychological research?",
+  "options": {
+   "A": "No harm to participants",
+   "B": "Participants may not withdraw once they start",
+   "C": "Informed consent",
+   "D": "Debriefing"
+  },
+  "answer": "B",
+  "explanation": "Participants should be free to withdraw at any time, so 'may not withdraw' is not an ethical principle."
+ },
+ {
+  "id": "PSY-CM101-08-001",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Which discipline is described as the 'parent' of psychology?",
+  "options": {
+   "A": "Accounting",
+   "B": "Geology",
+   "C": "Philosophy",
+   "D": "Astronomy"
+  },
+  "answer": "C",
+  "explanation": "Questions about the mind, knowledge and behaviour began in philosophy, so philosophy is the parent of psychology."
+ },
+ {
+  "id": "PSY-CM101-08-002",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "The main difference between psychology and sociology is that:",
+  "options": {
+   "A": "Psychology studies only animals",
+   "B": "Sociology studies the brain",
+   "C": "They are the same discipline",
+   "D": "Psychology focuses mainly on the individual, sociology on groups and society"
+  },
+  "answer": "D",
+  "explanation": "Psychology focuses mainly on the individual, while sociology studies groups and society."
+ },
+ {
+  "id": "PSY-CM101-08-003",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Which branch of psychology bridges psychology and sociology?",
+  "options": {
+   "A": "Social psychology",
+   "B": "Biological psychology",
+   "C": "Psychophysics",
+   "D": "Neuropsychology"
+  },
+  "answer": "A",
+  "explanation": "Social psychology studies how individuals are influenced by others, linking psychology and sociology."
+ },
+ {
+  "id": "PSY-CM101-08-004",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Psychology is linked with anthropology through the study of:",
+  "options": {
+   "A": "Rocks",
+   "B": "Culture",
+   "C": "Accounting standards",
+   "D": "Planets"
+  },
+  "answer": "B",
+  "explanation": "Anthropology studies cultures, which links it with cross-cultural and socio-cultural psychology."
+ },
+ {
+  "id": "PSY-CM101-08-005",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "The link between psychology and law is found mainly in:",
+  "options": {
+   "A": "Sport psychology",
+   "B": "Psychophysics",
+   "C": "Forensic psychology",
+   "D": "Gestalt psychology"
+  },
+  "answer": "C",
+  "explanation": "Forensic psychology deals with eyewitness testimony, criminal behaviour and offenders."
+ },
+ {
+  "id": "PSY-CM101-08-006",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "The link between psychology and economics is seen in the study of:",
+  "options": {
+   "A": "The structure of atoms",
+   "B": "Nerve impulse speed",
+   "C": "Dream interpretation",
+   "D": "How people make choices about buying, saving and money"
+  },
+  "answer": "D",
+  "explanation": "Behavioural economics and consumer behaviour study the psychology of economic choices."
+ },
+ {
+  "id": "PSY-CM101-08-007",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Psychology's link with management and business is mainly through:",
+  "options": {
+   "A": "Industrial and organisational psychology",
+   "B": "Psychoanalysis",
+   "C": "Psychophysics",
+   "D": "Structuralism"
+  },
+  "answer": "A",
+  "explanation": "I/O psychology deals with motivation, leadership, recruitment and consumer behaviour, which are management concerns."
+ },
+ {
+  "id": "PSY-CM101-08-008",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Psychology is classified as:",
+  "options": {
+   "A": "A branch of mathematics only",
+   "B": "A social and behavioural science that also overlaps with the life sciences",
+   "C": "A type of religion",
+   "D": "A physical science like geology"
+  },
+  "answer": "B",
+  "explanation": "Psychology studies people in society (a social and behavioural science) and also the brain, so it overlaps with the life sciences."
+ },
+ {
+  "id": "PSY-CM101-08-009",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "The mind–body problem asks:",
+  "options": {
+   "A": "Whether behaviour is learned or inherited",
+   "B": "Whether people have free will",
+   "C": "What the relationship is between the mind and the body (brain)",
+   "D": "How to measure intelligence"
+  },
+  "answer": "C",
+  "explanation": "The mind–body problem concerns the relationship between the mind and the body. The nature–nurture debate is about heredity and environment."
+ },
+ {
+  "id": "PSY-CM101-08-010",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Descartes's position on the mind–body problem was that mind and body are:",
+  "options": {
+   "A": "Exactly the same thing",
+   "B": "Both illusions",
+   "C": "Unrelated and never interact",
+   "D": "Separate but interact"
+  },
+  "answer": "D",
+  "explanation": "Descartes was a dualist: he held that mind and body are separate but interact."
+ },
+ {
+  "id": "PSY-CM101-08-011",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "The view that mind and body are one, and that the mind is a product of the brain, is called:",
+  "options": {
+   "A": "Monism (materialism)",
+   "B": "Dualism",
+   "C": "Empiricism",
+   "D": "Humanism"
+  },
+  "answer": "A",
+  "explanation": "Monism holds that mind and body are one. Dualism holds that they are separate."
+ },
+ {
+  "id": "PSY-CM101-08-012",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Which example shows that the mind and body are interconnected?",
+  "options": {
+   "A": "Rocks fall to the ground",
+   "B": "Stress can cause physical illness",
+   "C": "Plants grow towards light",
+   "D": "Water boils at 100°C"
+  },
+  "answer": "B",
+  "explanation": "Stress (a mental state) causing illness (a bodily effect) shows the mind and body affecting each other."
+ },
+ {
+  "id": "PSY-CM101-08-013",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "The nature–nurture debate asks whether behaviour is determined mainly by:",
+  "options": {
+   "A": "Mind or body",
+   "B": "Free will or determinism",
+   "C": "Heredity or environment",
+   "D": "Structure or function"
+  },
+  "answer": "C",
+  "explanation": "Nature refers to heredity (genes); nurture refers to the environment and experience."
+ },
+ {
+  "id": "PSY-CM101-08-014",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "'Nature' in the nature–nurture debate refers to:",
+  "options": {
+   "A": "The environment",
+   "B": "Learning",
+   "C": "Culture",
+   "D": "Heredity (genes)"
+  },
+  "answer": "D",
+  "explanation": "Nature refers to inborn qualities passed on through genes."
+ },
+ {
+  "id": "PSY-CM101-08-015",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "'Nurture' in the nature–nurture debate refers to:",
+  "options": {
+   "A": "Environment and experience",
+   "B": "Genes",
+   "C": "Innate ideas",
+   "D": "Instincts"
+  },
+  "answer": "A",
+  "explanation": "Nurture refers to the environment and experience, including upbringing, learning and culture."
+ },
+ {
+  "id": "PSY-CM101-08-016",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Locke's tabula rasa supports which side of the nature–nurture debate?",
+  "options": {
+   "A": "Nature",
+   "B": "Nurture",
+   "C": "Neither side",
+   "D": "Dualism"
+  },
+  "answer": "B",
+  "explanation": "If the mind starts as a blank slate, everything must come from experience, which supports nurture."
+ },
+ {
+  "id": "PSY-CM101-08-017",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Which school of psychology strongly emphasised nurture (environment and learning)?",
+  "options": {
+   "A": "Structuralism",
+   "B": "Gestalt psychology",
+   "C": "Behaviourism",
+   "D": "The evolutionary perspective"
+  },
+  "answer": "C",
+  "explanation": "Behaviourism explained behaviour through learning from the environment, so it emphasised nurture."
+ },
+ {
+  "id": "PSY-CM101-08-018",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "The idea of innate ideas (Plato, Descartes) supports which side of the debate?",
+  "options": {
+   "A": "Nurture",
+   "B": "Empiricism",
+   "C": "Behaviourism",
+   "D": "Nature"
+  },
+  "answer": "D",
+  "explanation": "Innate ideas are inborn, so they support the nature side."
+ },
+ {
+  "id": "PSY-CM101-08-019",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Identical (monozygotic) twins share:",
+  "options": {
+   "A": "All their genes",
+   "B": "About half their genes",
+   "C": "None of their genes",
+   "D": "A quarter of their genes"
+  },
+  "answer": "A",
+  "explanation": "Identical twins come from one fertilised egg and share all their genes. Fraternal twins share about half."
+ },
+ {
+  "id": "PSY-CM101-08-020",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Fraternal (dizygotic) twins share about:",
+  "options": {
+   "A": "All their genes",
+   "B": "Half their genes",
+   "C": "None of their genes",
+   "D": "Three-quarters of their genes"
+  },
+  "answer": "B",
+  "explanation": "Fraternal twins share about half their genes, like ordinary brothers and sisters."
+ },
+ {
+  "id": "PSY-CM101-08-021",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "If identical twins are more alike in a trait than fraternal twins, this suggests that:",
+  "options": {
+   "A": "Environment alone causes the trait",
+   "B": "The trait is learned only at school",
+   "C": "Genes play a part in that trait",
+   "D": "Twins have no genes in common"
+  },
+  "answer": "C",
+  "explanation": "Identical twins share more genes than fraternal twins, so greater similarity among identical twins points to a genetic influence."
+ },
+ {
+  "id": "PSY-CM101-08-022",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "In adoption studies, if adopted children resemble their biological parents more than their adoptive parents, this points to:",
+  "options": {
+   "A": "Nurture",
+   "B": "Dualism",
+   "C": "Free will",
+   "D": "Nature"
+  },
+  "answer": "D",
+  "explanation": "Biological parents pass on genes; adoptive parents provide the environment. Greater resemblance to biological parents points to nature."
+ },
+ {
+  "id": "PSY-CM101-08-023",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "The modern view of the nature–nurture debate is that behaviour results from:",
+  "options": {
+   "A": "The interaction of nature and nurture",
+   "B": "Nature alone",
+   "C": "Nurture alone",
+   "D": "Neither nature nor nurture"
+  },
+  "answer": "A",
+  "explanation": "Today most psychologists agree that heredity and environment interact: genes set a range, and the environment decides where in that range a person ends up."
+ },
+ {
+  "id": "PSY-CM101-08-024",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "A child inherits the potential to be tall but does not reach that height because of poor nutrition. This illustrates:",
+  "options": {
+   "A": "Pure nature",
+   "B": "The interaction of heredity and environment",
+   "C": "Pure nurture",
+   "D": "The mind–body problem"
+  },
+  "answer": "B",
+  "explanation": "Genes provide the potential (nature), but nutrition (nurture) determines whether it is reached, which shows interaction."
+ },
+ {
+  "id": "PSY-CM101-08-025",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Determinism holds that behaviour is:",
+  "options": {
+   "A": "Freely chosen",
+   "B": "Random",
+   "C": "Caused by forces outside our control",
+   "D": "Controlled only by the soul"
+  },
+  "answer": "C",
+  "explanation": "Determinism says behaviour is caused by forces such as the environment or the unconscious, not by free choice."
+ },
+ {
+  "id": "PSY-CM101-08-026",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Which perspective most strongly supports free will?",
+  "options": {
+   "A": "Behavioural",
+   "B": "Psychodynamic",
+   "C": "Biological",
+   "D": "Humanistic"
+  },
+  "answer": "D",
+  "explanation": "The humanistic perspective (Rogers and Maslow) stresses free will and choice. Behaviourism and psychoanalysis are deterministic."
+ },
+ {
+  "id": "PSY-CM101-08-027",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Behaviourism is deterministic because it holds that behaviour is caused by the:",
+  "options": {
+   "A": "Environment",
+   "B": "Soul",
+   "C": "Free choice",
+   "D": "Self-concept"
+  },
+  "answer": "A",
+  "explanation": "Behaviourists, especially Skinner, held that behaviour is determined by the environment."
+ },
+ {
+  "id": "PSY-CM101-08-028",
+  "topic": "8. Psychology, Other Disciplines and the Great Debates",
+  "question": "Psychoanalysis is deterministic because it holds that behaviour is caused by:",
+  "options": {
+   "A": "Free choice",
+   "B": "Unconscious forces",
+   "C": "Self-actualisation",
+   "D": "Reinforcement only"
+  },
+  "answer": "B",
+  "explanation": "Freud held that unconscious forces determine behaviour, which is a deterministic view."
+ }
+]

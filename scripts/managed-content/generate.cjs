@@ -691,6 +691,8 @@ for (const output of outputs) {
   }
 }
 outputs.push(...batch10.outputs(update))
+// First PSY-CM101 and GST102 banks (13 Dec 2026): student access, every practice topic and both exams; source snapshots.
+outputs.push(...require('./psy-gst102-13dec-tests.cjs').outputs(layers))
 if (process.argv[2] === '--check') {
   for (const [filename, generated] of outputs) {
     assert.ok(fs.existsSync(filename), `${path.relative(ROOT, filename)} is missing; regenerate from source`)

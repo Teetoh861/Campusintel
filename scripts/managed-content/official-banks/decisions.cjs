@@ -108,6 +108,10 @@ const OFFICIAL_COURSES = {
   // A copy of ACS207 under ACS-CM207 (owner, 1 Dec 2026), the code and title of the Actuarial Science 200 level list; level and
   // semester from its catalogue course. As ACS213, a copy on a course of its own has no units.
   'ACS-CM207': { title: 'Economics of Insurance', level: '200-level', semesters: ['first-semester'] },
+  // The owner's update of 13 Dec 2026: the catalogue's titles, level and semester. PSY-CM101's guide cover gives 2 units;
+  // GST102's gives none, so it has none. Only the question banks are imported; both guides await her replacement files.
+  'PSY-CM101': { title: 'Introduction to Psychology', level: '100-level', semesters: ['first-semester'], units: 2 },
+  GST102: { title: 'Philosophy & Logic of Science', level: '100-level', semesters: ['first-semester'] },
 }
 
 /** Exam length for the new courses: 50 questions; 40 minutes where the bank has calculation questions, 30 otherwise
@@ -157,6 +161,10 @@ const EXAM_MINUTES = {
   BUA313: 40, 'LAG-EHR215': 30,
   // ACS-CM207 (1 Dec 2026) as ACS207, whose bank has many calculations.
   'ACS-CM207': 40,
+  // The update of 13 Dec 2026, the same rule, both banks read question by question: neither has calculations, so 30
+  // minutes each. PSY-CM101-07-026 recalls the correlation coefficient's range and -027 compares given coefficients;
+  // its other figures are dates, counts and shares to recall. GST102 asks for concepts and logical reasoning.
+  'PSY-CM101': 30, GST102: 30,
 }
 
 module.exports = { APPROVED_ANSWER_KEY_CHANGES, EXAM_MINUTES, EXAM_QUESTIONS, OFFICIAL_COURSES }
