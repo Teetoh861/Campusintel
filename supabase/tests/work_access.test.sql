@@ -45,6 +45,27 @@ insert into work_functions values
   ('public.work_revoke_invitation(uuid,text,uuid)'), ('public.work_add_authenticator(uuid,text,uuid)'),
   ('public.work_remove_authenticator(uuid,text,uuid)'), ('public.work_home(boolean)'), ('public.work_team()'),
   ('public.work_my_authenticators()'), ('public.work_security_events()');
+-- PR 3b-1 (20261210090037, tested in work_auth_gate.test.sql) adds work functions of its own.
+create temporary table later_functions (f regprocedure primary key);
+insert into later_functions values ('private.work_set_access(boolean)'), ('public.work_access_enabled()'),
+  ('public.work_auth_nonce(text,text)'), ('public.work_auth_nonce_cancel(text)'), ('private.work_session_gate()'),
+  ('private.work_factor_gate()'), ('private.work_handle_lifetime(text)'),
+  ('public.work_handle_put(text,text,uuid,uuid,text,timestamptz,text)'), ('public.work_handle_get(text)'),
+  ('public.work_handle_update(text,bigint,text,uuid,uuid,text,timestamptz)'), ('public.work_handle_drop(text)'),
+  ('public.work_handle_take(uuid)'), ('private.work_account_deleted()');
+-- PR 3b-1's grants for these entry points: the server's secret key, or a signed-in work session. Nothing else.
+create temporary table work_grants (f regprocedure primary key, r text not null);
+insert into work_grants select f::regprocedure, 'service_role' from unnest(array['public.work_sign_in_gate(text,text,text)',
+  'public.work_sign_in_failed(text)', 'public.work_sign_in_check(uuid)', 'public.work_claim_code(uuid,text)',
+  'public.work_code_failed(uuid)', 'public.work_start_session(uuid,text)', 'public.work_resume_session(uuid)',
+  'public.work_end_session(uuid)', 'public.work_issue_proof(uuid,uuid,text,text,uuid,jsonb)',
+  'public.work_join_check(text,text,text)', 'public.work_join_link_account(text,uuid)',
+  'public.work_join_add_factor(uuid,text,uuid)', 'public.work_accept_invitation(uuid,text,text)']) f;
+insert into work_grants select f::regprocedure, 'authenticated' from unnest(array[
+  'public.work_create_invitation(uuid,text,text)', 'public.work_revoke_invitation(uuid,text,uuid)',
+  'public.work_add_authenticator(uuid,text,uuid)', 'public.work_remove_authenticator(uuid,text,uuid)',
+  'public.work_home(boolean)', 'public.work_team()', 'public.work_my_authenticators()',
+  'public.work_security_events()']) f;
 
 select has_table('private'::name, t::name, 'private.' || t || ' exists')
   from unnest(array['work_factors', 'work_sessions', 'work_code_claims', 'work_rate_events', 'work_devices']) t;
@@ -52,7 +73,8 @@ select set_eq(
   $$select p.oid::regprocedure::text from pg_proc p
     where p.pronamespace in ('private'::regnamespace, 'public'::regnamespace)
       and (p.proname ~ '^work_' or p.proname in ('require_work', 'team_invitations_guard',
-        'team_memberships_restore_guard', 'action_requests_guard', 'step_up_proofs_guard'))$$,
+        'team_memberships_restore_guard', 'action_requests_guard', 'step_up_proofs_guard'))
+      and p.oid not in (select f from later_functions)$$,
   $$select f::text from work_functions$$,
   'PR 3a adds exactly these functions');
 select ok((select bool_and(relrowsecurity) from pg_class where oid in (select t from work_tables)),
@@ -71,10 +93,14 @@ select ok(not has_sequence_privilege(r, 'private.work_rate_events_id_seq', 'USAG
   r || ' cannot use the rate-event sequence')
   from unnest(array['public', 'anon', 'authenticated', 'service_role']) r;
 select is((select count(*)::integer from pg_proc p where p.oid in (select f from work_functions)
-    and (p.proacl is null or exists (select 1 from aclexplode(p.proacl) a where a.grantee <> p.proowner))), 0,
-  'only the owner may execute a new function: PR 3b grants the work_* entry points');
-select ok(not has_function_privilege(r, f, 'EXECUTE'), r || ' cannot execute ' || f::text)
-  from unnest(array['public', 'anon', 'authenticated', 'service_role']) r, work_functions;
+    and (p.proacl is null or exists (select 1 from aclexplode(p.proacl) a where a.grantee <> p.proowner
+      and a.grantee is distinct from (select g.r::regrole::oid from work_grants g where g.f = p.oid)))), 0,
+  'only the owner, and the one role PR 3b-1 grants an entry point to, may execute a new function');
+select is(has_function_privilege(who.role_name, w.f, 'EXECUTE'),
+  exists (select 1 from work_grants g where g.f = w.f and g.r = who.role_name),
+  who.role_name || case when exists (select 1 from work_grants g where g.f = w.f and g.r = who.role_name)
+    then ' may execute ' else ' cannot execute ' end || w.f::text)
+  from unnest(array['public', 'anon', 'authenticated', 'service_role']) who(role_name), work_functions w;
 select is((select array_agg(f::text order by f::text) from work_functions w join pg_proc p on p.oid = w.f
     where p.proconfig is distinct from array['search_path=""']
       or p.prosecdef <> (p.pronamespace = 'public'::regnamespace)), null::text[],
@@ -371,8 +397,19 @@ create function pg_temp.confirm(p_user uuid) returns void language sql as $$
   update auth.users set email_confirmed_at = now() where id = p_user;
   delete from public.profiles where id = p_user;
 $$;
-create function pg_temp.session(p_session uuid, p_user uuid) returns void language sql as $$
-  insert into auth.sessions (id, user_id, created_at, updated_at, aal) values (p_session, p_user, now(), now(), 'aal1');
+-- Auth opening a session: for a team account, as PR 3b-1's gate requires, with a nonce our server issued just before.
+create function pg_temp.session(p_session uuid, p_user uuid) returns void language plpgsql as $$
+declare
+  v_nonce text := translate(rtrim(encode(sha256(convert_to(gen_random_uuid()::text, 'UTF8')), 'base64'), '='),
+    '+/', '-_');
+begin
+  if private.work_account_marked(p_user) then
+    insert into private.work_auth_nonces (nonce_digest, user_id)
+      values (encode(sha256(convert_to(v_nonce, 'UTF8')), 'hex'), p_user);
+  end if;
+  insert into auth.sessions (id, user_id, created_at, updated_at, aal, user_agent)
+    values (p_session, p_user, now(), now(), 'aal1', 'campusintell-work/' || v_nonce);
+end;
 $$;
 create function pg_temp.enrol(p_factor uuid, p_user uuid, p_name text) returns void language sql as $$
   insert into auth.mfa_factors (id, user_id, friendly_name, factor_type, status, created_at, updated_at)
@@ -1139,7 +1176,7 @@ select is((select count(*)::integer from private.work_code_claims where code_dig
 
 -- ---------------------------------------------------------------------------
 -- The way back (D10): when no active Admin is left, the owner's statement invites an Admin again. A work email is
--- re-invited only once its old account is deleted. (PR 3b marks a deleted account's membership removed; here the
+-- re-invited only once its old account is deleted. (PR 3b-1 marks a deleted account's membership removed; here the
 -- owner's is marked removed by hand first, to show the email refusal.)
 -- ---------------------------------------------------------------------------
 select ok(not private.work_owner_may_restore(), 'while an Admin can act, there is no way back to take');
@@ -1199,7 +1236,8 @@ select is((select array_agg(distinct action order by action) from private.admin_
       'team.invitation.rate_limited', 'team.member.joined', 'sign_in.succeeded', 'sign_in.new_device',
       'sign_in.failed', 'sign_in.refused', 'sign_in.rate_limited', 'code.failed', 'code.reused', 'code.rate_limited',
       'session.resumed', 'session.ended', 'authenticator.added', 'authenticator.removed', 'team.viewed',
-      'security.events_viewed', 'join.rate_limited')), null::text[], 'every audit action is a known code');
+      'security.events_viewed', 'join.rate_limited', 'team.member.unlinked')), null::text[],
+  'every audit action is a known code');
 
 select * from finish();
 rollback;
