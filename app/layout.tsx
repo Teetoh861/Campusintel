@@ -2,6 +2,7 @@
 import localFont from 'next/font/local'
 import { Analytics } from '@vercel/analytics/next'
 import { readStudentChromeState } from '@/lib/auth/server-chrome'
+import { readCampusBotPageOpen } from '@/lib/campus-bot/page-switch'
 
 import '../styles/campusintel.css'
 import './globals.css'
@@ -9,6 +10,7 @@ import '../styles/student-app.css'
 import '../styles/ai-practice.css'
 import '../styles/instant-practice.css'
 import '../styles/campus-bot.css'
+import '../styles/campus-bot-page.css'
 
 import { Nav } from '@/components/chrome/Nav'
 import { Footer } from '@/components/chrome/Footer'
@@ -63,10 +65,12 @@ export default async function RootLayout({
   children,
 }: Readonly<{ children: ReactNode }>): Promise<ReactElement> {
   const chrome = await readStudentChromeState()
+  // Whether the menu offers the Campus Bot page, for a signed-in student only (read at most once a minute).
+  const campusBot = chrome === 'signed-in' && await readCampusBotPageOpen()
   return (
     <html lang="en" className={hanken.variable}>
       <body className="flex min-h-dvh flex-col font-sans">
-        <NavigationSessionProvider initial={chrome}>
+        <NavigationSessionProvider initial={chrome} initialCampusBot={campusBot}>
           <Nav />
           <main id="top" className="flex-1">{children}</main>
           <Footer year={new Date().getFullYear()} />

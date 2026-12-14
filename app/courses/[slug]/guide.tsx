@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { btnGhost, btnNavy } from '@/components/chrome/ui'
 import { studentAction, studentFocusDark } from '@/components/student/ui'
+import { lessonAnchor } from '@/lib/campus-bot/page-view'
 import type { GuideBlock, GuideSpan, GuideTopicPayload } from '@/lib/operator/editor-contract'
 import type { ReactElement, ReactNode } from 'react'
 
@@ -68,8 +69,9 @@ export function GuideTopicBody({ topic, links = {}, level = 2 }: {
       <p className="student-guide-p"><GuideText spans={topic.mustKnow} /></p>
       {topic.introMore && <GuideBlocks blocks={topic.introMore} />}
     </div>
-    {topic.lessons.map(lesson => <section key={lesson.number} className="student-guide-lesson"
-      aria-label={`Lesson ${lesson.number}: ${lesson.title}`}>
+    {/* Each lesson is a place to link to (#lesson-5-3), as a Campus Bot reply's source line does. */}
+    {topic.lessons.map(lesson => <section key={lesson.number} id={lessonAnchor(lesson.number)}
+      className="student-guide-lesson student-anchor" aria-label={`Lesson ${lesson.number}: ${lesson.title}`}>
       <Heading className="student-guide-heading">Lesson {lesson.number}: {lesson.title}</Heading>
       <p className="student-detail-kicker">Must know</p>
       <GuideBlocks blocks={lesson.mustKnow} />

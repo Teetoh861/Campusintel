@@ -1,5 +1,6 @@
-// lib/campus-bot/contract.ts — Campus Bot Explain and Ask Campus Bot as they cross the client boundary. The browser
-// names an attempt and a question, or a topic and what the student typed. The student, the course access, the answer
+// lib/campus-bot/contract.ts — Campus Bot Explain, Ask Campus Bot and the Campus Bot page as they cross the client
+// boundary. The browser names an attempt and a question, a topic and what the student typed, or a course, a saved chat
+// and what the student typed. The student, the course access, the answer
 // key, the notes and every limit are the server's and the database's. No result carries a prompt, a key or a provider
 // detail, and every shape is strict.
 import { z } from 'zod'
@@ -25,6 +26,17 @@ const flashcard = z.object({
 export const flashcardsSchema = z.array(flashcard).min(FLASHCARD_LIMITS.minCards).max(FLASHCARD_LIMITS.maxCards)
 export type Flashcard = z.infer<typeof flashcard>
 
+/** The Campus Bot page's chat about a whole course (20261214100000): the buttons and starters that are chat requests.
+ *  Explain a topic simply names a topic from the study guide; Make flashcards always names one. */
+export const COURSE_CHAT_ACTIONS = ['explain-again', 'flashcards', 'explain-topic'] as const
+export const courseChatAction = z.enum(COURSE_CHAT_ACTIONS)
+export type CourseChatAction = z.infer<typeof courseChatAction>
+/** Whether the student is reading or practising, when the page knows it. */
+export const courseChatMode = z.enum(['reading', 'practising'])
+export type CourseChatMode = z.infer<typeof courseChatMode>
+/** The saved-chat caps (owner decision D5): messages of both sides per chat, chats per course, messages per student. */
+export const COURSE_CHAT_CAPS = { chatMessages: 100, courseChats: 50, savedMessages: 5_000 } as const
+
 const uuid = z.string().uuid().transform(value => value.toLowerCase())
 const courseSlug = z.string().min(1).max(128).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
 const turnText = z.string().min(1).max(CHAT_LIMITS.turnChars)
@@ -44,6 +56,14 @@ export const campusBotCommandSchema = z.discriminatedUnion('operation', [
   z.object({ operation: z.literal('ask'), courseSlug, itemId: uuid, requestId: uuid,
     message: z.string().max(CHAT_LIMITS.messageChars).refine(value => value.trim().length > 0),
     history: z.array(chatTurn).max(CHAT_LIMITS.plusTurns), action: chatAction.optional() }).strict(),
+  // The Campus Bot page: the course, the chat being continued (null: a new one), a fresh id for this message, the
+  // message as the student's turn shows it, and the topic a starter or a reply's button names. The chat so far is read
+  // from the database, never sent. A button's words are its turn; the server decides what it asks.
+  z.object({ operation: z.literal('course-chat'), courseSlug, chatId: uuid.nullable(), requestId: uuid,
+    message: z.string().max(CHAT_LIMITS.messageChars).refine(value => value.trim().length > 0),
+    topicItemId: uuid.optional(), action: courseChatAction.optional(), mode: courseChatMode.optional() }).strict(),
+  // Delete one of the student's saved chats.
+  z.object({ operation: z.literal('delete-chat'), chatId: uuid }).strict(),
 ])
 export type CampusBotCommand = z.input<typeof campusBotCommandSchema>
 export type ParsedCampusBotCommand = z.output<typeof campusBotCommandSchema>
@@ -94,6 +114,35 @@ export const askResultSchema = z.discriminatedUnion('status', [
 ])
 export type AskResult = z.infer<typeof askResultSchema>
 
-export type CampusBotResult = ExplainResult | AskResult
-export type CampusBotProblem = Exclude<CampusBotResult,
-  { status: 'explained' | 'not-covered' | 'check-failed' | 'answered' | 'flashcards' }>
+/** Where a course chat reply comes from: a study guide topic, by its place in the guide, and the lesson ("5.3") when
+ *  the passage is one. The server builds it from the passages it sent, never from the model's words. */
+export const guideSource = z.object({ itemId: uuid, topicNumber: z.number().int().positive(),
+  lesson: z.string().regex(/^[1-9]\d?\.[1-9]\d?$/).nullable() }).strict()
+export type GuideSource = z.infer<typeof guideSource>
+
+export const courseChatResultSchema = z.discriminatedUnion('status', [
+  // A reply, saved in its chat (a new chat's id is the server's), with the study guide passages it drew on.
+  z.object({ status: z.literal('answered'), chatId: uuid, text: replyText, inNotes: z.boolean(), verdict: chatVerdict,
+    check: checkText.nullable(), memoryTrick: z.string().min(1).max(CHAT_LIMITS.memoryTrickChars).nullable(),
+    sources: z.array(guideSource).max(3) }).strict(),
+  z.object({ status: z.literal('flashcards'), chatId: uuid, cards: flashcardsSchema }).strict(),
+  // This message was already answered: it is saved in its chat, which the page reads again.
+  z.object({ status: z.literal('saved'), chatId: uuid }).strict(),
+  // The chat was deleted (here or in another tab), or a cap is reached: nothing was sent or charged.
+  ...(['chat-deleted', 'chat-full', 'course-full', 'saved-full'] as const)
+    .map(status => z.object({ status: z.literal(status) }).strict()),
+  ...shared,
+])
+export type CourseChatResult = z.infer<typeof courseChatResultSchema>
+
+export const deleteChatResultSchema = z.discriminatedUnion('status', [
+  z.object({ status: z.literal('deleted') }).strict(),
+  ...(['not-found', 'disabled', 'signed-out', 'session-changed', 'invalid-request', 'unavailable'] as const)
+    .map(status => z.object({ status: z.literal(status) }).strict()),
+])
+export type DeleteChatResult = z.infer<typeof deleteChatResultSchema>
+
+export type CampusBotResult = ExplainResult | AskResult | CourseChatResult | DeleteChatResult
+export type CampusBotProblem = Exclude<ExplainResult | AskResult | CourseChatResult,
+  { status: 'explained' | 'not-covered' | 'check-failed' | 'answered' | 'flashcards' | 'saved' | 'chat-deleted'
+    | 'chat-full' | 'course-full' | 'saved-full' }>

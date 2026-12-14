@@ -1,11 +1,12 @@
-// lib/campus-bot/client.ts — Browser calls for Explain and Ask Campus Bot.
+// lib/campus-bot/client.ts — Browser calls for Explain, Ask Campus Bot and the Campus Bot page.
 import { AUTH_CONTINUITY_HEADER } from '@/lib/auth/constants'
-import { askResultSchema, explainResultSchema } from './contract'
-import type { AskResult, CampusBotCommand, ExplainResult } from './contract'
+import { askResultSchema, courseChatResultSchema, deleteChatResultSchema, explainResultSchema } from './contract'
+import type { AskResult, CampusBotCommand, CourseChatResult, DeleteChatResult, ExplainResult } from './contract'
 
 // Longer than the server's own deadlines (an explanation and its check, or one reply), so the server always answers first.
 const EXPLAIN_TIMEOUT_MS = 90_000
 const ASK_TIMEOUT_MS = 45_000
+const DELETE_TIMEOUT_MS = 15_000
 
 async function post(command: CampusBotCommand, pageToken: string, timeoutMs: number, request: typeof fetch):
   Promise<unknown> {
@@ -40,5 +41,29 @@ export async function sendChatMessage(command: Extract<CampusBotCommand, { opera
     const parsed = askResultSchema.safeParse(await post(command, pageToken, ASK_TIMEOUT_MS, request))
     if (parsed.success) return parsed.data
   } catch { /* Network failure or timeout: the caller offers Try again with the same requestId. */ }
+  return { status: 'unavailable' }
+}
+
+/**
+ * Send one message in a Campus Bot page chat. Safe to repeat with the same requestId: a message already answered is
+ * `saved` in its chat (the page reads it again), and one still being answered is `in-progress`.
+ */
+export async function sendCourseChatMessage(command: Extract<CampusBotCommand, { operation: 'course-chat' }>,
+  pageToken: string, request: typeof fetch = fetch): Promise<CourseChatResult> {
+  try {
+    const parsed = courseChatResultSchema.safeParse(await post(command, pageToken, ASK_TIMEOUT_MS, request))
+    if (parsed.success) return parsed.data
+  } catch { /* Network failure or timeout: the caller offers Try again with the same requestId. */ }
+  return { status: 'unavailable' }
+}
+
+/** Delete one saved chat. Safe to repeat: a chat already gone answers `not-found`. */
+export async function deleteCourseChat(chatId: string, pageToken: string, request: typeof fetch = fetch):
+  Promise<DeleteChatResult> {
+  try {
+    const parsed = deleteChatResultSchema.safeParse(await post({ operation: 'delete-chat', chatId }, pageToken,
+      DELETE_TIMEOUT_MS, request))
+    if (parsed.success) return parsed.data
+  } catch { /* Network failure or timeout: the dialog stays open with Try again. */ }
   return { status: 'unavailable' }
 }

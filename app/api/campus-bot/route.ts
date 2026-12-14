@@ -1,6 +1,7 @@
-// app/api/campus-bot/route.ts — Campus Bot Explain and Ask Campus Bot. The body names an attempt and a question, or a
-// topic and what the student typed; the student, the access, the answer key, the notes and every limit come from the
-// server and the database (lib/campus-bot/server.ts).
+// app/api/campus-bot/route.ts — Campus Bot Explain, Ask Campus Bot and the Campus Bot page. The body names an attempt
+// and a question, a topic and what the student typed, or a course, a saved chat and what the student typed; the
+// student, the access, the answer key, the notes, the chat so far and every limit come from the server and the
+// database (lib/campus-bot/server.ts).
 import { NextResponse } from 'next/server'
 import { z } from 'zod'
 import { AUTH_CONTINUITY_HEADER } from '@/lib/auth/constants'
@@ -30,6 +31,10 @@ const HTTP_STATUS: Partial<Record<CampusBotResult['status'], number>> = {
   'disabled': 503,
   'unavailable': 503,
   'failed': 502,
+  'chat-deleted': 404,
+  'chat-full': 409,
+  'course-full': 409,
+  'saved-full': 409,
 }
 
 function privateJson(body: unknown, status: number, headers?: Headers): Response {
