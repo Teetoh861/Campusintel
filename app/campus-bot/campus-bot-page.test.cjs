@@ -243,6 +243,8 @@ test('the way back from a chat: Campus Bot on a phone, the course, and the Dashb
   assert.match(css, /^\.campus-bot-chat-date \{ flex: none;/m)
   // A source number is a short link: its tap area grows by padding that a matching negative margin keeps off the line.
   assert.match(css, /^\.campus-bot-source-link \{ margin: 0 -6px; padding: 12px 6px; /m)
+  // Navy and bold like every link students see, never underlined (styles/student-links.test.cjs checks every sheet).
+  assert.match(css, /^\.campus-bot-source-link \{[^}]* color: var\(--student-primary\); font-weight: 700; text-decoration: none; \}$/m)
 }))
 
 test('the menu offers Campus Bot from the first paint: the root layout reads the switch for a signed-in student only',

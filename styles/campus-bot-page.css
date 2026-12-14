@@ -73,8 +73,9 @@ details[open] > summary > .campus-bot-chevron { transform: rotate(180deg); }
 .campus-bot-text strong { font-weight: 700; }
 .campus-bot-eyebrow { margin: 0 0 4px; color: var(--student-signal); font-size: 12px; font-weight: 700; letter-spacing: .08em; line-height: 1.4; text-transform: uppercase; }
 .campus-bot-source { margin: 10px 0 0; padding-top: 8px; border-top: 1px solid var(--student-border); color: var(--student-text-secondary); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
-/* A lesson or topic number is a short link: its tap area reaches past the number without moving the line. */
-.campus-bot-source-link { margin: 0 -6px; padding: 12px 6px; color: var(--student-link); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+/* A lesson or topic number is a short link, navy and bold like Ask's source links: its tap area reaches past the number
+   without moving the line. */
+.campus-bot-source-link { margin: 0 -6px; padding: 12px 6px; color: var(--student-primary); font-weight: 700; text-decoration: none; }
 
 /* The buttons under the newest turn, and a new chat's starters and topics: plain buttons that wrap on a phone. */
 .campus-bot-offers,

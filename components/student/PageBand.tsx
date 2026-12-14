@@ -24,7 +24,7 @@ export function PageBand({ title, lede, context, aside, titleRef, course, trail 
   titleRef?: Ref<HTMLHeadingElement>
 }): ReactElement {
   const heading = <h1 className="student-page-band-title" data-icon={titleIcon ? '' : undefined} ref={titleRef}
-    tabIndex={titleRef ? -1 : undefined}>{titleIcon}{title}</h1>
+    tabIndex={titleRef ? -1 : undefined}>{titleIcon ? <>{titleIcon}{title}</> : title}</h1>
   return <header className="student-page-band">
     <div className="student-workspace student-page-band-inner">
       <div className="student-page-band-body">
