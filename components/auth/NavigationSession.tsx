@@ -8,10 +8,13 @@ import { fetchAuthReply } from '@/lib/auth/client-request'
 import type { ChromeState } from '@/lib/auth/chrome-state'
 import type { ReactElement, ReactNode } from 'react'
 
-type NavigationSession = { status: ChromeState; signedIn: boolean; version: number; continuityToken: string | null }
-const SessionContext = createContext<NavigationSession>({ status: 'unknown', signedIn: false, version: 0, continuityToken: null })
+/** `campusBot`: whether the menu offers the Campus Bot page; false until a signed-in answer says it is open. */
+type NavigationSession = { status: ChromeState; signedIn: boolean; version: number; continuityToken: string | null
+  campusBot: boolean }
+const SessionContext = createContext<NavigationSession>({ status: 'unknown', signedIn: false, version: 0, continuityToken: null,
+  campusBot: false })
 
-type Answer = { status: Exclude<ChromeState, 'unknown'>; continuityToken: string | null }
+type Answer = { status: Exclude<ChromeState, 'unknown'>; continuityToken: string | null; campusBot: boolean }
 
 /** Read only a complete status answer; anything else is no answer. */
 async function lookup(signal: AbortSignal): Promise<Answer | null> {
@@ -26,15 +29,18 @@ async function lookup(signal: AbortSignal): Promise<Answer | null> {
   const continuityToken = 'continuityToken' in result && typeof result.continuityToken === 'string'
     && result.continuityToken ? result.continuityToken : null
   if (signedIn && continuityToken === null) return null
-  return { status: signedIn ? 'signed-in' : 'signed-out', continuityToken }
+  const campusBot = signedIn && 'campusBot' in result && result.campusBot === true
+  return { status: signedIn ? 'signed-in' : 'signed-out', continuityToken, campusBot }
 }
 
-/** Start from the proxy's server-verified answer while a check is pending.
+/** Start from the proxy's server-verified answer while a check is pending, and from the server's read of whether the
+ * Campus Bot page is open, so its menu entry is there from the first paint instead of arriving with the check.
  * A failed or inconclusive answer clears account controls until a definitive answer arrives.
  */
-export function NavigationSessionProvider({ initial, children }: { initial: ChromeState; children: ReactNode }): ReactElement {
-  const [state, setState] = useState<NavigationSession>(() =>
-    ({ status: initial, signedIn: initial === 'signed-in', version: 0, continuityToken: null }))
+export function NavigationSessionProvider({ initial, initialCampusBot = false, children }:
+  { initial: ChromeState; initialCampusBot?: boolean; children: ReactNode }): ReactElement {
+  const [state, setState] = useState<NavigationSession>(() => ({ status: initial, signedIn: initial === 'signed-in', version: 0,
+    continuityToken: null, campusBot: initial === 'signed-in' && initialCampusBot }))
 
   useEffect(() => {
     let controller: AbortController | undefined
@@ -50,8 +56,8 @@ export function NavigationSessionProvider({ initial, children }: { initial: Chro
       if (!active || signal.aborted) return
       setState(previous => {
         if (answer) return { status: answer.status, signedIn: answer.status === 'signed-in', continuityToken: answer.continuityToken,
-          version: previous.version + (previous.status === answer.status ? 0 : 1) }
-        return { status: 'unknown', signedIn: false, continuityToken: null,
+          campusBot: answer.campusBot, version: previous.version + (previous.status === answer.status ? 0 : 1) }
+        return { status: 'unknown', signedIn: false, continuityToken: null, campusBot: false,
           version: previous.version + (previous.status === 'unknown' ? 0 : 1) }
       })
     }

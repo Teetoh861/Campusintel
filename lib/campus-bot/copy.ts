@@ -1,6 +1,6 @@
-// lib/campus-bot/copy.ts — Every line a student reads in Explain, Ask Campus Bot and Quiz me on this topic (owner-approved, 16 November 2026;
-// docs/student-copy.md). Output is labelled Campus Bot. The lines for a student without Campus Bot and for a limit are
-// kept here, with the wording approved for these two features, until the Campus Bot page's own lines match them.
+// lib/campus-bot/copy.ts — Every line a student reads in Explain, Ask Campus Bot and Quiz me on this topic (owner-approved,
+// 16 November 2026) and on the Campus Bot page (13 December 2026); docs/student-copy.md. Output is labelled Campus Bot.
+// The lines for a student without Campus Bot and for a limit are shared by all of them.
 import { accessCopy, formatAccessTime, formatAccessWeekday } from '@/lib/entitlements/presentation'
 
 export const CAMPUS_BOT_COPY = {
@@ -85,6 +85,49 @@ export const CAMPUS_BOT_COPY = {
     subscribe: accessCopy(true).aiNotEntitled,
     'free-pass': 'Campus Bot opens with a free pass.',
     plan: 'Campus Bot is included with a plan.',
+  },
+
+  // The Campus Bot page (owner approval, 13 December 2026): study guide wording throughout (decision D1).
+  page: {
+    title: 'Campus Bot',
+    yourCourses: 'Your courses',
+    newChat: 'New chat',
+    earlierCourses: 'Earlier courses',
+    askAbout: (code: string) => `Ask about ${code}`,
+    answersFrom: (code: string) => `Campus Bot answers from your ${code} study guide.`,
+    explainTopic: 'Explain a topic simply',
+    quizTopic: 'Quiz me on a topic',
+    chooseTopic: 'Choose a topic',
+    topicRow: (number: number, title: string) => `Topic ${number} · ${title}`,
+    message: 'Message Campus Bot',
+    // A starter's turn names its topic, so the chat (and its title) says what was asked.
+    explainTopicTurn: (title: string) => `Explain ${title} simply`,
+    flashcardsTurn: (title: string) => `Make flashcards for ${title}`,
+    source: (code: string) => `From the ${code} study guide · `,
+    notCovered: (code: string) => `This isn’t covered in your ${code} study guide.`,
+    chatFull: 'This chat is full.',
+    courseFull: (code: string, chats: number) => `You’ve reached ${chats} chats for ${code}.`,
+    courseFullLine: 'Delete a chat to start a new one.',
+    savedFull: 'Your saved chats are full.',
+    savedFullLine: 'Delete old chats to send more messages.',
+    earlierCourse: (code: string) => `${code} isn’t one of your current courses.`,
+    noGuides: 'Your courses don’t have a study guide yet.',
+    chatUnavailable: 'We couldn’t load this chat.',
+    deleteChat: 'Delete chat',
+    deleteTitle: 'Delete this chat?',
+    deleteLine: 'You can’t undo this.',
+    cancel: 'Cancel',
+    deleteFailed: 'We couldn’t delete this chat.',
+    deleted: 'Chat deleted.',
+    wasDeleted: 'This chat was deleted.',
+    keep: {
+      '12-months': 'Chats are kept for 12 months after their last message.',
+      '6-months': 'Chats are kept for 6 months after their last message.',
+      '90-days': 'Chats are kept for 90 days after their last message.',
+    },
+    backToCampusBot: 'Back to Campus Bot',
+    backToCourse: 'Back to course',
+    backToChat: 'Back to chat',
   },
 
   limits: {

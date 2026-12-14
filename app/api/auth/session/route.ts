@@ -6,6 +6,7 @@ import { issueAccountContinuityToken, matchesAccountContinuityToken } from '@/li
 import { isStudentAuthEnabled } from '@/lib/auth/config'
 import { authJson } from '@/lib/auth/response'
 import { authUnavailableReason } from '@/lib/auth/unavailable'
+import { readCampusBotPageOpen } from '@/lib/campus-bot/page-switch'
 import { getStudentSessionContext, getStudentSessionUser } from '@/lib/auth/student-state'
 
 /** Return live Auth status; an optional comparison never authorizes profile access. */
@@ -18,12 +19,14 @@ export async function GET(request: Request) {
       : { enabled: false, signedIn: false, sameAccount: false })
     const response = authJson({ enabled: true, signedIn: false })
     try {
-      let status: { enabled: true; signedIn: boolean; sameAccount?: boolean; continuityToken?: string }
+      let status: { enabled: true; signedIn: boolean; sameAccount?: boolean; continuityToken?: string; campusBot?: boolean }
       if (logoutContext) {
-        // Establish chrome's rendered logout identity, never rebind a submitted action on click.
+        // Establish chrome's rendered logout identity, never rebind a submitted action on click. The menu's Campus Bot
+        // entry shows only while the Campus Bot page is open.
         const context = await getStudentSessionContext(response, undefined, { allowRestricted: true })
         status = { enabled: true, signedIn: context !== null,
-          ...(context ? { continuityToken: issueAccountContinuityToken(context.user.id, context.sessionId) } : {}) }
+          ...(context ? { continuityToken: issueAccountContinuityToken(context.user.id, context.sessionId),
+            campusBot: await readCampusBotPageOpen() } : {}) }
       } else if (token === null) {
         status = { enabled: true, signedIn: (await getStudentSessionUser(response, undefined, { allowRestricted: true })) !== null }
       } else {

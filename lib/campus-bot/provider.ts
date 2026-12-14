@@ -54,12 +54,16 @@ const USAGE: Record<FakeKind, TokenUsage> = {
 }
 const LONG = Array.from({ length: 60 }, (_, index) => `Sentence ${index + 1} repeats the point from the notes.`).join(' ')
 
-function kindOf(request: ProviderRequest): FakeKind {
+function keys(request: ProviderRequest): unknown[] {
   const required = (request.outputSchema as { required?: unknown }).required
-  const keys = Array.isArray(required) ? required : []
+  return Array.isArray(required) ? required : []
+}
+
+function kindOf(request: ProviderRequest): FakeKind {
+  const required = keys(request)
   // A chat reply also has a verdict (its marking), so it is told apart first.
-  return keys.includes('cards') ? 'flashcards' : keys.includes('inNotes') ? 'chat' : keys.includes('verdict') ? 'check' : keys.includes('questions') ? 'set'
-    : keys.includes('results') ? 'setCheck' : 'explain'
+  return required.includes('cards') ? 'flashcards' : required.includes('inNotes') ? 'chat' : required.includes('verdict') ? 'check' : required.includes('questions') ? 'set'
+    : required.includes('results') ? 'setCheck' : 'explain'
 }
 
 const QUOTE_WORDS = 12
@@ -191,7 +195,13 @@ export function createFakeCampusBotProvider(script: () => FakeScript = () => ({}
       if (kind === 'flashcards') {
         return { kind: 'completed', text: JSON.stringify(fakeFlashcards(request.user, mode === 'few')), model, usage }
       }
-      if (kind === 'chat') return { kind: 'completed', text: JSON.stringify(fakeChat(request.user, mode)), model, usage }
+      if (kind === 'chat') {
+        // The Campus Bot page's replies also name the passages they used: the first one given, for a reply from it.
+        const reply = fakeChat(request.user, mode)
+        const sourced = keys(request).includes('sources')
+          ? { ...reply, sources: reply.inNotes ? [/<passage id="(N\d+)"/.exec(request.user)?.[1] ?? 'N1'] : [] } : reply
+        return { kind: 'completed', text: JSON.stringify(sourced), model, usage }
+      }
       const passage = /<passage id="(N\d+)"/.exec(request.user)?.[1] ?? 'N1'
       const official = /Official correct option: ([A-H])/.exec(request.user)?.[1] ?? 'A'
       const other = official === 'A' ? 'B' : 'A'

@@ -36,6 +36,14 @@ insert into public.student_bookmarks(user_id,course_id) values ('b1000000-0000-4
 insert into public.student_bookmark_reconciliations(user_id,reconciliation_id,course_ids)
   values ('b1000000-0000-4000-8000-000000000001',gen_random_uuid(),'{}');
 insert into public.auth_recovery_grants values (repeat('a',64),'b1000000-0000-4000-8000-000000000001',repeat('b',64),now(),now()+interval '10 minutes');
+-- A saved Campus Bot chat (20261214100000_campus_bot_page.sql) with its two messages.
+insert into private.campus_bot_chats (id, user_id, course_id, title, message_count, last_message_at)
+  values ('b3000000-0000-4000-8000-000000000001', 'b1000000-0000-4000-8000-000000000001',
+    '40000000-0000-4000-8000-000000000001', 'What is planning?', 2, now());
+insert into private.campus_bot_chat_messages (chat_id, seq, role, text, reply, request_id) values
+  ('b3000000-0000-4000-8000-000000000001', 1, 'student', 'What is planning?', null, gen_random_uuid()),
+  ('b3000000-0000-4000-8000-000000000001', 2, 'bot', 'Planning is deciding in advance.',
+    '{"in_notes":true,"verdict":"none","check":null,"memory_trick":null}', gen_random_uuid());
 insert into private.account_deletion_jobs(user_id,requested_at,deadline,retry_at) values
   ('b1000000-0000-4000-8000-000000000001',statement_timestamp()-interval '746 hours',statement_timestamp()-interval '26 hours',statement_timestamp()-interval '26 hours');
 
@@ -55,6 +63,7 @@ select ok((select retry_at > clock_timestamp() and retry_at <= clock_timestamp()
 select is((select count(*)::integer from auth.users where id = 'b1000000-0000-4000-8000-000000000001'), 1, 'late failure rolls back Auth deletion');
 select is((select count(*)::integer from public.question_reports where reporter_id = 'b1000000-0000-4000-8000-000000000001'), 1, 'late failure rolls back earlier report deletion');
 select is((select count(*)::integer from public.quiz_attempt_answers where attempt_id = 'b2000000-0000-4000-8000-000000000001'), 1, 'late failure rolls back attempt cascade');
+select is((select count(*)::integer from private.campus_bot_chat_messages where chat_id = 'b3000000-0000-4000-8000-000000000001'), 2, 'late failure rolls back saved chat deletion');
 set local role service_role;
 select is((public.run_account_deletion_jobs()->>'failedThisRun')::integer, 0, 'immediate retry honors backoff');
 reset role;
@@ -71,6 +80,8 @@ select is((select count(*)::integer from public.quiz_attempt_questions where att
 select is((select count(*)::integer from public.student_bookmarks where user_id = 'b1000000-0000-4000-8000-000000000001'), 0, 'deleted student bookmarks removed');
 select is((select count(*)::integer from public.student_bookmark_reconciliations where user_id = 'b1000000-0000-4000-8000-000000000001'), 0, 'deleted student import receipts removed');
 select is((select count(*)::integer from public.auth_recovery_grants where user_id = 'b1000000-0000-4000-8000-000000000001'), 0, 'deleted student recovery records removed');
+select is((select count(*)::integer from private.campus_bot_chats where user_id = 'b1000000-0000-4000-8000-000000000001'), 0, 'deleted student saved Campus Bot chats removed');
+select is((select count(*)::integer from private.campus_bot_chat_messages where chat_id = 'b3000000-0000-4000-8000-000000000001'), 0, 'and their messages');
 select is((select count(*)::integer from public.quiz_attempt_questions where attempt_id = 'b2000000-0000-4000-8000-000000000002'), 1, 'other student historical attempt snapshot preserved');
 select is((select count(*)::integer from public.quiz_attempt_answers where attempt_id = 'b2000000-0000-4000-8000-000000000002'), 1, 'other student historical answers preserved');
 select is((select count(*)::integer from public.question_reports where reporter_id = 'b1000000-0000-4000-8000-000000000002' and reviewed_by = 'b1000000-0000-4000-8000-000000000003'), 1, 'unrelated governed operator review preserved');

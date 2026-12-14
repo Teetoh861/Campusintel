@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import ts from 'typescript'
 import { AUTH_PATHS, DEFAULT_AUTH_REDIRECT, STUDENT_HOME_PATH } from '@/lib/auth/constants'
-import { isStudentDestinationActive, STUDENT_DESTINATIONS, STUDENT_FOOTER_GROUPS, STUDENT_NAVIGATION_GROUPS } from './student-navigation'
+import { isStudentDestinationActive, STUDENT_DESTINATIONS, STUDENT_FOOTER_GROUPS, STUDENT_NAVIGATION_GROUPS, withCampusBot } from './student-navigation'
 
 test('current destinations have unique semantic IDs and independent canonical href/label contracts', () => {
   assert.deepEqual(STUDENT_DESTINATIONS, {
@@ -18,9 +18,10 @@ test('current destinations have unique semantic IDs and independent canonical hr
     account: { id: 'account', href: '/account', label: 'Profile' },
     materials: { id: 'materials', href: '/materials', label: 'Ask for specific material' },
     access: { id: 'access', href: '/access', label: 'Plan & Access' },
+    campusBot: { id: 'campusBot', href: '/campus-bot', label: 'Campus Bot' },
   })
   const ids = Object.values(STUDENT_DESTINATIONS).map(destination => destination.id)
-  assert.equal(new Set(ids).size, 9)
+  assert.equal(new Set(ids).size, 10)
   assert.equal(STUDENT_DESTINATIONS.bookmarks.label, 'Bookmarks')
 })
 
@@ -33,6 +34,17 @@ test('locked desktop and menu navigation use canonical objects without contextua
   for (const group of Object.values(STUDENT_NAVIGATION_GROUPS)) {
     for (const destination of group) assert.equal(destination, STUDENT_DESTINATIONS[destination.id])
   }
+})
+
+test('Campus Bot is listed after Courses, in the bar and the menu, only while its page is open', () => {
+  assert.deepEqual(withCampusBot(STUDENT_NAVIGATION_GROUPS.desktop, true).map(destination => destination.id),
+    ['courses', 'campusBot', 'tutors', 'contact', 'account'])
+  assert.deepEqual(withCampusBot(STUDENT_NAVIGATION_GROUPS.menu, true).map(destination => destination.id),
+    ['dashboard', 'courses', 'campusBot', 'tutors', 'contact', 'account'])
+  assert.deepEqual(withCampusBot(STUDENT_NAVIGATION_GROUPS.menu, false), [...STUDENT_NAVIGATION_GROUPS.menu])
+  assert.notEqual(withCampusBot(STUDENT_NAVIGATION_GROUPS.menu, false), STUDENT_NAVIGATION_GROUPS.menu,
+    'the shared group itself is never changed')
+  assert.equal(withCampusBot(STUDENT_NAVIGATION_GROUPS.menu, true)[2], STUDENT_DESTINATIONS.campusBot)
 })
 
 test('Footer subsets use canonical destinations and their one name each', () => {
@@ -48,16 +60,23 @@ test('Footer subsets use canonical destinations and their one name each', () => 
   assert.equal(STUDENT_FOOTER_GROUPS.support[0], STUDENT_DESTINATIONS.contact)
 })
 
-test('only Courses retains descendant active matching and lookalike routes remain inactive', () => {
+test('only Courses and Campus Bot keep descendant active matching and lookalike routes remain inactive', () => {
   for (const pathname of ['/courses', '/courses/', '/courses/accounting', '/courses/accounting/quiz']) {
     assert.equal(isStudentDestinationActive(pathname, STUDENT_DESTINATIONS.courses), true, pathname)
   }
   for (const pathname of ['/', '/course', '/courses-other', '/COURSES', '/courses?filter=all']) {
     assert.equal(isStudentDestinationActive(pathname, STUDENT_DESTINATIONS.courses), false, pathname)
   }
+  // A course's chats are Campus Bot's (/campus-bot/<course>/<chat>); a quiz opened from one stays a course page.
+  for (const pathname of ['/campus-bot', '/campus-bot/accounting', '/campus-bot/accounting/chat']) {
+    assert.equal(isStudentDestinationActive(pathname, STUDENT_DESTINATIONS.campusBot), true, pathname)
+  }
+  for (const pathname of ['/campus-botx', '/courses/accounting/campus-bot/set']) {
+    assert.equal(isStudentDestinationActive(pathname, STUDENT_DESTINATIONS.campusBot), false, pathname)
+  }
   for (const destination of Object.values(STUDENT_DESTINATIONS)) {
     assert.equal(isStudentDestinationActive(destination.href, destination), true)
-    if (destination.id !== 'courses') {
+    if (destination.id !== 'courses' && destination.id !== 'campusBot') {
       assert.equal(isStudentDestinationActive(`${destination.href}/nested`, destination), false)
     }
     assert.equal(isStudentDestinationActive('/unrelated', destination), false)

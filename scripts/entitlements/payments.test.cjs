@@ -457,6 +457,7 @@ test('Campus Bot Explain and Ask: switches, limits, the checker, calculation cou
   await h.run(['campus-bot-feature', '--feature', 'explain', '--state', 'on', ...NOTE])
   await h.run(['campus-bot-feature', '--feature', 'ask', '--state', 'off', ...NOTE])
   await h.run(['campus-bot-feature', '--feature', 'topic-sets', '--state', 'on', ...NOTE])
+  await h.run(['campus-bot-feature', '--feature', 'course-chat', '--state', 'off', ...NOTE])
   await h.run(['campus-bot-reply-limits', '--pass-explanations', '6', '--daily-messages', '12000', ...NOTE])
   await h.run(['campus-bot-checker', '--model', 'sonnet', ...NOTE])
   await h.run(['campus-bot-course', '--course', 'business-mathematics', '--calculation', 'on', ...NOTE])
@@ -469,6 +470,7 @@ test('Campus Bot Explain and Ask: switches, limits, the checker, calculation cou
     { fn: 'admin_set_campus_bot_feature', body: { p_feature: 'explain', p_enabled: true, ...said } },
     { fn: 'admin_set_campus_bot_feature', body: { p_feature: 'ask', p_enabled: false, ...said } },
     { fn: 'admin_set_campus_bot_feature', body: { p_feature: 'topic-sets', p_enabled: true, ...said } },
+    { fn: 'admin_set_campus_bot_feature', body: { p_feature: 'course-chat', p_enabled: false, ...said } },
     { fn: 'admin_set_campus_bot_reply_limits', body: { p_pass_explanations: 6, p_pass_chat_messages: null,
       p_daily_explanations: null, p_daily_chat_messages: 12000, p_undelivered_per_day: null, ...said } },
     { fn: 'admin_set_campus_bot_checker', body: { p_model: 'sonnet', ...said } },
@@ -480,13 +482,14 @@ test('Campus Bot Explain and Ask: switches, limits, the checker, calculation cou
     { fn: 'admin_campus_bot_explanations', body: { p_content_key: 'business-statistics', p_limit: 20 } },
   ])
   await assert.rejects(h.run(['campus-bot-feature', '--feature', 'sets', '--state', 'on', ...NOTE]), /--feature is required/)
+  await assert.rejects(h.run(['campus-bot-feature', '--feature', 'chat', '--state', 'on', ...NOTE]), /--feature is required/)
   await assert.rejects(h.run(['campus-bot-feature', '--feature', 'ask', '--state', 'yes', ...NOTE]), /--state is required/)
   await assert.rejects(h.run(['campus-bot-feature', '--feature', 'ask', '--state', 'on']), /--actor is required/)
   await assert.rejects(h.run(['campus-bot-reply-limits', ...NOTE]), /needs --pass-explanations/)
   await assert.rejects(h.run(['campus-bot-course', '--course', 'Business Maths', '--calculation', 'on', ...NOTE]), /--course is required/)
   await assert.rejects(h.run(['campus-bot-clear-explanations', '--course', 'business-statistics', ...NOTE]), /add --confirm/)
   await assert.rejects(h.run(['campus-bot-cap', '--step', 'reply', '--read', '1', ...NOTE]), /--step is required/)
-  assert.equal(h.requests.length, 10, 'refused commands send nothing')
+  assert.equal(h.requests.length, 11, 'refused commands send nothing')
 })
 
 test('Quiz me on this topic: the model that checks a topic set on a calculation course', async () => {

@@ -82,6 +82,8 @@ whether a quote is used out of context. Sets therefore stay labelled
 | Question sets | `ai_practice_generations.question_set` | 30 days | `purge_expired_ai_practice()` |
 | Usage ledger (tokens, cost, model, no content) | `ai_usage_events` | Life of the account | Account deletion cascade |
 | AI grant | `ai_allowance_windows` | Life of the account | Account deletion cascade |
+| Campus Bot page chats (messages and replies as shown) | `private.campus_bot_chats`, `private.campus_bot_chat_messages` | 12 months after the last message with paid Plus, 6 months with a paid plan or Early Access, otherwise 90 days; a plan's period lasts 30 days after it ends | The student (Delete chat), `private.purge_campus_bot_chats()` daily, account deletion cascade |
+| Campus Bot replies ledger (tokens, request ids, no page chat text) | `private.campus_bot_replies` | Life of the account | Account deletion cascade |
 
 Students read only their own documents and sets through RLS, and only with a
 live, unscheduled account session (`private.has_live_account_session()`, as
