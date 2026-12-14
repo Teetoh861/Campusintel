@@ -96,6 +96,40 @@ test('the promo switch and its report call narrow functions; the switch needs on
   assert.equal(h.requests.length, 3, 'a refused command sends nothing')
 })
 
+test('report recipients replace the list; exclusions and recipient changes need valid input, actor and reason', async () => {
+  const h = harness()
+  await h.run(['promo-report-to', '--code', 'legacy500', '--to', 'TEAM@EXAMPLE.TEST, association@example.test', ...NOTE])
+  await h.run(['promo-report-to', '--code', 'LEGACY500', '--to', 'none', ...NOTE])
+  await h.run(['promo-report-exclude', '--order', ORDER, ...NOTE])
+  assert.deepEqual(h.requests, [
+    { fn: 'admin_set_promo_report_to', body: { p_code: 'LEGACY500', p_to: ['team@example.test', 'association@example.test'],
+      p_actor: 'ops', p_reason: 'support ticket 42' } },
+    { fn: 'admin_set_promo_report_to', body: { p_code: 'LEGACY500', p_to: [], p_actor: 'ops', p_reason: 'support ticket 42' } },
+    { fn: 'admin_exclude_promo_report_order', body: { p_order_id: ORDER, p_actor: 'ops', p_reason: 'support ticket 42' } },
+  ])
+  for (const to of ['', 'a@example.test,a@EXAMPLE.TEST', 'none,a@example.test', 'a@', 'x\n@example.test',
+    'Name <a@example.test>', ',a@example.test', 'a@example.test,', Array.from({ length: 6 }, (_, i) => `a${i}@example.test`).join(',')]) {
+    await assert.rejects(h.run(['promo-report-to', '--code', 'LEGACY500', '--to', to, ...NOTE]), /--to/)
+  }
+  for (const command of [['promo-report-to', '--code', 'LEGACY500', '--to', 'team@example.test'],
+    ['promo-report-exclude', '--order', ORDER]]) {
+    await assert.rejects(h.run(command), /--actor/)
+    await assert.rejects(h.run([...command, '--actor', 'Ops']), /--reason/)
+  }
+  await assert.rejects(h.run(['promo-report-exclude', '--order', 'bad', ...NOTE]), /--order/)
+  await assert.rejects(h.run(['promo-report-to', '--code', 'bad-code', '--to', 'none', ...NOTE]), /--code/)
+  assert.equal(h.requests.length, 3, 'invalid commands make no request')
+})
+
+test('one recipient command waits for an admitted send before replacing the list', async () => {
+  let tries = 0
+  const h = harness({ admin_set_promo_report_to: () => ({ state: ++tries === 1 ? 'sending' : 'changed' }) })
+  await h.run(['promo-report-to', '--code', 'LEGACY500', '--to', 'none', ...NOTE])
+  assert.equal(h.requests.length, 2)
+  assert.deepEqual(h.requests[0], h.requests[1])
+  assert.equal(h.printed().state, 'changed')
+})
+
 test('refund is a dry run by default: eligibility with keyed identity hashes, no email anywhere, nothing written', async () => {
   const h = harness({ admin_payment_status: orderStatus(), refund_eligibility: { standard_allowed: true } })
   await h.run(['refund', '--order', ORDER, '--class', 'standard', '--requested-at', '2026-11-02T12:30:00Z', ...NOTE])

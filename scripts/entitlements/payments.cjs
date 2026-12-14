@@ -1,5 +1,5 @@
 // scripts/entitlements/payments.cjs — Payment commands for ops.cjs. Same conventions: --actor and --reason on every
-// change, audited by the database function it calls; nothing prints an email, card or bank detail. Commands that ask
+// change, audited by the database function it calls; no student email, card or bank detail is printed. Commands that ask
 // the payment provider (payment-verify, payment-fulfil, refund --confirm, refund-retry, reconcile-now) reuse the
 // server's code in lib/payments, so they run with the TypeScript loader:
 //   node -r ./lib/auth/test-loader.cjs scripts/entitlements/ops.cjs <command> ...
@@ -12,6 +12,9 @@ const REFUND_CLASSES = /^(standard|our-fault|duplicate|excess)$/
 const COURSE_KEY = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 // A promo code as students type it; the database takes it in capitals (20261212120000_promo_codes.sql).
 const PROMO_CODE = /^[A-Za-z0-9]{3,32}$/
+const REPORT_INBOX = /^[^\s@,<>"()]{1,64}@[A-Za-z0-9-]{1,63}(?:\.[A-Za-z0-9-]{1,63})+$/
+const REPORT_REMOVAL_WAIT_MS = 125_000
+const REPORT_REMOVAL_POLL_MS = 2_000
 const AUTH_TIMEOUT_MS = 30_000
 // Operator writes may wait behind account locks: 15 seconds (lib/payments/timeouts.ts OPERATOR_WRITE_TIMEOUT_MS). A write
 // that times out may still have been recorded: check payment-status, then refund-retry (docs/payments-operations.md).
@@ -32,6 +35,25 @@ function paymentsLib() {
 function isoTime(value, name) {
   if (Number.isNaN(Date.parse(value))) throw new Error(`${name} must be an ISO time`)
   return new Date(value).toISOString()
+}
+
+function reportTo(value) {
+  if (value === 'none') return []
+  const to = value.split(',').map(address => address.trim().toLowerCase())
+  if (to.length > 5 || to.some(address => address.length > 254 || !REPORT_INBOX.test(address))
+      || new Set(to).size !== to.length) throw new Error('--to needs up to five distinct email addresses, or none')
+  return to
+}
+
+/** One command also handles removal during a send: wait for its bounded lease, then replace the list atomically. */
+async function setReportTo(rpc, body) {
+  const deadline = Date.now() + REPORT_REMOVAL_WAIT_MS
+  while (true) {
+    const result = await rpc('admin_set_promo_report_to', body, operatorWrite())
+    if (result?.state !== 'sending') return result
+    if (Date.now() >= deadline) throw new Error('a report is still sending; addresses are unchanged; repeat promo-report-to')
+    await new Promise(resolve => setTimeout(resolve, REPORT_REMOVAL_POLL_MS))
+  }
 }
 
 /** The order as the service role sees it (admin_payment_status): its student id (null once the account is gone) and
@@ -217,6 +239,15 @@ function paymentCommand(command, opts, ctx) {
       ...note() })
     case 'promo-uses': return async () => ctx.rpc('admin_promo_code_uses', {
       p_code: required(opts, 'code', PROMO_CODE).toUpperCase() })
+    case 'promo-report-to': {
+      const body = { p_code: required(opts, 'code', PROMO_CODE).toUpperCase(),
+        p_to: reportTo(required(opts, 'to')), ...note() }
+      return () => setReportTo(ctx.rpc, body)
+    }
+    case 'promo-report-exclude': {
+      const body = { p_order_id: required(opts, 'order', UUID), ...note() }
+      return () => ctx.rpc('admin_exclude_promo_report_order', body, operatorWrite())
+    }
     case 'campus-bot-model': return async () => ctx.rpc('admin_set_campus_bot_model', {
       p_model: required(opts, 'model', /^[a-z][a-z0-9-]{0,39}$/), p_price_weight: integer(opts, 'weight'), ...note() })
     case 'campus-bot-cap': return async () => ctx.rpc('admin_set_campus_bot_request_cap', {
