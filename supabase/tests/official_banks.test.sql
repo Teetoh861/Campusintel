@@ -10,6 +10,7 @@ select is(private.ins_cm201_2dec_theory('rollback'), 'rolled-back', '2 Dec INS-C
 select is(private.ins_cm201_2dec_guide('rollback'), 'rolled-back', '2 Dec INS-CM201 guide rolled back for this earlier-layer test');
 
 create temporary table bank_applicability_start on commit drop as select * from public.course_applicability;
+create temporary table bank_free_flags_start on commit drop as select id, is_free from public.institutional_courses;
 
 create temporary table bank_rows on commit drop as
   select (select count(*) from public.managed_content_items) items,
@@ -909,8 +910,8 @@ select is(private.official_bank_eco201_revision('rollback'), 'rolled-back', 'ECO
 -- ECO201: a new course
 select is((select content_key from public.courses where id = 'da06b311-1382-53a8-8057-d3513764c222' and is_shared is null),
   'introduction-microeconomics', 'ECO201: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ECO201'), false,
-  'ECO201: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ECO201'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ECO201')), 'ECO201: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ECO201'),
   'da06b311-1382-53a8-8057-d3513764c222'::uuid, 'ECO201: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ECO201'),
@@ -1054,8 +1055,8 @@ select is(private.official_bank_lag_acs209_revision('rollback'), 'rolled-back', 
 -- LAG-ACS209: a new course
 select is((select content_key from public.courses where id = '66dc36be-2c4d-5821-ac32-a5c8e4ae4886' and is_shared is null),
   'business-statistics-1', 'LAG-ACS209: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-ACS209'), false,
-  'LAG-ACS209: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-ACS209'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-ACS209')), 'LAG-ACS209: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-ACS209'),
   '66dc36be-2c4d-5821-ac32-a5c8e4ae4886'::uuid, 'LAG-ACS209: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-ACS209'),
@@ -1243,8 +1244,8 @@ select is(private.official_bank_lag_acs213_revision('rollback'), 'rolled-back', 
 -- LAG-ACS213: a new course
 select is((select content_key from public.courses where id = 'e6ebc3e3-e990-5459-84af-06a4f05aea89' and is_shared is null),
   'mathematics-business', 'LAG-ACS213: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-ACS213'), false,
-  'LAG-ACS213: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-ACS213'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-ACS213')), 'LAG-ACS213: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-ACS213'),
   'e6ebc3e3-e990-5459-84af-06a4f05aea89'::uuid, 'LAG-ACS213: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-ACS213'),
@@ -1432,8 +1433,8 @@ select is(private.official_bank_fin_cm209_revision('rollback'), 'rolled-back', '
 -- FIN-CM209: a new course
 select is((select content_key from public.courses where id = '58f61fa3-cc23-5d99-bde7-5581043985ed' and is_shared is null),
   'elements-banking', 'FIN-CM209: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN-CM209'), false,
-  'FIN-CM209: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN-CM209'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN-CM209')), 'FIN-CM209: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN-CM209'),
   '58f61fa3-cc23-5d99-bde7-5581043985ed'::uuid, 'FIN-CM209: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN-CM209'),
@@ -1517,8 +1518,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- AMS101: a new course
 select is((select content_key from public.courses where id = 'fa9abff6-1f94-5735-bbd3-c9104da6df05' and is_shared is null),
   'principles-management', 'AMS101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'AMS101'), false,
-  'AMS101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'AMS101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'AMS101')), 'AMS101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'AMS101'),
   'fa9abff6-1f94-5735-bbd3-c9104da6df05'::uuid, 'AMS101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'AMS101'),
@@ -1706,8 +1707,8 @@ select is(private.official_bank_ams103_revision('rollback'), 'rolled-back', 'AMS
 -- AMS103: a new course
 select is((select content_key from public.courses where id = '0264c494-3ae3-5279-b2a2-2ae91167839e' and is_shared is null),
   'introduction-computer', 'AMS103: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'AMS103'), false,
-  'AMS103: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'AMS103'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'AMS103')), 'AMS103: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'AMS103'),
   '0264c494-3ae3-5279-b2a2-2ae91167839e'::uuid, 'AMS103: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'AMS103'),
@@ -1895,8 +1896,8 @@ select is(private.official_bank_acc101_revision('rollback'), 'rolled-back', 'ACC
 -- ACC101: a new course
 select is((select content_key from public.courses where id = 'bf4eae11-b8cf-51d1-bfb1-5f32b1b2d55a' and is_shared is null),
   'introduction-financial-accounting-1', 'ACC101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ACC101'), false,
-  'ACC101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ACC101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ACC101')), 'ACC101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ACC101'),
   'bf4eae11-b8cf-51d1-bfb1-5f32b1b2d55a'::uuid, 'ACC101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ACC101'),
@@ -2084,8 +2085,8 @@ select is(private.official_bank_eco101_revision('rollback'), 'rolled-back', 'ECO
 -- ECO101: a new course
 select is((select content_key from public.courses where id = 'e01c0d3f-3f5e-5197-b96f-ac7935fc2fe8' and is_shared is null),
   'principles-economics-1', 'ECO101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ECO101'), false,
-  'ECO101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ECO101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ECO101')), 'ECO101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ECO101'),
   'e01c0d3f-3f5e-5197-b96f-ac7935fc2fe8'::uuid, 'ECO101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ECO101'),
@@ -2165,8 +2166,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- BUA101: a new course
 select is((select content_key from public.courses where id = '3377fae6-5ab9-5742-95e3-75b94650a294' and is_shared is null),
   'introduction-business-1', 'BUA101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'BUA101'), false,
-  'BUA101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'BUA101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'BUA101')), 'BUA101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'BUA101'),
   '3377fae6-5ab9-5742-95e3-75b94650a294'::uuid, 'BUA101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'BUA101'),
@@ -2525,8 +2526,8 @@ select is(private.official_bank_fin101_revision('rollback'), 'rolled-back', 'FIN
 -- FIN101: a new course
 select is((select content_key from public.courses where id = '203d7e61-c829-5419-a664-5a478e05a8a6' and is_shared is null),
   'introduction-finance', 'FIN101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN101'), false,
-  'FIN101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN101')), 'FIN101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN101'),
   '203d7e61-c829-5419-a664-5a478e05a8a6'::uuid, 'FIN101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN101'),
@@ -2714,8 +2715,8 @@ select is(private.official_bank_ins101_revision('rollback'), 'rolled-back', 'INS
 -- INS101: a new course
 select is((select content_key from public.courses where id = 'cd0f182c-a770-5232-892c-22fdc00d8686' and is_shared is null),
   'introduction-insurance', 'INS101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'INS101'), false,
-  'INS101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'INS101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'INS101')), 'INS101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'INS101'),
   'cd0f182c-a770-5232-892c-22fdc00d8686'::uuid, 'INS101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'INS101'),
@@ -2903,8 +2904,8 @@ select is(private.official_bank_soc101_revision('rollback'), 'rolled-back', 'SOC
 -- SOC101: a new course
 select is((select content_key from public.courses where id = 'f0a98038-5829-537e-bb07-a06605f6e2a4' and is_shared is null),
   'introduction-sociology-1', 'SOC101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'SOC101'), false,
-  'SOC101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'SOC101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'SOC101')), 'SOC101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'SOC101'),
   'f0a98038-5829-537e-bb07-a06605f6e2a4'::uuid, 'SOC101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'SOC101'),
@@ -3090,8 +3091,8 @@ select is(private.official_bank_acs101_revision('rollback'), 'rolled-back', 'ACS
 -- ACS101: a new course
 select is((select content_key from public.courses where id = 'd1b6b70d-037b-5e9e-a4d4-17103525cc56' and is_shared is null),
   'introduction-actuarial-science', 'ACS101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ACS101'), false,
-  'ACS101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ACS101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ACS101')), 'ACS101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ACS101'),
   'd1b6b70d-037b-5e9e-a4d4-17103525cc56'::uuid, 'ACS101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ACS101'),
@@ -3279,8 +3280,8 @@ select is(private.official_bank_pul101_revision('rollback'), 'rolled-back', 'PUL
 -- PUL101: a new course
 select is((select content_key from public.courses where id = '4df568c2-4a68-52ab-80d6-380e5921d119' and is_shared is null),
   'legal-methods-1', 'PUL101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'PUL101'), false,
-  'PUL101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'PUL101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'PUL101')), 'PUL101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'PUL101'),
   '4df568c2-4a68-52ab-80d6-380e5921d119'::uuid, 'PUL101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'PUL101'),
@@ -3360,8 +3361,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- LAG-BUA111: a new course
 select is((select content_key from public.courses where id = '0d6682a1-b7b0-5109-b86a-2fabbfbea8b4' and is_shared is null),
   'principles-marketing', 'LAG-BUA111: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-BUA111'), false,
-  'LAG-BUA111: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-BUA111'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-BUA111')), 'LAG-BUA111: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-BUA111'),
   '0d6682a1-b7b0-5109-b86a-2fabbfbea8b4'::uuid, 'LAG-BUA111: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-BUA111'),
@@ -3441,8 +3442,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- LAG-BUA123: a new course
 select is((select content_key from public.courses where id = 'ced55987-74eb-5998-929a-c1d5275c5a3b' and is_shared is null),
   'marketing-communication', 'LAG-BUA123: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-BUA123'), false,
-  'LAG-BUA123: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-BUA123'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-BUA123')), 'LAG-BUA123: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-BUA123'),
   'ced55987-74eb-5998-929a-c1d5275c5a3b'::uuid, 'LAG-BUA123: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-BUA123'),
@@ -3522,8 +3523,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- LAG-BUA125: a new course
 select is((select content_key from public.courses where id = 'caf0ea5d-6cc0-5bd0-8719-c6f1a95ceec1' and is_shared is null),
   'managerial-economics', 'LAG-BUA125: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-BUA125'), false,
-  'LAG-BUA125: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-BUA125'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-BUA125')), 'LAG-BUA125: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-BUA125'),
   'caf0ea5d-6cc0-5bd0-8719-c6f1a95ceec1'::uuid, 'LAG-BUA125: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-BUA125'),
@@ -3603,8 +3604,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- FIN216: a new course
 select is((select content_key from public.courses where id = '8e4bf369-a375-52bc-b5c2-fa55b4d5676c' and is_shared is null),
   'fundamentals-deposit-insurance', 'FIN216: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN216'), false,
-  'FIN216: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN216'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN216')), 'FIN216: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN216'),
   '8e4bf369-a375-52bc-b5c2-fa55b4d5676c'::uuid, 'FIN216: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN216'),
@@ -3684,8 +3685,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- TAX-CM223: a new course
 select is((select content_key from public.courses where id = 'b7bba625-d122-5afa-8b13-127d96411059' and is_shared is null),
   'business-taxation-2', 'TAX-CM223: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'TAX-CM223'), false,
-  'TAX-CM223: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'TAX-CM223'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'TAX-CM223')), 'TAX-CM223: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'TAX-CM223'),
   'b7bba625-d122-5afa-8b13-127d96411059'::uuid, 'TAX-CM223: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'TAX-CM223'),
@@ -4106,8 +4107,8 @@ select is(private.official_bank_acc_cm203_revision('rollback'), 'rolled-back', '
 -- ACC-CM203: a new course
 select is((select content_key from public.courses where id = '08ffa360-5d0b-50f9-8e66-0fd42927f57a' and is_shared is null),
   'corporate-governance-accounting-ethics', 'ACC-CM203: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ACC-CM203'), false,
-  'ACC-CM203: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ACC-CM203'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ACC-CM203')), 'ACC-CM203: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ACC-CM203'),
   '08ffa360-5d0b-50f9-8e66-0fd42927f57a'::uuid, 'ACC-CM203: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ACC-CM203'),
@@ -4306,8 +4307,8 @@ select is(private.official_bank_acs207_revision('rollback'), 'rolled-back', 'ACS
 -- ACS207: a new course
 select is((select content_key from public.courses where id = '68044077-1d65-5064-83ba-fbbfaa37ce50' and is_shared is null),
   'economics-insurance', 'ACS207: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ACS207'), false,
-  'ACS207: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ACS207'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ACS207')), 'ACS207: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ACS207'),
   '68044077-1d65-5064-83ba-fbbfaa37ce50'::uuid, 'ACS207: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ACS207'),
@@ -4506,8 +4507,8 @@ select is(private.official_bank_ins_cm201_revision('rollback'), 'rolled-back', '
 -- INS-CM201: a new course
 select is((select content_key from public.courses where id = '8c7a2c13-6461-5530-9b48-510705b72906' and is_shared is null),
   'law-tort', 'INS-CM201: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'INS-CM201'), false,
-  'INS-CM201: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'INS-CM201'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'INS-CM201')), 'INS-CM201: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'INS-CM201'),
   '8c7a2c13-6461-5530-9b48-510705b72906'::uuid, 'INS-CM201: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'INS-CM201'),
@@ -4706,8 +4707,8 @@ select is(private.official_bank_ins_cm203_revision('rollback'), 'rolled-back', '
 -- INS-CM203: a new course
 select is((select content_key from public.courses where id = '0f7a2118-48f0-529f-b649-8d5ec87bf1b8' and is_shared is null),
   'life-assurance', 'INS-CM203: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'INS-CM203'), false,
-  'INS-CM203: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'INS-CM203'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'INS-CM203')), 'INS-CM203: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'INS-CM203'),
   '0f7a2118-48f0-529f-b649-8d5ec87bf1b8'::uuid, 'INS-CM203: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'INS-CM203'),
@@ -4906,8 +4907,8 @@ select is(private.official_bank_ins_cm205_revision('rollback'), 'rolled-back', '
 -- INS-CM205: a new course
 select is((select content_key from public.courses where id = 'aa1c7925-8091-5641-b150-a420763d5000' and is_shared is null),
   'insurance-broking', 'INS-CM205: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'INS-CM205'), false,
-  'INS-CM205: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'INS-CM205'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'INS-CM205')), 'INS-CM205: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'INS-CM205'),
   'aa1c7925-8091-5641-b150-a420763d5000'::uuid, 'INS-CM205: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'INS-CM205'),
@@ -5044,8 +5045,8 @@ select is(private.official_bank_lag_ehr111_revision('rollback'), 'rolled-back', 
 -- LAG-EHR111: a new course
 select is((select content_key from public.courses where id = '997eb007-37e6-5c1d-94d5-c0e307a4b038' and is_shared is null),
   'labour-history', 'LAG-EHR111: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR111'), false,
-  'LAG-EHR111: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR111'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-EHR111')), 'LAG-EHR111: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-EHR111'),
   '997eb007-37e6-5c1d-94d5-c0e307a4b038'::uuid, 'LAG-EHR111: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-EHR111'),
@@ -5182,8 +5183,8 @@ select is(private.official_bank_lag_ehr113_revision('rollback'), 'rolled-back', 
 -- LAG-EHR113: a new course
 select is((select content_key from public.courses where id = '1d3adfdf-9c26-5880-bdfc-49844a0cb409' and is_shared is null),
   'principles-economics', 'LAG-EHR113: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR113'), false,
-  'LAG-EHR113: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR113'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-EHR113')), 'LAG-EHR113: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-EHR113'),
   '1d3adfdf-9c26-5880-bdfc-49844a0cb409'::uuid, 'LAG-EHR113: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-EHR113'),
@@ -5320,8 +5321,8 @@ select is(private.official_bank_lag_ehr213_revision('rollback'), 'rolled-back', 
 -- LAG-EHR213: a new course
 select is((select content_key from public.courses where id = '74999aa1-351b-58fb-b1ea-b37fb8602bff' and is_shared is null),
   'international-labour-institutions', 'LAG-EHR213: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR213'), false,
-  'LAG-EHR213: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR213'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-EHR213')), 'LAG-EHR213: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-EHR213'),
   '74999aa1-351b-58fb-b1ea-b37fb8602bff'::uuid, 'LAG-EHR213: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-EHR213'),
@@ -5520,8 +5521,8 @@ select is(private.official_bank_tax_cm313_revision('rollback'), 'rolled-back', '
 -- TAX-CM313: a new course
 select is((select content_key from public.courses where id = '3447903d-2daa-5b0c-a73b-20e5942755a7' and is_shared is null),
   'business-law-1-mercantile-law', 'TAX-CM313: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'TAX-CM313'), false,
-  'TAX-CM313: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'TAX-CM313'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'TAX-CM313')), 'TAX-CM313: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'TAX-CM313'),
   '3447903d-2daa-5b0c-a73b-20e5942755a7'::uuid, 'TAX-CM313: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'TAX-CM313'),
@@ -5601,8 +5602,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- LAG-EHR121: a new course
 select is((select content_key from public.courses where id = '5e485a34-f0a4-54dc-b71a-fd5269c41cf2' and is_shared is null),
   'elements-labour-management-relations', 'LAG-EHR121: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR121'), false,
-  'LAG-EHR121: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR121'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-EHR121')), 'LAG-EHR121: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-EHR121'),
   '5e485a34-f0a4-54dc-b71a-fd5269c41cf2'::uuid, 'LAG-EHR121: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-EHR121'),
@@ -5682,8 +5683,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- INS301: a new course
 select is((select content_key from public.courses where id = '1941d166-6048-57b1-bda7-e35888f2facc' and is_shared is null),
   'risk-management-1', 'INS301: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'INS301'), false,
-  'INS301: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'INS301'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'INS301')), 'INS301: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'INS301'),
   '1941d166-6048-57b1-bda7-e35888f2facc'::uuid, 'INS301: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'INS301'),
@@ -5825,8 +5826,8 @@ select is(private.official_bank_ins303_wording_revision('rollback'), 'rolled-bac
 -- INS303: a new course
 select is((select content_key from public.courses where id = '4ea4395d-3b6d-50e7-b429-f11c6a2208ec' and is_shared is null),
   'property-pecuniary-insurance-1', 'INS303: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'INS303'), false,
-  'INS303: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'INS303'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'INS303')), 'INS303: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'INS303'),
   '4ea4395d-3b6d-50e7-b429-f11c6a2208ec'::uuid, 'INS303: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'INS303'),
@@ -6032,8 +6033,8 @@ select is(private.official_bank_bua305_revision('rollback'), 'rolled-back', 'BUA
 -- BUA305: a new course
 select is((select content_key from public.courses where id = '697f277c-6bf1-5cf5-b899-85ffbc88cdad' and is_shared is null),
   'financial-management', 'BUA305: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'BUA305'), false,
-  'BUA305: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'BUA305'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'BUA305')), 'BUA305: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'BUA305'),
   '697f277c-6bf1-5cf5-b899-85ffbc88cdad'::uuid, 'BUA305: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'BUA305'),
@@ -6175,8 +6176,8 @@ select is(private.official_bank_eco203_wording_revision('rollback'), 'rolled-bac
 -- ECO203: a new course
 select is((select content_key from public.courses where id = 'be6c9efb-2eee-5abb-8800-b90bbcdf88f3' and is_shared is null),
   'introduction-macroeconomics', 'ECO203: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ECO203'), false,
-  'ECO203: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ECO203'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ECO203')), 'ECO203: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ECO203'),
   'be6c9efb-2eee-5abb-8800-b90bbcdf88f3'::uuid, 'ECO203: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ECO203'),
@@ -6318,8 +6319,8 @@ select is(private.official_bank_eco205_wording_revision('rollback'), 'rolled-bac
 -- ECO205: a new course
 select is((select content_key from public.courses where id = 'a7307640-bba3-5e8f-bdb0-4e8f59d1e1bb' and is_shared is null),
   'structure-nigerian-economy', 'ECO205: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ECO205'), false,
-  'ECO205: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ECO205'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ECO205')), 'ECO205: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ECO205'),
   'a7307640-bba3-5e8f-bdb0-4e8f59d1e1bb'::uuid, 'ECO205: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ECO205'),
@@ -6399,8 +6400,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- EHR101: a new course
 select is((select content_key from public.courses where id = '472e5df0-7b1d-5b71-87f7-fc240cfed4a5' and is_shared is null),
   'introduction-human-resource-management', 'EHR101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'EHR101'), false,
-  'EHR101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'EHR101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'EHR101')), 'EHR101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'EHR101'),
   '472e5df0-7b1d-5b71-87f7-fc240cfed4a5'::uuid, 'EHR101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'EHR101'),
@@ -6542,8 +6543,8 @@ select is(private.official_bank_ehr201_wording_revision('rollback'), 'rolled-bac
 -- EHR201: a new course
 select is((select content_key from public.courses where id = '931385b6-ded0-56a9-9655-e63185541dc8' and is_shared is null),
   'human-resource-planning-administration', 'EHR201: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'EHR201'), false,
-  'EHR201: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'EHR201'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'EHR201')), 'EHR201: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'EHR201'),
   '931385b6-ded0-56a9-9655-e63185541dc8'::uuid, 'EHR201: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'EHR201'),
@@ -6623,8 +6624,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- EHR203: a new course
 select is((select content_key from public.courses where id = 'd9b1d212-6c21-5143-bb90-4e0e5b127f4b' and is_shared is null),
   'trade-unions-employers-associations', 'EHR203: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'EHR203'), false,
-  'EHR203: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'EHR203'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'EHR203')), 'EHR203: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'EHR203'),
   'd9b1d212-6c21-5143-bb90-4e0e5b127f4b'::uuid, 'EHR203: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'EHR203'),
@@ -6704,8 +6705,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- EHR205: a new course
 select is((select content_key from public.courses where id = '2d4f8ea3-1a4b-5d0b-86e2-6f4566cead64' and is_shared is null),
   'industrial-organisational-behaviour', 'EHR205: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'EHR205'), false,
-  'EHR205: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'EHR205'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'EHR205')), 'EHR205: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'EHR205'),
   '2d4f8ea3-1a4b-5d0b-86e2-6f4566cead64'::uuid, 'EHR205: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'EHR205'),
@@ -6847,8 +6848,8 @@ select is(private.official_bank_ehr207_wording_revision('rollback'), 'rolled-bac
 -- EHR207: a new course
 select is((select content_key from public.courses where id = 'c3d60f16-3674-510f-b4cb-e7cf2c3e702b' and is_shared is null),
   'public-sector-human-resource-management', 'EHR207: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'EHR207'), false,
-  'EHR207: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'EHR207'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'EHR207')), 'EHR207: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'EHR207'),
   'c3d60f16-3674-510f-b4cb-e7cf2c3e702b'::uuid, 'EHR207: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'EHR207'),
@@ -6990,8 +6991,8 @@ select is(private.official_bank_fin_cm215_wording_revision('rollback'), 'rolled-
 -- FIN-CM215: a new course
 select is((select content_key from public.courses where id = '13f5d485-b37f-51fa-bc8d-0a3a98664fd1' and is_shared is null),
   'applications-computer-finance', 'FIN-CM215: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN-CM215'), false,
-  'FIN-CM215: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN-CM215'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN-CM215')), 'FIN-CM215: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN-CM215'),
   '13f5d485-b37f-51fa-bc8d-0a3a98664fd1'::uuid, 'FIN-CM215: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN-CM215'),
@@ -7133,8 +7134,8 @@ select is(private.official_bank_fin_cm217_wording_revision('rollback'), 'rolled-
 -- FIN-CM217: a new course
 select is((select content_key from public.courses where id = 'c73accee-78b1-553b-bc4f-bd481f809304' and is_shared is null),
   'law-banking', 'FIN-CM217: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN-CM217'), false,
-  'FIN-CM217: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN-CM217'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN-CM217')), 'FIN-CM217: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN-CM217'),
   'c73accee-78b1-553b-bc4f-bd481f809304'::uuid, 'FIN-CM217: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN-CM217'),
@@ -7332,8 +7333,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- LAG-EHR210: a new course
 select is((select content_key from public.courses where id = '2ef9030e-72e3-5ce0-95c8-f65db0a1d2fd' and is_shared is null),
   'foundation-employment-relations', 'LAG-EHR210: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR210'), false,
-  'LAG-EHR210: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR210'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-EHR210')), 'LAG-EHR210: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-EHR210'),
   '2ef9030e-72e3-5ce0-95c8-f65db0a1d2fd'::uuid, 'LAG-EHR210: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-EHR210'),
@@ -7475,8 +7476,8 @@ select is(private.official_bank_lag_fin203_wording_revision('rollback'), 'rolled
 -- LAG-FIN203: a new course
 select is((select content_key from public.courses where id = '142033fe-ac8b-5375-b51e-0d8938eb7df5' and is_shared is null),
   'financial-planning-control', 'LAG-FIN203: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-FIN203'), false,
-  'LAG-FIN203: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-FIN203'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-FIN203')), 'LAG-FIN203: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-FIN203'),
   '142033fe-ac8b-5375-b51e-0d8938eb7df5'::uuid, 'LAG-FIN203: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-FIN203'),
@@ -7556,8 +7557,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- PRM101: a new course
 select is((select content_key from public.courses where id = '30163d52-90c3-560a-bf96-e6af2d77a14d' and is_shared is null),
   'introduction-procurement-1', 'PRM101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'PRM101'), false,
-  'PRM101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'PRM101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'PRM101')), 'PRM101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'PRM101'),
   '30163d52-90c3-560a-bf96-e6af2d77a14d'::uuid, 'PRM101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'PRM101'),
@@ -7637,8 +7638,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- PRM201: a new course
 select is((select content_key from public.courses where id = '37374f9a-1035-5be5-a457-feb154a4a0d8' and is_shared is null),
   'procurement-planning-budgeting', 'PRM201: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'PRM201'), false,
-  'PRM201: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'PRM201'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'PRM201')), 'PRM201: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'PRM201'),
   '37374f9a-1035-5be5-a457-feb154a4a0d8'::uuid, 'PRM201: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'PRM201'),
@@ -7718,8 +7719,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- PRM203: a new course
 select is((select content_key from public.courses where id = '91fb496c-7b39-597a-8d5c-92f595dcddaa' and is_shared is null),
   'project-quality-management-procurement', 'PRM203: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'PRM203'), false,
-  'PRM203: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'PRM203'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'PRM203')), 'PRM203: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'PRM203'),
   '91fb496c-7b39-597a-8d5c-92f595dcddaa'::uuid, 'PRM203: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'PRM203'),
@@ -7799,8 +7800,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- PRM205: a new course
 select is((select content_key from public.courses where id = '6cfd03d2-39d4-5c45-a0c0-0e346d91cbb9' and is_shared is null),
   'essentials-supply-chain-management', 'PRM205: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'PRM205'), false,
-  'PRM205: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'PRM205'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'PRM205')), 'PRM205: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'PRM205'),
   '6cfd03d2-39d4-5c45-a0c0-0e346d91cbb9'::uuid, 'PRM205: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'PRM205'),
@@ -7880,8 +7881,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- PRM207: a new course
 select is((select content_key from public.courses where id = '8c83ed8c-7634-5530-a601-8cfc94529126' and is_shared is null),
   'operations-management', 'PRM207: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'PRM207'), false,
-  'PRM207: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'PRM207'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'PRM207')), 'PRM207: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'PRM207'),
   '8c83ed8c-7634-5530-a601-8cfc94529126'::uuid, 'PRM207: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'PRM207'),
@@ -8023,8 +8024,8 @@ select is(private.official_bank_pul_cm201_wording_revision('rollback'), 'rolled-
 -- PUL-CM201: a new course
 select is((select content_key from public.courses where id = 'c8ee061c-56e6-512f-9c25-53049de036ee' and is_shared is null),
   'constitutional-law-1', 'PUL-CM201: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'PUL-CM201'), false,
-  'PUL-CM201: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'PUL-CM201'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'PUL-CM201')), 'PUL-CM201: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'PUL-CM201'),
   'c8ee061c-56e6-512f-9c25-53049de036ee'::uuid, 'PUL-CM201: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'PUL-CM201'),
@@ -8166,8 +8167,8 @@ select is(private.official_bank_tax_cm211_wording_revision('rollback'), 'rolled-
 -- TAX-CM211: a new course
 select is((select content_key from public.courses where id = 'cce314fa-cbc1-5c37-a979-af2fa4790928' and is_shared is null),
   'nigeria-legal-system-1', 'TAX-CM211: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'TAX-CM211'), false,
-  'TAX-CM211: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'TAX-CM211'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'TAX-CM211')), 'TAX-CM211: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'TAX-CM211'),
   'cce314fa-cbc1-5c37-a979-af2fa4790928'::uuid, 'TAX-CM211: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'TAX-CM211'),
@@ -8309,8 +8310,8 @@ select is(private.official_bank_tax_cm212_wording_revision('rollback'), 'rolled-
 -- TAX-CM212: a new course
 select is((select content_key from public.courses where id = '047d90d6-2e97-5bbc-a072-bc9ddf8460ea' and is_shared is null),
   'introduction-taxation-1', 'TAX-CM212: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'TAX-CM212'), false,
-  'TAX-CM212: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'TAX-CM212'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'TAX-CM212')), 'TAX-CM212: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'TAX-CM212'),
   '047d90d6-2e97-5bbc-a072-bc9ddf8460ea'::uuid, 'TAX-CM212: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'TAX-CM212'),
@@ -8452,8 +8453,8 @@ select is(private.official_bank_tax_cm213_wording_revision('rollback'), 'rolled-
 -- TAX-CM213: a new course
 select is((select content_key from public.courses where id = '7d843ff2-d7bf-5c6a-a911-b862f9281666' and is_shared is null),
   'business-taxation-1', 'TAX-CM213: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'TAX-CM213'), false,
-  'TAX-CM213: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'TAX-CM213'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'TAX-CM213')), 'TAX-CM213: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'TAX-CM213'),
   '7d843ff2-d7bf-5c6a-a911-b862f9281666'::uuid, 'TAX-CM213: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'TAX-CM213'),
@@ -8812,8 +8813,8 @@ select is(private.official_bank_fin_cm101_revision('rollback'), 'rolled-back', '
 -- FIN-CM101: a new course
 select is((select content_key from public.courses where id = 'b970264d-5f87-5f95-9891-b7dd9dce4f4b' and is_shared is null),
   'introduction-finance-fin-cm101', 'FIN-CM101: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN-CM101'), false,
-  'FIN-CM101: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN-CM101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN-CM101')), 'FIN-CM101: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN-CM101'),
   'b970264d-5f87-5f95-9891-b7dd9dce4f4b'::uuid, 'FIN-CM101: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN-CM101'),
@@ -9001,8 +9002,8 @@ select is(private.official_bank_acs213_revision('rollback'), 'rolled-back', 'ACS
 -- ACS213: a new course
 select is((select content_key from public.courses where id = '5409efbc-1e37-5e00-ad80-5eeaf0dc4282' and is_shared is null),
   'mathematics-business-acs213', 'ACS213: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ACS213'), false,
-  'ACS213: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ACS213'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ACS213')), 'ACS213: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ACS213'),
   '5409efbc-1e37-5e00-ad80-5eeaf0dc4282'::uuid, 'ACS213: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ACS213'),
@@ -9144,8 +9145,8 @@ select is(private.official_bank_ins305_wording_revision('rollback'), 'rolled-bac
 -- INS305: a new course
 select is((select content_key from public.courses where id = '4742048d-92c3-594e-b845-45f25b47f8b5' and is_shared is null),
   'liability-insurance', 'INS305: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'INS305'), false,
-  'INS305: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'INS305'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'INS305')), 'INS305: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'INS305'),
   '4742048d-92c3-594e-b845-45f25b47f8b5'::uuid, 'INS305: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'INS305'),
@@ -9287,8 +9288,8 @@ select is(private.official_bank_lag_acs317_wording_revision('rollback'), 'rolled
 -- LAG-ACS317: a new course
 select is((select content_key from public.courses where id = 'cab74409-dd83-5a21-bcb6-66467c843032' and is_shared is null),
   'statistics-2', 'LAG-ACS317: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-ACS317'), false,
-  'LAG-ACS317: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-ACS317'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-ACS317')), 'LAG-ACS317: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-ACS317'),
   'cab74409-dd83-5a21-bcb6-66467c843032'::uuid, 'LAG-ACS317: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-ACS317'),
@@ -9430,8 +9431,8 @@ select is(private.official_bank_lag_fin321_wording_revision('rollback'), 'rolled
 -- LAG-FIN321: a new course
 select is((select content_key from public.courses where id = '98f7dda9-97b1-5b87-98b4-e51614541eda' and is_shared is null),
   'research-methods-finance', 'LAG-FIN321: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-FIN321'), false,
-  'LAG-FIN321: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-FIN321'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-FIN321')), 'LAG-FIN321: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-FIN321'),
   '98f7dda9-97b1-5b87-98b4-e51614541eda'::uuid, 'LAG-FIN321: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-FIN321'),
@@ -9573,8 +9574,8 @@ select is(private.official_bank_lag_fin341_wording_revision('rollback'), 'rolled
 -- LAG-FIN341: a new course
 select is((select content_key from public.courses where id = '0ef5c28e-abf5-5fae-9da1-07d73513851e' and is_shared is null),
   'monetary-fiscal-policies', 'LAG-FIN341: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-FIN341'), false,
-  'LAG-FIN341: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-FIN341'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-FIN341')), 'LAG-FIN341: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-FIN341'),
   '0ef5c28e-abf5-5fae-9da1-07d73513851e'::uuid, 'LAG-FIN341: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-FIN341'),
@@ -9780,8 +9781,8 @@ select is(private.official_bank_lag_fin343_wording_revision('rollback'), 'rolled
 -- LAG-FIN343: a new course
 select is((select content_key from public.courses where id = '92999a70-80e8-5bc3-9e18-4f669d34f7ec' and is_shared is null),
   'econometrics-finance', 'LAG-FIN343: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-FIN343'), false,
-  'LAG-FIN343: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-FIN343'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-FIN343')), 'LAG-FIN343: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-FIN343'),
   '92999a70-80e8-5bc3-9e18-4f669d34f7ec'::uuid, 'LAG-FIN343: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-FIN343'),
@@ -9923,8 +9924,8 @@ select is(private.official_bank_fin_cm303_wording_revision('rollback'), 'rolled-
 -- FIN-CM303: a new course
 select is((select content_key from public.courses where id = 'fc5c6456-1bea-5ea7-b897-a5364e8383c3' and is_shared is null),
   'principles-finance', 'FIN-CM303: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN-CM303'), false,
-  'FIN-CM303: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN-CM303'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN-CM303')), 'FIN-CM303: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN-CM303'),
   'fc5c6456-1bea-5ea7-b897-a5364e8383c3'::uuid, 'FIN-CM303: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN-CM303'),
@@ -10066,8 +10067,8 @@ select is(private.official_bank_fin_cm305_wording_revision('rollback'), 'rolled-
 -- FIN-CM305: a new course
 select is((select content_key from public.courses where id = 'b33ae6e9-50a1-58f2-ac9a-41b25fa89dc0' and is_shared is null),
   'financial-systems-nigeria', 'FIN-CM305: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN-CM305'), false,
-  'FIN-CM305: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN-CM305'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN-CM305')), 'FIN-CM305: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN-CM305'),
   'b33ae6e9-50a1-58f2-ac9a-41b25fa89dc0'::uuid, 'FIN-CM305: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN-CM305'),
@@ -10209,8 +10210,8 @@ select is(private.official_bank_fin_cm313_wording_revision('rollback'), 'rolled-
 -- FIN-CM313: a new course
 select is((select content_key from public.courses where id = '5f57a698-9c07-5e69-a8bc-21c11802c6e6' and is_shared is null),
   'financial-management-fin-cm313', 'FIN-CM313: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN-CM313'), false,
-  'FIN-CM313: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN-CM313'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN-CM313')), 'FIN-CM313: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN-CM313'),
   '5f57a698-9c07-5e69-a8bc-21c11802c6e6'::uuid, 'FIN-CM313: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN-CM313'),
@@ -10290,8 +10291,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- FIN-CM315: a new course
 select is((select content_key from public.courses where id = '0766faea-fb41-5779-a634-8795ef026647' and is_shared is null),
   'management-financial-institutions', 'FIN-CM315: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN-CM315'), false,
-  'FIN-CM315: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN-CM315'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN-CM315')), 'FIN-CM315: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN-CM315'),
   '0766faea-fb41-5779-a634-8795ef026647'::uuid, 'FIN-CM315: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN-CM315'),
@@ -10433,8 +10434,8 @@ select is(private.official_bank_fin_cm317_wording_revision('rollback'), 'rolled-
 -- FIN-CM317: a new course
 select is((select content_key from public.courses where id = '68458bcc-1425-5c65-adc7-89d998743ae8' and is_shared is null),
   'entrepreneurship-finance', 'FIN-CM317: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN-CM317'), false,
-  'FIN-CM317: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN-CM317'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN-CM317')), 'FIN-CM317: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN-CM317'),
   '68458bcc-1425-5c65-adc7-89d998743ae8'::uuid, 'FIN-CM317: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN-CM317'),
@@ -10514,8 +10515,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- BUA303: a new course
 select is((select content_key from public.courses where id = '4e90974f-dc08-5449-bd16-97c9c068c2f6' and is_shared is null),
   'management-theory', 'BUA303: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'BUA303'), false,
-  'BUA303: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'BUA303'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'BUA303')), 'BUA303: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'BUA303'),
   '4e90974f-dc08-5449-bd16-97c9c068c2f6'::uuid, 'BUA303: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'BUA303'),
@@ -10595,8 +10596,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- BUA310: a new course
 select is((select content_key from public.courses where id = 'f1456a57-6d16-520f-8584-c98c4aac6ac0' and is_shared is null),
   'production-operation-management', 'BUA310: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'BUA310'), false,
-  'BUA310: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'BUA310'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'BUA310')), 'BUA310: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'BUA310'),
   'f1456a57-6d16-520f-8584-c98c4aac6ac0'::uuid, 'BUA310: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'BUA310'),
@@ -10676,8 +10677,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- BUA319: a new course
 select is((select content_key from public.courses where id = '1b90e408-7aeb-527a-b924-556610a0230e' and is_shared is null),
   'e-commerce', 'BUA319: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'BUA319'), false,
-  'BUA319: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'BUA319'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'BUA319')), 'BUA319: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'BUA319'),
   '1b90e408-7aeb-527a-b924-556610a0230e'::uuid, 'BUA319: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'BUA319'),
@@ -10819,8 +10820,8 @@ select is(private.official_bank_bua321_wording_revision('rollback'), 'rolled-bac
 -- BUA321: a new course
 select is((select content_key from public.courses where id = '6df178a7-df2d-5d8c-93df-0f7605802da5' and is_shared is null),
   'business-start-up', 'BUA321: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'BUA321'), false,
-  'BUA321: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'BUA321'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'BUA321')), 'BUA321: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'BUA321'),
   '6df178a7-df2d-5d8c-93df-0f7605802da5'::uuid, 'BUA321: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'BUA321'),
@@ -10900,8 +10901,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- BUA323: a new course
 select is((select content_key from public.courses where id = '07d2ba42-496f-5d75-8742-f77ed04d1351' and is_shared is null),
   'supply-chain-management', 'BUA323: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'BUA323'), false,
-  'BUA323: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'BUA323'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'BUA323')), 'BUA323: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'BUA323'),
   '07d2ba42-496f-5d75-8742-f77ed04d1351'::uuid, 'BUA323: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'BUA323'),
@@ -10981,8 +10982,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- ACS-CM201: a new course
 select is((select content_key from public.courses where id = 'f28c0deb-f2cf-5c07-9e31-4bcd89107714' and is_shared is null),
   'differential-calculus-actuarial-science', 'ACS-CM201: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ACS-CM201'), false,
-  'ACS-CM201: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ACS-CM201'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ACS-CM201')), 'ACS-CM201: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ACS-CM201'),
   'f28c0deb-f2cf-5c07-9e31-4bcd89107714'::uuid, 'ACS-CM201: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ACS-CM201'),
@@ -11124,8 +11125,8 @@ select is(private.official_bank_acs_cm203_wording_revision('rollback'), 'rolled-
 -- ACS-CM203: a new course
 select is((select content_key from public.courses where id = 'cddafc19-a02c-52eb-8361-cac9be9654a3' and is_shared is null),
   'mathematical-statistics-actuarial-science', 'ACS-CM203: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ACS-CM203'), false,
-  'ACS-CM203: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ACS-CM203'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ACS-CM203')), 'ACS-CM203: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ACS-CM203'),
   'cddafc19-a02c-52eb-8361-cac9be9654a3'::uuid, 'ACS-CM203: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ACS-CM203'),
@@ -11267,8 +11268,8 @@ select is(private.official_bank_acs_cm205_wording_revision('rollback'), 'rolled-
 -- ACS-CM205: a new course
 select is((select content_key from public.courses where id = '372ec3a1-49da-546a-bc24-1ac356b50aea' and is_shared is null),
   'introductory-actuarial-finance', 'ACS-CM205: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ACS-CM205'), false,
-  'ACS-CM205: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ACS-CM205'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ACS-CM205')), 'ACS-CM205: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ACS-CM205'),
   '372ec3a1-49da-546a-bc24-1ac356b50aea'::uuid, 'ACS-CM205: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ACS-CM205'),
@@ -11410,8 +11411,8 @@ select is(private.official_bank_ins307_wording_revision('rollback'), 'rolled-bac
 -- INS307: a new course
 select is((select content_key from public.courses where id = '2aff08bb-3706-5bd6-95dc-4d475dd8b77b' and is_shared is null),
   'motor-insurance', 'INS307: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'INS307'), false,
-  'INS307: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'INS307'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'INS307')), 'INS307: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'INS307'),
   '2aff08bb-3706-5bd6-95dc-4d475dd8b77b'::uuid, 'INS307: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'INS307'),
@@ -11553,8 +11554,8 @@ select is(private.official_bank_fin313_wording_revision('rollback'), 'rolled-bac
 -- FIN313: a new course
 select is((select content_key from public.courses where id = '21bb0532-6363-5955-a0d5-a9a85d734e7d' and is_shared is null),
   'financial-management-fin313', 'FIN313: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'FIN313'), false,
-  'FIN313: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'FIN313'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'FIN313')), 'FIN313: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'FIN313'),
   '21bb0532-6363-5955-a0d5-a9a85d734e7d'::uuid, 'FIN313: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'FIN313'),
@@ -11696,8 +11697,8 @@ select is(private.official_bank_acs317_wording_revision('rollback'), 'rolled-bac
 -- ACS317: a new course
 select is((select content_key from public.courses where id = 'a3fbe0c1-5892-5860-b78f-fbc07ef9627d' and is_shared is null),
   'business-statistics-2', 'ACS317: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ACS317'), false,
-  'ACS317: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ACS317'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ACS317')), 'ACS317: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ACS317'),
   'a3fbe0c1-5892-5860-b78f-fbc07ef9627d'::uuid, 'ACS317: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ACS317'),
@@ -11777,8 +11778,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- BUA313: a new course
 select is((select content_key from public.courses where id = 'a4e699a0-c9a1-5921-9261-dd283d1f1ebc' and is_shared is null),
   'innovation-management', 'BUA313: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'BUA313'), false,
-  'BUA313: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'BUA313'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'BUA313')), 'BUA313: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'BUA313'),
   'a4e699a0-c9a1-5921-9261-dd283d1f1ebc'::uuid, 'BUA313: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'BUA313'),
@@ -11858,8 +11859,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- LAG-EHR215: a new course
 select is((select content_key from public.courses where id = 'ce3e9127-3e8f-5e8c-a590-5adeb133c0ef' and is_shared is null),
   'labour-administration-inspection', 'LAG-EHR215: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR215'), false,
-  'LAG-EHR215: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'LAG-EHR215'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'LAG-EHR215')), 'LAG-EHR215: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'LAG-EHR215'),
   'ce3e9127-3e8f-5e8c-a590-5adeb133c0ef'::uuid, 'LAG-EHR215: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'LAG-EHR215'),
@@ -11939,8 +11940,8 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
 -- ACS-CM207: a new course
 select is((select content_key from public.courses where id = 'eab81f20-a0d7-5e5b-bedd-24ad6b27184e' and is_shared is null),
   'economics-insurance-acs-cm207', 'ACS-CM207: the new repository identity is registered, its sharing unresolved');
-select is((select is_free from public.institutional_courses where course_code = 'ACS-CM207'), false,
-  'ACS-CM207: the course is not free');
+select is((select is_free from public.institutional_courses where course_code = 'ACS-CM207'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'ACS-CM207')), 'ACS-CM207: its catalogue free flag is preserved');
 select is((select repository_course_id from public.institutional_courses where course_code = 'ACS-CM207'),
   'eab81f20-a0d7-5e5b-bedd-24ad6b27184e'::uuid, 'ACS-CM207: its catalogue course links to it');
 select is((select display_title from public.institutional_courses where course_code = 'ACS-CM207'),
@@ -12017,9 +12018,174 @@ select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}')
   where course_id = 'eab81f20-a0d7-5e5b-bedd-24ad6b27184e' and kind = 'cbt_question' and published_revision is not null) = $final_set${"52ac9aa9-0dd2-5d23-8e9d-2b96dd3b0b07":1,"4217b921-da43-565a-8c7b-ce7e82f60cfa":1,"4548f375-cf70-545e-81d2-2082169b98a5":1,"bdaa8c21-4d1c-5d98-a3c3-ae8cef5c6f0f":1,"3de1b3d1-61c5-58a7-ad7b-a21572669148":1,"2da46db1-b0f9-5491-ab29-8cb051ad636e":1,"96a5d55f-2c0c-56ed-a9b9-12e05f93933b":1,"058ece7b-0c8a-578e-a108-56c10e179361":1,"bbd09e28-8c92-5c2c-bb10-fe4657c69997":1,"d80060e9-d156-5241-9bfc-d32eec8c51de":1,"f0895e7a-d32f-5826-beac-b384e4fcbc9a":1,"6dc04849-1ded-5b12-b9f4-b525a12b7c91":1,"3a39a064-4ddf-575e-9ad8-a2f5889e6168":1,"ef1b9e29-f474-54f7-a325-f444f655d33b":1,"53943d98-3f2d-5861-8b0d-bf1cdcd0e829":1,"42f0df26-4e67-5507-a414-0b2412c28e89":1,"0d1e6fb3-f8cc-5410-88d8-a67be6255966":1,"6f927acc-f94b-55b9-9968-df51dfbc7392":1,"c26c9291-a297-549c-92e7-b40535ff61c4":1,"3b81fd3d-1386-5111-98d6-3dec1db24618":1,"8c5e6562-afbc-5ce3-81af-e80c9a79797a":1,"d2490a10-ddbf-517a-b1b3-c047826d38e5":1,"5bedb842-194d-5db7-85d4-bca9392ef344":1,"ae4ad2ed-a394-55a8-a89a-653ba4725d81":1,"96229049-09d2-5f23-be2e-a1f813182105":1,"77d7cbd8-f117-5cff-8003-9158ce3a65b8":1,"ecb3baf1-2605-5a67-b1d7-79c4466f7c51":1,"306dd9c4-1613-5578-b6df-82e5af0bcaf7":1,"6051279a-8d36-59ee-906b-fbf6fbc5964a":1,"1e1ae364-d96f-596d-80d7-7c10762bf893":1,"6ec3d612-92a5-52d1-8096-22240d21e409":1,"2b4bfbe3-d8aa-55f0-85cc-f1dd65572eba":1,"fa2bdf83-4556-52a8-8638-040df1eb5101":1,"fd5918fe-8413-5464-835b-bba4b840d5c0":1,"e978b386-96af-5431-8e4a-fd1dba9c79be":1,"1ccab8fc-0a5f-52d2-bb49-bed6509557b5":1,"89ad49f1-813a-5f45-b4a7-93ba74f19057":1,"22d9f1e5-cbdf-589a-8299-d7c8ebf1a8d7":1,"61f68a4c-7bbe-5dda-a1c6-894d3ba3b698":1,"fa790bfd-3473-5321-a50e-2972119aeca9":1,"6c93bc66-9fed-596d-90f2-2ce761c3d3ec":1,"641df78f-c087-5f81-8062-ff41c900ed35":1,"8a2ee3aa-12d8-5540-8211-02ec9f4f1634":1,"ea0d9a59-ab4e-53b8-90bf-900aec701be0":1,"08a9e1d7-48e6-5adf-9a3f-0aeae23864db":1,"8041eacf-7e4b-583d-8808-e909042c5251":1,"d985adcb-e5a5-5a99-8276-a414bc93cdd3":1,"3bde57ff-7257-587e-a5b9-ede2a246e65d":1,"e1fd003f-1dac-5213-9f38-a3ad402ade8a":1,"88f2b8fb-143d-5aff-9d0f-35812aba6c3c":1,"3916a22c-4f22-526f-88af-6014b052bc35":1,"ac3d6ae3-6de7-5ecd-a128-19d1b37fcfbf":1,"ff1e560d-385b-5b76-84e4-fd9e7b4baeec":1,"42949bcd-7b2b-56eb-b4de-195aa6aeaf25":1,"275325e9-d817-53dc-b481-39e1f5291a04":1,"63a86073-f8bd-520e-b2b1-d18472b457c7":1,"066aa287-a30e-5915-944e-53f49a6f5797":1,"c0785012-f3d1-57e2-8679-a71f51c3adfa":1,"c38fe86c-a4fb-58df-ae0c-9b6ceef7d13b":1,"459f76de-cf41-53ab-9832-ba9d470d32f0":1,"4b6a6c8f-90fe-5464-b584-8e3dafdeb343":1,"71e64b05-5588-50fb-b5e4-82a1968c3f41":1,"63c25d4f-3d55-5ca4-a581-981ab668c69b":1,"e9b751bf-9602-5252-9356-daa0241068d4":1,"3da673d0-9847-58d6-96a1-67b0051a78fa":1,"2de70d31-4ba7-5b2e-b5a7-691bf6a1ab3c":1,"5446201a-7181-563a-9da2-436d40e268dd":1,"3eca677a-88e9-5830-9688-297cd8630c28":1,"e3275d12-12ad-5676-9bca-e43586feb5a0":1,"38ca1584-2611-5555-b695-66d26d654d91":1,"b2a71efe-c7dc-5477-a182-4ae6c8b0691a":1,"de6f13dd-479e-522a-9469-041e931b5335":1,"e0b4868b-29e4-5513-838e-b3c5abafb52d":1,"60876b41-8631-50a3-9ecb-3d83c39a8c09":1,"0d5b8373-c383-5ee3-837c-45742312f2e0":1,"4063a408-a02d-5ca4-b7fe-f31d6fc05a7e":1,"015cdd94-7834-51e7-81ec-d4203bb7f8c5":1,"59dc2360-09d9-5b70-b091-e110030351cf":1,"5ddd2146-b02c-52b0-a5d9-8e3788cf56e1":1,"84110ad1-f153-5670-b4a9-7b72c3cff9d1":1,"e751236e-5436-56d3-a0fc-5ad819df257e":1,"35e74d01-f6e0-5d85-b522-0925840d7eda":1,"ed48b4de-98a9-5f56-a071-34d5209a0a28":1,"1d1b929c-b44f-54e0-9055-8d1770e117a8":1,"a3ee054a-4b94-58ed-ad60-5a82eceff090":1,"37368914-2de7-526c-800a-6441697f9ae9":1,"0668a141-bf87-5c22-9199-0c13302a4e02":1,"dafa400c-3a21-5cf1-bb8b-bcf79c73b0e5":1,"4080f23e-d4c8-5083-9261-e858cba7227c":1,"c476ad1c-c406-53f2-8e27-db962fcc5ddf":1,"c451fb35-d79f-5b43-8b59-2ff69902b86d":1,"5235bf86-ac71-5931-8f57-6d2d9465e5c9":1,"7bb725b1-4664-577d-9c98-9b392fc934fd":1,"af9ea2ed-e770-5100-8e08-292a653c32b9":1,"bd8b053f-65dc-5914-bdad-75f6df0f825a":1,"8bc97739-8918-5854-9522-185dd0b0bc0f":1,"f9270a72-98f4-56d9-bbe7-d3592b7021a4":1,"03ef3774-8270-5fc2-9a5e-e1c78936ec5f":1,"87dfea6c-40b2-52ea-a565-426a99253f27":1,"2b544a08-5ff3-5d92-ba05-ea30c1ffb39e":1,"df767db7-167b-55bd-b03c-8721d5d89456":1,"ff91916c-b82a-54d5-aba0-26081d2ef0d9":1,"6b219511-d165-5a3d-b2d6-14e76efc2808":1,"a6ea337f-0c69-5941-9522-a0b24c127d03":1,"d6cfa7a2-1e14-5b4b-88a8-9c093afb90c6":1}$final_set$::jsonb,
   'ACS-CM207: the bank set is published again');
 
+-- PSY-CM101: a new course
+select is((select content_key from public.courses where id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and is_shared is null),
+  'introduction-psychology', 'PSY-CM101: the new repository identity is registered, its sharing unresolved');
+select is((select is_free from public.institutional_courses where course_code = 'PSY-CM101'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'PSY-CM101')), 'PSY-CM101: its catalogue free flag is preserved');
+select is((select repository_course_id from public.institutional_courses where course_code = 'PSY-CM101'),
+  'a05ff338-bef3-5b06-a7db-6c2be2a17cf9'::uuid, 'PSY-CM101: its catalogue course links to it');
+select is((select display_title from public.institutional_courses where course_code = 'PSY-CM101'),
+  'Introduction to Psychology', 'PSY-CM101: the catalogue shows the official title');
+select is((select array_agg(distinct p.key order by p.key) from public.course_applicability a
+  join public.academic_levels l on l.id = a.academic_level_id join public.academic_periods p on p.id = a.academic_period_id
+  where a.institutional_course_id = (select id from public.institutional_courses where course_code = 'PSY-CM101') and l.key = '100-level'),
+  array['first-semester']::text[],
+  'PSY-CM101: it applies at the official level in every official semester');
+-- Apply refuses a catalogue course missing from an official semester; the removed rows are then put back.
+create temporary table bank_applicability_official_bank_psy_cm101 on commit drop as
+  select * from public.course_applicability where institutional_course_id = (select id from public.institutional_courses where course_code = 'PSY-CM101');
+delete from public.course_applicability where institutional_course_id = (select id from public.institutional_courses where course_code = 'PSY-CM101')
+  and academic_period_id = (select id from public.academic_periods where key = 'first-semester');
+select throws_ok($$select private.official_bank_psy_cm101('apply')$$, 'P0001',
+  'Official bank PSY-CM101: the catalogue course does not apply at the official level in every official semester',
+  'PSY-CM101: apply refuses a catalogue course missing from an official semester');
+insert into public.course_applicability select * from bank_applicability_official_bank_psy_cm101
+  where (institutional_course_id, department_id, academic_level_id, academic_period_id) not in
+    (select institutional_course_id, department_id, academic_level_id, academic_period_id from public.course_applicability);
+-- PSY-CM101 (introduction-psychology)
+select is((select count(*)::int from public.managed_content_items where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9'
+  and kind = 'cbt_question' and published_revision is not null), 262,
+  'PSY-CM101: the final published count equals the bank count');
+select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}') from public.managed_content_items
+  where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and kind = 'cbt_question' and published_revision is not null) = $final_set${"33497e24-d392-5202-8936-838f069b7c9e":1,"3972784d-aa26-52c1-9869-6a89964e94cf":1,"ac243d3c-4d0e-5729-ac1f-53608095a914":1,"c97eddb6-9a7e-5f00-afc8-cedd4259de11":1,"21b525fc-e58e-5010-9b69-99bc81b40f2b":1,"778bc1bd-5c45-56d0-bd4e-cf044d0e3a07":1,"499e07f6-5451-51a2-892b-9ba863fe84c6":1,"16e47949-e701-5838-b1f2-0731f4adc0bb":1,"2bd992af-aaa6-5e3d-bcf2-30b9c0cd5425":1,"8aac5df5-7447-57fc-8b0e-16afe26acc02":1,"cda2f7e4-93da-5fb2-87ba-629213a9fd01":1,"ee72ed81-aa04-56e6-a803-8fd65c002d8a":1,"7162f822-37c8-5de4-8684-d8cc8d9f17dc":1,"82489356-c56b-5a45-a4dd-eea43d68eee5":1,"69bd6946-9792-5999-a682-ac53236dd36a":1,"3ce47ed0-7710-5aca-8e0a-2b170ca6e0a8":1,"b0724b47-a77a-5ee6-82c8-0454a22b88b1":1,"79caa3c2-a330-562e-ae22-2df8730436c4":1,"1b132f1a-2d6b-5edd-af19-1bbab436b40e":1,"d0216d0b-2cb5-5bd9-b0f2-9a69c44483f4":1,"89a8597b-64e5-52c4-9394-dc72cbde9069":1,"d1f4f1fc-568a-5f39-923b-84fd2f598cb8":1,"c08bfc09-3d9e-5e0a-8a32-7308d0963a77":1,"bb08234f-7ca6-56b1-a79c-0c9e810c3919":1,"1ed28e73-ef8b-5988-b632-f427f8402c7a":1,"8026e2ae-204b-546c-97ce-7ab4f9cde382":1,"3bb3933d-fcd8-5daa-bb79-48034e47c954":1,"5dcbff8c-1db1-5c5f-81ec-f463ed8c04f3":1,"0aa89c2e-df11-54a3-badd-6d6808310636":1,"bd2879f1-0f6d-5f23-b969-08a5ad719645":1,"11af6423-2565-559b-8d49-1afcd19d6ab5":1,"a552157a-c7c8-5e59-9e19-7701114a3a1e":1,"3b1662f0-a497-5047-b6e9-e4deaf82e158":1,"39ecaf0b-75d3-5f99-976d-cf23f98ddd32":1,"ae3f05e2-27cc-5472-8567-3f60a4224bae":1,"d5e2f756-3c57-5975-a4c0-503880714285":1,"1ae9c956-1b68-54a3-a7dd-06e766075a90":1,"bc729a5f-236d-5599-976a-ec98f6920122":1,"461098f3-747c-57e3-a82c-9b28a8f2e15d":1,"c775be32-e097-59d5-88f9-cfdf49300b7a":1,"eb864e4e-ac86-5cd8-b4af-8da75c01eea1":1,"56234d0c-78ea-5f6d-b34b-92a327680bed":1,"cbdefbc2-d43b-590a-bd43-289bea9123c4":1,"f3c7bf84-ceac-5c97-8795-da912e045e2e":1,"96e3bbec-baf4-54f1-a905-5df1224024b9":1,"54bd5058-f452-50e1-9edb-bf1c2f550a28":1,"3161ed28-7e26-560f-8a94-62d06118fe57":1,"2e0a30b5-f3ae-5cb4-ba3c-a7a485ae7252":1,"c52f4835-3a5a-506f-9aed-fcef55a5cd37":1,"0f78831d-d93b-50fa-a81f-52dcb527b35f":1,"c4886866-16a9-5ef7-9579-4dd0e073340b":1,"5af903d7-27f0-5349-bd59-7a87d4eff730":1,"f7638089-fad9-5a1b-b1cf-5bbe4b0d8a78":1,"ef1104aa-11f9-5483-a52f-f3398db0ff7f":1,"e40d7b20-4171-57b3-b146-177ae082afd5":1,"b056079e-6e5c-5dee-a293-c8a91336015f":1,"cae69a99-50d5-51e5-b618-3e5e24aeaabd":1,"fee88e97-7953-58cf-a3c5-e06bdd79f302":1,"32fad9e5-2cda-5b13-a8b5-cbd7deaab628":1,"1eee1c58-0853-527d-afe8-c007cf22c72c":1,"76f84568-cb0b-58a5-8bca-71a9df2b328a":1,"8b175a09-a343-588f-8db5-c3bca3c2ca6e":1,"04060814-e330-5233-953f-bf97eb0701c0":1,"b34356a2-236c-5309-8a3d-3cf658a5ebab":1,"ef7d6757-05a7-5ab0-96fa-fe272e7d5b89":1,"5ff16aef-50b4-5412-9ce7-104731afc0b5":1,"409488b0-e377-5260-bb25-ba8af21dc265":1,"aea0c733-97dc-5c94-b487-ab1d17ab3e70":1,"57311a58-3970-53bc-86c9-13289016ac09":1,"9fc2ac43-10d9-5241-826e-e124d83e3f3b":1,"d92bd9ee-78e1-5355-bd0c-54b75ea2cb7c":1,"33344020-4a17-5f56-8f9d-dcc5e9cc4ce0":1,"db64db3b-79a0-57f7-8acc-0a80db271256":1,"49911cb7-f7f7-5a3f-80d7-81be25c0110e":1,"19f81ec0-b1c5-5443-8eb8-2029c81b1eca":1,"6abb59a0-109d-53b5-91e7-15743e2a13ba":1,"d4ee6c38-eb47-555f-9822-f5464a020fa1":1,"a5a98d7b-3e51-5963-82e3-ca10215790e4":1,"63c54963-0e45-5275-aa83-c0d22ddbee89":1,"a32ddcda-ea35-56a2-8615-f55c4988e1b5":1,"770e67fb-6841-5e15-bab5-8f0b893b3dc0":1,"cea16eba-0992-54c7-bd9b-3f686ab804c9":1,"f78d4ab2-1869-5bfd-abfe-cd2775c1e1c4":1,"fecd8ad5-8519-5f4d-9a5f-ad83beef6181":1,"179c504d-0bcc-5751-ad72-111436b14ce2":1,"a284c18f-363a-5d10-a5bd-1c9036b2c6ff":1,"74ec4902-03f8-53b4-8aa4-9b288cfca2b4":1,"e145a411-b997-5012-b9b3-f05ad041d623":1,"268609dd-a538-5377-9ad9-a79d3d27e296":1,"7a324d8f-fc49-5534-a80e-603d3f12739d":1,"4d9a72a2-3eaa-59f1-8ec9-884c3e24ae84":1,"2b0aab4a-23a2-5619-8d3f-205e4efe4659":1,"72094e4e-ae2f-5ba3-a18b-40c8932421b7":1,"15ff6664-d990-5ec7-ab46-25caf0f740f6":1,"d2285385-0c09-5f5c-8160-47d69d6cf8fe":1,"b1bea469-f8ac-5fc1-bfc2-bc1c0fed469d":1,"21bf5b42-4400-5528-8720-0e6619266f1b":1,"74f28d62-eebf-5011-9601-f4e2716ed7d0":1,"42d8174c-6952-5249-897b-c505f846faff":1,"85b40df9-b250-5aa0-8670-e57a040eadeb":1,"0996dd04-a689-538c-846e-ca4430f658f5":1,"1e38918c-907e-50be-9ab2-86217ed19f35":1,"9ad07145-b45b-549a-af6e-5a46a13b88f7":1,"1b4c8761-aa0f-5cb2-bdc6-07884c61be99":1,"10f4c0c4-376e-570b-80eb-172476e72a6f":1,"38cf0ceb-a28d-5b47-aa2c-9f1b7e2aa8aa":1,"7507c193-6d42-5d81-b14e-b79aa515c47b":1,"0d981b24-8537-5f0e-8c23-c4759241f45f":1,"00cb461d-fc73-560b-9542-8096b0f9779d":1,"ff2b8d36-711b-5e6c-a013-99e56200a724":1,"5f7dafd5-de78-507b-99c6-a89ceaf7b96a":1,"6047879f-ddd4-5a5a-b618-4227588ac205":1,"9f03bf63-769e-5fd0-b99a-e725faae3b79":1,"4cdeb177-101d-5b3c-9011-eb4ecff19df2":1,"1e8b700e-97bf-5e02-8d22-a4a1aa760b72":1,"353ad499-27f8-577b-87cc-35f1d9d3ac1c":1,"f4d842d7-3cb5-5314-a3bf-501cce17d8c7":1,"03b94898-a62b-5e17-9938-800b9e33d8c7":1,"fcf64976-110f-5b65-9e6d-d364843a2283":1,"6c76846d-dfd3-53fd-abcc-72eb57cacbfb":1,"d64fc211-03f4-56cc-9ef9-034a702a980e":1,"32d4597d-94fb-59ae-bd82-d31087565c20":1,"420d81b4-06e2-52d9-b957-99a9c2eb2abe":1,"6d8e029f-09c0-594d-bb39-abf6a9a4d218":1,"249ceeba-8f01-5ce0-b7dc-11a85a481d63":1,"666cfd90-7275-5cad-9057-aa2fe420835e":1,"5f7ab811-d79b-5fb4-8269-1a8ad083def2":1,"91480081-adbd-598f-b950-a2aea349df55":1,"2b932c3d-873d-5890-9428-b02cb845c741":1,"093427cc-4d39-5ef1-bd37-2f1ed036c18a":1,"d88c07d2-2034-56b2-a043-302d37203608":1,"ceb3ff3c-885f-5cb8-8659-48e5d15829b5":1,"5b60d9aa-85a8-519c-88e6-9a7f22109663":1,"6232fb09-d3f9-599e-9d83-4cb0a95d1431":1,"c39300b9-354f-5a2b-b367-89843a207c88":1,"3bdd3af1-ee65-581c-a872-25b8b3c7f8e5":1,"aa12b845-106f-5a28-a284-1c188b46aecc":1,"2205e7cd-c6e3-5893-8745-5096f0653a85":1,"6633aaa2-2078-5709-9dda-6fffe38cc97c":1,"509cc3f3-c949-5e09-b52e-5de42b34ab4f":1,"455c7f96-6d76-5deb-ab68-e6b803c5fb29":1,"7548043a-b54e-56ad-bbba-f6eefc3b0636":1,"61ecc303-fe1d-50c7-8e15-7610f6ec6e32":1,"8cc4d855-d1b9-5084-8cd2-cdffd0e28883":1,"698179bd-5f61-5378-a4ac-cb7348e3ad29":1,"9d8d3c57-6a0e-5c88-a3ee-bfdf7358172c":1,"04f097f2-9a3f-5ae3-a1f9-434d5fee5587":1,"ab848126-f170-5a08-b288-5171e13dfc6c":1,"5469775c-ac58-5fbe-bc86-f70184e275d7":1,"0a538fde-8b89-56a6-b847-18a06c4da92a":1,"a424ca44-4b25-570a-b0c9-b54fe657f210":1,"737ae52d-f2f2-50e6-989b-e059a318b662":1,"34eaeb09-9add-5995-b755-1e7eaa099b9b":1,"bec5da4b-8112-5d8d-a5a8-ae2b134c2a90":1,"cc306e55-f52e-522c-9ef9-2b27171362da":1,"223a36d6-74e5-5147-9f3d-99cb31398185":1,"bf0ce1ca-c4dd-5170-b2d9-b3defea1f451":1,"06462377-3d13-5bcf-9bc3-189fa36fe5f8":1,"58ed9d43-ed5e-50ec-8cf6-baa0705eef56":1,"eb5513aa-dbde-564a-ba5d-cb8857577055":1,"e2e02e23-ac94-56fa-8153-6d16358ace9e":1,"94446b6c-6d90-5a18-b8a3-3ac15e2f6b1d":1,"4a442158-b56b-5ec3-8599-f14fcdff9eaa":1,"b5e7cc9d-adbc-5f5f-9cc6-16d1b1097a4a":1,"0bcbc36f-82ef-587c-ae98-f766995239ed":1,"828aa524-2c68-5cbd-8c33-5571d73adaf8":1,"1a99a264-9ece-5427-a6b7-630a769bb515":1,"ea57c720-552c-5615-bdc4-354bc6272c5a":1,"e11d2d8c-adb7-51eb-a092-9a596bc61e2c":1,"ba06e2ab-0f91-552d-9e6d-e63251191d0e":1,"7aaeaa15-15ed-5ae6-84f2-fac6b3502586":1,"1ce5970a-7670-56f2-af59-749d83ed317c":1,"ac875bc8-451e-5bce-93e2-59be3806b821":1,"49fa2bd6-f0c1-56e7-a783-5b377aed3f63":1,"6f1cf4e8-e1de-5406-a3c6-00a3fb0ef1ec":1,"e37df955-8918-5766-a771-517c9be8414d":1,"dc314666-41f6-59fc-afba-18395d834d31":1,"78ceaa4a-30aa-57e8-9c5a-b5962cf8bee8":1,"99c0d728-a80c-549c-a9ee-b0878c1b0424":1,"5dea1c6f-4b28-59ef-bd22-ae602e85faf2":1,"54f3eafb-89cb-544f-ae57-b5212a288c0f":1,"9d730ed4-0382-5e54-a1ec-3fdfa3150f73":1,"b0ff0ff9-1b53-5f7a-9517-1acf8c4a2ca5":1,"8ffd8449-8b70-590d-945c-c3b4e7f6c166":1,"40bba562-9f5c-525d-8baa-3f78654c176b":1,"1031d19d-3377-5b1e-baed-f205711725b8":1,"f9d14b89-16a9-5291-bd79-7fd5bdecf467":1,"4c5416a1-2d24-5bed-9858-4f1a6c90a3e1":1,"9991eddc-bb05-5024-a7fe-709c0f694319":1,"7fcd2129-a8d9-5e70-9a73-673e694826f6":1,"f2b7d031-721f-5b2a-b2fa-abed204ed044":1,"713f594b-f390-5cd1-81ed-619fdfa323ed":1,"9782bbfd-45ca-5ef6-b5c9-ecec77f78320":1,"fbbc35b5-dda9-5239-9d77-45dc7ce05040":1,"60b60875-e95e-551d-8fe2-0eaa2a9624c5":1,"38fbdbf5-155f-5b16-bc34-0408899c3fdc":1,"39dd5d66-53eb-55c3-9714-0bb9a010ba90":1,"dfe21392-d789-5af0-9bdb-d2de762c307b":1,"fa0f190b-5e9f-5c16-a92c-fd5df44868f2":1,"bdb525a4-1f5c-5f7f-b3fb-5d4e5e1f04c9":1,"023d408a-c7e2-5491-a6bb-28f4af546b15":1,"cca578e6-ef60-5f4f-9f48-3031bd859d67":1,"cdaa52be-329d-5da8-87bd-afbb6bd1764a":1,"c1639846-2c6c-50cb-9fa2-3352e40f8cd8":1,"fe0d959d-13f2-51be-9f85-6c6123c588b8":1,"890ff89a-e194-527d-afac-d06040d0527c":1,"cd49470b-437a-5ac6-ad39-9deafc3d8180":1,"7db12971-5e99-5084-8fde-898c0bd950a1":1,"0b9ac865-32c4-53b3-a54e-556385dc6c5e":1,"462551ec-c223-5cda-bab4-5340d23061b0":1,"72a265dd-3afa-56de-b464-2f95c4c8605b":1,"90d3112c-be9f-5c9a-87cf-4bf586af803d":1,"eded1e51-5124-5974-8ac2-e1c26455632f":1,"ddd30099-2f93-5b21-b253-254359117c25":1,"ca20c065-4466-588e-903a-2525b513b1dc":1,"8c22eb3a-4d5c-547e-8ca0-ca9b8c6a16b7":1,"f323e360-b194-530c-bacb-9d3980d2494f":1,"639199a9-cda4-5a43-bb93-cf1d002ea1d9":1,"55cac636-68a6-5c12-a543-8668e86798aa":1,"fb53e4f0-5f74-57bc-97ff-14eb1a110953":1,"aeedd618-0d40-525d-8bd8-7cfdfc5754bc":1,"40f119c5-e27b-54e5-bc27-f1d0167e4b5e":1,"cedc9735-6f42-52b8-bf1f-86c605b5c97e":1,"49d1cfd2-5a5a-5cf8-9352-af9c381fcec7":1,"9f2d5777-8220-55b2-86c3-f3ffd4fc6f76":1,"7fafd822-7f65-56f4-b8a0-0e3086e4baff":1,"8cae4d97-4b0f-5d0a-89f7-f6dd307c18d6":1,"6a403ca6-a231-5e30-92e0-014f4433c2da":1,"7546dee2-f937-593d-88c9-113e9b773869":1,"f6b5e534-2007-5bcb-b7ee-9d15ee98cb7e":1,"c2fab3a7-14b5-5025-bdb5-158a89b36b1d":1,"a9f3eeee-b4dd-5561-90fd-91a86c4b03ca":1,"6715c96a-7457-527b-9e65-75ff8b8a1e92":1,"1ee52a34-794c-5d25-ab17-042ebbfaa3c6":1,"173a7ba1-ba6f-5179-b340-28e0fad4adf5":1,"a9801948-ec61-5ed8-95d8-151aad1b7dff":1,"a380df81-20d1-5567-914b-0eb49dbee137":1,"450c5bc8-fd2d-5165-a7ed-297482c68044":1,"ca4e9da5-95d3-5c68-ab80-d168dbe72188":1,"e71adaed-c6c7-57ad-9cbd-d214df1e751c":1,"05cc67a9-4dbe-5d07-9dc0-1fafcc192572":1,"2fc9ccf7-bafb-5dc7-b27d-249a1e1f6516":1,"2f6f3d48-05ea-51cd-b229-4d01be91c273":1,"e417b87b-1c33-563d-a2f6-f01f7752199d":1,"49260958-33cc-5c1e-ba07-a85d5d4aaec7":1,"c0ef23d8-797e-5366-8f3d-1279a07746b3":1,"95d6a75c-6168-5de6-94d5-362d4784d909":1,"0499a4c0-5b59-5d25-abb6-46f2cc6d86ff":1,"f0b26275-1028-5dbd-982c-b617e8a70803":1,"cd8cf67b-a7d0-5c2c-8130-38a7db914970":1,"965bc38f-ab74-5233-aa9c-c5c17b00f211":1,"3d703f42-ad32-5450-8629-2cd99f842be4":1,"234cdc04-1dbc-5149-a135-2dab3c8f985e":1,"bb564eb3-006a-51e4-84f1-ec2c0eee62f8":1,"256d1ebe-098d-5ef4-b5b9-fc32ccd9e852":1,"d0cd3a36-b24d-596e-8467-90fb9a3b27bf":1,"90e75ca3-8c38-5339-bda3-2609bb1505b1":1,"087078b1-ba2f-53d1-8891-229c38222bf6":1,"4279b042-3fa2-5456-afd7-f3e4d59e94d4":1,"b3513689-c753-5c10-8133-624790e69a8f":1,"4750b8dd-5192-5145-8e60-08408c2c1c69":1,"44885446-fc58-5a06-b7d4-6365fb5aa9d9":1}$final_set$::jsonb,
+  'PSY-CM101: the published questions are exactly the bank set');
+select is((select count(*)::int from public.managed_content_items where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9'
+  and kind = 'cbt_question'), 262,
+  'PSY-CM101: retired questions are kept, unpublished');
+
+create temporary table bank_before_official_bank_psy_cm101 on commit drop as select (select row(count(*), (select count(*) from public.managed_content_revisions), (select count(*) from public.managed_content_reviews), (select count(*) from public.managed_content_publications))::text from public.managed_content_items) counts;
+select is(private.official_bank_psy_cm101('apply'), 'unchanged', 'PSY-CM101: a rerun reports nothing to do');
+select is((select row(count(*), (select count(*) from public.managed_content_revisions), (select count(*) from public.managed_content_reviews), (select count(*) from public.managed_content_publications))::text from public.managed_content_items), (select counts from bank_before_official_bank_psy_cm101), 'PSY-CM101: a rerun writes nothing');
+
+select is(private.official_bank_psy_cm101('rollback'), 'rolled-back', 'PSY-CM101: rollback runs');
+select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}') from public.managed_content_items
+  where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and kind = 'cbt_question' and published_revision is not null) = $audited_set${}$audited_set$::jsonb,
+  'PSY-CM101: rollback republishes exactly the audited set at revision one');
+select is((select count(*)::int from public.managed_content_items where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9'
+  and kind = 'cbt_question'), 262, 'PSY-CM101: rollback deletes nothing');
+select is((select count(*)::int from public.managed_content_publications p join public.managed_content_items i
+  on i.id = p.item_id where i.course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and p.acted_by = '00000000-0000-4000-8000-000000000043'
+  and p.action = 'unpublish'), 262,
+  'PSY-CM101: every retirement and every rollback unpublish is in the publish history');
+select is(private.official_bank_psy_cm101('rollback'), 'unchanged', 'PSY-CM101: a second rollback does nothing');
+
+-- A live set that is neither the audited nor the bank set is refused, and nothing changes.
+update public.managed_content_items set published_revision = 1 where id = '33497e24-d392-5202-8936-838f069b7c9e';
+select throws_ok($$select private.official_bank_psy_cm101('apply')$$, 'P0001',
+  'Official bank PSY-CM101: the published questions are not the audited set',
+  'PSY-CM101: apply refuses a published set other than the audited one');
+update public.managed_content_items set published_revision = null where id = '33497e24-d392-5202-8936-838f069b7c9e';
+
+-- A failure on the last question rolls back everything written before it. After the rollback that question
+-- exists unpublished; its stored text is changed so it is no longer the bank's, then restored.
+create temporary table bank_conflict_official_bank_psy_cm101 on commit drop as select (select row(count(*), (select count(*) from public.managed_content_revisions), (select count(*) from public.managed_content_reviews), (select count(*) from public.managed_content_publications))::text from public.managed_content_items) counts,
+  (select payload from public.managed_content_revisions where item_id = '44885446-fc58-5a06-b7d4-6365fb5aa9d9' and revision = 1) payload;
+update public.managed_content_revisions set payload = jsonb_set(payload, '{prompt}', '"Not the bank text"')
+  where item_id = '44885446-fc58-5a06-b7d4-6365fb5aa9d9' and revision = 1;
+select throws_ok($$select private.official_bank_psy_cm101('apply')$$, 'P0001',
+  'Official bank PSY-CM101: 44885446-fc58-5a06-b7d4-6365fb5aa9d9 is not the same migration-owned question',
+  'PSY-CM101: apply fails on a conflicting last question');
+select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}') from public.managed_content_items
+  where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and kind = 'cbt_question' and published_revision is not null) = $audited_set${}$audited_set$::jsonb,
+  'PSY-CM101: a failed apply leaves the audited set published');
+update public.managed_content_revisions set payload = (select payload from bank_conflict_official_bank_psy_cm101)
+  where item_id = '44885446-fc58-5a06-b7d4-6365fb5aa9d9' and revision = 1;
+select is((select row(count(*), (select count(*) from public.managed_content_revisions), (select count(*) from public.managed_content_reviews), (select count(*) from public.managed_content_publications))::text from public.managed_content_items), (select counts from bank_conflict_official_bank_psy_cm101),
+  'PSY-CM101: the failed apply wrote nothing');
+
+select is(private.official_bank_psy_cm101('apply'), 'applied', 'PSY-CM101: apply after a rollback republishes the bank set');
+select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}') from public.managed_content_items
+  where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and kind = 'cbt_question' and published_revision is not null) = $final_set${"33497e24-d392-5202-8936-838f069b7c9e":1,"3972784d-aa26-52c1-9869-6a89964e94cf":1,"ac243d3c-4d0e-5729-ac1f-53608095a914":1,"c97eddb6-9a7e-5f00-afc8-cedd4259de11":1,"21b525fc-e58e-5010-9b69-99bc81b40f2b":1,"778bc1bd-5c45-56d0-bd4e-cf044d0e3a07":1,"499e07f6-5451-51a2-892b-9ba863fe84c6":1,"16e47949-e701-5838-b1f2-0731f4adc0bb":1,"2bd992af-aaa6-5e3d-bcf2-30b9c0cd5425":1,"8aac5df5-7447-57fc-8b0e-16afe26acc02":1,"cda2f7e4-93da-5fb2-87ba-629213a9fd01":1,"ee72ed81-aa04-56e6-a803-8fd65c002d8a":1,"7162f822-37c8-5de4-8684-d8cc8d9f17dc":1,"82489356-c56b-5a45-a4dd-eea43d68eee5":1,"69bd6946-9792-5999-a682-ac53236dd36a":1,"3ce47ed0-7710-5aca-8e0a-2b170ca6e0a8":1,"b0724b47-a77a-5ee6-82c8-0454a22b88b1":1,"79caa3c2-a330-562e-ae22-2df8730436c4":1,"1b132f1a-2d6b-5edd-af19-1bbab436b40e":1,"d0216d0b-2cb5-5bd9-b0f2-9a69c44483f4":1,"89a8597b-64e5-52c4-9394-dc72cbde9069":1,"d1f4f1fc-568a-5f39-923b-84fd2f598cb8":1,"c08bfc09-3d9e-5e0a-8a32-7308d0963a77":1,"bb08234f-7ca6-56b1-a79c-0c9e810c3919":1,"1ed28e73-ef8b-5988-b632-f427f8402c7a":1,"8026e2ae-204b-546c-97ce-7ab4f9cde382":1,"3bb3933d-fcd8-5daa-bb79-48034e47c954":1,"5dcbff8c-1db1-5c5f-81ec-f463ed8c04f3":1,"0aa89c2e-df11-54a3-badd-6d6808310636":1,"bd2879f1-0f6d-5f23-b969-08a5ad719645":1,"11af6423-2565-559b-8d49-1afcd19d6ab5":1,"a552157a-c7c8-5e59-9e19-7701114a3a1e":1,"3b1662f0-a497-5047-b6e9-e4deaf82e158":1,"39ecaf0b-75d3-5f99-976d-cf23f98ddd32":1,"ae3f05e2-27cc-5472-8567-3f60a4224bae":1,"d5e2f756-3c57-5975-a4c0-503880714285":1,"1ae9c956-1b68-54a3-a7dd-06e766075a90":1,"bc729a5f-236d-5599-976a-ec98f6920122":1,"461098f3-747c-57e3-a82c-9b28a8f2e15d":1,"c775be32-e097-59d5-88f9-cfdf49300b7a":1,"eb864e4e-ac86-5cd8-b4af-8da75c01eea1":1,"56234d0c-78ea-5f6d-b34b-92a327680bed":1,"cbdefbc2-d43b-590a-bd43-289bea9123c4":1,"f3c7bf84-ceac-5c97-8795-da912e045e2e":1,"96e3bbec-baf4-54f1-a905-5df1224024b9":1,"54bd5058-f452-50e1-9edb-bf1c2f550a28":1,"3161ed28-7e26-560f-8a94-62d06118fe57":1,"2e0a30b5-f3ae-5cb4-ba3c-a7a485ae7252":1,"c52f4835-3a5a-506f-9aed-fcef55a5cd37":1,"0f78831d-d93b-50fa-a81f-52dcb527b35f":1,"c4886866-16a9-5ef7-9579-4dd0e073340b":1,"5af903d7-27f0-5349-bd59-7a87d4eff730":1,"f7638089-fad9-5a1b-b1cf-5bbe4b0d8a78":1,"ef1104aa-11f9-5483-a52f-f3398db0ff7f":1,"e40d7b20-4171-57b3-b146-177ae082afd5":1,"b056079e-6e5c-5dee-a293-c8a91336015f":1,"cae69a99-50d5-51e5-b618-3e5e24aeaabd":1,"fee88e97-7953-58cf-a3c5-e06bdd79f302":1,"32fad9e5-2cda-5b13-a8b5-cbd7deaab628":1,"1eee1c58-0853-527d-afe8-c007cf22c72c":1,"76f84568-cb0b-58a5-8bca-71a9df2b328a":1,"8b175a09-a343-588f-8db5-c3bca3c2ca6e":1,"04060814-e330-5233-953f-bf97eb0701c0":1,"b34356a2-236c-5309-8a3d-3cf658a5ebab":1,"ef7d6757-05a7-5ab0-96fa-fe272e7d5b89":1,"5ff16aef-50b4-5412-9ce7-104731afc0b5":1,"409488b0-e377-5260-bb25-ba8af21dc265":1,"aea0c733-97dc-5c94-b487-ab1d17ab3e70":1,"57311a58-3970-53bc-86c9-13289016ac09":1,"9fc2ac43-10d9-5241-826e-e124d83e3f3b":1,"d92bd9ee-78e1-5355-bd0c-54b75ea2cb7c":1,"33344020-4a17-5f56-8f9d-dcc5e9cc4ce0":1,"db64db3b-79a0-57f7-8acc-0a80db271256":1,"49911cb7-f7f7-5a3f-80d7-81be25c0110e":1,"19f81ec0-b1c5-5443-8eb8-2029c81b1eca":1,"6abb59a0-109d-53b5-91e7-15743e2a13ba":1,"d4ee6c38-eb47-555f-9822-f5464a020fa1":1,"a5a98d7b-3e51-5963-82e3-ca10215790e4":1,"63c54963-0e45-5275-aa83-c0d22ddbee89":1,"a32ddcda-ea35-56a2-8615-f55c4988e1b5":1,"770e67fb-6841-5e15-bab5-8f0b893b3dc0":1,"cea16eba-0992-54c7-bd9b-3f686ab804c9":1,"f78d4ab2-1869-5bfd-abfe-cd2775c1e1c4":1,"fecd8ad5-8519-5f4d-9a5f-ad83beef6181":1,"179c504d-0bcc-5751-ad72-111436b14ce2":1,"a284c18f-363a-5d10-a5bd-1c9036b2c6ff":1,"74ec4902-03f8-53b4-8aa4-9b288cfca2b4":1,"e145a411-b997-5012-b9b3-f05ad041d623":1,"268609dd-a538-5377-9ad9-a79d3d27e296":1,"7a324d8f-fc49-5534-a80e-603d3f12739d":1,"4d9a72a2-3eaa-59f1-8ec9-884c3e24ae84":1,"2b0aab4a-23a2-5619-8d3f-205e4efe4659":1,"72094e4e-ae2f-5ba3-a18b-40c8932421b7":1,"15ff6664-d990-5ec7-ab46-25caf0f740f6":1,"d2285385-0c09-5f5c-8160-47d69d6cf8fe":1,"b1bea469-f8ac-5fc1-bfc2-bc1c0fed469d":1,"21bf5b42-4400-5528-8720-0e6619266f1b":1,"74f28d62-eebf-5011-9601-f4e2716ed7d0":1,"42d8174c-6952-5249-897b-c505f846faff":1,"85b40df9-b250-5aa0-8670-e57a040eadeb":1,"0996dd04-a689-538c-846e-ca4430f658f5":1,"1e38918c-907e-50be-9ab2-86217ed19f35":1,"9ad07145-b45b-549a-af6e-5a46a13b88f7":1,"1b4c8761-aa0f-5cb2-bdc6-07884c61be99":1,"10f4c0c4-376e-570b-80eb-172476e72a6f":1,"38cf0ceb-a28d-5b47-aa2c-9f1b7e2aa8aa":1,"7507c193-6d42-5d81-b14e-b79aa515c47b":1,"0d981b24-8537-5f0e-8c23-c4759241f45f":1,"00cb461d-fc73-560b-9542-8096b0f9779d":1,"ff2b8d36-711b-5e6c-a013-99e56200a724":1,"5f7dafd5-de78-507b-99c6-a89ceaf7b96a":1,"6047879f-ddd4-5a5a-b618-4227588ac205":1,"9f03bf63-769e-5fd0-b99a-e725faae3b79":1,"4cdeb177-101d-5b3c-9011-eb4ecff19df2":1,"1e8b700e-97bf-5e02-8d22-a4a1aa760b72":1,"353ad499-27f8-577b-87cc-35f1d9d3ac1c":1,"f4d842d7-3cb5-5314-a3bf-501cce17d8c7":1,"03b94898-a62b-5e17-9938-800b9e33d8c7":1,"fcf64976-110f-5b65-9e6d-d364843a2283":1,"6c76846d-dfd3-53fd-abcc-72eb57cacbfb":1,"d64fc211-03f4-56cc-9ef9-034a702a980e":1,"32d4597d-94fb-59ae-bd82-d31087565c20":1,"420d81b4-06e2-52d9-b957-99a9c2eb2abe":1,"6d8e029f-09c0-594d-bb39-abf6a9a4d218":1,"249ceeba-8f01-5ce0-b7dc-11a85a481d63":1,"666cfd90-7275-5cad-9057-aa2fe420835e":1,"5f7ab811-d79b-5fb4-8269-1a8ad083def2":1,"91480081-adbd-598f-b950-a2aea349df55":1,"2b932c3d-873d-5890-9428-b02cb845c741":1,"093427cc-4d39-5ef1-bd37-2f1ed036c18a":1,"d88c07d2-2034-56b2-a043-302d37203608":1,"ceb3ff3c-885f-5cb8-8659-48e5d15829b5":1,"5b60d9aa-85a8-519c-88e6-9a7f22109663":1,"6232fb09-d3f9-599e-9d83-4cb0a95d1431":1,"c39300b9-354f-5a2b-b367-89843a207c88":1,"3bdd3af1-ee65-581c-a872-25b8b3c7f8e5":1,"aa12b845-106f-5a28-a284-1c188b46aecc":1,"2205e7cd-c6e3-5893-8745-5096f0653a85":1,"6633aaa2-2078-5709-9dda-6fffe38cc97c":1,"509cc3f3-c949-5e09-b52e-5de42b34ab4f":1,"455c7f96-6d76-5deb-ab68-e6b803c5fb29":1,"7548043a-b54e-56ad-bbba-f6eefc3b0636":1,"61ecc303-fe1d-50c7-8e15-7610f6ec6e32":1,"8cc4d855-d1b9-5084-8cd2-cdffd0e28883":1,"698179bd-5f61-5378-a4ac-cb7348e3ad29":1,"9d8d3c57-6a0e-5c88-a3ee-bfdf7358172c":1,"04f097f2-9a3f-5ae3-a1f9-434d5fee5587":1,"ab848126-f170-5a08-b288-5171e13dfc6c":1,"5469775c-ac58-5fbe-bc86-f70184e275d7":1,"0a538fde-8b89-56a6-b847-18a06c4da92a":1,"a424ca44-4b25-570a-b0c9-b54fe657f210":1,"737ae52d-f2f2-50e6-989b-e059a318b662":1,"34eaeb09-9add-5995-b755-1e7eaa099b9b":1,"bec5da4b-8112-5d8d-a5a8-ae2b134c2a90":1,"cc306e55-f52e-522c-9ef9-2b27171362da":1,"223a36d6-74e5-5147-9f3d-99cb31398185":1,"bf0ce1ca-c4dd-5170-b2d9-b3defea1f451":1,"06462377-3d13-5bcf-9bc3-189fa36fe5f8":1,"58ed9d43-ed5e-50ec-8cf6-baa0705eef56":1,"eb5513aa-dbde-564a-ba5d-cb8857577055":1,"e2e02e23-ac94-56fa-8153-6d16358ace9e":1,"94446b6c-6d90-5a18-b8a3-3ac15e2f6b1d":1,"4a442158-b56b-5ec3-8599-f14fcdff9eaa":1,"b5e7cc9d-adbc-5f5f-9cc6-16d1b1097a4a":1,"0bcbc36f-82ef-587c-ae98-f766995239ed":1,"828aa524-2c68-5cbd-8c33-5571d73adaf8":1,"1a99a264-9ece-5427-a6b7-630a769bb515":1,"ea57c720-552c-5615-bdc4-354bc6272c5a":1,"e11d2d8c-adb7-51eb-a092-9a596bc61e2c":1,"ba06e2ab-0f91-552d-9e6d-e63251191d0e":1,"7aaeaa15-15ed-5ae6-84f2-fac6b3502586":1,"1ce5970a-7670-56f2-af59-749d83ed317c":1,"ac875bc8-451e-5bce-93e2-59be3806b821":1,"49fa2bd6-f0c1-56e7-a783-5b377aed3f63":1,"6f1cf4e8-e1de-5406-a3c6-00a3fb0ef1ec":1,"e37df955-8918-5766-a771-517c9be8414d":1,"dc314666-41f6-59fc-afba-18395d834d31":1,"78ceaa4a-30aa-57e8-9c5a-b5962cf8bee8":1,"99c0d728-a80c-549c-a9ee-b0878c1b0424":1,"5dea1c6f-4b28-59ef-bd22-ae602e85faf2":1,"54f3eafb-89cb-544f-ae57-b5212a288c0f":1,"9d730ed4-0382-5e54-a1ec-3fdfa3150f73":1,"b0ff0ff9-1b53-5f7a-9517-1acf8c4a2ca5":1,"8ffd8449-8b70-590d-945c-c3b4e7f6c166":1,"40bba562-9f5c-525d-8baa-3f78654c176b":1,"1031d19d-3377-5b1e-baed-f205711725b8":1,"f9d14b89-16a9-5291-bd79-7fd5bdecf467":1,"4c5416a1-2d24-5bed-9858-4f1a6c90a3e1":1,"9991eddc-bb05-5024-a7fe-709c0f694319":1,"7fcd2129-a8d9-5e70-9a73-673e694826f6":1,"f2b7d031-721f-5b2a-b2fa-abed204ed044":1,"713f594b-f390-5cd1-81ed-619fdfa323ed":1,"9782bbfd-45ca-5ef6-b5c9-ecec77f78320":1,"fbbc35b5-dda9-5239-9d77-45dc7ce05040":1,"60b60875-e95e-551d-8fe2-0eaa2a9624c5":1,"38fbdbf5-155f-5b16-bc34-0408899c3fdc":1,"39dd5d66-53eb-55c3-9714-0bb9a010ba90":1,"dfe21392-d789-5af0-9bdb-d2de762c307b":1,"fa0f190b-5e9f-5c16-a92c-fd5df44868f2":1,"bdb525a4-1f5c-5f7f-b3fb-5d4e5e1f04c9":1,"023d408a-c7e2-5491-a6bb-28f4af546b15":1,"cca578e6-ef60-5f4f-9f48-3031bd859d67":1,"cdaa52be-329d-5da8-87bd-afbb6bd1764a":1,"c1639846-2c6c-50cb-9fa2-3352e40f8cd8":1,"fe0d959d-13f2-51be-9f85-6c6123c588b8":1,"890ff89a-e194-527d-afac-d06040d0527c":1,"cd49470b-437a-5ac6-ad39-9deafc3d8180":1,"7db12971-5e99-5084-8fde-898c0bd950a1":1,"0b9ac865-32c4-53b3-a54e-556385dc6c5e":1,"462551ec-c223-5cda-bab4-5340d23061b0":1,"72a265dd-3afa-56de-b464-2f95c4c8605b":1,"90d3112c-be9f-5c9a-87cf-4bf586af803d":1,"eded1e51-5124-5974-8ac2-e1c26455632f":1,"ddd30099-2f93-5b21-b253-254359117c25":1,"ca20c065-4466-588e-903a-2525b513b1dc":1,"8c22eb3a-4d5c-547e-8ca0-ca9b8c6a16b7":1,"f323e360-b194-530c-bacb-9d3980d2494f":1,"639199a9-cda4-5a43-bb93-cf1d002ea1d9":1,"55cac636-68a6-5c12-a543-8668e86798aa":1,"fb53e4f0-5f74-57bc-97ff-14eb1a110953":1,"aeedd618-0d40-525d-8bd8-7cfdfc5754bc":1,"40f119c5-e27b-54e5-bc27-f1d0167e4b5e":1,"cedc9735-6f42-52b8-bf1f-86c605b5c97e":1,"49d1cfd2-5a5a-5cf8-9352-af9c381fcec7":1,"9f2d5777-8220-55b2-86c3-f3ffd4fc6f76":1,"7fafd822-7f65-56f4-b8a0-0e3086e4baff":1,"8cae4d97-4b0f-5d0a-89f7-f6dd307c18d6":1,"6a403ca6-a231-5e30-92e0-014f4433c2da":1,"7546dee2-f937-593d-88c9-113e9b773869":1,"f6b5e534-2007-5bcb-b7ee-9d15ee98cb7e":1,"c2fab3a7-14b5-5025-bdb5-158a89b36b1d":1,"a9f3eeee-b4dd-5561-90fd-91a86c4b03ca":1,"6715c96a-7457-527b-9e65-75ff8b8a1e92":1,"1ee52a34-794c-5d25-ab17-042ebbfaa3c6":1,"173a7ba1-ba6f-5179-b340-28e0fad4adf5":1,"a9801948-ec61-5ed8-95d8-151aad1b7dff":1,"a380df81-20d1-5567-914b-0eb49dbee137":1,"450c5bc8-fd2d-5165-a7ed-297482c68044":1,"ca4e9da5-95d3-5c68-ab80-d168dbe72188":1,"e71adaed-c6c7-57ad-9cbd-d214df1e751c":1,"05cc67a9-4dbe-5d07-9dc0-1fafcc192572":1,"2fc9ccf7-bafb-5dc7-b27d-249a1e1f6516":1,"2f6f3d48-05ea-51cd-b229-4d01be91c273":1,"e417b87b-1c33-563d-a2f6-f01f7752199d":1,"49260958-33cc-5c1e-ba07-a85d5d4aaec7":1,"c0ef23d8-797e-5366-8f3d-1279a07746b3":1,"95d6a75c-6168-5de6-94d5-362d4784d909":1,"0499a4c0-5b59-5d25-abb6-46f2cc6d86ff":1,"f0b26275-1028-5dbd-982c-b617e8a70803":1,"cd8cf67b-a7d0-5c2c-8130-38a7db914970":1,"965bc38f-ab74-5233-aa9c-c5c17b00f211":1,"3d703f42-ad32-5450-8629-2cd99f842be4":1,"234cdc04-1dbc-5149-a135-2dab3c8f985e":1,"bb564eb3-006a-51e4-84f1-ec2c0eee62f8":1,"256d1ebe-098d-5ef4-b5b9-fc32ccd9e852":1,"d0cd3a36-b24d-596e-8467-90fb9a3b27bf":1,"90e75ca3-8c38-5339-bda3-2609bb1505b1":1,"087078b1-ba2f-53d1-8891-229c38222bf6":1,"4279b042-3fa2-5456-afd7-f3e4d59e94d4":1,"b3513689-c753-5c10-8133-624790e69a8f":1,"4750b8dd-5192-5145-8e60-08408c2c1c69":1,"44885446-fc58-5a06-b7d4-6365fb5aa9d9":1}$final_set$::jsonb,
+  'PSY-CM101: the bank set is published again');
+
+-- GST102: a new course
+select is((select content_key from public.courses where id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and is_shared is null),
+  'philosophy-logic-science', 'GST102: the new repository identity is registered, its sharing unresolved');
+select is((select is_free from public.institutional_courses where course_code = 'GST102'),
+  (select is_free from bank_free_flags_start where id = (select id from public.institutional_courses where course_code = 'GST102')), 'GST102: its catalogue free flag is preserved');
+select is((select repository_course_id from public.institutional_courses where course_code = 'GST102'),
+  'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4'::uuid, 'GST102: its catalogue course links to it');
+select is((select display_title from public.institutional_courses where course_code = 'GST102'),
+  'Philosophy & Logic of Science', 'GST102: the catalogue shows the official title');
+select is((select array_agg(distinct p.key order by p.key) from public.course_applicability a
+  join public.academic_levels l on l.id = a.academic_level_id join public.academic_periods p on p.id = a.academic_period_id
+  where a.institutional_course_id = (select id from public.institutional_courses where course_code = 'GST102') and l.key = '100-level'),
+  array['first-semester']::text[],
+  'GST102: it applies at the official level in every official semester');
+-- Apply refuses a catalogue course missing from an official semester; the removed rows are then put back.
+create temporary table bank_applicability_official_bank_gst102 on commit drop as
+  select * from public.course_applicability where institutional_course_id = (select id from public.institutional_courses where course_code = 'GST102');
+delete from public.course_applicability where institutional_course_id = (select id from public.institutional_courses where course_code = 'GST102')
+  and academic_period_id = (select id from public.academic_periods where key = 'first-semester');
+select throws_ok($$select private.official_bank_gst102('apply')$$, 'P0001',
+  'Official bank GST102: the catalogue course does not apply at the official level in every official semester',
+  'GST102: apply refuses a catalogue course missing from an official semester');
+insert into public.course_applicability select * from bank_applicability_official_bank_gst102
+  where (institutional_course_id, department_id, academic_level_id, academic_period_id) not in
+    (select institutional_course_id, department_id, academic_level_id, academic_period_id from public.course_applicability);
+-- GST102 (philosophy-logic-science)
+select is((select count(*)::int from public.managed_content_items where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4'
+  and kind = 'cbt_question' and published_revision is not null), 55,
+  'GST102: the final published count equals the bank count');
+select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}') from public.managed_content_items
+  where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and kind = 'cbt_question' and published_revision is not null) = $final_set${"0dd51e07-d351-5307-a116-7742c15e075f":1,"cdd7b53f-6d73-5ea4-8bff-5a3997215091":1,"c42b9cb7-48d0-50e0-b49c-e50e6bffb5b9":1,"ffb8f7f7-0f5a-5f27-847f-9415a9e4e7f6":1,"ca43cb54-7df8-56f5-9787-175d48e96dd5":1,"00f3c302-4b10-5327-9650-2bb434f792dd":1,"0e837bc7-c24a-551a-9346-03f85bc352e4":1,"93fad540-fc1d-53a2-ba9d-3540b8b96a34":1,"a3fef6c6-54be-57b7-985d-321f7b7d28d5":1,"ea7777a0-fa1a-5efc-9b92-bd92266c37cd":1,"3352b28a-ae2a-57e9-9b05-ded994e614f8":1,"f2383658-2420-535c-aa69-f7dbc88a72b5":1,"10aa538f-1ab0-5933-9e0d-34823ed94470":1,"3ca9974e-e7ea-560e-ba97-77a11069f565":1,"8c8475ca-4d7c-569f-86be-8a0bdcc51481":1,"03afaf43-1408-546d-855e-2f49a96df6bb":1,"f3c04737-cdbb-5252-bdaf-c504af464e22":1,"e1a04982-0281-5c8e-b8db-98022073113c":1,"43f6fa51-97e1-53cb-86ff-6220c7293929":1,"5e188b53-2147-5e48-923e-2d3b06140b6c":1,"a25b910e-1b20-5de2-b9ff-a475cca52e3a":1,"533dc00d-d6e7-52b5-b5ac-1a827367c248":1,"09409c50-bd01-5f8e-ac14-51110d6b92c0":1,"9491b5b8-6dd9-5f15-a242-acd8a268b7c4":1,"02036dba-b862-51d2-afab-8bd5e970df9f":1,"c72f72b7-ddeb-592c-998b-9e01fcefbf63":1,"02ea7457-5f2b-521c-8146-dafa1f589d6f":1,"f061ccda-4610-563d-8ebe-e31de8fd73db":1,"09083698-1fd5-5f7d-8967-70f49bdc8922":1,"c05beca7-1d56-5906-95a8-c54aefe9f353":1,"9115b5c3-f51f-568c-9239-becf370faed9":1,"45ea9d1b-e44d-53fa-8ff0-47f9e550260c":1,"c6cc70a3-84d2-5f6a-a761-bec83ce583c2":1,"0d01e000-c184-537c-9c5e-c6fc0421410d":1,"0471fad9-1545-58da-b5b9-c40b8937ae78":1,"40be70ad-839d-5cdf-a34b-dbbcd7c66854":1,"dade573e-ba0b-5cfe-959f-f4cc2be3dd63":1,"faf8281c-bfbe-581e-a036-90c402541a37":1,"ff6942d3-1040-56b5-8107-07bfe37ce565":1,"adbf0ee2-baff-5f4b-81b7-3884118b3a14":1,"060d610b-a6df-5a04-9fec-54224af408aa":1,"17bab73f-e06a-5fbd-a022-c074d823aa7b":1,"805ed6c8-002c-5e33-a5ca-d29926f0c85e":1,"4515b0b0-e806-5e22-bc8e-430572d57e01":1,"99252fc3-4944-5925-bf80-ff1e0c28ce41":1,"41a2dcb7-a79e-5bfb-a743-025b8d367e5b":1,"a48002c1-be4f-5d96-a2ca-d827d83db72d":1,"0111d8d2-3b51-5f3c-aa49-fb8fd45b5d3d":1,"1104e056-e3ef-50cc-8b6a-f3a6706ab2fa":1,"37f88f47-417f-5324-ade1-433195921d4b":1,"feb799df-1c63-5170-8352-4341157ce0b4":1,"2d80e309-1816-5cdb-abb8-751f2f469a6d":1,"fceb2c4e-09f1-5730-b062-139d48c5e8a9":1,"2fc8f323-e08a-5e6e-8a2a-18c91b352550":1,"2d96d55a-ee8d-51a3-b81d-65ad7d61e88d":1}$final_set$::jsonb,
+  'GST102: the published questions are exactly the bank set');
+select is((select count(*)::int from public.managed_content_items where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4'
+  and kind = 'cbt_question'), 55,
+  'GST102: retired questions are kept, unpublished');
+
+create temporary table bank_before_official_bank_gst102 on commit drop as select (select row(count(*), (select count(*) from public.managed_content_revisions), (select count(*) from public.managed_content_reviews), (select count(*) from public.managed_content_publications))::text from public.managed_content_items) counts;
+select is(private.official_bank_gst102('apply'), 'unchanged', 'GST102: a rerun reports nothing to do');
+select is((select row(count(*), (select count(*) from public.managed_content_revisions), (select count(*) from public.managed_content_reviews), (select count(*) from public.managed_content_publications))::text from public.managed_content_items), (select counts from bank_before_official_bank_gst102), 'GST102: a rerun writes nothing');
+
+select is(private.official_bank_gst102('rollback'), 'rolled-back', 'GST102: rollback runs');
+select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}') from public.managed_content_items
+  where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and kind = 'cbt_question' and published_revision is not null) = $audited_set${}$audited_set$::jsonb,
+  'GST102: rollback republishes exactly the audited set at revision one');
+select is((select count(*)::int from public.managed_content_items where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4'
+  and kind = 'cbt_question'), 55, 'GST102: rollback deletes nothing');
+select is((select count(*)::int from public.managed_content_publications p join public.managed_content_items i
+  on i.id = p.item_id where i.course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and p.acted_by = '00000000-0000-4000-8000-000000000043'
+  and p.action = 'unpublish'), 55,
+  'GST102: every retirement and every rollback unpublish is in the publish history');
+select is(private.official_bank_gst102('rollback'), 'unchanged', 'GST102: a second rollback does nothing');
+
+-- A live set that is neither the audited nor the bank set is refused, and nothing changes.
+update public.managed_content_items set published_revision = 1 where id = '0dd51e07-d351-5307-a116-7742c15e075f';
+select throws_ok($$select private.official_bank_gst102('apply')$$, 'P0001',
+  'Official bank GST102: the published questions are not the audited set',
+  'GST102: apply refuses a published set other than the audited one');
+update public.managed_content_items set published_revision = null where id = '0dd51e07-d351-5307-a116-7742c15e075f';
+
+-- A failure on the last question rolls back everything written before it. After the rollback that question
+-- exists unpublished; its stored text is changed so it is no longer the bank's, then restored.
+create temporary table bank_conflict_official_bank_gst102 on commit drop as select (select row(count(*), (select count(*) from public.managed_content_revisions), (select count(*) from public.managed_content_reviews), (select count(*) from public.managed_content_publications))::text from public.managed_content_items) counts,
+  (select payload from public.managed_content_revisions where item_id = '2d96d55a-ee8d-51a3-b81d-65ad7d61e88d' and revision = 1) payload;
+update public.managed_content_revisions set payload = jsonb_set(payload, '{prompt}', '"Not the bank text"')
+  where item_id = '2d96d55a-ee8d-51a3-b81d-65ad7d61e88d' and revision = 1;
+select throws_ok($$select private.official_bank_gst102('apply')$$, 'P0001',
+  'Official bank GST102: 2d96d55a-ee8d-51a3-b81d-65ad7d61e88d is not the same migration-owned question',
+  'GST102: apply fails on a conflicting last question');
+select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}') from public.managed_content_items
+  where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and kind = 'cbt_question' and published_revision is not null) = $audited_set${}$audited_set$::jsonb,
+  'GST102: a failed apply leaves the audited set published');
+update public.managed_content_revisions set payload = (select payload from bank_conflict_official_bank_gst102)
+  where item_id = '2d96d55a-ee8d-51a3-b81d-65ad7d61e88d' and revision = 1;
+select is((select row(count(*), (select count(*) from public.managed_content_revisions), (select count(*) from public.managed_content_reviews), (select count(*) from public.managed_content_publications))::text from public.managed_content_items), (select counts from bank_conflict_official_bank_gst102),
+  'GST102: the failed apply wrote nothing');
+
+select is(private.official_bank_gst102('apply'), 'applied', 'GST102: apply after a rollback republishes the bank set');
+select ok((select coalesce(jsonb_object_agg(id::text, published_revision), '{}') from public.managed_content_items
+  where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and kind = 'cbt_question' and published_revision is not null) = $final_set${"0dd51e07-d351-5307-a116-7742c15e075f":1,"cdd7b53f-6d73-5ea4-8bff-5a3997215091":1,"c42b9cb7-48d0-50e0-b49c-e50e6bffb5b9":1,"ffb8f7f7-0f5a-5f27-847f-9415a9e4e7f6":1,"ca43cb54-7df8-56f5-9787-175d48e96dd5":1,"00f3c302-4b10-5327-9650-2bb434f792dd":1,"0e837bc7-c24a-551a-9346-03f85bc352e4":1,"93fad540-fc1d-53a2-ba9d-3540b8b96a34":1,"a3fef6c6-54be-57b7-985d-321f7b7d28d5":1,"ea7777a0-fa1a-5efc-9b92-bd92266c37cd":1,"3352b28a-ae2a-57e9-9b05-ded994e614f8":1,"f2383658-2420-535c-aa69-f7dbc88a72b5":1,"10aa538f-1ab0-5933-9e0d-34823ed94470":1,"3ca9974e-e7ea-560e-ba97-77a11069f565":1,"8c8475ca-4d7c-569f-86be-8a0bdcc51481":1,"03afaf43-1408-546d-855e-2f49a96df6bb":1,"f3c04737-cdbb-5252-bdaf-c504af464e22":1,"e1a04982-0281-5c8e-b8db-98022073113c":1,"43f6fa51-97e1-53cb-86ff-6220c7293929":1,"5e188b53-2147-5e48-923e-2d3b06140b6c":1,"a25b910e-1b20-5de2-b9ff-a475cca52e3a":1,"533dc00d-d6e7-52b5-b5ac-1a827367c248":1,"09409c50-bd01-5f8e-ac14-51110d6b92c0":1,"9491b5b8-6dd9-5f15-a242-acd8a268b7c4":1,"02036dba-b862-51d2-afab-8bd5e970df9f":1,"c72f72b7-ddeb-592c-998b-9e01fcefbf63":1,"02ea7457-5f2b-521c-8146-dafa1f589d6f":1,"f061ccda-4610-563d-8ebe-e31de8fd73db":1,"09083698-1fd5-5f7d-8967-70f49bdc8922":1,"c05beca7-1d56-5906-95a8-c54aefe9f353":1,"9115b5c3-f51f-568c-9239-becf370faed9":1,"45ea9d1b-e44d-53fa-8ff0-47f9e550260c":1,"c6cc70a3-84d2-5f6a-a761-bec83ce583c2":1,"0d01e000-c184-537c-9c5e-c6fc0421410d":1,"0471fad9-1545-58da-b5b9-c40b8937ae78":1,"40be70ad-839d-5cdf-a34b-dbbcd7c66854":1,"dade573e-ba0b-5cfe-959f-f4cc2be3dd63":1,"faf8281c-bfbe-581e-a036-90c402541a37":1,"ff6942d3-1040-56b5-8107-07bfe37ce565":1,"adbf0ee2-baff-5f4b-81b7-3884118b3a14":1,"060d610b-a6df-5a04-9fec-54224af408aa":1,"17bab73f-e06a-5fbd-a022-c074d823aa7b":1,"805ed6c8-002c-5e33-a5ca-d29926f0c85e":1,"4515b0b0-e806-5e22-bc8e-430572d57e01":1,"99252fc3-4944-5925-bf80-ff1e0c28ce41":1,"41a2dcb7-a79e-5bfb-a743-025b8d367e5b":1,"a48002c1-be4f-5d96-a2ca-d827d83db72d":1,"0111d8d2-3b51-5f3c-aa49-fb8fd45b5d3d":1,"1104e056-e3ef-50cc-8b6a-f3a6706ab2fa":1,"37f88f47-417f-5324-ade1-433195921d4b":1,"feb799df-1c63-5170-8352-4341157ce0b4":1,"2d80e309-1816-5cdb-abb8-751f2f469a6d":1,"fceb2c4e-09f1-5730-b062-139d48c5e8a9":1,"2fc8f323-e08a-5e6e-8a2a-18c91b352550":1,"2d96d55a-ee8d-51a3-b81d-65ad7d61e88d":1}$final_set$::jsonb,
+  'GST102: the bank set is published again');
+
 -- Every apply, rerun, refusal and rollback above leaves the course lists exactly as the migrations left them.
 select ok((select count(*) from bank_applicability_start) = (select count(*) from public.course_applicability)
   and not exists (select * from bank_applicability_start except select * from public.course_applicability),
   'the imports add and remove no applicability rows');
+select is((select jsonb_object_agg(id::text, is_free) from public.institutional_courses),
+  (select jsonb_object_agg(id::text, is_free) from bank_free_flags_start),
+  'the imports preserve every catalogue free flag');
 select * from finish();
 rollback;

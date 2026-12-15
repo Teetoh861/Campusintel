@@ -258,8 +258,10 @@ test('the build-time study module lists what every course publishes after every 
   assert.match(module, /"economics-insurance": \{ notes: 8, cbt: 105, theory: 24 \},/)
   assert.match(module, /"foundation-employment-relations": \{ notes: 11, cbt: 72, theory: 34 \},/)
   assert.match(module, /"procurement-planning-budgeting": \{ notes: 12, cbt: 164, theory: 0 \},/)
+  assert.match(module, /"introduction-psychology": \{ notes: 0, cbt: 262, theory: 0 \},/)
+  assert.match(module, /"philosophy-logic-science": \{ notes: 0, cbt: 55, theory: 0 \},/)
   // The theory of the 30 courses her checklist marks, BUA303, BUA310 and BUA319 (owner, 1 Dec 2026), and the three copies;
   // her pack of 1 Dec's 18 more courses and ACS-CM207's copy.
   assert.equal((module.match(/theory: [1-9]/g) ?? []).length, 55)
-  assert.equal((module.match(/^ {2}"/gm) ?? []).length, after.registry.length + 59)
+  assert.equal((module.match(/^ {2}"/gm) ?? []).length, after.registry.length + 61)
 })

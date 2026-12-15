@@ -26,6 +26,8 @@ const FINAL_PACK = 'final-pack-2026-11-30'
 const PACK_1DEC = 'final-pack-2026-12-01'
 // Her LAG-FIN343 update of 10 Dec 2026.
 const UPDATE_10DEC = 'update-2026-12-10'
+// Her first PSY-CM101 and GST102 banks of 13 Dec 2026; their guides follow in a later pack.
+const UPDATE_13DEC = 'update-2026-12-13'
 // How many of a copy's questions its revision rewrites: as many as its source's revision does, since a copy published its
 // source's questions exactly.
 const COPY_REVISED = { 'LAG-ACS209': 857, 'LAG-ACS213': 1254, FIN101: 251 }
@@ -411,6 +413,14 @@ const IMPORTS = [
     options: [], explanations: [], added: Array.from({ length: 20 }, (_, n) => `LAG-FIN343-${169 + n}`),
     migration: '20261210210000_official_bank_lag_fin343_10dec_revision.sql',
     expected: { published: 168, kept: 168, revised: 6, retired: 0, added: 20, bank: 188 } },
+  // Each bank creates its repository course and links the catalogue course already there, as BUA313 and LAG-EHR215 do.
+  // The catalogue keeps its titles, applicability and free flags; neither course has a study guide or overview yet.
+  { code: 'PSY-CM101', contentKey: 'introduction-psychology', batch: UPDATE_13DEC, newCourse: true,
+    migration: '20261214110000_official_bank_psy_cm101.sql',
+    expected: { published: 0, kept: 0, retired: 0, added: 262, bank: 262 } },
+  { code: 'GST102', contentKey: 'philosophy-logic-science', batch: UPDATE_13DEC, newCourse: true,
+    migration: '20261214110100_official_bank_gst102.sql',
+    expected: { published: 0, kept: 0, retired: 0, added: 55, bank: 55 } },
 ]
 
 module.exports = { IMPORTS }

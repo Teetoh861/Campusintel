@@ -2,6 +2,11 @@
 begin;
 select no_plan();
 
+-- Use an institutional course that still has no repository content after the owner's bank imports.
+select set_config('test.editor_institutional', (select id::text from public.institutional_courses
+  where repository_course_id is null and not is_free order by course_code, id limit 1), true);
+select set_config('test.editor_base_count', (select count(*)::text from public.courses), true);
+
 select has_function('public', 'provision_repository_content', array['uuid'], 'provisioning RPC exists');
 select has_function('public', 'get_managed_content_history', array['uuid'], 'operator history RPC exists');
 select ok(not has_function_privilege('anon', 'public.provision_repository_content(uuid)', 'EXECUTE')
@@ -61,19 +66,19 @@ select is((select created from public.provision_repository_content(
   '50000000-0000-4000-8000-000000000005')), false,
   'already-linked course is not silently relinked');
 select set_config('test.editor_created', (select created::text from public.provision_repository_content(
-  '50000000-0000-4000-8000-000000000008')), true);
+  current_setting('test.editor_institutional')::uuid)), true);
 select is(current_setting('test.editor_created'), 'true', 'operator provisions an unlinked institutional course');
 select set_config('test.editor_course', (select repository_course_id::text from public.institutional_courses
-  where id = '50000000-0000-4000-8000-000000000008'), true);
+  where id = current_setting('test.editor_institutional')::uuid), true);
 select ok(current_setting('test.editor_course')::uuid is not null,
   'new content identity is linked to the requested institutional row');
 select is((select created from public.provision_repository_content(
-  '50000000-0000-4000-8000-000000000008')), false,
+  current_setting('test.editor_institutional')::uuid)), false,
   'repeated provisioning reuses the existing identity');
 select is((select repository_course_id::text from public.provision_repository_content(
-  '50000000-0000-4000-8000-000000000008')), current_setting('test.editor_course'),
+  current_setting('test.editor_institutional')::uuid)), current_setting('test.editor_course'),
   'repeated provisioning returns the same repository UUID');
-select is((select count(*)::int from public.courses), 95,
+select is((select count(*)::int from public.courses), current_setting('test.editor_base_count')::int + 1,
   'one new repository identity was created and existing identities remain');
 select is((select content_key from public.courses where id = current_setting('test.editor_course')::uuid),
   'managed-' || replace(current_setting('test.editor_course'), '-', ''),
