@@ -35,7 +35,7 @@ select set_config('request.jwt.claims', null, true);
 -- ---------------------------------------------------------------------------
 -- Every imported bank's rows match its summary.
 -- ---------------------------------------------------------------------------
-select is((select count(*)::int from private.official_bank_rows where part = 'bank'), 158, 'the 158 banks have a summary row (the final pack adds 29: 24 wording revisions, three copies that follow them and two new banks; her pack of 1 Dec 2026 adds 11: 10 wording revisions and ACS-CM207''s copy of ACS207; her LAG-FIN343 update of 10 Dec 2026 adds 1: its revision)');
+select is((select count(*)::int from private.official_bank_rows where part = 'bank'), 160, 'the 160 imported banks each have a summary row, including the first PSY-CM101 and GST102 banks of 13 Dec 2026');
 select is((select array_agg(r.bank order by r.bank) from private.official_bank_rows r where r.part = 'bank'
     and private.official_bank_source(r.bank, r.value->>'code') is null), null, 'every bank rebuilds from its rows');
 

@@ -160,6 +160,10 @@ export const OFFICIAL_BANK_COURSES: Course[] = [
     title: "Labour Administration & Inspection", level: 200, semester: 1, credits: 2, textbooks: [], topics: [], examFocus: [], resources: [] },
   { id: "bank-ACS-CM207", contentKey: "economics-insurance-acs-cm207", slug: "economics-insurance-acs-cm207", code: "ACS-CM207",
     title: "Economics of Insurance", level: 200, semester: 1, textbooks: [], topics: [], examFocus: [], resources: [] },
+  { id: "bank-PSY-CM101", contentKey: "introduction-psychology", slug: "introduction-psychology", code: "PSY-CM101",
+    title: "Introduction to Psychology", level: 100, semester: 1, credits: 2, textbooks: [], topics: [], examFocus: [], resources: [] },
+  { id: "bank-GST102", contentKey: "philosophy-logic-science", slug: "philosophy-logic-science", code: "GST102",
+    title: "Philosophy & Logic of Science", level: 100, semester: 1, textbooks: [], topics: [], examFocus: [], resources: [] },
 ]
 
 export const OFFICIAL_BANK_QUIZZES: Readonly<Record<string, { courseSlug: string; courseCode: string; title: string;
@@ -320,4 +324,8 @@ export const OFFICIAL_BANK_QUIZZES: Readonly<Record<string, { courseSlug: string
     maxQuizQuestions: 50, quizDurationMinutes: 30 },
   "economics-insurance-acs-cm207": { courseSlug: "economics-insurance-acs-cm207", courseCode: "ACS-CM207", title: "Economics of Insurance",
     maxQuizQuestions: 50, quizDurationMinutes: 40 },
+  "introduction-psychology": { courseSlug: "introduction-psychology", courseCode: "PSY-CM101", title: "Introduction to Psychology",
+    maxQuizQuestions: 50, quizDurationMinutes: 30 },
+  "philosophy-logic-science": { courseSlug: "philosophy-logic-science", courseCode: "GST102", title: "Philosophy & Logic of Science",
+    maxQuizQuestions: 50, quizDurationMinutes: 30 },
 }
