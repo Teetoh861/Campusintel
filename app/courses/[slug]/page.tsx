@@ -33,7 +33,9 @@ import { createClient } from '@/lib/supabase/server'
 import { BookmarkButton } from './BookmarkButton'
 import { CourseViewTracker } from './CourseViewTracker'
 import { readTopicRows } from './practice/load'
-import { NotesCard, OverviewSection, PracticeCard, ReadingList, StudyNav, TheoryCard, studySections } from './sections'
+import { progressHref, readProgressLine } from './progress/load'
+import { NotesCard, OverviewSection, PracticeCard, ProgressCard, ReadingList, StudyNav, TheoryCard, studySections }
+  from './sections'
 import type { StudentCourseLookupResult } from '@/lib/courses/read-model'
 import type { DiscoveryPass } from '@/components/student/DiscoveryOffer'
 import type { PracticeTopicRow } from '@/lib/practice/topics'
@@ -102,6 +104,9 @@ async function CourseDetail({ slug, continuityToken }: { slug: string; continuit
   // The course's practice topics with this student's progress. A topic read that fails leaves Exam mode only, never the
   // page unavailable.
   let topics: PracticeTopicRow[] = []
+  // The headline of this student's report on the course, once they have answered something in it. A read that fails
+  // shows no way in, never the page unavailable.
+  let progressLine: string | null = null
   let campusBotHref: string | null = null
   try {
     const { client, context, result: read } = await readCourse(slug)
@@ -120,7 +125,16 @@ async function CourseDetail({ slug, continuityToken }: { slug: string; continuit
     }
     if (context !== null && (result.status === 'ok' || result.status === 'repository-only') && result.practice !== null) {
       const { repositoryCourseId, route } = result.course.repository
-      topics = await readTopicRows(client, context.sessionId, { slug: route.slug, repositoryCourseId }) ?? []
+      const [rows, line] = await Promise.all([readTopicRows(client, context.sessionId, { slug: route.slug, repositoryCourseId }),
+        readProgressLine(context.sessionId, { slug: route.slug, repositoryCourseId })])
+      topics = rows ?? []
+      progressLine = line
+    }
+    // Access has ended: what the student answered stays theirs to read (no practice data otherwise reaches a locked page).
+    if (context !== null && (result.status === 'ok' || result.status === 'repository-only') &&
+        result.course.content.state === 'locked' && buildTimeStudy(result.course.repository.route.slug).cbtPractice) {
+      const { repositoryCourseId, route } = result.course.repository
+      progressLine = await readProgressLine(context.sessionId, { slug: route.slug, repositoryCourseId })
     }
     if (context !== null && result.status === 'ok' && isActionableStudentCourse(result.course) &&
         hasActiveCourseOffering(result.course) && isAiPracticeAvailable()) {
@@ -129,7 +143,7 @@ async function CourseDetail({ slug, continuityToken }: { slug: string; continuit
     }
   } catch { result = { status: 'unavailable' } }
   if (result.status === 'ok' || result.status === 'repository-only') {
-    return <CourseStudyHub result={result} pass={pass} passHours={passHours} topics={topics}
+    return <CourseStudyHub result={result} pass={pass} passHours={passHours} topics={topics} progressLine={progressLine}
       continuityToken={continuityToken} plansOnSale={plansOnSale} freeMonth={freeMonth} campusBotHref={campusBotHref} />
   }
   if (result.status === 'not-found') return notFound()
@@ -153,9 +167,11 @@ function RequestMaterialLink({ href }: { href: string }): ReactElement {
 }
 
 /** Compose institutional or repository identity, availability and the study families from central truth. */
-function CourseStudyHub({ result, pass, passHours, topics, continuityToken, plansOnSale, freeMonth, campusBotHref }: {
+function CourseStudyHub({ result, pass, passHours, topics, progressLine, continuityToken, plansOnSale, freeMonth,
+  campusBotHref }: {
   result: ResolvedCourse; pass: DiscoveryPass | null; passHours: number | null; topics: ReadonlyArray<PracticeTopicRow>
-  continuityToken: string; plansOnSale: boolean; freeMonth: FreeMonthClaim | null; campusBotHref: string | null
+  progressLine: string | null; continuityToken: string; plansOnSale: boolean; freeMonth: FreeMonthClaim | null
+  campusBotHref: string | null
 }): ReactElement {
   const { learning, practice } = result
   const { repository, content } = result.course
@@ -176,6 +192,7 @@ function CourseStudyHub({ result, pass, passHours, topics, continuityToken, plan
   // course shows the locked notice.
   const has = buildTimeStudy(route.slug)
   const offered = pass !== null && !scopeNotice && discoveryOffers(pass, repository.contentKey, route.href, has).length > 0
+  const progress = progressLine === null ? null : { href: progressHref(route.href), line: progressLine }
   return <StudentPage workspaceClassName="student-detail-workspace" band={<>
     <CourseViewTracker courseSlug={route.slug} />
     <PageBand title={title}
@@ -196,6 +213,7 @@ function CourseStudyHub({ result, pass, passHours, topics, continuityToken, plan
       {locked && (!offered || pass === null ? <LockedCourseNotice passHours={passHours} reason={content.reason}
         plansOnSale={plansOnSale} has={has} freeMonth={scopeNotice ? null : freeMonth} />
         : <DiscoveryOffer pass={pass} contentKey={repository.contentKey} courseHref={route.href} has={has} />)}
+      {locked && progress !== null && <ProgressCard progress={progress} />}
       {content.state === 'temporarily-unavailable' && <Notice title={STUDY_COPY.temporarilyUnavailable}
         action={<a href={route.href} className={studentAction(btnGhost, 'bg-student-surface')}>Try again</a>} />}
       {content.state === 'not-available' && <Notice tone="info" title={STUDY_COPY.notYetAvailable}>{null}</Notice>}
@@ -204,7 +222,7 @@ function CourseStudyHub({ result, pass, passHours, topics, continuityToken, plan
       {sections.includes('notes') && learning && <NotesCard notes={learning.notes} href={`${route.href}/notes`}
         number={number('notes')} />}
       {sections.includes('cbtPractice') && practice && <PracticeCard practice={practice} topics={topics}
-        topicsHref={`${route.href}/practice`} number={number('cbtPractice')} />}
+        topicsHref={`${route.href}/practice`} progress={progress} number={number('cbtPractice')} />}
       {sections.includes('theory') && learning && <TheoryCard questions={learning.theoryQuestions.length}
         href={`${route.href}/theory`} number={number('theory')} />}
       {sections.includes('overview') && learning?.overview && <OverviewSection overview={learning.overview}
