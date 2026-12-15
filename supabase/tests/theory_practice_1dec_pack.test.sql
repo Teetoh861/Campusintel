@@ -5,6 +5,9 @@
 -- what it wrote.
 begin;
 select no_plan();
+select is(private.new_courses_13dec_acc_cm307_theory('rollback'), 'rolled-back', 'ACC-CM307: 13 Dec theory rolled back for this test');
+select is(private.new_courses_13dec_acc_cm301_theory('rollback'), 'rolled-back', 'ACC-CM301: 13 Dec theory rolled back for this test');
+select is(private.new_courses_13dec_ehr303_theory('rollback'), 'rolled-back', 'EHR303: 13 Dec theory rolled back for this test');
 select is(private.lag_fin343_10dec_theory('rollback'), 'rolled-back', '10 Dec LAG-FIN343 theory rolled back for this earlier-layer test');
 select is(private.lag_fin343_10dec_guide('rollback'), 'rolled-back', '10 Dec LAG-FIN343 guide rolled back for this earlier-layer test');
 select is(private.official_bank_lag_fin343_10dec_revision('rollback'), 'rolled-back', '10 Dec LAG-FIN343 bank revision rolled back for this earlier-layer test');

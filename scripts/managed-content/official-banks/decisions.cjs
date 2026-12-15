@@ -109,9 +109,12 @@ const OFFICIAL_COURSES = {
   // semester from its catalogue course. As ACS213, a copy on a course of its own has no units.
   'ACS-CM207': { title: 'Economics of Insurance', level: '200-level', semesters: ['first-semester'] },
   // The owner's update of 13 Dec 2026: the catalogue's titles, level and semester. PSY-CM101's guide cover gives 2 units;
-  // GST102's gives none, so it has none. Only the question banks are imported; both guides await her replacement files.
+  // GST102's gives none, so it has none. PSY-CM101's first guide follows its bank; GST102's guide waits.
   'PSY-CM101': { title: 'Introduction to Psychology', level: '100-level', semesters: ['first-semester'], units: 2 },
   GST102: { title: 'Philosophy & Logic of Science', level: '100-level', semesters: ['first-semester'] },
+  // The next courses of the update: titles from the owner's list and 14 Dec code decision, units from the guide covers.
+  ...Object.fromEntries(require('../new-courses-13dec-config.cjs').COURSES.filter(course => course.bankTime).map(course =>
+    [course.code, { title: course.title, level: `${course.level}-level`, semesters: ['first-semester'], units: course.units }])),
 }
 
 /** Exam length for the new courses: 50 questions; 40 minutes where the bank has calculation questions, 30 otherwise
@@ -165,6 +168,12 @@ const EXAM_MINUTES = {
   // minutes each. PSY-CM101-07-026 recalls the correlation coefficient's range and -027 compares given coefficients;
   // its other figures are dates, counts and shares to recall. GST102 asks for concepts and logical reasoning.
   'PSY-CM101': 30, GST102: 30,
+  // All 772 new questions read individually, applying the same rule. EHR303 has concepts, dates and periods to recall,
+  // with no calculation. ACC-CM301 has profit appropriation (ACC301-01-011), goodwill, share issues, cash flows and tax
+  // computations. ACC-CM307 computes materiality (ACC307-07-004, -021), sampling intervals (-10-009, -010) and projected
+  // misstatement (-10-018), so both Accounting courses get 40 minutes.
+  ...Object.fromEntries(require('../new-courses-13dec-config.cjs').COURSES.filter(course => course.bankTime)
+    .map(course => [course.code, course.minutes])),
 }
 
 module.exports = { APPROVED_ANSWER_KEY_CHANGES, EXAM_MINUTES, EXAM_QUESTIONS, OFFICIAL_COURSES }

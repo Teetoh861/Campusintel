@@ -500,9 +500,9 @@ reset role;
 select is((select saved_revision from private.discovery_previews where user_id = '71000000-0000-4000-8000-000000000008'), 9,
   'the late changes were not written');
 -- Deadline plus 60 seconds: the deadline passed a minute ago, and with it the pass.
-update private.discovery_previews set deadline_at = now() - interval '60 seconds'
+update private.discovery_previews set deadline_at = clock_timestamp() - interval '60 seconds'
   where user_id = '71000000-0000-4000-8000-000000000008';
-update public.entitlement_grants set ends_at = now() - interval '60 seconds'
+update public.entitlement_grants set ends_at = clock_timestamp() - interval '60 seconds'
   where user_id = '71000000-0000-4000-8000-000000000008';
 set local role service_role;
 select is(public.save_discovery_cbt('72000000-0000-4000-8000-000000000008', pg_temp.c('02'), pg_temp.t(1), 11, 9,

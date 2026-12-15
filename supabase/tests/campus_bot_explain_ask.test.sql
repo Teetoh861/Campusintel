@@ -220,13 +220,13 @@ select is((select jsonb_agg(jsonb_build_array(step, read_tokens_max, written_tok
   '[["chat",14000,800],["explain",8000,800],["explain-check",4000,2000]]'::jsonb, 'each new step has its per-request caps');
 select is((select array_agg(k.content_key order by k.content_key collate "C") from private.campus_bot_courses b
     join public.courses k on k.id = b.course_id where b.calculation),
-  array['applications-computer-finance', 'business-law-1-mercantile-law', 'business-mathematics', 'business-start-up',
+  array['applications-computer-finance', 'auditing-assurance-1', 'business-law-1-mercantile-law', 'business-mathematics', 'business-start-up',
     'business-statistics', 'business-statistics-1', 'business-statistics-2', 'business-taxation-1',
     'business-taxation-2', 'differential-calculus-actuarial-science', 'e-commerce', 'econometrics-finance',
     'economics-insurance', 'economics-insurance-acs-cm207', 'elements-banking', 'entrepreneurship-finance',
     'essentials-supply-chain-management',
     'financial-management', 'financial-management-fin-cm313', 'financial-management-fin313',
-    'financial-planning-control', 'financial-systems-nigeria', 'fundamentals-deposit-insurance',
+    'financial-planning-control', 'financial-reporting-1', 'financial-systems-nigeria', 'fundamentals-deposit-insurance',
     'human-resource-planning-administration', 'industrial-organisational-behaviour', 'innovation-management', 'insurance-broking',
     'introduction-actuarial-science', 'introduction-computer', 'introduction-finance',
     'introduction-finance-fin-cm101', 'introduction-financial-accounting-1', 'introduction-human-resource-management',
@@ -240,7 +240,7 @@ select is((select array_agg(k.content_key order by k.content_key collate "C") fr
     'production-operation-management', 'project-quality-management-procurement', 'property-pecuniary-insurance-1',
     'public-sector-human-resource-management', 'research-methods-finance', 'risk-management-1', 'statistics-2',
     'supply-chain-management', 'trade-unions-employers-associations'],
-  'the calculation courses are the 68 whose exam runs 40 minutes (with the seven of Ready Materials batch 2, the 22 of batch 3, the 20 of batches 5 and 6, BUA313 of the final pack, 20261130123200, and ACS-CM207, ACS207''s copy, 20261201110100)');
+  'the calculation courses are the 70 whose exam runs 40 minutes (with the seven of Ready Materials batch 2, the 22 of batch 3, the 20 of batches 5 and 6, BUA313 of the final pack, 20261130123200, ACS-CM207, ACS207''s copy, 20261201110100, and ACC-CM301 and ACC-CM307 of the 13 Dec update, 20261215111000)');
 select is((select count(*)::integer from unnest(array['private.campus_bot_courses', 'private.note_passages',
     'private.campus_bot_replies', 'private.campus_bot_reply_days', 'private.campus_bot_explanations',
     'private.campus_bot_pass_explanations']) t,

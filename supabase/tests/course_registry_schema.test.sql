@@ -7,8 +7,8 @@ select plan(36);
 
 select is(
   (select count(*)::int from public.courses),
-  96,
-  'the repository content registry contains exactly ninety-six identities: fifteen seeded, eighty official banks (the ACS213, FIN313, ACS317 and ACS-CM207 copies among them) and one created for its study guide'
+  99,
+  'the repository content registry contains exactly ninety-nine identities: fifteen seeded, eighty-three official banks (the ACS213, FIN313, ACS317 and ACS-CM207 copies among them) and one created for its study guide'
 );
 
 select is(
@@ -122,8 +122,12 @@ select is(
     -- First PSY-CM101 and GST102 banks (owner update 13 Dec 2026).
     'introduction-psychology', 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9',
     'philosophy-logic-science', 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4'
+  ) || jsonb_build_object(
+    'conflict-management-workplace', 'd13cf8ec-40fc-5cb1-9efc-96388d683845',
+    'financial-reporting-1', 'f55d79c7-4090-5d28-85b0-f594e8c4a6c1',
+    'auditing-assurance-1', '45f10b82-8aaa-5efc-b2c6-f012ae04020f'
   ),
-  'all fifteen seeded identities keep their stable IDs, and the eighty official-bank identities and the study guide course are exact'
+  'all fifteen seeded identities keep their stable IDs, and the eighty-three official-bank identities and the study guide course are exact'
 );
 
 select is(
@@ -138,20 +142,20 @@ select is(
 
 select is(
   (select count(distinct content_key)::int from public.courses),
-  96,
+  99,
   'repository content keys remain unique'
 );
 
 select is(
   (select count(*)::int from public.institutional_courses),
-  174,
-  'the updated catalogue adds five distinct BUA identities, the eleven 300 Level identities (20261129102000) and the nine Finance 300 Level identities (20261129113000), and retains historical identities'
+  178,
+  'the catalogue retains its identities and adds four approved identities from the 13 Dec update'
 );
 
 select ok(
   (
-    select count(distinct id) = 174
-      and count(distinct (course_code, display_title)) = 174
+    select count(distinct id) = 178
+      and count(distinct (course_code, display_title)) = 178
     from public.institutional_courses
   ),
   'institutional IDs and exact source code/title identities are unique'
@@ -175,8 +179,8 @@ select is(
     from public.institutional_courses
     where repository_course_id is not null
   ),
-  95,
-  'ninety-five confirmed catalogue-to-content links are established, eighty of them official banks and one a study guide course'
+  98,
+  'ninety-eight confirmed catalogue-to-content links are established, eighty-three of them official banks and one a study guide course'
 );
 
 select is(
@@ -185,7 +189,7 @@ select is(
     from public.institutional_courses
     where repository_course_id is not null
   ),
-  95,
+  98,
   'confirmed content links are one-to-one'
 );
 
@@ -195,7 +199,7 @@ select is(
     from public.institutional_courses
     where repository_course_id is null
   ),
-  79,
+  80,
   'institutional catalogue courses may exist without repository content'
 );
 
@@ -225,6 +229,8 @@ select is(
   array[
     'ACC-CM201=financial-accounting-1',
     'ACC-CM203=corporate-governance-accounting-ethics',
+    'ACC-CM301=financial-reporting-1',
+    'ACC-CM307=auditing-assurance-1',
     'ACC101=introduction-financial-accounting-1',
     'ACC121=introduction-cost-accounting',
     'ACS-CM201=differential-calculus-actuarial-science',
@@ -261,6 +267,7 @@ select is(
     'EHR203=trade-unions-employers-associations',
     'EHR205=industrial-organisational-behaviour',
     'EHR207=public-sector-human-resource-management',
+    'EHR303=conflict-management-workplace',
     'ENT211=entrepreneurship-innovation',
     'FIN-CM101=introduction-finance-fin-cm101',
     'FIN-CM209=elements-banking',
@@ -319,7 +326,7 @@ select is(
     'TAX-CM223=business-taxation-2',
     'TAX-CM313=business-law-1-mercantile-law'
   ]::text[],
-  'the ninety-five confirmed content links resolve to the exact repository identities'
+  'the ninety-eight confirmed content links resolve to the exact repository identities'
 );
 
 select is(
@@ -355,8 +362,8 @@ select is(
 
 select is(
   (select count(*)::int from public.course_applicability),
-  289,
-  'the BUA correction replaces two mappings with five, the 300 Level courses add twelve, Finance 300 Level adds nine, Finance 200 Level adds LAG-ACS213, and all faculty-wide GST tuples are preserved'
+  295,
+  'the prior mappings remain and the 13 Dec update adds exactly six placements'
 );
 
 select is(
@@ -444,16 +451,16 @@ select is(
     ) counts
   ),
   array[
-    'accounting=29',
+    'accounting=31',
     'actuarial-science=31',
     'business-administration=41',
-    'ehrm=32',
+    'ehrm=33',
     'finance=41',
     'insurance=40',
     'procurement=40',
-    'taxation=35'
+    'taxation=38'
   ]::text[],
-  'department totals preserve the six prior sections, add the v1.1 source rows and the owner''s 300 Level First Semester rows for Insurance (10) and Taxation (2) (20261129102000) and Finance (9) (20261129113000), plus Finance 200 Level LAG-ACS213 (20261203100000)'
+  'department totals include only the six placements authorized for the 13 Dec update'
 );
 
 select is(
@@ -470,8 +477,8 @@ select is(
     join public.departments
       on departments.id = counts.department_id
   ),
-  array['business-administration=8', 'finance=9', 'insurance=10', 'taxation=2']::text[],
-  'exactly eight approved BUA 300L First Semester mappings exist, beside the owner''s Insurance and Taxation (20261129102000) and Finance (20261129113000) 300 Level First Semester courses'
+  array['accounting=2', 'business-administration=8', 'ehrm=1', 'finance=9', 'insurance=10', 'taxation=5']::text[],
+  'the prior 300 Level lists remain and Accounting gains two courses, EHRM one, and Taxation three'
 );
 
 select is(
@@ -646,8 +653,8 @@ select is(
       on institutional_courses.id = course_applicability.institutional_course_id
     where institutional_courses.repository_course_id is not null
   ),
-  178,
-  'the approved links and Finance 200 Level LAG-ACS213 expose mappings: 45 before, plus 58 for the nineteen official banks, 2 for the course a study guide created, 9 for the nine Ready Materials batch 2 banks, 30 for the twenty-seven courses of Ready Materials batch 3 and the follow-up pack, 1 for TAX-CM313 on Taxation 300 Level, 20 for the twenty courses of Ready Materials batches 5 and 6, 2 for BUA313 and LAG-EHR215 of the final pack, 1 for ACS-CM207, ACS207''s copy (1 Dec 2026), and 1 for Finance 200 Level LAG-ACS213 (3 Dec 2026), and 9 for PSY-CM101 and GST102 (13 Dec 2026)'
+  183,
+  'the prior 178 linked mappings remain and the three new banks expose exactly five more'
 );
 
 select is(
@@ -728,6 +735,7 @@ select is(
     ]::text[],
     'unknown', array[
       'applications-computer-finance',
+      'auditing-assurance-1',
       'business-law-1-mercantile-law',
       'business-mathematics',
       'business-start-up',
@@ -735,6 +743,7 @@ select is(
       'business-statistics-2',
       'business-taxation-1',
       'business-taxation-2',
+      'conflict-management-workplace',
       'constitutional-law-1',
       'consumer-behaviour',
       'corporate-governance-accounting-ethics',
@@ -752,6 +761,7 @@ select is(
       'financial-management-fin-cm313',
       'financial-management-fin313',
       'financial-planning-control',
+      'financial-reporting-1',
       'financial-systems-nigeria',
       'foundation-employment-relations',
       'fundamentals-deposit-insurance',
@@ -814,7 +824,7 @@ select is(
       'trade-unions-employers-associations'
     ]::text[]
   ),
-  'seeded sharing classifications remain exactly intact; the eighty official-bank identities and the study guide course are unresolved'
+  'seeded sharing classifications remain exactly intact; the eighty-three official-bank identities and the study guide course are unresolved'
 );
 
 select is(

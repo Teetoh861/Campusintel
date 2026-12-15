@@ -94,7 +94,7 @@ select lives_ok($sql$
   update public.profiles set department_id = (select id from public.departments where key = 'accounting')
   where id = auth.uid()
 $sql$, 'Accounting 300L remains selectable');
-select is((select count(*)::int from selected_courses), 0, 'Accounting 300L has no invented course offering');
+select is((select array_agg(course_code order by course_code) from selected_courses), array['ACC-CM301', 'ACC-CM307']::text[], 'Accounting 300L shows only the two owner-approved shared courses');
 select is(public.get_my_entitlement()-'now', current_setting('test.bua_entitlement')::jsonb-'now',
   'changing academic selection preserves the student entitlement');
 

@@ -1,0 +1,3577 @@
+[
+ {
+  "id": "ACC301-01-001",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "In the absence of a partnership agreement, profits and losses are shared:",
+  "options": {
+   "A": "Equally",
+   "B": "In the ratio of capitals",
+   "C": "In the ratio of time devoted to the business",
+   "D": "In the ratio of drawings"
+  },
+  "answer": "A",
+  "explanation": "Without an agreement, partners share profits and losses equally, whatever their capital contributions."
+ },
+ {
+  "id": "ACC301-01-002",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Where there is no partnership agreement, interest on a partner's loan (advance beyond agreed capital) is allowed at:",
+  "options": {
+   "A": "10% per annum",
+   "B": "5% per annum",
+   "C": "The bank lending rate",
+   "D": "Nil"
+  },
+  "answer": "B",
+  "explanation": "The default rule allows 5% a year on a partner's advance beyond agreed capital. No interest is allowed on capital itself."
+ },
+ {
+  "id": "ACC301-01-003",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Which of the following is NOT a default rule where partners have no agreement?",
+  "options": {
+   "A": "No interest is allowed on capital",
+   "B": "No interest is charged on drawings",
+   "C": "Partners are entitled to salaries for work done",
+   "D": "Profits are shared equally"
+  },
+  "answer": "C",
+  "explanation": "Without an agreement no partner is entitled to a salary. The other three are the default rules."
+ },
+ {
+  "id": "ACC301-01-004",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Interest on a partner's loan to the firm is treated as:",
+  "options": {
+   "A": "An appropriation of profit",
+   "B": "A deduction from the partner's capital",
+   "C": "A credit to the partner's drawings account",
+   "D": "An expense charged in arriving at profit"
+  },
+  "answer": "D",
+  "explanation": "A partner's loan is a liability of the firm, so interest on it is an expense, charged before profit is appropriated. Interest on capital is an appropriation."
+ },
+ {
+  "id": "ACC301-01-005",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Which of these is an appropriation of profit, not an expense?",
+  "options": {
+   "A": "Interest on partners' capital",
+   "B": "Interest on a partner's loan",
+   "C": "Wages of employees",
+   "D": "Depreciation of equipment"
+  },
+  "answer": "A",
+  "explanation": "Interest on capital shares out the profit among partners, so it is an appropriation. Loan interest, wages and depreciation are expenses."
+ },
+ {
+  "id": "ACC301-01-006",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Under the fixed capital method, a partner's share of profit is credited to the:",
+  "options": {
+   "A": "Capital account",
+   "B": "Current account",
+   "C": "Drawings account",
+   "D": "Loan account"
+  },
+  "answer": "B",
+  "explanation": "With fixed capitals, the capital account changes only for agreed capital movements; profit shares, interest and salaries go to the current account."
+ },
+ {
+  "id": "ACC301-01-007",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Under the fluctuating capital method:",
+  "options": {
+   "A": "Partners keep both capital and current accounts",
+   "B": "Capital never changes",
+   "C": "All items such as drawings and share of profit go directly to the capital account",
+   "D": "Drawings are charged to the profit or loss account"
+  },
+  "answer": "C",
+  "explanation": "Under fluctuating capitals there is no current account, so profit shares, salaries, interest and drawings all go through the capital account."
+ },
+ {
+  "id": "ACC301-01-008",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "A debit balance on a partner's current account means that the partner has:",
+  "options": {
+   "A": "Lent money to the firm",
+   "B": "Earned more than he or she withdrew",
+   "C": "Introduced extra capital",
+   "D": "Withdrawn more than his or her share of profits and allowances"
+  },
+  "answer": "D",
+  "explanation": "The current account is credited with profit, interest and salary and debited with drawings. A debit balance shows drawings exceeded what was credited."
+ },
+ {
+  "id": "ACC301-01-009",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Interest charged on a partner's drawings is:",
+  "options": {
+   "A": "Added to the profit available for appropriation and debited to the partner's current account",
+   "B": "Deducted from profit as an expense",
+   "C": "Credited to the partner's current account",
+   "D": "Ignored in the accounts"
+  },
+  "answer": "A",
+  "explanation": "Interest on drawings is income of the firm in the appropriation: it is added to profit and charged to the partner who drew."
+ },
+ {
+  "id": "ACC301-01-010",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Goods taken from the business by a partner for personal use are recorded by:",
+  "options": {
+   "A": "Debiting purchases and crediting sales",
+   "B": "Debiting the partner's drawings (current account) and crediting purchases at cost",
+   "C": "Debiting the partner's capital account and crediting sales at selling price",
+   "D": "Crediting the partner's current account"
+  },
+  "answer": "B",
+  "explanation": "Goods taken are drawings at cost: Dr drawings/current account, Cr purchases, so cost of sales is reduced."
+ },
+ {
+  "id": "ACC301-01-011",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Profit is ₦9,500,000. Partners' salaries total ₦3,000,000 and interest on capital totals ₦1,600,000. What is the residual profit to be shared?",
+  "options": {
+   "A": "₦6,500,000",
+   "B": "₦7,900,000",
+   "C": "₦4,900,000",
+   "D": "₦14,100,000"
+  },
+  "answer": "C",
+  "explanation": "Residual profit = 9,500,000 − 3,000,000 − 1,600,000 = ₦4,900,000."
+ },
+ {
+  "id": "ACC301-01-012",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Residual profit of ₦4,900,000 is shared between Ade and Tomi in the ratio 6:4. What is Ade's share?",
+  "options": {
+   "A": "₦1,960,000",
+   "B": "₦2,450,000",
+   "C": "₦3,267,000",
+   "D": "₦2,940,000"
+  },
+  "answer": "D",
+  "explanation": "Ade's share = 6/10 × 4,900,000 = ₦2,940,000; Tomi gets ₦1,960,000."
+ },
+ {
+  "id": "ACC301-01-013",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Interest on capital is 5% per annum. Ade's fixed capital is ₦19,000,000. What interest on capital is Ade credited with for the year?",
+  "options": {
+   "A": "₦950,000",
+   "B": "₦1,900,000",
+   "C": "₦650,000",
+   "D": "₦95,000"
+  },
+  "answer": "A",
+  "explanation": "5% × 19,000,000 = ₦950,000."
+ },
+ {
+  "id": "ACC301-01-014",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Profit for the year is ₦10,000. Salaries are A ₦6,000 and B ₦6,000, and the agreement shares profits and losses equally. What is the residual amount shared?",
+  "options": {
+   "A": "A profit of ₦10,000, shared ₦5,000 each",
+   "B": "A loss of ₦2,000, shared ₦1,000 each",
+   "C": "Nothing, because salaries cannot exceed profit",
+   "D": "A profit of ₦2,000, shared ₦1,000 each"
+  },
+  "answer": "B",
+  "explanation": "The agreement still applies when profit is too small: 10,000 − 12,000 = residual loss of ₦2,000, shared equally (₦1,000 each)."
+ },
+ {
+  "id": "ACC301-01-015",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "When the profit-sharing ratio changes part-way through the year and profit accrues evenly, profit is apportioned:",
+  "options": {
+   "A": "In the new ratio for the whole year",
+   "B": "In the old ratio for the whole year",
+   "C": "On a time basis between the periods before and after the change",
+   "D": "In the ratio of closing capitals"
+  },
+  "answer": "C",
+  "explanation": "Split the year at the date of change and time-apportion the profit, then share each period's profit in the ratio applying to it."
+ },
+ {
+  "id": "ACC301-01-016",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Profit of ₦120,000 accrues evenly. P and R share equally until 30 June and 3:2 from 1 July. What is P's total share?",
+  "options": {
+   "A": "₦60,000",
+   "B": "₦72,000",
+   "C": "₦54,000",
+   "D": "₦66,000"
+  },
+  "answer": "D",
+  "explanation": "Jan–Jun: ₦60,000 shared 1:1, P gets 30,000. Jul–Dec: ₦60,000 shared 3:2, P gets 36,000. Total ₦66,000."
+ },
+ {
+  "id": "ACC301-01-017",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "A partner's annual salary of ₦24,000 started on 1 July. For the year ended 31 December, the salary credited is:",
+  "options": {
+   "A": "₦12,000",
+   "B": "₦24,000",
+   "C": "₦6,000",
+   "D": "₦18,000"
+  },
+  "answer": "A",
+  "explanation": "The salary applies for six months only: 24,000 × 6/12 = ₦12,000."
+ },
+ {
+  "id": "ACC301-01-018",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Which document normally sets out the profit-sharing ratio, interest on capital and salaries of partners?",
+  "options": {
+   "A": "The memorandum of association",
+   "B": "The partnership agreement (deed)",
+   "C": "The articles of association",
+   "D": "The certificate of incorporation"
+  },
+  "answer": "B",
+  "explanation": "A partnership agreement or deed governs these terms. The memorandum and articles relate to companies."
+ },
+ {
+  "id": "ACC301-01-019",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "In a general partnership, the liability of partners for the debts of the firm is:",
+  "options": {
+   "A": "Limited to their capital contributions",
+   "B": "Limited to the amount guaranteed",
+   "C": "Unlimited",
+   "D": "Limited to their share of profits"
+  },
+  "answer": "C",
+  "explanation": "Partners in a general partnership are personally liable without limit for the firm's debts."
+ },
+ {
+  "id": "ACC301-01-020",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "Interest on capital is 10% a year. A partner's fixed capital was ₦150,000 throughout the year. What interest is credited for the six months to 30 June?",
+  "options": {
+   "A": "₦15,000",
+   "B": "₦3,750",
+   "C": "₦1,500",
+   "D": "₦7,500"
+  },
+  "answer": "D",
+  "explanation": "10% × 150,000 = ₦15,000 a year; for six months, ₦7,500."
+ },
+ {
+  "id": "ACC301-01-021",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "In preparing the appropriation account, which item is added to the profit for the year?",
+  "options": {
+   "A": "Interest on drawings",
+   "B": "Interest on capital",
+   "C": "Partners' salaries",
+   "D": "Share of residual profit"
+  },
+  "answer": "A",
+  "explanation": "Interest charged on drawings increases the profit available for appropriation; the others are deducted or shared out."
+ },
+ {
+  "id": "ACC301-01-022",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "question": "A trainee prepared accounts ignoring a change in partnership agreement during the year. The correct approach is to:",
+  "options": {
+   "A": "Leave the accounts as they are because profit is unchanged",
+   "B": "Recalculate the appropriation for each period under the terms in force, and adjust the current accounts by the difference",
+   "C": "Apply the new terms to the whole year",
+   "D": "Adjust only the capital accounts"
+  },
+  "answer": "B",
+  "explanation": "The total profit is unchanged, but its sharing is wrong. Rework the appropriation period by period and correct the current accounts."
+ },
+ {
+  "id": "ACC301-02-001",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Goodwill is best described as:",
+  "options": {
+   "A": "The book value of the business's tangible assets",
+   "B": "The cash a partner brings in on admission",
+   "C": "The value of a business over and above the fair value of its identifiable net assets",
+   "D": "The reserves of a partnership"
+  },
+  "answer": "C",
+  "explanation": "Goodwill is the excess of the value of the business as a whole over the fair value of its identifiable net assets, reflecting its ability to earn above-normal profits."
+ },
+ {
+  "id": "ACC301-02-002",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Goodwill is classified as:",
+  "options": {
+   "A": "A current asset",
+   "B": "A tangible non-current asset",
+   "C": "A liability",
+   "D": "An intangible asset"
+  },
+  "answer": "D",
+  "explanation": "Goodwill has no physical substance, so it is intangible. It cannot be sold separately from the business."
+ },
+ {
+  "id": "ACC301-02-003",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Which of these is NOT a factor that creates goodwill?",
+  "options": {
+   "A": "A large bank overdraft",
+   "B": "Good location",
+   "C": "Loyal customers",
+   "D": "Skilled management"
+  },
+  "answer": "A",
+  "explanation": "Location, loyal customers and skilled management help a firm earn above-normal profits. A large overdraft does not create goodwill."
+ },
+ {
+  "id": "ACC301-02-004",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Goodwill that arises when a business is bought for more than the fair value of its net assets is called:",
+  "options": {
+   "A": "Inherent goodwill",
+   "B": "Purchased goodwill",
+   "C": "Negative goodwill",
+   "D": "Internally generated goodwill"
+  },
+  "answer": "B",
+  "explanation": "Purchased goodwill arises on acquisition and can be recognised. Inherent (internally generated) goodwill is built up over time and is not normally recorded."
+ },
+ {
+  "id": "ACC301-02-005",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Why must goodwill be valued on the admission of a new partner?",
+  "options": {
+   "A": "Because the law requires goodwill to appear in every statement of financial position",
+   "B": "Because the new partner must pay tax on it",
+   "C": "Because the old partners give up part of their share of future profits and must be compensated",
+   "D": "Because goodwill is a current asset"
+  },
+  "answer": "C",
+  "explanation": "Goodwill belongs to the partners in their profit-sharing ratio. When that ratio changes, those who give up a share are compensated by those who gain."
+ },
+ {
+  "id": "ACC301-02-006",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Profits for three years were ₦40,000, ₦50,000 and ₦60,000. Goodwill is valued at two years' purchase of average profits. Goodwill is:",
+  "options": {
+   "A": "₦150,000",
+   "B": "₦50,000",
+   "C": "₦120,000",
+   "D": "₦100,000"
+  },
+  "answer": "D",
+  "explanation": "Average profit = 150,000 ÷ 3 = ₦50,000; × 2 = ₦100,000."
+ },
+ {
+  "id": "ACC301-02-007",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Profits for three years were ₦40,000, ₦50,000 and ₦60,000. Using weights of 1, 2 and 3 (most recent highest), the weighted average profit is:",
+  "options": {
+   "A": "₦53,333",
+   "B": "₦50,000",
+   "C": "₦55,000",
+   "D": "₦60,000"
+  },
+  "answer": "A",
+  "explanation": "(40,000 × 1 + 50,000 × 2 + 60,000 × 3) ÷ 6 = 320,000 ÷ 6 = ₦53,333."
+ },
+ {
+  "id": "ACC301-02-008",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Super profit is calculated as:",
+  "options": {
+   "A": "Average profit × number of years' purchase",
+   "B": "Average profit − normal profit on capital employed",
+   "C": "Capital employed × normal rate of return",
+   "D": "Average profit ÷ normal rate of return"
+  },
+  "answer": "B",
+  "explanation": "Super profit = average (expected) profit − normal profit, where normal profit = capital employed × normal rate of return."
+ },
+ {
+  "id": "ACC301-02-009",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Average profit is ₦50,000, capital employed ₦400,000 and the normal rate of return 10%. Super profit is:",
+  "options": {
+   "A": "₦40,000",
+   "B": "₦50,000",
+   "C": "₦10,000",
+   "D": "₦90,000"
+  },
+  "answer": "C",
+  "explanation": "Normal profit = 10% × 400,000 = ₦40,000. Super profit = 50,000 − 40,000 = ₦10,000."
+ },
+ {
+  "id": "ACC301-02-010",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Super profit is ₦10,000. Goodwill at three years' purchase of super profit is:",
+  "options": {
+   "A": "₦10,000",
+   "B": "₦100,000",
+   "C": "₦3,333",
+   "D": "₦30,000"
+  },
+  "answer": "D",
+  "explanation": "10,000 × 3 = ₦30,000."
+ },
+ {
+  "id": "ACC301-02-011",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Super profit is ₦10,000 and the normal rate of return is 10%. Goodwill by capitalisation of super profit is:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦10,000",
+   "C": "₦1,000",
+   "D": "₦30,000"
+  },
+  "answer": "A",
+  "explanation": "Goodwill = super profit ÷ normal rate = 10,000 ÷ 0.10 = ₦100,000."
+ },
+ {
+  "id": "ACC301-02-012",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Average profit is ₦50,000, the normal rate of return is 10% and net assets are ₦400,000. Goodwill by capitalisation of average profit is:",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦100,000",
+   "C": "₦450,000",
+   "D": "₦40,000"
+  },
+  "answer": "B",
+  "explanation": "Capitalised value = 50,000 ÷ 0.10 = ₦500,000. Goodwill = 500,000 − 400,000 = ₦100,000."
+ },
+ {
+  "id": "ACC301-02-013",
+  "topic": "2. Goodwill in Partnership",
+  "question": "When goodwill is to be created in the books on a change in partnership, it is credited to the partners in their:",
+  "options": {
+   "A": "New profit-sharing ratio",
+   "B": "Capital ratio",
+   "C": "Old profit-sharing ratio",
+   "D": "Sacrificing ratio only if the new partner pays cash"
+  },
+  "answer": "C",
+  "explanation": "Goodwill built up so far belongs to the old partners, so it is credited to them in the old ratio: Dr Goodwill, Cr old partners' capitals."
+ },
+ {
+  "id": "ACC301-02-014",
+  "topic": "2. Goodwill in Partnership",
+  "question": "When goodwill is not to remain in the books after a change, it is written off by debiting the partners in their:",
+  "options": {
+   "A": "Old profit-sharing ratio",
+   "B": "Capital ratio",
+   "C": "Equal shares",
+   "D": "New profit-sharing ratio"
+  },
+  "answer": "D",
+  "explanation": "After creating it in the old ratio, goodwill is written off against the partners of the new firm in the new ratio."
+ },
+ {
+  "id": "ACC301-02-015",
+  "topic": "2. Goodwill in Partnership",
+  "question": "A and B share 3:2. C is admitted; the new ratio is A:B:C = 2:2:1. Goodwill is ₦50,000 and is not retained. What is the net effect on A's capital?",
+  "options": {
+   "A": "Credit of ₦10,000",
+   "B": "Debit of ₦10,000",
+   "C": "Credit of ₦30,000",
+   "D": "No effect"
+  },
+  "answer": "A",
+  "explanation": "A: created 3/5 × 50,000 = 30,000 Cr; written off 2/5 × 50,000 = 20,000 Dr. Net credit ₦10,000."
+ },
+ {
+  "id": "ACC301-02-016",
+  "topic": "2. Goodwill in Partnership",
+  "question": "In the same admission (A:B 3:2 to A:B:C 2:2:1, goodwill ₦50,000 not retained), what is the net effect on B's capital?",
+  "options": {
+   "A": "Credit of ₦10,000",
+   "B": "No effect",
+   "C": "Debit of ₦10,000",
+   "D": "Credit of ₦20,000"
+  },
+  "answer": "B",
+  "explanation": "B: created 2/5 × 50,000 = 20,000 Cr; written off 2/5 × 50,000 = 20,000 Dr. B's share is unchanged at 2/5, so no net effect."
+ },
+ {
+  "id": "ACC301-02-017",
+  "topic": "2. Goodwill in Partnership",
+  "question": "In the same admission (goodwill ₦50,000 not retained), what is the effect on C's capital?",
+  "options": {
+   "A": "Credit of ₦10,000",
+   "B": "Debit of ₦50,000",
+   "C": "Debit of ₦10,000",
+   "D": "No effect"
+  },
+  "answer": "C",
+  "explanation": "C is debited with 1/5 × 50,000 = ₦10,000 when goodwill is written off in the new ratio; C had no share in the old ratio."
+ },
+ {
+  "id": "ACC301-02-018",
+  "topic": "2. Goodwill in Partnership",
+  "question": "A short cut for each partner's net goodwill adjustment when goodwill is not retained is:",
+  "options": {
+   "A": "Goodwill × new share",
+   "B": "Goodwill × old share",
+   "C": "Goodwill ÷ number of partners",
+   "D": "Goodwill × (old share − new share)"
+  },
+  "answer": "D",
+  "explanation": "Net effect = goodwill × (old share − new share). Positive means a credit (sacrificing partner); negative means a debit (gaining partner)."
+ },
+ {
+  "id": "ACC301-02-019",
+  "topic": "2. Goodwill in Partnership",
+  "question": "Before averaging past profits to value goodwill, which adjustment should be made?",
+  "options": {
+   "A": "Remove abnormal or non-recurring items",
+   "B": "Add back all expenses",
+   "C": "Deduct the partners' drawings",
+   "D": "Add the partners' capital"
+  },
+  "answer": "A",
+  "explanation": "Goodwill reflects sustainable future profits, so one-off gains and losses are removed before averaging."
+ },
+ {
+  "id": "ACC301-02-020",
+  "topic": "2. Goodwill in Partnership",
+  "question": "The number of years' purchase used in valuing goodwill is:",
+  "options": {
+   "A": "Fixed at three years by law",
+   "B": "A matter of agreement between the parties",
+   "C": "Always equal to the number of partners",
+   "D": "Set by IAS 38"
+  },
+  "answer": "B",
+  "explanation": "Years' purchase is agreed by the parties, reflecting how long the extra earning power is expected to last."
+ },
+ {
+  "id": "ACC301-02-021",
+  "topic": "2. Goodwill in Partnership",
+  "question": "A new partner pays a cash premium for goodwill directly into the firm. The premium is credited to:",
+  "options": {
+   "A": "The new partner's capital account",
+   "B": "All partners in the new ratio",
+   "C": "The old partners in their sacrificing ratio",
+   "D": "The goodwill account"
+  },
+  "answer": "C",
+  "explanation": "The premium compensates the partners who give up a share, so it is credited to them in the ratio of their sacrifice."
+ },
+ {
+  "id": "ACC301-03-001",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "On a change in partnership, a gain on revaluation of assets is shared among:",
+  "options": {
+   "A": "All partners in the new ratio",
+   "B": "The new partner only",
+   "C": "The partners in their capital ratio",
+   "D": "The old partners in the old profit-sharing ratio"
+  },
+  "answer": "D",
+  "explanation": "Value changes up to the date of change belong to the old partners, so the revaluation gain or loss is shared in the old ratio."
+ },
+ {
+  "id": "ACC301-03-002",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "An increase in the value of an asset on revaluation is recorded by:",
+  "options": {
+   "A": "Debiting the asset and crediting the revaluation account",
+   "B": "Debiting the revaluation account and crediting the asset",
+   "C": "Debiting the partners' capital and crediting the asset",
+   "D": "Crediting the asset and debiting cash"
+  },
+  "answer": "A",
+  "explanation": "An asset increase is Dr Asset, Cr Revaluation. A decrease is the reverse."
+ },
+ {
+  "id": "ACC301-03-003",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "An increase in a liability on revaluation (e.g. extra provision for a claim) is recorded by:",
+  "options": {
+   "A": "Crediting the revaluation account and debiting the liability",
+   "B": "Debiting the revaluation account and crediting the liability",
+   "C": "Debiting the liability and crediting cash",
+   "D": "Debiting the partners' current accounts"
+  },
+  "answer": "B",
+  "explanation": "An increase in a liability reduces the firm's net worth: Dr Revaluation, Cr Liability."
+ },
+ {
+  "id": "ACC301-03-004",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "Reserves in the books at the date of admission of a new partner belong to:",
+  "options": {
+   "A": "The new partner",
+   "B": "All partners in the new ratio",
+   "C": "The old partners in the old ratio",
+   "D": "The creditors"
+  },
+  "answer": "C",
+  "explanation": "Reserves are undistributed past profits, which belong to the old partners in the old profit-sharing ratio."
+ },
+ {
+  "id": "ACC301-03-005",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "A new partner is to bring in enough cash to make his capital equal to another partner's. This amount is calculated:",
+  "options": {
+   "A": "Before any adjustments",
+   "B": "Before goodwill but after revaluation",
+   "C": "Without regard to goodwill",
+   "D": "After all other adjustments (revaluation, goodwill) have been made"
+  },
+  "answer": "D",
+  "explanation": "Only after revaluation and goodwill adjustments are the other partner's final capital and the new partner's debit known, so the cash is the balancing figure."
+ },
+ {
+  "id": "ACC301-03-006",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "A, B and C share 2:2:1. Assets are revalued upwards by ₦15,000. What is C's share of the revaluation gain?",
+  "options": {
+   "A": "₦3,000",
+   "B": "₦5,000",
+   "C": "₦6,000",
+   "D": "₦7,500"
+  },
+  "answer": "A",
+  "explanation": "C's share = 1/5 × 15,000 = ₦3,000."
+ },
+ {
+  "id": "ACC301-03-007",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "A, B and C share 2:2:1. Goodwill of ₦25,000 is created on C's retirement. What is C credited with?",
+  "options": {
+   "A": "₦10,000",
+   "B": "₦5,000",
+   "C": "₦12,500",
+   "D": "₦8,333"
+  },
+  "answer": "B",
+  "explanation": "C's share of goodwill = 1/5 × 25,000 = ₦5,000."
+ },
+ {
+  "id": "ACC301-03-008",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "C's capital was ₦20,000, share of revaluation gain ₦3,000 and share of goodwill ₦5,000. C is paid ₦10,000 in cash. The balance transferred to C's loan account is:",
+  "options": {
+   "A": "₦28,000",
+   "B": "₦13,000",
+   "C": "₦18,000",
+   "D": "₦23,000"
+  },
+  "answer": "C",
+  "explanation": "C's entitlement = 20,000 + 3,000 + 5,000 = ₦28,000; less cash 10,000 = ₦18,000 loan."
+ },
+ {
+  "id": "ACC301-03-009",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "The balance due to a retiring partner that is left in the firm as a loan is shown as:",
+  "options": {
+   "A": "Part of the remaining partners' capital",
+   "B": "A current asset",
+   "C": "Goodwill",
+   "D": "A liability of the new firm"
+  },
+  "answer": "D",
+  "explanation": "Once the partner leaves, the amount owed to him or her is a debt of the firm, shown as a loan (liability)."
+ },
+ {
+  "id": "ACC301-03-010",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "A, B and C share 2:2:1; C retires and A and B will share equally. Goodwill of ₦25,000 is written off after creation. What is A debited with?",
+  "options": {
+   "A": "₦12,500",
+   "B": "₦10,000",
+   "C": "₦25,000",
+   "D": "₦5,000"
+  },
+  "answer": "A",
+  "explanation": "In the new ratio 1:1, A is debited with 1/2 × 25,000 = ₦12,500."
+ },
+ {
+  "id": "ACC301-03-011",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "A retiring partner takes over a firm's car at an agreed value of ₦2,500,000. The entry is:",
+  "options": {
+   "A": "Debit the car account, credit the partner's capital",
+   "B": "Debit the retiring partner's capital account and credit the motor car account, at the agreed value",
+   "C": "Debit cash, credit the car account",
+   "D": "Debit the remaining partners' capitals"
+  },
+  "answer": "B",
+  "explanation": "Taking the car reduces what the firm owes the partner: Dr partner's capital, Cr motor car, at the agreed value (any difference from book value is first taken to the revaluation account)."
+ },
+ {
+  "id": "ACC301-03-012",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "The amount due to a deceased partner is transferred to the:",
+  "options": {
+   "A": "Revaluation account",
+   "B": "Goodwill account",
+   "C": "Executors' (personal representatives') account",
+   "D": "Joint life policy account"
+  },
+  "answer": "C",
+  "explanation": "On death, the deceased partner's entitlement is credited to an account for his or her executors, who are paid in cash or by instalments."
+ },
+ {
+  "id": "ACC301-03-013",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "A partner dies on 31 March. The firm's year ends on 31 December and profits accrue evenly. Last year's profit was ₦480,000 and the agreement bases the share on last year's profit. The deceased's share is 1/4. Profit credited for the period to death is:",
+  "options": {
+   "A": "₦120,000",
+   "B": "₦40,000",
+   "C": "₦10,000",
+   "D": "₦30,000"
+  },
+  "answer": "D",
+  "explanation": "Three months of last year's profit: 480,000 × 3/12 = ₦120,000; deceased's 1/4 share = ₦30,000."
+ },
+ {
+  "id": "ACC301-03-014",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "A joint life policy is taken out by a partnership mainly to:",
+  "options": {
+   "A": "Provide cash to pay out a deceased partner's estate",
+   "B": "Insure the firm's stock",
+   "C": "Pay partners' salaries",
+   "D": "Reduce tax on profits"
+  },
+  "answer": "A",
+  "explanation": "The policy proceeds on death give the firm cash to settle the amount due to the deceased partner's estate without disrupting the business."
+ },
+ {
+  "id": "ACC301-03-015",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "The new partners agree that motor vehicles revalued at ₦50,000 should be carried at ₦40,000. The ₦10,000 reduction is shared among:",
+  "options": {
+   "A": "The old partners in the old ratio",
+   "B": "The partners of the new firm in the new ratio",
+   "C": "The retiring partner only",
+   "D": "The partners in capital ratio"
+  },
+  "answer": "B",
+  "explanation": "The first revaluation (old ratio) gives the retiring partner his share. Reducing the carrying amount afterwards is a decision of the new firm, so it is shared in the new ratio."
+ },
+ {
+  "id": "ACC301-03-016",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "If revised asset values must be shown but depreciation to date must be retained in the books, the adjustment is made by:",
+  "options": {
+   "A": "Writing off all accumulated depreciation",
+   "B": "Opening a new asset account at book value",
+   "C": "Changing the cost (or valuation) of the asset and keeping the accumulated depreciation",
+   "D": "Crediting the revaluation account with depreciation"
+  },
+  "answer": "C",
+  "explanation": "Adjust cost or valuation so that cost less the retained accumulated depreciation equals the new carrying amount."
+ },
+ {
+  "id": "ACC301-03-017",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "Which of these is NOT part of a retiring partner's entitlement?",
+  "options": {
+   "A": "Balance on his capital account",
+   "B": "His share of revaluation gain",
+   "C": "His share of profit to the date of retirement",
+   "D": "The remaining partners' share of goodwill"
+  },
+  "answer": "D",
+  "explanation": "The retiring partner is entitled to his own balances and shares. The other partners' shares of goodwill are theirs."
+ },
+ {
+  "id": "ACC301-03-018",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "A, B and C share 2:2:1 with capitals ₦40,000, ₦30,000 and ₦20,000. After a ₦15,000 revaluation gain, goodwill of ₦25,000 created and written off 1:1 by A and B, and C's retirement, what is A's capital?",
+  "options": {
+   "A": "₦43,500",
+   "B": "₦46,000",
+   "C": "₦56,000",
+   "D": "₦40,000"
+  },
+  "answer": "A",
+  "explanation": "A = 40,000 + 6,000 (revaluation) + 10,000 (goodwill created) − 12,500 (written off) = ₦43,500."
+ },
+ {
+  "id": "ACC301-03-019",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "A and B share 3:2 with capitals ₦60,000 and ₦40,000. C brings in ₦30,000 for a 1/5 share (new ratio 2:2:1). Goodwill of ₦50,000 is not retained. C's capital after admission is:",
+  "options": {
+   "A": "₦30,000",
+   "B": "₦20,000",
+   "C": "₦10,000",
+   "D": "₦40,000"
+  },
+  "answer": "B",
+  "explanation": "C: 30,000 cash − 10,000 (1/5 of goodwill written off) = ₦20,000."
+ },
+ {
+  "id": "ACC301-03-020",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "A partnership realises ₦15,000 from surrendering a retirement policy not shown in the books. The ₦15,000 is:",
+  "options": {
+   "A": "Credited to the retiring partner only",
+   "B": "A liability",
+   "C": "A gain credited to the partners in the agreed (old) ratio",
+   "D": "Ignored"
+  },
+  "answer": "C",
+  "explanation": "The surrender value is an unrecorded asset turned into cash; the gain belongs to the old partners in the agreed ratio."
+ },
+ {
+  "id": "ACC301-03-021",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "question": "Which account is used to record changes in the values of assets and liabilities when a partner is admitted?",
+  "options": {
+   "A": "Realisation account",
+   "B": "Appropriation account",
+   "C": "Suspense account",
+   "D": "Revaluation account"
+  },
+  "answer": "D",
+  "explanation": "A revaluation account is used on admission, retirement or death; a realisation account is used on dissolution or sale of the business."
+ },
+ {
+  "id": "ACC301-04-001",
+  "topic": "4. Dissolution of Partnership",
+  "question": "In the absence of a contrary agreement, which of the following causes a partnership to be dissolved?",
+  "options": {
+   "A": "The death of a partner",
+   "B": "A partner taking annual leave",
+   "C": "Payment of a partner's salary",
+   "D": "A change of the firm's bankers"
+  },
+  "answer": "A",
+  "explanation": "Unless the agreement provides otherwise, the death or bankruptcy of a partner dissolves the partnership. The other events do not."
+ },
+ {
+  "id": "ACC301-04-002",
+  "topic": "4. Dissolution of Partnership",
+  "question": "On dissolution, cash from realisation is applied FIRST to:",
+  "options": {
+   "A": "Partners' loans",
+   "B": "Costs of realisation",
+   "C": "Partners' capitals",
+   "D": "Outside creditors"
+  },
+  "answer": "B",
+  "explanation": "Realisation expenses come first, then outside liabilities, then partners' loans, and finally partners' capitals."
+ },
+ {
+  "id": "ACC301-04-003",
+  "topic": "4. Dissolution of Partnership",
+  "question": "On dissolution, partners' loans to the firm are repaid:",
+  "options": {
+   "A": "Before outside liabilities",
+   "B": "After partners' capitals",
+   "C": "After outside liabilities but before partners' capitals",
+   "D": "Together with partners' capitals"
+  },
+  "answer": "C",
+  "explanation": "The order is costs, outside liabilities, partners' loans, then capital balances."
+ },
+ {
+  "id": "ACC301-04-004",
+  "topic": "4. Dissolution of Partnership",
+  "question": "In the realisation account, assets are transferred at:",
+  "options": {
+   "A": "Market value",
+   "B": "Replacement cost",
+   "C": "Agreed value with the purchaser",
+   "D": "Book value"
+  },
+  "answer": "D",
+  "explanation": "Assets are debited to the realisation account at book value; the proceeds are credited, and the difference is the profit or loss on realisation."
+ },
+ {
+  "id": "ACC301-04-005",
+  "topic": "4. Dissolution of Partnership",
+  "question": "An asset taken over by a partner on dissolution is recorded by:",
+  "options": {
+   "A": "Debiting the partner's capital account and crediting the realisation account at the agreed value",
+   "B": "Debiting the realisation account and crediting the partner's capital",
+   "C": "Debiting cash and crediting the asset",
+   "D": "Crediting the partner's capital at book value"
+  },
+  "answer": "A",
+  "explanation": "The partner 'pays' for the asset by a reduction in his or her capital: Dr capital, Cr realisation, at the agreed value."
+ },
+ {
+  "id": "ACC301-04-006",
+  "topic": "4. Dissolution of Partnership",
+  "question": "The profit or loss on realisation is shared among the partners in their:",
+  "options": {
+   "A": "Capital ratio",
+   "B": "Profit-sharing ratio",
+   "C": "Equal shares always",
+   "D": "Ratio of drawings"
+  },
+  "answer": "B",
+  "explanation": "A realisation profit or loss is a trading-type gain or loss, so it is shared in the profit-sharing ratio."
+ },
+ {
+  "id": "ACC301-04-007",
+  "topic": "4. Dissolution of Partnership",
+  "question": "Creditors of ₦50,000 are settled for ₦48,000 on dissolution. The ₦2,000 discount is:",
+  "options": {
+   "A": "Debited to the realisation account",
+   "B": "Credited to the partners' loan accounts",
+   "C": "Credited to the realisation account",
+   "D": "Debited to cash"
+  },
+  "answer": "C",
+  "explanation": "A discount on settlement is a gain of the dissolution, credited to the realisation account."
+ },
+ {
+  "id": "ACC301-04-008",
+  "topic": "4. Dissolution of Partnership",
+  "question": "Under the rule in Garner v Murray, the deficiency of an insolvent partner is borne by the solvent partners in the ratio of their:",
+  "options": {
+   "A": "Profit-sharing ratio",
+   "B": "Current account balances",
+   "C": "Equal shares",
+   "D": "Last agreed capitals"
+  },
+  "answer": "D",
+  "explanation": "Garner v Murray (1904) treats the deficiency as a capital loss, shared in the ratio of the solvent partners' last agreed capitals."
+ },
+ {
+  "id": "ACC301-04-009",
+  "topic": "4. Dissolution of Partnership",
+  "question": "The rule in Garner v Murray applies:",
+  "options": {
+   "A": "Only where there is no agreement on how the deficiency is to be shared",
+   "B": "In every dissolution",
+   "C": "Only to limited partnerships",
+   "D": "Only where all partners are solvent"
+  },
+  "answer": "A",
+  "explanation": "If the partners have agreed how to share an insolvent partner's deficiency, the agreement applies instead."
+ },
+ {
+  "id": "ACC301-04-010",
+  "topic": "4. Dissolution of Partnership",
+  "question": "X, Y and Z share 2:2:1. Capitals are X ₦30,000, Y ₦20,000, Z ₦5,000. The loss on realisation is ₦40,000. What is Z's deficiency?",
+  "options": {
+   "A": "₦8,000",
+   "B": "₦3,000",
+   "C": "₦5,000",
+   "D": "₦13,000"
+  },
+  "answer": "B",
+  "explanation": "Z's share of loss = 1/5 × 40,000 = 8,000. Z's balance = 5,000 − 8,000 = (₦3,000)."
+ },
+ {
+  "id": "ACC301-04-011",
+  "topic": "4. Dissolution of Partnership",
+  "question": "Z's deficiency of ₦3,000 is shared by X (capital ₦30,000) and Y (capital ₦20,000) under Garner v Murray. X bears:",
+  "options": {
+   "A": "₦1,500",
+   "B": "₦1,200",
+   "C": "₦1,800",
+   "D": "₦2,000"
+  },
+  "answer": "C",
+  "explanation": "Capital ratio 30:20 = 3:2. X bears 3/5 × 3,000 = ₦1,800; Y bears ₦1,200."
+ },
+ {
+  "id": "ACC301-04-012",
+  "topic": "4. Dissolution of Partnership",
+  "question": "If X and Y had agreed to share Z's ₦3,000 deficiency equally, X would bear:",
+  "options": {
+   "A": "₦1,800",
+   "B": "₦1,200",
+   "C": "₦3,000",
+   "D": "₦1,500"
+  },
+  "answer": "D",
+  "explanation": "An agreement overrides Garner v Murray: 3,000 ÷ 2 = ₦1,500 each."
+ },
+ {
+  "id": "ACC301-04-013",
+  "topic": "4. Dissolution of Partnership",
+  "question": "An insolvent partner owes ₦10,000 and can pay 30 kobo in the naira. The amount to be borne by the solvent partners is:",
+  "options": {
+   "A": "₦7,000",
+   "B": "₦3,000",
+   "C": "₦10,000",
+   "D": "₦13,000"
+  },
+  "answer": "A",
+  "explanation": "He pays 30% × 10,000 = ₦3,000; the unpaid ₦7,000 is borne by the solvent partners."
+ },
+ {
+  "id": "ACC301-04-014",
+  "topic": "4. Dissolution of Partnership",
+  "question": "Paying partners only once, after all assets are sold and all liabilities settled, is called:",
+  "options": {
+   "A": "Piecemeal distribution",
+   "B": "En bloc distribution",
+   "C": "Garner v Murray distribution",
+   "D": "Interim distribution"
+  },
+  "answer": "B",
+  "explanation": "En bloc means a single, final distribution. Piecemeal distribution pays partners in instalments as cash is realised."
+ },
+ {
+  "id": "ACC301-04-015",
+  "topic": "4. Dissolution of Partnership",
+  "question": "Under the maximum loss method of piecemeal distribution, at each distribution it is assumed that:",
+  "options": {
+   "A": "All remaining assets will realise their book value",
+   "B": "Partners will contribute extra capital",
+   "C": "The remaining unsold assets will realise nothing",
+   "D": "Creditors will waive their claims"
+  },
+  "answer": "C",
+  "explanation": "The maximum loss method assumes the worst case, so that no partner is paid an amount that might later have to be refunded."
+ },
+ {
+  "id": "ACC301-04-016",
+  "topic": "4. Dissolution of Partnership",
+  "question": "X and Y share equally. Capitals: X ₦30,000, Y ₦10,000. The first ₦16,000 available to partners is distributed piecemeal. How much does X receive?",
+  "options": {
+   "A": "₦8,000",
+   "B": "₦12,000",
+   "C": "₦10,000",
+   "D": "₦16,000"
+  },
+  "answer": "D",
+  "explanation": "Possible loss = 40,000 − 16,000 = 24,000, i.e. 12,000 each: X 18,000, Y (2,000). Y's deficiency is borne by X: X 16,000, Y 0. All ₦16,000 goes to X."
+ },
+ {
+  "id": "ACC301-04-017",
+  "topic": "4. Dissolution of Partnership",
+  "question": "Under the surplus capital (highest relative capital) method, cash is first paid to:",
+  "options": {
+   "A": "The partner whose capital exceeds his or her proportion of the profit-sharing ratio",
+   "B": "The partner with the largest share of profits",
+   "C": "All partners in the profit-sharing ratio",
+   "D": "The partner with the smallest capital"
+  },
+  "answer": "A",
+  "explanation": "Excess capital relative to the profit-sharing ratio is repaid first, until capitals are in the profit ratio; then payments follow the profit ratio."
+ },
+ {
+  "id": "ACC301-04-018",
+  "topic": "4. Dissolution of Partnership",
+  "question": "In the realisation account, dissolution expenses paid are:",
+  "options": {
+   "A": "Credited to the realisation account",
+   "B": "Debited to the realisation account",
+   "C": "Debited to the partners' capital in capital ratio",
+   "D": "Ignored"
+  },
+  "answer": "B",
+  "explanation": "Dissolution costs reduce the gain on realisation: Dr Realisation, Cr Bank (unless a partner bears them personally by agreement)."
+ },
+ {
+  "id": "ACC301-04-019",
+  "topic": "4. Dissolution of Partnership",
+  "question": "After dissolution entries, the final cash paid to partners must equal:",
+  "options": {
+   "A": "The total capital at the start",
+   "B": "The profit on realisation",
+   "C": "The remaining bank balance",
+   "D": "The book value of assets"
+  },
+  "answer": "C",
+  "explanation": "All assets are realised and liabilities paid; the bank balance left is exactly what is due to partners on their capital accounts."
+ },
+ {
+  "id": "ACC301-04-020",
+  "topic": "4. Dissolution of Partnership",
+  "question": "The reasoning behind Garner v Murray is that an insolvent partner's deficiency is:",
+  "options": {
+   "A": "A trading loss, so it follows the profit ratio",
+   "B": "A liability of the creditors",
+   "C": "Recoverable from the bank",
+   "D": "A capital loss, so it follows the capital contributed"
+  },
+  "answer": "D",
+  "explanation": "At dissolution, partners are receiving their capital back, not profits, so a loss of capital is shared according to the capitals agreed."
+ },
+ {
+  "id": "ACC301-04-021",
+  "topic": "4. Dissolution of Partnership",
+  "question": "A partner's final capital balance after dissolution shows a debit of ₦4,000 and the partner is solvent. The partner must:",
+  "options": {
+   "A": "Bring in ₦4,000 cash to the firm",
+   "B": "Receive ₦4,000 from the firm",
+   "C": "Transfer ₦4,000 to the other partners' loan accounts",
+   "D": "Do nothing"
+  },
+  "answer": "A",
+  "explanation": "A debit balance means the partner owes the firm; a solvent partner pays it in cash so the other partners can be settled."
+ },
+ {
+  "id": "ACC301-05-001",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "Which is a reason for converting a partnership into a limited liability company?",
+  "options": {
+   "A": "To avoid preparing financial statements",
+   "B": "To obtain limited liability for the owners",
+   "C": "To make each owner personally liable for all debts",
+   "D": "To end the business permanently"
+  },
+  "answer": "B",
+  "explanation": "Conversion gives separate legal personality and limited liability, plus easier access to capital and transfer of ownership."
+ },
+ {
+  "id": "ACC301-05-002",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "The price the new company agrees to pay for the partnership business is called the:",
+  "options": {
+   "A": "Goodwill",
+   "B": "Realisation profit",
+   "C": "Purchase consideration",
+   "D": "Share premium"
+  },
+  "answer": "C",
+  "explanation": "The purchase consideration is the agreed price, usually settled in shares, debentures and cash."
+ },
+ {
+  "id": "ACC301-05-003",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "Under the net assets method, purchase consideration equals:",
+  "options": {
+   "A": "Total of shares, debentures and cash to be given",
+   "B": "Book value of partners' capitals",
+   "C": "Average profit × years' purchase",
+   "D": "Agreed values of assets taken over − liabilities taken over"
+  },
+  "answer": "D",
+  "explanation": "The net assets method values what is taken over; the payments method adds up what is given."
+ },
+ {
+  "id": "ACC301-05-004",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "Under the payments method, purchase consideration is found by:",
+  "options": {
+   "A": "Adding the value of shares, debentures and cash to be given by the company",
+   "B": "Deducting liabilities from assets at book value",
+   "C": "Capitalising average profits",
+   "D": "Using the partners' capital ratio"
+  },
+  "answer": "A",
+  "explanation": "The payments method totals the consideration to be paid in its various forms."
+ },
+ {
+  "id": "ACC301-05-005",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "In the partnership's books on conversion, the purchase consideration is recorded by:",
+  "options": {
+   "A": "Debiting the realisation account and crediting the company's account",
+   "B": "Debiting the purchasing company's account and crediting the realisation account",
+   "C": "Debiting cash and crediting capital",
+   "D": "Debiting goodwill and crediting capital"
+  },
+  "answer": "B",
+  "explanation": "The company becomes a debtor for the price: Dr Company account, Cr Realisation."
+ },
+ {
+  "id": "ACC301-05-006",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "Liabilities taken over by the purchasing company are transferred in the partnership's books to the:",
+  "options": {
+   "A": "Debit of the realisation account",
+   "B": "Credit of the partners' capital accounts",
+   "C": "Credit of the realisation account",
+   "D": "Debit of the company's account"
+  },
+  "answer": "C",
+  "explanation": "Liabilities taken over reduce what the firm has to pay; they are credited to the realisation account."
+ },
+ {
+  "id": "ACC301-05-007",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "When the partnership receives shares in the new company as consideration, the entry is:",
+  "options": {
+   "A": "Debit the company's account, credit shares",
+   "B": "Debit the partners' capital, credit cash",
+   "C": "Debit share capital, credit realisation",
+   "D": "Debit shares in the company account, credit the company's account"
+  },
+  "answer": "D",
+  "explanation": "Receiving the shares settles part of the company's debt: Dr Shares in XYZ Ltd, Cr XYZ Ltd account."
+ },
+ {
+  "id": "ACC301-05-008",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "Assets (except bank) with a book value of ₦700,000 and creditors of ₦140,000 are taken over for ₦960,000. Conversion costs of ₦10,000 are paid by the firm. The profit on realisation is:",
+  "options": {
+   "A": "₦390,000",
+   "B": "₦260,000",
+   "C": "₦400,000",
+   "D": "₦250,000"
+  },
+  "answer": "A",
+  "explanation": "Profit = 960,000 + 140,000 − 700,000 − 10,000 = ₦390,000."
+ },
+ {
+  "id": "ACC301-05-009",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "Tope and Azeez share profits 2:3. The profit on realisation is ₦390,000. Tope's share is:",
+  "options": {
+   "A": "₦234,000",
+   "B": "₦156,000",
+   "C": "₦195,000",
+   "D": "₦130,000"
+  },
+  "answer": "B",
+  "explanation": "Tope = 2/5 × 390,000 = ₦156,000; Azeez = ₦234,000."
+ },
+ {
+  "id": "ACC301-05-010",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "A company issues 800,000 ordinary shares of ₦1 at ₦1.10 each as part of a purchase consideration. The share premium recorded is:",
+  "options": {
+   "A": "₦800,000",
+   "B": "₦880,000",
+   "C": "₦80,000",
+   "D": "₦110,000"
+  },
+  "answer": "C",
+  "explanation": "Premium = 800,000 × ₦0.10 = ₦80,000; share capital is ₦800,000."
+ },
+ {
+  "id": "ACC301-05-011",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "In the new company's books, assets taken over from a partnership are recorded at:",
+  "options": {
+   "A": "The partnership's book values",
+   "B": "Their original cost to the partnership",
+   "C": "Nil",
+   "D": "The values placed on them by the company (fair values)"
+  },
+  "answer": "D",
+  "explanation": "The company records what it has bought at the values it agreed, not the partnership's book values."
+ },
+ {
+  "id": "ACC301-05-012",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "Purchase consideration is ₦960,000 and the fair value of net assets taken over is ₦860,000. Goodwill in the company's books is:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦960,000",
+   "C": "₦860,000",
+   "D": "₦(100,000)"
+  },
+  "answer": "A",
+  "explanation": "Goodwill = consideration − fair value of net assets = 960,000 − 860,000 = ₦100,000."
+ },
+ {
+  "id": "ACC301-05-013",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "If the purchase consideration is less than the fair value of net assets taken over, the company has:",
+  "options": {
+   "A": "Positive goodwill",
+   "B": "A gain on bargain purchase (negative goodwill)",
+   "C": "A loss on realisation",
+   "D": "Share premium"
+  },
+  "answer": "B",
+  "explanation": "Paying less than fair value of net assets gives a gain on bargain purchase, recognised in profit or loss under IFRS 3 after reassessment."
+ },
+ {
+  "id": "ACC301-05-014",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "A partner's capital after the realisation profit is ₦434,000 and he receives shares worth ₦440,000. He must:",
+  "options": {
+   "A": "Receive ₦6,000 from the firm",
+   "B": "Receive ₦434,000 in cash",
+   "C": "Pay ₦6,000 into the firm",
+   "D": "Return the shares"
+  },
+  "answer": "C",
+  "explanation": "Shares received exceed his entitlement by ₦6,000, so he brings in ₦6,000 cash to settle his account."
+ },
+ {
+  "id": "ACC301-05-015",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "Amalgamation of partnerships means:",
+  "options": {
+   "A": "One partner retiring",
+   "B": "A partnership converting into a company",
+   "C": "A partnership being wound up by court order",
+   "D": "Two or more separate businesses combining into one business"
+  },
+  "answer": "D",
+  "explanation": "Amalgamation is the combining of separate businesses; each old firm closes its books and the new firm opens with agreed values."
+ },
+ {
+  "id": "ACC301-05-016",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "On amalgamation at year end, each old partnership's books are closed by:",
+  "options": {
+   "A": "Revaluing (or realising) assets and liabilities and adjusting goodwill, then transferring to the new firm",
+   "B": "Simply adding the old statements of financial position together at book value",
+   "C": "Paying off all creditors in cash first",
+   "D": "Preparing only a new appropriation account"
+  },
+  "answer": "A",
+  "explanation": "Each old firm records the agreed values and goodwill so that its partners get their correct entitlements, then transfers them to the new firm."
+ },
+ {
+  "id": "ACC301-05-017",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "On amalgamation, the new firm requires capitals in an agreed ratio. A partner whose capital exceeds his required amount will usually:",
+  "options": {
+   "A": "Lose the excess",
+   "B": "Withdraw the excess in cash or leave it as a loan",
+   "C": "Pay more cash in",
+   "D": "Have it credited to goodwill"
+  },
+  "answer": "B",
+  "explanation": "Excess capital over the agreed amount is paid out or transferred to a loan account; shortfalls are brought in."
+ },
+ {
+  "id": "ACC301-05-018",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "Conversion costs that the partners agree to bear are recorded in the partnership's books by:",
+  "options": {
+   "A": "Crediting the realisation account",
+   "B": "Debiting the company's account",
+   "C": "Debiting the realisation account",
+   "D": "Debiting goodwill"
+  },
+  "answer": "C",
+  "explanation": "Costs borne by the partners reduce the realisation profit: Dr Realisation, Cr Bank."
+ },
+ {
+  "id": "ACC301-05-019",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "A partnership asset not taken over by the company, and sold separately for more than its book value, gives:",
+  "options": {
+   "A": "A gain credited to the company's account",
+   "B": "A loss debited to share capital",
+   "C": "No entry",
+   "D": "A gain credited to the realisation account"
+  },
+  "answer": "D",
+  "explanation": "Sale proceeds of an asset not taken over are credited to realisation; the excess over book value adds to the realisation profit."
+ },
+ {
+  "id": "ACC301-05-020",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "In a conversion, the shares received in the new company are distributed to the partners:",
+  "options": {
+   "A": "As agreed (e.g. in profit-sharing ratio or equally), by debiting their capital accounts",
+   "B": "Always in capital ratio",
+   "C": "Always equally",
+   "D": "By crediting their capital accounts"
+  },
+  "answer": "A",
+  "explanation": "Shares are given to partners as the agreement says: Dr partner's capital, Cr shares in company."
+ },
+ {
+  "id": "ACC301-05-021",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "question": "In the conversion of Tope and Azeez, the final bank check (opening ₦40,000, cash from company ₦80,000, received from Azeez ₦6,000, costs ₦10,000, paid to Tope ₦116,000) gives a closing bank balance of:",
+  "options": {
+   "A": "₦116,000",
+   "B": "Nil",
+   "C": "₦6,000",
+   "D": "₦40,000"
+  },
+  "answer": "B",
+  "explanation": "40,000 + 80,000 + 6,000 − 10,000 − 116,000 = 0. All accounts are closed."
+ },
+ {
+  "id": "ACC301-06-001",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "Under IFRS 11, a joint arrangement is one in which:",
+  "options": {
+   "A": "One party controls and others have significant influence",
+   "B": "Any two companies trade with each other",
+   "C": "Two or more parties have joint control",
+   "D": "A parent controls a subsidiary"
+  },
+  "answer": "C",
+  "explanation": "A joint arrangement is defined by joint control of two or more parties under a contractual arrangement."
+ },
+ {
+  "id": "ACC301-06-002",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "Joint control exists when decisions about the relevant activities require:",
+  "options": {
+   "A": "A simple majority of the parties",
+   "B": "The approval of the largest investor only",
+   "C": "Court approval",
+   "D": "The unanimous consent of the parties sharing control"
+  },
+  "answer": "D",
+  "explanation": "Joint control is the contractually agreed sharing of control where relevant decisions need unanimous consent of the controlling parties."
+ },
+ {
+  "id": "ACC301-06-003",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "A joint arrangement in which the parties have rights to the assets and obligations for the liabilities is a:",
+  "options": {
+   "A": "Joint operation",
+   "B": "Joint venture",
+   "C": "Subsidiary",
+   "D": "Associate"
+  },
+  "answer": "A",
+  "explanation": "Rights to assets and obligations for liabilities indicate a joint operation under IFRS 11."
+ },
+ {
+  "id": "ACC301-06-004",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "A joint arrangement in which the parties have rights to the net assets is a:",
+  "options": {
+   "A": "Joint operation",
+   "B": "Joint venture",
+   "C": "Partnership at will",
+   "D": "Branch"
+  },
+  "answer": "B",
+  "explanation": "Rights to net assets indicate a joint venture, accounted for using the equity method."
+ },
+ {
+  "id": "ACC301-06-005",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "A joint venturer accounts for its interest in a joint venture using:",
+  "options": {
+   "A": "Proportionate consolidation",
+   "B": "Full consolidation",
+   "C": "The equity method (IAS 28)",
+   "D": "Fair value through profit or loss only"
+  },
+  "answer": "C",
+  "explanation": "IFRS 11 requires the equity method for joint ventures; proportionate consolidation is no longer allowed."
+ },
+ {
+  "id": "ACC301-06-006",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "A joint operator accounts for its interest in a joint operation by:",
+  "options": {
+   "A": "Using the equity method",
+   "B": "Recognising only dividends received",
+   "C": "Consolidating 100% of the arrangement",
+   "D": "Recognising its share of the assets, liabilities, revenue and expenses"
+  },
+  "answer": "D",
+  "explanation": "A joint operator recognises its own share of each item line by line."
+ },
+ {
+  "id": "ACC301-06-007",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "A joint arrangement not structured through a separate vehicle is classified as:",
+  "options": {
+   "A": "A joint operation",
+   "B": "A joint venture",
+   "C": "An associate",
+   "D": "A financial asset"
+  },
+  "answer": "A",
+  "explanation": "Without a separate vehicle, the parties have direct rights to assets and obligations for liabilities, so it is a joint operation."
+ },
+ {
+  "id": "ACC301-06-008",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "IFRS 11 replaced:",
+  "options": {
+   "A": "IAS 28 Investments in Associates",
+   "B": "IAS 31 Interests in Joint Ventures",
+   "C": "IAS 27 Separate Financial Statements",
+   "D": "IFRS 3 Business Combinations"
+  },
+  "answer": "B",
+  "explanation": "IFRS 11 superseded IAS 31, removing proportionate consolidation for jointly controlled entities."
+ },
+ {
+  "id": "ACC301-06-009",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "Under the equity method, dividends received from a joint venture:",
+  "options": {
+   "A": "Are recognised as revenue and increase the investment",
+   "B": "Are ignored",
+   "C": "Reduce the carrying amount of the investment",
+   "D": "Are credited to share premium"
+  },
+  "answer": "C",
+  "explanation": "The investment already includes the share of profit; a dividend is a return of part of it, so it reduces the investment."
+ },
+ {
+  "id": "ACC301-06-010",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "A party that participates in a joint arrangement but does not have joint control:",
+  "options": {
+   "A": "Must use the equity method",
+   "B": "Must consolidate the arrangement",
+   "C": "Must use proportionate consolidation",
+   "D": "Is not a joint venturer or joint operator and applies other relevant standards"
+  },
+  "answer": "D",
+  "explanation": "Without joint control, the party accounts for its interest under the applicable IFRS (e.g. IFRS 9, or IAS 28 if it has significant influence)."
+ },
+ {
+  "id": "ACC301-06-011",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "A traditional joint venture (e.g. buying and selling one consignment of goods) ends when:",
+  "options": {
+   "A": "The specific purpose is achieved",
+   "B": "Ten years have passed",
+   "C": "One venturer dies, always",
+   "D": "The venturers register a company"
+  },
+  "answer": "A",
+  "explanation": "A traditional joint venture is short-term and ends once its specific purpose is completed."
+ },
+ {
+  "id": "ACC301-06-012",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "In the absence of agreement, co-venturers share joint venture profits:",
+  "options": {
+   "A": "In the ratio of capital contributed",
+   "B": "Equally",
+   "C": "In the ratio of sales made",
+   "D": "According to time spent"
+  },
+  "answer": "B",
+  "explanation": "As with partnerships, profit is shared equally unless the venturers agree otherwise."
+ },
+ {
+  "id": "ACC301-06-013",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "Where no separate books are kept, the account used to calculate the joint venture profit is the:",
+  "options": {
+   "A": "Joint bank account",
+   "B": "Realisation account",
+   "C": "Memorandum joint venture account",
+   "D": "Revaluation account"
+  },
+  "answer": "C",
+  "explanation": "Each venturer records his own transactions in a personal JV account; the memorandum JV account combines them to find profit."
+ },
+ {
+  "id": "ACC301-06-014",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "A buys goods for ₦50,000 and pays expenses of ₦5,000. B sells the goods for ₦80,000 and pays expenses of ₦3,000. The joint venture profit is:",
+  "options": {
+   "A": "₦30,000",
+   "B": "₦25,000",
+   "C": "₦27,000",
+   "D": "₦22,000"
+  },
+  "answer": "D",
+  "explanation": "Profit = 80,000 − 50,000 − 5,000 − 3,000 = ₦22,000."
+ },
+ {
+  "id": "ACC301-06-015",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "In the same joint venture (profit ₦22,000 shared equally), how much does B pay A on settlement?",
+  "options": {
+   "A": "₦66,000",
+   "B": "₦55,000",
+   "C": "₦77,000",
+   "D": "₦11,000"
+  },
+  "answer": "A",
+  "explanation": "A gets back his outlay of 55,000 plus profit 11,000 = ₦66,000. B holds 80,000 − 3,000 = 77,000 and keeps 11,000."
+ },
+ {
+  "id": "ACC301-06-016",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "In A's books, the 'joint venture with B' account is debited with:",
+  "options": {
+   "A": "Only the sales made by B",
+   "B": "A's own payments for the venture and A's share of profit",
+   "C": "All payments by both venturers",
+   "D": "B's share of profit"
+  },
+  "answer": "B",
+  "explanation": "Each venturer's personal JV account records only his own transactions plus his own share of profit; the balance shows what is due between them."
+ },
+ {
+  "id": "ACC301-06-017",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "Unsold goods taken over by a co-venturer at an agreed value are recorded by:",
+  "options": {
+   "A": "Debiting the joint venture account and crediting cash",
+   "B": "Ignoring them until sold",
+   "C": "Crediting the joint venture account and debiting that venturer",
+   "D": "Crediting the venturer and debiting purchases"
+  },
+  "answer": "C",
+  "explanation": "Taking the goods is like a sale to that venturer: Cr joint venture (as income), Dr the venturer at the agreed value."
+ },
+ {
+  "id": "ACC301-06-018",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "Under the separate books method, money contributed by venturers is usually paid into a:",
+  "options": {
+   "A": "Personal account of the larger venturer",
+   "B": "Suspense account",
+   "C": "Realisation account",
+   "D": "Joint bank account"
+  },
+  "answer": "D",
+  "explanation": "A joint bank account is opened; contributions are Dr Joint bank, Cr venturer's account."
+ },
+ {
+  "id": "ACC301-06-019",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "Commission payable to a venturer under the joint venture agreement is:",
+  "options": {
+   "A": "Charged in the joint venture account before the profit is shared",
+   "B": "Shared as part of profit",
+   "C": "Ignored",
+   "D": "Paid from the venturer's own capital"
+  },
+  "answer": "A",
+  "explanation": "Agreed commission is an expense of the venture, deducted before arriving at the profit to be shared."
+ },
+ {
+  "id": "ACC301-06-020",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "question": "Investor A holds 50% and Investor B holds 50% of an entity; all key decisions need both to agree. This entity is:",
+  "options": {
+   "A": "A subsidiary of A",
+   "B": "A joint arrangement",
+   "C": "An associate of both",
+   "D": "A simple investment of both"
+  },
+  "answer": "B",
+  "explanation": "Decisions require unanimous consent of A and B, so they share joint control: a joint arrangement."
+ },
+ {
+  "id": "ACC301-07-001",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "Under CAMA 2020, the maximum number of members of a private company (excluding employees and former employees) is:",
+  "options": {
+   "A": "20",
+   "B": "100",
+   "C": "50",
+   "D": "7"
+  },
+  "answer": "C",
+  "explanation": "CAMA 2020 limits a private company to 50 members, not counting employees and former employees who are members."
+ },
+ {
+  "id": "ACC301-07-002",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "Under CAMA 2020, the minimum issued share capital of a public company is:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦500,000",
+   "C": "₦10,000,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "D",
+  "explanation": "CAMA 2020 sets ₦100,000 for a private company and ₦2,000,000 for a public company."
+ },
+ {
+  "id": "ACC301-07-003",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "Under CAMA 2020, issuing shares at a discount is:",
+  "options": {
+   "A": "Unlawful",
+   "B": "Allowed with a special resolution",
+   "C": "Allowed for private companies only",
+   "D": "Allowed if disclosed"
+  },
+  "answer": "A",
+  "explanation": "Section 146 of CAMA 2020 makes it unlawful for a company to issue shares at a discount."
+ },
+ {
+  "id": "ACC301-07-004",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "When shares are issued above their nominal value, the excess is credited to:",
+  "options": {
+   "A": "Retained earnings",
+   "B": "Share premium account",
+   "C": "Capital redemption reserve",
+   "D": "Revaluation surplus"
+  },
+  "answer": "B",
+  "explanation": "Section 145 of CAMA 2020 requires the premium to be transferred to the share premium account."
+ },
+ {
+  "id": "ACC301-07-005",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "Which is NOT a permitted use of the share premium account under CAMA 2020?",
+  "options": {
+   "A": "Paying up fully paid bonus shares",
+   "B": "Writing off preliminary expenses of a new company",
+   "C": "Paying cash dividends",
+   "D": "Writing off share issue expenses or commission"
+  },
+  "answer": "C",
+  "explanation": "Share premium is treated like paid-up capital and cannot be distributed as dividends. Its permitted uses are bonus shares, preliminary expenses, share issue costs and premium on redemption."
+ },
+ {
+  "id": "ACC301-07-006",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "Under CAMA 2020, a company limited by shares may not issue preference shares that are:",
+  "options": {
+   "A": "Cumulative",
+   "B": "Participating",
+   "C": "Redeemable",
+   "D": "Irredeemable"
+  },
+  "answer": "D",
+  "explanation": "Section 147 prohibits the issue of irredeemable preference shares."
+ },
+ {
+  "id": "ACC301-07-007",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "The part of issued share capital that the company has asked members to pay is:",
+  "options": {
+   "A": "Called-up capital",
+   "B": "Authorised capital",
+   "C": "Paid-up capital",
+   "D": "Calls in arrears"
+  },
+  "answer": "A",
+  "explanation": "Called-up capital is the amount called. Paid-up is what has actually been paid; calls in arrears are called amounts unpaid."
+ },
+ {
+  "id": "ACC301-07-008",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "Which class of shares carries the residual interest, with variable dividends and voting rights?",
+  "options": {
+   "A": "Preference shares",
+   "B": "Ordinary shares",
+   "C": "Debentures",
+   "D": "Redeemable preference shares"
+  },
+  "answer": "B",
+  "explanation": "Ordinary shareholders own the residual interest after all other claims; preference shares carry fixed dividends."
+ },
+ {
+  "id": "ACC301-07-009",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "Applications are received for 250,000 shares but only 200,000 are allotted. Application money is 15p per share. The excess application money is:",
+  "options": {
+   "A": "£37,500",
+   "B": "£30,000",
+   "C": "£7,500",
+   "D": "£12,500"
+  },
+  "answer": "C",
+  "explanation": "Received 250,000 × 15p = £37,500; due for 200,000 × 15p = £30,000; excess £7,500."
+ },
+ {
+  "id": "ACC301-07-010",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "Allotment money due is £40,000 and excess application money of £7,500 is applied to allotment. The cash received on allotment is:",
+  "options": {
+   "A": "£40,000",
+   "B": "£47,500",
+   "C": "£7,500",
+   "D": "£32,500"
+  },
+  "answer": "D",
+  "explanation": "Cash on allotment = 40,000 − 7,500 = £32,500."
+ },
+ {
+  "id": "ACC301-07-011",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "A member holding 1,000 shares fails to pay calls of 30p and 35p. On forfeiture, share capital is debited with:",
+  "options": {
+   "A": "£1,000",
+   "B": "£650",
+   "C": "£350",
+   "D": "£1,650"
+  },
+  "answer": "A",
+  "explanation": "Share capital is debited with the amount called up on the forfeited shares, which is the full £1 × 1,000 = £1,000."
+ },
+ {
+  "id": "ACC301-07-012",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "In the same forfeiture (calls unpaid £650; amount called up £1,000), the forfeited shares account is credited with:",
+  "options": {
+   "A": "£650",
+   "B": "£350",
+   "C": "£1,000",
+   "D": "£150"
+  },
+  "answer": "B",
+  "explanation": "Forfeited shares account = amount already paid = 1,000 − 650 = £350."
+ },
+ {
+  "id": "ACC301-07-013",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "1,000 forfeited shares (forfeited shares account balance £350) are re-issued as fully paid at 80p each. The balance transferred to share premium is:",
+  "options": {
+   "A": "£350",
+   "B": "£200",
+   "C": "£150",
+   "D": "£800"
+  },
+  "answer": "C",
+  "explanation": "Discount on re-issue = 1,000 − 800 = £200, charged to forfeited shares. Balance 350 − 200 = £150 to share premium."
+ },
+ {
+  "id": "ACC301-07-014",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "On re-issue of forfeited shares, the maximum discount that can be allowed is:",
+  "options": {
+   "A": "Any amount the directors decide",
+   "B": "The full nominal value",
+   "C": "Nil",
+   "D": "The amount previously paid on those shares (balance on forfeited shares account)"
+  },
+  "answer": "D",
+  "explanation": "The company must still receive the full nominal value in total; so the discount cannot exceed what the former holder already paid."
+ },
+ {
+  "id": "ACC301-07-015",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "Under CAMA 2020, before shares are forfeited for non-payment of a call, the notice to the member must allow at least:",
+  "options": {
+   "A": "14 days",
+   "B": "7 days",
+   "C": "21 days",
+   "D": "30 days"
+  },
+  "answer": "A",
+  "explanation": "Section 165 requires a notice stating a further day, not earlier than 14 days from service, for payment before forfeiture."
+ },
+ {
+  "id": "ACC301-07-016",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "A member whose shares have been forfeited:",
+  "options": {
+   "A": "Is refunded all money paid",
+   "B": "Ceases to be a member for those shares but remains liable for money due at the date of forfeiture",
+   "C": "Remains a member",
+   "D": "Is liable for future calls only"
+  },
+  "answer": "B",
+  "explanation": "CAMA 2020 s.165(5): he ceases to be a member for those shares but stays liable for amounts payable at forfeiture until paid in full."
+ },
+ {
+  "id": "ACC301-07-017",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "The entry when a call is made on shares is:",
+  "options": {
+   "A": "Debit share capital, credit call account",
+   "B": "Debit bank, credit share capital",
+   "C": "Debit call account, credit share capital",
+   "D": "Debit call account, credit bank"
+  },
+  "answer": "C",
+  "explanation": "Making a call increases called-up capital: Dr Call, Cr Share capital. Cash received is Dr Bank, Cr Call."
+ },
+ {
+  "id": "ACC301-07-018",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "A company makes a 1-for-4 rights issue at ₦2 when the market price is ₦3. The theoretical ex-rights price is:",
+  "options": {
+   "A": "₦2.50",
+   "B": "₦2.75",
+   "C": "₦3.00",
+   "D": "₦2.80"
+  },
+  "answer": "D",
+  "explanation": "TERP = (4 × 3 + 1 × 2) ÷ 5 = 14 ÷ 5 = ₦2.80."
+ },
+ {
+  "id": "ACC301-07-019",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "A bonus (capitalisation) issue:",
+  "options": {
+   "A": "Raises no cash; reserves are converted into share capital",
+   "B": "Raises cash at a discount to market price",
+   "C": "Is an issue of debentures",
+   "D": "Reduces share capital"
+  },
+  "answer": "A",
+  "explanation": "A bonus issue gives free shares funded from reserves: Dr Reserve, Cr Share capital."
+ },
+ {
+  "id": "ACC301-07-020",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "A rights issue is an issue of shares:",
+  "options": {
+   "A": "Given free to existing shareholders",
+   "B": "Offered to existing shareholders in proportion to their holdings, usually below market price",
+   "C": "Offered only to the public",
+   "D": "Issued to directors as remuneration"
+  },
+  "answer": "B",
+  "explanation": "A rights issue raises cash from existing shareholders pro rata, normally at a discount to market price."
+ },
+ {
+  "id": "ACC301-07-021",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "Under CAMA 2020 s.142, newly issued shares must first be offered to:",
+  "options": {
+   "A": "The general public",
+   "B": "The company's creditors",
+   "C": "Existing shareholders of that class in proportion to their holdings",
+   "D": "The directors only"
+  },
+  "answer": "C",
+  "explanation": "Section 142 gives existing shareholders pre-emptive rights over new shares of their class."
+ },
+ {
+  "id": "ACC301-07-022",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "question": "Pilot Ltd's 200,000 £1 shares are fully called; one holder of 1,000 shares defaulted on £650 and the shares were re-issued at 80p. Total cash received from all issues is:",
+  "options": {
+   "A": "£200,000",
+   "B": "£199,350",
+   "C": "£200,800",
+   "D": "£200,150"
+  },
+  "answer": "D",
+  "explanation": "37,500 + 32,500 + 59,700 + 69,650 + 800 = £200,150."
+ },
+ {
+  "id": "ACC301-08-001",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "Under CAMA 2020, redeemable preference shares can be redeemed only if they are:",
+  "options": {
+   "A": "Fully paid",
+   "B": "Partly paid",
+   "C": "Listed on the stock exchange",
+   "D": "Held by directors"
+  },
+  "answer": "A",
+  "explanation": "Section 182(2): shares are not redeemed unless they are fully paid."
+ },
+ {
+  "id": "ACC301-08-002",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "Redemption of redeemable preference shares may be made out of:",
+  "options": {
+   "A": "Share premium only",
+   "B": "Distributable profits or the proceeds of a fresh issue made for the purpose",
+   "C": "Any capital reserve",
+   "D": "Bank overdraft only"
+  },
+  "answer": "B",
+  "explanation": "Section 182(2) allows redemption out of profits available for dividend or the proceeds of a fresh issue made for redemption."
+ },
+ {
+  "id": "ACC301-08-003",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "The premium payable on redemption of shares must be provided out of:",
+  "options": {
+   "A": "Share capital",
+   "B": "The capital redemption reserve",
+   "C": "Profits or the share premium account",
+   "D": "The revaluation surplus"
+  },
+  "answer": "C",
+  "explanation": "Section 182(3): the redemption premium is provided out of profits or share premium before redemption."
+ },
+ {
+  "id": "ACC301-08-004",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "When shares are redeemed out of profits, the amount transferred to the capital redemption reserve equals:",
+  "options": {
+   "A": "The premium on redemption",
+   "B": "The market value of the shares",
+   "C": "The cash paid",
+   "D": "The nominal value of the shares redeemed"
+  },
+  "answer": "D",
+  "explanation": "Section 182(4): a sum equal to the nominal amount of shares redeemed otherwise than out of a fresh issue goes to the CRR."
+ },
+ {
+  "id": "ACC301-08-005",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "A company redeems ₦100,000 nominal of preference shares and issues new shares for ₦75,000 (including premium) to finance it. The transfer to CRR is:",
+  "options": {
+   "A": "₦25,000",
+   "B": "₦100,000",
+   "C": "₦75,000",
+   "D": "₦10,000"
+  },
+  "answer": "A",
+  "explanation": "CRR = nominal redeemed − proceeds of fresh issue = 100,000 − 75,000 = ₦25,000."
+ },
+ {
+  "id": "ACC301-08-006",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "The main purpose of the capital redemption reserve is to:",
+  "options": {
+   "A": "Pay future dividends",
+   "B": "Protect creditors by maintaining the company's permanent capital",
+   "C": "Reduce tax",
+   "D": "Finance new assets"
+  },
+  "answer": "B",
+  "explanation": "The CRR replaces the redeemed capital so that the capital base available to creditors is not reduced."
+ },
+ {
+  "id": "ACC301-08-007",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "The capital redemption reserve may be used to:",
+  "options": {
+   "A": "Pay cash dividends",
+   "B": "Write off trading losses",
+   "C": "Pay up unissued shares as fully paid bonus shares",
+   "D": "Buy back debentures"
+  },
+  "answer": "C",
+  "explanation": "Section 182(7) permits the CRR to be applied in paying up fully paid bonus shares."
+ },
+ {
+  "id": "ACC301-08-008",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "Shares of ₦100,000 are redeemed at a 10% premium. The total paid to the preference shareholders is:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦90,000",
+   "C": "₦10,000",
+   "D": "₦110,000"
+  },
+  "answer": "D",
+  "explanation": "100,000 + 10% × 100,000 = ₦110,000."
+ },
+ {
+  "id": "ACC301-08-009",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "The entry to transfer to the CRR is:",
+  "options": {
+   "A": "Debit retained earnings, credit capital redemption reserve",
+   "B": "Debit CRR, credit retained earnings",
+   "C": "Debit share capital, credit CRR",
+   "D": "Debit bank, credit CRR"
+  },
+  "answer": "A",
+  "explanation": "Distributable profits are made undistributable: Dr Retained earnings, Cr CRR."
+ },
+ {
+  "id": "ACC301-08-010",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "Under CAMA 2020, a company may purchase its own shares only if, among other conditions:",
+  "options": {
+   "A": "The directors alone decide",
+   "B": "Its articles permit it and shareholders approve by special resolution",
+   "C": "The shares are partly paid",
+   "D": "It has a bank overdraft"
+  },
+  "answer": "B",
+  "explanation": "Section 184 requires authority in the articles, a special resolution, fully paid shares, publication and a declaration of solvency."
+ },
+ {
+  "id": "ACC301-08-011",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "After the special resolution for a share buy-back, notice must be published in two national newspapers within:",
+  "options": {
+   "A": "15 days",
+   "B": "14 days",
+   "C": "7 days",
+   "D": "6 weeks"
+  },
+  "answer": "C",
+  "explanation": "Section 184(1)(d): within seven days after the special resolution."
+ },
+ {
+  "id": "ACC301-08-012",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "The directors' statutory declaration of solvency for a buy-back must be filed within how long after the newspaper publication?",
+  "options": {
+   "A": "7 days",
+   "B": "30 days",
+   "C": "6 weeks",
+   "D": "15 days"
+  },
+  "answer": "D",
+  "explanation": "Section 184(1)(e): within 15 days after publication in two national newspapers."
+ },
+ {
+  "id": "ACC301-08-013",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "Creditors may apply to court to cancel a share buy-back resolution within:",
+  "options": {
+   "A": "Six weeks of the newspaper publication",
+   "B": "7 days",
+   "C": "15 days",
+   "D": "12 months"
+  },
+  "answer": "A",
+  "explanation": "Section 184(2): within six weeks following publication, creditors (and dissenting shareholders) may apply to court."
+ },
+ {
+  "id": "ACC301-08-014",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "Payment for a share buy-back under CAMA 2020 must be made from:",
+  "options": {
+   "A": "Share premium",
+   "B": "Distributable profits",
+   "C": "Share capital",
+   "D": "Revaluation surplus"
+  },
+  "answer": "B",
+  "explanation": "Section 185: payment for a buy-back is made from the company's distributable profits."
+ },
+ {
+  "id": "ACC301-08-015",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "The maximum a company may hold as treasury shares is:",
+  "options": {
+   "A": "10% of total assets",
+   "B": "25% of issued shares",
+   "C": "15% of the nominal value of the issued share capital of any class",
+   "D": "50% of the shares of any class"
+  },
+  "answer": "C",
+  "explanation": "Section 187(1) limits treasury shares to 15% of the nominal value of a class of issued share capital."
+ },
+ {
+  "id": "ACC301-08-016",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "Which statement about treasury shares under CAMA 2020 is TRUE?",
+  "options": {
+   "A": "They receive dividends like other shares",
+   "B": "They give the company voting rights at meetings",
+   "C": "They must be cancelled immediately",
+   "D": "No voting rights can be exercised and no dividends are paid on them"
+  },
+  "answer": "D",
+  "explanation": "Section 187(3)–(4): no rights (including voting) may be exercised and no dividend or distribution is made on treasury shares."
+ },
+ {
+  "id": "ACC301-08-017",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "Under IAS 32, a company's own shares bought back and held as treasury shares are presented as:",
+  "options": {
+   "A": "A deduction from equity",
+   "B": "A current asset",
+   "C": "An investment at fair value",
+   "D": "An expense"
+  },
+  "answer": "A",
+  "explanation": "Treasury shares are deducted from equity; no gain or loss is recognised in profit or loss on their purchase, sale or cancellation."
+ },
+ {
+  "id": "ACC301-08-018",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "Holders of debentures are:",
+  "options": {
+   "A": "Members (owners) of the company",
+   "B": "Creditors of the company",
+   "C": "Preference shareholders",
+   "D": "Directors"
+  },
+  "answer": "B",
+  "explanation": "A debenture is a written acknowledgement of debt, so its holders are creditors, entitled to interest whether or not there are profits."
+ },
+ {
+  "id": "ACC301-08-019",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "A debenture secured on a specific asset, such as a building, carries a:",
+  "options": {
+   "A": "Floating charge",
+   "B": "Naked (unsecured) charge",
+   "C": "Fixed charge",
+   "D": "Convertible right"
+  },
+  "answer": "C",
+  "explanation": "A fixed charge attaches to specific assets; a floating charge covers a class of assets that change in the normal course of business."
+ },
+ {
+  "id": "ACC301-08-020",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "Which statement about debentures is TRUE?",
+  "options": {
+   "A": "Debenture interest is paid only if there are profits",
+   "B": "Debenture holders vote at general meetings",
+   "C": "Debentures form part of share capital",
+   "D": "Debentures may be issued at a discount"
+  },
+  "answer": "D",
+  "explanation": "Unlike shares, debentures may be issued at a discount. Interest is a charge whether or not profits are made, and holders are creditors without votes."
+ },
+ {
+  "id": "ACC301-08-021",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "question": "A sinking fund for the redemption of debentures is built up by:",
+  "options": {
+   "A": "Setting aside profits regularly and investing them",
+   "B": "Issuing new shares every year",
+   "C": "Borrowing from the bank",
+   "D": "Revaluing assets"
+  },
+  "answer": "A",
+  "explanation": "Profits are appropriated each year and invested so that cash is available when the debentures fall due."
+ },
+ {
+  "id": "ACC301-09-001",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Which of the following is NOT part of a complete set of financial statements under IAS 1?",
+  "options": {
+   "A": "Statement of changes in equity",
+   "B": "The directors' report",
+   "C": "Statement of cash flows",
+   "D": "Notes, including accounting policy information"
+  },
+  "answer": "B",
+  "explanation": "IAS 1 lists the SOFP, statement of profit or loss and OCI, SOCIE, statement of cash flows, notes and comparatives. The directors' report is required by law, not by IAS 1."
+ },
+ {
+  "id": "ACC301-09-002",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Under IAS 1, financial statements are prepared on the accrual basis EXCEPT for:",
+  "options": {
+   "A": "The statement of financial position",
+   "B": "Revenue",
+   "C": "Cash flow information",
+   "D": "Depreciation"
+  },
+  "answer": "C",
+  "explanation": "All statements use the accrual basis except the statement of cash flows, which reports cash flows."
+ },
+ {
+  "id": "ACC301-09-003",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Under IAS 1, assets and liabilities should not be offset unless:",
+  "options": {
+   "A": "They relate to the same customer",
+   "B": "The amounts are immaterial",
+   "C": "The directors decide so",
+   "D": "An IFRS requires or permits it"
+  },
+  "answer": "D",
+  "explanation": "Offsetting reduces understandability, so it is not allowed unless a standard requires or permits it."
+ },
+ {
+  "id": "ACC301-09-004",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "An asset is classified as current if it is expected to be realised within:",
+  "options": {
+   "A": "12 months after the reporting period (or in the normal operating cycle)",
+   "B": "24 months",
+   "C": "5 years",
+   "D": "The next accounting period only if it is cash"
+  },
+  "answer": "A",
+  "explanation": "Current assets are those realised in the normal operating cycle, held for trading, realised within 12 months, or unrestricted cash."
+ },
+ {
+  "id": "ACC301-09-005",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "A liability is classified as non-current when:",
+  "options": {
+   "A": "It will be paid in the normal operating cycle",
+   "B": "The entity has the right at the reporting date to defer settlement for at least 12 months",
+   "C": "It is held for trading",
+   "D": "It is due within 12 months"
+  },
+  "answer": "B",
+  "explanation": "If the entity has no right to defer settlement for at least 12 months after the reporting period, the liability is current."
+ },
+ {
+  "id": "ACC301-09-006",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Analysing expenses into cost of sales, distribution costs and administrative expenses is the analysis by:",
+  "options": {
+   "A": "Nature",
+   "B": "Liquidity",
+   "C": "Function",
+   "D": "Segment"
+  },
+  "answer": "C",
+  "explanation": "By function groups expenses by activity; by nature shows raw materials, staff costs, depreciation and so on."
+ },
+ {
+  "id": "ACC301-09-007",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Which item is recognised in other comprehensive income and is NEVER reclassified to profit or loss?",
+  "options": {
+   "A": "Exchange differences on translating a foreign operation",
+   "B": "Effective portion of a cash flow hedge",
+   "C": "Gain on sale of inventory",
+   "D": "Revaluation surplus on property, plant and equipment"
+  },
+  "answer": "D",
+  "explanation": "PPE revaluation surpluses go to OCI and are transferred to retained earnings, never recycled. Translation differences and cash flow hedges may be reclassified."
+ },
+ {
+  "id": "ACC301-09-008",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Dividends paid to ordinary shareholders are shown in:",
+  "options": {
+   "A": "The statement of changes in equity",
+   "B": "Profit or loss as an expense",
+   "C": "Other comprehensive income",
+   "D": "Revenue"
+  },
+  "answer": "A",
+  "explanation": "Dividends are distributions to owners, not expenses; they are shown in the SOCIE."
+ },
+ {
+  "id": "ACC301-09-009",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "A final dividend proposed after the reporting date is:",
+  "options": {
+   "A": "Recognised as a current liability",
+   "B": "Disclosed in the notes, not recognised as a liability",
+   "C": "Charged to profit or loss",
+   "D": "Recognised in OCI"
+  },
+  "answer": "B",
+  "explanation": "Under IAS 10, a dividend declared after the reporting period is not a liability at the reporting date; it is disclosed."
+ },
+ {
+  "id": "ACC301-09-010",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Opening retained earnings ₦3,000, profit ₦800, dividend paid ₦300. Closing retained earnings are:",
+  "options": {
+   "A": "₦4,100",
+   "B": "₦3,800",
+   "C": "₦3,500",
+   "D": "₦2,500"
+  },
+  "answer": "C",
+  "explanation": "3,000 + 800 − 300 = ₦3,500."
+ },
+ {
+  "id": "ACC301-09-011",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "A company issues 500 shares of ₦1 at ₦1.50. In the SOCIE, the share premium column increases by:",
+  "options": {
+   "A": "₦500",
+   "B": "₦750",
+   "C": "₦150",
+   "D": "₦250"
+  },
+  "answer": "D",
+  "explanation": "Premium = 500 × ₦0.50 = ₦250; share capital increases by ₦500."
+ },
+ {
+  "id": "ACC301-09-012",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Under IAS 8, a change in accounting policy is applied:",
+  "options": {
+   "A": "Retrospectively",
+   "B": "Prospectively",
+   "C": "Only to the current year",
+   "D": "Only if profit increases"
+  },
+  "answer": "A",
+  "explanation": "A policy change is applied as if the new policy had always been applied, restating comparatives."
+ },
+ {
+  "id": "ACC301-09-013",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Under IAS 8, a change in the estimated useful life of a machine is applied:",
+  "options": {
+   "A": "Retrospectively",
+   "B": "Prospectively",
+   "C": "By restating opening retained earnings",
+   "D": "Only in the notes"
+  },
+  "answer": "B",
+  "explanation": "A change in accounting estimate affects the current and future periods only."
+ },
+ {
+  "id": "ACC301-09-014",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "A material prior period error is corrected by:",
+  "options": {
+   "A": "Charging it to the current year's profit",
+   "B": "Disclosing it only",
+   "C": "Retrospective restatement of comparatives and opening balances",
+   "D": "Ignoring it if it relates to a prior year"
+  },
+  "answer": "C",
+  "explanation": "IAS 8 requires material prior period errors to be corrected retrospectively."
+ },
+ {
+  "id": "ACC301-09-015",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "An entity may change an accounting policy only if:",
+  "options": {
+   "A": "Profit will increase",
+   "B": "The auditors suggest it",
+   "C": "The tax authority approves",
+   "D": "An IFRS requires it or the change gives reliable and more relevant information"
+  },
+  "answer": "D",
+  "explanation": "IAS 8 permits a voluntary change only where it results in reliable and more relevant information."
+ },
+ {
+  "id": "ACC301-09-016",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Where no IFRS specifically applies, management should first refer to:",
+  "options": {
+   "A": "IFRSs dealing with similar and related issues",
+   "B": "Tax law",
+   "C": "The most recent pronouncements of other standard-setters",
+   "D": "Industry practice only"
+  },
+  "answer": "A",
+  "explanation": "The IAS 8 hierarchy: IFRSs on similar issues, then the Conceptual Framework, then other standard-setters' recent pronouncements."
+ },
+ {
+  "id": "ACC301-09-017",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Which of these is a change in accounting estimate rather than accounting policy?",
+  "options": {
+   "A": "Changing from the cost model to the revaluation model for PPE",
+   "B": "Changing the allowance for doubtful receivables from 3% to 5%",
+   "C": "Changing from FIFO to weighted average cost for inventory",
+   "D": "Adopting a new IFRS"
+  },
+  "answer": "B",
+  "explanation": "The receivables allowance is an estimate subject to measurement uncertainty. Changing measurement models or cost formulas is a change of policy."
+ },
+ {
+  "id": "ACC301-09-018",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Depreciation of ₦40,000 was omitted from last year's accounts and is found this year. This is:",
+  "options": {
+   "A": "A change in estimate",
+   "B": "A change in accounting policy",
+   "C": "A prior period error, corrected by restating last year's figures",
+   "D": "A current-year expense"
+  },
+  "answer": "C",
+  "explanation": "An omission from past statements using available information is a prior period error, corrected retrospectively."
+ },
+ {
+  "id": "ACC301-09-019",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Which standard will replace IAS 1 for annual periods beginning on or after 1 January 2027?",
+  "options": {
+   "A": "IFRS 17",
+   "B": "IFRS 16",
+   "C": "IFRS 15",
+   "D": "IFRS 18 Presentation and Disclosure in Financial Statements"
+  },
+  "answer": "D",
+  "explanation": "IFRS 18 replaces IAS 1 from 1 January 2027. IFRS 17 is insurance, IFRS 16 leases and IFRS 15 revenue."
+ },
+ {
+  "id": "ACC301-09-020",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "An extra statement of financial position at the start of the earliest comparative period is required when:",
+  "options": {
+   "A": "A policy is applied retrospectively or items are restated or reclassified",
+   "B": "Profit falls",
+   "C": "A new director is appointed",
+   "D": "A dividend is paid"
+  },
+  "answer": "A",
+  "explanation": "IAS 1 requires a third SOFP in those cases where the restatement has a material effect on the opening position."
+ },
+ {
+  "id": "ACC301-09-021",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "question": "Which of these is a general feature of financial statements under IAS 1?",
+  "options": {
+   "A": "Historical cost only",
+   "B": "Going concern",
+   "C": "Cash basis",
+   "D": "Tax basis"
+  },
+  "answer": "B",
+  "explanation": "IAS 1 general features include fair presentation, going concern, accruals, materiality, no offsetting, frequency, comparatives and consistency."
+ },
+ {
+  "id": "ACC301-10-001",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "IAS 2 requires inventories to be measured at:",
+  "options": {
+   "A": "Cost",
+   "B": "Selling price",
+   "C": "The lower of cost and net realisable value",
+   "D": "The higher of cost and NRV"
+  },
+  "answer": "C",
+  "explanation": "Inventories are carried at the lower of cost and NRV, so they are not overstated."
+ },
+ {
+  "id": "ACC301-10-002",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "An item cost ₦50. It can be sold for ₦60 after repairs of ₦8 and selling costs of ₦7. At what amount is it carried?",
+  "options": {
+   "A": "₦50",
+   "B": "₦60",
+   "C": "₦53",
+   "D": "₦45"
+  },
+  "answer": "D",
+  "explanation": "NRV = 60 − 8 − 7 = ₦45, which is lower than cost of ₦50."
+ },
+ {
+  "id": "ACC301-10-003",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Which cost formula is NOT permitted by IAS 2?",
+  "options": {
+   "A": "LIFO",
+   "B": "FIFO",
+   "C": "Weighted average cost",
+   "D": "Specific identification for items not ordinarily interchangeable"
+  },
+  "answer": "A",
+  "explanation": "IAS 2 prohibits LIFO."
+ },
+ {
+  "id": "ACC301-10-004",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Which of these is included in the cost of inventories?",
+  "options": {
+   "A": "Selling costs",
+   "B": "Import duties on materials",
+   "C": "Abnormal wastage",
+   "D": "Administrative overheads not related to production"
+  },
+  "answer": "B",
+  "explanation": "Purchase costs, including import duties and transport in, are part of cost. Selling costs, abnormal wastage and general administration are excluded."
+ },
+ {
+  "id": "ACC301-10-005",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Fixed production overheads are allocated to inventory based on:",
+  "options": {
+   "A": "Actual production in all cases",
+   "B": "Maximum capacity",
+   "C": "Normal capacity of the production facilities",
+   "D": "Sales volume"
+  },
+  "answer": "C",
+  "explanation": "IAS 2 uses normal capacity; unallocated overheads due to low production are expensed."
+ },
+ {
+  "id": "ACC301-10-006",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Under IAS 16, an item of PPE is recognised when:",
+  "options": {
+   "A": "It has been fully paid for",
+   "B": "It is used for more than five years",
+   "C": "It is insured",
+   "D": "It is probable that future economic benefits will flow and its cost can be measured reliably"
+  },
+  "answer": "D",
+  "explanation": "These are the two IAS 16 recognition criteria."
+ },
+ {
+  "id": "ACC301-10-007",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Which cost is NOT included in the initial cost of PPE?",
+  "options": {
+   "A": "Staff training costs",
+   "B": "Delivery and handling costs",
+   "C": "Installation and assembly costs",
+   "D": "Professional fees directly attributable"
+  },
+  "answer": "A",
+  "explanation": "Training staff is not a directly attributable cost of bringing the asset to working condition; it is expensed."
+ },
+ {
+  "id": "ACC301-10-008",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Under IAS 16, if the revaluation model is chosen it must be applied to:",
+  "options": {
+   "A": "Only the assets that have increased in value",
+   "B": "The entire class of assets to which the item belongs",
+   "C": "Only land",
+   "D": "Each asset individually as management chooses"
+  },
+  "answer": "B",
+  "explanation": "Revaluing a whole class prevents selective (cherry-picked) revaluation."
+ },
+ {
+  "id": "ACC301-10-009",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "A revaluation increase on PPE (not reversing a previous decrease) is recognised in:",
+  "options": {
+   "A": "Profit or loss",
+   "B": "Share premium",
+   "C": "Other comprehensive income and accumulated in revaluation surplus",
+   "D": "Retained earnings directly"
+  },
+  "answer": "C",
+  "explanation": "A revaluation gain goes to OCI and the revaluation surplus."
+ },
+ {
+  "id": "ACC301-10-010",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "A building with a carrying amount of ₦800,000 is revalued to ₦1,100,000. The revaluation surplus is:",
+  "options": {
+   "A": "₦1,100,000",
+   "B": "₦200,000",
+   "C": "₦800,000",
+   "D": "₦300,000"
+  },
+  "answer": "D",
+  "explanation": "Surplus = 1,100,000 − 800,000 = ₦300,000."
+ },
+ {
+  "id": "ACC301-10-011",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "A building revalued to ₦1,100,000 has a remaining useful life of 20 years. Annual depreciation after revaluation is:",
+  "options": {
+   "A": "₦55,000",
+   "B": "₦40,000",
+   "C": "₦15,000",
+   "D": "₦50,000"
+  },
+  "answer": "A",
+  "explanation": "1,100,000 ÷ 20 = ₦55,000."
+ },
+ {
+  "id": "ACC301-10-012",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "A revaluation decrease exceeding any surplus previously recognised for that asset is:",
+  "options": {
+   "A": "Charged entirely to OCI",
+   "B": "Charged to profit or loss (the excess)",
+   "C": "Credited to share premium",
+   "D": "Ignored"
+  },
+  "answer": "B",
+  "explanation": "The decrease first reduces the asset's revaluation surplus in OCI; any excess is an expense in profit or loss."
+ },
+ {
+  "id": "ACC301-10-013",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "The gain on disposal of an item of PPE is:",
+  "options": {
+   "A": "Credited to revaluation surplus",
+   "B": "Recognised as revenue",
+   "C": "Recognised in profit or loss, but not classified as revenue",
+   "D": "Credited directly to retained earnings"
+  },
+  "answer": "C",
+  "explanation": "Gains and losses on derecognition of PPE go to profit or loss and are not revenue."
+ },
+ {
+  "id": "ACC301-10-014",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "A change in the useful life of an asset is accounted for as:",
+  "options": {
+   "A": "A change in accounting policy",
+   "B": "A prior period error",
+   "C": "A revaluation",
+   "D": "A change in accounting estimate, applied prospectively"
+  },
+  "answer": "D",
+  "explanation": "Useful lives are reviewed at least annually; changes are estimates under IAS 8."
+ },
+ {
+  "id": "ACC301-10-015",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Under IAS 40, investment property is property held to:",
+  "options": {
+   "A": "Earn rentals or for capital appreciation, or both",
+   "B": "Use in the production of goods",
+   "C": "Use for administrative purposes",
+   "D": "Sell in the ordinary course of business"
+  },
+  "answer": "A",
+  "explanation": "Owner-occupied property is IAS 16 and property held for sale in ordinary business is inventory (IAS 2)."
+ },
+ {
+  "id": "ACC301-10-016",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Which of these is investment property?",
+  "options": {
+   "A": "The company's head office building",
+   "B": "Land held for long-term capital appreciation",
+   "C": "Houses built by a property developer for sale",
+   "D": "A factory used by the company"
+  },
+  "answer": "B",
+  "explanation": "Land held for appreciation is investment property; the others are owner-occupied PPE or inventory."
+ },
+ {
+  "id": "ACC301-10-017",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Under the IAS 40 fair value model, a gain from a change in fair value is recognised in:",
+  "options": {
+   "A": "Other comprehensive income",
+   "B": "Revaluation surplus",
+   "C": "Profit or loss",
+   "D": "Share premium"
+  },
+  "answer": "C",
+  "explanation": "Unlike IAS 16 revaluation, IAS 40 fair value changes go to profit or loss."
+ },
+ {
+  "id": "ACC301-10-018",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Under the IAS 40 fair value model, investment property is:",
+  "options": {
+   "A": "Depreciated over its useful life",
+   "B": "Depreciated at 2% a year",
+   "C": "Depreciated only if it is a building",
+   "D": "Not depreciated"
+  },
+  "answer": "D",
+  "explanation": "Under the fair value model the property is remeasured each period and not depreciated."
+ },
+ {
+  "id": "ACC301-10-019",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "A transfer to or from investment property is made only when there is:",
+  "options": {
+   "A": "A change in use",
+   "B": "A change in management intention only",
+   "C": "A rise in market value",
+   "D": "A new lease agreement for the same use"
+  },
+  "answer": "A",
+  "explanation": "IAS 40 permits transfers only when there is evidence of a change in use."
+ },
+ {
+  "id": "ACC301-10-020",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Which of the following must be excluded from the cost of inventories?",
+  "options": {
+   "A": "Purchase price",
+   "B": "Storage costs not necessary in the production process",
+   "C": "Direct labour in conversion",
+   "D": "Transport inwards"
+  },
+  "answer": "B",
+  "explanation": "Storage costs are excluded unless they are necessary in the production process before a further stage."
+ },
+ {
+  "id": "ACC301-10-021",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "question": "Depreciation is based on the depreciable amount, which is:",
+  "options": {
+   "A": "Cost plus residual value",
+   "B": "Market value",
+   "C": "Cost (or valuation) less residual value",
+   "D": "Cost less accumulated depreciation"
+  },
+  "answer": "C",
+  "explanation": "Depreciable amount = cost or valuation − residual value, allocated over the useful life."
+ },
+ {
+  "id": "ACC301-11-001",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Cash equivalents are short-term, highly liquid investments that are readily convertible to known amounts of cash and:",
+  "options": {
+   "A": "Held for more than one year",
+   "B": "Quoted on a stock exchange",
+   "C": "Equity shares in other companies",
+   "D": "Subject to an insignificant risk of changes in value"
+  },
+  "answer": "D",
+  "explanation": "Cash equivalents are typically investments with a maturity of three months or less from acquisition and little risk of value change."
+ },
+ {
+  "id": "ACC301-11-002",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Which of these is an investing activity?",
+  "options": {
+   "A": "Purchase of property, plant and equipment",
+   "B": "Issue of ordinary shares",
+   "C": "Repayment of a bank loan",
+   "D": "Cash paid to suppliers"
+  },
+  "answer": "A",
+  "explanation": "Acquiring and disposing of long-term assets are investing activities."
+ },
+ {
+  "id": "ACC301-11-003",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Which of these is a financing activity?",
+  "options": {
+   "A": "Purchase of a machine",
+   "B": "Proceeds from issuing shares",
+   "C": "Cash received from customers",
+   "D": "Tax paid"
+  },
+  "answer": "B",
+  "explanation": "Financing activities change the size and composition of equity and borrowings."
+ },
+ {
+  "id": "ACC301-11-004",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Under the indirect method, depreciation is:",
+  "options": {
+   "A": "Deducted from profit before tax",
+   "B": "Shown as an investing outflow",
+   "C": "Added back to profit before tax",
+   "D": "Shown as a financing outflow"
+  },
+  "answer": "C",
+  "explanation": "Depreciation is a non-cash expense, so it is added back."
+ },
+ {
+  "id": "ACC301-11-005",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Under the indirect method, an increase in trade receivables is:",
+  "options": {
+   "A": "Added to profit",
+   "B": "Shown under investing activities",
+   "C": "Ignored",
+   "D": "Deducted from profit"
+  },
+  "answer": "D",
+  "explanation": "More receivables means sales not yet collected in cash, so the increase is deducted."
+ },
+ {
+  "id": "ACC301-11-006",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Under the indirect method, an increase in trade payables is:",
+  "options": {
+   "A": "Added to profit",
+   "B": "Deducted from profit",
+   "C": "Shown under financing activities",
+   "D": "Ignored"
+  },
+  "answer": "A",
+  "explanation": "An increase in payables means purchases not yet paid, so cash is higher than expenses suggest."
+ },
+ {
+  "id": "ACC301-11-007",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "A gain on disposal of PPE in the indirect method is:",
+  "options": {
+   "A": "Added to profit",
+   "B": "Deducted from profit; the full sale proceeds are shown under investing activities",
+   "C": "Shown under financing activities",
+   "D": "Ignored completely"
+  },
+  "answer": "B",
+  "explanation": "The gain is non-cash income in profit; the cash proceeds are reported under investing."
+ },
+ {
+  "id": "ACC301-11-008",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Profit before tax ₦100,000; depreciation ₦20,000; interest expense ₦5,000; gain on disposal ₦2,000; receivables up ₦8,000; inventories down ₦3,000; payables up ₦4,000. Cash generated from operations is:",
+  "options": {
+   "A": "₦132,000",
+   "B": "₦118,000",
+   "C": "₦122,000",
+   "D": "₦126,000"
+  },
+  "answer": "C",
+  "explanation": "100,000 + 20,000 + 5,000 − 2,000 − 8,000 + 3,000 + 4,000 = ₦122,000."
+ },
+ {
+  "id": "ACC301-11-009",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Tax payable was ₦12,000 at the start and ₦10,000 at the end; the tax charge was ₦15,000. Tax paid is:",
+  "options": {
+   "A": "₦15,000",
+   "B": "₦13,000",
+   "C": "₦27,000",
+   "D": "₦17,000"
+  },
+  "answer": "D",
+  "explanation": "Tax paid = 12,000 + 15,000 − 10,000 = ₦17,000."
+ },
+ {
+  "id": "ACC301-11-010",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Cash generated from operations ₦122,000, interest paid ₦5,000 and tax paid ₦17,000. Net cash from operating activities is:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦122,000",
+   "C": "₦117,000",
+   "D": "₦105,000"
+  },
+  "answer": "A",
+  "explanation": "122,000 − 5,000 − 17,000 = ₦100,000."
+ },
+ {
+  "id": "ACC301-11-011",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "The direct and indirect methods differ only in the presentation of:",
+  "options": {
+   "A": "Cash flows from investing activities",
+   "B": "Cash flows from operating activities",
+   "C": "Cash flows from financing activities",
+   "D": "Cash and cash equivalents"
+  },
+  "answer": "B",
+  "explanation": "Only the operating section differs; both methods give the same net operating cash flow."
+ },
+ {
+  "id": "ACC301-11-012",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Which method does IAS 7 encourage for reporting operating cash flows?",
+  "options": {
+   "A": "The indirect method",
+   "B": "The cash budget method",
+   "C": "The direct method",
+   "D": "The accruals method"
+  },
+  "answer": "C",
+  "explanation": "IAS 7 encourages the direct method because it shows gross receipts and payments, but permits the indirect method."
+ },
+ {
+  "id": "ACC301-11-013",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "PPE carrying amount was ₦500,000 at the start and ₦600,000 at the end. Depreciation was ₦50,000 and assets with a carrying amount of ₦20,000 were sold. There were no revaluations. PPE purchased was:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦150,000",
+   "C": "₦130,000",
+   "D": "₦170,000"
+  },
+  "answer": "D",
+  "explanation": "Purchases = 600,000 − 500,000 + 50,000 + 20,000 = ₦170,000."
+ },
+ {
+  "id": "ACC301-11-014",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Under IAS 7 (before IFRS 18), dividends paid may be classified as:",
+  "options": {
+   "A": "Financing or operating activities",
+   "B": "Investing activities only",
+   "C": "Operating activities only",
+   "D": "Not shown"
+  },
+  "answer": "A",
+  "explanation": "IAS 7 allows dividends paid to be classified as financing or operating, applied consistently."
+ },
+ {
+  "id": "ACC301-11-015",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Which of these is a non-cash transaction excluded from the statement of cash flows?",
+  "options": {
+   "A": "Paying dividends in cash",
+   "B": "Acquiring a building by issuing shares",
+   "C": "Buying equipment for cash",
+   "D": "Repaying a loan"
+  },
+  "answer": "B",
+  "explanation": "A share-for-asset exchange involves no cash, so it is excluded and disclosed in the notes."
+ },
+ {
+  "id": "ACC301-11-016",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "A bank overdraft repayable on demand that forms part of cash management is:",
+  "options": {
+   "A": "Shown as a financing inflow",
+   "B": "Ignored",
+   "C": "Included as a component of cash and cash equivalents (deducted)",
+   "D": "Shown as an investing activity"
+  },
+  "answer": "C",
+  "explanation": "IAS 7 includes such overdrafts within cash and cash equivalents."
+ },
+ {
+  "id": "ACC301-11-017",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Share capital rose from ₦1,000,000 to ₦1,300,000 and share premium from ₦200,000 to ₦300,000. There was no bonus issue. Cash from issuing shares is:",
+  "options": {
+   "A": "₦300,000",
+   "B": "₦100,000",
+   "C": "₦1,600,000",
+   "D": "₦400,000"
+  },
+  "answer": "D",
+  "explanation": "Cash from shares = increase in share capital 300,000 + increase in share premium 100,000 = ₦400,000."
+ },
+ {
+  "id": "ACC301-11-018",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "A key benefit of the statement of cash flows is that it:",
+  "options": {
+   "A": "Is less affected by accounting judgements than profit",
+   "B": "Replaces the statement of profit or loss",
+   "C": "Shows the market value of the company",
+   "D": "Measures profitability directly"
+  },
+  "answer": "A",
+  "explanation": "Cash flows are harder to manipulate through estimates and policies, so the statement helps assess liquidity and solvency."
+ },
+ {
+  "id": "ACC301-11-019",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Cash received from customers under the direct method can be calculated as:",
+  "options": {
+   "A": "Sales − closing receivables",
+   "B": "Opening receivables + sales − closing receivables",
+   "C": "Opening receivables − sales",
+   "D": "Sales + bad debts"
+  },
+  "answer": "B",
+  "explanation": "Receipts = opening receivables + credit sales − closing receivables (adjusting for any irrecoverable debts written off)."
+ },
+ {
+  "id": "ACC301-11-020",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "question": "Opening receivables ₦30,000, credit sales ₦200,000, closing receivables ₦45,000 (no bad debts). Cash received from customers is:",
+  "options": {
+   "A": "₦215,000",
+   "B": "₦200,000",
+   "C": "₦185,000",
+   "D": "₦245,000"
+  },
+  "answer": "C",
+  "explanation": "30,000 + 200,000 − 45,000 = ₦185,000."
+ },
+ {
+  "id": "ACC301-12-001",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "The accounting standard that deals with current and deferred tax is:",
+  "options": {
+   "A": "IFRS 12",
+   "B": "IAS 2",
+   "C": "IAS 37",
+   "D": "IAS 12"
+  },
+  "answer": "D",
+  "explanation": "IAS 12 Income Taxes covers current and deferred tax. IFRS 12 is disclosure of interests in other entities."
+ },
+ {
+  "id": "ACC301-12-002",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Accounting profit is:",
+  "options": {
+   "A": "Profit before deducting tax expense, as reported in the financial statements",
+   "B": "Profit computed under the tax laws",
+   "C": "Profit after tax",
+   "D": "Cash received less cash paid"
+  },
+  "answer": "A",
+  "explanation": "Accounting profit is profit before tax under the accounting rules. Taxable profit is determined by tax rules."
+ },
+ {
+  "id": "ACC301-12-003",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Taxable profit is obtained by:",
+  "options": {
+   "A": "Deducting expenses from income",
+   "B": "Adjusting accounting profit for disallowable expenses and allowable deductions such as capital allowances",
+   "C": "Deducting income from expenses",
+   "D": "Adding depreciation to sales"
+  },
+  "answer": "B",
+  "explanation": "Taxable profit starts from accounting profit, adds back disallowable items (e.g. depreciation, fines) and deducts allowances such as capital allowances."
+ },
+ {
+  "id": "ACC301-12-004",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Current tax that is unpaid at the reporting date is recognised as:",
+  "options": {
+   "A": "A deferred tax liability",
+   "B": "An expense only",
+   "C": "A current liability",
+   "D": "Equity"
+  },
+  "answer": "C",
+  "explanation": "Unpaid current tax for current and prior periods is a liability; overpayment is an asset."
+ },
+ {
+  "id": "ACC301-12-005",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "The tax base of an item of equipment is:",
+  "options": {
+   "A": "Cost less accumulated depreciation",
+   "B": "Market value",
+   "C": "Cost plus capital allowances",
+   "D": "Cost less accumulated capital allowances"
+  },
+  "answer": "D",
+  "explanation": "The tax base of PPE is its tax written-down value: cost − capital allowances claimed."
+ },
+ {
+  "id": "ACC301-12-006",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "A temporary difference is the difference between:",
+  "options": {
+   "A": "The carrying amount of an asset or liability and its tax base",
+   "B": "Accounting profit and taxable profit for the year",
+   "C": "Current tax and deferred tax",
+   "D": "Cost and fair value"
+  },
+  "answer": "A",
+  "explanation": "IAS 12 defines temporary differences in balance sheet terms: carrying amount vs tax base."
+ },
+ {
+  "id": "ACC301-12-007",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Equipment has a carrying amount of ₦25m and a tax base of ₦22m. The tax rate is 20%. The deferred tax is:",
+  "options": {
+   "A": "An asset of ₦0.6m",
+   "B": "A liability of ₦0.6m",
+   "C": "A liability of ₦3m",
+   "D": "A liability of ₦5m"
+  },
+  "answer": "B",
+  "explanation": "Taxable temporary difference = 25 − 22 = ₦3m; DTL = 20% × 3m = ₦0.6m."
+ },
+ {
+  "id": "ACC301-12-008",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Equipment cost ₦40m; accumulated capital allowances ₦18m. Its tax base is:",
+  "options": {
+   "A": "₦58m",
+   "B": "₦18m",
+   "C": "₦22m",
+   "D": "₦40m"
+  },
+  "answer": "C",
+  "explanation": "Tax base = 40 − 18 = ₦22m."
+ },
+ {
+  "id": "ACC301-12-009",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "An asset's carrying amount is LESS than its tax base. This gives rise to:",
+  "options": {
+   "A": "A taxable temporary difference and a deferred tax liability",
+   "B": "A permanent difference",
+   "C": "No deferred tax",
+   "D": "A deductible temporary difference and a deferred tax asset"
+  },
+  "answer": "D",
+  "explanation": "Carrying amount below tax base means future tax deductions exceed future taxable benefits, giving a DTA."
+ },
+ {
+  "id": "ACC301-12-010",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Property has a carrying amount of ₦350m and a tax base of ₦470m. The tax rate is 20%. The deferred tax asset is:",
+  "options": {
+   "A": "₦24m",
+   "B": "₦94m",
+   "C": "₦70m",
+   "D": "₦120m"
+  },
+  "answer": "A",
+  "explanation": "Deductible difference = 470 − 350 = ₦120m; DTA = 20% × 120m = ₦24m."
+ },
+ {
+  "id": "ACC301-12-011",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "The entry to recognise a deferred tax liability arising through profit or loss is:",
+  "options": {
+   "A": "Debit deferred tax liability, credit profit or loss",
+   "B": "Debit tax expense (profit or loss), credit deferred tax liability",
+   "C": "Debit income tax payable, credit cash",
+   "D": "Debit deferred tax asset, credit income tax"
+  },
+  "answer": "B",
+  "explanation": "An increase in DTL increases the tax expense: Dr Tax expense, Cr Deferred tax."
+ },
+ {
+  "id": "ACC301-12-012",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "A deferred tax asset is recognised only to the extent that:",
+  "options": {
+   "A": "The company has cash",
+   "B": "The tax authority agrees",
+   "C": "It is probable that taxable profit will be available against which it can be used",
+   "D": "The asset is fully depreciated"
+  },
+  "answer": "C",
+  "explanation": "DTAs are recognised only if future taxable profits are probable."
+ },
+ {
+  "id": "ACC301-12-013",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Deferred tax is measured using:",
+  "options": {
+   "A": "The rate at the date the asset was bought",
+   "B": "Average rates over the past five years",
+   "C": "The rate the company hopes will apply",
+   "D": "Tax rates expected to apply when the asset is realised or liability settled, based on laws enacted or substantively enacted at the reporting date"
+  },
+  "answer": "D",
+  "explanation": "IAS 12 uses enacted or substantively enacted rates expected to apply on reversal."
+ },
+ {
+  "id": "ACC301-12-014",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Under IAS 12, deferred tax assets and liabilities are:",
+  "options": {
+   "A": "Not discounted",
+   "B": "Discounted at the market interest rate",
+   "C": "Discounted at the tax rate",
+   "D": "Discounted only if long-term"
+  },
+  "answer": "A",
+  "explanation": "IAS 12 prohibits discounting of deferred tax."
+ },
+ {
+  "id": "ACC301-12-015",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Deferred tax on a revaluation surplus recognised in OCI is recognised in:",
+  "options": {
+   "A": "Profit or loss",
+   "B": "Other comprehensive income",
+   "C": "Share premium",
+   "D": "Retained earnings directly"
+  },
+  "answer": "B",
+  "explanation": "Deferred tax follows the item: since the surplus is in OCI, so is its deferred tax."
+ },
+ {
+  "id": "ACC301-12-016",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "A fine paid that will never be allowed for tax purposes is:",
+  "options": {
+   "A": "A taxable temporary difference",
+   "B": "A deductible temporary difference",
+   "C": "A permanent difference with no deferred tax",
+   "D": "A deferred tax asset"
+  },
+  "answer": "C",
+  "explanation": "Items never deductible do not reverse, so no deferred tax arises."
+ },
+ {
+  "id": "ACC301-12-017",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Equipment cost ₦1,000,000; depreciation ₦200,000 a year; capital allowance 50% a year. At the end of year 1 the temporary difference is:",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦200,000",
+   "C": "₦800,000",
+   "D": "₦300,000"
+  },
+  "answer": "D",
+  "explanation": "Carrying amount 800,000 − tax base 500,000 = ₦300,000."
+ },
+ {
+  "id": "ACC301-12-018",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "In the same example (tax rate 30%), at the end of year 2 carrying amount is ₦600,000 and tax base is nil. The deferred tax liability is:",
+  "options": {
+   "A": "₦180,000",
+   "B": "₦90,000",
+   "C": "₦60,000",
+   "D": "₦600,000"
+  },
+  "answer": "A",
+  "explanation": "Temporary difference ₦600,000 × 30% = ₦180,000."
+ },
+ {
+  "id": "ACC301-12-019",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Current tax is ₦240,000 and the deferred tax liability falls from ₦180,000 to ₦120,000. Total tax expense is:",
+  "options": {
+   "A": "₦240,000",
+   "B": "₦180,000",
+   "C": "₦300,000",
+   "D": "₦60,000"
+  },
+  "answer": "B",
+  "explanation": "Total tax expense = current tax 240,000 − decrease in DTL 60,000 = ₦180,000."
+ },
+ {
+  "id": "ACC301-12-020",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "In the statement of financial position, deferred tax balances are classified as:",
+  "options": {
+   "A": "Current",
+   "B": "Equity",
+   "C": "Non-current",
+   "D": "Either, at the company's choice"
+  },
+  "answer": "C",
+  "explanation": "Deferred tax assets and liabilities are always presented as non-current."
+ },
+ {
+  "id": "ACC301-12-021",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "question": "Accounting profit is ₦90,000, the tax rate 30% and the tax expense ₦30,000. In the tax reconciliation, the difference of ₦3,000 is explained by:",
+  "options": {
+   "A": "Deferred tax on revaluation",
+   "B": "Tax rate changes only",
+   "C": "Dividends paid",
+   "D": "Tax effects of expenses not deductible for tax"
+  },
+  "answer": "D",
+  "explanation": "30% × 90,000 = 27,000; the extra 3,000 arises from non-deductible expenses (e.g. a fine), as shown in the reconciliation IAS 12 requires."
+ },
+ {
+  "id": "ACC301-13-001",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "Under IAS 37, a provision is:",
+  "options": {
+   "A": "A liability of uncertain timing or amount",
+   "B": "An allowance against receivables",
+   "C": "A reserve set aside from profits",
+   "D": "Any expected future expense"
+  },
+  "answer": "A",
+  "explanation": "IAS 37 defines a provision as a liability of uncertain timing or amount."
+ },
+ {
+  "id": "ACC301-13-002",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "Which is NOT a condition for recognising a provision?",
+  "options": {
+   "A": "A present obligation from a past event",
+   "B": "The outflow must be certain",
+   "C": "A probable outflow of resources",
+   "D": "A reliable estimate of the amount"
+  },
+  "answer": "B",
+  "explanation": "The outflow must be probable (more likely than not), not certain."
+ },
+ {
+  "id": "ACC301-13-003",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "A constructive obligation arises from:",
+  "options": {
+   "A": "A written contract only",
+   "B": "Legislation only",
+   "C": "An entity's established practice, published policy or specific statement creating a valid expectation",
+   "D": "A board decision not communicated to anyone"
+  },
+  "answer": "C",
+  "explanation": "A constructive obligation comes from conduct that creates a valid expectation in others, even without a legal requirement."
+ },
+ {
+  "id": "ACC301-13-004",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "A company expects operating losses next year. Under IAS 37 it should:",
+  "options": {
+   "A": "Provide for the full expected loss",
+   "B": "Provide for half the loss",
+   "C": "Disclose it as a contingent asset",
+   "D": "Not make a provision"
+  },
+  "answer": "D",
+  "explanation": "No provision is recognised for future operating losses, as there is no present obligation from a past event."
+ },
+ {
+  "id": "ACC301-13-005",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "For a large population of warranty claims, a provision is measured using:",
+  "options": {
+   "A": "The expected value",
+   "B": "The most likely outcome",
+   "C": "The maximum possible cost",
+   "D": "The minimum possible cost"
+  },
+  "answer": "A",
+  "explanation": "With many items, the obligation is estimated by weighting all possible outcomes by their probabilities."
+ },
+ {
+  "id": "ACC301-13-006",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "80% of goods need no repair, 15% need minor repairs (₦100,000 if all goods needed them) and 5% need major repairs (₦400,000 if all needed them). The warranty provision is:",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦35,000",
+   "C": "₦15,000",
+   "D": "₦100,000"
+  },
+  "answer": "B",
+  "explanation": "15% × 100,000 + 5% × 400,000 = 15,000 + 20,000 = ₦35,000."
+ },
+ {
+  "id": "ACC301-13-007",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "A contingent liability is:",
+  "options": {
+   "A": "Recognised as a provision",
+   "B": "Ignored completely",
+   "C": "Not recognised, but disclosed unless the possibility of outflow is remote",
+   "D": "Recognised in equity"
+  },
+  "answer": "C",
+  "explanation": "Contingent liabilities are disclosed (unless remote), not recognised."
+ },
+ {
+  "id": "ACC301-13-008",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "A contingent asset is disclosed when an inflow of economic benefits is:",
+  "options": {
+   "A": "Possible",
+   "B": "Remote",
+   "C": "Virtually certain only",
+   "D": "Probable"
+  },
+  "answer": "D",
+  "explanation": "Contingent assets are disclosed when an inflow is probable. When it becomes virtually certain, the asset is recognised."
+ },
+ {
+  "id": "ACC301-13-009",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "A contingent asset is recognised in the statement of financial position when its realisation is:",
+  "options": {
+   "A": "Virtually certain",
+   "B": "Probable",
+   "C": "Possible",
+   "D": "More likely than not"
+  },
+  "answer": "A",
+  "explanation": "When realisation is virtually certain, the asset is no longer contingent and is recognised."
+ },
+ {
+  "id": "ACC301-13-010",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "A contract whose unavoidable costs exceed the economic benefits expected from it is:",
+  "options": {
+   "A": "A contingent asset",
+   "B": "An onerous contract requiring a provision",
+   "C": "A related party transaction",
+   "D": "A constructive asset"
+  },
+  "answer": "B",
+  "explanation": "IAS 37 requires a provision for the present obligation under an onerous contract."
+ },
+ {
+  "id": "ACC301-13-011",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "The objective of IAS 24 is to draw attention to:",
+  "options": {
+   "A": "The fair value of assets",
+   "B": "The tax position of the company",
+   "C": "The possibility that the financial statements have been affected by related parties and transactions with them",
+   "D": "The cash flows of the company"
+  },
+  "answer": "C",
+  "explanation": "Related party relationships can affect results because transactions may not be on normal commercial terms."
+ },
+ {
+  "id": "ACC301-13-012",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "Which person is a related party of a reporting entity?",
+  "options": {
+   "A": "A supplier on whom it is economically dependent",
+   "B": "Its bank, as provider of finance",
+   "C": "A trade union representing its staff",
+   "D": "A member of its key management personnel"
+  },
+  "answer": "D",
+  "explanation": "Key management personnel are related parties. Finance providers, unions and major suppliers or customers are not related merely because of those dealings."
+ },
+ {
+  "id": "ACC301-13-013",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "Two entities are NOT related parties merely because they:",
+  "options": {
+   "A": "Have a director in common",
+   "B": "Are subsidiaries of the same parent",
+   "C": "Are joint ventures of the same third party",
+   "D": "Are an entity and its post-employment benefit plan"
+  },
+  "answer": "A",
+  "explanation": "IAS 24 says a common director alone does not make two entities related. The other relationships are related party relationships."
+ },
+ {
+  "id": "ACC301-13-014",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "IAS 24 requires disclosure of key management personnel compensation, including:",
+  "options": {
+   "A": "Only salaries above ₦10 million",
+   "B": "Short-term employee benefits, post-employment benefits and share-based payments",
+   "C": "Their personal tax returns",
+   "D": "Their home addresses"
+  },
+  "answer": "B",
+  "explanation": "KMP compensation is disclosed in total and by category: short-term, post-employment, other long-term, termination and share-based payments."
+ },
+ {
+  "id": "ACC301-13-015",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "Relationships between a parent and its subsidiaries must be disclosed:",
+  "options": {
+   "A": "Only if transactions occurred",
+   "B": "Only if the subsidiary is overseas",
+   "C": "Whether or not there have been transactions between them",
+   "D": "Never"
+  },
+  "answer": "C",
+  "explanation": "IAS 24 requires parent-subsidiary relationships to be disclosed irrespective of transactions."
+ },
+ {
+  "id": "ACC301-13-016",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "Under IFRS 13, fair value is:",
+  "options": {
+   "A": "The price the entity paid to acquire the asset",
+   "B": "The value in use of the asset to the entity",
+   "C": "Historical cost adjusted for inflation",
+   "D": "The price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date"
+  },
+  "answer": "D",
+  "explanation": "Fair value is an exit price and a market-based measurement."
+ },
+ {
+  "id": "ACC301-13-017",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "Under IFRS 13, fair value is measured in:",
+  "options": {
+   "A": "The principal market, or if none, the most advantageous market",
+   "B": "The market with the lowest price",
+   "C": "The entity's home market always",
+   "D": "Any market the directors choose"
+  },
+  "answer": "A",
+  "explanation": "The principal market has the greatest volume and activity; without it, use the most advantageous market."
+ },
+ {
+  "id": "ACC301-13-018",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "In measuring fair value under IFRS 13, transaction costs are:",
+  "options": {
+   "A": "Deducted from fair value",
+   "B": "Not deducted from fair value",
+   "C": "Added to fair value",
+   "D": "Capitalised as goodwill"
+  },
+  "answer": "B",
+  "explanation": "Transaction costs are not a characteristic of the asset; they are used only to identify the most advantageous market. Transport costs are deducted."
+ },
+ {
+  "id": "ACC301-13-019",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "Market A: price ₦26, transaction costs ₦3, transport ₦2. Market B: price ₦25, transaction costs ₦1, transport ₦2. With no principal market, fair value is:",
+  "options": {
+   "A": "₦24",
+   "B": "₦22",
+   "C": "₦23",
+   "D": "₦21"
+  },
+  "answer": "C",
+  "explanation": "Net amounts: A 21, B 22, so B is most advantageous. Fair value = 25 − 2 (transport) = ₦23."
+ },
+ {
+  "id": "ACC301-13-020",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "Quoted prices (unadjusted) in active markets for identical assets are:",
+  "options": {
+   "A": "Level 2 inputs",
+   "B": "Level 3 inputs",
+   "C": "Not used under IFRS 13",
+   "D": "Level 1 inputs"
+  },
+  "answer": "D",
+  "explanation": "Level 1 inputs are unadjusted quoted prices for identical items in active markets accessible at the measurement date."
+ },
+ {
+  "id": "ACC301-13-021",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "Quoted prices for similar (not identical) assets in active markets are:",
+  "options": {
+   "A": "Level 2 inputs",
+   "B": "Level 1 inputs",
+   "C": "Level 3 inputs",
+   "D": "Entity-specific inputs"
+  },
+  "answer": "A",
+  "explanation": "Level 2 inputs are observable inputs other than Level 1 prices, such as prices of similar items."
+ },
+ {
+  "id": "ACC301-13-022",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "Unobservable inputs, such as the entity's own assumptions in a valuation model, are:",
+  "options": {
+   "A": "Level 1 inputs",
+   "B": "Level 3 inputs",
+   "C": "Level 2 inputs",
+   "D": "Not allowed"
+  },
+  "answer": "B",
+  "explanation": "Level 3 inputs are unobservable and give the least reliable fair values."
+ },
+ {
+  "id": "ACC301-13-023",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "question": "For a non-financial asset, fair value under IFRS 13 assumes the asset's:",
+  "options": {
+   "A": "Current use by the entity, always",
+   "B": "Lowest possible use",
+   "C": "Highest and best use by market participants",
+   "D": "Use for which it was bought"
+  },
+  "answer": "C",
+  "explanation": "Highest and best use is physically possible, legally permissible and financially feasible from a market participant's view."
+ }
+]
