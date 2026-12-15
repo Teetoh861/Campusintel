@@ -1760,6 +1760,7 @@ function behaviourTestSql(plans, rollbacks = [], pending = new Map()) {
     'select no_plan();',
     '',
     'create temporary table bank_applicability_start on commit drop as select * from public.course_applicability;',
+    'create temporary table bank_free_flags_start on commit drop as select id, is_free from public.institutional_courses;',
     '',
     'create temporary table bank_rows on commit drop as',
     '  select (select count(*) from public.managed_content_items) items,',
@@ -1802,8 +1803,8 @@ function behaviourTestSql(plans, rollbacks = [], pending = new Map()) {
       lines.push(`-- ${plan.code}: a new course`,
         `select is((select content_key from public.courses where id = '${plan.courseId}' and is_shared is null),`,
         `  '${plan.shell.contentKey}', ${label('the new repository identity is registered, its sharing unresolved')});`,
-        `select is((select is_free from public.institutional_courses where course_code = '${plan.code}'), false,`,
-        `  ${label('the course is not free')});`,
+        `select is((select is_free from public.institutional_courses where course_code = '${plan.code}'),`,
+        `  (select is_free from bank_free_flags_start where id = ${official}), ${label('its catalogue free flag is preserved')});`,
         `select is((select repository_course_id from public.institutional_courses where course_code = '${plan.code}'),`,
         `  '${plan.courseId}'::uuid, ${label('its catalogue course links to it')});`,
         `select is((select display_title from public.institutional_courses where course_code = '${plan.code}'),`,
@@ -1957,6 +1958,9 @@ function behaviourTestSql(plans, rollbacks = [], pending = new Map()) {
     'select ok((select count(*) from bank_applicability_start) = (select count(*) from public.course_applicability)',
     '  and not exists (select * from bank_applicability_start except select * from public.course_applicability),',
     "  'the imports add and remove no applicability rows');",
+    'select is((select jsonb_object_agg(id::text, is_free) from public.institutional_courses),',
+    '  (select jsonb_object_agg(id::text, is_free) from bank_free_flags_start),',
+    "  'the imports preserve every catalogue free flag');",
     'select * from finish();', 'rollback;', '')
   return lines.join('\n')
 }
