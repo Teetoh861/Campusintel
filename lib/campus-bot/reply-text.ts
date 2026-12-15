@@ -217,8 +217,8 @@ export function answerLeak(answer: string, question: string, reply: string, memo
 }
 
 // A standard English stopword list (NLTK's, with would, could, might, must and shall): words a question shares with any
-// reply, which say nothing about what it asks.
-const ENGLISH_STOPWORDS = new Set(('i me my myself we our ours ourselves you your yours yourself yourselves he him his himself she her '
+// reply, which say nothing about what it asks. Also read by follow-up.ts: a message of these words alone asks nothing new.
+export const ENGLISH_STOPWORDS: ReadonlySet<string> = new Set(('i me my myself we our ours ourselves you your yours yourself yourselves he him his himself she her '
   + 'hers herself it its itself they them their theirs themselves what which who whom this that these those am is are was were be '
   + 'been being have has had having do does did doing a an the and but if or because as until while of at by for with about '
   + 'against between into through during before after above below to from up down in out on off over under again further then '

@@ -1,8 +1,8 @@
 // app/campus-bot/ChatTurns.tsx — A Campus Bot page chat's turns. Campus Bot's turns are cards, the student's are bubbles
 // on the right, the names for screen readers only. A Campus Bot card opens with how it marked the answer before it (a
-// plain line: an icon and a word, never colour alone) or, for an answer from outside the study guide, the line that
-// says so; then the reply, its memory trick and the study guide places it drew on. Its check question is a card of its
-// own; flashcards are a card of their own.
+// plain line: an icon and a word, never colour alone) or, for an answer from beyond the study guide, the line that says
+// so (a reply saved before 14 December 2026 keeps its "not covered" line); then the reply, its memory trick and the
+// study guide places it drew on. Its check question is a card of its own; flashcards are a card of their own.
 import { CircleCheck, CircleX } from 'lucide-react'
 import Link from 'next/link'
 import { Fragment } from 'react'
@@ -40,13 +40,17 @@ export function ChatTurns({ turns, code, slug }: { turns: ReadonlyArray<PageTurn
       <ChatFlashcards cards={turn.cards} />
     </div>
     const verdict = turn.verdict === 'correct' || turn.verdict === 'not-quite' ? VERDICT[turn.verdict] : null
-    const sources = turn.inNotes === false ? [] : turn.sources ?? []
+    // Only an answer or pushback is from the study guide; a reply saved before kinds says so itself.
+    const fromGuide = turn.kind === undefined ? turn.inNotes !== false : turn.kind === 'answer' || turn.kind === 'pushback'
+    const sources = fromGuide ? turn.sources ?? [] : []
+    const outside = turn.kind === 'beyond' ? page.beyondGuide
+      : turn.kind === undefined && turn.inNotes === false ? page.notCovered(code) : null
     return <Fragment key={turn.id}>
-      <div className="campus-bot-turn" data-role="bot">
+      <div className="campus-bot-turn" data-role="bot" data-kind={turn.kind}>
         <p className="sr-only">{CAMPUS_BOT_COPY.name}</p>
         {verdict ? <p className="campus-bot-verdict"><verdict.Icon aria-hidden="true" size={18} strokeWidth={1.75} />
           {verdict.label}</p>
-          : turn.inNotes === false ? <p className="campus-bot-outside">{page.notCovered(code)}</p> : null}
+          : outside !== null ? <p className="campus-bot-outside">{outside}</p> : null}
         {replyParagraphs(turn.text, turn.verdict).map((paragraph, index) =>
           <p key={index} className="campus-bot-text"><BoldText text={paragraph} /></p>)}
         {turn.memoryTrick ? <p className="campus-bot-text">{CAMPUS_BOT_COPY.memoryTrick} <BoldText text={turn.memoryTrick} />

@@ -397,6 +397,7 @@ const COURSE_CHAT = { operation: 'course-chat', courseSlug: 'principles-economic
 const courseStarted = (extra = {}) => ({ state: 'started', reply_id: REPLY, chat_id: CHAT, model: 'claude-haiku-5-5',
   max_input_tokens: 18000, max_output_tokens: 1500, reservation_seconds: 180,
   course: { code: 'ECO101', title: 'Principles of Economics I' }, topic: null, history: [],
+  topics: [{ item_id: ITEM, number: 3, title: 'Demand' }, { item_id: ITEM2, number: 5, title: 'Supply' }],
   passages: [{ item_id: ITEM, ordinal: 2, topic_number: 3, topic_title: 'Demand', heading: '3.2 Shifts in demand',
     body: 'Income and tastes shift the whole demand curve. A rise in income moves demand for normal goods to the right, '
       + 'while a change in tastes can move it either way at every price.' },
@@ -413,6 +414,7 @@ test('the page’s chat: the course from the slug, the chat and the search from 
   const body = await response.json()
   assert.equal(body.status, 'answered')
   assert.equal(body.chatId, CHAT)
+  assert.equal(body.kind, 'answer')
   assert.deepEqual(body.sources, [{ itemId: ITEM, topicNumber: 3, lesson: '3.2' }])
   assert.doesNotMatch(JSON.stringify(body), new RegExp([USER, SESSION, REPLY, COURSE, REQUEST].join('|')),
     'only the chat and the topic it came from reach the browser')
@@ -421,12 +423,14 @@ test('the page’s chat: the course from the slug, the chat and the search from 
   assert.deepEqual(f.calls[0].args, { p_session_id: SESSION, p_request_id: REQUEST, p_course_id: COURSE, p_chat_id: null,
     p_item_id: null, p_query: 'What shifts the demand curve?', p_generate: true })
   assert.match(f.calls[1].user, /<passage id="N1" topic="Demand" heading="3\.2 Shifts in demand">/)
+  assert.match(f.calls[1].user, /\n<topics>\nT3: Demand\nT5: Supply\n<\/topics>\n/)
   const finish = f.calls[2].args
   assert.deepEqual(Object.keys(finish).sort(), ['p_action', 'p_message', 'p_mode', 'p_outcome', 'p_prompt_version',
     'p_reply', 'p_reply_id', 'p_sources', 'p_usage', 'p_user_id'])
   assert.deepEqual([finish.p_user_id, finish.p_reply_id, finish.p_outcome, finish.p_message, finish.p_action, finish.p_mode,
-    finish.p_prompt_version], [USER, REPLY, 'answered', 'What shifts the demand curve?', null, null, 'course-chat-v1'])
-  assert.deepEqual(Object.keys(finish.p_reply).sort(), ['check', 'in_notes', 'memory_trick', 'text', 'verdict'])
+    finish.p_prompt_version], [USER, REPLY, 'answered', 'What shifts the demand curve?', null, null, 'course-chat-v2'])
+  assert.deepEqual(Object.keys(finish.p_reply).sort(), ['check', 'in_notes', 'kind', 'memory_trick', 'text', 'verdict'])
+  assert.deepEqual([finish.p_reply.kind, finish.p_reply.in_notes], ['answer', true])
   assert.deepEqual(finish.p_sources, [{ kind: 'guide', item_id: ITEM, ordinal: 2, topic_number: 3, lesson: '3.2' }])
   assert.equal(typeof finish.p_usage.inputTokens, 'number')
 }))
@@ -448,6 +452,19 @@ test('the page’s chat: a starter names its topic; flashcards are kept as a set
     topicItemId: ITEM, mode: 'reading' })
   assert.equal(explain.status, 200)
   assert.deepEqual([f.calls.at(-1).args.p_action, f.calls.at(-1).args.p_mode], ['explain-topic', 'reading'])
+  // A clarifying question is saved with the topics it offers, as item ids, and what tapping one asks.
+  f.calls.length = 0
+  f.state.script = { chat: 'clarify' }
+  f.state.replies.begin_campus_bot_course_chat = courseStarted({ passages: [] })
+  const clarify = await f.post({ ...COURSE_CHAT, message: 'Explain to me' })
+  assert.deepEqual(await clarify.json(), { status: 'answered', chatId: CHAT, kind: 'clarify',
+    text: 'Which topic would you like me to explain?', verdict: 'none', check: null, memoryTrick: null, sources: [],
+    topics: [ITEM, ITEM2], topicAction: 'explain-topic' })
+  assert.deepEqual([f.calls[0].args.p_item_id, f.calls[0].args.p_query], [null, ''], 'a follow-up searches nothing')
+  assert.deepEqual(f.calls.at(-1).args.p_reply, { text: 'Which topic would you like me to explain?', kind: 'clarify',
+    in_notes: false, verdict: 'none', check: null, memory_trick: null, topics: [ITEM, ITEM2], topic_action: 'explain-topic' })
+  assert.deepEqual(f.calls.at(-1).args.p_sources, [])
+  f.state.script = {}
   // A topic request the database answers with no passages is never sent.
   f.calls.length = 0
   f.state.replies.begin_campus_bot_course_chat = courseStarted({ topic: { item_id: ITEM, number: 3, title: 'Demand' },
@@ -473,6 +490,12 @@ test('the page’s chat: what stops a message has its own status, and the body c
     assert.equal((await f.post({ ...COURSE_CHAT, ...extra })).status, 400, JSON.stringify(extra))
   }
   assert.deepEqual(f.calls, [])
+  // An answer from a database without the study guide's topics is not trusted: the migration comes first.
+  f.calls.length = 0
+  const { topics: _topics, ...older } = courseStarted()
+  f.state.replies = { begin_campus_bot_course_chat: older }
+  assert.equal((await f.post(COURSE_CHAT)).status, 503)
+  assert.equal(f.calls.some(call => call.name === 'provider'), false)
   // The database's reservation must outlast the call; a shorter one is never trusted.
   f.state.replies = { begin_campus_bot_course_chat: courseStarted({ reservation_seconds: 30 }) }
   assert.equal((await f.post(COURSE_CHAT)).status, 503)

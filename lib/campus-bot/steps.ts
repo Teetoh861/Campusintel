@@ -24,4 +24,4 @@ export const CAMPUS_BOT_PROMPT_VERSION = 'explain-ask-v1'
 
 /** The Campus Bot page's prompt and reply shape (lib/campus-bot/course-chat-prompt.ts), saved with every reply it
  *  writes. Bumped whenever either changes. */
-export const COURSE_CHAT_PROMPT_VERSION = 'course-chat-v1'
+export const COURSE_CHAT_PROMPT_VERSION = 'course-chat-v2'

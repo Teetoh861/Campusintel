@@ -8,7 +8,7 @@ import { redirectForStudentState } from '@/components/student/result-state'
 import { AI_PRACTICE_LIMITS } from '@/lib/ai-practice/contract'
 import { noteWords } from '@/lib/ai-practice/topic-source'
 import { getStudentSessionContext } from '@/lib/auth/student-state'
-import { COURSE_CHAT_ACTIONS } from '@/lib/campus-bot/contract'
+import { COURSE_CHAT_ACTIONS, COURSE_REPLY_KINDS, COURSE_TOPIC_ACTIONS } from '@/lib/campus-bot/contract'
 import { readCampusBotFeatures } from '@/lib/campus-bot/features'
 import { readCampusBotPageOpen } from '@/lib/campus-bot/page-switch'
 import { sharedEnv } from '@/lib/campus-bot/service'
@@ -33,7 +33,12 @@ const list = z.object({
 }).strict()
 const source = z.object({ kind: z.literal('guide'), item_id: uuid, ordinal: z.number().int().min(0),
   topic_number: z.number().int().positive(), lesson: z.string().nullable(), linked: z.boolean() }).strict()
+// A saved reply: with its kind (from 14 December 2026; a clarifying question also with the topics it offers and what
+// tapping one asks), as it was saved before, or flashcards.
 const reply = z.union([
+  z.object({ kind: z.enum(COURSE_REPLY_KINDS), in_notes: z.boolean(), verdict: z.enum(['correct', 'not-quite', 'none']),
+    check: z.string().nullable(), memory_trick: z.string().nullable(), topics: z.array(uuid).max(3).optional(),
+    topic_action: z.enum(COURSE_TOPIC_ACTIONS).optional() }).strict(),
   z.object({ in_notes: z.boolean(), verdict: z.enum(['correct', 'not-quite', 'none']), check: z.string().nullable(),
     memory_trick: z.string().nullable() }).strict(),
   z.object({ cards: z.array(z.object({ term: z.string().min(1), meaning: z.string().min(1) }).strict()).min(1) }).strict(),
@@ -105,7 +110,10 @@ export async function readSavedChat(session: CampusBotSession, chatId: string):
       ...(message.action ? { action: message.action } : {}) }
     const kept = message.reply
     if (kept !== null && 'cards' in kept) return { id, role: 'bot', text: '', cards: kept.cards }
-    return { id, role: 'bot', text: message.text, inNotes: kept?.in_notes ?? true, verdict: kept?.verdict ?? 'none',
+    return { id, role: 'bot', text: message.text,
+      ...(kept !== null && 'kind' in kept ? { kind: kept.kind, topics: kept.topics ?? [],
+        topicAction: kept.topic_action ?? null } : {}),
+      inNotes: kept?.in_notes ?? true, verdict: kept?.verdict ?? 'none',
       check: kept?.check ?? null, memoryTrick: kept?.memory_trick ?? null,
       sources: message.sources.map(row => ({ itemId: row.item_id, topicNumber: row.topic_number, lesson: row.lesson,
         linked: row.linked })) }

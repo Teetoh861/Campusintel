@@ -84,6 +84,9 @@ test('the page’s lines, word for word (study guide wording, decision D1)', () 
   assert.equal(page.flashcardsTurn('Depreciation'), 'Make flashcards for Depreciation')
   assert.equal(page.source('ACC101'), 'From the ACC101 study guide · ')
   assert.equal(page.notCovered('ACC101'), 'This isn’t covered in your ACC101 study guide.')
+  // Owner decisions of 14 December 2026: the one label a reply carries, and the button under pushback.
+  assert.equal(page.beyondGuide, 'Beyond your study guide. Check with your lecturer before using this in an exam.')
+  assert.equal(page.openLesson, 'Open the lesson')
   assert.equal(page.chatFull, 'This chat is full.')
   assert.deepEqual([page.courseFull('ACC101', 50), page.courseFullLine], ['You’ve reached 50 chats for ACC101.',
     'Delete a chat to start a new one.'])
@@ -153,6 +156,90 @@ test('a chat’s turns: bubbles and cards, bold words, the memory trick, the Qui
   assert.doesNotMatch(html, /pill|badge/, 'no pills or badges')
   assert.match(html, /<p class="sr-only">You<\/p>/)
 }))
+
+test('each kind of reply: only one from beyond the study guide has a label, and only an answer or pushback a source line', async () => withMocks({}, async () => {
+  const { ChatTurns } = require('./ChatTurns.tsx')
+  const cited = [{ itemId: ITEM, topicNumber: 3, lesson: '3.2', linked: true }]
+  const reply = (kind, text, extra = {}) => ({ id: kind, role: 'bot', kind, text, inNotes: kind === 'answer' || kind === 'pushback',
+    verdict: 'none', check: null, memoryTrick: null, sources: [], topics: [], topicAction: null, ...extra })
+  const turns = [
+    { id: 's1', role: 'student', text: 'Explain to me' },
+    reply('clarify', 'Which topic would you like me to explain?', { topics: [ITEM], topicAction: 'explain-topic' }),
+    { id: 's2', role: 'student', text: 'What is a suspense account?' },
+    reply('beyond', 'In general, it holds a difference until it is found.'),
+    { id: 's3', role: 'student', text: 'I don’t think this is correct' },
+    reply('pushback', 'Your study guide says a ledger holds every account.', { sources: cited }),
+    { id: 's4', role: 'student', text: 'Who won the match?' },
+    reply('redirect', 'I can help with ACC101, so tell me what you would like to go over.'),
+    { id: 's5', role: 'student', text: 'What is a ledger?' },
+    reply('answer', 'The book of accounts.', { sources: cited, check: 'What does it hold?' }),
+  ]
+  const html = renderToStaticMarkup(h(ChatTurns, { turns, code: 'ACC101', slug: ACC }))
+  assert.equal(text(html), 'You Explain to me Campus Bot Which topic would you like me to explain? '
+    + 'You What is a suspense account? Campus Bot Beyond your study guide. Check with your lecturer before using this in an '
+    + 'exam. In general, it holds a difference until it is found. You I don’t think this is correct Campus Bot Your study '
+    + 'guide says a ledger holds every account. From the ACC101 study guide · Lesson 3.2 You Who won the match? Campus Bot '
+    + 'I can help with ACC101, so tell me what you would like to go over. You What is a ledger? Campus Bot The book of accounts. From '
+    + 'the ACC101 study guide · Lesson 3.2 Quick check What does it hold?')
+  assert.match(html, /<p class="campus-bot-outside">Beyond your study guide\./, 'the label is a plain line, as before')
+  assert.doesNotMatch(html, /isn’t covered/, 'no reply with a kind says it is not covered')
+  const leaked = renderToStaticMarkup(h(ChatTurns, { turns: [reply('beyond', 'In general.', { sources: cited })],
+    code: 'ACC101', slug: ACC }))
+  assert.doesNotMatch(text(leaked), /From the ACC101 study guide/, 'never a source line on a reply from beyond it')
+}))
+
+test('the buttons under each kind: its topics after a clarifying question, the lesson after pushback, none after beyond or a redirect', async () => withMocks({}, async () => {
+  const { ChatThread } = require('./ChatThread.tsx')
+  const asked = { id: 'saved-1', role: 'student', text: 'Explain to me', topicItemId: null }
+  const reply = extra => ({ id: 'saved-2', role: 'bot', text: 'Which topic do you mean?', inNotes: false, verdict: 'none',
+    check: null, memoryTrick: null, sources: [], topics: [], topicAction: null, ...extra })
+  const render = last => renderToStaticMarkup(h(ChatThread, { courseSlug: ACC, code: 'ACC101', chatId: CHAT, revision: 2,
+    saved: [asked, last], topics: TOPICS, quizOn: true, closed: null, ...HREFS }))
+  const clarify = render(reply({ kind: 'clarify', topics: [ITEM2, ITEM], topicAction: 'explain-topic' }))
+  assert.deepEqual(buttons(clarify), ['Topic 4 · Trial balance', 'Topic 3 · The ledger', 'Send'],
+    'in the order Campus Bot offers them, as the topic list shows them')
+  assert.match(clarify, /<ul class="campus-bot-topics" aria-label="Choose a topic"><li><button type="button" class="campus-bot-topic student-focus-control">/)
+  assert.deepEqual(buttons(render(reply({ kind: 'clarify', topics: [ITEM2], topicAction: 'flashcards' }))),
+    ['Topic 3 · The ledger', 'Send'], 'flashcards: only topics with enough text, every one when Campus Bot named none')
+  assert.deepEqual(buttons(render(reply({ kind: 'clarify', topics: [] }))), ['Send'])
+  const lesson = [{ itemId: ITEM, topicNumber: 3, lesson: '3.2', linked: true }]
+  const pushback = render(reply({ kind: 'pushback', inNotes: true, text: 'Your study guide says a ledger holds accounts.',
+    sources: lesson }))
+  assert.deepEqual(buttons(pushback), ['Send'])
+  assert.deepEqual(links(pushback), [[`/courses/${ACC}/notes/3#lesson-3-2`, '3.2'],
+    [`/courses/${ACC}/notes/3#lesson-3-2`, 'Open the lesson']])
+  assert.deepEqual(links(render(reply({ kind: 'pushback', inNotes: true, sources: [{ ...lesson[0], lesson: null }] })))
+    .map(([, name]) => name), ['3'], 'no lesson cited: no Open the lesson')
+  for (const kind of ['beyond', 'redirect']) {
+    const html = render(reply({ kind, text: 'In general, a journal comes first.' }))
+    assert.deepEqual([buttons(html), links(html)], [['Send'], []], kind)
+  }
+  assert.deepEqual(buttons(render(reply({ kind: 'answer', inNotes: true, text: 'The book of accounts.', sources: lesson }))),
+    ['Explain again', 'Make flashcards', 'Quiz me on this topic', 'Send'], 'an answer keeps the usual buttons')
+}))
+
+test('the topic a quiz was started on goes once, with the next message typed in that chat, within the hour', () => {
+  const { QUIZ_TOPIC_MS, rememberQuizTopic, takeQuizTopic } = require('./quiz-topic.ts')
+  const kept = new Map()
+  const store = { getItem: key => kept.get(key) ?? null, setItem: (key, value) => kept.set(key, value),
+    removeItem: key => kept.delete(key) }
+  rememberQuizTopic(ACC, CHAT, ITEM, store, 1_000)
+  assert.deepEqual([...kept.keys()], [`campus-bot-quiz-topic:${ACC}:${CHAT}`])
+  assert.equal(takeQuizTopic(ACC, null, TOPICS, store, 2_000), null, 'another chat’s topic is not this one’s')
+  assert.equal(takeQuizTopic(ACC, CHAT, TOPICS, store, 2_000), ITEM)
+  assert.equal(takeQuizTopic(ACC, CHAT, TOPICS, store, 3_000), null, 'once')
+  rememberQuizTopic(ACC, null, ITEM, store, 1_000)
+  assert.equal(takeQuizTopic(ACC, null, TOPICS, store, 1_000 + QUIZ_TOPIC_MS + 1), null, 'older than an hour')
+  assert.equal(kept.size, 0, 'read once, then gone')
+  rememberQuizTopic(ACC, CHAT, '91000000-0000-4000-8000-000000000099', store, 1_000)
+  assert.equal(takeQuizTopic(ACC, CHAT, TOPICS, store, 2_000), null, 'a topic no longer in the guide')
+  kept.set(`campus-bot-quiz-topic:${ACC}:${CHAT}`, 'not json')
+  assert.equal(takeQuizTopic(ACC, CHAT, TOPICS, store, 2_000), null)
+  const refusing = { getItem() { throw new Error('denied') }, setItem() { throw new Error('denied') }, removeItem() {} }
+  assert.doesNotThrow(() => rememberQuizTopic(ACC, CHAT, ITEM, refusing))
+  assert.equal(takeQuizTopic(ACC, CHAT, TOPICS, refusing), null)
+  assert.equal(QUIZ_TOPIC_MS, 3_600_000)
+})
 
 test('a new chat: the starters, each topic list, and the message box', async () => withMocks({}, async () => {
   const { ChatThread } = require('./ChatThread.tsx')
@@ -368,6 +455,39 @@ test('a saved chat as the page shows it: turns in order, flashcards as a set, so
     assert.equal(await readSavedChat({ client, user: { id: USER } }, CHAT), null)
     state.rpc.get_my_campus_bot_chat = { state: 'ok', chat: {}, messages: [] }
     assert.equal(await readSavedChat({ client, user: { id: USER } }, CHAT), 'unavailable')
+  })
+})
+
+test('a saved reply with its kind: the kind, the topics it offers and what they ask; one saved before keeps its shape', async () => {
+  const bot = (seq, text, reply, sources = []) => ({ seq, role: 'bot', text, reply, action: null, topic_item_id: null, sources,
+    created_at: '2026-12-15T10:00:00Z' })
+  const kinded = { kind: 'clarify', in_notes: false, verdict: 'none', check: null, memory_trick: null, topics: [ITEM2, ITEM],
+    topic_action: 'explain-topic' }
+  const state = { rpc: { get_my_campus_bot_chat: { state: 'ok',
+    chat: { id: CHAT, course_id: COURSE, title: 'Explain to me', message_count: 4, last_message_at: '2026-12-15T10:00:00Z' },
+    messages: [
+      { seq: 1, role: 'student', text: 'Explain to me', reply: null, action: null, topic_item_id: null, sources: [],
+        created_at: '2026-12-15T09:59:00Z' },
+      bot(2, 'Which topic do you mean?', kinded),
+      { seq: 3, role: 'student', text: 'I don’t think so', reply: null, action: null, topic_item_id: ITEM, sources: [],
+        created_at: '2026-12-15T09:59:30Z' },
+      bot(4, 'Your study guide says a ledger holds accounts.', { kind: 'pushback', in_notes: true, verdict: 'none',
+        check: null, memory_trick: null }, [{ kind: 'guide', item_id: ITEM, ordinal: 2, topic_number: 3, lesson: '3.2',
+        linked: true }])] } } }
+  const { mocks, client } = loadMocks(state)
+  await withMocks(mocks, async () => {
+    const { readSavedChat } = require('./load.ts')
+    const saved = await readSavedChat({ client, user: { id: USER } }, CHAT)
+    assert.deepEqual(saved.turns[1], { id: 'saved-2', role: 'bot', text: 'Which topic do you mean?', kind: 'clarify',
+      topics: [ITEM2, ITEM], topicAction: 'explain-topic', inNotes: false, verdict: 'none', check: null, memoryTrick: null,
+      sources: [] })
+    assert.deepEqual(saved.turns[3], { id: 'saved-4', role: 'bot', text: 'Your study guide says a ledger holds accounts.',
+      kind: 'pushback', topics: [], topicAction: null, inNotes: true, verdict: 'none', check: null, memoryTrick: null,
+      sources: [{ itemId: ITEM, topicNumber: 3, lesson: '3.2', linked: true }] })
+    for (const wrong of [{ kind: 'joke' }, { topics: ['T3'] }, { topic_action: 'quiz' }, { sources: [] }]) {
+      state.rpc.get_my_campus_bot_chat.messages[1] = bot(2, 'Which topic do you mean?', { ...kinded, ...wrong })
+      assert.equal(await readSavedChat({ client, user: { id: USER } }, CHAT), 'unavailable', JSON.stringify(wrong))
+    }
   })
 })
 

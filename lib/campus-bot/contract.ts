@@ -34,6 +34,16 @@ export type CourseChatAction = z.infer<typeof courseChatAction>
 /** Whether the student is reading or practising, when the page knows it. */
 export const courseChatMode = z.enum(['reading', 'practising'])
 export type CourseChatMode = z.infer<typeof courseChatMode>
+/** What a course chat reply is (owner decisions of 14 December 2026), as the server settled it: an answer from the study
+ *  guide; a clarifying question, which may offer up to three study guide topics; pushback, when the student says a reply
+ *  is wrong; an answer from beyond the study guide; or a redirect to the course. */
+export const COURSE_REPLY_KINDS = ['answer', 'clarify', 'pushback', 'beyond', 'redirect'] as const
+export const courseReplyKind = z.enum(COURSE_REPLY_KINDS)
+export type CourseReplyKind = z.infer<typeof courseReplyKind>
+/** What tapping a topic a clarifying question offers asks: Explain a topic simply, or Make flashcards. */
+export const COURSE_TOPIC_ACTIONS = ['explain-topic', 'flashcards'] as const
+export const courseTopicAction = z.enum(COURSE_TOPIC_ACTIONS)
+export type CourseTopicAction = z.infer<typeof courseTopicAction>
 /** The saved-chat caps (owner decision D5): messages of both sides per chat, chats per course, messages per student. */
 export const COURSE_CHAT_CAPS = { chatMessages: 100, courseChats: 50, savedMessages: 5_000 } as const
 
@@ -57,8 +67,9 @@ export const campusBotCommandSchema = z.discriminatedUnion('operation', [
     message: z.string().max(CHAT_LIMITS.messageChars).refine(value => value.trim().length > 0),
     history: z.array(chatTurn).max(CHAT_LIMITS.plusTurns), action: chatAction.optional() }).strict(),
   // The Campus Bot page: the course, the chat being continued (null: a new one), a fresh id for this message, the
-  // message as the student's turn shows it, and the topic a starter or a reply's button names. The chat so far is read
-  // from the database, never sent. A button's words are its turn; the server decides what it asks.
+  // message as the student's turn shows it, and the topic a starter or a reply's button names. With a typed message,
+  // the topic is the one this tab last started a quiz on: the server uses it only for a follow-up ("explain it"). The
+  // chat so far is read from the database, never sent. A button's words are its turn; the server decides what it asks.
   z.object({ operation: z.literal('course-chat'), courseSlug, chatId: uuid.nullable(), requestId: uuid,
     message: z.string().max(CHAT_LIMITS.messageChars).refine(value => value.trim().length > 0),
     topicItemId: uuid.optional(), action: courseChatAction.optional(), mode: courseChatMode.optional() }).strict(),
@@ -121,11 +132,15 @@ export const guideSource = z.object({ itemId: uuid, topicNumber: z.number().int(
 export type GuideSource = z.infer<typeof guideSource>
 
 export const courseChatResultSchema = z.discriminatedUnion('status', [
-  // A reply, saved in its chat (a new chat's id is the server's), with the study guide passages it drew on.
-  z.object({ status: z.literal('answered'), chatId: uuid, text: replyText, inNotes: z.boolean(), verdict: chatVerdict,
+  // A reply, saved in its chat (a new chat's id is the server's): its kind, as the server settled it, and the study
+  // guide passages it drew on. Only an answer marks, asks a check question or has a memory trick; only a clarifying
+  // question offers topics (study guide topics of this course, up to three) and says what tapping one asks.
+  z.object({ status: z.literal('answered'), chatId: uuid, kind: courseReplyKind, text: replyText, verdict: chatVerdict,
     check: checkText.nullable(), memoryTrick: z.string().min(1).max(CHAT_LIMITS.memoryTrickChars).nullable(),
-    sources: z.array(guideSource).max(3) }).strict(),
-  z.object({ status: z.literal('flashcards'), chatId: uuid, cards: flashcardsSchema }).strict(),
+    sources: z.array(guideSource).max(3), topics: z.array(uuid).max(3), topicAction: courseTopicAction.nullable() })
+    .strict(),
+  // Flashcards, with the study guide topic they were made from.
+  z.object({ status: z.literal('flashcards'), chatId: uuid, topicItemId: uuid, cards: flashcardsSchema }).strict(),
   // This message was already answered: it is saved in its chat, which the page reads again.
   z.object({ status: z.literal('saved'), chatId: uuid }).strict(),
   // The chat was deleted (here or in another tab), or a cap is reached: nothing was sent or charged.

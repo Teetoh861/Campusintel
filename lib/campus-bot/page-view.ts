@@ -3,7 +3,8 @@
 // the server pages and the chat in the browser.
 import { isLeadIn } from './reply-text'
 import { COURSE_CHAT_CAPS } from './contract'
-import type { CampusBotNoticeKind, ChatVerdict, CourseChatAction, CourseChatMode, Flashcard } from './contract'
+import type { CampusBotNoticeKind, ChatVerdict, CourseChatAction, CourseChatMode, CourseReplyKind, CourseTopicAction,
+  Flashcard } from './contract'
 
 export type KeepPeriod = '12-months' | '6-months' | '90-days'
 export type ChatRow = { id: string; title: string; lastMessageAt: string }
@@ -20,11 +21,14 @@ export type CampusBotList = { current: CourseFolder[]; earlier: CourseFolder[]; 
  *  topic can still be opened there. */
 export type PageSource = { itemId: string; topicNumber: number; lesson: string | null; linked: boolean }
 /** A turn of a chat. A student's turn from a starter or a reply's button names what it asked and of which topic. A
- *  Campus Bot turn carries how it marked the answer before it, its check question, a memory trick and its sources;
- *  flashcards are a Campus Bot turn of their own, with the cards and no text. Never the check question's answer. */
+ *  Campus Bot turn carries its kind (none for a reply saved before 14 December 2026, which shows as it did), how it
+ *  marked the answer before it, its check question, a memory trick and its sources; a clarifying question the topics it
+ *  offers and what tapping one asks. Flashcards are a Campus Bot turn of their own, with the cards and no text. Never
+ *  the check question's answer. */
 export type PageTurn = { id: string; role: 'student' | 'bot'; text: string; action?: CourseChatAction
-  topicItemId?: string | null; inNotes?: boolean; verdict?: ChatVerdict; check?: string | null
-  memoryTrick?: string | null; cards?: ReadonlyArray<Flashcard>; sources?: ReadonlyArray<PageSource> }
+  topicItemId?: string | null; kind?: CourseReplyKind; inNotes?: boolean; verdict?: ChatVerdict; check?: string | null
+  memoryTrick?: string | null; cards?: ReadonlyArray<Flashcard>; sources?: ReadonlyArray<PageSource>
+  topics?: ReadonlyArray<string>; topicAction?: CourseTopicAction | null }
 /** A study guide topic, by its place in the guide; `practice` when it has enough text for flashcards and a quiz. */
 export type GuideTopic = { itemId: string; number: number; title: string; practice: boolean }
 /** A message on its way: what the student's turn shows, and what it asks. */
@@ -60,12 +64,15 @@ export type PageOffer = 'explain-again' | 'flashcards' | 'quiz'
 /** The buttons under Campus Bot's newest turn, and the topic they act on: the reply's first source (a reply not
  *  covered by the study guide has none, so offers Explain again alone), or the topic the flashcards were made for.
  *  None under a student's turn, none the topic cannot offer, and none while something is being written or a notice
- *  shows (`busy`). A reply that only introduces its Quick check offers no Explain again. */
+ *  shows (`busy`). A reply that only introduces its Quick check offers no Explain again. Only an answer has them: a
+ *  clarifying question offers topics (topicChoices), pushback its lesson (lessonToOpen), and a reply from beyond the
+ *  study guide or a redirect nothing (owner decisions of 14 December 2026). */
 export function pageOffers(turns: ReadonlyArray<PageTurn>, topics: ReadonlyArray<GuideTopic> | null, quiz: boolean,
   busy = false): { offers: PageOffer[]; topicItemId: string | null } {
   const none = { offers: [], topicItemId: null }
   const latest = turns.at(-1)
   if (busy || latest === undefined || latest.role !== 'bot') return none
+  if (latest.kind !== undefined && latest.kind !== 'answer') return none
   const practice = (itemId: string | null | undefined) => itemId != null
     && topics !== null && topics.some(topic => topic.itemId === itemId && topic.practice)
   if (latest.cards) {
@@ -76,6 +83,30 @@ export function pageOffers(turns: ReadonlyArray<PageTurn>, topics: ReadonlyArray
   const offers: PageOffer[] = isLeadIn(latest.text) ? [] : ['explain-again']
   if (latest.inNotes !== false && practice(topicItemId)) offers.push('flashcards', ...(quiz ? ['quiz' as const] : []))
   return { offers, topicItemId }
+}
+
+/** The topics under a clarifying question, as the study guide lists them, and what tapping one asks: Explain a topic
+ *  simply, or Make flashcards (only topics with enough text for them). Flashcards asked for with no topic Campus Bot
+ *  could name offer every topic they can be made from (owner decision D3). Null when there are none to offer, under any
+ *  other turn, and while something is being written or a notice shows (`busy`). */
+export function topicChoices(turns: ReadonlyArray<PageTurn>, topics: ReadonlyArray<GuideTopic> | null, busy = false):
+  { action: CourseTopicAction; topics: GuideTopic[] } | null {
+  const latest = turns.at(-1)
+  if (busy || topics === null || latest === undefined || latest.role !== 'bot' || latest.kind !== 'clarify') return null
+  const action = latest.topicAction ?? 'explain-topic'
+  const usable = (topic: GuideTopic) => action === 'explain-topic' || topic.practice
+  const named = (latest.topics ?? []).flatMap(itemId => topics.filter(topic => topic.itemId === itemId && usable(topic)))
+  const listed = named.length > 0 ? named : action === 'flashcards' ? topics.filter(topic => topic.practice) : []
+  return listed.length > 0 ? { action, topics: listed } : null
+}
+
+/** Where "Open the lesson" under pushback goes: the first lesson the reply cites, while its topic is in the guide. Null
+ *  under any other turn, when it cites no lesson, and while something is being written or a notice shows (`busy`). */
+export function lessonToOpen(turns: ReadonlyArray<PageTurn>, slug: string, busy = false): string | null {
+  const latest = turns.at(-1)
+  if (busy || latest === undefined || latest.role !== 'bot' || latest.kind !== 'pushback') return null
+  const source = latest.sources?.find(cited => cited.lesson !== null && cited.linked)
+  return source === undefined ? null : sourceLine(slug, [source]).parts[0]?.href ?? null
 }
 
 /** A source line's parts after "From the ACC101 study guide · ": "Lesson 5.3", "Lessons 5.3 and 6.1", "Topic 5",
