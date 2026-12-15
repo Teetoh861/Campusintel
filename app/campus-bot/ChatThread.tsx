@@ -1,10 +1,12 @@
 // app/campus-bot/ChatThread.tsx — A Campus Bot page chat in the browser: its turns, the starters of a new chat, the
-// buttons under Campus Bot's newest turn, and the message box. Each message carries an id of its own, so trying again
-// after a lost answer repeats the same message; the chat so far is read on the server, never sent. A new chat takes its
-// own address with its first reply; an open chat beside the list refreshes the list. A newer saved chat from the server
-// (a reply an earlier try saved, or another tab) replaces what is shown while nothing is on its way.
+// buttons under Campus Bot's newest turn (or the topics a clarifying question offers, or the lesson pushback cites),
+// and the message box. Each message carries an id of its own, so trying again after a lost answer repeats the same
+// message; the chat so far is read on the server, never sent. A new chat takes its own address with its first reply; an
+// open chat beside the list refreshes the list. A newer saved chat from the server (a reply an earlier try saved, or
+// another tab) replaces what is shown while nothing is on its way.
 'use client'
 
+import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { btnGhost } from '@/components/chrome/ui'
@@ -13,15 +15,16 @@ import { studentAction } from '@/components/student/ui'
 import { topicSetPath } from '@/lib/ai-practice/topic-contract'
 import { sendCourseChatMessage } from '@/lib/campus-bot/client'
 import { CAMPUS_BOT_COPY } from '@/lib/campus-bot/copy'
-import { awaitsAnswer, chatPath, pageOffers } from '@/lib/campus-bot/page-view'
+import { awaitsAnswer, chatPath, lessonToOpen, pageOffers, topicChoices } from '@/lib/campus-bot/page-view'
 import { DEFAULT_DEPS as DEFAULT_QUIZ_DEPS, runQuiz } from '../courses/[slug]/notes/QuizMe'
 import { ChatTurns } from './ChatTurns'
 import { ClosedNotice } from './ClosedNotice'
 import { Composer } from './Composer'
+import { rememberQuizTopic, takeQuizTopic } from './quiz-topic'
 import { Starters } from './TopicPicker'
 import type { QuizDeps, QuizView } from '../courses/[slug]/notes/QuizMe'
 import type { Starter } from './TopicPicker'
-import type { CampusBotProblem, CourseChatResult } from '@/lib/campus-bot/contract'
+import type { CampusBotProblem, CourseChatResult, CourseTopicAction } from '@/lib/campus-bot/contract'
 import type { ChatClosed, GuideTopic, PageMessage, PageOffer, PageTurn } from '@/lib/campus-bot/page-view'
 import type { ReactElement } from 'react'
 
@@ -112,10 +115,15 @@ export function ChatThread({ courseSlug, code, chatId, revision, saved, topics, 
       if (result.status === 'answered' || result.status === 'flashcards') {
         const id = `${message.requestId}-reply`
         const reply: PageTurn = result.status === 'flashcards' ? { id, role: 'bot', text: '', cards: result.cards }
-          : { id, role: 'bot', text: result.text, inNotes: result.inNotes, verdict: result.verdict, check: result.check,
-            memoryTrick: result.memoryTrick, sources: result.sources.map(source => ({ ...source, linked: true })) }
+          : { id, role: 'bot', text: result.text, kind: result.kind,
+            inNotes: result.kind === 'answer' || result.kind === 'pushback', verdict: result.verdict, check: result.check,
+            memoryTrick: result.memoryTrick, sources: result.sources.map(source => ({ ...source, linked: true })),
+            topics: result.topics, topicAction: result.topicAction }
         setPending(null)
-        setView(current => ({ revision: current.revision + 2, turns: [...current.turns, reply] }))
+        // Flashcards asked for in words name their topic once made, as a starter's do.
+        const asked = (turn: PageTurn): PageTurn => result.status === 'flashcards' && turn.id === message.requestId
+          ? { ...turn, action: 'flashcards', topicItemId: result.topicItemId } : turn
+        setView(current => ({ revision: current.revision + 2, turns: [...current.turns.map(asked), reply] }))
         settle(result.chatId, false)
         field.current?.focus()
       } else if (result.status === 'saved') {
@@ -148,6 +156,8 @@ export function ChatThread({ courseSlug, code, chatId, revision, saved, topics, 
       quizPending.current)
     if (result === null) return
     if (result.status === 'ready') {
+      // Back in this chat, a message that follows on ("explain it") is about the topic just quizzed.
+      rememberQuizTopic(courseSlug, chatId, itemId)
       router.push(`${topicSetPath(courseSlug, result.setId)}?chat=${chatId ?? 'new'}`)
       return
     }
@@ -160,6 +170,9 @@ export function ChatThread({ courseSlug, code, chatId, revision, saved, topics, 
       ? { message: page.explainTopicTurn(topic.title), action: 'explain-topic', topicItemId: topic.itemId, mode: 'reading' }
       : { message: page.flashcardsTurn(topic.title), action: 'flashcards', topicItemId: topic.itemId })
   }
+  // A topic a clarifying question offers asks what a starter for it asks.
+  const pickTopic = (action: CourseTopicAction, topic: GuideTopic) =>
+    pickStarter(action === 'flashcards' ? 'flashcards' : 'explain', topic)
   const pickOffer = (offer: PageOffer, topicItemId: string | null) => {
     if (offer === 'quiz') { if (topicItemId !== null) void startQuiz(topicItemId); return }
     if (offer === 'flashcards') {
@@ -177,13 +190,17 @@ export function ChatThread({ courseSlug, code, chatId, revision, saved, topics, 
     const message = draft.trim()
     if (message === '' || busy || stopped) return
     setDraft('')
-    ask({ message })
+    // The topic this tab last quizzed on from this chat goes once, with the next message typed.
+    const quizzed = takeQuizTopic(courseSlug, chatId, topics)
+    ask({ message, ...(quizzed !== null ? { topicItemId: quizzed } : {}) })
   }
   // Try again repeats the waiting message with its own id: a reply already saved comes back at no cost.
   const retry = pending === null ? undefined : () => { void deliver(pending) }
   const quizRetry = () => { if (quizTopic.current !== null) void startQuiz(quizTopic.current) }
-  const offered = pageOffers(view.turns, topics, quizOn && !quizOff,
-    busy || stopped || problem !== null || quiz.problem !== null)
+  const offersBusy = busy || stopped || problem !== null || quiz.problem !== null
+  const offered = pageOffers(view.turns, topics, quizOn && !quizOff, offersBusy)
+  const choices = topicChoices(view.turns, topics, offersBusy)
+  const lesson = lessonToOpen(view.turns, courseSlug, offersBusy)
   const flashcards = pending?.action === 'flashcards'
 
   return <div className="campus-bot-chat">
@@ -198,11 +215,19 @@ export function ChatThread({ courseSlug, code, chatId, revision, saved, topics, 
           : quiz.problem !== null ? <CampusBotStatus problem={quiz.problem} feature="quiz" signInHref={signInHref}
             reloadHref={reloadHref} onRetry={quizRetry} /> : null}
       </div>
-      {offered.offers.length > 0 ? <div className="campus-bot-offers">
+      {offered.offers.length > 0 || lesson !== null ? <div className="campus-bot-offers">
         {offered.offers.map(offer => <button key={offer} type="button"
           className={studentAction(btnGhost, 'bg-student-surface')} onClick={() => pickOffer(offer, offered.topicItemId)}>
           {OFFER_LABEL[offer]}</button>)}
+        {lesson !== null ? <Link href={lesson} prefetch={false} className={studentAction(btnGhost, 'bg-student-surface')}>
+          {page.openLesson}</Link> : null}
       </div> : null}
+      {choices !== null ? <ul className="campus-bot-topics" aria-label={page.chooseTopic}>
+        {choices.topics.map(topic => <li key={topic.itemId}>
+          <button type="button" className="campus-bot-topic student-focus-control"
+            onClick={() => pickTopic(choices.action, topic)}>{page.topicRow(topic.number, topic.title)}</button>
+        </li>)}
+      </ul> : null}
       {view.turns.length === 0 && !stopped && !busy && topics !== null ? <Starters topics={topics}
         quiz={quizOn && !quizOff} open={starter} onOpen={setStarter} onPick={pickStarter} /> : null}
     </div>
