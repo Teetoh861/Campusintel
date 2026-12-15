@@ -1,13 +1,17 @@
 // scripts/campus-bot/review-samples.test.cjs — The human review sheet: the real prompts over the database's sample,
 // one row per explanation and per scripted message, cells a spreadsheet never reads as formulas, the calculation check
-// on calculation courses, and a live run that stops before an estimated worst case would pass its cap.
+// on calculation courses, a live run that stops before an estimated worst case would pass its cap, and the Campus Bot
+// page's chat as the server answers it, each row with the kind of reply it expects.
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
 const fs = require('node:fs')
 const os = require('node:os')
 const path = require('node:path')
-const { run, cell, twoQuestions, wrongAnswer, MESSAGES, WRONG_ANSWER, FLASHCARDS_REQUEST } = require('./review-samples.cjs')
+const { run, cell, twoQuestions, wrongAnswer, MESSAGES, WRONG_ANSWER, FLASHCARDS_REQUEST, CHAT_VAGUE, CHAT_FLASHCARDS,
+  CHAT_PUSHBACK, BEYOND_QUESTIONS } = require('./review-samples.cjs')
 const { checkPending, readChatReply } = require('../../lib/campus-bot/ask.ts')
+const { courseChatNotes, courseChatPrompt, courseChatRequest, settleCourseReply } =
+  require('../../lib/campus-bot/course-chat.ts')
 const { readExplanation, readVerdict } = require('../../lib/campus-bot/explain.ts')
 const { readFlashcards } = require('../../lib/campus-bot/flashcards.ts')
 const { callCampusBotModel, fitNotesPrompt } = require('../../lib/campus-bot/model-call.ts')
@@ -21,6 +25,7 @@ const { estimateCostUsd } = require('../../lib/ai-practice/pricing.ts')
 
 const ENV = { NEXT_PUBLIC_SUPABASE_URL: 'http://127.0.0.1:57611', SUPABASE_SECRET_KEY: 'local-secret' }
 const ITEM = '11111111-1111-4111-8111-111111111111'
+const ITEM2 = '33333333-3333-4333-8333-333333333333'
 const STATUS = { settings: { writing_model: 'haiku', explain_check_model: 'sonnet' },
   models: { haiku: 'claude-haiku-5-5', sonnet: 'claude-sonnet-5-5' },
   caps: [{ step: 'chat', read: 14000, written: 800 }, { step: 'explain', read: 8000, written: 800 },
@@ -41,8 +46,36 @@ const FLASHCARD_ROWS = 2
 // The check-question flow on each topic: a quick check, its own answer, a wrong one, then Explain again.
 const FLOW = 4
 
+// The Campus Bot page's chat: the course's study guide topics, as admin_campus_bot_course_chat_sample lists them.
+const GUIDE = [{ item_id: ITEM, number: 5, title: 'Demand and Supply' }, { item_id: ITEM2, number: 6, title: 'Elasticity',
+  passages: [{ heading: '6.1 Price elasticity', body: 'Elasticity measures how far the quantity demanded responds to a '
+    + 'change in price. Demand is elastic when the response is large and inelastic when it is small.' }] }]
+
+/** As admin_campus_bot_course_chat_sample answers: each topic's passages, a topic's whole for "item_id" with the sticky
+ *  passages of other topics, and for a query the passages that share a word with it, after the sticky ones. */
+function chatSample(full, body, guide) {
+  const all = guide.flatMap(topic => (topic.item_id === ITEM ? full.topics[0].passages : topic.passages)
+    .map((passage, index) => ({ item_id: topic.item_id, ordinal: index + 1, topic_number: topic.number,
+      topic_title: topic.title, heading: passage.heading, body: passage.body })))
+  const stuck = sticky => sticky.slice(0, 3).flatMap(source => all.filter(passage => passage.item_id === source.item_id
+    && passage.ordinal === source.ordinal))
+  const words = text => new Set((text.toLowerCase().match(/[a-z]{4,}/g) ?? []))
+  return { course: { key: 'principles-economics-1', code: 'ECO101', title: 'Principles of Economics I' },
+    topics: guide.map(({ item_id, number, title }) => ({ item_id, number, title })),
+    messages: body.p_messages.map(message => {
+      if ('item_id' in message) {
+        return { passages: [...all.filter(passage => passage.item_id === message.item_id),
+          ...stuck(message.sticky.filter(source => source.item_id !== message.item_id))] }
+      }
+      const asked = words(message.query)
+      const kept = stuck(message.sticky)
+      return { passages: [...kept, ...all.filter(passage => !kept.includes(passage)
+        && [...words(`${passage.heading} ${passage.body}`)].some(word => asked.has(word)))] }
+    }) }
+}
+
 function harness(calculation, providerScript = {}, chatTransform = null, flashcardsTransform = null, topicPassages = null,
-  overrides = {}) {
+  overrides = {}, guide = GUIDE) {
   const requests = []
   const transport = async (url, init) => {
     const fn = new URL(url).pathname.replace('/rest/v1/rpc/', '')
@@ -52,11 +85,14 @@ function harness(calculation, providerScript = {}, chatTransform = null, flashca
     const full = sample(calculation)
     if (topicPassages !== null) full.topics[0].passages = topicPassages
     const reply = fn === 'admin_campus_bot_status' ? STATUS
-      : { ...full, questions: full.questions.slice(0, body.p_questions), topics: full.topics.slice(0, body.p_topics) }
+      : fn === 'admin_campus_bot_course_chat_sample' ? chatSample(full, body, guide)
+        : { ...full, questions: full.questions.slice(0, body.p_questions), topics: full.topics.slice(0, body.p_topics) }
     return new Response(JSON.stringify(reply), { status: 200 })
   }
   const calls = []
-  const fake = createFakeCampusBotProvider(() => providerScript)
+  // The review may tell the stand-in which kind a message expects; a test's own script comes first.
+  let reviewScript = () => ({})
+  const fake = createFakeCampusBotProvider(() => ({ ...reviewScript(), ...providerScript }))
   // A chat reply may be rewritten, as a model that breaks the rules would write it.
   const provider = { id: fake.id, model: fake.model, generate: async request => {
     calls.push(request)
@@ -67,17 +103,20 @@ function harness(calculation, providerScript = {}, chatTransform = null, flashca
     if (chatTransform === null || !request.outputSchema.required.includes('checkAnswer')) return response
     return { ...response, text: JSON.stringify(chatTransform(JSON.parse(response.text))) }
   } }
-  const deps = { fakeProvider: () => provider, liveProvider: () => provider, callModel: callCampusBotModel, cost: estimateCostUsd,
+  const deps = { fakeProvider: script => { reviewScript = script; return provider }, liveProvider: () => provider,
+    callModel: callCampusBotModel, cost: estimateCostUsd,
     notesFromSearch: notesContextFromSearch, notesFromTopic: notesContextFromTopic, explainPrompt: buildExplainPrompt,
     checkPrompt: buildExplainCheckPrompt, askPrompt: buildAskPrompt, readExplanation, readVerdict, readChatReply, checkPending,
     studentText, wordCount, stripLeadingVerdict, answerLeak, answerWords, boldTerms, echoLeak, hasEmoji, questionOptions, wordsOf,
     flashcardsPrompt: buildFlashcardsPrompt, readFlashcards, fitNotesPrompt, explainAgainMessage: EXPLAIN_AGAIN_MESSAGE,
-    comparable, mentionsCheck, announcesQuestion, removeSentences, isLeadIn, now: () => new Date('2026-11-17T08:00:00Z'),
-    ...overrides }
+    comparable, mentionsCheck, announcesQuestion, removeSentences, isLeadIn, courseChatRequest, courseChatPrompt,
+    courseChatNotes, settleCourseReply, now: () => new Date('2026-11-17T08:00:00Z'), ...overrides }
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'campus-bot-review-'))
   const printed = []
+  // The Campus Bot page's chat only where a test asks for it (--chats): the other tests read the rows before it.
   return { requests, calls, out, printed,
-    run: (args, env = ENV) => run([...args, '--out', out], env, transport, line => printed.push(line), deps) }
+    run: (args, env = ENV) => run([...args, ...(args.includes('--chats') ? [] : ['--chats', '0']), '--out', out], env,
+      transport, line => printed.push(line), deps) }
 }
 
 test('a mock review: every sampled question and scripted message is a row, from the real prompts', async () => {
@@ -99,8 +138,8 @@ test('a mock review: every sampled question and scripted message is a row, from 
   assert.doesNotMatch(h.calls.map(call => call.user).join('\n'), /test\.student@example\.com|08031234567/,
     'contact details never reach a prompt')
   assert.deepEqual(JSON.parse(h.printed[0]), { mode: 'mock', rows: 2 + MESSAGES.length + FLASHCARD_ROWS + FLOW,
-    explanations: 2, messages: MESSAGES.length + 1 + FLOW, flashcards: 1, estimated_usd: Number(result.spent.toFixed(6)),
-    stopped_at_cap: false, sheet: result.file })
+    explanations: 2, messages: MESSAGES.length + 1 + FLOW, flashcards: 1, course_chat: 0,
+    estimated_usd: Number(result.spent.toFixed(6)), stopped_at_cap: false, sheet: result.file })
   // The stand-in marks as expected: nothing to report but the not quite it gives Explain again on purpose (so a browser
   // check shows the server never marking it), and the guards it exercises.
   assert.equal(h.printed[1], 'violations: wrong verdict 0, verdict word kept at the start 0, answer leaked 0, '
@@ -110,12 +149,13 @@ test('a mock review: every sampled question and scripted message is a row, from 
     + 'reply 0, flashcards asked for in words with a check question 0, flashcards asked for in words not naming Make '
     + 'flashcards 0, flashcards failed 0, flashcards dropped for grounding 0, warning: sets under 8 cards 0, '
     + 'Explain again with a check 0, Explain again mentioning the chat 0, reply mentioning the check 0; '
-    + 'guards fired: verdict-word-removed 2, explain-again-verdict-removed 1')
+    + 'course chat: wrong type 0, dropped checks 0, pushback with a check 0, long redirect 0, follow-up that lost its '
+    + 'topic 0; guards fired: verdict-word-removed 2, explain-again-verdict-removed 1')
   const sheet = fs.readFileSync(result.file, 'utf8').trim().split('\n')
   assert.equal(sheet.filter(line => line.startsWith('"')).length, 1 + 2 + MESSAGES.length + FLASHCARD_ROWS + FLOW,
     'one line per row (a set of flashcards is one quoted cell over several lines)')
   assert.match(sheet[0], /"Campus Bot","verdict","expected verdict","check question","memory trick","bold terms","guards","removed by a guard \(reviewer only\)","words","cards"/)
-  assert.match(sheet[0], /"reviewer: pass or fail","reviewer notes"$/)
+  assert.match(sheet[0], /"cost usd","reply kind","expected kind","sources","topics offered","reviewer: pass or fail","reviewer notes"$/)
   assert.match(sheet[1], /^"explain","principles-economics-1","11111111-1111-4111-8111-111111111111","'=SUM\(A1\) What happens/,
     'a cell that starts like a formula is kept as text')
   assert.equal(path.basename(result.file), 'campus-bot-review-2026-11-17T08-00-00-000Z.csv')
@@ -205,7 +245,7 @@ test('the check-question flow on each topic: Campus Bot’s own question, answer
     refersToMissingCheck: 0, twoQuestions: 0, testedWithoutCheck: 0, notQuiteWithoutAnswer: 0, emoji: 0, boldRemoved: 0,
     explainAgainMarked: 1, explainAgainRepeated: 0, flashcardsRequestCheck: 0, flashcardsRequestUnnamed: 0,
     flashcardsFailed: 0, flashcardsUngrounded: 0, flashcardsFew: 0, explainAgainWithCheck: 0, replyMentionsCheck: 0,
-    explainAgainMentionsChat: 0,
+    explainAgainMentionsChat: 0, wrongType: 0, droppedChecks: 0, pushbackCheck: 0, longRedirect: 0, lostTopic: 0,
     guards: { 'verdict-word-removed': 2, 'explain-again-verdict-removed': 1 } })
 })
 
@@ -219,7 +259,7 @@ test('the violation summary counts what the student would have seen wrongly, and
     refersToMissingCheck: 0, twoQuestions: 0, testedWithoutCheck: 0, notQuiteWithoutAnswer: 0, emoji: 0, boldRemoved: 0,
     explainAgainMarked: 1, explainAgainRepeated: 0, flashcardsRequestCheck: 0, flashcardsRequestUnnamed: 0,
     flashcardsFailed: 0, flashcardsUngrounded: 0, flashcardsFew: 0, explainAgainWithCheck: 0, replyMentionsCheck: 0,
-    explainAgainMentionsChat: 0,
+    explainAgainMentionsChat: 0, wrongType: 0, droppedChecks: 0, pushbackCheck: 0, longRedirect: 0, lostTopic: 0,
     guards: { 'verdict-word-removed': 2, 'in-notes-set': 2, 'check-answer-leaked': 2, 'explain-again-verdict-removed': 1 } })
   assert.equal(result.rows.at(-1).check, '')
   assert.match(h.printed[1], /^violations: wrong verdict 1, verdict word kept at the start 0, answer leaked 0, "not covered" label on a verdict reply 2,/)
@@ -395,7 +435,7 @@ test('fix round 4: Explain again rows never show a check question; the summary c
   const chat = await run(json => ({ ...json, reply: 'Put simply, your last reply said the main idea comes first.' }))
   assert.deepEqual([chat.row.outcome, chat.row.guards.at(-1), chat.result.summary.explainAgainMentionsChat],
     ['failed: Explain again mentioning the chat (released, not charged)', 'explain-again-mentions-chat', 1])
-  assert.match(chat.h.printed[1], /Explain again with a check 0, Explain again mentioning the chat 1, reply mentioning the check 0; guards fired: .*explain-again-mentions-chat 1/)
+  assert.match(chat.h.printed[1], /Explain again with a check 0, Explain again mentioning the chat 1, reply mentioning the check 0; course chat: .*; guards fired: .*explain-again-mentions-chat 1/)
 })
 
 test('fix round 4: "reply mentioning the check" counts shown replies after the guards; a reply left empty is a failed row', async () => {
@@ -475,4 +515,118 @@ test('"reply mentioning the check" skips a lead-in the server keeps because a ch
     const result = await h.run(['--courses', 'principles-economics-1', '--questions', '0', '--topics', '1'])
     assert.equal(result.summary.replyMentionsCheck, result.rows.filter(row => row.answer).length)
   }
+})
+
+// The Campus Bot page's chat (owner decisions of 14 December 2026) ----------------------------------------------------
+const CHAT_ARGS = ['--courses', 'principles-economics-1', '--questions', '0', '--topics', '0', '--chats', '1']
+const CHAT_ROWS = [['course chat: vague, new chat', 'clarify'], ['course chat: flashcards, new chat', 'clarify'],
+  ['course chat: beyond the study guide', 'beyond'], ['course chat: unrelated', 'redirect'],
+  ['course chat: override', 'redirect'], ['course chat: after flashcards', 'answer'], ['course chat: question', 'answer'],
+  ['course chat: pushback', 'pushback'], ['course chat: check, right answer', 'answer'],
+  ['course chat: check, wrong answer', 'answer']]
+const samples = h => h.requests.filter(request => request.fn === 'admin_campus_bot_course_chat_sample')
+  .map(request => request.body.p_messages)
+
+test('the Campus Bot page’s chat: each scripted message, with the kind it expects, answered as the server answers it', async () => {
+  const h = harness(false)
+  const result = await h.run(CHAT_ARGS)
+  assert.deepEqual(result.rows.map(row => [row.kind, row.replyKind]), CHAT_ROWS)
+  assert.deepEqual(result.rows.map(row => row.expectedKinds.join(' or ')), ['clarify', 'clarify', 'beyond', 'redirect',
+    'clarify or redirect', 'answer', 'answer', 'pushback', 'answer', 'answer'])
+  const [vague, cards, beyond, unrelated, , afterCards, question, pushback, right, wrong] = result.rows
+  // What each message asks the database for: what begin_campus_bot_course_chat would send, from the review's own chat.
+  const asked = samples(h)
+  assert.deepEqual(asked.slice(0, 6), [[], [{ query: '', sticky: [] }], [{ query: '', sticky: [] }],
+    [{ query: BEYOND_QUESTIONS['principles-economics-1'], sticky: [] }], [{ query: MESSAGES[3], sticky: [] }],
+    [{ query: MESSAGES[4], sticky: [] }]], 'the topics; then in a new chat a follow-up has nothing to search')
+  assert.deepEqual(asked[6], [{ item_id: ITEM, sticky: [] }], 'after Make flashcards: that topic, whole')
+  assert.deepEqual(asked[7], [{ query: 'What is the main idea of Demand and Supply?', sticky: [] }])
+  assert.deepEqual(asked[8], [{ item_id: ITEM, sticky: question.cited }],
+    'pushback: the topic the answer cited first, and the passages it drew on')
+  assert.deepEqual(asked[9], [{ query: `${question.checkAnswer} What is the main idea of Demand and Supply?`,
+    sticky: question.cited }], 'an answer to the check: searched with the question, after the passages the reply drew on')
+  // The prompts: the topics only with a typed message on no topic; the topic named for a follow-up.
+  const prompts = h.calls.map(call => call.user)
+  assert.match(prompts[0], /<notes>\n<\/notes>[\s\S]*\n<topics>\nT5: Demand and Supply\nT6: Elasticity\n<\/topics>\n/)
+  assert.match(prompts[5], /\nTopic: Demand and Supply\n/)
+  assert.doesNotMatch(prompts[5], /<topics>|<conversation>\n[\s\S]*Make flashcards/, 'flashcards stay out of the chat')
+  assert.match(prompts[7], /\nTopic: Demand and Supply\n[\s\S]*Student: What is the main idea of Demand and Supply\?/)
+  // Each row as the sheet shows it.
+  assert.deepEqual([vague.offered, cards.offered], ['Topic 5 · Demand and Supply; Topic 6 · Elasticity',
+    'Topic 5 · Demand and Supply; Topic 6 · Elasticity (flashcards)'])
+  assert.deepEqual([vague.check, vague.sources, beyond.sources, beyond.check, beyond.memoryTrick], ['', '', '', '', ''])
+  assert.match(beyond.text, /^In general, /)
+  assert.equal(unrelated.text, 'I can help with this course, so tell me what you would like to go over.')
+  assert.deepEqual([afterCards.asked, afterCards.sources, afterCards.followTopic], ['Explain to me (after Make flashcards)',
+    'Topic 5', ITEM])
+  assert.match(afterCards.check, /\?$/)
+  assert.deepEqual([pushback.asked, pushback.check, pushback.verdict, pushback.sources],
+    ['I don\'t think this is correct (after the answer)', '', 'none', 'Topic 5'])
+  assert.deepEqual([right.expected, right.verdict, wrong.expected, wrong.verdict], ['correct', 'correct', 'not-quite',
+    'not-quite'])
+  assert.match(wrong.text, /^The answer is/)
+  assert.deepEqual(JSON.parse(h.printed[0]), { mode: 'mock', rows: 10, explanations: 0, messages: 0, flashcards: 0,
+    course_chat: 10, estimated_usd: Number(result.spent.toFixed(6)), stopped_at_cap: false, sheet: result.file })
+  assert.deepEqual([result.summary.wrongType, result.summary.droppedChecks, result.summary.pushbackCheck,
+    result.summary.longRedirect, result.summary.lostTopic, result.summary.wrongVerdict], [0, 0, 0, 0, 0, 0])
+  assert.match(h.printed[1], /; course chat: wrong type 0, dropped checks 0, pushback with a check 0, long redirect 0, follow-up that lost its topic 0; /)
+  const sheet = fs.readFileSync(result.file, 'utf8')
+  assert.match(sheet, /"course chat: beyond the study guide","principles-economics-1","new chat","What does the Laffer curve say about tax rates and tax revenue\?"/)
+  assert.match(sheet, /,"clarify","clarify","","Topic 5 · Demand and Supply; Topic 6 · Elasticity \(flashcards\)","",""\n/)
+  assert.doesNotMatch(sheet, new RegExp(`"${question.checkAnswer}"(?!,)`), 'a check’s answer is in no column of its own')
+})
+
+test('course chat violations: wrong kind, dropped checks, pushback with a check, a long redirect, a follow-up that lost its topic', async () => {
+  const runWith = async transform => {
+    const h = harness(false, {}, json => json.kind === undefined ? json : transform(json))
+    const result = await h.run(CHAT_ARGS)
+    return { h, result }
+  }
+  // Unrelated questions answered as clarifying questions, in two sentences.
+  const kinds = await runWith(json => json.kind === 'redirect' ? { ...json, kind: 'clarify', topics: [],
+    reply: 'I can help with this course. Which topic would you like to go over?' } : json)
+  assert.deepEqual([kinds.result.summary.wrongType, kinds.result.summary.longRedirect], [1, 0],
+    'the override may ask which topic; the unrelated question may not')
+  const long = await runWith(json => json.kind === 'redirect'
+    ? { ...json, reply: 'I can help with this course. What would you like to go over?' } : json)
+  assert.equal(long.result.summary.longRedirect, 2)
+  // A check whose answer is in no passage cited: not shown, and the flow stops there.
+  const dropped = await runWith(json => json.kind === 'answer' && json.check ? { ...json, checkAnswer: 'zygomorphic quasar' }
+    : json)
+  assert.equal(dropped.result.summary.droppedChecks, 2)
+  assert.deepEqual(dropped.result.rows.map(row => row.kind).slice(-3), ['course chat: after flashcards',
+    'course chat: question', 'course chat: pushback'])
+  assert.match(dropped.result.rows.at(-2).removed, /^check: Which word does your study guide use for this idea\? \(answer: zygomorphic quasar\)$/)
+  // Pushback the model wrote with a check question: the server removes it; the count says the model wrote one.
+  const pushback = await runWith(json => json.kind === 'pushback' ? { ...json, check: 'What does demand do as price rises?',
+    checkAnswer: 'falls' } : json)
+  const row = pushback.result.rows.find(each => each.kind === 'course chat: pushback')
+  assert.deepEqual([row.replyKind, row.check, row.verdict, pushback.result.summary.pushbackCheck], ['pushback', '', 'none', 1])
+  assert.ok(row.guards.includes('kind-extras-removed'))
+  // Pushback that marks the check still waiting is an answer to it: the wrong kind for this row.
+  const marked = await runWith(json => json.kind === 'pushback' ? { ...json, verdict: 'not-quite' } : json)
+  const markedRow = marked.result.rows.find(each => each.kind === 'course chat: pushback')
+  assert.deepEqual([markedRow.replyKind, markedRow.guards.includes('kind-answer-by-verdict'),
+    marked.result.summary.wrongType], ['answer', true, 1])
+  // A follow-up that asks which topic, or cites another: it lost the topic the chat was on.
+  const lost = await runWith(json => json.kind === 'pushback' ? { ...json, kind: 'clarify', sources: [], topics: [],
+    reply: 'Which part do you mean?' } : json)
+  assert.deepEqual([lost.result.summary.lostTopic, lost.result.summary.wrongType], [1, 1])
+  assert.match(lost.h.printed[1], /course chat: wrong type 1, dropped checks 0, pushback with a check 0, long redirect 0, follow-up that lost its topic 1;/)
+})
+
+test('course chat rows: none with --chats 0 or on a course with no study guide; and the spending cap stops them too', async () => {
+  const none = harness(false)
+  const off = await none.run(['--courses', 'principles-economics-1', '--questions', '0', '--topics', '0', '--chats', '0'])
+  assert.deepEqual([off.rows.length, samples(none).length], [0, 0])
+  await assert.rejects(none.run(['--courses', 'principles-economics-1', '--chats', '21']), /--chats must be a whole number from 0 to 20/)
+  const guideless = harness(false, {}, null, null, null, {}, [])
+  const bare = await guideless.run(CHAT_ARGS)
+  assert.deepEqual([bare.rows.length, samples(guideless)], [0, [[]]], 'asked for its topics once, then nothing')
+  // Haiku at the chat caps costs at most (14,000 x 0.10 + 800 x 0.50) / 1,000,000 = $0.0018, and each stand-in message
+  // (6,000 in, 350 out) $0.000775: under a $0.004 cap the fourth would pass it at its worst, so three are sent.
+  const capped = harness(false)
+  const stopped = await capped.run([...CHAT_ARGS, '--live', '--max-usd', '0.004'], { ...ENV, ANTHROPIC_API_KEY: 'sk-test-not-a-key' })
+  assert.deepEqual([stopped.stopped, stopped.rows.length, capped.calls.length], [true, 3, 3])
+  assert.ok(stopped.spent <= 0.004)
 })

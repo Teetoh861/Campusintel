@@ -104,7 +104,12 @@ export const CAMPUS_BOT_COPY = {
     explainTopicTurn: (title: string) => `Explain ${title} simply`,
     flashcardsTurn: (title: string) => `Make flashcards for ${title}`,
     source: (code: string) => `From the ${code} study guide · `,
+    // A reply saved before 14 December 2026 that the study guide didn't cover keeps the line it was shown with.
     notCovered: (code: string) => `This isn’t covered in your ${code} study guide.`,
+    // A reply from beyond the study guide, and the button under pushback (owner decisions of 14 December 2026). The
+    // label is the one caution a reply carries (docs/student-copy.md rule 5).
+    beyondGuide: 'Beyond your study guide. Check with your lecturer before using this in an exam.',
+    openLesson: 'Open the lesson',
     chatFull: 'This chat is full.',
     courseFull: (code: string, chats: number) => `You’ve reached ${chats} chats for ${code}.`,
     courseFullLine: 'Delete a chat to start a new one.',

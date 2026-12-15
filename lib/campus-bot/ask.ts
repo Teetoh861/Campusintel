@@ -65,7 +65,7 @@ export type ChatGuard = 'emoji-removed' | 'verdict-without-check' | 'in-notes-se
   | 'explain-again-mentions-chat' | 'reply-ellipsis' | 'reply-check-mention-removed' | 'check-contains-answer'
   | 'check-stress-capitals' | 'check-stress-capitals-lowered' | 'check-two-questions'
   | 'check-repeats-answer' | 'memory-trick-not-one-sentence'
-  | 'check-too-long'
+  | 'check-too-long' | 'check-not-in-sources'
   | 'memory-trick-too-long' | 'reply-bold-removed' | 'check-bold-removed' | 'memory-trick-bold-removed'
 
 /** What a guard took out, for the human review only: never shown, stored or logged by the app. */
@@ -122,9 +122,13 @@ function remark(text: string, terms: string[] | null, maxChars: number): { text:
  * A reply to Explain again (`explainAgain`) is never marked: its verdict is 'none', whatever the model wrote. It fails
  * when it talks about the chat ("Your last reply…"), and it never has a check question: one the model writes goes, and
  * a question that was waiting ends.
+ *
+ * `grounded`, when given, is whether a check question's answer is in the study guide passages the reply cites (the
+ * Campus Bot page, owner decision of 14 December 2026): a check question whose answer is not is dropped, as any other
+ * the guards drop. Ask Campus Bot gives none.
  */
-export function readChatReply(json: unknown, pending: boolean, explainAgain = false):
-  { reply: ChatReply | null; guards: ChatGuard[]; removed: ChatRemoved } | null {
+export function readChatReply(json: unknown, pending: boolean, explainAgain = false,
+  grounded?: (answer: string) => boolean): { reply: ChatReply | null; guards: ChatGuard[]; removed: ChatRemoved } | null {
   if (typeof json !== 'object' || json === null) return null
   const { verdict: rawVerdict, inNotes: rawInNotes, reply, memoryTrick: rawTrick, check: rawCheck, checkAnswer } =
     json as Record<string, unknown>
@@ -206,6 +210,7 @@ export function readChatReply(json: unknown, pending: boolean, explainAgain = fa
     const lowered = hasStressCapitals(labelled.text) ? lowerStressCapitals(labelled.text) : null
     if (labelled.text.length > CHAT_LIMITS.checkChars) guards.push('check-too-long')
     else if (comparable(answer) === '') guards.push('check-without-answer')
+    else if (grounded !== undefined && !grounded(answer)) guards.push('check-not-in-sources')
     else if (asksTwoQuestions(labelled.text)) guards.push('check-two-questions')
     else if (lowered !== null && offersSameOptionTwice(lowered)) guards.push('check-stress-capitals')
     else {

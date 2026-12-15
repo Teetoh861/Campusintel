@@ -22,9 +22,12 @@ export function fakeCampusBotProviderAllowed(env: Env = process.env): boolean {
 export type FakeScript = {
   explain?: 'ok' | 'not-covered' | 'wrong-option' | 'long' | 'invalid' | 'refused' | 'timeout'
   check?: 'pass' | 'fail' | 'timeout'
-  /** Ask Campus Bot. 'ok' asks a check question, then marks the answer to it: correct when the student's message names
-   *  the scripted answer, otherwise not quite. 'leak' gives the check's answer away in the reply. */
-  chat?: 'ok' | 'outside' | 'long' | 'leak' | 'invalid' | 'refused' | 'timeout'
+  /** Ask Campus Bot and the Campus Bot page. 'ok' asks a check question, then marks the answer to it: correct when the
+   *  student's message names the scripted answer, otherwise not quite. 'leak' gives the check's answer away in the
+   *  reply. On the Campus Bot page, 'outside' answers from beyond the study guide; 'clarify', 'pushback' and 'redirect'
+   *  are those kinds of reply; 'ungrounded' asks a check question whose answer is in no passage. */
+  chat?: 'ok' | 'outside' | 'long' | 'leak' | 'invalid' | 'refused' | 'timeout' | 'clarify' | 'pushback' | 'redirect'
+    | 'ungrounded'
   /** Make flashcards in the chat: 8 cards whose terms are words of the passages given, 3 (too few: a failure), or a
    *  failure. */
   flashcards?: 'ok' | 'few' | 'invalid' | 'refused' | 'timeout'
@@ -61,9 +64,11 @@ function keys(request: ProviderRequest): unknown[] {
 
 function kindOf(request: ProviderRequest): FakeKind {
   const required = keys(request)
-  // A chat reply also has a verdict (its marking), so it is told apart first.
-  return required.includes('cards') ? 'flashcards' : required.includes('inNotes') ? 'chat' : required.includes('verdict') ? 'check' : required.includes('questions') ? 'set'
-    : required.includes('results') ? 'setCheck' : 'explain'
+  // A chat reply also has a verdict (its marking), so it is told apart first: Ask's by "inNotes", the Campus Bot page's
+  // by its kind.
+  return required.includes('cards') ? 'flashcards'
+    : required.includes('inNotes') || required.includes('kind') ? 'chat' : required.includes('verdict') ? 'check'
+      : required.includes('questions') ? 'set' : required.includes('results') ? 'setCheck' : 'explain'
 }
 
 const QUOTE_WORDS = 12
@@ -173,6 +178,65 @@ function fakeChat(user: string, mode: string): Record<string, unknown> {
       reply: 'No. The answer is the **first lesson**. The notes state the main idea there, before the later lessons add detail.' }
 }
 
+const PASSAGE = /<passage id="(N\d+)" topic="[^"]*" heading="([^"]*)">\n([\s\S]*?)\n<\/passage>/g
+const COURSE_REPLY = 'Your study guide puts it this way: the main idea comes at the start, and everything after builds on it.'
+
+/** A word of a passage the reply does not use, at least 6 letters, as a check question's answer: the first such word,
+ *  or the one after it (`second`). Null when the passage has none. */
+function keyWord(text: string, reply: string, second = false): string | null {
+  const used = new Set(reply.toLowerCase().match(/\p{L}+/gu) ?? [])
+  const words = [...new Set((text.toLowerCase().match(/\p{L}+/gu) ?? []).filter(word => word.length >= 6 && !used.has(word)))]
+  return words[second ? 1 : 0] ?? null
+}
+
+/** A Campus Bot page reply, in the course chat's shape (its kind, the passages it used, the topics it offers). 'ok'
+ *  answers from the first passage given, with a check question whose answer is a word of that passage, then marks the
+ *  answer to it; with no passages, or for flashcards asked for in words, it asks which topic and offers the first three
+ *  topics it was sent; when the student says a reply is wrong, it pushes back from the first passage. */
+function fakeCourseChat(user: string, mode: string): Record<string, unknown> {
+  const passages = [...user.matchAll(PASSAGE)].map(match => ({ id: match[1]!, heading: match[2]!, text: match[3]! }))
+  const topics = (/<topics>\n([\s\S]*?)\n<\/topics>/.exec(user)?.[1] ?? '').split('\n')
+    .map(line => /^(T\d+): /.exec(line)?.[1]).filter((id): id is string => id !== undefined).slice(0, 3)
+  const message = /<student_message>\n([\s\S]*?)\n<\/student_message>/.exec(user)?.[1] ?? ''
+  const conversation = /<conversation>\n([\s\S]*?)\n<\/conversation>/.exec(user)?.[1] ?? ''
+  const lastBot = conversation.split('\n').reduce<string[]>((turn, line) =>
+    line.startsWith('Campus Bot: ') ? [line] : turn.length > 0 && !line.startsWith('Student: ') ? [...turn, line] : turn, [])
+  const first = passages[0]
+  const none = { verdict: 'none', memoryTrick: '', ...NO_CHECK, sources: [] as string[], topics: [] as string[] }
+  const clarify = (reply: string) => ({ ...none, kind: 'clarify', reply, topics })
+  if (mode === 'redirect') return { ...none, kind: 'redirect', reply: 'I can help with this course, so tell me what you would like to go over.' }
+  if (mode === 'outside') {
+    return { ...none, kind: 'beyond',
+      reply: 'In general, a firm weighs the cost of a choice against what it gives up, and that cost is called the opportunity cost.' }
+  }
+  if (mode === 'clarify') return clarify('Which topic would you like me to explain?')
+  if (/\bflash[\s-]*cards?\b/i.test(message)) return clarify('Which topic would you like flashcards on?')
+  if (first === undefined) return clarify('Which topic would you like me to explain?')
+  const sources = [first.id]
+  if (mode === 'pushback' || /\b(?:wrong|incorrect|not (?:correct|right|true)|don[’']?t think|disagree)\b/i.test(message)) {
+    const said = first.text.split(/\s+/).slice(0, 18).join(' ').replace(/[.,;:]$/, '')
+    return { ...none, kind: 'pushback', sources, reply: `Your study guide says: ${said}. That is the point to go by.` }
+  }
+  if (mode === 'long') return { ...none, kind: 'answer', sources, reply: LONG }
+  if (message === EXPLAIN_AGAIN_MESSAGE) {
+    return { ...none, kind: 'answer', verdict: 'not-quite', sources,
+      reply: 'Put simply: your study guide gives the main idea at the start, and each later lesson adds a little more to it.' }
+  }
+  const answer = keyWord(first.text, COURSE_REPLY) ?? 'income'
+  const ask = { check: 'Which word does your study guide use for this idea?', checkAnswer: answer }
+  if (mode === 'ungrounded') return { ...none, kind: 'answer', sources, reply: COURSE_REPLY, check: ask.check, checkAnswer: 'zygomorphic quasar' }
+  if (mode === 'leak') return { ...none, kind: 'answer', sources, ...ask, reply: `${COURSE_REPLY} The word is ${answer}.` }
+  if (!lastBot.some(line => line.startsWith('Quick check: '))) return { ...none, kind: 'answer', sources, ...ask, reply: COURSE_REPLY }
+  const next = keyWord(first.text, COURSE_REPLY, true)
+  const then = next === null ? NO_CHECK : { check: 'Which other word does this part of your study guide use?', checkAnswer: next }
+  const memoryTrick = '**F**irst lesson, **f**irst idea.'
+  return new RegExp(`\\b${answer}\\b`, 'i').test(message)
+    ? { ...none, kind: 'answer', verdict: 'correct', memoryTrick, sources, ...then,
+      reply: 'Yes, that’s right! Your study guide uses that word for this idea.' }
+    : { ...none, kind: 'answer', verdict: 'not-quite', memoryTrick, sources, ...then,
+      reply: `No. The answer is **${answer}**. Your study guide uses that word for this idea.` }
+}
+
 /** A scripted provider with the adapter's interface. It never touches the network. */
 export function createFakeCampusBotProvider(script: () => FakeScript = () => ({})): QuestionGenerationProvider {
   return {
@@ -196,11 +260,9 @@ export function createFakeCampusBotProvider(script: () => FakeScript = () => ({}
         return { kind: 'completed', text: JSON.stringify(fakeFlashcards(request.user, mode === 'few')), model, usage }
       }
       if (kind === 'chat') {
-        // The Campus Bot page's replies also name the passages they used: the first one given, for a reply from it.
-        const reply = fakeChat(request.user, mode)
-        const sourced = keys(request).includes('sources')
-          ? { ...reply, sources: reply.inNotes ? [/<passage id="(N\d+)"/.exec(request.user)?.[1] ?? 'N1'] : [] } : reply
-        return { kind: 'completed', text: JSON.stringify(sourced), model, usage }
+        // The Campus Bot page's replies name their kind and the passages they used.
+        const reply = keys(request).includes('kind') ? fakeCourseChat(request.user, mode) : fakeChat(request.user, mode)
+        return { kind: 'completed', text: JSON.stringify(reply), model, usage }
       }
       const passage = /<passage id="(N\d+)"/.exec(request.user)?.[1] ?? 'N1'
       const official = /Official correct option: ([A-H])/.exec(request.user)?.[1] ?? 'A'
