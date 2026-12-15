@@ -15,6 +15,7 @@ const { contentLayers } = require('./layers.cjs')
 const batch8 = require('./ins-cm201-2dec.cjs')
 const batch9 = require('./bua305-6dec.cjs')
 const batch10 = require('./lag-fin343-10dec.cjs')
+const batch11 = require('./new-courses-13dec.cjs')
 const { GUIDE_UPDATES_ROLLED_BACK, guideUpdateOutputs } = require('./guide-updates.cjs')
 const { replacementOutputs, replacementsRolledBackForTest } = require('./guide-replacements.cjs')
 const { OFFICIAL_COURSES } = require('./official-banks/decisions.cjs')
@@ -563,7 +564,9 @@ const afterBatch9 = batch9.publishedWithCorrection(afterBatch8, correction)
 // The owner's LAG-FIN343 update of 10 Dec 2026, the last layer: five new lessons and seven new theory questions, after her
 // bank revision of that day (an official bank import, among `later`).
 const update = batch10.updatePlan(layers, afterBatch9)
-const after = batch10.publishedWithUpdate(afterBatch9, update)
+const afterBatch10 = batch10.publishedWithUpdate(afterBatch9, update)
+const newTheory = batch11.theoryPlan([...plans, ...copies, ...later])
+const after = batch11.publishedWithPacks(afterBatch10, [...plans, ...copies, ...later])
 const nowGuides = batch10.guidesWithUpdate(batch9.guidesWithCorrection([...guidesNow, ...guideCopiesNow, ...laterGuideCopiesNow, ...laterGuidesNow].map(guide => {
   if (guide.courseId !== replacement.courseId) return guide
   const byId = new Map(replacement.guide.items.map(item => [item.itemId, item.after]))
@@ -571,7 +574,7 @@ const nowGuides = batch10.guidesWithUpdate(batch9.guidesWithCorrection([...guide
     overviewText: byId.get(guide.overview.itemId).body,
     overview: { ...guide.overview, after: byId.get(guide.overview.itemId) } }
 }), correction), update)
-const allowedTheory = { courses: [...theory1Dec.courses, { courseId: replacement.courseId,
+const allowedTheory = { courses: [...theory1Dec.courses, ...newTheory.courses, { courseId: replacement.courseId,
   items: replacement.theory.items.filter(item => !item.base).map(item => ({ ...item, payload: item.after })) },
   { courseId: update.courseId, items: update.theory.items.map(item => ({ ...item, payload: item.after })) }],
   revisions: [...theory1Dec.revisions, ...replacement.theory.items.filter(item => item.base), ...correction.theory.items] }
@@ -693,6 +696,19 @@ for (const output of outputs) {
 outputs.push(...batch10.outputs(update))
 // First PSY-CM101 and GST102 banks (13 Dec 2026): student access, every practice topic and both exams; source snapshots.
 outputs.push(...require('./psy-gst102-13dec-tests.cjs').outputs(layers))
+// The first theory packs follow their guides. Guide imports inspect their own publication; earlier theory and owner
+// rule suites assert that rolling back every pack leaves no theory anywhere. Other tests concern other courses.
+for (const output of outputs) {
+  if (output[0].includes('/supabase/tests/') && output[0] !== TEST_PATH) {
+    output[1] = output[1].replaceAll(batch11.ROLLBACKS + '\n', '')
+    if (['study_guide_imports.test.sql', 'theory_practice_final_pack.test.sql', 'theory_practice_1dec_pack.test.sql', 'owner_content_rule.test.sql']
+      .includes(path.basename(output[0]))) {
+      output[1] = output[1].replace('select no_plan();', 'select no_plan();\n' + batch11.ROLLBACKS)
+    }
+  }
+}
+outputs.push(...require('./new-courses-13dec-catalogue.cjs').outputs(), ...batch11.outputs(newTheory))
+require('./new-courses-13dec-tests.cjs').updateOutputs(outputs, layers, after)
 if (process.argv[2] === '--check') {
   for (const [filename, generated] of outputs) {
     assert.ok(fs.existsSync(filename), `${path.relative(ROOT, filename)} is missing; regenerate from source`)
@@ -705,7 +721,9 @@ if (process.argv[2] === '--check') {
   process.stdout.write(`Source-derived artifacts match ${manifest.items.length} items across ${manifest.courses.length} courses`
     + `, ${plans.length + later.length} official bank imports, ${allGuides.length} study guides and the owner content rule.\n`)
 } else if (process.argv.length === 2) {
-  for (const [filename, generated] of outputs) fs.writeFileSync(filename, generated)
+  for (const [filename, generated] of outputs) {
+    if (!fs.existsSync(filename) || fs.readFileSync(filename, 'utf8') !== generated) fs.writeFileSync(filename, generated)
+  }
   for (const filename of absentBankOutputs(plans)) fs.rmSync(filename, { force: true })
   process.stdout.write(`Generated ${manifest.items.length} items across ${manifest.courses.length} courses`
     + `, ${plans.length + later.length} official bank imports, ${allGuides.length} study guides and the owner content rule.\n`)

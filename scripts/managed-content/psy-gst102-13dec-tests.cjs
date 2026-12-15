@@ -35,19 +35,19 @@ function databaseTestSql(plans) {
       `select is((select display_title from public.institutional_courses where course_code = ${code} and repository_course_id = ${id}),`,
       `  ${quote(plan.course.title)}, ${label('the existing catalogue course links to its bank, with its own title')});`,
       `select is((select is_free from public.institutional_courses where course_code = ${code}), ${plan.code === 'GST102'}, ${label('keeps its catalogue free flag')});`,
-      `select is((select count(*)::int from public.managed_content_items where course_id = ${id} and kind <> 'cbt_question'), 0,`,
-      `  ${label('no guide, overview or other content is added')});`,
-      `select is((select count(*)::int from public.managed_content_items where course_id = ${id} and published_revision = 1), ${plan.counts.bank},`,
+      `select is((select count(*)::int from public.managed_content_items where course_id = ${id} and kind <> 'cbt_question' and created_by = '${plan.actor}'), 0,`,
+      `  ${label('the bank adds only CBT questions')});`,
+      `select is((select count(*)::int from public.managed_content_items where course_id = ${id} and kind = 'cbt_question' and published_revision = 1), ${plan.counts.bank},`,
       `  ${label('every source question is published at revision one')});`,
       `select is((select count(*)::int from public.course_applicability a join public.institutional_courses c on c.id = a.institutional_course_id`,
       `  join public.academic_levels l on l.id = a.academic_level_id join public.academic_periods p on p.id = a.academic_period_id`,
       `  where c.course_code = ${code} and (l.key <> '100-level' or p.key <> 'first-semester')), 0, ${label('keeps its 100 Level first-semester applicability')});`,
       `select is(${fn}('apply'), 'unchanged', ${label('a second apply changes nothing')});`,
       `select is(${fn}('rollback'), 'rolled-back', ${label('the bank rolls back')});`,
-      `select is((select count(*)::int from public.managed_content_items where course_id = ${id} and published_revision is not null), 0,`,
+      `select is((select count(*)::int from public.managed_content_items where course_id = ${id} and kind = 'cbt_question' and published_revision is not null), 0,`,
       `  ${label('rollback withdraws its questions')});`,
       `select is(${fn}('apply'), 'applied', ${label('the bank applies again')});`,
-      `select is((select count(*)::int from public.managed_content_items where course_id = ${id}), ${plan.counts.bank},`,
+      `select is((select count(*)::int from public.managed_content_items where course_id = ${id} and kind = 'cbt_question'), ${plan.counts.bank},`,
       `  ${label('no question is written twice')});`,
     )
   }
@@ -102,7 +102,7 @@ function databaseTestSql(plans) {
       `select is((select jsonb_agg(jsonb_build_array(topic, bank_size) order by ordinal) from public.published_cbt_topics(${course},`,
       `  ${quote(JSON.stringify(plan.bank.topics))}::jsonb)), ${quote(JSON.stringify(plan.bank.topics.map((topic, index) => [topic, counts[index]])))}::jsonb,`,
       `  ${quote(`${code}: every topic is in source order, with its full question count`)});`,
-      `select is((select count(*)::int from public.read_published_managed_content(${course})), 0, ${quote(`${code}: no guide or overview is offered, and the content read withholds CBT answers`)});`,
+      `select is((select count(*)::int from public.read_published_managed_content(${course})), ${code === 'PSY-CM101' ? 9 : 0}, ${quote(`${code}: its study content is offered, and the content read withholds CBT answers`)});`,
       'reset role;', 'set local role service_role;',
     )
     plan.bank.topics.forEach((topic, index) => {
@@ -220,7 +220,7 @@ select set_config('test.editor_base_count', (select count(*)::text from public.c
 
 /** Outputs for generate.cjs; the banks themselves use the established newCourse import generator. */
 function outputs({ banks, later }) {
-  const plans = later.filter(plan => plan.batch === BATCH)
+  const plans = later.filter(plan => plan.batch === BATCH && ['PSY-CM101', 'GST102'].includes(plan.code))
   assert.deepEqual(plans.map(plan => plan.code), ['PSY-CM101', 'GST102'])
   return [[path.join(ROOT, 'supabase/tests/psy_gst102_13dec.test.sql'), databaseTestSql(plans)],
     ...snapshotTestOutputs(banks), ...registryTestOutputs(plans), operatorTestOutput()]

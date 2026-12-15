@@ -1,0 +1,238 @@
+[
+ {
+  "id": "ACC301-T001",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "marks": 20,
+  "question": "Ade and Tomi are in partnership. The agreement provides that: (i) partners are credited at the end of the year with salaries of L$2,000,000 to Ade and L$1,000,000 to Tomi, and with interest on fixed capital at 5% per annum; (ii) no interest is charged on drawings; (iii) after salaries and interest on capital, profits or losses are shared 6:4.\n\nThe list of balances at 31 December 2021 (L$'000):\n\n| | Dr | Cr |\n|---|---|---|\n| Capital: Ade | | 19,000 |\n| Capital: Tomi | | 13,000 |\n| Current account: Ade | | 4,000 |\n| Current account: Tomi | | 3,200 |\n| Sales | | 93,000 |\n| Payables | | 7,400 |\n| Shop fittings at cost | 33,200 | |\n| Shop fittings: provision for depreciation 1 Jan 2021 | | 2,800 |\n| Purchases | 56,000 | |\n| Inventories 1 Jan 2021 | 8,400 | |\n| Salaries and wages | 12,800 | |\n| Office and trade expenses | 9,040 | |\n| Rent, rates and insurance | 2,100 | |\n| Professional fees | 700 | |\n| Receivables | 4,120 | |\n| Provision for doubtful debts | | 100 |\n| Balance at bank | 8,740 | |\n| Drawings: Ade | 4,300 | |\n| Drawings: Tomi | 3,100 | |\n| **Total** | **142,500** | **142,500** |\n\nAdditional information: (i) closing inventory L$7,200,000; (ii) a debt of L$120,000 is to be written off and the provision on the remaining receivables should be 5%; (iii) during the year the partners took goods at cost: Ade L$120,000, Tomi L$80,000; (iv) rates prepaid L$500,000; office and trade expenses owing L$480,000; (v) shop fittings are depreciated at 5% per annum on cost.\n\nPrepare: (a) the statement of profit or loss and appropriation account for the year ended 31 December 2021; (b) the statement of financial position at that date, with the partners' current accounts.",
+  "model_answer": "All figures in L$'000.\n\n**(a) Statement of profit or loss and appropriation account**\n\n| | | |\n|---|---|---|\n| Sales | | 93,000 |\n| Opening inventory | 8,400 | |\n| Purchases | 56,000 | |\n| Less goods taken by partners (120 + 80) | (200) | |\n| Less closing inventory | (7,200) | (57,000) |\n| **Gross profit** | | **36,000** |\n| Bad debt written off | 120 | |\n| Rent, rates and insurance (2,100 − 500) | 1,600 | |\n| Office and trade expenses (9,040 + 480) | 9,520 | |\n| Salaries and wages | 12,800 | |\n| Professional fees | 700 | |\n| Increase in provision for doubtful debts (W1) | 100 | |\n| Depreciation of shop fittings (5% × 33,200) | 1,660 | (26,500) |\n| **Profit for the year** | | **9,500** |\n\n| Appropriation | Ade | Tomi | Total |\n|---|---|---|---|\n| Profit for the year | | | 9,500 |\n| Interest on capital (5%) | 950 | 650 | (1,600) |\n| Salaries | 2,000 | 1,000 | (3,000) |\n| Residual profit | | | 4,900 |\n| Share of residual (6:4) | 2,940 | 1,960 | (4,900) |\n\nW1: new provision 5% × (4,120 − 120) = 200; old provision 100; increase 100.\n\n**(b) Statement of financial position at 31 December 2021**\n\n| | | |\n|---|---|---|\n| Shop fittings (33,200 − 2,800 − 1,660) | | 28,740 |\n| Inventories | 7,200 | |\n| Receivables (4,000 − 200) | 3,800 | |\n| Prepaid rates | 500 | |\n| Bank | 8,740 | 20,240 |\n| **Total assets** | | **48,980** |\n| Payables | 7,400 | |\n| Accrued office and trade expenses | 480 | (7,880) |\n| **Net assets** | | **41,100** |\n| Capital accounts: Ade 19,000; Tomi 13,000 | | 32,000 |\n| Current accounts: Ade 5,470; Tomi 3,630 | | 9,100 |\n| **Total** | | **41,100** |\n\n**Current accounts**\n\n| | Ade | Tomi |\n|---|---|---|\n| Balance b/f | 4,000 | 3,200 |\n| Salaries | 2,000 | 1,000 |\n| Interest on capital | 950 | 650 |\n| Share of profit | 2,940 | 1,960 |\n| Drawings (cash) | (4,300) | (3,100) |\n| Goods taken | (120) | (80) |\n| **Balance c/f** | **5,470** | **3,630** |",
+  "marking_points": [
+   "Cost of sales with goods withdrawn and gross profit 36,000 (4 marks)",
+   "Expenses with accruals, prepayment, bad debt, provision and depreciation; profit 9,500 (5 marks)",
+   "Appropriation: interest, salaries and shares (4 marks)",
+   "Statement of financial position (4 marks)",
+   "Current accounts (3 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T002",
+  "topic": "1. Partnership Accounts: Appropriation and Changes in Profit-Sharing Ratio",
+  "marks": 20,
+  "question": "Poppy and Rose have been in partnership for some years, with a year end of 31 December. On 31 December 2009: capital accounts Poppy ₦150,000, Rose ₦90,000; current accounts Poppy ₦8,500 (credit), Rose ₦2,100 (debit).\n\nUntil 30 June 2010, Poppy and Rose shared profits equally and received annual salaries of ₦10,000 and ₦4,000 respectively, with interest on capital at 10% per annum. From 1 July 2010 a new agreement applied: profits shared 3:2; annual salaries of ₦24,000 and ₦18,000; interest on capital unchanged at 10%; goodwill valued at ₦25,000 but not retained in the books; premises revalued upwards by ₦70,000 (retained in the books).\n\nA trainee accountant forgot the new agreement and prepared accounts under the old agreement for the whole year, showing current account balances at 31 December 2010 of Poppy ₦26,350 and Rose ₦6,550 (both credit).\n\nDrawings: Poppy ₦9,000 (January–June) and ₦12,000 (July–December); Rose ₦7,500 and ₦11,000. Interest on drawings: Poppy ₦820 and ₦1,700; Rose ₦720 and ₦1,500 for the two half-years. Profits accrue evenly. Assume interest on capital for July–December is calculated on the capital balances after the 1 July adjustments.\n\n(a) Calculate the profit for the year. (b) Prepare the partners' capital accounts for the year. (c) Prepare the corrected appropriation for the two six-month periods. (d) Calculate the correct current account balances at 31 December 2010.",
+  "model_answer": "**(a) Profit for the year** (from the trainee's figures, old agreement all year)\n\nPoppy's current account: 8,500 + salary 10,000 + interest 15,000 + share S − drawings 21,000 − interest on drawings 2,520 = 26,350, so S = **₦16,370**. (Rose gives the same share: −2,100 + 4,000 + 9,000 + S − 18,500 − 2,220 = 6,550, S = 16,370.)\n\nResidual profit = 2 × 16,370 = 32,740. Profit = 32,740 + salaries 14,000 + interest 24,000 − interest on drawings 4,740 = **₦66,000** (₦33,000 per half-year).\n\n**(b) Capital accounts**\n\n| | Poppy | Rose |\n|---|---|---|\n| Balance 1 Jan 2010 | 150,000 | 90,000 |\n| Revaluation of premises (1:1) | 35,000 | 35,000 |\n| Goodwill created (1:1) | 12,500 | 12,500 |\n| Goodwill written off (3:2) | (15,000) | (10,000) |\n| **Balance 31 Dec 2010** | **182,500** | **127,500** |\n\n**(c) Corrected appropriation**\n\n| | Jan–Jun | Jul–Dec |\n|---|---|---|\n| Profit | 33,000 | 33,000 |\n| Add interest on drawings | 1,540 | 3,200 |\n| Less salaries: Poppy / Rose | (5,000) / (2,000) | (12,000) / (9,000) |\n| Less interest on capital: Poppy / Rose | (7,500) / (4,500) | (9,125) / (6,375) |\n| **Residual profit / (loss)** | **15,540** | **(300)** |\n| Share: Poppy | 7,770 (1/2) | (180) (3/5) |\n| Share: Rose | 7,770 (1/2) | (120) (2/5) |\n\nInterest July–December: Poppy 10% × 182,500 × 6/12 = 9,125; Rose 10% × 127,500 × 6/12 = 6,375.\n\n**(d) Corrected current accounts**\n\n| | Poppy | Rose |\n|---|---|---|\n| Balance b/f | 8,500 | (2,100) |\n| Salaries (5,000 + 12,000; 2,000 + 9,000) | 17,000 | 11,000 |\n| Interest on capital (7,500 + 9,125; 4,500 + 6,375) | 16,625 | 10,875 |\n| Share of profit (7,770 − 180; 7,770 − 120) | 7,590 | 7,650 |\n| Drawings | (21,000) | (18,500) |\n| Interest on drawings | (2,520) | (2,220) |\n| **Balance c/f** | **26,195** | **6,705** |\n\nCheck: total 32,900, the same as the trainee's total (26,350 + 6,550), because total profit is unchanged; only its sharing differs.",
+  "marking_points": [
+   "(a) Deriving the share of profit and profit ₦66,000 (4 marks)",
+   "(b) Capital accounts with revaluation and goodwill (4 marks)",
+   "(c) Two-period appropriation (7 marks)",
+   "(d) Corrected current accounts (5 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T003",
+  "topic": "2. Goodwill in Partnership",
+  "marks": 12,
+  "question": "(a) Explain what goodwill is and why it must be valued when there is a change in a partnership. (4 marks)\n\n(b) The profits of a firm for the last three years were ₦40,000, ₦50,000 and ₦60,000. Capital employed is ₦400,000 and the normal rate of return is 10%. Calculate goodwill using: (i) two years' purchase of average profit; (ii) weighted average profit (weights 1, 2, 3) × one year; (iii) three years' purchase of super profit; (iv) capitalisation of super profit. (8 marks)",
+  "model_answer": "**(a)** Goodwill is the value of a business over and above the fair value of its identifiable net assets: the extra value from its ability to earn above-normal profits because of location, reputation, loyal customers, skilled management and similar factors. It belongs to the partners in their profit-sharing ratio. On admission, retirement, death or a change in ratio, some partners give up part of their share of future profits and others gain; goodwill must be valued so that gaining partners compensate those who sacrifice.\n\n**(b)**\n\n| Method | Working | Goodwill |\n|---|---|---|\n| (i) Average profit × 2 | (40,000 + 50,000 + 60,000) ÷ 3 = 50,000 × 2 | ₦100,000 |\n| (ii) Weighted average | (40,000 × 1 + 50,000 × 2 + 60,000 × 3) ÷ 6 = 320,000 ÷ 6 | ₦53,333 |\n| (iii) Super profit × 3 | Normal profit 10% × 400,000 = 40,000; super profit 50,000 − 40,000 = 10,000; × 3 | ₦30,000 |\n| (iv) Capitalisation of super profit | 10,000 ÷ 0.10 | ₦100,000 |",
+  "marking_points": [
+   "(a) Meaning (2 marks); reason for valuation (2 marks)",
+   "(b) 2 marks for each method (8 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T004",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "marks": 15,
+  "question": "A and B are in partnership sharing profits 3:2. Their capitals are A ₦60,000 and B ₦40,000. They admit C, who will have a one-fifth share; the new ratio is A:B:C = 2:2:1. The following are agreed:\n\n1. Goodwill is valued at ₦50,000 and is not to remain in the books.\n2. Premises are revalued upwards by ₦20,000 and inventory is reduced by ₦5,000.\n3. C brings in cash sufficient to make his capital one-fifth of the total capital of the new firm, after all adjustments.\n\n(a) Prepare the revaluation account. (b) Prepare the partners' capital accounts, showing the cash C brings in.",
+  "model_answer": "**(a) Revaluation account**\n\n| Dr | ₦ | Cr | ₦ |\n|---|---|---|---|\n| Inventory | 5,000 | Premises | 20,000 |\n| Gain: A (3/5) | 9,000 | | |\n| Gain: B (2/5) | 6,000 | | |\n| | 20,000 | | 20,000 |\n\n**(b) Capital accounts**\n\n| | A | B | C |\n|---|---|---|---|\n| Balance b/f | 60,000 | 40,000 | – |\n| Revaluation gain | 9,000 | 6,000 | – |\n| Goodwill created (3:2) | 30,000 | 20,000 | – |\n| Goodwill written off (2:2:1) | (20,000) | (20,000) | (10,000) |\n| Balance before C's cash | 79,000 | 46,000 | (10,000) |\n\nA and B together hold ₦125,000, which must be four-fifths of the new total capital. Total capital = 125,000 ÷ 4/5 = ₦156,250, so C's capital = ₦31,250. Cash brought in by C = 31,250 + 10,000 = **₦41,250**.\n\n| Closing balances | A 79,000 | B 46,000 | C 31,250 |\n|---|---|---|---|",
+  "marking_points": [
+   "Revaluation account and shares of gain (4 marks)",
+   "Goodwill created and written off (4 marks)",
+   "Calculation of C's required capital (4 marks)",
+   "Cash brought in and closing balances (3 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T005",
+  "topic": "3. Admission, Retirement and Death of a Partner",
+  "marks": 12,
+  "question": "A, B and C share profits 2:2:1, with capitals of A ₦40,000, B ₦30,000 and C ₦20,000. C retires. Assets are revalued upwards by ₦15,000. Goodwill is valued at ₦25,000 and is not to remain in the books. A and B will share profits equally in future. C is paid ₦10,000 in cash and the balance is transferred to a loan account.\n\n(a) Prepare the partners' capital accounts. (b) Explain how the amount due to C is shown in the new firm's statement of financial position. (c) How would the treatment differ if C had died instead of retiring?",
+  "model_answer": "**(a) Capital accounts**\n\n| | A | B | C |\n|---|---|---|---|\n| Balance b/f | 40,000 | 30,000 | 20,000 |\n| Revaluation gain (2:2:1) | 6,000 | 6,000 | 3,000 |\n| Goodwill created (2:2:1) | 10,000 | 10,000 | 5,000 |\n| Goodwill written off (1:1) | (12,500) | (12,500) | – |\n| Cash paid to C | – | – | (10,000) |\n| Transfer to C's loan | – | – | (18,000) |\n| **Balance c/f** | **43,500** | **33,500** | **–** |\n\n**(b)** C's balance of ₦18,000 is a liability of the new firm: shown as a loan (non-current or current depending on the repayment terms), with interest if agreed.\n\n**(c)** On death, the amount due (including C's share of profit to the date of death) would be credited to C's **executors' (personal representatives')** account rather than to C. Proceeds of any joint life policy would be shared according to the agreement and could be used to pay the executors.",
+  "marking_points": [
+   "(a) Revaluation, goodwill, cash and loan entries (8 marks)",
+   "(b) Treatment as a liability (2 marks)",
+   "(c) Executors' account and joint life policy (2 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T006",
+  "topic": "4. Dissolution of Partnership",
+  "marks": 15,
+  "question": "(a) State the order in which the cash realised on the dissolution of a partnership is applied. (3 marks)\n\n(b) Explain the rule in Garner v Murray and when it applies. (4 marks)\n\n(c) X, Y and Z share profits 2:2:1. On dissolution their capitals are X ₦30,000, Y ₦20,000 and Z ₦5,000. The loss on realisation is ₦40,000. Z is insolvent and can contribute nothing. Calculate the amounts paid to X and Y (i) under Garner v Murray, and (ii) if X and Y had agreed to share any deficiency equally. (8 marks)",
+  "model_answer": "**(a)** (1) Costs of realisation; (2) outside liabilities; (3) partners' loans to the firm; (4) partners' capital (and current account) balances.\n\n**(b)** Under Garner v Murray (1904), if a partner's capital account is in debit and the partner is insolvent, the deficiency is borne by the solvent partners in the ratio of their **last agreed capitals**, not their profit-sharing ratio, because the loss is a loss of capital. It applies only where the partners have **no agreement** on how such a deficiency is to be shared.\n\n**(c)**\n\n| | X | Y | Z |\n|---|---|---|---|\n| Capital | 30,000 | 20,000 | 5,000 |\n| Loss on realisation (2:2:1) | (16,000) | (16,000) | (8,000) |\n| Balance | 14,000 | 4,000 | (3,000) |\n\n(i) Garner v Murray (capitals 30:20 = 3:2): X bears 1,800, Y bears 1,200. Paid: **X ₦12,200; Y ₦2,800.**\n\n(ii) Agreed equal sharing: X and Y bear 1,500 each. Paid: **X ₦12,500; Y ₦2,500.**",
+  "marking_points": [
+   "(a) Order of payment (3 marks)",
+   "(b) Rule and condition for its use (4 marks)",
+   "(c) Loss shared, deficiency and payments under both bases (8 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T007",
+  "topic": "4. Dissolution of Partnership",
+  "marks": 8,
+  "question": "X and Y are partners sharing profits equally. On dissolution, after paying all outside liabilities, their capitals are X ₦30,000 and Y ₦10,000. The assets are sold over several months, and the first ₦16,000 available for the partners is to be distributed immediately.\n\nExplain the maximum loss method and the surplus capital method of piecemeal distribution, and calculate how the ₦16,000 is distributed under each.",
+  "model_answer": "**Maximum loss method:** at each distribution, assume the unsold assets will realise nothing. The possible loss is shared in the profit-sharing ratio; any partner whose balance would become negative is treated as insolvent and the deficiency is borne by the others. What remains positive is paid.\n\nPossible loss = 40,000 − 16,000 = ₦24,000, shared equally: X 30,000 − 12,000 = 18,000; Y 10,000 − 12,000 = (2,000). Y's possible deficiency is borne by X: X = 16,000, Y = 0. **X receives ₦16,000; Y nothing.**\n\n**Surplus capital method:** first repay capital in excess of each partner's profit-sharing proportion until capitals are in the profit ratio, then pay in the profit ratio. With a 1:1 ratio, X's excess over Y is 30,000 − 10,000 = ₦20,000. The first ₦16,000 is less than this, so **all ₦16,000 goes to X**.\n\nBoth methods give the same result and ensure no partner is overpaid.",
+  "marking_points": [
+   "Explanation of each method (2 marks each)",
+   "Calculations under each method (2 marks each)"
+  ]
+ },
+ {
+  "id": "ACC301-T008",
+  "topic": "5. Conversion of a Partnership to a Company, and Amalgamation of Partnerships",
+  "marks": 20,
+  "question": "Tope and Azeez share profits and losses in the ratio 2:3. Their statement of financial position at 31 December 2008 was:\n\n| | ₦ | | ₦ |\n|---|---|---|---|\n| Capital: Tope | 400,000 | Premises | 300,000 |\n| Capital: Azeez | 200,000 | Motor vehicle (200,000 − 60,000) | 140,000 |\n| Creditors | 140,000 | Inventory | 160,000 |\n| | | Receivables | 100,000 |\n| | | Bank | 40,000 |\n| | 740,000 | | 740,000 |\n\nOn that date the partners converted the business into Toze Ltd. All assets except bank were taken over at book values, except that premises were valued by the company at ₦600,000. Creditors were taken over. The agreed consideration of ₦960,000 was settled by issuing 800,000 ordinary shares of ₦1 at ₦1.10 per share and ₦80,000 in cash. Tope and Azeez each received 400,000 shares. Conversion costs of ₦10,000 were paid by the partnership.\n\n(a) Prepare the realisation account, Toze Ltd account, shares in Toze Ltd account, partners' capital accounts and bank account. (b) Calculate the goodwill in Toze Ltd's books and show the journal entry recording the acquisition.",
+  "model_answer": "**(a) Realisation account**\n\n| Dr | ₦ | Cr | ₦ |\n|---|---|---|---|\n| Premises | 300,000 | Creditors | 140,000 |\n| Motor vehicle | 140,000 | Toze Ltd (consideration) | 960,000 |\n| Inventory | 160,000 | | |\n| Receivables | 100,000 | | |\n| Bank (conversion costs) | 10,000 | | |\n| Profit: Tope (2/5) | 156,000 | | |\n| Profit: Azeez (3/5) | 234,000 | | |\n| | 1,100,000 | | 1,100,000 |\n\n**Toze Ltd account:** Dr realisation 960,000; Cr shares in Toze Ltd 880,000, Cr bank 80,000.\n\n**Shares in Toze Ltd:** Dr Toze Ltd 880,000; Cr Tope 440,000, Cr Azeez 440,000.\n\n**Capital accounts**\n\n| | Tope | Azeez |\n|---|---|---|\n| Balance b/f | 400,000 | 200,000 |\n| Profit on realisation | 156,000 | 234,000 |\n| Shares received | (440,000) | (440,000) |\n| Cash paid to Tope / (received from Azeez) | (116,000) | 6,000 |\n| Balance | nil | nil |\n\n**Bank:** opening 40,000 + Toze 80,000 + Azeez 6,000 − conversion costs 10,000 − Tope 116,000 = **nil**.\n\n**(b) Toze Ltd**\n\nNet assets at the company's values: premises 600,000 + motor vehicle 140,000 + inventory 160,000 + receivables 100,000 − creditors 140,000 = ₦860,000. Goodwill = 960,000 − 860,000 = **₦100,000**.\n\n| Journal | Dr ₦ | Cr ₦ |\n|---|---|---|\n| Premises | 600,000 | |\n| Motor vehicle | 140,000 | |\n| Inventory | 160,000 | |\n| Receivables | 100,000 | |\n| Goodwill | 100,000 | |\n| Creditors | | 140,000 |\n| Ordinary share capital (800,000 × ₦1) | | 800,000 |\n| Share premium (800,000 × ₦0.10) | | 80,000 |\n| Bank | | 80,000 |",
+  "marking_points": [
+   "Realisation account and profit (6 marks)",
+   "Toze Ltd and shares accounts (3 marks)",
+   "Capital accounts and bank (5 marks)",
+   "Goodwill and company journal (6 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T009",
+  "topic": "6. Joint Arrangements (IFRS 11) and Joint Venture Accounts",
+  "marks": 15,
+  "question": "(a) Define a joint arrangement and joint control under IFRS 11. (3 marks)\n\n(b) Distinguish between a joint operation and a joint venture, and explain how each party accounts for its interest. (6 marks)\n\n(c) A and B entered into a joint venture to buy and sell a consignment of goods, sharing profits equally. No separate books were kept. A bought the goods for ₦50,000 and paid expenses of ₦5,000. B sold all the goods for ₦80,000 and paid selling expenses of ₦3,000. Prepare the memorandum joint venture account and the joint venture account in A's books. (6 marks)",
+  "model_answer": "**(a)** A **joint arrangement** is an arrangement of which two or more parties have joint control, bound by a contractual arrangement. **Joint control** is the contractually agreed sharing of control, existing only when decisions about the relevant activities require the unanimous consent of the parties sharing control.\n\n**(b)**\n\n| | Joint operation | Joint venture |\n|---|---|---|\n| Rights | To the assets and obligations for the liabilities | To the net assets |\n| Typical structure | Not through a separate vehicle (or a vehicle that does not shield the parties) | Through a separate vehicle |\n| Accounting | Recognise own share of assets, liabilities, revenue and expenses | Equity method (IAS 28) |\n\n**(c) Memorandum joint venture account**\n\n| Dr | ₦ | Cr | ₦ |\n|---|---|---|---|\n| Purchases (A) | 50,000 | Sales (B) | 80,000 |\n| Expenses (A) | 5,000 | | |\n| Expenses (B) | 3,000 | | |\n| Profit: A | 11,000 | | |\n| Profit: B | 11,000 | | |\n| | 80,000 | | 80,000 |\n\n**Joint venture with B account (in A's books)**\n\n| Dr | ₦ | Cr | ₦ |\n|---|---|---|---|\n| Purchases | 50,000 | Balance due from B (cash received) | 66,000 |\n| Expenses | 5,000 | | |\n| Share of profit | 11,000 | | |\n| | 66,000 | | 66,000 |\n\nB pays A ₦66,000 in settlement.",
+  "marking_points": [
+   "(a) Definitions (3 marks)",
+   "(b) Distinction and accounting (6 marks)",
+   "(c) Memorandum account (3 marks); A's account and settlement (3 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T010",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "marks": 20,
+  "question": "Pilot Ltd has a share capital of £200,000 in 200,000 ordinary shares of £1 each. The whole capital was issued at par, payable: application 15p, allotment 20p, first call 30p, second call 35p.\n\nApplications were received for 250,000 shares, and shares were allotted on the basis of four for every five applied for. The excess application money was applied to the amount due on allotment; no cash was refunded. The balance of allotment money was paid. The calls were made and paid in full except by one member who failed to pay the first and second calls on the 1,000 shares allotted to him. The directors forfeited the shares, which were later re-issued to F Bell at 80p each.\n\nShow the ledger accounts recording these transactions and the relevant extract from the statement of financial position.",
+  "model_answer": "**Application and allotment account**\n\n| Dr | £ | Cr | £ |\n|---|---|---|---|\n| Share capital (application 200,000 × 15p) | 30,000 | Bank (application 250,000 × 15p) | 37,500 |\n| Share capital (allotment 200,000 × 20p) | 40,000 | Bank (allotment balance) | 32,500 |\n| | 70,000 | | 70,000 |\n\n**First call account:** Dr share capital 60,000; Cr bank 59,700, Cr forfeited shares (transfer of unpaid 1,000 × 30p) 300.\n\n**Second call account:** Dr share capital 70,000; Cr bank 69,650, Cr forfeited shares (unpaid 1,000 × 35p) 350.\n\n**Forfeited shares account**\n\n| Dr | £ | Cr | £ |\n|---|---|---|---|\n| First call (unpaid) | 300 | Share capital (1,000 × £1) | 1,000 |\n| Second call (unpaid) | 350 | | |\n| Share capital (discount on re-issue) | 200 | | |\n| Share premium (balance) | 150 | | |\n| | 1,000 | | 1,000 |\n\n**Share capital account**\n\n| Dr | £ | Cr | £ |\n|---|---|---|---|\n| Forfeited shares | 1,000 | Application and allotment | 70,000 |\n| Balance c/f | 200,000 | First call | 60,000 |\n| | | Second call | 70,000 |\n| | | Bank (re-issue 1,000 × 80p) | 800 |\n| | | Forfeited shares (discount) | 200 |\n| | 201,000 | | 201,000 |\n\n**Bank:** 37,500 + 32,500 + 59,700 + 69,650 + 800 = **£200,150**.\n\n**Extract: equity**\n\n| | £ |\n|---|---|\n| Ordinary share capital (200,000 shares of £1, fully paid) | 200,000 |\n| Share premium | 150 |",
+  "marking_points": [
+   "Application and allotment with oversubscription (5 marks)",
+   "Calls and unpaid amounts (4 marks)",
+   "Forfeiture and re-issue entries (6 marks)",
+   "Share capital account, bank total and extract (5 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T011",
+  "topic": "7. Formation of Companies and Issue of Shares",
+  "marks": 10,
+  "question": "(a) State the purposes for which the share premium account may be applied under CAMA 2020. (4 marks)\n\n(b) Distinguish between a rights issue and a bonus issue. (3 marks)\n\n(c) A company makes a 1-for-4 rights issue at ₦2 per share when the market price is ₦3. Calculate the theoretical ex-rights price. (3 marks)",
+  "model_answer": "**(a)** Under CAMA 2020 s.145(4), the share premium account may be applied in: (1) paying up unissued shares to be issued to members as fully paid **bonus shares**; (2) writing off the **preliminary expenses** of a newly incorporated company; (3) writing off the **expenses of, or commission paid on, any issue of shares**; (4) providing for the **premium payable on redemption** of redeemable shares. Otherwise it is treated as paid-up share capital and cannot be distributed.\n\n**(b)** A **rights issue** offers new shares for cash to existing shareholders in proportion to their holdings, usually below market price; it raises cash. A **bonus issue** gives free shares to existing shareholders by capitalising reserves; it raises no cash and only changes the composition of equity.\n\n**(c)** TERP = (4 × ₦3 + 1 × ₦2) ÷ 5 = 14 ÷ 5 = **₦2.80**.",
+  "marking_points": [
+   "(a) Four uses (4 marks)",
+   "(b) Distinction (3 marks)",
+   "(c) TERP (3 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T012",
+  "topic": "8. Redemption of Shares, Treasury Shares and Debentures",
+  "marks": 15,
+  "question": "(a) State five conditions under CAMA 2020 that must be met before a company purchases its own shares, and two rules that apply to treasury shares. (7 marks)\n\n(b) A company redeems 100,000 ₦1 redeemable preference shares at a premium of 10%. To finance part of the redemption it issues 60,000 ordinary shares of ₦1 each at ₦1.25. The premium on redemption is charged to the share premium account. Show the journal entries (narrations not required) and explain the purpose of the capital redemption reserve. (8 marks)",
+  "model_answer": "**(a) Conditions (s.184):** (1) the articles permit it; (2) approval by special resolution; (3) only fully paid shares, with terms providing for payment; (4) notice published in two national newspapers within 7 days of the resolution; (5) a statutory declaration of solvency filed with the Commission within 15 days of publication; (6) after the purchase there remain issued shares other than redeemable or treasury shares; (7) payment from distributable profits (s.185). Creditors and dissenting shareholders may apply to court within six weeks.\n\n**Treasury shares (s.187, s.189):** not more than 15% of the nominal value of any class may be held; no voting or other rights may be exercised; no dividends or distributions are paid on them; they may be sold for cash or transferred under an employees' share scheme.\n\n**(b) Journal entries**\n\n| | Dr ₦ | Cr ₦ |\n|---|---|---|\n| Bank | 75,000 | |\n| Ordinary share capital | | 60,000 |\n| Share premium | | 15,000 |\n| Redeemable preference share capital | 100,000 | |\n| Share premium (premium on redemption) | 10,000 | |\n| Preference shareholders (redemption) account | | 110,000 |\n| Retained earnings | 25,000 | |\n| Capital redemption reserve (100,000 − 75,000) | | 25,000 |\n| Preference shareholders (redemption) account | 110,000 | |\n| Bank | | 110,000 |\n\n**Purpose of the CRR:** where shares are redeemed other than out of a fresh issue, an amount equal to the nominal value redeemed is transferred from distributable profits to the CRR (s.182(4)). The CRR is treated as paid-up share capital, so the company's permanent capital, which protects creditors, is not reduced by the payment to shareholders.",
+  "marking_points": [
+   "(a) Five conditions (5 marks); two treasury share rules (2 marks)",
+   "(b) Fresh issue entry (2 marks); redemption entry (2 marks); CRR entry (2 marks); payment and purpose of CRR (2 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T013",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "marks": 15,
+  "question": "(a) List the components of a complete set of financial statements under IAS 1. (4 marks)\n\n(b) Explain four general features of financial statements under IAS 1. (4 marks)\n\n(c) Distinguish between a change in accounting policy, a change in accounting estimate and a prior period error under IAS 8, giving an example and the accounting treatment of each. (7 marks)",
+  "model_answer": "**(a)** (1) Statement of financial position; (2) statement of profit or loss and other comprehensive income; (3) statement of changes in equity; (4) statement of cash flows; (5) notes, including material accounting policy information; (6) comparative information; (7) an opening statement of financial position for the earliest comparative period when a policy is applied retrospectively or items are restated or reclassified.\n\n**(b)** Any four: **fair presentation and compliance** with IFRS; **going concern** (prepared on the basis that the entity will continue unless management intends or must liquidate); **accrual basis** (except cash flows); **materiality and aggregation** (material classes shown separately); **no offsetting** unless required or permitted; **frequency** (at least annually); **comparative information**; **consistency** of presentation.\n\n**(c)**\n\n| | Meaning | Example | Treatment |\n|---|---|---|---|\n| Change in accounting policy | Change in principles, bases or rules applied; only if required by IFRS or gives reliable and more relevant information | Moving PPE from the cost model to the revaluation model; FIFO to weighted average | Retrospective (restate comparatives), except revaluation under IAS 16 |\n| Change in accounting estimate | Revision of an amount subject to measurement uncertainty | Revised useful life, residual value, receivables allowance | Prospective (current and future periods) |\n| Prior period error | Omission or misstatement in past statements from failure to use or misuse of reliable information | Depreciation omitted last year | Retrospective restatement of comparatives and opening balances |",
+  "marking_points": [
+   "(a) Components (4 marks)",
+   "(b) Four features (4 marks)",
+   "(c) Each item with example and treatment (7 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T014",
+  "topic": "9. Company Financial Statements: IAS 1 and IAS 8",
+  "marks": 10,
+  "question": "At 1 January 2025 the equity of Wale Plc was: share capital (₦1 shares) ₦1,000,000; share premium ₦200,000; retained earnings ₦3,000,000. During 2025: (i) 500,000 shares were issued at ₦1.50 each; (ii) profit for the year was ₦800,000; (iii) land was revalued, giving a gain of ₦150,000; (iv) a dividend of ₦300,000 was paid; (v) a final dividend of ₦400,000 was proposed after the year end.\n\nPrepare the statement of changes in equity for the year ended 31 December 2025, and explain the treatment of item (v).",
+  "model_answer": "**Statement of changes in equity for the year ended 31 December 2025 (₦'000)**\n\n| | Share capital | Share premium | Revaluation surplus | Retained earnings | Total |\n|---|---|---|---|---|---|\n| At 1 January 2025 | 1,000 | 200 | – | 3,000 | 4,200 |\n| Issue of shares | 500 | 250 | – | – | 750 |\n| Profit for the year | – | – | – | 800 | 800 |\n| Other comprehensive income: revaluation | – | – | 150 | – | 150 |\n| Dividend paid | – | – | – | (300) | (300) |\n| **At 31 December 2025** | **1,500** | **450** | **150** | **3,500** | **5,600** |\n\n**Item (v):** a dividend proposed after the reporting date is not a liability at 31 December 2025 (IAS 10), so it is not recognised; it is disclosed in the notes.",
+  "marking_points": [
+   "Opening balances (1 mark)",
+   "Share issue split (2 marks)",
+   "Profit and OCI (2 marks)",
+   "Dividend paid and closing balances (3 marks)",
+   "Proposed dividend treatment (2 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T015",
+  "topic": "10. Inventories (IAS 2), Property, Plant and Equipment (IAS 16) and Investment Property (IAS 40)",
+  "marks": 15,
+  "question": "(a) Explain how inventories are measured under IAS 2, stating two costs that are excluded from cost. An item costing ₦50 can be sold for ₦60 after repairs of ₦8 and selling costs of ₦7: at what amount should it be carried? (5 marks)\n\n(b) A building cost ₦1,000,000 and has accumulated depreciation of ₦200,000. It is revalued to ₦1,100,000; its remaining useful life is 20 years. Calculate the revaluation surplus, the new annual depreciation and the annual transfer from revaluation surplus to retained earnings. (5 marks)\n\n(c) Explain what investment property is under IAS 40 and how the fair value model differs from the IAS 16 revaluation model. (5 marks)",
+  "model_answer": "**(a)** Inventories are measured at the **lower of cost and net realisable value**. Cost includes purchase costs, conversion costs (with fixed overheads based on normal capacity) and other costs to bring them to their present location and condition. Excluded: abnormal wastage, storage costs (unless necessary in production), administrative overheads unrelated to production, selling costs. Cost formulas: FIFO or weighted average (no LIFO).\n\nNRV = 60 − 8 − 7 = ₦45. Carry at **₦45** (lower than cost ₦50); the ₦5 write-down is an expense.\n\n**(b)** Surplus = 1,100,000 − 800,000 = **₦300,000** (to OCI). New depreciation = 1,100,000 ÷ 20 = **₦55,000** a year. Depreciation on the old carrying amount would be 800,000 ÷ 20 = 40,000, so the excess depreciation of **₦15,000** a year (300,000 ÷ 20) may be transferred from revaluation surplus to retained earnings.\n\n**(c)** Investment property is land or buildings held to earn rentals or for capital appreciation (or both), not for use in production or administration or for sale in the ordinary course of business. Under the **IAS 40 fair value model**, the property is remeasured to fair value at each reporting date, changes go to **profit or loss**, and no depreciation is charged. Under the **IAS 16 revaluation model**, increases go to **OCI** (revaluation surplus), decreases go first against the surplus, and the asset is still **depreciated**.",
+  "marking_points": [
+   "(a) Measurement rule, exclusions and NRV calculation (5 marks)",
+   "(b) Surplus, depreciation and transfer (5 marks)",
+   "(c) Definition and comparison of models (5 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T016",
+  "topic": "11. Statement of Cash Flows (IAS 7)",
+  "marks": 20,
+  "question": "The statements of financial position of Kola Plc at 31 December were (₦'000):\n\n| | 2025 | 2024 |\n|---|---|---|\n| Property, plant and equipment | 600 | 500 |\n| Inventories | 70 | 80 |\n| Trade receivables | 75 | 60 |\n| Cash | 25 | 20 |\n| **Total assets** | **770** | **660** |\n| Share capital | 350 | 300 |\n| Share premium | 70 | 50 |\n| Retained earnings | 208 | 158 |\n| Loan | 80 | 100 |\n| Trade payables | 52 | 40 |\n| Tax payable | 10 | 12 |\n| **Total equity and liabilities** | **770** | **660** |\n\nFor 2025: profit before tax ₦90,000 after charging depreciation ₦50,000 and interest ₦8,000 (all paid), and after crediting a gain of ₦6,000 on selling equipment with a carrying amount of ₦20,000. The tax charge was ₦15,000 and dividends of ₦25,000 were paid. There were no revaluations.\n\nPrepare the statement of cash flows for the year ended 31 December 2025 using the indirect method.",
+  "model_answer": "**Statement of cash flows for the year ended 31 December 2025 (₦'000)**\n\n| Operating activities | | |\n|---|---|---|\n| Profit before tax | 90 | |\n| Depreciation | 50 | |\n| Interest expense | 8 | |\n| Gain on disposal | (6) | |\n| Decrease in inventories | 10 | |\n| Increase in receivables | (15) | |\n| Increase in payables | 12 | |\n| Cash generated from operations | 149 | |\n| Interest paid | (8) | |\n| Tax paid (W1) | (17) | |\n| **Net cash from operating activities** | | **124** |\n| **Investing activities** | | |\n| Purchase of PPE (W2) | (170) | |\n| Proceeds from sale of equipment (20 + 6) | 26 | |\n| **Net cash used in investing activities** | | **(144)** |\n| **Financing activities** | | |\n| Proceeds from share issue (50 + 20) | 70 | |\n| Repayment of loan (100 − 80) | (20) | |\n| Dividends paid | (25) | |\n| **Net cash from financing activities** | | **25** |\n| **Net increase in cash** | | **5** |\n| Cash at 1 January 2025 | | 20 |\n| **Cash at 31 December 2025** | | **25** |\n\nW1 Tax paid = 12 + 15 − 10 = 17.\nW2 PPE purchased = 600 − 500 + 50 + 20 = 170.\nCheck on retained earnings: 158 + (90 − 15) − 25 = 208.",
+  "marking_points": [
+   "Operating section with adjustments (8 marks)",
+   "Tax paid working (2 marks)",
+   "Investing section with PPE working (4 marks)",
+   "Financing section (4 marks)",
+   "Reconciliation of cash (2 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T017",
+  "topic": "12. Income Taxes (IAS 12): Current and Deferred Tax",
+  "marks": 20,
+  "question": "(a) Briefly discuss the position of IAS 12 on: (i) temporary difference; (ii) conditions that give rise to deferred tax assets and liabilities; (iii) measurement of deferred tax; (iv) recognition of deferred tax assets. (8 marks)\n\n(b) Tricia Ltd bought equipment for ₦1,000,000 on 1 January 2020 and depreciates it straight line over five years with no residual value. Capital allowance is 50% a year on a straight-line basis. Profit before depreciation is ₦800,000 a year for each of the five years, and the tax rate is 30%. For each year calculate: the tax base; the temporary difference; the closing deferred tax liability; the current tax; and the total tax expense. (12 marks)",
+  "model_answer": "**(a)** (i) A **temporary difference** is the difference between the carrying amount of an asset or liability and its tax base. (ii) A **taxable** temporary difference (e.g. asset carrying amount above tax base) gives a **deferred tax liability**; a **deductible** temporary difference (e.g. carrying amount below tax base, provisions not yet deductible) and unused tax losses give a **deferred tax asset**. (iii) Deferred tax is measured at the tax rates expected to apply when the asset is realised or liability settled, based on laws **enacted or substantively enacted** by the reporting date, reflecting the expected manner of recovery; it is **not discounted**. (iv) A deferred tax asset is recognised only to the extent that it is **probable** that taxable profit will be available against which it can be used; it is reviewed at each reporting date.\n\n**(b)** (₦'000)\n\n| Year | 2020 | 2021 | 2022 | 2023 | 2024 |\n|---|---|---|---|---|---|\n| Carrying amount | 800 | 600 | 400 | 200 | 0 |\n| Tax base (cost − capital allowances) | 500 | 0 | 0 | 0 | 0 |\n| Temporary difference | 300 | 600 | 400 | 200 | 0 |\n| Closing DTL at 30% | 90 | 180 | 120 | 60 | 0 |\n| Deferred tax charge / (credit) | 90 | 90 | (60) | (60) | (60) |\n| Taxable profit (800 − capital allowance) | 300 | 300 | 800 | 800 | 800 |\n| Current tax at 30% | 90 | 90 | 240 | 240 | 240 |\n| **Total tax expense** | **180** | **180** | **180** | **180** | **180** |\n\nAccounting profit is 800 − 200 = 600 each year, and 30% × 600 = 180. Deferred tax makes the total tax expense match the accounting profit.",
+  "marking_points": [
+   "(a) Two marks for each part (8 marks)",
+   "(b) Tax base and temporary differences (4 marks)",
+   "(b) Deferred tax balances and movements (4 marks)",
+   "(b) Current tax and total tax expense (4 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T018",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "marks": 15,
+  "question": "(a) State the conditions for recognising a provision under IAS 37 and distinguish between a contingent liability and a contingent asset. (6 marks)\n\n(b) A company sells goods with a one-year warranty. If all goods sold needed minor repairs the cost would be ₦100,000; if all needed major repairs the cost would be ₦400,000. Experience shows 80% need no repairs, 15% minor repairs and 5% major repairs. Calculate the warranty provision. (3 marks)\n\n(c) Define fair value under IFRS 13 and explain the fair value hierarchy. (6 marks)",
+  "model_answer": "**(a)** A provision is recognised when: (1) there is a present obligation (legal or constructive) as a result of a past event; (2) an outflow of resources is probable; and (3) a reliable estimate can be made. A **contingent liability** is a possible obligation depending on uncertain future events (or a present obligation where the outflow is not probable or cannot be measured reliably); it is not recognised but is disclosed unless the outflow is remote. A **contingent asset** is a possible asset depending on uncertain future events; it is not recognised, but is disclosed when an inflow is probable and recognised only when virtually certain.\n\n**(b)** Expected value = (80% × 0) + (15% × 100,000) + (5% × 400,000) = 15,000 + 20,000 = **₦35,000**.\n\n**(c)** Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date (an exit price). Hierarchy: **Level 1**: quoted (unadjusted) prices in active markets for identical items that the entity can access; **Level 2**: other observable inputs, such as quoted prices for similar items or observable interest rates; **Level 3**: unobservable inputs, such as the entity's own assumptions in a valuation model.",
+  "marking_points": [
+   "(a) Recognition criteria (3 marks); contingent items (3 marks)",
+   "(b) Expected value (3 marks)",
+   "(c) Definition (2 marks); three levels (4 marks)"
+  ]
+ },
+ {
+  "id": "ACC301-T019",
+  "topic": "13. Provisions (IAS 37), Related Parties (IAS 24) and Fair Value (IFRS 13)",
+  "marks": 10,
+  "question": "(a) Explain the objective of IAS 24 Related Party Disclosures. (2 marks)\n\n(b) Identify, with reasons, which of the following are related parties of Ayo Plc: (i) the wife of Ayo Plc's managing director; (ii) Ayo Plc's main bank; (iii) a subsidiary of Ayo Plc's parent company; (iv) a company that shares one director with Ayo Plc but has no other link; (v) the pension plan for Ayo Plc's employees. (5 marks)\n\n(c) State three disclosures required by IAS 24. (3 marks)",
+  "model_answer": "**(a)** To ensure that financial statements draw attention to the possibility that the financial position and profit or loss may have been affected by the existence of related parties and by transactions and balances with them, which may not be on normal commercial terms.\n\n**(b)** (i) **Related**: a close family member (spouse) of key management personnel. (ii) **Not related**: a provider of finance is not a related party merely because of its normal dealings. (iii) **Related**: fellow subsidiaries in the same group. (iv) **Not related**: having one director in common does not by itself make two entities related. (v) **Related**: a post-employment benefit plan for the entity's employees.\n\n**(c)** Any three: relationships between parents and subsidiaries, whether or not there were transactions; key management personnel compensation in total and by category (short-term, post-employment, other long-term, termination, share-based); for related party transactions, the nature of the relationship, the amount of transactions, outstanding balances and their terms, and any allowance for doubtful debts on them.",
+  "marking_points": [
+   "(a) Objective (2 marks)",
+   "(b) One mark each with reason (5 marks)",
+   "(c) Three disclosures (3 marks)"
+  ]
+ }
+]
