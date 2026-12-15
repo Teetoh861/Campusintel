@@ -708,6 +708,9 @@ for (const output of outputs) {
   }
 }
 outputs.push(...require('./new-courses-13dec-catalogue.cjs').outputs(), ...batch11.outputs(newTheory))
+// ACC-CM301 and ACC-CM307 run 40 minutes, so they are calculation courses for Campus Bot (20261215111000). The layer is later
+// than every pack whose rollbacks open the earlier layers' tests above, so its test undoes none of them.
+outputs.push(...calculationOutputs('update-2026-12-13'))
 require('./new-courses-13dec-tests.cjs').updateOutputs(outputs, layers, after)
 if (process.argv[2] === '--check') {
   for (const [filename, generated] of outputs) {
