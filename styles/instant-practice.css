@@ -1,13 +1,15 @@
-/* styles/instant-practice.css — Practice by topic and instant feedback, on the Practice primitives of student-app.css.
+/* styles/instant-practice.css — Practice by topic, instant feedback and Your progress, on the Practice primitives of
+   student-app.css.
    Phone first: 32px between sections, 16px inside cards; marks are never colour alone (icon + label on every mark). */
 
 /* Topic rows: one row per topic on the Practise by topic and Notes pages, the whole row taps. Full width on a phone.
    The course page's study cards are rows of the same kind, so every card shares the lists' width and they line up. */
 .student-topic-list, .student-topic-card { max-width: 720px; }
 .student-topic-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
-/* A card with two choices (Practise by topic, Exam mode): one card, a line between its rows. */
+/* A card of choices (Practise by topic, Exam mode, Your progress): one card, a line between its rows. Rows between the
+   first and the last are square, so their line runs straight to the card's edges. */
 .student-topic-choices { border: 1px solid var(--student-border); border-radius: 16px; background: var(--student-surface); }
-.student-topic-choices > .student-topic-row { border: 0; background: transparent; }
+.student-topic-choices > .student-topic-row { border: 0; border-radius: 0; background: transparent; }
 @media (hover: hover) and (pointer: fine) {
   .student-topic-choices > .student-topic-row:hover { background: var(--student-surface-muted); }
 }
@@ -23,7 +25,7 @@
 .student-topic-number { flex: none; min-width: 24px; color: var(--student-text-muted); font-size: 14px; font-weight: 650; font-variant-numeric: tabular-nums; }
 .student-topic-text { display: grid; flex: 1; gap: 2px; min-width: 0; }
 .student-topic-text > b { font-size: 16px; font-weight: 650; line-height: 1.35; overflow-wrap: anywhere; }
-.student-topic-text > span { color: var(--student-text-muted); font-size: 14px; line-height: 1.4; }
+.student-topic-text > span { color: var(--student-text-muted); font-size: 14px; line-height: 1.4; text-wrap: balance; }
 .student-topic-go { flex: none; color: var(--student-text-muted); }
 
 /* The attempt: Exit, the topic and position in the bar, the question, Next pinned to the bottom of the screen. */
@@ -55,4 +57,36 @@
 
 @media (forced-colors: active) {
   .student-practice-option.student-instant-option[data-mark] { border-width: 2px; }
+}
+
+/* Your progress: one course's report in the topic lists' column. A band is a square of its colour beside its word, never
+   colour alone and never a pill. Practise sits under its topic on a phone and beside it from tablet up. */
+.student-progress { display: grid; gap: 32px; max-width: 720px; }
+.student-progress-summary { display: grid; gap: 4px; }
+.student-progress-headline { margin: 0; color: var(--student-text); font-size: 18px; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; text-wrap: balance; }
+.student-progress-section { display: grid; gap: 12px; min-width: 0; }
+.student-progress-list, .student-progress-exams { margin: 0; padding: 0; list-style: none; border: 1px solid var(--student-border); border-radius: 16px; background: var(--student-surface); }
+.student-progress-list > li { display: flex; flex-direction: column; align-items: stretch; gap: 12px; padding: 16px; }
+.student-progress-list > li + li { border-top: 1px solid var(--student-border); }
+.student-progress-list > li > a { align-self: flex-start; }
+.student-progress-band { color: var(--student-text); white-space: nowrap; }
+.student-progress-swatch { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 2px; background: var(--student-text-muted); }
+.student-progress-band[data-band='strong'] > .student-progress-swatch { background: var(--student-success); }
+.student-progress-band[data-band='average'] > .student-progress-swatch { background: var(--ci-brand-orange); }
+.student-progress-band[data-band='weak'] > .student-progress-swatch { background: var(--student-error); }
+.student-progress-exams { display: grid; gap: 12px; padding: 16px; }
+.student-progress-exams > li { display: grid; grid-template-columns: 56px minmax(0, 1fr) 44px; align-items: center; gap: 12px; font-size: 14px; line-height: 1.4; }
+.student-progress-exam-date { color: var(--student-text-muted); white-space: nowrap; }
+.student-progress-exam-bar { height: 10px; overflow: hidden; border-radius: 5px; background: var(--student-signal-track); }
+.student-progress-exam-bar > span { display: block; height: 100%; border-radius: inherit; background: var(--student-primary); }
+.student-progress-exam-score { color: var(--student-text); font-weight: 650; text-align: right; font-variant-numeric: tabular-nums; }
+.student-progress-single { margin: 0; color: var(--student-text); font-size: 16px; font-weight: 650; }
+@media (min-width: 768px) {
+  .student-progress-list > li { flex-direction: row; align-items: center; gap: 16px; }
+  .student-progress-list > li > a { align-self: auto; flex: none; }
+}
+@media (forced-colors: active) {
+  .student-progress-swatch { forced-color-adjust: none; }
+  .student-progress-exam-bar { border: 1px solid CanvasText; }
+  .student-progress-exam-bar > span { background: CanvasText; forced-color-adjust: none; }
 }
