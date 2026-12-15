@@ -67,6 +67,8 @@ const OVERVIEW_TEXT = { AMS101: EXAM_LINE,
     'ECO201',
     // The final pack's new guides (30 Nov 2026): her new line too. LAG-BUA221's guide creates no overview (GUIDE_IMPORTS).
     'BUA313', 'LAG-EHR215', 'ECO203',
+    // First guides from the owner's 13 Dec update: every cover has the standard exam line, as BUA313's does.
+    'PSY-CM101', 'EHR303', 'ACC-CM301', 'ACC-CM307',
   ].map(code => [code, EXAM_LINE_2026])),
   INS301: 'Expect theory questions, where you define, list, explain and distinguish, as well as objective questions and short calculations (risk value, matrix scores, frequency and severity, expected loss).',
   INS303: 'A final comprehensive exam or project. Be ready for objective questions and theory questions where you define, explain and calculate (average, business interruption, reinsurance shares).' }

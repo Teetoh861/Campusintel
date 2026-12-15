@@ -1,0 +1,2940 @@
+[
+ {
+  "id": "EHR303-01-001",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "Industrial conflict can be described as:",
+  "options": {
+   "A": "Any disagreement or grievance concerning terms of employment and working conditions",
+   "B": "Any disagreement between two ethnic groups",
+   "C": "A disagreement between husband and wife",
+   "D": "A political dispute between parties"
+  },
+  "answer": "A",
+  "explanation": "Industrial conflict is any disagreement or grievance about terms of employment and working conditions. Its link to employment separates it from ethnic, marital or political conflict."
+ },
+ {
+  "id": "EHR303-01-002",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "A conflict is best described as a disagreement on issues that are:",
+  "options": {
+   "A": "Always negotiable",
+   "B": "Non-negotiable",
+   "C": "Short-term and easily settled",
+   "D": "Settled only by the courts"
+  },
+  "answer": "B",
+  "explanation": "A conflict involves non-negotiable issues, so changing the positions of those involved is difficult. A dispute concerns negotiable issues."
+ },
+ {
+  "id": "EHR303-01-003",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "A dispute is:",
+  "options": {
+   "A": "A long-term disagreement on non-negotiable values",
+   "B": "Any strike action",
+   "C": "A short-term disagreement on negotiable issues that can be resolved amicably",
+   "D": "A conflict that can never be resolved"
+  },
+  "answer": "C",
+  "explanation": "A dispute is short-term and concerns negotiable issues, so reason and communication can usually settle it."
+ },
+ {
+  "id": "EHR303-01-004",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "According to Burton (1990), which statement is correct?",
+  "options": {
+   "A": "A conflict always turns into a dispute on its own",
+   "B": "Disputes and conflicts are exactly the same",
+   "C": "Conflicts are easier to resolve than disputes",
+   "D": "A dispute left unchecked can turn into a conflict, but a conflict hardly turns into a dispute without intervention"
+  },
+  "answer": "D",
+  "explanation": "Burton (1990) noted that unchecked disputes can grow into conflicts, while conflicts rarely become disputes without intervention."
+ },
+ {
+  "id": "EHR303-01-005",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The main difference between conflict and dispute is that:",
+  "options": {
+   "A": "Reason and communication do not always resolve a conflict but generally help resolve a dispute",
+   "B": "Disputes involve violence but conflicts do not",
+   "C": "Conflicts are short-term while disputes are long-term",
+   "D": "Only managers can be in conflict"
+  },
+  "answer": "A",
+  "explanation": "Reason and communication usually work on disputes, which involve negotiable issues, but do not always resolve conflicts."
+ },
+ {
+  "id": "EHR303-01-006",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "Industrial conflict differs from religious, ethnic or political conflict mainly because of its link with:",
+  "options": {
+   "A": "Religion",
+   "B": "Employment",
+   "C": "Ethnicity",
+   "D": "Elections"
+  },
+  "answer": "B",
+  "explanation": "Industrial conflict is directly linked to employment: terms of employment and working conditions."
+ },
+ {
+  "id": "EHR303-01-007",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The three epochs in which undesirable workplace conditions produced conflict are:",
+  "options": {
+   "A": "Socialism, communism and capitalism",
+   "B": "Stone age, iron age and industrial age",
+   "C": "Slavery, feudalism and capitalism",
+   "D": "Colonialism, independence and democracy"
+  },
+  "answer": "C",
+  "explanation": "The origin of industrial conflict is traced through slavery, feudalism and capitalism."
+ },
+ {
+  "id": "EHR303-01-008",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "Under feudalism, the serfs were:",
+  "options": {
+   "A": "Personal property of the masters",
+   "B": "Free to sell their labour in factories",
+   "C": "Owners of the means of production",
+   "D": "Tied to the land of a particular manor or estate"
+  },
+  "answer": "D",
+  "explanation": "Serfs were no longer personal property, unlike slaves, but they were tied to the land of a manor and had to stay when it changed hands."
+ },
+ {
+  "id": "EHR303-01-009",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "In the era of capitalism, the greatest wealth was produced by:",
+  "options": {
+   "A": "Machines in factories and mines",
+   "B": "Agriculture on feudal estates",
+   "C": "Slaves on plantations",
+   "D": "Hunting and gathering"
+  },
+  "answer": "A",
+  "explanation": "Under capitalism, wealth came mainly from machine production in factories and mines."
+ },
+ {
+  "id": "EHR303-01-010",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "Under capitalism, when serfs became legally free to seek employment, their labour became:",
+  "options": {
+   "A": "Free of any exploitation",
+   "B": "A commodity to be bought and sold",
+   "C": "Owned by the state",
+   "D": "Tied to the land"
+  },
+  "answer": "B",
+  "explanation": "Freed serfs sought work in capitalist enterprises, so their labour became a commodity, something bought and sold."
+ },
+ {
+  "id": "EHR303-01-011",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The bourgeoisie who dominated capitalism originated from:",
+  "options": {
+   "A": "The slaves of the Roman Empire",
+   "B": "The serfs tied to the land",
+   "C": "The merchants and craftsmen of the feudal epoch",
+   "D": "The landlords of the feudal era"
+  },
+  "answer": "C",
+  "explanation": "The bourgeoisie grew out of the merchants and craftsmen of feudal times and rose to become industrialists."
+ },
+ {
+  "id": "EHR303-01-012",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The Luddite movement was a labour struggle against:",
+  "options": {
+   "A": "Long working hours",
+   "B": "Low wages in mining",
+   "C": "Racial discrimination",
+   "D": "The introduction of new technology in the workplace"
+  },
+  "answer": "D",
+  "explanation": "The Luddites protested against new technology, preferring traditional methods of work, and smashed machines."
+ },
+ {
+  "id": "EHR303-01-013",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The Luddite movement took place in:",
+  "options": {
+   "A": "England, in the textile industry, from 1811 to 1813",
+   "B": "Chicago, USA, in 1886",
+   "C": "South Africa in 2012",
+   "D": "Nigeria in 1976"
+  },
+  "answer": "A",
+  "explanation": "The Luddite movement occurred in England's textile manufacturing industry from 1811 to 1813."
+ },
+ {
+  "id": "EHR303-01-014",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The Luddites expressed their conflict mainly through:",
+  "options": {
+   "A": "Peaceful petitions to Parliament",
+   "B": "Sabotage: smashing textile knitting frames",
+   "C": "Sit-down strikes",
+   "D": "Collective bargaining"
+  },
+  "answer": "B",
+  "explanation": "The Luddites resorted to sabotage, deliberately destroying machines such as knitting frames to frustrate their employers."
+ },
+ {
+  "id": "EHR303-01-015",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The Luddite movement took its name from:",
+  "options": {
+   "A": "Karl Marx",
+   "B": "Albert Parsons",
+   "C": "Ned Ludd, a legendary apprentice who smashed his machine after a foreman's reprimand",
+   "D": "A South African miner"
+  },
+  "answer": "C",
+  "explanation": "Ned Ludd, a legendary apprentice who smashed the machine he operated after a foreman's reprimand, gave the movement its name."
+ },
+ {
+  "id": "EHR303-01-016",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The Haymarket affair in Chicago was part of the struggle for:",
+  "options": {
+   "A": "Higher wages for miners",
+   "B": "Protection against new technology",
+   "C": "Independence from colonial rule",
+   "D": "An eight-hour working day"
+  },
+  "answer": "D",
+  "explanation": "The Haymarket affair of May 1886 was part of the eight-hour movement, when workers worked 10 to 14 hours a day."
+ },
+ {
+  "id": "EHR303-01-017",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The Haymarket Square meeting at which a bomb was thrown took place on:",
+  "options": {
+   "A": "4 May 1886",
+   "B": "16 August 2012",
+   "C": "1 May 1811",
+   "D": "11 November 1887"
+  },
+  "answer": "A",
+  "explanation": "The Haymarket Square meeting was on 4 May 1886. 11 November 1887 is when four of the leaders were hanged."
+ },
+ {
+  "id": "EHR303-01-018",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "Following the Haymarket affair, how many leaders of the movement were hanged?",
+  "options": {
+   "A": "Eight",
+   "B": "Four",
+   "C": "Thirty-four",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "Eight leaders were convicted; four were hanged on 11 November 1887, one died in prison and three were later pardoned."
+ },
+ {
+  "id": "EHR303-01-019",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The Marikana massacre took place in:",
+  "options": {
+   "A": "England's textile industry in 1811",
+   "B": "Chicago's factories in 1886",
+   "C": "South Africa's mining industry in August 2012",
+   "D": "Nigeria's oil industry in 1976"
+  },
+  "answer": "C",
+  "explanation": "The Marikana massacre happened on 16 August 2012 in South Africa's mining industry."
+ },
+ {
+  "id": "EHR303-01-020",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The Marikana massacre arose from a labour struggle for:",
+  "options": {
+   "A": "An eight-hour day",
+   "B": "Protection against machines",
+   "C": "Freedom from serfdom",
+   "D": "An increase in wages"
+  },
+  "answer": "D",
+  "explanation": "Marikana was a struggle for higher wages in the mining industry."
+ },
+ {
+  "id": "EHR303-01-021",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "How many miners were reported killed in the Marikana massacre?",
+  "options": {
+   "A": "34",
+   "B": "4",
+   "C": "78",
+   "D": "180"
+  },
+  "answer": "A",
+  "explanation": "34 miners were killed and 78 injured in the Marikana massacre."
+ },
+ {
+  "id": "EHR303-01-022",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "During the Marikana strike, the workers rejected representation by:",
+  "options": {
+   "A": "The ILO",
+   "B": "The National Union of Mineworkers (NUM), the recognised union",
+   "C": "The South African police",
+   "D": "The Association of Mineworkers and Construction Union (AMCU)"
+  },
+  "answer": "B",
+  "explanation": "The workers rejected the recognised union, the NUM, and the formal industrial relations institutions, and formed their own committee."
+ },
+ {
+  "id": "EHR303-01-023",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "Industrial conflicts are said to be more pronounced in the public sector because:",
+  "options": {
+   "A": "There are no trade unions in the public sector",
+   "B": "Owners manage public organisations directly",
+   "C": "Ownership and management are separate and workers have more freedom to express grievances",
+   "D": "Public sector workers are paid the highest wages"
+  },
+  "answer": "C",
+  "explanation": "In the public sector ownership and management are separate, and workers enjoy more freedom to express grievances."
+ },
+ {
+  "id": "EHR303-01-024",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "Which is NOT a reason why industrial conflict is inevitable?",
+  "options": {
+   "A": "Unequal power relations",
+   "B": "Management styles",
+   "C": "Social inequality and divergent interests",
+   "D": "Employers and workers always share identical interests"
+  },
+  "answer": "D",
+  "explanation": "Conflict is inevitable because interests differ. If employers and workers always shared identical interests there would be no conflict."
+ },
+ {
+  "id": "EHR303-01-025",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The employment contract can lead to conflict when:",
+  "options": {
+   "A": "One party fails to fulfil the expectations of the other",
+   "B": "Both parties fully meet their obligations",
+   "C": "The owner does all the work alone",
+   "D": "No one is employed"
+  },
+  "answer": "A",
+  "explanation": "Conflict arises when either employer or employee fails to meet the other's expectations under the employment contract."
+ },
+ {
+  "id": "EHR303-01-026",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The public sector comprises:",
+  "options": {
+   "A": "Organisations set up by individuals for profit",
+   "B": "Organisations established by government, including ministries, departments and agencies",
+   "C": "Only trade unions",
+   "D": "Only family businesses"
+  },
+  "answer": "B",
+  "explanation": "The public sector is made up of government organisations: ministries, departments and agencies."
+ },
+ {
+  "id": "EHR303-01-027",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "May Day (Workers' Day) has its origin in:",
+  "options": {
+   "A": "The Luddite movement",
+   "B": "The Marikana massacre",
+   "C": "The Haymarket affair and the eight-hour movement",
+   "D": "Feudal harvest festivals"
+  },
+  "answer": "C",
+  "explanation": "May Day, celebrated as Workers' Day in many countries including Nigeria, traces its origin to the Haymarket affair and the eight-hour movement."
+ },
+ {
+  "id": "EHR303-01-028",
+  "topic": "1. The Concept, Origin and Inevitability of Conflict",
+  "question": "The new union that grew during the Marikana strike was the:",
+  "options": {
+   "A": "National Union of Mineworkers (NUM)",
+   "B": "Nigeria Labour Congress (NLC)",
+   "C": "American Federation of Labour (AFL)",
+   "D": "Association of Mineworkers and Construction Union (AMCU)"
+  },
+  "answer": "D",
+  "explanation": "The AMCU grew as workers rejected the recognised NUM."
+ },
+ {
+  "id": "EHR303-02-001",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Conflict that occurs within one individual is called:",
+  "options": {
+   "A": "Intra-personal conflict",
+   "B": "Inter-personal conflict",
+   "C": "Intra-group conflict",
+   "D": "Inter-group conflict"
+  },
+  "answer": "A",
+  "explanation": "Intra-personal (intrapsychic) conflict happens inside one person, when ideas, values or emotions clash."
+ },
+ {
+  "id": "EHR303-02-002",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "You are angry at your boss but afraid to show it in case you are dismissed. This is an example of:",
+  "options": {
+   "A": "Inter-group conflict",
+   "B": "Intra-personal conflict",
+   "C": "Inter-organisational conflict",
+   "D": "Line and staff conflict"
+  },
+  "answer": "B",
+  "explanation": "The clash between anger and fear happens within one person, so it is intra-personal conflict."
+ },
+ {
+  "id": "EHR303-02-003",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Conflict between two co-workers is:",
+  "options": {
+   "A": "Intra-personal conflict",
+   "B": "Inter-organisational conflict",
+   "C": "Inter-personal conflict",
+   "D": "Intra-group conflict"
+  },
+  "answer": "C",
+  "explanation": "Inter-personal conflict occurs between individuals, such as co-workers, spouses or neighbours."
+ },
+ {
+  "id": "EHR303-02-004",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Conflict among members of the same work team is:",
+  "options": {
+   "A": "Inter-group conflict",
+   "B": "Inter-personal conflict only",
+   "C": "Inter-organisational conflict",
+   "D": "Intra-group conflict"
+  },
+  "answer": "D",
+  "explanation": "Intra-group conflict happens within a group, such as among team or work group members."
+ },
+ {
+  "id": "EHR303-02-005",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "At which level of conflict is negotiation said to be most complex?",
+  "options": {
+   "A": "Inter-group",
+   "B": "Intra-personal",
+   "C": "Inter-personal",
+   "D": "Intra-group"
+  },
+  "answer": "A",
+  "explanation": "Inter-group conflict involves many people interacting in many ways, so negotiation at this level is the most complex."
+ },
+ {
+  "id": "EHR303-02-006",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Conflict between the production department and the sales department is:",
+  "options": {
+   "A": "Intra-personal conflict",
+   "B": "Inter-group conflict",
+   "C": "Inter-organisational conflict",
+   "D": "Intra-group conflict"
+  },
+  "answer": "B",
+  "explanation": "Two departments are two groups, so conflict between them is inter-group conflict."
+ },
+ {
+  "id": "EHR303-02-007",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Conflict between two competing companies is:",
+  "options": {
+   "A": "Intra-organisational conflict",
+   "B": "Intra-group conflict",
+   "C": "Inter-organisational conflict",
+   "D": "Intra-personal conflict"
+  },
+  "answer": "C",
+  "explanation": "Inter-organisational conflict occurs between organisations."
+ },
+ {
+  "id": "EHR303-02-008",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "The prefix 'intra-' in forms of conflict means:",
+  "options": {
+   "A": "Between",
+   "B": "Against",
+   "C": "Outside",
+   "D": "Within"
+  },
+  "answer": "D",
+  "explanation": "Intra- means within; inter- means between."
+ },
+ {
+  "id": "EHR303-02-009",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Line and staff conflict arises mainly because:",
+  "options": {
+   "A": "Line managers often consider themselves superior to staff managers",
+   "B": "Staff managers own the company",
+   "C": "Line managers have no authority",
+   "D": "There are no departments in the organisation"
+  },
+  "answer": "A",
+  "explanation": "Studies show line managers often see themselves as superior to staff managers, which causes conflict on many issues."
+ },
+ {
+  "id": "EHR303-02-010",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Which is an example of unorganised conflict?",
+  "options": {
+   "A": "A union-called strike",
+   "B": "Absenteeism",
+   "C": "A lockout",
+   "D": "Picketing"
+  },
+  "answer": "B",
+  "explanation": "Unorganised conflict is expressed by individuals on their own, such as absenteeism, lateness and turnover."
+ },
+ {
+  "id": "EHR303-02-011",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "When parties decide that organised conflict cannot bring a solution, they may turn to:",
+  "options": {
+   "A": "Collective bargaining only",
+   "B": "The unitary approach",
+   "C": "Unorganised conflict such as absenteeism, late coming and turnover",
+   "D": "Inter-organisational conflict"
+  },
+  "answer": "C",
+  "explanation": "Workers who see no result from organised action may express conflict individually through absenteeism, lateness and turnover."
+ },
+ {
+  "id": "EHR303-02-012",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "A dispute relating to a claim under an existing agreement is a:",
+  "options": {
+   "A": "Dispute of interest",
+   "B": "Inter-group dispute",
+   "C": "Latent dispute",
+   "D": "Dispute of right"
+  },
+  "answer": "D",
+  "explanation": "A dispute of right concerns a claim under a current agreement, where the right exists but its application or interpretation is disputed."
+ },
+ {
+  "id": "EHR303-02-013",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "A dispute relating to a claim for something new, not covered by the existing agreement, is a:",
+  "options": {
+   "A": "Dispute of interest",
+   "B": "Dispute of right",
+   "C": "Interpretation dispute",
+   "D": "Grievance of right"
+  },
+  "answer": "A",
+  "explanation": "A dispute of interest is a claim for new or different terms not covered by the current agreement."
+ },
+ {
+  "id": "EHR303-02-014",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Disputes of interest usually originate from:",
+  "options": {
+   "A": "An individual's dismissal under existing rules",
+   "B": "Trade union demands for improvements in wages, benefits or other terms",
+   "C": "Misreading of an existing agreement",
+   "D": "Personal quarrels between colleagues"
+  },
+  "answer": "B",
+  "explanation": "Interest disputes come from union demands for better wages, fringe benefits, job security and other terms."
+ },
+ {
+  "id": "EHR303-02-015",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Disputes of interest are settled mainly through:",
+  "options": {
+   "A": "Referring to existing work rules only",
+   "B": "Dismissal of union leaders",
+   "C": "Bargaining power, negotiation and compromise",
+   "D": "Ignoring the demands"
+  },
+  "answer": "C",
+  "explanation": "Since interest disputes concern new terms, they are settled by negotiation, bargaining power and compromise."
+ },
+ {
+  "id": "EHR303-02-016",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Disputes of right are settled mainly by:",
+  "options": {
+   "A": "Strike action only",
+   "B": "Creating a new agreement",
+   "C": "Political lobbying",
+   "D": "Referring to the relevant provisions, contracts, work rules, laws or customs"
+  },
+  "answer": "D",
+  "explanation": "Rights disputes concern existing entitlements, so the relevant agreements, rules and laws are referred to, often through a grievance procedure."
+ },
+ {
+  "id": "EHR303-02-017",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Disputes over the interpretation and application of collective agreements are called:",
+  "options": {
+   "A": "Interpretation disputes",
+   "B": "Interest disputes",
+   "C": "Sympathy disputes",
+   "D": "Latent disputes"
+  },
+  "answer": "A",
+  "explanation": "When the dispute is about how a collective agreement should be interpreted or applied, it is called an interpretation dispute, a type of dispute of right."
+ },
+ {
+  "id": "EHR303-02-018",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Which issue would typically be a dispute of right?",
+  "options": {
+   "A": "A union demand for a new housing allowance",
+   "B": "A worker's claim that overtime under the agreement was paid at the wrong rate",
+   "C": "A proposal for a new pension scheme",
+   "D": "A demand for a 30% wage increase"
+  },
+  "answer": "B",
+  "explanation": "The overtime rate already exists in the agreement; the dispute is over its application, so it is a dispute of right."
+ },
+ {
+  "id": "EHR303-02-019",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Disputes of right usually involve:",
+  "options": {
+   "A": "The whole nation",
+   "B": "Only employers' associations",
+   "C": "Individual workers or a group protesting an act of management that violates their rights",
+   "D": "Only government ministries"
+  },
+  "answer": "C",
+  "explanation": "Rights disputes typically involve an individual or group protesting a management act they see as violating their rights."
+ },
+ {
+  "id": "EHR303-02-020",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "The dividing line between disputes of right and interest is sometimes:",
+  "options": {
+   "A": "Always perfectly clear",
+   "B": "Fixed by the Constitution",
+   "C": "Irrelevant to settlement",
+   "D": "Grey, as one side may claim a right while the other says it is a new matter of interest"
+  },
+  "answer": "D",
+  "explanation": "The line can be grey: one side may claim something as a right while the other insists it is a new matter of interest."
+ },
+ {
+  "id": "EHR303-02-021",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "A dispute of right that both sides accept as such can be dealt with by:",
+  "options": {
+   "A": "A procedural agreement, such as a grievance procedure",
+   "B": "A general strike",
+   "C": "A new substantive agreement only",
+   "D": "The unitary approach"
+  },
+  "answer": "A",
+  "explanation": "A clearly accepted dispute of right can be handled through a procedural agreement such as a grievance or dispute procedure."
+ },
+ {
+  "id": "EHR303-02-022",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Conflict within one organisation between management and its workers' union is:",
+  "options": {
+   "A": "Inter-organisational conflict",
+   "B": "Intra-organisational conflict",
+   "C": "Intra-personal conflict",
+   "D": "Inter-personal conflict only"
+  },
+  "answer": "B",
+  "explanation": "Both parties belong to the same organisation, so the conflict is intra-organisational."
+ },
+ {
+  "id": "EHR303-02-023",
+  "topic": "2. Forms and Types of Conflict",
+  "question": "Conflict between a supervisor and subordinates at different levels of the hierarchy is described as:",
+  "options": {
+   "A": "Horizontal conflict",
+   "B": "Inter-organisational conflict",
+   "C": "Vertical conflict",
+   "D": "Intra-personal conflict"
+  },
+  "answer": "C",
+  "explanation": "Vertical conflict is between levels of the hierarchy; horizontal conflict is between units at the same level."
+ },
+ {
+  "id": "EHR303-03-001",
+  "topic": "3. Stages of Conflict",
+  "question": "The five stages of conflict were described by:",
+  "options": {
+   "A": "Karl Marx",
+   "B": "Alan Fox",
+   "C": "Daniel Goleman",
+   "D": "Louis Pondy"
+  },
+  "answer": "D",
+  "explanation": "Louis Pondy (1967) described five stages of conflict: latent, perceived, felt, manifest and aftermath."
+ },
+ {
+  "id": "EHR303-03-002",
+  "topic": "3. Stages of Conflict",
+  "question": "The correct order of Pondy's stages of conflict is:",
+  "options": {
+   "A": "Latent, perceived, felt, manifest, aftermath",
+   "B": "Manifest, felt, perceived, latent, aftermath",
+   "C": "Perceived, latent, manifest, felt, aftermath",
+   "D": "Felt, latent, perceived, aftermath, manifest"
+  },
+  "answer": "A",
+  "explanation": "Conflict moves from latent conditions to perception, then feelings, then open behaviour, and finally its aftermath."
+ },
+ {
+  "id": "EHR303-03-003",
+  "topic": "3. Stages of Conflict",
+  "question": "The stage at which the conditions for conflict exist but have not yet come into the open is:",
+  "options": {
+   "A": "Manifest conflict",
+   "B": "Latent conflict",
+   "C": "Organised conflict",
+   "D": "Conflict aftermath"
+  },
+  "answer": "B",
+  "explanation": "Latent conflict exists but is not shown openly; the conditions for conflict are present."
+ },
+ {
+  "id": "EHR303-03-004",
+  "topic": "3. Stages of Conflict",
+  "question": "The stage at which people perceive that conflicting conditions could exist, whether true or not, is:",
+  "options": {
+   "A": "Manifest conflict",
+   "B": "Conflict aftermath",
+   "C": "Perceived conflict",
+   "D": "Latent conflict"
+  },
+  "answer": "C",
+  "explanation": "Perceived conflict is awareness that conflicting conditions could exist; the perception may be true or false."
+ },
+ {
+  "id": "EHR303-03-005",
+  "topic": "3. Stages of Conflict",
+  "question": "The stage at which the parties become emotionally involved, feeling tension, anxiety or anger, is:",
+  "options": {
+   "A": "Latent conflict",
+   "B": "Perceived conflict",
+   "C": "Conflict aftermath",
+   "D": "Felt conflict"
+  },
+  "answer": "D",
+  "explanation": "Felt conflict is when the parties experience emotions such as tension, frustration and hostility."
+ },
+ {
+  "id": "EHR303-03-006",
+  "topic": "3. Stages of Conflict",
+  "question": "The stage of open conflict, when conflict is expressed explicitly in behaviour, is:",
+  "options": {
+   "A": "Manifest conflict",
+   "B": "Latent conflict",
+   "C": "Perceived conflict",
+   "D": "Felt conflict"
+  },
+  "answer": "A",
+  "explanation": "Manifest conflict is open: arguments, sabotage, strikes or lockouts."
+ },
+ {
+  "id": "EHR303-03-007",
+  "topic": "3. Stages of Conflict",
+  "question": "A strike is an example of which stage of conflict?",
+  "options": {
+   "A": "Latent conflict",
+   "B": "Manifest conflict",
+   "C": "Perceived conflict",
+   "D": "Felt conflict"
+  },
+  "answer": "B",
+  "explanation": "A strike is open, visible behaviour, so it belongs to the manifest stage."
+ },
+ {
+  "id": "EHR303-03-008",
+  "topic": "3. Stages of Conflict",
+  "question": "Conflict aftermath refers to:",
+  "options": {
+   "A": "The hidden conditions for conflict",
+   "B": "The first awareness of conflict",
+   "C": "The outcome and legacy a conflict leaves after it has been handled",
+   "D": "The emotional stage of conflict"
+  },
+  "answer": "C",
+  "explanation": "The aftermath is what is left after the conflict is handled: improved relations if resolved well, or resentment if not."
+ },
+ {
+  "id": "EHR303-03-009",
+  "topic": "3. Stages of Conflict",
+  "question": "If a conflict is suppressed or settled unfairly, its aftermath is likely to:",
+  "options": {
+   "A": "End all future conflict",
+   "B": "Increase cooperation permanently",
+   "C": "Remove the need for management",
+   "D": "Become the latent conflict for a new episode"
+  },
+  "answer": "D",
+  "explanation": "Resentment left by poor resolution becomes the latent conflict that starts the next cycle."
+ },
+ {
+  "id": "EHR303-03-010",
+  "topic": "3. Stages of Conflict",
+  "question": "The difference between perceived and felt conflict is that:",
+  "options": {
+   "A": "In perceived conflict you know there is a problem; in felt conflict you feel it emotionally",
+   "B": "Perceived conflict is open; felt conflict is hidden",
+   "C": "Felt conflict comes before perceived conflict",
+   "D": "They are exactly the same"
+  },
+  "answer": "A",
+  "explanation": "Perception is cognitive awareness; felt conflict adds emotional involvement."
+ },
+ {
+  "id": "EHR303-03-011",
+  "topic": "3. Stages of Conflict",
+  "question": "Why is it useful for managers to recognise conflict at the latent or perceived stage?",
+  "options": {
+   "A": "Conflict cannot be managed after the latent stage",
+   "B": "They can deal with it before it becomes open and costly",
+   "C": "It prevents all disagreements forever",
+   "D": "It removes the need for communication"
+  },
+  "answer": "B",
+  "explanation": "Early recognition lets managers address conflict before it reaches the costly manifest stage."
+ },
+ {
+  "id": "EHR303-03-012",
+  "topic": "3. Stages of Conflict",
+  "question": "A worker wrongly believes a colleague was promoted unfairly and begins to suspect bias. This is best described as:",
+  "options": {
+   "A": "Manifest conflict",
+   "B": "Conflict aftermath",
+   "C": "Perceived conflict",
+   "D": "Organised conflict"
+  },
+  "answer": "C",
+  "explanation": "The worker perceives a conflict that may not be real; this is perceived conflict, which clear communication can end."
+ },
+ {
+  "id": "EHR303-03-013",
+  "topic": "3. Stages of Conflict",
+  "question": "Scarce resources and unclear roles that have not yet caused open disagreement are conditions of:",
+  "options": {
+   "A": "Manifest conflict",
+   "B": "Felt conflict",
+   "C": "Conflict aftermath",
+   "D": "Latent conflict"
+  },
+  "answer": "D",
+  "explanation": "These underlying conditions are present but not yet expressed, which is latent conflict."
+ },
+ {
+  "id": "EHR303-03-014",
+  "topic": "3. Stages of Conflict",
+  "question": "Pondy's model of conflict stages was published in:",
+  "options": {
+   "A": "1967",
+   "B": "1886",
+   "C": "1954",
+   "D": "2012"
+  },
+  "answer": "A",
+  "explanation": "Louis Pondy published his model of the stages of conflict in 1967."
+ },
+ {
+  "id": "EHR303-03-015",
+  "topic": "3. Stages of Conflict",
+  "question": "Which stage of conflict is described as the stage of open conflict?",
+  "options": {
+   "A": "Latent",
+   "B": "Manifest",
+   "C": "Perceived",
+   "D": "Felt"
+  },
+  "answer": "B",
+  "explanation": "Manifest conflict is when conflict is expressed openly."
+ },
+ {
+  "id": "EHR303-04-001",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "A strike refers to a situation when workers:",
+  "options": {
+   "A": "Are locked out by their employer",
+   "B": "Resign from the organisation",
+   "C": "Stop work to put pressure on their employers to accede to their demands",
+   "D": "Negotiate a collective agreement"
+  },
+  "answer": "C",
+  "explanation": "A strike is a deliberate withdrawal of labour to pressure the employer, and it shows that industrial unrest exists."
+ },
+ {
+  "id": "EHR303-04-002",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "A strike in which workers stop work to support another union that is on strike is a:",
+  "options": {
+   "A": "General strike",
+   "B": "Economic strike",
+   "C": "Wildcat strike",
+   "D": "Sympathy (sympathetic) strike"
+  },
+  "answer": "D",
+  "explanation": "A sympathetic strike shows support for another union already on strike."
+ },
+ {
+  "id": "EHR303-04-003",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "A strike by all workers in an industry, region or country for a common need is a:",
+  "options": {
+   "A": "General strike",
+   "B": "Sympathy strike",
+   "C": "Go-slow",
+   "D": "Sit-down strike"
+  },
+  "answer": "A",
+  "explanation": "A general strike involves all workers in an industry, region or country pursuing a common need."
+ },
+ {
+  "id": "EHR303-04-004",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "A strike over wages, bonuses and similar issues is called a/an:",
+  "options": {
+   "A": "Sympathy strike",
+   "B": "Economic strike",
+   "C": "General strike",
+   "D": "Wildcat strike"
+  },
+  "answer": "B",
+  "explanation": "An economic strike is over economic issues such as wages, bonuses, health and education."
+ },
+ {
+  "id": "EHR303-04-005",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "A strike in which workers come to work but sit and refuse to work is a:",
+  "options": {
+   "A": "Go-slow",
+   "B": "Lockout",
+   "C": "Sit-down (pen-down or tools-down) strike",
+   "D": "Picketing"
+  },
+  "answer": "C",
+  "explanation": "In a sit-down strike, workers are present but refuse to work. It is also called pen-down or tools-down."
+ },
+ {
+  "id": "EHR303-04-006",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "When workers deliberately slow down their work to reduce output, it is called:",
+  "options": {
+   "A": "Lockout",
+   "B": "Gherao",
+   "C": "Boycott",
+   "D": "Go-slow"
+  },
+  "answer": "D",
+  "explanation": "A go-slow is a deliberate slowing of work to reduce organisational output."
+ },
+ {
+  "id": "EHR303-04-007",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "A strike carried out without the approval of the union leadership is a:",
+  "options": {
+   "A": "Wildcat strike",
+   "B": "General strike",
+   "C": "Sympathy strike",
+   "D": "Economic strike"
+  },
+  "answer": "A",
+  "explanation": "A wildcat strike is sudden and unofficial, without the union leadership's approval."
+ },
+ {
+  "id": "EHR303-04-008",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "When workers do only the minimum required by their rules or contract and refuse extra effort, it is called:",
+  "options": {
+   "A": "Lockout",
+   "B": "Work-to-rule",
+   "C": "Gherao",
+   "D": "Sympathy strike"
+  },
+  "answer": "B",
+  "explanation": "Work-to-rule means doing only what the rules strictly require, which slows work down."
+ },
+ {
+  "id": "EHR303-04-009",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "A temporary shutting down or closing of a place of business by the employer is a:",
+  "options": {
+   "A": "Strike",
+   "B": "Picketing",
+   "C": "Lockout",
+   "D": "Go-slow"
+  },
+  "answer": "C",
+  "explanation": "A lockout is the employer's weapon: closing the workplace temporarily."
+ },
+ {
+  "id": "EHR303-04-010",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "When workers surround the premises to prevent employers from leaving until their demands are met, it is called:",
+  "options": {
+   "A": "Picketing",
+   "B": "Boycott",
+   "C": "Lockout",
+   "D": "Gherao"
+  },
+  "answer": "D",
+  "explanation": "Gherao means workers surround the employer or premises until their demands are met."
+ },
+ {
+  "id": "EHR303-04-011",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "Unionists who stand at the gate to dissuade employees from reporting to work are engaged in:",
+  "options": {
+   "A": "Picketing",
+   "B": "Gherao",
+   "C": "Boycott",
+   "D": "Sabotage"
+  },
+  "answer": "A",
+  "explanation": "Picketing is dissuading employees from going to work, usually at the organisation's gate."
+ },
+ {
+  "id": "EHR303-04-012",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "When employees disrupt the normal functioning of an organisation and shun its products, it is called:",
+  "options": {
+   "A": "Picketing",
+   "B": "Boycott",
+   "C": "Lockout",
+   "D": "Absenteeism"
+  },
+  "answer": "B",
+  "explanation": "A boycott disrupts the organisation and may involve shunning the company's products."
+ },
+ {
+  "id": "EHR303-04-013",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "Employees' practice of regularly staying away from work is:",
+  "options": {
+   "A": "Labour turnover",
+   "B": "Pilferage",
+   "C": "Absenteeism",
+   "D": "Sabotage"
+  },
+  "answer": "C",
+  "explanation": "Absenteeism is regularly staying away from work."
+ },
+ {
+  "id": "EHR303-04-014",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "The deliberate destruction, damage or obstruction of work processes by employees is:",
+  "options": {
+   "A": "Absenteeism",
+   "B": "Picketing",
+   "C": "Go-slow",
+   "D": "Sabotage"
+  },
+  "answer": "D",
+  "explanation": "Sabotage is deliberately destroying, damaging or obstructing work processes."
+ },
+ {
+  "id": "EHR303-04-015",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "The rate at which employees leave an organisation is called:",
+  "options": {
+   "A": "Labour turnover",
+   "B": "Absenteeism",
+   "C": "Pilferage",
+   "D": "Lockout"
+  },
+  "answer": "A",
+  "explanation": "Labour turnover measures how fast employees leave an organisation."
+ },
+ {
+  "id": "EHR303-04-016",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "The theft of small amounts or small items by workers is called:",
+  "options": {
+   "A": "Sabotage",
+   "B": "Pilferage",
+   "C": "Boycott",
+   "D": "Gherao"
+  },
+  "answer": "B",
+  "explanation": "Pilferage (pilfering) is the theft of small amounts or small items."
+ },
+ {
+  "id": "EHR303-04-017",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "Which manifestation of conflict is used by the employer rather than the workers?",
+  "options": {
+   "A": "Strike",
+   "B": "Picketing",
+   "C": "Lockout",
+   "D": "Go-slow"
+  },
+  "answer": "C",
+  "explanation": "A lockout is initiated by the employer; the others are workers' actions."
+ },
+ {
+  "id": "EHR303-04-018",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "Who grouped manifestations of conflict into organised and unorganised forms in Industrial Conflict (1954)?",
+  "options": {
+   "A": "Pondy",
+   "B": "Thomas and Kilmann",
+   "C": "Goleman",
+   "D": "Kornhauser, Dubin and Ross"
+  },
+  "answer": "D",
+  "explanation": "Kornhauser, Dubin and Ross wrote Industrial Conflict (1954), which classified the manifestations of conflict."
+ },
+ {
+  "id": "EHR303-04-019",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "Which of these is an unorganised (individual) manifestation of conflict?",
+  "options": {
+   "A": "Labour turnover",
+   "B": "General strike",
+   "C": "Lockout",
+   "D": "Picketing"
+  },
+  "answer": "A",
+  "explanation": "Labour turnover is an individual response; the others are organised actions."
+ },
+ {
+  "id": "EHR303-04-020",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "Which statement about strikes is correct?",
+  "options": {
+   "A": "A strike is the only form of industrial conflict",
+   "B": "A strike is not the only form of industrial conflict",
+   "C": "Strikes are always called by management",
+   "D": "Strikes show that there is no industrial unrest"
+  },
+  "answer": "B",
+  "explanation": "Apart from strikes, conflict shows up as absenteeism, sabotage, turnover, lockouts and other forms."
+ },
+ {
+  "id": "EHR303-04-021",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "Workers deliberately keeping production below their capacity is called:",
+  "options": {
+   "A": "Lockout",
+   "B": "Picketing",
+   "C": "Restriction of output",
+   "D": "Labour turnover"
+  },
+  "answer": "C",
+  "explanation": "Restriction of output means workers deliberately produce less than they can, as a form of conflict."
+ },
+ {
+  "id": "EHR303-04-022",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "Which is a management manifestation of conflict according to Kornhauser, Dubin and Ross?",
+  "options": {
+   "A": "Absenteeism",
+   "B": "Go-slow",
+   "C": "Picketing",
+   "D": "Over-strict discipline and unwillingness to negotiate"
+  },
+  "answer": "D",
+  "explanation": "Management expresses conflict through autocratic supervision, over-strict discipline, lay-offs, lockouts and unwillingness to negotiate."
+ },
+ {
+  "id": "EHR303-04-023",
+  "topic": "4. Manifestations of Industrial Conflict",
+  "question": "A strike shows that:",
+  "options": {
+   "A": "Industrial unrest exists",
+   "B": "Workers are fully satisfied",
+   "C": "There is no conflict",
+   "D": "Management has won the dispute"
+  },
+  "answer": "A",
+  "explanation": "Strikes are a deliberate withdrawal of labour and indicate that industrial unrest exists."
+ },
+ {
+  "id": "EHR303-05-001",
+  "topic": "5. Sources of Conflict",
+  "question": "Sources of conflict that come from how the organisation is designed and run are:",
+  "options": {
+   "A": "Personal sources",
+   "B": "Structural sources",
+   "C": "Latent sources",
+   "D": "Manifest sources"
+  },
+  "answer": "B",
+  "explanation": "Structural sources arise from organisation design: scarce resources, interdependence, goals, roles, rewards and communication."
+ },
+ {
+  "id": "EHR303-05-002",
+  "topic": "5. Sources of Conflict",
+  "question": "Which is a structural source of conflict?",
+  "options": {
+   "A": "Personality clashes",
+   "B": "Differences in personal values",
+   "C": "Competition for scarce resources",
+   "D": "Individual emotions"
+  },
+  "answer": "C",
+  "explanation": "Competition for limited resources comes from the organisation's structure. The others are personal sources."
+ },
+ {
+  "id": "EHR303-05-003",
+  "topic": "5. Sources of Conflict",
+  "question": "Which is a personal source of conflict?",
+  "options": {
+   "A": "Interdependence between departments",
+   "B": "Ambiguous jurisdiction",
+   "C": "Reward systems",
+   "D": "Personality differences"
+  },
+  "answer": "D",
+  "explanation": "Personality differences come from the individuals. The others are structural sources."
+ },
+ {
+  "id": "EHR303-05-004",
+  "topic": "5. Sources of Conflict",
+  "question": "When production wants long runs but sales wants quick changes for customers, the source of conflict is:",
+  "options": {
+   "A": "Differences in goals",
+   "B": "Personality clash",
+   "C": "Pilferage",
+   "D": "Felt conflict"
+  },
+  "answer": "A",
+  "explanation": "The two departments pursue different goals, a structural source of conflict."
+ },
+ {
+  "id": "EHR303-05-005",
+  "topic": "5. Sources of Conflict",
+  "question": "Unclear responsibilities that lead to disputes over who should do what are an example of:",
+  "options": {
+   "A": "Personal values",
+   "B": "Ambiguous roles and jurisdiction",
+   "C": "Sympathy strikes",
+   "D": "Conflict aftermath"
+  },
+  "answer": "B",
+  "explanation": "Role ambiguity is a structural source: unclear responsibilities cause disputes."
+ },
+ {
+  "id": "EHR303-05-006",
+  "topic": "5. Sources of Conflict",
+  "question": "According to Otobo, which is an internal source of industrial conflict?",
+  "options": {
+   "A": "Government's economic policies",
+   "B": "Nature of labour legislation",
+   "C": "Style of management",
+   "D": "National economic mismanagement"
+  },
+  "answer": "C",
+  "explanation": "Style of management is internal. The other options are Otobo's external sources."
+ },
+ {
+  "id": "EHR303-05-007",
+  "topic": "5. Sources of Conflict",
+  "question": "According to Otobo, which is an external source of industrial conflict?",
+  "options": {
+   "A": "Efficacy of the promotion system",
+   "B": "Cumbersome grievance procedure",
+   "C": "Physical environment of the workplace",
+   "D": "Nature of labour legislation"
+  },
+  "answer": "D",
+  "explanation": "Labour legislation comes from outside the enterprise, so it is an external source."
+ },
+ {
+  "id": "EHR303-05-008",
+  "topic": "5. Sources of Conflict",
+  "question": "Internal sources of industrial conflict usually arise as workers try to establish their rights while management exercises:",
+  "options": {
+   "A": "Managerial prerogative",
+   "B": "Collective bargaining",
+   "C": "Arbitration",
+   "D": "Sympathy"
+  },
+  "answer": "A",
+  "explanation": "Internal conflict arises from workers' desire to establish rights against management's exercise of its power (managerial prerogative)."
+ },
+ {
+  "id": "EHR303-05-009",
+  "topic": "5. Sources of Conflict",
+  "question": "Which of the following is NOT one of Otobo's internal sources of industrial conflict?",
+  "options": {
+   "A": "Orientation or social consciousness of workers",
+   "B": "General distribution of wealth and power in society",
+   "C": "Efficacy of the promotion system",
+   "D": "Other conditions of service"
+  },
+  "answer": "B",
+  "explanation": "Distribution of wealth and power in society is an external source. The others are internal."
+ },
+ {
+  "id": "EHR303-05-010",
+  "topic": "5. Sources of Conflict",
+  "question": "A long, slow grievance procedure that makes workers give up on it is an internal source called:",
+  "options": {
+   "A": "Unethical behaviour of the political class",
+   "B": "National economic mismanagement",
+   "C": "Cumbersomeness of the grievance and dispute procedure",
+   "D": "Labour legislation"
+  },
+  "answer": "C",
+  "explanation": "Otobo lists the cumbersomeness of the grievance and dispute procedure as an internal source."
+ },
+ {
+  "id": "EHR303-05-011",
+  "topic": "5. Sources of Conflict",
+  "question": "External sources of industrial conflict:",
+  "options": {
+   "A": "Arise only from management style",
+   "B": "Have no effect on industrial relations",
+   "C": "Are always within the organisation",
+   "D": "Indirectly instigate conflict and shape workers' general expectations and demands"
+  },
+  "answer": "D",
+  "explanation": "External sources indirectly instigate conflict, shape expectations and demands, affect its intensity and set the direction of industrial relations."
+ },
+ {
+  "id": "EHR303-05-012",
+  "topic": "5. Sources of Conflict",
+  "question": "Unpatriotic and unethical behaviour of the political class is classified by Otobo as:",
+  "options": {
+   "A": "An external source of industrial conflict",
+   "B": "An internal source of industrial conflict",
+   "C": "A conflict management strategy",
+   "D": "A stage of conflict"
+  },
+  "answer": "A",
+  "explanation": "It comes from outside the enterprise, so it is an external source."
+ },
+ {
+  "id": "EHR303-05-013",
+  "topic": "5. Sources of Conflict",
+  "question": "Which is an example of an external source of conflict affecting even a well-run firm?",
+  "options": {
+   "A": "A supervisor's harsh style",
+   "B": "High inflation caused by national economic policies leading to wage demands",
+   "C": "A poor canteen at the workplace",
+   "D": "An unclear job description"
+  },
+  "answer": "B",
+  "explanation": "National economic conditions come from outside the firm and drive wage demands, an external source."
+ },
+ {
+  "id": "EHR303-05-014",
+  "topic": "5. Sources of Conflict",
+  "question": "Poor communication between units is a:",
+  "options": {
+   "A": "Manifestation of conflict",
+   "B": "Conflict management strategy",
+   "C": "Structural source of conflict",
+   "D": "Stage of conflict"
+  },
+  "answer": "C",
+  "explanation": "Communication barriers in the organisation are a structural source of conflict."
+ },
+ {
+  "id": "EHR303-05-015",
+  "topic": "5. Sources of Conflict",
+  "question": "Differences in how people see the same situation are a personal source called:",
+  "options": {
+   "A": "Interdependence",
+   "B": "Scarce resources",
+   "C": "Reward systems",
+   "D": "Differences in perception"
+  },
+  "answer": "D",
+  "explanation": "Perception differences come from individuals, a personal source."
+ },
+ {
+  "id": "EHR303-05-016",
+  "topic": "5. Sources of Conflict",
+  "question": "Which of these is listed by Otobo as an internal source of industrial conflict?",
+  "options": {
+   "A": "Nature of the physical environment of the workplace",
+   "B": "Government's industrial policies",
+   "C": "National economic mismanagement",
+   "D": "Distribution of wealth and power in society"
+  },
+  "answer": "A",
+  "explanation": "The physical environment of the workplace is internal; the others are external."
+ },
+ {
+  "id": "EHR303-06-001",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Functional conflict is conflict that:",
+  "options": {
+   "A": "Always destroys relationships",
+   "B": "Supports the goals of the group or organisation and improves performance",
+   "C": "Obstructs the achievement of goals",
+   "D": "Involves violence"
+  },
+  "answer": "B",
+  "explanation": "Functional (constructive) conflict supports organisational goals and improves performance."
+ },
+ {
+  "id": "EHR303-06-002",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Dysfunctional conflict is:",
+  "options": {
+   "A": "Conflict that improves creativity",
+   "B": "Conflict that is always resolved by collaboration",
+   "C": "An unhealthy disagreement that obstructs the achievement of group or organisational goals",
+   "D": "A stage of conflict"
+  },
+  "answer": "C",
+  "explanation": "Dysfunctional conflict obstructs goals and can involve threats, verbal abuse and deception."
+ },
+ {
+  "id": "EHR303-06-003",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "According to Kari Boyle (2017), which is a benefit of conflict?",
+  "options": {
+   "A": "Decrease in profit",
+   "B": "Employee turnover",
+   "C": "Violence",
+   "D": "Early problem identification"
+  },
+  "answer": "D",
+  "explanation": "Early problem identification is one of the benefits of conflict listed by Boyle (2017)."
+ },
+ {
+  "id": "EHR303-06-004",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Which is a function (benefit) of conflict?",
+  "options": {
+   "A": "It inspires creativity",
+   "B": "It causes mental health concerns",
+   "C": "It wastes time and resources",
+   "D": "It reduces profit"
+  },
+  "answer": "A",
+  "explanation": "Inspiring creativity is a function of conflict. The others are dysfunctions."
+ },
+ {
+  "id": "EHR303-06-005",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Which is a dysfunction of conflict?",
+  "options": {
+   "A": "Better problem-solving",
+   "B": "Poor customer service",
+   "C": "Personal growth and insight",
+   "D": "Improved future communication"
+  },
+  "answer": "B",
+  "explanation": "Poor customer service is a cost of conflict; the others are benefits."
+ },
+ {
+  "id": "EHR303-06-006",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Conflict can prevent hasty decision-making because:",
+  "options": {
+   "A": "It stops all decisions forever",
+   "B": "It removes managers",
+   "C": "Disagreement forces people to examine issues more carefully",
+   "D": "It eliminates communication"
+  },
+  "answer": "C",
+  "explanation": "Conflict discourages hasty decisions because opposing views make people examine issues more carefully."
+ },
+ {
+  "id": "EHR303-06-007",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Legal fees in court cases arising from conflict illustrate which dysfunction?",
+  "options": {
+   "A": "Creates change",
+   "B": "Teaches flexibility",
+   "C": "Healthy relationships",
+   "D": "Wastage of time and resources"
+  },
+  "answer": "D",
+  "explanation": "Legal costs are an example of wasted time and resources."
+ },
+ {
+  "id": "EHR303-06-008",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Which statement is correct?",
+  "options": {
+   "A": "Conflict can be functional or dysfunctional depending on how it is managed",
+   "B": "Conflict is always negative",
+   "C": "Conflict is always positive",
+   "D": "Conflict never affects productivity"
+  },
+  "answer": "A",
+  "explanation": "Conflict is not always bad; its effect depends on how it is handled."
+ },
+ {
+  "id": "EHR303-06-009",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Which of these is NOT a dysfunction of conflict?",
+  "options": {
+   "A": "Mental health concerns",
+   "B": "Teaches flexibility",
+   "C": "Distraction from organisational goals",
+   "D": "Decrease in productivity"
+  },
+  "answer": "B",
+  "explanation": "Teaching flexibility is a benefit of conflict. The others are dysfunctions."
+ },
+ {
+  "id": "EHR303-06-010",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Dysfunctional conflict may involve the use of threats, verbal abuse and deception, which:",
+  "options": {
+   "A": "Improve morale",
+   "B": "Build commitment",
+   "C": "Destroy relationships",
+   "D": "Inspire creativity"
+  },
+  "answer": "C",
+  "explanation": "Threats, abuse and deception in dysfunctional conflict destroy relationships."
+ },
+ {
+  "id": "EHR303-06-011",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Which benefit of conflict refers to change being brought about through disagreement?",
+  "options": {
+   "A": "Decrease in profit",
+   "B": "Violence",
+   "C": "Employee turnover",
+   "D": "Creates change"
+  },
+  "answer": "D",
+  "explanation": "Conflict can create change by challenging the existing way of doing things."
+ },
+ {
+  "id": "EHR303-06-012",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Employee turnover as a result of conflict is a:",
+  "options": {
+   "A": "Dysfunctional consequence",
+   "B": "Functional consequence",
+   "C": "Stage of conflict",
+   "D": "Conflict strategy"
+  },
+  "answer": "A",
+  "explanation": "Workers leaving because of conflict is a cost, a dysfunctional consequence."
+ },
+ {
+  "id": "EHR303-06-013",
+  "topic": "6. Functional and Dysfunctional Consequences of Conflict",
+  "question": "Workers raising complaints early lets management learn about a problem before it becomes a crisis. This illustrates:",
+  "options": {
+   "A": "Wastage of resources",
+   "B": "Early problem identification",
+   "C": "Poor customer service",
+   "D": "Violence"
+  },
+  "answer": "B",
+  "explanation": "Early complaints help management identify problems early, a benefit of conflict."
+ },
+ {
+  "id": "EHR303-07-001",
+  "topic": "7. Theories of Conflict",
+  "question": "The view that the organisation is one team with common goals and that conflict is abnormal is the:",
+  "options": {
+   "A": "Pluralist view",
+   "B": "Marxist view",
+   "C": "Unitary view",
+   "D": "Radical view"
+  },
+  "answer": "C",
+  "explanation": "The unitary view sees the organisation as one team with common goals; conflict is abnormal."
+ },
+ {
+  "id": "EHR303-07-002",
+  "topic": "7. Theories of Conflict",
+  "question": "In the unitary view, conflict is usually blamed on:",
+  "options": {
+   "A": "The capitalist system",
+   "B": "Competing interest groups",
+   "C": "Natural differences that are healthy",
+   "D": "Troublemakers, agitators or poor communication"
+  },
+  "answer": "D",
+  "explanation": "Unitarists see conflict as abnormal, caused by troublemakers or poor communication."
+ },
+ {
+  "id": "EHR303-07-003",
+  "topic": "7. Theories of Conflict",
+  "question": "In the unitary view, trade unions are seen as:",
+  "options": {
+   "A": "Unnecessary intruders",
+   "B": "Legitimate representatives",
+   "C": "The power base for the class struggle",
+   "D": "Partners in collective bargaining"
+  },
+  "answer": "A",
+  "explanation": "Unitarists see unions as unnecessary intruders competing for workers' loyalty."
+ },
+ {
+  "id": "EHR303-07-004",
+  "topic": "7. Theories of Conflict",
+  "question": "The scholar associated with the unitary and pluralist frames of reference is:",
+  "options": {
+   "A": "Louis Pondy",
+   "B": "Alan Fox",
+   "C": "Daniel Goleman",
+   "D": "Kari Boyle"
+  },
+  "answer": "B",
+  "explanation": "Alan Fox contrasted the unitary and pluralist frames of reference in 1966 and later added the radical frame."
+ },
+ {
+  "id": "EHR303-07-005",
+  "topic": "7. Theories of Conflict",
+  "question": "In the pluralist view, the nature of conflict is:",
+  "options": {
+   "A": "Abnormal and caused by troublemakers",
+   "B": "The class war between capitalists and workers",
+   "C": "Competitive authority and loyalty structures, formal and informal",
+   "D": "A sign of bad leadership only"
+  },
+  "answer": "C",
+  "explanation": "Pluralists see conflict as arising from competing authority and loyalty structures, both formal and informal."
+ },
+ {
+  "id": "EHR303-07-006",
+  "topic": "7. Theories of Conflict",
+  "question": "In the pluralist view, conflict is resolved by:",
+  "options": {
+   "A": "Socialist revolution",
+   "B": "Removing troublemakers",
+   "C": "Ignoring it",
+   "D": "Compromise and agreement"
+  },
+  "answer": "D",
+  "explanation": "Pluralists resolve conflict through compromise and agreement, mainly collective bargaining."
+ },
+ {
+  "id": "EHR303-07-007",
+  "topic": "7. Theories of Conflict",
+  "question": "In the pluralist view, trade unions are:",
+  "options": {
+   "A": "Legitimate and accepted as representational",
+   "B": "Unnecessary intruders",
+   "C": "Tools for revolution only",
+   "D": "Illegal organisations"
+  },
+  "answer": "A",
+  "explanation": "Pluralists accept unions as legitimate representatives of workers."
+ },
+ {
+  "id": "EHR303-07-008",
+  "topic": "7. Theories of Conflict",
+  "question": "According to the pluralist view, management's overriding consideration is to:",
+  "options": {
+   "A": "Remove all unions",
+   "B": "Ensure that harmony exists and that compromises and agreements work",
+   "C": "Start a revolution",
+   "D": "Avoid all negotiation"
+  },
+  "answer": "B",
+  "explanation": "Pluralist management aims to keep harmony and make compromises and agreements work."
+ },
+ {
+  "id": "EHR303-07-009",
+  "topic": "7. Theories of Conflict",
+  "question": "A criticism of the pluralist approach is that it assumes the interest groups have:",
+  "options": {
+   "A": "No power at all",
+   "B": "No interest in bargaining",
+   "C": "Roughly the same amount of power, when management inherently has more",
+   "D": "Identical goals"
+  },
+  "answer": "C",
+  "explanation": "Pluralism is criticised for assuming equal power, when managerial groups inherently have more power."
+ },
+ {
+  "id": "EHR303-07-010",
+  "topic": "7. Theories of Conflict",
+  "question": "Marxists criticise collective bargaining as:",
+  "options": {
+   "A": "The best way to resolve all conflicts",
+   "B": "Unnecessary because conflict is abnormal",
+   "C": "A management tool for creativity",
+   "D": "A manifestation of class conflict that will only be resolved by socialist revolution"
+  },
+  "answer": "D",
+  "explanation": "From the Marxist view, collective bargaining merely reflects class conflict, which only revolution will resolve."
+ },
+ {
+  "id": "EHR303-07-011",
+  "topic": "7. Theories of Conflict",
+  "question": "According to the Marxist approach, society is made up of two conflicting classes:",
+  "options": {
+   "A": "The capitalists who own the means of production and the workers who sell their labour",
+   "B": "Managers and supervisors",
+   "C": "Line and staff",
+   "D": "Public and private sectors"
+  },
+  "answer": "A",
+  "explanation": "Marxists see society as capitalists (bourgeoisie) versus workers (proletariat)."
+ },
+ {
+  "id": "EHR303-07-012",
+  "topic": "7. Theories of Conflict",
+  "question": "In the Marxist approach, the weak ruled class is the:",
+  "options": {
+   "A": "Bourgeoisie",
+   "B": "Proletariat (labourers)",
+   "C": "Capitalists",
+   "D": "Managers"
+  },
+  "answer": "B",
+  "explanation": "The labourers, or proletariat, are the weak ruled class; the capitalists are the powerful ruling class."
+ },
+ {
+  "id": "EHR303-07-013",
+  "topic": "7. Theories of Conflict",
+  "question": "According to Marxists, the class war should lead to:",
+  "options": {
+   "A": "Collective bargaining agreements",
+   "B": "A unitary organisation",
+   "C": "A socialist revolution and then a classless, communist society",
+   "D": "Joint consultation"
+  },
+  "answer": "C",
+  "explanation": "Marxists believe the class war will end in revolution and a classless, communist society."
+ },
+ {
+  "id": "EHR303-07-014",
+  "topic": "7. Theories of Conflict",
+  "question": "Marxists see conflict in organisations as:",
+  "options": {
+   "A": "Completely different from conflict in society",
+   "B": "Caused only by troublemakers",
+   "C": "Healthy competition between groups",
+   "D": "A reflection of the class conflict in society"
+  },
+  "answer": "D",
+  "explanation": "Marxists see no difference between conflict in society and in organisations: industrial conflict reflects class conflict."
+ },
+ {
+  "id": "EHR303-07-015",
+  "topic": "7. Theories of Conflict",
+  "question": "In the Marxist view, trade unions exist to:",
+  "options": {
+   "A": "Give workers a power base to secure better terms from the capitalists",
+   "B": "Help management keep harmony",
+   "C": "Remove all conflict",
+   "D": "Replace government"
+  },
+  "answer": "A",
+  "explanation": "Unions give workers a collective power base against owners and managers, and may contribute to the wider class struggle."
+ },
+ {
+  "id": "EHR303-07-016",
+  "topic": "7. Theories of Conflict",
+  "question": "A criticism of the Marxist approach is that:",
+  "options": {
+   "A": "It assumes the organisation is one team",
+   "B": "It fails to recognise changes in society, such as wider spread of property and more social mobility",
+   "C": "It accepts unions as legitimate partners",
+   "D": "It relies on compromise and agreement"
+  },
+  "answer": "B",
+  "explanation": "Critics say Marxism ignores changes since Marx wrote: power and property are more widely spread, and there is more social mobility."
+ },
+ {
+  "id": "EHR303-07-017",
+  "topic": "7. Theories of Conflict",
+  "question": "Which theory of conflict is most closely linked with collective bargaining?",
+  "options": {
+   "A": "Unitary",
+   "B": "Marxist",
+   "C": "Pluralist",
+   "D": "Feudal"
+  },
+  "answer": "C",
+  "explanation": "Collective bargaining reflects the pluralist belief that conflict is natural and resolved by compromise and agreement."
+ },
+ {
+  "id": "EHR303-08-001",
+  "topic": "8. Conflict Management Strategies",
+  "question": "The five conflict-handling modes were described by:",
+  "options": {
+   "A": "Kornhauser, Dubin and Ross",
+   "B": "Louis Pondy",
+   "C": "Karl Marx and Friedrich Engels",
+   "D": "Kenneth Thomas and Ralph Kilmann"
+  },
+  "answer": "D",
+  "explanation": "Thomas and Kilmann described five modes: competing, accommodating, avoiding, compromising and collaborating."
+ },
+ {
+  "id": "EHR303-08-002",
+  "topic": "8. Conflict Management Strategies",
+  "question": "The two dimensions in the Thomas–Kilmann model are:",
+  "options": {
+   "A": "Assertiveness and cooperativeness",
+   "B": "Latency and manifestation",
+   "C": "Rights and interests",
+   "D": "Line and staff"
+  },
+  "answer": "A",
+  "explanation": "Assertiveness is concern for one's own interests; cooperativeness is concern for the other party's."
+ },
+ {
+  "id": "EHR303-08-003",
+  "topic": "8. Conflict Management Strategies",
+  "question": "Assertiveness, in the Thomas–Kilmann model, refers to:",
+  "options": {
+   "A": "The extent to which a person tries to satisfy others' concerns",
+   "B": "The extent to which a person tries to satisfy their own concerns",
+   "C": "Avoiding all conflict",
+   "D": "Using a third party"
+  },
+  "answer": "B",
+  "explanation": "Assertiveness is about satisfying your own concerns; cooperativeness is about satisfying the other party's."
+ },
+ {
+  "id": "EHR303-08-004",
+  "topic": "8. Conflict Management Strategies",
+  "question": "A strategy that is high in assertiveness and low in cooperativeness is:",
+  "options": {
+   "A": "Accommodating",
+   "B": "Avoiding",
+   "C": "Competing",
+   "D": "Collaborating"
+  },
+  "answer": "C",
+  "explanation": "Competing pursues one's own concerns at the other's expense: high assertive, low cooperative."
+ },
+ {
+  "id": "EHR303-08-005",
+  "topic": "8. Conflict Management Strategies",
+  "question": "A strategy that is low in assertiveness and high in cooperativeness is:",
+  "options": {
+   "A": "Competing",
+   "B": "Avoiding",
+   "C": "Collaborating",
+   "D": "Accommodating"
+  },
+  "answer": "D",
+  "explanation": "Accommodating means giving in to the other party's concerns while neglecting one's own."
+ },
+ {
+  "id": "EHR303-08-006",
+  "topic": "8. Conflict Management Strategies",
+  "question": "A strategy that is low in both assertiveness and cooperativeness is:",
+  "options": {
+   "A": "Avoiding",
+   "B": "Compromising",
+   "C": "Collaborating",
+   "D": "Competing"
+  },
+  "answer": "A",
+  "explanation": "Avoiding is withdrawal: it satisfies neither party's concerns."
+ },
+ {
+  "id": "EHR303-08-007",
+  "topic": "8. Conflict Management Strategies",
+  "question": "A strategy that is high in both assertiveness and cooperativeness is:",
+  "options": {
+   "A": "Compromising",
+   "B": "Collaborating",
+   "C": "Avoiding",
+   "D": "Accommodating"
+  },
+  "answer": "B",
+  "explanation": "Collaborating seeks a solution that fully satisfies both parties: a win–win outcome."
+ },
+ {
+  "id": "EHR303-08-008",
+  "topic": "8. Conflict Management Strategies",
+  "question": "A strategy in which each party gives up something to reach a middle ground is:",
+  "options": {
+   "A": "Collaborating",
+   "B": "Competing",
+   "C": "Compromising",
+   "D": "Avoiding"
+  },
+  "answer": "C",
+  "explanation": "Compromising means each side gives up something, 'splitting the difference'."
+ },
+ {
+  "id": "EHR303-08-009",
+  "topic": "8. Conflict Management Strategies",
+  "question": "Which strategy produces a win–win outcome?",
+  "options": {
+   "A": "Competing",
+   "B": "Avoiding",
+   "C": "Accommodating",
+   "D": "Collaborating"
+  },
+  "answer": "D",
+  "explanation": "Collaborating aims to satisfy both parties fully, so both win."
+ },
+ {
+  "id": "EHR303-08-010",
+  "topic": "8. Conflict Management Strategies",
+  "question": "Which strategy is most appropriate in an emergency requiring quick, decisive action?",
+  "options": {
+   "A": "Competing",
+   "B": "Avoiding",
+   "C": "Collaborating",
+   "D": "Accommodating"
+  },
+  "answer": "A",
+  "explanation": "Competing (forcing) suits emergencies and unpopular but necessary decisions that must be enforced."
+ },
+ {
+  "id": "EHR303-08-011",
+  "topic": "8. Conflict Management Strategies",
+  "question": "Which strategy is most appropriate when the issue is trivial or emotions need time to cool down?",
+  "options": {
+   "A": "Competing",
+   "B": "Avoiding",
+   "C": "Collaborating",
+   "D": "Compromising"
+  },
+  "answer": "B",
+  "explanation": "Avoiding suits trivial issues or situations where people need time to cool down or gather information."
+ },
+ {
+  "id": "EHR303-08-012",
+  "topic": "8. Conflict Management Strategies",
+  "question": "Which strategy is most appropriate when you realise you are wrong or want to preserve the relationship?",
+  "options": {
+   "A": "Competing",
+   "B": "Avoiding",
+   "C": "Accommodating",
+   "D": "Compromising"
+  },
+  "answer": "C",
+  "explanation": "Accommodating suits situations where the issue matters more to the other side or goodwill is important."
+ },
+ {
+  "id": "EHR303-08-013",
+  "topic": "8. Conflict Management Strategies",
+  "question": "Which strategy is usually the best long-term approach but takes the most time?",
+  "options": {
+   "A": "Avoiding",
+   "B": "Competing",
+   "C": "Accommodating",
+   "D": "Collaborating"
+  },
+  "answer": "D",
+  "explanation": "Collaborating produces the most lasting solutions but needs time to work through both sides' concerns."
+ },
+ {
+  "id": "EHR303-08-014",
+  "topic": "8. Conflict Management Strategies",
+  "question": "Management and a union each give up part of their positions to settle a wage claim. This is:",
+  "options": {
+   "A": "Compromising",
+   "B": "Avoiding",
+   "C": "Competing",
+   "D": "Accommodating"
+  },
+  "answer": "A",
+  "explanation": "Both sides give ground to reach a middle point: compromising."
+ },
+ {
+  "id": "EHR303-08-015",
+  "topic": "8. Conflict Management Strategies",
+  "question": "Another name for the competing strategy is:",
+  "options": {
+   "A": "Smoothing",
+   "B": "Forcing",
+   "C": "Withdrawal",
+   "D": "Problem-solving"
+  },
+  "answer": "B",
+  "explanation": "Competing is also called forcing; accommodating is smoothing; avoiding is withdrawal; collaborating is problem-solving."
+ },
+ {
+  "id": "EHR303-08-016",
+  "topic": "8. Conflict Management Strategies",
+  "question": "Another name for the collaborating strategy is:",
+  "options": {
+   "A": "Forcing",
+   "B": "Smoothing",
+   "C": "Problem-solving",
+   "D": "Withdrawal"
+  },
+  "answer": "C",
+  "explanation": "Collaborating is also called problem-solving, as both parties work together on a solution."
+ },
+ {
+  "id": "EHR303-08-017",
+  "topic": "8. Conflict Management Strategies",
+  "question": "Conflict management is best described as:",
+  "options": {
+   "A": "Eliminating every disagreement completely",
+   "B": "Punishing those in conflict",
+   "C": "Avoiding all discussion",
+   "D": "Limiting the negative aspects of conflict and increasing its positive aspects"
+  },
+  "answer": "D",
+  "explanation": "Conflict management limits the negative effects of conflict and increases its positive ones; it does not always mean ending it."
+ },
+ {
+  "id": "EHR303-08-018",
+  "topic": "8. Conflict Management Strategies",
+  "question": "Which strategy leaves the problem unsolved, though it takes no effort at the time?",
+  "options": {
+   "A": "Avoiding",
+   "B": "Collaborating",
+   "C": "Compromising",
+   "D": "Competing"
+  },
+  "answer": "A",
+  "explanation": "Avoiding sidesteps the conflict, so the underlying problem remains."
+ },
+ {
+  "id": "EHR303-09-001",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "According to Fajana (2006), the internal mechanisms for resolving industrial conflict are:",
+  "options": {
+   "A": "Mediation, conciliation and arbitration",
+   "B": "Deputation, joint consultation and collective bargaining",
+   "C": "Strike, lockout and picketing",
+   "D": "Negotiation, litigation and revolution"
+  },
+  "answer": "B",
+  "explanation": "Fajana (2006) lists deputation, joint consultation and collective bargaining as internal mechanisms. Mediation, conciliation and arbitration are statutory."
+ },
+ {
+  "id": "EHR303-09-002",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "In which internal mechanism does management use an autocratic style and inform workers only after decisions are made?",
+  "options": {
+   "A": "Joint consultation",
+   "B": "Collective bargaining",
+   "C": "Deputation",
+   "D": "Arbitration"
+  },
+  "answer": "C",
+  "explanation": "In deputation, employees are rarely heard and are usually informed after final decisions."
+ },
+ {
+  "id": "EHR303-09-003",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "Deputation usually thrives in situations where:",
+  "options": {
+   "A": "Unions are very strong",
+   "B": "The National Industrial Court is involved",
+   "C": "Collective agreements exist",
+   "D": "There is no organised union"
+  },
+  "answer": "D",
+  "explanation": "Deputation thrives where there is no organised union, so management can decide alone."
+ },
+ {
+  "id": "EHR303-09-004",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "A meeting between workers and employers on issues of mutual interest such as welfare, canteen and safety, without testing bargaining strength, is:",
+  "options": {
+   "A": "Joint consultation",
+   "B": "Collective bargaining",
+   "C": "Deputation",
+   "D": "Arbitration"
+  },
+  "answer": "A",
+  "explanation": "Joint consultation discusses mutual-interest issues without either side testing its bargaining strength."
+ },
+ {
+  "id": "EHR303-09-005",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "In joint consultation, the outcome is determined by:",
+  "options": {
+   "A": "The strength of a strike threat",
+   "B": "The value and weight of each party's contribution",
+   "C": "A court judgment",
+   "D": "The Minister of Labour"
+  },
+  "answer": "B",
+  "explanation": "Since bargaining strength is not tested, the value and weight of each side's contribution decide the outcome."
+ },
+ {
+  "id": "EHR303-09-006",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "The ILO defines collective bargaining as negotiation about working conditions and terms of employment between employers or their organisations and:",
+  "options": {
+   "A": "Individual workers acting alone",
+   "B": "The National Industrial Court",
+   "C": "One or more representative workers' organisations, with a view to reaching agreement",
+   "D": "The Minister of Labour"
+  },
+  "answer": "C",
+  "explanation": "Collective bargaining is between employers (or their organisations) and representative workers' organisations, aiming to reach agreement."
+ },
+ {
+  "id": "EHR303-09-007",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "Collective bargaining allows workers to:",
+  "options": {
+   "A": "Be informed only after decisions",
+   "B": "Avoid all negotiation",
+   "C": "Bypass their unions entirely",
+   "D": "Participate in decision-making by negotiating their wages and conditions of service"
+  },
+  "answer": "D",
+  "explanation": "Collective bargaining gives workers the right to negotiate wages and conditions, so they take part in decision-making."
+ },
+ {
+  "id": "EHR303-09-008",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "Collective bargaining is described as bipartite because it involves:",
+  "options": {
+   "A": "Employers and workers (through their representatives)",
+   "B": "Employers, workers and the government",
+   "C": "Only the government",
+   "D": "Only the courts"
+  },
+  "answer": "A",
+  "explanation": "Bipartite means two parties: employers and workers' representatives."
+ },
+ {
+  "id": "EHR303-09-009",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "The part of a collective agreement that sets out wages, hours, leave and allowances is the:",
+  "options": {
+   "A": "Procedural agreement",
+   "B": "Substantive agreement",
+   "C": "Grievance procedure",
+   "D": "Memorandum of objection"
+  },
+  "answer": "B",
+  "explanation": "Substantive agreements cover the actual terms and conditions of employment."
+ },
+ {
+  "id": "EHR303-09-010",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "The part of a collective agreement that sets out the rules for negotiation and for handling grievances and disputes is the:",
+  "options": {
+   "A": "Substantive agreement",
+   "B": "Arbitration award",
+   "C": "Procedural agreement",
+   "D": "Deputation"
+  },
+  "answer": "C",
+  "explanation": "Procedural agreements set the rules and procedures the parties will follow."
+ },
+ {
+  "id": "EHR303-09-011",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "Under the Trade Disputes Act, collective agreements are to be deposited with:",
+  "options": {
+   "A": "The National Industrial Court only",
+   "B": "The President",
+   "C": "The ILO",
+   "D": "The Minister of Labour"
+  },
+  "answer": "D",
+  "explanation": "The Trade Disputes Act requires collective agreements to be deposited with the Minister."
+ },
+ {
+  "id": "EHR303-09-012",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "Which is NOT a level of collective bargaining?",
+  "options": {
+   "A": "Intra-personal level",
+   "B": "Enterprise (plant) level",
+   "C": "Industry (sectoral) level",
+   "D": "National level"
+  },
+  "answer": "A",
+  "explanation": "Collective bargaining takes place at enterprise, industry and national levels. Intra-personal is a form of conflict."
+ },
+ {
+  "id": "EHR303-09-013",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "Which is a condition for effective collective bargaining?",
+  "options": {
+   "A": "Banning of trade unions",
+   "B": "Recognition of the union by the employer",
+   "C": "Autocratic management",
+   "D": "Refusal to negotiate"
+  },
+  "answer": "B",
+  "explanation": "Effective bargaining needs freedom of association, union recognition and good-faith negotiation."
+ },
+ {
+  "id": "EHR303-09-014",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "The Trade Disputes Act allows parties to use internal mechanisms:",
+  "options": {
+   "A": "Only after going to the National Industrial Court",
+   "B": "Never",
+   "C": "Voluntarily, before resorting to the statutory procedure",
+   "D": "Only with the President's approval"
+  },
+  "answer": "C",
+  "explanation": "The Act gives parties the chance to settle disputes voluntarily through internal mechanisms first."
+ },
+ {
+  "id": "EHR303-09-015",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "Collective bargaining involves negotiation on issues on which trade unions and management have:",
+  "options": {
+   "A": "Identical interests",
+   "B": "No interest at all",
+   "C": "Only legal interests",
+   "D": "Divergent interests"
+  },
+  "answer": "D",
+  "explanation": "Bargaining is needed precisely because union and management interests differ on those issues."
+ },
+ {
+  "id": "EHR303-09-016",
+  "topic": "9. Internal Machinery: Deputation, Joint Consultation and Collective Bargaining",
+  "question": "A grievance procedure is:",
+  "options": {
+   "A": "A set of internal steps an aggrieved worker follows before a dispute goes outside the organisation",
+   "B": "A strike called by the union",
+   "C": "A court judgment",
+   "D": "An ILO convention"
+  },
+  "answer": "A",
+  "explanation": "The grievance procedure provides internal steps for handling a worker's complaint."
+ },
+ {
+  "id": "EHR303-10-001",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "The main law on settling trade disputes in Nigeria is the:",
+  "options": {
+   "A": "Companies and Allied Matters Act",
+   "B": "Trade Disputes Act",
+   "C": "Nigeria Tax Act",
+   "D": "Arbitration and Mediation Act only"
+  },
+  "answer": "B",
+  "explanation": "The Trade Disputes Act sets out the procedure for settling trade disputes in Nigeria."
+ },
+ {
+  "id": "EHR303-10-002",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "The Trade Disputes Act was first made in:",
+  "options": {
+   "A": "1886",
+   "B": "2006",
+   "C": "1976",
+   "D": "2023"
+  },
+  "answer": "C",
+  "explanation": "It was first made as the Trade Disputes Decree No. 7 of 1976."
+ },
+ {
+  "id": "EHR303-10-003",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "The correct order of the statutory machinery for settling trade disputes is:",
+  "options": {
+   "A": "National Industrial Court, arbitration, conciliation, mediation",
+   "B": "Conciliation, mediation, National Industrial Court, arbitration",
+   "C": "Arbitration, mediation, conciliation, court",
+   "D": "Mediation, conciliation, Industrial Arbitration Panel, National Industrial Court"
+  },
+  "answer": "D",
+  "explanation": "The statutory steps run from mediation to conciliation, then the IAP and finally the NIC."
+ },
+ {
+  "id": "EHR303-10-004",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "Where an agreed procedure for settling a dispute exists, the parties must first:",
+  "options": {
+   "A": "Try to settle the dispute through that agreed procedure",
+   "B": "Go straight to the National Industrial Court",
+   "C": "Declare a general strike",
+   "D": "Report to the President"
+  },
+  "answer": "A",
+  "explanation": "The Act requires parties to first use any existing agreed means of settlement."
+ },
+ {
+  "id": "EHR303-10-005",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "Under the Trade Disputes Act, the parties must meet under a mediator within:",
+  "options": {
+   "A": "Twenty-one days",
+   "B": "Seven days",
+   "C": "Forty-two days",
+   "D": "Three months"
+  },
+  "answer": "B",
+  "explanation": "The parties must meet under a mutually agreed mediator within seven days."
+ },
+ {
+  "id": "EHR303-10-006",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "A mediator under the Trade Disputes Act is:",
+  "options": {
+   "A": "Appointed by the National Industrial Court",
+   "B": "Always a judge",
+   "C": "Mutually agreed upon and appointed by or on behalf of the parties",
+   "D": "Appointed by the ILO"
+  },
+  "answer": "C",
+  "explanation": "The mediator is agreed upon and appointed by or on behalf of the parties."
+ },
+ {
+  "id": "EHR303-10-007",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "If the dispute is not settled within seven days of the mediator's appointment, it must be reported to:",
+  "options": {
+   "A": "The National Industrial Court directly",
+   "B": "The Industrial Arbitration Panel directly",
+   "C": "The police",
+   "D": "The Minister of Labour and Employment"
+  },
+  "answer": "D",
+  "explanation": "An unsettled dispute is reported to the Minister of Labour and Employment."
+ },
+ {
+  "id": "EHR303-10-008",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "An unsettled dispute must be reported to the Minister within how many days after the seven days of mediation?",
+  "options": {
+   "A": "Three days",
+   "B": "Fourteen days",
+   "C": "Twenty-one days",
+   "D": "Thirty days"
+  },
+  "answer": "A",
+  "explanation": "The report must be made within three days of the end of the seven days."
+ },
+ {
+  "id": "EHR303-10-009",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "Under the Trade Disputes Act, a conciliator is appointed by:",
+  "options": {
+   "A": "The parties to the dispute",
+   "B": "The Minister of Labour",
+   "C": "The National Industrial Court",
+   "D": "The trade union"
+  },
+  "answer": "B",
+  "explanation": "The Minister may appoint a conciliator, usually a professional labour officer, to effect a settlement."
+ },
+ {
+  "id": "EHR303-10-010",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "The role of a conciliator is to:",
+  "options": {
+   "A": "Give a binding court judgment",
+   "B": "Lock out the workers",
+   "C": "Inquire into the causes and circumstances of the dispute and negotiate with the parties to bring about a settlement",
+   "D": "Represent only the union"
+  },
+  "answer": "C",
+  "explanation": "A conciliator inquires into the dispute and negotiates with the parties towards a settlement."
+ },
+ {
+  "id": "EHR303-10-011",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "When a conciliator achieves a settlement, the signed memorandum of its terms is:",
+  "options": {
+   "A": "Only a suggestion with no effect",
+   "B": "Sent to the ILO for approval",
+   "C": "Automatically sent to the National Industrial Court",
+   "D": "Binding on the employers and workers to whom it applies"
+  },
+  "answer": "D",
+  "explanation": "The memorandum of settlement, signed by the parties' representatives, binds the employers and workers concerned."
+ },
+ {
+  "id": "EHR303-10-012",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "The Industrial Arbitration Panel can be reached:",
+  "options": {
+   "A": "Only by reference from the Minister",
+   "B": "Directly by any worker",
+   "C": "Directly by the employer",
+   "D": "Through a strike"
+  },
+  "answer": "A",
+  "explanation": "Unlike ordinary courts, the IAP can only receive disputes referred by the Minister."
+ },
+ {
+  "id": "EHR303-10-013",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "An arbitration tribunal of the IAP must make its award within:",
+  "options": {
+   "A": "Seven days",
+   "B": "21 days of its constitution, or a longer period allowed by the Minister",
+   "C": "Three days",
+   "D": "One year"
+  },
+  "answer": "B",
+  "explanation": "The tribunal must make its award within 21 days, unless the Minister allows longer."
+ },
+ {
+  "id": "EHR303-10-014",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "Under the Trade Disputes Act, parties may object to an IAP award within:",
+  "options": {
+   "A": "Three days",
+   "B": "Twenty-one days",
+   "C": "Seven days of the notice of the award",
+   "D": "Forty-two days"
+  },
+  "answer": "C",
+  "explanation": "A party may object within seven days of the publication of the notice of the award."
+ },
+ {
+  "id": "EHR303-10-015",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "If no party objects to the IAP award, the award:",
+  "options": {
+   "A": "Is automatically cancelled",
+   "B": "Goes to the National Industrial Court",
+   "C": "Is sent back to the mediator",
+   "D": "Is confirmed, published and becomes binding on the parties"
+  },
+  "answer": "D",
+  "explanation": "Without objection, the Minister confirms the award and it becomes binding."
+ },
+ {
+  "id": "EHR303-10-016",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "If a party objects to the IAP award, the Minister must refer the dispute to:",
+  "options": {
+   "A": "The National Industrial Court",
+   "B": "A new mediator",
+   "C": "The ILO",
+   "D": "The Supreme Court directly"
+  },
+  "answer": "A",
+  "explanation": "On objection, the dispute goes to the National Industrial Court."
+ },
+ {
+  "id": "EHR303-10-017",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "The highest institution in the statutory machinery for resolving trade disputes in Nigeria is the:",
+  "options": {
+   "A": "Industrial Arbitration Panel",
+   "B": "National Industrial Court",
+   "C": "Conciliator",
+   "D": "Mediator"
+  },
+  "answer": "B",
+  "explanation": "The NIC is the highest institution in the statutory machinery; its judgment is binding and enforceable."
+ },
+ {
+  "id": "EHR303-10-018",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "The National Industrial Court became a superior court of record in the Constitution through the:",
+  "options": {
+   "A": "Trade Disputes Decree 1976",
+   "B": "Arbitration and Mediation Act 2023",
+   "C": "Constitution (Third Alteration) Act 2010",
+   "D": "Labour Act 1974"
+  },
+  "answer": "C",
+  "explanation": "The Third Alteration Act 2010 placed the NIC in the Constitution as a superior court of record with exclusive jurisdiction in labour matters."
+ },
+ {
+  "id": "EHR303-10-019",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "The Act of 2006 that established the National Industrial Court as a superior court of record is the:",
+  "options": {
+   "A": "Trade Unions Act 2006",
+   "B": "Labour Act 2006",
+   "C": "Pension Reform Act 2006",
+   "D": "National Industrial Court Act 2006"
+  },
+  "answer": "D",
+  "explanation": "The National Industrial Court Act 2006 made the NIC a superior court of record."
+ },
+ {
+  "id": "EHR303-10-020",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "The National Industrial Court has exclusive jurisdiction over:",
+  "options": {
+   "A": "Labour, employment, trade union and industrial relations matters",
+   "B": "Criminal cases of all kinds",
+   "C": "Land disputes",
+   "D": "Election petitions"
+  },
+  "answer": "A",
+  "explanation": "The NIC has exclusive jurisdiction in labour, employment, trade union and industrial relations matters."
+ },
+ {
+  "id": "EHR303-10-021",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "Appeals from the National Industrial Court go to the:",
+  "options": {
+   "A": "Industrial Arbitration Panel",
+   "B": "Court of Appeal",
+   "C": "Ministry of Labour",
+   "D": "Magistrate Court"
+  },
+  "answer": "B",
+  "explanation": "Appeals from the NIC lie to the Court of Appeal."
+ },
+ {
+  "id": "EHR303-10-022",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "One of the functions of the National Industrial Court is to:",
+  "options": {
+   "A": "Appoint mediators for the parties",
+   "B": "Call strikes",
+   "C": "Interpret collective agreements",
+   "D": "Deposit collective agreements"
+  },
+  "answer": "C",
+  "explanation": "The NIC interprets collective agreements and hears referred disputes."
+ },
+ {
+  "id": "EHR303-10-023",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "The difference between a mediator and a conciliator under the Trade Disputes Act is that:",
+  "options": {
+   "A": "The mediator gives binding judgments",
+   "B": "The conciliator is always a judge",
+   "C": "There is no difference",
+   "D": "The mediator is agreed by the parties, while the conciliator is appointed by the Minister"
+  },
+  "answer": "D",
+  "explanation": "Parties choose the mediator; the Minister appoints the conciliator, who plays a more active role."
+ },
+ {
+  "id": "EHR303-10-024",
+  "topic": "10. Statutory Machinery for Dispute Resolution in Nigeria",
+  "question": "A conciliator who reaches no settlement within seven days of appointment must:",
+  "options": {
+   "A": "Report the fact to the Minister",
+   "B": "Give a binding award",
+   "C": "Refer the dispute to the Court of Appeal",
+   "D": "Dismiss the workers"
+  },
+  "answer": "A",
+  "explanation": "If no settlement is reached within seven days, the conciliator reports this to the Minister."
+ },
+ {
+  "id": "EHR303-11-001",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "Alternative Dispute Resolution (ADR) allows disputing parties to:",
+  "options": {
+   "A": "Go straight to the Supreme Court",
+   "B": "Settle their dispute outside courtroom litigation",
+   "C": "Avoid any third party in all cases",
+   "D": "Use strikes as the only option"
+  },
+  "answer": "B",
+  "explanation": "ADR lets parties settle outside court litigation."
+ },
+ {
+  "id": "EHR303-11-002",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "The ILO describes ADR as:",
+  "options": {
+   "A": "A type of strike",
+   "B": "Part of the unitary theory",
+   "C": "A substitute for the court system made up of negotiation, conciliation, mediation and arbitration",
+   "D": "A form of collective agreement"
+  },
+  "answer": "C",
+  "explanation": "The ILO describes ADR as a substitute for the courts, consisting of negotiation, conciliation, mediation and arbitration."
+ },
+ {
+  "id": "EHR303-11-003",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "Which is a reason parties prefer ADR to litigation?",
+  "options": {
+   "A": "It always produces a winner and loser",
+   "B": "It is public and widely reported",
+   "C": "It removes the parties' control",
+   "D": "It saves the cost and time of litigation"
+  },
+  "answer": "D",
+  "explanation": "ADR is flexible, cheaper and faster, confidential, and gives the parties more control."
+ },
+ {
+  "id": "EHR303-11-004",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "The most common and familiar form of ADR, in which parties reach a compromise without a third party, is:",
+  "options": {
+   "A": "Negotiation",
+   "B": "Arbitration",
+   "C": "Mediation",
+   "D": "Conciliation"
+  },
+  "answer": "A",
+  "explanation": "Negotiation is a consensual discussion without a third party; the parties are in full control."
+ },
+ {
+  "id": "EHR303-11-005",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "In negotiation, the parties:",
+  "options": {
+   "A": "Must accept a judge's decision",
+   "B": "Are in full control of the process and the outcome",
+   "C": "Need a mediator to propose solutions",
+   "D": "Cannot use representatives"
+  },
+  "answer": "B",
+  "explanation": "In negotiation the parties control both process and outcome, in person or by proxy."
+ },
+ {
+  "id": "EHR303-11-006",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "A voluntary process in which a neutral person facilitates negotiation and proposes solutions for the parties to accept is:",
+  "options": {
+   "A": "Arbitration",
+   "B": "Litigation",
+   "C": "Mediation",
+   "D": "Deputation"
+  },
+  "answer": "C",
+  "explanation": "In mediation a neutral mediator chosen by the parties facilitates negotiation and proposes solutions."
+ },
+ {
+  "id": "EHR303-11-007",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "Mediation as a type of ADR is:",
+  "options": {
+   "A": "Compulsory and binding",
+   "B": "Decided by a court",
+   "C": "Always public",
+   "D": "Voluntary and non-binding"
+  },
+  "answer": "D",
+  "explanation": "The mediation process is voluntary, non-binding and private: the mediator cannot impose a decision. A settlement agreement the parties sign after mediation is, however, binding under section 82 of the Arbitration and Mediation Act 2023."
+ },
+ {
+  "id": "EHR303-11-008",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "The type of ADR that is advisory in nature is:",
+  "options": {
+   "A": "Conciliation",
+   "B": "Arbitration",
+   "C": "Litigation",
+   "D": "Negotiation"
+  },
+  "answer": "A",
+  "explanation": "Conciliation is advisory: the conciliator explores ways for the parties to settle themselves."
+ },
+ {
+  "id": "EHR303-11-009",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "In which type of ADR is a dispute determined in a judicial manner by a neutral third party other than a court?",
+  "options": {
+   "A": "Negotiation",
+   "B": "Arbitration",
+   "C": "Mediation",
+   "D": "Conciliation"
+  },
+  "answer": "B",
+  "explanation": "Arbitration involves a neutral third party deciding the dispute in a judicial manner."
+ },
+ {
+  "id": "EHR303-11-010",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "An arbitral award is:",
+  "options": {
+   "A": "Only advisory",
+   "B": "Never enforceable",
+   "C": "Binding and enforced like a court judgment",
+   "D": "A memorandum of understanding only"
+  },
+  "answer": "C",
+  "explanation": "An arbitral award binds the parties and is enforced like a court judgment."
+ },
+ {
+  "id": "EHR303-11-011",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "An arbitral award may be set aside by a competent court:",
+  "options": {
+   "A": "Whenever a party is unhappy",
+   "B": "By the mediator",
+   "C": "By the trade union",
+   "D": "Only on grounds prescribed by law"
+  },
+  "answer": "D",
+  "explanation": "A court may set aside an award only on the statutory grounds."
+ },
+ {
+  "id": "EHR303-11-012",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "The Act that now governs arbitration and mediation in Nigeria is the:",
+  "options": {
+   "A": "Arbitration and Mediation Act 2023",
+   "B": "Arbitration and Conciliation Act 1988",
+   "C": "Trade Unions Act",
+   "D": "Labour Act"
+  },
+  "answer": "A",
+  "explanation": "The Arbitration and Mediation Act 2023 repealed and replaced the Arbitration and Conciliation Act."
+ },
+ {
+  "id": "EHR303-11-013",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "The Arbitration and Mediation Act 2023 repealed the:",
+  "options": {
+   "A": "Trade Disputes Act",
+   "B": "Arbitration and Conciliation Act",
+   "C": "National Industrial Court Act",
+   "D": "Constitution"
+  },
+  "answer": "B",
+  "explanation": "The 2023 Act repealed the Arbitration and Conciliation Act (1988; Cap. A18 LFN 2004)."
+ },
+ {
+  "id": "EHR303-11-014",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "The terms of settlement reached through unaided negotiation or conciliation become binding and enforceable when:",
+  "options": {
+   "A": "They are read aloud",
+   "B": "A strike is called",
+   "C": "The court enters them as a consent judgment",
+   "D": "One party signs alone"
+  },
+  "answer": "C",
+  "explanation": "Settlement terms are generally an offer to settle; they become enforceable if the court makes them a consent judgment."
+ },
+ {
+  "id": "EHR303-11-015",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "The main difference between ADR arbitration and the Industrial Arbitration Panel is that:",
+  "options": {
+   "A": "ADR awards are never binding",
+   "B": "The IAP is chosen by the parties",
+   "C": "There is no difference",
+   "D": "In ADR the parties choose the arbitrators, while IAP arbitrators are appointed by the state"
+  },
+  "answer": "D",
+  "explanation": "ADR arbitrators are chosen by the parties; the IAP's are appointed by the state."
+ },
+ {
+  "id": "EHR303-11-016",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "Which type of ADR involves no third party?",
+  "options": {
+   "A": "Negotiation",
+   "B": "Mediation",
+   "C": "Conciliation",
+   "D": "Arbitration"
+  },
+  "answer": "A",
+  "explanation": "Negotiation is between the parties alone, without a third party."
+ },
+ {
+  "id": "EHR303-11-017",
+  "topic": "11. Alternative Dispute Resolution (ADR)",
+  "question": "ADR is based on:",
+  "options": {
+   "A": "Force by the government",
+   "B": "The voluntary submission of the parties to settle amicably",
+   "C": "Court orders only",
+   "D": "Strike action"
+  },
+  "answer": "B",
+  "explanation": "ADR depends on the parties voluntarily agreeing to settle amicably."
+ },
+ {
+  "id": "EHR303-12-001",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Emotional intelligence was popularised by:",
+  "options": {
+   "A": "Albert Bandura",
+   "B": "Louis Pondy",
+   "C": "Daniel Goleman",
+   "D": "Alan Fox"
+  },
+  "answer": "C",
+  "explanation": "Daniel Goleman popularised emotional intelligence in 1995."
+ },
+ {
+  "id": "EHR303-12-002",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Emotional intelligence is the ability to:",
+  "options": {
+   "A": "Score highly in mathematics",
+   "B": "Win every argument",
+   "C": "Avoid all emotions",
+   "D": "Recognise, understand and manage your own emotions and influence those of others"
+  },
+  "answer": "D",
+  "explanation": "EI is about recognising and managing your own emotions and recognising and influencing others'."
+ },
+ {
+  "id": "EHR303-12-003",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Which is one of Goleman's five components of emotional intelligence?",
+  "options": {
+   "A": "Empathy",
+   "B": "Aggression",
+   "C": "Avoidance",
+   "D": "Sabotage"
+  },
+  "answer": "A",
+  "explanation": "Goleman's components are self-awareness, self-regulation, motivation, empathy and social skills."
+ },
+ {
+  "id": "EHR303-12-004",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Controlling your emotions and impulses is the EI component called:",
+  "options": {
+   "A": "Self-awareness",
+   "B": "Self-regulation",
+   "C": "Empathy",
+   "D": "Social skills"
+  },
+  "answer": "B",
+  "explanation": "Self-regulation means controlling emotions and impulses."
+ },
+ {
+  "id": "EHR303-12-005",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Understanding other people's feelings is the EI component called:",
+  "options": {
+   "A": "Self-regulation",
+   "B": "Motivation",
+   "C": "Empathy",
+   "D": "Self-awareness"
+  },
+  "answer": "C",
+  "explanation": "Empathy is understanding how others feel."
+ },
+ {
+  "id": "EHR303-12-006",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Assertiveness means:",
+  "options": {
+   "A": "Attacking others' views",
+   "B": "Keeping silent to avoid trouble",
+   "C": "Always giving in",
+   "D": "Stating your needs and views clearly and confidently while respecting others' rights"
+  },
+  "answer": "D",
+  "explanation": "Assertiveness sits between passive (not speaking up) and aggressive (attacking others)."
+ },
+ {
+  "id": "EHR303-12-007",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Assertiveness lies between:",
+  "options": {
+   "A": "Being passive and being aggressive",
+   "B": "Being latent and being manifest",
+   "C": "Unitary and pluralist",
+   "D": "Mediation and arbitration"
+  },
+  "answer": "A",
+  "explanation": "Assertive behaviour is the middle ground between passive and aggressive behaviour."
+ },
+ {
+  "id": "EHR303-12-008",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Giving full attention, not interrupting and summarising what the other person said is called:",
+  "options": {
+   "A": "Deputation",
+   "B": "Active listening",
+   "C": "Picketing",
+   "D": "Avoiding"
+  },
+  "answer": "B",
+  "explanation": "Active listening shows understanding and helps resolve conflict."
+ },
+ {
+  "id": "EHR303-12-009",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Self-efficacy refers to:",
+  "options": {
+   "A": "The efficiency of a machine",
+   "B": "The speed of arbitration",
+   "C": "A person's belief in their own ability to handle a situation successfully",
+   "D": "A type of strike"
+  },
+  "answer": "C",
+  "explanation": "Self-efficacy, associated with Albert Bandura, is belief in one's own ability."
+ },
+ {
+  "id": "EHR303-12-010",
+  "topic": "12. Skills for Conflict Management",
+  "question": "The concept of self-efficacy is associated with:",
+  "options": {
+   "A": "Daniel Goleman",
+   "B": "Karl Marx",
+   "C": "Ned Ludd",
+   "D": "Albert Bandura"
+  },
+  "answer": "D",
+  "explanation": "Self-efficacy is a concept associated with Albert Bandura."
+ },
+ {
+  "id": "EHR303-12-011",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Examining facts and arguments objectively and separating the issue from the person is:",
+  "options": {
+   "A": "Critical thinking",
+   "B": "Avoiding",
+   "C": "Sabotage",
+   "D": "Accommodating"
+  },
+  "answer": "A",
+  "explanation": "Critical thinking examines evidence and assumptions objectively."
+ },
+ {
+  "id": "EHR303-12-012",
+  "topic": "12. Skills for Conflict Management",
+  "question": "The first step in systematic problem-solving is to:",
+  "options": {
+   "A": "Implement a solution",
+   "B": "Define the problem",
+   "C": "Review the solution",
+   "D": "Ignore the problem"
+  },
+  "answer": "B",
+  "explanation": "Problem-solving starts by defining the problem, then identifying causes, generating and evaluating options, implementing and reviewing."
+ },
+ {
+  "id": "EHR303-12-013",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Which conflict management strategy is most supported by problem-solving skills?",
+  "options": {
+   "A": "Avoiding",
+   "B": "Competing",
+   "C": "Collaborating",
+   "D": "Accommodating"
+  },
+  "answer": "C",
+  "explanation": "Problem-solving supports collaborating, where parties work together for a win–win solution."
+ },
+ {
+  "id": "EHR303-12-014",
+  "topic": "12. Skills for Conflict Management",
+  "question": "'I feel overlooked when overtime is shared without notice; I would like a rota' is an example of:",
+  "options": {
+   "A": "An aggressive statement",
+   "B": "A passive response",
+   "C": "Sabotage",
+   "D": "An assertive statement"
+  },
+  "answer": "D",
+  "explanation": "It states the speaker's feelings and request clearly without attacking the other person."
+ },
+ {
+  "id": "EHR303-12-015",
+  "topic": "12. Skills for Conflict Management",
+  "question": "The ability to relate well with others, build trust and handle differences tactfully is:",
+  "options": {
+   "A": "Interpersonal skill",
+   "B": "Self-efficacy",
+   "C": "Pilferage",
+   "D": "Deputation"
+  },
+  "answer": "A",
+  "explanation": "Interpersonal skills help people relate well and build trust."
+ },
+ {
+  "id": "EHR303-12-016",
+  "topic": "12. Skills for Conflict Management",
+  "question": "Knowing your own emotions and their effects is the EI component called:",
+  "options": {
+   "A": "Empathy",
+   "B": "Self-awareness",
+   "C": "Social skills",
+   "D": "Motivation"
+  },
+  "answer": "B",
+  "explanation": "Self-awareness is knowing one's own emotions and how they affect others."
+ }
+]

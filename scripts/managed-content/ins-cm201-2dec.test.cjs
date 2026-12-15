@@ -47,7 +47,7 @@ test('an exam section in the wrong place, without a list or with nested content 
 })
 
 test('only INS-CM201 changes, all practice and every other overview remain exact', () => {
-  assert.equal(after.courses.length, 96)
+  assert.equal(after.courses.length, 99)
   for (const previous of before.courses) {
     const now = after.courses.find(c => c.courseId === previous.courseId)
     if (previous.courseId !== replacement.courseId) assert.deepEqual(now, previous, previous.slug)

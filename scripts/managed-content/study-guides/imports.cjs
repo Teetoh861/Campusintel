@@ -213,6 +213,10 @@ const GUIDE_IMPORTS = [
   ...[['BUA313', 'innovation-management', '130000'], ['LAG-EHR215', 'labour-administration-inspection', '130100'],
     ['ECO203', 'introduction-macroeconomics', '130200']].map(([code, contentKey, time]) => byNumber(code, contentKey, time, '20261130')),
   { ...byNumber('LAG-BUA221', 'consumer-behaviour', '130300', '20261130'), onEmptied: true },
+  // First guides from the owner's 13 Dec update, after the respective banks. The Accounting covers keep ACC 301 and
+  // ACC 307; their official titles already match the catalogue's. Each topic opens its bank topic of the same number.
+  ...require('../new-courses-13dec-config.cjs').COURSES.map(course =>
+    byNumber(course.code, course.contentKey, course.guideTime, '20261215')),
 ]
 
 /** A guide whose topics are its bank's, by number and name. */

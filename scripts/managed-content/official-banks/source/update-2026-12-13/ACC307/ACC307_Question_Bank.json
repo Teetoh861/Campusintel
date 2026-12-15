@@ -1,0 +1,3525 @@
+[
+ {
+  "id": "ACC307-01-001",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "According to ISA 200, the purpose of an audit is to:",
+  "options": {
+   "A": "Enhance the degree of confidence of intended users in the financial statements",
+   "B": "Prepare the financial statements for management",
+   "C": "Guarantee that the company will continue in business",
+   "D": "Detect all fraud committed in the company"
+  },
+  "answer": "A",
+  "explanation": "ISA 200 states that the purpose of an audit is to enhance users' confidence by the auditor's opinion. Preparing statements is management's job, and an audit does not guarantee survival or detect all fraud."
+ },
+ {
+  "id": "ACC307-01-002",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "The level of assurance provided by an audit of financial statements is:",
+  "options": {
+   "A": "Absolute assurance",
+   "B": "Reasonable assurance",
+   "C": "Limited assurance",
+   "D": "No assurance"
+  },
+  "answer": "B",
+  "explanation": "An audit gives reasonable assurance: a high but not absolute level. Limited assurance applies to review engagements."
+ },
+ {
+  "id": "ACC307-01-003",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "Which of these is NOT one of the overall objectives of the auditor under ISA 200?",
+  "options": {
+   "A": "To obtain reasonable assurance that the financial statements are free from material misstatement",
+   "B": "To express an opinion on the financial statements",
+   "C": "To prevent fraud in the entity",
+   "D": "To report and communicate as required by the ISAs"
+  },
+  "answer": "C",
+  "explanation": "Preventing fraud is management's responsibility. The auditor's objectives are reasonable assurance and reporting on the statements."
+ },
+ {
+  "id": "ACC307-01-004",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "An audit opinion is usually expressed in:",
+  "options": {
+   "A": "Negative form",
+   "B": "Both positive and negative form",
+   "C": "Neither form",
+   "D": "Positive form"
+  },
+  "answer": "D",
+  "explanation": "An audit opinion is positive (the statements give a true and fair view). Negative assurance is used in limited-assurance reviews."
+ },
+ {
+  "id": "ACC307-01-005",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "Which of the following is an inherent limitation of an audit?",
+  "options": {
+   "A": "The auditor tests samples rather than all transactions",
+   "B": "The auditor is independent of the entity",
+   "C": "The auditor follows ISAs",
+   "D": "The auditor is appointed by shareholders"
+  },
+  "answer": "A",
+  "explanation": "Inherent limitations include sampling, judgement, persuasive rather than conclusive evidence, limits of internal control and the risk of collusion or override."
+ },
+ {
+  "id": "ACC307-01-006",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "The three parties in an assurance engagement are:",
+  "options": {
+   "A": "Auditor, bank and tax authority",
+   "B": "Practitioner, responsible party and intended users",
+   "C": "Directors, shareholders and employees",
+   "D": "Practitioner, regulator and court"
+  },
+  "answer": "B",
+  "explanation": "An assurance engagement involves a practitioner, a responsible party and intended users."
+ },
+ {
+  "id": "ACC307-01-007",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "An audit required by law (e.g. CAMA 2020 for companies) is a:",
+  "options": {
+   "A": "Private audit",
+   "B": "Internal audit",
+   "C": "Statutory audit",
+   "D": "Management audit"
+  },
+  "answer": "C",
+  "explanation": "A statutory audit is required by law; a private (non-statutory) audit is carried out by agreement."
+ },
+ {
+  "id": "ACC307-01-008",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "The audit of a sole trader's accounts at the request of the bank is an example of a:",
+  "options": {
+   "A": "Statutory audit",
+   "B": "Internal audit",
+   "C": "Continuous audit",
+   "D": "Non-statutory (private) audit"
+  },
+  "answer": "D",
+  "explanation": "No law requires a sole trader to be audited, so it is a private (non-statutory) audit."
+ },
+ {
+  "id": "ACC307-01-009",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "Internal auditors normally report to:",
+  "options": {
+   "A": "Management and the audit committee",
+   "B": "The shareholders in general meeting",
+   "C": "The Corporate Affairs Commission",
+   "D": "The external auditors"
+  },
+  "answer": "A",
+  "explanation": "Internal audit is part of the entity's control system and reports to management or the audit committee. External auditors report to members."
+ },
+ {
+  "id": "ACC307-01-010",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "An audit carried out throughout the year, with auditors visiting at regular intervals, is a:",
+  "options": {
+   "A": "Final audit",
+   "B": "Continuous audit",
+   "C": "Interim audit only",
+   "D": "Statutory audit"
+  },
+  "answer": "B",
+  "explanation": "A continuous audit involves work throughout the year; a final audit is done after the year end."
+ },
+ {
+  "id": "ACC307-01-011",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "Which of these is a benefit of an audit?",
+  "options": {
+   "A": "It guarantees that there is no fraud",
+   "B": "It removes the directors' responsibility for the financial statements",
+   "C": "It adds credibility to the financial statements",
+   "D": "It ensures the company will be profitable"
+  },
+  "answer": "C",
+  "explanation": "An audit increases users' confidence; it does not guarantee absence of fraud or profitability, and directors remain responsible."
+ },
+ {
+  "id": "ACC307-01-012",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "Professional scepticism includes:",
+  "options": {
+   "A": "Assuming management is dishonest",
+   "B": "Accepting management's explanations without question",
+   "C": "Refusing to rely on any document",
+   "D": "A questioning mind and critical assessment of audit evidence"
+  },
+  "answer": "D",
+  "explanation": "Scepticism is a questioning mind, alertness to possible misstatement and critical assessment of evidence; it does not assume dishonesty."
+ },
+ {
+  "id": "ACC307-01-013",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "\"Fair\" in the phrase \"true and fair view\" means that the information is:",
+  "options": {
+   "A": "Free from bias and reflects the commercial substance",
+   "B": "Arithmetically correct only",
+   "C": "Prepared on a cash basis",
+   "D": "Approved by the tax authority"
+  },
+  "answer": "A",
+  "explanation": "\"True\" relates to factual correctness and compliance with the framework; \"fair\" to freedom from bias and faithful reflection of substance."
+ },
+ {
+  "id": "ACC307-01-014",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "Which statement about the term \"true and fair\" is correct?",
+  "options": {
+   "A": "It is defined precisely in CAMA 2020",
+   "B": "It is not defined in law and depends on professional judgement",
+   "C": "It means the accounts are 100% accurate",
+   "D": "It applies only to the statement of cash flows"
+  },
+  "answer": "B",
+  "explanation": "\"True and fair\" has no statutory definition; it is a matter of professional judgement."
+ },
+ {
+  "id": "ACC307-01-015",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "The main objective of internal audit is to:",
+  "options": {
+   "A": "Express an opinion to shareholders on the financial statements",
+   "B": "Prepare tax returns",
+   "C": "Add value and improve the entity's operations, risk management and controls",
+   "D": "Replace the external auditor"
+  },
+  "answer": "C",
+  "explanation": "Internal audit helps the organisation improve risk management, control and governance. The external auditor gives the statutory opinion."
+ },
+ {
+  "id": "ACC307-01-016",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "Applying relevant training, knowledge and experience to make informed decisions in an audit is called:",
+  "options": {
+   "A": "Professional scepticism",
+   "B": "Independence",
+   "C": "Materiality",
+   "D": "Professional judgement"
+  },
+  "answer": "D",
+  "explanation": "Professional judgement is needed for materiality, risk and the nature, timing and extent of procedures."
+ },
+ {
+  "id": "ACC307-01-017",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "A review engagement provides:",
+  "options": {
+   "A": "Limited assurance, expressed in negative form",
+   "B": "Reasonable assurance, expressed in positive form",
+   "C": "Absolute assurance",
+   "D": "No assurance at all"
+  },
+  "answer": "A",
+  "explanation": "A review gives limited assurance: \"nothing has come to our attention that causes us to believe…\"."
+ },
+ {
+  "id": "ACC307-01-018",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "Which of these is NOT a reason why an audit cannot give absolute assurance?",
+  "options": {
+   "A": "Use of judgement",
+   "B": "The auditor is a member of a professional body",
+   "C": "Collusion and management override",
+   "D": "Evidence is persuasive rather than conclusive"
+  },
+  "answer": "B",
+  "explanation": "Professional membership does not limit assurance. Judgement, collusion and the nature of evidence are inherent limitations."
+ },
+ {
+  "id": "ACC307-01-019",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "An audit performed during the year, often to test controls before the year end, is called an:",
+  "options": {
+   "A": "Final audit",
+   "B": "Investigation",
+   "C": "Interim audit",
+   "D": "Special audit"
+  },
+  "answer": "C",
+  "explanation": "An interim audit takes place during the year; the final audit follows the year end."
+ },
+ {
+  "id": "ACC307-01-020",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "Who are the main intended users of a statutory audit report of a company?",
+  "options": {
+   "A": "The directors only",
+   "B": "The employees only",
+   "C": "The auditor's firm",
+   "D": "The members (shareholders)"
+  },
+  "answer": "D",
+  "explanation": "The statutory report is addressed to the members, though others may read it."
+ },
+ {
+  "id": "ACC307-01-021",
+  "topic": "1. Nature, Objectives and Basic Concepts of Auditing",
+  "question": "Auditors serving shareholders, lenders, employees, regulators and the wider public reflects the concept of:",
+  "options": {
+   "A": "Public interest",
+   "B": "Materiality",
+   "C": "Going concern",
+   "D": "Accrual basis"
+  },
+  "answer": "A",
+  "explanation": "Auditors act in the public interest because many people rely on audited statements."
+ },
+ {
+  "id": "ACC307-02-001",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "The key difference between error and fraud is:",
+  "options": {
+   "A": "Size",
+   "B": "Intention",
+   "C": "The person involved",
+   "D": "The period in which it occurs"
+  },
+  "answer": "B",
+  "explanation": "Fraud is intentional deception; error is unintentional."
+ },
+ {
+  "id": "ACC307-02-002",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "An unintentional misstatement such as a casting mistake is:",
+  "options": {
+   "A": "Fraud",
+   "B": "Misappropriation of assets",
+   "C": "An error",
+   "D": "Window dressing"
+  },
+  "answer": "C",
+  "explanation": "An unintentional mistake is an error."
+ },
+ {
+  "id": "ACC307-02-003",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "Recording fictitious sales to inflate profit is an example of:",
+  "options": {
+   "A": "Misappropriation of assets",
+   "B": "An error of principle",
+   "C": "A compensating error",
+   "D": "Fraudulent financial reporting"
+  },
+  "answer": "D",
+  "explanation": "Deliberately misstating the financial statements to deceive users is fraudulent financial reporting."
+ },
+ {
+  "id": "ACC307-02-004",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "An employee stealing cash received from customers is an example of:",
+  "options": {
+   "A": "Misappropriation of assets",
+   "B": "Fraudulent financial reporting",
+   "C": "An error of omission",
+   "D": "Window dressing"
+  },
+  "answer": "A",
+  "explanation": "Theft of the entity's assets is misappropriation of assets."
+ },
+ {
+  "id": "ACC307-02-005",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "Which ISA deals with the auditor's responsibilities relating to fraud?",
+  "options": {
+   "A": "ISA 230",
+   "B": "ISA 240",
+   "C": "ISA 320",
+   "D": "ISA 700"
+  },
+  "answer": "B",
+  "explanation": "ISA 240 covers the auditor's responsibilities relating to fraud in an audit of financial statements."
+ },
+ {
+  "id": "ACC307-02-006",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "Primary responsibility for preventing and detecting fraud rests with:",
+  "options": {
+   "A": "The external auditor",
+   "B": "The Corporate Affairs Commission",
+   "C": "Management and those charged with governance",
+   "D": "The shareholders"
+  },
+  "answer": "C",
+  "explanation": "Management and those charged with governance are primarily responsible, through internal control and an ethical culture."
+ },
+ {
+  "id": "ACC307-02-007",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "The auditor's responsibility regarding fraud is to:",
+  "options": {
+   "A": "Detect every fraud, however small",
+   "B": "Prevent fraud by designing controls",
+   "C": "Investigate every employee",
+   "D": "Obtain reasonable assurance that the financial statements are free from material misstatement, whether caused by fraud or error"
+  },
+  "answer": "D",
+  "explanation": "The auditor seeks reasonable assurance on material misstatement; prevention and detection are management's responsibilities."
+ },
+ {
+  "id": "ACC307-02-008",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "The risk of not detecting a material misstatement is higher for fraud than for error because:",
+  "options": {
+   "A": "Fraud may involve concealment, forgery and collusion",
+   "B": "Fraud is always smaller in amount",
+   "C": "Errors are always deliberate",
+   "D": "Auditors do not test for fraud"
+  },
+  "answer": "A",
+  "explanation": "Fraud is designed to be hidden, possibly with collusion and management override."
+ },
+ {
+  "id": "ACC307-02-009",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "The three elements of the fraud triangle are:",
+  "options": {
+   "A": "Error, fraud and theft",
+   "B": "Incentive (pressure), opportunity and rationalisation",
+   "C": "Planning, testing and reporting",
+   "D": "Inherent, control and detection risk"
+  },
+  "answer": "B",
+  "explanation": "Fraud is more likely when pressure, opportunity and rationalisation are present together."
+ },
+ {
+  "id": "ACC307-02-010",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "Under ISA 240, the auditor should presume that there is a risk of fraud in:",
+  "options": {
+   "A": "Share capital",
+   "B": "Cash at bank",
+   "C": "Revenue recognition",
+   "D": "Depreciation policies"
+  },
+  "answer": "C",
+  "explanation": "ISA 240 requires a presumption of fraud risk in revenue recognition, which the auditor may rebut with reasons."
+ },
+ {
+  "id": "ACC307-02-011",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "Under ISA 240, which risk is present in all entities and must always be responded to?",
+  "options": {
+   "A": "Risk of a casting error",
+   "B": "Risk of inventory obsolescence",
+   "C": "Risk of foreign exchange loss",
+   "D": "Management override of controls"
+  },
+  "answer": "D",
+  "explanation": "Management override is unpredictable and present in all entities, so the auditor always responds (e.g. testing journal entries and estimates)."
+ },
+ {
+  "id": "ACC307-02-012",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "If the auditor suspects fraud involving management, the auditor should communicate with:",
+  "options": {
+   "A": "Those charged with governance",
+   "B": "Only the employee involved",
+   "C": "The company's customers",
+   "D": "Nobody, to avoid tipping off"
+  },
+  "answer": "A",
+  "explanation": "Where management is involved, the auditor communicates with those charged with governance (and considers legal reporting duties)."
+ },
+ {
+  "id": "ACC307-02-013",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "The audit expectation gap is the difference between:",
+  "options": {
+   "A": "The audit fee and the cost of the audit",
+   "B": "What the public expects auditors to do and what auditors actually do",
+   "C": "Budgeted and actual audit hours",
+   "D": "Materiality and tolerable misstatement"
+  },
+  "answer": "B",
+  "explanation": "The expectation gap is between public expectations and auditors' actual responsibilities."
+ },
+ {
+  "id": "ACC307-02-014",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "Which of the following is a common public misconception about auditors?",
+  "options": {
+   "A": "Auditors give reasonable assurance",
+   "B": "Auditors use sampling",
+   "C": "Auditors check every transaction",
+   "D": "Management prepares the financial statements"
+  },
+  "answer": "C",
+  "explanation": "Many users wrongly believe auditors check everything or guarantee accuracy."
+ },
+ {
+  "id": "ACC307-02-015",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "Including key audit matters in auditor's reports helps reduce the expectation gap by:",
+  "options": {
+   "A": "Guaranteeing that there is no fraud",
+   "B": "Shortening the audit report",
+   "C": "Removing the need for an opinion",
+   "D": "Giving users more information about the most significant areas of the audit"
+  },
+  "answer": "D",
+  "explanation": "KAMs (ISA 701) make the report more informative about what the auditor focused on."
+ },
+ {
+  "id": "ACC307-02-016",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "An error in which a transaction is recorded in the wrong class of account (e.g. capital expenditure treated as revenue expenditure) is an error of:",
+  "options": {
+   "A": "Principle",
+   "B": "Omission",
+   "C": "Original entry",
+   "D": "Compensation"
+  },
+  "answer": "A",
+  "explanation": "An error of principle breaks an accounting principle by recording an item in the wrong class of account."
+ },
+ {
+  "id": "ACC307-02-017",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "The expectation gap component arising because the public expects more than auditors can reasonably do is the:",
+  "options": {
+   "A": "Performance gap",
+   "B": "Reasonableness gap",
+   "C": "Materiality gap",
+   "D": "Independence gap"
+  },
+  "answer": "B",
+  "explanation": "The reasonableness gap reflects unreasonable expectations; the performance gap reflects deficient auditor performance or standards."
+ },
+ {
+  "id": "ACC307-02-018",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "Weak internal controls that allow an employee to steal create which element of the fraud triangle?",
+  "options": {
+   "A": "Pressure",
+   "B": "Rationalisation",
+   "C": "Opportunity",
+   "D": "Concealment"
+  },
+  "answer": "C",
+  "explanation": "Weak controls give the opportunity to commit fraud."
+ },
+ {
+  "id": "ACC307-02-019",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "Window dressing, such as delaying payment of creditors to show better liquidity at year end, is a form of:",
+  "options": {
+   "A": "Misappropriation of assets",
+   "B": "Clerical error",
+   "C": "Compensating error",
+   "D": "Fraudulent financial reporting"
+  },
+  "answer": "D",
+  "explanation": "Deliberately presenting a misleading picture in the statements is fraudulent financial reporting."
+ },
+ {
+  "id": "ACC307-02-020",
+  "topic": "2. Errors, Fraud and the Audit Expectation Gap",
+  "question": "Which procedure is required by ISA 240 in every audit?",
+  "options": {
+   "A": "A discussion among the engagement team about susceptibility to fraud",
+   "B": "Sending confirmations to all employees",
+   "C": "A forensic investigation of all directors",
+   "D": "Testing 100% of payments"
+  },
+  "answer": "A",
+  "explanation": "ISA 240 requires an engagement team discussion on how and where the statements may be susceptible to fraud."
+ },
+ {
+  "id": "ACC307-03-001",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Which of these is NOT one of the five fundamental principles of professional ethics?",
+  "options": {
+   "A": "Integrity",
+   "B": "Profitability",
+   "C": "Objectivity",
+   "D": "Confidentiality"
+  },
+  "answer": "B",
+  "explanation": "The five principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour."
+ },
+ {
+  "id": "ACC307-03-002",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Being straightforward and honest in all professional and business relationships describes:",
+  "options": {
+   "A": "Objectivity",
+   "B": "Professional behaviour",
+   "C": "Integrity",
+   "D": "Confidentiality"
+  },
+  "answer": "C",
+  "explanation": "Integrity is straightforwardness and honesty."
+ },
+ {
+  "id": "ACC307-03-003",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Not allowing bias, conflict of interest or undue influence to override professional judgement describes:",
+  "options": {
+   "A": "Integrity",
+   "B": "Due care",
+   "C": "Independence in appearance",
+   "D": "Objectivity"
+  },
+  "answer": "D",
+  "explanation": "Objectivity means judgements are not compromised by bias, conflicts or undue influence."
+ },
+ {
+  "id": "ACC307-03-004",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Complying with laws and regulations and avoiding conduct that discredits the profession describes:",
+  "options": {
+   "A": "Professional behaviour",
+   "B": "Professional competence and due care",
+   "C": "Integrity",
+   "D": "Objectivity"
+  },
+  "answer": "A",
+  "explanation": "Professional behaviour is about compliance and protecting the reputation of the profession."
+ },
+ {
+  "id": "ACC307-03-005",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "An auditor owning shares in an audit client creates which threat?",
+  "options": {
+   "A": "Self-review",
+   "B": "Self-interest",
+   "C": "Advocacy",
+   "D": "Familiarity"
+  },
+  "answer": "B",
+  "explanation": "A financial interest in the client creates a self-interest threat."
+ },
+ {
+  "id": "ACC307-03-006",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "An audit firm prepares the client's financial statements and then audits them. The threat is:",
+  "options": {
+   "A": "Advocacy",
+   "B": "Intimidation",
+   "C": "Self-review",
+   "D": "Self-interest"
+  },
+  "answer": "C",
+  "explanation": "The firm would be reviewing its own work: a self-review threat."
+ },
+ {
+  "id": "ACC307-03-007",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "An auditor representing an audit client in a dispute with the tax authority creates which threat?",
+  "options": {
+   "A": "Familiarity",
+   "B": "Self-review",
+   "C": "Intimidation",
+   "D": "Advocacy"
+  },
+  "answer": "D",
+  "explanation": "Promoting the client's position creates an advocacy threat."
+ },
+ {
+  "id": "ACC307-03-008",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "The audit engagement partner has audited the same client for many years. The main threat is:",
+  "options": {
+   "A": "Familiarity",
+   "B": "Advocacy",
+   "C": "Self-review",
+   "D": "Self-interest"
+  },
+  "answer": "A",
+  "explanation": "Long association creates a familiarity threat; rotation is a common safeguard."
+ },
+ {
+  "id": "ACC307-03-009",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "A client's finance director threatens to replace the auditor unless a proposed adjustment is dropped. The threat is:",
+  "options": {
+   "A": "Familiarity",
+   "B": "Intimidation",
+   "C": "Self-review",
+   "D": "Advocacy"
+  },
+  "answer": "B",
+  "explanation": "Pressure through threats of dismissal or litigation is an intimidation threat."
+ },
+ {
+  "id": "ACC307-03-010",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Undue dependence on fees from one audit client creates which threat?",
+  "options": {
+   "A": "Advocacy",
+   "B": "Self-review",
+   "C": "Self-interest",
+   "D": "Familiarity"
+  },
+  "answer": "C",
+  "explanation": "Fee dependence gives the firm a financial interest in keeping the client: a self-interest threat."
+ },
+ {
+  "id": "ACC307-03-011",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "The conceptual framework approach to ethics requires the auditor to:",
+  "options": {
+   "A": "Follow a list of rules only",
+   "B": "Ignore threats that are not listed in the code",
+   "C": "Seek the client's approval for all decisions",
+   "D": "Identify threats, evaluate them and address them with safeguards or by declining"
+  },
+  "answer": "D",
+  "explanation": "The framework is: identify, evaluate, address (eliminate, safeguard, or decline/end the engagement)."
+ },
+ {
+  "id": "ACC307-03-012",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Which is a safeguard against a familiarity threat from long association?",
+  "options": {
+   "A": "Rotation of senior personnel",
+   "B": "Increasing the audit fee",
+   "C": "Accepting gifts from the client",
+   "D": "Allowing the client to choose the audit team"
+  },
+  "answer": "A",
+  "explanation": "Rotating key audit personnel reduces familiarity."
+ },
+ {
+  "id": "ACC307-03-013",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Confidential client information may be disclosed without the client's consent when:",
+  "options": {
+   "A": "A competitor asks for it",
+   "B": "Disclosure is required by law, such as a court order or anti-money laundering reporting",
+   "C": "A journalist requests it",
+   "D": "The auditor wants to use it for personal investment"
+  },
+  "answer": "B",
+  "explanation": "Disclosure is allowed with consent, when required by law, or under a professional duty or right."
+ },
+ {
+  "id": "ACC307-03-014",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Independence in appearance means:",
+  "options": {
+   "A": "Being independent in one's own mind only",
+   "B": "Having no clients",
+   "C": "Avoiding circumstances that would lead an informed third party to conclude objectivity was compromised",
+   "D": "Working alone without a team"
+  },
+  "answer": "C",
+  "explanation": "Independence of mind is the state of mind; independence in appearance is how a reasonable informed third party would see it."
+ },
+ {
+  "id": "ACC307-03-015",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Which CAMA 2020 provision supports auditor independence?",
+  "options": {
+   "A": "Auditors are appointed by the managing director",
+   "B": "Auditors may own a majority of the client's shares",
+   "C": "Auditors can be removed by the directors without notice",
+   "D": "Auditors are appointed by the members at the annual general meeting"
+  },
+  "answer": "D",
+  "explanation": "Appointment by members (s.401), removal only by ordinary resolution with special notice and rights to be heard protect independence."
+ },
+ {
+  "id": "ACC307-03-016",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Under CAMA 2020, it is an offence for a director to:",
+  "options": {
+   "A": "Influence, coerce or mislead the external auditor to make the financial statements misleading",
+   "B": "Ask the auditor for an engagement letter",
+   "C": "Attend the AGM",
+   "D": "Sign the financial statements"
+  },
+  "answer": "A",
+  "explanation": "Section 406 makes improper influence on the conduct of an audit an offence."
+ },
+ {
+  "id": "ACC307-03-017",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Keeping professional knowledge and skill up to date and acting diligently describes:",
+  "options": {
+   "A": "Integrity",
+   "B": "Professional competence and due care",
+   "C": "Confidentiality",
+   "D": "Objectivity"
+  },
+  "answer": "B",
+  "explanation": "This principle requires current knowledge and diligent work in line with standards."
+ },
+ {
+  "id": "ACC307-03-018",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "Accepting expensive gifts and hospitality from an audit client may create:",
+  "options": {
+   "A": "Advocacy threat only",
+   "B": "No threat",
+   "C": "Familiarity and self-interest threats",
+   "D": "Self-review threat only"
+  },
+  "answer": "C",
+  "explanation": "Significant gifts may make the auditor too sympathetic and give a personal interest."
+ },
+ {
+  "id": "ACC307-03-019",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "The professional accountancy bodies whose members can audit companies in Nigeria are:",
+  "options": {
+   "A": "FRC and CAC",
+   "B": "CBN and SEC",
+   "C": "NDIC and PENCOM",
+   "D": "ICAN and ANAN"
+  },
+  "answer": "D",
+  "explanation": "Practising members of ICAN and ANAN may act as company auditors. FRC, CAC, CBN and SEC are regulators."
+ },
+ {
+  "id": "ACC307-03-020",
+  "topic": "3. Professional Ethics and Auditor Independence",
+  "question": "A safeguard against a self-review threat where the firm provides accounting services to a non-public-interest audit client is:",
+  "options": {
+   "A": "Using separate staff for the accounting work and the audit, with management taking responsibility for the statements",
+   "B": "Increasing the audit fee",
+   "C": "Letting the same staff do both jobs",
+   "D": "Removing all review of the audit work"
+  },
+  "answer": "A",
+  "explanation": "Separate teams and management responsibility reduce the self-review threat to an acceptable level for non-PIE clients."
+ },
+ {
+  "id": "ACC307-04-001",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "The principal law governing the audit of companies in Nigeria is:",
+  "options": {
+   "A": "Banks and Other Financial Institutions Act 2020",
+   "B": "Companies and Allied Matters Act 2020",
+   "C": "Insurance Act 2003",
+   "D": "Nigerian Tax Act"
+  },
+  "answer": "B",
+  "explanation": "CAMA 2020 contains the audit provisions for companies (ss.401–416). BOFIA and the Insurance Act add sector rules."
+ },
+ {
+  "id": "ACC307-04-002",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "The Financial Reporting Council of Nigeria was established by the:",
+  "options": {
+   "A": "CAMA 2020",
+   "B": "ICAN Act 1965",
+   "C": "FRC Act 2011",
+   "D": "Investments and Securities Act 2007"
+  },
+  "answer": "C",
+  "explanation": "The FRC Act 2011 established the FRC, which replaced the Nigerian Accounting Standards Board."
+ },
+ {
+  "id": "ACC307-04-003",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "International Standards on Auditing are issued by the:",
+  "options": {
+   "A": "International Accounting Standards Board (IASB)",
+   "B": "Financial Reporting Council of Nigeria",
+   "C": "Corporate Affairs Commission",
+   "D": "International Auditing and Assurance Standards Board (IAASB)"
+  },
+  "answer": "D",
+  "explanation": "The IAASB, under IFAC, issues ISAs. The IASB issues IFRS."
+ },
+ {
+  "id": "ACC307-04-004",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Under CAMA 2020 s.401, the auditor of a company is normally appointed:",
+  "options": {
+   "A": "At each annual general meeting by the members",
+   "B": "By the managing director each year",
+   "C": "By the Corporate Affairs Commission",
+   "D": "By the company secretary"
+  },
+  "answer": "A",
+  "explanation": "Every company appoints its auditor at each AGM, to hold office until the end of the next AGM."
+ },
+ {
+  "id": "ACC307-04-005",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Under CAMA 2020, a retiring auditor at an AGM is:",
+  "options": {
+   "A": "Always required to reapply",
+   "B": "Re-appointed automatically unless one of the exceptions in s.401(2) applies",
+   "C": "Removed automatically after three years",
+   "D": "Re-appointed only by the directors"
+  },
+  "answer": "B",
+  "explanation": "A retiring auditor is deemed re-appointed unless not qualified, replaced or excluded by resolution, or unwilling."
+ },
+ {
+  "id": "ACC307-04-006",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "The first auditors of a company may be appointed by the:",
+  "options": {
+   "A": "Corporate Affairs Commission",
+   "B": "Shareholders at the first AGM only",
+   "C": "Directors, before the company is entitled to commence business",
+   "D": "Company secretary"
+  },
+  "answer": "C",
+  "explanation": "Section 401(5) allows the directors to appoint the first auditors."
+ },
+ {
+  "id": "ACC307-04-007",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Under CAMA 2020 s.402, a company is exempt from audit if:",
+  "options": {
+   "A": "It is a bank",
+   "B": "It is an insurance company",
+   "C": "Its directors so decide",
+   "D": "It has not carried on any business since incorporation or it is a small company under s.394"
+  },
+  "answer": "D",
+  "explanation": "Dormant companies and small companies are exempt; banks and insurers can never be exempt."
+ },
+ {
+  "id": "ACC307-04-008",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "To qualify as a small company under CAMA 2020 s.394, a company's turnover must not exceed:",
+  "options": {
+   "A": "₦120 million",
+   "B": "₦60 million",
+   "C": "₦500 million",
+   "D": "₦12 million"
+  },
+  "answer": "A",
+  "explanation": "The thresholds are turnover not more than ₦120 million and net assets not more than ₦60 million (or amounts fixed by the Commission)."
+ },
+ {
+  "id": "ACC307-04-009",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Which of the following is NOT a condition for a small company under CAMA 2020 s.394?",
+  "options": {
+   "A": "None of its members is an alien",
+   "B": "It must be a public company",
+   "C": "Its net assets do not exceed ₦60 million",
+   "D": "Directors hold at least 51% of its equity share capital"
+  },
+  "answer": "B",
+  "explanation": "A small company must be a private company. The other conditions apply."
+ },
+ {
+  "id": "ACC307-04-010",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Which company can NEVER be exempt from audit under s.402 of CAMA 2020?",
+  "options": {
+   "A": "A dormant private company",
+   "B": "A small private company",
+   "C": "A bank",
+   "D": "A private company with no business since incorporation"
+  },
+  "answer": "C",
+  "explanation": "Section 402(2) excludes insurance companies, banks and companies prescribed by the Commission."
+ },
+ {
+  "id": "ACC307-04-011",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Under CAMA 2020 s.403, which of the following is disqualified from being auditor of a company?",
+  "options": {
+   "A": "A practising member of ICAN",
+   "B": "A firm whose partners are all qualified",
+   "C": "A practising member of ANAN",
+   "D": "A body corporate"
+  },
+  "answer": "D",
+  "explanation": "A body corporate cannot be appointed auditor. A firm qualifies if all its partners qualify."
+ },
+ {
+  "id": "ACC307-04-012",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "A person indebted to the company is disqualified from being its auditor if the debt exceeds:",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦100,000",
+   "C": "₦1,000,000",
+   "D": "₦50,000"
+  },
+  "answer": "A",
+  "explanation": "Section 403(4)(b): a debtor to the company (or a related company) for more than ₦500,000 is disqualified."
+ },
+ {
+  "id": "ACC307-04-013",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Under CAMA 2020, an auditor may be removed before the end of the term by:",
+  "options": {
+   "A": "A decision of the board of directors",
+   "B": "An ordinary resolution of the members, with special notice",
+   "C": "A special resolution only",
+   "D": "A court order only"
+  },
+  "answer": "B",
+  "explanation": "Section 409 allows removal by ordinary resolution; s.411 requires special notice of the resolution."
+ },
+ {
+  "id": "ACC307-04-014",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "When an auditor is removed, the company must notify the Corporate Affairs Commission within:",
+  "options": {
+   "A": "7 days",
+   "B": "30 days",
+   "C": "14 days",
+   "D": "21 days"
+  },
+  "answer": "C",
+  "explanation": "Section 409(2) requires notice to the Commission within 14 days."
+ },
+ {
+  "id": "ACC307-04-015",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "An auditor's notice of resignation is effective only if it contains:",
+  "options": {
+   "A": "The audit fee for the year",
+   "B": "The signature of all directors",
+   "C": "Approval from the CAC",
+   "D": "A statement that there are no circumstances to bring to members' or creditors' notice, or a statement of such circumstances"
+  },
+  "answer": "D",
+  "explanation": "Section 412(2) requires one of those statements."
+ },
+ {
+  "id": "ACC307-04-016",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Under CAMA 2020 s.407(3), the auditor has the right to:",
+  "options": {
+   "A": "Access at all times the company's books, accounts and vouchers and require information and explanations",
+   "B": "Sign cheques on behalf of the company",
+   "C": "Appoint directors",
+   "D": "Declare dividends"
+  },
+  "answer": "A",
+  "explanation": "Auditors have a statutory right of access to records and to information and explanations."
+ },
+ {
+  "id": "ACC307-04-017",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "The audit committee of a public company under CAMA 2020 consists of:",
+  "options": {
+   "A": "Three executive directors",
+   "B": "Five members: three shareholders and two non-executive directors",
+   "C": "Seven members, all directors",
+   "D": "The external auditors and the CFO"
+  },
+  "answer": "B",
+  "explanation": "Section 404(3): five members comprising three members (shareholders) and two non-executive directors."
+ },
+ {
+  "id": "ACC307-04-018",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Under CAMA 2020, members of the audit committee must be:",
+  "options": {
+   "A": "Chartered accountants, all of them",
+   "B": "Executive directors",
+   "C": "Financially literate, with at least one member of a professional accounting body",
+   "D": "Paid a fixed salary"
+  },
+  "answer": "C",
+  "explanation": "Section 404(5): all financially literate; at least one a member of a professional accounting body; they are not remunerated."
+ },
+ {
+  "id": "ACC307-04-019",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Under CAMA 2020 s.408, the remuneration of an auditor appointed by the directors may be fixed by:",
+  "options": {
+   "A": "The Corporate Affairs Commission",
+   "B": "The FRC",
+   "C": "The auditor alone",
+   "D": "The directors"
+  },
+  "answer": "D",
+  "explanation": "Where the directors appointed the auditor, they may fix the fee; otherwise the company in general meeting fixes it."
+ },
+ {
+  "id": "ACC307-04-020",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Which of these is a fiduciary (rather than statutory) duty of the external auditor?",
+  "options": {
+   "A": "To keep the client's information confidential and act in good faith",
+   "B": "To report whether proper books of account have been kept",
+   "C": "To state whether the directors' report is consistent with the accounts",
+   "D": "To report whether the statements agree with the books"
+  },
+  "answer": "A",
+  "explanation": "Fiduciary duties arise from the relationship of trust; the others are statutory reporting duties."
+ },
+ {
+  "id": "ACC307-04-021",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "Under the Fifth Schedule to CAMA 2020, the auditor's report must state whether:",
+  "options": {
+   "A": "The company will be profitable next year",
+   "B": "The auditors obtained all the information and explanations necessary for the audit",
+   "C": "The directors are honest",
+   "D": "The share price is fair"
+  },
+  "answer": "B",
+  "explanation": "The Fifth Schedule lists matters such as information obtained, proper books kept, agreement with books and true and fair view."
+ },
+ {
+  "id": "ACC307-04-022",
+  "topic": "4. Legal and Regulatory Framework for Audit in Nigeria",
+  "question": "A resigning auditor who states circumstances connected with the resignation may:",
+  "options": {
+   "A": "Withhold the financial statements",
+   "B": "Dismiss the directors",
+   "C": "Requisition an extraordinary general meeting to explain them",
+   "D": "Appoint a new auditor"
+  },
+  "answer": "C",
+  "explanation": "Section 413 allows the resigning auditor to requisition an EGM and to have a statement circulated."
+ },
+ {
+  "id": "ACC307-05-001",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "Before accepting appointment, the proposed auditor should obtain professional clearance by:",
+  "options": {
+   "A": "Asking the client's bank",
+   "B": "Checking only the client's website",
+   "C": "Asking the Corporate Affairs Commission",
+   "D": "Writing, with the client's permission, to the outgoing auditor"
+  },
+  "answer": "D",
+  "explanation": "With the client's permission, the new auditor writes to the outgoing auditor asking if there are professional reasons not to accept."
+ },
+ {
+  "id": "ACC307-05-002",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "If a prospective client refuses permission for the proposed auditor to contact the outgoing auditor, the proposed auditor should:",
+  "options": {
+   "A": "Decline the appointment",
+   "B": "Accept and contact the outgoing auditor anyway",
+   "C": "Accept without contact",
+   "D": "Report the client to the police"
+  },
+  "answer": "A",
+  "explanation": "Refusal of permission is a warning sign; the appointment should be declined."
+ },
+ {
+  "id": "ACC307-05-003",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "Which of these is a client acceptance consideration?",
+  "options": {
+   "A": "Whether the client's products are popular",
+   "B": "Whether the firm has the competence and resources to do the audit",
+   "C": "Whether the client will pay the auditor in shares",
+   "D": "Whether the auditor's spouse works in the same city"
+  },
+  "answer": "B",
+  "explanation": "The firm considers competence, resources, independence, client integrity and risk before accepting."
+ },
+ {
+  "id": "ACC307-05-004",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "Under CAMA 2020, a resolution to appoint as auditor a person other than the retiring auditor requires:",
+  "options": {
+   "A": "No notice",
+   "B": "A court order",
+   "C": "Special notice",
+   "D": "Approval of the CAC"
+  },
+  "answer": "C",
+  "explanation": "Section 411(1)(a) requires special notice of such a resolution."
+ },
+ {
+  "id": "ACC307-05-005",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "Which ISA deals with agreeing the terms of audit engagements?",
+  "options": {
+   "A": "ISA 200",
+   "B": "ISA 230",
+   "C": "ISA 510",
+   "D": "ISA 210"
+  },
+  "answer": "D",
+  "explanation": "ISA 210 covers agreeing the terms of audit engagements, including preconditions and the engagement letter."
+ },
+ {
+  "id": "ACC307-05-006",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "Under ISA 210, a precondition for an audit is that management acknowledges responsibility for:",
+  "options": {
+   "A": "Preparing the financial statements and for internal control",
+   "B": "Performing the audit",
+   "C": "Selecting the audit sample",
+   "D": "Writing the audit report"
+  },
+  "answer": "A",
+  "explanation": "Management must acknowledge responsibility for preparing the statements, internal control and giving access to information."
+ },
+ {
+  "id": "ACC307-05-007",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "Which item MUST be included in an audit engagement letter under ISA 210?",
+  "options": {
+   "A": "The auditor's home address",
+   "B": "The objective and scope of the audit",
+   "C": "The names of all the client's customers",
+   "D": "The client's share price"
+  },
+  "answer": "B",
+  "explanation": "Required contents: objective and scope, auditor's and management's responsibilities, the framework, and the expected form of reports."
+ },
+ {
+  "id": "ACC307-05-008",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "A key purpose of an audit engagement letter is to:",
+  "options": {
+   "A": "Guarantee the audit fee will not change",
+   "B": "Replace the audit report",
+   "C": "Avoid misunderstanding about the scope and responsibilities of the engagement",
+   "D": "Fix the materiality level"
+  },
+  "answer": "C",
+  "explanation": "The letter documents agreed terms and reduces misunderstandings."
+ },
+ {
+  "id": "ACC307-05-009",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "For a recurring audit, the auditor should:",
+  "options": {
+   "A": "Never revise the engagement letter",
+   "B": "Issue a new letter only every ten years",
+   "C": "Ask the CAC to approve the terms",
+   "D": "Assess whether the terms need revising, e.g. after a change in management or ownership"
+  },
+  "answer": "D",
+  "explanation": "ISA 210 requires the auditor to consider whether circumstances require revised terms."
+ },
+ {
+  "id": "ACC307-05-010",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "The ISA dealing with opening balances in an initial audit engagement is:",
+  "options": {
+   "A": "ISA 510",
+   "B": "ISA 500",
+   "C": "ISA 520",
+   "D": "ISA 530"
+  },
+  "answer": "A",
+  "explanation": "ISA 510 covers initial audit engagements and opening balances."
+ },
+ {
+  "id": "ACC307-05-011",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "In an initial audit engagement, the auditor must obtain evidence that:",
+  "options": {
+   "A": "The previous auditor was paid",
+   "B": "Opening balances do not contain misstatements that materially affect the current period",
+   "C": "All prior-year transactions were tested 100%",
+   "D": "The client's share price has risen"
+  },
+  "answer": "B",
+  "explanation": "ISA 510 requires evidence on opening balances, correct brought-forward figures and consistent accounting policies."
+ },
+ {
+  "id": "ACC307-05-012",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "A useful procedure for opening receivables in an initial engagement is:",
+  "options": {
+   "A": "Counting closing inventory",
+   "B": "Reading the client's advertisements",
+   "C": "Checking cash received after the start of the current year",
+   "D": "Recalculating current-year depreciation only"
+  },
+  "answer": "C",
+  "explanation": "Receipts in the current period give evidence that opening receivables existed and were recoverable."
+ },
+ {
+  "id": "ACC307-05-013",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "If the auditor cannot obtain sufficient appropriate evidence about material opening balances, the auditor should:",
+  "options": {
+   "A": "Issue an unmodified opinion",
+   "B": "Resign immediately in all cases",
+   "C": "Ignore the opening balances",
+   "D": "Modify the opinion (qualified or disclaimer)"
+  },
+  "answer": "D",
+  "explanation": "An inability to obtain evidence on material opening balances requires a modified opinion under ISA 705."
+ },
+ {
+  "id": "ACC307-05-014",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "Which of the following is NOT a required element of an audit engagement letter under ISA 210?",
+  "options": {
+   "A": "The detailed audit sample sizes",
+   "B": "The responsibilities of management",
+   "C": "The applicable financial reporting framework",
+   "D": "The expected form and content of reports"
+  },
+  "answer": "A",
+  "explanation": "Sample sizes are part of the audit plan, not the engagement letter."
+ },
+ {
+  "id": "ACC307-05-015",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "An outgoing auditor who receives a professional clearance letter should:",
+  "options": {
+   "A": "Ignore it",
+   "B": "Reply promptly, disclosing any matters the new auditor needs to know",
+   "C": "Charge the new auditor a fee for replying",
+   "D": "Refuse to reply in all cases"
+  },
+  "answer": "B",
+  "explanation": "The outgoing auditor should reply promptly and disclose relevant professional matters."
+ },
+ {
+  "id": "ACC307-05-016",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "Checking the integrity of a prospective client's owners and management is part of:",
+  "options": {
+   "A": "Audit sampling",
+   "B": "Subsequent events review",
+   "C": "Client acceptance (know your client) procedures",
+   "D": "Audit reporting"
+  },
+  "answer": "C",
+  "explanation": "Assessing integrity, reputation and money-laundering risk is part of client acceptance."
+ },
+ {
+  "id": "ACC307-05-017",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "If the preconditions for an audit are not present (and the audit is not required by law), the auditor should:",
+  "options": {
+   "A": "Accept and qualify the opinion",
+   "B": "Accept at a higher fee",
+   "C": "Accept and ignore the problem",
+   "D": "Not accept the engagement"
+  },
+  "answer": "D",
+  "explanation": "ISA 210 says the auditor shall not accept the proposed engagement if the preconditions are not present, unless required by law."
+ },
+ {
+  "id": "ACC307-05-018",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "A client asks to change an audit engagement to a review engagement in the middle of the work because the auditor found problems. The auditor should:",
+  "options": {
+   "A": "Not agree unless there is a reasonable justification",
+   "B": "Agree immediately",
+   "C": "Agree and issue an audit opinion",
+   "D": "Agree and destroy the working papers"
+  },
+  "answer": "A",
+  "explanation": "A change to lower assurance needs reasonable justification; it should not be used to avoid an unfavourable report."
+ },
+ {
+  "id": "ACC307-05-019",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "The engagement letter usually states that the auditor will request:",
+  "options": {
+   "A": "The client's personal tax returns",
+   "B": "Written representations from management",
+   "C": "Shares in the company as fees",
+   "D": "Approval of the audit plan by shareholders"
+  },
+  "answer": "B",
+  "explanation": "Engagement letters commonly state that written representations will be requested (ISA 580)."
+ },
+ {
+  "id": "ACC307-05-020",
+  "topic": "5. Appointment, Engagement and Acceptance (ISA 210 and ISA 510)",
+  "question": "Confirming that the outgoing auditor's removal or resignation followed the law is important because:",
+  "options": {
+   "A": "It increases the audit fee",
+   "B": "It is required for tax purposes",
+   "C": "An invalid change of auditor could make the new appointment improper",
+   "D": "It replaces the engagement letter"
+  },
+  "answer": "C",
+  "explanation": "The new auditor should ensure the vacancy was properly created under CAMA 2020."
+ },
+ {
+  "id": "ACC307-06-001",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "The ISA that deals with planning an audit of financial statements is:",
+  "options": {
+   "A": "ISA 315",
+   "B": "ISA 320",
+   "C": "ISA 330",
+   "D": "ISA 300"
+  },
+  "answer": "D",
+  "explanation": "ISA 300 covers planning: the overall audit strategy and the audit plan."
+ },
+ {
+  "id": "ACC307-06-002",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "The overall audit strategy sets the:",
+  "options": {
+   "A": "Scope, timing and direction of the audit",
+   "B": "Detailed procedures for each assertion",
+   "C": "Wording of the audit report",
+   "D": "Final audit fee only"
+  },
+  "answer": "A",
+  "explanation": "The strategy sets scope, timing and direction; the audit plan sets the detailed procedures."
+ },
+ {
+  "id": "ACC307-06-003",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "The detailed nature, timing and extent of risk assessment and further audit procedures are set out in the:",
+  "options": {
+   "A": "Overall audit strategy",
+   "B": "Audit plan",
+   "C": "Engagement letter",
+   "D": "Management letter"
+  },
+  "answer": "B",
+  "explanation": "The audit plan is more detailed than the strategy and lists the procedures."
+ },
+ {
+  "id": "ACC307-06-004",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "Which statement about audit planning is TRUE?",
+  "options": {
+   "A": "Planning is done only once, before the audit starts",
+   "B": "Planning is optional for small audits",
+   "C": "Planning is a continual process throughout the audit",
+   "D": "Planning is done after the report is issued"
+  },
+  "answer": "C",
+  "explanation": "Planning is continual and iterative; the strategy and plan are updated as needed."
+ },
+ {
+  "id": "ACC307-06-005",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "Which of these is a benefit of audit planning?",
+  "options": {
+   "A": "It guarantees no misstatements",
+   "B": "It removes the need for supervision",
+   "C": "It replaces the need for evidence",
+   "D": "It helps the auditor devote attention to important areas of the audit"
+  },
+  "answer": "D",
+  "explanation": "Planning helps focus on important areas, identify problems early, organise the team and do an efficient audit."
+ },
+ {
+  "id": "ACC307-06-006",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "Under ISA 520 and ISA 315, analytical procedures are REQUIRED:",
+  "options": {
+   "A": "At the planning stage (risk assessment) and near the end of the audit",
+   "B": "Only as substantive procedures",
+   "C": "Only after the report is issued",
+   "D": "Never; they are optional throughout"
+  },
+  "answer": "A",
+  "explanation": "They are required as risk assessment procedures and in the overall review near the end; they may also be used substantively."
+ },
+ {
+  "id": "ACC307-06-007",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "Under ISA 220, overall responsibility for managing and achieving quality on an audit engagement rests with the:",
+  "options": {
+   "A": "Audit junior",
+   "B": "Engagement partner",
+   "C": "Client's finance director",
+   "D": "Audit committee"
+  },
+  "answer": "B",
+  "explanation": "The engagement partner is responsible for quality on the engagement."
+ },
+ {
+  "id": "ACC307-06-008",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "In a group audit under ISA 600, responsibility for the group audit opinion rests with the:",
+  "options": {
+   "A": "Component auditors",
+   "B": "Subsidiary's directors",
+   "C": "Group engagement partner",
+   "D": "Shareholders of the subsidiary"
+  },
+  "answer": "C",
+  "explanation": "The group engagement partner is responsible even though component auditors audit parts of the group."
+ },
+ {
+  "id": "ACC307-06-009",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "Before relying on a component auditor's work, the group auditor should consider the component auditor's:",
+  "options": {
+   "A": "Audit fee only",
+   "B": "Office location only",
+   "C": "Number of clients",
+   "D": "Independence and professional competence"
+  },
+  "answer": "D",
+  "explanation": "ISA 600 requires the group auditor to understand component auditors' independence, competence and regulatory environment."
+ },
+ {
+  "id": "ACC307-06-010",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "A joint audit is one in which:",
+  "options": {
+   "A": "Two or more audit firms are jointly appointed and issue a single joint report",
+   "B": "One firm audits and another prepares the accounts",
+   "C": "The internal and external auditors work together",
+   "D": "An audit is carried out jointly with the tax authority"
+  },
+  "answer": "A",
+  "explanation": "Joint auditors share the work and the responsibility and sign one report."
+ },
+ {
+  "id": "ACC307-06-011",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "Which of these is an advantage of a joint audit?",
+  "options": {
+   "A": "Lower total audit cost",
+   "B": "Combined expertise and a second view on key judgements",
+   "C": "No need for coordination",
+   "D": "Each firm has no responsibility"
+  },
+  "answer": "B",
+  "explanation": "Joint audits combine knowledge and provide a check on each other; costs and coordination needs are usually higher."
+ },
+ {
+  "id": "ACC307-06-012",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "A disadvantage of joint audits is:",
+  "options": {
+   "A": "Reduced expertise",
+   "B": "Lack of local knowledge",
+   "C": "Higher cost and possible duplication of work",
+   "D": "Inability to issue an audit report"
+  },
+  "answer": "C",
+  "explanation": "Joint audits can cost more and lead to duplication and disagreements between firms."
+ },
+ {
+  "id": "ACC307-06-013",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "The ISA dealing with using the work of internal auditors is:",
+  "options": {
+   "A": "ISA 620",
+   "B": "ISA 600",
+   "C": "ISA 580",
+   "D": "ISA 610"
+  },
+  "answer": "D",
+  "explanation": "ISA 610 covers using the work of internal auditors; ISA 620 covers auditor's experts."
+ },
+ {
+  "id": "ACC307-06-014",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "Before using the work of internal audit, the external auditor evaluates its:",
+  "options": {
+   "A": "Objectivity, competence and systematic and disciplined approach",
+   "B": "Salary levels",
+   "C": "Office size",
+   "D": "Number of reports issued"
+  },
+  "answer": "A",
+  "explanation": "ISA 610 requires evaluating the function's objectivity (status), competence and systematic approach, including quality control."
+ },
+ {
+  "id": "ACC307-06-015",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "When the external auditor uses the work of internal audit, responsibility for the audit opinion lies with:",
+  "options": {
+   "A": "The internal auditor",
+   "B": "The external auditor alone",
+   "C": "Both equally",
+   "D": "The audit committee"
+  },
+  "answer": "B",
+  "explanation": "The external auditor has sole responsibility for the opinion."
+ },
+ {
+  "id": "ACC307-06-016",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "Under ISA 620, an auditor's expert is a person with expertise in a field:",
+  "options": {
+   "A": "Of accounting only",
+   "B": "Of auditing only",
+   "C": "Other than accounting or auditing",
+   "D": "Of tax only, always"
+  },
+  "answer": "C",
+  "explanation": "An auditor's expert has expertise outside accounting or auditing, e.g. a valuer, actuary, engineer or lawyer."
+ },
+ {
+  "id": "ACC307-06-017",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "Which is a situation where the auditor may need the work of an expert?",
+  "options": {
+   "A": "Casting the sales ledger",
+   "B": "Vouching petty cash",
+   "C": "Checking bank reconciliations",
+   "D": "Valuation of mineral reserves"
+  },
+  "answer": "D",
+  "explanation": "Mineral reserve estimation needs a geologist or engineer; the others are normal audit tasks."
+ },
+ {
+  "id": "ACC307-06-018",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "Before using an auditor's expert, the auditor must evaluate the expert's:",
+  "options": {
+   "A": "Competence, capabilities and objectivity",
+   "B": "Popularity",
+   "C": "Age",
+   "D": "Fee level only"
+  },
+  "answer": "A",
+  "explanation": "ISA 620 requires evaluating competence, capabilities and objectivity."
+ },
+ {
+  "id": "ACC307-06-019",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "In an unmodified auditor's report, reference to the work of an auditor's expert is:",
+  "options": {
+   "A": "Always required",
+   "B": "Not made (unless required by law or regulation)",
+   "C": "Made in the opinion paragraph",
+   "D": "Made in place of the auditor's signature"
+  },
+  "answer": "B",
+  "explanation": "Referring to the expert might imply divided responsibility; it is not made in an unmodified report unless required."
+ },
+ {
+  "id": "ACC307-06-020",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "For an entity with many branches, the auditor decides which branches to visit mainly based on:",
+  "options": {
+   "A": "Alphabetical order",
+   "B": "Distance from the audit firm only",
+   "C": "The size and risk of each location",
+   "D": "The branch manager's preference"
+  },
+  "answer": "C",
+  "explanation": "Visits are planned according to materiality and risk, often rotating over years."
+ },
+ {
+  "id": "ACC307-06-021",
+  "topic": "6. Audit Planning, Strategy and Using the Work of Others",
+  "question": "A managing director objects to the auditor using an expert valuer because the auditors are professionals. The best response is that:",
+  "options": {
+   "A": "The auditor should stop the audit",
+   "B": "Valuation is not important",
+   "C": "The directors must do the valuation for the auditor",
+   "D": "Auditors are experts in accounting and auditing, not valuation, and ISA 620 allows them to use experts"
+  },
+  "answer": "D",
+  "explanation": "Using an expert improves evidence in specialist areas; the auditor still takes sole responsibility."
+ },
+ {
+  "id": "ACC307-07-001",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "The ISA dealing with materiality in planning and performing an audit is:",
+  "options": {
+   "A": "ISA 320",
+   "B": "ISA 315",
+   "C": "ISA 450",
+   "D": "ISA 330"
+  },
+  "answer": "A",
+  "explanation": "ISA 320 deals with materiality; ISA 450 deals with evaluating misstatements."
+ },
+ {
+  "id": "ACC307-07-002",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Misstatements are material if they could reasonably be expected to:",
+  "options": {
+   "A": "Exceed ₦1 million",
+   "B": "Influence the economic decisions of users",
+   "C": "Be found by the auditor",
+   "D": "Reduce the audit fee"
+  },
+  "answer": "B",
+  "explanation": "Materiality is about the effect on users' decisions."
+ },
+ {
+  "id": "ACC307-07-003",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "A commonly used benchmark for overall materiality in a profit-oriented entity is:",
+  "options": {
+   "A": "50% of profit before tax",
+   "B": "5% of share capital",
+   "C": "5% of profit before tax",
+   "D": "25% of revenue"
+  },
+  "answer": "C",
+  "explanation": "About 5% of profit before tax is a widely used rule of thumb."
+ },
+ {
+  "id": "ACC307-07-004",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Profit before tax is ₦50 million. Overall materiality at 5% of profit before tax is:",
+  "options": {
+   "A": "₦5 million",
+   "B": "₦0.5 million",
+   "C": "₦25 million",
+   "D": "₦2.5 million"
+  },
+  "answer": "D",
+  "explanation": "5% × 50 million = ₦2.5 million."
+ },
+ {
+  "id": "ACC307-07-005",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Performance materiality is set:",
+  "options": {
+   "A": "Below overall materiality, to reduce the risk that aggregate misstatements exceed materiality",
+   "B": "Above overall materiality",
+   "C": "Equal to profit before tax",
+   "D": "At zero"
+  },
+  "answer": "A",
+  "explanation": "Performance materiality is lower than overall materiality and is used to plan the extent of testing."
+ },
+ {
+  "id": "ACC307-07-006",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Which of these is material by nature even if small in amount?",
+  "options": {
+   "A": "A small error in petty cash",
+   "B": "A transaction with a director",
+   "C": "A rounding difference",
+   "D": "A small purchase of stationery"
+  },
+  "answer": "B",
+  "explanation": "Related party and director transactions are qualitatively material because of their sensitivity."
+ },
+ {
+  "id": "ACC307-07-007",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "A misstatement that turns a reported profit into a loss is likely to be:",
+  "options": {
+   "A": "Immaterial if small in amount",
+   "B": "Ignored by the auditor",
+   "C": "Material because of its qualitative effect",
+   "D": "Classified as clearly trivial"
+  },
+  "answer": "C",
+  "explanation": "Changing a profit into a loss affects users' perception, so it is qualitatively material."
+ },
+ {
+  "id": "ACC307-07-008",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Audit risk is the risk that the auditor:",
+  "options": {
+   "A": "Loses the client",
+   "B": "Fails to collect the fee",
+   "C": "Makes a casting error",
+   "D": "Expresses an inappropriate opinion when the financial statements are materially misstated"
+  },
+  "answer": "D",
+  "explanation": "Audit risk is about giving the wrong opinion on misstated statements."
+ },
+ {
+  "id": "ACC307-07-009",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "The susceptibility of an assertion to misstatement before considering controls is:",
+  "options": {
+   "A": "Inherent risk",
+   "B": "Control risk",
+   "C": "Detection risk",
+   "D": "Sampling risk"
+  },
+  "answer": "A",
+  "explanation": "Inherent risk exists before controls are considered."
+ },
+ {
+  "id": "ACC307-07-010",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "The risk that a misstatement will not be prevented, or detected and corrected, by the entity's internal control is:",
+  "options": {
+   "A": "Inherent risk",
+   "B": "Control risk",
+   "C": "Detection risk",
+   "D": "Business risk"
+  },
+  "answer": "B",
+  "explanation": "Control risk relates to the entity's internal controls."
+ },
+ {
+  "id": "ACC307-07-011",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Which component of audit risk can the auditor control directly?",
+  "options": {
+   "A": "Inherent risk",
+   "B": "Control risk",
+   "C": "Detection risk",
+   "D": "Business risk"
+  },
+  "answer": "C",
+  "explanation": "The auditor manages detection risk through the nature, timing and extent of audit procedures."
+ },
+ {
+  "id": "ACC307-07-012",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "When inherent and control risks are assessed as high, the auditor should:",
+  "options": {
+   "A": "Increase detection risk",
+   "B": "Do fewer substantive tests",
+   "C": "Rely more on controls",
+   "D": "Reduce detection risk by doing more and better substantive work"
+  },
+  "answer": "D",
+  "explanation": "High risk of material misstatement needs low detection risk: more substantive work, larger samples, better evidence."
+ },
+ {
+  "id": "ACC307-07-013",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "The risk of material misstatement is made up of:",
+  "options": {
+   "A": "Inherent risk and control risk",
+   "B": "Detection risk and sampling risk",
+   "C": "Business risk and audit risk",
+   "D": "Inherent risk and detection risk"
+  },
+  "answer": "A",
+  "explanation": "RoMM is the combination of inherent and control risk; detection risk is separate."
+ },
+ {
+  "id": "ACC307-07-014",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Which ISA requires the auditor to identify and assess the risks of material misstatement through understanding the entity and its environment?",
+  "options": {
+   "A": "ISA 300",
+   "B": "ISA 315",
+   "C": "ISA 330",
+   "D": "ISA 500"
+  },
+  "answer": "B",
+  "explanation": "ISA 315 covers identifying and assessing risks through understanding the entity, its environment and internal control."
+ },
+ {
+  "id": "ACC307-07-015",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Which ISA deals with the auditor's responses to assessed risks?",
+  "options": {
+   "A": "ISA 315",
+   "B": "ISA 320",
+   "C": "ISA 330",
+   "D": "ISA 240"
+  },
+  "answer": "C",
+  "explanation": "ISA 330 covers overall responses and further audit procedures."
+ },
+ {
+  "id": "ACC307-07-016",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Which of these is a risk assessment procedure under ISA 315?",
+  "options": {
+   "A": "Sending positive confirmations to all customers",
+   "B": "Issuing the audit report",
+   "C": "Obtaining written representations at completion",
+   "D": "Inquiries of management"
+  },
+  "answer": "D",
+  "explanation": "Risk assessment procedures are inquiries, analytical procedures, observation and inspection."
+ },
+ {
+  "id": "ACC307-07-017",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Substantive procedures are required:",
+  "options": {
+   "A": "For each material class of transactions, account balance and disclosure",
+   "B": "Only when controls are weak",
+   "C": "Only for cash",
+   "D": "Only in the first year of an audit"
+  },
+  "answer": "A",
+  "explanation": "ISA 330 requires substantive procedures for each material area, whatever the assessed risk."
+ },
+ {
+  "id": "ACC307-07-018",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Which of these is an inherent risk factor under ISA 315 (revised)?",
+  "options": {
+   "A": "The auditor's experience",
+   "B": "Complexity of the transaction",
+   "C": "The size of the audit firm",
+   "D": "The audit fee"
+  },
+  "answer": "B",
+  "explanation": "Inherent risk factors are complexity, subjectivity, change, uncertainty and susceptibility to bias or fraud."
+ },
+ {
+  "id": "ACC307-07-019",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "A significant risk is an identified risk of material misstatement that is:",
+  "options": {
+   "A": "Below clearly trivial",
+   "B": "Related only to petty cash",
+   "C": "Close to the upper end of the spectrum of inherent risk, or required to be treated as significant",
+   "D": "Always related to depreciation"
+  },
+  "answer": "C",
+  "explanation": "Significant risks need specific responses, including substantive procedures."
+ },
+ {
+  "id": "ACC307-07-020",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "During the audit, actual profit turns out much lower than the forecast used to set materiality. The auditor should:",
+  "options": {
+   "A": "Keep the original materiality",
+   "B": "Stop the audit",
+   "C": "Double the audit fee",
+   "D": "Revise materiality"
+  },
+  "answer": "D",
+  "explanation": "ISA 320 requires revision if information would have caused a different amount initially."
+ },
+ {
+  "id": "ACC307-07-021",
+  "topic": "7. Materiality (ISA 320) and Audit Risk (ISA 315)",
+  "question": "Overall materiality is ₦2.5 million. A clearly trivial threshold of 5% of materiality would be:",
+  "options": {
+   "A": "₦125,000",
+   "B": "₦250,000",
+   "C": "₦25,000",
+   "D": "₦1,250,000"
+  },
+  "answer": "A",
+  "explanation": "5% × 2,500,000 = ₦125,000."
+ },
+ {
+  "id": "ACC307-08-001",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "COSO stands for:",
+  "options": {
+   "A": "Council of Standard Operating Systems",
+   "B": "Committee of Sponsoring Organizations of the Treadway Commission",
+   "C": "Committee on Statutory Oversight",
+   "D": "Commission of Securities Organisations"
+  },
+  "answer": "B",
+  "explanation": "COSO is the Committee of Sponsoring Organizations of the Treadway Commission."
+ },
+ {
+  "id": "ACC307-08-002",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Which of these is NOT one of the five components of the COSO internal control framework?",
+  "options": {
+   "A": "Control environment",
+   "B": "Risk assessment",
+   "C": "External audit",
+   "D": "Monitoring activities"
+  },
+  "answer": "C",
+  "explanation": "The five components are control environment, risk assessment, control activities, information and communication, and monitoring activities."
+ },
+ {
+  "id": "ACC307-08-003",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "The \"tone at the top\", including integrity and ethical values and management's philosophy, is part of the:",
+  "options": {
+   "A": "Control activities",
+   "B": "Monitoring activities",
+   "C": "Information system",
+   "D": "Control environment"
+  },
+  "answer": "D",
+  "explanation": "The control environment sets the tone of the organisation."
+ },
+ {
+  "id": "ACC307-08-004",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Authorisations, reconciliations and segregation of duties are examples of:",
+  "options": {
+   "A": "Control activities",
+   "B": "Control environment",
+   "C": "Risk assessment",
+   "D": "Monitoring"
+  },
+  "answer": "A",
+  "explanation": "Control activities are the policies and procedures that carry out management's directives."
+ },
+ {
+  "id": "ACC307-08-005",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Internal audit reviewing whether controls work is an example of:",
+  "options": {
+   "A": "Control environment",
+   "B": "Monitoring activities",
+   "C": "Risk assessment",
+   "D": "Information and communication"
+  },
+  "answer": "B",
+  "explanation": "Monitoring evaluates whether controls are present and functioning."
+ },
+ {
+  "id": "ACC307-08-006",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Internal control provides:",
+  "options": {
+   "A": "Absolute assurance",
+   "B": "No assurance",
+   "C": "Reasonable assurance about achieving the entity's objectives",
+   "D": "A guarantee against all fraud"
+  },
+  "answer": "C",
+  "explanation": "Because of its inherent limitations, internal control gives only reasonable assurance."
+ },
+ {
+  "id": "ACC307-08-007",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Which is an objective of internal control?",
+  "options": {
+   "A": "Maximising the audit fee",
+   "B": "Avoiding all taxes",
+   "C": "Removing the need for an audit",
+   "D": "Safeguarding the entity's assets"
+  },
+  "answer": "D",
+  "explanation": "Objectives include safeguarding assets, reliable records, prevention of fraud and error, and efficient operations."
+ },
+ {
+  "id": "ACC307-08-008",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Ensuring that the person who authorises a payment is not the person who records it or keeps the cash is:",
+  "options": {
+   "A": "Segregation of duties",
+   "B": "Supervision",
+   "C": "Physical control",
+   "D": "Arithmetical control"
+  },
+  "answer": "A",
+  "explanation": "Segregation separates authorisation, recording and custody."
+ },
+ {
+  "id": "ACC307-08-009",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Keeping inventory in a locked store with restricted access is an example of:",
+  "options": {
+   "A": "An arithmetical control",
+   "B": "A physical control",
+   "C": "An organisational control",
+   "D": "A management control"
+  },
+  "answer": "B",
+  "explanation": "Physical controls protect assets through locks, safes and restricted access."
+ },
+ {
+  "id": "ACC307-08-010",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Which of these is a limitation of internal control?",
+  "options": {
+   "A": "Segregation of duties",
+   "B": "Authorisation limits",
+   "C": "Collusion between employees",
+   "D": "Bank reconciliations"
+  },
+  "answer": "C",
+  "explanation": "Collusion can defeat even well-designed controls; the others are controls themselves."
+ },
+ {
+  "id": "ACC307-08-011",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "The fact that a control should not cost more than the benefit it provides is a limitation known as:",
+  "options": {
+   "A": "Management override",
+   "B": "Human error",
+   "C": "Collusion",
+   "D": "Cost–benefit constraint"
+  },
+  "answer": "D",
+  "explanation": "Controls are limited by cost; perfect control would be too expensive."
+ },
+ {
+  "id": "ACC307-08-012",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Senior management deliberately bypassing controls is called:",
+  "options": {
+   "A": "Management override",
+   "B": "Segregation of duties",
+   "C": "Collusion of customers",
+   "D": "Supervision"
+  },
+  "answer": "A",
+  "explanation": "Management can override controls, a key limitation of internal control."
+ },
+ {
+  "id": "ACC307-08-013",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "An internal control questionnaire (ICQ) asks questions about:",
+  "options": {
+   "A": "The client's share price",
+   "B": "Whether specific controls exist",
+   "C": "The auditor's fees",
+   "D": "The client's marketing strategy"
+  },
+  "answer": "B",
+  "explanation": "ICQs ask whether particular controls are in place (e.g. are purchase orders authorised?)."
+ },
+ {
+  "id": "ACC307-08-014",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "An internal control evaluation questionnaire (ICEQ) focuses on:",
+  "options": {
+   "A": "The number of employees",
+   "B": "The audit fee",
+   "C": "Whether key control objectives are achieved",
+   "D": "The auditor's independence"
+  },
+  "answer": "C",
+  "explanation": "ICEQs ask whether key objectives are met (e.g. can goods be paid for that were not received?)."
+ },
+ {
+  "id": "ACC307-08-015",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Following a few transactions through the accounting system to confirm the auditor's understanding of it is a:",
+  "options": {
+   "A": "Substantive analytical procedure",
+   "B": "Circularisation",
+   "C": "Recalculation",
+   "D": "Walk-through test"
+  },
+  "answer": "D",
+  "explanation": "Walk-through tests confirm that the recorded system is correct."
+ },
+ {
+  "id": "ACC307-08-016",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Tests of controls are performed to obtain evidence about:",
+  "options": {
+   "A": "The operating effectiveness of controls",
+   "B": "The amount of misstatement in balances",
+   "C": "The market value of assets",
+   "D": "The client's future profits"
+  },
+  "answer": "A",
+  "explanation": "Tests of controls check that controls operated effectively during the period."
+ },
+ {
+  "id": "ACC307-08-017",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Tests of controls are performed when the auditor:",
+  "options": {
+   "A": "Never relies on controls",
+   "B": "Plans to rely on the controls",
+   "C": "Has already issued the report",
+   "D": "Is auditing a dormant company only"
+  },
+  "answer": "B",
+  "explanation": "If reliance is planned, the auditor must test that the controls operated effectively."
+ },
+ {
+  "id": "ACC307-08-018",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Significant deficiencies in internal control must be communicated in writing to those charged with governance under:",
+  "options": {
+   "A": "ISA 230",
+   "B": "ISA 520",
+   "C": "ISA 265",
+   "D": "ISA 700"
+  },
+  "answer": "C",
+  "explanation": "ISA 265 requires written communication of significant deficiencies."
+ },
+ {
+  "id": "ACC307-08-019",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "Which of these is NOT a type of internal control in the SPAMSOAP list?",
+  "options": {
+   "A": "Segregation of duties",
+   "B": "Physical controls",
+   "C": "Arithmetical and accounting controls",
+   "D": "Sales promotion"
+  },
+  "answer": "D",
+  "explanation": "SPAMSOAP: segregation, physical, authorisation, management, supervision, organisation, arithmetical and accounting, personnel."
+ },
+ {
+  "id": "ACC307-08-020",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "In a small company with only two accounts staff, the most likely weakness in internal control is:",
+  "options": {
+   "A": "Lack of segregation of duties",
+   "B": "Too many authorisation levels",
+   "C": "Excessive internal audit",
+   "D": "Too much documentation"
+  },
+  "answer": "A",
+  "explanation": "Small entities often cannot separate duties among enough people."
+ },
+ {
+  "id": "ACC307-08-021",
+  "topic": "8. Internal Control and Tests of Control",
+  "question": "A deviation found in a test of controls means:",
+  "options": {
+   "A": "The balance is definitely misstated",
+   "B": "The control did not operate as designed on that occasion",
+   "C": "The auditor must resign",
+   "D": "The control is excellent"
+  },
+  "answer": "B",
+  "explanation": "A deviation is a departure from the prescribed control; the auditor investigates its cause and effect on reliance."
+ },
+ {
+  "id": "ACC307-09-001",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Sufficiency of audit evidence refers to its:",
+  "options": {
+   "A": "Quality",
+   "B": "Relevance only",
+   "C": "Quantity",
+   "D": "Source"
+  },
+  "answer": "C",
+  "explanation": "Sufficiency is quantity; appropriateness is quality (relevance and reliability)."
+ },
+ {
+  "id": "ACC307-09-002",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Appropriateness of audit evidence refers to its:",
+  "options": {
+   "A": "Quantity",
+   "B": "Cost",
+   "C": "Speed of collection",
+   "D": "Relevance and reliability"
+  },
+  "answer": "D",
+  "explanation": "Appropriateness is the quality of evidence: relevance and reliability."
+ },
+ {
+  "id": "ACC307-09-003",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Which evidence is generally the MOST reliable?",
+  "options": {
+   "A": "A confirmation received directly by the auditor from the bank",
+   "B": "A photocopy of a document provided by the client",
+   "C": "A verbal explanation from a clerk",
+   "D": "An internal memo with no controls over it"
+  },
+  "answer": "A",
+  "explanation": "External evidence obtained directly by the auditor is more reliable than internal, copied or oral evidence."
+ },
+ {
+  "id": "ACC307-09-004",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Which statement about the reliability of evidence is TRUE?",
+  "options": {
+   "A": "Oral evidence is more reliable than documentary evidence",
+   "B": "Original documents are more reliable than photocopies",
+   "C": "Internal evidence is always more reliable than external",
+   "D": "Inquiry alone provides sufficient evidence"
+  },
+  "answer": "B",
+  "explanation": "Originals, documentary and external evidence are generally more reliable."
+ },
+ {
+  "id": "ACC307-09-005",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "The assertion that recorded assets actually exist at the reporting date is:",
+  "options": {
+   "A": "Completeness",
+   "B": "Cut-off",
+   "C": "Existence",
+   "D": "Classification"
+  },
+  "answer": "C",
+  "explanation": "Existence relates to assets and liabilities actually being there."
+ },
+ {
+  "id": "ACC307-09-006",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "The assertion that all transactions that should have been recorded have been recorded is:",
+  "options": {
+   "A": "Occurrence",
+   "B": "Existence",
+   "C": "Accuracy",
+   "D": "Completeness"
+  },
+  "answer": "D",
+  "explanation": "Completeness addresses understatement and omissions."
+ },
+ {
+  "id": "ACC307-09-007",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "The assertion that transactions are recorded in the correct accounting period is:",
+  "options": {
+   "A": "Cut-off",
+   "B": "Classification",
+   "C": "Occurrence",
+   "D": "Presentation"
+  },
+  "answer": "A",
+  "explanation": "Cut-off ensures transactions are in the right period."
+ },
+ {
+  "id": "ACC307-09-008",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "To test the completeness of sales, the auditor should trace from:",
+  "options": {
+   "A": "Sales records to despatch notes",
+   "B": "Despatch notes to the sales records",
+   "C": "The sales ledger to the trial balance",
+   "D": "Customer statements to cash receipts"
+  },
+  "answer": "B",
+  "explanation": "Completeness is tested by starting from source documents and tracing to the records."
+ },
+ {
+  "id": "ACC307-09-009",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "To test the occurrence of recorded purchases, the auditor should vouch from:",
+  "options": {
+   "A": "Goods received notes to the purchase records",
+   "B": "Supplier statements to the bank",
+   "C": "The purchase records to supporting invoices and goods received notes",
+   "D": "The bank to the cash book"
+  },
+  "answer": "C",
+  "explanation": "Occurrence is tested by starting from the records and vouching to evidence."
+ },
+ {
+  "id": "ACC307-09-010",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Observing the client's inventory count is an example of which procedure?",
+  "options": {
+   "A": "Recalculation",
+   "B": "External confirmation",
+   "C": "Reperformance",
+   "D": "Observation"
+  },
+  "answer": "D",
+  "explanation": "Observation means watching a process performed by others."
+ },
+ {
+  "id": "ACC307-09-011",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Independently checking the arithmetic of a depreciation schedule is:",
+  "options": {
+   "A": "Recalculation",
+   "B": "Reperformance",
+   "C": "Inspection",
+   "D": "Observation"
+  },
+  "answer": "A",
+  "explanation": "Recalculation checks mathematical accuracy."
+ },
+ {
+  "id": "ACC307-09-012",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Independently carrying out a bank reconciliation that the client has already prepared is:",
+  "options": {
+   "A": "Recalculation",
+   "B": "Reperformance",
+   "C": "Inquiry",
+   "D": "Confirmation"
+  },
+  "answer": "B",
+  "explanation": "Reperformance is independent execution of a procedure or control performed by the entity."
+ },
+ {
+  "id": "ACC307-09-013",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "A positive confirmation request asks the third party to:",
+  "options": {
+   "A": "Reply only if they disagree",
+   "B": "Pay the balance immediately",
+   "C": "Reply in all cases, stating agreement or disagreement",
+   "D": "Send goods to the auditor"
+  },
+  "answer": "C",
+  "explanation": "Positive requests require a reply either way; negative requests ask for a reply only on disagreement."
+ },
+ {
+  "id": "ACC307-09-014",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Negative confirmation requests are appropriate only when:",
+  "options": {
+   "A": "Balances are few and very large",
+   "B": "Fraud is suspected",
+   "C": "Controls are weak",
+   "D": "Risk is low and there are many small, homogeneous balances"
+  },
+  "answer": "D",
+  "explanation": "Negative confirmations are less reliable and suit low-risk populations of many small balances."
+ },
+ {
+  "id": "ACC307-09-015",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Which ISA deals with external confirmations?",
+  "options": {
+   "A": "ISA 505",
+   "B": "ISA 501",
+   "C": "ISA 520",
+   "D": "ISA 580"
+  },
+  "answer": "A",
+  "explanation": "ISA 505 covers external confirmations; ISA 501 covers specific items such as inventory counts."
+ },
+ {
+  "id": "ACC307-09-016",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Under ISA 501, when inventory is material the auditor should normally:",
+  "options": {
+   "A": "Rely only on management's count sheets",
+   "B": "Attend the physical inventory count",
+   "C": "Ignore inventory",
+   "D": "Ask the bank to count inventory"
+  },
+  "answer": "B",
+  "explanation": "Attendance at the count is required when inventory is material, unless impracticable."
+ },
+ {
+  "id": "ACC307-09-017",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Written representations from management (ISA 580) are:",
+  "options": {
+   "A": "Sufficient appropriate evidence by themselves",
+   "B": "Not needed in an audit",
+   "C": "Necessary evidence but not sufficient on their own",
+   "D": "Provided by the auditor to management"
+  },
+  "answer": "C",
+  "explanation": "Representations complement other evidence; they cannot replace it."
+ },
+ {
+  "id": "ACC307-09-018",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Written representations should be dated:",
+  "options": {
+   "A": "At the start of the audit",
+   "B": "Six months after the report",
+   "C": "On the first day of the financial year",
+   "D": "As near as practicable to, but not after, the date of the auditor's report"
+  },
+  "answer": "D",
+  "explanation": "ISA 580 requires the date to be as near as practicable to, but not after, the report date."
+ },
+ {
+  "id": "ACC307-09-019",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Audit software used to extract samples and identify unusual items from client files is an example of:",
+  "options": {
+   "A": "Computer-assisted audit techniques (CAATs)",
+   "B": "Test of control by observation",
+   "C": "External confirmation",
+   "D": "Written representation"
+  },
+  "answer": "A",
+  "explanation": "Audit software and test data are the two main types of CAATs."
+ },
+ {
+  "id": "ACC307-09-020",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Processing dummy transactions through the client's system to check that controls work is called:",
+  "options": {
+   "A": "Audit software",
+   "B": "Test data",
+   "C": "Circularisation",
+   "D": "Analytical review"
+  },
+  "answer": "B",
+  "explanation": "Test data checks how the client's programs process transactions."
+ },
+ {
+  "id": "ACC307-09-021",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "Inquiry of management alone:",
+  "options": {
+   "A": "Is the most reliable form of evidence",
+   "B": "Always replaces tests of detail",
+   "C": "Is not sufficient to provide audit evidence",
+   "D": "Is prohibited by ISAs"
+  },
+  "answer": "C",
+  "explanation": "Inquiry must be supported by other procedures."
+ },
+ {
+  "id": "ACC307-09-022",
+  "topic": "9. Audit Evidence (ISA 500 Series)",
+  "question": "For an accounting estimate such as an allowance for receivables, one approach under ISA 540 is to:",
+  "options": {
+   "A": "Accept management's figure without testing",
+   "B": "Ignore the estimate",
+   "C": "Ask the customer to set the allowance",
+   "D": "Use events up to the date of the auditor's report, such as after-date cash received"
+  },
+  "answer": "D",
+  "explanation": "ISA 540 approaches: test management's process, develop an independent estimate, or use subsequent events."
+ },
+ {
+  "id": "ACC307-10-001",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "The ISA that deals with audit sampling is:",
+  "options": {
+   "A": "ISA 530",
+   "B": "ISA 520",
+   "C": "ISA 500",
+   "D": "ISA 540"
+  },
+  "answer": "A",
+  "explanation": "ISA 530 covers audit sampling; ISA 520 analytical procedures; ISA 540 accounting estimates."
+ },
+ {
+  "id": "ACC307-10-002",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "Audit sampling involves applying procedures to:",
+  "options": {
+   "A": "Every item in the population",
+   "B": "Less than 100% of a population so that all sampling units have a chance of selection",
+   "C": "Only the largest items",
+   "D": "Items chosen by the client"
+  },
+  "answer": "B",
+  "explanation": "That is the ISA 530 definition of audit sampling."
+ },
+ {
+  "id": "ACC307-10-003",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "Which of these is NOT audit sampling?",
+  "options": {
+   "A": "Random selection of 60 invoices",
+   "B": "Systematic selection of every 200th item",
+   "C": "Selecting all items above ₦1 million for testing",
+   "D": "Monetary unit sampling"
+  },
+  "answer": "C",
+  "explanation": "Selecting specific items (e.g. all large items) is not sampling, because results cannot be projected to the rest of the population."
+ },
+ {
+  "id": "ACC307-10-004",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "100% examination is most appropriate when the population:",
+  "options": {
+   "A": "Is very large with small homogeneous items",
+   "B": "Is low risk",
+   "C": "Has strong controls",
+   "D": "Consists of a small number of large-value items"
+  },
+  "answer": "D",
+  "explanation": "Testing all items suits small populations of high-value items or significant risks."
+ },
+ {
+  "id": "ACC307-10-005",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "The risk that the auditor concludes controls are MORE effective than they actually are affects:",
+  "options": {
+   "A": "Audit effectiveness and may lead to an inappropriate opinion",
+   "B": "Audit efficiency only",
+   "C": "Neither effectiveness nor efficiency",
+   "D": "The audit fee only"
+  },
+  "answer": "A",
+  "explanation": "Over-reliance on controls can lead to an incorrect opinion, the more dangerous type of sampling risk."
+ },
+ {
+  "id": "ACC307-10-006",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "The risk that the auditor concludes controls are LESS effective than they actually are mainly affects:",
+  "options": {
+   "A": "Audit effectiveness",
+   "B": "Audit efficiency, causing unnecessary extra work",
+   "C": "The validity of the opinion",
+   "D": "Independence"
+  },
+  "answer": "B",
+  "explanation": "Under-reliance leads to more testing than needed, affecting efficiency."
+ },
+ {
+  "id": "ACC307-10-007",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "Non-sampling risk arises from:",
+  "options": {
+   "A": "Selecting a sample rather than the whole population",
+   "B": "The size of the population",
+   "C": "Reasons unrelated to sampling, such as using inappropriate procedures or misinterpreting evidence",
+   "D": "Random number generators"
+  },
+  "answer": "C",
+  "explanation": "Non-sampling risk is reduced by planning, supervision and review."
+ },
+ {
+  "id": "ACC307-10-008",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "Statistical sampling requires:",
+  "options": {
+   "A": "Haphazard selection only",
+   "B": "Block selection",
+   "C": "No documentation",
+   "D": "Random selection and the use of probability theory to evaluate results"
+  },
+  "answer": "D",
+  "explanation": "Statistical sampling uses random selection and probability theory to measure sampling risk."
+ },
+ {
+  "id": "ACC307-10-009",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "A population has 10,000 invoices and a sample of 50 is required. The systematic sampling interval is:",
+  "options": {
+   "A": "200",
+   "B": "500",
+   "C": "50",
+   "D": "2,000"
+  },
+  "answer": "A",
+  "explanation": "Interval = 10,000 ÷ 50 = 200."
+ },
+ {
+  "id": "ACC307-10-010",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "Receivables total ₦5,000,000 and a monetary unit sample of 100 is required. The sampling interval is:",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦50,000",
+   "C": "₦5,000",
+   "D": "₦100,000"
+  },
+  "answer": "B",
+  "explanation": "Interval = 5,000,000 ÷ 100 = ₦50,000."
+ },
+ {
+  "id": "ACC307-10-011",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "In monetary unit sampling:",
+  "options": {
+   "A": "Every balance has an equal chance",
+   "B": "Only zero balances are selected",
+   "C": "Larger balances are more likely to be selected",
+   "D": "Small balances are more likely to be selected"
+  },
+  "answer": "C",
+  "explanation": "Each naira has an equal chance, so larger balances are more likely to be selected."
+ },
+ {
+  "id": "ACC307-10-012",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "Selecting a block of contiguous items, such as all invoices for March, is:",
+  "options": {
+   "A": "Random selection",
+   "B": "Monetary unit sampling",
+   "C": "Statistical sampling",
+   "D": "Block selection, rarely appropriate for audit sampling"
+  },
+  "answer": "D",
+  "explanation": "A block may not represent the whole population, so it is rarely suitable for sampling."
+ },
+ {
+  "id": "ACC307-10-013",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "Selecting items without a structured technique but avoiding conscious bias is:",
+  "options": {
+   "A": "Haphazard selection",
+   "B": "Systematic selection",
+   "C": "Random selection using tables",
+   "D": "Monetary unit sampling"
+  },
+  "answer": "A",
+  "explanation": "Haphazard selection is not appropriate for statistical sampling."
+ },
+ {
+  "id": "ACC307-10-014",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "For tests of controls, a HIGHER tolerable rate of deviation leads to:",
+  "options": {
+   "A": "A larger sample size",
+   "B": "A smaller sample size",
+   "C": "No change",
+   "D": "100% testing"
+  },
+  "answer": "B",
+  "explanation": "If more deviations can be tolerated, fewer items need testing."
+ },
+ {
+  "id": "ACC307-10-015",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "For tests of controls, a HIGHER expected rate of deviation leads to:",
+  "options": {
+   "A": "A smaller sample size",
+   "B": "No change",
+   "C": "A larger sample size",
+   "D": "No testing"
+  },
+  "answer": "C",
+  "explanation": "More expected deviations require a larger sample to conclude reliably."
+ },
+ {
+  "id": "ACC307-10-016",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "For tests of details, a higher assessed risk of material misstatement leads to:",
+  "options": {
+   "A": "A smaller sample size",
+   "B": "No change",
+   "C": "No testing",
+   "D": "A larger sample size"
+  },
+  "answer": "D",
+  "explanation": "Higher risk requires more evidence, so larger samples."
+ },
+ {
+  "id": "ACC307-10-017",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "Dividing a population into sub-groups of similar items (e.g. by value) is called:",
+  "options": {
+   "A": "Stratification",
+   "B": "Projection",
+   "C": "Haphazard selection",
+   "D": "Rotation"
+  },
+  "answer": "A",
+  "explanation": "Stratification improves efficiency by testing sub-groups separately."
+ },
+ {
+  "id": "ACC307-10-018",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "A sample of receivables worth ₦1,000,000 from a population of ₦5,000,000 contains overstatements of ₦12,000. The projected misstatement is:",
+  "options": {
+   "A": "₦12,000",
+   "B": "₦60,000",
+   "C": "₦120,000",
+   "D": "₦6,000"
+  },
+  "answer": "B",
+  "explanation": "12,000 ÷ 1,000,000 × 5,000,000 = ₦60,000."
+ },
+ {
+  "id": "ACC307-10-019",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "Projected misstatement is ₦60,000 and tolerable misstatement is ₦50,000. The auditor should:",
+  "options": {
+   "A": "Accept the population without further work",
+   "B": "Reduce materiality to zero",
+   "C": "Perform further work, as projected misstatement exceeds tolerable misstatement",
+   "D": "Issue an unmodified opinion immediately"
+  },
+  "answer": "C",
+  "explanation": "When projected misstatement exceeds tolerable misstatement, more work (or management investigation, or modification) is needed."
+ },
+ {
+  "id": "ACC307-10-020",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "Which of these is a justification for audit sampling?",
+  "options": {
+   "A": "ISAs prohibit 100% testing",
+   "B": "Sampling guarantees no misstatement",
+   "C": "Clients prefer sampling",
+   "D": "Testing every item would be too costly and time-consuming"
+  },
+  "answer": "D",
+  "explanation": "Sampling gives sufficient evidence efficiently; an audit gives reasonable, not absolute, assurance."
+ },
+ {
+  "id": "ACC307-10-021",
+  "topic": "10. Audit Sampling (ISA 530)",
+  "question": "When evaluating sample results, the auditor should first:",
+  "options": {
+   "A": "Investigate the nature and cause of each deviation or misstatement",
+   "B": "Ignore small misstatements",
+   "C": "Delete the misstatements found",
+   "D": "Double the sample"
+  },
+  "answer": "A",
+  "explanation": "Understanding the cause (e.g. fraud or a systematic error) is necessary before projecting results."
+ },
+ {
+  "id": "ACC307-11-001",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "The ISA dealing with audit documentation is:",
+  "options": {
+   "A": "ISA 220",
+   "B": "ISA 230",
+   "C": "ISA 250",
+   "D": "ISA 260"
+  },
+  "answer": "B",
+  "explanation": "ISA 230 covers audit documentation."
+ },
+ {
+  "id": "ACC307-11-002",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Audit documentation should be sufficient to enable:",
+  "options": {
+   "A": "The client's staff to redo the audit",
+   "B": "Any member of the public to understand it",
+   "C": "An experienced auditor with no previous connection with the audit to understand the work done",
+   "D": "Only the audit junior to understand it"
+  },
+  "answer": "C",
+  "explanation": "That is the ISA 230 standard for form, content and extent."
+ },
+ {
+  "id": "ACC307-11-003",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "The final audit file should normally be assembled within:",
+  "options": {
+   "A": "7 days",
+   "B": "1 year",
+   "C": "5 years",
+   "D": "60 days after the date of the auditor's report"
+  },
+  "answer": "D",
+  "explanation": "An appropriate time limit is ordinarily not more than 60 days after the report date."
+ },
+ {
+  "id": "ACC307-11-004",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Audit documentation is normally retained for at least:",
+  "options": {
+   "A": "Five years from the date of the auditor's report",
+   "B": "One year",
+   "C": "Six months",
+   "D": "Twenty-five years"
+  },
+  "answer": "A",
+  "explanation": "The retention period is ordinarily no shorter than five years from the report date."
+ },
+ {
+  "id": "ACC307-11-005",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Audit working papers belong to:",
+  "options": {
+   "A": "The client",
+   "B": "The auditor",
+   "C": "The Corporate Affairs Commission",
+   "D": "The shareholders"
+  },
+  "answer": "B",
+  "explanation": "Working papers are the auditor's property and are kept confidential."
+ },
+ {
+  "id": "ACC307-11-006",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Which document would normally be kept on the permanent audit file?",
+  "options": {
+   "A": "This year's bank confirmation",
+   "B": "This year's test of sales cut-off",
+   "C": "The engagement letter",
+   "D": "The current year's review notes"
+  },
+  "answer": "C",
+  "explanation": "The permanent file holds documents of continuing importance; the others belong on the current file."
+ },
+ {
+  "id": "ACC307-11-007",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Which document would normally be kept on the current audit file?",
+  "options": {
+   "A": "Memorandum and articles of association",
+   "B": "Long-term loan agreements",
+   "C": "Title deeds",
+   "D": "Receivables confirmation replies for this year"
+  },
+  "answer": "D",
+  "explanation": "Current-year evidence goes on the current file; constitutional and legal documents go on the permanent file."
+ },
+ {
+  "id": "ACC307-11-008",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "A detailed list of procedures to be performed in an audit area, with sign-offs and references, is an:",
+  "options": {
+   "A": "Audit programme",
+   "B": "Engagement letter",
+   "C": "Management letter",
+   "D": "Audit report"
+  },
+  "answer": "A",
+  "explanation": "The audit programme guides and records the work in each area."
+ },
+ {
+  "id": "ACC307-11-009",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Examining documentary evidence supporting a recorded transaction is called:",
+  "options": {
+   "A": "Verification",
+   "B": "Vouching",
+   "C": "Circularisation",
+   "D": "Casting"
+  },
+  "answer": "B",
+  "explanation": "Vouching checks recorded transactions to supporting documents."
+ },
+ {
+  "id": "ACC307-11-010",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Confirming the existence, ownership, valuation and presentation of assets at the reporting date is:",
+  "options": {
+   "A": "Vouching",
+   "B": "Casting",
+   "C": "Verification",
+   "D": "Cut-off"
+  },
+  "answer": "C",
+  "explanation": "Verification confirms year-end balances against assertions."
+ },
+ {
+  "id": "ACC307-11-011",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Physically inspecting a sample of assets selected from the asset register tests:",
+  "options": {
+   "A": "Completeness",
+   "B": "Rights and obligations",
+   "C": "Classification",
+   "D": "Existence"
+  },
+  "answer": "D",
+  "explanation": "From register to asset tests existence; from asset to register tests completeness."
+ },
+ {
+  "id": "ACC307-11-012",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Selecting assets seen on the premises and tracing them to the asset register tests:",
+  "options": {
+   "A": "Completeness",
+   "B": "Existence",
+   "C": "Valuation",
+   "D": "Occurrence"
+  },
+  "answer": "A",
+  "explanation": "Tracing from the physical asset to the records tests completeness."
+ },
+ {
+  "id": "ACC307-11-013",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Inspecting title deeds of land and buildings provides evidence of:",
+  "options": {
+   "A": "Depreciation",
+   "B": "Rights (ownership)",
+   "C": "Completeness of revenue",
+   "D": "Cut-off"
+  },
+  "answer": "B",
+  "explanation": "Title deeds show ownership, the rights assertion."
+ },
+ {
+  "id": "ACC307-11-014",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "At an inventory count, test counts from the count sheets to the physical inventory test:",
+  "options": {
+   "A": "Completeness",
+   "B": "Valuation",
+   "C": "Existence",
+   "D": "Presentation"
+  },
+  "answer": "C",
+  "explanation": "From records to floor tests existence; from floor to records tests completeness."
+ },
+ {
+  "id": "ACC307-11-015",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Reviewing selling prices after the year end for inventory items helps verify:",
+  "options": {
+   "A": "Existence",
+   "B": "Rights",
+   "C": "Completeness of payables",
+   "D": "Valuation at the lower of cost and net realisable value"
+  },
+  "answer": "D",
+  "explanation": "Post year-end prices show whether NRV is below cost."
+ },
+ {
+  "id": "ACC307-11-016",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Following up non-replies to a receivables circularisation is best done by:",
+  "options": {
+   "A": "Checking cash received from those customers after the year end",
+   "B": "Ignoring them",
+   "C": "Writing off the balances",
+   "D": "Asking the sales staff to confirm the balances"
+  },
+  "answer": "A",
+  "explanation": "After-date cash receipts give strong evidence of existence and recoverability."
+ },
+ {
+  "id": "ACC307-11-017",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Tracing unpresented cheques on the year-end bank reconciliation to the after-date bank statement is part of verifying:",
+  "options": {
+   "A": "Inventory",
+   "B": "Bank balances",
+   "C": "Share capital",
+   "D": "Depreciation"
+  },
+  "answer": "B",
+  "explanation": "It checks that reconciling items are genuine and cleared."
+ },
+ {
+  "id": "ACC307-11-018",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "The key assertion when auditing trade payables is:",
+  "options": {
+   "A": "Existence",
+   "B": "Occurrence of revenue",
+   "C": "Completeness",
+   "D": "Rights to assets"
+  },
+  "answer": "C",
+  "explanation": "Payables are more likely to be understated, so completeness is the main risk."
+ },
+ {
+  "id": "ACC307-11-019",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Reviewing invoices received and payments made after the year end for items relating to the year is a:",
+  "options": {
+   "A": "Test of existence of assets",
+   "B": "Test of sales cut-off",
+   "C": "Receivables circularisation",
+   "D": "Search for unrecorded liabilities"
+  },
+  "answer": "D",
+  "explanation": "This search tests the completeness of liabilities."
+ },
+ {
+  "id": "ACC307-11-020",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Reconciling supplier statements to the purchase ledger balances helps verify:",
+  "options": {
+   "A": "Trade payables",
+   "B": "Receivables",
+   "C": "Share premium",
+   "D": "Property"
+  },
+  "answer": "A",
+  "explanation": "Supplier statements are external evidence of amounts owed."
+ },
+ {
+  "id": "ACC307-11-021",
+  "topic": "11. Audit Documentation and Verification of Assets and Liabilities",
+  "question": "Inspecting loan agreements helps the auditor check:",
+  "options": {
+   "A": "The market value of inventory",
+   "B": "Terms, interest, security and covenants of the borrowing",
+   "C": "The completeness of sales",
+   "D": "The audit fee"
+  },
+  "answer": "B",
+  "explanation": "Loan agreements show terms, security, covenants and repayment dates for classification and disclosure."
+ },
+ {
+  "id": "ACC307-12-001",
+  "topic": "12. Audit Completion and Review",
+  "question": "Overall responsibility for the audit and the final review of significant matters rests with the:",
+  "options": {
+   "A": "Audit junior",
+   "B": "Client's accountant",
+   "C": "Engagement partner",
+   "D": "Audit committee"
+  },
+  "answer": "C",
+  "explanation": "The engagement partner takes overall responsibility and reviews key judgements and the report."
+ },
+ {
+  "id": "ACC307-12-002",
+  "topic": "12. Audit Completion and Review",
+  "question": "The detailed review of junior staff's working papers is usually done first by the:",
+  "options": {
+   "A": "Engagement quality reviewer",
+   "B": "Client's managing director",
+   "C": "Shareholders",
+   "D": "Audit senior or supervisor"
+  },
+  "answer": "D",
+  "explanation": "Seniors review juniors' work in detail; managers and partners review at higher levels."
+ },
+ {
+  "id": "ACC307-12-003",
+  "topic": "12. Audit Completion and Review",
+  "question": "An engagement quality review is performed by:",
+  "options": {
+   "A": "An objective reviewer not involved in the engagement, before the report is dated",
+   "B": "The audit junior after the report",
+   "C": "The client's internal auditor",
+   "D": "The shareholders at the AGM"
+  },
+  "answer": "A",
+  "explanation": "The EQ reviewer objectively evaluates significant judgements before the report is dated."
+ },
+ {
+  "id": "ACC307-12-004",
+  "topic": "12. Audit Completion and Review",
+  "question": "The ISA dealing with the evaluation of misstatements identified during the audit is:",
+  "options": {
+   "A": "ISA 320",
+   "B": "ISA 450",
+   "C": "ISA 560",
+   "D": "ISA 570"
+  },
+  "answer": "B",
+  "explanation": "ISA 450 covers accumulating and evaluating misstatements."
+ },
+ {
+  "id": "ACC307-12-005",
+  "topic": "12. Audit Completion and Review",
+  "question": "The ISA dealing with subsequent events is:",
+  "options": {
+   "A": "ISA 570",
+   "B": "ISA 580",
+   "C": "ISA 560",
+   "D": "ISA 450"
+  },
+  "answer": "C",
+  "explanation": "ISA 560 covers subsequent events; ISA 570 going concern."
+ },
+ {
+  "id": "ACC307-12-006",
+  "topic": "12. Audit Completion and Review",
+  "question": "Which is an adjusting event after the reporting period?",
+  "options": {
+   "A": "A fire destroys a warehouse after the year end",
+   "B": "The company issues new shares after the year end",
+   "C": "A major acquisition after the year end",
+   "D": "A major customer owing money at year end goes into liquidation after the year end"
+  },
+  "answer": "D",
+  "explanation": "The customer's insolvency gives evidence about the recoverability of a year-end balance, so it adjusts."
+ },
+ {
+  "id": "ACC307-12-007",
+  "topic": "12. Audit Completion and Review",
+  "question": "Between the date of the financial statements and the date of the auditor's report, the auditor must:",
+  "options": {
+   "A": "Perform procedures to identify subsequent events",
+   "B": "Do nothing about subsequent events",
+   "C": "Wait for management to report them",
+   "D": "Issue the report immediately"
+  },
+  "answer": "A",
+  "explanation": "ISA 560 requires active procedures up to the report date."
+ },
+ {
+  "id": "ACC307-12-008",
+  "topic": "12. Audit Completion and Review",
+  "question": "After the date of the auditor's report but before the financial statements are issued, the auditor:",
+  "options": {
+   "A": "Must continue searching actively",
+   "B": "Has no duty to search, but must act if he becomes aware of a fact that would have changed the report",
+   "C": "Must issue a new report every week",
+   "D": "Has no responsibility at all"
+  },
+  "answer": "B",
+  "explanation": "There is no obligation to perform procedures, but known facts must be addressed."
+ },
+ {
+  "id": "ACC307-12-009",
+  "topic": "12. Audit Completion and Review",
+  "question": "Which of these is an indicator of going concern doubt?",
+  "options": {
+   "A": "Increasing profits",
+   "B": "Strong cash flows",
+   "C": "Net current liabilities and loans due without prospect of renewal",
+   "D": "New major customer contracts"
+  },
+  "answer": "C",
+  "explanation": "Liquidity problems and unrenewable loans indicate possible going concern doubt."
+ },
+ {
+  "id": "ACC307-12-010",
+  "topic": "12. Audit Completion and Review",
+  "question": "Management's going concern assessment should normally cover at least:",
+  "options": {
+   "A": "One month",
+   "B": "Five years",
+   "C": "Until the next AGM only",
+   "D": "Twelve months from the reporting date"
+  },
+  "answer": "D",
+  "explanation": "IAS 1 and ISA 570 refer to at least twelve months from the end of the reporting period."
+ },
+ {
+  "id": "ACC307-12-011",
+  "topic": "12. Audit Completion and Review",
+  "question": "Where a material uncertainty about going concern is adequately disclosed, the auditor:",
+  "options": {
+   "A": "Gives an unmodified opinion with a \"Material Uncertainty Related to Going Concern\" section",
+   "B": "Gives an adverse opinion",
+   "C": "Gives a disclaimer",
+   "D": "Ignores the matter"
+  },
+  "answer": "A",
+  "explanation": "ISA 570 requires a separate section highlighting the disclosed material uncertainty; the opinion is not modified."
+ },
+ {
+  "id": "ACC307-12-012",
+  "topic": "12. Audit Completion and Review",
+  "question": "If the going concern basis is used but is inappropriate, the auditor should give:",
+  "options": {
+   "A": "An unmodified opinion",
+   "B": "An adverse opinion",
+   "C": "An emphasis of matter only",
+   "D": "A qualified opinion for limitation of scope"
+  },
+  "answer": "B",
+  "explanation": "Statements prepared on an inappropriate basis are pervasively misstated."
+ },
+ {
+  "id": "ACC307-12-013",
+  "topic": "12. Audit Completion and Review",
+  "question": "A document summarising significant matters, judgements, uncorrected misstatements and the proposed opinion at the end of the audit is the:",
+  "options": {
+   "A": "Engagement letter",
+   "B": "Management letter",
+   "C": "Audit completion memorandum",
+   "D": "Audit programme"
+  },
+  "answer": "C",
+  "explanation": "The completion memorandum helps the partner focus the final review."
+ },
+ {
+  "id": "ACC307-12-014",
+  "topic": "12. Audit Completion and Review",
+  "question": "Which of these is a use of the audit completion memorandum?",
+  "options": {
+   "A": "Replacing the audit report",
+   "B": "Setting the audit fee for next year",
+   "C": "Sending to customers",
+   "D": "Focusing the partner's review on significant matters"
+  },
+  "answer": "D",
+  "explanation": "It documents how key issues were resolved and supports the opinion."
+ },
+ {
+  "id": "ACC307-12-015",
+  "topic": "12. Audit Completion and Review",
+  "question": "The ISA that deals with communication with those charged with governance is:",
+  "options": {
+   "A": "ISA 260",
+   "B": "ISA 265",
+   "C": "ISA 230",
+   "D": "ISA 210"
+  },
+  "answer": "A",
+  "explanation": "ISA 260 covers communication with those charged with governance; ISA 265 covers control deficiencies."
+ },
+ {
+  "id": "ACC307-12-016",
+  "topic": "12. Audit Completion and Review",
+  "question": "A post-audit (cold) review is carried out:",
+  "options": {
+   "A": "Before the audit starts",
+   "B": "After the report has been issued, as part of the firm's monitoring of quality",
+   "C": "Before the report is dated, by the engagement partner",
+   "D": "By the client's internal auditor"
+  },
+  "answer": "B",
+  "explanation": "Cold reviews look at completed files to improve future audit quality; they cannot change the issued report."
+ },
+ {
+  "id": "ACC307-12-017",
+  "topic": "12. Audit Completion and Review",
+  "question": "If management refuses to correct a misstatement found by the auditor, the auditor should:",
+  "options": {
+   "A": "Correct the books himself",
+   "B": "Ignore it",
+   "C": "Consider whether uncorrected misstatements are material and the effect on the opinion",
+   "D": "Resign automatically"
+  },
+  "answer": "C",
+  "explanation": "ISA 450 requires evaluating uncorrected misstatements, individually and in aggregate."
+ },
+ {
+  "id": "ACC307-12-018",
+  "topic": "12. Audit Completion and Review",
+  "question": "A final analytical review of the financial statements at completion helps the auditor:",
+  "options": {
+   "A": "Count inventory",
+   "B": "Prepare the tax return",
+   "C": "Select samples",
+   "D": "Assess whether the statements as a whole are consistent with the auditor's understanding of the entity"
+  },
+  "answer": "D",
+  "explanation": "ISA 520 requires analytical procedures near the end to form an overall conclusion."
+ },
+ {
+  "id": "ACC307-12-019",
+  "topic": "12. Audit Completion and Review",
+  "question": "A fire that destroys a factory two weeks after the year end is:",
+  "options": {
+   "A": "A non-adjusting event that may require disclosure",
+   "B": "An adjusting event",
+   "C": "Not relevant to the financial statements",
+   "D": "A prior period error"
+  },
+  "answer": "A",
+  "explanation": "It relates to conditions arising after the year end, so it is non-adjusting but may need disclosure."
+ },
+ {
+  "id": "ACC307-12-020",
+  "topic": "12. Audit Completion and Review",
+  "question": "Under ISA 265, significant deficiencies in internal control are communicated to those charged with governance:",
+  "options": {
+   "A": "Orally only",
+   "B": "In writing",
+   "C": "Only if the client asks",
+   "D": "Never"
+  },
+  "answer": "B",
+  "explanation": "ISA 265 requires written communication of significant deficiencies."
+ },
+ {
+  "id": "ACC307-13-001",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "The ISA dealing with forming an opinion and reporting on financial statements is:",
+  "options": {
+   "A": "ISA 705",
+   "B": "ISA 706",
+   "C": "ISA 700",
+   "D": "ISA 701"
+  },
+  "answer": "C",
+  "explanation": "ISA 700 covers the unmodified report; ISA 705 modified opinions; ISA 706 emphasis of matter; ISA 701 KAMs."
+ },
+ {
+  "id": "ACC307-13-002",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "In an ISA 700 auditor's report, the first section after the title and addressee is the:",
+  "options": {
+   "A": "Basis for opinion",
+   "B": "Key audit matters",
+   "C": "Auditor's responsibilities",
+   "D": "Opinion"
+  },
+  "answer": "D",
+  "explanation": "The opinion section now comes first."
+ },
+ {
+  "id": "ACC307-13-003",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "Key audit matters are required to be communicated in the auditor's report for:",
+  "options": {
+   "A": "Listed entities",
+   "B": "All sole traders",
+   "C": "Dormant companies only",
+   "D": "Partnerships only"
+  },
+  "answer": "A",
+  "explanation": "ISA 701 applies to audits of listed entities (and others where required or chosen)."
+ },
+ {
+  "id": "ACC307-13-004",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "Key audit matters are matters that:",
+  "options": {
+   "A": "The client asks the auditor to highlight",
+   "B": "Were of most significance in the audit of the current period, in the auditor's judgement",
+   "C": "Are not discussed with those charged with governance",
+   "D": "Replace a modified opinion"
+  },
+  "answer": "B",
+  "explanation": "KAMs are chosen from matters communicated with TCWG and are not a substitute for modification."
+ },
+ {
+  "id": "ACC307-13-005",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "The financial statements are materially misstated, but the effect is not pervasive. The auditor gives:",
+  "options": {
+   "A": "An adverse opinion",
+   "B": "A disclaimer of opinion",
+   "C": "A qualified opinion",
+   "D": "An unmodified opinion"
+  },
+  "answer": "C",
+  "explanation": "Material but not pervasive misstatement leads to an \"except for\" qualified opinion."
+ },
+ {
+  "id": "ACC307-13-006",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "The financial statements are materially and pervasively misstated. The auditor gives:",
+  "options": {
+   "A": "A qualified opinion",
+   "B": "A disclaimer of opinion",
+   "C": "An unmodified opinion with emphasis of matter",
+   "D": "An adverse opinion"
+  },
+  "answer": "D",
+  "explanation": "Material and pervasive misstatement leads to an adverse opinion."
+ },
+ {
+  "id": "ACC307-13-007",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "The auditor cannot obtain sufficient appropriate evidence, and the possible effects are material and pervasive. The auditor gives:",
+  "options": {
+   "A": "A disclaimer of opinion",
+   "B": "An adverse opinion",
+   "C": "A qualified opinion",
+   "D": "An unmodified opinion"
+  },
+  "answer": "A",
+  "explanation": "Pervasive inability to obtain evidence leads to a disclaimer."
+ },
+ {
+  "id": "ACC307-13-008",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "The auditor cannot obtain sufficient appropriate evidence on one material balance, but the effect is not pervasive. The auditor gives:",
+  "options": {
+   "A": "A disclaimer",
+   "B": "A qualified opinion",
+   "C": "An adverse opinion",
+   "D": "An unmodified opinion"
+  },
+  "answer": "B",
+  "explanation": "A material but not pervasive limitation gives an \"except for the possible effects\" qualified opinion."
+ },
+ {
+  "id": "ACC307-13-009",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "A receivable of ₦5 million from a customer that went into liquidation after the year end is not written off. Materiality is ₦2.5 million; the effect is confined to that balance. The opinion is:",
+  "options": {
+   "A": "Adverse",
+   "B": "Disclaimer",
+   "C": "Qualified",
+   "D": "Unmodified"
+  },
+  "answer": "C",
+  "explanation": "The misstatement is material but not pervasive."
+ },
+ {
+  "id": "ACC307-13-010",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "An emphasis of matter paragraph refers to a matter that is:",
+  "options": {
+   "A": "Not disclosed in the financial statements",
+   "B": "A material misstatement",
+   "C": "A reason to disclaim an opinion",
+   "D": "Appropriately presented or disclosed in the financial statements and fundamental to users' understanding"
+  },
+  "answer": "D",
+  "explanation": "EOM highlights a disclosed matter; the opinion is not modified."
+ },
+ {
+  "id": "ACC307-13-011",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "An other matter paragraph refers to a matter that is:",
+  "options": {
+   "A": "Not presented or disclosed in the financial statements but relevant to understanding the audit or the report",
+   "B": "Disclosed in the notes and fundamental",
+   "C": "A material misstatement",
+   "D": "Always related to going concern"
+  },
+  "answer": "A",
+  "explanation": "Other matter paragraphs cover matters outside the statements, such as restrictions on distribution of the report."
+ },
+ {
+  "id": "ACC307-13-012",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "Including an emphasis of matter paragraph:",
+  "options": {
+   "A": "Always means a qualified opinion",
+   "B": "Does not modify the auditor's opinion",
+   "C": "Means an adverse opinion",
+   "D": "Replaces the opinion paragraph"
+  },
+  "answer": "B",
+  "explanation": "EOM paragraphs do not affect the opinion."
+ },
+ {
+  "id": "ACC307-13-013",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "For a listed entity, the auditor's report must include:",
+  "options": {
+   "A": "The audit fee",
+   "B": "The client's tax identification number",
+   "C": "The name of the engagement partner",
+   "D": "The names of all audit staff"
+  },
+  "answer": "C",
+  "explanation": "ISA 700 requires the engagement partner's name for listed entities."
+ },
+ {
+  "id": "ACC307-13-014",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "The auditor's report should be dated:",
+  "options": {
+   "A": "On the first day of the audit",
+   "B": "On the year-end date",
+   "C": "On any date the client chooses",
+   "D": "No earlier than the date on which sufficient appropriate evidence, including approval of the statements, was obtained"
+  },
+  "answer": "D",
+  "explanation": "The date shows the auditor considered events up to that date."
+ },
+ {
+  "id": "ACC307-13-015",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "Under CAMA 2020 s.415, if a company suffers loss through the auditor's failure to exercise reasonable care, an action may be brought by:",
+  "options": {
+   "A": "The directors, or any member after 30 days' notice if the directors fail to act",
+   "B": "Only the CAC",
+   "C": "Only the tax authority",
+   "D": "Only creditors"
+  },
+  "answer": "A",
+  "explanation": "Section 415(2)–(3) gives the directors, and then members, the right to sue."
+ },
+ {
+  "id": "ACC307-13-016",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "To succeed in a negligence claim against an auditor, the claimant must prove:",
+  "options": {
+   "A": "Only that the audit fee was high",
+   "B": "A duty of care, breach of that duty, and loss caused by the breach",
+   "C": "Only that the company failed",
+   "D": "That the auditor is a member of ICAN"
+  },
+  "answer": "B",
+  "explanation": "All three elements must be proved."
+ },
+ {
+  "id": "ACC307-13-017",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "The leading case on auditors' duty of care to third parties is:",
+  "options": {
+   "A": "Garner v Murray (1904)",
+   "B": "Salomon v Salomon (1897)",
+   "C": "Caparo Industries plc v Dickman (1990)",
+   "D": "Foss v Harbottle (1843)"
+  },
+  "answer": "C",
+  "explanation": "Caparo set the three-part test: foreseeability, proximity, and fair, just and reasonable."
+ },
+ {
+  "id": "ACC307-13-018",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "Under the Caparo test, which is NOT one of the requirements for a duty of care to a third party?",
+  "options": {
+   "A": "The loss must be reasonably foreseeable",
+   "B": "There must be sufficient proximity",
+   "C": "It must be fair, just and reasonable to impose a duty",
+   "D": "The third party must own at least 51% of the shares"
+  },
+  "answer": "D",
+  "explanation": "The three requirements are foreseeability, proximity, and fairness; shareholding size is not one."
+ },
+ {
+  "id": "ACC307-13-019",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "Which of these helps auditors limit their exposure to liability?",
+  "options": {
+   "A": "Clear engagement letters and professional indemnity insurance",
+   "B": "Skipping documentation",
+   "C": "Accepting all clients",
+   "D": "Avoiding the ISAs"
+  },
+  "answer": "A",
+  "explanation": "Good engagement terms, ISA compliance, documentation, disclaimers and insurance help."
+ },
+ {
+  "id": "ACC307-13-020",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "Under CAMA 2020, the auditor must state in the report whether the information in the directors' report is:",
+  "options": {
+   "A": "Approved by the CAC",
+   "B": "Consistent with the financial statements",
+   "C": "Free of all errors",
+   "D": "Written by the auditor"
+  },
+  "answer": "B",
+  "explanation": "Section 407(5) requires the auditor to report if the directors' report is inconsistent with the accounts."
+ },
+ {
+  "id": "ACC307-13-021",
+  "topic": "13. Audit Reporting and Auditors' Liability",
+  "question": "Where the auditor is unable to attend the inventory count and inventory is most of the company's total assets with no alternative procedures, the likely opinion is:",
+  "options": {
+   "A": "An unmodified opinion",
+   "B": "An adverse opinion",
+   "C": "A disclaimer of opinion",
+   "D": "An emphasis of matter only"
+  },
+  "answer": "C",
+  "explanation": "An inability to obtain evidence on such a large balance may be both material and pervasive."
+ }
+]

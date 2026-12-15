@@ -17,37 +17,37 @@ select is((select content_key from public.courses where id = 'a05ff338-bef3-5b06
 select is((select display_title from public.institutional_courses where course_code = 'PSY-CM101' and repository_course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9'),
   'Introduction to Psychology', 'PSY-CM101: the existing catalogue course links to its bank, with its own title');
 select is((select is_free from public.institutional_courses where course_code = 'PSY-CM101'), false, 'PSY-CM101: keeps its catalogue free flag');
-select is((select count(*)::int from public.managed_content_items where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and kind <> 'cbt_question'), 0,
-  'PSY-CM101: no guide, overview or other content is added');
-select is((select count(*)::int from public.managed_content_items where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and published_revision = 1), 262,
+select is((select count(*)::int from public.managed_content_items where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and kind <> 'cbt_question' and created_by = '00000000-0000-4000-8000-000000000043'), 0,
+  'PSY-CM101: the bank adds only CBT questions');
+select is((select count(*)::int from public.managed_content_items where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and kind = 'cbt_question' and published_revision = 1), 262,
   'PSY-CM101: every source question is published at revision one');
 select is((select count(*)::int from public.course_applicability a join public.institutional_courses c on c.id = a.institutional_course_id
   join public.academic_levels l on l.id = a.academic_level_id join public.academic_periods p on p.id = a.academic_period_id
   where c.course_code = 'PSY-CM101' and (l.key <> '100-level' or p.key <> 'first-semester')), 0, 'PSY-CM101: keeps its 100 Level first-semester applicability');
 select is(private.official_bank_psy_cm101('apply'), 'unchanged', 'PSY-CM101: a second apply changes nothing');
 select is(private.official_bank_psy_cm101('rollback'), 'rolled-back', 'PSY-CM101: the bank rolls back');
-select is((select count(*)::int from public.managed_content_items where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and published_revision is not null), 0,
+select is((select count(*)::int from public.managed_content_items where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and kind = 'cbt_question' and published_revision is not null), 0,
   'PSY-CM101: rollback withdraws its questions');
 select is(private.official_bank_psy_cm101('apply'), 'applied', 'PSY-CM101: the bank applies again');
-select is((select count(*)::int from public.managed_content_items where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9'), 262,
+select is((select count(*)::int from public.managed_content_items where course_id = 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9' and kind = 'cbt_question'), 262,
   'PSY-CM101: no question is written twice');
 select is((select content_key from public.courses where id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4'), 'philosophy-logic-science', 'GST102: repository identity is registered');
 select is((select display_title from public.institutional_courses where course_code = 'GST102' and repository_course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4'),
   'Philosophy & Logic of Science', 'GST102: the existing catalogue course links to its bank, with its own title');
 select is((select is_free from public.institutional_courses where course_code = 'GST102'), true, 'GST102: keeps its catalogue free flag');
-select is((select count(*)::int from public.managed_content_items where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and kind <> 'cbt_question'), 0,
-  'GST102: no guide, overview or other content is added');
-select is((select count(*)::int from public.managed_content_items where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and published_revision = 1), 55,
+select is((select count(*)::int from public.managed_content_items where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and kind <> 'cbt_question' and created_by = '00000000-0000-4000-8000-000000000043'), 0,
+  'GST102: the bank adds only CBT questions');
+select is((select count(*)::int from public.managed_content_items where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and kind = 'cbt_question' and published_revision = 1), 55,
   'GST102: every source question is published at revision one');
 select is((select count(*)::int from public.course_applicability a join public.institutional_courses c on c.id = a.institutional_course_id
   join public.academic_levels l on l.id = a.academic_level_id join public.academic_periods p on p.id = a.academic_period_id
   where c.course_code = 'GST102' and (l.key <> '100-level' or p.key <> 'first-semester')), 0, 'GST102: keeps its 100 Level first-semester applicability');
 select is(private.official_bank_gst102('apply'), 'unchanged', 'GST102: a second apply changes nothing');
 select is(private.official_bank_gst102('rollback'), 'rolled-back', 'GST102: the bank rolls back');
-select is((select count(*)::int from public.managed_content_items where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and published_revision is not null), 0,
+select is((select count(*)::int from public.managed_content_items where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and kind = 'cbt_question' and published_revision is not null), 0,
   'GST102: rollback withdraws its questions');
 select is(private.official_bank_gst102('apply'), 'applied', 'GST102: the bank applies again');
-select is((select count(*)::int from public.managed_content_items where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4'), 55,
+select is((select count(*)::int from public.managed_content_items where course_id = 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4' and kind = 'cbt_question'), 55,
   'GST102: no question is written twice');
 select is((select array_agg(d.key order by d.key) from public.course_applicability a join public.institutional_courses c on c.id = a.institutional_course_id
   join public.departments d on d.id = a.department_id where c.course_code = 'PSY-CM101'), array['accounting']::text[], 'PSY-CM101 stays on Accounting alone');
@@ -93,7 +93,7 @@ select set_config('request.jwt.claims', jsonb_build_object('sub', pg_temp.u(1), 
 select is((select jsonb_agg(jsonb_build_array(topic, bank_size) order by ordinal) from public.published_cbt_topics('a05ff338-bef3-5b06-a7db-6c2be2a17cf9',
   '["Meaning, Aims and Goals of Psychology","Historical Roots of Psychology","Early Schools of Psychology","Modern Perspectives in Psychology","Fields of Psychology","Psychology as a Science","Research Methods and Ethics in Psychology","Psychology, Other Disciplines and the Great Debates"]'::jsonb)), '[["Meaning, Aims and Goals of Psychology",24],["Historical Roots of Psychology",35],["Early Schools of Psychology",41],["Modern Perspectives in Psychology",31],["Fields of Psychology",27],["Psychology as a Science",25],["Research Methods and Ethics in Psychology",51],["Psychology, Other Disciplines and the Great Debates",28]]'::jsonb,
   'PSY-CM101: every topic is in source order, with its full question count');
-select is((select count(*)::int from public.read_published_managed_content('a05ff338-bef3-5b06-a7db-6c2be2a17cf9')), 0, 'PSY-CM101: no guide or overview is offered, and the content read withholds CBT answers');
+select is((select count(*)::int from public.read_published_managed_content('a05ff338-bef3-5b06-a7db-6c2be2a17cf9')), 9, 'PSY-CM101: its study content is offered, and the content read withholds CBT answers');
 reset role;
 set local role service_role;
 insert into outcome values ('PSY-CM101:topic:1', public.practice_start(pg_temp.s(1), '7ee1bb1b-3cbf-549b-9e0d-28ec0b85fe27', 'a05ff338-bef3-5b06-a7db-6c2be2a17cf9', 'new', null, 10, 10800, '[]', null, null, null, 'instant', 'Meaning, Aims and Goals of Psychology'));
@@ -135,7 +135,7 @@ select set_config('request.jwt.claims', jsonb_build_object('sub', pg_temp.u(2), 
 select is((select jsonb_agg(jsonb_build_array(topic, bank_size) order by ordinal) from public.published_cbt_topics('c41c60ac-acf5-55d5-92c5-9dd69f45d9d4',
   '["Problems and Scope of Philosophy","Metaphysics as a Branch of Philosophy","Epistemology as a Branch of Philosophy","Ethics and Aesthetics","Socio-Political Philosophy","Logic, Inference and Argument","Fallacies and Conditional Statements"]'::jsonb)), '[["Problems and Scope of Philosophy",7],["Metaphysics as a Branch of Philosophy",9],["Epistemology as a Branch of Philosophy",7],["Ethics and Aesthetics",10],["Socio-Political Philosophy",4],["Logic, Inference and Argument",5],["Fallacies and Conditional Statements",13]]'::jsonb,
   'GST102: every topic is in source order, with its full question count');
-select is((select count(*)::int from public.read_published_managed_content('c41c60ac-acf5-55d5-92c5-9dd69f45d9d4')), 0, 'GST102: no guide or overview is offered, and the content read withholds CBT answers');
+select is((select count(*)::int from public.read_published_managed_content('c41c60ac-acf5-55d5-92c5-9dd69f45d9d4')), 0, 'GST102: its study content is offered, and the content read withholds CBT answers');
 reset role;
 set local role service_role;
 insert into outcome values ('GST102:topic:1', public.practice_start(pg_temp.s(2), '1c44bda8-d1da-572a-93cc-3aee4429ca43', 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4', 'new', null, 10, 10800, '[]', null, null, null, 'instant', 'Problems and Scope of Philosophy'));

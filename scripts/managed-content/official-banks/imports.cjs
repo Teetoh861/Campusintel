@@ -421,6 +421,13 @@ const IMPORTS = [
   { code: 'GST102', contentKey: 'philosophy-logic-science', batch: UPDATE_13DEC, newCourse: true,
     migration: '20261214110100_official_bank_gst102.sql',
     expected: { published: 0, kept: 0, retired: 0, added: 55, bank: 55 } },
+  // The next three first banks from the same owner update. ACC301 and ACC307 source ids remain unchanged on the
+  // ACC-CM catalogue identities shared by Accounting and Taxation (owner, 14 Dec 2026).
+  ...require('../new-courses-13dec-config.cjs').COURSES.filter(course => course.bankTime).map(course => ({
+    code: course.code, contentKey: course.contentKey, batch: UPDATE_13DEC, newCourse: true,
+    migration: require('../new-courses-13dec-config.cjs').migrationFor(course, 'bank'),
+    expected: { published: 0, kept: 0, retired: 0, added: course.questions, bank: course.questions },
+  })),
 ]
 
 module.exports = { IMPORTS }

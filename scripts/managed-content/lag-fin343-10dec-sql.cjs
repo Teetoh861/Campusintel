@@ -2,7 +2,7 @@
 // and each new theory item at revision one, written, reviewed and published through managed-content history. The INS-CM201
 // layer's functions (ins-cm201-2dec-sql.cjs), without its renumbering guard (nothing here moves or rewrites a question a
 // student may have answered), and with the course's other items checked against the audited set in both directions.
-function functionsSql(layer, courseId, contentKey) {
+function functionsSql(layer, courseId, contentKey, label = 'LAG-FIN343 10 Dec') {
   const fn = `private.${layer.name}`, state = `${fn}_state`
   const theory = layer.name.endsWith('_theory')
   const kinds = theory ? "'theory_question', 'model_answer', 'rubric'" : "'course_overview', 'note'"
@@ -57,9 +57,9 @@ declare
   revision integer;
   parent_revision integer;
 begin
-  if p_action is null or p_action not in ('apply', 'rollback') then raise exception 'LAG-FIN343 10 Dec: invalid action'; end if;
+  if p_action is null or p_action not in ('apply', 'rollback') then raise exception '${label}: invalid action'; end if;
   perform 1 from public.courses where id = '${courseId}' and content_key = '${contentKey}' for update;
-  if not found then raise exception 'LAG-FIN343 10 Dec: course identity differs'; end if;
+  if not found then raise exception '${label}: course identity differs'; end if;
   perform 1 from public.managed_content_items where course_id = '${courseId}' order by id for update;
   source_state := case when p_action = 'apply' then 'before' else 'after' end;
   target_state := case when p_action = 'apply' then 'after' else 'before' end;
@@ -67,7 +67,7 @@ begin
     return 'unchanged';
   end if;
   if exists (select 1 from jsonb_array_elements(doc->'items') e where ${state}(e.value, actor) <> source_state) then
-    raise exception 'LAG-FIN343 10 Dec: publication differs from the expected source';
+    raise exception '${label}: publication differs from the expected source';
   end if;
   -- Every other item of these kinds the course publishes is the audited one, at the revision it had.
   select coalesce(jsonb_object_agg(other_item.id::text, other_item.published_revision), '{}') into others
@@ -75,7 +75,7 @@ begin
     where other_item.course_id = '${courseId}' and other_item.kind in (${kinds}) and other_item.published_revision is not null
       and not exists (select 1 from jsonb_array_elements(doc->'items') e where (e.value->>'itemId')::uuid = other_item.id);
   if others is distinct from doc->'audited' then
-    raise exception 'LAG-FIN343 10 Dec: the course publishes other items than the audited set';
+    raise exception '${label}: the course publishes other items than the audited set';
   end if;
   -- Questions precede their answers and rubrics. The transaction hides every intermediate state.
   for row in select value from jsonb_array_elements(doc->'items')
@@ -118,7 +118,7 @@ begin
       lock_version = lock_version + 1, updated_at = now() where id = i.id;
   end loop;
   if exists (select 1 from jsonb_array_elements(doc->'items') e where ${state}(e.value, actor) <> target_state) then
-    raise exception 'LAG-FIN343 10 Dec: resulting publication differs'; end if;
+    raise exception '${label}: resulting publication differs'; end if;
   return case when p_action = 'apply' then 'applied' else 'rolled-back' end;
 end;
 $apply$;
