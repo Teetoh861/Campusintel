@@ -164,6 +164,12 @@ export const OFFICIAL_BANK_COURSES: Course[] = [
     title: "Introduction to Psychology", level: 100, semester: 1, credits: 2, textbooks: [], topics: [], examFocus: [], resources: [] },
   { id: "bank-GST102", contentKey: "philosophy-logic-science", slug: "philosophy-logic-science", code: "GST102",
     title: "Philosophy & Logic of Science", level: 100, semester: 1, textbooks: [], topics: [], examFocus: [], resources: [] },
+  { id: "bank-EHR303", contentKey: "conflict-management-workplace", slug: "conflict-management-workplace", code: "EHR303",
+    title: "Conflict Management in the Workplace", level: 300, semester: 1, credits: 2, textbooks: [], topics: [], examFocus: [], resources: [] },
+  { id: "bank-ACC-CM301", contentKey: "financial-reporting-1", slug: "financial-reporting-1", code: "ACC-CM301",
+    title: "Financial Reporting I", level: 300, semester: 1, credits: 3, textbooks: [], topics: [], examFocus: [], resources: [] },
+  { id: "bank-ACC-CM307", contentKey: "auditing-assurance-1", slug: "auditing-assurance-1", code: "ACC-CM307",
+    title: "Auditing and Assurance I", level: 300, semester: 1, credits: 3, textbooks: [], topics: [], examFocus: [], resources: [] },
 ]
 
 export const OFFICIAL_BANK_QUIZZES: Readonly<Record<string, { courseSlug: string; courseCode: string; title: string;
@@ -328,4 +334,10 @@ export const OFFICIAL_BANK_QUIZZES: Readonly<Record<string, { courseSlug: string
     maxQuizQuestions: 50, quizDurationMinutes: 30 },
   "philosophy-logic-science": { courseSlug: "philosophy-logic-science", courseCode: "GST102", title: "Philosophy & Logic of Science",
     maxQuizQuestions: 50, quizDurationMinutes: 30 },
+  "conflict-management-workplace": { courseSlug: "conflict-management-workplace", courseCode: "EHR303", title: "Conflict Management in the Workplace",
+    maxQuizQuestions: 50, quizDurationMinutes: 30 },
+  "financial-reporting-1": { courseSlug: "financial-reporting-1", courseCode: "ACC-CM301", title: "Financial Reporting I",
+    maxQuizQuestions: 50, quizDurationMinutes: 40 },
+  "auditing-assurance-1": { courseSlug: "auditing-assurance-1", courseCode: "ACC-CM307", title: "Auditing and Assurance I",
+    maxQuizQuestions: 50, quizDurationMinutes: 40 },
 }

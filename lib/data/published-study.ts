@@ -2,6 +2,7 @@
 // What every course publishes after every migration, by course slug: its notes, practice questions and theory questions.
 export const PUBLISHED_STUDY: Readonly<Record<string, { readonly notes: number; readonly cbt: number; readonly theory: number }>> = {
   "applications-computer-finance": { notes: 9, cbt: 129, theory: 27 },
+  "auditing-assurance-1": { notes: 13, cbt: 271, theory: 16 },
   "bua218": { notes: 0, cbt: 0, theory: 0 },
   "business-law-1-mercantile-law": { notes: 8, cbt: 109, theory: 24 },
   "business-mathematics": { notes: 10, cbt: 1284, theory: 0 },
@@ -11,6 +12,7 @@ export const PUBLISHED_STUDY: Readonly<Record<string, { readonly notes: number; 
   "business-statistics-2": { notes: 10, cbt: 113, theory: 29 },
   "business-taxation-1": { notes: 12, cbt: 164, theory: 36 },
   "business-taxation-2": { notes: 0, cbt: 396, theory: 0 },
+  "conflict-management-workplace": { notes: 12, cbt: 226, theory: 15 },
   "constitutional-law-1": { notes: 8, cbt: 117, theory: 24 },
   "consumer-behaviour": { notes: 8, cbt: 119, theory: 24 },
   "corporate-governance-accounting-ethics": { notes: 8, cbt: 98, theory: 24 },
@@ -29,6 +31,7 @@ export const PUBLISHED_STUDY: Readonly<Record<string, { readonly notes: number; 
   "financial-management-fin-cm313": { notes: 14, cbt: 168, theory: 34 },
   "financial-management-fin313": { notes: 14, cbt: 168, theory: 34 },
   "financial-planning-control": { notes: 9, cbt: 140, theory: 26 },
+  "financial-reporting-1": { notes: 13, cbt: 275, theory: 19 },
   "financial-systems-nigeria": { notes: 15, cbt: 177, theory: 30 },
   "foundation-employment-relations": { notes: 11, cbt: 72, theory: 34 },
   "fundamentals-deposit-insurance": { notes: 0, cbt: 820, theory: 0 },
@@ -51,7 +54,7 @@ export const PUBLISHED_STUDY: Readonly<Record<string, { readonly notes: number; 
   "introduction-macroeconomics": { notes: 11, cbt: 177, theory: 33 },
   "introduction-microeconomics": { notes: 12, cbt: 859, theory: 33 },
   "introduction-procurement-1": { notes: 10, cbt: 180, theory: 0 },
-  "introduction-psychology": { notes: 0, cbt: 262, theory: 0 },
+  "introduction-psychology": { notes: 8, cbt: 262, theory: 0 },
   "introduction-sociology-1": { notes: 7, cbt: 537, theory: 0 },
   "introduction-taxation-1": { notes: 11, cbt: 164, theory: 33 },
   "introductory-actuarial-finance": { notes: 14, cbt: 161, theory: 42 },

@@ -1,4 +1,4 @@
-// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 78, 828 topics) parses, and the parse
+// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 82, 874 topics) parses, and the parse
 // loses nothing: written back out, it equals the source line for line. HTML, links and images are refused.
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
@@ -12,8 +12,8 @@ const courses = fs.readdirSync(SOURCE).sort()
 const topicFiles = code => fs.readdirSync(path.join(SOURCE, code)).filter(name => /^T[1-9]\d*\.md$/.test(name))
   .sort((a, b) => Number(a.slice(1, -3)) - Number(b.slice(1, -3)))
 
-test('all 78 guides and their 828 topics parse, and each written back equals its source', () => {
-  assert.equal(courses.length, 78)
+test('all 82 guides and their 874 topics parse, and each written back equals its source', () => {
+  assert.equal(courses.length, 82)
   let topics = 0, lessons = 0
   for (const code of courses) {
     const coverSource = fs.readFileSync(path.join(SOURCE, code, 'T0.md'), 'utf8')
@@ -32,8 +32,8 @@ test('all 78 guides and their 828 topics parse, and each written back equals its
   // 30 Nov 2026: FIN 101's 8 topics in place of its 7 (36 lessons either way), and ECO 201's 12 (51 lessons); then the final
   // pack's new guides, BUA 313's 10 topics (40 lessons), LAG-EHR 215's 13 (65), ECO 203's 11 (49) and LAG-BUA 221's 8 (41).
   // Her changed topics keep their lessons (612 either way).
-  assert.equal(topics, 828)
-  assert.equal(lessons, 4034, '1,000 and Ready Materials batch 2\'s 316, then batch 3\'s 1,206, the updated guides\' one more and INS305\'s 60; '
+  assert.equal(topics, 874)
+  assert.equal(lessons, 4204, '1,000 and Ready Materials batch 2\'s 316, then batch 3\'s 1,206, the updated guides\' one more and INS305\'s 60; '
     + 'then batches 5 and 6\'s 1,212, BUA 323\'s new guide in place of its first guide\'s 19; then ECO 201\'s 51; then the final pack\'s 195 and the 2 Dec INS-CM201 revision\'s seven additional lessons; '
     + 'then the 10 Dec LAG-FIN343 update\'s five new lessons')
 })

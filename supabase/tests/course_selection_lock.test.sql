@@ -294,6 +294,17 @@ create temporary table k_work on commit drop as
   select (select to_jsonb(a) from public.quiz_attempts a where a.id = 'c3000000-0000-4000-8000-000000000001') as attempt,
     (select to_jsonb(p) from private.discovery_previews p where p.user_id = 'c1000000-0000-4000-8000-000000000011') as preview;
 grant select on k_before to service_role;
+-- D12 needs a combination no course applies to. Course imports keep filling combinations (the owner's update of 13 Dec
+-- 2026 gave Accounting 300L First Semester ACC-CM301 and ACC-CM307), so it is picked when the test runs: the first active
+-- department, level and semester, by key, with no course_applicability row.
+create temporary table empty_pick on commit drop as
+  select d.key as department, l.key as level, p.key as semester
+  from public.departments d cross join public.academic_levels l cross join public.academic_periods p
+  where d.is_active and l.is_active and p.is_active and not exists (select 1 from public.course_applicability a
+    where a.department_id = d.id and a.academic_level_id = l.id and a.academic_period_id = p.id)
+  order by d.key collate "C", l.key collate "C", p.key collate "C" limit 1;
+grant select on empty_pick to service_role;
+select is((select count(*)::integer from empty_pick), 1, 'an active department, level and semester has no courses');
 set local role service_role;
 select throws_ok($$select public.admin_change_course_selection('c1000000-0000-4000-8000-000000000011', 'accounting',
   '200-level', 'first-semester', 1, false, '', 'asked on WhatsApp')$$, '22023', null, 'an operator change needs a name');
@@ -307,9 +318,10 @@ select is(public.admin_change_course_selection('c1000000-0000-4000-8000-00000000
 select is(public.admin_change_course_selection('c1000000-0000-4000-8000-000000000011', 'business-administration',
     '200-level', 'first-semester', (select revision from k_before), false, 'Ops', 'asked on WhatsApp')->>'state',
   'unchanged', 'the same courses change nothing');
-select is(public.admin_change_course_selection('c1000000-0000-4000-8000-000000000011', 'accounting', '300-level',
-    'first-semester', (select revision from k_before), false, 'Ops', 'asked on WhatsApp')->>'state', 'empty-selection',
-  'a combination with no courses is refused (D12)');
+select is(public.admin_change_course_selection('c1000000-0000-4000-8000-000000000011', department, level, semester,
+    (select revision from k_before), false, 'Ops', 'asked on WhatsApp')->>'state', 'empty-selection',
+  'a combination with no courses is refused (D12)')
+  from empty_pick;
 select is(public.admin_change_course_selection('c1000000-0000-4000-8000-000000000011', 'accounting', '200-level',
     'first-semester', (select revision from k_before), false, 'Ops', 'asked on WhatsApp, wrong department')->>'state',
   'changed', 'an operator changes a locked student''s courses');
@@ -333,11 +345,13 @@ select is((select to_jsonb(p) from private.discovery_previews p where p.user_id 
 select is((select to_jsonb(a) from public.quiz_attempts a where a.id = 'c3000000-0000-4000-8000-000000000001'),
   (select attempt from k_work), 'the open practice attempt is untouched');
 set local role service_role;
-select is(public.admin_change_course_selection('c1000000-0000-4000-8000-000000000011', 'accounting', '300-level',
-    'first-semester', (select revision + 1 from k_before), true, 'Ops', 'student is in 300L, courses come later')->>'state',
-  'changed', 'with --allow-empty the operator may set a combination with no courses yet');
+select is(public.admin_change_course_selection('c1000000-0000-4000-8000-000000000011', department, level, semester,
+    (select revision + 1 from k_before), true, 'Ops', 'the student''s courses come later')->>'state',
+  'changed', 'with --allow-empty the operator may set a combination with no courses yet')
+  from empty_pick;
 select is((public.admin_course_selection_status('c1000000-0000-4000-8000-000000000011'))->'selection',
-  '{"department":"accounting","level":"300-level","semester":"first-semester"}'::jsonb, 'status shows the selection');
+  (select jsonb_build_object('department', department, 'level', level, 'semester', semester) from empty_pick),
+  'status shows the selection');
 select is((select count(*)::integer from jsonb_array_elements(
     (public.admin_course_selection_status('c1000000-0000-4000-8000-000000000011'))->'events') e
   where e->>'event' = 'operator.selection-changed'), 2, 'and both operator changes');
