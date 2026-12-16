@@ -53,7 +53,8 @@ async function fixture(run) {
     topicError: false, buildTime: { notes: true, cbtPractice: true, theory: false }, plan: { status: 'unavailable' }, revision: 4,
     campusBotEnabled: false, campusBotCovered: true, campusBotReadFails: false,
     // courseProgress: what the student's report on the course answers (lib/practice/course-progress.test.cjs maps it).
-    courseProgress: { status: 'empty' }, courseProgressError: false }
+    // progressOpen: whether Your progress is open on this site (lib/practice/progress-release.ts; the test site).
+    courseProgress: { status: 'empty' }, courseProgressError: false, progressOpen: true }
   function StudentAccessGate() { return null }
   try {
     Module._extensions['.tsx'] = (module, file) => module._compile(ts.transpileModule(fs.readFileSync(file, 'utf8'), {
@@ -65,6 +66,7 @@ async function fixture(run) {
     const progressModel = require(path.join(root, 'lib/practice/course-progress.ts'))
     const selection = require(path.join(root, 'lib/profile/course-selection.ts'))
     Module._load = function(name, ...args) {
+      if (name === '@/lib/practice/progress-release') return { progressReportOpen: () => state.progressOpen }
       if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
       if (name === 'next/navigation') return {
         redirect: destination => { throw new Error('redirect:' + destination) },
@@ -254,6 +256,20 @@ test('Your progress: once the student has answered something, the Practice card�
     assert.doesNotMatch(failed, /Your progress|\/progress"|private provider details/)
     assert.match(failed, /<h1[^>]*>Institutional title<\/h1>/)
   }
+}))
+
+test('a site where Your progress is not open yet (the live site until the owner’s changes): no way in, and no report read', async () => fixture(async f => {
+  f.state.progressOpen = false
+  f.state.courseProgress = REPORTED
+  f.state.topics = [{ topic: 'Configured first', bankSize: 12 }]
+  const html = await f.html()
+  const section = html.slice(html.indexOf('id="cbtPractice"'), html.indexOf('id="theory"'))
+  assert.deepEqual(anchors(section).map(link => [hrefOf(link), text(link).trim()]), [
+    ['/courses/central-route/practice', 'Practise by topic 1 topic'],
+    ['/courses/central-route/quiz?mode=exam', 'Exam mode 50 questions · 30 min']], 'the Practice card as before Your progress')
+  f.state.result = { status: 'ok', course: institutional({ state: 'locked' }), learning: null, practice: null }
+  assert.doesNotMatch(await f.html(), /Your progress|\/progress"/, 'a locked course: the unlock notice alone')
+  assert.deepEqual(f.progressReads, [])
 }))
 
 test('access has ended: a locked course with answers keeps one way in to Your progress, under its unlock notice', async () => fixture(async f => {

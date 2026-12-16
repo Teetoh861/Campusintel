@@ -18,6 +18,7 @@ import { buildTimeStudy } from '@/lib/courses/build-time-study'
 import { getStudentCourseBySlugForVerifiedStudent } from '@/lib/courses/read-model'
 import { readPlansOnSale } from '@/lib/entitlements/server'
 import { PROGRESS_COPY, readCourseProgress } from '@/lib/practice/course-progress'
+import { progressReportOpen } from '@/lib/practice/progress-release'
 import { practicePolicyFor } from '@/lib/practice/server'
 import { createClient } from '@/lib/supabase/server'
 import { PRACTICE_COPY, practiceContext } from '../quiz/practice-presentation'
@@ -34,6 +35,8 @@ export const metadata = { title: 'Your progress | CampusIntell', robots: { index
 /** Cross the student account boundary before any course or report is read. */
 export default async function CourseProgressPage({ params }: { params: Promise<{ slug: string }> }): Promise<ReactElement> {
   const { slug } = await params
+  // Not open on this site yet (lib/practice/progress-release.ts): not found, before any sign-in or read.
+  if (!progressReportOpen()) return notFound()
   return <StudentAccessGate returnPath={`/courses/${slug}/progress`} withoutSelection={{ freeCourse: slug }}>
     {() => <CourseProgressReport slug={slug} />}
   </StudentAccessGate>

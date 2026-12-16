@@ -36,13 +36,15 @@ const section = (html, id) => {
 async function fixture(run) {
   return withTsx(async () => {
     const load = Module._load, calls = [], client = { name: 'verified client' }
+    // open: whether Your progress is open on this site (lib/practice/progress-release.ts; the test site).
     const state = { result: institutional(ready()), signedOut: false, clientError: false, report: REPORT(), reportError: false,
-      policy: true, plansOnSale: false, buildTime: { notes: true, cbtPractice: true, theory: false } }
+      policy: true, plansOnSale: false, buildTime: { notes: true, cbtPractice: true, theory: false }, open: true }
     function StudentAccessGate() { return null }
     try {
       const progressModel = require(path.join(root, 'lib/practice/course-progress.ts'))
       Module._load = function(name, ...args) {
         if (name === 'server-only') return {}
+        if (name === '@/lib/practice/progress-release') return { progressReportOpen: () => state.open }
         if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
         if (name === '@/components/auth/NavigationSession') return { useNavigationSession: () => ({ signedIn: true }) }
         if (name === 'next/navigation') return { usePathname: () => '/courses/central-route/progress',
@@ -80,7 +82,8 @@ async function fixture(run) {
         const child = gated.props.children('page-token')
         return child.type(child.props)
       }
-      await run({ state, calls, granted, html: async slug => renderToStaticMarkup(await granted(slug)), metadata: route.metadata })
+      await run({ state, calls, granted, html: async slug => renderToStaticMarkup(await granted(slug)), metadata: route.metadata,
+        page: async (slug = 'central-route') => route.default({ params: Promise.resolve({ slug }) }) })
     } finally { Module._load = load }
   })
 }
@@ -260,4 +263,10 @@ test('a repository-only course is named as additional study material, never as a
   assert.match(html, /<p>Additional study material · Static repository title<\/p>/)
   assert.doesNotMatch(html, /INST101|Institutional title|STATIC 999/)
   assert.match(html, /student-progress-headline/)
+}))
+
+test('a site where Your progress is not open yet (the live site until the owner’s changes): not found, before any sign-in or read', async () => fixture(async f => {
+  f.state.open = false
+  await assert.rejects(f.page(), /notFound/)
+  assert.deepEqual(f.calls, [], 'no client, session, course or report read')
 }))
