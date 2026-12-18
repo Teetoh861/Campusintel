@@ -30,7 +30,9 @@ Bachs adds its processing fee on top of the price, so a student who pays what Ba
 order amount. That is not an overpayment. Less than the order is `amount-mismatch` (no grant). More than Bachs asked for
 is granted and flagged `overpaid`: Bachs reports it as `overpaid` (or an `accepted` overpayment), and the excess is what
 was paid above Bachs' requested amount. A bank-transfer excess is refunded separately; a reported card excess goes
-through Bachs support (see Overpayments). Card and bank transfer are the only payment methods offered.
+through Bachs support (see Overpayments). Card and bank transfer are the only payment methods; card payments are
+paused from 18 December 2026 (`CHECKOUT_METHODS` in lib/payments/bachs.ts), so new checkouts offer bank transfer only.
+Card payments made before the pause are still read and refunded as below.
 
 ## Setup
 
