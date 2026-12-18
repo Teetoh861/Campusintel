@@ -1,6 +1,6 @@
 // lib/payments/bachs.ts — Bachs adapter: plain fetch and node:crypto, no SDK (docs.bachs.io, read 2 November 2026).
 // Checkout: POST /v1/checkout-sessions priced from our order (never the client) as an exact NGN decimal string,
-// card and bank transfer only, our order id as the reference (unique for good on Bachs' side) and in metadata, and an
+// the methods in CHECKOUT_METHODS, our order id as the reference (unique for good on Bachs' side) and in metadata, and an
 // Idempotency-Key tied to the order, so a retry or a double tap gets the same session. Verify: GET the session.
 // Refund: POST /v1/refunds, one per payment; bank transfers cannot be refunded through Bachs. Before a card's first
 // refund, GET /v1/payments/{id} says whether it can take one: only its is_refundable is read, and the rest of that body
@@ -20,6 +20,10 @@ const SANDBOX_API = 'https://sandbox-api.bachs.io'
 const OPAQUE_ID = /^[A-Za-z0-9_.:-]{1,128}$/
 // The webhook must answer within Bachs' 10 seconds, so its verification read is short; writes may take longer.
 const TIMEOUTS = { read: 4_000, checkout: 8_000, refund: 10_000 }
+// Bank transfer only while card payments are paused (18 December 2026): Bachs can't refund naira card payments yet, and
+// card payers land on an error page after their bank's code. Cards come back by adding 'NGN_CARD' here and restoring the
+// card wording in lib/entitlements/presentation.ts. Card payments made before the pause are still read and refunded.
+const CHECKOUT_METHODS = ['NGN_BANK_TRANSFER'] as const
 
 type Fetch = typeof fetch
 export type BachsOptions = { apiKey: string; webhookSecrets: readonly string[]; fetch?: Fetch; now?: () => number }
@@ -99,7 +103,7 @@ export function createBachsProvider(options: BachsOptions): PaymentProvider {
       const minutes = Math.min(1440, Math.max(1, Math.trunc(input.expiresInMinutes)))
       const { json } = await request('POST', '/v1/checkout-sessions', TIMEOUTS.checkout, {
         pricing: { currency: input.currency, amount: koboToDecimal(input.amountKobo), price_type: 'fixed' },
-        payment_method_types: ['NGN_CARD', 'NGN_BANK_TRANSFER'],
+        payment_method_types: CHECKOUT_METHODS,
         reference: input.orderId,
         metadata: { order_id: input.orderId },
         expires_in_minutes: minutes,

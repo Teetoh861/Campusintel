@@ -187,7 +187,7 @@ test('Confirm and pay posts the plan, revision, request id and token only, and i
       assert.deepEqual(fields, [['plan', 'plus_session'], ['expected_profile_revision', '7'],
         ['request_id', 'b7c6d5e4-0000-4000-8000-000000000001'], ['return_path', '/access'], ['continuity', 'page-token']])
       assert.doesNotMatch(markup, /name="(amount|price)/, 'no amount ever comes from the browser')
-      assert.match(text(markup), /Pay ₦11,000 Secure payment by Bachs\. A processing fee is added at checkout: 1\.5% for bank transfer, 2% for card\./)
+      assert.match(text(markup), /Pay ₦11,000 Secure payment by Bachs\. A 1\.5% processing fee is added at checkout\./)
       const prevented = []
       const form = () => find(render(), node => node.type === 'form')
       form().props.onSubmit({ preventDefault: () => prevented.push('first') })
@@ -211,7 +211,7 @@ test('Confirm and pay posts the plan, revision, request id and token only, and i
       const fields = [...markup.matchAll(/<input type="hidden" name="([^"]+)" value="([^"]*)"/g)].map(m => m[1])
       assert.deepEqual(fields, ['plan', 'expected_profile_revision', 'request_id', 'return_path', 'continuity', 'promo_code'])
       assert.match(markup, /name="promo_code" value="LEGACY500"/)
-      assert.match(text(markup), /Pay ₦10,500 Secure payment by Bachs\. A processing fee is added at checkout/)
+      assert.match(text(markup), /Pay ₦10,500 Secure payment by Bachs\. A 1\.5% processing fee is added at checkout\./)
     })
   } finally { delete global.window }
 })
