@@ -14,12 +14,12 @@ const everyGuide = () => [...fs.readdirSync(SOURCE_DIR).sort().map(code => [code
 
 const QUESTION = '11111111-1111-4111-8111-111111111111'
 
-test('"What you must know" gains a capital first letter and nothing else, in all 881 topics', () => {
+test('"What you must know" gains a capital first letter and nothing else, in all 901 topics', () => {
   let topics = 0
   for (const [code, guide] of everyGuide()) {
     for (const topic of guide.topics) {
       const source = plainInline(topic.mustKnow)
-      const payload = guideTopicPayload(topic, QUESTION, [])
+      const payload = guideTopicPayload(topic, topic.theory ? QUESTION : null, []) // GST102's topics have no theory question
       const [first, ...rest] = Array.from(source)
       assert.equal(payload.body, first.toUpperCase() + rest.join(''), `${code} topic ${topic.number}`)
       assert.equal(plainInline(payload.mustKnow), payload.body)
@@ -29,7 +29,7 @@ test('"What you must know" gains a capital first letter and nothing else, in all
       topics++
     }
   }
-  assert.equal(topics, 881, '183 topics, Ready Materials batch 2\'s 69, batch 3\'s 263, INS305\'s 12, batches 5 and 6\'s 250 for BUA 323\'s first 4, '
+  assert.equal(topics, 901, '183 topics, Ready Materials batch 2\'s 69, batch 3\'s 263, INS305\'s 12, batches 5 and 6\'s 250 for BUA 323\'s first 4, '
     + 'and on 30 Nov 2026 ECO 201\'s 12, FIN 101\'s new 8 and the final pack\'s new guides\' 42')
 })
 

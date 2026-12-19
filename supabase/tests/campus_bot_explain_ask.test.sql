@@ -8,6 +8,20 @@
 -- simulated by moving timestamps (every decision reads clock_timestamp()). Everything rolls back.
 begin;
 select no_plan();
+select is(private.acc_cm303_13dec_theory('rollback'), 'rolled-back', 'part A of the 13 Dec update: ACC-CM303 theory (20261218101700) rolled back for this earlier-layer test');
+select is(private.bua205_13dec_theory('rollback'), 'rolled-back', 'part A of the 13 Dec update: BUA205 theory (20261218101600) rolled back for this earlier-layer test');
+select is(private.bua201_13dec_theory('rollback'), 'rolled-back', 'part A of the 13 Dec update: BUA201 theory (20261218101500) rolled back for this earlier-layer test');
+select is(private.lag_fin343_13dec_theory('rollback'), 'rolled-back', 'part A of the 13 Dec update: LAG-FIN343 theory (20261218101400) rolled back for this earlier-layer test');
+select is(private.lag_fin343_13dec_guide('rollback'), 'rolled-back', 'part A of the 13 Dec update: LAG-FIN343 guide (20261218101300) rolled back for this earlier-layer test');
+select is(private.lag_bua111_13dec_guide('rollback'), 'rolled-back', 'part A of the 13 Dec update: LAG-BUA111 guide (20261218101200) rolled back for this earlier-layer test');
+select is(private.official_bank_lag_fin343_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the LAG-FIN343 bank revision (20261218100800) rolled back for this earlier-layer test');
+select is(private.official_bank_lag_bua111_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the LAG-BUA111 bank revision (20261218100700) rolled back for this earlier-layer test');
+select is(private.official_bank_bua205_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the BUA205 bank revision (20261218100600) rolled back for this earlier-layer test');
+select is(private.official_bank_bua201_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the BUA201 bank revision (20261218100500) rolled back for this earlier-layer test');
+select is(private.official_bank_lag_bua221_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the LAG-BUA221 bank revision (20261218100400) rolled back for this earlier-layer test');
+select is(private.official_bank_bua203_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the BUA203 bank revision (20261218100300) rolled back for this earlier-layer test');
+select is(private.official_bank_lag_acs209_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the LAG-ACS209 bank revision (20261218100200) rolled back for this earlier-layer test');
+select is(private.official_bank_acc_cm201_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the ACC-CM201 bank revision (20261218100100) rolled back for this earlier-layer test');
 select is(private.lag_fin343_10dec_theory('rollback'), 'rolled-back', 'the LAG-FIN343 theory update of 10 Dec 2026 (20261210210200) rolled back for this test');
 select is(private.lag_fin343_10dec_guide('rollback'), 'rolled-back', 'the LAG-FIN343 guide update of 10 Dec 2026 (20261210210100) rolled back for this test');
 select is(private.official_bank_lag_fin343_10dec_revision('rollback'), 'rolled-back', 'the LAG-FIN343 bank revision of 10 Dec 2026 (20261210210000) rolled back for this test');
@@ -233,14 +247,14 @@ select is((select array_agg(k.content_key order by k.content_key collate "C") fr
     'introduction-insurance', 'introduction-macroeconomics', 'introduction-microeconomics',
     'introduction-procurement-1', 'introduction-taxation-1', 'introductory-actuarial-finance', 'labour-history',
     'law-banking', 'law-tort', 'leadership-governance', 'liability-insurance', 'life-assurance',
-    'management-financial-institutions', 'management-theory', 'managerial-economics',
+    'management-accounting', 'management-financial-institutions', 'management-theory', 'managerial-economics',
     'mathematical-statistics-actuarial-science', 'mathematics-business', 'mathematics-business-acs213',
     'monetary-fiscal-policies', 'motor-insurance', 'operations-management', 'principles-economics',
-    'principles-economics-1', 'principles-finance', 'principles-marketing', 'procurement-planning-budgeting',
+    'principles-economics-1', 'principles-finance', 'principles-marketing', 'principles-marketing-lag-prm109', 'procurement-planning-budgeting',
     'production-operation-management', 'project-quality-management-procurement', 'property-pecuniary-insurance-1',
     'public-sector-human-resource-management', 'research-methods-finance', 'risk-management-1', 'statistics-2',
     'supply-chain-management', 'trade-unions-employers-associations'],
-  'the calculation courses are the 70 whose exam runs 40 minutes (with the seven of Ready Materials batch 2, the 22 of batch 3, the 20 of batches 5 and 6, BUA313 of the final pack, 20261130123200, ACS-CM207, ACS207''s copy, 20261201110100, and ACC-CM301 and ACC-CM307 of the 13 Dec update, 20261215111000)');
+  'the calculation courses are the 72 whose exam runs 40 minutes (with the seven of Ready Materials batch 2, the 22 of batch 3, the 20 of batches 5 and 6, BUA313 of the final pack, 20261130123200, ACS-CM207, ACS207''s copy, 20261201110100, ACC-CM301 and ACC-CM307 of the 13 Dec update, 20261215111000, and of part A of the rest of it ACC-CM303, 20261218101800, and LAG-PRM109, LAG-BUA111''s copy, 20261218102100)');
 select is((select count(*)::integer from unnest(array['private.campus_bot_courses', 'private.note_passages',
     'private.campus_bot_replies', 'private.campus_bot_reply_days', 'private.campus_bot_explanations',
     'private.campus_bot_pass_explanations']) t,

@@ -11,13 +11,13 @@ const { bankFor, convertQuestion, givesAnswerAwayByLength, loadBanks, loadIdenti
 const SOURCE = path.join(__dirname, 'official-banks/source')
 const banks = loadBanks()
 
-test('every committed bank matches MANIFEST.csv: 147 banks of 87 courses, 47,920 questions', () => {
-  assert.equal(banks.size, 147)
-  assert.equal(new Set([...banks.values()].map(bank => bank.code)).size, 87,
+test('every committed bank matches MANIFEST.csv: 155 banks of 88 courses, 50,992 questions', () => {
+  assert.equal(banks.size, 155)
+  assert.equal(new Set([...banks.values()].map(bank => bank.code)).size, 88,
     'ENT211 has three banks; the other nine batch 2 courses, the 13 merged banks\' courses and BUA305 two, each in its own batch; '
       + 'the final pack adds a file for 24 courses and the banks of BUA313 and LAG-EHR215; her pack of 1 Dec a file for 10 courses; '
       + 'her LAG-FIN343 update of 10 Dec a file for one')
-  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 47920)
+  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 50992)
   // Her pack of 1 Dec 2026: her files of 10 banks on the site, reworded, with the same questions and topics.
   assert.deepEqual([...banks.values()].filter(bank => bank.batch === 'final-pack-2026-12-01')
     .map(bank => [bank.code, bank.questions.length, bank.topics.length]), [
@@ -172,8 +172,10 @@ test('planning batch 1 reproduces the audited counts for every course', () => {
     ENT211: ['entrepreneurship-innovation', { published: 50, kept: 0, retired: 50, added: 620, bank: 620 }],
   }
   for (const [code, [contentKey, expected]] of Object.entries(audited)) {
-    // ACC-CM201 and ENT211 have later banks too (the merged bank, 29 Nov 2026; batch 2's), so the import names its batch.
-    const batch = ['ACC-CM201', 'ENT211'].includes(code) ? { batch: 'batch-1' } : {}
+    // ACC-CM201 and ENT211 have later banks too (the merged bank, 29 Nov 2026; batch 2's), so the import names its batch; so
+    // do BUA201 and BUA205, whose additions of 13 Dec 2026 are banks of their own.
+    const batch = ['ACC-CM201', 'ENT211'].includes(code) ? { batch: 'batch-1' }
+      : ['BUA201', 'BUA205'].includes(code) ? { batch: 'keep-as-is' } : {}
     const plan = planImport({ code, contentKey, migration: 'x', expected, ...batch }, manifest, banks, identity)
     assert.deepEqual(plan.counts, expected, code)
     assert.equal(new Set([...plan.keep.map(row => row.itemId), ...plan.add.map(row => row.itemId)]).size, expected.bank)
@@ -397,11 +399,13 @@ test('the copies follow their sources\' revisions: each is its source\'s bank ex
   const all = [...plans, ...copies, ...later]
   const revisions = later.filter(plan => plan.copyOf && plan.revises)
   // FIN-CM101 follows all three of FIN101's revisions: the merged bank (29 Nov 2026), then its topic names and the final
-  // pack's wording (30 Nov 2026); FIN313 and ACS317 follow FIN-CM313's and LAG-ACS317's wording.
+  // pack's wording (30 Nov 2026); FIN313 and ACS317 follow FIN-CM313's and LAG-ACS317's wording; BUA203 follows LAG-ACS209's
+  // additions of 13 Dec 2026.
   assert.deepEqual(revisions.map(plan => [plan.code, plan.copyOf, plan.counts.bank, plan.counts.retired, plan.counts.added]), [
     ['BUA203', 'LAG-ACS209', 899, 4, 39], ['LAG-BUA210', 'LAG-ACS213', 1284, 5, 27], ['ACS213', 'LAG-ACS213', 1284, 5, 27],
     ['FIN-CM101', 'FIN101', 381, 7, 83], ['FIN-CM101', 'FIN101', 381, 0, 0], ['FIN-CM101', 'FIN101', 381, 0, 0],
-    ['FIN313', 'FIN-CM313', 168, 0, 0], ['ACS317', 'LAG-ACS317', 113, 0, 0]])
+    ['FIN313', 'FIN-CM313', 168, 0, 0], ['ACS317', 'LAG-ACS317', 113, 0, 0],
+    ['BUA203', 'LAG-ACS209', 939, 0, 40]])
   for (const plan of revisions) {
     const source = all.find(entry => entry.migration === plan.source)
     assert.deepEqual(publishedCbt(plan).map(row => [row.sourceKey, row.payload]), publishedCbt(source).map(row => [row.sourceKey, row.payload]))

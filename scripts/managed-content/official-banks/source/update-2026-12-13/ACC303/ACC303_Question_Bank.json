@@ -1,0 +1,3785 @@
+[
+ {
+  "id": "ACC303-01-001",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Which of the following best describes management accounting?",
+  "options": {
+   "A": "The provision of financial and non-financial information to management for planning, control and decision making",
+   "B": "The preparation of financial statements for shareholders in line with IFRS",
+   "C": "The recording of day-to-day transactions in books of prime entry",
+   "D": "The examination of financial statements to express an independent opinion"
+  },
+  "answer": "A",
+  "explanation": "Management accounting provides financial and non-financial information to managers so they can plan, direct, control and decide. Preparing IFRS financial statements for shareholders is financial accounting, which serves external users."
+ },
+ {
+  "id": "ACC303-01-002",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Who defined management as \"to forecast and plan, to organise, to command, to coordinate and to control\"?",
+  "options": {
+   "A": "Mary Parker Follett",
+   "B": "Henri Fayol",
+   "C": "Harold Koontz",
+   "D": "George R. Terry"
+  },
+  "answer": "B",
+  "explanation": "This classic five-function definition of management is Henri Fayol's. Mary Parker Follett described management more simply as getting things done through people."
+ },
+ {
+  "id": "ACC303-01-003",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Mary Parker Follett described management as:",
+  "options": {
+   "A": "Forecasting, planning, organising, commanding, coordinating and controlling",
+   "B": "The process of decision making and control over human beings to reach goals",
+   "C": "Getting things done through people",
+   "D": "The art of getting things done through people in formally organised groups"
+  },
+  "answer": "C",
+  "explanation": "Follett's short definition is \"getting things done through people\". The five-function definition is Fayol's, and the \"formally organised groups\" wording is Harold Koontz's."
+ },
+ {
+  "id": "ACC303-01-004",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Which of the following is a feature of financial accounting rather than management accounting?",
+  "options": {
+   "A": "It emphasises information about the future",
+   "B": "It allows approximations and estimates for timeliness",
+   "C": "It reports on segments such as products and departments in detail",
+   "D": "It is mandatory, with its form dictated by law and accounting standards"
+  },
+  "answer": "D",
+  "explanation": "Financial accounting is required by law and follows accounting standards such as IFRS. Future orientation, estimates for timeliness and detailed segment reports are features of management accounting."
+ },
+ {
+  "id": "ACC303-01-005",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Which statement about management accounting is TRUE?",
+  "options": {
+   "A": "It is not mandatory and is not bound by accounting standards",
+   "B": "It is mainly prepared for external users such as shareholders",
+   "C": "Its reports must be prepared annually",
+   "D": "It uses only financial (monetary) information"
+  },
+  "answer": "A",
+  "explanation": "Management accounting is optional and can take any form that helps managers. It serves internal users, is produced whenever needed and uses non-financial as well as financial information."
+ },
+ {
+  "id": "ACC303-01-006",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "The relationship between cost accounting and management accounting is best described as:",
+  "options": {
+   "A": "Management accounting is a subset of cost accounting",
+   "B": "Cost accounting is a subset of management accounting",
+   "C": "They are completely unrelated systems",
+   "D": "Cost accounting is wider in scope than management accounting"
+  },
+  "answer": "B",
+  "explanation": "Cost accounting is narrower and forms part of management accounting; a firm can have a cost accounting system without a full management accounting system. Management accounting is the wider of the two."
+ },
+ {
+  "id": "ACC303-01-007",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Which institute defined management accounting as \"an integral part of management concerned with identifying, presenting and interpreting information used for formulating strategy, planning and controlling activities, decision making, optimising the use of resources, disclosure ... and safeguarding assets\"?",
+  "options": {
+   "A": "AAA",
+   "B": "ICAN",
+   "C": "CIMA",
+   "D": "IFAC"
+  },
+  "answer": "C",
+  "explanation": "This is the CIMA definition. The American Accounting Association (AAA, 1966) definition is of accounting generally: identifying, measuring and communicating economic information."
+ },
+ {
+  "id": "ACC303-01-008",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "The American Accounting Association (1966) defined accounting as:",
+  "options": {
+   "A": "An integral part of management concerned with formulating strategy",
+   "B": "The application of professional skills in preparing information for management",
+   "C": "The process of collecting and summarising tailor-made cost information for management",
+   "D": "The process of identifying, measuring and communicating economic information to permit informed judgements and decisions by users"
+  },
+  "answer": "D",
+  "explanation": "The AAA definition is about identifying, measuring and communicating economic information for informed decisions by users. The other options describe management or cost accounting."
+ },
+ {
+  "id": "ACC303-01-009",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Which of these is a contemporary (strategic) management accounting technique rather than a traditional one?",
+  "options": {
+   "A": "Target costing",
+   "B": "Budgetary control",
+   "C": "Marginal costing",
+   "D": "Ratio analysis"
+  },
+  "answer": "A",
+  "explanation": "Target costing is a strategic technique, along with life-cycle costing, activity-based cost management and the balanced scorecard. Budgetary control, marginal costing and ratio analysis are traditional techniques."
+ },
+ {
+  "id": "ACC303-01-010",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Linear programming and probability-based techniques are traditional management accounting techniques used mainly for:",
+  "options": {
+   "A": "Financial reporting",
+   "B": "Decision making",
+   "C": "Inventory counting",
+   "D": "External audit"
+  },
+  "answer": "B",
+  "explanation": "The lecture groups traditional techniques by purpose: decision making uses marginal costing and relevant costs, probability-based techniques and linear programming. Planning uses budgeting and CVP; control uses budgetary control and standard costing."
+ },
+ {
+  "id": "ACC303-01-011",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "A cost that stays the same in total but falls per unit as output rises (within the relevant range) is a:",
+  "options": {
+   "A": "Variable cost",
+   "B": "Semi-variable cost",
+   "C": "Fixed cost",
+   "D": "Direct cost"
+  },
+  "answer": "C",
+  "explanation": "A fixed cost is constant in total within the relevant range, so spreading it over more units lowers the cost per unit. A variable cost is constant per unit and changes in total."
+ },
+ {
+  "id": "ACC303-01-012",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "A variable cost is best described as a cost that:",
+  "options": {
+   "A": "Is constant in total and falls per unit as output rises",
+   "B": "Has both a fixed and a variable element",
+   "C": "Can be traced directly to one cost unit",
+   "D": "Changes in total in direct proportion to activity and is constant per unit"
+  },
+  "answer": "D",
+  "explanation": "A variable cost rises and falls in total in proportion to activity, while the cost per unit stays the same. Constant in total describes a fixed cost."
+ },
+ {
+  "id": "ACC303-01-013",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "A telephone bill made up of a fixed monthly rental plus a charge per call is an example of a:",
+  "options": {
+   "A": "Semi-variable cost",
+   "B": "Stepped fixed cost",
+   "C": "Pure variable cost",
+   "D": "Sunk cost"
+  },
+  "answer": "A",
+  "explanation": "A semi-variable cost has a fixed element (the rental) and a variable element (call charges). A stepped fixed cost is fixed over a range and then jumps to a new level."
+ },
+ {
+  "id": "ACC303-01-014",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "A supervisor's salary that stays constant until output exceeds 10,000 units, when a second supervisor is hired, is a:",
+  "options": {
+   "A": "Semi-variable cost",
+   "B": "Stepped fixed cost",
+   "C": "Variable cost",
+   "D": "Discretionary cost"
+  },
+  "answer": "B",
+  "explanation": "A stepped fixed cost is fixed over a range of activity and then rises to a new fixed level when the range is exceeded. It does not change smoothly with every unit like a variable cost."
+ },
+ {
+  "id": "ACC303-01-015",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Prime cost is the total of:",
+  "options": {
+   "A": "Direct labour and production overheads",
+   "B": "Direct materials and production overheads",
+   "C": "Direct materials, direct labour and direct expenses",
+   "D": "All production costs including overheads"
+  },
+  "answer": "C",
+  "explanation": "Prime cost is the total of direct costs. Direct labour plus production overheads is conversion cost."
+ },
+ {
+  "id": "ACC303-01-016",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Conversion cost is the total of:",
+  "options": {
+   "A": "Direct materials and direct labour",
+   "B": "Direct materials and production overheads",
+   "C": "Selling and administration overheads",
+   "D": "Direct labour and production overheads"
+  },
+  "answer": "D",
+  "explanation": "Conversion cost is the cost of turning materials into finished goods: direct labour plus production overheads. Direct materials plus direct labour is prime cost."
+ },
+ {
+  "id": "ACC303-01-017",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Classifying costs as relevant or irrelevant is mainly used for:",
+  "options": {
+   "A": "Decision making",
+   "B": "Inventory valuation",
+   "C": "Preparing the statement of financial position",
+   "D": "Product costing under absorption costing"
+  },
+  "answer": "A",
+  "explanation": "Classification by relevance separates costs that differ between alternatives from those that do not, so it serves decision making. Classification by element serves product costing."
+ },
+ {
+  "id": "ACC303-01-018",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Classification of costs by behaviour (fixed, variable, semi-variable) forms the basis of:",
+  "options": {
+   "A": "Absorption costing",
+   "B": "Marginal costing",
+   "C": "Financial reporting",
+   "D": "Internal audit"
+  },
+  "answer": "B",
+  "explanation": "Marginal costing depends on splitting costs into fixed and variable. Absorption costing rests on classification by element, charging overheads to units."
+ },
+ {
+  "id": "ACC303-01-019",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "A location, person or item of equipment for which costs are accumulated is a:",
+  "options": {
+   "A": "Cost unit",
+   "B": "Cost driver",
+   "C": "Cost centre",
+   "D": "Cost object of the financial accounts"
+  },
+  "answer": "C",
+  "explanation": "A cost centre collects costs (a department, a machine, a salesperson). A cost unit is a unit of output to which costs are attributed, such as a tonne of cement."
+ },
+ {
+  "id": "ACC303-01-020",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "A tonne of cement, a teaching hour and a job are all examples of:",
+  "options": {
+   "A": "Cost centres",
+   "B": "Responsibility centres",
+   "C": "Cost pools",
+   "D": "Cost units"
+  },
+  "answer": "D",
+  "explanation": "A cost unit is a unit of output (product, time or service) to which cost is attributed. A cost centre is where costs are gathered, such as a department."
+ },
+ {
+  "id": "ACC303-01-021",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Advertising and staff training costs that can be postponed without directly hurting short-term profit are:",
+  "options": {
+   "A": "Discretionary fixed costs",
+   "B": "Committed fixed costs",
+   "C": "Variable costs",
+   "D": "Sunk costs"
+  },
+  "answer": "A",
+  "explanation": "Discretionary (managed) fixed costs can be cut or delayed at management's choice, though cutting them for long may harm competitiveness. Committed fixed costs, such as leases, arise from contracts and are hard to change."
+ },
+ {
+  "id": "ACC303-01-022",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Which of the following is a committed fixed cost?",
+  "options": {
+   "A": "An advertising campaign planned for next quarter",
+   "B": "Rent payable under a three-year lease already signed",
+   "C": "A staff training programme",
+   "D": "Research on a possible new product"
+  },
+  "answer": "B",
+  "explanation": "A committed fixed cost results from an earlier decision or contract and cannot easily be avoided, like a signed lease. Advertising, training and research are discretionary."
+ },
+ {
+  "id": "ACC303-01-023",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Which ethical principle requires a management accountant not to let bias or undue influence override professional judgement?",
+  "options": {
+   "A": "Integrity",
+   "B": "Confidentiality",
+   "C": "Objectivity",
+   "D": "Professional behaviour"
+  },
+  "answer": "C",
+  "explanation": "Objectivity means not allowing bias, conflict of interest or undue influence to override judgement. Integrity is about being straightforward and honest."
+ },
+ {
+  "id": "ACC303-01-024",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "A management accountant refuses to tell a friend at a rival company the firm's planned prices. Which ethical principle is being observed?",
+  "options": {
+   "A": "Objectivity",
+   "B": "Professional competence and due care",
+   "C": "Integrity",
+   "D": "Confidentiality"
+  },
+  "answer": "D",
+  "explanation": "Confidentiality forbids disclosing information obtained at work without authority or using it for personal advantage. Objectivity concerns bias and conflicts of interest."
+ },
+ {
+  "id": "ACC303-01-025",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Which of these is NOT one of the five fundamental ethical principles for professional accountants?",
+  "options": {
+   "A": "Profitability",
+   "B": "Integrity",
+   "C": "Professional competence and due care",
+   "D": "Professional behaviour"
+  },
+  "answer": "A",
+  "explanation": "The five principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour. Profitability is a business goal, not an ethical principle."
+ },
+ {
+  "id": "ACC303-01-026",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "A manager asks the management accountant to inflate budgeted costs so the department easily beats its budget. This is an ethical issue mainly because it creates:",
+  "options": {
+   "A": "A favourable sales mix",
+   "B": "Budgetary slack and misleading information",
+   "C": "A lower cost of capital",
+   "D": "Goal congruence"
+  },
+  "answer": "B",
+  "explanation": "Deliberately overstating costs to make targets easy is budgetary slack, which misleads decision makers and conflicts with integrity and objectivity. It works against goal congruence."
+ },
+ {
+  "id": "ACC303-01-027",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "The main strength of spreadsheets in performance management is that they:",
+  "options": {
+   "A": "Guarantee that every formula is free of errors",
+   "B": "Remove the need for any review of the numbers",
+   "C": "Allow quick recalculation and \"what-if\" analysis of budgets and forecasts",
+   "D": "Replace the need for management judgement"
+  },
+  "answer": "C",
+  "explanation": "Spreadsheets make it fast to model budgets, CVP and sensitivity scenarios and to recalculate them. Their weaknesses include formula errors and weak controls, so outputs still need checking."
+ },
+ {
+  "id": "ACC303-01-028",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "question": "Which of the following is NOT a typical use of management accounting information?",
+  "options": {
+   "A": "Selecting the best of alternative courses of action",
+   "B": "Comparing actual outcomes with planned outcomes",
+   "C": "Budgeting resources and setting performance targets",
+   "D": "Preparing the statutory audit report"
+  },
+  "answer": "D",
+  "explanation": "The audit report is written by external auditors as part of the statutory audit. Selecting alternatives, comparing actual with plan and budgeting are all roles of management accounting."
+ },
+ {
+  "id": "ACC303-02-001",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "In which responsibility centre is the manager responsible for revenues, costs and the assets employed?",
+  "options": {
+   "A": "Investment centre",
+   "B": "Profit centre",
+   "C": "Cost centre",
+   "D": "Revenue centre"
+  },
+  "answer": "A",
+  "explanation": "An investment centre manager controls revenue, costs and capital investment, so performance is judged by measures such as ROI and residual income. A profit centre covers revenue and costs only."
+ },
+ {
+  "id": "ACC303-02-002",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "A sales department judged only on the revenue it generates, after deducting commission, is a:",
+  "options": {
+   "A": "Cost centre",
+   "B": "Revenue centre",
+   "C": "Profit centre",
+   "D": "Investment centre"
+  },
+  "answer": "B",
+  "explanation": "A revenue centre is responsible for revenue; attributable selling costs such as commission may be deducted. It is not responsible for production costs or assets."
+ },
+ {
+  "id": "ACC303-02-003",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "The principle that a manager should be held responsible only for costs he or she can influence is the:",
+  "options": {
+   "A": "Matching principle",
+   "B": "Going concern principle",
+   "C": "Controllability principle",
+   "D": "Prudence principle"
+  },
+  "answer": "C",
+  "explanation": "Responsibility accounting holds managers accountable only for items under their control, the controllability principle. The other principles belong to financial reporting."
+ },
+ {
+  "id": "ACC303-02-004",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "Which is a disadvantage of responsibility accounting?",
+  "options": {
+   "A": "Every manager knows his or her role and responsibilities",
+   "B": "It creates cost consciousness among staff",
+   "C": "It frees senior managers to concentrate on other work",
+   "D": "Managers may pursue their own centre's results at the expense of the whole organisation"
+  },
+  "answer": "D",
+  "explanation": "Responsibility accounting can damage goal congruence when managers chase their own targets, and can create rivalry. Clear roles, cost consciousness and freeing senior managers are advantages."
+ },
+ {
+  "id": "ACC303-02-005",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "A budget is best defined as:",
+  "options": {
+   "A": "A quantitative plan showing how resources will be acquired and used to achieve objectives over a period",
+   "B": "A record of last year's actual income and expenditure",
+   "C": "A forecast of what is likely to happen in the market",
+   "D": "A statement of financial position at the year end"
+  },
+  "answer": "A",
+  "explanation": "A budget is a plan, usually in money terms, for achieving objectives over a defined period. A forecast is a prediction of what is likely to happen, which a budget may use as a starting point."
+ },
+ {
+  "id": "ACC303-02-006",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "What is the main difference between a forecast and a budget?",
+  "options": {
+   "A": "A forecast covers one year; a budget covers one month",
+   "B": "A forecast predicts what is likely to happen; a budget sets out what management plans and intends to achieve",
+   "C": "A forecast is in money terms; a budget is only in units",
+   "D": "They mean exactly the same thing"
+  },
+  "answer": "B",
+  "explanation": "A forecast is a prediction (e.g. expected sales from past trends), while a budget is a commitment to a plan. A budget is often built on a forecast."
+ },
+ {
+  "id": "ACC303-02-007",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "The factor that limits an organisation's activity in the budget period, and is therefore budgeted first, is the:",
+  "options": {
+   "A": "Budget manual",
+   "B": "Control period",
+   "C": "Principal budget factor",
+   "D": "Master budget"
+  },
+  "answer": "C",
+  "explanation": "The principal (key or limiting) budget factor limits activity and its budget is prepared first. It is usually sales demand."
+ },
+ {
+  "id": "ACC303-02-008",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "For most organisations, the principal budget factor is:",
+  "options": {
+   "A": "Depreciation",
+   "B": "Share capital",
+   "C": "Bank interest",
+   "D": "Sales demand"
+  },
+  "answer": "D",
+  "explanation": "Most firms are limited by how much they can sell, so the sales budget comes first. Other possible limits are materials, labour, machine capacity or cash."
+ },
+ {
+  "id": "ACC303-02-009",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "When sales is the principal budget factor, which budget is normally prepared immediately after the sales budget?",
+  "options": {
+   "A": "Production budget",
+   "B": "Cash budget",
+   "C": "Budgeted statement of financial position",
+   "D": "Capital expenditure budget"
+  },
+  "answer": "A",
+  "explanation": "The production budget converts budgeted sales into units to make, adjusted for inventory. The cash budget and budgeted balance sheet come near the end, after the functional budgets."
+ },
+ {
+  "id": "ACC303-02-010",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "The usual length of a control period within an annual budget is:",
+  "options": {
+   "A": "One day",
+   "B": "One month",
+   "C": "Five years",
+   "D": "Ten years"
+  },
+  "answer": "B",
+  "explanation": "The budget period is usually a year, divided into control periods, usually a month, for comparing actual with budget."
+ },
+ {
+  "id": "ACC303-02-011",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "A collection of documents containing budget procedures, a timetable, account codes and key assumptions is the:",
+  "options": {
+   "A": "Master budget",
+   "B": "Cash budget",
+   "C": "Budget manual",
+   "D": "Flexible budget"
+  },
+  "answer": "C",
+  "explanation": "The budget manual gives participants the information they need: objectives, responsibilities, timetable, forms, account codes, key assumptions and a contact person."
+ },
+ {
+  "id": "ACC303-02-012",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "Why does a budget manual include a timetable for the preparation of each budget?",
+  "options": {
+   "A": "To fix the selling price of each product",
+   "B": "To record actual results each month",
+   "C": "To replace the budget committee",
+   "D": "To prevent a bottleneck where the late preparation of one budget holds up all the others"
+  },
+  "answer": "D",
+  "explanation": "Budgets depend on each other, so one late budget delays the rest. The timetable prevents this bottleneck."
+ },
+ {
+  "id": "ACC303-02-013",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "The master budget consists of:",
+  "options": {
+   "A": "The budgeted income statement, budgeted statement of financial position and cash budget",
+   "B": "The sales budget only",
+   "C": "The production and materials budgets only",
+   "D": "Last year's financial statements"
+  },
+  "answer": "A",
+  "explanation": "The master budget summarises all functional budgets in a budgeted income statement, budgeted balance sheet and cash budget. It is a summary, not one separate large budget."
+ },
+ {
+  "id": "ACC303-02-014",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "Which is a prerequisite of a good budget?",
+  "options": {
+   "A": "Excluding employees from goal setting",
+   "B": "Top management support with clearly communicated long-range goals",
+   "C": "Keeping results secret from managers",
+   "D": "Never changing the budget, whatever happens"
+  },
+  "answer": "B",
+  "explanation": "A good budget needs top management support, participation, prompt communication of results, flexibility and follow-up. Exclusion, secrecy and rigidity all weaken a budget."
+ },
+ {
+  "id": "ACC303-02-015",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "Which of the following is a limitation of budgets?",
+  "options": {
+   "A": "They help coordinate activities",
+   "B": "They allow management by exception",
+   "C": "They can lead to wrong short-term decisions taken just to stay within budget",
+   "D": "They make managers think ahead"
+  },
+  "answer": "C",
+  "explanation": "Budgets can cause managers to avoid a sound long-term decision because it exceeds the budget. Coordination, management by exception and forward planning are benefits."
+ },
+ {
+  "id": "ACC303-02-016",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "A company plans to sell 24,000 units. Opening finished goods are 3,000 units and closing finished goods are to be 4,500 units. How many units should be produced?",
+  "options": {
+   "A": "22,500 units",
+   "B": "24,000 units",
+   "C": "31,500 units",
+   "D": "25,500 units"
+  },
+  "answer": "D",
+  "explanation": "Production = sales + closing inventory − opening inventory = 24,000 + 4,500 − 3,000 = 25,500 units. Reversing the inventories gives 22,500, which is the common error."
+ },
+ {
+  "id": "ACC303-02-017",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "25,500 units are to be produced, each using 2 kg of material. Opening material inventory is 6,000 kg and closing material inventory is to be 8,000 kg. How many kg should be purchased?",
+  "options": {
+   "A": "53,000 kg",
+   "B": "51,000 kg",
+   "C": "49,000 kg",
+   "D": "27,500 kg"
+  },
+  "answer": "A",
+  "explanation": "Usage = 25,500 × 2 = 51,000 kg. Purchases = usage + closing − opening = 51,000 + 8,000 − 6,000 = 53,000 kg."
+ },
+ {
+  "id": "ACC303-02-018",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "In the production budget, closing inventory of finished goods is:",
+  "options": {
+   "A": "Deducted from budgeted sales",
+   "B": "Added to budgeted sales",
+   "C": "Ignored",
+   "D": "Added to opening inventory and then ignored"
+  },
+  "answer": "B",
+  "explanation": "Units to produce = sales + closing inventory − opening inventory. Closing inventory must also be produced, so it is added; opening inventory is already available, so it is deducted."
+ },
+ {
+  "id": "ACC303-02-019",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "10,500 units are to be produced, each needing 2 labour hours at ₦500 per hour. What is the direct labour cost budget?",
+  "options": {
+   "A": "₦5,250,000",
+   "B": "₦21,000,000",
+   "C": "₦10,500,000",
+   "D": "₦21,000"
+  },
+  "answer": "C",
+  "explanation": "Labour hours = 10,500 × 2 = 21,000; cost = 21,000 × ₦500 = ₦10,500,000."
+ },
+ {
+  "id": "ACC303-02-020",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "A process loses 10% of units started. To obtain 19,450 good units, how many units must be started (to the nearest unit)?",
+  "options": {
+   "A": "21,395 units",
+   "B": "17,505 units",
+   "C": "19,450 units",
+   "D": "21,611 units"
+  },
+  "answer": "D",
+  "explanation": "Good output is 90% of units started, so units started = 19,450 ÷ 0.9 = 21,611. Adding 10% to 19,450 gives 21,395, which understates the requirement."
+ },
+ {
+  "id": "ACC303-02-021",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "The person who usually coordinates the budget committee is the:",
+  "options": {
+   "A": "Budget officer",
+   "B": "External auditor",
+   "C": "Company secretary",
+   "D": "Chairman of the board"
+  },
+  "answer": "A",
+  "explanation": "The budget officer, usually a senior accountant, coordinates the budget committee and is the contact person named in the budget manual."
+ },
+ {
+  "id": "ACC303-02-022",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "question": "Which statement about the master budget is a weakness?",
+  "options": {
+   "A": "It coordinates the divisions",
+   "B": "A change in one functional budget flows through all the others, making it difficult to update",
+   "C": "It gives top management an overview of the whole organisation",
+   "D": "It is a planning tool"
+  },
+  "answer": "B",
+  "explanation": "Because the functional budgets are interrelated, updating the master budget is laborious; it can also be rigid. Coordination, overview and planning are its strengths."
+ },
+ {
+  "id": "ACC303-03-001",
+  "topic": "3. The Cash Budget",
+  "question": "Which of the following should NOT be included in a cash budget?",
+  "options": {
+   "A": "Proceeds from the sale of an old machine",
+   "B": "Payment for a new machine",
+   "C": "Depreciation",
+   "D": "Receipts from credit customers"
+  },
+  "answer": "C",
+  "explanation": "Depreciation is a non-cash expense, so it is excluded. Disposal proceeds, capital payments and receipts from debtors are actual cash flows."
+ },
+ {
+  "id": "ACC303-03-002",
+  "topic": "3. The Cash Budget",
+  "question": "Bad debts in a cash budget are:",
+  "options": {
+   "A": "Shown as a payment",
+   "B": "Shown as a receipt",
+   "C": "Added to the closing balance",
+   "D": "Excluded, because the cash will never be received"
+  },
+  "answer": "D",
+  "explanation": "A bad debt is revenue that will never be collected, so it simply does not appear as a receipt. It is not a cash payment either."
+ },
+ {
+  "id": "ACC303-03-003",
+  "topic": "3. The Cash Budget",
+  "question": "Which is a practical value of a cash budget?",
+  "options": {
+   "A": "It shows in advance when the firm will need to borrow",
+   "B": "It measures the profit for the year",
+   "C": "It values closing inventory",
+   "D": "It records depreciation"
+  },
+  "answer": "A",
+  "explanation": "A cash budget shows the timing of shortages (so finance can be arranged) and surpluses (to invest). Profit, inventory value and depreciation belong to the income statement and balance sheet."
+ },
+ {
+  "id": "ACC303-03-004",
+  "topic": "3. The Cash Budget",
+  "question": "In a cash budget, the closing cash balance of one month is:",
+  "options": {
+   "A": "Ignored in the next month",
+   "B": "The opening cash balance of the next month",
+   "C": "Added to next month's receipts twice",
+   "D": "Equal to the profit for the month"
+  },
+  "answer": "B",
+  "explanation": "Cash balances roll forward: closing balance of March = opening balance of April. Cash balance is not the same as profit."
+ },
+ {
+  "id": "ACC303-03-005",
+  "topic": "3. The Cash Budget",
+  "question": "Sales for May are ₦800,000, of which 25% are cash sales on which a 2% cash discount is allowed. How much cash is received from May's cash sales in May?",
+  "options": {
+   "A": "₦200,000",
+   "B": "₦784,000",
+   "C": "₦196,000",
+   "D": "₦4,000"
+  },
+  "answer": "C",
+  "explanation": "Cash sales = 25% × ₦800,000 = ₦200,000; after the 2% discount, ₦196,000 is received."
+ },
+ {
+  "id": "ACC303-03-006",
+  "topic": "3. The Cash Budget",
+  "question": "Credit sales for January are ₦3,000,000. 4% become bad debts, 60% are collected in February and the rest in March. How much is collected in March?",
+  "options": {
+   "A": "₦1,200,000",
+   "B": "₦1,800,000",
+   "C": "₦120,000",
+   "D": "₦1,080,000"
+  },
+  "answer": "D",
+  "explanation": "March collections = 100% − 60% − 4% = 36% of ₦3,000,000 = ₦1,080,000. The 4% bad debts are never received."
+ },
+ {
+  "id": "ACC303-03-007",
+  "topic": "3. The Cash Budget",
+  "question": "Purchases on credit are paid one month after purchase. March purchases are ₦600,000 and April purchases are ₦700,000. What is the payment to creditors in April?",
+  "options": {
+   "A": "₦600,000",
+   "B": "₦700,000",
+   "C": "₦1,300,000",
+   "D": "₦650,000"
+  },
+  "answer": "A",
+  "explanation": "With a one-month lag, April's payment is March's purchases, ₦600,000. April's own purchases are paid in May."
+ },
+ {
+  "id": "ACC303-03-008",
+  "topic": "3. The Cash Budget",
+  "question": "Rent of ₦50,000 a month is paid quarterly in advance, starting in January. How much rent is paid in January?",
+  "options": {
+   "A": "₦50,000",
+   "B": "₦150,000",
+   "C": "₦0",
+   "D": "₦600,000"
+  },
+  "answer": "B",
+  "explanation": "Quarterly in advance means three months' rent is paid at the start of each quarter: 3 × ₦50,000 = ₦150,000 in January, then nothing in February and March."
+ },
+ {
+  "id": "ACC303-03-009",
+  "topic": "3. The Cash Budget",
+  "question": "Monthly fixed overheads are ₦250,000, including depreciation of ₦100,000. What amount should appear in the monthly cash budget for fixed overheads?",
+  "options": {
+   "A": "₦250,000",
+   "B": "₦350,000",
+   "C": "₦150,000",
+   "D": "₦100,000"
+  },
+  "answer": "C",
+  "explanation": "Depreciation is not a cash payment, so only ₦250,000 − ₦100,000 = ₦150,000 is paid in cash."
+ },
+ {
+  "id": "ACC303-03-010",
+  "topic": "3. The Cash Budget",
+  "question": "Opening cash is ₦50,000, receipts are ₦650,000 and payments are ₦520,000. What is the closing cash balance?",
+  "options": {
+   "A": "₦130,000",
+   "B": "₦1,220,000",
+   "C": "₦-80,000",
+   "D": "₦180,000"
+  },
+  "answer": "D",
+  "explanation": "Closing balance = opening + receipts − payments = ₦50,000 + ₦650,000 − ₦520,000 = ₦180,000."
+ },
+ {
+  "id": "ACC303-03-011",
+  "topic": "3. The Cash Budget",
+  "question": "A business keeps its cash balance at or below ₦15 million and places any excess in fixed deposits. Its balance before action at the end of April is ₦18 million. What happens?",
+  "options": {
+   "A": "₦3 million is placed in fixed deposits and the closing balance becomes ₦15 million",
+   "B": "₦18 million is placed in fixed deposits",
+   "C": "₦15 million is placed in fixed deposits",
+   "D": "Nothing, because the balance is positive"
+  },
+  "answer": "A",
+  "explanation": "Only the excess over the ₦15 million limit is invested: ₦18m − ₦15m = ₦3m. The closing balance of ₦15m becomes May's opening balance."
+ },
+ {
+  "id": "ACC303-03-012",
+  "topic": "3. The Cash Budget",
+  "question": "Customers take on average half a month to pay. How are a month's credit sales collected?",
+  "options": {
+   "A": "All in the month of sale",
+   "B": "Half in the month of sale and half in the following month",
+   "C": "All two months after sale",
+   "D": "Half one month after and half two months after"
+  },
+  "answer": "B",
+  "explanation": "An average collection period of half a month means half of the month's credit sales is received in that month and the rest the next month."
+ },
+ {
+  "id": "ACC303-03-013",
+  "topic": "3. The Cash Budget",
+  "question": "A small, temporary cash deficit is most suitably financed by:",
+  "options": {
+   "A": "Issuing ordinary shares",
+   "B": "Issuing 10-year debentures",
+   "C": "A bank overdraft",
+   "D": "Selling the factory"
+  },
+  "answer": "C",
+  "explanation": "An overdraft is flexible short-term finance suited to temporary shortfalls. Shares and long-term debentures suit large or long-lasting needs."
+ },
+ {
+  "id": "ACC303-03-014",
+  "topic": "3. The Cash Budget",
+  "question": "Which of these items would appear in a cash budget?",
+  "options": {
+   "A": "A provision for doubtful debts",
+   "B": "Depreciation of vehicles",
+   "C": "A loss on disposal of equipment",
+   "D": "Payment of a dividend declared last year"
+  },
+  "answer": "D",
+  "explanation": "Paying a dividend is a cash outflow. Provisions, depreciation and book losses on disposal are non-cash items."
+ },
+ {
+  "id": "ACC303-03-015",
+  "topic": "3. The Cash Budget",
+  "question": "Sales: November ₦4,500,000; December ₦4,800,000. 30% are cash sales; credit customers pay 60% one month after sale and 36% two months after (4% bad debts). How much is collected from credit customers in January?",
+  "options": {
+   "A": "₦3,150,000",
+   "B": "₦4,500,000",
+   "C": "₦3,099,600",
+   "D": "₦3,360,000"
+  },
+  "answer": "A",
+  "explanation": "Credit sales are 70% of sales. January collections = 60% of December credit sales (0.7 × 0.6 × 4,800,000 = 2,016,000) + 36% of November credit sales (0.7 × 0.36 × 4,500,000 = 1,134,000) = ₦3,150,000."
+ },
+ {
+  "id": "ACC303-03-016",
+  "topic": "3. The Cash Budget",
+  "question": "Debtors at the end of June, when credit customers pay half one month after sale and half two months after, equal:",
+  "options": {
+   "A": "Half of June's credit sales only",
+   "B": "All of June's credit sales plus half of May's credit sales",
+   "C": "All of May's and June's total sales",
+   "D": "June's cash sales"
+  },
+  "answer": "B",
+  "explanation": "At 30 June nothing has been collected on June's credit sales, and half of May's credit sales is still due in July. Cash sales never create debtors."
+ },
+ {
+  "id": "ACC303-04-001",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "A budget designed to change with the level of activity is a:",
+  "options": {
+   "A": "Fixed budget",
+   "B": "Master budget",
+   "C": "Flexible budget",
+   "D": "Capital budget"
+  },
+  "answer": "C",
+  "explanation": "A flexible budget recognises cost behaviour: variable costs change with activity and fixed costs stay the same. A fixed (static) budget is set for one level of activity only."
+ },
+ {
+  "id": "ACC303-04-002",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "Why should actual results be compared with a flexed budget rather than the original fixed budget?",
+  "options": {
+   "A": "Because the fixed budget is always too high",
+   "B": "Because flexed budgets ignore fixed costs",
+   "C": "Because it makes all variances favourable",
+   "D": "Because the flexed budget shows what costs should have been at the actual level of activity"
+  },
+  "answer": "D",
+  "explanation": "Comparing actual cost at 1,800 units with a budget for 2,000 units mixes volume differences with efficiency. Flexing first gives a fair comparison at the actual activity level."
+ },
+ {
+  "id": "ACC303-04-003",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "Variable cost is ₦335 per unit and fixed costs are ₦850,000. What is the flexible budget total cost at 1,500 units?",
+  "options": {
+   "A": "₦1,352,500",
+   "B": "₦502,500",
+   "C": "₦1,140,000",
+   "D": "₦1,487,750"
+  },
+  "answer": "A",
+  "explanation": "Total cost = variable cost (₦335 × 1,500 = ₦502,500) + fixed cost ₦850,000 = ₦1,352,500. Fixed costs do not change with activity."
+ },
+ {
+  "id": "ACC303-04-004",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "Variable cost is ₦335 per unit and fixed costs are ₦850,000. What is the flexible budget total cost at 2,250 units?",
+  "options": {
+   "A": "₦753,750",
+   "B": "₦1,603,750",
+   "C": "₦1,710,000",
+   "D": "₦1,764,125"
+  },
+  "answer": "B",
+  "explanation": "Total cost = variable cost (₦335 × 2,250 = ₦753,750) + fixed cost ₦850,000 = ₦1,603,750. Fixed costs do not change with activity."
+ },
+ {
+  "id": "ACC303-04-005",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "At 80% capacity a firm makes 2,000 units. How many units does it make at 60% capacity?",
+  "options": {
+   "A": "1,200 units",
+   "B": "1,600 units",
+   "C": "1,500 units",
+   "D": "2,500 units"
+  },
+  "answer": "C",
+  "explanation": "100% capacity = 2,000 ÷ 0.8 = 2,500 units, so 60% = 0.6 × 2,500 = 1,500 units. Taking 60% of 2,000 (1,200) is the common error."
+ },
+ {
+  "id": "ACC303-04-006",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "Semi-variable costs were ₦390,000 at 40,000 hours, ₦414,000 at 46,000 hours and ₦422,000 at 48,000 hours. Using the high-low method, what is the variable cost per hour?",
+  "options": {
+   "A": "₦8.79",
+   "B": "₦9.75",
+   "C": "₦0.67",
+   "D": "₦4"
+  },
+  "answer": "D",
+  "explanation": "Variable cost per hour = (422,000 − 390,000) ÷ (48,000 − 40,000) = 32,000 ÷ 8,000 = ₦4."
+ },
+ {
+  "id": "ACC303-04-007",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "Using the same data (₦390,000 at 40,000 hours; ₦422,000 at 48,000 hours), what is the fixed element of the cost?",
+  "options": {
+   "A": "₦230,000",
+   "B": "₦262,000",
+   "C": "₦390,000",
+   "D": "₦32,000"
+  },
+  "answer": "A",
+  "explanation": "Fixed cost = 422,000 − (₦4 × 48,000) = ₦230,000 (check: 390,000 − 160,000 = ₦230,000)."
+ },
+ {
+  "id": "ACC303-04-008",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "In the high-low method, the two observations used are those with the:",
+  "options": {
+   "A": "Highest and lowest costs",
+   "B": "Highest and lowest activity levels",
+   "C": "Two most recent months",
+   "D": "Two largest variances"
+  },
+  "answer": "B",
+  "explanation": "High-low uses the highest and lowest levels of activity, which may not be the highest and lowest costs. Its weakness is that it relies on only two observations."
+ },
+ {
+  "id": "ACC303-04-009",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "A budgeting method in which every activity must be justified from scratch each period is:",
+  "options": {
+   "A": "Incremental budgeting",
+   "B": "Rolling budgeting",
+   "C": "Zero-based budgeting",
+   "D": "Flexible budgeting"
+  },
+  "answer": "C",
+  "explanation": "Zero-based budgeting starts from zero and ranks justified activities by priority. Incremental budgeting adjusts last year's budget."
+ },
+ {
+  "id": "ACC303-04-010",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "A key weakness of incremental budgeting is that it:",
+  "options": {
+   "A": "Is very time-consuming and costly",
+   "B": "Requires every activity to be justified from zero",
+   "C": "Cannot be used by small firms",
+   "D": "Carries forward past inefficiencies without questioning existing activities"
+  },
+  "answer": "D",
+  "explanation": "Incremental budgeting simply adjusts last year's figures (e.g. for inflation), so waste is built in. Being time-consuming and justifying from zero describe ZBB."
+ },
+ {
+  "id": "ACC303-04-011",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "A budget that is updated by adding a new period as each period ends, so it always covers the next twelve months, is a:",
+  "options": {
+   "A": "Rolling (continuous) budget",
+   "B": "Zero-based budget",
+   "C": "Fixed budget",
+   "D": "Master budget"
+  },
+  "answer": "A",
+  "explanation": "A rolling budget is continually extended: when a month or quarter ends, a new one is added at the end."
+ },
+ {
+  "id": "ACC303-04-012",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "PPBS stands for:",
+  "options": {
+   "A": "Participative performance budgeting system",
+   "B": "Planning-programming-budgeting system",
+   "C": "Periodic profit budgeting statement",
+   "D": "Principal production budget schedule"
+  },
+  "answer": "B",
+  "explanation": "PPBS integrates planning, programming and budgeting, budgeting by programmes (objectives) rather than departments; it is common in the public sector."
+ },
+ {
+  "id": "ACC303-04-013",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "Activity-based budgeting builds the budget from:",
+  "options": {
+   "A": "Last year's budget plus inflation",
+   "B": "A single principal budget factor only",
+   "C": "The activities required and their cost drivers",
+   "D": "Actual results of the previous month"
+  },
+  "answer": "C",
+  "explanation": "Activity-based budgeting decides the activities and outputs first, identifies their cost drivers and budgets the cost of each activity."
+ },
+ {
+  "id": "ACC303-04-014",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "CIMA defines participative budgeting as a system in which:",
+  "options": {
+   "A": "Senior management sets and imposes all budgets",
+   "B": "Budgets are copied from competitors",
+   "C": "Only the finance department prepares budgets",
+   "D": "All budget holders are given the opportunity to participate in setting their own budgets"
+  },
+  "answer": "D",
+  "explanation": "Participative (bottom-up) budgeting involves budget holders in setting their budgets. Imposed (top-down) budgeting is set by senior management."
+ },
+ {
+  "id": "ACC303-04-015",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "Which is the main disadvantage of participative budgeting?",
+  "options": {
+   "A": "It can lead to budgetary slack",
+   "B": "Budget holders are less motivated",
+   "C": "Forecasts ignore local knowledge",
+   "D": "It is quicker than imposed budgeting"
+  },
+  "answer": "A",
+  "explanation": "Managers who set their own targets may pad them to make them easy. Participation usually improves motivation and forecasts but is slower to coordinate."
+ },
+ {
+  "id": "ACC303-04-016",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "Budgetary slack is:",
+  "options": {
+   "A": "The difference between actual and budgeted sales",
+   "B": "Deliberately overstating costs or understating revenues so the budget is easy to achieve",
+   "C": "Spare capacity in the factory",
+   "D": "An unexpected favourable variance"
+  },
+  "answer": "B",
+  "explanation": "Slack (padding) is built in on purpose to make targets easy and the manager look good. It distorts planning and performance evaluation."
+ },
+ {
+  "id": "ACC303-04-017",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "Spending up to the full budget near the year end to avoid a cut next year is known as:",
+  "options": {
+   "A": "Management by exception",
+   "B": "Goal congruence",
+   "C": "\"Use it or lose it\" behaviour",
+   "D": "Zero-based budgeting"
+  },
+  "answer": "C",
+  "explanation": "Managers fear unspent budget will be removed next year, so they spend it, often wastefully. It is a behavioural problem of budgeting, linked especially to incremental budgeting."
+ },
+ {
+  "id": "ACC303-04-018",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "An imposed (top-down) budget is most suitable when:",
+  "options": {
+   "A": "Lower managers have the best knowledge and must be motivated",
+   "B": "Time is plentiful and morale must be maximised",
+   "C": "The organisation wants to reduce budgetary slack by letting managers set targets",
+   "D": "The company is in a turnaround or crisis needing quick, difficult decisions"
+  },
+  "answer": "D",
+  "explanation": "Imposed budgets are quick and useful in a turnaround, though they give little goal congruence. Where local knowledge and motivation matter, participation is better."
+ },
+ {
+  "id": "ACC303-04-019",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "Which target is most likely to motivate managers?",
+  "options": {
+   "A": "A demanding but attainable target that managers accept",
+   "B": "A very easy target",
+   "C": "An impossible ideal target",
+   "D": "No target at all"
+  },
+  "answer": "A",
+  "explanation": "Easy targets do not stretch managers and impossible ones discourage them. A demanding but attainable target, accepted by the manager, gives the best motivation."
+ },
+ {
+  "id": "ACC303-04-020",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "A culture in which departments blame each other for missed targets is a behavioural problem described as:",
+  "options": {
+   "A": "Management by exception",
+   "B": "\"Name, blame and shame\"",
+   "C": "Participative budgeting",
+   "D": "Negotiated budgeting"
+  },
+  "answer": "B",
+  "explanation": "Budgets can create a name, blame and shame culture and tension between departments. Management by exception is a benefit of budgets."
+ },
+ {
+  "id": "ACC303-04-021",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "question": "Negotiated budgeting is:",
+  "options": {
+   "A": "A budget set entirely by senior management",
+   "B": "A budget set entirely by junior staff with no review",
+   "C": "A combination of top-down and bottom-up budgeting with shared responsibility",
+   "D": "A budget that is never revised"
+  },
+  "answer": "C",
+  "explanation": "In negotiated budgeting top management states some targets but managers and staff share in preparing the budget, so it mixes imposed and participative approaches."
+ },
+ {
+  "id": "ACC303-05-001",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "A predetermined cost of producing one unit under normal (expected) conditions is a:",
+  "options": {
+   "A": "Historical cost",
+   "B": "Sunk cost",
+   "C": "Opportunity cost",
+   "D": "Standard cost"
+  },
+  "answer": "D",
+  "explanation": "A standard cost is a budget for one unit, set in advance from management's standards of efficient operation. It is compared with actual cost through variance analysis."
+ },
+ {
+  "id": "ACC303-05-002",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "CIMA defines standard costing as a control technique that reports variances by comparing actual costs to pre-set standards, facilitating action through:",
+  "options": {
+   "A": "Management by exception",
+   "B": "Zero-based budgeting",
+   "C": "Transfer pricing",
+   "D": "Linear programming"
+  },
+  "answer": "A",
+  "explanation": "Standard costing highlights variances so managers focus on significant deviations: management by exception."
+ },
+ {
+  "id": "ACC303-05-003",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "A standard that makes no allowance for waste, idle time or breakdowns is a(n):",
+  "options": {
+   "A": "Attainable standard",
+   "B": "Ideal standard",
+   "C": "Basic standard",
+   "D": "Current standard"
+  },
+  "answer": "B",
+  "explanation": "An ideal standard assumes perfect conditions. It is usually unattainable and can de-motivate staff."
+ },
+ {
+  "id": "ACC303-05-004",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Which type of standard is generally best for motivating staff and for control?",
+  "options": {
+   "A": "Ideal standard",
+   "B": "Basic standard",
+   "C": "Attainable (expected) standard",
+   "D": "Loose standard"
+  },
+  "answer": "C",
+  "explanation": "An attainable standard can be achieved with reasonable effort and allows for normal losses, so it is realistic and motivating. Ideal standards de-motivate; loose standards give no challenge."
+ },
+ {
+  "id": "ACC303-05-005",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "A standard left unchanged over a long period to show trends in performance is a:",
+  "options": {
+   "A": "Current standard",
+   "B": "Ideal standard",
+   "C": "Attainable standard",
+   "D": "Basic standard"
+  },
+  "answer": "D",
+  "explanation": "A basic standard is the original standard kept as a yardstick to monitor trends over time."
+ },
+ {
+  "id": "ACC303-05-006",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Which is a limitation of standard costing in a modern manufacturing environment?",
+  "options": {
+   "A": "Short product life cycles make standards quickly out of date",
+   "B": "It helps management by exception",
+   "C": "It simplifies cost bookkeeping",
+   "D": "It can be used to value inventory"
+  },
+  "answer": "A",
+  "explanation": "Rapid change, short life cycles, automation and a focus on quality reduce the usefulness of standards. The other options are benefits of standard costing."
+ },
+ {
+  "id": "ACC303-05-007",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "A favourable variance means that:",
+  "options": {
+   "A": "Actual costs were higher than standard",
+   "B": "Actual results were better than standard",
+   "C": "Actual sales were lower than budget",
+   "D": "The standard was set too high by mistake"
+  },
+  "answer": "B",
+  "explanation": "Favourable means actual is better than standard: lower costs or higher revenue. Higher costs or lower sales give adverse variances."
+ },
+ {
+  "id": "ACC303-05-008",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "The material price variance is calculated as:",
+  "options": {
+   "A": "Standard price × (standard quantity − actual quantity)",
+   "B": "Standard quantity × (standard price − actual price)",
+   "C": "Actual quantity × (standard price − actual price)",
+   "D": "Actual price × (standard quantity − actual quantity)"
+  },
+  "answer": "C",
+  "explanation": "The price variance isolates the effect of paying a different price on the actual quantity bought (or used). SP × (SQ − AQ) is the usage variance."
+ },
+ {
+  "id": "ACC303-05-009",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "The material usage variance is calculated as:",
+  "options": {
+   "A": "Actual quantity × (standard price − actual price)",
+   "B": "Actual price × (standard quantity − actual quantity)",
+   "C": "Standard quantity × (actual price − standard price)",
+   "D": "Standard price × (standard quantity for actual output − actual quantity used)"
+  },
+  "answer": "D",
+  "explanation": "The usage variance values the difference in quantity at the standard price, so that price effects are kept out of it."
+ },
+ {
+  "id": "ACC303-05-010",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Standard: 81 kg at ₦7 per unit. 530 units were made using 42,845 kg costing ₦308,484. What is the material price variance?",
+  "options": {
+   "A": "₦8,569 adverse",
+   "B": "₦7,974 adverse",
+   "C": "₦595 favourable",
+   "D": "₦4,284.50 adverse"
+  },
+  "answer": "A",
+  "explanation": "Price variance = 42,845 × ₦7 = ₦299,915 − ₦308,484 = ₦8,569 adverse (a higher price than standard was paid)."
+ },
+ {
+  "id": "ACC303-05-011",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Standard: 81 kg at ₦7 per unit. 530 units were made using 42,845 kg. What is the material usage variance?",
+  "options": {
+   "A": "₦595 adverse",
+   "B": "₦595 favourable",
+   "C": "₦85 favourable",
+   "D": "₦8,569 adverse"
+  },
+  "answer": "B",
+  "explanation": "Standard quantity = 530 × 81 = 42,930 kg; 85 kg less was used. 85 × ₦7 = ₦595 favourable."
+ },
+ {
+  "id": "ACC303-05-012",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Standard: 97 hours at ₦8 per unit. 530 units took 51,380 hours costing ₦400,764. What is the labour rate variance?",
+  "options": {
+   "A": "₦10,516 favourable",
+   "B": "₦10,276 adverse",
+   "C": "₦10,276 favourable",
+   "D": "₦240 favourable"
+  },
+  "answer": "C",
+  "explanation": "Rate variance = 51,380 × ₦8 = ₦411,040 − ₦400,764 = ₦10,276 favourable (a lower rate than standard was paid)."
+ },
+ {
+  "id": "ACC303-05-013",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Standard: 97 hours at ₦8 per unit. 530 units took 51,380 hours. What is the labour efficiency variance?",
+  "options": {
+   "A": "₦240 adverse",
+   "B": "₦10,276 favourable",
+   "C": "₦90 favourable",
+   "D": "₦240 favourable"
+  },
+  "answer": "D",
+  "explanation": "Standard hours = 530 × 97 = 51,410; 30 hours were saved. 30 × ₦8 = ₦240 favourable."
+ },
+ {
+  "id": "ACC303-05-014",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Standard variable overhead is ₦3 per labour hour. 51,380 hours were worked and variable overhead cost ₦156,709. What is the variable overhead expenditure variance?",
+  "options": {
+   "A": "₦2,569 adverse",
+   "B": "₦2,479 adverse",
+   "C": "₦90 favourable",
+   "D": "₦2,569 favourable"
+  },
+  "answer": "A",
+  "explanation": "Expenditure variance = 51,380 × ₦3 = ₦154,140 − ₦156,709 = ₦2,569 adverse."
+ },
+ {
+  "id": "ACC303-05-015",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Material standard: 4 kg at ₦50. Output 1,000 units; 4,200 kg bought and used for ₦197,400. What is the material price variance?",
+  "options": {
+   "A": "₦12,600 adverse",
+   "B": "₦12,600 favourable",
+   "C": "₦10,000 adverse",
+   "D": "₦2,600 favourable"
+  },
+  "answer": "B",
+  "explanation": "Price variance = 4,200 × ₦50 = ₦210,000 − ₦197,400 = ₦12,600 favourable."
+ },
+ {
+  "id": "ACC303-05-016",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Material standard: 4 kg at ₦50. Output 1,000 units; 4,200 kg used. What is the material usage variance?",
+  "options": {
+   "A": "₦10,000 favourable",
+   "B": "₦200 adverse",
+   "C": "₦10,000 adverse",
+   "D": "₦9,400 adverse"
+  },
+  "answer": "C",
+  "explanation": "Standard quantity = 1,000 × 4 = 4,000 kg. 200 kg extra × ₦50 = ₦10,000 adverse."
+ },
+ {
+  "id": "ACC303-05-017",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Labour standard: 2 hours at ₦75. Output 1,000 units took 1,950 hours costing ₦156,000. What is the labour rate variance?",
+  "options": {
+   "A": "₦9,750 favourable",
+   "B": "₦6,000 adverse",
+   "C": "₦3,750 favourable",
+   "D": "₦9,750 adverse"
+  },
+  "answer": "D",
+  "explanation": "Rate variance = 1,950 × ₦75 = ₦146,250 − ₦156,000 = ₦9,750 adverse."
+ },
+ {
+  "id": "ACC303-05-018",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Labour standard: 2 hours at ₦75. Output 1,000 units took 1,950 hours. What is the labour efficiency variance?",
+  "options": {
+   "A": "₦3,750 favourable",
+   "B": "₦3,750 adverse",
+   "C": "₦9,750 adverse",
+   "D": "₦4,000 favourable"
+  },
+  "answer": "A",
+  "explanation": "Standard hours = 2,000; 50 hours saved × ₦75 = ₦3,750 favourable."
+ },
+ {
+  "id": "ACC303-05-019",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Workers were paid for 2,100 hours but 100 hours were idle because of a machine breakdown. The standard rate is ₦60 per hour. What is the idle time variance?",
+  "options": {
+   "A": "₦6,000 favourable",
+   "B": "₦6,000 adverse",
+   "C": "₦126,000 adverse",
+   "D": "₦3,000 adverse"
+  },
+  "answer": "B",
+  "explanation": "Idle time variance = idle hours × standard rate = 100 × ₦60 = ₦6,000. It is always adverse, because the firm pays for hours that produce nothing."
+ },
+ {
+  "id": "ACC303-05-020",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Budgeted fixed overhead is ₦200,000; actual fixed overhead is ₦205,000. What is the fixed overhead expenditure variance?",
+  "options": {
+   "A": "₦5,000 favourable",
+   "B": "₦15,000 adverse",
+   "C": "₦5,000 adverse",
+   "D": "₦10,000 adverse"
+  },
+  "answer": "C",
+  "explanation": "Expenditure variance = budgeted − actual = ₦200,000 − ₦205,000 = ₦5,000 adverse."
+ },
+ {
+  "id": "ACC303-05-021",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Budgeted fixed overhead is ₦200,000 for 10,000 units (₦20 per unit). Actual output is 9,500 units. What is the fixed overhead volume variance?",
+  "options": {
+   "A": "₦10,000 favourable",
+   "B": "₦5,000 adverse",
+   "C": "₦15,000 adverse",
+   "D": "₦10,000 adverse"
+  },
+  "answer": "D",
+  "explanation": "Volume variance = absorbed (9,500 × ₦20 = ₦190,000) − budgeted ₦200,000 = ₦10,000 adverse, because output was below budget."
+ },
+ {
+  "id": "ACC303-05-022",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Fixed overhead absorbed is ₦190,000 and actual fixed overhead is ₦205,000. The fixed overhead total variance (under-absorption) is:",
+  "options": {
+   "A": "₦15,000 adverse",
+   "B": "₦15,000 favourable",
+   "C": "₦5,000 adverse",
+   "D": "₦10,000 adverse"
+  },
+  "answer": "A",
+  "explanation": "Total variance = absorbed − actual = ₦190,000 − ₦205,000 = ₦15,000 adverse, equal to the under-absorbed overhead."
+ },
+ {
+  "id": "ACC303-05-023",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Under marginal costing, which fixed overhead variance arises?",
+  "options": {
+   "A": "Volume variance only",
+   "B": "Expenditure variance only",
+   "C": "Both expenditure and volume variances",
+   "D": "Efficiency and capacity variances only"
+  },
+  "answer": "B",
+  "explanation": "Marginal costing does not absorb fixed overhead into units, so no volume variance arises; only the expenditure (spending) variance is reported."
+ },
+ {
+  "id": "ACC303-05-024",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Buying cheaper, lower-quality material is most likely to cause:",
+  "options": {
+   "A": "An adverse price variance and a favourable usage variance",
+   "B": "Favourable price and usage variances",
+   "C": "A favourable price variance and an adverse usage variance",
+   "D": "No variances at all"
+  },
+  "answer": "C",
+  "explanation": "Cheap material saves on price but often causes more waste, giving an adverse usage variance (and possibly adverse labour efficiency). This shows how variances are interdependent."
+ },
+ {
+  "id": "ACC303-05-025",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Using more highly skilled (higher-paid) workers than standard is most likely to cause:",
+  "options": {
+   "A": "A favourable rate variance and an adverse efficiency variance",
+   "B": "Favourable rate and efficiency variances",
+   "C": "An adverse material price variance",
+   "D": "An adverse labour rate variance and a favourable labour efficiency variance"
+  },
+  "answer": "D",
+  "explanation": "Skilled workers cost more per hour (adverse rate) but may work faster and waste less (favourable efficiency)."
+ },
+ {
+  "id": "ACC303-05-026",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "Which of these is a likely cause of an adverse labour efficiency variance?",
+  "options": {
+   "A": "Poor quality materials and inadequate training",
+   "B": "A wage increase agreed with the union",
+   "C": "Overtime premium paid",
+   "D": "A general rise in market wage rates"
+  },
+  "answer": "A",
+  "explanation": "Efficiency variances arise from hours used: poor materials, poor training, low motivation, poor scheduling. Wage increases and overtime premiums affect the rate variance."
+ },
+ {
+  "id": "ACC303-05-027",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "question": "The fixed overhead volume variance can be split into:",
+  "options": {
+   "A": "Price and usage variances",
+   "B": "Efficiency and capacity variances",
+   "C": "Mix and yield variances",
+   "D": "Market size and market share variances"
+  },
+  "answer": "B",
+  "explanation": "Volume efficiency = (SH − AH) × FOH rate per hour; volume capacity = (AH − budgeted hours) × FOH rate per hour."
+ },
+ {
+  "id": "ACC303-06-001",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Material mix and yield variances are appropriate when:",
+  "options": {
+   "A": "Only one material is used",
+   "B": "There is no standard cost card",
+   "C": "Materials can be combined in different proportions that are controllable",
+   "D": "Materials are bought at the standard price"
+  },
+  "answer": "C",
+  "explanation": "Mix and yield analysis splits the usage variance where several materials are blended and the proportions are changeable and controllable."
+ },
+ {
+  "id": "ACC303-06-002",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "The material mix variance is calculated as:",
+  "options": {
+   "A": "Standard price × (standard quantity for actual output − actual quantity in standard mix)",
+   "B": "Actual quantity × (standard price − actual price)",
+   "C": "Standard price × (budgeted quantity − actual quantity)",
+   "D": "Standard price × (actual total quantity in standard mix − actual quantity in actual mix)"
+  },
+  "answer": "D",
+  "explanation": "Mix = SP × (AQSM − AQAM). SP × (SQSM − AQSM) is the yield variance."
+ },
+ {
+  "id": "ACC303-06-003",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "The material yield variance is calculated as:",
+  "options": {
+   "A": "Standard price × (standard quantity for actual output − actual total quantity in standard mix)",
+   "B": "Standard price × (actual quantity in standard mix − actual quantity in actual mix)",
+   "C": "Actual price × (standard quantity − actual quantity)",
+   "D": "Standard price × (actual quantity − budgeted quantity)"
+  },
+  "answer": "A",
+  "explanation": "Yield = SP × (SQSM − AQSM): did the total input produce the expected output?"
+ },
+ {
+  "id": "ACC303-06-004",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Mix variance + yield variance equals the:",
+  "options": {
+   "A": "Material price variance",
+   "B": "Material usage variance",
+   "C": "Material total cost variance",
+   "D": "Sales volume variance"
+  },
+  "answer": "B",
+  "explanation": "Mix and yield are the two parts of the usage variance. The price variance is separate."
+ },
+ {
+  "id": "ACC303-06-005",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Standard: Flash 5 kg at ₦20 and Bang 10 kg at ₦30 per unit. 1,230 kg were used in total. What quantity of Flash would the standard mix give for this total input (AQSM)?",
+  "options": {
+   "A": "400 kg",
+   "B": "500 kg",
+   "C": "410 kg",
+   "D": "820 kg"
+  },
+  "answer": "C",
+  "explanation": "Flash is 5/15 = 1/3 of the mix, so AQSM = 1/3 × 1,230 = 410 kg. 400 kg is the standard quantity for 80 units of output (SQSM)."
+ },
+ {
+  "id": "ACC303-06-006",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Standard: Flash 5 kg at ₦20 and Bang 10 kg at ₦30. 80 units were made from 500 kg of Flash and 730 kg of Bang. What is the total material mix variance?",
+  "options": {
+   "A": "₦900 adverse",
+   "B": "₦800 adverse",
+   "C": "₦100 favourable",
+   "D": "₦900 favourable"
+  },
+  "answer": "D",
+  "explanation": "AQSM: Flash 410, Bang 820. Mix: Flash 20(410 − 500) = 1,800 A; Bang 30(820 − 730) = 2,700 F; total ₦900 F."
+ },
+ {
+  "id": "ACC303-06-007",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Using the same data (80 units from 500 kg Flash and 730 kg Bang), what is the total material yield variance?",
+  "options": {
+   "A": "₦800 adverse",
+   "B": "₦800 favourable",
+   "C": "₦900 favourable",
+   "D": "₦100 favourable"
+  },
+  "answer": "A",
+  "explanation": "SQSM: Flash 400, Bang 800. Yield: Flash 20(400 − 410) = 200 A; Bang 30(800 − 820) = 600 A; total ₦800 A."
+ },
+ {
+  "id": "ACC303-06-008",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Using the same data (80 units from 500 kg Flash and 730 kg Bang), what is the total material usage variance?",
+  "options": {
+   "A": "₦100 adverse",
+   "B": "₦100 favourable",
+   "C": "₦900 favourable",
+   "D": "₦800 adverse"
+  },
+  "answer": "B",
+  "explanation": "Usage = mix + yield = ₦900 F + ₦800 A = ₦100 F. Directly: Flash 20(400 − 500) = 2,000 A; Bang 30(800 − 730) = 2,100 F."
+ },
+ {
+  "id": "ACC303-06-009",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Standard: X 3 kg at ₦2 and Y 5 kg at ₦3.60 per unit. 500 units used 2,000 kg of X and 2,400 kg of Y. What is the total material mix variance?",
+  "options": {
+   "A": "₦560 adverse",
+   "B": "₦1,200 adverse",
+   "C": "₦560 favourable",
+   "D": "₦640 adverse"
+  },
+  "answer": "C",
+  "explanation": "AQSM of 4,400 kg in 3:5 = X 1,650, Y 2,750. Mix: X 2(1,650 − 2,000) = 700 A; Y 3.60(2,750 − 2,400) = 1,260 F; total ₦560 F."
+ },
+ {
+  "id": "ACC303-06-010",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Using the same data (X 3 kg at ₦2, Y 5 kg at ₦3.60; 500 units from 2,000 kg X and 2,400 kg Y), what is the total material yield variance?",
+  "options": {
+   "A": "₦1,200 favourable",
+   "B": "₦560 favourable",
+   "C": "₦640 adverse",
+   "D": "₦1,200 adverse"
+  },
+  "answer": "D",
+  "explanation": "SQSM: X 1,500, Y 2,500. Yield: X 2(1,500 − 1,650) = 300 A; Y 3.60(2,500 − 2,750) = 900 A; total ₦1,200 A."
+ },
+ {
+  "id": "ACC303-06-011",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "A favourable material mix variance combined with an adverse yield variance usually means:",
+  "options": {
+   "A": "More of the cheaper material was used, which reduced the output obtained",
+   "B": "More of the expensive material was used and output rose",
+   "C": "Prices paid were below standard",
+   "D": "Labour worked faster than standard"
+  },
+  "answer": "A",
+  "explanation": "Using relatively more cheap material makes the mix cheaper (favourable) but often lowers the yield (adverse). Managers must judge them together."
+ },
+ {
+  "id": "ACC303-06-012",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "The sales price variance is calculated as:",
+  "options": {
+   "A": "Budgeted quantity × (actual price − standard price)",
+   "B": "Actual quantity sold × (actual price − standard price)",
+   "C": "Standard price × (actual quantity − budgeted quantity)",
+   "D": "Standard margin × (actual quantity − budgeted quantity)"
+  },
+  "answer": "B",
+  "explanation": "The sales price variance values the price difference on the units actually sold."
+ },
+ {
+  "id": "ACC303-06-013",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Under marginal costing, the sales volume variance is valued at:",
+  "options": {
+   "A": "Standard selling price per unit",
+   "B": "Standard profit per unit after fixed costs",
+   "C": "Standard contribution per unit",
+   "D": "Actual contribution per unit"
+  },
+  "answer": "C",
+  "explanation": "Under marginal costing the volume variance uses standard contribution; under absorption costing it uses standard profit. Using selling price would double-count the cost of extra units."
+ },
+ {
+  "id": "ACC303-06-014",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Budget: X 200 units (standard margin ₦5), Y 300 units (₦6). Actual sales: X 180, Y 310. What is the total sales volume variance?",
+  "options": {
+   "A": "₦40 favourable",
+   "B": "₦16 favourable",
+   "C": "₦56 adverse",
+   "D": "₦40 adverse"
+  },
+  "answer": "D",
+  "explanation": "X: (180 − 200) × 5 = 100 A; Y: (310 − 300) × 6 = 60 F; total ₦40 A."
+ },
+ {
+  "id": "ACC303-06-015",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Budget: X 200 units (margin ₦5), Y 300 units (₦6). Actual sales: X 180, Y 310. What is the total sales mix variance?",
+  "options": {
+   "A": "₦16 favourable",
+   "B": "₦16 adverse",
+   "C": "₦40 adverse",
+   "D": "₦56 adverse"
+  },
+  "answer": "A",
+  "explanation": "AQSM (490 in 2:3) = X 196, Y 294. Mix: X (180 − 196) × 5 = 80 A; Y (310 − 294) × 6 = 96 F; total ₦16 F."
+ },
+ {
+  "id": "ACC303-06-016",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Budget: X 200 units (margin ₦5), Y 300 units (₦6). Actual sales: X 180, Y 310. What is the total sales quantity (yield) variance?",
+  "options": {
+   "A": "₦56 favourable",
+   "B": "₦56 adverse",
+   "C": "₦16 favourable",
+   "D": "₦40 adverse"
+  },
+  "answer": "B",
+  "explanation": "Quantity: X (196 − 200) × 5 = 20 A; Y (294 − 300) × 6 = 36 A; total ₦56 A. Check: 16 F + 56 A = 40 A (volume)."
+ },
+ {
+  "id": "ACC303-06-017",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "A budgeted market of 110,000 units grew to 120,000. The budgeted share was 20% and profit is ₦50 per unit. What is the market size variance?",
+  "options": {
+   "A": "₦100,000 adverse",
+   "B": "₦120,000 adverse",
+   "C": "₦100,000 favourable",
+   "D": "₦20,000 adverse"
+  },
+  "answer": "C",
+  "explanation": "Market size = (120,000 − 110,000) × 20% × ₦50 = ₦100,000 F. The bigger market would have brought more sales at the budgeted share."
+ },
+ {
+  "id": "ACC303-06-018",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "The actual market was 120,000 units, but the firm's share fell from a budgeted 20% to 18%. Profit is ₦50 per unit. What is the market share variance?",
+  "options": {
+   "A": "₦120,000 favourable",
+   "B": "₦100,000 favourable",
+   "C": "₦110,000 adverse",
+   "D": "₦120,000 adverse"
+  },
+  "answer": "D",
+  "explanation": "Market share = (18% − 20%) × 120,000 × ₦50 = 2,400 units × ₦50 = ₦120,000 A."
+ },
+ {
+  "id": "ACC303-06-019",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Which sales variance is usually regarded as outside the control of the sales manager?",
+  "options": {
+   "A": "Market size variance",
+   "B": "Market share variance",
+   "C": "Sales mix variance",
+   "D": "Sales price variance"
+  },
+  "answer": "A",
+  "explanation": "A change in the whole market's size (e.g. an economic downturn) is not the manager's fault. Losing share to competitors is regarded as controllable."
+ },
+ {
+  "id": "ACC303-06-020",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "The sales quantity variance can be split into:",
+  "options": {
+   "A": "Price and volume variances",
+   "B": "Market size and market share variances",
+   "C": "Mix and yield variances",
+   "D": "Efficiency and capacity variances"
+  },
+  "answer": "B",
+  "explanation": "Sales volume = mix + quantity, and quantity = market size + market share."
+ },
+ {
+  "id": "ACC303-06-021",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "A company's budgeted contribution is ₦47,520,000 on 180,000 units. What is the standard weighted average contribution per unit?",
+  "options": {
+   "A": "₦47.52",
+   "B": "₦26.40",
+   "C": "₦264",
+   "D": "₦2,640"
+  },
+  "answer": "C",
+  "explanation": "Weighted average contribution = total budgeted contribution ÷ total budgeted units = 47,520,000 ÷ 180,000 = ₦264."
+ },
+ {
+  "id": "ACC303-06-022",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "question": "Product Kaa has a standard price of ₦680 and actual sales of 38,000 units, sold at 5% below standard. What is its sales price variance?",
+  "options": {
+   "A": "₦1,292,000 favourable",
+   "B": "₦1,530,000 adverse",
+   "C": "₦646,000 adverse",
+   "D": "₦1,292,000 adverse"
+  },
+  "answer": "D",
+  "explanation": "Actual price = 95% × 680 = ₦646, so ₦34 below standard. Price variance = 38,000 × ₦34 = ₦1,292,000 adverse."
+ },
+ {
+  "id": "ACC303-07-001",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Under marginal costing, fixed production costs are treated as:",
+  "options": {
+   "A": "Period costs, written off in full against contribution",
+   "B": "Product costs included in inventory",
+   "C": "Variable costs",
+   "D": "Capital expenditure"
+  },
+  "answer": "A",
+  "explanation": "Marginal costing charges only variable costs to units; fixed costs are written off in the period incurred. Absorption costing includes fixed production overhead in product cost."
+ },
+ {
+  "id": "ACC303-07-002",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Contribution is:",
+  "options": {
+   "A": "Sales revenue minus total costs",
+   "B": "Sales revenue minus variable costs",
+   "C": "Sales revenue minus fixed costs",
+   "D": "Gross profit minus selling costs"
+  },
+  "answer": "B",
+  "explanation": "Contribution = sales − variable costs; it contributes first to fixed costs and then to profit. Sales minus total costs is profit."
+ },
+ {
+  "id": "ACC303-07-003",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Under marginal costing, closing inventory is valued at:",
+  "options": {
+   "A": "Full production cost",
+   "B": "Selling price",
+   "C": "Variable production cost",
+   "D": "Replacement cost"
+  },
+  "answer": "C",
+  "explanation": "Marginal costing values inventory at variable (marginal) production cost. Absorption costing includes a share of fixed production overhead."
+ },
+ {
+  "id": "ACC303-07-004",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "When production exceeds sales (inventory rises), absorption costing profit compared with marginal costing profit is:",
+  "options": {
+   "A": "Lower",
+   "B": "The same",
+   "C": "Always zero",
+   "D": "Higher"
+  },
+  "answer": "D",
+  "explanation": "Some fixed production overhead is carried forward in closing inventory under absorption costing, so its profit is higher when inventory rises."
+ },
+ {
+  "id": "ACC303-07-005",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Fixed production overhead is ₦5 per unit. 10,000 units are produced and 8,000 sold, with no opening inventory. By how much does absorption costing profit exceed marginal costing profit?",
+  "options": {
+   "A": "₦10,000",
+   "B": "₦40,000",
+   "C": "₦50,000",
+   "D": "₦0"
+  },
+  "answer": "A",
+  "explanation": "Difference = increase in inventory (2,000 units) × ₦5 = ₦10,000, the fixed overhead carried forward in closing inventory."
+ },
+ {
+  "id": "ACC303-07-006",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "If production equals sales and there is no opening or closing inventory, marginal and absorption costing profits are:",
+  "options": {
+   "A": "Different by the fixed overhead per unit",
+   "B": "Equal",
+   "C": "Different by total fixed costs",
+   "D": "Impossible to compare"
+  },
+  "answer": "B",
+  "explanation": "The profit difference comes only from fixed overhead in inventory changes. With no inventory change, both methods give the same profit."
+ },
+ {
+  "id": "ACC303-07-007",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Which is NOT a feature of marginal costing?",
+  "options": {
+   "A": "Costs are split into fixed and variable elements",
+   "B": "Inventory is valued at variable cost",
+   "C": "Fixed production overhead is absorbed into product cost",
+   "D": "Profitability is judged by contribution"
+  },
+  "answer": "C",
+  "explanation": "Absorbing fixed production overhead into units is a feature of absorption costing. The other three are features of marginal costing."
+ },
+ {
+  "id": "ACC303-07-008",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Selling price is ₦50, variable cost ₦30 and fixed costs ₦400,000. What is the break-even point in units?",
+  "options": {
+   "A": "8,000 units",
+   "B": "13,333 units",
+   "C": "5,000 units",
+   "D": "20,000 units"
+  },
+  "answer": "D",
+  "explanation": "Break-even = fixed costs ÷ contribution per unit = ₦400,000 ÷ ₦20 = 20,000 units."
+ },
+ {
+  "id": "ACC303-07-009",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Selling price is ₦50, variable cost ₦30 and fixed costs ₦400,000. What is the C/S ratio?",
+  "options": {
+   "A": "40%",
+   "B": "60%",
+   "C": "20%",
+   "D": "66.67%"
+  },
+  "answer": "A",
+  "explanation": "C/S ratio = contribution ÷ sales = (50 − 30) ÷ 50 = 40%. 60% is the variable cost ratio."
+ },
+ {
+  "id": "ACC303-07-010",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Selling price is ₦50, variable cost ₦30 and fixed costs ₦400,000. What is break-even sales revenue?",
+  "options": {
+   "A": "₦666,666.67",
+   "B": "₦1,000,000",
+   "C": "₦160,000",
+   "D": "₦560,000"
+  },
+  "answer": "B",
+  "explanation": "Break-even revenue = fixed costs ÷ C/S ratio = ₦400,000 ÷ 0.4 = ₦1,000,000, i.e. 20,000 units × ₦50."
+ },
+ {
+  "id": "ACC303-07-011",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Budgeted sales are 25,000 units and break-even is 20,000 units. What is the margin of safety as a percentage of budgeted sales?",
+  "options": {
+   "A": "25%",
+   "B": "80%",
+   "C": "20%",
+   "D": "5%"
+  },
+  "answer": "C",
+  "explanation": "Margin of safety = 25,000 − 20,000 = 5,000 units; 5,000 ÷ 25,000 = 20%. Dividing by break-even (5,000 ÷ 20,000) gives 25%, the common error."
+ },
+ {
+  "id": "ACC303-07-012",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Contribution is ₦20 per unit and fixed costs are ₦400,000. How many units must be sold for a profit of ₦100,000?",
+  "options": {
+   "A": "20,000 units",
+   "B": "5,000 units",
+   "C": "30,000 units",
+   "D": "25,000 units"
+  },
+  "answer": "D",
+  "explanation": "Required units = (fixed costs + target profit) ÷ contribution per unit = (400,000 + 100,000) ÷ 20 = 25,000."
+ },
+ {
+  "id": "ACC303-07-013",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "A product sells for ₦350 with variable costs of ₦230 and fixed costs of ₦5,100,000. What is the break-even point in units?",
+  "options": {
+   "A": "42,500 units",
+   "B": "22,174 units",
+   "C": "14,571 units",
+   "D": "60,000 units"
+  },
+  "answer": "A",
+  "explanation": "Contribution = 350 − 230 = ₦120. Break-even = 5,100,000 ÷ 120 = 42,500 units."
+ },
+ {
+  "id": "ACC303-07-014",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "A firm wants a profit after tax of ₦1,500,000 and the tax rate is 40%. What profit before tax must it plan for?",
+  "options": {
+   "A": "₦2,100,000",
+   "B": "₦2,500,000",
+   "C": "₦900,000",
+   "D": "₦3,750,000"
+  },
+  "answer": "B",
+  "explanation": "Profit before tax = profit after tax ÷ (1 − tax rate) = 1,500,000 ÷ 0.6 = ₦2,500,000. Adding 40% (₦2,100,000) is wrong because tax is charged on the before-tax figure."
+ },
+ {
+  "id": "ACC303-07-015",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "At the break-even point:",
+  "options": {
+   "A": "Total contribution equals total variable costs",
+   "B": "Sales equal fixed costs",
+   "C": "Total contribution equals total fixed costs",
+   "D": "Profit equals contribution"
+  },
+  "answer": "C",
+  "explanation": "Profit = contribution − fixed costs, so profit is zero when contribution equals fixed costs."
+ },
+ {
+  "id": "ACC303-07-016",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "On a profit-volume (P/V) chart, the line crosses the vertical axis at:",
+  "options": {
+   "A": "Zero",
+   "B": "The break-even point",
+   "C": "Total sales revenue",
+   "D": "A loss equal to total fixed costs"
+  },
+  "answer": "D",
+  "explanation": "At zero activity there is no contribution, so the loss equals fixed costs. The line crosses the horizontal axis at break-even."
+ },
+ {
+  "id": "ACC303-07-017",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "The slope of the line on a profit-volume chart represents the:",
+  "options": {
+   "A": "Contribution per unit (or C/S ratio)",
+   "B": "Fixed cost per unit",
+   "C": "Selling price per unit",
+   "D": "Margin of safety"
+  },
+  "answer": "A",
+  "explanation": "Each extra unit sold adds its contribution to profit, so the slope of the P/V line is the contribution per unit (or C/S ratio if sales value is used)."
+ },
+ {
+  "id": "ACC303-07-018",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "In a contribution chart (as opposed to a traditional break-even chart), the line drawn from the origin is the:",
+  "options": {
+   "A": "Fixed cost line",
+   "B": "Variable cost line",
+   "C": "Profit line",
+   "D": "Margin of safety line"
+  },
+  "answer": "B",
+  "explanation": "A contribution chart draws variable cost from the origin with fixed cost on top, so contribution is shown directly between the sales and variable cost lines."
+ },
+ {
+  "id": "ACC303-07-019",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Which is an assumption of CVP analysis?",
+  "options": {
+   "A": "Inventory levels change significantly each period",
+   "B": "Fixed costs rise with every unit produced",
+   "C": "Selling price and variable cost per unit are constant",
+   "D": "The sales mix changes constantly"
+  },
+  "answer": "C",
+  "explanation": "CVP assumes constant price and unit variable cost, constant fixed costs in the relevant range, production equal to sales and a constant sales mix."
+ },
+ {
+  "id": "ACC303-07-020",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Which is a limitation of CVP analysis?",
+  "options": {
+   "A": "It shows the break-even point",
+   "B": "It calculates the margin of safety",
+   "C": "It helps profit planning",
+   "D": "In reality, cost and revenue lines are rarely straight because of discounts and learning effects"
+  },
+  "answer": "D",
+  "explanation": "CVP assumes linear relationships, which real costs and revenues may not follow. The other options are uses of CVP."
+ },
+ {
+  "id": "ACC303-07-021",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Products A (5,000 units, contribution ₦2 each) and B (10,000 units, ₦8 each) share fixed costs of ₦54,000. What is the weighted average contribution per unit?",
+  "options": {
+   "A": "₦6",
+   "B": "₦5",
+   "C": "₦10",
+   "D": "₦3.60"
+  },
+  "answer": "A",
+  "explanation": "Total contribution = 10,000 + 80,000 = ₦90,000 over 15,000 units = ₦6. The simple average of ₦2 and ₦8 (₦5) ignores the sales mix."
+ },
+ {
+  "id": "ACC303-07-022",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Products A (5,000 units, contribution ₦2) and B (10,000 units, ₦8) share fixed costs of ₦54,000. How many units of A are sold at break-even, if the mix is constant?",
+  "options": {
+   "A": "6,000 units",
+   "B": "3,000 units",
+   "C": "9,000 units",
+   "D": "4,500 units"
+  },
+  "answer": "B",
+  "explanation": "Break-even = 54,000 ÷ 6 = 9,000 units in total; A is one-third of the mix, so 3,000 units (B 6,000)."
+ },
+ {
+  "id": "ACC303-07-023",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Total contribution is ₦90,000 on sales of ₦200,000 and fixed costs are ₦54,000. What is break-even sales revenue?",
+  "options": {
+   "A": "₦90,000",
+   "B": "₦144,000",
+   "C": "₦120,000",
+   "D": "₦108,000"
+  },
+  "answer": "C",
+  "explanation": "Weighted C/S ratio = 90,000 ÷ 200,000 = 0.45. Break-even revenue = 54,000 ÷ 0.45 = ₦120,000."
+ },
+ {
+  "id": "ACC303-07-024",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "If a firm's sales mix shifts towards the product with the lower contribution per unit, the break-even point will:",
+  "options": {
+   "A": "Fall",
+   "B": "Stay the same",
+   "C": "Become zero",
+   "D": "Rise"
+  },
+  "answer": "D",
+  "explanation": "A lower weighted average contribution means more units are needed to cover the same fixed costs, so break-even rises."
+ },
+ {
+  "id": "ACC303-07-025",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "A company has net sales of ₦300,000 from 50,000 units and variable cost of ₦2 per unit. What is the contribution margin ratio?",
+  "options": {
+   "A": "66.67%",
+   "B": "33.33%",
+   "C": "40%",
+   "D": "50%"
+  },
+  "answer": "A",
+  "explanation": "Price = 300,000 ÷ 50,000 = ₦6; contribution = ₦4 per unit; ratio = 4 ÷ 6 = 66.67%."
+ },
+ {
+  "id": "ACC303-07-026",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "question": "Which statement about the margin of safety is correct?",
+  "options": {
+   "A": "It is the same as the break-even point",
+   "B": "It shows how far sales can fall before the firm makes a loss",
+   "C": "It equals fixed costs divided by contribution",
+   "D": "A low margin of safety means low risk"
+  },
+  "answer": "B",
+  "explanation": "Margin of safety = budgeted sales − break-even sales; the larger it is, the safer the firm. A low margin of safety means high risk."
+ },
+ {
+  "id": "ACC303-08-001",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "Relevant costs for decision making are:",
+  "options": {
+   "A": "All costs recorded in the accounts",
+   "B": "Past costs that have already been paid",
+   "C": "Future, incremental cash flows arising as a direct result of the decision",
+   "D": "Apportioned general overheads"
+  },
+  "answer": "C",
+  "explanation": "Relevant costs are future, cash, incremental, avoidable, differential and opportunity costs. Past (sunk) costs and apportioned overheads are irrelevant."
+ },
+ {
+  "id": "ACC303-08-002",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "A cost that has already been incurred and cannot be changed by any future decision is a:",
+  "options": {
+   "A": "Opportunity cost",
+   "B": "Incremental cost",
+   "C": "Avoidable cost",
+   "D": "Sunk cost"
+  },
+  "answer": "D",
+  "explanation": "A sunk cost is a past cost and is irrelevant to decisions. Opportunity, incremental and avoidable costs are relevant."
+ },
+ {
+  "id": "ACC303-08-003",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "The benefit given up by choosing one option instead of the next best alternative is the:",
+  "options": {
+   "A": "Opportunity cost",
+   "B": "Sunk cost",
+   "C": "Committed cost",
+   "D": "Notional cost"
+  },
+  "answer": "A",
+  "explanation": "Opportunity cost is the value of the best alternative forgone; it is relevant to decisions even though it may not appear in the accounts."
+ },
+ {
+  "id": "ACC303-08-004",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "Three options give profits of ₦80, ₦100 and ₦70; only one can be chosen. If the ₦100 option is chosen, what is its opportunity cost?",
+  "options": {
+   "A": "₦70",
+   "B": "₦80",
+   "C": "₦150",
+   "D": "₦20"
+  },
+  "answer": "B",
+  "explanation": "Opportunity cost is the benefit of the next best alternative forgone, here ₦80. ₦20 is the differential amount between the two best options."
+ },
+ {
+  "id": "ACC303-08-005",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "Which of the following is irrelevant to a decision?",
+  "options": {
+   "A": "Extra material that must be bought",
+   "B": "Overtime pay needed to complete the order",
+   "C": "Depreciation on an existing machine",
+   "D": "Contribution lost on displaced sales"
+  },
+  "answer": "C",
+  "explanation": "Depreciation is a non-cash allocation of a past cost. Extra materials, overtime and lost contribution are future incremental cash effects."
+ },
+ {
+  "id": "ACC303-08-006",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "Material that is used regularly in production is held in inventory. Its relevant cost for a special job is its:",
+  "options": {
+   "A": "Original purchase cost",
+   "B": "Scrap value",
+   "C": "Book value",
+   "D": "Current replacement cost"
+  },
+  "answer": "D",
+  "explanation": "Using it means it must be replaced, so the relevant cost is the replacement price. Original or book cost is sunk."
+ },
+ {
+  "id": "ACC303-08-007",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "Obsolete material in inventory cost ₦2,000, has no other use and can be sold for scrap for ₦300. What is its relevant cost if used on a special job?",
+  "options": {
+   "A": "₦300",
+   "B": "₦2,000",
+   "C": "₦0",
+   "D": "₦2,300"
+  },
+  "answer": "A",
+  "explanation": "The ₦2,000 is sunk. Using the material means giving up the ₦300 scrap proceeds, so the relevant cost is ₦300. If it had no scrap value it would be nil."
+ },
+ {
+  "id": "ACC303-08-008",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "Material not used regularly is in inventory. It could be sold for ₦1,200 or used in another job to save buying material costing ₦1,500. Its relevant cost for a new job is:",
+  "options": {
+   "A": "₦1,200",
+   "B": "₦1,500",
+   "C": "₦2,700",
+   "D": "Its book value"
+  },
+  "answer": "B",
+  "explanation": "For material that will not be replaced, the relevant cost is the higher of its resale value and the value of its next best use: here ₦1,500."
+ },
+ {
+  "id": "ACC303-08-009",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "A job needs 1,000 units of material C. 700 units are in inventory (book value ₦3, realisable value ₦2.50, no other use) and the rest must be bought at ₦4. What is the relevant cost?",
+  "options": {
+   "A": "₦4,000",
+   "B": "₦3,300",
+   "C": "₦2,950",
+   "D": "₦2,500"
+  },
+  "answer": "C",
+  "explanation": "The 700 units in stock cost their lost resale value: 700 × ₦2.50 = ₦1,750. The other 300 must be bought: 300 × ₦4 = ₦1,200. Total ₦2,950."
+ },
+ {
+  "id": "ACC303-08-010",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "Labour is paid ₦6 an hour and is currently idle (spare capacity) with wages paid anyway. What is the relevant cost of using it on a new job?",
+  "options": {
+   "A": "₦6 per hour",
+   "B": "₦12 per hour",
+   "C": "The overtime rate",
+   "D": "Nil"
+  },
+  "answer": "D",
+  "explanation": "Idle labour is paid whether or not the job is taken, so using it costs nothing extra."
+ },
+ {
+  "id": "ACC303-08-011",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "Labour earning ₦6 an hour is scarce and would have to be diverted from a product earning ₦22 contribution per 5 hours. What is the relevant cost per hour?",
+  "options": {
+   "A": "₦10.40",
+   "B": "₦6.00",
+   "C": "₦4.40",
+   "D": "₦28.00"
+  },
+  "answer": "A",
+  "explanation": "Relevant cost of scarce labour = wage + contribution lost per hour = 6 + (22 ÷ 5 = 4.40) = ₦10.40."
+ },
+ {
+  "id": "ACC303-08-012",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "A component costs ₦74 materials, ₦90 labour, ₦21 variable overhead and ₦30 general fixed overhead to make. A supplier offers it at ₦200. Which is correct?",
+  "options": {
+   "A": "Buy it, because the full cost of making is ₦215",
+   "B": "Make it, because the relevant cost of making is ₦185",
+   "C": "Buy it, because ₦200 is below ₦215",
+   "D": "It makes no difference"
+  },
+  "answer": "B",
+  "explanation": "The ₦30 fixed overhead continues whether or not the component is bought, so it is irrelevant. Relevant cost of making = 74 + 90 + 21 = ₦185, less than ₦200."
+ },
+ {
+  "id": "ACC303-08-013",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "In the same make-or-buy case (relevant making cost ₦185, supplier price ₦200), buying would also save ₦50 per unit of directly attributable fixed cost. What should the firm do?",
+  "options": {
+   "A": "Make, because ₦185 is below ₦200",
+   "B": "Make, because fixed costs are always irrelevant",
+   "C": "Buy, because the relevant cost of making becomes ₦235",
+   "D": "Buy, because ₦200 is below ₦215"
+  },
+  "answer": "C",
+  "explanation": "Specific fixed costs that would be saved are relevant: 185 + 50 = ₦235 > ₦200, so buying saves ₦35 a unit."
+ },
+ {
+  "id": "ACC303-08-014",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "Which is a qualitative factor in a make-or-buy decision?",
+  "options": {
+   "A": "Variable cost of making",
+   "B": "Purchase price",
+   "C": "Specific fixed costs saved",
+   "D": "Reliability of the supplier"
+  },
+  "answer": "D",
+  "explanation": "Reliability, quality, trade secrets, future prices and the effect on the workforce are non-financial factors. The other options are quantitative relevant costs."
+ },
+ {
+  "id": "ACC303-08-015",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "With spare capacity, a special order should be accepted on financial grounds if the price:",
+  "options": {
+   "A": "Exceeds the variable (incremental) cost per unit",
+   "B": "Exceeds the full cost per unit including fixed overheads",
+   "C": "Equals the normal selling price",
+   "D": "Covers fixed costs only"
+  },
+  "answer": "A",
+  "explanation": "With spare capacity fixed costs do not change, so any price above incremental cost adds contribution and profit."
+ },
+ {
+  "id": "ACC303-08-016",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "A firm with no spare capacity is offered a special order. Besides the order's variable costs, what must be counted as a relevant cost?",
+  "options": {
+   "A": "The general fixed overheads",
+   "B": "Contribution lost on normal sales that would be displaced",
+   "C": "Depreciation of the factory",
+   "D": "The original cost of materials in stock"
+  },
+  "answer": "B",
+  "explanation": "Without spare capacity, accepting the order means giving up some normal sales, so their lost contribution is an opportunity cost."
+ },
+ {
+  "id": "ACC303-08-017",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "A department shows a loss of ₦20,000 after being charged ₦50,000 of apportioned general overheads that would continue if it closed. Its contribution is ₦30,000. Should it be closed?",
+  "options": {
+   "A": "Yes; it makes a loss of ₦20,000",
+   "B": "Yes; closing would save ₦50,000",
+   "C": "No; closing would reduce total profit by ₦30,000",
+   "D": "It makes no difference"
+  },
+  "answer": "C",
+  "explanation": "Only avoidable costs are relevant. Closing loses ₦30,000 of contribution and saves none of the ₦50,000 general overheads, so profit would fall by ₦30,000."
+ },
+ {
+  "id": "ACC303-08-018",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "A joint product can be sold at split-off for ₦10 per kg or processed further for ₦4 per kg and sold for ₦13 per kg. What should be done?",
+  "options": {
+   "A": "Process further, because ₦13 is higher than ₦10",
+   "B": "Process further, because joint costs are recovered",
+   "C": "It makes no difference",
+   "D": "Sell at split-off, because further processing adds ₦3 revenue but costs ₦4"
+  },
+  "answer": "D",
+  "explanation": "Process further only if extra revenue (₦3) exceeds extra cost (₦4). Joint costs before split-off are irrelevant."
+ },
+ {
+  "id": "ACC303-08-019",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "A machine bought 3 years ago for ₦1,800,000 can be sold now for ₦750,000, but it will lose 15% of that value if used for a special order. What is the relevant cost of using it?",
+  "options": {
+   "A": "₦112,500",
+   "B": "₦270,000",
+   "C": "₦750,000",
+   "D": "₦1,800,000"
+  },
+  "answer": "A",
+  "explanation": "Original cost and depreciation are sunk. The relevant cost is the fall in resale value caused by the order: 15% × ₦750,000 = ₦112,500."
+ },
+ {
+  "id": "ACC303-08-020",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "A supervisor on a fixed monthly salary of ₦80,000 will spend 25% of his time on a special order, with no extra pay and no other work lost. What is the relevant cost?",
+  "options": {
+   "A": "₦20,000",
+   "B": "Nil",
+   "C": "₦80,000",
+   "D": "₦60,000"
+  },
+  "answer": "B",
+  "explanation": "The salary is paid whether or not the order is taken, and no other work is lost, so there is no incremental cost."
+ },
+ {
+  "id": "ACC303-08-021",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "question": "A specific (directly attributable) fixed cost that arises only if a decision is taken is:",
+  "options": {
+   "A": "Always irrelevant because it is fixed",
+   "B": "A sunk cost",
+   "C": "Relevant to the decision",
+   "D": "A notional cost"
+  },
+  "answer": "C",
+  "explanation": "Fixed costs are usually irrelevant, but a fixed cost incurred only because of the decision is incremental and therefore relevant."
+ },
+ {
+  "id": "ACC303-09-001",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "When only one resource is scarce, products should be ranked by:",
+  "options": {
+   "A": "Contribution per unit",
+   "B": "Selling price per unit",
+   "C": "Profit per unit after fixed costs",
+   "D": "Contribution per unit of the scarce resource"
+  },
+  "answer": "D",
+  "explanation": "With one limiting factor, the aim is to earn the most from each unit of the scarce resource, so rank by contribution per unit of that resource."
+ },
+ {
+  "id": "ACC303-09-002",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "P earns ₦40 contribution using 2 labour hours; Q earns ₦50 using 4 hours. Labour is the limiting factor. Which product ranks first?",
+  "options": {
+   "A": "P, at ₦20 per labour hour",
+   "B": "Q, at ₦50 per unit",
+   "C": "Q, at ₦12.50 per labour hour",
+   "D": "P, at ₦40 per unit"
+  },
+  "answer": "A",
+  "explanation": "Contribution per hour: P = 40 ÷ 2 = ₦20; Q = 50 ÷ 4 = ₦12.50. P ranks first even though Q earns more per unit."
+ },
+ {
+  "id": "ACC303-09-003",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "Using the same data (P ₦20 per hour, demand 1,000 units; Q ₦12.50 per hour, demand 800 units; 4,000 hours available), what is the optimal plan?",
+  "options": {
+   "A": "800 Q and 0 P",
+   "B": "1,000 P and 500 Q",
+   "C": "1,000 P and 800 Q",
+   "D": "500 P and 800 Q"
+  },
+  "answer": "B",
+  "explanation": "P first: 1,000 units use 2,000 hours. The remaining 2,000 hours make 500 Q (4 hours each). Contribution = 40,000 + 25,000 = ₦65,000."
+ },
+ {
+  "id": "ACC303-09-004",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "Which is an assumption of limiting-factor analysis?",
+  "options": {
+   "A": "All resources are unlimited",
+   "B": "Contribution per unit varies with volume",
+   "C": "Only one resource is scarce",
+   "D": "Fixed costs change with the product mix"
+  },
+  "answer": "C",
+  "explanation": "Ranking by contribution per scarce unit assumes a single constraint, constant contribution per unit and fixed costs unaffected by the mix."
+ },
+ {
+  "id": "ACC303-09-005",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "Linear programming is used to find the optimal plan when there are:",
+  "options": {
+   "A": "No scarce resources",
+   "B": "Only one scarce resource",
+   "C": "No fixed costs",
+   "D": "Two or more scarce resources"
+  },
+  "answer": "D",
+  "explanation": "With one constraint, ranking is enough; with two or more, LP finds the optimal mix."
+ },
+ {
+  "id": "ACC303-09-006",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "In a linear programming model, the expression \"Maximise C = 25x + 30y\" is the:",
+  "options": {
+   "A": "Objective function",
+   "B": "Constraint",
+   "C": "Non-negativity condition",
+   "D": "Feasible region"
+  },
+  "answer": "A",
+  "explanation": "The objective function states what is to be maximised or minimised. Constraints limit the resources."
+ },
+ {
+  "id": "ACC303-09-007",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "The condition x ≥ 0, y ≥ 0 in a linear programming model is the:",
+  "options": {
+   "A": "Objective function",
+   "B": "Non-negativity constraint",
+   "C": "Iso-contribution line",
+   "D": "Shadow price"
+  },
+  "answer": "B",
+  "explanation": "It states that negative production is impossible; the worst is zero."
+ },
+ {
+  "id": "ACC303-09-008",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "Production time per unit is 150 minutes for X and 120 for Y, with 240 hours available. Which constraint is correct?",
+  "options": {
+   "A": "150x + 120y ≥ 14,400",
+   "B": "150x + 120y ≤ 240",
+   "C": "150x + 120y ≤ 14,400",
+   "D": "x + y ≤ 240"
+  },
+  "answer": "C",
+  "explanation": "Convert hours to minutes: 240 × 60 = 14,400 minutes. Resources available set an upper limit, so the sign is ≤."
+ },
+ {
+  "id": "ACC303-09-009",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "A constraint reading \"at least 4,800 kg of nitrogen\" is written with the sign:",
+  "options": {
+   "A": "≤",
+   "B": "=",
+   "C": "<",
+   "D": "≥"
+  },
+  "answer": "D",
+  "explanation": "\"At least\" and \"minimum\" give ≥; \"available\", \"at most\" and \"not more than\" give ≤."
+ },
+ {
+  "id": "ACC303-09-010",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "In the graphical method, the area satisfying all the constraints is the:",
+  "options": {
+   "A": "Feasible region",
+   "B": "Objective function",
+   "C": "Slack",
+   "D": "Shadow price"
+  },
+  "answer": "A",
+  "explanation": "The feasible region contains every combination that satisfies all constraints; the optimum lies at one of its corner points."
+ },
+ {
+  "id": "ACC303-09-011",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "Maximise 25x + 30y. Which corner point of the feasible region gives the highest contribution: (40, 60), (60, 45) or (80, 20)?",
+  "options": {
+   "A": "(40, 60), giving ₦2,800",
+   "B": "(60, 45), giving ₦2,850",
+   "C": "(80, 20), giving ₦2,600",
+   "D": "(40, 60), giving ₦2,850"
+  },
+  "answer": "B",
+  "explanation": "C(40, 60) = 1,000 + 1,800 = 2,800; C(60, 45) = 1,500 + 1,350 = 2,850; C(80, 20) = 2,000 + 600 = 2,600. The optimum is (60, 45)."
+ },
+ {
+  "id": "ACC303-09-012",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "Solve 150x + 120y = 14,400 and 30x + 40y = 3,600 together. What are x and y?",
+  "options": {
+   "A": "x = 45, y = 60",
+   "B": "x = 80, y = 20",
+   "C": "x = 60, y = 45",
+   "D": "x = 40, y = 60"
+  },
+  "answer": "C",
+  "explanation": "Multiply the second equation by 3: 90x + 120y = 10,800. Subtract from the first: 60x = 3,600, so x = 60; then 40y = 3,600 − 1,800, so y = 45."
+ },
+ {
+  "id": "ACC303-09-013",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "A shadow price is:",
+  "options": {
+   "A": "The market price of a resource",
+   "B": "The cost of a resource with slack",
+   "C": "The selling price of a product",
+   "D": "The extra contribution from one more unit of a scarce (binding) resource"
+  },
+  "answer": "D",
+  "explanation": "The shadow (dual) price is the maximum premium worth paying for one more unit of a binding resource. Resources with slack have a shadow price of zero."
+ },
+ {
+  "id": "ACC303-09-014",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "A resource that is not fully used at the optimal solution has a shadow price of:",
+  "options": {
+   "A": "Zero",
+   "B": "Its market price",
+   "C": "Its standard cost",
+   "D": "Infinity"
+  },
+  "answer": "A",
+  "explanation": "An extra unit of a resource that is already in surplus adds nothing to contribution, so its shadow price is zero."
+ },
+ {
+  "id": "ACC303-09-015",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "Extra assembly hours cost a premium of ₦20 per hour, and the shadow price of an assembly hour is ₦37.50. Should extra hours be bought?",
+  "options": {
+   "A": "No, because ₦20 is a cost",
+   "B": "Yes, because each extra hour adds ₦17.50 net contribution",
+   "C": "No, because shadow prices are irrelevant",
+   "D": "Yes, but only if the shadow price is below ₦20"
+  },
+  "answer": "B",
+  "explanation": "Buy extra hours as long as the premium is below the shadow price: 37.50 − 20 = ₦17.50 gained per hour (until another constraint binds)."
+ },
+ {
+  "id": "ACC303-09-016",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "Which is an assumption of linear programming?",
+  "options": {
+   "A": "Fractional units are impossible",
+   "B": "Information is uncertain",
+   "C": "Relationships between resources and contribution are linear",
+   "D": "There are several objectives at once"
+  },
+  "answer": "C",
+  "explanation": "LP assumes linearity, certainty, additivity, divisibility, non-negativity and a single objective."
+ },
+ {
+  "id": "ACC303-09-017",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "Which is a limitation of linear programming?",
+  "options": {
+   "A": "It considers all feasible solutions",
+   "B": "It highlights bottlenecks",
+   "C": "It helps allocate scarce resources",
+   "D": "Fractional answers may not be practical for some products"
+  },
+  "answer": "D",
+  "explanation": "LP may give fractional units, assumes certainty and linearity, and ignores time. The other options are advantages."
+ },
+ {
+  "id": "ACC303-09-018",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "In a minimisation problem solved graphically, the optimal point is the corner of the feasible region:",
+  "options": {
+   "A": "Touched first as the iso-cost line moves away from the origin",
+   "B": "Touched last as the iso-cost line moves away from the origin",
+   "C": "Always on the vertical axis",
+   "D": "Where every constraint has slack"
+  },
+  "answer": "A",
+  "explanation": "For a cost minimisation, the lowest cost is at the first corner of the feasible region reached by the iso-cost line as it moves out from the origin. The furthest corner is the rule for maximisation."
+ },
+ {
+  "id": "ACC303-09-019",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "A fertiliser bag of X (₦2,500) has 20 kg nitrogen; Y (₦4,500) has 75 kg nitrogen. At least 4,800 kg of nitrogen is needed. The nitrogen constraint is:",
+  "options": {
+   "A": "20x + 75y ≤ 4,800",
+   "B": "20x + 75y ≥ 4,800",
+   "C": "2,500x + 4,500y ≥ 4,800",
+   "D": "75x + 20y ≥ 4,800"
+  },
+  "answer": "B",
+  "explanation": "Each bag of X gives 20 kg and each bag of Y 75 kg; the total must be at least 4,800 kg, so ≥."
+ },
+ {
+  "id": "ACC303-09-020",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "question": "Which of these is NOT a typical application of linear programming?",
+  "options": {
+   "A": "Product mix decisions",
+   "B": "Transportation problems",
+   "C": "Preparing the statutory audit report",
+   "D": "Feed mix (blending) problems"
+  },
+  "answer": "C",
+  "explanation": "LP is used for product mix, capital rationing, transport, assignment and blending problems, not for audit reports."
+ },
+ {
+  "id": "ACC303-10-001",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "A product has a full cost of ₦80 and is priced with a 25% mark-up on cost. What is the selling price?",
+  "options": {
+   "A": "₦106.67",
+   "B": "₦105",
+   "C": "₦96",
+   "D": "₦100"
+  },
+  "answer": "D",
+  "explanation": "Mark-up is a percentage of cost: 80 + 25% × 80 = ₦100. ₦106.67 would be a 25% margin on price (80 ÷ 0.75)."
+ },
+ {
+  "id": "ACC303-10-002",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "A selling price of ₦100 includes a 20% margin on selling price. What is the equivalent mark-up on cost?",
+  "options": {
+   "A": "25%",
+   "B": "20%",
+   "C": "16.67%",
+   "D": "80%"
+  },
+  "answer": "A",
+  "explanation": "Margin 20% of ₦100 = ₦20 profit, so cost = ₦80. Mark-up = 20 ÷ 80 = 25%."
+ },
+ {
+  "id": "ACC303-10-003",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "The main weakness of cost-plus pricing is that it:",
+  "options": {
+   "A": "Is complicated to calculate",
+   "B": "Ignores demand and competitors' prices",
+   "C": "Cannot be used for many products",
+   "D": "Always guarantees a profit"
+  },
+  "answer": "B",
+  "explanation": "Cost-plus is quick and simple but takes no account of what customers will pay or competitors charge. It does not guarantee a profit if sales fall below the volume assumed."
+ },
+ {
+  "id": "ACC303-10-004",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Fixed costs are ₦1,000,000, expected volume 10,000 units, and the price is set at ₦130 (full cost ₦100 + 30%). If only 7,000 units are sold (no variable costs), what is the result?",
+  "options": {
+   "A": "A profit of ₦210,000",
+   "B": "A profit of ₦300,000",
+   "C": "A loss of ₦90,000",
+   "D": "Break-even"
+  },
+  "answer": "C",
+  "explanation": "Revenue = 7,000 × 130 = ₦910,000 against costs of ₦1,000,000, a loss of ₦90,000. Cost-plus only covers costs if the assumed volume is reached."
+ },
+ {
+  "id": "ACC303-10-005",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Profit is maximised where:",
+  "options": {
+   "A": "Total revenue equals total cost",
+   "B": "Average cost is lowest",
+   "C": "Price equals average cost",
+   "D": "Marginal revenue equals marginal cost"
+  },
+  "answer": "D",
+  "explanation": "Each extra unit adds profit while MR exceeds MC; profit peaks where MR = MC. Total revenue = total cost is break-even."
+ },
+ {
+  "id": "ACC303-10-006",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "At a price of ₦100 a firm sells 1,000 units; each ₦5 increase in price reduces demand by 50 units. What is the demand (price) equation?",
+  "options": {
+   "A": "P = 200 − 0.1Q",
+   "B": "P = 100 − 0.1Q",
+   "C": "P = 200 − 10Q",
+   "D": "P = 100 − 5Q"
+  },
+  "answer": "A",
+  "explanation": "b = 5 ÷ 50 = 0.1. a = 100 + 0.1 × 1,000 = 200. So P = 200 − 0.1Q."
+ },
+ {
+  "id": "ACC303-10-007",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Demand is P = 200 − 0.1Q and marginal cost is ₦40. What is the profit-maximising price?",
+  "options": {
+   "A": "₦80",
+   "B": "₦120",
+   "C": "₦160",
+   "D": "₦100"
+  },
+  "answer": "B",
+  "explanation": "MR = 200 − 0.2Q. Set MR = MC: 200 − 0.2Q = 40, so Q = 800. P = 200 − 0.1 × 800 = ₦120."
+ },
+ {
+  "id": "ACC303-10-008",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "If the demand equation is P = a − bQ, marginal revenue is:",
+  "options": {
+   "A": "MR = a − bQ",
+   "B": "MR = 2a − bQ",
+   "C": "MR = a − 2bQ",
+   "D": "MR = a + 2bQ"
+  },
+  "answer": "C",
+  "explanation": "Total revenue = aQ − bQ²; differentiating gives MR = a − 2bQ. The MR line falls twice as steeply as the demand line."
+ },
+ {
+  "id": "ACC303-10-009",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Charging a high initial price for a new, unique product to exploit customers who are not price-sensitive is:",
+  "options": {
+   "A": "Penetration pricing",
+   "B": "Loss leader pricing",
+   "C": "Cost-plus pricing",
+   "D": "Price skimming"
+  },
+  "answer": "D",
+  "explanation": "Skimming takes the \"cream\" of the market first, then lowers prices later. Penetration pricing starts low to win market share."
+ },
+ {
+  "id": "ACC303-10-010",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Penetration pricing is most suitable when:",
+  "options": {
+   "A": "Close substitutes exist and demand is price-sensitive",
+   "B": "The product is unique with no competitors",
+   "C": "High development costs must be recovered quickly",
+   "D": "The product has a very short life"
+  },
+  "answer": "A",
+  "explanation": "A low initial price wins market share quickly and discourages entry where demand is elastic and substitutes exist. The other options suit skimming."
+ },
+ {
+  "id": "ACC303-10-011",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Selling the same product at different prices in different markets (for example, peak and off-peak) is:",
+  "options": {
+   "A": "Premium pricing",
+   "B": "Price discrimination",
+   "C": "Product bundling",
+   "D": "Penetration pricing"
+  },
+  "answer": "B",
+  "explanation": "Price (differential) discrimination charges different prices where markets can be separated and have different sensitivities to price."
+ },
+ {
+  "id": "ACC303-10-012",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "A supermarket sells bread below cost to attract shoppers who then buy other goods. This is:",
+  "options": {
+   "A": "Price skimming",
+   "B": "Premium pricing",
+   "C": "Loss leader pricing",
+   "D": "Target pricing"
+  },
+  "answer": "C",
+  "explanation": "A loss leader is priced low, even at a loss, to draw customers who buy other, profitable items."
+ },
+ {
+  "id": "ACC303-10-013",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Selling a printer, ink and paper together at one price below the sum of their separate prices is:",
+  "options": {
+   "A": "Price discrimination",
+   "B": "Loss leader pricing",
+   "C": "Psychological pricing",
+   "D": "Product bundling"
+  },
+  "answer": "D",
+  "explanation": "Bundling sells complementary products together at a combined price."
+ },
+ {
+  "id": "ACC303-10-014",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Pricing a product at ₦999 instead of ₦1,000 is an example of:",
+  "options": {
+   "A": "Psychological pricing",
+   "B": "Premium pricing",
+   "C": "Price skimming",
+   "D": "Cost-plus pricing"
+  },
+  "answer": "A",
+  "explanation": "Psychological pricing uses prices just below a round figure, which customers perceive as noticeably cheaper."
+ },
+ {
+  "id": "ACC303-10-015",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "The difference between risk and uncertainty is that under risk:",
+  "options": {
+   "A": "Only one outcome is possible",
+   "B": "Probabilities of the outcomes can be estimated",
+   "C": "Probabilities cannot be estimated",
+   "D": "No decision needs to be made"
+  },
+  "answer": "B",
+  "explanation": "Risk: several outcomes with estimable probabilities. Uncertainty: possible outcomes but no meaningful probabilities."
+ },
+ {
+  "id": "ACC303-10-016",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Payoffs of ₦100, ₦150 and ₦200 have probabilities of 0.3, 0.5 and 0.2. What is the expected value?",
+  "options": {
+   "A": "₦150",
+   "B": "₦450",
+   "C": "₦145",
+   "D": "₦135"
+  },
+  "answer": "C",
+  "explanation": "EV = 0.3(100) + 0.5(150) + 0.2(200) = 30 + 75 + 40 = ₦145. ₦150 is the simple average."
+ },
+ {
+  "id": "ACC303-10-017",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Option B pays ₦40, ₦160 or ₦300 with probabilities 0.3, 0.5 and 0.2. What is its expected value?",
+  "options": {
+   "A": "₦166.67",
+   "B": "₦500",
+   "C": "₦160",
+   "D": "₦152"
+  },
+  "answer": "D",
+  "explanation": "EV = 12 + 80 + 60 = ₦152."
+ },
+ {
+  "id": "ACC303-10-018",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "A decision-maker who always assumes the worst outcome will happen and picks the option with the best worst outcome is using:",
+  "options": {
+   "A": "Maximin",
+   "B": "Maximax",
+   "C": "Minimax regret",
+   "D": "Expected value"
+  },
+  "answer": "A",
+  "explanation": "Maximin is the cautious, pessimistic rule. Maximax assumes the best outcome will occur."
+ },
+ {
+  "id": "ACC303-10-019",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Option A's outcomes are ₦100, ₦150 and ₦200; option B's are ₦40, ₦160 and ₦300. Which option does the maximax rule choose?",
+  "options": {
+   "A": "A, with a worst outcome of ₦100",
+   "B": "B, with a best outcome of ₦300",
+   "C": "A, with a best outcome of ₦200",
+   "D": "B, with a worst outcome of ₦40"
+  },
+  "answer": "B",
+  "explanation": "Maximax compares the best outcomes (A ₦200, B ₦300) and picks the highest: B."
+ },
+ {
+  "id": "ACC303-10-020",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Using the same options (A: 100, 150, 200; B: 40, 160, 300), which option does the maximin rule choose?",
+  "options": {
+   "A": "B, because its best outcome is ₦300",
+   "B": "B, because its expected value is higher",
+   "C": "A, because its worst outcome of ₦100 beats B's ₦40",
+   "D": "A, because its best outcome is ₦200"
+  },
+  "answer": "C",
+  "explanation": "Maximin compares worst outcomes: A ₦100, B ₦40. Choose A."
+ },
+ {
+  "id": "ACC303-10-021",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Under the minimax regret rule, regret is measured as:",
+  "options": {
+   "A": "The worst payoff minus the best payoff of an option",
+   "B": "The expected value minus the worst payoff",
+   "C": "The probability of the worst outcome",
+   "D": "The best payoff in a state minus the payoff actually obtained in that state"
+  },
+  "answer": "D",
+  "explanation": "Regret is the opportunity loss from not choosing the best option for the state that occurs. The rule picks the option with the smallest maximum regret."
+ },
+ {
+  "id": "ACC303-10-022",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "With A (100, 150, 200) and B (40, 160, 300), the maximum regrets are A ₦100 and B ₦60. Which option does minimax regret choose?",
+  "options": {
+   "A": "B",
+   "B": "A",
+   "C": "Either, because they are equal",
+   "D": "Neither"
+  },
+  "answer": "A",
+  "explanation": "Choose the option with the lower maximum regret: B (₦60)."
+ },
+ {
+  "id": "ACC303-10-023",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "The expected value with perfect information is ₦170 and the best expected value without it is ₦152. What is the value of perfect information?",
+  "options": {
+   "A": "₦170",
+   "B": "₦18",
+   "C": "₦152",
+   "D": "₦322"
+  },
+  "answer": "B",
+  "explanation": "Value of perfect information = EV with perfect information − EV without = 170 − 152 = ₦18. It is the most worth paying for a perfect forecast."
+ },
+ {
+  "id": "ACC303-10-024",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "In a decision tree, a square represents:",
+  "options": {
+   "A": "A chance (outcome) point",
+   "B": "The final payoff",
+   "C": "A decision point",
+   "D": "A probability"
+  },
+  "answer": "C",
+  "explanation": "Squares are decisions; circles are chance points with probabilities on their branches. Trees are evaluated from right to left."
+ },
+ {
+  "id": "ACC303-10-025",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "A weakness of using expected values for decisions is that:",
+  "options": {
+   "A": "They use probabilities",
+   "B": "They give a single figure to compare",
+   "C": "They are easy to calculate",
+   "D": "They ignore the decision-maker's attitude to risk and the spread of outcomes"
+  },
+  "answer": "D",
+  "explanation": "EV is a long-run average that may never occur in a one-off decision, and it ignores risk attitude and dispersion."
+ },
+ {
+  "id": "ACC303-10-026",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "question": "Sensitivity analysis is used to:",
+  "options": {
+   "A": "Find how far an estimate can change before the decision changes",
+   "B": "Calculate the exact future profit",
+   "C": "Remove uncertainty completely",
+   "D": "Set the transfer price"
+  },
+  "answer": "A",
+  "explanation": "Sensitivity analysis tests how sensitive a decision is to each estimate, showing which estimates need the most care."
+ },
+ {
+  "id": "ACC303-11-001",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "The learning curve theory states that:",
+  "options": {
+   "A": "The time per unit rises as output rises",
+   "B": "The time taken per unit falls as cumulative output rises, because workers gain experience",
+   "C": "Material cost per unit falls with bulk buying only",
+   "D": "Fixed costs fall as output rises"
+  },
+  "answer": "B",
+  "explanation": "Workers become more efficient with repetition, so labour time (and cost) per unit falls as cumulative output grows, until a steady state is reached."
+ },
+ {
+  "id": "ACC303-11-002",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "Who developed the cumulative average-time learning curve model from studying aircraft production in 1936?",
+  "options": {
+   "A": "Hermann Ebbinghaus",
+   "B": "Arthur Bills",
+   "C": "T. P. Wright",
+   "D": "Robert Kaplan"
+  },
+  "answer": "C",
+  "explanation": "T. P. Wright's \"Factors Affecting the Cost of Airplanes\" (1936) is the basis of the learning curve formula. Ebbinghaus (1885) studied the forgetting curve."
+ },
+ {
+  "id": "ACC303-11-003",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "Hermann Ebbinghaus (1885) is associated with the:",
+  "options": {
+   "A": "Experience curve",
+   "B": "Balanced scorecard",
+   "C": "Theory of constraints",
+   "D": "Forgetting curve"
+  },
+  "answer": "D",
+  "explanation": "Ebbinghaus studied memory and described the forgetting curve, an early forerunner of learning curve ideas."
+ },
+ {
+  "id": "ACC303-11-004",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "Under an 80% learning curve:",
+  "options": {
+   "A": "Each time cumulative output doubles, the cumulative average time per unit falls to 80% of its previous level",
+   "B": "Each extra unit takes 80% of the time of the previous unit",
+   "C": "Total time falls by 80% when output doubles",
+   "D": "Workers reach 80% efficiency after one unit"
+  },
+  "answer": "A",
+  "explanation": "The cumulative average-time model applies the learning rate each time cumulative output doubles."
+ },
+ {
+  "id": "ACC303-11-005",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "In the learning curve formula Y = aX^b, Y represents:",
+  "options": {
+   "A": "The time for the first unit",
+   "B": "The cumulative average time per unit",
+   "C": "The total number of units produced",
+   "D": "The learning rate"
+  },
+  "answer": "B",
+  "explanation": "Y is the cumulative average time (or cost) per unit; a is the first unit's time; X is cumulative output; b is the learning index."
+ },
+ {
+  "id": "ACC303-11-006",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "In Y = aX^b, the learning index b equals:",
+  "options": {
+   "A": "log 2 ÷ log (learning rate)",
+   "B": "The learning rate × 2",
+   "C": "log (learning rate) ÷ log 2",
+   "D": "1 − the learning rate"
+  },
+  "answer": "C",
+  "explanation": "b = log r ÷ log 2. For an 80% curve, b = log 0.8 ÷ log 2 = −0.3219."
+ },
+ {
+  "id": "ACC303-11-007",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "What is the learning index b for an 80% learning curve (to 4 decimal places)?",
+  "options": {
+   "A": "−0.2000",
+   "B": "−0.1520",
+   "C": "0.8000",
+   "D": "−0.3219"
+  },
+  "answer": "D",
+  "explanation": "b = log 0.8 ÷ log 2 = −0.0969 ÷ 0.3010 = −0.3219. −0.1520 is the index for a 90% curve."
+ },
+ {
+  "id": "ACC303-11-008",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "The first unit takes 100 hours and there is an 80% learning curve. What is the cumulative average time per unit for 4 units?",
+  "options": {
+   "A": "64 hours",
+   "B": "60 hours",
+   "C": "80 hours",
+   "D": "51.2 hours"
+  },
+  "answer": "A",
+  "explanation": "Doubling twice: 100 → 80 (2 units) → 64 (4 units)."
+ },
+ {
+  "id": "ACC303-11-009",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "The first unit takes 100 hours with an 80% learning curve. What is the total time for the first 8 units?",
+  "options": {
+   "A": "512 hours",
+   "B": "409.6 hours",
+   "C": "800 hours",
+   "D": "256 hours"
+  },
+  "answer": "B",
+  "explanation": "Average for 8 units = 100 × 0.8³ = 51.2 hours; total = 51.2 × 8 = 409.6 hours. 256 hours is the total for 4 units."
+ },
+ {
+  "id": "ACC303-11-010",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "The first unit takes 100 hours with an 80% learning curve. How long do units 5 to 8 take in total?",
+  "options": {
+   "A": "409.6 hours",
+   "B": "204.8 hours",
+   "C": "153.6 hours",
+   "D": "256 hours"
+  },
+  "answer": "C",
+  "explanation": "Total for 8 units = 409.6; total for 4 units = 256. Units 5 to 8 = 409.6 − 256 = 153.6 hours."
+ },
+ {
+  "id": "ACC303-11-011",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "The first batch took 500 hours and there is a 90% learning curve. What is the total time for the first 4 batches?",
+  "options": {
+   "A": "1,800 hours",
+   "B": "2,000 hours",
+   "C": "405 hours",
+   "D": "1,620 hours"
+  },
+  "answer": "D",
+  "explanation": "Average for 4 batches = 500 × 0.9 × 0.9 = 405 hours; total = 405 × 4 = 1,620 hours."
+ },
+ {
+  "id": "ACC303-11-012",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "The first batch took 400 hours and the first two batches took 720 hours in total. What is the learning rate?",
+  "options": {
+   "A": "90%",
+   "B": "80%",
+   "C": "72%",
+   "D": "180%"
+  },
+  "answer": "A",
+  "explanation": "Average for 2 batches = 720 ÷ 2 = 360; 360 ÷ 400 = 90%."
+ },
+ {
+  "id": "ACC303-11-013",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "Which learning curve model is described as the most commonly cited, with slow learning at first, then rapid improvement, then a levelling off?",
+  "options": {
+   "A": "Diminishing-returns curve",
+   "B": "The S-curve (increasing-decreasing returns)",
+   "C": "Increasing-returns curve",
+   "D": "Complex curve"
+  },
+  "answer": "B",
+  "explanation": "The S-curve describes someone new to a task: slow start, rapid progress, then a plateau."
+ },
+ {
+  "id": "ACC303-11-014",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "A learning curve on which progress is rapid at first and then levels off (a plateau) is the:",
+  "options": {
+   "A": "Increasing-returns curve",
+   "B": "S-curve",
+   "C": "Diminishing-returns curve",
+   "D": "Complex curve"
+  },
+  "answer": "C",
+  "explanation": "In the diminishing-returns model, an easy task is learnt quickly, then progress slows as full proficiency is reached."
+ },
+ {
+  "id": "ACC303-11-015",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "Under which condition is the learning effect most likely to operate?",
+  "options": {
+   "A": "A fully automated, machine-paced process",
+   "B": "Production with long breaks between batches",
+   "C": "A task that changes completely each time",
+   "D": "A new, labour-intensive, repetitive task with a stable workforce"
+  },
+  "answer": "D",
+  "explanation": "Learning needs repetition, human labour, continuity and a stable workforce. Automation and long breaks prevent or reverse learning."
+ },
+ {
+  "id": "ACC303-11-016",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "Why should budgets and standard costs allow for the learning effect?",
+  "options": {
+   "A": "Otherwise labour standards will be unrealistic and variances will mislead",
+   "B": "Because learning increases material prices",
+   "C": "Because fixed costs fall with learning",
+   "D": "Because it removes the need for budgets"
+  },
+  "answer": "A",
+  "explanation": "If later units take less time, a standard ignoring learning would give misleading favourable efficiency variances and poor budgets."
+ },
+ {
+  "id": "ACC303-11-017",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "Which is a limitation of the learning curve?",
+  "options": {
+   "A": "It helps in pricing new products",
+   "B": "The learning rate is hard to estimate and learning eventually stops",
+   "C": "It improves budgeting",
+   "D": "It helps capacity planning"
+  },
+  "answer": "B",
+  "explanation": "The rate may be uncertain or change, and a steady state is eventually reached. The other options are uses."
+ },
+ {
+  "id": "ACC303-11-018",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "question": "The experience curve differs from the learning curve because it:",
+  "options": {
+   "A": "Applies only to direct labour",
+   "B": "Shows rising costs as output grows",
+   "C": "Applies to all costs (materials, overheads, distribution), not just labour",
+   "D": "Ignores cumulative output"
+  },
+  "answer": "C",
+  "explanation": "The experience curve (BCG) extends the idea to all costs per unit, which fall with cumulative output through learning, specialisation and scale."
+ },
+ {
+  "id": "ACC303-12-001",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "A division with responsibility for revenues, costs and capital investment is an:",
+  "options": {
+   "A": "Cost centre",
+   "B": "Revenue centre",
+   "C": "Expense centre",
+   "D": "Investment centre"
+  },
+  "answer": "D",
+  "explanation": "Divisions are usually investment centres, so performance is measured with ROI and residual income."
+ },
+ {
+  "id": "ACC303-12-002",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "A division earns a profit of ₦2,000,000 on capital employed of ₦10,000,000. What is its ROI?",
+  "options": {
+   "A": "20%",
+   "B": "5%",
+   "C": "15%",
+   "D": "200%"
+  },
+  "answer": "A",
+  "explanation": "ROI = profit ÷ capital employed = 2,000,000 ÷ 10,000,000 = 20%."
+ },
+ {
+  "id": "ACC303-12-003",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "A division earns ₦2,000,000 on capital of ₦10,000,000 and the cost of capital is 15%. What is its residual income?",
+  "options": {
+   "A": "₦1,500,000",
+   "B": "₦500,000",
+   "C": "₦300,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "B",
+  "explanation": "RI = profit − (capital × cost of capital) = 2,000,000 − 1,500,000 = ₦500,000."
+ },
+ {
+  "id": "ACC303-12-004",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "A division's ROI is 20% and the cost of capital is 15%. A new project earns 18%. A manager judged on ROI is likely to:",
+  "options": {
+   "A": "Accept it, because 18% exceeds 15%",
+   "B": "Reject it, because 18% is below the cost of capital",
+   "C": "Reject it, because it lowers the division's ROI, although it is good for the group",
+   "D": "Accept it, because ROI rises"
+  },
+  "answer": "C",
+  "explanation": "Adding an 18% project to a 20% division pulls ROI down, so an ROI-driven manager rejects it, even though it beats the 15% cost of capital. RI would rise and encourage acceptance."
+ },
+ {
+  "id": "ACC303-12-005",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "The main advantage of residual income over ROI is that it:",
+  "options": {
+   "A": "Allows easy comparison of divisions of different sizes",
+   "B": "Is expressed as a percentage",
+   "C": "Needs no cost of capital",
+   "D": "Encourages acceptance of any project earning more than the cost of capital"
+  },
+  "answer": "D",
+  "explanation": "RI rises whenever a project earns above the cost of capital, so it avoids ROI's dysfunctional rejections. ROI is better for comparing divisions of different sizes."
+ },
+ {
+  "id": "ACC303-12-006",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "A transfer price is:",
+  "options": {
+   "A": "The price at which goods or services are transferred between divisions of the same organisation",
+   "B": "The price paid to an external supplier",
+   "C": "The cost of transporting goods",
+   "D": "The tax on imported goods"
+  },
+  "answer": "A",
+  "explanation": "A transfer price is revenue for the selling division and cost for the buying division."
+ },
+ {
+  "id": "ACC303-12-007",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "Which is NOT an objective of a transfer pricing system?",
+  "options": {
+   "A": "Goal congruence",
+   "B": "Maximising the selling division's profit at the buying division's expense",
+   "C": "Divisional autonomy",
+   "D": "Fair performance evaluation"
+  },
+  "answer": "B",
+  "explanation": "The objectives are goal congruence, autonomy and performance evaluation. Favouring one division at another's expense works against them."
+ },
+ {
+  "id": "ACC303-12-008",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "Goal congruence in transfer pricing means:",
+  "options": {
+   "A": "Each division sets its own price without regard to the group",
+   "B": "All divisions make equal profit",
+   "C": "The transfer price leads divisional managers to decisions that are also best for the whole organisation",
+   "D": "The transfer price equals full cost"
+  },
+  "answer": "C",
+  "explanation": "A goal-congruent transfer price aligns divisional decisions with group interests."
+ },
+ {
+  "id": "ACC303-12-009",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "Market-based transfer pricing is most suitable when:",
+  "options": {
+   "A": "No external market exists",
+   "B": "The selling division has large spare capacity",
+   "C": "The product is unique to the group",
+   "D": "A perfectly competitive external market exists and the selling division has no spare capacity"
+  },
+  "answer": "D",
+  "explanation": "Market price is fair and objective where a competitive market exists and every unit transferred means an external sale lost."
+ },
+ {
+  "id": "ACC303-12-010",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "A dual transfer pricing system means:",
+  "options": {
+   "A": "The selling and buying divisions record the same transfer at different prices",
+   "B": "Two divisions share one price set by head office",
+   "C": "Transfers are made only twice a year",
+   "D": "Prices are set at twice variable cost"
+  },
+  "answer": "A",
+  "explanation": "Under dual pricing, for example, the seller records market price and the buyer variable cost; the difference goes to a central account."
+ },
+ {
+  "id": "ACC303-12-011",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "The general rule for the minimum transfer price acceptable to the selling division is:",
+  "options": {
+   "A": "Full cost plus profit mark-up",
+   "B": "Marginal (outlay) cost plus opportunity cost",
+   "C": "Market price minus opportunity cost",
+   "D": "Fixed cost per unit"
+  },
+  "answer": "B",
+  "explanation": "The seller must recover its incremental cost and any contribution it gives up; that sum is the minimum transfer price."
+ },
+ {
+  "id": "ACC303-12-012",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "The selling division has spare capacity and variable production cost of ₦10. The external market price is ₦20. What is the minimum transfer price?",
+  "options": {
+   "A": "₦20",
+   "B": "₦19",
+   "C": "₦10",
+   "D": "₦30"
+  },
+  "answer": "C",
+  "explanation": "With spare capacity there is no opportunity cost, so the minimum is the variable cost of ₦10."
+ },
+ {
+  "id": "ACC303-12-013",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "A division is at full capacity. Its variable cost is ₦11 (including ₦1 selling cost not incurred on internal transfers) and its external price is ₦20. What is the minimum transfer price?",
+  "options": {
+   "A": "₦10",
+   "B": "₦20",
+   "C": "₦11",
+   "D": "₦19"
+  },
+  "answer": "D",
+  "explanation": "Minimum TP = variable production cost ₦10 + lost contribution (20 − 11 = ₦9) = ₦19, i.e. market price less the ₦1 saved on internal sales."
+ },
+ {
+  "id": "ACC303-12-014",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "The maximum transfer price the buying division should pay is normally:",
+  "options": {
+   "A": "The price it would pay an external supplier",
+   "B": "The selling division's variable cost",
+   "C": "Zero",
+   "D": "The selling division's full cost plus 50%"
+  },
+  "answer": "A",
+  "explanation": "The buyer will not pay more internally than it could pay outside."
+ },
+ {
+  "id": "ACC303-12-015",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "A full-cost transfer price based on standard cost rather than actual cost:",
+  "options": {
+   "A": "Gives the selling division a profit",
+   "B": "Stops the buying division paying for the selling division's inefficiencies",
+   "C": "Always equals market price",
+   "D": "Removes the need for budgets"
+  },
+  "answer": "B",
+  "explanation": "Standard cost fixes the price in advance, so the seller's overspending is not passed on to the buyer."
+ },
+ {
+  "id": "ACC303-12-016",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "Negotiated transfer pricing has the disadvantage that:",
+  "options": {
+   "A": "It always gives the optimal result",
+   "B": "It needs a perfect external market",
+   "C": "It depends on managers' bargaining skills and may require head-office intervention",
+   "D": "It cannot be used when no market exists"
+  },
+  "answer": "C",
+  "explanation": "Negotiation can cause conflict and, if head office steps in, a loss of autonomy; the result may not be optimal."
+ },
+ {
+  "id": "ACC303-12-017",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "A multinational sets a high transfer price on goods sold from its subsidiary in a low-tax country to its subsidiary in a high-tax country. The effect is to:",
+  "options": {
+   "A": "Increase the group's total tax",
+   "B": "Move profit to the high-tax country",
+   "C": "Have no tax effect",
+   "D": "Shift taxable profit to the low-tax country and reduce the group's tax"
+  },
+  "answer": "D",
+  "explanation": "The high price raises profit in the low-tax seller and cuts profit in the high-tax buyer. Tax authorities counter this with the arm's length principle."
+ },
+ {
+  "id": "ACC303-12-018",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "The arm's length principle in international transfer pricing requires that:",
+  "options": {
+   "A": "Transfer prices equal what independent parties would agree in similar circumstances",
+   "B": "Transfer prices equal variable cost",
+   "C": "Transfer prices are set by the buying division alone",
+   "D": "Transfers are made only within one country"
+  },
+  "answer": "A",
+  "explanation": "Under OECD guidelines, related-party prices must match prices between unrelated parties."
+ },
+ {
+  "id": "ACC303-12-019",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "question": "A manager should be judged on controllable profit rather than traceable profit because:",
+  "options": {
+   "A": "Controllable profit is always higher",
+   "B": "Controllable profit includes only items the manager can influence",
+   "C": "Traceable profit ignores revenue",
+   "D": "Controllable profit includes head-office costs"
+  },
+  "answer": "B",
+  "explanation": "Controllable profit excludes costs outside the manager's control, so it is fair for judging the manager; traceable profit is better for judging the division itself."
+ },
+ {
+  "id": "ACC303-13-001",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Which of the following is a criticism of traditional management accounting?",
+  "options": {
+   "A": "It uses non-financial information too much",
+   "B": "It focuses too much on competitors",
+   "C": "Its information is too aggregated, too late and focused internally on financial data",
+   "D": "It ignores budgets entirely"
+  },
+  "answer": "C",
+  "explanation": "Since the 1980s, traditional systems have been criticised as distorted, aggregated, late and internally and financially focused."
+ },
+ {
+  "id": "ACC303-13-002",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Simmonds (1981) defined strategic management accounting as:",
+  "options": {
+   "A": "The recording of transactions in the ledger",
+   "B": "A system for preparing IFRS financial statements",
+   "C": "The internal audit of costs",
+   "D": "A collection of externally oriented techniques analysing data about a business and its competitors to develop and monitor strategy"
+  },
+  "answer": "D",
+  "explanation": "Simmonds' definition stresses external orientation and competitor analysis for strategy."
+ },
+ {
+  "id": "ACC303-13-003",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Which is a feature of strategic management accounting?",
+  "options": {
+   "A": "Long-term, external and market orientation using financial and non-financial information",
+   "B": "Focus only on last year's costs",
+   "C": "Exclusively internal financial information",
+   "D": "Short-term cost control only"
+  },
+  "answer": "A",
+  "explanation": "SMA is strategy-driven, external, long-term and uses both financial and non-financial information."
+ },
+ {
+  "id": "ACC303-13-004",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "In activity-based costing, the factor that causes the cost of an activity is the:",
+  "options": {
+   "A": "Cost pool",
+   "B": "Cost driver",
+   "C": "Cost unit",
+   "D": "Cost centre"
+  },
+  "answer": "B",
+  "explanation": "A cost driver (e.g. number of set-ups) determines the cost of an activity; overheads in each activity cost pool are charged to products by their use of the driver."
+ },
+ {
+  "id": "ACC303-13-005",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Set-up costs are ₦60,000 for 30 set-ups. Product B needs 20 set-ups. How much set-up cost is charged to B?",
+  "options": {
+   "A": "₦20,000",
+   "B": "₦30,000",
+   "C": "₦40,000",
+   "D": "₦60,000"
+  },
+  "answer": "C",
+  "explanation": "Cost driver rate = 60,000 ÷ 30 = ₦2,000 per set-up; B = 20 × 2,000 = ₦40,000."
+ },
+ {
+  "id": "ACC303-13-006",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Compared with ABC, traditional volume-based absorption tends to:",
+  "options": {
+   "A": "Under-cost high-volume products",
+   "B": "Give identical costs in all cases",
+   "C": "Ignore overheads entirely",
+   "D": "Over-cost high-volume products and under-cost low-volume, complex products"
+  },
+  "answer": "D",
+  "explanation": "Volume-based rates spread overheads by output, so simple high-volume products absorb too much and complex low-volume products too little."
+ },
+ {
+  "id": "ACC303-13-007",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Activity-based management (ABM) uses ABC information mainly to:",
+  "options": {
+   "A": "Improve profitability by eliminating non-value-added activities and improving processes",
+   "B": "Prepare external financial statements",
+   "C": "Set the tax rate",
+   "D": "Value goodwill"
+  },
+  "answer": "A",
+  "explanation": "ABM acts on ABC information: reduce cost drivers, cut waste, and improve pricing and design."
+ },
+ {
+  "id": "ACC303-13-008",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "A market price of ₦5,000 is needed and the required profit margin is 20% of price. What is the target cost?",
+  "options": {
+   "A": "₦4,166.67",
+   "B": "₦4,000",
+   "C": "₦6,000",
+   "D": "₦1,000"
+  },
+  "answer": "B",
+  "explanation": "Target cost = target price − target profit = 5,000 − 1,000 = ₦4,000."
+ },
+ {
+  "id": "ACC303-13-009",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "The target cost is ₦4,000 and the current estimated cost is ₦4,600. The ₦600 difference is the:",
+  "options": {
+   "A": "Margin of safety",
+   "B": "Price variance",
+   "C": "Cost gap",
+   "D": "Contribution"
+  },
+  "answer": "C",
+  "explanation": "The cost gap must be closed by value engineering, redesign or supplier negotiation before production starts."
+ },
+ {
+  "id": "ACC303-13-010",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Target costing is mainly applied at the:",
+  "options": {
+   "A": "Decline stage only",
+   "B": "Audit stage",
+   "C": "Liquidation stage",
+   "D": "Design stage, before production begins"
+  },
+  "answer": "D",
+  "explanation": "Most costs are committed at design, so target costing works there. Kaizen costing applies continuous reductions during production."
+ },
+ {
+  "id": "ACC303-13-011",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Kaizen costing involves:",
+  "options": {
+   "A": "Continuous, small, incremental cost reductions during the production phase",
+   "B": "Setting a cost before design starts",
+   "C": "Tracking costs over the whole product life",
+   "D": "Pricing at variable cost"
+  },
+  "answer": "A",
+  "explanation": "Kaizen means continuous improvement; kaizen costing targets small cost cuts period by period after launch."
+ },
+ {
+  "id": "ACC303-13-012",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Life-cycle costing:",
+  "options": {
+   "A": "Considers only production costs in one year",
+   "B": "Accumulates all costs of a product over its whole life, from design to abandonment",
+   "C": "Ignores research and development costs",
+   "D": "Is used only for external reporting"
+  },
+  "answer": "B",
+  "explanation": "Life-cycle costing tracks costs from research and design to decline and abandonment and compares them with lifetime revenue."
+ },
+ {
+  "id": "ACC303-13-013",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Just-in-time (JIT) aims for:",
+  "options": {
+   "A": "Large buffer stocks",
+   "B": "Long production runs regardless of demand",
+   "C": "Zero inventory, with materials bought and goods made only when needed",
+   "D": "Many suppliers far away"
+  },
+  "answer": "C",
+  "explanation": "JIT is a pull system aiming at zero inventory, zero defects and zero waste, needing reliable nearby suppliers and high quality."
+ },
+ {
+  "id": "ACC303-13-014",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Backflush accounting:",
+  "options": {
+   "A": "Records costs at every stage of production",
+   "B": "Is used where inventories are very large",
+   "C": "Ignores standard costs",
+   "D": "Attributes standard costs to output only at trigger points such as purchase or completion"
+  },
+  "answer": "D",
+  "explanation": "Backflush accounting simplifies bookkeeping in JIT environments where inventories are small."
+ },
+ {
+  "id": "ACC303-13-015",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "In throughput accounting, throughput is defined as:",
+  "options": {
+   "A": "Sales revenue minus direct material cost",
+   "B": "Sales revenue minus all variable costs",
+   "C": "Sales revenue minus total costs",
+   "D": "Contribution minus fixed costs"
+  },
+  "answer": "A",
+  "explanation": "Throughput accounting treats only direct materials as variable; all other costs are factory costs."
+ },
+ {
+  "id": "ACC303-13-016",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "A product sells for ₦100 with materials of ₦40 and uses 0.5 bottleneck hours. Factory costs are ₦480,000 for 6,000 bottleneck hours. What is the throughput accounting ratio?",
+  "options": {
+   "A": "0.67",
+   "B": "1.5",
+   "C": "1.25",
+   "D": "0.75"
+  },
+  "answer": "B",
+  "explanation": "Return per factory hour = (100 − 40) ÷ 0.5 = ₦120. Cost per factory hour = 480,000 ÷ 6,000 = ₦80. TPAR = 120 ÷ 80 = 1.5."
+ },
+ {
+  "id": "ACC303-13-017",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Throughput accounting is based on the:",
+  "options": {
+   "A": "Learning curve theory",
+   "B": "Balanced scorecard",
+   "C": "Theory of constraints",
+   "D": "Agency theory"
+  },
+  "answer": "C",
+  "explanation": "Throughput accounting (from Goldratt's theory of constraints) maximises throughput through the bottleneck resource."
+ },
+ {
+  "id": "ACC303-13-018",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Inspection and testing costs are classified as:",
+  "options": {
+   "A": "Prevention costs",
+   "B": "Internal failure costs",
+   "C": "External failure costs",
+   "D": "Appraisal costs"
+  },
+  "answer": "D",
+  "explanation": "Appraisal costs check quality. Prevention costs (training, design) stop defects; failure costs arise after defects occur."
+ },
+ {
+  "id": "ACC303-13-019",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Warranty claims and the cost of returned goods are:",
+  "options": {
+   "A": "External failure costs",
+   "B": "Internal failure costs",
+   "C": "Prevention costs",
+   "D": "Appraisal costs"
+  },
+  "answer": "A",
+  "explanation": "External failure costs arise after goods reach customers; scrap and rework before delivery are internal failure costs."
+ },
+ {
+  "id": "ACC303-13-020",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Comparing an organisation's processes and performance with best practice elsewhere is:",
+  "options": {
+   "A": "Backflushing",
+   "B": "Benchmarking",
+   "C": "Budgetary slack",
+   "D": "Transfer pricing"
+  },
+  "answer": "B",
+  "explanation": "Benchmarking can be internal, competitive, functional or strategic."
+ },
+ {
+  "id": "ACC303-13-021",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "The balanced scorecard was developed by:",
+  "options": {
+   "A": "T. P. Wright",
+   "B": "Simmonds and Bromwich",
+   "C": "Robert Kaplan and David Norton",
+   "D": "Henri Fayol"
+  },
+  "answer": "C",
+  "explanation": "Kaplan and Norton introduced the balanced scorecard in the early 1990s."
+ },
+ {
+  "id": "ACC303-13-022",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Which are the four perspectives of the balanced scorecard?",
+  "options": {
+   "A": "Financial, legal, technical, social",
+   "B": "Sales, production, finance, personnel",
+   "C": "Price, quantity, mix, yield",
+   "D": "Financial, customer, internal business process, learning and growth"
+  },
+  "answer": "D",
+  "explanation": "The BSC balances the financial perspective with three non-financial perspectives."
+ },
+ {
+  "id": "ACC303-13-023",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Customer satisfaction scores and market share belong to which balanced scorecard perspective?",
+  "options": {
+   "A": "Customer",
+   "B": "Financial",
+   "C": "Internal business process",
+   "D": "Learning and growth"
+  },
+  "answer": "A",
+  "explanation": "The customer perspective asks how customers see the organisation: satisfaction, retention, market share, delivery."
+ },
+ {
+  "id": "ACC303-13-024",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Staff training hours and new products launched belong to which balanced scorecard perspective?",
+  "options": {
+   "A": "Customer",
+   "B": "Learning and growth",
+   "C": "Financial",
+   "D": "Internal business process"
+  },
+  "answer": "B",
+  "explanation": "Learning and growth measures the ability to improve and create value: skills, training, innovation."
+ },
+ {
+  "id": "ACC303-13-025",
+  "topic": "13. Topical Issues in Performance Management",
+  "question": "Defect rates and production cycle time belong to which balanced scorecard perspective?",
+  "options": {
+   "A": "Customer",
+   "B": "Financial",
+   "C": "Internal business process",
+   "D": "Learning and growth"
+  },
+  "answer": "C",
+  "explanation": "The internal business process perspective asks what the organisation must excel at: quality, efficiency, productivity."
+ }
+]

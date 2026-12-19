@@ -39,9 +39,9 @@ const IMPORTS = [
   // Batch 1: Business Administration 200 Level, First Semester.
   { code: 'ACC-CM201', contentKey: 'financial-accounting-1', batch: 'batch-1', migration: '20261106100000_official_bank_acc_cm201.sql',
     expected: { published: 150, kept: 1, retired: 149, added: 502, bank: 503 } },
-  { code: 'BUA201', contentKey: 'principles-business-administration', migration: '20261106100100_official_bank_bua201.sql',
+  { code: 'BUA201', contentKey: 'principles-business-administration', batch: 'keep-as-is', migration: '20261106100100_official_bank_bua201.sql',
     expected: { published: 390, kept: 1, retired: 389, added: 634, bank: 635 } },
-  { code: 'BUA205', contentKey: 'leadership-governance', migration: '20261106100200_official_bank_bua205.sql',
+  { code: 'BUA205', contentKey: 'leadership-governance', batch: 'keep-as-is', migration: '20261106100200_official_bank_bua205.sql',
     expected: { published: 210, kept: 141, retired: 69, added: 547, bank: 688 } },
   { code: 'ENT211', contentKey: 'entrepreneurship-innovation', batch: 'batch-1', migration: '20261106100300_official_bank_ent211.sql',
     expected: { published: 50, kept: 0, retired: 50, added: 620, bank: 620 } },
@@ -83,7 +83,7 @@ const IMPORTS = [
     expected: { published: 0, kept: 0, retired: 0, added: 654, bank: 654 } },
   { code: 'PUL101', contentKey: 'legal-methods-1', batch: 'keep-as-is', migration: '20261106121300_official_bank_pul101.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 632, bank: 632 } },
-  { code: 'LAG-BUA111', contentKey: 'principles-marketing', migration: '20261106121400_official_bank_lag_bua111.sql', newCourse: true,
+  { code: 'LAG-BUA111', contentKey: 'principles-marketing', batch: 'keep-as-is', migration: '20261106121400_official_bank_lag_bua111.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 688, bank: 688 } },
   { code: 'LAG-BUA123', contentKey: 'marketing-communication', migration: '20261106121500_official_bank_lag_bua123.sql', newCourse: true,
     expected: { published: 0, kept: 0, retired: 0, added: 516, bank: 516 } },
@@ -428,6 +428,9 @@ const IMPORTS = [
     migration: require('../new-courses-13dec-config.cjs').migrationFor(course, 'bank'),
     expected: { published: 0, kept: 0, retired: 0, added: course.questions, bank: course.questions },
   })),
+  // Part A of the rest of her 13 Dec update: six banks gain only her new questions (and BUA203 follows LAG-ACS209), her
+  // LAG-FIN343 file of 13 Dec rewords one explanation, and ACC-CM303's first bank (update-13dec-a-config.cjs).
+  ...require('../update-13dec-a-config.cjs').bankImports(),
 ]
 
 module.exports = { IMPORTS }

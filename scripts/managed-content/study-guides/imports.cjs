@@ -217,6 +217,9 @@ const GUIDE_IMPORTS = [
   // ACC 307; their official titles already match the catalogue's. Each topic opens its bank topic of the same number.
   ...require('../new-courses-13dec-config.cjs').COURSES.map(course =>
     byNumber(course.code, course.contentKey, course.guideTime, '20261215')),
+  // Part A of the rest of the update: ACC-CM303's first guide after its bank (her ACC 303 cover), and GST 102's first
+  // guide, on the course its bank of 14 Dec created, with the owner's three layout fixes (update-13dec-a-config.cjs).
+  ...require('../update-13dec-a-config.cjs').guideImports(),
 ]
 
 /** A guide whose topics are its bank's, by number and name. */

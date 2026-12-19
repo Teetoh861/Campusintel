@@ -42,7 +42,7 @@ grant select, insert on outcome to service_role;
 
 set local role authenticated;
 select set_config('request.jwt.claims', jsonb_build_object('sub', pg_temp.u(1), 'session_id', pg_temp.s(1), 'role', 'authenticated')::text, true);
-select is((select array_agg(course_code order by course_code) from selected_courses), array['ACC-CM301', 'ACC-CM307']::text[], 'accounting: the student sees only their own course list');
+select is((select array_agg(course_code order by course_code) from selected_courses), array['ACC-CM301', 'ACC-CM303', 'ACC-CM307', 'LAG-ACS317']::text[], 'accounting: the student sees only their own course list');
 reset role;
 set local role authenticated;
 select set_config('request.jwt.claims', jsonb_build_object('sub', pg_temp.u(2), 'session_id', pg_temp.s(2), 'role', 'authenticated')::text, true);

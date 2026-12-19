@@ -109,12 +109,19 @@ const OFFICIAL_COURSES = {
   // semester from its catalogue course. As ACS213, a copy on a course of its own has no units.
   'ACS-CM207': { title: 'Economics of Insurance', level: '200-level', semesters: ['first-semester'] },
   // The owner's update of 13 Dec 2026: the catalogue's titles, level and semester. PSY-CM101's guide cover gives 2 units;
-  // GST102's gives none, so it has none. PSY-CM101's first guide follows its bank; GST102's guide waits.
+  // GST102's gives none, so it has none. PSY-CM101's first guide follows its bank; GST102's follows in part A of the update.
   'PSY-CM101': { title: 'Introduction to Psychology', level: '100-level', semesters: ['first-semester'], units: 2 },
   GST102: { title: 'Philosophy & Logic of Science', level: '100-level', semesters: ['first-semester'] },
   // The next courses of the update: titles from the owner's list and 14 Dec code decision, units from the guide covers.
   ...Object.fromEntries(require('../new-courses-13dec-config.cjs').COURSES.filter(course => course.bankTime).map(course =>
     [course.code, { title: course.title, level: `${course.level}-level`, semesters: ['first-semester'], units: course.units }])),
+  // ACC-CM303 Management Accounting, her ACC303 (catalogue code decided 15 Dec 2026), the same way; 3 units from her cover.
+  [require('../update-13dec-a-config.cjs').ACC_CM303.code]: { title: require('../update-13dec-a-config.cjs').ACC_CM303.title,
+    level: '300-level', semesters: ['first-semester'], units: require('../update-13dec-a-config.cjs').ACC_CM303.units },
+  // LAG-PRM109, LAG-BUA111's copy on Procurement 100 Level (owner, 17 Dec 2026): its catalogue course's title, level and
+  // semester. As ACS-CM207, a copy on a course of its own has no units.
+  [require('../update-13dec-a-config.cjs').LAG_PRM109.code]: { title: require('../update-13dec-a-config.cjs').LAG_PRM109.title,
+    level: require('../update-13dec-a-config.cjs').LAG_PRM109.level, semesters: require('../update-13dec-a-config.cjs').LAG_PRM109.semesters },
 }
 
 /** Exam length for the new courses: 50 questions; 40 minutes where the bank has calculation questions, 30 otherwise
@@ -174,6 +181,11 @@ const EXAM_MINUTES = {
   // misstatement (-10-018), so both Accounting courses get 40 minutes.
   ...Object.fromEntries(require('../new-courses-13dec-config.cjs').COURSES.filter(course => course.bankTime)
     .map(course => [course.code, course.minutes])),
+  // ACC-CM303 (part A of the update), its 291 questions read the same way: production, purchases and labour budgets
+  // (ACC303-02-016, -017, -019), cash receipts (ACC303-03-005, -006), variances and CVP, so 40 minutes.
+  [require('../update-13dec-a-config.cjs').ACC_CM303.code]: require('../update-13dec-a-config.cjs').ACC_CM303.minutes,
+  // LAG-PRM109 as LAG-BUA111, its source.
+  [require('../update-13dec-a-config.cjs').LAG_PRM109.code]: require('../update-13dec-a-config.cjs').LAG_PRM109.minutes,
 }
 
 module.exports = { APPROVED_ANSWER_KEY_CHANGES, EXAM_MINUTES, EXAM_QUESTIONS, OFFICIAL_COURSES }

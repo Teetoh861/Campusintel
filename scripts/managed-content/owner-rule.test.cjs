@@ -224,7 +224,9 @@ test('the build-time study module lists what every course publishes after every 
   // guide takes the place of its 7-topic guide (FIN-CM101's copy follows), and ECO201 gets its first guide; the owner's
   // final pack adds BUA313 and LAG-EHR215, first guides for ECO203 and LAG-BUA221, and her theory for 33 courses. On 1 Dec
   // 2026 her pack adds theory for 18 more courses, and ACS-CM207 publishes ACS207's guide, bank and theory as a copy. On 10
-  // Dec 2026 her LAG-FIN343 update adds 20 questions and seven theory questions.
+  // Dec 2026 her LAG-FIN343 update adds 20 questions and seven theory questions. Part A of the rest of her 13 Dec update
+  // adds questions to six banks and BUA203's copy, ACC-CM303, GST102's guide and the first theory of BUA201, BUA205 and
+  // ACC-CM303, and LAG-PRM109 publishes LAG-BUA111's guide and bank as a copy.
   const { copies, later } = buildImports(manifest)
   const layers = require('./layers.cjs').contentLayers(manifest)
   const { publishedWithTheory, publishedWithTheory1Dec, theory1DecPlan, theoryPlan } = require('./theory-packs.cjs')
@@ -234,18 +236,20 @@ test('the build-time study module lists what every course publishes after every 
   const baseline = publishedWithTheory1Dec(publishedWithTheory(layers.after, theory), theory1DecPlan(banks, theory))
   const afterBatch8 = batch8.publishedWithReplacement(baseline, batch8.replacementPlan(layers, baseline))
   const afterBatch9 = batch9.publishedWithCorrection(afterBatch8, batch9.correctionPlan(layers, afterBatch8))
-  assert.equal(module, publishedStudyModule(require('./new-courses-13dec.cjs').publishedWithPacks(
-    batch10.publishedWithUpdate(afterBatch9, batch10.updatePlan(layers, afterBatch9)), banks)))
+  const update10 = batch10.updatePlan(layers, afterBatch9)
+  const afterBatch11 = require('./new-courses-13dec.cjs').publishedWithPacks(batch10.publishedWithUpdate(afterBatch9, update10), banks)
+  const batch12 = require('./update-13dec-a.cjs')
+  assert.equal(module, publishedStudyModule(batch12.publishedWithUpdate(afterBatch11, batch12.updatePlan(layers, afterBatch11, update10))))
   const guideCopies = guideCopyPlans(layers.allGuides, [...copies, ...later.filter(plan => plan.copyOf && !plan.revises)], manifest)
     .filter(plan => !plan.newCourse)
   assert.deepEqual(publishedWithCopies(after, copies, guideCopies).courses.map(course => course.slug),
     layers.after.courses.map(course => course.slug).slice(0, after.registry.length), 'the later courses come after the others')
-  assert.match(module, /"business-statistics": \{ notes: 8, cbt: 899, theory: 0 \},/)
+  assert.match(module, /"business-statistics": \{ notes: 8, cbt: 939, theory: 0 \},/)
   assert.match(module, /"use-of-english": \{ notes: 15, cbt: 650, theory: 0 \},/)
   assert.match(module, /"entrepreneurship-innovation": \{ notes: 7, cbt: 389, theory: 0 \},/)
   assert.match(module, /"principles-economics": \{ notes: 10, cbt: 136, theory: 0 \},/)
   assert.match(module, /"labour-history": \{ notes: 6, cbt: 112, theory: 0 \},/)
-  assert.match(module, /"consumer-behaviour": \{ notes: 8, cbt: 119, theory: 24 \},/)
+  assert.match(module, /"consumer-behaviour": \{ notes: 8, cbt: 142, theory: 24 \},/)
   assert.match(module, /"introduction-finance": \{ notes: 8, cbt: 381, theory: 24 \},/)
   assert.match(module, /"introduction-finance-fin-cm101": \{ notes: 8, cbt: 381, theory: 24 \},/)
   assert.match(module, /"introduction-microeconomics": \{ notes: 12, cbt: 859, theory: 33 \},/)
@@ -260,9 +264,9 @@ test('the build-time study module lists what every course publishes after every 
   assert.match(module, /"foundation-employment-relations": \{ notes: 11, cbt: 72, theory: 34 \},/)
   assert.match(module, /"procurement-planning-budgeting": \{ notes: 12, cbt: 164, theory: 0 \},/)
   assert.match(module, /"introduction-psychology": \{ notes: 8, cbt: 262, theory: 0 \},/)
-  assert.match(module, /"philosophy-logic-science": \{ notes: 0, cbt: 55, theory: 0 \},/)
+  assert.match(module, /"philosophy-logic-science": \{ notes: 7, cbt: 55, theory: 0 \},/)
   // The theory of the 30 courses her checklist marks, BUA303, BUA310 and BUA319 (owner, 1 Dec 2026), and the three copies;
   // her pack of 1 Dec's 18 more courses and ACS-CM207's copy.
-  assert.equal((module.match(/theory: [1-9]/g) ?? []).length, 58)
-  assert.equal((module.match(/^ {2}"/gm) ?? []).length, after.registry.length + 64)
+  assert.equal((module.match(/theory: [1-9]/g) ?? []).length, 61)
+  assert.equal((module.match(/^ {2}"/gm) ?? []).length, after.registry.length + 66)
 })

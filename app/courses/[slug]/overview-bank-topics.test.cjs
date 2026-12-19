@@ -75,7 +75,7 @@ test('every imported course has its bank topics, which its practice draws from',
   // two copies on new courses, FIN-CM101 and ACS213 (28 Nov 2026), INS305 (29 Nov 2026), and batches 5 and 6's 18 new
   // banks and two copies on new courses, FIN313 and ACS317 (29 Nov 2026), the final pack's BUA313 and LAG-EHR215 (30 Nov 2026),
   // and ACS-CM207, a copy of ACS207 on a new course (1 Dec 2026).
-  assert.equal(OFFICIAL_BANK_COURSES.length, 83)
+  assert.equal(OFFICIAL_BANK_COURSES.length, 85)
 }))
 
 test('the overview lists the course outcomes and how it is assessed, and leaves out what it does not have', async () => withTsx(async () => {

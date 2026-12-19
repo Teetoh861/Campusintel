@@ -73,7 +73,7 @@ function contentLayers(manifest = buildManifest()) {
     // A revision of wording only (the final pack, 30 Nov 2026), and a copy's that follows one, changes no topic, so no
     // button moves: it relinks nothing.
     const followed = plan.copyOf ? later.find(other => other.migration === plan.source) : plan
-    if (followed.wording) {
+    if (followed.wording || followed.keepsTopics) {
       const before = later.find(other => other.migration === plan.previous) ?? [...plans, ...copies].find(other => other.migration === plan.previous)
       assert.deepEqual(plan.sections, before.sections ?? before.bank.topics, `${plan.code}: a revision of wording only keeps its topics`)
       assert.ok(!plan.guidePractice, `${plan.code}: a revision of wording only moves no button`)

@@ -135,7 +135,7 @@ select set_config('request.jwt.claims', jsonb_build_object('sub', pg_temp.u(2), 
 select is((select jsonb_agg(jsonb_build_array(topic, bank_size) order by ordinal) from public.published_cbt_topics('c41c60ac-acf5-55d5-92c5-9dd69f45d9d4',
   '["Problems and Scope of Philosophy","Metaphysics as a Branch of Philosophy","Epistemology as a Branch of Philosophy","Ethics and Aesthetics","Socio-Political Philosophy","Logic, Inference and Argument","Fallacies and Conditional Statements"]'::jsonb)), '[["Problems and Scope of Philosophy",7],["Metaphysics as a Branch of Philosophy",9],["Epistemology as a Branch of Philosophy",7],["Ethics and Aesthetics",10],["Socio-Political Philosophy",4],["Logic, Inference and Argument",5],["Fallacies and Conditional Statements",13]]'::jsonb,
   'GST102: every topic is in source order, with its full question count');
-select is((select count(*)::int from public.read_published_managed_content('c41c60ac-acf5-55d5-92c5-9dd69f45d9d4')), 0, 'GST102: its study content is offered, and the content read withholds CBT answers');
+select is((select count(*)::int from public.read_published_managed_content('c41c60ac-acf5-55d5-92c5-9dd69f45d9d4')), 8, 'GST102: its study content is offered (its guide''s 7 topics and overview), and the content read withholds CBT answers');
 reset role;
 set local role service_role;
 insert into outcome values ('GST102:topic:1', public.practice_start(pg_temp.s(2), '1c44bda8-d1da-572a-93cc-3aee4429ca43', 'c41c60ac-acf5-55d5-92c5-9dd69f45d9d4', 'new', null, 10, 10800, '[]', null, null, null, 'instant', 'Problems and Scope of Philosophy'));

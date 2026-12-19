@@ -277,7 +277,9 @@ test('each import is its own migration, after the newest on origin, in statement
   assert.deepEqual(names, ['20261112110000_study_guide_notes.sql', '20261112120000_study_guide_gst111.sql', IMPORTS_MIGRATION,
     ...later.map(plan => plan.migration), ...[...GUIDE_COPIES.map(entry => entry.migration), ...laterGuides.map(plan => plan.migration),
       GUIDE_UPDATE_MIGRATION, ...GUIDE_REPLACEMENTS.map(entry => entry.migration),
-      require('./final-pack.cjs').FINAL_PACK_GUIDE_MIGRATION, require('./pack-1dec.cjs').PACK_1DEC_GUIDE_MIGRATION].sort()],
+      require('./final-pack.cjs').FINAL_PACK_GUIDE_MIGRATION, require('./pack-1dec.cjs').PACK_1DEC_GUIDE_MIGRATION,
+      // LAG-PRM109's copy of LAG-BUA111's guide, planned with part A of the 13 Dec update, which it follows.
+      require('../update-13dec-a-config.cjs').LAG_PRM109.guideMigration].sort()],
   'no other study guide migration exists')
   assert.deepEqual(GUIDE_IMPORTS.map(entry => entry.migration), [...guides, ...laterGuides].map(plan => plan.migration))
 })

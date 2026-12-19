@@ -94,13 +94,13 @@ select is(
    where institutional_courses.id between '50000000-0000-4000-8000-000000000102'
                                       and '50000000-0000-4000-8000-000000000149'
      and (institutional_courses.repository_course_id is not null or institutional_courses.is_free)),
-  array['PRM101=introduction-procurement-1', 'PRM201=procurement-planning-budgeting',
+  array['LAG-PRM109=principles-marketing-lag-prm109', 'PRM101=introduction-procurement-1', 'PRM201=procurement-planning-budgeting',
     'PRM203=project-quality-management-procurement', 'PRM205=essentials-supply-chain-management',
     'PRM207=operations-management', 'ACS101=introduction-actuarial-science',
     'ACS-CM201=differential-calculus-actuarial-science', 'ACS-CM203=mathematical-statistics-actuarial-science',
     'ACS-CM205=introductory-actuarial-finance', 'ACS-CM207=economics-insurance-acs-cm207', 'LAG-ACS213=mathematics-business',
     'BUA319=e-commerce', 'BUA321=business-start-up', 'BUA323=supply-chain-management']::text[],
-  'new catalogue rows infer no content links or free-tier status; only official banks link theirs (ACS101, LAG-ACS213, from the replacement banks five Procurement courses, from Ready Materials batch 6 ACS-CM201, ACS-CM203, ACS-CM205, BUA319, BUA321 and BUA323, and ACS-CM207 its copy of ACS207, 1 Dec 2026)'
+  'new catalogue rows infer no content links or free-tier status; only official banks link theirs (ACS101, LAG-ACS213, from the replacement banks five Procurement courses, from Ready Materials batch 6 ACS-CM201, ACS-CM203, ACS-CM205, BUA319, BUA321 and BUA323, ACS-CM207 its copy of ACS207, 1 Dec 2026, and LAG-PRM109 its copy of LAG-BUA111, part A of the 13 Dec update)'
 );
 
 select is(
@@ -167,7 +167,7 @@ select is(
 select is(
   (select array_agg(course_code order by course_code) from v1_1_selection
    where department_key = 'business-administration' and level_key = '300-level' and period_key = 'first-semester'),
-  array['BUA303', 'BUA305', 'BUA310', 'BUA313', 'BUA319', 'BUA321', 'BUA323', 'BUS254']::text[],
+  array['BUA303', 'BUA305', 'BUA310', 'BUA313', 'BUA319', 'BUA321', 'BUA323']::text[],
   'BUA 300L First Semester includes the eight updated owner-approved courses'
 );
 
@@ -205,8 +205,8 @@ select is(
    where department_key in ('accounting', 'business-administration', 'ehrm',
                             'finance', 'insurance', 'taxation')
      and level_key in ('100-level', '200-level')),
-  189,
-  'all six predecessor departments retain their 188 mappings, plus Finance 200L First Semester LAG-ACS213 (3 Dec 2026)'
+  190,
+  'all six predecessor departments retain their 188 mappings, plus Finance 200L First Semester LAG-ACS213 (3 Dec 2026) and Business Administration 200L Second Semester ACC121 (13 Dec 2026, part A); Finance 200L Second Semester shows EHR206 in place of HER206'
 );
 
 select * from finish();

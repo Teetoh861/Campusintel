@@ -170,6 +170,10 @@ export const OFFICIAL_BANK_COURSES: Course[] = [
     title: "Financial Reporting I", level: 300, semester: 1, credits: 3, textbooks: [], topics: [], examFocus: [], resources: [] },
   { id: "bank-ACC-CM307", contentKey: "auditing-assurance-1", slug: "auditing-assurance-1", code: "ACC-CM307",
     title: "Auditing and Assurance I", level: 300, semester: 1, credits: 3, textbooks: [], topics: [], examFocus: [], resources: [] },
+  { id: "bank-ACC-CM303", contentKey: "management-accounting", slug: "management-accounting", code: "ACC-CM303",
+    title: "Management Accounting", level: 300, semester: 1, credits: 3, textbooks: [], topics: [], examFocus: [], resources: [] },
+  { id: "bank-LAG-PRM109", contentKey: "principles-marketing-lag-prm109", slug: "principles-marketing-lag-prm109", code: "LAG-PRM109",
+    title: "Principles of Marketing", level: 100, semester: 1, textbooks: [], topics: [], examFocus: [], resources: [] },
 ]
 
 export const OFFICIAL_BANK_QUIZZES: Readonly<Record<string, { courseSlug: string; courseCode: string; title: string;
@@ -339,5 +343,9 @@ export const OFFICIAL_BANK_QUIZZES: Readonly<Record<string, { courseSlug: string
   "financial-reporting-1": { courseSlug: "financial-reporting-1", courseCode: "ACC-CM301", title: "Financial Reporting I",
     maxQuizQuestions: 50, quizDurationMinutes: 40 },
   "auditing-assurance-1": { courseSlug: "auditing-assurance-1", courseCode: "ACC-CM307", title: "Auditing and Assurance I",
+    maxQuizQuestions: 50, quizDurationMinutes: 40 },
+  "management-accounting": { courseSlug: "management-accounting", courseCode: "ACC-CM303", title: "Management Accounting",
+    maxQuizQuestions: 50, quizDurationMinutes: 40 },
+  "principles-marketing-lag-prm109": { courseSlug: "principles-marketing-lag-prm109", courseCode: "LAG-PRM109", title: "Principles of Marketing",
     maxQuizQuestions: 50, quizDurationMinutes: 40 },
 }
