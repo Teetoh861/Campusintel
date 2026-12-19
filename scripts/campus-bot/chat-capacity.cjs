@@ -44,7 +44,11 @@ function passages(payload) {
 
 /** The same final published state used by the managed-content parity tests. */
 function publishedTopics() {
-  const { plans: banks, copies, later, guides, guideCopies, laterGuides, after } = contentLayers()
+  const layers = contentLayers()
+  const { plans: banks, copies, later, guides, guideCopies, laterGuides } = layers
+  const handoff = require('../managed-content/handoff-8dec.cjs')
+  const before = handoff.priorState(layers)
+  const after = handoff.publishedWithUpdate(before, handoff.updatePlan(layers, before))
   const catalogue = loadSource().courses
   return after.courses.flatMap(course => {
     const repository = catalogue.find(row => row.contentKey === course.contentKey)

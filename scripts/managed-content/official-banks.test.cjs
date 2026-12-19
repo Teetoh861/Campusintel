@@ -11,13 +11,13 @@ const { bankFor, convertQuestion, givesAnswerAwayByLength, loadBanks, loadIdenti
 const SOURCE = path.join(__dirname, 'official-banks/source')
 const banks = loadBanks()
 
-test('every committed bank matches MANIFEST.csv: 147 banks of 87 courses, 47,920 questions', () => {
-  assert.equal(banks.size, 147)
-  assert.equal(new Set([...banks.values()].map(bank => bank.code)).size, 87,
+test('every committed bank matches MANIFEST.csv: 155 banks of 89 courses, 50601 questions', () => {
+  assert.equal(banks.size, 155)
+  assert.equal(new Set([...banks.values()].map(bank => bank.code)).size, 89,
     'ENT211 has three banks; the other nine batch 2 courses, the 13 merged banks\' courses and BUA305 two, each in its own batch; '
       + 'the final pack adds a file for 24 courses and the banks of BUA313 and LAG-EHR215; her pack of 1 Dec a file for 10 courses; '
       + 'her LAG-FIN343 update of 10 Dec a file for one')
-  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 47920)
+  assert.equal([...banks.values()].reduce((sum, bank) => sum + bank.questions.length, 0), 50601)
   // Her pack of 1 Dec 2026: her files of 10 banks on the site, reworded, with the same questions and topics.
   assert.deepEqual([...banks.values()].filter(bank => bank.batch === 'final-pack-2026-12-01')
     .map(bank => [bank.code, bank.questions.length, bank.topics.length]), [
@@ -129,7 +129,7 @@ test('a course with two committed banks names its batch', () => {
   assert.equal(bankFor(banks, 'ENT211', 'batch-1').questions.length, 620)
   assert.equal(bankFor(banks, 'ENT211', 'ready-materials-batch-2').questions.length, 389)
   assert.throws(() => bankFor(banks, 'ENT211'), /must name its batch/)
-  assert.equal(bankFor(banks, 'GST111').questions.length, 650)
+  assert.equal(bankFor(banks, 'GST111', 'batch-1').questions.length, 650)
 })
 
 test('a question with an unknown answer letter or out-of-order options is refused', () => {
@@ -401,7 +401,8 @@ test('the copies follow their sources\' revisions: each is its source\'s bank ex
   assert.deepEqual(revisions.map(plan => [plan.code, plan.copyOf, plan.counts.bank, plan.counts.retired, plan.counts.added]), [
     ['BUA203', 'LAG-ACS209', 899, 4, 39], ['LAG-BUA210', 'LAG-ACS213', 1284, 5, 27], ['ACS213', 'LAG-ACS213', 1284, 5, 27],
     ['FIN-CM101', 'FIN101', 381, 7, 83], ['FIN-CM101', 'FIN101', 381, 0, 0], ['FIN-CM101', 'FIN101', 381, 0, 0],
-    ['FIN313', 'FIN-CM313', 168, 0, 0], ['ACS317', 'LAG-ACS317', 113, 0, 0]])
+    ['FIN313', 'FIN-CM313', 168, 0, 0], ['ACS317', 'LAG-ACS317', 113, 0, 0],
+    ['ACS317', 'LAG-ACS317', 113, 0, 0]])
   for (const plan of revisions) {
     const source = all.find(entry => entry.migration === plan.source)
     assert.deepEqual(publishedCbt(plan).map(row => [row.sourceKey, row.payload]), publishedCbt(source).map(row => [row.sourceKey, row.payload]))

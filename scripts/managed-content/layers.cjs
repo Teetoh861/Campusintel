@@ -70,6 +70,8 @@ function contentLayers(manifest = buildManifest()) {
   const v2 = later.filter(plan => plan.v2)
   assert.ok(v2.every(plan => plan.migration > GUIDE_UPDATE_MIGRATION), 'the v2 revisions follow the study guide updates')
   for (const plan of [...v2].sort((left, right) => left.migration < right.migration ? -1 : 1)) {
+    // This pack replaces the whole guides after its banks; earlier guides retain their historical buttons until then.
+    if (plan.handoff8Dec) continue
     // A revision of wording only (the final pack, 30 Nov 2026), and a copy's that follows one, changes no topic, so no
     // button moves: it relinks nothing.
     const followed = plan.copyOf ? later.find(other => other.migration === plan.source) : plan

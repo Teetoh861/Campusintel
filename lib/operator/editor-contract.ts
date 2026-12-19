@@ -11,7 +11,12 @@ const requiredText = (limit: number) => z.string().max(limit).refine(value => va
 const optionalText = (limit: number) => requiredText(limit).optional()
 const textContent = z.object({ title: requiredText(240), body: requiredText(200000) }).strict()
 const studyText = requiredText(10000)
+export const outlineMapContent = z.object({ title: requiredText(240), intro: studyText,
+  headers: z.tuple([studyText, studyText]),
+  rows: z.array(z.object({ official: studyText, topics: studyText }).strict()).min(1).max(200),
+}).strict()
 export const courseOverviewContent = textContent.extend({
+  outlineMap: outlineMapContent.optional(),
   topics: z.array(z.object({ chapter: studyText, description: studyText }).strict()).max(200).optional(),
   examFocus: z.array(studyText).max(200).optional(),
   keyTakeaways: z.array(z.object({ title: studyText, description: studyText }).strict()).max(200).optional(),
@@ -47,13 +52,16 @@ const guideBlocks = (depth: number): z.ZodType<GuideBlock[]> => z.array(z.union(
     .strict().refine(table => table.rows.every(row => row.length === table.header.length)),
 ])).min(1).max(2000)
 const guideTopicContent = textContent.extend({ noteType: z.literal('guide_topic'),
+  format: z.literal('sections').optional(), recapTitle: requiredText(240).optional(),
   number: z.number().int().min(1).max(99), mustKnow: guideInline, introMore: guideBlocks(0).optional(),
   lessons: z.array(z.object({ number: z.string().regex(/^[1-9]\d?\.[1-9]\d?$/), title: requiredText(240),
-    mustKnow: guideBlocks(0), explainMore: guideBlocks(0).optional() }).strict()).min(1).max(50),
+    mustKnow: guideBlocks(0).or(z.tuple([])), explainMore: guideBlocks(0).optional() }).strict()).min(1).max(50),
   recap: guideBlocks(0),
   theory: z.object({ itemId: uuid, question: guideBlocks(0) }).strict().optional(),
   practice: z.array(z.object({ topic: requiredText(240), named: z.boolean() }).strict()).min(1).max(10).optional(),
-}).strict()
+}).strict().refine(topic => topic.format === 'sections'
+  ? topic.introMore !== undefined && topic.recapTitle !== undefined && topic.theory === undefined
+  : topic.recapTitle === undefined && topic.lessons.every(lesson => lesson.mustKnow.length > 0))
 export type GuideTopicPayload = z.infer<typeof guideTopicContent>
 /** A guide's tree of text and one line of it, for other kinds that carry it (a model answer's blocks, a rubric's points). */
 export const guideBlockList = guideBlocks(0)

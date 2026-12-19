@@ -234,14 +234,14 @@ test('the build-time study module lists what every course publishes after every 
   const baseline = publishedWithTheory1Dec(publishedWithTheory(layers.after, theory), theory1DecPlan(banks, theory))
   const afterBatch8 = batch8.publishedWithReplacement(baseline, batch8.replacementPlan(layers, baseline))
   const afterBatch9 = batch9.publishedWithCorrection(afterBatch8, batch9.correctionPlan(layers, afterBatch8))
-  assert.equal(module, publishedStudyModule(require('./new-courses-13dec.cjs').publishedWithPacks(
-    batch10.publishedWithUpdate(afterBatch9, batch10.updatePlan(layers, afterBatch9)), banks)))
+  assert.equal(module, publishedStudyModule(require('./handoff-8dec.cjs').publishedWithUpdate(
+    require('./handoff-8dec.cjs').priorState(layers), require('./handoff-8dec.cjs').updatePlan(layers, require('./handoff-8dec.cjs').priorState(layers)))))
   const guideCopies = guideCopyPlans(layers.allGuides, [...copies, ...later.filter(plan => plan.copyOf && !plan.revises)], manifest)
     .filter(plan => !plan.newCourse)
   assert.deepEqual(publishedWithCopies(after, copies, guideCopies).courses.map(course => course.slug),
     layers.after.courses.map(course => course.slug).slice(0, after.registry.length), 'the later courses come after the others')
   assert.match(module, /"business-statistics": \{ notes: 8, cbt: 899, theory: 0 \},/)
-  assert.match(module, /"use-of-english": \{ notes: 15, cbt: 650, theory: 0 \},/)
+  assert.match(module, /"use-of-english": \{ notes: 14, cbt: 1025, theory: 0 \},/)
   assert.match(module, /"entrepreneurship-innovation": \{ notes: 7, cbt: 389, theory: 0 \},/)
   assert.match(module, /"principles-economics": \{ notes: 10, cbt: 136, theory: 0 \},/)
   assert.match(module, /"labour-history": \{ notes: 6, cbt: 112, theory: 0 \},/)

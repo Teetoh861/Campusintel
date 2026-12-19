@@ -3,6 +3,26 @@
 -- with nothing changed, and rollback brings back the text from before.
 begin;
 select no_plan();
+-- BEGIN handoff-8dec rollback
+select is(private.handoff_8dec_acs317_guide('rollback'), 'rolled-back', 'ACS317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_gst111_guide('rollback'), 'rolled-back', 'GST111: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_lag_acs317_guide('rollback'), 'rolled-back', 'LAG-ACS317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_lag_fin321_guide('rollback'), 'rolled-back', 'LAG-FIN321: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm317_guide('rollback'), 'rolled-back', 'FIN-CM317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm315_guide('rollback'), 'rolled-back', 'FIN-CM315: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm305_guide('rollback'), 'rolled-back', 'FIN-CM305: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.study_guide('study_guide_gst212', 'rollback'), 'rolled-back', 'GST212: first 8 Dec guide rolled back for this earlier-layer test');
+select is(private.study_guide('study_guide_gst112', 'rollback'), 'rolled-back', 'GST112: first 8 Dec guide rolled back for this earlier-layer test');
+select is(private.official_bank_acs317_revision('rollback'), 'unchanged', 'ACS317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst212('rollback'), 'rolled-back', 'GST212: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst112('rollback'), 'rolled-back', 'GST112: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst111_revision('rollback'), 'rolled-back', 'GST111: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_lag_acs317_revision('rollback'), 'unchanged', 'LAG-ACS317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_lag_fin321_revision('rollback'), 'unchanged', 'LAG-FIN321: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm317_revision('rollback'), 'unchanged', 'FIN-CM317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm315_revision('rollback'), 'unchanged', 'FIN-CM315: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm305_revision('rollback'), 'unchanged', 'FIN-CM305: handoff bank rolled back for this earlier-layer test');
+-- END handoff-8dec rollback
 select is(private.new_courses_13dec_acc_cm307_theory('rollback'), 'rolled-back', 'ACC-CM307: 13 Dec theory rolled back for this test');
 select is(private.new_courses_13dec_acc_cm301_theory('rollback'), 'rolled-back', 'ACC-CM301: 13 Dec theory rolled back for this test');
 select is(private.new_courses_13dec_ehr303_theory('rollback'), 'rolled-back', 'EHR303: 13 Dec theory rolled back for this test');
@@ -75,7 +95,7 @@ select is(private.owner_content_rule('rollback'), 'rolled-back', 'the owner cont
 -- Every other guide; the copies and the two guide replacements of 30 Nov 2026 were rolled back above.
 select is(private.study_guide(guide, 'rollback'), 'rolled-back', format('%s rolled back for this test', guide))
   from private.study_guides where guide not in ('study_guide_bua203', 'study_guide_lag_bua221', 'study_guide_lag_bua210', 'study_guide_fin101_replacement',
-    'study_guide_fin_cm101_replacement') order by guide;
+    'study_guide_fin_cm101_replacement', 'study_guide_gst112', 'study_guide_gst212') order by guide;
 
 create function pg_temp.overview(p_slug text) returns uuid language sql as $$
   select i.id from public.managed_content_items i join public.courses c on c.id = i.course_id
@@ -97,7 +117,10 @@ create function pg_temp.state() returns jsonb language sql as $$
 -- their revision three and the owner content rule their revision four. The rule wrote revision three of six more:
 -- GST 112, BUA 202, BUA 204, GST 212, BUA 216 and BUA 218.
 create function pg_temp.current(p_slug text) returns integer language sql as $$
-  select case when p_slug in ('use-of-english', 'financial-accounting-1', 'principles-business-administration',
+  -- Current revisions retained by the 8 Dec handoff.
+  select case when p_slug = 'use-of-english' then 5
+    when p_slug in ('nigerian-peoples-and-culture', 'philosophy-logic-human-existence') then 4
+    when p_slug in ('use-of-english', 'financial-accounting-1', 'principles-business-administration',
     'leadership-governance', 'entrepreneurship-innovation') then 4
     when p_slug in ('nigerian-peoples-and-culture', 'principles-business-administration-2', 'quantitative-analysis-management',
       'philosophy-logic-human-existence', 'introduction-financial-management', 'bua218') then 3
@@ -105,8 +128,8 @@ create function pg_temp.current(p_slug text) returns integer language sql as $$
     when p_slug = 'consumer-behaviour' then 3 else 2 end $$;
 select is((select jsonb_build_array(i.current_revision, r.authored_by) from public.managed_content_items i
     join public.managed_content_revisions r on r.item_id = i.id and r.revision = i.current_revision
-    where i.id = pg_temp.overview('use-of-english')), '[4, "00000000-0000-4000-8000-000000000046"]'::jsonb,
-  'GST111 keeps the rolled-back owner content rule revision as its current one');
+    where i.id = pg_temp.overview('use-of-english')), '[5, "00000000-0000-4000-8000-000000000062"]'::jsonb,
+  'GST111 keeps the rolled-back 8 Dec overview revision as its current one');
 select is((select authored_by from public.managed_content_revisions where item_id = pg_temp.overview('use-of-english')
     and revision = 3), '00000000-0000-4000-8000-000000000045'::uuid, 'with the rolled-back guide revision before it');
 create temporary table revised (slug text primary key) on commit drop;
@@ -213,9 +236,9 @@ rollback to savepoint published_edit;
 
 savepoint draft_edit;
 insert into public.managed_content_revisions (item_id, revision, payload, authored_by)
-  select pg_temp.overview('use-of-english'), 5, jsonb_set(pg_temp.published('use-of-english'), '{body}', '"Draft"'),
+  select pg_temp.overview('use-of-english'), 6, jsonb_set(pg_temp.published('use-of-english'), '{body}', '"Draft"'),
     '11111111-1111-4111-8111-111111111111';
-update public.managed_content_items set current_revision = 5, lock_version = lock_version + 1
+update public.managed_content_items set current_revision = 6, lock_version = lock_version + 1
   where id = pg_temp.overview('use-of-english');
 create temporary table draft_edit on commit drop as select pg_temp.state() state;
 select throws_ok($$select private.course_overview_revisions('apply')$$, 'P0001',

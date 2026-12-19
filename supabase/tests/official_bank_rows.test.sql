@@ -2,6 +2,26 @@
 -- row is refused before anything changes, and a bank is rebuilt in ordinal order whatever order its rows are stored in.
 begin;
 select no_plan();
+-- BEGIN handoff-8dec rollback
+select is(private.handoff_8dec_acs317_guide('rollback'), 'rolled-back', 'ACS317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_gst111_guide('rollback'), 'rolled-back', 'GST111: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_lag_acs317_guide('rollback'), 'rolled-back', 'LAG-ACS317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_lag_fin321_guide('rollback'), 'rolled-back', 'LAG-FIN321: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm317_guide('rollback'), 'rolled-back', 'FIN-CM317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm315_guide('rollback'), 'rolled-back', 'FIN-CM315: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm305_guide('rollback'), 'rolled-back', 'FIN-CM305: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.study_guide('study_guide_gst212', 'rollback'), 'rolled-back', 'GST212: first 8 Dec guide rolled back for this earlier-layer test');
+select is(private.study_guide('study_guide_gst112', 'rollback'), 'rolled-back', 'GST112: first 8 Dec guide rolled back for this earlier-layer test');
+select is(private.official_bank_acs317_revision('rollback'), 'unchanged', 'ACS317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst212('rollback'), 'rolled-back', 'GST212: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst112('rollback'), 'rolled-back', 'GST112: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst111_revision('rollback'), 'rolled-back', 'GST111: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_lag_acs317_revision('rollback'), 'unchanged', 'LAG-ACS317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_lag_fin321_revision('rollback'), 'unchanged', 'LAG-FIN321: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm317_revision('rollback'), 'unchanged', 'FIN-CM317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm315_revision('rollback'), 'unchanged', 'FIN-CM315: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm305_revision('rollback'), 'unchanged', 'FIN-CM305: handoff bank rolled back for this earlier-layer test');
+-- END handoff-8dec rollback
 
 -- ---------------------------------------------------------------------------
 -- Access: RLS is on, and no student, visitor or service key can read the table or call the rebuild.
@@ -35,7 +55,7 @@ select set_config('request.jwt.claims', null, true);
 -- ---------------------------------------------------------------------------
 -- Every imported bank's rows match its summary.
 -- ---------------------------------------------------------------------------
-select is((select count(*)::int from private.official_bank_rows where part = 'bank'), 163, 'the 163 imported banks each have a summary row, including the first PSY-CM101 and GST102 banks of 13 Dec 2026');
+select is((select count(*)::int from private.official_bank_rows where part = 'bank'), 172, 'the 172 imported banks each have a summary row, including the first PSY-CM101 and GST102 banks of 13 Dec 2026');
 select is((select array_agg(r.bank order by r.bank) from private.official_bank_rows r where r.part = 'bank'
     and private.official_bank_source(r.bank, r.value->>'code') is null), null, 'every bank rebuilds from its rows');
 

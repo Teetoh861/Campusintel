@@ -123,7 +123,8 @@ function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersede
     ...(fs.existsSync(pack1DecDir) ? { [PACK_1DEC_SUPERSEDED]: sourceDigests(pack1DecDir) } : {}),
     [PACK_2DEC_SUPERSEDED]: sourceDigests(PACK_2DEC_SUPERSEDED_DIR),
     [PACK_6DEC_SUPERSEDED]: sourceDigests(PACK_6DEC_SUPERSEDED_DIR),
-    [PACK_10DEC_SUPERSEDED]: sourceDigests(PACK_10DEC_SUPERSEDED_DIR) },
+    [PACK_10DEC_SUPERSEDED]: sourceDigests(PACK_10DEC_SUPERSEDED_DIR),
+    [require('./handoff-8dec-config.cjs').ARCHIVE]: sourceDigests(require('./handoff-8dec-config.cjs').ARCHIVE_DIR) },
     'study guide sources differ from scripts/managed-content/study-guides/manifest.json')
   // Each pack's superseded files are exactly the files it names, each different from the file that replaced it: her file
   // of the next pack that changes it, or her current file.
@@ -172,7 +173,8 @@ function guideFile(code, name, imported) {
   const pack10Dec = imported !== 'current' && PACK_10DEC_UPDATES[code]?.includes(name)
   return fs.readFileSync(path.join(replaced ? SUPERSEDED_DIR : finalPack ? FINAL_PACK_SUPERSEDED_DIR
     : pack1Dec ? PACK_1DEC_SUPERSEDED_DIR : pack2Dec ? PACK_2DEC_SUPERSEDED_DIR : pack6Dec ? PACK_6DEC_SUPERSEDED_DIR
-      : pack10Dec ? PACK_10DEC_SUPERSEDED_DIR : SOURCE_DIR,
+      : pack10Dec ? PACK_10DEC_SUPERSEDED_DIR : imported !== 'current' && require('./handoff-8dec-config.cjs').REPLACED.includes(code)
+        ? require('./handoff-8dec-config.cjs').ARCHIVE_DIR : SOURCE_DIR,
   code, name), 'utf8')
 }
 
@@ -181,7 +183,8 @@ function guideFile(code, name, imported) {
  *  replaced whole has the topics of its superseded files. */
 function readGuide(code, imported = true) {
   const whole = imported === true ? replacedFiles(code) : null
-  const names = (whole ?? fs.readdirSync(path.join(SOURCE_DIR, code))).filter(name => /^T[1-9]\d*\.md$/.test(name))
+  const historical = imported !== 'current' && require('./handoff-8dec-config.cjs').REPLACED.includes(code)
+  const names = (whole ?? fs.readdirSync(path.join(historical ? require('./handoff-8dec-config.cjs').ARCHIVE_DIR : SOURCE_DIR, code))).filter(name => /^T[1-9]\d*\.md$/.test(name))
     .sort((a, b) => Number(a.slice(1, -3)) - Number(b.slice(1, -3)))
   const topics = names.map((name, index) => {
     const topic = parseTopic(guideFile(code, name, imported), `${code}/${name}`)
@@ -230,8 +233,9 @@ function guideTopicPayload(topic, questionId, practice) {
   // A preface (parse.cjs) is shown first under "What you must know".
   const introMore = [...(topic.preface ?? []), ...(topic.introMore ?? [])]
   return { title: topic.title, body: plainInline(mustKnow), noteType: 'guide_topic', number: topic.number,
+    ...(topic.format === 'sections' ? { format: 'sections', recapTitle: topic.recapTitle } : {}),
     mustKnow, ...(introMore.length ? { introMore } : {}), lessons: topic.lessons,
-    recap: topic.recap, ...(questionId === null ? {} : { theory: { itemId: questionId, question: topic.theory.question } }),
+    recap: topic.recap, ...(questionId === null || topic.format === 'sections' ? {} : { theory: { itemId: questionId, question: topic.theory.question } }),
     ...(practice.length ? { practice } : {}) }
 }
 
@@ -372,7 +376,8 @@ function guidePlan(entry, manifest, bankPlans, overviewRevisions) {
   // The source keys of what it retires, by kind.
   const retired = Object.fromEntries(STUDY_KINDS.map(kind => [kind, kind === 'note' || replacesTheory ? before[kind] : []]))
   assert.equal(STUDY_KINDS.reduce((sum, kind) => sum + retired[kind].length, 0), retire.length, `${entry.code}: every retired item is listed once`)
-  return { ...entry, courseId, slug: course.slug, created: course.created ?? null, notes, theory, overview, retire, retired, keep, before }
+  const plan = { ...entry, courseId, slug: course.slug, created: course.created ?? null, notes, theory, overview, retire, retired, keep, before }
+  return entry.handoffFirst ? require('./handoff-8dec-guides.cjs').firstGuide(plan, cover) : plan
 }
 
 function guidePlans(manifest, bankPlans, overviewRevisions) {
@@ -973,7 +978,7 @@ function guideOutputs(plans, later) {
   return [...plans.map(plan => [path.join(__dirname, '../../supabase/migrations', plan.migration), migrationSql(plan)]),
     // A guide on a course the owner content rule emptied (LAG-BUA221) is tested with the rule in place
     // (guide-final-pack.cjs), since the rule refuses to roll back while it is published.
-    [COURSES_MODULE, coursesModule(plans)], [IMPORTS_TEST, importsTestSql(plans.filter(plan => plan.code !== PILOT && !plan.onEmptied), later)]]
+    [COURSES_MODULE, coursesModule(plans)], [IMPORTS_TEST, importsTestSql(plans.filter(plan => plan.code !== PILOT && !plan.onEmptied && !plan.handoffFirst), later)]]
 }
 
 /** What each guide publishes, for the parity test: its notes and theory items, the overview it revises or creates,

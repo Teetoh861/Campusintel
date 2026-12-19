@@ -1,0 +1,2121 @@
+[
+ {
+  "id": "GST112-01-001",
+  "topic": "1. Culture and Society: Key Concepts",
+  "question": "What guarantees the transmission of culture to every individual born into a society?",
+  "options": {
+   "A": "Isolation",
+   "B": "Socialisation",
+   "C": "Independence",
+   "D": "Family"
+  },
+  "answer": "B",
+  "explanation": "Socialisation is the process through which every person born into a society learns and shares its culture."
+ },
+ {
+  "id": "GST112-01-002",
+  "topic": "1. Culture and Society: Key Concepts",
+  "question": "Culture is defined as",
+  "options": {
+   "A": "A historically created design for living which exists at any given time as a potential guide for the behaviour of man",
+   "B": "A complex whole which includes knowledge, beliefs, art, morals, customs and other capabilities acquired by man as a member of society",
+   "C": "The totality of the way of life evolved by a people in their attempt to meet the challenges of living in their environment",
+   "D": "All of the above"
+  },
+  "answer": "D",
+  "explanation": "All three are accepted definitions of culture: Kluckhohn's \"historically created design for living\", Taylor's \"complex whole\", and Nigeria's Cultural Policy's \"totality of the way of life\"."
+ },
+ {
+  "id": "GST112-01-003",
+  "topic": "1. Culture and Society: Key Concepts",
+  "question": "The following are characteristics of culture except",
+  "options": {
+   "A": "Culture is dynamic",
+   "B": "Culture is static",
+   "C": "Culture is not inherited biologically",
+   "D": "Culture is acquired through socialisation"
+  },
+  "answer": "B",
+  "explanation": "Culture is dynamic, not static: it changes over time, dropping some features and taking on new ones."
+ },
+ {
+  "id": "GST112-01-004",
+  "topic": "1. Culture and Society: Key Concepts",
+  "question": "________ components refer to the institutions, that is, the rules or norms which govern behaviour.",
+  "options": {
+   "A": "Technological",
+   "B": "Ideological",
+   "C": "Sociological",
+   "D": "All of the above"
+  },
+  "answer": "C",
+  "explanation": "The sociological component (institutions) covers the rules or norms that govern behaviour. It is the most complex component."
+ },
+ {
+  "id": "GST112-01-005",
+  "topic": "1. Culture and Society: Key Concepts",
+  "question": "Which component of culture focuses on ideas, beliefs and values?",
+  "options": {
+   "A": "Ideological",
+   "B": "Sociological",
+   "C": "Technological",
+   "D": "None of the above"
+  },
+  "answer": "A",
+  "explanation": "The ideological component covers the ideas, beliefs and values that form the foundation of a culture."
+ },
+ {
+  "id": "GST112-01-006",
+  "topic": "1. Culture and Society: Key Concepts",
+  "question": "Society is broadly divided into which two types?",
+  "options": {
+   "A": "Communal and associational",
+   "B": "Material and non-material",
+   "C": "Tangible and intangible",
+   "D": "Developed and backward"
+  },
+  "answer": "A",
+  "explanation": "Sociologists divide society into two broad types: communal (small, simple) and associational (large, complex)."
+ },
+ {
+  "id": "GST112-01-007",
+  "topic": "1. Culture and Society: Key Concepts",
+  "question": "Which society is typically small, with a simple division of labour and limited differentiation of roles?",
+  "options": {
+   "A": "Associational society",
+   "B": "Communal society",
+   "C": "Metropolitan society",
+   "D": "Industrial society"
+  },
+  "answer": "B",
+  "explanation": "A communal society is small, with a simple division of labour, and members play inclusive roles."
+ },
+ {
+  "id": "GST112-02-001",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "The following were among the six states established by the sons of Bawo except",
+  "options": {
+   "A": "Katsina",
+   "B": "Daura",
+   "C": "Biram",
+   "D": "Kano"
+  },
+  "answer": "C",
+  "explanation": "Bawo's six sons founded Daura, Katsina, Kano, Rano, Zazzau and Gobir. Biram was founded by Bayajjida's son from an earlier marriage."
+ },
+ {
+  "id": "GST112-02-002",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "Which of these Hausa states dominated Hausa politics in the 18th century?",
+  "options": {
+   "A": "Zamfara",
+   "B": "Gobir",
+   "C": "Kano",
+   "D": "Daura"
+  },
+  "answer": "B",
+  "explanation": "Gobir rose in the 18th century and crushed Zamfara in 1762, becoming the most powerful Hausa state until the Fulani jihad."
+ },
+ {
+  "id": "GST112-02-003",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "Which of the following ethnic groups established the Kanem-Borno state?",
+  "options": {
+   "A": "Fulani",
+   "B": "Hausa",
+   "C": "Kanuri",
+   "D": "Jukun"
+  },
+  "answer": "C",
+  "explanation": "The Kanuri established Kanem-Borno, one of the earliest kingdoms in the Nigeria area, about the 9th century."
+ },
+ {
+  "id": "GST112-02-004",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "The name Yoruba was first applied to which of the Yoruba sub-groups?",
+  "options": {
+   "A": "Ijebu",
+   "B": "Oyo",
+   "C": "Ekiti",
+   "D": "Egba"
+  },
+  "answer": "B",
+  "explanation": "\"Yoruba\" was the Hausa name for the Oyo-speaking people only. Missionaries extended it to all the groups in the 19th century."
+ },
+ {
+  "id": "GST112-02-005",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "The Amanyanabo is associated with the political history of which of the following people?",
+  "options": {
+   "A": "Efik",
+   "B": "Ijaw",
+   "C": "Edo",
+   "D": "Itsekiri"
+  },
+  "answer": "B",
+  "explanation": "The Amanyanabo is the head of an Ijaw (Eastern Delta) settlement, originally a ritual office that became political."
+ },
+ {
+  "id": "GST112-02-006",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "Which group in the North West Zone of Nigeria spread across the entire West African savannah region and Northern Nigeria?",
+  "options": {
+   "A": "Fulani",
+   "B": "Hausa",
+   "C": "Kanuri",
+   "D": "Jukun"
+  },
+  "answer": "A",
+  "explanation": "Fulani communities spread across the whole West African savannah and Northern Nigeria, from their homeland in the River Senegal valley."
+ },
+ {
+  "id": "GST112-02-007",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "The sedentary Fulani is referred to in the literature as",
+  "options": {
+   "A": "Town Fulani",
+   "B": "Cattle Fulani",
+   "C": "Bororo",
+   "D": "Both A and B"
+  },
+  "answer": "A",
+  "explanation": "The sedentary, usually Muslim Fulani are called Town Fulani. The nomadic ones are Cattle Fulani."
+ },
+ {
+  "id": "GST112-02-008",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "The council of elders called Amala was the major organ of government in the",
+  "options": {
+   "A": "South East Zone",
+   "B": "South West Zone",
+   "C": "North West Zone",
+   "D": "North Central Zone"
+  },
+  "answer": "A",
+  "explanation": "The Amala, the council of elders, was the main organ of government among the Igbo of the South East."
+ },
+ {
+  "id": "GST112-02-009",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "The Nupe kingdom was founded by Tsoede, also known as",
+  "options": {
+   "A": "Ebirra",
+   "B": "Edegi",
+   "C": "Idoma",
+   "D": "Tiv"
+  },
+  "answer": "B",
+  "explanation": "Tsoede, founder of the Nupe kingdom, is also known as Edegi."
+ },
+ {
+  "id": "GST112-02-010",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "Who became a hero when he killed a snake at Daura?",
+  "options": {
+   "A": "Bawo",
+   "B": "Biram",
+   "C": "Bayajjida",
+   "D": "Oduduwa"
+  },
+  "answer": "C",
+  "explanation": "Bayajjida killed the snake at the Daura well and married the Queen of Daura, according to the Hausa legend."
+ },
+ {
+  "id": "GST112-02-011",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "Bayajjida became a hero when he killed a ________ at Daura, which had often deprived the inhabitants of the use of the town well.",
+  "options": {
+   "A": "Dog",
+   "B": "Lion",
+   "C": "Snake",
+   "D": "Crocodile"
+  },
+  "answer": "C",
+  "explanation": "Bayajjida killed a snake that had stopped the people of Daura from using the town well."
+ },
+ {
+  "id": "GST112-02-012",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "How many geo-political zones are there in Nigeria?",
+  "options": {
+   "A": "5",
+   "B": "6",
+   "C": "7",
+   "D": "4"
+  },
+  "answer": "B",
+  "explanation": "Nigeria has six geo-political zones: North West, North East, North Central, South West, South East and South South."
+ },
+ {
+  "id": "GST112-02-013",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "Mejiro cave is located in",
+  "options": {
+   "A": "Ogun State",
+   "B": "Oyo State",
+   "C": "Sokoto State",
+   "D": "Kebbi State"
+  },
+  "answer": "B",
+  "explanation": "Mejiro cave, a Late Stone Age site, is in Oyo State."
+ },
+ {
+  "id": "GST112-02-014",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "The North East Zone is made up of how many states?",
+  "options": {
+   "A": "6",
+   "B": "7",
+   "C": "8",
+   "D": "5"
+  },
+  "answer": "A",
+  "explanation": "The North East has six states: Gombe, Bauchi, Yobe, Borno, Taraba and Adamawa."
+ },
+ {
+  "id": "GST112-02-015",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "Sokoto, Kebbi, Zamfara, Katsina, Kaduna, Kano and Jigawa are in which zone?",
+  "options": {
+   "A": "North East",
+   "B": "North West",
+   "C": "North Central",
+   "D": "South West"
+  },
+  "answer": "B",
+  "explanation": "These seven states make up the North West Zone."
+ },
+ {
+  "id": "GST112-02-016",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "The predominant ethnic groups in the North West Zone are the",
+  "options": {
+   "A": "Hausa and Kanuri",
+   "B": "Kanuri and Jukun",
+   "C": "Hausa and Fulani",
+   "D": "Yoruba"
+  },
+  "answer": "C",
+  "explanation": "The Hausa and the Fulani are the predominant ethnic groups of the North West."
+ },
+ {
+  "id": "GST112-02-017",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "The nomadic Fulani are referred to as",
+  "options": {
+   "A": "Town Fulani",
+   "B": "Cattle Fulani",
+   "C": "Both A and B",
+   "D": "None of the above"
+  },
+  "answer": "B",
+  "explanation": "The nomadic, pastoral Fulani are called Cattle Fulani."
+ },
+ {
+  "id": "GST112-02-018",
+  "topic": "2. Nigeria: An Ethno-Historical Survey",
+  "question": "The village of Nok is found in",
+  "options": {
+   "A": "Plateau State",
+   "B": "Kano State",
+   "C": "Jigawa State",
+   "D": "Rivers State"
+  },
+  "answer": "A",
+  "explanation": "Nok, where the earliest evidence of human habitation in Nigeria (c. 39,000 BC) was found, is in Plateau State."
+ },
+ {
+  "id": "GST112-03-001",
+  "topic": "3. Historical Foundations of Nigeria's Culture",
+  "question": "When did Islam become indigenous to most of its adherents in the Nigerian area?",
+  "options": {
+   "A": "18th century",
+   "B": "19th century",
+   "C": "20th century",
+   "D": "21st century"
+  },
+  "answer": "B",
+  "explanation": "Islam became indigenous to most of its adherents in the Nigeria area only in the 19th century, especially after the jihad."
+ },
+ {
+  "id": "GST112-03-002",
+  "topic": "3. Historical Foundations of Nigeria's Culture",
+  "question": "Which of the following elements established the notion of ethnic groups in Nigeria?",
+  "options": {
+   "A": "Islam",
+   "B": "Colonialism",
+   "C": "War",
+   "D": "Migration"
+  },
+  "answer": "B",
+  "explanation": "Colonialism established the notion of separate ethnic groups in Nigeria."
+ },
+ {
+  "id": "GST112-04-001",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "The Ebenezer Baptist Church was founded in Lagos in",
+  "options": {
+   "A": "1890",
+   "B": "1888",
+   "C": "1887",
+   "D": "1889"
+  },
+  "answer": "B",
+  "explanation": "The Ebenezer Baptist Church, one of the first African (Native) churches, was founded in Lagos in 1888."
+ },
+ {
+  "id": "GST112-04-002",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "The first half of the 20th century witnessed the following African churches except the",
+  "options": {
+   "A": "Christ Apostolic Church (CAC)",
+   "B": "Charismatic Renewals World (CRW)",
+   "C": "Cherubim and Seraphim (C&S)",
+   "D": "Church of the Lord, Aladura (CLA)"
+  },
+  "answer": "B",
+  "explanation": "CAC, C&S and the Church of the Lord, Aladura are African Instituted (Aladura) churches of the first half of the 20th century. Charismatic Renewals World is not one of them."
+ },
+ {
+  "id": "GST112-04-003",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "The attitude of white missionaries towards African clergy in the mission churches led to the establishment of",
+  "options": {
+   "A": "Aristocratic African Churches",
+   "B": "All-white African Churches",
+   "C": "\"African\" or \"Native\" Churches",
+   "D": "Mixed African Churches"
+  },
+  "answer": "C",
+  "explanation": "Discrimination by white missionaries against African clergy led Nigerians to break away and form \"African\" or \"Native\" churches."
+ },
+ {
+  "id": "GST112-04-004",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "The need for a new dimension to women's participation in Christianity led to the",
+  "options": {
+   "A": "Overthrow of male pastors by their wives",
+   "B": "Establishment of churches by women",
+   "C": "Exclusion of male Christians from female-dominated churches",
+   "D": "Overthrow of the clergy"
+  },
+  "answer": "B",
+  "explanation": "Women's wish for a greater role led to women founding their own churches, such as Bishop Dorcas Olaniyi's Agbala Daniel Church."
+ },
+ {
+  "id": "GST112-04-005",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "European and American missionaries re-introduced Christianity to Nigeria in the",
+  "options": {
+   "A": "19th century",
+   "B": "21st century",
+   "C": "20th century",
+   "D": "18th century"
+  },
+  "answer": "A",
+  "explanation": "European and American missionaries re-introduced Christianity in the first half of the 19th century, and this second attempt lasted."
+ },
+ {
+  "id": "GST112-04-006",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "The major purveyors of cultural nationalism in the late 19th century were all products of",
+  "options": {
+   "A": "Traditional schools",
+   "B": "Missionary schools",
+   "C": "Arabic schools",
+   "D": "Oriental schools"
+  },
+  "answer": "B",
+  "explanation": "The cultural nationalists of the late 19th century were all products of missionary schools."
+ },
+ {
+  "id": "GST112-04-007",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "The initial assumption of some Christian (Pentecostal) leaders was that politics is",
+  "options": {
+   "A": "The only option for Christians",
+   "B": "The best option for Christians",
+   "C": "A \"dirty game\" unfit for heavenly-minded Christians",
+   "D": "The last option for Christians"
+  },
+  "answer": "C",
+  "explanation": "Pentecostals long saw politics as a \"dirty game\" unfit for heavenly-minded Christians."
+ },
+ {
+  "id": "GST112-04-008",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "Christianity in Nigeria is",
+  "options": {
+   "A": "Aboriginal",
+   "B": "Multi-faceted",
+   "C": "Indigenous",
+   "D": "Homogeneous"
+  },
+  "answer": "B",
+  "explanation": "Christianity in Nigeria is multi-faceted: there is no single, uniform tradition but many denominations and practices."
+ },
+ {
+  "id": "GST112-04-009",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "Some of the earliest churches in Nigeria included all but one of the following",
+  "options": {
+   "A": "Believers Love World",
+   "B": "Wesleyan (Methodist)",
+   "C": "Church Missionary Society (CMS)",
+   "D": "Roman Catholic Church"
+  },
+  "answer": "A",
+  "explanation": "The earliest churches were mission churches such as the CMS, Wesleyan (Methodist) and Roman Catholic. Believers Love World (Christ Embassy) is a much later Pentecostal church."
+ },
+ {
+  "id": "GST112-04-010",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "Patriarchal structures that hindered women's leadership are gradually being de-emphasised in the",
+  "options": {
+   "A": "Foreign Pentecostal Churches only",
+   "B": "African Indigenous Churches (AICs) and Pentecostal assemblies",
+   "C": "Catholic Church",
+   "D": "Anglican Church"
+  },
+  "answer": "B",
+  "explanation": "African Indigenous Churches and Pentecostal assemblies have gradually de-emphasised patriarchy, letting women lead."
+ },
+ {
+  "id": "GST112-04-011",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "The \"African\" or \"Native\" Churches in Nigeria were led exclusively by",
+  "options": {
+   "A": "Other Africans",
+   "B": "The British",
+   "C": "Europeans",
+   "D": "Nigerians"
+  },
+  "answer": "D",
+  "explanation": "A common feature of the African (Native) churches was that they were led exclusively by Nigerians."
+ },
+ {
+  "id": "GST112-04-012",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "Women are ordained or recognised as clergy, prophetesses or evangelists in all of the following except the",
+  "options": {
+   "A": "Catholic Church of Nigeria",
+   "B": "Church of the Lord, Aladura",
+   "C": "Cherubim and Seraphim (C&S)",
+   "D": "Celestial Church of Christ (CCC)"
+  },
+  "answer": "A",
+  "explanation": "Women serve as clergy in the Church of the Lord, Aladura and as prophetesses in C&S and CCC. The Catholic Church does not ordain women."
+ },
+ {
+  "id": "GST112-04-013",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "During the military era in Nigeria, the Christian churches (through bodies such as the Catholic Justice, Development and Peace Commission) did all of the following except",
+  "options": {
+   "A": "Protest the violation of human rights",
+   "B": "Oppose undemocratic governments",
+   "C": "Assist the government in persecuting critics",
+   "D": "Defend the rights of Nigerians"
+  },
+  "answer": "C",
+  "explanation": "During military rule, churches protested human rights abuses, opposed undemocratic government and defended Nigerians. They did not help persecute critics."
+ },
+ {
+  "id": "GST112-04-014",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "The leader of Faith Revival Ministries World Outreach in Lagos is",
+  "options": {
+   "A": "Bishop Dorcas Olaniyi",
+   "B": "Bishop Bola Odeleke",
+   "C": "Rev. (Mrs.) Nkechi Anayo-Iloputaife",
+   "D": "Bishop Ann Okonkwo"
+  },
+  "answer": "C",
+  "explanation": "Rev. (Mrs.) Nkechi Anayo-Iloputaife took over Faith Revival Ministries World Outreach, Lagos, after her husband's death."
+ },
+ {
+  "id": "GST112-04-015",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "On matters of faith, which Christian group is described as the most intolerant?",
+  "options": {
+   "A": "The Anglicans",
+   "B": "The Catholics",
+   "C": "African Native Churches",
+   "D": "The Pentecostals"
+  },
+  "answer": "D",
+  "explanation": "The Pentecostals are described as the most intolerant, insisting that others must be \"born again\"."
+ },
+ {
+  "id": "GST112-04-016",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "The establishment of the \"Nigerian Native Churches\" was an indication that Nigerians could",
+  "options": {
+   "A": "Throw off African leadership",
+   "B": "Throw off the yoke of \"spiritual or religious\" colonialism",
+   "C": "Be patient with Nigerian collaborators of colonialism",
+   "D": "Be patient with white missionaries"
+  },
+  "answer": "B",
+  "explanation": "The Native churches showed Nigerians could throw off \"spiritual or religious\" colonialism, which inspired the nationalist movement."
+ },
+ {
+  "id": "GST112-04-017",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "The failure of the first attempt to introduce Christianity to Nigeria was due to all except",
+  "options": {
+   "A": "Absence of Arab missionaries",
+   "B": "The overwhelming influence of traditional religion",
+   "C": "The link of the Portuguese with the slave trade",
+   "D": "Its inability to displace traditional religion"
+  },
+  "answer": "A",
+  "explanation": "The first attempt (Portuguese, 15th to 17th century) failed because it could not displace traditional religion and was linked to the slave trade. Arab missionaries had nothing to do with it."
+ },
+ {
+  "id": "GST112-04-018",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "According to J.F. Ade Ajayi, the relics of early missionary activity in Nigeria included the",
+  "options": {
+   "A": "First Storey Building in Badagry",
+   "B": "Huge Cross at the Redemption Camp",
+   "C": "Huge cross in the centre of old Warri",
+   "D": "Cathedral Church of Christ, Lagos"
+  },
+  "answer": "C",
+  "explanation": "J.F. Ade Ajayi said the only relics of the early Portuguese mission included the huge cross in the centre of old Warri."
+ },
+ {
+  "id": "GST112-04-019",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "The nationalist movement in Nigeria",
+  "options": {
+   "A": "Did not support the Pentecostal churches",
+   "B": "Was subverted by African Christian leaders",
+   "C": "Was hindered by the Nigerian take-over of churches",
+   "D": "Drew inspiration from the emancipatory moves of Nigerian church leaders"
+  },
+  "answer": "D",
+  "explanation": "The nationalist movement drew inspiration from Nigerian church leaders who broke free of white missionary control."
+ },
+ {
+  "id": "GST112-04-020",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "20th-century indigenous Pentecostal churches in Nigeria included all except the",
+  "options": {
+   "A": "Church of God Missions",
+   "B": "Deeper Life Christian Ministry",
+   "C": "Redeemed Christian Church of God",
+   "D": "Church Missionary Society (CMS)"
+  },
+  "answer": "D",
+  "explanation": "Church of God Missions, Deeper Life and RCCG are indigenous Pentecostal churches. The CMS (Anglican) is a 19th-century mission church."
+ },
+ {
+  "id": "GST112-04-021",
+  "topic": "4. Christianity and Political Culture in Nigeria",
+  "question": "Which of the following churches or ministries was not founded by a woman?",
+  "options": {
+   "A": "The Power Pentecostal Church",
+   "B": "The Redeemed Christian Church of God",
+   "C": "The Agbala Daniel Church",
+   "D": "None of the above"
+  },
+  "answer": "B",
+  "explanation": "RCCG was founded by a man (Josiah Akindayomi). Women founded the Power Pentecostal Church (Bola Odeleke) and the Agbala Daniel Church (Dorcas Olaniyi)."
+ },
+ {
+  "id": "GST112-05-001",
+  "topic": "5. Nigerian Cultural Heritage",
+  "question": "Among which people is the bride given a cup of palm wine to search for and present to her groom?",
+  "options": {
+   "A": "Yoruba",
+   "B": "Igbo",
+   "C": "Akoko Edo",
+   "D": "Hausa"
+  },
+  "answer": "B",
+  "explanation": "In Igbo marriage, the bride takes a cup of palm wine from her father and gives it to her husband to show her consent."
+ },
+ {
+  "id": "GST112-06-001",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "The real process of Islamisation in Kanem-Borno began in the",
+  "options": {
+   "A": "6th century",
+   "B": "5th century",
+   "C": "4th century",
+   "D": "11th century"
+  },
+  "answer": "D",
+  "explanation": "Islamisation in Kanem-Borno began in earnest in the 11th century with its first Muslim ruler, Umme Jilme."
+ },
+ {
+  "id": "GST112-06-002",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "Hausaland first experienced the wave of Islamisation during the reign of",
+  "options": {
+   "A": "Sarki Gijimasu",
+   "B": "Sarki Yaji",
+   "C": "Sarki Rumfa",
+   "D": "Sarki Bako"
+  },
+  "answer": "B",
+  "explanation": "Islamisation reached Hausaland under Sarki Yaji of Kano (1349 to 1385)."
+ },
+ {
+  "id": "GST112-06-003",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "The Tripoli-Fezzan-Bilma trans-Saharan trade route ended in",
+  "options": {
+   "A": "Benue",
+   "B": "Kanem-Borno",
+   "C": "Kilwa",
+   "D": "Lagos"
+  },
+  "answer": "B",
+  "explanation": "The trans-Saharan route from Tripoli through Fezzan and Bilma ended in Kanem-Borno."
+ },
+ {
+  "id": "GST112-06-004",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "The functions of the Ulama included all except",
+  "options": {
+   "A": "Conquest of the faithful",
+   "B": "Interpreters of religious knowledge",
+   "C": "Guardians",
+   "D": "Legal support"
+  },
+  "answer": "A",
+  "explanation": "The Ulama (Islamic scholars) interpreted religious knowledge, acted as guardians and gave legal support. Conquest was not their function."
+ },
+ {
+  "id": "GST112-06-005",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "Who was regarded as the Amirul Mumineen (leader of the faithful) in Kanem-Borno in the 16th century?",
+  "options": {
+   "A": "Mai Dunama",
+   "B": "Mai Umme Jilme",
+   "C": "Mai Abdullah",
+   "D": "Mai Idris Alooma"
+  },
+  "answer": "D",
+  "explanation": "Mai Idris Alooma (1570 to 1602) was acknowledged as Amirul Mumineen, leader of the faithful."
+ },
+ {
+  "id": "GST112-06-006",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "Islam did not contribute to the development of Nigeria through",
+  "options": {
+   "A": "Architecture",
+   "B": "Nepotism",
+   "C": "Inculcation of the Arabic language",
+   "D": "Influence on mode of dressing"
+  },
+  "answer": "B",
+  "explanation": "Islam contributed through architecture, the Arabic language and dress. Nepotism is a vice, not a contribution."
+ },
+ {
+  "id": "GST112-06-007",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "After the Fulani jihad, the political system of the Sokoto Caliphate was governed by",
+  "options": {
+   "A": "Sharia law",
+   "B": "Habe law",
+   "C": "Traditional law",
+   "D": "Civil law"
+  },
+  "answer": "A",
+  "explanation": "After the jihad, the Sokoto Caliphate united Hausaland under Sharia law."
+ },
+ {
+  "id": "GST112-06-008",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "Religious crises in Nigeria could take the form of all except",
+  "options": {
+   "A": "Inter-religious (Muslim-Christian)",
+   "B": "Intra-religious",
+   "C": "Inter-royal",
+   "D": "Ethno-religious"
+  },
+  "answer": "C",
+  "explanation": "Religious crises can be intra-religious, inter-religious (Muslim-Christian) or ethno-religious. \"Inter-royal\" is not a type."
+ },
+ {
+  "id": "GST112-06-009",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "A major reason given for the Fulani jihad of 1804 was the",
+  "options": {
+   "A": "Synthesis of the social system in Hausaland",
+   "B": "Syncretic practices among the Habe rulers",
+   "C": "Religious purity among the Habe rulers",
+   "D": "Religious experiences among the Habe rulers"
+  },
+  "answer": "B",
+  "explanation": "The Fulani jihad was launched against the syncretic practices of the Habe rulers, who mixed Islam with traditional worship."
+ },
+ {
+  "id": "GST112-06-010",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "Islam in Hausaland was aggressively promoted in the 15th century by",
+  "options": {
+   "A": "Sarki Mohammed",
+   "B": "Sarki Rumfa",
+   "C": "Sarki Yaji",
+   "D": "Abdul Karim Al-Maghili"
+  },
+  "answer": "B",
+  "explanation": "Sarki Rumfa of Kano (1463 to 1499) promoted Islam and invited Al-Maghili to write \"The Obligation of the Princes\"."
+ },
+ {
+  "id": "GST112-06-011",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "Before the jihad, Hausaland remained divided between the",
+  "options": {
+   "A": "Muslim urban elite and the local traditionalists",
+   "B": "Africanists and Arabs",
+   "C": "Muslims and Pentecostals",
+   "D": "Christians and Muslims"
+  },
+  "answer": "A",
+  "explanation": "Before the jihad, Hausaland was divided between a Muslim urban elite and the local traditionalists."
+ },
+ {
+  "id": "GST112-06-012",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "The Islamisation of Borno reached its peak during the reign of",
+  "options": {
+   "A": "Mai Idris Alooma",
+   "B": "Mai Idris Bakr",
+   "C": "Mai Umme Jilme",
+   "D": "Mai Mohammed Idris"
+  },
+  "answer": "A",
+  "explanation": "Islamisation of Borno peaked under Mai Idris Alooma (1570 to 1602)."
+ },
+ {
+  "id": "GST112-06-013",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "The Sokoto Caliphate came to an end with British conquest in",
+  "options": {
+   "A": "1904",
+   "B": "1903",
+   "C": "1902",
+   "D": "1901"
+  },
+  "answer": "B",
+  "explanation": "The Sokoto Caliphate ended in 1903 with British conquest."
+ },
+ {
+  "id": "GST112-06-014",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "During the introduction of Islam to the Nigeria area, which groups had several interactions?",
+  "options": {
+   "A": "Borno and the Bantu",
+   "B": "Borno and the Berber merchants",
+   "C": "Berbers and Yoruba",
+   "D": "Berbers and Bini"
+  },
+  "answer": "B",
+  "explanation": "Islam reached the Nigeria area through Borno's contact with Berber merchants from North Africa."
+ },
+ {
+  "id": "GST112-06-015",
+  "topic": "6. Islam and Political Culture in Nigeria",
+  "question": "Kanem-Borno was first Islamised during the",
+  "options": {
+   "A": "Seifawa dynasty",
+   "B": "Shehu dynasty",
+   "C": "Bulala dynasty",
+   "D": "El-Kanemi dynasty"
+  },
+  "answer": "A",
+  "explanation": "Kanem-Borno was first Islamised under the Seifawa (Saifawa) dynasty."
+ },
+ {
+  "id": "GST112-07-001",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "Gender refers to the cultural construction of",
+  "options": {
+   "A": "Towns and cities",
+   "B": "Male and female",
+   "C": "Father and son",
+   "D": "Mother and daughter"
+  },
+  "answer": "B",
+  "explanation": "Gender is the cultural construction of male and female characteristics."
+ },
+ {
+  "id": "GST112-07-002",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "The process by which a child learns his or her culture, its symbols, institutions, taboos and proverbs is",
+  "options": {
+   "A": "Acculturation",
+   "B": "Development",
+   "C": "Maturity",
+   "D": "Socialisation"
+  },
+  "answer": "D",
+  "explanation": "Socialisation is how a child learns his or her culture, its symbols, institutions, taboos and proverbs."
+ },
+ {
+  "id": "GST112-07-003",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "The sexual division of labour inevitably has caused",
+  "options": {
+   "A": "National integration in the society",
+   "B": "Women empowerment in Nigeria",
+   "C": "Gender stratification and an unequal distribution of rights and resources",
+   "D": "Inequality and injustice in Nigeria"
+  },
+  "answer": "C",
+  "explanation": "The sexual division of labour caused gender stratification and an unequal distribution of rights and resources."
+ },
+ {
+  "id": "GST112-07-004",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "In both Old Oyo and New Oyo, under the Alaafin, women as titled office-holders played an important role in",
+  "options": {
+   "A": "Economic activities",
+   "B": "Farm management",
+   "C": "Household administration",
+   "D": "Palace administration"
+  },
+  "answer": "D",
+  "explanation": "Titled women played important roles in palace administration in Old and New Oyo under the Alaafin."
+ },
+ {
+  "id": "GST112-07-005",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "In the 'constitutional village monarchies' of Onitsha, Oguta, Osomari and Aboh, the ruler is known as the",
+  "options": {
+   "A": "Okpara",
+   "B": "Obi",
+   "C": "Igwe",
+   "D": "Oba"
+  },
+  "answer": "B",
+  "explanation": "In the Igbo village monarchies of Onitsha, Oguta, Osomari and Aboh, the ruler is the Obi."
+ },
+ {
+  "id": "GST112-07-006",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "Titles such as Erelu, Iyalode and Iyaloja were held by prominent",
+  "options": {
+   "A": "Men",
+   "B": "Boys",
+   "C": "Women",
+   "D": "Men and women"
+  },
+  "answer": "C",
+  "explanation": "Erelu, Iyalode and Iyaloja are titles held by prominent Yoruba women."
+ },
+ {
+  "id": "GST112-07-007",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "In the riverine areas, women were active",
+  "options": {
+   "A": "'Fisher men' and fish mongers",
+   "B": "Farmers and hunters",
+   "C": "Housewives and housekeepers",
+   "D": "Children makers and nurses"
+  },
+  "answer": "A",
+  "explanation": "In riverine areas, women were active \"fisher men\" and fish mongers."
+ },
+ {
+  "id": "GST112-07-008",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "Generally, ________ engaged in a variety of crafts such as dyeing, pottery, cosmetics and bead-making.",
+  "options": {
+   "A": "Women",
+   "B": "Men",
+   "C": "Boys",
+   "D": "Slaves"
+  },
+  "answer": "A",
+  "explanation": "Women engaged in crafts such as dyeing, pottery, cosmetics, bead-making and weaving."
+ },
+ {
+  "id": "GST112-07-009",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "Nupe women made independent decisions to engage in both ________, which brought prosperity to their families and communities.",
+  "options": {
+   "A": "Fighting wars and farming",
+   "B": "Hunting and gathering",
+   "C": "Blacksmithing and gold-smithing",
+   "D": "Local and long distance trade"
+  },
+  "answer": "D",
+  "explanation": "Nupe women chose independently to engage in local and long-distance trade, which brought prosperity."
+ },
+ {
+  "id": "GST112-07-010",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "Colonial education and administrative policies",
+  "options": {
+   "A": "Favoured men and neglected women",
+   "B": "Considered women above men",
+   "C": "Promoted children and their mothers",
+   "D": "Encouraged both sexes"
+  },
+  "answer": "A",
+  "explanation": "Colonial education and administration favoured men and neglected women."
+ },
+ {
+  "id": "GST112-07-011",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "While men dominated Christian services in the various churches,",
+  "options": {
+   "A": "Young men managed the affairs of the house",
+   "B": "Old men contested the acts",
+   "C": "Women played key roles in the traditional religion",
+   "D": "Women also governed some churches"
+  },
+  "answer": "C",
+  "explanation": "Men dominated Christian services, while women played key roles in traditional religion."
+ },
+ {
+  "id": "GST112-07-012",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "In Islamic practice, men conducted prayers while women and children in a separate section",
+  "options": {
+   "A": "Were forbidden to pray",
+   "B": "Obeyed the instructions",
+   "C": "Served as priests",
+   "D": "Collected offerings"
+  },
+  "answer": "B",
+  "explanation": "In Islamic practice, women and children prayed in a separate section and followed instructions."
+ },
+ {
+  "id": "GST112-07-013",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "Colonialism somehow freed women from domestic violence by enforcing some laws at the district and provincial courts under the",
+  "options": {
+   "A": "Slave trade",
+   "B": "1999 Constitution",
+   "C": "Indirect Rule",
+   "D": "Neoliberal era"
+  },
+  "answer": "C",
+  "explanation": "Laws enforced at district and provincial courts under Indirect Rule helped free women from domestic violence."
+ },
+ {
+  "id": "GST112-07-014",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "Of the many women leaders of the colonial protests, the most outspoken, radical and prominent were",
+  "options": {
+   "A": "Olufunmilayo Ransome-Kuti, Margaret Ekpo and G.I. Okoye",
+   "B": "Stella Obasanjo and Precious Magellan",
+   "C": "Patience Jonathan and Folorunsho Alakija",
+   "D": "Flora Shaw and R.T. Richard"
+  },
+  "answer": "A",
+  "explanation": "Olufunmilayo Ransome-Kuti, Margaret Ekpo and G.I. Okoye were the most prominent women leaders against colonial rule."
+ },
+ {
+  "id": "GST112-07-015",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "Women's organisations protested discrimination, women's taxation, high market dues and denial of higher education under the",
+  "options": {
+   "A": "Colonial government",
+   "B": "Post-colonial administration",
+   "C": "Pre-colonial kings",
+   "D": "Obasanjo regime"
+  },
+  "answer": "A",
+  "explanation": "Women's organisations protested discrimination, taxation and high market dues under the colonial government."
+ },
+ {
+  "id": "GST112-07-016",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "Gender refers to",
+  "options": {
+   "A": "The cultural construction of female and male characteristics",
+   "B": "The biological construction of female and male characteristics",
+   "C": "Men and women",
+   "D": "None of the above"
+  },
+  "answer": "A",
+  "explanation": "Gender is the cultural (not biological) construction of female and male characteristics."
+ },
+ {
+  "id": "GST112-07-017",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "The Aba Women's Riot took place in",
+  "options": {
+   "A": "1931",
+   "B": "1929",
+   "C": "1928",
+   "D": "1927"
+  },
+  "answer": "B",
+  "explanation": "The Aba Women's Riot, a revolt against colonial taxation and warrant chiefs, took place in 1929."
+ },
+ {
+  "id": "GST112-07-018",
+  "topic": "7. Gender and Culture in Nigeria",
+  "question": "The Aba Women's Riot was",
+  "options": {
+   "A": "Sustained by the British",
+   "B": "Crushed by the British",
+   "C": "Assisted by the British",
+   "D": "Encouraged by the British"
+  },
+  "answer": "B",
+  "explanation": "The British crushed the Aba Women's Riot by strengthening their police and military."
+ },
+ {
+  "id": "GST112-08-001",
+  "topic": "8. Influence of Western Civilisation on Nigerian Culture",
+  "question": "Of all the Baptist missionaries that worked in Ogbomoso, Reverend C.E. Smith had the greatest and most lasting influence on",
+  "options": {
+   "A": "N.D. Oyerinde",
+   "B": "Eyo Ita",
+   "C": "Samuel Johnson",
+   "D": "Ajayi Crowther"
+  },
+  "answer": "A",
+  "explanation": "Reverend C.E. Smith, a Baptist missionary, taught N.D. Oyerinde and shaped his ideas of self-help and endurance."
+ },
+ {
+  "id": "GST112-08-002",
+  "topic": "8. Influence of Western Civilisation on Nigerian Culture",
+  "question": "The Ogbomoso People's Institute was formally opened in October 1938 with Eyo Ita as its",
+  "options": {
+   "A": "First principal",
+   "B": "First teacher",
+   "C": "Deputy registrar",
+   "D": "Chief librarian"
+  },
+  "answer": "A",
+  "explanation": "Eyo Ita was the first principal of the Ogbomoso People's Institute when it opened in October 1938."
+ },
+ {
+  "id": "GST112-08-003",
+  "topic": "8. Influence of Western Civilisation on Nigerian Culture",
+  "question": "Another individual who contributed greatly to the development of Western education in Nigeria is",
+  "options": {
+   "A": "Herbert Ogunde",
+   "B": "King Kosoko",
+   "C": "Tafawa Balewa",
+   "D": "Nnamdi Azikiwe"
+  },
+  "answer": "D",
+  "explanation": "Nnamdi Azikiwe championed Western education in Nigeria and Africa."
+ },
+ {
+  "id": "GST112-08-004",
+  "topic": "8. Influence of Western Civilisation on Nigerian Culture",
+  "question": "Nnamdi Azikiwe argued that education should",
+  "options": {
+   "A": "Be the first point of reform in post-war reconstruction in British West Africa",
+   "B": "Be rejected in order to promote indigenous culture",
+   "C": "Be used only in the church and religious assemblies",
+   "D": "Be given only to the Igbo and the Nupe"
+  },
+  "answer": "A",
+  "explanation": "Azikiwe argued that education should be the first point of reform in post-war reconstruction in British West Africa."
+ },
+ {
+  "id": "GST112-09-001",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "The structure of ownership of the means of production is termed",
+  "options": {
+   "A": "Property relations",
+   "B": "Wealth of nature",
+   "C": "Social capital",
+   "D": "Investment infrastructure"
+  },
+  "answer": "A",
+  "explanation": "Property relations is the structure of ownership of the means of production."
+ },
+ {
+  "id": "GST112-09-002",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "Every production system has a corresponding",
+  "options": {
+   "A": "Political class",
+   "B": "Social theory",
+   "C": "Cultural beliefs",
+   "D": "Political system"
+  },
+  "answer": "D",
+  "explanation": "Every production system has a corresponding political system resting on it."
+ },
+ {
+  "id": "GST112-09-003",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "Political economy as a discipline or method of inquiry recognises",
+  "options": {
+   "A": "Gross capital expenditure as the basis for development",
+   "B": "The primacy of the economy and material production as the foundation of society",
+   "C": "The monopolisation of the means of production by the lower class",
+   "D": "The exploitation of one group by another powerful group"
+  },
+  "answer": "B",
+  "explanation": "Political economy recognises the primacy of the economy and material production as the foundation of society."
+ },
+ {
+  "id": "GST112-09-004",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "The backbone of the colonial economy was",
+  "options": {
+   "A": "Manufacturing",
+   "B": "Oil and gas",
+   "C": "Trading",
+   "D": "Agriculture"
+  },
+  "answer": "D",
+  "explanation": "Agriculture, producing raw materials for British industry, was the backbone of the colonial economy."
+ },
+ {
+  "id": "GST112-09-005",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "The involvement of people in production naturally led to",
+  "options": {
+   "A": "Exchange and trade",
+   "B": "War and competition",
+   "C": "Corruption and nepotism",
+   "D": "Injustice and inequality"
+  },
+  "answer": "A",
+  "explanation": "Production naturally led to exchange and trade between communities."
+ },
+ {
+  "id": "GST112-09-006",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "Nigeria emerged as a country in",
+  "options": {
+   "A": "1914 after the amalgamation",
+   "B": "1906 amalgamation of Southern Nigeria",
+   "C": "1922 Clifford Constitution",
+   "D": "1861 annexation of Lagos"
+  },
+  "answer": "A",
+  "explanation": "Nigeria emerged as one country in 1914 after the amalgamation of the Northern and Southern Protectorates."
+ },
+ {
+  "id": "GST112-09-007",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "Before the colonisation of Nigeria, the different peoples and empires",
+  "options": {
+   "A": "Were already existing as the Federal Republic of Nigeria",
+   "B": "Were members of ECOWAS and the African Union",
+   "C": "Organised their production to meet their basic subsistence needs of food, clothing and shelter",
+   "D": "Had been waiting for the Europeans to teach them how to manage their economy"
+  },
+  "answer": "C",
+  "explanation": "Before colonisation, peoples organised production to meet their basic needs of food, clothing and shelter."
+ },
+ {
+  "id": "GST112-09-008",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "Crude oil was struck at Otuakeme village near Oloibiri in present-day Bayelsa State in",
+  "options": {
+   "A": "1901",
+   "B": "1956",
+   "C": "2006",
+   "D": "1966"
+  },
+  "answer": "B",
+  "explanation": "Crude oil was struck at Otuakeme near Oloibiri in 1956."
+ },
+ {
+  "id": "GST112-09-009",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "Nigeria began petroleum production with the initiative of establishing refineries at",
+  "options": {
+   "A": "Port Harcourt, Warri and Kaduna",
+   "B": "Oyo, Ondo and Port Harcourt",
+   "C": "Abia, Imo and Lagos",
+   "D": "Badagry, Kaduna and Niger"
+  },
+  "answer": "A",
+  "explanation": "Nigeria built refineries at Port Harcourt, Warri and Kaduna to meet domestic needs."
+ },
+ {
+  "id": "GST112-09-010",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "The political economy of colonialism was",
+  "options": {
+   "A": "Developmental and impactful",
+   "B": "Anti-indigenous culture and ethics",
+   "C": "Exploitative, through and through",
+   "D": "Revolutionary for the Nigerian people"
+  },
+  "answer": "C",
+  "explanation": "The colonial political economy was exploitative through and through, built to feed Britain with raw materials."
+ },
+ {
+  "id": "GST112-09-011",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "One of the main features of dependency is that the colony depended on",
+  "options": {
+   "A": "The external or metropolitan economy, i.e. Britain, for the purchase of its raw materials",
+   "B": "Disregarding the rules that govern international trade",
+   "C": "Deciding to produce what it likes",
+   "D": "Promoting its traditional means of exchange"
+  },
+  "answer": "A",
+  "explanation": "Dependency meant the colony relied on Britain (the metropolitan economy) to buy its raw materials and supply manufactured goods."
+ },
+ {
+  "id": "GST112-09-012",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "A dependent economy is",
+  "options": {
+   "A": "A disarticulated one",
+   "B": "A developed economy",
+   "C": "An articulated one",
+   "D": "A neoliberal economy"
+  },
+  "answer": "A",
+  "explanation": "A dependent economy is disarticulated: its sectors are not linked to one another."
+ },
+ {
+  "id": "GST112-09-013",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "Crude oil was struck near Oloibiri in 1956, while production began in earnest in",
+  "options": {
+   "A": "1958",
+   "B": "1960",
+   "C": "1970",
+   "D": "1968"
+  },
+  "answer": "A",
+  "explanation": "Oil production began in earnest in 1958, two years after the 1956 discovery."
+ },
+ {
+  "id": "GST112-09-014",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "The transfer of ownership rights from oil-hosting communities to the Federal Government has deprived the communities of",
+  "options": {
+   "A": "Land and water for production",
+   "B": "Able manpower for economic development",
+   "C": "The fiscal revenue accruing from oil production",
+   "D": "Judicious spending of the oil wealth"
+  },
+  "answer": "C",
+  "explanation": "Federal ownership of oil deprived host communities of the fiscal revenue from oil production."
+ },
+ {
+  "id": "GST112-09-015",
+  "topic": "9. Political Economy and the Culture of Underdevelopment in Nigeria",
+  "question": "The first shipment of Nigerian crude oil was exported through",
+  "options": {
+   "A": "Port Harcourt",
+   "B": "Sapele Port",
+   "C": "Warri Port",
+   "D": "Lagos Port"
+  },
+  "answer": "A",
+  "explanation": "Nigeria's first crude oil shipment was exported through Port Harcourt in 1958."
+ },
+ {
+  "id": "GST112-10-001",
+  "topic": "10. Diasporic Culture and Nigeria's Development",
+  "question": "Diaspora refers to the physical and cultural presence of Nigerians",
+  "options": {
+   "A": "Outside the homeland, as well as the relationships between people of Nigerian extraction at home and those abroad",
+   "B": "As seen in daily movement from one town to another",
+   "C": "As seen in migration from villages to urban centres",
+   "D": "In their motherland throughout their entire life"
+  },
+  "answer": "A",
+  "explanation": "The Nigerian diaspora is Nigerians' presence outside the homeland and their links with people at home."
+ },
+ {
+  "id": "GST112-10-002",
+  "topic": "10. Diasporic Culture and Nigeria's Development",
+  "question": "Between the 15th and 19th centuries, millions of people were forced out of the territory that later became Nigeria through",
+  "options": {
+   "A": "The Trans-Atlantic Slave Trade",
+   "B": "The Industrial Revolution",
+   "C": "Long distance trade",
+   "D": "Relocation to urban centres"
+  },
+  "answer": "A",
+  "explanation": "The Trans-Atlantic Slave Trade forced millions out of the Nigeria area between the 15th and 19th centuries."
+ },
+ {
+  "id": "GST112-10-003",
+  "topic": "10. Diasporic Culture and Nigeria's Development",
+  "question": "The Brazilian returnees settled mainly in",
+  "options": {
+   "A": "Abuja and Lagos",
+   "B": "Lagos and Ibadan",
+   "C": "Republic of Benin",
+   "D": "Lagos and Abeokuta"
+  },
+  "answer": "D",
+  "explanation": "Brazilian returnees settled mainly in Lagos and Abeokuta."
+ },
+ {
+  "id": "GST112-10-004",
+  "topic": "10. Diasporic Culture and Nigeria's Development",
+  "question": "Ajayi Crowther wrote the Grammar and Vocabulary of the Yoruba Language in",
+  "options": {
+   "A": "1843",
+   "B": "1929",
+   "C": "1678",
+   "D": "1900"
+  },
+  "answer": "A",
+  "explanation": "Ajayi Crowther wrote the Grammar and Vocabulary of the Yoruba Language in 1843."
+ },
+ {
+  "id": "GST112-10-005",
+  "topic": "10. Diasporic Culture and Nigeria's Development",
+  "question": "Samuel Johnson wrote his famous History of the Yorubas in",
+  "options": {
+   "A": "1912",
+   "B": "1897",
+   "C": "1906",
+   "D": "1898"
+  },
+  "answer": "B",
+  "explanation": "Samuel Johnson wrote The History of the Yorubas in 1897."
+ },
+ {
+  "id": "GST112-10-006",
+  "topic": "10. Diasporic Culture and Nigeria's Development",
+  "question": "Shitta Bey, a Muslim Creole, gave £400 for the building of a mosque in Lagos in the",
+  "options": {
+   "A": "1890s",
+   "B": "1950s",
+   "C": "1970s",
+   "D": "1980s"
+  },
+  "answer": "A",
+  "explanation": "Muhammed Shitta Bey gave £400 to build a mosque in Lagos in the 1890s."
+ },
+ {
+  "id": "GST112-10-007",
+  "topic": "10. Diasporic Culture and Nigeria's Development",
+  "question": "The \"Legitimate Trade\" was introduced to replace the",
+  "options": {
+   "A": "Trans-Saharan trade",
+   "B": "Trans-Atlantic slave trade",
+   "C": "Trade with the Arabs",
+   "D": "Trade in European goods"
+  },
+  "answer": "B",
+  "explanation": "Legitimate trade (in palm oil and other produce) replaced the trans-Atlantic slave trade after abolition."
+ },
+ {
+  "id": "GST112-11-001",
+  "topic": "11. Labour and Culture in the Pre-Colonial Period",
+  "question": "The pre-colonial labour system in many Nigerian communities did not attract",
+  "options": {
+   "A": "Penalties and charges",
+   "B": "Wages or remuneration",
+   "C": "Honorarium and gifts",
+   "D": "Training and professionalism"
+  },
+  "answer": "B",
+  "explanation": "Pre-colonial labour was communal and did not attract wages; work aimed at widening social relationships."
+ },
+ {
+  "id": "GST112-11-002",
+  "topic": "11. Labour and Culture in the Pre-Colonial Period",
+  "question": "In the pre-colonial period, people kept large, polygamous families in order to",
+  "options": {
+   "A": "Compete as the biggest family in their town",
+   "B": "Prepare for war against their enemies",
+   "C": "Promote brotherliness in kinship",
+   "D": "Ensure adequate labour supply"
+  },
+  "answer": "D",
+  "explanation": "Labour was scarce, so people kept large, polygamous families to ensure an adequate labour supply."
+ },
+ {
+  "id": "GST112-11-003",
+  "topic": "11. Labour and Culture in the Pre-Colonial Period",
+  "question": "Slavery was also an important ________ for domestic and agricultural activities.",
+  "options": {
+   "A": "Means of labour recruitment",
+   "B": "Means of generating money",
+   "C": "Means of accumulating wealth",
+   "D": "Means of fighting wars and conquering neighbours"
+  },
+  "answer": "A",
+  "explanation": "Slavery was an important means of recruiting labour for domestic and farm work."
+ },
+ {
+  "id": "GST112-11-004",
+  "topic": "11. Labour and Culture in the Pre-Colonial Period",
+  "question": "In the Hausa states, the people most often relegated to tending and harvesting crops were",
+  "options": {
+   "A": "Women",
+   "B": "Captives",
+   "C": "Boys",
+   "D": "Men"
+  },
+  "answer": "B",
+  "explanation": "In the Hausa states, captives did most of the tending and harvesting of crops."
+ },
+ {
+  "id": "GST112-11-005",
+  "topic": "11. Labour and Culture in the Pre-Colonial Period",
+  "question": "In the pre-colonial period, skills for occupational development were acquired through",
+  "options": {
+   "A": "European universities and colleges",
+   "B": "The Universities of Lagos and Ibadan",
+   "C": "Professionals within the family and community",
+   "D": "Spirits and goddesses of knowledge"
+  },
+  "answer": "C",
+  "explanation": "Skills were learnt from professionals within the family and community, often through apprenticeship."
+ },
+ {
+  "id": "GST112-11-006",
+  "topic": "11. Labour and Culture in the Pre-Colonial Period",
+  "question": "Traditional education among the Yoruba, Hausa and Igbo equipped individuals to",
+  "options": {
+   "A": "Fit usefully into their society",
+   "B": "Argue about their political leaders",
+   "C": "Compete among themselves",
+   "D": "Defeat the Europeans when they came"
+  },
+  "answer": "A",
+  "explanation": "Traditional education equipped people to fit usefully into their society."
+ },
+ {
+  "id": "GST112-12-001",
+  "topic": "12. Intergroup Relations Among Nigerian Communities",
+  "question": "The founder of the royal dynasty of Benin with a link to Ife was",
+  "options": {
+   "A": "Oranmiyan",
+   "B": "Oba Ewedu",
+   "C": "Ewuare",
+   "D": "Lamurudu"
+  },
+  "answer": "A",
+  "explanation": "Oranmiyan, Oduduwa's son from Ife, fathered Eweka, who began the second Benin dynasty."
+ },
+ {
+  "id": "GST112-13-001",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Which company pioneered and facilitated rubber production in Sapele?",
+  "options": {
+   "A": "The Miller Brothers",
+   "B": "The Capper Brothers",
+   "C": "The Lander Brothers",
+   "D": "The United African Company"
+  },
+  "answer": "A",
+  "explanation": "The Miller Brothers pioneered the timber and rubber trade that grew Sapele."
+ },
+ {
+  "id": "GST112-13-002",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "The Nigerian export timber trade at Koko was established in",
+  "options": {
+   "A": "1918",
+   "B": "1919",
+   "C": "1917",
+   "D": "1916"
+  },
+  "answer": "C",
+  "explanation": "The Miller Brothers established the Nigerian export timber trade at Koko in 1917."
+ },
+ {
+  "id": "GST112-13-003",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Which of these cities was not directly influenced by colonial industrialisation or commercialisation efforts?",
+  "options": {
+   "A": "Oka-Akoko",
+   "B": "Sapele",
+   "C": "Jos",
+   "D": "Port Harcourt"
+  },
+  "answer": "A",
+  "explanation": "Sapele, Jos and Port Harcourt grew through colonial industry and commerce. Oka-Akoko did not."
+ },
+ {
+  "id": "GST112-13-004",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "The economic status of a city goes a long way to determine its",
+  "options": {
+   "A": "Financial health",
+   "B": "Population",
+   "C": "Culture",
+   "D": "Size"
+  },
+  "answer": "A",
+  "explanation": "A city's economic status largely determines its financial health."
+ },
+ {
+  "id": "GST112-13-005",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Who discovered coal in the Enugu area?",
+  "options": {
+   "A": "Christy Mier",
+   "B": "Mike Bernard",
+   "C": "Lord Frederick Lugard",
+   "D": "Albert Ernest Kitson"
+  },
+  "answer": "D",
+  "explanation": "Geologist Albert Ernest Kitson discovered coal in the Enugu area in 1909."
+ },
+ {
+  "id": "GST112-13-006",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "The study of urban culture involves a/an",
+  "options": {
+   "A": "Monocausal approach",
+   "B": "Political approach",
+   "C": "Interdisciplinary approach",
+   "D": "Economic approach"
+  },
+  "answer": "C",
+  "explanation": "Urban culture is studied with an interdisciplinary approach."
+ },
+ {
+  "id": "GST112-13-007",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "When was the city of Port Harcourt established?",
+  "options": {
+   "A": "1960",
+   "B": "1953",
+   "C": "1910",
+   "D": "1912"
+  },
+  "answer": "D",
+  "explanation": "Port Harcourt was established in 1912 to export coal from Enugu."
+ },
+ {
+  "id": "GST112-13-008",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Kaduna was favoured as an administrative headquarters because of its",
+  "options": {
+   "A": "Religious and cultural features",
+   "B": "Proximity to the Lagos-Kano Railway",
+   "C": "Spiritual capital",
+   "D": "Mineral resources"
+  },
+  "answer": "B",
+  "explanation": "Lugard chose Kaduna because it was close to the Lagos-Kano Railway."
+ },
+ {
+  "id": "GST112-13-009",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "The characteristics of urban culture do not include",
+  "options": {
+   "A": "Diversity",
+   "B": "Multiculturalism",
+   "C": "Mutual annihilation",
+   "D": "Competitiveness and individuality"
+  },
+  "answer": "C",
+  "explanation": "Urban culture is diverse, multicultural, competitive and individualistic. \"Mutual annihilation\" is not one of its traits."
+ },
+ {
+  "id": "GST112-13-010",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "A historical explanation of a city comprises its",
+  "options": {
+   "A": "Economic activities",
+   "B": "Geographical make-up",
+   "C": "Sociological composition",
+   "D": "Origins, growth and the interactions of its various groups over time"
+  },
+  "answer": "D",
+  "explanation": "A historical explanation of a city covers its origins, growth and the interactions of its groups over time."
+ },
+ {
+  "id": "GST112-13-011",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Before the 1930s, which of the following was not an urban centre?",
+  "options": {
+   "A": "Enugu",
+   "B": "Lagos",
+   "C": "Calabar",
+   "D": "Abuja"
+  },
+  "answer": "D",
+  "explanation": "Abuja was not an urban centre before the 1930s; it was created much later as the Federal Capital."
+ },
+ {
+  "id": "GST112-13-012",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Colonialism discriminated against Nigerians by encouraging",
+  "options": {
+   "A": "Frugal living",
+   "B": "Segregated reservations or settlements",
+   "C": "Massive town planning",
+   "D": "Massive housing"
+  },
+  "answer": "B",
+  "explanation": "Colonial officials lived in segregated reservations, separated from Africans."
+ },
+ {
+  "id": "GST112-13-013",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Several Nigerian cities owe their birth, growth or influence to their being all of the following except",
+  "options": {
+   "A": "Commercial centres",
+   "B": "Industrial centres",
+   "C": "Administrative centres",
+   "D": "Religious centres"
+  },
+  "answer": "D",
+  "explanation": "Cities grew as administrative, commercial, industrial or traditional-cultural centres. \"Religious centres\" is not one of the course's factors."
+ },
+ {
+  "id": "GST112-13-014",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "When was coal discovered in Enugu?",
+  "options": {
+   "A": "1910",
+   "B": "1912",
+   "C": "1911",
+   "D": "1909"
+  },
+  "answer": "D",
+  "explanation": "Coal was discovered in Enugu in 1909."
+ },
+ {
+  "id": "GST112-13-015",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "When was Enugu founded?",
+  "options": {
+   "A": "1908",
+   "B": "1906",
+   "C": "1907",
+   "D": "1909"
+  },
+  "answer": "D",
+  "explanation": "Enugu was founded in 1909, when coal was discovered on the Udi ridge."
+ },
+ {
+  "id": "GST112-13-016",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Which entity is a large human settlement with extensive systems of utilities, transportation, housing, land use and a huge population?",
+  "options": {
+   "A": "A camp",
+   "B": "A village",
+   "C": "A city",
+   "D": "A hamlet"
+  },
+  "answer": "C",
+  "explanation": "A city is a large human settlement with extensive utilities, transport, housing and a huge population."
+ },
+ {
+  "id": "GST112-13-017",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Who described the towns and cities of Nigeria as the crucial nodes or \"swellings\" in the spatial economy?",
+  "options": {
+   "A": "Akin Mabogunje",
+   "B": "Ayodeji Olukoju",
+   "C": "Ervin Galantay",
+   "D": "Daniel Gillberg"
+  },
+  "answer": "A",
+  "explanation": "Akin Mabogunje described Nigerian towns and cities as the crucial nodes or \"swellings\" in the spatial economy."
+ },
+ {
+  "id": "GST112-13-018",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "The cultural examination of a city explains its",
+  "options": {
+   "A": "Economic activities",
+   "B": "Spatial make-up",
+   "C": "Various cultural components and their relationship with one another",
+   "D": "Political culture"
+  },
+  "answer": "C",
+  "explanation": "A cultural examination of a city explains its cultural components and how they relate to one another."
+ },
+ {
+  "id": "GST112-13-019",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "One of these cities was not established as a major trado-cultural centre.",
+  "options": {
+   "A": "Ile-Ife",
+   "B": "Benin City",
+   "C": "Oyo",
+   "D": "Kaduna"
+  },
+  "answer": "D",
+  "explanation": "Kaduna was founded as a colonial administrative headquarters. Ile-Ife, Benin City and Oyo are traditional-cultural centres."
+ },
+ {
+  "id": "GST112-13-020",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Kaduna became the capital of Nigeria's former Northern Region in",
+  "options": {
+   "A": "1914",
+   "B": "1917",
+   "C": "1916",
+   "D": "1913"
+  },
+  "answer": "B",
+  "explanation": "Kaduna became the capital of the Northern Region in 1917."
+ },
+ {
+  "id": "GST112-13-021",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Ayodeji Olukoju observed that one immediate outcome of the rise of cities such as Lagos is the steady increase in their",
+  "options": {
+   "A": "Population",
+   "B": "Destruction",
+   "C": "Decomposition",
+   "D": "Accommodation"
+  },
+  "answer": "A",
+  "explanation": "Ayodeji Olukoju noted that the rise of cities such as Lagos steadily increased their population."
+ },
+ {
+  "id": "GST112-13-022",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "In pre-colonial times, the Nigeria area comprised",
+  "options": {
+   "A": "Big cities",
+   "B": "Urbanised areas",
+   "C": "Largely self-sufficient traditional communities",
+   "D": "Metro centres"
+  },
+  "answer": "C",
+  "explanation": "Before colonial rule, the area was mostly largely self-sufficient traditional communities."
+ },
+ {
+  "id": "GST112-13-023",
+  "topic": "13. Cities and Urban Culture in Nigeria",
+  "question": "Who observed that several Nigerian towns owe their existence to the railway lines built by the colonial administration?",
+  "options": {
+   "A": "Ervin Galantay",
+   "B": "Lord Lugard",
+   "C": "Albert Kitson",
+   "D": "Daniel Gillberg"
+  },
+  "answer": "A",
+  "explanation": "Ervin Galantay observed that many Nigerian towns owe their existence to the colonial railway lines."
+ },
+ {
+  "id": "GST112-14-001",
+  "topic": "14. Contribution of Nigerian Women to National Development Since Independence",
+  "question": "The Declaration of an International Decade for Women (1975 to 1985) and the debates that followed",
+  "options": {
+   "A": "Impoverished Nigerian women",
+   "B": "Inhibited the political development of Nigerian women",
+   "C": "Aided the socio-economic development of Nigerian women",
+   "D": "Created disharmony in the family"
+  },
+  "answer": "C",
+  "explanation": "The UN Decade for Women (1975 to 1985) aided the socio-economic development of Nigerian women."
+ },
+ {
+  "id": "GST112-14-002",
+  "topic": "14. Contribution of Nigerian Women to National Development Since Independence",
+  "question": "The Babangida Administration did a lot to foster",
+  "options": {
+   "A": "The intimidation and oppression of Nigerian women",
+   "B": "The rights of Nigerian women and the image of Nigerian womanhood",
+   "C": "The prosecution of feminist organisations",
+   "D": "The exclusion of women from political and economic affairs"
+  },
+  "answer": "B",
+  "explanation": "The Babangida administration fostered women's rights and the image of Nigerian womanhood (for example, the first female Vice-Chancellor)."
+ },
+ {
+  "id": "GST112-14-003",
+  "topic": "14. Contribution of Nigerian Women to National Development Since Independence",
+  "question": "Education has enabled women to",
+  "options": {
+   "A": "Make lasting and meaningful contributions to national development",
+   "B": "Compete with men in political issues",
+   "C": "Destroy society through various agencies",
+   "D": "Dominate their husbands"
+  },
+  "answer": "A",
+  "explanation": "Education enabled women to make lasting and meaningful contributions to national development."
+ },
+ {
+  "id": "GST112-15-001",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "One effect of corruption in Nigeria is",
+  "options": {
+   "A": "Election rigging",
+   "B": "Rapid development",
+   "C": "Electoral transparency",
+   "D": "Economic growth"
+  },
+  "answer": "A",
+  "explanation": "Election rigging is a political effect of corruption."
+ },
+ {
+  "id": "GST112-15-002",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "The culture of corruption is established when",
+  "options": {
+   "A": "A people accept corruption as a way of life",
+   "B": "People imbibe anti-corruption initiatives",
+   "C": "People fight corruption from all fronts",
+   "D": "People fight corruption aggressively"
+  },
+  "answer": "A",
+  "explanation": "A culture of corruption exists when people accept corruption as a way of life."
+ },
+ {
+  "id": "GST112-15-003",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "The Indirect Rule system encouraged some people to see public offices as",
+  "options": {
+   "A": "An avenue for personal enrichment",
+   "B": "A place for selfless service",
+   "C": "The highest form of Nigerian value",
+   "D": "Compensatory options"
+  },
+  "answer": "A",
+  "explanation": "Under Indirect Rule, some leaders saw public office as an avenue for personal enrichment."
+ },
+ {
+  "id": "GST112-15-004",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "In pre-colonial Nigerian communities,",
+  "options": {
+   "A": "Written codes were used to prevent corruption",
+   "B": "Ritual means were used to instil fear in the hearts of the people",
+   "C": "The National Assembly carried out oversight against corruption",
+   "D": "The National Assembly legislated against corruption"
+  },
+  "answer": "B",
+  "explanation": "Pre-colonial communities used ritual means to instil fear and discourage corruption."
+ },
+ {
+  "id": "GST112-15-005",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "Nigeria has reached a situation of",
+  "options": {
+   "A": "Isolated cases of corrupt acts",
+   "B": "Ninety per cent anti-corruption fights",
+   "C": "The prevalence of the culture of corruption",
+   "D": "The budding of the culture of corruption"
+  },
+  "answer": "C",
+  "explanation": "The course says Nigeria has reached the prevalence of a culture of corruption."
+ },
+ {
+  "id": "GST112-15-006",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "During colonial rule, some of the warrant chiefs selected to replace the traditional rulers were all of the following except",
+  "options": {
+   "A": "People of questionable character",
+   "B": "Intoxicated by power",
+   "C": "Prone to abuse of office",
+   "D": "Nigerians"
+  },
+  "answer": "D",
+  "explanation": "Some warrant chiefs were of questionable character, power-drunk and abused office. They were Nigerians, so that is the exception."
+ },
+ {
+  "id": "GST112-15-007",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "Manipulation of the electoral process will lead to all except",
+  "options": {
+   "A": "Endangering the democratic process",
+   "B": "Production of legitimate leaders",
+   "C": "Loss of transparency",
+   "D": "Loss of legitimacy"
+  },
+  "answer": "B",
+  "explanation": "Electoral manipulation endangers democracy and causes loss of transparency and legitimacy. It does not produce legitimate leaders."
+ },
+ {
+  "id": "GST112-15-008",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "Due to financial misappropriation, Nigeria has not experienced",
+  "options": {
+   "A": "Major volcanic eruption",
+   "B": "Maternal health crises",
+   "C": "Poor education",
+   "D": "Broken and dilapidated infrastructure"
+  },
+  "answer": "A",
+  "explanation": "Misappropriation causes broken infrastructure, poor education and maternal health crises. A volcanic eruption is a natural event."
+ },
+ {
+  "id": "GST112-15-009",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "Any attempt to manipulate laid-down procedures in order to benefit oneself is",
+  "options": {
+   "A": "Racism",
+   "B": "Narcissism",
+   "C": "Nepotism",
+   "D": "Corruption"
+  },
+  "answer": "D",
+  "explanation": "Corruption is any attempt to manipulate laid-down procedures to benefit oneself."
+ },
+ {
+  "id": "GST112-15-010",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "A major social effect of corruption is that it has not become a/an",
+  "options": {
+   "A": "Catalyst for growth",
+   "B": "Bane",
+   "C": "Irritant",
+   "D": "Curse"
+  },
+  "answer": "A",
+  "explanation": "Corruption is a bane, an irritant and a curse. It is not a catalyst for growth."
+ },
+ {
+  "id": "GST112-15-011",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "Corruption can also be regarded as",
+  "options": {
+   "A": "Transparency",
+   "B": "Veracity",
+   "C": "Integrity",
+   "D": "\"Self-help\""
+  },
+  "answer": "D",
+  "explanation": "Corruption among poorly paid workers is sometimes seen as \"self-help\"."
+ },
+ {
+  "id": "GST112-15-012",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "A situation that encourages pressure from ethnic and family members to subvert due process is",
+  "options": {
+   "A": "Oligarchism",
+   "B": "Nepotism",
+   "C": "Populism",
+   "D": "Manipulation"
+  },
+  "answer": "B",
+  "explanation": "Nepotism comes from pressure by family and ethnic members to subvert due process."
+ },
+ {
+  "id": "GST112-15-013",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "Corruption in Nigeria is a",
+  "options": {
+   "A": "Dual-faceted social occurrence",
+   "B": "Triple-faceted social occurrence",
+   "C": "Mono-faceted social occurrence",
+   "D": "Multifaceted social occurrence"
+  },
+  "answer": "D",
+  "explanation": "Corruption is a multifaceted social occurrence with many causes."
+ },
+ {
+  "id": "GST112-15-014",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "In traditional Nigerian society, those who engaged in corrupt acts were",
+  "options": {
+   "A": "Shielded",
+   "B": "Celebrated",
+   "C": "Openly shamed",
+   "D": "Indulged"
+  },
+  "answer": "C",
+  "explanation": "In traditional society, corrupt people were openly shamed."
+ },
+ {
+  "id": "GST112-15-015",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "The monetisation policy promoted by colonialism made giving and receiving of bribes",
+  "options": {
+   "A": "Less alluring among Nigerians",
+   "B": "More difficult among Nigerians",
+   "C": "More cumbersome among Nigerians",
+   "D": "Much easier among Nigerians"
+  },
+  "answer": "D",
+  "explanation": "Colonial monetisation made giving and receiving bribes much easier."
+ },
+ {
+  "id": "GST112-15-016",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "One of the following does not encourage corruption in Nigeria",
+  "options": {
+   "A": "Lack of basic necessities of life",
+   "B": "Weak and ineffective institutions",
+   "C": "Transparent allocation of resources",
+   "D": "A corrupt judiciary"
+  },
+  "answer": "C",
+  "explanation": "Transparent allocation of resources discourages corruption. Poverty, weak institutions and a corrupt judiciary encourage it."
+ },
+ {
+  "id": "GST112-15-017",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "Traditional Nigerian cultures enjoined every member not to",
+  "options": {
+   "A": "Be untrustworthy",
+   "B": "Pursue integrity",
+   "C": "Shun corrupt acts",
+   "D": "Respect the rules of social conduct"
+  },
+  "answer": "A",
+  "explanation": "Traditional cultures enjoined people to pursue integrity and shun corruption, that is, not to be untrustworthy."
+ },
+ {
+  "id": "GST112-15-018",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "The Indirect Rule system of administration imposed elements of",
+  "options": {
+   "A": "Asian administrative systems",
+   "B": "Pre-colonial monetary values",
+   "C": "Western monetary culture and administrative systems",
+   "D": "Arab administrative systems"
+  },
+  "answer": "C",
+  "explanation": "Indirect Rule imposed Western monetary culture and administrative systems."
+ },
+ {
+  "id": "GST112-15-019",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "Sometimes, corruption among civil servants and security personnel can be attributed to their",
+  "options": {
+   "A": "Poor level of education",
+   "B": "Low level of education",
+   "C": "Low or poor remuneration",
+   "D": "High level of education"
+  },
+  "answer": "C",
+  "explanation": "Low or poor remuneration is often blamed for corruption among civil servants and security personnel."
+ },
+ {
+  "id": "GST112-15-020",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "The two major anti-corruption agencies in Nigeria are",
+  "options": {
+   "A": "EFCC and APC",
+   "B": "EFCC and PDP",
+   "C": "CPC and NAPTIP",
+   "D": "EFCC and ICPC"
+  },
+  "answer": "D",
+  "explanation": "The EFCC and ICPC are Nigeria's two major anti-corruption agencies."
+ },
+ {
+  "id": "GST112-15-021",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "Which of the following is not anti-social?",
+  "options": {
+   "A": "Nepotism",
+   "B": "Corruption",
+   "C": "Diligence",
+   "D": "Narcissism"
+  },
+  "answer": "C",
+  "explanation": "Diligence is a virtue, not anti-social behaviour."
+ },
+ {
+  "id": "GST112-15-022",
+  "topic": "15. The Culture of Corruption in Nigeria",
+  "question": "In the post-colonial period, the culture of corruption in Nigeria has",
+  "options": {
+   "A": "Decreased",
+   "B": "Spread to all segments of the Nigerian state",
+   "C": "Ameliorated",
+   "D": "Disappeared"
+  },
+  "answer": "B",
+  "explanation": "After independence, the culture of corruption spread to all segments of the Nigerian state."
+ }
+]

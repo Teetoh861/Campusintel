@@ -1,0 +1,55 @@
+CAMPUSINTELL UPLOAD PACK - 8 December 2026
+Compiled by CampusIntell | campusintell.com | hello@campusintell.com
+
+Hi Eniola,
+
+This pack has everything prepared today, ready for the platform.
+Every course folder follows the same layout as before:
+
+  1 Study guide        -> <CODE>_Study_Guide_Platform_Files.zip (T0.md home page + T1.md, T2.md ... one file per topic,
+                          plus guide_platform.html) and the downloadable guide PDF
+  2 Practice questions -> <CODE>_Question_Bank.json (fields: id, topic, question, options A-D, answer, explanation)
+                          and, where included, the Practice Questions and Answers PDFs
+  3 Theory practice    -> <CODE>_Theory_Questions.json (Finance and BUA 305 only)
+
+Every question has an explanation for the instant-feedback mode.
+In topic files, [[NUDGE:n]] is the "Practise this topic" link to topic n's questions, same as before.
+
+----------------------------------------------------------------
+1) GST COURSES (free) - folder "GST courses (free)"
+----------------------------------------------------------------
+GST 111 Communication in English  - NEW study guide (14 topics) + 1,639 questions
+GST 112 Nigerian Peoples and Culture - NEW study guide (15 topics) + 163 questions
+GST 212 Philosophy, Logic and Human Existence - study guide (15 topics) + 134 questions
+          (upload the guide if GST 212 does not have one on the platform yet)
+
+GST is multiple choice only: no theory section for these.
+GST 112: if GST 112 already has a question bank on the platform, do NOT upload this one yet.
+Send me the existing GST 112 questions first so I merge both into one complete bank.
+
+----------------------------------------------------------------
+2) FINANCE 300L - folder "Finance 300L (reordered to official outlines)"
+----------------------------------------------------------------
+FIN-CM305, FIN-CM313, FIN-CM315, FIN-CM317, LAG-FIN321, LAG-ACS317
+
+These REPLACE the current versions on the platform. Delete the old study guide, question bank and
+theory bank for each of these 6 courses and upload these.
+What changed:
+ - Topics are now in the order of each course's official outline (official topics first, extra topics after).
+ - Topic numbers, lesson numbers, links and [[NUDGE:n]] tags are renumbered to match.
+ - The topic field in the question bank and theory bank JSON uses the new numbers, so
+   "Practise by topic" lines up with the guide.
+ - Each guide's home page (T0) now has a table showing which guide topic covers each official topic.
+ - New content: FIN-CM313 has a new Topic 2 "Mathematics of Finance" (+14 questions);
+   FIN-CM305, FIN-CM317 and LAG-FIN321 have new lessons added.
+Note: the Practice and Theory PDFs for these 6 are not included. The JSON files are the up-to-date source.
+Keep FIN-CM303, LAG-FIN341 and LAG-FIN343 as they are (no change).
+
+----------------------------------------------------------------
+3) BUSINESS ADMINISTRATION 300L - BUA305 Financial Management
+----------------------------------------------------------------
+Complete package (guide, question bank, theory bank) with the 5 Dec Topic 3 fix included.
+BUA 305 follows what is actually taught in class (18 topics), not the FIN 313 outline.
+If the 5 Dec fix is already live, this is the same content; replacing it with this full package is safe.
+
+Questions? Message Teetoh.

@@ -46,7 +46,7 @@ test('the figures equal what the content pipeline publishes for courses on the c
   // an official bank imported after it (LAG-BUA221 on consumer-behaviour, 28 Nov 2026) counts as that course's bank.
   const imported = new Set(later.filter(plan => !plan.copyOf).map(plan => plan.contentKey))
   for (const slug of PRACTICE_RETIRED.filter(key => !copied.has(key) && !imported.has(key))) assert.equal(published.get(slug), 0, slug)
-  assert.deepEqual(PRACTICE_RETIRED.filter(slug => counted.has(slug)), ['consumer-behaviour'])
+  assert.deepEqual(PRACTICE_RETIRED.filter(slug => counted.has(slug)), ['consumer-behaviour', 'nigerian-peoples-and-culture', 'philosophy-logic-human-existence'])
 
   const figures = landingFigures()
   assert.equal(figures.courses, ready.length)
@@ -58,7 +58,7 @@ test('the figures equal what the content pipeline publishes for courses on the c
   // 2026): INS305 (140 questions). The FIN-CM101 and ACS213 copies are counted under FIN101 and LAG-ACS213. Then the owner's
   // final pack (30 Nov 2026): BUA313 (119 questions) and LAG-EHR215 (147); her other banks reword questions they had. Then
   // her LAG-FIN343 update (10 Dec 2026): 20 new questions on a course already counted.
-  assert.deepEqual(figures, { courses: 87, questions: 29581, departments: 8 }, 'the figures after content PR 2 of the 13 Dec update')
+  assert.deepEqual(figures, { courses: 89, questions: 30263, departments: 8 }, 'the figures after the 8 Dec handoff and GST merge')
 })
 
 test('the catalogue is changed only by the migrations the figures were checked against', () => {
