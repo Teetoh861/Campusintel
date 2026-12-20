@@ -1,0 +1,4903 @@
+[
+ {
+  "id": "BUA205-001",
+  "topic": "1. An Overview of Leadership",
+  "question": "Which of the following BEST defines leadership in an organisational context?",
+  "options": {
+   "A": "The process of influencing others to achieve a common goal",
+   "B": "The ability to command obedience through positional authority",
+   "C": "The capacity to delegate tasks to subordinates efficiently",
+   "D": "The management of organisational resources for profit"
+  },
+  "answer": "A",
+  "explanation": "Leadership is the process of influencing others to achieve a common goal; commanding through position alone is authority, not leadership."
+ },
+ {
+  "id": "BUA205-002",
+  "topic": "1. An Overview of Leadership",
+  "question": "The Trait Theory of leadership argues that leaders are:",
+  "options": {
+   "A": "Made through training and environmental conditioning",
+   "B": "Born with inherent personal attributes that distinguish them",
+   "C": "Defined by the situation they find themselves in",
+   "D": "Chosen democratically by their followers"
+  },
+  "answer": "B",
+  "explanation": "Trait theory holds that leaders are born with personal attributes that set them apart."
+ },
+ {
+  "id": "BUA205-003",
+  "topic": "1. An Overview of Leadership",
+  "question": "Contingency theories of leadership suggest that leadership effectiveness depends on:",
+  "options": {
+   "A": "The moral character of the leader alone",
+   "B": "A fixed set of universal leadership traits",
+   "C": "The match between leadership style and situational factors",
+   "D": "The number of followers a leader controls"
+  },
+  "answer": "C",
+  "explanation": "Contingency theories say effectiveness depends on the match between leadership style and the situation."
+ },
+ {
+  "id": "BUA205-004",
+  "topic": "1. An Overview of Leadership",
+  "question": "Which of the following is NOT typically considered a characteristic of an effective leader?",
+  "options": {
+   "A": "Emotional intelligence",
+   "B": "Integrity and ethical behaviour",
+   "C": "Visionary thinking and strategic foresight",
+   "D": "Authoritarian imposition of personal views"
+  },
+  "answer": "D",
+  "explanation": "Emotional intelligence, integrity and vision mark effective leaders; imposing personal views authoritarianly does not."
+ },
+ {
+  "id": "BUA205-005",
+  "topic": "1. An Overview of Leadership",
+  "question": "The Behavioural Theory of leadership differs from the Trait Theory in that it focuses on:",
+  "options": {
+   "A": "What leaders actually do rather than their innate qualities",
+   "B": "What leaders are born with",
+   "C": "The situational demands placed on leaders",
+   "D": "Follower personality and emotional needs"
+  },
+  "answer": "A",
+  "explanation": "Behavioural theory looks at what leaders do, while trait theory looks at what they are born with."
+ },
+ {
+  "id": "BUA205-006",
+  "topic": "1. An Overview of Leadership",
+  "question": "Which leadership function primarily involves setting direction and inspiring followers toward a shared vision?",
+  "options": {
+   "A": "Controlling",
+   "B": "Motivating and inspiring",
+   "C": "Organising",
+   "D": "Budgeting"
+  },
+  "answer": "B",
+  "explanation": "Setting direction and inspiring followers is the motivating and inspiring function."
+ },
+ {
+  "id": "BUA205-007",
+  "topic": "1. An Overview of Leadership",
+  "question": "Path-Goal Theory, developed by Robert House, proposes that a leader's primary role is to:",
+  "options": {
+   "A": "Establish rigid organisational hierarchies",
+   "B": "Apply reward and punishment consistently",
+   "C": "Clarify paths to goals and remove obstacles for followers",
+   "D": "Prioritise organisational structure over human relations"
+  },
+  "answer": "C",
+  "explanation": "In path-goal theory (Robert House), the leader clarifies paths to goals and removes obstacles for followers."
+ },
+ {
+  "id": "BUA205-008",
+  "topic": "1. An Overview of Leadership",
+  "question": "The concept of 'leadership role' is BEST described as:",
+  "options": {
+   "A": "A fixed job description assigned by HR",
+   "B": "The legal authority granted to a public official",
+   "C": "The remuneration package attached to a leadership position",
+   "D": "The behaviours expected of a leader within an organisational or social context"
+  },
+  "answer": "D",
+  "explanation": "A leadership role is the set of behaviours expected of a leader in a particular organisational or social context."
+ },
+ {
+  "id": "BUA205-009",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership that adapts based on task complexity and follower capability is described as ______",
+  "options": {
+   "A": "Situational leadership responding to needs",
+   "B": "Bureaucratic leadership maintaining order",
+   "C": "Charismatic leadership inspiring loyalty",
+   "D": "Autocratic leadership issuing commands"
+  },
+  "answer": "A",
+  "explanation": "Situational leadership adapts the leader's style to the task and to followers' capability and readiness."
+ },
+ {
+  "id": "BUA205-010",
+  "topic": "1. An Overview of Leadership",
+  "question": "Path-Goal Theory identifies directive, supportive, participative, and ______ leadership styles.",
+  "options": {
+   "A": "Coercive",
+   "B": "Achievement-oriented",
+   "C": "Autocratic",
+   "D": "Bureaucratic"
+  },
+  "answer": "B",
+  "explanation": "House's path-goal theory names four styles: directive, supportive, participative and achievement-oriented."
+ },
+ {
+  "id": "BUA205-011",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership legitimacy is strengthened when leaders ______",
+  "options": {
+   "A": "Avoid follower input",
+   "B": "Exercise coercive control",
+   "C": "Demonstrate fairness and competence",
+   "D": "Centralise power excessively"
+  },
+  "answer": "C",
+  "explanation": "Leaders gain legitimacy when followers see them as fair and competent; coercion and centralisation weaken it."
+ },
+ {
+  "id": "BUA205-012",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership effectiveness improves when followers perceive ______ communication.",
+  "options": {
+   "A": "Delayed",
+   "B": "Selective",
+   "C": "Restricted",
+   "D": "Transparent"
+  },
+  "answer": "D",
+  "explanation": "Followers respond better when communication is transparent, which builds trust and alignment."
+ },
+ {
+  "id": "BUA205-013",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership requires the capacity to ______ others.",
+  "options": {
+   "A": "Influence",
+   "B": "Replace",
+   "C": "Silence",
+   "D": "Isolate"
+  },
+  "answer": "A",
+  "explanation": "Leadership is the capacity to influence others towards goals."
+ },
+ {
+  "id": "BUA205-014",
+  "topic": "1. An Overview of Leadership",
+  "question": "Situational leadership assumes leaders can ______ their style.",
+  "options": {
+   "A": "Eliminate entirely",
+   "B": "Adjust flexibly",
+   "C": "Permanently fix",
+   "D": "Never change"
+  },
+  "answer": "B",
+  "explanation": "Situational leadership assumes the leader can adjust style flexibly to fit followers and tasks."
+ },
+ {
+  "id": "BUA205-015",
+  "topic": "1. An Overview of Leadership",
+  "question": "The concept of shared leadership emphasises that leadership roles can be ______",
+  "options": {
+   "A": "Eliminated in team settings",
+   "B": "Replaced entirely by procedures",
+   "C": "Distributed among group members",
+   "D": "Restricted to top management only"
+  },
+  "answer": "C",
+  "explanation": "Shared (distributed) leadership spreads leadership roles among group members rather than keeping them at the top."
+ },
+ {
+  "id": "BUA205-016",
+  "topic": "1. An Overview of Leadership",
+  "question": "A core element in most leadership definitions is the ability to ______",
+  "options": {
+   "A": "Dominate discussion",
+   "B": "Control resources",
+   "C": "Enforce compliance",
+   "D": "Influence behavior"
+  },
+  "answer": "D",
+  "explanation": "Almost every definition of leadership centres on the ability to influence behaviour."
+ },
+ {
+  "id": "BUA205-017",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership effectiveness declines when followers experience ______",
+  "options": {
+   "A": "Chronic disengagement",
+   "B": "Clarity of purpose",
+   "C": "Role understanding",
+   "D": "Mutual trust"
+  },
+  "answer": "A",
+  "explanation": "Chronically disengaged followers reduce leadership effectiveness; clarity and trust raise it."
+ },
+ {
+  "id": "BUA205-018",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership credibility is primarily built through ______",
+  "options": {
+   "A": "Formal job titles",
+   "B": "Consistent words and actions",
+   "C": "Organisational policies",
+   "D": "Hierarchical status"
+  },
+  "answer": "B",
+  "explanation": "Credibility comes from consistency between what a leader says and what the leader does."
+ },
+ {
+  "id": "BUA205-019",
+  "topic": "1. An Overview of Leadership",
+  "question": "When a leader inspires followers through a compelling picture of the future, this reflects the quality of ______",
+  "options": {
+   "A": "Operational supervision",
+   "B": "Rule enforcement",
+   "C": "Vision",
+   "D": "Routine administration"
+  },
+  "answer": "C",
+  "explanation": "Vision is the ability to paint a compelling picture of the future that inspires followers."
+ },
+ {
+  "id": "BUA205-020",
+  "topic": "1. An Overview of Leadership",
+  "question": "Hersey and Blanchard's Situational Leadership Theory emphasizes adapting leadership style based on follower ______",
+  "options": {
+   "A": "Cultural background",
+   "B": "Emotional stability",
+   "C": "Intelligence level",
+   "D": "Maturity or readiness"
+  },
+  "answer": "D",
+  "explanation": "Hersey and Blanchard's situational leadership adapts style to followers' maturity or readiness."
+ },
+ {
+  "id": "BUA205-021",
+  "topic": "1. An Overview of Leadership",
+  "question": "In leadership studies, influence is best understood as the leader's capacity to ______",
+  "options": {
+   "A": "Shape attitudes, beliefs, and behaviours",
+   "B": "Impose sanctions consistently",
+   "C": "Centralise decision-making authority",
+   "D": "Dominate organisational structures"
+  },
+  "answer": "A",
+  "explanation": "Influence is the leader's capacity to shape followers' attitudes, beliefs and behaviour."
+ },
+ {
+  "id": "BUA205-022",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership development focuses on enhancing ______",
+  "options": {
+   "A": "Organisational control systems",
+   "B": "Influence and interpersonal capability",
+   "C": "Technical expertise alone",
+   "D": "Positional authority"
+  },
+  "answer": "B",
+  "explanation": "Leadership development builds influence and interpersonal capability, not only technical skill or position."
+ },
+ {
+  "id": "BUA205-023",
+  "topic": "1. An Overview of Leadership",
+  "question": "Power derived from expertise is referred to as ______",
+  "options": {
+   "A": "Reward power",
+   "B": "Coercive power",
+   "C": "Expert power",
+   "D": "Legitimate power"
+  },
+  "answer": "C",
+  "explanation": "Expert power comes from a person's knowledge and skill."
+ },
+ {
+  "id": "BUA205-024",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership communication that builds alignment focuses on ______",
+  "options": {
+   "A": "Information volume",
+   "B": "Directive tone",
+   "C": "Formal language",
+   "D": "Message clarity and relevance"
+  },
+  "answer": "D",
+  "explanation": "Communication builds alignment when the message is clear and relevant, not merely long or formal."
+ },
+ {
+  "id": "BUA205-025",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership influence that develops through consistent expertise demonstrates ______",
+  "options": {
+   "A": "Expert power",
+   "B": "Reward power",
+   "C": "Legitimate power",
+   "D": "Referent power"
+  },
+  "answer": "A",
+  "explanation": "Influence built on consistent expertise is expert power; referent power comes from personal attraction and identification."
+ },
+ {
+  "id": "BUA205-026",
+  "topic": "1. An Overview of Leadership",
+  "question": "Relationship-oriented leadership places greatest emphasis on ______",
+  "options": {
+   "A": "Rigid performance monitoring",
+   "B": "Interpersonal support and trust",
+   "C": "Technical supervision",
+   "D": "Procedural control"
+  },
+  "answer": "B",
+  "explanation": "Relationship-oriented leadership focuses on interpersonal support and trust rather than procedures."
+ },
+ {
+  "id": "BUA205-027",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership resilience refers to the capacity to ______",
+  "options": {
+   "A": "Resist feedback",
+   "B": "Maintain authority at all costs",
+   "C": "Persist and adapt under pressure",
+   "D": "Avoid challenges"
+  },
+  "answer": "C",
+  "explanation": "Leadership resilience is the capacity to persist and adapt under pressure."
+ },
+ {
+  "id": "BUA205-028",
+  "topic": "1. An Overview of Leadership",
+  "question": "Effective leadership decision-making balances ______",
+  "options": {
+   "A": "Hierarchy and control",
+   "B": "Compliance and enforcement",
+   "C": "Speed and authority",
+   "D": "Analysis and judgement"
+  },
+  "answer": "D",
+  "explanation": "Good leadership decisions balance careful analysis with judgement."
+ },
+ {
+  "id": "BUA205-029",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership clarity reduces organisational ______",
+  "options": {
+   "A": "Ambiguity and confusion",
+   "B": "Accountability",
+   "C": "Participation",
+   "D": "Innovation"
+  },
+  "answer": "A",
+  "explanation": "Clear leadership reduces ambiguity and confusion about goals and roles."
+ },
+ {
+  "id": "BUA205-030",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership development through coaching prioritises ______",
+  "options": {
+   "A": "Authority reinforcement",
+   "B": "Personalised feedback and growth",
+   "C": "Task surveillance",
+   "D": "Directive instruction"
+  },
+  "answer": "B",
+  "explanation": "Coaching develops people through personalised feedback and growth."
+ },
+ {
+  "id": "BUA205-031",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership culture within an organisation reflects ______",
+  "options": {
+   "A": "Individual leader traits",
+   "B": "Market competition levels",
+   "C": "Shared norms and values shaped by leaders",
+   "D": "Formal policies alone"
+  },
+  "answer": "C",
+  "explanation": "Organisational culture reflects the shared norms and values that leaders shape."
+ },
+ {
+  "id": "BUA205-032",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership succession planning focuses on ______",
+  "options": {
+   "A": "Maintaining current structures",
+   "B": "Immediate authority transfer",
+   "C": "Reducing training costs",
+   "D": "Developing future leadership capacity"
+  },
+  "answer": "D",
+  "explanation": "Succession planning develops future leadership capacity so leadership continues smoothly."
+ },
+ {
+  "id": "BUA205-033",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership behaviour that focuses on structuring tasks and clarifying roles reflects ______",
+  "options": {
+   "A": "Task-oriented leadership",
+   "B": "Visionary leadership",
+   "C": "Relationship-oriented leadership",
+   "D": "Servant leadership"
+  },
+  "answer": "A",
+  "explanation": "Task-oriented leadership structures tasks and clarifies roles."
+ },
+ {
+  "id": "BUA205-034",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership influence that endures beyond formal authority is rooted in ______",
+  "options": {
+   "A": "Control systems",
+   "B": "Legitimacy and trust",
+   "C": "Enforcement power",
+   "D": "Position"
+  },
+  "answer": "B",
+  "explanation": "Influence that lasts beyond formal authority rests on legitimacy and trust."
+ },
+ {
+  "id": "BUA205-035",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership communication is most effective when it is ______",
+  "options": {
+   "A": "One-directional",
+   "B": "Complex and technical",
+   "C": "Clear and purposeful",
+   "D": "Excessively formal"
+  },
+  "answer": "C",
+  "explanation": "Leadership communication works best when it is clear and purposeful."
+ },
+ {
+  "id": "BUA205-036",
+  "topic": "1. An Overview of Leadership",
+  "question": "One defining feature that distinguishes leadership from management is leadership's emphasis on ______",
+  "options": {
+   "A": "Formal organisational hierarchy",
+   "B": "Strict rule enforcement",
+   "C": "Detailed operational control",
+   "D": "Long-term vision and direction"
+  },
+  "answer": "D",
+  "explanation": "Leadership emphasises long-term vision and direction; management emphasises detailed operations and control."
+ },
+ {
+  "id": "BUA205-037",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership assessment often includes evaluation of ______",
+  "options": {
+   "A": "Influence processes and outcomes",
+   "B": "Organisational size",
+   "C": "Follower compliance alone",
+   "D": "Leader popularity"
+  },
+  "answer": "A",
+  "explanation": "Leadership is assessed by its influence processes and the outcomes they produce, not popularity alone."
+ },
+ {
+  "id": "BUA205-038",
+  "topic": "1. An Overview of Leadership",
+  "question": "Situational leadership emphasises adapting leadership style based on ______",
+  "options": {
+   "A": "Organisational size",
+   "B": "Follower readiness and task demands",
+   "C": "Leader personality",
+   "D": "Industry characteristics"
+  },
+  "answer": "B",
+  "explanation": "Situational leadership adjusts style to followers' readiness and the demands of the task."
+ },
+ {
+  "id": "BUA205-039",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership influence that depends on offering incentives is associated with ______",
+  "options": {
+   "A": "Coercive power",
+   "B": "Referent power",
+   "C": "Reward power",
+   "D": "Expert power"
+  },
+  "answer": "C",
+  "explanation": "Influence based on offering incentives is reward power."
+ },
+ {
+  "id": "BUA205-040",
+  "topic": "1. An Overview of Leadership",
+  "question": "Emotional intelligence in leadership primarily supports ______",
+  "options": {
+   "A": "Procedural compliance",
+   "B": "Financial decision accuracy",
+   "C": "Technical efficiency",
+   "D": "Interpersonal effectiveness"
+  },
+  "answer": "D",
+  "explanation": "Emotional intelligence mainly supports interpersonal effectiveness: managing one's emotions and recognising others'."
+ },
+ {
+  "id": "BUA205-041",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership presence is most closely associated with ______",
+  "options": {
+   "A": "Confidence and authenticity",
+   "B": "Physical dominance",
+   "C": "Procedural knowledge",
+   "D": "Formal authority symbols"
+  },
+  "answer": "A",
+  "explanation": "Leadership presence comes from confidence and authenticity, not physical dominance or titles."
+ },
+ {
+  "id": "BUA205-042",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership self-regulation primarily supports ______",
+  "options": {
+   "A": "Authority expansion",
+   "B": "Emotional control and discipline",
+   "C": "Hierarchical dominance",
+   "D": "Follower dependence"
+  },
+  "answer": "B",
+  "explanation": "Self-regulation helps a leader control emotions and act with discipline."
+ },
+ {
+  "id": "BUA205-043",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership alignment across departments supports ______",
+  "options": {
+   "A": "Functional isolation",
+   "B": "Decentralised conflict",
+   "C": "Coordinated organisational performance",
+   "D": "Competitive internal rivalry"
+  },
+  "answer": "C",
+  "explanation": "Leaders who align departments achieve coordinated organisational performance."
+ },
+ {
+  "id": "BUA205-044",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership is commonly described as the process through which an individual influences others to achieve ______",
+  "options": {
+   "A": "Routine administrative compliance",
+   "B": "Personal popularity",
+   "C": "Informal social status",
+   "D": "Shared organisational goals"
+  },
+  "answer": "D",
+  "explanation": "Leadership is the process by which an individual influences others to achieve shared goals."
+ },
+ {
+  "id": "BUA205-045",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership continuity within organisations is strengthened by ______",
+  "options": {
+   "A": "Succession and talent development",
+   "B": "Centralised power retention",
+   "C": "Rigid structural control",
+   "D": "Reliance on individual charisma"
+  },
+  "answer": "A",
+  "explanation": "Succession and talent development keep leadership continuous when leaders leave."
+ },
+ {
+  "id": "BUA205-046",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership authority becomes sustainable when it is supported by ______",
+  "options": {
+   "A": "Coercive mechanisms",
+   "B": "Trust and legitimacy",
+   "C": "Formal rules alone",
+   "D": "Constant supervision"
+  },
+  "answer": "B",
+  "explanation": "Authority lasts when followers trust it and accept it as legitimate."
+ },
+ {
+  "id": "BUA205-047",
+  "topic": "1. An Overview of Leadership",
+  "question": "Legitimate power is primarily based on ______",
+  "options": {
+   "A": "Fear of punishment",
+   "B": "Personal charisma",
+   "C": "Organisational position",
+   "D": "Control of rewards"
+  },
+  "answer": "C",
+  "explanation": "Legitimate power comes from a person's formal position in the organisation."
+ },
+ {
+  "id": "BUA205-048",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership effectiveness over time depends on continuous ______",
+  "options": {
+   "A": "Procedural standardisation",
+   "B": "Control reinforcement",
+   "C": "Authority consolidation",
+   "D": "Learning and adaptation"
+  },
+  "answer": "D",
+  "explanation": "Leaders stay effective over time through continuous learning and adaptation."
+ },
+ {
+  "id": "BUA205-049",
+  "topic": "1. An Overview of Leadership",
+  "question": "Vision in leadership serves to ______",
+  "options": {
+   "A": "Provide long-term direction",
+   "B": "Enforce compliance",
+   "C": "Replace operational planning",
+   "D": "Limit strategic flexibility"
+  },
+  "answer": "A",
+  "explanation": "Vision provides long-term direction for the organisation."
+ },
+ {
+  "id": "BUA205-050",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership consistency contributes to ______",
+  "options": {
+   "A": "Rigidity",
+   "B": "Predictability and trust",
+   "C": "Reduced accountability",
+   "D": "Resistance to change"
+  },
+  "answer": "B",
+  "explanation": "Consistent leadership makes behaviour predictable, which builds trust."
+ },
+ {
+  "id": "BUA205-051",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership authority that stems from personal attraction and identification is known as ______",
+  "options": {
+   "A": "Legitimate authority",
+   "B": "Expert authority",
+   "C": "Referent authority",
+   "D": "Coercive authority"
+  },
+  "answer": "C",
+  "explanation": "Authority from personal attraction and identification is referent power."
+ },
+ {
+  "id": "BUA205-052",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership sustainability over time is reinforced through ______",
+  "options": {
+   "A": "Rigid standardisation",
+   "B": "Authority accumulation",
+   "C": "Reduced participation",
+   "D": "Continuous learning and renewal"
+  },
+  "answer": "D",
+  "explanation": "Leadership is sustained over time by continuous learning and renewal."
+ },
+ {
+  "id": "BUA205-053",
+  "topic": "1. An Overview of Leadership",
+  "question": "The idea that no single leadership style is universally effective reflects the ______",
+  "options": {
+   "A": "Contingency view of leadership",
+   "B": "Classical leadership assumption",
+   "C": "Bureaucratic leadership model",
+   "D": "Autocratic leadership doctrine"
+  },
+  "answer": "A",
+  "explanation": "The contingency view says no single leadership style works in every situation."
+ },
+ {
+  "id": "BUA205-054",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership is often regarded as a dynamic process because it continuously involves ______",
+  "options": {
+   "A": "Fixed authority relationships",
+   "B": "Ongoing interaction between leaders and followers",
+   "C": "Predetermined behavioural outcomes",
+   "D": "Permanent organisational structures"
+  },
+  "answer": "B",
+  "explanation": "Leadership is dynamic because it involves ongoing interaction between leaders and followers."
+ },
+ {
+  "id": "BUA205-055",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership reflection enhances effectiveness by promoting ______",
+  "options": {
+   "A": "Rigid consistency",
+   "B": "Authority preservation",
+   "C": "Critical self-examination",
+   "D": "Habitual behaviour"
+  },
+  "answer": "C",
+  "explanation": "Reflection improves leadership by encouraging critical self-examination."
+ },
+ {
+  "id": "BUA205-056",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership influence across cultures requires sensitivity to ______",
+  "options": {
+   "A": "Uniform behavioural expectations",
+   "B": "Identical communication styles",
+   "C": "Standardised authority models",
+   "D": "Shared cultural norms and values"
+  },
+  "answer": "D",
+  "explanation": "Leading across cultures requires sensitivity to the cultural norms and values people share."
+ },
+ {
+  "id": "BUA205-057",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership resilience is strengthened through ______",
+  "options": {
+   "A": "Learning from adversity",
+   "B": "Rigid adherence to plans",
+   "C": "Denial of setbacks",
+   "D": "Avoidance of challenge"
+  },
+  "answer": "A",
+  "explanation": "Leaders become more resilient by learning from adversity."
+ },
+ {
+  "id": "BUA205-058",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership inclusiveness involves ______",
+  "options": {
+   "A": "Selective participation",
+   "B": "Valuing diverse perspectives",
+   "C": "Exclusion of dissent",
+   "D": "Rigid conformity"
+  },
+  "answer": "B",
+  "explanation": "Inclusive leadership values diverse perspectives."
+ },
+ {
+  "id": "BUA205-059",
+  "topic": "1. An Overview of Leadership",
+  "question": "The leadership function of directing involves ______",
+  "options": {
+   "A": "Recruiting organisational members",
+   "B": "Allocating financial resources",
+   "C": "Motivating and guiding subordinates",
+   "D": "Evaluating financial performance"
+  },
+  "answer": "C",
+  "explanation": "The directing function means motivating and guiding subordinates."
+ },
+ {
+  "id": "BUA205-060",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership communication that encourages dialogue is described as ______",
+  "options": {
+   "A": "Directive",
+   "B": "Coercive",
+   "C": "Transactional",
+   "D": "Interactive"
+  },
+  "answer": "D",
+  "explanation": "Communication that invites dialogue is interactive (two-way)."
+ },
+ {
+  "id": "BUA205-061",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership learning from failure emphasises ______",
+  "options": {
+   "A": "Reflection and improvement",
+   "B": "Avoidance of risk",
+   "C": "Punishment enforcement",
+   "D": "Blame assignment"
+  },
+  "answer": "A",
+  "explanation": "Learning from failure means reflecting and improving, not blaming."
+ },
+ {
+  "id": "BUA205-062",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership accountability requires leaders to ______",
+  "options": {
+   "A": "Avoid delegation",
+   "B": "Accept responsibility for outcomes",
+   "C": "Limit transparency",
+   "D": "Prioritise personal authority"
+  },
+  "answer": "B",
+  "explanation": "Accountable leaders accept responsibility for outcomes."
+ },
+ {
+  "id": "BUA205-063",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership effectiveness in teams depends heavily on ______",
+  "options": {
+   "A": "Minimal interaction",
+   "B": "Strict supervision",
+   "C": "Role clarity and coordination",
+   "D": "Individual competition"
+  },
+  "answer": "C",
+  "explanation": "Teams perform well when roles are clear and work is coordinated."
+ },
+ {
+  "id": "BUA205-064",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership influence across virtual teams relies heavily on ______",
+  "options": {
+   "A": "Informal observation",
+   "B": "Hierarchical supervision",
+   "C": "Physical presence",
+   "D": "Clear communication and trust"
+  },
+  "answer": "D",
+  "explanation": "In virtual teams leaders cannot rely on presence, so clear communication and trust matter most."
+ },
+ {
+  "id": "BUA205-065",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership commitment from followers is strongest when leaders create ______",
+  "options": {
+   "A": "Shared meaning and purpose",
+   "B": "Fear of sanctions",
+   "C": "Strict monitoring systems",
+   "D": "Clear incentives only"
+  },
+  "answer": "A",
+  "explanation": "Followers are most committed when leaders create shared meaning and purpose."
+ },
+ {
+  "id": "BUA205-066",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership effectiveness across levels depends on ______",
+  "options": {
+   "A": "Elimination of autonomy",
+   "B": "Contextual awareness",
+   "C": "Rigid hierarchy",
+   "D": "Uniform leadership style"
+  },
+  "answer": "B",
+  "explanation": "Leading well at different levels depends on awareness of the context."
+ },
+ {
+  "id": "BUA205-067",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership development initiatives primarily aim to build ______",
+  "options": {
+   "A": "Procedural knowledge alone",
+   "B": "Organisational hierarchy",
+   "C": "Behavioural flexibility and competence",
+   "D": "Positional authority"
+  },
+  "answer": "C",
+  "explanation": "Leadership development builds behavioural flexibility and competence."
+ },
+ {
+  "id": "BUA205-068",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership decision legitimacy increases when followers perceive decisions as ______",
+  "options": {
+   "A": "Arbitrary",
+   "B": "Opaque",
+   "C": "Leader-centred",
+   "D": "Fair and well-reasoned"
+  },
+  "answer": "D",
+  "explanation": "Followers see decisions as legitimate when they are fair and well-reasoned."
+ },
+ {
+  "id": "BUA205-069",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership effectiveness is enhanced when leaders demonstrate ______",
+  "options": {
+   "A": "Self-awareness and reflection",
+   "B": "Rigid consistency",
+   "C": "Unilateral control",
+   "D": "Emotional detachment"
+  },
+  "answer": "A",
+  "explanation": "Self-awareness and reflection make leaders more effective."
+ },
+ {
+  "id": "BUA205-070",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership stability is enhanced when organisational values are ______",
+  "options": {
+   "A": "Ignored in practice",
+   "B": "Clearly articulated and lived",
+   "C": "Imposed without discussion",
+   "D": "Inconsistently applied"
+  },
+  "answer": "B",
+  "explanation": "Values that are clearly stated and actually practised make leadership stable."
+ },
+ {
+  "id": "BUA205-071",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership role modelling affects followers primarily through ______",
+  "options": {
+   "A": "Positional authority",
+   "B": "Formal instruction",
+   "C": "Observed behaviour and example",
+   "D": "Policy enforcement"
+  },
+  "answer": "C",
+  "explanation": "Role modelling influences followers through the behaviour and example they observe."
+ },
+ {
+  "id": "BUA205-072",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership adaptability becomes critical in environments characterised by ______",
+  "options": {
+   "A": "Strict regulation",
+   "B": "Predictable demand",
+   "C": "Routine stability",
+   "D": "Rapid change and uncertainty"
+  },
+  "answer": "D",
+  "explanation": "Adaptability matters most where change is rapid and the future is uncertain."
+ },
+ {
+  "id": "BUA205-073",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership influence through rewards primarily appeals to ______",
+  "options": {
+   "A": "Extrinsic motivation",
+   "B": "Moral obligation",
+   "C": "Intrinsic motivation",
+   "D": "Emotional attachment"
+  },
+  "answer": "A",
+  "explanation": "Rewards appeal to extrinsic motivation, the desire for external benefits."
+ },
+ {
+  "id": "BUA205-074",
+  "topic": "1. An Overview of Leadership",
+  "question": "The concept that leadership is not confined to formal authority positions highlights leadership as a ______",
+  "options": {
+   "A": "Hierarchical entitlement",
+   "B": "Social influence process",
+   "C": "Bureaucratic obligation",
+   "D": "Procedural responsibility"
+  },
+  "answer": "B",
+  "explanation": "Leadership is a social influence process that is not confined to formal positions."
+ },
+ {
+  "id": "BUA205-075",
+  "topic": "1. An Overview of Leadership",
+  "question": "A central assumption in modern leadership thought is that leadership can be ______",
+  "options": {
+   "A": "Inherited through organisational tenure",
+   "B": "Exercised only by senior executives",
+   "C": "Learned and developed over time",
+   "D": "Enforced through formal rules"
+  },
+  "answer": "C",
+  "explanation": "Modern leadership thought assumes leadership can be learned and developed."
+ },
+ {
+  "id": "BUA205-076",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership motivation is strengthened when leaders ______",
+  "options": {
+   "A": "Discourage autonomy",
+   "B": "Minimise feedback",
+   "C": "Rely solely on authority",
+   "D": "Align tasks with intrinsic values"
+  },
+  "answer": "D",
+  "explanation": "Motivation grows when leaders align tasks with followers' intrinsic values."
+ },
+ {
+  "id": "BUA205-077",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership judgement is best described as the ability to ______",
+  "options": {
+   "A": "Integrate experience with situational insight",
+   "B": "Avoid uncertainty",
+   "C": "Apply rules mechanically",
+   "D": "Delegate all decisions"
+  },
+  "answer": "A",
+  "explanation": "Leadership judgement combines experience with insight into the situation."
+ },
+ {
+  "id": "BUA205-078",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership learning is most effective when it is ______",
+  "options": {
+   "A": "Limited to formal training",
+   "B": "Experiential and reflective",
+   "C": "Purely theoretical",
+   "D": "Isolated from practice"
+  },
+  "answer": "B",
+  "explanation": "Leadership is learned best through experience combined with reflection."
+ },
+ {
+  "id": "BUA205-079",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership direction becomes clearer when goals are ______",
+  "options": {
+   "A": "Vaguely defined",
+   "B": "Constantly changing",
+   "C": "Specific and shared",
+   "D": "Imposed without explanation"
+  },
+  "answer": "C",
+  "explanation": "Direction is clearer when goals are specific and shared."
+ },
+ {
+  "id": "BUA205-080",
+  "topic": "1. An Overview of Leadership",
+  "question": "The primary role of leadership in change management is to ______",
+  "options": {
+   "A": "Reduce uncertainty through rules",
+   "B": "Enforce compliance rapidly",
+   "C": "Centralise control mechanisms",
+   "D": "Communicate purpose and direction"
+  },
+  "answer": "D",
+  "explanation": "In change, the leader's main role is to communicate purpose and direction."
+ },
+ {
+  "id": "BUA205-081",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership adaptability refers to the leader's ability to ______",
+  "options": {
+   "A": "Adjust behaviour to context",
+   "B": "Avoid decision-making",
+   "C": "Maintain rigid consistency",
+   "D": "Delegate all authority"
+  },
+  "answer": "A",
+  "explanation": "Adaptability is the ability to adjust behaviour to the context."
+ },
+ {
+  "id": "BUA205-082",
+  "topic": "1. An Overview of Leadership",
+  "question": "Behavioural leadership theories primarily examine what leaders ______",
+  "options": {
+   "A": "Are born with",
+   "B": "Actually do in practice",
+   "C": "Inherit socially",
+   "D": "Believe internally"
+  },
+  "answer": "B",
+  "explanation": "Behavioural theories study what leaders actually do, not traits they are born with."
+ },
+ {
+  "id": "BUA205-083",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership credibility is undermined when leaders ______",
+  "options": {
+   "A": "Communicate openly",
+   "B": "Accept responsibility",
+   "C": "Act inconsistently with stated values",
+   "D": "Encourage participation"
+  },
+  "answer": "C",
+  "explanation": "Credibility is undermined when a leader acts against his or her stated values."
+ },
+ {
+  "id": "BUA205-084",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership trustworthiness is reinforced when leaders consistently ______",
+  "options": {
+   "A": "Avoid difficult decisions",
+   "B": "Restrict information",
+   "C": "Prioritise self-interest",
+   "D": "Honour commitments"
+  },
+  "answer": "D",
+  "explanation": "Leaders are seen as trustworthy when they consistently honour their commitments."
+ },
+ {
+  "id": "BUA205-085",
+  "topic": "1. An Overview of Leadership",
+  "question": "A leader is commonly understood as one who ______ group activities.",
+  "options": {
+   "A": "Guides and influences",
+   "B": "Avoids involvement",
+   "C": "Records and files",
+   "D": "Merely observes"
+  },
+  "answer": "A",
+  "explanation": "A leader guides and influences group activities."
+ },
+ {
+  "id": "BUA205-086",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership is distinguished from authority because authority is ______",
+  "options": {
+   "A": "Voluntary",
+   "B": "Position-based",
+   "C": "Relationship-driven",
+   "D": "Influence-based"
+  },
+  "answer": "B",
+  "explanation": "Authority is position-based, while leadership rests on influence and relationships."
+ },
+ {
+  "id": "BUA205-087",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership definitions commonly stress the role of ______",
+  "options": {
+   "A": "Coercion",
+   "B": "Punishment",
+   "C": "Influence",
+   "D": "Isolation"
+  },
+  "answer": "C",
+  "explanation": "Definitions of leadership stress influence, not coercion or punishment."
+ },
+ {
+  "id": "BUA205-088",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership involves shaping ______ toward desired ends.",
+  "options": {
+   "A": "Physical assets",
+   "B": "Legal documents",
+   "C": "Machinery outputs",
+   "D": "Attitudes and behavior"
+  },
+  "answer": "D",
+  "explanation": "Leadership shapes people's attitudes and behaviour toward desired ends."
+ },
+ {
+  "id": "BUA205-089",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership is meaningful only when there is a ______ to lead.",
+  "options": {
+   "A": "Group",
+   "B": "Rulebook",
+   "C": "Machine",
+   "D": "Document"
+  },
+  "answer": "A",
+  "explanation": "Leadership needs a group of followers to lead."
+ },
+ {
+  "id": "BUA205-090",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership cannot be reduced to personality alone because it involves ______",
+  "options": {
+   "A": "Chance",
+   "B": "Relationships",
+   "C": "Isolation",
+   "D": "Routine"
+  },
+  "answer": "B",
+  "explanation": "Leadership is more than personality because it involves relationships with followers."
+ },
+ {
+  "id": "BUA205-091",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership is a process that unfolds through ______",
+  "options": {
+   "A": "Automation",
+   "B": "Detachment",
+   "C": "Interaction",
+   "D": "Isolation"
+  },
+  "answer": "C",
+  "explanation": "Leadership unfolds through interaction between leader and followers."
+ },
+ {
+  "id": "BUA205-092",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership definitions recognize that influence can be ______",
+  "options": {
+   "A": "Accidental",
+   "B": "Absent",
+   "C": "One-sided only",
+   "D": "Reciprocal"
+  },
+  "answer": "D",
+  "explanation": "Influence in leadership can be reciprocal: followers also influence leaders."
+ },
+ {
+  "id": "BUA205-093",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership meaning extends beyond control to include ______",
+  "options": {
+   "A": "Motivation",
+   "B": "Restriction",
+   "C": "Surveillance",
+   "D": "Punishment"
+  },
+  "answer": "A",
+  "explanation": "Leadership goes beyond control to include motivating people."
+ },
+ {
+  "id": "BUA205-094",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership is effective when influence is ______",
+  "options": {
+   "A": "Resisted",
+   "B": "Accepted",
+   "C": "Ignored",
+   "D": "Rejected"
+  },
+  "answer": "B",
+  "explanation": "Leadership is effective when followers accept the leader's influence."
+ },
+ {
+  "id": "BUA205-095",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership that emphasizes adapting behaviour to the maturity and competence level of followers relies fundamentally on the principle of ______",
+  "options": {
+   "A": "Rigid role compliance by followers",
+   "B": "Authority derived strictly from position",
+   "C": "Situational flexibility in leader behaviour",
+   "D": "Standardized supervision regardless of context"
+  },
+  "answer": "C",
+  "explanation": "Adapting to followers' maturity and competence is the principle of situational leadership, which matches style to follower readiness."
+ },
+ {
+  "id": "BUA205-096",
+  "topic": "1. An Overview of Leadership",
+  "question": "A leadership approach that integrates emotional awareness into managing relationships and influencing others relies on ______",
+  "options": {
+   "A": "Authority centered leadership control",
+   "B": "Technically driven leadership execution",
+   "C": "Rule-based leadership enforcement",
+   "D": "Emotionally intelligent leadership practice"
+  },
+  "answer": "D",
+  "explanation": "Using emotional awareness to manage relationships is emotionally intelligent leadership."
+ },
+ {
+  "id": "BUA205-097",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership that adapts organizational practices by learning from experience and feedback demonstrates ______",
+  "options": {
+   "A": "Adaptive leadership approach",
+   "B": "Rigid leadership tradition",
+   "C": "Static leadership framework",
+   "D": "Prescriptive leadership doctrine"
+  },
+  "answer": "A",
+  "explanation": "Adaptive leadership learns from experience and feedback and adjusts practice."
+ },
+ {
+  "id": "BUA205-098",
+  "topic": "1. An Overview of Leadership",
+  "question": "When leadership authority emerges primarily from expertise and competence rather than formal position, it reflects ______",
+  "options": {
+   "A": "Inherited leadership legitimacy",
+   "B": "Expert-based leadership influence",
+   "C": "Positional leadership entitlement",
+   "D": "Bureaucratic leadership assignment"
+  },
+  "answer": "B",
+  "explanation": "Authority from expertise and competence rather than position is expert-based influence."
+ },
+ {
+  "id": "BUA205-099",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership practice that prioritizes building strong interpersonal relationships to enhance performance is known as ______",
+  "options": {
+   "A": "Mechanistic leadership structure",
+   "B": "Compliance leadership control",
+   "C": "Relational leadership orientation",
+   "D": "Procedural leadership enforcement"
+  },
+  "answer": "C",
+  "explanation": "Building strong relationships to improve performance is relational leadership."
+ },
+ {
+  "id": "BUA205-100",
+  "topic": "1. An Overview of Leadership",
+  "question": "A leadership approach focused on aligning individual goals with organizational objectives is termed ______",
+  "options": {
+   "A": "Authority driven leadership system",
+   "B": "Compliance based leadership model",
+   "C": "Punitive leadership mechanism",
+   "D": "Goal-oriented leadership practice"
+  },
+  "answer": "D",
+  "explanation": "Aligning individual goals with organisational objectives is goal-oriented leadership."
+ },
+ {
+  "id": "BUA205-101",
+  "topic": "1. An Overview of Leadership",
+  "question": "A leader who encourages experimentation and learning from failure is applying ______",
+  "options": {
+   "A": "Innovative leadership practice",
+   "B": "Conservative leadership adherence",
+   "C": "Traditional leadership enforcement",
+   "D": "Corrective leadership discipline"
+  },
+  "answer": "A",
+  "explanation": "Encouraging experimentation and learning from failure is innovative leadership."
+ },
+ {
+  "id": "BUA205-102",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership practice that balances task achievement with concern for people reflects ______",
+  "options": {
+   "A": "Task exclusive leadership model",
+   "B": "Balanced leadership approach",
+   "C": "Authority exclusive leadership style",
+   "D": "Rule exclusive leadership structure"
+  },
+  "answer": "B",
+  "explanation": "Balancing concern for tasks with concern for people is a balanced leadership approach."
+ },
+ {
+  "id": "BUA205-103",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership that emphasizes coaching and mentoring followers to enhance capability demonstrates ______",
+  "options": {
+   "A": "Corrective leadership intervention",
+   "B": "Enforcement leadership authority",
+   "C": "Developmental leadership practice",
+   "D": "Supervisory leadership inspection"
+  },
+  "answer": "C",
+  "explanation": "Coaching and mentoring to build capability is developmental leadership."
+ },
+ {
+  "id": "BUA205-104",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership practice that emphasizes rapid decision-making under crisis conditions reflects ______",
+  "options": {
+   "A": "Routine leadership operation",
+   "B": "Consultative leadership delay",
+   "C": "Procedural leadership pacing",
+   "D": "Crisis leadership approach"
+  },
+  "answer": "D",
+  "explanation": "Rapid decision-making under crisis conditions is crisis leadership."
+ },
+ {
+  "id": "BUA205-105",
+  "topic": "1. An Overview of Leadership",
+  "question": "A leader who models desired behaviours to influence followers is using ______",
+  "options": {
+   "A": "Role-model leadership influence",
+   "B": "Bureaucratic leadership control",
+   "C": "Transactional leadership exchange",
+   "D": "Directive leadership command"
+  },
+  "answer": "A",
+  "explanation": "Modelling desired behaviour to influence followers is role-model leadership."
+ },
+ {
+  "id": "BUA205-106",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership practice that integrates collaboration across teams and departments demonstrates ______",
+  "options": {
+   "A": "Segmented leadership authority",
+   "B": "Collaborative leadership approach",
+   "C": "Isolated leadership management",
+   "D": "Centralized leadership dominance"
+  },
+  "answer": "B",
+  "explanation": "Collaboration across teams and departments is collaborative leadership."
+ },
+ {
+  "id": "BUA205-107",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership that consciously aligns behaviour with organizational mission demonstrates ______",
+  "options": {
+   "A": "Compliance centered leadership",
+   "B": "Reactionary leadership response",
+   "C": "Mission-driven leadership practice",
+   "D": "Authority driven leadership rule"
+  },
+  "answer": "C",
+  "explanation": "Aligning behaviour with the organisation's mission is mission-driven leadership."
+ },
+ {
+  "id": "BUA205-108",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership practice that depends on mutual trust and respect is grounded in ______",
+  "options": {
+   "A": "Rule enforced leadership",
+   "B": "Coercive leadership mechanism",
+   "C": "Authority imposed leadership",
+   "D": "Trust-based leadership approach"
+  },
+  "answer": "D",
+  "explanation": "Leadership based on mutual trust and respect is trust-based."
+ },
+ {
+  "id": "BUA205-109",
+  "topic": "1. An Overview of Leadership",
+  "question": "A leader who adjusts communication style to suit different audiences is applying ______",
+  "options": {
+   "A": "Flexible communication leadership",
+   "B": "Passive communication leadership",
+   "C": "Rigid communication leadership",
+   "D": "Standardized message leadership"
+  },
+  "answer": "A",
+  "explanation": "Adjusting communication style for different audiences is flexible communication."
+ },
+ {
+  "id": "BUA205-110",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership is best defined as the ability to:",
+  "options": {
+   "A": "Punish employees who perform poorly",
+   "B": "Influence others toward achieving shared goals",
+   "C": "Control organizational resources",
+   "D": "Enforce rules and regulations"
+  },
+  "answer": "B",
+  "explanation": "Leadership is the ability to influence others toward shared goals, not just to control, punish or enforce rules."
+ },
+ {
+  "id": "BUA205-111",
+  "topic": "1. An Overview of Leadership",
+  "question": "Which of the following is NOT a function of leadership?",
+  "options": {
+   "A": "Motivating followers",
+   "B": "Providing direction",
+   "C": "Preparing company accounts",
+   "D": "Making decisions"
+  },
+  "answer": "C",
+  "explanation": "Motivating, giving direction and making decisions are leadership functions; preparing accounts is an accounting task."
+ },
+ {
+  "id": "BUA205-112",
+  "topic": "1. An Overview of Leadership",
+  "question": "Which leadership theory focuses on leader characteristics?",
+  "options": {
+   "A": "Behavioral theory",
+   "B": "Contingency theory",
+   "C": "Situational theory",
+   "D": "Trait theory"
+  },
+  "answer": "D",
+  "explanation": "Trait theory focuses on the personal characteristics leaders are born with."
+ },
+ {
+  "id": "BUA205-113",
+  "topic": "1. An Overview of Leadership",
+  "question": "Behavioral theory emphasizes:",
+  "options": {
+   "A": "Leader actions and behavior",
+   "B": "Leader personality",
+   "C": "Leader power",
+   "D": "Leader authority"
+  },
+  "answer": "A",
+  "explanation": "Behavioural theory focuses on what leaders actually do."
+ },
+ {
+  "id": "BUA205-114",
+  "topic": "1. An Overview of Leadership",
+  "question": "Integrity in leadership refers to:",
+  "options": {
+   "A": "Intelligence",
+   "B": "Honesty and moral principles",
+   "C": "Financial skills",
+   "D": "Managerial authority"
+  },
+  "answer": "B",
+  "explanation": "Integrity means honesty and adherence to moral principles."
+ },
+ {
+  "id": "BUA205-115",
+  "topic": "1. An Overview of Leadership",
+  "question": "Emotional intelligence in leadership involves:",
+  "options": {
+   "A": "Controlling employees",
+   "B": "Increasing profits",
+   "C": "Understanding and managing emotions",
+   "D": "Administrative control"
+  },
+  "answer": "C",
+  "explanation": "Emotional intelligence is understanding and managing one's own emotions and recognising those of others."
+ },
+ {
+  "id": "BUA205-116",
+  "topic": "1. An Overview of Leadership",
+  "question": "Visionary leaders are characterized by their ability to:",
+  "options": {
+   "A": "Enforce strict rules",
+   "B": "Avoid change",
+   "C": "Control employees",
+   "D": "Predict and shape the future"
+  },
+  "answer": "D",
+  "explanation": "Visionary leaders anticipate and shape the future."
+ },
+ {
+  "id": "BUA205-117",
+  "topic": "1. An Overview of Leadership",
+  "question": "Which leadership quality helps resolve conflicts?",
+  "options": {
+   "A": "Emotional intelligence",
+   "B": "Authoritarian control",
+   "C": "Secrecy",
+   "D": "Manipulation"
+  },
+  "answer": "A",
+  "explanation": "Emotional intelligence helps leaders resolve conflict constructively."
+ },
+ {
+  "id": "BUA205-118",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership legitimacy is strengthened by:",
+  "options": {
+   "A": "Corruption",
+   "B": "Ethical behavior",
+   "C": "Secrecy",
+   "D": "Political interference"
+  },
+  "answer": "B",
+  "explanation": "Ethical behaviour strengthens a leader's legitimacy."
+ },
+ {
+  "id": "BUA205-119",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership credibility depends largely on:",
+  "options": {
+   "A": "Authority",
+   "B": "Wealth",
+   "C": "Integrity",
+   "D": "Power"
+  },
+  "answer": "C",
+  "explanation": "Credibility rests largely on integrity."
+ },
+ {
+  "id": "BUA205-120",
+  "topic": "1. An Overview of Leadership",
+  "question": "Public trust in leadership increases when:",
+  "options": {
+   "A": "Decisions are secret",
+   "B": "Corruption is tolerated",
+   "C": "Citizens are excluded",
+   "D": "Leaders demonstrate integrity"
+  },
+  "answer": "D",
+  "explanation": "Public trust grows when leaders demonstrate integrity."
+ },
+ {
+  "id": "BUA205-121",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership effectiveness is often measured by:",
+  "options": {
+   "A": "Organizational outcomes",
+   "B": "Leader authority",
+   "C": "Leader popularity",
+   "D": "Financial control"
+  },
+  "answer": "A",
+  "explanation": "Leadership effectiveness is usually judged by organisational outcomes."
+ },
+ {
+  "id": "BUA205-122",
+  "topic": "1. An Overview of Leadership",
+  "question": "Effective communication helps leaders:",
+  "options": {
+   "A": "Suppress information",
+   "B": "Build trust",
+   "C": "Increase corruption",
+   "D": "Avoid accountability"
+  },
+  "answer": "B",
+  "explanation": "Effective communication helps leaders build trust."
+ },
+ {
+  "id": "BUA205-123",
+  "topic": "1. An Overview of Leadership",
+  "question": "Adaptability in leadership means:",
+  "options": {
+   "A": "Resisting change",
+   "B": "Ignoring challenges",
+   "C": "Responding effectively to change",
+   "D": "Avoiding innovation"
+  },
+  "answer": "C",
+  "explanation": "Adaptability means responding effectively to change."
+ },
+ {
+  "id": "BUA205-124",
+  "topic": "1. An Overview of Leadership",
+  "question": "Leadership failure often results from:",
+  "options": {
+   "A": "Transparency",
+   "B": "Participation",
+   "C": "Accountability",
+   "D": "Lack of integrity"
+  },
+  "answer": "D",
+  "explanation": "Leadership failure often stems from a lack of integrity."
+ },
+ {
+  "id": "BUA205-125",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "The notion of leadership style is synonymous with all of the following EXCEPT:",
+  "options": {
+   "A": "Leadership characteristics",
+   "B": "Leadership behaviour",
+   "C": "Leadership practices",
+   "D": "Leadership approach"
+  },
+  "answer": "A",
+  "explanation": "Leadership style describes how a leader behaves and acts, so it is used interchangeably with leadership behaviour, practices and approach. Characteristics are personal traits, not a style."
+ },
+ {
+  "id": "BUA205-126",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "______ promoted the notion of transactional leadership into the leadership domain.",
+  "options": {
+   "A": "Webber in 1947",
+   "B": "Weber in 1947",
+   "C": "Webber in 1949",
+   "D": "Weber in 1949"
+  },
+  "answer": "B",
+  "explanation": "Max Weber (1947) is credited with bringing the transactional notion into leadership; Bernard Bass (1985) later expanded it. Watch the spelling (Weber) and the year (1947)."
+ },
+ {
+  "id": "BUA205-127",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "______ offer the ethical foundation for leadership, guiding leaders to prioritise values, purpose and integrity in the workplace.",
+  "options": {
+   "A": "Moral compass",
+   "B": "Moral principles",
+   "C": "Moral philosophies",
+   "D": "Moral ethics"
+  },
+  "answer": "C",
+  "explanation": "Moral philosophy is the ethical foundation of leadership: it guides leaders to put purpose, integrity and service first in their decisions and in how they treat people."
+ },
+ {
+  "id": "BUA205-128",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "A ______ is a foundational framework that outlines an individual's core beliefs, values and principles related to leadership.",
+  "options": {
+   "A": "Leadership integrity",
+   "B": "Leadership ethos",
+   "C": "Leadership mannerism",
+   "D": "Leadership philosophy"
+  },
+  "answer": "D",
+  "explanation": "A leadership philosophy sets out a person's core beliefs, values and principles about leadership and acts as a compass for decisions and behaviour."
+ },
+ {
+  "id": "BUA205-129",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Which of the following is NOT an element of a leadership philosophy?",
+  "options": {
+   "A": "Directing",
+   "B": "Theory",
+   "C": "Attitude",
+   "D": "Guiding principles"
+  },
+  "answer": "A",
+  "explanation": "The four elements of a leadership philosophy are theory, attitude, guiding principles and behaviour. Directing is a management function, not an element."
+ },
+ {
+  "id": "BUA205-130",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "______ is a leader that emphasises character traits such as courage, integrity, humility, compassion and wisdom, guided by moral excellence.",
+  "options": {
+   "A": "Ethical leadership",
+   "B": "Virtuous leadership",
+   "C": "Servant leadership",
+   "D": "Authentic leadership"
+  },
+  "answer": "B",
+  "explanation": "Virtuous leadership rests on character traits such as courage, integrity, humility, compassion and wisdom. Servant leadership puts followers first; authentic leadership stresses self-awareness and consistency."
+ },
+ {
+  "id": "BUA205-131",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "A leader who primarily relies on rewards and punishments to motivate followers is practising which leadership style?",
+  "options": {
+   "A": "Transformational leadership",
+   "B": "Servant leadership",
+   "C": "Transactional leadership",
+   "D": "Laissez-faire leadership"
+  },
+  "answer": "C",
+  "explanation": "Relying on rewards and punishments is transactional leadership."
+ },
+ {
+  "id": "BUA205-132",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Transformational leadership is BEST associated with which of the following?",
+  "options": {
+   "A": "Maintaining the status quo through rule enforcement",
+   "B": "Allowing followers to work independently without supervision",
+   "C": "Using coercive power to ensure compliance",
+   "D": "Inspiring followers to exceed their own self-interest for the good of the group"
+  },
+  "answer": "D",
+  "explanation": "Transformational leaders inspire followers to go beyond self-interest for the good of the group."
+ },
+ {
+  "id": "BUA205-133",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Traditional leadership styles include all of the following EXCEPT:",
+  "options": {
+   "A": "Authentic leadership style",
+   "B": "Autocratic style",
+   "C": "Democratic (participative) style",
+   "D": "Laissez-faire style"
+  },
+  "answer": "A",
+  "explanation": "The traditional styles include autocratic, democratic and laissez-faire; authentic leadership is a contemporary, moral approach."
+ },
+ {
+  "id": "BUA205-134",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Which moral philosophy holds that the rightness of an action is judged solely by its consequences?",
+  "options": {
+   "A": "Deontology",
+   "B": "Consequentialism (Utilitarianism)",
+   "C": "Virtue ethics",
+   "D": "Divine command theory"
+  },
+  "answer": "B",
+  "explanation": "Consequentialism (utilitarianism) judges actions solely by their consequences."
+ },
+ {
+  "id": "BUA205-135",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Servant leadership places the leader's primary obligation as:",
+  "options": {
+   "A": "Maximising profit for shareholders",
+   "B": "Enforcing organisational rules and procedures",
+   "C": "Serving the needs of followers and the community above self-interest",
+   "D": "Centralising decision-making at the top management level"
+  },
+  "answer": "C",
+  "explanation": "Servant leaders put the needs of followers and the community above their own interest."
+ },
+ {
+  "id": "BUA205-136",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Deontological ethics, as applied to leadership, emphasises that leaders should:",
+  "options": {
+   "A": "Maximise the greatest good for the greatest number",
+   "B": "Follow situational norms and cultural expectations",
+   "C": "Rely on intuition when making ethical decisions",
+   "D": "Act based on duties and principles regardless of outcomes"
+  },
+  "answer": "D",
+  "explanation": "Deontology says leaders should act on duty and principle whatever the outcome."
+ },
+ {
+  "id": "BUA205-137",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "In a laissez-faire leadership style, the leader primarily:",
+  "options": {
+   "A": "Gives followers maximum autonomy with minimal intervention",
+   "B": "Makes all decisions unilaterally",
+   "C": "Involves employees in every decision",
+   "D": "Focuses on charismatic inspiration and visionary speeches"
+  },
+  "answer": "A",
+  "explanation": "A laissez-faire leader gives followers maximum autonomy with minimal intervention."
+ },
+ {
+  "id": "BUA205-138",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Contemporary leadership approaches include all of the following EXCEPT:",
+  "options": {
+   "A": "Authentic leadership",
+   "B": "Autocratic/Authoritarian leadership",
+   "C": "Distributed leadership",
+   "D": "Adaptive leadership"
+  },
+  "answer": "B",
+  "explanation": "Authentic, distributed and adaptive leadership are contemporary approaches; autocratic leadership is traditional."
+ },
+ {
+  "id": "BUA205-139",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Virtue ethics, as applied to leadership, holds that good leadership flows from:",
+  "options": {
+   "A": "Following specific rules and regulations",
+   "B": "Achieving the best measurable outcome regardless of method",
+   "C": "The character and moral virtues of the leader such as courage, honesty, and prudence",
+   "D": "Compliance with legally mandated behavioural codes"
+  },
+  "answer": "C",
+  "explanation": "Virtue ethics says good leadership flows from the leader's character and virtues, such as courage, honesty and prudence."
+ },
+ {
+  "id": "BUA205-140",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "When leaders motivate followers through contingent rewards tied directly to performance, the approach reflects ______",
+  "options": {
+   "A": "Democratic leadership",
+   "B": "Charismatic leadership",
+   "C": "Servant leadership",
+   "D": "Transactional leadership"
+  },
+  "answer": "D",
+  "explanation": "Transactional leadership motivates through contingent rewards: followers are rewarded when they meet agreed performance."
+ },
+ {
+  "id": "BUA205-141",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "A leadership style that seeks to empower followers and encourage self-leadership reflects ______",
+  "options": {
+   "A": "Servant leadership emphasizing empowerment",
+   "B": "Transactional leadership managing compliance",
+   "C": "Bureaucratic leadership enforcing structure",
+   "D": "Autocratic leadership centralizing power"
+  },
+  "answer": "A",
+  "explanation": "Servant leadership empowers followers and develops their ability to lead themselves, putting their needs first."
+ },
+ {
+  "id": "BUA205-142",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "A leadership style that builds influence through credibility and values is ______",
+  "options": {
+   "A": "Bureaucratic leadership",
+   "B": "Authentic leadership",
+   "C": "Transactional leadership",
+   "D": "Autocratic leadership"
+  },
+  "answer": "B",
+  "explanation": "Authentic leadership builds influence through credibility, personal values and consistency rather than formal authority."
+ },
+ {
+  "id": "BUA205-143",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "The emphasis on fairness and moral duty in leadership decision making is central to ______",
+  "options": {
+   "A": "Care ethics",
+   "B": "Ethical egoism",
+   "C": "Deontological philosophy",
+   "D": "Moral relativism"
+  },
+  "answer": "C",
+  "explanation": "Deontology judges actions by moral duty and principles such as fairness, whatever the outcome."
+ },
+ {
+  "id": "BUA205-144",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership moral reasoning shaped by cultural context reflects ______",
+  "options": {
+   "A": "Deontological ethics",
+   "B": "Virtue ethics",
+   "C": "Ethical absolutism",
+   "D": "Moral relativism"
+  },
+  "answer": "D",
+  "explanation": "Moral relativism holds that right and wrong depend on culture and context."
+ },
+ {
+  "id": "BUA205-145",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "A leadership style that motivates through contingent rewards is identified as ______",
+  "options": {
+   "A": "Transactional leadership using incentives",
+   "B": "Laissez-faire leadership avoiding involvement",
+   "C": "Transformational leadership inspiring change",
+   "D": "Democratic leadership encouraging dialogue"
+  },
+  "answer": "A",
+  "explanation": "Transactional leadership motivates through contingent rewards and incentives for performance."
+ },
+ {
+  "id": "BUA205-146",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership that derives influence from personal values and consistency rather than formal authority is ______",
+  "options": {
+   "A": "Transactional leadership",
+   "B": "Authentic leadership",
+   "C": "Autocratic leadership",
+   "D": "Bureaucratic leadership"
+  },
+  "answer": "B",
+  "explanation": "Authentic leadership draws influence from personal values and consistency rather than formal authority."
+ },
+ {
+  "id": "BUA205-147",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Laissez-faire leadership is sometimes described as ______ leadership.",
+  "options": {
+   "A": "Directive",
+   "B": "Participative",
+   "C": "Absent",
+   "D": "Controlling"
+  },
+  "answer": "C",
+  "explanation": "Laissez-faire leadership is hands-off and is sometimes described as 'absent' or non-leadership."
+ },
+ {
+  "id": "BUA205-148",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership ethics guide decision-making by providing ______",
+  "options": {
+   "A": "Procedural shortcuts",
+   "B": "Authority justification",
+   "C": "Performance incentives",
+   "D": "Moral principles and standards"
+  },
+  "answer": "D",
+  "explanation": "Leadership ethics guide decisions by giving moral principles and standards to follow."
+ },
+ {
+  "id": "BUA205-149",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership that treats moral rules as unbreakable reflects ______",
+  "options": {
+   "A": "Ethical absolutism",
+   "B": "Situational ethics",
+   "C": "Pragmatic ethics",
+   "D": "Moral relativism"
+  },
+  "answer": "A",
+  "explanation": "Ethical absolutism treats moral rules as unbreakable in every situation."
+ },
+ {
+  "id": "BUA205-150",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership focusing on follower engagement and shared commitment is ______",
+  "options": {
+   "A": "Transactional leadership",
+   "B": "Transformational leadership",
+   "C": "Bureaucratic leadership",
+   "D": "Autocratic leadership"
+  },
+  "answer": "B",
+  "explanation": "Transformational leadership builds engagement and shared commitment to a vision."
+ },
+ {
+  "id": "BUA205-151",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Strategic leadership focuses on aligning ______",
+  "options": {
+   "A": "Supervision with compliance",
+   "B": "Daily routines with policies",
+   "C": "Vision, resources, and capabilities",
+   "D": "Authority with hierarchy"
+  },
+  "answer": "C",
+  "explanation": "Strategic leadership aligns vision, resources and capabilities towards long-term goals."
+ },
+ {
+  "id": "BUA205-152",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership influence that shapes organisational norms is referred to as ______",
+  "options": {
+   "A": "Technical leadership",
+   "B": "Coercive leadership",
+   "C": "Transactional leadership",
+   "D": "Cultural leadership"
+  },
+  "answer": "D",
+  "explanation": "Cultural leadership shapes organisational norms and values."
+ },
+ {
+  "id": "BUA205-153",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Transformational leadership focuses on inspiring followers by emphasising ______",
+  "options": {
+   "A": "Shared values and vision",
+   "B": "Strict procedural adherence",
+   "C": "Extrinsic reward structures",
+   "D": "Routine task compliance"
+  },
+  "answer": "A",
+  "explanation": "Transformational leaders inspire by emphasising shared values and vision."
+ },
+ {
+  "id": "BUA205-154",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Autocratic leadership is most accurately characterised by ______",
+  "options": {
+   "A": "Decentralised authority",
+   "B": "Unilateral decision-making",
+   "C": "High follower autonomy",
+   "D": "Minimal leader involvement"
+  },
+  "answer": "B",
+  "explanation": "An autocratic leader makes decisions alone (unilaterally) and keeps authority centralised."
+ },
+ {
+  "id": "BUA205-155",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership styles that grant maximum autonomy to followers are described as ______",
+  "options": {
+   "A": "Bureaucratic",
+   "B": "Transactional",
+   "C": "Laissez-faire",
+   "D": "Autocratic"
+  },
+  "answer": "C",
+  "explanation": "Laissez-faire leadership gives followers maximum autonomy with little direction."
+ },
+ {
+  "id": "BUA205-156",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership influence becomes transformational when leaders ______",
+  "options": {
+   "A": "Emphasise transactions only",
+   "B": "Rely on authority enforcement",
+   "C": "Avoid emotional engagement",
+   "D": "Appeal to higher values and purpose"
+  },
+  "answer": "D",
+  "explanation": "Influence becomes transformational when leaders appeal to higher values and purpose."
+ },
+ {
+  "id": "BUA205-157",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership influence through inspiration differs from control because it relies on ______",
+  "options": {
+   "A": "Emotional and value-based appeal",
+   "B": "Procedural compliance",
+   "C": "Hierarchical authority",
+   "D": "Enforcement mechanisms"
+  },
+  "answer": "A",
+  "explanation": "Inspiration works through emotional and value-based appeal, while control works through authority and enforcement."
+ },
+ {
+  "id": "BUA205-158",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Servant leadership places primary emphasis on ______",
+  "options": {
+   "A": "Competitive dominance",
+   "B": "Follower development and well-being",
+   "C": "Leader authority",
+   "D": "Organisational hierarchy"
+  },
+  "answer": "B",
+  "explanation": "Servant leadership puts followers' development and well-being first."
+ },
+ {
+  "id": "BUA205-159",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "The ethical dimension of leadership emphasises ______",
+  "options": {
+   "A": "Power maximisation",
+   "B": "Performance outcomes alone",
+   "C": "Moral responsibility and integrity",
+   "D": "Absolute authority"
+  },
+  "answer": "C",
+  "explanation": "The ethical side of leadership stresses moral responsibility and integrity."
+ },
+ {
+  "id": "BUA205-160",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "A leader who encourages participation and shared decision-making is demonstrating ______",
+  "options": {
+   "A": "Autocratic leadership",
+   "B": "Laissez-faire leadership",
+   "C": "Transactional leadership",
+   "D": "Democratic leadership"
+  },
+  "answer": "D",
+  "explanation": "Encouraging participation and shared decisions is democratic (participative) leadership."
+ },
+ {
+  "id": "BUA205-161",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Transactional leadership primarily relies on ______",
+  "options": {
+   "A": "Reward and exchange mechanisms",
+   "B": "Emotional appeal and vision",
+   "C": "Symbolic influence",
+   "D": "Follower self-direction"
+  },
+  "answer": "A",
+  "explanation": "Transactional leadership relies on rewards and exchange: performance in return for rewards."
+ },
+ {
+  "id": "BUA205-162",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "A leadership approach that links performance directly to rewards exemplifies ______",
+  "options": {
+   "A": "Participative leadership",
+   "B": "Transactional leadership",
+   "C": "Servant leadership",
+   "D": "Transformational leadership"
+  },
+  "answer": "B",
+  "explanation": "Linking performance directly to rewards is transactional leadership."
+ },
+ {
+  "id": "BUA205-163",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership that focuses on setting long-term direction while aligning organizational resources toward future goals reflects ______",
+  "options": {
+   "A": "Corrective leadership intervention",
+   "B": "Operational leadership routine",
+   "C": "Strategic leadership practice",
+   "D": "Supervisory leadership monitoring"
+  },
+  "answer": "C",
+  "explanation": "Strategic leadership sets long-term direction and aligns resources toward future goals."
+ },
+ {
+  "id": "BUA205-164",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership practice that emphasizes ethical conduct, transparency, and moral standards is associated with ______",
+  "options": {
+   "A": "Coercive leadership dominance",
+   "B": "Mechanical leadership application",
+   "C": "Positional leadership authority",
+   "D": "Ethical leadership orientation"
+  },
+  "answer": "D",
+  "explanation": "Leadership built on ethical conduct, transparency and moral standards is ethical leadership."
+ },
+ {
+  "id": "BUA205-165",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership that relies on influence through shared values and organizational culture reflects ______",
+  "options": {
+   "A": "Cultural leadership approach",
+   "B": "Structural leadership hierarchy",
+   "C": "Administrative leadership routine",
+   "D": "Enforcement leadership authority"
+  },
+  "answer": "A",
+  "explanation": "Influence through shared values and culture is cultural leadership."
+ },
+ {
+  "id": "BUA205-166",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "A leadership approach that derives legitimacy from shared decision processes and consent aligns with ______",
+  "options": {
+   "A": "Authoritarian leadership control",
+   "B": "Democratic leadership approach",
+   "C": "Autocratic leadership command",
+   "D": "Coercive leadership dominance"
+  },
+  "answer": "B",
+  "explanation": "Legitimacy from shared decisions and consent is democratic leadership."
+ },
+ {
+  "id": "BUA205-167",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "When leadership focuses on maintaining stability and minimizing change, it reflects ______",
+  "options": {
+   "A": "Adaptive leadership flexibility",
+   "B": "Transformational leadership ambition",
+   "C": "Conservative leadership orientation",
+   "D": "Innovative leadership exploration"
+  },
+  "answer": "C",
+  "explanation": "Leadership that maintains stability and avoids change is conservative."
+ },
+ {
+  "id": "BUA205-168",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership style refers to:",
+  "options": {
+   "A": "Organizational ownership structure",
+   "B": "Government administrative structure",
+   "C": "Employee salary systems",
+   "D": "Patterns of leader behavior toward followers"
+  },
+  "answer": "D",
+  "explanation": "Leadership style is the pattern of behaviour a leader shows toward followers."
+ },
+ {
+  "id": "BUA205-169",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Which leadership style encourages employee participation in decision-making?",
+  "options": {
+   "A": "Democratic leadership",
+   "B": "Autocratic leadership",
+   "C": "Bureaucratic leadership",
+   "D": "Authoritarian leadership"
+  },
+  "answer": "A",
+  "explanation": "Democratic (participative) leadership involves employees in decision-making."
+ },
+ {
+  "id": "BUA205-170",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Autocratic leadership is characterized by:",
+  "options": {
+   "A": "Group decision-making",
+   "B": "Centralized authority",
+   "C": "Shared authority",
+   "D": "Employee autonomy"
+  },
+  "answer": "B",
+  "explanation": "Autocratic leadership keeps authority centralised in the leader."
+ },
+ {
+  "id": "BUA205-171",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Bureaucratic leadership emphasizes:",
+  "options": {
+   "A": "Innovation",
+   "B": "Employee freedom",
+   "C": "Adherence to rules and procedures",
+   "D": "Flexible leadership"
+  },
+  "answer": "C",
+  "explanation": "Bureaucratic leadership stresses strict adherence to rules and procedures."
+ },
+ {
+  "id": "BUA205-172",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Laissez-faire leadership is also called:",
+  "options": {
+   "A": "Participative leadership",
+   "B": "Bureaucratic leadership",
+   "C": "Authoritarian leadership",
+   "D": "Delegative leadership"
+  },
+  "answer": "D",
+  "explanation": "Laissez-faire leadership is also called delegative leadership: it hands decisions to followers."
+ },
+ {
+  "id": "BUA205-173",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Transformational leadership focuses on:",
+  "options": {
+   "A": "Inspiring followers toward change",
+   "B": "Strict supervision",
+   "C": "Enforcing rules",
+   "D": "Avoiding risks"
+  },
+  "answer": "A",
+  "explanation": "Transformational leadership inspires followers toward change and a shared vision."
+ },
+ {
+  "id": "BUA205-174",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Transactional leadership is based on:",
+  "options": {
+   "A": "Emotional influence",
+   "B": "Exchange relationships",
+   "C": "Collective decision making",
+   "D": "Democratic participation"
+  },
+  "answer": "B",
+  "explanation": "Transactional leadership is based on exchange: rewards for performance, sanctions for failure."
+ },
+ {
+  "id": "BUA205-175",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Which scholar is credited with bringing the concept of transactional leadership into the leadership field?",
+  "options": {
+   "A": "Elton Mayo",
+   "B": "Peter Drucker",
+   "C": "Max Weber",
+   "D": "Frederick Taylor"
+  },
+  "answer": "C",
+  "explanation": "Max Weber (1947) is credited with bringing the transactional notion into leadership; James MacGregor Burns (1978) later distinguished transactional from transforming leadership."
+ },
+ {
+  "id": "BUA205-176",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Which of the following is NOT a dimension of transformational leadership?",
+  "options": {
+   "A": "Inspirational motivation",
+   "B": "Intellectual stimulation",
+   "C": "Individualized consideration",
+   "D": "Bureaucratic authority"
+  },
+  "answer": "D",
+  "explanation": "Transformational leadership's four dimensions are idealised influence, inspirational motivation, intellectual stimulation and individualised consideration; bureaucratic authority is not one."
+ },
+ {
+  "id": "BUA205-177",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership based on rewards and punishment is:",
+  "options": {
+   "A": "Transactional leadership",
+   "B": "Transformational leadership",
+   "C": "Democratic leadership",
+   "D": "Servant leadership"
+  },
+  "answer": "A",
+  "explanation": "Leadership based on rewards and punishments is transactional."
+ },
+ {
+  "id": "BUA205-178",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Which leadership style involves strict obedience?",
+  "options": {
+   "A": "Democratic leadership",
+   "B": "Autocratic leadership",
+   "C": "Laissez-faire leadership",
+   "D": "Participative leadership"
+  },
+  "answer": "B",
+  "explanation": "Autocratic leadership demands strict obedience to the leader's decisions."
+ },
+ {
+  "id": "BUA205-179",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Which leadership style is most suitable for encouraging innovation?",
+  "options": {
+   "A": "Autocratic leadership",
+   "B": "Bureaucratic leadership",
+   "C": "Democratic leadership",
+   "D": "Authoritarian leadership"
+  },
+  "answer": "C",
+  "explanation": "Democratic leadership invites ideas from the group, which encourages creativity and innovation."
+ },
+ {
+  "id": "BUA205-180",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Servant leadership emphasizes:",
+  "options": {
+   "A": "Leader authority",
+   "B": "Strict organizational control",
+   "C": "Economic efficiency",
+   "D": "Follower welfare and development"
+  },
+  "answer": "D",
+  "explanation": "Servant leadership emphasises followers' welfare and development."
+ },
+ {
+  "id": "BUA205-181",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Ethical leadership promotes:",
+  "options": {
+   "A": "Fairness and transparency",
+   "B": "Corruption",
+   "C": "Secrecy",
+   "D": "Political favoritism"
+  },
+  "answer": "A",
+  "explanation": "Ethical leadership promotes fairness and transparency."
+ },
+ {
+  "id": "BUA205-182",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Leadership that focuses on service to others is:",
+  "options": {
+   "A": "Bureaucratic leadership",
+   "B": "Servant leadership",
+   "C": "Transactional leadership",
+   "D": "Authoritarian leadership"
+  },
+  "answer": "B",
+  "explanation": "Leadership centred on serving others is servant leadership."
+ },
+ {
+  "id": "BUA205-183",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Ethical leadership contributes to:",
+  "options": {
+   "A": "Corruption",
+   "B": "Secrecy",
+   "C": "Trust and accountability",
+   "D": "Political favoritism"
+  },
+  "answer": "C",
+  "explanation": "Ethical leadership builds trust and accountability."
+ },
+ {
+  "id": "BUA205-184",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Strategic thinking is associated with:",
+  "options": {
+   "A": "Bureaucratic leadership",
+   "B": "Authoritarian leadership",
+   "C": "Passive leadership",
+   "D": "Visionary leadership"
+  },
+  "answer": "D",
+  "explanation": "Strategic thinking is a mark of visionary leadership."
+ },
+ {
+  "id": "BUA205-185",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Ethical responsibility requires leaders to:",
+  "options": {
+   "A": "Act in public interest",
+   "B": "Abuse power",
+   "C": "Promote corruption",
+   "D": "Ignore laws"
+  },
+  "answer": "A",
+  "explanation": "Ethical responsibility requires leaders to act in the public interest."
+ },
+ {
+  "id": "BUA205-186",
+  "topic": "2. Leadership Approaches and Practices",
+  "question": "Which leadership approach emphasizes motivation through inspiration?",
+  "options": {
+   "A": "Transactional leadership",
+   "B": "Transformational leadership",
+   "C": "Bureaucratic leadership",
+   "D": "Authoritarian leadership"
+  },
+  "answer": "B",
+  "explanation": "Transformational leadership motivates through inspiration."
+ },
+ {
+  "id": "BUA205-187",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Leadership in governance is best described as:",
+  "options": {
+   "A": "Exercising authority without consultation",
+   "B": "Enforcing laws through coercion only",
+   "C": "Influencing individuals and groups toward achieving shared societal goals",
+   "D": "Protecting political party interests above public interest"
+  },
+  "answer": "C",
+  "explanation": "In governance, leadership means influencing people and groups toward shared societal goals, not coercion or serving party interests."
+ },
+ {
+  "id": "BUA205-188",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Which of the following best describes exemplary followership according to Kelley's model?",
+  "options": {
+   "A": "Passive obedience without questioning authority",
+   "B": "High engagement but low independent thinking",
+   "C": "Total withdrawal from leadership processes",
+   "D": "Independent critical thinking combined with active participation"
+  },
+  "answer": "D",
+  "explanation": "Kelley's exemplary followers combine independent, critical thinking with active participation. High engagement with low independent thinking describes conformist followers."
+ },
+ {
+  "id": "BUA205-189",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Citizenship in a governance context primarily involves:",
+  "options": {
+   "A": "Legal membership in a state with both rights and responsibilities",
+   "B": "Only enjoying constitutional rights",
+   "C": "Only paying taxes",
+   "D": "Supporting government policies without criticism"
+  },
+  "answer": "A",
+  "explanation": "Citizenship is legal membership of a state, carrying both rights and responsibilities, not rights or duties alone."
+ },
+ {
+  "id": "BUA205-190",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Civil society contributes to governance mainly by:",
+  "options": {
+   "A": "Replacing government institutions",
+   "B": "Promoting public accountability and representing citizens' interests",
+   "C": "Competing with political parties during elections",
+   "D": "Controlling national security operations"
+  },
+  "answer": "B",
+  "explanation": "Civil society organisations represent citizens' interests and hold government accountable; they do not replace the state or contest elections."
+ },
+ {
+  "id": "BUA205-191",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Civic society (civil society) is BEST described as:",
+  "options": {
+   "A": "The military and law enforcement agencies of a state",
+   "B": "The legislative branch of the federal government",
+   "C": "The arena of voluntary associations and organisations outside government and business",
+   "D": "The formal sector of the economy regulated by the Central Bank"
+  },
+  "answer": "C",
+  "explanation": "Civil society is the arena of voluntary associations outside government and business."
+ },
+ {
+  "id": "BUA205-192",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Active citizenship in the context of governance refers to:",
+  "options": {
+   "A": "Passive compliance with government directives",
+   "B": "Holding elected office at any level of government",
+   "C": "The act of paying taxes to the federal government",
+   "D": "Citizens participating meaningfully in governance, policy-making, and community affairs"
+  },
+  "answer": "D",
+  "explanation": "Active citizenship means participating meaningfully in governance, policy and community affairs."
+ },
+ {
+  "id": "BUA205-193",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Effective followership contributes to organisational success because:",
+  "options": {
+   "A": "Competent followers co-create outcomes and provide critical feedback that leaders need",
+   "B": "Followers simply execute orders without contributing ideas",
+   "C": "Followers reduce the workload of leadership and management",
+   "D": "Followers create checks and balances on government expenditure"
+  },
+  "answer": "A",
+  "explanation": "Competent followers co-create outcomes and give leaders the critical feedback they need."
+ },
+ {
+  "id": "BUA205-194",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Which of the following BEST links citizenship to good governance?",
+  "options": {
+   "A": "Citizens only influence governance during election periods",
+   "B": "An informed and engaged citizenry holds leaders accountable and promotes transparent governance",
+   "C": "Governance is solely the responsibility of elected politicians",
+   "D": "Citizenship roles are limited to tax compliance and military service"
+  },
+  "answer": "B",
+  "explanation": "An informed, engaged citizenry holds leaders accountable, which promotes good governance."
+ },
+ {
+  "id": "BUA205-195",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Robert Kelley's typology of followers classifies the MOST effective followers as:",
+  "options": {
+   "A": "Passive and dependent followers who defer all decisions to leaders",
+   "B": "Alienated followers who think independently but do not participate",
+   "C": "Star/exemplary followers who are both independent thinkers and actively engaged",
+   "D": "Conformist followers who simply comply without question"
+  },
+  "answer": "C",
+  "explanation": "Kelley rates exemplary (star) followers, who think independently and participate actively, as the most effective."
+ },
+ {
+  "id": "BUA205-196",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Citizenship education in Nigeria's governance discourse is important because it:",
+  "options": {
+   "A": "Teaches citizens to obey government without question",
+   "B": "Prepares students for civil service examinations only",
+   "C": "Restricts political participation to the educated elite",
+   "D": "Equips individuals with knowledge of rights, responsibilities, and civic participation skills"
+  },
+  "answer": "D",
+  "explanation": "Citizenship education teaches rights, responsibilities and civic participation skills."
+ },
+ {
+  "id": "BUA205-197",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "The relationship between leadership and followership is best described as:",
+  "options": {
+   "A": "A dynamic, reciprocal relationship where each role influences and depends on the other",
+   "B": "A hierarchical relationship where followers have no influence on leaders",
+   "C": "A purely contractual employer-employee arrangement",
+   "D": "An adversarial relationship driven by competing interests"
+  },
+  "answer": "A",
+  "explanation": "Leadership and followership are dynamic and reciprocal: each influences and depends on the other."
+ },
+ {
+  "id": "BUA205-198",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "The statement 'Good leaders must first be good followers' reflects the view that leadership development:",
+  "options": {
+   "A": "Is irrelevant in modern organisational contexts",
+   "B": "Requires understanding the perspective, needs, and challenges of followers before assuming leadership roles",
+   "C": "Focuses entirely on technical management skills",
+   "D": "Assumes that followers are less important than leaders in any organisation"
+  },
+  "answer": "B",
+  "explanation": "'Good leaders must first be good followers' means leaders should understand followers' needs and challenges first."
+ },
+ {
+  "id": "BUA205-199",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Civic responsibility encourages citizens to protect ______",
+  "options": {
+   "A": "Personal authority",
+   "B": "Elite interests",
+   "C": "Public resources",
+   "D": "Private advantage"
+  },
+  "answer": "C",
+  "explanation": "Civic responsibility means citizens look after the common good, including public resources, rather than private or elite advantage."
+ },
+ {
+  "id": "BUA205-200",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Effective leaders recognise that followers possess ______",
+  "options": {
+   "A": "No meaningful influence",
+   "B": "Purely operational roles",
+   "C": "Limited responsibility",
+   "D": "Valuable skills and insights"
+  },
+  "answer": "D",
+  "explanation": "Leadership is a relationship: effective leaders recognise that followers have valuable skills and insights to contribute."
+ },
+ {
+  "id": "BUA205-201",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Leadership accountability mechanisms protect citizenship by ensuring ______",
+  "options": {
+   "A": "Answerability",
+   "B": "Dominance",
+   "C": "Unchecked authority",
+   "D": "Secrecy"
+  },
+  "answer": "A",
+  "explanation": "Accountability mechanisms make leaders answerable to citizens, which protects citizenship rights."
+ },
+ {
+  "id": "BUA205-202",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Legal citizenship is usually acquired through birth, registration, or ______",
+  "options": {
+   "A": "Social participation",
+   "B": "Naturalisation",
+   "C": "Long residence alone",
+   "D": "Community service"
+  },
+  "answer": "B",
+  "explanation": "Legal citizenship is acquired by birth, registration or naturalisation; long residence alone does not confer it."
+ },
+ {
+  "id": "BUA205-203",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Citizenship enables citizens to claim protection under ______",
+  "options": {
+   "A": "Personal authority",
+   "B": "Informal rules",
+   "C": "National law",
+   "D": "Social customs"
+  },
+  "answer": "C",
+  "explanation": "Citizenship gives a person legal membership of a state and the right to protection under national law."
+ },
+ {
+  "id": "BUA205-204",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Citizenship participation strengthens governance by enhancing ______",
+  "options": {
+   "A": "Centralized control",
+   "B": "Elite dominance",
+   "C": "Administrative isolation",
+   "D": "Policy responsiveness"
+  },
+  "answer": "D",
+  "explanation": "Citizen participation makes policies more responsive to what people actually need."
+ },
+ {
+  "id": "BUA205-205",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Civic society organisations often act as a bridge between citizens and ______",
+  "options": {
+   "A": "The state",
+   "B": "Traditional families",
+   "C": "Private corporations",
+   "D": "Foreign governments"
+  },
+  "answer": "A",
+  "explanation": "Civil society organisations act as a bridge between citizens and the state."
+ },
+ {
+  "id": "BUA205-206",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Followership includes the responsibility to support leadership while maintaining ______",
+  "options": {
+   "A": "Dependence",
+   "B": "Personal integrity",
+   "C": "Passivity",
+   "D": "Blind loyalty"
+  },
+  "answer": "B",
+  "explanation": "Good followers support leaders while keeping their personal integrity, rather than offering blind loyalty."
+ },
+ {
+  "id": "BUA205-207",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Followership within democratic governance emphasizes the duty to ______ leadership actions.",
+  "options": {
+   "A": "Glorify",
+   "B": "Conceal",
+   "C": "Scrutinize",
+   "D": "Personalize"
+  },
+  "answer": "C",
+  "explanation": "In a democracy, followers have a duty to scrutinise leaders' actions, not glorify or conceal them."
+ },
+ {
+  "id": "BUA205-208",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Civic society organisations often depend on ______ for sustainability.",
+  "options": {
+   "A": "State enforcement",
+   "B": "Judicial authority",
+   "C": "Compulsory levies",
+   "D": "Voluntary support"
+  },
+  "answer": "D",
+  "explanation": "Civil society organisations rely mainly on voluntary support from members and donors."
+ },
+ {
+  "id": "BUA205-209",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Followership is best understood as ______",
+  "options": {
+   "A": "Active engagement in leadership processes",
+   "B": "Independent isolation",
+   "C": "Resistance to authority",
+   "D": "Passive obedience"
+  },
+  "answer": "A",
+  "explanation": "Followership is active engagement in the leadership process, not passive obedience."
+ },
+ {
+  "id": "BUA205-210",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Followership refers to:",
+  "options": {
+   "A": "Passive obedience to leaders",
+   "B": "Active participation of individuals supporting leadership goals",
+   "C": "Political activism",
+   "D": "Managerial authority"
+  },
+  "answer": "B",
+  "explanation": "Followership is the active participation of individuals in supporting leadership goals, not passive obedience."
+ },
+ {
+  "id": "BUA205-211",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "According to Kelley's model, followers who are independent thinkers and active participants are:",
+  "options": {
+   "A": "Conformist followers",
+   "B": "Alienated followers",
+   "C": "Exemplary followers",
+   "D": "Passive followers"
+  },
+  "answer": "C",
+  "explanation": "In Kelley's model, exemplary followers think independently and participate actively."
+ },
+ {
+  "id": "BUA205-212",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Followers who participate actively but do not question leaders are:",
+  "options": {
+   "A": "Alienated followers",
+   "B": "Pragmatic followers",
+   "C": "Passive followers",
+   "D": "Conformist followers"
+  },
+  "answer": "D",
+  "explanation": "Conformist followers are active but do not question their leaders."
+ },
+ {
+  "id": "BUA205-213",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Followers who depend on leaders for direction are:",
+  "options": {
+   "A": "Passive followers",
+   "B": "Exemplary followers",
+   "C": "Alienated followers",
+   "D": "Pragmatic followers"
+  },
+  "answer": "A",
+  "explanation": "Passive followers depend on leaders for direction."
+ },
+ {
+  "id": "BUA205-214",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Alienated followers are characterized by:",
+  "options": {
+   "A": "High engagement and support",
+   "B": "Independent thinking but low engagement",
+   "C": "Lack of critical thinking",
+   "D": "Obedience"
+  },
+  "answer": "B",
+  "explanation": "Alienated followers think independently and critically but are not engaged."
+ },
+ {
+  "id": "BUA205-215",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Citizenship refers to:",
+  "options": {
+   "A": "Political campaigning",
+   "B": "Government employment",
+   "C": "Legal membership of a state",
+   "D": "Public office"
+  },
+  "answer": "C",
+  "explanation": "Citizenship is legal membership of a state, with rights and responsibilities."
+ },
+ {
+  "id": "BUA205-216",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Which of the following is NOT a right of citizens?",
+  "options": {
+   "A": "Voting",
+   "B": "Freedom of speech",
+   "C": "Access to justice",
+   "D": "Tax evasion"
+  },
+  "answer": "D",
+  "explanation": "Voting, free speech and access to justice are rights; tax evasion is an offence, not a right."
+ },
+ {
+  "id": "BUA205-217",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Civil society consists of:",
+  "options": {
+   "A": "Voluntary non-government organizations",
+   "B": "Military organizations",
+   "C": "Government ministries",
+   "D": "Political offices"
+  },
+  "answer": "A",
+  "explanation": "Civil society is made up of voluntary, non-governmental organisations."
+ },
+ {
+  "id": "BUA205-218",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Which organization is part of civil society?",
+  "options": {
+   "A": "Ministry of Finance",
+   "B": "Non-Governmental Organization",
+   "C": "Central Bank",
+   "D": "National Assembly"
+  },
+  "answer": "B",
+  "explanation": "NGOs belong to civil society; ministries, the Central Bank and the National Assembly are state institutions."
+ },
+ {
+  "id": "BUA205-219",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Governance refers to:",
+  "options": {
+   "A": "Political campaigns",
+   "B": "Military administration",
+   "C": "Systems of decision making and implementation",
+   "D": "Tax collection"
+  },
+  "answer": "C",
+  "explanation": "Governance is the system by which decisions are made and implemented."
+ },
+ {
+  "id": "BUA205-220",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Which institution promotes public accountability?",
+  "options": {
+   "A": "Military institutions",
+   "B": "Private corporations",
+   "C": "Security agencies",
+   "D": "Civil society organizations"
+  },
+  "answer": "D",
+  "explanation": "Civil society organisations promote public accountability by monitoring and speaking for citizens."
+ },
+ {
+  "id": "BUA205-221",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Civil society organizations include:",
+  "options": {
+   "A": "NGOs",
+   "B": "Police forces",
+   "C": "Government ministries",
+   "D": "Armed forces"
+  },
+  "answer": "A",
+  "explanation": "NGOs are civil society organisations; police, ministries and armed forces are state bodies."
+ },
+ {
+  "id": "BUA205-222",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Advocacy and policy influence are functions of:",
+  "options": {
+   "A": "Military institutions",
+   "B": "Civil society",
+   "C": "Private companies",
+   "D": "Government ministries"
+  },
+  "answer": "B",
+  "explanation": "Advocacy and influencing policy are key functions of civil society."
+ },
+ {
+  "id": "BUA205-223",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Civic engagement refers to:",
+  "options": {
+   "A": "Political campaigning only",
+   "B": "Private sector employment",
+   "C": "Citizen participation in governance",
+   "D": "Military service"
+  },
+  "answer": "C",
+  "explanation": "Civic engagement is citizens' participation in governance and community affairs."
+ },
+ {
+  "id": "BUA205-224",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Which of the following is a leadership challenge in governance?",
+  "options": {
+   "A": "Transparency",
+   "B": "Accountability",
+   "C": "Participation",
+   "D": "Corruption"
+  },
+  "answer": "D",
+  "explanation": "Corruption is a major leadership challenge in governance; transparency and accountability are remedies."
+ },
+ {
+  "id": "BUA205-225",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "The process through which authority is exercised and decisions are implemented is called:",
+  "options": {
+   "A": "Governance",
+   "B": "Administration",
+   "C": "Management",
+   "D": "Bureaucracy"
+  },
+  "answer": "A",
+  "explanation": "Governance is the process through which authority is exercised and decisions are implemented."
+ },
+ {
+  "id": "BUA205-226",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Which of the following is a responsibility of citizens?",
+  "options": {
+   "A": "Tax evasion",
+   "B": "Obeying laws",
+   "C": "Corruption",
+   "D": "Political manipulation"
+  },
+  "answer": "B",
+  "explanation": "Obeying the law is a civic responsibility; tax evasion and corruption are offences."
+ },
+ {
+  "id": "BUA205-227",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Voting in elections is an example of:",
+  "options": {
+   "A": "Private sector governance",
+   "B": "Bureaucratic leadership",
+   "C": "Civic engagement",
+   "D": "Authoritarian leadership"
+  },
+  "answer": "C",
+  "explanation": "Voting is a form of civic engagement."
+ },
+ {
+  "id": "BUA205-228",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Community development associations contribute to governance by:",
+  "options": {
+   "A": "Promoting corruption",
+   "B": "Enforcing military rule",
+   "C": "Limiting civic engagement",
+   "D": "Encouraging grassroots participation"
+  },
+  "answer": "D",
+  "explanation": "Community development associations encourage grassroots participation."
+ },
+ {
+  "id": "BUA205-229",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Media institutions contribute to governance by:",
+  "options": {
+   "A": "Exposing corruption",
+   "B": "Suppressing information",
+   "C": "Supporting authoritarianism",
+   "D": "Avoiding public issues"
+  },
+  "answer": "A",
+  "explanation": "The media contribute to governance by informing the public and exposing corruption."
+ },
+ {
+  "id": "BUA205-230",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "The relationship between leaders and followers is best described as:",
+  "options": {
+   "A": "Hierarchical domination",
+   "B": "Mutual influence",
+   "C": "Political conflict",
+   "D": "Economic exchange"
+  },
+  "answer": "B",
+  "explanation": "The leader-follower relationship is one of mutual influence."
+ },
+ {
+  "id": "BUA205-231",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Active followership helps prevent:",
+  "options": {
+   "A": "Democratic governance",
+   "B": "Citizen participation",
+   "C": "Abuse of leadership power",
+   "D": "Institutional development"
+  },
+  "answer": "C",
+  "explanation": "Active followers question and check leaders, helping to prevent abuse of power."
+ },
+ {
+  "id": "BUA205-232",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Pragmatic followers adapt their behavior based on:",
+  "options": {
+   "A": "Political influence",
+   "B": "Economic policies",
+   "C": "Authoritarian control",
+   "D": "Situational factors"
+  },
+  "answer": "D",
+  "explanation": "Pragmatic followers adapt their behaviour to the situation."
+ },
+ {
+  "id": "BUA205-233",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Effective governance requires:",
+  "options": {
+   "A": "Active leadership and followership",
+   "B": "Strong leadership only",
+   "C": "Authoritarian rule",
+   "D": "Bureaucratic dominance"
+  },
+  "answer": "A",
+  "explanation": "Effective governance needs both active leadership and active followership."
+ },
+ {
+  "id": "BUA205-234",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Which of the following strengthens democratic governance?",
+  "options": {
+   "A": "Political secrecy",
+   "B": "Civic participation",
+   "C": "Authoritarian leadership",
+   "D": "Corruption"
+  },
+  "answer": "B",
+  "explanation": "Civic participation strengthens democratic governance."
+ },
+ {
+  "id": "BUA205-235",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Civil society promotes governance through:",
+  "options": {
+   "A": "Secrecy",
+   "B": "Authoritarian control",
+   "C": "Advocacy and accountability",
+   "D": "Economic dominance"
+  },
+  "answer": "C",
+  "explanation": "Civil society promotes good governance through advocacy and holding government to account."
+ },
+ {
+  "id": "BUA205-236",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Effective governance requires cooperation between:",
+  "options": {
+   "A": "Military and government",
+   "B": "Corporations and politicians",
+   "C": "Banks and institutions",
+   "D": "Leaders and citizens"
+  },
+  "answer": "D",
+  "explanation": "Effective governance depends on cooperation between leaders and citizens."
+ },
+ {
+  "id": "BUA205-237",
+  "topic": "3. Leadership, Followership, Citizenship and Governance",
+  "question": "Which of the following strengthens democratic participation?",
+  "options": {
+   "A": "Voting",
+   "B": "Secrecy",
+   "C": "Authoritarian control",
+   "D": "Corruption"
+  },
+  "answer": "A",
+  "explanation": "Voting strengthens democratic participation."
+ },
+ {
+  "id": "BUA205-238",
+  "topic": "4. Social Contract and Ethics",
+  "question": "A social contract implies:",
+  "options": {
+   "A": "Forming a rival political party to win an election",
+   "B": "A group of people giving up some of their rights to gain protection",
+   "C": "Entering into a contract for a social activity",
+   "D": "Enhancing the well-being of citizens"
+  },
+  "answer": "B",
+  "explanation": "A social contract is when people agree to give up certain rights and accept a central authority in order to protect their other rights."
+ },
+ {
+  "id": "BUA205-239",
+  "topic": "4. Social Contract and Ethics",
+  "question": "Examples of the social contract include the following EXCEPT:",
+  "options": {
+   "A": "Voting",
+   "B": "Democracy",
+   "C": "Social activities by clubs and societies",
+   "D": "Legal rights of citizens"
+  },
+  "answer": "C",
+  "explanation": "Voting, democracy and citizens' legal rights are examples of the social contract between citizens and the state. Club social activities are private arrangements, not part of it."
+ },
+ {
+  "id": "BUA205-240",
+  "topic": "4. Social Contract and Ethics",
+  "question": "Key ethical issues in the public sector include the following EXCEPT:",
+  "options": {
+   "A": "Bribery and corruption",
+   "B": "Misuse of power",
+   "C": "Conflict of interest",
+   "D": "Conducting audit checks"
+  },
+  "answer": "D",
+  "explanation": "Bribery, misuse of power and conflicts of interest are public sector ethical issues. Audit checks are a control that helps prevent them."
+ },
+ {
+  "id": "BUA205-241",
+  "topic": "4. Social Contract and Ethics",
+  "question": "Nepotism and favouritism are most commonly associated with:",
+  "options": {
+   "A": "The public sector",
+   "B": "Private companies",
+   "C": "Small and medium-scale enterprises",
+   "D": "Foreign companies"
+  },
+  "answer": "A",
+  "explanation": "Nepotism and favouritism in hiring and contracts are listed among the key ethical issues of the public sector, where officials abuse entrusted authority."
+ },
+ {
+  "id": "BUA205-242",
+  "topic": "4. Social Contract and Ethics",
+  "question": "Social contract theorists include the following EXCEPT:",
+  "options": {
+   "A": "John Locke",
+   "B": "Peter Drucker",
+   "C": "Jean-Jacques Rousseau",
+   "D": "Thomas Hobbes"
+  },
+  "answer": "B",
+  "explanation": "Hobbes, Locke and Rousseau (and later Rawls) are social contract theorists. Peter Drucker was a management writer."
+ },
+ {
+  "id": "BUA205-243",
+  "topic": "4. Social Contract and Ethics",
+  "question": "The Social Contract theory, as propounded by Rousseau, holds that government legitimacy derives from:",
+  "options": {
+   "A": "Divine right and hereditary privilege",
+   "B": "Military strength and territorial control",
+   "C": "The consent and agreement of the governed",
+   "D": "Economic dominance and wealth accumulation"
+  },
+  "answer": "C",
+  "explanation": "Rousseau held that legitimate government rests on the consent and agreement of the governed (the general will)."
+ },
+ {
+  "id": "BUA205-244",
+  "topic": "4. Social Contract and Ethics",
+  "question": "Thomas Hobbes' view of the social contract differed from Locke's primarily in that Hobbes believed:",
+  "options": {
+   "A": "People should retain natural rights even after forming a government",
+   "B": "The general will always reflects individual interests",
+   "C": "Property rights are the foundation of all political obligations",
+   "D": "A powerful sovereign was necessary to prevent the brutish state of nature"
+  },
+  "answer": "D",
+  "explanation": "Hobbes believed a powerful sovereign was needed to escape a brutish state of nature; Locke argued people keep natural rights."
+ },
+ {
+  "id": "BUA205-245",
+  "topic": "4. Social Contract and Ethics",
+  "question": "Corporate governance ethics in the private sector primarily ensures that:",
+  "options": {
+   "A": "Organisations act with integrity, transparency, and accountability to all stakeholders",
+   "B": "Companies maximise profits irrespective of ethical constraints",
+   "C": "Only legal compliance is required without voluntary ethical standards",
+   "D": "Government directives replace internal corporate codes of conduct"
+  },
+  "answer": "A",
+  "explanation": "Corporate governance ethics ensures firms act with integrity, transparency and accountability to all stakeholders."
+ },
+ {
+  "id": "BUA205-246",
+  "topic": "4. Social Contract and Ethics",
+  "question": "Ethical considerations in the public sector differ from those in the private sector primarily because:",
+  "options": {
+   "A": "Public officials are not bound by any code of conduct",
+   "B": "Public sector actors are stewards of public resources and owe accountability to all citizens",
+   "C": "Profit motive is the primary ethical consideration in the public sector",
+   "D": "Private sector ethics are more stringent than public sector requirements"
+  },
+  "answer": "B",
+  "explanation": "Public officials are stewards of public resources and accountable to all citizens, which shapes public sector ethics."
+ },
+ {
+  "id": "BUA205-247",
+  "topic": "4. Social Contract and Ethics",
+  "question": "Which of the following BEST represents a breach of the social contract by a government?",
+  "options": {
+   "A": "Passing laws to regulate taxation",
+   "B": "Holding regular free and fair elections",
+   "C": "Systematically denying citizens access to basic rights and public services",
+   "D": "Establishing an independent judiciary"
+  },
+  "answer": "C",
+  "explanation": "A government that systematically denies citizens basic rights and services breaks its side of the social contract."
+ },
+ {
+  "id": "BUA205-248",
+  "topic": "4. Social Contract and Ethics",
+  "question": "The concept of Corporate Social Responsibility (CSR) reflects which ethical philosophy?",
+  "options": {
+   "A": "Pure profit maximisation without external obligations",
+   "B": "Strict compliance with government tax codes only",
+   "C": "Deontological avoidance of all business activities that carry risk",
+   "D": "A stakeholder-oriented approach where business has responsibilities beyond profit"
+  },
+  "answer": "D",
+  "explanation": "CSR reflects a stakeholder view that business has responsibilities beyond profit."
+ },
+ {
+  "id": "BUA205-249",
+  "topic": "4. Social Contract and Ethics",
+  "question": "In social contract ethics, injustice occurs when ______",
+  "options": {
+   "A": "Agreements favor some unfairly",
+   "B": "Authority weakens",
+   "C": "Laws change frequently",
+   "D": "Traditions are abandoned"
+  },
+  "answer": "A",
+  "explanation": "Social contract ethics judges rules by whether all could fairly accept them, so injustice arises when agreements unfairly favour some people."
+ },
+ {
+  "id": "BUA205-250",
+  "topic": "4. Social Contract and Ethics",
+  "question": "A leader guided by social contract theory bases authority primarily on ______",
+  "options": {
+   "A": "Personal moral intuition",
+   "B": "Collective agreement and legitimacy",
+   "C": "Inherited moral virtue",
+   "D": "Religious doctrine"
+  },
+  "answer": "B",
+  "explanation": "Under social contract theory, authority rests on the collective agreement (consent) of the governed, which gives it legitimacy."
+ },
+ {
+  "id": "BUA205-251",
+  "topic": "4. Social Contract and Ethics",
+  "question": "Social contract ethics interprets rights as ______",
+  "options": {
+   "A": "Cultural symbols",
+   "B": "Emotional claims",
+   "C": "Mutually recognized protections",
+   "D": "Absolute freedoms"
+  },
+  "answer": "C",
+  "explanation": "In social contract ethics, rights are protections that members mutually recognise and agree to respect."
+ },
+ {
+  "id": "BUA205-252",
+  "topic": "4. Social Contract and Ethics",
+  "question": "Social contract ethics interprets moral obligation as ______",
+  "options": {
+   "A": "Inherited responsibility",
+   "B": "Emotional commitment",
+   "C": "Enforced duty",
+   "D": "Rationally accepted constraint"
+  },
+  "answer": "D",
+  "explanation": "Social contract ethics sees moral obligation as a constraint that rational people accept because it benefits all."
+ },
+ {
+  "id": "BUA205-253",
+  "topic": "4. Social Contract and Ethics",
+  "question": "In social contract reasoning, laws are justified when they ______",
+  "options": {
+   "A": "Align with principles citizens would accept",
+   "B": "Promote stability regardless of fairness",
+   "C": "Reflect the ruler's personal values",
+   "D": "Preserve existing power hierarchies"
+  },
+  "answer": "A",
+  "explanation": "In social contract reasoning, laws are justified when they match principles that citizens would rationally accept."
+ },
+ {
+  "id": "BUA205-254",
+  "topic": "4. Social Contract and Ethics",
+  "question": "The ethical goal of social contract reasoning is to make social rules ______",
+  "options": {
+   "A": "Culturally dominant",
+   "B": "Fair and acceptable",
+   "C": "Historically continuous",
+   "D": "Emotionally compelling"
+  },
+  "answer": "B",
+  "explanation": "The goal of social contract reasoning is social rules that are fair and acceptable to all."
+ },
+ {
+  "id": "BUA205-255",
+  "topic": "4. Social Contract and Ethics",
+  "question": "Social contract ethics assumes that moral rules gain strength from ______",
+  "options": {
+   "A": "Tradition",
+   "B": "Authority",
+   "C": "Shared endorsement",
+   "D": "Fear"
+  },
+  "answer": "C",
+  "explanation": "Social contract ethics holds that moral rules are strong because members share and endorse them."
+ },
+ {
+  "id": "BUA205-256",
+  "topic": "4. Social Contract and Ethics",
+  "question": "The social contract explains moral norms as sustained through ______",
+  "options": {
+   "A": "Fear alone",
+   "B": "Tradition",
+   "C": "Emotion",
+   "D": "Mutual expectation and trust"
+  },
+  "answer": "D",
+  "explanation": "The social contract sees moral norms as sustained by mutual expectation and trust among members."
+ },
+ {
+  "id": "BUA205-257",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "A state government plans a new infrastructure project but does not consult affected residents, whose protests later delay the project. Which stage of stakeholder management was neglected?",
+  "options": {
+   "A": "Stakeholder identification and consultation",
+   "B": "Monitoring and evaluation",
+   "C": "Crisis recovery",
+   "D": "Budget allocation"
+  },
+  "answer": "A",
+  "explanation": "Stakeholder management starts by identifying who is affected and consulting them early. Skipping that step is what led to the protests and delay."
+ },
+ {
+  "id": "BUA205-258",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Which of the following best reflects effective stakeholder engagement in public governance?",
+  "options": {
+   "A": "Implementing policies without public input to avoid delays",
+   "B": "Involving affected groups in policy discussions and decision-making",
+   "C": "Consulting only political party members before decision-making",
+   "D": "Limiting communication to internal government officials"
+  },
+  "answer": "B",
+  "explanation": "Effective engagement involves the groups affected by a policy in discussion and decision-making, early and inclusively."
+ },
+ {
+  "id": "BUA205-259",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "In a public infrastructure project, transport unions have high influence and strong interest in the outcome. According to the power-interest matrix, they should be:",
+  "options": {
+   "A": "Monitored occasionally",
+   "B": "Ignored to avoid interference",
+   "C": "Managed closely",
+   "D": "Kept uninformed"
+  },
+  "answer": "C",
+  "explanation": "On Mendelow's power/interest grid, stakeholders with high power and high interest are key players who must be managed closely."
+ },
+ {
+  "id": "BUA205-260",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Which of the following correctly describes the pre-crisis phase of crisis management?",
+  "options": {
+   "A": "Rebuilding trust after the crisis",
+   "B": "Conducting investigations after damage has occurred",
+   "C": "Issuing press statements during emergencies",
+   "D": "Risk assessment, planning and preparation"
+  },
+  "answer": "D",
+  "explanation": "The pre-crisis stage is about prevention and preparedness: scanning for warning signs, planning and preparing. Rebuilding trust comes after the crisis."
+ },
+ {
+  "id": "BUA205-261",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "After a building collapse, government officials delay public statements, leading to widespread rumours and misinformation on social media. Which principle of crisis communication was violated?",
+  "options": {
+   "A": "Timeliness",
+   "B": "Delegation",
+   "C": "Centralisation",
+   "D": "Confidentiality"
+  },
+  "answer": "A",
+  "explanation": "Crisis communication must be timely. Delayed statements leave an information gap that rumours and misinformation fill."
+ },
+ {
+  "id": "BUA205-262",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "A stakeholder in public governance is BEST defined as:",
+  "options": {
+   "A": "Only shareholders of listed public companies",
+   "B": "Any individual, group, or organisation that can affect or is affected by government decisions and policies",
+   "C": "Elected politicians and appointed public officials only",
+   "D": "International organisations that fund national development"
+  },
+  "answer": "B",
+  "explanation": "A stakeholder is any individual, group or organisation that can affect or is affected by government decisions."
+ },
+ {
+  "id": "BUA205-263",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Effective stakeholder engagement in governance requires:",
+  "options": {
+   "A": "Limiting public participation to technical experts",
+   "B": "Informing stakeholders only after major decisions have been made",
+   "C": "Inclusive, transparent, and meaningful participation of all relevant parties in decision-making",
+   "D": "Prioritising media engagement over community involvement"
+  },
+  "answer": "C",
+  "explanation": "Effective engagement is inclusive, transparent and meaningful for all relevant parties."
+ },
+ {
+  "id": "BUA205-264",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Crisis communication management in the public sector is critical because:",
+  "options": {
+   "A": "Silence during a crisis protects government from legal liability",
+   "B": "Only international media coverage determines crisis management success",
+   "C": "Crisis management is exclusively a function of the military command",
+   "D": "Timely, accurate, and empathetic communication maintains public trust and enables effective crisis response"
+  },
+  "answer": "D",
+  "explanation": "Timely, accurate and empathetic communication keeps public trust and supports an effective crisis response."
+ },
+ {
+  "id": "BUA205-265",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Which of the following is the FIRST stage in a typical crisis management cycle?",
+  "options": {
+   "A": "Crisis prevention and preparedness (pre-crisis)",
+   "B": "Crisis response",
+   "C": "Crisis communication",
+   "D": "Post-crisis evaluation and recovery"
+  },
+  "answer": "A",
+  "explanation": "The crisis cycle begins with prevention and preparedness (pre-crisis)."
+ },
+ {
+  "id": "BUA205-266",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "In stakeholder theory, stakeholders are typically prioritised based on their:",
+  "options": {
+   "A": "Geographic proximity to government offices",
+   "B": "Power, legitimacy, and urgency of their claims",
+   "C": "Financial contribution to the organisation or government",
+   "D": "Media visibility and public relations capacity"
+  },
+  "answer": "B",
+  "explanation": "The salience model ranks stakeholders by power, legitimacy and urgency."
+ },
+ {
+  "id": "BUA205-267",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "A government's failure to communicate effectively during a national security crisis is likely to result in:",
+  "options": {
+   "A": "Enhanced public trust and voluntary cooperation",
+   "B": "Improved operational security for government agencies",
+   "C": "Public panic, misinformation spread, and erosion of institutional credibility",
+   "D": "A reduction in the spread of misinformation"
+  },
+  "answer": "C",
+  "explanation": "Poor crisis communication causes panic, misinformation and loss of credibility."
+ },
+ {
+  "id": "BUA205-268",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Crisis communication becomes a governance priority primarily because ______",
+  "options": {
+   "A": "Legal departments mandate frequent public statements",
+   "B": "Internal reporting structures demand daily updates",
+   "C": "Media organizations require constant content during emergencies",
+   "D": "Unmanaged information gaps intensify public uncertainty and distrust"
+  },
+  "answer": "D",
+  "explanation": "Crisis communication matters because unmanaged information gaps feed rumours and distrust; timely, accurate information reduces public uncertainty."
+ },
+ {
+  "id": "BUA205-269",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Stakeholder engagement enhances governance adaptability by incorporating ______",
+  "options": {
+   "A": "Diverse perspectives",
+   "B": "Institutional uniformity",
+   "C": "Static regulations",
+   "D": "Hierarchical directives"
+  },
+  "answer": "A",
+  "explanation": "Engaging stakeholders brings in diverse perspectives, which helps governments adapt policies to real needs."
+ },
+ {
+  "id": "BUA205-270",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Stakeholder engagement supports innovation in governance by encouraging ______",
+  "options": {
+   "A": "Procedural finality",
+   "B": "Collaborative problem-solving",
+   "C": "Administrative dominance",
+   "D": "Regulatory inertia"
+  },
+  "answer": "B",
+  "explanation": "Engagement encourages collaborative problem-solving, which brings fresh ideas into governance."
+ },
+ {
+  "id": "BUA205-271",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Stakeholder engagement supports governance adaptability by facilitating ______ feedback.",
+  "options": {
+   "A": "Restricted",
+   "B": "Filtered",
+   "C": "Continuous",
+   "D": "Delayed"
+  },
+  "answer": "C",
+  "explanation": "Engagement allows continuous feedback, which helps governance adapt."
+ },
+ {
+  "id": "BUA205-272",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Stakeholder participation enhances service delivery when it ______",
+  "options": {
+   "A": "Excludes users",
+   "B": "Prioritizes administrative rules",
+   "C": "Limits adaptability",
+   "D": "Integrates user feedback into design"
+  },
+  "answer": "D",
+  "explanation": "Participation improves services when user feedback is built into how services are designed."
+ },
+ {
+  "id": "BUA205-273",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Stakeholder engagement in public governance is closely linked to the principle of ______",
+  "options": {
+   "A": "Transparency",
+   "B": "Procedural rigidity",
+   "C": "Administrative autonomy",
+   "D": "Institutional secrecy"
+  },
+  "answer": "A",
+  "explanation": "Stakeholder engagement goes hand in hand with transparency: sharing information openly with affected groups."
+ },
+ {
+  "id": "BUA205-274",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "A benefit of participation is enhanced ______, supporting trust-based governance relationships.",
+  "options": {
+   "A": "Discretionary secrecy",
+   "B": "Transparency norms",
+   "C": "Administrative concealment",
+   "D": "Institutional suspicion"
+  },
+  "answer": "B",
+  "explanation": "Participation strengthens transparency norms, which support trust between government and citizens."
+ },
+ {
+  "id": "BUA205-275",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Stakeholder-based governance enhances accountability by ______",
+  "options": {
+   "A": "Concentrating authority",
+   "B": "Diffusing responsibility",
+   "C": "Increasing mutual monitoring",
+   "D": "Reducing transparency"
+  },
+  "answer": "C",
+  "explanation": "When many stakeholders watch one another, accountability increases through mutual monitoring."
+ },
+ {
+  "id": "BUA205-276",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Open consultation forums primarily strengthen ______",
+  "options": {
+   "A": "Supervision",
+   "B": "Rigidity",
+   "C": "Hierarchy",
+   "D": "Participation"
+  },
+  "answer": "D",
+  "explanation": "Open consultation forums give citizens a voice, strengthening participation."
+ },
+ {
+  "id": "BUA205-277",
+  "topic": "5. Stakeholder and Public Governance",
+  "question": "Stakeholder engagement strengthens democracy by ______",
+  "options": {
+   "A": "Broadening participation channels",
+   "B": "Limiting representation",
+   "C": "Concentrating authority",
+   "D": "Reducing deliberation"
+  },
+  "answer": "A",
+  "explanation": "Stakeholder engagement strengthens democracy by broadening the channels for participation."
+ },
+ {
+  "id": "BUA205-278",
+  "topic": "6. Governance in the Public Services",
+  "question": "Which of the following is a key principle of good governance?",
+  "options": {
+   "A": "Centralised authority without accountability",
+   "B": "Transparency and accountability",
+   "C": "Limited public participation",
+   "D": "Secrecy in decision-making"
+  },
+  "answer": "B",
+  "explanation": "Transparency and accountability are core principles of good governance; secrecy and unaccountable power are the opposite."
+ },
+ {
+  "id": "BUA205-279",
+  "topic": "6. Governance in the Public Services",
+  "question": "Public governance can be distinguished from governance in the private sector primarily by its emphasis on:",
+  "options": {
+   "A": "Competitive market dynamics and shareholder value",
+   "B": "Innovation and entrepreneurship in service delivery",
+   "C": "Public interest, equity, accountability, and democratic participation",
+   "D": "Cost reduction and operational efficiency above all else"
+  },
+  "answer": "C",
+  "explanation": "Public governance emphasises public interest, equity, accountability and participation rather than shareholder value."
+ },
+ {
+  "id": "BUA205-280",
+  "topic": "6. Governance in the Public Services",
+  "question": "Which of the following is NOT a generally accepted principle of good governance?",
+  "options": {
+   "A": "Transparency",
+   "B": "Accountability",
+   "C": "Rule of law",
+   "D": "Nepotism"
+  },
+  "answer": "D",
+  "explanation": "Nepotism violates good governance; transparency, accountability and rule of law are principles of it."
+ },
+ {
+  "id": "BUA205-281",
+  "topic": "6. Governance in the Public Services",
+  "question": "The UNDP identifies eight characteristics of good governance. Which of the following is CORRECTLY listed as one?",
+  "options": {
+   "A": "Responsiveness to the needs of stakeholders",
+   "B": "Centralisation of power",
+   "C": "Restriction of civil liberties for national security",
+   "D": "Exclusion of minority groups from decision-making"
+  },
+  "answer": "A",
+  "explanation": "Responsiveness to stakeholders is one of the UNDP's eight characteristics of good governance."
+ },
+ {
+  "id": "BUA205-282",
+  "topic": "6. Governance in the Public Services",
+  "question": "A major hindrance to good governance in African public services includes:",
+  "options": {
+   "A": "A well-funded independent judiciary",
+   "B": "Systemic corruption, weak institutions, and lack of accountability mechanisms",
+   "C": "Decentralisation of government functions to local authorities",
+   "D": "A free and independent press"
+  },
+  "answer": "B",
+  "explanation": "Systemic corruption, weak institutions and lack of accountability are major hindrances to good governance."
+ },
+ {
+  "id": "BUA205-283",
+  "topic": "6. Governance in the Public Services",
+  "question": "Accountability in public governance means that public officials:",
+  "options": {
+   "A": "Are accountable only to their political party leadership",
+   "B": "Are immune from prosecution while in office",
+   "C": "Must answer for their actions and decisions to the public and relevant oversight bodies",
+   "D": "Report exclusively to international development partners"
+  },
+  "answer": "C",
+  "explanation": "Accountability means officials must answer for their actions to the public and oversight bodies."
+ },
+ {
+  "id": "BUA205-284",
+  "topic": "6. Governance in the Public Services",
+  "question": "The 'rule of law' as an element of good governance requires that:",
+  "options": {
+   "A": "Laws are applied selectively based on political affiliation",
+   "B": "Military decrees can override constitutional provisions",
+   "C": "The executive branch has absolute authority over the judiciary",
+   "D": "All individuals and institutions are subject to laws that are publicly known, fairly enforced, and independently adjudicated"
+  },
+  "answer": "D",
+  "explanation": "Rule of law means everyone is subject to publicly known laws that are fairly enforced and independently judged."
+ },
+ {
+  "id": "BUA205-285",
+  "topic": "6. Governance in the Public Services",
+  "question": "Governance in the public services is important primarily because:",
+  "options": {
+   "A": "It ensures the efficient, transparent, and accountable delivery of services that meet citizens' needs",
+   "B": "It allows civil servants to earn higher salaries than private sector workers",
+   "C": "It protects the government from international criticism",
+   "D": "It minimises the need for civil society oversight"
+  },
+  "answer": "A",
+  "explanation": "Governance matters because it ensures efficient, transparent and accountable delivery of services that meet citizens' needs."
+ },
+ {
+  "id": "BUA205-286",
+  "topic": "6. Governance in the Public Services",
+  "question": "Across all sessions, the concept of ACCOUNTABILITY is MOST consistently associated with:",
+  "options": {
+   "A": "The discretionary use of power by those in authority without external checks",
+   "B": "The obligation of those in authority to report on, explain, and be answerable for the consequences of their actions to those they serve",
+   "C": "Financial auditing procedures limited to treasury departments",
+   "D": "The subordination of individual rights to collective state interests"
+  },
+  "answer": "B",
+  "explanation": "Accountability is the obligation of those in authority to report on, explain and answer for their actions."
+ },
+ {
+  "id": "BUA205-287",
+  "topic": "6. Governance in the Public Services",
+  "question": "Transparency mechanisms in governance often involve ______ access to records.",
+  "options": {
+   "A": "Symbolic",
+   "B": "Discretionary",
+   "C": "Public",
+   "D": "Restricted"
+  },
+  "answer": "C",
+  "explanation": "Transparency means openness: records and information are publicly accessible, not restricted or released at discretion."
+ },
+ {
+  "id": "BUA205-288",
+  "topic": "6. Governance in the Public Services",
+  "question": "Public governance strengthens service delivery by ______",
+  "options": {
+   "A": "Reducing oversight",
+   "B": "Encouraging discretion",
+   "C": "Limiting evaluation",
+   "D": "Aligning processes with objectives"
+  },
+  "answer": "D",
+  "explanation": "Good public governance aligns processes with objectives, so services are delivered as intended."
+ },
+ {
+  "id": "BUA205-289",
+  "topic": "6. Governance in the Public Services",
+  "question": "Public governance emphasizes long-term societal outcomes because ______",
+  "options": {
+   "A": "Public policies shape intergenerational welfare",
+   "B": "Short-term efficiency is irrelevant",
+   "C": "Stakeholders prefer uncertainty",
+   "D": "Markets determine social priorities"
+  },
+  "answer": "A",
+  "explanation": "Public policies shape the welfare of future generations, so public governance looks at long-term societal outcomes."
+ },
+ {
+  "id": "BUA205-290",
+  "topic": "6. Governance in the Public Services",
+  "question": "Transparency initiatives help prevent misuse of ______",
+  "options": {
+   "A": "Private wealth",
+   "B": "Public authority",
+   "C": "Personal data",
+   "D": "Academic research"
+  },
+  "answer": "B",
+  "explanation": "Transparency lets the public see how power is used, which helps prevent misuse of public authority."
+ },
+ {
+  "id": "BUA205-291",
+  "topic": "6. Governance in the Public Services",
+  "question": "Governance legitimacy is enhanced when procedures are perceived as ______",
+  "options": {
+   "A": "Opaque",
+   "B": "Biased",
+   "C": "Fair",
+   "D": "Arbitrary"
+  },
+  "answer": "C",
+  "explanation": "Procedures perceived as fair make governance more legitimate; opaque or biased procedures undermine it."
+ },
+ {
+  "id": "BUA205-292",
+  "topic": "6. Governance in the Public Services",
+  "question": "Clearly articulated service standards enhance ______",
+  "options": {
+   "A": "Participation",
+   "B": "Inclusiveness",
+   "C": "Adaptability",
+   "D": "Predictability"
+  },
+  "answer": "D",
+  "explanation": "Clear service standards tell citizens what to expect, which makes public services more predictable."
+ },
+ {
+  "id": "BUA205-293",
+  "topic": "6. Governance in the Public Services",
+  "question": "Policy coherence in governance ensures that government actions are ______",
+  "options": {
+   "A": "Aligned and mutually reinforcing",
+   "B": "Isolated across sectors",
+   "C": "Driven by individual agencies",
+   "D": "Contradictory in purpose"
+  },
+  "answer": "A",
+  "explanation": "Policy coherence means government actions across sectors are aligned and reinforce one another."
+ },
+ {
+  "id": "BUA205-294",
+  "topic": "6. Governance in the Public Services",
+  "question": "One key importance of governance in public services is that it promotes ______ in the allocation of public resources.",
+  "options": {
+   "A": "Discretionary favoritism",
+   "B": "Fairness and equity",
+   "C": "Political bargaining dominance",
+   "D": "Informal negotiation outcomes"
+  },
+  "answer": "B",
+  "explanation": "Good governance in public services promotes fairness and equity in allocating public resources."
+ },
+ {
+  "id": "BUA205-295",
+  "topic": "6. Governance in the Public Services",
+  "question": "Governance professionalism requires adherence to ______ standards.",
+  "options": {
+   "A": "Shifting",
+   "B": "Informal",
+   "C": "Established",
+   "D": "Political"
+  },
+  "answer": "C",
+  "explanation": "Professional governance requires adherence to established, known standards rather than shifting or informal ones."
+ },
+ {
+  "id": "BUA205-296",
+  "topic": "6. Governance in the Public Services",
+  "question": "Transparency requirements are generally more stringent in public governance due to ______",
+  "options": {
+   "A": "The protection of trade secrets",
+   "B": "The presence of competitive markets",
+   "C": "Contractual confidentiality obligations",
+   "D": "The use of public resources and authority"
+  },
+  "answer": "D",
+  "explanation": "Public governance uses public money and authority, so it faces stricter transparency demands than private firms."
+ },
+ {
+  "id": "BUA205-297",
+  "topic": "6. Governance in the Public Services",
+  "question": "Public sector governance seeks to balance efficiency with ______",
+  "options": {
+   "A": "Equity",
+   "B": "Secrecy",
+   "C": "Centralization",
+   "D": "Discretion"
+  },
+  "answer": "A",
+  "explanation": "Public sector governance balances efficiency with equity, because it serves all citizens."
+ },
+ {
+  "id": "BUA205-298",
+  "topic": "6. Governance in the Public Services",
+  "question": "The importance of governance in public services is reflected in its role in reducing ______ within public institutions.",
+  "options": {
+   "A": "Administrative documentation",
+   "B": "Corruption and misuse of power",
+   "C": "Public sector employment",
+   "D": "Institutional learning"
+  },
+  "answer": "B",
+  "explanation": "Good governance in public services reduces corruption and misuse of power in public institutions."
+ },
+ {
+  "id": "BUA205-299",
+  "topic": "6. Governance in the Public Services",
+  "question": "Governance establishes procedures to resolve ______",
+  "options": {
+   "A": "Social rivalry",
+   "B": "Private disputes",
+   "C": "Administrative conflicts",
+   "D": "Market competition"
+  },
+  "answer": "C",
+  "explanation": "Governance sets procedures for resolving administrative conflicts within public institutions."
+ },
+ {
+  "id": "BUA205-300",
+  "topic": "6. Governance in the Public Services",
+  "question": "Regulatory governance ensures that rules are ______",
+  "options": {
+   "A": "Selectively applied",
+   "B": "Arbitrarily enforced",
+   "C": "Informally negotiated",
+   "D": "Fairly implemented"
+  },
+  "answer": "D",
+  "explanation": "Regulatory governance ensures rules are applied fairly and consistently, not selectively."
+ },
+ {
+  "id": "BUA205-301",
+  "topic": "6. Governance in the Public Services",
+  "question": "Governance that balances immediate service delivery with future sustainability emphasizes ______",
+  "options": {
+   "A": "Strategic vision",
+   "B": "Responsiveness",
+   "C": "Efficiency",
+   "D": "Supervision"
+  },
+  "answer": "A",
+  "explanation": "Balancing today's services with future sustainability requires strategic vision."
+ },
+ {
+  "id": "BUA205-302",
+  "topic": "6. Governance in the Public Services",
+  "question": "Accountability mechanisms deter misconduct by increasing the likelihood of ______",
+  "options": {
+   "A": "Discretion",
+   "B": "Detection",
+   "C": "Concealment",
+   "D": "Normalization"
+  },
+  "answer": "B",
+  "explanation": "Accountability mechanisms deter misconduct because they raise the likelihood that it will be detected."
+ },
+ {
+  "id": "BUA205-303",
+  "topic": "6. Governance in the Public Services",
+  "question": "Public sector governance requires mechanisms to address ______",
+  "options": {
+   "A": "Market competition",
+   "B": "Political dominance",
+   "C": "Uncertainty and risk",
+   "D": "Private ownership"
+  },
+  "answer": "C",
+  "explanation": "Public sector governance needs mechanisms to manage uncertainty and risk."
+ },
+ {
+  "id": "BUA205-304",
+  "topic": "6. Governance in the Public Services",
+  "question": "Public sector governance contributes to trust by ensuring ______",
+  "options": {
+   "A": "Discretion",
+   "B": "Personalization",
+   "C": "Authority expansion",
+   "D": "Predictability and fairness"
+  },
+  "answer": "D",
+  "explanation": "Predictable and fair public governance builds citizens' trust."
+ },
+ {
+  "id": "BUA205-305",
+  "topic": "6. Governance in the Public Services",
+  "question": "Corporate governance ensures:",
+  "options": {
+   "A": "Accountability and transparency in organizations",
+   "B": "Profit maximization only",
+   "C": "Political authority",
+   "D": "Employee ownership"
+  },
+  "answer": "A",
+  "explanation": "Corporate governance ensures accountability and transparency in how organisations are directed and controlled."
+ },
+ {
+  "id": "BUA205-306",
+  "topic": "6. Governance in the Public Services",
+  "question": "Which of the following is a principle of good governance?",
+  "options": {
+   "A": "Secrecy",
+   "B": "Accountability",
+   "C": "Corruption",
+   "D": "Monopoly"
+  },
+  "answer": "B",
+  "explanation": "Accountability is a principle of good governance; secrecy, corruption and monopoly are not."
+ },
+ {
+  "id": "BUA205-307",
+  "topic": "6. Governance in the Public Services",
+  "question": "Transparency means:",
+  "options": {
+   "A": "Secrecy in decision making",
+   "B": "Political control",
+   "C": "Open access to information",
+   "D": "Employee autonomy"
+  },
+  "answer": "C",
+  "explanation": "Transparency means open access to information about decisions."
+ },
+ {
+  "id": "BUA205-308",
+  "topic": "6. Governance in the Public Services",
+  "question": "Which of the following is NOT a characteristic of good governance?",
+  "options": {
+   "A": "Rule of law",
+   "B": "Participation",
+   "C": "Accountability",
+   "D": "Corruption"
+  },
+  "answer": "D",
+  "explanation": "Rule of law, participation and accountability are features of good governance; corruption undermines it."
+ },
+ {
+  "id": "BUA205-309",
+  "topic": "6. Governance in the Public Services",
+  "question": "Participation in governance means:",
+  "options": {
+   "A": "Citizens influencing decisions",
+   "B": "Government secrecy",
+   "C": "Authoritarian leadership",
+   "D": "Military control"
+  },
+  "answer": "A",
+  "explanation": "Participation means citizens can influence decisions that affect them."
+ },
+ {
+  "id": "BUA205-310",
+  "topic": "6. Governance in the Public Services",
+  "question": "Rule of law means:",
+  "options": {
+   "A": "Leaders are above the law",
+   "B": "Laws apply equally to everyone",
+   "C": "Government controls courts",
+   "D": "Citizens ignore laws"
+  },
+  "answer": "B",
+  "explanation": "Rule of law means laws apply equally to everyone, including leaders."
+ },
+ {
+  "id": "BUA205-311",
+  "topic": "6. Governance in the Public Services",
+  "question": "Equity and inclusiveness ensure:",
+  "options": {
+   "A": "Political dominance",
+   "B": "Economic monopoly",
+   "C": "Equality of opportunity",
+   "D": "Authoritarian control"
+  },
+  "answer": "C",
+  "explanation": "Equity and inclusiveness ensure everyone has equal opportunity to improve or maintain their well-being."
+ },
+ {
+  "id": "BUA205-312",
+  "topic": "6. Governance in the Public Services",
+  "question": "Effectiveness and efficiency refer to:",
+  "options": {
+   "A": "Wasting resources",
+   "B": "Strict bureaucracy",
+   "C": "Employee control",
+   "D": "Achieving goals with optimal resource use"
+  },
+  "answer": "D",
+  "explanation": "Effectiveness and efficiency mean achieving goals while making the best use of resources."
+ },
+ {
+  "id": "BUA205-313",
+  "topic": "6. Governance in the Public Services",
+  "question": "Public sector organizations primarily aim to:",
+  "options": {
+   "A": "Serve public welfare",
+   "B": "Maximize profit",
+   "C": "Dominate markets",
+   "D": "Control shareholders"
+  },
+  "answer": "A",
+  "explanation": "Public sector organisations exist to serve public welfare, not to maximise profit."
+ },
+ {
+  "id": "BUA205-314",
+  "topic": "6. Governance in the Public Services",
+  "question": "Private sector organizations mainly focus on:",
+  "options": {
+   "A": "Political development",
+   "B": "Profit maximization",
+   "C": "Public welfare",
+   "D": "Social activism"
+  },
+  "answer": "B",
+  "explanation": "Private sector organisations focus mainly on profit for their owners."
+ },
+ {
+  "id": "BUA205-315",
+  "topic": "6. Governance in the Public Services",
+  "question": "Which of the following strengthens accountability in governance?",
+  "options": {
+   "A": "Secrecy",
+   "B": "Corruption",
+   "C": "Transparency",
+   "D": "Political interference"
+  },
+  "answer": "C",
+  "explanation": "Transparency strengthens accountability because actions can be seen and checked."
+ },
+ {
+  "id": "BUA205-316",
+  "topic": "6. Governance in the Public Services",
+  "question": "Which of the following promotes transparency?",
+  "options": {
+   "A": "Secrecy",
+   "B": "Authoritarian control",
+   "C": "Political interference",
+   "D": "Public reporting"
+  },
+  "answer": "D",
+  "explanation": "Public reporting makes government activity visible, promoting transparency."
+ },
+ {
+  "id": "BUA205-317",
+  "topic": "6. Governance in the Public Services",
+  "question": "Accountability ensures that leaders:",
+  "options": {
+   "A": "Justify their actions",
+   "B": "Avoid responsibility",
+   "C": "Control citizens",
+   "D": "Dominate institutions"
+  },
+  "answer": "A",
+  "explanation": "Accountability means leaders must explain and justify their actions."
+ },
+ {
+  "id": "BUA205-318",
+  "topic": "6. Governance in the Public Services",
+  "question": "Political interference affects governance by:",
+  "options": {
+   "A": "Strengthening institutions",
+   "B": "Reducing organizational autonomy",
+   "C": "Improving efficiency",
+   "D": "Increasing accountability"
+  },
+  "answer": "B",
+  "explanation": "Political interference reduces the autonomy of public institutions."
+ },
+ {
+  "id": "BUA205-319",
+  "topic": "6. Governance in the Public Services",
+  "question": "Weak institutions often lead to:",
+  "options": {
+   "A": "Effective governance",
+   "B": "Increased participation",
+   "C": "Poor service delivery",
+   "D": "Strong accountability"
+  },
+  "answer": "C",
+  "explanation": "Weak institutions lead to poor service delivery."
+ },
+ {
+  "id": "BUA205-320",
+  "topic": "6. Governance in the Public Services",
+  "question": "Citizen trust in governance depends largely on:",
+  "options": {
+   "A": "Secrecy",
+   "B": "Political dominance",
+   "C": "Economic monopoly",
+   "D": "Transparency and integrity"
+  },
+  "answer": "D",
+  "explanation": "Citizens trust governance that is transparent and acts with integrity."
+ },
+ {
+  "id": "BUA205-321",
+  "topic": "6. Governance in the Public Services",
+  "question": "The principle that laws apply equally to all individuals is known as:",
+  "options": {
+   "A": "Rule of law",
+   "B": "Participation",
+   "C": "Accountability",
+   "D": "Transparency"
+  },
+  "answer": "A",
+  "explanation": "Rule of law is the principle that laws apply equally to all."
+ },
+ {
+  "id": "BUA205-322",
+  "topic": "6. Governance in the Public Services",
+  "question": "Public participation in governance improves:",
+  "options": {
+   "A": "Secrecy",
+   "B": "Accountability",
+   "C": "Corruption",
+   "D": "Inequality"
+  },
+  "answer": "B",
+  "explanation": "Public participation improves accountability because citizens can question decisions."
+ },
+ {
+  "id": "BUA205-323",
+  "topic": "6. Governance in the Public Services",
+  "question": "Responsiveness in governance means:",
+  "options": {
+   "A": "Ignoring citizens",
+   "B": "Enforcing strict rules",
+   "C": "Addressing stakeholder needs promptly",
+   "D": "Maintaining secrecy"
+  },
+  "answer": "C",
+  "explanation": "Responsiveness means institutions address stakeholders' needs within a reasonable time."
+ },
+ {
+  "id": "BUA205-324",
+  "topic": "6. Governance in the Public Services",
+  "question": "Consensus orientation in governance involves:",
+  "options": {
+   "A": "Authoritarian leadership",
+   "B": "Bureaucratic control",
+   "C": "Political interference",
+   "D": "Collective agreement in decision making"
+  },
+  "answer": "D",
+  "explanation": "Consensus orientation means mediating different interests to reach broad agreement."
+ },
+ {
+  "id": "BUA205-325",
+  "topic": "6. Governance in the Public Services",
+  "question": "Transparency reduces:",
+  "options": {
+   "A": "Corruption",
+   "B": "Accountability",
+   "C": "Citizen participation",
+   "D": "Institutional trust"
+  },
+  "answer": "A",
+  "explanation": "Transparency reduces corruption because wrongdoing is easier to detect."
+ },
+ {
+  "id": "BUA205-326",
+  "topic": "6. Governance in the Public Services",
+  "question": "Participation in governance increases:",
+  "options": {
+   "A": "Corruption",
+   "B": "Legitimacy of decisions",
+   "C": "Secrecy",
+   "D": "Inequality"
+  },
+  "answer": "B",
+  "explanation": "Participation increases the legitimacy of decisions."
+ },
+ {
+  "id": "BUA205-327",
+  "topic": "6. Governance in the Public Services",
+  "question": "Good governance promotes:",
+  "options": {
+   "A": "Corruption",
+   "B": "Secrecy",
+   "C": "Institutional stability",
+   "D": "Authoritarian rule"
+  },
+  "answer": "C",
+  "explanation": "Good governance promotes institutional stability."
+ },
+ {
+  "id": "BUA205-328",
+  "topic": "6. Governance in the Public Services",
+  "question": "Which factor reduces citizen trust?",
+  "options": {
+   "A": "Transparency",
+   "B": "Accountability",
+   "C": "Participation",
+   "D": "Corruption"
+  },
+  "answer": "D",
+  "explanation": "Corruption reduces citizens' trust in government."
+ },
+ {
+  "id": "BUA205-329",
+  "topic": "6. Governance in the Public Services",
+  "question": "Which governance principle ensures leaders answer for their actions?",
+  "options": {
+   "A": "Accountability",
+   "B": "Transparency",
+   "C": "Participation",
+   "D": "Efficiency"
+  },
+  "answer": "A",
+  "explanation": "Accountability is the principle that leaders must answer for their actions."
+ },
+ {
+  "id": "BUA205-330",
+  "topic": "6. Governance in the Public Services",
+  "question": "Which concept ensures fairness in governance?",
+  "options": {
+   "A": "Authoritarian rule",
+   "B": "Equity and inclusiveness",
+   "C": "Secrecy",
+   "D": "Corruption"
+  },
+  "answer": "B",
+  "explanation": "Equity and inclusiveness ensure fairness in governance."
+ },
+ {
+  "id": "BUA205-331",
+  "topic": "6. Governance in the Public Services",
+  "question": "Ethical governance ensures:",
+  "options": {
+   "A": "Corruption",
+   "B": "Political interference",
+   "C": "Public trust",
+   "D": "Secrecy"
+  },
+  "answer": "C",
+  "explanation": "Ethical governance builds public trust."
+ },
+ {
+  "id": "BUA205-332",
+  "topic": "6. Governance in the Public Services",
+  "question": "The ultimate goal of governance is to:",
+  "options": {
+   "A": "Maintain authority",
+   "B": "Control citizens",
+   "C": "Enforce political power",
+   "D": "Promote societal welfare and development"
+  },
+  "answer": "D",
+  "explanation": "The ultimate goal of governance is to promote societal welfare and development."
+ },
+ {
+  "id": "BUA205-333",
+  "topic": "7. Open Government Partnerships",
+  "question": "The Open Government Partnership (OGP) initiative was formally launched in:",
+  "options": {
+   "A": "2011",
+   "B": "1995",
+   "C": "2004",
+   "D": "2016"
+  },
+  "answer": "A",
+  "explanation": "The Open Government Partnership was launched in 2011."
+ },
+ {
+  "id": "BUA205-334",
+  "topic": "7. Open Government Partnerships",
+  "question": "A core aim of the Open Government Partnership is to:",
+  "options": {
+   "A": "Promote the privatisation of all government services",
+   "B": "Secure concrete commitments from governments to promote transparency, empower citizens, fight corruption, and harness technology",
+   "C": "Replace national parliaments with an international governance body",
+   "D": "Create a unified global taxation framework for member states"
+  },
+  "answer": "B",
+  "explanation": "OGP aims to secure concrete commitments from governments to promote transparency, empower citizens, fight corruption and harness technology."
+ },
+ {
+  "id": "BUA205-335",
+  "topic": "7. Open Government Partnerships",
+  "question": "A key benefit of Open Government Partnerships for citizens is:",
+  "options": {
+   "A": "Restriction of public access to government budget information",
+   "B": "Consolidation of power within the executive branch",
+   "C": "Improved access to government information, services, and greater ability to hold leaders accountable",
+   "D": "Mandatory transfer of public assets to private investors"
+  },
+  "answer": "C",
+  "explanation": "OGP gives citizens better access to information and services and more power to hold leaders accountable."
+ },
+ {
+  "id": "BUA205-336",
+  "topic": "7. Open Government Partnerships",
+  "question": "Which of the following is a precondition for membership in the Open Government Partnership?",
+  "options": {
+   "A": "The country must be a member of NATO",
+   "B": "A minimum GDP per capita threshold",
+   "C": "Permanent membership on the UN Security Council",
+   "D": "Endorsement of the Open Government Declaration and performance on eligibility criteria covering fiscal transparency, access to information, income and asset disclosure, and civic participation"
+  },
+  "answer": "D",
+  "explanation": "To join, a country must endorse the Open Government Declaration and meet the eligibility criteria."
+ },
+ {
+  "id": "BUA205-337",
+  "topic": "7. Open Government Partnerships",
+  "question": "Open government data initiatives primarily aim to:",
+  "options": {
+   "A": "Make government datasets publicly accessible to promote innovation, accountability, and civic engagement",
+   "B": "Sell government information to private corporations for revenue generation",
+   "C": "Restrict access to sensitive national data from foreign investors",
+   "D": "Store classified security information in a centralised government database"
+  },
+  "answer": "A",
+  "explanation": "Open data makes government datasets public to promote innovation, accountability and civic engagement."
+ },
+ {
+  "id": "BUA205-338",
+  "topic": "7. Open Government Partnerships",
+  "question": "Technology is central to Open Government Partnerships because it:",
+  "options": {
+   "A": "Enables surveillance of political opposition groups",
+   "B": "Facilitates transparency, citizen participation, and service delivery innovation in government",
+   "C": "Replaces human civil servants with automated systems",
+   "D": "Centralises all government communication through a single platform"
+  },
+  "answer": "B",
+  "explanation": "Technology supports transparency, participation and innovation in service delivery."
+ },
+ {
+  "id": "BUA205-339",
+  "topic": "7. Open Government Partnerships",
+  "question": "Nigeria's participation in the OGP has been focused primarily on commitments to:",
+  "options": {
+   "A": "Privatising state-owned enterprises across all sectors",
+   "B": "Military expenditure reduction and disarmament",
+   "C": "Fiscal transparency, extractive industries transparency, anti-corruption measures, and improving access to public information",
+   "D": "Removing all trade tariffs with neighbouring West African states"
+  },
+  "answer": "C",
+  "explanation": "Nigeria's OGP commitments focus on fiscal and extractive transparency, anti-corruption and access to information."
+ },
+ {
+  "id": "BUA205-340",
+  "topic": "7. Open Government Partnerships",
+  "question": "The Open Government Partnership supports ______, ensuring reforms align with public values.",
+  "options": {
+   "A": "Administrative detachment",
+   "B": "Technocratic dominance",
+   "C": "Executive insulation",
+   "D": "Value-driven governance"
+  },
+  "answer": "D",
+  "explanation": "The Open Government Partnership supports value-driven governance, so reforms reflect public values such as openness and accountability."
+ },
+ {
+  "id": "BUA205-341",
+  "topic": "7. Open Government Partnerships",
+  "question": "The Open Government Partnership links open governance to improved ______ outcomes for society.",
+  "options": {
+   "A": "Developmental",
+   "B": "Exclusionary",
+   "C": "Coercive",
+   "D": "Restrictive"
+  },
+  "answer": "A",
+  "explanation": "The OGP links open government to development: openness is meant to improve outcomes for society."
+ },
+ {
+  "id": "BUA205-342",
+  "topic": "7. Open Government Partnerships",
+  "question": "Open Government Partnership reforms often improve policy quality by ______",
+  "options": {
+   "A": "Centralizing decisions",
+   "B": "Incorporating diverse inputs",
+   "C": "Limiting consultation",
+   "D": "Excluding stakeholders"
+  },
+  "answer": "B",
+  "explanation": "OGP reforms improve policy quality by drawing in inputs from citizens and civil society, not by centralising decisions."
+ },
+ {
+  "id": "BUA205-343",
+  "topic": "7. Open Government Partnerships",
+  "question": "The Open Government Partnership emphasizes transparency as a means to improve ______",
+  "options": {
+   "A": "Dominance",
+   "B": "Secrecy",
+   "C": "Trust",
+   "D": "Control"
+  },
+  "answer": "C",
+  "explanation": "The OGP uses transparency to build trust between government and citizens."
+ },
+ {
+  "id": "BUA205-344",
+  "topic": "7. Open Government Partnerships",
+  "question": "Open government practices are expected to enhance ______ efficiency.",
+  "options": {
+   "A": "Symbolic",
+   "B": "Coercive",
+   "C": "Political",
+   "D": "Administrative"
+  },
+  "answer": "D",
+  "explanation": "Open government practices are expected to improve administrative efficiency as well as accountability."
+ },
+ {
+  "id": "BUA205-345",
+  "topic": "7. Open Government Partnerships",
+  "question": "Open Government Partnerships promote ______, allowing governments to benchmark progress against peers.",
+  "options": {
+   "A": "Comparative accountability",
+   "B": "Competitive secrecy",
+   "C": "Unilateral reporting",
+   "D": "Policy isolation"
+  },
+  "answer": "A",
+  "explanation": "OGP's shared reporting lets governments compare progress with peers, promoting comparative accountability."
+ },
+ {
+  "id": "BUA205-346",
+  "topic": "7. Open Government Partnerships",
+  "question": "The Open Government Partnership emphasizes learning from failure as a way to ______",
+  "options": {
+   "A": "Discourage experimentation",
+   "B": "Improve future reforms",
+   "C": "Restrict participation",
+   "D": "Assign blame"
+  },
+  "answer": "B",
+  "explanation": "The OGP treats failure as a chance to learn and improve future reforms, not to assign blame."
+ },
+ {
+  "id": "BUA205-347",
+  "topic": "7. Open Government Partnerships",
+  "question": "The Open Government Partnership strengthens ______ enabling citizens to challenge administrative decisions effectively.",
+  "options": {
+   "A": "Institutional insulation",
+   "B": "Executive immunity",
+   "C": "Administrative accountability",
+   "D": "Procedural opacity"
+  },
+  "answer": "C",
+  "explanation": "The OGP strengthens administrative accountability, so citizens can challenge administrative decisions effectively."
+ },
+ {
+  "id": "BUA205-348",
+  "topic": "7. Open Government Partnerships",
+  "question": "A benefit of the Open Government Partnership is improved ______, supporting openness in public-private partnerships.",
+  "options": {
+   "A": "Selective disclosure",
+   "B": "Contractual secrecy",
+   "C": "Informal negotiation",
+   "D": "Partnership transparency"
+  },
+  "answer": "D",
+  "explanation": "The OGP improves transparency in public-private partnerships, such as publishing contracts."
+ },
+ {
+  "id": "BUA205-349",
+  "topic": "7. Open Government Partnerships",
+  "question": "The Open Government Partnership integrates transparency into service delivery by ______",
+  "options": {
+   "A": "Publishing performance indicators",
+   "B": "Restricting feedback",
+   "C": "Limiting service information",
+   "D": "Centralizing management"
+  },
+  "answer": "A",
+  "explanation": "The OGP brings transparency into service delivery by publishing performance indicators."
+ },
+ {
+  "id": "BUA205-350",
+  "topic": "7. Open Government Partnerships",
+  "question": "One benefit of the Open Government Partnerships is the normalization of ______, reducing suspicion surrounding government decisions.",
+  "options": {
+   "A": "Closed executive sessions",
+   "B": "Transparent decision-making",
+   "C": "Unilateral policymaking",
+   "D": "Confidential consultations"
+  },
+  "answer": "B",
+  "explanation": "OGP makes transparent decision-making normal, which reduces suspicion around government decisions."
+ },
+ {
+  "id": "BUA205-351",
+  "topic": "7. Open Government Partnerships",
+  "question": "Open Government Partnerships strengthen ______, supporting openness in regulatory enforcement.",
+  "options": {
+   "A": "Selective inspection",
+   "B": "Discretionary compliance",
+   "C": "Regulatory transparency",
+   "D": "Enforcement secrecy"
+  },
+  "answer": "C",
+  "explanation": "The OGP strengthens regulatory transparency, supporting openness in how rules are enforced."
+ },
+ {
+  "id": "BUA205-352",
+  "topic": "7. Open Government Partnerships",
+  "question": "The Open Government Partnership recognizes that citizen participation must be supported by ______",
+  "options": {
+   "A": "Symbolic consultations",
+   "B": "Political loyalty",
+   "C": "Administrative hierarchy",
+   "D": "Access to relevant information"
+  },
+  "answer": "D",
+  "explanation": "OGP recognises that citizens can only participate meaningfully if they have access to relevant information."
+ },
+ {
+  "id": "BUA205-353",
+  "topic": "8. Public Sector Reforms",
+  "question": "Which of the following is NOT a major objective of public sector reforms?",
+  "options": {
+   "A": "Meeting with stakeholders on a regular basis",
+   "B": "Combating corruption",
+   "C": "Economic modernisation",
+   "D": "Encouraging transparency and accountability"
+  },
+  "answer": "A",
+  "explanation": "The key objectives of reform are enhancing service delivery, combating corruption (with more transparency), economic modernisation and strengthening institutions. Regular meetings are an activity, not an objective."
+ },
+ {
+  "id": "BUA205-354",
+  "topic": "8. Public Sector Reforms",
+  "question": "Key measures of the effectiveness of public sector reforms include the following EXCEPT:",
+  "options": {
+   "A": "Improved transparency and accountability",
+   "B": "Selling public assets to political allies",
+   "C": "Strengthening service delivery",
+   "D": "Institutional strengthening"
+  },
+  "answer": "B",
+  "explanation": "Effective reforms show better transparency, service delivery and institutions. Selling public assets to political allies is cronyism and a sign of failure."
+ },
+ {
+  "id": "BUA205-355",
+  "topic": "8. Public Sector Reforms",
+  "question": "A major challenge to public sector reform is:",
+  "options": {
+   "A": "Service disruption",
+   "B": "Lack of manpower",
+   "C": "Implementation gaps",
+   "D": "Infrastructural challenges"
+  },
+  "answer": "C",
+  "explanation": "Implementation gaps, caused by weak political will and poor planning, are a major obstacle to public sector reform, alongside resistance to change."
+ },
+ {
+  "id": "BUA205-356",
+  "topic": "8. Public Sector Reforms",
+  "question": "The primary objective of public sector reform is to:",
+  "options": {
+   "A": "Reduce the size of government to eliminate all social programmes",
+   "B": "Transfer all public services to the private sector",
+   "C": "Replace elected officials with technocratic managers",
+   "D": "Improve the efficiency, effectiveness, accountability, and responsiveness of government institutions and services"
+  },
+  "answer": "D",
+  "explanation": "Public sector reform aims to make government more efficient, effective, accountable and responsive."
+ },
+ {
+  "id": "BUA205-357",
+  "topic": "8. Public Sector Reforms",
+  "question": "Which of the following is the FIRST critical step in initiating a public sector reform?",
+  "options": {
+   "A": "Comprehensive diagnosis and problem identification, including stakeholder consultations",
+   "B": "Immediate restructuring of all government ministries",
+   "C": "Hiring international consultants to design the reform blueprint",
+   "D": "Passing new legislation without prior assessment"
+  },
+  "answer": "A",
+  "explanation": "The first step in initiating a reform is diagnosis: identifying the problems, including through stakeholder consultation."
+ },
+ {
+  "id": "BUA205-358",
+  "topic": "8. Public Sector Reforms",
+  "question": "A feature of a successful public sector reform is:",
+  "options": {
+   "A": "Top-down imposition without consultation with affected stakeholders",
+   "B": "Strong political will, clear leadership, broad stakeholder buy-in, and sustained implementation commitment",
+   "C": "Rapid implementation within a single budget cycle",
+   "D": "Complete outsourcing of reform design to external consultants"
+  },
+  "answer": "B",
+  "explanation": "Successful reforms need political will, clear leadership, stakeholder buy-in and sustained commitment."
+ },
+ {
+  "id": "BUA205-359",
+  "topic": "8. Public Sector Reforms",
+  "question": "New Public Management (NPM) as a reform approach advocates for:",
+  "options": {
+   "A": "Expanding bureaucracy and centralising all decision-making",
+   "B": "Eliminating all performance targets in the civil service",
+   "C": "Applying private sector management techniques to improve efficiency in public administration",
+   "D": "Restricting access to government services to reduce operational costs"
+  },
+  "answer": "C",
+  "explanation": "New Public Management applies private sector management techniques to improve public sector efficiency."
+ },
+ {
+  "id": "BUA205-360",
+  "topic": "8. Public Sector Reforms",
+  "question": "Which of the following is a supporting condition necessary for public sector reforms to succeed?",
+  "options": {
+   "A": "Monopoly of reform agenda by the presidency",
+   "B": "Complete suppression of trade unions during reform implementation",
+   "C": "Isolation from international best practices and peer learning",
+   "D": "A politically neutral and capable civil service with reform capacity"
+  },
+  "answer": "D",
+  "explanation": "A capable, politically neutral civil service is a key supporting condition for reform."
+ },
+ {
+  "id": "BUA205-361",
+  "topic": "8. Public Sector Reforms",
+  "question": "An appropriate tool to measure the effectiveness of a public sector reform programme is:",
+  "options": {
+   "A": "Independently verified key performance indicators (KPIs), citizen satisfaction surveys, and audit reports",
+   "B": "The personal judgment of the Minister in charge",
+   "C": "The volume of legislation passed during the reform period",
+   "D": "Media sentiment analysis of government press releases"
+  },
+  "answer": "A",
+  "explanation": "Reform effectiveness is measured with independent KPIs, citizen satisfaction surveys and audits."
+ },
+ {
+  "id": "BUA205-362",
+  "topic": "8. Public Sector Reforms",
+  "question": "Nigeria's Integrated Payroll and Personnel Information System (IPPIS) is an example of:",
+  "options": {
+   "A": "A civic society initiative to improve education funding",
+   "B": "A public sector reform tool aimed at eliminating ghost workers and improving payroll transparency",
+   "C": "A private sector HR management platform",
+   "D": "An international debt management initiative by the World Bank"
+  },
+  "answer": "B",
+  "explanation": "IPPIS is a payroll reform designed to eliminate ghost workers and make payroll transparent."
+ },
+ {
+  "id": "BUA205-363",
+  "topic": "8. Public Sector Reforms",
+  "question": "Which reform model focuses on building collaborative networks of public, private, and civil society actors in service delivery?",
+  "options": {
+   "A": "Traditional/Weberian bureaucratic model",
+   "B": "Scientific management (Taylorism)",
+   "C": "New Public Governance (NPG) model",
+   "D": "Centralised command-and-control governance"
+  },
+  "answer": "C",
+  "explanation": "New Public Governance builds collaborative networks of public, private and civil society actors."
+ },
+ {
+  "id": "BUA205-364",
+  "topic": "8. Public Sector Reforms",
+  "question": "Reform initiation benefits from appointing a ______ responsible for day-to-day coordination and reporting.",
+  "options": {
+   "A": "Decentralized audit unit",
+   "B": "Temporary political taskforce",
+   "C": "Ceremonial oversight body",
+   "D": "Central reform secretariat"
+  },
+  "answer": "D",
+  "explanation": "A central reform secretariat handles day-to-day coordination and reporting, one of the early steps in initiating a reform."
+ },
+ {
+  "id": "BUA205-365",
+  "topic": "8. Public Sector Reforms",
+  "question": "Measuring reform influence on procedural predictability relies on ______",
+  "options": {
+   "A": "Predictability analysis",
+   "B": "Ethical standards review",
+   "C": "Regulatory alignment test",
+   "D": "Expenditure neutrality scan"
+  },
+  "answer": "A",
+  "explanation": "Reform effects are measured with matching analyses; procedural predictability is measured by predictability analysis."
+ },
+ {
+  "id": "BUA205-366",
+  "topic": "8. Public Sector Reforms",
+  "question": "Measuring reform effects on policy implementation consistency relies on ______",
+  "options": {
+   "A": "Fiscal discipline check",
+   "B": "Implementation consistency analysis",
+   "C": "Statutory authority verification",
+   "D": "Procedural ethics scan"
+  },
+  "answer": "B",
+  "explanation": "Implementation consistency is measured by implementation consistency analysis, one of the tools for assessing reform effects."
+ },
+ {
+  "id": "BUA205-367",
+  "topic": "8. Public Sector Reforms",
+  "question": "Regulatory reforms within the public sector focus on simplifying rules to reduce ______",
+  "options": {
+   "A": "Public sector employment levels",
+   "B": "Policy coordination mechanisms",
+   "C": "Administrative burden and compliance costs",
+   "D": "Democratic accountability"
+  },
+  "answer": "C",
+  "explanation": "Regulatory reforms simplify rules to cut administrative burden and compliance costs."
+ },
+ {
+  "id": "BUA205-368",
+  "topic": "8. Public Sector Reforms",
+  "question": "Tracking reform performance using dashboards is an example of ______",
+  "options": {
+   "A": "Fiscal expenditure audit",
+   "B": "Legislative oversight review",
+   "C": "Ethical risk profiling",
+   "D": "Management information systems"
+  },
+  "answer": "D",
+  "explanation": "Performance dashboards are a management information system for tracking reform progress."
+ },
+ {
+  "id": "BUA205-369",
+  "topic": "8. Public Sector Reforms",
+  "question": "Public sector reforms that institutionalize outcome reporting aim to present ______",
+  "options": {
+   "A": "Achieved results against targets",
+   "B": "Administrative secrecy",
+   "C": "Activities only",
+   "D": "Informal narratives"
+  },
+  "answer": "A",
+  "explanation": "Outcome reporting presents results achieved against targets, not just a list of activities."
+ },
+ {
+  "id": "BUA205-370",
+  "topic": "8. Public Sector Reforms",
+  "question": "Successful reforms emphasise ______ management to align staff performance with reform goals.",
+  "options": {
+   "A": "Personnel",
+   "B": "Performance",
+   "C": "Conflict",
+   "D": "Crisis"
+  },
+  "answer": "B",
+  "explanation": "Successful reforms use performance management to align staff performance with reform goals."
+ },
+ {
+  "id": "BUA205-371",
+  "topic": "8. Public Sector Reforms",
+  "question": "Measuring reform influence on decision transparency relies on ______",
+  "options": {
+   "A": "Regulatory alignment test",
+   "B": "Institutional autonomy review",
+   "C": "Decision transparency analysis",
+   "D": "Expenditure containment scan"
+  },
+  "answer": "C",
+  "explanation": "Decision transparency is measured by decision transparency analysis."
+ },
+ {
+  "id": "BUA205-372",
+  "topic": "8. Public Sector Reforms",
+  "question": "Strengthening asset management systems under public sector reforms improves ______",
+  "options": {
+   "A": "Informal asset use",
+   "B": "Discretionary control",
+   "C": "Political influence",
+   "D": "Tracking and utilization of public assets"
+  },
+  "answer": "D",
+  "explanation": "Asset management reforms improve the tracking and use of public assets."
+ },
+ {
+  "id": "BUA205-373",
+  "topic": "8. Public Sector Reforms",
+  "question": "The establishment of service delivery benchmarks under public sector reforms enables ______",
+  "options": {
+   "A": "Objective assessment of performance",
+   "B": "Administrative secrecy",
+   "C": "Informal service variation",
+   "D": "Political influence over agencies"
+  },
+  "answer": "A",
+  "explanation": "Service delivery benchmarks give objective standards against which performance can be assessed."
+ },
+ {
+  "id": "BUA205-374",
+  "topic": "8. Public Sector Reforms",
+  "question": "Public sector reforms that integrate climate considerations aim to support ______",
+  "options": {
+   "A": "Political symbolism",
+   "B": "Sustainability and resilience",
+   "C": "Administrative secrecy",
+   "D": "Short-term budgeting"
+  },
+  "answer": "B",
+  "explanation": "Climate-related reforms aim to build sustainability and resilience."
+ },
+ {
+  "id": "BUA205-375",
+  "topic": "8. Public Sector Reforms",
+  "question": "Measuring reform impact on inter-agency coordination uses ______",
+  "options": {
+   "A": "Statutory jurisdiction review",
+   "B": "Administrative redundancy test",
+   "C": "Coordination effectiveness analysis",
+   "D": "Fiscal distribution audit"
+  },
+  "answer": "C",
+  "explanation": "Inter-agency coordination is measured with coordination effectiveness analysis."
+ },
+ {
+  "id": "BUA205-376",
+  "topic": "8. Public Sector Reforms",
+  "question": "Reform effectiveness increases when implementation timelines are ______",
+  "options": {
+   "A": "Undefined",
+   "B": "Arbitrary",
+   "C": "Unrealistic",
+   "D": "Realistic"
+  },
+  "answer": "D",
+  "explanation": "Reforms work better when implementation timelines are realistic."
+ },
+ {
+  "id": "BUA205-377",
+  "topic": "8. Public Sector Reforms",
+  "question": "Institutional reforms aim to:",
+  "options": {
+   "A": "Improve organizational performance",
+   "B": "Weaken governance structures",
+   "C": "Reduce accountability",
+   "D": "Increase corruption"
+  },
+  "answer": "A",
+  "explanation": "Institutional reforms aim to improve organisational performance."
+ }
+]

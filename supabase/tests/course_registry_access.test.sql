@@ -248,19 +248,19 @@ set local request.jwt.claims =
 
 select is(
   (select count(*)::int from public.courses),
-  99,
-  'authenticated students can read all ninety-nine repository content identities'
+  101,
+  'authenticated students can read all one hundred and one repository content identities'
 );
 
 select is(
   (select count(*)::int from public.institutional_courses),
-  178,
+  179,
   'authenticated students can read the institutional catalogue'
 );
 
 select is(
   (select count(*)::int from public.course_applicability),
-  295,
+  297,
   'authenticated students can read institutional applicability'
 );
 

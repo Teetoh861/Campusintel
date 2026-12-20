@@ -44,7 +44,10 @@ function passages(payload) {
 
 /** The same final published state used by the managed-content parity tests. */
 function publishedTopics() {
-  const { plans: banks, copies, later, guides, guideCopies, laterGuides, after } = contentLayers()
+  const layers = contentLayers()
+  const { plans: banks, copies, later, guides, guideCopies, laterGuides } = layers
+  // After every layer: the 8 Dec handoff, then part A of the rest of the 13 Dec update (its revised topics and LAG-PRM109's copy).
+  const after = require('../managed-content/update-13dec-a.cjs').publishedAfterAll(layers)
   const catalogue = loadSource().courses
   return after.courses.flatMap(course => {
     const repository = catalogue.find(row => row.contentKey === course.contentKey)

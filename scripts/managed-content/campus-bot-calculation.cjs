@@ -6,7 +6,8 @@
 // (owner, 1 Dec 2026), runs 40 minutes as ACS207 does and becomes one the same way, in a migration of its own after the bank
 // copy that creates its course (20261201110000). ACC-CM301 and ACC-CM307 (the owner's update of 13 Dec 2026), whose banks
 // have calculation questions, run 40 minutes and become ones the same way, in one migration after both banks that create
-// their courses (20261215110400, 20261215110700); EHR303 runs 30 minutes.
+// their courses (20261215110400, 20261215110700); EHR303 runs 30 minutes. Part A of the rest of that update flags ACC-CM303
+// and LAG-PRM109, LAG-BUA111's copy, the same way, each after the bank that creates its course (update-13dec-a-config.cjs).
 const path = require('node:path')
 
 const ROOT = path.resolve(__dirname, '../..')
@@ -46,6 +47,7 @@ const LAYERS = [
       '-- public.admin_set_campus_bot_course makes a course one: the flag, and no explanation kept that was never checked.',
       "-- EHR303's exam runs 30 minutes. The team can change the flag afterwards with `campus-bot-course`."],
     lead: "ACC-CM301 and ACC-CM307, the 13 Dec update's 40-minute courses," },
+  ...require('./update-13dec-a-config.cjs').CALCULATIONS,
 ]
 
 /** The words for a layer of one course or of several. */

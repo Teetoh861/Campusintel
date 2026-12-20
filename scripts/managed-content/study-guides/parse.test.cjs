@@ -1,4 +1,4 @@
-// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 82, 874 topics) parses, and the parse
+// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 86, 923 topics) parses, and the parse
 // loses nothing: written back out, it equals the source line for line. HTML, links and images are refused.
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
@@ -12,8 +12,8 @@ const courses = fs.readdirSync(SOURCE).sort()
 const topicFiles = code => fs.readdirSync(path.join(SOURCE, code)).filter(name => /^T[1-9]\d*\.md$/.test(name))
   .sort((a, b) => Number(a.slice(1, -3)) - Number(b.slice(1, -3)))
 
-test('all 82 guides and their 874 topics parse, and each written back equals its source', () => {
-  assert.equal(courses.length, 82)
+test('all 86 guides and their 923 topics parse, and each written back equals its source', () => {
+  assert.equal(courses.length, 86)
   let topics = 0, lessons = 0
   for (const code of courses) {
     const coverSource = fs.readFileSync(path.join(SOURCE, code, 'T0.md'), 'utf8')
@@ -23,7 +23,8 @@ test('all 82 guides and their 874 topics parse, and each written back equals its
       const source = fs.readFileSync(path.join(SOURCE, code, name), 'utf8')
       const topic = parseTopic(source, `${code}/${name}`)
       assert.equal(topic.number, index + 1, `${code}/${name}: topics are numbered in order`)
-      assert.equal(topic.theory.nudge, topic.number, `${code}/${name}: its practice link is its own topic`)
+      // GST102's topics have no theory question, and no practice link since its approved layout fix (13 Dec 2026, part A).
+      assert.equal(topic.theory?.nudge, code === 'GST102' ? undefined : topic.number, `${code}/${name}: its practice link is its own topic`)
       assert.deepEqual(normalizedWritten(topicToMarkdown(topic)), normalizedSource(source), `${code}/${name}`)
       topics++
       lessons += topic.lessons.length
@@ -32,10 +33,11 @@ test('all 82 guides and their 874 topics parse, and each written back equals its
   // 30 Nov 2026: FIN 101's 8 topics in place of its 7 (36 lessons either way), and ECO 201's 12 (51 lessons); then the final
   // pack's new guides, BUA 313's 10 topics (40 lessons), LAG-EHR 215's 13 (65), ECO 203's 11 (49) and LAG-BUA 221's 8 (41).
   // Her changed topics keep their lessons (612 either way).
-  assert.equal(topics, 874)
-  assert.equal(lessons, 4204, '1,000 and Ready Materials batch 2\'s 316, then batch 3\'s 1,206, the updated guides\' one more and INS305\'s 60; '
+  assert.equal(topics, 923)
+  assert.equal(lessons, 4456, '1,000 and Ready Materials batch 2\'s 316, then batch 3\'s 1,206, the updated guides\' one more and INS305\'s 60; '
     + 'then batches 5 and 6\'s 1,212, BUA 323\'s new guide in place of its first guide\'s 19; then ECO 201\'s 51; then the final pack\'s 195 and the 2 Dec INS-CM201 revision\'s seven additional lessons; '
-    + 'then the 10 Dec LAG-FIN343 update\'s five new lessons')
+    + 'then the 10 Dec LAG-FIN343 update\'s five new lessons; '
+    + 'then the first guides of part A of the rest of the 13 Dec update, GST102\'s 54 and ACC-CM303\'s 52')
 })
 
 test('the parse keeps the guide structure: lessons, folded detail, tables, nested lists, the theory question', () => {
@@ -86,7 +88,7 @@ test('an unmatched ** stops the build and names its place', () => {
     assert.throws(() => parseInline(source, 'ABC101/T1.md line 7'), { message: 'ABC101/T1.md line 7: unbalanced bold' }, source)
   }
   // In a guide, the place is the file, the lesson and the line within it.
-  const topic = fs.readFileSync(path.join(SOURCE, 'GST111', 'T14.md'), 'utf8')
+  const topic = fs.readFileSync(path.join(__dirname, 'superseded-2026-12-08', 'GST111', 'T14.md'), 'utf8')
   assert.ok(topic.includes('**asterisk (*)**'))
   assert.throws(() => parseTopic(topic.replace('**asterisk (*)**', '**asterisk (*)'), 'GST111/T14.md'),
     { message: /^GST111\/T14\.md "Lesson 14\.3: Search techniques" must know line \d+: unbalanced bold$/ })
@@ -97,7 +99,7 @@ test('an unmatched ** stops the build and names its place', () => {
 })
 
 test('GST 111 topic 14 keeps its asterisks: the truncation sign and the bracketed search', () => {
-  const topic = parseTopic(fs.readFileSync(path.join(SOURCE, 'GST111', 'T14.md'), 'utf8'), 'GST111/T14.md')
+  const topic = parseTopic(fs.readFileSync(path.join(__dirname, 'superseded-2026-12-08', 'GST111', 'T14.md'), 'utf8'), 'GST111/T14.md')
   const items = topic.lessons.flatMap(lesson => [...lesson.mustKnow, ...(lesson.explainMore ?? [])])
     .filter(block => block.type === 'list').flatMap(list => list.items.map(item => item.text))
   const starting = label => items.find(spans => spans[0].text === label && spans[0].bold)
@@ -176,7 +178,7 @@ test('a bracketed factor times a bracketed whole number is algebra, not a link; 
 })
 
 test('a topic out of shape is refused', () => {
-  const topic = fs.readFileSync(path.join(SOURCE, 'GST111', 'T1.md'), 'utf8')
+  const topic = fs.readFileSync(path.join(__dirname, 'superseded-2026-12-08', 'GST111', 'T1.md'), 'utf8')
   assert.throws(() => parseTopic(topic.replace('[[NUDGE:1]]', '[[NUDGE:2]]'), 't'), /practice link/)
   assert.throws(() => parseTopic(topic.replace('**Question:** ', ''), 't'), /Question/)
   assert.throws(() => parseTopic(topic.replace('### One-minute recap', '### Summary'), 't'), /unexpected section/)
@@ -185,7 +187,7 @@ test('a topic out of shape is refused', () => {
 })
 
 test('a topic with no theory question parses, and one that has it is still checked', () => {
-  const topic = fs.readFileSync(path.join(SOURCE, 'GST111', 'T1.md'), 'utf8')
+  const topic = fs.readFileSync(path.join(__dirname, 'superseded-2026-12-08', 'GST111', 'T1.md'), 'utf8')
   const withTheory = parseTopic(topic, 't')
   // The owner content rule (owner-rule.cjs): a guide may leave its theory questions out.
   const without = topic.slice(0, topic.indexOf('### Theory practice')).replace(/\n+$/, '\n')
@@ -239,7 +241,7 @@ test('a code span reads as plain text with the same characters, and nothing insi
 })
 
 test('a note after "Must know" is its first line, and a table or code block indented under a list item belongs to it', () => {
-  const topic = fs.readFileSync(path.join(SOURCE, 'GST111', 'T1.md'), 'utf8')
+  const topic = fs.readFileSync(path.join(__dirname, 'superseded-2026-12-08', 'GST111', 'T1.md'), 'utf8')
   const noted = topic.replace('**Must know**', '**Must know** (each status is dated; statuses change)')
   const parsed = parseTopic(noted, 't')
   assert.deepEqual(parsed.lessons[0].mustKnow[0], { type: 'paragraph', text: [{ text: '(each status is dated; statuses change)' }] })
@@ -268,7 +270,7 @@ test('the old and new law section of a home page is read, kept out of the overvi
   assert.equal(cover.lawChanges[1].type, 'table')
   assert.equal(cover.lawChanges[1].rows.length, 12)
   assert.deepEqual(normalizedWritten(coverToMarkdown(cover)), normalizedSource(source))
-  assert.equal('lawChanges' in parseCover(fs.readFileSync(path.join(SOURCE, 'GST111', 'T0.md'), 'utf8'), 't'), false)
+  assert.equal('lawChanges' in parseCover(fs.readFileSync(path.join(__dirname, 'superseded-2026-12-08', 'GST111', 'T0.md'), 'utf8'), 't'), false)
   assert.throws(() => parseCover(source.replace('## Old law and new law at a glance', '## Something else'), 't'), /four sections/)
 })
 
@@ -292,7 +294,7 @@ test('a starred symbol (β*, A*, L*) is text inside bold, and an italic phrase e
 
 test('"**Must know.**" with a note is read as "**Must know**" with the note as its first line', () => {
   // LAG-FIN 343 (29 Nov 2026): "**Must know.** With deviations from means (...):" opens lesson 7.2.
-  const topic = fs.readFileSync(path.join(SOURCE, 'GST111', 'T1.md'), 'utf8')
+  const topic = fs.readFileSync(path.join(__dirname, 'superseded-2026-12-08', 'GST111', 'T1.md'), 'utf8')
   const noted = topic.replace('**Must know**', '**Must know.** With deviations from means:')
   const parsed = parseTopic(noted, 't')
   assert.deepEqual(parsed.lessons[0].mustKnow[0], { type: 'paragraph', text: [{ text: 'With deviations from means:' }] })

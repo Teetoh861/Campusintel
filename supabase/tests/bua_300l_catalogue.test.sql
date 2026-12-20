@@ -20,10 +20,9 @@ select is(
     'BUA313=Innovation Management',
     'BUA319=E-Commerce',
     'BUA321=Business Start-Up',
-    'BUA323=Supply Chain Management',
-    'BUS254=Principles of Marketing'
+    'BUA323=Supply Chain Management'
   ]::text[],
-  'exactly eight BUA 300L First Semester code/title pairs match the updated catalog'
+  'exactly seven BUA 300L First Semester code/title pairs match the updated catalog: BUS254 came off it in part A of the 13 Dec update'
 );
 
 select is(
@@ -67,8 +66,8 @@ select is(
   (select count(*)::int from public.course_applicability a
    join public.institutional_courses c on c.id = a.institutional_course_id
    where c.course_code in ('BUA303', 'BUA305', 'BUA313', 'BUS254', 'BUA310')),
-  5,
-  'each new identity applies only to the approved BUA 300L First Semester offering'
+  4,
+  'each new identity applies only to the approved BUA 300L First Semester offering, and BUS254 to none since part A of the 13 Dec update'
 );
 
 select is(

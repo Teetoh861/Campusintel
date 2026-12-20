@@ -4,6 +4,40 @@
 -- the course exactly as it was, and the guide applies again.
 begin;
 select no_plan();
+select is(private.acc_cm303_13dec_theory('rollback'), 'rolled-back', 'part A of the 13 Dec update: ACC-CM303 theory (20261218101700) rolled back for this earlier-layer test');
+select is(private.bua205_13dec_theory('rollback'), 'rolled-back', 'part A of the 13 Dec update: BUA205 theory (20261218101600) rolled back for this earlier-layer test');
+select is(private.bua201_13dec_theory('rollback'), 'rolled-back', 'part A of the 13 Dec update: BUA201 theory (20261218101500) rolled back for this earlier-layer test');
+select is(private.lag_fin343_13dec_theory('rollback'), 'rolled-back', 'part A of the 13 Dec update: LAG-FIN343 theory (20261218101400) rolled back for this earlier-layer test');
+select is(private.lag_fin343_13dec_guide('rollback'), 'rolled-back', 'part A of the 13 Dec update: LAG-FIN343 guide (20261218101300) rolled back for this earlier-layer test');
+select is(private.lag_bua111_13dec_guide('rollback'), 'rolled-back', 'part A of the 13 Dec update: LAG-BUA111 guide (20261218101200) rolled back for this earlier-layer test');
+select is(private.official_bank_lag_fin343_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the LAG-FIN343 bank revision (20261218100800) rolled back for this earlier-layer test');
+select is(private.official_bank_lag_bua111_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the LAG-BUA111 bank revision (20261218100700) rolled back for this earlier-layer test');
+select is(private.official_bank_bua205_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the BUA205 bank revision (20261218100600) rolled back for this earlier-layer test');
+select is(private.official_bank_bua201_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the BUA201 bank revision (20261218100500) rolled back for this earlier-layer test');
+select is(private.official_bank_lag_bua221_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the LAG-BUA221 bank revision (20261218100400) rolled back for this earlier-layer test');
+select is(private.official_bank_bua203_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the BUA203 bank revision (20261218100300) rolled back for this earlier-layer test');
+select is(private.official_bank_lag_acs209_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the LAG-ACS209 bank revision (20261218100200) rolled back for this earlier-layer test');
+select is(private.official_bank_acc_cm201_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the ACC-CM201 bank revision (20261218100100) rolled back for this earlier-layer test');
+-- BEGIN handoff-8dec rollback
+select is(private.handoff_8dec_acs317_guide('rollback'), 'rolled-back', 'ACS317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_gst111_guide('rollback'), 'rolled-back', 'GST111: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_lag_acs317_guide('rollback'), 'rolled-back', 'LAG-ACS317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_lag_fin321_guide('rollback'), 'rolled-back', 'LAG-FIN321: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm317_guide('rollback'), 'rolled-back', 'FIN-CM317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm315_guide('rollback'), 'rolled-back', 'FIN-CM315: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm305_guide('rollback'), 'rolled-back', 'FIN-CM305: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.study_guide('study_guide_gst212', 'rollback'), 'rolled-back', 'GST212: first 8 Dec guide rolled back for this earlier-layer test');
+select is(private.study_guide('study_guide_gst112', 'rollback'), 'rolled-back', 'GST112: first 8 Dec guide rolled back for this earlier-layer test');
+select is(private.official_bank_acs317_revision('rollback'), 'unchanged', 'ACS317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst212('rollback'), 'rolled-back', 'GST212: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst112('rollback'), 'rolled-back', 'GST112: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst111_revision('rollback'), 'rolled-back', 'GST111: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_lag_acs317_revision('rollback'), 'unchanged', 'LAG-ACS317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_lag_fin321_revision('rollback'), 'unchanged', 'LAG-FIN321: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm317_revision('rollback'), 'unchanged', 'FIN-CM317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm315_revision('rollback'), 'unchanged', 'FIN-CM315: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm305_revision('rollback'), 'unchanged', 'FIN-CM305: handoff bank rolled back for this earlier-layer test');
+-- END handoff-8dec rollback
 select is(private.new_courses_13dec_acc_cm307_theory('rollback'), 'rolled-back', 'ACC-CM307: 13 Dec theory rolled back for this test');
 select is(private.new_courses_13dec_acc_cm301_theory('rollback'), 'rolled-back', 'ACC-CM301: 13 Dec theory rolled back for this test');
 select is(private.new_courses_13dec_ehr303_theory('rollback'), 'rolled-back', 'EHR303: 13 Dec theory rolled back for this test');
@@ -118,7 +152,7 @@ select is((select array_agg(distinct created_by) from public.managed_content_ite
     where course_id = pg_temp.course() and kind in ('note', 'theory_question', 'model_answer')),
   array['00000000-0000-4000-8000-000000000045'::uuid], 'every guide item carries the guide import provenance');
 select is((select jsonb_build_array(published_revision, current_revision, approved_revision) from public.managed_content_items
-    where id = pg_temp.item('course-overview')), '[3,4,3]'::jsonb, 'the overview publishes revision three');
+    where id = pg_temp.item('course-overview')), '[3,5,3]'::jsonb, 'the overview publishes revision three');
 select is((select r.payload->'assessment' from public.managed_content_items i join public.managed_content_revisions r
     on r.item_id = i.id and r.revision = i.published_revision where i.id = pg_temp.item('course-overview')),
   '["The exam is objective (CBT). Questions test definitions, lists and counts, examples, symbols and the exact wording used in this course.", "Every topic is examinable."]'::jsonb,
@@ -141,9 +175,9 @@ select is(pg_temp.state(), (select state from applied), 'and changes nothing');
 
 savepoint edited_note;
 insert into public.managed_content_revisions (item_id, revision, payload, authored_by)
-  select id, 2, '{"title":"Operator draft","body":"Draft"}'::jsonb, '11111111-1111-4111-8111-111111111111'
+  select id, current_revision + 1, '{"title":"Operator draft","body":"Draft"}'::jsonb, '11111111-1111-4111-8111-111111111111'
   from public.managed_content_items where id = pg_temp.item('guide-topic:3');
-update public.managed_content_items set current_revision = 2, lock_version = lock_version + 1 where id = pg_temp.item('guide-topic:3');
+update public.managed_content_items set current_revision = current_revision + 1, lock_version = lock_version + 1 where id = pg_temp.item('guide-topic:3');
 create temporary table edited_note on commit drop as select pg_temp.state() state;
 select throws_ok($$select private.study_guide('study_guide_gst111', 'rollback')$$, 'P0001',
   'Study guide GST111: the published notes, theory or overview are not the ones this import published', 'an edited note is refused');
@@ -180,9 +214,9 @@ select is(private.study_guide('study_guide_gst111', 'rollback'), 'unchanged', 'a
 create temporary table rolled_back on commit drop as select pg_temp.state() state;
 savepoint edited_overview;
 insert into public.managed_content_revisions (item_id, revision, payload, authored_by)
-  select pg_temp.item('course-overview'), 5, '{"title":"Communication in English","body":"Edited"}'::jsonb,
+  select pg_temp.item('course-overview'), 6, '{"title":"Communication in English","body":"Edited"}'::jsonb,
     '11111111-1111-4111-8111-111111111111';
-update public.managed_content_items set current_revision = 5, approved_revision = 5, published_revision = 5,
+update public.managed_content_items set current_revision = 6, approved_revision = 6, published_revision = 6,
   lock_version = lock_version + 3 where id = pg_temp.item('course-overview');
 create temporary table edited_overview on commit drop as select pg_temp.state() state;
 select throws_ok($$select private.study_guide('study_guide_gst111', 'apply')$$, 'P0001',
@@ -223,7 +257,7 @@ select is(private.study_guide('study_guide_gst111', 'rollback'), 'rolled-back', 
 -- The copies and the two guide replacements of 30 Nov 2026 were rolled back at the start.
 select is(private.study_guide(guide, 'rollback'), 'rolled-back', format('and so does %s', guide))
   from private.study_guides where guide <> 'study_guide_gst111' and guide not in ('study_guide_bua203', 'study_guide_lag_bua221', 'study_guide_lag_bua210',
-    'study_guide_fin101_replacement', 'study_guide_fin_cm101_replacement') order by guide;
+    'study_guide_fin101_replacement', 'study_guide_fin_cm101_replacement', 'study_guide_gst112', 'study_guide_gst212') order by guide;
 select is(private.course_overview_revisions('rollback'), 'rolled-back', 'then the overview correction');
 select is((select jsonb_build_array(i.published_revision, r.authored_by) from public.managed_content_items i
     join public.managed_content_revisions r on r.item_id = i.id and r.revision = i.published_revision
@@ -232,8 +266,8 @@ select is((select jsonb_build_array(i.published_revision, r.authored_by) from pu
 select is(private.course_overview_revisions('apply'), 'applied', 'the correction applies again');
 select is(private.study_guide('study_guide_gst111', 'apply'), 'applied', 'and then the guide');
 select is((select jsonb_build_array(published_revision, current_revision, approved_revision) from public.managed_content_items
-    where id = pg_temp.item('course-overview')), '[3,4,3]'::jsonb, 'the overview publishes revision three again');
-select is((select count(*)::integer from public.managed_content_revisions where item_id = pg_temp.item('course-overview')), 4,
+    where id = pg_temp.item('course-overview')), '[3,5,3]'::jsonb, 'the overview publishes revision three again');
+select is((select count(*)::integer from public.managed_content_revisions where item_id = pg_temp.item('course-overview')), 5,
   'with no revision written twice');
 
 select ok(not has_function_privilege(r, 'private.study_guide(text, text)', 'execute'), format('%s cannot run the import', r))
