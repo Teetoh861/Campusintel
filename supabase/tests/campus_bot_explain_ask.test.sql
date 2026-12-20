@@ -22,6 +22,26 @@ select is(private.official_bank_lag_bua221_13dec_revision('rollback'), 'rolled-b
 select is(private.official_bank_bua203_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the BUA203 bank revision (20261218100300) rolled back for this earlier-layer test');
 select is(private.official_bank_lag_acs209_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the LAG-ACS209 bank revision (20261218100200) rolled back for this earlier-layer test');
 select is(private.official_bank_acc_cm201_13dec_revision('rollback'), 'rolled-back', 'part A of the 13 Dec update: the ACC-CM201 bank revision (20261218100100) rolled back for this earlier-layer test');
+-- BEGIN handoff-8dec rollback
+select is(private.handoff_8dec_acs317_guide('rollback'), 'rolled-back', 'ACS317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_gst111_guide('rollback'), 'rolled-back', 'GST111: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_lag_acs317_guide('rollback'), 'rolled-back', 'LAG-ACS317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_lag_fin321_guide('rollback'), 'rolled-back', 'LAG-FIN321: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm317_guide('rollback'), 'rolled-back', 'FIN-CM317: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm315_guide('rollback'), 'rolled-back', 'FIN-CM315: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.handoff_8dec_fin_cm305_guide('rollback'), 'rolled-back', 'FIN-CM305: 8 Dec guide rolled back for this earlier-layer test');
+select is(private.study_guide('study_guide_gst212', 'rollback'), 'rolled-back', 'GST212: first 8 Dec guide rolled back for this earlier-layer test');
+select is(private.study_guide('study_guide_gst112', 'rollback'), 'rolled-back', 'GST112: first 8 Dec guide rolled back for this earlier-layer test');
+select is(private.official_bank_acs317_revision('rollback'), 'unchanged', 'ACS317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst212('rollback'), 'rolled-back', 'GST212: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst112('rollback'), 'rolled-back', 'GST112: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_gst111_revision('rollback'), 'rolled-back', 'GST111: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_lag_acs317_revision('rollback'), 'unchanged', 'LAG-ACS317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_lag_fin321_revision('rollback'), 'unchanged', 'LAG-FIN321: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm317_revision('rollback'), 'unchanged', 'FIN-CM317: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm315_revision('rollback'), 'unchanged', 'FIN-CM315: handoff bank rolled back for this earlier-layer test');
+select is(private.official_bank_fin_cm305_revision('rollback'), 'unchanged', 'FIN-CM305: handoff bank rolled back for this earlier-layer test');
+-- END handoff-8dec rollback
 select is(private.lag_fin343_10dec_theory('rollback'), 'rolled-back', 'the LAG-FIN343 theory update of 10 Dec 2026 (20261210210200) rolled back for this test');
 select is(private.lag_fin343_10dec_guide('rollback'), 'rolled-back', 'the LAG-FIN343 guide update of 10 Dec 2026 (20261210210100) rolled back for this test');
 select is(private.official_bank_lag_fin343_10dec_revision('rollback'), 'rolled-back', 'the LAG-FIN343 bank revision of 10 Dec 2026 (20261210210000) rolled back for this test');
@@ -662,12 +682,13 @@ select is(pg_temp.o('locked'), '{"state":"locked"}'::jsonb,
   'a course the student no longer has: its answers are withheld, and so are their explanations');
 
 -- 11. Corrections and republished notes --------------------------------------------------------------------------------
-create temporary table corrected on commit drop as select q.item_id, q.content_revision as old_revision
+create temporary table corrected on commit drop as select q.item_id, q.content_revision as old_revision,
+  (select current_revision + 1 from public.managed_content_items i where i.id = q.item_id) as new_revision
   from public.quiz_attempt_questions q where q.attempt_id = pg_temp.a(2) and q.question_id = pg_temp.qn(2, 1);
 insert into public.managed_content_revisions (item_id, revision, payload, authored_by)
-  select r.item_id, r.revision + 1, r.payload || '{"explanation":"Corrected."}'::jsonb, r.authored_by
+  select r.item_id, c.new_revision, r.payload || '{"explanation":"Corrected."}'::jsonb, r.authored_by
   from public.managed_content_revisions r join corrected c on c.item_id = r.item_id and r.revision = c.old_revision;
-update public.managed_content_items i set current_revision = c.old_revision + 1, published_revision = c.old_revision + 1
+update public.managed_content_items i set current_revision = c.new_revision, published_revision = c.new_revision
   from corrected c where i.id = c.item_id;
 set local role service_role;
 insert into outcome values ('s2-other-topic', pg_temp.istart(2, 10, 'Speaking Skills I: Sounds of English'));
@@ -677,7 +698,7 @@ insert into outcome values ('corrected', pg_temp.explain(2, 11, pg_temp.qn(11, 1
 insert into outcome values ('old-attempt', pg_temp.explain(2, 2, pg_temp.qn(2, 1)));
 reset role;
 select is((select content_revision from public.quiz_attempt_questions where attempt_id = pg_temp.a(11)
-    and question_id = pg_temp.qn(11, 1)), (select old_revision + 1 from corrected), 'a new attempt shows the corrected question');
+    and question_id = pg_temp.qn(11, 1)), (select new_revision from corrected), 'a new attempt shows the corrected question');
 select is(pg_temp.o('corrected') ->> 'state', 'started', 'whose explanation is written afresh');
 select is(pg_temp.o('old-attempt') ->> 'state', 'saved', 'while an attempt that showed the old question keeps its own');
 create temporary table t1_state on commit drop as select i.published_revision as revision,

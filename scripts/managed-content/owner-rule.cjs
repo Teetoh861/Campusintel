@@ -248,7 +248,7 @@ function publishedWithCopies(after, bankCopies, guideCopies) {
  *  revision it publishes. */
 function publishedWithLater(after, laterBanks, laterGuides) {
   const guide = guidePublished(laterGuides)
-  assert.ok(guide.overviews.size === 0 && guide.retired.size === 0 && guide.courses.length === 0,
+  assert.ok(guide.overviews.size === laterGuides.filter(plan => plan.handoffFirst).length && guide.retired.size === 0 && guide.courses.length === 0,
     'a later guide creates its overview and retires nothing, on a course its bank created')
   const record = item => ({ itemId: item.itemId, courseId: item.courseId, kind: item.kind, questionId: item.questionId,
     sourceKey: item.sourceKey, parentItemId: item.parentItemId, revision: item.revision, payload: item.payload })
@@ -266,12 +266,14 @@ function publishedWithLater(after, laterBanks, laterGuides) {
     if (!bank && !items.length) return course
     // Or, after the final pack (30 Nov 2026), on a course this rule emptied (LAG-BUA221's on consumer-behaviour).
     const emptied = laterGuides.some(plan => plan.courseId === course.courseId && plan.onEmptied) && NOTES_RETIRED.includes(course.slug)
-    assert.ok(!items.length || created.includes(course) || ((course.created || emptied) && course.kinds.note.length === 0
+    const firstOnRetained = laterGuides.some(plan => plan.courseId === course.courseId && plan.handoffFirst)
+    assert.ok(!items.length || created.includes(course) || (firstOnRetained && course.kinds.note.length === 0) || ((course.created || emptied) && course.kinds.note.length === 0
       && course.kinds.course_overview.length === 0), `${course.slug}: a later guide is on a course a bank created, with no notes or overview`)
     const kinds = { ...course.kinds, ...(bank ? { cbt_question: publishedCbt(bank).sort(bySourceKey) } : {}) }
     for (const family of FAMILIES.filter(family => family !== 'cbt_question')) {
       kinds[family] = [...kinds[family].map(entry => relinked.has(entry.itemId)
-        ? { ...entry, revision: relinked.get(entry.itemId).revision, payload: relinked.get(entry.itemId).payload } : entry),
+        ? { ...entry, revision: relinked.get(entry.itemId).revision, payload: relinked.get(entry.itemId).payload }
+        : guide.overviews.has(entry.itemId) ? { ...entry, ...guide.overviews.get(entry.itemId) } : entry),
       ...items.filter(item => item.kind === family).map(record)].sort(bySourceKey)
     }
     return { ...course, kinds }
@@ -821,7 +823,7 @@ function ruleTestSql(plan, seedActor, rollbacks = [], pending = new Map()) {
     `  and course_id = any (array[${plan.groups.filter(row => row.kind === 'cbt_question').map(row => `'${row.courseId}'`).join(', ')}]::uuid[])), 0,`,
     `  'the ${PRACTICE_RETIRED.length} courses with no official bank publish no practice question');`)
   for (const row of revised) {
-    lines.push(`select is(pg_temp.pointers(${item(row)}), '[${row.revision}, ${row.revision}, ${row.revision}]'::jsonb,`,
+    lines.push(`select is(pg_temp.pointers(${item(row)}), '[${row.revision}, ${pending.get(row.itemId) ?? row.revision}, ${row.revision}]'::jsonb,`,
       `  ${sqlText(`${row.code}: the overview publishes revision ${row.revision}`)});`,
       `select is(pg_temp.payload(${item(row)}), ${sqlJson(row.after)},`,
       `  ${sqlText(`${row.code}: ${row.after.examFocus === undefined && row.before.examFocus !== undefined ? 'no Exam focus' : 'its text'}${
@@ -923,7 +925,7 @@ function ruleTestSql(plan, seedActor, rollbacks = [], pending = new Map()) {
       `  ${sqlText(`${row.slug}: its ${row.items.length} ${plural[row.kind]} are published again at the revision they had`)});`)
   }
   for (const row of revised) {
-    lines.push(`select is(pg_temp.pointers(${item(row)}), '[${row.beforeRevision}, ${row.revision}, ${row.beforeRevision}]'::jsonb,`,
+    lines.push(`select is(pg_temp.pointers(${item(row)}), '[${row.beforeRevision}, ${pending.get(row.itemId) ?? row.revision}, ${row.beforeRevision}]'::jsonb,`,
       `  ${sqlText(`${row.code}: the overview publishes revision ${row.beforeRevision} again, its revision ${row.revision} kept in the history`)});`,
       `select is(md5(pg_temp.payload(${item(row)})::text), '${jsonbMd5(row.before)}', ${sqlText(`${row.code}: with the text it had`)});`)
   }
@@ -970,7 +972,7 @@ function ruleTestSql(plan, seedActor, rollbacks = [], pending = new Map()) {
     `  and (i.course_id, i.kind) in (${plan.groups.map(row => `('${row.courseId}'::uuid, '${row.kind}')`).join(', ')})), 0,`,
     "  'nothing it withdraws is published');")
   for (const row of revised) {
-    lines.push(`select is(pg_temp.pointers(${item(row)}), '[${row.revision}, ${row.revision}, ${row.revision}]'::jsonb,`,
+    lines.push(`select is(pg_temp.pointers(${item(row)}), '[${row.revision}, ${pending.get(row.itemId) ?? row.revision}, ${row.revision}]'::jsonb,`,
       `  ${sqlText(`${row.code}: the overview publishes revision ${row.revision} again`)});`)
   }
   for (const row of withdrawn) {

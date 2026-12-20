@@ -46,7 +46,7 @@ const IMPORTS = [
   { code: 'ENT211', contentKey: 'entrepreneurship-innovation', batch: 'batch-1', migration: '20261106100300_official_bank_ent211.sql',
     expected: { published: 50, kept: 0, retired: 50, added: 620, bank: 620 } },
   // The remaining courses that already had published questions.
-  { code: 'GST111', contentKey: 'use-of-english', migration: '20261106110000_official_bank_gst111.sql',
+  { code: 'GST111', contentKey: 'use-of-english', batch: 'batch-1', migration: '20261106110000_official_bank_gst111.sql',
     expected: { published: 100, kept: 0, retired: 100, added: 650, bank: 650 } },
   { code: 'BUA202', contentKey: 'principles-business-administration-2', migration: '20261106110100_official_bank_bua202.sql',
     expected: { published: 385, kept: 5, retired: 380, added: 694, bank: 699 } },
@@ -428,6 +428,9 @@ const IMPORTS = [
     migration: require('../new-courses-13dec-config.cjs').migrationFor(course, 'bank'),
     expected: { published: 0, kept: 0, retired: 0, added: course.questions, bank: course.questions },
   })),
+  // Her 8 Dec handoff: the Finance 300L banks in official-outline order, GST111's merged bank and the first GST112 and GST212
+  // banks (handoff-8dec-config.cjs).
+  ...require('../handoff-8dec-config.cjs').bankImports,
   // Part A of the rest of her 13 Dec update: six banks gain only her new questions (and BUA203 follows LAG-ACS209), her
   // LAG-FIN343 file of 13 Dec rewords one explanation, and ACC-CM303's first bank (update-13dec-a-config.cjs).
   ...require('../update-13dec-a-config.cjs').bankImports(),

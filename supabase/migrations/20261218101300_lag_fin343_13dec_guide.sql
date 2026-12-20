@@ -160,9 +160,9 @@ language sql stable security invoker set search_path = '' as $state$
     when i.published_revision = b.base and i.approved_revision = b.base and (i.current_revision = b.base
       or (i.current_revision = b.base + 1 and r2.authored_by = p_actor and r2.payload = p_item->'after')
       or (i.current_revision > b.base + 1 and r2.authored_by = p_actor and r2.payload = p_item->'after'
-        and rc.authored_by in ('00000000-0000-4000-8000-000000000053', '00000000-0000-4000-8000-000000000055', '00000000-0000-4000-8000-000000000059', '00000000-0000-4000-8000-000000000071'))) then 'before'
+        and rc.authored_by in ('00000000-0000-4000-8000-000000000053', '00000000-0000-4000-8000-000000000055', '00000000-0000-4000-8000-000000000059', '00000000-0000-4000-8000-000000000062', '00000000-0000-4000-8000-000000000071'))) then 'before'
     when i.published_revision = b.base + 1 and i.approved_revision = b.base + 1 and (i.current_revision = b.base + 1
-      or (i.current_revision > b.base + 1 and rc.authored_by in ('00000000-0000-4000-8000-000000000053', '00000000-0000-4000-8000-000000000055', '00000000-0000-4000-8000-000000000059', '00000000-0000-4000-8000-000000000071')))
+      or (i.current_revision > b.base + 1 and rc.authored_by in ('00000000-0000-4000-8000-000000000053', '00000000-0000-4000-8000-000000000055', '00000000-0000-4000-8000-000000000059', '00000000-0000-4000-8000-000000000062', '00000000-0000-4000-8000-000000000071')))
       and r2.authored_by = p_actor and r2.payload = p_item->'after' then 'after'
     else 'other' end
   from (select (p_item->>'base')::integer base) b

@@ -63,25 +63,26 @@ export function GuideTopicBody({ topic, links = {}, level = 2 }: {
   topic: GuideTopicPayload; links?: GuideLinks; level?: 2 | 4
 }): ReactElement {
   const Heading = level === 2 ? 'h2' : 'h4'
+  const sectioned = topic.format === 'sections'
   return <div className="student-guide">
     <div className="student-guide-know">
-      <p className="student-detail-kicker">What you must know</p>
-      <p className="student-guide-p"><GuideText spans={topic.mustKnow} /></p>
+      <p className="student-detail-kicker">{sectioned ? 'Must know' : 'What you must know'}</p>
+      {!sectioned && <p className="student-guide-p"><GuideText spans={topic.mustKnow} /></p>}
       {topic.introMore && <GuideBlocks blocks={topic.introMore} />}
     </div>
     {/* Each lesson is a place to link to (#lesson-5-3), as a Campus Bot reply's source line does. */}
     {topic.lessons.map(lesson => <section key={lesson.number} id={lessonAnchor(lesson.number)}
-      className="student-guide-lesson student-anchor" aria-label={`Lesson ${lesson.number}: ${lesson.title}`}>
-      <Heading className="student-guide-heading">Lesson {lesson.number}: {lesson.title}</Heading>
-      <p className="student-detail-kicker">Must know</p>
+      className="student-guide-lesson student-anchor" aria-label={sectioned ? lesson.title : `Lesson ${lesson.number}: ${lesson.title}`}>
+      <Heading className="student-guide-heading">{sectioned ? lesson.title : `Lesson ${lesson.number}: ${lesson.title}`}</Heading>
+      {!sectioned && <p className="student-detail-kicker">Must know</p>}
       <GuideBlocks blocks={lesson.mustKnow} />
       {lesson.explainMore && <details className="student-guide-more">
         <summary className="student-focus-control">Explain more</summary>
         <div className="student-guide-more-body"><GuideBlocks blocks={lesson.explainMore} /></div>
       </details>}
     </section>)}
-    <section className="student-guide-lesson" aria-label="One-minute recap">
-      <Heading className="student-guide-heading">One-minute recap</Heading>
+    <section className="student-guide-lesson" aria-label={topic.recapTitle ?? 'One-minute recap'}>
+      <Heading className="student-guide-heading">{topic.recapTitle ?? 'One-minute recap'}</Heading>
       <GuideBlocks blocks={topic.recap} />
     </section>
     {topic.theory && links.theoryHref && <section className="student-guide-lesson" aria-label="Theory question">

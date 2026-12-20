@@ -77,9 +77,9 @@ export const PUBLISHED_STUDY: Readonly<Record<string, { readonly notes: number; 
   "monetary-fiscal-policies": { notes: 14, cbt: 165, theory: 39 },
   "motor-insurance": { notes: 13, cbt: 144, theory: 33 },
   "nigeria-legal-system-1": { notes: 11, cbt: 145, theory: 33 },
-  "nigerian-peoples-and-culture": { notes: 0, cbt: 0, theory: 0 },
+  "nigerian-peoples-and-culture": { notes: 15, cbt: 163, theory: 0 },
   "operations-management": { notes: 9, cbt: 136, theory: 0 },
-  "philosophy-logic-human-existence": { notes: 0, cbt: 0, theory: 0 },
+  "philosophy-logic-human-existence": { notes: 15, cbt: 144, theory: 0 },
   "philosophy-logic-science": { notes: 7, cbt: 55, theory: 0 },
   "principles-business-administration": { notes: 10, cbt: 859, theory: 20 },
   "principles-business-administration-2": { notes: 0, cbt: 699, theory: 0 },
@@ -101,5 +101,5 @@ export const PUBLISHED_STUDY: Readonly<Record<string, { readonly notes: number; 
   "structure-nigerian-economy": { notes: 13, cbt: 112, theory: 40 },
   "supply-chain-management": { notes: 13, cbt: 150, theory: 39 },
   "trade-unions-employers-associations": { notes: 11, cbt: 132, theory: 33 },
-  "use-of-english": { notes: 15, cbt: 650, theory: 0 },
+  "use-of-english": { notes: 14, cbt: 1025, theory: 0 },
 }

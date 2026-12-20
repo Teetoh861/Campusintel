@@ -231,7 +231,7 @@ begin
     if v_item.created_by is distinct from v_actor or v_item.course_id is distinct from v_course or
        v_item.kind is distinct from v_row->>'kind' or v_item.source_key is distinct from v_row->>'sourceKey' or
        (v_item.current_revision <> 1 and not exists (select 1 from public.managed_content_revisions g
-         where g.item_id = v_item.id and g.revision = v_item.current_revision and g.authored_by in ('00000000-0000-4000-8000-000000000047', '00000000-0000-4000-8000-000000000048', '00000000-0000-4000-8000-000000000049', '00000000-0000-4000-8000-000000000050', '00000000-0000-4000-8000-000000000051', '00000000-0000-4000-8000-000000000053', '00000000-0000-4000-8000-000000000055', '00000000-0000-4000-8000-000000000057', '00000000-0000-4000-8000-000000000059', '00000000-0000-4000-8000-000000000071')))
+         where g.item_id = v_item.id and g.revision = v_item.current_revision and g.authored_by in ('00000000-0000-4000-8000-000000000047', '00000000-0000-4000-8000-000000000048', '00000000-0000-4000-8000-000000000049', '00000000-0000-4000-8000-000000000050', '00000000-0000-4000-8000-000000000051', '00000000-0000-4000-8000-000000000053', '00000000-0000-4000-8000-000000000055', '00000000-0000-4000-8000-000000000057', '00000000-0000-4000-8000-000000000059', '00000000-0000-4000-8000-000000000062', '00000000-0000-4000-8000-000000000071')))
        or v_item.approved_revision is distinct from 1 or
        v_payload is distinct from v_row->'payload' then
       return 'other';
@@ -254,14 +254,14 @@ begin
            and c.authored_by = v_actor and c.payload = p_doc->'overview'->'after')
          and not (v_item.approved_revision = v_item.published_revision and exists (select 1
           from public.managed_content_revisions g where g.item_id = v_item.id and g.revision = v_item.current_revision
-          and g.authored_by = '00000000-0000-4000-8000-000000000046'))) then
+          and g.authored_by in ('00000000-0000-4000-8000-000000000046', '00000000-0000-4000-8000-000000000062')))) then
       return 'other';
     end if;
     if v_payload = p_doc->'overview'->'before' then v_overview := 'before';
     elsif v_payload = p_doc->'overview'->'after' and v_author = v_actor and (v_item.current_revision = v_item.published_revision
       or (v_item.approved_revision = v_item.published_revision and exists (select 1
           from public.managed_content_revisions g where g.item_id = v_item.id and g.revision = v_item.current_revision
-          and g.authored_by = '00000000-0000-4000-8000-000000000046')))
+          and g.authored_by in ('00000000-0000-4000-8000-000000000046', '00000000-0000-4000-8000-000000000062'))))
       then v_overview := 'after';
     else return 'other';
     end if;

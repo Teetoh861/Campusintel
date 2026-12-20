@@ -227,6 +227,17 @@ export function OverviewSection({ overview }: { overview: ManagedOverview; numbe
   const outcomes = overview.outcomes ?? [], assessment = overview.assessment ?? []
   return <StudySection id="overview">
     {overview.body.trim() && <p className="student-detail-prose student-reading">{overview.body}</p>}
+    {overview.outlineMap && <details className="student-guide-more">
+      <summary className="student-focus-control">{overview.outlineMap.title}</summary>
+      <div className="student-guide-more-body">
+        <p className="student-detail-prose">{overview.outlineMap.intro}</p>
+        <div className="student-guide-table" role="region" aria-label={overview.outlineMap.title} tabIndex={0}>
+          <table><thead><tr>{overview.outlineMap.headers.map(header => <th scope="col" key={header}>{header}</th>)}</tr></thead>
+            <tbody>{overview.outlineMap.rows.map((row, index) => <tr key={index}><td>{row.official}</td><td>{row.topics}</td></tr>)}</tbody>
+          </table>
+        </div>
+      </div>
+    </details>}
     {outcomes.length > 0 && <div className="student-detail-group">
       <h3>Course outcomes</h3>
       <ol className="student-detail-numbered student-surface">

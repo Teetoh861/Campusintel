@@ -80,7 +80,7 @@ function ownerSourceFailures(state, bankPlans, guides, courses, theory = null, t
       if (guide?.overview) {
         // The guide's own lines: its examinable line (or the line used in its place) and the rest of how it is assessed.
         const after = guide.overview.after
-        const lines = guide.overview.create ? [after.body, ...after.assessment] : after.assessment
+        const lines = guide.overview.create || guide.handoffFirst ? [after.body, ...after.assessment] : after.assessment
         const body = record.payload.body
         // An updated guide (study-guides/updates.cjs) publishes the line its update chose (guide-updates.cjs overviewText).
         const designated = guide.overviewText ?? OVERVIEW_TEXT[guide.code]
@@ -89,7 +89,11 @@ function ownerSourceFailures(state, bankPlans, guides, courses, theory = null, t
           const sourced = key === 'body' ? text && lines.includes(body)
             : key === 'outcomes' ? same(record.payload.outcomes, after.outcomes)
               : key === 'assessment' ? same(record.payload.assessment, lines.filter(line => line !== body))
-                : key === 'examFocus' ? (() => {
+                : key === 'outlineMap' ? (() => {
+                  const sourceCode = require('./handoff-8dec-config.cjs').COPIES.find(c => c.code === guide.code)?.copyOf ?? guide.code
+                  const expected = require('./handoff-8dec-guides.cjs').overviewPayload(sourceCode, readGuide(sourceCode, 'current').cover, after.title).outlineMap
+                  return !!expected && same(record.payload.outlineMap, expected)
+                })() : key === 'examFocus' ? (() => {
                   // Inherited overview fields are not evidence. Read the owner's parsed cover section itself.
                   const expected = coverExamFocus(readGuide(guide.code, 'current').cover)
                   return expected.length > 0 && same(record.payload.examFocus, expected)

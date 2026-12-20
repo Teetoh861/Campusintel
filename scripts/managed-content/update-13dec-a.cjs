@@ -238,6 +238,23 @@ function publishedWithUpdate(before, plan) {
   return publishedWithTheory({ ...before, courses }, { courses: plan.allowed.courses })
 }
 
+/** What the site publishes after every layer, chained as generate.cjs chains it: the earlier layers, the 8 Dec handoff
+ *  (handoff-8dec.cjs), then this update. For the checks that read the final published state (chat-capacity.cjs,
+ *  owner-rule.test.cjs). */
+function publishedAfterAll(layers) {
+  const t = require('./theory-packs.cjs'), banks = [...layers.plans, ...layers.copies, ...layers.later]
+  const batch8 = require('./ins-cm201-2dec.cjs'), batch9 = require('./bua305-6dec.cjs'), batch10 = require('./lag-fin343-10dec.cjs')
+  const handoff = require('./handoff-8dec.cjs')
+  const theory = t.theoryPlan(banks)
+  let state = t.publishedWithTheory1Dec(t.publishedWithTheory(layers.after, theory), t.theory1DecPlan(banks, theory))
+  state = batch8.publishedWithReplacement(state, batch8.replacementPlan(layers, state))
+  state = batch9.publishedWithCorrection(state, batch9.correctionPlan(layers, state))
+  const update10 = batch10.updatePlan(layers, state)
+  state = require('./new-courses-13dec.cjs').publishedWithPacks(batch10.publishedWithUpdate(state, update10), banks)
+  state = handoff.publishedWithUpdate(state, handoff.updatePlan(layers, state))
+  return publishedWithUpdate(state, updatePlan(layers, state, update10))
+}
+
 /** The guides as the site publishes them after the update: the revised notes, LAG-BUA111's new home page and LAG-PRM109's
  *  guide copy. */
 function guidesWithUpdate(guides, plan) {
@@ -344,12 +361,21 @@ function historySql(layer, plan) {
   const { GUIDE_REPLACEMENT_ACTOR } = require('./study-guides/replacements.cjs')
   const { FINAL_PACK_GUIDE_ACTOR } = require('./study-guides/final-pack.cjs')
   const { PACK_1DEC_GUIDE_ACTOR } = require('./study-guides/pack-1dec.cjs')
+  // The 8 Dec handoff (20261217100000, handoff-8dec-sql.cjs) defines both guards before this update, with its own author
+  // among the later layers' and as one that leaves an overview revision pending. Defined again here, they keep it.
+  const { ACTOR: HANDOFF_ACTOR } = require('./handoff-8dec-config.cjs')
   if (layer === plan.lagBua111Guide) {
-    return b.studyGuideStateWithLater([b.REPLACEMENT_ACTOR, b.REVISION_ACTOR, GUIDE_UPDATE_ACTOR, GUIDE_REPLACEMENT_ACTOR,
-      FINAL_PACK_GUIDE_ACTOR, PACK_1DEC_GUIDE_ACTOR, batch8.GUIDE.actor, batch9.GUIDE.actor, batch10.GUIDE.actor, config.GUIDE_ACTOR])
+    const { laterPending } = require('./overview-revisions.cjs')
+    const { OWNER_RULE_ACTOR } = require('./owner-rule.cjs')
+    const state = b.studyGuideStateWithLater([b.REPLACEMENT_ACTOR, b.REVISION_ACTOR, GUIDE_UPDATE_ACTOR, GUIDE_REPLACEMENT_ACTOR,
+      FINAL_PACK_GUIDE_ACTOR, PACK_1DEC_GUIDE_ACTOR, batch8.GUIDE.actor, batch9.GUIDE.actor, batch10.GUIDE.actor, HANDOFF_ACTOR,
+      config.GUIDE_ACTOR])
+    const pending = laterPending([OWNER_RULE_ACTOR])('v_item')
+    assert.equal(state.split(pending).length - 1, 2, 'study_guide_state: the owner content rule\'s pending overview, twice')
+    return state.replaceAll(pending, laterPending([OWNER_RULE_ACTOR, HANDOFF_ACTOR])('v_item'))
   }
   if (layer === plan.lagFin343Guide) {
-    return [g.finalPackStateWithLater([PACK_1DEC_GUIDE_ACTOR, batch8.GUIDE.actor, batch10.GUIDE.actor, config.GUIDE_ACTOR]),
+    return [g.finalPackStateWithLater([PACK_1DEC_GUIDE_ACTOR, batch8.GUIDE.actor, batch10.GUIDE.actor, HANDOFF_ACTOR, config.GUIDE_ACTOR]),
       tenDecStateWithLater(batch10.GUIDE, layer.courseId, [config.GUIDE_ACTOR])].join('\n')
   }
   if (layer === plan.lagFin343Theory) return tenDecStateWithLater(batch10.THEORY, layer.courseId, [config.THEORY_ACTOR])
@@ -401,7 +427,7 @@ function layerOutputs(plan) {
 /** The update's outputs, after every earlier layer's: its rollbacks first in every earlier test that undoes the layers beneath
  *  it (those that undo the 10 Dec update, and the hand-written tests that do), then its catalogue, its layers, LAG-PRM109's
  *  guide copy, ACC-CM303's and LAG-PRM109's Campus Bot flags, its database test, and the pinned snapshots it changes. */
-function addOutputs(outputs, plan, layers, { testPath, calculationOutputs }) {
+function addOutputs(outputs, plan, layers, { testPath, calculationOutputs, generated }) {
   const batch10 = require('./lag-fin343-10dec.cjs')
   const { ROLLBACKS, LAYER_ROLLBACKS } = rollbacks(plan)
   for (const output of outputs) {
@@ -413,7 +439,7 @@ function addOutputs(outputs, plan, layers, { testPath, calculationOutputs }) {
       + (output[0].endsWith('/official_banks.test.sql') ? LAYER_ROLLBACKS : ROLLBACKS))
   }
   const tests = require('./update-13dec-a-tests.cjs')
-  tests.handWrittenRollbacks(outputs, ROLLBACKS)
+  tests.handWrittenRollbacks(outputs, ROLLBACKS, generated)
   recordGst102Fixes(outputs)
   outputs.push(...require('./update-13dec-a-catalogue.cjs').outputs(), ...layerOutputs(plan),
     [path.join(ROOT, 'supabase/migrations', plan.lagPrm109.guide.migration), guideMigrationSql(plan.lagPrm109.guide)],
@@ -421,5 +447,5 @@ function addOutputs(outputs, plan, layers, { testPath, calculationOutputs }) {
   tests.updateOutputs(outputs, plan, layers)
 }
 
-module.exports = { LAYER_ROLLBACKS, ROLLBACKS, THEORY_KINDS, addOutputs, guideItems, guidesWithUpdate, layersOf, owns, publishedWithUpdate,
-  rollbacks, updatePlan }
+module.exports = { LAYER_ROLLBACKS, ROLLBACKS, THEORY_KINDS, addOutputs, guideItems, guidesWithUpdate, layersOf, owns, publishedAfterAll,
+  publishedWithUpdate, rollbacks, updatePlan }

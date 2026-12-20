@@ -32,14 +32,15 @@ const editor = outputs => (file, transform) => {
 /** The hand-written tests that undo the layers beneath this update undo it first: those that undo the 10 Dec LAG-FIN343
  *  update, and the official bank rows test, which rolls BUA205's first bank back. That one is among the outputs already, as
  *  the module of the first PSY-CM101 and GST102 banks (psy-gst102-13dec-tests.cjs) rewrites its count. */
-function handWrittenRollbacks(outputs, ROLLBACKS) {
+function handWrittenRollbacks(outputs, ROLLBACKS, generated = new Set(outputs.map(output => output[0]))) {
   // The 10 Dec layers' rollbacks, however a hand-written test words them.
   const tenDec = /private\.(lag_fin343_10dec_(theory|guide)|official_bank_lag_fin343_10dec_revision)\('rollback'\)/
   const rows = 'official_bank_rows.test.sql'
   for (const name of fs.readdirSync(TESTS).filter(file => file.endsWith('.test.sql')).sort()) {
     const filename = path.join(TESTS, name)
-    // Every other test among the outputs is generated, and undoes this update with them (update-13dec-a.cjs).
-    if (name !== rows && outputs.some(output => output[0] === filename)) continue
+    // Every other test the generator wrote is generated, and undoes this update with them (update-13dec-a.cjs); a hand-written
+    // test the 8 Dec handoff's rollback edited is among the outputs, and still hand-written (generate.cjs, `generated`).
+    if (name !== rows && generated.has(filename)) continue
     editor(outputs)(path.relative(ROOT, filename), source => {
       if (source.includes(ROLLBACKS) || (!tenDec.test(source) && name !== rows)) return source
       assert.equal(source.split('select no_plan();').length, 2, `${name}: one no_plan`)
@@ -439,13 +440,13 @@ delete from public.course_applicability where institutional_course_id in (${acco
   edit('supabase/tests/psy_gst102_13dec.test.sql', source => source.replace(
     /(read_published_managed_content\('c41c60ac-acf5-55d5-92c5-9dd69f45d9d4'\)\)), \d+, 'GST102: its study content is offered[^']*'/,
     `$1, ${gstStudy}, 'GST102: its study content is offered (its guide''s ${gst102.notes.length} topics and overview), and the content read withholds CBT answers'`))
-  // The official bank source table: every bank migration writes its rows, part A's nine among them.
+  // The official bank source table: every bank migration writes its rows, the 8 Dec handoff's and part A's among them.
   const sourced = outputs.filter(([file, text]) => file.includes('/supabase/migrations/') && text.includes('insert into private.official_bank_rows')).length
-  const ours = config.bankImports().length
-  assert.equal(sourced, 163 + ours, 'the banks with source rows: 163 before part A, and its own')
+  const ours = config.bankImports().length, handoff = require('./handoff-8dec-config.cjs').bankImports.length
+  assert.equal(sourced, 163 + handoff + ours, 'the banks with source rows: 163 before the 8 Dec handoff, its own and part A\'s')
   edit('supabase/tests/official_bank_rows.test.sql', source => source.replace(
     /(where part = 'bank'\)), \d+, 'the \d+ imported banks each have a summary row, including the first PSY-CM101 and GST102 banks of 13 Dec 2026[^']*'/,
-    (_match, start) => `${start}, ${sourced}, 'the ${sourced} imported banks each have a summary row, including the first PSY-CM101 and GST102 banks of 13 Dec 2026 and the ${ours} of its part A'`))
+    (_match, start) => `${start}, ${sourced}, 'the ${sourced} imported banks each have a summary row, including the first PSY-CM101 and GST102 banks of 13 Dec 2026, the ${handoff} of the 8 Dec handoff and the ${ours} of part A of the rest of the 13 Dec update'`))
   // Campus Bot: ACC-CM303 is a calculation course, and the two first guides' topics are read whole.
   edit('lib/campus-bot/calculation-courses.test.cjs', source => {
     const where = 'calculation-courses'
@@ -502,10 +503,17 @@ const LAG_PRM109 = fs.readFileSync(path.join(MIGRATIONS, '${config.CALCULATION_L
   const firstTopics = accGuide.notes.length + gst102.notes.length
   edit('lib/campus-bot/chat-memory.test.cjs', source => {
     const where = 'chat-memory'
-    source = pin(source, "  // PSY-CM101's 8, EHR303's 12, ACC-CM301's 13 and ACC-CM307's 13.\n",
-      `  // PSY-CM101's 8, EHR303's 12, ACC-CM301's 13 and ACC-CM307's 13; then the ${firstTopics} of part A's two first guides: ACC-CM303's
-  // ${accGuide.notes.length} and GST102's ${gst102.notes.length}.\n`, where)
-    return pin(source, '  assert.equal(report.topics, 942)', `  assert.equal(report.topics, ${942 + firstTopics})`, where, 2)
+    // The 8 Dec handoff's snapshot comes first (handoff-8dec-pins.cjs): its comment, and the count of every guide topic after
+    // both updates (chat-capacity.cjs reads them all, publishedAfterAll), which includes these. The count is checked here:
+    // 942 before them, the handoff's 30 new topics less GST111's one, and these.
+    const copyTopics = plan.lagPrm109.guide.notes.length
+    const handoff = "  // PSY-CM101's 8, EHR303's 12, ACC-CM301's 13 and ACC-CM307's 13. The 8 Dec handoff adds GST112/GST212's 30,\n"
+      + "  // and replaces GST111's 15 topics with 14.\n"
+    source = pin(source, handoff, `${handoff}  // Part A of the rest of the 13 Dec update adds the ${firstTopics} of its two first guides, ACC-CM303's ${
+      accGuide.notes.length} and GST102's ${gst102.notes.length},\n  // and the ${copyTopics} of LAG-PRM109's copy of LAG-BUA111's guide.\n`, where)
+    assert.equal(source.split(`  assert.equal(report.topics, ${942 + 30 - 1 + firstTopics + copyTopics})`).length - 1, 2,
+      `${where}: every guide topic after both updates (${source.match(/report\.topics, \d+/g)})`)
+    return source
   })
   // The copy guard reads what part A publishes: the topics, home page and theory it revises, and the first theory.
   edit('lib/student-copy/stored-content.test.cjs', source => {
@@ -527,12 +535,11 @@ const LAG_PRM109 = fs.readFileSync(path.join(MIGRATIONS, '${config.CALCULATION_L
   // The build-time study module lists what every course publishes after part A.
   edit('scripts/managed-content/owner-rule.test.cjs', source => {
     const where = 'owner-rule.test'
-    source = pin(source, `  assert.equal(module, publishedStudyModule(require('./new-courses-13dec.cjs').publishedWithPacks(
-    batch10.publishedWithUpdate(afterBatch9, batch10.updatePlan(layers, afterBatch9)), banks)))\n`,
-    `  const update10 = batch10.updatePlan(layers, afterBatch9)
-  const afterBatch11 = require('./new-courses-13dec.cjs').publishedWithPacks(batch10.publishedWithUpdate(afterBatch9, update10), banks)
-  const batch12 = require('./update-13dec-a.cjs')
-  assert.equal(module, publishedStudyModule(batch12.publishedWithUpdate(afterBatch11, batch12.updatePlan(layers, afterBatch11, update10))))\n`, where)
+    // The 8 Dec handoff's line (handoff-8dec-pins.cjs) reads its own final state; after both updates it is this update's.
+    source = pin(source, `  assert.equal(module, publishedStudyModule(require('./handoff-8dec.cjs').publishedWithUpdate(
+    require('./handoff-8dec.cjs').priorState(layers), require('./handoff-8dec.cjs').updatePlan(layers, require('./handoff-8dec.cjs').priorState(layers)))))\n`,
+    `  // After every layer: the 8 Dec handoff, then part A of the rest of the 13 Dec update (update-13dec-a.cjs).
+  assert.equal(module, publishedStudyModule(require('./update-13dec-a.cjs').publishedAfterAll(layers)))\n`, where)
     source = pin(source, '  // Dec 2026 her LAG-FIN343 update adds 20 questions and seven theory questions.\n',
       `  // Dec 2026 her LAG-FIN343 update adds 20 questions and seven theory questions. Part A of the rest of her 13 Dec update
   // adds questions to six banks and BUA203's copy, ACC-CM303, GST102's guide and the first theory of BUA201, BUA205 and
@@ -543,8 +550,30 @@ const LAG_PRM109 = fs.readFileSync(path.join(MIGRATIONS, '${config.CALCULATION_L
     source = pin(source, '/"philosophy-logic-science": \\{ notes: 0, cbt: 55, theory: 0 \\},/', `/"philosophy-logic-science": \\{ notes: ${gst102.notes.length}, cbt: 55, theory: 0 \\},/`, where)
     return pin(source, '  assert.equal((module.match(/theory: [1-9]/g) ?? []).length, 58)', `  assert.equal((module.match(/theory: [1-9]/g) ?? []).length, ${58 + config.FIRST_THEORY.length})`, where)
   })
-  edit('scripts/landing/figures.test.cjs', source => source.replace("'the figures after content PR 2 of the 13 Dec update'",
-    "'the figures after part A of the rest of the 13 Dec update'"))
+  // The landing figures: the 8 Dec handoff pins its own (handoff-8dec-pins.cjs); after both updates they are what the content
+  // pipeline counts (scripts/landing/figures.cjs).
+  const figures = require('../landing/figures.cjs').landingFigures()
+  edit('scripts/landing/figures.test.cjs', source => pin(source,
+    "{ courses: 89, questions: 30263, departments: 8 }, 'the figures after the 8 Dec handoff and GST merge'",
+    `{ courses: ${figures.courses}, questions: ${figures.questions}, departments: ${figures.departments} }, 'the figures after the 8 Dec handoff and part A of the rest of the 13 Dec update'`,
+    'figures.test'))
+  // The upgrade checks count the catalogue after every migration. The 8 Dec handoff pins their totals for the 13 Dec new
+  // courses (handoff-8dec-pins.cjs, with the same sums as here); part A's catalogue adds the courses it creates and its
+  // placements less the ones it removes (update-13dec-a-catalogue.cjs).
+  const catalogue = require('./update-13dec-a-catalogue.cjs')
+  const identities = 174 + require('./new-courses-13dec-config.cjs').NEW_CATALOGUE.length
+  const placements = 289 + require('./new-courses-13dec-catalogue.cjs').PLACEMENTS.length
+  const ourIdentities = identities + Object.values(catalogue.COURSES).filter(course => course.created).length
+  const ourPlacements = placements + catalogue.PLACED.length - catalogue.REMOVED.length
+  for (const file of ['upgrade_success.test.sql', 'institutional_catalogue_upgrade.test.sql']) {
+    edit(`supabase/upgrade-tests/${file}`, source => {
+      source = pin(source, `\n  ${identities},\n`, `\n  ${ourIdentities},\n`, file)
+      source = pin(source, `\n  ${placements},\n`, `\n  ${ourPlacements},\n`, file)
+      if (file !== 'institutional_catalogue_upgrade.test.sql') return source
+      source = pin(source, `installs ${identities} institutional catalogue identities`, `installs ${ourIdentities} institutional catalogue identities`, file)
+      return pin(source, `with ${placements} confirmed catalogue rows`, `with ${ourPlacements} confirmed catalogue rows`, file)
+    })
+  }
   // Earlier unit tests: the BUA305 test reads its database test with part A's rollbacks first; BUA201 and BUA205 now have a
   // second committed bank, so their first imports name their batch; BUA203's copy follows LAG-ACS209's additions; and GST102's
   // topics have no theory question (her files end each topic with its recap and a practice line, which fix (a) removed).
@@ -566,8 +595,9 @@ const LAG_PRM109 = fs.readFileSync(path.join(MIGRATIONS, '${config.CALCULATION_L
     source = pin(source, "  // pack's wording (30 Nov 2026); FIN313 and ACS317 follow FIN-CM313's and LAG-ACS317's wording.\n",
       "  // pack's wording (30 Nov 2026); FIN313 and ACS317 follow FIN-CM313's and LAG-ACS317's wording; BUA203 follows LAG-ACS209's\n"
       + "  // additions of 13 Dec 2026.\n", where)
-    return pin(source, "    ['FIN313', 'FIN-CM313', 168, 0, 0], ['ACS317', 'LAG-ACS317', 113, 0, 0]])\n",
-      "    ['FIN313', 'FIN-CM313', 168, 0, 0], ['ACS317', 'LAG-ACS317', 113, 0, 0],\n"
+    // The 8 Dec handoff's ACS317 revision is listed first (handoff-8dec-pins.cjs), as it is imported first.
+    return pin(source, "    ['FIN313', 'FIN-CM313', 168, 0, 0], ['ACS317', 'LAG-ACS317', 113, 0, 0],\n    ['ACS317', 'LAG-ACS317', 113, 0, 0]])\n",
+      "    ['FIN313', 'FIN-CM313', 168, 0, 0], ['ACS317', 'LAG-ACS317', 113, 0, 0],\n    ['ACS317', 'LAG-ACS317', 113, 0, 0],\n"
       + `    ['BUA203', 'LAG-ACS209', ${copy.counts.bank}, ${copy.counts.retired}, ${copy.counts.added}]])\n`, where)
   })
   // The build-time study state of the courses part A changes: three banks' totals, and BUA201's first theory.

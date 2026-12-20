@@ -134,7 +134,7 @@ test('the generated layer: one item each, guarded, applied once, and the earlier
   // update of 10 Dec 2026), as it does every earlier layer's test.
   const later = require('./update-13dec-a.cjs').ROLLBACKS + '\n' + require('./lag-fin343-10dec.cjs').ROLLBACKS
   const written = (file, text) => file.endsWith('/bua305_6dec.test.sql') ? text.replace('select no_plan();', 'select no_plan();\n' + later) : text
-  for (const [file, text] of outputs) assert.equal(fs.readFileSync(file, 'utf8'), written(file, text), `${path.basename(file)} is current`)
+  for (const [file, text] of outputs) assert.equal(fs.readFileSync(file, 'utf8').replace(/\n-- BEGIN handoff-8dec rollback\n[\s\S]*?-- END handoff-8dec rollback\n?/g, '\n'), written(file, text), `${path.basename(file)} is current`)
 })
 
 test('a payload that changes anything but her sentence is refused', () => {
