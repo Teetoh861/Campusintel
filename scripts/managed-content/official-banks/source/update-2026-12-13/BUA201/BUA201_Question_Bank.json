@@ -1,0 +1,3109 @@
+[
+ {
+  "id": "BUA201-001",
+  "topic": "1. Introduction to Business and Management",
+  "question": "Which management thinker is most closely associated with scientific management and the study of work efficiency?",
+  "options": {
+   "A": "Frederick Taylor",
+   "B": "Peter Drucker",
+   "C": "Mary Parker Follett",
+   "D": "Herbert Simon"
+  },
+  "answer": "A",
+  "explanation": "Frederick Winslow Taylor is the father of scientific management: he studied tasks scientifically (time and motion study) to find the one best way to work. Drucker is linked with MBO, Follett with human relations and Simon with decision-making."
+ },
+ {
+  "id": "BUA201-002",
+  "topic": "1. Introduction to Business and Management",
+  "question": "The systems perspective suggests that organizations:",
+  "options": {
+   "A": "Operate independently from their environment",
+   "B": "Consist of interdependent parts interacting with the environment",
+   "C": "Function as isolated departments",
+   "D": "Focus mainly on profit generation"
+  },
+  "answer": "B",
+  "explanation": "The systems perspective sees an organisation as a set of interrelated parts (subsystems) that takes inputs from its environment, transforms them and returns outputs, with feedback. It rejects the idea of isolated departments."
+ },
+ {
+  "id": "BUA201-003",
+  "topic": "1. Introduction to Business and Management",
+  "question": "Which of the following best captures the definition of management given by Weihrich, Cannice and Koontz?",
+  "options": {
+   "A": "Coordinating organisational resources to maximise shareholder wealth",
+   "B": "Supervising employees to ensure compliance with organisational policies",
+   "C": "Designing and maintaining an environment where individuals work together to achieve goals",
+   "D": "Allocating organisational resources through strategic planning"
+  },
+  "answer": "C",
+  "explanation": "Weihrich, Cannice and Koontz define management as the process of designing and maintaining an environment in which individuals, working together in groups, efficiently and effectively accomplish selected aims. The other options describe only parts of what managers do."
+ },
+ {
+  "id": "BUA201-004",
+  "topic": "1. Introduction to Business and Management",
+  "question": "Which management scholar emphasized management by objectives (MBO) as a key management principle?",
+  "options": {
+   "A": "Frederick Taylor",
+   "B": "Elton Mayo",
+   "C": "Max Weber",
+   "D": "Peter Drucker"
+  },
+  "answer": "D",
+  "explanation": "Management by objectives (MBO), associated with Peter Drucker, means managers and subordinates jointly set specific goals and later review performance against them. Taylor is linked with scientific management, Mayo with human relations and Weber with bureaucracy."
+ },
+ {
+  "id": "BUA201-005",
+  "topic": "1. Introduction to Business and Management",
+  "question": "The behavioural school of management emerged primarily to address:",
+  "options": {
+   "A": "Informal organisational dynamics",
+   "B": "Cost minimisation inefficiencies",
+   "C": "Legal compliance gaps",
+   "D": "Capital market instability"
+  },
+  "answer": "A",
+  "explanation": "The behavioural (human relations) school arose to address the human and social side of work, such as informal groups and worker attitudes, which classical theory largely ignored. It was not about legal or capital-market issues."
+ },
+ {
+  "id": "BUA201-006",
+  "topic": "1. Introduction to Business and Management",
+  "question": "Herzberg classifies salary as a:",
+  "options": {
+   "A": "Motivator",
+   "B": "Hygiene factor",
+   "C": "Reinforcer",
+   "D": "Psychological driver"
+  },
+  "answer": "B",
+  "explanation": "In Herzberg's two-factor theory, salary is a hygiene factor: good pay prevents dissatisfaction but does not motivate on its own. Motivators are things like achievement, recognition and the work itself."
+ },
+ {
+  "id": "BUA201-007",
+  "topic": "1. Introduction to Business and Management",
+  "question": "A mission statement defines:",
+  "options": {
+   "A": "Tactical goals",
+   "B": "Short-term budget",
+   "C": "Long-term purpose",
+   "D": "Departmental duties"
+  },
+  "answer": "C",
+  "explanation": "A mission statement states an organisation's fundamental, long-term purpose: why it exists. Short-term targets and budgets come from it, not the other way round."
+ },
+ {
+  "id": "BUA201-008",
+  "topic": "1. Introduction to Business and Management",
+  "question": "The emergence of joint-stock companies was primarily driven by the need to:",
+  "options": {
+   "A": "Eliminate competition",
+   "B": "Reduce government interference",
+   "C": "Increase managerial control",
+   "D": "Finance large-scale ventures"
+  },
+  "answer": "D",
+  "explanation": "Joint-stock companies emerged mainly to finance large-scale ventures, such as overseas trade and railways, that no single owner could fund. Investors pooled capital and later gained limited liability."
+ },
+ {
+  "id": "BUA201-009",
+  "topic": "1. Introduction to Business and Management",
+  "question": "Which historical development most directly led to the separation of ownership from control?",
+  "options": {
+   "A": "Industrial Revolution",
+   "B": "Barter system",
+   "C": "Mercantilism",
+   "D": "Subsistence economy"
+  },
+  "answer": "A",
+  "explanation": "The Industrial Revolution created factories that needed huge capital, so many shareholders supplied money (ownership) while hired professional managers ran the firms (control)."
+ },
+ {
+  "id": "BUA201-010",
+  "topic": "1. Introduction to Business and Management",
+  "question": "Taylor’s Scientific Management has been criticized mainly because it:",
+  "options": {
+   "A": "Ignored technology",
+   "B": "Treated workers as economic machines",
+   "C": "Overemphasized financial incentives",
+   "D": "Discouraged specialization"
+  },
+  "answer": "B",
+  "explanation": "The main criticism of Taylor is that he treated workers like economic machines, paid only for output, and ignored their social needs. He did not ignore technology or discourage specialisation."
+ },
+ {
+  "id": "BUA201-011",
+  "topic": "1. Introduction to Business and Management",
+  "question": "Which conclusion from the Hawthorne studies challenged classical management theory?",
+  "options": {
+   "A": "Workers respond only to wages",
+   "B": "Supervision is unnecessary",
+   "C": "Informal groups influence productivity",
+   "D": "Division of labor reduces efficiency"
+  },
+  "answer": "C",
+  "explanation": "The Hawthorne studies found that informal groups, attention and social needs influence productivity, not just wages and physical conditions. This challenged the classical view of workers as purely economic beings."
+ },
+ {
+  "id": "BUA201-012",
+  "topic": "1. Introduction to Business and Management",
+  "question": "A manager who uses systems theory would MOST likely:",
+  "options": {
+   "A": "Focus only on internal efficiency",
+   "B": "Ignore environmental forces",
+   "C": "Apply universal principles rigidly",
+   "D": "Emphasize interdependence of sub-systems"
+  },
+  "answer": "D",
+  "explanation": "A manager using systems theory emphasises how subsystems depend on each other and on the environment. Ignoring environmental forces is the opposite of systems thinking."
+ },
+ {
+  "id": "BUA201-013",
+  "topic": "1. Introduction to Business and Management",
+  "question": "Modern management thinking emphasizes flexibility because organizations operate in:",
+  "options": {
+   "A": "Dynamic and complex environments",
+   "B": "Stable environments",
+   "C": "Closed systems",
+   "D": "Predictable conditions"
+  },
+  "answer": "A",
+  "explanation": "Modern management thinking stresses flexibility because organisations operate in dynamic and complex environments that change rapidly and unpredictably."
+ },
+ {
+  "id": "BUA201-014",
+  "topic": "1. Introduction to Business and Management",
+  "question": "A manager relying on experience, creativity, and judgment while applying principles is practicing management as:",
+  "options": {
+   "A": "Pure science",
+   "B": "Both art and science",
+   "C": "Pure art",
+   "D": "Intuition only"
+  },
+  "answer": "B",
+  "explanation": "Management is both an art and a science: managers apply principles (science) and use experience, creativity and judgement (art)."
+ },
+ {
+  "id": "BUA201-015",
+  "topic": "1. Introduction to Business and Management",
+  "question": "According to Maslow's Hierarchy of Needs, an individual who is broke, homeless, and takes a highly dangerous job primarily because it pays enough money to buy food and shelter is operating at which level of need?",
+  "options": {
+   "A": "Social needs",
+   "B": "Esteem needs",
+   "C": "Physiological needs",
+   "D": "Self-actualization needs"
+  },
+  "answer": "C",
+  "explanation": "Physiological needs such as food and shelter sit at the bottom of Maslow's hierarchy. A person struggling to eat and find shelter is acting to meet them before safety, social or esteem needs."
+ },
+ {
+  "id": "BUA201-016",
+  "topic": "1. Introduction to Business and Management",
+  "question": "A manager notices her subordinates are dissatisfied with their poor lighting and lack of job security. She installs new lights and offers two-year contracts. According to Herzberg’s Two-Factor Theory, why will these changes likely fail to increase the employees' actual motivation and performance?",
+  "options": {
+   "A": "The manager failed to meet their self-actualization needs",
+   "B": "The manager used a democratic leadership style instead of an autocratic one",
+   "C": "The manager violated the principle of unity of command",
+   "D": "The manager satisfied \"hygiene factors\" (which only prevent dissatisfaction), but failed to introduce \"motivation factors\" like challenging work or recognition"
+  },
+  "answer": "D",
+  "explanation": "In Herzberg's theory, lighting and job security are hygiene factors: fixing them only prevents dissatisfaction. Real motivation needs motivators such as achievement, recognition and challenging work."
+ },
+ {
+  "id": "BUA201-017",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "A manager acting as a liaison between external regulators and internal staff performs which Mintzberg role?",
+  "options": {
+   "A": "Liaison",
+   "B": "Disseminator",
+   "C": "Entrepreneur",
+   "D": "Resource allocator"
+  },
+  "answer": "A",
+  "explanation": "In Mintzberg's roles, the liaison (an interpersonal role) builds and maintains a network of contacts outside the unit, such as regulators and other firms. The disseminator passes information inside the unit."
+ },
+ {
+  "id": "BUA201-018",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "Conceptual skills are most critical when:",
+  "options": {
+   "A": "Supervising routine tasks",
+   "B": "Formulating corporate strategy",
+   "C": "Managing production lines",
+   "D": "Conducting performance appraisals"
+  },
+  "answer": "B",
+  "explanation": "Conceptual skill is the ability to see the organisation as a whole and how its parts and environment relate, so it matters most when forming corporate strategy. Routine supervision relies more on technical and human skills."
+ },
+ {
+  "id": "BUA201-019",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "Mintzberg’s decisional roles include:",
+  "options": {
+   "A": "Monitor",
+   "B": "Liaison",
+   "C": "Entrepreneur",
+   "D": "Spokesperson"
+  },
+  "answer": "C",
+  "explanation": "Mintzberg's decisional roles are entrepreneur, disturbance handler, resource allocator and negotiator. Monitor and spokesperson are informational roles; liaison is interpersonal."
+ },
+ {
+  "id": "BUA201-020",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "Organising function involves:",
+  "options": {
+   "A": "Setting objectives",
+   "B": "Motivating employees",
+   "C": "Budget control",
+   "D": "Allocating tasks and authority"
+  },
+  "answer": "D",
+  "explanation": "Organising means allocating tasks, resources and authority: creating departments, assigning jobs and setting reporting lines. Setting objectives is planning and motivating is leading."
+ },
+ {
+  "id": "BUA201-021",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "A company with decentralised structure promotes:",
+  "options": {
+   "A": "Faster decision-making at lower levels",
+   "B": "Central authority",
+   "C": "Bureaucratic delay",
+   "D": "Limited accountability"
+  },
+  "answer": "A",
+  "explanation": "Decentralisation pushes authority down the organisation, so decisions can be made faster at lower levels, close to the problem. Centralisation keeps authority at the top."
+ },
+ {
+  "id": "BUA201-022",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "Strategic control differs from operational control because it focuses on:",
+  "options": {
+   "A": "Daily tasks",
+   "B": "Long-term direction",
+   "C": "Payroll",
+   "D": "Routine supervision"
+  },
+  "answer": "B",
+  "explanation": "Strategic control focuses on the organisation's long-term direction; operational control focuses on daily tasks and routine supervision."
+ },
+ {
+  "id": "BUA201-023",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "A highly centralised structure limits:",
+  "options": {
+   "A": "Top management authority",
+   "B": "Governance control",
+   "C": "Employee empowerment",
+   "D": "Budget planning"
+  },
+  "answer": "C",
+  "explanation": "Centralisation concentrates authority at the top, which limits employee empowerment and slows decisions at lower levels."
+ },
+ {
+  "id": "BUA201-024",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "Which management function ensures that deviations are corrected?",
+  "options": {
+   "A": "Planning",
+   "B": "Organizing",
+   "C": "Directing",
+   "D": "Controlling"
+  },
+  "answer": "D",
+  "explanation": "Controlling measures actual performance against standards and corrects deviations. Planning sets the goals in the first place."
+ },
+ {
+  "id": "BUA201-025",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "Planning and controlling are closely related because:",
+  "options": {
+   "A": "Control provides feedback for future plans",
+   "B": "Both are performed simultaneously",
+   "C": "Planning replaces control",
+   "D": "Control precedes planning"
+  },
+  "answer": "A",
+  "explanation": "Planning and controlling are linked because control provides feedback for future plans: deviations found during controlling lead managers to revise their plans."
+ },
+ {
+  "id": "BUA201-026",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "A manager establishes ambitious organizational goals but fails to assign specific tasks, define reporting relationships, or allocate resources to achieve them. According to the continuous managerial cycle, which management function has been inadequately performed?",
+  "options": {
+   "A": "Leading",
+   "B": "Organising",
+   "C": "Planning",
+   "D": "Controlling"
+  },
+  "answer": "B",
+  "explanation": "Organising means assigning tasks, defining reporting relationships and allocating resources. Setting goals without these steps means planning was done but organising was not."
+ },
+ {
+  "id": "BUA201-027",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "A firm possesses a highly skilled labour force, massive financial capital, and state-of-the-art technology, but consistently fails to coordinate its activities to produce goods for the market. Which foundational organizational element is most evidently missing?",
+  "options": {
+   "A": "Entrepreneurial ownership",
+   "B": "Market demand",
+   "C": "Organisational structure",
+   "D": "Regulatory compliance"
+  },
+  "answer": "C",
+  "explanation": "Labour, capital and technology are useless without coordination. The organisation structure, the result of organising, sets out jobs, departments and reporting lines so resources work together."
+ },
+ {
+  "id": "BUA201-028",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "A manager who effectively integrates technical expertise with interpersonal understanding and abstract, strategic thinking demonstrates mastery of:",
+  "options": {
+   "A": "Operational specialisation",
+   "B": "Hierarchical supervision",
+   "C": "Administrative authority",
+   "D": "Managerial competence across multiple skill domains"
+  },
+  "answer": "D",
+  "explanation": "Katz's three managerial skills are technical, human (interpersonal) and conceptual. A manager who combines all three shows competence across multiple skill domains."
+ },
+ {
+  "id": "BUA201-029",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "According to managerial role theory, a manager who represents the organization at official meetings, resolves conflicts among employees, and actively motivates subordinates is primarily performing which category of roles?",
+  "options": {
+   "A": "Interpersonal roles",
+   "B": "Decisional roles",
+   "C": "Informational roles",
+   "D": "Administrative roles"
+  },
+  "answer": "A",
+  "explanation": "Representing the organisation (figurehead), motivating staff (leader) and linking with others (liaison) are Mintzberg's interpersonal roles."
+ },
+ {
+  "id": "BUA201-030",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "In management theory, the interdependence of planning, organising, leading, and controlling suggests that these functions are best understood as:",
+  "options": {
+   "A": "Isolated technical tasks delegated strictly to specialized departments",
+   "B": "Mutually reinforcing activities operating within a continuous managerial cycle",
+   "C": "Hierarchical obligations performed exclusively by the CEO",
+   "D": "Sequential administrative procedures performed independently"
+  },
+  "answer": "B",
+  "explanation": "Planning, organising, leading and controlling are interrelated and continuous, each feeding the next in a cycle, not isolated one-off steps."
+ },
+ {
+  "id": "BUA201-031",
+  "topic": "2. Universality of Management and Managerial Roles",
+  "question": "According to managerial role theory, a manager specifically distributing critical, newly acquired information to their subordinates is performing which role?",
+  "options": {
+   "A": "Resource allocator",
+   "B": "Figurehead",
+   "C": "Disseminator",
+   "D": "Negotiator"
+  },
+  "answer": "C",
+  "explanation": "The disseminator role (informational) passes information inside the unit to subordinates. The figurehead performs ceremonial duties and the negotiator bargains."
+ },
+ {
+  "id": "BUA201-032",
+  "topic": "3. Managers as Change Agents",
+  "question": "Lewin’s “refreezing” stage ensures:",
+  "options": {
+   "A": "Employee resistance",
+   "B": "Strategic uncertainty",
+   "C": "Continuous experimentation",
+   "D": "Stabilisation of change"
+  },
+  "answer": "D",
+  "explanation": "In Lewin's model, refreezing stabilises the change so new behaviours become the norm, using rewards, policies and structures. Unfreezing prepares people for change and changing introduces it."
+ },
+ {
+  "id": "BUA201-033",
+  "topic": "3. Managers as Change Agents",
+  "question": "The banking consolidation reform in Nigeria represented:",
+  "options": {
+   "A": "Radical restructuring",
+   "B": "Incremental change",
+   "C": "Horizontal integration",
+   "D": "Market exit"
+  },
+  "answer": "A",
+  "explanation": "The 2004-2005 banking consolidation (minimum capital raised to ₦25 billion) remade the whole industry, cutting 89 banks to about 25. That is radical (transformational) change, not small incremental change."
+ },
+ {
+  "id": "BUA201-034",
+  "topic": "3. Managers as Change Agents",
+  "question": "Resistance to change is often rooted in:",
+  "options": {
+   "A": "Skill surplus",
+   "B": "Fear of uncertainty",
+   "C": "Capital inflow",
+   "D": "Legal clarity"
+  },
+  "answer": "B",
+  "explanation": "Fear of the unknown (uncertainty about how the change will affect jobs and routines) is the most common cause of resistance to change."
+ },
+ {
+  "id": "BUA201-035",
+  "topic": "3. Managers as Change Agents",
+  "question": "The MOST common cause of resistance to organizational change is:",
+  "options": {
+   "A": "Poor technology",
+   "B": "Excessive communication",
+   "C": "Fear of the unknown",
+   "D": "Leadership commitment"
+  },
+  "answer": "C",
+  "explanation": "Fear of the unknown, uncertainty about how a change will affect people, is the most common cause of resistance to change."
+ },
+ {
+  "id": "BUA201-036",
+  "topic": "3. Managers as Change Agents",
+  "question": "Which approach is MOST effective in reducing resistance to change?",
+  "options": {
+   "A": "Coercion",
+   "B": "Manipulation",
+   "C": "Threats",
+   "D": "Participation and involvement"
+  },
+  "answer": "D",
+  "explanation": "Participation and involvement reduce resistance because people who help shape a change are more committed to it. Coercion, manipulation and threats work fast but damage trust."
+ },
+ {
+  "id": "BUA201-037",
+  "topic": "3. Managers as Change Agents",
+  "question": "An internal change agent is likely to face resistance mainly because:",
+  "options": {
+   "A": "Over-familiarity with employees",
+   "B": "Lack of technical skills",
+   "C": "Absence of authority",
+   "D": "External interference"
+  },
+  "answer": "A",
+  "explanation": "An internal change agent knows the culture but is often seen by colleagues as too close to existing office politics, so familiarity breeds resistance. An outsider faces the opposite problem."
+ },
+ {
+  "id": "BUA201-038",
+  "topic": "3. Managers as Change Agents",
+  "question": "Which role is LEAST associated with a change agent?",
+  "options": {
+   "A": "Diagnosing problems",
+   "B": "Maintaining existing structures",
+   "C": "Facilitating communication",
+   "D": "Supporting implementation"
+  },
+  "answer": "B",
+  "explanation": "A change agent diagnoses problems, communicates and supports implementation. Maintaining existing structures is the opposite of driving change."
+ },
+ {
+  "id": "BUA201-039",
+  "topic": "3. Managers as Change Agents",
+  "question": "When a manager focuses on shaping organizational vision, altering company culture, and inspiring employee commitment to support a major business transformation rather than merely implementing rigid procedures, the manager is primarily engaged in:",
+  "options": {
+   "A": "Administrative control",
+   "B": "Change management",
+   "C": "Change leadership",
+   "D": "Operational supervision"
+  },
+  "answer": "C",
+  "explanation": "Change leadership shapes vision, culture and commitment to drive a major transformation. Change management is the more procedural task of planning and implementing the steps."
+ },
+ {
+  "id": "BUA201-040",
+  "topic": "3. Managers as Change Agents",
+  "question": "In management, a change agent is best described as a person or group who:",
+  "options": {
+   "A": "Keeps existing structures unchanged",
+   "B": "Approves budgets for new projects",
+   "C": "Represents the firm at ceremonies",
+   "D": "Initiates, guides and supports change in an organisation"
+  },
+  "answer": "D",
+  "explanation": "A change agent acts as a catalyst: it initiates, guides and supports change and takes responsibility for managing the change process. It can be a manager, a staff specialist or an outside consultant."
+ },
+ {
+  "id": "BUA201-041",
+  "topic": "3. Managers as Change Agents",
+  "question": "The main advantage of using an external change agent, such as a management consultant, is that he or she:",
+  "options": {
+   "A": "Brings a more objective, fresh view and is not tied to internal politics",
+   "B": "Knows the organisation's history and people well",
+   "C": "Already has close relationships with staff",
+   "D": "Will live with the results of the change for many years"
+  },
+  "answer": "A",
+  "explanation": "An outsider brings objectivity and new ideas because he or she is not part of internal politics. Knowing the history, culture and people is the internal change agent's advantage."
+ },
+ {
+  "id": "BUA201-042",
+  "topic": "3. Managers as Change Agents",
+  "question": "A bank sees young customers move to mobile-only fintech apps, so it launches its own app and closes some branches. The driver of this change is:",
+  "options": {
+   "A": "An internal driver: low staff morale",
+   "B": "Technological change and competition in the external environment",
+   "C": "A new managing director",
+   "D": "Unplanned change caused by a fire"
+  },
+  "answer": "B",
+  "explanation": "The pressure comes from outside the bank: new technology (fintech apps) and competition for customers. Staff morale and a new MD are internal drivers."
+ },
+ {
+  "id": "BUA201-043",
+  "topic": "3. Managers as Change Agents",
+  "question": "Which of the following is an INTERNAL driver of organisational change?",
+  "options": {
+   "A": "A new CBN capital requirement",
+   "B": "Rising inflation",
+   "C": "Persistently high staff turnover",
+   "D": "A new foreign competitor entering the market"
+  },
+  "answer": "C",
+  "explanation": "Internal drivers come from inside the organisation, such as high staff turnover, low morale, a new MD or a decision to restructure. Regulation, inflation and new competitors are external drivers."
+ },
+ {
+  "id": "BUA201-044",
+  "topic": "3. Managers as Change Agents",
+  "question": "Small, continuous improvements to how an organisation works are described as:",
+  "options": {
+   "A": "Transformational change",
+   "B": "Unplanned change",
+   "C": "Radical change",
+   "D": "Incremental change"
+  },
+  "answer": "D",
+  "explanation": "Incremental change is small and continuous. Transformational (radical) change fundamentally alters strategy, structure or culture."
+ },
+ {
+  "id": "BUA201-045",
+  "topic": "3. Managers as Change Agents",
+  "question": "A firm changes its systems in advance because it expects a new regulation next year. This is an example of:",
+  "options": {
+   "A": "Proactive change",
+   "B": "Reactive change",
+   "C": "Unplanned change",
+   "D": "Refreezing"
+  },
+  "answer": "A",
+  "explanation": "Proactive change anticipates problems or opportunities and acts before they arrive. Reactive change responds after the event."
+ },
+ {
+  "id": "BUA201-046",
+  "topic": "3. Managers as Change Agents",
+  "question": "What is the correct order of Kurt Lewin's three-step model of change?",
+  "options": {
+   "A": "Changing, unfreezing, refreezing",
+   "B": "Unfreezing, changing, refreezing",
+   "C": "Refreezing, changing, unfreezing",
+   "D": "Unfreezing, refreezing, changing"
+  },
+  "answer": "B",
+  "explanation": "Lewin's model runs unfreezing (preparing people for change), changing or moving (installing the new way) and refreezing (stabilising it so it becomes the norm)."
+ },
+ {
+  "id": "BUA201-047",
+  "topic": "3. Managers as Change Agents",
+  "question": "In Lewin's force field analysis, workers' fear of losing overtime pay is classified as a:",
+  "options": {
+   "A": "Driving force",
+   "B": "Guiding coalition",
+   "C": "Restraining force",
+   "D": "Short-term win"
+  },
+  "answer": "C",
+  "explanation": "Restraining forces resist change; driving forces push for it. Fear of losing pay holds people back, so it is restraining, while competition from cheaper rivals would be a driving force."
+ },
+ {
+  "id": "BUA201-048",
+  "topic": "3. Managers as Change Agents",
+  "question": "According to John Kotter's eight steps, what should a manager do FIRST when leading a major change?",
+  "options": {
+   "A": "Anchor new approaches in the culture",
+   "B": "Generate short-term wins",
+   "C": "Empower employees for broad-based action",
+   "D": "Establish a sense of urgency"
+  },
+  "answer": "D",
+  "explanation": "Kotter's first step is establishing a sense of urgency. Anchoring the change in the culture is the last step, and short-term wins come at step six."
+ },
+ {
+  "id": "BUA201-049",
+  "topic": "3. Managers as Change Agents",
+  "question": "In Kotter's model, a 'guiding coalition' is:",
+  "options": {
+   "A": "A group with enough power, credibility and skill to lead the change",
+   "B": "A trade union that opposes the change",
+   "C": "A merger between two companies",
+   "D": "Government approval of the change"
+  },
+  "answer": "A",
+  "explanation": "The guiding coalition is the team with the power, credibility and skill to lead the change. It is not a union, a merger or government approval."
+ },
+ {
+  "id": "BUA201-050",
+  "topic": "3. Managers as Change Agents",
+  "question": "A union accepts a new automated line in return for retraining and a one-off bonus. Which method of reducing resistance is this?",
+  "options": {
+   "A": "Education and communication",
+   "B": "Negotiation and agreement",
+   "C": "Participation and involvement",
+   "D": "Explicit and implicit coercion"
+  },
+  "answer": "B",
+  "explanation": "Negotiation and agreement exchanges something of value (retraining, a bonus) for acceptance of the change. Coercion would use threats instead."
+ },
+ {
+  "id": "BUA201-051",
+  "topic": "3. Managers as Change Agents",
+  "question": "A manager tells staff, 'Use the new attendance system by Friday or lose your job.' This approach to resistance is:",
+  "options": {
+   "A": "Facilitation and support",
+   "B": "Manipulation and co-optation",
+   "C": "Explicit and implicit coercion",
+   "D": "Education and communication"
+  },
+  "answer": "C",
+  "explanation": "Threatening job loss, transfer or no promotion is explicit and implicit coercion. It is fast but damages trust and can backfire."
+ },
+ {
+  "id": "BUA201-052",
+  "topic": "3. Managers as Change Agents",
+  "question": "Which of the following is NOT a cause of resistance to change?",
+  "options": {
+   "A": "Fear of the unknown",
+   "B": "Threats to status and power",
+   "C": "Habit and comfort with the familiar",
+   "D": "Clear communication and involvement of employees"
+  },
+  "answer": "D",
+  "explanation": "Clear communication and involvement reduce resistance rather than cause it. Fear of the unknown, threats to status and habit are common causes."
+ },
+ {
+  "id": "BUA201-053",
+  "topic": "3. Managers as Change Agents",
+  "question": "Which statement correctly contrasts change leadership with change management?",
+  "options": {
+   "A": "Change leadership provides vision and inspiration; change management provides plans, tools and control",
+   "B": "Change leadership answers 'how and when'; change management answers 'why and where to'",
+   "C": "Both mean exactly the same thing",
+   "D": "Change management is done only by the CEO"
+  },
+  "answer": "A",
+  "explanation": "Change leadership creates the vision and urgency (why and where to), while change management uses structured plans, timetables and tools (how and when)."
+ },
+ {
+  "id": "BUA201-054",
+  "topic": "4. Forms of Business Ownership",
+  "question": "A small enterprise is owned and operated entirely by family members across multiple generations. Despite strong trust and shared values, the firm experiences conflicts regarding succession and managerial competence. This issue most clearly illustrates the:",
+  "options": {
+   "A": "Managerial rigidity of public corporations",
+   "B": "Governance complexities inherent in family businesses",
+   "C": "Operational inefficiency of franchises",
+   "D": "Regulatory burden imposed by corporate law"
+  },
+  "answer": "B",
+  "explanation": "Family businesses benefit from trust and a long-term view, but their typical weaknesses are succession disputes and appointing relatives instead of qualified outsiders. That is a governance problem built into family firms, not a feature of public companies or franchises."
+ },
+ {
+  "id": "BUA201-055",
+  "topic": "4. Forms of Business Ownership",
+  "question": "An entrepreneur insists on maintaining complete managerial autonomy but simultaneously wants to minimize exposure of personal assets to business liabilities. Which ownership form most closely satisfies the second condition without fundamentally sacrificing the first?",
+  "options": {
+   "A": "Sole proprietorship",
+   "B": "Partnership",
+   "C": "Private limited company",
+   "D": "Cooperative society"
+  },
+  "answer": "C",
+  "explanation": "A private limited company gives owners limited liability, so personal assets are protected, while the owner can still keep close control of a small company. A sole proprietor keeps control but has unlimited liability."
+ },
+ {
+  "id": "BUA201-056",
+  "topic": "4. Forms of Business Ownership",
+  "question": "Which of the following scenarios best illustrates the principle of unlimited liability?",
+  "options": {
+   "A": "Investors lose only the value of their shares after a company collapses",
+   "B": "A company dissolves after shareholders withdraw their investments",
+   "C": "Partners share losses proportionally according to capital invested",
+   "D": "Business creditors claim the personal house of the business owner to settle debts"
+  },
+  "answer": "D",
+  "explanation": "Unlimited liability means the owner is personally responsible for all business debts, so creditors can take personal property such as a house. Losing only the value of one's shares is limited liability."
+ },
+ {
+  "id": "BUA201-057",
+  "topic": "4. Forms of Business Ownership",
+  "question": "An investor prefers a business arrangement where ownership is easily transferable without disrupting the organization’s existence. Which structure best fulfills this preference?",
+  "options": {
+   "A": "Limited liability company",
+   "B": "Sole proprietorship",
+   "C": "Partnership",
+   "D": "Cooperative society"
+  },
+  "answer": "A",
+  "explanation": "A limited liability company has perpetual succession and shares that can be transferred without ending the company. A partnership or sole proprietorship is disrupted when an owner leaves or dies."
+ },
+ {
+  "id": "BUA201-058",
+  "topic": "4. Forms of Business Ownership",
+  "question": "A group of farmers forms an organization primarily to increase bargaining power in selling their produce and to access cheaper inputs, while ensuring that each member retains equal voting rights regardless of capital contribution. This structure is best described as:",
+  "options": {
+   "A": "Franchise arrangement",
+   "B": "Marketing cooperative",
+   "C": "Private limited liability company",
+   "D": "Limited partnership"
+  },
+  "answer": "B",
+  "explanation": "A cooperative is owned by its members for their mutual benefit, with one member, one vote regardless of capital. A farmers' cooperative formed to sell produce jointly and buy cheaper inputs is a marketing cooperative."
+ },
+ {
+  "id": "BUA201-059",
+  "topic": "4. Forms of Business Ownership",
+  "question": "The principle of unlimited liability is most associated with which business structure?",
+  "options": {
+   "A": "Private limited company",
+   "B": "Cooperative",
+   "C": "Partnership",
+   "D": "Franchise"
+  },
+  "answer": "C",
+  "explanation": "In an ordinary partnership, partners have unlimited liability for the firm's debts, so personal assets can be taken. Private companies and registered cooperatives give their members limited liability."
+ },
+ {
+  "id": "BUA201-060",
+  "topic": "4. Forms of Business Ownership",
+  "question": "Which organizational structure allows members to have equal voting rights, regardless of capital contribution?",
+  "options": {
+   "A": "Private limited company",
+   "B": "Partnership",
+   "C": "Franchise",
+   "D": "Cooperative society"
+  },
+  "answer": "D",
+  "explanation": "A cooperative society runs on one member, one vote, regardless of how much capital each member put in. In companies, votes follow shareholding."
+ },
+ {
+  "id": "BUA201-061",
+  "topic": "4. Forms of Business Ownership",
+  "question": "A firm operating as a separate legal entity from its owners demonstrates:",
+  "options": {
+   "A": "Corporate personality",
+   "B": "Unlimited liability",
+   "C": "Mutual agency",
+   "D": "Perpetual partnership"
+  },
+  "answer": "A",
+  "explanation": "Corporate personality (separate legal entity) means a company exists legally apart from its owners: it can own property, sue and be sued. Unlimited liability and mutual agency are features of partnerships."
+ },
+ {
+  "id": "BUA201-062",
+  "topic": "4. Forms of Business Ownership",
+  "question": "The major weakness of sole proprietorship is:",
+  "options": {
+   "A": "Double taxation",
+   "B": "Limited capital access",
+   "C": "Separation of ownership and control",
+   "D": "Regulatory burden"
+  },
+  "answer": "B",
+  "explanation": "A sole proprietor depends on personal savings and loans, so limited access to capital is the main weakness that restricts growth. Double taxation and separation of ownership from control are company issues, not sole-trader ones."
+ },
+ {
+  "id": "BUA201-063",
+  "topic": "4. Forms of Business Ownership",
+  "question": "A PLC differs from a private company mainly in:",
+  "options": {
+   "A": "Legal personality",
+   "B": "Limited liability",
+   "C": "Public share subscription",
+   "D": "Corporate governance code"
+  },
+  "answer": "C",
+  "explanation": "Both private and public companies have legal personality and limited liability. The main difference is that a Plc can invite the public to subscribe for its shares, while a private company cannot."
+ },
+ {
+  "id": "BUA201-064",
+  "topic": "4. Forms of Business Ownership",
+  "question": "A cooperative society prioritises:",
+  "options": {
+   "A": "Investor wealth",
+   "B": "Stock exchange listing",
+   "C": "Capital market returns",
+   "D": "Member benefits"
+  },
+  "answer": "D",
+  "explanation": "A cooperative exists to serve its members' needs and shares surplus according to patronage, not to maximise returns for investors."
+ },
+ {
+  "id": "BUA201-065",
+  "topic": "4. Forms of Business Ownership",
+  "question": "A franchisor earns revenue through:",
+  "options": {
+   "A": "Royalties and fees",
+   "B": "Interest income",
+   "C": "Dividends only",
+   "D": "Debt instruments"
+  },
+  "answer": "A",
+  "explanation": "In a franchise, the franchisor grants the right to use its brand and business system and earns mainly through royalties and franchise fees."
+ },
+ {
+  "id": "BUA201-066",
+  "topic": "4. Forms of Business Ownership",
+  "question": "Which business form BEST balances limited liability and operational flexibility?",
+  "options": {
+   "A": "Sole proprietorship",
+   "B": "Private limited company",
+   "C": "Partnership",
+   "D": "Public limited company"
+  },
+  "answer": "B",
+  "explanation": "A private limited company gives limited liability but has fewer disclosure rules than a Plc, so it offers the best mix of protection and operational flexibility."
+ },
+ {
+  "id": "BUA201-067",
+  "topic": "4. Forms of Business Ownership",
+  "question": "The doctrine of separate legal entity mainly protects shareholders from:",
+  "options": {
+   "A": "Business losses",
+   "B": "Managerial inefficiency",
+   "C": "Unlimited liability",
+   "D": "Taxation"
+  },
+  "answer": "C",
+  "explanation": "Because a company is a separate legal entity, its debts are its own, so shareholders are protected from unlimited liability: they can lose only what they invested. They can still suffer business losses on their investment."
+ },
+ {
+  "id": "BUA201-068",
+  "topic": "4. Forms of Business Ownership",
+  "question": "In contrast to incorporated businesses, the legal doctrine underlying a sole proprietorship implies that the owner and the business are:",
+  "options": {
+   "A": "Financially linked but legally independent",
+   "B": "Protected by limited liability legislation",
+   "C": "Regulated as separate taxable bodies",
+   "D": "Treated as the exact same legal and economic entity"
+  },
+  "answer": "D",
+  "explanation": "A sole proprietorship has no separate legal personality: the owner and the business are the same legal and economic entity, so the owner bears all debts personally."
+ },
+ {
+  "id": "BUA201-069",
+  "topic": "4. Forms of Business Ownership",
+  "question": "Which of the following characteristics would most clearly indicate that a business is NOT operating as a sole proprietorship?",
+  "options": {
+   "A": "Profits are contractually distributed among several owners",
+   "B": "Business risks are personally borne by the owner",
+   "C": "The owner exercises direct managerial authority",
+   "D": "Profits accrue primarily to one individual"
+  },
+  "answer": "A",
+  "explanation": "Profits shared among several owners under an agreement point to a partnership, not a sole proprietorship, where all profit goes to one owner who bears all risk."
+ },
+ {
+  "id": "BUA201-070",
+  "topic": "4. Forms of Business Ownership",
+  "question": "A formal partnership agreement typically clarifies roles, capital contributions, and responsibilities among partners; however, it does NOT necessarily guarantee:",
+  "options": {
+   "A": "Procedures for sharing profits and losses",
+   "B": "Predetermined levels of income generation",
+   "C": "The formal allocation of managerial responsibilities",
+   "D": "Dispute resolution mechanisms"
+  },
+  "answer": "B",
+  "explanation": "A partnership agreement sets out capital, profit sharing, duties and dispute resolution, but it cannot guarantee how much income the business will earn."
+ },
+ {
+  "id": "BUA201-071",
+  "topic": "4. Forms of Business Ownership",
+  "question": "An entrepreneur intends to raise massive capital from several public investors while ensuring limited liability and the perpetual continuity of the business beyond the original owners. Which ownership structure best satisfies these conditions?",
+  "options": {
+   "A": "General Partnership",
+   "B": "Sole Proprietorship",
+   "C": "Limited Liability Company / Corporation",
+   "D": "Cooperative society"
+  },
+  "answer": "C",
+  "explanation": "A limited liability company (corporation), especially a public company, can raise capital from many investors, gives them limited liability and has perpetual succession beyond its founders."
+ },
+ {
+  "id": "BUA201-072",
+  "topic": "4. Forms of Business Ownership",
+  "question": "Which of the following organizational attributes would most clearly distinguish a corporation from both a sole proprietorship and a general partnership?",
+  "options": {
+   "A": "Shared participation in management decisions",
+   "B": "Informal formation through a verbal agreement",
+   "C": "Dependence on the owners’ personal technical skills for survival",
+   "D": "The existence of a separate legal personality from its owners"
+  },
+  "answer": "D",
+  "explanation": "A corporation has a separate legal personality from its owners. Sole proprietorships and general partnerships do not."
+ },
+ {
+  "id": "BUA201-073",
+  "topic": "4. Forms of Business Ownership",
+  "question": "A major limitation of the sole proprietorship form that often constrains long-term corporate expansion is:",
+  "options": {
+   "A": "The restricted capacity for large-scale capital mobilisation",
+   "B": "The strict statutory requirement for complex corporate governance structures",
+   "C": "Mandatory public financial reporting obligations",
+   "D": "The total separation between ownership and management"
+  },
+  "answer": "A",
+  "explanation": "A sole proprietor can only use personal savings and loans, so the capacity to raise large-scale capital is restricted, which limits long-term expansion."
+ },
+ {
+  "id": "BUA201-074",
+  "topic": "4. Forms of Business Ownership",
+  "question": "A business structure characterized by unified ownership, direct managerial control, and the total absence of a separate legal personality from its owner is most accurately described as:",
+  "options": {
+   "A": "A limited liability company",
+   "B": "A sole proprietorship",
+   "C": "A joint-stock enterprise",
+   "D": "A cooperative society"
+  },
+  "answer": "B",
+  "explanation": "A sole proprietorship has one owner, direct control by that owner and no separate legal personality from the owner."
+ },
+ {
+  "id": "BUA201-075",
+  "topic": "4. Forms of Business Ownership",
+  "question": "Which of the following statements most accurately reflects the nature of a Partnership?",
+  "options": {
+   "A": "It provides total limited liability protection for all general partners",
+   "B": "It is treated as a separate legal taxable entity from its owners",
+   "C": "It is an enterprise owned by two or more individuals bound by a contractual agreement",
+   "D": "It can raise capital by selling shares on the public stock exchange"
+  },
+  "answer": "C",
+  "explanation": "A partnership is a business owned by two or more persons bound by an agreement to carry on business together for profit. General partners have unlimited liability and cannot sell shares to the public."
+ },
+ {
+  "id": "BUA201-076",
+  "topic": "4. Forms of Business Ownership",
+  "question": "An aspiring business owner wishes to start a restaurant but does not want to create a business model from scratch. She pays a fee and ongoing royalties to a national fast-food chain in exchange for the right to use their brand name and proven operational processes. This business arrangement is a:",
+  "options": {
+   "A": "Corporate merger",
+   "B": "Sole proprietorship",
+   "C": "Cooperative",
+   "D": "Franchise agreement"
+  },
+  "answer": "D",
+  "explanation": "A franchise lets a franchisee use the franchisor's brand name and business system in return for fees and royalties, so she does not build a model from scratch."
+ },
+ {
+  "id": "BUA201-077",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "The Nigerian Code of Corporate Governance (NCCG) 2018 primarily seeks to:",
+  "options": {
+   "A": "Establish principles and practices guiding corporate governance",
+   "B": "Promote managerial efficiency in public institutions",
+   "C": "Regulate the training of corporate directors",
+   "D": "Ensure government ownership of strategic industries"
+  },
+  "answer": "A",
+  "explanation": "The Nigerian Code of Corporate Governance 2018, issued by the Financial Reporting Council, sets the principles and practices for how companies should be directed and controlled. It is not about state ownership or director training."
+ },
+ {
+  "id": "BUA201-078",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Participative leadership emphasises:",
+  "options": {
+   "A": "Leader authority in decision-making",
+   "B": "Collective involvement of followers in decision processes",
+   "C": "Strong hierarchical control of organisational activities",
+   "D": "Strategic motivation through rewards"
+  },
+  "answer": "B",
+  "explanation": "Participative leadership involves followers in decisions, drawing on their ideas before the leader decides. Keeping all authority with the leader is autocratic; strict hierarchy is control, not participation."
+ },
+ {
+  "id": "BUA201-079",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Which leadership theory proposes that effective leadership depends on the interaction between leader attributes and situational variables?",
+  "options": {
+   "A": "Behavioural theory",
+   "B": "Transformational theory",
+   "C": "Contingency theory",
+   "D": "Participative theory"
+  },
+  "answer": "C",
+  "explanation": "Contingency (situational) theories say effective leadership depends on how the leader's traits and style fit the situation. Behavioural theory looks only at what leaders do, not at the situation."
+ },
+ {
+  "id": "BUA201-080",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "A leader who motivates followers to exceed expectations through vision, inspiration, and charisma most closely reflects:",
+  "options": {
+   "A": "Transactional leadership",
+   "B": "Participative leadership",
+   "C": "Situational leadership",
+   "D": "Transformational leadership"
+  },
+  "answer": "D",
+  "explanation": "Transformational leadership inspires followers through vision, charisma and personal attention to go beyond what is expected. Transactional leadership relies on rewards and punishments for meeting agreed targets."
+ },
+ {
+  "id": "BUA201-081",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "A company that builds schools and hospitals for its host community is demonstrating:",
+  "options": {
+   "A": "Corporate social responsibility",
+   "B": "Strategic management",
+   "C": "Corporate governance",
+   "D": "Organizational restructuring"
+  },
+  "answer": "A",
+  "explanation": "Corporate social responsibility (CSR) is a firm's voluntary contribution to society beyond profit, such as building schools and hospitals for its host community. Corporate governance is about how the firm is directed and controlled."
+ },
+ {
+  "id": "BUA201-082",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Which leadership approach emphasises rewards and punishments to influence follower behaviour?",
+  "options": {
+   "A": "Transformational leadership",
+   "B": "Transactional leadership",
+   "C": "Servant leadership",
+   "D": "Democratic leadership"
+  },
+  "answer": "B",
+  "explanation": "Transactional leadership influences followers through rewards for meeting targets and punishments for failure. Transformational leadership inspires through vision instead."
+ },
+ {
+  "id": "BUA201-083",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Leadership ethics primarily requires leaders to:",
+  "options": {
+   "A": "Maximise shareholder returns through strategic decisions",
+   "B": "Follow organisational rules and corporate governance policies",
+   "C": "Guide others using principles such as honesty, fairness, and accountability",
+   "D": "Achieve organisational goals regardless of stakeholder interests"
+  },
+  "answer": "C",
+  "explanation": "Leadership ethics means guiding others by principles such as honesty, fairness, integrity and accountability. Maximising returns or meeting goals 'regardless of stakeholders' ignores the ethical side."
+ },
+ {
+  "id": "BUA201-084",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "In professional practice, standards are best described as:",
+  "options": {
+   "A": "Rules guiding ethical conduct within professional associations",
+   "B": "Legal instruments that regulate professional licensing",
+   "C": "Organisational policies governing managerial decisions",
+   "D": "Criteria used to evaluate the quality of performance or practice"
+  },
+  "answer": "D",
+  "explanation": "In professional practice, standards are criteria or measures for the quality of practice or performance, such as units of measurement, building regulations or ISO 9000. Rules guiding conduct are a code of conduct, not standards."
+ },
+ {
+  "id": "BUA201-085",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Which of the following leadership approaches emphasizes flexibility, adapting style to the competence and commitment of followers?",
+  "options": {
+   "A": "Situational leadership",
+   "B": "Transformational leadership",
+   "C": "Transactional leadership",
+   "D": "Participative leadership"
+  },
+  "answer": "A",
+  "explanation": "Situational leadership (Hersey and Blanchard) says leaders should adapt their style to the readiness of followers, meaning their competence and commitment. Transformational leadership focuses on vision instead."
+ },
+ {
+  "id": "BUA201-086",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "The leadership style where the manager makes all decisions unilaterally and expects compliance is:",
+  "options": {
+   "A": "Democratic",
+   "B": "Autocratic",
+   "C": "Participative",
+   "D": "Laissez-faire"
+  },
+  "answer": "B",
+  "explanation": "An autocratic leader makes decisions alone and expects subordinates to comply. Democratic or participative leaders involve followers, and laissez-faire leaders leave decisions to the group."
+ },
+ {
+  "id": "BUA201-087",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "When managers sacrifice short-term profits to build long-term stakeholder trust, this reflects:",
+  "options": {
+   "A": "Agency theory dominance",
+   "B": "Shareholder primacy",
+   "C": "Stakeholder capitalism",
+   "D": "Classical economic theory"
+  },
+  "answer": "C",
+  "explanation": "Stakeholder capitalism is when managers accept some short-term profit sacrifice to build long-term trust with employees, customers and the community. Shareholder primacy, the opposite view, puts short-term shareholder profit first."
+ },
+ {
+  "id": "BUA201-088",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Agency costs arise due to:",
+  "options": {
+   "A": "Market competition",
+   "B": "Inflation",
+   "C": "Trade liberalisation",
+   "D": "Divergence of interests"
+  },
+  "answer": "D",
+  "explanation": "Under agency theory, shareholders (principals) hire managers (agents). Agency costs arise from the divergence of interests between owners and managers, and from the cost of monitoring managers."
+ },
+ {
+  "id": "BUA201-089",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "An independent non-executive director enhances:",
+  "options": {
+   "A": "Monitoring effectiveness",
+   "B": "Executive power",
+   "C": "Operational efficiency",
+   "D": "Production output"
+  },
+  "answer": "A",
+  "explanation": "An independent non-executive director has no material ties to management or major shareholders, so INEDs mainly strengthen objective monitoring and oversight of management. They do not run daily operations."
+ },
+ {
+  "id": "BUA201-090",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Ethical decision-making based on “greatest good for greatest number” aligns with:",
+  "options": {
+   "A": "Deontology",
+   "B": "Utilitarianism",
+   "C": "Virtue ethics",
+   "D": "Ethical egoism"
+  },
+  "answer": "B",
+  "explanation": "Utilitarianism judges actions by their consequences and favours the greatest good for the greatest number. Deontology judges by duty and rules, and virtue ethics by moral character."
+ },
+ {
+  "id": "BUA201-091",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "A transformational leader differs from a transactional leader by focusing on:",
+  "options": {
+   "A": "Rewards and punishments",
+   "B": "Routine supervision",
+   "C": "Vision-driven change",
+   "D": "Standard operating procedures"
+  },
+  "answer": "C",
+  "explanation": "Transformational leaders focus on vision-driven change and inspiring followers. Rewards and punishments, routine supervision and standard procedures describe transactional management."
+ },
+ {
+  "id": "BUA201-092",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Corporate Social Responsibility aligns with:",
+  "options": {
+   "A": "Classical profit doctrine",
+   "B": "Agency theory",
+   "C": "Scientific management",
+   "D": "Stakeholder theory"
+  },
+  "answer": "D",
+  "explanation": "CSR fits stakeholder theory, which says firms are responsible to all groups that affect or are affected by them, not only shareholders. The classical profit doctrine argues the opposite."
+ },
+ {
+  "id": "BUA201-093",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "An autocratic leadership style may be effective when:",
+  "options": {
+   "A": "Crisis decisions are urgent",
+   "B": "Creativity is required",
+   "C": "Employee morale is high",
+   "D": "Decentralisation dominates"
+  },
+  "answer": "A",
+  "explanation": "An autocratic style, where the leader decides alone, can work best when urgent decisions are needed in a crisis. It suits creative work, high-morale teams and decentralised settings poorly."
+ },
+ {
+  "id": "BUA201-094",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Corporate governance failure often results in:",
+  "options": {
+   "A": "Stakeholder confidence",
+   "B": "Financial misreporting",
+   "C": "Market expansion",
+   "D": "Innovation growth"
+  },
+  "answer": "B",
+  "explanation": "Weak corporate governance often leads to financial misreporting, fraud and loss of stakeholder confidence. Good governance builds confidence; failure destroys it."
+ },
+ {
+  "id": "BUA201-095",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Ethical compliance differs from ethics because compliance is:",
+  "options": {
+   "A": "Voluntary",
+   "B": "Moral philosophy",
+   "C": "Law-driven",
+   "D": "Stakeholder-based"
+  },
+  "answer": "C",
+  "explanation": "Ethical compliance means obeying laws, regulations and rules, so it is driven by law. Ethics goes further, covering what is right even when no law requires it."
+ },
+ {
+  "id": "BUA201-096",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Corporate culture influences:",
+  "options": {
+   "A": "Exchange rate",
+   "B": "Inflation",
+   "C": "Capital structure",
+   "D": "Ethical climate"
+  },
+  "answer": "D",
+  "explanation": "Corporate culture directly shapes a firm's ethical climate: whether staff feel free to cut corners or to report wrongdoing. Exchange rates and inflation are outside the firm."
+ },
+ {
+  "id": "BUA201-097",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Leadership ethics influence:",
+  "options": {
+   "A": "Organisational trust",
+   "B": "Inflation",
+   "C": "Exchange rate",
+   "D": "PESTLE"
+  },
+  "answer": "A",
+  "explanation": "Leadership ethics most directly influence organisational trust: staff and stakeholders trust leaders who act honestly and fairly."
+ },
+ {
+  "id": "BUA201-098",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Ethical leadership enhances:",
+  "options": {
+   "A": "Inflation",
+   "B": "Reputation capital",
+   "C": "Forex access",
+   "D": "Market volatility"
+  },
+  "answer": "B",
+  "explanation": "Ethical leadership mainly enhances an organisation's reputation, which attracts customers, staff and investors."
+ },
+ {
+  "id": "BUA201-099",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Corporate restructuring may involve:",
+  "options": {
+   "A": "Inflation",
+   "B": "Exchange rate control",
+   "C": "Downsizing",
+   "D": "Market segmentation"
+  },
+  "answer": "C",
+  "explanation": "Corporate restructuring may involve downsizing, mergers, delayering or selling off divisions to improve performance."
+ },
+ {
+  "id": "BUA201-100",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Social responsibility reporting improves:",
+  "options": {
+   "A": "Inflation",
+   "B": "Forex supply",
+   "C": "Tax evasion",
+   "D": "Transparency"
+  },
+  "answer": "D",
+  "explanation": "Social responsibility (sustainability) reporting discloses a firm's social and environmental impact, which improves transparency."
+ },
+ {
+  "id": "BUA201-101",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Succession planning reduces:",
+  "options": {
+   "A": "Leadership vacuum",
+   "B": "Inflation",
+   "C": "Exchange volatility",
+   "D": "Debt ratio"
+  },
+  "answer": "A",
+  "explanation": "Succession planning prepares people to take over key positions, so it reduces the risk of a leadership vacuum when a leader leaves."
+ },
+ {
+  "id": "BUA201-102",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Corporate failure is often linked to:",
+  "options": {
+   "A": "High CSR",
+   "B": "Weak governance",
+   "C": "Stakeholder engagement",
+   "D": "Ethical leadership"
+  },
+  "answer": "B",
+  "explanation": "Corporate failure is often linked to weak corporate governance. High CSR, stakeholder engagement and ethical leadership reduce the risk of failure."
+ },
+ {
+  "id": "BUA201-103",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Which combination BEST explains why management is regarded as a semi-profession rather than a full profession?",
+  "options": {
+   "A": "Absence of profit motive and ethical codes",
+   "B": "Lack of theoretical knowledge and formal training",
+   "C": "Free entry and absence of statutory regulation",
+   "D": "Dependence on intuition rather than principles"
+  },
+  "answer": "C",
+  "explanation": "Management is often called a semi-profession because entry is free: there is no compulsory licence and no statutory regulation, so anyone can be appointed a manager. Management does have a body of knowledge and formal training, so lack of theory is not the reason."
+ },
+ {
+  "id": "BUA201-104",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "A profession differs from an occupation mainly because it:",
+  "options": {
+   "A": "Guarantees higher income",
+   "B": "Requires long years of experience",
+   "C": "Involves human relations",
+   "D": "Enforces discipline through a recognized professional body"
+  },
+  "answer": "D",
+  "explanation": "A profession differs from an ordinary occupation mainly because a recognised professional body enforces discipline: it licenses members, sets standards and can sanction misconduct. A profession does not guarantee a high income."
+ },
+ {
+  "id": "BUA201-105",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "A manager using strict controls in a crisis but participative methods during stability reflects:",
+  "options": {
+   "A": "Situational application of Theory X and Y",
+   "B": "Theory X assumptions",
+   "C": "Theory Y assumptions",
+   "D": "Behavioral leadership"
+  },
+  "answer": "A",
+  "explanation": "Using strict control in a crisis but participation in stable times is applying Theory X and Theory Y situationally, matching assumptions to circumstances."
+ },
+ {
+  "id": "BUA201-106",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Which organizational practice aligns MOST with Theory Y?",
+  "options": {
+   "A": "Tight supervision",
+   "B": "Job enrichment and empowerment",
+   "C": "Centralized decision-making",
+   "D": "Punitive control systems"
+  },
+  "answer": "B",
+  "explanation": "Theory Y assumes people like work and seek responsibility, so it fits job enrichment, empowerment and participation. Tight supervision and punishment reflect Theory X."
+ },
+ {
+  "id": "BUA201-107",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Which situation represents a breach of professional integrity under NIM ethics?",
+  "options": {
+   "A": "Refusing assignments beyond competence",
+   "B": "Declining gifts from clients",
+   "C": "Manipulating reports to protect management image",
+   "D": "Updating professional skills"
+  },
+  "answer": "C",
+  "explanation": "Manipulating reports to protect management's image breaches integrity and honesty, which are NIM values. Refusing work beyond one's competence or declining gifts shows ethical conduct."
+ },
+ {
+  "id": "BUA201-108",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "A major objective of corporate governance is to resolve conflicts between:",
+  "options": {
+   "A": "Management and customers",
+   "B": "Shareholders and government",
+   "C": "Employees and trade unions",
+   "D": "Owners and managers"
+  },
+  "answer": "D",
+  "explanation": "Corporate governance mainly resolves conflicts between owners (shareholders) and managers, the agency problem that arises when ownership is separated from control."
+ },
+ {
+  "id": "BUA201-109",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Under NCCG 2018, board independence is mainly intended to:",
+  "options": {
+   "A": "Strengthen accountability and oversight",
+   "B": "Reduce company costs",
+   "C": "Increase executive power",
+   "D": "Promote government control"
+  },
+  "answer": "A",
+  "explanation": "Board independence under the NCCG 2018 is meant to strengthen accountability and oversight of management, with independent directors bringing objective judgement."
+ },
+ {
+  "id": "BUA201-110",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Which leadership theory argues that no single leadership style is universally effective?",
+  "options": {
+   "A": "Trait theory",
+   "B": "Contingency theory",
+   "C": "Behavioral theory",
+   "D": "Charismatic theory"
+  },
+  "answer": "B",
+  "explanation": "Contingency (situational) theory argues that no single leadership style is effective in every situation; the best style depends on the circumstances."
+ },
+ {
+  "id": "BUA201-111",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "A leader who changes style based on follower maturity is applying:",
+  "options": {
+   "A": "Trait theory",
+   "B": "Autocratic leadership",
+   "C": "Situational leadership theory",
+   "D": "Bureaucratic leadership"
+  },
+  "answer": "C",
+  "explanation": "Situational leadership theory (Hersey and Blanchard) says leaders should adapt their style to the maturity or readiness of followers."
+ },
+ {
+  "id": "BUA201-112",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "Corporate governance frameworks (such as the NCCG 2018) primarily exist to ensure that:",
+  "options": {
+   "A": "Executive compensation is linked directly to short-term stock prices",
+   "B": "Managers maximize short-term profits for shareholders at the expense of other stakeholders",
+   "C": "Firms maintain absolute monopoly dominance over competitors in their industries",
+   "D": "Organisational decisions reflect accountability, transparency, integrity, and responsible oversight"
+  },
+  "answer": "D",
+  "explanation": "Governance frameworks such as the NCCG 2018 ensure decisions reflect accountability, transparency, integrity and responsible oversight, not short-term profit at others' expense."
+ },
+ {
+  "id": "BUA201-113",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "A manager wants to transition away from merely punishing subordinates for mistakes. Instead, she begins to mentor them, provides challenging opportunities, and inspires them to look beyond their personal interests toward the broader organizational vision. According to leadership theories, this manager is exhibiting:",
+  "options": {
+   "A": "Transformational/Inspirational leadership",
+   "B": "Transactional leadership",
+   "C": "Free-rein leadership",
+   "D": "Autocratic leadership"
+  },
+  "answer": "A",
+  "explanation": "Mentoring, giving challenging opportunities and inspiring followers toward a broader vision are the marks of transformational leadership. Relying on punishment is transactional."
+ },
+ {
+  "id": "BUA201-114",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "During an internal audit, an employee discovers that top executives have been forging dates to hide major financial losses. Despite severe pressure from her boss to drop the matter, she conducts a secret investigation and reports the fraudulent scheme directly to the board of directors. In business ethics, this employee is acting as a:",
+  "options": {
+   "A": "Corporate rationalizer",
+   "B": "Whistle-blower",
+   "C": "Strikebreaker",
+   "D": "Fiduciary director"
+  },
+  "answer": "B",
+  "explanation": "A whistle-blower reports wrongdoing, such as fraud, to those who can act on it. The NCCG 2018 requires a whistleblowing framework so staff can report unethical conduct safely."
+ },
+ {
+  "id": "BUA201-115",
+  "topic": "5. Corporate Governance, Leadership and Management as a Profession",
+  "question": "When a modern corporation consciously balances its legal, economic, ethical, and social decisions to protect the interests of its owners, employees, customers, and the communities in which it operates, the firm is demonstrating:",
+  "options": {
+   "A": "Absolute advantage",
+   "B": "Penetration pricing",
+   "C": "Corporate social responsibility (CSR)",
+   "D": "Contingency planning"
+  },
+  "answer": "C",
+  "explanation": "Corporate social responsibility is a firm balancing its economic, legal, ethical and social responsibilities to owners, employees, customers and communities."
+ },
+ {
+  "id": "BUA201-116",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Which of the following leaders is known for introducing the “Performance with Purpose” initiative?",
+  "options": {
+   "A": "Elon Musk",
+   "B": "Satya Nadella",
+   "C": "Aliko Dangote",
+   "D": "Indra Nooyi"
+  },
+  "answer": "D",
+  "explanation": "Indra Nooyi, as CEO of PepsiCo, introduced 'Performance with Purpose', linking profit to healthier products, sustainability and people. Do not confuse it with Polman's responsible capitalism or Elumelu's Africapitalism."
+ },
+ {
+  "id": "BUA201-117",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "The principal analytical value of studying the biographies of successful managers (such as Ibukun Awosika or Cosmas Maduka) in management education lies primarily in its ability to:",
+  "options": {
+   "A": "Extract transferable managerial lessons from real-life leadership experiences",
+   "B": "Replace formal management theories with practical intuition",
+   "C": "Demonstrate that leadership success is entirely driven by innate personality traits",
+   "D": "Provide historical documentation of corporate financial outcomes"
+  },
+  "answer": "A",
+  "explanation": "Studying successful managers such as Ibukun Awosika or Cosmas Maduka helps students extract transferable lessons from real leadership experience. It complements theory rather than replacing it."
+ },
+ {
+  "id": "BUA201-118",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "According to the biographic study of successful global managers, which executive is famous for utilizing a highly competitive \"Rank and Yank\" evaluation system and adopting Six Sigma to drastically improve corporate efficiency?",
+  "options": {
+   "A": "Satya Nadella",
+   "B": "Jack Welch",
+   "C": "Indra Nooyi",
+   "D": "Elon Musk"
+  },
+  "answer": "B",
+  "explanation": "Jack Welch at General Electric used performance-based ranking ('rank and yank': reward the top 20%, dismiss the bottom 10%) and introduced Six Sigma in the mid-1990s."
+ },
+ {
+  "id": "BUA201-119",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "As part of a corporate turnaround strategy, Satya Nadella transformed Microsoft’s corporate culture by shifting the organization away from a highly competitive \"know-it-all\" environment toward an empathy-driven:",
+  "options": {
+   "A": "\"Command and control\" culture",
+   "B": "Autocratic structure",
+   "C": "\"Learn-it-all\" culture",
+   "D": "\"Rank and Yank\" culture"
+  },
+  "answer": "C",
+  "explanation": "Satya Nadella changed Microsoft from a 'know-it-all' culture into a 'learn-it-all' culture, built on growth mindset and empathy. 'Rank and yank' was Welch's approach at GE."
+ },
+ {
+  "id": "BUA201-120",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Aliko Dangote's main business strategy, moving from importing cement and sugar to producing them in Nigeria, is known as:",
+  "options": {
+   "A": "Strategic divestment",
+   "B": "Africapitalism",
+   "C": "Performance with Purpose",
+   "D": "Import substitution"
+  },
+  "answer": "D",
+  "explanation": "Import substitution means making at home what the country used to import, saving foreign exchange and creating jobs. Strategic divestment describes Otedola, and Africapitalism describes Elumelu."
+ },
+ {
+  "id": "BUA201-121",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Femi Otedola's sale of his stake in Forte Oil in 2019 to concentrate on electricity generation through Geregu Power is best described as:",
+  "options": {
+   "A": "Strategic divestment",
+   "B": "Import substitution",
+   "C": "Backward integration",
+   "D": "Horizontal integration"
+  },
+  "answer": "A",
+  "explanation": "Divestment means selling a business or stake to free capital for a better opportunity. Otedola sold Forte Oil to reposition into power generation."
+ },
+ {
+  "id": "BUA201-122",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "The name 'Coscharis' comes from:",
+  "options": {
+   "A": "Two towns in Anambra State",
+   "B": "The founder's first name and his wife's name",
+   "C": "The names of the founder's two sons",
+   "D": "A BMW model"
+  },
+  "answer": "B",
+  "explanation": "Cosmas Maduka formed the name from 'Cos' (Cosmas) and 'Charis' from his wife Charity."
+ },
+ {
+  "id": "BUA201-123",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Under the Igbo apprenticeship system (Igba Boi), the apprentice usually:",
+  "options": {
+   "A": "Trains for a few months and receives a salary",
+   "B": "Signs a written contract filed in court",
+   "C": "Trains for 5 to 7 years under a master trader and then receives settlement capital",
+   "D": "Receives capital before starting training"
+  },
+  "answer": "C",
+  "explanation": "Igba Boi is a trust-based, community-enforced system: the apprentice trains for about 5 to 7 years, then the master 'settles' him with capital to start his own business."
+ },
+ {
+  "id": "BUA201-124",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "In 2015, Ibukun Awosika became the first woman to:",
+  "options": {
+   "A": "Lead Access Bank",
+   "B": "Found a cement company in Nigeria",
+   "C": "Govern the Central Bank of Nigeria",
+   "D": "Chair First Bank of Nigeria"
+  },
+  "answer": "D",
+  "explanation": "Ibukun Awosika, founder of The Chair Centre Group, became the first woman to chair First Bank of Nigeria in 2015 and served until 2021."
+ },
+ {
+  "id": "BUA201-125",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Tony Elumelu's philosophy that Africa's private sector can transform the continent through long-term investment creating both economic prosperity and social wealth is called:",
+  "options": {
+   "A": "Africapitalism",
+   "B": "Responsible capitalism",
+   "C": "Performance with Purpose",
+   "D": "Stakeholder primacy"
+  },
+  "answer": "A",
+  "explanation": "Africapitalism is Elumelu's philosophy. Responsible capitalism is linked with Paul Polman and Performance with Purpose with Indra Nooyi."
+ },
+ {
+  "id": "BUA201-126",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Standard Trust Bank, led by Tony Elumelu, merged with which bank in 2005?",
+  "options": {
+   "A": "Diamond Bank",
+   "B": "United Bank for Africa (UBA)",
+   "C": "First Bank of Nigeria",
+   "D": "Access Bank"
+  },
+  "answer": "B",
+  "explanation": "Standard Trust Bank merged with UBA in 2005. Diamond Bank later merged with Access Bank under Herbert Wigwe."
+ },
+ {
+  "id": "BUA201-127",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Herbert Wigwe led the merger of Access Bank with Diamond Bank, completed in 2019. This made Access Bank:",
+  "options": {
+   "A": "A cooperative bank",
+   "B": "A subsidiary of First Bank",
+   "C": "Nigeria's largest bank",
+   "D": "A merchant bank"
+  },
+  "answer": "C",
+  "explanation": "The Access–Diamond merger made Access Nigeria's largest bank, a contribution to banking consolidation and corporate expansion."
+ },
+ {
+  "id": "BUA201-128",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Under Jack Welch's vitality curve ('rank and yank'), what happens to the bottom 10% of managers each year?",
+  "options": {
+   "A": "They receive bonuses and stock options",
+   "B": "They are kept and developed",
+   "C": "They are promoted to chief executives",
+   "D": "They are dismissed"
+  },
+  "answer": "D",
+  "explanation": "Welch's system rewarded the top 20%, developed the middle 70% and dismissed the bottom 10%."
+ },
+ {
+  "id": "BUA201-129",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "A Lagos firm with 200 managers copies Jack Welch's vitality curve. How many managers fall in the top group to be rewarded?",
+  "options": {
+   "A": "20",
+   "B": "40",
+   "C": "100",
+   "D": "140"
+  },
+  "answer": "B",
+  "explanation": "The top group is 20%: 200 × 0.20 = 40 managers. The middle 70% is 140 and the bottom 10% is 20."
+ },
+ {
+  "id": "BUA201-130",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Paul Polman, as CEO of Unilever, stopped giving quarterly earnings guidance to investors because he argued that:",
+  "options": {
+   "A": "Quarterly targets push managers into short-term decisions",
+   "B": "Investors did not read the reports",
+   "C": "Unilever was about to be sold",
+   "D": "The law no longer required any reports"
+  },
+  "answer": "A",
+  "explanation": "Polman attacked short-termism: quarterly targets push managers toward short-term decisions. He also launched the Unilever Sustainable Living Plan (2010)."
+ },
+ {
+  "id": "BUA201-131",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Which manager is correctly matched with his or her signature idea?",
+  "options": {
+   "A": "Indra Nooyi – Six Sigma",
+   "B": "Satya Nadella – cloud-first and growth mindset",
+   "C": "Jack Welch – Performance with Purpose",
+   "D": "Elon Musk – Sustainable Living Plan"
+  },
+  "answer": "B",
+  "explanation": "Nadella turned Microsoft cloud-first with a growth-mindset culture. Six Sigma belongs to Welch, Performance with Purpose to Nooyi, and the Sustainable Living Plan to Polman."
+ },
+ {
+  "id": "BUA201-132",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "A CEO wants to change her company by building a culture where employees keep learning and experimenting, rather than by ranking and dismissing staff. Whose approach should she follow?",
+  "options": {
+   "A": "Jack Welch",
+   "B": "Femi Otedola",
+   "C": "Satya Nadella",
+   "D": "Aliko Dangote"
+  },
+  "answer": "C",
+  "explanation": "Nadella drove change through culture, empathy and learning ('learn-it-all'), while Welch drove it through hard targets, ranking and restructuring."
+ },
+ {
+  "id": "BUA201-133",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Indra Nooyi grouped PepsiCo's products into 'fun for you', 'better for you' and 'good for you' and grew the healthier ones. This reflects:",
+  "options": {
+   "A": "Import substitution",
+   "B": "Strategic divestment into power",
+   "C": "Rank and yank",
+   "D": "A shift toward healthier product diversification"
+  },
+  "answer": "D",
+  "explanation": "Under Performance with Purpose, Nooyi shifted PepsiCo toward healthier products, a move toward healthier product diversification."
+ },
+ {
+  "id": "BUA201-134",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "Which core management lesson is most closely linked with Cosmas Maduka and the Igbo apprenticeship system?",
+  "options": {
+   "A": "Mentorship and succession planning",
+   "B": "Import substitution",
+   "C": "High-risk technological innovation",
+   "D": "Quarterly earnings guidance"
+  },
+  "answer": "A",
+  "explanation": "Igba Boi builds lasting enterprise through mentorship and succession: masters train apprentices and settle them into their own businesses."
+ },
+ {
+  "id": "BUA201-135",
+  "topic": "6. Case Studies of Successful Managers",
+  "question": "The Dangote Refinery at Lekki, Lagos, commissioned in 2023, was built mainly to:",
+  "options": {
+   "A": "Export cement to Europe",
+   "B": "Reduce Nigeria's dependence on imported fuel",
+   "C": "Replace the Central Bank",
+   "D": "Produce electricity for Geregu"
+  },
+  "answer": "B",
+  "explanation": "With a designed capacity of 650,000 barrels a day, the refinery aims to reduce Nigeria's dependence on imported fuel, in line with Dangote's import-substitution strategy."
+ },
+ {
+  "id": "BUA201-136",
+  "topic": "7. The Business Environment",
+  "question": "A manager analyzing employees’ skills, financial resources, and company culture is primarily studying the:",
+  "options": {
+   "A": "External business environment",
+   "B": "Competitive environment",
+   "C": "Internal business environment",
+   "D": "Regulatory environment"
+  },
+  "answer": "C",
+  "explanation": "The internal environment is made up of factors inside the firm that management can control: staff and their skills, finance, culture and structure. Competitors, regulators and the wider economy sit in the external environment."
+ },
+ {
+  "id": "BUA201-137",
+  "topic": "7. The Business Environment",
+  "question": "In SWOT analysis, an increase in government taxes affecting a company’s profit is best classified as:",
+  "options": {
+   "A": "Strength",
+   "B": "Weakness",
+   "C": "Opportunity",
+   "D": "Threat"
+  },
+  "answer": "D",
+  "explanation": "In SWOT, threats are external factors that can harm the firm, such as a government tax increase. Strengths and weaknesses are internal; an opportunity is an external factor that helps."
+ },
+ {
+  "id": "BUA201-138",
+  "topic": "7. The Business Environment",
+  "question": "The concept that firms must continuously monitor environmental changes in order to survive is commonly referred to as:",
+  "options": {
+   "A": "Environmental scanning",
+   "B": "Structural centralization",
+   "C": "Bureaucratic management",
+   "D": "Corporate restructuring"
+  },
+  "answer": "A",
+  "explanation": "Environmental scanning is the continuous monitoring and analysis of the external environment to detect changes that may affect the business. It helps firms adapt in time; restructuring is a response, not the monitoring itself."
+ },
+ {
+  "id": "BUA201-139",
+  "topic": "7. The Business Environment",
+  "question": "Which of the following best illustrates a socio-cultural environmental influence?",
+  "options": {
+   "A": "Changes in taxation policy",
+   "B": "Changes in consumer values and lifestyle",
+   "C": "Changes in exchange rate policy",
+   "D": "Changes in patent regulations"
+  },
+  "answer": "B",
+  "explanation": "The socio-cultural environment covers values, lifestyles, beliefs, religion and social norms, so a change in consumer values is socio-cultural. Taxation and exchange-rate policy are political or economic factors."
+ },
+ {
+  "id": "BUA201-140",
+  "topic": "7. The Business Environment",
+  "question": "A rapid change in consumer lifestyle leading to a decline in demand for traditional products is primarily an aspect of the:",
+  "options": {
+   "A": "Economic environment",
+   "B": "Political environment",
+   "C": "Socio-cultural environment",
+   "D": "Technological environment"
+  },
+  "answer": "C",
+  "explanation": "A change in consumer lifestyle and values is a socio-cultural factor in the external environment. Economic factors are things like income, inflation and interest rates."
+ },
+ {
+  "id": "BUA201-141",
+  "topic": "7. The Business Environment",
+  "question": "A company continuously scanning competitor pricing, new technologies, and customer preferences is engaging in:",
+  "options": {
+   "A": "Financial planning",
+   "B": "Operational control",
+   "C": "Human resource management",
+   "D": "Environmental scanning"
+  },
+  "answer": "D",
+  "explanation": "Environmental scanning is the ongoing monitoring of the external environment, such as competitors' prices, new technology and changing customer tastes. Strategic planning uses the results but is not the monitoring itself."
+ },
+ {
+  "id": "BUA201-142",
+  "topic": "7. The Business Environment",
+  "question": "The internal business environment includes:",
+  "options": {
+   "A": "Employees, company culture, and resources",
+   "B": "Competitors, suppliers, and regulators",
+   "C": "Political and economic conditions",
+   "D": "Social trends and lifestyle"
+  },
+  "answer": "A",
+  "explanation": "The internal environment covers factors within the organisation: employees, culture, resources and structure. Competitors, suppliers, regulators and political conditions are external."
+ },
+ {
+  "id": "BUA201-143",
+  "topic": "7. The Business Environment",
+  "question": "PESTLE analysis is most useful during:",
+  "options": {
+   "A": "Performance appraisal",
+   "B": "Environmental scanning",
+   "C": "Inventory control",
+   "D": "Budget variance analysis"
+  },
+  "answer": "B",
+  "explanation": "PESTLE (political, economic, socio-cultural, technological, legal, environmental) is a framework for environmental scanning of the macro environment. It is not used for appraisals, stock control or budget variances."
+ },
+ {
+  "id": "BUA201-144",
+  "topic": "7. The Business Environment",
+  "question": "Economic recession reduces consumer demand primarily due to:",
+  "options": {
+   "A": "Increased liquidity",
+   "B": "Stable forex",
+   "C": "Reduced disposable income",
+   "D": "Market liberalisation"
+  },
+  "answer": "C",
+  "explanation": "A recession lowers incomes and raises unemployment, so households have less disposable income and cut spending. That is why demand falls."
+ },
+ {
+  "id": "BUA201-145",
+  "topic": "7. The Business Environment",
+  "question": "Internal environment analysis includes:",
+  "options": {
+   "A": "PESTLE",
+   "B": "Government policy",
+   "C": "Inflation rate",
+   "D": "SWOT strength evaluation"
+  },
+  "answer": "D",
+  "explanation": "Internal environment analysis looks at the firm's strengths and weaknesses, the internal half of SWOT. PESTLE, government policy and inflation are external factors."
+ },
+ {
+  "id": "BUA201-146",
+  "topic": "7. The Business Environment",
+  "question": "SWOT opportunities arise from:",
+  "options": {
+   "A": "External environment",
+   "B": "Internal weaknesses",
+   "C": "Organisational culture",
+   "D": "Financial ratios"
+  },
+  "answer": "A",
+  "explanation": "In SWOT, opportunities and threats come from the external environment; strengths and weaknesses are internal."
+ },
+ {
+  "id": "BUA201-147",
+  "topic": "7. The Business Environment",
+  "question": "Strategic flexibility enhances:",
+  "options": {
+   "A": "Market exit",
+   "B": "Risk absorption",
+   "C": "Governance failure",
+   "D": "Inflation"
+  },
+  "answer": "B",
+  "explanation": "Strategic flexibility is the ability to change plans and resources quickly, so the firm can absorb shocks and adapt to environmental change."
+ },
+ {
+  "id": "BUA201-148",
+  "topic": "7. The Business Environment",
+  "question": "Sustainable competitive advantage arises from resources that are:",
+  "options": {
+   "A": "Common and accessible",
+   "B": "Easily transferable",
+   "C": "Rare and inimitable",
+   "D": "Short-term oriented"
+  },
+  "answer": "C",
+  "explanation": "Sustainable competitive advantage comes from resources that are valuable, rare and hard to imitate (the resource-based view). Common, easily copied resources give no lasting edge."
+ },
+ {
+  "id": "BUA201-149",
+  "topic": "7. The Business Environment",
+  "question": "Which environmental factor poses the MOST uncertainty to businesses?",
+  "options": {
+   "A": "Internal resources",
+   "B": "Organizational culture",
+   "C": "Employee morale",
+   "D": "Political instability"
+  },
+  "answer": "D",
+  "explanation": "The greatest uncertainty comes from what lies outside management's control, such as political instability. Internal resources, culture and morale can be managed."
+ },
+ {
+  "id": "BUA201-150",
+  "topic": "7. The Business Environment",
+  "question": "A manufacturing firm imports raw materials from Europe. Recently, rising inflation, regulatory changes, and severe foreign exchange instability have drastically increased the firm's cost structure. In business environment analysis, these forces are best classified as:",
+  "options": {
+   "A": "Macro-environmental forces",
+   "B": "Internal organizational variables",
+   "C": "Micro-environmental forces",
+   "D": "Operational inefficiencies"
+  },
+  "answer": "A",
+  "explanation": "Inflation, regulatory changes and exchange-rate instability are macro (general) environmental forces: they come from the wider economy and affect all firms. Micro forces are close actors such as suppliers and customers."
+ },
+ {
+  "id": "BUA201-151",
+  "topic": "7. The Business Environment",
+  "question": "According to the PESTLE analysis model, changes in government tax policies, tariffs, and trade regulations are evaluated under which environmental factor?",
+  "options": {
+   "A": "Sociocultural environment",
+   "B": "Political environment",
+   "C": "Technological environment",
+   "D": "Ecological environment"
+  },
+  "answer": "B",
+  "explanation": "Government tax policy, tariffs and trade regulations are political factors in PESTLE, reflecting government decisions. Once passed into binding law, compliance with them is a legal matter."
+ },
+ {
+  "id": "BUA201-152",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "A multinational company expanding its factory operations must coordinate funding, purchase of materials, and recording of transactions. This illustrates the importance of:",
+  "options": {
+   "A": "Departmental independence",
+   "B": "Centralized leadership",
+   "C": "Cross-functional coordination",
+   "D": "Operational monopoly"
+  },
+  "answer": "C",
+  "explanation": "Cross-functional coordination means finance, purchasing (operations) and accounting working together on one goal. Expanding a factory needs money, materials and records at the same time, so no department can act alone."
+ },
+ {
+  "id": "BUA201-153",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Which of the following best distinguishes consumer products from industrial products?",
+  "options": {
+   "A": "Consumer products are distributed through wholesalers only",
+   "B": "Consumer products are always cheaper than industrial products",
+   "C": "Industrial products are only sold internationally",
+   "D": "Industrial products are used in further production processes"
+  },
+  "answer": "D",
+  "explanation": "Industrial products are bought by organisations to produce other goods or services, while consumer products are used directly by final users. Price, channel or country does not decide the category; the use does."
+ },
+ {
+  "id": "BUA201-154",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Which factor most strongly influences rural consumer purchasing decisions in Nigeria?",
+  "options": {
+   "A": "Product durability and functional value",
+   "B": "Brand prestige and aesthetics",
+   "C": "Online advertising campaigns",
+   "D": "Celebrity endorsement"
+  },
+  "answer": "A",
+  "explanation": "Rural Nigerian consumers usually have lower incomes and put durability and value for money first, so firms sell affordable sachets and bulk packs. Brand prestige, online adverts and celebrity endorsement matter more in urban markets."
+ },
+ {
+  "id": "BUA201-155",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Within an organisation, the department responsible for hiring, training, and managing employees is:",
+  "options": {
+   "A": "Operations management",
+   "B": "Human Resource Management",
+   "C": "Marketing management",
+   "D": "Corporate governance"
+  },
+  "answer": "B",
+  "explanation": "Human Resource Management is the function that recruits, trains, rewards and manages employees. Operations runs production and marketing deals with customers."
+ },
+ {
+  "id": "BUA201-156",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "A company defines its market as all individuals and organisations who currently buy or may potentially buy its product, regardless of location. This definition reflects the concept of market as:",
+  "options": {
+   "A": "A geographical exchange centre for goods and services",
+   "B": "A system of wholesalers and retailers",
+   "C": "A network of potential and actual buyers",
+   "D": "A commercial location for price negotiation"
+  },
+  "answer": "C",
+  "explanation": "In the modern view, a market is all individuals and organisations that are actual or potential buyers of a product, wherever they are. The old view of a market as a physical place of exchange is too narrow."
+ },
+ {
+  "id": "BUA201-157",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "A company produces large quantities of goods but fails to coordinate with finance and accounting departments. The most likely consequence is:",
+  "options": {
+   "A": "Increased product innovation",
+   "B": "Improved financial reporting",
+   "C": "Higher customer satisfaction",
+   "D": "Operational inefficiency and financial mismanagement"
+  },
+  "answer": "D",
+  "explanation": "Functional areas depend on each other. If production ignores finance and accounting, costs, funding and records go out of step, leading to inefficiency and poor financial control."
+ },
+ {
+  "id": "BUA201-158",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "When the HR department evaluates employees to determine whether they need additional skills or training, it is performing:",
+  "options": {
+   "A": "Performance appraisal",
+   "B": "Workforce planning",
+   "C": "Compensation review",
+   "D": "Organisational restructuring"
+  },
+  "answer": "A",
+  "explanation": "Performance appraisal is the regular evaluation of each employee's work to find strengths and skill gaps, which then guide training. Compensation review deals with pay, and workforce restructuring changes the organisation itself."
+ },
+ {
+  "id": "BUA201-159",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Market segmentation improves strategy by:",
+  "options": {
+   "A": "Reducing governance costs",
+   "B": "Enhancing targeting precision",
+   "C": "Increasing debt ratio",
+   "D": "Minimising capital structure"
+  },
+  "answer": "B",
+  "explanation": "Segmentation divides a broad market into groups with similar needs, so the firm can target the right customers precisely and tailor its offer. It is a marketing tool, not a finance or governance one."
+ },
+ {
+  "id": "BUA201-160",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Positioning refers to:",
+  "options": {
+   "A": "Physical shelf placement",
+   "B": "Distribution logistics",
+   "C": "Brand perception relative to competitors",
+   "D": "Financial leverage"
+  },
+  "answer": "C",
+  "explanation": "Positioning is crafting a distinct, desirable image of the product in target customers' minds relative to competitors. It is about perception, not physical shelf placement or distribution."
+ },
+ {
+  "id": "BUA201-161",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Training effectiveness is best measured using:",
+  "options": {
+   "A": "Debt-equity ratio",
+   "B": "Market share",
+   "C": "Share price",
+   "D": "Behavioural and performance metrics"
+  },
+  "answer": "D",
+  "explanation": "Training effectiveness is best measured by changes in trainees' behaviour and job performance (Kirkpatrick's levels: reaction, learning, behaviour, results). Share price or market share are too remote from training."
+ },
+ {
+  "id": "BUA201-162",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "The 4Ps of marketing exclude:",
+  "options": {
+   "A": "People",
+   "B": "Promotion",
+   "C": "Price",
+   "D": "Product"
+  },
+  "answer": "A",
+  "explanation": "The 4Ps of the marketing mix are Product, Price, Place and Promotion. 'People' belongs to the extended 7Ps used for services, not the original 4Ps."
+ },
+ {
+  "id": "BUA201-163",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "If marketing overestimates demand, operations may face:",
+  "options": {
+   "A": "Underproduction",
+   "B": "Excess inventory",
+   "C": "Liquidity crisis",
+   "D": "Regulatory penalty"
+  },
+  "answer": "B",
+  "explanation": "Functional areas are interdependent. If marketing overestimates demand and production follows the forecast, operations ends up with excess inventory: money tied up, storage costs and possible write-offs."
+ },
+ {
+  "id": "BUA201-164",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Employee engagement improves:",
+  "options": {
+   "A": "Inflation",
+   "B": "Forex stability",
+   "C": "Productivity",
+   "D": "Debt ratio"
+  },
+  "answer": "C",
+  "explanation": "High employee engagement mainly improves productivity, because engaged staff put more effort and commitment into their work."
+ },
+ {
+  "id": "BUA201-165",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Employee turnover increases:",
+  "options": {
+   "A": "Liquidity",
+   "B": "Capital structure",
+   "C": "Governance quality",
+   "D": "Training cost"
+  },
+  "answer": "D",
+  "explanation": "High labour turnover means staff keep leaving and must be replaced, which raises recruitment and training costs."
+ },
+ {
+  "id": "BUA201-166",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Autonomy in teams improves:",
+  "options": {
+   "A": "Motivation",
+   "B": "Inflation",
+   "C": "Forex stability",
+   "D": "Market crash"
+  },
+  "answer": "A",
+  "explanation": "Giving teams more autonomy mainly improves motivation, because people value control over how they do their work."
+ },
+ {
+  "id": "BUA201-167",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Which decision BEST demonstrates the marketing concept?",
+  "options": {
+   "A": "Producing at lowest cost",
+   "B": "Starting production after market research",
+   "C": "Aggressive selling",
+   "D": "Reducing advertising expenses"
+  },
+  "answer": "B",
+  "explanation": "The marketing concept starts from customer needs: find out what customers want first (market research), then produce it. Producing at lowest cost is the production concept and aggressive selling is the selling concept."
+ },
+ {
+  "id": "BUA201-168",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Which HR activity MOST directly supports change management?",
+  "options": {
+   "A": "Payroll administration",
+   "B": "Recruitment only",
+   "C": "Training and development",
+   "D": "Job evaluation"
+  },
+  "answer": "C",
+  "explanation": "Training and development most directly supports change management, because it equips staff with the skills needed for new ways of working."
+ },
+ {
+  "id": "BUA201-169",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Which marketing strategy is MOST effective for rural markets?",
+  "options": {
+   "A": "Premium pricing",
+   "B": "Online promotion",
+   "C": "Brand prestige",
+   "D": "Smaller pack sizes and affordability"
+  },
+  "answer": "D",
+  "explanation": "Rural consumers put affordability and value first, so smaller pack sizes (sachets) work best. Premium pricing, online promotion and brand prestige suit urban buyers more."
+ },
+ {
+  "id": "BUA201-170",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Urban consumers are more responsive to brand switching mainly due to:",
+  "options": {
+   "A": "High exposure to alternatives",
+   "B": "Low literacy",
+   "C": "Limited options",
+   "D": "Cultural resistance"
+  },
+  "answer": "A",
+  "explanation": "Urban consumers switch brands more easily mainly because they are exposed to many alternatives through supermarkets, adverts and online shopping."
+ },
+ {
+  "id": "BUA201-171",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "In strategic marketing, the primary purpose of utilizing Segmentation, Targeting, and Positioning (STP) is to enable firms to:",
+  "options": {
+   "A": "Standardise a single product for all consumer categories",
+   "B": "Identify and serve specific customer groups more effectively",
+   "C": "Eliminate competition within the marketplace",
+   "D": "Reduce operational costs through pure mass production"
+  },
+  "answer": "B",
+  "explanation": "STP (segmentation, targeting, positioning) lets a firm identify distinct customer groups, choose the most attractive and serve them more effectively. It is the opposite of one standard product for everyone."
+ },
+ {
+  "id": "BUA201-172",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Which of the following combinations most accurately represents the \"core functional areas\" of a business, as opposed to \"managerial processes\"?",
+  "options": {
+   "A": "Planning and organising",
+   "B": "Supervision and control",
+   "C": "Marketing and human resource management",
+   "D": "Leadership and motivation"
+  },
+  "answer": "C",
+  "explanation": "Functional areas are the main departments of a business: marketing, HRM, finance, accounting and production. Planning, organising, leading and controlling are managerial processes used in all of them."
+ },
+ {
+  "id": "BUA201-173",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "When analysing consumer demographics in Nigeria, urban consumer markets typically differ from rural markets primarily because:",
+  "options": {
+   "A": "Digital adoption is significantly higher in rural markets than in urban centres",
+   "B": "Rural consumers exhibit a stronger preference for highly priced luxury branded products",
+   "C": "Urban consumers rely predominantly on traditional barter systems",
+   "D": "Urban consumers generally possess greater purchasing power, product exposure, and higher disposable income"
+  },
+  "answer": "D",
+  "explanation": "Urban consumers generally have higher incomes, more disposable income and more exposure to products. Rural consumers have lower incomes and less access to digital tools and luxury brands."
+ },
+ {
+  "id": "BUA201-174",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "From a strategic marketing perspective, a market may include producers and institutions, but it is conceptually defined primarily by the presence of:",
+  "options": {
+   "A": "Actual or potential buyers capable of demand",
+   "B": "Intermediaries facilitating exchange",
+   "C": "Sellers competing for market share",
+   "D": "Regulatory authorities supervising transactions"
+  },
+  "answer": "A",
+  "explanation": "A market is defined by the presence of actual or potential buyers able to demand a product. Sellers and intermediaries take part in it, but buyers define it."
+ },
+ {
+  "id": "BUA201-175",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "A distinguishing feature of rural consumer markets in many developing economies is that:",
+  "options": {
+   "A": "Formal retail chains heavily dominate distribution channels",
+   "B": "Infrastructure and logistics constraints heavily shape purchasing behaviour",
+   "C": "Electronic commerce accounts for the absolute majority of transactions",
+   "D": "Rural consumers possess much higher disposable income levels than urban consumers"
+  },
+  "answer": "B",
+  "explanation": "In rural markets, poor roads, power and logistics shape what people can buy and where, so kiosks and open markets dominate. Formal retail chains and e-commerce are mainly urban."
+ },
+ {
+  "id": "BUA201-176",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "When a company focuses its marketing strategy on a clearly defined group of consumers whose needs differ from the broader mass market, it is applying the principle of:",
+  "options": {
+   "A": "Competitive parity",
+   "B": "Price leadership",
+   "C": "Market segmentation",
+   "D": "Product standardisation"
+  },
+  "answer": "C",
+  "explanation": "Market segmentation divides a market into groups with different needs so the firm can focus on a clearly defined group, rather than treating everyone the same."
+ },
+ {
+  "id": "BUA201-177",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Human Resource Management (HRM) is most comprehensively understood as:",
+  "options": {
+   "A": "The administrative unit solely responsible for employee documentation and payroll",
+   "B": "The process of strictly hiring external candidates for organizational roles",
+   "C": "The function concerned primarily with staff discipline, punishment, and legal compliance",
+   "D": "The system through which organizations recruit, develop, motivate, and manage people to achieve organizational objectives"
+  },
+  "answer": "D",
+  "explanation": "HRM is the whole system for recruiting, developing, motivating and managing people to achieve organisational goals, not just payroll or discipline."
+ },
+ {
+  "id": "BUA201-178",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "Which activity falls outside the scope of marketing within an organisation?",
+  "options": {
+   "A": "Organising the entire manufacturing workforce to perform factory assembly functions",
+   "B": "Determining pricing strategies for new products",
+   "C": "Managing and motivating the firm's sales force",
+   "D": "Coordinating after-sales customer support"
+  },
+  "answer": "A",
+  "explanation": "Marketing covers activities such as pricing, selling and customer support. Organising the factory workforce to assemble products belongs to production (operations) management."
+ },
+ {
+  "id": "BUA201-179",
+  "topic": "8. Functional Areas I: Marketing and Human Resources",
+  "question": "The concept of the \"marketing mix\" refers most precisely to:",
+  "options": {
+   "A": "The physical distribution systems that deliver goods to consumers",
+   "B": "A combination of strategic variables (Product, Price, Place, Promotion) used to influence target markets",
+   "C": "Only the promotional activities undertaken by the advertising department",
+   "D": "Random price adjustments aimed at improving short-term sales volume"
+  },
+  "answer": "B",
+  "explanation": "The marketing mix is the combination of Product, Price, Place and Promotion that a firm adjusts to influence its target market."
+ },
+ {
+  "id": "BUA201-180",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "A company producing smartphones evaluates defect rates and implements procedures to ensure consistent product quality. Which operations function is being performed?",
+  "options": {
+   "A": "Inventory planning",
+   "B": "Capacity utilization",
+   "C": "Quality control",
+   "D": "Process forecasting"
+  },
+  "answer": "C",
+  "explanation": "Quality control means checking output against set standards so defects are found and products stay consistent. Inventory planning, capacity use and forecasting deal with stock levels, output volume and demand, not product quality."
+ },
+ {
+  "id": "BUA201-181",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "When a firm decides how much of its profit to distribute to shareholders versus reinvesting in the business, the decision belongs primarily to:",
+  "options": {
+   "A": "Accounting management",
+   "B": "Production management",
+   "C": "Marketing strategy",
+   "D": "Dividend decision in financial management"
+  },
+  "answer": "D",
+  "explanation": "The dividend decision is one of finance's three core decisions: how much profit to pay shareholders and how much to keep as retained earnings for growth. Accounting records the figures but does not make this choice."
+ },
+ {
+  "id": "BUA201-182",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "A technology company led by Satya Nadella introduces a new production system that improves efficiency and reduces waste. Which functional area is primarily responsible?",
+  "options": {
+   "A": "Operations management",
+   "B": "Finance",
+   "C": "Accounting",
+   "D": "Corporate relations"
+  },
+  "answer": "A",
+  "explanation": "Operations (production) management turns inputs into outputs and is responsible for efficiency, waste reduction and production systems. Who leads the company does not change which function owns the production system."
+ },
+ {
+  "id": "BUA201-183",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Which functional area would most directly record the revenue generated after a successful product launch?",
+  "options": {
+   "A": "Finance",
+   "B": "Accounting",
+   "C": "Marketing",
+   "D": "Operations"
+  },
+  "answer": "B",
+  "explanation": "Accounting records, classifies and reports transactions, so it records the revenue from a product launch. Marketing creates the sales and finance decides how to use money, but recording is accounting's job."
+ },
+ {
+  "id": "BUA201-184",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Which functional area primarily ensures that raw materials, labor, and machinery are transformed into finished goods?",
+  "options": {
+   "A": "Marketing",
+   "B": "Financial management",
+   "C": "Production and operations management",
+   "D": "Accounting"
+  },
+  "answer": "C",
+  "explanation": "Production and operations management transforms inputs such as raw materials, labour and machinery into finished goods. Finance funds the process and accounting records it, but neither transforms inputs."
+ },
+ {
+  "id": "BUA201-185",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "A company analyzing whether to fund expansion through loans or issuing shares is making which financial decision?",
+  "options": {
+   "A": "Investment decision",
+   "B": "Dividend decision",
+   "C": "Liquidity decision",
+   "D": "Financing decision"
+  },
+  "answer": "D",
+  "explanation": "The financing decision is about where the money comes from: debt (loans) or equity (shares). The investment decision chooses which projects to put money into; the dividend decision shares out profit."
+ },
+ {
+  "id": "BUA201-186",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Which functional area would most likely analyze the financial impact of a new factory before it is built?",
+  "options": {
+   "A": "Finance department",
+   "B": "Production department",
+   "C": "Marketing department",
+   "D": "Human resource department"
+  },
+  "answer": "A",
+  "explanation": "The finance function evaluates large projects, such as a new factory, before money is committed (the investment decision). Production will run the factory, but finance judges its financial impact first."
+ },
+ {
+  "id": "BUA201-187",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "The functional area that provides information for taxation, auditing, and regulatory reporting is primarily:",
+  "options": {
+   "A": "Finance",
+   "B": "Accounting",
+   "C": "Operations",
+   "D": "Marketing"
+  },
+  "answer": "B",
+  "explanation": "Accounting provides the records and reports used for tax returns, audits and regulatory filings. Finance uses that information to make funding and investment decisions but does not produce it."
+ },
+ {
+  "id": "BUA201-188",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Which statement best explains the relationship between accounting and financial management?",
+  "options": {
+   "A": "Accounting allocates funds while finance records transactions",
+   "B": "Finance prepares financial statements while accounting analyzes them",
+   "C": "Accounting provides financial information that finance uses for decision making",
+   "D": "Finance determines profits while accounting distributes dividends"
+  },
+  "answer": "C",
+  "explanation": "Accounting records and reports financial information; finance uses that information to make decisions about raising and using funds. The roles are often reversed in wrong options."
+ },
+ {
+  "id": "BUA201-189",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Which financial decision involves evaluating potential projects before committing funds?",
+  "options": {
+   "A": "Liquidity management",
+   "B": "Dividend decision",
+   "C": "Cost allocation",
+   "D": "Investment decision"
+  },
+  "answer": "D",
+  "explanation": "The investment decision evaluates possible projects or assets before committing funds, choosing those that add most value. The dividend decision deals with distributing profit."
+ },
+ {
+  "id": "BUA201-190",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Working capital is calculated as:",
+  "options": {
+   "A": "Current assets minus current liabilities",
+   "B": "Total assets minus liabilities",
+   "C": "Equity minus debt",
+   "D": "Revenue minus expenses"
+  },
+  "answer": "A",
+  "explanation": "Working capital = current assets - current liabilities. It shows the funds available for day-to-day operations. Total assets minus total liabilities gives equity, not working capital."
+ },
+ {
+  "id": "BUA201-191",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "A high current ratio may indicate:",
+  "options": {
+   "A": "Insolvency",
+   "B": "Liquidity strength or idle assets",
+   "C": "Excessive leverage",
+   "D": "Strong profitability"
+  },
+  "answer": "B",
+  "explanation": "A high current ratio (current assets ÷ current liabilities) usually shows strong liquidity, but a very high ratio may mean idle assets, such as too much cash or stock not being used productively."
+ },
+ {
+  "id": "BUA201-192",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Just-in-time systems are vulnerable to:",
+  "options": {
+   "A": "Stable demand",
+   "B": "Excess inventory",
+   "C": "Supply chain disruptions",
+   "D": "Bureaucracy"
+  },
+  "answer": "C",
+  "explanation": "Just-in-time keeps very little stock and receives inputs only when needed, so it is especially vulnerable to supply chain disruptions such as port delays, bad roads or forex shortages."
+ },
+ {
+  "id": "BUA201-193",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Total Quality Management emphasises:",
+  "options": {
+   "A": "Inspection at end-stage",
+   "B": "Capital restructuring",
+   "C": "Downsizing",
+   "D": "Continuous improvement"
+  },
+  "answer": "D",
+  "explanation": "Total Quality Management is an organisation-wide commitment to quality and customer satisfaction through continuous improvement. Inspecting only at the end is quality control, not TQM."
+ },
+ {
+  "id": "BUA201-194",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "A budget primarily functions as a tool for:",
+  "options": {
+   "A": "Planning and control",
+   "B": "Motivation only",
+   "C": "Legal compliance",
+   "D": "Ethical enforcement"
+  },
+  "answer": "A",
+  "explanation": "A budget is a financial plan expressed in figures, used for planning ahead and for control by comparing actual results with planned results. It is not mainly a legal or ethical tool."
+ },
+ {
+  "id": "BUA201-195",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "A high debt-equity ratio indicates:",
+  "options": {
+   "A": "Low risk",
+   "B": "High leverage",
+   "C": "Strong liquidity",
+   "D": "Operational efficiency"
+  },
+  "answer": "B",
+  "explanation": "A high debt-equity ratio means the firm relies heavily on borrowed funds, which is high financial leverage (gearing) and higher financial risk, not strong liquidity."
+ },
+ {
+  "id": "BUA201-196",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Liquidity ratios measure ability to meet:",
+  "options": {
+   "A": "Long-term debt",
+   "B": "Profit targets",
+   "C": "Short-term obligations",
+   "D": "Market share"
+  },
+  "answer": "C",
+  "explanation": "Liquidity ratios, such as the current ratio, measure a firm's ability to meet short-term obligations as they fall due. Long-term debt is assessed with gearing ratios."
+ },
+ {
+  "id": "BUA201-197",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Productivity is best defined as:",
+  "options": {
+   "A": "Revenue growth",
+   "B": "Employee satisfaction",
+   "C": "Capital expansion",
+   "D": "Output divided by input"
+  },
+  "answer": "D",
+  "explanation": "Productivity = output ÷ input. It shows how efficiently resources are turned into output. Revenue growth can happen even when productivity falls."
+ },
+ {
+  "id": "BUA201-198",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Net profit margin measures:",
+  "options": {
+   "A": "Profitability",
+   "B": "Liquidity",
+   "C": "Efficiency",
+   "D": "Solvency"
+  },
+  "answer": "A",
+  "explanation": "Net profit margin = net profit ÷ revenue × 100. It is a profitability ratio showing how much profit each naira of sales produces."
+ },
+ {
+  "id": "BUA201-199",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Operations strategy must align with:",
+  "options": {
+   "A": "Tax rate",
+   "B": "Corporate strategy",
+   "C": "Stock exchange",
+   "D": "Informal structure"
+  },
+  "answer": "B",
+  "explanation": "Operations strategy must align with corporate strategy: a low-cost firm needs efficient mass production, while a premium firm needs quality and flexibility."
+ },
+ {
+  "id": "BUA201-200",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Budget variance analysis supports:",
+  "options": {
+   "A": "Market segmentation",
+   "B": "Corporate personality",
+   "C": "Strategic correction",
+   "D": "Legal reform"
+  },
+  "answer": "C",
+  "explanation": "Variance analysis compares actual results with the budget, so managers can take corrective action when results differ from plan."
+ },
+ {
+  "id": "BUA201-201",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Dividend policy affects:",
+  "options": {
+   "A": "Production cost",
+   "B": "Market demand",
+   "C": "HR recruitment",
+   "D": "Retained earnings"
+  },
+  "answer": "D",
+  "explanation": "Dividend policy decides how much profit is paid out and how much is retained, so it directly affects retained earnings available for growth."
+ },
+ {
+  "id": "BUA201-202",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Financial planning involves forecasting:",
+  "options": {
+   "A": "Cash flows",
+   "B": "Exchange rates only",
+   "C": "Employee morale",
+   "D": "Political risk only"
+  },
+  "answer": "A",
+  "explanation": "Financial planning means forecasting future cash flows and funding needs, so the firm can arrange money before it is required."
+ },
+ {
+  "id": "BUA201-203",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Venture capital is most suitable for:",
+  "options": {
+   "A": "Mature firms",
+   "B": "Startups with high growth potential",
+   "C": "Cooperatives",
+   "D": "NGOs"
+  },
+  "answer": "B",
+  "explanation": "Venture capital suits start-ups with high growth potential: investors take equity and accept high risk in return for possible high rewards. Mature firms can use cheaper sources."
+ },
+ {
+  "id": "BUA201-204",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Cash flow statement measures:",
+  "options": {
+   "A": "Profitability",
+   "B": "Governance quality",
+   "C": "Liquidity movement",
+   "D": "Market segmentation"
+  },
+  "answer": "C",
+  "explanation": "The statement of cash flows shows the movement of cash into and out of a business over a period (operating, investing and financing). Profit is shown in the income statement."
+ },
+ {
+  "id": "BUA201-205",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Economies of scale reduce:",
+  "options": {
+   "A": "Risk",
+   "B": "Ethics",
+   "C": "Governance",
+   "D": "Unit cost"
+  },
+  "answer": "D",
+  "explanation": "Economies of scale mean that as output grows, unit (average) cost falls, through bulk buying, specialised machines and cheaper finance."
+ },
+ {
+  "id": "BUA201-206",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "A rights issue increases:",
+  "options": {
+   "A": "Share capital",
+   "B": "Debt",
+   "C": "Leverage",
+   "D": "Insolvency"
+  },
+  "answer": "A",
+  "explanation": "A rights issue offers new shares to existing shareholders in proportion to their holdings, so it increases share capital (equity), not debt or leverage."
+ },
+ {
+  "id": "BUA201-207",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Outsourcing improves efficiency when:",
+  "options": {
+   "A": "All functions are externalised",
+   "B": "Core competence is protected",
+   "C": "Governance is weak",
+   "D": "Debt is high"
+  },
+  "answer": "B",
+  "explanation": "Outsourcing improves efficiency when the firm keeps its core competence in-house and outsources the rest. Handing out every function weakens the firm."
+ },
+ {
+  "id": "BUA201-208",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Internal audit strengthens:",
+  "options": {
+   "A": "Market segmentation",
+   "B": "Exchange rate",
+   "C": "Operational control",
+   "D": "Corporate culture"
+  },
+  "answer": "C",
+  "explanation": "Internal audit checks that controls work and records are reliable, so it strengthens operational control."
+ },
+ {
+  "id": "BUA201-209",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Cost-volume-profit analysis determines:",
+  "options": {
+   "A": "Governance level",
+   "B": "Inflation",
+   "C": "Leadership style",
+   "D": "Break-even point"
+  },
+  "answer": "D",
+  "explanation": "Cost-volume-profit analysis finds the break-even point: the output at which total revenue equals total cost, giving no profit and no loss."
+ },
+ {
+  "id": "BUA201-210",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Cash budgeting assists in:",
+  "options": {
+   "A": "Avoiding insolvency",
+   "B": "Increasing debt",
+   "C": "Reducing ethics",
+   "D": "Market share"
+  },
+  "answer": "A",
+  "explanation": "A cash budget forecasts receipts and payments month by month, so the firm can see shortfalls early and avoid running out of cash (insolvency)."
+ },
+ {
+  "id": "BUA201-211",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Capital rationing requires managers to:",
+  "options": {
+   "A": "Accept all projects",
+   "B": "Prioritise high-return projects",
+   "C": "Avoid planning",
+   "D": "Increase debt blindly"
+  },
+  "answer": "B",
+  "explanation": "Capital rationing means funds are limited, so managers must prioritise the projects with the highest returns instead of accepting every project."
+ },
+ {
+  "id": "BUA201-212",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "A business continually reports strong, positive profits on its income statement over the fiscal year, but it repeatedly struggles to pay its suppliers and meet short-term financial obligations due to delayed receipts from customers. This situation most directly reflects a problem of:",
+  "options": {
+   "A": "Revenue instability",
+   "B": "Asset misallocation",
+   "C": "Cash flow management",
+   "D": "Capital inadequacy"
+  },
+  "answer": "C",
+  "explanation": "A firm can show a profit on its income statement but still run short of cash if customers pay late. That is a cash flow management problem, which is why cash budgets matter."
+ },
+ {
+  "id": "BUA201-213",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "A manufacturing firm improves its overall efficiency by identifying bottlenecks, reducing waste, coordinating procurement with production schedules, and ensuring the timely distribution of finished goods. This improvement is primarily associated with:",
+  "options": {
+   "A": "Market expansion",
+   "B": "Financial restructuring",
+   "C": "Product diversification",
+   "D": "Process optimisation"
+  },
+  "answer": "D",
+  "explanation": "Removing bottlenecks, cutting waste and coordinating purchasing, production and distribution improve how the production process runs, which is process optimisation in operations."
+ },
+ {
+  "id": "BUA201-214",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Financial statements (like the Balance Sheet and Income Statement) are particularly important to managers because they:",
+  "options": {
+   "A": "Provide structured information about an organization’s financial condition and historical performance",
+   "B": "Completely replace the need for strategic planning",
+   "C": "Primarily serve government regulatory and taxation purposes only",
+   "D": "Eliminate the need for budgeting processes in decision-making"
+  },
+  "answer": "A",
+  "explanation": "Financial statements give structured information about a firm's financial position and past performance, which managers use for planning and control. They do not replace budgets or strategy."
+ },
+ {
+  "id": "BUA201-215",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "Which figure on the income statement is found by subtracting cost of sales from total sales revenue?",
+  "options": {
+   "A": "Net profit",
+   "B": "Gross profit",
+   "C": "Operating expenses",
+   "D": "Owner's equity"
+  },
+  "answer": "B",
+  "explanation": "Gross profit = Revenue (sales) - Cost of sales (cost of goods sold). Net profit comes after operating expenses are also deducted."
+ },
+ {
+  "id": "BUA201-216",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "An entrepreneur sells student survival packs for ₦1,000 each. The variable cost of one pack is ₦600 and total monthly fixed costs (rent, advertising) are ₦30,000. How many packs must she sell to break even?",
+  "options": {
+   "A": "30 packs",
+   "B": "50 packs",
+   "C": "75 packs",
+   "D": "100 packs"
+  },
+  "answer": "C",
+  "explanation": "Contribution per unit = selling price - variable cost = ₦1,000 - ₦600 = ₦400. Break-even units = fixed costs ÷ contribution per unit = ₦30,000 ÷ ₦400 = 75 packages."
+ },
+ {
+  "id": "BUA201-217",
+  "topic": "9. Functional Areas II: Accounting, Finance and Production",
+  "question": "A small business owner reviews her balance sheet at month end. The business holds ₦1,000,000 in cash and inventory (assets) and owes ₦400,000 to the bank (liabilities). Using the accounting equation, what is the owner's equity?",
+  "options": {
+   "A": "₦400,000",
+   "B": "₦600,000",
+   "C": "₦1,000,000",
+   "D": "₦1,400,000"
+  },
+  "answer": "B",
+  "explanation": "The accounting equation is Assets = Liabilities + Owner's equity. So equity = ₦1,000,000 - ₦400,000 = ₦600,000."
+ },
+ {
+  "id": "BUA201-218",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "A firm forced to frequently adjust its product price because of unstable currency exchange rates is primarily responding to:",
+  "options": {
+   "A": "Monetary tightening",
+   "B": "Fiscal decentralisation",
+   "C": "Foreign exchange volatility",
+   "D": "Labour market reforms"
+  },
+  "answer": "C",
+  "explanation": "Foreign exchange volatility means the naira's value against other currencies keeps changing, so import costs and prices must be adjusted often. Monetary tightening is a central bank raising interest rates, a different issue."
+ },
+ {
+  "id": "BUA201-219",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "A firm that begins selling products through online platforms instead of only physical stores is responding mainly to:",
+  "options": {
+   "A": "Economic liberalisation",
+   "B": "Inflation control policy",
+   "C": "Exchange-rate stabilization",
+   "D": "Digitisation pressure"
+  },
+  "answer": "D",
+  "explanation": "Digitisation means using digital technology in business, such as selling through online platforms and apps. Moving sales online is a response to digitisation, not to inflation or exchange-rate policy."
+ },
+ {
+  "id": "BUA201-220",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "A firm that integrates supplier operations into its production chain to reduce dependency is pursuing:",
+  "options": {
+   "A": "Backward vertical integration",
+   "B": "Conglomerate diversification",
+   "C": "Market penetration",
+   "D": "Horizontal integration"
+  },
+  "answer": "A",
+  "explanation": "Backward (vertical) integration means moving into the earlier stage of your supply chain, such as producing your own raw materials. It reduces dependence on suppliers, unlike conglomerate diversification into unrelated industries."
+ },
+ {
+  "id": "BUA201-221",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "High inflation primarily distorts:",
+  "options": {
+   "A": "Market segmentation",
+   "B": "Cost forecasting",
+   "C": "Corporate governance",
+   "D": "Leadership style"
+  },
+  "answer": "B",
+  "explanation": "High inflation makes prices and costs change quickly and unpredictably, which distorts cost forecasting, budgeting and planning. It does not directly change governance or leadership style."
+ },
+ {
+  "id": "BUA201-222",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "Exchange rate volatility increases risk for firms that are:",
+  "options": {
+   "A": "Labour-intensive",
+   "B": "Export-oriented only",
+   "C": "Import-dependent",
+   "D": "Family-owned"
+  },
+  "answer": "C",
+  "explanation": "Firms that depend on imported raw materials or machinery must buy foreign currency, so exchange-rate swings raise their costs and risk most. Export earnings can partly offset depreciation for exporters."
+ },
+ {
+  "id": "BUA201-223",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "A firm expanding into unrelated industries is pursuing:",
+  "options": {
+   "A": "Horizontal integration",
+   "B": "Backward integration",
+   "C": "Retrenchment",
+   "D": "Conglomerate diversification"
+  },
+  "answer": "D",
+  "explanation": "Conglomerate diversification means moving into unrelated businesses, as Dangote Group did with cement, sugar, salt, fertiliser and refining. Horizontal integration buys competitors at the same stage."
+ },
+ {
+  "id": "BUA201-224",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "In Nigeria, infrastructural deficiencies primarily increase:",
+  "options": {
+   "A": "Logistics cost",
+   "B": "Governance transparency",
+   "C": "Workforce productivity",
+   "D": "Strategic stability"
+  },
+  "answer": "A",
+  "explanation": "Poor roads, ports, rail and power force firms to spend more on transport, storage, generators and delays, so infrastructure deficits mainly raise logistics and operating costs."
+ },
+ {
+  "id": "BUA201-225",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "Inflation may benefit debtors because:",
+  "options": {
+   "A": "Interest rates fall",
+   "B": "Real value of debt declines",
+   "C": "Currency appreciates",
+   "D": "Liquidity increases"
+  },
+  "answer": "B",
+  "explanation": "Inflation may benefit debtors because the real value of the money they owe falls: they repay with money that buys less than when they borrowed."
+ },
+ {
+  "id": "BUA201-226",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "High operating cost due to generators reflects:",
+  "options": {
+   "A": "Internal inefficiency",
+   "B": "Corporate governance issue",
+   "C": "External infrastructure challenge",
+   "D": "Ethical lapse"
+  },
+  "answer": "C",
+  "explanation": "Running generators because public power supply is poor is a response to an external infrastructure challenge, not an internal inefficiency or a governance lapse."
+ },
+ {
+  "id": "BUA201-227",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "Horizontal integration reduces:",
+  "options": {
+   "A": "Production cost",
+   "B": "Regulatory oversight",
+   "C": "Corporate governance",
+   "D": "Market competition"
+  },
+  "answer": "D",
+  "explanation": "Horizontal integration means buying or merging with a competitor at the same stage of production, which reduces the number of rivals and so reduces market competition."
+ },
+ {
+  "id": "BUA201-228",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "Import substitution strategy reduces:",
+  "options": {
+   "A": "Forex exposure",
+   "B": "Market share",
+   "C": "Productivity",
+   "D": "Liquidity"
+  },
+  "answer": "A",
+  "explanation": "Import substitution means producing locally what was previously imported, which reduces the firm's need for foreign currency and so its exposure to forex risk."
+ },
+ {
+  "id": "BUA201-229",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "Innovation strategy supports:",
+  "options": {
+   "A": "Bureaucracy",
+   "B": "Competitive advantage",
+   "C": "Cost rigidity",
+   "D": "Market exit"
+  },
+  "answer": "B",
+  "explanation": "An innovation strategy supports competitive advantage by giving the firm new products, processes or business models that rivals do not have."
+ },
+ {
+  "id": "BUA201-230",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "Market penetration strategy aims at:",
+  "options": {
+   "A": "New markets",
+   "B": "Diversification",
+   "C": "Existing market growth",
+   "D": "Retrenchment"
+  },
+  "answer": "C",
+  "explanation": "Market penetration (Ansoff) means growing sales of existing products in existing markets. Selling in new markets is market development; new products in new markets is diversification."
+ },
+ {
+  "id": "BUA201-231",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "Benchmarking improves:",
+  "options": {
+   "A": "Inflation control",
+   "B": "Tax compliance",
+   "C": "Market exit",
+   "D": "Best practice adoption"
+  },
+  "answer": "D",
+  "explanation": "Benchmarking means comparing the firm with leading firms to identify and adopt best practices."
+ },
+ {
+  "id": "BUA201-232",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "Risk diversification reduces:",
+  "options": {
+   "A": "Exposure variability",
+   "B": "Liquidity",
+   "C": "Governance",
+   "D": "Culture"
+  },
+  "answer": "A",
+  "explanation": "Diversifying risk across different activities reduces the variability of overall returns: a loss in one area is cushioned by others."
+ },
+ {
+  "id": "BUA201-233",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "Economic liberalisation increases:",
+  "options": {
+   "A": "Monopoly",
+   "B": "Competition",
+   "C": "Centralisation",
+   "D": "Governance rigidity"
+  },
+  "answer": "B",
+  "explanation": "Economic liberalisation removes restrictions and opens markets, which increases competition."
+ },
+ {
+  "id": "BUA201-234",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "Organisational learning supports:",
+  "options": {
+   "A": "Bureaucracy",
+   "B": "Cost rigidity",
+   "C": "Innovation",
+   "D": "Strategic drift"
+  },
+  "answer": "C",
+  "explanation": "Organisational learning (a learning organisation keeps learning, adapting and changing) supports innovation, not bureaucracy or strategic drift."
+ },
+ {
+  "id": "BUA201-235",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "A diversified firm reduces risk through:",
+  "options": {
+   "A": "Market concentration",
+   "B": "Retrenchment",
+   "C": "Downsizing",
+   "D": "Portfolio spread"
+  },
+  "answer": "D",
+  "explanation": "A diversified firm spreads its risk across a portfolio of businesses, so a loss in one is cushioned by others."
+ },
+ {
+  "id": "BUA201-236",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "When firms adapt digital technologies (like Flutterwave or Paystack) and innovative practices in response to infrastructural gaps and competitive pressures in Nigeria, they are primarily demonstrating:",
+  "options": {
+   "A": "Environmental adaptation",
+   "B": "Managerial centralisation",
+   "C": "Market insulation",
+   "D": "Regulatory compliance"
+  },
+  "answer": "A",
+  "explanation": "Nigerian firms that adopt digital tools such as Flutterwave or Paystack to work around infrastructure gaps and competition are adapting to their environment."
+ },
+ {
+  "id": "BUA201-237",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "In the context of the Nigerian macro-environment, how do severe foreign exchange (FX) constraints and the sharp depreciation of the Naira most directly impact domestic manufacturing businesses?",
+  "options": {
+   "A": "They completely eliminate the threat of foreign competition",
+   "B": "They make the importation of raw materials, machinery, and technology significantly more expensive",
+   "C": "They automatically decrease the national unemployment rate",
+   "D": "They force all banks to lower their interest rates"
+  },
+  "answer": "B",
+  "explanation": "When the naira depreciates and forex is scarce, firms need more naira to buy each dollar, so imported raw materials, machinery and technology become much more expensive."
+ },
+ {
+  "id": "BUA201-238",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "The daily economic news reports the rate at which one country's currency can be exchanged for another's (for example, how many naira equal one US dollar). This rate is known as the:",
+  "options": {
+   "A": "Gross domestic product (GDP)",
+   "B": "Consumer price index (CPI)",
+   "C": "Foreign exchange rate",
+   "D": "Tariff-rate quota"
+  },
+  "answer": "C",
+  "explanation": "The exchange rate is the price of one currency in terms of another, for example naira per US dollar."
+ },
+ {
+  "id": "BUA201-239",
+  "topic": "10. Contemporary Management Issues in Nigeria",
+  "question": "In analyzing the Nigerian business environment, poor road conditions and inefficient port systems severely undermine competitiveness primarily by causing:",
+  "options": {
+   "A": "Deflation in the economy",
+   "B": "Immediate improvements in digital infrastructure",
+   "C": "The total elimination of corporate governance frameworks",
+   "D": "Logistics bottlenecks that delay the movement of goods and increase operating costs"
+  },
+  "answer": "D",
+  "explanation": "Poor roads and congested ports create logistics bottlenecks that delay goods and raise operating costs, which reduces competitiveness."
+ }
+]

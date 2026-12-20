@@ -1,12 +1,13 @@
 // lib/managed-content/student-projection.ts — Validate published learning payloads for existing student views.
 import { z } from 'zod'
-import { noteContent, parseContentPayload } from '@/lib/operator/editor-contract'
+import { noteContent, outlineMapContent, parseContentPayload } from '@/lib/operator/editor-contract'
 import type { NotePayload } from '@/lib/operator/editor-contract'
 import type { PublishedManagedContent } from './published'
 
 const text = z.string()
 const overviewShape = z.object({
   title: text, body: text,
+  outlineMap: outlineMapContent.optional(),
   topics: z.array(z.object({ chapter: text, description: text })).optional(),
   examFocus: z.array(text).optional(),
   keyTakeaways: z.array(z.object({ title: text, description: text })).optional(),

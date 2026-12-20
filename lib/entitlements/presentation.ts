@@ -101,7 +101,10 @@ export function naira(kobo: number): string {
 export const PLAN_TIER_NAME: Record<PlanTier, string> = { standard: 'Standard', plus: 'Plus' }
 export const PLAN_PERIOD_NAME: Record<PlanPeriod, string> = { semester: 'Semester', session: 'Session' }
 export const CAMPUS_BOT_PLAN_LINE = 'Campus Bot: explains answers, helps while you read and makes practice from your notes'
-const PROCESSING_FEE_NOTICE = 'A processing fee is added at checkout: 1.5% for bank transfer, 2% for card.'
+// Bank transfer only while card payments are paused (CHECKOUT_METHODS in lib/payments/bachs.ts, 18 December 2026). When
+// cards come back, this returns to 'A processing fee is added at checkout: 1.5% for bank transfer, 2% for card.' and the
+// two "by bank transfer" lines below to "by card or bank transfer".
+const PROCESSING_FEE_NOTICE = 'A 1.5% processing fee is added at checkout.'
 
 /** "Standard · Semester": a plan's name wherever the frames said Semester plan or Session plan. */
 export function planName(tier: PlanTier, period: PlanPeriod): string {
@@ -122,7 +125,7 @@ export const PLAN_COPY = {
   plusBenefit: '2× Campus Bot use',
   plusMemory: 'Longer Campus Bot chat memory',
   choose: (tier: PlanTier) => `Choose ${PLAN_TIER_NAME[tier]}`,
-  payment: `Pay by card or bank transfer. ${PROCESSING_FEE_NOTICE}`,
+  payment: `Pay by bank transfer. ${PROCESSING_FEE_NOTICE}`,
   refund: 'Full refund of the plan price within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan. The processing fee isn’t refunded.',
   termsLink: 'Payment terms',
   switchToSession: 'Switch to Session',
@@ -437,7 +440,7 @@ export const CAMPUS_BOT_LIMIT_COPY = {
 } as const
 
 /** The Payment terms page, word for word as the owner approved it (2026-11-05; the Refunds line's flashcards,
- *  2026-11-23). Prices are the launch catalogue
+ *  2026-11-23; bank transfer only in Paying while card payments are paused, 2026-12-18). Prices are the launch catalogue
  *  (20261102190000_payments.sql); a price change needs this table and the catalogue changed together.
  *  Each "message us" in a body line becomes the app's message-us link. */
 export const TERMS_COPY = {
@@ -449,7 +452,7 @@ export const TERMS_COPY = {
   intro: 'Both plans include all your department courses for your level, with study guides, practice questions and Campus Bot. ' +
     'Plus gives you twice as much Campus Bot. GST courses are always free.',
   sections: [
-    { heading: 'Paying', body: `Pay once by card or bank transfer. ${PROCESSING_FEE_NOTICE} Your plan doesn’t renew on its own, so you’re only charged ` +
+    { heading: 'Paying', body: `Pay once by bank transfer. ${PROCESSING_FEE_NOTICE} Your plan doesn’t renew on its own, so you’re only charged ` +
       'when you buy. Bachs handles payments for us, and we never see your card details.' },
     { heading: 'When your plan starts', body: 'Your plan starts as soon as your payment is confirmed. If it hasn’t started ' +
       '30 minutes after you’ve paid, message us with your payment reference.' },

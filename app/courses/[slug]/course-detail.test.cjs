@@ -46,12 +46,15 @@ const text = html => html.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ')
 
 async function fixture(run) {
   const load = Module._load, tsx = Module._extensions['.tsx'], cache = new Map(Object.entries(require.cache))
-  const calls = [], planReads = [], campusBotReads = [], client = { name: 'verified detail client' }
+  const calls = [], planReads = [], campusBotReads = [], progressReads = [], client = { name: 'verified detail client' }
   // topics: the course's topic list as published_cbt_topics returns it (null: unreadable); progress per topic.
   // plan: what the entitlement read answers for a locked course; revision: the profile revision the page reads with it.
   const state = { result: full(), signedOut: false, sessionError: false, clientError: false, topics: [], progress: null,
     topicError: false, buildTime: { notes: true, cbtPractice: true, theory: false }, plan: { status: 'unavailable' }, revision: 4,
-    campusBotEnabled: false, campusBotCovered: true, campusBotReadFails: false }
+    campusBotEnabled: false, campusBotCovered: true, campusBotReadFails: false,
+    // courseProgress: what the student's report on the course answers (lib/practice/course-progress.test.cjs maps it).
+    // progressOpen: whether Your progress is open on this site (lib/practice/progress-release.ts; the test site).
+    courseProgress: { status: 'empty' }, courseProgressError: false, progressOpen: true }
   function StudentAccessGate() { return null }
   try {
     Module._extensions['.tsx'] = (module, file) => module._compile(ts.transpileModule(fs.readFileSync(file, 'utf8'), {
@@ -60,8 +63,10 @@ async function fixture(run) {
     }).outputText, file)
     const central = require(path.join(root, 'lib/courses/read-model.ts'))
     const topicModel = require(path.join(root, 'lib/practice/topics.ts'))
+    const progressModel = require(path.join(root, 'lib/practice/course-progress.ts'))
     const selection = require(path.join(root, 'lib/profile/course-selection.ts'))
     Module._load = function(name, ...args) {
+      if (name === '@/lib/practice/progress-release') return { progressReportOpen: () => state.progressOpen }
       if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
       if (name === 'next/navigation') return {
         redirect: destination => { throw new Error('redirect:' + destination) },
@@ -104,6 +109,13 @@ async function fixture(run) {
         },
         readTopicProgress: async (sessionId, courseId) => { calls.push(['progress', sessionId, courseId]); return state.progress },
       }
+      if (name === '@/lib/practice/course-progress') return { ...progressModel,
+        readCourseProgress: async (sessionId, courseId, sections) => {
+          progressReads.push([sessionId, courseId, sections])
+          if (state.courseProgressError) throw new Error('private provider details')
+          return state.courseProgress
+        },
+      }
       if (name === '@/lib/entitlements/server') return { readEntitlementForVerifiedStudent: async (supplied, options) => {
         calls.push('entitlement'); assert.equal(supplied, client); planReads.push(options); return state.plan
       }, readPlansOnSale: async () => state.plansOnSale === true }
@@ -136,7 +148,7 @@ async function fixture(run) {
       return child.type(child.props)
     }
     const html = async slug => renderToStaticMarkup(await granted(slug))
-    await run({ state, calls, planReads, campusBotReads, granted, html, loading, metadata })
+    await run({ state, calls, planReads, campusBotReads, progressReads, granted, html, loading, metadata })
   } finally {
     Module._load = load
     if (tsx) Module._extensions['.tsx'] = tsx; else delete Module._extensions['.tsx']
@@ -211,6 +223,72 @@ test('practice is one card: Practise by topic with one line about the topics, th
   assert.doesNotMatch(fallback, /student-topic-choices|Practise by topic|\/practice"/)
   assert.equal(text(anchors(fallback).find(link => link.includes('?mode=exam'))).trim(), 'Exam mode 50 questions · 30 min')
   assert.match(fallback, /<h1[^>]*>Institutional title<\/h1>/, 'a failed topic read never makes the page unavailable')
+}))
+
+const REPORTED = { status: 'ok', progress: { bank: 111, answered: 40, correct: 26, excluded: false, topics: [], exams: [] } }
+const hrefOf = link => link.match(/href="([^"]+)"/)[1]
+
+test('Your progress: once the student has answered something, the Practice card’s last row opens it with its headline', async () => fixture(async f => {
+  f.state.topics = [{ topic: 'Configured first', bankSize: 12 }]
+  const before = await f.html()
+  assert.doesNotMatch(before, /Your progress|\/progress"/, 'nothing answered yet: no way in')
+  assert.deepEqual(f.progressReads, [['live-session', 'repository-id', ['Configured first']]],
+    'read beside the topic rows, for this session, course and topic order')
+  f.state.courseProgress = REPORTED
+  const html = await f.html()
+  const section = html.slice(html.indexOf('id="cbtPractice"'), html.indexOf('id="theory"'))
+  assert.deepEqual(anchors(section).map(link => [hrefOf(link), text(link).trim()]), [
+    ['/courses/central-route/practice', 'Practise by topic 1 topic'],
+    ['/courses/central-route/quiz?mode=exam', 'Exam mode 50 questions · 30 min'],
+    ['/courses/central-route/progress', 'Your progress 40 of 111 questions answered · 65% right']])
+  assert.equal((section.match(/class="student-topic-card student-topic-choices"/g) || []).length, 1, 'still one card')
+  // A course without topics: Exam mode and Your progress share the card.
+  f.state.topics = []
+  const noTopics = await f.html()
+  const card = noTopics.slice(noTopics.indexOf('id="cbtPractice"'), noTopics.indexOf('id="theory"'))
+  assert.deepEqual(anchors(card).map(link => text(link).trim()),
+    ['Exam mode 50 questions · 30 min', 'Your progress 40 of 111 questions answered · 65% right'])
+  assert.match(card, /class="student-topic-card student-topic-choices"/)
+  // A report that cannot be read shows no way in and never makes the page unavailable.
+  for (const failure of [state => { state.courseProgress = { status: 'unavailable' } }, state => { state.courseProgressError = true }]) {
+    failure(f.state)
+    const failed = await f.html()
+    assert.doesNotMatch(failed, /Your progress|\/progress"|private provider details/)
+    assert.match(failed, /<h1[^>]*>Institutional title<\/h1>/)
+  }
+}))
+
+test('a site where Your progress is not open yet (the live site until the owner’s changes): no way in, and no report read', async () => fixture(async f => {
+  f.state.progressOpen = false
+  f.state.courseProgress = REPORTED
+  f.state.topics = [{ topic: 'Configured first', bankSize: 12 }]
+  const html = await f.html()
+  const section = html.slice(html.indexOf('id="cbtPractice"'), html.indexOf('id="theory"'))
+  assert.deepEqual(anchors(section).map(link => [hrefOf(link), text(link).trim()]), [
+    ['/courses/central-route/practice', 'Practise by topic 1 topic'],
+    ['/courses/central-route/quiz?mode=exam', 'Exam mode 50 questions · 30 min']], 'the Practice card as before Your progress')
+  f.state.result = { status: 'ok', course: institutional({ state: 'locked' }), learning: null, practice: null }
+  assert.doesNotMatch(await f.html(), /Your progress|\/progress"/, 'a locked course: the unlock notice alone')
+  assert.deepEqual(f.progressReads, [])
+}))
+
+test('access has ended: a locked course with answers keeps one way in to Your progress, under its unlock notice', async () => fixture(async f => {
+  f.state.result = { status: 'ok', course: institutional({ state: 'locked' }), learning: null, practice: null }
+  assert.doesNotMatch(await f.html(), /Your progress/, 'nothing answered: the notice alone')
+  assert.deepEqual(f.progressReads, [['live-session', 'repository-id', ['Configured first']]])
+  f.state.courseProgress = REPORTED
+  const html = await f.html()
+  const link = anchors(html).find(entry => entry.includes('href="/courses/central-route/progress"'))
+  assert.equal(text(link).trim(), 'Your progress 40 of 111 questions answered · 65% right')
+  assert.match(link, /class="student-topic-row student-topic-card student-focus-control"/, 'a card row like every study card')
+  assert.ok(html.indexOf('class="student-notice"') < html.indexOf('/progress"'), 'under the unlock notice')
+  assert.equal((html.match(/class="student-notice"/g) || []).length, 1)
+  assert.doesNotMatch(html, /id="cbtPractice"|\/quiz[?"]/, 'no practice on a locked course')
+  // A locked course without practice reads no report.
+  f.progressReads.length = 0
+  f.state.buildTime = { notes: true, cbtPractice: false, theory: false }
+  assert.doesNotMatch(await f.html(), /Your progress/)
+  assert.deepEqual(f.progressReads, [])
 }))
 
 test('the three study cards share one width, and the course page lists no topic and no question', async () => fixture(async f => {

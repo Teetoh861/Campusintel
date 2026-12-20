@@ -55,8 +55,8 @@ function updatePlan(layers, before) {
   assert.ok(bank && bank.courseId === course.courseId && bank.functionName === BANK.name && same(bank.counts,
     { published: 168, kept: 168, revised: 6, retired: 0, added: 20, bank: 188 }), `${CODE}: her bank update is the course's last import`)
   const common = { code: CODE, courseId: course.courseId }
-  // The guide: every topic as her current files have it.
-  const { topics } = readGuide(CODE, 'current')
+  // The guide: every topic as her files of 10 Dec have it (part A of her 13 Dec update, update-13dec-a.cjs, changes some).
+  const { topics } = readGuide(CODE, '2026-12-10')
   assert.equal(topics.length, course.kinds.note.length, `${CODE}: a note for every topic`)
   const notes = topics.map(topic => {
     const note = course.kinds.note.find(n => n.sourceKey === `guide-topic:${topic.number}`)

@@ -14,11 +14,17 @@ const root = path.join(__dirname, '../../../..')
 const { parseTopic } = require(path.join(root, 'scripts/managed-content/study-guides/parse.cjs'))
 const { guideTopicPayload } = require(path.join(root, 'scripts/managed-content/study-guides.cjs'))
 
-const sourceTopic = (code, name) => parseTopic(fs.readFileSync(
-  path.join(root, 'scripts/managed-content/study-guides/source', code, name), 'utf8'), name)
+const guideTopic = (folder, code, name) => parseTopic(fs.readFileSync(
+  path.join(root, 'scripts/managed-content/study-guides', folder, code, name), 'utf8'), name)
+const sourceTopic = (code, name) => guideTopic('source', code, name)
 const QUESTION = '11111111-1111-4111-8111-111111111111'
+// The lessons layout is checked on GST111's first topic as it was before the 8 Dec handoff, kept byte for byte with the
+// superseded guides. GST111's current guide uses the sections layout, checked on its own below.
 const listening = { itemId: 'g1', publishedRevision: 1,
-  ...guideTopicPayload(sourceTopic('GST111', 'T1.md'), QUESTION, [{ topic: 'Listening Skills and Note-taking', named: false }]) }
+  ...guideTopicPayload(guideTopic('superseded-2026-12-08', 'GST111', 'T1.md'), QUESTION,
+    [{ topic: 'Listening Skills and Note-taking', named: false }]) }
+const sectioned = { itemId: 'g3', publishedRevision: 1,
+  ...guideTopicPayload(sourceTopic('GST111', 'T1.md'), QUESTION, [{ topic: 'Listening Skills', named: false }]) }
 const inventories = { itemId: 'g2', publishedRevision: 1,
   ...guideTopicPayload(sourceTopic('ACC-CM201', 'T4.md'), '22222222-2222-4222-8222-222222222222',
     [{ topic: 'IAS 2 Inventories', named: true }, { topic: 'IAS 16 Property, Plant and Equipment', named: true }]) }
@@ -135,6 +141,22 @@ test('a topic page shows the whole topic, its practice and theory links, and pre
   assert.ok(!links.some(([, label]) => label.startsWith('Previous topic')), 'the first topic has no previous')
   assert.ok(links.some(([href, label]) => href === '/courses/use-of-english/notes' && label === 'All topics'))
   assert.ok(anchors(html).filter(link => link.includes('/quiz?topic=')).every(link => !link.includes('→')), 'the practice button has no arrow')
+}))
+
+test('a topic in the sections layout shows its own headings, with no lesson numbers, lesson count or theory question', async () => pages(async ({ list, topic, state }) => {
+  state.result = { ...full(), learning: { ...full().learning, notes: [sectioned, inventories] } }
+  const rows = anchors(await list()).filter(link => link.includes('student-topic-row')).map(link => text(link).trim())
+  assert.deepEqual(rows, ['1 Listening Skills', '2 IAS 2 Inventories 5 lessons'])
+  const html = await topic('1')
+  assert.match(html, /<h1[^>]*>Listening Skills<\/h1>/)
+  assert.match(text(html), /Must know Listening is the ability to receive, perceive and decode the meaning of spoken words/)
+  assert.doesNotMatch(html, /What you must know|Lesson \d/)
+  assert.match(html, /<h2 class="student-guide-heading">Factors that make listening ineffective<\/h2>/)
+  assert.match(html, /<h2 class="student-guide-heading">Quick check<\/h2>/)
+  assert.doesNotMatch(html, /One-minute recap|Theory question|Answer this question/)
+  const links = anchors(html).map(link => [decode(link.match(/href="([^"]+)"/)[1]), text(link).trim()])
+  assert.ok(links.some(([href, label]) => label === 'Practise this topic' && href === '/courses/use-of-english/quiz?topic=Listening%20Skills'))
+  assert.ok(links.some(([href, label]) => href === '/courses/use-of-english/notes/2' && label === 'Next topic IAS 2 Inventories'))
 }))
 
 test('a topic covering several bank topics has one button per topic, named after it; the last topic has no next', async () => pages(async ({ topic, state }) => {

@@ -220,7 +220,7 @@ function continuesItem(lines, from) {
  * Parse a run of body lines into blocks: paragraphs, lists (nested by indentation), tables and preformatted text.
  * Each source line of text becomes its own paragraph or list item; indented lines under a list item belong to it.
  */
-function parseBlocks(lines, where) {
+function parseBlocks(lines, where, { writtenNumbers = false } = {}) {
   const blocks = []
   let stack = [] // open lists, outermost first: { indent, list, items }
   let index = 0
@@ -310,7 +310,7 @@ function parseBlocks(lines, where) {
       const continues = top && top.indent === indent && top.list.ordered === ordered
         && (!ordered || number === top.list.start + top.list.items.length)
       if (continues) top.list.items.push(item)
-      else if (top && top.indent === indent && ordered && top.list.ordered && number !== 1) {
+      else if (top && top.indent === indent && ordered && top.list.ordered && number !== 1 && !writtenNumbers) {
         assert.fail(`${at}: list numbers must run in order`)
       }
       else {
@@ -403,6 +403,9 @@ const mustKnowNote = line => MUST_KNOW_NOTES.find(prefix => line.startsWith(pref
 
 /** One topic file (T1..TN.md). */
 function parseTopic(source, where) {
+  if (/^### Must know$/m.test(source) && !/^### Lesson /m.test(source)) {
+    return require('../handoff-8dec-parse.cjs').parseGstTopic(source, where)
+  }
   assert.ok(!source.includes('\r'), `${where}: carriage returns are not allowed`)
   const lines = source.replace(/\n+$/, '').split('\n')
   const head = /^## Topic (\d+): (.+)$/.exec(lines[0])
@@ -471,6 +474,7 @@ function parseTopic(source, where) {
 
 /** Write a parsed topic back out, for the round-trip test. Blank lines are not kept. */
 function topicToMarkdown(topic) {
+  if (topic.format === 'sections') return require('../handoff-8dec-parse.cjs').gstTopicToMarkdown(topic)
   const lines = [`## Topic ${topic.number}: ${topic.title}`, ...(topic.preface ? blocksToMarkdown(topic.preface) : []),
     `**What you must know:** ${inlineToMarkdown(topic.mustKnow)}`, ...(topic.introMore ? blocksToMarkdown(topic.introMore) : [])]
   for (const lesson of topic.lessons) {
@@ -502,8 +506,10 @@ function parseCover(source, where) {
   const heads = lines.map((line, index) => [line, index]).filter(([line]) => line.startsWith('## '))
   const sections = ['## Course outline', '## Course outcomes', '## How you are assessed', '## How to use this guide']
   const law = heads[2]?.[0] === LAW_CHANGES
+  const mapHeading = '## How this guide follows your official course outline'
+  const mapped = heads.some(([line]) => line === mapHeading)
   const exam = heads.some(([line]) => line === EXAM_FOCUS)
-  const expected = [...sections.slice(0, 2), ...(law ? [LAW_CHANGES] : []), sections[2],
+  const expected = [sections[0], ...(mapped ? [mapHeading] : []), sections[1], ...(law ? [LAW_CHANGES] : []), sections[2],
     ...(exam ? [EXAM_FOCUS] : []), sections[3]]
   assert.deepEqual(heads.map(([line]) => line), expected, `${where}: the four sections and optional law and exam sections`)
   const at = name => heads.findIndex(([line]) => line === name)
@@ -513,7 +519,7 @@ function parseCover(source, where) {
   const outline = parseBlocks(between(sections[0]), `${where} outline`)
   assert.ok(outline.length === 1 && outline[0].type === 'table', `${where}: the outline is one table`)
   const outcomes = parseBlocks(between(sections[1]), `${where} outcomes`)
-  assert.ok(outcomes.length === 2 && outcomes[0].type === 'paragraph' && outcomes[1].type === 'list' && outcomes[1].ordered,
+  assert.ok(outcomes.length === 2 && outcomes[0].type === 'paragraph' && outcomes[1].type === 'list',
     `${where}: an outcomes line and a numbered list`)
   const lawChanges = law ? parseBlocks(between(LAW_CHANGES), `${where} old and new law`) : null
   assert.ok(!law || (lawChanges.length === 2 && lawChanges[0].type === 'paragraph' && lawChanges[1].type === 'table'),
@@ -529,14 +535,18 @@ function parseCover(source, where) {
   for (const list of [outcomes[1], assessed[0], howTo[0]]) {
     assert.ok(list.items.every(item => !item.blocks), `${where}: flat lists only`)
   }
-  return { cover, outline: outline[0], outcomesIntro: outcomes[0].text, outcomes: outcomes[1].items.map(item => item.text),
+  const outlineMap = mapped ? parseBlocks(between(mapHeading), `${where} outline map`) : null
+  assert.ok(!mapped || (outlineMap.length === 2 && outlineMap[0].type === 'paragraph' && outlineMap[1].type === 'table'), `${where}: official outline map`)
+  return { cover, outline: outline[0], ...(outlineMap ? { outlineMap } : {}),
+    ...(!outcomes[1].ordered ? { unorderedOutcomes: true } : {}), outcomesIntro: outcomes[0].text, outcomes: outcomes[1].items.map(item => item.text),
     ...(lawChanges ? { lawChanges } : {}), ...(examFocus ? { examFocus } : {}), assessment: assessed[0].items.map(item => item.text),
     howToUse: howTo[0].items.map(item => item.text) }
 }
 
 function coverToMarkdown(cover) {
-  return [...cover.cover, '## Course outline', ...blocksToMarkdown([cover.outline]), '## Course outcomes',
-    inlineToMarkdown(cover.outcomesIntro), ...cover.outcomes.map((text, index) => `${index + 1}. ${inlineToMarkdown(text)}`),
+  return [...cover.cover, '## Course outline', ...blocksToMarkdown([cover.outline]),
+    ...(cover.outlineMap ? ['## How this guide follows your official course outline', ...blocksToMarkdown(cover.outlineMap)] : []), '## Course outcomes',
+    inlineToMarkdown(cover.outcomesIntro), ...cover.outcomes.map((text, index) => `${cover.unorderedOutcomes ? '-' : `${index + 1}.`} ${inlineToMarkdown(text)}`),
     ...(cover.lawChanges ? [LAW_CHANGES, ...blocksToMarkdown(cover.lawChanges)] : []),
     '## How you are assessed', ...cover.assessment.map(text => `- ${inlineToMarkdown(text)}`),
     ...(cover.examFocus ? [EXAM_FOCUS, ...blocksToMarkdown(cover.examFocus)] : []),

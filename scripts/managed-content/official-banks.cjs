@@ -65,7 +65,7 @@ function textField(value, max, label) {
 }
 
 /** One bank question as a CBT payload. Only the option letters become positions; no text is changed. */
-function convertQuestion(question, label) {
+function convertQuestion(question, label, { skippedEmptyOption = false } = {}) {
   const letters = Object.keys(question.options)
   assert.ok(letters.length >= 2 && letters.length <= 8, `${label}: 2 to 8 options`)
   assert.deepEqual(letters, LETTERS.slice(0, letters.length), `${label}: options must be lettered a, b, c... in order`)
@@ -73,7 +73,9 @@ function convertQuestion(question, label) {
   assert.ok(correctOption >= 0, `${label}: the answer letter must be one of the options`)
   return {
     prompt: textField(question.question, 10000, `${label} question`),
-    options: letters.map(letter => textField(question.options[letter], 2000, `${label} option ${letter}`)),
+    // One owner-authorized exclusion is retained verbatim for the skipped report, never published.
+    options: letters.map(letter => skippedEmptyOption && letter === 'd' && question.options[letter] === ''
+      ? '' : textField(question.options[letter], 2000, `${label} option ${letter}`)),
     correctOption,
     section: textField(question.topic, 240, `${label} topic`),
     explanation: textField(question.explanation, 10000, `${label} explanation`),
@@ -138,7 +140,7 @@ function readyMaterialsBank(questions, row, { firstAppearance = true } = {}) {
  *  appearance: the merged banks and BUA305's new file (owner, 29 Nov 2026), and the final pack's files of those banks
  *  (30 Nov 2026), which keep the same order. */
 const NUMBERED_BY_GUIDE = ['merged-banks-2026-11-29', 'ready-materials-batch-6:BUA305', 'final-pack-2026-11-30:BUA305',
-  'final-pack-2026-11-30:ECO201', 'final-pack-2026-11-30:FIN101']
+  'final-pack-2026-11-30:ECO201', 'final-pack-2026-11-30:FIN101', 'handoff-2026-12-08', 'gst-2026-12-13']
 
 /** Every committed bank, checked byte for byte against MANIFEST.csv before any of it is read, by its file. */
 function loadBanks(sourceDir = SOURCE_DIR) {
@@ -173,7 +175,8 @@ function loadBanks(sourceDir = SOURCE_DIR) {
       const sourceKey = `bank:${bank.course}:${question.id}`
       assert.ok(sourceKey.length <= 120 && SOURCE_KEY.test(sourceKey), `${label}: source key format`)
       if (!topics.includes(question.topic)) topics.push(question.topic)
-      return { id: question.id, sourceKey, payload: convertQuestion(question, label) }
+      return { id: question.id, sourceKey, payload: convertQuestion(question, label,
+        { skippedEmptyOption: row.batch === 'gst-2026-12-13' && row.course === 'GST111' && question.id === 'GST111-03-011' }) }
     })
     assert.equal(topics.length, Number(row.topics), `${row.file}: topic count`)
     // A numbered bank lists its topics in number order, which for a new bank is the order they first appear in.
@@ -278,10 +281,12 @@ function planCopy(entry, manifest, banks, earlier = []) {
   assert.ok(bank, `${entry.code}: no committed bank for ${entry.copyOf}`)
   // A copy made after its source's bank was revised in place (ACS-CM207 of ACS207, owner 1 Dec 2026) is on a new course and is
   // the bank its source publishes now: each question as its source's last revision publishes it, in the same order, added at
-  // revision one under the copy's own ids. Any other copy is of a first import, whose bank it adds.
+  // revision one under the copy's own ids. Any other copy is of a first import, whose bank it adds. A revision in place keeps
+  // every question its source published and may add new ones (LAG-PRM109 of LAG-BUA111 after the 13 Dec additions), so the
+  // bank it publishes is what it keeps and what it adds.
   const revised = Boolean(source && (source.keep.length || source.revises || source.replaces))
   assert.ok(!revised || (entry.newCourse && source.revises && !source.replaces && source.retire.length === 0
-    && source.keep.length === source.counts.bank), `${entry.code}: a copy of a first import, or on a new course of a bank revised in place`)
+    && source.keep.length + source.add.length === source.counts.bank), `${entry.code}: a copy of a first import, or on a new course of a bank revised in place`)
   const questions = revised ? publishedCbt(source).map(record => ({ sourceKey: record.sourceKey, payload: record.payload }))
     : bank.questions
   if (entry.newCourse) {
@@ -298,7 +303,10 @@ function planCopy(entry, manifest, banks, earlier = []) {
     return { ...entry, courseId: created.courseId, slug: created.slug, actor: BANK_ACTOR,
       functionName: `official_bank_${entry.code.toLowerCase().replaceAll('-', '_')}`, bank, audited: [], keep: [], retire: [],
       add, counts, title: null, changed: 0, shell: created.shell, course: created.course, withdrawn: 0,
-      ...(revised ? { sections: source.sections ?? source.bank.topics, copiedFrom: source.migration } : {}) }
+      ...(revised ? { sections: source.sections ?? source.bank.topics, copiedFrom: source.migration } : {}),
+      // A copy of the owner's additions of 13 Dec 2026 (LAG-PRM109 of LAG-BUA111), which kept its source's questions and added
+      // new ones from another file: every file they come from. Earlier copies' migrations stay as they are.
+      ...(revised && source.additions ? { files: [...new Set(earlier.filter(plan => plan.courseId === source.courseId).map(plan => plan.bank.file))] } : {}) }
   }
   assert.ok(!revised, `${entry.code}: a copy of a first import`)
   assert.ok(!bankFor(banks, entry.code) && !entry.newCourse, `${entry.code}: a copy has no bank or new course of its own`)
@@ -740,7 +748,10 @@ function planCopyRevision(entry, manifest, banks, earlier) {
 /** One course's import: the audited published set, what is kept (and revised), retired and added. `earlier` are the
  *  imports before it, which a replacement and a revision read. */
 function planImport(entry, manifest, banks, identity, earlier = []) {
+  // Her banks of 13 Dec 2026 that add new questions to a bank on the site, or revise it keeping every id.
+  if (entry.additions || entry.byId) return require('./update-13dec-a-additions.cjs').planImport13Dec(entry, manifest, banks, earlier)
   if (entry.copyOf && entry.revises) return planCopyRevision(entry, manifest, banks, earlier)
+  if (entry.handoff8Dec) return require('./handoff-8dec-banks.cjs').bankPlan(entry, manifest, banks, earlier)
   if (entry.copyOf) return planCopy(entry, manifest, banks, earlier)
   if (entry.replaces) return planReplacement(entry, manifest, banks, earlier)
   if (entry.revises && entry.topicNames) return planTopicNamesRevision(entry, manifest, banks, earlier)
@@ -1052,6 +1063,8 @@ function revisionV2Sql(plan) {
 -- (scripts/managed-content/official-banks/${path.posix.join('source', plan.bank.file)}). Do not edit by hand.
 ${plan.copyOf ? `-- ${plan.code} is ${plan.copyOf} under another code, and follows its revision (${plan.source}): correct that source file,
 -- never this copy alone.
+` : plan.header ? plan.header : plan.handoff8Dec ? `-- The owner's 8 Dec outline order and GST merge: existing questions retain their ids and wording.
+-- Only GST111's assigned topics change. New questions are taken verbatim from the pinned source.
 ` : plan.wording && plan.add.length ? `-- It publishes her update of the bank ${plan.revises} published (${plan.batch}): ${plan.changed} questions
 -- are worded as her file words them and ${plan.counts.added} new questions join their topics. Every question on the site keeps its item
 -- and question id, its topic, options, answer and explanation, in the same order.
@@ -1335,8 +1348,11 @@ function migrationSql(plan, seedActor) {
   return `-- supabase/migrations/${plan.migration}
 -- GENERATED by scripts/managed-content/generate.cjs from the official ${plan.copyOf ?? plan.code} bank${
   plan.copyOf ? `, as ${plan.code}'s copy` : ''}
--- (scripts/managed-content/official-banks/${path.posix.join('source', plan.bank.file)}). Do not edit by hand.
-${plan.copyOf ? `-- ${plan.code} is ${plan.copyOf} under another code: correct that source file, never this copy alone.
+-- (${(plan.files ?? [plan.bank.file]).map(file => `scripts/managed-content/official-banks/${path.posix.join('source', file)}`)
+  .join(' and\n-- ')}). Do not edit by hand.
+${plan.copyOf ? plan.files ? `-- ${plan.code} is ${plan.copyOf} under another code, as ${plan.copiedFrom.slice(0, 14)} leaves it: correct those source files,
+-- never this copy alone.
+` : `-- ${plan.code} is ${plan.copyOf} under another code: correct that source file, never this copy alone.
 ` : ''}${plan.replaces ? `-- It replaces the bank ${plan.replaces} published: none of those questions is kept (owner, 28 Nov 2026).
 ` : ''}${plan.revises ? `-- It revises the questions ${plan.revises} published, in place: each keeps its item and question id, and one
 -- whose text changed gets a revision two (owner, 28 Nov 2026).
@@ -1625,6 +1641,10 @@ function sqlText(value) {
 function revisionV2TestLines(plan, live, rows, plans = [], pending = new Map()) {
   const fn = `private.${plan.functionName}`
   const label = text => sqlText(`${plan.code}: ${text}`)
+  if (plan.handoff8Dec && !plan.changed && !plan.add.length) return [
+    `select is(${fn}('apply'), 'unchanged', ${label('topic numbering changes no stored question payload')});`,
+    `select is(${fn}('rollback'), 'unchanged', ${label('the earlier question bank is already intact')});`,
+  ]
   const audited = Object.fromEntries(plan.audited.map(item => [item.itemId, item.revision]))
   const final = Object.fromEntries([...plan.keep.map(row => [row.itemId, row.revision]), ...plan.add.map(row => [row.itemId, 1])])
   const revised = plan.keep.filter(row => row.revise)
@@ -2082,4 +2102,4 @@ module.exports = { BANK_ACTOR, HIDE_LIST, LENGTH_CHECK, REPLACEMENT_ACTOR, REVIS
   relinkNotesV2Sql,
   absentBankOutputs, bankFor, bankOutputs,
   buildImports, convertQuestion, loadBanks, loadHideList, loadIdentityMap, loadSourceCsv, planImport, publishedBankIds, publishedCbt,
-  readyMaterialsBank, slugFor, studyGuideStateWithLater }
+  questionCreators, readyMaterialsBank, slugFor, studyGuideStateWithLater }

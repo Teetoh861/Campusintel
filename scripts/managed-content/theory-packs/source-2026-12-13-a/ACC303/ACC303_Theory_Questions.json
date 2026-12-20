@@ -1,0 +1,330 @@
+[
+ {
+  "id": "ACC303-T001",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "marks": 15,
+  "question": "(a) Define management accounting. (3 marks)\n\n(b) Distinguish management accounting from financial accounting under five headings. (8 marks)\n\n(c) State four ethical principles a management accountant must observe. (4 marks)",
+  "model_answer": "**(a) Definition**\n\nManagement accounting is the provision of financial and non-financial information to management to help them **plan, control and make decisions**, so that the organisation's resources are used efficiently and its objectives are achieved.\n\n**(b) Management accounting vs financial accounting**\n\n| Heading | Management accounting | Financial accounting |\n|---|---|---|\n| Users | Internal: managers at every level | External: shareholders, lenders, tax authorities, regulators |\n| Time focus | Mainly the future (budgets, forecasts, decisions) | Mainly the past (historical transactions) |\n| Rules | No compulsory standards; designed to suit management | Must follow IFRS and company law |\n| Legal status | Optional | Compulsory |\n| Detail and frequency | Detailed segment reports whenever needed | Summary statements for the whole entity at fixed periods |\n| Information | Financial and non-financial (units, hours, quality) | Mainly financial |\n\n**(c) Ethical principles**\n\n1. **Integrity:** be straightforward and honest in all professional relationships.\n2. **Objectivity:** do not let bias, conflict of interest or undue influence override judgement.\n3. **Professional competence and due care:** keep knowledge and skills up to date and work diligently.\n4. **Confidentiality:** do not disclose information obtained at work without proper authority, or use it for personal gain.\n5. **Professional behaviour:** comply with laws and avoid actions that discredit the profession.",
+  "marking_points": [
+   "(a) Information to management for planning, control and decision making (3 marks)",
+   "(b) Any five valid headings, with both sides explained, 1½ marks each (max 8 marks)",
+   "(c) Any four principles with meaning, 1 mark each (4 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T002",
+  "topic": "1. Introduction to Management Accounting and Performance Management",
+  "marks": 5,
+  "question": "Discuss the role of management accounting in a business organisation. (5 marks)",
+  "model_answer": "Management accounting provides management with information that helps the business run efficiently. It is used to:\n\n1. **Assess the current position** of the entity and its segments.\n2. **Formulate objectives** towards which activities are directed.\n3. **Generate alternative strategies** and courses of action that lead to the objectives.\n4. **Select the best alternative** (decision making).\n5. **Budget resources** for activities and set performance targets.\n6. **Implement decisions.**\n7. **Measure outcomes** and report on cost levels, margins and profitability.\n8. **Compare actual outcomes with plans** (control).\n9. **Communicate information** to responsible managers so that corrective action can be taken.",
+  "marking_points": [
+   "Any five roles clearly explained, 1 mark each (5 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T003",
+  "topic": "2. Budgeting: Responsibility Accounting, Functional and Master Budgets",
+  "marks": 10,
+  "question": "(a) What is the principal budget factor? Give two examples. (3 marks)\n\n(b) A company plans to sell 24,000 units. Opening inventory is 3,000 units and closing inventory is to be 4,500 units. Each unit needs 2 kg of material. Opening material inventory is 6,000 kg and closing material inventory is to be 8,000 kg. Prepare the production budget and the material purchases budget (in kg). (7 marks)",
+  "model_answer": "**(a) Principal budget factor**\n\nThe principal (key or limiting) budget factor is the factor that **limits the organisation's activity** for the budget period. It is identified first and its budget is prepared first, because all other budgets depend on it. Examples: sales demand (the most common), shortage of materials, skilled labour hours, machine capacity, cash.\n\n**(b) Production budget**\n\n| | Units |\n|---|---|\n| Budgeted sales | 24,000 |\n| Add: closing inventory | 4,500 |\n| Less: opening inventory | (3,000) |\n| **Production** | **25,500** |\n\n**Material purchases budget**\n\n| | kg |\n|---|---|\n| Material usage (25,500 × 2 kg) | 51,000 |\n| Add: closing material inventory | 8,000 |\n| Less: opening material inventory | (6,000) |\n| **Purchases** | **53,000** |",
+  "marking_points": [
+   "(a) Definition 2 marks; two examples ½ mark each (3 marks)",
+   "(b) Production budget 25,500 units (3 marks)",
+   "(b) Usage 51,000 kg and purchases 53,000 kg (4 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T004",
+  "topic": "3. The Cash Budget",
+  "marks": 15,
+  "question": "(a) Outline three practical values of a cash budget. (3 marks)\n\n(b) Sales for March, April and May are ₦600,000, ₦800,000 and ₦900,000. 25% of sales are for cash; credit customers pay in the month after sale. Purchases of ₦400,000 a month are paid one month after purchase. Monthly expenses are ₦150,000, including depreciation of ₦30,000. The cash balance on 1 April is ₦50,000. Prepare the cash budget for April and May. (12 marks)",
+  "model_answer": "**(a) Practical values**\n\n1. Shows **when deficits will arise**, so borrowing can be arranged in advance.\n2. Shows **surpluses** that can be invested.\n3. Helps **coordinate the timing** of payments and receipts.\n4. Acts as a **control** tool: actual cash flows are compared with the budget.\n5. Supports **loan applications** to banks.\n\n**(b) Cash budget**\n\n| | April ₦ | May ₦ |\n|---|---|---|\n| **Receipts** | | |\n| Cash sales (25% of this month) | 200,000 | 225,000 |\n| Credit sales (75% of last month) | 450,000 | 600,000 |\n| Total receipts | 650,000 | 825,000 |\n| **Payments** | | |\n| Purchases (last month) | 400,000 | 400,000 |\n| Expenses excluding depreciation | 120,000 | 120,000 |\n| Total payments | 520,000 | 520,000 |\n| Net cash flow | 130,000 | 305,000 |\n| Opening balance | 50,000 | 180,000 |\n| **Closing balance** | **180,000** | **485,000** |\n\nDepreciation is excluded because it is not a cash flow.",
+  "marking_points": [
+   "(a) Any three values, 1 mark each (3 marks)",
+   "(b) Receipts correct (4 marks)",
+   "(b) Payments, with depreciation excluded (4 marks)",
+   "(b) Net flow, opening and closing balances (4 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T005",
+  "topic": "3. The Cash Budget",
+  "marks": 15,
+  "question": "The following figures are extracted from the books of Derisola Nigeria Enterprises:\n\n| Month (2024) | Sales ₦'000 | Purchases ₦'000 | Wages ₦'000 | Expenditure ₦'000 |\n|---|---|---|---|---|\n| January (actual) | 80,000 | 45,000 | 20,000 | 5,000 |\n| February (actual) | 80,000 | 40,000 | 18,000 | 6,000 |\n| March (actual) | 75,000 | 42,000 | 22,000 | 6,000 |\n| April (budget) | 90,000 | 50,000 | 24,000 | 6,000 |\n| May (budget) | 85,000 | 45,000 | 20,000 | 6,000 |\n| June (budget) | 80,000 | 35,000 | 18,000 | 5,000 |\n\nFurther information:\n\n1. 10% of purchases and 20% of sales are for cash.\n2. The average collection period is half a month (half of each month's credit sales is collected in the month of sale and half in the following month). Credit purchases are paid one month after purchase.\n3. Wages are paid half-monthly (half in the month earned and half in the following month). Rent of ₦500,000, not included in expenditure, is paid monthly. Expenditure is paid in the month incurred.\n4. The cash and bank balance on 1 April was ₦15,000,000. Management keeps the balance at no more than this figure at the end of each month; any excess is placed in fixed deposits.\n\nPrepare a cash budget for April, May and June 2024 in columnar form. (15 marks)",
+  "model_answer": "**Cash budget, April to June 2024 (₦'000)**\n\n| | April | May | June |\n|---|---|---|---|\n| **Receipts** | | | |\n| Cash sales (20%) | 18,000 | 17,000 | 16,000 |\n| Credit sales: half of this month's 80% | 36,000 | 34,000 | 32,000 |\n| Credit sales: half of last month's 80% | 30,000 | 36,000 | 34,000 |\n| **Total receipts** | **84,000** | **87,000** | **82,000** |\n| **Payments** | | | |\n| Cash purchases (10%) | 5,000 | 4,500 | 3,500 |\n| Credit purchases (90% of last month) | 37,800 | 45,000 | 40,500 |\n| Wages (half this month + half last month) | 23,000 | 22,000 | 19,000 |\n| Expenditure | 6,000 | 6,000 | 5,000 |\n| Rent | 500 | 500 | 500 |\n| **Total payments** | **72,300** | **78,000** | **68,500** |\n| Net cash flow | 11,700 | 9,000 | 13,500 |\n| Opening balance | 15,000 | 15,000 | 15,000 |\n| Balance before transfer | 26,700 | 24,000 | 28,500 |\n| Transfer to fixed deposit | (11,700) | (9,000) | (13,500) |\n| **Closing balance** | **15,000** | **15,000** | **15,000** |\n\nWorkings: April credit sales collected = 50% × 80% × 90,000 = 36,000 and 50% × 80% × 75,000 (March) = 30,000. April wages = ½ × 24,000 + ½ × 22,000 = 23,000. April credit purchases paid = 90% × 42,000 (March) = 37,800.\n\nA total of ₦34,200,000 is placed in fixed deposits over the three months.",
+  "marking_points": [
+   "Receipts (cash sales and two halves of credit sales) (5 marks)",
+   "Payments: purchases, wages, expenditure, rent (6 marks)",
+   "Net flow, balances and fixed deposit transfers (4 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T006",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "marks": 8,
+  "question": "(a) Describe two approaches to budgeting, giving one major disadvantage of each. (4 marks)\n\n(b) Discuss four behavioural challenges that can be attributed to budgeting in an organisation. (4 marks)",
+  "model_answer": "**(a) Two approaches** (any two)\n\n- **Incremental budgeting:** last year's budget is adjusted for expected changes (inflation, volume). It is simple and quick. *Disadvantage:* it carries forward past inefficiencies and waste.\n- **Zero-based budgeting (ZBB):** every activity is justified from zero, as if it were new. *Disadvantage:* it is time-consuming and costly, and needs skilled staff.\n- **Imposed (top-down) budgeting:** set by senior management. *Disadvantage:* it can de-motivate staff who were not consulted.\n- **Participative (bottom-up) budgeting:** managers help set their own budgets. *Disadvantage:* it is slower and managers may build in budgetary slack.\n\n**(b) Behavioural challenges** (any four)\n\n1. **Budgetary slack:** managers understate revenue or overstate costs to make targets easy.\n2. **Use-it-or-lose-it spending:** spending at year-end so the budget is not cut.\n3. **De-motivation:** imposed or unrealistic targets reduce effort.\n4. **Departmental rivalry:** departments compete for resources rather than cooperate.\n5. **Blame culture:** budgets used to punish rather than to help.\n6. **Lack of goal congruence:** managers pursue their own budget targets at the expense of the organisation.",
+  "marking_points": [
+   "(a) Two approaches explained, 1 mark each; disadvantage 1 mark each (4 marks)",
+   "(b) Four behavioural challenges, 1 mark each (4 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T007",
+  "topic": "4. Flexible Budgets, Budgetary Control and the Behavioural Aspects of Budgeting",
+  "marks": 12,
+  "question": "The budgeted level of output at 60% capacity for LAPI Manufacturing Ltd is 24,000 units per month. Cost per unit of product:\n\n- Raw materials: 4 kg at ₦50 per kg\n- Direct labour: 2 hours at ₦75 per hour\n- Consumables: ₦5 per direct labour hour\n- Power: ₦20 per direct labour hour\n\nSemi-variable production costs for the past three months were:\n\n| Direct labour hours | Cost ₦ |\n|---|---|\n| 40,000 | 390,000 |\n| 46,000 | 414,000 |\n| 48,000 | 422,000 |\n\nMonthly fixed costs: rent ₦250,000, administration ₦1,150,000 and depreciation ₦400,000.\n\nPrepare flexible budgets at 60%, 80% and 100% capacity levels. (12 marks)",
+  "model_answer": "**Step 1: split the semi-variable cost (high-low method)**\n\nVariable cost per hour = (422,000 − 390,000) ÷ (48,000 − 40,000) = 32,000 ÷ 8,000 = **₦4 per hour**\n\nFixed element = 390,000 − (40,000 × 4) = **₦230,000**\n\n(Check: 46,000 hours → 230,000 + 184,000 = 414,000.)\n\n**Step 2: units and hours at each level**\n\n60% = 24,000 units, so 100% = 40,000 units and 80% = 32,000 units. Each unit needs 2 labour hours.\n\n**Flexible budget (per month)**\n\n| | 60% | 80% | 100% |\n|---|---|---|---|\n| Units | 24,000 | 32,000 | 40,000 |\n| Labour hours | 48,000 | 64,000 | 80,000 |\n| | ₦ | ₦ | ₦ |\n| Raw materials (₦200 per unit) | 4,800,000 | 6,400,000 | 8,000,000 |\n| Direct labour (₦150 per unit) | 3,600,000 | 4,800,000 | 6,000,000 |\n| Consumables (₦10 per unit) | 240,000 | 320,000 | 400,000 |\n| Power (₦40 per unit) | 960,000 | 1,280,000 | 1,600,000 |\n| Semi-variable: variable (₦4 per hour) | 192,000 | 256,000 | 320,000 |\n| Semi-variable: fixed | 230,000 | 230,000 | 230,000 |\n| Rent | 250,000 | 250,000 | 250,000 |\n| Administration | 1,150,000 | 1,150,000 | 1,150,000 |\n| Depreciation | 400,000 | 400,000 | 400,000 |\n| **Total cost** | **11,822,000** | **15,086,000** | **18,350,000** |",
+  "marking_points": [
+   "High-low: ₦4 per hour and ₦230,000 fixed (4 marks)",
+   "Correct units and hours at each level (2 marks)",
+   "Variable costs flexed correctly (4 marks)",
+   "Fixed costs unchanged and totals (2 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T008",
+  "topic": "5. Standard Costing and Analysis of Variances",
+  "marks": 10,
+  "question": "A product's standard cost per unit is 4 kg of material at ₦50 per kg and 2 hours of labour at ₦75 per hour. Actual output was 1,000 units. Material bought and used was 4,200 kg costing ₦197,400. Labour worked 1,950 hours costing ₦156,000.\n\nCalculate the material price and usage variances and the labour rate and efficiency variances. (10 marks)",
+  "model_answer": "**Material**\n\n- Price variance = (AQ × SP) − (AQ × AP) = (4,200 × 50) − 197,400 = 210,000 − 197,400 = **₦12,600 F**\n- Usage variance = (SQ − AQ) × SP = (1,000 × 4 − 4,200) × 50 = (4,000 − 4,200) × 50 = **₦10,000 A**\n- Total material cost variance = 200,000 − 197,400 = ₦2,600 F (check: 12,600 F − 10,000 A)\n\n**Labour**\n\n- Rate variance = (AH × SR) − actual cost = (1,950 × 75) − 156,000 = 146,250 − 156,000 = **₦9,750 A**\n- Efficiency variance = (SH − AH) × SR = (2,000 − 1,950) × 75 = **₦3,750 F**\n- Total labour cost variance = 150,000 − 156,000 = ₦6,000 A (check: 9,750 A − 3,750 F)",
+  "marking_points": [
+   "Material price ₦12,600 F (2½ marks)",
+   "Material usage ₦10,000 A (2½ marks)",
+   "Labour rate ₦9,750 A (2½ marks)",
+   "Labour efficiency ₦3,750 F (2½ marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T009",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "marks": 10,
+  "question": "A product uses 3 kg of material X at ₦2 per kg and 5 kg of material Y at ₦3.60 per kg per unit. 500 units were produced using 2,000 kg of X (cost ₦4,100) and 2,400 kg of Y (cost ₦9,600).\n\nCalculate the material price, mix and yield variances. (10 marks)",
+  "model_answer": "**Price variances**\n\n- X: 2,000 × (2.00 − 2.05) = **₦100 A**\n- Y: 2,400 × (3.60 − 4.00) = **₦960 A**\n- Total: **₦1,060 A**\n\n**Mix variance** (actual total 4,400 kg in the standard mix 3:5)\n\n| | AQ in standard mix (AQSM) | Actual quantity | Difference | × SP | Variance |\n|---|---|---|---|---|---|\n| X | 4,400 × 3/8 = 1,650 | 2,000 | 350 more | ₦2 | ₦700 A |\n| Y | 4,400 × 5/8 = 2,750 | 2,400 | 350 less | ₦3.60 | ₦1,260 F |\n| Total | | | | | **₦560 F** |\n\n**Yield variance** (standard quantity for 500 units: X 1,500 kg, Y 2,500 kg)\n\n| | SQSM | AQSM | × SP | Variance |\n|---|---|---|---|---|\n| X | 1,500 | 1,650 | ₦2 | ₦300 A |\n| Y | 2,500 | 2,750 | ₦3.60 | ₦900 A |\n| Total | | | | **₦1,200 A** |\n\nCheck: usage = 560 F + 1,200 A = ₦640 A; total cost variance = standard cost 12,000 − actual 13,700 = ₦1,700 A = 1,060 A + 640 A.",
+  "marking_points": [
+   "Price variances (3 marks)",
+   "Mix variance with AQSM (3½ marks)",
+   "Yield variance with SQSM (3½ marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T010",
+  "topic": "6. Advanced Variances: Mix, Yield and Sales Variances",
+  "marks": 15,
+  "question": "A company manufactures and sells three products. The budget for the coming year is:\n\n| | Kaa | Kee | Kuu |\n|---|---|---|---|\n| Sales quantity (units) | 45,000 | 72,000 | 63,000 |\n| Revenue (₦) | 30,600,000 | 36,000,000 | 37,800,000 |\n| Contribution (₦) | 10,710,000 | 19,800,000 | 17,010,000 |\n\nThe company planned to control 20% of the market. The industry's budgeted market size is 900,000 units, but because of economic hardship the actual market size was 30% less than expected. The company reduced selling prices by 5% each. Actual units sold were Kaa 38,000, Kee 57,000 and Kuu 52,000.\n\nCalculate: (i) the standard weighted contribution per unit; (ii) the sales price variance of each product and in total; (iii) the sales volume (quantity) variance of each product and in total; (iv) the sales mix variance; (v) the sales yield (quantity) variance; (vi) the market size variance; (vii) the market share variance. (15 marks)",
+  "model_answer": "**Standard prices and contributions per unit**\n\n| | Kaa | Kee | Kuu |\n|---|---|---|---|\n| Selling price (revenue ÷ units) | ₦680 | ₦500 | ₦600 |\n| Contribution per unit | ₦238 | ₦275 | ₦270 |\n\n**(i) Standard weighted contribution** = 47,520,000 ÷ 180,000 units = **₦264 per unit**\n\n**(ii) Sales price variance** (actual price is 5% lower)\n\n| | Kaa | Kee | Kuu | Total |\n|---|---|---|---|---|\n| 5% × price × actual units | 34 × 38,000 | 25 × 57,000 | 30 × 52,000 | |\n| Variance | ₦1,292,000 A | ₦1,425,000 A | ₦1,560,000 A | **₦4,277,000 A** |\n\n**(iii) Sales volume variance** = (actual units − budgeted units) × standard contribution\n\n| | Kaa | Kee | Kuu | Total |\n|---|---|---|---|---|\n| Units difference | (7,000) | (15,000) | (11,000) | |\n| Variance | ₦1,666,000 A | ₦4,125,000 A | ₦2,970,000 A | **₦8,761,000 A** |\n\n**(iv) Sales mix variance** (actual total 147,000 units in budget mix 25% : 40% : 35%)\n\n| | Kaa | Kee | Kuu | Total |\n|---|---|---|---|---|\n| Actual in standard mix | 36,750 | 58,800 | 51,450 | 147,000 |\n| Actual units | 38,000 | 57,000 | 52,000 | 147,000 |\n| Difference × contribution | +1,250 × 238 | −1,800 × 275 | +550 × 270 | |\n| Variance | ₦297,500 F | ₦495,000 A | ₦148,500 F | **₦49,000 A** |\n\n**(v) Sales yield (quantity) variance** = (actual in standard mix − budget) × contribution\n\n| | Kaa | Kee | Kuu | Total |\n|---|---|---|---|---|\n| Difference | (8,250) | (13,200) | (11,550) | |\n| Variance | ₦1,963,500 A | ₦3,630,000 A | ₦3,118,500 A | **₦8,712,000 A** |\n\nOr: (147,000 − 180,000) × 264 = ₦8,712,000 A. Check: mix 49,000 A + yield 8,712,000 A = volume ₦8,761,000 A.\n\n**(vi) Market size variance**\n\nActual market = 900,000 × 70% = 630,000; at the planned 20% share, expected sales = 126,000 units.\n\n(126,000 − 180,000) × 264 = **₦14,256,000 A**\n\n**(vii) Market share variance**\n\n(147,000 − 126,000) × 264 = **₦5,544,000 F**\n\nCheck: 14,256,000 A + 5,544,000 F = yield variance ₦8,712,000 A. The company lost sales because the market shrank, but it actually won a bigger share (147,000 ÷ 630,000 = 23.3%) than planned.",
+  "marking_points": [
+   "(i) ₦264 (1 mark)",
+   "(ii) Price variances (2½ marks)",
+   "(iii) Volume variances (2½ marks)",
+   "(iv) Mix variances (2½ marks)",
+   "(v) Yield variances (2½ marks)",
+   "(vi) Market size ₦14,256,000 A (2 marks)",
+   "(vii) Market share ₦5,544,000 F (2 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T011",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "marks": 10,
+  "question": "A company sells one product at ₦350. Unit costs are: direct materials ₦100, direct labour ₦90, variable production overhead ₦25 and variable selling ₦15. Fixed costs total ₦5,100,000 a year.\n\n(a) Calculate the contribution per unit and the C/S ratio. (3 marks)\n\n(b) Calculate the break-even point in units and in naira. (4 marks)\n\n(c) How many units must be sold to earn a profit of ₦1,500,000? (3 marks)",
+  "model_answer": "**(a)** Variable cost = 100 + 90 + 25 + 15 = ₦230. Contribution = 350 − 230 = **₦120 per unit**. C/S ratio = 120 ÷ 350 = **34.29%**.\n\n**(b)** Break-even = fixed costs ÷ contribution per unit = 5,100,000 ÷ 120 = **42,500 units**; in naira = 42,500 × 350 = **₦14,875,000**.\n\n**(c)** Units = (fixed costs + target profit) ÷ contribution = (5,100,000 + 1,500,000) ÷ 120 = **55,000 units**.",
+  "marking_points": [
+   "(a) ₦120 and 34.29% (3 marks)",
+   "(b) 42,500 units and ₦14,875,000 (4 marks)",
+   "(c) 55,000 units (3 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T012",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "marks": 5,
+  "question": "According to its plans for next year, Ganni (Nig.) Ltd intends to sell three products:\n\n| Product | Proportion of sales volume | Contribution per unit (₦) |\n|---|---|---|\n| A | 50% | 5 |\n| B | 30% | 8 |\n| C | 20% | 15 |\n\nFixed costs are budgeted at ₦2,500,000. The company plans to earn a profit of ₦1,500,000 after income tax at 40% of profit before tax.\n\nDetermine the quantity of each product that must be sold to meet the profit plan. (5 marks)",
+  "model_answer": "**Step 1: weighted contribution per unit**\n\n(50% × 5) + (30% × 8) + (20% × 15) = 2.50 + 2.40 + 3.00 = **₦7.90**\n\n**Step 2: convert profit after tax to profit before tax**\n\nPBT = PAT ÷ (1 − tax rate) = 1,500,000 ÷ 0.6 = **₦2,500,000**\n\n**Step 3: total units**\n\n(2,500,000 + 2,500,000) ÷ 7.90 = **632,911 units**\n\n**Step 4: units by product**\n\n| Product | Share | Units |\n|---|---|---|\n| A | 50% | 316,456 |\n| B | 30% | 189,873 |\n| C | 20% | 126,582 |\n| Total | | 632,911 |",
+  "marking_points": [
+   "Weighted contribution ₦7.90 (1 mark)",
+   "PBT ₦2,500,000 (1 mark)",
+   "Total units 632,911 (1½ marks)",
+   "Units per product (1½ marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T013",
+  "topic": "7. Marginal Costing and Cost-Volume-Profit (CVP) Analysis",
+  "marks": 8,
+  "question": "Emilokan Company Ltd produces female underwear with a contribution of ₦360 per unit and a contribution to sales ratio of 45%. Current sales are 40,000 units per annum and fixed costs are ₦6,000,000.\n\nThe company has been offered the patent for a new product (a corset) and expects to sell 10,000 units in the first year. The corset's costs per unit are direct labour ₦180, raw materials ₦220 and other variable costs ₦100; its direct fixed costs are ₦2,400,000. In the first year the corset can be made without affecting the current product.\n\n(a) Prepare the current income statement for Emilokan. (5 marks)\n\n(b) If the company aims to make a profit of ₦2,100,000 from the corset in the first year, determine its selling price. (3 marks)",
+  "model_answer": "**(a) Current income statement**\n\nSelling price per unit = contribution ÷ C/S ratio = 360 ÷ 0.45 = ₦800; variable cost per unit = 800 − 360 = ₦440.\n\n| | ₦ |\n|---|---|\n| Sales (40,000 × ₦800) | 32,000,000 |\n| Less: variable costs (40,000 × ₦440) | (17,600,000) |\n| Contribution (40,000 × ₦360) | 14,400,000 |\n| Less: fixed costs | (6,000,000) |\n| **Net profit** | **8,400,000** |\n\n**(b) Corset selling price**\n\nRequired contribution = direct fixed costs + target profit = 2,400,000 + 2,100,000 = ₦4,500,000\n\nContribution per unit = 4,500,000 ÷ 10,000 = ₦450\n\nVariable cost per unit = 180 + 220 + 100 = ₦500\n\n**Selling price = 500 + 450 = ₦950**",
+  "marking_points": [
+   "(a) Selling price ₦800 and variable cost ₦440 (2 marks); statement with profit ₦8,400,000 (3 marks)",
+   "(b) Required contribution (1 mark); variable cost ₦500 (1 mark); price ₦950 (1 mark)"
+  ]
+ },
+ {
+  "id": "ACC303-T014",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "marks": 20,
+  "question": "Iwalola Limited produces a single product, Glory Unlimited. It normally makes and sells 60,000 units a year at ₦350 each. Unit costs at this level are: direct materials ₦100, direct labour ₦90, variable manufacturing overhead ₦25, fixed manufacturing ₦50, variable selling ₦15 and fixed selling ₦35 (total ₦315).\n\n(a) Determine the contribution per unit. (2 marks)\n\n(b) The company has capacity for 75,000 units a year. A foreign customer wants to buy 20,000 units at ₦340. The only selling cost on this order would be ₦10 per unit for shipping. Advise the company on whether to accept. (6 marks)\n\n(c) Explain opportunity cost in relation to this order. (3 marks)\n\n(d) What other factors should management consider before deciding? (4 marks)\n\n(e) Discuss the usefulness of marginal costing to management. (5 marks)",
+  "model_answer": "**(a)** Variable cost = 100 + 90 + 25 + 15 = ₦230; contribution = 350 − 230 = **₦120 per unit**.\n\n**(b) Special order**\n\nSpare capacity = 75,000 − 60,000 = 15,000 units, so 5,000 units of normal sales must be given up.\n\n| | ₦ |\n|---|---|\n| Revenue (20,000 × 340) | 6,800,000 |\n| Variable cost (20,000 × (100 + 90 + 25 + 10 = 225)) | (4,500,000) |\n| Contribution from order | 2,300,000 |\n| Lost contribution on normal sales (5,000 × 120) | (600,000) |\n| **Net gain** | **1,700,000** |\n\nFixed costs do not change and are ignored. **Accept the order**: profit rises by ₦1,700,000.\n\n**(c) Opportunity cost**\n\nOpportunity cost is the benefit given up by choosing one option over the next best. Here, the 5,000 regular units lost (contribution ₦600,000) are the opportunity cost of accepting the order, and are a relevant cost of the decision.\n\n**(d) Other factors** (any four)\n\n- Whether regular customers will hear of the lower price and demand the same.\n- Exchange rate risk and payment risk from a foreign customer.\n- Whether the customer would accept only 15,000 units, avoiding lost sales.\n- Effect on the brand and on lost regular customers in future.\n- Possibility of repeat orders and entry into a new market.\n- Legal issues such as anti-dumping rules.\n\n**(e) Usefulness of marginal costing**\n\n1. It separates fixed and variable costs, so **contribution** is clear for decisions.\n2. It helps with **short-term decisions**: special orders, make or buy, limiting factors, closing a segment.\n3. It supports **CVP analysis**: break-even, margin of safety and target profit.\n4. Profit is **not distorted by inventory changes**, since fixed costs are not carried forward in inventory.\n5. It aids **pricing** decisions, showing the lowest acceptable price.",
+  "marking_points": [
+   "(a) ₦120 (2 marks)",
+   "(b) Lost sales identified (2 marks); order contribution (2 marks); net gain and advice (2 marks)",
+   "(c) Explanation applied to the order (3 marks)",
+   "(d) Four factors (4 marks)",
+   "(e) Five uses (5 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T015",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "marks": 12,
+  "question": "Bello Enterprises Ltd has the following budgeted manufacturing cost for one of its component parts:\n\n- Direct material per unit: ₦74\n- Direct labour per unit: 3 hours at ₦30 per hour\n- Variable overhead per unit: ₦21\n- Fixed overhead per unit: ₦30\n\nThe CEO thinks the component should be bought at ₦200 per unit from a supplier because this is cheaper than the manufacturing cost of ₦215.\n\n(i) Advise management on whether to make or buy the component. (4 marks)\n\n(ii) Would your advice change if fixed overhead rose to ₦50 per unit because of a direct fixed cost of production (avoidable if the component is bought)? (3 marks)\n\n(iii) The production director says the component must be made because special equipment was already bought for ₦450,000 and cannot be sold or used elsewhere. Comment. (2 marks)\n\n(iv) Outline non-financial factors to consider in deciding whether to buy rather than make. (3 marks)",
+  "model_answer": "**(i) Make or buy**\n\nRelevant (variable) cost of making = 74 + 90 + 21 = **₦185**. The ₦30 fixed overhead is absorbed fixed cost that continues whether the component is made or bought, so it is not relevant.\n\nMaking (₦185) is ₦15 cheaper than buying (₦200). **Continue to make** the component.\n\n**(ii) Direct fixed cost of ₦50**\n\nA direct fixed cost is avoidable if the component is bought, so it becomes relevant: cost of making = 185 + 50 = **₦235**, more than the ₦200 price. **Buy** the component (saving ₦35 per unit).\n\n**(iii) The special equipment**\n\nThe ₦450,000 has already been spent and the equipment has no other use or resale value. It is a **sunk cost** and is irrelevant to the decision; it is not a reason to keep making.\n\n**(iv) Non-financial factors** (any three)\n\n- Reliability of the supplier's delivery and quality.\n- Loss of control over the component and dependence on one supplier.\n- Effect on employees (redundancy, morale).\n- Confidentiality of designs and know-how.\n- Whether the freed capacity can be used profitably.",
+  "marking_points": [
+   "(i) Relevant cost ₦185, fixed cost excluded and advice (4 marks)",
+   "(ii) ₦235 and advice to buy (3 marks)",
+   "(iii) Sunk cost (2 marks)",
+   "(iv) Three factors (3 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T016",
+  "topic": "8. Relevant Costing and Short-Term Decision Making",
+  "marks": 10,
+  "question": "Jebeleje Manufacturing has received a special order for 570 units of one of its products, for which the customer offers ₦750,000. An inexperienced accountant estimated the cost at ₦834,200 (material A ₦25,000; material B ₦46,500; skilled labour ₦140,000; unskilled labour ₦75,000; supervisor ₦20,000; machinery ₦180,000; equipment ₦110,200; production overheads ₦237,500) and recommended rejection. Further information:\n\n1. 2,500 kg of material A is needed. It is used regularly; it was bought for ₦10 per kg, can be scrapped for ₦8 per kg, and its market price is ₦12.50 per kg.\n2. 300 kg of material B is needed. It is in inventory from previous over-buying (bought at ₦150 per kg) and has no other use. If not used for this order it must be disposed of, and disposal would cost ₦50 per kg. Replacement cost is ₦155 per kg.\n3. A researcher would be paid ₦75,000 for work on the order.\n4. 700 skilled labour hours are needed. There are 460 hours of spare capacity, which are paid for anyway. The remaining hours must be diverted from another product that needs 4 hours per unit and earns a contribution of ₦320 per unit. Skilled labour is paid ₦200 per hour.\n5. 500 hours of unskilled labour are needed. Current unskilled workers are fully busy and cannot be diverted; extra workers can be hired at ₦170 per hour.\n6. The supervisor is paid ₦80,000 a month; the order will take 25% of his normal working time.\n7. Machinery bought for ₦1,800,000 can be sold now for ₦750,000; if used for the order it will lose 15% of that value.\n8. Special equipment must be rented at ₦14,500 per 75 units.\n9. 40% of the production overheads are variable.\n\nAdvise management on whether to accept or reject the order. (10 marks)",
+  "model_answer": "**Relevant cost statement**\n\n| Item | Working | ₦ |\n|---|---|---|\n| Material A | In regular use, so replacement cost: 2,500 × 12.50 | 31,250 |\n| Material B | Using it saves disposal cost: 300 × 50 | (15,000) |\n| Researcher | New cash cost | 75,000 |\n| Skilled labour | Spare 460 hours: nil. Diverted 240 hours: wages 240 × 200 = 48,000 + lost contribution 240 × (320 ÷ 4) = 19,200 | 67,200 |\n| Unskilled labour | New workers: 500 × 170 | 85,000 |\n| Supervisor | Paid anyway | 0 |\n| Machinery | Fall in resale value: 15% × 750,000 | 112,500 |\n| Equipment | 570 ÷ 75 = 7.6, so 8 rentals × 14,500 | 116,000 |\n| Production overheads | Variable part only: 40% × 237,500 | 95,000 |\n| **Total relevant cost** | | **566,950** |\n| Price offered | | 750,000 |\n| **Gain from the order** | | **183,050** |\n\n**Advice:** accept the order. It increases profit by ₦183,050. The original cost of material A, material B's purchase price, the supervisor's salary, the original cost and depreciation of the machinery, and fixed overheads are not relevant because they do not change with the decision.",
+  "marking_points": [
+   "Material A at replacement cost (1 mark)",
+   "Material B disposal cost saved (1 mark)",
+   "Researcher (½ mark)",
+   "Skilled labour with opportunity cost (2 marks)",
+   "Unskilled labour (1 mark)",
+   "Supervisor nil (½ mark)",
+   "Machinery (1 mark)",
+   "Equipment 8 rentals (1 mark)",
+   "Variable overheads (1 mark)",
+   "Conclusion (1 mark)"
+  ]
+ },
+ {
+  "id": "ACC303-T017",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "marks": 10,
+  "question": "(a) Give three assumptions of limiting factor analysis. (3 marks)\n\n(b) TJ Manufacturing produces three products, Gee, Tee and Kee. Budgeted data per unit:\n\n| | Gee | Tee | Kee |\n|---|---|---|---|\n| Selling price (₦) | 100 | 124 | 32 |\n| Labour (₦) | 24 | 48 | 6 |\n| Materials (₦) | 26 | 7 | 8 |\n| Variable overhead (₦) | 10 | 5 | 6 |\n| Demand (units) | 24,000 | 12,000 | 60,000 |\n\nDirect labour is paid ₦6 per hour and fixed costs are ₦1,300,000 a year. Maximum capacity is 228,000 direct labour hours.\n\n(i) Advise on the product mix that maximises profit. (4 marks)\n\n(ii) Prepare a statement showing the maximum profit. (3 marks)",
+  "model_answer": "**(a) Assumptions** (any three)\n\n1. Fixed costs are constant whatever the mix.\n2. Variable cost per unit and selling price are constant.\n3. Sales demand and the availability of the scarce resource are known.\n4. Fractions of units can be produced.\n5. Only one resource is scarce.\n\n**(b)(i) Product mix**\n\nLabour hours per unit = labour cost ÷ ₦6: Gee 4, Tee 8, Kee 1. Hours needed for full demand = 96,000 + 96,000 + 60,000 = 252,000 > 228,000, so labour is the limiting factor.\n\n| | Gee | Tee | Kee |\n|---|---|---|---|\n| Contribution per unit (₦) | 40 | 64 | 12 |\n| Hours per unit | 4 | 8 | 1 |\n| Contribution per hour (₦) | 10 | 8 | 12 |\n| Ranking | 2nd | 3rd | 1st |\n\n| Allocation | Hours |\n|---|---|\n| Available | 228,000 |\n| Kee: 60,000 × 1 | (60,000) |\n| Gee: 24,000 × 4 | (96,000) |\n| Tee: remaining 72,000 ÷ 8 = 9,000 units | (72,000) |\n\nProduce **24,000 Gee, 9,000 Tee and 60,000 Kee**.\n\n**(ii) Maximum profit**\n\n| | Gee | Tee | Kee | Total |\n|---|---|---|---|---|\n| Units | 24,000 | 9,000 | 60,000 | |\n| Contribution (₦) | 960,000 | 576,000 | 720,000 | 2,256,000 |\n| Fixed costs | | | | (1,300,000) |\n| **Profit** | | | | **956,000** |",
+  "marking_points": [
+   "(a) Three assumptions (3 marks)",
+   "(b)(i) Hours, contribution per hour and ranking (2 marks); allocation and mix (2 marks)",
+   "(b)(ii) Statement and profit ₦956,000 (3 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T018",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "marks": 15,
+  "question": "Right Choice Limited produces two products, Bula and Bulu, using the same materials and labour in different quantities. Because of a shortage of foreign exchange, material available will be limited to 48,000 kg. No more employees can be hired. Budgeted data per unit:\n\n| | Bula ₦ | Bulu ₦ |\n|---|---|---|\n| Selling price | 3,500 | 4,000 |\n| Direct material (₦180 per kg) | 900 | 1,080 |\n| Direct labour: Department 1 | 700 | 1,050 |\n| Direct labour: Department 2 | 600 | 400 |\n| Variable overhead | 180 | 110 |\n| Variable selling overhead | 8% of selling price | 8% of selling price |\n| Fixed overhead per unit | 450 | 450 |\n| Budgeted quantity (maximum demand) | 3,600 units | 5,200 units |\n\nLabour departments:\n\n| | Employees | Hours per employee | Wage rate per hour |\n|---|---|---|---|\n| Department 1 | 450 | 45 | ₦350 |\n| Department 2 | 400 | 50 | ₦200 |\n\n(a) Formulate the linear programming model and determine the coefficients of the variables. (9½ marks)\n\n(b) Determine the optimal production plan and the contribution earned at that level. (5½ marks)",
+  "model_answer": "**(a) Formulation**\n\nLet x = units of Bula and y = units of Bulu.\n\nContribution per unit (fixed overhead excluded):\n\n| | Bula | Bulu |\n|---|---|---|\n| Selling price | 3,500 | 4,000 |\n| Material | (900) | (1,080) |\n| Labour Dept 1 | (700) | (1,050) |\n| Labour Dept 2 | (600) | (400) |\n| Variable overhead | (180) | (110) |\n| Variable selling (8%) | (280) | (320) |\n| **Contribution** | **840** | **1,040** |\n\nCoefficients: material Bula 900 ÷ 180 = 5 kg, Bulu 1,080 ÷ 180 = 6 kg. Dept 1 hours: Bula 700 ÷ 350 = 2, Bulu 1,050 ÷ 350 = 3. Dept 2 hours: Bula 600 ÷ 200 = 3, Bulu 400 ÷ 200 = 2. Hours available: Dept 1 = 450 × 45 = 20,250; Dept 2 = 400 × 50 = 20,000.\n\nMaximise **C = 840x + 1,040y**, subject to:\n\n- Material: 5x + 6y ≤ 48,000\n- Department 1: 2x + 3y ≤ 20,250\n- Department 2: 3x + 2y ≤ 20,000\n- Demand: x ≤ 3,600; y ≤ 5,200\n- Non-negativity: x, y ≥ 0\n\n**(b) Optimal plan**\n\nEvaluate the corners of the feasible region:\n\n| Corner | x | y | Contribution ₦ |\n|---|---|---|---|\n| Only Bula (demand limit) | 3,600 | 0 | 3,024,000 |\n| Only Bulu (demand limit) | 0 | 5,200 | 5,408,000 |\n| y = 5,200 meets Dept 1 | 2,325 | 5,200 | 7,361,000 |\n| x = 3,600 meets Dept 1 | 3,600 | 4,350 | **7,548,000** |\n\nAt x = 3,600: 2(3,600) + 3y = 20,250, so y = 4,350. Check the other constraints: material 5(3,600) + 6(4,350) = 44,100 kg ≤ 48,000; Dept 2: 3(3,600) + 2(4,350) = 19,500 ≤ 20,000. All satisfied.\n\n**Optimal plan: 3,600 units of Bula and 4,350 units of Bulu, giving a contribution of ₦7,548,000.** Department 1 labour and Bula's demand are the binding constraints; material (3,900 kg unused) and Department 2 (500 hours unused) are not binding.",
+  "marking_points": [
+   "Contributions ₦840 and ₦1,040 (3 marks)",
+   "Resource coefficients and capacities (3½ marks)",
+   "Objective function and constraints (3 marks)",
+   "Corner points and optimal plan 3,600 / 4,350 (4 marks)",
+   "Contribution ₦7,548,000 (1½ marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T019",
+  "topic": "9. Limiting Factors and Linear Programming",
+  "marks": 9,
+  "question": "A farmer uses two fertilisers, X and Y, to improve his farm. He has been advised to use at least 4,800 kg of nitrogen and at least 5,000 kg of phosphate. Neither ingredient is available in pure form. A 100 kg bag of X costs ₦2,500 and contains 20 kg of nitrogen and 80 kg of phosphate. A 100 kg bag of Y costs ₦4,500 and contains 75 kg of nitrogen and 25 kg of phosphate.\n\nDetermine the objective function and formulate the constraints, stating the coefficients of X and Y. You are not required to solve the problem. (9 marks)",
+  "model_answer": "Let **x** = number of bags of X and **y** = number of bags of Y.\n\n**Objective function** (minimise cost):\n\nMinimise **C = 2,500x + 4,500y**\n\n**Constraints:**\n\n- Nitrogen: **20x + 75y ≥ 4,800**\n- Phosphate: **80x + 25y ≥ 5,000**\n- Non-negativity: **x ≥ 0, y ≥ 0**\n\nThe constraints are \"≥\" because the farmer needs *at least* the required amounts. Coefficients: in the objective, the cost of a bag (₦2,500 and ₦4,500); in the constraints, the kg of each ingredient per bag.",
+  "marking_points": [
+   "Variables defined (1 mark)",
+   "Objective function, minimise (3 marks)",
+   "Nitrogen constraint (2 marks)",
+   "Phosphate constraint (2 marks)",
+   "Non-negativity (1 mark)"
+  ]
+ },
+ {
+  "id": "ACC303-T020",
+  "topic": "10. Pricing Strategies and Decision Making under Uncertainty",
+  "marks": 10,
+  "question": "(a) Distinguish between price skimming and penetration pricing, stating when each is appropriate. (5 marks)\n\n(b) Explain the maximin and minimax regret decision criteria. (5 marks)",
+  "model_answer": "**(a) Pricing strategies**\n\n- **Price skimming:** a high initial price is set to take advantage of buyers who are not sensitive to price, and the price is lowered later as competitors enter. It suits a **new or unique product** with few substitutes, high development costs to recover, and a product life that may be short.\n- **Penetration pricing:** a low initial price is set to win market share quickly and discourage competitors. It suits markets with **close substitutes, price-sensitive demand**, and where economies of scale lower cost as volume grows.\n\n**(b) Decision criteria under uncertainty**\n\n- **Maximin:** assume the worst outcome will occur for each option; choose the option whose worst outcome is the best. It is a cautious, pessimistic rule.\n- **Minimax regret:** for each state, regret = best payoff in that state − payoff of the option chosen. Find each option's maximum regret and choose the option with the **smallest maximum regret**. It minimises the opportunity loss from a wrong choice.",
+  "marking_points": [
+   "(a) Skimming explained with when appropriate (2½ marks); penetration (2½ marks)",
+   "(b) Maximin (2½ marks); minimax regret with the regret table idea (2½ marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T021",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "marks": 8,
+  "question": "(a) What is a learning curve? (1 mark)\n\n(b) Explain the learning curve theory. (1 mark)\n\n(c) State the learning curve formula and explain each term. (4 marks)\n\n(d) Present the learning curve models. (2 marks)",
+  "model_answer": "**(a) Learning curve**\n\nA learning curve is a graph or model of the relationship between performance on a task (for example time per unit) and the number of times the task has been repeated. As experience grows, the time and cost per unit fall.\n\n**(b) Learning curve theory**\n\nEach time cumulative output **doubles**, the cumulative average time per unit falls to a fixed percentage (the learning rate) of its previous level. For an 80% curve, the average time for 2 units is 80% of the first unit's time, for 4 units 80% of that, and so on, until a steady state is reached.\n\n**(c) Formula: Y = aXᵇ**\n\n- **Y** = cumulative average time (or cost) per unit\n- **a** = time (or cost) for the first unit\n- **X** = cumulative number of units produced\n- **b** = learning index = log (learning rate) ÷ log 2 (for an 80% curve, b = −0.3219)\n\n**(d) Models**\n\n1. **Diminishing-returns curve:** rapid progress at first, then a plateau.\n2. **Increasing-returns curve:** slow progress at first, then rapid improvement.\n3. **Increasing-decreasing returns (S-curve):** slow start, rapid improvement, then levelling off; the most commonly cited.\n4. **Complex curve:** irregular progress with plateaus and jumps.",
+  "marking_points": [
+   "(a) Definition (1 mark)",
+   "(b) Doubling idea (1 mark)",
+   "(c) Formula 1 mark; each term ¾ mark (4 marks)",
+   "(d) Models, ½ mark each (2 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T022",
+  "topic": "11. The Learning Curve and the Experience Curve",
+  "marks": 8,
+  "question": "(a) The first batch of a new product took 500 hours. Assuming a 90% learning curve, how many hours will the first four batches take in total? (4 marks)\n\n(b) The first unit of another product took 100 hours and an 80% learning curve applies. Calculate the total time for units 5 to 8. (4 marks)",
+  "model_answer": "**(a)** Cumulative average for 4 batches = 500 × 0.9 × 0.9 = **405 hours**; total = 405 × 4 = **1,620 hours**.\n\n**(b)**\n\n| Cumulative units | Average time per unit | Total time |\n|---|---|---|\n| 1 | 100 | 100 |\n| 2 | 80 | 160 |\n| 4 | 64 | 256 |\n| 8 | 51.2 | 409.6 |\n\nTime for units 5 to 8 = 409.6 − 256 = **153.6 hours**.",
+  "marking_points": [
+   "(a) Average 405 hours (2 marks); total 1,620 hours (2 marks)",
+   "(b) Table of doublings (2 marks); 153.6 hours (2 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T023",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "marks": 10,
+  "question": "(a) Describe three objectives of a transfer pricing system. (3 marks)\n\n(b) Discuss two methods of setting transfer prices. (4 marks)\n\n(c) Why is transfer pricing in multinational companies of particular importance? (3 marks)",
+  "model_answer": "**(a) Objectives**\n\n1. **Goal congruence:** the price should lead divisional managers to decisions that are also best for the whole group.\n2. **Divisional autonomy:** managers should be free to make their own decisions, including whether to buy or sell internally.\n3. **Fair performance evaluation:** divisional profits should fairly reflect each division's performance.\n\n**(b) Methods** (any two)\n\n- **Market-based:** the external market price. It is fair and objective, but needs a competitive market and may be distorted by temporary distress prices.\n- **Cost-based** (full cost, variable cost or cost plus): simple and known in advance, but gives the selling division no profit or an arbitrary one, and actual-cost prices pass inefficiencies on (standard costs avoid this).\n- **Negotiated:** agreed between managers. It respects autonomy, but depends on bargaining power and can cause conflict.\n- **Dual pricing:** the seller and buyer record different prices, which motivates both but is complex.\n\n**(c) Multinationals**\n\n- Transfer prices **shift taxable profit** between countries with different tax rates, so governments may lose revenue; the **arm's length principle** requires prices that independent parties would agree.\n- Wrong prices can cause **double taxation** if both countries tax the same profit.\n- They affect **import duties, exchange controls** and the amount of profit that can be **remitted** home.",
+  "marking_points": [
+   "(a) Three objectives (3 marks)",
+   "(b) Two methods, with advantage and disadvantage (4 marks)",
+   "(c) Tax, arm's length, double tax or duties (3 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T024",
+  "topic": "12. Divisional Performance and Transfer Pricing",
+  "marks": 11,
+  "question": "Adex Nigeria Limited has two divisions, X and Y, treated as profit centres. Division X makes two products, Bay and Tay. Bay is sold in an external market for ₦600 per unit; Tay is a semi-finished product sold only to Division Y. An outside supplier is willing to sell the semi-finished product to Division Y for ₦320 per unit. Division X's costs per unit are:\n\n| | Bay ₦ | Tay ₦ |\n|---|---|---|\n| Direct material | 160 | 200 |\n| Direct labour | 120 | 60 |\n| Variable overhead | 60 | 40 |\n| Variable selling and distribution | 20 | 0 |\n| Fixed overhead | 80 | 40 |\n\nFixed overhead is absorbed at ₦20 per direct labour hour.\n\n(i) Define optimal transfer price. (3 marks)\n\n(ii) What is the optimal transfer price if Division X is operating below capacity? (2 marks)\n\n(iii) If Division X cannot satisfy the demand for Bay because labour hours are limited, what should the transfer price be? (6 marks)",
+  "model_answer": "**(i) Optimal transfer price**\n\nThe optimal transfer price is the price that leads both divisions to make the decision that is best for the company as a whole, while letting each division judge its own performance fairly. As a general rule, the minimum transfer price = **marginal cost + opportunity cost** of the selling division; the maximum is the price the buying division would pay outside.\n\n**(ii) Below capacity**\n\nThere is no opportunity cost, so the minimum transfer price is the variable cost of Tay: 200 + 60 + 40 + 0 = **₦300**. Any price from ₦300 to ₦320 (the outside price) is acceptable to both divisions, and Tay should be made internally.\n\n**(iii) Labour hours limited**\n\nLabour hours per unit = fixed overhead ÷ ₦20: Bay 80 ÷ 20 = 4 hours; Tay 40 ÷ 20 = 2 hours.\n\nBay's contribution = 600 − (160 + 120 + 60 + 20) = ₦240 per unit = 240 ÷ 4 = **₦60 per labour hour**.\n\nEach Tay uses 2 hours that could make Bay, so the opportunity cost = 2 × 60 = ₦120.\n\n**Transfer price = 300 + 120 = ₦420 per unit**\n\nSince ₦420 is higher than the outside price of ₦320, it is better for the company that Division Y **buys Tay from the outside supplier** and Division X uses its scarce labour to make Bay.",
+  "marking_points": [
+   "(i) Definition with marginal cost plus opportunity cost (3 marks)",
+   "(ii) ₦300, range to ₦320 (2 marks)",
+   "(iii) Hours per unit (1 mark); Bay contribution per hour ₦60 (2 marks); opportunity cost ₦120 (1 mark); transfer price ₦420 and advice (2 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T025",
+  "topic": "13. Topical Issues in Performance Management",
+  "marks": 15,
+  "question": "(a) What are the criticisms of traditional management accounting systems? (4 marks)\n\n(b) Define strategic management accounting and discuss three of its techniques. (7 marks)\n\n(c) Give two performance measures for each perspective of the balanced scorecard. (4 marks)",
+  "model_answer": "**(a) Criticisms of traditional systems**\n\n- Product costs are **distorted** by volume-based overhead absorption.\n- Information is **too aggregated** and **too late** to help managers.\n- The focus is **internal and financial**, ignoring competitors, customers and non-financial drivers such as quality.\n- It encourages **short-term** thinking.\n\n**(b) Strategic management accounting**\n\nSimmonds (1981) defined it as the provision and analysis of management accounting data about a business and its competitors for use in developing and monitoring business strategy. It is external, long-term and uses financial and non-financial information. Techniques (any three):\n\n1. **Target costing:** set the cost from the market price less the required profit, then design the product to meet it.\n2. **Life-cycle costing:** track costs and revenues over the product's whole life.\n3. **Activity-based costing:** charge overheads by cost drivers for more accurate costs.\n4. **Benchmarking:** compare processes with best practice.\n5. **Competitor cost assessment and customer profitability analysis.**\n\n**(c) Balanced scorecard measures**\n\n| Perspective | Measures |\n|---|---|\n| Financial | Return on investment; revenue growth |\n| Customer | Market share; customer satisfaction score |\n| Internal business process | Defect rate; production cycle time |\n| Learning and growth | Training hours per employee; new products launched |",
+  "marking_points": [
+   "(a) Four criticisms (4 marks)",
+   "(b) Definition (1 mark); three techniques, 2 marks each (6 marks)",
+   "(c) Two measures per perspective, ½ mark each (4 marks)"
+  ]
+ },
+ {
+  "id": "ACC303-T026",
+  "topic": "13. Topical Issues in Performance Management",
+  "marks": 7,
+  "question": "The field of management accounting is experiencing unprecedented trends towards more progressive methods and practices, driven by changing technology and market forces.\n\nIdentify the evolving areas and trends of management accounting, and assess their practical value to the changing nature of industrial competition in Nigeria. (7 marks)",
+  "model_answer": "**Evolving areas and trends**\n\n1. **Strategic management accounting:** externally focused information on competitors, customers and markets to support long-term strategy.\n2. **Activity-based costing and management:** more accurate product and customer costs, and removal of non-value-added activities.\n3. **Target costing and kaizen costing:** costs planned from the market price, then reduced continuously.\n4. **Life-cycle costing:** costs tracked over a product's whole life.\n5. **Balanced scorecard and non-financial measures:** quality, customer satisfaction, innovation alongside profit.\n6. **JIT, backflush and throughput accounting:** simpler costing for lean, low-inventory production.\n7. **Technology:** spreadsheets, ERP systems, data analytics and real-time reporting.\n8. **Benchmarking** against best practice.\n\n**Practical value for Nigerian industry**\n\n- Competition from imports and new local entrants puts pressure on prices, so **target costing** helps firms design products to a price customers will pay.\n- High input costs (energy, foreign exchange) make **ABC and cost reduction** essential to know which products and customers are profitable.\n- **Non-financial measures** (quality, delivery, customer service) help firms compete on more than price.\n- **Technology and analytics** give faster information for decisions in a volatile economy (inflation, exchange rate changes).\n- **Benchmarking** helps local firms close the gap with international competitors.",
+  "marking_points": [
+   "Identification of trends, ½ mark each (max 3½ marks)",
+   "Practical value to competition in Nigeria, well applied (3½ marks)"
+  ]
+ }
+]

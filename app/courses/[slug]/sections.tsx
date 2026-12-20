@@ -5,6 +5,7 @@ import { ChevronRight } from 'lucide-react'
 import { btnGhost } from '@/components/chrome/ui'
 import { studentAction } from '@/components/student/ui'
 import { STUDY_FAMILIES } from '@/components/student/study-families'
+import { PROGRESS_COPY } from '@/lib/practice/course-progress'
 import { topicsLine } from '@/lib/practice/topics'
 import { GuideTopicBody } from './guide'
 import { PRACTICE_COPY } from './quiz/practice-presentation'
@@ -184,21 +185,31 @@ export function NotesCard({ notes, href }: {
   </StudySection>
 }
 
+/** The way in to Your progress: its address and the report's headline. */
+export type ProgressEntry = { href: string; line: string }
+
 /** Practice on the course page: one card. With topics it offers Practise by topic, whose page lists them (the line
  * says how many there are, or how many the student has practised), and Exam mode. A course without topics offers Exam
- * mode only. */
-export function PracticeCard({ practice, topics, topicsHref }: {
-  practice: StudentCoursePractice; topics: ReadonlyArray<Pick<PracticeTopicRow, 'practised'>>; topicsHref: string; number?: number
+ * mode only. Once the student has answered something, Your progress follows, its line the report's headline. */
+export function PracticeCard({ practice, topics, topicsHref, progress = null }: {
+  practice: StudentCoursePractice; topics: ReadonlyArray<Pick<PracticeTopicRow, 'practised'>>; topicsHref: string
+  progress?: ProgressEntry | null; number?: number
 }): ReactElement {
   const exam = (card: boolean) => <CardRow card={card} href={`${practice.href}?mode=exam`} title={PRACTICE_COPY.examMode}
     line={`${practice.attemptSize} questions · ${practice.timerSeconds / 60} min`} />
   return <StudySection id="cbtPractice">
     <p className="student-meta">{countOf(practice.bankSize, 'question')} in the bank</p>
-    {topics.length === 0 ? exam(true) : <div className="student-topic-card student-topic-choices">
-      <CardRow href={topicsHref} title={PRACTICE_COPY.byTopic} line={topicsLine(topics)} />
+    {topics.length === 0 && progress === null ? exam(true) : <div className="student-topic-card student-topic-choices">
+      {topics.length > 0 && <CardRow href={topicsHref} title={PRACTICE_COPY.byTopic} line={topicsLine(topics)} />}
       {exam(false)}
+      {progress !== null && <CardRow href={progress.href} title={PROGRESS_COPY.title} line={progress.line} />}
     </div>}
   </StudySection>
+}
+
+/** Your progress on a locked course, under its unlock notice: what the student answered stays theirs to read. */
+export function ProgressCard({ progress }: { progress: ProgressEntry }): ReactElement {
+  return <CardRow card href={progress.href} title={PROGRESS_COPY.title} line={progress.line} />
 }
 
 /** Theory on the course page: one card that opens theory practice, where every question is read and answered. */
@@ -216,6 +227,17 @@ export function OverviewSection({ overview }: { overview: ManagedOverview; numbe
   const outcomes = overview.outcomes ?? [], assessment = overview.assessment ?? []
   return <StudySection id="overview">
     {overview.body.trim() && <p className="student-detail-prose student-reading">{overview.body}</p>}
+    {overview.outlineMap && <details className="student-guide-more">
+      <summary className="student-focus-control">{overview.outlineMap.title}</summary>
+      <div className="student-guide-more-body">
+        <p className="student-detail-prose">{overview.outlineMap.intro}</p>
+        <div className="student-guide-table" role="region" aria-label={overview.outlineMap.title} tabIndex={0}>
+          <table><thead><tr>{overview.outlineMap.headers.map(header => <th scope="col" key={header}>{header}</th>)}</tr></thead>
+            <tbody>{overview.outlineMap.rows.map((row, index) => <tr key={index}><td>{row.official}</td><td>{row.topics}</td></tr>)}</tbody>
+          </table>
+        </div>
+      </div>
+    </details>}
     {outcomes.length > 0 && <div className="student-detail-group">
       <h3>Course outcomes</h3>
       <ol className="student-detail-numbered student-surface">
