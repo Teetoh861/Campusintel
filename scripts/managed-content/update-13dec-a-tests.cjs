@@ -14,8 +14,13 @@ const uuids = list => `array[${list.map(quote).join(', ')}]::uuid[]`
 
 /** One snapshot change: `from` becomes `to`, `count` times; a test that already has `to` is left as it is. A `to` that
  *  keeps `from` in it adds text after or before it, so `from` stays once the change is made. */
+/** The later update that pins some of these lines again. */
+const LATER_UPDATE = 'the calculations update of 20 Dec 2026'
+
 function pin(source, from, to, where, count = 1) {
   if (to.includes(from) ? source.includes(to) : !source.includes(from) && source.includes(to)) return source
+  // A line a later update pins again (calc-20dec-tests.cjs) holds that update's text, which names it.
+  if (!source.includes(from) && source.includes(LATER_UPDATE)) return source
   assert.equal(source.split(from).length - 1, count, `${where}: "${from.slice(0, 90)}" ${count} time(s)`)
   return source.replaceAll(from, to)
 }
@@ -197,7 +202,7 @@ function lagPrm109Sql(plan) {
  *  corrections, LAG-BUA111 and LAG-FIN343 their new topics, and BUA201, BUA205 and ACC-CM303 their first theory, which
  *  Campus Bot reads; a second apply changes nothing; an unexpected state is refused; rollback restores what the site
  *  published before and deletes nothing; apply again publishes the update again without writing anything twice. */
-function databaseTestSql(plan) {
+function databaseTestSql(plan, before = plan.before) {
   const { jsonbMd5 } = require('./owner-rule.cjs')
   const { layersOf } = require('./update-13dec-a.cjs')
   const layers = layersOf(plan)
@@ -212,9 +217,9 @@ function databaseTestSql(plan) {
     .map(row => `${row.itemId}:${row.revision}:${jsonbMd5(row.payload)}`).join(',')).digest('hex')
   const fingerprintSql = list => `pg_temp.fingerprint(${uuids(list)})`
   const courseIds = [...new Set([...banks.map(bank => bank.courseId), ...layers.map(layer => layer.courseId)])]
-  const slugOf = courseId => plan.before.courses.find(course => course.courseId === courseId).slug
+  const slugOf = courseId => before.courses.find(course => course.courseId === courseId).slug
   // Every other item each course publishes, as the earlier layers publish it.
-  const others = courseId => Object.values(plan.before.courses.find(course => course.courseId === courseId).kinds).flat()
+  const others = courseId => Object.values(before.courses.find(course => course.courseId === courseId).kinds).flat()
     .filter(row => !oursSet.has(row.itemId))
   const published = (courseId, kind) => `pg_temp.published(${quote(courseId)}, '${kind}')`
   const notes = revisedLayers.flatMap(layer => layer.items.filter(item => item.kind === 'note'))
@@ -225,7 +230,7 @@ function databaseTestSql(plan) {
     ...['theory_question', 'model_answer', 'rubric'].map(kind =>
       `select is(${published(plan.lagFin343Theory.courseId, kind)}, ${config.LAG_FIN343.theory}, ${quote(`${when}: LAG-FIN343 publishes ${config.LAG_FIN343.theory} of kind ${kind}`)});`),
     ...[plan.lagBua111Guide, plan.lagFin343Guide].map(layer => {
-      const n = plan.before.courses.find(course => course.courseId === layer.courseId).kinds.note.length
+      const n = before.courses.find(course => course.courseId === layer.courseId).kinds.note.length
       return `select is(${published(layer.courseId, 'note')}, ${n}, ${quote(`${when}: every one of ${layer.code}'s ${n} notes is published`)});`
     })]
   const updated = when => [
@@ -441,7 +446,9 @@ delete from public.course_applicability where institutional_course_id in (${acco
     /(read_published_managed_content\('c41c60ac-acf5-55d5-92c5-9dd69f45d9d4'\)\)), \d+, 'GST102: its study content is offered[^']*'/,
     `$1, ${gstStudy}, 'GST102: its study content is offered (its guide''s ${gst102.notes.length} topics and overview), and the content read withholds CBT answers'`))
   // The official bank source table: every bank migration writes its rows, the 8 Dec handoff's and part A's among them.
-  const sourced = outputs.filter(([file, text]) => file.includes('/supabase/migrations/') && text.includes('insert into private.official_bank_rows')).length
+  // The calculations update of 20 Dec 2026 counts its own banks after these (calc-20dec-tests.cjs).
+  const sourced = outputs.filter(([file, text]) => file.includes('/supabase/migrations/') && text.includes('insert into private.official_bank_rows')
+    && !path.basename(file).startsWith(require('./calc-20dec-config.cjs').DAY)).length
   const ours = config.bankImports().length, handoff = require('./handoff-8dec-config.cjs').bankImports.length
   assert.equal(sourced, 163 + handoff + ours, 'the banks with source rows: 163 before the 8 Dec handoff, its own and part A\'s')
   edit('supabase/tests/official_bank_rows.test.sql', source => source.replace(
@@ -511,7 +518,9 @@ const LAG_PRM109 = fs.readFileSync(path.join(MIGRATIONS, '${config.CALCULATION_L
       + "  // and replaces GST111's 15 topics with 14.\n"
     source = pin(source, handoff, `${handoff}  // Part A of the rest of the 13 Dec update adds the ${firstTopics} of its two first guides, ACC-CM303's ${
       accGuide.notes.length} and GST102's ${gst102.notes.length},\n  // and the ${copyTopics} of LAG-PRM109's copy of LAG-BUA111's guide.\n`, where)
-    assert.equal(source.split(`  assert.equal(report.topics, ${942 + 30 - 1 + firstTopics + copyTopics})`).length - 1, 2,
+    // The calculations update of 20 Dec 2026, the latest layer, adds its own (calc-20dec-tests.cjs names them).
+    const calc20Topics = require('./calc-20dec-config.cjs').addedTopicCount()
+    assert.equal(source.split(`  assert.equal(report.topics, ${942 + 30 - 1 + firstTopics + copyTopics + calc20Topics})`).length - 1, 2,
       `${where}: every guide topic after both updates (${source.match(/report\.topics, \d+/g)})`)
     return source
   })

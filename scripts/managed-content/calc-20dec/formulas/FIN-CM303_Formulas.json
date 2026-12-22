@@ -1,0 +1,562 @@
+[
+ {
+  "id": "FIN-CM303-F001",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "3. Interest Rates",
+  "name": "Market interest rate",
+  "formula": "r = r* + IP + DRP + LP + MRP"
+ },
+ {
+  "id": "FIN-CM303-F002",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "3. Interest Rates",
+  "name": "Nominal risk-free rate",
+  "formula": "r(RF) = r* + IP"
+ },
+ {
+  "id": "FIN-CM303-F003",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "3. Interest Rates",
+  "name": "Fisher relation",
+  "formula": "(1 + nominal) = (1 + real) × (1 + inflation); nominal ≈ real + inflation"
+ },
+ {
+  "id": "FIN-CM303-F004",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "3. Interest Rates",
+  "name": "Price of a perpetual security",
+  "formula": "Price = annual payment ÷ market rate"
+ },
+ {
+  "id": "FIN-CM303-F005",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "name": "Retained earnings",
+  "formula": "Closing = opening + profit after tax − dividends"
+ },
+ {
+  "id": "FIN-CM303-F006",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "name": "Income statement",
+  "formula": "Sales − cost of sales − operating expenses = EBITDA; − depreciation = EBIT; − interest = PBT; − tax = PAT"
+ },
+ {
+  "id": "FIN-CM303-F007",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "name": "Earnings per share",
+  "formula": "EPS = profit for ordinary shareholders ÷ number of ordinary shares"
+ },
+ {
+  "id": "FIN-CM303-F008",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "name": "Net cash flow",
+  "formula": "NCF = profit after tax + depreciation"
+ },
+ {
+  "id": "FIN-CM303-F009",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "name": "Operating cash flow",
+  "formula": "OCF = EBIT × (1 − T) + depreciation"
+ },
+ {
+  "id": "FIN-CM303-F010",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "name": "Free cash flow",
+  "formula": "FCF = OCF − capital expenditure − increase in net working capital"
+ },
+ {
+  "id": "FIN-CM303-F011",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "name": "Straight-line depreciation",
+  "formula": "(Cost − residual value) ÷ useful life"
+ },
+ {
+  "id": "FIN-CM303-F012",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "name": "Reducing-balance depreciation",
+  "formula": "Charge = rate × opening net book value"
+ },
+ {
+  "id": "FIN-CM303-F013",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "name": "Tax shield",
+  "formula": "Interest (or allowable depreciation) × tax rate"
+ },
+ {
+  "id": "FIN-CM303-F014",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "name": "Sources and uses",
+  "formula": "Sources = decrease in assets + increase in liabilities and equity = uses"
+ },
+ {
+  "id": "FIN-CM303-F015",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "name": "Gross capital expenditure",
+  "formula": "Increase in net non-current assets + depreciation"
+ },
+ {
+  "id": "FIN-CM303-F016",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "name": "Funds from operations",
+  "formula": "Profit after tax + depreciation"
+ },
+ {
+  "id": "FIN-CM303-F017",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "Current ratio",
+  "formula": "Current assets ÷ current liabilities"
+ },
+ {
+  "id": "FIN-CM303-F018",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "Quick ratio",
+  "formula": "(Current assets − inventory) ÷ current liabilities"
+ },
+ {
+  "id": "FIN-CM303-F019",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "Inventory turnover",
+  "formula": "Cost of sales ÷ inventory; inventory days = 365 ÷ turnover"
+ },
+ {
+  "id": "FIN-CM303-F020",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "Days sales outstanding",
+  "formula": "Receivables ÷ sales × 365"
+ },
+ {
+  "id": "FIN-CM303-F021",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "Total asset turnover",
+  "formula": "Sales ÷ total assets"
+ },
+ {
+  "id": "FIN-CM303-F022",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "Debt ratio",
+  "formula": "Total debt ÷ total assets"
+ },
+ {
+  "id": "FIN-CM303-F023",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "Debt-to-equity",
+  "formula": "Long-term debt ÷ equity"
+ },
+ {
+  "id": "FIN-CM303-F024",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "Times interest earned",
+  "formula": "EBIT ÷ interest"
+ },
+ {
+  "id": "FIN-CM303-F025",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "Profit margins",
+  "formula": "Gross profit ÷ sales; PAT ÷ sales"
+ },
+ {
+  "id": "FIN-CM303-F026",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "ROA and ROE",
+  "formula": "PAT ÷ total assets; PAT ÷ equity"
+ },
+ {
+  "id": "FIN-CM303-F027",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "ROCE",
+  "formula": "EBIT ÷ (equity + long-term debt)"
+ },
+ {
+  "id": "FIN-CM303-F028",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "Market ratios",
+  "formula": "P/E = price ÷ EPS; DPS = dividends ÷ shares; payout = DPS ÷ EPS; dividend yield = DPS ÷ price"
+ },
+ {
+  "id": "FIN-CM303-F029",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "6. Financial Ratio Analysis",
+  "name": "Du Pont equation",
+  "formula": "ROE = net profit margin × total asset turnover × (total assets ÷ equity)"
+ },
+ {
+  "id": "FIN-CM303-F030",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "7. Financial Planning and Forecasting",
+  "name": "Additional funds needed",
+  "formula": "AFN = (A/S₀)ΔS − (L/S₀)ΔS − M × S₁ × b"
+ },
+ {
+  "id": "FIN-CM303-F031",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "8. The Time Value of Money",
+  "name": "Future value",
+  "formula": "FV = PV(1 + r)ⁿ"
+ },
+ {
+  "id": "FIN-CM303-F032",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "8. The Time Value of Money",
+  "name": "Present value",
+  "formula": "PV = FV ÷ (1 + r)ⁿ"
+ },
+ {
+  "id": "FIN-CM303-F033",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "8. The Time Value of Money",
+  "name": "Compounding m times a year",
+  "formula": "FV = PV(1 + r/m)^(mn)"
+ },
+ {
+  "id": "FIN-CM303-F034",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "8. The Time Value of Money",
+  "name": "Effective annual rate",
+  "formula": "EAR = (1 + r/m)^m − 1"
+ },
+ {
+  "id": "FIN-CM303-F035",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "8. The Time Value of Money",
+  "name": "Future value of an annuity",
+  "formula": "FVA = PMT × [(1 + r)ⁿ − 1] ÷ r"
+ },
+ {
+  "id": "FIN-CM303-F036",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "8. The Time Value of Money",
+  "name": "Present value of an annuity",
+  "formula": "PVA = PMT × [1 − (1 + r)⁻ⁿ] ÷ r"
+ },
+ {
+  "id": "FIN-CM303-F037",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "8. The Time Value of Money",
+  "name": "Annuity due",
+  "formula": "Ordinary annuity value × (1 + r)"
+ },
+ {
+  "id": "FIN-CM303-F038",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "8. The Time Value of Money",
+  "name": "Perpetuity",
+  "formula": "PV = PMT ÷ r; growing: first payment ÷ (r − g)"
+ },
+ {
+  "id": "FIN-CM303-F039",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "8. The Time Value of Money",
+  "name": "Loan instalment",
+  "formula": "PMT = loan ÷ PVIFA"
+ },
+ {
+  "id": "FIN-CM303-F040",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "8. The Time Value of Money",
+  "name": "Rule of 72",
+  "formula": "Years to double ≈ 72 ÷ interest rate (%)"
+ },
+ {
+  "id": "FIN-CM303-F041",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "9. Risk and Rates of Return",
+  "name": "Holding period return",
+  "formula": "(Income + ending price − beginning price) ÷ beginning price"
+ },
+ {
+  "id": "FIN-CM303-F042",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "9. Risk and Rates of Return",
+  "name": "Expected return",
+  "formula": "Σ probability × return"
+ },
+ {
+  "id": "FIN-CM303-F043",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "9. Risk and Rates of Return",
+  "name": "Standard deviation",
+  "formula": "σ = √[Σ p(r − expected return)²]"
+ },
+ {
+  "id": "FIN-CM303-F044",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "9. Risk and Rates of Return",
+  "name": "Coefficient of variation",
+  "formula": "CV = σ ÷ expected return"
+ },
+ {
+  "id": "FIN-CM303-F045",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "9. Risk and Rates of Return",
+  "name": "Portfolio return and beta",
+  "formula": "Σ weight × return; βp = Σ weight × β"
+ },
+ {
+  "id": "FIN-CM303-F046",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "9. Risk and Rates of Return",
+  "name": "CAPM",
+  "formula": "Required return = Rf + β(Rm − Rf)"
+ },
+ {
+  "id": "FIN-CM303-F047",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "10. Bonds and Their Valuation",
+  "name": "Bond value",
+  "formula": "I × PVIFA(kd, n) + M × PVIF(kd, n)"
+ },
+ {
+  "id": "FIN-CM303-F048",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "10. Bonds and Their Valuation",
+  "name": "Semi-annual bond",
+  "formula": "(I/2) × PVIFA(kd/2, 2n) + M × PVIF(kd/2, 2n)"
+ },
+ {
+  "id": "FIN-CM303-F049",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "10. Bonds and Their Valuation",
+  "name": "Zero coupon bond",
+  "formula": "M ÷ (1 + kd)ⁿ"
+ },
+ {
+  "id": "FIN-CM303-F050",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "10. Bonds and Their Valuation",
+  "name": "Current yield",
+  "formula": "Annual coupon ÷ current price"
+ },
+ {
+  "id": "FIN-CM303-F051",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "10. Bonds and Their Valuation",
+  "name": "Approximate YTM",
+  "formula": "[I + (M − P) ÷ n] ÷ [(M + P) ÷ 2]"
+ },
+ {
+  "id": "FIN-CM303-F052",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "11. Stocks and Their Valuation",
+  "name": "Preference share",
+  "formula": "Value = preference dividend ÷ required return"
+ },
+ {
+  "id": "FIN-CM303-F053",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "11. Stocks and Their Valuation",
+  "name": "Zero growth share",
+  "formula": "P₀ = D ÷ ks"
+ },
+ {
+  "id": "FIN-CM303-F054",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "11. Stocks and Their Valuation",
+  "name": "Gordon model",
+  "formula": "P₀ = D₁ ÷ (ks − g); D₁ = D₀(1 + g)"
+ },
+ {
+  "id": "FIN-CM303-F055",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "11. Stocks and Their Valuation",
+  "name": "Expected return",
+  "formula": "ks = D₁ ÷ P₀ + g"
+ },
+ {
+  "id": "FIN-CM303-F056",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "11. Stocks and Their Valuation",
+  "name": "Supernormal growth",
+  "formula": "P₀ = PV of dividends in the fast-growth period + PV of Pₙ = Dₙ₊₁ ÷ (ks − g)"
+ },
+ {
+  "id": "FIN-CM303-F057",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "11. Stocks and Their Valuation",
+  "name": "P/E valuation",
+  "formula": "Value = expected EPS × P/E ratio"
+ },
+ {
+  "id": "FIN-CM303-F058",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "12. The Cost of Capital",
+  "name": "After-tax cost of debt",
+  "formula": "kd(1 − T)"
+ },
+ {
+  "id": "FIN-CM303-F059",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "12. The Cost of Capital",
+  "name": "Cost of preference shares",
+  "formula": "kp = preference dividend ÷ net price"
+ },
+ {
+  "id": "FIN-CM303-F060",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "12. The Cost of Capital",
+  "name": "Cost of equity (CAPM)",
+  "formula": "ks = Rf + β(Rm − Rf)"
+ },
+ {
+  "id": "FIN-CM303-F061",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "12. The Cost of Capital",
+  "name": "Cost of equity (DCF)",
+  "formula": "ks = D₁ ÷ P₀ + g"
+ },
+ {
+  "id": "FIN-CM303-F062",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "12. The Cost of Capital",
+  "name": "Cost of new shares",
+  "formula": "ke = D₁ ÷ [P₀(1 − F)] + g"
+ },
+ {
+  "id": "FIN-CM303-F063",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "12. The Cost of Capital",
+  "name": "WACC",
+  "formula": "wd × kd(1 − T) + wp × kp + we × ks"
+ },
+ {
+  "id": "FIN-CM303-F064",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "13. Basics of Capital Budgeting",
+  "name": "Payback",
+  "formula": "Years before recovery + unrecovered amount ÷ cash flow in recovery year"
+ },
+ {
+  "id": "FIN-CM303-F065",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "13. Basics of Capital Budgeting",
+  "name": "ARR",
+  "formula": "Average annual accounting profit ÷ average investment"
+ },
+ {
+  "id": "FIN-CM303-F066",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "13. Basics of Capital Budgeting",
+  "name": "NPV",
+  "formula": "Σ CFₜ ÷ (1 + r)ᵗ − initial outlay"
+ },
+ {
+  "id": "FIN-CM303-F067",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "13. Basics of Capital Budgeting",
+  "name": "Profitability index",
+  "formula": "PV of inflows ÷ initial outlay"
+ },
+ {
+  "id": "FIN-CM303-F068",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "13. Basics of Capital Budgeting",
+  "name": "IRR by interpolation",
+  "formula": "Low rate + [NPV low ÷ (NPV low − NPV high)] × (high − low)"
+ },
+ {
+  "id": "FIN-CM303-F069",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "14. Working Capital Management",
+  "name": "Net working capital",
+  "formula": "Current assets − current liabilities"
+ },
+ {
+  "id": "FIN-CM303-F070",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "14. Working Capital Management",
+  "name": "Inventory conversion period",
+  "formula": "Inventory ÷ cost of sales × 365"
+ },
+ {
+  "id": "FIN-CM303-F071",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "14. Working Capital Management",
+  "name": "Receivables collection period",
+  "formula": "Receivables ÷ sales × 365"
+ },
+ {
+  "id": "FIN-CM303-F072",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "14. Working Capital Management",
+  "name": "Payables deferral period",
+  "formula": "Payables ÷ cost of sales × 365"
+ },
+ {
+  "id": "FIN-CM303-F073",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "14. Working Capital Management",
+  "name": "Operating cycle and CCC",
+  "formula": "Operating cycle = inventory + collection periods; CCC = operating cycle − payables period"
+ },
+ {
+  "id": "FIN-CM303-F074",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "14. Working Capital Management",
+  "name": "Economic order quantity",
+  "formula": "EOQ = √(2 × annual demand × ordering cost ÷ holding cost per unit)"
+ },
+ {
+  "id": "FIN-CM303-F075",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "15. Cash Management and the Cash Budget",
+  "name": "Baumol model",
+  "formula": "C = √(2Tb ÷ i)"
+ },
+ {
+  "id": "FIN-CM303-F076",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "15. Cash Management and the Cash Budget",
+  "name": "Cash budget",
+  "formula": "Closing balance = opening balance + receipts − payments"
+ },
+ {
+  "id": "FIN-CM303-F077",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "name": "TERP",
+  "formula": "(Market value of existing shares + cash raised) ÷ total shares after the issue"
+ },
+ {
+  "id": "FIN-CM303-F078",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "name": "Value of a right",
+  "formula": "TERP − subscription price"
+ },
+ {
+  "id": "FIN-CM303-F079",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "17. Leasing and Hire Purchase",
+  "name": "Lease rental",
+  "formula": "Rental = cost ÷ PVIFA(r, n)"
+ },
+ {
+  "id": "FIN-CM303-F080",
+  "course": "FIN-CM303 Principles of Finance",
+  "topic": "17. Leasing and Hire Purchase",
+  "name": "Lease or buy",
+  "formula": "Compare PV of rentals at the borrowing rate with the purchase price"
+ }
+]

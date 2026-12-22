@@ -1,0 +1,1055 @@
+[
+ {
+  "id": "A201-C001",
+  "topic": "1. The IASB Conceptual Framework",
+  "question": "A business has total assets of ₦180m and total liabilities of ₦65m. What is its equity?",
+  "options": {
+   "A": "₦245m",
+   "B": "₦65m",
+   "C": "₦115m",
+   "D": "₦180m"
+  },
+  "answer": "C",
+  "explanation": "Equity is ₦115m.\nFormula: Equity = Assets − Liabilities\nStep 1: Assets = ₦180m; Liabilities = ₦65m.\nStep 2: Equity = ₦180m − ₦65m = ₦115m.\nWatch out: Adding the two (₦245m) is the common mistake."
+ },
+ {
+  "id": "A201-C002",
+  "topic": "1. The IASB Conceptual Framework",
+  "question": "Equity is ₦52m and liabilities are ₦38m. What are total assets?",
+  "options": {
+   "A": "₦38m",
+   "B": "₦90m",
+   "C": "₦14m",
+   "D": "₦52m"
+  },
+  "answer": "B",
+  "explanation": "Total assets are ₦90m.\nFormula: Assets = Liabilities + Equity\nStep 1: Liabilities = ₦38m; Equity = ₦52m.\nStep 2: Assets = ₦38m + ₦52m = ₦90m."
+ },
+ {
+  "id": "A201-C003",
+  "topic": "1. The IASB Conceptual Framework",
+  "question": "Opening equity ₦40m; closing equity ₦61m; new shares issued ₦10m; dividends paid ₦4m. What is the profit for the year?",
+  "options": {
+   "A": "₦11m",
+   "B": "₦21m",
+   "C": "₦7m",
+   "D": "₦15m"
+  },
+  "answer": "D",
+  "explanation": "Profit is ₦15m.\nFormula: Profit = Closing equity − Opening equity − New capital + Dividends\nStep 1: Change in equity = ₦61m − ₦40m = ₦21m.\nStep 2: Take out the new shares (not profit): ₦21m − ₦10m = ₦11m.\nStep 3: Add back dividends (profit already paid out): ₦11m + ₦4m = ₦15m.\nWatch out: Stopping at ₦21m ignores the share issue and the dividend."
+ },
+ {
+  "id": "A201-C004",
+  "topic": "1. The IASB Conceptual Framework",
+  "question": "A trader starts with ₦8,000,000, buys goods and sells them all for ₦11,000,000. General inflation is 15%. Under constant purchasing power capital maintenance, what is the profit?",
+  "options": {
+   "A": "₦1,800,000",
+   "B": "₦3,000,000",
+   "C": "₦1,200,000",
+   "D": "₦9,200,000"
+  },
+  "answer": "A",
+  "explanation": "Profit is ₦1,800,000.\nFormula: Profit = Closing capital − Capital to be maintained\nStep 1: Capital to maintain = ₦8,000,000 × 1.15 = ₦9,200,000.\nStep 2: Profit = ₦11,000,000 − ₦9,200,000 = ₦1,800,000.\nWatch out: ₦3,000,000 is the money (financial) capital profit, not the constant purchasing power profit."
+ },
+ {
+  "id": "A201-C005",
+  "topic": "1. The IASB Conceptual Framework",
+  "question": "A trader starts with ₦6,000,000 and buys 1,000 bags at ₦6,000 each, selling all for ₦9,000,000. Replacing 1,000 bags at the year end costs ₦7,500 each. What is the profit under physical capital maintenance?",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦1,500,000",
+   "C": "₦7,500,000",
+   "D": "₦2,250,000"
+  },
+  "answer": "B",
+  "explanation": "Profit is ₦1,500,000.\nFormula: Profit = Closing capital − Cost of replacing the same physical goods\nStep 1: Capital to maintain = 1,000 bags × ₦7,500 = ₦7,500,000.\nStep 2: Profit = ₦9,000,000 − ₦7,500,000 = ₦1,500,000."
+ },
+ {
+  "id": "A201-C006",
+  "topic": "1. The IASB Conceptual Framework",
+  "question": "A machine cost ₦30m with accumulated depreciation of ₦12m. What is its historical cost carrying amount?",
+  "options": {
+   "A": "₦18m",
+   "B": "₦42m",
+   "C": "₦30m",
+   "D": "₦12m"
+  },
+  "answer": "A",
+  "explanation": "The carrying amount is ₦18m.\nFormula: Carrying amount = Cost − Accumulated depreciation\nStep 1: Carrying amount = ₦30m − ₦12m = ₦18m."
+ },
+ {
+  "id": "A201-C007",
+  "topic": "2. IFRS 15 Revenue from Contracts with Customers",
+  "question": "An invoice totals ₦2,150,000 including VAT at 7.5%. What is the revenue?",
+  "options": {
+   "A": "₦1,988,750",
+   "B": "₦2,150,000",
+   "C": "₦2,000,000",
+   "D": "₦2,311,250"
+  },
+  "answer": "C",
+  "explanation": "Revenue is ₦2,000,000.\nFormula: Revenue excluding VAT = Amount including VAT ÷ (1 + VAT rate)\nStep 1: 1 + 7.5% = 1.075.\nStep 2: Revenue = ₦2,150,000 ÷ 1.075 = ₦2,000,000.\nStep 3: VAT = ₦2,150,000 − ₦2,000,000 = ₦150,000 (owed to government, not revenue).\nWatch out: Multiplying by 92.5% (₦1,988,750) is the classic error."
+ },
+ {
+  "id": "A201-C008",
+  "topic": "2. IFRS 15 Revenue from Contracts with Customers",
+  "question": "A company sells 8,000 units at ₦1,500 to a distributor and expects to pay a 5% rebate. What is the transaction price?",
+  "options": {
+   "A": "₦600,000",
+   "B": "₦12,000,000",
+   "C": "₦12,600,000",
+   "D": "₦11,400,000"
+  },
+  "answer": "D",
+  "explanation": "The transaction price is ₦11,400,000.\nFormula: Transaction price = Gross sales × (100% − Expected rebate %)\nStep 1: Gross sales = 8,000 × ₦1,500 = ₦12,000,000.\nStep 2: Expected rebate = 5% × ₦12,000,000 = ₦600,000.\nStep 3: Transaction price = ₦12,000,000 − ₦600,000 = ₦11,400,000.\nWatch out: The ₦600,000 is a refund liability, not revenue."
+ },
+ {
+  "id": "A201-C009",
+  "topic": "2. IFRS 15 Revenue from Contracts with Customers",
+  "question": "A contractor’s fee is ₦8,000,000 plus a bonus of nil (40% likely), ₦400,000 (35%) or ₦1,000,000 (25%). Using the expected value, what is the transaction price?",
+  "options": {
+   "A": "₦8,466,667",
+   "B": "₦8,390,000",
+   "C": "₦9,000,000",
+   "D": "₦8,400,000"
+  },
+  "answer": "B",
+  "explanation": "The transaction price is ₦8,390,000.\nFormula: Expected value = Σ (Amount × Probability)\nStep 1: Nil × 40% = ₦0.\nStep 2: ₦400,000 × 35% = ₦140,000.\nStep 3: ₦1,000,000 × 25% = ₦250,000.\nStep 4: Expected bonus = 0 + 140,000 + 250,000 = ₦390,000.\nStep 5: Transaction price = ₦8,000,000 + ₦390,000 = ₦8,390,000."
+ },
+ {
+  "id": "A201-C010",
+  "topic": "2. IFRS 15 Revenue from Contracts with Customers",
+  "question": "A phone (SSP ₦200,000) and a 12-month data plan (SSP ₦100,000) are sold together for ₦240,000. How much is allocated to the phone?",
+  "options": {
+   "A": "₦120,000",
+   "B": "₦140,000",
+   "C": "₦160,000",
+   "D": "₦200,000"
+  },
+  "answer": "C",
+  "explanation": "The phone gets ₦160,000.\nFormula: Allocated price = (Item's SSP ÷ Total SSPs) × Transaction price\nStep 1: Total SSPs = ₦200,000 + ₦100,000 = ₦300,000.\nStep 2: Phone = 200,000 ÷ 300,000 × ₦240,000 = ₦160,000.\nStep 3: Data plan = 100,000 ÷ 300,000 × ₦240,000 = ₦80,000 (check: 160,000 + 80,000 = 240,000).\nWatch out: Giving the phone its full SSP (₦200,000) is wrong."
+ },
+ {
+  "id": "A201-C011",
+  "topic": "2. IFRS 15 Revenue from Contracts with Customers",
+  "question": "A laptop (SSP ₦600,000) and a bag (SSP ₦150,000) are sold for ₦675,000. How much of the discount does the bag bear?",
+  "options": {
+   "A": "₦15,000",
+   "B": "₦37,500",
+   "C": "₦75,000",
+   "D": "₦60,000"
+  },
+  "answer": "A",
+  "explanation": "The bag bears ₦15,000.\nFormula: Item's share of discount = (Item's SSP ÷ Total SSPs) × Total discount\nStep 1: Total SSPs = ₦600,000 + ₦150,000 = ₦750,000.\nStep 2: Total discount = ₦750,000 − ₦675,000 = ₦75,000.\nStep 3: Bag's share = 150,000 ÷ 750,000 × ₦75,000 = ₦15,000."
+ },
+ {
+  "id": "A201-C012",
+  "topic": "2. IFRS 15 Revenue from Contracts with Customers",
+  "question": "A service costs ₦320,000 to provide and the normal margin is 25% on cost. Using expected cost plus a margin, what is its stand-alone selling price?",
+  "options": {
+   "A": "₦240,000",
+   "B": "₦345,000",
+   "C": "₦426,667",
+   "D": "₦400,000"
+  },
+  "answer": "D",
+  "explanation": "The SSP is ₦400,000.\nFormula: SSP = Expected cost × (1 + Margin on cost)\nStep 1: SSP = ₦320,000 × 1.25 = ₦400,000."
+ },
+ {
+  "id": "A201-C013",
+  "topic": "2. IFRS 15 Revenue from Contracts with Customers",
+  "question": "A 12-month maintenance contract for ₦600,000 starts on 1 July 2025. How much revenue is recognised in the year to 31 December 2025?",
+  "options": {
+   "A": "₦250,000",
+   "B": "₦350,000",
+   "C": "₦600,000",
+   "D": "₦300,000"
+  },
+  "answer": "D",
+  "explanation": "Revenue is ₦300,000.\nFormula: Revenue = Contract price × Months earned ÷ Total months\nStep 1: Months earned in 2025 = July to December = 6.\nStep 2: Revenue = ₦600,000 × 6/12 = ₦300,000."
+ },
+ {
+  "id": "A201-C014",
+  "topic": "2. IFRS 15 Revenue from Contracts with Customers",
+  "question": "Contract price ₦50,000,000; total expected costs ₦40,000,000. Costs to date: ₦10,000,000 (year 1) and ₦28,000,000 (year 2). Using cost-to-cost, what is the revenue in year 2?",
+  "options": {
+   "A": "₦12,500,000",
+   "B": "₦35,000,000",
+   "C": "₦22,500,000",
+   "D": "₦18,000,000"
+  },
+  "answer": "C",
+  "explanation": "Year 2 revenue is ₦22,500,000.\nFormula: Progress = Costs to date ÷ Total expected costs; Year's revenue = Cumulative revenue − Revenue already recognised\nStep 1: Year 1 progress = 10 ÷ 40 = 25%; Year 1 revenue = 25% × ₦50,000,000 = ₦12,500,000.\nStep 2: Cumulative progress at end of Year 2 = 28 ÷ 40 = 70%.\nStep 3: Cumulative revenue = 70% × ₦50,000,000 = ₦35,000,000.\nStep 4: Year 2 revenue = ₦35,000,000 − ₦12,500,000 = ₦22,500,000.\nWatch out: ₦35,000,000 is the cumulative figure, not Year 2 alone."
+ },
+ {
+  "id": "A201-C015",
+  "topic": "2. IFRS 15 Revenue from Contracts with Customers",
+  "question": "Goods are delivered on 1 January; the customer pays ₦2,420,000 two years later. The discount rate is 10%. What revenue is recognised on delivery?",
+  "options": {
+   "A": "₦1,936,000",
+   "B": "₦2,000,000",
+   "C": "₦2,420,000",
+   "D": "₦2,200,000"
+  },
+  "answer": "B",
+  "explanation": "Revenue is ₦2,000,000.\nFormula: Revenue = Amount due ÷ (1 + r)ⁿ\nStep 1: (1.10)² = 1.21.\nStep 2: Revenue = ₦2,420,000 ÷ 1.21 = ₦2,000,000.\nStep 3: The other ₦420,000 is interest income over the two years."
+ },
+ {
+  "id": "A201-C016",
+  "topic": "2. IFRS 15 Revenue from Contracts with Customers",
+  "question": "An online platform sells a ₦80,000 fan for a vendor who sets the price, ships it and bears inventory risk. The platform keeps 12%. What is the platform’s revenue?",
+  "options": {
+   "A": "₦9,600",
+   "B": "₦80,000",
+   "C": "₦70,400",
+   "D": "₦12,000"
+  },
+  "answer": "A",
+  "explanation": "Revenue is ₦9,600.\nFormula: Agent's revenue = Commission % × Selling price\nStep 1: The vendor sets the price, ships and bears inventory risk, so the platform is an agent.\nStep 2: Revenue = 12% × ₦80,000 = ₦9,600.\nWatch out: An agent does not record the full ₦80,000."
+ },
+ {
+  "id": "A201-C017",
+  "topic": "2. IFRS 15 Revenue from Contracts with Customers",
+  "question": "A salesperson is paid ₦900,000 commission for winning a 3-year contract. How much is expensed each year?",
+  "options": {
+   "A": "₦300,000",
+   "B": "₦450,000",
+   "C": "₦0",
+   "D": "₦900,000"
+  },
+  "answer": "A",
+  "explanation": "₦300,000 is expensed each year.\nFormula: Annual amortisation = Commission ÷ Contract years\nStep 1: The commission is an incremental cost of winning the contract, so it is capitalised as an asset.\nStep 2: Amortisation = ₦900,000 ÷ 3 = ₦300,000 a year."
+ },
+ {
+  "id": "A201-C018",
+  "topic": "3. IAS 1 Presentation of Financial Statements",
+  "question": "Revenue ₦240m; cost of sales ₦150m; other income ₦6m; distribution costs ₦18m; administrative expenses ₦30m; finance costs ₦8m. What is profit before tax?",
+  "options": {
+   "A": "₦48m",
+   "B": "₦90m",
+   "C": "₦34m",
+   "D": "₦40m"
+  },
+  "answer": "D",
+  "explanation": "PBT is ₦40m.\nFormula: PBT = Revenue − Cost of sales + Other income − Distribution − Admin − Finance costs\nStep 1: Gross profit = ₦240m − ₦150m = ₦90m.\nStep 2: Add other income: ₦90m + ₦6m = ₦96m.\nStep 3: Less expenses: ₦96m − ₦18m − ₦30m − ₦8m = ₦40m."
+ },
+ {
+  "id": "A201-C019",
+  "topic": "3. IAS 1 Presentation of Financial Statements",
+  "question": "Opening inventory ₦900,000; purchases ₦5,400,000; carriage inwards ₦100,000; closing inventory ₦1,200,000. What is cost of sales?",
+  "options": {
+   "A": "₦7,600,000",
+   "B": "₦5,000,000",
+   "C": "₦5,200,000",
+   "D": "₦5,100,000"
+  },
+  "answer": "C",
+  "explanation": "Cost of sales is ₦5,200,000.\nFormula: Cost of sales = Opening inventory + Purchases + Carriage inwards − Closing inventory\nStep 1: 900,000 + 5,400,000 + 100,000 = ₦6,400,000.\nStep 2: ₦6,400,000 − ₦1,200,000 = ₦5,200,000.\nWatch out: Carriage inwards is part of cost of sales."
+ },
+ {
+  "id": "A201-C020",
+  "topic": "3. IAS 1 Presentation of Financial Statements",
+  "question": "A generator is sold for ₦6m. Its carrying amount is ₦4.2m and selling costs are ₦0.2m. What is the gain on disposal?",
+  "options": {
+   "A": "₦1.8m",
+   "B": "₦1.6m",
+   "C": "₦2m",
+   "D": "₦6m"
+  },
+  "answer": "B",
+  "explanation": "The gain is ₦1.6m.\nFormula: Gain on disposal = Proceeds − Carrying amount − Selling expenses\nStep 1: Gain = ₦6m − ₦4.2m − ₦0.2m = ₦1.6m."
+ },
+ {
+  "id": "A201-C021",
+  "topic": "3. IAS 1 Presentation of Financial Statements",
+  "question": "A company issues 2,000,000 ₦1 shares at ₦2.50 each. What is the share premium?",
+  "options": {
+   "A": "₦2,500,000",
+   "B": "₦3,000,000",
+   "C": "₦2,000,000",
+   "D": "₦5,000,000"
+  },
+  "answer": "B",
+  "explanation": "Share premium is ₦3,000,000.\nFormula: Share premium = Shares issued × (Issue price − Nominal value)\nStep 1: Premium per share = ₦2.50 − ₦1.00 = ₦1.50.\nStep 2: Share premium = 2,000,000 × ₦1.50 = ₦3,000,000.\nWatch out: ₦2,000,000 goes to share capital; the total cash is ₦5,000,000."
+ },
+ {
+  "id": "A201-C022",
+  "topic": "3. IAS 1 Presentation of Financial Statements",
+  "question": "Opening equity ₦50m; share issue ₦12m; profit ₦18m; revaluation gain (OCI) ₦4m; dividends ₦6m. What is closing equity?",
+  "options": {
+   "A": "₦74m",
+   "B": "₦84m",
+   "C": "₦78m",
+   "D": "₦72m"
+  },
+  "answer": "C",
+  "explanation": "Closing equity is ₦78m.\nFormula: Closing equity = Opening equity + Share issues + Total comprehensive income − Dividends\nStep 1: TCI = Profit ₦18m + OCI ₦4m = ₦22m.\nStep 2: Closing equity = ₦50m + ₦12m + ₦22m − ₦6m = ₦78m."
+ },
+ {
+  "id": "A201-C023",
+  "topic": "3. IAS 1 Presentation of Financial Statements",
+  "question": "Profit ₦30m; revaluation gain ₦5m with 30% deferred tax; translation loss ₦1m. What is total comprehensive income?",
+  "options": {
+   "A": "₦32.5m",
+   "B": "₦34m",
+   "C": "₦35m",
+   "D": "₦30m"
+  },
+  "answer": "A",
+  "explanation": "TCI is ₦32.5m.\nFormula: TCI = Profit + Other comprehensive income (net of tax)\nStep 1: Revaluation gain net of tax = ₦5m × (100% − 30%) = ₦3.5m.\nStep 2: OCI = ₦3.5m − ₦1m translation loss = ₦2.5m.\nStep 3: TCI = ₦30m + ₦2.5m = ₦32.5m."
+ },
+ {
+  "id": "A201-C024",
+  "topic": "3. IAS 1 Presentation of Financial Statements",
+  "question": "A ₦80m loan is repayable in four equal annual instalments, the first due within twelve months. What is the non-current portion?",
+  "options": {
+   "A": "₦20m",
+   "B": "₦80m",
+   "C": "₦40m",
+   "D": "₦60m"
+  },
+  "answer": "D",
+  "explanation": "The non-current portion is ₦60m.\nFormula: Non-current = Total loan − Amount due within 12 months\nStep 1: Each instalment = ₦80m ÷ 4 = ₦20m (current liability).\nStep 2: Non-current = ₦80m − ₦20m = ₦60m."
+ },
+ {
+  "id": "A201-C025",
+  "topic": "3. IAS 1 Presentation of Financial Statements",
+  "question": "By nature: revenue ₦300m; other income ₦4m; increase in inventories ₦10m; raw materials ₦140m; employee costs ₦60m; depreciation ₦25m; other expenses ₦20m. What is profit before tax?",
+  "options": {
+   "A": "₦59m",
+   "B": "₦69m",
+   "C": "₦55m",
+   "D": "₦49m"
+  },
+  "answer": "B",
+  "explanation": "PBT is ₦69m.\nFormula: PBT = Revenue + Other income − Total expenses by nature\nStep 1: An increase in inventories reduces expenses.\nStep 2: Expenses = 140 + 60 + 25 + 20 − 10 = ₦235m.\nStep 3: Income = 300 + 4 = ₦304m.\nStep 4: PBT = ₦304m − ₦235m = ₦69m."
+ },
+ {
+  "id": "A201-C026",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Goods have a list price of ₦1,800,000 with a 10% trade discount. Non-recoverable import duty is ₦120,000, recoverable VAT ₦135,000 and carriage inwards ₦40,000. What is the cost of the inventory?",
+  "options": {
+   "A": "₦1,620,000",
+   "B": "₦1,960,000",
+   "C": "₦1,780,000",
+   "D": "₦1,915,000"
+  },
+  "answer": "C",
+  "explanation": "Cost is ₦1,780,000.\nFormula: Purchase cost = Price − Trade discount + Non-recoverable taxes + Carriage inwards\nStep 1: Trade discount = 10% × ₦1,800,000 = ₦180,000.\nStep 2: Net price = ₦1,800,000 − ₦180,000 = ₦1,620,000.\nStep 3: Cost = ₦1,620,000 + ₦120,000 + ₦40,000 = ₦1,780,000.\nWatch out: Recoverable VAT is excluded."
+ },
+ {
+  "id": "A201-C027",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Materials ₦900,000 (including ₦50,000 abnormal waste); direct labour ₦300,000; variable production overheads ₦100,000; fixed production overheads at normal capacity ₦150,000; selling costs ₦80,000. What is the cost of the inventory?",
+  "options": {
+   "A": "₦1,480,000",
+   "B": "₦1,450,000",
+   "C": "₦1,530,000",
+   "D": "₦1,400,000"
+  },
+  "answer": "D",
+  "explanation": "Cost is ₦1,400,000.\nFormula: Cost = Materials (normal) + Labour + Variable overheads + Fixed overheads at normal capacity\nStep 1: Normal materials = ₦900,000 − ₦50,000 = ₦850,000.\nStep 2: Cost = 850,000 + 300,000 + 100,000 + 150,000 = ₦1,400,000.\nWatch out: Abnormal waste and selling costs are expensed, not included."
+ },
+ {
+  "id": "A201-C028",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Fixed production overheads are ₦2,400,000 and normal capacity is 60,000 units. Only 48,000 units were made. How much fixed overhead is expensed as unabsorbed?",
+  "options": {
+   "A": "₦480,000",
+   "B": "₦600,000",
+   "C": "₦2,400,000",
+   "D": "₦0"
+  },
+  "answer": "A",
+  "explanation": "₦480,000 is expensed.\nFormula: Fixed overhead rate = Fixed production overheads ÷ Normal capacity\nStep 1: Rate = ₦2,400,000 ÷ 60,000 = ₦40 a unit.\nStep 2: Absorbed = 48,000 × ₦40 = ₦1,920,000.\nStep 3: Unabsorbed (expensed) = ₦2,400,000 − ₦1,920,000 = ₦480,000."
+ },
+ {
+  "id": "A201-C029",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Opening stock 4,000 units at ₦3; purchases 2,000 at ₦3.20 then 2,000 at ₦3.50. 5,000 units are sold. Using FIFO, what is the closing inventory?",
+  "options": {
+   "A": "₦9,800",
+   "B": "₦10,200",
+   "C": "₦9,900",
+   "D": "₦10,500"
+  },
+  "answer": "B",
+  "explanation": "Closing inventory is ₦10,200.\nFormula: FIFO: closing stock is valued at the latest prices\nStep 1: Units available = 4,000 + 2,000 + 2,000 = 8,000; sold 5,000; left 3,000.\nStep 2: Latest 2,000 × ₦3.50 = ₦7,000.\nStep 3: Next 1,000 × ₦3.20 = ₦3,200.\nStep 4: Closing inventory = ₦7,000 + ₦3,200 = ₦10,200."
+ },
+ {
+  "id": "A201-C030",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Using the same data (opening 4,000 at ₦3; 2,000 at ₦3.20; 2,000 at ₦3.50; 5,000 sold), what is the FIFO cost of the units sold?",
+  "options": {
+   "A": "₦15,000",
+   "B": "₦15,800",
+   "C": "₦16,000",
+   "D": "₦15,200"
+  },
+  "answer": "D",
+  "explanation": "Cost of units sold is ₦15,200.\nFormula: FIFO: units sold come from the oldest stock first\nStep 1: First 4,000 × ₦3 = ₦12,000.\nStep 2: Next 1,000 × ₦3.20 = ₦3,200.\nStep 3: Cost of units sold = ₦12,000 + ₦3,200 = ₦15,200.\nStep 4: Check: total cost ₦25,400 − closing ₦10,200 = ₦15,200."
+ },
+ {
+  "id": "A201-C031",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Opening stock 500 units at ₦40; purchases 1,500 units at ₦48. Using the periodic weighted average, what is the cost per unit?",
+  "options": {
+   "A": "₦46",
+   "B": "₦48",
+   "C": "₦42",
+   "D": "₦44"
+  },
+  "answer": "A",
+  "explanation": "₦46 per unit.\nFormula: Weighted average cost = Cost of goods available ÷ Units available\nStep 1: Cost = (500 × ₦40) + (1,500 × ₦48) = 20,000 + 72,000 = ₦92,000.\nStep 2: Units = 500 + 1,500 = 2,000.\nStep 3: Average = ₦92,000 ÷ 2,000 = ₦46.\nWatch out: A simple average of ₦40 and ₦48 (₦44) ignores the quantities."
+ },
+ {
+  "id": "A201-C032",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Opening 200 units at ₦100. Buy 200 at ₦130. Sell 300. Using the moving weighted average, what is the value of the 100 units left?",
+  "options": {
+   "A": "₦13,000",
+   "B": "₦10,000",
+   "C": "₦11,500",
+   "D": "₦11,000"
+  },
+  "answer": "C",
+  "explanation": "₦11,500.\nFormula: Moving average = (Cost of stock held + Cost of purchase) ÷ Units held after purchase\nStep 1: Cost after purchase = (200 × ₦100) + (200 × ₦130) = 20,000 + 26,000 = ₦46,000.\nStep 2: New average = ₦46,000 ÷ 400 = ₦115.\nStep 3: Units left = 400 − 300 = 100.\nStep 4: Value = 100 × ₦115 = ₦11,500."
+ },
+ {
+  "id": "A201-C033",
+  "topic": "4. IAS 2 Inventories",
+  "question": "A shop counts closing stock at selling price of ₦3,600,000. Its gross margin is 25% of selling price. Using the retail method, what is the cost?",
+  "options": {
+   "A": "₦2,700,000",
+   "B": "₦4,500,000",
+   "C": "₦900,000",
+   "D": "₦2,880,000"
+  },
+  "answer": "A",
+  "explanation": "Cost is ₦2,700,000.\nFormula: Cost = Selling price value × (100% − Gross margin %)\nStep 1: Cost = ₦3,600,000 × 75% = ₦2,700,000."
+ },
+ {
+  "id": "A201-C034",
+  "topic": "4. IAS 2 Inventories",
+  "question": "An item cost ₦500,000. It can be sold for ₦560,000 after further work costing ₦50,000 and selling costs of ₦30,000. At what amount is it measured?",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦480,000",
+   "C": "₦560,000",
+   "D": "₦530,000"
+  },
+  "answer": "B",
+  "explanation": "It is measured at ₦480,000.\nFormula: NRV = Selling price − Costs to complete − Costs to sell; measure at lower of cost and NRV\nStep 1: NRV = 560,000 − 50,000 − 30,000 = ₦480,000.\nStep 2: Cost = ₦500,000.\nStep 3: Lower = ₦480,000."
+ },
+ {
+  "id": "A201-C035",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Stock costing ₦7,500,000 can be sold for ₦8,000,000 with costs to sell of ₦400,000. At what amount is it measured?",
+  "options": {
+   "A": "₦7,600,000",
+   "B": "₦7,100,000",
+   "C": "₦7,500,000",
+   "D": "₦8,000,000"
+  },
+  "answer": "C",
+  "explanation": "It stays at cost, ₦7,500,000.\nFormula: Inventory = lower of cost and NRV\nStep 1: NRV = ₦8,000,000 − ₦400,000 = ₦7,600,000.\nStep 2: Cost ₦7,500,000 is lower, so no write-down."
+ },
+ {
+  "id": "A201-C036",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Three items: X cost ₦200,000, NRV ₦260,000; Y cost ₦150,000, NRV ₦110,000; Z cost ₦90,000, NRV ₦100,000. What is the total inventory figure?",
+  "options": {
+   "A": "₦360,000",
+   "B": "₦440,000",
+   "C": "₦470,000",
+   "D": "₦400,000"
+  },
+  "answer": "D",
+  "explanation": "₦400,000.\nFormula: Lower of cost and NRV, item by item\nStep 1: X: lower of 200,000 and 260,000 = ₦200,000.\nStep 2: Y: lower of 150,000 and 110,000 = ₦110,000.\nStep 3: Z: lower of 90,000 and 100,000 = ₦90,000.\nStep 4: Total = 200,000 + 110,000 + 90,000 = ₦400,000.\nWatch out: Comparing totals (₦440,000 against ₦470,000) hides Y's loss."
+ },
+ {
+  "id": "A201-C037",
+  "topic": "4. IAS 2 Inventories",
+  "question": "An item cost ₦300,000 and was written down to its NRV of ₦240,000 last year. NRV is now ₦330,000. What reversal is recognised?",
+  "options": {
+   "A": "₦60,000",
+   "B": "₦90,000",
+   "C": "₦30,000",
+   "D": "₦0"
+  },
+  "answer": "A",
+  "explanation": "The reversal is ₦60,000.\nFormula: Reversal = lower of (New NRV, Original cost) − Current carrying amount\nStep 1: New NRV ₦330,000 is above original cost, so the cap is cost ₦300,000.\nStep 2: Reversal = ₦300,000 − ₦240,000 = ₦60,000.\nWatch out: You can never go above original cost (₦90,000 is wrong)."
+ },
+ {
+  "id": "A201-C038",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Closing stock of 1,500 units cost ₦2.40 each. They can be sold for ₦3,000 in total after costs to sell of ₦400. What is the closing stock figure?",
+  "options": {
+   "A": "₦3,600",
+   "B": "₦2,600",
+   "C": "₦3,200",
+   "D": "₦3,000"
+  },
+  "answer": "B",
+  "explanation": "₦2,600.\nFormula: Inventory = lower of cost and NRV\nStep 1: Cost = 1,500 × ₦2.40 = ₦3,600.\nStep 2: NRV = ₦3,000 − ₦400 = ₦2,600.\nStep 3: Lower = ₦2,600."
+ },
+ {
+  "id": "A201-C039",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Opening stock ₦12,000; purchases ₦18,000; closing stock written down to its NRV of ₦5,000 (cost ₦6,000). What is cost of sales?",
+  "options": {
+   "A": "₦30,000",
+   "B": "₦24,000",
+   "C": "₦25,000",
+   "D": "₦23,000"
+  },
+  "answer": "C",
+  "explanation": "Cost of sales is ₦25,000.\nFormula: Cost of sales = Opening inventory + Purchases − Closing inventory\nStep 1: Closing inventory is at NRV ₦5,000 (below cost ₦6,000).\nStep 2: Cost of sales = 12,000 + 18,000 − 5,000 = ₦25,000.\nWatch out: This already includes the ₦1,000 write-down."
+ },
+ {
+  "id": "A201-C040",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Revenue ₦80,000; cost of sales ₦32,000; tax 10% of profit before tax. What is profit after tax?",
+  "options": {
+   "A": "₦44,000",
+   "B": "₦48,000",
+   "C": "₦40,000",
+   "D": "₦43,200"
+  },
+  "answer": "D",
+  "explanation": "Profit after tax is ₦43,200.\nFormula: PAT = PBT − Tax\nStep 1: PBT = ₦80,000 − ₦32,000 = ₦48,000.\nStep 2: Tax = 10% × ₦48,000 = ₦4,800.\nStep 3: PAT = ₦48,000 − ₦4,800 = ₦43,200."
+ },
+ {
+  "id": "A201-C041",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Closing inventory cost ₦900,000 and can be sold for ₦1,050,000 after selling costs of ₦200,000. What write-down is needed?",
+  "options": {
+   "A": "₦0",
+   "B": "₦150,000",
+   "C": "₦50,000",
+   "D": "₦200,000"
+  },
+  "answer": "C",
+  "explanation": "The write-down is ₦50,000.\nFormula: Write-down = Cost − NRV (when NRV is lower)\nStep 1: NRV = ₦1,050,000 − ₦200,000 = ₦850,000.\nStep 2: Write-down = ₦900,000 − ₦850,000 = ₦50,000."
+ },
+ {
+  "id": "A201-C042",
+  "topic": "4. IAS 2 Inventories",
+  "question": "1,000 units cost ₦800 each; 400 are under a firm contract at ₦900 each and the general selling price is ₦700 (ignore selling costs). What is the carrying amount?",
+  "options": {
+   "A": "₦780,000",
+   "B": "₦740,000",
+   "C": "₦700,000",
+   "D": "₦800,000"
+  },
+  "answer": "B",
+  "explanation": "₦740,000.\nFormula: Firm-contract units use the contract price as NRV; the rest use the general price\nStep 1: Contract units: NRV ₦900 is above cost, so 400 × ₦800 = ₦320,000.\nStep 2: Other units: NRV ₦700 is below cost, so 600 × ₦700 = ₦420,000.\nStep 3: Total = ₦320,000 + ₦420,000 = ₦740,000."
+ },
+ {
+  "id": "A201-C043",
+  "topic": "4. IAS 2 Inventories",
+  "question": "Week record: Day 1 opening 2,000 units at ₦5; Day 2 buy 1,000 at ₦6; Day 3 sell 2,500; Day 4 buy 1,000 at ₦7; Day 5 sell 1,000. Using FIFO, what is the closing stock?",
+  "options": {
+   "A": "₦3,500",
+   "B": "₦3,000",
+   "C": "₦3,250",
+   "D": "₦4,000"
+  },
+  "answer": "A",
+  "explanation": "Closing stock is ₦3,500.\nFormula: Closing units = Opening + Bought − Sold; FIFO values them at the latest prices\nStep 1: Units left = 2,000 + 1,000 + 1,000 − 2,500 − 1,000 = 500.\nStep 2: Day 3 sale uses 2,000 at ₦5 and 500 at ₦6; Day 5 sale uses the other 500 at ₦6 and 500 at ₦7.\nStep 3: Left: 500 units from Day 4 at ₦7 = ₦3,500."
+ },
+ {
+  "id": "A201-C044",
+  "topic": "5. IAS 8 Accounting Policies, Changes in Accounting Estimates and Errors",
+  "question": "A machine cost ₦18,000,000, straight line over 9 years, nil residual. After 3 years the remaining life is revised to 4 years. What is the new annual charge?",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦4,500,000",
+   "C": "₦2,571,429",
+   "D": "₦3,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦3,000,000.\nFormula: New depreciation = (Carrying amount − Residual value) ÷ Remaining life\nStep 1: Old charge = ₦18,000,000 ÷ 9 = ₦2,000,000 a year.\nStep 2: Carrying amount after 3 years = 18,000,000 − (3 × 2,000,000) = ₦12,000,000.\nStep 3: New charge = ₦12,000,000 ÷ 4 = ₦3,000,000.\nWatch out: A change in estimate is prospective: past years are not restated."
+ },
+ {
+  "id": "A201-C045",
+  "topic": "5. IAS 8 Accounting Policies, Changes in Accounting Estimates and Errors",
+  "question": "An asset cost ₦20,000,000, straight line over 10 years, nil residual. After 4 years the total life is revised to 8 years. What is the new annual charge?",
+  "options": {
+   "A": "₦3,750,000",
+   "B": "₦3,000,000",
+   "C": "₦2,000,000",
+   "D": "₦2,500,000"
+  },
+  "answer": "B",
+  "explanation": "₦3,000,000.\nFormula: New depreciation = Carrying amount ÷ Remaining life\nStep 1: Old charge = ₦20,000,000 ÷ 10 = ₦2,000,000 a year.\nStep 2: Carrying amount after 4 years = 20,000,000 − 8,000,000 = ₦12,000,000.\nStep 3: Remaining life = 8 − 4 = 4 years.\nStep 4: New charge = ₦12,000,000 ÷ 4 = ₦3,000,000.\nWatch out: The revised figure is the total life, so take off the 4 years used."
+ },
+ {
+  "id": "A201-C046",
+  "topic": "5. IAS 8 Accounting Policies, Changes in Accounting Estimates and Errors",
+  "question": "An asset cost ₦30,000,000, residual ₦3,000,000, 9 years straight line. At the start of Year 4 the residual value is revised to ₦6,000,000 (life unchanged). What is the Year 4 charge?",
+  "options": {
+   "A": "₦4,000,000",
+   "B": "₦2,666,667",
+   "C": "₦2,500,000",
+   "D": "₦3,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦2,500,000.\nFormula: New depreciation = (Carrying amount − New residual) ÷ Remaining life\nStep 1: Old charge = (30,000,000 − 3,000,000) ÷ 9 = ₦3,000,000.\nStep 2: Carrying amount after 3 years = 30,000,000 − 9,000,000 = ₦21,000,000.\nStep 3: Remaining life = 9 − 3 = 6 years.\nStep 4: New charge = (21,000,000 − 6,000,000) ÷ 6 = ₦2,500,000."
+ },
+ {
+  "id": "A201-C047",
+  "topic": "5. IAS 8 Accounting Policies, Changes in Accounting Estimates and Errors",
+  "question": "A van cost ₦10,000,000, straight line over 5 years, nil residual. At the start of Year 2 the method changes to reducing balance at 25%. What is the Year 2 charge?",
+  "options": {
+   "A": "₦2,500,000",
+   "B": "₦1,500,000",
+   "C": "₦1,875,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦2,000,000.\nFormula: Reducing balance charge = Rate × Opening carrying amount\nStep 1: Year 1 straight line = ₦10,000,000 ÷ 5 = ₦2,000,000.\nStep 2: Carrying amount at start of Year 2 = ₦8,000,000.\nStep 3: Year 2 = 25% × ₦8,000,000 = ₦2,000,000.\nWatch out: A change of depreciation method is a change in estimate, so Year 1 is not restated."
+ },
+ {
+  "id": "A201-C048",
+  "topic": "5. IAS 8 Accounting Policies, Changes in Accounting Estimates and Errors",
+  "question": "Inventory at the start of the comparative year was ₦9,000,000 under FIFO and ₦8,400,000 under weighted average. On a retrospective change to weighted average, what is the adjustment to opening retained earnings?",
+  "options": {
+   "A": "A decrease of ₦600,000",
+   "B": "An increase of ₦600,000",
+   "C": "A decrease of ₦8,400,000",
+   "D": "No adjustment"
+  },
+  "answer": "A",
+  "explanation": "A decrease of ₦600,000.\nFormula: Adjustment = Opening inventory (new policy) − Opening inventory (old policy)\nStep 1: Adjustment = ₦8,400,000 − ₦9,000,000 = −₦600,000.\nStep 2: Lower opening inventory means past profits were lower, so opening retained earnings fall by ₦600,000."
+ },
+ {
+  "id": "A201-C049",
+  "topic": "5. IAS 8 Accounting Policies, Changes in Accounting Estimates and Errors",
+  "question": "Reported 2025 profit was ₦25,000,000. It is found that 2025 closing inventory was overstated by ₦1,500,000. What is the restated 2025 profit?",
+  "options": {
+   "A": "₦26,500,000",
+   "B": "₦23,500,000",
+   "C": "₦22,000,000",
+   "D": "₦25,000,000"
+  },
+  "answer": "B",
+  "explanation": "Restated profit is ₦23,500,000.\nFormula: Overstated closing inventory → cost of sales too low → profit too high\nStep 1: Profit was overstated by ₦1,500,000.\nStep 2: Restated profit = ₦25,000,000 − ₦1,500,000 = ₦23,500,000."
+ },
+ {
+  "id": "A201-C050",
+  "topic": "5. IAS 8 Accounting Policies, Changes in Accounting Estimates and Errors",
+  "question": "Retained earnings at 31 December 2025 were reported as ₦60,000,000. Repairs of ₦3,000,000 were wrongly capitalised in 2025. What is the restated opening retained earnings for 2026?",
+  "options": {
+   "A": "₦60,000,000",
+   "B": "₦54,000,000",
+   "C": "₦57,000,000",
+   "D": "₦63,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦57,000,000.\nFormula: Restated retained earnings = Reported − Error\nStep 1: The ₦3,000,000 repairs should have been expensed, so 2025 profit was overstated.\nStep 2: Restated = ₦60,000,000 − ₦3,000,000 = ₦57,000,000."
+ },
+ {
+  "id": "A201-C051",
+  "topic": "5. IAS 8 Accounting Policies, Changes in Accounting Estimates and Errors",
+  "question": "An investment property cost ₦40,000,000 and had accumulated depreciation of ₦2,000,000 under the cost model. On changing to the fair value model, its fair value at that date is ₦45,000,000. What is the adjustment to opening retained earnings?",
+  "options": {
+   "A": "An increase of ₦7,000,000",
+   "B": "An increase of ₦45,000,000",
+   "C": "An increase of ₦5,000,000",
+   "D": "A decrease of ₦7,000,000"
+  },
+  "answer": "A",
+  "explanation": "An increase of ₦7,000,000.\nFormula: Adjustment = Fair value − Carrying amount under the cost model\nStep 1: Carrying amount = ₦40,000,000 − ₦2,000,000 = ₦38,000,000.\nStep 2: Adjustment = ₦45,000,000 − ₦38,000,000 = ₦7,000,000.\nWatch out: Using cost (₦5,000,000) ignores the depreciation."
+ },
+ {
+  "id": "A201-C052",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "A machine costs ₦5,000,000; delivery ₦200,000; installation ₦300,000; staff training ₦150,000; recoverable VAT ₦375,000. What is the cost capitalised?",
+  "options": {
+   "A": "₦5,650,000",
+   "B": "₦5,875,000",
+   "C": "₦5,000,000",
+   "D": "₦5,500,000"
+  },
+  "answer": "D",
+  "explanation": "₦5,500,000.\nFormula: Cost = Purchase price + Costs to bring the asset to working condition\nStep 1: ₦5,000,000 + ₦200,000 + ₦300,000 = ₦5,500,000.\nWatch out: Staff training and recoverable VAT are not part of cost."
+ },
+ {
+  "id": "A201-C053",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "An asset will need dismantling in 10 years at ₦2,000,000, with a present value of ₦770,000. Purchase price ₦6,000,000. What is the initial cost?",
+  "options": {
+   "A": "₦6,770,000",
+   "B": "₦6,000,000",
+   "C": "₦7,230,000",
+   "D": "₦8,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦6,770,000.\nFormula: Cost = Purchase price + Present value of dismantling cost\nStep 1: ₦6,000,000 + ₦770,000 = ₦6,770,000.\nWatch out: Only the present value is added, not the ₦2,000,000 future amount."
+ },
+ {
+  "id": "A201-C054",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "A car cost ₦3,200,000 with a residual value of ₦200,000 and a 6-year life. What is the straight-line annual charge?",
+  "options": {
+   "A": "₦566,667",
+   "B": "₦533,333",
+   "C": "₦500,000",
+   "D": "₦466,667"
+  },
+  "answer": "C",
+  "explanation": "₦500,000.\nFormula: Straight line = (Cost − Residual value) ÷ Useful life\nStep 1: (₦3,200,000 − ₦200,000) ÷ 6 = ₦3,000,000 ÷ 6 = ₦500,000."
+ },
+ {
+  "id": "A201-C055",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "An asset with an annual straight-line charge of ₦600,000 is bought on 1 May by a company with a 31 December year end. What is the Year 1 charge (time-apportioned)?",
+  "options": {
+   "A": "₦450,000",
+   "B": "₦600,000",
+   "C": "₦350,000",
+   "D": "₦400,000"
+  },
+  "answer": "D",
+  "explanation": "₦400,000.\nFormula: Time-apportioned charge = Annual charge × Months used ÷ 12\nStep 1: Months used = May to December = 8.\nStep 2: ₦600,000 × 8/12 = ₦400,000."
+ },
+ {
+  "id": "A201-C056",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "A truck cost ₦4,000,000 and is depreciated at 30% reducing balance. What is the Year 2 charge?",
+  "options": {
+   "A": "₦960,000",
+   "B": "₦840,000",
+   "C": "₦2,800,000",
+   "D": "₦1,200,000"
+  },
+  "answer": "B",
+  "explanation": "₦840,000.\nFormula: Reducing balance charge = Rate × Opening carrying amount\nStep 1: Year 1 = 30% × ₦4,000,000 = ₦1,200,000.\nStep 2: Carrying amount at start of Year 2 = ₦4,000,000 − ₦1,200,000 = ₦2,800,000.\nStep 3: Year 2 = 30% × ₦2,800,000 = ₦840,000."
+ },
+ {
+  "id": "A201-C057",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "An asset cost ₦2,000,000, life 2 years, residual value ₦720,000. What reducing balance rate gives this residual value?",
+  "options": {
+   "A": "64%",
+   "B": "36%",
+   "C": "40%",
+   "D": "32%"
+  },
+  "answer": "C",
+  "explanation": "40%.\nFormula: Reducing balance rate = 1 − ⁿ√(Residual value ÷ Cost)\nStep 1: Residual ÷ Cost = 720,000 ÷ 2,000,000 = 0.36.\nStep 2: n = 2, so √0.36 = 0.6.\nStep 3: Rate = 1 − 0.6 = 0.4 = 40%."
+ },
+ {
+  "id": "A201-C058",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "Cost ₦1,100,000; residual ₦100,000; life 4 years. Using sum of the digits, what is the Year 1 charge?",
+  "options": {
+   "A": "₦300,000",
+   "B": "₦440,000",
+   "C": "₦250,000",
+   "D": "₦400,000"
+  },
+  "answer": "D",
+  "explanation": "₦400,000.\nFormula: Sum of digits = n(n + 1) ÷ 2; charge = (Remaining years ÷ Sum) × Depreciable amount\nStep 1: Sum of digits = 4 × 5 ÷ 2 = 10.\nStep 2: Depreciable amount = ₦1,100,000 − ₦100,000 = ₦1,000,000.\nStep 3: Year 1 = 4/10 × ₦1,000,000 = ₦400,000."
+ },
+ {
+  "id": "A201-C059",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "A machine cost ₦9,000,000, residual ₦1,000,000, expected output 200,000 units. In Year 1 it produced 30,000 units. What is the Year 1 charge?",
+  "options": {
+   "A": "₦1,350,000",
+   "B": "₦1,200,000",
+   "C": "₦1,000,000",
+   "D": "₦1,600,000"
+  },
+  "answer": "B",
+  "explanation": "₦1,200,000.\nFormula: Units of production = (Cost − Residual value) ÷ Total units × Units used\nStep 1: Rate = (₦9,000,000 − ₦1,000,000) ÷ 200,000 = ₦40 a unit.\nStep 2: Year 1 = 30,000 × ₦40 = ₦1,200,000."
+ },
+ {
+  "id": "A201-C060",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "A building cost ₦30,000,000 (30-year life, nil residual). After 10 years it is revalued to ₦28,000,000. What is the revaluation surplus?",
+  "options": {
+   "A": "₦8,000,000",
+   "B": "₦2,000,000",
+   "C": "₦28,000,000",
+   "D": "₦18,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦8,000,000.\nFormula: Revaluation surplus = Revalued amount − Carrying amount\nStep 1: Annual depreciation = ₦30,000,000 ÷ 30 = ₦1,000,000.\nStep 2: Carrying amount after 10 years = ₦30,000,000 − ₦10,000,000 = ₦20,000,000.\nStep 3: Surplus = ₦28,000,000 − ₦20,000,000 = ₦8,000,000 (to OCI)."
+ },
+ {
+  "id": "A201-C061",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "After that revaluation (₦28,000,000, remaining life 20 years), what is the new annual depreciation?",
+  "options": {
+   "A": "₦1,400,000",
+   "B": "₦933,333",
+   "C": "₦1,000,000",
+   "D": "₦1,500,000"
+  },
+  "answer": "A",
+  "explanation": "₦1,400,000.\nFormula: New depreciation = Revalued amount ÷ Remaining life\nStep 1: ₦28,000,000 ÷ 20 = ₦1,400,000."
+ },
+ {
+  "id": "A201-C062",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "A building has a carrying amount of ₦15,000,000 and a revaluation surplus of ₦4,000,000. It is revalued down to ₦9,000,000. How much goes to profit or loss?",
+  "options": {
+   "A": "₦0",
+   "B": "₦6,000,000",
+   "C": "₦2,000,000",
+   "D": "₦4,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦2,000,000.\nFormula: Decrease goes first against the surplus (OCI); the excess goes to profit or loss\nStep 1: Fall in value = ₦15,000,000 − ₦9,000,000 = ₦6,000,000.\nStep 2: Against surplus = ₦4,000,000.\nStep 3: To profit or loss = ₦6,000,000 − ₦4,000,000 = ₦2,000,000."
+ },
+ {
+  "id": "A201-C063",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "A van cost ₦6,000,000, residual ₦600,000, life 6 years, straight line. It is sold at the end of Year 3 for ₦3,500,000 with selling costs of ₦100,000. What is the gain or loss?",
+  "options": {
+   "A": "A gain of ₦200,000",
+   "B": "A gain of ₦100,000",
+   "C": "A loss of ₦100,000",
+   "D": "A loss of ₦2,600,000"
+  },
+  "answer": "B",
+  "explanation": "A gain of ₦100,000.\nFormula: Gain/(loss) on disposal = Net proceeds − Carrying amount\nStep 1: Annual depreciation = (₦6,000,000 − ₦600,000) ÷ 6 = ₦900,000.\nStep 2: Carrying amount after 3 years = ₦6,000,000 − ₦2,700,000 = ₦3,300,000.\nStep 3: Net proceeds = ₦3,500,000 − ₦100,000 = ₦3,400,000.\nStep 4: Gain = ₦3,400,000 − ₦3,300,000 = ₦100,000."
+ },
+ {
+  "id": "A201-C064",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "A bus with a carrying amount of ₦5,000,000 gets a new engine costing ₦1,500,000 (extends its life) and routine servicing of ₦70,000. What is its new carrying amount (ignore the year’s depreciation)?",
+  "options": {
+   "A": "₦6,570,000",
+   "B": "₦5,000,000",
+   "C": "₦5,070,000",
+   "D": "₦6,500,000"
+  },
+  "answer": "D",
+  "explanation": "₦6,500,000.\nFormula: New carrying amount = Old carrying amount + Capital expenditure\nStep 1: The engine extends the life, so it is capitalised.\nStep 2: ₦5,000,000 + ₦1,500,000 = ₦6,500,000.\nWatch out: Routine servicing (₦70,000) is expensed."
+ },
+ {
+  "id": "A201-C065",
+  "topic": "6. IAS 16 Property, Plant and Equipment",
+  "question": "A machine cost ₦12,000,000, nil residual, 10-year life. After 4 years the remaining life is revised to 3 years. What is the new annual charge?",
+  "options": {
+   "A": "₦1,200,000",
+   "B": "₦1,800,000",
+   "C": "₦4,000,000",
+   "D": "₦2,400,000"
+  },
+  "answer": "D",
+  "explanation": "₦2,400,000.\nFormula: New depreciation = Carrying amount ÷ Remaining life\nStep 1: Annual charge = ₦12,000,000 ÷ 10 = ₦1,200,000.\nStep 2: Carrying amount after 4 years = ₦12,000,000 − ₦4,800,000 = ₦7,200,000.\nStep 3: New charge = ₦7,200,000 ÷ 3 = ₦2,400,000."
+ },
+ {
+  "id": "A201-C066",
+  "topic": "7. IAS 20 Government Grants and Disclosure of Government Assistance",
+  "question": "A ₦20,000,000 machine is bought with a ₦5,000,000 grant; straight line over 5 years. Under the deduction method, what is the annual depreciation?",
+  "options": {
+   "A": "₦5,000,000",
+   "B": "₦1,000,000",
+   "C": "₦3,000,000",
+   "D": "₦4,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦3,000,000.\nFormula: Deduction method: Depreciation = (Cost − Grant) ÷ Useful life\nStep 1: Net cost = ₦20,000,000 − ₦5,000,000 = ₦15,000,000.\nStep 2: Depreciation = ₦15,000,000 ÷ 5 = ₦3,000,000."
+ },
+ {
+  "id": "A201-C067",
+  "topic": "7. IAS 20 Government Grants and Disclosure of Government Assistance",
+  "question": "Same machine under the deferred income method: what grant income is released each year?",
+  "options": {
+   "A": "₦4,000,000",
+   "B": "₦1,000,000",
+   "C": "₦5,000,000",
+   "D": "₦3,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦1,000,000.\nFormula: Annual release = Grant ÷ Useful life\nStep 1: ₦5,000,000 ÷ 5 = ₦1,000,000 a year."
+ },
+ {
+  "id": "A201-C068",
+  "topic": "7. IAS 20 Government Grants and Disclosure of Government Assistance",
+  "question": "Same machine under the deferred income method: what is the deferred income balance at the end of Year 3?",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦3,000,000",
+   "C": "₦1,000,000",
+   "D": "₦5,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦2,000,000.\nFormula: Deferred income balance = Grant − Amount released to date\nStep 1: Released after 3 years = 3 × ₦1,000,000 = ₦3,000,000.\nStep 2: Balance = ₦5,000,000 − ₦3,000,000 = ₦2,000,000."
+ },
+ {
+  "id": "A201-C069",
+  "topic": "7. IAS 20 Government Grants and Disclosure of Government Assistance",
+  "question": "A ₦9,000,000 grant covers a programme costing ₦3,000,000 in Year 1 and ₦6,000,000 in Year 2. How much grant income is recognised in Year 1?",
+  "options": {
+   "A": "₦4,500,000",
+   "B": "₦3,000,000",
+   "C": "₦9,000,000",
+   "D": "₦6,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦3,000,000.\nFormula: Year's grant income = (Year's cost ÷ Total cost) × Grant\nStep 1: Total cost = ₦3,000,000 + ₦6,000,000 = ₦9,000,000.\nStep 2: Year 1 = 3,000,000 ÷ 9,000,000 × ₦9,000,000 = ₦3,000,000."
+ },
+ {
+  "id": "A201-C070",
+  "topic": "7. IAS 20 Government Grants and Disclosure of Government Assistance",
+  "question": "A ₦8,000,000 grant covers costs of ₦1,000,000, ₦1,000,000 and ₦2,000,000 over three years. What is the Year 3 grant income?",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦2,666,667",
+   "C": "₦4,000,000",
+   "D": "₦8,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦4,000,000.\nFormula: Year's grant income = (Year's cost ÷ Total cost) × Grant\nStep 1: Total cost = 1,000,000 + 1,000,000 + 2,000,000 = ₦4,000,000.\nStep 2: Year 3 = 2,000,000 ÷ 4,000,000 × ₦8,000,000 = ₦4,000,000.\nWatch out: Over the three years the income adds up to the whole ₦8,000,000."
+ },
+ {
+  "id": "A201-C071",
+  "topic": "7. IAS 20 Government Grants and Disclosure of Government Assistance",
+  "question": "A government agency lends ₦6,000,000 at a low rate. The loan’s fair value at a market rate is ₦4,900,000. What is the grant?",
+  "options": {
+   "A": "₦1,100,000",
+   "B": "₦6,000,000",
+   "C": "₦4,900,000",
+   "D": "₦0"
+  },
+  "answer": "A",
+  "explanation": "₦1,100,000.\nFormula: Grant = Loan received − Fair value of the loan\nStep 1: ₦6,000,000 − ₦4,900,000 = ₦1,100,000."
+ },
+ {
+  "id": "A201-C072",
+  "topic": "7. IAS 20 Government Grants and Disclosure of Government Assistance",
+  "question": "A ₦3,000,000 income grant must be repaid in full while ₦1,000,000 is still in deferred income. How much is charged to profit or loss?",
+  "options": {
+   "A": "₦0",
+   "B": "₦3,000,000",
+   "C": "₦1,000,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦2,000,000.\nFormula: Repayment first reduces deferred income; the rest is an expense\nStep 1: Repayment = ₦3,000,000.\nStep 2: Cleared against deferred income = ₦1,000,000.\nStep 3: Expensed = ₦3,000,000 − ₦1,000,000 = ₦2,000,000."
+ },
+ {
+  "id": "A201-C073",
+  "topic": "7. IAS 20 Government Grants and Disclosure of Government Assistance",
+  "question": "Wages are ₦25,000,000 and a ₦5,000,000 wage subsidy is received. If the grant is deducted from the expense, what wage cost is shown?",
+  "options": {
+   "A": "₦20,000,000",
+   "B": "₦25,000,000",
+   "C": "₦5,000,000",
+   "D": "₦30,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦20,000,000.\nFormula: Net expense = Expense − Grant (deduction presentation)\nStep 1: ₦25,000,000 − ₦5,000,000 = ₦20,000,000."
+ },
+ {
+  "id": "A201-C074",
+  "topic": "8. IAS 23 Borrowing Costs",
+  "question": "A company borrows ₦150m at 12% specifically for a qualifying asset; work runs all year. Temporary investment of unused funds earns ₦2m. How much is capitalised?",
+  "options": {
+   "A": "₦20m",
+   "B": "₦16m",
+   "C": "₦18m",
+   "D": "₦2m"
+  },
+  "answer": "B",
+  "explanation": "₦16m.\nFormula: Specific borrowing: Capitalised = Interest for the period − Investment income\nStep 1: Interest = ₦150m × 12% = ₦18m.\nStep 2: Capitalised = ₦18m − ₦2m = ₦16m."
+ },
+ {
+  "id": "A201-C075",
+  "topic": "8. IAS 23 Borrowing Costs",
+  "question": "A ₦120m specific loan at 15% is taken on 1 January; work and spending start on 1 April and run to 31 December. How much is capitalised?",
+  "options": {
+   "A": "₦18m",
+   "B": "₦4.5m",
+   "C": "₦15m",
+   "D": "₦13.5m"
+  },
+  "answer": "D",
+  "explanation": "₦13.5m.\nFormula: Capitalised = Loan × Rate × Months of capitalisation ÷ 12\nStep 1: Capitalisation starts 1 April, when work and spending begin: 9 months.\nStep 2: ₦120m × 15% = ₦18m a year.\nStep 3: ₦18m × 9/12 = ₦13.5m.\nWatch out: Interest for January to March is expensed."
+ },
+ {
+  "id": "A201-C076",
+  "topic": "8. IAS 23 Borrowing Costs",
+  "question": "General borrowings all year: ₦200m at 10% and ₦300m at 15%. What is the capitalisation rate?",
+  "options": {
+   "A": "25%",
+   "B": "12.5%",
+   "C": "13%",
+   "D": "15%"
+  },
+  "answer": "C",
+  "explanation": "13%.\nFormula: General borrowing rate = Total general borrowing costs ÷ Total general borrowings\nStep 1: Interest = (₦200m × 10%) + (₦300m × 15%) = ₦20m + ₦45m = ₦65m.\nStep 2: Borrowings = ₦200m + ₦300m = ₦500m.\nStep 3: Rate = ₦65m ÷ ₦500m = 13%.\nWatch out: The simple average of 10% and 15% (12.5%) is wrong."
+ },
+ {
+  "id": "A201-C077",
+  "topic": "8. IAS 23 Borrowing Costs",
+  "question": "Using a 13% capitalisation rate, ₦90m spent on a qualifying asset on 1 April (work continues to 31 December). How much is capitalised?",
+  "options": {
+   "A": "₦11.7m",
+   "B": "₦2.925m",
+   "C": "₦9m",
+   "D": "₦8.775m"
+  },
+  "answer": "D",
+  "explanation": "₦8.775m.\nFormula: Capitalised = Expenditure × Rate × Months ÷ 12\nStep 1: Months = 1 April to 31 December = 9.\nStep 2: ₦90m × 13% = ₦11.7m.\nStep 3: ₦11.7m × 9/12 = ₦8.775m."
+ },
+ {
+  "id": "A201-C078",
+  "topic": "8. IAS 23 Borrowing Costs",
+  "question": "General loans: ₦100m at 12% all year, and ₦200m at 9% taken on 1 July. What is the capitalisation rate?",
+  "options": {
+   "A": "10.5%",
+   "B": "12%",
+   "C": "11%",
+   "D": "10%"
+  },
+  "answer": "A",
+  "explanation": "10.5%.\nFormula: General borrowing rate = Borrowing costs ÷ Weighted average borrowings\nStep 1: Interest = (₦100m × 12%) + (₦200m × 9% × 6/12) = ₦12m + ₦9m = ₦21m.\nStep 2: Weighted borrowings = ₦100m + (₦200m × 6/12) = ₦200m.\nStep 3: Rate = ₦21m ÷ ₦200m = 10.5%."
+ },
+ {
+  "id": "A201-C079",
+  "topic": "8. IAS 23 Borrowing Costs",
+  "question": "General borrowing costs for the year are ₦40m. Rate × expenditure gives ₦52m. How much may be capitalised?",
+  "options": {
+   "A": "₦92m",
+   "B": "₦52m",
+   "C": "₦40m",
+   "D": "₦12m"
+  },
+  "answer": "C",
+  "explanation": "₦40m.\nFormula: Capitalised = lower of (Rate × Expenditure) and Borrowing costs incurred\nStep 1: Rate × expenditure = ₦52m.\nStep 2: Costs actually incurred = ₦40m.\nStep 3: Capitalised = the lower, ₦40m.\nWatch out: You can never capitalise more than the interest incurred."
+ },
+ {
+  "id": "A201-C080",
+  "topic": "8. IAS 23 Borrowing Costs",
+  "question": "A ₦80m specific loan at 10% funds a plant built all year, but work was deliberately halted for 3 months over a dispute. How much is capitalised?",
+  "options": {
+   "A": "₦2m",
+   "B": "₦6m",
+   "C": "₦8m",
+   "D": "₦5m"
+  },
+  "answer": "B",
+  "explanation": "₦6m.\nFormula: Capitalised = Loan × Rate × Months of active work ÷ 12\nStep 1: Active months = 12 − 3 halted = 9.\nStep 2: ₦80m × 10% = ₦8m a year.\nStep 3: ₦8m × 9/12 = ₦6m.\nWatch out: Capitalisation is suspended during a deliberate halt."
+ },
+ {
+  "id": "A201-C081",
+  "topic": "8. IAS 23 Borrowing Costs",
+  "question": "A ₦60m specific loan at 14% runs all year; the asset is substantially complete at the end of month 8. How much is expensed?",
+  "options": {
+   "A": "₦5.6m",
+   "B": "₦2.8m",
+   "C": "₦0",
+   "D": "₦8.4m"
+  },
+  "answer": "B",
+  "explanation": "₦2.8m is expensed.\nFormula: Expensed = Total interest − Interest capitalised\nStep 1: Total interest = ₦60m × 14% = ₦8.4m.\nStep 2: Capitalised (8 months) = ₦8.4m × 8/12 = ₦5.6m.\nStep 3: Expensed = ₦8.4m − ₦5.6m = ₦2.8m.\nWatch out: Capitalisation stops when the asset is substantially complete."
+ }
+]

@@ -1,0 +1,317 @@
+[
+ {
+  "id": "TAX-CM212-F001",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "1. Tax, Taxation and the Principles of Taxation",
+  "name": "Tax at the PIT bands",
+  "formula": "Sum of (amount of chargeable income in each band × band rate)"
+ },
+ {
+  "id": "TAX-CM212-F002",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "1. Tax, Taxation and the Principles of Taxation",
+  "name": "Average (effective) rate",
+  "formula": "Total tax ÷ chargeable income × 100%"
+ },
+ {
+  "id": "TAX-CM212-F003",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "1. Tax, Taxation and the Principles of Taxation",
+  "name": "Proportional tax",
+  "formula": "Tax = fixed rate × base (e.g. CIT = 30% × total profits)"
+ },
+ {
+  "id": "TAX-CM212-F004",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "1. Tax, Taxation and the Principles of Taxation",
+  "name": "VAT",
+  "formula": "VAT = 7.5% × value of taxable supply"
+ },
+ {
+  "id": "TAX-CM212-F005",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "3. Chargeability, Residence and Permanent Establishment",
+  "name": "Residence by days",
+  "formula": "Days in Nigeria in a 12-month period ≥ 183 → resident"
+ },
+ {
+  "id": "TAX-CM212-F006",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "3. Chargeability, Residence and Permanent Establishment",
+  "name": "Non-resident with SEP (s.17(8))",
+  "formula": "Minimum tax = 4% × income from Nigeria"
+ },
+ {
+  "id": "TAX-CM212-F007",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "4. Trade, Business, Profession, Vocation and Employment",
+  "name": "Asset benefit in kind",
+  "formula": "Benefit = 5% × cost of the asset − employee's contribution"
+ },
+ {
+  "id": "TAX-CM212-F008",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "4. Trade, Business, Profession, Vocation and Employment",
+  "name": "Accommodation benefit",
+  "formula": "Lower of the rental value and 20% × gross income"
+ },
+ {
+  "id": "TAX-CM212-F009",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "5. Measuring Income and Adjusting Profit for Tax",
+  "name": "Adjusted profit",
+  "formula": "Net profit per accounts + disallowed expenses − non-taxable income and items taxed separately"
+ },
+ {
+  "id": "TAX-CM212-F010",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "5. Measuring Income and Adjusting Profit for Tax",
+  "name": "Donation cap",
+  "formula": "Deductible donations to listed bodies ≤ 10% of profit before tax"
+ },
+ {
+  "id": "TAX-CM212-F011",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "6. Capital Allowances",
+  "name": "Annual allowance (straight line)",
+  "formula": "Allowance = Table I rate × qualifying capital expenditure"
+ },
+ {
+  "id": "TAX-CM212-F012",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "6. Capital Allowances",
+  "name": "Table I rates",
+  "formula": "Class 1: 10% (buildings, masts, intangibles, heavy transport); Class 2: 20% (plant, furniture, equipment); Class 3: 25% (motor vehicles, software, other)"
+ },
+ {
+  "id": "TAX-CM212-F013",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "6. Capital Allowances",
+  "name": "Notional record",
+  "formula": "1% × QCE recorded until disposal (does not change the allowance)"
+ },
+ {
+  "id": "TAX-CM212-F014",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "6. Capital Allowances",
+  "name": "Short basis period",
+  "formula": "Allowance = rate × cost × months ÷ 12"
+ },
+ {
+  "id": "TAX-CM212-F015",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "6. Capital Allowances",
+  "name": "Residue",
+  "formula": "Residue = QCE − allowances already given"
+ },
+ {
+  "id": "TAX-CM212-F016",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "6. Capital Allowances",
+  "name": "Proration",
+  "formula": "Allowed = allowance × taxable income ÷ total income (none if non-taxable income < 10%)"
+ },
+ {
+  "id": "TAX-CM212-F017",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "6. Capital Allowances",
+  "name": "Unutilised allowance",
+  "formula": "Carried forward = allowance − amount absorbed (no time limit)"
+ },
+ {
+  "id": "TAX-CM212-F018",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "7. Taxable Persons and Assessment",
+  "name": "Partner's income",
+  "formula": "Salary + interest on capital + share of balance in profit-sharing ratio (equal if no agreement)"
+ },
+ {
+  "id": "TAX-CM212-F019",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "7. Taxable Persons and Assessment",
+  "name": "Deemed profit",
+  "formula": "Fair and reasonable percentage × gross income (NTAA s.38)"
+ },
+ {
+  "id": "TAX-CM212-F020",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "8. Basis Periods",
+  "name": "General rule (s.22(1))",
+  "formula": "Profits of the accounting period ending in a year are assessed in the following year of assessment"
+ },
+ {
+  "id": "TAX-CM212-F021",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "8. Basis Periods",
+  "name": "Change of accounting date (s.23)",
+  "formula": "New basis period = day after the last basis period to the new accounting date"
+ },
+ {
+  "id": "TAX-CM212-F022",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "8. Basis Periods",
+  "name": "Cessation (s.24)",
+  "formula": "Final basis period = day after the last basis period to the date of cessation; tax due within 6 months"
+ },
+ {
+  "id": "TAX-CM212-F023",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates",
+  "name": "Total assessable profits (company)",
+  "formula": "Assessable profits from all sources + chargeable gains"
+ },
+ {
+  "id": "TAX-CM212-F024",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates",
+  "name": "Total profits (company)",
+  "formula": "Total assessable profits − losses relieved − capital allowances"
+ },
+ {
+  "id": "TAX-CM212-F025",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates",
+  "name": "Companies income tax",
+  "formula": "CIT = 30% × total profits (0% small company)"
+ },
+ {
+  "id": "TAX-CM212-F026",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates",
+  "name": "Development levy",
+  "formula": "Levy = 4% × total assessable profits (before losses and capital allowances)"
+ },
+ {
+  "id": "TAX-CM212-F027",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates",
+  "name": "Loss relief each year",
+  "formula": "Lower of loss remaining and profit of the year"
+ },
+ {
+  "id": "TAX-CM212-F028",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates",
+  "name": "Total income (individual)",
+  "formula": "Taxable income − losses − capital allowances"
+ },
+ {
+  "id": "TAX-CM212-F029",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates",
+  "name": "Rent relief",
+  "formula": "Lower of 20% × annual rent paid and ₦500,000"
+ },
+ {
+  "id": "TAX-CM212-F030",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates",
+  "name": "Chargeable income (individual)",
+  "formula": "Total income − eligible deductions (NHF, NHIS, pension, interest on owner-occupied house loan, life assurance premiums, rent relief)"
+ },
+ {
+  "id": "TAX-CM212-F031",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates",
+  "name": "PIT bands",
+  "formula": "First ₦800,000 0%; next ₦2,200,000 15%; next ₦9,000,000 18%; next ₦13,000,000 21%; next ₦25,000,000 23%; above ₦50,000,000 25%"
+ },
+ {
+  "id": "TAX-CM212-F032",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates",
+  "name": "Effective tax rate (certified)",
+  "formula": "ETR = covered taxes ÷ net income; top-up = 15% × net income − covered taxes"
+ },
+ {
+  "id": "TAX-CM212-F033",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates",
+  "name": "ETR as first gazetted",
+  "formula": "Profits = PBT − 5% × (depreciation + personnel cost)"
+ },
+ {
+  "id": "TAX-CM212-F034",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "10. Withholding Tax",
+  "name": "WHT",
+  "formula": "WHT = rate × gross payment; net paid = gross − WHT"
+ },
+ {
+  "id": "TAX-CM212-F035",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "10. Withholding Tax",
+  "name": "No TIN",
+  "formula": "Rate doubled for goods, services and other active income"
+ },
+ {
+  "id": "TAX-CM212-F036",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "10. Withholding Tax",
+  "name": "Credit",
+  "formula": "Tax payable = tax assessed − WHT credit notes"
+ },
+ {
+  "id": "TAX-CM212-F037",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "10. Withholding Tax",
+  "name": "Failure to deduct",
+  "formula": "Penalty = 40% × amount not deducted (NTAA s.105)"
+ },
+ {
+  "id": "TAX-CM212-F038",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "10. Withholding Tax",
+  "name": "Failure to remit",
+  "formula": "Amount + 10% a year + interest at the CBN MPR (NTAA s.107(1))"
+ },
+ {
+  "id": "TAX-CM212-F039",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "11. Capital Gains (Chargeable Gains)",
+  "name": "Gain, no allowances (s.39(b))",
+  "formula": "Proceeds − incidental costs − cost"
+ },
+ {
+  "id": "TAX-CM212-F040",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "11. Capital Gains (Chargeable Gains)",
+  "name": "Gain, allowances claimed (s.39(a))",
+  "formula": "Proceeds − incidental costs − residue"
+ },
+ {
+  "id": "TAX-CM212-F041",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "11. Capital Gains (Chargeable Gains)",
+  "name": "Part disposal (s.41)",
+  "formula": "Cost of part sold = cost × A ÷ (A + B)"
+ },
+ {
+  "id": "TAX-CM212-F042",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "11. Capital Gains (Chargeable Gains)",
+  "name": "Compensation for loss of office",
+  "formula": "Chargeable = compensation − ₦50,000,000"
+ },
+ {
+  "id": "TAX-CM212-F043",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "11. Capital Gains (Chargeable Gains)",
+  "name": "Chattels exemption limit",
+  "formula": "Higher of ₦5,000,000 and 3 × annual national minimum wage"
+ },
+ {
+  "id": "TAX-CM212-F044",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "11. Capital Gains (Chargeable Gains)",
+  "name": "Shares exemption (individual)",
+  "formula": "Proceeds < ₦150,000,000 and gain ≤ ₦10,000,000 in 12 months"
+ },
+ {
+  "id": "TAX-CM212-F045",
+  "course": "TAX-CM212 Introduction to Taxation I",
+  "topic": "11. Capital Gains (Chargeable Gains)",
+  "name": "Taxing the gain",
+  "formula": "Company: in total profits at 30%; individual: in chargeable income at PIT bands"
+ }
+]

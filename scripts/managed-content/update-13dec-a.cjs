@@ -41,7 +41,7 @@ function guideLayer(layer, layers, before, files, layoutOnly = []) {
   const course = before.courses.find(row => row.slug === layer.contentKey)
   const guide = [...layers.guidesNow, ...layers.laterGuidesNow].find(row => row.code === layer.code && !row.copyOf)
   assert.ok(course && guide && guide.courseId === course.courseId, `${layer.code}: its guide is on its course`)
-  const { cover, topics } = readGuide(layer.code, 'current')
+  const { cover, topics } = readGuide(layer.code, '2026-12-19')
   assert.equal(topics.length, course.kinds.note.length, `${layer.code}: a note for every topic`)
   const common = { code: layer.code, courseId: course.courseId }
   const items = []
@@ -427,7 +427,9 @@ function layerOutputs(plan) {
 /** The update's outputs, after every earlier layer's: its rollbacks first in every earlier test that undoes the layers beneath
  *  it (those that undo the 10 Dec update, and the hand-written tests that do), then its catalogue, its layers, LAG-PRM109's
  *  guide copy, ACC-CM303's and LAG-PRM109's Campus Bot flags, its database test, and the pinned snapshots it changes. */
-function addOutputs(outputs, plan, layers, { testPath, calculationOutputs, generated }) {
+// `before`: what its test sees before the update, when a later layer it rolls back first changes what layers.after holds (the
+// calculations update of 20 Dec 2026's banks, calc-20dec.cjs withoutBanks).
+function addOutputs(outputs, plan, layers, { testPath, calculationOutputs, generated, before = plan.before }) {
   const batch10 = require('./lag-fin343-10dec.cjs')
   const { ROLLBACKS, LAYER_ROLLBACKS } = rollbacks(plan)
   for (const output of outputs) {
@@ -443,7 +445,7 @@ function addOutputs(outputs, plan, layers, { testPath, calculationOutputs, gener
   recordGst102Fixes(outputs)
   outputs.push(...require('./update-13dec-a-catalogue.cjs').outputs(), ...layerOutputs(plan),
     [path.join(ROOT, 'supabase/migrations', plan.lagPrm109.guide.migration), guideMigrationSql(plan.lagPrm109.guide)],
-    ...calculationOutputs(config.CALCULATION.batch), [path.join(ROOT, config.TEST), tests.databaseTestSql(plan)])
+    ...calculationOutputs(config.CALCULATION.batch), [path.join(ROOT, config.TEST), tests.databaseTestSql(plan, before)])
   tests.updateOutputs(outputs, plan, layers)
 }
 

@@ -1,0 +1,331 @@
+[
+ {
+  "id": "TAX-CM213-F001",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "name": "Nigerian company (s.6(1))",
+  "formula": "Profits taxable wherever they arise, brought into Nigeria or not"
+ },
+ {
+  "id": "TAX-CM213-F002",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "name": "Foreign subsidiary top-up (s.6(3))",
+  "formula": "Parent pays (15% − subsidiary's ETR) × subsidiary's income"
+ },
+ {
+  "id": "TAX-CM213-F003",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "2. Rates, Small Companies and the Minimum ETR",
+  "name": "Companies income tax (s.56)",
+  "formula": "CIT = 30% × total profits; small company 0%"
+ },
+ {
+  "id": "TAX-CM213-F004",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "2. Rates, Small Companies and the Minimum ETR",
+  "name": "Small company",
+  "formula": "Turnover ₦100,000,000 or less (₦50,000,000 as first gazetted) AND fixed assets ≤ ₦250,000,000; not professional services"
+ },
+ {
+  "id": "TAX-CM213-F005",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "2. Rates, Small Companies and the Minimum ETR",
+  "name": "Minimum ETR scope (s.57)",
+  "formula": "MNE group turnover ≥ 750m, or other company turnover ≥ ₦50bn (₦20bn as first gazetted)"
+ },
+ {
+  "id": "TAX-CM213-F006",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "2. Rates, Small Companies and the Minimum ETR",
+  "name": "ETR (certified)",
+  "formula": "ETR = covered taxes ÷ net income (audited PBT excluding FII and unrealistic gains or losses)"
+ },
+ {
+  "id": "TAX-CM213-F007",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "2. Rates, Small Companies and the Minimum ETR",
+  "name": "Top-up tax",
+  "formula": "Top-up = 15% × net income − covered taxes (only if ETR < 15%)"
+ },
+ {
+  "id": "TAX-CM213-F008",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "2. Rates, Small Companies and the Minimum ETR",
+  "name": "ETR as first gazetted",
+  "formula": "Profits = PBT − 5% × (depreciation + personnel cost)"
+ },
+ {
+  "id": "TAX-CM213-F009",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "2. Rates, Small Companies and the Minimum ETR",
+  "name": "Old CITA minimum tax",
+  "formula": "0.5% × (gross turnover − franked investment income)"
+ },
+ {
+  "id": "TAX-CM213-F010",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "3. Allowable Deductions",
+  "name": "Adjusted profit",
+  "formula": "PBT + disallowed expenses − non-taxable income"
+ },
+ {
+  "id": "TAX-CM213-F011",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "3. Allowable Deductions",
+  "name": "R&D cap",
+  "formula": "Deductible R&D ≤ 5% × turnover"
+ },
+ {
+  "id": "TAX-CM213-F012",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "3. Allowable Deductions",
+  "name": "Connected-party interest cap",
+  "formula": "Deductible interest ≤ 30% × EBITDA; excess carried forward up to 5 years"
+ },
+ {
+  "id": "TAX-CM213-F013",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "3. Allowable Deductions",
+  "name": "Foreign-currency expense",
+  "formula": "Deduction = foreign amount × official CBN rate"
+ },
+ {
+  "id": "TAX-CM213-F014",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "3. Allowable Deductions",
+  "name": "Recovered bad debt",
+  "formula": "Amount recovered is added to profits in the year recovered"
+ },
+ {
+  "id": "TAX-CM213-F015",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "3. Allowable Deductions",
+  "name": "Waived liability",
+  "formula": "Amount waived is income where its cost was deducted"
+ },
+ {
+  "id": "TAX-CM213-F016",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "4. Exempt Income",
+  "name": "Total profits chargeable",
+  "formula": "Total income − exempt income (e.g. CIS dividends, FGN and State bond interest)"
+ },
+ {
+  "id": "TAX-CM213-F017",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "5. Development Levy",
+  "name": "Development levy (s.59)",
+  "formula": "Levy = 4% × total assessable profits (before losses and capital allowances); small and non-resident companies excluded"
+ },
+ {
+  "id": "TAX-CM213-F018",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "5. Development Levy",
+  "name": "Sharing of the levy",
+  "formula": "TETFund 50%; Education Loan 15%; NITDF 8%; NASENI 8%; NBTI 4%; Defence and Security 10%; Cybersecurity 5%"
+ },
+ {
+  "id": "TAX-CM213-F019",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "5. Development Levy",
+  "name": "Total payable",
+  "formula": "CIT + development levy"
+ },
+ {
+  "id": "TAX-CM213-F020",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "6. Non-Resident Companies",
+  "name": "PE profits (s.17(7))",
+  "formula": "Total profits = higher of attributed profit and profit margin × Nigerian income"
+ },
+ {
+  "id": "TAX-CM213-F021",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "6. Non-Resident Companies",
+  "name": "Minimum tax (s.17(8))",
+  "formula": "Tax not below 4% × income from Nigeria (or the WHT)"
+ },
+ {
+  "id": "TAX-CM213-F022",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "6. Non-Resident Companies",
+  "name": "Shipping/airline profit ratio",
+  "formula": "Assessable profit = (global profit before depreciation ÷ global carriage revenue) × Nigerian revenue"
+ },
+ {
+  "id": "TAX-CM213-F023",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "6. Non-Resident Companies",
+  "name": "Shipping/airline depreciation",
+  "formula": "Allowance = (global depreciation ÷ global carriage revenue) × Nigerian revenue"
+ },
+ {
+  "id": "TAX-CM213-F024",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "6. Non-Resident Companies",
+  "name": "Shipping/airline minimum",
+  "formula": "Tax not below 2% × Nigerian gross revenue, paid monthly"
+ },
+ {
+  "id": "TAX-CM213-F025",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "name": "General insurer",
+  "formula": "Gross premium + other income − reinsurance − unexpired risks reserve − outstanding claims − claims and expenses + unused prior claims reserve"
+ },
+ {
+  "id": "TAX-CM213-F026",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "name": "Life insurer base",
+  "formula": "Investment income + other income − management expenses and commission"
+ },
+ {
+  "id": "TAX-CM213-F027",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "name": "Life special reserve",
+  "formula": "Greater of 1% × gross premium and 10% × net profit"
+ },
+ {
+  "id": "TAX-CM213-F028",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "name": "Reinsurer general reserve",
+  "formula": "Up to 50% of gross profit (below minimum capital); up to 25% (at or above)"
+ },
+ {
+  "id": "TAX-CM213-F029",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "name": "CIS profit (s.63(2))",
+  "formula": "Income from all investments − management expenses"
+ },
+ {
+  "id": "TAX-CM213-F030",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "name": "REIC exemption",
+  "formula": "Exempt if at least 75% distributed within 12 months"
+ },
+ {
+  "id": "TAX-CM213-F031",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "8. Mergers, Acquisitions and Restructuring",
+  "name": "Residue on merger",
+  "formula": "Residue = cost − allowances claimed; claimed over remaining useful life"
+ },
+ {
+  "id": "TAX-CM213-F032",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "8. Mergers, Acquisitions and Restructuring",
+  "name": "Allowance after merger",
+  "formula": "Residue ÷ remaining years"
+ },
+ {
+  "id": "TAX-CM213-F033",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "8. Mergers, Acquisitions and Restructuring",
+  "name": "Transfer without cessation (s.189(1)(c))",
+  "formula": "No gain if price ≤ residue + unutilised allowances"
+ },
+ {
+  "id": "TAX-CM213-F034",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "10. Capital Gains (Companies)",
+  "name": "Gain, no allowances",
+  "formula": "Proceeds − incidental costs − cost"
+ },
+ {
+  "id": "TAX-CM213-F035",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "10. Capital Gains (Companies)",
+  "name": "Gain, allowances claimed",
+  "formula": "Proceeds − incidental costs − residue"
+ },
+ {
+  "id": "TAX-CM213-F036",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "10. Capital Gains (Companies)",
+  "name": "Part disposal",
+  "formula": "Cost of part sold = cost × A ÷ (A + B)"
+ },
+ {
+  "id": "TAX-CM213-F037",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "10. Capital Gains (Companies)",
+  "name": "Tax on the gain",
+  "formula": "Gain added to total profits; CIT at 30%; included in the levy base"
+ },
+ {
+  "id": "TAX-CM213-F038",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "10. Capital Gains (Companies)",
+  "name": "Shares exemption",
+  "formula": "Proceeds < ₦150,000,000 and gain ≤ ₦10,000,000 in 12 months"
+ },
+ {
+  "id": "TAX-CM213-F039",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "10. Capital Gains (Companies)",
+  "name": "Partial reinvestment",
+  "formula": "Chargeable gain = gain × proceeds not reinvested ÷ total proceeds"
+ },
+ {
+  "id": "TAX-CM213-F040",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "11. Assessment, Collection, Objections and Appeals",
+  "name": "Return due date",
+  "formula": "Within 6 months after the accounting year-end"
+ },
+ {
+  "id": "TAX-CM213-F041",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "11. Assessment, Collection, Objections and Appeals",
+  "name": "New company first return",
+  "formula": "Earlier of 18 months from incorporation and 6 months after the first accounting period"
+ },
+ {
+  "id": "TAX-CM213-F042",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "11. Assessment, Collection, Objections and Appeals",
+  "name": "Late filing penalty (NTAA s.101)",
+  "formula": "₦100,000 first month + ₦50,000 each further month"
+ },
+ {
+  "id": "TAX-CM213-F043",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "11. Assessment, Collection, Objections and Appeals",
+  "name": "Payment of assessed tax",
+  "formula": "Within 30 days of service; undisputed part payable even under objection"
+ },
+ {
+  "id": "TAX-CM213-F044",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "11. Assessment, Collection, Objections and Appeals",
+  "name": "Late payment",
+  "formula": "10% × tax unpaid + interest"
+ },
+ {
+  "id": "TAX-CM213-F045",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "11. Assessment, Collection, Objections and Appeals",
+  "name": "Objection and reply",
+  "formula": "Object within 30 days; authority replies within 90 days or the objection is upheld"
+ },
+ {
+  "id": "TAX-CM213-F046",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "12. Petroleum Taxation and Tax in Company Accounts",
+  "name": "Tax expense",
+  "formula": "Current tax + under-provision (− over-provision) + increase in deferred tax"
+ },
+ {
+  "id": "TAX-CM213-F047",
+  "course": "TAX-CM213 Business Taxation I",
+  "topic": "12. Petroleum Taxation and Tax in Company Accounts",
+  "name": "Deferred tax",
+  "formula": "Taxable temporary difference (carrying amount − tax base) × 30%"
+ }
+]

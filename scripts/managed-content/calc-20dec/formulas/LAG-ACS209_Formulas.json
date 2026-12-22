@@ -1,0 +1,548 @@
+[
+ {
+  "id": "LAG-ACS209-F001",
+  "course": "LAG-ACS209",
+  "topic": "1. Introduction to Statistics and Data Collection",
+  "name": "Systematic sampling interval",
+  "formula": "k = N ÷ n (population size ÷ sample size)"
+ },
+ {
+  "id": "LAG-ACS209-F002",
+  "course": "LAG-ACS209",
+  "topic": "1. Introduction to Statistics and Data Collection",
+  "name": "Recording accuracy",
+  "formula": "Value recorded to the nearest unit x lies in x − 0.5 ≤ true value < x + 0.5"
+ },
+ {
+  "id": "LAG-ACS209-F003",
+  "course": "LAG-ACS209",
+  "topic": "2. Tabulation and Graphical Representation",
+  "name": "Class width (choosing)",
+  "formula": "Width ≈ (largest value − smallest value) ÷ number of classes, rounded up"
+ },
+ {
+  "id": "LAG-ACS209-F004",
+  "course": "LAG-ACS209",
+  "topic": "2. Tabulation and Graphical Representation",
+  "name": "Class boundaries",
+  "formula": "Lower boundary = lower limit − 0.5; upper boundary = upper limit + 0.5 (whole-number data)"
+ },
+ {
+  "id": "LAG-ACS209-F005",
+  "course": "LAG-ACS209",
+  "topic": "2. Tabulation and Graphical Representation",
+  "name": "Class width (from table)",
+  "formula": "Width = upper boundary − lower boundary"
+ },
+ {
+  "id": "LAG-ACS209-F006",
+  "course": "LAG-ACS209",
+  "topic": "2. Tabulation and Graphical Representation",
+  "name": "Class mark (midpoint)",
+  "formula": "Midpoint = (lower limit + upper limit) ÷ 2"
+ },
+ {
+  "id": "LAG-ACS209-F007",
+  "course": "LAG-ACS209",
+  "topic": "2. Tabulation and Graphical Representation",
+  "name": "Relative frequency",
+  "formula": "Relative frequency = f ÷ Σf; percentage = (f ÷ Σf) × 100"
+ },
+ {
+  "id": "LAG-ACS209-F008",
+  "course": "LAG-ACS209",
+  "topic": "2. Tabulation and Graphical Representation",
+  "name": "Pie chart angle",
+  "formula": "Sector angle = (part ÷ total) × 360°"
+ },
+ {
+  "id": "LAG-ACS209-F009",
+  "course": "LAG-ACS209",
+  "topic": "2. Tabulation and Graphical Representation",
+  "name": "Frequency density",
+  "formula": "Frequency density = frequency ÷ class width (histogram with unequal classes)"
+ },
+ {
+  "id": "LAG-ACS209-F010",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Mean (raw data)",
+  "formula": "x̄ = Σx ÷ n"
+ },
+ {
+  "id": "LAG-ACS209-F011",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Mean (frequency / grouped)",
+  "formula": "x̄ = Σfx ÷ Σf (x = class midpoint)"
+ },
+ {
+  "id": "LAG-ACS209-F012",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Assumed mean",
+  "formula": "x̄ = A + Σfd ÷ Σf, d = x − A; or x̄ = A + (Σfu ÷ Σf) × c, u = (x − A) ÷ c"
+ },
+ {
+  "id": "LAG-ACS209-F013",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Weighted mean",
+  "formula": "x̄w = Σwx ÷ Σw"
+ },
+ {
+  "id": "LAG-ACS209-F014",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Combined mean",
+  "formula": "x̄ = (n₁x̄₁ + n₂x̄₂) ÷ (n₁ + n₂)"
+ },
+ {
+  "id": "LAG-ACS209-F015",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Sum from mean",
+  "formula": "Σx = n × x̄"
+ },
+ {
+  "id": "LAG-ACS209-F016",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Linear change",
+  "formula": "If y = ax + b, then mean of y = a × (mean of x) + b"
+ },
+ {
+  "id": "LAG-ACS209-F017",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Median position (raw)",
+  "formula": "Median = value at position (n + 1) ÷ 2 of ordered data"
+ },
+ {
+  "id": "LAG-ACS209-F018",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Median (grouped)",
+  "formula": "Median = L + ((N/2 − cf) ÷ f) × c"
+ },
+ {
+  "id": "LAG-ACS209-F019",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Mode (grouped)",
+  "formula": "Mode = L + (d₁ ÷ (d₁ + d₂)) × c; d₁ = f₁ − f₀, d₂ = f₁ − f₂"
+ },
+ {
+  "id": "LAG-ACS209-F020",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Empirical relation",
+  "formula": "Mode = 3 Median − 2 Mean"
+ },
+ {
+  "id": "LAG-ACS209-F021",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Geometric mean",
+  "formula": "GM = ⁿ√(x₁ × x₂ × … × xₙ); log GM = Σlog x ÷ n"
+ },
+ {
+  "id": "LAG-ACS209-F022",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Harmonic mean",
+  "formula": "HM = n ÷ Σ(1/x); frequency data: HM = Σf ÷ Σ(f/x)"
+ },
+ {
+  "id": "LAG-ACS209-F023",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Order of means",
+  "formula": "AM ≥ GM ≥ HM (equal only when all values are equal)"
+ },
+ {
+  "id": "LAG-ACS209-F024",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Quartiles, deciles, percentiles (raw)",
+  "formula": "Qₖ at k(n + 1)/4; Dₖ at k(n + 1)/10; Pₖ at k(n + 1)/100"
+ },
+ {
+  "id": "LAG-ACS209-F025",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Quartiles (grouped)",
+  "formula": "Qₖ = L + ((kN/4 − cf) ÷ f) × c; Dₖ uses kN/10; Pₖ uses kN/100"
+ },
+ {
+  "id": "LAG-ACS209-F026",
+  "course": "LAG-ACS209",
+  "topic": "3. Measures of Location",
+  "name": "Positional equivalents",
+  "formula": "Q2 = D5 = P50 = median; Q1 = P25; Q3 = P75"
+ },
+ {
+  "id": "LAG-ACS209-F027",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Range",
+  "formula": "Range = largest − smallest"
+ },
+ {
+  "id": "LAG-ACS209-F028",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Coefficient of range",
+  "formula": "(L − S) ÷ (L + S)"
+ },
+ {
+  "id": "LAG-ACS209-F029",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Interquartile range",
+  "formula": "IQR = Q3 − Q1"
+ },
+ {
+  "id": "LAG-ACS209-F030",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Quartile deviation",
+  "formula": "QD = (Q3 − Q1) ÷ 2"
+ },
+ {
+  "id": "LAG-ACS209-F031",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Coefficient of quartile deviation",
+  "formula": "(Q3 − Q1) ÷ (Q3 + Q1)"
+ },
+ {
+  "id": "LAG-ACS209-F032",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Mean deviation",
+  "formula": "MD = Σ|x − x̄| ÷ n; grouped: Σf|x − x̄| ÷ Σf"
+ },
+ {
+  "id": "LAG-ACS209-F033",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Coefficient of mean deviation",
+  "formula": "MD ÷ mean"
+ },
+ {
+  "id": "LAG-ACS209-F034",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Population variance",
+  "formula": "σ² = Σ(x − μ)² ÷ N = Σx²/N − μ²"
+ },
+ {
+  "id": "LAG-ACS209-F035",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Sample variance",
+  "formula": "s² = Σ(x − x̄)² ÷ (n − 1)"
+ },
+ {
+  "id": "LAG-ACS209-F036",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Variance (grouped)",
+  "formula": "σ² = Σf(x − x̄)² ÷ Σf = Σfx²/Σf − x̄²"
+ },
+ {
+  "id": "LAG-ACS209-F037",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "SD (step deviation)",
+  "formula": "σ = c × √(Σfu²/Σf − (Σfu/Σf)²), u = (x − A) ÷ c"
+ },
+ {
+  "id": "LAG-ACS209-F038",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Standard deviation",
+  "formula": "SD = √variance"
+ },
+ {
+  "id": "LAG-ACS209-F039",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Coefficient of variation",
+  "formula": "CV = (SD ÷ mean) × 100%"
+ },
+ {
+  "id": "LAG-ACS209-F040",
+  "course": "LAG-ACS209",
+  "topic": "4. Measures of Dispersion",
+  "name": "Effect of constants",
+  "formula": "Adding a constant: spread unchanged; multiplying by k: SD × |k|, variance × k²"
+ },
+ {
+  "id": "LAG-ACS209-F041",
+  "course": "LAG-ACS209",
+  "topic": "5. Skewness and Kurtosis",
+  "name": "Pearson's first coefficient",
+  "formula": "Sk₁ = (Mean − Mode) ÷ SD"
+ },
+ {
+  "id": "LAG-ACS209-F042",
+  "course": "LAG-ACS209",
+  "topic": "5. Skewness and Kurtosis",
+  "name": "Pearson's second coefficient",
+  "formula": "Sk₂ = 3(Mean − Median) ÷ SD"
+ },
+ {
+  "id": "LAG-ACS209-F043",
+  "course": "LAG-ACS209",
+  "topic": "5. Skewness and Kurtosis",
+  "name": "Bowley's coefficient",
+  "formula": "Sk_B = (Q3 + Q1 − 2Q2) ÷ (Q3 − Q1), between −1 and +1"
+ },
+ {
+  "id": "LAG-ACS209-F044",
+  "course": "LAG-ACS209",
+  "topic": "5. Skewness and Kurtosis",
+  "name": "Central moments",
+  "formula": "mᵣ = Σ(x − x̄)ʳ ÷ n; m₁ = 0; m₂ = variance"
+ },
+ {
+  "id": "LAG-ACS209-F045",
+  "course": "LAG-ACS209",
+  "topic": "5. Skewness and Kurtosis",
+  "name": "Moment skewness",
+  "formula": "β₁ = m₃² ÷ m₂³; γ₁ = m₃ ÷ m₂^1.5"
+ },
+ {
+  "id": "LAG-ACS209-F046",
+  "course": "LAG-ACS209",
+  "topic": "5. Skewness and Kurtosis",
+  "name": "Coefficient of kurtosis",
+  "formula": "β₂ = m₄ ÷ m₂²; excess γ₂ = β₂ − 3"
+ },
+ {
+  "id": "LAG-ACS209-F047",
+  "course": "LAG-ACS209",
+  "topic": "5. Skewness and Kurtosis",
+  "name": "Kurtosis types",
+  "formula": "β₂ = 3 mesokurtic; β₂ > 3 leptokurtic; β₂ < 3 platykurtic"
+ },
+ {
+  "id": "LAG-ACS209-F048",
+  "course": "LAG-ACS209",
+  "topic": "6. Probability",
+  "name": "Classical probability",
+  "formula": "P(E) = favourable outcomes ÷ total equally likely outcomes"
+ },
+ {
+  "id": "LAG-ACS209-F049",
+  "course": "LAG-ACS209",
+  "topic": "6. Probability",
+  "name": "Relative frequency",
+  "formula": "P(E) = times E occurred ÷ number of trials"
+ },
+ {
+  "id": "LAG-ACS209-F050",
+  "course": "LAG-ACS209",
+  "topic": "6. Probability",
+  "name": "Complement",
+  "formula": "P(A′) = 1 − P(A)"
+ },
+ {
+  "id": "LAG-ACS209-F051",
+  "course": "LAG-ACS209",
+  "topic": "6. Probability",
+  "name": "Addition rule",
+  "formula": "P(A or B) = P(A) + P(B) − P(A and B); mutually exclusive: P(A) + P(B)"
+ },
+ {
+  "id": "LAG-ACS209-F052",
+  "course": "LAG-ACS209",
+  "topic": "6. Probability",
+  "name": "Multiplication rule",
+  "formula": "P(A and B) = P(A) × P(B | A); independent: P(A) × P(B)"
+ },
+ {
+  "id": "LAG-ACS209-F053",
+  "course": "LAG-ACS209",
+  "topic": "6. Probability",
+  "name": "Conditional probability",
+  "formula": "P(A | B) = P(A and B) ÷ P(B)"
+ },
+ {
+  "id": "LAG-ACS209-F054",
+  "course": "LAG-ACS209",
+  "topic": "6. Probability",
+  "name": "Total probability",
+  "formula": "P(B) = P(A₁)P(B | A₁) + P(A₂)P(B | A₂)"
+ },
+ {
+  "id": "LAG-ACS209-F055",
+  "course": "LAG-ACS209",
+  "topic": "6. Probability",
+  "name": "Bayes' theorem",
+  "formula": "P(A₁ | B) = P(A₁)P(B | A₁) ÷ P(B)"
+ },
+ {
+  "id": "LAG-ACS209-F056",
+  "course": "LAG-ACS209",
+  "topic": "6. Probability",
+  "name": "Arrangements",
+  "formula": "n different items in a row: n!"
+ },
+ {
+  "id": "LAG-ACS209-F057",
+  "course": "LAG-ACS209",
+  "topic": "6. Probability",
+  "name": "Permutations",
+  "formula": "ⁿPᵣ = n! ÷ (n − r)!"
+ },
+ {
+  "id": "LAG-ACS209-F058",
+  "course": "LAG-ACS209",
+  "topic": "6. Probability",
+  "name": "Combinations",
+  "formula": "ⁿCᵣ = n! ÷ [r!(n − r)!]"
+ },
+ {
+  "id": "LAG-ACS209-F059",
+  "course": "LAG-ACS209",
+  "topic": "7. Random Variables and Expectation",
+  "name": "Probability distribution",
+  "formula": "0 ≤ P(x) ≤ 1 and ΣP(x) = 1"
+ },
+ {
+  "id": "LAG-ACS209-F060",
+  "course": "LAG-ACS209",
+  "topic": "7. Random Variables and Expectation",
+  "name": "Cumulative distribution",
+  "formula": "F(x) = P(X ≤ x); P(a < X ≤ b) = F(b) − F(a)"
+ },
+ {
+  "id": "LAG-ACS209-F061",
+  "course": "LAG-ACS209",
+  "topic": "7. Random Variables and Expectation",
+  "name": "Expected value",
+  "formula": "E(X) = Σx·P(x)"
+ },
+ {
+  "id": "LAG-ACS209-F062",
+  "course": "LAG-ACS209",
+  "topic": "7. Random Variables and Expectation",
+  "name": "Variance",
+  "formula": "Var(X) = Σ(x − μ)²P(x) = E(X²) − [E(X)]²"
+ },
+ {
+  "id": "LAG-ACS209-F063",
+  "course": "LAG-ACS209",
+  "topic": "7. Random Variables and Expectation",
+  "name": "Linear rules",
+  "formula": "E(aX + b) = aE(X) + b; Var(aX + b) = a²Var(X)"
+ },
+ {
+  "id": "LAG-ACS209-F064",
+  "course": "LAG-ACS209",
+  "topic": "7. Random Variables and Expectation",
+  "name": "Expected monetary value",
+  "formula": "EMV = Σ(payoff × probability)"
+ },
+ {
+  "id": "LAG-ACS209-F065",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Bernoulli",
+  "formula": "Mean = p; variance = pq (q = 1 − p)"
+ },
+ {
+  "id": "LAG-ACS209-F066",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Binomial probability",
+  "formula": "P(X = r) = ⁿCᵣ pʳ qⁿ⁻ʳ"
+ },
+ {
+  "id": "LAG-ACS209-F067",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Binomial mean and variance",
+  "formula": "Mean = np; variance = npq; SD = √(npq)"
+ },
+ {
+  "id": "LAG-ACS209-F068",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Poisson probability",
+  "formula": "P(X = r) = e^(−λ) λʳ ÷ r!"
+ },
+ {
+  "id": "LAG-ACS209-F069",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Poisson mean and variance",
+  "formula": "Mean = variance = λ; approximation to binomial: λ = np"
+ },
+ {
+  "id": "LAG-ACS209-F070",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Discrete uniform (1 to n)",
+  "formula": "P(x) = 1/n; mean = (n + 1)/2; variance = (n² − 1)/12"
+ },
+ {
+  "id": "LAG-ACS209-F071",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Continuous uniform [a, b]",
+  "formula": "f(x) = 1/(b − a); P(c < X < d) = (d − c)/(b − a)"
+ },
+ {
+  "id": "LAG-ACS209-F072",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Uniform mean and variance",
+  "formula": "Mean = (a + b)/2; variance = (b − a)²/12"
+ },
+ {
+  "id": "LAG-ACS209-F073",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Exponential",
+  "formula": "Mean = 1/λ; P(X > t) = e^(−λt)"
+ },
+ {
+  "id": "LAG-ACS209-F074",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "z-score",
+  "formula": "z = (x − μ) ÷ σ"
+ },
+ {
+  "id": "LAG-ACS209-F075",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Normal table areas",
+  "formula": "P(Z > z) = 0.5 − P(0 < Z < z); P(Z < z) = 0.5 + P(0 < Z < z)"
+ },
+ {
+  "id": "LAG-ACS209-F076",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Cut-off value",
+  "formula": "x = μ + zσ"
+ },
+ {
+  "id": "LAG-ACS209-F077",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Empirical rule",
+  "formula": "68% within μ ± σ; 95% within μ ± 2σ; 99.7% within μ ± 3σ"
+ },
+ {
+  "id": "LAG-ACS209-F078",
+  "course": "LAG-ACS209",
+  "topic": "8. Probability Distributions",
+  "name": "Normal approximation",
+  "formula": "μ = np, σ = √(npq); continuity correction: P(X ≤ k) → P(Y ≤ k + 0.5)"
+ }
+]

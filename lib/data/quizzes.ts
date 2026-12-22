@@ -31,7 +31,9 @@ export const quizzes: Record<string, CourseQuiz> = {
     title: 'Financial Accounting I - CBT Assessment',
     totalQuestions: 150,
     maxQuizQuestions: 50,
-    quizDurationMinutes: 30,
+    // The owner's calculations update of 20 Dec 2026 adds calculation questions to this bank (ACC-CM201), so its exam runs
+    // 40 minutes, the owner's length for a bank with calculation questions.
+    quizDurationMinutes: 40,
     sections: [
       'Accounting Foundations & Framework',
       'IAS 1 - Presentation of Financial Statements',

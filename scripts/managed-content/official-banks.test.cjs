@@ -400,13 +400,17 @@ test('the copies follow their sources\' revisions: each is its source\'s bank ex
   const revisions = later.filter(plan => plan.copyOf && plan.revises)
   // FIN-CM101 follows all three of FIN101's revisions: the merged bank (29 Nov 2026), then its topic names and the final
   // pack's wording (30 Nov 2026); FIN313 and ACS317 follow FIN-CM313's and LAG-ACS317's wording; BUA203 follows LAG-ACS209's
-  // additions of 13 Dec 2026.
+  // additions of 13 Dec 2026. In the calculations update of 20 Dec 2026, BUA203, FIN-CM101, FIN313 and ACS317 follow their
+  // sources' question-context fix, and FIN-CM101, FIN313 and ACS317 her new questions.
   assert.deepEqual(revisions.map(plan => [plan.code, plan.copyOf, plan.counts.bank, plan.counts.retired, plan.counts.added]), [
     ['BUA203', 'LAG-ACS209', 899, 4, 39], ['LAG-BUA210', 'LAG-ACS213', 1284, 5, 27], ['ACS213', 'LAG-ACS213', 1284, 5, 27],
     ['FIN-CM101', 'FIN101', 381, 7, 83], ['FIN-CM101', 'FIN101', 381, 0, 0], ['FIN-CM101', 'FIN101', 381, 0, 0],
     ['FIN313', 'FIN-CM313', 168, 0, 0], ['ACS317', 'LAG-ACS317', 113, 0, 0],
     ['ACS317', 'LAG-ACS317', 113, 0, 0],
-    ['BUA203', 'LAG-ACS209', 939, 0, 40]])
+    ['BUA203', 'LAG-ACS209', 939, 0, 40],
+    ['BUA203', 'LAG-ACS209', 939, 0, 0], ['FIN-CM101', 'FIN101', 381, 0, 0], ['FIN313', 'FIN-CM313', 168, 0, 0],
+    ['ACS317', 'LAG-ACS317', 113, 0, 0],
+    ['FIN-CM101', 'FIN101', 455, 0, 74], ['FIN313', 'FIN-CM313', 352, 0, 184], ['ACS317', 'LAG-ACS317', 164, 0, 51]])
   for (const plan of revisions) {
     const source = all.find(entry => entry.migration === plan.source)
     assert.deepEqual(publishedCbt(plan).map(row => [row.sourceKey, row.payload]), publishedCbt(source).map(row => [row.sourceKey, row.payload]))

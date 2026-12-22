@@ -7,7 +7,8 @@
 //      revision after it where her pack of 1 Dec revised it.
 //   4. Every published overview key other than the title has a source: a guide course's outcomes, how it is assessed,
 //      and a text that is the guide's examinable line (or AMS 101's line about the exam); a handoff course's paragraph
-//      and syllabus list (and BUA 204's formula sheet). Nothing else.
+//      and syllabus list (and BUA 204's formula sheet); and, from the calculations update of 20 Dec 2026, a course's
+//      formulas (her formula file) and law note (her home page), a copy's as its source's. Nothing else.
 //   5. Every course's reading list is empty, until the owner supplies checked titles.
 const { publishedCbt } = require('./official-banks.cjs')
 const { EXAMINABLE_LINES, OVERVIEW_TEXT, readGuide } = require('./study-guides.cjs')
@@ -78,9 +79,11 @@ function ownerSourceFailures(state, bankPlans, guides, courses, theory = null, t
       const guide = guideByCourse.get(course.courseId)
       // A guide copy has no overview, so an overview on its course has no source here.
       if (guide?.overview) {
-        // The guide's own lines: its examinable line (or the line used in its place) and the rest of how it is assessed.
-        const after = guide.overview.after
-        const lines = guide.overview.create || guide.handoffFirst ? [after.body, ...after.assessment] : after.assessment
+        // The guide's own lines: its examinable line (or the line used in its place) and the rest of how it is assessed. A home
+        // page of the calculations update of 20 Dec 2026 is read from her cover itself (`calc20`, the guide it comes from).
+        const calc20 = guide.overview.calc20 ? fromCover(guide.overview.calc20) : null
+        const after = calc20 ?? guide.overview.after
+        const lines = calc20 ? calc20.lines : guide.overview.create || guide.handoffFirst ? [after.body, ...after.assessment] : after.assessment
         const body = record.payload.body
         // An updated guide (study-guides/updates.cjs) publishes the line its update chose (guide-updates.cjs overviewText).
         const designated = guide.overviewText ?? OVERVIEW_TEXT[guide.code]
@@ -93,7 +96,9 @@ function ownerSourceFailures(state, bankPlans, guides, courses, theory = null, t
                   const sourceCode = require('./handoff-8dec-config.cjs').COPIES.find(c => c.code === guide.code)?.copyOf ?? guide.code
                   const expected = require('./handoff-8dec-guides.cjs').overviewPayload(sourceCode, readGuide(sourceCode, 'current').cover, after.title).outlineMap
                   return !!expected && same(record.payload.outlineMap, expected)
-                })() : key === 'examFocus' ? (() => {
+                })() : key === 'formulaSheet' ? Boolean(calc20?.formulaSheet) && same(record.payload.formulaSheet, calc20.formulaSheet)
+                  : key === 'lawNote' ? Boolean(calc20?.lawNote) && same(record.payload.lawNote, calc20.lawNote)
+                  : key === 'examFocus' ? (() => {
                   // Inherited overview fields are not evidence. Read the owner's parsed cover section itself.
                   const expected = coverExamFocus(readGuide(guide.code, 'current').cover)
                   return expected.length > 0 && same(record.payload.examFocus, expected)
@@ -111,6 +116,18 @@ function ownerSourceFailures(state, bankPlans, guides, courses, theory = null, t
     if (titles) fail(course.slug, 'textbooks', `(${titles} ${titles === 1 ? 'title' : 'titles'})`, 5)
   }
   return failures
+}
+
+/** A home page of the calculations update of 20 Dec 2026, from the owner's files alone: her cover's outcomes and lines of how
+ *  the course is assessed, her formula file read against her guide's topics, and her law note. */
+function fromCover(code) {
+  const { plainInline } = require('./study-guides/parse.cjs')
+  const { assessmentLines } = require('./study-guides.cjs')
+  const calc = require('./calc-20dec.cjs'), config = require('./calc-20dec-config.cjs')
+  const { cover, topics } = readGuide(code, 'current')
+  const formulas = config.FORMULAS[code] ? calc.formulaSheet(code, new Map(topics.map(topic => [topic.number, topic.title]))) : null
+  return { outcomes: cover.outcomes.map(plainInline), lines: assessmentLines(code, cover.assessment), formulaSheet: formulas,
+    lawNote: calc.lawNote(cover) }
 }
 
 /** Stop generation, naming every failure, unless everything published comes from the owner's files. */

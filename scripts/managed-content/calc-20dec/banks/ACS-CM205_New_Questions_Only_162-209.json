@@ -1,0 +1,626 @@
+[
+ {
+  "id": "ACS-CM205-162",
+  "topic": "2. Key Financial Concepts: Interest, Discount and Equivalent Rates",
+  "question": "₦250,000 is invested for 4 years at 8% a year compound interest. The accumulated value is:",
+  "options": {
+   "A": "₦340,122.24",
+   "B": "₦330,000.00",
+   "C": "₦314,928.00",
+   "D": "₦183,757.46"
+  },
+  "answer": "A",
+  "explanation": "₦340,122.24.\nFormula: Accumulation = P(1 + i)ⁿ\nStep 1: 1.08⁴ = 1.36048896.\nStep 2: 250,000 × 1.36048896 = ₦340,122.24.\nWatch out: Simple interest (₦330,000) ignores interest on interest."
+ },
+ {
+  "id": "ACS-CM205-163",
+  "topic": "2. Key Financial Concepts: Interest, Discount and Equivalent Rates",
+  "question": "The present value of ₦800,000 due in 3 years at 15% a year is:",
+  "options": {
+   "A": "₦1,216,700.00",
+   "B": "₦526,012.99",
+   "C": "₦551,724.14",
+   "D": "₦440,000.00"
+  },
+  "answer": "B",
+  "explanation": "₦526,012.99.\nFormula: PV = X(1 + i)⁻ⁿ\nStep 1: 1.15³ = 1.520875.\nStep 2: 800,000 ÷ 1.520875 = ₦526,012.99.\nWatch out: Discount, do not accumulate."
+ },
+ {
+  "id": "ACS-CM205-164",
+  "topic": "2. Key Financial Concepts: Interest, Discount and Equivalent Rates",
+  "question": "At an effective rate of interest of 25%, the effective rate of discount d is:",
+  "options": {
+   "A": "0.250000",
+   "B": "0.800000",
+   "C": "0.200000",
+   "D": "0.223144"
+  },
+  "answer": "C",
+  "explanation": "d = 0.20.\nFormula: d = i/(1 + i)\nStep 1: 0.25 ÷ 1.25 = 0.20.\nWatch out: 0.223144 is the force of interest ln 1.25."
+ },
+ {
+  "id": "ACS-CM205-165",
+  "topic": "2. Key Financial Concepts: Interest, Discount and Equivalent Rates",
+  "question": "A loan is quoted at 18% a year convertible quarterly. The effective annual rate is:",
+  "options": {
+   "A": "0.180000",
+   "B": "0.195618",
+   "C": "0.197217",
+   "D": "0.192519"
+  },
+  "answer": "D",
+  "explanation": "0.192519 (19.25%).\nFormula: 1 + i = (1 + i⁽⁴⁾/4)⁴\nStep 1: 1.045⁴ = 1.192519.\nStep 2: i = 0.192519.\nWatch out: The nominal rate understates the true annual cost."
+ },
+ {
+  "id": "ACS-CM205-166",
+  "topic": "2. Key Financial Concepts: Interest, Discount and Equivalent Rates",
+  "question": "At an effective rate of 12%, the force of interest δ is:",
+  "options": {
+   "A": "0.113329",
+   "B": "0.120000",
+   "C": "0.127497",
+   "D": "0.107143"
+  },
+  "answer": "A",
+  "explanation": "0.113329.\nFormula: δ = ln(1 + i)\nStep 1: ln 1.12 = 0.113329.\nWatch out: 0.107143 is the rate of discount."
+ },
+ {
+  "id": "ACS-CM205-167",
+  "topic": "2. Key Financial Concepts: Interest, Discount and Equivalent Rates",
+  "question": "A deposit pays 18% a year while inflation is 22%. The real rate of interest is:",
+  "options": {
+   "A": "4.00%",
+   "B": "−3.28%",
+   "C": "−4.00%",
+   "D": "3.39%"
+  },
+  "answer": "B",
+  "explanation": "−3.28%: a negative real return.\nFormula: 1 + real = (1 + nominal) ÷ (1 + inflation)\nStep 1: 1.18 ÷ 1.22 − 1 = −0.032787.\nWatch out: −4% is only the rough approximation."
+ },
+ {
+  "id": "ACS-CM205-168",
+  "topic": "3. Key Financial Concepts: Cash-flow Analysis and Annuities",
+  "question": "A project costs ₦500,000 now and returns ₦220,000 at the end of each of the next 3 years. At 12% its NPV is:",
+  "options": {
+   "A": "₦160,000.00",
+   "B": "₦91,811.22",
+   "C": "₦28,402.88",
+   "D": "₦528,402.88"
+  },
+  "answer": "C",
+  "explanation": "₦28,402.88: accept, since NPV > 0.\nFormula: NPV = −outlay + CF × aₙ⌉\nStep 1: a₃⌉ at 12% = 2.401831.\nStep 2: −500,000 + 220,000 × 2.401831 = ₦28,402.88.\nWatch out: Undiscounted profit (₦160,000) ignores the time value of money."
+ },
+ {
+  "id": "ACS-CM205-169",
+  "topic": "3. Key Financial Concepts: Cash-flow Analysis and Annuities",
+  "question": "At 10%, a₈⌉ is (v⁸ = 0.466507):",
+  "options": {
+   "A": "11.435888",
+   "B": "5.868419",
+   "C": "3.732056",
+   "D": "5.334926"
+  },
+  "answer": "D",
+  "explanation": "5.334926.\nFormula: aₙ⌉ = (1 − vⁿ)/i\nStep 1: (1 − 0.466507) ÷ 0.10 = 5.334926.\nWatch out: sₙ⌉ (11.435888) is the accumulated value."
+ },
+ {
+  "id": "ACS-CM205-170",
+  "topic": "3. Key Financial Concepts: Cash-flow Analysis and Annuities",
+  "question": "₦60,000 a year is payable for ever, the first payment in one year, at 12%. Its present value is:",
+  "options": {
+   "A": "₦500,000.00",
+   "B": "₦560,000.00",
+   "C": "₦720,000.00",
+   "D": "₦600,000.00"
+  },
+  "answer": "A",
+  "explanation": "₦500,000.\nFormula: a∞ = 1/i\nStep 1: 60,000 ÷ 0.12 = ₦500,000.\nWatch out: In advance it would be 60,000 ÷ d = ₦560,000."
+ },
+ {
+  "id": "ACS-CM205-171",
+  "topic": "3. Key Financial Concepts: Cash-flow Analysis and Annuities",
+  "question": "₦150,000 a year is paid for 4 years, the first payment at the end of year 3, at 10%. The present value is:",
+  "options": {
+   "A": "₦475,479.82",
+   "B": "₦392,958.53",
+   "C": "₦357,235.02",
+   "D": "₦653,289.10"
+  },
+  "answer": "B",
+  "explanation": "₦392,958.53.\nFormula: m∣aₙ⌉ = vᵐ aₙ⌉ (deferred 2 years)\nStep 1: First payment at time 3 means deferral m = 2.\nStep 2: 150,000 × 1.1⁻² × 3.169865 = ₦392,958.53.\nWatch out: Deferral is one less than the time of the first payment."
+ },
+ {
+  "id": "ACS-CM205-172",
+  "topic": "3. Key Financial Concepts: Cash-flow Analysis and Annuities",
+  "question": "A loan of ₦2,000,000 is repaid by 4 level annual payments at 15%. The annual payment is:",
+  "options": {
+   "A": "₦500,000.00",
+   "B": "₦575,000.00",
+   "C": "₦700,530.70",
+   "D": "₦609,157.13"
+  },
+  "answer": "C",
+  "explanation": "₦700,530.70.\nFormula: X = L ÷ aₙ⌉\nStep 1: a₄⌉ at 15% = 2.854978.\nStep 2: 2,000,000 ÷ 2.854978 = ₦700,530.70.\nWatch out: Dividing by 4 ignores interest."
+ },
+ {
+  "id": "ACS-CM205-173",
+  "topic": "3. Key Financial Concepts: Cash-flow Analysis and Annuities",
+  "question": "A loan of ₦2,000,000 at 15% is repaid by 4 level annual payments of ₦700,530.70. The capital repaid in the first payment is:",
+  "options": {
+   "A": "₦300,000.00",
+   "B": "₦700,530.70",
+   "C": "₦500,000.00",
+   "D": "₦400,530.70"
+  },
+  "answer": "D",
+  "explanation": "₦400,530.70.\nFormula: Capital = payment − interest on the balance\nStep 1: Interest = 0.15 × 2,000,000 = ₦300,000.\nStep 2: Capital = ₦700,530.70 − 300,000 = ₦400,530.70.\nWatch out: Interest is charged on the outstanding balance."
+ },
+ {
+  "id": "ACS-CM205-174",
+  "topic": "4. Actuarial Liabilities, Financial Assets and Actuarial Functions",
+  "question": "A pension fund must pay ₦3,000,000 at the end of each of the next 2 years. At 8% the present value is:",
+  "options": {
+   "A": "₦5,349,794.24",
+   "B": "₦6,000,000.00",
+   "C": "₦5,777,777.78",
+   "D": "₦5,144,032.92"
+  },
+  "answer": "A",
+  "explanation": "₦5,349,794.24.\nFormula: PV = X aₙ⌉\nStep 1: a₂⌉ at 8% = 1.783265.\nStep 2: 3,000,000 × 1.783265.\nWatch out: Discount each payment from its own date."
+ },
+ {
+  "id": "ACS-CM205-175",
+  "topic": "4. Actuarial Liabilities, Financial Assets and Actuarial Functions",
+  "question": "An insurer will pay ₦2,000,000 in one year if a life survives (probability 0.95). At 10% the expected present value is:",
+  "options": {
+   "A": "₦1,900,000.00",
+   "B": "₦1,727,272.73",
+   "C": "₦1,818,181.82",
+   "D": "₦90,909.09"
+  },
+  "answer": "B",
+  "explanation": "₦1,727,272.73.\nFormula: EPV = probability × amount × v\nStep 1: 0.95 × 2,000,000 ÷ 1.1.\nWatch out: Use the survival probability, not the death probability."
+ },
+ {
+  "id": "ACS-CM205-176",
+  "topic": "4. Actuarial Liabilities, Financial Assets and Actuarial Functions",
+  "question": "A pension fund has assets of ₦9,000,000 and liabilities with present value ₦10,000,000. Its funding ratio is:",
+  "options": {
+   "A": "111.1%",
+   "B": "10%",
+   "C": "90%",
+   "D": "−10%"
+  },
+  "answer": "C",
+  "explanation": "90%: a deficit of ₦1,000,000.\nFormula: Funding ratio = assets ÷ PV of liabilities\nStep 1: 9,000,000 ÷ 10,000,000 = 0.90.\nWatch out: Divide assets by liabilities, not the reverse."
+ },
+ {
+  "id": "ACS-CM205-177",
+  "topic": "5. Insurance and Financial Markets; Insurance as a Derivative",
+  "question": "A policy has a deductible of ₦100,000 and a maximum covered loss of ₦500,000. For a loss of ₦650,000 the insurer pays:",
+  "options": {
+   "A": "₦550,000",
+   "B": "₦500,000",
+   "C": "₦650,000",
+   "D": "₦400,000"
+  },
+  "answer": "D",
+  "explanation": "₦400,000.\nFormula: Payment = (L − d)⁺ − (L − u)⁺\nStep 1: (650,000 − 100,000) − (650,000 − 500,000) = 550,000 − 150,000 = ₦400,000.\nWatch out: The cap applies to the loss covered (₦500,000), so the maximum payment is ₦400,000."
+ },
+ {
+  "id": "ACS-CM205-178",
+  "topic": "5. Insurance and Financial Markets; Insurance as a Derivative",
+  "question": "A policy has a deductible of ₦100,000 and a maximum covered loss of ₦500,000. For a loss of ₦80,000 the insurer pays:",
+  "options": {
+   "A": "₦0",
+   "B": "₦80,000",
+   "C": "₦20,000",
+   "D": "₦100,000"
+  },
+  "answer": "A",
+  "explanation": "₦0.\nFormula: Payment = (L − d)⁺ − (L − u)⁺\nStep 1: 80,000 < 100,000, so (L − d)⁺ = 0.\nWatch out: A deductible acts like the strike of a call."
+ },
+ {
+  "id": "ACS-CM205-179",
+  "topic": "5. Insurance and Financial Markets; Insurance as a Derivative",
+  "question": "A fund has a guaranteed maturity value of ₦2,000,000. If the fund value is ₦1,650,000, the guarantee pays:",
+  "options": {
+   "A": "₦0",
+   "B": "₦350,000",
+   "C": "₦1,650,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦350,000.\nFormula: Guarantee pays (G − F)⁺\nStep 1: 2,000,000 − 1,650,000 = ₦350,000.\nWatch out: The insurer has effectively written a put."
+ },
+ {
+  "id": "ACS-CM205-180",
+  "topic": "6. Revision of Stochastic Calculus: Brownian Motion, Itô's Lemma and Girsanov's Theorem",
+  "question": "For standard Brownian motion, P[W(9) > 6] is:",
+  "options": {
+   "A": "0.2525",
+   "B": "0.9772",
+   "C": "0.0228",
+   "D": "0.0003"
+  },
+  "answer": "C",
+  "explanation": "0.0228.\nFormula: W(t) ~ N(0, t)\nStep 1: SD of W(9) = 3.\nStep 2: P[Z > 6/3 = 2] = 1 − 0.9772 = 0.0228.\nWatch out: Divide by √t, not t."
+ },
+ {
+  "id": "ACS-CM205-181",
+  "topic": "6. Revision of Stochastic Calculus: Brownian Motion, Itô's Lemma and Girsanov's Theorem",
+  "question": "For standard Brownian motion, Cov[W(3), W(8)] is:",
+  "options": {
+   "A": "8",
+   "B": "5",
+   "C": "11",
+   "D": "3"
+  },
+  "answer": "D",
+  "explanation": "3.\nFormula: Cov[W(s), W(t)] = min(s, t)\nStep 1: min(3, 8) = 3.\nWatch out: 5 is the variance of W(8) − W(3)."
+ },
+ {
+  "id": "ACS-CM205-182",
+  "topic": "6. Revision of Stochastic Calculus: Brownian Motion, Itô's Lemma and Girsanov's Theorem",
+  "question": "A share follows GBM with S(0) = ₦200, μ = 12%, σ = 25%. E[S(1)] is:",
+  "options": {
+   "A": "₦225.50",
+   "B": "₦218.56",
+   "C": "₦224.00",
+   "D": "₦256.81"
+  },
+  "answer": "A",
+  "explanation": "₦225.50.\nFormula: E[S(t)] = S(0)e^(μt)\nStep 1: 200 × e^0.12.\nWatch out: S(0)e^((μ − ½σ²)t) is the median, not the mean."
+ },
+ {
+  "id": "ACS-CM205-183",
+  "topic": "6. Revision of Stochastic Calculus: Brownian Motion, Itô's Lemma and Girsanov's Theorem",
+  "question": "μ = 15%, r = 6%, σ = 30%. The market price of risk θ is:",
+  "options": {
+   "A": "0.50",
+   "B": "0.30",
+   "C": "0.09",
+   "D": "0.20"
+  },
+  "answer": "B",
+  "explanation": "0.30.\nFormula: θ = (μ − r)/σ\nStep 1: (0.15 − 0.06) ÷ 0.30 = 0.30.\nWatch out: Divide the excess return by σ."
+ },
+ {
+  "id": "ACS-CM205-184",
+  "topic": "7. The Black-Scholes Model for a Stock Market",
+  "question": "S = ₦100, K = ₦100, r = 8%, σ = 20%, T = 1. The Black-Scholes d₁ is:",
+  "options": {
+   "A": "0.40",
+   "B": "0.30",
+   "C": "0.50",
+   "D": "0.10"
+  },
+  "answer": "C",
+  "explanation": "d₁ = 0.50.\nFormula: d₁ = [ln(S/K) + (r + ½σ²)T] ÷ σ√T\nStep 1: ln 1 = 0; r + ½σ² = 0.08 + 0.02 = 0.10.\nStep 2: d₁ = 0.10 ÷ 0.20 = 0.50.\nWatch out: Include ½σ² in the numerator."
+ },
+ {
+  "id": "ACS-CM205-185",
+  "topic": "7. The Black-Scholes Model for a Stock Market",
+  "question": "A 1-year call has S = K = ₦100, r = 8% and σ = 20% (d₁ = 0.50, d₂ = 0.30, N(0.50) = 0.6915, N(0.30) = 0.6179, e^(−0.08) = 0.923116), the call price is:",
+  "options": {
+   "A": "₦7.36",
+   "B": "₦69.15",
+   "C": "₦57.04",
+   "D": "₦12.11"
+  },
+  "answer": "D",
+  "explanation": "₦12.11.\nFormula: C = S N(d₁) − K e^(−rT) N(d₂)\nStep 1: K e^(−rT) = 92.3116.\nStep 2: 69.15 − 92.3116 × 0.6179 = ₦12.11.\nWatch out: Discount the strike before multiplying by N(d₂)."
+ },
+ {
+  "id": "ACS-CM205-186",
+  "topic": "7. The Black-Scholes Model for a Stock Market",
+  "question": "With C = ₦12.11, S = ₦100 and K e^(−rT) = ₦92.31, put-call parity gives the put price:",
+  "options": {
+   "A": "₦4.42",
+   "B": "₦19.80",
+   "C": "₦12.11",
+   "D": "₦7.69"
+  },
+  "answer": "A",
+  "explanation": "₦4.42.\nFormula: P = C − S + K e^(−rT)\nStep 1: 12.11 − 100 + 92.31 = ₦4.42.\nWatch out: Check signs: C − P = S − K e^(−rT)."
+ },
+ {
+  "id": "ACS-CM205-187",
+  "topic": "8. Actuarial and Financial Risks, Diversification and Risk Management Approaches",
+  "question": "Each policy has claim SD ₦80,000. The SD of the average claim over 400 independent policies is:",
+  "options": {
+   "A": "₦200",
+   "B": "₦4,000",
+   "C": "₦80,000",
+   "D": "₦20,000"
+  },
+  "answer": "B",
+  "explanation": "₦4,000.\nFormula: SD(average) = σ/√n\nStep 1: 80,000 ÷ 20 = ₦4,000.\nWatch out: Divide by √n, not n."
+ },
+ {
+  "id": "ACS-CM205-188",
+  "topic": "8. Actuarial and Financial Risks, Diversification and Risk Management Approaches",
+  "question": "Two assets in equal weights have σ₁ = 25%, σ₂ = 15% and ρ = 0.5. The portfolio standard deviation is:",
+  "options": {
+   "A": "20.00%",
+   "B": "14.58%",
+   "C": "17.50%",
+   "D": "40.00%"
+  },
+  "answer": "C",
+  "explanation": "17.50%.\nFormula: σ_p² = w₁²σ₁² + w₂²σ₂² + 2w₁w₂ρσ₁σ₂\nStep 1: 0.25 × 0.0625 + 0.25 × 0.0225 + 2 × 0.25 × 0.5 × 0.25 × 0.15 = 0.030625.\nStep 2: √0.030625 = 0.1750.\nWatch out: Averaging the SDs (20%) ignores correlation."
+ },
+ {
+  "id": "ACS-CM205-189",
+  "topic": "8. Actuarial and Financial Risks, Diversification and Risk Management Approaches",
+  "question": "Many assets in equal weights each have σ = 40% and pairwise correlation ρ = 0.25. As n → ∞, the portfolio SD tends to:",
+  "options": {
+   "A": "0%",
+   "B": "40%",
+   "C": "10%",
+   "D": "20%"
+  },
+  "answer": "D",
+  "explanation": "20%.\nFormula: σ_p² → ρσ²\nStep 1: 0.25 × 0.16 = 0.04; √0.04 = 0.20.\nWatch out: Correlated (systematic) risk cannot be diversified away."
+ },
+ {
+  "id": "ACS-CM205-190",
+  "topic": "9. Financial Markets and Their Securities: Bonds and Interest Rates",
+  "question": "A 4-year zero-coupon bond redeemed at ₦1,000,000 yields 12%. Its price is:",
+  "options": {
+   "A": "₦635,518.08",
+   "B": "₦599,695.36",
+   "C": "₦675,675.68",
+   "D": "₦711,780.25"
+  },
+  "answer": "A",
+  "explanation": "₦635,518.08.\nFormula: P = R vⁿ\nStep 1: 1.12⁴ = 1.57351936.\nStep 2: 1,000,000 ÷ 1.57351936 = ₦635,518.08.\nWatch out: Discount for the full 4 years."
+ },
+ {
+  "id": "ACS-CM205-191",
+  "topic": "9. Financial Markets and Their Securities: Bonds and Interest Rates",
+  "question": "A ₦1,000 bond with a 10% annual coupon, 3 years to maturity, redeemed at par, yields 12%. Its price is:",
+  "options": {
+   "A": "₦1,000.00",
+   "B": "₦951.96",
+   "C": "₦1,048.04",
+   "D": "₦1,011.78"
+  },
+  "answer": "B",
+  "explanation": "₦951.96 (a discount bond).\nFormula: P = D aₙ⌉ + R vⁿ\nStep 1: a₃⌉ at 12% = 2.401831; v³ = 0.711780.\nStep 2: 100 × 2.401831 + 1,000 × 0.711780 = ₦951.96.\nWatch out: Price is below par when the yield exceeds the coupon rate."
+ },
+ {
+  "id": "ACS-CM205-192",
+  "topic": "9. Financial Markets and Their Securities: Bonds and Interest Rates",
+  "question": "Spot rates are s₁ = 7% and s₂ = 10%. The one-year forward rate from year 1 to year 2 is:",
+  "options": {
+   "A": "8.5000%",
+   "B": "3.0000%",
+   "C": "13.0841%",
+   "D": "2.8037%"
+  },
+  "answer": "C",
+  "explanation": "13.0841%.\nFormula: 1 + f(1, 2) = (1 + s₂)² ÷ (1 + s₁)\nStep 1: 1.21 ÷ 1.07 = 1.130841.\nWatch out: The simple average (8.5%) is wrong."
+ },
+ {
+  "id": "ACS-CM205-193",
+  "topic": "9. Financial Markets and Their Securities: Bonds and Interest Rates",
+  "question": "With s₁ = 7% and s₂ = 10%, a 2-year bond with face ₦100 and an 8% annual coupon is worth:",
+  "options": {
+   "A": "₦96.53",
+   "B": "₦95.87",
+   "C": "₦101.81",
+   "D": "₦96.73"
+  },
+  "answer": "D",
+  "explanation": "₦96.73.\nFormula: P = Σ CFₜ(1 + sₜ)⁻ᵗ\nStep 1: 8 ÷ 1.07 = 7.4766; 108 ÷ 1.21 = 89.2562.\nStep 2: Total ₦96.73.\nWatch out: Use a different spot rate for each cash flow."
+ },
+ {
+  "id": "ACS-CM205-194",
+  "topic": "10. Stocks and Derivatives; Structure of Financial Markets",
+  "question": "Next year's dividend is ₦3, the required return 18% and growth 6%. The share price is:",
+  "options": {
+   "A": "₦25",
+   "B": "₦16.67",
+   "C": "₦26.50",
+   "D": "₦12.50"
+  },
+  "answer": "A",
+  "explanation": "₦25.\nFormula: P₀ = D₁ ÷ (k − g)\nStep 1: 3 ÷ (0.18 − 0.06) = 3 ÷ 0.12 = ₦25.\nWatch out: D₁ is already next year's dividend; do not grow it again."
+ },
+ {
+  "id": "ACS-CM205-195",
+  "topic": "10. Stocks and Derivatives; Structure of Financial Markets",
+  "question": "S₀ = ₦500, i = 12% effective, T = 2 years, no dividends. The forward price is:",
+  "options": {
+   "A": "₦620.00",
+   "B": "₦627.20",
+   "C": "₦635.62",
+   "D": "₦398.60"
+  },
+  "answer": "B",
+  "explanation": "₦627.20.\nFormula: F = S₀(1 + i)ᵀ\nStep 1: 500 × 1.2544 = ₦627.20.\nWatch out: Accumulate, do not discount."
+ },
+ {
+  "id": "ACS-CM205-196",
+  "topic": "10. Stocks and Derivatives; Structure of Financial Markets",
+  "question": "A long put has K = ₦200 and premium ₦15. At expiry S_T = ₦170. The profit is:",
+  "options": {
+   "A": "₦30",
+   "B": "−₦15",
+   "C": "₦15",
+   "D": "₦45"
+  },
+  "answer": "C",
+  "explanation": "₦15.\nFormula: Profit = (K − S_T)⁺ − premium\nStep 1: Payoff = 200 − 170 = ₦30.\nStep 2: Profit = 30 − 15 = ₦15.\nWatch out: The payoff is not the profit."
+ },
+ {
+  "id": "ACS-CM205-197",
+  "topic": "11. Mispricing and Arbitrage Opportunities",
+  "question": "S₀ = ₦2,000, i = 10%, T = 1. The market forward price is ₦2,260. The riskless profit per share from cash-and-carry is:",
+  "options": {
+   "A": "₦260",
+   "B": "₦200",
+   "C": "₦0",
+   "D": "₦60"
+  },
+  "answer": "D",
+  "explanation": "₦60.\nFormula: Fair F = S₀(1 + i)ᵀ; profit = market F − fair F\nStep 1: Fair F = 2,000 × 1.1 = ₦2,200.\nStep 2: 2,260 − 2,200 = ₦60.\nWatch out: Borrow to buy the share and sell forward when F is too high."
+ },
+ {
+  "id": "ACS-CM205-198",
+  "topic": "11. Mispricing and Arbitrage Opportunities",
+  "question": "Zero prices P(0, 1) = 0.94 and P(0, 2) = 0.86. A 2-year bond with face ₦100 and a 12% annual coupon is worth:",
+  "options": {
+   "A": "₦107.60",
+   "B": "₦96.32",
+   "C": "₦106.64",
+   "D": "₦115.60"
+  },
+  "answer": "A",
+  "explanation": "₦107.60.\nFormula: Fair price = Σ CFₜ P(0, t)\nStep 1: 12 × 0.94 + 112 × 0.86 = 11.28 + 96.32 = ₦107.60.\nWatch out: Match each cash flow to its own zero price."
+ },
+ {
+  "id": "ACS-CM205-199",
+  "topic": "11. Mispricing and Arbitrage Opportunities",
+  "question": "Zero prices give a 2-year 12% coupon bond (face ₦100) a fair price of ₦107.60, but it trades at ₦110. The arbitrage is:",
+  "options": {
+   "A": "Buy the bond and sell the zeros: ₦2.40 profit today",
+   "B": "Sell the bond and buy the matching zeros: ₦2.40 profit today",
+   "C": "No arbitrage exists",
+   "D": "Buy both the bond and the zeros"
+  },
+  "answer": "B",
+  "explanation": "Sell the overpriced bond and buy the zeros: ₦2.40 today.\nFormula: Sell what is dear, buy what is cheap\nStep 1: 110 − 107.60 = ₦2.40.\nStep 2: Future cash flows cancel.\nWatch out: An overpriced bond must be sold, not bought."
+ },
+ {
+  "id": "ACS-CM205-200",
+  "topic": "12. Hedging in Practice: Cash-flow Matching, Replication and Interest Rate Risk",
+  "question": "An insurer must pay ₦5,000,000 in 1 year and ₦3,000,000 in 2 years. With zero prices 0.90 and 0.80, the cost of matching is:",
+  "options": {
+   "A": "₦8,000,000",
+   "B": "₦7,200,000",
+   "C": "₦6,900,000",
+   "D": "₦6,700,000"
+  },
+  "answer": "C",
+  "explanation": "₦6,900,000.\nFormula: Cost = Σ Lₜ P(0, t)\nStep 1: 5,000,000 × 0.90 + 3,000,000 × 0.80 = 4,500,000 + 2,400,000.\nWatch out: Match each liability with the zero of the same date."
+ },
+ {
+  "id": "ACS-CM205-201",
+  "topic": "12. Hedging in Practice: Cash-flow Matching, Replication and Interest Rate Risk",
+  "question": "A 2-year bond with an 8% annual coupon, face ₦100, yields 8% (price ₦100). Its Macaulay duration is:",
+  "options": {
+   "A": "2.0000 years",
+   "B": "1.5000 years",
+   "C": "1.7833 years",
+   "D": "1.9259 years"
+  },
+  "answer": "D",
+  "explanation": "1.9259 years.\nFormula: D = Σ t CFₜvᵗ ÷ P\nStep 1: PVs: 8/1.08 = 7.4074; 108/1.08² = 92.5926.\nStep 2: (1 × 7.4074 + 2 × 92.5926) ÷ 100 = 1.9259.\nWatch out: 1.7833 is the modified duration."
+ },
+ {
+  "id": "ACS-CM205-202",
+  "topic": "12. Hedging in Practice: Cash-flow Matching, Replication and Interest Rate Risk",
+  "question": "A bond has modified duration 6 and convexity 50. For a yield rise of 1%, the estimated percentage price change is:",
+  "options": {
+   "A": "−5.75%",
+   "B": "−6.00%",
+   "C": "−6.25%",
+   "D": "+5.75%"
+  },
+  "answer": "A",
+  "explanation": "−5.75%.\nFormula: ΔP/P ≈ −D_mod Δi + ½C(Δi)²\nStep 1: −6 × 0.01 = −0.06.\nStep 2: ½ × 50 × 0.0001 = 0.0025.\nStep 3: −0.06 + 0.0025 = −0.0575.\nWatch out: Convexity adds back a little for a rise and for a fall."
+ },
+ {
+  "id": "ACS-CM205-203",
+  "topic": "12. Hedging in Practice: Cash-flow Matching, Replication and Interest Rate Risk",
+  "question": "A liability due in 8 years is immunised with zeros at 4 and 12 years. The proportions of PV that make the asset duration 8 are:",
+  "options": {
+   "A": "25% and 75%",
+   "B": "50% and 50%",
+   "C": "75% and 25%",
+   "D": "40% and 60%"
+  },
+  "answer": "B",
+  "explanation": "50% in each.\nFormula: Asset duration = w × 4 + (1 − w) × 12 = 8\nStep 1: 4w + 12 − 12w = 8, so w = 0.5.\nWatch out: Duration is a PV-weighted average of the terms."
+ },
+ {
+  "id": "ACS-CM205-204",
+  "topic": "13. Equity Risk Management and Rebalancing the Hedging Portfolio",
+  "question": "For a call with d₁ = 0.50 (N(0.50) = 0.6915), the put delta is:",
+  "options": {
+   "A": "0.3085",
+   "B": "0.6915",
+   "C": "−0.3085",
+   "D": "−0.6915"
+  },
+  "answer": "C",
+  "explanation": "−0.3085.\nFormula: Put Δ = N(d₁) − 1\nStep 1: 0.6915 − 1 = −0.3085.\nWatch out: Put deltas are negative."
+ },
+ {
+  "id": "ACS-CM205-205",
+  "topic": "13. Equity Risk Management and Rebalancing the Hedging Portfolio",
+  "question": "An insurer sells 5,000 calls with Δ = 0.6915 and S = ₦100. To delta-hedge it buys:",
+  "options": {
+   "A": "5,000 shares",
+   "B": "1,542.5 shares",
+   "C": "691.5 shares",
+   "D": "3,457.5 shares"
+  },
+  "answer": "D",
+  "explanation": "3,457.5 shares (₦345,750).\nFormula: Shares = calls × Δ\nStep 1: 5,000 × 0.6915 = 3,457.5.\nWatch out: A seller of calls is short delta, so it buys shares."
+ },
+ {
+  "id": "ACS-CM205-206",
+  "topic": "13. Equity Risk Management and Rebalancing the Hedging Portfolio",
+  "question": "An insurer has sold 5,000 calls and holds 3,457.5 shares as a delta hedge (Δ = 0.6915). After a rise in S the call delta becomes 0.7500. It must:",
+  "options": {
+   "A": "Buy 292.5 more shares",
+   "B": "Sell 292.5 shares",
+   "C": "Buy 750 shares",
+   "D": "Make no change"
+  },
+  "answer": "A",
+  "explanation": "Buy 292.5 shares.\nFormula: Trade = calls × (new Δ − old Δ)\nStep 1: 5,000 × 0.75 = 3,750.\nStep 2: 3,750 − 3,457.5 = 292.5.\nWatch out: When S rises, delta rises: buy high (and sell low after falls)."
+ },
+ {
+  "id": "ACS-CM205-207",
+  "topic": "14. Overview of Markets, Trading and Financial Positions, Market Frictions and No-arbitrage Pricing",
+  "question": "Short sell 2,000 shares at ₦80, pay a dividend of ₦2 per share, and buy back at ₦90. The result is:",
+  "options": {
+   "A": "A profit of ₦20,000",
+   "B": "A loss of ₦24,000",
+   "C": "A loss of ₦20,000",
+   "D": "A profit of ₦24,000"
+  },
+  "answer": "B",
+  "explanation": "A loss of ₦24,000.\nFormula: Profit = (sale − buy-back − dividends) × shares\nStep 1: (80 − 90 − 2) × 2,000 = −24,000.\nWatch out: A short seller also pays the dividends."
+ },
+ {
+  "id": "ACS-CM205-208",
+  "topic": "14. Overview of Markets, Trading and Financial Positions, Market Frictions and No-arbitrage Pricing",
+  "question": "Buy 2,000 shares at ₦50 with a 50% initial margin and a 30% maintenance margin. The price that triggers a margin call is:",
+  "options": {
+   "A": "₦35",
+   "B": "₦25",
+   "C": "₦35.71",
+   "D": "₦30"
+  },
+  "answer": "C",
+  "explanation": "₦35.71.\nFormula: (nP − loan) ÷ nP = maintenance margin\nStep 1: Loan = 50% × 100,000 = ₦50,000.\nStep 2: (2,000P − 50,000) ÷ 2,000P = 0.30, so 1,400P = 50,000.\nStep 3: P = ₦35.71.\nWatch out: Use the loan, not the original price."
+ },
+ {
+  "id": "ACS-CM205-209",
+  "topic": "14. Overview of Markets, Trading and Financial Positions, Market Frictions and No-arbitrage Pricing",
+  "question": "S_bid = ₦198, S_ask = ₦202, borrowing rate 15%, lending rate 11%, T = 1. The upper no-arbitrage bound for the forward price is:",
+  "options": {
+   "A": "₦232.30",
+   "B": "₦219.78",
+   "C": "₦227.70",
+   "D": "₦224.22"
+  },
+  "answer": "A",
+  "explanation": "₦232.30.\nFormula: Upper = S_ask(1 + i_b)ᵀ\nStep 1: 202 × 1.15 = ₦232.30.\nWatch out: The lower bound uses the bid and the lending rate: 198 × 1.11 = ₦219.78."
+ }
+]

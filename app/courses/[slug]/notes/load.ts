@@ -3,7 +3,7 @@
 import 'server-only'
 import { getStudentCourseBySlugForVerifiedStudent } from '@/lib/courses/read-model'
 import type { CourseLockReason } from '@/lib/courses/read-model'
-import type { ManagedNote } from '@/lib/managed-content/student-projection'
+import type { ManagedNote, ManagedOverview } from '@/lib/managed-content/student-projection'
 import type { createClient } from '@/lib/supabase/server'
 
 export type NotesCourse = { slug: string; href: string; code: string; title: string }
@@ -12,7 +12,9 @@ export type NotesResult =
       // This course's practice, when the student can open it; guide topics link their practice topics to it.
       practiceHref: string | null
       // Theory questions the theory page offers for practice, by item id.
-      theoryItems: ReadonlySet<string> }
+      theoryItems: ReadonlySet<string>
+      // The guide's formulas, which the Formulas page shows (none for most courses).
+      formulas: NonNullable<ManagedOverview['formulaSheet']> }
   | { status: 'locked'; course: NotesCourse; outsideList?: boolean; reason?: CourseLockReason }
   | { status: 'unavailable'; course?: NotesCourse; notAvailable?: true }
   | { status: 'signed-out' | 'not-found' | 'invariant-failure' }
@@ -35,5 +37,6 @@ export async function getNotesForVerifiedStudent(client: Awaited<ReturnType<type
   return { status: 'ready', course,
     notes: learning.notes,
     practiceHref: content.study.cbtPractice && result.practice !== null ? result.practice.href : null,
-    theoryItems: new Set(learning.theoryPracticeItems) }
+    theoryItems: new Set(learning.theoryPracticeItems),
+    formulas: learning.overview?.formulaSheet ?? [] }
 }

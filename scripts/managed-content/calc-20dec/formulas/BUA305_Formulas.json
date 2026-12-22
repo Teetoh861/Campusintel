@@ -1,0 +1,457 @@
+[
+ {
+  "id": "BUA305-F001",
+  "course": "BUA305",
+  "topic": "4. Working Capital",
+  "name": "Net working capital",
+  "formula": "WC = Current assets − Current liabilities = (Cash + Stock + Debtors) − Creditors"
+ },
+ {
+  "id": "BUA305-F002",
+  "course": "BUA305",
+  "topic": "4. Working Capital",
+  "name": "Gross working capital",
+  "formula": "Total current assets"
+ },
+ {
+  "id": "BUA305-F003",
+  "course": "BUA305",
+  "topic": "5. Working Capital Cycle and CCC",
+  "name": "Cash conversion cycle",
+  "formula": "CCC = Stock days + Debtor days − Creditor days"
+ },
+ {
+  "id": "BUA305-F004",
+  "course": "BUA305",
+  "topic": "5. Working Capital Cycle and CCC",
+  "name": "Stock days",
+  "formula": "(Stock ÷ Cost of sales) × 365"
+ },
+ {
+  "id": "BUA305-F005",
+  "course": "BUA305",
+  "topic": "5. Working Capital Cycle and CCC",
+  "name": "Debtor days",
+  "formula": "(Debtors ÷ Credit sales) × 365"
+ },
+ {
+  "id": "BUA305-F006",
+  "course": "BUA305",
+  "topic": "5. Working Capital Cycle and CCC",
+  "name": "Creditor days",
+  "formula": "(Creditors ÷ Credit purchases) × 365"
+ },
+ {
+  "id": "BUA305-F007",
+  "course": "BUA305",
+  "topic": "5. Working Capital Cycle and CCC",
+  "name": "Manufacturer's cycle",
+  "formula": "WCC = Raw material days + WIP days + Finished goods days + Debtor days − Creditor days"
+ },
+ {
+  "id": "BUA305-F008",
+  "course": "BUA305",
+  "topic": "5. Working Capital Cycle and CCC",
+  "name": "Raw material days",
+  "formula": "(Average raw material stock ÷ Purchases) × 365"
+ },
+ {
+  "id": "BUA305-F009",
+  "course": "BUA305",
+  "topic": "5. Working Capital Cycle and CCC",
+  "name": "WIP and finished goods days",
+  "formula": "(Average WIP or finished goods ÷ Cost of sales) × 365"
+ },
+ {
+  "id": "BUA305-F010",
+  "course": "BUA305",
+  "topic": "6. Working Capital Ratios",
+  "name": "Current ratio",
+  "formula": "Current assets ÷ Current liabilities"
+ },
+ {
+  "id": "BUA305-F011",
+  "course": "BUA305",
+  "topic": "6. Working Capital Ratios",
+  "name": "Quick (acid-test) ratio",
+  "formula": "(Current assets − Stock) ÷ Current liabilities"
+ },
+ {
+  "id": "BUA305-F012",
+  "course": "BUA305",
+  "topic": "6. Working Capital Ratios",
+  "name": "Cash ratio",
+  "formula": "(Cash + Cash equivalents) ÷ Current liabilities"
+ },
+ {
+  "id": "BUA305-F013",
+  "course": "BUA305",
+  "topic": "6. Working Capital Ratios",
+  "name": "Working capital turnover",
+  "formula": "Net sales ÷ Average working capital"
+ },
+ {
+  "id": "BUA305-F014",
+  "course": "BUA305",
+  "topic": "6. Working Capital Ratios",
+  "name": "Cash flow margin",
+  "formula": "Operating cash flow ÷ Net sales × 100"
+ },
+ {
+  "id": "BUA305-F015",
+  "course": "BUA305",
+  "topic": "6. Working Capital Ratios",
+  "name": "Inventory turnover",
+  "formula": "Cost of sales ÷ Average inventory; days = 365 ÷ turnover"
+ },
+ {
+  "id": "BUA305-F016",
+  "course": "BUA305",
+  "topic": "6. Working Capital Ratios",
+  "name": "Receivables turnover",
+  "formula": "Net credit sales ÷ Average receivables"
+ },
+ {
+  "id": "BUA305-F017",
+  "course": "BUA305",
+  "topic": "6. Working Capital Ratios",
+  "name": "Payables turnover",
+  "formula": "Credit purchases ÷ Average payables"
+ },
+ {
+  "id": "BUA305-F018",
+  "course": "BUA305",
+  "topic": "6. Working Capital Ratios",
+  "name": "From current ratio k and NWC",
+  "formula": "CL = NWC ÷ (k − 1); CA = k × CL"
+ },
+ {
+  "id": "BUA305-F019",
+  "course": "BUA305",
+  "topic": "8. Cash Management",
+  "name": "Cash budget",
+  "formula": "Opening balance + Receipts − Payments = Closing balance"
+ },
+ {
+  "id": "BUA305-F020",
+  "course": "BUA305",
+  "topic": "8. Cash Management",
+  "name": "Monthly collections",
+  "formula": "Σ (each month's sales × share collected this month)"
+ },
+ {
+  "id": "BUA305-F021",
+  "course": "BUA305",
+  "topic": "8. Cash Management",
+  "name": "Baumol optimal transfer",
+  "formula": "C* = √(2TF ÷ i)"
+ },
+ {
+  "id": "BUA305-F022",
+  "course": "BUA305",
+  "topic": "8. Cash Management",
+  "name": "Baumol transfers and average cash",
+  "formula": "Transfers = T ÷ C*; Average cash = C* ÷ 2"
+ },
+ {
+  "id": "BUA305-F023",
+  "course": "BUA305",
+  "topic": "8. Cash Management",
+  "name": "Miller–Orr spread",
+  "formula": "Spread = 3 × (¾ × F × σ² ÷ i)^(1/3)"
+ },
+ {
+  "id": "BUA305-F024",
+  "course": "BUA305",
+  "topic": "8. Cash Management",
+  "name": "Miller–Orr limits",
+  "formula": "Return point = Lower limit + Spread ÷ 3; Upper limit = Lower limit + Spread"
+ },
+ {
+  "id": "BUA305-F025",
+  "course": "BUA305",
+  "topic": "10. EOQ and Inventory Costs",
+  "name": "Economic order quantity",
+  "formula": "EOQ = √(2DO ÷ H)"
+ },
+ {
+  "id": "BUA305-F026",
+  "course": "BUA305",
+  "topic": "10. EOQ and Inventory Costs",
+  "name": "Number of orders",
+  "formula": "D ÷ Q"
+ },
+ {
+  "id": "BUA305-F027",
+  "course": "BUA305",
+  "topic": "10. EOQ and Inventory Costs",
+  "name": "Total ordering cost",
+  "formula": "(D ÷ Q) × O"
+ },
+ {
+  "id": "BUA305-F028",
+  "course": "BUA305",
+  "topic": "10. EOQ and Inventory Costs",
+  "name": "Total holding cost",
+  "formula": "(Q ÷ 2) × H"
+ },
+ {
+  "id": "BUA305-F029",
+  "course": "BUA305",
+  "topic": "10. EOQ and Inventory Costs",
+  "name": "Total inventory cost",
+  "formula": "Price × D + (D ÷ Q) × O + (Q ÷ 2) × H"
+ },
+ {
+  "id": "BUA305-F030",
+  "course": "BUA305",
+  "topic": "10. EOQ and Inventory Costs",
+  "name": "Holding cost from a %",
+  "formula": "H = % × purchase price"
+ },
+ {
+  "id": "BUA305-F031",
+  "course": "BUA305",
+  "topic": "10. EOQ and Inventory Costs",
+  "name": "Gradual replenishment",
+  "formula": "EOQ = √[2DO ÷ (H(1 − D/R))]"
+ },
+ {
+  "id": "BUA305-F032",
+  "course": "BUA305",
+  "topic": "11. Debtors and Creditors",
+  "name": "Cost of not taking a cash discount",
+  "formula": "[d ÷ (100 − d)] × [365 ÷ (Credit period − Discount period)]"
+ },
+ {
+  "id": "BUA305-F033",
+  "course": "BUA305",
+  "topic": "12–13. Simple Interest",
+  "name": "Simple interest",
+  "formula": "SI = P × R × T (R as a decimal, T in years)"
+ },
+ {
+  "id": "BUA305-F034",
+  "course": "BUA305",
+  "topic": "12–13. Simple Interest",
+  "name": "Amount",
+  "formula": "A = P + SI = P(1 + RT)"
+ },
+ {
+  "id": "BUA305-F035",
+  "course": "BUA305",
+  "topic": "12–13. Simple Interest",
+  "name": "Principal (interest given)",
+  "formula": "P = SI ÷ (R × T)"
+ },
+ {
+  "id": "BUA305-F036",
+  "course": "BUA305",
+  "topic": "12–13. Simple Interest",
+  "name": "Principal (amount given)",
+  "formula": "P = A ÷ (1 + RT)"
+ },
+ {
+  "id": "BUA305-F037",
+  "course": "BUA305",
+  "topic": "12–13. Simple Interest",
+  "name": "Rate",
+  "formula": "R = (100 × I) ÷ (P × T)"
+ },
+ {
+  "id": "BUA305-F038",
+  "course": "BUA305",
+  "topic": "12–13. Simple Interest",
+  "name": "Time",
+  "formula": "T = (100 × I) ÷ (P × R)"
+ },
+ {
+  "id": "BUA305-F039",
+  "course": "BUA305",
+  "topic": "14–15. Compound Interest",
+  "name": "Future value",
+  "formula": "FV = P(1 + r)ⁿ"
+ },
+ {
+  "id": "BUA305-F040",
+  "course": "BUA305",
+  "topic": "14–15. Compound Interest",
+  "name": "Compound interest",
+  "formula": "CI = FV − P"
+ },
+ {
+  "id": "BUA305-F041",
+  "course": "BUA305",
+  "topic": "14–15. Compound Interest",
+  "name": "m times a year",
+  "formula": "A = P(1 + r/m)^(n × m)"
+ },
+ {
+  "id": "BUA305-F042",
+  "course": "BUA305",
+  "topic": "14–15. Compound Interest",
+  "name": "Continuous compounding",
+  "formula": "FV = Pe^(rn)"
+ },
+ {
+  "id": "BUA305-F043",
+  "course": "BUA305",
+  "topic": "14–15. Compound Interest",
+  "name": "Effective annual rate",
+  "formula": "EAR = (1 + r/m)^m − 1; continuous: e^r − 1"
+ },
+ {
+  "id": "BUA305-F044",
+  "course": "BUA305",
+  "topic": "16. Present Value, Rate and Time",
+  "name": "Present value",
+  "formula": "PV = FV ÷ (1 + r)ⁿ"
+ },
+ {
+  "id": "BUA305-F045",
+  "course": "BUA305",
+  "topic": "16. Present Value, Rate and Time",
+  "name": "PV, m times a year",
+  "formula": "PV = FV ÷ (1 + r/m)^(nm)"
+ },
+ {
+  "id": "BUA305-F046",
+  "course": "BUA305",
+  "topic": "16. Present Value, Rate and Time",
+  "name": "PV, continuous",
+  "formula": "PV = FV × e^(−rn)"
+ },
+ {
+  "id": "BUA305-F047",
+  "course": "BUA305",
+  "topic": "16. Present Value, Rate and Time",
+  "name": "Rate",
+  "formula": "r = (FV ÷ P)^(1/n) − 1"
+ },
+ {
+  "id": "BUA305-F048",
+  "course": "BUA305",
+  "topic": "16. Present Value, Rate and Time",
+  "name": "Time",
+  "formula": "n = log(FV ÷ P) ÷ log(1 + r)"
+ },
+ {
+  "id": "BUA305-F049",
+  "course": "BUA305",
+  "topic": "17. Annuities and Perpetuities",
+  "name": "FV of an ordinary annuity",
+  "formula": "A × [(1 + r)ⁿ − 1] ÷ r"
+ },
+ {
+  "id": "BUA305-F050",
+  "course": "BUA305",
+  "topic": "17. Annuities and Perpetuities",
+  "name": "PV of an ordinary annuity",
+  "formula": "A × [1 − (1 + r)⁻ⁿ] ÷ r"
+ },
+ {
+  "id": "BUA305-F051",
+  "course": "BUA305",
+  "topic": "17. Annuities and Perpetuities",
+  "name": "Annuity due",
+  "formula": "Ordinary annuity value × (1 + r)"
+ },
+ {
+  "id": "BUA305-F052",
+  "course": "BUA305",
+  "topic": "17. Annuities and Perpetuities",
+  "name": "PV of a perpetuity",
+  "formula": "A ÷ r"
+ },
+ {
+  "id": "BUA305-F053",
+  "course": "BUA305",
+  "topic": "17. Annuities and Perpetuities",
+  "name": "Perpetuity starting now",
+  "formula": "A + A ÷ r"
+ },
+ {
+  "id": "BUA305-F054",
+  "course": "BUA305",
+  "topic": "18. Sinking Funds and Amortisation",
+  "name": "Sinking fund payment",
+  "formula": "A = FV × r ÷ [(1 + r)ⁿ − 1]"
+ },
+ {
+  "id": "BUA305-F055",
+  "course": "BUA305",
+  "topic": "18. Sinking Funds and Amortisation",
+  "name": "Loan instalment",
+  "formula": "A = Loan × r ÷ [1 − (1 + r)⁻ⁿ]"
+ },
+ {
+  "id": "BUA305-F056",
+  "course": "BUA305",
+  "topic": "18. Sinking Funds and Amortisation",
+  "name": "Interest in a year",
+  "formula": "Balance at start × r"
+ },
+ {
+  "id": "BUA305-F057",
+  "course": "BUA305",
+  "topic": "18. Sinking Funds and Amortisation",
+  "name": "Principal repaid",
+  "formula": "Instalment − Interest"
+ },
+ {
+  "id": "BUA305-F058",
+  "course": "BUA305",
+  "topic": "19. Capital Budgeting",
+  "name": "Discount factor",
+  "formula": "(1 + r)⁻ᵗ = 1 ÷ (1 + r)ᵗ"
+ },
+ {
+  "id": "BUA305-F059",
+  "course": "BUA305",
+  "topic": "19. Capital Budgeting",
+  "name": "Net present value",
+  "formula": "NPV = Σ [Aₜ ÷ (1 + r)ᵗ] − C₀"
+ },
+ {
+  "id": "BUA305-F060",
+  "course": "BUA305",
+  "topic": "19. Capital Budgeting",
+  "name": "NPV, equal inflows",
+  "formula": "NPV = A × [1 − (1 + r)⁻ⁿ] ÷ r − C₀"
+ },
+ {
+  "id": "BUA305-F061",
+  "course": "BUA305",
+  "topic": "19. Capital Budgeting",
+  "name": "Profitability index",
+  "formula": "PI = PV of inflows ÷ C₀ (accept if ≥ 1)"
+ },
+ {
+  "id": "BUA305-F062",
+  "course": "BUA305",
+  "topic": "19. Capital Budgeting",
+  "name": "Internal rate of return",
+  "formula": "IRR = L + [NPV_L ÷ (NPV_L − NPV_H)] × (H − L)"
+ },
+ {
+  "id": "BUA305-F063",
+  "course": "BUA305",
+  "topic": "19. Capital Budgeting",
+  "name": "Payback, equal inflows",
+  "formula": "Outlay ÷ Annual inflow"
+ },
+ {
+  "id": "BUA305-F064",
+  "course": "BUA305",
+  "topic": "19. Capital Budgeting",
+  "name": "Payback, uneven inflows",
+  "formula": "Years before recovery + Remaining ÷ Next year's inflow"
+ },
+ {
+  "id": "BUA305-F065",
+  "course": "BUA305",
+  "topic": "19. Capital Budgeting",
+  "name": "Accounting rate of return",
+  "formula": "ARR = Average annual profit ÷ Average investment × 100; Average investment = (Outlay + Scrap) ÷ 2"
+ }
+]

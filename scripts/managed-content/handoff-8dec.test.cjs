@@ -57,7 +57,7 @@ test('every Finance question retains its identity and payload without additions'
     const bank = layers.later.find(p => p.code === spec.code && p.handoff8Dec)
     assert.equal(bank.changed, 0)
     assert.equal(bank.add.length, 0)
-    assert.deepEqual(bank.sections, readGuide(spec.code, 'current').topics.map(t => t.title))
+    assert.deepEqual(bank.sections, readGuide(spec.code, '2026-12-19').topics.map(t => t.title))
   }
   for (const copy of COPIES) {
     const own = layers.later.filter(p => p.code === copy.code).at(-1)
@@ -78,7 +78,7 @@ test('only the requested guides change, all theory remains identical, and the ne
   for (const layer of plan.layers) {
     const spec = COURSES.find(s => s.code === layer.code) ?? COURSES.find(s => s.code === COPIES.find(c => c.code === layer.code)?.copyOf)
     const course = after.courses.find(c => c.courseId === layer.courseId)
-    const topics = readGuide(spec.code, 'current').topics
+    const topics = readGuide(spec.code, '2026-12-19').topics
     assert.equal(course.kinds.note.length, spec.topics)
     for (const topic of topics) assert.deepEqual(course.kinds.note.find(n => n.payload.number === topic.number).payload,
       guideTopicPayload(topic, null, [{ topic: topic.title, named: false }]))

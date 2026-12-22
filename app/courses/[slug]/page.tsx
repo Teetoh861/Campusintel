@@ -220,6 +220,7 @@ function CourseStudyHub({ result, pass, passHours, topics, progressLine, continu
       {content.state === 'no-published-learning' && <Notice tone="info" title={STUDY_COPY.notYetAvailable}
         action={<RequestMaterialLink href={materialsHref} />} />}
       {sections.includes('notes') && learning && <NotesCard notes={learning.notes} href={`${route.href}/notes`}
+        formulas={learning.overview?.formulaSheet?.length ?? 0} formulasHref={`${route.href}/formulas`}
         number={number('notes')} />}
       {sections.includes('cbtPractice') && practice && <PracticeCard practice={practice} topics={topics}
         topicsHref={`${route.href}/practice`} progress={progress} number={number('cbtPractice')} />}

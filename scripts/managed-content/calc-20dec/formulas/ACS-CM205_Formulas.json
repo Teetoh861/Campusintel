@@ -1,0 +1,436 @@
+[
+ {
+  "id": "ACS-CM205-F001",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "2. Interest, Discount and Equivalent Rates",
+  "name": "Simple interest",
+  "formula": "Accumulation = P(1 + in)"
+ },
+ {
+  "id": "ACS-CM205-F002",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "2. Interest, Discount and Equivalent Rates",
+  "name": "Compound interest",
+  "formula": "Accumulation = P(1 + i)ⁿ"
+ },
+ {
+  "id": "ACS-CM205-F003",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "2. Interest, Discount and Equivalent Rates",
+  "name": "Present value",
+  "formula": "PV = X vⁿ, v = 1/(1 + i)"
+ },
+ {
+  "id": "ACS-CM205-F004",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "2. Interest, Discount and Equivalent Rates",
+  "name": "Rate of discount",
+  "formula": "d = i/(1 + i) = 1 − v = iv"
+ },
+ {
+  "id": "ACS-CM205-F005",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "2. Interest, Discount and Equivalent Rates",
+  "name": "Nominal interest",
+  "formula": "1 + i = (1 + i⁽ᵐ⁾/m)ᵐ; i⁽ᵐ⁾ = m[(1 + i)^(1/m) − 1]"
+ },
+ {
+  "id": "ACS-CM205-F006",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "2. Interest, Discount and Equivalent Rates",
+  "name": "Nominal discount",
+  "formula": "1 − d = (1 − d⁽ᵐ⁾/m)ᵐ; d⁽ᵐ⁾ = m[1 − (1 + i)^(−1/m)]"
+ },
+ {
+  "id": "ACS-CM205-F007",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "2. Interest, Discount and Equivalent Rates",
+  "name": "Force of interest",
+  "formula": "δ = ln(1 + i); 1 + i = e^δ; accumulation e^(δn)"
+ },
+ {
+  "id": "ACS-CM205-F008",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "2. Interest, Discount and Equivalent Rates",
+  "name": "Real rate",
+  "formula": "1 + real = (1 + nominal) ÷ (1 + inflation)"
+ },
+ {
+  "id": "ACS-CM205-F009",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "3. Cash-flow Analysis and Annuities",
+  "name": "NPV",
+  "formula": "NPV = Σ CFₜ vᵗ (outlays negative); IRR solves NPV = 0"
+ },
+ {
+  "id": "ACS-CM205-F010",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "3. Cash-flow Analysis and Annuities",
+  "name": "Annuity in arrears",
+  "formula": "aₙ⌉ = (1 − vⁿ)/i"
+ },
+ {
+  "id": "ACS-CM205-F011",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "3. Cash-flow Analysis and Annuities",
+  "name": "Accumulated annuity",
+  "formula": "sₙ⌉ = [(1 + i)ⁿ − 1]/i"
+ },
+ {
+  "id": "ACS-CM205-F012",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "3. Cash-flow Analysis and Annuities",
+  "name": "Annuity in advance",
+  "formula": "äₙ⌉ = (1 + i)aₙ⌉ = (1 − vⁿ)/d"
+ },
+ {
+  "id": "ACS-CM205-F013",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "3. Cash-flow Analysis and Annuities",
+  "name": "Perpetuities",
+  "formula": "a∞ = 1/i; ä∞ = 1/d"
+ },
+ {
+  "id": "ACS-CM205-F014",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "3. Cash-flow Analysis and Annuities",
+  "name": "Deferred annuity",
+  "formula": "m∣aₙ⌉ = vᵐ aₙ⌉ = aₘ₊ₙ⌉ − aₘ⌉"
+ },
+ {
+  "id": "ACS-CM205-F015",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "3. Cash-flow Analysis and Annuities",
+  "name": "m-thly annuity",
+  "formula": "aₙ⌉⁽ᵐ⁾ = (1 − vⁿ)/i⁽ᵐ⁾"
+ },
+ {
+  "id": "ACS-CM205-F016",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "3. Cash-flow Analysis and Annuities",
+  "name": "Continuous annuity",
+  "formula": "āₙ⌉ = (1 − vⁿ)/δ"
+ },
+ {
+  "id": "ACS-CM205-F017",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "3. Cash-flow Analysis and Annuities",
+  "name": "Loan payment",
+  "formula": "X = L ÷ aₙ⌉"
+ },
+ {
+  "id": "ACS-CM205-F018",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "3. Cash-flow Analysis and Annuities",
+  "name": "Loan schedule",
+  "formula": "Interest = i × balance; capital = X − interest; capital in year t = X vⁿ⁻ᵗ⁺¹"
+ },
+ {
+  "id": "ACS-CM205-F019",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "3. Cash-flow Analysis and Annuities",
+  "name": "Outstanding loan (prospective)",
+  "formula": "X × aₙ₋ₜ⌉"
+ },
+ {
+  "id": "ACS-CM205-F020",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "4. Actuarial Liabilities and Assets",
+  "name": "Fixed liability",
+  "formula": "PV = Σ CFₜ vᵗ"
+ },
+ {
+  "id": "ACS-CM205-F021",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "4. Actuarial Liabilities and Assets",
+  "name": "Contingent liability",
+  "formula": "EPV = probability × amount × vᵗ"
+ },
+ {
+  "id": "ACS-CM205-F022",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "4. Actuarial Liabilities and Assets",
+  "name": "Funding ratio",
+  "formula": "Assets ÷ PV of liabilities"
+ },
+ {
+  "id": "ACS-CM205-F023",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "5. Insurance as a Derivative",
+  "name": "Call payoff",
+  "formula": "(S_T − K)⁺ = max(S_T − K, 0)"
+ },
+ {
+  "id": "ACS-CM205-F024",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "5. Insurance as a Derivative",
+  "name": "Put payoff",
+  "formula": "(K − S_T)⁺ = max(K − S_T, 0)"
+ },
+ {
+  "id": "ACS-CM205-F025",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "5. Insurance as a Derivative",
+  "name": "Deductible and limit",
+  "formula": "Payment = (L − d)⁺ − (L − u)⁺"
+ },
+ {
+  "id": "ACS-CM205-F026",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "5. Insurance as a Derivative",
+  "name": "Guarantee",
+  "formula": "Guarantee pays (G − F)⁺; policyholder receives max(F, G)"
+ },
+ {
+  "id": "ACS-CM205-F027",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "6. Stochastic Calculus",
+  "name": "Brownian motion",
+  "formula": "W(t) ~ N(0, t); W(t) − W(s) ~ N(0, t − s); Cov[W(s), W(t)] = min(s, t)"
+ },
+ {
+  "id": "ACS-CM205-F028",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "6. Stochastic Calculus",
+  "name": "Geometric Brownian motion",
+  "formula": "S(t) = S(0) exp[(μ − ½σ²)t + σW(t)]"
+ },
+ {
+  "id": "ACS-CM205-F029",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "6. Stochastic Calculus",
+  "name": "GBM mean and median",
+  "formula": "E[S(t)] = S(0)e^(μt); median S(0)e^((μ − ½σ²)t)"
+ },
+ {
+  "id": "ACS-CM205-F030",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "6. Stochastic Calculus",
+  "name": "Itô's lemma",
+  "formula": "df = (∂f/∂t + a ∂f/∂x + ½b² ∂²f/∂x²) dt + b ∂f/∂x dW"
+ },
+ {
+  "id": "ACS-CM205-F031",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "6. Stochastic Calculus",
+  "name": "Market price of risk",
+  "formula": "θ = (μ − r)/σ; drift under Q = r"
+ },
+ {
+  "id": "ACS-CM205-F032",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "7. The Black-Scholes Model",
+  "name": "d₁ and d₂",
+  "formula": "d₁ = [ln(S/K) + (r + ½σ²)T] ÷ σ√T; d₂ = d₁ − σ√T"
+ },
+ {
+  "id": "ACS-CM205-F033",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "7. The Black-Scholes Model",
+  "name": "Call price",
+  "formula": "C = S N(d₁) − K e^(−rT) N(d₂)"
+ },
+ {
+  "id": "ACS-CM205-F034",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "7. The Black-Scholes Model",
+  "name": "Put price",
+  "formula": "P = K e^(−rT) N(−d₂) − S N(−d₁)"
+ },
+ {
+  "id": "ACS-CM205-F035",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "7. The Black-Scholes Model",
+  "name": "Put-call parity",
+  "formula": "C − P = S − K e^(−rT)"
+ },
+ {
+  "id": "ACS-CM205-F036",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "8. Risks and Diversification",
+  "name": "Pooling",
+  "formula": "SD(average of n independent) = σ/√n"
+ },
+ {
+  "id": "ACS-CM205-F037",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "8. Risks and Diversification",
+  "name": "Two-asset portfolio",
+  "formula": "σ_p² = w₁²σ₁² + w₂²σ₂² + 2w₁w₂ρσ₁σ₂"
+ },
+ {
+  "id": "ACS-CM205-F038",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "8. Risks and Diversification",
+  "name": "Equal-weight portfolio",
+  "formula": "σ_p² = σ²/n + (1 − 1/n)ρσ² → ρσ² as n → ∞"
+ },
+ {
+  "id": "ACS-CM205-F039",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "9. Bonds and Interest Rates",
+  "name": "Zero-coupon bond",
+  "formula": "P = R vⁿ"
+ },
+ {
+  "id": "ACS-CM205-F040",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "9. Bonds and Interest Rates",
+  "name": "Coupon bond",
+  "formula": "P = D aₙ⌉ + R vⁿ"
+ },
+ {
+  "id": "ACS-CM205-F041",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "9. Bonds and Interest Rates",
+  "name": "Spot-rate pricing",
+  "formula": "P = Σ CFₜ (1 + sₜ)⁻ᵗ"
+ },
+ {
+  "id": "ACS-CM205-F042",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "9. Bonds and Interest Rates",
+  "name": "Forward rate",
+  "formula": "1 + f(t, t + 1) = (1 + sₜ₊₁)^(t+1) ÷ (1 + sₜ)ᵗ"
+ },
+ {
+  "id": "ACS-CM205-F043",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "10. Stocks and Derivatives",
+  "name": "Dividend growth model",
+  "formula": "P₀ = D₁ ÷ (k − g)"
+ },
+ {
+  "id": "ACS-CM205-F044",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "10. Stocks and Derivatives",
+  "name": "Forward price",
+  "formula": "F = S₀e^(rT) (continuous) or S₀(1 + i)ᵀ"
+ },
+ {
+  "id": "ACS-CM205-F045",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "10. Stocks and Derivatives",
+  "name": "Option profit",
+  "formula": "Profit = payoff − premium"
+ },
+ {
+  "id": "ACS-CM205-F046",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "10. Stocks and Derivatives",
+  "name": "Swap net payment",
+  "formula": "(floating − fixed) × notional"
+ },
+ {
+  "id": "ACS-CM205-F047",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "11. Arbitrage",
+  "name": "Fair forward",
+  "formula": "F = S₀(1 + i)ᵀ; above it: cash-and-carry; below: reverse cash-and-carry"
+ },
+ {
+  "id": "ACS-CM205-F048",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "11. Arbitrage",
+  "name": "Put-call parity arbitrage",
+  "formula": "If C − P > S − Ke^(−rT): sell call, buy put, buy share, borrow"
+ },
+ {
+  "id": "ACS-CM205-F049",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "11. Arbitrage",
+  "name": "Bond arbitrage",
+  "formula": "Fair price = Σ CFₜ P(0, t)"
+ },
+ {
+  "id": "ACS-CM205-F050",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "12. Hedging Interest Rate Risk",
+  "name": "Matching cost",
+  "formula": "Σ Lₜ P(0, t)"
+ },
+ {
+  "id": "ACS-CM205-F051",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "12. Hedging Interest Rate Risk",
+  "name": "Macaulay duration",
+  "formula": "D = Σ t CFₜ vᵗ ÷ Σ CFₜ vᵗ"
+ },
+ {
+  "id": "ACS-CM205-F052",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "12. Hedging Interest Rate Risk",
+  "name": "Modified duration",
+  "formula": "D_mod = D ÷ (1 + i)"
+ },
+ {
+  "id": "ACS-CM205-F053",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "12. Hedging Interest Rate Risk",
+  "name": "Convexity",
+  "formula": "C = Σ t(t + 1) CFₜ vᵗ⁺² ÷ P"
+ },
+ {
+  "id": "ACS-CM205-F054",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "12. Hedging Interest Rate Risk",
+  "name": "Price change",
+  "formula": "ΔP/P ≈ −D_mod Δi + ½C(Δi)²"
+ },
+ {
+  "id": "ACS-CM205-F055",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "12. Hedging Interest Rate Risk",
+  "name": "Redington",
+  "formula": "PV assets = PV liabilities; equal durations; asset convexity > liability convexity"
+ },
+ {
+  "id": "ACS-CM205-F056",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "13. Equity Risk Management",
+  "name": "Delta",
+  "formula": "Call Δ = N(d₁); put Δ = N(d₁) − 1"
+ },
+ {
+  "id": "ACS-CM205-F057",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "13. Equity Risk Management",
+  "name": "Delta hedge",
+  "formula": "Shares = number of options × Δ; loan = share cost − premium"
+ },
+ {
+  "id": "ACS-CM205-F058",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "13. Equity Risk Management",
+  "name": "Gamma",
+  "formula": "Γ = φ(d₁) ÷ (Sσ√T)"
+ },
+ {
+  "id": "ACS-CM205-F059",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "14. Markets, Positions and Frictions",
+  "name": "Short sale profit",
+  "formula": "(sale price − buy-back price − dividends) × shares"
+ },
+ {
+  "id": "ACS-CM205-F060",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "14. Markets, Positions and Frictions",
+  "name": "Margin",
+  "formula": "(value − loan) ÷ value; margin-call price P solves (nP − loan) ÷ nP = maintenance margin"
+ },
+ {
+  "id": "ACS-CM205-F061",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "14. Markets, Positions and Frictions",
+  "name": "Spread cost",
+  "formula": "(ask − bid) × shares"
+ },
+ {
+  "id": "ACS-CM205-F062",
+  "course": "ACS-CM205 Introductory Actuarial Finance",
+  "topic": "14. Markets, Positions and Frictions",
+  "name": "Forward bounds with frictions",
+  "formula": "S_bid(1 + i_l)ᵀ ≤ F ≤ S_ask(1 + i_b)ᵀ"
+ }
+]

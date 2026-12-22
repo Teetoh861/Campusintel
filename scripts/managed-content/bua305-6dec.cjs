@@ -73,7 +73,7 @@ function correctionPlan(layers, before) {
     itemId: item.itemId, sourceKey: item.sourceKey, parentItemId: item.parentItemId, position: item.kind === 'note' ? item.payload.number : null,
     createdBy, base: item.revision, before: item.payload, md5: jsonbMd5(item.payload), after, beforeParent: parentRevision, parentRevision })
   // The guide: every topic as her current files have it.
-  const { topics } = readGuide(CODE, 'current')
+  const { topics } = readGuide(CODE, '2026-12-19')
   assert.equal(topics.length, course.kinds.note.length, `${CODE}: a note for every topic`)
   const notes = topics.map(topic => {
     const note = course.kinds.note.find(n => n.sourceKey === `guide-topic:${topic.number}`)

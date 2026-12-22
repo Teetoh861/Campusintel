@@ -1,0 +1,1094 @@
+[
+ {
+  "id": "BUA305-C001",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "A firm has cash ₦80m, stock ₦140m, debtors ₦110m and creditors ₦95m. What is its working capital?",
+  "options": {
+   "A": "₦235m",
+   "B": "₦140m",
+   "C": "₦330m",
+   "D": "₦425m"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦235m.\nFormula: WC = (Cash + Stock + Debtors) − Creditors\nStep 1: Current assets = 80 + 140 + 110 = ₦330m.\nStep 2: WC = 330 − 95 = ₦235m.\nWatch out: ₦330m forgets to deduct creditors; ₦425m adds them."
+ },
+ {
+  "id": "BUA305-C002",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "Cash ₦60m, stock ₦90m, debtors ₦75m, creditors ₦70m, accrued expenses ₦25m. What is net working capital?",
+  "options": {
+   "A": "₦155m",
+   "B": "₦130m",
+   "C": "₦225m",
+   "D": "₦105m"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. ₦130m.\nFormula: Net WC = Current assets − Current liabilities\nStep 1: CA = 60 + 90 + 75 = ₦225m.\nStep 2: CL = 70 + 25 = ₦95m.\nStep 3: WC = 225 − 95 = ₦130m.\nWatch out: ₦155m leaves out accrued expenses, which are a current liability."
+ },
+ {
+  "id": "BUA305-C003",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "A company's gross working capital is ₦520m and its current liabilities are ₦310m. What is its net working capital?",
+  "options": {
+   "A": "₦520m",
+   "B": "₦830m",
+   "C": "₦210m",
+   "D": "₦310m"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. ₦210m.\nFormula: Net WC = Gross WC (total current assets) − Current liabilities\nStep 1: Gross WC = total current assets = ₦520m.\nStep 2: Net WC = 520 − 310 = ₦210m."
+ },
+ {
+  "id": "BUA305-C004",
+  "topic": "4. Working Capital: Meaning, Components and Determinants",
+  "question": "Current assets are ₦180m and net working capital is −₦20m. What are current liabilities?",
+  "options": {
+   "A": "₦180m",
+   "B": "₦160m",
+   "C": "₦20m",
+   "D": "₦200m"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. ₦200m.\nFormula: Net WC = CA − CL, so CL = CA − Net WC\nStep 1: CL = 180 − (−20) = 180 + 20 = ₦200m.\nStep 2: CL > CA, a sign of overtrading."
+ },
+ {
+  "id": "BUA305-C005",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "Stock days are 50, debtor days 40 and creditor days 35. What is the cash conversion cycle?",
+  "options": {
+   "A": "55 days",
+   "B": "25 days",
+   "C": "45 days",
+   "D": "125 days"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. 55 days.\nFormula: CCC = Stock days + Debtor days − Creditor days\nStep 1: CCC = 50 + 40 − 35 = 55 days.\nWatch out: Adding creditor days (125 days) is the classic error."
+ },
+ {
+  "id": "BUA305-C006",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "Average stock is ₦60m and cost of sales is ₦438m. How many days is stock held? (365-day year)",
+  "options": {
+   "A": "73 days",
+   "B": "50 days",
+   "C": "7.3 days",
+   "D": "60 days"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. 50 days.\nFormula: Stock days = (Stock ÷ Cost of sales) × 365\nStep 1: 60 ÷ 438 = 0.13699.\nStep 2: 0.13699 × 365 = 50 days."
+ },
+ {
+  "id": "BUA305-C007",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "Debtors are ₦45m and credit sales are ₦547.5m. What are debtor days? (365-day year)",
+  "options": {
+   "A": "45 days",
+   "B": "12 days",
+   "C": "30 days",
+   "D": "36 days"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. 30 days.\nFormula: Debtor days = (Debtors ÷ Credit sales) × 365\nStep 1: 45 ÷ 547.5 = 0.08219.\nStep 2: 0.08219 × 365 = 30 days."
+ },
+ {
+  "id": "BUA305-C008",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "Stock ₦72m, cost of sales ₦657m; debtors ₦48m, credit sales ₦730m; creditors ₦36m, credit purchases ₦547.5m. What is the cash conversion cycle?",
+  "options": {
+   "A": "64 days",
+   "B": "88 days",
+   "C": "24 days",
+   "D": "40 days"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. 40 days.\nFormula: CCC = Stock days + Debtor days − Creditor days\nStep 1: Stock days = 72 ÷ 657 × 365 = 40 days.\nStep 2: Debtor days = 48 ÷ 730 × 365 = 24 days.\nStep 3: Creditor days = 36 ÷ 547.5 × 365 = 24 days.\nStep 4: CCC = 40 + 24 − 24 = 40 days."
+ },
+ {
+  "id": "BUA305-C009",
+  "topic": "5. The Working Capital Cycle and the Cash Conversion Cycle",
+  "question": "Raw material days 30, WIP days 12, finished goods days 25, debtor days 40, creditor days 45. What is the working capital cycle?",
+  "options": {
+   "A": "62 days",
+   "B": "67 days",
+   "C": "107 days",
+   "D": "152 days"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. 62 days.\nFormula: WCC = RM days + WIP days + FG days + Debtor days − Creditor days\nStep 1: 30 + 12 + 25 + 40 = 107 days.\nStep 2: 107 − 45 = 62 days.\nWatch out: 107 days forgets to deduct creditor days."
+ },
+ {
+  "id": "BUA305-C010",
+  "topic": "6. Working Capital Ratios",
+  "question": "Current assets ₦600m (stock ₦240m, cash ₦90m); current liabilities ₦300m. What is the quick (acid-test) ratio?",
+  "options": {
+   "A": "2.0 : 1",
+   "B": "1.2 : 1",
+   "C": "0.3 : 1",
+   "D": "0.8 : 1"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. 1.2 : 1.\nFormula: Quick ratio = (Current assets − Stock) ÷ Current liabilities\nStep 1: CA − Stock = 600 − 240 = ₦360m.\nStep 2: 360 ÷ 300 = 1.2 : 1.\nWatch out: 2.0 : 1 is the current ratio; 0.3 : 1 is the cash ratio."
+ },
+ {
+  "id": "BUA305-C011",
+  "topic": "6. Working Capital Ratios",
+  "question": "Using the same figures (CA ₦600m including cash ₦90m; CL ₦300m), what is the cash ratio?",
+  "options": {
+   "A": "0.15 : 1",
+   "B": "1.2 : 1",
+   "C": "0.3 : 1",
+   "D": "2.0 : 1"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. 0.3 : 1.\nFormula: Cash ratio = (Cash + Cash equivalents) ÷ Current liabilities\nStep 1: 90 ÷ 300 = 0.3 : 1."
+ },
+ {
+  "id": "BUA305-C012",
+  "topic": "6. Working Capital Ratios",
+  "question": "Net sales are ₦2,400m and average working capital is ₦600m. What is the working capital turnover?",
+  "options": {
+   "A": "1 time",
+   "B": "0.25 times",
+   "C": "6 times",
+   "D": "4 times"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. 4 times.\nFormula: WC turnover = Net sales ÷ Average working capital\nStep 1: 2,400 ÷ 600 = 4 times.\nWatch out: Always put sales on top; NWC ÷ (CA − CL) is always 1."
+ },
+ {
+  "id": "BUA305-C013",
+  "topic": "6. Working Capital Ratios",
+  "question": "The current ratio is 2.5 : 1 and net working capital is ₦60,000. What are current assets?",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦60,000",
+   "C": "₦40,000",
+   "D": "₦150,000"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦100,000.\nFormula: CA = k × CL; NWC = CA − CL = (k − 1) × CL\nStep 1: NWC = (2.5 − 1) × CL = 1.5 × CL = 60,000.\nStep 2: CL = 60,000 ÷ 1.5 = ₦40,000.\nStep 3: CA = 2.5 × 40,000 = ₦100,000."
+ },
+ {
+  "id": "BUA305-C014",
+  "topic": "6. Working Capital Ratios",
+  "question": "Cost of sales is ₦730m and average inventory ₦146m. What are the inventory turnover and inventory days?",
+  "options": {
+   "A": "5 times; 60 days",
+   "B": "5 times; 73 days",
+   "C": "4 times; 91 days",
+   "D": "0.2 times; 1,825 days"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. 5 times; 73 days.\nFormula: Inventory turnover = Cost of sales ÷ Average inventory; Days = 365 ÷ Turnover\nStep 1: Turnover = 730 ÷ 146 = 5 times.\nStep 2: Days = 365 ÷ 5 = 73 days."
+ },
+ {
+  "id": "BUA305-C015",
+  "topic": "6. Working Capital Ratios",
+  "question": "Operating cash flow is ₦45m on net sales of ₦300m. What is the cash flow margin?",
+  "options": {
+   "A": "45%",
+   "B": "6.67%",
+   "C": "15%",
+   "D": "30%"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. 15%.\nFormula: Cash flow margin = Operating cash flow ÷ Net sales × 100\nStep 1: 45 ÷ 300 = 0.15 = 15%."
+ },
+ {
+  "id": "BUA305-C016",
+  "topic": "8. Cash Management",
+  "question": "Sales: March ₦100,000, April ₦120,000, May ₦150,000. Customers pay 50% in the month of sale, 30% the next month and 20% the month after. What are May's collections?",
+  "options": {
+   "A": "₦150,000",
+   "B": "₦126,000",
+   "C": "₦120,000",
+   "D": "₦131,000"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. ₦131,000.\nFormula: Collections = Σ (each month's sales × share collected this month)\nStep 1: 20% × March 100,000 = ₦20,000.\nStep 2: 30% × April 120,000 = ₦36,000.\nStep 3: 50% × May 150,000 = ₦75,000.\nStep 4: Total = 20,000 + 36,000 + 75,000 = ₦131,000."
+ },
+ {
+  "id": "BUA305-C017",
+  "topic": "8. Cash Management",
+  "question": "A firm sells ₦6m of goods in March: 50% cash, 30% collected a month after and the balance the month after that. How much of March's sales is collected in May?",
+  "options": {
+   "A": "₦1.2m",
+   "B": "₦6.0m",
+   "C": "₦1.8m",
+   "D": "₦3.0m"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦1.2m.\nFormula: May collection = share collected two months after sale × March sales\nStep 1: Balance = 100% − 50% − 30% = 20%, collected in May.\nStep 2: 20% × ₦6m = ₦1.2m.\nWatch out: ₦1.8m is the April (30%) collection."
+ },
+ {
+  "id": "BUA305-C018",
+  "topic": "8. Cash Management",
+  "question": "Purchases: April ₦80,000, May ₦90,000. The firm pays 75% in the month of purchase and 25% the next month. What are May's payments?",
+  "options": {
+   "A": "₦90,000",
+   "B": "₦87,500",
+   "C": "₦80,000",
+   "D": "₦67,500"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. ₦87,500.\nFormula: Payments = Σ (each month's purchases × share paid this month)\nStep 1: 25% × April 80,000 = ₦20,000.\nStep 2: 75% × May 90,000 = ₦67,500.\nStep 3: Total = 20,000 + 67,500 = ₦87,500."
+ },
+ {
+  "id": "BUA305-C019",
+  "topic": "8. Cash Management",
+  "question": "Annual cash need is ₦16,000,000, each transfer costs ₦800 and the interest rate is 8%. Using the Baumol model, what is the optimal cash transfer?",
+  "options": {
+   "A": "₦800,000",
+   "B": "₦282,843",
+   "C": "₦565,685",
+   "D": "₦400,000"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. ₦565,685.\nFormula: C* = √(2TF ÷ i)\nStep 1: 2 × 16,000,000 × 800 = 25,600,000,000.\nStep 2: ÷ 0.08 = 320,000,000,000.\nStep 3: √320,000,000,000 = ₦565,685."
+ },
+ {
+  "id": "BUA305-C020",
+  "topic": "8. Cash Management",
+  "question": "With an annual cash need of ₦12,000,000 and an optimal transfer of ₦400,000, how many transfers are made and what is the average cash balance?",
+  "options": {
+   "A": "3 transfers; ₦200,000",
+   "B": "30 transfers; ₦400,000",
+   "C": "15 transfers; ₦200,000",
+   "D": "30 transfers; ₦200,000"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. 30 transfers; ₦200,000.\nFormula: Transfers = T ÷ C*; Average cash = C* ÷ 2\nStep 1: Transfers = 12,000,000 ÷ 400,000 = 30.\nStep 2: Average balance = 400,000 ÷ 2 = ₦200,000."
+ },
+ {
+  "id": "BUA305-C021",
+  "topic": "8. Cash Management",
+  "question": "Miller–Orr: lower limit ₦10,000, spread ₦45,000. What are the return point and the upper limit?",
+  "options": {
+   "A": "₦25,000 and ₦55,000",
+   "B": "₦25,000 and ₦45,000",
+   "C": "₦32,500 and ₦55,000",
+   "D": "₦15,000 and ₦45,000"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦25,000 and ₦55,000.\nFormula: Return point = Lower limit + Spread ÷ 3; Upper limit = Lower limit + Spread\nStep 1: Return point = 10,000 + 45,000 ÷ 3 = 10,000 + 15,000 = ₦25,000.\nStep 2: Upper limit = 10,000 + 45,000 = ₦55,000."
+ },
+ {
+  "id": "BUA305-C022",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Annual demand is 18,000 units, ordering cost ₦250 per order and holding cost ₦10 per unit a year. What is the EOQ?",
+  "options": {
+   "A": "900 units",
+   "B": "949 units",
+   "C": "1,342 units",
+   "D": "300 units"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. 949 units.\nFormula: EOQ = √(2DO ÷ H)\nStep 1: 2 × 18,000 × 250 = 9,000,000.\nStep 2: ÷ 10 = 900,000.\nStep 3: √900,000 = 948.7 ≈ 949 units."
+ },
+ {
+  "id": "BUA305-C023",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Demand 8,000 units a year; ordering cost ₦50; purchase price ₦20; holding cost 10% of price. What is the EOQ?",
+  "options": {
+   "A": "894 units",
+   "B": "400 units",
+   "C": "632 units",
+   "D": "200 units"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. 632 units.\nFormula: EOQ = √(2DO ÷ H), with H = % × price\nStep 1: H = 10% × ₦20 = ₦2 per unit per year.\nStep 2: 2 × 8,000 × 50 = 800,000.\nStep 3: 800,000 ÷ 2 = 400,000.\nStep 4: √400,000 = 632.5 ≈ 632 units.\nWatch out: Using ₦20 as H gives 200 units: H must be 10% of the price."
+ },
+ {
+  "id": "BUA305-C024",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "D = 36,000 units, O = ₦200, H = ₦4. Find the EOQ and the number of orders a year.",
+  "options": {
+   "A": "3,600 units; 10 orders",
+   "B": "1,897 units; 38 orders",
+   "C": "1,342 units; 27 orders",
+   "D": "1,897 units; 19 orders"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. 1,897 units; 19 orders.\nFormula: EOQ = √(2DO ÷ H); Orders = D ÷ EOQ\nStep 1: 2 × 36,000 × 200 = 14,400,000.\nStep 2: ÷ 4 = 3,600,000; √3,600,000 = 1,897 units.\nStep 3: Orders = 36,000 ÷ 1,897 = 18.98 ≈ 19 a year."
+ },
+ {
+  "id": "BUA305-C025",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "D = 50,000 units, O = ₦100, H = ₦10, price ₦8. At the EOQ of 1,000 units, what is the total inventory (material) cost a year?",
+  "options": {
+   "A": "₦410,000",
+   "B": "₦405,000",
+   "C": "₦420,000",
+   "D": "₦400,000"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦410,000.\nFormula: Total cost = Price × D + (D ÷ Q) × O + (Q ÷ 2) × H\nStep 1: Purchase cost = 8 × 50,000 = ₦400,000.\nStep 2: Ordering cost = (50,000 ÷ 1,000) × 100 = ₦5,000.\nStep 3: Holding cost = (1,000 ÷ 2) × 10 = ₦5,000.\nStep 4: Total = 400,000 + 5,000 + 5,000 = ₦410,000."
+ },
+ {
+  "id": "BUA305-C026",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "Warehousing is ₦15 per unit per quarter and insurance is 2% of a ₦100 unit cost a year. What is the holding cost per unit per year?",
+  "options": {
+   "A": "₦15.02",
+   "B": "₦62",
+   "C": "₦60",
+   "D": "₦17"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. ₦62.\nFormula: H = all holding charges per unit, on an annual basis\nStep 1: Warehousing a year = 15 × 4 = ₦60.\nStep 2: Insurance = 2% × 100 = ₦2.\nStep 3: H = 60 + 2 = ₦62.\nWatch out: ₦17 forgets to multiply the quarterly charge by 4."
+ },
+ {
+  "id": "BUA305-C027",
+  "topic": "10. EOQ and Inventory Cost Calculations",
+  "question": "D = 10,000, O = ₦500, H = ₦40 and stock is replenished gradually at R = 50,000 units a year. What is the EOQ?",
+  "options": {
+   "A": "500 units",
+   "B": "447 units",
+   "C": "559 units",
+   "D": "625 units"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. 559 units.\nFormula: EOQ = √[2DO ÷ (H(1 − D/R))]\nStep 1: 1 − D/R = 1 − 10,000/50,000 = 0.8.\nStep 2: H × 0.8 = 40 × 0.8 = 32.\nStep 3: 2 × 10,000 × 500 ÷ 32 = 312,500.\nStep 4: √312,500 = 559 units."
+ },
+ {
+  "id": "BUA305-C028",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "What is the annual cost of not taking a cash discount on terms of 2/10 net 60? (365 days)",
+  "options": {
+   "A": "2.04%",
+   "B": "14.60%",
+   "C": "12.17%",
+   "D": "14.90%"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. 14.90%.\nFormula: Cost = [d ÷ (100 − d)] × [365 ÷ (Credit period − Discount period)]\nStep 1: 2 ÷ 98 = 0.020408.\nStep 2: 365 ÷ (60 − 10) = 365 ÷ 50 = 7.3.\nStep 3: 0.020408 × 7.3 = 0.1490 = 14.90%.\nWatch out: Dividing by 100 instead of 98 gives 14.60%; using 60 days instead of 50 gives 12.17%."
+ },
+ {
+  "id": "BUA305-C029",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Terms are 3/15 net 45. What is the annual cost of not taking the discount? (365 days)",
+  "options": {
+   "A": "37.63%",
+   "B": "3.09%",
+   "C": "24.33%",
+   "D": "36.50%"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. 37.63%.\nFormula: Cost = [d ÷ (100 − d)] × [365 ÷ (Credit period − Discount period)]\nStep 1: 3 ÷ 97 = 0.030928.\nStep 2: 365 ÷ (45 − 15) = 365 ÷ 30 = 12.1667.\nStep 3: 0.030928 × 12.1667 = 0.3763 = 37.63%."
+ },
+ {
+  "id": "BUA305-C030",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "Terms are 1/10 net 30. The firm can borrow from its bank at 15%. What should it do?",
+  "options": {
+   "A": "Pay on day 30, because 15% is above the cost of forgoing the discount",
+   "B": "Borrow and take the discount, because forgoing it costs 18.43% a year",
+   "C": "Not take the discount, because it costs only 1%",
+   "D": "Borrow and take the discount, because forgoing it costs 12.17% a year"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. Borrow and take the discount, because forgoing it costs 18.43% a year.\nFormula: Cost = [d ÷ (100 − d)] × [365 ÷ (Credit period − Discount period)]\nStep 1: 1 ÷ 99 = 0.010101.\nStep 2: 365 ÷ 20 = 18.25.\nStep 3: 0.010101 × 18.25 = 18.43%.\nStep 4: 18.43% is above the 15% bank rate, so borrow at 15% and take the discount."
+ },
+ {
+  "id": "BUA305-C031",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "With a 360-day year, what is the cost of not taking a discount on 2/10 net 40?",
+  "options": {
+   "A": "24.83%",
+   "B": "24.00%",
+   "C": "24.49%",
+   "D": "18.37%"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. 24.49%.\nFormula: Cost = [d ÷ (100 − d)] × [360 ÷ (Credit period − Discount period)]\nStep 1: 2 ÷ 98 = 0.020408.\nStep 2: 360 ÷ 30 = 12.\nStep 3: 0.020408 × 12 = 24.49%.\nWatch out: 24.83% uses 365 days; read the question for 360 or 365."
+ },
+ {
+  "id": "BUA305-C032",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "Find the simple interest on ₦450,000 at 8% per annum for 3 years.",
+  "options": {
+   "A": "₦558,000",
+   "B": "₦36,000",
+   "C": "₦116,640",
+   "D": "₦108,000"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. ₦108,000.\nFormula: SI = P × R × T\nStep 1: 450,000 × 0.08 × 3 = ₦108,000.\nWatch out: ₦558,000 is the amount (P + SI); ₦116,640 is compound interest."
+ },
+ {
+  "id": "BUA305-C033",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "₦250,000 is borrowed at 12% simple interest for 2 years. How much is repaid in total?",
+  "options": {
+   "A": "₦310,000",
+   "B": "₦313,600",
+   "C": "₦280,000",
+   "D": "₦60,000"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦310,000.\nFormula: A = P(1 + RT)\nStep 1: 1 + 0.12 × 2 = 1.24.\nStep 2: 250,000 × 1.24 = ₦310,000."
+ },
+ {
+  "id": "BUA305-C034",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "What is the simple interest on ₦360,000 at 10% per annum for 9 months?",
+  "options": {
+   "A": "₦3,000",
+   "B": "₦27,000",
+   "C": "₦324,000",
+   "D": "₦36,000"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. ₦27,000.\nFormula: SI = P × R × T, with T in years\nStep 1: T = 9 ÷ 12 = 0.75 year.\nStep 2: 360,000 × 0.10 × 0.75 = ₦27,000.\nWatch out: Using T = 9 gives ₦324,000."
+ },
+ {
+  "id": "BUA305-C035",
+  "topic": "12. Time Value of Money and Simple Interest",
+  "question": "₦1,000 is invested for 4 years at 10%. By how much does compound interest exceed simple interest?",
+  "options": {
+   "A": "₦46.41",
+   "B": "₦464.10",
+   "C": "₦64.10",
+   "D": "₦400.00"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. ₦64.10.\nFormula: SI = PRT; CI = P(1 + r)ⁿ − P\nStep 1: SI = 1,000 × 0.10 × 4 = ₦400.\nStep 2: CI = 1,000 × (1.10)⁴ − 1,000 = 1,464.10 − 1,000 = ₦464.10.\nStep 3: Difference = 464.10 − 400 = ₦64.10."
+ },
+ {
+  "id": "BUA305-C036",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "What principal will earn simple interest of ₦72,000 at 9% per annum in 4 years?",
+  "options": {
+   "A": "₦25,920",
+   "B": "₦180,000",
+   "C": "₦800,000",
+   "D": "₦200,000"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. ₦200,000.\nFormula: P = SI ÷ (R × T)\nStep 1: R × T = 0.09 × 4 = 0.36.\nStep 2: 72,000 ÷ 0.36 = ₦200,000."
+ },
+ {
+  "id": "BUA305-C037",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "What sum must be invested now at 12% simple interest to amount to ₦272,000 in 3 years?",
+  "options": {
+   "A": "₦200,000",
+   "B": "₦239,360",
+   "C": "₦183,600",
+   "D": "₦226,667"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦200,000.\nFormula: P = A ÷ (1 + RT)\nStep 1: 1 + 0.12 × 3 = 1.36.\nStep 2: 272,000 ÷ 1.36 = ₦200,000.\nWatch out: Do not divide the amount by RT; RT is only for the interest."
+ },
+ {
+  "id": "BUA305-C038",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "At what rate will ₦400,000 earn simple interest of ₦96,000 in 3 years?",
+  "options": {
+   "A": "0.08%",
+   "B": "8%",
+   "C": "12%",
+   "D": "24%"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. 8%.\nFormula: R = (100 × I) ÷ (P × T)\nStep 1: 100 × 96,000 = 9,600,000.\nStep 2: 400,000 × 3 = 1,200,000.\nStep 3: 9,600,000 ÷ 1,200,000 = 8% per annum.\nWatch out: 24% is the total over 3 years, not per annum."
+ },
+ {
+  "id": "BUA305-C039",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "How long will ₦600,000 take to earn ₦180,000 simple interest at 7.5%?",
+  "options": {
+   "A": "40 years",
+   "B": "3 years",
+   "C": "4 years",
+   "D": "2.25 years"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. 4 years.\nFormula: T = (100 × I) ÷ (P × R)\nStep 1: 100 × 180,000 = 18,000,000.\nStep 2: 600,000 × 7.5 = 4,500,000.\nStep 3: 18,000,000 ÷ 4,500,000 = 4 years."
+ },
+ {
+  "id": "BUA305-C040",
+  "topic": "13. Simple Interest: Finding Principal, Rate and Time",
+  "question": "A sum doubles in 8 years at simple interest. What is the rate?",
+  "options": {
+   "A": "8%",
+   "B": "9.05%",
+   "C": "25%",
+   "D": "12.5%"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. 12.5%.\nFormula: R = (100 × I) ÷ (P × T)\nStep 1: Doubling means I = P (say P = ₦100, I = ₦100).\nStep 2: R = (100 × 100) ÷ (100 × 8) = 12.5%.\nWatch out: 9.05% is the compound rate that doubles money in 8 years."
+ },
+ {
+  "id": "BUA305-C041",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "₦50,000 is invested at 10% compounded annually for 3 years. What is the future value?",
+  "options": {
+   "A": "₦66,550",
+   "B": "₦60,500",
+   "C": "₦65,000",
+   "D": "₦16,550"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦66,550.\nFormula: FV = P(1 + r)ⁿ\nStep 1: (1.10)³ = 1.331.\nStep 2: 50,000 × 1.331 = ₦66,550.\nWatch out: ₦65,000 is simple interest; ₦60,500 is only 2 years."
+ },
+ {
+  "id": "BUA305-C042",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "What is the compound interest on ₦80,000 at 15% per annum for 2 years?",
+  "options": {
+   "A": "₦105,800",
+   "B": "₦25,800",
+   "C": "₦24,000",
+   "D": "₦12,000"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. ₦25,800.\nFormula: CI = P(1 + r)ⁿ − P\nStep 1: (1.15)² = 1.3225.\nStep 2: FV = 80,000 × 1.3225 = ₦105,800.\nStep 3: CI = 105,800 − 80,000 = ₦25,800."
+ },
+ {
+  "id": "BUA305-C043",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "₦20,000 earns 10% compound interest a year. How much interest is earned in Year 3 only?",
+  "options": {
+   "A": "₦2,662",
+   "B": "₦2,000",
+   "C": "₦2,420",
+   "D": "₦6,620"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. ₦2,420.\nFormula: Year-3 interest = Amount at start of Year 3 × r\nStep 1: End of Year 1: 20,000 × 1.10 = ₦22,000.\nStep 2: End of Year 2: 22,000 × 1.10 = ₦24,200.\nStep 3: Year 3 interest = 24,200 × 0.10 = ₦2,420."
+ },
+ {
+  "id": "BUA305-C044",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "₦200,000 is invested at 12% compounded annually for 4 years. What is the amount?",
+  "options": {
+   "A": "₦352,468",
+   "B": "₦280,986",
+   "C": "₦296,000",
+   "D": "₦314,704"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. ₦314,704.\nFormula: FV = P(1 + r)ⁿ\nStep 1: (1.12)⁴ = 1.573519.\nStep 2: 200,000 × 1.573519 = ₦314,704."
+ },
+ {
+  "id": "BUA305-C045",
+  "topic": "14. Compound Interest and Future Value",
+  "question": "₦5,000 grows at 6% compounded annually. What is the amount after 5 years?",
+  "options": {
+   "A": "₦6,691.13",
+   "B": "₦6,312.38",
+   "C": "₦6,500.00",
+   "D": "₦7,092.60"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦6,691.13.\nFormula: FV = P(1 + r)ⁿ\nStep 1: (1.06)⁵ = 1.338226.\nStep 2: 5,000 × 1.338226 = ₦6,691.13."
+ },
+ {
+  "id": "BUA305-C046",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "₦40,000 is invested at 12% compounded quarterly for 2 years. What is the amount?",
+  "options": {
+   "A": "₦49,600.00",
+   "B": "₦50,670.80",
+   "C": "₦50,794.01",
+   "D": "₦50,176.00"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. ₦50,670.80.\nFormula: A = P(1 + r/m)^(n × m)\nStep 1: r/m = 0.12 ÷ 4 = 0.03; n × m = 2 × 4 = 8.\nStep 2: (1.03)⁸ = 1.266770.\nStep 3: 40,000 × 1.266770 = ₦50,670.80.\nWatch out: ₦50,176 is annual compounding."
+ },
+ {
+  "id": "BUA305-C047",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "₦100,000 at 18% compounded monthly for 1 year. What is the amount?",
+  "options": {
+   "A": "₦118,000.00",
+   "B": "₦119,252.27",
+   "C": "₦119,561.82",
+   "D": "₦119,721.74"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. ₦119,561.82.\nFormula: A = P(1 + r/m)^(n × m)\nStep 1: r/m = 0.18 ÷ 12 = 0.015; periods = 12.\nStep 2: (1.015)¹² = 1.195618.\nStep 3: 100,000 × 1.195618 = ₦119,561.82."
+ },
+ {
+  "id": "BUA305-C048",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "₦25,000 is invested at 8% compounded continuously for 5 years. What is the amount?",
+  "options": {
+   "A": "₦35,000.00",
+   "B": "₦36,733.20",
+   "C": "₦37,253.23",
+   "D": "₦37,295.62"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. ₦37,295.62.\nFormula: FV = Pe^(rn)\nStep 1: rn = 0.08 × 5 = 0.4.\nStep 2: e^0.4 = 1.491825.\nStep 3: 25,000 × 1.491825 = ₦37,295.62.\nWatch out: ₦36,733.20 is annual compounding."
+ },
+ {
+  "id": "BUA305-C049",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "What is the effective annual rate of 16% compounded quarterly?",
+  "options": {
+   "A": "16.99%",
+   "B": "4.00%",
+   "C": "16.00%",
+   "D": "17.23%"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. 16.99%.\nFormula: EAR = (1 + r/m)^m − 1\nStep 1: r/m = 0.16 ÷ 4 = 0.04.\nStep 2: (1.04)⁴ = 1.169859.\nStep 3: EAR = 1.169859 − 1 = 16.99%."
+ },
+ {
+  "id": "BUA305-C050",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "What is the effective annual rate of 10% compounded continuously?",
+  "options": {
+   "A": "10.47%",
+   "B": "10.52%",
+   "C": "10.38%",
+   "D": "10.00%"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. 10.52%.\nFormula: EAR = e^r − 1\nStep 1: e^0.10 = 1.105171.\nStep 2: EAR = 1.105171 − 1 = 10.52%.\nWatch out: 10.47% is monthly compounding; 10.38% is quarterly."
+ },
+ {
+  "id": "BUA305-C051",
+  "topic": "15. Multi-period and Continuous Compounding",
+  "question": "Bank A pays 12% compounded semi-annually; Bank B pays 11.8% compounded monthly. Which gives more on ₦100,000 after 1 year?",
+  "options": {
+   "A": "Bank A: ₦112,360.00 against ₦112,459.57",
+   "B": "They are equal",
+   "C": "Bank B: ₦112,459.57 against ₦112,360.00",
+   "D": "Bank A, because 12% is higher than 11.8%"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. Bank B: ₦112,459.57 against ₦112,360.00.\nFormula: A = P(1 + r/m)^m for 1 year\nStep 1: Bank A: 100,000 × (1.06)² = ₦112,360.00.\nStep 2: Bank B: 100,000 × (1 + 0.118/12)¹² = 100,000 × 1.124596 = ₦112,459.57.\nStep 3: Bank B gives ₦99.57 more.\nWatch out: Never compare nominal rates alone when the compounding differs."
+ },
+ {
+  "id": "BUA305-C052",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "What is the present value of ₦500,000 receivable in 4 years at 10%?",
+  "options": {
+   "A": "₦732,050.00",
+   "B": "₦357,142.86",
+   "C": "₦450,000.00",
+   "D": "₦341,506.73"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. ₦341,506.73.\nFormula: PV = FV ÷ (1 + r)ⁿ\nStep 1: (1.10)⁴ = 1.4641.\nStep 2: 500,000 ÷ 1.4641 = ₦341,506.73.\nWatch out: ₦357,142.86 uses simple interest; ₦732,050 compounds instead of discounting."
+ },
+ {
+  "id": "BUA305-C053",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "How much must be invested today at 8% compounded annually to have ₦100,000 in 3 years?",
+  "options": {
+   "A": "₦79,383.22",
+   "B": "₦80,645.16",
+   "C": "₦92,592.59",
+   "D": "₦125,971.20"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦79,383.22.\nFormula: PV = FV ÷ (1 + r)ⁿ\nStep 1: (1.08)³ = 1.259712.\nStep 2: 100,000 ÷ 1.259712 = ₦79,383.22."
+ },
+ {
+  "id": "BUA305-C054",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "₦20,000 grows to ₦29,282 in 4 years with annual compounding. What is the rate?",
+  "options": {
+   "A": "11.6%",
+   "B": "10%",
+   "C": "12%",
+   "D": "8%"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. 10%.\nFormula: r = (FV ÷ P)^(1/n) − 1\nStep 1: 29,282 ÷ 20,000 = 1.4641.\nStep 2: (1.4641)^(1/4) = 1.10.\nStep 3: r = 1.10 − 1 = 10%.\nWatch out: 11.6% is the simple rate: (46.41% ÷ 4)."
+ },
+ {
+  "id": "BUA305-C055",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "How long will money take to double at 12% compounded annually?",
+  "options": {
+   "A": "6.00 years",
+   "B": "5.83 years",
+   "C": "6.12 years",
+   "D": "8.33 years"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. 6.12 years.\nFormula: n = log(FV ÷ P) ÷ log(1 + r)\nStep 1: FV ÷ P = 2.\nStep 2: log 2 = 0.30103; log 1.12 = 0.04922.\nStep 3: n = 0.30103 ÷ 0.04922 = 6.12 years.\nWatch out: 8.33 years is the simple-interest answer (100 ÷ 12)."
+ },
+ {
+  "id": "BUA305-C056",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "A worker can take ₦300,000 now or ₦450,000 in 3 years. He can earn 20% a year. Which is better?",
+  "options": {
+   "A": "They are equal at 20%",
+   "B": "₦450,000 later, because it is ₦150,000 more",
+   "C": "₦450,000 later, because its present value is ₦375,000",
+   "D": "₦300,000 now, because ₦450,000 in 3 years is worth only ₦260,416.67 today"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. ₦300,000 now, because ₦450,000 in 3 years is worth only ₦260,416.67 today.\nFormula: PV = FV ÷ (1 + r)ⁿ\nStep 1: (1.20)³ = 1.728.\nStep 2: PV of ₦450,000 = 450,000 ÷ 1.728 = ₦260,416.67.\nStep 3: ₦300,000 now is worth more than ₦260,416.67, so take it now."
+ },
+ {
+  "id": "BUA305-C057",
+  "topic": "16. Present Value and Solving for Rate and Time",
+  "question": "What is the present value of ₦10,000 due in 4 years at 12% compounded continuously?",
+  "options": {
+   "A": "₦6,187.83",
+   "B": "₦16,160.74",
+   "C": "₦6,355.18",
+   "D": "₦6,250.00"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦6,187.83.\nFormula: PV = FV × e^(−rn)\nStep 1: rn = 0.12 × 4 = 0.48.\nStep 2: e^(−0.48) = 0.618783.\nStep 3: 10,000 × 0.618783 = ₦6,187.83.\nWatch out: ₦6,355.18 is annual compounding."
+ },
+ {
+  "id": "BUA305-C058",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "₦20,000 is saved at the end of each year for 4 years at 10%. What is the future value?",
+  "options": {
+   "A": "₦102,102",
+   "B": "₦92,820",
+   "C": "₦80,000",
+   "D": "₦63,397"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. ₦92,820.\nFormula: FV of an ordinary annuity = A × [(1 + r)ⁿ − 1] ÷ r\nStep 1: (1.10)⁴ = 1.4641.\nStep 2: (1.4641 − 1) ÷ 0.10 = 4.641.\nStep 3: 20,000 × 4.641 = ₦92,820.\nWatch out: ₦102,102 is an annuity due (× 1.10); ₦63,397 is the present value."
+ },
+ {
+  "id": "BUA305-C059",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "What is the present value of ₦60,000 received at the end of each year for 3 years at 12%?",
+  "options": {
+   "A": "₦161,403.06",
+   "B": "₦180,000.00",
+   "C": "₦144,109.88",
+   "D": "₦202,435.20"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. ₦144,109.88.\nFormula: PV of an ordinary annuity = A × [1 − (1 + r)⁻ⁿ] ÷ r\nStep 1: (1.12)⁻³ = 0.711780.\nStep 2: (1 − 0.711780) ÷ 0.12 = 2.401831.\nStep 3: 60,000 × 2.401831 ≈ ₦144,109.88 (unrounded factor).\nWatch out: ₦161,403.06 is an annuity due (× 1.12)."
+ },
+ {
+  "id": "BUA305-C060",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "₦10,000 is paid at the START of each year for 3 years at 10%. What is the future value (annuity due)?",
+  "options": {
+   "A": "₦33,100",
+   "B": "₦30,000",
+   "C": "₦27,355",
+   "D": "₦36,410"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. ₦36,410.\nFormula: FV of annuity due = A × [(1 + r)ⁿ − 1] ÷ r × (1 + r)\nStep 1: Ordinary FV = 10,000 × [(1.10)³ − 1] ÷ 0.10 = 10,000 × 3.31 = ₦33,100.\nStep 2: × 1.10 = ₦36,410."
+ },
+ {
+  "id": "BUA305-C061",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "What is the present value of ₦25,000 a year forever at 8%?",
+  "options": {
+   "A": "₦312,500",
+   "B": "₦2,000",
+   "C": "₦337,500",
+   "D": "₦200,000"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦312,500.\nFormula: PV of a perpetuity = A ÷ r\nStep 1: 25,000 ÷ 0.08 = ₦312,500.\nWatch out: ₦337,500 would be a perpetuity starting now (A + A ÷ r)."
+ },
+ {
+  "id": "BUA305-C062",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "A scholarship of ₦50,000 a year is to be paid forever, the first payment today. At 10%, how much is needed now?",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦550,000",
+   "C": "₦450,000",
+   "D": "₦5,000"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. ₦550,000.\nFormula: PV of a perpetuity starting now = A + A ÷ r\nStep 1: A ÷ r = 50,000 ÷ 0.10 = ₦500,000.\nStep 2: Add today's payment: 500,000 + 50,000 = ₦550,000."
+ },
+ {
+  "id": "BUA305-C063",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "₦5,000 is received at the end of each month for 2 years at 12% a year (1% a month). What is the present value?",
+  "options": {
+   "A": "₦134,867.32",
+   "B": "₦120,000.00",
+   "C": "₦106,216.94",
+   "D": "₦84,503.39"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. ₦106,216.94.\nFormula: PV = A × [1 − (1 + r/m)^(−nm)] ÷ (r/m)\nStep 1: r/m = 1%; periods = 24.\nStep 2: (1.01)⁻²⁴ = 0.787566.\nStep 3: (1 − 0.787566) ÷ 0.01 = 21.243387.\nStep 4: 5,000 × 21.243387 ≈ ₦106,216.94 (unrounded factor)."
+ },
+ {
+  "id": "BUA305-C064",
+  "topic": "17. Annuities and Perpetuities",
+  "question": "What is the present value of ₦100,000 a year for 5 years at 15%?",
+  "options": {
+   "A": "₦674,238.13",
+   "B": "₦500,000.00",
+   "C": "₦385,497.84",
+   "D": "₦335,215.51"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. ₦335,215.51.\nFormula: PV of an ordinary annuity = A × [1 − (1 + r)⁻ⁿ] ÷ r\nStep 1: (1.15)⁻⁵ = 0.497177.\nStep 2: (1 − 0.497177) ÷ 0.15 = 3.352155.\nStep 3: 100,000 × 3.352155 = ₦335,215.51.\nWatch out: ₦674,238.13 is the future value."
+ },
+ {
+  "id": "BUA305-C065",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "A firm needs ₦1,000,000 in 4 years and can earn 10%. What equal amount must it save at the end of each year (sinking fund)?",
+  "options": {
+   "A": "₦215,470.80",
+   "B": "₦315,470.80",
+   "C": "₦196,500.00",
+   "D": "₦250,000.00"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦215,470.80.\nFormula: A = FV × r ÷ [(1 + r)ⁿ − 1]\nStep 1: (1.10)⁴ − 1 = 0.4641.\nStep 2: 0.4641 ÷ 0.10 = 4.641.\nStep 3: 1,000,000 ÷ 4.641 = ₦215,470.80.\nWatch out: ₦315,470.80 is the loan instalment for ₦1m over 4 years (amortisation, not a sinking fund)."
+ },
+ {
+  "id": "BUA305-C066",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "A ₦600,000 loan is repaid in 3 equal annual instalments at 15%. What is each instalment?",
+  "options": {
+   "A": "₦290,000.00",
+   "B": "₦262,786.18",
+   "C": "₦172,786.35",
+   "D": "₦200,000.00"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. ₦262,786.18.\nFormula: A = Loan × r ÷ [1 − (1 + r)⁻ⁿ]\nStep 1: (1.15)⁻³ = 0.657516.\nStep 2: 1 − 0.657516 = 0.342484; ÷ 0.15 = 2.283225.\nStep 3: 600,000 ÷ 2.283225 ≈ ₦262,786.18 (unrounded factor)."
+ },
+ {
+  "id": "BUA305-C067",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "A house costs ₦5,000,000. The buyer pays ₦1,000,000 down and repays the rest over 5 years at 20%. What is the annual instalment?",
+  "options": {
+   "A": "₦1,600,000.00",
+   "B": "₦1,671,898.52",
+   "C": "₦1,337,518.81",
+   "D": "₦800,000.00"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. ₦1,337,518.81.\nFormula: A = (Price − Down payment) × r ÷ [1 − (1 + r)⁻ⁿ]\nStep 1: Loan = 5,000,000 − 1,000,000 = ₦4,000,000.\nStep 2: (1.20)⁻⁵ = 0.401878; (1 − 0.401878) ÷ 0.20 = 2.990612.\nStep 3: 4,000,000 ÷ 2.990612 ≈ ₦1,337,518.81 (unrounded factor).\nWatch out: ₦1,671,898.52 forgets to deduct the down payment."
+ },
+ {
+  "id": "BUA305-C068",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "A ₦500,000 loan at 12% is repaid by equal annual instalments. How much interest is in the first instalment?",
+  "options": {
+   "A": "₦120,000",
+   "B": "₦12,000",
+   "C": "₦500,000",
+   "D": "₦60,000"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. ₦60,000.\nFormula: First interest = Loan × r\nStep 1: 500,000 × 0.12 = ₦60,000."
+ },
+ {
+  "id": "BUA305-C069",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "A ₦800,000 loan at 13% has an annual instalment of ₦268,955.36. How much principal is repaid in Year 1?",
+  "options": {
+   "A": "₦164,955.36",
+   "B": "₦200,000.00",
+   "C": "₦104,000.00",
+   "D": "₦268,955.36"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. ₦164,955.36.\nFormula: Principal repaid = Instalment − Interest\nStep 1: Interest Year 1 = 800,000 × 0.13 = ₦104,000.\nStep 2: Principal = 268,955.36 − 104,000 = ₦164,955.36."
+ },
+ {
+  "id": "BUA305-C070",
+  "topic": "18. Sinking Funds and Loan Amortisation",
+  "question": "A loan of ₦90,000 is repaid monthly over 1 year at 2% a month. What is the monthly instalment?",
+  "options": {
+   "A": "₦9,300.00",
+   "B": "₦8,510.36",
+   "C": "₦8,343.53",
+   "D": "₦7,500.00"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. ₦8,510.36.\nFormula: A = Loan × i ÷ [1 − (1 + i)⁻ⁿ], with i monthly\nStep 1: i = 2%; n = 12 months.\nStep 2: (1.02)⁻¹² = 0.788493; (1 − 0.788493) ÷ 0.02 = 10.575341.\nStep 3: 90,000 ÷ 10.575341 ≈ ₦8,510.36 (unrounded factor)."
+ },
+ {
+  "id": "BUA305-C071",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "A project costs ₦270,000 with inflows ₦135,000, ₦165,000, ₦90,000 and ₦60,000 in Years 1 to 4. At 15% (factors 0.8696, 0.7561, 0.6575, 0.5718), what is the NPV?",
+  "options": {
+   "A": "₦24,500.00",
+   "B": "₦335,635.50",
+   "C": "₦65,635.50",
+   "D": "₦180,000.00"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. ₦65,635.50.\nFormula: NPV = Σ [Aₜ ÷ (1 + r)ᵗ] − C₀\nStep 1: PVs: 135,000 × 0.8696 = 117,396; 165,000 × 0.7561 = 124,756.5; 90,000 × 0.6575 = 59,175; 60,000 × 0.5718 = 34,308.\nStep 2: Total PV = ₦335,635.50.\nStep 3: NPV = 335,635.50 − 270,000 = ₦65,635.50.\nWatch out: ₦180,000 ignores discounting; ₦335,635.50 forgets to deduct the outlay."
+ },
+ {
+  "id": "BUA305-C072",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "For the same project (PV of inflows ₦335,635.50; outlay ₦270,000), what is the profitability index and the decision?",
+  "options": {
+   "A": "0.24, reject",
+   "B": "1.24, reject",
+   "C": "0.80, reject",
+   "D": "1.24, accept"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. 1.24, accept.\nFormula: PI = PV of cash inflows ÷ Initial outlay; accept if PI ≥ 1\nStep 1: PI = 335,635.50 ÷ 270,000 = 1.24.\nStep 2: 1.24 ≥ 1, so accept.\nWatch out: 0.24 is NPV ÷ outlay (net PI); compared with 0 it also means accept."
+ },
+ {
+  "id": "BUA305-C073",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "A machine costs ₦800,000 and brings in ₦250,000 a year for 4 years. The cost of capital is 10% (annuity factor 3.1699). What is the NPV?",
+  "options": {
+   "A": "−₦7,525",
+   "B": "₦200,000",
+   "C": "₦7,525",
+   "D": "₦792,475"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. −₦7,525.\nFormula: NPV = A × Annuity factor − C₀\nStep 1: PV of inflows = 250,000 × 3.1699 = ₦792,475.\nStep 2: NPV = 792,475 − 800,000 = −₦7,525.\nStep 3: Negative NPV: reject."
+ },
+ {
+  "id": "BUA305-C074",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "NPV at 20% is ₦12,000 and NPV at 25% is −₦8,000. What is the IRR by interpolation?",
+  "options": {
+   "A": "22.5%",
+   "B": "23%",
+   "C": "21%",
+   "D": "24%"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. 23%.\nFormula: IRR = L + [NPV_L ÷ (NPV_L − NPV_H)] × (H − L)\nStep 1: NPV_L − NPV_H = 12,000 − (−8,000) = 20,000.\nStep 2: 12,000 ÷ 20,000 = 0.6.\nStep 3: IRR = 20% + 0.6 × 5% = 20% + 3% = 23%."
+ },
+ {
+  "id": "BUA305-C075",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "A project's IRR is 18% and the cost of capital is 14%. What should the firm do?",
+  "options": {
+   "A": "Reject, because the IRR is above the cost of capital",
+   "B": "Reject, because 18% − 14% = 4% is too small",
+   "C": "Accept, because the IRR is above the cost of capital",
+   "D": "Accept only if the payback is under 1 year"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. Accept, because the IRR is above the cost of capital.\nFormula: Decision rule: accept if IRR > cost of capital\nStep 1: 18% > 14%, so the project earns more than its cost of capital: accept."
+ },
+ {
+  "id": "BUA305-C076",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "A project costs ₦600,000 and brings in ₦150,000 a year. What is its payback period?",
+  "options": {
+   "A": "2.5 years",
+   "B": "5 years",
+   "C": "0.25 years",
+   "D": "4 years"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. 4 years.\nFormula: Payback = Initial outlay ÷ Annual cash inflow\nStep 1: 600,000 ÷ 150,000 = 4 years."
+ },
+ {
+  "id": "BUA305-C077",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "A project costs ₦400,000 with inflows ₦100,000, ₦150,000, ₦200,000 and ₦120,000. What is the payback period?",
+  "options": {
+   "A": "2.75 years",
+   "B": "2.67 years",
+   "C": "3.00 years",
+   "D": "2.50 years"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. 2.75 years.\nFormula: Payback = Years before recovery + (Remaining ÷ Next year's inflow)\nStep 1: After Year 2: 100,000 + 150,000 = ₦250,000 recovered.\nStep 2: Remaining = 400,000 − 250,000 = ₦150,000.\nStep 3: Fraction of Year 3 = 150,000 ÷ 200,000 = 0.75.\nStep 4: Payback = 2 + 0.75 = 2.75 years."
+ },
+ {
+  "id": "BUA305-C078",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "A ₦300,000 project (nil scrap, 3-year life, straight line) has average annual cash inflows of ₦140,000. What is the ARR on average investment?",
+  "options": {
+   "A": "13.33%",
+   "B": "26.67%",
+   "C": "46.67%",
+   "D": "40.00%"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. 26.67%.\nFormula: ARR = Average annual profit ÷ Average investment × 100\nStep 1: Depreciation = 300,000 ÷ 3 = ₦100,000 a year.\nStep 2: Average profit = 140,000 − 100,000 = ₦40,000.\nStep 3: Average investment = (300,000 + 0) ÷ 2 = ₦150,000.\nStep 4: ARR = 40,000 ÷ 150,000 = 26.67%.\nWatch out: 13.33% uses the initial investment (₦300,000) as the base."
+ },
+ {
+  "id": "BUA305-C079",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "Two mutually exclusive projects: X has NPV ₦45,000 and PI 1.30; Y has NPV ₦60,000 and PI 1.20. Which should be chosen?",
+  "options": {
+   "A": "Neither, because PI is below 1.5",
+   "B": "Both, because both NPVs are positive",
+   "C": "Y, because it has the higher NPV",
+   "D": "X, because it has the higher PI"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. Y, because it has the higher NPV.\nFormula: Mutually exclusive projects: choose the highest NPV\nStep 1: Only one can be taken, so choose the one that adds the most value.\nStep 2: Y's NPV (₦60,000) is higher than X's (₦45,000): choose Y.\nWatch out: PI ignores project size; for mutually exclusive projects follow NPV."
+ },
+ {
+  "id": "BUA305-C080",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "What discount factor is used for a cash flow in Year 3 at 20%?",
+  "options": {
+   "A": "0.4823",
+   "B": "1.7280",
+   "C": "0.6000",
+   "D": "0.5787"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. 0.5787.\nFormula: Discount factor = (1 + r)⁻ᵗ = 1 ÷ (1 + r)ᵗ\nStep 1: (1.20)³ = 1.728.\nStep 2: 1 ÷ 1.728 = 0.5787.\nWatch out: 1.7280 is the compound factor, not the discount factor; 0.4823 is Year 4."
+ },
+ {
+  "id": "BUA305-C081",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "Associated Finance must choose one of two projects costing ₦45,000. A brings ₦16,500, ₦19,800, ₦24,750 and ₦28,875; B brings ₦25,500 a year for 3 years. At 20%, which should be accepted? (textbook question)",
+  "options": {
+   "A": "A: NPV ₦10,748 against B's ₦8,715",
+   "B": "A: NPV ₦44,925",
+   "C": "B: NPV ₦8,715 against A's ₦10,748",
+   "D": "B, because it pays back faster"
+  },
+  "answer": "A",
+  "explanation": "Answer: A. A: NPV ₦10,748 against B's ₦8,715.\nFormula: Mutually exclusive projects: choose the highest NPV\nStep 1: A: total PV = 13,750 + 13,750 + 14,323 + 13,925 = ₦55,748; NPV = ₦10,748.\nStep 2: B: 25,500 × 2.1065 = ₦53,715; NPV = ₦8,715.\nStep 3: Accept A."
+ },
+ {
+  "id": "BUA305-C082",
+  "topic": "19. Capital Budgeting under Certainty",
+  "question": "Hassan Ltd's ₦500,000 project brings net cash flows of ₦150,000, ₦180,000, ₦200,000, ₦220,000 and ₦240,000. What is the payback period? (textbook question)",
+  "options": {
+   "A": "3.00 years",
+   "B": "2.85 years",
+   "C": "2.50 years",
+   "D": "3.33 years"
+  },
+  "answer": "B",
+  "explanation": "Answer: B. 2.85 years.\nFormula: Payback = Years before recovery + Remaining ÷ Next year's inflow\nStep 1: After Year 2: ₦330,000 recovered; ₦170,000 remains.\nStep 2: 170,000 ÷ 200,000 = 0.85; payback = 2.85 years."
+ },
+ {
+  "id": "BUA305-C083",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "What is the cost of not taking a cash discount on 2/10 net 45? (365 days, textbook question)",
+  "options": {
+   "A": "14.90%",
+   "B": "20.86%",
+   "C": "21.28%",
+   "D": "2.04%"
+  },
+  "answer": "C",
+  "explanation": "Answer: C. 21.28%.\nFormula: Cost = [d ÷ (100 − d)] × [365 ÷ (Credit period − Discount period)]\nStep 1: 2 ÷ 98 = 0.020408; 365 ÷ 35 = 10.4286.\nStep 2: 0.020408 × 10.4286 = 21.28%.\nWatch out: 20.86% divides by 100 instead of 98."
+ },
+ {
+  "id": "BUA305-C084",
+  "topic": "11. Debtors and Creditors Management",
+  "question": "A firm offers 3/10 net 30 and uses a 360-day year. What is the cost of not taking the discount? (textbook question)",
+  "options": {
+   "A": "3.09%",
+   "B": "56.44%",
+   "C": "54.00%",
+   "D": "55.67%"
+  },
+  "answer": "D",
+  "explanation": "Answer: D. 55.67%.\nFormula: Cost = [d ÷ (100 − d)] × [360 ÷ (Credit period − Discount period)]\nStep 1: 3 ÷ 97 = 0.030928; 360 ÷ 20 = 18.\nStep 2: 0.030928 × 18 = 55.67%.\nWatch out: 56.44% uses 365 days."
+ }
+]

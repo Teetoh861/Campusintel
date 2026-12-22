@@ -1,0 +1,148 @@
+[
+ {
+  "id": "LAG-ACS213-T001",
+  "topic": "1. Integral Calculus Applications",
+  "question": "(a) A firm's marginal cost function is MC = 3x² − 12x + 20, where x is the number of units produced. Fixed cost is ₦500. Find the total cost function and the total cost of producing 10 units. (4 marks)\n\n(b) The marginal revenue function is MR = 100 − 4x. Find the total revenue function and the demand (price) function. (3 marks)\n\n(c) The demand and supply functions for a product are p = 50 − x² and p = 2x + 2.\n\n(i) Find the equilibrium quantity and price. (2 marks)\n\n(ii) Calculate the consumer's surplus and the producer's surplus. (6 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Total cost**\n\nTC = ∫MC dx = ∫(3x² − 12x + 20) dx = x³ − 6x² + 20x + c.\n\nWhen x = 0, TC = fixed cost = 500, so c = 500.\n\n**TC = x³ − 6x² + 20x + 500.**\n\nAt x = 10: TC = 1,000 − 600 + 200 + 500 = **₦1,100**.\n\n**(b) Total revenue and demand**\n\nTR = ∫(100 − 4x) dx = 100x − 2x² + c. Revenue is zero when nothing is sold, so c = 0.\n\n**TR = 100x − 2x².** Since TR = p × x, the demand function is **p = TR ÷ x = 100 − 2x**.\n\n**(c)(i) Equilibrium**\n\n50 − x² = 2x + 2 → x² + 2x − 48 = 0 → (x + 8)(x − 6) = 0 → x = 6 (quantity cannot be negative).\n\np = 2(6) + 2 = 14. Equilibrium: **x₀ = 6, p₀ = 14**.\n\n**(c)(ii) Surpluses**\n\nConsumer's surplus = ∫₀⁶ (50 − x²) dx − x₀p₀ = [50x − x³/3]₀⁶ − 6 × 14 = (300 − 72) − 84 = **144**.\n\nProducer's surplus = x₀p₀ − ∫₀⁶ (2x + 2) dx = 84 − [x² + 2x]₀⁶ = 84 − (36 + 12) = **36**.",
+  "marking_points": [
+   "(a) Integration (2 marks), c = 500 and TC(10) = ₦1,100 (2 marks)",
+   "(b) TR = 100x − 2x² (2 marks), p = 100 − 2x (1 mark)",
+   "(c)(i) Quadratic solved, x = 6, p = 14 (2 marks)",
+   "(c)(ii) CS formula and 144 (3 marks)",
+   "(c)(ii) PS formula and 36 (3 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS213-T002",
+  "topic": "1. Integral Calculus Applications",
+  "question": "(a) Evaluate ∫₁² (3x² + 2x) dx. (3 marks)\n\n(b) Find the area enclosed between the line y = 4x and the curve y = x². (4 marks)\n\n(c) Use integration by parts to find ∫x eˣ dx. (3 marks)",
+  "marks": 10,
+  "model_answer": "**(a)** ∫₁² (3x² + 2x) dx = [x³ + x²]₁² = (8 + 4) − (1 + 1) = **10**.\n\n**(b) Area between curves**\n\nIntersections: 4x = x² → x(x − 4) = 0 → x = 0 or x = 4. Between 0 and 4 the line is above the curve (at x = 1: 4 > 1).\n\nArea = ∫₀⁴ (4x − x²) dx = [2x² − x³/3]₀⁴ = 32 − 64/3 = **32/3 ≈ 10.67 square units**.\n\n**(c) Integration by parts: ∫u dv = uv − ∫v du**\n\nLet u = x, so du = dx; dv = eˣ dx, so v = eˣ.\n\n∫x eˣ dx = x eˣ − ∫eˣ dx = x eˣ − eˣ + c = **eˣ(x − 1) + c**.",
+  "marking_points": [
+   "(a) Correct integral and limits, answer 10 (3 marks)",
+   "(b) Limits x = 0 and x = 4 (1 mark); correct integrand (1 mark); 32/3 (2 marks)",
+   "(c) Choice of u and dv (1 mark); eˣ(x − 1) + c (2 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS213-T003",
+  "topic": "2. Algebraic, Exponential and Logarithmic Functions",
+  "question": "(a) Solve the quadratic equation 2x² − 7x + 3 = 0. (3 marks)\n\n(b) Solve the simultaneous equations 2x + 3y = 12 and x − y = 1. (3 marks)\n\n(c) Solve: (i) 3^(2x − 1) = 27; (ii) log₂x + log₂(x − 2) = 3. (5 marks)\n\n(d) The population of a town grows according to P = P₀e^(0.05t), where t is in years. How long will the population take to double? (4 marks)",
+  "marks": 15,
+  "model_answer": "**(a)** 2x² − 7x + 3 = 0 → (2x − 1)(x − 3) = 0 → **x = ½ or x = 3**.\n\n(Check with the formula: x = [7 ± √(49 − 24)] ÷ 4 = (7 ± 5) ÷ 4 = 3 or ½.)\n\n**(b)** From x − y = 1, x = 1 + y. Substitute: 2(1 + y) + 3y = 12 → 5y = 10 → **y = 2**, so **x = 3**.\n\n**(c)(i)** 27 = 3³, so 2x − 1 = 3 → **x = 2**.\n\n**(c)(ii)** log₂[x(x − 2)] = 3 → x(x − 2) = 2³ = 8 → x² − 2x − 8 = 0 → (x − 4)(x + 2) = 0.\n\nx = −2 is rejected, because the log of a negative number is not defined. **x = 4**.\n\n**(d) Doubling time**\n\n2P₀ = P₀e^(0.05t) → e^(0.05t) = 2 → 0.05t = ln 2 → t = 0.6931 ÷ 0.05 = **13.86 years**.",
+  "marking_points": [
+   "(a) Factorisation or formula, x = ½ or 3 (3 marks)",
+   "(b) Substitution and x = 3, y = 2 (3 marks)",
+   "(c)(i) x = 2 (2 marks)",
+   "(c)(ii) Combine logs, quadratic, x = 4 with x = −2 rejected (3 marks)",
+   "(d) e^(0.05t) = 2, take logs, t = 13.86 years (4 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS213-T004",
+  "topic": "3. Differentiation and Marginal Analysis",
+  "question": "(a) Differentiate with respect to x:\n\n(i) y = (x² + 1)(3x − 2); (ii) y = (2x + 1)/(x − 3); (iii) y = (x² + 5)⁴; (iv) y = x²e^(3x). (8 marks)\n\n(b) A firm's total cost function is TC = 2q³ − 15q² + 40q + 300. Find the marginal cost function and the marginal cost when q = 5. (3 marks)\n\n(c) The demand function for a product is Q = 100 − 2P. Calculate the price elasticity of demand when P = ₦20, and state what the firm should do to its price if it wants to raise total revenue. (4 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Derivatives**\n\n(i) **Product rule:** dy/dx = (x² + 1)(3) + (3x − 2)(2x) = 3x² + 3 + 6x² − 4x = **9x² − 4x + 3**.\n\n(ii) **Quotient rule:** dy/dx = [(x − 3)(2) − (2x + 1)(1)] ÷ (x − 3)² = (2x − 6 − 2x − 1) ÷ (x − 3)² = **−7 ÷ (x − 3)²**.\n\n(iii) **Chain rule:** dy/dx = 4(x² + 5)³ × 2x = **8x(x² + 5)³**.\n\n(iv) **Product rule with an exponential:** dy/dx = x² × 3e^(3x) + e^(3x) × 2x = **e^(3x)(3x² + 2x)**.\n\n**(b) Marginal cost**\n\nMC = d(TC)/dq = **6q² − 30q + 40**. At q = 5: MC = 150 − 150 + 40 = **₦40**.\n\n**(c) Price elasticity of demand**\n\nAt P = 20, Q = 100 − 40 = 60. dQ/dP = −2.\n\nElasticity = (dQ/dP) × (P/Q) = −2 × 20/60 = **−0.67**.\n\n\\|e\\| = 0.67 < 1, so demand is **inelastic**. A rise in price causes a smaller percentage fall in quantity, so the firm should **raise its price** to increase total revenue.",
+  "marking_points": [
+   "(a) Each derivative correct (2 marks each) (8 marks)",
+   "(b) MC = 6q² − 30q + 40 and MC(5) = ₦40 (3 marks)",
+   "(c) Formula and e = −0.67 (2 marks); inelastic (1 mark); raise price (1 mark)"
+  ]
+ },
+ {
+  "id": "LAG-ACS213-T005",
+  "topic": "4. Optimisation and Growth Models",
+  "question": "(a) A monopolist faces the demand function p = 120 − 2q and the total cost function TC = q² + 30q + 100. Find the output and price that maximise profit, confirm that it is a maximum, and calculate the maximum profit. (7 marks)\n\n(b) A firm makes two products, x and y. Its profit function is π = 100x + 80y − 2x² − 2xy − 3y². Find the quantities that maximise profit, show that the profit is a maximum, and calculate it. (8 marks)\n\n(c) Use the Lagrange multiplier method to maximise the utility function U = xy subject to the budget constraint 2x + 4y = 80. (5 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Single-product profit maximisation**\n\nTR = pq = 120q − 2q². Profit π = TR − TC = 120q − 2q² − q² − 30q − 100 = −3q² + 90q − 100.\n\ndπ/dq = −6q + 90 = 0 → **q = 15**.\n\nd²π/dq² = −6 < 0, so this is a **maximum**.\n\nPrice p = 120 − 2(15) = **₦90**. Maximum profit π = −3(225) + 90(15) − 100 = −675 + 1,350 − 100 = **₦575**.\n\n**(b) Two-variable optimisation**\n\nFirst-order conditions:\n\n- πₓ = 100 − 4x − 2y = 0 ... (1)\n- π_y = 80 − 2x − 6y = 0 ... (2)\n\nFrom (2), x = 40 − 3y. Substitute in (1): 100 − 160 + 12y − 2y = 0 → 10y = 60 → **y = 6**, then **x = 22**.\n\nSecond-order conditions: πₓₓ = −4, π_yy = −6, πₓ_y = −2.\n\nD = πₓₓπ_yy − (πₓ_y)² = 24 − 4 = 20 > 0 and πₓₓ < 0, so the point is a **maximum**.\n\nπ = 100(22) + 80(6) − 2(484) − 2(22)(6) − 3(36) = 2,200 + 480 − 968 − 264 − 108 = **₦1,340**.\n\n**(c) Lagrange multiplier**\n\nL = xy − λ(2x + 4y − 80).\n\n- ∂L/∂x = y − 2λ = 0 → y = 2λ\n- ∂L/∂y = x − 4λ = 0 → x = 4λ\n- ∂L/∂λ = −(2x + 4y − 80) = 0\n\nSubstitute: 2(4λ) + 4(2λ) = 80 → 16λ = 80 → **λ = 5**, so **x = 20, y = 10**, and maximum **U = 200**.\n\nλ = 5 is the extra utility from one more naira of budget.",
+  "marking_points": [
+   "(a) Profit function (2 marks); q = 15 (2 marks); second derivative check (1 mark); p = ₦90 and π = ₦575 (2 marks)",
+   "(b) Partial derivatives set to zero (2 marks); x = 22, y = 6 (3 marks); second-order test D = 20 > 0 (2 marks); π = ₦1,340 (1 mark)",
+   "(c) Lagrangian and three conditions (3 marks); x = 20, y = 10, λ = 5, U = 200 (2 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS213-T006",
+  "topic": "5. Demand, Supply, Cost, Revenue and Break-even",
+  "question": "(a) The demand and supply functions for a commodity are p = 60 − 2q and p = 3q + 10.\n\n(i) Find the market equilibrium. (3 marks)\n\n(ii) The government imposes a tax of ₦5 per unit on suppliers. Find the new equilibrium, the share of the tax borne by consumers and producers, and the government's tax revenue. (6 marks)\n\n(b) A firm has fixed costs of ₦200,000. Each unit sells for ₦2,500 and has a variable cost of ₦1,500.\n\n(i) Find the break-even quantity. (2 marks)\n\n(ii) How many units must be sold to make a profit of ₦100,000? (2 marks)\n\n(iii) If 350 units are sold, find the margin of safety in units and as a percentage of sales. (2 marks)",
+  "marks": 15,
+  "model_answer": "**(a)(i) Equilibrium**\n\n60 − 2q = 3q + 10 → 5q = 50 → **q = 10**, **p = 60 − 20 = ₦40**.\n\n**(a)(ii) Effect of a ₦5 tax**\n\nThe supply curve shifts up by ₦5: p = 3q + 15.\n\n60 − 2q = 3q + 15 → 5q = 45 → **q = 9**; consumers pay **p = ₦42**; producers receive 42 − 5 = **₦37**.\n\n- Consumers' share = 42 − 40 = **₦2 per unit**.\n- Producers' share = 40 − 37 = **₦3 per unit**.\n- Tax revenue = 5 × 9 = **₦45**.\n\n**(b) Break-even analysis**\n\nContribution per unit = 2,500 − 1,500 = ₦1,000.\n\n(i) Break-even quantity = fixed costs ÷ contribution = 200,000 ÷ 1,000 = **200 units**.\n\n(ii) Units for target profit = (200,000 + 100,000) ÷ 1,000 = **300 units**.\n\n(iii) Margin of safety = 350 − 200 = **150 units**, or 150 ÷ 350 × 100 = **42.9%** of sales.",
+  "marking_points": [
+   "(a)(i) q = 10, p = ₦40 (3 marks)",
+   "(a)(ii) New supply function (1 mark); q = 9, p = ₦42 (2 marks); burdens ₦2 and ₦3 (2 marks); revenue ₦45 (1 mark)",
+   "(b)(i) Contribution ₦1,000 and 200 units (2 marks)",
+   "(b)(ii) 300 units (2 marks)",
+   "(b)(iii) 150 units, 42.9% (2 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS213-T007",
+  "topic": "6. Mathematics of Finance",
+  "question": "(a) Calculate the amount that ₦2,000,000 will grow to in 3 years at 15% per annum compounded monthly, and the effective annual rate. (5 marks)\n\n(b) Find the present value of an annuity of ₦100,000 a year for 5 years, received at the end of each year, if money is worth 12% per annum. (4 marks)\n\n(c) A project costs ₦500,000 now and will produce cash inflows of ₦200,000, ₦250,000 and ₦150,000 at the end of years 1, 2 and 3. Using a discount rate of 10%, calculate the net present value and advise whether the project should be accepted. (6 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Monthly compounding**\n\nA = P(1 + r/m)^(mn) = 2,000,000 × (1 + 0.15/12)³⁶ = 2,000,000 × 1.0125³⁶ = 2,000,000 × 1.563944 = **₦3,127,887.64**.\n\nEffective annual rate = (1.0125)¹² − 1 = 1.160755 − 1 = **16.08%**.\n\n**(b) Present value of an annuity**\n\nPV = A × [1 − (1 + r)⁻ⁿ] ÷ r = 100,000 × [1 − 1.12⁻⁵] ÷ 0.12 = 100,000 × 3.604776 = **₦360,477.62**.\n\n**(c) Net present value**\n\n| Year | Cash flow ₦ | Discount factor (10%) | Present value ₦ |\n|---|---:|---:|---:|\n| 0 | (500,000) | 1.0000 | (500,000.00) |\n| 1 | 200,000 | 1/1.1 = 0.9091 | 181,818.18 |\n| 2 | 250,000 | 1/1.21 = 0.8264 | 206,611.57 |\n| 3 | 150,000 | 1/1.331 = 0.7513 | 112,697.22 |\n| | | **NPV** | **1,126.97** |\n\nThe NPV is **positive (₦1,126.97)**, so the project earns slightly more than 10% and should be **accepted**, although the margin is small.",
+  "marking_points": [
+   "(a) Formula and ₦3,127,887.64 (3 marks); EAR 16.08% (2 marks)",
+   "(b) Formula and ₦360,477.62 (4 marks)",
+   "(c) Discounting each cash flow (3 marks); NPV ₦1,126.97 (2 marks); accept (1 mark)"
+  ]
+ },
+ {
+  "id": "LAG-ACS213-T008",
+  "topic": "7. Vectors and Matrices",
+  "question": "(a) Solve the following system of equations using Cramer's rule:\n\n- x + y + z = 6\n- 2x − y + 3z = 9\n- x + 2y − z = 2\n\n(12 marks)\n\n(b) A shop sells three products, P, Q and R, at ₦200, ₦150 and ₦100 each. On Monday it sold 10, 20 and 15 units; on Tuesday it sold 12, 18 and 20 units. Use matrix multiplication to find the revenue for each day. (5 marks)\n\n(c) Distinguish between a matrix and a determinant. (3 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Cramer's rule**\n\nCoefficient matrix A = [1 1 1; 2 −1 3; 1 2 −1].\n\n\\|A\\| = 1[(−1)(−1) − (3)(2)] − 1[(2)(−1) − (3)(1)] + 1[(2)(2) − (−1)(1)]\n= 1(1 − 6) − 1(−2 − 3) + 1(4 + 1) = −5 + 5 + 5 = **5**.\n\nReplace each column in turn with the constants (6, 9, 2):\n\n- Dₓ = |6 1 1; 9 −1 3; 2 2 −1| = 6(1 − 6) − 1(−9 − 6) + 1(18 + 2) = −30 + 15 + 20 = **5**\n- D_y = |1 6 1; 2 9 3; 1 2 −1| = 1(−9 − 6) − 6(−2 − 3) + 1(4 − 9) = −15 + 30 − 5 = **10**\n- D_z = |1 1 6; 2 −1 9; 1 2 2| = 1(−2 − 18) − 1(4 − 9) + 6(4 + 1) = −20 + 5 + 30 = **15**\n\nx = Dₓ/|A| = 5/5 = **1**; y = 10/5 = **2**; z = 15/5 = **3**.\n\n*Check:* 1 + 2 + 3 = 6 ✓; 2 − 2 + 9 = 9 ✓; 1 + 4 − 3 = 2 ✓.\n\n**(b) Revenue by matrix multiplication**\n\nQuantity matrix Q (rows = days) × price vector:\n\n[10 20 15; 12 18 20] × [200; 150; 100]\n\n- Monday: 10(200) + 20(150) + 15(100) = 2,000 + 3,000 + 1,500 = **₦6,500**\n- Tuesday: 12(200) + 18(150) + 20(100) = 2,400 + 2,700 + 2,000 = **₦7,100**\n\nRevenue vector = [6,500; 7,100].\n\n**(c) Matrix and determinant**\n\n- A **matrix** is a rectangular array of numbers in rows and columns; it has no single value and can be of any order (m × n).\n- A **determinant** is a single number calculated from a **square** matrix only. A matrix is written in brackets [ ]; a determinant between vertical bars | |. If the determinant is zero, the matrix has no inverse (it is singular).",
+  "marking_points": [
+   "(a) |A| = 5 with correct expansion (3 marks)",
+   "(a) Dₓ = 5, D_y = 10, D_z = 15 (2 marks each) (6 marks)",
+   "(a) x = 1, y = 2, z = 3 with check (3 marks)",
+   "(b) Correct set-up (2 marks); ₦6,500 and ₦7,100 (3 marks)",
+   "(c) Matrix = array; determinant = single value of a square matrix (3 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS213-T009",
+  "topic": "8. Sequences and Series",
+  "question": "(a) A graduate starts work on an annual salary of ₦600,000 and receives a fixed increment of ₦50,000 each year.\n\n(i) What will the salary be in the 10th year? (2 marks)\n\n(ii) What is the total salary earned over the first 10 years? (3 marks)\n\n(b) A machine bought for ₦2,000,000 loses 20% of its value at the start of each year. Find its value after 5 years. (3 marks)\n\n(c) A company sold 10,000 units in its first year, and sales grow by 5% a year. Find total sales over the first 6 years. (4 marks)\n\n(d) Find the sum to infinity of the series 12 + 6 + 3 + 1.5 + … (3 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Arithmetic progression: a = 600,000, d = 50,000**\n\n(i) Tₙ = a + (n − 1)d = 600,000 + 9 × 50,000 = **₦1,050,000**.\n\n(ii) Sₙ = n/2 [2a + (n − 1)d] = 10/2 × [1,200,000 + 450,000] = 5 × 1,650,000 = **₦8,250,000**.\n\n**(b) Geometric decline: r = 0.8**\n\nValue after 5 years = 2,000,000 × 0.8⁵ = 2,000,000 × 0.32768 = **₦655,360**.\n\n**(c) Geometric series: a = 10,000, r = 1.05, n = 6**\n\nSₙ = a(rⁿ − 1)/(r − 1) = 10,000 × (1.05⁶ − 1)/0.05 = 10,000 × 6.801913 = **68,019 units** (68,019.13).\n\n**(d) Sum to infinity: a = 12, r = ½ (|r| < 1)**\n\nS∞ = a ÷ (1 − r) = 12 ÷ 0.5 = **24**.",
+  "marking_points": [
+   "(a)(i) Tₙ formula and ₦1,050,000 (2 marks)",
+   "(a)(ii) Sₙ formula and ₦8,250,000 (3 marks)",
+   "(b) r = 0.8 and ₦655,360 (3 marks)",
+   "(c) GP sum formula and 68,019 units (4 marks)",
+   "(d) r = ½, S∞ = 24 (3 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS213-T010",
+  "topic": "9. Set Theory",
+  "question": "(a) In a survey of 120 traders at Mile 12 market, 60 sell rice, 50 sell beans and 45 sell garri. 20 sell rice and beans, 15 sell beans and garri, 18 sell rice and garri, and 8 sell all three.\n\n(i) Draw a Venn diagram (or show the regions) for the data. (4 marks)\n\n(ii) How many traders sell none of the three items? (2 marks)\n\n(iii) How many sell exactly one item, and how many sell exactly two items? (3 marks)\n\n(b) Given U = {1, 2, 3, 4, 5, 6, 7, 8}, A = {1, 2, 3, 4} and B = {3, 4, 5, 6}, find A ∪ B, A ∩ B, A′ and A − B. (4 marks)\n\n(c) If P = {a, b} and Q = {1, 2, 3}, write down P × Q and state n(P × Q). (2 marks)",
+  "marks": 15,
+  "model_answer": "**(a)(i) Regions of the Venn diagram**\n\nStart from the centre and work outwards:\n\n- All three (R ∩ B ∩ G): **8**\n- Rice and beans only: 20 − 8 = **12**\n- Beans and garri only: 15 − 8 = **7**\n- Rice and garri only: 18 − 8 = **10**\n- Rice only: 60 − 12 − 10 − 8 = **30**\n- Beans only: 50 − 12 − 7 − 8 = **23**\n- Garri only: 45 − 10 − 7 − 8 = **20**\n\n**(a)(ii) None of the three**\n\nn(R ∪ B ∪ G) = 60 + 50 + 45 − 20 − 15 − 18 + 8 = **110**. None = 120 − 110 = **10 traders**.\n\n(Check: 30 + 23 + 20 + 12 + 7 + 10 + 8 = 110 ✓)\n\n**(a)(iii)**\n\n- Exactly one item = 30 + 23 + 20 = **73 traders**.\n- Exactly two items = 12 + 7 + 10 = **29 traders**.\n\n**(b) Set operations**\n\n- A ∪ B = **{1, 2, 3, 4, 5, 6}**\n- A ∩ B = **{3, 4}**\n- A′ = **{5, 6, 7, 8}**\n- A − B = **{1, 2}**\n\n**(c) Cartesian product**\n\nP × Q = **{(a, 1), (a, 2), (a, 3), (b, 1), (b, 2), (b, 3)}**; n(P × Q) = 2 × 3 = **6**.",
+  "marking_points": [
+   "(a)(i) All seven regions correct (4 marks)",
+   "(a)(ii) Union 110 and none = 10 (2 marks)",
+   "(a)(iii) Exactly one = 73 (1.5 marks), exactly two = 29 (1.5 marks)",
+   "(b) Each set operation correct (1 mark each) (4 marks)",
+   "(c) Six ordered pairs and n = 6 (2 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS213-T011",
+  "topic": "10. Consumption and Market Penetration",
+  "question": "(a) In a simple economy, the consumption function is C = 200 + 0.75Y and investment is fixed at I = 100.\n\n(i) State the marginal propensity to consume and the marginal propensity to save. (2 marks)\n\n(ii) Find the saving function. (2 marks)\n\n(iii) Find the equilibrium level of national income, the consumption at that level, and the investment multiplier. (5 marks)\n\n(b) The number of households using a new mobile banking app is modelled by P(t) = 1,000,000(1 − e^(−0.3t)), where t is the number of years since launch.\n\n(i) How many households will be using the app after 5 years? (3 marks)\n\n(ii) How long will it take for the app to reach half of the market? (3 marks)",
+  "marks": 15,
+  "model_answer": "**(a)(i)** MPC = dC/dY = **0.75**; MPS = 1 − MPC = **0.25**.\n\n**(a)(ii)** S = Y − C = Y − 200 − 0.75Y = **−200 + 0.25Y**.\n\n**(a)(iii) Equilibrium income**\n\nY = C + I → Y = 200 + 0.75Y + 100 → 0.25Y = 300 → **Y = 1,200**.\n\nConsumption C = 200 + 0.75(1,200) = **1,100**. (Check: saving = 1,200 − 1,100 = 100 = investment ✓.)\n\nMultiplier = 1 ÷ (1 − MPC) = 1 ÷ MPS = 1 ÷ 0.25 = **4**: each ₦1 increase in investment raises income by ₦4.\n\n**(b)(i) After 5 years**\n\nP(5) = 1,000,000(1 − e^(−1.5)) = 1,000,000(1 − 0.223130) = **776,870 households** (776,869.84).\n\n**(b)(ii) Half the market**\n\n500,000 = 1,000,000(1 − e^(−0.3t)) → e^(−0.3t) = 0.5 → −0.3t = ln 0.5 → t = 0.6931 ÷ 0.3 = **2.31 years**.",
+  "marking_points": [
+   "(a)(i) MPC 0.75, MPS 0.25 (2 marks)",
+   "(a)(ii) S = −200 + 0.25Y (2 marks)",
+   "(a)(iii) Y = 1,200 (2 marks), C = 1,100 (1 mark), multiplier 4 (2 marks)",
+   "(b)(i) e^(−1.5) and 776,870 households (3 marks)",
+   "(b)(ii) Log step and t = 2.31 years (3 marks)"
+  ]
+ }
+]

@@ -434,6 +434,9 @@ const IMPORTS = [
   // Part A of the rest of her 13 Dec update: six banks gain only her new questions (and BUA203 follows LAG-ACS209), her
   // LAG-FIN343 file of 13 Dec rewords one explanation, and ACC-CM303's first bank (update-13dec-a-config.cjs).
   ...require('../update-13dec-a-config.cjs').bankImports(),
+  // The owner's calculations update of 20 Dec 2026 (calc-20dec-config.cjs): her question-context fix on 37 banks, her new
+  // questions on 19, and the four copies following their sources.
+  ...require('../calc-20dec-config.cjs').bankImports(),
 ]
 
 module.exports = { IMPORTS }

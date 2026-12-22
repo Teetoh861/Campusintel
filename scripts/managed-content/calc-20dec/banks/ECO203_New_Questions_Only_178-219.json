@@ -1,0 +1,548 @@
+[
+ {
+  "id": "ECO203-178",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "Real GDP rose from ₦500 billion to ₦540 billion. The growth rate is:",
+  "options": {
+   "A": "8%",
+   "B": "7.4%",
+   "C": "40%",
+   "D": "108%"
+  },
+  "answer": "A",
+  "explanation": "8%.\nFormula: Growth = (new − old) ÷ old × 100\nStep 1: (540 − 500) ÷ 500 × 100 = 8.\nWatch out: 7.4% divides by the new value."
+ },
+ {
+  "id": "ECO203-179",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "Real GDP rose from ₦600bn to ₦630bn while population rose from 30m to 31.5m. Real GDP per capita:",
+  "options": {
+   "A": "Rose by 5%",
+   "B": "Did not change (₦20,000 both years)",
+   "C": "Fell by 5%",
+   "D": "Rose by 10%"
+  },
+  "answer": "B",
+  "explanation": "No change.\nFormula: Per capita = real GDP ÷ population\nStep 1: 600bn ÷ 30m = ₦20,000.\nStep 2: 630bn ÷ 31.5m = ₦20,000.\nWatch out: Output and population both grew 5%."
+ },
+ {
+  "id": "ECO203-180",
+  "topic": "3. Goals of Macroeconomics",
+  "question": "The labour force is 60 million and 7.2 million are unemployed. The unemployment rate is:",
+  "options": {
+   "A": "7.2%",
+   "B": "8.33%",
+   "C": "12%",
+   "D": "13.6%"
+  },
+  "answer": "C",
+  "explanation": "12%.\nFormula: Unemployment rate = unemployed ÷ labour force × 100\nStep 1: 7.2 ÷ 60 × 100 = 12.\nWatch out: Divide by the labour force, not the employed."
+ },
+ {
+  "id": "ECO203-181",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "Qd = 120 − 3P and Qs = −30 + 2P. Equilibrium price is:",
+  "options": {
+   "A": "18",
+   "B": "90",
+   "C": "150",
+   "D": "30"
+  },
+  "answer": "D",
+  "explanation": "P = 30.\nFormula: P = (a + c) ÷ (b + d)\nStep 1: 120 − 3P = −30 + 2P → 150 = 5P → P = 30.\nWatch out: Move −30 across carefully: 120 + 30."
+ },
+ {
+  "id": "ECO203-182",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "Qd = 120 − 3P and Qs = −30 + 2P (P* = 30). At P = 25 there is:",
+  "options": {
+   "A": "Excess demand of 25",
+   "B": "Excess supply of 25",
+   "C": "Excess demand of 5",
+   "D": "Equilibrium"
+  },
+  "answer": "A",
+  "explanation": "Excess demand of 25.\nFormula: Excess demand = Qd − Qs\nStep 1: Qd = 120 − 75 = 45; Qs = −30 + 50 = 20.\nStep 2: 45 − 20 = 25.\nWatch out: Below equilibrium price, demand exceeds supply."
+ },
+ {
+  "id": "ECO203-183",
+  "topic": "4. Economic Models and Equilibrium",
+  "question": "Y = C + I, C = 80 + 0.75Y and I = 40. Equilibrium income is:",
+  "options": {
+   "A": "160",
+   "B": "480",
+   "C": "120",
+   "D": "533.33"
+  },
+  "answer": "B",
+  "explanation": "480.\nFormula: Y = (a + I) ÷ (1 − b)\nStep 1: (80 + 40) ÷ 0.25 = 480.\nWatch out: Divide by (1 − b), not b."
+ },
+ {
+  "id": "ECO203-184",
+  "topic": "5. National Income Accounting",
+  "question": "C = 500, I = 120, G = 180, X = 90, M = 110 (₦bn). GDP at market prices is:",
+  "options": {
+   "A": "₦1,000bn",
+   "B": "₦800bn",
+   "C": "₦780bn",
+   "D": "₦760bn"
+  },
+  "answer": "C",
+  "explanation": "₦780bn.\nFormula: GDP = C + I + G + (X − M)\nStep 1: 500 + 120 + 180 + (90 − 110) = 780.\nWatch out: Subtract imports."
+ },
+ {
+  "id": "ECO203-185",
+  "topic": "5. National Income Accounting",
+  "question": "GDP is ₦780bn and net factor income from abroad is −₦30bn. GNP is:",
+  "options": {
+   "A": "₦810bn",
+   "B": "₦780bn",
+   "C": "₦720bn",
+   "D": "₦750bn"
+  },
+  "answer": "D",
+  "explanation": "₦750bn.\nFormula: GNP = GDP + NFIA\nStep 1: 780 + (−30) = 750.\nWatch out: A negative NFIA lowers GNP below GDP."
+ },
+ {
+  "id": "ECO203-186",
+  "topic": "5. National Income Accounting",
+  "question": "GNP is ₦750bn, depreciation ₦50bn, indirect taxes ₦60bn and subsidies ₦15bn. National income (NNP at factor cost) is:",
+  "options": {
+   "A": "₦655bn",
+   "B": "₦700bn",
+   "C": "₦625bn",
+   "D": "₦685bn"
+  },
+  "answer": "A",
+  "explanation": "₦655bn.\nFormula: NI = GNP − depreciation − indirect taxes + subsidies\nStep 1: NNP = 750 − 50 = 700.\nStep 2: 700 − 60 + 15 = 655.\nWatch out: Add subsidies; subtract indirect taxes."
+ },
+ {
+  "id": "ECO203-187",
+  "topic": "5. National Income Accounting",
+  "question": "NI ₦655bn; undistributed profits ₦25bn; corporate tax ₦35bn; social security ₦15bn; transfers ₦45bn. Personal income is:",
+  "options": {
+   "A": "₦655bn",
+   "B": "₦625bn",
+   "C": "₦685bn",
+   "D": "₦535bn"
+  },
+  "answer": "B",
+  "explanation": "₦625bn.\nFormula: PI = NI − undistributed profits − corporate tax − social security + transfers\nStep 1: 655 − 25 − 35 − 15 + 45 = 625.\nWatch out: Transfers are added."
+ },
+ {
+  "id": "ECO203-188",
+  "topic": "5. National Income Accounting",
+  "question": "Personal income is ₦625bn and personal income tax ₦55bn. Disposable income is:",
+  "options": {
+   "A": "₦680bn",
+   "B": "₦625bn",
+   "C": "₦570bn",
+   "D": "₦515bn"
+  },
+  "answer": "C",
+  "explanation": "₦570bn.\nFormula: DI = PI − personal income tax\nStep 1: 625 − 55 = 570.\nWatch out: Only personal taxes are deducted at this stage."
+ },
+ {
+  "id": "ECO203-189",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "Base year 2020: maize ₦40 (200 units), beans ₦100 (60 units). 2024: maize ₦60 (240 units), beans ₦130 (70 units). Real GDP in 2024 (2020 prices) is:",
+  "options": {
+   "A": "₦23,500",
+   "B": "₦14,000",
+   "C": "₦19,900",
+   "D": "₦16,600"
+  },
+  "answer": "D",
+  "explanation": "₦16,600.\nFormula: Real GDP = Σ base-year price × current quantity\nStep 1: 40 × 240 + 100 × 70 = 9,600 + 7,000 = 16,600.\nWatch out: Use current quantities with base-year prices."
+ },
+ {
+  "id": "ECO203-190",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "Same economy: nominal GDP 2024 = 60 × 240 + 130 × 70 = ₦23,500 and real GDP = ₦16,600. The GDP deflator is:",
+  "options": {
+   "A": "141.57",
+   "B": "70.64",
+   "C": "100",
+   "D": "123.5"
+  },
+  "answer": "A",
+  "explanation": "141.57.\nFormula: Deflator = nominal ÷ real × 100\nStep 1: 23,500 ÷ 16,600 × 100 = 141.57.\nWatch out: 70.64 inverts the ratio."
+ },
+ {
+  "id": "ECO203-191",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "Nominal GDP is ₦900bn and the GDP deflator 150. Real GDP is:",
+  "options": {
+   "A": "₦1,350bn",
+   "B": "₦600bn",
+   "C": "₦750bn",
+   "D": "₦6bn"
+  },
+  "answer": "B",
+  "explanation": "₦600bn.\nFormula: Real = nominal ÷ deflator × 100\nStep 1: 900 ÷ 150 × 100 = 600.\nWatch out: Divide by the deflator."
+ },
+ {
+  "id": "ECO203-192",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "A basket cost ₦2,000 in the base year and ₦2,700 this year. The CPI this year is:",
+  "options": {
+   "A": "74.07",
+   "B": "700",
+   "C": "135",
+   "D": "127"
+  },
+  "answer": "C",
+  "explanation": "135.\nFormula: CPI = cost now ÷ cost in base year × 100\nStep 1: 2,700 ÷ 2,000 × 100 = 135.\nWatch out: Base-year CPI is 100."
+ },
+ {
+  "id": "ECO203-193",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "The CPI rose from 135 to 162. The inflation rate is:",
+  "options": {
+   "A": "27%",
+   "B": "16.67%",
+   "C": "62%",
+   "D": "20%"
+  },
+  "answer": "D",
+  "explanation": "20%.\nFormula: Inflation = (new − old) ÷ old × 100\nStep 1: (162 − 135) ÷ 135 × 100 = 20.\nWatch out: 27 is the change in index points."
+ },
+ {
+  "id": "ECO203-194",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "A nominal wage of ₦90,000 when the CPI is 180 is worth, in base-year naira:",
+  "options": {
+   "A": "₦50,000",
+   "B": "₦162,000",
+   "C": "₦90,000",
+   "D": "₦45,000"
+  },
+  "answer": "A",
+  "explanation": "₦50,000.\nFormula: Real value = nominal ÷ CPI × 100\nStep 1: 90,000 ÷ 180 × 100 = 50,000.\nWatch out: Divide by the index, then multiply by 100."
+ },
+ {
+  "id": "ECO203-195",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "A deposit pays 15% interest while inflation is 21%. The real interest rate is about:",
+  "options": {
+   "A": "6%",
+   "B": "−6%",
+   "C": "36%",
+   "D": "1.4%"
+  },
+  "answer": "B",
+  "explanation": "About −6%.\nFormula: Real ≈ nominal − inflation\nStep 1: 15 − 21 = −6.\nWatch out: Savers lose purchasing power."
+ },
+ {
+  "id": "ECO203-196",
+  "topic": "6. Components and Derivatives of GDP",
+  "question": "A salary of ₦30,000 was earned when the CPI was 60. In a year when the CPI is 150, it is worth:",
+  "options": {
+   "A": "₦12,000",
+   "B": "₦45,000",
+   "C": "₦75,000",
+   "D": "₦90,000"
+  },
+  "answer": "C",
+  "explanation": "₦75,000.\nFormula: Amount today = amount then × (index now ÷ index then)\nStep 1: 30,000 × (150 ÷ 60) = 75,000.\nWatch out: Scale up by the ratio of the indexes."
+ },
+ {
+  "id": "ECO203-197",
+  "topic": "7. Consumption Theories",
+  "question": "C = 150 + 0.8Y. At Y = 1,000, APC is:",
+  "options": {
+   "A": "0.80",
+   "B": "1.05",
+   "C": "0.15",
+   "D": "0.95"
+  },
+  "answer": "D",
+  "explanation": "0.95.\nFormula: APC = C ÷ Y\nStep 1: C = 150 + 800 = 950.\nStep 2: 950 ÷ 1,000 = 0.95.\nWatch out: 0.80 is the MPC."
+ },
+ {
+  "id": "ECO203-198",
+  "topic": "7. Consumption Theories",
+  "question": "C = 150 + 0.8Y. Break-even income is:",
+  "options": {
+   "A": "750",
+   "B": "187.5",
+   "C": "120",
+   "D": "950"
+  },
+  "answer": "A",
+  "explanation": "750.\nFormula: Break-even Y = a ÷ (1 − b)\nStep 1: 150 ÷ 0.2 = 750.\nWatch out: Divide by MPS, not MPC."
+ },
+ {
+  "id": "ECO203-199",
+  "topic": "7. Consumption Theories",
+  "question": "Consumption rises from 300 to 380 when income rises from 400 to 500. The MPC is:",
+  "options": {
+   "A": "0.76",
+   "B": "0.80",
+   "C": "0.75",
+   "D": "1.25"
+  },
+  "answer": "B",
+  "explanation": "0.80.\nFormula: MPC = ΔC ÷ ΔY\nStep 1: 80 ÷ 100 = 0.8.\nWatch out: APC at 500 is 380 ÷ 500 = 0.76; MPC uses changes."
+ },
+ {
+  "id": "ECO203-200",
+  "topic": "7. Consumption Theories",
+  "question": "Consumption is 60 at Y = 0 and rises by 70 for every 100 rise in income. The consumption function is:",
+  "options": {
+   "A": "C = 70 + 0.6Y",
+   "B": "C = 60 + 0.3Y",
+   "C": "C = 60 + 0.7Y",
+   "D": "C = 0.7 + 60Y"
+  },
+  "answer": "C",
+  "explanation": "C = 60 + 0.7Y.\nFormula: C = a + bY: a = C at Y = 0; b = ΔC ÷ ΔY\nStep 1: a = 60; b = 70 ÷ 100 = 0.7.\nWatch out: The slope is the MPC."
+ },
+ {
+  "id": "ECO203-201",
+  "topic": "8. Savings and Investment Theories",
+  "question": "C = 150 + 0.8Y. The saving function is:",
+  "options": {
+   "A": "S = 150 − 0.2Y",
+   "B": "S = −150 + 0.8Y",
+   "C": "S = 150 + 0.2Y",
+   "D": "S = −150 + 0.2Y"
+  },
+  "answer": "D",
+  "explanation": "S = −150 + 0.2Y.\nFormula: S = Y − C = −a + (1 − b)Y\nStep 1: Y − (150 + 0.8Y) = −150 + 0.2Y.\nWatch out: The intercept is negative."
+ },
+ {
+  "id": "ECO203-202",
+  "topic": "8. Savings and Investment Theories",
+  "question": "S = −80 + 0.25Y. The consumption function is:",
+  "options": {
+   "A": "C = 80 + 0.75Y",
+   "B": "C = −80 + 0.75Y",
+   "C": "C = 80 + 0.25Y",
+   "D": "C = 80 − 0.75Y"
+  },
+  "answer": "A",
+  "explanation": "C = 80 + 0.75Y.\nFormula: C = Y − S\nStep 1: MPC = 1 − 0.25 = 0.75; a = 80.\nWatch out: Change the sign of the intercept."
+ },
+ {
+  "id": "ECO203-203",
+  "topic": "8. Savings and Investment Theories",
+  "question": "A machine costs ₦2,000,000 and is expected to return ₦2,240,000 after one year. Its MEC is:",
+  "options": {
+   "A": "11.2%",
+   "B": "12%",
+   "C": "24%",
+   "D": "8%"
+  },
+  "answer": "B",
+  "explanation": "12%.\nFormula: MEC = (return − cost) ÷ cost × 100\nStep 1: 240,000 ÷ 2,000,000 × 100 = 12.\nWatch out: Invest only if the interest rate is below 12%."
+ },
+ {
+  "id": "ECO203-204",
+  "topic": "8. Savings and Investment Theories",
+  "question": "C = 100 + 0.8Y and I = 60. Equilibrium income is:",
+  "options": {
+   "A": "200",
+   "B": "1,250",
+   "C": "800",
+   "D": "160"
+  },
+  "answer": "C",
+  "explanation": "800.\nFormula: Y = (a + I) ÷ (1 − b)\nStep 1: (100 + 60) ÷ 0.2 = 800.\nWatch out: Check: S = −100 + 0.2(800) = 60 = I."
+ },
+ {
+  "id": "ECO203-205",
+  "topic": "8. Savings and Investment Theories",
+  "question": "C = 100 + 0.8Y, I = 60 (Y = 800). At Y = 700:",
+  "options": {
+   "A": "Inventories pile up and output falls",
+   "B": "The economy is in equilibrium",
+   "C": "Saving exceeds investment",
+   "D": "Aggregate demand exceeds output, so inventories fall and output rises"
+  },
+  "answer": "D",
+  "explanation": "AD > output: inventories fall.\nFormula: AD = C + I\nStep 1: AD = 100 + 560 + 60 = 720 > 700.\nWatch out: Below equilibrium, planned spending exceeds output."
+ },
+ {
+  "id": "ECO203-206",
+  "topic": "8. Savings and Investment Theories",
+  "question": "C = 100 + 0.8Y, I = 60. If autonomous consumption falls to 80 (households try to save more), equilibrium saving becomes:",
+  "options": {
+   "A": "60 (unchanged)",
+   "B": "80",
+   "C": "40",
+   "D": "100"
+  },
+  "answer": "A",
+  "explanation": "60, unchanged.\nFormula: At equilibrium S = I\nStep 1: New Y = (80 + 60) ÷ 0.2 = 700.\nStep 2: S = −80 + 0.2(700) = 60 = I.\nWatch out: This is the paradox of thrift: income falls, saving does not rise."
+ },
+ {
+  "id": "ECO203-207",
+  "topic": "9. The Multiplier Concept",
+  "question": "MPC = 0.75. The investment multiplier is:",
+  "options": {
+   "A": "1.33",
+   "B": "4",
+   "C": "0.25",
+   "D": "7.5"
+  },
+  "answer": "B",
+  "explanation": "4.\nFormula: k = 1 ÷ (1 − MPC)\nStep 1: 1 ÷ 0.25 = 4.\nWatch out: 1.33 is 1 ÷ MPC."
+ },
+ {
+  "id": "ECO203-208",
+  "topic": "9. The Multiplier Concept",
+  "question": "MPS = 0.2 and investment rises by ₦15 billion. Income rises by:",
+  "options": {
+   "A": "₦3 billion",
+   "B": "₦12 billion",
+   "C": "₦75 billion",
+   "D": "₦18.75 billion"
+  },
+  "answer": "C",
+  "explanation": "₦75 billion.\nFormula: ΔY = ΔI ÷ MPS\nStep 1: k = 1 ÷ 0.2 = 5.\nStep 2: 5 × 15 = 75.\nWatch out: Multiply by the multiplier."
+ },
+ {
+  "id": "ECO203-209",
+  "topic": "9. The Multiplier Concept",
+  "question": "MPC = 0.8 and income rises by ₦100 billion after an investment rise. Consumption rises by:",
+  "options": {
+   "A": "₦20 billion",
+   "B": "₦100 billion",
+   "C": "₦500 billion",
+   "D": "₦80 billion"
+  },
+  "answer": "D",
+  "explanation": "₦80 billion.\nFormula: ΔC = MPC × ΔY\nStep 1: 0.8 × 100 = 80.\nWatch out: ₦20 billion is the rise in saving."
+ },
+ {
+  "id": "ECO203-210",
+  "topic": "9. The Multiplier Concept",
+  "question": "Equilibrium income is ₦1,200bn, full-employment income ₦1,500bn and MPC 0.75. The required rise in investment is:",
+  "options": {
+   "A": "₦75 billion",
+   "B": "₦300 billion",
+   "C": "₦225 billion",
+   "D": "₦1,200 billion"
+  },
+  "answer": "A",
+  "explanation": "₦75 billion.\nFormula: ΔI = gap ÷ k\nStep 1: k = 4; gap = 300.\nStep 2: 300 ÷ 4 = 75.\nWatch out: Divide the income gap by the multiplier."
+ },
+ {
+  "id": "ECO203-211",
+  "topic": "9. The Multiplier Concept",
+  "question": "Investment rises by 25 and income rises by 125. The MPC is:",
+  "options": {
+   "A": "0.2",
+   "B": "0.8",
+   "C": "5",
+   "D": "0.25"
+  },
+  "answer": "B",
+  "explanation": "0.8.\nFormula: k = ΔY ÷ ΔI; MPC = 1 − 1/k\nStep 1: k = 125 ÷ 25 = 5.\nStep 2: MPS = 0.2; MPC = 0.8.\nWatch out: 0.2 is the MPS."
+ },
+ {
+  "id": "ECO203-212",
+  "topic": "9. The Multiplier Concept",
+  "question": "Investment falls by ₦8 billion and the multiplier is 4. Income:",
+  "options": {
+   "A": "Falls by ₦8 billion",
+   "B": "Rises by ₦32 billion",
+   "C": "Falls by ₦32 billion",
+   "D": "Falls by ₦2 billion"
+  },
+  "answer": "C",
+  "explanation": "Falls by ₦32 billion.\nFormula: Reverse multiplier: ΔY = k × ΔI\nStep 1: 4 × (−8) = −32.\nWatch out: The multiplier works downwards too."
+ },
+ {
+  "id": "ECO203-213",
+  "topic": "10. The Three-Sector Model",
+  "question": "C = 50 + 0.75Yd, I = 100, G = 150, lump-sum T = 80. Equilibrium income is:",
+  "options": {
+   "A": "1,200",
+   "B": "1,040",
+   "C": "880",
+   "D": "960"
+  },
+  "answer": "D",
+  "explanation": "960.\nFormula: Y = (a − bT + I + G) ÷ (1 − b)\nStep 1: (50 − 60 + 100 + 150) ÷ 0.25 = 240 ÷ 0.25 = 960.\nWatch out: Subtract bT, not T."
+ },
+ {
+  "id": "ECO203-214",
+  "topic": "10. The Three-Sector Model",
+  "question": "With b = 0.75, the government spending multiplier and the tax multiplier are:",
+  "options": {
+   "A": "4 and −3",
+   "B": "4 and −4",
+   "C": "3 and −4",
+   "D": "1.33 and −0.75"
+  },
+  "answer": "A",
+  "explanation": "4 and −3.\nFormula: ΔY/ΔG = 1 ÷ (1 − b); ΔY/ΔT = −b ÷ (1 − b)\nStep 1: 1 ÷ 0.25 = 4.\nStep 2: −0.75 ÷ 0.25 = −3.\nWatch out: The tax multiplier is smaller in size."
+ },
+ {
+  "id": "ECO203-215",
+  "topic": "10. The Three-Sector Model",
+  "question": "b = 0.75. Government spending and taxes both rise by 40. Income rises by:",
+  "options": {
+   "A": "160",
+   "B": "40",
+   "C": "120",
+   "D": "0"
+  },
+  "answer": "B",
+  "explanation": "40.\nFormula: Balanced-budget multiplier = 1\nStep 1: ΔY = 4 × 40 − 3 × 40 = 160 − 120 = 40.\nWatch out: Equal changes in G and T do not cancel out."
+ },
+ {
+  "id": "ECO203-216",
+  "topic": "10. The Three-Sector Model",
+  "question": "b = 0.8. A tax cut of 30 raises income by:",
+  "options": {
+   "A": "150",
+   "B": "30",
+   "C": "120",
+   "D": "24"
+  },
+  "answer": "C",
+  "explanation": "120.\nFormula: ΔY = b × |ΔT| ÷ (1 − b)\nStep 1: 0.8 × 30 ÷ 0.2 = 120.\nWatch out: 150 would be a 30 rise in G."
+ },
+ {
+  "id": "ECO203-217",
+  "topic": "10. The Three-Sector Model",
+  "question": "C = 100 + 0.75Yd, tax rate t = 0.2, I = 100, G = 200. The multiplier is:",
+  "options": {
+   "A": "4",
+   "B": "1.67",
+   "C": "5",
+   "D": "2.5"
+  },
+  "answer": "D",
+  "explanation": "2.5.\nFormula: Multiplier = 1 ÷ [1 − b(1 − t)]\nStep 1: b(1 − t) = 0.75 × 0.8 = 0.6.\nStep 2: 1 ÷ 0.4 = 2.5.\nWatch out: 4 ignores the tax leakage."
+ },
+ {
+  "id": "ECO203-218",
+  "topic": "10. The Three-Sector Model",
+  "question": "C = 100 + 0.75Yd, t = 0.2, I = 100, G = 200 (multiplier 2.5). Equilibrium income and the budget balance are:",
+  "options": {
+   "A": "Y = 1,000; balanced budget (T = G = 200)",
+   "B": "Y = 1,000; surplus of 200",
+   "C": "Y = 1,600; deficit of 200",
+   "D": "Y = 400; deficit of 120"
+  },
+  "answer": "A",
+  "explanation": "Y = 1,000; balanced budget.\nFormula: Y = (a + I + G) ÷ [1 − b(1 − t)]; balance = tY − G\nStep 1: (100 + 100 + 200) × 2.5 = 1,000.\nStep 2: T = 0.2 × 1,000 = 200 = G.\nWatch out: Tax revenue depends on income."
+ },
+ {
+  "id": "ECO203-219",
+  "topic": "10. The Three-Sector Model",
+  "question": "Full-employment income is ₦3,000bn, equilibrium income ₦2,800bn and the spending multiplier 4. Government must raise G by:",
+  "options": {
+   "A": "₦200 billion",
+   "B": "₦800 billion",
+   "C": "₦50 billion",
+   "D": "₦66.7 billion"
+  },
+  "answer": "C",
+  "explanation": "₦50 billion.\nFormula: ΔG = income gap ÷ spending multiplier\nStep 1: Gap = 200; 200 ÷ 4 = 50.\nWatch out: ₦66.7bn would be the tax cut (tax multiplier −3)."
+ }
+]
