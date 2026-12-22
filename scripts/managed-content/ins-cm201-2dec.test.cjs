@@ -29,7 +29,9 @@ test('the optional exam section works for any guide, with or without the separat
     const original = read(code)
     assert.equal('examFocus' in parseCover(original, code), false)
     for (const intro of ['', 'Know the cases.\n\n']) {
-      const source = original.replace('## How to use this guide', '## What to know for the exam\n\n' + intro + '- The main cases.\n- The remedies.\n\n## How to use this guide')
+      // The exam section comes before a law note, which the calculations update of 20 Dec 2026 adds to TAX-CM212's cover.
+      const anchor = original.includes('## The law in this guide') ? '## The law in this guide' : '## How to use this guide'
+      const source = original.replace(anchor, '## What to know for the exam\n\n' + intro + '- The main cases.\n- The remedies.\n\n' + anchor)
       const cover = parseCover(source, code)
       assert.deepEqual(normalizedWritten(coverToMarkdown(cover)), normalizedSource(source))
       assert.equal(cover.examFocus.at(-1).items.length, 2)

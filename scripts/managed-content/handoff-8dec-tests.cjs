@@ -102,7 +102,10 @@ test('each owner ZIP retains its bytes, and every topic and cover round-trips wi
     const row = csv.find(row => row.file === spec.code + '/' + path.basename(file))
     assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'), row.sha256)
     for (const [name, raw] of Object.entries(files).filter(([name]) => /^T\\d+\\.md$/.test(name))) {
-      assert.deepEqual(fs.readFileSync(path.join(__dirname, 'study-guides/source', spec.code, name)), Buffer.from(raw))
+      // The calculations update of 20 Dec 2026 replaced some of these files; its superseded folder keeps the 8 Dec bytes.
+      const kept = path.join(__dirname, 'study-guides/superseded-2026-12-20', spec.code, name)
+      assert.deepEqual(fs.readFileSync(fs.existsSync(kept) ? kept : path.join(__dirname, 'study-guides/source', spec.code, name)),
+        Buffer.from(raw))
       const text = Buffer.from(raw).toString('utf8')
       const parsed = name === 'T0.md' ? parseCover(text, name) : parseTopic(text, name)
       const written = name === 'T0.md' ? coverToMarkdown(parsed) : topicToMarkdown(parsed)
