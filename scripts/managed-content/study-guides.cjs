@@ -40,6 +40,11 @@ const PACK_10DEC_UPDATES = { 'LAG-FIN343': ['T2.md', 'T3.md', 'T4.md', 'T5.md', 
 // The files part A of the owner's 13 Dec 2026 update replaced (update-13dec-a.cjs), as they were the day before.
 const { SUPERSEDED: PACK_13DEC_A_SUPERSEDED, GUIDE_UPDATES: PACK_13DEC_A_UPDATES } = require('./update-13dec-a-config.cjs')
 const PACK_13DEC_A_SUPERSEDED_DIR = path.join(GUIDE_DIR, PACK_13DEC_A_SUPERSEDED)
+// The files the owner's calculations update of 20 Dec 2026 replaced (calc-20dec.cjs), as they were the day before, and the
+// topic files it adds, which no earlier version has.
+const { SUPERSEDED: PACK_20DEC_SUPERSEDED } = require('./calc-20dec-config.cjs')
+const PACK_20DEC_SUPERSEDED_DIR = path.join(GUIDE_DIR, PACK_20DEC_SUPERSEDED)
+const pack20Dec = () => ({ UPDATES: require('./calc-20dec-config.cjs').GUIDE_UPDATES, ADDED: require('./calc-20dec-config.cjs').ADDED_TOPICS })
 /** The files of a course's guide that a later guide replaced whole, which its import read: null when none did. */
 const replacedFiles = code => GUIDE_REPLACEMENTS.find(entry => entry.code === code && !entry.copyOf)?.superseded ?? null
 const MANIFEST_PATH = path.join(GUIDE_DIR, 'manifest.json')
@@ -132,13 +137,14 @@ function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersede
     [PACK_6DEC_SUPERSEDED]: sourceDigests(PACK_6DEC_SUPERSEDED_DIR),
     [PACK_10DEC_SUPERSEDED]: sourceDigests(PACK_10DEC_SUPERSEDED_DIR),
     [require('./handoff-8dec-config.cjs').ARCHIVE]: sourceDigests(require('./handoff-8dec-config.cjs').ARCHIVE_DIR),
-    [PACK_13DEC_A_SUPERSEDED]: sourceDigests(PACK_13DEC_A_SUPERSEDED_DIR) },
+    [PACK_13DEC_A_SUPERSEDED]: sourceDigests(PACK_13DEC_A_SUPERSEDED_DIR),
+    [PACK_20DEC_SUPERSEDED]: sourceDigests(PACK_20DEC_SUPERSEDED_DIR) },
     'study guide sources differ from scripts/managed-content/study-guides/manifest.json')
   // Each pack's superseded files are exactly the files it names, each different from the file that replaced it: her file
   // of the next pack that changes it, or her current file.
   const packs = [[FINAL_PACK_SUPERSEDED, FINAL_PACK_UPDATES], [PACK_1DEC_SUPERSEDED, PACK_1DEC_UPDATES],
     [PACK_2DEC_SUPERSEDED, PACK_2DEC_UPDATES], [PACK_6DEC_SUPERSEDED, PACK_6DEC_UPDATES], [PACK_10DEC_SUPERSEDED, PACK_10DEC_UPDATES],
-    [PACK_13DEC_A_SUPERSEDED, PACK_13DEC_A_UPDATES]]
+    [PACK_13DEC_A_SUPERSEDED, PACK_13DEC_A_UPDATES], [PACK_20DEC_SUPERSEDED, pack20Dec().UPDATES]]
   packs.forEach(([folder, updates], index) => {
     const replaced = committed[folder] ?? {}
     assert.deepEqual(Object.keys(replaced).sort(), Object.entries(updates)
@@ -173,32 +179,39 @@ function checkManifest(dir = SOURCE_DIR, manifestPath = MANIFEST_PATH, supersede
  *  (bua305-6dec.cjs) is in superseded-2026-12-06/ as it was the day before, for every version but 'current', and the files
  *  her LAG-FIN343 update of 10 Dec 2026 replaced (lag-fin343-10dec.cjs) are in superseded-2026-12-10/ in the same way. The
  *  files part A of her 13 Dec 2026 update replaced (update-13dec-a.cjs) are in superseded-2026-12-13-a/ for every version but
- *  'current'; with '2026-12-10', every file is as it was after her update of 10 Dec, the day before part A. */
+ *  'current'; with '2026-12-10', every file is as it was after her update of 10 Dec, the day before part A. The files her
+ *  calculations update of 20 Dec 2026 replaced (calc-20dec.cjs) are in superseded-2026-12-20/ for every version but
+ *  'current'; with '2026-12-19', every file is as it was the day before that update, after every earlier one. */
 function guideFile(code, name, imported) {
-  assert.ok([true, false, '2026-11-30', '2026-12-01', '2026-12-10', 'current'].includes(imported), `${code}/${name}: which version of the file`)
-  const now = imported === 'current' || imported === '2026-12-10'
+  assert.ok([true, false, '2026-11-30', '2026-12-01', '2026-12-10', '2026-12-19', 'current'].includes(imported), `${code}/${name}: which version of the file`)
+  const now = imported === 'current' || imported === '2026-12-10' || imported === '2026-12-19'
+  const latest = imported === 'current' || imported === '2026-12-19'
   const replaced = imported === true && (GUIDE_UPDATES[code]?.includes(name) || replacedFiles(code)?.includes(name))
   const finalPack = (imported === true || imported === false) && FINAL_PACK_UPDATES[code]?.includes(name)
   const pack1Dec = !now && imported !== '2026-12-01' && PACK_1DEC_UPDATES[code]?.includes(name)
   const pack2Dec = !now && PACK_2DEC_UPDATES[code]?.includes(name)
   const pack6Dec = !now && PACK_6DEC_UPDATES[code]?.includes(name)
   const pack10Dec = !now && PACK_10DEC_UPDATES[code]?.includes(name)
-  const pack13DecA = imported !== 'current' && PACK_13DEC_A_UPDATES[code]?.includes(name)
+  const pack13DecA = !latest && PACK_13DEC_A_UPDATES[code]?.includes(name)
+  const handoff = !latest && require('./handoff-8dec-config.cjs').REPLACED.includes(code)
+  const calc20Dec = imported !== 'current' && pack20Dec().UPDATES[code]?.includes(name)
+  assert.ok(imported === 'current' || !pack20Dec().ADDED[code]?.includes(name), `${code}/${name}: a file her update of 20 Dec adds`)
   return fs.readFileSync(path.join(replaced ? SUPERSEDED_DIR : finalPack ? FINAL_PACK_SUPERSEDED_DIR
     : pack1Dec ? PACK_1DEC_SUPERSEDED_DIR : pack2Dec ? PACK_2DEC_SUPERSEDED_DIR : pack6Dec ? PACK_6DEC_SUPERSEDED_DIR
       : pack10Dec ? PACK_10DEC_SUPERSEDED_DIR : pack13DecA ? PACK_13DEC_A_SUPERSEDED_DIR
-      : imported !== 'current' && require('./handoff-8dec-config.cjs').REPLACED.includes(code)
-        ? require('./handoff-8dec-config.cjs').ARCHIVE_DIR : SOURCE_DIR,
+      : handoff ? require('./handoff-8dec-config.cjs').ARCHIVE_DIR : calc20Dec ? PACK_20DEC_SUPERSEDED_DIR : SOURCE_DIR,
   code, name), 'utf8')
 }
 
 /** A guide's cover and topics, as its import read them, with `imported` false as its files were before the final pack, with
  *  '2026-11-30' as her final pack had them, or with 'current' as her current files have them. A guide a later guide
- *  replaced whole has the topics of its superseded files. */
+ *  replaced whole has the topics of its superseded files. A topic her update of 20 Dec 2026 adds is in 'current' alone. */
 function readGuide(code, imported = true) {
   const whole = imported === true ? replacedFiles(code) : null
-  const historical = imported !== 'current' && require('./handoff-8dec-config.cjs').REPLACED.includes(code)
-  const names = (whole ?? fs.readdirSync(path.join(historical ? require('./handoff-8dec-config.cjs').ARCHIVE_DIR : SOURCE_DIR, code))).filter(name => /^T[1-9]\d*\.md$/.test(name))
+  const historical = imported !== 'current' && imported !== '2026-12-19' && require('./handoff-8dec-config.cjs').REPLACED.includes(code)
+  const added = imported === 'current' ? [] : pack20Dec().ADDED[code] ?? []
+  const names = (whole ?? fs.readdirSync(path.join(historical ? require('./handoff-8dec-config.cjs').ARCHIVE_DIR : SOURCE_DIR, code)))
+    .filter(name => /^T[1-9]\d*\.md$/.test(name) && !added.includes(name))
     .sort((a, b) => Number(a.slice(1, -3)) - Number(b.slice(1, -3)))
   const topics = names.map((name, index) => {
     const topic = parseTopic(guideFile(code, name, imported), `${code}/${name}`)

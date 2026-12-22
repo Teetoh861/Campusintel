@@ -46,7 +46,7 @@ function updatePlan(layers, before) {
     const guide = guides.find(g => g.code === spec.code)
     const course = before.courses.find(c => c.slug === spec.contentKey)
     assert.ok(guide && course && guide.courseId === course.courseId)
-    const { cover, topics } = readGuide(code, 'current')
+    const { cover, topics } = readGuide(code, '2026-12-19')
     const bank = layers.later.filter(p => p.code === spec.code).at(-1)
     assert.deepEqual(topics.map(t => t.title), bank.sections)
     const layer = { ...guideLayer(spec.code), code: spec.code, contentKey: spec.contentKey, courseId: course.courseId,

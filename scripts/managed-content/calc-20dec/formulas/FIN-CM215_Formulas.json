@@ -1,0 +1,296 @@
+[
+ {
+  "id": "FIN-CM215-F001",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "2. Spreadsheets",
+  "name": "Order of precedence",
+  "formula": "Brackets → ^ → * and / → + and − (left to right)"
+ },
+ {
+  "id": "FIN-CM215-F002",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "2. Spreadsheets",
+  "name": "Cell references",
+  "formula": "Relative A1; absolute $A$1; mixed $A1 or A$1 (F4 cycles)"
+ },
+ {
+  "id": "FIN-CM215-F003",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "2. Spreadsheets",
+  "name": "Statistical functions",
+  "formula": "=SUM(); =AVERAGE() mean; =MEDIAN(); =MODE(); =STDEV() sample, √[Σ(x − mean)² ÷ (n − 1)]"
+ },
+ {
+  "id": "FIN-CM215-F004",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "2. Spreadsheets",
+  "name": "Rounding functions",
+  "formula": "ROUND nearest; ROUNDUP away from zero; ROUNDDOWN toward zero; INT down to lower integer; TRUNC cuts decimals"
+ },
+ {
+  "id": "FIN-CM215-F005",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "3. Stock Control",
+  "name": "Economic order quantity",
+  "formula": "EOQ = √(2CD ÷ H)"
+ },
+ {
+  "id": "FIN-CM215-F006",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "3. Stock Control",
+  "name": "Holding cost per unit",
+  "formula": "H = price × holding rate (when given as a %)"
+ },
+ {
+  "id": "FIN-CM215-F007",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "3. Stock Control",
+  "name": "Ordering and holding costs",
+  "formula": "Orders = D ÷ Q; ordering cost = C × D ÷ Q; holding cost = H × Q ÷ 2"
+ },
+ {
+  "id": "FIN-CM215-F008",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "3. Stock Control",
+  "name": "Quantity discount decision",
+  "formula": "Total cost = ordering + holding + purchase cost (D × price); choose the lowest"
+ },
+ {
+  "id": "FIN-CM215-F009",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "3. Stock Control",
+  "name": "Reorder level",
+  "formula": "Maximum usage × maximum lead time"
+ },
+ {
+  "id": "FIN-CM215-F010",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "3. Stock Control",
+  "name": "Minimum level",
+  "formula": "ROL − (average usage × average lead time)"
+ },
+ {
+  "id": "FIN-CM215-F011",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "3. Stock Control",
+  "name": "Maximum level",
+  "formula": "ROL + reorder quantity − (minimum usage × minimum lead time)"
+ },
+ {
+  "id": "FIN-CM215-F012",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "3. Stock Control",
+  "name": "Average stock",
+  "formula": "Minimum level + ½ reorder quantity"
+ },
+ {
+  "id": "FIN-CM215-F013",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "3. Stock Control",
+  "name": "Safety stock",
+  "formula": "(Max usage × max lead time) − (average usage × average lead time)"
+ },
+ {
+  "id": "FIN-CM215-F014",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "4. Financial Analysis",
+  "name": "Horizontal analysis",
+  "formula": "(This year − last year) ÷ last year, e.g. =(B2-C2)/C2"
+ },
+ {
+  "id": "FIN-CM215-F015",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "4. Financial Analysis",
+  "name": "Vertical analysis",
+  "formula": "Item ÷ base figure, e.g. =B5/B$2"
+ },
+ {
+  "id": "FIN-CM215-F016",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "4. Financial Analysis",
+  "name": "Liquidity ratios",
+  "formula": "Current = CA ÷ CL; acid-test = (CA − inventory) ÷ CL; cash ratio = (cash + marketable securities) ÷ CL"
+ },
+ {
+  "id": "FIN-CM215-F017",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "4. Financial Analysis",
+  "name": "Receivables turnover",
+  "formula": "Credit sales ÷ average receivables; collection period = 365 ÷ turnover"
+ },
+ {
+  "id": "FIN-CM215-F018",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "4. Financial Analysis",
+  "name": "Inventory turnover",
+  "formula": "Cost of sales ÷ average inventory; inventory days = 365 ÷ turnover"
+ },
+ {
+  "id": "FIN-CM215-F019",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "4. Financial Analysis",
+  "name": "Average balance",
+  "formula": "(Opening + closing) ÷ 2, e.g. =AVERAGE(B13:C13)"
+ },
+ {
+  "id": "FIN-CM215-F020",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "4. Financial Analysis",
+  "name": "Solvency ratios",
+  "formula": "Debt ratio = total liabilities ÷ total assets; debt-to-equity = total liabilities ÷ equity; gearing = long-term debt ÷ (long-term debt + equity)"
+ },
+ {
+  "id": "FIN-CM215-F021",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "4. Financial Analysis",
+  "name": "Interest cover",
+  "formula": "PBIT ÷ interest"
+ },
+ {
+  "id": "FIN-CM215-F022",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "4. Financial Analysis",
+  "name": "Profitability ratios",
+  "formula": "Gross margin = GP ÷ revenue; net margin = PAT ÷ revenue; ROA = PAT ÷ total assets; ROE = PAT ÷ equity; ROCE = PBIT ÷ (total assets − current liabilities)"
+ },
+ {
+  "id": "FIN-CM215-F023",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "4. Financial Analysis",
+  "name": "Market ratios",
+  "formula": "EPS = PAT ÷ shares; P/E = price ÷ EPS; book value per share = equity ÷ shares"
+ },
+ {
+  "id": "FIN-CM215-F024",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "5. Financial Control",
+  "name": "Budget variance",
+  "formula": "Actual − budget; for costs, actual below budget = F"
+ },
+ {
+  "id": "FIN-CM215-F025",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "5. Financial Control",
+  "name": "Variance %",
+  "formula": "=ABS(variance) ÷ budget"
+ },
+ {
+  "id": "FIN-CM215-F026",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "5. Financial Control",
+  "name": "Flexed budget",
+  "formula": "Actual units × budgeted rates; fixed costs unchanged"
+ },
+ {
+  "id": "FIN-CM215-F027",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "5. Financial Control",
+  "name": "Sales volume variance",
+  "formula": "Flexed profit − fixed-budget profit"
+ },
+ {
+  "id": "FIN-CM215-F028",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "5. Financial Control",
+  "name": "Material price variance",
+  "formula": "(Standard price − actual price) × actual quantity"
+ },
+ {
+  "id": "FIN-CM215-F029",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "5. Financial Control",
+  "name": "Material usage variance",
+  "formula": "(Standard quantity for actual output − actual quantity) × standard price"
+ },
+ {
+  "id": "FIN-CM215-F030",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "5. Financial Control",
+  "name": "Labour rate variance",
+  "formula": "(Standard rate − actual rate) × actual hours"
+ },
+ {
+  "id": "FIN-CM215-F031",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "5. Financial Control",
+  "name": "Labour efficiency variance",
+  "formula": "(Standard hours for actual output − actual hours) × standard rate"
+ },
+ {
+  "id": "FIN-CM215-F032",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "5. Financial Control",
+  "name": "PAYE bands (Nigeria Tax Act 2025)",
+  "formula": "0% first ₦800,000; 15% next ₦2,200,000; 18% next ₦9,000,000; 21% next ₦13,000,000; 23% next ₦25,000,000; 25% above ₦50,000,000"
+ },
+ {
+  "id": "FIN-CM215-F033",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "6. Quality Control",
+  "name": "X-bar chart centre line",
+  "formula": "Grand mean of the sample means"
+ },
+ {
+  "id": "FIN-CM215-F034",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "6. Quality Control",
+  "name": "X-bar control limits",
+  "formula": "Grand mean ± A₂ × R̄ (A₂ = 0.577 for samples of 5); or grand mean ± 3σ ÷ √n"
+ },
+ {
+  "id": "FIN-CM215-F035",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "8. Decision Making",
+  "name": "Expected value",
+  "formula": "EV = Σ probability × outcome; in Excel =SUMPRODUCT(probabilities, values)"
+ },
+ {
+  "id": "FIN-CM215-F036",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "8. Decision Making",
+  "name": "Profit (Goal Seek model)",
+  "formula": "Units × (price − variable cost) − fixed costs"
+ },
+ {
+  "id": "FIN-CM215-F037",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "9. Investment",
+  "name": "Net present value",
+  "formula": "NPV = Σ CFₜ ÷ (1 + r)ᵗ − initial outlay"
+ },
+ {
+  "id": "FIN-CM215-F038",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "9. Investment",
+  "name": "NPV in Excel",
+  "formula": "=NPV(rate, Year1:YearN) + Year0"
+ },
+ {
+  "id": "FIN-CM215-F039",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "9. Investment",
+  "name": "Internal rate of return",
+  "formula": "=IRR(values including Year 0); IRR ≈ low + [NPV low ÷ (NPV low − NPV high)] × (high − low)"
+ },
+ {
+  "id": "FIN-CM215-F040",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "9. Investment",
+  "name": "Payback",
+  "formula": "Years before recovery + unrecovered amount ÷ next year's cash flow"
+ },
+ {
+  "id": "FIN-CM215-F041",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "9. Investment",
+  "name": "Loan instalment",
+  "formula": "=PMT(rate, nper, pv) = pv × r ÷ [1 − (1 + r)⁻ⁿ]"
+ },
+ {
+  "id": "FIN-CM215-F042",
+  "course": "FIN-CM215 Applications of Computer in Finance",
+  "topic": "9. Investment",
+  "name": "Future value",
+  "formula": "=FV(rate, nper, pmt, pv) = pv × (1 + r)ⁿ"
+ }
+]

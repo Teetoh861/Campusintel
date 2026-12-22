@@ -1,0 +1,743 @@
+[
+ {
+  "id": "FIN317-128",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "A venture's operating expenses rose from ₦8,000,000 in 2025 to ₦9,200,000 in 2026. The percentage change is:",
+  "options": {
+   "A": "15%",
+   "B": "13.04%",
+   "C": "12%",
+   "D": "1.2%"
+  },
+  "answer": "A",
+  "explanation": "15%.\nFormula: Change % = (Current − Base) ÷ Base × 100\nStep 1: Change = 9,200,000 − 8,000,000 = ₦1,200,000.\nStep 2: 1,200,000 ÷ 8,000,000 × 100 = 15%.\nWatch out: Divide by the base (earlier) year, not the current year: 1.2 ÷ 9.2 = 13.04% is wrong."
+ },
+ {
+  "id": "FIN317-129",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Revenue was ₦60m in the base year 2024 and ₦75m in 2026. The 2026 trend index is:",
+  "options": {
+   "A": "80",
+   "B": "125",
+   "C": "115",
+   "D": "25"
+  },
+  "answer": "B",
+  "explanation": "125.\nFormula: Index = Current year ÷ Base year × 100\nStep 1: 75 ÷ 60 × 100 = 125.\nWatch out: The base year is always 100; 25 is the percentage rise, not the index."
+ },
+ {
+  "id": "FIN317-130",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "A venture has revenue of ₦80m and operating expenses of ₦20m. In a common-size income statement, operating expenses are shown as:",
+  "options": {
+   "A": "400%",
+   "B": "20%",
+   "C": "25%",
+   "D": "80%"
+  },
+  "answer": "C",
+  "explanation": "25%.\nFormula: Item ÷ Revenue × 100\nStep 1: 20 ÷ 80 × 100 = 25%.\nWatch out: In vertical analysis of the income statement, revenue is the 100% base."
+ },
+ {
+  "id": "FIN317-131",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Total assets are ₦50m and inventory is ₦7.5m. In a common-size statement of financial position, inventory is:",
+  "options": {
+   "A": "7.5%",
+   "B": "6.67%",
+   "C": "85%",
+   "D": "15%"
+  },
+  "answer": "D",
+  "explanation": "15%.\nFormula: Item ÷ Total assets × 100\nStep 1: 7.5 ÷ 50 × 100 = 15%.\nWatch out: The balance-sheet base is total assets, not sales."
+ },
+ {
+  "id": "FIN317-132",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "question": "Net profit is ₦3.6m and revenue is ₦45m. Net profit as a percentage of sales is:",
+  "options": {
+   "A": "8%",
+   "B": "12.5%",
+   "C": "3.6%",
+   "D": "80%"
+  },
+  "answer": "A",
+  "explanation": "8%.\nFormula: Net profit ÷ Revenue × 100\nStep 1: 3.6 ÷ 45 × 100 = 8%.\nWatch out: Every ₦100 of sales leaves ₦8 of net profit."
+ },
+ {
+  "id": "FIN317-133",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Current assets are ₦12m (including inventory of ₦5m) and current liabilities are ₦8m. The quick ratio is:",
+  "options": {
+   "A": "1.5 times",
+   "B": "0.875 times",
+   "C": "0.625 times",
+   "D": "1.4 times"
+  },
+  "answer": "B",
+  "explanation": "0.875 times.\nFormula: Quick ratio = (Current assets − Inventory) ÷ Current liabilities\nStep 1: 12 − 5 = ₦7m.\nStep 2: 7 ÷ 8 = 0.875.\nWatch out: 1.5 is the current ratio; the quick ratio leaves out inventory."
+ },
+ {
+  "id": "FIN317-134",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Current assets are ₦12m and current liabilities are ₦8m. Net working capital is:",
+  "options": {
+   "A": "₦20m",
+   "B": "1.5 times",
+   "C": "₦4m",
+   "D": "₦12m"
+  },
+  "answer": "C",
+  "explanation": "₦4m.\nFormula: NWC = Current assets − Current liabilities\nStep 1: 12 − 8 = ₦4m.\nWatch out: NWC is a naira amount, not a ratio."
+ },
+ {
+  "id": "FIN317-135",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Cost of sales is ₦45m and inventory is ₦9m. Days inventory (365-day year) is:",
+  "options": {
+   "A": "5 days",
+   "B": "60.8 days",
+   "C": "20 days",
+   "D": "73 days"
+  },
+  "answer": "D",
+  "explanation": "73 days.\nFormula: Inventory turnover = Cost of sales ÷ Inventory; days = 365 ÷ turnover\nStep 1: Turnover = 45 ÷ 9 = 5 times.\nStep 2: 365 ÷ 5 = 73 days.\nWatch out: Use cost of sales, not sales, for inventory turnover."
+ },
+ {
+  "id": "FIN317-136",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Sales are ₦73m and receivables are ₦10m. The receivables (collection) period is:",
+  "options": {
+   "A": "50 days",
+   "B": "7.3 days",
+   "C": "36.5 days",
+   "D": "73 days"
+  },
+  "answer": "A",
+  "explanation": "50 days.\nFormula: Receivables ÷ Sales × 365\nStep 1: 10 ÷ 73 × 365 = 50 days.\nWatch out: Receivables are compared with sales, not cost of sales."
+ },
+ {
+  "id": "FIN317-137",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Total liabilities are ₦24m and equity is ₦16m. The debt ratio is:",
+  "options": {
+   "A": "150%",
+   "B": "60%",
+   "C": "40%",
+   "D": "66.67%"
+  },
+  "answer": "B",
+  "explanation": "60%.\nFormula: Debt ratio = Total liabilities ÷ Total assets\nStep 1: Total assets = 24 + 16 = ₦40m.\nStep 2: 24 ÷ 40 = 60%.\nWatch out: 1.5 (150%) is debt-to-equity; the debt ratio uses total assets."
+ },
+ {
+  "id": "FIN317-138",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "EBIT is ₦9m and interest is ₦2.25m. Times interest earned is:",
+  "options": {
+   "A": "0.25 times",
+   "B": "6.75 times",
+   "C": "4 times",
+   "D": "11.25 times"
+  },
+  "answer": "C",
+  "explanation": "4 times.\nFormula: TIE = EBIT ÷ Interest\nStep 1: 9 ÷ 2.25 = 4.\nWatch out: Higher TIE means interest is covered more safely."
+ },
+ {
+  "id": "FIN317-139",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "A venture has a net profit margin of 10%, total asset turnover of 2 times and an equity multiplier of 1.5. Its ROE is:",
+  "options": {
+   "A": "13.5%",
+   "B": "20%",
+   "C": "15%",
+   "D": "30%"
+  },
+  "answer": "D",
+  "explanation": "30%.\nFormula: ROE = Net profit margin × Total asset turnover × Equity multiplier\nStep 1: 10% × 2 × 1.5 = 30%.\nWatch out: Multiply the three DuPont parts; do not add them."
+ },
+ {
+  "id": "FIN317-140",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Net profit is ₦6m, total assets ₦50m and equity ₦20m. ROA and ROE are:",
+  "options": {
+   "A": "12% and 30%",
+   "B": "30% and 12%",
+   "C": "12% and 12%",
+   "D": "40% and 30%"
+  },
+  "answer": "A",
+  "explanation": "12% and 30%.\nFormula: ROA = Net profit ÷ Total assets; ROE = Net profit ÷ Equity\nStep 1: ROA = 6 ÷ 50 = 12%.\nStep 2: ROE = 6 ÷ 20 = 30%.\nWatch out: ROE exceeds ROA when part of the assets is financed by debt."
+ },
+ {
+  "id": "FIN317-141",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "A product sells for ₦1,200 with a variable cost of ₦700 a unit. Fixed costs are ₦4,000,000. Break-even units are:",
+  "options": {
+   "A": "3,333 units",
+   "B": "8,000 units",
+   "C": "5,714 units",
+   "D": "800 units"
+  },
+  "answer": "B",
+  "explanation": "8,000 units.\nFormula: Break-even units = Fixed costs ÷ (Price − Variable cost)\nStep 1: Contribution = 1,200 − 700 = ₦500.\nStep 2: 4,000,000 ÷ 500 = 8,000 units.\nWatch out: Divide by contribution, not by the selling price."
+ },
+ {
+  "id": "FIN317-142",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Fixed costs are ₦4,000,000 and the contribution margin ratio is 40%. Break-even revenue is:",
+  "options": {
+   "A": "₦1,600,000",
+   "B": "₦4,000,000",
+   "C": "₦10,000,000",
+   "D": "₦5,600,000"
+  },
+  "answer": "C",
+  "explanation": "₦10,000,000.\nFormula: Break-even revenue = Fixed costs ÷ CM ratio\nStep 1: 4,000,000 ÷ 0.40 = ₦10,000,000.\nWatch out: Dividing by the CM ratio, not multiplying."
+ },
+ {
+  "id": "FIN317-143",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Contribution is ₦500 a unit and fixed costs are ₦4,000,000. Units needed for a profit of ₦1,500,000 are:",
+  "options": {
+   "A": "8,000 units",
+   "B": "3,000 units",
+   "C": "5,000 units",
+   "D": "11,000 units"
+  },
+  "answer": "D",
+  "explanation": "11,000 units.\nFormula: Units = (Fixed costs + Target profit) ÷ Contribution per unit\nStep 1: (4,000,000 + 1,500,000) ÷ 500 = 11,000 units.\nWatch out: Add the target profit to fixed costs before dividing."
+ },
+ {
+  "id": "FIN317-144",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "Fixed costs are ₦4,000,000, including ₦1,000,000 of depreciation. Contribution is ₦500 a unit. Cash break-even is:",
+  "options": {
+   "A": "6,000 units",
+   "B": "8,000 units",
+   "C": "10,000 units",
+   "D": "2,000 units"
+  },
+  "answer": "A",
+  "explanation": "6,000 units.\nFormula: Cash break-even = (Fixed costs − Depreciation) ÷ Contribution per unit\nStep 1: (4,000,000 − 1,000,000) ÷ 500 = 6,000 units.\nWatch out: Cash break-even is lower because depreciation needs no cash."
+ },
+ {
+  "id": "FIN317-145",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "question": "At current sales, contribution is ₦12m and EBIT is ₦4m. If sales rise by 10%, EBIT rises by:",
+  "options": {
+   "A": "10%",
+   "B": "30%",
+   "C": "3.3%",
+   "D": "40%"
+  },
+  "answer": "B",
+  "explanation": "30%.\nFormula: DOL = Contribution ÷ EBIT; % change in EBIT = DOL × % change in sales\nStep 1: DOL = 12 ÷ 4 = 3.\nStep 2: 3 × 10% = 30%.\nWatch out: High fixed costs make EBIT change by a larger percentage than sales."
+ },
+ {
+  "id": "FIN317-146",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "A market has 500,000 potential customers and the venture expects a 3% share. A top-down forecast gives:",
+  "options": {
+   "A": "1,500 customers",
+   "B": "150,000 customers",
+   "C": "15,000 customers",
+   "D": "166,667 customers"
+  },
+  "answer": "C",
+  "explanation": "15,000 customers.\nFormula: Customers = Market size × Share\nStep 1: 500,000 × 0.03 = 15,000.\nWatch out: Top-down starts from the total market; bottom-up builds from capacity."
+ },
+ {
+  "id": "FIN317-147",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "Sales grew from ₦40m in 2023 to ₦57.6m in 2025. The CAGR is:",
+  "options": {
+   "A": "44%",
+   "B": "22%",
+   "C": "14.4%",
+   "D": "20%"
+  },
+  "answer": "D",
+  "explanation": "20%.\nFormula: CAGR = (Ending ÷ Beginning)^(1/n) − 1\nStep 1: n = 2 years; 57.6 ÷ 40 = 1.44.\nStep 2: 1.44^(1/2) = 1.2, so CAGR = 20%.\nWatch out: 44% is the total rise; 22% is the simple average. CAGR compounds."
+ },
+ {
+  "id": "FIN317-148",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "Sales of ₦80m are expected to grow at 15% a year. Forecast sales in year 2 are:",
+  "options": {
+   "A": "₦105.8m",
+   "B": "₦104m",
+   "C": "₦92m",
+   "D": "₦96m"
+  },
+  "answer": "A",
+  "explanation": "₦105.8m.\nFormula: Sₜ = S₀ × (1 + g)ᵗ\nStep 1: 80 × 1.15² = 80 × 1.3225 = ₦105.8m.\nWatch out: ₦104m adds 15% of ₦80m twice; growth compounds."
+ },
+ {
+  "id": "FIN317-149",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "Current sales are ₦40m and receivables ₦6m; receivables vary with sales. Using the percent-of-sales method, receivables at forecast sales of ₦50m are:",
+  "options": {
+   "A": "₦7.2m",
+   "B": "₦7.5m",
+   "C": "₦6m",
+   "D": "₦8m"
+  },
+  "answer": "B",
+  "explanation": "₦7.5m.\nFormula: Forecast item = (Item ÷ Current sales) × Forecast sales\nStep 1: 6 ÷ 40 = 15%.\nStep 2: 0.15 × 50 = ₦7.5m.\nWatch out: Items that vary with sales keep the same percentage of sales."
+ },
+ {
+  "id": "FIN317-150",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "Assets that grow with sales are 60% of sales, spontaneous liabilities are 10% of sales, sales rise from ₦100m to ₦120m, the net margin is 5% and retention is 50%. AFN is:",
+  "options": {
+   "A": "₦10m",
+   "B": "₦7.5m",
+   "C": "₦7m",
+   "D": "₦4m"
+  },
+  "answer": "C",
+  "explanation": "₦7m.\nFormula: AFN = (A* ÷ S₀)ΔS − (L* ÷ S₀)ΔS − M × S₁ × b\nStep 1: Assets: 0.6 × 20 = ₦12m; liabilities: 0.1 × 20 = ₦2m.\nStep 2: Retained earnings: 0.05 × 120 × 0.5 = ₦3m.\nStep 3: AFN = 12 − 2 − 3 = ₦7m.\nWatch out: Retained earnings use forecast sales (₦120m), not the increase."
+ },
+ {
+  "id": "FIN317-151",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "question": "ROE on opening equity is 25% and the venture pays out 40% of its profit. Its sustainable growth rate is:",
+  "options": {
+   "A": "10%",
+   "B": "25%",
+   "C": "17.65%",
+   "D": "15%"
+  },
+  "answer": "D",
+  "explanation": "15%.\nFormula: SGR = ROE × b\nStep 1: Retention b = 1 − 0.40 = 0.60.\nStep 2: 0.25 × 0.60 = 15%.\nWatch out: b is the retention ratio, not the payout ratio."
+ },
+ {
+  "id": "FIN317-152",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "A venture spends ₦4,000,000 a month, collects ₦1,500,000 a month and has ₦20,000,000 in the bank. Its runway is:",
+  "options": {
+   "A": "8 months",
+   "B": "5 months",
+   "C": "13.3 months",
+   "D": "2.5 months"
+  },
+  "answer": "A",
+  "explanation": "8 months.\nFormula: Runway = Cash ÷ Net burn\nStep 1: Net burn = 4,000,000 − 1,500,000 = ₦2,500,000.\nStep 2: 20,000,000 ÷ 2,500,000 = 8 months.\nWatch out: Runway uses net burn, not gross burn (₦4m gives 5 months)."
+ },
+ {
+  "id": "FIN317-153",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "Opening cash is ₦800,000, receipts are ₦3,500,000 and payments are ₦4,600,000. The closing balance is:",
+  "options": {
+   "A": "₦300,000",
+   "B": "−₦300,000 (a deficit)",
+   "C": "₦1,900,000",
+   "D": "−₦1,100,000"
+  },
+  "answer": "B",
+  "explanation": "−₦300,000 (a deficit).\nFormula: Closing = Opening + Receipts − Payments\nStep 1: 800,000 + 3,500,000 − 4,600,000 = −₦300,000.\nWatch out: A forecast deficit warns management to arrange finance in advance."
+ },
+ {
+  "id": "FIN317-154",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "Sales are ₦6m in May and ₦8m in June. 25% of sales are for cash and the rest is collected the following month. Cash received in June is:",
+  "options": {
+   "A": "₦8m",
+   "B": "₦6m",
+   "C": "₦6.5m",
+   "D": "₦7.5m"
+  },
+  "answer": "C",
+  "explanation": "₦6.5m.\nFormula: Receipts = Cash sales this month + Last month's credit sales\nStep 1: Cash sales in June = 0.25 × 8 = ₦2m.\nStep 2: May credit sales collected = 0.75 × 6 = ₦4.5m.\nStep 3: 2 + 4.5 = ₦6.5m.\nWatch out: June's own credit sales are collected in July."
+ },
+ {
+  "id": "FIN317-155",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "Days inventory 50, days receivables 40 and days payables 35. The cash conversion cycle is:",
+  "options": {
+   "A": "90 days",
+   "B": "125 days",
+   "C": "45 days",
+   "D": "55 days"
+  },
+  "answer": "D",
+  "explanation": "55 days.\nFormula: CCC = Days inventory + Days receivables − Days payables\nStep 1: 50 + 40 − 35 = 55 days.\nWatch out: 90 days is the operating cycle; the CCC subtracts payables."
+ },
+ {
+  "id": "FIN317-156",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "A venture's cash conversion cycle is 40 days and daily cash operating costs are ₦150,000. Cash tied up in working capital is:",
+  "options": {
+   "A": "₦6,000,000",
+   "B": "₦3,750",
+   "C": "₦600,000",
+   "D": "₦60,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦6,000,000.\nFormula: Cash tied up = Daily cash operating costs × CCC\nStep 1: 150,000 × 40 = ₦6,000,000.\nWatch out: Shortening the CCC frees this cash."
+ },
+ {
+  "id": "FIN317-157",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "A supplier offers \"3/10, net 50\". The annual cost of not taking the discount is about:",
+  "options": {
+   "A": "27.38%",
+   "B": "28.22%",
+   "C": "3.09%",
+   "D": "7.5%"
+  },
+  "answer": "B",
+  "explanation": "About 28.22%.\nFormula: Cost = D% ÷ (100 − D%) × 365 ÷ (Credit period − Discount period)\nStep 1: 3 ÷ 97 = 0.030928.\nStep 2: 365 ÷ (50 − 10) = 9.125.\nStep 3: 0.030928 × 9.125 = 28.22%.\nWatch out: Divide by the extra days gained (50 − 10 = 40), not the full 50 days."
+ },
+ {
+  "id": "FIN317-158",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "question": "Forgoing a supplier's cash discount costs 37.24% a year and the bank lends at 22%. The venture should:",
+  "options": {
+   "A": "Pay on the last day and forgo the discount",
+   "B": "Pay before the discount period starts",
+   "C": "Borrow at 22% and take the discount",
+   "D": "Ignore the bank rate"
+  },
+  "answer": "C",
+  "explanation": "Borrow at 22% and take the discount.\nFormula: Compare the cost of forgoing the discount with the borrowing rate\nStep 1: 37.24% > 22%, so the bank loan is cheaper.\nStep 2: Borrow and pay within the discount period.\nWatch out: Trade credit looks free, but giving up a discount can be very expensive."
+ },
+ {
+  "id": "FIN317-159",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "₦2,000,000 is invested at 10% a year for 2 years. Its future value is:",
+  "options": {
+   "A": "₦2,400,000",
+   "B": "₦2,200,000",
+   "C": "₦1,652,893",
+   "D": "₦2,420,000"
+  },
+  "answer": "D",
+  "explanation": "₦2,420,000.\nFormula: FV = PV × (1 + r)ⁿ\nStep 1: 2,000,000 × 1.1² = 2,000,000 × 1.21 = ₦2,420,000.\nWatch out: ₦2,400,000 is simple interest; FV compounds."
+ },
+ {
+  "id": "FIN317-160",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "₦1,440,000 is due in 2 years and the discount rate is 20%. Its present value is:",
+  "options": {
+   "A": "₦1,000,000",
+   "B": "₦1,200,000",
+   "C": "₦2,073,600",
+   "D": "₦960,000"
+  },
+  "answer": "A",
+  "explanation": "₦1,000,000.\nFormula: PV = FV ÷ (1 + r)ⁿ\nStep 1: 1.2² = 1.44.\nStep 2: 1,440,000 ÷ 1.44 = ₦1,000,000.\nWatch out: Divide by (1 + r)ⁿ; multiplying gives a future value."
+ },
+ {
+  "id": "FIN317-161",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "A project costs ₦4,000,000 and returns ₦3,000,000 in year 1 and ₦3,600,000 in year 2. At 20%, its NPV is:",
+  "options": {
+   "A": "₦2,600,000: accept",
+   "B": "₦1,000,000: accept",
+   "C": "−₦1,000,000: reject",
+   "D": "₦5,000,000: accept"
+  },
+  "answer": "B",
+  "explanation": "₦1,000,000: accept.\nFormula: NPV = Σ CFₜ ÷ (1 + r)ᵗ − Initial investment\nStep 1: PV = 3,000,000 ÷ 1.2 + 3,600,000 ÷ 1.44 = 2,500,000 + 2,500,000 = ₦5,000,000.\nStep 2: NPV = 5,000,000 − 4,000,000 = ₦1,000,000.\nWatch out: ₦2,600,000 ignores discounting."
+ },
+ {
+  "id": "FIN317-162",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "A venture borrows at 25% and pays tax at 30%. Its after-tax cost of debt is:",
+  "options": {
+   "A": "7.5%",
+   "B": "25%",
+   "C": "17.5%",
+   "D": "32.5%"
+  },
+  "answer": "C",
+  "explanation": "17.5%.\nFormula: k_d after tax = k_d × (1 − t)\nStep 1: 25% × 0.70 = 17.5%.\nWatch out: A loss-making venture gets no tax saving and pays the full 25%."
+ },
+ {
+  "id": "FIN317-163",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "The risk-free rate is 16%, beta is 0.8 and the market risk premium is 5%. The cost of equity is:",
+  "options": {
+   "A": "16.8%",
+   "B": "21%",
+   "C": "12.8%",
+   "D": "20%"
+  },
+  "answer": "D",
+  "explanation": "20%.\nFormula: kₑ = R_f + β × (R_m − R_f)\nStep 1: 0.8 × 5% = 4%.\nStep 2: 16% + 4% = 20%.\nWatch out: Multiply beta by the premium only, not by the risk-free rate."
+ },
+ {
+  "id": "FIN317-164",
+  "topic": "8. Types and Costs of Financial Capital",
+  "question": "A venture is financed 70% by equity at 25% and 30% by debt at 20% before tax; tax is 30%. Its WACC is:",
+  "options": {
+   "A": "21.7%",
+   "B": "23.5%",
+   "C": "22.5%",
+   "D": "17.5%"
+  },
+  "answer": "A",
+  "explanation": "21.7%.\nFormula: WACC = wₑkₑ + w_dk_d(1 − t)\nStep 1: After-tax k_d = 20% × 0.70 = 14%.\nStep 2: 0.7 × 25% + 0.3 × 14% = 17.5% + 4.2% = 21.7%.\nWatch out: Use the after-tax cost of debt; 23.5% uses the pre-tax 20%."
+ },
+ {
+  "id": "FIN317-165",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "An investor puts ₦40m into a venture with a pre-money valuation of ₦160m. The investor's ownership is:",
+  "options": {
+   "A": "25%",
+   "B": "20%",
+   "C": "40%",
+   "D": "16%"
+  },
+  "answer": "B",
+  "explanation": "20%.\nFormula: Ownership = Investment ÷ Post-money; Post-money = Pre-money + Investment\nStep 1: Post-money = 160 + 40 = ₦200m.\nStep 2: 40 ÷ 200 = 20%.\nWatch out: 25% wrongly divides by the pre-money value."
+ },
+ {
+  "id": "FIN317-166",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "An investor pays ₦15m for 30% of a venture. The pre-money valuation is:",
+  "options": {
+   "A": "₦50m",
+   "B": "₦45m",
+   "C": "₦35m",
+   "D": "₦4.5m"
+  },
+  "answer": "C",
+  "explanation": "₦35m.\nFormula: Post-money = Investment ÷ Ownership; Pre-money = Post-money − Investment\nStep 1: Post-money = 15 ÷ 0.30 = ₦50m.\nStep 2: Pre-money = 50 − 15 = ₦35m.\nWatch out: ₦50m is the post-money value."
+ },
+ {
+  "id": "FIN317-167",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "Next year's cash flow after the forecast period is ₦9m, the discount rate is 18% and long-run growth is 6%. The terminal value is:",
+  "options": {
+   "A": "₦50m",
+   "B": "₦37.5m",
+   "C": "₦150m",
+   "D": "₦75m"
+  },
+  "answer": "D",
+  "explanation": "₦75m.\nFormula: TV = Next year's cash flow ÷ (r − g)\nStep 1: 0.18 − 0.06 = 0.12.\nStep 2: 9 ÷ 0.12 = ₦75m.\nWatch out: Subtract growth from the discount rate; g must be below r."
+ },
+ {
+  "id": "FIN317-168",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "A VC uses a target rate of 60% and expects an exit value of ₦400m in 4 years. The post-money value today is about:",
+  "options": {
+   "A": "₦61.04m",
+   "B": "₦156.25m",
+   "C": "₦100m",
+   "D": "₦250m"
+  },
+  "answer": "A",
+  "explanation": "About ₦61.04m.\nFormula: Post-money = Exit value ÷ (1 + target rate)ⁿ\nStep 1: 1.6⁴ = 6.5536.\nStep 2: 400 ÷ 6.5536 = ₦61.04m.\nWatch out: Discount for all 4 years at the target rate."
+ },
+ {
+  "id": "FIN317-169",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "A VC invests ₦25m and the post-money value from the VC method is ₦100m. The founders hold 750,000 shares. The new shares to issue are:",
+  "options": {
+   "A": "187,500",
+   "B": "250,000",
+   "C": "333,333",
+   "D": "1,000,000"
+  },
+  "answer": "B",
+  "explanation": "250,000.\nFormula: Own = Investment ÷ Post-money; New shares = Existing × Own ÷ (1 − Own)\nStep 1: Own = 25 ÷ 100 = 25%.\nStep 2: 750,000 × 0.25 ÷ 0.75 = 250,000.\nWatch out: Divide by (1 − Own); 187,500 multiplies existing shares by 25%."
+ },
+ {
+  "id": "FIN317-170",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "A VC needs 24% at exit and expects later rounds to leave existing holders with 60% of their stakes. The ownership the VC must ask for now is:",
+  "options": {
+   "A": "14.4%",
+   "B": "24%",
+   "C": "40%",
+   "D": "36%"
+  },
+  "answer": "C",
+  "explanation": "40%.\nFormula: Required now = Required at exit ÷ Retention ratio\nStep 1: 24% ÷ 0.60 = 40%.\nWatch out: Divide by the retention ratio; multiplying gives 14.4%."
+ },
+ {
+  "id": "FIN317-171",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "question": "Scenario values are: success ₦500m (25%), sideways ₦120m (50%), failure ₦20m (25%). The First Chicago value is:",
+  "options": {
+   "A": "₦120m",
+   "B": "₦213.3m",
+   "C": "₦640m",
+   "D": "₦190m"
+  },
+  "answer": "D",
+  "explanation": "₦190m.\nFormula: Value = Σ (Probability × Value)\nStep 1: 0.25 × 500 + 0.5 × 120 + 0.25 × 20 = 125 + 60 + 5 = ₦190m.\nWatch out: Not the most likely value (₦120m) or a simple average (₦213.3m)."
+ },
+ {
+  "id": "FIN317-172",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "Gross potential rent is ₦20m, vacancy is 5% and operating expenses are ₦4m. NOI is:",
+  "options": {
+   "A": "₦15m",
+   "B": "₦16m",
+   "C": "₦19m",
+   "D": "₦11m"
+  },
+  "answer": "A",
+  "explanation": "₦15m.\nFormula: NOI = Gross rent − Vacancy − Operating expenses\nStep 1: Vacancy = 0.05 × 20 = ₦1m.\nStep 2: 20 − 1 − 4 = ₦15m.\nWatch out: NOI is before debt service, depreciation and income tax."
+ },
+ {
+  "id": "FIN317-173",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "A property earns NOI of ₦9m and buyers in the area expect a 12% cap rate. Its value is:",
+  "options": {
+   "A": "₦108m",
+   "B": "₦75m",
+   "C": "₦1.08m",
+   "D": "₦7.5m"
+  },
+  "answer": "B",
+  "explanation": "₦75m.\nFormula: Value = NOI ÷ Cap rate\nStep 1: 9 ÷ 0.12 = ₦75m.\nWatch out: A higher cap rate means a lower value for the same NOI."
+ },
+ {
+  "id": "FIN317-174",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "NOI is ₦6m and annual debt service is ₦4.8m. The DSCR is:",
+  "options": {
+   "A": "0.8 times",
+   "B": "1.2 times",
+   "C": "1.25 times",
+   "D": "10.8 times"
+  },
+  "answer": "C",
+  "explanation": "1.25 times.\nFormula: DSCR = NOI ÷ Annual debt service\nStep 1: 6 ÷ 4.8 = 1.25.\nWatch out: Lenders want a DSCR comfortably above 1."
+ },
+ {
+  "id": "FIN317-175",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "NOI is ₦6m, debt service is ₦4.8m and the investor put in ₦15m of own cash. Cash-on-cash return is:",
+  "options": {
+   "A": "40%",
+   "B": "32%",
+   "C": "1.25%",
+   "D": "8%"
+  },
+  "answer": "D",
+  "explanation": "8%.\nFormula: Cash-on-cash = (NOI − Debt service) ÷ Equity invested\nStep 1: 6 − 4.8 = ₦1.2m.\nStep 2: 1.2 ÷ 15 = 8%.\nWatch out: Use cash flow after debt service, divided by own cash only."
+ },
+ {
+  "id": "FIN317-176",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "A property costs ₦90m, is bought with a ₦54m loan and earns gross rent of ₦12m a year. LTV and GRM are:",
+  "options": {
+   "A": "60% and 7.5",
+   "B": "40% and 7.5",
+   "C": "60% and 4.5",
+   "D": "150% and 7.5"
+  },
+  "answer": "A",
+  "explanation": "60% and 7.5.\nFormula: LTV = Loan ÷ Value; GRM = Price ÷ Gross annual rent\nStep 1: LTV = 54 ÷ 90 = 60%.\nStep 2: GRM = 90 ÷ 12 = 7.5.\nWatch out: GRM uses gross rent, not NOI."
+ },
+ {
+  "id": "FIN317-177",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "A risk has a 2% chance each year of causing a ₦40m loss. The expected annual loss is:",
+  "options": {
+   "A": "₦8,000,000",
+   "B": "₦800,000",
+   "C": "₦80,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦800,000.\nFormula: Expected loss = Probability × Size of loss\nStep 1: 0.02 × 40,000,000 = ₦800,000.\nWatch out: Paying far more than this to remove the risk may not be worthwhile, unless the loss would sink the business."
+ },
+ {
+  "id": "FIN317-178",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "A portfolio is 30% in an asset expected to earn 25% and 70% in one expected to earn 10%. Its expected return is:",
+  "options": {
+   "A": "17.5%",
+   "B": "35%",
+   "C": "14.5%",
+   "D": "20.5%"
+  },
+  "answer": "C",
+  "explanation": "14.5%.\nFormula: E(Rp) = Σ weight × return\nStep 1: 0.3 × 25% + 0.7 × 10% = 7.5% + 7% = 14.5%.\nWatch out: Weight each return; the simple average (17.5%) ignores the weights."
+ },
+ {
+  "id": "FIN317-179",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "question": "An investor puts ₦60,000 a month into a fund for 2 months at unit prices of ₦12 and ₦8. The average cost per unit is:",
+  "options": {
+   "A": "₦10.00",
+   "B": "₦9.00",
+   "C": "₦12.00",
+   "D": "₦9.60"
+  },
+  "answer": "D",
+  "explanation": "₦9.60.\nFormula: Average cost = Total invested ÷ Total units\nStep 1: Units: 60,000 ÷ 12 = 5,000; 60,000 ÷ 8 = 7,500; total 12,500.\nStep 2: 120,000 ÷ 12,500 = ₦9.60.\nWatch out: Naira-cost averaging buys more units when prices are low, so the average cost is below the average price (₦10)."
+ },
+ {
+  "id": "FIN317-180",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "A founder saves ₦500,000 at the end of each year for 20 years at 8%. The amount at retirement is about:",
+  "options": {
+   "A": "₦22.88m",
+   "B": "₦10.00m",
+   "C": "₦23.30m",
+   "D": "₦30.00m"
+  },
+  "answer": "A",
+  "explanation": "About ₦22.88m.\nFormula: FV = A × [(1 + r)ⁿ − 1] ÷ r\nStep 1: 1.08²⁰ = 4.6610.\nStep 2: 500,000 × (4.6610 − 1) ÷ 0.08 = ₦22,880,982.\nWatch out: ₦10m is only the amount paid in; compounding adds the rest."
+ },
+ {
+  "id": "FIN317-181",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "An employee's monthly basic salary is ₦200,000, housing ₦80,000 and transport ₦50,000. The minimum employee pension contribution is:",
+  "options": {
+   "A": "₦16,000",
+   "B": "₦26,400",
+   "C": "₦33,000",
+   "D": "₦59,400"
+  },
+  "answer": "B",
+  "explanation": "₦26,400.\nFormula: Employee at least 8% of monthly emoluments (basic + housing + transport)\nStep 1: Emoluments = 200,000 + 80,000 + 50,000 = ₦330,000.\nStep 2: 8% × 330,000 = ₦26,400.\nWatch out: ₦16,000 uses basic salary only; ₦33,000 is the employer's 10%."
+ },
+ {
+  "id": "FIN317-182",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "Monthly emoluments are ₦330,000. The minimum total monthly contribution under the PRA 2014 (employer and employee both contributing) is:",
+  "options": {
+   "A": "₦66,000",
+   "B": "₦33,000",
+   "C": "₦59,400",
+   "D": "₦26,400"
+  },
+  "answer": "C",
+  "explanation": "₦59,400.\nFormula: Total = employer 10% + employee 8% = 18%\nStep 1: 18% × 330,000 = ₦59,400.\nWatch out: ₦66,000 (20%) applies only if the employer bears the whole contribution."
+ },
+ {
+  "id": "FIN317-183",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "An employer bears the whole pension contribution for a worker with monthly emoluments of ₦180,000. The minimum monthly contribution is:",
+  "options": {
+   "A": "₦32,400",
+   "B": "₦18,000",
+   "C": "₦14,400",
+   "D": "₦36,000"
+  },
+  "answer": "D",
+  "explanation": "₦36,000.\nFormula: Employer alone: at least 20% of monthly emoluments\nStep 1: 20% × 180,000 = ₦36,000.\nWatch out: ₦32,400 is 18%, which applies when both sides contribute."
+ },
+ {
+  "id": "FIN317-184",
+  "topic": "11. Pension Planning and Estate Planning",
+  "question": "An employee's monthly emoluments are ₦200,000. The minimum group life insurance cover is:",
+  "options": {
+   "A": "₦600,000",
+   "B": "₦2,400,000",
+   "C": "₦4,800,000",
+   "D": "₦7,200,000"
+  },
+  "answer": "D",
+  "explanation": "₦7,200,000.\nFormula: Cover ≥ 3 × annual total emolument\nStep 1: Annual = 200,000 × 12 = ₦2,400,000.\nStep 2: 3 × 2,400,000 = ₦7,200,000.\nWatch out: Use annual emoluments, not monthly."
+ }
+]

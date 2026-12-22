@@ -1,0 +1,513 @@
+[
+ {
+  "id": "LAG-FIN343-F001",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "1. Definition and Scope of Econometrics",
+  "name": "Econometric model",
+  "formula": "Y = β₀ + β₁X + u (systematic part + random error term u)"
+ },
+ {
+  "id": "LAG-FIN343-F002",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "1. Definition and Scope of Econometrics",
+  "name": "Residual",
+  "formula": "eᵢ = Yᵢ − Ŷᵢ (actual minus fitted value)"
+ },
+ {
+  "id": "LAG-FIN343-F003",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "2. Methodology of Econometric Research",
+  "name": "Investment function example",
+  "formula": "Iₜ = b₀ + b₁Πₜ + b₂Rₜ + b₃Kₜ₋₁ + b₄ERₜ + b₅GOVₜ + uₜ"
+ },
+ {
+  "id": "LAG-FIN343-F004",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "2. Methodology of Econometric Research",
+  "name": "Degrees of freedom",
+  "formula": "df = n − k (n observations, k parameters including the intercept)"
+ },
+ {
+  "id": "LAG-FIN343-F005",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "name": "Pearson's r (deviations)",
+  "formula": "r = Σxy ÷ √(Σx² × Σy²), where x = X − X̄, y = Y − Ȳ"
+ },
+ {
+  "id": "LAG-FIN343-F006",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "name": "Pearson's r (actual values)",
+  "formula": "r = [nΣXY − ΣXΣY] ÷ √{[nΣX² − (ΣX)²][nΣY² − (ΣY)²]}"
+ },
+ {
+  "id": "LAG-FIN343-F007",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "name": "Spearman's rank correlation",
+  "formula": "R = 1 − 6ΣD² ÷ [n(n² − 1)]"
+ },
+ {
+  "id": "LAG-FIN343-F008",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "name": "Range of r",
+  "formula": "−1 ≤ r ≤ +1"
+ },
+ {
+  "id": "LAG-FIN343-F009",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "4. Two-Variable Regression Analysis: OLS",
+  "name": "OLS slope",
+  "formula": "b = [nΣXY − ΣXΣY] ÷ [nΣX² − (ΣX)²] = Σxy ÷ Σx²"
+ },
+ {
+  "id": "LAG-FIN343-F010",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "4. Two-Variable Regression Analysis: OLS",
+  "name": "OLS intercept",
+  "formula": "a = Ȳ − bX̄"
+ },
+ {
+  "id": "LAG-FIN343-F011",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "4. Two-Variable Regression Analysis: OLS",
+  "name": "Normal equations",
+  "formula": "ΣY = na + bΣX; ΣXY = aΣX + bΣX²"
+ },
+ {
+  "id": "LAG-FIN343-F012",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "4. Two-Variable Regression Analysis: OLS",
+  "name": "Deviation shortcuts",
+  "formula": "Σx² = ΣX² − nX̄²; Σxy = ΣXY − nX̄Ȳ; Σy² = ΣY² − nȲ²"
+ },
+ {
+  "id": "LAG-FIN343-F013",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "4. Two-Variable Regression Analysis: OLS",
+  "name": "Sums of squares",
+  "formula": "TSS = Σy² ; ESS = bΣxy ; RSS = TSS − ESS = Σe²"
+ },
+ {
+  "id": "LAG-FIN343-F014",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "4. Two-Variable Regression Analysis: OLS",
+  "name": "Coefficient of determination",
+  "formula": "R² = ESS ÷ TSS = 1 − RSS ÷ TSS = b²Σx² ÷ Σy²"
+ },
+ {
+  "id": "LAG-FIN343-F015",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "4. Two-Variable Regression Analysis: OLS",
+  "name": "R² and r (two variables)",
+  "formula": "R² = r²"
+ },
+ {
+  "id": "LAG-FIN343-F016",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "4. Two-Variable Regression Analysis: OLS",
+  "name": "Variance of u",
+  "formula": "s² = σ̂² = Σe² ÷ (n − 2)"
+ },
+ {
+  "id": "LAG-FIN343-F017",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "4. Two-Variable Regression Analysis: OLS",
+  "name": "Standard error of b",
+  "formula": "SE(b) = √(s² ÷ Σx²)"
+ },
+ {
+  "id": "LAG-FIN343-F018",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "4. Two-Variable Regression Analysis: OLS",
+  "name": "Standard error of a",
+  "formula": "SE(a) = √(s²ΣX² ÷ nΣx²)"
+ },
+ {
+  "id": "LAG-FIN343-F019",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "4. Two-Variable Regression Analysis: OLS",
+  "name": "CAPM beta",
+  "formula": "Rᵢ − R_f = α + β(R_m − R_f) + u; β = Σxy ÷ Σx²"
+ },
+ {
+  "id": "LAG-FIN343-F020",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "5. The Classical Linear Regression Model",
+  "name": "Zero mean of u",
+  "formula": "E(uᵢ) = 0"
+ },
+ {
+  "id": "LAG-FIN343-F021",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "5. The Classical Linear Regression Model",
+  "name": "Homoscedasticity",
+  "formula": "Var(uᵢ) = σ² for every i"
+ },
+ {
+  "id": "LAG-FIN343-F022",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "5. The Classical Linear Regression Model",
+  "name": "No autocorrelation",
+  "formula": "Cov(uᵢ, uⱼ) = 0 for i ≠ j"
+ },
+ {
+  "id": "LAG-FIN343-F023",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "5. The Classical Linear Regression Model",
+  "name": "Exogenous regressors",
+  "formula": "Cov(uᵢ, Xᵢ) = 0, i.e. E(uX) = 0"
+ },
+ {
+  "id": "LAG-FIN343-F024",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "5. The Classical Linear Regression Model",
+  "name": "Normality",
+  "formula": "uᵢ ~ N(0, σ²)"
+ },
+ {
+  "id": "LAG-FIN343-F025",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "name": "t-statistic",
+  "formula": "t = (b − β₀) ÷ SE(b); with H₀: β = 0, t = b ÷ SE(b)"
+ },
+ {
+  "id": "LAG-FIN343-F026",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "name": "Degrees of freedom (two-variable)",
+  "formula": "df = n − 2"
+ },
+ {
+  "id": "LAG-FIN343-F027",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "name": "Decision rule",
+  "formula": "Reject H₀ if |t| > t critical (or p-value < α)"
+ },
+ {
+  "id": "LAG-FIN343-F028",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "name": "Confidence interval for β",
+  "formula": "b ± t(α/2, n − k) × SE(b)"
+ },
+ {
+  "id": "LAG-FIN343-F029",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "name": "Rule of thumb",
+  "formula": "With df ≥ 20 and α = 5% (two-tail), |t| > 2 means significant"
+ },
+ {
+  "id": "LAG-FIN343-F030",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "7. Multiple Regression Analysis",
+  "name": "Model",
+  "formula": "Y = b₀ + b₁X₁ + b₂X₂ + u"
+ },
+ {
+  "id": "LAG-FIN343-F031",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "7. Multiple Regression Analysis",
+  "name": "b₁ (deviations)",
+  "formula": "b₁ = (Σx₁yΣx₂² − Σx₂yΣx₁x₂) ÷ [Σx₁²Σx₂² − (Σx₁x₂)²]"
+ },
+ {
+  "id": "LAG-FIN343-F032",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "7. Multiple Regression Analysis",
+  "name": "b₂ (deviations)",
+  "formula": "b₂ = (Σx₂yΣx₁² − Σx₁yΣx₁x₂) ÷ [Σx₁²Σx₂² − (Σx₁x₂)²]"
+ },
+ {
+  "id": "LAG-FIN343-F033",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "7. Multiple Regression Analysis",
+  "name": "Intercept",
+  "formula": "b₀ = Ȳ − b₁X̄₁ − b₂X̄₂"
+ },
+ {
+  "id": "LAG-FIN343-F034",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "7. Multiple Regression Analysis",
+  "name": "R² (two regressors)",
+  "formula": "R² = (b₁Σx₁y + b₂Σx₂y) ÷ Σy²"
+ },
+ {
+  "id": "LAG-FIN343-F035",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "7. Multiple Regression Analysis",
+  "name": "Adjusted R²",
+  "formula": "R̄² = 1 − (1 − R²)(n − 1) ÷ (n − k)"
+ },
+ {
+  "id": "LAG-FIN343-F036",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "7. Multiple Regression Analysis",
+  "name": "F-test (overall)",
+  "formula": "F = [R² ÷ (k − 1)] ÷ [(1 − R²) ÷ (n − k)] = [ESS ÷ (k − 1)] ÷ [RSS ÷ (n − k)]"
+ },
+ {
+  "id": "LAG-FIN343-F037",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "7. Multiple Regression Analysis",
+  "name": "F degrees of freedom",
+  "formula": "(k − 1, n − k)"
+ },
+ {
+  "id": "LAG-FIN343-F038",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "name": "Variance inflation factor",
+  "formula": "VIF = 1 ÷ (1 − R²ⱼ); VIF > 10 signals serious multicollinearity"
+ },
+ {
+  "id": "LAG-FIN343-F039",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "name": "Durbin-Watson d",
+  "formula": "d = Σ(eₜ − eₜ₋₁)² ÷ Σeₜ²"
+ },
+ {
+  "id": "LAG-FIN343-F040",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "name": "d and ρ",
+  "formula": "d ≈ 2(1 − ρ̂); 0 ≤ d ≤ 4"
+ },
+ {
+  "id": "LAG-FIN343-F041",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "name": "DW decision",
+  "formula": "d < dL: positive autocorrelation; dU < d < 4 − dU: none; d > 4 − dL: negative; otherwise inconclusive"
+ },
+ {
+  "id": "LAG-FIN343-F042",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "9. Time Series Data and Time Series Regression",
+  "name": "Static model",
+  "formula": "Yₜ = β₀ + β₁Xₜ + uₜ"
+ },
+ {
+  "id": "LAG-FIN343-F043",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "9. Time Series Data and Time Series Regression",
+  "name": "Finite distributed lag model",
+  "formula": "Yₜ = α + δ₀Xₜ + δ₁Xₜ₋₁ + δ₂Xₜ₋₂ + uₜ"
+ },
+ {
+  "id": "LAG-FIN343-F044",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "9. Time Series Data and Time Series Regression",
+  "name": "Moving average model MA(q)",
+  "formula": "Yₜ = μ + εₜ + θ₁εₜ₋₁ + … + θ_qεₜ₋q"
+ },
+ {
+  "id": "LAG-FIN343-F045",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "9. Time Series Data and Time Series Regression",
+  "name": "Autoregressive model AR(p)",
+  "formula": "Yₜ = c + φ₁Yₜ₋₁ + … + φₚYₜ₋ₚ + εₜ"
+ },
+ {
+  "id": "LAG-FIN343-F046",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "9. Time Series Data and Time Series Regression",
+  "name": "AR(1) long-run mean",
+  "formula": "μ = c ÷ (1 − φ₁), stationary if ∣φ₁∣ < 1"
+ },
+ {
+  "id": "LAG-FIN343-F047",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "9. Time Series Data and Time Series Regression",
+  "name": "Linear trend",
+  "formula": "Ŷ = a + bt; b = [nΣtY − ΣtΣY] ÷ [nΣt² − (Σt)²]; a = Ȳ − b t̄"
+ },
+ {
+  "id": "LAG-FIN343-F048",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "9. Time Series Data and Time Series Regression",
+  "name": "Coded time (Σt = 0)",
+  "formula": "b = ΣtY ÷ Σt²; a = Ȳ"
+ },
+ {
+  "id": "LAG-FIN343-F049",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "10. Stationarity and Unit Root Tests",
+  "name": "Weak stationarity",
+  "formula": "E(Yₜ) = μ; Var(Yₜ) = σ²; Cov(Yₜ, Yₜ₊ₖ) = γₖ (depends only on lag k)"
+ },
+ {
+  "id": "LAG-FIN343-F050",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "10. Stationarity and Unit Root Tests",
+  "name": "Random walk",
+  "formula": "Yₜ = Yₜ₋₁ + uₜ (ρ = 1, unit root)"
+ },
+ {
+  "id": "LAG-FIN343-F051",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "10. Stationarity and Unit Root Tests",
+  "name": "Random walk with drift",
+  "formula": "Yₜ = δ + Yₜ₋₁ + uₜ"
+ },
+ {
+  "id": "LAG-FIN343-F052",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "10. Stationarity and Unit Root Tests",
+  "name": "Dickey-Fuller regression",
+  "formula": "ΔYₜ = δYₜ₋₁ + uₜ, where δ = ρ − 1; H₀: δ = 0 (unit root)"
+ },
+ {
+  "id": "LAG-FIN343-F053",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "10. Stationarity and Unit Root Tests",
+  "name": "ADF regression",
+  "formula": "ΔYₜ = β₁ + β₂t + δYₜ₋₁ + ΣαᵢΔYₜ₋ᵢ + εₜ"
+ },
+ {
+  "id": "LAG-FIN343-F054",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "10. Stationarity and Unit Root Tests",
+  "name": "DF decision",
+  "formula": "Reject H₀ (series is stationary) if τ is more negative than the critical value"
+ },
+ {
+  "id": "LAG-FIN343-F055",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "10. Stationarity and Unit Root Tests",
+  "name": "Order of integration",
+  "formula": "Y ~ I(d) if it must be differenced d times to become stationary"
+ },
+ {
+  "id": "LAG-FIN343-F056",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "11. Cointegration and the ECM",
+  "name": "Long-run relation",
+  "formula": "Yₜ = β₀ + β₁Xₜ + uₜ; ûₜ = Yₜ − β̂₀ − β̂₁Xₜ"
+ },
+ {
+  "id": "LAG-FIN343-F057",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "11. Cointegration and the ECM",
+  "name": "Engle-Granger step 2",
+  "formula": "Δûₜ = δûₜ₋₁ + vₜ; reject unit root in û → cointegrated"
+ },
+ {
+  "id": "LAG-FIN343-F058",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "11. Cointegration and the ECM",
+  "name": "Error correction model",
+  "formula": "ΔYₜ = α₀ + α₁ΔXₜ + α₂ûₜ₋₁ + εₜ, with −1 < α₂ < 0"
+ },
+ {
+  "id": "LAG-FIN343-F059",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "11. Cointegration and the ECM",
+  "name": "Speed of adjustment",
+  "formula": "∣α₂∣ × 100% of last period's disequilibrium is corrected each period"
+ },
+ {
+  "id": "LAG-FIN343-F060",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "11. Cointegration and the ECM",
+  "name": "Johansen trace test",
+  "formula": "Reject H₀: r ≤ r₀ while trace > critical value; stop at the first non-rejection"
+ },
+ {
+  "id": "LAG-FIN343-F061",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "name": "Structural form",
+  "formula": "Equations written with endogenous variables on the right-hand side"
+ },
+ {
+  "id": "LAG-FIN343-F062",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "name": "Reduced form",
+  "formula": "Each endogenous variable = f(predetermined variables only) + v"
+ },
+ {
+  "id": "LAG-FIN343-F063",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "name": "Total effect with feedback",
+  "formula": "Total = direct ÷ (1 − feedback product); indirect = total − direct"
+ },
+ {
+  "id": "LAG-FIN343-F064",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "13. The Identification Problem",
+  "name": "Order condition",
+  "formula": "(TV − EV) ≥ (END − 1)"
+ },
+ {
+  "id": "LAG-FIN343-F065",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "13. The Identification Problem",
+  "name": "Exactly identified",
+  "formula": "(TV − EV) = (END − 1) and rank condition holds"
+ },
+ {
+  "id": "LAG-FIN343-F066",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "13. The Identification Problem",
+  "name": "Over-identified",
+  "formula": "(TV − EV) > (END − 1) and rank condition holds"
+ },
+ {
+  "id": "LAG-FIN343-F067",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "13. The Identification Problem",
+  "name": "Under-identified",
+  "formula": "(TV − EV) < (END − 1), or no non-zero determinant of order (END − 1)"
+ },
+ {
+  "id": "LAG-FIN343-F068",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "13. The Identification Problem",
+  "name": "Rank condition",
+  "formula": "At least one non-zero determinant of order (END − 1) from the coefficients, in the other equations, of the variables excluded from the equation"
+ },
+ {
+  "id": "LAG-FIN343-F069",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "name": "ILS (exactly identified)",
+  "formula": "Estimate the reduced form by OLS, then solve for structural parameters"
+ },
+ {
+  "id": "LAG-FIN343-F070",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "name": "Supply slope from ILS",
+  "formula": "β₁ = Π₂₁ ÷ Π₁₁ (variable shifting demand only)"
+ },
+ {
+  "id": "LAG-FIN343-F071",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "name": "Demand slope from ILS",
+  "formula": "α₁ = Π₂₂ ÷ Π₁₂ (variable shifting supply only)"
+ },
+ {
+  "id": "LAG-FIN343-F072",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "name": "2SLS stage 1",
+  "formula": "Regress each right-hand endogenous variable on all predetermined variables; keep the fitted values"
+ },
+ {
+  "id": "LAG-FIN343-F073",
+  "course": "LAG-FIN343 Econometrics for Finance",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "name": "2SLS stage 2",
+  "formula": "Replace the endogenous regressors with their fitted values and apply OLS"
+ }
+]

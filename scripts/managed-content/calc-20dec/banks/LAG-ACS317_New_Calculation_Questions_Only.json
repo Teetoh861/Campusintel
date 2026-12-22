@@ -1,0 +1,665 @@
+[
+ {
+  "id": "ACS317-114",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "A list has 2,400 customers and a systematic sample of 80 is required. What is the sampling interval k?",
+  "options": {
+   "A": "80",
+   "B": "30",
+   "C": "20",
+   "D": "40"
+  },
+  "answer": "B",
+  "explanation": "k = 30.\nFormula: k = N ÷ n\nStep 1: k = 2,400 ÷ 80 = 30.\nWatch out: k is N ÷ n, not n ÷ N."
+ },
+ {
+  "id": "ACS317-115",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "A school has 900 boys and 600 girls. In a proportional stratified sample of 60, how many girls are chosen?",
+  "options": {
+   "A": "36",
+   "B": "30",
+   "C": "24",
+   "D": "20"
+  },
+  "answer": "C",
+  "explanation": "24 girls.\nFormula: nₕ = (Nₕ ÷ N) × n\nStep 1: N = 1,500.\nStep 2: Girls = 600/1,500 × 60 = 24.\nWatch out: 36 is the number of boys."
+ },
+ {
+  "id": "ACS317-116",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "A population has σ = 24. What is the standard error of the mean for random samples of n = 36?",
+  "options": {
+   "A": "0.67",
+   "B": "24",
+   "C": "6",
+   "D": "4"
+  },
+  "answer": "D",
+  "explanation": "σx̄ = 4.\nFormula: σx̄ = σ ÷ √n\nStep 1: σx̄ = 24 ÷ √36 = 24 ÷ 6 = 4.\nWatch out: Divide by √n, not n."
+ },
+ {
+  "id": "ACS317-117",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "A population of N = 400 has σ = 15. A sample of n = 100 is drawn without replacement. What is the standard error of the mean (to 3 d.p.)?",
+  "options": {
+   "A": "1.301",
+   "B": "1.500",
+   "C": "0.750",
+   "D": "1.125"
+  },
+  "answer": "A",
+  "explanation": "σx̄ = 1.301.\nFormula: σx̄ = (σ ÷ √n) × √[(N − n)/(N − 1)]\nStep 1: n/N = 0.25 > 0.05, so use the fpc.\nStep 2: fpc = √(300/399) = 0.8671.\nStep 3: σx̄ = 1.5 × 0.8671 = 1.301.\nWatch out: Without the fpc you get 1.500."
+ },
+ {
+  "id": "ACS317-118",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "The population proportion is p = 0.20 and n = 100. What is the standard error of p̄?",
+  "options": {
+   "A": "0.0016",
+   "B": "0.04",
+   "C": "0.4",
+   "D": "0.02"
+  },
+  "answer": "B",
+  "explanation": "σp̄ = 0.04.\nFormula: σp̄ = √[p(1 − p) ÷ n]\nStep 1: σp̄ = √(0.20 × 0.80 ÷ 100) = √0.0016 = 0.04.\nWatch out: 0.0016 is the variance, not the standard error."
+ },
+ {
+  "id": "ACS317-119",
+  "topic": "1. Sampling and Sampling Distributions",
+  "question": "μ = 60, σ = 10 and n = 25. What is P(x̄ > 64)?",
+  "options": {
+   "A": "0.3446",
+   "B": "0.9772",
+   "C": "0.0228",
+   "D": "0.0456"
+  },
+  "answer": "C",
+  "explanation": "P(x̄ > 64) = 0.0228.\nFormula: z = (x̄ − μ) ÷ (σ/√n)\nStep 1: σx̄ = 10 ÷ 5 = 2.\nStep 2: z = (64 − 60) ÷ 2 = 2.\nStep 3: P(z > 2) = 0.0228.\nWatch out: Using σ instead of σx̄ gives z = 0.4."
+ },
+ {
+  "id": "ACS317-120",
+  "topic": "2. Interval Estimation",
+  "question": "n = 64, x̄ = 50 and σ = 12. What is the 95% confidence interval for μ?",
+  "options": {
+   "A": "49.63 to 50.37",
+   "B": "26.48 to 73.52",
+   "C": "47.53 to 52.47",
+   "D": "47.06 to 52.94"
+  },
+  "answer": "D",
+  "explanation": "47.06 to 52.94.\nFormula: x̄ ± 1.96σ/√n\nStep 1: Standard error = 12 ÷ 8 = 1.5.\nStep 2: E = 1.96 × 1.5 = 2.94.\nStep 3: Interval = 50 ± 2.94.\nWatch out: 47.53 to 52.47 uses 1.645 (a 90% interval)."
+ },
+ {
+  "id": "ACS317-121",
+  "topic": "2. Interval Estimation",
+  "question": "n = 36 and σ = 8. What is the margin of error at 99% confidence (to 2 d.p.)?",
+  "options": {
+   "A": "3.43",
+   "B": "2.61",
+   "C": "0.57",
+   "D": "2.19"
+  },
+  "answer": "A",
+  "explanation": "E = 3.43.\nFormula: E = z_α/2 × σ/√n\nStep 1: z₀.₀₀₅ = 2.576.\nStep 2: E = 2.576 × 8 ÷ 6 = 3.43.\nWatch out: 2.61 uses 1.96 (95%)."
+ },
+ {
+  "id": "ACS317-122",
+  "topic": "2. Interval Estimation",
+  "question": "A sample of n = 25 gives x̄ = 50 and s = 10. Using t₀.₀₂₅ = 2.064 (df = 24), what is the upper limit of the 95% interval for μ?",
+  "options": {
+   "A": "53.92",
+   "B": "54.13",
+   "C": "70.64",
+   "D": "52.06"
+  },
+  "answer": "B",
+  "explanation": "Upper limit = 54.13.\nFormula: x̄ + t_α/2 × s/√n\nStep 1: Standard error = 10 ÷ 5 = 2.\nStep 2: E = 2.064 × 2 = 4.128.\nStep 3: Upper limit = 50 + 4.128 = 54.13.\nWatch out: 53.92 uses z = 1.96 instead of t."
+ },
+ {
+  "id": "ACS317-123",
+  "topic": "2. Interval Estimation",
+  "question": "With σ = 20 and 95% confidence, what sample size gives a margin of error of 4?",
+  "options": {
+   "A": "96",
+   "B": "49",
+   "C": "97",
+   "D": "10"
+  },
+  "answer": "C",
+  "explanation": "n = 97.\nFormula: n = z²σ² ÷ E² (round up)\nStep 1: n = 1.96² × 400 ÷ 16 = 96.04.\nStep 2: Round up to 97.\nWatch out: Always round up: 96 would give a margin slightly above 4."
+ },
+ {
+  "id": "ACS317-124",
+  "topic": "2. Interval Estimation",
+  "question": "With no prior estimate of p, what sample size gives a margin of error of 0.04 at 99% confidence?",
+  "options": {
+   "A": "601",
+   "B": "1,036",
+   "C": "625",
+   "D": "1,037"
+  },
+  "answer": "D",
+  "explanation": "n = 1,037.\nFormula: n = z²p′(1 − p′) ÷ E², p′ = 0.5\nStep 1: n = 2.576² × 0.25 ÷ 0.0016 = 1,036.84.\nStep 2: Round up to 1,037.\nWatch out: 601 uses z = 1.96 (95%)."
+ },
+ {
+  "id": "ACS317-125",
+  "topic": "3. Hypothesis Testing",
+  "question": "H₀: μ = 50, σ = 8, n = 64, x̄ = 52. What is the z statistic?",
+  "options": {
+   "A": "2.00",
+   "B": "0.25",
+   "C": "16.00",
+   "D": "1.00"
+  },
+  "answer": "A",
+  "explanation": "z = 2.00.\nFormula: z = (x̄ − μ₀) ÷ (σ/√n)\nStep 1: Standard error = 8 ÷ 8 = 1.\nStep 2: z = (52 − 50) ÷ 1 = 2.00.\nWatch out: 0.25 forgets to divide σ by √n."
+ },
+ {
+  "id": "ACS317-126",
+  "topic": "3. Hypothesis Testing",
+  "question": "A two-tailed test of H₀: μ = 50 at α = 0.05 gives z = 2.00. What is the decision?",
+  "options": {
+   "A": "Do not reject H₀, since 2.00 < 2.576",
+   "B": "Reject H₀, since 2.00 > 1.96",
+   "C": "Reject H₀, since 2.00 > 1.645 only",
+   "D": "Do not reject H₀, since z must exceed 3"
+  },
+  "answer": "B",
+  "explanation": "Reject H₀: |z| = 2.00 exceeds the two-tailed critical value 1.96.\nFormula: Reject H₀ if |z| > z_α/2\nStep 1: Two-tailed at 5%: critical values ±1.96.\nStep 2: 2.00 > 1.96, so reject.\nWatch out: 2.576 is the 1% critical value."
+ },
+ {
+  "id": "ACS317-127",
+  "topic": "3. Hypothesis Testing",
+  "question": "A claim is that 50% of customers prefer brand A. In a sample of 400, 220 prefer it. What is the z statistic for testing H₀: p = 0.5?",
+  "options": {
+   "A": "0.05",
+   "B": "1.00",
+   "C": "2.00",
+   "D": "4.00"
+  },
+  "answer": "C",
+  "explanation": "z = 2.00.\nFormula: z = (p̄ − p₀) ÷ √[p₀(1 − p₀)/n]\nStep 1: p̄ = 220/400 = 0.55.\nStep 2: SE = √(0.25/400) = 0.025.\nStep 3: z = 0.05 ÷ 0.025 = 2.00.\nWatch out: Use p₀ (not p̄) in the standard error."
+ },
+ {
+  "id": "ACS317-128",
+  "topic": "3. Hypothesis Testing",
+  "question": "Which statement about a Type II error is correct?",
+  "options": {
+   "A": "It is rejecting H₀ when H₀ is true",
+   "B": "Its probability is α",
+   "C": "It equals the power of the test",
+   "D": "It is accepting H₀ when H₀ is false"
+  },
+  "answer": "D",
+  "explanation": "A Type II error is accepting (failing to reject) a false H₀; its probability is β.\nFormula: Power = 1 − β\nStep 1: Type I: reject a true H₀ (probability α).\nStep 2: Type II: accept a false H₀ (probability β).\nWatch out: Power is 1 − β, not β."
+ },
+ {
+  "id": "ACS317-129",
+  "topic": "3. Hypothesis Testing",
+  "question": "H₀: μ ≤ 100 is tested with σ = 15, n = 25 at α = 0.05 (upper tail). What is the critical value of x̄?",
+  "options": {
+   "A": "104.94",
+   "B": "105.88",
+   "C": "100.99",
+   "D": "124.68"
+  },
+  "answer": "A",
+  "explanation": "x̄_c = 104.94.\nFormula: x̄_c = μ₀ + z_α σ/√n\nStep 1: σx̄ = 15 ÷ 5 = 3.\nStep 2: x̄_c = 100 + 1.645 × 3 = 104.94.\nWatch out: 105.88 uses 1.96 (a two-tailed value)."
+ },
+ {
+  "id": "ACS317-130",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "σ₁ = 6, n₁ = 36; σ₂ = 8, n₂ = 64. What is the standard error of x̄₁ − x̄₂?",
+  "options": {
+   "A": "2.000",
+   "B": "1.414",
+   "C": "1.000",
+   "D": "0.354"
+  },
+  "answer": "B",
+  "explanation": "SE = 1.414.\nFormula: SE = √(σ₁²/n₁ + σ₂²/n₂)\nStep 1: 36/36 + 64/64 = 1 + 1 = 2.\nStep 2: SE = √2 = 1.414.\nWatch out: Add the variances, never the standard deviations."
+ },
+ {
+  "id": "ACS317-131",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "Sample 1: n₁ = 10, s₁² = 20; sample 2: n₂ = 12, s₂² = 30. What is the pooled variance s_p²?",
+  "options": {
+   "A": "25.0",
+   "B": "50.0",
+   "C": "25.5",
+   "D": "24.5"
+  },
+  "answer": "C",
+  "explanation": "s_p² = 25.5.\nFormula: s_p² = [(n₁ − 1)s₁² + (n₂ − 1)s₂²] ÷ (n₁ + n₂ − 2)\nStep 1: (9 × 20 + 11 × 30) ÷ 20 = (180 + 330) ÷ 20 = 25.5.\nWatch out: 25.0 is the simple average and ignores sample sizes."
+ },
+ {
+  "id": "ACS317-132",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "Paired differences have d̄ = 3, s_d = 2 and n = 16. What is the t statistic?",
+  "options": {
+   "A": "1.5",
+   "B": "0.75",
+   "C": "24.0",
+   "D": "6.0"
+  },
+  "answer": "D",
+  "explanation": "t = 6.0.\nFormula: t = d̄ ÷ (s_d/√n)\nStep 1: s_d/√n = 2 ÷ 4 = 0.5.\nStep 2: t = 3 ÷ 0.5 = 6.0.\nWatch out: 1.5 forgets to divide s_d by √n."
+ },
+ {
+  "id": "ACS317-133",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "A sample of n = 21 gives s² = 15. What is the chi-square statistic for H₀: σ² = 10?",
+  "options": {
+   "A": "30",
+   "B": "31.5",
+   "C": "1.5",
+   "D": "20"
+  },
+  "answer": "A",
+  "explanation": "χ² = 30.\nFormula: χ² = (n − 1)s² ÷ σ₀²\nStep 1: χ² = 20 × 15 ÷ 10 = 30.\nWatch out: Use n − 1 = 20, not n = 21 (which gives 31.5)."
+ },
+ {
+  "id": "ACS317-134",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "question": "s₁² = 45 and s₂² = 15. What is the F statistic for comparing the two variances?",
+  "options": {
+   "A": "0.33",
+   "B": "3.0",
+   "C": "1.73",
+   "D": "30"
+  },
+  "answer": "B",
+  "explanation": "F = 3.0.\nFormula: F = s₁² ÷ s₂² (larger variance on top)\nStep 1: F = 45 ÷ 15 = 3.0.\nWatch out: Put the larger variance in the numerator."
+ },
+ {
+  "id": "ACS317-135",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "A goodness of fit test has 5 categories and no parameters estimated. What are the degrees of freedom?",
+  "options": {
+   "A": "5",
+   "B": "3",
+   "C": "4",
+   "D": "6"
+  },
+  "answer": "C",
+  "explanation": "df = 4.\nFormula: df = k − 1\nStep 1: df = 5 − 1 = 4."
+ },
+ {
+  "id": "ACS317-136",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "How many degrees of freedom does a chi-square test of independence on a 3 × 4 contingency table have?",
+  "options": {
+   "A": "12",
+   "B": "7",
+   "C": "5",
+   "D": "6"
+  },
+  "answer": "D",
+  "explanation": "df = 6.\nFormula: df = (r − 1)(c − 1)\nStep 1: df = (3 − 1)(4 − 1) = 2 × 3 = 6.\nWatch out: 12 is the number of cells, not the df."
+ },
+ {
+  "id": "ACS317-137",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "In a contingency table, a cell's row total is 120, its column total is 90 and the grand total is 300. What is the expected frequency?",
+  "options": {
+   "A": "36",
+   "B": "210",
+   "C": "40",
+   "D": "30"
+  },
+  "answer": "A",
+  "explanation": "E = 36.\nFormula: E = (row total × column total) ÷ grand total\nStep 1: E = 120 × 90 ÷ 300 = 36."
+ },
+ {
+  "id": "ACS317-138",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "A die is thrown 60 times. If it is fair, what is the expected frequency of each face?",
+  "options": {
+   "A": "6",
+   "B": "10",
+   "C": "60",
+   "D": "1/6"
+  },
+  "answer": "B",
+  "explanation": "E = 10.\nFormula: E = n × p\nStep 1: E = 60 × 1/6 = 10."
+ },
+ {
+  "id": "ACS317-139",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "question": "Observed 30 and 70; expected 40 and 60. What is χ²?",
+  "options": {
+   "A": "0.00",
+   "B": "20.00",
+   "C": "4.17",
+   "D": "2.50"
+  },
+  "answer": "C",
+  "explanation": "χ² = 4.17.\nFormula: χ² = Σ(O − E)² ÷ E\nStep 1: (30 − 40)²/40 = 2.50.\nStep 2: (70 − 60)²/60 = 1.67.\nStep 3: χ² = 4.17.\nWatch out: Square the differences before summing; the plain differences add to 0."
+ },
+ {
+  "id": "ACS317-140",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "An experiment has k = 4 treatments and n_T = 20 observations. What are the degrees of freedom for F?",
+  "options": {
+   "A": "(4, 20)",
+   "B": "(3, 19)",
+   "C": "(4, 16)",
+   "D": "(3, 16)"
+  },
+  "answer": "D",
+  "explanation": "df = (3, 16).\nFormula: df = (k − 1, n_T − k)\nStep 1: Between: 4 − 1 = 3.\nStep 2: Error: 20 − 4 = 16.\nWatch out: The total df is 19, not the error df."
+ },
+ {
+  "id": "ACS317-141",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "SSTR = 120 with k = 3 treatments, and SSE = 180 with n_T = 21. What is F?",
+  "options": {
+   "A": "6.0",
+   "B": "0.67",
+   "C": "2.0",
+   "D": "3.0"
+  },
+  "answer": "A",
+  "explanation": "F = 6.0.\nFormula: F = [SSTR/(k − 1)] ÷ [SSE/(n_T − k)]\nStep 1: MSTR = 120 ÷ 2 = 60.\nStep 2: MSE = 180 ÷ 18 = 10.\nStep 3: F = 60 ÷ 10 = 6.0.\nWatch out: 0.67 divides the sums of squares without their df."
+ },
+ {
+  "id": "ACS317-142",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "Three treatments of 5 observations each have means 10, 12 and 14. What is SSTR?",
+  "options": {
+   "A": "8",
+   "B": "40",
+   "C": "24",
+   "D": "80"
+  },
+  "answer": "B",
+  "explanation": "SSTR = 40.\nFormula: SSTR = Σnⱼ(x̄ⱼ − x̿)²\nStep 1: Grand mean = 12.\nStep 2: SSTR = 5[(−2)² + 0² + 2²] = 5 × 8 = 40.\nWatch out: 8 forgets to multiply by nⱼ = 5."
+ },
+ {
+  "id": "ACS317-143",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "Three treatments each have n = 6 observations and sample variances 4, 6 and 5. What is SSE?",
+  "options": {
+   "A": "15",
+   "B": "90",
+   "C": "75",
+   "D": "25"
+  },
+  "answer": "C",
+  "explanation": "SSE = 75.\nFormula: SSE = Σ(nⱼ − 1)sⱼ²\nStep 1: SSE = 5(4) + 5(6) + 5(5) = 75.\nWatch out: 90 uses nⱼ instead of nⱼ − 1."
+ },
+ {
+  "id": "ACS317-144",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "question": "In an ANOVA, SST = 500 and SSTR = 150. What is SSE?",
+  "options": {
+   "A": "650",
+   "B": "150",
+   "C": "3.33",
+   "D": "350"
+  },
+  "answer": "D",
+  "explanation": "SSE = 350.\nFormula: SST = SSTR + SSE\nStep 1: SSE = 500 − 150 = 350."
+ },
+ {
+  "id": "ACS317-145",
+  "topic": "7. Correlation Analysis",
+  "question": "For n = 10 pairs, ΣD² = 26. What is Spearman's rank correlation coefficient (to 2 d.p.)?",
+  "options": {
+   "A": "0.84",
+   "B": "0.16",
+   "C": "0.74",
+   "D": "0.97"
+  },
+  "answer": "A",
+  "explanation": "R = 0.84.\nFormula: R = 1 − 6ΣD² ÷ [n(n² − 1)]\nStep 1: 6 × 26 = 156.\nStep 2: 10(100 − 1) = 990.\nStep 3: R = 1 − 156/990 = 0.84.\nWatch out: 0.16 is 156/990, before subtracting from 1. (This calculation appeared in a past FBA 310 paper.)"
+ },
+ {
+  "id": "ACS317-146",
+  "topic": "7. Correlation Analysis",
+  "question": "For n = 5 pairs, ΣD² = 4. What is Spearman's R?",
+  "options": {
+   "A": "0.2",
+   "B": "0.8",
+   "C": "0.96",
+   "D": "0.6"
+  },
+  "answer": "B",
+  "explanation": "R = 0.8.\nFormula: R = 1 − 6ΣD² ÷ [n(n² − 1)]\nStep 1: R = 1 − 24 ÷ (5 × 24) = 1 − 0.2 = 0.8."
+ },
+ {
+  "id": "ACS317-147",
+  "topic": "7. Correlation Analysis",
+  "question": "Σ(x − x̄)(y − ȳ) = 40, Σ(x − x̄)² = 50 and Σ(y − ȳ)² = 50. What is r?",
+  "options": {
+   "A": "0.016",
+   "B": "1.25",
+   "C": "0.8",
+   "D": "0.4"
+  },
+  "answer": "C",
+  "explanation": "r = 0.8.\nFormula: r = Σ(x − x̄)(y − ȳ) ÷ √[Σ(x − x̄)²Σ(y − ȳ)²]\nStep 1: √(50 × 50) = 50.\nStep 2: r = 40 ÷ 50 = 0.8.\nWatch out: r can never exceed 1, so 1.25 is impossible."
+ },
+ {
+  "id": "ACS317-148",
+  "topic": "7. Correlation Analysis",
+  "question": "If r = 0.7, what percentage of the variation in y is explained by x?",
+  "options": {
+   "A": "70%",
+   "B": "84%",
+   "C": "30%",
+   "D": "49%"
+  },
+  "answer": "D",
+  "explanation": "49%.\nFormula: r² = proportion explained\nStep 1: r² = 0.7² = 0.49 = 49%.\nWatch out: Square r; do not use r itself."
+ },
+ {
+  "id": "ACS317-149",
+  "topic": "7. Correlation Analysis",
+  "question": "If r = −0.9, the relationship between x and y is:",
+  "options": {
+   "A": "Strong negative",
+   "B": "Weak negative",
+   "C": "Strong positive",
+   "D": "No relationship"
+  },
+  "answer": "A",
+  "explanation": "Strong negative: r is close to −1.\nFormula: Sign shows direction; size shows strength\nStep 1: The sign is negative: y falls as x rises.\nStep 2: |r| = 0.9 is close to 1: strong."
+ },
+ {
+  "id": "ACS317-150",
+  "topic": "8. Simple Linear Regression",
+  "question": "n = 5, Σx = 20, Σy = 40, Σxy = 180, Σx² = 90. What is the slope b of y on x?",
+  "options": {
+   "A": "4.5",
+   "B": "2.0",
+   "C": "0.5",
+   "D": "20"
+  },
+  "answer": "B",
+  "explanation": "b = 2.0.\nFormula: b = [nΣxy − ΣxΣy] ÷ [nΣx² − (Σx)²]\nStep 1: Numerator = 900 − 800 = 100.\nStep 2: Denominator = 450 − 400 = 50.\nStep 3: b = 100 ÷ 50 = 2.0."
+ },
+ {
+  "id": "ACS317-151",
+  "topic": "8. Simple Linear Regression",
+  "question": "Using the data above (b = 2, x̄ = 4, ȳ = 8), what is the intercept a?",
+  "options": {
+   "A": "8",
+   "B": "4",
+   "C": "0",
+   "D": "16"
+  },
+  "answer": "C",
+  "explanation": "a = 0.\nFormula: a = ȳ − b x̄\nStep 1: a = 8 − 2 × 4 = 0."
+ },
+ {
+  "id": "ACS317-152",
+  "topic": "8. Simple Linear Regression",
+  "question": "The regression line is ŷ = 0.05 + 0.84x. What is the predicted y when x = 10?",
+  "options": {
+   "A": "8.40",
+   "B": "0.89",
+   "C": "9.24",
+   "D": "8.45"
+  },
+  "answer": "D",
+  "explanation": "ŷ = 8.45.\nFormula: ŷ = a + bx\nStep 1: ŷ = 0.05 + 0.84 × 10 = 8.45.\nWatch out: (A similar question appeared in a past FBA 310 paper.)"
+ },
+ {
+  "id": "ACS317-153",
+  "topic": "8. Simple Linear Regression",
+  "question": "In ŷ = 35 + 6x, the figure 35 shows that:",
+  "options": {
+   "A": "The line crosses the y-axis at 35",
+   "B": "The correlation coefficient is 35",
+   "C": "A one-unit increase in x raises y by 35",
+   "D": "The coefficient of determination is 35"
+  },
+  "answer": "A",
+  "explanation": "35 is the intercept: the value of ŷ when x = 0.\nFormula: ŷ = a + bx: a is the intercept, b the slope\nStep 1: a = 35 is where the line cuts the y-axis.\nStep 2: b = 6 is the change in y per unit of x.\nWatch out: (A similar question appeared in a past FBA 310 paper.)"
+ },
+ {
+  "id": "ACS317-154",
+  "topic": "8. Simple Linear Regression",
+  "question": "SST = 80 and SSE = 20. What is r²?",
+  "options": {
+   "A": "0.25",
+   "B": "0.75",
+   "C": "4.0",
+   "D": "0.60"
+  },
+  "answer": "B",
+  "explanation": "r² = 0.75.\nFormula: r² = SSR ÷ SST = (SST − SSE) ÷ SST\nStep 1: SSR = 80 − 20 = 60.\nStep 2: r² = 60 ÷ 80 = 0.75.\nWatch out: 0.25 is SSE ÷ SST, the unexplained part."
+ },
+ {
+  "id": "ACS317-155",
+  "topic": "9. Index Numbers",
+  "question": "The price of a tin of milk in 1990 was ₦85. With 1990 as base, its price relative in 2000 was 140%. What was the 2000 price?",
+  "options": {
+   "A": "₦140",
+   "B": "₦225",
+   "C": "₦119",
+   "D": "₦60.71"
+  },
+  "answer": "C",
+  "explanation": "₦119.\nFormula: p₁ = relative × p₀ ÷ 100\nStep 1: p₁ = 140 × 85 ÷ 100 = 119.\nWatch out: (This question appeared in a past FBA 310 paper.)"
+ },
+ {
+  "id": "ACS317-156",
+  "topic": "9. Index Numbers",
+  "question": "A commodity cost ₦46 in 2009 and ₦62 in 2010. What is its price relative with 2009 as base (to 1 d.p.)?",
+  "options": {
+   "A": "74.2",
+   "B": "116.0",
+   "C": "16.0",
+   "D": "134.8"
+  },
+  "answer": "D",
+  "explanation": "134.8.\nFormula: Price relative = p₁/p₀ × 100\nStep 1: 62 ÷ 46 × 100 = 134.8.\nWatch out: 74.2 inverts the ratio (2009 on 2010). (This question appeared in a past FBA 310 paper.)"
+ },
+ {
+  "id": "ACS317-157",
+  "topic": "9. Index Numbers",
+  "question": "Σp₁q₀ = 300 and Σp₀q₀ = 250. What is the Laspeyres price index?",
+  "options": {
+   "A": "120",
+   "B": "83.3",
+   "C": "150",
+   "D": "550"
+  },
+  "answer": "A",
+  "explanation": "120.\nFormula: Laspeyres = Σp₁q₀ ÷ Σp₀q₀ × 100\nStep 1: 300 ÷ 250 × 100 = 120."
+ },
+ {
+  "id": "ACS317-158",
+  "topic": "9. Index Numbers",
+  "question": "The Laspeyres index is 125 and the Paasche index is 120. What is Fisher's ideal index (to 2 d.p.)?",
+  "options": {
+   "A": "122.50",
+   "B": "122.47",
+   "C": "245.00",
+   "D": "5.00"
+  },
+  "answer": "B",
+  "explanation": "122.47.\nFormula: Fisher = √(L × P)\nStep 1: √(125 × 120) = √15,000 = 122.47.\nWatch out: 122.50 is the arithmetic mean (Dorbish-Bowley), not Fisher."
+ },
+ {
+  "id": "ACS317-159",
+  "topic": "9. Index Numbers",
+  "question": "A money wage of ₦80,000 when the CPI is 160. What is the real wage in base-year naira?",
+  "options": {
+   "A": "₦128,000",
+   "B": "₦80,160",
+   "C": "₦50,000",
+   "D": "₦64,000"
+  },
+  "answer": "C",
+  "explanation": "₦50,000.\nFormula: Real wage = Money wage ÷ CPI × 100\nStep 1: 80,000 ÷ 160 × 100 = 50,000.\nWatch out: Multiplying by the CPI (₦128,000) is wrong."
+ },
+ {
+  "id": "ACS317-160",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "A series has 200 numbers. How many values will a moving average of order 3 produce?",
+  "options": {
+   "A": "200",
+   "B": "196",
+   "C": "197",
+   "D": "198"
+  },
+  "answer": "D",
+  "explanation": "198.\nFormula: Number of moving averages = n − k + 1\nStep 1: 200 − 3 + 1 = 198.\nWatch out: 196 is for order 5. (This question appeared in a past FBA 310 paper.)"
+ },
+ {
+  "id": "ACS317-161",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "Annual data are smoothed with a 3-year moving average. How many years at the beginning and end have no moving average?",
+  "options": {
+   "A": "1 each",
+   "B": "2 each",
+   "C": "3 each",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "One year at each end.\nFormula: For order k (odd), (k − 1)/2 values are lost at each end\nStep 1: (3 − 1)/2 = 1.\nWatch out: (A similar question appeared in a past FBA 310 paper.)"
+ },
+ {
+  "id": "ACS317-162",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "With coded time (ΣX = 0), n = 5, ΣY = 150, ΣXY = 40 and ΣX² = 10. What is the trend equation?",
+  "options": {
+   "A": "Y = 150 + 40X",
+   "B": "Y = 30 + 4X",
+   "C": "Y = 30 + 0.25X",
+   "D": "Y = 4 + 30X"
+  },
+  "answer": "B",
+  "explanation": "Y = 30 + 4X.\nFormula: a = ΣY ÷ n; b = ΣXY ÷ ΣX²\nStep 1: a = 150 ÷ 5 = 30.\nStep 2: b = 40 ÷ 10 = 4."
+ },
+ {
+  "id": "ACS317-163",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "Exponential smoothing with α = 0.3: the previous smoothed value is 100 and the new observation is 120. What is the new smoothed value?",
+  "options": {
+   "A": "114",
+   "B": "120",
+   "C": "106",
+   "D": "103"
+  },
+  "answer": "C",
+  "explanation": "106.\nFormula: Sₜ = αyₜ + (1 − α)Sₜ₋₁\nStep 1: Sₜ = 0.3 × 120 + 0.7 × 100 = 36 + 70 = 106.\nWatch out: 114 swaps α and 1 − α."
+ },
+ {
+  "id": "ACS317-164",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "question": "4-year moving totals are 400 and 420. What is the centred moving average placed between them?",
+  "options": {
+   "A": "410",
+   "B": "105",
+   "C": "205",
+   "D": "102.5"
+  },
+  "answer": "D",
+  "explanation": "102.5.\nFormula: Centred average = (sum of two consecutive 4-period totals) ÷ 8\nStep 1: (400 + 420) ÷ 8 = 820 ÷ 8 = 102.5.\nWatch out: Dividing by 4 or 2 gives a total, not an average."
+ }
+]

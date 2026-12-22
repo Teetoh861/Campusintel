@@ -7,6 +7,14 @@ type Props = { value: OverviewDraft; onChange: (value: OverviewDraft) => void }
 type FormulaEntry = NonNullable<OverviewDraft['formulaSheet']>[number]
 const inputClass = 'mt-1 w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900'
 
+/** The formula with one optional field set, or left out when blank: the contract never stores an empty one. */
+function withOptional<K extends 'topic' | 'explanation' | 'example'>(entry: FormulaEntry, key: K,
+  next: FormulaEntry[K] | undefined): FormulaEntry {
+  const rest = { ...entry }
+  delete rest[key]
+  return next === undefined ? rest : { ...rest, [key]: next }
+}
+
 /** Edit every supported overview collection while preserving untouched values. */
 export function OverviewFields({ value, onChange }: Props): ReactElement {
   return <div className="space-y-4" aria-label="Structured course overview">
@@ -64,8 +72,23 @@ export function OverviewFields({ value, onChange }: Props): ReactElement {
             onChange={event => update({ ...entry, description: event.target.value })} className={inputClass} />
         </div>
       </>} />
-    <RepeatableFields<FormulaEntry> label="Formula sheet" singular="Formula" hint="Plain-text formulas and worked examples; example is optional."
-      items={value.formulaSheet ?? []} empty={() => ({ name: '', formula: '', explanation: '' })}
+    <RepeatableFields label="Law note" singular="Law point" hint="The law the study guide follows, one point per line."
+      items={value.lawNote?.items ?? []} empty={() => ''}
+      onChange={items => onChange({ ...value, lawNote: items.length === 0 ? undefined
+        : { title: value.lawNote?.title ?? 'The law in this guide', items } })}
+      renderFields={(entry, index, update) => <div>
+        <label htmlFor={`overview-law-${index}`} className="block text-sm font-medium text-slate-800">Law point {index + 1}</label>
+        <textarea id={`overview-law-${index}`} value={entry} required maxLength={10000} rows={2}
+          onChange={event => update(event.target.value)} className={inputClass} />
+      </div>} />
+    {value.lawNote !== undefined && <div>
+      <label htmlFor="overview-law-title" className="block text-sm font-medium text-slate-800">Law note title</label>
+      <input id="overview-law-title" value={value.lawNote.title} required maxLength={240}
+        onChange={event => onChange({ ...value, lawNote: { ...value.lawNote!, title: event.target.value } })} className={inputClass} />
+    </div>}
+    <RepeatableFields<FormulaEntry> label="Formula sheet" singular="Formula"
+      hint="Plain-text formulas, each under its study guide topic's number; explanation and example are optional."
+      items={value.formulaSheet ?? []} empty={() => ({ name: '', formula: '' })}
       onChange={formulaSheet => onChange({ ...value, formulaSheet })}
       renderFields={(entry, index, update) => <>
         <div>
@@ -79,18 +102,22 @@ export function OverviewFields({ value, onChange }: Props): ReactElement {
             onChange={event => update({ ...entry, formula: event.target.value })} className={inputClass} />
         </div>
         <div>
-          <label htmlFor={`overview-formula-${index}-explanation`} className="block text-sm font-medium text-slate-800">Formula {index + 1} explanation</label>
-          <textarea id={`overview-formula-${index}-explanation`} value={entry.explanation} required maxLength={10000} rows={3}
-            onChange={event => update({ ...entry, explanation: event.target.value })} className={inputClass} />
+          <label htmlFor={`overview-formula-${index}-topic`} className="block text-sm font-medium text-slate-800">Formula {index + 1} topic number (optional)</label>
+          <input id={`overview-formula-${index}-topic`} type="number" min={1} max={200} step={1} value={entry.topic ?? ''}
+            onChange={event => update(withOptional(entry, 'topic', event.target.value === '' ? undefined : Number(event.target.value)))}
+            className={inputClass} />
+        </div>
+        <div>
+          <label htmlFor={`overview-formula-${index}-explanation`} className="block text-sm font-medium text-slate-800">Formula {index + 1} explanation (optional)</label>
+          <textarea id={`overview-formula-${index}-explanation`} value={entry.explanation ?? ''} maxLength={10000} rows={3}
+            onChange={event => update(withOptional(entry, 'explanation', event.target.value === '' ? undefined : event.target.value))}
+            className={inputClass} />
         </div>
         <div>
           <label htmlFor={`overview-formula-${index}-example`} className="block text-sm font-medium text-slate-800">Formula {index + 1} example (optional)</label>
           <textarea id={`overview-formula-${index}-example`} value={entry.example ?? ''} maxLength={10000} rows={2}
-            onChange={event => {
-              const example = event.target.value
-              if (example !== '') update({ ...entry, example })
-              else update({ name: entry.name, formula: entry.formula, explanation: entry.explanation })
-            }} className={inputClass} />
+            onChange={event => update(withOptional(entry, 'example', event.target.value === '' ? undefined : event.target.value))}
+            className={inputClass} />
         </div>
       </>} />
   </div>

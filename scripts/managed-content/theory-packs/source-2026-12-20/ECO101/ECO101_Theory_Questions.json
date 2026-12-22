@@ -1,0 +1,151 @@
+[
+ {
+  "id": "ECO101-T001",
+  "topic": "1. Nature of Economic Science",
+  "question": "(a) Explain the terms scarcity, choice and opportunity cost, and show how they are linked. (5 marks)\n\n(b) Funke can work a holiday job paying ₦350,000 or take a holiday course. The course costs ₦90,000 in fees and ₦25,000 in books, and she would spend ₦40,000 on food while on the course (she would spend ₦15,000 on food at home anyway). Calculate the opportunity cost of the course. (6 marks)\n\n(c) An economy's production possibilities are: maize 0, 1, 2, 3, 4 (million tonnes) with cassava 60, 56, 48, 36, 0 (million tonnes). Calculate the opportunity cost of each extra million tonnes of maize and explain the shape of the PPF. (6.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** **Scarcity:** wants are unlimited but the resources to satisfy them are limited. **Choice:** because of scarcity, people, firms and governments must decide which wants to satisfy. **Opportunity cost:** the next best alternative given up when a choice is made. Scarcity forces choice, and every choice has an opportunity cost.\n\n**(b)** Count only what changes because she takes the course:\n\n| Item | Cost of choosing the course (₦) |\n|---|---:|\n| Fees | 90,000 |\n| Books | 25,000 |\n| Extra food (40,000 − 15,000) | 25,000 |\n| Earnings given up | 350,000 |\n| **Opportunity cost** | **490,000** |\n\nThe ₦15,000 of food she would buy anyway is not a cost of the course.\n\n**(c)**\n\n| Maize (m t) | Cassava (m t) | Opportunity cost of the extra 1m t maize |\n|---:|---:|---:|\n| 0 | 60 | |\n| 1 | 56 | 4 |\n| 2 | 48 | 8 |\n| 3 | 36 | 12 |\n| 4 | 0 | 36 |\n\nThe opportunity cost of maize **rises** (4, 8, 12, 36) because resources are not equally suited to both crops. So the PPF slopes downward and is **concave (bowed out)** from the origin.",
+  "marking_points": [
+   "(a) Three definitions and the link (5 marks)",
+   "(b) Correct items included and food adjusted (4 marks)",
+   "(b) Opportunity cost ₦490,000 (2 marks)",
+   "(c) Four opportunity costs (4 marks)",
+   "(c) Shape explained (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO101-T002",
+  "topic": "2. Methodology of Economics",
+  "question": "(a) Distinguish between positive and normative statements, giving one example of each. (4 marks)\n\n(b) A straight line passes through the points (5, 40) and (15, 20). Find its slope, state the type of relationship, and find y when x = 22. (6 marks)\n\n(c) A farm's output (bags) with 0 to 5 bags of fertiliser is 20, 32, 40, 44, 44 and 40. Calculate the slope between each pair of points and describe the shape of the curve. (7.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** A **positive** statement describes what is, was or will be and can be tested against facts, e.g. \"higher interest rates lead to reduced borrowing\". A **normative** statement says what ought to be and rests on value judgement, e.g. \"government should provide free healthcare\".\n\n**(b)** Slope = Δy ÷ Δx = (20 − 40) ÷ (15 − 5) = −20 ÷ 10 = **−2**. The relationship is **negative (inverse)**: as x rises, y falls.\n\nFrom x = 15 to 22, Δx = 7, so y = 20 + (−2 × 7) = 20 − 14 = **6**.\n\n**(c)**\n\n| Fertiliser | Output | Slope |\n|---:|---:|---:|\n| 0 | 20 | |\n| 1 | 32 | +12 |\n| 2 | 40 | +8 |\n| 3 | 44 | +4 |\n| 4 | 44 | 0 |\n| 5 | 40 | −4 |\n\nOutput rises at a decreasing rate (slopes 12, 8, 4), is flat between 3 and 4 bags (slope **zero**) and then falls. The curve rises and then falls: it has a **maximum**, where the slope is zero.",
+  "marking_points": [
+   "(a) Definitions with examples (4 marks)",
+   "(b) Slope −2 (2.5 marks)",
+   "(b) Relationship stated (1 mark)",
+   "(b) y = 6 (2.5 marks)",
+   "(c) Five slopes (5 marks)",
+   "(c) Shape and maximum (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO101-T003",
+  "topic": "5. Demand, Supply and Market Equilibrium",
+  "question": "The demand and supply functions for a product are Qd = 240 − 4P and Qs = −60 + 2P (P in ₦).\n\n(a) Find the equilibrium price and quantity. (4 marks)\n\n(b) Demand increases to Qd = 300 − 4P. Find the new equilibrium and explain what has happened. (5 marks)\n\n(c) Using the original functions, the government imposes a maximum price of ₦45. Calculate the effect and state three problems it is likely to cause. (6 marks)\n\n(d) Explain the difference between a change in demand and a change in quantity demanded. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** 240 − 4P = −60 + 2P → 300 = 6P → **P = ₦50**. Q = 240 − 4(50) = **40** (check: −60 + 100 = 40).\n\n**(b)** 300 − 4P = −60 + 2P → 360 = 6P → **P = ₦60**; Q = 300 − 240 = **60**. Demand shifted right, so both equilibrium price and quantity rose.\n\n**(c)** At ₦45: Qd = 240 − 180 = **60**; Qs = −60 + 90 = **30**. **Shortage = 60 − 30 = 30 units**, because the ceiling is below equilibrium. Problems: queues, rationing (e.g. coupons), black markets at prices above ₦45, and sellers choosing whom to sell to.\n\n**(d)** A **change in quantity demanded** is a movement **along** the demand curve caused by a change in the good's own price. A **change in demand** is a **shift** of the whole curve caused by other factors (income, tastes, prices of related goods).",
+  "marking_points": [
+   "(a) Equilibrium ₦50 and 40 (4 marks)",
+   "(b) New equilibrium ₦60 and 60 (3.5 marks)",
+   "(b) Explanation (1.5 marks)",
+   "(c) Qd 60, Qs 30, shortage 30 (4 marks)",
+   "(c) Three problems (2 marks)",
+   "(d) Movement vs shift (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO101-T004",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "(a) Define price elasticity of demand and state three of its determinants. (4 marks)\n\n(b) When the price of a good rises from ₦80 to ₦100, quantity demanded falls from 50 to 40. Calculate the price elasticity of demand by simple percentages (using the original values) and by the arc method. (5 marks)\n\n(c) Use total revenue to comment on your answer to (b). (3 marks)\n\n(d) (i) A household's income rises from ₦100,000 to ₦125,000 and its demand for a good rises from 20 to 26 units. (ii) The price of good A rises by 10% and demand for good B falls by 5%. Calculate the relevant elasticity in each case and classify the goods. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** Price elasticity of demand is the responsiveness of quantity demanded of a good to a change in its own price: Ed = % change in quantity demanded ÷ % change in price. Determinants include the availability of substitutes, whether the good is a necessity or a luxury, the share of income spent on it, the time period and habit.\n\n**(b)** Simple percentages: %ΔQ = 10 ÷ 50 = 20%; %ΔP = 20 ÷ 80 = 25%; **Ed = 20 ÷ 25 = 0.8** (inelastic).\n\nArc method: (ΔQ ÷ average Q) ÷ (ΔP ÷ average P) = (10 ÷ 45) ÷ (20 ÷ 90) = 0.2222 ÷ 0.2222 = **1.0** (unit elastic).\n\n**(c)** TR before = 80 × 50 = ₦4,000; TR after = 100 × 40 = ₦4,000. Total revenue is **unchanged**, which is what unit elasticity (the arc answer) predicts. The simple-percentage figure depends on the starting point, which is why the arc method is preferred over a range.\n\n**(d)** (i) %ΔY = 25,000 ÷ 100,000 = 25%; %ΔQ = 6 ÷ 20 = 30%; **Ey = 30 ÷ 25 = 1.2**: a normal good and a **luxury** (Ey > 1).\n\n(ii) **Exy = −5 ÷ 10 = −0.5**: negative, so A and B are **complements**.",
+  "marking_points": [
+   "(a) Definition and three determinants (4 marks)",
+   "(b) Simple Ed = 0.8 (2.5 marks)",
+   "(b) Arc Ed = 1.0 (2.5 marks)",
+   "(c) TR test (3 marks)",
+   "(d)(i) Ey = 1.2, luxury (3 marks)",
+   "(d)(ii) Exy = −0.5, complements (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO101-T005",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "In a market, Qd = 150 − 5P and Qs = −30 + 4P (P in ₦, Q in thousand units).\n\n(a) Find the equilibrium price and quantity. (3 marks)\n\n(b) The government places a tax of ₦9 per unit on sellers. Find the new price paid by buyers, the price kept by sellers and the new quantity. (6 marks)\n\n(c) Show how the tax is shared between buyers and sellers, calculate the tax yield, and explain the result using elasticities at the original equilibrium. (6 marks)\n\n(d) Distinguish between tax avoidance and tax evasion. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** 150 − 5P = −30 + 4P → 180 = 9P → **P = ₦20**; Q = 150 − 100 = **50 thousand units**.\n\n**(b)** Sellers keep P − 9, so taxed supply is Qs = −30 + 4(P − 9) = −66 + 4P.\n\n150 − 5P = −66 + 4P → 216 = 9P → **buyers pay ₦24**. Sellers keep 24 − 9 = **₦15**. Q = 150 − 120 = **30 thousand units**.\n\n**(c)** Buyers bear 24 − 20 = **₦4** of the ₦9 tax; sellers bear 20 − 15 = **₦5**. Tax yield = 9 × 30 = **₦270 thousand**.\n\nAt P = ₦20, Q = 50: Ed = 5 × 20 ÷ 50 = **2.0** and Es = 4 × 20 ÷ 50 = **1.6**. Demand is more elastic than supply, so **sellers bear the larger share**: buyers' share = Es ÷ (Es + Ed) = 1.6 ÷ 3.6 = 4/9 of ₦9 = ₦4.\n\n**(d)** **Tax avoidance** is legal: reducing tax by using allowances and exemptions the law provides. **Tax evasion** is illegal: refusing to pay or hiding income.",
+  "marking_points": [
+   "(a) Equilibrium ₦20 and 50 (3 marks)",
+   "(b) Taxed supply function (2 marks)",
+   "(b) ₦24, ₦15 and 30 (4 marks)",
+   "(c) Shares ₦4 and ₦5 and yield ₦270 thousand (3 marks)",
+   "(c) Elasticity explanation (3 marks)",
+   "(d) Avoidance vs evasion (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO101-T006",
+  "topic": "7. Consumer Behaviour: Utility and Indifference Curves",
+  "question": "(a) State the law of diminishing marginal utility and the condition for consumer equilibrium under the cardinal approach. (5 marks)\n\n(b) A consumer's utility function is U = XY. The price of X is ₦6, the price of Y is ₦3 and her income is ₦360. Find the utility-maximising quantities of X and Y. (7 marks)\n\n(c) Calculate the marginal utility of money (λ), the MRS of X for Y at the optimum, and the level of utility reached. Show that MRS equals the price ratio. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** **Law of diminishing marginal utility:** as a consumer takes more units of a good, the extra satisfaction from each additional unit eventually falls. **Equilibrium (equi-marginal principle):** MUx/Px = MUy/Py (= λ), with the whole budget spent: M = PxX + PyY.\n\n**(b)** MUx = ∂U/∂X = Y; MUy = ∂U/∂Y = X.\n\nEquilibrium: Y/6 = X/3 → **Y = 2X**.\n\nBudget: 6X + 3Y = 360 → 6X + 3(2X) = 360 → 12X = 360 → **X = 30**; **Y = 60**.\n\nCheck: 6(30) + 3(60) = 180 + 180 = ₦360. (Shortcut for U = XY: X = 360 ÷ 12 = 30; Y = 360 ÷ 6 = 60.)\n\n**(c)** λ = MUx/Px = 60 ÷ 6 = **10** (also MUy/Py = 30 ÷ 3 = 10).\n\nMRS of X for Y = MUx/MUy = Y/X = 60 ÷ 30 = **2**, and Px/Py = 6 ÷ 3 = 2, so **MRS = price ratio**.\n\nUtility = 30 × 60 = **1,800**.",
+  "marking_points": [
+   "(a) Law and equilibrium condition (5 marks)",
+   "(b) MUx and MUy (1.5 marks)",
+   "(b) Y = 2X (2 marks)",
+   "(b) X = 30, Y = 60 with check (3.5 marks)",
+   "(c) λ = 10 (2 marks)",
+   "(c) MRS = 2 = Px/Py (2 marks)",
+   "(c) U = 1,800 (1.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO101-T007",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "question": "A firm has fixed costs of ₦800. Its variable costs for 1 to 5 units of output are ₦300, ₦500, ₦720, ₦1,100 and ₦1,600.\n\n(a) Prepare a table showing TC, AFC, AVC, ATC and MC for each output. (10 marks)\n\n(b) State the output at which MC, AVC and ATC each reach their minimum, and explain the relationship between MC and the average cost curves. (4 marks)\n\n(c) Explain why the short-run AVC and ATC curves are U-shaped. (3.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)**\n\n| Q | TC (₦) | AFC (₦) | AVC (₦) | ATC (₦) | MC (₦) |\n|---:|---:|---:|---:|---:|---:|\n| 1 | 1,100 | 800.00 | 300.00 | 1,100.00 | 300 |\n| 2 | 1,300 | 400.00 | 250.00 | 650.00 | 200 |\n| 3 | 1,520 | 266.67 | 240.00 | 506.67 | 220 |\n| 4 | 1,900 | 200.00 | 275.00 | 475.00 | 380 |\n| 5 | 2,400 | 160.00 | 320.00 | 480.00 | 500 |\n\nTC = 800 + VC; AFC = 800 ÷ Q; AVC = VC ÷ Q; ATC = TC ÷ Q; MC = change in TC.\n\n**(b)** MC is lowest at **Q = 2** (₦200), AVC at **Q = 3** (₦240) and ATC at **Q = 4** (₦475). MC reaches its minimum first. While MC is below an average, the average falls; once MC rises above it, the average rises, so **MC cuts AVC and ATC at (near) their lowest points**.\n\n**(c)** In the short run some factors are fixed. Adding variable factors first raises their productivity (MP rises, so MC and AVC fall), but beyond a point the **law of diminishing returns** sets in: MP falls, so MC and AVC rise. ATC also falls at first because AFC keeps falling, then rises once rising AVC outweighs falling AFC.",
+  "marking_points": [
+   "(a) TC and AFC columns (3 marks)",
+   "(a) AVC and ATC columns (4 marks)",
+   "(a) MC column (3 marks)",
+   "(b) Three minimum points (2 marks)",
+   "(b) MC–average relationship (2 marks)",
+   "(c) Diminishing returns explanation (3.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO101-T008",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "question": "A firm with fixed capital employs 1 to 6 workers. Total product is 8, 20, 33, 43, 50 and 50 units. The product sells for ₦500 a unit in a competitive market and the wage is ₦4,000 a worker.\n\n(a) Calculate MP and AP for each number of workers. (6 marks)\n\n(b) Identify the points where MP, AP and TP reach their maximum, and where diminishing marginal returns set in. (4 marks)\n\n(c) Calculate the value of the marginal product (VMP) of each worker and find how many workers the firm will employ. (5 marks)\n\n(d) Explain the term economic rent. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)**\n\n| Workers | TP | MP | AP |\n|---:|---:|---:|---:|\n| 1 | 8 | 8 | 8.00 |\n| 2 | 20 | 12 | 10.00 |\n| 3 | 33 | 13 | 11.00 |\n| 4 | 43 | 10 | 10.75 |\n| 5 | 50 | 7 | 10.00 |\n| 6 | 50 | 0 | 8.33 |\n\nMP = change in TP; AP = TP ÷ workers.\n\n**(b)** MP is highest with the **3rd worker (13)**; diminishing marginal returns set in **after the 3rd worker**. AP is highest at **3 workers (11)**. TP is at its maximum at **6 workers**, where MP = 0.\n\n**(c)** VMP = MP × ₦500: ₦4,000; ₦6,000; ₦6,500; ₦5,000; ₦3,500; ₦0. The firm hires while VMP ≥ wage (₦4,000). The 5th worker adds only ₦3,500, so the firm employs **4 workers**.\n\n**(d)** Economic rent is any payment to a factor **above its transfer earnings**, i.e. above the minimum needed to keep it in its present use: economic rent = actual earnings − transfer earnings.",
+  "marking_points": [
+   "(a) MP column (3 marks)",
+   "(a) AP column (3 marks)",
+   "(b) Maxima and onset of diminishing returns (4 marks)",
+   "(c) VMP values (3 marks)",
+   "(c) Employ 4 workers (2 marks)",
+   "(d) Economic rent (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO101-T009",
+  "topic": "9. Partial Equilibrium Analysis",
+  "question": "(a) Distinguish between partial equilibrium and general equilibrium analysis. (4 marks)\n\n(b) In a market, Qd = 600 − 6P and Qs = 4P − 100 (P in ₦). Find the equilibrium. The government then pays producers a subsidy of ₦10 per unit. Find the new price paid by buyers, the price received by sellers, the new quantity and the cost of the subsidy. (10 marks)\n\n(c) A factory's private cost is ₦300 a unit and its smoke imposes a cost of ₦60 a unit on nearby residents. Find the social cost and the tax that would correct the externality. (3.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** **Partial equilibrium** (Marshall) studies one market, firm or consumer on its own, assuming everything else stays the same (ceteris paribus). **General equilibrium** (Walras) studies all markets together and how a change in one affects the others.\n\n**(b)** Equilibrium: 600 − 6P = 4P − 100 → 700 = 10P → **P = ₦70**; Q = 600 − 420 = **180**.\n\nWith a ₦10 subsidy, sellers receive P + 10: Qs = 4(P + 10) − 100 = 4P − 60.\n\n600 − 6P = 4P − 60 → 660 = 10P → **buyers pay ₦66**. Sellers receive 66 + 10 = **₦76**. Q = 600 − 396 = **204**.\n\nCost of the subsidy = 10 × 204 = **₦2,040**.\n\n**(c)** Social cost = private cost + external cost = 300 + 60 = **₦360 a unit**. A **Pigovian tax of ₦60 a unit** makes the firm pay the full social cost.",
+  "marking_points": [
+   "(a) Partial vs general (4 marks)",
+   "(b) Original equilibrium (3 marks)",
+   "(b) Subsidised supply and new price ₦66 (3 marks)",
+   "(b) ₦76, Q = 204 and cost ₦2,040 (4 marks)",
+   "(c) Social cost and Pigovian tax (3.5 marks)"
+  ]
+ },
+ {
+  "id": "ECO101-T010",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "question": "A monopolist faces the demand curve P = 200 − 5Q (₦). Its marginal cost is constant at ₦40 and its total fixed cost is ₦500.\n\n(a) Find the profit-maximising output, price and profit. (6 marks)\n\n(b) Find the output and price if the industry were perfectly competitive (P = MC). (3 marks)\n\n(c) Calculate consumer surplus under monopoly and under competition, and the deadweight loss of monopoly. (6 marks)\n\n(d) State two conditions necessary for price discrimination. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** TR = 200Q − 5Q², so MR = 200 − 10Q. Set MR = MC: 200 − 10Q = 40 → **Q = 16**. P = 200 − 5(16) = **₦120**.\n\nProfit = (P − MC) × Q − TFC = (120 − 40) × 16 − 500 = 1,280 − 500 = **₦780**.\n\n**(b)** 200 − 5Q = 40 → **Q = 32**, **P = ₦40**.\n\n**(c)** Consumer surplus under monopoly = ½ × (200 − 120) × 16 = **₦640**.\n\nConsumer surplus under competition = ½ × (200 − 40) × 32 = **₦2,560**.\n\nDeadweight loss = ½ × (120 − 40) × (32 − 16) = ½ × 80 × 16 = **₦640**. It is surplus lost to everyone because the monopolist restricts output and charges P > MC.\n\n**(d)** (1) Elasticity of demand must differ between the markets; (2) the seller must be able to separate the markets; (3) there must be no resale (arbitrage) between them.",
+  "marking_points": [
+   "(a) MR and Q = 16 (3 marks)",
+   "(a) P = ₦120 and profit ₦780 (3 marks)",
+   "(b) Competitive Q and P (3 marks)",
+   "(c) Two consumer surpluses (3 marks)",
+   "(c) Deadweight loss ₦640 (3 marks)",
+   "(d) Two conditions (2.5 marks)"
+  ]
+ }
+]

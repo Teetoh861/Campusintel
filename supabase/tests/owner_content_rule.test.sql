@@ -6,6 +6,44 @@
 -- applies again, reusing the revisions it wrote. The published read and the practice pool hold none of it.
 begin;
 select no_plan();
+select is(array[private.calc_20dec_acs213_theory('rollback'), private.calc_20dec_lag_bua210_theory('rollback'), private.calc_20dec_bua203_theory('rollback'), private.calc_20dec_acs317_theory('rollback'),
+    private.calc_20dec_fin_cm101_theory('rollback'), private.calc_20dec_lag_fin343_theory('rollback'), private.calc_20dec_lag_acs317_theory('rollback'), private.calc_20dec_eco101_theory('rollback'),
+    private.calc_20dec_acs_cm205_theory('rollback'), private.calc_20dec_acs_cm203_theory('rollback'), private.calc_20dec_tax_cm213_theory('rollback'), private.calc_20dec_tax_cm212_theory('rollback'),
+    private.calc_20dec_ams103_theory('rollback'), private.calc_20dec_lag_acs209_theory('rollback'), private.calc_20dec_lag_acs213_theory('rollback'), private.calc_20dec_fin101_theory('rollback'),
+    private.calc_20dec_acc101_theory('rollback'), private.calc_20dec_acs_cm207_guide('rollback'), private.calc_20dec_tax_cm313_guide('rollback'), private.calc_20dec_tax_cm211_guide('rollback'),
+    private.calc_20dec_pul101_guide('rollback'), private.calc_20dec_pul_cm201_guide('rollback'), private.calc_20dec_prm203_guide('rollback'), private.calc_20dec_prm201_guide('rollback'),
+    private.calc_20dec_prm101_guide('rollback'), private.calc_20dec_lag_fin341_guide('rollback'), private.calc_20dec_lag_ehr215_guide('rollback'), private.calc_20dec_lag_ehr213_guide('rollback'),
+    private.calc_20dec_lag_ehr210_guide('rollback'), private.calc_20dec_lag_ehr121_guide('rollback'), private.calc_20dec_lag_ehr111_guide('rollback'), private.calc_20dec_ins307_guide('rollback'),
+    private.calc_20dec_ins305_guide('rollback'), private.calc_20dec_ins303_guide('rollback'), private.calc_20dec_ins101_guide('rollback'), private.calc_20dec_ins_cm205_guide('rollback'),
+    private.calc_20dec_ins_cm203_guide('rollback'), private.calc_20dec_ins_cm201_guide('rollback'), private.calc_20dec_fin_cm315_guide('rollback'), private.calc_20dec_fin_cm305_guide('rollback'),
+    private.calc_20dec_fin_cm217_guide('rollback'), private.calc_20dec_ehr207_guide('rollback'), private.calc_20dec_ehr203_guide('rollback'), private.calc_20dec_ehr201_guide('rollback'),
+    private.calc_20dec_ehr101_guide('rollback'), private.calc_20dec_eco205_guide('rollback'), private.calc_20dec_bua321_guide('rollback'), private.calc_20dec_bua319_guide('rollback'),
+    private.calc_20dec_acs207_guide('rollback'), private.calc_20dec_acc_cm203_guide('rollback'), private.calc_20dec_acs213_guide('rollback'), private.calc_20dec_lag_bua210_guide('rollback'),
+    private.calc_20dec_bua203_guide('rollback'), private.calc_20dec_acs317_guide('rollback'), private.calc_20dec_fin313_guide('rollback'), private.calc_20dec_fin_cm101_guide('rollback'),
+    private.calc_20dec_lag_acs209_guide('rollback'), private.calc_20dec_lag_acs213_guide('rollback'), private.calc_20dec_fin_cm317_guide('rollback'), private.calc_20dec_ams103_guide('rollback'),
+    private.calc_20dec_bua310_guide('rollback'), private.calc_20dec_eco203_guide('rollback'), private.calc_20dec_eco101_guide('rollback'), private.calc_20dec_fin_cm215_guide('rollback'),
+    private.calc_20dec_lag_fin203_guide('rollback'), private.calc_20dec_fin_cm303_guide('rollback'), private.calc_20dec_acs_cm205_guide('rollback'), private.calc_20dec_acs_cm203_guide('rollback'),
+    private.calc_20dec_tax_cm213_guide('rollback'), private.calc_20dec_tax_cm212_guide('rollback'), private.calc_20dec_lag_fin343_guide('rollback'), private.calc_20dec_lag_acs317_guide('rollback'),
+    private.calc_20dec_fin101_guide('rollback'), private.calc_20dec_acc101_guide('rollback'), private.calc_20dec_fin_cm313_guide('rollback'), private.calc_20dec_bua305_guide('rollback'),
+    private.calc_20dec_acc_cm201_guide('rollback')],
+  array_fill('rolled-back'::text, array[77]), 'the calculations update of 20 Dec 2026: its 77 guide, home page and theory layers (20261220120000-20261220141600) rolled back for this earlier-layer test');
+select is(array[private.official_bank_acs317_calc_20dec_revision('rollback'), private.official_bank_fin313_calc_20dec_revision('rollback'), private.official_bank_fin_cm101_calc_20dec_revision('rollback'), private.official_bank_fin_cm317_calc_20dec('rollback'),
+    private.official_bank_ams103_calc_20dec('rollback'), private.official_bank_bua310_calc_20dec('rollback'), private.official_bank_eco203_calc_20dec('rollback'), private.official_bank_eco101_calc_20dec('rollback'),
+    private.official_bank_fin_cm215_calc_20dec('rollback'), private.official_bank_lag_fin203_calc_20dec('rollback'), private.official_bank_fin_cm303_calc_20dec('rollback'), private.official_bank_acs_cm205_calc_20dec('rollback'),
+    private.official_bank_acs_cm203_calc_20dec('rollback'), private.official_bank_tax_cm213_calc_20dec('rollback'), private.official_bank_tax_cm212_calc_20dec('rollback'), private.official_bank_lag_fin343_calc_20dec('rollback'),
+    private.official_bank_lag_acs317_calc_20dec('rollback'), private.official_bank_fin101_calc_20dec('rollback'), private.official_bank_acc101_calc_20dec('rollback'), private.official_bank_fin_cm313_calc_20dec('rollback'),
+    private.official_bank_bua305_calc_20dec('rollback'), private.official_bank_acc_cm201_calc_20dec('rollback'), private.official_bank_acs317_context_20dec_revision('rollback'), private.official_bank_fin313_context_20dec_revision('rollback'),
+    private.official_bank_fin_cm101_context_20dec_revision('rollback'), private.official_bank_bua203_context_20dec_revision('rollback'), private.official_bank_tax_cm213_context_20dec('rollback'), private.official_bank_tax_cm212_context_20dec('rollback'),
+    private.official_bank_pul_cm201_context_20dec('rollback'), private.official_bank_prm207_context_20dec('rollback'), private.official_bank_prm205_context_20dec('rollback'), private.official_bank_prm203_context_20dec('rollback'),
+    private.official_bank_prm201_context_20dec('rollback'), private.official_bank_prm101_context_20dec('rollback'), private.official_bank_lag_fin341_context_20dec('rollback'), private.official_bank_lag_fin203_context_20dec('rollback'),
+    private.official_bank_lag_acs317_context_20dec('rollback'), private.official_bank_lag_acs209_context_20dec('rollback'), private.official_bank_ins307_context_20dec('rollback'), private.official_bank_ins303_context_20dec('rollback'),
+    private.official_bank_ins301_context_20dec('rollback'), private.official_bank_ins101_context_20dec('rollback'), private.official_bank_ins_cm205_context_20dec('rollback'), private.official_bank_fin101_context_20dec('rollback'),
+    private.official_bank_fin_cm317_context_20dec('rollback'), private.official_bank_fin_cm315_context_20dec('rollback'), private.official_bank_fin_cm313_context_20dec('rollback'), private.official_bank_fin_cm305_context_20dec('rollback'),
+    private.official_bank_fin_cm303_context_20dec('rollback'), private.official_bank_fin_cm215_context_20dec('rollback'), private.official_bank_ent211_context_20dec('rollback'), private.official_bank_ehr207_context_20dec('rollback'),
+    private.official_bank_ehr201_context_20dec('rollback'), private.official_bank_ehr101_context_20dec('rollback'), private.official_bank_eco203_context_20dec('rollback'), private.official_bank_eco201_context_20dec('rollback'),
+    private.official_bank_bua310_context_20dec('rollback'), private.official_bank_bua305_context_20dec('rollback'), private.official_bank_acs101_context_20dec('rollback'), private.official_bank_acs_cm205_context_20dec('rollback'),
+    private.official_bank_acs_cm203_context_20dec('rollback'), private.official_bank_acc101_context_20dec('rollback'), private.official_bank_acc_cm201_context_20dec('rollback')],
+  array_fill('rolled-back'::text, array[63]), 'the calculations update of 20 Dec 2026: its 63 bank revisions (20261220100000-20261220112200) rolled back for this earlier-layer test');
 select is(private.acc_cm303_13dec_theory('rollback'), 'rolled-back', 'part A of the 13 Dec update: ACC-CM303 theory (20261218101700) rolled back for this earlier-layer test');
 select is(private.bua205_13dec_theory('rollback'), 'rolled-back', 'part A of the 13 Dec update: BUA205 theory (20261218101600) rolled back for this earlier-layer test');
 select is(private.bua201_13dec_theory('rollback'), 'rolled-back', 'part A of the 13 Dec update: BUA201 theory (20261218101500) rolled back for this earlier-layer test');
@@ -276,7 +314,7 @@ select is(pg_temp.pointers('22b198d9-ebcc-5801-8874-d9dd325124e5'::uuid), '[4, 4
   'BUA205: the overview publishes revision 4');
 select is(pg_temp.payload('22b198d9-ebcc-5801-8874-d9dd325124e5'::uuid), $expected${"title":"Leadership and Governance","body":"Every topic is examinable.","outcomes":["Discuss the meaning of leadership and governance.","Identify the basic concepts and elements of governance.","Explain governance in the public sector and its challenges.","Identify gaps in public governance and initiatives to improve them.","Identify traditional and contemporary leadership theories and styles.","Apply moral philosophies to leadership and governance problems.","Explain how citizens and civil society can be engaged in governance reform.","Take an active part in public sector reform in Nigeria."],"assessment":["Expect objective questions, with possible short theory questions. Expect definitions, lists, theories and who proposed them, and Nigerian applications."]}$expected$::jsonb,
   'BUA205: no Exam focus, the examinable line as its text, the outcomes and how it is assessed');
-select is(pg_temp.pointers('fc9a0adc-5f6f-5c98-a35f-7473c94a400a'::uuid), '[4, 4, 4]'::jsonb,
+select is(pg_temp.pointers('fc9a0adc-5f6f-5c98-a35f-7473c94a400a'::uuid), '[4, 5, 4]'::jsonb,
   'ACC-CM201: the overview publishes revision 4');
 select is(pg_temp.payload('fc9a0adc-5f6f-5c98-a35f-7473c94a400a'::uuid), $expected${"title":"Financial Accounting I","body":"Every topic is examinable.","outcomes":["Explain the purpose of the Conceptual Framework, the qualitative characteristics, the elements, recognition and measurement.","Apply the five-step model of IFRS 15 to recognise revenue.","Prepare and present financial statements in line with IAS 1.","Measure inventories at the lower of cost and net realisable value under IAS 2.","Account for changes in accounting policies and estimates, and correct prior period errors, under IAS 8.","Recognise, measure, depreciate, revalue and derecognise property, plant and equipment under IAS 16.","Account for government grants under IAS 20.","Capitalise borrowing costs on qualifying assets under IAS 23."],"assessment":["Expect objective questions and calculations on each standard.","Calculations come up in every topic. Work through every worked example until you can do them quickly."]}$expected$::jsonb,
   'ACC-CM201: no Exam focus, the examinable line as its text, the outcomes and how it is assessed');
@@ -312,9 +350,9 @@ select is(pg_temp.pointers('7ecaf530-1c9c-58e0-b01f-cee369c4fc05'::uuid), '[3, 3
   'BUA218: the overview publishes revision 3');
 select is(pg_temp.payload('7ecaf530-1c9c-58e0-b01f-cee369c4fc05'::uuid), $expected${"title":"Green Management","body":"A course on running organizations sustainably — how environmental principles, regulation, strategy, innovation, and marketing come together so that businesses can protect the planet while staying profitable and competitive.","topics":[{"chapter":"1","description":"Introduction to Green Management — definition, importance, key drivers, benefits to organizations and society"},{"chapter":"2","description":"Environmental Principles and Concepts — ecological and carbon footprint, the circular economy and waste management, environmental regulations and standards"},{"chapter":"3","description":"Strategic Green Management — integrating sustainability into business strategy, green innovation and eco-design"},{"chapter":"4","description":"Green Operations and Supply Chain Management"},{"chapter":"5","description":"Green Marketing and Corporate Social Responsibility"},{"chapter":"6","description":"Implementing Green Initiatives"},{"chapter":"7","description":"Future Trends, Challenges, and Successful Green Management — green digital transformation, emerging technologies, challenges and opportunities, characteristics and strategies of successful green management, Nigerian case examples"}]}$expected$::jsonb,
   'BUA218: no Exam focus');
-select is(pg_temp.pointers('58dca9fe-1102-567a-bae2-6dec6a9b89a2'::uuid), '[null, 2, 2]'::jsonb,
+select is(pg_temp.pointers('58dca9fe-1102-567a-bae2-6dec6a9b89a2'::uuid), '[null, 3, 2]'::jsonb,
   'BUA203: the overview is unpublished, and kept');
-select is(pg_temp.pointers('2cbcad08-271c-5705-9194-0da63d3d965c'::uuid), '[null, 2, 2]'::jsonb,
+select is(pg_temp.pointers('2cbcad08-271c-5705-9194-0da63d3d965c'::uuid), '[null, 3, 2]'::jsonb,
   'LAG-BUA210: the overview is unpublished, and kept');
 select is(pg_temp.pointers('5aad5fe7-ca39-5228-9fd8-a71a4aa69e1c'::uuid), '[null, 3, 2]'::jsonb,
   'BUA221: the overview is unpublished, and kept');
@@ -567,7 +605,7 @@ select is(md5(pg_temp.payload('393817a6-f4f6-5563-9b22-4614aa481ad9'::uuid)::tex
 select is(pg_temp.pointers('22b198d9-ebcc-5801-8874-d9dd325124e5'::uuid), '[3, 4, 3]'::jsonb,
   'BUA205: the overview publishes revision 3 again, its revision 4 kept in the history');
 select is(md5(pg_temp.payload('22b198d9-ebcc-5801-8874-d9dd325124e5'::uuid)::text), '1c261f2dc19026cd4ddf8b4376cd05e6', 'BUA205: with the text it had');
-select is(pg_temp.pointers('fc9a0adc-5f6f-5c98-a35f-7473c94a400a'::uuid), '[3, 4, 3]'::jsonb,
+select is(pg_temp.pointers('fc9a0adc-5f6f-5c98-a35f-7473c94a400a'::uuid), '[3, 5, 3]'::jsonb,
   'ACC-CM201: the overview publishes revision 3 again, its revision 4 kept in the history');
 select is(md5(pg_temp.payload('fc9a0adc-5f6f-5c98-a35f-7473c94a400a'::uuid)::text), '4c471053db844d3e36b715ec865ba5bb', 'ACC-CM201: with the text it had');
 select is(pg_temp.pointers('684b4900-fe11-57fe-9c14-d7270a801804'::uuid), '[3, 5, 3]'::jsonb,
@@ -594,10 +632,10 @@ select is(md5(pg_temp.payload('aacda638-71d7-590e-9728-205fc7214117'::uuid)::tex
 select is(pg_temp.pointers('7ecaf530-1c9c-58e0-b01f-cee369c4fc05'::uuid), '[2, 3, 2]'::jsonb,
   'BUA218: the overview publishes revision 2 again, its revision 3 kept in the history');
 select is(md5(pg_temp.payload('7ecaf530-1c9c-58e0-b01f-cee369c4fc05'::uuid)::text), '12763f84e34b35caff0be1f87886e09b', 'BUA218: with the text it had');
-select is(pg_temp.pointers('58dca9fe-1102-567a-bae2-6dec6a9b89a2'::uuid), '[2, 2, 2]'::jsonb,
+select is(pg_temp.pointers('58dca9fe-1102-567a-bae2-6dec6a9b89a2'::uuid), '[2, 3, 2]'::jsonb,
   'BUA203: the overview is published again');
 select is(md5(pg_temp.payload('58dca9fe-1102-567a-bae2-6dec6a9b89a2'::uuid)::text), '0cc705a994c6486018ccd51117c5192e', 'BUA203: with the text it had');
-select is(pg_temp.pointers('2cbcad08-271c-5705-9194-0da63d3d965c'::uuid), '[2, 2, 2]'::jsonb,
+select is(pg_temp.pointers('2cbcad08-271c-5705-9194-0da63d3d965c'::uuid), '[2, 3, 2]'::jsonb,
   'LAG-BUA210: the overview is published again');
 select is(md5(pg_temp.payload('2cbcad08-271c-5705-9194-0da63d3d965c'::uuid)::text), '7ebe4ad994875885fbe5dcddba675e55', 'LAG-BUA210: with the text it had');
 select is(pg_temp.pointers('5aad5fe7-ca39-5228-9fd8-a71a4aa69e1c'::uuid), '[2, 3, 2]'::jsonb,
@@ -644,7 +682,7 @@ select is(pg_temp.pointers('393817a6-f4f6-5563-9b22-4614aa481ad9'::uuid), '[4, 4
   'BUA201: the overview publishes revision 4 again');
 select is(pg_temp.pointers('22b198d9-ebcc-5801-8874-d9dd325124e5'::uuid), '[4, 4, 4]'::jsonb,
   'BUA205: the overview publishes revision 4 again');
-select is(pg_temp.pointers('fc9a0adc-5f6f-5c98-a35f-7473c94a400a'::uuid), '[4, 4, 4]'::jsonb,
+select is(pg_temp.pointers('fc9a0adc-5f6f-5c98-a35f-7473c94a400a'::uuid), '[4, 5, 4]'::jsonb,
   'ACC-CM201: the overview publishes revision 4 again');
 select is(pg_temp.pointers('684b4900-fe11-57fe-9c14-d7270a801804'::uuid), '[4, 5, 4]'::jsonb,
   'GST111: the overview publishes revision 4 again');
@@ -662,9 +700,9 @@ select is(pg_temp.pointers('aacda638-71d7-590e-9728-205fc7214117'::uuid), '[3, 3
   'BUA216: the overview publishes revision 3 again');
 select is(pg_temp.pointers('7ecaf530-1c9c-58e0-b01f-cee369c4fc05'::uuid), '[3, 3, 3]'::jsonb,
   'BUA218: the overview publishes revision 3 again');
-select is(pg_temp.pointers('58dca9fe-1102-567a-bae2-6dec6a9b89a2'::uuid), '[null, 2, 2]'::jsonb,
+select is(pg_temp.pointers('58dca9fe-1102-567a-bae2-6dec6a9b89a2'::uuid), '[null, 3, 2]'::jsonb,
   'BUA203: the overview is unpublished again');
-select is(pg_temp.pointers('2cbcad08-271c-5705-9194-0da63d3d965c'::uuid), '[null, 2, 2]'::jsonb,
+select is(pg_temp.pointers('2cbcad08-271c-5705-9194-0da63d3d965c'::uuid), '[null, 3, 2]'::jsonb,
   'LAG-BUA210: the overview is unpublished again');
 select is(pg_temp.pointers('5aad5fe7-ca39-5228-9fd8-a71a4aa69e1c'::uuid), '[null, 3, 2]'::jsonb,
   'BUA221: the overview is unpublished again');

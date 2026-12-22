@@ -1,0 +1,652 @@
+[
+ {
+  "id": "ECO101-118",
+  "topic": "1. Nature of Economic Science",
+  "question": "Bayo's trip costs ₦150,000 and he loses ₦60,000 of wages while away. The opportunity cost of the trip is:",
+  "options": {
+   "A": "₦210,000",
+   "B": "₦150,000",
+   "C": "₦60,000",
+   "D": "₦90,000"
+  },
+  "answer": "A",
+  "explanation": "₦210,000.\nFormula: Opportunity cost = money spent + earnings given up\nStep 1: 150,000 + 60,000 = 210,000.\nWatch out: Include the earnings he gives up."
+ },
+ {
+  "id": "ECO101-119",
+  "topic": "1. Nature of Economic Science",
+  "question": "A plate of amala costs ₦1,500 and a bottle of malt ₦500. The relative price of amala in terms of malt is:",
+  "options": {
+   "A": "1/3 bottle of malt",
+   "B": "3 bottles of malt",
+   "C": "₦1,000",
+   "D": "2 bottles of malt"
+  },
+  "answer": "B",
+  "explanation": "3 bottles of malt.\nFormula: Relative price = price of X ÷ price of Y\nStep 1: 1,500 ÷ 500 = 3.\nWatch out: A relative price is a ratio, not the ₦1,000 difference."
+ },
+ {
+  "id": "ECO101-120",
+  "topic": "1. Nature of Economic Science",
+  "question": "With the same resources a tailor can sew 4 shirts or 6 trousers. The opportunity cost of 1 shirt is:",
+  "options": {
+   "A": "2/3 trouser",
+   "B": "6 trousers",
+   "C": "2 trousers",
+   "D": "1.5 trousers"
+  },
+  "answer": "D",
+  "explanation": "1.5 trousers.\nFormula: Opportunity cost of X = units of Y given up ÷ units of X\nStep 1: 6 ÷ 4 = 1.5.\nWatch out: 2/3 is the opportunity cost of a trouser in shirts."
+ },
+ {
+  "id": "ECO101-121",
+  "topic": "1. Nature of Economic Science",
+  "question": "10 loaves cost ₦9,000 and 11 loaves cost ₦9,700. The marginal cost of the 11th loaf is:",
+  "options": {
+   "A": "₦700",
+   "B": "₦9,700",
+   "C": "₦882",
+   "D": "₦900"
+  },
+  "answer": "A",
+  "explanation": "₦700.\nFormula: MC = change in total cost\nStep 1: 9,700 − 9,000 = 700.\nWatch out: ₦882 is the average cost of 11 loaves."
+ },
+ {
+  "id": "ECO101-122",
+  "topic": "1. Nature of Economic Science",
+  "question": "A firm can raise revenue by ₦6m and costs by ₦7m by extending its hours. It already earns ₦20m profit. It should:",
+  "options": {
+   "A": "Extend, because total profit is positive",
+   "B": "Not extend, since MC ₦7m > MB ₦6m",
+   "C": "Extend, because MB is positive",
+   "D": "Be indifferent"
+  },
+  "answer": "B",
+  "explanation": "Not extend.\nFormula: Act only when MB > MC\nStep 1: MB = 6m < MC = 7m; profit would fall by ₦1m.\nWatch out: Total profit is irrelevant to a marginal decision."
+ },
+ {
+  "id": "ECO101-123",
+  "topic": "1. Nature of Economic Science",
+  "question": "On a PPF, moving from 2m to 4m bags of rice reduces cement from 85m to 50m bags. The average opportunity cost of a bag of rice is:",
+  "options": {
+   "A": "35 bags of cement",
+   "B": "2 bags of cement",
+   "C": "0.06 bags of cement",
+   "D": "17.5 bags of cement"
+  },
+  "answer": "D",
+  "explanation": "17.5 bags of cement.\nFormula: Opportunity cost = cement given up ÷ rice gained\nStep 1: Cement given up = 85 − 50 = 35m.\nStep 2: 35 ÷ 2 = 17.5.\nWatch out: Divide by the rice gained (2m)."
+ },
+ {
+  "id": "ECO101-124",
+  "topic": "2. Methodology of Economics",
+  "question": "A line passes through (2, 10) and (6, 2). Its slope is:",
+  "options": {
+   "A": "−2",
+   "B": "2",
+   "C": "−1/2",
+   "D": "−8"
+  },
+  "answer": "A",
+  "explanation": "−2.\nFormula: Slope = Δy ÷ Δx\nStep 1: (2 − 10) ÷ (6 − 2) = −8 ÷ 4 = −2.\nWatch out: −1/2 puts the ratio upside down."
+ },
+ {
+  "id": "ECO101-125",
+  "topic": "2. Methodology of Economics",
+  "question": "A line has slope 2/5 and y = 10 when x = 15. When x = 25, y is:",
+  "options": {
+   "A": "4",
+   "B": "14",
+   "C": "20",
+   "D": "16"
+  },
+  "answer": "B",
+  "explanation": "14.\nFormula: New y = old y + slope × Δx\nStep 1: Δx = 10; change in y = 2/5 × 10 = 4.\nStep 2: 10 + 4 = 14.\nWatch out: 4 is only the change in y."
+ },
+ {
+  "id": "ECO101-126",
+  "topic": "2. Methodology of Economics",
+  "question": "Price falls from ₦60 to ₦45 while quantity demanded rises from 10 to 15. With price on the vertical axis, the slope of demand is:",
+  "options": {
+   "A": "−1/3",
+   "B": "3",
+   "C": "−15",
+   "D": "−3"
+  },
+  "answer": "D",
+  "explanation": "−3.\nFormula: Slope = ΔP ÷ ΔQ\nStep 1: ΔP = −15; ΔQ = 5.\nStep 2: −15 ÷ 5 = −3.\nWatch out: Vertical-axis change goes on top."
+ },
+ {
+  "id": "ECO101-127",
+  "topic": "3. Areas of Specialisation in Economics",
+  "question": "With the same resources, country X makes 20 cars or 40 phones; country Y makes 10 cars or 30 phones. Country X has the comparative advantage in:",
+  "options": {
+   "A": "Cars",
+   "B": "Phones",
+   "C": "Both goods",
+   "D": "Neither good"
+  },
+  "answer": "A",
+  "explanation": "Cars.\nFormula: Lower opportunity cost = comparative advantage\nStep 1: X: 1 car costs 40 ÷ 20 = 2 phones.\nStep 2: Y: 1 car costs 30 ÷ 10 = 3 phones.\nStep 3: X gives up fewer phones per car.\nWatch out: X has absolute advantage in both, but comparative advantage in cars only."
+ },
+ {
+  "id": "ECO101-128",
+  "topic": "4. Historical development of economic thought",
+  "question": "A wages fund of ₦45,000,000 is shared among 900 workers. The average wage is:",
+  "options": {
+   "A": "₦45,000",
+   "B": "₦50,000",
+   "C": "₦40,500",
+   "D": "₦500,000"
+  },
+  "answer": "B",
+  "explanation": "₦50,000.\nFormula: Average wage = wages fund ÷ workers\nStep 1: 45,000,000 ÷ 900 = 50,000.\nWatch out: More workers with the same fund would lower the wage."
+ },
+ {
+  "id": "ECO101-129",
+  "topic": "4. Historical development of economic thought",
+  "question": "Plot A yields 150 bags, plot B 120 bags and the marginal plot C 90 bags (same costs). Ricardian rent on plot A is:",
+  "options": {
+   "A": "30 bags",
+   "B": "150 bags",
+   "C": "90 bags",
+   "D": "60 bags"
+  },
+  "answer": "D",
+  "explanation": "60 bags.\nFormula: Rent = output − output of the marginal plot\nStep 1: 150 − 90 = 60.\nWatch out: Plot B's rent is 30; the marginal plot earns none."
+ },
+ {
+  "id": "ECO101-130",
+  "topic": "5. Demand, Supply and Market Equilibrium",
+  "question": "Qd = 60 − 3P and Qs = 10 + 2P. The equilibrium price and quantity are:",
+  "options": {
+   "A": "₦10 and 30 units",
+   "B": "₦14 and 18 units",
+   "C": "₦10 and 20 units",
+   "D": "₦50 and 30 units"
+  },
+  "answer": "A",
+  "explanation": "₦10 and 30 units.\nFormula: Set Qd = Qs\nStep 1: 60 − 3P = 10 + 2P → 50 = 5P → P = 10.\nStep 2: Q = 60 − 30 = 30.\nWatch out: Substitute P back to find Q."
+ },
+ {
+  "id": "ECO101-131",
+  "topic": "5. Demand, Supply and Market Equilibrium",
+  "question": "Qd = 60 − 3P and Qs = 10 + 2P. At a price of ₦8 there is:",
+  "options": {
+   "A": "A surplus of 10 units",
+   "B": "A shortage of 10 units",
+   "C": "A shortage of 26 units",
+   "D": "Equilibrium"
+  },
+  "answer": "B",
+  "explanation": "A shortage of 10.\nFormula: Shortage = Qd − Qs\nStep 1: Qd = 60 − 24 = 36; Qs = 10 + 16 = 26.\nStep 2: 36 − 26 = 10.\nWatch out: Below equilibrium price there is a shortage."
+ },
+ {
+  "id": "ECO101-132",
+  "topic": "5. Demand, Supply and Market Equilibrium",
+  "question": "Qd = 900 − 3P and Qs = −100 + 2P. If demand rises to Qd = 1,150 − 3P, the new equilibrium price is:",
+  "options": {
+   "A": "₦200",
+   "B": "₦300",
+   "C": "₦230",
+   "D": "₦250"
+  },
+  "answer": "D",
+  "explanation": "₦250.\nFormula: Set the new Qd = Qs\nStep 1: 1,150 − 3P = −100 + 2P → 1,250 = 5P → P = 250.\nStep 2: (Old: 1,000 = 5P → ₦200.)\nWatch out: An increase in demand raises price."
+ },
+ {
+  "id": "ECO101-133",
+  "topic": "5. Demand, Supply and Market Equilibrium",
+  "question": "Qd = 900 − 3P, Qs = −100 + 2P (equilibrium ₦200). A price floor of ₦240 creates:",
+  "options": {
+   "A": "A surplus of 200 units",
+   "B": "A shortage of 200 units",
+   "C": "A surplus of 80 units",
+   "D": "No effect"
+  },
+  "answer": "A",
+  "explanation": "A surplus of 200 units.\nFormula: Surplus = Qs − Qd at the floor\nStep 1: Qd = 900 − 720 = 180; Qs = −100 + 480 = 380.\nStep 2: 380 − 180 = 200.\nWatch out: A floor above equilibrium causes a surplus."
+ },
+ {
+  "id": "ECO101-134",
+  "topic": "5. Demand, Supply and Market Equilibrium",
+  "question": "Qd = 900 − 3P, Qs = −100 + 2P (equilibrium ₦200). A price ceiling of ₦170 creates:",
+  "options": {
+   "A": "A surplus of 150 units",
+   "B": "A shortage of 150 units",
+   "C": "A shortage of 30 units",
+   "D": "No effect"
+  },
+  "answer": "B",
+  "explanation": "A shortage of 150 units.\nFormula: Shortage = Qd − Qs at the ceiling\nStep 1: Qd = 900 − 510 = 390; Qs = −100 + 340 = 240.\nStep 2: 390 − 240 = 150.\nWatch out: A ceiling below equilibrium causes a shortage."
+ },
+ {
+  "id": "ECO101-135",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "Price rises from ₦200 to ₦250 and quantity demanded falls from 40 to 30. Using simple percentages (initial values), Ed is:",
+  "options": {
+   "A": "0.80",
+   "B": "1.29",
+   "C": "25.00",
+   "D": "1.00"
+  },
+  "answer": "D",
+  "explanation": "1.0 (unit elastic).\nFormula: Ed = %ΔQ ÷ %ΔP\nStep 1: %ΔQ = 10 ÷ 40 = 25%.\nStep 2: %ΔP = 50 ÷ 200 = 25%.\nStep 3: 25 ÷ 25 = 1.\nWatch out: 1.29 is the arc value."
+ },
+ {
+  "id": "ECO101-136",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "Price rises from ₦200 to ₦250 and quantity demanded falls from 40 to 30. The arc elasticity of demand is:",
+  "options": {
+   "A": "1.29",
+   "B": "1.00",
+   "C": "0.78",
+   "D": "2.25"
+  },
+  "answer": "A",
+  "explanation": "1.29.\nFormula: Arc Ed = (ΔQ/average Q) ÷ (ΔP/average P)\nStep 1: ΔQ/avg Q = 10 ÷ 35 = 0.2857.\nStep 2: ΔP/avg P = 50 ÷ 225 = 0.2222.\nStep 3: 0.2857 ÷ 0.2222 = 1.29.\nWatch out: The arc method uses averages, so it differs from the simple percentage answer."
+ },
+ {
+  "id": "ECO101-137",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "Q = 120 − 2P. At P = ₦20, the point price elasticity of demand is:",
+  "options": {
+   "A": "2.00",
+   "B": "0.50",
+   "C": "0.33",
+   "D": "40.00"
+  },
+  "answer": "B",
+  "explanation": "0.50 (inelastic).\nFormula: Ed = (dQ/dP) × (P/Q)\nStep 1: Q = 120 − 40 = 80; dQ/dP = −2.\nStep 2: Ed = 2 × 20 ÷ 80 = 0.5.\nWatch out: 2.00 inverts P/Q."
+ },
+ {
+  "id": "ECO101-138",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "Income rises by 10% and demand for a good falls by 4%. The good is:",
+  "options": {
+   "A": "Normal necessity (Ey = 0.4)",
+   "B": "Luxury (Ey = 2.5)",
+   "C": "Unrelated to income",
+   "D": "Inferior (Ey = −0.4)"
+  },
+  "answer": "D",
+  "explanation": "Inferior: Ey = −0.4.\nFormula: Ey = %ΔQ ÷ %ΔY\nStep 1: −4 ÷ 10 = −0.4.\nWatch out: A negative Ey means an inferior good."
+ },
+ {
+  "id": "ECO101-139",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "The price of tea rises by 25% and sales of coffee rise by 15%. Cross elasticity and relationship:",
+  "options": {
+   "A": "+0.6, substitutes",
+   "B": "−0.6, complements",
+   "C": "+1.67, substitutes",
+   "D": "0, unrelated"
+  },
+  "answer": "A",
+  "explanation": "+0.6: substitutes.\nFormula: Exy = %ΔQx ÷ %ΔPy\nStep 1: 15 ÷ 25 = 0.6.\nWatch out: Positive cross elasticity means substitutes."
+ },
+ {
+  "id": "ECO101-140",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "A firm sells 200 units at ₦50. When it cuts price to ₦40, it sells 300 units. Demand over this range is:",
+  "options": {
+   "A": "Inelastic, since total revenue falls",
+   "B": "Elastic, since total revenue rises",
+   "C": "Unit elastic",
+   "D": "Perfectly inelastic"
+  },
+  "answer": "B",
+  "explanation": "Elastic: TR rises from ₦10,000 to ₦12,000.\nFormula: TR test: price down and TR up → elastic\nStep 1: TR before = 200 × 50 = 10,000.\nStep 2: TR after = 300 × 40 = 12,000.\nWatch out: When price and TR move in opposite directions, demand is elastic."
+ },
+ {
+  "id": "ECO101-141",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "At a point on the demand curve, P = ₦30 and Ed = 3. Marginal revenue is:",
+  "options": {
+   "A": "₦10",
+   "B": "₦90",
+   "C": "−₦60",
+   "D": "₦20"
+  },
+  "answer": "D",
+  "explanation": "₦20.\nFormula: MR = P(1 − 1/Ed)\nStep 1: 30 × (1 − 1/3) = 30 × 2/3 = 20.\nWatch out: MR is positive where demand is elastic."
+ },
+ {
+  "id": "ECO101-142",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "Price rises from ₦20 to ₦25 and quantity supplied rises from 100 to 140. Es (simple percentages) is:",
+  "options": {
+   "A": "1.6",
+   "B": "0.63",
+   "C": "40",
+   "D": "1.25"
+  },
+  "answer": "A",
+  "explanation": "1.6 (elastic).\nFormula: Es = %ΔQs ÷ %ΔP\nStep 1: %ΔQs = 40 ÷ 100 = 40%.\nStep 2: %ΔP = 5 ÷ 20 = 25%.\nStep 3: 40 ÷ 25 = 1.6.\nWatch out: 0.63 inverts the ratio."
+ },
+ {
+  "id": "ECO101-143",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "Qd = 120 − 3P and Qs = −30 + 2P. A ₦10 per-unit tax is placed on sellers. The new price paid by buyers is:",
+  "options": {
+   "A": "₦30",
+   "B": "₦34",
+   "C": "₦40",
+   "D": "₦24"
+  },
+  "answer": "B",
+  "explanation": "₦34.\nFormula: Taxed supply: Qs = −30 + 2(P − 10)\nStep 1: Before: 150 = 5P → P = ₦30.\nStep 2: After: 120 − 3P = −50 + 2P → 170 = 5P → P = ₦34.\nWatch out: The price rises by less than the tax."
+ },
+ {
+  "id": "ECO101-144",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "question": "In the same market (Qd = 120 − 3P, Qs = −30 + 2P, ₦10 tax; price rises from ₦30 to ₦34), the share of the tax borne by sellers per unit is:",
+  "options": {
+   "A": "₦4",
+   "B": "₦10",
+   "C": "₦0",
+   "D": "₦6"
+  },
+  "answer": "D",
+  "explanation": "₦6.\nFormula: Sellers' burden = old price − price kept\nStep 1: Sellers keep 34 − 10 = ₦24.\nStep 2: 30 − 24 = ₦6 (buyers bear ₦4).\nWatch out: Demand is more elastic here, so sellers bear more."
+ },
+ {
+  "id": "ECO101-145",
+  "topic": "7. Consumer Behaviour: Utility and Indifference Curves",
+  "question": "A consumer in equilibrium has MUx = 60, Px = ₦12 and Py = ₦4. MUy must be:",
+  "options": {
+   "A": "20",
+   "B": "180",
+   "C": "5",
+   "D": "48"
+  },
+  "answer": "A",
+  "explanation": "20.\nFormula: MUx/Px = MUy/Py\nStep 1: 60 ÷ 12 = 5.\nStep 2: MUy ÷ 4 = 5 → MUy = 20.\nWatch out: Keep each MU over its own price."
+ },
+ {
+  "id": "ECO101-146",
+  "topic": "7. Consumer Behaviour: Utility and Indifference Curves",
+  "question": "U = XY, Px = ₦5, Py = ₦10 and income ₦400. The utility-maximising bundle is:",
+  "options": {
+   "A": "X = 20, Y = 40",
+   "B": "X = 80, Y = 40",
+   "C": "X = 40, Y = 40",
+   "D": "X = 40, Y = 20"
+  },
+  "answer": "D",
+  "explanation": "X = 40, Y = 20.\nFormula: For U = XY: X = M ÷ (2Px), Y = M ÷ (2Py)\nStep 1: X = 400 ÷ 10 = 40.\nStep 2: Y = 400 ÷ 20 = 20.\nStep 3: Check: 5(40) + 10(20) = 400.\nWatch out: Half of income is spent on each good."
+ },
+ {
+  "id": "ECO101-147",
+  "topic": "7. Consumer Behaviour: Utility and Indifference Curves",
+  "question": "For U = XY with X = 40 and Y = 20, the MRS of X for Y (MUx/MUy) is:",
+  "options": {
+   "A": "0.5",
+   "B": "2",
+   "C": "800",
+   "D": "20"
+  },
+  "answer": "A",
+  "explanation": "0.5.\nFormula: MRS = MUx/MUy = Y/X\nStep 1: 20 ÷ 40 = 0.5 = Px/Py = 5/10.\nWatch out: At equilibrium MRS equals the price ratio."
+ },
+ {
+  "id": "ECO101-148",
+  "topic": "7. Consumer Behaviour: Utility and Indifference Curves",
+  "question": "Tolu would pay ₦900, ₦700 and ₦500 for her 1st, 2nd and 3rd suya wraps, which cost ₦500 each. Her consumer surplus is:",
+  "options": {
+   "A": "₦2,100",
+   "B": "₦1,500",
+   "C": "₦400",
+   "D": "₦600"
+  },
+  "answer": "D",
+  "explanation": "₦600.\nFormula: Consumer surplus = total willingness to pay − amount paid\nStep 1: Willingness = 900 + 700 + 500 = 2,100.\nStep 2: Paid = 3 × 500 = 1,500.\nStep 3: 2,100 − 1,500 = 600.\nWatch out: The third wrap gives zero surplus."
+ },
+ {
+  "id": "ECO101-149",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "question": "TP is 30 with 3 workers and 38 with 4 workers. The MP of the 4th worker and AP at 4 workers are:",
+  "options": {
+   "A": "MP 8; AP 9.5",
+   "B": "MP 38; AP 9.5",
+   "C": "MP 8; AP 10",
+   "D": "MP 9.5; AP 8"
+  },
+  "answer": "A",
+  "explanation": "MP 8; AP 9.5.\nFormula: MP = ΔTP; AP = TP ÷ L\nStep 1: MP = 38 − 30 = 8.\nStep 2: AP = 38 ÷ 4 = 9.5.\nWatch out: AP uses total product, MP the change."
+ },
+ {
+  "id": "ECO101-150",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "question": "Y = 4N and the wage is ₦12,000 per worker. Marginal cost per unit is:",
+  "options": {
+   "A": "₦48,000",
+   "B": "₦12,000",
+   "C": "₦4,000",
+   "D": "₦3,000"
+  },
+  "answer": "D",
+  "explanation": "₦3,000.\nFormula: MC = W ÷ A\nStep 1: 12,000 ÷ 4 = 3,000.\nWatch out: Each unit needs 1/4 of a worker."
+ },
+ {
+  "id": "ECO101-151",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "question": "FC = ₦1,000 and VC at 5 units = ₦1,500. ATC at 5 units is:",
+  "options": {
+   "A": "₦500",
+   "B": "₦300",
+   "C": "₦200",
+   "D": "₦2,500"
+  },
+  "answer": "A",
+  "explanation": "₦500.\nFormula: ATC = (FC + VC) ÷ Q\nStep 1: TC = 2,500; 2,500 ÷ 5 = 500.\nWatch out: ₦300 is AVC; ₦200 is AFC."
+ },
+ {
+  "id": "ECO101-152",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "question": "ATC is ₦80 at 50 units and ₦82 at 51 units. The MC of the 51st unit is:",
+  "options": {
+   "A": "₦2",
+   "B": "₦82",
+   "C": "₦162",
+   "D": "₦182"
+  },
+  "answer": "D",
+  "explanation": "₦182.\nFormula: MC = ΔTC; TC = ATC × Q\nStep 1: TC = 80 × 50 = 4,000 and 82 × 51 = 4,182.\nStep 2: MC = 182.\nWatch out: Convert averages to totals first."
+ },
+ {
+  "id": "ECO101-153",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "question": "FC = ₦1,200, ATC = ₦9 and AVC = ₦7.50. Output is:",
+  "options": {
+   "A": "800 units",
+   "B": "160 units",
+   "C": "133 units",
+   "D": "1,200 units"
+  },
+  "answer": "A",
+  "explanation": "800 units.\nFormula: AFC = ATC − AVC = FC ÷ Q\nStep 1: AFC = 1.50.\nStep 2: Q = 1,200 ÷ 1.50 = 800.\nWatch out: AFC links FC and output."
+ },
+ {
+  "id": "ECO101-154",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "question": "A firm sells 5 units at ₦60 each or 6 units at ₦55 each. The MR of the 6th unit is:",
+  "options": {
+   "A": "₦55",
+   "B": "₦5",
+   "C": "₦330",
+   "D": "₦30"
+  },
+  "answer": "D",
+  "explanation": "₦30.\nFormula: MR = ΔTR\nStep 1: TR = 300 at 5 units; 330 at 6 units.\nStep 2: MR = 30.\nWatch out: For a price-maker MR < price."
+ },
+ {
+  "id": "ECO101-155",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "question": "TR is ₦8,000,000; explicit costs ₦6,500,000; implicit costs ₦1,000,000. Economic profit is:",
+  "options": {
+   "A": "₦1,500,000",
+   "B": "−₦500,000",
+   "C": "₦2,500,000",
+   "D": "₦500,000"
+  },
+  "answer": "D",
+  "explanation": "₦500,000.\nFormula: Economic profit = TR − explicit − implicit costs\nStep 1: 8,000,000 − 6,500,000 − 1,000,000 = 500,000.\nWatch out: ₦1,500,000 is accounting profit."
+ },
+ {
+  "id": "ECO101-156",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "question": "With 3 workers a shop sells 50 units at ₦12; with 4 workers it sells 60 units at ₦11. The MRP of the 4th worker is:",
+  "options": {
+   "A": "₦110",
+   "B": "₦120",
+   "C": "₦660",
+   "D": "₦60"
+  },
+  "answer": "D",
+  "explanation": "₦60.\nFormula: MRP = ΔTR\nStep 1: TR = 50 × 12 = 600 and 60 × 11 = 660.\nStep 2: MRP = 60.\nWatch out: VMP (10 × 11 = ₦110) ignores the price cut."
+ },
+ {
+  "id": "ECO101-157",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "question": "A singer earns ₦5,000,000 a year; her best alternative pays ₦1,200,000. Her economic rent is:",
+  "options": {
+   "A": "₦1,200,000",
+   "B": "₦5,000,000",
+   "C": "₦6,200,000",
+   "D": "₦3,800,000"
+  },
+  "answer": "D",
+  "explanation": "₦3,800,000.\nFormula: Economic rent = earnings − transfer earnings\nStep 1: 5,000,000 − 1,200,000 = 3,800,000.\nWatch out: Transfer earnings are ₦1,200,000."
+ },
+ {
+  "id": "ECO101-158",
+  "topic": "9. Partial Equilibrium Analysis",
+  "question": "Qd = 400 − 4P and Qs = 3P + 50. The equilibrium price is:",
+  "options": {
+   "A": "₦64.29",
+   "B": "₦35",
+   "C": "₦200",
+   "D": "₦50"
+  },
+  "answer": "D",
+  "explanation": "₦50.\nFormula: Set Qd = Qs\nStep 1: 400 − 4P = 3P + 50 → 350 = 7P → P = 50.\nWatch out: Q = 400 − 200 = 200 units."
+ },
+ {
+  "id": "ECO101-159",
+  "topic": "9. Partial Equilibrium Analysis",
+  "question": "Qd = 400 − 4P, Qs = 3P + 50. A ₦7 per-unit tax on producers gives a new price of:",
+  "options": {
+   "A": "₦57",
+   "B": "₦50",
+   "C": "₦46",
+   "D": "₦53"
+  },
+  "answer": "D",
+  "explanation": "₦53.\nFormula: Taxed supply: Qs = 3(P − 7) + 50 = 3P + 29\nStep 1: 400 − 4P = 3P + 29 → 371 = 7P → P = 53.\nWatch out: Buyers bear ₦3; sellers bear ₦4."
+ },
+ {
+  "id": "ECO101-160",
+  "topic": "9. Partial Equilibrium Analysis",
+  "question": "With the ₦7 tax (P = ₦53), quantity is 188 units. Tax revenue is:",
+  "options": {
+   "A": "₦1,400",
+   "B": "₦9,964",
+   "C": "₦564",
+   "D": "₦1,316"
+  },
+  "answer": "D",
+  "explanation": "₦1,316.\nFormula: Revenue = tax × new quantity\nStep 1: 7 × 188 = 1,316.\nWatch out: Use the quantity after the tax."
+ },
+ {
+  "id": "ECO101-161",
+  "topic": "9. Partial Equilibrium Analysis",
+  "question": "Qd = 400 − 4P, Qs = 3P + 50. A ₦7 per-unit subsidy gives a new price of:",
+  "options": {
+   "A": "₦53",
+   "B": "₦50",
+   "C": "₦43",
+   "D": "₦47"
+  },
+  "answer": "D",
+  "explanation": "₦47.\nFormula: Subsidised supply: Qs = 3(P + 7) + 50 = 3P + 71\nStep 1: 400 − 4P = 3P + 71 → 329 = 7P → P = 47.\nWatch out: A subsidy lowers price and raises quantity (to 212)."
+ },
+ {
+  "id": "ECO101-162",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "question": "A price-taking firm sells at ₦30. Its MC is ₦30 and rising at 120 units. To maximise profit it should produce:",
+  "options": {
+   "A": "More than 120 units",
+   "B": "Fewer than 120 units",
+   "C": "Nothing",
+   "D": "120 units"
+  },
+  "answer": "D",
+  "explanation": "120 units.\nFormula: Perfect competition: P = MR = MC\nStep 1: At 120 units MC = MR = ₦30 with MC rising.\nWatch out: Producing more would make MC > price."
+ },
+ {
+  "id": "ECO101-163",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "question": "At its best output of 200 units a firm has AC ₦50 and minimum AVC ₦40. If the price is ₦35 it should:",
+  "options": {
+   "A": "Produce, since price is above AFC",
+   "B": "Produce, since the loss is smaller",
+   "C": "Raise output",
+   "D": "Shut down, since price is below AVC"
+  },
+  "answer": "D",
+  "explanation": "Shut down.\nFormula: Produce only if P ≥ minimum AVC\nStep 1: 35 < 40.\nStep 2: Producing loses (35 − 50) × 200 = ₦3,000 > TFC of ₦2,000.\nWatch out: Closing loses only the fixed cost."
+ },
+ {
+  "id": "ECO101-164",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "question": "A monopolist faces P = 120 − 4Q and has constant MC = ₦40. Its profit-maximising price is:",
+  "options": {
+   "A": "₦40",
+   "B": "₦60",
+   "C": "₦100",
+   "D": "₦80"
+  },
+  "answer": "D",
+  "explanation": "₦80.\nFormula: MR = 120 − 8Q = MC\nStep 1: 120 − 8Q = 40 → Q = 10.\nStep 2: P = 120 − 40 = 80.\nWatch out: Set MR, not price, equal to MC."
+ },
+ {
+  "id": "ECO101-165",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "question": "Demand P = 120 − 4Q, MC = ₦40. Under perfect competition (P = MC) output would be:",
+  "options": {
+   "A": "10 units",
+   "B": "30 units",
+   "C": "40 units",
+   "D": "20 units"
+  },
+  "answer": "D",
+  "explanation": "20 units.\nFormula: Competition: P = MC\nStep 1: 120 − 4Q = 40 → Q = 20.\nWatch out: Monopoly output (10) is half this."
+ },
+ {
+  "id": "ECO101-166",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "question": "Demand P = 120 − 4Q, MC = ₦40: monopoly gives Q = 10, P = ₦80; competition Q = 20. The deadweight loss is:",
+  "options": {
+   "A": "₦400",
+   "B": "₦800",
+   "C": "₦100",
+   "D": "₦200"
+  },
+  "answer": "D",
+  "explanation": "₦200.\nFormula: DWL = ½ × (Pm − MC) × (Qc − Qm)\nStep 1: ½ × (80 − 40) × (20 − 10) = ½ × 40 × 10 = 200.\nWatch out: Monopoly profit is (80 − 40) × 10 = ₦400."
+ },
+ {
+  "id": "ECO101-167",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "question": "A factory's private cost is ₦800 a unit and its pollution costs others ₦150 a unit. The Pigovian tax that corrects this is:",
+  "options": {
+   "A": "₦950",
+   "B": "₦800",
+   "C": "₦650",
+   "D": "₦150"
+  },
+  "answer": "D",
+  "explanation": "₦150 a unit.\nFormula: Pigovian tax = external cost\nStep 1: Social cost = 800 + 150 = 950; the tax equals the ₦150 gap.\nWatch out: ₦950 is social cost, not the tax."
+ }
+]

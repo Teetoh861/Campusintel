@@ -1,0 +1,464 @@
+[
+ {
+  "id": "LAG-ACS317-F001",
+  "course": "LAG-ACS317",
+  "topic": "1. Sampling and Sampling Distributions",
+  "name": "Systematic sampling interval",
+  "formula": "k = N ÷ n"
+ },
+ {
+  "id": "LAG-ACS317-F002",
+  "course": "LAG-ACS317",
+  "topic": "1. Sampling and Sampling Distributions",
+  "name": "Proportional allocation",
+  "formula": "nₕ = (Nₕ ÷ N) × n"
+ },
+ {
+  "id": "LAG-ACS317-F003",
+  "course": "LAG-ACS317",
+  "topic": "1. Sampling and Sampling Distributions",
+  "name": "Sample mean and standard deviation",
+  "formula": "x̄ = Σx ÷ n; s = √[Σ(x − x̄)² ÷ (n − 1)]"
+ },
+ {
+  "id": "LAG-ACS317-F004",
+  "course": "LAG-ACS317",
+  "topic": "1. Sampling and Sampling Distributions",
+  "name": "Sample proportion",
+  "formula": "p̄ = x ÷ n"
+ },
+ {
+  "id": "LAG-ACS317-F005",
+  "course": "LAG-ACS317",
+  "topic": "1. Sampling and Sampling Distributions",
+  "name": "Number of samples",
+  "formula": "With replacement: Nⁿ; without replacement: C(N, n)"
+ },
+ {
+  "id": "LAG-ACS317-F006",
+  "course": "LAG-ACS317",
+  "topic": "1. Sampling and Sampling Distributions",
+  "name": "Mean of x̄",
+  "formula": "E(x̄) = μ"
+ },
+ {
+  "id": "LAG-ACS317-F007",
+  "course": "LAG-ACS317",
+  "topic": "1. Sampling and Sampling Distributions",
+  "name": "Standard error of the mean",
+  "formula": "σx̄ = σ ÷ √n"
+ },
+ {
+  "id": "LAG-ACS317-F008",
+  "course": "LAG-ACS317",
+  "topic": "1. Sampling and Sampling Distributions",
+  "name": "Finite population correction",
+  "formula": "σx̄ = (σ ÷ √n) × √[(N − n) ÷ (N − 1)] (use when n/N > 0.05)"
+ },
+ {
+  "id": "LAG-ACS317-F009",
+  "course": "LAG-ACS317",
+  "topic": "1. Sampling and Sampling Distributions",
+  "name": "z for the sample mean",
+  "formula": "z = (x̄ − μ) ÷ σx̄"
+ },
+ {
+  "id": "LAG-ACS317-F010",
+  "course": "LAG-ACS317",
+  "topic": "1. Sampling and Sampling Distributions",
+  "name": "Standard error of the proportion",
+  "formula": "σp̄ = √[p(1 − p) ÷ n]; normal if np ≥ 5 and n(1 − p) ≥ 5"
+ },
+ {
+  "id": "LAG-ACS317-F011",
+  "course": "LAG-ACS317",
+  "topic": "2. Interval Estimation",
+  "name": "Interval for μ, σ known",
+  "formula": "x̄ ± z_α/2 × σ/√n"
+ },
+ {
+  "id": "LAG-ACS317-F012",
+  "course": "LAG-ACS317",
+  "topic": "2. Interval Estimation",
+  "name": "Interval for μ, σ unknown",
+  "formula": "x̄ ± t_α/2 × s/√n, df = n − 1"
+ },
+ {
+  "id": "LAG-ACS317-F013",
+  "course": "LAG-ACS317",
+  "topic": "2. Interval Estimation",
+  "name": "z values",
+  "formula": "90%: 1.645; 95%: 1.96; 99%: 2.576"
+ },
+ {
+  "id": "LAG-ACS317-F014",
+  "course": "LAG-ACS317",
+  "topic": "2. Interval Estimation",
+  "name": "Margin of error",
+  "formula": "E = z_α/2 × σ/√n (half the width of the interval)"
+ },
+ {
+  "id": "LAG-ACS317-F015",
+  "course": "LAG-ACS317",
+  "topic": "2. Interval Estimation",
+  "name": "Sample size for a mean",
+  "formula": "n = z²σ² ÷ E² (round up)"
+ },
+ {
+  "id": "LAG-ACS317-F016",
+  "course": "LAG-ACS317",
+  "topic": "2. Interval Estimation",
+  "name": "Interval for a proportion",
+  "formula": "p̄ ± z_α/2 × √[p̄(1 − p̄)/n]"
+ },
+ {
+  "id": "LAG-ACS317-F017",
+  "course": "LAG-ACS317",
+  "topic": "2. Interval Estimation",
+  "name": "Sample size for a proportion",
+  "formula": "n = z²p′(1 − p′) ÷ E² (p′ = 0.5 if no estimate; round up)"
+ },
+ {
+  "id": "LAG-ACS317-F018",
+  "course": "LAG-ACS317",
+  "topic": "3. Hypothesis Testing",
+  "name": "z test for a mean",
+  "formula": "z = (x̄ − μ₀) ÷ (σ/√n)"
+ },
+ {
+  "id": "LAG-ACS317-F019",
+  "course": "LAG-ACS317",
+  "topic": "3. Hypothesis Testing",
+  "name": "t test for a mean",
+  "formula": "t = (x̄ − μ₀) ÷ (s/√n), df = n − 1"
+ },
+ {
+  "id": "LAG-ACS317-F020",
+  "course": "LAG-ACS317",
+  "topic": "3. Hypothesis Testing",
+  "name": "z test for a proportion",
+  "formula": "z = (p̄ − p₀) ÷ √[p₀(1 − p₀)/n]"
+ },
+ {
+  "id": "LAG-ACS317-F021",
+  "course": "LAG-ACS317",
+  "topic": "3. Hypothesis Testing",
+  "name": "Critical values (5%)",
+  "formula": "Two-tailed ±1.96; one-tailed 1.645"
+ },
+ {
+  "id": "LAG-ACS317-F022",
+  "course": "LAG-ACS317",
+  "topic": "3. Hypothesis Testing",
+  "name": "Errors",
+  "formula": "α = P(Type I) = P(reject true H₀); β = P(Type II) = P(accept false H₀); Power = 1 − β"
+ },
+ {
+  "id": "LAG-ACS317-F023",
+  "course": "LAG-ACS317",
+  "topic": "3. Hypothesis Testing",
+  "name": "Critical value of x̄",
+  "formula": "x̄_c = μ₀ + z_α σ/√n (upper tail)"
+ },
+ {
+  "id": "LAG-ACS317-F024",
+  "course": "LAG-ACS317",
+  "topic": "3. Hypothesis Testing",
+  "name": "Sample size for a test",
+  "formula": "n = (z_α + z_β)²σ² ÷ (μ₀ − μₐ)²"
+ },
+ {
+  "id": "LAG-ACS317-F025",
+  "course": "LAG-ACS317",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "name": "Two means, σ known",
+  "formula": "SE = √(σ₁²/n₁ + σ₂²/n₂); z = (x̄₁ − x̄₂) ÷ SE"
+ },
+ {
+  "id": "LAG-ACS317-F026",
+  "course": "LAG-ACS317",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "name": "Pooled variance",
+  "formula": "s_p² = [(n₁ − 1)s₁² + (n₂ − 1)s₂²] ÷ (n₁ + n₂ − 2)"
+ },
+ {
+  "id": "LAG-ACS317-F027",
+  "course": "LAG-ACS317",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "name": "Pooled t",
+  "formula": "t = (x̄₁ − x̄₂) ÷ √[s_p²(1/n₁ + 1/n₂)], df = n₁ + n₂ − 2"
+ },
+ {
+  "id": "LAG-ACS317-F028",
+  "course": "LAG-ACS317",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "name": "Paired t",
+  "formula": "t = d̄ ÷ (s_d/√n), df = n − 1"
+ },
+ {
+  "id": "LAG-ACS317-F029",
+  "course": "LAG-ACS317",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "name": "Two proportions",
+  "formula": "p̄ = (x₁ + x₂)/(n₁ + n₂); z = (p̄₁ − p̄₂) ÷ √[p̄(1 − p̄)(1/n₁ + 1/n₂)]"
+ },
+ {
+  "id": "LAG-ACS317-F030",
+  "course": "LAG-ACS317",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "name": "Test for a variance",
+  "formula": "χ² = (n − 1)s² ÷ σ₀², df = n − 1"
+ },
+ {
+  "id": "LAG-ACS317-F031",
+  "course": "LAG-ACS317",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "name": "Interval for a variance",
+  "formula": "(n − 1)s²/χ²_α/2 to (n − 1)s²/χ²_(1−α/2)"
+ },
+ {
+  "id": "LAG-ACS317-F032",
+  "course": "LAG-ACS317",
+  "topic": "4. Inference About Two Populations and About Variances",
+  "name": "Two variances",
+  "formula": "F = s₁² ÷ s₂², df (n₁ − 1, n₂ − 1)"
+ },
+ {
+  "id": "LAG-ACS317-F033",
+  "course": "LAG-ACS317",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "name": "Chi-square statistic",
+  "formula": "χ² = Σ (O − E)² ÷ E"
+ },
+ {
+  "id": "LAG-ACS317-F034",
+  "course": "LAG-ACS317",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "name": "Goodness of fit",
+  "formula": "E = n × pᵢ; df = k − 1 (minus parameters estimated)"
+ },
+ {
+  "id": "LAG-ACS317-F035",
+  "course": "LAG-ACS317",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "name": "Independence",
+  "formula": "E = (row total × column total) ÷ grand total; df = (r − 1)(c − 1)"
+ },
+ {
+  "id": "LAG-ACS317-F036",
+  "course": "LAG-ACS317",
+  "topic": "5. Chi-Square Tests: Goodness of Fit and Independence",
+  "name": "2 × 2 shortcut",
+  "formula": "χ² = n(ad − bc)² ÷ [(a + b)(c + d)(a + c)(b + d)]"
+ },
+ {
+  "id": "LAG-ACS317-F037",
+  "course": "LAG-ACS317",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "name": "Between treatments",
+  "formula": "SSTR = Σnⱼ(x̄ⱼ − x̿)²"
+ },
+ {
+  "id": "LAG-ACS317-F038",
+  "course": "LAG-ACS317",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "name": "Within (error)",
+  "formula": "SSE = Σ(nⱼ − 1)sⱼ²"
+ },
+ {
+  "id": "LAG-ACS317-F039",
+  "course": "LAG-ACS317",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "name": "Total",
+  "formula": "SST = Σ(x − x̿)² = SSTR + SSE"
+ },
+ {
+  "id": "LAG-ACS317-F040",
+  "course": "LAG-ACS317",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "name": "Mean squares",
+  "formula": "MSTR = SSTR ÷ (k − 1); MSE = SSE ÷ (n_T − k)"
+ },
+ {
+  "id": "LAG-ACS317-F041",
+  "course": "LAG-ACS317",
+  "topic": "6. Analysis of Variance and Experimental Design",
+  "name": "F statistic",
+  "formula": "F = MSTR ÷ MSE, df (k − 1, n_T − k)"
+ },
+ {
+  "id": "LAG-ACS317-F042",
+  "course": "LAG-ACS317",
+  "topic": "7. Correlation Analysis",
+  "name": "Pearson's r",
+  "formula": "r = [nΣxy − ΣxΣy] ÷ √{[nΣx² − (Σx)²][nΣy² − (Σy)²]}"
+ },
+ {
+  "id": "LAG-ACS317-F043",
+  "course": "LAG-ACS317",
+  "topic": "7. Correlation Analysis",
+  "name": "Pearson's r (deviations)",
+  "formula": "r = Σ(x − x̄)(y − ȳ) ÷ √[Σ(x − x̄)²Σ(y − ȳ)²]"
+ },
+ {
+  "id": "LAG-ACS317-F044",
+  "course": "LAG-ACS317",
+  "topic": "7. Correlation Analysis",
+  "name": "Coefficient of determination",
+  "formula": "r² = proportion of variation explained"
+ },
+ {
+  "id": "LAG-ACS317-F045",
+  "course": "LAG-ACS317",
+  "topic": "7. Correlation Analysis",
+  "name": "Spearman's rank",
+  "formula": "R = 1 − 6ΣD² ÷ [n(n² − 1)]"
+ },
+ {
+  "id": "LAG-ACS317-F046",
+  "course": "LAG-ACS317",
+  "topic": "8. Simple Linear Regression",
+  "name": "Slope",
+  "formula": "b = [nΣxy − ΣxΣy] ÷ [nΣx² − (Σx)²]"
+ },
+ {
+  "id": "LAG-ACS317-F047",
+  "course": "LAG-ACS317",
+  "topic": "8. Simple Linear Regression",
+  "name": "Intercept",
+  "formula": "a = ȳ − b x̄"
+ },
+ {
+  "id": "LAG-ACS317-F048",
+  "course": "LAG-ACS317",
+  "topic": "8. Simple Linear Regression",
+  "name": "Regression line",
+  "formula": "ŷ = a + bx"
+ },
+ {
+  "id": "LAG-ACS317-F049",
+  "course": "LAG-ACS317",
+  "topic": "8. Simple Linear Regression",
+  "name": "Sums of squares",
+  "formula": "SST = SSR + SSE; r² = SSR ÷ SST"
+ },
+ {
+  "id": "LAG-ACS317-F050",
+  "course": "LAG-ACS317",
+  "topic": "8. Simple Linear Regression",
+  "name": "Standard error of estimate",
+  "formula": "sₑ = √[SSE ÷ (n − 2)]"
+ },
+ {
+  "id": "LAG-ACS317-F051",
+  "course": "LAG-ACS317",
+  "topic": "8. Simple Linear Regression",
+  "name": "Slope test",
+  "formula": "t = b ÷ s_b, df = n − 2"
+ },
+ {
+  "id": "LAG-ACS317-F052",
+  "course": "LAG-ACS317",
+  "topic": "8. Simple Linear Regression",
+  "name": "Two regression lines",
+  "formula": "b_yx × b_xy = r²"
+ },
+ {
+  "id": "LAG-ACS317-F053",
+  "course": "LAG-ACS317",
+  "topic": "9. Index Numbers",
+  "name": "Price relative",
+  "formula": "p₁/p₀ × 100"
+ },
+ {
+  "id": "LAG-ACS317-F054",
+  "course": "LAG-ACS317",
+  "topic": "9. Index Numbers",
+  "name": "Simple aggregative",
+  "formula": "Σp₁ ÷ Σp₀ × 100"
+ },
+ {
+  "id": "LAG-ACS317-F055",
+  "course": "LAG-ACS317",
+  "topic": "9. Index Numbers",
+  "name": "Laspeyres",
+  "formula": "Σp₁q₀ ÷ Σp₀q₀ × 100"
+ },
+ {
+  "id": "LAG-ACS317-F056",
+  "course": "LAG-ACS317",
+  "topic": "9. Index Numbers",
+  "name": "Paasche",
+  "formula": "Σp₁q₁ ÷ Σp₀q₁ × 100"
+ },
+ {
+  "id": "LAG-ACS317-F057",
+  "course": "LAG-ACS317",
+  "topic": "9. Index Numbers",
+  "name": "Fisher's ideal",
+  "formula": "√(Laspeyres × Paasche)"
+ },
+ {
+  "id": "LAG-ACS317-F058",
+  "course": "LAG-ACS317",
+  "topic": "9. Index Numbers",
+  "name": "Marshall-Edgeworth",
+  "formula": "Σp₁(q₀ + q₁) ÷ Σp₀(q₀ + q₁) × 100"
+ },
+ {
+  "id": "LAG-ACS317-F059",
+  "course": "LAG-ACS317",
+  "topic": "9. Index Numbers",
+  "name": "Weighted average of relatives",
+  "formula": "ΣPW ÷ ΣW"
+ },
+ {
+  "id": "LAG-ACS317-F060",
+  "course": "LAG-ACS317",
+  "topic": "9. Index Numbers",
+  "name": "Real value",
+  "formula": "Real = Money value ÷ CPI × 100; purchasing power of ₦1 = 100 ÷ CPI"
+ },
+ {
+  "id": "LAG-ACS317-F061",
+  "course": "LAG-ACS317",
+  "topic": "9. Index Numbers",
+  "name": "Chain index",
+  "formula": "Chain index = Link relative × Previous chain index ÷ 100"
+ },
+ {
+  "id": "LAG-ACS317-F062",
+  "course": "LAG-ACS317",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "name": "Number of moving averages",
+  "formula": "n − k + 1 for order k"
+ },
+ {
+  "id": "LAG-ACS317-F063",
+  "course": "LAG-ACS317",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "name": "Centred 4-period average",
+  "formula": "(Sum of two consecutive 4-period totals) ÷ 8"
+ },
+ {
+  "id": "LAG-ACS317-F064",
+  "course": "LAG-ACS317",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "name": "Least squares trend (coded, ΣX = 0)",
+  "formula": "a = ΣY ÷ n; b = ΣXY ÷ ΣX²; Y = a + bX"
+ },
+ {
+  "id": "LAG-ACS317-F065",
+  "course": "LAG-ACS317",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "name": "Exponential smoothing",
+  "formula": "Sₜ = αyₜ + (1 − α)Sₜ₋₁"
+ },
+ {
+  "id": "LAG-ACS317-F066",
+  "course": "LAG-ACS317",
+  "topic": "10. Time Series Analysis and Forecasting",
+  "name": "Additive and multiplicative models",
+  "formula": "Y = T + S + C + I; Y = T × S × C × I"
+ }
+]

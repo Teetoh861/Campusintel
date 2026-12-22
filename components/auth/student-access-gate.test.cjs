@@ -185,7 +185,7 @@ test('owner decision 28 Nov (item 6): a student without a saved department opens
 test('owner decision 28 Nov (item 6): every page of a course passes its slug, and no other page opens without a department', () => {
   const COURSE_PAGES = ['app/courses/[slug]/page.tsx', 'app/courses/[slug]/notes/page.tsx', 'app/courses/[slug]/notes/[topic]/page.tsx',
     'app/courses/[slug]/practice/page.tsx', 'app/courses/[slug]/quiz/page.tsx', 'app/courses/[slug]/theory/page.tsx',
-    'app/courses/[slug]/materials/page.tsx', 'app/courses/[slug]/progress/page.tsx']
+    'app/courses/[slug]/materials/page.tsx', 'app/courses/[slug]/progress/page.tsx', 'app/courses/[slug]/formulas/page.tsx']
   for (const file of COURSE_PAGES) {
     assert.match(fs.readFileSync(path.join(root, file), 'utf8'), /withoutSelection=\{\{ freeCourse: slug \}\}/, file)
   }

@@ -15,15 +15,21 @@ export const outlineMapContent = z.object({ title: requiredText(240), intro: stu
   headers: z.tuple([studyText, studyText]),
   rows: z.array(z.object({ official: studyText, topics: studyText }).strict()).min(1).max(200),
 }).strict()
+// A formula (20261220090000_calc_20dec_formats.sql): the guide topic it belongs to, by number, and an explanation only
+// where the owner wrote one.
+export const formulaEntryContent = z.object({ name: studyText, formula: studyText, explanation: studyText.optional(),
+  example: studyText.optional(), topic: z.number().int().min(1).max(200).optional() }).strict()
+// The owner's note on the law a course follows: a title and its points.
+export const lawNoteContent = z.object({ title: requiredText(240), items: z.array(studyText).min(1).max(20) }).strict()
 export const courseOverviewContent = textContent.extend({
   outlineMap: outlineMapContent.optional(),
   topics: z.array(z.object({ chapter: studyText, description: studyText }).strict()).max(200).optional(),
   examFocus: z.array(studyText).max(200).optional(),
   keyTakeaways: z.array(z.object({ title: studyText, description: studyText }).strict()).max(200).optional(),
-  formulaSheet: z.array(z.object({ name: studyText, formula: studyText,
-    explanation: studyText, example: studyText.optional() }).strict()).max(200).optional(),
+  formulaSheet: z.array(formulaEntryContent).max(200).optional(),
   outcomes: z.array(studyText).max(200).optional(),
   assessment: z.array(studyText).max(200).optional(),
+  lawNote: lawNoteContent.optional(),
 }).strict()
 const topicNoteContent = textContent.extend({ noteType: z.literal('topic_note'),
   keyPoints: z.array(studyText).min(1).max(200), examTip: studyText.optional() }).strict()

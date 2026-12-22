@@ -371,6 +371,19 @@
 .student-formula-word { white-space: nowrap; }
 /* The formula sheet keeps two columns on desktop, so a formula box holds about as much as on a phone. */
 @media (min-width: 1200px) { .student-grid.student-formula-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* The Formulas page: one card a guide topic, its row the summary that opens it; inside, each formula's name and box. */
+.student-formula-topic { border: 1px solid var(--student-border); border-radius: 16px; background: var(--student-surface); }
+.student-formula-topic > summary.student-topic-row { border: 0; border-radius: 15px; background: transparent; list-style: none; cursor: pointer; }
+.student-formula-topic > summary::-webkit-details-marker { display: none; }
+.student-formula-topic[open] > summary.student-topic-row { border-radius: 15px 15px 0 0; border-bottom: 1px solid var(--student-border); }
+.student-formula-topic[open] .student-formula-topic-go { transform: rotate(180deg); }
+.student-formula-list { display: grid; gap: 18px; margin: 0; padding: 16px; list-style: none; }
+.student-formula-list > li { min-width: 0; }
+.student-formula-list > li > b { display: block; color: var(--student-primary); font-size: 15px; font-weight: 650; line-height: 1.35; overflow-wrap: anywhere; }
+.student-formula-list > li > .student-formula-rail { margin-top: 6px; }
+.student-formula-list > li > .student-detail-prose { margin-top: 8px; }
+.student-formula-loose { max-width: 720px; border: 1px solid var(--student-border); border-radius: 16px; background: var(--student-surface); }
+.student-formula-page { display: grid; gap: 16px; }
 .student-detail-numbered { display: grid; gap: 14px; list-style: none; margin: 0; }
 .student-detail-numbered > li { display: flex; gap: 12px; min-width: 0; }
 .student-detail-numbered > li > span:first-child { flex: none; min-width: 36px; padding-top: 2px; color: var(--student-link); font-size: 13px; font-weight: 700; line-height: 1.4; }

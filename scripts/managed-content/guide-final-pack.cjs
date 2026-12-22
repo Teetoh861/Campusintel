@@ -566,8 +566,10 @@ function emptiedGuideTestLines(guide) {
  *  revised (her pack of 1 Dec 2026: `laterActors`), which that layer's rollback leaves in the history as the item's current
  *  revision, is history to it, not an edit: the item is 'before' when it publishes its base and 'after' when it publishes
  *  the final pack's revision, as before. Nothing else in it changes. */
-function finalPackStateWithLater(laterActors) {
-  const text = layerFunctionsSql(FINAL_PACK)
+function finalPackStateWithLater(laterActors, layer = FINAL_PACK) {
+  // Her pack of 1 Dec 2026 (`layer` PACK_1DEC) has a state of its own, written the same way, which a later layer may widen too.
+  const STATE = layer.state
+  const text = layerFunctionsSql(layer)
   const head = `create function ${STATE}(p_item jsonb, p_actor uuid) returns text`
   const start = text.indexOf(head)
   const end = text.indexOf('$state$;\n', start) + '$state$;\n'.length
@@ -689,9 +691,10 @@ function finalPackGuideOutputs(plan, { rollbacks = [], clean = [], relinks = [],
 
 /** Her pack of 1 Dec 2026: its migration, and its test, which reruns the relinks in `rerunRelinks` (those whose notes no
  *  layer still applied in the test has revised again). */
-function pack1DecGuideOutputs(plan, { rollbacks = [], clean = [], relinks = [], rerunRelinks = [], updated = false, finalPack }) {
+function pack1DecGuideOutputs(plan, { rollbacks = [], clean = [], relinks = [], rerunRelinks = [], updated = false, finalPack,
+  later = new Map() }) {
   return [[path.join(ROOT, 'supabase/migrations', PACK_1DEC_GUIDE_MIGRATION), pack1DecGuideMigrationSql(plan, relinks, updated, finalPack)],
-    [path.join(ROOT, 'supabase/tests', PACK_1DEC.test), finalPackGuideTestSql(plan, rollbacks, clean, rerunRelinks, [], PACK_1DEC)]]
+    [path.join(ROOT, 'supabase/tests', PACK_1DEC.test), finalPackGuideTestSql(plan, rollbacks, clean, rerunRelinks, [], PACK_1DEC, later)]]
 }
 
 module.exports = { FINAL_PACK, FINAL_PACK_GUIDES_ROLLED_BACK, PACK_1DEC, PACK_1DEC_GUIDES_ROLLED_BACK, finalPackGuideOutputs,

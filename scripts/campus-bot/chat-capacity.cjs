@@ -46,8 +46,9 @@ function passages(payload) {
 function publishedTopics() {
   const layers = contentLayers()
   const { plans: banks, copies, later, guides, guideCopies, laterGuides } = layers
-  // After every layer: the 8 Dec handoff, then part A of the rest of the 13 Dec update (its revised topics and LAG-PRM109's copy).
-  const after = require('../managed-content/update-13dec-a.cjs').publishedAfterAll(layers)
+  // After every layer: the 8 Dec handoff, part A of the rest of the 13 Dec update (its revised topics and LAG-PRM109's copy),
+  // then the calculations update of 20 Dec 2026.
+  const after = require('../managed-content/calc-20dec.cjs').publishedAfterAll(layers)
   const catalogue = loadSource().courses
   return after.courses.flatMap(course => {
     const repository = catalogue.find(row => row.contentKey === course.contentKey)
