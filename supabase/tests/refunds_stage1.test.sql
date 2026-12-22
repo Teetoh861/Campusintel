@@ -29,7 +29,7 @@ create function pg_temp.student(n int) returns void language plpgsql as $$begin
     academic_level_id='20000000-0000-4000-8000-000000000002',academic_period_id='30000000-0000-4000-8000-000000000001'
     where id=pg_temp.u(n);
 end$$;
--- A student with a Standard · Semester plan paid by card or bank transfer; the payment id is ch_<n>.
+-- A student with a Standard · Semester plan paid by card, bank transfer or OPay; the payment id is ch_<n>.
 create function pg_temp.paid(n int, method text default 'card') returns uuid language plpgsql as $$
 declare o uuid;
 begin
@@ -243,6 +243,24 @@ select is(public.record_refund_result((select pg_temp.rid(res) from rf11),'refun
 select is(pg_temp.route((select pg_temp.rid(res) from rf11),'bachs',null,true),
   '{"state":"already-final","refund_status":"refunded"}'::jsonb,'a final refund has no route to take');
 
+-- 13: Bachs can't refund an OPay payment (20261222100000): paid by the team like a bank transfer, never sent to Bachs.
+select pg_temp.paid(13,'opay');
+create temporary table rf13 as select pg_temp.refund(13,1301) res;
+select is((select res->>'method' from rf13),'opay','the refund carries its method');
+select is(pg_temp.route((select pg_temp.rid(res) from rf13),p,null,true),'{"state":"bank-transfer"}'::jsonb,
+  'an OPay refund has no card route: '||p) from unnest(array['bachs','by-hand']) p;
+select is((pg_temp.row((select pg_temp.rid(res) from rf13))).route,null,'and none is stored');
+select is(pg_temp.mine(13)->'refund','{"stage":"to-account","amount_kobo":400000,"refunded_at":null}'::jsonb,
+  'being sent back to the account');
+select throws_ok($$select public.record_refund_result((select pg_temp.rid(res) from rf13),'refunded',null,'GTB-13','Ops')$$,
+  '22023',null,'the account''s last four digits are required');
+select is(public.record_refund_result((select pg_temp.rid(res) from rf13),'refunded',null,'GTB-13','Ops','1313'),
+  '{"state":"recorded","refund_status":"refunded"}'::jsonb,'paid by transfer, no approver needed');
+select is((select jsonb_build_array(status,manual_reference,manual_account_last4,approved_by,provider_refund_id)
+  from private.payment_refunds where id=(select pg_temp.rid(res) from rf13)),'["refunded","GTB-13","1313",null,null]'::jsonb,
+  'recorded with our reference and the last four digits only');
+select is(pg_temp.mine(13)->'refund'->>'stage','refunded','the student sees it refunded');
+
 -- ---------------------------------------------------------------------------
 -- A card paid by hand: only once routed there, with an approver who isn't the operator.
 -- ---------------------------------------------------------------------------
@@ -399,8 +417,8 @@ select is(pg_temp.ent(2)->'receipts'->0->'refund'->>'stage','refunded','the rece
 select is(pg_temp.ent(9)->'receipts'->0->'refund'->>'stage','delayed','in the same words as the order');
 select is(pg_temp.ent(1)->'receipts'->0->'refund'->'amount_kobo','400000'::jsonb,'with its amount');
 select ok((select bool_and(pg_temp.mine(n)::text || pg_temp.ent(n)::text
-    !~* '(bachs|BAD_REQUEST|CONFLICT|Refunds are not|owner|GTB-|0002|1111|by-hand|not-refundable|rfnd_|approved|route)')
-  from generate_series(1,12) n),'nothing about how it is paid reaches a student');
+    !~* '(bachs|BAD_REQUEST|CONFLICT|Refunds are not|owner|GTB-|0002|1111|opay|by-hand|not-refundable|rfnd_|approved|route)')
+  from generate_series(1,13) n),'nothing about how it is paid reaches a student');
 select is(pg_temp.mine(4)->'refund'->>'stage','delayed','a renewed refund reads by its newest');
 select is(pg_temp.mine(1)->'state','"refund-pending"'::jsonb,'the order states are unchanged');
 

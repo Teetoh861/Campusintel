@@ -48,6 +48,7 @@ export function CheckoutForm({ plan, priceKobo, promoCode = null, expectedRevisi
             {CONFIRM_COPY.opening}</> : CONFIRM_COPY.pay(priceKobo)}
         </button>
         <p className="mt-2 text-center text-xs text-student-text-secondary">{CONFIRM_COPY.securePayment}</p>
+        <p className="mt-1 text-center text-xs text-student-text-secondary">{CONFIRM_COPY.exactTotal}</p>
       </div>
     </div>
     <p className="sr-only" role="status" aria-live="polite">{submitting ? CONFIRM_COPY.opening : ''}</p>

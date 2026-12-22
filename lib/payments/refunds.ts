@@ -1,7 +1,7 @@
 // lib/payments/refunds.ts — Refunds after part 1's refund_order has recorded the refund (and, for a plan refund, revoked
 // every grant) in its own transaction, before any money moves. Here: the provider refund, keyed by our refund request id
 // so a retry can never refund twice. Cards keep their one Bachs refund for a plan refund; card excess goes through
-// Bachs support. Bank refunds are sent from the bank to the account that paid,
+// Bachs support. Bank-transfer and OPay refunds are sent from our bank to the account that paid,
 // and recorded with our transfer reference and that account's last four digits.
 // A card refund Bachs can't make is paid by hand, once route_refund (20261213100000) has routed it there: Bachs said the
 // card can't take the payment's first refund before being asked, or Bachs refused or failed it. The route is decided
@@ -38,7 +38,7 @@ export function orphanOrderIdentity(orderId: string): string[] {
 
 export const pendingRefund = z.object({ state: z.literal('refund-pending'), refund_id: z.string().uuid(),
   order_id: z.string().uuid(), refund_class: z.string(), amount_kobo: z.number(), currency: z.string(),
-  method: z.enum(['card', 'bank_transfer']), provider: z.string(), provider_payment_id: z.string(),
+  method: z.enum(['card', 'bank_transfer', 'opay']), provider: z.string(), provider_payment_id: z.string(),
   idempotency_key: z.string().uuid(), refund_status: z.string().optional(), payment_id: z.string().uuid().optional(),
   payment_amount_kobo: z.number().optional() })
   .passthrough()
@@ -49,7 +49,8 @@ const routed = z.object({ state: z.string(), reason: z.string().nullable().optio
 export type RefundDeps = { rpc: PaymentRpc; providerFor(id: string): PaymentProvider | null }
 
 /** A refund paid by hand: our bank transfer reference and the last four digits of the account it was sent to. For a bank
- *  transfer, the operator has confirmed that account is the sender Bachs shows for this payment. For a card (only once
+ *  transfer, the operator has confirmed that account is the sender Bachs shows for this payment. For an OPay payment, the
+ *  operator has confirmed it is the OPay account that paid and checked it is in the buyer's name. For a card (only once
  *  routed by hand), the operator has also checked the account is in the cardholder's name, and approvedBy approved it in
  *  writing; never the operator who records it. */
 export type ManualSettlement = { reference: string; accountLast4: string; destinationConfirmed: boolean;
@@ -57,7 +58,8 @@ export type ManualSettlement = { reference: string; accountLast4: string; destin
 
 /** Refuses a manual settlement the database would refuse, before anything is recorded: a card refund not routed by hand,
  *  or without another person's approval and the cardholder's-name check; a bank transfer without the paying account's
- *  last four digits and the operator's confirmation. */
+ *  last four digits and the operator's confirmation. The database can't check the name on an OPay account, so an OPay
+ *  refund without the operator's name check is refused here. */
 export function checkManualSettlement(method: string, manual: ManualSettlement | null,
   context: { routedByHand?: boolean; actor?: string } = {}): void {
   if (manual === null) return
@@ -73,8 +75,13 @@ export function checkManualSettlement(method: string, manual: ManualSettlement |
     if (manual.accountNameConfirmed !== true) {
       throw new Error('--account-name-confirmed is required: the account must be in the cardholder\'s name')
     }
+  } else if (method === 'opay') {
+    if (approver !== '') throw new Error('--approved-by is for card refunds paid by hand')
+    if (manual.accountNameConfirmed !== true) {
+      throw new Error('--account-name-confirmed is required: the OPay account must be in the buyer\'s name')
+    }
   } else if (method !== 'bank_transfer') {
-    throw new Error('--manual-reference is for bank transfers, and for card refunds routed by hand')
+    throw new Error('--manual-reference is for bank transfers, OPay payments and card refunds routed by hand')
   } else if (approver !== '' || manual.accountNameConfirmed === true) {
     throw new Error('--approved-by and --account-name-confirmed are for card refunds paid by hand')
   }
@@ -82,6 +89,7 @@ export function checkManualSettlement(method: string, manual: ManualSettlement |
   if (!manual.destinationConfirmed) {
     throw new Error(method === 'card'
       ? '--destination-confirmed is required: the transfer must go to the account the student gave'
+      : method === 'opay' ? '--destination-confirmed is required: the transfer must go to the OPay account that paid'
       : '--destination-confirmed is required: the transfer must go to the account Bachs shows as the sender')
   }
 }
@@ -94,7 +102,7 @@ export type BachsRefusal = { status: number | null; code: string | null; message
 export type RefundOutcome =
   | { state: 'refunded' | 'pending'; providerRefundId?: string }
   | { state: 'failed'; providerRefundId?: string; bachs?: BachsRefusal }
-  | { state: 'manual-required'; reason: 'bank-transfer' | 'no-refund-api' | 'card-by-hand' }
+  | { state: 'manual-required'; reason: 'bank-transfer' | 'opay' | 'no-refund-api' | 'card-by-hand' }
   | { state: 'provider-unavailable' | 'already-final' }
   // route_refund kept it from Bachs for another reason (an unknown refund, or not a card after all).
   | { state: 'not-sent'; route: string }
@@ -113,7 +121,8 @@ export async function settleRefund(deps: RefundDeps, refund: PendingRefund, opti
     settled, { timeoutMs: OPERATOR_WRITE_TIMEOUT_MS })
     return result.state === 'recorded' || result.state === 'unchanged' ? { state: 'refunded' } : { state: 'already-final' }
   }
-  if (refund.method === 'bank_transfer') return { state: 'manual-required', reason: 'bank-transfer' }
+  // Bachs refunds cards only: any other payment's refund is sent by the team, and Bachs is never asked.
+  if (refund.method !== 'card') return { state: 'manual-required', reason: refund.method === 'opay' ? 'opay' : 'bank-transfer' }
   const provider = deps.providerFor(refund.provider)
   if (provider === null) return { state: 'provider-unavailable' }
   if (provider.refund === undefined) return { state: 'manual-required', reason: 'no-refund-api' }

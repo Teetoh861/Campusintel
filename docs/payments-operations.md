@@ -30,9 +30,10 @@ Bachs adds its processing fee on top of the price, so a student who pays what Ba
 order amount. That is not an overpayment. Less than the order is `amount-mismatch` (no grant). More than Bachs asked for
 is granted and flagged `overpaid`: Bachs reports it as `overpaid` (or an `accepted` overpayment), and the excess is what
 was paid above Bachs' requested amount. A bank-transfer excess is refunded separately; a reported card excess goes
-through Bachs support (see Overpayments). Card and bank transfer are the only payment methods; card payments are
-paused from 18 December 2026 (`CHECKOUT_METHODS` in lib/payments/bachs.ts), so new checkouts offer bank transfer only.
-Card payments made before the pause are still read and refunded as below.
+through Bachs support (see Overpayments). Card, bank transfer and OPay are the only payment methods; card payments are
+paused from 18 December 2026 (`CHECKOUT_METHODS` in lib/payments/bachs.ts), so new checkouts offer bank transfer and
+OPay. A student who picks OPay approves the payment in OPay, so the amount is always exact. Card payments made before
+the pause are still read and refunded as below.
 
 ## Setup
 
@@ -56,7 +57,9 @@ In the Bachs Developer Portal:
 1. Add a webhook endpoint `https://campusintell.com/api/payments/webhooks/bachs` subscribed to `checkout.completed`,
    `checkout.expired`, `collection.succeeded`, `collection.failed`, `collection.underpaid`, `refund.created`,
    `refund.paid` and `refund.failed`. Copy its signing secret into `BACHS_WEBHOOK_SECRET`.
-2. Check that the account has the `NGN_CARD` and `NGN_BANK_TRANSFER` corridors (Supported payment methods).
+2. Check that the account has the `NGN_CARD`, `NGN_BANK_TRANSFER` and `NGN_OPAY` corridors (Supported payment methods).
+   OPay has its own switch, **Pay with OPay**, in Settings > Checkouts. While it is off, checkout offers bank transfer
+   only; turning it off is how to stop OPay.
 3. Rotating the secret: rotate in Bachs (the old secret keeps signing for 24 hours), put the new value in
    `BACHS_WEBHOOK_SECRET` and the old one in `BACHS_WEBHOOK_SECRET_PREVIOUS`, deploy, then remove the previous one
    after the overlap.
@@ -114,13 +117,13 @@ node -r ./lib/auth/test-loader.cjs scripts/entitlements/ops.cjs <command> --proj
 | Command | Does |
 | --- | --- |
 | `payment-status --project production --order <uuid>` or `--user <uuid>` | Orders, events, payments, refunds and grants. |
-| `payments-health --project production` | Orders pending over 30 minutes, orders needing support (mismatch, duplicate, unfulfilled, refund failed, any flag except `overpaid`), bank-transfer overpayments whose excess is not yet refunded (`overpaid_excess_due`), card overpayments to raise with Bachs (`card_excess_contact_bachs_support`: contact Bachs support; a payment already refunded in full is not listed), pending refunds, refunds a person must act on (`refunds_need_person`: card refunds routed by hand, and refused or failed refunds not yet renewed, with Bachs' status, code and words), refund alerts not yet sent (`alerts_unsent`), orders due or failing for more than 6 hours (`checks_overdue_6h`), orders whose checks stopped for review (`checks_stopped_for_review`), paid grants still unbound after 7 days. |
+| `payments-health --project production` | Orders pending over 30 minutes, orders needing support (mismatch, duplicate, unfulfilled, refund failed, any flag except `overpaid`), bank-transfer and OPay overpayments whose excess is not yet refunded (`overpaid_excess_due`), card overpayments to raise with Bachs (`card_excess_contact_bachs_support`: contact Bachs support; a payment already refunded in full is not listed), pending refunds, refunds a person must act on (`refunds_need_person`: card refunds routed by hand, and refused or failed refunds not yet renewed, with Bachs' status, code and words), refund alerts not yet sent (`alerts_unsent`), orders due or failing for more than 6 hours (`checks_overdue_6h`), orders whose checks stopped for review (`checks_stopped_for_review`), paid grants still unbound after 7 days. |
 | `payment-verify --project production --order <uuid> --actor --reason` | Asks Bachs now and fulfils if it confirms the payment. The normal fix. Asks Bachs. |
 | `payment-fulfil --project production --order <uuid> --provider-ref <checkout id> --actor --reason` | The same, for an order whose checkout id we never stored. Bachs must still confirm a payment whose checkout reference is this order. Asks Bachs. |
 | `refund --project production --order <uuid> --class standard\|our-fault\|duplicate\|excess --actor --reason [--requested-at <ISO>] [--payment <uuid>]` | Dry run: what the database would decide, with every count. For a card payment's first plan refund it also asks Bachs whether the card can take a refund (`card`: `bachs_will_refund` true, false or `unknown`, with what happens next). Nothing changes. |
-| `refund --project production ... --request <uuid> --confirm` | Records the refund (a plan refund first revokes every grant of the order, in the same transaction), then decides its route once (`route_refund`) and refunds a card payment through Bachs with the request id as the idempotency key. If Bachs says the card can't take the payment's first refund, it is routed by hand instead and never sent (`manual-required`, `card-by-hand`, with a `refund-needs-person` alert). Asks Bachs. A bank transfer is left for a manual settlement. |
-| `refund --project production ... --request <uuid> --confirm --manual-reference <transfer ref> --account-last4 <4 digits> --destination-confirmed` | Bank transfers only: the same, settled as a transfer you made from our bank to the account that paid. Refused for card payments, before anything is recorded. Re-running the same `--request` with these settles a refund recorded earlier. |
-| `refund-retry --project production --order <uuid> --actor --reason [--manual-reference <ref> --account-last4 <4 digits> --destination-confirmed]` | A pending refund: sends it again with the same key. A failed refund: records a new one for the same payment, class and request time, then refunds. Repeating it never refunds twice. Asks Bachs. A refund routed by hand is never sent: it prints `by-hand` with the amount. |
+| `refund --project production ... --request <uuid> --confirm` | Records the refund (a plan refund first revokes every grant of the order, in the same transaction), then decides its route once (`route_refund`) and refunds a card payment through Bachs with the request id as the idempotency key. If Bachs says the card can't take the payment's first refund, it is routed by hand instead and never sent (`manual-required`, `card-by-hand`, with a `refund-needs-person` alert). Asks Bachs. A bank transfer or an OPay payment is left for a manual settlement. |
+| `refund --project production ... --request <uuid> --confirm --manual-reference <transfer ref> --account-last4 <4 digits> --destination-confirmed` | Bank transfers and OPay only: the same, settled as a transfer you made from our bank to the account that paid. OPay also needs `--account-name-confirmed`. Refused for card payments, before anything is recorded. Re-running the same `--request` with these settles a refund recorded earlier. |
+| `refund-retry --project production --order <uuid> --actor --reason [--manual-reference <ref> --account-last4 <4 digits> --destination-confirmed]` | A pending refund: sends it again with the same key. A failed refund: records a new one for the same payment, class and request time, then refunds. Repeating it never refunds twice. Asks Bachs. A refund routed by hand is never sent: it prints `by-hand` with the amount. For OPay, `--manual-reference` also needs `--account-name-confirmed`. |
 | `refund-retry --project production --order <uuid> --by-hand --actor --reason [--confirm]` | A failed card refund that Bachs refused (400) or accepted and then failed: a dry run shows Bachs' answer; `--confirm` records the new refund routed by hand, never sent. Refused for anything else, such as a 409 (another refund already holds the payment). |
 | `refund-retry --project production --order <uuid> --manual-reference <ref> --account-last4 <4 digits> --destination-confirmed --account-name-confirmed --approved-by owner --actor --reason [--confirm]` | A card refund routed by hand, paid from our bank: a dry run, then `--confirm` records it. Only the owner approves (`--approved-by owner`, never the `--actor`). See Card refunds paid by hand. |
 | `open-sales --project production --actor --reason` / `close-sales --project production --actor --reason` | The sales switch. |
@@ -372,6 +375,7 @@ Then record when they asked; that time is the `--requested-at` below.
    Send the money from our bank to that same account, and nowhere else. Then re-run the same command with
    `--manual-reference <our transfer reference> --account-last4 <last four digits of that account>
    --destination-confirmed`. We keep only the reference and the last four digits.
+   OPay payments cannot be refunded through Bachs either: see OPay refunds.
 4. A refund Bachs refuses shows as `refund-failed` in `payments-health --project production`, under `refunds_need_person`
    with Bachs' status, code and words, and sends a `refund-failed` alert. Fix the cause and run `refund-retry --project production`. If Bachs
    refused it with a 400 (the card can't take it) or accepted it and then failed it, it can be paid by hand: see Card
@@ -383,6 +387,16 @@ Then record when they asked; that time is the `--requested-at` below.
 
 Our-fault (outage, wrong content, a billing error) and duplicate refunds are allowed at any time and never count
 against the student's one standard refund.
+
+**OPay refunds.** The refund goes only to the OPay account that paid, and nowhere else.
+
+1. Open the payment in the Bachs dashboard. If Bachs shows the paying OPay account on the payment, the refund goes only
+   to that account. If it doesn't, ask the student for the number of the OPay account they paid from.
+2. Before sending, check the name on that OPay account against the buyer's name Bachs shows for the payment. If they
+   don't match, don't send it: ask the owner. Never copy the name into a command, a ticket or a chat.
+3. Send the money from our bank to that account. Then re-run the same `refund` command with
+   `--manual-reference <our transfer reference> --account-last4 <last four digits of that account>
+   --destination-confirmed --account-name-confirmed`. We keep only the reference and the last four digits.
 
 **Card refunds paid by hand.** Don't pay a card refund by hand until you can check the cardholder's name in the Bachs
 dashboard. Only these are paid by hand: a card Bachs said can't take the refund before we asked
@@ -426,11 +440,12 @@ terms). Our-fault and duplicate refunds return everything the student paid, fee 
 excess already refunded. A card refund of less than the whole payment asks Bachs for that amount; a whole payment is
 left to Bachs, which refunds its full remaining balance.
 
-**Overpayments.** A bank-transfer payment above what Bachs asked for (the price and its processing fee) is granted as
+**Overpayments.** A bank-transfer or OPay payment above what Bachs asked for (the price and its processing fee) is granted as
 usual and listed in `payments-health --project production` under `overpaid_excess_due` until the excess, or a plan
 refund that returned it, has been paid. Refund it with `refund --project production --order <id> --class excess --request <uuid>
 --confirm`, at any time: it returns only the amount above what Bachs asked for, never counts toward the student's one
-standard refund, and changes no access. Send it by bank transfer to the account that paid, as in step 3 above.
+standard refund, and changes no access. Send it by bank transfer to the account that paid, as in step 3 above (for OPay,
+as in OPay refunds).
 
 **Payments before the fee fix (migration 20261212110000).** Orders paid from 1 Dec 2026 until that release carry an
 `overpaid` flag for Bachs' fee alone. Nothing acts on it: a payment Bachs reports as `succeeded` never has an excess. A
@@ -441,7 +456,7 @@ and includes the fee; refunding that excess returns the fee too.
 a card excess, contact Bachs support; do not issue an `excess` refund. Both the command and database refuse it before
 recording anything. This preserves the card's one Bachs refund for a standard or our-fault plan refund.
 
-**Settle the excess first.** A bank-transfer plan refund is refused while an excess refund is pending or failed
+**Settle the excess first.** A bank-transfer or OPay plan refund is refused while an excess refund is pending or failed
 (`excess-unsettled`), without recording a plan refund or revoking access. Settle a pending excess, or run
 `refund-retry --project production` on a failed excess and settle it, before requesting the plan refund. The plan refund then returns only
 the payment less the settled excess (and, for a standard refund, less the fee). A plan refund attempted while the excess is pending can be re-run with the same
