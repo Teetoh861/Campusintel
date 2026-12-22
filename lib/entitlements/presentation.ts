@@ -589,12 +589,17 @@ export function accessNotice(summary: EntitlementSummary, { freeAccessDays }: { 
   const noticeWindow = summary.expiry_notice_hours * HOUR_MS
   if (access !== null) {
     const left = msUntil(summary, access.ends_at)
-    // A Session plan whose Second Semester is already set does not end with its first half (design §2.3 F).
-    const continues = access.source === 'paid' && summary.paid !== null && summary.paid.second_ends_at !== null
+    // A Session plan does not end with its first half (design §2.3 F), whether its Second Semester is set or still
+    // pending. Its Second Semester's own end is the plan's end, and is said like a Semester plan's.
+    const paid = access.source === 'paid' ? summary.paid : null
+    const continues = paid !== null && (paid.second_ends_at === null ? paid.period === 'session'
+      : Date.parse(access.ends_at) < Date.parse(paid.second_ends_at))
     const early = access.source === 'early_access' && freeAccessDays !== undefined
     if (left > 0 && left <= (early ? freeAccessDays * DAY_MS : noticeWindow) && !continues) {
-      // Free access by its name; every other full access is the student's plan.
+      // Free access by its name; every other full access is the student's plan. A paid plan ends at a Lagos midnight,
+      // so it names its last day, as Plan & Access and the plan's emails do; any other plan keeps its date and time.
       const title = access.source === 'early_access' ? freeAccessEndingTitle(summary.now, access.ends_at)
+        : access.source === 'paid' ? `Your plan’s last day is ${formatAccessLastDay(access.ends_at)}.`
         : `Your plan ends ${formatAccessDate(access.ends_at)}.`
       return { id: 'access-ending', tone: 'info', title, body: 'After that, only GST courses stay free.',
         action: early ? FREE_MONTH_COPY.viewPlans : 'View your plan' }

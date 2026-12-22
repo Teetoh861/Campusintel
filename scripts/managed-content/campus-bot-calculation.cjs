@@ -48,6 +48,8 @@ const LAYERS = [
       "-- EHR303's exam runs 30 minutes. The team can change the flag afterwards with `campus-bot-course`."],
     lead: "ACC-CM301 and ACC-CM307, the 13 Dec update's 40-minute courses," },
   ...require('./update-13dec-a-config.cjs').CALCULATIONS,
+  // ACC-CM201, whose bank gains her calculation questions in the calculations update of 20 Dec 2026.
+  ...require('./calc-20dec-config.cjs').CALCULATIONS,
 ]
 
 /** The words for a layer of one course or of several. */

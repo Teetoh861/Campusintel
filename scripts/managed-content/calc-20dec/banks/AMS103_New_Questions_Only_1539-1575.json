@@ -1,0 +1,483 @@
+[
+ {
+  "id": "AMS103-1539",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Convert 11010₂ to decimal.",
+  "options": {
+   "A": "26",
+   "B": "13",
+   "C": "52",
+   "D": "22"
+  },
+  "answer": "A",
+  "explanation": "26.\nFormula: Σ digit × 2^position\nStep 1: 16 + 8 + 0 + 2 + 0 = 26.\nWatch out: Read place values from the right: 1, 2, 4, 8, 16."
+ },
+ {
+  "id": "AMS103-1540",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Convert 37₁₀ to binary.",
+  "options": {
+   "A": "101001",
+   "B": "100111",
+   "C": "100101",
+   "D": "110101"
+  },
+  "answer": "C",
+  "explanation": "100101.\nFormula: Divide by 2; read remainders bottom to top\nStep 1: 37÷2 = 18 r1; 18÷2 = 9 r0; 9÷2 = 4 r1; 4÷2 = 2 r0; 2÷2 = 1 r0; 1÷2 = 0 r1.\nStep 2: Bottom to top: 100101.\nWatch out: Reading top to bottom gives 101001 (wrong)."
+ },
+ {
+  "id": "AMS103-1541",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Convert 156₁₀ to octal.",
+  "options": {
+   "A": "432",
+   "B": "1234",
+   "C": "324",
+   "D": "234"
+  },
+  "answer": "D",
+  "explanation": "234₈.\nFormula: Divide by 8; read remainders bottom to top\nStep 1: 156÷8 = 19 r4; 19÷8 = 2 r3; 2÷8 = 0 r2.\nStep 2: Bottom to top: 234.\nWatch out: Check: 2×64 + 3×8 + 4 = 156."
+ },
+ {
+  "id": "AMS103-1542",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Convert 300₁₀ to hexadecimal.",
+  "options": {
+   "A": "12C",
+   "B": "C21",
+   "C": "12B",
+   "D": "1C2"
+  },
+  "answer": "A",
+  "explanation": "12C₁₆.\nFormula: Divide by 16; 12 = C\nStep 1: 300÷16 = 18 r12 (C); 18÷16 = 1 r2; 1÷16 = 0 r1.\nStep 2: Bottom to top: 12C.\nWatch out: Check: 256 + 32 + 12 = 300."
+ },
+ {
+  "id": "AMS103-1543",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Convert 2F₁₆ to decimal.",
+  "options": {
+   "A": "32",
+   "B": "215",
+   "C": "47",
+   "D": "27"
+  },
+  "answer": "C",
+  "explanation": "47.\nFormula: Σ digit × 16^position (F = 15)\nStep 1: 2 × 16 + 15 = 47.\nWatch out: F is 15, not 6."
+ },
+ {
+  "id": "AMS103-1544",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Convert 57₈ to decimal.",
+  "options": {
+   "A": "57",
+   "B": "45",
+   "C": "39",
+   "D": "47"
+  },
+  "answer": "D",
+  "explanation": "47.\nFormula: Σ digit × 8^position\nStep 1: 5 × 8 + 7 = 47.\nWatch out: Use powers of 8, not 10."
+ },
+ {
+  "id": "AMS103-1545",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Convert 10111010₂ to hexadecimal.",
+  "options": {
+   "A": "BA",
+   "B": "AB",
+   "C": "272",
+   "D": "186"
+  },
+  "answer": "A",
+  "explanation": "BA₁₆.\nFormula: Group bits in 4s from the right\nStep 1: 1011 | 1010 = B | A.\nWatch out: 186 is the decimal value."
+ },
+ {
+  "id": "AMS103-1546",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Convert 10111010₂ to octal.",
+  "options": {
+   "A": "BA",
+   "B": "562",
+   "C": "272",
+   "D": "186"
+  },
+  "answer": "C",
+  "explanation": "272₈.\nFormula: Group bits in 3s from the right\nStep 1: 10 | 111 | 010 = 2 | 7 | 2.\nWatch out: Pad the left group with zeros if needed."
+ },
+ {
+  "id": "AMS103-1547",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Convert 0.8125₁₀ to binary.",
+  "options": {
+   "A": "0.1011",
+   "B": "0.1110",
+   "C": "0.0111",
+   "D": "0.1101"
+  },
+  "answer": "D",
+  "explanation": "0.1101₂.\nFormula: Multiply by 2; read integer parts top to bottom\nStep 1: 0.8125 × 2 = 1.625 → 1; 0.625 × 2 = 1.25 → 1; 0.25 × 2 = 0.5 → 0; 0.5 × 2 = 1.0 → 1.\nStep 2: Top to bottom: 0.1101.\nWatch out: Check: ½ + ¼ + 1/16 = 0.8125."
+ },
+ {
+  "id": "AMS103-1548",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Convert 0.011₂ to decimal.",
+  "options": {
+   "A": "0.375",
+   "B": "0.75",
+   "C": "0.3",
+   "D": "0.125"
+  },
+  "answer": "A",
+  "explanation": "0.375.\nFormula: Places after the point: ½, ¼, ⅛ …\nStep 1: 0 + ¼ + ⅛ = 0.375.\nWatch out: 0.75 reads the digits in the wrong order."
+ },
+ {
+  "id": "AMS103-1549",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Convert 9.5₁₀ to binary.",
+  "options": {
+   "A": "1001.01",
+   "B": "1010.1",
+   "C": "1001.1",
+   "D": "1001.5"
+  },
+  "answer": "C",
+  "explanation": "1001.1₂.\nFormula: Whole part: divide by 2; fraction: multiply by 2\nStep 1: 9 = 8 + 1 = 1001.\nStep 2: 0.5 × 2 = 1.0 → 1, so .1.\nWatch out: There is no digit 5 in binary."
+ },
+ {
+  "id": "AMS103-1550",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Add 1011₂ + 110₂.",
+  "options": {
+   "A": "1101",
+   "B": "10011",
+   "C": "11001",
+   "D": "10001"
+  },
+  "answer": "D",
+  "explanation": "10001₂.\nFormula: 1 + 1 = 10 (carry 1)\nStep 1: 11 + 6 = 17 = 16 + 1 = 10001.\nWatch out: Remember the carries."
+ },
+ {
+  "id": "AMS103-1551",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Subtract 11001₂ − 1011₂.",
+  "options": {
+   "A": "1110",
+   "B": "10110",
+   "C": "1100",
+   "D": "1011"
+  },
+  "answer": "A",
+  "explanation": "1110₂.\nFormula: 0 − 1 = 1 borrow 1\nStep 1: 25 − 11 = 14 = 1110.\nWatch out: Check by converting to decimal."
+ },
+ {
+  "id": "AMS103-1552",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "Multiply 101₂ × 11₂.",
+  "options": {
+   "A": "1001",
+   "B": "10101",
+   "C": "1111",
+   "D": "111"
+  },
+  "answer": "C",
+  "explanation": "1111₂.\nFormula: Multiply and shift left, then add\nStep 1: 101 + 1010 = 1111.\nStep 2: 5 × 3 = 15.\nWatch out: Shift one place left for the second digit."
+ },
+ {
+  "id": "AMS103-1553",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "The 1's complement of 1100101 is:",
+  "options": {
+   "A": "0011011",
+   "B": "1100110",
+   "C": "1011001",
+   "D": "0011010"
+  },
+  "answer": "D",
+  "explanation": "0011010.\nFormula: Flip every bit\nStep 1: 1→0, 0→1 for each bit.\nWatch out: Adding 1 would give the 2's complement."
+ },
+ {
+  "id": "AMS103-1554",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "The 8-bit 2's complement of 12 (00001100) is:",
+  "options": {
+   "A": "11110100",
+   "B": "11110011",
+   "C": "00001101",
+   "D": "10001100"
+  },
+  "answer": "A",
+  "explanation": "11110100.\nFormula: 2's complement = flip + 1\nStep 1: Flip: 11110011.\nStep 2: +1: 11110100.\nWatch out: 11110011 is only the 1's complement."
+ },
+ {
+  "id": "AMS103-1555",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "The 9's complement of 4092 is:",
+  "options": {
+   "A": "5908",
+   "B": "5097",
+   "C": "5907",
+   "D": "4093"
+  },
+  "answer": "C",
+  "explanation": "5907.\nFormula: Subtract each digit from 9\nStep 1: 9−4 = 5; 9−0 = 9; 9−9 = 0; 9−2 = 7.\nWatch out: 5908 is the 10's complement."
+ },
+ {
+  "id": "AMS103-1556",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "The range of numbers an 8-bit 2's complement code can hold is:",
+  "options": {
+   "A": "0 to 255",
+   "B": "−127 to +127",
+   "C": "−256 to +255",
+   "D": "−128 to +127"
+  },
+  "answer": "D",
+  "explanation": "−128 to +127.\nFormula: −2ⁿ⁻¹ to +2ⁿ⁻¹ − 1\nStep 1: n = 8: −128 to +127.\nWatch out: 0 to 255 is the unsigned range."
+ },
+ {
+  "id": "AMS103-1557",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "How many bytes are in 2 MB (1 MB = 1,024 × 1,024 bytes)?",
+  "options": {
+   "A": "2,097,152",
+   "B": "2,000,000",
+   "C": "2,048",
+   "D": "16,777,216"
+  },
+  "answer": "A",
+  "explanation": "2,097,152 bytes.\nFormula: 1 MB = 1,048,576 bytes\nStep 1: 2 × 1,048,576 = 2,097,152.\nWatch out: 16,777,216 is the number of bits."
+ },
+ {
+  "id": "AMS103-1558",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "How many bits are in 3 KB?",
+  "options": {
+   "A": "3,072",
+   "B": "24,000",
+   "C": "24,576",
+   "D": "384"
+  },
+  "answer": "C",
+  "explanation": "24,576 bits.\nFormula: 1 KB = 1,024 bytes; 1 byte = 8 bits\nStep 1: 3 × 1,024 × 8 = 24,576.\nWatch out: 3,072 is the number of bytes."
+ },
+ {
+  "id": "AMS103-1559",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "A 50,000,000-byte file is sent at 20 Mbit/s. The transfer takes:",
+  "options": {
+   "A": "2.5 seconds",
+   "B": "2.5 minutes",
+   "C": "160 seconds",
+   "D": "20 seconds"
+  },
+  "answer": "D",
+  "explanation": "20 seconds.\nFormula: Time = bits ÷ bits per second\nStep 1: 50,000,000 × 8 = 400,000,000 bits.\nStep 2: 400,000,000 ÷ 20,000,000 = 20 s.\nWatch out: 2.5 s forgets to change bytes to bits."
+ },
+ {
+  "id": "AMS103-1560",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "At 16 Mbit/s for 45 seconds, the data transferred is:",
+  "options": {
+   "A": "90 MB",
+   "B": "720 MB",
+   "C": "45 MB",
+   "D": "11.25 MB"
+  },
+  "answer": "A",
+  "explanation": "90 MB (90,000,000 bytes).\nFormula: Data = speed × time; ÷ 8 for bytes\nStep 1: 16 × 45 = 720 megabits.\nStep 2: 720 ÷ 8 = 90 megabytes.\nWatch out: 720 is megabits, not megabytes."
+ },
+ {
+  "id": "AMS103-1561",
+  "topic": "6. Information Representation and Number Systems",
+  "question": "In BCD, the decimal number 59 is written as:",
+  "options": {
+   "A": "111011",
+   "B": "1001 0101",
+   "C": "0101 1001",
+   "D": "0101 1010"
+  },
+  "answer": "C",
+  "explanation": "0101 1001.\nFormula: Each decimal digit → 4 bits\nStep 1: 5 = 0101; 9 = 1001.\nWatch out: 111011 is plain binary for 59."
+ },
+ {
+  "id": "AMS103-1562",
+  "topic": "7. Introduction to Programming and Visual Basic",
+  "question": "In Visual Basic, 17 Mod 5 gives:",
+  "options": {
+   "A": "3",
+   "B": "3.4",
+   "C": "12",
+   "D": "2"
+  },
+  "answer": "D",
+  "explanation": "2.\nFormula: Mod = remainder\nStep 1: 17 = 3 × 5 + 2.\nWatch out: 17 \\ 5 = 3 is the integer quotient."
+ },
+ {
+  "id": "AMS103-1563",
+  "topic": "7. Introduction to Programming and Visual Basic",
+  "question": "In Visual Basic, 17 \\ 5 gives:",
+  "options": {
+   "A": "3",
+   "B": "2",
+   "C": "3.4",
+   "D": "4"
+  },
+  "answer": "A",
+  "explanation": "3.\nFormula: \\ = integer division\nStep 1: 17 ÷ 5 = 3.4; whole-number part 3.\nWatch out: / would give 3.4."
+ },
+ {
+  "id": "AMS103-1564",
+  "topic": "7. Introduction to Programming and Visual Basic",
+  "question": "Evaluate the VB expression 3 + 4 * 2 ^ 2.",
+  "options": {
+   "A": "196",
+   "B": "35",
+   "C": "11",
+   "D": "19"
+  },
+  "answer": "D",
+  "explanation": "19.\nFormula: ^ before *, * before +\nStep 1: 2 ^ 2 = 4; 4 * 4 = 16; 3 + 16 = 19.\nWatch out: Do not work left to right."
+ },
+ {
+  "id": "AMS103-1565",
+  "topic": "7. Introduction to Programming and Visual Basic",
+  "question": "Evaluate the VB expression 20 - 9 Mod 4 * 2.",
+  "options": {
+   "A": "19",
+   "B": "14",
+   "C": "2",
+   "D": "4"
+  },
+  "answer": "A",
+  "explanation": "19.\nFormula: * before Mod before −\nStep 1: 4 * 2 = 8; 9 Mod 8 = 1; 20 − 1 = 19.\nWatch out: In VB, * is applied before Mod."
+ },
+ {
+  "id": "AMS103-1566",
+  "topic": "7. Introduction to Programming and Visual Basic",
+  "question": "Evaluate the VB expression 15 \\ 4 + 2 ^ 3.",
+  "options": {
+   "A": "11.75",
+   "B": "128",
+   "C": "5",
+   "D": "11"
+  },
+  "answer": "D",
+  "explanation": "11.\nFormula: ^ first, then \\, then +\nStep 1: 2 ^ 3 = 8; 15 \\ 4 = 3; 3 + 8 = 11.\nWatch out: \\ gives a whole number."
+ },
+ {
+  "id": "AMS103-1567",
+  "topic": "7. Introduction to Programming and Visual Basic",
+  "question": "Evaluate the VB expression -3 ^ 2.",
+  "options": {
+   "A": "−9",
+   "B": "9",
+   "C": "−6",
+   "D": "6"
+  },
+  "answer": "A",
+  "explanation": "−9.\nFormula: ^ comes before negation\nStep 1: 3 ^ 2 = 9; negate: −9.\nWatch out: Write (-3) ^ 2 to get 9."
+ },
+ {
+  "id": "AMS103-1568",
+  "topic": "8. Control Structures in Visual Basic",
+  "question": "How many times does the body of For k = 2 To 11 Step 3 run?",
+  "options": {
+   "A": "3",
+   "B": "10",
+   "C": "5",
+   "D": "4"
+  },
+  "answer": "D",
+  "explanation": "4 (k = 2, 5, 8, 11).\nFormula: Passes = whole part of (end − start) ÷ step, plus 1\nStep 1: (11 − 2) ÷ 3 = 3; 3 + 1 = 4.\nWatch out: Count both ends when they are reached."
+ },
+ {
+  "id": "AMS103-1569",
+  "topic": "8. Control Structures in Visual Basic",
+  "question": "How many times does the body of For n = 20 To 5 Step -5 run?",
+  "options": {
+   "A": "4",
+   "B": "3",
+   "C": "15",
+   "D": "5"
+  },
+  "answer": "A",
+  "explanation": "4 (n = 20, 15, 10, 5).\nFormula: Passes = (end − start) ÷ step + 1\nStep 1: (5 − 20) ÷ (−5) = 3; 3 + 1 = 4.\nWatch out: A negative step counts down."
+ },
+ {
+  "id": "AMS103-1570",
+  "topic": "8. Control Structures in Visual Basic",
+  "question": "How many times does the inner body run in For i = 1 To 4 containing For j = 1 To 3?",
+  "options": {
+   "A": "7",
+   "B": "4",
+   "C": "3",
+   "D": "12"
+  },
+  "answer": "D",
+  "explanation": "12.\nFormula: Nested loops: outer passes × inner passes\nStep 1: 4 × 3 = 12.\nWatch out: Multiply, do not add."
+ },
+ {
+  "id": "AMS103-1571",
+  "topic": "8. Control Structures in Visual Basic",
+  "question": "Amount = 500; Do While Amount < 3000: Amount = Amount * 2: Loop. The final value of Amount is:",
+  "options": {
+   "A": "4000",
+   "B": "3000",
+   "C": "2000",
+   "D": "8000"
+  },
+  "answer": "A",
+  "explanation": "4,000.\nFormula: Do While tests before each pass\nStep 1: 500 → 1,000 → 2,000 → 4,000.\nStep 2: 4,000 < 3,000 is False, so the loop stops.\nWatch out: The loop stops only after the condition fails."
+ },
+ {
+  "id": "AMS103-1572",
+  "topic": "8. Control Structures in Visual Basic",
+  "question": "A shop gives 10% off ₦50,000 or more and 5% off ₦20,000 or more (If…ElseIf). A customer buys ₦45,000 worth. The discount is:",
+  "options": {
+   "A": "₦4,500",
+   "B": "₦0",
+   "C": "₦6,750",
+   "D": "₦2,250"
+  },
+  "answer": "D",
+  "explanation": "₦2,250.\nFormula: The first true test runs\nStep 1: 45,000 >= 50,000 is False.\nStep 2: 45,000 >= 20,000 is True → 5% × 45,000 = 2,250.\nWatch out: Only one branch of an If…ElseIf runs."
+ },
+ {
+  "id": "AMS103-1573",
+  "topic": "10. Computer Applications and the Computing Discipline",
+  "question": "Cells B2:B5 hold 4,000, 6,500, 3,500 and 6,000. =AVERAGE(B2:B5) returns:",
+  "options": {
+   "A": "5,000",
+   "B": "20,000",
+   "C": "6,500",
+   "D": "4,000"
+  },
+  "answer": "A",
+  "explanation": "5,000.\nFormula: =AVERAGE = sum ÷ count\nStep 1: Sum = 20,000.\nStep 2: 20,000 ÷ 4 = 5,000.\nWatch out: 20,000 is =SUM."
+ },
+ {
+  "id": "AMS103-1574",
+  "topic": "10. Computer Applications and the Computing Discipline",
+  "question": "B6 holds ₦80,000. The formula =B6*15% returns:",
+  "options": {
+   "A": "₦92,000",
+   "B": "₦1,200,000",
+   "C": "₦68,000",
+   "D": "₦12,000"
+  },
+  "answer": "D",
+  "explanation": "₦12,000.\nFormula: Percentage of a cell value\nStep 1: 80,000 × 0.15 = 12,000.\nWatch out: Multiply by 15%, not add it."
+ },
+ {
+  "id": "AMS103-1575",
+  "topic": "10. Computer Applications and the Computing Discipline",
+  "question": "Round Robin, quantum 3 ms: P1 needs 4 ms, P2 needs 2 ms, both arriving at 0 (P1 first). P1 finishes at:",
+  "options": {
+   "A": "6 ms",
+   "B": "4 ms",
+   "C": "5 ms",
+   "D": "3 ms"
+  },
+  "answer": "A",
+  "explanation": "6 ms.\nFormula: Each process gets at most one quantum per turn\nStep 1: 0–3: P1 (1 ms left).\nStep 2: 3–5: P2 finishes.\nStep 3: 5–6: P1 finishes.\nWatch out: P1 must wait for P2's turn before its last 1 ms."
+ }
+]

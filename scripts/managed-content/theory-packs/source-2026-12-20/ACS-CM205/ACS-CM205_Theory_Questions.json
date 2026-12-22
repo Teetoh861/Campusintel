@@ -1,0 +1,228 @@
+[
+ {
+  "id": "ACS-CM205-T001",
+  "topic": "2. Key Financial Concepts: Interest, Discount and Equivalent Rates",
+  "question": "(a) Define the effective annual rate of interest i, the effective annual rate of discount d and the force of interest δ, and show that d = i/(1 + i). (4 marks)\n\n(b) A bank quotes 24% a year convertible monthly. Find:\n\n(i) the effective annual rate of interest i; (2 marks)\n\n(ii) the effective annual rate of discount d; (2 marks)\n\n(iii) the force of interest δ; (2 marks)\n\n(iv) the nominal rate of discount convertible monthly, d⁽¹²⁾. (2 marks)\n\n(c) ₦5,000,000 is deposited at this rate for 3 years while inflation runs at 18% a year. Find the accumulated amount, the real annual rate of return, and the accumulated amount in today's naira. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Definitions**\n\n- **i**: the interest earned over one year on 1 invested at the start of the year, paid at the **end** of the year.\n- **d**: the interest on a loan of 1 for one year, paid at the **start** of the year (so the borrower receives 1 − d now and repays 1).\n- **δ**: the instantaneous (continuously compounded) rate; 1 accumulates to e^(δt), so δ = ln(1 + i).\n\nProof: paying d now is equivalent to paying i in one year, so d = i × v = i/(1 + i).\n\n**(b) Rates from 24% convertible monthly**\n\n- (i) Monthly rate = 0.24 ÷ 12 = 0.02, so **i = 1.02¹² − 1 = 0.268242 (26.82%)**.\n- (ii) **d = i/(1 + i) = 0.268242 ÷ 1.268242 = 0.211507 (21.15%)**.\n- (iii) **δ = ln 1.268242 = 12 ln 1.02 = 0.237632 (23.76%)**.\n- (iv) **d⁽¹²⁾ = 12[1 − (1 + i)^(−1/12)] = 12(1 − 1/1.02) = 0.235294 (23.53%)**.\n\nCheck: δ lies between d⁽¹²⁾ = 0.2353 and i⁽¹²⁾ = 0.24, as it must.\n\n**(c) Accumulation and real return**\n\n- Accumulated amount = 5,000,000 × 1.268242³ = 5,000,000 × 2.039887 = **₦10,199,436.72**.\n- Real rate: 1 + j = 1.268242 ÷ 1.18 = 1.074781, so **j = 7.48% a year**.\n- In today's naira: 10,199,436.72 ÷ 1.18³ = 10,199,436.72 ÷ 1.643032 = **₦6,207,692.07** (equivalently 5,000,000 × 1.074781³).",
+  "marking_points": [
+   "(a) Three definitions (2 marks)",
+   "(a) Proof of d = i/(1 + i) (2 marks)",
+   "(b)(i) i = 26.82% (2 marks)",
+   "(b)(ii) d = 21.15% (2 marks)",
+   "(b)(iii) δ = 23.76% (2 marks)",
+   "(b)(iv) d⁽¹²⁾ = 23.53% (2 marks)",
+   "(c) Accumulation ₦10,199,436.72 (2 marks)",
+   "(c) Real rate 7.48% (2 marks)",
+   "(c) Value in today's naira (1.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T002",
+  "topic": "3. Key Financial Concepts: Cash-flow Analysis and Annuities",
+  "question": "A company is considering a project that costs ₦1,000,000 now and returns ₦300,000 at the end of each of the next 5 years.\n\n(a) Explain the difference between an annuity in arrears (immediate) and an annuity in advance (due), and state the relationship between aₙ⌉ and äₙ⌉. (3 marks)\n\n(b) Find the net present value of the project at 12% a year and state whether it should be accepted. (5 marks)\n\n(c) Find the NPV at 15% and at 16%, and estimate the internal rate of return by linear interpolation. (7 marks)\n\n(d) Explain how the IRR is used to decide whether to accept the project. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Arrears and advance**\n\n- An annuity **in arrears** pays at the **end** of each period: aₙ⌉ = v + v² + … + vⁿ = (1 − vⁿ)/i.\n- An annuity **in advance** pays at the **start** of each period: äₙ⌉ = 1 + v + … + vⁿ⁻¹ = (1 − vⁿ)/d.\n- Each payment of the advance annuity is one period earlier, so **äₙ⌉ = (1 + i)aₙ⌉**.\n\n**(b) NPV at 12%**\n\n- a₅⌉ at 12% = (1 − 1.12⁻⁵) ÷ 0.12 = 3.604776.\n- NPV = −1,000,000 + 300,000 × 3.604776 = **₦81,432.86**.\n- NPV > 0, so the project earns more than 12%: **accept**.\n\n**(c) IRR**\n\n| Rate | a₅⌉ | NPV |\n|---|---:|---:|\n| 15% | 3.352155 | +₦5,646.53 |\n| 16% | 3.274294 | −₦17,711.90 |\n\nIRR ≈ 15% + 5,646.53 ÷ (5,646.53 + 17,711.90) × 1% = 15% + 0.2417% = **15.24%** (the exact value is 15.24% to two decimals).\n\n**(d) Decision rule**\n\nThe IRR is the rate at which NPV = 0. Accept the project if the IRR exceeds the cost of capital or required return (here 15.24% > 12%, so accept). For conventional cash flows (outlay first, then inflows) the IRR rule agrees with the NPV rule.",
+  "marking_points": [
+   "(a) Definitions (2 marks)",
+   "(a) äₙ⌉ = (1 + i)aₙ⌉ (1 mark)",
+   "(b) a₅⌉ at 12% (2 marks)",
+   "(b) NPV ₦81,432.86 (2 marks)",
+   "(b) Decision (1 mark)",
+   "(c) NPV at 15% (2.5 marks)",
+   "(c) NPV at 16% (2.5 marks)",
+   "(c) Interpolated IRR 15.24% (2 marks)",
+   "(d) Decision rule (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T003",
+  "topic": "3. Key Financial Concepts: Cash-flow Analysis and Annuities",
+  "question": "A loan of ₦3,000,000 is repaid by level annual payments in arrears over 5 years at 14% a year effective.\n\n(a) Find the annual payment. (3 marks)\n\n(b) Construct the loan schedule showing, for each year, the balance at the start, the interest, the capital repaid and the balance at the end. (9 marks)\n\n(c) Find the outstanding balance just after the second payment by the prospective method and by the retrospective method, and confirm that both agree with the schedule. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Payment**\n\na₅⌉ at 14% = (1 − 1.14⁻⁵) ÷ 0.14 = 3.433081, so **X = 3,000,000 ÷ 3.433081 = ₦873,850.64**.\n\n**(b) Loan schedule**\n\n| Year | Balance at start | Interest (14%) | Capital repaid | Balance at end |\n|---|---:|---:|---:|---:|\n| 1 | 3,000,000.00 | 420,000.00 | 453,850.64 | 2,546,149.36 |\n| 2 | 2,546,149.36 | 356,460.91 | 517,389.73 | 2,028,759.63 |\n| 3 | 2,028,759.63 | 284,026.35 | 589,824.29 | 1,438,935.34 |\n| 4 | 1,438,935.34 | 201,450.95 | 672,399.69 | 766,535.65 |\n| 5 | 766,535.65 | 107,314.99 | 766,535.65 | 0.00 |\n\nInterest = 14% × balance at start; capital = 873,850.64 − interest. The capital parts grow by a factor of 1.14 each year (453,850.64 × 1.14 = 517,389.73) and add to ₦3,000,000.\n\n**(c) Balance after 2 payments**\n\n- Prospective (PV of the payments still due): 873,850.64 × a₃⌉ = 873,850.64 × 2.321632 = **₦2,028,759.63**.\n- Retrospective (loan accumulated less payments accumulated): 3,000,000 × 1.14² − 873,850.64 × s₂⌉ = 3,898,800.00 − 873,850.64 × 2.14 = 3,898,800.00 − 1,870,040.37 = **₦2,028,759.63**.\n- Both agree with the end-of-year-2 balance in the schedule.",
+  "marking_points": [
+   "(a) a₅⌉ and payment ₦873,850.64 (3 marks)",
+   "(b) Interest column (3 marks)",
+   "(b) Capital column (3 marks)",
+   "(b) Balances reaching zero (3 marks)",
+   "(c) Prospective ₦2,028,759.63 (2.5 marks)",
+   "(c) Retrospective and agreement (3 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T004",
+  "topic": "4. Actuarial Liabilities, Financial Assets and Actuarial Functions",
+  "question": "A pension scheme has 100 pensioners, each aged 70. Each receives ₦1,500,000 at the end of each of the next 3 years, provided he or she is alive. The probabilities of surviving 1, 2 and 3 years are 0.97, 0.94 and 0.90. Interest is 10% a year.\n\n(a) Distinguish between a fixed (certain) liability and a contingent liability, giving an example of each. (3 marks)\n\n(b) Find the present value of one pensioner's payments if they were certain to be paid. (3 marks)\n\n(c) Find the expected present value of one pensioner's payments. (6 marks)\n\n(d) The scheme holds assets of ₦360,000,000. Find the total liability for the 100 pensioners and the funding ratio, and comment. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Fixed and contingent liabilities**\n\n- A **fixed** liability has a known amount and date, e.g. a bond coupon or a loan repayment.\n- A **contingent** liability is paid only if an uncertain event happens, e.g. a life annuity payment (paid only if the pensioner survives) or an insurance claim. It is valued as an **expected present value**: probability × amount × discount factor.\n\n**(b) Certain payments**\n\nPV = 1,500,000 × a₃⌉ at 10% = 1,500,000 × 2.486852 = **₦3,730,277.99**.\n\n**(c) Expected present value**\n\n| Year | Probability alive | Amount | v at 10% | EPV |\n|---|---:|---:|---:|---:|\n| 1 | 0.97 | 1,500,000 | 0.909091 | 1,322,727.27 |\n| 2 | 0.94 | 1,500,000 | 0.826446 | 1,165,289.26 |\n| 3 | 0.90 | 1,500,000 | 0.751315 | 1,014,274.98 |\n| **Total** | | | | **3,502,291.51** |\n\nThe EPV (₦3,502,291.51) is less than the certain value because some payments may not be made.\n\n**(d) Funding**\n\n- Total liability = 100 × 3,502,291.51 = **₦350,229,151.01**.\n- Funding ratio = 360,000,000 ÷ 350,229,151.01 = **1.0279 (102.79%)**.\n- The scheme is in **surplus** of about ₦9.77m on these assumptions. The surplus is small, so worse mortality (pensioners living longer) or a lower interest rate could turn it into a deficit.",
+  "marking_points": [
+   "(a) Fixed vs contingent with examples (3 marks)",
+   "(b) Certain PV ₦3,730,277.99 (3 marks)",
+   "(c) Probability × amount × v for each year (4.5 marks)",
+   "(c) EPV ₦3,502,291.51 (1.5 marks)",
+   "(d) Total liability (2 marks)",
+   "(d) Funding ratio 102.79% (2 marks)",
+   "(d) Comment (1.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T005",
+  "topic": "5. Insurance and Financial Markets; Insurance as a Derivative",
+  "question": "An insurance policy covers property losses L with a deductible of ₦50,000 and a maximum covered loss of ₦400,000.\n\n(a) Write the insurer's payment as a function of L, and show that it equals the payoff of a long call with strike ₦50,000 less a call with strike ₦400,000. (5 marks)\n\n(b) Find the insurer's payment for losses of ₦30,000, ₦150,000, ₦400,000 and ₦600,000. (6 marks)\n\n(c) A unit-linked policy guarantees a maturity value of ₦1,000,000. Explain why the guarantee is a put option written by the insurer, and find the guarantee payment and the amount the policyholder receives if the fund value at maturity is ₦800,000 or ₦1,300,000. (6.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Payment as options**\n\n- Payment = 0 if L ≤ 50,000; L − 50,000 if 50,000 < L ≤ 400,000; 350,000 if L > 400,000.\n- A long call with strike 50,000 pays (L − 50,000)⁺; a call with strike 400,000 pays (L − 400,000)⁺.\n- **Payment = (L − 50,000)⁺ − (L − 400,000)⁺**: the difference is 0 below 50,000, rises one-for-one between the strikes, and is flat at 350,000 above 400,000. This is a **bull call spread** on the loss.\n\n**(b) Payments**\n\n| Loss L | (L − 50,000)⁺ | (L − 400,000)⁺ | Payment |\n|---:|---:|---:|---:|\n| 30,000 | 0 | 0 | **0** |\n| 150,000 | 100,000 | 0 | **100,000** |\n| 400,000 | 350,000 | 0 | **350,000** |\n| 600,000 | 550,000 | 200,000 | **350,000** |\n\n**(c) Guarantee as a put**\n\n- The insurer pays the shortfall **(G − F)⁺ = max(1,000,000 − F, 0)**, which is the payoff of a put on the fund with strike G. The insurer has **sold** (written) this put, so it carries the downside risk of the fund.\n- The policyholder receives F + (G − F)⁺ = **max(F, G)**.\n- F = ₦800,000: guarantee pays **₦200,000**; policyholder receives **₦1,000,000**.\n- F = ₦1,300,000: guarantee pays **₦0**; policyholder receives **₦1,300,000**.",
+  "marking_points": [
+   "(a) Payment function (2 marks)",
+   "(a) Call-spread identity explained (3 marks)",
+   "(b) Four payments (1.5 marks each) (6 marks)",
+   "(c) Explanation as written put (3 marks)",
+   "(c) Payments for both fund values (3.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T006",
+  "topic": "6. Revision of Stochastic Calculus: Brownian Motion, Itô's Lemma and Girsanov's Theorem",
+  "question": "(a) State four properties of standard Brownian motion W(t). (4 marks)\n\n(b) A share price follows geometric Brownian motion dS = μS dt + σS dW with S(0) = ₦100, μ = 10% and σ = 20% a year.\n\n(i) Use Itô's lemma to find d(ln S) and hence state the distribution of ln S(1). (5 marks)\n\n(ii) Find the mean and the median of S(1), and explain why they differ. (4 marks)\n\n(iii) Find P[S(1) > ₦120] and P[S(1) < ₦100]. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Properties of standard Brownian motion**\n\n1. W(0) = 0.\n2. Increments are **independent**: W(t) − W(s) is independent of the path up to time s.\n3. Increments are **normal**: W(t) − W(s) ~ N(0, t − s).\n4. Paths are **continuous** (but nowhere differentiable).\n\n(Also: Cov[W(s), W(t)] = min(s, t), and W is a martingale.)\n\n**(b)(i) Itô's lemma for ln S**\n\nWith f = ln S: ∂f/∂S = 1/S, ∂²f/∂S² = −1/S², ∂f/∂t = 0. With a = μS and b = σS:\n\nd(ln S) = [μS(1/S) + ½σ²S²(−1/S²)] dt + σS(1/S) dW = **(μ − ½σ²) dt + σ dW**.\n\nSo ln S(1) ~ N(ln 100 + (0.10 − 0.02), 0.04) = **N(4.685170, 0.2²)**.\n\n**(b)(ii) Mean and median**\n\n- E[S(1)] = 100e^0.10 = **₦110.52**.\n- Median = 100e^(0.10 − 0.02) = 100e^0.08 = **₦108.33**.\n- S(1) is **lognormal** and skewed to the right, so the mean exceeds the median.\n\n**(b)(iii) Probabilities**\n\n- P[S(1) > 120] = P[Z > (ln 120 − 4.685170) ÷ 0.2] = P[Z > 0.51] = 1 − 0.6950 = **0.3050**.\n- P[S(1) < 100] = P[Z < (4.605170 − 4.685170) ÷ 0.2] = P[Z < −0.40] = 1 − 0.6554 = **0.3446**.",
+  "marking_points": [
+   "(a) Four properties (1 mark each) (4 marks)",
+   "(b)(i) Itô's lemma applied (3 marks)",
+   "(b)(i) Distribution of ln S(1) (2 marks)",
+   "(b)(ii) Mean and median (3 marks)",
+   "(b)(ii) Reason (1 mark)",
+   "(b)(iii) P[S(1) > 120] = 0.3050 (2.5 marks)",
+   "(b)(iii) P[S(1) < 100] = 0.3446 (2 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T007",
+  "topic": "7. The Black-Scholes Model for a Stock Market",
+  "question": "A non-dividend-paying share is priced at ₦50. Consider European options with strike ₦48 and 6 months to expiry. The risk-free rate is 10% a year (continuously compounded) and the volatility is 30% a year.\n\n(a) State four assumptions of the Black-Scholes model. (4 marks)\n\n(b) Find d₁ and d₂. (4 marks)\n\n(c) Find the Black-Scholes price of the call and of the put. (7 marks)\n\n(d) Verify that the two prices satisfy put-call parity. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Assumptions**\n\n1. The share price follows geometric Brownian motion (lognormal prices, constant μ and σ).\n2. The risk-free rate r is constant and the same for borrowing and lending.\n3. No transaction costs or taxes; trading is continuous and shares are divisible; short selling is allowed.\n4. No arbitrage; the share pays no dividends during the option's life.\n\n**(b) d₁ and d₂**\n\n- ln(50/48) = 0.040822; r + ½σ² = 0.10 + 0.045 = 0.145; σ√T = 0.30 × √0.5 = 0.212132.\n- d₁ = (0.040822 + 0.145 × 0.5) ÷ 0.212132 = 0.113322 ÷ 0.212132 = **0.53**.\n- d₂ = 0.53 − 0.21 = **0.32** (unrounded 0.5342 and 0.3221).\n\n**(c) Prices** (tables: N(0.53) = 0.7019, N(0.32) = 0.6255)\n\n- K e^(−rT) = 48e^(−0.05) = **45.6590**.\n- Call: C = 50 × 0.7019 − 45.6590 × 0.6255 = 35.0950 − 28.5597 = **₦6.54**.\n- Put: P = 45.6590 × (1 − 0.6255) − 50 × (1 − 0.7019) = 17.0993 − 14.9050 = **₦2.19**.\n\n**(d) Put-call parity**\n\nC − P = 6.5353 − 2.1943 = 4.3410; S − K e^(−rT) = 50 − 45.6590 = 4.3410. The two sides are equal, so **parity holds**.",
+  "marking_points": [
+   "(a) Four assumptions (1 mark each) (4 marks)",
+   "(b) d₁ = 0.53 (2.5 marks)",
+   "(b) d₂ = 0.32 (1.5 marks)",
+   "(c) K e^(−rT) (1 mark)",
+   "(c) Call ₦6.54 (3 marks)",
+   "(c) Put ₦2.19 (3 marks)",
+   "(d) Parity check (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T008",
+  "topic": "8. Actuarial and Financial Risks, Diversification and Risk Management Approaches",
+  "question": "(a) Distinguish between diversifiable (specific) risk and non-diversifiable (systematic) risk, with one example of each for an insurer. (4 marks)\n\n(b) A portfolio holds 60% in asset A (σ = 20%) and 40% in asset B (σ = 30%). Find the portfolio standard deviation when the correlation is ρ = 0.2, ρ = 1 and ρ = −1, and comment. (8 marks)\n\n(c) Each policy in a portfolio has independent claims with standard deviation ₦50,000. Find the standard deviation of the average claim per policy when the insurer writes 100 policies and when it writes 2,500 policies, and explain the result. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Two kinds of risk**\n\n- **Diversifiable (specific) risk** affects individual policies or assets independently and falls as more are pooled, e.g. a fire at one insured house, or one company's share falling on bad news.\n- **Non-diversifiable (systematic) risk** affects all of them together and cannot be removed by pooling, e.g. a general rise in mortality (pandemic), inflation raising all claim costs, or a fall in the whole stock market.\n\n**(b) Portfolio risk**\n\nσ_p² = 0.6² × 0.2² + 0.4² × 0.3² + 2 × 0.6 × 0.4 × ρ × 0.2 × 0.3 = 0.0144 + 0.0144 + 0.0288ρ.\n\n| ρ | σ_p² | σ_p |\n|---:|---:|---:|\n| 0.2 | 0.034560 | **18.59%** |\n| 1 | 0.057600 | **24.00%** |\n| −1 | 0 | **0%** |\n\nWith ρ = 1 there is no diversification: σ_p is the weighted average 0.6 × 20% + 0.4 × 30% = 24%. Any ρ < 1 gives less risk than the weighted average, and with ρ = −1 this mix removes the risk completely.\n\n**(c) Pooling**\n\nSD(average claim) = σ/√n:\n\n- n = 100: 50,000 ÷ 10 = **₦5,000**.\n- n = 2,500: 50,000 ÷ 50 = **₦1,000**.\n\nIndependent risks partly cancel, so the average claim becomes more predictable as the portfolio grows. This is why insurers pool many similar, independent risks; it does not work for systematic risk, where claims move together.",
+  "marking_points": [
+   "(a) Definitions (2 marks)",
+   "(a) Examples (2 marks)",
+   "(b) Formula set up (2 marks)",
+   "(b) Three values (1.5 marks each) (4.5 marks)",
+   "(b) Comment (1.5 marks)",
+   "(c) Two standard deviations (3 marks)",
+   "(c) Explanation (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T009",
+  "topic": "9. Financial Markets and Their Securities: Bonds and Interest Rates",
+  "question": "The one-, two- and three-year spot rates are 8%, 9% and 10% a year effective.\n\n(a) Explain what a spot rate and a forward rate are. (3 marks)\n\n(b) Find the one-year forward rates from year 1 to year 2 and from year 2 to year 3. (5 marks)\n\n(c) Find the price of a 3-year bond with face value ₦100 paying a 9% annual coupon, redeemed at par. (5 marks)\n\n(d) Explain what the gross redemption yield (yield to maturity) of this bond is, and show that a yield of about 9.88% gives the price in (c). (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Spot and forward rates**\n\n- The **t-year spot rate** sₜ is the yield on a zero-coupon bond maturing at time t: the rate for money lent now for t years.\n- The **forward rate** f(t, t + 1) is the rate agreed now for lending from time t to time t + 1. No arbitrage requires (1 + sₜ₊₁)^(t+1) = (1 + sₜ)ᵗ(1 + f(t, t + 1)).\n\n**(b) Forward rates**\n\n- 1 + f(1, 2) = 1.09² ÷ 1.08 = 1.1881 ÷ 1.08 = 1.100093, so **f(1, 2) = 10.01%**.\n- 1 + f(2, 3) = 1.10³ ÷ 1.09² = 1.331 ÷ 1.1881 = 1.120276, so **f(2, 3) = 12.03%**.\n\nThe spot curve is rising, so the forward rates lie above the spot rates.\n\n**(c) Bond price**\n\n| Time | Cash flow | Discount factor | PV |\n|---|---:|---:|---:|\n| 1 | 9 | 1.08⁻¹ = 0.925926 | 8.3333 |\n| 2 | 9 | 1.09⁻² = 0.841680 | 7.5751 |\n| 3 | 109 | 1.10⁻³ = 0.751315 | 81.8933 |\n| **Total** | | | **₦97.80** |\n\n**(d) Gross redemption yield**\n\nThe GRY is the single rate y that discounts all the bond's cash flows to its price: 9(1 + y)⁻¹ + 9(1 + y)⁻² + 109(1 + y)⁻³ = 97.80. At y = 9.88%: 9 × 0.910084 + 9 × 0.828252 + 109 × 0.753779 = 8.1908 + 7.4543 + 82.1619 = 97.81 ≈ 97.80, so **y ≈ 9.88%**. It lies between the spot rates and close to the 3-year rate, because most of the value comes from the final payment.",
+  "marking_points": [
+   "(a) Spot and forward rate defined (3 marks)",
+   "(b) f(1, 2) = 10.01% (2.5 marks)",
+   "(b) f(2, 3) = 12.03% (2.5 marks)",
+   "(c) PV of each cash flow (3 marks)",
+   "(c) Price ₦97.80 (2 marks)",
+   "(d) Definition of GRY (2 marks)",
+   "(d) Check at 9.88% (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T010",
+  "topic": "10. Stocks and Derivatives; Structure of Financial Markets",
+  "question": "(a) State the dividend growth model for the price of a share and the conditions under which it applies. (3 marks)\n\n(b) A company has just paid a dividend of ₦4 per share. Dividends are expected to grow at 7% a year for ever, and investors require a return of 16%. Find the share price. (4 marks)\n\n(c) Find the one-year forward price of a share priced at ₦500 if the risk-free rate is 12% effective and (i) no dividend is paid, (ii) a dividend of ₦20 is paid in 6 months. (6 marks)\n\n(d) An investor buys a put with strike ₦500 for a premium of ₦25. Find the payoff and the profit if the share price at expiry is ₦430, ₦500 or ₦560, and state the break-even price. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Dividend growth model**\n\nP₀ = D₁ ÷ (k − g), where D₁ is next year's dividend, k the required return and g the constant growth rate. It applies when dividends grow at a constant rate **for ever** and **k > g**.\n\n**(b) Share price**\n\n- D₁ = 4 × 1.07 = ₦4.28.\n- P₀ = 4.28 ÷ (0.16 − 0.07) = 4.28 ÷ 0.09 = **₦47.56**.\n\n**(c) Forward prices**\n\n- (i) No dividend: F = 500 × 1.12 = **₦560.00**.\n- (ii) Dividend of ₦20 in 6 months: the forward buyer does not receive it, so deduct its value at time 1: 20 × 1.12^0.5 = 20 × 1.058301 = 21.17. F = 560.00 − 21.17 = **₦538.83** (equivalently (500 − 20 × 1.12^(−0.5)) × 1.12).\n\n**(d) Long put**\n\n| S_T | Payoff (500 − S_T)⁺ | Profit (payoff − 25) |\n|---:|---:|---:|\n| 430 | 70 | **+45** |\n| 500 | 0 | **−25** |\n| 560 | 0 | **−25** |\n\nBreak-even: 500 − 25 = **₦475**. The loss is limited to the premium.",
+  "marking_points": [
+   "(a) Model and conditions (3 marks)",
+   "(b) D₁ = ₦4.28 (1.5 marks)",
+   "(b) Price ₦47.56 (2.5 marks)",
+   "(c)(i) ₦560 (2 marks)",
+   "(c)(ii) Dividend adjustment and ₦538.83 (4 marks)",
+   "(d) Payoffs and profits (3 marks)",
+   "(d) Break-even ₦475 (1.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T011",
+  "topic": "11. Mispricing and Arbitrage Opportunities",
+  "question": "(a) Define an arbitrage opportunity and explain why prices in an efficient market should not allow arbitrage. (3 marks)\n\n(b) A non-dividend-paying share costs ₦800. The risk-free rate is 12% a year effective. The one-year forward price quoted in the market is ₦920. Show that there is an arbitrage, set out the transactions and cash flows, and find the riskless profit per share. (7 marks)\n\n(c) For a non-dividend-paying share with S = ₦50, K = ₦48, T = 0.5, r = 10% continuously compounded, so K e^(−rT) = ₦45.66), the market prices are a call at ₦10 and a put at ₦4. Show that put-call parity is broken and describe an arbitrage, giving the profit. (7.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Arbitrage**\n\nAn arbitrage is a set of trades that costs nothing (or gives cash) today, never loses money, and has a positive chance of a profit: a \"free lunch\". If one existed, traders would buy the cheap side and sell the dear side until prices moved and it disappeared, so market prices are assumed to be **arbitrage-free**.\n\n**(b) Forward mispricing**\n\nFair forward price = 800 × 1.12 = **₦896**. The market price ₦920 is too high, so use **cash-and-carry**:\n\n| Transaction | Now | In 1 year |\n|---|---:|---:|\n| Borrow ₦800 at 12% | +800 | −896 |\n| Buy the share | −800 | holds share |\n| Sell forward at ₦920 | 0 | +920 (deliver share) |\n| **Net** | **0** | **+24** |\n\nRiskless profit = 920 − 896 = **₦24 per share**.\n\n**(c) Put-call parity**\n\n- Parity requires C − P = S − K e^(−rT) = 50 − 45.66 = **4.34**.\n- Market: C − P = 10 − 4 = **6**. The call is dear relative to the put.\n- Arbitrage: **sell the call, buy the put, buy the share and borrow K e^(−rT)**.\n\n| Transaction | Now | At expiry |\n|---|---:|---:|\n| Sell call | +10 | −(S_T − 48)⁺ |\n| Buy put | −4 | +(48 − S_T)⁺ |\n| Buy share | −50 | +S_T |\n| Borrow ₦45.66 | +45.66 | −48 |\n| **Net** | **+1.66** | **0** |\n\nAt expiry the share, put and short call together are worth exactly 48 whatever S_T is, which repays the loan. The profit is **₦1.66 per share today** (6 − 4.34).",
+  "marking_points": [
+   "(a) Definition and reasoning (3 marks)",
+   "(b) Fair price ₦896 (2 marks)",
+   "(b) Transactions and cash-flow table (3 marks)",
+   "(b) Profit ₦24 (2 marks)",
+   "(c) Parity broken: 6 vs 4.34 (2 marks)",
+   "(c) Correct strategy (3 marks)",
+   "(c) Net cash flows and profit ₦1.66 (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T012",
+  "topic": "12. Hedging in Practice: Cash-flow Matching, Replication and Interest Rate Risk",
+  "question": "An insurer must pay ₦20,000,000 in 12 years. Interest is 10% a year effective. It can buy zero-coupon bonds maturing in 6 years and in 18 years.\n\n(a) State Redington's three conditions for immunisation. (3 marks)\n\n(b) Find the present value of the liability and its duration and convexity. (4 marks)\n\n(c) Find the amount (face value) of each zero-coupon bond needed so that the first two conditions hold. (5 marks)\n\n(d) Show that the third condition holds, and find the surplus if the interest rate moves immediately to 9% or 11%. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Redington's conditions** (at the current rate)\n\n1. PV of assets = PV of liabilities.\n2. Duration (mean term) of assets = duration of liabilities.\n3. Convexity of assets > convexity of liabilities.\n\nTogether these mean a small change in interest rates in either direction gives a surplus.\n\n**(b) The liability**\n\n- PV = 20,000,000 × 1.1⁻¹² = **₦6,372,616.35**.\n- Duration of a single payment = its term = **12 years**.\n- Convexity = 12 × 13 × 1.1⁻² = 156 ÷ 1.21 = **128.93**.\n\n**(c) The assets**\n\nLet a fraction w of the PV be in the 6-year bond: 6w + 18(1 − w) = 12, so **w = 0.5**.\n\n- PV in each bond = 6,372,616.35 ÷ 2 = 3,186,308.18.\n- Face of 6-year bond = 3,186,308.18 × 1.1⁶ = **₦5,644,739.30**.\n- Face of 18-year bond = 3,186,308.18 × 1.1¹⁸ = **₦17,715,610.00**.\n\n**(d) Convexity and surplus**\n\n- Asset convexity = 0.5 × (6 × 7) ÷ 1.21 + 0.5 × (18 × 19) ÷ 1.21 = 0.5 × 34.71 + 0.5 × 282.64 = **158.68** > 128.93, so the third condition holds.\n- Surplus at 9%: 5,644,739.30 × 1.09⁻⁶ + 17,715,610.00 × 1.09⁻¹⁸ − 20,000,000 × 1.09⁻¹² = **+₦10,677.53**.\n- Surplus at 11%: same calculation at 11% = **+₦8,429.75**.\n\nThe surplus is positive for a fall and for a rise in rates, as Redington's theory predicts for small, parallel changes.",
+  "marking_points": [
+   "(a) Three conditions (3 marks)",
+   "(b) PV of liability (1.5 marks)",
+   "(b) Duration and convexity (2.5 marks)",
+   "(c) w = 0.5 (2 marks)",
+   "(c) Face values (3 marks)",
+   "(d) Asset convexity 158.68 (2 marks)",
+   "(d) Surplus at 9% and 11% (3.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T013",
+  "topic": "13. Equity Risk Management and Rebalancing the Hedging Portfolio",
+  "question": "An insurer has sold 10,000 six-month European calls on a non-dividend-paying share (S = ₦50, K = ₦48, r = 10%, σ = 30%; d₁ = 0.53, N(0.53) = 0.7019, call price ₦6.54).\n\n(a) Define the delta of an option and explain what is meant by a delta-hedged position. (3 marks)\n\n(b) Find the number of shares the insurer must hold to delta-hedge, the cost of the shares, and the amount it must borrow after receiving the option premiums. (6 marks)\n\n(c) Shortly afterwards (with time to expiry still effectively 6 months) the share price rises to ₦53. Find the new d₁ and delta, and the number of shares the insurer must buy or sell to rebalance. (6 marks)\n\n(d) Explain why continuous rebalancing is not possible in practice and how gamma affects the hedge. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Delta and delta hedging**\n\nDelta Δ = ∂V/∂S is the change in the option's value per ₦1 change in the share price. For a Black-Scholes call, **Δ = N(d₁)**. A delta-hedged position holds shares so that the total delta is zero: small share-price moves then leave its value (almost) unchanged.\n\n**(b) Initial hedge**\n\n- Shares = 10,000 × 0.7019 = **7,019 shares**.\n- Cost = 7,019 × 50 = **₦350,950**.\n- Premiums received = 10,000 × 6.54 = ₦65,400.\n- Borrowing = 350,950 − 65,400 = **₦285,550**.\n\n**(c) Rebalancing at S = ₦53**\n\n- d₁ = [ln(53/48) + 0.145 × 0.5] ÷ 0.212132 = (0.099091 + 0.0725) ÷ 0.212132 = **0.81**.\n- New Δ = N(0.81) = **0.7910**.\n- Shares needed = 10,000 × 0.7910 = 7,910; **buy 7,910 − 7,019 = 891 shares** (cost 891 × 53 = ₦47,223, financed by more borrowing).\n\n**(d) Practical limits**\n\nRebalancing continuously would need trading every instant, with transaction costs each time, so hedges are rebalanced at intervals. Between rebalances the delta drifts; the rate at which it changes is **gamma** Γ = ∂²V/∂S². The higher the gamma, the faster the hedge goes out of date and the more often it must be rebalanced. A seller of calls (short gamma) buys after rises and sells after falls, so it loses on large moves between rebalances.",
+  "marking_points": [
+   "(a) Delta and delta-hedged position (3 marks)",
+   "(b) 7,019 shares (2 marks)",
+   "(b) Cost and borrowing (4 marks)",
+   "(c) New d₁ = 0.81 (2 marks)",
+   "(c) New Δ = 0.7910 (2 marks)",
+   "(c) Buy 891 shares (2 marks)",
+   "(d) Rebalancing and gamma (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM205-T014",
+  "topic": "14. Overview of Markets, Trading and Financial Positions, Market Frictions and No-arbitrage Pricing",
+  "question": "(a) Distinguish between a long position and a short position, and explain the cash flows of a short sale. (3 marks)\n\n(b) An investor short sells 1,000 shares at ₦120. A dividend of ₦5 per share is paid while the shares are borrowed, and the investor closes the position by buying the shares back at ₦100. Find the profit. (3 marks)\n\n(c) Another investor buys 1,000 shares at ₦80 with an initial margin of 60% and a maintenance margin of 25%. Find the loan, the share price at which a margin call is made, and the return on the investor's own money if the price rises to ₦96 in one year and the loan costs 10% interest. Compare it with the return without borrowing. (7 marks)\n\n(d) A share has a bid price of ₦995 and an ask price of ₦1,005. The borrowing rate is 14% and the lending rate is 10% a year. Find the no-arbitrage bounds for a one-year forward price, and describe the arbitrage if the forward trades at ₦1,160. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Long and short**\n\nA **long** position owns the asset and gains when its price rises. A **short** position gains when the price falls. In a short sale the investor **borrows** shares and **sells** them now (cash in), pays the lender any **dividends** declared, and later **buys** the shares back and returns them (cash out). The loss is unlimited if the price keeps rising.\n\n**(b) Short-sale profit**\n\nProfit = (120 − 100 − 5) × 1,000 = **₦15,000**.\n\n**(c) Buying on margin**\n\n- Cost = 1,000 × 80 = ₦80,000; own money = 60% = ₦48,000; **loan = ₦32,000**.\n- Margin call when (1,000P − 32,000) ÷ 1,000P = 0.25: 750P = 32,000, so **P = ₦42.67**.\n- At ₦96 after one year: value 96,000 − loan repayment 32,000 × 1.10 = 35,200 gives equity 60,800. Return = 60,800 ÷ 48,000 − 1 = **26.67%**.\n- Without borrowing: 96 ÷ 80 − 1 = **20%**. Leverage raises the return here (and would deepen a loss if the price fell).\n\n**(d) Forward bounds with frictions**\n\n- Upper bound (buy at the ask, borrow at 14%): 1,005 × 1.14 = **₦1,145.70**.\n- Lower bound (short sell at the bid, lend at 10%): 995 × 1.10 = **₦1,094.50**.\n- At ₦1,160 the forward is above the upper bound: **borrow ₦1,005 at 14%, buy the share at the ask and sell forward at ₦1,160**. In one year deliver the share, receive 1,160 and repay 1,145.70: riskless profit **₦14.30 per share**.",
+  "marking_points": [
+   "(a) Long, short and short-sale cash flows (3 marks)",
+   "(b) Profit ₦15,000 (3 marks)",
+   "(c) Loan ₦32,000 (1 mark)",
+   "(c) Margin-call price ₦42.67 (2 marks)",
+   "(c) Leveraged return 26.67% (2.5 marks)",
+   "(c) Unleveraged return and comparison (1.5 marks)",
+   "(d) Upper and lower bounds (2.5 marks)",
+   "(d) Arbitrage and profit ₦14.30 (2 marks)"
+  ]
+ }
+]

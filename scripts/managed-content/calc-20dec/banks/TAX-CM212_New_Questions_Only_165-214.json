@@ -1,0 +1,652 @@
+[
+ {
+  "id": "TAX-CM212-165",
+  "topic": "1. Tax, Taxation and the Principles of Taxation",
+  "question": "Under the NTA 2025 bands, the income tax on chargeable income of ₦2,000,000 is:",
+  "options": {
+   "A": "₦180,000",
+   "B": "₦300,000",
+   "C": "₦330,000",
+   "D": "₦0"
+  },
+  "answer": "A",
+  "explanation": "₦180,000.\nFormula: Tax = sum of (amount in each band × band rate)\nStep 1: First ₦800,000 at 0% = ₦0.\nStep 2: Remaining ₦1,200,000 falls in the 15% band: 15% × 1,200,000 = ₦180,000.\nWatch out: Do not tax the first ₦800,000; and only ₦1,200,000 (not ₦2,200,000) reaches the 15% band."
+ },
+ {
+  "id": "TAX-CM212-166",
+  "topic": "1. Tax, Taxation and the Principles of Taxation",
+  "question": "The income tax on chargeable income of ₦40,000,000 under the NTA 2025 bands is:",
+  "options": {
+   "A": "₦9,200,000",
+   "B": "₦8,130,000",
+   "C": "₦10,000,000",
+   "D": "₦4,680,000"
+  },
+  "answer": "B",
+  "explanation": "₦8,130,000.\nFormula: Tax = sum of (amount in each band × band rate)\nStep 1: ₦0 on the first ₦800,000; ₦330,000 on the next ₦2,200,000 (15%); ₦1,620,000 on the next ₦9,000,000 (18%).\nStep 2: ₦2,730,000 on the next ₦13,000,000 (21%): cumulative income ₦25,000,000.\nStep 3: Remaining ₦15,000,000 at 23% = ₦3,450,000.\nStep 4: Total = 330,000 + 1,620,000 + 2,730,000 + 3,450,000 = ₦8,130,000.\nWatch out: The 23% band only applies to the slice above ₦25,000,000; never apply the top rate to the whole income."
+ },
+ {
+  "id": "TAX-CM212-167",
+  "topic": "1. Tax, Taxation and the Principles of Taxation",
+  "question": "A person's tax is ₦690,000 on chargeable income of ₦5,000,000. The average (effective) tax rate is:",
+  "options": {
+   "A": "18%",
+   "B": "15%",
+   "C": "13.8%",
+   "D": "7.2%"
+  },
+  "answer": "C",
+  "explanation": "13.8%.\nFormula: Average rate = total tax ÷ chargeable income\nStep 1: 690,000 ÷ 5,000,000 = 0.138 = 13.8%.\nWatch out: 18% is the marginal rate (the rate on the last naira), not the average rate."
+ },
+ {
+  "id": "TAX-CM212-168",
+  "topic": "1. Tax, Taxation and the Principles of Taxation",
+  "question": "A consumer buys goods worth ₦400,000 subject to VAT at 7.5%. The VAT is:",
+  "options": {
+   "A": "₦3,000",
+   "B": "₦40,000",
+   "C": "₦27,907",
+   "D": "₦30,000"
+  },
+  "answer": "D",
+  "explanation": "₦30,000.\nFormula: VAT = 7.5% × value of the supply\nStep 1: 7.5% × 400,000 = ₦30,000.\nWatch out: VAT is an indirect tax: the seller collects it and passes the burden to the consumer."
+ },
+ {
+  "id": "TAX-CM212-169",
+  "topic": "1. Tax, Taxation and the Principles of Taxation",
+  "question": "A large company has total profits of ₦80,000,000. Its companies income tax is:",
+  "options": {
+   "A": "₦24,000,000",
+   "B": "₦20,000,000",
+   "C": "₦16,000,000",
+   "D": "₦3,200,000"
+  },
+  "answer": "A",
+  "explanation": "₦24,000,000.\nFormula: CIT = 30% × total profits\nStep 1: 30% × 80,000,000 = ₦24,000,000.\nWatch out: ₦20,000,000 would be the 25% rate, which applies only if a Presidential Order cuts the rate; ₦3,200,000 is the 4% levy."
+ },
+ {
+  "id": "TAX-CM212-170",
+  "topic": "3. Chargeability, Income Chargeable, Residence and Permanent Establishment",
+  "question": "Mrs Lee, who has no home in Nigeria, spends 95 days in Nigeria, leaves, and returns for 90 days within the same 12 months. Under the days test she is:",
+  "options": {
+   "A": "Non-resident: neither visit reaches 183 days",
+   "B": "Resident: 185 days is at least 183",
+   "C": "Non-resident: only the first visit counts",
+   "D": "Resident only for the second visit"
+  },
+  "answer": "B",
+  "explanation": "Resident: 185 days is at least 183.\nFormula: Resident if present in Nigeria for 183 days or more in a 12-month period\nStep 1: 95 + 90 = 185 days.\nStep 2: 185 ≥ 183, so the test is met.\nWatch out: Add up all the days in the 12-month period; separate visits are not judged one by one."
+ },
+ {
+  "id": "TAX-CM212-171",
+  "topic": "3. Chargeability, Income Chargeable, Residence and Permanent Establishment",
+  "question": "Mr Diaz is in Nigeria for 100 days and later 70 days in the same 12 months. He has no place of abode available to him in Nigeria and meets no other test. He is:",
+  "options": {
+   "A": "Resident: 170 days is above 150",
+   "B": "Resident because he visited twice",
+   "C": "Not resident: 170 days is below 183",
+   "D": "Resident for 100 days only"
+  },
+  "answer": "C",
+  "explanation": "Not resident: 170 days is below 183.\nFormula: Resident if present for 183 days or more in a 12-month period (or another test is met)\nStep 1: 100 + 70 = 170 days < 183.\nWatch out: If his employer kept a flat permanently available for him, he would be resident under another test."
+ },
+ {
+  "id": "TAX-CM212-172",
+  "topic": "3. Chargeability, Income Chargeable, Residence and Permanent Establishment",
+  "question": "A foreign platform with significant economic presence in Nigeria earns ₦350,000,000 from Nigerian users and no tax is deducted at source. Its minimum tax under s.17(8) is:",
+  "options": {
+   "A": "₦105,000,000",
+   "B": "₦35,000,000",
+   "C": "₦26,250,000",
+   "D": "₦14,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦14,000,000.\nFormula: Minimum tax = 4% × income from Nigeria\nStep 1: 4% × 350,000,000 = ₦14,000,000.\nWatch out: Do not apply the 30% CIT rate to the gross income."
+ },
+ {
+  "id": "TAX-CM212-173",
+  "topic": "4. Trade, Business, Profession, Vocation and Employment",
+  "question": "An employee's gross income is ₦8,000,000. He lives in a rent-free company flat with an annual rental value of ₦2,000,000. The taxable accommodation benefit is:",
+  "options": {
+   "A": "₦1,600,000",
+   "B": "₦2,000,000",
+   "C": "₦400,000",
+   "D": "₦100,000"
+  },
+  "answer": "A",
+  "explanation": "₦1,600,000.\nFormula: Accommodation benefit = lower of rental value and 20% × gross income\nStep 1: Cap = 20% × 8,000,000 = ₦1,600,000.\nStep 2: Rental value ₦2,000,000 is higher, so the cap applies.\nWatch out: The benefit can never exceed 20% of gross income."
+ },
+ {
+  "id": "TAX-CM212-174",
+  "topic": "4. Trade, Business, Profession, Vocation and Employment",
+  "question": "An employee's gross income is ₦8,000,000 and the annual rental value of his company flat is ₦1,000,000. The taxable accommodation benefit is:",
+  "options": {
+   "A": "₦1,600,000",
+   "B": "₦1,000,000",
+   "C": "₦200,000",
+   "D": "₦50,000"
+  },
+  "answer": "B",
+  "explanation": "₦1,000,000.\nFormula: Accommodation benefit = lower of rental value and 20% × gross income\nStep 1: Cap = ₦1,600,000; rental value ₦1,000,000 is lower.\nWatch out: Use the lower of the two figures."
+ },
+ {
+  "id": "TAX-CM212-175",
+  "topic": "4. Trade, Business, Profession, Vocation and Employment",
+  "question": "An employee uses a company car that cost ₦15,000,000 and contributes ₦100,000 a year towards it. The taxable benefit is:",
+  "options": {
+   "A": "₦750,000",
+   "B": "₦1,400,000",
+   "C": "₦650,000",
+   "D": "₦3,650,000"
+  },
+  "answer": "C",
+  "explanation": "₦650,000.\nFormula: Benefit = 5% × cost of the asset − employee's contribution\nStep 1: 5% × 15,000,000 = ₦750,000.\nStep 2: 750,000 − 100,000 = ₦650,000.\nWatch out: Deduct what the employee pays towards the asset."
+ },
+ {
+  "id": "TAX-CM212-176",
+  "topic": "4. Trade, Business, Profession, Vocation and Employment",
+  "question": "A self-employed consultant with a TIN invoices a company ₦3,000,000. Under the 2024 Regulations, the company pays the consultant:",
+  "options": {
+   "A": "₦2,700,000",
+   "B": "₦3,000,000",
+   "C": "₦2,940,000",
+   "D": "₦2,850,000"
+  },
+  "answer": "D",
+  "explanation": "₦2,850,000.\nFormula: WHT = 5% × gross; net paid = gross − WHT\nStep 1: WHT = 5% × 3,000,000 = ₦150,000.\nStep 2: Net = 3,000,000 − 150,000 = ₦2,850,000.\nWatch out: The ₦150,000 is a credit against the consultant's income tax, not an extra tax."
+ },
+ {
+  "id": "TAX-CM212-177",
+  "topic": "4. Trade, Business, Profession, Vocation and Employment",
+  "question": "The same consultant (invoice ₦3,000,000, 5% rate) has no TIN. The WHT to be deducted is:",
+  "options": {
+   "A": "₦300,000",
+   "B": "₦150,000",
+   "C": "₦450,000",
+   "D": "₦600,000"
+  },
+  "answer": "A",
+  "explanation": "₦300,000.\nFormula: Rate doubled without a TIN for goods, services and other active income\nStep 1: Rate = 2 × 5% = 10%.\nStep 2: 10% × 3,000,000 = ₦300,000.\nWatch out: Doubling applies to active income (services), not to passive income such as dividends."
+ },
+ {
+  "id": "TAX-CM212-178",
+  "topic": "5. Measuring Income and Adjusting Profit for Tax",
+  "question": "Net profit per accounts is ₦30,000,000 after charging depreciation ₦6,000,000 and a fine ₦500,000, and after crediting FGN bond interest ₦1,000,000 and a dividend (after WHT) of ₦2,000,000 from a Nigerian company. The adjusted profit is:",
+  "options": {
+   "A": "₦36,500,000",
+   "B": "₦33,500,000",
+   "C": "₦39,500,000",
+   "D": "₦27,500,000"
+  },
+  "answer": "B",
+  "explanation": "₦33,500,000.\nFormula: Adjusted profit = net profit + disallowed expenses − non-taxable income\nStep 1: Add back depreciation and the fine: 30,000,000 + 6,000,000 + 500,000 = ₦36,500,000.\nStep 2: Deduct exempt FGN bond interest and franked dividend: 36,500,000 − 1,000,000 − 2,000,000 = ₦33,500,000.\nWatch out: Depreciation is replaced by capital allowances; franked investment income is not taxed again."
+ },
+ {
+  "id": "TAX-CM212-179",
+  "topic": "5. Measuring Income and Adjusting Profit for Tax",
+  "question": "A company's profit before tax is ₦40,000,000. The maximum deductible donation to listed bodies is:",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦12,000,000",
+   "C": "₦4,000,000",
+   "D": "₦400,000"
+  },
+  "answer": "C",
+  "explanation": "₦4,000,000.\nFormula: Cap = 10% × profit before tax\nStep 1: 10% × 40,000,000 = ₦4,000,000.\nWatch out: Donations to bodies that are not listed (e.g. a political party) are not deductible at all."
+ },
+ {
+  "id": "TAX-CM212-180",
+  "topic": "5. Measuring Income and Adjusting Profit for Tax",
+  "question": "Net profit is ₦20,000,000 after charging ₦3,000,000 for a generator wrongly charged to repairs and ₦1,000,000 of CIT paid for the prior year. Ignoring capital allowances, the adjusted profit is:",
+  "options": {
+   "A": "₦23,000,000",
+   "B": "₦21,000,000",
+   "C": "₦16,000,000",
+   "D": "₦24,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦24,000,000.\nFormula: Adjusted profit = net profit + disallowed expenses\nStep 1: Both items are disallowed: the generator is capital; income tax is not a deductible expense.\nStep 2: 20,000,000 + 3,000,000 + 1,000,000 = ₦24,000,000.\nWatch out: Capital allowance is then claimed on the generator separately."
+ },
+ {
+  "id": "TAX-CM212-181",
+  "topic": "6. Qualifying Capital Expenditure and Capital Allowances",
+  "question": "A company buys a factory building for ₦50,000,000. The annual capital allowance under the NTA 2025 is:",
+  "options": {
+   "A": "₦5,000,000",
+   "B": "₦10,000,000",
+   "C": "₦12,500,000",
+   "D": "₦500,000"
+  },
+  "answer": "A",
+  "explanation": "₦5,000,000.\nFormula: Allowance = Table I rate × cost (buildings: Class 1, 10%)\nStep 1: 10% × 50,000,000 = ₦5,000,000.\nWatch out: There is no initial allowance under the NTA."
+ },
+ {
+  "id": "TAX-CM212-182",
+  "topic": "6. Qualifying Capital Expenditure and Capital Allowances",
+  "question": "A motor vehicle costing ₦16,000,000 is in use at the year-end. The annual capital allowance is:",
+  "options": {
+   "A": "₦3,200,000",
+   "B": "₦4,000,000",
+   "C": "₦1,600,000",
+   "D": "₦8,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦4,000,000.\nFormula: Allowance = 25% × cost (motor vehicles: Class 3)\nStep 1: 25% × 16,000,000 = ₦4,000,000.\nWatch out: Motor vehicles are Class 3 (25%), not Class 2 (20%)."
+ },
+ {
+  "id": "TAX-CM212-183",
+  "topic": "6. Qualifying Capital Expenditure and Capital Allowances",
+  "question": "Plant costing ₦20,000,000 is bought by a business whose first basis period is 9 months. The capital allowance for that period is:",
+  "options": {
+   "A": "₦4,000,000",
+   "B": "₦1,500,000",
+   "C": "₦3,000,000",
+   "D": "₦3,750,000"
+  },
+  "answer": "C",
+  "explanation": "₦3,000,000.\nFormula: Allowance = rate × cost × months ÷ 12\nStep 1: 20% × 20,000,000 = ₦4,000,000 for a full year.\nStep 2: × 9/12 = ₦3,000,000.\nWatch out: A basis period shorter than a year gets a proportionate allowance."
+ },
+ {
+  "id": "TAX-CM212-184",
+  "topic": "6. Qualifying Capital Expenditure and Capital Allowances",
+  "question": "Plant cost ₦20,000,000 (20% a year). After two years of allowances, the residue is:",
+  "options": {
+   "A": "₦16,000,000",
+   "B": "₦8,000,000",
+   "C": "₦12,800,000",
+   "D": "₦12,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦12,000,000.\nFormula: Residue = cost − allowances given\nStep 1: Allowances = 2 × 4,000,000 = ₦8,000,000.\nStep 2: 20,000,000 − 8,000,000 = ₦12,000,000.\nWatch out: Straight line on cost: the allowance does not fall each year as in reducing balance."
+ },
+ {
+  "id": "TAX-CM212-185",
+  "topic": "6. Qualifying Capital Expenditure and Capital Allowances",
+  "question": "A company's total income is ₦50,000,000, of which ₦10,000,000 is exempt. Its capital allowance is ₦5,000,000. The allowance it may deduct is:",
+  "options": {
+   "A": "₦4,000,000",
+   "B": "₦5,000,000",
+   "C": "₦1,000,000",
+   "D": "₦4,500,000"
+  },
+  "answer": "A",
+  "explanation": "₦4,000,000.\nFormula: Allowed = allowance × taxable income ÷ total income (no proration if non-taxable income < 10%)\nStep 1: Exempt share = 10,000,000 ÷ 50,000,000 = 20% (not below 10%), so prorate.\nStep 2: 80% × 5,000,000 = ₦4,000,000.\nWatch out: If exempt income were below 10% of total income, the full allowance would be allowed."
+ },
+ {
+  "id": "TAX-CM212-186",
+  "topic": "6. Qualifying Capital Expenditure and Capital Allowances",
+  "question": "Adjusted profit is ₦3,000,000 and capital allowances are ₦7,000,000. The unutilised allowance carried forward is:",
+  "options": {
+   "A": "₦7,000,000",
+   "B": "₦4,000,000",
+   "C": "₦10,000,000",
+   "D": "₦0"
+  },
+  "answer": "B",
+  "explanation": "₦4,000,000.\nFormula: Carried forward = allowance − amount absorbed\nStep 1: Absorbed = ₦3,000,000 (total profits become nil).\nStep 2: 7,000,000 − 3,000,000 = ₦4,000,000, carried forward with no time limit.\nWatch out: There is no restriction to a fraction of profit under the NTA."
+ },
+ {
+  "id": "TAX-CM212-187",
+  "topic": "6. Qualifying Capital Expenditure and Capital Allowances",
+  "question": "Qualifying capital expenditure on an asset is ₦60,000,000. The notional amount recorded in the capital allowance schedule is:",
+  "options": {
+   "A": "₦6,000,000",
+   "B": "₦10",
+   "C": "₦600,000",
+   "D": "₦60,000"
+  },
+  "answer": "C",
+  "explanation": "₦600,000.\nFormula: Notional record = 1% × QCE\nStep 1: 1% × 60,000,000 = ₦600,000.\nWatch out: The notional amount neither increases nor reduces the allowance; ₦10 was the old law's book value."
+ },
+ {
+  "id": "TAX-CM212-188",
+  "topic": "7. Taxable Persons and Assessment",
+  "question": "A and B share profits 2:1. The adjusted partnership profit is ₦12,000,000 after charging salaries (A ₦2,000,000; B ₦1,000,000). A's income from the partnership is:",
+  "options": {
+   "A": "₦8,000,000",
+   "B": "₦9,000,000",
+   "C": "₦10,666,667",
+   "D": "₦10,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦10,000,000.\nFormula: Partner's income = salary + share of balance in the profit-sharing ratio\nStep 1: A's share = 2/3 × 12,000,000 = ₦8,000,000.\nStep 2: 8,000,000 + 2,000,000 = ₦10,000,000.\nWatch out: The salary is added back to the partner, because the ₦12,000,000 is after charging it."
+ },
+ {
+  "id": "TAX-CM212-189",
+  "topic": "7. Taxable Persons and Assessment",
+  "question": "For the same partnership (profit ₦12,000,000 after salaries A ₦2,000,000, B ₦1,000,000) with no partnership agreement, B's income is:",
+  "options": {
+   "A": "₦7,000,000",
+   "B": "₦5,000,000",
+   "C": "₦6,000,000",
+   "D": "₦7,500,000"
+  },
+  "answer": "A",
+  "explanation": "₦7,000,000.\nFormula: With no agreement, profits are shared equally (s.15(3))\nStep 1: B's share = ½ × 12,000,000 = ₦6,000,000.\nStep 2: 6,000,000 + 1,000,000 = ₦7,000,000.\nWatch out: Equal sharing applies only where there is no agreement."
+ },
+ {
+  "id": "TAX-CM212-190",
+  "topic": "7. Taxable Persons and Assessment",
+  "question": "A trader's true profit cannot be found. Turnover is ₦30,000,000 and the authority uses 15%. The deemed assessable profit is:",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦4,500,000",
+   "C": "₦25,500,000",
+   "D": "₦450,000"
+  },
+  "answer": "B",
+  "explanation": "₦4,500,000.\nFormula: Deemed profit = fair and reasonable percentage × gross income\nStep 1: 15% × 30,000,000 = ₦4,500,000.\nWatch out: The Act does not fix the percentage; use the one given."
+ },
+ {
+  "id": "TAX-CM212-191",
+  "topic": "8. Basis Periods: Commencement, Change of Accounting Date and Cessation",
+  "question": "A company commenced business on 1 March 2025 and made up its first accounts to 31 December 2025. Its first year of assessment is:",
+  "options": {
+   "A": "2025",
+   "B": "2027",
+   "C": "2026",
+   "D": "2024"
+  },
+  "answer": "C",
+  "explanation": "2026.\nFormula: First YA = year after the end of the first accounting period (s.22(1))\nStep 1: First accounting period ends 31 December 2025.\nStep 2: The following year of assessment is 2026.\nWatch out: No tax is charged in the year of commencement on actual profits."
+ },
+ {
+  "id": "TAX-CM212-192",
+  "topic": "8. Basis Periods: Commencement, Change of Accounting Date and Cessation",
+  "question": "Profits of an accounting year ended 30 June 2026 are assessed in the year of assessment:",
+  "options": {
+   "A": "2026",
+   "B": "2025",
+   "C": "2028",
+   "D": "2027"
+  },
+  "answer": "D",
+  "explanation": "2027.\nFormula: Profits of the period ending in a year are assessed in the following YA\nStep 1: The period ends in 2026, so the YA is 2027.\nWatch out: The year of assessment is a calendar year; the accounts can end on any date."
+ },
+ {
+  "id": "TAX-CM212-193",
+  "topic": "8. Basis Periods: Commencement, Change of Accounting Date and Cessation",
+  "question": "YA 2026 was based on the year to 31 March 2025. The company changes its year-end and prepares 15-month accounts to 30 June 2026. The basis period for YA 2027 is:",
+  "options": {
+   "A": "1 April 2025 to 30 June 2026",
+   "B": "1 July 2025 to 30 June 2026",
+   "C": "1 April 2025 to 31 March 2026",
+   "D": "1 January to 31 December 2026"
+  },
+  "answer": "A",
+  "explanation": "1 April 2025 to 30 June 2026 (15 months).\nFormula: New basis period starts the day after the last basis period ended (s.23)\nStep 1: Last basis period ended 31 March 2025.\nStep 2: Next starts 1 April 2025 and runs to the new accounting date, 30 June 2026.\nWatch out: Cutting the period to 12 months would leave three months untaxed."
+ },
+ {
+  "id": "TAX-CM212-194",
+  "topic": "8. Basis Periods: Commencement, Change of Accounting Date and Cessation",
+  "question": "A business with a 31 December year-end ceases permanently on 31 October 2027. Its final basis period and the latest date for paying the tax are:",
+  "options": {
+   "A": "1 January–31 December 2027; tax by 30 June 2028",
+   "B": "1 January–31 October 2027; tax by 30 April 2028",
+   "C": "1 November 2026–31 October 2027; tax by 31 December 2027",
+   "D": "1 January–31 October 2027; tax by 31 March 2028"
+  },
+  "answer": "B",
+  "explanation": "1 January–31 October 2027; tax by 30 April 2028.\nFormula: Final basis period = day after the last basis period to the date of cessation; tax due within six months (s.24)\nStep 1: Last basis period ended 31 December 2026.\nStep 2: Final period: 1 January to 31 October 2027.\nStep 3: Six months after 31 October 2027 is 30 April 2028.\nWatch out: There is no overlap and no extra 12-month period on cessation."
+ },
+ {
+  "id": "TAX-CM212-195",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates of Tax",
+  "question": "A company (not small) has assessable profit ₦200,000,000, chargeable gain ₦20,000,000, loss brought forward ₦30,000,000 and capital allowances ₦40,000,000. Its total profits are:",
+  "options": {
+   "A": "₦130,000,000",
+   "B": "₦220,000,000",
+   "C": "₦150,000,000",
+   "D": "₦170,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦150,000,000.\nFormula: Total profits = total assessable profits − losses − capital allowances\nStep 1: Total assessable profits = 200,000,000 + 20,000,000 = ₦220,000,000.\nStep 2: 220,000,000 − 30,000,000 − 40,000,000 = ₦150,000,000.\nWatch out: Add the gain before deducting losses and allowances."
+ },
+ {
+  "id": "TAX-CM212-196",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates of Tax",
+  "question": "For the same company (total profits ₦150,000,000), the companies income tax is:",
+  "options": {
+   "A": "₦66,000,000",
+   "B": "₦37,500,000",
+   "C": "₦6,000,000",
+   "D": "₦45,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦45,000,000.\nFormula: CIT = 30% × total profits\nStep 1: 30% × 150,000,000 = ₦45,000,000.\nWatch out: ₦66,000,000 wrongly applies 30% to total assessable profits."
+ },
+ {
+  "id": "TAX-CM212-197",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates of Tax",
+  "question": "For the same company (assessable profit ₦200,000,000, gain ₦20,000,000, loss b/f ₦30,000,000, allowances ₦40,000,000), the development levy is:",
+  "options": {
+   "A": "₦8,800,000",
+   "B": "₦6,000,000",
+   "C": "₦8,000,000",
+   "D": "₦7,600,000"
+  },
+  "answer": "A",
+  "explanation": "₦8,800,000.\nFormula: Levy = 4% × total assessable profits (before losses and capital allowances)\nStep 1: Total assessable profits = ₦220,000,000.\nStep 2: 4% × 220,000,000 = ₦8,800,000.\nWatch out: Losses and capital allowances reduce CIT, not the levy."
+ },
+ {
+  "id": "TAX-CM212-198",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates of Tax",
+  "question": "A company has a trade loss of ₦50,000,000. Its assessable profits in the next two years are ₦20,000,000 and ₦40,000,000. The taxable profit in the second year after loss relief is:",
+  "options": {
+   "A": "₦40,000,000",
+   "B": "₦10,000,000",
+   "C": "₦0",
+   "D": "₦20,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦10,000,000.\nFormula: Loss relieved each year = lower of loss remaining and profit\nStep 1: Year 1: relieve ₦20,000,000; loss left ₦30,000,000.\nStep 2: Year 2: relieve ₦30,000,000; taxable = 40,000,000 − 30,000,000 = ₦10,000,000.\nWatch out: Relief is taken to the extent possible each year; a year cannot be skipped."
+ },
+ {
+  "id": "TAX-CM212-199",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates of Tax",
+  "question": "An individual pays annual rent of ₦1,800,000. Her rent relief is:",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦1,800,000",
+   "C": "₦360,000",
+   "D": "₦180,000"
+  },
+  "answer": "C",
+  "explanation": "₦360,000.\nFormula: Rent relief = lower of 20% × rent paid and ₦500,000\nStep 1: 20% × 1,800,000 = ₦360,000, which is below ₦500,000.\nWatch out: The ₦500,000 is a cap, not a fixed relief."
+ },
+ {
+  "id": "TAX-CM212-200",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates of Tax",
+  "question": "An individual pays annual rent of ₦4,000,000. Her rent relief is:",
+  "options": {
+   "A": "₦800,000",
+   "B": "₦400,000",
+   "C": "₦4,000,000",
+   "D": "₦500,000"
+  },
+  "answer": "D",
+  "explanation": "₦500,000.\nFormula: Rent relief = lower of 20% × rent paid and ₦500,000\nStep 1: 20% × 4,000,000 = ₦800,000.\nStep 2: Capped at ₦500,000.\nWatch out: The CRA was abolished; rent relief is the replacement."
+ },
+ {
+  "id": "TAX-CM212-201",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates of Tax",
+  "question": "An individual's chargeable income is ₦10,000,000. The income tax is:",
+  "options": {
+   "A": "₦1,590,000",
+   "B": "₦1,800,000",
+   "C": "₦1,260,000",
+   "D": "₦1,500,000"
+  },
+  "answer": "A",
+  "explanation": "₦1,590,000.\nFormula: Tax at the Fourth Schedule bands\nStep 1: First ₦800,000 at 0% = ₦0.\nStep 2: Next ₦2,200,000 at 15% = ₦330,000.\nStep 3: Remaining ₦7,000,000 at 18% = ₦1,260,000.\nStep 4: Total = ₦1,590,000.\nWatch out: 18% of the whole ₦10,000,000 (₦1,800,000) ignores the lower bands."
+ },
+ {
+  "id": "TAX-CM212-202",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates of Tax",
+  "question": "A company in scope of the minimum ETR has net income (audited PBT) of ₦10,000,000,000 and covered taxes of ₦1,200,000,000. The top-up tax under the certified Act is:",
+  "options": {
+   "A": "₦1,500,000,000",
+   "B": "₦300,000,000",
+   "C": "₦0",
+   "D": "₦180,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦300,000,000.\nFormula: ETR = covered taxes ÷ net income; top-up = 15% × net income − covered taxes\nStep 1: ETR = 1,200,000,000 ÷ 10,000,000,000 = 12% (below 15%).\nStep 2: Top-up = 1,500,000,000 − 1,200,000,000 = ₦300,000,000.\nWatch out: The 15% is a floor on the ETR, not a third CIT rate."
+ },
+ {
+  "id": "TAX-CM212-203",
+  "topic": "10. Withholding Tax (Deduction of Tax at Source)",
+  "question": "A company pays ₦4,000,000 rent to a resident company landlord with a TIN. The WHT under the 2024 Regulations is:",
+  "options": {
+   "A": "₦200,000",
+   "B": "₦80,000",
+   "C": "₦400,000",
+   "D": "₦800,000"
+  },
+  "answer": "C",
+  "explanation": "₦400,000.\nFormula: WHT = 10% × rent\nStep 1: 10% × 4,000,000 = ₦400,000.\nWatch out: Rent is passive income: the rate is not doubled for a missing TIN."
+ },
+ {
+  "id": "TAX-CM212-204",
+  "topic": "10. Withholding Tax (Deduction of Tax at Source)",
+  "question": "A company pays directors' fees of ₦2,000,000 to a resident director. The WHT under the 2024 Regulations is:",
+  "options": {
+   "A": "₦200,000",
+   "B": "₦100,000",
+   "C": "₦400,000",
+   "D": "₦300,000"
+  },
+  "answer": "D",
+  "explanation": "₦300,000.\nFormula: WHT = 15% × directors' fees (resident individual)\nStep 1: 15% × 2,000,000 = ₦300,000.\nWatch out: The older table's 10% rate for directors' fees is not the current law."
+ },
+ {
+  "id": "TAX-CM212-205",
+  "topic": "10. Withholding Tax (Deduction of Tax at Source)",
+  "question": "A state ministry pays a construction company ₦80,000,000 to build a road. The WHT under the 2024 Regulations is:",
+  "options": {
+   "A": "₦1,600,000",
+   "B": "₦4,000,000",
+   "C": "₦8,000,000",
+   "D": "₦800,000"
+  },
+  "answer": "A",
+  "explanation": "₦1,600,000.\nFormula: WHT = 2% × payment for construction of roads, bridges, buildings\nStep 1: 2% × 80,000,000 = ₦1,600,000.\nWatch out: Other construction and related activities attract 5%; roads, bridges and buildings 2%."
+ },
+ {
+  "id": "TAX-CM212-206",
+  "topic": "10. Withholding Tax (Deduction of Tax at Source)",
+  "question": "A company's CIT for the year is ₦8,000,000. It holds WHT credit notes of ₦1,500,000. The tax it still has to pay is:",
+  "options": {
+   "A": "₦9,500,000",
+   "B": "₦6,500,000",
+   "C": "₦8,000,000",
+   "D": "₦1,500,000"
+  },
+  "answer": "B",
+  "explanation": "₦6,500,000.\nFormula: Tax payable = tax assessed − WHT credits\nStep 1: 8,000,000 − 1,500,000 = ₦6,500,000.\nWatch out: Credit is available only for WHT the payer actually remitted with a schedule."
+ },
+ {
+  "id": "TAX-CM212-207",
+  "topic": "10. Withholding Tax (Deduction of Tax at Source)",
+  "question": "A company failed to deduct WHT of ₦2,500,000. The administrative penalty under NTAA s.105 is:",
+  "options": {
+   "A": "₦250,000",
+   "B": "₦2,500,000",
+   "C": "₦1,000,000",
+   "D": "₦625,000"
+  },
+  "answer": "C",
+  "explanation": "₦1,000,000.\nFormula: Penalty = 40% × amount not deducted\nStep 1: 40% × 2,500,000 = ₦1,000,000.\nWatch out: 10% a year plus interest is the penalty for failing to remit, not failing to deduct."
+ },
+ {
+  "id": "TAX-CM212-208",
+  "topic": "11. Capital Gains Tax (Chargeable Gains)",
+  "question": "Land bought for ₦25,000,000 is sold for ₦45,000,000. Legal and agency fees on the sale are ₦2,000,000. No capital allowances were claimed. The chargeable gain is:",
+  "options": {
+   "A": "₦20,000,000",
+   "B": "₦22,000,000",
+   "C": "₦16,000,000",
+   "D": "₦18,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦18,000,000.\nFormula: Gain = proceeds − incidental costs − cost\nStep 1: 45,000,000 − 2,000,000 − 25,000,000 = ₦18,000,000.\nWatch out: Incidental costs of disposal are deductible (s.40)."
+ },
+ {
+  "id": "TAX-CM212-209",
+  "topic": "11. Capital Gains Tax (Chargeable Gains)",
+  "question": "Equipment cost ₦8,000,000 (20% a year) and allowances were claimed for 2 years. It is sold for ₦6,000,000. The chargeable gain is:",
+  "options": {
+   "A": "₦1,200,000",
+   "B": "−₦2,000,000",
+   "C": "₦6,000,000",
+   "D": "₦4,800,000"
+  },
+  "answer": "A",
+  "explanation": "₦1,200,000.\nFormula: Gain = proceeds − residue (s.39(a))\nStep 1: Allowances = 2 × 1,600,000 = ₦3,200,000.\nStep 2: Residue = 8,000,000 − 3,200,000 = ₦4,800,000.\nStep 3: Gain = 6,000,000 − 4,800,000 = ₦1,200,000.\nWatch out: Using cost (₦8,000,000) would show a false loss."
+ },
+ {
+  "id": "TAX-CM212-210",
+  "topic": "11. Capital Gains Tax (Chargeable Gains)",
+  "question": "Land cost ₦30,000,000. Part is sold for ₦20,000,000; the part kept is worth ₦40,000,000. The cost of the part sold is:",
+  "options": {
+   "A": "₦15,000,000",
+   "B": "₦10,000,000",
+   "C": "₦20,000,000",
+   "D": "₦7,500,000"
+  },
+  "answer": "B",
+  "explanation": "₦10,000,000.\nFormula: Cost of part sold = cost × A ÷ (A + B)\nStep 1: A ÷ (A + B) = 20,000,000 ÷ 60,000,000 = 1/3.\nStep 2: 30,000,000 × 1/3 = ₦10,000,000.\nWatch out: B is the value of the part kept, not the original cost."
+ },
+ {
+  "id": "TAX-CM212-211",
+  "topic": "11. Capital Gains Tax (Chargeable Gains)",
+  "question": "Using the part disposal above (proceeds ₦20,000,000, cost of part sold ₦10,000,000) with disposal costs of ₦500,000, the chargeable gain is:",
+  "options": {
+   "A": "₦10,000,000",
+   "B": "₦10,500,000",
+   "C": "₦9,500,000",
+   "D": "₦19,500,000"
+  },
+  "answer": "C",
+  "explanation": "₦9,500,000.\nFormula: Gain = proceeds − incidental costs − apportioned cost\nStep 1: 20,000,000 − 500,000 − 10,000,000 = ₦9,500,000.\nWatch out: The remaining cost (₦20,000,000) stays with the part kept."
+ },
+ {
+  "id": "TAX-CM212-212",
+  "topic": "11. Capital Gains Tax (Chargeable Gains)",
+  "question": "An employee receives ₦72,000,000 compensation for loss of office. The chargeable amount is:",
+  "options": {
+   "A": "₦72,000,000",
+   "B": "₦62,000,000",
+   "C": "₦0",
+   "D": "₦22,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦22,000,000.\nFormula: Chargeable = compensation − ₦50,000,000\nStep 1: 72,000,000 − 50,000,000 = ₦22,000,000.\nWatch out: The exempt amount rose from ₦10,000,000 (old law) to ₦50,000,000."
+ },
+ {
+  "id": "TAX-CM212-213",
+  "topic": "11. Capital Gains Tax (Chargeable Gains)",
+  "question": "A company that is not small makes a chargeable gain of ₦10,000,000. The tax on the gain under the NTA is:",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦1,000,000",
+   "C": "₦400,000",
+   "D": "₦0"
+  },
+  "answer": "A",
+  "explanation": "₦3,000,000.\nFormula: Gain added to total profits and taxed at 30%\nStep 1: 30% × 10,000,000 = ₦3,000,000.\nWatch out: The old CGT rate was 10% (₦1,000,000); it no longer applies."
+ },
+ {
+  "id": "TAX-CM212-214",
+  "topic": "11. Capital Gains Tax (Chargeable Gains)",
+  "question": "In 12 consecutive months an individual sells Nigerian shares for ₦100,000,000 and makes a gain of ₦9,000,000. The gain is:",
+  "options": {
+   "A": "Chargeable in full at 25%",
+   "B": "Exempt: proceeds below ₦150,000,000 and gain not above ₦10,000,000",
+   "C": "Chargeable on the ₦9,000,000 at the PIT bands",
+   "D": "Exempt only if reinvested"
+  },
+  "answer": "B",
+  "explanation": "Exempt: both limits are met.\nFormula: Exempt if proceeds < ₦150,000,000 and gain ≤ ₦10,000,000 in 12 months\nStep 1: ₦100,000,000 < ₦150,000,000.\nStep 2: ₦9,000,000 ≤ ₦10,000,000.\nWatch out: Both conditions must hold; reinvestment is a separate relief."
+ }
+]

@@ -1,0 +1,317 @@
+[
+ {
+  "id": "LAG-FIN203-F001",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "2. Cost Concepts and Classifications",
+  "name": "Prime cost",
+  "formula": "Direct materials + direct labour + direct expenses"
+ },
+ {
+  "id": "LAG-FIN203-F002",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "2. Cost Concepts and Classifications",
+  "name": "Production cost",
+  "formula": "Prime cost + production overheads"
+ },
+ {
+  "id": "LAG-FIN203-F003",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "2. Cost Concepts and Classifications",
+  "name": "Total cost",
+  "formula": "Production cost + administration + selling and distribution overheads"
+ },
+ {
+  "id": "LAG-FIN203-F004",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "2. Cost Concepts and Classifications",
+  "name": "Closing stock (absorption costing)",
+  "formula": "Units in stock × production cost per unit"
+ },
+ {
+  "id": "LAG-FIN203-F005",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "4. Cost Behaviour",
+  "name": "Fixed cost per unit",
+  "formula": "Total fixed cost ÷ output"
+ },
+ {
+  "id": "LAG-FIN203-F006",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "4. Cost Behaviour",
+  "name": "Total variable cost",
+  "formula": "Variable cost per unit × output"
+ },
+ {
+  "id": "LAG-FIN203-F007",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "4. Cost Behaviour",
+  "name": "Total cost function",
+  "formula": "y = a + bx"
+ },
+ {
+  "id": "LAG-FIN203-F008",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "4. Cost Behaviour",
+  "name": "High-low: variable cost per unit",
+  "formula": "b = (cost at highest activity − cost at lowest activity) ÷ (highest − lowest activity)"
+ },
+ {
+  "id": "LAG-FIN203-F009",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "4. Cost Behaviour",
+  "name": "High-low: fixed cost",
+  "formula": "a = total cost at either level − b × activity at that level"
+ },
+ {
+  "id": "LAG-FIN203-F010",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "5. Budgeting and Budgetary Control",
+  "name": "Production budget",
+  "formula": "Budgeted sales + desired closing inventory − opening inventory"
+ },
+ {
+  "id": "LAG-FIN203-F011",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "5. Budgeting and Budgetary Control",
+  "name": "Cash budget",
+  "formula": "Closing balance = opening balance + receipts − payments (cash items only)"
+ },
+ {
+  "id": "LAG-FIN203-F012",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "5. Budgeting and Budgetary Control",
+  "name": "Flexed budget",
+  "formula": "Revenue and variable costs = actual units × budgeted rate; fixed costs unchanged"
+ },
+ {
+  "id": "LAG-FIN203-F013",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "5. Budgeting and Budgetary Control",
+  "name": "Budget variance",
+  "formula": "Actual − flexed budget (favourable if profit is higher)"
+ },
+ {
+  "id": "LAG-FIN203-F014",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "name": "Transfer price (cost plus)",
+  "formula": "Full cost × (1 + mark-up)"
+ },
+ {
+  "id": "LAG-FIN203-F015",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "name": "Return on investment",
+  "formula": "ROI = operating profit ÷ capital employed × 100%"
+ },
+ {
+  "id": "LAG-FIN203-F016",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "name": "ROI components",
+  "formula": "ROI = profit margin × asset turnover"
+ },
+ {
+  "id": "LAG-FIN203-F017",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "name": "Residual income",
+  "formula": "RI = operating profit − (capital employed × required return)"
+ },
+ {
+  "id": "LAG-FIN203-F018",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "name": "Payback (even inflows)",
+  "formula": "Initial outlay ÷ annual cash inflow"
+ },
+ {
+  "id": "LAG-FIN203-F019",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "name": "Payback (uneven inflows)",
+  "formula": "Years before recovery + unrecovered amount ÷ next year's inflow"
+ },
+ {
+  "id": "LAG-FIN203-F020",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "name": "Accounting rate of return",
+  "formula": "ARR = average annual profit ÷ average investment × 100%; average investment = (outlay + scrap) ÷ 2"
+ },
+ {
+  "id": "LAG-FIN203-F021",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "name": "Contribution",
+  "formula": "Sales − variable costs; per unit = price − variable cost per unit"
+ },
+ {
+  "id": "LAG-FIN203-F022",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "name": "Profit",
+  "formula": "Total contribution − fixed costs"
+ },
+ {
+  "id": "LAG-FIN203-F023",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "name": "C/S (P/V) ratio",
+  "formula": "Contribution ÷ sales = 1 − (variable cost ÷ sales)"
+ },
+ {
+  "id": "LAG-FIN203-F024",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "name": "Break-even point (units)",
+  "formula": "Fixed costs ÷ contribution per unit"
+ },
+ {
+  "id": "LAG-FIN203-F025",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "name": "Break-even point (₦)",
+  "formula": "Fixed costs ÷ C/S ratio"
+ },
+ {
+  "id": "LAG-FIN203-F026",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "name": "Margin of safety",
+  "formula": "Budgeted sales − BEP sales; MOS % = MOS ÷ budgeted sales × 100"
+ },
+ {
+  "id": "LAG-FIN203-F027",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "name": "Profit from MOS",
+  "formula": "MOS units × contribution per unit"
+ },
+ {
+  "id": "LAG-FIN203-F028",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "name": "Target profit (units)",
+  "formula": "(Fixed costs + target profit) ÷ contribution per unit"
+ },
+ {
+  "id": "LAG-FIN203-F029",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "name": "Target profit (₦)",
+  "formula": "(Fixed costs + target profit) ÷ C/S ratio"
+ },
+ {
+  "id": "LAG-FIN203-F030",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "name": "Degree of operating leverage",
+  "formula": "DOL = total contribution ÷ profit; % change in profit = DOL × % change in sales"
+ },
+ {
+  "id": "LAG-FIN203-F031",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "8. Cost-Benefit Analysis",
+  "name": "Present value",
+  "formula": "PV = future amount ÷ (1 + r)ⁿ; discount factor = 1 ÷ (1 + r)ⁿ"
+ },
+ {
+  "id": "LAG-FIN203-F032",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "8. Cost-Benefit Analysis",
+  "name": "Annuity factor",
+  "formula": "Sum of the discount factors (3.169 at 10% for 4 years)"
+ },
+ {
+  "id": "LAG-FIN203-F033",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "8. Cost-Benefit Analysis",
+  "name": "Net benefit",
+  "formula": "Total benefits − total costs (undiscounted)"
+ },
+ {
+  "id": "LAG-FIN203-F034",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "8. Cost-Benefit Analysis",
+  "name": "Net present value",
+  "formula": "NPV = PV of benefits − PV of costs"
+ },
+ {
+  "id": "LAG-FIN203-F035",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "8. Cost-Benefit Analysis",
+  "name": "Benefit-cost ratio",
+  "formula": "BCR = PV of benefits ÷ PV of costs"
+ },
+ {
+  "id": "LAG-FIN203-F036",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "name": "Material price variance",
+  "formula": "(SP − AP) × AQ"
+ },
+ {
+  "id": "LAG-FIN203-F037",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "name": "Material usage variance",
+  "formula": "(SQ − AQ) × SP"
+ },
+ {
+  "id": "LAG-FIN203-F038",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "name": "Total material cost variance",
+  "formula": "(SQ × SP) − (AQ × AP)"
+ },
+ {
+  "id": "LAG-FIN203-F039",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "name": "Labour rate variance",
+  "formula": "(SR − AR) × AH"
+ },
+ {
+  "id": "LAG-FIN203-F040",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "name": "Labour efficiency variance",
+  "formula": "(SH − AH) × SR"
+ },
+ {
+  "id": "LAG-FIN203-F041",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "name": "Total labour cost variance",
+  "formula": "(SH × SR) − (AH × AR)"
+ },
+ {
+  "id": "LAG-FIN203-F042",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "name": "Variable overhead expenditure",
+  "formula": "(AH × standard VOH rate) − actual VOH"
+ },
+ {
+  "id": "LAG-FIN203-F043",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "name": "Variable overhead efficiency",
+  "formula": "(SH − AH) × standard VOH rate"
+ },
+ {
+  "id": "LAG-FIN203-F044",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "name": "Fixed overhead expenditure",
+  "formula": "Budgeted fixed overhead − actual fixed overhead"
+ },
+ {
+  "id": "LAG-FIN203-F045",
+  "course": "LAG-FIN203 Financial Planning and Control",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "name": "Fixed overhead volume",
+  "formula": "(Actual output − budgeted output) × standard fixed overhead per unit"
+ }
+]

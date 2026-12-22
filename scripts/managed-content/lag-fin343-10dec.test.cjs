@@ -15,7 +15,9 @@ const layers = contentLayers(), banks = [...layers.plans, ...layers.copies, ...l
 const theory = t.theoryPlan(banks), firstDec = t.theory1DecPlan(banks, theory)
 const baseline = t.publishedWithTheory1Dec(t.publishedWithTheory(layers.after, theory), firstDec)
 const afterBatch8 = batch8.publishedWithReplacement(baseline, batch8.replacementPlan(layers, baseline))
-const before = batch9.publishedWithCorrection(afterBatch8, batch9.correctionPlan(layers, afterBatch8))
+// The calculations update of 20 Dec 2026 revises this course's bank again; this layer is read without it, as generate.cjs does.
+const before = require('./calc-20dec.cjs').withoutBanks(batch9.publishedWithCorrection(afterBatch8, batch9.correctionPlan(layers,
+  afterBatch8)), layers)
 const plan = batch10.updatePlan(layers, before)
 const after = batch10.publishedWithUpdate(before, plan)
 const MC = __dirname
@@ -32,9 +34,11 @@ test('her files are committed byte for byte and pinned, and the files they repla
   const updated = Object.keys(batch10.LESSONS).map(number => `T${number}.md`)
   assert.deepEqual(Object.keys(manifest['superseded-2026-12-10']), updated.map(file => `${CODE}/${file}`))
   for (const file of updated) {
-    const now = fs.readFileSync(path.join(MC, 'study-guides/source', CODE, file))
+    // The calculations update of 20 Dec 2026 replaced some of them again; its superseded folder keeps them as this layer left them.
+    const kept = path.join(MC, 'study-guides/superseded-2026-12-20', CODE, file), replaced = fs.existsSync(kept)
+    const now = fs.readFileSync(replaced ? kept : path.join(MC, 'study-guides/source', CODE, file))
     const pinned = fs.readFileSync(path.join(MC, 'study-guides/superseded-2026-12-10', CODE, file))
-    assert.equal(manifest.files[`${CODE}/${file}`], sha256(now))
+    assert.equal((replaced ? manifest['superseded-2026-12-20'] : manifest.files)[`${CODE}/${file}`], sha256(now))
     assert.equal(manifest['superseded-2026-12-10'][`${CODE}/${file}`], sha256(pinned))
     // Her update rewrites line 3 ("What you must know") and adds one lesson before the recap; every other line stays.
     const nowLines = now.toString('utf8').split('\n'), pinnedLines = pinned.toString('utf8').split('\n')

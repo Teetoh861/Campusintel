@@ -1,0 +1,691 @@
+[
+ {
+  "id": "LAG-FIN203-141",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "Direct materials ₦900,000, direct labour ₦600,000, direct expenses ₦100,000 and production overheads ₦400,000. Prime cost is:",
+  "options": {
+   "A": "₦1,600,000",
+   "B": "₦2,000,000",
+   "C": "₦1,500,000",
+   "D": "₦1,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦1,600,000.\nFormula: Prime cost = DM + DL + DE\nStep 1: 900,000 + 600,000 + 100,000 = 1,600,000.\nWatch out: Production overheads are not part of prime cost."
+ },
+ {
+  "id": "LAG-FIN203-142",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "Prime cost is ₦1,600,000, production overheads ₦400,000, administration ₦250,000 and selling costs ₦150,000. Production cost is:",
+  "options": {
+   "A": "₦2,400,000",
+   "B": "₦2,000,000",
+   "C": "₦1,600,000",
+   "D": "₦2,250,000"
+  },
+  "answer": "B",
+  "explanation": "₦2,000,000.\nFormula: Production cost = prime cost + production overheads\nStep 1: 1,600,000 + 400,000 = 2,000,000.\nWatch out: Administration and selling costs are not production costs."
+ },
+ {
+  "id": "LAG-FIN203-143",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "With production cost ₦2,000,000, administration ₦250,000 and selling and distribution ₦150,000, total cost is:",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦2,250,000",
+   "C": "₦2,400,000",
+   "D": "₦2,150,000"
+  },
+  "answer": "C",
+  "explanation": "₦2,400,000.\nFormula: Total cost = production cost + administration + selling and distribution\nStep 1: 2,000,000 + 250,000 + 150,000 = 2,400,000.\nWatch out: Add all non-production overheads."
+ },
+ {
+  "id": "LAG-FIN203-144",
+  "topic": "2. Cost Concepts and Classifications",
+  "question": "A firm made 2,000 units at a production cost of ₦5,000,000 and incurred ₦800,000 of administration and selling costs. It sold 1,500 units. Under absorption costing, closing stock is valued at:",
+  "options": {
+   "A": "₦1,450,000",
+   "B": "₦5,000,000",
+   "C": "₦3,750,000",
+   "D": "₦1,250,000"
+  },
+  "answer": "D",
+  "explanation": "₦1,250,000.\nFormula: Closing stock = units in stock × production cost per unit\nStep 1: Production cost per unit = 5,000,000 ÷ 2,000 = ₦2,500.\nStep 2: Closing stock = 500 × 2,500 = 1,250,000.\nWatch out: Non-production costs are never put into stock."
+ },
+ {
+  "id": "LAG-FIN203-145",
+  "topic": "4. Cost Behaviour",
+  "question": "Rent is ₦900,000 a month. At an output of 3,000 units, rent per unit is:",
+  "options": {
+   "A": "₦300",
+   "B": "₦900,000",
+   "C": "₦3,000",
+   "D": "₦270"
+  },
+  "answer": "A",
+  "explanation": "₦300.\nFormula: Fixed cost per unit = total fixed cost ÷ output\nStep 1: 900,000 ÷ 3,000 = 300.\nWatch out: Total fixed cost stays the same; the per-unit figure falls as output rises."
+ },
+ {
+  "id": "LAG-FIN203-146",
+  "topic": "4. Cost Behaviour",
+  "question": "Material costs ₦250 per unit. If output rises from 4,000 to 6,000 units, total material cost:",
+  "options": {
+   "A": "Stays at ₦1,000,000",
+   "B": "Rises from ₦1,000,000 to ₦1,500,000",
+   "C": "Falls to ₦166.67 per unit",
+   "D": "Rises from ₦250 to ₦375 per unit"
+  },
+  "answer": "B",
+  "explanation": "Rises from ₦1,000,000 to ₦1,500,000.\nFormula: Total variable cost = variable cost per unit × output\nStep 1: 250 × 4,000 = 1,000,000.\nStep 2: 250 × 6,000 = 1,500,000.\nWatch out: Variable cost per unit stays constant; the total changes."
+ },
+ {
+  "id": "LAG-FIN203-147",
+  "topic": "4. Cost Behaviour",
+  "question": "A cost is ₦80,000 a month plus ₦15 per unit. At 4,000 units the total cost is:",
+  "options": {
+   "A": "₦80,000",
+   "B": "₦60,000",
+   "C": "₦140,000",
+   "D": "₦95,000"
+  },
+  "answer": "C",
+  "explanation": "₦140,000.\nFormula: y = a + bx\nStep 1: 80,000 + 15 × 4,000 = 80,000 + 60,000 = 140,000.\nWatch out: Include both the fixed and the variable elements."
+ },
+ {
+  "id": "LAG-FIN203-148",
+  "topic": "4. Cost Behaviour",
+  "question": "Each supervisor costs ₦300,000 a month and can oversee up to 1,500 units. At 4,000 units the supervision cost is:",
+  "options": {
+   "A": "₦600,000",
+   "B": "₦800,000",
+   "C": "₦1,200,000",
+   "D": "₦900,000"
+  },
+  "answer": "D",
+  "explanation": "₦900,000.\nFormula: Stepped cost = supervisors needed × cost each\nStep 1: 4,000 ÷ 1,500 = 2.67, so 3 supervisors are needed.\nStep 2: 3 × 300,000 = 900,000.\nWatch out: Round up: a part supervisor cannot be hired."
+ },
+ {
+  "id": "LAG-FIN203-149",
+  "topic": "4. Cost Behaviour",
+  "question": "Costs were ₦1,250,000 at 5,000 units (lowest activity) and ₦1,850,000 at 8,000 units (highest activity). By the high-low method, the variable cost per unit is:",
+  "options": {
+   "A": "₦200",
+   "B": "₦250",
+   "C": "₦231.25",
+   "D": "₦600,000"
+  },
+  "answer": "A",
+  "explanation": "₦200 per unit.\nFormula: b = Δcost ÷ Δactivity\nStep 1: (1,850,000 − 1,250,000) ÷ (8,000 − 5,000) = 600,000 ÷ 3,000 = 200.\nWatch out: ₦250 is the average cost at 5,000 units, not the variable cost."
+ },
+ {
+  "id": "LAG-FIN203-150",
+  "topic": "4. Cost Behaviour",
+  "question": "Costs were ₦1,250,000 at 5,000 units and ₦1,850,000 at 8,000 units, giving a variable cost of ₦200 per unit by the high-low method. The fixed cost is:",
+  "options": {
+   "A": "₦1,850,000",
+   "B": "₦250,000",
+   "C": "₦1,600,000",
+   "D": "₦450,000"
+  },
+  "answer": "B",
+  "explanation": "₦250,000.\nFormula: a = total cost − bx\nStep 1: 1,850,000 − (200 × 8,000) = 1,850,000 − 1,600,000 = 250,000.\nWatch out: Check at the low point: 1,250,000 − 1,000,000 = 250,000."
+ },
+ {
+  "id": "LAG-FIN203-151",
+  "topic": "4. Cost Behaviour",
+  "question": "The cost equation is y = 250,000 + 200x. The estimated cost at 6,500 units is:",
+  "options": {
+   "A": "₦1,300,000",
+   "B": "₦1,625,000",
+   "C": "₦1,550,000",
+   "D": "₦1,050,000"
+  },
+  "answer": "C",
+  "explanation": "₦1,550,000.\nFormula: y = a + bx\nStep 1: 250,000 + 200 × 6,500 = 250,000 + 1,300,000 = 1,550,000.\nWatch out: Add the fixed cost to the variable cost."
+ },
+ {
+  "id": "LAG-FIN203-152",
+  "topic": "4. Cost Behaviour",
+  "question": "Data: Jan 2,000 units ₦500,000; Feb 5,000 units ₦860,000; Mar 3,500 units ₦900,000; Apr 1,000 units ₦320,000. The high-low variable cost per unit is:",
+  "options": {
+   "A": "₦145",
+   "B": "₦193.33",
+   "C": "₦180",
+   "D": "₦135"
+  },
+  "answer": "D",
+  "explanation": "₦135 per unit.\nFormula: Use highest and lowest ACTIVITY\nStep 1: Highest activity: Feb 5,000 units, ₦860,000; lowest: Apr 1,000 units, ₦320,000.\nStep 2: (860,000 − 320,000) ÷ (5,000 − 1,000) = 540,000 ÷ 4,000 = 135.\nWatch out: March has the highest cost but not the highest activity; ignore it."
+ },
+ {
+  "id": "LAG-FIN203-153",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Budgeted sales are 12,000 units, desired closing inventory 2,000 units and opening inventory 1,500 units. The production budget is:",
+  "options": {
+   "A": "12,500 units",
+   "B": "15,500 units",
+   "C": "11,500 units",
+   "D": "12,000 units"
+  },
+  "answer": "A",
+  "explanation": "12,500 units.\nFormula: Production = sales + closing inventory − opening inventory\nStep 1: 12,000 + 2,000 − 1,500 = 12,500.\nWatch out: Add closing stock; subtract opening stock."
+ },
+ {
+  "id": "LAG-FIN203-154",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Sales are Jan ₦4,000,000 and Feb ₦5,000,000. 30% are cash sales; credit sales are collected the following month. Cash received in February is:",
+  "options": {
+   "A": "₦5,000,000",
+   "B": "₦4,300,000",
+   "C": "₦3,500,000",
+   "D": "₦4,500,000"
+  },
+  "answer": "B",
+  "explanation": "₦4,300,000.\nFormula: Receipts = cash sales this month + credit sales of last month\nStep 1: Cash sales: 30% × 5,000,000 = 1,500,000.\nStep 2: Credit from January: 70% × 4,000,000 = 2,800,000.\nStep 3: Total 4,300,000.\nWatch out: February's credit sales are collected in March."
+ },
+ {
+  "id": "LAG-FIN203-155",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Overheads are ₦750,000 a month including ₦150,000 depreciation. The cash payment for overheads in the cash budget is:",
+  "options": {
+   "A": "₦750,000",
+   "B": "₦900,000",
+   "C": "₦600,000",
+   "D": "₦150,000"
+  },
+  "answer": "C",
+  "explanation": "₦600,000.\nFormula: Cash budget includes cash items only\nStep 1: 750,000 − 150,000 = 600,000.\nWatch out: Depreciation never appears in a cash budget."
+ },
+ {
+  "id": "LAG-FIN203-156",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Opening cash is ₦500,000, receipts ₦3,200,000 and payments ₦4,100,000. The closing balance is:",
+  "options": {
+   "A": "₦400,000",
+   "B": "₦1,400,000",
+   "C": "−₦900,000",
+   "D": "−₦400,000"
+  },
+  "answer": "D",
+  "explanation": "−₦400,000 (an overdraft is needed).\nFormula: Closing = opening + receipts − payments\nStep 1: 500,000 + 3,200,000 − 4,100,000 = −400,000.\nWatch out: Include the opening balance."
+ },
+ {
+  "id": "LAG-FIN203-157",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Budget: 8,000 units at ₦1,500; variable cost ₦900 per unit; fixed costs ₦3,000,000. Actual output was 9,000 units. The flexed budget profit is:",
+  "options": {
+   "A": "₦2,400,000",
+   "B": "₦1,800,000",
+   "C": "₦3,000,000",
+   "D": "₦4,500,000"
+  },
+  "answer": "A",
+  "explanation": "₦2,400,000.\nFormula: Flexed profit = actual units × contribution per unit − fixed costs\nStep 1: Contribution per unit = 1,500 − 900 = 600.\nStep 2: 9,000 × 600 − 3,000,000 = 5,400,000 − 3,000,000 = 2,400,000.\nWatch out: ₦1,800,000 is the fixed-budget profit at 8,000 units."
+ },
+ {
+  "id": "LAG-FIN203-158",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Flexed budget materials for actual output are ₦5,400,000 and actual materials cost ₦5,650,000. The material variance is:",
+  "options": {
+   "A": "₦250,000 F",
+   "B": "₦250,000 A",
+   "C": "₦5,650,000 A",
+   "D": "₦0"
+  },
+  "answer": "B",
+  "explanation": "₦250,000 adverse.\nFormula: Variance = flexed budget − actual (for costs)\nStep 1: 5,400,000 − 5,650,000 = −250,000: adverse.\nWatch out: Spending more than the flexed budget is adverse."
+ },
+ {
+  "id": "LAG-FIN203-159",
+  "topic": "5. Budgeting and Budgetary Control",
+  "question": "Fixed-budget profit was ₦1,800,000 and flexed-budget profit ₦2,400,000. The volume effect is:",
+  "options": {
+   "A": "₦600,000 A",
+   "B": "₦2,400,000 F",
+   "C": "₦600,000 F",
+   "D": "₦4,200,000 F"
+  },
+  "answer": "C",
+  "explanation": "₦600,000 favourable.\nFormula: Volume effect = flexed profit − fixed-budget profit\nStep 1: 2,400,000 − 1,800,000 = 600,000 F.\nWatch out: Selling more units than budgeted raises profit."
+ },
+ {
+  "id": "LAG-FIN203-160",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A division has operating profit ₦12,000,000 and capital employed ₦80,000,000. Its ROI is:",
+  "options": {
+   "A": "6.67%",
+   "B": "12%",
+   "C": "20%",
+   "D": "15%"
+  },
+  "answer": "D",
+  "explanation": "15%.\nFormula: ROI = profit ÷ capital employed\nStep 1: 12,000,000 ÷ 80,000,000 = 0.15.\nWatch out: Divide profit by capital, not the reverse."
+ },
+ {
+  "id": "LAG-FIN203-161",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "Profit margin is 8% and asset turnover is 2.5 times. ROI is:",
+  "options": {
+   "A": "20%",
+   "B": "10.5%",
+   "C": "3.2%",
+   "D": "31.25%"
+  },
+  "answer": "A",
+  "explanation": "20%.\nFormula: ROI = profit margin × asset turnover\nStep 1: 8% × 2.5 = 20%.\nWatch out: Multiply, do not add."
+ },
+ {
+  "id": "LAG-FIN203-162",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "Operating profit is ₦12,000,000, capital employed ₦80,000,000 and the required return 12%. Residual income is:",
+  "options": {
+   "A": "₦9,600,000",
+   "B": "₦2,400,000",
+   "C": "₦1,440,000",
+   "D": "₦12,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦2,400,000.\nFormula: RI = profit − (capital × required return)\nStep 1: Capital charge = 12% × 80,000,000 = 9,600,000.\nStep 2: RI = 12,000,000 − 9,600,000 = 2,400,000.\nWatch out: ₦9,600,000 is the imputed interest, not RI."
+ },
+ {
+  "id": "LAG-FIN203-163",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A division with ROI 22% can invest ₦20,000,000 to earn ₦3,600,000 (18%). The firm requires 14%. A manager judged only on ROI will probably:",
+  "options": {
+   "A": "Accept it, because 18% > 14%",
+   "B": "Accept it, because ROI rises",
+   "C": "Reject it, because divisional ROI falls",
+   "D": "Be indifferent"
+  },
+  "answer": "C",
+  "explanation": "Reject it, because divisional ROI falls.\nFormula: Goal incongruence under ROI\nStep 1: 18% is below the division's 22%, so its ROI falls.\nStep 2: But RI = 3,600,000 − 14% × 20,000,000 = +800,000, so the firm gains.\nWatch out: RI would lead the manager to accept it."
+ },
+ {
+  "id": "LAG-FIN203-164",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "Division X's full cost is ₦6,000 per unit. It transfers units at full cost plus 25%. The transfer price is:",
+  "options": {
+   "A": "₦6,250",
+   "B": "₦1,500",
+   "C": "₦6,025",
+   "D": "₦7,500"
+  },
+  "answer": "D",
+  "explanation": "₦7,500.\nFormula: Transfer price = full cost × (1 + mark-up)\nStep 1: 6,000 × 1.25 = 7,500.\nWatch out: Apply the mark-up percentage to cost."
+ },
+ {
+  "id": "LAG-FIN203-165",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A project costs ₦15,000,000 and returns ₦2,500,000 a year. The payback period is:",
+  "options": {
+   "A": "6 years",
+   "B": "0.17 years",
+   "C": "5 years",
+   "D": "37.5 years"
+  },
+  "answer": "A",
+  "explanation": "6 years.\nFormula: Payback = outlay ÷ annual inflow\nStep 1: 15,000,000 ÷ 2,500,000 = 6.\nWatch out: Divide the outlay by the annual inflow."
+ },
+ {
+  "id": "LAG-FIN203-166",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A project costs ₦8,000,000 and returns ₦3,000,000, ₦2,000,000, ₦2,500,000 and ₦4,000,000 in years 1–4. Payback is:",
+  "options": {
+   "A": "3.00 years",
+   "B": "3.13 years",
+   "C": "2.67 years",
+   "D": "3.50 years"
+  },
+  "answer": "B",
+  "explanation": "3.13 years.\nFormula: Payback = years before recovery + unrecovered ÷ next inflow\nStep 1: Cumulative: 3,000,000; 5,000,000; 7,500,000 after year 3.\nStep 2: Unrecovered 500,000; 500,000 ÷ 4,000,000 = 0.125.\nStep 3: Payback = 3.125 ≈ 3.13 years.\nWatch out: Use the inflow of the year in which recovery happens."
+ },
+ {
+  "id": "LAG-FIN203-167",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A project costs ₦6,000,000, has no scrap value and earns average annual profit of ₦900,000. ARR on average investment is:",
+  "options": {
+   "A": "15%",
+   "B": "10%",
+   "C": "30%",
+   "D": "6.67%"
+  },
+  "answer": "C",
+  "explanation": "30%.\nFormula: ARR = average profit ÷ average investment\nStep 1: Average investment = (6,000,000 + 0) ÷ 2 = 3,000,000.\nStep 2: 900,000 ÷ 3,000,000 = 0.30.\nWatch out: 15% uses the initial investment."
+ },
+ {
+  "id": "LAG-FIN203-168",
+  "topic": "6. Introduction to Performance Evaluation Systems",
+  "question": "A project costs ₦10,000,000 with scrap value ₦2,000,000. The average investment for ARR is:",
+  "options": {
+   "A": "₦5,000,000",
+   "B": "₦4,000,000",
+   "C": "₦12,000,000",
+   "D": "₦6,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦6,000,000.\nFormula: Average investment = (outlay + scrap) ÷ 2\nStep 1: (10,000,000 + 2,000,000) ÷ 2 = 6,000,000.\nWatch out: Add, not subtract, the scrap value."
+ },
+ {
+  "id": "LAG-FIN203-169",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A product sells for ₦800 with variable cost ₦500 per unit. The C/S ratio is:",
+  "options": {
+   "A": "37.5%",
+   "B": "62.5%",
+   "C": "60%",
+   "D": "300%"
+  },
+  "answer": "A",
+  "explanation": "37.5%.\nFormula: C/S = contribution ÷ selling price\nStep 1: Contribution = 800 − 500 = 300.\nStep 2: 300 ÷ 800 = 0.375.\nWatch out: 62.5% is the variable cost ratio."
+ },
+ {
+  "id": "LAG-FIN203-170",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "Selling price ₦800, variable cost ₦500, fixed costs ₦4,500,000. The break-even point in units is:",
+  "options": {
+   "A": "9,000 units",
+   "B": "15,000 units",
+   "C": "5,625 units",
+   "D": "3,462 units"
+  },
+  "answer": "B",
+  "explanation": "15,000 units.\nFormula: BEP = fixed costs ÷ contribution per unit\nStep 1: 4,500,000 ÷ 300 = 15,000.\nWatch out: Divide by contribution, not by price or variable cost."
+ },
+ {
+  "id": "LAG-FIN203-171",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "Fixed costs are ₦4,500,000 and the C/S ratio is 37.5%. Break-even sales value is:",
+  "options": {
+   "A": "₦1,687,500",
+   "B": "₦7,200,000",
+   "C": "₦12,000,000",
+   "D": "₦4,500,000"
+  },
+  "answer": "C",
+  "explanation": "₦12,000,000.\nFormula: BEP ₦ = fixed costs ÷ C/S ratio\nStep 1: 4,500,000 ÷ 0.375 = 12,000,000.\nWatch out: Divide by the C/S ratio; do not multiply."
+ },
+ {
+  "id": "LAG-FIN203-172",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "BEP is 15,000 units and budgeted sales are 20,000 units. The margin of safety as a percentage of budgeted sales is:",
+  "options": {
+   "A": "33.33%",
+   "B": "75%",
+   "C": "5%",
+   "D": "25%"
+  },
+  "answer": "D",
+  "explanation": "25%.\nFormula: MOS % = (budgeted − BEP) ÷ budgeted × 100\nStep 1: (20,000 − 15,000) ÷ 20,000 = 0.25.\nWatch out: 33.33% wrongly divides by the BEP."
+ },
+ {
+  "id": "LAG-FIN203-173",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "Contribution is ₦300 per unit, fixed costs ₦4,500,000 and the target profit ₦1,500,000. Units needed are:",
+  "options": {
+   "A": "20,000 units",
+   "B": "15,000 units",
+   "C": "5,000 units",
+   "D": "25,000 units"
+  },
+  "answer": "A",
+  "explanation": "20,000 units.\nFormula: Units = (fixed costs + target profit) ÷ contribution per unit\nStep 1: (4,500,000 + 1,500,000) ÷ 300 = 6,000,000 ÷ 300 = 20,000.\nWatch out: Add the target profit to fixed costs."
+ },
+ {
+  "id": "LAG-FIN203-174",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "Total contribution is ₦6,000,000 and profit ₦1,500,000. The degree of operating leverage is:",
+  "options": {
+   "A": "0.25",
+   "B": "4",
+   "C": "2.5",
+   "D": "7.5"
+  },
+  "answer": "B",
+  "explanation": "4.\nFormula: DOL = total contribution ÷ profit\nStep 1: 6,000,000 ÷ 1,500,000 = 4.\nWatch out: Divide contribution by profit."
+ },
+ {
+  "id": "LAG-FIN203-175",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "A firm's DOL is 4. If sales rise by 5%, profit is expected to rise by:",
+  "options": {
+   "A": "5%",
+   "B": "1.25%",
+   "C": "20%",
+   "D": "9%"
+  },
+  "answer": "C",
+  "explanation": "20%.\nFormula: % change in profit = DOL × % change in sales\nStep 1: 4 × 5% = 20%.\nWatch out: Operating leverage magnifies the change in sales."
+ },
+ {
+  "id": "LAG-FIN203-176",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "Sales ₦40,000,000, variable costs ₦24,000,000, fixed costs ₦10,000,000. Profit is:",
+  "options": {
+   "A": "₦16,000,000",
+   "B": "₦30,000,000",
+   "C": "₦14,000,000",
+   "D": "₦6,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦6,000,000.\nFormula: Profit = (sales − variable costs) − fixed costs\nStep 1: Contribution = 16,000,000; profit = 16,000,000 − 10,000,000 = 6,000,000.\nWatch out: ₦16,000,000 is contribution, not profit."
+ },
+ {
+  "id": "LAG-FIN203-177",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "Price ₦800, variable cost ₦500, fixed costs ₦4,500,000. If variable cost rises to ₦550, the BEP becomes:",
+  "options": {
+   "A": "18,000 units",
+   "B": "15,000 units",
+   "C": "12,857 units",
+   "D": "16,364 units"
+  },
+  "answer": "A",
+  "explanation": "18,000 units.\nFormula: BEP = fixed costs ÷ (price − variable cost)\nStep 1: New contribution = 800 − 550 = 250.\nStep 2: 4,500,000 ÷ 250 = 18,000.\nWatch out: A higher variable cost lowers contribution and raises the BEP."
+ },
+ {
+  "id": "LAG-FIN203-178",
+  "topic": "7. Cost-Volume-Profit (CVP) Analysis and Break-Even Point",
+  "question": "Which of these does NOT change a firm's break-even point?",
+  "options": {
+   "A": "A rise in fixed costs",
+   "B": "An increase in the number of units sold",
+   "C": "A fall in selling price",
+   "D": "A rise in variable cost per unit"
+  },
+  "answer": "B",
+  "explanation": "An increase in units sold.\nFormula: BEP = fixed costs ÷ (price − variable cost per unit)\nStep 1: Volume is not in the formula; it changes only the margin of safety and profit.\nWatch out: Selling more moves the firm further above the BEP."
+ },
+ {
+  "id": "LAG-FIN203-179",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "The present value of ₦2,000,000 receivable in 3 years at 10% (factor 0.751) is:",
+  "options": {
+   "A": "₦2,662,000",
+   "B": "₦2,000,000",
+   "C": "₦1,502,000",
+   "D": "₦1,652,000"
+  },
+  "answer": "C",
+  "explanation": "₦1,502,000.\nFormula: PV = amount × discount factor\nStep 1: 2,000,000 × 0.751 = 1,502,000.\nWatch out: Discount, do not compound."
+ },
+ {
+  "id": "LAG-FIN203-180",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "Benefits of ₦1,500,000 a year for 4 years at 10% (annuity factor 3.169) have a present value of:",
+  "options": {
+   "A": "₦6,000,000",
+   "B": "₦4,096,500",
+   "C": "₦5,228,850",
+   "D": "₦4,753,500"
+  },
+  "answer": "D",
+  "explanation": "₦4,753,500.\nFormula: PV = annual amount × annuity factor\nStep 1: 1,500,000 × 3.169 = 4,753,500.\nWatch out: ₦6,000,000 ignores timing."
+ },
+ {
+  "id": "LAG-FIN203-181",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "PV of benefits is ₦4,753,500 and PV of costs ₦4,000,000. The NPV is:",
+  "options": {
+   "A": "₦753,500",
+   "B": "₦8,753,500",
+   "C": "−₦753,500",
+   "D": "₦1,188,375"
+  },
+  "answer": "A",
+  "explanation": "₦753,500.\nFormula: NPV = PV benefits − PV costs\nStep 1: 4,753,500 − 4,000,000 = 753,500.\nWatch out: Subtract costs from benefits."
+ },
+ {
+  "id": "LAG-FIN203-182",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "PV of benefits is ₦4,753,500 and PV of costs ₦4,000,000. The benefit-cost ratio is:",
+  "options": {
+   "A": "0.84",
+   "B": "1.19",
+   "C": "0.19",
+   "D": "1.00"
+  },
+  "answer": "B",
+  "explanation": "1.19: accept, since BCR > 1.\nFormula: BCR = PV benefits ÷ PV costs\nStep 1: 4,753,500 ÷ 4,000,000 = 1.188 ≈ 1.19.\nWatch out: 0.84 is the reciprocal."
+ },
+ {
+  "id": "LAG-FIN203-183",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "A project costs ₦7,000,000 now and saves ₦2,500,000 a year for 4 years (annuity factor at 10% = 3.169). The NPV is:",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦7,922,500",
+   "C": "₦922,500",
+   "D": "−₦922,500"
+  },
+  "answer": "C",
+  "explanation": "₦922,500.\nFormula: NPV = annual saving × annuity factor − initial cost\nStep 1: 2,500,000 × 3.169 = 7,922,500.\nStep 2: 7,922,500 − 7,000,000 = 922,500.\nWatch out: ₦3,000,000 is the undiscounted net benefit."
+ },
+ {
+  "id": "LAG-FIN203-184",
+  "topic": "8. Cost-Benefit Analysis",
+  "question": "A firm has already paid ₦400,000 for a feasibility study and will give up rent of ₦1,200,000 a year by using its own building. In the cost-benefit analysis it should:",
+  "options": {
+   "A": "Include both amounts",
+   "B": "Exclude both amounts",
+   "C": "Include the ₦400,000 and exclude the lost rent",
+   "D": "Include the ₦1,200,000 lost rent and exclude the ₦400,000"
+  },
+  "answer": "D",
+  "explanation": "Include the lost rent (opportunity cost); exclude the study (sunk cost).\nFormula: Relevant costs are future and incremental\nStep 1: The lost rent arises because of the decision.\nStep 2: The study is spent whatever is decided.\nWatch out: Sunk costs are never relevant."
+ },
+ {
+  "id": "LAG-FIN203-185",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Standard price ₦300 per kg; 6,000 kg bought and used at ₦320 per kg. The material price variance is:",
+  "options": {
+   "A": "₦120,000 A",
+   "B": "₦120,000 F",
+   "C": "₦1,920,000 A",
+   "D": "₦20 A"
+  },
+  "answer": "A",
+  "explanation": "₦120,000 adverse.\nFormula: Price variance = (SP − AP) × AQ\nStep 1: (300 − 320) × 6,000 = −120,000: adverse.\nWatch out: Use the actual quantity for the price variance."
+ },
+ {
+  "id": "LAG-FIN203-186",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Standard usage is 5 kg per unit at ₦300 per kg. 1,100 units were made using 5,800 kg. The material usage variance is:",
+  "options": {
+   "A": "₦90,000 F",
+   "B": "₦90,000 A",
+   "C": "₦1,500,000 A",
+   "D": "₦300 A"
+  },
+  "answer": "B",
+  "explanation": "₦90,000 adverse.\nFormula: Usage variance = (SQ − AQ) × SP\nStep 1: SQ = 1,100 × 5 = 5,500 kg.\nStep 2: (5,500 − 5,800) × 300 = −90,000: adverse.\nWatch out: Use the standard quantity for ACTUAL output (1,100 units)."
+ },
+ {
+  "id": "LAG-FIN203-187",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Standard rate ₦1,200 per hour; 4,500 hours worked and paid at ₦1,150 per hour. The labour rate variance is:",
+  "options": {
+   "A": "₦225,000 A",
+   "B": "₦5,175,000 F",
+   "C": "₦225,000 F",
+   "D": "₦50 F"
+  },
+  "answer": "C",
+  "explanation": "₦225,000 favourable.\nFormula: Rate variance = (SR − AR) × AH\nStep 1: (1,200 − 1,150) × 4,500 = 225,000: favourable.\nWatch out: Paying less than standard is favourable."
+ },
+ {
+  "id": "LAG-FIN203-188",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Standard is 3 hours per unit at ₦1,200 per hour. 1,400 units took 4,500 hours. The labour efficiency variance is:",
+  "options": {
+   "A": "₦360,000 F",
+   "B": "₦300 A",
+   "C": "₦5,040,000 A",
+   "D": "₦360,000 A"
+  },
+  "answer": "D",
+  "explanation": "₦360,000 adverse.\nFormula: Efficiency variance = (SH − AH) × SR\nStep 1: SH = 1,400 × 3 = 4,200 hours.\nStep 2: (4,200 − 4,500) × 1,200 = −360,000: adverse.\nWatch out: Use the standard rate, not the actual rate."
+ },
+ {
+  "id": "LAG-FIN203-189",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Material price variance is ₦120,000 A and usage variance ₦90,000 A. The total material cost variance is:",
+  "options": {
+   "A": "₦210,000 A",
+   "B": "₦30,000 A",
+   "C": "₦210,000 F",
+   "D": "₦30,000 F"
+  },
+  "answer": "A",
+  "explanation": "₦210,000 adverse.\nFormula: Total = price + usage\nStep 1: Two adverse variances add: 120,000 + 90,000 = 210,000 A.\nWatch out: Only net a favourable against an adverse."
+ },
+ {
+  "id": "LAG-FIN203-190",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Budgeted fixed overhead is ₦6,000,000 and actual fixed overhead ₦6,350,000. The fixed overhead expenditure variance is:",
+  "options": {
+   "A": "₦350,000 F",
+   "B": "₦350,000 A",
+   "C": "₦6,350,000 A",
+   "D": "₦12,350,000 A"
+  },
+  "answer": "B",
+  "explanation": "₦350,000 adverse.\nFormula: FOH expenditure = budget − actual\nStep 1: 6,000,000 − 6,350,000 = −350,000.\nWatch out: Spending above budget is adverse."
+ },
+ {
+  "id": "LAG-FIN203-191",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Budgeted output 3,000 units; actual 3,200 units; standard fixed overhead ₦2,000 per unit. The fixed overhead volume variance is:",
+  "options": {
+   "A": "₦400,000 A",
+   "B": "₦6,400,000 F",
+   "C": "₦400,000 F",
+   "D": "₦200 F"
+  },
+  "answer": "C",
+  "explanation": "₦400,000 favourable.\nFormula: Volume = (actual − budgeted output) × standard FOH per unit\nStep 1: (3,200 − 3,000) × 2,000 = 400,000 F.\nWatch out: Producing more than budget absorbs more fixed overhead: favourable."
+ },
+ {
+  "id": "LAG-FIN203-192",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Standard VOH rate ₦500 per hour; 4,500 hours worked; actual variable overhead ₦2,160,000. The VOH expenditure variance is:",
+  "options": {
+   "A": "₦90,000 A",
+   "B": "₦2,250,000 F",
+   "C": "₦20 F",
+   "D": "₦90,000 F"
+  },
+  "answer": "D",
+  "explanation": "₦90,000 favourable.\nFormula: VOH expenditure = (AH × standard rate) − actual\nStep 1: 4,500 × 500 = 2,250,000.\nStep 2: 2,250,000 − 2,160,000 = 90,000 F.\nWatch out: Compare with the allowance for hours actually worked."
+ },
+ {
+  "id": "LAG-FIN203-193",
+  "topic": "9. Standard Costing and Variance Analysis (Basic)",
+  "question": "Standard cost per unit is ₦9,000 and actual output 2,000 units; actual total cost was ₦18,450,000. The total cost variance is:",
+  "options": {
+   "A": "₦450,000 A",
+   "B": "₦450,000 F",
+   "C": "₦18,000,000 A",
+   "D": "₦9,000 A"
+  },
+  "answer": "A",
+  "explanation": "₦450,000 adverse.\nFormula: Total variance = standard cost of actual output − actual cost\nStep 1: 2,000 × 9,000 = 18,000,000.\nStep 2: 18,000,000 − 18,450,000 = −450,000.\nWatch out: Use the standard cost of ACTUAL output."
+ }
+]

@@ -1,0 +1,576 @@
+[
+ {
+  "id": "ACS-CM203-F001",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "1. Probability and Random Variables",
+  "name": "Addition rule",
+  "formula": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)"
+ },
+ {
+  "id": "ACS-CM203-F002",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "1. Probability and Random Variables",
+  "name": "Complement",
+  "formula": "P(at least one) = 1 − P(none)"
+ },
+ {
+  "id": "ACS-CM203-F003",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "1. Probability and Random Variables",
+  "name": "Conditional probability",
+  "formula": "P(A ∣ B) = P(A ∩ B) ÷ P(B)"
+ },
+ {
+  "id": "ACS-CM203-F004",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "1. Probability and Random Variables",
+  "name": "Independence",
+  "formula": "P(A ∩ B) = P(A)P(B)"
+ },
+ {
+  "id": "ACS-CM203-F005",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "1. Probability and Random Variables",
+  "name": "Total probability",
+  "formula": "P(A) = Σ P(Bᵢ)P(A ∣ Bᵢ)"
+ },
+ {
+  "id": "ACS-CM203-F006",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "1. Probability and Random Variables",
+  "name": "Bayes' theorem",
+  "formula": "P(Bᵢ ∣ A) = P(Bᵢ)P(A ∣ Bᵢ) ÷ Σ P(Bⱼ)P(A ∣ Bⱼ)"
+ },
+ {
+  "id": "ACS-CM203-F007",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "name": "pmf conditions",
+  "formula": "p(x) ≥ 0 and Σ p(x) = 1"
+ },
+ {
+  "id": "ACS-CM203-F008",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "name": "pdf conditions",
+  "formula": "f(x) ≥ 0 and ∫ f(x) dx = 1"
+ },
+ {
+  "id": "ACS-CM203-F009",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "name": "CDF",
+  "formula": "F(x) = P(X ≤ x) = Σ p(t) or ∫ f(t) dt up to x"
+ },
+ {
+  "id": "ACS-CM203-F010",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "name": "pdf from CDF",
+  "formula": "f(x) = F′(x)"
+ },
+ {
+  "id": "ACS-CM203-F011",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "name": "Interval probability",
+  "formula": "P(a < X ≤ b) = F(b) − F(a)"
+ },
+ {
+  "id": "ACS-CM203-F012",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "name": "Median",
+  "formula": "F(m) = 0.5"
+ },
+ {
+  "id": "ACS-CM203-F013",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "3. Moments of Random Variables",
+  "name": "Expectation",
+  "formula": "E(X) = Σ x p(x) or ∫ x f(x) dx; E[g(X)] = Σ g(x)p(x) or ∫ g(x)f(x) dx"
+ },
+ {
+  "id": "ACS-CM203-F014",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "3. Moments of Random Variables",
+  "name": "Variance",
+  "formula": "Var(X) = E(X²) − [E(X)]²"
+ },
+ {
+  "id": "ACS-CM203-F015",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "3. Moments of Random Variables",
+  "name": "Linear function",
+  "formula": "E(aX + b) = aE(X) + b; Var(aX + b) = a²Var(X)"
+ },
+ {
+  "id": "ACS-CM203-F016",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "3. Moments of Random Variables",
+  "name": "Third central moment",
+  "formula": "μ₃ = E(X³) − 3μE(X²) + 2μ³"
+ },
+ {
+  "id": "ACS-CM203-F017",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "3. Moments of Random Variables",
+  "name": "Chebyshev",
+  "formula": "P(∣X − μ∣ ≥ kσ) ≤ 1/k²"
+ },
+ {
+  "id": "ACS-CM203-F018",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "3. Moments of Random Variables",
+  "name": "Binomial(n, p)",
+  "formula": "Mean np; variance np(1 − p)"
+ },
+ {
+  "id": "ACS-CM203-F019",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "3. Moments of Random Variables",
+  "name": "Poisson(λ)",
+  "formula": "Mean λ; variance λ"
+ },
+ {
+  "id": "ACS-CM203-F020",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "3. Moments of Random Variables",
+  "name": "Geometric (trials)",
+  "formula": "Mean 1/p; variance q/p²"
+ },
+ {
+  "id": "ACS-CM203-F021",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "3. Moments of Random Variables",
+  "name": "Uniform(a, b)",
+  "formula": "Mean (a + b)/2; variance (b − a)²/12"
+ },
+ {
+  "id": "ACS-CM203-F022",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "3. Moments of Random Variables",
+  "name": "Exponential(λ)",
+  "formula": "Mean 1/λ; variance 1/λ²"
+ },
+ {
+  "id": "ACS-CM203-F023",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "3. Moments of Random Variables",
+  "name": "Gamma(α, β)",
+  "formula": "Mean αβ; variance αβ²"
+ },
+ {
+  "id": "ACS-CM203-F024",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "4. Joint and Marginal Distributions",
+  "name": "Joint pmf/pdf",
+  "formula": "Σ Σ p(x, y) = 1; ∬ f(x, y) dy dx = 1"
+ },
+ {
+  "id": "ACS-CM203-F025",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "4. Joint and Marginal Distributions",
+  "name": "Marginal",
+  "formula": "p_X(x) = Σ_y p(x, y); f_X(x) = ∫ f(x, y) dy"
+ },
+ {
+  "id": "ACS-CM203-F026",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "4. Joint and Marginal Distributions",
+  "name": "Multinomial",
+  "formula": "P = n!/(x₁! x₂! … xₖ!) × p₁^x₁ … pₖ^xₖ"
+ },
+ {
+  "id": "ACS-CM203-F027",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "5. Independence, Covariance and Correlation",
+  "name": "Independence",
+  "formula": "p(x, y) = p_X(x)p_Y(y) or f(x, y) = f_X(x)f_Y(y) for all x, y"
+ },
+ {
+  "id": "ACS-CM203-F028",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "5. Independence, Covariance and Correlation",
+  "name": "Covariance",
+  "formula": "Cov(X, Y) = E(XY) − E(X)E(Y)"
+ },
+ {
+  "id": "ACS-CM203-F029",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "5. Independence, Covariance and Correlation",
+  "name": "Correlation",
+  "formula": "ρ = Cov(X, Y) ÷ √[Var(X)Var(Y)], −1 ≤ ρ ≤ 1"
+ },
+ {
+  "id": "ACS-CM203-F030",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "5. Independence, Covariance and Correlation",
+  "name": "Variance of a combination",
+  "formula": "Var(aX + bY) = a²Var(X) + b²Var(Y) + 2ab Cov(X, Y)"
+ },
+ {
+  "id": "ACS-CM203-F031",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "5. Independence, Covariance and Correlation",
+  "name": "Sum of n i.i.d.",
+  "formula": "E(ΣX) = nμ; Var(ΣX) = nσ²"
+ },
+ {
+  "id": "ACS-CM203-F032",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "5. Independence, Covariance and Correlation",
+  "name": "Sample mean",
+  "formula": "E(X̄) = μ; Var(X̄) = σ²/n"
+ },
+ {
+  "id": "ACS-CM203-F033",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "6. Moment and Probability Generating Functions",
+  "name": "MGF",
+  "formula": "M(t) = E(e^(tX)); E(Xᵏ) = M⁽ᵏ⁾(0)"
+ },
+ {
+  "id": "ACS-CM203-F034",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "6. Moment and Probability Generating Functions",
+  "name": "Standard MGFs",
+  "formula": "Binomial (q + pe^t)ⁿ; Poisson e^(λ(e^t − 1)); normal e^(μt + σ²t²/2); gamma (1 − βt)^(−α); χ²(r) (1 − 2t)^(−r/2); exponential λ/(λ − t)"
+ },
+ {
+  "id": "ACS-CM203-F035",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "6. Moment and Probability Generating Functions",
+  "name": "Linear function",
+  "formula": "M_{aX+b}(t) = e^(bt)M_X(at)"
+ },
+ {
+  "id": "ACS-CM203-F036",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "6. Moment and Probability Generating Functions",
+  "name": "Sum of independent",
+  "formula": "M_{X+Y}(t) = M_X(t)M_Y(t)"
+ },
+ {
+  "id": "ACS-CM203-F037",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "6. Moment and Probability Generating Functions",
+  "name": "PGF",
+  "formula": "G(s) = E(s^X); p(k) = G⁽ᵏ⁾(0)/k!; E(X) = G′(1); Var(X) = G″(1) + G′(1) − [G′(1)]²"
+ },
+ {
+  "id": "ACS-CM203-F038",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "7. Conditional Distributions and Expectation",
+  "name": "Conditional pmf/pdf",
+  "formula": "p(y ∣ x) = p(x, y) ÷ p_X(x); f(y ∣ x) = f(x, y) ÷ f_X(x)"
+ },
+ {
+  "id": "ACS-CM203-F039",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "7. Conditional Distributions and Expectation",
+  "name": "Conditional expectation",
+  "formula": "E(Y ∣ X = x) = Σ y p(y ∣ x) or ∫ y f(y ∣ x) dy"
+ },
+ {
+  "id": "ACS-CM203-F040",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "7. Conditional Distributions and Expectation",
+  "name": "Total expectation",
+  "formula": "E(Y) = E[E(Y ∣ X)]"
+ },
+ {
+  "id": "ACS-CM203-F041",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "7. Conditional Distributions and Expectation",
+  "name": "Total variance",
+  "formula": "Var(Y) = E[Var(Y ∣ X)] + Var[E(Y ∣ X)]"
+ },
+ {
+  "id": "ACS-CM203-F042",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "7. Conditional Distributions and Expectation",
+  "name": "Poisson mixture",
+  "formula": "E(N) = E(Λ); Var(N) = E(Λ) + Var(Λ)"
+ },
+ {
+  "id": "ACS-CM203-F043",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "8. Normal and Multivariate Normal",
+  "name": "Standardising",
+  "formula": "Z = (X − μ)/σ ~ N(0, 1)"
+ },
+ {
+  "id": "ACS-CM203-F044",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "8. Normal and Multivariate Normal",
+  "name": "Percentile",
+  "formula": "x = μ + zσ"
+ },
+ {
+  "id": "ACS-CM203-F045",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "8. Normal and Multivariate Normal",
+  "name": "Linear combination",
+  "formula": "aX + bY ~ N(aμ_X + bμ_Y, a²σ_X² + b²σ_Y² + 2abρσ_Xσ_Y)"
+ },
+ {
+  "id": "ACS-CM203-F046",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "8. Normal and Multivariate Normal",
+  "name": "Bivariate normal conditional mean",
+  "formula": "E(Y ∣ X = x) = μ_Y + ρ(σ_Y/σ_X)(x − μ_X)"
+ },
+ {
+  "id": "ACS-CM203-F047",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "8. Normal and Multivariate Normal",
+  "name": "Bivariate normal conditional variance",
+  "formula": "Var(Y ∣ X = x) = σ_Y²(1 − ρ²)"
+ },
+ {
+  "id": "ACS-CM203-F048",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "8. Normal and Multivariate Normal",
+  "name": "Multivariate normal",
+  "formula": "a′X ~ N(a′μ, a′Σa)"
+ },
+ {
+  "id": "ACS-CM203-F049",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "9. Chi-square, t and F Distributions",
+  "name": "Chi-square",
+  "formula": "χ²(r): mean r, variance 2r; ΣZᵢ² ~ χ²(n)"
+ },
+ {
+  "id": "ACS-CM203-F050",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "9. Chi-square, t and F Distributions",
+  "name": "Sample variance",
+  "formula": "(n − 1)S²/σ² ~ χ²(n − 1)"
+ },
+ {
+  "id": "ACS-CM203-F051",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "9. Chi-square, t and F Distributions",
+  "name": "t statistic",
+  "formula": "(X̄ − μ)/(S/√n) ~ t(n − 1); Var[t(r)] = r/(r − 2)"
+ },
+ {
+  "id": "ACS-CM203-F052",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "9. Chi-square, t and F Distributions",
+  "name": "F reciprocal",
+  "formula": "Lower point of F(m, n) = 1/F(α; n, m)"
+ },
+ {
+  "id": "ACS-CM203-F053",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "10. The Central Limit Theorem",
+  "name": "CLT for the mean",
+  "formula": "X̄ ≈ N(μ, σ²/n) for large n"
+ },
+ {
+  "id": "ACS-CM203-F054",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "10. The Central Limit Theorem",
+  "name": "CLT for the sum",
+  "formula": "S = ΣX ≈ N(nμ, nσ²)"
+ },
+ {
+  "id": "ACS-CM203-F055",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "10. The Central Limit Theorem",
+  "name": "Premium at level α",
+  "formula": "Premium = nμ + z(α)σ√n"
+ },
+ {
+  "id": "ACS-CM203-F056",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "10. The Central Limit Theorem",
+  "name": "Normal approximation to binomial",
+  "formula": "X ≈ N(np, npq), with continuity correction ±0.5"
+ },
+ {
+  "id": "ACS-CM203-F057",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "10. The Central Limit Theorem",
+  "name": "Sample proportion",
+  "formula": "p̂ ≈ N(p, pq/n)"
+ },
+ {
+  "id": "ACS-CM203-F058",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "11. Point Estimation",
+  "name": "Bias and MSE",
+  "formula": "Bias = E(T) − θ; MSE = Var(T) + bias²"
+ },
+ {
+  "id": "ACS-CM203-F059",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "11. Point Estimation",
+  "name": "Relative efficiency",
+  "formula": "Efficiency of T₁ to T₂ = Var(T₂) ÷ Var(T₁)"
+ },
+ {
+  "id": "ACS-CM203-F060",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "11. Point Estimation",
+  "name": "Method of moments",
+  "formula": "Set E(X) = x̄ (and E(X²) = Σxᵢ²/n) and solve"
+ },
+ {
+  "id": "ACS-CM203-F061",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "11. Point Estimation",
+  "name": "MLEs",
+  "formula": "Poisson λ̂ = x̄; exponential λ̂ = 1/x̄; binomial p̂ = x/n; normal μ̂ = x̄, σ̂² = Σ(xᵢ − x̄)²/n; uniform(0, θ) θ̂ = max xᵢ"
+ },
+ {
+  "id": "ACS-CM203-F062",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "11. Point Estimation",
+  "name": "Unbiased variance",
+  "formula": "s² = Σ(xᵢ − x̄)²/(n − 1)"
+ },
+ {
+  "id": "ACS-CM203-F063",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "12. Confidence Intervals",
+  "name": "Mean, σ known",
+  "formula": "x̄ ± z(α/2) σ/√n"
+ },
+ {
+  "id": "ACS-CM203-F064",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "12. Confidence Intervals",
+  "name": "Mean, σ unknown",
+  "formula": "x̄ ± t(α/2, n − 1) s/√n"
+ },
+ {
+  "id": "ACS-CM203-F065",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "12. Confidence Intervals",
+  "name": "Variance",
+  "formula": "[(n − 1)s²/χ²(α/2, n − 1), (n − 1)s²/χ²(1 − α/2, n − 1)]"
+ },
+ {
+  "id": "ACS-CM203-F066",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "12. Confidence Intervals",
+  "name": "Proportion",
+  "formula": "p̂ ± z√(p̂q̂/n)"
+ },
+ {
+  "id": "ACS-CM203-F067",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "12. Confidence Intervals",
+  "name": "Poisson mean",
+  "formula": "x̄ ± z√(x̄/n)"
+ },
+ {
+  "id": "ACS-CM203-F068",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "12. Confidence Intervals",
+  "name": "Pooled variance",
+  "formula": "s_p² = [(n₁ − 1)s₁² + (n₂ − 1)s₂²]/(n₁ + n₂ − 2)"
+ },
+ {
+  "id": "ACS-CM203-F069",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "12. Confidence Intervals",
+  "name": "Difference of means",
+  "formula": "(x̄₁ − x̄₂) ± t s_p√(1/n₁ + 1/n₂), df n₁ + n₂ − 2"
+ },
+ {
+  "id": "ACS-CM203-F070",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "12. Confidence Intervals",
+  "name": "Sample size",
+  "formula": "n = (z σ/E)², rounded up"
+ },
+ {
+  "id": "ACS-CM203-F071",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "13. Hypothesis Testing",
+  "name": "z test",
+  "formula": "z = (x̄ − μ₀)/(σ/√n)"
+ },
+ {
+  "id": "ACS-CM203-F072",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "13. Hypothesis Testing",
+  "name": "t test",
+  "formula": "t = (x̄ − μ₀)/(s/√n), df n − 1"
+ },
+ {
+  "id": "ACS-CM203-F073",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "13. Hypothesis Testing",
+  "name": "Proportion test",
+  "formula": "z = (p̂ − p₀)/√(p₀q₀/n)"
+ },
+ {
+  "id": "ACS-CM203-F074",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "13. Hypothesis Testing",
+  "name": "Variance test",
+  "formula": "χ² = (n − 1)s²/σ₀², df n − 1"
+ },
+ {
+  "id": "ACS-CM203-F075",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "13. Hypothesis Testing",
+  "name": "Two-mean t test",
+  "formula": "t = (x̄₁ − x̄₂)/[s_p√(1/n₁ + 1/n₂)]"
+ },
+ {
+  "id": "ACS-CM203-F076",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "13. Hypothesis Testing",
+  "name": "Power (upper tail)",
+  "formula": "x̄_c = μ₀ + z(α)σ/√n; β = Φ[(x̄_c − μ₁)/(σ/√n)]; power = 1 − β"
+ },
+ {
+  "id": "ACS-CM203-F077",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "14. One-way ANOVA and Linear Models",
+  "name": "Correction factor",
+  "formula": "CF = G²/N"
+ },
+ {
+  "id": "ACS-CM203-F078",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "14. One-way ANOVA and Linear Models",
+  "name": "Sums of squares",
+  "formula": "SST = ΣΣy² − CF; SSTR = ΣTᵢ²/nᵢ − CF; SSE = SST − SSTR"
+ },
+ {
+  "id": "ACS-CM203-F079",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "14. One-way ANOVA and Linear Models",
+  "name": "F test",
+  "formula": "F = [SSTR/(k − 1)] ÷ [SSE/(N − k)]"
+ },
+ {
+  "id": "ACS-CM203-F080",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "14. One-way ANOVA and Linear Models",
+  "name": "Effects",
+  "formula": "τ̂ᵢ = ȳᵢ − ȳ"
+ },
+ {
+  "id": "ACS-CM203-F081",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "14. One-way ANOVA and Linear Models",
+  "name": "Regression",
+  "formula": "β̂₁ = Sxy/Sxx; β̂₀ = ȳ − β̂₁x̄; SSR = β̂₁Sxy; R² = SSR/SST"
+ },
+ {
+  "id": "ACS-CM203-F082",
+  "course": "ACS-CM203 Mathematical Statistics for Actuarial Science",
+  "topic": "14. One-way ANOVA and Linear Models",
+  "name": "Matrix form",
+  "formula": "β̂ = (X′X)⁻¹X′Y"
+ }
+]

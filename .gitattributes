@@ -3,3 +3,6 @@
 # already applied (the manifest's "superseded").
 scripts/managed-content/study-guides/source/** -whitespace
 scripts/managed-content/study-guides/superseded/** -whitespace
+# The owner's calculations update of 20 Dec 2026 is committed exactly as received too (calc-20dec/MANIFEST.csv), Windows
+# line endings included.
+scripts/managed-content/calc-20dec/context/** -whitespace

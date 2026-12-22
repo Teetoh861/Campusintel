@@ -25,7 +25,7 @@ function replacementPlan(layers, before) {
   assert.ok(course && course.kinds.theory_question.length === 24 && course.kinds.note.length === 8)
   const guide = [...layers.guidesNow, ...layers.laterGuidesNow].find(g => g.code === CODE)
   assert.ok(guide && guide.courseId === course.courseId)
-  const { cover, topics } = readGuide(CODE, 'current')
+  const { cover, topics } = readGuide(CODE, '2026-12-19')
   assert.equal(topics.length, 8)
   const common = { code: CODE, courseId: course.courseId }
   const record = (item, after, parentRevision = null) => ({ ...common, kind: item.kind, itemId: item.itemId,

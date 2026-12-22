@@ -22,7 +22,7 @@ function updateOutputs(outputs, layers, after) {
   const sources = sourceDigests(), covers = Object.keys(sources).filter(name => name.endsWith('/T0.md')).length
   const topics = Object.keys(sources).length - covers
   const lessons = [...new Set(Object.keys(sources).map(name => name.split('/')[0]))]
-    .reduce((sum, code) => sum + readGuide(code, 'current').topics.reduce((sum, topic) => sum + topic.lessons.length, 0), 0)
+    .reduce((sum, code) => sum + readGuide(code, '2026-12-19').topics.reduce((sum, topic) => sum + topic.lessons.length, 0), 0)
   const add = layers.later.filter(plan => COURSES.some(course => course.bankTime && course.code === plan.code))
   edit('supabase/tests/course_registry_schema.test.sql', source => {
     source = source.replaceAll('\n  96,\n', `\n  ${courses},\n`).replaceAll('\n  95,\n', '\n  98,\n')

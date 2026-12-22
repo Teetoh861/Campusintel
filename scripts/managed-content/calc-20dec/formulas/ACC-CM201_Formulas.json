@@ -1,0 +1,429 @@
+[
+ {
+  "id": "A201-F001",
+  "course": "ACC-CM201",
+  "topic": "1. Conceptual Framework",
+  "name": "Accounting equation",
+  "formula": "Assets = Liabilities + Equity"
+ },
+ {
+  "id": "A201-F002",
+  "course": "ACC-CM201",
+  "topic": "1. Conceptual Framework",
+  "name": "Equity",
+  "formula": "Equity = Assets − Liabilities"
+ },
+ {
+  "id": "A201-F003",
+  "course": "ACC-CM201",
+  "topic": "1. Conceptual Framework",
+  "name": "Profit from equity",
+  "formula": "Profit = Closing equity − Opening equity − New capital + Dividends"
+ },
+ {
+  "id": "A201-F004",
+  "course": "ACC-CM201",
+  "topic": "1. Conceptual Framework",
+  "name": "Capital maintenance",
+  "formula": "Profit = Closing capital − Capital to be maintained"
+ },
+ {
+  "id": "A201-F005",
+  "course": "ACC-CM201",
+  "topic": "1. Conceptual Framework",
+  "name": "Constant purchasing power",
+  "formula": "Capital to maintain = Opening capital × (1 + Inflation rate)"
+ },
+ {
+  "id": "A201-F006",
+  "course": "ACC-CM201",
+  "topic": "1. Conceptual Framework",
+  "name": "Carrying amount",
+  "formula": "Carrying amount = Cost − Accumulated depreciation"
+ },
+ {
+  "id": "A201-F007",
+  "course": "ACC-CM201",
+  "topic": "2. IFRS 15 Revenue",
+  "name": "Remove VAT",
+  "formula": "Revenue = Amount including VAT ÷ (1 + VAT rate)"
+ },
+ {
+  "id": "A201-F008",
+  "course": "ACC-CM201",
+  "topic": "2. IFRS 15 Revenue",
+  "name": "Rebate / volume discount",
+  "formula": "Transaction price = Gross sales × (100% − Expected rebate %)"
+ },
+ {
+  "id": "A201-F009",
+  "course": "ACC-CM201",
+  "topic": "2. IFRS 15 Revenue",
+  "name": "Expected value",
+  "formula": "Variable amount = Σ (Amount × Probability)"
+ },
+ {
+  "id": "A201-F010",
+  "course": "ACC-CM201",
+  "topic": "2. IFRS 15 Revenue",
+  "name": "Allocate the price",
+  "formula": "Item's price = (Item's SSP ÷ Total SSPs) × Transaction price"
+ },
+ {
+  "id": "A201-F011",
+  "course": "ACC-CM201",
+  "topic": "2. IFRS 15 Revenue",
+  "name": "Cost-plus SSP",
+  "formula": "SSP = Expected cost × (1 + Margin on cost)"
+ },
+ {
+  "id": "A201-F012",
+  "course": "ACC-CM201",
+  "topic": "2. IFRS 15 Revenue",
+  "name": "Over time (time-based)",
+  "formula": "Revenue = Contract price × Months earned ÷ Total months"
+ },
+ {
+  "id": "A201-F013",
+  "course": "ACC-CM201",
+  "topic": "2. IFRS 15 Revenue",
+  "name": "Over time (cost-to-cost)",
+  "formula": "Progress = Costs to date ÷ Total expected costs; Year's revenue = Cumulative revenue − Revenue already recognised"
+ },
+ {
+  "id": "A201-F014",
+  "course": "ACC-CM201",
+  "topic": "2. IFRS 15 Revenue",
+  "name": "Financing component",
+  "formula": "Revenue = Amount due ÷ (1 + r)ⁿ"
+ },
+ {
+  "id": "A201-F015",
+  "course": "ACC-CM201",
+  "topic": "2. IFRS 15 Revenue",
+  "name": "Agent",
+  "formula": "Revenue = Commission only (Commission % × Selling price)"
+ },
+ {
+  "id": "A201-F016",
+  "course": "ACC-CM201",
+  "topic": "3. IAS 1 Financial statements",
+  "name": "Cost of sales",
+  "formula": "Opening inventory + Purchases + Carriage inwards − Closing inventory"
+ },
+ {
+  "id": "A201-F017",
+  "course": "ACC-CM201",
+  "topic": "3. IAS 1 Financial statements",
+  "name": "Gross profit",
+  "formula": "Revenue − Cost of sales"
+ },
+ {
+  "id": "A201-F018",
+  "course": "ACC-CM201",
+  "topic": "3. IAS 1 Financial statements",
+  "name": "Profit before tax",
+  "formula": "Gross profit + Other income − Distribution − Admin − Finance costs"
+ },
+ {
+  "id": "A201-F019",
+  "course": "ACC-CM201",
+  "topic": "3. IAS 1 Financial statements",
+  "name": "Profit after tax",
+  "formula": "Profit before tax − Tax"
+ },
+ {
+  "id": "A201-F020",
+  "course": "ACC-CM201",
+  "topic": "3. IAS 1 Financial statements",
+  "name": "Total comprehensive income",
+  "formula": "Profit + Other comprehensive income (net of tax)"
+ },
+ {
+  "id": "A201-F021",
+  "course": "ACC-CM201",
+  "topic": "3. IAS 1 Financial statements",
+  "name": "Share premium",
+  "formula": "Shares issued × (Issue price − Nominal value)"
+ },
+ {
+  "id": "A201-F022",
+  "course": "ACC-CM201",
+  "topic": "3. IAS 1 Financial statements",
+  "name": "Closing equity",
+  "formula": "Opening equity + Share issues + TCI − Dividends"
+ },
+ {
+  "id": "A201-F023",
+  "course": "ACC-CM201",
+  "topic": "3. IAS 1 Financial statements",
+  "name": "Gain on disposal",
+  "formula": "Proceeds − Carrying amount − Selling expenses"
+ },
+ {
+  "id": "A201-F024",
+  "course": "ACC-CM201",
+  "topic": "3. IAS 1 Financial statements",
+  "name": "Loan split",
+  "formula": "Non-current = Total loan − Amount due within 12 months"
+ },
+ {
+  "id": "A201-F025",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "Measurement",
+  "formula": "Inventory = Lower of cost and NRV (item by item)"
+ },
+ {
+  "id": "A201-F026",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "NRV",
+  "formula": "Selling price − Costs to complete − Costs to sell"
+ },
+ {
+  "id": "A201-F027",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "Purchase cost",
+  "formula": "Price − Trade discount + Non-recoverable taxes + Carriage inwards"
+ },
+ {
+  "id": "A201-F028",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "Fixed overhead rate",
+  "formula": "Fixed production overheads ÷ Normal capacity"
+ },
+ {
+  "id": "A201-F029",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "Unabsorbed overhead (expense)",
+  "formula": "Fixed overheads − (Actual units × Rate)"
+ },
+ {
+  "id": "A201-F030",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "Closing units",
+  "formula": "Opening units + Units bought − Units sold"
+ },
+ {
+  "id": "A201-F031",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "FIFO",
+  "formula": "Units sold from the oldest stock; closing stock at the latest prices"
+ },
+ {
+  "id": "A201-F032",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "Weighted average",
+  "formula": "Cost of goods available ÷ Units available"
+ },
+ {
+  "id": "A201-F033",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "Moving average",
+  "formula": "(Cost of stock held + Cost of purchase) ÷ Units after purchase"
+ },
+ {
+  "id": "A201-F034",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "Retail method",
+  "formula": "Cost = Selling price value × (100% − Gross margin %)"
+ },
+ {
+  "id": "A201-F035",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "Write-down",
+  "formula": "Cost − NRV (when NRV is lower)"
+ },
+ {
+  "id": "A201-F036",
+  "course": "ACC-CM201",
+  "topic": "4. IAS 2 Inventories",
+  "name": "Reversal",
+  "formula": "Lower of (New NRV, Original cost) − Current carrying amount"
+ },
+ {
+  "id": "A201-F037",
+  "course": "ACC-CM201",
+  "topic": "5. IAS 8 Policies, estimates, errors",
+  "name": "Change in estimate (prospective)",
+  "formula": "New depreciation = (Carrying amount − Residual value) ÷ Remaining life"
+ },
+ {
+  "id": "A201-F038",
+  "course": "ACC-CM201",
+  "topic": "5. IAS 8 Policies, estimates, errors",
+  "name": "Change in policy (retrospective)",
+  "formula": "Adjustment to opening retained earnings = New-policy figure − Old-policy figure"
+ },
+ {
+  "id": "A201-F039",
+  "course": "ACC-CM201",
+  "topic": "5. IAS 8 Policies, estimates, errors",
+  "name": "Prior-period error",
+  "formula": "Restated figure = Reported figure ± Error"
+ },
+ {
+  "id": "A201-F040",
+  "course": "ACC-CM201",
+  "topic": "6. IAS 16 Property, plant and equipment",
+  "name": "Cost",
+  "formula": "Price + Costs to bring to working condition + PV of dismantling (no training, no recoverable VAT)"
+ },
+ {
+  "id": "A201-F041",
+  "course": "ACC-CM201",
+  "topic": "6. IAS 16 Property, plant and equipment",
+  "name": "Straight line",
+  "formula": "(Cost − Residual value) ÷ Useful life"
+ },
+ {
+  "id": "A201-F042",
+  "course": "ACC-CM201",
+  "topic": "6. IAS 16 Property, plant and equipment",
+  "name": "Part year",
+  "formula": "Annual charge × Months used ÷ 12"
+ },
+ {
+  "id": "A201-F043",
+  "course": "ACC-CM201",
+  "topic": "6. IAS 16 Property, plant and equipment",
+  "name": "Reducing balance",
+  "formula": "Charge = Rate × Opening carrying amount"
+ },
+ {
+  "id": "A201-F044",
+  "course": "ACC-CM201",
+  "topic": "6. IAS 16 Property, plant and equipment",
+  "name": "Reducing balance rate",
+  "formula": "Rate = 1 − ⁿ√(Residual value ÷ Cost)"
+ },
+ {
+  "id": "A201-F045",
+  "course": "ACC-CM201",
+  "topic": "6. IAS 16 Property, plant and equipment",
+  "name": "Sum of digits",
+  "formula": "Sum = n(n + 1) ÷ 2; Charge = (Remaining years ÷ Sum) × (Cost − Residual)"
+ },
+ {
+  "id": "A201-F046",
+  "course": "ACC-CM201",
+  "topic": "6. IAS 16 Property, plant and equipment",
+  "name": "Units of production",
+  "formula": "(Cost − Residual value) ÷ Total units × Units used"
+ },
+ {
+  "id": "A201-F047",
+  "course": "ACC-CM201",
+  "topic": "6. IAS 16 Property, plant and equipment",
+  "name": "Revaluation surplus",
+  "formula": "Revalued amount − Carrying amount (to OCI)"
+ },
+ {
+  "id": "A201-F048",
+  "course": "ACC-CM201",
+  "topic": "6. IAS 16 Property, plant and equipment",
+  "name": "Revaluation decrease",
+  "formula": "First against the surplus; the excess to profit or loss"
+ },
+ {
+  "id": "A201-F049",
+  "course": "ACC-CM201",
+  "topic": "6. IAS 16 Property, plant and equipment",
+  "name": "Depreciation after revaluation",
+  "formula": "Revalued amount ÷ Remaining life"
+ },
+ {
+  "id": "A201-F050",
+  "course": "ACC-CM201",
+  "topic": "6. IAS 16 Property, plant and equipment",
+  "name": "Disposal",
+  "formula": "Gain/(loss) = Net proceeds − Carrying amount"
+ },
+ {
+  "id": "A201-F051",
+  "course": "ACC-CM201",
+  "topic": "7. IAS 20 Government grants",
+  "name": "Deduction method",
+  "formula": "Depreciation = (Cost − Grant) ÷ Useful life"
+ },
+ {
+  "id": "A201-F052",
+  "course": "ACC-CM201",
+  "topic": "7. IAS 20 Government grants",
+  "name": "Deferred income method",
+  "formula": "Annual release = Grant ÷ Useful life"
+ },
+ {
+  "id": "A201-F053",
+  "course": "ACC-CM201",
+  "topic": "7. IAS 20 Government grants",
+  "name": "Deferred income balance",
+  "formula": "Grant − Amount released to date"
+ },
+ {
+  "id": "A201-F054",
+  "course": "ACC-CM201",
+  "topic": "7. IAS 20 Government grants",
+  "name": "Income grant",
+  "formula": "Year's income = (Year's cost ÷ Total cost) × Grant"
+ },
+ {
+  "id": "A201-F055",
+  "course": "ACC-CM201",
+  "topic": "7. IAS 20 Government grants",
+  "name": "Low-interest loan",
+  "formula": "Grant = Loan received − Fair value of the loan"
+ },
+ {
+  "id": "A201-F056",
+  "course": "ACC-CM201",
+  "topic": "7. IAS 20 Government grants",
+  "name": "Repayment",
+  "formula": "First against deferred income; the rest is an expense"
+ },
+ {
+  "id": "A201-F057",
+  "course": "ACC-CM201",
+  "topic": "8. IAS 23 Borrowing costs",
+  "name": "Specific borrowing",
+  "formula": "Capitalised = Loan × Rate × Months ÷ 12 − Investment income"
+ },
+ {
+  "id": "A201-F058",
+  "course": "ACC-CM201",
+  "topic": "8. IAS 23 Borrowing costs",
+  "name": "Capitalisation rate",
+  "formula": "Total general borrowing costs ÷ Weighted average general borrowings"
+ },
+ {
+  "id": "A201-F059",
+  "course": "ACC-CM201",
+  "topic": "8. IAS 23 Borrowing costs",
+  "name": "General borrowing",
+  "formula": "Capitalised = Expenditure × Rate × Months ÷ 12"
+ },
+ {
+  "id": "A201-F060",
+  "course": "ACC-CM201",
+  "topic": "8. IAS 23 Borrowing costs",
+  "name": "Limit",
+  "formula": "Capitalised can never be more than borrowing costs incurred"
+ },
+ {
+  "id": "A201-F061",
+  "course": "ACC-CM201",
+  "topic": "8. IAS 23 Borrowing costs",
+  "name": "Months",
+  "formula": "Count only active months: start when spending, borrowing and work have begun; suspend during a deliberate halt; stop when substantially complete"
+ }
+]

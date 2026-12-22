@@ -1,0 +1,808 @@
+[
+ {
+  "id": "ACS-CM203-165",
+  "topic": "1. Probability and Random Variables",
+  "question": "P(A) = 0.6, P(B) = 0.3 and P(A ∩ B) = 0.18. P(A ∪ B) is:",
+  "options": {
+   "A": "0.72",
+   "B": "0.90",
+   "C": "0.54",
+   "D": "0.18"
+  },
+  "answer": "A",
+  "explanation": "0.72.\nFormula: P(A ∪ B) = P(A) + P(B) − P(A ∩ B)\nStep 1: 0.6 + 0.3 − 0.18 = 0.72.\nWatch out: Subtract the intersection; 0.90 counts it twice."
+ },
+ {
+  "id": "ACS-CM203-166",
+  "topic": "1. Probability and Random Variables",
+  "question": "With P(A) = 0.6, P(B) = 0.3 and P(A ∩ B) = 0.18, the events A and B are:",
+  "options": {
+   "A": "Mutually exclusive",
+   "B": "Independent, because 0.6 × 0.3 = 0.18",
+   "C": "Dependent, because P(A ∩ B) > 0",
+   "D": "Independent, because P(A) + P(B) < 1"
+  },
+  "answer": "B",
+  "explanation": "Independent.\nFormula: Independent if P(A ∩ B) = P(A)P(B)\nStep 1: 0.6 × 0.3 = 0.18 = P(A ∩ B).\nWatch out: Independent events are not mutually exclusive unless one has probability 0."
+ },
+ {
+  "id": "ACS-CM203-167",
+  "topic": "1. Probability and Random Variables",
+  "question": "Three independent policies each produce a claim this year with probability 0.2. P(at least one claim) is:",
+  "options": {
+   "A": "0.600",
+   "B": "0.008",
+   "C": "0.488",
+   "D": "0.512"
+  },
+  "answer": "C",
+  "explanation": "0.488.\nFormula: P(at least one) = 1 − P(none)\nStep 1: P(none) = 0.8³ = 0.512.\nStep 2: 1 − 0.512 = 0.488.\nWatch out: 0.512 is the probability of no claim."
+ },
+ {
+  "id": "ACS-CM203-168",
+  "topic": "1. Probability and Random Variables",
+  "question": "40% of drivers are young and 60% older. P(claim) is 0.25 for young and 0.05 for older drivers. Given a claim, the probability the driver is young is:",
+  "options": {
+   "A": "0.2500",
+   "B": "0.1300",
+   "C": "0.4000",
+   "D": "0.7692"
+  },
+  "answer": "D",
+  "explanation": "0.7692.\nFormula: P(young | claim) = P(young)P(claim | young) ÷ P(claim)\nStep 1: P(claim) = 0.4 × 0.25 + 0.6 × 0.05 = 0.13.\nStep 2: 0.10 ÷ 0.13 = 0.7692.\nWatch out: P(claim | young) = 0.25 is a different question."
+ },
+ {
+  "id": "ACS-CM203-169",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "p(x) = cx for x = 1, 2, 3, 4. The value of c is:",
+  "options": {
+   "A": "1/10",
+   "B": "1/4",
+   "C": "1/24",
+   "D": "1/16"
+  },
+  "answer": "A",
+  "explanation": "c = 1/10.\nFormula: Σ p(x) = 1\nStep 1: c(1 + 2 + 3 + 4) = 10c = 1.\nWatch out: Add the values of x, not the number of values."
+ },
+ {
+  "id": "ACS-CM203-170",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "f(x) = kx³ for 0 < x < 2. The value of k is:",
+  "options": {
+   "A": "1/2",
+   "B": "1/4",
+   "C": "4",
+   "D": "1/16"
+  },
+  "answer": "B",
+  "explanation": "k = 1/4.\nFormula: ∫ f(x) dx = 1 over the space\nStep 1: ∫₀² kx³ dx = k × 2⁴/4 = 4k = 1.\nWatch out: Integrate over 0 to 2 only."
+ },
+ {
+  "id": "ACS-CM203-171",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "With f(x) = x³/4 on 0 < x < 2, P(X > 1) is:",
+  "options": {
+   "A": "1/16",
+   "B": "1/2",
+   "C": "15/16",
+   "D": "7/8"
+  },
+  "answer": "C",
+  "explanation": "15/16.\nFormula: P(X > 1) = ∫₁² f(x) dx = 1 − F(1); F(x) = x⁴/16\nStep 1: F(1) = 1/16.\nStep 2: 1 − 1/16 = 15/16.\nWatch out: P(X < 1) = 1/16, not P(X > 1)."
+ },
+ {
+  "id": "ACS-CM203-172",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "T has CDF F(t) = 1 − e^(−3t), t > 0. The median of T is:",
+  "options": {
+   "A": "0.3333",
+   "B": "2.0794",
+   "C": "0.5000",
+   "D": "0.2310"
+  },
+  "answer": "D",
+  "explanation": "0.2310.\nFormula: Median m solves F(m) = 0.5\nStep 1: e^(−3m) = 0.5.\nStep 2: m = (ln 2)/3 = 0.2310.\nWatch out: The mean is 1/3; the median of an exponential is smaller."
+ },
+ {
+  "id": "ACS-CM203-173",
+  "topic": "3. Moments of Random Variables",
+  "question": "X takes values 1, 2, 3 with probabilities 0.2, 0.5, 0.3. E(X) is:",
+  "options": {
+   "A": "2.1",
+   "B": "2.0",
+   "C": "1.9",
+   "D": "4.9"
+  },
+  "answer": "A",
+  "explanation": "2.1.\nFormula: E(X) = Σ x p(x)\nStep 1: 1 × 0.2 + 2 × 0.5 + 3 × 0.3 = 0.2 + 1.0 + 0.9 = 2.1.\nWatch out: Weight each value by its probability."
+ },
+ {
+  "id": "ACS-CM203-174",
+  "topic": "3. Moments of Random Variables",
+  "question": "For the same X (values 1, 2, 3 with probabilities 0.2, 0.5, 0.3), Var(X) is:",
+  "options": {
+   "A": "4.90",
+   "B": "0.49",
+   "C": "0.70",
+   "D": "4.41"
+  },
+  "answer": "B",
+  "explanation": "0.49.\nFormula: Var(X) = E(X²) − [E(X)]²\nStep 1: E(X²) = 0.2 + 2.0 + 2.7 = 4.9.\nStep 2: Var = 4.9 − 2.1² = 4.9 − 4.41 = 0.49.\nWatch out: 4.9 is E(X²), not the variance."
+ },
+ {
+  "id": "ACS-CM203-175",
+  "topic": "3. Moments of Random Variables",
+  "question": "Var(X) = 4. Then Var(5 − 3X) is:",
+  "options": {
+   "A": "−7",
+   "B": "12",
+   "C": "36",
+   "D": "−12"
+  },
+  "answer": "C",
+  "explanation": "36.\nFormula: Var(aX + b) = a²Var(X)\nStep 1: (−3)² × 4 = 36.\nWatch out: The constant 5 drops out and the minus sign is squared."
+ },
+ {
+  "id": "ACS-CM203-176",
+  "topic": "3. Moments of Random Variables",
+  "question": "Claims have mean ₦100,000 and SD ₦20,000. By Chebyshev, the probability that a claim lies within ₦40,000 to ₦160,000 is at least:",
+  "options": {
+   "A": "1/9",
+   "B": "3/4",
+   "C": "0.95",
+   "D": "8/9"
+  },
+  "answer": "D",
+  "explanation": "At least 8/9.\nFormula: P(|X − μ| < kσ) ≥ 1 − 1/k²\nStep 1: ₦40,000 to ₦160,000 is μ ± 3σ, so k = 3.\nStep 2: 1 − 1/9 = 8/9.\nWatch out: 1/9 is the upper bound for lying outside."
+ },
+ {
+  "id": "ACS-CM203-177",
+  "topic": "3. Moments of Random Variables",
+  "question": "X ~ uniform(4, 10). Var(X) is:",
+  "options": {
+   "A": "3",
+   "B": "7",
+   "C": "36",
+   "D": "12"
+  },
+  "answer": "A",
+  "explanation": "3.\nFormula: Var = (b − a)²/12\nStep 1: (10 − 4)²/12 = 36/12 = 3.\nWatch out: 7 is the mean."
+ },
+ {
+  "id": "ACS-CM203-178",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "X and Y have joint pmf p(0,0) = 0.15, p(1,0) = 0.25, p(0,1) = 0.35, p(1,1) = 0.25. P(X = 1) is:",
+  "options": {
+   "A": "0.25",
+   "B": "0.50",
+   "C": "0.40",
+   "D": "0.60"
+  },
+  "answer": "B",
+  "explanation": "0.50.\nFormula: p_X(x) = Σ_y p(x, y)\nStep 1: p_X(1) = 0.25 + 0.25 = 0.50.\nWatch out: Add over all y, not just one cell."
+ },
+ {
+  "id": "ACS-CM203-179",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "For the joint pmf p(0,0) = 0.15, p(1,0) = 0.25, p(0,1) = 0.35, p(1,1) = 0.25, P(X + Y = 1) is:",
+  "options": {
+   "A": "0.25",
+   "B": "0.50",
+   "C": "0.60",
+   "D": "0.40"
+  },
+  "answer": "C",
+  "explanation": "0.60.\nFormula: Add the cells with x + y = 1\nStep 1: p(1,0) + p(0,1) = 0.25 + 0.35 = 0.60.\nWatch out: Two cells satisfy x + y = 1."
+ },
+ {
+  "id": "ACS-CM203-180",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "f(x, y) = 6x²y on the unit square (0 < x < 1, 0 < y < 1). The marginal pdf of X is:",
+  "options": {
+   "A": "6x²",
+   "B": "2y",
+   "C": "x²",
+   "D": "3x²"
+  },
+  "answer": "D",
+  "explanation": "f_X(x) = 3x².\nFormula: f_X(x) = ∫₀¹ f(x, y) dy\nStep 1: ∫₀¹ 6x²y dy = 6x² × 1/2 = 3x².\nWatch out: Integrate out y over its whole range."
+ },
+ {
+  "id": "ACS-CM203-181",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "Each claim is motor, fire or other with probabilities 0.4, 0.4, 0.2. The probability that 5 independent claims are 2 motor, 2 fire and 1 other is:",
+  "options": {
+   "A": "0.1536",
+   "B": "0.0051",
+   "C": "0.0512",
+   "D": "0.2000"
+  },
+  "answer": "A",
+  "explanation": "0.1536.\nFormula: P = n!/(x₁!x₂!x₃!) × p₁^x₁ p₂^x₂ p₃^x₃\nStep 1: 5!/(2!2!1!) = 30.\nStep 2: 30 × 0.16 × 0.16 × 0.2 = 0.1536.\nWatch out: Do not forget the multinomial coefficient."
+ },
+ {
+  "id": "ACS-CM203-182",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "E(X) = 2, E(Y) = 3 and E(XY) = 7. Cov(X, Y) is:",
+  "options": {
+   "A": "7",
+   "B": "1",
+   "C": "6",
+   "D": "13"
+  },
+  "answer": "B",
+  "explanation": "1.\nFormula: Cov(X, Y) = E(XY) − E(X)E(Y)\nStep 1: 7 − 2 × 3 = 1.\nWatch out: E(XY) alone is not the covariance."
+ },
+ {
+  "id": "ACS-CM203-183",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "Var(X) = 9, Var(Y) = 16 and Cov(X, Y) = 6. The correlation ρ is:",
+  "options": {
+   "A": "0.0417",
+   "B": "6",
+   "C": "0.5",
+   "D": "0.25"
+  },
+  "answer": "C",
+  "explanation": "0.5.\nFormula: ρ = Cov ÷ (σ_X σ_Y)\nStep 1: 6 ÷ (3 × 4) = 0.5.\nWatch out: Divide by the product of the standard deviations, not the variances."
+ },
+ {
+  "id": "ACS-CM203-184",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "Var(X) = 9, Var(Y) = 16, Cov(X, Y) = 6. Var(X − Y) is:",
+  "options": {
+   "A": "25",
+   "B": "37",
+   "C": "1",
+   "D": "13"
+  },
+  "answer": "D",
+  "explanation": "13.\nFormula: Var(X − Y) = Var(X) + Var(Y) − 2Cov(X, Y)\nStep 1: 9 + 16 − 12 = 13.\nWatch out: Variances add even for a difference; only the covariance term changes sign."
+ },
+ {
+  "id": "ACS-CM203-185",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "64 independent claims each have SD ₦8,000. The SD of the average claim is:",
+  "options": {
+   "A": "₦1,000",
+   "B": "₦125",
+   "C": "₦8,000",
+   "D": "₦64,000"
+  },
+  "answer": "A",
+  "explanation": "₦1,000.\nFormula: SD(X̄) = σ/√n\nStep 1: 8,000 ÷ √64 = 8,000 ÷ 8 = ₦1,000.\nWatch out: Divide by √n, not n."
+ },
+ {
+  "id": "ACS-CM203-186",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "X has MGF M(t) = 0.3 + 0.7e^t. E(X) is:",
+  "options": {
+   "A": "1",
+   "B": "0.7",
+   "C": "0.3",
+   "D": "0.21"
+  },
+  "answer": "B",
+  "explanation": "0.7.\nFormula: E(X) = M′(0)\nStep 1: M′(t) = 0.7e^t; M′(0) = 0.7.\nWatch out: This is a Bernoulli(0.7) MGF."
+ },
+ {
+  "id": "ACS-CM203-187",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "X has MGF M(t) = (0.6 + 0.4e^t)⁵. Var(X) is:",
+  "options": {
+   "A": "2",
+   "B": "2.4",
+   "C": "1.2",
+   "D": "0.24"
+  },
+  "answer": "C",
+  "explanation": "1.2.\nFormula: Binomial(n, p): Var = np(1 − p)\nStep 1: n = 5, p = 0.4.\nStep 2: 5 × 0.4 × 0.6 = 1.2.\nWatch out: 2 is the mean np."
+ },
+ {
+  "id": "ACS-CM203-188",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "X has MGF M(t) = (1 − 3t)^(−2). The mean and variance of X are:",
+  "options": {
+   "A": "2 and 3",
+   "B": "6 and 9",
+   "C": "3 and 9",
+   "D": "6 and 18"
+  },
+  "answer": "D",
+  "explanation": "6 and 18.\nFormula: Gamma (1 − βt)^(−α): mean αβ, variance αβ²\nStep 1: α = 2, β = 3.\nStep 2: Mean 6; variance 2 × 9 = 18.\nWatch out: Match α to the power and β to the coefficient of t."
+ },
+ {
+  "id": "ACS-CM203-189",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "Claim counts from two independent portfolios are Poisson with means 2.5 and 3.5. The probability of exactly 2 claims in total is:",
+  "options": {
+   "A": "0.0446",
+   "B": "0.0077",
+   "C": "0.0025",
+   "D": "0.2240"
+  },
+  "answer": "A",
+  "explanation": "0.0446.\nFormula: Sum of independent Poissons is Poisson(λ₁ + λ₂)\nStep 1: Total ~ Poisson(6).\nStep 2: e^(−6) × 6²/2! = 0.0446.\nWatch out: Add the means first, then use the Poisson formula."
+ },
+ {
+  "id": "ACS-CM203-190",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "X has PGF G(s) = 0.2 + 0.5s + 0.3s². E(X) is:",
+  "options": {
+   "A": "0.8",
+   "B": "1.1",
+   "C": "1.0",
+   "D": "0.5"
+  },
+  "answer": "B",
+  "explanation": "1.1.\nFormula: E(X) = G′(1)\nStep 1: G′(s) = 0.5 + 0.6s.\nStep 2: G′(1) = 1.1.\nWatch out: Evaluate at s = 1, not s = 0."
+ },
+ {
+  "id": "ACS-CM203-191",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "For the joint pmf p(0,0) = 0.15, p(1,0) = 0.25, p(0,1) = 0.35, p(1,1) = 0.25, P(Y = 1 | X = 0) is:",
+  "options": {
+   "A": "0.35",
+   "B": "0.60",
+   "C": "0.70",
+   "D": "0.50"
+  },
+  "answer": "C",
+  "explanation": "0.70.\nFormula: p(y | x) = p(x, y) ÷ p_X(x)\nStep 1: p_X(0) = 0.15 + 0.35 = 0.50.\nStep 2: 0.35 ÷ 0.50 = 0.70.\nWatch out: Divide by the marginal of the given variable."
+ },
+ {
+  "id": "ACS-CM203-192",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "For the joint pmf p(0,0) = 0.15, p(1,0) = 0.25, p(0,1) = 0.35, p(1,1) = 0.25, E(Y | X = 1) is:",
+  "options": {
+   "A": "0.25",
+   "B": "0.60",
+   "C": "0.70",
+   "D": "0.50"
+  },
+  "answer": "D",
+  "explanation": "0.50.\nFormula: E(Y | X = x) = Σ y p(y | x)\nStep 1: p_X(1) = 0.50.\nStep 2: P(Y = 1 | X = 1) = 0.25 ÷ 0.50 = 0.5, so E(Y | X = 1) = 0.5.\nWatch out: For a 0/1 variable the conditional mean is the conditional probability of 1."
+ },
+ {
+  "id": "ACS-CM203-193",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "Given X = x, Y is uniform on (0, x), and X has mean 0.6. E(Y) is:",
+  "options": {
+   "A": "0.3",
+   "B": "0.6",
+   "C": "0.5",
+   "D": "1.2"
+  },
+  "answer": "A",
+  "explanation": "0.3.\nFormula: E(Y) = E[E(Y | X)] = E(X/2)\nStep 1: E(Y | X) = X/2.\nStep 2: E(Y) = 0.6/2 = 0.3.\nWatch out: Use the law of total expectation."
+ },
+ {
+  "id": "ACS-CM203-194",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "80% of policyholders have Poisson claims with λ = 2 and 20% with λ = 5. Var(N) for a random policyholder is:",
+  "options": {
+   "A": "2.60",
+   "B": "4.04",
+   "C": "1.44",
+   "D": "6.60"
+  },
+  "answer": "B",
+  "explanation": "4.04.\nFormula: Var(N) = E(Λ) + Var(Λ)\nStep 1: E(Λ) = 1.6 + 1.0 = 2.6.\nStep 2: E(Λ²) = 0.8 × 4 + 0.2 × 25 = 8.2; Var(Λ) = 8.2 − 6.76 = 1.44.\nStep 3: Var(N) = 2.6 + 1.44 = 4.04.\nWatch out: A mixture has more variance than a single Poisson with the same mean."
+ },
+ {
+  "id": "ACS-CM203-195",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "X ~ N(200, 40²). P(X > 260) is:",
+  "options": {
+   "A": "0.9332",
+   "B": "0.2514",
+   "C": "0.0668",
+   "D": "0.1056"
+  },
+  "answer": "C",
+  "explanation": "0.0668.\nFormula: Z = (X − μ)/σ\nStep 1: z = 60/40 = 1.5.\nStep 2: 1 − 0.9332 = 0.0668.\nWatch out: Use the upper tail for 'greater than'."
+ },
+ {
+  "id": "ACS-CM203-196",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "X ~ N(200, 40²). The 90th percentile of X is:",
+  "options": {
+   "A": "265.80",
+   "B": "148.72",
+   "C": "278.40",
+   "D": "251.28"
+  },
+  "answer": "D",
+  "explanation": "251.28.\nFormula: x = μ + zσ, z(0.10) = 1.282\nStep 1: 200 + 1.282 × 40 = 251.28.\nWatch out: 1.645 gives the 95th percentile."
+ },
+ {
+  "id": "ACS-CM203-197",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "X ~ N(40, 16) and Y ~ N(25, 9) are independent. P(X + Y > 75) is:",
+  "options": {
+   "A": "0.0228",
+   "B": "0.0764",
+   "C": "0.9772",
+   "D": "0.1587"
+  },
+  "answer": "A",
+  "explanation": "0.0228.\nFormula: X + Y ~ N(μ_X + μ_Y, σ_X² + σ_Y²)\nStep 1: X + Y ~ N(65, 25).\nStep 2: z = 10/5 = 2; 1 − 0.9772 = 0.0228.\nWatch out: Add variances, not standard deviations (4 + 3 = 7 is wrong)."
+ },
+ {
+  "id": "ACS-CM203-198",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "(X, Y) is bivariate normal with μ_X = 50, σ_X = 5, μ_Y = 70, σ_Y = 10, ρ = 0.8. E(Y | X = 55) is:",
+  "options": {
+   "A": "70",
+   "B": "78",
+   "C": "75",
+   "D": "80"
+  },
+  "answer": "B",
+  "explanation": "78.\nFormula: E(Y | X = x) = μ_Y + ρ(σ_Y/σ_X)(x − μ_X)\nStep 1: 0.8 × (10/5) × 5 = 8.\nStep 2: 70 + 8 = 78.\nWatch out: Scale by σ_Y/σ_X, not σ_X/σ_Y."
+ },
+ {
+  "id": "ACS-CM203-199",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "For the same bivariate normal (σ_Y = 10, ρ = 0.8), the conditional SD of Y given X is:",
+  "options": {
+   "A": "8",
+   "B": "10",
+   "C": "6",
+   "D": "3.6"
+  },
+  "answer": "C",
+  "explanation": "6.\nFormula: Var(Y | X) = σ_Y²(1 − ρ²)\nStep 1: 100 × (1 − 0.64) = 36.\nStep 2: √36 = 6.\nWatch out: Knowing X cuts the variance by the factor 1 − ρ²."
+ },
+ {
+  "id": "ACS-CM203-200",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "A χ²(12) random variable has mean and variance:",
+  "options": {
+   "A": "12 and 12",
+   "B": "6 and 12",
+   "C": "24 and 12",
+   "D": "12 and 24"
+  },
+  "answer": "D",
+  "explanation": "12 and 24.\nFormula: χ²(r): mean r, variance 2r\nStep 1: Mean 12; variance 24.\nWatch out: The variance is twice the df."
+ },
+ {
+  "id": "ACS-CM203-201",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "A sample of 16 comes from N(μ, 5). Given χ²(0.05, 15) = 24.996, the value c with P(S² > c) = 0.05 is:",
+  "options": {
+   "A": "8.3320",
+   "B": "7.8112",
+   "C": "1.6664",
+   "D": "74.9880"
+  },
+  "answer": "A",
+  "explanation": "8.3320.\nFormula: (n − 1)S²/σ² ~ χ²(n − 1)\nStep 1: 15S²/5 ~ χ²(15).\nStep 2: c = 5 × 24.996/15 = 8.3320.\nWatch out: Use n − 1 = 15, not n = 16."
+ },
+ {
+  "id": "ACS-CM203-202",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "The variance of a t distribution with 6 degrees of freedom is:",
+  "options": {
+   "A": "1",
+   "B": "1.5",
+   "C": "6/5",
+   "D": "3"
+  },
+  "answer": "B",
+  "explanation": "1.5.\nFormula: Var[t(r)] = r/(r − 2)\nStep 1: 6/4 = 1.5.\nWatch out: The t is more spread out than the standard normal."
+ },
+ {
+  "id": "ACS-CM203-203",
+  "topic": "9. The Chi-square, t and F Distributions",
+  "question": "F(0.05; 6, 3) = 8.94. The lower 5% point of F(3, 6) is:",
+  "options": {
+   "A": "8.9400",
+   "B": "0.3333",
+   "C": "0.1119",
+   "D": "0.5000"
+  },
+  "answer": "C",
+  "explanation": "0.1119.\nFormula: Lower point of F(m, n) = 1/F(α; n, m)\nStep 1: 1/8.94 = 0.1119.\nWatch out: Swap the degrees of freedom when taking the reciprocal."
+ },
+ {
+  "id": "ACS-CM203-204",
+  "topic": "10. The Central Limit Theorem",
+  "question": "Claims have mean 60 and SD 24. For a random sample of 64 claims, the standard error of the mean is:",
+  "options": {
+   "A": "0.375",
+   "B": "24",
+   "C": "8",
+   "D": "3"
+  },
+  "answer": "D",
+  "explanation": "3.\nFormula: SE = σ/√n\nStep 1: 24/√64 = 24/8 = 3.\nWatch out: Divide by √n, not n."
+ },
+ {
+  "id": "ACS-CM203-205",
+  "topic": "10. The Central Limit Theorem",
+  "question": "For the same claims (mean 60, SE 3), P(X̄ > 66) is approximately:",
+  "options": {
+   "A": "0.0228",
+   "B": "0.4013",
+   "C": "0.9772",
+   "D": "0.0456"
+  },
+  "answer": "A",
+  "explanation": "0.0228.\nFormula: By the CLT, X̄ ≈ N(μ, σ²/n)\nStep 1: z = (66 − 60)/3 = 2.\nStep 2: 1 − 0.9772 = 0.0228.\nWatch out: Standardise with the SE, not with σ."
+ },
+ {
+  "id": "ACS-CM203-206",
+  "topic": "10. The Central Limit Theorem",
+  "question": "400 independent policies each have expected claim 5 and SD 10 (₦'000). The total premium that claims exceed with probability only 5% is:",
+  "options": {
+   "A": "2392.0",
+   "B": "2329.0",
+   "C": "2000.0",
+   "D": "2016.5"
+  },
+  "answer": "B",
+  "explanation": "2329.0.\nFormula: Premium = nμ + z(0.05)σ√n\nStep 1: E(S) = 2,000; SD(S) = 10 × 20 = 200.\nStep 2: 2,000 + 1.645 × 200 = 2,329.\nWatch out: The SD of the total is σ√n, not σ."
+ },
+ {
+  "id": "ACS-CM203-207",
+  "topic": "10. The Central Limit Theorem",
+  "question": "X ~ binomial(50, 0.4). With a continuity correction, P(X ≥ 25) is approximately:",
+  "options": {
+   "A": "0.0749",
+   "B": "0.0559",
+   "C": "0.0968",
+   "D": "0.9032"
+  },
+  "answer": "C",
+  "explanation": "0.0968.\nFormula: X ≈ N(np, npq); P(X ≥ 25) ≈ P(Y > 24.5)\nStep 1: Mean 20; SD √12 = 3.4641.\nStep 2: z = 4.5/3.4641 = 1.30.\nStep 3: 1 − 0.9032 = 0.0968.\nWatch out: For '≥ 25' use 24.5, not 25.5."
+ },
+ {
+  "id": "ACS-CM203-208",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "T₁ and T₂ are unbiased for θ with Var(T₁) = 4 and Var(T₂) = 6. The efficiency of T₁ relative to T₂ is:",
+  "options": {
+   "A": "0.6667",
+   "B": "10",
+   "C": "2",
+   "D": "1.5"
+  },
+  "answer": "D",
+  "explanation": "1.5.\nFormula: Efficiency of T₁ to T₂ = Var(T₂)/Var(T₁)\nStep 1: 6/4 = 1.5: T₁ is more efficient.\nWatch out: The estimator with the smaller variance is more efficient."
+ },
+ {
+  "id": "ACS-CM203-209",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "An estimator has bias 1 and variance 3. Its mean squared error is:",
+  "options": {
+   "A": "4",
+   "B": "3",
+   "C": "2",
+   "D": "10"
+  },
+  "answer": "A",
+  "explanation": "4.\nFormula: MSE = Var + bias²\nStep 1: 3 + 1² = 4.\nWatch out: Square the bias before adding."
+ },
+ {
+  "id": "ACS-CM203-210",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "Claim counts in 5 months were 3, 1, 4, 2, 5 (Poisson). The MLE of λ is:",
+  "options": {
+   "A": "15",
+   "B": "3",
+   "C": "5",
+   "D": "2.5"
+  },
+  "answer": "B",
+  "explanation": "3.\nFormula: Poisson λ̂ = x̄\nStep 1: 15/5 = 3.\nWatch out: The MLE is the sample mean, not the total."
+ },
+ {
+  "id": "ACS-CM203-211",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "Data 2.0, 5.0, 1.0, 3.0, 4.0 come from uniform(0, θ). The moment estimate and the MLE of θ are:",
+  "options": {
+   "A": "5 and 6",
+   "B": "3 and 5",
+   "C": "6 and 5",
+   "D": "6 and 6"
+  },
+  "answer": "C",
+  "explanation": "6 (moments) and 5 (MLE).\nFormula: Moments: θ̃ = 2x̄; MLE: θ̂ = max xᵢ\nStep 1: x̄ = 3, so θ̃ = 6.\nStep 2: Largest observation 5, so θ̂ = 5.\nWatch out: The two methods give different answers here."
+ },
+ {
+  "id": "ACS-CM203-212",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "Data 3, 5, 7 from a normal population. The MLE of σ² is:",
+  "options": {
+   "A": "4.0000",
+   "B": "1.6330",
+   "C": "8.0000",
+   "D": "2.6667"
+  },
+  "answer": "D",
+  "explanation": "2.6667.\nFormula: σ̂² = Σ(xᵢ − x̄)²/n\nStep 1: x̄ = 5; Σ(xᵢ − x̄)² = 4 + 0 + 4 = 8.\nStep 2: 8/3 = 2.6667.\nWatch out: Divide by n for the MLE; s² = 8/2 = 4 is the unbiased estimator."
+ },
+ {
+  "id": "ACS-CM203-213",
+  "topic": "12. Confidence Intervals",
+  "question": "n = 36, x̄ = 52, σ = 12 known. The 95% confidence interval for μ is:",
+  "options": {
+   "A": "(48.08, 55.92)",
+   "B": "(32.40, 71.60)",
+   "C": "(48.71, 55.29)",
+   "D": "(50.69, 53.31)"
+  },
+  "answer": "A",
+  "explanation": "(48.08, 55.92).\nFormula: x̄ ± 1.96σ/√n\nStep 1: Margin = 1.96 × 12/6 = 3.92.\nStep 2: 52 ± 3.92.\nWatch out: Divide σ by √n = 6."
+ },
+ {
+  "id": "ACS-CM203-214",
+  "topic": "12. Confidence Intervals",
+  "question": "n = 16, x̄ = 30, s = 4 from a normal population. Given t(0.025, 15) = 2.131, the 95% interval for μ is:",
+  "options": {
+   "A": "(28.040, 31.960)",
+   "B": "(27.869, 32.131)",
+   "C": "(21.476, 38.524)",
+   "D": "(29.467, 30.533)"
+  },
+  "answer": "B",
+  "explanation": "(27.869, 32.131).\nFormula: x̄ ± t(α/2, n − 1) s/√n\nStep 1: Margin = 2.131 × 4/4 = 2.131.\nStep 2: 30 ± 2.131.\nWatch out: With σ unknown and a small sample, use t, not 1.96."
+ },
+ {
+  "id": "ACS-CM203-215",
+  "topic": "12. Confidence Intervals",
+  "question": "n = 15, s² = 9. Given χ²(0.025, 14) = 26.119 and χ²(0.975, 14) = 5.629, the 95% interval for σ² is:",
+  "options": {
+   "A": "(5.169, 23.983)",
+   "B": "(22.384, 4.824)",
+   "C": "(4.824, 22.384)",
+   "D": "(3.120, 14.880)"
+  },
+  "answer": "C",
+  "explanation": "(4.824, 22.384).\nFormula: [(n − 1)s²/χ²(0.025), (n − 1)s²/χ²(0.975)]\nStep 1: (n − 1)s² = 126.\nStep 2: 126/26.119 = 4.824; 126/5.629 = 22.384.\nWatch out: Divide by the larger chi-square value for the lower limit."
+ },
+ {
+  "id": "ACS-CM203-216",
+  "topic": "12. Confidence Intervals",
+  "question": "80 of 400 policies had a claim. The 95% confidence interval for p is:",
+  "options": {
+   "A": "(0.1671, 0.2329)",
+   "B": "(0.1843, 0.2157)",
+   "C": "(0.1000, 0.3000)",
+   "D": "(0.1608, 0.2392)"
+  },
+  "answer": "D",
+  "explanation": "(0.1608, 0.2392).\nFormula: p̂ ± 1.96√(p̂q̂/n)\nStep 1: p̂ = 0.2; SE = √(0.2 × 0.8/400) = 0.02.\nStep 2: 0.2 ± 0.0392.\nWatch out: 1.645 gives a 90% interval."
+ },
+ {
+  "id": "ACS-CM203-217",
+  "topic": "12. Confidence Intervals",
+  "question": "σ = 20. The sample size needed for a 95% margin of error of 4 is:",
+  "options": {
+   "A": "97",
+   "B": "96",
+   "C": "10",
+   "D": "25"
+  },
+  "answer": "A",
+  "explanation": "n = 97.\nFormula: n = (zσ/E)², rounded up\nStep 1: (1.96 × 20/4)² = 9.8² = 96.04.\nStep 2: Round up to 97.\nWatch out: Always round up, never down."
+ },
+ {
+  "id": "ACS-CM203-218",
+  "topic": "13. Hypothesis Testing",
+  "question": "H₀: μ = 50, σ = 10, n = 25, x̄ = 54. The z statistic is:",
+  "options": {
+   "A": "0.40",
+   "B": "2.00",
+   "C": "10.00",
+   "D": "0.08"
+  },
+  "answer": "B",
+  "explanation": "2.00.\nFormula: z = (x̄ − μ₀)/(σ/√n)\nStep 1: SE = 10/5 = 2.\nStep 2: z = 4/2 = 2.00.\nWatch out: Divide by the SE, not by σ."
+ },
+ {
+  "id": "ACS-CM203-219",
+  "topic": "13. Hypothesis Testing",
+  "question": "With z = 2.00 in a two-tailed test, the p-value is:",
+  "options": {
+   "A": "0.0228",
+   "B": "0.9772",
+   "C": "0.0456",
+   "D": "0.0500"
+  },
+  "answer": "C",
+  "explanation": "0.0456.\nFormula: Two-tailed p-value = 2 × (1 − Φ(|z|))\nStep 1: 1 − 0.9772 = 0.0228.\nStep 2: × 2 = 0.0456.\nWatch out: Double the one-tail area for a two-tailed test."
+ },
+ {
+  "id": "ACS-CM203-220",
+  "topic": "13. Hypothesis Testing",
+  "question": "H₀: σ² = 9, H₁: σ² > 9; n = 21, s² = 15. Given χ²(0.05, 20) = 31.410, the test statistic and decision at 5% are:",
+  "options": {
+   "A": "χ² = 33.33; do not reject H₀",
+   "B": "χ² = 35.00; reject H₀",
+   "C": "χ² = 1.67; do not reject H₀",
+   "D": "χ² = 33.33; reject H₀"
+  },
+  "answer": "D",
+  "explanation": "χ² = 33.33; reject H₀.\nFormula: χ² = (n − 1)s²/σ₀², df n − 1\nStep 1: 20 × 15/9 = 33.33.\nStep 2: 33.33 > 31.410, so reject H₀.\nWatch out: Use n − 1 = 20, not n."
+ },
+ {
+  "id": "ACS-CM203-221",
+  "topic": "13. Hypothesis Testing",
+  "question": "H₀: μ = 100 vs H₁: μ > 100, σ = 10, n = 25, α = 0.05. If the true mean is 103, β is (z rounded to 2 d.p.):",
+  "options": {
+   "A": "0.5596",
+   "B": "0.4404",
+   "C": "0.9332",
+   "D": "0.0500"
+  },
+  "answer": "A",
+  "explanation": "0.5596.\nFormula: x̄_c = μ₀ + 1.645σ/√n; β = Φ[(x̄_c − μ₁)/(σ/√n)]\nStep 1: SE = 2; x̄_c = 100 + 1.645 × 2 = 103.29.\nStep 2: z = (103.29 − 103)/2 = 0.145, read at 0.15.\nStep 3: β = Φ(0.15) = 0.5596; power = 0.4404.\nWatch out: β is the probability of NOT rejecting when H₁ is true."
+ },
+ {
+  "id": "ACS-CM203-222",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "In a one-way ANOVA, SSTR = 40 with k = 3 groups and SSE = 54 with N = 21. The F statistic is:",
+  "options": {
+   "A": "0.7407",
+   "B": "6.6667",
+   "C": "5.1852",
+   "D": "7.4074"
+  },
+  "answer": "B",
+  "explanation": "F = 6.6667.\nFormula: F = [SSTR/(k − 1)] ÷ [SSE/(N − k)]\nStep 1: MSTR = 40/2 = 20.\nStep 2: MSE = 54/18 = 3.\nStep 3: F = 20/3 = 6.6667.\nWatch out: Error df is N − k = 18."
+ },
+ {
+  "id": "ACS-CM203-223",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "Group totals are 40 (n = 4), 60 (n = 5) and 50 (n = 5), N = 14, G = 150. SSTR is:",
+  "options": {
+   "A": "1620.0000",
+   "B": "1607.1429",
+   "C": "12.8571",
+   "D": "-1057.1429"
+  },
+  "answer": "C",
+  "explanation": "SSTR = 12.8571.\nFormula: SSTR = ΣTᵢ²/nᵢ − G²/N\nStep 1: 400 + 720 + 500 = 1,620.\nStep 2: CF = 150²/14 = 1,607.1429.\nStep 3: 1,620 − 1,607.1429 = 12.8571.\nWatch out: Divide each total squared by its own nᵢ."
+ },
+ {
+  "id": "ACS-CM203-224",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "For x: 1, 2, 3, 4 and y: 2, 4, 5, 9, the least-squares slope β̂₁ is:",
+  "options": {
+   "A": "2.0",
+   "B": "5.0",
+   "C": "1.1",
+   "D": "2.2"
+  },
+  "answer": "D",
+  "explanation": "2.2.\nFormula: β̂₁ = Sxy/Sxx\nStep 1: x̄ = 2.5, ȳ = 5.\nStep 2: Sxy = (−1.5)(−3) + (−0.5)(−1) + (0.5)(0) + (1.5)(4) = 11; Sxx = 5.\nStep 3: 11/5 = 2.2.\nWatch out: Use deviations from the means."
+ },
+ {
+  "id": "ACS-CM203-225",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "For the same data (β̂₁ = 2.2, x̄ = 2.5, ȳ = 5), the intercept β̂₀ is:",
+  "options": {
+   "A": "−0.5",
+   "B": "0.5",
+   "C": "5",
+   "D": "2.5"
+  },
+  "answer": "A",
+  "explanation": "−0.5.\nFormula: β̂₀ = ȳ − β̂₁x̄\nStep 1: 5 − 2.2 × 2.5 = 5 − 5.5 = −0.5.\nWatch out: The intercept can be negative."
+ },
+ {
+  "id": "ACS-CM203-226",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "In a regression, SSR = 48.4 and SST = 52.0. R² is:",
+  "options": {
+   "A": "0.0692",
+   "B": "0.9308",
+   "C": "13.4444",
+   "D": "0.4840"
+  },
+  "answer": "B",
+  "explanation": "0.9308.\nFormula: R² = SSR/SST\nStep 1: 48.4/52 = 0.9308.\nWatch out: 1 − R² = SSE/SST is the unexplained part."
+ }
+]

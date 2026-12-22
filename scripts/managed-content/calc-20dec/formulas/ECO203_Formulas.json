@@ -1,0 +1,282 @@
+[
+ {
+  "id": "ECO203-F001",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "3. Goals of Macroeconomics",
+  "name": "Growth rate",
+  "formula": "(Real GDP this year − real GDP last year) ÷ real GDP last year × 100"
+ },
+ {
+  "id": "ECO203-F002",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "3. Goals of Macroeconomics",
+  "name": "Real GDP per capita",
+  "formula": "Real GDP ÷ population"
+ },
+ {
+  "id": "ECO203-F003",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "3. Goals of Macroeconomics",
+  "name": "Unemployment rate",
+  "formula": "Unemployed ÷ labour force × 100"
+ },
+ {
+  "id": "ECO203-F004",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "4. Economic Models and Equilibrium",
+  "name": "Linear market model",
+  "formula": "Qd = a − bP, Qs = −c + dP: P = (a + c) ÷ (b + d)"
+ },
+ {
+  "id": "ECO203-F005",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "4. Economic Models and Equilibrium",
+  "name": "Simple income model",
+  "formula": "Y = C + I with C = a + bY: Y = (a + I) ÷ (1 − b)"
+ },
+ {
+  "id": "ECO203-F006",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "5. National Income Accounting",
+  "name": "GDP (expenditure)",
+  "formula": "C + I + G + (X − M)"
+ },
+ {
+  "id": "ECO203-F007",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "5. National Income Accounting",
+  "name": "GNP",
+  "formula": "GDP + net factor income from abroad"
+ },
+ {
+  "id": "ECO203-F008",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "5. National Income Accounting",
+  "name": "NNP / NDP",
+  "formula": "GNP − depreciation; GDP − depreciation"
+ },
+ {
+  "id": "ECO203-F009",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "5. National Income Accounting",
+  "name": "National income (factor cost)",
+  "formula": "NNP at market prices − indirect taxes + subsidies"
+ },
+ {
+  "id": "ECO203-F010",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "5. National Income Accounting",
+  "name": "Personal income",
+  "formula": "NI − undistributed profits − corporate tax − social security contributions + transfer payments"
+ },
+ {
+  "id": "ECO203-F011",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "5. National Income Accounting",
+  "name": "Disposable income",
+  "formula": "Personal income − personal income tax"
+ },
+ {
+  "id": "ECO203-F012",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "5. National Income Accounting",
+  "name": "Per capita income",
+  "formula": "National income ÷ population"
+ },
+ {
+  "id": "ECO203-F013",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "6. Components and Derivatives of GDP",
+  "name": "Nominal GDP",
+  "formula": "Σ current prices × current quantities"
+ },
+ {
+  "id": "ECO203-F014",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "6. Components and Derivatives of GDP",
+  "name": "Real GDP",
+  "formula": "Σ base-year prices × current quantities"
+ },
+ {
+  "id": "ECO203-F015",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "6. Components and Derivatives of GDP",
+  "name": "GDP deflator",
+  "formula": "Nominal GDP ÷ real GDP × 100"
+ },
+ {
+  "id": "ECO203-F016",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "6. Components and Derivatives of GDP",
+  "name": "Real from nominal",
+  "formula": "Real = nominal ÷ price index × 100"
+ },
+ {
+  "id": "ECO203-F017",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "6. Components and Derivatives of GDP",
+  "name": "CPI",
+  "formula": "Cost of basket this year ÷ cost in base year × 100"
+ },
+ {
+  "id": "ECO203-F018",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "6. Components and Derivatives of GDP",
+  "name": "Inflation rate",
+  "formula": "(Index this year − index last year) ÷ index last year × 100"
+ },
+ {
+  "id": "ECO203-F019",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "6. Components and Derivatives of GDP",
+  "name": "Today's naira",
+  "formula": "Amount then × (price level now ÷ price level then)"
+ },
+ {
+  "id": "ECO203-F020",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "6. Components and Derivatives of GDP",
+  "name": "Real interest rate",
+  "formula": "≈ nominal interest rate − inflation rate"
+ },
+ {
+  "id": "ECO203-F021",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "7. Consumption Theories",
+  "name": "Consumption function",
+  "formula": "C = a + bY"
+ },
+ {
+  "id": "ECO203-F022",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "7. Consumption Theories",
+  "name": "APC and MPC",
+  "formula": "APC = C ÷ Y; MPC = ΔC ÷ ΔY"
+ },
+ {
+  "id": "ECO203-F023",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "7. Consumption Theories",
+  "name": "Break-even income",
+  "formula": "Y = a ÷ (1 − b) (where C = Y, S = 0)"
+ },
+ {
+  "id": "ECO203-F024",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "8. Savings and Investment Theories",
+  "name": "Saving function",
+  "formula": "S = Y − C = −a + (1 − b)Y"
+ },
+ {
+  "id": "ECO203-F025",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "8. Savings and Investment Theories",
+  "name": "APS and MPS",
+  "formula": "APS = S ÷ Y; MPS = ΔS ÷ ΔY; APC + APS = 1; MPC + MPS = 1"
+ },
+ {
+  "id": "ECO203-F026",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "8. Savings and Investment Theories",
+  "name": "MEC (one year)",
+  "formula": "(Expected return − cost) ÷ cost × 100; invest while MEC > r"
+ },
+ {
+  "id": "ECO203-F027",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "8. Savings and Investment Theories",
+  "name": "Two-sector equilibrium",
+  "formula": "Y = (a + I) ÷ (1 − b); S = I"
+ },
+ {
+  "id": "ECO203-F028",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "9. The Multiplier Concept",
+  "name": "Investment multiplier",
+  "formula": "k = 1 ÷ (1 − MPC) = 1 ÷ MPS"
+ },
+ {
+  "id": "ECO203-F029",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "9. The Multiplier Concept",
+  "name": "Change in income",
+  "formula": "ΔY = k × ΔI; ΔC = MPC × ΔY; ΔS = MPS × ΔY"
+ },
+ {
+  "id": "ECO203-F030",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "9. The Multiplier Concept",
+  "name": "Required injection",
+  "formula": "ΔI = income gap ÷ k"
+ },
+ {
+  "id": "ECO203-F031",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "9. The Multiplier Concept",
+  "name": "MPC from data",
+  "formula": "k = ΔY ÷ ΔI; MPS = 1 ÷ k; MPC = 1 − MPS"
+ },
+ {
+  "id": "ECO203-F032",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "10. The Three-Sector Model",
+  "name": "Disposable income",
+  "formula": "Yd = Y − T (+ TR)"
+ },
+ {
+  "id": "ECO203-F033",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "10. The Three-Sector Model",
+  "name": "Lump-sum tax equilibrium",
+  "formula": "Y = (a − bT + bTR + I + G) ÷ (1 − b)"
+ },
+ {
+  "id": "ECO203-F034",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "10. The Three-Sector Model",
+  "name": "Government spending multiplier",
+  "formula": "1 ÷ (1 − b)"
+ },
+ {
+  "id": "ECO203-F035",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "10. The Three-Sector Model",
+  "name": "Tax multiplier",
+  "formula": "−b ÷ (1 − b)"
+ },
+ {
+  "id": "ECO203-F036",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "10. The Three-Sector Model",
+  "name": "Transfer multiplier",
+  "formula": "b ÷ (1 − b)"
+ },
+ {
+  "id": "ECO203-F037",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "10. The Three-Sector Model",
+  "name": "Balanced-budget multiplier",
+  "formula": "1"
+ },
+ {
+  "id": "ECO203-F038",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "10. The Three-Sector Model",
+  "name": "Proportional tax equilibrium",
+  "formula": "Y = (a + I + G) ÷ [1 − b(1 − t)]; multiplier 1 ÷ [1 − b(1 − t)]"
+ },
+ {
+  "id": "ECO203-F039",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "10. The Three-Sector Model",
+  "name": "Budget balance",
+  "formula": "T − G (negative = deficit)"
+ },
+ {
+  "id": "ECO203-F040",
+  "course": "ECO203 Introduction to Macroeconomics I",
+  "topic": "10. The Three-Sector Model",
+  "name": "Closing a gap",
+  "formula": "ΔG = income gap ÷ spending multiplier"
+ }
+]

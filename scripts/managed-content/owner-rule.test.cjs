@@ -227,6 +227,7 @@ test('the build-time study module lists what every course publishes after every 
   // Dec 2026 her LAG-FIN343 update adds 20 questions and seven theory questions. Part A of the rest of her 13 Dec update
   // adds questions to six banks and BUA203's copy, ACC-CM303, GST102's guide and the first theory of BUA201, BUA205 and
   // ACC-CM303, and LAG-PRM109 publishes LAG-BUA111's guide and bank as a copy.
+  // The calculations update of 20 Dec 2026 adds her questions, topics and theory to the courses it changes.
   const { copies, later } = buildImports(manifest)
   const layers = require('./layers.cjs').contentLayers(manifest)
   const { publishedWithTheory, publishedWithTheory1Dec, theory1DecPlan, theoryPlan } = require('./theory-packs.cjs')
@@ -236,27 +237,28 @@ test('the build-time study module lists what every course publishes after every 
   const baseline = publishedWithTheory1Dec(publishedWithTheory(layers.after, theory), theory1DecPlan(banks, theory))
   const afterBatch8 = batch8.publishedWithReplacement(baseline, batch8.replacementPlan(layers, baseline))
   const afterBatch9 = batch9.publishedWithCorrection(afterBatch8, batch9.correctionPlan(layers, afterBatch8))
-  // After every layer: the 8 Dec handoff, then part A of the rest of the 13 Dec update (update-13dec-a.cjs).
-  assert.equal(module, publishedStudyModule(require('./update-13dec-a.cjs').publishedAfterAll(layers)))
+  // After every layer: the 8 Dec handoff, part A of the rest of the 13 Dec update (update-13dec-a.cjs), then
+  // the calculations update of 20 Dec 2026 (calc-20dec.cjs).
+  assert.equal(module, publishedStudyModule(require('./calc-20dec.cjs').publishedAfterAll(layers)))
   const guideCopies = guideCopyPlans(layers.allGuides, [...copies, ...later.filter(plan => plan.copyOf && !plan.revises)], manifest)
     .filter(plan => !plan.newCourse)
   assert.deepEqual(publishedWithCopies(after, copies, guideCopies).courses.map(course => course.slug),
     layers.after.courses.map(course => course.slug).slice(0, after.registry.length), 'the later courses come after the others')
-  assert.match(module, /"business-statistics": \{ notes: 8, cbt: 939, theory: 0 \},/)
+  assert.match(module, /"business-statistics": \{ notes: 8, cbt: 939, theory: 11 \},/)
   assert.match(module, /"use-of-english": \{ notes: 14, cbt: 1025, theory: 0 \},/)
   assert.match(module, /"entrepreneurship-innovation": \{ notes: 7, cbt: 389, theory: 0 \},/)
   assert.match(module, /"principles-economics": \{ notes: 10, cbt: 136, theory: 0 \},/)
   assert.match(module, /"labour-history": \{ notes: 6, cbt: 112, theory: 0 \},/)
   assert.match(module, /"consumer-behaviour": \{ notes: 8, cbt: 142, theory: 24 \},/)
-  assert.match(module, /"introduction-finance": \{ notes: 8, cbt: 381, theory: 24 \},/)
-  assert.match(module, /"introduction-finance-fin-cm101": \{ notes: 8, cbt: 381, theory: 24 \},/)
+  assert.match(module, /"introduction-finance": \{ notes: 8, cbt: 455, theory: 36 \},/)
+  assert.match(module, /"introduction-finance-fin-cm101": \{ notes: 8, cbt: 455, theory: 36 \},/)
   assert.match(module, /"introduction-microeconomics": \{ notes: 12, cbt: 859, theory: 33 \},/)
   assert.match(module, /"introduction-sociology-1": \{ notes: 7, cbt: 537, theory: 0 \},/)
-  assert.match(module, /"financial-management": \{ notes: 18, cbt: 201, theory: 36 \},/)
-  assert.match(module, /"statistics-2": \{ notes: 10, cbt: 113, theory: 29 \},/)
+  assert.match(module, /"financial-management": \{ notes: 19, cbt: 285, theory: 36 \},/)
+  assert.match(module, /"statistics-2": \{ notes: 10, cbt: 164, theory: 33 \},/)
   assert.match(module, /"innovation-management": \{ notes: 10, cbt: 119, theory: 28 \},/)
   assert.match(module, /"labour-administration-inspection": \{ notes: 13, cbt: 147, theory: 38 \},/)
-  assert.match(module, /"introduction-macroeconomics": \{ notes: 11, cbt: 177, theory: 33 \},/)
+  assert.match(module, /"introduction-macroeconomics": \{ notes: 11, cbt: 219, theory: 33 \},/)
   assert.match(module, /"economics-insurance-acs-cm207": \{ notes: 8, cbt: 105, theory: 24 \},/)
   assert.match(module, /"economics-insurance": \{ notes: 8, cbt: 105, theory: 24 \},/)
   assert.match(module, /"foundation-employment-relations": \{ notes: 11, cbt: 72, theory: 34 \},/)
@@ -265,6 +267,6 @@ test('the build-time study module lists what every course publishes after every 
   assert.match(module, /"philosophy-logic-science": \{ notes: 7, cbt: 55, theory: 0 \},/)
   // The theory of the 30 courses her checklist marks, BUA303, BUA310 and BUA319 (owner, 1 Dec 2026), and the three copies;
   // her pack of 1 Dec's 18 more courses and ACS-CM207's copy.
-  assert.equal((module.match(/theory: [1-9]/g) ?? []).length, 61)
+  assert.equal((module.match(/theory: [1-9]/g) ?? []).length, 68)
   assert.equal((module.match(/^ {2}"/gm) ?? []).length, after.registry.length + 66)
 })

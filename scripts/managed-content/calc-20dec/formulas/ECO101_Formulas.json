@@ -1,0 +1,282 @@
+[
+ {
+  "id": "ECO101-F001",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "1. Nature of Economic Science",
+  "name": "Opportunity cost",
+  "formula": "Value of the next best alternative given up (money spent + earnings lost, counting only what changes)"
+ },
+ {
+  "id": "ECO101-F002",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "1. Nature of Economic Science",
+  "name": "Relative price",
+  "formula": "Price of X ÷ price of Y"
+ },
+ {
+  "id": "ECO101-F003",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "1. Nature of Economic Science",
+  "name": "Opportunity cost in production",
+  "formula": "Units of Y given up ÷ units of X gained"
+ },
+ {
+  "id": "ECO101-F004",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "1. Nature of Economic Science",
+  "name": "Marginal cost",
+  "formula": "Change in total cost ÷ change in quantity"
+ },
+ {
+  "id": "ECO101-F005",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "1. Nature of Economic Science",
+  "name": "Decision at the margin",
+  "formula": "Act whenever MB > MC"
+ },
+ {
+  "id": "ECO101-F006",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "2. Methodology of Economics",
+  "name": "Slope",
+  "formula": "Δy ÷ Δx (rise over run)"
+ },
+ {
+  "id": "ECO101-F007",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "2. Methodology of Economics",
+  "name": "New value of y",
+  "formula": "Old y + slope × Δx"
+ },
+ {
+  "id": "ECO101-F008",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "3. Areas of Specialisation in Economics",
+  "name": "Comparative advantage",
+  "formula": "Specialise where opportunity cost is lower"
+ },
+ {
+  "id": "ECO101-F009",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "4. Historical development of economic thought",
+  "name": "Wages fund",
+  "formula": "Average wage = wages fund ÷ number of workers"
+ },
+ {
+  "id": "ECO101-F010",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "4. Historical development of economic thought",
+  "name": "Ricardian rent",
+  "formula": "Rent = plot's output − output of the marginal plot"
+ },
+ {
+  "id": "ECO101-F011",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "5. Demand, Supply and Market Equilibrium",
+  "name": "Equilibrium",
+  "formula": "Set Qd = Qs; solve for P; substitute for Q"
+ },
+ {
+  "id": "ECO101-F012",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "5. Demand, Supply and Market Equilibrium",
+  "name": "Shortage and surplus",
+  "formula": "Shortage = Qd − Qs (below equilibrium); surplus = Qs − Qd (above equilibrium)"
+ },
+ {
+  "id": "ECO101-F013",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "name": "Price elasticity of demand",
+  "formula": "Ed = %ΔQd ÷ %ΔP = (ΔQ/ΔP) × (P/Q), in absolute value"
+ },
+ {
+  "id": "ECO101-F014",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "name": "Arc elasticity",
+  "formula": "(ΔQ/ΔP) × (P1 + P2)/(Q1 + Q2)"
+ },
+ {
+  "id": "ECO101-F015",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "name": "Point elasticity from a function",
+  "formula": "Ed = (dQ/dP) × (P/Q)"
+ },
+ {
+  "id": "ECO101-F016",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "name": "Marginal revenue and elasticity",
+  "formula": "MR = P(1 − 1/Ed); MR = 0 where Ed = 1"
+ },
+ {
+  "id": "ECO101-F017",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "name": "Income elasticity",
+  "formula": "Ey = %ΔQ ÷ %ΔY (negative: inferior; 0–1: necessity; > 1: luxury)"
+ },
+ {
+  "id": "ECO101-F018",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "name": "Cross elasticity",
+  "formula": "Exy = %ΔQx ÷ %ΔPy (positive: substitutes; negative: complements)"
+ },
+ {
+  "id": "ECO101-F019",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "name": "Elasticity of supply",
+  "formula": "Es = %ΔQs ÷ %ΔP"
+ },
+ {
+  "id": "ECO101-F020",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "6. Elasticity of Demand and Supply, and Tax Incidence",
+  "name": "Tax incidence",
+  "formula": "Taxed supply uses (P − t); buyers bear rise in price paid; sellers bear fall in price kept; buyers' share = Es ÷ (Es + Ed)"
+ },
+ {
+  "id": "ECO101-F021",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "7. Consumer Behaviour: Utility and Indifference Curves",
+  "name": "Equi-marginal principle",
+  "formula": "MUx/Px = MUy/Py = λ, with M = PxX + PyY"
+ },
+ {
+  "id": "ECO101-F022",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "7. Consumer Behaviour: Utility and Indifference Curves",
+  "name": "Indifference-curve equilibrium",
+  "formula": "MRSxy = MUx/MUy = Px/Py"
+ },
+ {
+  "id": "ECO101-F023",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "7. Consumer Behaviour: Utility and Indifference Curves",
+  "name": "U = XY shortcut",
+  "formula": "X = M ÷ (2Px); Y = M ÷ (2Py)"
+ },
+ {
+  "id": "ECO101-F024",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "7. Consumer Behaviour: Utility and Indifference Curves",
+  "name": "Consumer surplus",
+  "formula": "Willingness to pay − amount actually paid"
+ },
+ {
+  "id": "ECO101-F025",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "name": "Marginal and average product",
+  "formula": "MP = ΔTP ÷ ΔL; AP = TP ÷ L"
+ },
+ {
+  "id": "ECO101-F026",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "name": "Linear production",
+  "formula": "Y = A × N: MC = W ÷ A"
+ },
+ {
+  "id": "ECO101-F027",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "name": "Cost identities",
+  "formula": "TC = FC + VC; AFC = FC ÷ Q; AVC = VC ÷ Q; ATC = TC ÷ Q = AFC + AVC; MC = ΔTC ÷ ΔQ"
+ },
+ {
+  "id": "ECO101-F028",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "name": "Revenue",
+  "formula": "TR = P × Q; AR = TR ÷ Q = P; MR = ΔTR ÷ ΔQ"
+ },
+ {
+  "id": "ECO101-F029",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "name": "Profit",
+  "formula": "Accounting = TR − explicit costs; economic = TR − explicit − implicit costs"
+ },
+ {
+  "id": "ECO101-F030",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "name": "Factor rewards",
+  "formula": "VMP = MP × P; MRP = ΔTR ÷ ΔL; hire where MRP = wage"
+ },
+ {
+  "id": "ECO101-F031",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "8. Production, Costs and the Rewards of Factors",
+  "name": "Economic rent",
+  "formula": "Actual earnings − transfer earnings"
+ },
+ {
+  "id": "ECO101-F032",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "9. Partial Equilibrium Analysis",
+  "name": "Per-unit tax on producers",
+  "formula": "Replace P with (P − t) in the supply function"
+ },
+ {
+  "id": "ECO101-F033",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "9. Partial Equilibrium Analysis",
+  "name": "Per-unit subsidy",
+  "formula": "Replace P with (P + s) in the supply function"
+ },
+ {
+  "id": "ECO101-F034",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "9. Partial Equilibrium Analysis",
+  "name": "Tax revenue and subsidy cost",
+  "formula": "Tax × new quantity; subsidy × new quantity"
+ },
+ {
+  "id": "ECO101-F035",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "name": "Profit maximisation",
+  "formula": "MR = MC (MC rising); perfect competition: P = MR = MC"
+ },
+ {
+  "id": "ECO101-F036",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "name": "Shutdown rule",
+  "formula": "Produce in the short run only if P ≥ minimum AVC"
+ },
+ {
+  "id": "ECO101-F037",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "name": "Linear demand and MR",
+  "formula": "P = a − bQ gives MR = a − 2bQ"
+ },
+ {
+  "id": "ECO101-F038",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "name": "Price discrimination",
+  "formula": "Set MR = MC in each market; higher price where demand is less elastic"
+ },
+ {
+  "id": "ECO101-F039",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "name": "Deadweight loss",
+  "formula": "½ × (monopoly price − MC) × (competitive output − monopoly output)"
+ },
+ {
+  "id": "ECO101-F040",
+  "course": "ECO101 Principles of Economics I",
+  "topic": "10. Market Structures, Efficiency and Market Failure",
+  "name": "Social cost",
+  "formula": "Private cost + external cost; Pigovian tax = external cost"
+ }
+]

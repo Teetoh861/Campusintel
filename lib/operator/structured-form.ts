@@ -3,12 +3,15 @@ import { courseOverviewContent, noteContent } from './editor-contract'
 import type { CourseOverviewPayload, NotePayload } from './editor-contract'
 
 export type OverviewDraft = {
+  // An official-outline map is imported with its guide and kept as it is; the form does not edit it.
+  outlineMap?: CourseOverviewPayload['outlineMap']
   topics?: CourseOverviewPayload['topics']
   examFocus?: CourseOverviewPayload['examFocus']
   keyTakeaways?: CourseOverviewPayload['keyTakeaways']
   formulaSheet?: CourseOverviewPayload['formulaSheet']
   outcomes?: CourseOverviewPayload['outcomes']
   assessment?: CourseOverviewPayload['assessment']
+  lawNote?: CourseOverviewPayload['lawNote']
 }
 
 export type NoteFormat = 'generic' | 'topic_note' | 'calculator_trick'
@@ -24,12 +27,14 @@ export function initialOverviewDraft(payload?: unknown): OverviewDraft | null {
   if (!parsed.success) return null
   const value = parsed.data
   return {
+    outlineMap: value.outlineMap === undefined ? undefined : structuredClone(value.outlineMap),
     topics: value.topics?.map(entry => ({ ...entry })),
     examFocus: value.examFocus?.slice(),
     keyTakeaways: value.keyTakeaways?.map(entry => ({ ...entry })),
     formulaSheet: value.formulaSheet?.map(entry => ({ ...entry })),
     outcomes: value.outcomes?.slice(),
     assessment: value.assessment?.slice(),
+    lawNote: value.lawNote === undefined ? undefined : { title: value.lawNote.title, items: value.lawNote.items.slice() },
   }
 }
 
@@ -65,12 +70,14 @@ export function initialNoteDraft(payload?: unknown): NoteDraft | null {
 export function overviewPayload(title: string, body: string, draft: OverviewDraft): CourseOverviewPayload {
   return {
     title, body,
+    ...(draft.outlineMap === undefined ? {} : { outlineMap: draft.outlineMap }),
     ...(draft.topics === undefined ? {} : { topics: draft.topics }),
     ...(draft.examFocus === undefined ? {} : { examFocus: draft.examFocus }),
     ...(draft.keyTakeaways === undefined ? {} : { keyTakeaways: draft.keyTakeaways }),
     ...(draft.formulaSheet === undefined ? {} : { formulaSheet: draft.formulaSheet }),
     ...(draft.outcomes === undefined ? {} : { outcomes: draft.outcomes }),
     ...(draft.assessment === undefined ? {} : { assessment: draft.assessment }),
+    ...(draft.lawNote === undefined ? {} : { lawNote: draft.lawNote }),
   }
 }
 

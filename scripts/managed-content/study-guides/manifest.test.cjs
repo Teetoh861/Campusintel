@@ -13,7 +13,7 @@ const { PACK_1DEC_UPDATES } = require('./pack-1dec.cjs')
 test('the manifest lists every committed guide file with its SHA-256', () => {
   const manifest = checkManifest()
   assert.equal(manifest.algorithm, 'sha256')
-  assert.equal(Object.keys(manifest.files).length, 1009, '86 covers and 923 topics')
+  assert.equal(Object.keys(manifest.files).length, 1012, '86 covers and 926 topics')
   assert.ok(Object.keys(manifest.files).every(name => /^[A-Z][A-Z0-9-]+\/T\d+\.md$/.test(name)), 'markdown only')
   assert.ok(Object.values(manifest.files).every(digest => /^[0-9a-f]{64}$/.test(digest)))
   assert.equal(fs.readdirSync(SOURCE_DIR).length, 86)
@@ -51,7 +51,7 @@ test('a changed, missing or extra source file is refused', () => {
     fs.rmSync(path.join(copy, 'GST111', 'T16.md'))
     fs.rmSync(path.join(copy, 'GST111', 'T14.md'))
     assert.throws(() => checkManifest(copy, MANIFEST_PATH), /differ from/)
-    assert.equal(Object.keys(sourceDigests(copy)).length, 1008)
+    assert.equal(Object.keys(sourceDigests(copy)).length, 1011)
   } finally { fs.rmSync(copy, { recursive: true, force: true }) }
 })
 

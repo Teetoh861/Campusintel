@@ -26,8 +26,7 @@ const repositoryOnly = content => ({ repository: shelved, content })
 const FORMULA = 'BEQ = FC / (P − v)', TRICK = 'BEQ = FC ÷ (P − v) × 1', EXAMPLE = 'FC = ₦1,000,000; P − v = ₦2,000 → 500 units'
 const learning = {
   overview: { title: 'Overview', body: 'Published overview body.\nSecond paragraph.', topics: [{ chapter: '1', description: 'Chapter one' }],
-    examFocus: ['Focus area'], keyTakeaways: [{ title: 'Takeaway', description: 'Remember this' }],
-    formulaSheet: [{ name: 'Break-even', formula: FORMULA, explanation: 'Contribution', example: 'x² + y²' }] },
+    examFocus: ['Focus area'], keyTakeaways: [{ title: 'Takeaway', description: 'Remember this' }] },
   notes: [
     { itemId: 'n1', publishedRevision: 1, title: 'Plain note', body: 'Plain body' },
     { itemId: 'n2', publishedRevision: 1, title: 'Topic note', body: 'Topic body', noteType: 'topic_note', keyPoints: ['Point A', 'Point B'], examTip: 'Tip text' },
@@ -308,7 +307,9 @@ test('the three study cards share one width, and the course page lists no topic 
   assert.doesNotMatch(cards, /<ol|<ul|<li|student-detail-numbered/, 'no list and no extra line between the cards')
   // The overview lists no topics either: not the stored syllabus, not the practice topics. The rest of it stays.
   assert.doesNotMatch(html, /Syllabus topics|Chapter one|>CH 1</)
-  assert.match(text(html), /Course overview Published overview body\. Second paragraph\. Key takeaways 01 Takeaway Remember this Exam focus 01 Focus area Formula sheet Break-even/)
+  // Formulas show in one place, their own page: the overview lists none.
+  assert.match(text(html), /Course overview Published overview body\. Second paragraph\. Key takeaways 01 Takeaway Remember this Exam focus 01 Focus area Reading list/)
+  assert.doesNotMatch(html, /Formula sheet|Break-even/)
   assert.doesNotMatch(html, /Explore the topics/, 'no line about topics the overview no longer has')
   for (const file of ['page.tsx', 'sections.tsx']) {
     assert.doesNotMatch(fs.readFileSync(path.join(__dirname, file), 'utf8'), /OFFICIAL_BANK_SECTIONS|overviewBankTopics|bankTopics/, file)
@@ -327,14 +328,25 @@ test('notes are one compact card that opens the topic list; no note is read on t
   assert.doesNotMatch(rows, /^\.student-topic-(list|card|row) \{[^}]*max-width/m, 'neither sets a width of its own')
   for (const body of ['Plain body', 'Topic body', 'Point A', 'Trick body', 'Tip text']) assert.ok(!html.includes(body), body)
   assert.doesNotMatch(html, /data-note-item/, 'the plan-use tracker runs on the topic page, not here')
-  const rails = [...html.matchAll(/<code>(.*?)<\/code>/g)].map(match => match[1].replace(/<[^>]*>/g, ''))
-  assert.ok(rails.includes(FORMULA), 'overview formula inside the formula rail')
-  assert.match(html, /x² \+ y²/)
-  assert.doesNotMatch(html, /\\\(|\\frac|katex/)
+  assert.doesNotMatch(html, /<code>|\\\(|\\frac|katex/, 'no formula on the course page: they have their own page')
   assert.match(html, /Published overview body\.\nSecond paragraph\./)
   assert.match(html, /Focus area/)
   assert.match(html, /Remember this/)
   assert.doesNotMatch(html, /<form\b|<input\b|<textarea\b|model answer|rubric|score/i)
+}))
+
+test('a course with formulas: the study guide card adds one row that opens the Formulas page, its line the count', async () => fixture(async f => {
+  f.state.result = { ...f.state.result, learning: { ...learning, overview: { ...learning.overview,
+    formulaSheet: [{ name: 'Break-even', formula: FORMULA, explanation: 'Contribution', example: 'x² + y²', topic: 1 },
+      { name: 'Margin of safety', formula: 'MOS = Actual − BEQ' }] } } }
+  const html = await f.html()
+  const card = html.slice(html.indexOf('id="notes"'), html.indexOf('id="cbtPractice"'))
+  assert.deepEqual(anchors(card).map(link => text(link).trim()), ['Open study guide 3 topics', 'Formulas 2 formulas'])
+  assert.match(card, /class="student-topic-card student-topic-choices"/, 'two rows in one card, as Practice has')
+  assert.ok(anchors(card)[1].includes('href="/courses/central-route/formulas"'))
+  // The formulas themselves show on their page only: the overview lists none.
+  assert.doesNotMatch(html, /Formula sheet|BEQ|Margin of safety|<code>/)
+  assert.match(text(html), /Course overview Published overview body\. Second paragraph\./)
 }))
 
 test('study families appear only from central flags, and Notes never comes from the overview', async () => fixture(async f => {

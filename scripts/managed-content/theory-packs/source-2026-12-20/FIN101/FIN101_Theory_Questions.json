@@ -1,0 +1,162 @@
+[
+ {
+  "id": "FIN101-T001",
+  "topic": "1. Overview of Finance",
+  "question": "(a) Differentiate between the terms *finance* and *financial management*. (4 marks)\n\n(b) Explain the FOUR major decisions of the finance function, giving an example of each. (8 marks)\n\n(c) Mention and briefly explain THREE functions of the financial manager in a limited liability company. (3 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Finance and financial management**\n\n- **Finance** is the provision and management of money: how individuals, businesses and governments raise funds, allocate them and use them over time. It covers personal finance, corporate (business) finance and public finance.\n- **Financial management** is the part of business management that plans, raises, uses and controls the funds of a firm so that the firm reaches its objective, normally the maximisation of shareholders' wealth. It applies the principles of finance to the decisions of one organisation.\n\nFinance is the broad field; financial management is its application to the running of a firm.\n\n**(b) The four decisions of the finance function**\n\n1. **Investment decision:** deciding which assets to invest in, both long-term (capital budgeting) and current assets (working capital). *Example:* whether to buy a new production line.\n2. **Financing decision:** deciding where to get the funds and in what mix of debt and equity (capital structure). *Example:* issuing shares versus taking a bank loan.\n3. **Dividend decision:** deciding how much profit to pay out to shareholders and how much to retain for reinvestment. *Example:* paying a dividend of ₦0.50 per share and retaining the rest.\n4. **Liquidity (working capital) decision:** managing current assets and current liabilities so that the firm can pay its bills as they fall due without holding idle cash. *Example:* setting the credit period allowed to customers.\n\n**(c) Functions of the financial manager**\n\n1. **Financial planning and forecasting:** estimating how much money the firm needs and when.\n2. **Raising funds:** choosing and obtaining the best sources of finance at the lowest cost.\n3. **Investing funds:** appraising and selecting projects that add value.\n4. **Managing working capital:** cash, inventory, receivables and payables.\n5. **Financial control:** comparing actual results with budgets and taking action.\n6. **Dividend policy and relations with the capital market.**\n\n(Any three, one mark each.)",
+  "marking_points": [
+   "(a) Finance as the broad field of money management (2 marks)",
+   "(a) Financial management as planning, raising, using and controlling a firm's funds (2 marks)",
+   "(b) Each of the four decisions explained with an example (2 marks each) (8 marks)",
+   "(c) Three functions of the financial manager (1 mark each) (3 marks)"
+  ]
+ },
+ {
+  "id": "FIN101-T002",
+  "topic": "2. Objective of a Firm",
+  "question": "(a) Make a clear distinction between the profit maximisation and the shareholders' wealth maximisation objectives of a business firm. (6 marks)\n\n(b) Briefly outline FOUR reasons why the profit maximisation objective has been criticised. (4 marks)\n\n(c) Mention FIVE other objectives a firm may have apart from maximising shareholders' wealth. (5 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Profit maximisation versus wealth maximisation**\n\n| Profit maximisation | Shareholders' wealth maximisation |\n|---|---|\n| Aims at the largest possible profit in a period | Aims at the highest market value of the ordinary shares |\n| Uses accounting profit, which is vague (gross, net, before or after tax) | Uses cash flows, which are clearly defined |\n| Ignores the timing of returns (time value of money) | Considers timing by discounting future cash flows |\n| Ignores risk | Considers risk through the discount rate |\n| Short-term focus | Long-term focus |\n| Ignores dividends and the interest of shareholders | Considers dividends and the value of the shareholders' investment |\n\nWealth maximisation is therefore accepted as the main objective of the firm.\n\n**(b) Criticisms of profit maximisation**\n\n1. **Vague:** \"profit\" has many meanings (gross, operating, net, before or after tax, total or per share).\n2. **Ignores the time value of money:** ₦1 of profit now and ₦1 in five years are treated as equal.\n3. **Ignores risk:** a risky project and a safe one with the same profit look equally good.\n4. **Short-termism:** managers may cut research, training or maintenance to raise this year's profit.\n5. **Ignores social responsibility** and the interests of other stakeholders.\n\n(Any four, one mark each.)\n\n**(c) Other objectives of a firm**\n\n1. Growth in sales or market share.\n2. Survival of the business.\n3. Satisfying customers (quality products at fair prices).\n4. Welfare of employees (fair wages, good conditions).\n5. Social responsibility to the community and the environment.\n6. Maximising managers' own welfare (salary, status), which can cause an **agency problem**.\n7. Technological leadership and innovation.\n\n(Any five, one mark each.)",
+  "marking_points": [
+   "(a) Six clear points of difference (1 mark each) (6 marks)",
+   "(b) Four criticisms (1 mark each) (4 marks)",
+   "(c) Five other objectives (1 mark each) (5 marks)"
+  ]
+ },
+ {
+  "id": "FIN101-T003",
+  "topic": "3. Analysis of Risk in Financial Decision",
+  "question": "Kola is choosing between two shares, A and B. The returns expected under three possible states of the economy are:\n\n| State of economy | Probability | Return on A (%) | Return on B (%) |\n|---|---:|---:|---:|\n| Recession | 0.2 | −5 | 5 |\n| Normal | 0.5 | 15 | 10 |\n| Boom | 0.3 | 25 | 15 |\n\n**Required:**\n\n(a) Calculate the expected return of each share. (4 marks)\n\n(b) Calculate the standard deviation of each share. (6 marks)\n\n(c) Calculate the coefficient of variation of each share and advise Kola which share to choose. (3 marks)\n\n(d) Distinguish between risk and uncertainty. (2 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Expected return: E(R) = Σ p × R**\n\n- E(R_A) = 0.2(−5) + 0.5(15) + 0.3(25) = −1 + 7.5 + 7.5 = **14%**\n- E(R_B) = 0.2(5) + 0.5(10) + 0.3(15) = 1 + 5 + 4.5 = **10.5%**\n\n**(b) Standard deviation: σ = √Σ p(R − E(R))²**\n\n*Share A*\n\n| p | R | R − 14 | (R − 14)² | p(R − 14)² |\n|---:|---:|---:|---:|---:|\n| 0.2 | −5 | −19 | 361 | 72.2 |\n| 0.5 | 15 | 1 | 1 | 0.5 |\n| 0.3 | 25 | 11 | 121 | 36.3 |\n| | | | **Variance** | **109.0** |\n\nσ_A = √109 = **10.44%**\n\n*Share B*\n\n| p | R | R − 10.5 | (R − 10.5)² | p(R − 10.5)² |\n|---:|---:|---:|---:|---:|\n| 0.2 | 5 | −5.5 | 30.25 | 6.05 |\n| 0.5 | 10 | −0.5 | 0.25 | 0.125 |\n| 0.3 | 15 | 4.5 | 20.25 | 6.075 |\n| | | | **Variance** | **12.25** |\n\nσ_B = √12.25 = **3.5%**\n\n**(c) Coefficient of variation: CV = σ ÷ E(R)**\n\n- CV_A = 10.44 ÷ 14 = **0.75**\n- CV_B = 3.5 ÷ 10.5 = **0.33**\n\nA offers a higher return but carries much more risk per unit of return. B has the lower CV, so it gives the better trade-off between risk and return. A risk-averse investor like Kola should choose **share B**. (A risk-seeker might still prefer A for its higher expected return.)\n\n**(d) Risk and uncertainty**\n\n- **Risk** exists when the possible outcomes and their probabilities are known or can be estimated, as in this question.\n- **Uncertainty** exists when the probabilities of the outcomes cannot be estimated, because there is no past data or experience to go on.",
+  "marking_points": [
+   "(a) E(R_A) = 14% and E(R_B) = 10.5% (2 marks each) (4 marks)",
+   "(b) Variance working for A (2 marks), σ_A = 10.44% (1 mark)",
+   "(b) Variance working for B (2 marks), σ_B = 3.5% (1 mark)",
+   "(c) CV_A = 0.75, CV_B = 0.33 and choice of B with reason (3 marks)",
+   "(d) Risk = known probabilities; uncertainty = probabilities unknown (2 marks)"
+  ]
+ },
+ {
+  "id": "FIN101-T004",
+  "topic": "3. Analysis of Risk in Financial Decision",
+  "question": "(a) Distinguish between systematic risk and unsystematic risk, giving TWO examples of each. (4 marks)\n\n(b) Explain how diversification reduces risk, and state which type of risk it cannot remove. (3 marks)\n\n(c) State THREE ways a firm can manage financial risk. (3 marks)",
+  "marks": 10,
+  "model_answer": "**(a) Systematic and unsystematic risk**\n\n- **Systematic (market, undiversifiable) risk** affects all firms in the market because it comes from the economy as a whole. *Examples:* changes in interest rates, inflation, exchange rates, recession, changes in government policy or tax laws, political instability.\n- **Unsystematic (specific, diversifiable) risk** is peculiar to one firm or industry. *Examples:* a strike, the loss of a key customer or manager, a fire at a factory, a product failure, a lawsuit.\n\n**Total risk = systematic risk + unsystematic risk.**\n\n**(b) Diversification**\n\nDiversification means holding a portfolio of different investments instead of putting all the money in one. Bad results on some investments are offset by good results on others, especially when their returns are not perfectly positively correlated. As more investments are added, **unsystematic risk** falls towards zero. Diversification **cannot remove systematic risk**, because that risk affects all investments together.\n\n**(c) Ways to manage financial risk**\n\n1. Diversifying investments and sources of income.\n2. Insurance against insurable losses.\n3. Hedging (forward contracts, futures, options) against changes in exchange rates, interest rates or prices.\n4. Keeping gearing at a safe level and holding enough liquid assets.\n5. Careful project appraisal (sensitivity analysis, using risk-adjusted discount rates).\n\n(Any three, one mark each.)",
+  "marking_points": [
+   "(a) Systematic risk defined with two examples (2 marks)",
+   "(a) Unsystematic risk defined with two examples (2 marks)",
+   "(b) How diversification works (2 marks); cannot remove systematic risk (1 mark)",
+   "(c) Three risk-management methods (1 mark each) (3 marks)"
+  ]
+ },
+ {
+  "id": "FIN101-T005",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "(a) Explain the concept of the time value of money, and state TWO reasons why ₦1 today is worth more than ₦1 in the future. (3 marks)\n\n(b) Mrs Bello invests ₦500,000 for 5 years at 12% per annum. Calculate the amount at the end of 5 years if interest is:\n\n(i) simple; (ii) compounded annually; (iii) compounded quarterly. (6 marks)\n\n(c) Calculate the effective annual rate of 12% compounded quarterly. (2 marks)\n\n(d) Calculate the present value of ₦1,000,000 receivable in 4 years' time if the discount rate is 10% per annum. (2 marks)\n\n(e) How long will it take a sum of money to double at 8% per annum compound interest? (2 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Time value of money**\n\nThe time value of money means that a sum of money received today is worth more than the same sum received in the future, because money in hand today can be invested to earn a return. Reasons:\n\n1. **Investment opportunity:** money received now can earn interest.\n2. **Inflation:** the purchasing power of money falls over time.\n3. **Risk and uncertainty:** a future receipt may not be received.\n4. **Preference for present consumption.**\n\n(Any two.)\n\n**(b) Amount after 5 years**\n\n(i) **Simple interest:** A = P(1 + rt) = 500,000 × (1 + 0.12 × 5) = 500,000 × 1.6 = **₦800,000**.\n\n(ii) **Compounded annually:** A = P(1 + r)ⁿ = 500,000 × 1.12⁵ = 500,000 × 1.762342 = **₦881,170.84**.\n\n(iii) **Compounded quarterly:** A = P(1 + r/m)^(mn) = 500,000 × (1 + 0.12/4)²⁰ = 500,000 × 1.03²⁰ = 500,000 × 1.806111 = **₦903,055.62**.\n\nThe more often interest is compounded, the larger the amount.\n\n**(c) Effective annual rate**\n\nEAR = (1 + r/m)^m − 1 = (1.03)⁴ − 1 = 1.125509 − 1 = **12.55%**.\n\n**(d) Present value**\n\nPV = FV ÷ (1 + r)ⁿ = 1,000,000 ÷ 1.1⁴ = 1,000,000 ÷ 1.4641 = **₦683,013.46**.\n\n**(e) Doubling time**\n\n2 = (1.08)ⁿ, so n = log 2 ÷ log 1.08 = 0.30103 ÷ 0.033424 = **9.01 years** (about 9 years).",
+  "marking_points": [
+   "(a) Meaning of time value of money and two reasons (3 marks)",
+   "(b)(i) ₦800,000 (2 marks)",
+   "(b)(ii) ₦881,170.84 (2 marks)",
+   "(b)(iii) ₦903,055.62 (2 marks)",
+   "(c) EAR 12.55% (2 marks)",
+   "(d) PV ₦683,013.46 (2 marks)",
+   "(e) n = log 2 ÷ log 1.08 = 9.01 years (2 marks)"
+  ]
+ },
+ {
+  "id": "FIN101-T006",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "*Questions (a) and (b) are adapted from Abass Shiro, Problems & Solutions in Financial Management.*\n\n(a) Folake saves ₦5,000 at the end of every year in an account paying 10% per annum.\n\n(i) What will the savings be worth after 3 years? (3 marks)\n\n(ii) If she had started saving ₦5,000 a year at age 35, what would the account be worth when she reaches 65 (30 deposits)? (3 marks)\n\n(b) Aisha has secured a 3-year contract with a monthly salary of ₦8,000 paid at the end of each month and an annual bonus of ₦250,000 paid at the end of each year. What is the present value of the contract if the discount rate is 15% per annum? (6 marks)\n\n(c) Distinguish between an ordinary annuity, an annuity due and a perpetuity. (3 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Future value of an ordinary annuity: FV = A × [(1 + r)ⁿ − 1] ÷ r**\n\n(i) FV = 5,000 × (1.1³ − 1) ÷ 0.1 = 5,000 × 3.31 = **₦16,550**.\n\n(ii) FV = 5,000 × (1.1³⁰ − 1) ÷ 0.1 = 5,000 × (17.449402 − 1) ÷ 0.1 = 5,000 × 164.494023 = **₦822,470.11**.\n\nStarting early makes a large difference, because of compounding over a longer period.\n\n**(b) Present value of the contract: PV = A × [1 − (1 + r)⁻ⁿ] ÷ r**\n\n*Salary:* monthly rate = 15% ÷ 12 = 1.25%; n = 36 months.\n\nPV = 8,000 × [1 − 1.0125⁻³⁶] ÷ 0.0125 = 8,000 × 28.847267 = **₦230,778.14**\n\n*Bonus:* annual rate 15%; n = 3.\n\nPV = 250,000 × [1 − 1.15⁻³] ÷ 0.15 = 250,000 × 2.283225 = **₦570,806.28**\n\n**Present value of the contract = 230,778.14 + 570,806.28 = ₦801,584.42**\n\n**(c) Types of annuity**\n\n- **Ordinary annuity:** equal payments made at the **end** of each period.\n- **Annuity due:** equal payments made at the **beginning** of each period (rent, insurance premiums). Its value = ordinary annuity value × (1 + r).\n- **Perpetuity:** equal payments that continue **for ever**. PV = A ÷ r.",
+  "marking_points": [
+   "(a)(i) Formula and ₦16,550 (3 marks)",
+   "(a)(ii) ₦822,470.11 (3 marks)",
+   "(b) Salary at monthly rate 1.25% over 36 months: ₦230,778.14 (3 marks)",
+   "(b) Bonus annuity: ₦570,806.28 (2 marks); total ₦801,584.42 (1 mark)",
+   "(c) Ordinary annuity, annuity due and perpetuity distinguished (1 mark each) (3 marks)"
+  ]
+ },
+ {
+  "id": "FIN101-T007",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "Musa borrows ₦1,000,000 from a bank to start a business. The loan is to be repaid in four equal annual instalments, paid at the end of each year, and interest is charged at 20% per annum on the outstanding balance.\n\n**Required:**\n\n(a) Calculate the annual instalment. (4 marks)\n\n(b) Prepare a loan amortisation schedule showing the interest, the principal repaid and the balance outstanding each year. (8 marks)\n\n(c) Calculate the total interest paid over the life of the loan. (3 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Annual instalment**\n\nA = P × r ÷ [1 − (1 + r)⁻ⁿ] = 1,000,000 × 0.2 ÷ [1 − 1.2⁻⁴]\n\n1.2⁻⁴ = 0.482253, so 1 − 0.482253 = 0.517747.\n\nA = 200,000 ÷ 0.517747 = **₦386,289.12**\n\n**(b) Loan amortisation schedule**\n\n| Year | Opening balance ₦ | Instalment ₦ | Interest (20%) ₦ | Principal repaid ₦ | Closing balance ₦ |\n|---|---:|---:|---:|---:|---:|\n| 1 | 1,000,000.00 | 386,289.12 | 200,000.00 | 186,289.12 | 813,710.88 |\n| 2 | 813,710.88 | 386,289.12 | 162,742.18 | 223,546.94 | 590,163.94 |\n| 3 | 590,163.94 | 386,289.12 | 118,032.79 | 268,256.33 | 321,907.61 |\n| 4 | 321,907.61 | 386,289.13 | 64,381.52 | 321,907.61 | 0.00 |\n\n(Because of rounding to the nearest kobo, the final instalment is ₦386,289.13.)\n\nEach year: interest = 20% × opening balance; principal = instalment − interest; closing balance = opening balance − principal.\n\n**(c) Total interest**\n\nTotal interest = 200,000 + 162,742.18 + 118,032.79 + 64,381.52 = **₦545,156.49**. Check: total paid (3 × 386,289.12 + 386,289.13 = ₦1,545,156.49) − loan ₦1,000,000 = ₦545,156.49.",
+  "marking_points": [
+   "(a) Correct formula (2 marks) and instalment ₦386,289.12 (2 marks)",
+   "(b) Interest each year at 20% of the opening balance (4 marks)",
+   "(b) Principal and closing balances, ending at zero (4 marks)",
+   "(c) Total interest ₦545,156.49 (3 marks)"
+  ]
+ },
+ {
+  "id": "FIN101-T008",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "*Question (a) is adapted from Abass Shiro, Problems & Solutions in Financial Management.*\n\n(a) Oleku Limited has just bought a machine for ₦7,500,000. Its effective life is 5 years, after which it will have no scrap value. A sinking fund is to be set up to replace the machine at the end of its life. Machine prices are expected to rise in line with inflation at 14% per annum. Calculate the amount to be set aside at the end of each year if the fund earns 25% per annum. (6 marks)\n\n(b) A scholarship fund wants to pay ₦120,000 every year for ever. If money earns 15% per annum, how much must be invested now? (2 marks)\n\n(c) Explain what a sinking fund is. (2 marks)",
+  "marks": 10,
+  "model_answer": "**(a) Sinking fund**\n\n*Step 1: replacement cost in 5 years.* FV = 7,500,000 × 1.14⁵ = 7,500,000 × 1.925415 = **₦14,440,609.37**\n\n*Step 2: annual payment into the fund.* A = FV × r ÷ [(1 + r)ⁿ − 1]\n\n1.25⁵ = 3.051758, so (1.25⁵ − 1) ÷ 0.25 = 8.207031.\n\nA = 14,440,609.37 ÷ 8.207031 = **₦1,759,541.17 per year**\n\n**(b) Perpetuity**\n\nPV = A ÷ r = 120,000 ÷ 0.15 = **₦800,000**\n\n**(c) Sinking fund**\n\nA sinking fund is a fund into which equal amounts are paid at regular intervals and invested at interest, so that a known sum is available on a future date, for example to replace an asset or to redeem debentures.",
+  "marking_points": [
+   "(a) Replacement cost ₦14,440,609.37 (3 marks)",
+   "(a) Sinking fund factor and annual amount ₦1,759,541.17 (3 marks)",
+   "(b) PV = A ÷ r = ₦800,000 (2 marks)",
+   "(c) Meaning of a sinking fund (2 marks)"
+  ]
+ },
+ {
+  "id": "FIN101-T009",
+  "topic": "5. Financial Statement Analysis",
+  "question": "(a) State FOUR users of financial statements and what each wants to know. (4 marks)\n\n(b) Explain THREE methods of analysing financial statements. (3 marks)\n\n(c) State THREE limitations of ratio analysis. (3 marks)",
+  "marks": 10,
+  "model_answer": "**(a) Users of financial statements**\n\n1. **Shareholders and investors:** profitability, dividends and the value of their shares.\n2. **Lenders (banks, debenture holders):** ability to pay interest and repay loans (liquidity and gearing).\n3. **Suppliers:** ability to pay for goods bought on credit.\n4. **Management:** performance, efficiency and areas needing control.\n5. **Employees:** job security and ability to pay wages.\n6. **Government and tax authorities:** taxable profit and economic statistics.\n\n(Any four, one mark each.)\n\n**(b) Methods of analysis**\n\n1. **Horizontal (trend) analysis:** comparing figures across several years to see the direction of change.\n2. **Vertical (common-size) analysis:** expressing each item as a percentage of a base figure in the same year (sales in the income statement, total assets in the statement of financial position).\n3. **Ratio analysis:** relating one figure to another (liquidity, activity, profitability, gearing and stock market ratios).\n4. **Cash flow analysis:** studying the sources and uses of cash.\n\n(Any three, one mark each.)\n\n**(c) Limitations of ratio analysis**\n\n1. Ratios are based on **historical** figures and may not show the future.\n2. Different **accounting policies** (depreciation, inventory valuation) make comparison between firms difficult.\n3. **Inflation** distorts comparisons over time.\n4. A ratio on its own gives little information; it needs a standard for comparison.\n5. Ratios show symptoms, not causes, and ignore **non-financial factors** such as management quality.\n6. Year-end figures may be **window-dressed**.\n\n(Any three, one mark each.)",
+  "marking_points": [
+   "(a) Four users with their needs (1 mark each) (4 marks)",
+   "(b) Three methods of analysis (1 mark each) (3 marks)",
+   "(c) Three limitations (1 mark each) (3 marks)"
+  ]
+ },
+ {
+  "id": "FIN101-T010",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "The following are extracts from the financial statements of Zenith Foods Plc for the year ended 31 December 2025:\n\n**Income statement**\n\n| | ₦ |\n|---|---:|\n| Sales (all on credit) | 3,000,000 |\n| Cost of sales | (1,800,000) |\n| Gross profit | 1,200,000 |\n| Operating expenses | (600,000) |\n| Operating profit (EBIT) | 600,000 |\n| Interest | (100,000) |\n| Profit before tax | 500,000 |\n| Tax (30%) | (150,000) |\n| Profit after tax | 350,000 |\n\n**Statement of financial position**\n\n| | ₦ |\n|---|---:|\n| Non-current assets | 2,000,000 |\n| Inventory | 400,000 |\n| Trade receivables | 500,000 |\n| Cash | 100,000 |\n| **Total assets** | **3,000,000** |\n| Ordinary shares of ₦1 each | 1,000,000 |\n| Retained earnings | 500,000 |\n| 10% debentures | 1,000,000 |\n| Trade payables | 400,000 |\n| Bank overdraft | 100,000 |\n| **Total equity and liabilities** | **3,000,000** |\n\nAdditional information: opening inventory was ₦300,000; the dividend for the year is ₦0.14 per share; the market price of each share is ₦3.50.\n\n**Required:** Calculate and briefly comment on:\n\n(a) the current ratio and the quick ratio; (4 marks)\n\n(b) the inventory turnover (in times and days) and the receivables collection period; (4 marks)\n\n(c) the gross profit margin, net profit margin, return on capital employed and return on equity; (5 marks)\n\n(d) the gearing ratio and interest cover; (3 marks)\n\n(e) earnings per share, price/earnings ratio, dividend yield and dividend cover. (4 marks)",
+  "marks": 20,
+  "model_answer": "**Key figures:** current assets = 400,000 + 500,000 + 100,000 = ₦1,000,000; current liabilities = 400,000 + 100,000 = ₦500,000; equity = 1,000,000 + 500,000 = ₦1,500,000; capital employed = total assets − current liabilities = ₦2,500,000.\n\n**(a) Liquidity**\n\n- Current ratio = 1,000,000 ÷ 500,000 = **2 : 1**\n- Quick ratio = (1,000,000 − 400,000) ÷ 500,000 = **1.2 : 1**\n\nBoth meet or exceed the usual standards (2:1 and 1:1), so the firm can comfortably pay its short-term debts.\n\n**(b) Activity**\n\n- Average inventory = (300,000 + 400,000) ÷ 2 = ₦350,000\n- Inventory turnover = 1,800,000 ÷ 350,000 = **5.14 times**; inventory days = 365 ÷ 5.14 = **71 days**\n- Receivables collection period = 500,000 ÷ 3,000,000 × 365 = **60.8 days** (about 61 days)\n\nInventory is held for over two months, and customers take about two months to pay; the firm should check its credit control if its terms are 30 days.\n\n**(c) Profitability**\n\n- Gross profit margin = 1,200,000 ÷ 3,000,000 × 100 = **40%**\n- Net profit margin = 350,000 ÷ 3,000,000 × 100 = **11.67%**\n- ROCE = 600,000 ÷ 2,500,000 × 100 = **24%**\n- ROE = 350,000 ÷ 1,500,000 × 100 = **23.33%**\n\nThe firm earns a good return on the funds invested; ROCE of 24% is well above the 10% cost of the debentures.\n\n**(d) Gearing**\n\n- Gearing = debt ÷ equity = 1,000,000 ÷ 1,500,000 = **0.67 : 1**\n- Interest cover = 600,000 ÷ 100,000 = **6 times**\n\nGearing is moderate, and profit covers interest six times, so lenders are well protected.\n\n**(e) Stock market ratios**\n\n- EPS = 350,000 ÷ 1,000,000 shares = **₦0.35**\n- P/E ratio = 3.50 ÷ 0.35 = **10 times**\n- Dividend yield = 0.14 ÷ 3.50 × 100 = **4%**\n- Dividend cover = 0.35 ÷ 0.14 = **2.5 times** (payout ratio 40%)\n\nInvestors pay ₦10 for every ₦1 of earnings; the dividend is covered 2.5 times, so 60% of profit is retained for growth.",
+  "marking_points": [
+   "(a) Current ratio 2:1 and quick ratio 1.2:1 with comment (4 marks)",
+   "(b) Inventory turnover 5.14 times / 71 days and collection period 60.8 days with comment (4 marks)",
+   "(c) GP margin 40%, net margin 11.67%, ROCE 24%, ROE 23.33% with comment (5 marks)",
+   "(d) Gearing 0.67:1 and interest cover 6 times with comment (3 marks)",
+   "(e) EPS ₦0.35, P/E 10, dividend yield 4%, dividend cover 2.5 times (4 marks)"
+  ]
+ },
+ {
+  "id": "FIN101-T011",
+  "topic": "7. Introduction to Financial Market",
+  "question": "(a) Distinguish between the money market and the capital market, giving TWO instruments traded in each. (6 marks)\n\n(b) Distinguish between the primary market and the secondary market. (3 marks)\n\n(c) Name the regulator of each of the following in Nigeria: (i) the money market and banks; (ii) the capital market. Name the exchange where shares are listed and traded. (3 marks)\n\n(d) A 91-day treasury bill with a face value of ₦1,000,000 is issued at a discount rate of 12% per annum. Calculate the price of the bill and the yield to the investor. (3 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Money market and capital market**\n\n| Money market | Capital market |\n|---|---|\n| Market for **short-term** funds (up to one year) | Market for **long-term** funds (more than one year) |\n| Mainly for working capital and liquidity needs | Mainly for long-term investment (projects, expansion) |\n| Instruments: treasury bills, commercial papers, certificates of deposit, bankers' acceptances, call money | Instruments: ordinary and preference shares, debentures and corporate bonds, government bonds |\n| Lower risk and lower return | Higher risk and higher return |\n| Regulated mainly by the CBN | Regulated by the SEC |\n\n**(b) Primary and secondary markets**\n\n- The **primary (new issues) market** is where securities are sold for the **first time**, so the issuing company or government receives the money (an initial public offer, a rights issue).\n- The **secondary market** is where **existing** securities are bought and sold between investors (on the stock exchange). The company receives nothing, but the market gives investors liquidity and sets prices.\n\n**(c) Regulators**\n\n(i) **Central Bank of Nigeria (CBN)**; (ii) **Securities and Exchange Commission (SEC)**; the exchange is the **Nigerian Exchange Group (NGX)**, formerly the Nigerian Stock Exchange.\n\n**(d) Treasury bill**\n\n- Discount = face value × rate × days ÷ 365 = 1,000,000 × 0.12 × 91 ÷ 365 = **₦29,917.81**\n- Price = 1,000,000 − 29,917.81 = **₦970,082.19**\n- Yield = (discount ÷ price) × (365 ÷ days) = (29,917.81 ÷ 970,082.19) × (365 ÷ 91) = **12.37%**\n\nThe yield is higher than the discount rate, because the investor earns the discount on the lower amount actually paid.",
+  "marking_points": [
+   "(a) Three points of difference (3 marks) and two instruments for each market (3 marks)",
+   "(b) Primary = new issues, issuer receives funds; secondary = existing securities traded (3 marks)",
+   "(c) CBN, SEC and NGX (1 mark each) (3 marks)",
+   "(d) Discount, price ₦970,082.19 and yield 12.37% (3 marks)"
+  ]
+ },
+ {
+  "id": "FIN101-T012",
+  "topic": "8. Forms of a Business Firm",
+  "question": "(a) Compare a sole proprietorship, a partnership and a limited liability company under the following headings: ownership, liability of owners, ability to raise capital, and continuity. (8 marks)\n\n(b) Ada, Bola and Chidi are partners with capitals of ₦4,000,000, ₦2,000,000 and ₦2,000,000. Their partnership deed provides for interest on capital at 10% per annum, a salary of ₦500,000 a year for Chidi, and the remaining profit to be shared in the ratio 2 : 2 : 1. The net profit for the year was ₦3,300,000. Prepare a statement showing how the profit is shared. (7 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Comparison of business forms**\n\n| Heading | Sole proprietorship | Partnership | Limited liability company |\n|---|---|---|---|\n| Ownership | One owner | 2 to 20 partners (ordinary partnership) | Shareholders: private company has a small, restricted number; public company sells shares to the public |\n| Liability | Unlimited | Unlimited for general partners | Limited to the amount unpaid on shares |\n| Raising capital | Limited to the owner's savings and small loans | Better: pooled capital of partners | Best: can issue shares and debentures (a public company can raise money from the public) |\n| Continuity | Ends with the death or retirement of the owner | Dissolved on the death, retirement or bankruptcy of a partner | Perpetual succession: a separate legal entity that continues despite changes in shareholders |\n\nOther points that may be credited: a company must register with the Corporate Affairs Commission and publish accounts; a sole trader enjoys secrecy and quick decisions; partners share skills.\n\n**(b) Appropriation of profit**\n\n| | Ada ₦ | Bola ₦ | Chidi ₦ | Total ₦ |\n|---|---:|---:|---:|---:|\n| Interest on capital (10%) | 400,000 | 200,000 | 200,000 | 800,000 |\n| Salary | – | – | 500,000 | 500,000 |\n| Share of remaining profit (2:2:1) | 800,000 | 800,000 | 400,000 | 2,000,000 |\n| **Total** | **1,200,000** | **1,000,000** | **1,100,000** | **3,300,000** |\n\nRemaining profit = 3,300,000 − 800,000 interest − 500,000 salary = ₦2,000,000, shared 2/5, 2/5 and 1/5.",
+  "marking_points": [
+   "(a) Each of the four headings correctly compared for all three forms (2 marks each) (8 marks)",
+   "(b) Interest on capital ₦400,000, ₦200,000, ₦200,000 (2 marks)",
+   "(b) Salary ₦500,000 to Chidi and remaining profit ₦2,000,000 (2 marks)",
+   "(b) Shares ₦800,000, ₦800,000, ₦400,000 and totals (3 marks)"
+  ]
+ }
+]

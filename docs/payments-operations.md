@@ -52,6 +52,10 @@ Environment variables (names only; set values in the hosting dashboard, never in
 
 Without a valid key and at least one webhook secret, nothing is sold (the checkout answers "unavailable").
 
+Payment confirmations and plan-ending reminders to students use the same `PAYMENT_ALERTS_RESEND_KEY` and
+`CRON_SECRET` on their own schedule (`/api/student-emails`), and only read payments: see
+`docs/student-emails-operations.md`.
+
 In the Bachs Developer Portal:
 
 1. Add a webhook endpoint `https://campusintell.com/api/payments/webhooks/bachs` subscribed to `checkout.completed`,

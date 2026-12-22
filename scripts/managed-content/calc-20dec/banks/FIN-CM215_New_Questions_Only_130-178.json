@@ -1,0 +1,639 @@
+[
+ {
+  "id": "FIN-CM215-130",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "In Excel, with A1 = 4, B1 = 2 and C1 = 6, the formula =A1+B1*C1 returns:",
+  "options": {
+   "A": "16",
+   "B": "36",
+   "C": "12",
+   "D": "48"
+  },
+  "answer": "A",
+  "explanation": "16.\nFormula: Multiplication before addition\nStep 1: B1 × C1 = 2 × 6 = 12.\nStep 2: 4 + 12 = 16.\nWatch out: 36 adds first, which Excel does not do."
+ },
+ {
+  "id": "FIN-CM215-131",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "With A1 = 3, the formula =2*A1^2 returns:",
+  "options": {
+   "A": "36",
+   "B": "18",
+   "C": "12",
+   "D": "9"
+  },
+  "answer": "B",
+  "explanation": "18.\nFormula: Power before multiplication\nStep 1: 3² = 9.\nStep 2: 2 × 9 = 18.\nWatch out: 36 squares 2 × 3."
+ },
+ {
+  "id": "FIN-CM215-132",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "The formula =(8+4)/2^2 returns:",
+  "options": {
+   "A": "36",
+   "B": "6",
+   "C": "3",
+   "D": "10"
+  },
+  "answer": "C",
+  "explanation": "3.\nFormula: Brackets, then power, then division\nStep 1: 8 + 4 = 12; 2² = 4.\nStep 2: 12 ÷ 4 = 3.\nWatch out: 6 ignores the power."
+ },
+ {
+  "id": "FIN-CM215-133",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "For the values 4, 9, 6, 6, 10, =MEDIAN() returns:",
+  "options": {
+   "A": "7",
+   "B": "9",
+   "C": "10",
+   "D": "6"
+  },
+  "answer": "D",
+  "explanation": "6.\nFormula: Median = middle value of the sorted list\nStep 1: Sorted: 4, 6, 6, 9, 10.\nStep 2: The middle (third) value is 6.\nWatch out: 7 is the mean (35 ÷ 5)."
+ },
+ {
+  "id": "FIN-CM215-134",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "For the values 4, 9, 6, 6, 10, =STDEV() (sample) returns about:",
+  "options": {
+   "A": "2.45",
+   "B": "2.19",
+   "C": "5.50",
+   "D": "7.00"
+  },
+  "answer": "A",
+  "explanation": "2.45.\nFormula: STDEV = √[Σ(x − mean)² ÷ (n − 1)]\nStep 1: Mean = 35 ÷ 5 = 7.\nStep 2: Squared deviations: 9, 4, 1, 1, 9 = 24.\nStep 3: 24 ÷ 4 = 6; √6 = 2.45.\nWatch out: Dividing by n (5) gives STDEV.P = 2.19."
+ },
+ {
+  "id": "FIN-CM215-135",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "=ROUND(4567.891,−2) returns:",
+  "options": {
+   "A": "4,567.89",
+   "B": "4,600",
+   "C": "4,500",
+   "D": "4,568"
+  },
+  "answer": "B",
+  "explanation": "4,600.\nFormula: Negative num_digits rounds to the left of the decimal point\nStep 1: −2 means the nearest hundred.\nStep 2: 4,567.891 is nearer 4,600 than 4,500.\nWatch out: 4,567.89 would be ROUND(…, 2)."
+ },
+ {
+  "id": "FIN-CM215-136",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "=INT(−7.2) returns:",
+  "options": {
+   "A": "−7",
+   "B": "7",
+   "C": "−8",
+   "D": "−7.2"
+  },
+  "answer": "C",
+  "explanation": "−8.\nFormula: INT rounds down to the next lower integer\nStep 1: The next integer below −7.2 is −8.\nWatch out: TRUNC(−7.2) gives −7."
+ },
+ {
+  "id": "FIN-CM215-137",
+  "topic": "2. The Computer System, Data Processing and Spreadsheets",
+  "question": "A cell holds =IF(B2>=50,\"Pass\",\"Fail\"). If B2 = 50, it returns:",
+  "options": {
+   "A": "Fail",
+   "B": "TRUE",
+   "C": "50",
+   "D": "Pass"
+  },
+  "answer": "D",
+  "explanation": "Pass.\nFormula: IF(test, value if true, value if false)\nStep 1: 50 >= 50 is TRUE, so the first value is returned.\nWatch out: >= includes the boundary value."
+ },
+ {
+  "id": "FIN-CM215-138",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Annual demand 20,000 units, ordering cost ₦2,500 per order, holding cost ₦100 per unit a year. The EOQ is:",
+  "options": {
+   "A": "1,000 units",
+   "B": "1,000,000 units",
+   "C": "707 units",
+   "D": "1,414 units"
+  },
+  "answer": "A",
+  "explanation": "1,000 units.\nFormula: EOQ = √(2CD ÷ H)\nStep 1: 2 × 2,500 × 20,000 ÷ 100 = 1,000,000.\nStep 2: √1,000,000 = 1,000.\nWatch out: Remember the 2 in the formula (without it: 707)."
+ },
+ {
+  "id": "FIN-CM215-139",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "An item costs ₦800 and holding cost is 15% of price a year. Holding cost per unit (H) is:",
+  "options": {
+   "A": "₦800",
+   "B": "₦120",
+   "C": "₦15",
+   "D": "₦920"
+  },
+  "answer": "B",
+  "explanation": "₦120.\nFormula: H = price × holding rate\nStep 1: 15% × 800 = 120.\nWatch out: Convert the percentage into naira."
+ },
+ {
+  "id": "FIN-CM215-140",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Annual demand is 20,000 units and the order quantity 1,000 units; ordering cost is ₦2,500. Annual ordering cost is:",
+  "options": {
+   "A": "₦2,500",
+   "B": "₦25,000",
+   "C": "₦50,000",
+   "D": "₦50,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦50,000.\nFormula: Ordering cost = C × D ÷ Q\nStep 1: Orders = 20,000 ÷ 1,000 = 20.\nStep 2: 20 × 2,500 = 50,000.\nWatch out: Multiply by the number of orders."
+ },
+ {
+  "id": "FIN-CM215-141",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Order quantity is 1,000 units and holding cost ₦100 per unit a year. Annual holding cost is:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦100",
+   "C": "₦1,000",
+   "D": "₦50,000"
+  },
+  "answer": "D",
+  "explanation": "₦50,000.\nFormula: Holding cost = H × Q ÷ 2\nStep 1: Average stock = 1,000 ÷ 2 = 500.\nStep 2: 500 × 100 = 50,000.\nWatch out: Use average stock (Q ÷ 2), not Q."
+ },
+ {
+  "id": "FIN-CM215-142",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "D = 20,000, C = ₦2,500, price ₦500 (H = 20% of price). At the EOQ of 1,000 units, total ordering + holding + purchase cost is:",
+  "options": {
+   "A": "₦10,100,000",
+   "B": "₦10,000,000",
+   "C": "₦100,000",
+   "D": "₦10,050,000"
+  },
+  "answer": "A",
+  "explanation": "₦10,100,000.\nFormula: Total = C × D ÷ Q + H × Q ÷ 2 + D × price\nStep 1: Ordering = 20 × 2,500 = 50,000.\nStep 2: Holding = 500 × 100 = 50,000.\nStep 3: Purchase = 20,000 × 500 = 10,000,000; total 10,100,000.\nWatch out: Include the purchase cost when comparing discounts."
+ },
+ {
+  "id": "FIN-CM215-143",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Same item: ordering 2,500 units gives a 2% discount (price ₦490, H = ₦98). Total cost at 2,500 units is:",
+  "options": {
+   "A": "₦10,100,000",
+   "B": "₦9,942,500",
+   "C": "₦9,800,000",
+   "D": "₦9,922,500"
+  },
+  "answer": "B",
+  "explanation": "₦9,942,500: cheaper, so take the discount.\nFormula: Total = ordering + holding + purchase\nStep 1: Ordering = (20,000 ÷ 2,500) × 2,500 = 20,000.\nStep 2: Holding = (2,500 ÷ 2) × 98 = 122,500.\nStep 3: Purchase = 20,000 × 490 = 9,800,000; total 9,942,500.\nWatch out: Compare with ₦10,100,000 at the EOQ."
+ },
+ {
+  "id": "FIN-CM215-144",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Maximum weekly usage 700 units; maximum lead time 3 weeks. The reorder level is:",
+  "options": {
+   "A": "700 units",
+   "B": "1,050 units",
+   "C": "2,100 units",
+   "D": "233 units"
+  },
+  "answer": "C",
+  "explanation": "2,100 units.\nFormula: ROL = max usage × max lead time\nStep 1: 700 × 3 = 2,100.\nWatch out: Use the maximum figures."
+ },
+ {
+  "id": "FIN-CM215-145",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "ROL 2,100 units; average usage 500 units a week; average lead time 2.5 weeks. The minimum stock level is:",
+  "options": {
+   "A": "1,250 units",
+   "B": "2,100 units",
+   "C": "3,350 units",
+   "D": "850 units"
+  },
+  "answer": "D",
+  "explanation": "850 units.\nFormula: Minimum = ROL − (average usage × average lead time)\nStep 1: 500 × 2.5 = 1,250.\nStep 2: 2,100 − 1,250 = 850.\nWatch out: Use average, not maximum, figures."
+ },
+ {
+  "id": "FIN-CM215-146",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "ROL 2,100; reorder quantity 1,500; minimum usage 300 a week; minimum lead time 2 weeks. The maximum stock level is:",
+  "options": {
+   "A": "3,000 units",
+   "B": "3,600 units",
+   "C": "1,500 units",
+   "D": "3,300 units"
+  },
+  "answer": "A",
+  "explanation": "3,000 units.\nFormula: Maximum = ROL + reorder quantity − (min usage × min lead time)\nStep 1: 2,100 + 1,500 − (300 × 2) = 3,600 − 600 = 3,000.\nWatch out: Subtract the minimum usage during the minimum lead time."
+ },
+ {
+  "id": "FIN-CM215-147",
+  "topic": "3. Computer Application in Storage (Stock) Control",
+  "question": "Minimum stock level is 850 units and the reorder quantity 1,500 units. Average stock is:",
+  "options": {
+   "A": "1,925 units",
+   "B": "1,600 units",
+   "C": "2,350 units",
+   "D": "750 units"
+  },
+  "answer": "B",
+  "explanation": "1,600 units.\nFormula: Average stock = minimum level + ½ reorder quantity\nStep 1: 850 + 1,500 ÷ 2 = 850 + 750 = 1,600.\nWatch out: Add half the reorder quantity, not all of it."
+ },
+ {
+  "id": "FIN-CM215-148",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Revenue was ₦60,000,000 last year and ₦69,000,000 this year. Horizontal analysis shows growth of:",
+  "options": {
+   "A": "13.04%",
+   "B": "9.00%",
+   "C": "15.00%",
+   "D": "115.00%"
+  },
+  "answer": "C",
+  "explanation": "15.00%.\nFormula: Growth = (this year − last year) ÷ last year\nStep 1: (69 − 60) ÷ 60 = 0.15.\nWatch out: 13.04% divides by this year's figure."
+ },
+ {
+  "id": "FIN-CM215-149",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Current assets ₦18,000,000 (inventory ₦7,000,000; cash ₦2,000,000); current liabilities ₦8,000,000. The acid-test ratio is:",
+  "options": {
+   "A": "2.25:1",
+   "B": "0.25:1",
+   "C": "1.13:1",
+   "D": "1.38:1"
+  },
+  "answer": "D",
+  "explanation": "1.38:1.\nFormula: Acid-test = (CA − inventory) ÷ CL\nStep 1: (18,000,000 − 7,000,000) ÷ 8,000,000 = 1.375.\nWatch out: 2.25 is the current ratio."
+ },
+ {
+  "id": "FIN-CM215-150",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Cash ₦2,000,000, no marketable securities, current liabilities ₦8,000,000. The cash ratio is:",
+  "options": {
+   "A": "0.25:1",
+   "B": "4.00:1",
+   "C": "1.38:1",
+   "D": "0.20:1"
+  },
+  "answer": "A",
+  "explanation": "0.25:1.\nFormula: Cash ratio = (cash + marketable securities) ÷ CL\nStep 1: 2,000,000 ÷ 8,000,000 = 0.25.\nWatch out: It is the strictest liquidity test."
+ },
+ {
+  "id": "FIN-CM215-151",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Credit sales ₦45,000,000; receivables ₦4,000,000 (opening) and ₦5,000,000 (closing). The collection period (365 days) is:",
+  "options": {
+   "A": "40.6 days",
+   "B": "36.5 days",
+   "C": "32.4 days",
+   "D": "10 days"
+  },
+  "answer": "B",
+  "explanation": "36.5 days.\nFormula: Collection period = 365 ÷ (credit sales ÷ average receivables)\nStep 1: Average receivables = (4 + 5) ÷ 2 = 4,500,000.\nStep 2: Turnover = 45 ÷ 4.5 = 10 times; 365 ÷ 10 = 36.5.\nWatch out: 40.6 days uses closing receivables only."
+ },
+ {
+  "id": "FIN-CM215-152",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Total liabilities ₦18,000,000, equity ₦27,000,000, total assets ₦45,000,000. The debt ratio is:",
+  "options": {
+   "A": "66.7%",
+   "B": "60%",
+   "C": "40%",
+   "D": "150%"
+  },
+  "answer": "C",
+  "explanation": "40%.\nFormula: Debt ratio = total liabilities ÷ total assets\nStep 1: 18 ÷ 45 = 0.40.\nWatch out: 66.7% is debt-to-equity."
+ },
+ {
+  "id": "FIN-CM215-153",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "Long-term debt ₦12,000,000 and equity ₦28,000,000. Gearing (LTD ÷ (LTD + equity)) is:",
+  "options": {
+   "A": "42.9%",
+   "B": "70%",
+   "C": "233%",
+   "D": "30%"
+  },
+  "answer": "D",
+  "explanation": "30%.\nFormula: Gearing = LTD ÷ (LTD + equity)\nStep 1: 12 ÷ 40 = 0.30.\nWatch out: 42.9% is LTD ÷ equity."
+ },
+ {
+  "id": "FIN-CM215-154",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "PBIT ₦9,000,000; total assets ₦50,000,000; current liabilities ₦14,000,000. ROCE is:",
+  "options": {
+   "A": "25.0%",
+   "B": "18.0%",
+   "C": "64.3%",
+   "D": "14.0%"
+  },
+  "answer": "A",
+  "explanation": "25.0%.\nFormula: ROCE = PBIT ÷ (total assets − current liabilities)\nStep 1: Capital employed = 50 − 14 = 36,000,000.\nStep 2: 9 ÷ 36 = 0.25.\nWatch out: 18% divides by total assets."
+ },
+ {
+  "id": "FIN-CM215-155",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "PAT ₦6,000,000; 12,000,000 shares; share price ₦5.00. The P/E ratio is:",
+  "options": {
+   "A": "2.5 times",
+   "B": "10 times",
+   "C": "0.1 times",
+   "D": "5 times"
+  },
+  "answer": "B",
+  "explanation": "10 times.\nFormula: P/E = price ÷ EPS\nStep 1: EPS = 6,000,000 ÷ 12,000,000 = ₦0.50.\nStep 2: 5.00 ÷ 0.50 = 10.\nWatch out: Find EPS first."
+ },
+ {
+  "id": "FIN-CM215-156",
+  "topic": "4. Computer Application in Financial Analysis",
+  "question": "In a ratio sheet, which Excel formula correctly gives the acid-test ratio if current assets are in B15, inventory in B12 and current liabilities in B18?",
+  "options": {
+   "A": "=B15-B12/B18",
+   "B": "=B15/B18-B12",
+   "C": "=(B15-B12)/B18",
+   "D": "=(B15+B12)/B18"
+  },
+  "answer": "C",
+  "explanation": "=(B15-B12)/B18.\nFormula: Brackets force the subtraction first\nStep 1: Without brackets Excel divides B12 by B18 first.\nWatch out: =B15-B12/B18 gives the wrong answer."
+ },
+ {
+  "id": "FIN-CM215-157",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Budget ₦800,000, actual cost ₦920,000. The variance as a percentage of budget is:",
+  "options": {
+   "A": "13.04%",
+   "B": "115.00%",
+   "C": "12.00%",
+   "D": "15.00%"
+  },
+  "answer": "D",
+  "explanation": "15.00% (adverse).\nFormula: % = ABS(actual − budget) ÷ budget\nStep 1: 120,000 ÷ 800,000 = 0.15.\nWatch out: Divide by the budget, not the actual."
+ },
+ {
+  "id": "FIN-CM215-158",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "For a COST line, which Excel formula labels the variance correctly (B budget, C actual)?",
+  "options": {
+   "A": "=IF(C2<B2,\"F\",IF(C2>B2,\"A\",\"Nil\"))",
+   "B": "=IF(C2>B2,\"F\",IF(C2<B2,\"A\",\"Nil\"))",
+   "C": "=IF(B2<C2,\"F\",\"A\")",
+   "D": "=IF(C2=B2,\"F\",\"A\")"
+  },
+  "answer": "A",
+  "explanation": "=IF(C2<B2,\"F\",…).\nFormula: For a cost, actual below budget is favourable\nStep 1: If actual (C2) < budget (B2) the cost line is F.\nWatch out: The reversed test is for revenue lines."
+ },
+ {
+  "id": "FIN-CM215-159",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Budget: 5,000 units at ₦600, variable cost ₦350 a unit, fixed costs ₦800,000. Actual sales 6,000 units. The flexed budget profit is:",
+  "options": {
+   "A": "₦450,000",
+   "B": "₦700,000",
+   "C": "₦1,500,000",
+   "D": "₦1,050,000"
+  },
+  "answer": "B",
+  "explanation": "₦700,000.\nFormula: Flexed profit = actual units × contribution − fixed costs\nStep 1: Contribution = 600 − 350 = 250.\nStep 2: 6,000 × 250 − 800,000 = 1,500,000 − 800,000 = 700,000.\nWatch out: ₦450,000 is the fixed-budget profit."
+ },
+ {
+  "id": "FIN-CM215-160",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Fixed-budget profit ₦450,000; flexed-budget profit ₦700,000. The sales volume variance is:",
+  "options": {
+   "A": "₦250,000 A",
+   "B": "₦700,000 F",
+   "C": "₦250,000 F",
+   "D": "₦1,150,000 F"
+  },
+  "answer": "C",
+  "explanation": "₦250,000 favourable.\nFormula: Sales volume variance = flexed profit − fixed-budget profit\nStep 1: 700,000 − 450,000 = 250,000 F.\nWatch out: Selling more units than planned is favourable."
+ },
+ {
+  "id": "FIN-CM215-161",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Standard ₦2,000 per kg; 3,200 kg bought and used at ₦1,900. The material price variance is:",
+  "options": {
+   "A": "₦320,000 A",
+   "B": "₦6,080,000 F",
+   "C": "₦100 F",
+   "D": "₦320,000 F"
+  },
+  "answer": "D",
+  "explanation": "₦320,000 favourable.\nFormula: Price = (SP − AP) × AQ\nStep 1: (2,000 − 1,900) × 3,200 = 320,000 F.\nWatch out: Use actual quantity for the price variance."
+ },
+ {
+  "id": "FIN-CM215-162",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Standard 3 kg per unit at ₦2,000; 1,000 units made using 3,200 kg. The material usage variance is:",
+  "options": {
+   "A": "₦400,000 A",
+   "B": "₦400,000 F",
+   "C": "₦200 A",
+   "D": "₦6,000,000 A"
+  },
+  "answer": "A",
+  "explanation": "₦400,000 adverse.\nFormula: Usage = (SQ − AQ) × SP\nStep 1: SQ = 1,000 × 3 = 3,000 kg.\nStep 2: (3,000 − 3,200) × 2,000 = −400,000.\nWatch out: Using more than standard is adverse."
+ },
+ {
+  "id": "FIN-CM215-163",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Standard rate ₦1,000 an hour; 2,600 hours paid at ₦1,050. The labour rate variance is:",
+  "options": {
+   "A": "₦130,000 F",
+   "B": "₦130,000 A",
+   "C": "₦2,730,000 A",
+   "D": "₦50 A"
+  },
+  "answer": "B",
+  "explanation": "₦130,000 adverse.\nFormula: Rate = (SR − AR) × AH\nStep 1: (1,000 − 1,050) × 2,600 = −130,000.\nWatch out: Paying above standard is adverse."
+ },
+ {
+  "id": "FIN-CM215-164",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Under the Nigeria Tax Act 2025 bands, PAYE on annual taxable income of ₦5,000,000 is:",
+  "options": {
+   "A": "₦750,000",
+   "B": "₦330,000",
+   "C": "₦690,000",
+   "D": "₦900,000"
+  },
+  "answer": "C",
+  "explanation": "₦690,000.\nFormula: 0% on first ₦800,000; 15% on next ₦2,200,000; 18% on next ₦9,000,000\nStep 1: First 800,000 × 0% = 0.\nStep 2: Next 2,200,000 × 15% = 330,000.\nStep 3: Remaining 2,000,000 × 18% = 360,000; total 690,000.\nWatch out: Apply each band only to the income within it."
+ },
+ {
+  "id": "FIN-CM215-165",
+  "topic": "5. Computer Application in Financial Control",
+  "question": "Under the Nigeria Tax Act 2025 bands, PAYE on annual taxable income of ₦700,000 is:",
+  "options": {
+   "A": "₦105,000",
+   "B": "₦126,000",
+   "C": "₦70,000",
+   "D": "₦0"
+  },
+  "answer": "D",
+  "explanation": "₦0.\nFormula: First ₦800,000 is taxed at 0%\nStep 1: 700,000 is within the 0% band.\nWatch out: No tax is due below ₦800,000 of taxable income."
+ },
+ {
+  "id": "FIN-CM215-166",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "Four samples have means 20.4, 19.8, 20.2 and 19.6 and an average range of 1.0. With A₂ = 0.729 (samples of 4), the UCL is:",
+  "options": {
+   "A": "20.729",
+   "B": "20.000",
+   "C": "21.000",
+   "D": "19.271"
+  },
+  "answer": "A",
+  "explanation": "20.729.\nFormula: UCL = grand mean + A₂ × R̄\nStep 1: Grand mean = 80.0 ÷ 4 = 20.0.\nStep 2: 20.0 + 0.729 × 1.0 = 20.729.\nWatch out: 19.271 is the LCL."
+ },
+ {
+  "id": "FIN-CM215-167",
+  "topic": "6. Quality Control: Meaning, Importance, Process and Methods",
+  "question": "Grand mean 100 g, R̄ 4 g, A₂ = 0.577 (UCL 102.308 g, LCL 97.692 g). A sample mean of 102.5 g shows:",
+  "options": {
+   "A": "The process is in control",
+   "B": "An assignable cause to investigate (above the UCL)",
+   "C": "A random, common-cause variation only",
+   "D": "A point below the LCL"
+  },
+  "answer": "B",
+  "explanation": "Above the UCL: investigate.\nFormula: UCL/LCL = grand mean ± A₂R̄\nStep 1: 0.577 × 4 = 2.308.\nStep 2: UCL = 102.308; 102.5 > 102.308.\nWatch out: Points outside the limits signal a special cause."
+ },
+ {
+  "id": "FIN-CM215-168",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "Outcomes ₦4,000,000 (probability 0.25), ₦1,000,000 (0.5) and −₦2,000,000 (0.25). The expected value is:",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦1,500,000",
+   "C": "₦1,000,000",
+   "D": "₦750,000"
+  },
+  "answer": "C",
+  "explanation": "₦1,000,000.\nFormula: EV = Σ probability × outcome\nStep 1: 0.25 × 4,000,000 = 1,000,000.\nStep 2: 0.5 × 1,000,000 = 500,000.\nStep 3: 0.25 × −2,000,000 = −500,000; total 1,000,000.\nWatch out: Include the negative outcome."
+ },
+ {
+  "id": "FIN-CM215-169",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "Which Excel function computes an expected value from probabilities in B2:B4 and outcomes in C2:C4?",
+  "options": {
+   "A": "=SUM(B2:C4)",
+   "B": "=AVERAGE(C2:C4)",
+   "C": "=PRODUCT(B2:B4,C2:C4)",
+   "D": "=SUMPRODUCT(B2:B4,C2:C4)"
+  },
+  "answer": "D",
+  "explanation": "=SUMPRODUCT(B2:B4,C2:C4).\nFormula: EV = Σ p × x\nStep 1: SUMPRODUCT multiplies pairs and adds them.\nWatch out: AVERAGE ignores the probabilities."
+ },
+ {
+  "id": "FIN-CM215-170",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "Fixed costs ₦3,600,000; price ₦2,000 a unit; variable cost ₦1,400. Goal Seek for zero profit returns:",
+  "options": {
+   "A": "6,000 units",
+   "B": "1,800 units",
+   "C": "2,571 units",
+   "D": "3,600 units"
+  },
+  "answer": "A",
+  "explanation": "6,000 units.\nFormula: Units = fixed costs ÷ (price − variable cost)\nStep 1: Contribution = 600.\nStep 2: 3,600,000 ÷ 600 = 6,000.\nWatch out: Divide by contribution, not price."
+ },
+ {
+  "id": "FIN-CM215-171",
+  "topic": "8. Computer Application in Decision Making",
+  "question": "Goal Seek in Excel can:",
+  "options": {
+   "A": "Change several cells subject to constraints",
+   "B": "Change one input cell to make a formula reach a target value",
+   "C": "Show results for a list of inputs in a table",
+   "D": "Store best, base and worst cases"
+  },
+  "answer": "B",
+  "explanation": "Change one input to hit a target.\nFormula: Goal Seek: Set cell, To value, By changing cell\nStep 1: It works backwards from one target.\nWatch out: Constraints need Solver; tables of inputs need a Data Table."
+ },
+ {
+  "id": "FIN-CM215-172",
+  "topic": "9. Computer Application in Investment",
+  "question": "A project costs ₦6,000,000 and returns ₦2,000,000, ₦2,500,000 and ₦3,000,000 in years 1–3. At 10% the NPV is:",
+  "options": {
+   "A": "₦1,500,000",
+   "B": "₦125,674",
+   "C": "₦138,242",
+   "D": "−₦85,960"
+  },
+  "answer": "C",
+  "explanation": "₦138,242.\nFormula: NPV = Σ CFₜ ÷ 1.1ᵗ − 6,000,000\nStep 1: PVs: 1,818,182; 2,066,116; 2,253,944.\nStep 2: Total − 6,000,000 = ₦138,242.\nWatch out: ₦1,500,000 is the undiscounted surplus."
+ },
+ {
+  "id": "FIN-CM215-173",
+  "topic": "9. Computer Application in Investment",
+  "question": "Rate in B1; Year 0 outlay in B2; Years 1–4 inflows in B3:B6. The correct Excel NPV formula is:",
+  "options": {
+   "A": "=NPV(B1,B2:B6)",
+   "B": "=NPV(B1,B3:B6)-B2",
+   "C": "=IRR(B2:B6)+B1",
+   "D": "=NPV(B1,B3:B6)+B2"
+  },
+  "answer": "D",
+  "explanation": "=NPV(B1,B3:B6)+B2.\nFormula: =NPV(rate, Year1:YearN) + Year0\nStep 1: NPV() treats its first value as end of Year 1.\nStep 2: The Year 0 outlay (already negative) is added outside.\nWatch out: Including B2 inside NPV() divides the true NPV by (1 + r)."
+ },
+ {
+  "id": "FIN-CM215-174",
+  "topic": "9. Computer Application in Investment",
+  "question": "The true NPV is ₦880,000 at 10%. A user wrongly puts the Year 0 outlay inside =NPV(). Excel will show:",
+  "options": {
+   "A": "₦800,000",
+   "B": "₦880,000",
+   "C": "₦968,000",
+   "D": "−₦880,000"
+  },
+  "answer": "A",
+  "explanation": "₦800,000.\nFormula: Wrong result = true NPV ÷ (1 + r)\nStep 1: 880,000 ÷ 1.1 = 800,000.\nWatch out: Every flow is pushed one year later."
+ },
+ {
+  "id": "FIN-CM215-175",
+  "topic": "9. Computer Application in Investment",
+  "question": "NPV is ₦150,000 at 12% and −₦50,000 at 14%. By interpolation the IRR is about:",
+  "options": {
+   "A": "13.0%",
+   "B": "13.5%",
+   "C": "12.5%",
+   "D": "13.75%"
+  },
+  "answer": "B",
+  "explanation": "13.5%.\nFormula: IRR ≈ low + [NPV low ÷ (NPV low − NPV high)] × (high − low)\nStep 1: 150,000 ÷ 200,000 = 0.75.\nStep 2: 12% + 0.75 × 2% = 13.5%.\nWatch out: The gap is 2 percentage points."
+ },
+ {
+  "id": "FIN-CM215-176",
+  "topic": "9. Computer Application in Investment",
+  "question": "A project costs ₦6,000,000 and returns ₦2,000,000, ₦2,500,000 and ₦3,000,000 in years 1–3. Payback is:",
+  "options": {
+   "A": "3.00 years",
+   "B": "2.40 years",
+   "C": "2.50 years",
+   "D": "2.83 years"
+  },
+  "answer": "C",
+  "explanation": "2.50 years.\nFormula: Payback = years before recovery + unrecovered ÷ next cash flow\nStep 1: After 2 years: 4,500,000; 1,500,000 still needed.\nStep 2: 1,500,000 ÷ 3,000,000 = 0.5; payback 2.5 years.\nWatch out: Use the cash flow of the recovery year."
+ },
+ {
+  "id": "FIN-CM215-177",
+  "topic": "9. Computer Application in Investment",
+  "question": "=PMT(15%, 4, 2000000) gives an annual instalment of:",
+  "options": {
+   "A": "−₦500,000",
+   "B": "−₦575,000",
+   "C": "−₦874,503",
+   "D": "−₦700,531"
+  },
+  "answer": "D",
+  "explanation": "−₦700,531 (negative: a payment out).\nFormula: =PMT(rate, nper, pv) = pv × r ÷ [1 − (1 + r)⁻ⁿ]\nStep 1: Annuity factor = 2.854978.\nStep 2: 2,000,000 ÷ 2.854978 = 700,531.\nWatch out: ₦500,000 ignores interest."
+ },
+ {
+  "id": "FIN-CM215-178",
+  "topic": "9. Computer Application in Investment",
+  "question": "=FV(8%, 5, 0, -250000) returns:",
+  "options": {
+   "A": "₦350,000",
+   "B": "₦367,332",
+   "C": "₦170,146",
+   "D": "₦270,000"
+  },
+  "answer": "B",
+  "explanation": "₦367,332.\nFormula: FV = pv × (1 + r)ⁿ\nStep 1: 1.08⁵ = 1.469328.\nStep 2: 250,000 × 1.469328 = 367,332.\nWatch out: ₦350,000 is simple interest."
+ }
+]

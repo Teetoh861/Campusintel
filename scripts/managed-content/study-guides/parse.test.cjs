@@ -1,4 +1,4 @@
-// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 86, 923 topics) parses, and the parse
+// scripts/managed-content/study-guides/parse.test.cjs — Every committed guide (all 86, 926 topics) parses, and the parse
 // loses nothing: written back out, it equals the source line for line. HTML, links and images are refused.
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
@@ -12,7 +12,7 @@ const courses = fs.readdirSync(SOURCE).sort()
 const topicFiles = code => fs.readdirSync(path.join(SOURCE, code)).filter(name => /^T[1-9]\d*\.md$/.test(name))
   .sort((a, b) => Number(a.slice(1, -3)) - Number(b.slice(1, -3)))
 
-test('all 86 guides and their 923 topics parse, and each written back equals its source', () => {
+test('all 86 guides and their 926 topics parse, and each written back equals its source', () => {
   assert.equal(courses.length, 86)
   let topics = 0, lessons = 0
   for (const code of courses) {
@@ -33,11 +33,12 @@ test('all 86 guides and their 923 topics parse, and each written back equals its
   // 30 Nov 2026: FIN 101's 8 topics in place of its 7 (36 lessons either way), and ECO 201's 12 (51 lessons); then the final
   // pack's new guides, BUA 313's 10 topics (40 lessons), LAG-EHR 215's 13 (65), ECO 203's 11 (49) and LAG-BUA 221's 8 (41).
   // Her changed topics keep their lessons (612 either way).
-  assert.equal(topics, 923)
-  assert.equal(lessons, 4456, '1,000 and Ready Materials batch 2\'s 316, then batch 3\'s 1,206, the updated guides\' one more and INS305\'s 60; '
+  assert.equal(topics, 926)
+  assert.equal(lessons, 4472, '1,000 and Ready Materials batch 2\'s 316, then batch 3\'s 1,206, the updated guides\' one more and INS305\'s 60; '
     + 'then batches 5 and 6\'s 1,212, BUA 323\'s new guide in place of its first guide\'s 19; then ECO 201\'s 51; then the final pack\'s 195 and the 2 Dec INS-CM201 revision\'s seven additional lessons; '
     + 'then the 10 Dec LAG-FIN343 update\'s five new lessons; '
-    + 'then the first guides of part A of the rest of the 13 Dec update, GST102\'s 54 and ACC-CM303\'s 52')
+    + 'then the first guides of part A of the rest of the 13 Dec update, GST102\'s 54 and ACC-CM303\'s 52; '
+    + 'then the calculations update of 20 Dec 2026\'s 16 in its new topics, BUA305\'s topic 19 (6) and FIN-CM313\'s topics 15 and 16 (10)')
 })
 
 test('the parse keeps the guide structure: lessons, folded detail, tables, nested lists, the theory question', () => {
@@ -46,7 +47,8 @@ test('the parse keeps the guide structure: lessons, folded detail, tables, neste
   assert.equal(inventories.title, 'IAS 2 Inventories')
   assert.deepEqual(inventories.lessons.map(lesson => lesson.number), ['4.1', '4.2', '4.3', '4.4', '4.5'])
   assert.ok(inventories.lessons.every(lesson => lesson.mustKnow.length > 0 && lesson.explainMore.length > 0))
-  const table = inventories.lessons[3].explainMore.find(block => block.type === 'table')
+  // Her calculations update of 20 Dec 2026 moves the worked lower-of-cost-and-NRV table into the lesson's "Must know".
+  const table = inventories.lessons[3].mustKnow.find(block => block.type === 'table')
   assert.deepEqual(table.header.map(cell => cell.map(span => span.text).join('')), ['Line', 'Cost (₦)', 'NRV (₦)', 'Lower (₦)'])
   assert.deepEqual(table.rows[3][3], [{ text: '790,000', bold: true }])
   assert.equal(inventories.theory.answerLabel, '*Solution:*')
