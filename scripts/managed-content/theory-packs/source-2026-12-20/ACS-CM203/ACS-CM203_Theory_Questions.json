@@ -1,0 +1,196 @@
+[
+ {
+  "id": "ACS-CM203-T001",
+  "topic": "1. Probability and Random Variables",
+  "question": "(a) State the three axioms of probability and use them to prove that P(Aᶜ) = 1 − P(A). (5 marks)\n\n(b) An insurer classifies motor policyholders as young (25%), middle-aged (45%) and senior (30%). The probability of at least one claim in a year is 0.20, 0.08 and 0.10 respectively.\n\n(i) Find the probability that a randomly chosen policyholder claims. (4 marks)\n\n(ii) A policyholder has claimed. Find the probability that he or she is young, middle-aged or senior. (6 marks)\n\n(iii) Explain why P(young | claim) differs from P(claim | young). (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Axioms and the complement rule**\n\n1. P(A) ≥ 0 for every event A.\n2. P(S) = 1, where S is the sample space.\n3. If A₁, A₂, … are mutually exclusive, P(A₁ ∪ A₂ ∪ …) = P(A₁) + P(A₂) + ….\n\nProof: A and Aᶜ are mutually exclusive and A ∪ Aᶜ = S. By axioms 3 and 2, P(A) + P(Aᶜ) = P(S) = 1, so **P(Aᶜ) = 1 − P(A)**.\n\n**(b)(i) Total probability**\n\n| Class | Prior | P(claim ∣ class) | Product |\n|---|---:|---:|---:|\n| Young | 0.25 | 0.20 | 0.050 |\n| Middle-aged | 0.45 | 0.08 | 0.036 |\n| Senior | 0.30 | 0.10 | 0.030 |\n| **Total** | 1.00 | | **0.116** |\n\nP(claim) = **0.116**.\n\n**(b)(ii) Bayes' theorem**\n\n- P(young ∣ claim) = 0.050 ÷ 0.116 = **0.4310**\n- P(middle-aged ∣ claim) = 0.036 ÷ 0.116 = **0.3103**\n- P(senior ∣ claim) = 0.030 ÷ 0.116 = **0.2586**\n- Check: the three add to 1.\n\n**(b)(iii)** P(claim ∣ young) = 0.20 is the claim rate **within** the young group. P(young ∣ claim) = 0.4310 is the share of **claimants** who are young. They condition on different events; the second also depends on how many young policyholders there are (the prior).",
+  "marking_points": [
+   "(a) Three axioms (3 marks)",
+   "(a) Proof of the complement rule (2 marks)",
+   "(b)(i) Products and total 0.116 (4 marks)",
+   "(b)(ii) Three posteriors 0.4310, 0.3103, 0.2586 (6 marks)",
+   "(b)(iii) Difference explained (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T002",
+  "topic": "2. Probability Mass, Density and Distribution Functions",
+  "question": "A claim-settlement time X (in months) has pdf f(x) = kx(2 − x) for 0 < x < 2, and 0 elsewhere.\n\n(a) Find k. (3 marks)\n\n(b) Find the CDF F(x) for all x. (4.5 marks)\n\n(c) Find P(X < 0.5) and P(0.5 < X < 1.5). (4 marks)\n\n(d) Find the median, and the mean and variance of X. (6 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** ∫₀² kx(2 − x) dx = k[x² − x³/3]₀² = k(4 − 8/3) = 4k/3 = 1, so **k = 3/4**.\n\n**(b)** For 0 < x < 2: F(x) = ∫₀ˣ (3/4)t(2 − t) dt = (3/4)(x² − x³/3) = **(3x² − x³)/4**.\n\nSo F(x) = 0 for x ≤ 0; (3x² − x³)/4 for 0 < x < 2; 1 for x ≥ 2.\n\n**(c)**\n\n- P(X < 0.5) = F(0.5) = (0.75 − 0.125)/4 = **5/32 = 0.15625**.\n- P(0.5 < X < 1.5) = F(1.5) − F(0.5) = (6.75 − 3.375)/4 − 5/32 = 27/32 − 5/32 = **11/16 = 0.6875**.\n\n**(d)**\n\n- The pdf is symmetric about x = 1, and F(1) = (3 − 1)/4 = 1/2, so the **median is 1**.\n- E(X) = ∫₀² (3/4)x²(2 − x) dx = (3/4)(16/3 − 4) = **1**.\n- E(X²) = ∫₀² (3/4)x³(2 − x) dx = (3/4)(8 − 32/5) = **6/5**.\n- Var(X) = 6/5 − 1² = **1/5 = 0.2**.",
+  "marking_points": [
+   "(a) k = 3/4 (3 marks)",
+   "(b) CDF on all three ranges (4.5 marks)",
+   "(c) 5/32 and 11/16 (4 marks)",
+   "(d) Median 1 (1.5 marks)",
+   "(d) Mean 1 (1.5 marks)",
+   "(d) E(X²) = 6/5 and variance 0.2 (3 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T003",
+  "topic": "3. Moments of Random Variables",
+  "question": "(a) Define the rth raw moment and the rth central moment of X, and show that Var(X) = E(X²) − [E(X)]². (4 marks)\n\n(b) X takes values 0, 1, 2, 4 with probabilities 0.1, 0.4, 0.3, 0.2. Find E(X), Var(X), E(2X + 3) and Var(2X + 3). (7 marks)\n\n(c) A loss X (₦'000) is exponential with mean 4. A policy pays X − 2 when X > 2 and nothing otherwise. Find the expected payment. (4 marks)\n\n(d) State Chebyshev's inequality and use it to bound P(|X − μ| ≥ 2.5σ). (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** Raw moment: μ′ᵣ = E(Xʳ). Central moment: μᵣ = E[(X − μ)ʳ].\n\nVar(X) = E[(X − μ)²] = E(X² − 2μX + μ²) = E(X²) − 2μE(X) + μ² = E(X²) − μ² = **E(X²) − [E(X)]²**.\n\n**(b)**\n\n- E(X) = 0(0.1) + 1(0.4) + 2(0.3) + 4(0.2) = 0.4 + 0.6 + 0.8 = **1.8**.\n- E(X²) = 0 + 0.4 + 1.2 + 3.2 = 4.8; Var(X) = 4.8 − 3.24 = **1.56**.\n- E(2X + 3) = 2(1.8) + 3 = **6.6**; Var(2X + 3) = 4 × 1.56 = **6.24**.\n\n**(c)** f(x) = (1/4)e^(−x/4). E(payment) = ∫₂^∞ (x − 2)(1/4)e^(−x/4) dx. By the memoryless property this equals P(X > 2) × E(X) = e^(−0.5) × 4 = **2.4261**, i.e. about **₦2,426** against an expected loss of ₦4,000.\n\n**(d)** For any k > 0, P(|X − μ| ≥ kσ) ≤ 1/k². With k = 2.5: P ≤ 1/6.25 = **0.16**.",
+  "marking_points": [
+   "(a) Definitions (1.5 marks)",
+   "(a) Derivation of the variance formula (2.5 marks)",
+   "(b) E(X) = 1.8 and Var(X) = 1.56 (4 marks)",
+   "(b) E(2X + 3) = 6.6 and Var = 6.24 (3 marks)",
+   "(c) Expected payment 2.4261 (4 marks)",
+   "(d) Statement and bound 0.16 (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T004",
+  "topic": "4. Joint and Marginal Probability Distributions",
+  "question": "X is the number of claims on a motor policy and Y = 1 if the same customer also claims on a household policy (0 otherwise), in a year. The joint pmf is:\n\n| | x = 0 | x = 1 | x = 2 |\n|---|---:|---:|---:|\n| y = 0 | 0.05 | 0.15 | 0.10 |\n| y = 1 | 0.20 | 0.25 | 0.25 |\n\n(a) Find the marginal pmfs of X and Y. (3 marks)\n\n(b) Are X and Y independent? Justify. (2 marks)\n\n(c) Find Cov(X, Y) and the correlation coefficient. (7 marks)\n\n(d) Find the conditional pmf of X given Y = 1, and E(Y ∣ X = 0). (3.5 marks)\n\n(e) Find Var(X + Y). (2 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** p_X: P(X = 0) = 0.25, P(X = 1) = 0.40, P(X = 2) = 0.35. p_Y: P(Y = 0) = 0.30, P(Y = 1) = 0.70.\n\n**(b)** p(0, 0) = 0.05 but p_X(0)p_Y(0) = 0.25 × 0.30 = 0.075. They differ, so X and Y are **not independent**.\n\n**(c)**\n\n- E(X) = 0.40 + 0.70 = 1.1; E(Y) = 0.7.\n- E(XY) = 1 × 1 × 0.25 + 2 × 1 × 0.25 = 0.75.\n- Cov(X, Y) = 0.75 − 1.1 × 0.7 = **−0.02**.\n- E(X²) = 0.40 + 4 × 0.35 = 1.8, so Var(X) = 1.8 − 1.21 = 0.59. E(Y²) = 0.7, so Var(Y) = 0.7 − 0.49 = 0.21.\n- ρ = −0.02 ÷ √(0.59 × 0.21) = **−0.0568**: a very weak negative linear relationship.\n\n**(d)**\n\n- Given Y = 1: P(X = x ∣ Y = 1) = 0.20/0.70, 0.25/0.70, 0.25/0.70 = **2/7, 5/14, 5/14** for x = 0, 1, 2.\n- E(Y ∣ X = 0) = P(Y = 1 ∣ X = 0) = 0.20/0.25 = **0.8**.\n\n**(e)** Var(X + Y) = 0.59 + 0.21 + 2(−0.02) = **0.76**.",
+  "marking_points": [
+   "(a) Both marginals (3 marks)",
+   "(b) Independence test (2 marks)",
+   "(c) E(X), E(Y), E(XY) (2.5 marks)",
+   "(c) Cov = −0.02 (1.5 marks)",
+   "(c) Variances and ρ = −0.0568 (3 marks)",
+   "(d) Conditional pmf and E(Y | X = 0) = 0.8 (3.5 marks)",
+   "(e) 0.76 (2 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T005",
+  "topic": "5. Independent Random Variables, Covariance and Correlation",
+  "question": "The joint pdf of X and Y is f(x, y) = k(x + 2y) for 0 < x < 1, 0 < y < 1, and 0 elsewhere.\n\n(a) Find k. (3 marks)\n\n(b) Find the marginal pdfs of X and Y and state whether X and Y are independent. (4 marks)\n\n(c) Find P(X < 1/2, Y < 1/2). (3 marks)\n\n(d) Find Cov(X, Y). (5 marks)\n\n(e) Find the conditional pdf of Y given X = x. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** ∫₀¹ ∫₀¹ (x + 2y) dy dx = ∫₀¹ (x + 1) dx = 3/2. So k(3/2) = 1 and **k = 2/3**.\n\n**(b)**\n\n- f_X(x) = ∫₀¹ (2/3)(x + 2y) dy = **(2/3)(x + 1)** for 0 < x < 1.\n- f_Y(y) = ∫₀¹ (2/3)(x + 2y) dx = **(1 + 4y)/3** for 0 < y < 1.\n- f_X(x)f_Y(y) ≠ (2/3)(x + 2y), so X and Y are **not independent**.\n\n**(c)** ∫₀^½ ∫₀^½ (2/3)(x + 2y) dy dx = (2/3) ∫₀^½ (x/2 + 1/4) dx = (2/3)(1/16 + 1/8) = **1/8**.\n\n**(d)**\n\n- E(X) = ∫₀¹ (2/3)x(x + 1) dx = (2/3)(1/3 + 1/2) = **5/9**.\n- E(Y) = ∫₀¹ y(1 + 4y)/3 dy = (1/2 + 4/3)/3 = **11/18**.\n- E(XY) = ∫₀¹ ∫₀¹ (2/3)xy(x + 2y) dy dx = **1/3**.\n- Cov(X, Y) = 1/3 − (5/9)(11/18) = 54/162 − 55/162 = **−1/162**.\n\n**(e)** f(y ∣ x) = f(x, y) ÷ f_X(x) = **(x + 2y)/(x + 1)** for 0 < y < 1 (for each fixed 0 < x < 1).",
+  "marking_points": [
+   "(a) k = 2/3 (3 marks)",
+   "(b) Two marginals and dependence (4 marks)",
+   "(c) 1/8 (3 marks)",
+   "(d) E(X), E(Y), E(XY) (3.5 marks)",
+   "(d) Cov = −1/162 (1.5 marks)",
+   "(e) Conditional pdf (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T006",
+  "topic": "6. Moment and Probability Generating Functions",
+  "question": "(a) Define the moment generating function (MGF) of X, and show that the MGF of a Poisson(λ) variable is M(t) = e^(λ(eᵗ − 1)). Use it to find the mean and variance. (8 marks)\n\n(b) Claims from three independent portfolios are Poisson with means 1.5, 2 and 2.5 per week. Use MGFs to find the distribution of the total, and the probability of exactly 4 claims in a week. (5 marks)\n\n(c) X has probability generating function G(s) = (0.7 + 0.3s)⁴. Identify the distribution and find P(X = 2) and E(X). (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** M(t) = E(e^(tX)), where it exists for t near 0.\n\nFor Poisson(λ): M(t) = Σ e^(tx) e^(−λ) λˣ/x! = e^(−λ) Σ (λeᵗ)ˣ/x! = e^(−λ) e^(λeᵗ) = **e^(λ(eᵗ − 1))**.\n\n- M′(t) = λeᵗ M(t), so E(X) = M′(0) = **λ**.\n- M″(t) = λeᵗ M(t) + (λeᵗ)² M(t), so E(X²) = λ + λ², and Var(X) = λ + λ² − λ² = **λ**.\n\n**(b)** For independent variables, M_total(t) = e^(1.5(eᵗ − 1)) e^(2(eᵗ − 1)) e^(2.5(eᵗ − 1)) = e^(6(eᵗ − 1)). By uniqueness the total is **Poisson(6)**.\n\nP(total = 4) = e^(−6) × 6⁴/4! = e^(−6) × 54 = **0.1339**.\n\n**(c)** (q + ps)ⁿ is the binomial PGF, so X ~ **binomial(4, 0.3)**.\n\n- P(X = 2) = coefficient of s² = C(4, 2)(0.3)²(0.7)² = 6 × 0.09 × 0.49 = **0.2646**.\n- E(X) = G′(1) = 4 × 0.3 × (0.7 + 0.3)³ = **1.2**.",
+  "marking_points": [
+   "(a) Definition of the MGF (1 mark)",
+   "(a) Poisson MGF derived (3 marks)",
+   "(a) Mean and variance from M′ and M″ (4 marks)",
+   "(b) Product of MGFs and Poisson(6) (3 marks)",
+   "(b) P = 0.1339 (2 marks)",
+   "(c) Binomial(4, 0.3), P(X = 2) = 0.2646 and E(X) = 1.2 (4.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T007",
+  "topic": "7. Conditional Distributions and Conditional Expectation",
+  "question": "An insurer's motor policyholders fall into three risk classes. The number of claims in a year, N, is Poisson with mean λ depending on the class:\n\n| Class | Proportion | λ |\n|---|---:|---:|\n| Low | 60% | 0.5 |\n| Medium | 30% | 1 |\n| High | 10% | 3 |\n\n(a) Find E(N) and Var(N) for a randomly chosen policyholder, and explain why Var(N) > E(N). (7 marks)\n\n(b) Find P(N = 0). (3 marks)\n\n(c) A policyholder makes no claim in a year. Find the probability that he or she is in each class, and the expected claim rate for next year given no claim. (7.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)**\n\n- E(N) = E(Λ) = 0.6(0.5) + 0.3(1) + 0.1(3) = **0.9**.\n- E(Λ²) = 0.6(0.25) + 0.3(1) + 0.1(9) = 1.35, so Var(Λ) = 1.35 − 0.81 = 0.54.\n- Var(N) = E[Var(N ∣ Λ)] + Var[E(N ∣ Λ)] = E(Λ) + Var(Λ) = 0.9 + 0.54 = **1.44**.\n- Var(N) exceeds E(N) because of the extra variation **between** risk classes (Var(Λ) = 0.54); a single Poisson would have variance equal to its mean.\n\n**(b)** P(N = 0) = 0.6e^(−0.5) + 0.3e^(−1) + 0.1e^(−3) = 0.36392 + 0.11036 + 0.00498 = **0.4793**.\n\n**(c)** By Bayes' theorem:\n\n- P(low ∣ N = 0) = 0.36392 ÷ 0.47926 = **0.7593**\n- P(medium ∣ N = 0) = 0.11036 ÷ 0.47926 = **0.2303**\n- P(high ∣ N = 0) = 0.00498 ÷ 0.47926 = **0.0104**\n- Expected claim rate given no claim = 0.7593(0.5) + 0.2303(1) + 0.0104(3) = **0.6411** claims a year, down from 0.9. This is the basis of experience rating and no-claim discounts.",
+  "marking_points": [
+   "(a) E(N) = 0.9 (2 marks)",
+   "(a) Var(Λ) and Var(N) = 1.44 by the law of total variance (3.5 marks)",
+   "(a) Explanation of over-dispersion (1.5 marks)",
+   "(b) P(N = 0) = 0.4793 (3 marks)",
+   "(c) Three posterior probabilities (4.5 marks)",
+   "(c) Updated claim rate 0.6411 (3 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T008",
+  "topic": "8. The Normal and Multivariate Normal Distributions",
+  "question": "Claim amounts X (₦'000) on a motor portfolio are N(800, 150²). Use z rounded to 2 decimal places.\n\n(a) Find P(X > 1,000) and P(600 < X < 950). (5 marks)\n\n(b) Find the 95th and 99th percentiles of X (z = 1.645 and 2.326). (3 marks)\n\n(c) Household claims Y are N(600, 200²), independent of X. Find P(X + Y > 1,650) and P(X > Y). (5 marks)\n\n(d) Suppose instead (X, Y) is bivariate normal with ρ = 0.45. Given X = 950, find E(Y ∣ X), the conditional SD, and P(Y > 800 ∣ X = 950). (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)**\n\n- P(X > 1,000) = P(Z > 200/150 = 1.33) = 1 − 0.9082 = **0.0918**.\n- P(600 < X < 950) = P(−1.33 < Z < 1) = 0.8413 − 0.0918 = **0.7495**.\n\n**(b)** 95th: 800 + 1.645 × 150 = **1,046.75** (₦1,046,750). 99th: 800 + 2.326 × 150 = **1,148.90**.\n\n**(c)** X + Y ~ N(1,400, 150² + 200²) = N(1,400, 250²).\n\n- P(X + Y > 1,650) = P(Z > 250/250 = 1) = 1 − 0.8413 = **0.1587**.\n- X − Y ~ N(200, 250²). P(X > Y) = P(X − Y > 0) = P(Z > −0.8) = **0.7881**.\n\n**(d)**\n\n- E(Y ∣ X = 950) = 600 + 0.45 × (200/150) × (950 − 800) = 600 + 90 = **690**.\n- Var(Y ∣ X) = 200² × (1 − 0.45²) = 31,900, so the conditional SD = **178.61**.\n- P(Y > 800 ∣ X = 950) = P(Z > 110/178.61 = 0.62) = 1 − 0.7324 = **0.2676**.",
+  "marking_points": [
+   "(a) 0.0918 and 0.7495 (5 marks)",
+   "(b) Both percentiles (3 marks)",
+   "(c) Distribution of X + Y and 0.1587 (2.5 marks)",
+   "(c) X − Y and 0.7881 (2.5 marks)",
+   "(d) Conditional mean 690 and SD 178.61 (3 marks)",
+   "(d) Probability 0.2676 (1.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T009",
+  "topic": "10. The Central Limit Theorem",
+  "question": "(a) State the central limit theorem and the conditions under which it applies. (4 marks)\n\n(b) Claims (₦'000) have mean 40 and standard deviation 50 (very skewed). An insurer holds 225 independent policies.\n\n(i) Find the mean and SD of total claims S. (3 marks)\n\n(ii) Find the total premium P such that P(S > P) = 0.05, and the premium per policy. (4 marks)\n\n(c) A random sample of 100 claims is taken. Find P(X̄ > 48). (3 marks)\n\n(d) Each of 200 policies lapses independently with probability 0.15. Use the normal approximation with a continuity correction to find P(at least 40 lapses). (3.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** If X₁, …, Xₙ are **independent and identically distributed** with mean μ and **finite variance** σ², then for **large n**, X̄ is approximately N(μ, σ²/n) and ΣXᵢ is approximately N(nμ, nσ²), **whatever the shape** of the original distribution.\n\n**(b)(i)** E(S) = 225 × 40 = **9,000**; SD(S) = 50 × √225 = **750**.\n\n**(b)(ii)** P = 9,000 + 1.645 × 750 = **10,233.75**, i.e. **45.48** per policy (₦45,483), against an expected claim of ₦40,000. The loading of about ₦5,483 per policy protects against adverse experience.\n\n**(c)** SE = 50/√100 = 5. P(X̄ > 48) ≈ P(Z > 1.6) = 1 − 0.9452 = **0.0548**.\n\n**(d)** X ~ binomial(200, 0.15): mean 30, SD √25.5 = 5.0498.\n\nP(X ≥ 40) ≈ P(Y > 39.5) = P(Z > 9.5/5.0498 = 1.88) = 1 − 0.9699 = **0.0301**.",
+  "marking_points": [
+   "(a) Statement and conditions (4 marks)",
+   "(b)(i) Mean 9,000 and SD 750 (3 marks)",
+   "(b)(ii) Premium 10,233.75 and per policy 45.48 (4 marks)",
+   "(c) 0.0548 (3 marks)",
+   "(d) Continuity correction and 0.0301 (3.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T010",
+  "topic": "11. Point Estimation of Parameters",
+  "question": "(a) Explain what is meant by an unbiased estimator and by the relative efficiency of two estimators. (3 marks)\n\n(b) X₁, X₂, X₃, X₄ are i.i.d. with mean μ and variance σ². Consider T₁ = X̄ and T₂ = (2X₁ + X₂ + X₃ + 2X₄)/6. Show both are unbiased and find the efficiency of T₁ relative to T₂. (5 marks)\n\n(c) X₁, …, Xₙ is a random sample from a Poisson(λ) distribution. Derive the maximum likelihood estimator of λ. (5 marks)\n\n(d) Waiting times (years) between claims: 2, 5, 1, 4, 3, from an exponential distribution with rate λ. Find the MLE of λ and of the mean waiting time. (2 marks)\n\n(e) For the same data, compare the MLE of σ² with s² if the data came from a normal population. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** T is **unbiased** for θ if E(T) = θ for every θ. For two unbiased estimators, the **efficiency** of T₁ relative to T₂ is Var(T₂)/Var(T₁); the estimator with the smaller variance is more efficient.\n\n**(b)**\n\n- E(T₁) = μ. E(T₂) = (2 + 1 + 1 + 2)μ/6 = μ: **both unbiased**.\n- Var(T₁) = σ²/4. Var(T₂) = (4 + 1 + 1 + 4)σ²/36 = 10σ²/36 = **5σ²/18**.\n- Efficiency of T₁ relative to T₂ = (5/18) ÷ (1/4) = **10/9 = 1.111**: X̄ is more efficient.\n\n**(c)**\n\n- L(λ) = Π e^(−λ) λ^(xᵢ)/xᵢ! = e^(−nλ) λ^(Σxᵢ) ÷ Π xᵢ!.\n- ℓ(λ) = −nλ + (Σxᵢ) ln λ − Σ ln(xᵢ!).\n- dℓ/dλ = −n + Σxᵢ/λ = 0 gives **λ̂ = Σxᵢ/n = X̄**.\n- d²ℓ/dλ² = −Σxᵢ/λ² < 0, so this is a maximum.\n\n**(d)** x̄ = 15/5 = 3, so λ̂ = 1/x̄ = **1/3** per year; by invariance the MLE of the mean 1/λ is **3 years**.\n\n**(e)** Σ(xᵢ − x̄)² = 1 + 4 + 4 + 1 + 0 = 10. MLE σ̂² = 10/5 = **2** (biased, divisor n); s² = 10/4 = **2.5** (unbiased, divisor n − 1).",
+  "marking_points": [
+   "(a) Unbiasedness and efficiency defined (3 marks)",
+   "(b) Both unbiased (1.5 marks)",
+   "(b) Variances and efficiency 10/9 (3.5 marks)",
+   "(c) Likelihood, log-likelihood and λ̂ = X̄ with second-derivative check (5 marks)",
+   "(d) λ̂ = 1/3 and mean 3 (2 marks)",
+   "(e) 2 versus 2.5 (2.5 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T011",
+  "topic": "12. Confidence Intervals",
+  "question": "Settlement times (days) for 10 randomly chosen claims, assumed normal: 18, 22, 25, 19, 24, 21, 20, 23, 26, 22.\n\n(a) Find x̄ and s, and a 95% confidence interval for the mean (t(0.025, 9) = 2.262). (5 marks)\n\n(b) Find a 95% confidence interval for σ² and σ (χ²(0.025, 9) = 19.023, χ²(0.975, 9) = 2.700). (4 marks)\n\n(c) 120 of 600 sampled policyholders made a claim. Find a 95% confidence interval for the claim proportion. (3 marks)\n\n(d) Branch 1: n₁ = 12, x̄₁ = 48, s₁² = 36. Branch 2: n₂ = 10, x̄₂ = 42, s₂² = 25. Find a 95% interval for μ₁ − μ₂ (t(0.025, 20) = 2.086). (3.5 marks)\n\n(e) How large a sample is needed to estimate a mean to within ±2 with 99% confidence if σ = 12 (z = 2.576)? (2 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** x̄ = 220/10 = **22**. Σ(xᵢ − x̄)² = 60, so s² = 60/9 = 6.667 and **s = 2.582**.\n\nMargin = 2.262 × 2.582/√10 = 1.847. Interval **(20.153, 23.847)** days.\n\n**(b)** (n − 1)s² = 60. σ²: (60/19.023, 60/2.700) = **(3.154, 22.222)**. σ: **(1.776, 4.714)**.\n\n**(c)** p̂ = 0.2; SE = √(0.2 × 0.8/600) = 0.01633; margin = 1.96 × 0.01633 = 0.0320. Interval **(0.168, 0.232)**.\n\n**(d)** s_p² = (11 × 36 + 9 × 25)/20 = 621/20 = 31.05. SE = √[31.05 × (1/12 + 1/10)] = 2.3859. Margin = 2.086 × 2.3859 = 4.977. Interval 6 ± 4.977 = **(1.023, 10.977)**. It excludes 0, so branch 1 appears slower.\n\n**(e)** n = (2.576 × 12/2)² = 15.456² = 238.89, so **n = 239** (round up).",
+  "marking_points": [
+   "(a) x̄ = 22 and s = 2.582 (2 marks)",
+   "(a) Interval (20.153, 23.847) (3 marks)",
+   "(b) Interval for σ² and σ (4 marks)",
+   "(c) (0.168, 0.232) (3 marks)",
+   "(d) Pooled variance, SE and interval (3.5 marks)",
+   "(e) n = 239 (2 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T012",
+  "topic": "13. Hypothesis Testing",
+  "question": "(a) Explain Type I error, Type II error, significance level and power. (4 marks)\n\n(b) An insurer assumes mean claim μ = 45 (₦'000) with σ = 8. A sample of 64 claims gives x̄ = 47.5. Test H₀: μ = 45 against H₁: μ ≠ 45 at 5%, and give the p-value. (4 marks)\n\n(c) Using the 10 settlement times of the confidence-interval question (x̄ = 22, s = 2.582), test H₀: μ = 20 against H₁: μ > 20 at 5% (t(0.05, 9) = 1.833), and test H₀: σ² = 4 against H₁: σ² > 4 at 5% (χ²(0.05, 9) = 16.919). (5 marks)\n\n(d) For the test H₀: μ = 45 against H₁: μ > 45 with σ = 8, n = 64, α = 0.05, find the power if the true mean is 47. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)**\n\n- **Type I error:** rejecting H₀ when it is true; its probability is the **significance level α**.\n- **Type II error:** not rejecting H₀ when H₁ is true; its probability is **β**.\n- **Power** = 1 − β: the probability of rejecting H₀ when it is false.\n\n**(b)** z = (47.5 − 45)/(8/√64) = 2.5/1 = **2.50** > 1.96: **reject H₀**. p-value = 2(1 − 0.9938) = **0.0124**. The mean claim appears to have changed.\n\n**(c)**\n\n- t = (22 − 20)/(2.582/√10) = **2.449** > 1.833: **reject H₀**; mean settlement time exceeds 20 days.\n- χ² = (n − 1)s²/σ₀² = 60/4 = **15.00** < 16.919: **do not reject H₀**; no evidence that σ² exceeds 4.\n\n**(d)**\n\n- Reject H₀ when x̄ > x̄_c = 45 + 1.645 × 8/8 = **46.645**.\n- If μ = 47: β = P(X̄ < 46.645) = P(Z < (46.645 − 47)/1 = −0.355, read at −0.36) = **0.3594**.\n- Power = 1 − 0.3594 = **0.6406** (with unrounded z: β = 0.3613, power 0.6387).",
+  "marking_points": [
+   "(a) Four terms explained (4 marks)",
+   "(b) z = 2.50, decision and p-value 0.0124 (4 marks)",
+   "(c) t test: 2.449 and decision (2.5 marks)",
+   "(c) χ² test: 15.00 and decision (2.5 marks)",
+   "(d) Critical value 46.645 (1.5 marks)",
+   "(d) β = 0.3594 and power 0.6406 (3 marks)"
+  ]
+ },
+ {
+  "id": "ACS-CM203-T013",
+  "topic": "14. One-way Analysis of Variance and Linear Models",
+  "question": "Claim settlement times (days) at three branches are given below (illustrative). Assume normal populations with equal variances.\n\n| Branch A | Branch B | Branch C |\n|---|---|---|\n| 20 | 26 | 19 |\n| 23 | 28 | 18 |\n| 21 | 25 | 21 |\n| 24 | 27 | 20 |\n| 22 | | 22 |\n| | | 20 |\n\n(a) State the one-way ANOVA model and the hypotheses. (3 marks)\n\n(b) Construct the ANOVA table and test at 5% whether the mean settlement times differ (F(0.05; 2, 12) = 3.89). (11 marks)\n\n(c) Estimate the treatment effects and the common variance σ². (3.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a)** yᵢⱼ = μ + τᵢ + εᵢⱼ, with εᵢⱼ independent N(0, σ²) and Σnᵢτᵢ = 0. H₀: τ₁ = τ₂ = τ₃ = 0 (all means equal); H₁: at least one mean differs.\n\n**(b)**\n\n- Totals: A 110 (n = 5, mean 22); B 106 (n = 4, mean 26.5); C 120 (n = 6, mean 20). N = 15, G = 336, ȳ = 22.4.\n- CF = 336²/15 = 7,526.4. ΣΣy² = 7,654.\n- SST = 7,654 − 7,526.4 = **127.6**.\n- SSTR = 110²/5 + 106²/4 + 120²/6 − 7,526.4 = 2,420 + 2,809 + 2,400 − 7,526.4 = **102.6**.\n- SSE = 127.6 − 102.6 = **25.0** (check: within-group SS 10 + 5 + 10 = 25).\n\n| Source | SS | df | MS | F |\n|---|---:|---:|---:|---:|\n| Branches | 102.6 | 2 | 51.30 | 24.62 |\n| Error | 25.0 | 12 | 2.083 | |\n| Total | 127.6 | 14 | | |\n\nF = 51.30/2.0833 = **24.62** > 3.89: **reject H₀**. Mean settlement times differ between the branches (p-value about 0.00006).\n\n**(c)** τ̂ᵢ = ȳᵢ − ȳ: A 22 − 22.4 = **−0.4**; B 26.5 − 22.4 = **+4.1**; C 20 − 22.4 = **−2.4** (check: 5(−0.4) + 4(4.1) + 6(−2.4) = 0). σ̂² = MSE = **2.083**.",
+  "marking_points": [
+   "(a) Model and hypotheses (3 marks)",
+   "(b) Totals, CF and SST (3 marks)",
+   "(b) SSTR and SSE (3 marks)",
+   "(b) ANOVA table and F = 24.62 (3 marks)",
+   "(b) Decision (2 marks)",
+   "(c) Effects and σ̂² (3.5 marks)"
+  ]
+ }
+]

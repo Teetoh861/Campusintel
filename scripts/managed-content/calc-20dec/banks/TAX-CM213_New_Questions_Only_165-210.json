@@ -1,0 +1,600 @@
+[
+ {
+  "id": "TAX-CM213-165",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "A Nigerian parent's foreign subsidiary has income of ₦400,000,000 and pays tax at an ETR of 10%. Under s.6(3), the parent must pay in Nigeria:",
+  "options": {
+   "A": "₦20,000,000",
+   "B": "₦60,000,000",
+   "C": "₦40,000,000",
+   "D": "₦0"
+  },
+  "answer": "A",
+  "explanation": "₦20,000,000.\nFormula: Top-up = (15% − subsidiary's ETR) × subsidiary's income\nStep 1: 15% − 10% = 5%.\nStep 2: 5% × 400,000,000 = ₦20,000,000.\nWatch out: The top-up only brings the ETR up to 15%; it is not 15% of the whole income."
+ },
+ {
+  "id": "TAX-CM213-166",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "Eko Ltd, a Nigerian company, earns ₦30,000,000 profit in Ghana and leaves it there. The amount included in its Nigerian total profits is:",
+  "options": {
+   "A": "₦0",
+   "B": "₦30,000,000",
+   "C": "₦15,000,000",
+   "D": "₦9,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦30,000,000.\nFormula: NTA s.6(1): a Nigerian company's profits are taxable wherever they arise, brought in or not\nStep 1: The whole ₦30,000,000 is included.\nWatch out: The old CITA 'brought into Nigeria' shelter no longer applies to Nigerian companies."
+ },
+ {
+  "id": "TAX-CM213-167",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "A trading company (not professional services) has turnover of ₦95,000,000, fixed assets of ₦180,000,000 and total profits of ₦10,000,000. Under the certified NTA, its CIT is:",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦2,000,000",
+   "C": "₦0",
+   "D": "₦2,500,000"
+  },
+  "answer": "C",
+  "explanation": "₦0.\nFormula: Small company (turnover ≤ ₦100,000,000 and fixed assets ≤ ₦250,000,000): 0%\nStep 1: ₦95,000,000 ≤ ₦100,000,000 and ₦180,000,000 ≤ ₦250,000,000: small company.\nStep 2: CIT = 0%.\nWatch out: As first gazetted (₦50m turnover), it would not be small and would pay 30% × ₦10,000,000 = ₦3,000,000."
+ },
+ {
+  "id": "TAX-CM213-168",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "A company has turnover of ₦40,000,000, fixed assets of ₦260,000,000 and total profits of ₦8,000,000. Its CIT is:",
+  "options": {
+   "A": "₦0",
+   "B": "₦1,600,000",
+   "C": "₦2,000,000",
+   "D": "₦2,400,000"
+  },
+  "answer": "D",
+  "explanation": "₦2,400,000.\nFormula: Both small-company tests must be met; otherwise CIT = 30%\nStep 1: Fixed assets ₦260,000,000 exceed ₦250,000,000, so it is not small.\nStep 2: 30% × 8,000,000 = ₦2,400,000.\nWatch out: Low turnover alone is not enough."
+ },
+ {
+  "id": "TAX-CM213-169",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "A law firm company has turnover of ₦30,000,000, fixed assets of ₦15,000,000 and total profits of ₦6,000,000. Its CIT is:",
+  "options": {
+   "A": "₦1,800,000",
+   "B": "₦0",
+   "C": "₦1,200,000",
+   "D": "₦1,500,000"
+  },
+  "answer": "A",
+  "explanation": "₦1,800,000.\nFormula: A business providing professional services cannot be a small company\nStep 1: Not small (professional services).\nStep 2: 30% × 6,000,000 = ₦1,800,000.\nWatch out: Size tests are irrelevant once the business provides professional services."
+ },
+ {
+  "id": "TAX-CM213-170",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "A company in scope of s.57 has audited profit before tax of ₦60,000,000,000 and covered taxes of ₦7,200,000,000. Its ETR under the certified Act is:",
+  "options": {
+   "A": "15%",
+   "B": "12%",
+   "C": "8.33%",
+   "D": "3%"
+  },
+  "answer": "B",
+  "explanation": "12%.\nFormula: ETR = covered taxes ÷ net income\nStep 1: 7,200,000,000 ÷ 60,000,000,000 = 0.12 = 12%.\nWatch out: Net income is accounting profit before tax, not tax-adjusted total profits."
+ },
+ {
+  "id": "TAX-CM213-171",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "For the same company (net income ₦60bn; covered taxes ₦7.2bn), the top-up tax is:",
+  "options": {
+   "A": "₦9,000,000,000",
+   "B": "₦0",
+   "C": "₦1,800,000,000",
+   "D": "₦2,160,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦1,800,000,000.\nFormula: Top-up = 15% × net income − covered taxes\nStep 1: 15% × 60,000,000,000 = ₦9,000,000,000.\nStep 2: 9,000,000,000 − 7,200,000,000 = ₦1,800,000,000.\nWatch out: The 15% is a floor on the ETR, not an extra 15% charge."
+ },
+ {
+  "id": "TAX-CM213-172",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "Using the June 2025 gazetted text, a company has PBT ₦50,000,000,000, depreciation ₦6,000,000,000 and personnel cost ₦4,000,000,000. The 'profits' used for the ETR are:",
+  "options": {
+   "A": "₦40,000,000,000",
+   "B": "₦50,000,000,000",
+   "C": "₦49,700,000,000",
+   "D": "₦49,500,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦49,500,000,000.\nFormula: Profits = PBT − 5% × (depreciation + personnel cost)\nStep 1: 5% × 10,000,000,000 = ₦500,000,000.\nStep 2: 50,000,000,000 − 500,000,000 = ₦49,500,000,000.\nWatch out: The certified Act drops this 5% adjustment."
+ },
+ {
+  "id": "TAX-CM213-173",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "Under the old CITA, a company with turnover of ₦300,000,000 and franked investment income of ₦20,000,000 made a tax loss. Its minimum tax was:",
+  "options": {
+   "A": "₦1,400,000",
+   "B": "₦1,500,000",
+   "C": "₦14,000,000",
+   "D": "₦0"
+  },
+  "answer": "A",
+  "explanation": "₦1,400,000.\nFormula: Old minimum tax = 0.5% × (gross turnover − FII)\nStep 1: 300,000,000 − 20,000,000 = ₦280,000,000.\nStep 2: 0.5% × 280,000,000 = ₦1,400,000.\nWatch out: Under the NTA this minimum tax no longer exists."
+ },
+ {
+  "id": "TAX-CM213-174",
+  "topic": "3. Allowable Deductions",
+  "question": "A company's turnover is ₦400,000,000 and it spent ₦25,000,000 on R&D. The R&D expense disallowed is:",
+  "options": {
+   "A": "₦25,000,000",
+   "B": "₦5,000,000",
+   "C": "₦20,000,000",
+   "D": "₦0"
+  },
+  "answer": "B",
+  "explanation": "₦5,000,000.\nFormula: R&D deductible ≤ 5% × turnover\nStep 1: Cap = 5% × 400,000,000 = ₦20,000,000.\nStep 2: Disallowed = 25,000,000 − 20,000,000 = ₦5,000,000.\nWatch out: Only the excess over the cap is added back."
+ },
+ {
+  "id": "TAX-CM213-175",
+  "topic": "3. Allowable Deductions",
+  "question": "EBITDA is ₦150,000,000 and interest paid to a connected foreign lender is ₦60,000,000. The interest disallowed is:",
+  "options": {
+   "A": "₦45,000,000",
+   "B": "₦60,000,000",
+   "C": "₦15,000,000",
+   "D": "₦0"
+  },
+  "answer": "C",
+  "explanation": "₦15,000,000.\nFormula: Deductible connected-party interest ≤ 30% × EBITDA\nStep 1: Cap = 30% × 150,000,000 = ₦45,000,000.\nStep 2: Disallowed = 60,000,000 − 45,000,000 = ₦15,000,000 (carried forward up to 5 years).\nWatch out: The cap does not apply to a Nigerian banking or insurance subsidiary of a foreign company."
+ },
+ {
+  "id": "TAX-CM213-176",
+  "topic": "3. Allowable Deductions",
+  "question": "A service bill of US$20,000 is booked at ₦1,650/$. The official CBN rate on the date is ₦1,500/$. The amount disallowed is:",
+  "options": {
+   "A": "₦30,000,000",
+   "B": "₦33,000,000",
+   "C": "₦1,500,000",
+   "D": "₦3,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦3,000,000.\nFormula: Deduction = foreign amount × official CBN rate\nStep 1: Booked: 20,000 × 1,650 = ₦33,000,000.\nStep 2: Allowed: 20,000 × 1,500 = ₦30,000,000.\nStep 3: Disallowed = ₦3,000,000.\nWatch out: Only the CBN-rate value is deductible."
+ },
+ {
+  "id": "TAX-CM213-177",
+  "topic": "3. Allowable Deductions",
+  "question": "PBT is ₦40,000,000 after charging depreciation ₦6,000,000, a fine ₦800,000 and a related-party bad debt ₦1,200,000. Ignoring capital allowances, the adjusted profit is:",
+  "options": {
+   "A": "₦48,000,000",
+   "B": "₦46,800,000",
+   "C": "₦46,000,000",
+   "D": "₦41,200,000"
+  },
+  "answer": "A",
+  "explanation": "₦48,000,000.\nFormula: Adjusted profit = PBT + disallowed expenses\nStep 1: All three are disallowed: depreciation (s.21), fines (s.21), related-party bad debt (s.20(1)(h)(i)).\nStep 2: 40,000,000 + 6,000,000 + 800,000 + 1,200,000 = ₦48,000,000.\nWatch out: A related-party bad debt is not deductible even if genuinely bad."
+ },
+ {
+  "id": "TAX-CM213-178",
+  "topic": "3. Allowable Deductions",
+  "question": "A company deducted a ₦5,000,000 trade debt in 2026 and recovers ₦2,000,000 of it in 2027. The amount added to its 2027 profits is:",
+  "options": {
+   "A": "₦5,000,000",
+   "B": "₦2,000,000",
+   "C": "₦3,000,000",
+   "D": "₦0"
+  },
+  "answer": "B",
+  "explanation": "₦2,000,000.\nFormula: Recovered amount is added to profits in the year recovered (s.20(2))\nStep 1: Only the ₦2,000,000 actually recovered is added.\nWatch out: The unrecovered ₦3,000,000 stays deducted."
+ },
+ {
+  "id": "TAX-CM213-179",
+  "topic": "4. Exempt Income",
+  "question": "A company has total income of ₦320,000,000, including exempt CIS dividends ₦15,000,000 and FGN bond interest ₦25,000,000. Its CIT is:",
+  "options": {
+   "A": "₦96,000,000",
+   "B": "₦91,500,000",
+   "C": "₦84,000,000",
+   "D": "₦88,500,000"
+  },
+  "answer": "C",
+  "explanation": "₦84,000,000.\nFormula: CIT = 30% × (total income − exempt income)\nStep 1: 320,000,000 − 15,000,000 − 25,000,000 = ₦280,000,000.\nStep 2: 30% × 280,000,000 = ₦84,000,000.\nWatch out: Exempt income is removed from the base, not taxed at a lower rate."
+ },
+ {
+  "id": "TAX-CM213-180",
+  "topic": "4. Exempt Income",
+  "question": "A REIC receives rental income of ₦200,000,000 on behalf of shareholders. To keep this income exempt, it must distribute within 12 months at least:",
+  "options": {
+   "A": "₦100,000,000",
+   "B": "₦200,000,000",
+   "C": "₦120,000,000",
+   "D": "₦150,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦150,000,000.\nFormula: Exempt if at least 75% is distributed within 12 months\nStep 1: 75% × 200,000,000 = ₦150,000,000.\nWatch out: Distributing only 60% loses the exemption for that income."
+ },
+ {
+  "id": "TAX-CM213-181",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "A company (not small) has assessable profits of ₦250,000,000 and capital allowances of ₦50,000,000. Its development levy is:",
+  "options": {
+   "A": "₦10,000,000",
+   "B": "₦8,000,000",
+   "C": "₦75,000,000",
+   "D": "₦2,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦10,000,000.\nFormula: Levy = 4% × assessable profits (before capital allowances)\nStep 1: 4% × 250,000,000 = ₦10,000,000.\nWatch out: Do not deduct capital allowances before charging the levy."
+ },
+ {
+  "id": "TAX-CM213-182",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "For the same company (assessable profits ₦250,000,000; capital allowances ₦50,000,000), CIT plus the levy is:",
+  "options": {
+   "A": "₦85,000,000",
+   "B": "₦70,000,000",
+   "C": "₦68,000,000",
+   "D": "₦60,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦70,000,000.\nFormula: Total = 30% × (assessable profits − capital allowances) + 4% × assessable profits\nStep 1: CIT = 30% × 200,000,000 = ₦60,000,000.\nStep 2: Levy = ₦10,000,000.\nStep 3: Total = ₦70,000,000.\nWatch out: The two charges use different bases."
+ },
+ {
+  "id": "TAX-CM213-183",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "A development levy of ₦12,000,000 is collected. TETFund's share is:",
+  "options": {
+   "A": "₦1,800,000",
+   "B": "₦4,800,000",
+   "C": "₦6,000,000",
+   "D": "₦3,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦6,000,000.\nFormula: TETFund receives 50% of the levy\nStep 1: 50% × 12,000,000 = ₦6,000,000.\nWatch out: Education Loan gets 15% (₦1,800,000); education's total share is 65%."
+ },
+ {
+  "id": "TAX-CM213-184",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "Of a ₦12,000,000 development levy, the Defence and Security Infrastructure Fund receives:",
+  "options": {
+   "A": "₦600,000",
+   "B": "₦960,000",
+   "C": "₦480,000",
+   "D": "₦1,200,000"
+  },
+  "answer": "D",
+  "explanation": "₦1,200,000.\nFormula: Defence and Security receives 10%\nStep 1: 10% × 12,000,000 = ₦1,200,000.\nWatch out: Cybersecurity gets 5% (₦600,000)."
+ },
+ {
+  "id": "TAX-CM213-185",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "A company (not small) has assessable profits ₦100,000,000, loss brought forward ₦20,000,000 and capital allowances ₦15,000,000. Its development levy is:",
+  "options": {
+   "A": "₦4,000,000",
+   "B": "₦2,600,000",
+   "C": "₦3,200,000",
+   "D": "₦3,400,000"
+  },
+  "answer": "A",
+  "explanation": "₦4,000,000.\nFormula: Levy = 4% × assessable profits (before losses and capital allowances)\nStep 1: 4% × 100,000,000 = ₦4,000,000.\nWatch out: The loss and allowances reduce CIT, not the levy."
+ },
+ {
+  "id": "TAX-CM213-186",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "A non-resident company taxed on its Nigerian PE has total profits of ₦50,000,000. Its development levy is:",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦0",
+   "C": "₦15,000,000",
+   "D": "₦1,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦0.\nFormula: Non-resident companies are excluded from the levy (s.59)\nStep 1: The levy does not apply.\nWatch out: It still pays CIT on its PE profits."
+ },
+ {
+  "id": "TAX-CM213-187",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "A non-resident with a PE has Nigerian income of ₦800,000,000; attributed profit ₦40,000,000; profit margin 9%. Its total profits under s.17(7) are:",
+  "options": {
+   "A": "₦40,000,000",
+   "B": "₦32,000,000",
+   "C": "₦72,000,000",
+   "D": "₦800,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦72,000,000.\nFormula: Total profits = higher of attributed profit and profit margin × Nigerian income\nStep 1: 9% × 800,000,000 = ₦72,000,000.\nStep 2: Higher than ₦40,000,000.\nWatch out: The margin test stops a PE reporting too little profit."
+ },
+ {
+  "id": "TAX-CM213-188",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "For the same PE (total profits ₦72,000,000; Nigerian income ₦800,000,000; no WHT), the tax payable is:",
+  "options": {
+   "A": "₦21,600,000",
+   "B": "₦12,000,000",
+   "C": "₦240,000,000",
+   "D": "₦32,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦32,000,000.\nFormula: Tax = higher of 30% × total profits and 4% × Nigerian income\nStep 1: 30% × 72,000,000 = ₦21,600,000.\nStep 2: 4% × 800,000,000 = ₦32,000,000.\nStep 3: Higher = ₦32,000,000.\nWatch out: The 4% floor applies to income, not profit."
+ },
+ {
+  "id": "TAX-CM213-189",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "An airline has global profit before depreciation ₦20bn on global carriage revenue ₦100bn, and Nigerian revenue ₦5bn. Its assessable profit (before the depreciation deduction) is:",
+  "options": {
+   "A": "₦1,000,000,000",
+   "B": "₦20,000,000,000",
+   "C": "₦5,000,000,000",
+   "D": "₦250,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦1,000,000,000.\nFormula: Assessable profit = (global profit before depreciation ÷ global revenue) × Nigerian revenue\nStep 1: Ratio = 20 ÷ 100 = 20%.\nStep 2: 20% × 5,000,000,000 = ₦1,000,000,000.\nWatch out: Apply the global ratio to Nigerian revenue only."
+ },
+ {
+  "id": "TAX-CM213-190",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "A non-resident shipping company has Nigerian gross carriage revenue of ₦3,000,000,000 and computed tax at 30% of ₦150,000,000. Its tax payable is:",
+  "options": {
+   "A": "₦45,000,000",
+   "B": "₦60,000,000",
+   "C": "₦90,000,000",
+   "D": "₦150,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦60,000,000.\nFormula: Tax = higher of 30% × total profits and 2% × Nigerian gross revenue\nStep 1: 30% × 150,000,000 = ₦45,000,000.\nStep 2: 2% × 3,000,000,000 = ₦60,000,000.\nStep 3: Higher = ₦60,000,000, paid monthly.\nWatch out: Shipping and airlines use a 2% minimum, not the 4% PE floor."
+ },
+ {
+  "id": "TAX-CM213-191",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A life insurer has gross premium ₦1,500,000,000 and net profit ₦100,000,000. Its special reserve deduction is:",
+  "options": {
+   "A": "₦10,000,000",
+   "B": "₦150,000,000",
+   "C": "₦15,000,000",
+   "D": "₦1,500,000"
+  },
+  "answer": "C",
+  "explanation": "₦15,000,000.\nFormula: Special reserve = greater of 1% × gross premium and 10% × net profit\nStep 1: 1% × 1,500,000,000 = ₦15,000,000.\nStep 2: 10% × 100,000,000 = ₦10,000,000.\nStep 3: Greater = ₦15,000,000.\nWatch out: It is the greater, not the lower, of the two."
+ },
+ {
+  "id": "TAX-CM213-192",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A life insurer has investment income ₦300,000,000, other income ₦40,000,000 and management expenses and commission ₦90,000,000. Its base profit is:",
+  "options": {
+   "A": "₦340,000,000",
+   "B": "₦210,000,000",
+   "C": "₦430,000,000",
+   "D": "₦250,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦250,000,000.\nFormula: Base = investment income + other income − management expenses and commission\nStep 1: 300,000,000 + 40,000,000 − 90,000,000 = ₦250,000,000.\nWatch out: Premiums themselves are not part of the life-insurer base."
+ },
+ {
+  "id": "TAX-CM213-193",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A reinsurer whose fund is below minimum capital has gross profit of ₦400,000,000. The maximum general reserve it may deduct is:",
+  "options": {
+   "A": "₦200,000,000",
+   "B": "₦100,000,000",
+   "C": "₦40,000,000",
+   "D": "₦400,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦200,000,000.\nFormula: Up to 50% of gross profit below minimum capital (25% at or above)\nStep 1: 50% × 400,000,000 = ₦200,000,000.\nWatch out: At or above minimum capital the limit falls to 25% (₦100,000,000)."
+ },
+ {
+  "id": "TAX-CM213-194",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A general insurer has gross premium ₦600m, other income ₦40m, reinsurance ₦100m, unexpired risks reserve ₦120m, outstanding claims ₦80m, claims and expenses ₦200m and an unused prior claims reserve of ₦20m. Its profit is:",
+  "options": {
+   "A": "₦140,000,000",
+   "B": "₦160,000,000",
+   "C": "₦180,000,000",
+   "D": "₦540,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦160,000,000.\nFormula: Profit = premium + other income − reinsurance − reserves − claims and expenses + unused prior reserve\nStep 1: 600 + 40 − 100 = ₦540m.\nStep 2: 540 − 120 − 80 − 200 = ₦140m.\nStep 3: 140 + 20 = ₦160m.\nWatch out: Add back the unused part of last year's claims reserve."
+ },
+ {
+  "id": "TAX-CM213-195",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "A unit trust earns ₦90,000,000 from investments and pays management expenses (including the manager's fee) of ₦18,000,000. Its profit under s.63(2) is:",
+  "options": {
+   "A": "₦90,000,000",
+   "B": "₦108,000,000",
+   "C": "₦72,000,000",
+   "D": "₦18,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦72,000,000.\nFormula: Profit = income from all investments − management expenses\nStep 1: 90,000,000 − 18,000,000 = ₦72,000,000.\nWatch out: Dividends distributed by an authorised CIS are exempt in the hands of unit holders."
+ },
+ {
+  "id": "TAX-CM213-196",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "On a merger, the surviving company takes plant that cost ₦60,000,000 (20% a year) on which the merging company had claimed 3 years' allowances. The surviving company's annual allowance is:",
+  "options": {
+   "A": "₦24,000,000",
+   "B": "₦8,000,000",
+   "C": "₦4,800,000",
+   "D": "₦12,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦12,000,000.\nFormula: Residue ÷ remaining years\nStep 1: Allowances claimed = 3 × 12,000,000 = ₦36,000,000.\nStep 2: Residue = ₦24,000,000; remaining life = 5 − 3 = 2 years.\nStep 3: 24,000,000 ÷ 2 = ₦12,000,000.\nWatch out: The asset moves at residue, not at market value, and no gain arises."
+ },
+ {
+  "id": "TAX-CM213-197",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "Under s.189(1)(c), an asset with residue ₦50,000,000 and unutilised allowance ₦6,000,000 can be transferred without a chargeable gain if the price does not exceed:",
+  "options": {
+   "A": "₦56,000,000",
+   "B": "₦50,000,000",
+   "C": "₦44,000,000",
+   "D": "₦6,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦56,000,000.\nFormula: Limit = residue + unutilised allowance\nStep 1: 50,000,000 + 6,000,000 = ₦56,000,000.\nWatch out: Above the limit, the ordinary sale rules apply."
+ },
+ {
+  "id": "TAX-CM213-198",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "A company sells land for ₦120,000,000, which it bought for ₦70,000,000, paying disposal costs of ₦4,000,000. The tax on the gain at the NTA rate is:",
+  "options": {
+   "A": "₦4,600,000",
+   "B": "₦13,800,000",
+   "C": "₦15,000,000",
+   "D": "₦46,000,000"
+  },
+  "answer": "B",
+  "explanation": "₦13,800,000.\nFormula: Gain = proceeds − disposal costs − cost; tax at 30%\nStep 1: Gain = 120,000,000 − 4,000,000 − 70,000,000 = ₦46,000,000.\nStep 2: 30% × 46,000,000 = ₦13,800,000.\nWatch out: The old 10% CGT rate (₦4,600,000) no longer applies to companies."
+ },
+ {
+  "id": "TAX-CM213-199",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Plant cost ₦30,000,000 and allowances of ₦18,000,000 were given. It is sold for ₦35,000,000. The chargeable gain is:",
+  "options": {
+   "A": "₦5,000,000",
+   "B": "₦18,000,000",
+   "C": "₦23,000,000",
+   "D": "₦17,000,000"
+  },
+  "answer": "C",
+  "explanation": "₦23,000,000.\nFormula: Gain = proceeds − residue\nStep 1: Residue = 30,000,000 − 18,000,000 = ₦12,000,000.\nStep 2: Gain = 35,000,000 − 12,000,000 = ₦23,000,000 (₦18,000,000 clawback + ₦5,000,000 real gain).\nWatch out: Deduct the residue, not the cost."
+ },
+ {
+  "id": "TAX-CM213-200",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Land cost ₦80,000,000. Part is sold for ₦30,000,000; the part kept is worth ₦90,000,000. The chargeable gain (no disposal costs) is:",
+  "options": {
+   "A": "₦0",
+   "B": "₦20,000,000",
+   "C": "₦26,666,667",
+   "D": "₦10,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦10,000,000.\nFormula: Cost of part sold = cost × A ÷ (A + B)\nStep 1: A ÷ (A + B) = 30 ÷ 120 = 25%.\nStep 2: Cost = 25% × 80,000,000 = ₦20,000,000.\nStep 3: Gain = 30,000,000 − 20,000,000 = ₦10,000,000.\nWatch out: B is the market value of the part kept."
+ },
+ {
+  "id": "TAX-CM213-201",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Assessable profits ₦200,000,000, capital allowances ₦40,000,000, chargeable gain ₦30,000,000. The development levy is:",
+  "options": {
+   "A": "₦9,200,000",
+   "B": "₦8,000,000",
+   "C": "₦7,600,000",
+   "D": "₦6,400,000"
+  },
+  "answer": "A",
+  "explanation": "₦9,200,000.\nFormula: Levy = 4% × (assessable profits + gains)\nStep 1: 200,000,000 + 30,000,000 = ₦230,000,000.\nStep 2: 4% × 230,000,000 = ₦9,200,000.\nWatch out: Gains are part of total assessable profits for the levy."
+ },
+ {
+  "id": "TAX-CM213-202",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "A company sells Nigerian shares for ₦180,000,000 at a gain of ₦36,000,000 and reinvests ₦135,000,000 in Nigerian shares in the same year. The chargeable gain is:",
+  "options": {
+   "A": "₦36,000,000",
+   "B": "₦9,000,000",
+   "C": "₦27,000,000",
+   "D": "₦0"
+  },
+  "answer": "B",
+  "explanation": "₦9,000,000.\nFormula: Chargeable gain = gain × proceeds not reinvested ÷ proceeds\nStep 1: Not reinvested = 45,000,000 ÷ 180,000,000 = 25%.\nStep 2: 25% × 36,000,000 = ₦9,000,000.\nWatch out: The exemption applies fully only where all the proceeds are reinvested."
+ },
+ {
+  "id": "TAX-CM213-203",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "A company sells Nigerian shares for ₦140,000,000 in 12 months at a gain of ₦12,000,000, and does not reinvest. The gain is:",
+  "options": {
+   "A": "Exempt: proceeds are below ₦150,000,000",
+   "B": "Exempt: shares are never chargeable",
+   "C": "Chargeable: the gain exceeds ₦10,000,000",
+   "D": "Chargeable only on ₦2,000,000"
+  },
+  "answer": "C",
+  "explanation": "Chargeable: the gain exceeds ₦10,000,000.\nFormula: Exempt only if proceeds < ₦150,000,000 AND gain ≤ ₦10,000,000\nStep 1: Proceeds test passes, but the gain test fails.\nWatch out: Both conditions must be met."
+ },
+ {
+  "id": "TAX-CM213-204",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "A company's accounting year ends 30 September 2026. Its return is due by:",
+  "options": {
+   "A": "30 September 2027",
+   "B": "31 December 2026",
+   "C": "30 June 2027",
+   "D": "31 March 2027"
+  },
+  "answer": "D",
+  "explanation": "31 March 2027.\nFormula: Within 6 months after the end of the accounting year\nStep 1: 30 September 2026 + 6 months = 31 March 2027.\nWatch out: A small company at 0% must still file."
+ },
+ {
+  "id": "TAX-CM213-205",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "A company incorporated on 1 June 2025 has its first accounts ending 30 June 2026. Its first return is due by:",
+  "options": {
+   "A": "30 November 2026",
+   "B": "31 December 2026",
+   "C": "30 November 2027",
+   "D": "30 June 2027"
+  },
+  "answer": "A",
+  "explanation": "30 November 2026.\nFormula: Earlier of 18 months from incorporation and 6 months after the first accounting period\nStep 1: 18 months from incorporation (1 June 2025) ends on 30 November 2026.\nStep 2: 6 months after 30 June 2026 ends on 31 December 2026.\nStep 3: The earlier date is 30 November 2026.\nWatch out: Take the earlier of the two dates, not the later."
+ },
+ {
+  "id": "TAX-CM213-206",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "A company files its return 6 months late. The administrative penalty under NTAA s.101 is:",
+  "options": {
+   "A": "₦300,000",
+   "B": "₦350,000",
+   "C": "₦600,000",
+   "D": "₦400,000"
+  },
+  "answer": "B",
+  "explanation": "₦350,000.\nFormula: ₦100,000 first month + ₦50,000 each further month\nStep 1: 100,000 + 5 × 50,000 = ₦350,000.\nWatch out: Only the first month carries ₦100,000."
+ },
+ {
+  "id": "TAX-CM213-207",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "An assessment of ₦25,000,000 is served; the company objects to ₦9,000,000 of it and pays nothing within 30 days. The penalty (excluding interest) is:",
+  "options": {
+   "A": "₦2,500,000",
+   "B": "₦900,000",
+   "C": "₦1,600,000",
+   "D": "₦0"
+  },
+  "answer": "C",
+  "explanation": "₦1,600,000.\nFormula: Undisputed tax must be paid; penalty = 10% × tax unpaid\nStep 1: Undisputed = 25,000,000 − 9,000,000 = ₦16,000,000.\nStep 2: 10% × 16,000,000 = ₦1,600,000.\nWatch out: Collection of the disputed part is held in abeyance; the undisputed part is not."
+ },
+ {
+  "id": "TAX-CM213-208",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "An assessment is served on 10 May 2026. The latest date for objecting is:",
+  "options": {
+   "A": "10 June 2026",
+   "B": "8 August 2026",
+   "C": "31 May 2026",
+   "D": "9 June 2026"
+  },
+  "answer": "D",
+  "explanation": "9 June 2026.\nFormula: Objection within 30 days of service\nStep 1: 10 May 2026 + 30 days = 9 June 2026.\nWatch out: The objection goes to the tax authority, not the Tax Appeal Tribunal."
+ },
+ {
+  "id": "TAX-CM213-209",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "Current tax for the year is ₦40,000,000; last year was over-provided by ₦2,000,000; deferred tax liability rose by ₦3,000,000. The tax expense is:",
+  "options": {
+   "A": "₦41,000,000",
+   "B": "₦45,000,000",
+   "C": "₦43,000,000",
+   "D": "₦40,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦41,000,000.\nFormula: Tax expense = current tax − over-provision + increase in deferred tax\nStep 1: 40,000,000 − 2,000,000 + 3,000,000 = ₦41,000,000.\nWatch out: An over-provision reduces the expense; an under-provision increases it."
+ },
+ {
+  "id": "TAX-CM213-210",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "An asset has a carrying amount of ₦80,000,000 and a tax base (residue) of ₦65,000,000. At 30%, the deferred tax liability is:",
+  "options": {
+   "A": "₦15,000,000",
+   "B": "₦4,500,000",
+   "C": "₦24,000,000",
+   "D": "₦19,500,000"
+  },
+  "answer": "B",
+  "explanation": "₦4,500,000.\nFormula: Deferred tax = (carrying amount − tax base) × 30%\nStep 1: Difference = ₦15,000,000.\nStep 2: 30% × 15,000,000 = ₦4,500,000.\nWatch out: Apply the rate to the difference, not to the carrying amount."
+ }
+]

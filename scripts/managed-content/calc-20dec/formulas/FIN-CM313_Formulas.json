@@ -1,0 +1,408 @@
+[
+ {
+  "id": "FIN313-F001",
+  "course": "FIN-CM313",
+  "topic": "2. Mathematics of Finance I",
+  "name": "Simple interest",
+  "formula": "SI = PRT ÷ 100 = P × r × n"
+ },
+ {
+  "id": "FIN313-F002",
+  "course": "FIN-CM313",
+  "topic": "2. Mathematics of Finance I",
+  "name": "Amount (simple)",
+  "formula": "FV = P + SI = P(1 + rn)"
+ },
+ {
+  "id": "FIN313-F003",
+  "course": "FIN-CM313",
+  "topic": "2. Mathematics of Finance I",
+  "name": "Principal (simple)",
+  "formula": "P = SI ÷ rn; P = FV ÷ (1 + rn)"
+ },
+ {
+  "id": "FIN313-F004",
+  "course": "FIN-CM313",
+  "topic": "2. Mathematics of Finance I",
+  "name": "Compound amount",
+  "formula": "A = P(1 + r)ⁿ; CI = A − P"
+ },
+ {
+  "id": "FIN313-F005",
+  "course": "FIN-CM313",
+  "topic": "2. Mathematics of Finance I",
+  "name": "m times a year",
+  "formula": "FV = P(1 + r/m)^(mn)"
+ },
+ {
+  "id": "FIN313-F006",
+  "course": "FIN-CM313",
+  "topic": "2. Mathematics of Finance I",
+  "name": "Continuous compounding",
+  "formula": "FV = Pe^(rn)"
+ },
+ {
+  "id": "FIN313-F007",
+  "course": "FIN-CM313",
+  "topic": "2. Mathematics of Finance I",
+  "name": "Present value",
+  "formula": "PV = FV ÷ (1 + r)ⁿ; continuous PV = FV × e^(−rn)"
+ },
+ {
+  "id": "FIN313-F008",
+  "course": "FIN-CM313",
+  "topic": "2. Mathematics of Finance I",
+  "name": "Effective annual rate",
+  "formula": "EAR = (1 + r/m)^m − 1; continuous e^r − 1"
+ },
+ {
+  "id": "FIN313-F009",
+  "course": "FIN-CM313",
+  "topic": "2. Mathematics of Finance I",
+  "name": "Rate and time",
+  "formula": "r = (FV ÷ P)^(1/n) − 1; n = log(FV ÷ P) ÷ log(1 + r)"
+ },
+ {
+  "id": "FIN313-F010",
+  "course": "FIN-CM313",
+  "topic": "3. Mathematics of Finance II",
+  "name": "FV of an annuity",
+  "formula": "A × [(1 + r)ⁿ − 1] ÷ r"
+ },
+ {
+  "id": "FIN313-F011",
+  "course": "FIN-CM313",
+  "topic": "3. Mathematics of Finance II",
+  "name": "PV of an annuity",
+  "formula": "A × [1 − (1 + r)⁻ⁿ] ÷ r"
+ },
+ {
+  "id": "FIN313-F012",
+  "course": "FIN-CM313",
+  "topic": "3. Mathematics of Finance II",
+  "name": "Annuity due",
+  "formula": "Ordinary annuity value × (1 + r)"
+ },
+ {
+  "id": "FIN313-F013",
+  "course": "FIN-CM313",
+  "topic": "3. Mathematics of Finance II",
+  "name": "Perpetuity",
+  "formula": "PV = A ÷ r"
+ },
+ {
+  "id": "FIN313-F014",
+  "course": "FIN-CM313",
+  "topic": "3. Mathematics of Finance II",
+  "name": "Sinking fund payment",
+  "formula": "A = FV × r ÷ [(1 + r)ⁿ − 1]"
+ },
+ {
+  "id": "FIN313-F015",
+  "course": "FIN-CM313",
+  "topic": "3. Mathematics of Finance II",
+  "name": "Loan instalment (amortisation)",
+  "formula": "A = PV × r ÷ [1 − (1 + r)⁻ⁿ]"
+ },
+ {
+  "id": "FIN313-F016",
+  "course": "FIN-CM313",
+  "topic": "3. Mathematics of Finance II",
+  "name": "Schedules",
+  "formula": "Interest = balance × r; principal repaid = instalment − interest"
+ },
+ {
+  "id": "FIN313-F017",
+  "course": "FIN-CM313",
+  "topic": "4. Working Capital",
+  "name": "Net working capital",
+  "formula": "Current assets − Current liabilities"
+ },
+ {
+  "id": "FIN313-F018",
+  "course": "FIN-CM313",
+  "topic": "4. Working Capital",
+  "name": "Cash conversion cycle",
+  "formula": "Stock days + Debtor days − Creditor days"
+ },
+ {
+  "id": "FIN313-F019",
+  "course": "FIN-CM313",
+  "topic": "4. Working Capital",
+  "name": "Days ratios",
+  "formula": "Stock days = Stock ÷ Cost of sales × 365; Debtor days = Debtors ÷ Credit sales × 365; Creditor days = Creditors ÷ Credit purchases × 365"
+ },
+ {
+  "id": "FIN313-F020",
+  "course": "FIN-CM313",
+  "topic": "5. Cash Management and Cash Budget",
+  "name": "Cash budget",
+  "formula": "Closing balance = Balance b/f + Receipts − Payments"
+ },
+ {
+  "id": "FIN313-F021",
+  "course": "FIN-CM313",
+  "topic": "5. Cash Management and Cash Budget",
+  "name": "Baumol",
+  "formula": "C* = √(2TF ÷ i); transfers = T ÷ C*; average cash = C* ÷ 2"
+ },
+ {
+  "id": "FIN313-F022",
+  "course": "FIN-CM313",
+  "topic": "5. Cash Management and Cash Budget",
+  "name": "Miller–Orr",
+  "formula": "Spread = 3(¾Fσ² ÷ i)^(1/3); Return point = L + Spread ÷ 3; Upper = L + Spread"
+ },
+ {
+  "id": "FIN313-F023",
+  "course": "FIN-CM313",
+  "topic": "6. Inventory and Receivables",
+  "name": "EOQ",
+  "formula": "EOQ = √(2DCo ÷ H)"
+ },
+ {
+  "id": "FIN313-F024",
+  "course": "FIN-CM313",
+  "topic": "6. Inventory and Receivables",
+  "name": "Orders a year",
+  "formula": "D ÷ Q"
+ },
+ {
+  "id": "FIN313-F025",
+  "course": "FIN-CM313",
+  "topic": "6. Inventory and Receivables",
+  "name": "Total inventory cost",
+  "formula": "(D ÷ Q) × Co + (Q ÷ 2) × H"
+ },
+ {
+  "id": "FIN313-F026",
+  "course": "FIN-CM313",
+  "topic": "6. Inventory and Receivables",
+  "name": "Reorder level",
+  "formula": "Maximum usage × Maximum lead time"
+ },
+ {
+  "id": "FIN313-F027",
+  "course": "FIN-CM313",
+  "topic": "6. Inventory and Receivables",
+  "name": "Cost of forgoing a discount",
+  "formula": "[d ÷ (100 − d)] × [365 ÷ (Credit period − Discount period)]"
+ },
+ {
+  "id": "FIN313-F028",
+  "course": "FIN-CM313",
+  "topic": "7. Capital Budgeting under Certainty",
+  "name": "NPV",
+  "formula": "Σ [Aₜ ÷ (1 + r)ᵗ] − C₀"
+ },
+ {
+  "id": "FIN313-F029",
+  "course": "FIN-CM313",
+  "topic": "7. Capital Budgeting under Certainty",
+  "name": "Profitability index",
+  "formula": "PV of inflows ÷ C₀ (accept if ≥ 1)"
+ },
+ {
+  "id": "FIN313-F030",
+  "course": "FIN-CM313",
+  "topic": "7. Capital Budgeting under Certainty",
+  "name": "IRR (interpolation)",
+  "formula": "L + [NPV_L ÷ (NPV_L − NPV_H)] × (H − L)"
+ },
+ {
+  "id": "FIN313-F031",
+  "course": "FIN-CM313",
+  "topic": "7. Capital Budgeting under Certainty",
+  "name": "Payback",
+  "formula": "Years before recovery + Remaining ÷ Next year's inflow"
+ },
+ {
+  "id": "FIN313-F032",
+  "course": "FIN-CM313",
+  "topic": "7. Capital Budgeting under Certainty",
+  "name": "ARR",
+  "formula": "Average annual profit ÷ Average investment × 100; Average investment = (Cost + Scrap) ÷ 2"
+ },
+ {
+  "id": "FIN313-F033",
+  "course": "FIN-CM313",
+  "topic": "8. Uncertainty and Capital Rationing",
+  "name": "Expected NPV",
+  "formula": "Σ (NPV × probability)"
+ },
+ {
+  "id": "FIN313-F034",
+  "course": "FIN-CM313",
+  "topic": "8. Uncertainty and Capital Rationing",
+  "name": "Certainty equivalent",
+  "formula": "PV = Σ [αₜ × Cₜ ÷ (1 + Rf)ᵗ]"
+ },
+ {
+  "id": "FIN313-F035",
+  "course": "FIN-CM313",
+  "topic": "8. Uncertainty and Capital Rationing",
+  "name": "Capital rationing",
+  "formula": "Rank divisible projects by PI"
+ },
+ {
+  "id": "FIN313-F036",
+  "course": "FIN-CM313",
+  "topic": "9. Dividend Policy",
+  "name": "Walter's model",
+  "formula": "P = [D + (r ÷ k)(E − D)] ÷ k"
+ },
+ {
+  "id": "FIN313-F037",
+  "course": "FIN-CM313",
+  "topic": "9. Dividend Policy",
+  "name": "Gordon's model",
+  "formula": "P₀ = D₁ ÷ (k − g) = E(1 − b) ÷ (k − br)"
+ },
+ {
+  "id": "FIN313-F038",
+  "course": "FIN-CM313",
+  "topic": "9. Dividend Policy",
+  "name": "MM price",
+  "formula": "P₁ = P₀(1 + k) − D₁"
+ },
+ {
+  "id": "FIN313-F039",
+  "course": "FIN-CM313",
+  "topic": "9. Dividend Policy",
+  "name": "MM new shares",
+  "formula": "m = [I − (E − nD₁)] ÷ P₁"
+ },
+ {
+  "id": "FIN313-F040",
+  "course": "FIN-CM313",
+  "topic": "9. Dividend Policy",
+  "name": "Stock dividend",
+  "formula": "Transfer = new shares × market price (out of retained earnings)"
+ },
+ {
+  "id": "FIN313-F041",
+  "course": "FIN-CM313",
+  "topic": "9. Dividend Policy",
+  "name": "EPS",
+  "formula": "(PAT − Preference dividend) ÷ Ordinary shares"
+ },
+ {
+  "id": "FIN313-F042",
+  "course": "FIN-CM313",
+  "topic": "10. Leverage and Capital Structure",
+  "name": "Operating leverage",
+  "formula": "DOL = Contribution ÷ EBIT"
+ },
+ {
+  "id": "FIN313-F043",
+  "course": "FIN-CM313",
+  "topic": "10. Leverage and Capital Structure",
+  "name": "Financial leverage",
+  "formula": "DFL = EBIT ÷ (EBIT − Interest)"
+ },
+ {
+  "id": "FIN313-F044",
+  "course": "FIN-CM313",
+  "topic": "10. Leverage and Capital Structure",
+  "name": "Combined leverage",
+  "formula": "DCL = DOL × DFL = Contribution ÷ EBT"
+ },
+ {
+  "id": "FIN313-F045",
+  "course": "FIN-CM313",
+  "topic": "10. Leverage and Capital Structure",
+  "name": "NI approach",
+  "formula": "Ve = (EBIT − I) ÷ Ke; V = Ve + Vd; Ko = EBIT ÷ V"
+ },
+ {
+  "id": "FIN313-F046",
+  "course": "FIN-CM313",
+  "topic": "10. Leverage and Capital Structure",
+  "name": "NOI approach",
+  "formula": "V = NOI ÷ Ko; Ve = V − Vd; Ke = (NOI − I) ÷ Ve"
+ },
+ {
+  "id": "FIN313-F047",
+  "course": "FIN-CM313",
+  "topic": "10. Leverage and Capital Structure",
+  "name": "MM (no tax) cost of equity",
+  "formula": "Ke(g) = Ke(u) + [Ke(u) − Kd] × D/E"
+ },
+ {
+  "id": "FIN313-F048",
+  "course": "FIN-CM313",
+  "topic": "11. Cost of Capital",
+  "name": "Cost of debt (irredeemable)",
+  "formula": "Kd = I(1 − t) ÷ P₀"
+ },
+ {
+  "id": "FIN313-F049",
+  "course": "FIN-CM313",
+  "topic": "11. Cost of Capital",
+  "name": "Cost of preference shares",
+  "formula": "Kp = Preference dividend ÷ Market price"
+ },
+ {
+  "id": "FIN313-F050",
+  "course": "FIN-CM313",
+  "topic": "11. Cost of Capital",
+  "name": "Cost of equity (dividend growth)",
+  "formula": "Ke = D₁ ÷ P₀ + g"
+ },
+ {
+  "id": "FIN313-F051",
+  "course": "FIN-CM313",
+  "topic": "11. Cost of Capital",
+  "name": "Cost of equity (CAPM)",
+  "formula": "Ke = Rf + β(Rm − Rf)"
+ },
+ {
+  "id": "FIN313-F052",
+  "course": "FIN-CM313",
+  "topic": "11. Cost of Capital",
+  "name": "WACC",
+  "formula": "Σ (weight × cost) = (E ÷ V)Ke + (P ÷ V)Kp + (D ÷ V)Kd"
+ },
+ {
+  "id": "FIN313-F053",
+  "course": "FIN-CM313",
+  "topic": "12. Financial Statement Analysis",
+  "name": "Current ratio",
+  "formula": "Current assets ÷ Current liabilities"
+ },
+ {
+  "id": "FIN313-F054",
+  "course": "FIN-CM313",
+  "topic": "12. Financial Statement Analysis",
+  "name": "Acid-test ratio",
+  "formula": "(Current assets − Stock) ÷ Current liabilities"
+ },
+ {
+  "id": "FIN313-F055",
+  "course": "FIN-CM313",
+  "topic": "12. Financial Statement Analysis",
+  "name": "Gross and net margins",
+  "formula": "GP ÷ Sales; Net profit ÷ Sales"
+ },
+ {
+  "id": "FIN313-F056",
+  "course": "FIN-CM313",
+  "topic": "12. Financial Statement Analysis",
+  "name": "ROCE",
+  "formula": "PBIT ÷ Capital employed"
+ },
+ {
+  "id": "FIN313-F057",
+  "course": "FIN-CM313",
+  "topic": "12. Financial Statement Analysis",
+  "name": "Gearing",
+  "formula": "Debt ÷ (Debt + Equity)"
+ },
+ {
+  "id": "FIN313-F058",
+  "course": "FIN-CM313",
+  "topic": "12. Financial Statement Analysis",
+  "name": "P/E ratio",
+  "formula": "Market price ÷ EPS"
+ }
+]

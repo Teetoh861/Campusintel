@@ -1,0 +1,436 @@
+[
+ {
+  "id": "FIN-CM317-F001",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "name": "Accounting equation",
+  "formula": "Assets = Liabilities + Equity"
+ },
+ {
+  "id": "FIN-CM317-F002",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "name": "Horizontal analysis",
+  "formula": "Change % = (Current year − Base year) ÷ Base year × 100"
+ },
+ {
+  "id": "FIN-CM317-F003",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "name": "Trend index",
+  "formula": "Index = Current year ÷ Base year × 100 (base year = 100)"
+ },
+ {
+  "id": "FIN-CM317-F004",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "4. Preparing and Using Financial Statements: Horizontal and Vertical Analysis",
+  "name": "Vertical analysis",
+  "formula": "Income statement item ÷ Revenue × 100; balance sheet item ÷ Total assets × 100"
+ },
+ {
+  "id": "FIN-CM317-F005",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Current ratio",
+  "formula": "Current assets ÷ Current liabilities"
+ },
+ {
+  "id": "FIN-CM317-F006",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Quick (acid-test) ratio",
+  "formula": "(Current assets − Inventory) ÷ Current liabilities"
+ },
+ {
+  "id": "FIN-CM317-F007",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Cash ratio",
+  "formula": "Cash ÷ Current liabilities"
+ },
+ {
+  "id": "FIN-CM317-F008",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Net working capital",
+  "formula": "Current assets − Current liabilities"
+ },
+ {
+  "id": "FIN-CM317-F009",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Inventory turnover and days",
+  "formula": "Cost of sales ÷ Inventory; days = 365 ÷ turnover"
+ },
+ {
+  "id": "FIN-CM317-F010",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Receivables period",
+  "formula": "Receivables ÷ Sales × 365"
+ },
+ {
+  "id": "FIN-CM317-F011",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Payables period",
+  "formula": "Payables ÷ Cost of sales × 365"
+ },
+ {
+  "id": "FIN-CM317-F012",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Total asset turnover",
+  "formula": "Sales ÷ Total assets"
+ },
+ {
+  "id": "FIN-CM317-F013",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Debt ratio and debt-to-equity",
+  "formula": "Total liabilities ÷ Total assets; Total liabilities ÷ Equity"
+ },
+ {
+  "id": "FIN-CM317-F014",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Times interest earned",
+  "formula": "EBIT ÷ Interest"
+ },
+ {
+  "id": "FIN-CM317-F015",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Profit margins",
+  "formula": "Gross profit, EBIT or net profit ÷ Sales"
+ },
+ {
+  "id": "FIN-CM317-F016",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "ROA and ROE",
+  "formula": "Net profit ÷ Total assets; Net profit ÷ Equity"
+ },
+ {
+  "id": "FIN-CM317-F017",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "DuPont",
+  "formula": "ROE = Net profit margin × Total asset turnover × Equity multiplier (Total assets ÷ Equity)"
+ },
+ {
+  "id": "FIN-CM317-F018",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Contribution",
+  "formula": "Contribution per unit = Price − Variable cost; CM ratio = Contribution ÷ Price"
+ },
+ {
+  "id": "FIN-CM317-F019",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Break-even",
+  "formula": "Units = Fixed costs ÷ Contribution per unit; revenue = Fixed costs ÷ CM ratio"
+ },
+ {
+  "id": "FIN-CM317-F020",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Target profit",
+  "formula": "Units = (Fixed costs + Target profit) ÷ Contribution per unit"
+ },
+ {
+  "id": "FIN-CM317-F021",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Cash break-even",
+  "formula": "(Fixed costs − Depreciation) ÷ Contribution per unit"
+ },
+ {
+  "id": "FIN-CM317-F022",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "5. Evaluating Operating and Financial Performance",
+  "name": "Degree of operating leverage",
+  "formula": "DOL = Contribution ÷ EBIT = % change in EBIT ÷ % change in sales"
+ },
+ {
+  "id": "FIN-CM317-F023",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "name": "Top-down and bottom-up sales",
+  "formula": "Market size × share; or capacity × activity × price"
+ },
+ {
+  "id": "FIN-CM317-F024",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "name": "Growth rate",
+  "formula": "g = (S₁ − S₀) ÷ S₀"
+ },
+ {
+  "id": "FIN-CM317-F025",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "name": "CAGR",
+  "formula": "(Ending value ÷ Beginning value)^(1/n) − 1"
+ },
+ {
+  "id": "FIN-CM317-F026",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "name": "Constant growth",
+  "formula": "Sₜ = S₀ × (1 + g)ᵗ"
+ },
+ {
+  "id": "FIN-CM317-F027",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "name": "Percent of sales",
+  "formula": "Forecast item = (Item ÷ Current sales) × Forecast sales"
+ },
+ {
+  "id": "FIN-CM317-F028",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "name": "Additional funds needed",
+  "formula": "AFN = (A* ÷ S₀)ΔS − (L* ÷ S₀)ΔS − M × S₁ × b"
+ },
+ {
+  "id": "FIN-CM317-F029",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "6. Financial Forecasting: Definitions and Formulas",
+  "name": "Sustainable growth rate",
+  "formula": "SGR = ROE × b (opening equity); ROE × b ÷ (1 − ROE × b) (year-end equity)"
+ },
+ {
+  "id": "FIN-CM317-F030",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "name": "Burn rate",
+  "formula": "Gross burn = monthly outflows; net burn = outflows − inflows"
+ },
+ {
+  "id": "FIN-CM317-F031",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "name": "Runway",
+  "formula": "Cash available ÷ Net monthly burn"
+ },
+ {
+  "id": "FIN-CM317-F032",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "name": "Cash budget",
+  "formula": "Closing = Opening + Receipts − Payments"
+ },
+ {
+  "id": "FIN-CM317-F033",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "name": "Operating cycle",
+  "formula": "Days inventory + Days receivables"
+ },
+ {
+  "id": "FIN-CM317-F034",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "name": "Cash conversion cycle",
+  "formula": "Days inventory + Days receivables − Days payables"
+ },
+ {
+  "id": "FIN-CM317-F035",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "name": "Cash tied up",
+  "formula": "Daily cash operating costs × CCC"
+ },
+ {
+  "id": "FIN-CM317-F036",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "7. Managing Cash Flow and Working Capital",
+  "name": "Cost of not taking a discount",
+  "formula": "Discount% ÷ (100 − Discount%) × 365 ÷ (Credit period − Discount period)"
+ },
+ {
+  "id": "FIN-CM317-F037",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "8. Types and Costs of Financial Capital",
+  "name": "Future value",
+  "formula": "FV = PV × (1 + r)ⁿ"
+ },
+ {
+  "id": "FIN-CM317-F038",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "8. Types and Costs of Financial Capital",
+  "name": "Present value",
+  "formula": "PV = FV ÷ (1 + r)ⁿ"
+ },
+ {
+  "id": "FIN-CM317-F039",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "8. Types and Costs of Financial Capital",
+  "name": "Net present value",
+  "formula": "NPV = Σ CFₜ ÷ (1 + r)ᵗ − Initial investment; accept if NPV > 0"
+ },
+ {
+  "id": "FIN-CM317-F040",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "8. Types and Costs of Financial Capital",
+  "name": "After-tax cost of debt",
+  "formula": "k_d × (1 − t)"
+ },
+ {
+  "id": "FIN-CM317-F041",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "8. Types and Costs of Financial Capital",
+  "name": "CAPM",
+  "formula": "kₑ = R_f + β × (R_m − R_f)"
+ },
+ {
+  "id": "FIN-CM317-F042",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "8. Types and Costs of Financial Capital",
+  "name": "WACC",
+  "formula": "wₑ × kₑ + w_d × k_d × (1 − t)"
+ },
+ {
+  "id": "FIN-CM317-F043",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "name": "Post-money valuation",
+  "formula": "Pre-money + Investment"
+ },
+ {
+  "id": "FIN-CM317-F044",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "name": "Investor's ownership",
+  "formula": "Investment ÷ Post-money valuation"
+ },
+ {
+  "id": "FIN-CM317-F045",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "name": "Terminal value (constant growth)",
+  "formula": "Next year's cash flow ÷ (r − g)"
+ },
+ {
+  "id": "FIN-CM317-F046",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "name": "Multiples",
+  "formula": "Value = Earnings × P/E; Value = Revenue × Value-to-sales"
+ },
+ {
+  "id": "FIN-CM317-F047",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "name": "VC method: post-money",
+  "formula": "Exit value ÷ (1 + target rate)ⁿ"
+ },
+ {
+  "id": "FIN-CM317-F048",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "name": "VC method: shares",
+  "formula": "New shares = Existing shares × Own ÷ (1 − Own); price = Investment ÷ New shares"
+ },
+ {
+  "id": "FIN-CM317-F049",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "name": "Dilution",
+  "formula": "Required ownership now = Required ownership at exit ÷ Retention ratio"
+ },
+ {
+  "id": "FIN-CM317-F050",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "9. Valuing Early-Stage Ventures and Venture Capital Valuation Methods",
+  "name": "First Chicago method",
+  "formula": "Value = Σ (Probability × Value in each scenario)"
+ },
+ {
+  "id": "FIN-CM317-F051",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "name": "Net operating income",
+  "formula": "NOI = Gross potential rent − Vacancy and collection losses − Operating expenses"
+ },
+ {
+  "id": "FIN-CM317-F052",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "name": "Cap rate",
+  "formula": "NOI ÷ Property value; Value = NOI ÷ Cap rate"
+ },
+ {
+  "id": "FIN-CM317-F053",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "name": "Gross rent multiplier",
+  "formula": "Price ÷ Gross annual rent"
+ },
+ {
+  "id": "FIN-CM317-F054",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "name": "LTV and DSCR",
+  "formula": "Loan ÷ Property value; NOI ÷ Annual debt service"
+ },
+ {
+  "id": "FIN-CM317-F055",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "name": "Cash-on-cash return",
+  "formula": "(NOI − Debt service) ÷ Equity invested"
+ },
+ {
+  "id": "FIN-CM317-F056",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "name": "Expected loss",
+  "formula": "Probability × Size of loss"
+ },
+ {
+  "id": "FIN-CM317-F057",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "name": "Portfolio expected return",
+  "formula": "Σ weight × expected return"
+ },
+ {
+  "id": "FIN-CM317-F058",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "10. Real Estate Investment Ventures, Risk Management and Investment Strategies",
+  "name": "Naira-cost averaging",
+  "formula": "Average cost = Total invested ÷ Total units bought"
+ },
+ {
+  "id": "FIN-CM317-F059",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "11. Pension Planning and Estate Planning",
+  "name": "FV of regular savings",
+  "formula": "FV = A × [(1 + r)ⁿ − 1] ÷ r"
+ },
+ {
+  "id": "FIN-CM317-F060",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "11. Pension Planning and Estate Planning",
+  "name": "Monthly emoluments",
+  "formula": "At least Basic + Housing + Transport"
+ },
+ {
+  "id": "FIN-CM317-F061",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "11. Pension Planning and Estate Planning",
+  "name": "Pension contributions (PRA 2014)",
+  "formula": "Employer at least 10% + employee at least 8% = 18%; employer alone at least 20%"
+ },
+ {
+  "id": "FIN-CM317-F062",
+  "course": "FIN-CM317 Entrepreneurship of Finance",
+  "topic": "11. Pension Planning and Estate Planning",
+  "name": "Group life cover",
+  "formula": "At least 3 × annual total emolument"
+ }
+]

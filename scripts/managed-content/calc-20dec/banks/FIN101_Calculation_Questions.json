@@ -1,0 +1,964 @@
+[
+ {
+  "id": "FIN101-C001",
+  "topic": "1. Overview of Finance",
+  "question": "Delta Foods plc earns profit after tax of ₦90,000,000 and pays out 30% as dividend. How much is retained?",
+  "options": {
+   "A": "₦63,000,000",
+   "B": "₦27,000,000",
+   "C": "₦60,000,000",
+   "D": "₦90,000,000"
+  },
+  "answer": "A",
+  "explanation": "Retained earnings are ₦63,000,000.\nFormula: Retained = Profit after tax − Dividend\nStep 1: Dividend = 30% × ₦90,000,000 = ₦27,000,000.\nStep 2: Retained = ₦90,000,000 − ₦27,000,000 = ₦63,000,000.\nWatch out: ₦27,000,000 is the dividend, not the retention."
+ },
+ {
+  "id": "FIN101-C002",
+  "topic": "1. Overview of Finance",
+  "question": "A department budgets ₦6,400,000 for transport and spends ₦7,200,000. What is the percentage overspend?",
+  "options": {
+   "A": "88.9%",
+   "B": "12.5%",
+   "C": "8.0%",
+   "D": "11.1%"
+  },
+  "answer": "B",
+  "explanation": "The overspend is 12.5%.\nFormula: % variance = (Actual − Budget) ÷ Budget × 100\nStep 1: Variance = ₦7,200,000 − ₦6,400,000 = ₦800,000 adverse.\nStep 2: ₦800,000 ÷ ₦6,400,000 × 100 = 12.5%.\nWatch out: Dividing by the actual (11.1%) is wrong; always divide by the budget."
+ },
+ {
+  "id": "FIN101-C003",
+  "topic": "1. Overview of Finance",
+  "question": "A project costs ₦2,000,000 today and returns a single ₦2,420,000 in two years. The cost of capital is 10%. What is the NPV?",
+  "options": {
+   "A": "₦20,000",
+   "B": "₦200,000",
+   "C": "₦0",
+   "D": "₦420,000"
+  },
+  "answer": "C",
+  "explanation": "The NPV is ₦0.\nFormula: NPV = FV ÷ (1 + r)ⁿ − Cost\nStep 1: (1.10)² = 1.21; 2,420,000 ÷ 1.21 = ₦2,000,000.\nStep 2: NPV = ₦2,000,000 − ₦2,000,000 = ₦0, so 10% is the project's IRR."
+ },
+ {
+  "id": "FIN101-C004",
+  "topic": "2. Objective of a Firm",
+  "question": "A project costs ₦1,200,000 today and returns ₦500,000 a year for 3 years. At 10%, what is the NPV?",
+  "options": {
+   "A": "₦300,000",
+   "B": "₦103,426",
+   "C": "₦1,243,426",
+   "D": "₦43,426"
+  },
+  "answer": "D",
+  "explanation": "The NPV is ₦43,426.\nFormula: NPV = Σ [CF ÷ (1 + r)ⁿ] − Cost\nStep 1: PVs: 500,000 ÷ 1.1 = 454,545.45; ÷ 1.21 = 413,223.14; ÷ 1.331 = 375,657.40.\nStep 2: Total PV = ₦1,243,426.\nStep 3: NPV = ₦1,243,426 − 1,200,000 = ₦43,426.\nWatch out: ₦300,000 is the accounting profit, which ignores the time value of money."
+ },
+ {
+  "id": "FIN101-C005",
+  "topic": "2. Objective of a Firm",
+  "question": "Using the same project (cost ₦1,200,000; ₦500,000 a year for 3 years), what is the accounting profit?",
+  "options": {
+   "A": "₦300,000",
+   "B": "₦43,426",
+   "C": "₦1,500,000",
+   "D": "₦500,000"
+  },
+  "answer": "A",
+  "explanation": "The accounting profit is ₦300,000.\nFormula: Profit = Total inflows − Cost\nStep 1: Inflows = 3 × ₦500,000 = ₦1,500,000.\nStep 2: Profit = ₦1,500,000 − ₦1,200,000 = ₦300,000."
+ },
+ {
+  "id": "FIN101-C006",
+  "topic": "2. Objective of a Firm",
+  "question": "You hold 3,000 shares. The price rises from ₦20 to ₦23 and a dividend of ₦1.50 per share is paid. What is your gain in wealth?",
+  "options": {
+   "A": "₦4,500",
+   "B": "₦13,500",
+   "C": "₦69,000",
+   "D": "₦9,000"
+  },
+  "answer": "B",
+  "explanation": "The gain is ₦13,500.\nFormula: Gain = Shares × (Closing price − Opening price + Dividend)\nStep 1: Per share: ₦23 − ₦20 + ₦1.50 = ₦4.50.\nStep 2: 3,000 × ₦4.50 = ₦13,500.\nWatch out: ₦9,000 leaves out the dividend."
+ },
+ {
+  "id": "FIN101-C007",
+  "topic": "2. Objective of a Firm",
+  "question": "Project A pays ₦700,000 in year 1 and ₦300,000 in year 2. Project B pays ₦300,000 in year 1 and ₦700,000 in year 2. Both cost ₦850,000 and the rate is 10%. Which adds more wealth, and what is its NPV?",
+  "options": {
+   "A": "B, ₦1,239.67",
+   "B": "Both equal, ₦150,000",
+   "C": "A, ₦34,297.52",
+   "D": "A, ₦150,000"
+  },
+  "answer": "C",
+  "explanation": "Project A adds more: NPV ₦34,297.52.\nFormula: NPV = Σ [CF ÷ (1 + r)ⁿ] − Cost\nStep 1: A: 636,363.64 + 247,933.88 − 850,000 = ₦34,297.52.\nStep 2: B: 272,727.27 + 578,512.40 − 850,000 = ₦1,239.67.\nStep 3: Same total profit (₦150,000), but A's cash comes earlier.\nWatch out: Profit maximisation sees no difference; wealth maximisation does."
+ },
+ {
+  "id": "FIN101-C008",
+  "topic": "3. Analysis of Risk in Financial Decision",
+  "question": "Returns are ₦8,000 (0.2), ₦12,000 (0.5) and ₦16,000 (0.3). What is the expected return?",
+  "options": {
+   "A": "₦12,000",
+   "B": "₦36,000",
+   "C": "₦12,800",
+   "D": "₦12,400"
+  },
+  "answer": "D",
+  "explanation": "The expected return is ₦12,400.\nFormula: ER = Σ (P × R)\nStep 1: 0.2 × 8,000 = 1,600; 0.5 × 12,000 = 6,000; 0.3 × 16,000 = 4,800.\nStep 2: ER = 1,600 + 6,000 + 4,800 = ₦12,400.\nWatch out: The simple average (₦12,000) ignores the probabilities."
+ },
+ {
+  "id": "FIN101-C009",
+  "topic": "3. Analysis of Risk in Financial Decision",
+  "question": "Using the same returns (₦8,000 at 0.2, ₦12,000 at 0.5, ₦16,000 at 0.3), what is the variance?",
+  "options": {
+   "A": "7,840,000",
+   "B": "15,680,000",
+   "C": "2,800.00",
+   "D": "161,600,000"
+  },
+  "answer": "A",
+  "explanation": "The variance is 7,840,000.\nFormula: Variance = Σ P(R − ER)²\nStep 1: ER = ₦12,400; deviations: −4,400, −400, 3,600.\nStep 2: P(R − ER)²: 0.2 × 19,360,000 = 3,872,000; 0.5 × 160,000 = 80,000; 0.3 × 12,960,000 = 3,888,000.\nStep 3: Variance = 7,840,000.\nWatch out: Σ(P × R²) alone is not the variance; subtract ER²."
+ },
+ {
+  "id": "FIN101-C010",
+  "topic": "3. Analysis of Risk in Financial Decision",
+  "question": "Using the same returns, what is the standard deviation?",
+  "options": {
+   "A": "₦4,200.00",
+   "B": "₦2,800.00",
+   "C": "₦7,840,000",
+   "D": "₦1,400.00"
+  },
+  "answer": "B",
+  "explanation": "The SD is ₦2,800.00.\nFormula: SD = √Variance\nStep 1: √7,840,000 = ₦2,800.00.\nWatch out: Read whether the question asks for the variance or the SD."
+ },
+ {
+  "id": "FIN101-C011",
+  "topic": "3. Analysis of Risk in Financial Decision",
+  "question": "Using the same returns, what is the coefficient of variation?",
+  "options": {
+   "A": "24.33%",
+   "B": "77.42%",
+   "C": "22.58%",
+   "D": "45.16%"
+  },
+  "answer": "C",
+  "explanation": "The CV is 22.58%.\nFormula: CV = SD ÷ ER × 100\nStep 1: 2,800.00 ÷ 12,400 × 100 = 22.58%."
+ },
+ {
+  "id": "FIN101-C012",
+  "topic": "3. Analysis of Risk in Financial Decision",
+  "question": "Returns are ₦5,000 (0.3), ₦10,000 (0.4) and ₦15,000 (0.3). What is the standard deviation?",
+  "options": {
+   "A": "₦15,000,000",
+   "B": "₦3,098.39",
+   "C": "₦5,000.00",
+   "D": "₦3,872.98"
+  },
+  "answer": "D",
+  "explanation": "The SD is ₦3,872.98.\nFormula: Variance = Σ P(R − ER)²; SD = √Variance\nStep 1: ER = 1,500 + 4,000 + 4,500 = ₦10,000.\nStep 2: Variance = 0.3 × 25,000,000 + 0 + 0.3 × 25,000,000 = 15,000,000.\nStep 3: SD = √15,000,000 = ₦3,872.98."
+ },
+ {
+  "id": "FIN101-C013",
+  "topic": "3. Analysis of Risk in Financial Decision",
+  "question": "Security P has ER ₦20,000 and SD ₦3,000. Security Q has ER ₦50,000 and SD ₦6,000. Which should a risk-averse investor choose?",
+  "options": {
+   "A": "Q (CV 12%)",
+   "B": "Q (higher ER only)",
+   "C": "P (CV 15%)",
+   "D": "P (lower SD)"
+  },
+  "answer": "A",
+  "explanation": "Choose Q: its CV is 12%, lower than P's 15%.\nFormula: CV = SD ÷ ER × 100\nStep 1: CV of P = 3,000 ÷ 20,000 × 100 = 15%.\nStep 2: CV of Q = 6,000 ÷ 50,000 × 100 = 12%.\nStep 3: Lowest CV = least risk per naira of return.\nWatch out: When expected returns differ, compare CVs, not SDs."
+ },
+ {
+  "id": "FIN101-C014",
+  "topic": "3. Analysis of Risk in Financial Decision",
+  "question": "Using the shortcut, what is the variance of returns ₦2,000 (0.5) and ₦6,000 (0.5)?",
+  "options": {
+   "A": "16,000,000",
+   "B": "4,000,000",
+   "C": "20,000,000",
+   "D": "2,000"
+  },
+  "answer": "B",
+  "explanation": "The variance is 4,000,000.\nFormula: Variance = Σ (P × R²) − ER²\nStep 1: ER = 1,000 + 3,000 = 4,000.\nStep 2: Σ P × R² = 0.5 × 4,000,000 + 0.5 × 36,000,000 = 20,000,000.\nStep 3: Variance = 20,000,000 − 16,000,000 = 4,000,000."
+ },
+ {
+  "id": "FIN101-C015",
+  "topic": "3. Analysis of Risk in Financial Decision",
+  "question": "Willy is a risk taker. Security X returns ₦6,000 (0.3), ₦8,000 (0.4), ₦10,000 (0.3). Security Y returns ₦4,000 (0.2), ₦9,000 (0.5), ₦14,000 (0.3). Which should he choose?",
+  "options": {
+   "A": "X (lower ER)",
+   "B": "X (CV 19.36%)",
+   "C": "Y (CV 36.84%)",
+   "D": "Neither: they are equal"
+  },
+  "answer": "C",
+  "explanation": "Choose Y: CV 36.84% against X's 19.36%.\nFormula: CV = SD ÷ ER × 100; risk taker picks the highest risk\nStep 1: X: ER ₦8,000, SD ₦1,549.19, CV 19.36%.\nStep 2: Y: ER ₦9,500, SD ₦3,500.00, CV 36.84%.\nStep 3: Y is riskier, which suits a risk taker."
+ },
+ {
+  "id": "FIN101-C016",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "What is the simple interest on ₦400,000 at 15% for 4 years?",
+  "options": {
+   "A": "₦640,000",
+   "B": "₦299,602.50",
+   "C": "₦60,000",
+   "D": "₦240,000"
+  },
+  "answer": "D",
+  "explanation": "The simple interest is ₦240,000.\nFormula: SI = P × R × T\nStep 1: 400,000 × 0.15 × 4 = ₦240,000.\nWatch out: ₦640,000 is the total amount, not the interest."
+ },
+ {
+  "id": "FIN101-C017",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "₦150,000 earns ₦54,000 simple interest in 3 years. What is the rate?",
+  "options": {
+   "A": "12%",
+   "B": "10%",
+   "C": "36%",
+   "D": "18%"
+  },
+  "answer": "A",
+  "explanation": "The rate is 12% a year.\nFormula: R = SI ÷ (P × T)\nStep 1: 54,000 ÷ (150,000 × 3) = 54,000 ÷ 450,000 = 0.12 = 12%."
+ },
+ {
+  "id": "FIN101-C018",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "What principal amounts to ₦520,000 in 4 years at 7.5% simple interest?",
+  "options": {
+   "A": "₦364,000",
+   "B": "₦400,000",
+   "C": "₦389,376.28",
+   "D": "₦390,000"
+  },
+  "answer": "B",
+  "explanation": "The principal is ₦400,000.\nFormula: P = A ÷ (1 + RT)\nStep 1: 1 + 0.075 × 4 = 1.30.\nStep 2: 520,000 ÷ 1.30 = ₦400,000.\nWatch out: Dividing by (1.075)⁴ treats it as compound interest."
+ },
+ {
+  "id": "FIN101-C019",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "Find the banker's (ordinary) interest on ₦720,000 at 12% for 90 days.",
+  "options": {
+   "A": "₦21,304.11",
+   "B": "₦7,200",
+   "C": "₦21,600",
+   "D": "₦86,400"
+  },
+  "answer": "C",
+  "explanation": "The banker's interest is ₦21,600.\nFormula: SI = P × R × Days ÷ 360\nStep 1: 720,000 × 0.12 × 90 ÷ 360 = ₦21,600.\nWatch out: ₦21,304.11 is exact interest (365-day year)."
+ },
+ {
+  "id": "FIN101-C020",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "₦300,000 is invested at 10% compounded annually for 4 years. What is the amount?",
+  "options": {
+   "A": "₦399,300",
+   "B": "₦139,230",
+   "C": "₦420,000",
+   "D": "₦439,230"
+  },
+  "answer": "D",
+  "explanation": "The amount is ₦439,230.\nFormula: FV = PV × (1 + r)ⁿ\nStep 1: (1.10)⁴ = 1.4641.\nStep 2: 300,000 × 1.4641 = ₦439,230.\nWatch out: ₦420,000 is simple interest."
+ },
+ {
+  "id": "FIN101-C021",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "₦100,000 is invested at 12% a year compounded quarterly for 2 years. What is the amount?",
+  "options": {
+   "A": "₦126,677.01",
+   "B": "₦247,596.32",
+   "C": "₦125,440",
+   "D": "₦124,000"
+  },
+  "answer": "A",
+  "explanation": "The amount is ₦126,677.01.\nFormula: FV = PV × (1 + r/m)^(n × m)\nStep 1: r/m = 0.12 ÷ 4 = 0.03; n × m = 8.\nStep 2: (1.03)⁸ = 1.266770; 100,000 × 1.266770 = ₦126,677.01."
+ },
+ {
+  "id": "FIN101-C022",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "₦50,000 is invested at 8% compounded continuously for 5 years. What is the amount?",
+  "options": {
+   "A": "₦80,558.53",
+   "B": "₦74,591.23",
+   "C": "₦73,466.40",
+   "D": "₦70,000"
+  },
+  "answer": "B",
+  "explanation": "The amount is ₦74,591.23.\nFormula: FV = PV × e^(r × n)\nStep 1: rn = 0.08 × 5 = 0.4; e^0.4 = 1.491825.\nStep 2: 50,000 × 1.491825 = ₦74,591.23."
+ },
+ {
+  "id": "FIN101-C023",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "What is the present value of ₦500,000 due in 3 years at 12%?",
+  "options": {
+   "A": "₦702,464",
+   "B": "₦367,647.06",
+   "C": "₦355,890.12",
+   "D": "₦320,000"
+  },
+  "answer": "C",
+  "explanation": "The present value is ₦355,890.12.\nFormula: PV = FV ÷ (1 + r)ⁿ\nStep 1: (1.12)³ = 1.404928.\nStep 2: 500,000 ÷ 1.404928 = ₦355,890.12.\nWatch out: ₦367,647.06 uses simple discounting."
+ },
+ {
+  "id": "FIN101-C024",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "What is the present value of ₦300,000 received in 5 years if money yields 15% per annum? (textbook question)",
+  "options": {
+   "A": "₦255,000.00",
+   "B": "₦603,407.16",
+   "C": "₦171,428.57",
+   "D": "₦149,153.02"
+  },
+  "answer": "D",
+  "explanation": "The present value is ₦149,153.02.\nFormula: PV = FV ÷ (1 + r)ⁿ\nStep 1: (1.15)⁵ = 2.011357.\nStep 2: 300,000 ÷ 2.011357 = ₦149,153.02."
+ },
+ {
+  "id": "FIN101-C025",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "What is the present value of ₦7,500 due in 5 years at 20% compounded continuously? (textbook question)",
+  "options": {
+   "A": "₦2,759.10",
+   "B": "₦20,387.03",
+   "C": "₦3,014.08",
+   "D": "₦3,750.00"
+  },
+  "answer": "A",
+  "explanation": "The present value is ₦2,759.10.\nFormula: PV = FV × e^(−r × n)\nStep 1: rn = 0.20 × 5 = 1.\nStep 2: e^(−1) = 0.367879.\nStep 3: 7,500 × 0.367879 = ₦2,759.10.\nWatch out: ₦3,014.08 uses annual compounding."
+ },
+ {
+  "id": "FIN101-C026",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "A bank quotes 20% a year compounded quarterly. What is the effective annual rate?",
+  "options": {
+   "A": "21.00%",
+   "B": "21.55%",
+   "C": "5.00%",
+   "D": "20.00%"
+  },
+  "answer": "B",
+  "explanation": "The EAR is 21.55%.\nFormula: EAR = (1 + r/m)^m − 1\nStep 1: 0.20 ÷ 4 = 0.05.\nStep 2: (1.05)⁴ = 1.215506; EAR = 21.55%.\nWatch out: 21.00% is semi-annual compounding."
+ },
+ {
+  "id": "FIN101-C027",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "How many years will ₦3,500 take to grow to ₦45,000 at 25% compounded annually? (textbook question)",
+  "options": {
+   "A": "51.43 years",
+   "B": "12.86 years",
+   "C": "11.45 years",
+   "D": "10.29 years"
+  },
+  "answer": "C",
+  "explanation": "It takes about 11.45 years.\nFormula: n = log(FV ÷ PV) ÷ log(1 + r)\nStep 1: 45,000 ÷ 3,500 = 12.857.\nStep 2: log 12.857 = 1.10914; log 1.25 = 0.09691.\nStep 3: n = 1.10914 ÷ 0.09691 = 11.45 years."
+ },
+ {
+  "id": "FIN101-C028",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "How long will an investment take to triple at 15% compounded annually? (textbook question)",
+  "options": {
+   "A": "6.00 years",
+   "B": "20.00 years",
+   "C": "13.33 years",
+   "D": "7.86 years"
+  },
+  "answer": "D",
+  "explanation": "It takes about 7.86 years.\nFormula: n = log 3 ÷ log(1 + r)\nStep 1: log 3 = 0.47712; log 1.15 = 0.06070.\nStep 2: n = 0.47712 ÷ 0.06070 = 7.86 years.\nWatch out: 13.33 years is the simple-interest answer (200% ÷ 15%)."
+ },
+ {
+  "id": "FIN101-C029",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "What annual rate compounded quarterly will make ₦5,000 grow to ₦20,000 in 4 years? (textbook question)",
+  "options": {
+   "A": "36.20%",
+   "B": "75.00%",
+   "C": "9.05%",
+   "D": "41.42%"
+  },
+  "answer": "A",
+  "explanation": "The rate is 36.20% a year.\nFormula: r = m × [(FV ÷ PV)^(1/(n × m)) − 1]\nStep 1: FV ÷ PV = 4; n × m = 16.\nStep 2: 4^(1/16) = 1.090508.\nStep 3: r = 4 × 0.090508 = 36.20%.\nWatch out: 9.05% is the quarterly rate; multiply by 4."
+ },
+ {
+  "id": "FIN101-C030",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "₦200,000 grows to ₦300,000 in 4 years with annual compounding. What is the rate?",
+  "options": {
+   "A": "50.00%",
+   "B": "10.67%",
+   "C": "14.47%",
+   "D": "12.50%"
+  },
+  "answer": "B",
+  "explanation": "The rate is 10.67%.\nFormula: r = (FV ÷ PV)^(1/n) − 1\nStep 1: FV ÷ PV = 1.5.\nStep 2: 1.5^(1/4) = 1.106682; r = 10.67%.\nWatch out: 12.50% (50% ÷ 4) is the simple-interest rate."
+ },
+ {
+  "id": "FIN101-C031",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "₦80,000 is saved at the end of each year for 6 years at 12%. What is the future value?",
+  "options": {
+   "A": "₦328,912.59",
+   "B": "₦480,000",
+   "C": "₦649,215.12",
+   "D": "₦727,120.94"
+  },
+  "answer": "C",
+  "explanation": "The future value is ₦649,215.12.\nFormula: FV = A × [(1 + r)ⁿ − 1] ÷ r\nStep 1: (1.12)⁶ = 1.973823; (1.973823 − 1) ÷ 0.12 = 8.115189.\nStep 2: 80,000 × 8.115189 = ₦649,215.12.\nWatch out: The larger figure is the annuity-due value."
+ },
+ {
+  "id": "FIN101-C032",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "If the ₦80,000 is saved at the start of each year instead (6 years at 12%), what is the future value?",
+  "options": {
+   "A": "₦729,215.12",
+   "B": "₦814,375.45",
+   "C": "₦649,215.12",
+   "D": "₦727,120.94"
+  },
+  "answer": "D",
+  "explanation": "The future value is ₦727,120.94.\nFormula: FV (due) = Ordinary FV × (1 + r)\nStep 1: Ordinary FV = ₦649,215.12.\nStep 2: × 1.12 = ₦727,120.94."
+ },
+ {
+  "id": "FIN101-C033",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "What is the present value of ₦120,000 a year for 5 years at 10%, paid at the end of each year?",
+  "options": {
+   "A": "₦454,894.41",
+   "B": "₦600,000",
+   "C": "₦732,612",
+   "D": "₦500,383.85"
+  },
+  "answer": "A",
+  "explanation": "The present value is ₦454,894.41.\nFormula: PV = A × [1 − (1 + r)⁻ⁿ] ÷ r\nStep 1: [1 − (1.10)⁻⁵] ÷ 0.10 = 3.790787.\nStep 2: 120,000 × 3.790787 = ₦454,894.41."
+ },
+ {
+  "id": "FIN101-C034",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "A retiree will receive ₦50,000 at the end of each year for 15 years. At 11%, what is it worth today? (textbook question)",
+  "options": {
+   "A": "₦399,093.27",
+   "B": "₦359,543.48",
+   "C": "₦750,000.00",
+   "D": "₦1,720,026.24"
+  },
+  "answer": "B",
+  "explanation": "It is worth ₦359,543.48.\nFormula: PV = A × [1 − (1 + r)⁻ⁿ] ÷ r\nStep 1: [1 − (1.11)⁻¹⁵] ÷ 0.11 = 7.190870.\nStep 2: 50,000 × 7.190870 = ₦359,543.48."
+ },
+ {
+  "id": "FIN101-C035",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "What must be invested now at 12% to pay ₦36,000 a year forever?",
+  "options": {
+   "A": "₦30,000",
+   "B": "₦432,000",
+   "C": "₦300,000",
+   "D": "₦360,000"
+  },
+  "answer": "C",
+  "explanation": "The investment is ₦300,000.\nFormula: PV = A ÷ r\nStep 1: 36,000 ÷ 0.12 = ₦300,000."
+ },
+ {
+  "id": "FIN101-C036",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "₦60,000 a year will be received for 3 years, the first at the end of year 3. At 12%, what is the present value?",
+  "options": {
+   "A": "₦144,109.88",
+   "B": "₦180,000",
+   "C": "₦128,669.53",
+   "D": "₦114,883.51"
+  },
+  "answer": "D",
+  "explanation": "The present value is ₦114,883.51.\nFormula: PV = A × [1 − (1 + r)⁻ⁿ] ÷ r × (1 + r)⁻ᵏ\nStep 1: Delay k = 2 years; annuity factor = [1 − (1.12)⁻³] ÷ 0.12 = 2.401831.\nStep 2: 60,000 × 2.401831 = ₦144,109.88; × (1.12)⁻² = × 0.797194 = ₦114,883.51."
+ },
+ {
+  "id": "FIN101-C037",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "Johayo Ltd needs ₦1,000,000 in 4 years and will deposit an equal amount at the end of each year at 15%. What is the deposit?",
+  "options": {
+   "A": "₦200,265.35",
+   "B": "₦350,265.35",
+   "C": "₦180,238.82",
+   "D": "₦250,000"
+  },
+  "answer": "A",
+  "explanation": "The deposit is ₦200,265.35.\nFormula: A = FV × r ÷ [(1 + r)ⁿ − 1]\nStep 1: (1.15)⁴ − 1 = 0.749006.\nStep 2: 1,000,000 × 0.15 ÷ 0.749006 = ₦200,265.35.\nWatch out: ₦350,265.35 is a loan-type (PV) instalment."
+ },
+ {
+  "id": "FIN101-C038",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "What annual premium must be paid for 10 years at 18% to receive ₦85,000 at maturity? (textbook question)",
+  "options": {
+   "A": "₦7,226.98",
+   "B": "₦3,613.74",
+   "C": "₦18,913.74",
+   "D": "₦8,500.00"
+  },
+  "answer": "B",
+  "explanation": "The premium is ₦3,613.74.\nFormula: A = FV × r ÷ [(1 + r)ⁿ − 1]\nStep 1: (1.18)¹⁰ − 1 = 4.233836.\nStep 2: 85,000 × 0.18 ÷ 4.233836 = ₦3,613.74.\nWatch out: ₦18,913.74 is the loan-type (PV) instalment."
+ },
+ {
+  "id": "FIN101-C039",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "Joseph Ltd borrows ₦1,000,000 at 10%, repayable in 4 equal instalments at the end of each year. What is each instalment?",
+  "options": {
+   "A": "₦350,000",
+   "B": "₦215,470.80",
+   "C": "₦315,470.80",
+   "D": "₦250,000"
+  },
+  "answer": "C",
+  "explanation": "Each instalment is ₦315,470.80.\nFormula: A = Loan × r ÷ [1 − (1 + r)⁻ⁿ]\nStep 1: (1.10)⁻⁴ = 0.683013; 1 − 0.683013 = 0.316987.\nStep 2: 100,000 ÷ 0.316987 = ₦315,470.80.\nWatch out: ₦215,470.80 is the sinking-fund deposit."
+ },
+ {
+  "id": "FIN101-C040",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "For the same loan (₦1,000,000 at 10%, instalment ₦315,470.80), how much of the first instalment is principal?",
+  "options": {
+   "A": "₦250,000.00",
+   "B": "₦315,470.80",
+   "C": "₦100,000.00",
+   "D": "₦215,470.80"
+  },
+  "answer": "D",
+  "explanation": "₦215,470.80 of the first instalment is principal.\nFormula: Principal repaid = Instalment − Interest\nStep 1: Interest = 10% × 1,000,000 = ₦100,000.\nStep 2: Principal = 315,470.80 − 100,000 = ₦215,470.80."
+ },
+ {
+  "id": "FIN101-C041",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "An AP has first term 7 and common difference 4. What is the 20th term?",
+  "options": {
+   "A": "83",
+   "B": "87",
+   "C": "76",
+   "D": "80"
+  },
+  "answer": "A",
+  "explanation": "The 20th term is 83.\nFormula: Tₙ = a + (n − 1)d\nStep 1: T₂₀ = 7 + 19 × 4 = 7 + 76 = 83.\nWatch out: Using n instead of (n − 1) gives 87."
+ },
+ {
+  "id": "FIN101-C042",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "Find the sum of the first 15 terms of the AP 4, 9, 14, …",
+  "options": {
+   "A": "615",
+   "B": "585",
+   "C": "1,170",
+   "D": "79"
+  },
+  "answer": "B",
+  "explanation": "The sum is 585.\nFormula: Sₙ = n/2 × [2a + (n − 1)d]\nStep 1: a = 4, d = 5, n = 15.\nStep 2: S₁₅ = 15/2 × [8 + 14 × 5] = 7.5 × 78 = 585."
+ },
+ {
+  "id": "FIN101-C043",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "How many terms are in the AP 6, 11, 16, …, 106?",
+  "options": {
+   "A": "100",
+   "B": "22",
+   "C": "21",
+   "D": "20"
+  },
+  "answer": "C",
+  "explanation": "There are 21 terms.\nFormula: n = (l − a) ÷ d + 1\nStep 1: (106 − 6) ÷ 5 + 1 = 20 + 1 = 21."
+ },
+ {
+  "id": "FIN101-C044",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "A GP has first term 5 and common ratio 3. What is the 6th term?",
+  "options": {
+   "A": "90",
+   "B": "3,645",
+   "C": "405",
+   "D": "1,215"
+  },
+  "answer": "D",
+  "explanation": "The 6th term is 1,215.\nFormula: Tₙ = a × rⁿ⁻¹\nStep 1: T₆ = 5 × 3⁵ = 5 × 243 = 1,215."
+ },
+ {
+  "id": "FIN101-C045",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "Find the sum of the first 6 terms of the GP 2, 6, 18, …",
+  "options": {
+   "A": "728",
+   "B": "364",
+   "C": "1,458",
+   "D": "486"
+  },
+  "answer": "A",
+  "explanation": "The sum is 728.\nFormula: Sₙ = a(rⁿ − 1) ÷ (r − 1)\nStep 1: a = 2, r = 3.\nStep 2: S₆ = 2 × (729 − 1) ÷ 2 = 728."
+ },
+ {
+  "id": "FIN101-C046",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "Find the sum to infinity of the GP 120, 60, 30, …",
+  "options": {
+   "A": "360",
+   "B": "240",
+   "C": "180",
+   "D": "∞"
+  },
+  "answer": "B",
+  "explanation": "The sum to infinity is 240.\nFormula: S∞ = a ÷ (1 − r)\nStep 1: r = 0.5.\nStep 2: S∞ = 120 ÷ 0.5 = 240."
+ },
+ {
+  "id": "FIN101-C047",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "Ada earns ₦400,000 now and ₦550,000 next year, and can borrow or lend at 10%. What is her present wealth?",
+  "options": {
+   "A": "₦1,040,000",
+   "B": "₦950,000",
+   "C": "₦900,000",
+   "D": "₦850,000"
+  },
+  "answer": "C",
+  "explanation": "Her present wealth is ₦900,000.\nFormula: W₀ = Y₀ + Y₁ ÷ (1 + r)\nStep 1: 550,000 ÷ 1.10 = ₦500,000.\nStep 2: W₀ = 400,000 + 500,000 = ₦900,000."
+ },
+ {
+  "id": "FIN101-C048",
+  "topic": "4. Foundation to Financial Mathematics",
+  "question": "Using the same figures, what is the most Ada could consume next year?",
+  "options": {
+   "A": "₦900,000",
+   "B": "₦950,000",
+   "C": "₦1,045,000",
+   "D": "₦990,000"
+  },
+  "answer": "D",
+  "explanation": "The most she could consume next year is ₦990,000.\nFormula: Maximum C₁ = W₀ × (1 + r)\nStep 1: ₦900,000 × 1.10 = ₦990,000."
+ },
+ {
+  "id": "FIN101-C049",
+  "topic": "5. Financial Statement Analysis",
+  "question": "Current assets are ₦850,000 and current liabilities ₦520,000. What is the working capital?",
+  "options": {
+   "A": "₦330,000",
+   "B": "₦850,000",
+   "C": "₦1,370,000",
+   "D": "₦520,000"
+  },
+  "answer": "A",
+  "explanation": "Working capital is ₦330,000.\nFormula: Working capital = Current assets − Current liabilities\nStep 1: ₦850,000 − ₦520,000 = ₦330,000."
+ },
+ {
+  "id": "FIN101-C050",
+  "topic": "5. Financial Statement Analysis",
+  "question": "Sales ₦3,000,000; cost of goods sold ₦1,950,000; operating expenses ₦600,000. What is the operating profit?",
+  "options": {
+   "A": "₦2,400,000",
+   "B": "₦450,000",
+   "C": "₦1,050,000",
+   "D": "₦1,350,000"
+  },
+  "answer": "B",
+  "explanation": "Operating profit is ₦450,000.\nFormula: Gross profit = Sales − COGS; Operating profit = Gross profit − Operating expenses\nStep 1: Gross profit = 3,000,000 − 1,950,000 = ₦1,050,000.\nStep 2: Operating profit = 1,050,000 − 600,000 = ₦450,000."
+ },
+ {
+  "id": "FIN101-C051",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Inventory ₦240,000; receivables ₦180,000; cash ₦80,000; current liabilities ₦250,000. What is the current ratio?",
+  "options": {
+   "A": "1.04 : 1",
+   "B": "0.32 : 1",
+   "C": "2 : 1",
+   "D": "2.5 : 1"
+  },
+  "answer": "C",
+  "explanation": "The current ratio is 2 : 1.\nFormula: Current ratio = Current assets ÷ Current liabilities\nStep 1: CA = 240,000 + 180,000 + 80,000 = ₦500,000.\nStep 2: 500,000 ÷ 250,000 = 2 : 1."
+ },
+ {
+  "id": "FIN101-C052",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Using the same figures, what is the quick (acid-test) ratio?",
+  "options": {
+   "A": "0.96 : 1",
+   "B": "2 : 1",
+   "C": "0.32 : 1",
+   "D": "1.04 : 1"
+  },
+  "answer": "D",
+  "explanation": "The quick ratio is 1.04 : 1.\nFormula: Quick ratio = (Current assets − Inventory) ÷ Current liabilities\nStep 1: (500,000 − 240,000) ÷ 250,000 = 260,000 ÷ 250,000 = 1.04 : 1.\nWatch out: Inventory is left out because it is the least liquid current asset."
+ },
+ {
+  "id": "FIN101-C053",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Cost of sales ₦900,000; opening inventory ₦110,000; closing inventory ₦90,000. What is the inventory turnover?",
+  "options": {
+   "A": "9 times",
+   "B": "8.18 times",
+   "C": "40.6 times",
+   "D": "10 times"
+  },
+  "answer": "A",
+  "explanation": "Inventory turnover is 9 times.\nFormula: Inventory turnover = Cost of sales ÷ Average inventory\nStep 1: Average inventory = (110,000 + 90,000) ÷ 2 = ₦100,000.\nStep 2: 900,000 ÷ 100,000 = 9 times.\nWatch out: Using closing inventory alone gives 10 times."
+ },
+ {
+  "id": "FIN101-C054",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Trade receivables are ₦250,000 and credit sales ₦1,825,000. What is the average collection period?",
+  "options": {
+   "A": "7.3 days",
+   "B": "50 days",
+   "C": "60 days",
+   "D": "36.5 days"
+  },
+  "answer": "B",
+  "explanation": "The collection period is 50 days.\nFormula: Receivables days = Receivables ÷ Credit sales × 365\nStep 1: 250,000 ÷ 1,825,000 × 365 = 50 days.\nWatch out: 7.3 is the receivables turnover in times."
+ },
+ {
+  "id": "FIN101-C055",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Cost of sales ₦1,460,000; opening inventory ₦200,000; closing inventory ₦240,000; trade payables ₦150,000. What is the payables payment period?",
+  "options": {
+   "A": "9.7 days",
+   "B": "37.5 days",
+   "C": "36.5 days",
+   "D": "60 days"
+  },
+  "answer": "C",
+  "explanation": "The payment period is 36.5 days.\nFormula: Payables days = Payables ÷ Credit purchases × 365\nStep 1: Credit purchases = 1,460,000 + 240,000 − 200,000 = ₦1,500,000.\nStep 2: 150,000 ÷ 1,500,000 × 365 = 36.5 days.\nWatch out: Using cost of sales (₦1,460,000) instead of purchases gives 37.5 days."
+ },
+ {
+  "id": "FIN101-C056",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Sales ₦4,000,000 and gross profit ₦1,400,000. What is the gross profit margin?",
+  "options": {
+   "A": "2.86%",
+   "B": "53.8%",
+   "C": "65%",
+   "D": "35%"
+  },
+  "answer": "D",
+  "explanation": "The gross margin is 35%.\nFormula: Gross margin = Gross profit ÷ Sales × 100\nStep 1: 1,400,000 ÷ 4,000,000 × 100 = 35%.\nWatch out: 53.8% divides by cost of sales (that is the mark-up)."
+ },
+ {
+  "id": "FIN101-C057",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "EBIT ₦480,000; total assets ₦2,800,000; current liabilities ₦400,000. What is the ROCE?",
+  "options": {
+   "A": "20%",
+   "B": "17.1%",
+   "C": "14.1%",
+   "D": "24%"
+  },
+  "answer": "A",
+  "explanation": "ROCE is 20%.\nFormula: ROCE = EBIT ÷ (Total assets − Current liabilities) × 100\nStep 1: Capital employed = 2,800,000 − 400,000 = ₦2,400,000.\nStep 2: 480,000 ÷ 2,400,000 × 100 = 20%.\nWatch out: 17.1% uses total assets, not capital employed."
+ },
+ {
+  "id": "FIN101-C058",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Profit after tax ₦270,000; shareholders' equity ₦1,800,000. What is the return on equity?",
+  "options": {
+   "A": "18%",
+   "B": "15%",
+   "C": "27%",
+   "D": "6.67%"
+  },
+  "answer": "B",
+  "explanation": "ROE is 15%.\nFormula: ROE = Profit after tax ÷ Equity × 100\nStep 1: 270,000 ÷ 1,800,000 × 100 = 15%."
+ },
+ {
+  "id": "FIN101-C059",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Debt ₦600,000; preference shares ₦150,000; ordinary share capital ₦1,000,000; retained earnings ₦500,000. What is the gearing ratio?",
+  "options": {
+   "A": "0.75 : 1",
+   "B": "0.6 : 1",
+   "C": "0.5 : 1",
+   "D": "0.4 : 1"
+  },
+  "answer": "C",
+  "explanation": "Gearing is 0.5 : 1.\nFormula: Gearing = (Debt + Preference) ÷ Equity\nStep 1: Fixed interest capital = 600,000 + 150,000 = ₦750,000.\nStep 2: Equity = 1,000,000 + 500,000 = ₦1,500,000.\nStep 3: 750,000 ÷ 1,500,000 = 0.5 : 1.\nWatch out: Leaving out preference shares gives 0.4 : 1."
+ },
+ {
+  "id": "FIN101-C060",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "EBIT ₦900,000; interest ₦150,000. What is the interest cover?",
+  "options": {
+   "A": "7 times",
+   "B": "0.17 times",
+   "C": "5 times",
+   "D": "6 times"
+  },
+  "answer": "D",
+  "explanation": "Interest cover is 6 times.\nFormula: Interest cover = EBIT ÷ Interest\nStep 1: 900,000 ÷ 150,000 = 6 times."
+ },
+ {
+  "id": "FIN101-C061",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Profit after tax ₦780,000; preference dividend ₦60,000; 2,400,000 ordinary shares. What is the EPS?",
+  "options": {
+   "A": "₦0.30",
+   "B": "₦0.35",
+   "C": "₦3.33",
+   "D": "₦0.325"
+  },
+  "answer": "A",
+  "explanation": "EPS is ₦0.30.\nFormula: EPS = (PAT − Preference dividend) ÷ Number of ordinary shares\nStep 1: 780,000 − 60,000 = ₦720,000.\nStep 2: 720,000 ÷ 2,400,000 = ₦0.30.\nWatch out: ₦0.325 forgets to deduct the preference dividend."
+ },
+ {
+  "id": "FIN101-C062",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "A share sells at ₦6.00 and EPS is ₦0.40. What is the P/E ratio?",
+  "options": {
+   "A": "6.67 times",
+   "B": "15 times",
+   "C": "0.067 times",
+   "D": "2.4 times"
+  },
+  "answer": "B",
+  "explanation": "The P/E ratio is 15 times.\nFormula: P/E = Market price ÷ EPS\nStep 1: ₦6.00 ÷ ₦0.40 = 15 times."
+ },
+ {
+  "id": "FIN101-C063",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "DPS is ₦0.25 and the share price is ₦5.00. What is the dividend yield?",
+  "options": {
+   "A": "2.5%",
+   "B": "20%",
+   "C": "5%",
+   "D": "1.25%"
+  },
+  "answer": "C",
+  "explanation": "The dividend yield is 5%.\nFormula: Dividend yield = DPS ÷ Price × 100\nStep 1: 0.25 ÷ 5.00 × 100 = 5%."
+ },
+ {
+  "id": "FIN101-C064",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "EPS is ₦0.60 and DPS is ₦0.24. What is the dividend cover, and the payout ratio?",
+  "options": {
+   "A": "4 times; 25%",
+   "B": "2.5 times; 60%",
+   "C": "0.4 times; 250%",
+   "D": "2.5 times; 40%"
+  },
+  "answer": "D",
+  "explanation": "Dividend cover is 2.5 times; payout 40%.\nFormula: Dividend cover = EPS ÷ DPS; Payout = DPS ÷ EPS × 100\nStep 1: 0.60 ÷ 0.24 = 2.5 times.\nStep 2: 0.24 ÷ 0.60 × 100 = 40%."
+ },
+ {
+  "id": "FIN101-C065",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Total debt (current liabilities ₦300,000 + long-term debt ₦900,000) against total assets of ₦3,000,000. What is the debt ratio?",
+  "options": {
+   "A": "40%",
+   "B": "30%",
+   "C": "10%",
+   "D": "66.7%"
+  },
+  "answer": "A",
+  "explanation": "The debt ratio is 40%.\nFormula: Debt ratio = Total debt ÷ Total assets × 100\nStep 1: Total debt = 300,000 + 900,000 = ₦1,200,000.\nStep 2: 1,200,000 ÷ 3,000,000 × 100 = 40%."
+ },
+ {
+  "id": "FIN101-C066",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Sales ₦6,000,000; total assets ₦2,400,000. What is the asset turnover?",
+  "options": {
+   "A": "40%",
+   "B": "2.5 times",
+   "C": "3.6 times",
+   "D": "0.4 times"
+  },
+  "answer": "B",
+  "explanation": "Asset turnover is 2.5 times.\nFormula: Asset turnover = Sales ÷ Total assets\nStep 1: 6,000,000 ÷ 2,400,000 = 2.5 times."
+ },
+ {
+  "id": "FIN101-C067",
+  "topic": "7. Introduction to Financial Market",
+  "question": "A 91-day treasury bill has a face value of ₦1,000,000 and a discount rate of 18% a year. What is its price?",
+  "options": {
+   "A": "₦44,876.71",
+   "B": "₦954,500",
+   "C": "₦955,123.29",
+   "D": "₦820,000"
+  },
+  "answer": "C",
+  "explanation": "The price is ₦955,123.29.\nFormula: Price = Face value − (Face value × Rate × Days ÷ 365)\nStep 1: Discount = 1,000,000 × 0.18 × 91 ÷ 365 = ₦44,876.71.\nStep 2: Price = 1,000,000 − 44,876.71 = ₦955,123.29.\nWatch out: ₦820,000 applies the full year's discount."
+ },
+ {
+  "id": "FIN101-C068",
+  "topic": "7. Introduction to Financial Market",
+  "question": "Using the same bill (price ₦955,123.29, discount ₦44,876.71, 91 days), what is the yield?",
+  "options": {
+   "A": "17.18%",
+   "B": "18.00%",
+   "C": "4.70%",
+   "D": "18.85%"
+  },
+  "answer": "D",
+  "explanation": "The yield is 18.85%.\nFormula: Yield = (Discount ÷ Price) × (365 ÷ Days)\nStep 1: 44,876.71 ÷ 955,123.29 = 0.046985.\nStep 2: × 365 ÷ 91 = 0.1885 = 18.85%.\nWatch out: The yield is above the discount rate because the discount is earned on the lower price."
+ },
+ {
+  "id": "FIN101-C069",
+  "topic": "7. Introduction to Financial Market",
+  "question": "A supplier offers 1/10 net 60. What is the approximate annual cost of not taking the discount?",
+  "options": {
+   "A": "7.37%",
+   "B": "1.00%",
+   "C": "7.30%",
+   "D": "6.14%"
+  },
+  "answer": "A",
+  "explanation": "The cost is about 7.37%.\nFormula: Cost = [d ÷ (100 − d)] × [365 ÷ (Credit period − Discount period)]\nStep 1: 1 ÷ 99 = 0.010101.\nStep 2: 365 ÷ (60 − 10) = 7.3; 0.010101 × 7.3 = 7.37%."
+ },
+ {
+  "id": "FIN101-C070",
+  "topic": "7. Introduction to Financial Market",
+  "question": "A firm factors ₦3,000,000 of receivables. The factor advances 80% and charges a 2.5% fee. How much does the firm receive now, and what is the fee?",
+  "options": {
+   "A": "₦3,000,000; ₦75,000",
+   "B": "₦2,400,000; ₦75,000",
+   "C": "₦2,400,000; ₦60,000",
+   "D": "₦2,325,000; ₦75,000"
+  },
+  "answer": "B",
+  "explanation": "The firm receives ₦2,400,000 now; the fee is ₦75,000.\nFormula: Advance = Advance rate × Receivables; Fee = Fee rate × Receivables\nStep 1: 0.80 × 3,000,000 = ₦2,400,000.\nStep 2: 0.025 × 3,000,000 = ₦75,000."
+ },
+ {
+  "id": "FIN101-C071",
+  "topic": "8. Forms of a Business Firm",
+  "question": "Ade (capital ₦8,000,000) and Bisi (capital ₦2,000,000) share a profit of ₦4,000,000 in their capital ratio. What is Ade's share?",
+  "options": {
+   "A": "₦800,000",
+   "B": "₦2,000,000",
+   "C": "₦3,200,000",
+   "D": "₦2,400,000"
+  },
+  "answer": "C",
+  "explanation": "Ade's share is ₦3,200,000.\nFormula: Share = Capital ratio × Profit\nStep 1: Ratio 8 : 2 = 4 : 1.\nStep 2: Ade = 4/5 × 4,000,000 = ₦3,200,000.\nWatch out: ₦2,000,000 is an equal split, used only when there is no agreement."
+ },
+ {
+  "id": "FIN101-C072",
+  "topic": "8. Forms of a Business Firm",
+  "question": "Kola (capital ₦4,000,000) and Musa (capital ₦2,000,000) earn ₦2,000,000. Interest on capital is 10%, Musa gets a salary of ₦300,000, and the remainder is shared equally. What is Musa's total share?",
+  "options": {
+   "A": "₦1,000,000",
+   "B": "₦750,000",
+   "C": "₦950,000",
+   "D": "₦1,050,000"
+  },
+  "answer": "D",
+  "explanation": "Musa gets ₦1,050,000.\nFormula: Remainder = Profit − Interest − Salaries; share the remainder\nStep 1: Interest: Kola ₦400,000, Musa ₦200,000.\nStep 2: Remainder = 2,000,000 − 400,000 − 200,000 − 300,000 = ₦1,100,000; half each = ₦550,000.\nStep 3: Musa = ₦200,000 + ₦300,000 + ₦550,000 = ₦1,050,000."
+ },
+ {
+  "id": "FIN101-C073",
+  "topic": "8. Forms of a Business Firm",
+  "question": "Two partners have no partnership agreement. Capitals are ₦5,000,000 and ₦1,000,000; profit is ₦2,400,000. How is the profit shared?",
+  "options": {
+   "A": "₦1,200,000 each",
+   "B": "₦1,500,000 and ₦900,000",
+   "C": "₦2,000,000 and ₦400,000",
+   "D": "₦1,800,000 and ₦600,000"
+  },
+  "answer": "A",
+  "explanation": "Each partner gets ₦1,200,000.\nStep 1: With no agreement, profit is shared equally, with no interest on capital or salary.\nStep 2: ₦2,400,000 ÷ 2 = ₦1,200,000 each."
+ },
+ {
+  "id": "FIN101-C074",
+  "topic": "8. Forms of a Business Firm",
+  "question": "Kunle buys 10,000 shares at ₦5 each, fully paid. The company fails owing ₦50,000,000. What is the most Kunle can lose?",
+  "options": {
+   "A": "₦5,000",
+   "B": "₦50,000",
+   "C": "₦50,000,000",
+   "D": "₦0"
+  },
+  "answer": "B",
+  "explanation": "Kunle can lose at most ₦50,000.\nFormula: Limited liability: maximum loss = amount paid for the shares\nStep 1: 10,000 × ₦5 = ₦50,000.\nStep 2: Creditors cannot touch his personal property."
+ }
+]

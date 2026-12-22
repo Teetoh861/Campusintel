@@ -1,0 +1,1016 @@
+[
+ {
+  "id": "ACC101-C001",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "A business has assets of ₦870,000 and liabilities of ₦265,000. What is the owner's capital?",
+  "options": {
+   "A": "₦605,000",
+   "B": "₦265,000",
+   "C": "₦1,135,000",
+   "D": "₦870,000"
+  },
+  "answer": "A",
+  "explanation": "Capital is ₦605,000.\nFormula: Capital = Assets − Liabilities\nStep 1: Assets = ₦870,000; liabilities = ₦265,000.\nStep 2: Capital = ₦870,000 − ₦265,000 = ₦605,000.\nWatch out: Adding assets and liabilities is the common mistake."
+ },
+ {
+  "id": "ACC101-C002",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "Capital is ₦1,450,000 and liabilities are ₦380,000. What are the total assets?",
+  "options": {
+   "A": "₦1,070,000",
+   "B": "₦1,830,000",
+   "C": "₦1,450,000",
+   "D": "₦380,000"
+  },
+  "answer": "B",
+  "explanation": "Total assets are ₦1,830,000.\nFormula: Assets = Capital + Liabilities\nStep 1: Assets = ₦1,450,000 + ₦380,000 = ₦1,830,000."
+ },
+ {
+  "id": "ACC101-C003",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "Premises ₦2,500,000; stock ₦640,000; debtors ₦210,000; cash ₦45,000; creditors ₦330,000; bank loan ₦900,000. What is the capital?",
+  "options": {
+   "A": "₦2,495,000",
+   "B": "₦3,065,000",
+   "C": "₦2,165,000",
+   "D": "₦3,395,000"
+  },
+  "answer": "C",
+  "explanation": "Capital is ₦2,165,000.\nFormula: Capital = Assets − Liabilities\nStep 1: Assets = 2,500,000 + 640,000 + 210,000 + 45,000 = ₦3,395,000.\nStep 2: Liabilities = 330,000 + 900,000 = ₦1,230,000.\nStep 3: Capital = ₦3,395,000 − ₦1,230,000 = ₦2,165,000.\nWatch out: Deduct both the creditors and the loan."
+ },
+ {
+  "id": "ACC101-C004",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "Opening capital ₦750,000; net profit ₦210,000; further capital introduced ₦100,000; drawings ₦95,000. What is the closing capital?",
+  "options": {
+   "A": "₦1,060,000",
+   "B": "₦865,000",
+   "C": "₦1,155,000",
+   "D": "₦965,000"
+  },
+  "answer": "D",
+  "explanation": "Closing capital is ₦965,000.\nFormula: Closing capital = Opening capital + Net profit + Further capital − Drawings\nStep 1: ₦750,000 + ₦210,000 + ₦100,000 = ₦1,060,000.\nStep 2: Less drawings ₦95,000 = ₦965,000."
+ },
+ {
+  "id": "ACC101-C005",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "A trader's capital was ₦900,000 at the start of the year and ₦1,240,000 at the end. Drawings were ₦180,000 and extra capital of ₦150,000 was brought in. What was the profit?",
+  "options": {
+   "A": "₦370,000",
+   "B": "₦520,000",
+   "C": "₦340,000",
+   "D": "₦10,000"
+  },
+  "answer": "A",
+  "explanation": "Profit is ₦370,000.\nFormula: Profit = Closing capital − Opening capital + Drawings − Further capital\nStep 1: Increase in capital = ₦1,240,000 − ₦900,000 = ₦340,000.\nStep 2: Add back drawings: ₦340,000 + ₦180,000 = ₦520,000.\nStep 3: Take out new capital: ₦520,000 − ₦150,000 = ₦370,000.\nWatch out: New capital raises capital without being a profit."
+ },
+ {
+  "id": "ACC101-C006",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "Femi started business with capital of ₦400,000 and borrowed ₦120,000 from his uncle. Profit for the year was ₦90,000 and drawings ₦60,000. What is the closing capital?",
+  "options": {
+   "A": "₦550,000",
+   "B": "₦430,000",
+   "C": "₦610,000",
+   "D": "₦490,000"
+  },
+  "answer": "B",
+  "explanation": "Closing capital is ₦430,000.\nFormula: Closing capital = Opening capital + Profit − Drawings\nStep 1: ₦400,000 + ₦90,000 − ₦60,000 = ₦430,000.\nWatch out: The loan is a liability, not capital."
+ },
+ {
+  "id": "ACC101-C007",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "The business owes Kola ₦120,000 and pays him by cheque, taking a 2.5% cash discount. How much is credited to the bank account?",
+  "options": {
+   "A": "₦3,000",
+   "B": "₦120,000",
+   "C": "₦117,000",
+   "D": "₦123,000"
+  },
+  "answer": "C",
+  "explanation": "The bank account is credited ₦117,000.\nFormula: Amount paid = Amount owed − Cash discount\nStep 1: Discount = 2.5% × ₦120,000 = ₦3,000.\nStep 2: Cheque = ₦120,000 − ₦3,000 = ₦117,000.\nStep 3: Entry: Dr Kola ₦120,000; Cr Bank ₦117,000; Cr Discount received ₦3,000."
+ },
+ {
+  "id": "ACC101-C008",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "Goods with a list price of ₦460,000 are bought on credit less 8% trade discount. At what amount are purchases recorded?",
+  "options": {
+   "A": "₦460,000",
+   "B": "₦496,800",
+   "C": "₦36,800",
+   "D": "₦423,200"
+  },
+  "answer": "D",
+  "explanation": "Purchases are recorded at ₦423,200.\nFormula: Recorded amount = List price × (1 − Trade discount rate)\nStep 1: Trade discount = 8% × ₦460,000 = ₦36,800.\nStep 2: Recorded amount = ₦460,000 − ₦36,800 = ₦423,200.\nWatch out: Trade discount is never entered in the books."
+ },
+ {
+  "id": "ACC101-C009",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "A bank account shows debits of ₦800,000, ₦95,000 and ₦60,000, and credits of ₦150,000, ₦40,000 and ₦55,000. What is the balance?",
+  "options": {
+   "A": "₦710,000 debit",
+   "B": "₦1,200,000 debit",
+   "C": "₦955,000 debit",
+   "D": "₦710,000 credit"
+  },
+  "answer": "A",
+  "explanation": "The balance is ₦710,000 debit.\nFormula: Balance = Larger side total − Smaller side total\nStep 1: Debits = ₦955,000; credits = ₦245,000.\nStep 2: Balance = ₦955,000 − ₦245,000 = ₦710,000, on the debit side (money in the bank)."
+ },
+ {
+  "id": "ACC101-C010",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "Supplier Ade's account shows credit purchases of ₦250,000 and ₦130,000, a payment of ₦200,000 and returns of ₦18,000. What is the balance b/d?",
+  "options": {
+   "A": "₦180,000 credit",
+   "B": "₦162,000 credit",
+   "C": "₦198,000 credit",
+   "D": "₦162,000 debit"
+  },
+  "answer": "B",
+  "explanation": "The balance b/d is ₦162,000 credit.\nFormula: Balance = Larger side total − Smaller side total\nStep 1: Credit side = 250,000 + 130,000 = ₦380,000.\nStep 2: Debit side = 200,000 + 18,000 = ₦218,000.\nStep 3: Balance = ₦380,000 − ₦218,000 = ₦162,000 credit: the business still owes Ade.\nWatch out: Returns outwards reduce what is owed to the supplier."
+ },
+ {
+  "id": "ACC101-C011",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "A bill of ₦600,000 is for a new engine that extends a lorry's life by 3 years (₦420,000) and routine servicing (₦180,000). How much is capital expenditure?",
+  "options": {
+   "A": "₦240,000",
+   "B": "₦180,000",
+   "C": "₦420,000",
+   "D": "₦600,000"
+  },
+  "answer": "C",
+  "explanation": "Capital expenditure is ₦420,000.\nFormula: Improves or extends the asset → capital; maintains it → revenue\nStep 1: The engine extends the lorry's life: capital ₦420,000.\nStep 2: Routine servicing keeps it running: revenue ₦180,000."
+ },
+ {
+  "id": "ACC101-C012",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "Equipment costing ₦350,000 was wrongly charged to repairs. Ignoring depreciation, what is the effect on net profit?",
+  "options": {
+   "A": "Overstated by ₦350,000",
+   "B": "No effect",
+   "C": "Understated by ₦175,000",
+   "D": "Understated by ₦350,000"
+  },
+  "answer": "D",
+  "explanation": "Net profit is understated by ₦350,000.\nFormula: Capital item treated as revenue → profit understated by that amount\nStep 1: The ₦350,000 was deducted as an expense.\nStep 2: It should have been added to equipment, so profit is ₦350,000 too low."
+ },
+ {
+  "id": "ACC101-C013",
+  "topic": "2. Double entry and the accounting equation",
+  "question": "Mr Ade takes ₦45,000 cash from the business till for personal use. Which entry is correct, and for how much?",
+  "options": {
+   "A": "Dr Drawings ₦45,000; Cr Cash ₦45,000",
+   "B": "Dr Drawings ₦45,000; Cr Capital ₦45,000",
+   "C": "Dr Capital ₦45,000; Cr Drawings ₦45,000",
+   "D": "Dr Cash ₦45,000; Cr Drawings ₦45,000"
+  },
+  "answer": "A",
+  "explanation": "The entry is Dr Drawings ₦45,000; Cr Cash ₦45,000.\nStep 1: Drawings increase: debit drawings.\nStep 2: Cash decreases: credit cash."
+ },
+ {
+  "id": "ACC101-C014",
+  "topic": "3. The accounting process",
+  "question": "Goods listed at ₦1,500,000 are sold less 10% trade discount and 3% cash discount for payment within 10 days. The customer pays within 10 days. How much does he pay?",
+  "options": {
+   "A": "₦1,459,500",
+   "B": "₦1,309,500",
+   "C": "₦1,305,000",
+   "D": "₦1,350,000"
+  },
+  "answer": "B",
+  "explanation": "The customer pays ₦1,309,500.\nFormula: Amount paid = (List price − Trade discount) − Cash discount\nStep 1: Invoice = ₦1,500,000 − 10% = ₦1,350,000.\nStep 2: Cash discount = 3% × ₦1,350,000 = ₦40,500.\nStep 3: Paid = ₦1,350,000 − ₦40,500 = ₦1,309,500.\nWatch out: The cash discount is worked on the invoice amount, not the list price."
+ },
+ {
+  "id": "ACC101-C015",
+  "topic": "3. The accounting process",
+  "question": "Goods listed at ₦1,500,000 are sold less 10% trade discount and 3% cash discount for prompt payment. What is the cash discount?",
+  "options": {
+   "A": "₦45,000",
+   "B": "₦150,000",
+   "C": "₦40,500",
+   "D": "₦135,000"
+  },
+  "answer": "C",
+  "explanation": "The cash discount is ₦40,500.\nFormula: Cash discount = Rate × (List price − Trade discount)\nStep 1: Invoice = ₦1,500,000 × 90% = ₦1,350,000.\nStep 2: Cash discount = 3% × ₦1,350,000 = ₦40,500."
+ },
+ {
+  "id": "ACC101-C016",
+  "topic": "3. The accounting process",
+  "question": "Credit sales: Ebi ₦540,000 less 5% trade discount; Tobi ₦260,000; Yemi ₦175,000. Tobi returned goods worth ₦32,000. What is the total of the sales day book?",
+  "options": {
+   "A": "₦980,000",
+   "B": "₦975,000",
+   "C": "₦916,000",
+   "D": "₦948,000"
+  },
+  "answer": "D",
+  "explanation": "The sales day book total is ₦948,000.\nFormula: Sales day book total = Sum of invoices net of trade discount\nStep 1: Ebi: ₦540,000 − 5% = ₦513,000.\nStep 2: Total = ₦513,000 + ₦260,000 + ₦175,000 = ₦948,000.\nWatch out: Returns go to the returns inwards book, not the sales day book."
+ },
+ {
+  "id": "ACC101-C017",
+  "topic": "3. The accounting process",
+  "question": "Using the same figures (sales day book ₦948,000; returns inwards ₦32,000), what are the net sales?",
+  "options": {
+   "A": "₦916,000",
+   "B": "₦943,000",
+   "C": "₦980,000",
+   "D": "₦948,000"
+  },
+  "answer": "A",
+  "explanation": "Net sales are ₦916,000.\nFormula: Net sales = Sales − Returns inwards\nStep 1: ₦948,000 − ₦32,000 = ₦916,000."
+ },
+ {
+  "id": "ACC101-C018",
+  "topic": "3. The accounting process",
+  "question": "Opening position: cash ₦20,000; bank ₦180,000; stock ₦250,000; machinery ₦600,000; debtors ₦140,000; creditors ₦160,000; loan ₦300,000. What is the capital credited in the opening journal?",
+  "options": {
+   "A": "₦1,190,000",
+   "B": "₦730,000",
+   "C": "₦1,650,000",
+   "D": "₦1,030,000"
+  },
+  "answer": "B",
+  "explanation": "Capital is ₦730,000.\nFormula: Capital = Assets − Liabilities\nStep 1: Assets = ₦1,190,000.\nStep 2: Liabilities = 160,000 + 300,000 = ₦460,000.\nStep 3: Capital = ₦1,190,000 − ₦460,000 = ₦730,000."
+ },
+ {
+  "id": "ACC101-C019",
+  "topic": "3. The accounting process",
+  "question": "Debtor Musa's account shows sales of ₦380,000, returns inwards of ₦25,000 and a cheque received of ₦200,000. What is the balance c/d?",
+  "options": {
+   "A": "₦355,000",
+   "B": "₦130,000",
+   "C": "₦155,000",
+   "D": "₦180,000"
+  },
+  "answer": "C",
+  "explanation": "The balance is ₦155,000 debit.\nFormula: Balance = Debit total − Credit total\nStep 1: Debit: sales ₦380,000.\nStep 2: Credit: returns ₦25,000 + cheque ₦200,000 = ₦225,000.\nStep 3: Balance = ₦380,000 − ₦225,000 = ₦155,000 debit: Musa still owes."
+ },
+ {
+  "id": "ACC101-C020",
+  "topic": "4. Accounting Concepts, Conventions and Limitations",
+  "question": "Land was bought for ₦12,000,000. Its market value is now ₦18,500,000. Under the cost concept, at what amount is it shown?",
+  "options": {
+   "A": "₦18,500,000",
+   "B": "₦6,500,000",
+   "C": "₦15,250,000",
+   "D": "₦12,000,000"
+  },
+  "answer": "D",
+  "explanation": "It is shown at ₦12,000,000.\nFormula: Asset value = Historical cost\nStep 1: The cost concept keeps the price paid and ignores the current market value."
+ },
+ {
+  "id": "ACC101-C021",
+  "topic": "4. Accounting Concepts, Conventions and Limitations",
+  "question": "On 1 September a business pays ₦480,000 for 12 months' rent. The year ends on 31 December. What is the rent expense for the year?",
+  "options": {
+   "A": "₦160,000",
+   "B": "₦480,000",
+   "C": "₦320,000",
+   "D": "₦120,000"
+  },
+  "answer": "A",
+  "explanation": "The rent expense is ₦160,000.\nFormula: Expense = Amount × Months used ÷ 12\nStep 1: September to December = 4 months.\nStep 2: Expense = ₦480,000 × 4 ÷ 12 = ₦160,000; the other ₦320,000 is prepaid.\nWatch out: Charging the whole payment breaks the accrual (matching) concept."
+ },
+ {
+  "id": "ACC101-C022",
+  "topic": "4. Accounting Concepts, Conventions and Limitations",
+  "question": "Stock line P cost ₦260,000 (NRV ₦210,000); line Q cost ₦140,000 (NRV ₦190,000). Applying prudence, what is the closing stock?",
+  "options": {
+   "A": "₦400,000",
+   "B": "₦350,000",
+   "C": "₦210,000",
+   "D": "₦330,000"
+  },
+  "answer": "B",
+  "explanation": "Closing stock is ₦350,000.\nFormula: Stock = Lower of cost and NRV, item by item\nStep 1: P: lower of ₦260,000 and ₦210,000 = ₦210,000.\nStep 2: Q: lower of ₦140,000 and ₦190,000 = ₦140,000.\nStep 3: Total = ₦350,000.\nWatch out: Comparing totals (₦400,000 cost vs ₦400,000 NRV) hides the loss on P."
+ },
+ {
+  "id": "ACC101-C023",
+  "topic": "4. Accounting Concepts, Conventions and Limitations",
+  "question": "The owner pays ₦250,000 for his child's school fees from the business bank account. Under the entity concept, how much is a business expense?",
+  "options": {
+   "A": "₦25,000",
+   "B": "₦125,000",
+   "C": "₦0",
+   "D": "₦250,000"
+  },
+  "answer": "C",
+  "explanation": "None of it (₦0) is a business expense.\nFormula: Business transactions only (entity concept)\nStep 1: The fees are a private expense of the owner.\nStep 2: Record Dr Drawings ₦250,000; Cr Bank ₦250,000."
+ },
+ {
+  "id": "ACC101-C024",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "Opening balances: cash ₦25,000, bank ₦180,000. Received a cheque ₦76,000 in full settlement of ₦80,000; cash sales ₦52,000; paid ₦40,000 cash into the bank; paid a supplier by cheque ₦95,000 in full settlement of ₦100,000; paid wages in cash ₦11,000. What is the closing bank balance?",
+  "options": {
+   "A": "₦121,000",
+   "B": "₦205,000",
+   "C": "₦161,000",
+   "D": "₦201,000"
+  },
+  "answer": "D",
+  "explanation": "The bank balance is ₦201,000.\nFormula: Bank balance = Bank debits − Bank credits\nStep 1: Debits: ₦180,000 + ₦76,000 + ₦40,000 = ₦296,000.\nStep 2: Credits: ₦95,000.\nStep 3: Balance = ₦296,000 − ₦95,000 = ₦201,000.\nWatch out: Discounts are memorandum columns; they never change the cash or bank balance."
+ },
+ {
+  "id": "ACC101-C025",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "Using the same data, what is the closing cash balance?",
+  "options": {
+   "A": "₦26,000",
+   "B": "₦66,000",
+   "C": "₦77,000",
+   "D": "₦106,000"
+  },
+  "answer": "A",
+  "explanation": "The cash balance is ₦26,000.\nFormula: Cash balance = Cash debits − Cash credits\nStep 1: Debits: ₦25,000 + ₦52,000 = ₦77,000.\nStep 2: Credits: ₦40,000 + ₦11,000 = ₦51,000.\nStep 3: Balance = ₦26,000.\nWatch out: Cash paid into the bank is a contra entry: credit cash, debit bank."
+ },
+ {
+  "id": "ACC101-C026",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "Using the same data, what is the total of the discount allowed column?",
+  "options": {
+   "A": "₦1,000",
+   "B": "₦4,000",
+   "C": "₦9,000",
+   "D": "₦5,000"
+  },
+  "answer": "B",
+  "explanation": "Discount allowed is ₦4,000.\nFormula: Discount allowed = Discounts given to customers (debit side)\nStep 1: Only the customer's cheque carried a discount: ₦80,000 − ₦76,000 = ₦4,000.\nWatch out: The ₦5,000 is discount received, on the credit side."
+ },
+ {
+  "id": "ACC101-C027",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "Goods listed at ₦90,000 are sold less 10% trade discount and 5% cash discount for prompt payment. What cash discount is entered in the cash book?",
+  "options": {
+   "A": "₦9,000",
+   "B": "₦13,500",
+   "C": "₦4,050",
+   "D": "₦4,500"
+  },
+  "answer": "C",
+  "explanation": "The cash discount is ₦4,050.\nFormula: Cash discount = Rate × Invoice amount\nStep 1: Invoice = ₦90,000 − 10% = ₦81,000.\nStep 2: Cash discount = 5% × ₦81,000 = ₦4,050."
+ },
+ {
+  "id": "ACC101-C028",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "The imprest is ₦30,000. The petty cashier spent ₦4,200, ₦7,800, ₦3,500 and ₦6,100, and received ₦2,000 from staff for private calls. What is the reimbursement?",
+  "options": {
+   "A": "₦23,600",
+   "B": "₦21,600",
+   "C": "₦8,400",
+   "D": "₦19,600"
+  },
+  "answer": "D",
+  "explanation": "The reimbursement is ₦19,600.\nFormula: Reimbursement = Amount spent − Amount received\nStep 1: Spent = ₦21,600.\nStep 2: Reimbursement = ₦21,600 − ₦2,000 = ₦19,600."
+ },
+ {
+  "id": "ACC101-C029",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "Using the same data, how much cash is in the petty cash box before reimbursement?",
+  "options": {
+   "A": "₦10,400",
+   "B": "₦8,400",
+   "C": "₦30,000",
+   "D": "₦21,600"
+  },
+  "answer": "A",
+  "explanation": "Cash in hand is ₦10,400.\nFormula: Cash in hand = Imprest − Spent + Received\nStep 1: ₦30,000 − ₦21,600 + ₦2,000 = ₦10,400."
+ },
+ {
+  "id": "ACC101-C030",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "The cash book shows a debit balance of ₦212,000. The statement shows a direct credit of ₦18,000, bank charges ₦3,400, a standing order ₦15,000 and a dishonoured cheque ₦9,000, none yet in the cash book. What is the adjusted cash book balance?",
+  "options": {
+   "A": "₦257,400",
+   "B": "₦202,600",
+   "C": "₦230,000",
+   "D": "₦166,600"
+  },
+  "answer": "B",
+  "explanation": "The adjusted cash book balance is ₦202,600.\nFormula: Adjusted balance = Cash book + Direct credits − Charges − Standing orders − Dishonoured cheques\nStep 1: ₦212,000 + ₦18,000 = ₦230,000.\nStep 2: Less ₦3,400 + ₦15,000 + ₦9,000 = ₦27,400.\nStep 3: Adjusted balance = ₦202,600."
+ },
+ {
+  "id": "ACC101-C031",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "The adjusted cash book shows ₦202,600. Unpresented cheques are ₦56,000 and uncredited lodgements ₦31,000. What does the bank statement show?",
+  "options": {
+   "A": "₦289,600",
+   "B": "₦177,600",
+   "C": "₦227,600",
+   "D": "₦258,600"
+  },
+  "answer": "C",
+  "explanation": "The bank statement shows ₦227,600.\nFormula: Bank statement = Adjusted cash book + Unpresented cheques − Uncredited lodgements\nStep 1: ₦202,600 + ₦56,000 = ₦258,600.\nStep 2: Less ₦31,000 = ₦227,600.\nWatch out: Unpresented cheques have not left the bank yet, so the bank figure is higher."
+ },
+ {
+  "id": "ACC101-C032",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "The bank statement shows ₦245,000 in favour. Unpresented cheques are ₦62,000; a lodgement of ₦27,000 is not yet credited. What is the adjusted cash book balance?",
+  "options": {
+   "A": "₦245,000",
+   "B": "₦156,000",
+   "C": "₦280,000",
+   "D": "₦210,000"
+  },
+  "answer": "D",
+  "explanation": "The adjusted cash book balance is ₦210,000.\nFormula: Adjusted cash book = Bank statement − Unpresented cheques + Uncredited lodgements\nStep 1: ₦245,000 − ₦62,000 = ₦183,000.\nStep 2: Add ₦27,000 = ₦210,000."
+ },
+ {
+  "id": "ACC101-C033",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "The cash book shows an overdraft of ₦55,000. Bank charges of ₦2,000 are not yet entered. Unpresented cheques are ₦35,000 and a lodgement of ₦12,000 is uncredited. What does the bank statement show?",
+  "options": {
+   "A": "Overdraft ₦34,000",
+   "B": "Overdraft ₦57,000",
+   "C": "In favour ₦34,000",
+   "D": "Overdraft ₦80,000"
+  },
+  "answer": "A",
+  "explanation": "The statement shows an overdraft of ₦34,000.\nFormula: Treat the overdraft as negative: Statement = Adjusted cash book + Unpresented − Uncredited\nStep 1: Adjusted cash book = −₦55,000 − ₦2,000 = −₦57,000.\nStep 2: −₦57,000 + ₦35,000 − ₦12,000 = −₦34,000.\nWatch out: Unpresented cheques reduce an overdraft on the statement."
+ },
+ {
+  "id": "ACC101-C034",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "A cheque payment of ₦8,450 was entered in the cash book as ₦4,850. What adjustment is made to the cash book?",
+  "options": {
+   "A": "Credit ₦8,450",
+   "B": "Credit ₦3,600",
+   "C": "Debit ₦4,850",
+   "D": "Debit ₦3,600"
+  },
+  "answer": "B",
+  "explanation": "Credit the cash book ₦3,600.\nFormula: Adjustment = Correct amount − Amount recorded\nStep 1: ₦8,450 − ₦4,850 = ₦3,600 too little was credited.\nStep 2: Credit ₦3,600 more; the adjusted balance falls."
+ },
+ {
+  "id": "ACC101-C035",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "The bank wrongly debited Kemi's account with a ₦5,000 cheque belonging to another customer. Starting from the bank statement balance, how is this treated in the reconciliation?",
+  "options": {
+   "A": "Deduct ₦5,000 from the bank statement balance",
+   "B": "Debit the cash book ₦5,000",
+   "C": "Add ₦5,000 to the bank statement balance",
+   "D": "Credit the cash book ₦5,000"
+  },
+  "answer": "C",
+  "explanation": "Add ₦5,000 to the bank statement balance.\nFormula: Bank errors are corrected only in the BRS\nStep 1: The bank took out ₦5,000 that it should not have.\nStep 2: So the true bank figure is ₦5,000 higher: add it back.\nWatch out: Never put a bank error in the cash book."
+ },
+ {
+  "id": "ACC101-C036",
+  "topic": "5. Cash book and bank reconciliation",
+  "question": "The cash book shows a debit balance of ₦96,000; the statement shows ₦88,500 in favour. The only difference is a standing order. What is its amount?",
+  "options": {
+   "A": "₦184,500",
+   "B": "₦15,000",
+   "C": "₦81,000",
+   "D": "₦7,500"
+  },
+  "answer": "D",
+  "explanation": "The standing order is ₦7,500.\nFormula: Difference = Cash book − Bank statement\nStep 1: ₦96,000 − ₦88,500 = ₦7,500.\nStep 2: The bank figure is lower because the bank has paid the standing order out."
+ },
+ {
+  "id": "ACC101-C037",
+  "topic": "6. The Trial Balance and Correction of Errors",
+  "question": "Ledger balances: cash ₦18,000; bank ₦230,000; furniture ₦450,000; debtors ₦126,000; purchases ₦640,000; wages ₦150,000; drawings ₦72,000; creditors ₦98,000; sales ₦910,000; loan ₦200,000; capital ?. What is the capital?",
+  "options": {
+   "A": "₦478,000",
+   "B": "₦1,686,000",
+   "C": "₦678,000",
+   "D": "₦622,000"
+  },
+  "answer": "A",
+  "explanation": "Capital is ₦478,000.\nFormula: Total debits = Total credits\nStep 1: Debits = ₦1,686,000.\nStep 2: Credits other than capital = ₦1,208,000.\nStep 3: Capital = ₦1,686,000 − ₦1,208,000 = ₦478,000.\nWatch out: Drawings are a debit balance; putting them on the credit side gives the wrong capital."
+ },
+ {
+  "id": "ACC101-C038",
+  "topic": "6. The Trial Balance and Correction of Errors",
+  "question": "A trial balance totals ₦1,248,600 debit and ₦1,256,400 credit. What is the suspense account balance?",
+  "options": {
+   "A": "₦7,800 credit",
+   "B": "₦7,800 debit",
+   "C": "₦2,505,000 debit",
+   "D": "₦3,900 debit"
+  },
+  "answer": "B",
+  "explanation": "Suspense has a ₦7,800 debit balance.\nFormula: Suspense = Difference, placed on the smaller side\nStep 1: Difference = ₦1,256,400 − ₦1,248,600 = ₦7,800.\nStep 2: The debit side is smaller, so suspense is a debit balance."
+ },
+ {
+  "id": "ACC101-C039",
+  "topic": "6. The Trial Balance and Correction of Errors",
+  "question": "The sales day book was overcast by ₦4,500. Which entry corrects it?",
+  "options": {
+   "A": "Dr Debtors ₦4,500; Cr Sales ₦4,500",
+   "B": "Dr Sales ₦9,000; Cr Suspense ₦9,000",
+   "C": "Dr Sales ₦4,500; Cr Suspense ₦4,500",
+   "D": "Dr Suspense ₦4,500; Cr Sales ₦4,500"
+  },
+  "answer": "C",
+  "explanation": "The correction is Dr Sales ₦4,500; Cr Suspense ₦4,500.\nFormula: Correction = What should have been − What was recorded\nStep 1: Sales was credited ₦4,500 too much.\nStep 2: Debit sales to reduce it; only one account is wrong, so the other side is suspense."
+ },
+ {
+  "id": "ACC101-C040",
+  "topic": "6. The Trial Balance and Correction of Errors",
+  "question": "Discount received of ₦2,700 was not posted to the discount received account. What entry corrects it?",
+  "options": {
+   "A": "Dr Bank ₦2,700; Cr Discount received ₦2,700",
+   "B": "Dr Suspense ₦5,400; Cr Discount received ₦5,400",
+   "C": "Dr Discount received ₦2,700; Cr Suspense ₦2,700",
+   "D": "Dr Suspense ₦2,700; Cr Discount received ₦2,700"
+  },
+  "answer": "D",
+  "explanation": "The correction is Dr Suspense ₦2,700; Cr Discount received ₦2,700.\nStep 1: Discount received is a credit balance that was left out.\nStep 2: Credit it now; the other side is suspense."
+ },
+ {
+  "id": "ACC101-C041",
+  "topic": "6. The Trial Balance and Correction of Errors",
+  "question": "A ₦6,000 payment for rent was debited to the rates account. Which entry corrects it?",
+  "options": {
+   "A": "Dr Rent ₦6,000; Cr Rates ₦6,000",
+   "B": "Dr Suspense ₦6,000; Cr Rates ₦6,000",
+   "C": "Dr Rent ₦6,000; Cr Suspense ₦6,000",
+   "D": "Dr Rates ₦6,000; Cr Rent ₦6,000"
+  },
+  "answer": "A",
+  "explanation": "The correction is Dr Rent ₦6,000; Cr Rates ₦6,000.\nStep 1: Both accounts are the same class (expenses): an error of commission.\nStep 2: Move the debit from rates to rent; suspense is not used."
+ },
+ {
+  "id": "ACC101-C042",
+  "topic": "6. The Trial Balance and Correction of Errors",
+  "question": "A credit sale of ₦38,000 to Tolu was entered as ₦83,000 in the sales day book and posted. What is the correcting entry?",
+  "options": {
+   "A": "Dr Tolu ₦45,000; Cr Sales ₦45,000",
+   "B": "Dr Sales ₦45,000; Cr Tolu ₦45,000",
+   "C": "Dr Sales ₦83,000; Cr Tolu ₦83,000",
+   "D": "Dr Sales ₦45,000; Cr Suspense ₦45,000"
+  },
+  "answer": "B",
+  "explanation": "The correction is Dr Sales ₦45,000; Cr Tolu ₦45,000.\nFormula: Correction = Amount recorded − Correct amount\nStep 1: ₦83,000 − ₦38,000 = ₦45,000 too much was recorded on both sides.\nStep 2: Reverse the excess: Dr Sales, Cr Tolu. It is an error of original entry, so no suspense."
+ },
+ {
+  "id": "ACC101-C043",
+  "topic": "6. The Trial Balance and Correction of Errors",
+  "question": "Draft net profit is ₦780,000. A machine costing ₦180,000 was debited to purchases; wages of ₦6,500 were not posted; interest received of ₦4,200 was omitted. What is the corrected profit (ignore depreciation)?",
+  "options": {
+   "A": "₦949,300",
+   "B": "₦970,700",
+   "C": "₦957,700",
+   "D": "₦597,700"
+  },
+  "answer": "C",
+  "explanation": "Corrected profit is ₦957,700.\nFormula: Corrected profit = Draft profit + Expenses wrongly charged − Expenses left out + Income left out\nStep 1: Add back the machine: ₦780,000 + ₦180,000 = ₦960,000.\nStep 2: Deduct wages: ₦953,500.\nStep 3: Add interest received: ₦957,700."
+ },
+ {
+  "id": "ACC101-C044",
+  "topic": "6. The Trial Balance and Correction of Errors",
+  "question": "A ₦25,000 purchase on credit from Bayo was debited to Bayo and credited to purchases. Which entry corrects it?",
+  "options": {
+   "A": "Dr Bayo ₦50,000; Cr Purchases ₦50,000",
+   "B": "Dr Purchases ₦25,000; Cr Bayo ₦25,000",
+   "C": "Dr Purchases ₦25,000; Cr Suspense ₦25,000",
+   "D": "Dr Purchases ₦50,000; Cr Bayo ₦50,000"
+  },
+  "answer": "D",
+  "explanation": "The correction is Dr Purchases ₦50,000; Cr Bayo ₦50,000.\nFormula: Complete reversal: correct with double the amount\nStep 1: ₦25,000 cancels the wrong entry.\nStep 2: Another ₦25,000 makes the correct entry, so ₦50,000 in all."
+ },
+ {
+  "id": "ACC101-C045",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "The owner took goods costing ₦28,000 (selling price ₦40,000) for personal use. What entry is made?",
+  "options": {
+   "A": "Dr Drawings ₦28,000; Cr Purchases ₦28,000",
+   "B": "Dr Purchases ₦28,000; Cr Drawings ₦28,000",
+   "C": "Dr Drawings ₦40,000; Cr Sales ₦40,000",
+   "D": "Dr Drawings ₦40,000; Cr Purchases ₦40,000"
+  },
+  "answer": "A",
+  "explanation": "Dr Drawings ₦28,000; Cr Purchases ₦28,000.\nFormula: Goods drawings at cost: Dr Drawings, Cr Purchases\nStep 1: No sale took place, so use cost, not selling price."
+ },
+ {
+  "id": "ACC101-C046",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Rent paid during the year was ₦1,260,000. Rent owing was ₦90,000 at the start and ₦140,000 at the end. What is the rent expense?",
+  "options": {
+   "A": "₦1,210,000",
+   "B": "₦1,310,000",
+   "C": "₦1,260,000",
+   "D": "₦1,490,000"
+  },
+  "answer": "B",
+  "explanation": "The rent expense is ₦1,310,000.\nFormula: Expense = Paid − Opening accrual + Closing accrual\nStep 1: ₦1,260,000 − ₦90,000 = ₦1,170,000.\nStep 2: + ₦140,000 = ₦1,310,000.\nWatch out: The opening accrual was last year's expense, so take it out."
+ },
+ {
+  "id": "ACC101-C047",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Insurance paid during the year was ₦480,000. Prepaid insurance was ₦40,000 at the start and ₦65,000 at the end. What is the insurance expense?",
+  "options": {
+   "A": "₦480,000",
+   "B": "₦585,000",
+   "C": "₦455,000",
+   "D": "₦505,000"
+  },
+  "answer": "C",
+  "explanation": "The insurance expense is ₦455,000.\nFormula: Expense = Paid + Opening prepayment − Closing prepayment\nStep 1: ₦480,000 + ₦40,000 = ₦520,000.\nStep 2: − ₦65,000 = ₦455,000."
+ },
+ {
+  "id": "ACC101-C048",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "On 1 May a business paid ₦720,000 for one year's insurance. The year ends on 31 December. How much is prepaid at the year end?",
+  "options": {
+   "A": "₦180,000",
+   "B": "₦720,000",
+   "C": "₦480,000",
+   "D": "₦240,000"
+  },
+  "answer": "D",
+  "explanation": "The prepayment is ₦240,000.\nFormula: Prepaid = Amount × Months not yet used ÷ 12\nStep 1: May to December = 8 months used; expense = ₦720,000 × 8/12 = ₦480,000.\nStep 2: Prepaid = 4 months: ₦720,000 × 4/12 = ₦240,000."
+ },
+ {
+  "id": "ACC101-C049",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Electricity paid was ₦310,000. At the start ₦25,000 had been prepaid; at the end ₦42,000 is owing. What is the electricity charge?",
+  "options": {
+   "A": "₦377,000",
+   "B": "₦327,000",
+   "C": "₦293,000",
+   "D": "₦352,000"
+  },
+  "answer": "A",
+  "explanation": "The charge is ₦377,000.\nFormula: Expense = Paid − Opening accrual + Closing accrual + Opening prepayment − Closing prepayment\nStep 1: ₦310,000 + ₦42,000 (owing) + ₦25,000 (prepayment used up) = ₦377,000."
+ },
+ {
+  "id": "ACC101-C050",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Rent received in cash was ₦2,400,000. Rent received in advance was ₦200,000 at the start and ₦350,000 at the end. What is the rent income?",
+  "options": {
+   "A": "₦2,400,000",
+   "B": "₦2,250,000",
+   "C": "₦2,950,000",
+   "D": "₦2,550,000"
+  },
+  "answer": "B",
+  "explanation": "Rent income is ₦2,250,000.\nFormula: Income = Received + Opening in advance − Closing in advance\nStep 1: ₦2,400,000 + ₦200,000 = ₦2,600,000.\nStep 2: − ₦350,000 = ₦2,250,000.\nWatch out: Income received in advance at the end is a liability, not this year's income."
+ },
+ {
+  "id": "ACC101-C051",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Commission received in cash was ₦650,000. Commission due but not received was ₦45,000 at the start and ₦80,000 at the end. What is the commission income?",
+  "options": {
+   "A": "₦775,000",
+   "B": "₦615,000",
+   "C": "₦685,000",
+   "D": "₦650,000"
+  },
+  "answer": "C",
+  "explanation": "Commission income is ₦685,000.\nFormula: Income = Received − Opening accrued + Closing accrued\nStep 1: ₦650,000 − ₦45,000 = ₦605,000.\nStep 2: + ₦80,000 = ₦685,000."
+ },
+ {
+  "id": "ACC101-C052",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "A vehicle cost ₦3,600,000, residual value ₦600,000, useful life 6 years. Using straight line, what is the annual depreciation?",
+  "options": {
+   "A": "₦360,000",
+   "B": "₦600,000",
+   "C": "₦700,000",
+   "D": "₦500,000"
+  },
+  "answer": "D",
+  "explanation": "Annual depreciation is ₦500,000.\nFormula: Annual depreciation = (Cost − Residual value) ÷ Useful life\nStep 1: (₦3,600,000 − ₦600,000) ÷ 6 = ₦3,000,000 ÷ 6 = ₦500,000.\nWatch out: Forgetting the residual value gives ₦600,000."
+ },
+ {
+  "id": "ACC101-C053",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Using the same vehicle, what is the net book value after 4 years?",
+  "options": {
+   "A": "₦1,600,000",
+   "B": "₦2,100,000",
+   "C": "₦2,000,000",
+   "D": "₦1,200,000"
+  },
+  "answer": "A",
+  "explanation": "The NBV is ₦1,600,000.\nFormula: NBV = Cost − Accumulated depreciation\nStep 1: Accumulated depreciation = 4 × ₦500,000 = ₦2,000,000.\nStep 2: NBV = ₦3,600,000 − ₦2,000,000 = ₦1,600,000."
+ },
+ {
+  "id": "ACC101-C054",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "A machine cost ₦1,250,000 and is depreciated at 20% a year on the reducing balance. What is the charge in year 3?",
+  "options": {
+   "A": "₦250,000",
+   "B": "₦160,000",
+   "C": "₦200,000",
+   "D": "₦750,000"
+  },
+  "answer": "B",
+  "explanation": "The year 3 charge is ₦160,000.\nFormula: Charge = Rate × Opening NBV\nStep 1: Year 1: 20% × ₦1,250,000 = ₦250,000; NBV ₦1,000,000.\nStep 2: Year 2: 20% × ₦1,000,000 = ₦200,000; NBV ₦800,000.\nStep 3: Year 3: 20% × ₦800,000 = ₦160,000."
+ },
+ {
+  "id": "ACC101-C055",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Using the same machine, what is the NBV at the end of year 3?",
+  "options": {
+   "A": "₦610,000",
+   "B": "₦800,000",
+   "C": "₦640,000",
+   "D": "₦500,000"
+  },
+  "answer": "C",
+  "explanation": "The NBV is ₦640,000.\nFormula: NBV = Cost × (1 − Rate)ⁿ\nStep 1: ₦1,250,000 × 0.8³ = ₦1,250,000 × 0.512 = ₦640,000."
+ },
+ {
+  "id": "ACC101-C056",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Equipment cost ₦1,050,000, residual value ₦150,000, life 5 years. Using the sum of the years' digits, what is the year 1 charge?",
+  "options": {
+   "A": "₦240,000",
+   "B": "₦180,000",
+   "C": "₦350,000",
+   "D": "₦300,000"
+  },
+  "answer": "D",
+  "explanation": "The year 1 charge is ₦300,000.\nFormula: Sum = n(n + 1) ÷ 2; Charge = (Remaining years ÷ Sum) × (Cost − Residual)\nStep 1: Sum = 5 × 6 ÷ 2 = 15.\nStep 2: Depreciable amount = ₦1,050,000 − ₦150,000 = ₦900,000.\nStep 3: Year 1 = 5/15 × ₦900,000 = ₦300,000."
+ },
+ {
+  "id": "ACC101-C057",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Using the same equipment, what is the year 3 charge?",
+  "options": {
+   "A": "₦180,000",
+   "B": "₦240,000",
+   "C": "₦120,000",
+   "D": "₦300,000"
+  },
+  "answer": "A",
+  "explanation": "The year 3 charge is ₦180,000.\nFormula: Charge = (Remaining years ÷ Sum) × (Cost − Residual)\nStep 1: At the start of year 3, 3 years remain.\nStep 2: 3/15 × ₦900,000 = ₦180,000."
+ },
+ {
+  "id": "ACC101-C058",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Machinery cost ₦1,800,000 with accumulated depreciation of ₦1,150,000. It was sold for ₦520,000. What is the profit or loss on disposal?",
+  "options": {
+   "A": "Profit ₦520,000",
+   "B": "Loss ₦130,000",
+   "C": "Profit ₦130,000",
+   "D": "Loss ₦1,280,000"
+  },
+  "answer": "B",
+  "explanation": "There is a loss of ₦130,000.\nFormula: Profit/(loss) = Proceeds − NBV\nStep 1: NBV = ₦1,800,000 − ₦1,150,000 = ₦650,000.\nStep 2: ₦520,000 − ₦650,000 = −₦130,000: a loss."
+ },
+ {
+  "id": "ACC101-C059",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Equipment bought in 2022 for ₦1,500,000 is depreciated at 10% a year on cost (full year in the year of purchase, none in the year of sale). It is sold in 2025 for ₦1,150,000. What is the profit or loss?",
+  "options": {
+   "A": "Loss ₦100,000",
+   "B": "Profit ₦250,000",
+   "C": "Profit ₦100,000",
+   "D": "Loss ₦350,000"
+  },
+  "answer": "C",
+  "explanation": "There is a profit of ₦100,000.\nFormula: Profit/(loss) = Proceeds − NBV\nStep 1: Years charged: 2022, 2023, 2024 = 3; accumulated depreciation = 3 × ₦150,000 = ₦450,000.\nStep 2: NBV = ₦1,500,000 − ₦450,000 = ₦1,050,000.\nStep 3: ₦1,150,000 − ₦1,050,000 = ₦100,000 profit.\nWatch out: No depreciation is charged in the year of sale under this method."
+ },
+ {
+  "id": "ACC101-C060",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "A trial balance shows equipment at cost ₦600,000 and provision for depreciation ₦180,000. This year's charge is ₦60,000. What NBV goes in the balance sheet?",
+  "options": {
+   "A": "₦540,000",
+   "B": "₦480,000",
+   "C": "₦420,000",
+   "D": "₦360,000"
+  },
+  "answer": "D",
+  "explanation": "The NBV is ₦360,000.\nFormula: NBV = Cost − (Opening provision + This year's charge)\nStep 1: Accumulated depreciation = ₦180,000 + ₦60,000 = ₦240,000.\nStep 2: NBV = ₦600,000 − ₦240,000 = ₦360,000.\nWatch out: The trial balance provision is before this year's charge."
+ },
+ {
+  "id": "ACC101-C061",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Debtors are ₦3,200,000 before writing off bad debts of ₦200,000. The provision is to be 5% of the remaining debtors; the old provision is ₦120,000. What is the total P&L charge?",
+  "options": {
+   "A": "₦230,000",
+   "B": "₦350,000",
+   "C": "₦240,000",
+   "D": "₦30,000"
+  },
+  "answer": "A",
+  "explanation": "The total charge is ₦230,000.\nFormula: P&L charge = Bad debts + (New provision − Old provision)\nStep 1: Remaining debtors = ₦3,000,000; new provision = 5% × ₦3,000,000 = ₦150,000.\nStep 2: Increase = ₦150,000 − ₦120,000 = ₦30,000.\nStep 3: Charge = ₦200,000 + ₦30,000 = ₦230,000."
+ },
+ {
+  "id": "ACC101-C062",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Using the same data, what is the net debtors figure in the balance sheet?",
+  "options": {
+   "A": "₦3,000,000",
+   "B": "₦2,850,000",
+   "C": "₦2,880,000",
+   "D": "₦3,050,000"
+  },
+  "answer": "B",
+  "explanation": "Net debtors are ₦2,850,000.\nFormula: Net debtors = Debtors − Bad debts − Provision\nStep 1: ₦3,200,000 − ₦200,000 − ₦150,000 = ₦2,850,000."
+ },
+ {
+  "id": "ACC101-C063",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Debtors are ₦1,400,000 and the provision is to be 3%. The old provision is ₦55,000. What is the effect on profit?",
+  "options": {
+   "A": "Decrease of ₦13,000",
+   "B": "Decrease of ₦42,000",
+   "C": "Increase of ₦13,000",
+   "D": "Increase of ₦42,000"
+  },
+  "answer": "C",
+  "explanation": "Profit increases by ₦13,000.\nFormula: Change = New provision − Old provision\nStep 1: New provision = 3% × ₦1,400,000 = ₦42,000.\nStep 2: ₦42,000 − ₦55,000 = −₦13,000: a decrease in the provision, credited to P&L."
+ },
+ {
+  "id": "ACC101-C064",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "Debtors are ₦800,000. Provide 5% for doubtful debts and then 2.5% for discount on debtors. What is the discount provision?",
+  "options": {
+   "A": "₦20,000",
+   "B": "₦40,000",
+   "C": "₦60,000",
+   "D": "₦19,000"
+  },
+  "answer": "D",
+  "explanation": "The discount provision is ₦19,000.\nFormula: Discount provision = Rate × (Debtors − Doubtful-debts provision)\nStep 1: Doubtful debts = 5% × ₦800,000 = ₦40,000.\nStep 2: Discount = 2.5% × ₦760,000 = ₦19,000."
+ },
+ {
+  "id": "ACC101-C065",
+  "topic": "7. End-of-Year Adjustments",
+  "question": "A debt of ₦35,000 written off two years ago is now received in full. What is the effect on this year's profit?",
+  "options": {
+   "A": "Increase of ₦35,000",
+   "B": "No effect",
+   "C": "Decrease of ₦35,000",
+   "D": "Increase of ₦17,500"
+  },
+  "answer": "A",
+  "explanation": "Profit increases by ₦35,000.\nStep 1: Reinstate the debt (Dr Debtor, Cr Bad debts recovered), then record the cash (Dr Bank, Cr Debtor).\nStep 2: Bad debts recovered is income."
+ },
+ {
+  "id": "ACC101-C066",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Sales ₦4,800,000; returns inwards ₦150,000; opening stock ₦620,000; purchases ₦3,100,000; carriage inwards ₦85,000; returns outwards ₦60,000; closing stock ₦700,000. What is the cost of sales?",
+  "options": {
+   "A": "₦3,105,000",
+   "B": "₦3,045,000",
+   "C": "₦3,020,000",
+   "D": "₦3,165,000"
+  },
+  "answer": "B",
+  "explanation": "Cost of sales is ₦3,045,000.\nFormula: Cost of sales = Opening stock + Purchases + Carriage inwards − Returns outwards − Closing stock\nStep 1: ₦620,000 + ₦3,100,000 + ₦85,000 = ₦3,805,000.\nStep 2: − ₦60,000 − ₦700,000 = ₦3,045,000.\nWatch out: Returns inwards belong with sales, not cost of sales."
+ },
+ {
+  "id": "ACC101-C067",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Using the same data, what is the gross profit?",
+  "options": {
+   "A": "₦1,755,000",
+   "B": "₦1,545,000",
+   "C": "₦1,605,000",
+   "D": "₦1,520,000"
+  },
+  "answer": "C",
+  "explanation": "Gross profit is ₦1,605,000.\nFormula: Gross profit = (Sales − Returns inwards) − Cost of sales\nStep 1: Net sales = ₦4,800,000 − ₦150,000 = ₦4,650,000.\nStep 2: Gross profit = ₦4,650,000 − ₦3,045,000 = ₦1,605,000."
+ },
+ {
+  "id": "ACC101-C068",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Opening stock ₦450,000; purchases ₦1,900,000; carriage inwards ₦70,000; carriage outwards ₦55,000; closing stock ₦520,000. What is the cost of goods sold?",
+  "options": {
+   "A": "₦1,830,000",
+   "B": "₦1,955,000",
+   "C": "₦1,885,000",
+   "D": "₦1,900,000"
+  },
+  "answer": "D",
+  "explanation": "Cost of goods sold is ₦1,900,000.\nFormula: Cost of sales = Opening stock + Purchases + Carriage inwards − Closing stock\nStep 1: ₦450,000 + ₦1,900,000 + ₦70,000 − ₦520,000 = ₦1,900,000.\nWatch out: Carriage outwards is a selling expense in the profit and loss account."
+ },
+ {
+  "id": "ACC101-C069",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Goods costing ₦840,000 are sold at a mark-up of 40%. What is the gross profit margin?",
+  "options": {
+   "A": "28.57%",
+   "B": "40%",
+   "C": "60%",
+   "D": "71.43%"
+  },
+  "answer": "A",
+  "explanation": "The margin is 28.57%.\nFormula: Margin = Mark-up ÷ (1 + Mark-up)\nStep 1: Gross profit = 40% × ₦840,000 = ₦336,000; sales = ₦1,176,000.\nStep 2: Margin = ₦336,000 ÷ ₦1,176,000 × 100 = 28.57%."
+ },
+ {
+  "id": "ACC101-C070",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "The gross margin is 20% of sales. What is the mark-up on cost?",
+  "options": {
+   "A": "80%",
+   "B": "25%",
+   "C": "20%",
+   "D": "16.67%"
+  },
+  "answer": "B",
+  "explanation": "The mark-up is 25%.\nFormula: Mark-up = Margin ÷ (1 − Margin)\nStep 1: Cost is 80% of sales.\nStep 2: Mark-up = 20 ÷ 80 × 100 = 25%."
+ },
+ {
+  "id": "ACC101-C071",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Sales were ₦3,500,000 at a gross margin of 25%. Opening stock was ₦400,000 and purchases ₦2,800,000. What is the closing stock?",
+  "options": {
+   "A": "₦1,100,000",
+   "B": "₦175,000",
+   "C": "₦575,000",
+   "D": "₦2,325,000"
+  },
+  "answer": "C",
+  "explanation": "Closing stock is ₦575,000.\nFormula: Closing stock = Opening stock + Purchases − Sales × (1 − Margin)\nStep 1: Cost of sales = 75% × ₦3,500,000 = ₦2,625,000.\nStep 2: Closing stock = ₦400,000 + ₦2,800,000 − ₦2,625,000 = ₦575,000."
+ },
+ {
+  "id": "ACC101-C072",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Cost of goods sold is ₦960,000 and the gross profit is 20% of sales. What is the gross profit?",
+  "options": {
+   "A": "₦192,000",
+   "B": "₦153,600",
+   "C": "₦1,200,000",
+   "D": "₦240,000"
+  },
+  "answer": "D",
+  "explanation": "Gross profit is ₦240,000.\nFormula: Sales = Cost ÷ (1 − Margin); Gross profit = Sales − Cost\nStep 1: Sales = ₦960,000 ÷ 0.8 = ₦1,200,000.\nStep 2: Gross profit = ₦1,200,000 − ₦960,000 = ₦240,000.\nWatch out: 20% of cost (₦192,000) uses cost instead of sales."
+ },
+ {
+  "id": "ACC101-C073",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Gross profit ₦1,650,000; discount received ₦40,000; rent received ₦120,000. Expenses: salaries ₦510,000; rent ₦240,000; carriage outwards ₦60,000; depreciation ₦150,000; bad debts ₦25,000. Drawings were ₦300,000. What is the net profit?",
+  "options": {
+   "A": "₦825,000",
+   "B": "₦525,000",
+   "C": "₦705,000",
+   "D": "₦665,000"
+  },
+  "answer": "A",
+  "explanation": "Net profit is ₦825,000.\nFormula: Net profit = Gross profit + Other income − Expenses\nStep 1: ₦1,650,000 + ₦160,000 = ₦1,810,000.\nStep 2: Expenses = ₦985,000.\nStep 3: Net profit = ₦1,810,000 − ₦985,000 = ₦825,000.\nWatch out: Drawings are not an expense."
+ },
+ {
+  "id": "ACC101-C074",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Opening capital ₦2,400,000; net profit ₦610,000; drawings ₦380,000. What is the closing capital?",
+  "options": {
+   "A": "₦2,170,000",
+   "B": "₦2,630,000",
+   "C": "₦3,010,000",
+   "D": "₦3,390,000"
+  },
+  "answer": "B",
+  "explanation": "Closing capital is ₦2,630,000.\nFormula: Closing capital = Opening capital + Net profit − Drawings\nStep 1: ₦2,400,000 + ₦610,000 − ₦380,000 = ₦2,630,000."
+ },
+ {
+  "id": "ACC101-C075",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Current assets: stock ₦680,000; debtors ₦410,000; prepayments ₦35,000; bank ₦190,000. Current liabilities: creditors ₦320,000; accrued expenses ₦55,000. What is the working capital?",
+  "options": {
+   "A": "₦995,000",
+   "B": "₦1,315,000",
+   "C": "₦940,000",
+   "D": "₦1,690,000"
+  },
+  "answer": "C",
+  "explanation": "Working capital is ₦940,000.\nFormula: Working capital = Current assets − Current liabilities\nStep 1: Current assets = ₦1,315,000.\nStep 2: Current liabilities = ₦375,000.\nStep 3: Working capital = ₦940,000."
+ },
+ {
+  "id": "ACC101-C076",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Which of these is a current liability in the balance sheet, and for how much? Rent received in advance ₦60,000; prepaid rent ₦40,000; accrued rent receivable ₦25,000; cash ₦15,000.",
+  "options": {
+   "A": "Accrued rent receivable ₦25,000",
+   "B": "Prepaid rent ₦40,000",
+   "C": "Cash ₦15,000",
+   "D": "Rent received in advance ₦60,000"
+  },
+  "answer": "D",
+  "explanation": "Rent received in advance (₦60,000) is a current liability.\nStep 1: Income received in advance is owed back as a service: a liability.\nStep 2: Prepaid rent, accrued income and cash are current assets."
+ },
+ {
+  "id": "ACC101-C077",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Fixed assets are double the current assets and half of capital. Current assets are ₦350,000 and investments ₦500,000. There are no other items. What are the current liabilities?",
+  "options": {
+   "A": "₦150,000",
+   "B": "₦500,000",
+   "C": "₦1,550,000",
+   "D": "₦1,400,000"
+  },
+  "answer": "A",
+  "explanation": "Current liabilities are ₦150,000.\nFormula: Assets = Capital + Liabilities\nStep 1: Fixed assets = 2 × ₦350,000 = ₦700,000; capital = 2 × ₦700,000 = ₦1,400,000.\nStep 2: Total assets = ₦700,000 + ₦350,000 + ₦500,000 = ₦1,550,000.\nStep 3: Current liabilities = ₦1,550,000 − ₦1,400,000 = ₦150,000."
+ },
+ {
+  "id": "ACC101-C078",
+  "topic": "8. Final accounts of a sole trader",
+  "question": "Salaries in the trial balance are ₦420,000 with ₦35,000 owing; insurance is ₦96,000 with ₦24,000 prepaid; furniture cost ₦900,000 is depreciated at 10% on cost; debtors ₦380,000 need a 5% provision (old provision ₦8,000). What are the total expenses for these items?",
+  "options": {
+   "A": "₦606,000",
+   "B": "₦628,000",
+   "C": "₦625,000",
+   "D": "₦636,000"
+  },
+  "answer": "B",
+  "explanation": "Total expenses are ₦628,000.\nFormula: Each expense adjusted for accruals, prepayments, depreciation and the change in provision\nStep 1: Salaries ₦455,000; insurance ₦72,000.\nStep 2: Depreciation ₦90,000; increase in provision = ₦19,000 − ₦8,000 = ₦11,000.\nStep 3: Total = ₦628,000."
+ }
+]

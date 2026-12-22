@@ -1,0 +1,179 @@
+[
+ {
+  "id": "TAX-CM213-T001",
+  "topic": "1. Companies, the Charge to Tax and Persons Chargeable",
+  "question": "(a) Distinguish between a Nigerian company and a foreign company under the old CITA and under the Nigeria Tax Act 2025. (5 marks)\n\n(b) Explain how NTA s.6 charges a Nigerian company to tax, including the rules on controlled foreign companies and the minimum-tax top-up for foreign subsidiaries. (6 marks)\n\n(c) Lagos Foods Ltd (incorporated in Lagos; not a small company) has Nigerian trading profits of ₦300,000,000 and profits of ₦80,000,000 from a branch in Ghana, which it leaves in Ghana. Its wholly owned foreign subsidiary has income of ₦200,000,000 and pays tax at an effective rate of 8%. Assuming s.6(3) applies, compute the CIT on Lagos Foods' total profits and the top-up it must pay. (6.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Nigerian vs foreign company**\n\n| | Old law: CITA s.105 | Current law: NTA s.201 (s.202 as first gazetted) |\n|---|---|---|\n| Nigerian company | Established by or under any law in force in Nigeria: **incorporation test** only | (a) formed, registered or incorporated in Nigeria; **or** (b) **central place of management or control** in Nigeria; **or** (c) **effective place of management or control** in Nigeria |\n| Foreign company | Registered outside Nigeria | Meets none of the three tests |\n\nSo a company registered abroad but really run from Nigeria is now a **Nigerian company** for tax. Under CAMA s.78 a foreign company must incorporate a Nigerian entity before carrying on business in Nigeria.\n\n**(b) The charge under s.6**\n\n- **s.6(1):** a Nigerian company's profits are **deemed to accrue in Nigeria wherever they arise**, whether or not brought into Nigeria. The old CITA \"brought into Nigeria\" shelter (*Toufic Karam*) no longer protects it.\n- **s.6(2) (CFC rule):** where a foreign company **controlled by a Nigerian company** does not distribute its profits, the share of profits that **could have been distributed** without harming its business is **treated as distributed** and included in the Nigerian company's profits.\n- **s.6(3) (top-up):** where a non-resident subsidiary (or group member) of a Nigerian company pays tax below the **minimum effective tax rate (15%)**, the **Nigerian parent pays the difference** in Nigeria.\n- **s.6(4):** the Service issues detailed rules for (2) and (3).\n\n**(c) Computation**\n\n| | ₦ |\n|---|---:|\n| Nigerian trading profits | 300,000,000 |\n| Ghana branch profits (taxable wherever they arise, s.6(1)) | 80,000,000 |\n| **Total profits** | **380,000,000** |\n| CIT at 30% | 114,000,000 |\n| Top-up for the subsidiary: (15% − 8%) × ₦200,000,000 | 14,000,000 |\n| **Total** | **128,000,000** |\n\n- Credit for any Ghanaian tax on the branch profits is a separate matter.",
+  "marking_points": [
+   "(a) Old incorporation test (1.5 marks)",
+   "(a) Three NTA tests and the foreign company (3.5 marks)",
+   "(b) s.6(1) worldwide basis (2 marks)",
+   "(b) s.6(2) CFC rule (2 marks)",
+   "(b) s.6(3) top-up (2 marks)",
+   "(c) Total profits ₦380,000,000 including the Ghana profit (2.5 marks)",
+   "(c) CIT ₦114,000,000 (2 marks)",
+   "(c) Top-up ₦14,000,000 (2 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM213-T002",
+  "topic": "2. Rates of Companies Income Tax, Small Companies and the Minimum Effective Tax Rate",
+  "question": "(a) Classify each company below as small or not small under (i) the certified NTA (₦100m) and (ii) the text as first gazetted (₦50m), and compute its CIT under the certified Act. None provides professional services unless stated. (8 marks)\n\n| Company | Turnover ₦ | Fixed assets ₦ | Total profits ₦ |\n|---|---:|---:|---:|\n| P: Oyo garment maker | 60,000,000 | 90,000,000 | 9,000,000 |\n| Q: Kano distributor | 150,000,000 | 100,000,000 | 20,000,000 |\n| R: Abuja accounting firm | 35,000,000 | 10,000,000 | 5,000,000 |\n| S: Warri haulage firm | 20,000,000 | 251,000,000 | 3,000,000 |\n\n(b) Victoria Steel Plc (not in an MNE group) has turnover of ₦120 billion; audited profit before tax ₦40,000,000,000 (no franked investment income or excluded gains or losses); depreciation ₦5,000,000,000; personnel cost ₦3,000,000,000; covered taxes ₦4,500,000,000. Compute its effective tax rate and top-up tax (i) under the certified Act and (ii) as first gazetted. (9.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Classification and CIT**\n\nA small company has turnover of ₦100,000,000 or less (₦50,000,000 as first gazetted) **and** fixed assets not exceeding ₦250,000,000, and does not provide professional services.\n\n| Company | Certified (₦100m) | As first gazetted (₦50m) | CIT, certified Act |\n|---|---|---|---:|\n| P | Small | Not small (turnover above ₦50m) | 0% = ₦0 |\n| Q | Not small (turnover above ₦100m) | Not small | 30% × 20,000,000 = ₦6,000,000 |\n| R | Not small: professional services | Not small: professional services | 30% × 5,000,000 = ₦1,500,000 |\n| S | Not small: fixed assets above ₦250m | Not small | 30% × 3,000,000 = ₦900,000 |\n\n- As first gazetted, P would pay 30% × ₦9,000,000 = ₦2,700,000.\n- Small companies also pay no development levy.\n\n**(b) Minimum effective tax rate (s.57)**\n\nTurnover ₦120bn is above ₦50bn (and above ₦20bn as first gazetted), so the rule applies.\n\n**(i) Certified Act:** ETR = covered taxes ÷ net income.\n\n| Step | ₦ |\n|---|---:|\n| Net income (audited PBT) | 40,000,000,000 |\n| ETR = 4,500,000,000 ÷ 40,000,000,000 | 11.25% (below 15%) |\n| Tax at 15% | 6,000,000,000 |\n| **Top-up** = 6,000,000,000 − 4,500,000,000 | **1,500,000,000** |\n\n**(ii) As first gazetted:** profits = PBT − 5% × (depreciation + personnel cost).\n\n| Step | ₦ |\n|---|---:|\n| Profits = 40,000,000,000 − 5% × 8,000,000,000 | 39,600,000,000 |\n| ETR = 4,500,000,000 ÷ 39,600,000,000 | 11.36% |\n| Tax at 15% | 5,940,000,000 |\n| **Top-up** = 5,940,000,000 − 4,500,000,000 | **1,440,000,000** |",
+  "marking_points": [
+   "(a) Small-company tests stated (1 mark)",
+   "(a) Four companies classified under both texts (4 marks)",
+   "(a) CIT for each company (3 marks)",
+   "(b) Rule applies (turnover test) (1 mark)",
+   "(b)(i) ETR 11.25% and top-up ₦1,500,000,000 (4 marks)",
+   "(b)(ii) Profits ₦39,600,000,000, ETR 11.36%, top-up ₦1,440,000,000 (4.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM213-T003",
+  "topic": "3. Allowable Deductions",
+  "question": "Mushin Paints Ltd (turnover ₦500,000,000) reports profit before tax of ₦70,000,000 for the year ended 31 December 2026. Its EBITDA is ₦140,000,000. The profit is after charging and crediting:\n\n| Item | ₦ |\n|---|---:|\n| Depreciation | 10,000,000 |\n| Research and development | 32,000,000 |\n| Interest paid to its foreign parent (a connected person) | 50,000,000 |\n| Bad debt written off: trade customer | 4,000,000 |\n| Loan to a sister company written off | 3,000,000 |\n| Fine paid to a regulator | 1,000,000 |\n| Foreign service bill of US$15,000 booked at ₦1,700/$ (CBN rate on the date ₦1,520/$) | 25,500,000 |\n| Prior-year companies income tax | 6,000,000 |\n| Donation to a political party | 500,000 |\n| Credited: interest on FGN bonds | 5,000,000 |\n| Credited: bad debt recovered (written off and claimed in 2025) | 1,500,000 |\n\n(a) Compute the adjusted profit, giving a reason for each adjustment. (12 marks)\n\n(b) If capital allowances are ₦18,000,000, compute the CIT and the development levy. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Adjusted profit, 2027 year of assessment**\n\n| | ₦ |\n|---|---:|\n| Profit before tax | 70,000,000 |\n| Add: depreciation (s.21: relief is through capital allowances) | 10,000,000 |\n| Add: R&D above cap: 32,000,000 − 5% × 500,000,000 (₦25,000,000) | 7,000,000 |\n| Add: connected-party interest above cap: 50,000,000 − 30% × 140,000,000 (₦42,000,000) | 8,000,000 |\n| Trade bad debt: allowed (s.20(1)(h)(i)) | 0 |\n| Add: related-party bad debt: not deductible | 3,000,000 |\n| Add: fine: penalty under a law (s.21) | 1,000,000 |\n| Add: foreign bill excess: 25,500,000 − 15,000 × 1,520 (₦22,800,000) | 2,700,000 |\n| Add: prior-year CIT: tax on profits (s.21) | 6,000,000 |\n| Add: political donation: not a listed body | 500,000 |\n| Less: FGN bond interest: exempt (s.162(1)(n)) | (5,000,000) |\n| Bad debt recovered: taxable (s.20(2)); already in profit | 0 |\n| **Adjusted profit** | **103,200,000** |\n\n- The ₦8,000,000 disallowed interest may be carried forward for up to five years.\n\n**(b) CIT and development levy**\n\n| | ₦ |\n|---|---:|\n| Adjusted (assessable) profit | 103,200,000 |\n| Less capital allowances | (18,000,000) |\n| **Total profits** | **85,200,000** |\n| CIT at 30% | 25,560,000 |\n| Development levy: 4% × ₦103,200,000 | 4,128,000 |\n| **Total payable** | **29,688,000** |",
+  "marking_points": [
+   "(a) Depreciation, fine, prior-year CIT and political donation added back with reasons (3 marks)",
+   "(a) R&D cap: ₦7,000,000 (2 marks)",
+   "(a) Interest cap: ₦8,000,000 (2 marks)",
+   "(a) Related-party bad debt added; trade bad debt and recovery treated correctly (2 marks)",
+   "(a) Currency excess ₦2,700,000 (1.5 marks)",
+   "(a) FGN interest deducted; adjusted profit ₦103,200,000 (1.5 marks)",
+   "(b) Total profits ₦85,200,000 and CIT ₦25,560,000 (3 marks)",
+   "(b) Levy ₦4,128,000 on the correct base (2.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM213-T004",
+  "topic": "5. Development Levy (Education Tax and Other Levies)",
+  "question": "Ikoyi Holdings Ltd (not a small company) has the following for a year of assessment: trading assessable profit ₦220,000,000; dividends from an authorised collective investment scheme ₦10,000,000; interest on State Government bonds ₦8,000,000; dividend from a Nigerian company received after WHT ₦6,000,000; capital allowances ₦30,000,000; trade loss brought forward ₦20,000,000.\n\n(a) Explain the meaning of exempt income and state the treatment of each of the three investment receipts. (4 marks)\n\n(b) Compute the companies income tax and the development levy. (9 marks)\n\n(c) Show how the development levy is shared among the beneficiary funds. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Exempt income**\n\n- Exempt income is **taken out of the charge to tax** altogether; it is not a deduction from taxable profit (NTA s.162, s.163 as first gazetted).\n- **CIS dividends:** dividends distributed by an authorised collective investment scheme are exempt (s.162(1)(b)).\n- **State Government bond interest:** income from Federal or State Government bonds is exempt (s.162(1)(n)).\n- **Dividend after WHT:** franked investment income; it has already suffered WHT and is **not taxed again**.\n\n**(b) Computation**\n\n| | ₦ |\n|---|---:|\n| Trading assessable profit (= total assessable profits; the three receipts are excluded) | 220,000,000 |\n| Less loss brought forward | (20,000,000) |\n| Less capital allowances | (30,000,000) |\n| **Total profits** | **170,000,000** |\n| CIT at 30% | 51,000,000 |\n| Development levy: 4% × ₦220,000,000 | 8,800,000 |\n| **Total payable** | **59,800,000** |\n\n- The levy is charged on total assessable profits **before** losses and capital allowances.\n\n**(c) Sharing of the levy (s.59)**\n\n| Fund | Share | ₦ |\n|---|---:|---:|\n| Tertiary Education Trust Fund (TETFund) | 50% | 4,400,000 |\n| Nigerian Education Loan Fund | 15% | 1,320,000 |\n| National Information Technology Development Fund (NITDF) | 8% | 704,000 |\n| NASENI | 8% | 704,000 |\n| National Board for Technological Incubation (NBTI) | 4% | 352,000 |\n| Defence and Security Infrastructure Fund | 10% | 880,000 |\n| National Cybersecurity Fund | 5% | 440,000 |\n| **Total** | **100%** | **8,800,000** |",
+  "marking_points": [
+   "(a) Meaning of exempt income (1 mark)",
+   "(a) Treatment of the three receipts (3 marks)",
+   "(b) Exempt receipts excluded (1.5 marks)",
+   "(b) Total profits ₦170,000,000 (2.5 marks)",
+   "(b) CIT ₦51,000,000 (2 marks)",
+   "(b) Levy ₦8,800,000 on the correct base (3 marks)",
+   "(c) Seven shares correctly computed (4.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM213-T005",
+  "topic": "6. Non-Resident Companies (including Air Transport and Shipping)",
+  "question": "(a) State the circumstances in which the trade profits of a non-resident company are taxable in Nigeria under NTA s.17(3). (5 marks)\n\n(b) Danube Tech AG, a non-resident company, has a permanent establishment in Nigeria. Its income from Nigeria is ₦1,200,000,000; the profit it attributes to the PE is ₦50,000,000; its audited EBIT-to-revenue margin is 8%. The income has not suffered WHT. Compute its tax payable. (6 marks)\n\n(c) Ocean Line Ltd, a non-resident shipping company whose home country taxes on a similar basis, has: global carriage revenue ₦50,000,000,000; global profit before depreciation ₦7,500,000,000; global depreciation ₦2,000,000,000; Nigerian gross carriage revenue ₦4,000,000,000. Compute its tax payable. (6.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Taxable trade profits of a non-resident (s.17(3))**\n\n1. **(a) PE or SEP:** where it has a **permanent establishment** or **significant economic presence** in Nigeria, to the extent profit is **attributable** to it.\n2. **(b) Services from abroad:** where a Nigerian resident or a Nigerian PE pays it for services furnished from outside Nigeria, except salary to the payer's own employee, teaching, and services to a foreign PE of a Nigerian resident that bears the cost.\n3. **(c) Insurance:** payments for **insurance premiums or risks insured from Nigeria**.\n\nWHT on (b) and (c) is the final tax unless the company has a PE or SEP. Non-resident companies pay **no development levy**.\n\n**(b) Danube Tech AG**\n\n| Step | ₦ |\n|---|---:|\n| Profit margin result: 8% × ₦1,200,000,000 | 96,000,000 |\n| Attributed profit ₦50,000,000 is lower, so total profits (s.17(7)) | 96,000,000 |\n| Tax at 30% | 28,800,000 |\n| Minimum: 4% × ₦1,200,000,000 (s.17(8)) | 48,000,000 |\n| **Tax payable (higher)** | **48,000,000** |\n\n**(c) Ocean Line Ltd (s.18)**\n\n| Step | ₦ |\n|---|---:|\n| Global adjusted profit ratio: 7.5bn ÷ 50bn | 15% |\n| Global depreciation ratio: 2bn ÷ 50bn | 4% |\n| Assessable profit: 15% × ₦4,000,000,000 | 600,000,000 |\n| Less depreciation in place of capital allowances: 4% × ₦4,000,000,000 | (160,000,000) |\n| Total profits | 440,000,000 |\n| Tax at 30% | 132,000,000 |\n| Minimum: 2% × ₦4,000,000,000 (computed, assessed and paid monthly) | 80,000,000 |\n| **Tax payable (higher)** | **132,000,000** |",
+  "marking_points": [
+   "(a) PE/SEP, services and insurance limbs, with exceptions (4 marks)",
+   "(a) WHT as final tax; no levy (1 mark)",
+   "(b) Margin profit ₦96,000,000 (2 marks)",
+   "(b) 30% tax and 4% minimum compared; ₦48,000,000 (4 marks)",
+   "(c) Two ratios (2 marks)",
+   "(c) Total profits ₦440,000,000 (2 marks)",
+   "(c) Tax ₦132,000,000 vs 2% minimum (2.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM213-T006",
+  "topic": "7. Insurance Companies, Unit Trusts and Banks",
+  "question": "(a) Aso Insurance Plc, a general insurer, has the following for the year ended 31 December 2026: gross premium ₦1,200,000,000; other income ₦80,000,000; reinsurance ceded ₦200,000,000; reserve for unexpired risks ₦250,000,000; outstanding claims reserve ₦150,000,000; claims paid and other allowable expenses ₦450,000,000; unused part of last year's claims reserve ₦40,000,000. Compute its CIT and development levy (no capital allowances or losses). (7 marks)\n\n(b) Zuma Life Assurance Ltd has investment income ₦500,000,000; other income ₦60,000,000; management expenses and commission ₦180,000,000; gross premium ₦3,000,000,000; net profit ₦400,000,000; actuarial reserve top-up ₦70,000,000. Compute its CIT. (7 marks)\n\n(c) Explain how losses are treated by a company that carries on both life and non-life business. (3.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) General insurer**\n\n| | ₦ |\n|---|---:|\n| Gross premium | 1,200,000,000 |\n| Add other income | 80,000,000 |\n| Less reinsurance ceded | (200,000,000) |\n| Balance | 1,080,000,000 |\n| Less reserve for unexpired risks | (250,000,000) |\n| Less outstanding claims reserve | (150,000,000) |\n| Less claims paid and other allowable expenses | (450,000,000) |\n| Add unused part of last year's claims reserve | 40,000,000 |\n| **Profit** | **270,000,000** |\n| CIT at 30% | 81,000,000 |\n| Development levy at 4% | 10,800,000 |\n\n**(b) Life insurer**\n\n1. Base = 500,000,000 + 60,000,000 − 180,000,000 = **₦380,000,000**.\n2. Special reserve = greater of 1% × ₦3,000,000,000 = ₦30,000,000 and 10% × ₦400,000,000 = ₦40,000,000 → **₦40,000,000**.\n3. Taxable profit = 380,000,000 − 70,000,000 − 40,000,000 = **₦270,000,000**.\n4. CIT at 30% = **₦81,000,000**.\n\n**(c) Losses**\n\n- Life and non-life business must keep **separate books, returns and assessments**.\n- A loss in one class may be carried forward only against profits of the **same class** (s.61(8)); a non-life loss cannot reduce life profits, or the reverse.",
+  "marking_points": [
+   "(a) Profit ₦270,000,000 step by step (5 marks)",
+   "(a) CIT ₦81,000,000 and levy ₦10,800,000 (2 marks)",
+   "(b) Base ₦380,000,000 (2 marks)",
+   "(b) Special reserve: greater of the two, ₦40,000,000 (2.5 marks)",
+   "(b) Taxable profit ₦270,000,000 and CIT ₦81,000,000 (2.5 marks)",
+   "(c) Separate books and same-class loss rule (3.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM213-T007",
+  "topic": "8. Mergers, Acquisitions, Takeovers and Restructuring",
+  "question": "(a) Explain the tax effects of (i) a merger, (ii) a sale or transfer of a business that causes cessation and (iii) a sale of an asset without cessation, under NTA s.189. (6 marks)\n\n(b) Kappa Ltd merges into Sigma Ltd on 1 January 2028. Kappa owns a building bought in 2026 for ₦200,000,000 (10% a year) and motor vehicles bought in 2026 for ₦40,000,000 (25% a year); it has claimed two years' allowances on each. Kappa also has an unabsorbed loss of ₦25,000,000. Compute the residue of each asset and Sigma's annual allowances, and state what happens to the loss. (7 marks)\n\n(c) Omega Ltd sells a machine (residue ₦45,000,000; unutilised allowance ₦5,000,000) to Theta Ltd without ceasing business. Explain the position if the price is (i) ₦48,000,000 and (ii) ₦55,000,000. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Restructuring (s.189; s.190 as first gazetted)**\n\n1. **Merger:** the chargeable-gains rules **do not apply**; assets move at **residue** and allowances continue over their **remaining useful life**; **unutilised allowances, losses and WHT credits pass** to the surviving business.\n2. **Sale or transfer causing cessation:** the transferor is assessed under the **cessation rules**; gains are **chargeable**; the buyer claims allowances on the price paid; **losses, unutilised allowances and WHT credits do not pass**.\n3. **Sale of an asset without cessation:** where the price does **not exceed residue plus unutilised allowances**, no chargeable gain arises; allowances continue on the **residue** and the **unutilised allowance passes to the buyer**; the seller cannot claim it.\n- The relevant tax authority must be **notified before** the arrangement starts (s.189(4)).\n\n**(b) Kappa into Sigma**\n\n| Asset | Cost ₦ | Allowances claimed ₦ | Residue ₦ | Remaining life | Sigma's annual allowance ₦ |\n|---|---:|---:|---:|---|---:|\n| Building (10%, 10 years) | 200,000,000 | 2 × 20,000,000 = 40,000,000 | 160,000,000 | 8 years | 20,000,000 |\n| Motor vehicles (25%, 4 years) | 40,000,000 | 2 × 10,000,000 = 20,000,000 | 20,000,000 | 2 years | 10,000,000 |\n\n- No chargeable gain arises for Kappa, whatever the market value.\n- Kappa's ₦25,000,000 unabsorbed loss passes to Sigma (from the merged business).\n\n**(c) Omega to Theta (s.189(1)(c))**\n\n- Limit = residue + unutilised allowance = 45,000,000 + 5,000,000 = **₦50,000,000**.\n- (i) ₦48,000,000 is within the limit: no chargeable gain; Theta claims allowances on the ₦45,000,000 residue and uses the ₦5,000,000 unutilised allowance; Omega cannot.\n- (ii) ₦55,000,000 exceeds the limit: s.189(1)(c) does not apply; the ordinary sale rules apply (Omega has a chargeable gain of 55,000,000 − 45,000,000 = ₦10,000,000, and Theta claims allowances on its cost).",
+  "marking_points": [
+   "(a) Merger effects (2 marks)",
+   "(a) Cessation effects (2 marks)",
+   "(a) Asset sale without cessation, and notification (2 marks)",
+   "(b) Residues ₦160,000,000 and ₦20,000,000 (3 marks)",
+   "(b) Annual allowances ₦20,000,000 and ₦10,000,000 (2.5 marks)",
+   "(b) No gain; loss passes (1.5 marks)",
+   "(c) Limit ₦50,000,000 and both prices explained (4.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM213-T008",
+  "topic": "9. Pioneer Legislation, Economic Development Incentives and Agriculture",
+  "question": "(a) Explain the main features of the Economic Development Incentive under the NTA 2025 and how it differs from the old pioneer status. (6 marks)\n\n(b) Kaduna Agro-Allied Ltd is granted a priority certificate. Its eligible qualifying capital expenditure is ₦3,000,000,000. The application fee is 0.1% of the expenditure, capped at ₦5,000,000. Compute (i) the application fee; (ii) the annual tax credit; and (iii) the tax it pays in Year 1 (tax payable ₦200,000,000) and Year 2 (tax payable ₦120,000,000), and any credit carried forward. (7 marks)\n\n(c) Ogun Poultry Ltd, a new farming company, buys a tractor for ₦25,000,000. State the income tax position of its farming income and compute the annual capital allowance on the tractor. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Economic Development Incentive (EDI)**\n\n- Available to companies in the **priority sectors** in the **Tenth Schedule**, which meet the minimum capital expenditure for the sector before its sunset date.\n- The company applies to the **NIPC** with a non-refundable fee of **0.1% of qualifying capital expenditure, capped at ₦5,000,000**; the certificate is **approved by the President**.\n- **Credit (s.176, certified):** **5% a year** of eligible qualifying capital expenditure for **five years**; it offsets tax payable in the priority period except the **minimum-ETR top-up**; unused credit carries forward for **five years** after the period, then lapses.\n- **Period:** five years from production day, extendable **once** by five years if **100% of profits** are reinvested in the same product.\n- **Separate, audited records** for priority and non-priority business, or no credit.\n- **Pioneer status (old, IDITRA, repealed)** was a **tax holiday** (exemption) for 3 years, extendable to 5. The EDI is a **tax credit** linked to capital spending.\n\n**(b) Kaduna Agro-Allied Ltd**\n\n- (i) Fee = 0.1% × ₦3,000,000,000 = ₦3,000,000 (below the ₦5,000,000 cap): **₦3,000,000**.\n- (ii) Annual credit = 5% × ₦3,000,000,000 = **₦150,000,000** (₦750,000,000 over five years).\n- (iii) Year 1: tax payable ₦200,000,000 − credit ₦150,000,000 = **₦50,000,000** paid.\n- Year 2: tax payable ₦120,000,000 is fully covered; **₦0** paid; unused credit **₦30,000,000** carried forward (usable within five years after the priority period).\n\n**(c) Ogun Poultry Ltd**\n\n- A new agricultural business (primary production such as poultry) is **exempt on its farming income for five years** from commencement.\n- Capital allowance on the tractor (agricultural equipment, Class 2, 20%) = 20% × ₦25,000,000 = **₦5,000,000** a year for 5 years.",
+  "marking_points": [
+   "(a) Sectors, application and approval (2 marks)",
+   "(a) Credit, period, extension and records (2.5 marks)",
+   "(a) Contrast with pioneer status (1.5 marks)",
+   "(b)(i) Fee ₦3,000,000 (1.5 marks)",
+   "(b)(ii) Credit ₦150,000,000 a year (2 marks)",
+   "(b)(iii) Year 1 ₦50,000,000; Year 2 nil with ₦30,000,000 carried forward (3.5 marks)",
+   "(c) Five-year exemption (2 marks)",
+   "(c) Allowance ₦5,000,000 (2.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM213-T009",
+  "topic": "10. Capital Gains Tax (Companies)",
+  "question": "Surulere Holdings Ltd (not a small company) made these disposals in 2026:\n\n(i) Land bought for ₦80,000,000, sold for ₦210,000,000; agent and legal fees ₦6,000,000. No capital allowances. \n\n(ii) Plant bought for ₦50,000,000 on which allowances of ₦30,000,000 were given, sold for ₦28,000,000.\n\n(iii) Part of a plot that cost ₦90,000,000, sold for ₦50,000,000; the part kept is worth ₦100,000,000.\n\n(iv) Shares in Nigerian companies sold for ₦240,000,000 at a gain of ₦48,000,000; ₦180,000,000 of the proceeds was reinvested in Nigerian shares in the same year.\n\n(a) Compute the chargeable gain on each disposal. (10 marks)\n\n(b) The company's assessable profits (excluding gains) are ₦400,000,000 and capital allowances ₦60,000,000. Compute the CIT and the development levy. (5 marks)\n\n(c) Explain why the plant gain is called a clawback. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Chargeable gains**\n\n| Disposal | Working | Gain ₦ |\n|---|---|---:|\n| (i) Land | 210,000,000 − 6,000,000 − 80,000,000 | 124,000,000 |\n| (ii) Plant | Residue = 50,000,000 − 30,000,000 = 20,000,000; 28,000,000 − 20,000,000 | 8,000,000 |\n| (iii) Part disposal | Cost of part sold = 90,000,000 × 50 ÷ (50 + 100) = 30,000,000; 50,000,000 − 30,000,000 | 20,000,000 |\n| (iv) Shares | Not reinvested = 60,000,000 ÷ 240,000,000 = 25%; 25% × 48,000,000 | 12,000,000 |\n| **Total** | | **164,000,000** |\n\n- (iii) The remaining cost of ₦60,000,000 stays with the part kept.\n- (iv) The ₦150,000,000/₦10,000,000 exemption does not apply: proceeds are above ₦150,000,000.\n\n**(b) CIT and levy**\n\n| | ₦ |\n|---|---:|\n| Assessable profits | 400,000,000 |\n| Add chargeable gains | 164,000,000 |\n| **Total assessable profits** | **564,000,000** |\n| Less capital allowances | (60,000,000) |\n| **Total profits** | **504,000,000** |\n| CIT at 30% | 151,200,000 |\n| Development levy: 4% × ₦564,000,000 | 22,560,000 |\n\n**(c) Clawback**\n\n- The plant was written down for tax to a residue of ₦20,000,000 by allowances of ₦30,000,000. Selling for ₦28,000,000 shows the allowances were more than the asset's real fall in value.\n- The gain of ₦8,000,000 recovers (claws back) that excess allowance. Deducting the residue, not cost, stops the allowances being given twice.",
+  "marking_points": [
+   "(a)(i) ₦124,000,000 (2 marks)",
+   "(a)(ii) Residue and ₦8,000,000 (2.5 marks)",
+   "(a)(iii) Apportioned cost and ₦20,000,000 (3 marks)",
+   "(a)(iv) Proportion not reinvested and ₦12,000,000 (2.5 marks)",
+   "(b) Total profits ₦504,000,000 and CIT ₦151,200,000 (3 marks)",
+   "(b) Levy ₦22,560,000 including gains (2 marks)",
+   "(c) Clawback explained (2.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM213-T010",
+  "topic": "11. Determination, Assessment, Collection, Objections and Appeals",
+  "question": "(a) State the filing deadlines for a company's annual return, and determine the due date in each case: (i) a company with an accounting year ending 31 March 2026; (ii) a company incorporated on 1 August 2025 whose first accounts run to 31 December 2026. (5 marks)\n\n(b) A company files its return 5 months late. Compute the penalty under NTAA s.101. (2 marks)\n\n(c) An assessment of ₦30,000,000 is served on 15 April 2026. The company objects to ₦12,000,000 of it. State what it must pay and by when, and compute the penalty if it does not pay on time. (4 marks)\n\n(d) By when must the company object, and if the objection is received on 5 May 2026, by when must the authority reply? What happens if it does not reply? (3.5 marks)\n\n(e) Outline the appeal route if the objection is not resolved. (3 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Filing deadlines (NTAA)**\n\n- A company in business for **more than 18 months**: within **6 months after the end of its accounting year**.\n- A **newly incorporated** company: within **18 months of incorporation** or **6 months after the end of its first accounting period**, **whichever is earlier**.\n- (i) Year ended 31 March 2026: due by **30 September 2026**.\n- (ii) 18 months from incorporation (1 August 2025) ends on **31 January 2027**; 6 months after 31 December 2026 is 30 June 2027. The earlier date applies: **31 January 2027**.\n- A small company taxed at 0% must still file.\n\n**(b) Late filing penalty**\n\n- ₦100,000 for the first month + ₦50,000 for each further month: 100,000 + 4 × 50,000 = **₦300,000**.\n\n**(c) Payment**\n\n- Collection of the disputed ₦12,000,000 is held in abeyance, but the **undisputed ₦18,000,000** must be paid **within 30 days of service**, by **15 May 2026**.\n- If not paid: penalty of 10% × ₦18,000,000 = **₦1,800,000**, plus interest.\n\n**(d) Objection**\n\n- Objection due within **30 days** of service: by **15 May 2026**, stating the grounds (NTAA s.41(2)).\n- Received 5 May 2026: the authority must reply within **90 days**, by **3 August 2026**.\n- If it does not reply, the **objection is upheld** (s.41(6)).\n\n**(e) Appeal route**\n\n- First appeal to the **Tax Appeal Tribunal** (now under the Joint Revenue Board Act 2025).\n- Further appeal to the **Federal High Court** on points of law.\n- The objection itself goes to the tax authority, not to the Tribunal.",
+  "marking_points": [
+   "(a) Two filing rules (2 marks)",
+   "(a)(i) 30 September 2026 (1 mark)",
+   "(a)(ii) 31 January 2027 with reason (2 marks)",
+   "(b) ₦300,000 (2 marks)",
+   "(c) ₦18,000,000 by 15 May 2026 (2 marks)",
+   "(c) Penalty ₦1,800,000 plus interest (2 marks)",
+   "(d) 15 May 2026; 3 August 2026; objection upheld (3.5 marks)",
+   "(e) TAT then Federal High Court (3 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM213-T011",
+  "topic": "12. Companies Income Tax vs Petroleum Taxation, and Tax in Company Accounts",
+  "question": "Kwara Mills Plc's current tax for 2026 is ₦52,000,000, of which ₦20,000,000 was paid in instalments during the year. Last year's tax provision was ₦20,000,000, but ₦18,500,000 was finally paid. Its plant has a carrying amount of ₦120,000,000 and a tax base (residue) of ₦90,000,000; the opening deferred tax liability was ₦6,500,000. The tax rate is 30%.\n\n(a) Compute the closing deferred tax liability and the movement for the year. (4 marks)\n\n(b) Compute the tax expense for the year and the current tax payable in the statement of financial position. (8 marks)\n\n(c) Explain why the tax expense in profit or loss differs from the tax paid. (5.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Deferred tax**\n\n- Taxable temporary difference = 120,000,000 − 90,000,000 = ₦30,000,000.\n- Closing deferred tax liability = 30% × ₦30,000,000 = **₦9,000,000**.\n- Increase = 9,000,000 − 6,500,000 = **₦2,500,000** (charged to profit or loss).\n\n**(b) Tax expense and liability**\n\n| | ₦ |\n|---|---:|\n| Current tax for 2026 | 52,000,000 |\n| Less over-provision for 2025 (20,000,000 − 18,500,000) | (1,500,000) |\n| Add increase in deferred tax | 2,500,000 |\n| **Tax expense** | **53,000,000** |\n\n| Statement of financial position | ₦ |\n|---|---:|\n| Current tax payable: 52,000,000 − 20,000,000 instalments | 32,000,000 |\n| Deferred tax liability (non-current) | 9,000,000 |\n\n**(c) Why expense ≠ tax paid**\n\n- The expense is based on the **accounting period's** results; payments are made later and in instalments.\n- It includes **prior-year adjustments** (under- or over-provisions) when the final tax differs from the estimate.\n- It includes **deferred tax**, which arises because **capital allowances** and **depreciation** (and other items) are recognised at different times for tax and accounts. Here allowances have run ahead of depreciation, so a liability of ₦9,000,000 is carried.\n- So the tax expense is **not** the same as the tax paid in the year.",
+  "marking_points": [
+   "(a) Temporary difference and closing DTL ₦9,000,000 (2.5 marks)",
+   "(a) Movement ₦2,500,000 (1.5 marks)",
+   "(b) Over-provision ₦1,500,000 deducted (2.5 marks)",
+   "(b) Tax expense ₦53,000,000 (3 marks)",
+   "(b) Current tax payable ₦32,000,000 and DTL shown (2.5 marks)",
+   "(c) Three reasons explained (5.5 marks)"
+  ]
+ }
+]

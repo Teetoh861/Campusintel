@@ -1,0 +1,717 @@
+[
+ {
+  "id": "LAG-FIN343-169",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "X: 1, 3, 4, 6, 8, 9 and Y: 2, 5, 4, 8, 9, 12. Given Σxy = 54.3, Σx² = 46.8 and Σy² = 67.3 (deviations from the means), Pearson's correlation coefficient is:",
+  "options": {
+   "A": "0.968",
+   "B": "1.160",
+   "C": "0.936",
+   "D": "0.807"
+  },
+  "answer": "A",
+  "explanation": "r = 0.968: a very high positive correlation.\nFormula: r = Σxy ÷ √(Σx² × Σy²)\nStep 1: √(46.8 × 67.3) = 56.156.\nStep 2: r = 54.3 ÷ 56.156 = 0.968.\nWatch out: Σxy ÷ Σx² is the regression slope, not r; and r² is the coefficient of determination."
+ },
+ {
+  "id": "LAG-FIN343-170",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "Eight analysts rank eight shares. The sum of the squared differences between the two sets of ranks is ΣD² = 10. Spearman's rank correlation coefficient is:",
+  "options": {
+   "A": "0.062",
+   "B": "0.881",
+   "C": "0.980",
+   "D": "0.119"
+  },
+  "answer": "B",
+  "explanation": "R = 0.881: strong agreement between the two rankings.\nFormula: R = 1 − 6ΣD² ÷ [n(n² − 1)]\nStep 1: n(n² − 1) = 8 × 63 = 504.\nStep 2: 6ΣD² = 60; 60 ÷ 504 = 0.119.\nStep 3: R = 1 − 0.119 = 0.881.\nWatch out: Remember to multiply ΣD² by 6 and to subtract the fraction from 1."
+ },
+ {
+  "id": "LAG-FIN343-171",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "For 10 pairs of ranked observations, ΣD² = 165. Spearman's rank correlation is:",
+  "options": {
+   "A": "-0.000",
+   "B": "0.833",
+   "C": "0.000",
+   "D": "-8.900"
+  },
+  "answer": "C",
+  "explanation": "R = 0.000: zero rank correlation.\nFormula: R = 1 − 6ΣD² ÷ [n(n² − 1)]\nStep 1: n(n² − 1) = 10 × 99 = 990.\nStep 2: 6 × 165 = 990.\nStep 3: R = 1 − 990 ÷ 990 = 0.\nWatch out: R = 0 means no rank correlation; it does not mean the variables are unrelated in every other way."
+ },
+ {
+  "id": "LAG-FIN343-172",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "X: 2, 4, 6, 8, 10; Y: 3, 7, 5, 10, 9 (n = 5, ΣX = 30, ΣY = 34, ΣX² = 220, ΣY² = 264, ΣXY = 234). Pearson's r is:",
+  "options": {
+   "A": "0.686",
+   "B": "0.750",
+   "C": "-0.828",
+   "D": "0.828"
+  },
+  "answer": "D",
+  "explanation": "r = 0.828: a high positive correlation.\nFormula: r = [nΣXY − ΣXΣY] ÷ √{[nΣX² − (ΣX)²][nΣY² − (ΣY)²]}\nStep 1: Numerator = 5 × 234 − 30 × 34 = 150.\nStep 2: nΣX² − (ΣX)² = 1,100 − 900 = 200; nΣY² − (ΣY)² = 1,320 − 1,156 = 164.\nStep 3: r = 150 ÷ √(200 × 164) = 150 ÷ 181.108 = 0.828.\nWatch out: Do not stop at the numerator ÷ 200: that is the slope of Y on X."
+ },
+ {
+  "id": "LAG-FIN343-173",
+  "topic": "3. The Nature of Regression Analysis and Correlation",
+  "question": "In a two-variable regression, the correlation coefficient between X and Y is 0.8. The proportion of the variation in Y explained by X is:",
+  "options": {
+   "A": "64%",
+   "B": "80%",
+   "C": "89%",
+   "D": "36%"
+  },
+  "answer": "A",
+  "explanation": "64%: in a two-variable model R² = r² = 0.8² = 0.64.\nFormula: R² = r²\nStep 1: 0.8² = 0.64 = 64%.\nWatch out: 36% (1 − r²) is the unexplained part; √0.8 = 0.89 is not meaningful here."
+ },
+ {
+  "id": "LAG-FIN343-174",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "X: 1, 2, 3, 4, 5; Y: 3, 5, 4, 7, 8 (ΣX = 15, ΣY = 27, ΣX² = 55, ΣXY = 93). The OLS slope b is:",
+  "options": {
+   "A": "0.83",
+   "B": "1.20",
+   "C": "1.80",
+   "D": "1.69"
+  },
+  "answer": "B",
+  "explanation": "b = 1.20.\nFormula: b = [nΣXY − ΣXΣY] ÷ [nΣX² − (ΣX)²]\nStep 1: 5 × 93 − 15 × 27 = 465 − 405 = 60.\nStep 2: 5 × 55 − 15² = 275 − 225 = 50.\nStep 3: b = 60 ÷ 50 = 1.20.\nWatch out: ΣXY ÷ ΣX² is not the OLS slope unless the line passes through the origin."
+ },
+ {
+  "id": "LAG-FIN343-175",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "Using the same data (X: 1, 2, 3, 4, 5; Y: 3, 5, 4, 7, 8) with b = 1.2, the intercept a is:",
+  "options": {
+   "A": "5.40",
+   "B": "9.00",
+   "C": "1.80",
+   "D": "3.60"
+  },
+  "answer": "C",
+  "explanation": "a = 1.80.\nFormula: a = Ȳ − bX̄\nStep 1: Ȳ = 27 ÷ 5 = 5.4; X̄ = 15 ÷ 5 = 3.\nStep 2: a = 5.4 − 1.2 × 3 = 5.4 − 3.6 = 1.8.\nWatch out: Subtract bX̄ from Ȳ; do not add it."
+ },
+ {
+  "id": "LAG-FIN343-176",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "With the fitted line Ŷ = 1.8 + 1.2X, the predicted value of Y when X = 6 is:",
+  "options": {
+   "A": "12.0",
+   "B": "7.2",
+   "C": "3.0",
+   "D": "9.0"
+  },
+  "answer": "D",
+  "explanation": "Ŷ = 9.0.\nFormula: Ŷ = a + bX\nStep 1: Ŷ = 1.8 + 1.2 × 6 = 1.8 + 7.2 = 9.0.\nWatch out: Multiply the slope (not the intercept) by X."
+ },
+ {
+  "id": "LAG-FIN343-177",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "For the same data, TSS = Σy² = 17.2 and ESS = bΣxy = 1.2 × 12 = 14.4. The coefficient of determination R² is:",
+  "options": {
+   "A": "0.837",
+   "B": "0.163",
+   "C": "0.915",
+   "D": "1.200"
+  },
+  "answer": "A",
+  "explanation": "R² = 0.837: X explains about 84% of the variation in Y.\nFormula: R² = ESS ÷ TSS\nStep 1: R² = 14.4 ÷ 17.2 = 0.837.\nWatch out: 1 − R² is the unexplained share; √R² is |r|."
+ },
+ {
+  "id": "LAG-FIN343-178",
+  "topic": "4. Two-Variable Regression Analysis: Ordinary Least Squares",
+  "question": "For the same data, RSS = 2.8, n = 5 and Σx² = 10. The standard error of the slope, SE(b), is:",
+  "options": {
+   "A": "0.237",
+   "B": "0.306",
+   "C": "0.093",
+   "D": "0.966"
+  },
+  "answer": "B",
+  "explanation": "SE(b) = 0.306.\nFormula: s² = RSS ÷ (n − 2); SE(b) = √(s² ÷ Σx²)\nStep 1: s² = 2.8 ÷ 3 = 0.933.\nStep 2: SE(b) = √(0.933 ÷ 10) = 0.306.\nWatch out: Divide RSS by n − 2 (not n), and take the square root at the end."
+ },
+ {
+  "id": "LAG-FIN343-179",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "A regression on n = 18 observations gives b = 0.42 and SE(b) = 0.15. The t-statistic for H₀: β = 0 is:",
+  "options": {
+   "A": "0.36",
+   "B": "0.063",
+   "C": "2.80",
+   "D": "-3.87"
+  },
+  "answer": "C",
+  "explanation": "t = 2.80.\nFormula: t = (b − β₀) ÷ SE(b)\nStep 1: t = 0.42 ÷ 0.15 = 2.80.\nWatch out: Divide the coefficient by its standard error, not the other way round."
+ },
+ {
+  "id": "LAG-FIN343-180",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "For a two-variable regression with n = 18, the degrees of freedom for the t-test on the slope are:",
+  "options": {
+   "A": "18",
+   "B": "17",
+   "C": "15",
+   "D": "16"
+  },
+  "answer": "D",
+  "explanation": "df = 16.\nFormula: df = n − k (k = 2 parameters)\nStep 1: df = 18 − 2 = 16.\nWatch out: Two parameters (a and b) are estimated, so subtract 2."
+ },
+ {
+  "id": "LAG-FIN343-181",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "With t = 2.80 and df = 16, the 5% two-tail critical value is 2.120. The correct decision is:",
+  "options": {
+   "A": "Reject H₀: the slope is significant at 5%",
+   "B": "Do not reject H₀: the slope is not significant",
+   "C": "Reject H₀ only at 10%, not at 5%",
+   "D": "The test is inconclusive"
+  },
+  "answer": "A",
+  "explanation": "Reject H₀: the slope is significant at 5%.\nFormula: Reject H₀ if |t| > t critical\nStep 1: |2.80| > 2.120, so the calculated t falls in the rejection region.\nWatch out: Compare the absolute value of t with the critical value."
+ },
+ {
+  "id": "LAG-FIN343-182",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "For b = 0.42, SE(b) = 0.15 and t(0.025, 16) = 2.120, the 95% confidence interval for β is:",
+  "options": {
+   "A": "0.126 to 0.714",
+   "B": "0.102 to 0.738",
+   "C": "0.270 to 0.570",
+   "D": "0.261 to 0.579"
+  },
+  "answer": "B",
+  "explanation": "0.102 to 0.738: zero lies outside, so β is significant.\nFormula: b ± t(α/2, n − k) × SE(b)\nStep 1: 2.120 × 0.15 = 0.318.\nStep 2: 0.42 ± 0.318 = 0.102 to 0.738.\nWatch out: With small samples use the t value, not z = 1.96."
+ },
+ {
+  "id": "LAG-FIN343-183",
+  "topic": "6. Hypothesis Testing and Interval Estimation",
+  "question": "A CAPM regression gives β̂ = 1.25 with SE = 0.10. The t-statistic for H₀: β = 1 is:",
+  "options": {
+   "A": "12.5",
+   "B": "0.25",
+   "C": "2.5",
+   "D": "22.5"
+  },
+  "answer": "C",
+  "explanation": "t = 2.5.\nFormula: t = (b − β₀) ÷ SE(b)\nStep 1: t = (1.25 − 1) ÷ 0.10 = 0.25 ÷ 0.10 = 2.5.\nWatch out: When the null value is not zero, subtract it first: 1.25 ÷ 0.10 = 12.5 tests β = 0 instead."
+ },
+ {
+  "id": "LAG-FIN343-184",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "A regression with two explanatory variables (k = 3 parameters) on n = 25 observations has R² = 0.75. The adjusted R² is:",
+  "options": {
+   "A": "0.7708",
+   "B": "0.7391",
+   "C": "0.8182",
+   "D": "0.7273"
+  },
+  "answer": "D",
+  "explanation": "R̄² = 0.7273.\nFormula: R̄² = 1 − (1 − R²)(n − 1) ÷ (n − k)\nStep 1: (n − 1) ÷ (n − k) = 24 ÷ 22 = 1.0909.\nStep 2: 0.25 × 1.0909 = 0.2727.\nStep 3: R̄² = 1 − 0.2727 = 0.7273.\nWatch out: Adjusted R² is always below R² once there is an explanatory variable."
+ },
+ {
+  "id": "LAG-FIN343-185",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "For the same regression (R² = 0.75, n = 25, k = 3), the F-statistic for overall significance is:",
+  "options": {
+   "A": "33.0",
+   "B": "3.0",
+   "C": "21.00",
+   "D": "36.0"
+  },
+  "answer": "A",
+  "explanation": "F = 33.0.\nFormula: F = [R² ÷ (k − 1)] ÷ [(1 − R²) ÷ (n − k)]\nStep 1: R² ÷ (k − 1) = 0.75 ÷ 2 = 0.375.\nStep 2: (1 − R²) ÷ (n − k) = 0.25 ÷ 22 = 0.01136.\nStep 3: F = 0.375 ÷ 0.01136 = 33.0.\nWatch out: The degrees of freedom are (k − 1, n − k) = (2, 22)."
+ },
+ {
+  "id": "LAG-FIN343-186",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "In a regression with k = 4 parameters (including the intercept) on n = 30 observations, the degrees of freedom of the F-test of overall significance are:",
+  "options": {
+   "A": "(4, 30)",
+   "B": "(3, 26)",
+   "C": "(4, 26)",
+   "D": "(3, 29)"
+  },
+  "answer": "B",
+  "explanation": "(3, 26).\nFormula: df = (k − 1, n − k)\nStep 1: k − 1 = 3; n − k = 30 − 4 = 26.\nWatch out: k counts the intercept, so the numerator df is k − 1."
+ },
+ {
+  "id": "LAG-FIN343-187",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "Given (in deviations) Σx₁² = 40, Σx₂² = 25, Σx₁x₂ = 10, Σx₁y = 80 and Σx₂y = 30, the coefficient b₁ is:",
+  "options": {
+   "A": "2.000",
+   "B": "0.444",
+   "C": "1.889",
+   "D": "2.556"
+  },
+  "answer": "C",
+  "explanation": "b₁ = 1.889.\nFormula: b₁ = (Σx₁yΣx₂² − Σx₂yΣx₁x₂) ÷ [Σx₁²Σx₂² − (Σx₁x₂)²]\nStep 1: Denominator = 40 × 25 − 10² = 1,000 − 100 = 900.\nStep 2: Numerator = 80 × 25 − 30 × 10 = 2,000 − 300 = 1,700.\nStep 3: b₁ = 1,700 ÷ 900 = 1.889.\nWatch out: 80 ÷ 40 = 2 would be the simple regression slope, which ignores X₂."
+ },
+ {
+  "id": "LAG-FIN343-188",
+  "topic": "7. Multiple Regression Analysis",
+  "question": "Using the same sums (Σx₁² = 40, Σx₂² = 25, Σx₁x₂ = 10, Σx₁y = 80, Σx₂y = 30), the coefficient b₂ is:",
+  "options": {
+   "A": "1.200",
+   "B": "1.889",
+   "C": "2.222",
+   "D": "0.444"
+  },
+  "answer": "D",
+  "explanation": "b₂ = 0.444.\nFormula: b₂ = (Σx₂yΣx₁² − Σx₁yΣx₁x₂) ÷ [Σx₁²Σx₂² − (Σx₁x₂)²]\nStep 1: Numerator = 30 × 40 − 80 × 10 = 1,200 − 800 = 400.\nStep 2: b₂ = 400 ÷ 900 = 0.444.\nWatch out: The numerator subtracts Σx₁y × Σx₁x₂, not Σx₂y × Σx₁x₂."
+ },
+ {
+  "id": "LAG-FIN343-189",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "Residuals for 8 periods are 0.5, 0.9, 0.4, −0.3, −0.8, −0.2, 0.6, 1.0, so Σeₜ² = 3.35 and Σ(eₜ − eₜ₋₁)² = 2.31. The Durbin-Watson statistic is:",
+  "options": {
+   "A": "0.69",
+   "B": "1.45",
+   "C": "0.62",
+   "D": "3.31"
+  },
+  "answer": "A",
+  "explanation": "d = 0.69.\nFormula: d = Σ(eₜ − eₜ₋₁)² ÷ Σeₜ²\nStep 1: d = 2.31 ÷ 3.35 = 0.69.\nWatch out: The squared differences go on top; the squared residuals go below."
+ },
+ {
+  "id": "LAG-FIN343-190",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "A regression gives d = 0.69, with dL = 0.76 and dU = 1.33. The conclusion is:",
+  "options": {
+   "A": "No autocorrelation",
+   "B": "Positive autocorrelation",
+   "C": "Negative autocorrelation",
+   "D": "The test is inconclusive"
+  },
+  "answer": "B",
+  "explanation": "Positive autocorrelation.\nFormula: d < dL → positive autocorrelation\nStep 1: 0.69 < dL = 0.76.\nWatch out: Values near 0 point to positive autocorrelation; near 4, negative; near 2, none."
+ },
+ {
+  "id": "LAG-FIN343-191",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "The estimated first-order autocorrelation of the residuals is ρ̂ = 0.35. The approximate Durbin-Watson statistic is:",
+  "options": {
+   "A": "0.70",
+   "B": "2.70",
+   "C": "1.30",
+   "D": "0.65"
+  },
+  "answer": "C",
+  "explanation": "d ≈ 1.30.\nFormula: d ≈ 2(1 − ρ̂)\nStep 1: d ≈ 2 × (1 − 0.35) = 2 × 0.65 = 1.30.\nWatch out: ρ̂ = 0 gives d = 2 (no autocorrelation); ρ̂ = 1 gives d = 0."
+ },
+ {
+  "id": "LAG-FIN343-192",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "A Durbin-Watson test gives d = 2.10, with dL = 1.10 and dU = 1.54 (so 4 − dU = 2.46). The conclusion is:",
+  "options": {
+   "A": "Positive autocorrelation",
+   "B": "Negative autocorrelation",
+   "C": "The test is inconclusive",
+   "D": "No autocorrelation"
+  },
+  "answer": "D",
+  "explanation": "No autocorrelation.\nFormula: dU < d < 4 − dU → no autocorrelation\nStep 1: 1.54 < 2.10 < 2.46.\nWatch out: Only values between dL and dU (or between 4 − dU and 4 − dL) are inconclusive."
+ },
+ {
+  "id": "LAG-FIN343-193",
+  "topic": "8. Violations of the CLRM Assumptions",
+  "question": "Regressing X₁ on the other explanatory variables gives R²₁ = 0.92. The variance inflation factor of X₁ and the verdict are:",
+  "options": {
+   "A": "VIF = 12.5: serious multicollinearity",
+   "B": "VIF = 1.09: no problem",
+   "C": "VIF = 0.08: no problem",
+   "D": "VIF = 11.5: no problem"
+  },
+  "answer": "A",
+  "explanation": "VIF = 12.5: serious multicollinearity.\nFormula: VIF = 1 ÷ (1 − R²ⱼ); VIF > 10 is serious\nStep 1: 1 − 0.92 = 0.08.\nStep 2: VIF = 1 ÷ 0.08 = 12.5 > 10.\nWatch out: Use 1 − R²ⱼ in the denominator, not R²ⱼ."
+ },
+ {
+  "id": "LAG-FIN343-194",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "Profits (₦m) for 5 years are 30, 34, 37, 41, 48. Using t = 1 to 5 (Σt = 15, ΣY = 190, Σt² = 55, ΣtY = 614), the slope of the linear trend is:",
+  "options": {
+   "A": "11.16",
+   "B": "4.3",
+   "C": "12.67",
+   "D": "25.1"
+  },
+  "answer": "B",
+  "explanation": "b = 4.3.\nFormula: b = [nΣtY − ΣtΣY] ÷ [nΣt² − (Σt)²]\nStep 1: 5 × 614 − 15 × 190 = 3,070 − 2,850 = 220.\nStep 2: 5 × 55 − 15² = 275 − 225 = 50.\nStep 3: b = 220 ÷ 50 = 4.4.\nWatch out: ΣtY ÷ Σt² is the shortcut only when time is coded so that Σt = 0."
+ },
+ {
+  "id": "LAG-FIN343-195",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "For the same data (Ȳ = 38, t̄ = 3, b = 4.4), the trend intercept a is:",
+  "options": {
+   "A": "51.2",
+   "B": "38.0",
+   "C": "25.1",
+   "D": "33.6"
+  },
+  "answer": "C",
+  "explanation": "a = 25.1.\nFormula: a = Ȳ − b t̄\nStep 1: a = 38 − 4.4 × 3 = 38 − 13.2 = 24.8.\nWatch out: With t = 1 to 5, a is not Ȳ; a = Ȳ only when time is coded with Σt = 0."
+ },
+ {
+  "id": "LAG-FIN343-196",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "With the trend Ŷ = 24.8 + 4.4t (t = 1 for the first year), the forecast for the sixth year is:",
+  "options": {
+   "A": "46.6",
+   "B": "153.2",
+   "C": "26.4",
+   "D": "50.9"
+  },
+  "answer": "D",
+  "explanation": "Ŷ = ₦50.9m.\nFormula: Ŷ = a + bt\nStep 1: Year 6 is t = 6: Ŷ = 24.8 + 4.4 × 6 = 24.8 + 26.4 = 51.2.\nWatch out: t = 5 gives the fitted value for the last observed year, not the forecast."
+ },
+ {
+  "id": "LAG-FIN343-197",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "Using coded time t = −2, −1, 0, 1, 2 for five years, ΣtY = 44, Σt² = 10 and ΣY = 190. The coded trend line is:",
+  "options": {
+   "A": "Ŷ = 38 + 4.4t",
+   "B": "Ŷ = 24.8 + 4.4t",
+   "C": "Ŷ = 38 + 44t",
+   "D": "Ŷ = 190 + 4.4t"
+  },
+  "answer": "A",
+  "explanation": "Ŷ = 38 + 4.4t.\nFormula: With Σt = 0: b = ΣtY ÷ Σt²; a = Ȳ\nStep 1: b = 44 ÷ 10 = 4.4.\nStep 2: a = Ȳ = 190 ÷ 5 = 38.\nWatch out: With coded time, t = 0 is the middle year, so the intercept is the mean."
+ },
+ {
+  "id": "LAG-FIN343-198",
+  "topic": "9. Nature of Time Series Data and Time Series Regression",
+  "question": "An AR(1) model is Yₜ = 1.2 + 0.6Yₜ₋₁ + εₜ. Its long-run mean is:",
+  "options": {
+   "A": "0.75",
+   "B": "3.0",
+   "C": "0.72",
+   "D": "2.0"
+  },
+  "answer": "B",
+  "explanation": "μ = 3.0.\nFormula: μ = c ÷ (1 − φ₁), stationary since ∣φ₁∣ < 1\nStep 1: μ = 1.2 ÷ (1 − 0.6) = 1.2 ÷ 0.4 = 3.0.\nWatch out: Divide by (1 − φ₁), not (1 + φ₁)."
+ },
+ {
+  "id": "LAG-FIN343-199",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "An ADF test on the share price index gives τ = −2.10; the 5% critical value is −2.89. The conclusion is:",
+  "options": {
+   "A": "Reject H₀: the series is stationary",
+   "B": "The series is I(0)",
+   "C": "Do not reject H₀: the series has a unit root (non-stationary)",
+   "D": "Reject H₀: the series is cointegrated"
+  },
+  "answer": "C",
+  "explanation": "Do not reject H₀: the series has a unit root.\nFormula: Reject H₀ (unit root) only if τ is more negative than the critical value\nStep 1: −2.10 is not more negative than −2.89.\nWatch out: Compare signed values: −2.10 lies to the right of −2.89."
+ },
+ {
+  "id": "LAG-FIN343-200",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "A series is non-stationary in levels and in first differences, but stationary in second differences. Its order of integration is:",
+  "options": {
+   "A": "I(0)",
+   "B": "I(1)",
+   "C": "I(3)",
+   "D": "I(2)"
+  },
+  "answer": "D",
+  "explanation": "I(2).\nFormula: Y ~ I(d) if it must be differenced d times to become stationary\nStep 1: Two rounds of differencing were needed, so d = 2.\nWatch out: I(0) means stationary in levels."
+ },
+ {
+  "id": "LAG-FIN343-201",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "A random walk without drift starts at Y₀ and its shocks have variance σ² = 9. The variance of Yₜ at t = 16 is:",
+  "options": {
+   "A": "144",
+   "B": "9",
+   "C": "3",
+   "D": "48"
+  },
+  "answer": "A",
+  "explanation": "Var(Yₜ) = 144.\nFormula: Var(Yₜ) = tσ² for a driftless random walk\nStep 1: Var(Y₁₆) = 16 × 9 = 144.\nWatch out: The variance grows with t: this is why a random walk is non-stationary."
+ },
+ {
+  "id": "LAG-FIN343-202",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "In Yₜ = ρYₜ₋₁ + uₜ, the estimate is ρ̂ = 0.94. In the Dickey-Fuller form ΔYₜ = δYₜ₋₁ + uₜ, the estimate of δ is:",
+  "options": {
+   "A": "0.94",
+   "B": "-0.06",
+   "C": "1.94",
+   "D": "0.06"
+  },
+  "answer": "B",
+  "explanation": "δ̂ = -0.06.\nFormula: δ = ρ − 1\nStep 1: δ̂ = 0.94 − 1 = −0.06.\nWatch out: δ = 0 corresponds to ρ = 1 (a unit root); δ is negative when ρ < 1."
+ },
+ {
+  "id": "LAG-FIN343-203",
+  "topic": "10. Stationarity and Unit Root Tests (ADF and Phillips-Perron)",
+  "question": "An ADF test gives τ = −1.40 in levels and τ = −6.20 in first differences; the 5% critical value is −2.86 in both cases. The series is:",
+  "options": {
+   "A": "I(0)",
+   "B": "I(2)",
+   "C": "I(1)",
+   "D": "Stationary in levels"
+  },
+  "answer": "C",
+  "explanation": "I(1).\nFormula: Reject H₀ (unit root) if τ is more negative than the critical value\nStep 1: Levels: −1.40 > −2.86 → unit root.\nStep 2: First differences: −6.20 < −2.86 → stationary.\nWatch out: Stationary after one differencing means I(1), not I(0)."
+ },
+ {
+  "id": "LAG-FIN343-204",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "The long-run relationship is Ŷ = 5 + 0.9X. Last period Y = 60 and X = 55. The error correction term ûₜ₋₁ is:",
+  "options": {
+   "A": "-5.5",
+   "B": "54.5",
+   "C": "5.0",
+   "D": "5.5"
+  },
+  "answer": "D",
+  "explanation": "ûₜ₋₁ = 5.5.\nFormula: ûₜ₋₁ = Yₜ₋₁ − (β₀ + β₁Xₜ₋₁)\nStep 1: Equilibrium Y = 5 + 0.9 × 55 = 54.5.\nStep 2: û = 60 − 54.5 = 5.5 (Y is above equilibrium).\nWatch out: Actual minus equilibrium, not the other way round."
+ },
+ {
+  "id": "LAG-FIN343-205",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "An ECM is ΔYₜ = 0.2 + 0.6ΔXₜ − 0.3ûₜ₋₁. If ΔXₜ = 3 and ûₜ₋₁ = 5.5, ΔYₜ is:",
+  "options": {
+   "A": "0.35",
+   "B": "3.65",
+   "C": "2.00",
+   "D": "0.15"
+  },
+  "answer": "A",
+  "explanation": "ΔYₜ = 0.35.\nFormula: ΔYₜ = α₀ + α₁ΔXₜ + α₂ûₜ₋₁\nStep 1: 0.2 + 0.6 × 3 = 2.0.\nStep 2: −0.3 × 5.5 = −1.65.\nStep 3: ΔYₜ = 2.0 − 1.65 = 0.35.\nWatch out: Keep the negative sign on α₂: it pulls Y back towards equilibrium."
+ },
+ {
+  "id": "LAG-FIN343-206",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "In an ECM the coefficient on the lagged residual is α₂ = −0.25. The correct interpretation is:",
+  "options": {
+   "A": "The long-run slope is −0.25",
+   "B": "25% of last period's disequilibrium is corrected each period",
+   "C": "75% of the disequilibrium is corrected each period",
+   "D": "The variables are not cointegrated"
+  },
+  "answer": "B",
+  "explanation": "25% of last period's disequilibrium is corrected each period.\nFormula: Speed of adjustment = ∣α₂∣ × 100%\nStep 1: ∣−0.25∣ × 100% = 25%.\nWatch out: α₂ is a short-run adjustment speed, not the long-run slope."
+ },
+ {
+  "id": "LAG-FIN343-207",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "A Johansen trace test on four variables gives: r₀ = 0, trace 62.1 (5% c.v. 47.9); r₀ = 1, trace 35.4 (c.v. 29.8); r₀ = 2, trace 11.2 (c.v. 15.5). The number of cointegrating relationships is:",
+  "options": {
+   "A": "1",
+   "B": "3",
+   "C": "2",
+   "D": "0"
+  },
+  "answer": "C",
+  "explanation": "Two cointegrating relationships.\nFormula: Reject H₀: r ≤ r₀ while trace > c.v.; stop at the first non-rejection\nStep 1: r₀ = 0: 62.1 > 47.9 → reject.\nStep 2: r₀ = 1: 35.4 > 29.8 → reject.\nStep 3: r₀ = 2: 11.2 < 15.5 → do not reject, so r = 2.\nWatch out: The answer is the first r₀ that is not rejected."
+ },
+ {
+  "id": "LAG-FIN343-208",
+  "topic": "11. Cointegration and the Error Correction Model",
+  "question": "In the Engle-Granger second step, the unit root test on the residuals gives τ = −4.20; the critical value is −3.34. The conclusion is:",
+  "options": {
+   "A": "The residuals have a unit root, so there is no cointegration",
+   "B": "Y and X are both I(0)",
+   "C": "The regression is spurious",
+   "D": "The residuals are stationary, so Y and X are cointegrated"
+  },
+  "answer": "D",
+  "explanation": "The residuals are stationary, so Y and X are cointegrated.\nFormula: Reject H₀ (unit root in û) if τ is more negative than the critical value\nStep 1: −4.20 < −3.34 → reject the unit root in the residuals.\nWatch out: Stationary residuals from a regression of I(1) variables mean cointegration, not spurious regression."
+ },
+ {
+  "id": "LAG-FIN343-209",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "Mₜ = 2 + 0.3Lₜ + 0.6Pₜ + μₜ and Pₜ = 1 + 0.25Mₜ + 0.4Mₜ₋₁ + eₜ. The total effect of L on M is:",
+  "options": {
+   "A": "0.3529",
+   "B": "0.3000",
+   "C": "0.3450",
+   "D": "0.7500"
+  },
+  "answer": "A",
+  "explanation": "Total effect = 0.3529.\nFormula: Total = direct ÷ (1 − feedback product)\nStep 1: Feedback product = 0.6 × 0.25 = 0.15.\nStep 2: Total = 0.3 ÷ 0.85 = 0.3529.\nWatch out: 0.3 is only the direct effect; the loop M → P → M adds to it."
+ },
+ {
+  "id": "LAG-FIN343-210",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "In the same model, the indirect effect of L on M (total effect 0.3529, direct effect 0.3) is:",
+  "options": {
+   "A": "0.3529",
+   "B": "0.0529",
+   "C": "0.3000",
+   "D": "0.6529"
+  },
+  "answer": "B",
+  "explanation": "Indirect effect = 0.0529.\nFormula: Indirect = total − direct\nStep 1: 0.3529 − 0.3000 = 0.0529.\nWatch out: The indirect effect comes through the feedback loop, not from L directly."
+ },
+ {
+  "id": "LAG-FIN343-211",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "For the same model, substituting the P equation into the M equation gives the reduced form Mₜ = π₀ + π₁Lₜ + π₂Mₜ₋₁. The value of π₂ is:",
+  "options": {
+   "A": "0.4000",
+   "B": "0.2400",
+   "C": "0.2824",
+   "D": "0.4706"
+  },
+  "answer": "C",
+  "explanation": "π₂ = 0.2824.\nFormula: Reduced form coefficient = (product along the path) ÷ (1 − feedback)\nStep 1: Mₜ = 2 + 0.3Lₜ + 0.6(1 + 0.25Mₜ + 0.4Mₜ₋₁) → 0.85Mₜ = 2.6 + 0.3Lₜ + 0.24Mₜ₋₁.\nStep 2: π₂ = 0.24 ÷ 0.85 = 0.2824.\nWatch out: Mₜ₋₁ has no direct effect on Mₜ; its whole effect works through P."
+ },
+ {
+  "id": "LAG-FIN343-212",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "For the same model the reduced-form intercept π₀ is:",
+  "options": {
+   "A": "2.0000",
+   "B": "2.6000",
+   "C": "2.3529",
+   "D": "3.0588"
+  },
+  "answer": "D",
+  "explanation": "π₀ = 3.0588.\nFormula: π₀ = (2 + 0.6 × 1) ÷ (1 − 0.15)\nStep 1: 2 + 0.6 × 1 = 2.6.\nStep 2: π₀ = 2.6 ÷ 0.85 = 3.0588.\nWatch out: Include the intercept carried in from the P equation."
+ },
+ {
+  "id": "LAG-FIN343-213",
+  "topic": "12. Nature of Simultaneous Equation Models",
+  "question": "A three-equation model has three endogenous variables and four predetermined variables. In its reduced form, the number of equations and the number of right-hand-side variables (excluding the constant) in each are:",
+  "options": {
+   "A": "3 equations, each with 4 predetermined variables",
+   "B": "3 equations, each with 7 variables",
+   "C": "4 equations, each with 3 variables",
+   "D": "3 equations, each with 2 endogenous variables"
+  },
+  "answer": "A",
+  "explanation": "3 equations, each with 4 predetermined variables.\nFormula: Reduced form: each endogenous variable = f(all predetermined variables)\nStep 1: One reduced-form equation per endogenous variable: 3.\nStep 2: Each contains only the 4 predetermined variables.\nWatch out: No endogenous variable appears on the right of a reduced-form equation."
+ },
+ {
+  "id": "LAG-FIN343-214",
+  "topic": "13. The Identification Problem",
+  "question": "A model has 3 endogenous variables and 7 variables in total. An equation contains 2 endogenous and 2 predetermined variables. By the order condition the equation is:",
+  "options": {
+   "A": "Exactly identified",
+   "B": "Over-identified",
+   "C": "Under-identified",
+   "D": "Not testable"
+  },
+  "answer": "B",
+  "explanation": "Over-identified.\nFormula: (TV − EV) ≥ (END − 1)\nStep 1: Excluded = 7 − 4 = 3.\nStep 2: END − 1 = 2.\nStep 3: 3 > 2 → over-identified (if the rank condition holds).\nWatch out: EV counts both endogenous and predetermined variables in the equation."
+ },
+ {
+  "id": "LAG-FIN343-215",
+  "topic": "13. The Identification Problem",
+  "question": "In a 4-equation model (END = 4) with 9 variables in total, an equation contains 7 variables. By the order condition it is:",
+  "options": {
+   "A": "Exactly identified",
+   "B": "Over-identified",
+   "C": "Under-identified",
+   "D": "Identified only if the rank condition holds"
+  },
+  "answer": "C",
+  "explanation": "Under-identified.\nFormula: (TV − EV) ≥ (END − 1)\nStep 1: Excluded = 9 − 7 = 2.\nStep 2: END − 1 = 3.\nStep 3: 2 < 3 → under-identified.\nWatch out: Failing the order condition settles it: the rank condition cannot rescue the equation."
+ },
+ {
+  "id": "LAG-FIN343-216",
+  "topic": "13. The Identification Problem",
+  "question": "A demand-supply model has 2 endogenous variables (P, Q) and 2 predetermined variables (income Y in demand only, rainfall R in supply only). The demand equation is:",
+  "options": {
+   "A": "Over-identified",
+   "B": "Under-identified",
+   "C": "Not identified because P is endogenous",
+   "D": "Exactly identified"
+  },
+  "answer": "D",
+  "explanation": "Exactly identified.\nFormula: (TV − EV) ≥ (END − 1)\nStep 1: TV = 4; demand contains Q, P, Y, so EV = 3.\nStep 2: Excluded = 1 = END − 1 → exactly identified.\nWatch out: Rainfall, excluded from demand, is what identifies the demand curve."
+ },
+ {
+  "id": "LAG-FIN343-217",
+  "topic": "13. The Identification Problem",
+  "question": "For the rank condition in a 3-equation model, the determinants you must form are of order:",
+  "options": {
+   "A": "3",
+   "B": "2",
+   "C": "1",
+   "D": "4"
+  },
+  "answer": "B",
+  "explanation": "Order 2.\nFormula: At least one non-zero determinant of order (END − 1)\nStep 1: END − 1 = 3 − 1 = 2.\nWatch out: The determinant uses the other equations' coefficients of the excluded variables."
+ },
+ {
+  "id": "LAG-FIN343-218",
+  "topic": "13. The Identification Problem",
+  "question": "Y₁ = α₀ + α₁Y₂ + α₂X₁ + u₁; Y₂ = β₀ + β₁Y₁ + β₂X₁ + β₃X₂ + u₂. By the order condition:",
+  "options": {
+   "A": "Both are exactly identified",
+   "B": "Equation 1 is under-identified; equation 2 is exactly identified",
+   "C": "Equation 1 is exactly identified; equation 2 is under-identified",
+   "D": "Both are over-identified"
+  },
+  "answer": "C",
+  "explanation": "Equation 1 is exactly identified; equation 2 is under-identified.\nFormula: (TV − EV) ≥ (END − 1), with TV = 4, END = 2\nStep 1: Eq 1 contains Y₁, Y₂, X₁: excludes X₂ → 1 = END − 1 → exact.\nStep 2: Eq 2 contains all four variables: excludes 0 < 1 → under-identified.\nWatch out: An equation that contains every variable in the model can never be identified."
+ },
+ {
+  "id": "LAG-FIN343-219",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "Demand: Q = α₀ + α₁P + α₂Y + u₁; supply: Q = β₀ + β₁P + β₂R + u₂. The reduced forms are P = 8 + 0.4Y − 1.5R and Q = 30 + 0.2Y + 3.0R. By ILS the supply slope β₁ is:",
+  "options": {
+   "A": "2.00",
+   "B": "-2.00",
+   "C": "15.00",
+   "D": "0.50"
+  },
+  "answer": "D",
+  "explanation": "β₁ = 0.50.\nFormula: β₁ = Π₂₁ ÷ Π₁₁ (income shifts demand only)\nStep 1: β₁ = 0.2 ÷ 0.4 = 0.50.\nWatch out: Use the coefficients of the variable that shifts the other curve."
+ },
+ {
+  "id": "LAG-FIN343-220",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "Using the same reduced forms (P = 8 + 0.4Y − 1.5R; Q = 30 + 0.2Y + 3.0R), the demand slope α₁ is:",
+  "options": {
+   "A": "2.00",
+   "B": "-2.00",
+   "C": "0.50",
+   "D": "-0.50"
+  },
+  "answer": "B",
+  "explanation": "α₁ = -2.00.\nFormula: α₁ = Π₂₂ ÷ Π₁₂ (rainfall shifts supply only)\nStep 1: α₁ = 3.0 ÷ (−1.5) = −2.00.\nWatch out: A negative demand slope agrees with theory."
+ },
+ {
+  "id": "LAG-FIN343-221",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "With α₁ = −2 and the reduced forms above (Π₁₁ = 0.4, Π₂₁ = 0.2), the income coefficient α₂ in demand is:",
+  "options": {
+   "A": "-0.60",
+   "B": "0.50",
+   "C": "1.00",
+   "D": "0.80"
+  },
+  "answer": "C",
+  "explanation": "α₂ = 1.00.\nFormula: α₂ = Π₂₁ − α₁Π₁₁\nStep 1: α₂ = 0.2 − (−2)(0.4) = 0.2 + 0.8 = 1.0.\nWatch out: Mind the double negative."
+ },
+ {
+  "id": "LAG-FIN343-222",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "With α₁ = −2 and reduced-form intercepts Π₁₀ = 8 (P) and Π₂₀ = 30 (Q), the demand intercept α₀ is:",
+  "options": {
+   "A": "14",
+   "B": "30",
+   "C": "22",
+   "D": "46"
+  },
+  "answer": "D",
+  "explanation": "α₀ = 46.\nFormula: α₀ = Π₂₀ − α₁Π₁₀\nStep 1: α₀ = 30 − (−2)(8) = 30 + 16 = 46.\nWatch out: Subtracting a negative slope adds."
+ },
+ {
+  "id": "LAG-FIN343-223",
+  "topic": "14. Estimation of Simultaneous Equation Models",
+  "question": "With β₁ = 0.5 and reduced-form intercepts Π₁₀ = 8 and Π₂₀ = 30, the supply intercept β₀ is:",
+  "options": {
+   "A": "34",
+   "B": "30",
+   "C": "26",
+   "D": "15"
+  },
+  "answer": "C",
+  "explanation": "β₀ = 26.\nFormula: β₀ = Π₂₀ − β₁Π₁₀\nStep 1: β₀ = 30 − 0.5 × 8 = 30 − 4 = 26.\nWatch out: Use the supply slope, not the demand slope."
+ }
+]

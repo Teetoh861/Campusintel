@@ -1,0 +1,660 @@
+[
+ {
+  "id": "LAG-ACS213-F001",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Power rule",
+  "formula": "∫xⁿ dx = xⁿ⁺¹ ÷ (n + 1) + c, n ≠ −1"
+ },
+ {
+  "id": "LAG-ACS213-F002",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Reciprocal",
+  "formula": "∫(1/x) dx = ln x + c"
+ },
+ {
+  "id": "LAG-ACS213-F003",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Exponentials",
+  "formula": "∫e^(kx) dx = e^(kx)/k + c; ∫aˣ dx = aˣ/ln a + c"
+ },
+ {
+  "id": "LAG-ACS213-F004",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Linear bracket",
+  "formula": "∫(ax + b)ⁿ dx = (ax + b)ⁿ⁺¹ ÷ [a(n + 1)] + c; ∫1/(ax + b) dx = (1/a) ln(ax + b) + c"
+ },
+ {
+  "id": "LAG-ACS213-F005",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Log shortcut",
+  "formula": "∫f'(x)/f(x) dx = ln f(x) + c"
+ },
+ {
+  "id": "LAG-ACS213-F006",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "By parts",
+  "formula": "∫u dv = uv − ∫v du"
+ },
+ {
+  "id": "LAG-ACS213-F007",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Definite integral",
+  "formula": "∫ₐᵇ f(x) dx = F(b) − F(a)"
+ },
+ {
+  "id": "LAG-ACS213-F008",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Area between curves",
+  "formula": "Area = ∫ₐᵇ [upper − lower] dx"
+ },
+ {
+  "id": "LAG-ACS213-F009",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Total cost",
+  "formula": "C(x) = ∫MC dx + fixed cost"
+ },
+ {
+  "id": "LAG-ACS213-F010",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Total revenue and demand",
+  "formula": "R(x) = ∫MR dx with R(0) = 0; p = R(x)/x"
+ },
+ {
+  "id": "LAG-ACS213-F011",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Consumer's surplus",
+  "formula": "CS = ∫₀^(x₀) D(x) dx − x₀p₀"
+ },
+ {
+  "id": "LAG-ACS213-F012",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Producer's surplus",
+  "formula": "PS = x₀p₀ − ∫₀^(x₀) S(x) dx"
+ },
+ {
+  "id": "LAG-ACS213-F013",
+  "course": "LAG-ACS213",
+  "topic": "1. Applications of integral calculus",
+  "name": "Money flow",
+  "formula": "PV = ∫₀ᵀ f(t)e^(−rt) dt; FV = e^(rT) × PV; constant P: FV = (P/r)(e^(rT) − 1)"
+ },
+ {
+  "id": "LAG-ACS213-F014",
+  "course": "LAG-ACS213",
+  "topic": "2. Algebraic, logarithmic and exponential functions",
+  "name": "Quadratic formula",
+  "formula": "x = [−b ± √(b² − 4ac)] ÷ 2a"
+ },
+ {
+  "id": "LAG-ACS213-F015",
+  "course": "LAG-ACS213",
+  "topic": "2. Algebraic, logarithmic and exponential functions",
+  "name": "Sum and product of roots",
+  "formula": "α + β = −b/a; αβ = c/a"
+ },
+ {
+  "id": "LAG-ACS213-F016",
+  "course": "LAG-ACS213",
+  "topic": "2. Algebraic, logarithmic and exponential functions",
+  "name": "Vertex",
+  "formula": "x = −b ÷ 2a (maximum if a < 0)"
+ },
+ {
+  "id": "LAG-ACS213-F017",
+  "course": "LAG-ACS213",
+  "topic": "2. Algebraic, logarithmic and exponential functions",
+  "name": "Slope",
+  "formula": "m = (y₂ − y₁) ÷ (x₂ − x₁); y − y₁ = m(x − x₁)"
+ },
+ {
+  "id": "LAG-ACS213-F018",
+  "course": "LAG-ACS213",
+  "topic": "2. Algebraic, logarithmic and exponential functions",
+  "name": "Laws of logs",
+  "formula": "log MN = log M + log N; log M/N = log M − log N; log Mᵏ = k log M"
+ },
+ {
+  "id": "LAG-ACS213-F019",
+  "course": "LAG-ACS213",
+  "topic": "2. Algebraic, logarithmic and exponential functions",
+  "name": "Change of base",
+  "formula": "logᵦ N = log N ÷ log b"
+ },
+ {
+  "id": "LAG-ACS213-F020",
+  "course": "LAG-ACS213",
+  "topic": "2. Algebraic, logarithmic and exponential functions",
+  "name": "Exponential equation",
+  "formula": "aˣ = N → x = log N ÷ log a"
+ },
+ {
+  "id": "LAG-ACS213-F021",
+  "course": "LAG-ACS213",
+  "topic": "2. Algebraic, logarithmic and exponential functions",
+  "name": "Growth and decay",
+  "formula": "y = a(1 ± r)ᵗ; y = ae^(±kt)"
+ },
+ {
+  "id": "LAG-ACS213-F022",
+  "course": "LAG-ACS213",
+  "topic": "2. Algebraic, logarithmic and exponential functions",
+  "name": "Doubling time",
+  "formula": "t = ln 2 ÷ ln(1 + r); continuous t = ln 2 ÷ k"
+ },
+ {
+  "id": "LAG-ACS213-F023",
+  "course": "LAG-ACS213",
+  "topic": "2. Algebraic, logarithmic and exponential functions",
+  "name": "Rate from two values",
+  "formula": "k = ln(y₂/y₁) ÷ (t₂ − t₁); equivalent annual rate r = e^k − 1"
+ },
+ {
+  "id": "LAG-ACS213-F024",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "First principles",
+  "formula": "f'(x) = lim (h → 0) [f(x + h) − f(x)] ÷ h"
+ },
+ {
+  "id": "LAG-ACS213-F025",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Power rule",
+  "formula": "d/dx xⁿ = nxⁿ⁻¹"
+ },
+ {
+  "id": "LAG-ACS213-F026",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Product rule",
+  "formula": "(uv)' = uv' + vu'"
+ },
+ {
+  "id": "LAG-ACS213-F027",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Quotient rule",
+  "formula": "(u/v)' = (vu' − uv') ÷ v²"
+ },
+ {
+  "id": "LAG-ACS213-F028",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Chain rule",
+  "formula": "dy/dx = dy/du × du/dx"
+ },
+ {
+  "id": "LAG-ACS213-F029",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Exponential and log",
+  "formula": "d/dx e^(g) = g'e^(g); d/dx ln g = g'/g; d/dx aˣ = aˣ ln a"
+ },
+ {
+  "id": "LAG-ACS213-F030",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Marginal functions",
+  "formula": "MC = C'(x); MR = R'(x); marginal profit = MR − MC"
+ },
+ {
+  "id": "LAG-ACS213-F031",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Actual cost of next unit",
+  "formula": "C(n + 1) − C(n)"
+ },
+ {
+  "id": "LAG-ACS213-F032",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Percentage rate of change",
+  "formula": "100 × f'(x) ÷ f(x)"
+ },
+ {
+  "id": "LAG-ACS213-F033",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Approximation",
+  "formula": "Δf ≈ f'(x) Δx"
+ },
+ {
+  "id": "LAG-ACS213-F034",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Tangent line",
+  "formula": "y − f(a) = f'(a)(x − a)"
+ },
+ {
+  "id": "LAG-ACS213-F035",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Price elasticity",
+  "formula": "η = −(p/q)(dq/dp); elastic if > 1"
+ },
+ {
+  "id": "LAG-ACS213-F036",
+  "course": "LAG-ACS213",
+  "topic": "3. Differentiation and marginal analysis",
+  "name": "Cost elasticity",
+  "formula": "MC ÷ AC"
+ },
+ {
+  "id": "LAG-ACS213-F037",
+  "course": "LAG-ACS213",
+  "topic": "4. Optimisation",
+  "name": "Stationary points",
+  "formula": "f'(x) = 0; f'' < 0 maximum, f'' > 0 minimum"
+ },
+ {
+  "id": "LAG-ACS213-F038",
+  "course": "LAG-ACS213",
+  "topic": "4. Optimisation",
+  "name": "Profit maximum",
+  "formula": "MR = MC and P''(x) < 0"
+ },
+ {
+  "id": "LAG-ACS213-F039",
+  "course": "LAG-ACS213",
+  "topic": "4. Optimisation",
+  "name": "Minimum average cost",
+  "formula": "d(AC)/dx = 0, where MC = AC"
+ },
+ {
+  "id": "LAG-ACS213-F040",
+  "course": "LAG-ACS213",
+  "topic": "4. Optimisation",
+  "name": "Price discrimination",
+  "formula": "MR₁ = MR₂ = MC"
+ },
+ {
+  "id": "LAG-ACS213-F041",
+  "course": "LAG-ACS213",
+  "topic": "4. Optimisation",
+  "name": "Two-variable test",
+  "formula": "D = fxxfyy − fxy²; D > 0 and fxx > 0 minimum; fxx < 0 maximum; D < 0 saddle"
+ },
+ {
+  "id": "LAG-ACS213-F042",
+  "course": "LAG-ACS213",
+  "topic": "4. Optimisation",
+  "name": "Cobb-Douglas change",
+  "formula": "% ΔQ ≈ α(% ΔK) + β(% ΔL)"
+ },
+ {
+  "id": "LAG-ACS213-F043",
+  "course": "LAG-ACS213",
+  "topic": "4. Optimisation",
+  "name": "Chain rule (two variables)",
+  "formula": "dz/dt = fx dx/dt + fy dy/dt"
+ },
+ {
+  "id": "LAG-ACS213-F044",
+  "course": "LAG-ACS213",
+  "topic": "4. Optimisation",
+  "name": "Lagrangian",
+  "formula": "L = f(x, y) − λ[g(x, y) − k]; Lx = Ly = Lλ = 0"
+ },
+ {
+  "id": "LAG-ACS213-F045",
+  "course": "LAG-ACS213",
+  "topic": "5. Demand, supply, cost and break-even",
+  "name": "Equilibrium",
+  "formula": "Qd = Qs"
+ },
+ {
+  "id": "LAG-ACS213-F046",
+  "course": "LAG-ACS213",
+  "topic": "5. Demand, supply, cost and break-even",
+  "name": "Excess demand",
+  "formula": "Qd − Qs at the given price"
+ },
+ {
+  "id": "LAG-ACS213-F047",
+  "course": "LAG-ACS213",
+  "topic": "5. Demand, supply, cost and break-even",
+  "name": "Tax and subsidy",
+  "formula": "Tax t: replace P by (P − t) in supply; subsidy s: (P + s)"
+ },
+ {
+  "id": "LAG-ACS213-F048",
+  "course": "LAG-ACS213",
+  "topic": "5. Demand, supply, cost and break-even",
+  "name": "Costs",
+  "formula": "TC = FC + VC; AC = TC/x; AFC = FC/x; AVC = VC/x"
+ },
+ {
+  "id": "LAG-ACS213-F049",
+  "course": "LAG-ACS213",
+  "topic": "5. Demand, supply, cost and break-even",
+  "name": "Profit",
+  "formula": "P(x) = R(x) − C(x); R = px"
+ },
+ {
+  "id": "LAG-ACS213-F050",
+  "course": "LAG-ACS213",
+  "topic": "5. Demand, supply, cost and break-even",
+  "name": "Break-even quantity",
+  "formula": "x = FC ÷ (p − v)"
+ },
+ {
+  "id": "LAG-ACS213-F051",
+  "course": "LAG-ACS213",
+  "topic": "5. Demand, supply, cost and break-even",
+  "name": "Break-even sales",
+  "formula": "FC ÷ (1 − k), k = variable cost per naira of sales"
+ },
+ {
+  "id": "LAG-ACS213-F052",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Simple interest",
+  "formula": "I = Prt; A = P(1 + rt)"
+ },
+ {
+  "id": "LAG-ACS213-F053",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Bank discount",
+  "formula": "Proceeds = M(1 − dt); M = P ÷ (1 − dt)"
+ },
+ {
+  "id": "LAG-ACS213-F054",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Compound interest",
+  "formula": "A = P(1 + r/m)^(mt)"
+ },
+ {
+  "id": "LAG-ACS213-F055",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Continuous compounding",
+  "formula": "A = Pe^(rt)"
+ },
+ {
+  "id": "LAG-ACS213-F056",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Effective annual rate",
+  "formula": "(1 + r/m)ᵐ − 1; continuous e^r − 1"
+ },
+ {
+  "id": "LAG-ACS213-F057",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Present value",
+  "formula": "P = A(1 + i)⁻ⁿ; continuous Ae^(−rt)"
+ },
+ {
+  "id": "LAG-ACS213-F058",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Time",
+  "formula": "n = ln(A/P) ÷ ln(1 + i)"
+ },
+ {
+  "id": "LAG-ACS213-F059",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Annuity future value",
+  "formula": "S = R[(1 + i)ⁿ − 1] ÷ i; due × (1 + i)"
+ },
+ {
+  "id": "LAG-ACS213-F060",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Annuity present value",
+  "formula": "A = R[1 − (1 + i)⁻ⁿ] ÷ i"
+ },
+ {
+  "id": "LAG-ACS213-F061",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Perpetuity",
+  "formula": "PV = R ÷ i"
+ },
+ {
+  "id": "LAG-ACS213-F062",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Sinking fund",
+  "formula": "R = Si ÷ [(1 + i)ⁿ − 1]"
+ },
+ {
+  "id": "LAG-ACS213-F063",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Loan payment",
+  "formula": "R = Ai ÷ [1 − (1 + i)⁻ⁿ]"
+ },
+ {
+  "id": "LAG-ACS213-F064",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "NPV",
+  "formula": "Σ CF(1 + i)⁻ᵗ − outlay"
+ },
+ {
+  "id": "LAG-ACS213-F065",
+  "course": "LAG-ACS213",
+  "topic": "6. Mathematics of finance",
+  "name": "Depreciation",
+  "formula": "Straight line (C − S) ÷ n; reducing balance V = C(1 − r)ⁿ"
+ },
+ {
+  "id": "LAG-ACS213-F066",
+  "course": "LAG-ACS213",
+  "topic": "7. Vectors and matrices",
+  "name": "Order of a product",
+  "formula": "(p × q)(q × r) = p × r"
+ },
+ {
+  "id": "LAG-ACS213-F067",
+  "course": "LAG-ACS213",
+  "topic": "7. Vectors and matrices",
+  "name": "2 × 2 determinant",
+  "formula": "|[[a, b], [c, d]]| = ad − bc"
+ },
+ {
+  "id": "LAG-ACS213-F068",
+  "course": "LAG-ACS213",
+  "topic": "7. Vectors and matrices",
+  "name": "Cofactor",
+  "formula": "Aᵢⱼ = (−1)^(i + j) Mᵢⱼ"
+ },
+ {
+  "id": "LAG-ACS213-F069",
+  "course": "LAG-ACS213",
+  "topic": "7. Vectors and matrices",
+  "name": "3 × 3 determinant",
+  "formula": "a₁₁A₁₁ + a₁₂A₁₂ + a₁₃A₁₃"
+ },
+ {
+  "id": "LAG-ACS213-F070",
+  "course": "LAG-ACS213",
+  "topic": "7. Vectors and matrices",
+  "name": "2 × 2 inverse",
+  "formula": "(1/(ad − bc)) [[d, −b], [−c, a]]"
+ },
+ {
+  "id": "LAG-ACS213-F071",
+  "course": "LAG-ACS213",
+  "topic": "7. Vectors and matrices",
+  "name": "Inverse",
+  "formula": "A⁻¹ = adj A ÷ det A; adj A = transpose of the cofactor matrix"
+ },
+ {
+  "id": "LAG-ACS213-F072",
+  "course": "LAG-ACS213",
+  "topic": "7. Vectors and matrices",
+  "name": "Reversal rules",
+  "formula": "(AB)⁻¹ = B⁻¹A⁻¹; (AB)ᵀ = BᵀAᵀ; det(AB) = det A det B"
+ },
+ {
+  "id": "LAG-ACS213-F073",
+  "course": "LAG-ACS213",
+  "topic": "7. Vectors and matrices",
+  "name": "Solving systems",
+  "formula": "X = A⁻¹B; Cramer x = Dx/D"
+ },
+ {
+  "id": "LAG-ACS213-F074",
+  "course": "LAG-ACS213",
+  "topic": "8. Sequences and series",
+  "name": "AP term",
+  "formula": "aₙ = a + (n − 1)d"
+ },
+ {
+  "id": "LAG-ACS213-F075",
+  "course": "LAG-ACS213",
+  "topic": "8. Sequences and series",
+  "name": "AP sum",
+  "formula": "Sₙ = (n/2)[2a + (n − 1)d] = (n/2)(a + l)"
+ },
+ {
+  "id": "LAG-ACS213-F076",
+  "course": "LAG-ACS213",
+  "topic": "8. Sequences and series",
+  "name": "Number of terms",
+  "formula": "n = (l − a)/d + 1"
+ },
+ {
+  "id": "LAG-ACS213-F077",
+  "course": "LAG-ACS213",
+  "topic": "8. Sequences and series",
+  "name": "GP term",
+  "formula": "aₙ = arⁿ⁻¹"
+ },
+ {
+  "id": "LAG-ACS213-F078",
+  "course": "LAG-ACS213",
+  "topic": "8. Sequences and series",
+  "name": "GP sum",
+  "formula": "Sₙ = a(rⁿ − 1)/(r − 1)"
+ },
+ {
+  "id": "LAG-ACS213-F079",
+  "course": "LAG-ACS213",
+  "topic": "8. Sequences and series",
+  "name": "Sum to infinity",
+  "formula": "S∞ = a/(1 − r), |r| < 1"
+ },
+ {
+  "id": "LAG-ACS213-F080",
+  "course": "LAG-ACS213",
+  "topic": "8. Sequences and series",
+  "name": "Consecutive terms",
+  "formula": "AP: 2b = a + c; GP: b² = ac"
+ },
+ {
+  "id": "LAG-ACS213-F081",
+  "course": "LAG-ACS213",
+  "topic": "9. Set theory",
+  "name": "Power set",
+  "formula": "n(P(A)) = 2ⁿ; proper subsets 2ⁿ − 1"
+ },
+ {
+  "id": "LAG-ACS213-F082",
+  "course": "LAG-ACS213",
+  "topic": "9. Set theory",
+  "name": "Two sets",
+  "formula": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)"
+ },
+ {
+  "id": "LAG-ACS213-F083",
+  "course": "LAG-ACS213",
+  "topic": "9. Set theory",
+  "name": "Neither",
+  "formula": "n(U) − n(A ∪ B)"
+ },
+ {
+  "id": "LAG-ACS213-F084",
+  "course": "LAG-ACS213",
+  "topic": "9. Set theory",
+  "name": "Three sets",
+  "formula": "n(A ∪ B ∪ C) = Σ singles − Σ pairs + n(A ∩ B ∩ C)"
+ },
+ {
+  "id": "LAG-ACS213-F085",
+  "course": "LAG-ACS213",
+  "topic": "9. Set theory",
+  "name": "De Morgan",
+  "formula": "(A ∪ B)' = A' ∩ B'; (A ∩ B)' = A' ∪ B'"
+ },
+ {
+  "id": "LAG-ACS213-F086",
+  "course": "LAG-ACS213",
+  "topic": "9. Set theory",
+  "name": "Cartesian product",
+  "formula": "n(A × B) = n(A) × n(B)"
+ },
+ {
+  "id": "LAG-ACS213-F087",
+  "course": "LAG-ACS213",
+  "topic": "10. Consumption and market penetration",
+  "name": "Income identity",
+  "formula": "Y = C + S; MPC + MPS = 1; APC + APS = 1"
+ },
+ {
+  "id": "LAG-ACS213-F088",
+  "course": "LAG-ACS213",
+  "topic": "10. Consumption and market penetration",
+  "name": "Propensities",
+  "formula": "MPC = dC/dY; APC = C/Y"
+ },
+ {
+  "id": "LAG-ACS213-F089",
+  "course": "LAG-ACS213",
+  "topic": "10. Consumption and market penetration",
+  "name": "Linear consumption",
+  "formula": "C = a + bY; S = −a + (1 − b)Y"
+ },
+ {
+  "id": "LAG-ACS213-F090",
+  "course": "LAG-ACS213",
+  "topic": "10. Consumption and market penetration",
+  "name": "From MPC",
+  "formula": "C = ∫MPC dY + autonomous consumption"
+ },
+ {
+  "id": "LAG-ACS213-F091",
+  "course": "LAG-ACS213",
+  "topic": "10. Consumption and market penetration",
+  "name": "Equilibrium income",
+  "formula": "Y = (a + I) ÷ (1 − b); multiplier = 1/MPS"
+ },
+ {
+  "id": "LAG-ACS213-F092",
+  "course": "LAG-ACS213",
+  "topic": "10. Consumption and market penetration",
+  "name": "Market penetration",
+  "formula": "P(t) = M(1 − e^(−kt)); t = −ln(1 − P/M) ÷ k"
+ },
+ {
+  "id": "LAG-ACS213-F093",
+  "course": "LAG-ACS213",
+  "topic": "10. Consumption and market penetration",
+  "name": "Logistic",
+  "formula": "N(t) = L/(1 + Ae^(−kt))"
+ },
+ {
+  "id": "LAG-ACS213-F094",
+  "course": "LAG-ACS213",
+  "topic": "10. Consumption and market penetration",
+  "name": "Learning curve",
+  "formula": "Q(t) = A − Be^(−kt)"
+ }
+]

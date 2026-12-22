@@ -11,12 +11,15 @@ const { withTsx } = require('../../../lib/test/tsx-loader.cjs')
 
 const decode = html => html.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
   .replace(/&quot;/g, '"').replace(/&#x27;/g, "'")
-// Every formula the seeded courses publish.
+// Every formula the seeded courses publish. A document stored in content-rule chunks is read whole: a chunk ends at a
+// fixed length, which can fall inside a formula.
+const CHUNK_JOIN = /\$([a-z0-9_]+)\$\);\ninsert into private\.content_rule_chunks\(rule, ordinal, chunk\) values \('[a-z0-9_]+', \d+, \$\1\$/g
 const seeded = () => {
   const dir = path.join(__dirname, '../../../supabase/migrations')
   const found = new Set()
   for (const file of fs.readdirSync(dir)) {
-    for (const match of fs.readFileSync(path.join(dir, file), 'utf8').matchAll(/"formula" *: *("(?:[^"\\]|\\.)*")/g)) {
+    const sql = fs.readFileSync(path.join(dir, file), 'utf8').replace(CHUNK_JOIN, '')
+    for (const match of sql.matchAll(/"formula" *: *("(?:[^"\\]|\\.)*")/g)) {
       found.add(JSON.parse(match[1]))
     }
   }
@@ -54,10 +57,15 @@ test('every seeded formula renders with its text unchanged, as units a line neve
     for (const word of formula.split(' ').filter(word => /\S-\S/.test(word))) {
       assert.ok(units.some(unit => unit.text.includes(word)), `${formula}: ${word} stays whole`)
     }
+    // Two units that would not fit one line together: neither can give way to the other.
+    const full = (a, b) => width(a.text) + width(b.before) + width(b.text) > 24
     const last = units[units.length - 1].text
-    assert.ok(units.length === 1 || width(last) >= 8, `${formula}: the last unit "${last}" does not stand alone`)
+    assert.ok(units.length === 1 || width(last) >= 8 || full(units[units.length - 2], units[units.length - 1]),
+      `${formula}: the last unit "${last}" does not stand alone`)
     assert.ok(units.every(unit => width(unit.text) <= 24), `${formula}: every unit fits a formula box's line`)
-    assert.ok(units.slice(0, -1).every(unit => !/[=+−\-×÷/±([{]$/.test(unit.text)) || formula.includes('  '),
+    // An operator ends a line only where the term after it already fills one: "P =" above "[D + (r ÷ k)(E − D)] ÷ k".
+    assert.ok(units.slice(0, -1).every((unit, index) => !/[=+−\-×÷/±([{]$/.test(unit.text)
+      || (/ [=+−×÷±]$/.test(unit.text) && full({ text: unit.text.at(-1) }, units[index + 1]))) || formula.includes('  '),
       `${formula}: no line ends with an operator or an opening bracket`)
   }
   const units = formula => formulaUnits(formula).map(unit => unit.text)
@@ -68,6 +76,18 @@ test('every seeded formula renders with its text unchanged, as units a line neve
   assert.deepEqual(units('Margin of Safety = Budgeted Sales - Break-Even Sales').slice(-1), ['- Break-Even Sales'])
   assert.deepEqual(units('r = Σ[(x − x̄)(y − ȳ)] / √{ Σ(x − x̄)² × Σ(y − ȳ)² }'),
     ['r', '= Σ[(x − x̄)(y − ȳ)]', '/ √{ Σ(x − x̄)²', '× Σ(y − ȳ)² }'], '"x̄" counts as one character')
+  // A unit still wider than a line breaks before a "/" that joins two terms, else before a function's arguments.
+  assert.deepEqual(units('t = (x̄₁ − x̄₂)/[s_p√(1/n₁ + 1/n₂)]'), ['t', '= (x̄₁ − x̄₂)', '/[s_p√(1/n₁ + 1/n₂)]'])
+  assert.deepEqual(units('s_p² = [(n₁ − 1)s₁² + (n₂ − 1)s₂²]/(n₁ + n₂ − 2)'),
+    ['s_p²', '= [(n₁ − 1)s₁²', '+ (n₂ − 1)s₂²]', '/(n₁ + n₂ − 2)'])
+  assert.deepEqual(units('[(n − 1)s²/χ²(α/2, n − 1), (n − 1)s²/χ²(1 − α/2, n − 1)]'),
+    ['[(n − 1)s²', '/χ²(α/2, n − 1),', '(n − 1)s²', '/χ²(1 − α/2, n − 1)]'])
+  assert.deepEqual(units('EV = Σ probability × outcome; in Excel =SUMPRODUCT(probabilities, values)').slice(-2),
+    ['=SUMPRODUCT', '(probabilities, values)'])
+  // An operator whose right side fills a line ends the line above it, never standing alone; a closing term too long to
+  // join the term before it keeps its own line.
+  assert.deepEqual(units('x = [−b ± √(b² − 4ac)] ÷ 2a'), ['x =', '[−b ± √(b² − 4ac)] ÷ 2a'])
+  assert.deepEqual(units('=NPV(rate, Year1:YearN) + Year0'), ['=NPV(rate, Year1:YearN)', '+ Year0'])
   // Two groups side by side inside a long one may break between them, with nothing added to the text.
   const wide = 'K = (Alpha Beta Gamma Delta Epsilon)(Zeta Eta Theta Iota Kappa)'
   assert.equal(formulaUnits(wide).filter((unit, index) => index > 0 && unit.before === '').length, 1)

@@ -248,7 +248,8 @@ test('switching topics: another topic starts (closing the open run); the same to
   assert.equal((await f.quizRoute(params)).props.initial.kind, 'open', 'a bare visit resumes the open run')
   // Exam mode always opens on the exam's brief; starting it closes the open run in the database.
   const brief = await f.quizRoute(exam())
-  assert.deepEqual([brief.props.initial, brief.props.brief], [{ kind: 'intro' }, { questionCount: 50, durationSeconds: 1800 }],
+  assert.deepEqual([brief.props.initial, brief.props.brief], [{ kind: 'intro' }, { questionCount: 50,
+    durationSeconds: validQuiz.quizDurationMinutes * 60 }],
     'Exam mode shows the brief, not the open topic run')
   f.publishedState.locked = true
   const lockedHtml = renderToStaticMarkup(await f.quizRoute(exam()))

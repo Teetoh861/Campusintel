@@ -1,0 +1,149 @@
+[
+ {
+  "id": "LAG-ACS209-T001",
+  "topic": "1. Introduction to Statistics and Data Collection",
+  "question": "(a) Define statistics and distinguish between descriptive and inferential statistics. (3 marks)\n\n(b) Distinguish between primary data and secondary data, and explain THREE methods of collecting primary data. (5 marks)\n\n(c) Explain FOUR methods of probability sampling. (4 marks)\n\n(d) Explain the four scales of measurement, giving one example of each. (3 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Statistics**\n\nStatistics is the science of collecting, organising, presenting, analysing and interpreting data to help in making more effective decisions.\n\n- **Descriptive statistics** organise, summarise and present data in an informative way (tables, charts, averages) to describe the data at hand.\n- **Inferential statistics** use a sample to estimate, predict or draw conclusions about a whole population.\n\n**(b) Primary and secondary data**\n\n- **Primary data** are collected for the first time by the investigator for a specific purpose.\n- **Secondary data** have already been collected by someone else (government publications, company records, NBS and CBN reports). They save time and money but must be checked for suitability.\n\nMethods of collecting primary data:\n\n1. **Personal (direct) interview:** the investigator asks questions face to face; it reduces misunderstanding of questions.\n2. **Questionnaire:** a list of questions sent by mail, email or online for respondents to fill in; cheap for large groups.\n3. **Telephone interview:** quick and cheap, but limited to people with phones.\n4. **Observation:** watching and recording behaviour without asking questions.\n5. **Experiment:** the investigator controls a factor and measures its effect.\n\n(Any three.)\n\n**(c) Probability sampling methods**\n\n1. **Simple random sampling:** every member (and every possible sample) has an equal chance of selection, using a lottery or random numbers.\n2. **Systematic sampling:** select every kth item from a list after a random start, where k = N ÷ n.\n3. **Stratified sampling:** divide the population into similar groups (strata) and draw a random sample from **each** stratum.\n4. **Cluster sampling:** divide the population into groups (clusters), randomly select **some** clusters and study the units in them.\n\n**(d) Scales of measurement**\n\n- **Nominal:** labels only, no order (blood group, state of origin).\n- **Ordinal:** categories that can be ranked, but the gaps are not equal (poor, fair, good, excellent).\n- **Interval:** equal differences but no true zero (temperature in °C).\n- **Ratio:** equal differences and a true zero, so ratios are meaningful (income, weight, sales).",
+  "marking_points": [
+   "(a) Definition (1 mark); descriptive vs inferential (2 marks)",
+   "(b) Primary vs secondary (2 marks); three methods of primary data collection (3 marks)",
+   "(c) Four sampling methods explained (1 mark each) (4 marks)",
+   "(d) Four scales with examples (3 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS209-T002",
+  "topic": "2. Tabulation and Graphical Representation",
+  "question": "The daily sales (in ₦'000) of 30 provision shops in Yaba are:\n\n45, 62, 38, 71, 55, 49, 66, 52, 58, 41, 73, 35, 60, 47, 54, 68, 50, 57, 43, 64, 29, 56, 61, 48, 53, 77, 39, 59, 51, 46\n\n**Required:**\n\n(a) Using the classes 20–29, 30–39, …, 70–79, construct a frequency distribution showing the class boundaries, class midpoints, relative frequencies and \"less than\" cumulative frequencies. (8 marks)\n\n(b) Describe how you would draw a histogram and a \"less than\" ogive for this distribution. (4 marks)\n\n(c) Using the cumulative frequencies, estimate the median daily sales. (3 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Frequency distribution**\n\n| Class (₦'000) | Boundaries | Midpoint | Frequency | Relative frequency | Cumulative frequency (less than upper boundary) |\n|---|---|---:|---:|---:|---:|\n| 20–29 | 19.5–29.5 | 24.5 | 1 | 0.033 | 1 |\n| 30–39 | 29.5–39.5 | 34.5 | 3 | 0.100 | 4 |\n| 40–49 | 39.5–49.5 | 44.5 | 7 | 0.233 | 11 |\n| 50–59 | 49.5–59.5 | 54.5 | 10 | 0.333 | 21 |\n| 60–69 | 59.5–69.5 | 64.5 | 6 | 0.200 | 27 |\n| 70–79 | 69.5–79.5 | 74.5 | 3 | 0.100 | 30 |\n| **Total** | | | **30** | **1.000** | |\n\nClass width = 10; boundaries = limits ± 0.5; midpoint = (lower limit + upper limit) ÷ 2; relative frequency = f ÷ 30.\n\n**(b) Histogram and ogive**\n\n- **Histogram:** mark the class **boundaries** on the horizontal axis and frequency on the vertical axis. Draw a bar over each class with height equal to its frequency (the classes are equal, so height = frequency). The bars **touch**, because the data are continuous.\n- **\"Less than\" ogive:** plot each cumulative frequency against the **upper class boundary**: (19.5, 0), (29.5, 1), (39.5, 4), (49.5, 11), (59.5, 21), (69.5, 27), (79.5, 30). Join the points with a smooth curve. The median can be read at a cumulative frequency of 15.\n\n**(c) Median**\n\nN/2 = 15, which falls in the class 50–59 (cumulative frequency before it = 11, f = 10).\n\nMedian = L + ((N/2 − cf) ÷ f) × c = 49.5 + ((15 − 11) ÷ 10) × 10 = **53.5**, i.e. about **₦53,500**.",
+  "marking_points": [
+   "(a) Correct frequencies 1, 3, 7, 10, 6, 3 (3 marks)",
+   "(a) Boundaries and midpoints (2 marks)",
+   "(a) Relative and cumulative frequencies (3 marks)",
+   "(b) Histogram: boundaries, touching bars (2 marks); ogive: cumulative frequency vs upper boundaries (2 marks)",
+   "(c) Median class and formula, median = 53.5 (3 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS209-T003",
+  "topic": "2. Tabulation and Graphical Representation",
+  "question": "(a) State FIVE parts of a statistical table and explain the purpose of each. (5 marks)\n\n(b) Distinguish between a histogram and a bar chart. (2 marks)\n\n(c) A company's expenditure of ₦600,000 is made up of salaries ₦300,000, rent ₦150,000, transport ₦90,000 and others ₦60,000. Calculate the sector angles for a pie chart. (3 marks)",
+  "marks": 10,
+  "model_answer": "**(a) Parts of a statistical table**\n\n1. **Title:** states what the table is about, where and when.\n2. **Head note:** placed just below the title; gives the units (e.g. \"in ₦'000\").\n3. **Captions:** the column headings.\n4. **Stubs:** the row headings.\n5. **Body:** the figures themselves.\n6. **Footnote:** explains anything special about the figures.\n7. **Source note:** states where the data came from.\n\n(Any five, one mark each. A table number may also be credited.)\n\n**(b) Histogram and bar chart**\n\n- A **histogram** is for grouped **continuous** data; its bars **touch**, and the **area** of each bar represents the frequency.\n- A **bar chart** is for categories or discrete data; its bars are **separate**, and only the **height** matters.\n\n**(c) Pie chart angles: angle = (part ÷ total) × 360°**\n\n| Item | ₦ | Angle |\n|---|---:|---:|\n| Salaries | 300,000 | 300/600 × 360 = **180°** |\n| Rent | 150,000 | 150/600 × 360 = **90°** |\n| Transport | 90,000 | 90/600 × 360 = **54°** |\n| Others | 60,000 | 60/600 × 360 = **36°** |\n| **Total** | **600,000** | **360°** |",
+  "marking_points": [
+   "(a) Five parts of a table with their purpose (1 mark each) (5 marks)",
+   "(b) Continuous vs categorical data, touching vs separate bars, area vs height (2 marks)",
+   "(c) Four sector angles 180°, 90°, 54°, 36° (3 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS209-T004",
+  "topic": "3. Measures of Location",
+  "question": "The weekly wages (in ₦'000) of 80 factory workers are:\n\n| Wages (₦'000) | 10–19 | 20–29 | 30–39 | 40–49 | 50–59 | 60–69 |\n|---|---:|---:|---:|---:|---:|---:|\n| Number of workers | 6 | 10 | 18 | 24 | 14 | 8 |\n\n**Required:** Calculate:\n\n(a) the arithmetic mean; (5 marks)\n\n(b) the median; (4 marks)\n\n(c) the mode; (3 marks)\n\n(d) the first and third quartiles, and the quartile deviation; (5 marks)\n\n(e) Comment on the relationship between the mean, median and mode. (3 marks)",
+  "marks": 20,
+  "model_answer": "**Working table**\n\n| Class | Boundaries | Midpoint x | f | fx | Cumulative f |\n|---|---|---:|---:|---:|---:|\n| 10–19 | 9.5–19.5 | 14.5 | 6 | 87 | 6 |\n| 20–29 | 19.5–29.5 | 24.5 | 10 | 245 | 16 |\n| 30–39 | 29.5–39.5 | 34.5 | 18 | 621 | 34 |\n| 40–49 | 39.5–49.5 | 44.5 | 24 | 1,068 | 58 |\n| 50–59 | 49.5–59.5 | 54.5 | 14 | 763 | 72 |\n| 60–69 | 59.5–69.5 | 64.5 | 8 | 516 | 80 |\n| **Total** | | | **80** | **3,300** | |\n\n**(a) Mean** = Σfx ÷ Σf = 3,300 ÷ 80 = **41.25**, i.e. **₦41,250**.\n\n**(b) Median**\n\nN/2 = 40 → median class 40–49 (L = 39.5, cf = 34, f = 24, c = 10).\n\nMedian = 39.5 + ((40 − 34) ÷ 24) × 10 = 39.5 + 2.5 = **42.0** (₦42,000).\n\n**(c) Mode**\n\nModal class 40–49 (highest frequency, 24). d₁ = 24 − 18 = 6; d₂ = 24 − 14 = 10.\n\nMode = 39.5 + (6 ÷ (6 + 10)) × 10 = 39.5 + 3.75 = **43.25** (₦43,250).\n\n**(d) Quartiles**\n\n- Q1: N/4 = 20 → class 30–39 (L = 29.5, cf = 16, f = 18). Q1 = 29.5 + ((20 − 16) ÷ 18) × 10 = **31.72**.\n- Q3: 3N/4 = 60 → class 50–59 (L = 49.5, cf = 58, f = 14). Q3 = 49.5 + ((60 − 58) ÷ 14) × 10 = **50.93**.\n- Quartile deviation = (Q3 − Q1) ÷ 2 = (50.93 − 31.72) ÷ 2 = **9.60**.\n\n**(e) Comment**\n\nMean (41.25) < median (42.0) < mode (43.25). The three averages are close, so the distribution is nearly symmetric, with a slight **negative (left) skew**: a few low wages pull the mean below the median.",
+  "marking_points": [
+   "(a) Midpoints and fx column (3 marks); mean 41.25 (2 marks)",
+   "(b) Cumulative frequencies, median class and median 42.0 (4 marks)",
+   "(c) d₁ = 6, d₂ = 10 and mode 43.25 (3 marks)",
+   "(d) Q1 = 31.72 (2 marks), Q3 = 50.93 (2 marks), QD = 9.60 (1 mark)",
+   "(e) Mean < median < mode: slight negative skew (3 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS209-T005",
+  "topic": "4. Measures of Dispersion",
+  "question": "The annual returns (%) on two investments over five years were:\n\n| Year | 1 | 2 | 3 | 4 | 5 |\n|---|---:|---:|---:|---:|---:|\n| Investment A | 12 | 15 | 9 | 18 | 6 |\n| Investment B | 10 | 11 | 9 | 12 | 8 |\n\n**Required:**\n\n(a) Calculate the range and the mean deviation of each investment. (4 marks)\n\n(b) Treating the data as populations, calculate the variance and standard deviation of each investment. (6 marks)\n\n(c) Calculate the coefficient of variation of each investment and state which is more consistent. (3 marks)\n\n(d) What would the standard deviation of A become if every return were increased by 2%? Explain. (2 marks)",
+  "marks": 15,
+  "model_answer": "Mean A = (12 + 15 + 9 + 18 + 6) ÷ 5 = **12%**; mean B = (10 + 11 + 9 + 12 + 8) ÷ 5 = **10%**.\n\n**(a) Range and mean deviation**\n\n- Range A = 18 − 6 = **12**; range B = 12 − 8 = **4**.\n- |x − x̄| for A: 0, 3, 3, 6, 6 (total 18). MD_A = 18 ÷ 5 = **3.6**.\n- |x − x̄| for B: 0, 1, 1, 2, 2 (total 6). MD_B = 6 ÷ 5 = **1.2**.\n\n**(b) Variance and standard deviation: σ² = Σ(x − μ)² ÷ N**\n\n| Year | A: (x − 12)² | B: (x − 10)² |\n|---|---:|---:|\n| 1 | 0 | 0 |\n| 2 | 9 | 1 |\n| 3 | 9 | 1 |\n| 4 | 36 | 4 |\n| 5 | 36 | 4 |\n| **Total** | **90** | **10** |\n\n- σ²_A = 90 ÷ 5 = **18**; σ_A = √18 = **4.24%**.\n- σ²_B = 10 ÷ 5 = **2**; σ_B = √2 = **1.41%**.\n\n**(c) Coefficient of variation: CV = σ ÷ mean × 100**\n\n- CV_A = 4.24 ÷ 12 × 100 = **35.4%**.\n- CV_B = 1.41 ÷ 10 × 100 = **14.1%**.\n\nB has the lower CV, so **B is more consistent** (less variable relative to its mean).\n\n**(d) Adding a constant**\n\nThe standard deviation of A would **stay at 4.24%**. Adding the same amount to every value moves the mean up by 2 but leaves every deviation from the mean unchanged, so the spread does not change.",
+  "marking_points": [
+   "(a) Ranges 12 and 4 (1 mark each); MDs 3.6 and 1.2 (1 mark each)",
+   "(b) Squared deviations (2 marks); variances 18 and 2 (2 marks); SDs 4.24 and 1.41 (2 marks)",
+   "(c) CVs 35.4% and 14.1% (2 marks); B more consistent (1 mark)",
+   "(d) Unchanged, with reason (2 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS209-T006",
+  "topic": "5. Skewness and Kurtosis",
+  "question": "For the wage distribution in an earlier question, the mean is 41.25, the median 42.0, the mode 43.25, the standard deviation 13.67, Q1 = 31.72 and Q3 = 50.93.\n\n(a) Calculate Pearson's first and second coefficients of skewness, and Bowley's coefficient of skewness. Comment on your results. (6 marks)\n\n(b) Another distribution has second central moment m₂ = 5 and fourth central moment m₄ = 100. Calculate the coefficient of kurtosis and classify the distribution. (2 marks)\n\n(c) Distinguish between skewness and kurtosis. (2 marks)",
+  "marks": 10,
+  "model_answer": "**(a) Coefficients of skewness**\n\n- Pearson's first: Sk₁ = (mean − mode) ÷ SD = (41.25 − 43.25) ÷ 13.67 = **−0.15**.\n- Pearson's second: Sk₂ = 3(mean − median) ÷ SD = 3(41.25 − 42.0) ÷ 13.67 = **−0.16**.\n- Bowley's: Sk_B = (Q3 + Q1 − 2Q2) ÷ (Q3 − Q1) = (50.93 + 31.72 − 84.00) ÷ 19.21 = −1.35 ÷ 19.21 = **−0.07**.\n\nAll three are negative and close to zero: the distribution is **slightly negatively skewed**, almost symmetric.\n\n**(b) Kurtosis**\n\nβ₂ = m₄ ÷ m₂² = 100 ÷ 5² = 100 ÷ 25 = **4**. Since β₂ > 3, the distribution is **leptokurtic** (more peaked than the normal curve).\n\n**(c) Skewness and kurtosis**\n\n**Skewness** measures the lack of symmetry of a distribution (the direction of its longer tail). **Kurtosis** measures how peaked or flat the distribution is compared with the normal curve (β₂ = 3).",
+  "marking_points": [
+   "(a) Sk₁ = −0.15 (2 marks), Sk₂ = −0.16 (1 mark), Bowley = −0.07 (2 marks), comment (1 mark)",
+   "(b) β₂ = 4, leptokurtic (2 marks)",
+   "(c) Symmetry vs peakedness (2 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS209-T007",
+  "topic": "6. Probability",
+  "question": "(a) A bank classified 400 customers by gender and type of account:\n\n| | Savings | Current | Fixed deposit | Total |\n|---|---:|---:|---:|---:|\n| Male | 80 | 60 | 40 | 180 |\n| Female | 100 | 70 | 50 | 220 |\n| Total | 180 | 130 | 90 | 400 |\n\nA customer is selected at random. Find the probability that the customer:\n\n(i) is male; (ii) is male and has a savings account; (iii) is male or has a savings account; (iv) has a savings account, given that she is female. (6 marks)\n\n(v) Are \"male\" and \"savings account\" independent events? Show your working. (2 marks)\n\n(b) A supermarket buys eggs from three suppliers: A supplies 50%, B 30% and C 20%. The percentages of cracked eggs are 3% from A, 4% from B and 5% from C. An egg is picked at random.\n\n(i) Find the probability that it is cracked. (3 marks)\n\n(ii) The egg is cracked. Find the probability that it came from each supplier. (4 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Contingency table**\n\n(i) P(male) = 180 ÷ 400 = **0.45**.\n\n(ii) P(male and savings) = 80 ÷ 400 = **0.20**.\n\n(iii) P(male or savings) = P(M) + P(S) − P(M and S) = 0.45 + 0.45 − 0.20 = **0.70** (= 280 ÷ 400).\n\n(iv) P(savings | female) = 100 ÷ 220 = **0.4545** (5/11).\n\n(v) P(M) × P(S) = 0.45 × 0.45 = 0.2025, but P(M and S) = 0.20. Since 0.20 ≠ 0.2025, the events are **not independent** (although they are close to it).\n\n**(b) Total probability and Bayes' theorem**\n\n(i) P(cracked) = 0.5(0.03) + 0.3(0.04) + 0.2(0.05) = 0.015 + 0.012 + 0.010 = **0.037**.\n\n(ii) Posterior probabilities, P(supplier | cracked) = P(supplier) × P(cracked | supplier) ÷ P(cracked):\n\n- A: 0.015 ÷ 0.037 = **0.4054**\n- B: 0.012 ÷ 0.037 = **0.3243**\n- C: 0.010 ÷ 0.037 = **0.2703**\n\n(Check: 0.4054 + 0.3243 + 0.2703 = 1.)",
+  "marking_points": [
+   "(a)(i)–(iv) 0.45, 0.20, 0.70, 0.4545 (1.5 marks each) (6 marks)",
+   "(a)(v) 0.2025 ≠ 0.20, so not independent (2 marks)",
+   "(b)(i) Total probability 0.037 (3 marks)",
+   "(b)(ii) Bayes: 0.4054, 0.3243, 0.2703 (4 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS209-T008",
+  "topic": "6. Probability",
+  "question": "(a) A committee of 4 is to be chosen at random from 6 men and 5 women. Find the probability that the committee contains:\n\n(i) exactly 2 women; (ii) at least one woman. (5 marks)\n\n(b) In how many ways can 3 prizes (first, second and third) be awarded to 8 students? (2 marks)\n\n(c) The probability that Ade passes an exam is 0.7 and the probability that Bisi passes is 0.6. Assuming they work independently, find the probability that: (i) both pass; (ii) at least one passes. (3 marks)",
+  "marks": 10,
+  "model_answer": "**(a) Combinations**\n\nTotal number of committees = ¹¹C₄ = 330.\n\n(i) Exactly 2 women and 2 men: ⁵C₂ × ⁶C₂ = 10 × 15 = 150. P = 150 ÷ 330 = **0.4545** (5/11).\n\n(ii) No woman (all men): ⁶C₄ = 15. P(at least one woman) = 1 − 15/330 = **0.9545** (21/22).\n\n**(b) Permutations** (order matters): ⁸P₃ = 8 × 7 × 6 = **336 ways**.\n\n**(c) Independent events**\n\n(i) P(both) = 0.7 × 0.6 = **0.42**.\n\n(ii) P(at least one) = 1 − P(neither) = 1 − (0.3 × 0.4) = 1 − 0.12 = **0.88**.",
+  "marking_points": [
+   "(a) ¹¹C₄ = 330 (1 mark); (i) 150/330 = 0.4545 (2 marks); (ii) 1 − 15/330 = 0.9545 (2 marks)",
+   "(b) ⁸P₃ = 336 (2 marks)",
+   "(c) 0.42 (1 mark) and 0.88 (2 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS209-T009",
+  "topic": "7. Random Variables and Expectation",
+  "question": "(a) The number of cakes X demanded per day at a small bakery has the following distribution:\n\n| x | 0 | 1 | 2 | 3 | 4 |\n|---|---:|---:|---:|---:|---:|\n| P(X = x) | 0.10 | 0.20 | 0.30 | 0.25 | k |\n\n\n(i) Find the value of k. (1 mark)\n\n(ii) Find E(X), Var(X) and the standard deviation of X. (6 marks)\n\n(iii) Each cake gives a profit of ₦500 and the daily fixed cost is ₦300, so daily profit is Y = 500X − 300. Find the expected value and standard deviation of Y. (3 marks)\n\n(b) An investor can choose between two projects:\n\n- Project A: profit ₦400,000 with probability 0.5, ₦100,000 with probability 0.3, or a loss of ₦200,000 with probability 0.2.\n- Project B: profit ₦250,000 with probability 0.6, or ₦150,000 with probability 0.4.\n\nUsing expected monetary value, advise the investor. (5 marks)",
+  "marks": 15,
+  "model_answer": "**(a)(i)** ΣP(x) = 1 → 0.10 + 0.20 + 0.30 + 0.25 + k = 1 → **k = 0.15**.\n\n**(a)(ii) Mean and variance**\n\n| x | P(x) | xP(x) | x²P(x) |\n|---:|---:|---:|---:|\n| 0 | 0.10 | 0 | 0 |\n| 1 | 0.20 | 0.20 | 0.20 |\n| 2 | 0.30 | 0.60 | 1.20 |\n| 3 | 0.25 | 0.75 | 2.25 |\n| 4 | 0.15 | 0.60 | 2.40 |\n| **Total** | **1.00** | **2.15** | **6.05** |\n\n- E(X) = **2.15 cakes**\n- Var(X) = E(X²) − [E(X)]² = 6.05 − 2.15² = 6.05 − 4.6225 = **1.4275**\n- SD = √1.4275 = **1.195 cakes**\n\n**(a)(iii) Profit Y = 500X − 300**\n\n- E(Y) = 500 E(X) − 300 = 500(2.15) − 300 = **₦775**\n- Var(Y) = 500² × Var(X) = 250,000 × 1.4275 = 356,875; SD(Y) = 500 × 1.19478 = **₦597.39**\n\n**(b) Expected monetary value**\n\n- EMV(A) = 400,000(0.5) + 100,000(0.3) − 200,000(0.2) = 200,000 + 30,000 − 40,000 = **₦190,000**\n- EMV(B) = 250,000(0.6) + 150,000(0.4) = 150,000 + 60,000 = **₦210,000**\n\n**Choose Project B:** it has the higher expected profit and no chance of a loss, so it is also less risky.",
+  "marking_points": [
+   "(a)(i) k = 0.15 (1 mark)",
+   "(a)(ii) E(X) = 2.15 (2 marks); E(X²) = 6.05 and Var = 1.4275 (3 marks); SD = 1.195 (1 mark)",
+   "(a)(iii) E(Y) = ₦775 and SD(Y) = ₦597.39 (3 marks)",
+   "(b) EMV(A) = ₦190,000 (2 marks); EMV(B) = ₦210,000 (2 marks); choose B with reason (1 mark)"
+  ]
+ },
+ {
+  "id": "LAG-ACS209-T010",
+  "topic": "8. Probability Distributions",
+  "question": "(a) 20% of the customers who enter a phone shop make a purchase. Eight customers enter the shop independently. Find the probability that:\n\n(i) exactly 2 make a purchase; (ii) at most 1 makes a purchase; (iii) at least 2 make a purchase.\n\n(iv) Find the mean and standard deviation of the number who make a purchase. (9 marks)\n\n(b) Calls arrive at a customer care centre at an average of 4 per hour, following a Poisson distribution. Find the probability that in one hour:\n\n(i) no call is received; (ii) exactly 3 calls are received; (iii) at most 2 calls are received.\n\n(iv) Find the probability of at least one call in a 30-minute period. (8 marks)\n\n(c) State THREE conditions under which the binomial distribution applies. (3 marks)",
+  "marks": 20,
+  "model_answer": "**(a) Binomial: n = 8, p = 0.2, q = 0.8; P(X = r) = ⁸Cᵣ pʳ q⁸⁻ʳ**\n\n(i) P(X = 2) = ⁸C₂ (0.2)² (0.8)⁶ = 28 × 0.04 × 0.262144 = **0.2936**.\n\n(ii) P(X = 0) = 0.8⁸ = 0.1678; P(X = 1) = 8 × 0.2 × 0.8⁷ = 0.3355.\n\nP(X ≤ 1) = 0.1678 + 0.3355 = **0.5033**.\n\n(iii) P(X ≥ 2) = 1 − 0.5033 = **0.4967**.\n\n(iv) Mean = np = 8 × 0.2 = **1.6**; SD = √(npq) = √(8 × 0.2 × 0.8) = √1.28 = **1.13**.\n\n**(b) Poisson: λ = 4 per hour; P(X = r) = e^(−λ) λʳ ÷ r!**\n\ne⁻⁴ = 0.018316.\n\n(i) P(X = 0) = e⁻⁴ = **0.0183**.\n\n(ii) P(X = 3) = 0.018316 × 4³ ÷ 3! = 0.018316 × 64 ÷ 6 = **0.1954**.\n\n(iii) P(X ≤ 2) = e⁻⁴(1 + 4 + 16/2) = 0.018316 × 13 = **0.2381**.\n\n(iv) For 30 minutes, λ = 2. P(X ≥ 1) = 1 − e⁻² = 1 − 0.1353 = **0.8647**.\n\n**(c) Conditions for the binomial distribution**\n\n1. A fixed number of trials, n.\n2. Each trial has only two outcomes: success or failure.\n3. The probability of success, p, is the same on every trial.\n4. The trials are independent.\n\n(Any three.)",
+  "marking_points": [
+   "(a)(i) 0.2936 (2 marks)",
+   "(a)(ii) 0.1678 + 0.3355 = 0.5033 (3 marks)",
+   "(a)(iii) 0.4967 (1 mark)",
+   "(a)(iv) Mean 1.6 and SD 1.13 (3 marks)",
+   "(b)(i) 0.0183 (1 mark); (ii) 0.1954 (2 marks); (iii) 0.2381 (2 marks)",
+   "(b)(iv) λ = 2 for 30 minutes and 0.8647 (3 marks)",
+   "(c) Three conditions (1 mark each) (3 marks)"
+  ]
+ },
+ {
+  "id": "LAG-ACS209-T011",
+  "topic": "8. Probability Distributions",
+  "question": "The weights of bags of garri filled at a Mushin depot are normally distributed with mean 50 kg and standard deviation 4 kg. Use: P(0 < Z < 0.5) = 0.1915, P(0 < Z < 1.25) = 0.3944, P(0 < Z < 1.9) = 0.4713, and P(Z > 1.645) = 0.05.\n\n**Required:**\n\n(a) Find the probability that a bag weighs: (i) more than 55 kg; (ii) between 48 kg and 55 kg; (iii) between 52 kg and 55 kg. (7 marks)\n\n(b) Out of 1,000 bags, how many would you expect to weigh more than 55 kg? (1 mark)\n\n(c) Find the weight above which the heaviest 5% of bags lie. (2 marks)\n\n(d) A fair coin is tossed 100 times. Using the normal approximation to the binomial with a continuity correction, find the probability of getting 60 or more heads. (5 marks)",
+  "marks": 15,
+  "model_answer": "**z = (x − μ) ÷ σ, with μ = 50, σ = 4**\n\n**(a)**\n\n(i) z = (55 − 50) ÷ 4 = 1.25. P(X > 55) = 0.5 − 0.3944 = **0.1056**.\n\n(ii) z for 48 = (48 − 50) ÷ 4 = −0.5; z for 55 = 1.25. The values are on **opposite** sides of the mean, so add: 0.1915 + 0.3944 = **0.5859**.\n\n(iii) z for 52 = 0.5; z for 55 = 1.25. Both are on the **same** side, so subtract: 0.3944 − 0.1915 = **0.2029**.\n\n**(b)** Expected number = 1,000 × 0.1056 ≈ **106 bags**.\n\n**(c)** For the top 5%, z = 1.645. x = μ + zσ = 50 + 1.645 × 4 = **56.58 kg**.\n\n**(d) Normal approximation**\n\nn = 100, p = 0.5: μ = np = 50; σ = √(npq) = √25 = 5.\n\nWith the continuity correction, P(X ≥ 60) → P(Y ≥ 59.5).\n\nz = (59.5 − 50) ÷ 5 = 1.9. P(Z > 1.9) = 0.5 − 0.4713 = **0.0287**.",
+  "marking_points": [
+   "(a)(i) z = 1.25 and 0.1056 (2 marks)",
+   "(a)(ii) z values and add areas: 0.5859 (3 marks)",
+   "(a)(iii) Subtract areas: 0.2029 (2 marks)",
+   "(b) 106 bags (1 mark)",
+   "(c) x = 50 + 1.645 × 4 = 56.58 kg (2 marks)",
+   "(d) μ = 50, σ = 5 (2 marks); continuity correction 59.5 (1 mark); z = 1.9 and 0.0287 (2 marks)"
+  ]
+ }
+]

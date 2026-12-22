@@ -498,6 +498,11 @@ function topicToMarkdown(topic) {
 // (EST, 28 Nov 2026): every topic gives the old and new law where they differ.
 const LAW_CHANGES = '## Old law and new law at a glance'
 const EXAM_FOCUS = '## What to know for the exam'
+// The owner's calculations update of 20 Dec 2026: a law note (a flat list, after how the course is assessed and any exam
+// section) and a formula sheet (a table, last). The formula sheet is her revision table; the site publishes her formulas
+// from their own files (formulas.cjs), so it is parsed and checked here but not published from the cover.
+const LAW_NOTE = '## The law in this guide'
+const FORMULA_SHEET = '## Formula sheet'
 
 /** T0.md: the cover lines, the outline table, the outcomes, how students are assessed and how to use the guide. */
 function parseCover(source, where) {
@@ -509,15 +514,20 @@ function parseCover(source, where) {
   const mapHeading = '## How this guide follows your official course outline'
   const mapped = heads.some(([line]) => line === mapHeading)
   const exam = heads.some(([line]) => line === EXAM_FOCUS)
+  const noted = heads.some(([line]) => line === LAW_NOTE)
+  const formulas = heads.some(([line]) => line === FORMULA_SHEET)
   const expected = [sections[0], ...(mapped ? [mapHeading] : []), sections[1], ...(law ? [LAW_CHANGES] : []), sections[2],
-    ...(exam ? [EXAM_FOCUS] : []), sections[3]]
-  assert.deepEqual(heads.map(([line]) => line), expected, `${where}: the four sections and optional law and exam sections`)
+    ...(exam ? [EXAM_FOCUS] : []), ...(noted ? [LAW_NOTE] : []), sections[3], ...(formulas ? [FORMULA_SHEET] : [])]
+  assert.deepEqual(heads.map(([line]) => line), expected, `${where}: the four sections and optional law, exam and formula sections`)
   const at = name => heads.findIndex(([line]) => line === name)
   const between = name => lines.slice(heads[at(name)][1] + 1, at(name) + 1 < heads.length ? heads[at(name) + 1][1] : undefined)
   const cover = lines.slice(0, heads[0][1]).filter(line => line.trim())
   assert.ok(/^# .+ Study Guide by CampusIntell$/.test(cover[0]), `${where}: the title line`)
   const outline = parseBlocks(between(sections[0]), `${where} outline`)
-  assert.ok(outline.length === 1 && outline[0].type === 'table', `${where}: the outline is one table`)
+  // FIN-CM313's outline of 20 Dec 2026 ends with a paragraph on the order of its topics (outlineNote), which the site does
+  // not publish, as it does not publish the outline.
+  assert.ok(outline[0]?.type === 'table' && (outline.length === 1 || (outline.length === 2 && outline[1].type === 'paragraph')),
+    `${where}: the outline is one table, and an optional paragraph`)
   const outcomes = parseBlocks(between(sections[1]), `${where} outcomes`)
   assert.ok(outcomes.length === 2 && outcomes[0].type === 'paragraph' && outcomes[1].type === 'list',
     `${where}: an outcomes line and a numbered list`)
@@ -530,27 +540,35 @@ function parseCover(source, where) {
   assert.ok(!exam || (examFocus.length === 1 || (examFocus.length === 2 && examFocus[0].type === 'paragraph'))
     && examFocus.at(-1).type === 'list'
     && examFocus.at(-1).items.every(item => !item.blocks), `${where}: exam focus is an optional paragraph and one flat list`)
+  const lawNote = noted ? parseBlocks(between(LAW_NOTE), `${where} law note`) : null
+  assert.ok(!noted || (lawNote.length === 1 && lawNote[0].type === 'list' && !lawNote[0].ordered), `${where}: the law note is one list`)
   const howTo = parseBlocks(between(sections[3]), `${where} how to use`)
   assert.ok(howTo.length === 1 && howTo[0].type === 'list', `${where}: how to use is a list`)
-  for (const list of [outcomes[1], assessed[0], howTo[0]]) {
+  const formulaSheet = formulas ? parseBlocks(between(FORMULA_SHEET), `${where} formula sheet`) : null
+  assert.ok(!formulas || (formulaSheet.length === 1 && formulaSheet[0].type === 'table'), `${where}: the formula sheet is one table`)
+  for (const list of [outcomes[1], assessed[0], howTo[0], ...(lawNote ? [lawNote[0]] : [])]) {
     assert.ok(list.items.every(item => !item.blocks), `${where}: flat lists only`)
   }
   const outlineMap = mapped ? parseBlocks(between(mapHeading), `${where} outline map`) : null
   assert.ok(!mapped || (outlineMap.length === 2 && outlineMap[0].type === 'paragraph' && outlineMap[1].type === 'table'), `${where}: official outline map`)
-  return { cover, outline: outline[0], ...(outlineMap ? { outlineMap } : {}),
+  return { cover, outline: outline[0], ...(outline[1] ? { outlineNote: outline[1].text } : {}), ...(outlineMap ? { outlineMap } : {}),
     ...(!outcomes[1].ordered ? { unorderedOutcomes: true } : {}), outcomesIntro: outcomes[0].text, outcomes: outcomes[1].items.map(item => item.text),
     ...(lawChanges ? { lawChanges } : {}), ...(examFocus ? { examFocus } : {}), assessment: assessed[0].items.map(item => item.text),
-    howToUse: howTo[0].items.map(item => item.text) }
+    ...(lawNote ? { lawNote: lawNote[0].items.map(item => item.text) } : {}),
+    howToUse: howTo[0].items.map(item => item.text), ...(formulaSheet ? { formulaSheet: formulaSheet[0] } : {}) }
 }
 
 function coverToMarkdown(cover) {
   return [...cover.cover, '## Course outline', ...blocksToMarkdown([cover.outline]),
+    ...(cover.outlineNote ? [inlineToMarkdown(cover.outlineNote)] : []),
     ...(cover.outlineMap ? ['## How this guide follows your official course outline', ...blocksToMarkdown(cover.outlineMap)] : []), '## Course outcomes',
     inlineToMarkdown(cover.outcomesIntro), ...cover.outcomes.map((text, index) => `${cover.unorderedOutcomes ? '-' : `${index + 1}.`} ${inlineToMarkdown(text)}`),
     ...(cover.lawChanges ? [LAW_CHANGES, ...blocksToMarkdown(cover.lawChanges)] : []),
     '## How you are assessed', ...cover.assessment.map(text => `- ${inlineToMarkdown(text)}`),
     ...(cover.examFocus ? [EXAM_FOCUS, ...blocksToMarkdown(cover.examFocus)] : []),
-    '## How to use this guide', ...cover.howToUse.map(text => `- ${inlineToMarkdown(text)}`)]
+    ...(cover.lawNote ? [LAW_NOTE, ...cover.lawNote.map(text => `- ${inlineToMarkdown(text)}`)] : []),
+    '## How to use this guide', ...cover.howToUse.map(text => `- ${inlineToMarkdown(text)}`),
+    ...(cover.formulaSheet ? [FORMULA_SHEET, ...blocksToMarkdown([cover.formulaSheet])] : [])]
 }
 
 /** Text with its escapes resolved (`escapes`, a global pattern whose group 1 is the escaped character) and each code span
@@ -611,5 +629,5 @@ function normalizedSource(source) {
 /** The same normalisation for written-out lines (escapes are not written, list levels are already two spaces). */
 const normalizedWritten = lines => lines.map(line => line.replace(/\s+$/, ''))
 
-module.exports = { ANSWER_LABELS, blocksToMarkdown, blocksToPlain, coverToMarkdown, inlineToMarkdown, normalizedSource,
+module.exports = { ANSWER_LABELS, FORMULA_SHEET, LAW_NOTE, blocksToMarkdown, blocksToPlain, coverToMarkdown, inlineToMarkdown, normalizedSource,
   normalizedWritten, parseBlocks, parseCover, parseInline, parseTopic, plainInline, topicToMarkdown }

@@ -38,11 +38,11 @@ export function studySections({ study, learning, practice, textbooks }: {
 }
 
 /** Whether a stored overview has anything the course page shows. Its syllabus topics are not shown: a course's topics
- * are in its Notes and its Practice. */
+ * are in its Notes and its Practice; nor are its formulas, which have their own page (FormulasPage). */
 export function overviewShown(overview: ManagedOverview | null | undefined): overview is ManagedOverview {
   if (overview === null || overview === undefined) return false
-  return overview.body.trim() !== '' || [overview.outcomes, overview.assessment, overview.keyTakeaways, overview.examFocus,
-    overview.formulaSheet].some(list => (list?.length ?? 0) > 0)
+  return overview.body.trim() !== '' || overview.lawNote !== undefined
+    || [overview.outcomes, overview.assessment, overview.keyTakeaways, overview.examFocus].some(list => (list?.length ?? 0) > 0)
 }
 
 const pad2 = (n: number) => String(n).padStart(2, '0')
@@ -105,6 +105,30 @@ export function formulaUnits(formula: string): Array<{ before: ' ' | ''; text: s
       start = space ? index + 1 : index
     }
   }
+  // A unit still wider than a line breaks where nothing separates two terms: before a "/" first, as in "(x − y)/[s√n]",
+  // else before a bracket that opens a function's arguments, as in "=SUMPRODUCT(a, b)". Never inside a short group, and
+  // only as often as the line needs.
+  let offset = 0
+  for (let index = 0; index < units.length; index++) {
+    const unit = units[index], at = offset + unit.before.length
+    offset = at + unit.text.length
+    if (width(unit.text) <= LONGEST_UNIT) continue
+    const outside = (position: number) => !short.some(([from, to]) => from < position && position <= to)
+    const cuts = (test: (char: string, previous: string) => boolean) => [...unit.text].flatMap((char, position) =>
+      position > 0 && test(char, unit.text[position - 1]) && outside(at + position) ? [position] : [])
+    const slash = cuts((char, previous) => char === '/' && previous !== ' ' && !FORMULA_OPENERS.includes(previous))
+    const call = cuts((char, previous) => FORMULA_OPENERS.includes(char) && /[\p{L}\p{N}]/u.test(previous))
+    const pieces = (slash.length > 0 ? slash : call).reduce<string[]>((parts, cut, n, all) =>
+      [...parts, unit.text.slice(cut, all[n + 1])], [unit.text.slice(0, (slash.length > 0 ? slash : call)[0])])
+    if (pieces.length < 2) continue
+    const lines: string[] = []
+    for (const piece of pieces) {
+      if (lines.length > 0 && width(lines[lines.length - 1] + piece) <= LONGEST_UNIT) lines[lines.length - 1] += piece
+      else lines.push(piece)
+    }
+    units.splice(index, 1, ...lines.map((text, n) => ({ before: n === 0 ? unit.before : '' as const, text })))
+    index += lines.length - 1
+  }
   const join = (index: number) => units.splice(index, 2,
     { before: units[index].before, text: units[index].text + units[index + 1].before + units[index + 1].text })
   // A second space in a row keeps its text, joined to the unit after it.
@@ -114,6 +138,11 @@ export function formulaUnits(formula: string): Array<{ before: ' ' | ''; text: s
   // An operator starts the line it is on, with the term after it, never ending the line before.
   for (let index = units.length - 2; index >= 0; index--) {
     if (FORMULA_OPERATOR.test(units[index].text) && units[index + 1].before === ' ' && fits(index)) join(index)
+  }
+  // An operator that cannot start a line with the term after it, which already fills one, ends the line before it
+  // ("P =" above the right side) rather than standing on a line of its own.
+  for (let index = units.length - 2; index >= 1; index--) {
+    if (FORMULA_OPERATOR.test(units[index].text) && units[index].before === ' ' && fits(index - 1)) join(index - 1)
   }
   // An opening bracket stays with the term inside it.
   for (let index = units.length - 2; index >= 0; index--) {
@@ -129,7 +158,7 @@ export function FormulaRail({ formula }: { formula: string }): ReactElement {
   </Fragment>)}</code></div>
 }
 
-function Aside({ kicker, children }: { kicker: string; children: ReactNode }): ReactElement {
+export function Aside({ kicker, children }: { kicker: string; children: ReactNode }): ReactElement {
   return <div className="student-detail-aside">
     <p className="student-detail-kicker">{kicker}</p>
     <p>{children}</p>
@@ -176,12 +205,17 @@ function CardRow({ href, title, line, card = false }: { href: string; title: str
   </Link>
 }
 
-/** Notes on the course page: one compact card that opens the topic list. Each topic is read on its own page. */
-export function NotesCard({ notes, href }: {
-  notes: ReadonlyArray<ManagedNote>; href: string; number?: number
+/** Notes on the course page: one compact card that opens the topic list. Each topic is read on its own page. A course
+ * whose guide has formulas offers them beside it, on a page of their own (`formulas`, how many there are). */
+export function NotesCard({ notes, href, formulas = 0, formulasHref = null }: {
+  notes: ReadonlyArray<ManagedNote>; href: string; number?: number; formulas?: number; formulasHref?: string | null
 }): ReactElement {
+  const guide = (card: boolean) => <CardRow card={card} href={href} title="Open study guide" line={countOf(notes.length, 'topic')} />
   return <StudySection id="notes">
-    <CardRow card href={href} title="Open study guide" line={countOf(notes.length, 'topic')} />
+    {formulas === 0 || formulasHref === null ? guide(true) : <div className="student-topic-card student-topic-choices">
+      {guide(false)}
+      <CardRow href={formulasHref} title="Formulas" line={countOf(formulas, 'formula')} />
+    </div>}
   </StudySection>
 }
 
@@ -220,10 +254,11 @@ export function TheoryCard({ questions, href }: { questions: number; href: strin
 }
 
 /** Published overview context; every block renders only when the managed payload carries it. No list of topics shows
- * here, neither the stored syllabus nor the practice topics: topics are in Notes and on the Practise by topic page. */
+ * here, neither the stored syllabus nor the practice topics: topics are in Notes and on the Practise by topic page. The
+ * formulas are on their own page, opened from the study guide's card. */
 export function OverviewSection({ overview }: { overview: ManagedOverview; number?: number }): ReactElement {
   const examFocus = overview.examFocus ?? []
-  const keyTakeaways = overview.keyTakeaways ?? [], formulaSheet = overview.formulaSheet ?? []
+  const keyTakeaways = overview.keyTakeaways ?? []
   const outcomes = overview.outcomes ?? [], assessment = overview.assessment ?? []
   return <StudySection id="overview">
     {overview.body.trim() && <p className="student-detail-prose student-reading">{overview.body}</p>}
@@ -236,6 +271,14 @@ export function OverviewSection({ overview }: { overview: ManagedOverview; numbe
             <tbody>{overview.outlineMap.rows.map((row, index) => <tr key={index}><td>{row.official}</td><td>{row.topics}</td></tr>)}</tbody>
           </table>
         </div>
+      </div>
+    </details>}
+    {overview.lawNote && <details className="student-guide-more">
+      <summary className="student-focus-control">{overview.lawNote.title}</summary>
+      <div className="student-guide-more-body">
+        <ul className="student-detail-points">
+          {overview.lawNote.items.map((line, index) => <li key={index}>{line}</li>)}
+        </ul>
       </div>
     </details>}
     {outcomes.length > 0 && <div className="student-detail-group">
@@ -264,17 +307,6 @@ export function OverviewSection({ overview }: { overview: ManagedOverview; numbe
       <ol className="student-detail-numbered student-surface">
         {examFocus.map((line, index) => <li key={index}><span>{pad2(index + 1)}</span><p className="student-detail-prose">{line}</p></li>)}
       </ol>
-    </div>}
-    {formulaSheet.length > 0 && <div className="student-detail-group">
-      <h3>Formula sheet</h3>
-      <div className="student-grid student-formula-grid">
-        {formulaSheet.map((entry, index) => <div key={index} className="student-surface student-detail-item">
-          <h4>{entry.name}</h4>
-          <FormulaRail formula={entry.formula} />
-          <p className="student-detail-prose">{entry.explanation}</p>
-          {entry.example !== undefined && <Aside kicker="Example">{entry.example}</Aside>}
-        </div>)}
-      </div>
     </div>}
   </StudySection>
 }

@@ -269,7 +269,7 @@ function deriveStudy(learning: StudentLearning, repository: LinkedRepository, ba
     theory: learning.theoryQuestions.length > 0,
     overview: Boolean(overview && (
       overview.body.trim() || overview.topics?.length || overview.examFocus?.length ||
-      overview.keyTakeaways?.length || overview.formulaSheet?.length
+      overview.keyTakeaways?.length || overview.lawNote
     )),
   } }
 }

@@ -1,6 +1,6 @@
 // app/courses/[slug]/overview-bank-topics.test.cjs — The course overview lists no topics: not the syllabus its stored
 // overview carries, and not the topics of its question bank. Topics are in Notes and on the Practise by topic page. The
-// overview keeps its text, outcomes, assessment, key takeaways, exam focus and formula sheet.
+// overview keeps its text, outcomes, assessment, key takeaways and exam focus. Its formulas are on the Formulas page.
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
 const fs = require('node:fs')
@@ -22,8 +22,8 @@ test('the stored syllabus topics are not listed; the rest of the overview stays'
   assert.doesNotMatch(html, /Syllabus topics|Old chapter|>CH \d/)
   // The section's name is said once: no numbered kicker repeats it above the heading.
   assert.equal(text(html), 'Course overview Published overview body. Course outcomes 01 Listen effectively. '
-    + 'How you’re assessed The exam is objective (CBT). Key takeaways 01 Takeaway Remember this Exam focus 01 Focus area '
-    + 'Formula sheet Break-even BEQ = FC / (P − v) Contribution')
+    + 'How you’re assessed The exam is objective (CBT). Key takeaways 01 Takeaway Remember this Exam focus 01 Focus area')
+  assert.doesNotMatch(html, /Formula sheet|Break-even|BEQ/, 'the formulas are on the Formulas page, not here')
   assert.doesNotMatch(html, /Explore the topics|student-meta/, 'no line about topics the overview no longer lists')
 }))
 

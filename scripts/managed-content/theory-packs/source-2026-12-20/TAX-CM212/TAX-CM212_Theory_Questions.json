@@ -1,0 +1,173 @@
+[
+ {
+  "id": "TAX-CM212-T001",
+  "topic": "1. Tax, Taxation and the Principles of Taxation",
+  "question": "(a) Define tax and explain how a tax differs from a fee and from a fine or penalty. (4.5 marks)\n\n(b) Distinguish between (i) direct and indirect taxes and (ii) proportional, progressive and regressive taxes, giving one Nigerian example of each where possible. (5 marks)\n\n(c) Using the NTA 2025 Fourth Schedule bands, compute the income tax payable by a person with chargeable income of (i) ₦8,000,000 and (ii) ₦30,000,000. Use the average rates to show that personal income tax is progressive. (8 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Meaning of tax**\n\n- A tax is \"a **compulsory exaction of money by a public authority for public purposes**\". Taxation is the system of raising money for government through contributions from individuals and corporate bodies (Soyode and Kajola, 2006).\n- The payment is **not tied to any specific benefit** to the taxpayer.\n- **Fee:** paid in return for a **specific, measurable service** (e.g. a certificate of occupancy).\n- **Fine or penalty:** a **punishment** for breaking a law or regulation.\n- So a fee defrays the cost of a service, a fine punishes, while a tax funds public purposes with no direct quid pro quo.\n\n**(b) Classes of tax**\n\n- **Direct tax:** levied on the person intended to bear it; the burden cannot be shifted. Examples: companies income tax, personal income tax.\n- **Indirect tax:** levied on one person who passes the burden on to others through the price. Examples: VAT (7.5%), customs duties.\n- **Proportional:** a constant percentage whatever the income (neutral). Example: CIT at 30% on total profits.\n- **Progressive:** the rate rises as income rises. Example: PIT bands under the NTA 2025.\n- **Regressive:** takes a larger share of a poor person's income than a rich person's. VAT is often called regressive **in effect**: the rate is the same, but the burden is heavier on low earners.\n\n**(c) Income tax at the Fourth Schedule bands**\n\n| Band | Rate | ₦8,000,000 | ₦30,000,000 |\n|---|---:|---:|---:|\n| First ₦800,000 | 0% | 0 | 0 |\n| Next ₦2,200,000 | 15% | 330,000 | 330,000 |\n| Next ₦9,000,000 | 18% | 5,000,000 × 18% = 900,000 | 1,620,000 |\n| Next ₦13,000,000 | 21% | n/a | 2,730,000 |\n| Next ₦25,000,000 | 23% | n/a | 5,000,000 × 23% = 1,150,000 |\n| **Total tax** | | **1,230,000** | **5,830,000** |\n\n- Average rate: (i) 1,230,000 ÷ 8,000,000 = **15.38%**; (ii) 5,830,000 ÷ 30,000,000 = **19.43%**.\n- The higher income bears a higher **average** rate, so the tax is **progressive**.",
+  "marking_points": [
+   "(a) Definition of tax (1.5 marks)",
+   "(a) Fee and fine/penalty distinguished from tax (3 marks)",
+   "(b) Direct and indirect with examples (2 marks)",
+   "(b) Proportional, progressive and regressive explained (3 marks)",
+   "(c) Tax on ₦8,000,000 = ₦1,230,000 (3 marks)",
+   "(c) Tax on ₦30,000,000 = ₦5,830,000 (3.5 marks)",
+   "(c) Average rates and conclusion (1.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM212-T002",
+  "topic": "2. Historical Background and Tax as a Creation of Law",
+  "question": "(a) \"The power to tax in Nigeria flows from the Constitution.\" Discuss the tax provisions of the 1999 Constitution (as amended), including the relevant items of the Exclusive and Concurrent Legislative Lists. (10 marks)\n\n(b) Explain the principle that tax is a creation of law, and the rules that follow from the strict interpretation of taxing statutes. (7.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Tax provisions of the 1999 Constitution**\n\n- **s.4:** legislative power of the Federation is vested in the **National Assembly**; it has exclusive power over the **Exclusive Legislative List**; a State law inconsistent with an Act of the National Assembly is void to the extent of the inconsistency; State legislative power is vested in the **House of Assembly**.\n- **s.24(f):** every citizen has a duty to declare his income honestly to the appropriate agencies and **pay his tax promptly**.\n- **s.163:** where an Act of the National Assembly imposes a tax on a matter in item D of Part II (Concurrent List), the **net proceeds go to the States** on the basis of **derivation**.\n- **s.165:** each State pays the Federation its share of the **cost of collecting** taxes payable to that State.\n- **s.173(4):** pensions for service in the **public service of the Federation shall not be taxed**.\n- **Exclusive Legislative List (Part I):** item 16 customs and excise duties; item 25 export duties; item 58 stamp duties; item 59 **taxation of incomes, profits and capital gains**, except as otherwise prescribed.\n- **Concurrent List (Part II, item D):**\n  - para 7: the National Assembly may allow **States to collect** tax on the incomes, profits or capital gains of **persons other than companies**, and stamp duties;\n  - para 8: no person may be taxed on the same income by **more than one State**;\n  - para 9: a State House of Assembly may provide for a **local government council** to collect taxes, fees or rates.\n- **Effect:** the tax law is federal (item 59), but individuals pay PIT to their **State**, while companies pay to the federal **Nigeria Revenue Service (NRS)**.\n\n**(b) Tax as a creation of law**\n\n- A tax can only be imposed **by law** made by the competent legislature; government cannot levy, collect or increase a tax by policy, circular or executive order.\n- Taxing statutes are read **strictly**: in *Cape Brandy Syndicate v IRC* [1921] 1 KB 64, Rowlatt J held that the court looks only at what the words clearly say; there is **no equity** about a tax, and nothing is presumed, read in or implied.\n- Two working rules follow:\n  1. **Ambiguity** is resolved in **favour of the taxpayer**.\n  2. A taxpayer claiming an **exemption** must bring himself clearly within it.\n- **Current statute:** the **Nigeria Tax Act 2025** (signed 26 June 2025, in force 1 January 2026) provides \"a unified fiscal legislation governing taxation in Nigeria\" (s.1) and imposes income tax on the profits of companies and enterprises, the income of individuals and families, and income of trustees and estates (s.3).",
+  "marking_points": [
+   "(a) s.4 legislative powers (2 marks)",
+   "(a) ss.24(f), 163, 165 and 173(4), 0.75 mark each (3 marks)",
+   "(a) Exclusive List items 16, 25, 58, 59 (2 marks)",
+   "(a) Concurrent List paras 7–9 and their effect (3 marks)",
+   "(b) Tax only by law (2 marks)",
+   "(b) Strict interpretation and Cape Brandy Syndicate v IRC (2.5 marks)",
+   "(b) The two working rules and the current statute (3 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM212-T003",
+  "topic": "4. Trade, Business, Profession, Vocation and Employment",
+  "question": "(a) Tunde, a civil servant, bought 200 bags of rice in January, stored them in a rented warehouse, repackaged them into 5 kg bags with his own label, advertised on social media and sold all of them by March at a profit. He says the profit is a \"one-off private gain\". Using the badges of trade, advise him. (9 marks)\n\n(b) Kemi's salary and cash allowances are ₦10,000,000 a year. Her employer provides a rent-free flat (annual rental value ₦2,500,000), a car that cost ₦18,000,000 (she contributes ₦200,000 a year towards it) and a generator that cost ₦2,000,000 for her home. Compute her total employment income for the year. (5.5 marks)\n\n(c) A Lagos company pays a resident consultant (with a TIN) a fee of ₦4,000,000. Compute the withholding tax and the amount paid to the consultant. (3 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Badges of trade** (UK Royal Commission on the Taxation of Profits and Income, 1955). No single badge decides; all the facts are weighed together.\n\n1. **Subject matter:** 200 bags of rice are goods normally bought for resale, not for personal use or investment (compare *Rutledge v IRC* (1929), 1 million toilet rolls).\n2. **Length of ownership:** held for only about **two months**: a short holding period suggests trade.\n3. **Frequency:** many sales of small bags, not one deal (compare *Martin v Lowry* (1927)).\n4. **Supplementary work:** **repackaging, labelling and advertising** to make the goods saleable point to trade (compare *IRC v Livingston* (1927)).\n5. **Circumstances of the sale:** not a forced sale to meet an emergency.\n6. **Profit motive:** bought with the clear aim of selling at a profit.\n\n**Advice:** almost every badge points to **trading**. The profit is **business income**, taxable under the NTA 2025 (by his State IRS as an individual), not a private gain. His salary does not change this.\n\n**(b) Employment income**\n\n| | ₦ |\n|---|---:|\n| Salary and cash allowances | 10,000,000 |\n| Accommodation: lower of rental value ₦2,500,000 and 20% × ₦10,000,000 = ₦2,000,000 | 2,000,000 |\n| Car: 5% × ₦18,000,000 = ₦900,000, less contribution ₦200,000 | 700,000 |\n| Generator: 5% × ₦2,000,000 | 100,000 |\n| **Total employment income** | **12,800,000** |\n\n**(c) Withholding tax** (2024 Regulations: consultancy to a resident individual, 5%)\n\n- WHT = 5% × ₦4,000,000 = **₦200,000**.\n- Paid to the consultant = 4,000,000 − 200,000 = **₦3,800,000**.\n- The company remits ₦200,000 to the consultant's State IRS; the consultant uses the credit note against his income tax.",
+  "marking_points": [
+   "(a) Six badges stated and applied to the facts, 1.25 marks each (7.5 marks)",
+   "(a) Conclusion: trading income, taxable (1.5 marks)",
+   "(b) Accommodation ₦2,000,000 with the 20% cap (2 marks)",
+   "(b) Car ₦700,000 and generator ₦100,000 (2 marks)",
+   "(b) Total ₦12,800,000 (1.5 marks)",
+   "(c) WHT ₦200,000 and net ₦3,800,000 (3 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM212-T004",
+  "topic": "5. Measuring Income and Adjusting Profit for Tax",
+  "question": "Ojota Plastics Ltd (turnover ₦600,000,000) makes up accounts to 31 December 2026. Its net profit of ₦52,000,000 is after charging and crediting the following:\n\n| Charged | ₦ |\n|---|---:|\n| Depreciation | 12,000,000 |\n| Companies income tax paid for the prior year | 4,000,000 |\n| Fine paid to a state environmental agency | 1,000,000 |\n| Donation to a political party | 800,000 |\n| Donation to a registered charity (profit before tax ₦60,000,000) | 1,500,000 |\n| School fees of the managing director's children | 1,200,000 |\n| Photocopier charged to repairs | 900,000 |\n| Unrealised exchange loss | 600,000 |\n\n| Credited | ₦ |\n|---|---:|\n| Profit on sale of a delivery van | 2,000,000 |\n| Dividend from a Nigerian company (after WHT) | 3,000,000 |\n| Unrealised exchange gain | 500,000 |\n| Interest on FGN bonds | 1,800,000 |\n\n(a) Compute the adjusted profit for the relevant year of assessment, giving a reason for each adjustment. (12.5 marks)\n\n(b) Explain the \"wholly and exclusively\" rule for deductions under the NTA 2025. (5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Adjusted profit, 2027 year of assessment**\n\n| | ₦ | ₦ |\n|---|---:|---:|\n| Net profit per accounts | | 52,000,000 |\n| **Add back:** | | |\n| Depreciation: replaced by capital allowances (s.21(g)) | 12,000,000 | |\n| Prior-year CIT: tax on income is not deductible (s.21(e)) | 4,000,000 | |\n| Fine: penal, not incurred to earn income (s.21(l)) | 1,000,000 | |\n| Political party donation: not a listed body | 800,000 | |\n| MD's children's school fees: private or domestic (s.21(c)) | 1,200,000 | |\n| Photocopier: capital, not a repair (s.21(b)) | 900,000 | |\n| Unrealised exchange loss (s.21(g)) | 600,000 | 20,500,000 |\n| | | 72,500,000 |\n| **Less:** | | |\n| Profit on sale of van: dealt with as a chargeable gain | 2,000,000 | |\n| Dividend after WHT: franked investment income | 3,000,000 | |\n| Unrealised exchange gain | 500,000 | |\n| FGN bond interest: exempt | 1,800,000 | (7,300,000) |\n| **Adjusted profit** | | **65,200,000** |\n\n- The ₦1,500,000 charity donation is **allowed**: it is to a listed body and below the cap of 10% × ₦60,000,000 = ₦6,000,000.\n- Capital allowances are then claimed on the photocopier and other assets.\n\n**(b) The wholly and exclusively rule**\n\n- Under NTA s.20(1), an expense is deductible only if incurred **wholly and exclusively** in producing the income of the period.\n- **Wholly:** the whole amount must relate to the business; **exclusively:** for no other purpose. Private or mixed-purpose expenses fail.\n- Capital expenditure, taxes on income, fines and penalties, depreciation and private or domestic expenses are disallowed by s.21.\n- Expenses that pass are deducted; disallowed ones are added back to the accounting profit.",
+  "marking_points": [
+   "(a) Seven add-backs with reasons, 1 mark each (7 marks)",
+   "(a) Four deductions with reasons, 0.75 mark each (3 marks)",
+   "(a) Charity donation within the 10% cap correctly left in (1 mark)",
+   "(a) Adjusted profit ₦65,200,000 (1.5 marks)",
+   "(b) Wholly and exclusively explained (3 marks)",
+   "(b) Examples of disallowed items (2 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM212-T005",
+  "topic": "6. Qualifying Capital Expenditure and Capital Allowances",
+  "question": "Ikorodu Haulage Ltd (year-end 31 December) bought the following assets in 2026, all in use at 31 December 2026: office building ₦120,000,000; plant ₦45,000,000; motor vans ₦32,000,000; furniture ₦6,000,000; software ₦4,000,000. It also bought a forklift for ₦5,000,000 from a supplier who should have charged VAT but did not.\n\n(a) Compute the capital allowances for the 2027 year of assessment and the 1% notional amounts. (9 marks)\n\n(b) Prepare the capital allowance schedule for the motor vans to the 2028 year of assessment. If the vans are sold during 2028 for ₦20,000,000, compute the chargeable gain. (5 marks)\n\n(c) In 2027, exempt income is 12% of the company's total income. Explain the effect on the allowance. (3.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Capital allowances, YA 2027** (Table I, straight line on cost; no initial allowance)\n\n| Asset | Class / rate | Cost ₦ | Allowance ₦ | 1% notional ₦ |\n|---|---|---:|---:|---:|\n| Office building | 1 / 10% | 120,000,000 | 12,000,000 | 1,200,000 |\n| Plant | 2 / 20% | 45,000,000 | 9,000,000 | 450,000 |\n| Furniture | 2 / 20% | 6,000,000 | 1,200,000 | 60,000 |\n| Motor vans | 3 / 25% | 32,000,000 | 8,000,000 | 320,000 |\n| Software | 3 / 25% | 4,000,000 | 1,000,000 | 40,000 |\n| **Total** | | **207,000,000** | **31,200,000** | **2,070,000** |\n\n- The **forklift is not qualifying capital expenditure**: VAT due under the Act was not charged on it (s.27(2) proviso), so no allowance is given.\n- The notional 1% is a memorandum record only; it does not change the ₦31,200,000.\n\n**(b) Motor vans**\n\n| YA | Allowance ₦ | Residue ₦ |\n|---|---:|---:|\n| 2027 | 8,000,000 | 24,000,000 |\n| 2028 | 8,000,000 | 16,000,000 |\n\n- Sold during 2028: gain = proceeds − residue (s.39(a)) = 20,000,000 − 16,000,000 = **₦4,000,000**, added to total profits.\n\n**(c) Proration**\n\n- Where an asset is used partly to earn non-taxable income, the allowance is **prorated** to the taxable portion (s.27(3)), unless non-taxable income is **less than 10%** of total income (s.27(4)).\n- Exempt income is 12% (not below 10%), so only **88%** of the allowance is deductible: 88% × ₦31,200,000 = **₦27,456,000**.",
+  "marking_points": [
+   "(a) Correct class and rate for each asset (2.5 marks)",
+   "(a) Allowances and total ₦31,200,000 (3.5 marks)",
+   "(a) Notional amounts (1 mark)",
+   "(a) Forklift excluded with reason (2 marks)",
+   "(b) Schedule to residue ₦16,000,000 (3 marks)",
+   "(b) Gain ₦4,000,000 (2 marks)",
+   "(c) Proration rule and ₦27,456,000 (3.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM212-T006",
+  "topic": "7. Taxable Persons and Assessment",
+  "question": "(a) Distinguish between the classes of assessment and the types of assessment under the Nigerian tax system. (8 marks)\n\n(b) Tola, Uche and Musa are in partnership, sharing profits 3:2:1. The adjusted partnership profit for the year is ₦24,000,000 after charging partners' salaries (Tola ₦3,000,000; Uche ₦2,000,000; Musa ₦1,000,000) and interest on capital (Tola ₦600,000; Uche ₦400,000; Musa ₦200,000). Compute each partner's income from the partnership. (7 marks)\n\n(c) State the time limits for objecting to an assessment and for the tax authority's response under the NTAA 2025. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Classes and types of assessment**\n\n**Classes** (who raises the assessment):\n\n1. **Self-assessment:** the taxpayer computes and assesses its own tax and files the return with evidence of payment. Under NTAA s.34, filing a self-assessment return is **deemed to be an assessment**, including a nil or negative amount.\n2. **Government assessment:** raised by the tax authority, either as an **administrative assessment** (on the returns filed, or where none is filed) or **best of judgement (BOJ)**, a fair and reasonable estimate where returns are missing or unreliable.\n\n**Types** (on what basis it is raised):\n\n1. **Based on the taxpayer's returns** (audited accounts with tax and capital allowance computations).\n2. **BOJ / administrative:** where returns are not filed on time, or tax is understated (NTAA s.35(1)); it does not remove the penalty for failing to file.\n3. **Revised (amended):** after accounts are later submitted or an objection succeeds.\n4. **Additional:** the authority disallows unapproved claims and assesses extra tax, within **6 years** (s.36(1)); no time limit for deliberate misstatement (s.36(4)).\n\n**(b) Partnership income**\n\n| | Tola ₦ | Uche ₦ | Musa ₦ | Total ₦ |\n|---|---:|---:|---:|---:|\n| Salary | 3,000,000 | 2,000,000 | 1,000,000 | 6,000,000 |\n| Interest on capital | 600,000 | 400,000 | 200,000 | 1,200,000 |\n| Share of profit 3:2:1 of ₦24,000,000 | 12,000,000 | 8,000,000 | 4,000,000 | 24,000,000 |\n| **Income from the partnership** | **15,600,000** | **10,400,000** | **5,200,000** | **31,200,000** |\n\n- Check: 24,000,000 + 6,000,000 + 1,200,000 = 31,200,000.\n- Each partner adds other income and is taxed at the PIT bands by his own State IRS.\n\n**(c) Time limits**\n\n- Objection: within **30 days** of service of the notice of assessment, stating the grounds (NTAA s.41(2)).\n- The authority must respond within **90 days**, otherwise the objection is upheld (s.41(6)).",
+  "marking_points": [
+   "(a) Two classes explained (3 marks)",
+   "(a) Four types explained (5 marks)",
+   "(b) Salaries and interest allocated (2 marks)",
+   "(b) Profit shared 3:2:1 (3 marks)",
+   "(b) Totals for each partner (2 marks)",
+   "(c) 30 days and 90 days (2.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM212-T007",
+  "topic": "8. Basis Periods: Commencement, Change of Accounting Date and Cessation",
+  "question": "(a) State the general rule for the basis of assessment under s.22 of the NTA 2025 and explain how it removed the overlap problem of the old commencement rules. (4 marks)\n\n(b) Johnson Enterprise was incorporated in July 2020 and commenced business on 1 September 2020. It prepared its first financial statements for 16 months, 1 September 2020 to 31 December 2021, and to 31 December each year after that. Determine its first three years of assessment and their basis periods. (5 marks)\n\n(c) Ajah Ltd made up accounts to 30 September; YA 2026 was based on the year to 30 September 2025. It changes its year-end to 31 December and prepares 15-month accounts from 1 October 2025 to 31 December 2026. Determine the basis periods for YA 2027 and YA 2028. (4 marks)\n\n(d) Ojo Stores (31 December year-end) ceases business permanently on 30 September 2027. State its final basis period and the date by which the tax must be paid. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) General rule**\n\n- The profits of an accounting period are assessed in the **year of assessment following the end of that period** (s.22(1)). For the first year, the assessable profits are those from the date of commencement to the end of the **first accounting period**.\n- No tax is charged on actual profits in the year of commencement.\n- The old rules (CITA s.29(3); PITA s.24) combined actual-year and preceding-year bases, so some months were **taxed twice** at commencement. The Finance Act 2019 reform, now ss.22–24 NTA, makes every basis period start the **day after** the previous one ended, so profits are taxed **once**.\n\n**(b) Johnson Enterprise** (lecture quiz)\n\n- Incorporation (July 2020) is not commencement; the first period starts on **1 September 2020**.\n- First accounting period ends **31 December 2021**, so no accounting period ends in 2020.\n\n| YA | Basis period |\n|---|---|\n| 2022 | 1 September 2020 to 31 December 2021 (16 months) |\n| 2023 | 1 January to 31 December 2022 |\n| 2024 | 1 January to 31 December 2023 |\n\nAll 16 months are taxed once, in YA 2022.\n\n**(c) Change of accounting date (s.23)**\n\n- YA 2027: **1 October 2025** (the day after the last basis period) to **31 December 2026** = 15 months.\n- YA 2028: year to **31 December 2027**.\n\n**(d) Cessation (s.24)**\n\n- Final basis period: **1 January to 30 September 2027** (day after the last basis period to the date of cessation).\n- Tax is due **within six months** of cessation, i.e. by **30 March 2028**.\n- Any sum received after cessation (e.g. a debt previously written off) is treated as received on the last day before cessation and added to the final period's profits.",
+  "marking_points": [
+   "(a) s.22(1) rule stated (2 marks)",
+   "(a) How the overlap was removed (2 marks)",
+   "(b) Commencement date 1 September 2020 (1 mark)",
+   "(b) Three YAs and basis periods (4 marks)",
+   "(c) YA 2027 and YA 2028 basis periods (4 marks)",
+   "(d) Final basis period (2 marks)",
+   "(d) Due date and post-cessation receipts (2.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM212-T008",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates of Tax",
+  "question": "Badagry Cement Ltd (turnover ₦2,000,000,000; not a small company and not in scope of the minimum ETR) has the following for the 2027 year of assessment: assessable profit ₦340,000,000; chargeable gain ₦25,000,000; trade loss brought forward ₦60,000,000; capital allowances ₦75,000,000; WHT credit notes ₦5,000,000.\n\n(a) Compute the companies income tax and the development levy payable. (10 marks)\n\n(b) Explain the rules for company loss relief under the NTA 2025. (4.5 marks)\n\n(c) Define a small company and state its tax position. (3 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Computation, YA 2027**\n\n| | ₦ |\n|---|---:|\n| Assessable profit | 340,000,000 |\n| Add: chargeable gain | 25,000,000 |\n| **Total assessable profits** | **365,000,000** |\n| Less: loss brought forward | (60,000,000) |\n| Less: capital allowances | (75,000,000) |\n| **Total profits** | **230,000,000** |\n\n| | ₦ |\n|---|---:|\n| CIT at 30% × ₦230,000,000 | 69,000,000 |\n| Less: WHT credit notes | (5,000,000) |\n| **CIT payable** | **64,000,000** |\n| Development levy: 4% × ₦365,000,000 | 14,600,000 |\n| **Total payable** | **78,600,000** |\n\n- The levy is on **total assessable profits** (including the gain) **before** losses and capital allowances (NRS Information Circular No. 2026/01).\n\n**(b) Company loss relief**\n\n- A trade loss is deducted from assessable profits of later years **until fully relieved**, with no time limit.\n- Relief can never exceed the loss, and is taken **to the extent possible** each year; a year cannot be skipped.\n- Ring-fences apply: a loss from one trade or business cannot be set against the profits of a separate trade (s.27(6)); digital-asset losses only against digital-asset profits.\n- Losses are set off **before** capital allowances.\n\n**(c) Small company**\n\n- Gross turnover of **₦100,000,000 or less** and total fixed assets **not exceeding ₦250,000,000**, excluding professional-services businesses (₦50,000,000 turnover as first gazetted in June 2025).\n- It pays **0% CIT**, **no development levy** and no tax on chargeable gains, but must still register and file returns.",
+  "marking_points": [
+   "(a) Total assessable profits ₦365,000,000 (2 marks)",
+   "(a) Total profits ₦230,000,000 (2.5 marks)",
+   "(a) CIT ₦69,000,000 less WHT credit = ₦64,000,000 (2.5 marks)",
+   "(a) Development levy ₦14,600,000 on the correct base (3 marks)",
+   "(b) Four loss-relief rules (4.5 marks)",
+   "(c) Definition and tax position (3 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM212-T009",
+  "topic": "9. Loss Relief, Total Profits, Total Income and Rates of Tax",
+  "question": "Mrs Adaeze lives in Lagos. For the 2026 year she has employment income of ₦14,000,000 and profit from her catering business of ₦6,000,000. She has a trade loss brought forward of ₦1,500,000 and capital allowances of ₦800,000 on her catering equipment. She paid: pension contributions under the Pension Reform Act ₦1,120,000; NHF ₦350,000; NHIS ₦200,000; life assurance premium ₦300,000; and rent of ₦2,200,000.\n\n(a) Compute her chargeable income and income tax. (13 marks)\n\n(b) Explain what replaced the Consolidated Relief Allowance and which tax authority she pays to. (4.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Computation**\n\n| | ₦ |\n|---|---:|\n| Employment income | 14,000,000 |\n| Business (catering) profit | 6,000,000 |\n| **Taxable income** | **20,000,000** |\n| Less: trade loss brought forward (set against the trade profit) | (1,500,000) |\n| Less: capital allowances | (800,000) |\n| **Total income** | **17,700,000** |\n| Less eligible deductions: | |\n| Pension contributions | (1,120,000) |\n| NHF | (350,000) |\n| NHIS | (200,000) |\n| Life assurance premium | (300,000) |\n| Rent relief: lower of 20% × ₦2,200,000 = ₦440,000 and ₦500,000 | (440,000) |\n| **Chargeable income** | **15,290,000** |\n\n| Band | ₦ |\n|---|---:|\n| First ₦800,000 at 0% | 0 |\n| Next ₦2,200,000 at 15% | 330,000 |\n| Next ₦9,000,000 at 18% | 1,620,000 |\n| Remaining ₦3,290,000 at 21% | 690,900 |\n| **Income tax** | **2,640,900** |\n\n- The ₦1,500,000 loss is covered by the ₦6,000,000 trade profit, as s.28(3) requires.\n\n**(b) Reliefs and authority**\n\n- From 1 January 2026 the **Consolidated Relief Allowance** (₦200,000 or 1% of gross income, whichever is higher, plus 20% of gross income) was **abolished**. In its place is **rent relief**: 20% of annual rent paid, capped at ₦500,000.\n- As an individual resident in Lagos, she pays to the **Lagos State Internal Revenue Service**; PAYE on her salary is deducted by her employer and remitted there.",
+  "marking_points": [
+   "Taxable income ₦20,000,000 (1.5 marks)",
+   "Total income ₦17,700,000 (2.5 marks)",
+   "Each eligible deduction, including rent relief ₦440,000 (3.5 marks)",
+   "Chargeable income ₦15,290,000 (1.5 marks)",
+   "Tax by bands ₦2,640,900 (4 marks)",
+   "(b) CRA abolished and rent relief explained (3 marks)",
+   "(b) Lagos State IRS (1.5 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM212-T010",
+  "topic": "10. Withholding Tax (Deduction of Tax at Source)",
+  "question": "(a) Explain the meaning and objectives of withholding tax. (4 marks)\n\n(b) State who must deduct WHT and the remittance deadline under current law. (3.5 marks)\n\n(c) Eko Holdings Ltd made the following payments in March 2026. All payees are resident and have TINs except Zeta Consulting Ltd. Compute the WHT on each payment under the 2024 Regulations, and state where each is remitted. (7 marks)\n\n| Payment | ₦ |\n|---|---:|\n| Management fee to Zeta Consulting Ltd | 5,000,000 |\n| Rent to Mrs Bello (individual) | 3,000,000 |\n| Supply of goods by a distributor (not the manufacturer), a company | 10,000,000 |\n| Construction of a bridge by Bayo Construction Ltd | 60,000,000 |\n| Directors' fees to Mr Okon | 4,000,000 |\n\n(d) Eko Holdings failed to deduct the WHT on the bridge payment. Compute the administrative penalty. (3 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Meaning and objectives**\n\n- WHT is tax the payer must **deduct from a payment** and remit to the tax authority. It is an **advance payment of income tax** (deducted at payment or when credit is taken, whichever is earlier), not an additional tax (Reg. 5, 2024 Regulations).\n- Objectives: (1) to curb **tax evasion**; (2) to widen the **tax net**; (3) to give government an **all-year flow of revenue**; (4) to ease the taxpayer's **cash flow**.\n\n**(b) Who deducts and when**\n\n- Reg. 4(1): bodies corporate or unincorporate (other than individuals), MDAs, statutory bodies, public authorities, other institutions (including exempt ones) and their payment agents.\n- Remit by the **21st day of the month following** the deduction (NTAA s.107(1)); the Regulations give the 21st for the NRS and the 30th for a State IRS.\n\n**(c) WHT computation**\n\n| Payment | Gross ₦ | Rate | WHT ₦ | Remitted to |\n|---|---:|---:|---:|---|\n| Management fee, Zeta (no TIN: 5% doubled) | 5,000,000 | 10% | 500,000 | NRS |\n| Rent, Mrs Bello | 3,000,000 | 10% | 300,000 | Her State IRS |\n| Supply of goods by a distributor | 10,000,000 | 2% | 200,000 | NRS |\n| Construction of a bridge | 60,000,000 | 2% | 1,200,000 | NRS |\n| Directors' fees, Mr Okon | 4,000,000 | 15% | 600,000 | His State IRS |\n| **Total** | | | **2,800,000** | |\n\n- With a TIN, Zeta's WHT would be 5% × ₦5,000,000 = ₦250,000.\n\n**(d) Penalty for failure to deduct**\n\n- NTAA s.105: 40% of the amount not deducted = 40% × ₦1,200,000 = **₦480,000**.",
+  "marking_points": [
+   "(a) Meaning (1.5 marks)",
+   "(a) Objectives (2.5 marks)",
+   "(b) Who deducts (2 marks)",
+   "(b) Deadline (1.5 marks)",
+   "(c) Five correct rates and amounts, including doubling for no TIN (5.5 marks)",
+   "(c) Where remitted (1.5 marks)",
+   "(d) Penalty ₦480,000 (3 marks)"
+  ]
+ },
+ {
+  "id": "TAX-CM212-T011",
+  "topic": "11. Capital Gains Tax (Chargeable Gains)",
+  "question": "(a) Explain chargeable assets and disposals under the NTA 2025. (4 marks)\n\n(b) Apapa Foods Ltd (not a small company) made these disposals in 2026. Compute the chargeable gain on each:\n\n(i) Land bought for ₦60,000,000 sold for ₦150,000,000; legal and agency fees ₦3,000,000. No capital allowances were claimed. (2.5 marks)\n\n(ii) Plant bought for ₦40,000,000 (20% a year) on which allowances were claimed for three years, sold for ₦22,000,000. (3 marks)\n\n(iii) Part of a plot that cost ₦50,000,000, sold for ₦36,000,000 with disposal costs of ₦1,000,000; the part kept is worth ₦54,000,000. (3.5 marks)\n\n(c) Compute the tax on Apapa Foods Ltd's total gains. (2 marks)\n\n(d) Mr Ade receives ₦80,000,000 compensation for loss of office. Compute the chargeable amount. (2.5 marks)",
+  "marks": 17.5,
+  "model_answer": "**(a) Chargeable assets and disposals**\n\n- Gains are no longer taxed under a separate CGT Act; from 1 January 2026 they are taxed **inside income tax** under the NTA 2025.\n- **All forms of property** are chargeable assets, including land, shares, options, debts, digital or virtual assets, and property created by the person disposing of it (e.g. goodwill).\n- A **disposal** includes a sale, and a part disposal; it can occur even where nobody acquires the asset (e.g. capital sums received for loss or destruction of an asset).\n\n**(b) Gains**\n\n(i) Land: gain = 150,000,000 − 3,000,000 − 60,000,000 = **₦87,000,000**.\n\n(ii) Plant: allowances = 3 × 20% × 40,000,000 = ₦24,000,000; residue = 40,000,000 − 24,000,000 = ₦16,000,000; gain = 22,000,000 − 16,000,000 = **₦6,000,000** (s.39(a): deduct the residue, not cost).\n\n(iii) Part disposal: cost of part sold = 50,000,000 × 36,000,000 ÷ (36,000,000 + 54,000,000) = 50,000,000 × 0.4 = ₦20,000,000; gain = 36,000,000 − 1,000,000 − 20,000,000 = **₦15,000,000**. Cost carried forward for the part kept = ₦30,000,000.\n\n**(c) Tax on the gains**\n\n- Total gains = 87,000,000 + 6,000,000 + 15,000,000 = ₦108,000,000, added to total profits.\n- Tax at 30% = **₦32,400,000** (they also form part of total assessable profits for the 4% development levy).\n\n**(d) Compensation**\n\n- Up to ₦50,000,000 is not chargeable (s.50): chargeable = 80,000,000 − 50,000,000 = **₦30,000,000**, taxed at Mr Ade's PIT bands; the payer deducts the tax at payment.",
+  "marking_points": [
+   "(a) Gains taxed inside income tax; chargeable assets; disposal (4 marks)",
+   "(b)(i) ₦87,000,000 (2.5 marks)",
+   "(b)(ii) Residue ₦16,000,000 and gain ₦6,000,000 (3 marks)",
+   "(b)(iii) Apportioned cost ₦20,000,000 and gain ₦15,000,000 (3.5 marks)",
+   "(c) Tax ₦32,400,000 (2 marks)",
+   "(d) ₦30,000,000 chargeable (2.5 marks)"
+  ]
+ }
+]

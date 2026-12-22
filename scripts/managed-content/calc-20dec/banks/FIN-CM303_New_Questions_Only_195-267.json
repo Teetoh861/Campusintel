@@ -1,0 +1,951 @@
+[
+ {
+  "id": "FIN303-195",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "The real risk-free rate is 4%, the inflation premium 12%, the default risk premium 3%, the liquidity premium 1% and the maturity risk premium 2%. The rate on this risky long-term bond is:",
+  "options": {
+   "A": "22%",
+   "B": "16%",
+   "C": "19%",
+   "D": "20%"
+  },
+  "answer": "A",
+  "explanation": "22%.\nFormula: r = r* + IP + DRP + LP + MRP\nStep 1: 4 + 12 + 3 + 1 + 2 = 22%.\nWatch out: 16% is only the nominal risk-free rate (r* + IP)."
+ },
+ {
+  "id": "FIN303-196",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "The real rate is 5% and expected inflation 20%. The exact nominal rate by the Fisher relation is:",
+  "options": {
+   "A": "25.00%",
+   "B": "26.00%",
+   "C": "15.00%",
+   "D": "21.00%"
+  },
+  "answer": "B",
+  "explanation": "26.00%.\nFormula: (1 + nominal) = (1 + real)(1 + inflation)\nStep 1: 1.05 × 1.20 = 1.26.\nWatch out: 25% is the approximation (real + inflation)."
+ },
+ {
+  "id": "FIN303-197",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "A deposit pays a nominal 18% while inflation is 12%. The exact real rate of interest is:",
+  "options": {
+   "A": "6.00%",
+   "B": "−5.08%",
+   "C": "5.36%",
+   "D": "30.00%"
+  },
+  "answer": "C",
+  "explanation": "5.36%.\nFormula: (1 + real) = (1 + nominal) ÷ (1 + inflation)\nStep 1: 1.18 ÷ 1.12 − 1 = 0.0536.\nWatch out: 6% is only the approximation."
+ },
+ {
+  "id": "FIN303-198",
+  "topic": "3. Interest Rates: Determinants, Theories and the Term Structure",
+  "question": "A perpetual security pays ₦12,000 a year. If market rates on similar securities are 16%, its price is:",
+  "options": {
+   "A": "₦100,000",
+   "B": "₦192,000",
+   "C": "₦10,344.83",
+   "D": "₦75,000"
+  },
+  "answer": "D",
+  "explanation": "₦75,000.\nFormula: Price = annual payment ÷ market rate\nStep 1: 12,000 ÷ 0.16 = 75,000.\nWatch out: Price falls when market rates rise."
+ },
+ {
+  "id": "FIN303-199",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "A firm has EBIT ₦10,000,000, interest ₦3,000,000 and a 30% tax rate. Its profit after tax is:",
+  "options": {
+   "A": "₦4,900,000",
+   "B": "₦7,000,000",
+   "C": "₦2,100,000",
+   "D": "₦4,000,000"
+  },
+  "answer": "A",
+  "explanation": "₦4,900,000.\nFormula: PAT = (EBIT − interest) × (1 − T)\nStep 1: PBT = 10,000,000 − 3,000,000 = 7,000,000.\nStep 2: Tax = 30% × 7,000,000 = 2,100,000; PAT = 4,900,000.\nWatch out: Interest is deducted before tax."
+ },
+ {
+  "id": "FIN303-200",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "EBIT is ₦6,000,000, depreciation ₦2,000,000 and the tax rate 30%. Operating cash flow (OCF) is:",
+  "options": {
+   "A": "₦4,200,000",
+   "B": "₦6,200,000",
+   "C": "₦8,000,000",
+   "D": "₦5,600,000"
+  },
+  "answer": "B",
+  "explanation": "₦6,200,000.\nFormula: OCF = EBIT(1 − T) + depreciation\nStep 1: 6,000,000 × 0.70 = 4,200,000.\nStep 2: 4,200,000 + 2,000,000 = 6,200,000.\nWatch out: Depreciation is added back because it uses no cash."
+ },
+ {
+  "id": "FIN303-201",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "OCF is ₦6,200,000, capital expenditure ₦3,000,000 and net working capital rises by ₦500,000. Free cash flow is:",
+  "options": {
+   "A": "₦3,200,000",
+   "B": "₦3,700,000",
+   "C": "₦2,700,000",
+   "D": "₦9,700,000"
+  },
+  "answer": "C",
+  "explanation": "₦2,700,000.\nFormula: FCF = OCF − capex − increase in NWC\nStep 1: 6,200,000 − 3,000,000 − 500,000 = 2,700,000.\nWatch out: An increase in working capital uses cash."
+ },
+ {
+  "id": "FIN303-202",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "Profit after tax is ₦3,500,000 and depreciation ₦1,500,000. The simple net cash flow is:",
+  "options": {
+   "A": "₦2,000,000",
+   "B": "₦3,500,000",
+   "C": "₦1,500,000",
+   "D": "₦5,000,000"
+  },
+  "answer": "D",
+  "explanation": "₦5,000,000.\nFormula: NCF = PAT + depreciation\nStep 1: 3,500,000 + 1,500,000 = 5,000,000.\nWatch out: Add back, do not subtract, depreciation."
+ },
+ {
+  "id": "FIN303-203",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "An asset costs ₦8,000,000, has a residual value of ₦500,000 and a life of 5 years. The straight-line charge is:",
+  "options": {
+   "A": "₦1,500,000",
+   "B": "₦1,600,000",
+   "C": "₦1,700,000",
+   "D": "₦1,400,000"
+  },
+  "answer": "A",
+  "explanation": "₦1,500,000 a year.\nFormula: (Cost − residual) ÷ life\nStep 1: (8,000,000 − 500,000) ÷ 5 = 1,500,000.\nWatch out: ₦1,600,000 ignores the residual value."
+ },
+ {
+  "id": "FIN303-204",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "An asset costing ₦5,000,000 is depreciated at 25% reducing balance. The charge in year 2 is:",
+  "options": {
+   "A": "₦1,250,000",
+   "B": "₦937,500",
+   "C": "₦625,000",
+   "D": "₦2,500,000"
+  },
+  "answer": "B",
+  "explanation": "₦937,500.\nFormula: Charge = rate × opening NBV\nStep 1: Year 1: 25% × 5,000,000 = 1,250,000; NBV 3,750,000.\nStep 2: Year 2: 25% × 3,750,000 = 937,500.\nWatch out: Apply the rate to the reduced balance, not to cost."
+ },
+ {
+  "id": "FIN303-205",
+  "topic": "4. Financial Statements, Cash Flow, Taxes and Depreciation",
+  "question": "A company pays interest of ₦4,000,000 and the tax rate is 30%. The interest tax shield is:",
+  "options": {
+   "A": "₦2,800,000",
+   "B": "₦4,000,000",
+   "C": "₦1,200,000",
+   "D": "₦400,000"
+  },
+  "answer": "C",
+  "explanation": "₦1,200,000.\nFormula: Tax shield = interest × tax rate\nStep 1: 4,000,000 × 0.30 = 1,200,000.\nWatch out: ₦2,800,000 is the after-tax cost of the interest."
+ },
+ {
+  "id": "FIN303-206",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "In a sources and uses statement, which of these is a SOURCE of funds?",
+  "options": {
+   "A": "An increase in receivables",
+   "B": "A repayment of a loan",
+   "C": "Payment of dividends",
+   "D": "A decrease in inventory"
+  },
+  "answer": "D",
+  "explanation": "A decrease in inventory.\nFormula: Source = decrease in an asset or increase in a liability or equity\nStep 1: Selling down inventory releases funds.\nWatch out: An increase in an asset is a use."
+ },
+ {
+  "id": "FIN303-207",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "Net non-current assets rose by ₦7,000,000 and depreciation for the year was ₦2,500,000. Gross capital expenditure was:",
+  "options": {
+   "A": "₦9,500,000",
+   "B": "₦4,500,000",
+   "C": "₦7,000,000",
+   "D": "₦2,500,000"
+  },
+  "answer": "A",
+  "explanation": "₦9,500,000.\nFormula: Gross capex = increase in net non-current assets + depreciation\nStep 1: 7,000,000 + 2,500,000 = 9,500,000.\nWatch out: Depreciation reduced the net figure, so add it back."
+ },
+ {
+  "id": "FIN303-208",
+  "topic": "5. The Sources and Uses of Funds Statement",
+  "question": "Profit after tax is ₦6,000,000, dividends ₦2,000,000 and depreciation ₦1,800,000. Funds from operations are:",
+  "options": {
+   "A": "₦5,800,000",
+   "B": "₦7,800,000",
+   "C": "₦4,000,000",
+   "D": "₦9,800,000"
+  },
+  "answer": "B",
+  "explanation": "₦7,800,000.\nFormula: Funds from operations = PAT + depreciation\nStep 1: 6,000,000 + 1,800,000 = 7,800,000.\nWatch out: Dividends are a use, not a deduction from funds from operations."
+ },
+ {
+  "id": "FIN303-209",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Current assets are ₦18,000,000 (inventory ₦8,000,000) and current liabilities ₦8,000,000. The quick ratio is:",
+  "options": {
+   "A": "2.25 times",
+   "B": "1.00 times",
+   "C": "1.25 times",
+   "D": "0.80 times"
+  },
+  "answer": "C",
+  "explanation": "1.25 times.\nFormula: Quick ratio = (CA − inventory) ÷ CL\nStep 1: (18,000,000 − 8,000,000) ÷ 8,000,000 = 1.25.\nWatch out: 2.25 is the current ratio."
+ },
+ {
+  "id": "FIN303-210",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Cost of sales is ₦36,000,000 and inventory ₦9,000,000. Inventory days (365-day year) are:",
+  "options": {
+   "A": "4 days",
+   "B": "73 days",
+   "C": "60 days",
+   "D": "91.25 days"
+  },
+  "answer": "D",
+  "explanation": "91.25 days.\nFormula: Inventory turnover = cost of sales ÷ inventory; days = 365 ÷ turnover\nStep 1: Turnover = 36 ÷ 9 = 4 times.\nStep 2: 365 ÷ 4 = 91.25 days.\nWatch out: 4 is the turnover, not the days."
+ },
+ {
+  "id": "FIN303-211",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Receivables are ₦6,000,000 and sales ₦48,000,000. Days sales outstanding (365-day year) are:",
+  "options": {
+   "A": "45.62 days",
+   "B": "8.00 days",
+   "C": "30.00 days",
+   "D": "60.00 days"
+  },
+  "answer": "A",
+  "explanation": "45.62 days.\nFormula: DSO = receivables ÷ sales × 365\nStep 1: 6 ÷ 48 × 365 = 45.62.\nWatch out: 8 is receivables turnover (sales ÷ receivables)."
+ },
+ {
+  "id": "FIN303-212",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "EBIT is ₦12,000,000 and interest ₦2,400,000. Times interest earned is:",
+  "options": {
+   "A": "0.2 times",
+   "B": "5 times",
+   "C": "4 times",
+   "D": "6 times"
+  },
+  "answer": "B",
+  "explanation": "5 times.\nFormula: TIE = EBIT ÷ interest\nStep 1: 12,000,000 ÷ 2,400,000 = 5.\nWatch out: Use EBIT, not profit after tax."
+ },
+ {
+  "id": "FIN303-213",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "PAT is ₦6,000,000, sales ₦50,000,000, total assets ₦40,000,000 and equity ₦25,000,000. ROE is:",
+  "options": {
+   "A": "12.00%",
+   "B": "15.00%",
+   "C": "24.00%",
+   "D": "20.00%"
+  },
+  "answer": "C",
+  "explanation": "24.00%.\nFormula: ROE = PAT ÷ equity\nStep 1: 6,000,000 ÷ 25,000,000 = 0.24.\nWatch out: 15% is ROA; 12% is the net margin."
+ },
+ {
+  "id": "FIN303-214",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "Net profit margin 10%, total asset turnover 1.5 and equity multiplier 2. By Du Pont, ROE is:",
+  "options": {
+   "A": "15%",
+   "B": "20%",
+   "C": "3%",
+   "D": "30%"
+  },
+  "answer": "D",
+  "explanation": "30%.\nFormula: ROE = margin × asset turnover × equity multiplier\nStep 1: 0.10 × 1.5 × 2 = 0.30.\nWatch out: 15% is ROA (margin × turnover)."
+ },
+ {
+  "id": "FIN303-215",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "EPS is ₦1.60 and the share price ₦24. The P/E ratio is:",
+  "options": {
+   "A": "15 times",
+   "B": "0.067 times",
+   "C": "38.4 times",
+   "D": "25.6 times"
+  },
+  "answer": "A",
+  "explanation": "15 times.\nFormula: P/E = price ÷ EPS\nStep 1: 24 ÷ 1.60 = 15.\nWatch out: Divide price by EPS, not the reverse."
+ },
+ {
+  "id": "FIN303-216",
+  "topic": "6. Financial Ratio Analysis",
+  "question": "DPS is ₦0.60, EPS ₦1.50 and the share price ₦12. The dividend yield is:",
+  "options": {
+   "A": "40.00%",
+   "B": "5.00%",
+   "C": "12.50%",
+   "D": "2.50%"
+  },
+  "answer": "B",
+  "explanation": "5.00%.\nFormula: Dividend yield = DPS ÷ share price\nStep 1: 0.60 ÷ 12 = 0.05.\nWatch out: 40% is the payout ratio (DPS ÷ EPS)."
+ },
+ {
+  "id": "FIN303-217",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "Sales rise from ₦200m to ₦250m. Assets that vary with sales are ₦120m and spontaneous liabilities ₦30m. The margin is 6% and the retention ratio 50%. The AFN is:",
+  "options": {
+   "A": "₦22.5m",
+   "B": "₦7.5m",
+   "C": "₦15.0m",
+   "D": "₦30.0m"
+  },
+  "answer": "C",
+  "explanation": "₦15.0m.\nFormula: AFN = (A/S₀)ΔS − (L/S₀)ΔS − M × S₁ × b\nStep 1: A/S₀ = 0.6; L/S₀ = 0.15; ΔS = 50.\nStep 2: 0.6 × 50 = 30; 0.15 × 50 = 7.5; 0.06 × 250 × 0.5 = 7.5.\nStep 3: AFN = 30 − 7.5 − 7.5 = 15.\nWatch out: Retained earnings use NEXT year's sales (₦250m)."
+ },
+ {
+  "id": "FIN303-218",
+  "topic": "7. Financial Planning and Forecasting",
+  "question": "Which change RAISES a firm's additional funds needed (AFN)?",
+  "options": {
+   "A": "A higher profit margin",
+   "B": "More spontaneous liabilities",
+   "C": "Slower sales growth",
+   "D": "A higher dividend payout ratio"
+  },
+  "answer": "D",
+  "explanation": "A higher dividend payout ratio.\nFormula: AFN = (A/S₀)ΔS − (L/S₀)ΔS − M × S₁ × b\nStep 1: A higher payout means a lower retention ratio b, so less internal finance.\nWatch out: A higher margin and more spontaneous liabilities reduce AFN."
+ },
+ {
+  "id": "FIN303-219",
+  "topic": "8. The Time Value of Money",
+  "question": "₦250,000 is invested for 4 years at 12% compound. The future value is:",
+  "options": {
+   "A": "₦393,379.84",
+   "B": "₦370,000",
+   "C": "₦351,232.00",
+   "D": "₦158,879.52"
+  },
+  "answer": "A",
+  "explanation": "₦393,379.84.\nFormula: FV = PV(1 + r)ⁿ\nStep 1: 1.12⁴ = 1.57351936.\nStep 2: 250,000 × 1.57351936 = ₦393,379.84.\nWatch out: ₦370,000 is simple interest."
+ },
+ {
+  "id": "FIN303-220",
+  "topic": "8. The Time Value of Money",
+  "question": "The present value of ₦2,000,000 receivable in 4 years at 15% is:",
+  "options": {
+   "A": "₦3,498,012.50",
+   "B": "₦1,143,506.49",
+   "C": "₦1,250,000.00",
+   "D": "₦1,315,032.46"
+  },
+  "answer": "B",
+  "explanation": "₦1,143,506.49.\nFormula: PV = FV ÷ (1 + r)ⁿ\nStep 1: 1.15⁴ = 1.74900625.\nStep 2: 2,000,000 ÷ 1.74900625 = ₦1,143,506.49.\nWatch out: Discount for the full 4 years."
+ },
+ {
+  "id": "FIN303-221",
+  "topic": "8. The Time Value of Money",
+  "question": "A loan is quoted at 24% a year compounded monthly. The effective annual rate is:",
+  "options": {
+   "A": "24.00%",
+   "B": "26.25%",
+   "C": "26.82%",
+   "D": "2.00%"
+  },
+  "answer": "C",
+  "explanation": "26.82%.\nFormula: EAR = (1 + r/m)^m − 1\nStep 1: 1.02¹² = 1.268242.\nStep 2: EAR = 0.268242.\nWatch out: The EAR exceeds the quoted rate when compounding is more frequent."
+ },
+ {
+  "id": "FIN303-222",
+  "topic": "8. The Time Value of Money",
+  "question": "₦50,000 is saved at the end of each year for 5 years at 10%. The amount after 5 years is:",
+  "options": {
+   "A": "₦250,000",
+   "B": "₦189,539.34",
+   "C": "₦335,780.50",
+   "D": "₦305,255.00"
+  },
+  "answer": "D",
+  "explanation": "₦305,255.00.\nFormula: FVA = PMT[(1 + r)ⁿ − 1] ÷ r\nStep 1: FVIFA = (1.61051 − 1) ÷ 0.1 = 6.1051.\nStep 2: 50,000 × 6.1051 = ₦305,255.00.\nWatch out: ₦335,780.50 would be an annuity due (payments at the start)."
+ },
+ {
+  "id": "FIN303-223",
+  "topic": "8. The Time Value of Money",
+  "question": "The present value of ₦80,000 a year for 4 years (end of year) at 12% is:",
+  "options": {
+   "A": "₦242,987.95",
+   "B": "₦320,000",
+   "C": "₦272,146.50",
+   "D": "₦666,666.67"
+  },
+  "answer": "A",
+  "explanation": "₦242,987.95.\nFormula: PVA = PMT × [1 − (1 + r)⁻ⁿ] ÷ r\nStep 1: PVIFA(12%, 4) = 3.037349.\nStep 2: 80,000 × 3.037349 = ₦242,987.95.\nWatch out: Multiplying by 1.12 gives the annuity-due value."
+ },
+ {
+  "id": "FIN303-224",
+  "topic": "8. The Time Value of Money",
+  "question": "Rent of ₦600,000 a year is paid at the START of each year for 3 years. At 10%, its present value is:",
+  "options": {
+   "A": "₦1,492,111.19",
+   "B": "₦1,641,322.31",
+   "C": "₦1,800,000",
+   "D": "₦1,356,464.72"
+  },
+  "answer": "B",
+  "explanation": "₦1,641,322.31.\nFormula: Annuity due = ordinary annuity × (1 + r)\nStep 1: Ordinary: 600,000 × 2.486852 = ₦1,492,111.19.\nStep 2: × 1.1 = ₦1,641,322.31.\nWatch out: Payments in advance are worth more than payments in arrears."
+ },
+ {
+  "id": "FIN303-225",
+  "topic": "8. The Time Value of Money",
+  "question": "A perpetuity pays ₦45,000 a year and the discount rate is 9%. Its present value is:",
+  "options": {
+   "A": "₦405,000",
+   "B": "₦41,284.40",
+   "C": "₦500,000",
+   "D": "₦545,000"
+  },
+  "answer": "C",
+  "explanation": "₦500,000.\nFormula: PV = PMT ÷ r\nStep 1: 45,000 ÷ 0.09 = 500,000.\nWatch out: Divide by the rate; do not multiply."
+ },
+ {
+  "id": "FIN303-226",
+  "topic": "8. The Time Value of Money",
+  "question": "₦2,000,000 is borrowed at 12% and repaid by 4 equal end-of-year instalments. The instalment is:",
+  "options": {
+   "A": "₦500,000",
+   "B": "₦560,000",
+   "C": "₦786,759.68",
+   "D": "₦658,468.87"
+  },
+  "answer": "D",
+  "explanation": "₦658,468.87.\nFormula: PMT = loan ÷ PVIFA\nStep 1: PVIFA(12%, 4) = 3.037349.\nStep 2: 2,000,000 ÷ 3.037349 = ₦658,468.87.\nWatch out: ₦500,000 ignores interest."
+ },
+ {
+  "id": "FIN303-227",
+  "topic": "8. The Time Value of Money",
+  "question": "A loan of ₦2,000,000 at 12% is repaid by 4 equal end-of-year instalments of ₦658,468.87. The principal repaid in year 1 is:",
+  "options": {
+   "A": "₦418,468.87",
+   "B": "₦240,000",
+   "C": "₦658,468.87",
+   "D": "₦500,000"
+  },
+  "answer": "A",
+  "explanation": "₦418,468.87.\nFormula: Principal = instalment − interest on opening balance\nStep 1: Interest = 12% × 2,000,000 = 240,000.\nStep 2: Principal = ₦658,468.87 − 240,000 = ₦418,468.87.\nWatch out: Interest is charged on the opening balance."
+ },
+ {
+  "id": "FIN303-228",
+  "topic": "8. The Time Value of Money",
+  "question": "Using the rule of 72, money invested at 8% a year doubles in about:",
+  "options": {
+   "A": "8 years",
+   "B": "9 years",
+   "C": "12 years",
+   "D": "5.76 years"
+  },
+  "answer": "B",
+  "explanation": "9 years.\nFormula: Years to double ≈ 72 ÷ rate (%)\nStep 1: 72 ÷ 8 = 9.\nWatch out: Divide 72 by the rate in percent."
+ },
+ {
+  "id": "FIN303-229",
+  "topic": "9. Risk and Rates of Return",
+  "question": "A share bought at ₦40 pays a dividend of ₦2 and is sold a year later at ₦46. The holding period return is:",
+  "options": {
+   "A": "15%",
+   "B": "5%",
+   "C": "20%",
+   "D": "13.04%"
+  },
+  "answer": "C",
+  "explanation": "20%.\nFormula: HPR = (D + P₁ − P₀) ÷ P₀\nStep 1: (2 + 46 − 40) ÷ 40 = 8 ÷ 40 = 0.20.\nWatch out: 15% leaves out the dividend."
+ },
+ {
+  "id": "FIN303-230",
+  "topic": "9. Risk and Rates of Return",
+  "question": "A share returns 30% (probability 0.3), 12% (0.5) or −6% (0.2). Its expected return is:",
+  "options": {
+   "A": "12.00%",
+   "B": "18.00%",
+   "C": "15.00%",
+   "D": "13.80%"
+  },
+  "answer": "D",
+  "explanation": "13.80%.\nFormula: Expected return = Σ p × r\nStep 1: 0.3 × 30 + 0.5 × 12 + 0.2 × (−6) = 9 + 6 − 1.2 = 13.8.\nWatch out: 12% is the simple average; weight each return by its probability."
+ },
+ {
+  "id": "FIN303-231",
+  "topic": "9. Risk and Rates of Return",
+  "question": "A share returns 30% (probability 0.3), 12% (0.5) or −6% (0.2); its expected return is 13.8%. Its standard deviation is:",
+  "options": {
+   "A": "12.60%",
+   "B": "158.76%",
+   "C": "13.80%",
+   "D": "18.00%"
+  },
+  "answer": "A",
+  "explanation": "12.60%.\nFormula: σ = √[Σ p(r − expected)²]\nStep 1: Deviations: 16.2, −1.8, −19.8.\nStep 2: Variance = 0.3 × 262.44 + 0.5 × 3.24 + 0.2 × 392.04 = 78.732 + 1.62 + 78.408 = 158.76.\nStep 3: σ = √158.76 = 12.60%.\nWatch out: 158.76 is the variance; take the square root."
+ },
+ {
+  "id": "FIN303-232",
+  "topic": "9. Risk and Rates of Return",
+  "question": "Share A has expected return 15% and σ 12%; share B has expected return 20% and σ 14%. By the coefficient of variation:",
+  "options": {
+   "A": "A is less risky per unit of return (CV 0.80 vs 0.70)",
+   "B": "B is less risky per unit of return (CV 0.70 vs 0.80)",
+   "C": "Both are equally risky",
+   "D": "A is less risky because its σ is lower"
+  },
+  "answer": "B",
+  "explanation": "B is less risky per unit of return.\nFormula: CV = σ ÷ expected return\nStep 1: A: 12 ÷ 15 = 0.80.\nStep 2: B: 14 ÷ 20 = 0.70.\nWatch out: When returns differ, compare CV, not σ."
+ },
+ {
+  "id": "FIN303-233",
+  "topic": "9. Risk and Rates of Return",
+  "question": "A portfolio holds 30% in a share with β = 1.5 and 70% in one with β = 0.9. The portfolio beta is:",
+  "options": {
+   "A": "1.20",
+   "B": "2.40",
+   "C": "1.08",
+   "D": "1.32"
+  },
+  "answer": "C",
+  "explanation": "1.08.\nFormula: βp = Σ weight × β\nStep 1: 0.3 × 1.5 + 0.7 × 0.9 = 0.45 + 0.63 = 1.08.\nWatch out: 1.20 is the simple average, ignoring the weights."
+ },
+ {
+  "id": "FIN303-234",
+  "topic": "9. Risk and Rates of Return",
+  "question": "Rf = 8%, Rm = 15% and β = 1.4. The CAPM required return is:",
+  "options": {
+   "A": "21.0%",
+   "B": "9.8%",
+   "C": "29.0%",
+   "D": "17.8%"
+  },
+  "answer": "D",
+  "explanation": "17.8%.\nFormula: Required return = Rf + β(Rm − Rf)\nStep 1: 8% + 1.4 × 7% = 8% + 9.8% = 17.8%.\nWatch out: 21% multiplies Rm, not the premium, by β."
+ },
+ {
+  "id": "FIN303-235",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A ₦1,000 bond pays a 10% annual coupon for 4 years. The required return is 12%. Its value is:",
+  "options": {
+   "A": "₦939.25",
+   "B": "₦1,000",
+   "C": "₦1,060.75",
+   "D": "₦635.52"
+  },
+  "answer": "A",
+  "explanation": "₦939.25 (a discount bond).\nFormula: Value = I × PVIFA + M × PVIF\nStep 1: PVIFA(12%, 4) = 3.037349; PVIF = 0.635518.\nStep 2: 100 × 3.037349 + 1,000 × 0.635518 = ₦939.25.\nWatch out: Coupon below required return → price below par."
+ },
+ {
+  "id": "FIN303-236",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A bond's coupon rate is 15% and investors' required return is 11%. The bond will sell:",
+  "options": {
+   "A": "At par",
+   "B": "At a premium to par",
+   "C": "At a discount to par",
+   "D": "At zero"
+  },
+  "answer": "B",
+  "explanation": "At a premium.\nFormula: Coupon > required return → premium\nStep 1: Investors pay more than par for above-market coupons.\nWatch out: Discount bonds have coupons below the required return."
+ },
+ {
+  "id": "FIN303-237",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A 6-year ₦1,000 zero coupon bond is priced at a 9% required return. Its value is:",
+  "options": {
+   "A": "₦1,000",
+   "B": "₦649.35",
+   "C": "₦596.27",
+   "D": "₦567.87"
+  },
+  "answer": "C",
+  "explanation": "₦596.27.\nFormula: Value = M ÷ (1 + kd)ⁿ\nStep 1: 1.09⁶ = 1.677100.\nStep 2: 1,000 ÷ 1.677100 = ₦596.27.\nWatch out: Compound the rate; 1.54 is simple interest."
+ },
+ {
+  "id": "FIN303-238",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A ₦1,000, 10% bond pays coupons half-yearly and matures in 4 years. The required return is 12% a year. Its value is:",
+  "options": {
+   "A": "₦939.25",
+   "B": "₦652.27",
+   "C": "₦1,000",
+   "D": "₦937.90"
+  },
+  "answer": "D",
+  "explanation": "₦937.90.\nFormula: Value = (I/2) × PVIFA(kd/2, 2n) + M × PVIF(kd/2, 2n)\nStep 1: ₦50 every half-year for 8 periods at 6%.\nStep 2: 50 × 6.209794 + 1,000 × 0.627412 = ₦937.90.\nWatch out: Halve the coupon and the rate; double the periods."
+ },
+ {
+  "id": "FIN303-239",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A bond with an annual coupon of ₦90 trades at ₦900. Its current yield is:",
+  "options": {
+   "A": "10.00%",
+   "B": "9.00%",
+   "C": "11.11%",
+   "D": "8.10%"
+  },
+  "answer": "A",
+  "explanation": "10.00%.\nFormula: Current yield = coupon ÷ price\nStep 1: 90 ÷ 900 = 0.10.\nWatch out: 9% is the coupon rate on a ₦1,000 par."
+ },
+ {
+  "id": "FIN303-240",
+  "topic": "10. Bonds and Their Valuation",
+  "question": "A ₦1,000 bond with an 8% annual coupon and 4 years to maturity sells at ₦920. Its approximate YTM is:",
+  "options": {
+   "A": "8.00%",
+   "B": "10.42%",
+   "C": "8.70%",
+   "D": "17.39%"
+  },
+  "answer": "B",
+  "explanation": "10.42%.\nFormula: Approx. YTM = [I + (M − P) ÷ n] ÷ [(M + P) ÷ 2]\nStep 1: (80 + 80 ÷ 4) = 100.\nStep 2: (1,000 + 920) ÷ 2 = 960.\nStep 3: 100 ÷ 960 = 0.1042.\nWatch out: 8.70% is only the current yield."
+ },
+ {
+  "id": "FIN303-241",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "An irredeemable preference share pays ₦2.70 a year and the required return is 15%. Its value is:",
+  "options": {
+   "A": "₦40.50",
+   "B": "₦2.35",
+   "C": "₦18.00",
+   "D": "₦15.00"
+  },
+  "answer": "C",
+  "explanation": "₦18.00.\nFormula: Value = dividend ÷ required return\nStep 1: 2.70 ÷ 0.15 = 18.\nWatch out: Divide by the required return."
+ },
+ {
+  "id": "FIN303-242",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "A company has just paid a dividend of ₦3.00. Growth is 6% forever and the required return 14%. The share price is:",
+  "options": {
+   "A": "₦37.50",
+   "B": "₦21.43",
+   "C": "₦22.71",
+   "D": "₦39.75"
+  },
+  "answer": "D",
+  "explanation": "₦39.75.\nFormula: P₀ = D₁ ÷ (ks − g)\nStep 1: D₁ = 3.00 × 1.06 = 3.18.\nStep 2: 3.18 ÷ 0.08 = 39.75.\nWatch out: ₦37.50 uses D₀ instead of D₁."
+ },
+ {
+  "id": "FIN303-243",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "A share sells for ₦40 and next year's dividend is ₦3.20. Dividends grow at 6%. The expected return is:",
+  "options": {
+   "A": "14.00%",
+   "B": "8.00%",
+   "C": "6.00%",
+   "D": "13.48%"
+  },
+  "answer": "A",
+  "explanation": "14.00%.\nFormula: ks = D₁ ÷ P₀ + g\nStep 1: 3.20 ÷ 40 = 8%.\nStep 2: 8% + 6% = 14%.\nWatch out: Add the growth rate to the dividend yield."
+ },
+ {
+  "id": "FIN303-244",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "D₀ = ₦2.00; dividends grow 25% for 2 years, then 4% forever; ks = 14%. The share price today is:",
+  "options": {
+   "A": "₦32.50",
+   "B": "₦29.61",
+   "C": "₦20.80",
+   "D": "₦4.60"
+  },
+  "answer": "B",
+  "explanation": "₦29.61.\nFormula: P₂ = D₃ ÷ (ks − g); P₀ = D₁/1.14 + (D₂ + P₂)/1.14²\nStep 1: D₁ = 2.50; D₂ = 3.125; D₃ = 3.25.\nStep 2: P₂ = 3.25 ÷ 0.10 = 32.50.\nStep 3: P₀ = 2.50 ÷ 1.14 + (3.125 + 32.50) ÷ 1.2996 = ₦29.61.\nWatch out: Discount P₂ for 2 years, not 3."
+ },
+ {
+  "id": "FIN303-245",
+  "topic": "11. Stocks and Their Valuation",
+  "question": "A share has expected EPS of ₦3.20 and the industry P/E is 7.5. Its estimated value is:",
+  "options": {
+   "A": "₦0.43",
+   "B": "₦10.70",
+   "C": "₦24.00",
+   "D": "₦32.00"
+  },
+  "answer": "C",
+  "explanation": "₦24.00.\nFormula: Value = EPS × P/E\nStep 1: 3.20 × 7.5 = 24.\nWatch out: Multiply, do not divide."
+ },
+ {
+  "id": "FIN303-246",
+  "topic": "12. The Cost of Capital",
+  "question": "The before-tax cost of debt is 18% and the tax rate 30%. The after-tax cost of debt is:",
+  "options": {
+   "A": "18.0%",
+   "B": "5.4%",
+   "C": "25.7%",
+   "D": "12.6%"
+  },
+  "answer": "D",
+  "explanation": "12.6%.\nFormula: kd(1 − T)\nStep 1: 18% × 0.70 = 12.6%.\nWatch out: 5.4% is the tax saving, not the cost."
+ },
+ {
+  "id": "FIN303-247",
+  "topic": "12. The Cost of Capital",
+  "question": "A preference share pays ₦2.40 and the firm would net ₦16 per share. The cost of preference shares is:",
+  "options": {
+   "A": "15.0%",
+   "B": "10.5%",
+   "C": "21.4%",
+   "D": "13.3%"
+  },
+  "answer": "A",
+  "explanation": "15.0%.\nFormula: kp = dividend ÷ net price\nStep 1: 2.40 ÷ 16 = 0.15.\nWatch out: No tax adjustment for preference shares."
+ },
+ {
+  "id": "FIN303-248",
+  "topic": "12. The Cost of Capital",
+  "question": "D₁ = ₦1.50, P₀ = ₦20, g = 6% and flotation costs are 10%. The cost of new ordinary shares is:",
+  "options": {
+   "A": "13.50%",
+   "B": "14.33%",
+   "C": "12.75%",
+   "D": "16.00%"
+  },
+  "answer": "B",
+  "explanation": "14.33%.\nFormula: ke = D₁ ÷ [P₀(1 − F)] + g\nStep 1: Net price = 20 × 0.9 = 18.\nStep 2: 1.50 ÷ 18 = 8.33%; + 6% = 14.33%.\nWatch out: 13.50% is ks (ignores flotation costs)."
+ },
+ {
+  "id": "FIN303-249",
+  "topic": "12. The Cost of Capital",
+  "question": "Weights: debt 40%, preference 10%, equity 50%. kd = 12% before tax (T = 30%), kp = 14%, ks = 18%. The WACC is:",
+  "options": {
+   "A": "15.20%",
+   "B": "14.67%",
+   "C": "13.76%",
+   "D": "11.84%"
+  },
+  "answer": "C",
+  "explanation": "13.76%.\nFormula: WACC = wd × kd(1 − T) + wp × kp + we × ks\nStep 1: 0.4 × 8.4% = 3.36%; 0.1 × 14% = 1.40%; 0.5 × 18% = 9.00%.\nStep 2: Total = 13.76%.\nWatch out: Only the cost of debt is reduced for tax."
+ },
+ {
+  "id": "FIN303-250",
+  "topic": "12. The Cost of Capital",
+  "question": "Market values: debt ₦30m, equity ₦70m. After-tax kd = 9%, ks = 16%. The WACC is:",
+  "options": {
+   "A": "12.50%",
+   "B": "25.00%",
+   "C": "14.20%",
+   "D": "13.90%"
+  },
+  "answer": "D",
+  "explanation": "13.90%.\nFormula: WACC = Σ weight × cost\nStep 1: Weights 30% and 70%.\nStep 2: 0.3 × 9% + 0.7 × 16% = 2.7% + 11.2% = 13.9%.\nWatch out: 12.5% is the simple average."
+ },
+ {
+  "id": "FIN303-251",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "A project costs ₦800,000 and returns ₦250,000, ₦300,000, ₦350,000 and ₦200,000 in years 1–4. Its payback period is:",
+  "options": {
+   "A": "2.71 years",
+   "B": "2.50 years",
+   "C": "3.00 years",
+   "D": "3.20 years"
+  },
+  "answer": "A",
+  "explanation": "2.71 years.\nFormula: Payback = years before recovery + unrecovered ÷ next cash flow\nStep 1: After 2 years: 550,000; 250,000 still needed.\nStep 2: 250,000 ÷ 350,000 = 0.71; payback = 2.71 years.\nWatch out: Do not average the cash flows."
+ },
+ {
+  "id": "FIN303-252",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "A project costs ₦800,000 and returns ₦250,000, ₦300,000, ₦350,000 and ₦200,000 in years 1–4. At 10% its NPV is:",
+  "options": {
+   "A": "₦300,000",
+   "B": "₦74,769.48",
+   "C": "₦38,599.15",
+   "D": "₦874,769.48"
+  },
+  "answer": "B",
+  "explanation": "₦74,769.48.\nFormula: NPV = Σ CFₜ ÷ (1.1)ᵗ − 800,000\nStep 1: PVs: 227,272.73; 247,933.88; 262,960.18; 136,602.69.\nStep 2: Sum − 800,000 = ₦74,769.48.\nWatch out: ₦300,000 is the undiscounted surplus."
+ },
+ {
+  "id": "FIN303-253",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "A project costs ₦800,000 and the PV of its inflows at 10% is ₦874,769.48. The profitability index is:",
+  "options": {
+   "A": "0.09",
+   "B": "0.91",
+   "C": "1.09",
+   "D": "1.38"
+  },
+  "answer": "C",
+  "explanation": "1.09: accept.\nFormula: PI = PV of inflows ÷ outlay\nStep 1: 874,769.48 ÷ 800,000.\nWatch out: PI uses the PV of inflows, not the NPV."
+ },
+ {
+  "id": "FIN303-254",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "A project costs ₦600,000 and earns average accounting profit of ₦45,000 a year with no salvage value. ARR on average investment is:",
+  "options": {
+   "A": "7.5%",
+   "B": "13.3%",
+   "C": "30%",
+   "D": "15%"
+  },
+  "answer": "D",
+  "explanation": "15%.\nFormula: ARR = average profit ÷ average investment\nStep 1: Average investment = 600,000 ÷ 2 = 300,000.\nStep 2: 45,000 ÷ 300,000 = 0.15.\nWatch out: 7.5% uses the initial investment."
+ },
+ {
+  "id": "FIN303-255",
+  "topic": "13. Basics of Capital Budgeting",
+  "question": "A project's NPV is ₦30,000 at 16% and −₦12,000 at 18%. Its IRR by interpolation is about:",
+  "options": {
+   "A": "17.43%",
+   "B": "17.00%",
+   "C": "16.57%",
+   "D": "18.71%"
+  },
+  "answer": "A",
+  "explanation": "17.43%.\nFormula: IRR ≈ low + [NPV low ÷ (NPV low − NPV high)] × (high − low)\nStep 1: 30,000 ÷ 42,000 = 0.7143.\nStep 2: 16% + 0.7143 × 2% = 17.43%.\nWatch out: The gap is 2 percentage points, not 1."
+ },
+ {
+  "id": "FIN303-256",
+  "topic": "14. Working Capital Management",
+  "question": "Inventory ₦6,000,000; cost of sales ₦36,500,000; receivables ₦8,000,000; sales ₦73,000,000; payables ₦3,000,000. The cash conversion cycle is:",
+  "options": {
+   "A": "130 days",
+   "B": "70 days",
+   "C": "100 days",
+   "D": "90 days"
+  },
+  "answer": "B",
+  "explanation": "70 days.\nFormula: CCC = inventory period + collection period − payables period\nStep 1: Inventory: 6 ÷ 36.5 × 365 = 60.\nStep 2: Collection: 8 ÷ 73 × 365 = 40.\nStep 3: Payables: 3 ÷ 36.5 × 365 = 30.\nStep 4: CCC = 60 + 40 − 30 = 70.\nWatch out: 100 days is the operating cycle (before payables)."
+ },
+ {
+  "id": "FIN303-257",
+  "topic": "14. Working Capital Management",
+  "question": "Annual demand is 7,200 units, ordering cost ₦500 per order and holding cost ₦20 per unit a year. The EOQ is:",
+  "options": {
+   "A": "360,000 units",
+   "B": "424 units",
+   "C": "600 units",
+   "D": "720 units"
+  },
+  "answer": "C",
+  "explanation": "600 units.\nFormula: EOQ = √(2DO ÷ H)\nStep 1: 2 × 7,200 × 500 ÷ 20 = 360,000.\nStep 2: √360,000 = 600.\nWatch out: Take the square root."
+ },
+ {
+  "id": "FIN303-258",
+  "topic": "14. Working Capital Management",
+  "question": "With EOQ 600 units, demand 7,200 a year, ordering cost ₦500 and holding cost ₦20, total annual ordering plus holding cost is:",
+  "options": {
+   "A": "₦6,000",
+   "B": "₦3,600,000",
+   "C": "₦18,000",
+   "D": "₦12,000"
+  },
+  "answer": "D",
+  "explanation": "₦12,000.\nFormula: Ordering = (D ÷ Q) × O; holding = (Q ÷ 2) × H\nStep 1: Orders = 7,200 ÷ 600 = 12; ordering cost = 6,000.\nStep 2: Holding = 300 × 20 = 6,000; total 12,000.\nWatch out: At the EOQ the two costs are equal."
+ },
+ {
+  "id": "FIN303-259",
+  "topic": "14. Working Capital Management",
+  "question": "Current assets are ₦2,400,000 and current liabilities ₦1,500,000. Net working capital is:",
+  "options": {
+   "A": "₦900,000",
+   "B": "₦2,400,000",
+   "C": "₦3,900,000",
+   "D": "1.6 times"
+  },
+  "answer": "A",
+  "explanation": "₦900,000.\nFormula: Net WC = CA − CL\nStep 1: 2,400,000 − 1,500,000 = 900,000.\nWatch out: Gross working capital is ₦2,400,000."
+ },
+ {
+  "id": "FIN303-260",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "Baumol model: annual cash need ₦18,000,000, cost per transfer ₦400, interest rate 16%. The optimal transfer is:",
+  "options": {
+   "A": "₦212,132",
+   "B": "₦300,000",
+   "C": "₦90,000,000",
+   "D": "₦150,000"
+  },
+  "answer": "B",
+  "explanation": "₦300,000.\nFormula: C = √(2Tb ÷ i)\nStep 1: 2 × 18,000,000 × 400 ÷ 0.16 = 90,000,000,000.\nStep 2: √ = 300,000.\nWatch out: Remember the 2 in the formula."
+ },
+ {
+  "id": "FIN303-261",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "Sales are: March ₦500,000, April ₦600,000, May ₦800,000. Customers pay 30% in the month of sale, 50% the next month and 20% the month after. Collections in May are:",
+  "options": {
+   "A": "₦800,000",
+   "B": "₦560,000",
+   "C": "₦640,000",
+   "D": "₦620,000"
+  },
+  "answer": "C",
+  "explanation": "₦640,000.\nFormula: May collections = 30% × May + 50% × April + 20% × March\nStep 1: 0.3 × 800,000 = 240,000; 0.5 × 600,000 = 300,000; 0.2 × 500,000 = 100,000.\nStep 2: Total 640,000.\nWatch out: Match each percentage to the right month."
+ },
+ {
+  "id": "FIN303-262",
+  "topic": "15. Cash Management and the Cash Budget",
+  "question": "Opening cash is ₦150,000, receipts ₦900,000 and payments ₦1,120,000. The minimum balance is ₦100,000. The firm must borrow:",
+  "options": {
+   "A": "₦70,000",
+   "B": "₦220,000",
+   "C": "₦0",
+   "D": "₦170,000"
+  },
+  "answer": "D",
+  "explanation": "₦170,000.\nFormula: Closing = opening + receipts − payments; borrow = minimum − closing\nStep 1: 150,000 + 900,000 − 1,120,000 = −70,000.\nStep 2: 100,000 − (−70,000) = 170,000.\nWatch out: Borrow enough to restore the minimum balance."
+ },
+ {
+  "id": "FIN303-263",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "A company has 5,000,000 shares at ₦4.00 and makes a 1 for 5 rights issue at ₦3.40. The TERP is:",
+  "options": {
+   "A": "₦3.90",
+   "B": "₦3.70",
+   "C": "₦4.00",
+   "D": "₦3.40"
+  },
+  "answer": "A",
+  "explanation": "₦3.90.\nFormula: TERP = (value of existing shares + cash raised) ÷ total shares\nStep 1: New shares = 1,000,000; cash = 3,400,000.\nStep 2: (20,000,000 + 3,400,000) ÷ 6,000,000 = 3.90.\nWatch out: ₦3.70 is a simple average, ignoring the share numbers."
+ },
+ {
+  "id": "FIN303-264",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "A 1 for 5 rights issue at ₦3.40 gives a TERP of ₦3.90 (the share was ₦4.00 before). The value of a right per new share is:",
+  "options": {
+   "A": "₦0.10",
+   "B": "₦0.50",
+   "C": "₦0.60",
+   "D": "₦0.25"
+  },
+  "answer": "B",
+  "explanation": "₦0.50.\nFormula: Value of a right = TERP − subscription price\nStep 1: 3.90 − 3.40 = 0.50.\nWatch out: ₦0.10 is the fall in the share price (4.00 − 3.90)."
+ },
+ {
+  "id": "FIN303-265",
+  "topic": "16. Sources of Funds, Methods of Issue and Capital Formation",
+  "question": "A tender offer is for 5,000,000 shares. Bids: ₦8.00 for 1,500,000; ₦7.50 for 2,000,000; ₦7.00 for 2,500,000; ₦6.50 for 1,000,000. The striking price is:",
+  "options": {
+   "A": "₦7.50",
+   "B": "₦6.50",
+   "C": "₦7.00",
+   "D": "₦8.00"
+  },
+  "answer": "C",
+  "explanation": "₦7.00.\nFormula: Striking price = highest price at which cumulative demand ≥ shares offered\nStep 1: Cumulative: ₦8.00: 1.5m; ₦7.50: 3.5m; ₦7.00: 6.0m ≥ 5.0m.\nWatch out: At ₦7.50 demand (3.5m) is not enough."
+ },
+ {
+  "id": "FIN303-266",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "An asset costing ₦3,000,000 is leased for 4 years, rentals in arrears; the lessor requires 10%. The annual rental is:",
+  "options": {
+   "A": "₦750,000",
+   "B": "₦825,000",
+   "C": "₦860,374.92",
+   "D": "₦946,412.41"
+  },
+  "answer": "D",
+  "explanation": "₦946,412.41.\nFormula: Rental = cost ÷ PVIFA(r, n)\nStep 1: PVIFA(10%, 4) = 3.169865.\nStep 2: 3,000,000 ÷ 3.169865 = ₦946,412.41.\nWatch out: ₦750,000 ignores the lessor's return."
+ },
+ {
+  "id": "FIN303-267",
+  "topic": "17. Leasing and Hire Purchase",
+  "question": "A machine costs ₦2,800,000, or can be leased for ₦900,000 a year for 4 years (arrears). Borrowing costs 12%. Ignoring tax, the decision is:",
+  "options": {
+   "A": "Buy: PV of rentals ₦2,733,614.41 exceeds the price",
+   "B": "Buy: total rentals ₦3,600,000 exceed the price",
+   "C": "Lease: PV of rentals ₦2,733,614.41 is below the price",
+   "D": "Indifferent: the costs are equal"
+  },
+  "answer": "C",
+  "explanation": "Lease: PV of rentals (₦2,733,614.41) < ₦2,800,000.\nFormula: Compare PV of rentals at the borrowing rate with the price\nStep 1: PVIFA(12%, 4) = 3.037349.\nStep 2: 900,000 × 3.037349 = ₦2,733,614.41 < 2,800,000, so leasing is cheaper by ₦66,385.59.\nWatch out: Compare present values, not undiscounted totals."
+ }
+]

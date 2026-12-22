@@ -1,0 +1,289 @@
+[
+ {
+  "id": "BUA310-F001",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "2. Inventory Management",
+  "name": "Economic order quantity",
+  "formula": "EOQ = √(2DS ÷ H)"
+ },
+ {
+  "id": "BUA310-F002",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "2. Inventory Management",
+  "name": "Orders per year",
+  "formula": "D ÷ Q"
+ },
+ {
+  "id": "BUA310-F003",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "2. Inventory Management",
+  "name": "Average inventory",
+  "formula": "Q ÷ 2"
+ },
+ {
+  "id": "BUA310-F004",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "2. Inventory Management",
+  "name": "Total inventory cost",
+  "formula": "TIC = (D ÷ Q)S + (Q ÷ 2)H; at the EOQ, TIC = √(2DSH)"
+ },
+ {
+  "id": "BUA310-F005",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "2. Inventory Management",
+  "name": "Total cost",
+  "formula": "TC = PD + (D ÷ Q)S + (Q ÷ 2)H"
+ },
+ {
+  "id": "BUA310-F006",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "2. Inventory Management",
+  "name": "Holding cost from a %",
+  "formula": "H = holding rate × unit price"
+ },
+ {
+  "id": "BUA310-F007",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "2. Inventory Management",
+  "name": "Reorder level",
+  "formula": "Daily demand × lead time (days)"
+ },
+ {
+  "id": "BUA310-F008",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "3. Quantity Discounts, EPQ and Marginal Analysis",
+  "name": "Quantity discounts",
+  "formula": "At each price: EOQ; raise Q to the price-break minimum if EOQ is below it; choose the lowest TC"
+ },
+ {
+  "id": "BUA310-F009",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "3. Quantity Discounts, EPQ and Marginal Analysis",
+  "name": "Economic production quantity",
+  "formula": "EPQ = √[2DS ÷ (H(1 − d/p))]"
+ },
+ {
+  "id": "BUA310-F010",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "3. Quantity Discounts, EPQ and Marginal Analysis",
+  "name": "Maximum inventory (EPQ)",
+  "formula": "EPQ × (1 − d/p); average = maximum ÷ 2"
+ },
+ {
+  "id": "BUA310-F011",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "3. Quantity Discounts, EPQ and Marginal Analysis",
+  "name": "Run length and runs",
+  "formula": "Run length = EPQ ÷ p; runs a year = D ÷ EPQ"
+ },
+ {
+  "id": "BUA310-F012",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "3. Quantity Discounts, EPQ and Marginal Analysis",
+  "name": "Set-up + holding cost (EPQ)",
+  "formula": "√[2DSH(1 − d/p)]"
+ },
+ {
+  "id": "BUA310-F013",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "3. Quantity Discounts, EPQ and Marginal Analysis",
+  "name": "Several products: cycle",
+  "formula": "T = √[2ΣS ÷ ΣHD(1 − d/p)]; N = 1 ÷ T; EPQᵢ = DᵢT"
+ },
+ {
+  "id": "BUA310-F014",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "3. Quantity Discounts, EPQ and Marginal Analysis",
+  "name": "Several products: cost",
+  "formula": "TC = √[2ΣS × ΣHD(1 − d/p)]"
+ },
+ {
+  "id": "BUA310-F015",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "3. Quantity Discounts, EPQ and Marginal Analysis",
+  "name": "Feasibility",
+  "formula": "Σ(d/p) < 1 and Σ(set-up time + EPQ ÷ p) ≤ cycle length"
+ },
+ {
+  "id": "BUA310-F016",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "3. Quantity Discounts, EPQ and Marginal Analysis",
+  "name": "Marginal profit and loss",
+  "formula": "MP = price − cost; ML = cost − salvage value"
+ },
+ {
+  "id": "BUA310-F017",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "3. Quantity Discounts, EPQ and Marginal Analysis",
+  "name": "Critical probability",
+  "formula": "Stock while P(demand ≥ n) ≥ ML ÷ (MP + ML)"
+ },
+ {
+  "id": "BUA310-F018",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "4. Facility Location",
+  "name": "Factor rating",
+  "formula": "Weighted score = Σ weight × score; choose the highest"
+ },
+ {
+  "id": "BUA310-F019",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "4. Facility Location",
+  "name": "Locational break-even",
+  "formula": "TC = FC + VC × volume; crossover = difference in FC ÷ difference in VC"
+ },
+ {
+  "id": "BUA310-F020",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "5. The Transportation Model",
+  "name": "Balanced problem",
+  "formula": "Total supply = total demand; occupied cells = m + n − 1"
+ },
+ {
+  "id": "BUA310-F021",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "5. The Transportation Model",
+  "name": "Total transport cost",
+  "formula": "Σ allocation × unit cost"
+ },
+ {
+  "id": "BUA310-F022",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "5. The Transportation Model",
+  "name": "VAM penalty",
+  "formula": "Difference between the two lowest costs in a row or column"
+ },
+ {
+  "id": "BUA310-F023",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "7. Line Balancing",
+  "name": "Cycle time",
+  "formula": "C = production time available ÷ required output"
+ },
+ {
+  "id": "BUA310-F024",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "7. Line Balancing",
+  "name": "Minimum workstations",
+  "formula": "N = Σt ÷ C (round up)"
+ },
+ {
+  "id": "BUA310-F025",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "7. Line Balancing",
+  "name": "Idle time",
+  "formula": "NC − Σt"
+ },
+ {
+  "id": "BUA310-F026",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "7. Line Balancing",
+  "name": "Efficiency",
+  "formula": "Σt ÷ NC × 100"
+ },
+ {
+  "id": "BUA310-F027",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "7. Line Balancing",
+  "name": "Balance delay",
+  "formula": "Idle time ÷ NC × 100 = 100% − efficiency"
+ },
+ {
+  "id": "BUA310-F028",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "7. Line Balancing",
+  "name": "Positional weight",
+  "formula": "Task time + times of all tasks that follow it"
+ },
+ {
+  "id": "BUA310-F029",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "8. Job Sequencing and Scheduling",
+  "name": "Mean flow time",
+  "formula": "Total flow time ÷ number of jobs"
+ },
+ {
+  "id": "BUA310-F030",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "8. Job Sequencing and Scheduling",
+  "name": "Lateness",
+  "formula": "Flow time − due date (0 if early)"
+ },
+ {
+  "id": "BUA310-F031",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "8. Job Sequencing and Scheduling",
+  "name": "Average jobs in system",
+  "formula": "Total flow time ÷ makespan"
+ },
+ {
+  "id": "BUA310-F032",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "8. Job Sequencing and Scheduling",
+  "name": "Critical ratio",
+  "formula": "CR = (due date − current date) ÷ work remaining"
+ },
+ {
+  "id": "BUA310-F033",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "8. Job Sequencing and Scheduling",
+  "name": "Slack",
+  "formula": "STR = time remaining − processing remaining; STR/OP = STR ÷ operations remaining"
+ },
+ {
+  "id": "BUA310-F034",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "8. Job Sequencing and Scheduling",
+  "name": "Johnson's rule",
+  "formula": "Shortest time on M1 → as early as possible; on M2 → as late as possible"
+ },
+ {
+  "id": "BUA310-F035",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "name": "Forward pass",
+  "formula": "EF = ES + duration; ES = largest EF of predecessors"
+ },
+ {
+  "id": "BUA310-F036",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "name": "Backward pass",
+  "formula": "LS = LF − duration; LF = smallest LS of successors"
+ },
+ {
+  "id": "BUA310-F037",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "name": "Total float",
+  "formula": "TF = LS − ES = LF − EF"
+ },
+ {
+  "id": "BUA310-F038",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "name": "Free float",
+  "formula": "FF = ES of following activity − EF"
+ },
+ {
+  "id": "BUA310-F039",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "name": "PERT expected time",
+  "formula": "tₑ = (a + 4m + b) ÷ 6"
+ },
+ {
+  "id": "BUA310-F040",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "name": "PERT variance",
+  "formula": "σ² = ((b − a) ÷ 6)²"
+ },
+ {
+  "id": "BUA310-F041",
+  "course": "BUA310 Production and Operation Management",
+  "topic": "9. Network Analysis: CPM and PERT",
+  "name": "Project probability",
+  "formula": "Z = (target − expected project time) ÷ σ"
+ }
+]
