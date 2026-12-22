@@ -75,6 +75,15 @@ question-review history are excluded at scheduling and checked again at purge.
 A governed account discovered after scheduling stays pending and raises an error;
 its identity/content audit history is never deleted by ordinary student purge.
 
+Student payment emails (`private.student_emails`, 20261221120000) hold each queued
+confirmation and plan reminder as sent: the student's address, first name, plan,
+amount paid, payment reference, plan dates and links to their receipt, plus send
+status and Resend's email id. Rows cascade from `auth.users` (`user_id ... on delete
+cascade`), so deleting the account removes them at once, and the daily
+`campusintell-student-email-purge` removes every row 90 days after it was queued.
+Copies at Resend are covered by the Resend row below. Payment records keep only
+their unlinked order (`user_id` set null), as before.
+
 Owned Storage buckets/objects block deletion for a provider-aware operations
 procedure. Unknown/incompatible Storage schema also fails closed. The worker does
 not delete Storage metadata or pretend that doing so removes provider files.
@@ -218,7 +227,7 @@ The automated application purge does not create this external register for you.
 | Application anti-abuse events | Existing purpose-separated email/origin HMAC buckets have no Auth-user foreign key and do not cascade. They are pseudonymous, not claimed anonymous. The existing limiter prunes entries older than its one-hour window when another limiter operation runs; verify actual cleanup/retention in the operations inventory rather than promising immediate erasure. |
 | Supabase Storage | Confirm whether any student-owned buckets/objects actually exist. If blocked, inventory both ownership columns and use the supported Storage API/owner-approved reassignment procedure; verify underlying objects, then allow a retry. Do not delete metadata with SQL. [User deletion restrictions](https://supabase.com/docs/guides/auth/managing-user-data) |
 | Supabase backups/PITR and operator copies | Record configured plan/window, PITR, downloaded dumps, test copies and external archive destinations. Database backup and Storage-object coverage differ; inventory each. Record when each copy expires or what supported provider process applies. Do not promise selective erasure from immutable backups. [Database backups](https://supabase.com/docs/guides/platform/backups) |
-| Resend SMTP | The repository names Resend for hosted transactional email. Verify the actual connected account/plan and agreement, identify recipient email/content, delivery, suppression, complaint and security records, and request deletion or document the verified obligation/limit. The published plan policy is not evidence of this deployed account's setting. [Resend security](https://resend.com/security), [Resend DPA](https://resend.com/legal/dpa) |
+| Resend SMTP and API | The repository names Resend for hosted transactional email, and the application sends student payment emails (address, first name, plan, amount and payment reference) and team alerts through its API. Verify the actual connected account/plan and agreement, identify recipient email/content, delivery, suppression, complaint and security records, and request deletion or document the verified obligation/limit. The published plan policy is not evidence of this deployed account's setting. [Resend security](https://resend.com/security), [Resend DPA](https://resend.com/legal/dpa) |
 | Vercel hosting/analytics and any configured log sinks | Inventory actual deployment/access/error logs, analytics, support exports and connected processors. Confirm plan-specific controls and signed obligations, then use their supported deletion/support procedure. Record unverified destinations as unresolved. [Vercel security overview](https://vercel.com/docs/security) |
 | Any legally required record | Obtain the applicable documented obligation from the responsible owner/adviser; record authority, purpose, minimum fields, access restriction and review/expiry date. Segregate required records from live student access. Do not invent a statutory period or retain an entire account by default. |
 
