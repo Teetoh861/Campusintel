@@ -187,7 +187,9 @@ test('Confirm and pay posts the plan, revision, request id and token only, and i
       assert.deepEqual(fields, [['plan', 'plus_session'], ['expected_profile_revision', '7'],
         ['request_id', 'b7c6d5e4-0000-4000-8000-000000000001'], ['return_path', '/access'], ['continuity', 'page-token']])
       assert.doesNotMatch(markup, /name="(amount|price)/, 'no amount ever comes from the browser')
-      assert.match(text(markup), /Pay ₦11,000 Secure payment by Bachs\. A 1\.5% processing fee is added at checkout\./)
+      // Under Pay: the fee, then how to send a bank transfer. The total is Bachs' to show: no other amount is here.
+      assert.match(text(markup), /Pay ₦11,000 Secure payment by Bachs\. A 1\.5% processing fee is added at checkout\. If you pay by bank transfer, send the exact total Bachs shows, in one transfer\.$/)
+      assert.deepEqual(text(markup).match(/₦[\d,]+/g), ['₦11,000'])
       const prevented = []
       const form = () => find(render(), node => node.type === 'form')
       form().props.onSubmit({ preventDefault: () => prevented.push('first') })
@@ -211,7 +213,8 @@ test('Confirm and pay posts the plan, revision, request id and token only, and i
       const fields = [...markup.matchAll(/<input type="hidden" name="([^"]+)" value="([^"]*)"/g)].map(m => m[1])
       assert.deepEqual(fields, ['plan', 'expected_profile_revision', 'request_id', 'return_path', 'continuity', 'promo_code'])
       assert.match(markup, /name="promo_code" value="LEGACY500"/)
-      assert.match(text(markup), /Pay ₦10,500 Secure payment by Bachs\. A 1\.5% processing fee is added at checkout\./)
+      assert.match(text(markup), /Pay ₦10,500 Secure payment by Bachs\. A 1\.5% processing fee is added at checkout\. If you pay by bank transfer, send the exact total Bachs shows, in one transfer\.$/)
+      assert.deepEqual(text(markup).match(/₦[\d,]+/g), ['₦10,500'], 'with a promo code too')
     })
   } finally { delete global.window }
 })
@@ -463,7 +466,7 @@ test('after two minutes: still confirming with Check again; Check again asks onc
     for (let n = 0; n < 39; n++) { answers.push({ status: 200, body: order('confirming') }); await tick(3000); html() }
     await tick(3000)
     const still = html()
-    assert.match(text(still), /We’re still confirming your payment Bank transfers can take a few minutes\. You can leave this page\. We’ll add your plan as soon as your payment is confirmed\. Plan /)
+    assert.match(text(still), /We’re still confirming your payment This can take a few minutes\. You can leave this page\. We’ll add your plan as soon as your payment is confirmed\. Plan /)
     assert.doesNotMatch(text(still), /charged/i)
     assert.doesNotMatch(still, /animate-spin/, 'the page has stopped asking: no spinner, as in "couldn’t check"')
     assert.match(still, /role="status"/)

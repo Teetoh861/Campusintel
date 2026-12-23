@@ -240,7 +240,7 @@ test('a student who can claim free access sees it as the first plan card, beside
   assert.match(html, new RegExp('<plan-chooser data-plans="plus_session:1100000,plus_semester:600000,standard_session:700000,' +
     'standard_semester:400000"><li data-plan="free-month" data-token="page-token" data-revision="7" ' +
     'data-ends-on="16 December"></li></plan-chooser>'), 'the card is the chooser\'s first, with the last day the database\'s end covers')
-  assert.match(html, /<p>Pay by bank transfer\. A 1\.5% processing fee is added at checkout\.<\/p>/, 'the paid plans keep their payment and refund lines')
+  assert.match(html, /<p>Pay by bank transfer or OPay\. A 1\.5% processing fee is added at checkout\.<\/p>/, 'the paid plans keep their payment and refund lines')
   assert.equal(html.match(/data-plan="free-month"/g).length, 1, 'offered once on this page')
   // Your plan names the day the student's other courses are included free until (launch batch 4, item 1, below).
   assert.doesNotMatch(html.replace(/<section aria-labelledby="access-heading"[\s\S]*?<\/section>/, ''),
@@ -279,8 +279,9 @@ test('plans show only while sales are open, with the payment, refund and terms l
   const html = await render(onSale, false)
   assert.match(html, /<h2[^>]*>Choose a plan<\/h2>/)
   assert.match(html, /data-plans="plus_session:1100000,plus_semester:600000,standard_session:700000,standard_semester:400000"/)
-  assert.match(html, /<p>Pay by bank transfer\. A 1\.5% processing fee is added at checkout\.<\/p>/)
+  assert.match(html, /<p>Pay by bank transfer or OPay\. A 1\.5% processing fee is added at checkout\.<\/p>/)
   assert.doesNotMatch(html, /payment partner/)
+  assert.doesNotMatch(html, /exact total/, 'how to send a bank transfer is said at checkout, not here')
   assert.match(html, /Full refund of the plan price within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan\. The processing fee isn’t refunded\. <a href="\/payment-terms" class="inline-flex min-h-11 items-center font-bold text-student-primary">Payment terms<\/a>/)
   assert.equal((strip(html).match(/GST/g) || []).length, 1, 'GST is named once, in Your plan')
   assert.doesNotMatch(strip(html), /Department courses open when you subscribe/)

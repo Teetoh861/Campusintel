@@ -357,7 +357,7 @@ test('a refunding or refunded receipt says where the money is, under the rows; t
 test('Payment terms state the approved terms in plain words', async () => {
   const words = text((await page('../../payment-terms/page.tsx', undefined, {})).html)
   for (const line of [/Standard ₦4,000 ₦7,000 Plus ₦6,000 ₦11,000/,
-    /Pay once by bank transfer\. A 1\.5% processing fee is added at checkout\./,
+    /Pay once by bank transfer or OPay\. A 1\.5% processing fee is added at checkout\./,
     /Full refund of the plan price within 48 hours of paying, as long as you haven’t: started an exam made a Campus Bot question set or flashcards answered more than 10 practice questions opened more than 3 study guide topics had more than 10 Campus Bot replies/,
     /GST courses don’t count, and you can get one refund this way\./,
     /If a problem on our side stops you using your plan, we’ll refund you\./,

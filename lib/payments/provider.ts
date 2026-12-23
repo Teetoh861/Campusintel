@@ -4,7 +4,7 @@
 import 'server-only'
 
 export type ProviderId = 'bachs' | 'fake'
-export type PaymentMethod = 'card' | 'bank_transfer'
+export type PaymentMethod = 'card' | 'bank_transfer' | 'opay'
 
 export type CheckoutRequest = {
   orderId: string
@@ -97,17 +97,19 @@ export type CheckoutDecision =
 
 /**
  * Fulfil only a completed checkout for this order whose payment is succeeded, accepted or overpaid, with an exact
- * amount and a card or bank-transfer method. Amount and currency are compared with the order by fulfil_payment (part
- * 1's rules), never here; the amount the provider asked for travels with them, so its processing fee is not counted
- * as an overpayment, and an unreadable one is left out rather than holding the payment. A failed attempt leaves the
- * checkout open for another try, so it is a wait, not an ending; an expired checkout can still be paid late, which a
- * later check fulfils.
+ * amount and a card, bank-transfer or OPay method. Amount and currency are compared with the order by fulfil_payment
+ * (part 1's rules), never here; the amount the provider asked for travels with them, so its processing fee is not
+ * counted as an overpayment, and an unreadable one is left out rather than holding the payment. A failed attempt leaves
+ * the checkout open for another try, so it is a wait, not an ending; an expired checkout can still be paid late, which
+ * a later check fulfils.
  */
 export function decideCheckout(snapshot: CheckoutSnapshot, orderId: string): CheckoutDecision {
   if (snapshot.reference !== orderId) return { action: 'review', reason: 'reference-mismatch' }
   const payment = snapshot.payment
   if (snapshot.status === 'completed' && payment !== null && PAID.has(payment.status)) {
-    if (payment.method !== 'card' && payment.method !== 'bank_transfer') return { action: 'review', reason: 'unsupported-method' }
+    if (payment.method !== 'card' && payment.method !== 'bank_transfer' && payment.method !== 'opay') {
+      return { action: 'review', reason: 'unsupported-method' }
+    }
     if (payment.amountKobo === null || payment.amountKobo <= 0 || payment.currency === null) {
       return { action: 'review', reason: 'unreadable-amount' }
     }

@@ -1,7 +1,7 @@
 // scripts/entitlements/payments.test.cjs — Payment operator commands as dry runs against a stubbed transport: the RPCs
 // and arguments they send, refunds as dry runs by default, identity hashes instead of email, manual-evidence refused,
-// manual settlement for bank transfers only, refund-retry keeping the payment it retries, and provider calls only on
-// the local fake.
+// manual settlement for bank transfers, OPay and cards routed by hand only, refund-retry keeping the payment it retries,
+// and provider calls only on the local fake.
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
 const { randomUUID } = require('node:crypto')
@@ -246,6 +246,54 @@ test('manual settlement: refused for card payments and without the paying accoun
   await assert.rejects(transfer.run(['refund', '--order', ORDER, '--class', 'our-fault', '--request', REQUEST, '--confirm',
     '--manual-reference', 'GTB-1', '--account-last4', '1234', ...NOTE]), /--destination-confirmed/)
   assert.equal(transfer.requests.some(request => request.fn === 'refund_order'), false)
+})
+
+test('an OPay refund goes by hand to the OPay account that paid: checked before anything is recorded, never sent to Bachs', async () => {
+  const fake = localFakeProvider()
+  const before = { refund: fake.calls.refund, refundable: fake.calls.refundable }
+  const opay = (extra = {}, replies = {}) => harness({ admin_payment_status: orderStatus({ payments: [payment('opay')], ...extra }),
+    refund_eligibility: { standard_allowed: true }, refund_order: pending('opay'),
+    record_refund_result: { state: 'recorded', refund_status: 'refunded' }, ...replies })
+  const refund = ['refund', '--order', ORDER, '--class', 'standard']
+  const confirm = [...refund, '--request', REQUEST, '--confirm']
+  const paid = ['--manual-reference', 'GTB-REF-0091', '--account-last4', '0091', '--destination-confirmed',
+    '--account-name-confirmed']
+  // The dry run has no card to ask Bachs about.
+  const dry = opay()
+  await dry.run([...refund, ...NOTE])
+  assert.deepEqual(dry.printed(), { dryRun: true, eligibility: { standard_allowed: true }, project: 'test' })
+  // Without our transfer reference the refund is recorded, access ends, and the money is left to the team.
+  const waiting = opay()
+  await waiting.run([...confirm, ...NOTE])
+  assert.deepEqual(waiting.printed().settlement, { state: 'manual-required', reason: 'opay' })
+  assert.equal(waiting.requests.at(-1).fn, 'refund_order', 'no card route')
+  // Every check comes before refund_order, so a refused command ends nobody's access.
+  for (const [args, refusal] of [[paid.filter(arg => arg !== '--account-name-confirmed'), /--account-name-confirmed is required/],
+    [paid.filter(arg => arg !== '--destination-confirmed'), /--destination-confirmed is required/],
+    [[...paid.slice(0, 2), ...paid.slice(4)], /--account-last4/],
+    [[...paid, '--approved-by', 'owner'], /--approved-by is for card refunds paid by hand/]]) {
+    const h = opay()
+    await assert.rejects(h.run([...confirm, ...args, ...NOTE]), refusal)
+    assert.equal(h.requests.some(request => request.fn === 'refund_order'), false, String(refusal))
+  }
+  const settled = { fn: 'record_refund_result', body: { p_refund_id: pending().refund_id, p_outcome: 'refunded',
+    p_provider_refund_id: null, p_manual_reference: 'GTB-REF-0091', p_actor: 'ops', p_account_last4: '0091' } }
+  const byHand = opay()
+  await byHand.run([...confirm, ...paid, ...NOTE])
+  assert.deepEqual(byHand.requests.slice(-1), [settled])
+  assert.deepEqual(byHand.printed().settlement, { state: 'refunded' })
+  // Recorded earlier: refund-retry leaves it to the team, then records the transfer with the same checks.
+  const recorded = { status: 'refund-pending', refunds: [failedCard({ status: 'pending', route: null, provider_error_status: null,
+    provider_error_code: null, provider_error_message: null })] }
+  const retry = opay(recorded)
+  await retry.run(['refund-retry', '--order', ORDER, ...NOTE])
+  assert.deepEqual(retry.printed().settlement, { state: 'manual-required', reason: 'opay' })
+  const retried = opay(recorded)
+  await retried.run(['refund-retry', '--order', ORDER, ...paid, ...NOTE])
+  assert.deepEqual(retried.requests.slice(-1), [settled])
+  await assert.rejects(opay(recorded).run(['refund-retry', '--order', ORDER, '--by-hand', '--confirm', ...NOTE]),
+    /only for a card refund Bachs refused or failed/)
+  assert.deepEqual({ refund: fake.calls.refund, refundable: fake.calls.refundable }, before, 'Bachs is never asked')
 })
 
 const REFUND = pending().refund_id
@@ -502,13 +550,15 @@ test('Quiz me on this topic: the model that checks a topic set on a calculation 
   assert.equal(h.requests.length, 1, 'refused commands send nothing')
 })
 
-test('card excess is refused before refund_order, even on a dry run; a transfer excess is allowed', async () => {
+test('card excess is refused before refund_order, even on a dry run; a transfer or OPay excess is allowed', async () => {
   const card = harness({ admin_payment_status: orderStatus({ payments: [payment('card')] }) })
   for (const extra of [[], ['--request', REQUEST, '--confirm']]) {
     await assert.rejects(card.run(['refund', '--order', ORDER, '--class', 'excess', ...extra, ...NOTE]), /Bachs support/)
   }
   assert.equal(card.requests.some(request => request.fn === 'refund_order' || request.fn === 'refund_eligibility'), false)
-  const bank = harness({ admin_payment_status: orderStatus({ payments: [payment('bank_transfer')] }) })
-  await bank.run(['refund', '--order', ORDER, '--class', 'excess', ...NOTE])
-  assert.equal(bank.requests.at(-1).fn, 'refund_eligibility')
+  for (const method of ['bank_transfer', 'opay']) {
+    const bank = harness({ admin_payment_status: orderStatus({ payments: [payment(method)] }) })
+    await bank.run(['refund', '--order', ORDER, '--class', 'excess', ...NOTE])
+    assert.equal(bank.requests.at(-1).fn, 'refund_eligibility', method)
+  }
 })

@@ -429,7 +429,7 @@ select is((select status||':'||(user_id is null) from private.payment_orders whe
 select is(md5(pg_get_functiondef(x.fn::regprocedure)), x.expected, x.fn || ' is byte-identical')
   from (values
     ('public.create_payment_order(uuid,text,bigint,uuid,text,text,text)', '9a79a6b94e2e6698e932369932b1e2f2'),
-    ('public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamp with time zone,text,text,bigint)', '74eca8a3dc328b1a7b41a431fcd2aade'),
+    ('public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamp with time zone,text,text,bigint)', 'b503829acb9333051740d6992865e027'),
     ('public.get_my_payment_order(uuid)', '719b432c8de6f780c27a7a3bb6a1abf1'),
     ('public.attach_payment_checkout(uuid,text,text,text,timestamp with time zone)', '44c7b7c3838cdf311073d0546ae22ec0'),
     ('public.claim_payment_checks(integer,boolean,uuid)', 'a8c71a05c3ce0d551f3753fa9a7fbbc4')) x(fn, expected);
