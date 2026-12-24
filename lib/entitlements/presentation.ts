@@ -101,9 +101,10 @@ export function naira(kobo: number): string {
 export const PLAN_TIER_NAME: Record<PlanTier, string> = { standard: 'Standard', plus: 'Plus' }
 export const PLAN_PERIOD_NAME: Record<PlanPeriod, string> = { semester: 'Semester', session: 'Session' }
 export const CAMPUS_BOT_PLAN_LINE = 'Campus Bot: explains answers, helps while you read and makes practice from your notes'
-// Bank transfer or OPay while card payments are paused (CHECKOUT_METHODS in lib/payments/bachs.ts, 18 December 2026);
-// both cost 1.5%. When cards come back, this returns to 'A processing fee is added at checkout: 1.5% for bank transfer or
-// OPay, 2% for card.' and the two "by bank transfer or OPay" lines below to "by card, bank transfer or OPay".
+// Bank transfer, and OPay while the site offers it (the OPay switch, 20261223140000), while card payments are paused
+// (CHECKOUT_METHODS in lib/payments/bachs.ts, 18 December 2026); both cost 1.5%. When cards come back, this returns to 'A
+// processing fee is added at checkout: 1.5% for bank transfer or OPay, 2% for card.' and the plan line and the Paying
+// terms below name cards again.
 const PROCESSING_FEE_NOTICE = 'A 1.5% processing fee is added at checkout.'
 
 /** "Standard · Semester": a plan's name wherever the frames said Semester plan or Session plan. */
@@ -125,7 +126,8 @@ export const PLAN_COPY = {
   plusBenefit: '2× Campus Bot use',
   plusMemory: 'Longer Campus Bot chat memory',
   choose: (tier: PlanTier) => `Choose ${PLAN_TIER_NAME[tier]}`,
-  payment: `Pay by bank transfer or OPay. ${PROCESSING_FEE_NOTICE}`,
+  // OPay is named only while checkout offers it (readOpayOffered in lib/payments/server.ts).
+  payment: (opayOffered: boolean) => `Pay by bank transfer${opayOffered ? ' or OPay' : ''}. ${PROCESSING_FEE_NOTICE}`,
   refund: 'Full refund of the plan price within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan. The processing fee isn’t refunded.',
   termsLink: 'Payment terms',
   switchToSession: 'Switch to Session',
@@ -442,8 +444,9 @@ export const CAMPUS_BOT_LIMIT_COPY = {
 } as const
 
 /** The Payment terms page, word for word as the owner approved it (2026-11-05; the Refunds line's flashcards,
- *  2026-11-23; bank transfer or OPay in Paying while cards are paused, 2026-12-22). Prices are the launch catalogue
- *  (20261102190000_payments.sql); a price change needs this table and the catalogue changed together.
+ *  2026-11-23), except Paying while cards are paused: bank transfer, or OPay when it's offered, true whether the OPay
+ *  switch is on or off (2026-12-23). Prices are the launch catalogue (20261102190000_payments.sql); a price change needs
+ *  this table and the catalogue changed together.
  *  Each "message us" in a body line becomes the app's message-us link. */
 export const TERMS_COPY = {
   title: 'Payment terms',
@@ -454,8 +457,8 @@ export const TERMS_COPY = {
   intro: 'Both plans include all your department courses for your level, with study guides, practice questions and Campus Bot. ' +
     'Plus gives you twice as much Campus Bot. GST courses are always free.',
   sections: [
-    { heading: 'Paying', body: `Pay once by bank transfer or OPay. ${PROCESSING_FEE_NOTICE} Your plan doesn’t renew on its own, so you’re only charged ` +
-      'when you buy. Bachs handles payments for us, and we never see your card details.' },
+    { heading: 'Paying', body: `Pay once by bank transfer, or by OPay when it’s offered at checkout. ${PROCESSING_FEE_NOTICE} ` +
+      'Your plan doesn’t renew on its own, so you’re only charged when you buy. Bachs handles payments for us, and we never see your card details.' },
     { heading: 'When your plan starts', body: 'Your plan starts as soon as your payment is confirmed. If it hasn’t started ' +
       '30 minutes after you’ve paid, message us with your payment reference.' },
     { heading: 'How long it lasts', body: 'A Semester plan lasts until the semester ends, and a Session plan until the ' +

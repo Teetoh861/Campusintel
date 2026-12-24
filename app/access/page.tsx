@@ -21,6 +21,7 @@ import { ACCESS_SOURCE_LABEL, DISCOVERY_PASS_LABEL, FREE_MONTH_COPY, FREE_PASS_C
   planOf, refundLine, trialWording } from '@/lib/entitlements/presentation'
 import { readEntitlementForVerifiedStudent } from '@/lib/entitlements/server'
 import { PAYMENT_TERMS_PATH, RECEIPTS_PATH } from '@/lib/payments/paths'
+import { readOpayOffered } from '@/lib/payments/server'
 import { readProfileRevision } from '@/lib/profile/course-selection'
 import { STUDENT_DESTINATIONS } from '@/lib/product/student-navigation'
 import { createClient } from '@/lib/supabase/server'
@@ -53,10 +54,10 @@ async function Access({ continuityToken }: { continuityToken: string }): Promise
   const client = await createClient()
   const context = await getStudentSessionContext(undefined, client)
   if (context === null) return redirectForStudentState('signed-out', PATH)
-  const [read, allowance, profileRevision, usage, current] = await Promise.all([
+  const [read, allowance, profileRevision, usage, current, opayOffered] = await Promise.all([
     readEntitlementForVerifiedStudent(client, { freeMonth: true }), readAllowance(client).catch(() => null),
     readProfileRevision(client, context.user.id), readCampusBotUsage(client).catch(() => null),
-    getCurrentStudentCoursesForVerifiedStudent(client, context.user).catch(() => null)])
+    getCurrentStudentCoursesForVerifiedStudent(client, context.user).catch(() => null), readOpayOffered()])
   if (read.status === 'signed-out') return redirectForStudentState('signed-out', PATH)
   const onSale = read.status === 'ok' && read.entitlement.plans_on_sale
   // GST courses are named once, in Your plan, where they are the student's own.
@@ -92,7 +93,7 @@ async function Access({ continuityToken }: { continuityToken: string }): Promise
         <div className="mt-3"><PlanChooser plans={showPlans ? entitlement.plans : []}
           first={freeMonth !== null ? <FreeMonthPlanCard {...freeMonth} /> : undefined} /></div>
         {showPlans && <div className="mt-4 grid gap-1.5 text-sm text-student-text-secondary">
-          <p>{PLAN_COPY.payment}</p>
+          <p>{PLAN_COPY.payment(opayOffered)}</p>
           <p>{PLAN_COPY.refund} <Link href={PAYMENT_TERMS_PATH} prefetch={false} className={LINK}>{PLAN_COPY.termsLink}</Link></p>
         </div>}
       </section>}

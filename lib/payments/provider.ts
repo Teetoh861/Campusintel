@@ -12,6 +12,8 @@ export type CheckoutRequest = {
   currency: 'NGN'
   expiresInMinutes: number
   returnUrl: string
+  /** Offer OPay beside bank transfer: the site's switch (readOpayEnabled in rpc.ts), never the browser's. */
+  offerOpay: boolean
 }
 export type CreatedCheckout = { checkoutId: string; checkoutUrl: string; expiresAt: string }
 

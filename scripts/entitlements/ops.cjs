@@ -24,9 +24,10 @@
 //       Which ENTITLEMENT_CLAIM_HASH_KEYS versions live claims still reference, so a retired key is dropped safely.
 //   node scripts/entitlements/ops.cjs selection-status --project <test|production> | selection-change | calendar | term-set | term-extend ...
 //       A student's course selection and the semester calendar: see scripts/entitlements/course-selection.cjs.
-//   node scripts/entitlements/ops.cjs payment-status --project <test|production> | payments-health | open-sales | close-sales | campus-bot-model |
-//       campus-bot-cap | campus-bot-writer | campus-bot-refill | ai-limits | payment-verify | payment-fulfil | refund | refund-retry |
+//   node scripts/entitlements/ops.cjs payment-status --project <test|production> | payments-health | open-sales | close-sales | opay-status |
+//       opay-switch | campus-bot-model | campus-bot-cap | campus-bot-writer | campus-bot-refill | ai-limits | payment-verify | payment-fulfil | refund | refund-retry |
 //       reconcile-now | promo-code | promo-uses | promo-report-to | promo-report-exclude ...
+//   node scripts/entitlements/ops.cjs opay-switch --project <test|production> --state on|off --actor <name> --reason <text>
 //   node scripts/entitlements/ops.cjs promo-report-to --project <test|production> --code LEGACY500
 //       --to <address>[,<address>] | none --actor <name> --reason <text>
 //   node scripts/entitlements/ops.cjs promo-report-exclude --project <test|production> --order <uuid> --actor <name> --reason <text>

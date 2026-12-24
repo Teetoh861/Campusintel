@@ -54,3 +54,14 @@ export async function readOrder(rpc: PaymentRpc, orderId: string):
   const status = await call(rpc, 'admin_payment_status', { p_user_id: null, p_order_id: orderId }, statusRow)
   return { order: status.orders[0] ?? null, checkoutMinutes: status.policy.checkout_minutes }
 }
+
+/** The site's OPay switch, asked of the database every time, so a flip applies to the next checkout and page load. Fails
+ *  closed: when it can't be read, OPay is not offered and not mentioned. */
+export async function readOpayEnabled(rpc: PaymentRpc): Promise<boolean> {
+  try {
+    return await call(rpc, 'opay_enabled', {}, z.boolean())
+  } catch (error) {
+    console.error('payments: OPay switch not read', error instanceof Error ? error.name : 'unknown')
+    return false
+  }
+}

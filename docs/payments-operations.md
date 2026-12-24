@@ -31,9 +31,9 @@ order amount. That is not an overpayment. Less than the order is `amount-mismatc
 is granted and flagged `overpaid`: Bachs reports it as `overpaid` (or an `accepted` overpayment), and the excess is what
 was paid above Bachs' requested amount. A bank-transfer excess is refunded separately; a reported card excess goes
 through Bachs support (see Overpayments). Card, bank transfer and OPay are the only payment methods; card payments are
-paused from 18 December 2026 (`CHECKOUT_METHODS` in lib/payments/bachs.ts), so new checkouts offer bank transfer and
-OPay. A student who picks OPay approves the payment in OPay, so the amount is always exact. Card payments made before
-the pause are still read and refunded as below.
+paused from 18 December 2026 (`CHECKOUT_METHODS` in lib/payments/bachs.ts), so new checkouts offer bank transfer, and
+OPay while the site's OPay switch is on (see OPay at checkout). A student who picks OPay approves the payment in OPay,
+so the amount is always exact. Card payments made before the pause are still read and refunded as below.
 
 ## Setup
 
@@ -62,8 +62,9 @@ In the Bachs Developer Portal:
    `checkout.expired`, `collection.succeeded`, `collection.failed`, `collection.underpaid`, `refund.created`,
    `refund.paid` and `refund.failed`. Copy its signing secret into `BACHS_WEBHOOK_SECRET`.
 2. Check that the account has the `NGN_CARD`, `NGN_BANK_TRANSFER` and `NGN_OPAY` corridors (Supported payment methods).
-   OPay has its own switch, **Pay with OPay**, in Settings > Checkouts. While it is off, checkout offers bank transfer
-   only; turning it off is how to stop OPay.
+   OPay also has a switch in Bachs, **Pay with OPay**, in Settings > Checkouts. It must be on before `opay-switch
+   --state on`: while it is off, Bachs offers bank transfer only, even though our pages would name OPay. To start or stop
+   OPay, use our own switch (see OPay at checkout).
 3. Rotating the secret: rotate in Bachs (the old secret keeps signing for 24 hours), put the new value in
    `BACHS_WEBHOOK_SECRET` and the old one in `BACHS_WEBHOOK_SECRET_PREVIOUS`, deploy, then remove the previous one
    after the overlap.
@@ -131,6 +132,8 @@ node -r ./lib/auth/test-loader.cjs scripts/entitlements/ops.cjs <command> --proj
 | `refund-retry --project production --order <uuid> --by-hand --actor --reason [--confirm]` | A failed card refund that Bachs refused (400) or accepted and then failed: a dry run shows Bachs' answer; `--confirm` records the new refund routed by hand, never sent. Refused for anything else, such as a 409 (another refund already holds the payment). |
 | `refund-retry --project production --order <uuid> --manual-reference <ref> --account-last4 <4 digits> --destination-confirmed --account-name-confirmed --approved-by owner --actor --reason [--confirm]` | A card refund routed by hand, paid from our bank: a dry run, then `--confirm` records it. Only the owner approves (`--approved-by owner`, never the `--actor`). See Card refunds paid by hand. |
 | `open-sales --project production --actor --reason` / `close-sales --project production --actor --reason` | The sales switch. |
+| `opay-status --project production` | Whether this site offers OPay at checkout, and when and by whom that was last changed. |
+| `opay-switch --project production --state on\|off --actor --reason` | Offers OPay at checkout, or stops offering it (see OPay at checkout). |
 | `promo-code --project production --code <CODE> --state on\|off --actor --reason` | Switches a promo code on or off for new orders. Orders already made keep their price. |
 | `promo-uses --project production --code <CODE>` | A promo code's setting and its paid uses, for the report (see Promo codes). |
 | `promo-report-to --project production --code <CODE> --to <address>[,<address>]\|none --actor --reason` | Replaces the whole weekly-report recipient list (up to five addresses). `none` stops reports. |
@@ -156,6 +159,28 @@ is judged at that time; use is counted from the payment until the refund is proc
 
 There is no manual-evidence fulfilment, by decision: a plan is granted only on a payment Bachs confirms.
 `payment-fulfil --project production --manual-evidence` is refused.
+
+## OPay at checkout
+
+Each site has its own OPay switch (`opay_enabled` in `private.payment_policy`, `20261223140000_opay_switch.sql`). It is
+off until an operator switches it on, on the test site and on production alike.
+
+```
+node scripts/entitlements/ops.cjs opay-status --project test
+node scripts/entitlements/ops.cjs opay-switch --project test --state on --actor <name> --reason "<why>"
+node scripts/entitlements/ops.cjs opay-switch --project test --state off --actor <name> --reason "<why>"
+```
+
+- **On**: new checkouts offer bank transfer and OPay, and Plan & Access says "Pay by bank transfer or OPay."
+- **Off**, or when the switch can't be read: new checkouts offer bank transfer only, and Plan & Access doesn't mention
+  OPay. If it can't be read, the server log says `payments: OPay switch not read`.
+- A change applies to the next checkout and the next page load, with no deploy. Payment terms read the same either way.
+- **A checkout already open keeps the ways to pay it was opened with** until it expires (`checkout_minutes`, 60 by
+  default). After switching off, a student can still pay with OPay on a page they opened before, and going back to the
+  same plan opens that page again. Those payments are confirmed, and refunded, like any other OPay payment.
+- Every change is in `private.entitlement_events` (`payment.opay-on`, `payment.opay-off`) with the operator, the time and
+  the reason. Repeating the current state records nothing.
+- Before switching on, check that **Pay with OPay** is on in the Bachs account for that site (Settings > Checkouts).
 
 ## Campus Bot limits
 

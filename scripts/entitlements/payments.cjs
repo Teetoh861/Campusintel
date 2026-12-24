@@ -233,6 +233,11 @@ function paymentCommand(command, opts, ctx) {
     case 'payments-health': return async () => ctx.rpc('admin_payments_health', {})
     case 'open-sales': return async () => ctx.rpc('admin_set_sales_open', { p_open: true, ...note() })
     case 'close-sales': return async () => ctx.rpc('admin_set_sales_open', { p_open: false, ...note() })
+    // OPay at checkout, off until switched on for the site (20261223140000_opay_switch.sql). A change applies to the next
+    // checkout and page load; a checkout already open keeps the methods it was opened with.
+    case 'opay-status': return async () => ctx.rpc('admin_opay_status', {})
+    case 'opay-switch': return async () => ctx.rpc('admin_set_opay', {
+      p_enabled: required(opts, 'state', /^(on|off)$/) === 'on', ...note() })
     // A promo code on or off for new orders (orders already made keep their price), and its paid uses for the report.
     case 'promo-code': return async () => ctx.rpc('admin_set_promo_code', {
       p_code: required(opts, 'code', PROMO_CODE).toUpperCase(), p_active: required(opts, 'state', /^(on|off)$/) === 'on',
