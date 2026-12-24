@@ -79,6 +79,26 @@ test('status, health, the sales switch and Campus Bot settings call narrow funct
   await assert.rejects(h.run(['payment-status']), /--user is required/)
 })
 
+test('the OPay switch: shown without a note; on or off needs a state, an actor and a reason', async () => {
+  const h = harness({ admin_opay_status: { opay_enabled: true, last_change: { at: '2026-12-24T09:00:00+00:00', by: 'operator:ops' } } })
+  await h.run(['opay-status'])
+  assert.deepEqual(h.printed(), { opay_enabled: true, last_change: { at: '2026-12-24T09:00:00+00:00', by: 'operator:ops' },
+    project: 'test' })
+  await h.run(['opay-switch', '--state', 'on', ...NOTE])
+  await h.run(['opay-switch', '--state', 'off', ...NOTE])
+  assert.deepEqual(h.requests, [
+    { fn: 'admin_opay_status', body: {} },
+    { fn: 'admin_set_opay', body: { p_enabled: true, p_actor: 'ops', p_reason: 'support ticket 42' } },
+    { fn: 'admin_set_opay', body: { p_enabled: false, p_actor: 'ops', p_reason: 'support ticket 42' } },
+  ])
+  for (const state of [[], ['--state', 'true'], ['--state', 'On']]) {
+    await assert.rejects(h.run(['opay-switch', ...state, ...NOTE]), /--state is required/)
+  }
+  await assert.rejects(h.run(['opay-switch', '--state', 'on', '--reason', 'support ticket 42']), /--actor is required/)
+  await assert.rejects(h.run(['opay-switch', '--state', 'on', '--actor', 'ops']), /--reason is required/)
+  assert.equal(h.requests.length, 3, 'a refused command sends nothing')
+})
+
 test('the promo switch and its report call narrow functions; the switch needs on or off, an actor and a reason', async () => {
   const h = harness()
   await h.run(['promo-code', '--code', 'legacy500', '--state', 'off', ...NOTE])
