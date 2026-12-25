@@ -31,9 +31,11 @@
 .student-page-band:has(.student-page-trail) [data-trail-duplicate] { display: none; }
 .student-page-root:has(.ai-practice-run):not(:has(.ai-practice-summary)) [data-trail-duplicate] { display: inline-flex; }
 /* These workspaces retain their band while their existing attempt UI changes in place. */
-.student-page-root:has([data-exam-open]) .student-page-trail,
 .student-page-root:has(.ai-practice-run):not(:has(.ai-practice-summary)) .student-page-trail,
-.student-page-root:has(.student-page-workspace > div > div:not([hidden]) textarea) .student-page-trail { display: none; }
+.student-page-root:has([data-exam-open]) .student-page-trail { display: none; }
+/* Theory: what a student types lives only on the page, so the way back goes while any question's box holds it. Its row
+   stays, so the box doesn't move under the first letter typed. */
+.student-page-root:has([data-theory-draft]) .student-page-trail { visibility: hidden; }
 .student-page-band-context { color: var(--student-primary); font-size: 13px; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
 .student-context-inactive { display: block; margin-top: 4px; color: var(--student-text-secondary); font-weight: 400; }
 .student-page-band-title { margin-top: 4px; min-width: 0; overflow-wrap: anywhere; text-wrap: balance; color: var(--student-primary); font-size: clamp(1.75rem, 1.585rem + .674vw, 2.125rem); line-height: 1.12; font-weight: 750; letter-spacing: -.02em; }

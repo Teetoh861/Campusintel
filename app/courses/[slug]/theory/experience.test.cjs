@@ -249,6 +249,46 @@ test('a single question has no Previous or Next', async () => fixture(async f =>
   assert.equal(view.next, undefined)
 }))
 
+test('the way back is hidden only while a box holds typed text that is not submitted: before, after and once finished it shows', async () => fixture(async f => {
+  const unsent = tree => f.nodes(tree).some(node => node.type === 'textarea' && 'data-theory-draft' in node.props)
+  const type = (tree, value) => f.nodes(tree).find(node => node.type === 'textarea').props.onChange({ currentTarget: { value } })
+  const attempt = f.mount(f.TheoryAttempt, { question, courseSlug: slug, continuityToken: 'page-token' })
+  assert.equal(unsent(attempt.render()), false, 'empty')
+  type(attempt.render(), ' \n ')
+  assert.equal(unsent(attempt.render()), false, 'only spaces: nothing to lose')
+  type(attempt.render(), 'My own answer')
+  assert.equal(unsent(attempt.render()), true, 'typed')
+  type(attempt.render(), '')
+  assert.equal(unsent(attempt.render()), false, 'cleared again')
+  type(attempt.render(), 'My own answer')
+  f.respond({ status: 'unavailable' })
+  await submit(attempt.render())
+  assert.equal(unsent(attempt.render()), true, 'a refused answer is still only on this page')
+  f.respond({ status: 'ready', feedback })
+  const pending = submit(attempt.render())
+  assert.equal(unsent(attempt.render()), true, 'not yet submitted while the suggested answer loads')
+  await pending
+  assert.equal(unsent(attempt.render()), false, 'answered')
+
+  const assessment = f.mount(f.SelfAssessment, { feedback: { ...feedback, rubric: null }, answer: 'My own answer', courseSlug: slug, onRetry() {} })
+  assert.equal(unsent(assessment.render()), false, 'answered, nothing written about it')
+  type(assessment.render(), 'Give an example')
+  assert.equal(unsent(assessment.render()), true, 'a note not yet finished')
+  await submit(assessment.render())
+  assert.match(renderToStaticMarkup(assessment.render()), /Review complete/)
+  assert.equal(unsent(assessment.render()), false, 'finished, with a note')
+
+  // The stylesheet hides the trail on that mark alone, wherever the box is: a draft in a question out of sight counts.
+  const css = require('postcss').parse(require('node:fs').readFileSync(require('node:path').join(__dirname, '../../../../styles/student-app.css'), 'utf8'))
+  const hides = []
+  css.walkRules(rule => rule.walkDecls(/^(?:display|visibility)$/, declaration => {
+    if (/none|hidden/.test(declaration.value)) hides.push(...rule.selectors.filter(selector => selector.endsWith(' .student-page-trail')))
+  }))
+  assert.deepEqual(hides, ['.student-page-root:has(.ai-practice-run):not(:has(.ai-practice-summary)) .student-page-trail',
+    '.student-page-root:has([data-exam-open]) .student-page-trail',
+    '.student-page-root:has([data-theory-draft]) .student-page-trail'])
+}))
+
 test('every refusal whose way on leaves the page says to copy the answer first: the draft lives only on this page', async () => fixture(async f => {
   for (const [status, line, label, href] of [
     ['signed-out', 'You’ve been signed out. Copy your answer before you sign in.', 'Sign in'],

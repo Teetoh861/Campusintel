@@ -7,7 +7,7 @@ import { btnGhost, btnNavy } from '@/components/chrome/ui'
 import { studentAction, studentFocusDark } from '@/components/student/ui'
 import { countSelfRatings, THEORY_REFLECTION_MAX_LENGTH } from '@/lib/theory-practice/contract'
 import { GuideBlocks, GuideText } from '../guide'
-import { theoryProse, theoryTextarea } from './presentation'
+import { theoryDraft, theoryProse, theoryTextarea } from './presentation'
 import type { FormEvent } from 'react'
 import type { SelfRating, TheoryFeedback } from '@/lib/theory-practice/contract'
 
@@ -92,7 +92,8 @@ export function SelfAssessment({ feedback, answer, courseSlug, onRetry }: {
       <div>
         <label htmlFor={`${id}-reflection`} className="mb-2 block font-semibold text-student-text-primary">What would you improve? (optional)</label>
         <textarea id={`${id}-reflection`} className={theoryTextarea} rows={4} maxLength={THEORY_REFLECTION_MAX_LENGTH}
-          value={reflection} disabled={complete} onChange={event => setReflection(event.currentTarget.value)} />
+          value={reflection} disabled={complete} {...theoryDraft(reflection, complete)}
+          onChange={event => setReflection(event.currentTarget.value)} />
       </div>
       <div className="flex flex-wrap gap-3">
         {complete ? <>

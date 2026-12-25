@@ -98,12 +98,14 @@ test('notice exclusions, quiz-specific dismissal, guarded storage and the 44px c
   f.storage.set('orientation-notice-dismissed:'+other,'{"dismissed":true}');assert.equal(quizNoticeDismissed(window.sessionStorage,other),false)
 }))
 
-test('the notice shares every existing active-attempt back-link marker, stays in flow and has no motion',()=>{
+test('the notice hides with the back links in an exam or a Campus Bot set, and beside a theory answer box; it stays in flow with no motion',()=>{
   const notice=fs.readFileSync('components/orientation/QuizNotice.tsx','utf8'),css=fs.readFileSync('styles/student-app.css','utf8')
-  for(const selector of [':has([data-exam-open])',':has(.ai-practice-run):not(:has(.ai-practice-summary))',':has(.student-page-workspace > div > div:not([hidden]) textarea)']){
+  for(const selector of [':has([data-exam-open])',':has(.ai-practice-run):not(:has(.ai-practice-summary))']){
     assert.ok(css.includes('.student-page-root'+selector),selector)
-    assert.ok(notice.includes(selector.replaceAll(' > ','>').replace(' textarea','_textarea')+'_&]:hidden'),selector)
+    assert.ok(notice.includes(selector+'_&]:hidden'),selector)
   }
+  // The back links leave a theory page only while a box holds unsubmitted text; the notice stays away from the box itself.
+  assert.ok(notice.includes(':has(.student-page-workspace>div>div:not([hidden])_textarea)_&]:hidden'))
   assert.doesNotMatch(notice,/\bfixed\b|\bsticky\b|animate-/)
   assert.match(notice,/safe-area-inset-left/);assert.match(notice,/safe-area-inset-right/)
 })
