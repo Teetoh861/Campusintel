@@ -177,7 +177,7 @@ test('Confirm and pay posts the plan, revision, request id and token only, and i
   const listeners = new Map(), starts = []
   global.window = { addEventListener: (event, fn) => listeners.set(event, fn), removeEventListener: event => listeners.delete(event) }
   try {
-    await drive('./checkout/CheckoutForm.tsx', 'CheckoutForm', { plan: 'plus_session', priceKobo: 1100000,
+    await drive('./checkout/CheckoutForm.tsx', 'CheckoutForm', { plan: 'plus_session', totalKobo: 1116500,
       expectedRevision: 7, requestId: 'b7c6d5e4-0000-4000-8000-000000000001', continuityToken: 'page-token',
       onSubmitStart: () => starts.push(1) },
     async ({ render, html }) => {
@@ -186,10 +186,10 @@ test('Confirm and pay posts the plan, revision, request id and token only, and i
       const fields = [...markup.matchAll(/<input type="hidden" name="([^"]+)" value="([^"]*)"/g)].map(m => [m[1], m[2]])
       assert.deepEqual(fields, [['plan', 'plus_session'], ['expected_profile_revision', '7'],
         ['request_id', 'b7c6d5e4-0000-4000-8000-000000000001'], ['return_path', '/access'], ['continuity', 'page-token']])
-      assert.doesNotMatch(markup, /name="(amount|price)/, 'no amount ever comes from the browser')
-      // Under Pay: the fee, then how to send a bank transfer. The total is Bachs' to show: no other amount is here.
-      assert.match(text(markup), /Pay ₦11,000 Secure payment by Bachs\. A 1\.5% processing fee is added at checkout\. If you pay by bank transfer, send the exact total Bachs shows, in one transfer\.$/)
-      assert.deepEqual(text(markup).match(/₦[\d,]+/g), ['₦11,000'])
+      assert.doesNotMatch(markup, /name="(amount|price|total|fee)/, 'no amount ever comes from the browser')
+      // Pay and the transfer line name the same total, fee included; no other amount is here.
+      assert.match(text(markup), /Pay ₦11,165 Secure payment by Bachs\. If you pay by bank transfer, send exactly ₦11,165 in one transfer\.$/)
+      assert.doesNotMatch(text(markup), /added at checkout|Bachs shows/)
       const prevented = []
       const form = () => find(render(), node => node.type === 'form')
       form().props.onSubmit({ preventDefault: () => prevented.push('first') })
@@ -204,8 +204,8 @@ test('Confirm and pay posts the plan, revision, request id and token only, and i
       listeners.get('pageshow')({ persisted: true })
       assert.match(html(), /<button type="submit" aria-busy="false"/, 'Back from the payment page lets the student pay again')
     })
-    // An applied promo code goes with the form (the order checks it again); Pay shows the price after it.
-    await drive('./checkout/CheckoutForm.tsx', 'CheckoutForm', { plan: 'plus_session', priceKobo: 1050000,
+    // An applied promo code goes with the form (the order checks it again); Pay shows the total after it, to the kobo.
+    await drive('./checkout/CheckoutForm.tsx', 'CheckoutForm', { plan: 'plus_session', totalKobo: 1065750,
       promoCode: 'LEGACY500', expectedRevision: 7, requestId: 'b7c6d5e4-0000-4000-8000-000000000001',
       continuityToken: 'page-token' },
     async ({ html }) => {
@@ -213,8 +213,7 @@ test('Confirm and pay posts the plan, revision, request id and token only, and i
       const fields = [...markup.matchAll(/<input type="hidden" name="([^"]+)" value="([^"]*)"/g)].map(m => m[1])
       assert.deepEqual(fields, ['plan', 'expected_profile_revision', 'request_id', 'return_path', 'continuity', 'promo_code'])
       assert.match(markup, /name="promo_code" value="LEGACY500"/)
-      assert.match(text(markup), /Pay ₦10,500 Secure payment by Bachs\. A 1\.5% processing fee is added at checkout\. If you pay by bank transfer, send the exact total Bachs shows, in one transfer\.$/)
-      assert.deepEqual(text(markup).match(/₦[\d,]+/g), ['₦10,500'], 'with a promo code too')
+      assert.match(text(markup), /Pay ₦10,657\.50 Secure payment by Bachs\. If you pay by bank transfer, send exactly ₦10,657\.50 in one transfer\.$/)
     })
   } finally { delete global.window }
 })
@@ -229,7 +228,7 @@ test('the checkout reason is read in the browser and shows once: never in the fi
     'promo-invalid': 'That code isn’t valid.', 'promo-ended': 'This promo has ended.',
     'promo-used': 'You’ve already used this code.', 'promo-not-for-plan': 'This code doesn’t apply to this plan.' }
   const line = lines.unavailable
-  const CheckoutForm = props => React.createElement('checkout-form', { 'data-plan': props.plan, 'data-price': String(props.priceKobo),
+  const CheckoutForm = props => React.createElement('checkout-form', { 'data-plan': props.plan, 'data-total': String(props.totalKobo),
     'data-revision': String(props.expectedRevision), 'data-request': props.requestId, 'data-token': props.continuityToken })
   const PromoCode = props => React.createElement('promo-code', { 'data-code': props.code ?? '' })
   /** One mount of the screen at `location`; the browser's replace changes that address, as a real one would. */
@@ -240,7 +239,8 @@ test('the checkout reason is read in the browser and shows once: never in the fi
       setTimeout: fn => timers.push(fn), clearTimeout: () => {},
       addEventListener: (event, fn) => listeners.set(event, fn), removeEventListener: event => listeners.delete(event) }
     try {
-      await drive('./checkout/ConfirmAndPay.tsx', 'ConfirmAndPay', { plan: 'plus_session', priceKobo: 1100000,
+      await drive('./checkout/ConfirmAndPay.tsx', 'ConfirmAndPay', { plan: 'plus_session', totalKobo: 1116500,
+        totals: React.createElement('checkout-totals'),
         expectedRevision: 7, requestId: 'b7c6d5e4-0000-4000-8000-000000000001', continuityToken: 'page-token',
         promo: { code: null, applied: null, problem: null, appliedCode: null }, children: React.createElement('course-list') },
       ({ render, html }) => run({ render, html, listeners, replaced, timers }),
@@ -255,7 +255,7 @@ test('the checkout reason is read in the browser and shows once: never in the fi
     assert.match(first, /role="alert"/)
     assert.ok(first.indexOf(line) !== -1 && first.indexOf(line) < first.indexOf('<course-list'), 'the reason, above the courses')
     assert.ok(first.indexOf('<course-list') < first.indexOf('<checkout-form'), 'the form last')
-    assert.match(first, /<checkout-form data-plan="plus_session" data-price="1100000" data-revision="7" data-request="b7c6d5e4-0000-4000-8000-000000000001" data-token="page-token"/)
+    assert.match(first, /<checkout-form data-plan="plus_session" data-total="1116500" data-revision="7" data-request="b7c6d5e4-0000-4000-8000-000000000001" data-token="page-token"/)
     assert.deepEqual(replaced, [], 'the address waits for the next task, when the router has taken over the history')
     assert.equal(timers.length, 1)
     timers[0]()
@@ -266,8 +266,8 @@ test('the checkout reason is read in the browser and shows once: never in the fi
     const paying = html()
     assert.ok(!paying.includes(line), 'paying again hides the last attempt\'s reason')
     assert.doesNotMatch(paying, /role="alert"/)
-    assert.match(paying, /<course-list><\/course-list><promo-code data-code=""><\/promo-code><checkout-form /,
-      'the courses, the promo code, then Pay')
+    assert.match(paying, /<course-list><\/course-list><promo-code data-code=""><\/promo-code><checkout-totals><\/checkout-totals><checkout-form /,
+      'the courses, the promo code, the totals, then Pay')
   })
   // Back to this entry after an in-app link mounts the screen again: the address has no reason now, so none shows.
   assert.equal(location.href, 'https://campusintell.test/access/checkout?plan=plus_session')
@@ -379,21 +379,21 @@ const order = (state, extra = {}) => ({ state, order_id: ORDER, plan: 'standard_
   amount_kobo: 400000, created_at: '2026-11-03T10:00:00+01:00', paid_at: state === 'paid' ? '2026-11-03T10:01:00+01:00' : null,
   ends_at: state === 'paid' ? '2027-03-08T23:59:59+01:00' : null, second_starts_at: null, second_ends_at: null, ...extra })
 
-async function returnPage(initial, run, { courseCount = 6, features = null } = {}) {
+async function returnPage(initial, run, { courseCount = 6, features = null, cancelled, promoCode } = {}) {
   const intervals = [], vibrations = [], assigned = [], fetches = [], refreshes = []
   let now = Date.parse('2026-11-03T10:00:30+01:00')
   const answers = []
   const realNow = Date.now
   global.window = { setInterval: (fn, ms) => { intervals.push({ fn, ms, live: true }); return intervals.length },
     clearInterval: id => { intervals[id - 1].live = false },
-    location: { pathname: '/access/checkout/return', search: `?order=${ORDER}`, assign: href => assigned.push(href) } }
+    location: { pathname: '/access/checkout/return', search: `?order=${ORDER}${cancelled ? '&cancelled=1' : ''}`, assign: href => assigned.push(href) } }
   const savedNavigator = Object.getOwnPropertyDescriptor(globalThis, 'navigator')
   Object.defineProperty(globalThis, 'navigator', { value: { vibrate: ms => vibrations.push(ms) }, configurable: true, writable: true })
   global.fetch = async (url, init) => { fetches.push([url, init.cache]); const next = answers.shift()
     return { status: next.status, json: async () => next.body } }
   Date.now = () => now
   try {
-    await drive('./checkout/return/ReturnStatus.tsx', 'ReturnStatus', { orderId: ORDER, initial, courseCount, features },
+    await drive('./checkout/return/ReturnStatus.tsx', 'ReturnStatus', { orderId: ORDER, initial, courseCount, features, cancelled, promoCode },
       async ({ render, html }) => {
         const settle = async () => { for (let n = 0; n < 10; n++) await new Promise(resolve => setImmediate(resolve)) }
         const tick = async ms => { now += ms; for (const interval of intervals) if (interval.live) interval.fn(); await settle() }
@@ -507,7 +507,8 @@ test('each settled state has its own screen; failed never promises no charge', a
   const cases = {
     failed: [/Your payment didn’t go through No plan was added\. If money left your account, message us with the time you paid and we’ll sort it out\./,
       /href="\/access\/checkout\?plan=standard_semester"[^>]*>Try again</],
-    cancelled: [/Payment not completed No plan was added\./, /Try again/],
+    cancelled: [/^Payment not completed No plan was added\. If you have already sent a transfer, we will add your plan when it arrives\. Plan Standard · Semester Payment reference 3F2C9A1B7D Try again Go to Dashboard$/,
+      /href="\/dashboard"[^>]*>Go to Dashboard</],
     'paid-duplicate': [/You’re already subscribed We received two payments for this plan\. We’ll refund the extra one\./, /Go to your courses/],
     // Without the database's refund (a database before it), never "on its way".
     'refund-pending': [/Your refund is being processed Your refund is taking longer than usual\. We’re on it\. Plan/,
@@ -551,6 +552,9 @@ test('each settled state has its own screen; failed never promises no charge', a
       assert.match(words, /Plan Standard · Semester Amount received ₦3,000 Payment reference 3F2C9A1B7D/)
       assert.doesNotMatch(words, /₦4,000|Amount ₦/, 'no plan price on this page')
     })
+  // To the kobo: the amount that arrived is never rounded to one that didn't.
+  await returnPage({ kind: 'order', order: order('amount-mismatch', { received_kobo: 355249, received_currency: 'NGN' }) },
+    async ({ html }) => assert.match(text(html()), /Amount received ₦3,552\.49 /))
   for (const received of [{ received_kobo: 40000, received_currency: 'USD' }, { received_kobo: null, received_currency: null }, {}]) {
     await returnPage({ kind: 'order', order: order('amount-mismatch', received) }, async ({ html }) => {
       const words = text(html())
@@ -567,6 +571,86 @@ test('each settled state has its own screen; failed never promises no charge', a
     assert.match(html(), /role="alert"/)
     assert.match(html(), /href="https:\/\/wa\.me\/[^"]*3F2C9A1B7D[^"]*"[^>]*>Message us</)
   })
+})
+
+const NOT_COMPLETED = 'Payment not completed No plan was added. If you have already sent a transfer, we will add your plan when it ' +
+  'arrives. Plan Standard · Semester Payment reference 3F2C9A1B7D Try again Go to Dashboard'
+
+test('back from the payment page without paying: "Payment not completed" at once, never "Confirming", and it keeps asking quietly', async () => {
+  await returnPage({ kind: 'order', order: order('confirming') }, async ({ html, tick, answers, intervals, fetches, refreshes }) => {
+    const first = html()
+    assert.equal(text(first), NOT_COMPLETED)
+    assert.match(first, /data-return-state="cancelled"/)
+    assert.doesNotMatch(first, /Confirming|animate-spin|₦|role="alert"/, 'no spinner, and no amount less than the total to send')
+    assert.match(first, /href="\/access\/checkout\?plan=standard_semester&amp;code=LEGACY500"[^>]*>Try again<\/a>/, 'the same plan and code')
+    assert.match(first, /href="\/dashboard"[^>]*>Go to Dashboard<\/a>/)
+    assert.equal(intervals[0].ms, 3000, 'still asking')
+    answers.push({ status: 200, body: order('confirming') })
+    await tick(3000)
+    assert.equal(text(html()), NOT_COMPLETED)
+    assert.deepEqual(fetches, [[`/api/payments/orders/${ORDER}`, 'no-store']])
+    // Bachs says the checkout is closed: the same screen, and a transfer can still arrive.
+    answers.push({ status: 200, body: order('cancelled') })
+    await tick(3000)
+    assert.equal(text(html()), NOT_COMPLETED, 'nothing on the screen moves')
+    answers.push({ status: 200, body: order('paid') })
+    await tick(3000)
+    const paid = html()
+    assert.match(paid, /data-return-state="paid"/)
+    assert.match(text(paid), /^You’re subscribed /)
+    assert.doesNotMatch(text(paid), /not completed|Try again/)
+    assert.equal(refreshes.length, 1)
+    assert.equal(intervals.filter(interval => interval.live).length, 0, 'polling stops once paid')
+  }, { cancelled: true, promoCode: 'LEGACY500' })
+  // Two minutes without a payment: it stops asking and says nothing new, never "still confirming".
+  await returnPage({ kind: 'order', order: order('confirming') }, async ({ html, tick, answers, intervals }) => {
+    html()
+    for (let n = 0; n < 39; n++) { answers.push({ status: 200, body: order('confirming') }); await tick(3000); html() }
+    await tick(3000)
+    assert.equal(text(html()), NOT_COMPLETED)
+    assert.equal(intervals.filter(interval => interval.live).length, 0)
+  }, { cancelled: true })
+})
+
+test('the cancelled mark never hides what our order says: paid, wrong amount, failed and not found read as they are', async () => {
+  for (const [state, line] of [['paid', /^You’re subscribed /], ['amount-mismatch', /^Payment didn’t match the plan price /],
+    ['paid-duplicate', /^You’re already subscribed /], ['failed', /^Your payment didn’t go through /]]) {
+    await returnPage({ kind: 'order', order: order(state) }, async ({ html, intervals }) => {
+      assert.match(text(html()), line, state)
+      assert.equal(intervals.length, 0, state)
+    }, { cancelled: true })
+  }
+  await returnPage({ kind: 'not-found' }, async ({ html }) => assert.match(text(html()), /^We couldn’t find that payment /), { cancelled: true })
+  // Unread: nothing is known yet, so it doesn't say "no plan was added" until our order answers.
+  await returnPage({ kind: 'unavailable' }, async ({ html, tick, answers }) => {
+    assert.match(text(html()), /^We couldn’t check your payment right now /)
+    answers.push({ status: 200, body: order('confirming') })
+    await tick(3000)
+    assert.equal(text(html()), NOT_COMPLETED)
+  }, { cancelled: true })
+})
+
+test('Try again keeps the promo code after a failed payment too, and has none to keep without one', async () => {
+  for (const state of ['failed', 'cancelled']) {
+    await returnPage({ kind: 'order', order: order(state) }, async ({ html }) => {
+      assert.match(html(), /href="\/access\/checkout\?plan=standard_semester&amp;code=LEGACY500"[^>]*>Try again</, state)
+    }, { promoCode: 'LEGACY500' })
+    await returnPage({ kind: 'order', order: order(state) }, async ({ html }) => {
+      assert.match(html(), /href="\/access\/checkout\?plan=standard_semester"[^>]*>Try again</, state)
+    }, { promoCode: null })
+  }
+})
+
+test('signed out on the cancelled page: sign-in comes back to this order, by the one address it accepts', async () => {
+  const { getSafeReturnPath } = require('../../lib/auth/redirect.ts')
+  await returnPage({ kind: 'order', order: order('confirming') }, async ({ html, tick, answers, assigned }) => {
+    html()
+    answers.push({ status: 401, body: null })
+    await tick(3000)
+    const next = new URL(assigned[0], 'https://campusintell.test').searchParams.get('next')
+    assert.equal(next, `/access/checkout/return?order=${ORDER}`)
+    assert.equal(getSafeReturnPath(next), next, 'not the Dashboard')
+  }, { cancelled: true })
 })
 
 test('another student\'s order or an unknown id: "We couldn\'t find that payment", no plan details', async () => {

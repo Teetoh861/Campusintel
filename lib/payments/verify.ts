@@ -6,8 +6,9 @@ import { z } from 'zod'
 import { randomUUID } from 'node:crypto'
 import { OPERATOR_WRITE_TIMEOUT_MS, PAYMENT_CHECK_TIMEOUT_MS, PaymentTimeoutError, RECONCILE_RUN_TIMEOUT_MS,
   RECONCILE_START_BUDGET_MS, withPaymentTimeout } from './timeouts'
+import { checkoutTotal } from './fee'
 import { decideCheckout, ProviderRejectedError, ProviderUnavailableError } from './provider'
-import type { PaymentProvider } from './provider'
+import type { CheckoutDecision, PaymentProvider } from './provider'
 import { call, readOrder } from './rpc'
 import type { PaymentRpc } from './rpc'
 
@@ -31,6 +32,17 @@ export type VerifyResult =
   | { state: 'waiting'; providerStatus: string; orderStatus: string }
   | { state: 'review'; reason: string; orderStatus: string }
 
+/** One log line when a confirmed payment was not charged at the price plus the fee our checkout page showed: Bachs' fee
+ *  has changed, or our sum is wrong. It never touches the payment. What Bachs charged is what it asked for or, when it
+ *  didn't say, what arrived on a payment it calls succeeded (exactly what it asked for, 20261212110000). */
+function reportUnexpectedCharge(orderId: string, priceKobo: number, paid: Extract<CheckoutDecision, { action: 'fulfil' }>): void {
+  const chargedKobo = paid.requestedKobo ?? (paid.status === 'succeeded' ? paid.amountKobo : null)
+  const expectedKobo = checkoutTotal(priceKobo)?.totalKobo
+  if (chargedKobo === null || expectedKobo === undefined || chargedKobo === expectedKobo) return
+  console.error('payments: charged amount differs from price plus fee',
+    `order=${orderId} charged_kobo=${chargedKobo} expected_kobo=${expectedKobo}`)
+}
+
 /**
  * Ask the provider about one order and act on the answer. checkoutHint is a checkout id from a verified delivery,
  * used only when we never stored one (the attach step was lost); the provider's answer must still name this order as
@@ -53,6 +65,7 @@ export async function verifyOrder(deps: VerifyDeps, orderId: string, source: Ful
       p_provider_payment_id: decision.paymentId, p_provider_status: decision.status, p_amount_kobo: decision.amountKobo,
       p_requested_kobo: decision.requestedKobo, p_currency: decision.currency, p_method: decision.method,
       p_provider_paid_at: decision.paidAt, p_source: source, p_actor: actor }, fulfilResult, source === 'operator' ? { timeoutMs: OPERATOR_WRITE_TIMEOUT_MS } : undefined)
+    if (result.outcome === 'fulfilled') reportUnexpectedCharge(order.id, order.amount_kobo, decision)
     return { state: 'fulfilment', outcome: result.outcome ?? null, orderStatus: result.order_status ?? null, result }
   }
   if (decision.action === 'outcome' && OPEN.has(order.status)) {

@@ -18,6 +18,8 @@ const orderRow = z.object({
   id: uuid, provider: z.string(), status: z.string(), amount_kobo: z.number().int(), currency: z.string(),
   checkout_id: z.string().nullable(), checkout_expires_at: z.string().nullable(), expires_at: z.string(),
   created_at: z.string(),
+  // The code the order was made with (20261212120000): absent from databases before it.
+  promo_code: z.string().nullable().optional(),
   payments: z.array(z.object({ id: uuid, provider: z.string(), provider_payment_id: z.string(), method: z.string(),
     outcome: z.string(), amount_kobo: z.number(), currency: z.string() })),
   // Route, Bachs' acceptance and refusal, and the approver (20261213100000): absent from databases before it.

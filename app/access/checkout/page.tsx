@@ -3,7 +3,8 @@
 // from the browser; the server copies the price onto the order. A reason the checkout route sent back (?status=) is
 // never rendered here: ConfirmAndPay reads it in the browser, shows it once and takes it out of the address. A promo
 // code in the address (?code=) is checked by the database for this student and plan; a valid one strikes through the
-// price, names the promo above Pay and goes with the form, and the order checks it again.
+// price, names the promo above Pay and goes with the form, and the order checks it again. Above Pay: the price, the
+// processing fee our payment partner adds, and the exact total to pay (lib/payments/fee.ts).
 import { randomUUID } from 'node:crypto'
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
@@ -20,6 +21,7 @@ import { CHECKOUT_PROBLEM, CONFIRM_COPY, FREE_MONTH_COPY, PROMO_COPY, PROMO_PROB
   freeMonthClaim, naira, paidPlanName, planName, planOf, sessionUpgradeLine, tierPrices, PLAN_COPY }
   from '@/lib/entitlements/presentation'
 import { readEntitlementForVerifiedStudent } from '@/lib/entitlements/server'
+import { checkoutTotal } from '@/lib/payments/fee'
 import { checkoutHref } from '@/lib/payments/paths'
 import { PROMO_CODE, readPromoQuote, typedPromoCode } from '@/lib/payments/promo'
 import type { PromoQuote } from '@/lib/payments/promo'
@@ -29,6 +31,7 @@ import { getCurrentStudentProfileForVerifiedStudent } from '@/lib/profile/studen
 import { STUDENT_DESTINATIONS } from '@/lib/product/student-navigation'
 import { createClient } from '@/lib/supabase/server'
 import { FreeMonthInstead } from '../FreeMonthOffer'
+import { CheckoutTotals } from './CheckoutTotals'
 import { ConfirmAndPay } from './ConfirmAndPay'
 import type { PromoField } from './ConfirmAndPay'
 import type { PlanKey } from '@/lib/entitlements/contract'
@@ -73,6 +76,7 @@ async function ConfirmCourses({ plan, promoCode, continuityToken, here }: {
   const onSale = entitlement?.plans.find(item => item.plan === plan) ?? null
   // With a code that takes money off, the catalogue price is struck through beside the price to pay.
   const band = (lede?: string, offer: Offer | null = null) => <PageBand title={CONFIRM_COPY.title} lede={lede}
+    back={{ href: STUDENT_DESTINATIONS.access.href, label: STUDENT_DESTINATIONS.access.label }}
     context={onSale === null ? <p>{planName(tier, period)}</p> : offer === null
       ? <p>{planName(tier, period)} · {naira(onSale.price_kobo)}</p>
       : <p>{planName(tier, period)} · <span className="sr-only">{PROMO_COPY.price(offer.amountKobo, offer.listPriceKobo)}</span>
@@ -92,6 +96,13 @@ async function ConfirmCourses({ plan, promoCode, continuityToken, here }: {
   if (onSale === null) return <StudentPage band={band()}>
     <Notice tone="info" title={entitlement.plans_on_sale ? CHECKOUT_PROBLEM['plan-unavailable']! : CHECKOUT_PROBLEM['sales-closed']!}
       action={back}>{entitlement.plans_on_sale ? null : 'GST courses stay free.'}</Notice>
+  </StudentPage>
+
+  const offer = quote?.state === 'valid' ? quote : null
+  const total = checkoutTotal(offer?.amountKobo ?? onSale.price_kobo)
+  // A price whose fee isn't exact is not sold: there is no total to show that is sure to be the one asked for.
+  if (total === null) return <StudentPage band={band()}>
+    <Notice tone="info" title={CHECKOUT_PROBLEM['plan-unavailable']!} action={back} />
   </StudentPage>
 
   const term = entitlement.term
@@ -119,14 +130,14 @@ async function ConfirmCourses({ plan, promoCode, continuityToken, here }: {
   const freeMonth = freeMonthClaim(entitlement, continuityToken, revision)
   const prices = tierPrices(entitlement.plans, tier)
   const sessionOffer = period === 'semester' && entitlement.plans_on_sale ? prices.session : null
-  const offer = quote?.state === 'valid' ? quote : null
   const promo: PromoField = { code: promoCode, appliedCode: offer?.code ?? null,
     applied: offer === null ? null : PROMO_COPY.applied(offer.discountKobo, offer.code),
     problem: quote === null || quote.state === 'valid' ? null
       : quote.state === 'not-for-department' ? PROMO_COPY.forDepartment(quote.department) : PROMO_PROBLEM[quote.state] }
   return <StudentPage band={band(lede, offer)}>
     <div className="mx-auto grid w-full max-w-[680px] gap-6">
-      <ConfirmAndPay plan={plan} priceKobo={offer?.amountKobo ?? onSale.price_kobo} promo={promo}
+      <ConfirmAndPay plan={plan} promo={promo} totalKobo={total.totalKobo}
+        totals={<CheckoutTotals plan={planName(tier, period)} {...total} />}
         expectedRevision={revision} requestId={randomUUID()} continuityToken={continuityToken}>
         <div className="student-surface flex items-center justify-between gap-3 bg-student-brand-surface py-2">
           <p className="min-w-0 font-semibold text-student-text-primary">{studyContext}</p>

@@ -3,6 +3,7 @@
 // 303 to our payment partner's page, or back here with a reason). It carries the plan, the profile revision this page
 // showed, one request id, the page token and an applied promo code; never an amount. The button is disabled while
 // submitting, so a double tap sends one request, and the server's request id reuses the same order if it ever sends two.
+// Pay names the total the student will be asked for, fee included, as the server worked it out.
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { LoaderCircle } from 'lucide-react'
@@ -15,9 +16,9 @@ import type { ReactElement } from 'react'
 
 export const CHECKOUT_ACTION = '/api/payments/checkout'
 
-export function CheckoutForm({ plan, priceKobo, promoCode = null, expectedRevision, requestId, continuityToken,
+export function CheckoutForm({ plan, totalKobo, promoCode = null, expectedRevision, requestId, continuityToken,
   onSubmitStart }: {
-  plan: PlanKey; priceKobo: number; expectedRevision: number; requestId: string; continuityToken: string
+  plan: PlanKey; totalKobo: number; expectedRevision: number; requestId: string; continuityToken: string
   // The promo code the page applied; the order checks it again.
   promoCode?: string | null
   // Called once as a payment attempt starts, so the confirm screen can clear the last attempt's reason.
@@ -45,10 +46,10 @@ export function CheckoutForm({ plan, priceKobo, promoCode = null, expectedRevisi
         <button type="submit" disabled={submitting} aria-busy={submitting}
           className={studentAction(btnNavy, studentFocusDark, 'w-full tablet:min-w-[280px] disabled:text-student-primary')}>
           {submitting ? <><LoaderCircle aria-hidden="true" size={16} className="mr-2 animate-spin motion-reduce:animate-none" />
-            {CONFIRM_COPY.opening}</> : CONFIRM_COPY.pay(priceKobo)}
+            {CONFIRM_COPY.opening}</> : CONFIRM_COPY.pay(totalKobo)}
         </button>
         <p className="mt-2 text-center text-xs text-student-text-secondary">{CONFIRM_COPY.securePayment}</p>
-        <p className="mt-1 text-center text-xs text-student-text-secondary">{CONFIRM_COPY.exactTotal}</p>
+        <p className="mt-1 text-center text-xs text-student-text-secondary">{CONFIRM_COPY.exactTotal(totalKobo)}</p>
       </div>
     </div>
     <p className="sr-only" role="status" aria-live="polite">{submitting ? CONFIRM_COPY.opening : ''}</p>
