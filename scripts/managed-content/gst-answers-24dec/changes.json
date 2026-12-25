@@ -1,0 +1,173 @@
+{
+  "from": "The owner's corrected courses of 24 Dec 2026: her GST111 and GST212 folders",
+  "sha256": {
+    "GST111/CHANGES.json": "a865dedd7146255c7d62c97ef7b6926986f9b4af7a50cd7252b147426a486a70",
+    "GST111/GST111_Question_Bank.json": "2505258c3df77864b900385fb73d251013608ecfdd23e27e24e783ad67f454d1",
+    "GST212/CHANGES.json": "8b7bdd8fe689c8d5649bebe19794ecfb3ee264c3c72fb40e0eb4e8906d234176",
+    "GST212/GST212_Question_Bank.json": "ea491ab095db86c73bb4044bce59cd0238d17cba7b944725e7e70c47e223ccf3"
+  },
+  "changes": [
+    {
+      "course": "GST111",
+      "row": "LIVE-ROW-845",
+      "sourceKey": "bank:GST111:GST111-06-008",
+      "before": {
+        "question": "Which of the following is not a standard reading technique?",
+        "options": {
+          "A": "SQ3R",
+          "B": "PQRST",
+          "C": "3S3R",
+          "D": "3RQS"
+        },
+        "answer": "C",
+        "explanation": "SQ3R and PQRST are standard, established study reading techniques taught in the curriculum. The others are distractors. Let students know to look for the fake acronyms."
+      },
+      "after": {
+        "question": "Which of the following is not a standard reading technique?",
+        "options": {
+          "A": "SQ3R",
+          "B": "PQRST",
+          "C": "3S3R",
+          "D": "3RQS"
+        },
+        "answer": "D",
+        "explanation": "3RQS is not a study-reading technique, so D is the answer. SQ3R (Survey, Question, Read, Recall, Review), PQRST (Preview, Question, Read, Summary, Test) and 3S3R (Survey, Study-read, Speech-read; Recite, Reflect, Recollect) are all recognised methods."
+      }
+    },
+    {
+      "course": "GST111",
+      "row": "LIVE-ROW-855",
+      "sourceKey": "bank:GST111:GST111-07-006",
+      "before": {
+        "question": "It is NOT ideal to begin a new paragraph when:",
+        "options": {
+          "A": "you have concluded the essay",
+          "B": "the next statement contrasts with the preceding information",
+          "C": "you want to introduce a new idea",
+          "D": "you have introduced the topic"
+        },
+        "answer": "D",
+        "explanation": "Once a topic sentence introduces an idea, you must remain in that same paragraph to explain, illustrate, and provide details for that idea before starting a new one."
+      },
+      "after": {
+        "question": "It is NOT ideal to begin a new paragraph when:",
+        "options": {
+          "A": "you have concluded the essay",
+          "B": "the next statement contrasts with the preceding information",
+          "C": "you want to introduce a new idea",
+          "D": "you have introduced the topic"
+        },
+        "answer": "A",
+        "explanation": "A new paragraph is started when you begin a new idea (C), when you want to contrast information (B) and when you end your introduction (D). Once the essay has been concluded there is nothing more to begin, so A is the case in which a new paragraph is not called for."
+      }
+    },
+    {
+      "course": "GST111",
+      "row": "LIVE-ROW-960",
+      "sourceKey": "bank:GST111:GST111-11-136",
+      "before": {
+        "question": "Which clause pattern is reflected in this sentence: “The plane took off at noon.”",
+        "options": {
+          "A": "SVOO",
+          "B": "SV",
+          "C": "SVOA",
+          "D": "SVA"
+        },
+        "answer": "C",
+        "explanation": "Subject (The plane) + Verb (took) + Object/Particle (off) + Adverbial of time (at noon). Advise students that SVOA or SVA are the likely keyed options depending on the examiner)."
+      },
+      "after": {
+        "question": "Which clause pattern is reflected in this sentence: “The plane took off at noon.”",
+        "options": {
+          "A": "SVOO",
+          "B": "SV",
+          "C": "SVOA",
+          "D": "SVA"
+        },
+        "answer": "D",
+        "explanation": "The plane is the subject, took off is the verb (a phrasal verb with no object) and at noon is an adverbial of time, so the pattern is SVA (D). SVOA (C) would need an object, and there is none."
+      }
+    },
+    {
+      "course": "GST111",
+      "row": "LIVE-ROW-965",
+      "sourceKey": "bank:GST111:GST111-12-012",
+      "before": {
+        "question": "The research and bibliographic setion of the library houses..........",
+        "options": {
+          "A": "PhD thesis",
+          "B": "A & C",
+          "C": "Law books",
+          "D": "Old & current newspaper"
+        },
+        "answer": "A",
+        "explanation": "The Research and Bibliographic section of the UNILAG Library (the Mahatma Gandhi Library) specifically houses postgraduate research materials like PhD theses, dissertations, and government papers."
+      },
+      "after": {
+        "question": "The research and bibliographic section of the library houses..........",
+        "options": {
+          "A": "PhD thesis",
+          "B": "PhD theses and old & current newspapers",
+          "C": "Law books",
+          "D": "Old & current newspaper"
+        },
+        "answer": "B",
+        "explanation": "The Research and Bibliographic Department (the Gandhi Library) holds PhD theses of the University and old and current newspapers going back to 1930, together with government papers, so B, which names both, is correct. A and D each give only one of the two, and law books (C) are not among its listed holdings."
+      }
+    },
+    {
+      "course": "GST111",
+      "row": "LIVE-ROW-984",
+      "sourceKey": "bank:GST111:GST111-12-153",
+      "before": {
+        "question": "The research and bibliographic section of the library houses __________.",
+        "options": {
+          "A": "PhD thesis",
+          "B": "Law books",
+          "C": "Old and current newspapers",
+          "D": "A & C"
+        },
+        "answer": "A",
+        "explanation": "The Research and Bibliographic section of the UNILAG Library (the Mahatma Gandhi Library) specifically houses postgraduate research materials like PhD theses and government papers."
+      },
+      "after": {
+        "question": "The research and bibliographic section of the library houses __________.",
+        "options": {
+          "A": "PhD thesis",
+          "B": "Law books",
+          "C": "Old and current newspapers",
+          "D": "Both PhD theses and old and current newspapers"
+        },
+        "answer": "D",
+        "explanation": "The Research and Bibliographic Department (the Gandhi Library) holds PhD theses of the University and old and current newspapers going back to 1930, together with government papers, so D, which names both, is correct. A and C each give only one of the two, and law books (B) are not among its listed holdings."
+      }
+    },
+    {
+      "course": "GST212",
+      "row": "LIVE-ROW-123",
+      "sourceKey": "bank:GST212:GST212-12-003",
+      "before": {
+        "question": "Scientific activities are mainly and primarily produced by hunches.",
+        "options": {
+          "A": "False",
+          "B": "None of the above",
+          "C": "True",
+          "D": "Not given"
+        },
+        "answer": "A",
+        "explanation": "False. A hunch may spark curiosity, but scientific activity rests on systematic observation, experiment and verification."
+      },
+      "after": {
+        "question": "Scientific activities are mainly and primarily produced by hunches.",
+        "options": {
+          "A": "False",
+          "B": "None of the above",
+          "C": "True",
+          "D": "Not given"
+        },
+        "answer": "C",
+        "explanation": "True. What primarily and mainly produces scientific activity is a hunch: the feeling, on observing facts, that something might be the case. The hunch arouses curiosity, the urge to know, and research and experiment then follow."
+      }
+    }
+  ]
+}

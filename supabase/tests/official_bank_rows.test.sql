@@ -64,6 +64,7 @@ select is(private.handoff_8dec_fin_cm315_guide('rollback'), 'rolled-back', 'FIN-
 select is(private.handoff_8dec_fin_cm305_guide('rollback'), 'rolled-back', 'FIN-CM305: 8 Dec guide rolled back for this earlier-layer test');
 select is(private.study_guide('study_guide_gst212', 'rollback'), 'rolled-back', 'GST212: first 8 Dec guide rolled back for this earlier-layer test');
 select is(private.study_guide('study_guide_gst112', 'rollback'), 'rolled-back', 'GST112: first 8 Dec guide rolled back for this earlier-layer test');
+select is(array[private.official_bank_gst212_answers_24dec('rollback'), private.official_bank_gst111_answers_24dec('rollback')], array_fill('rolled-back'::text, array[2]), 'the GST answers of 24 Dec 2026 rolled back for this earlier-layer test');
 select is(private.official_bank_acs317_revision('rollback'), 'unchanged', 'ACS317: handoff bank rolled back for this earlier-layer test');
 select is(private.official_bank_gst212('rollback'), 'rolled-back', 'GST212: handoff bank rolled back for this earlier-layer test');
 select is(private.official_bank_gst112('rollback'), 'rolled-back', 'GST112: handoff bank rolled back for this earlier-layer test');
@@ -107,7 +108,7 @@ select set_config('request.jwt.claims', null, true);
 -- ---------------------------------------------------------------------------
 -- Every imported bank's rows match its summary.
 -- ---------------------------------------------------------------------------
-select is((select count(*)::int from private.official_bank_rows where part = 'bank'), 245, 'the 245 imported banks each have a summary row, including the first PSY-CM101 and GST102 banks of 13 Dec 2026, the 9 of the 8 Dec handoff, the 10 of part A of the rest of the 13 Dec update and the 63 of the calculations update of 20 Dec 2026');
+select is((select count(*)::int from private.official_bank_rows where part = 'bank'), 247, 'the 247 imported banks each have a summary row, including the first PSY-CM101 and GST102 banks of 13 Dec 2026, the 9 of the 8 Dec handoff, the 10 of part A of the rest of the 13 Dec update, the 63 of the calculations update of 20 Dec 2026 and the 2 of the GST answers of 24 Dec 2026');
 select is((select array_agg(r.bank order by r.bank) from private.official_bank_rows r where r.part = 'bank'
     and private.official_bank_source(r.bank, r.value->>'code') is null), null, 'every bank rebuilds from its rows');
 

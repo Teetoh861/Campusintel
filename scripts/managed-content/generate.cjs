@@ -20,6 +20,7 @@ const handoff = require('./handoff-8dec.cjs')
 const batch12 = require('./update-13dec-a.cjs')
 const calc20 = require('./calc-20dec.cjs')
 const calc20Banks = require('./calc-20dec-banks.cjs')
+const gstAnswers = require('./gst-answers-24dec.cjs')
 const { GUIDE_UPDATES_ROLLED_BACK, guideUpdateOutputs } = require('./guide-updates.cjs')
 const { replacementOutputs, replacementsRolledBackForTest } = require('./guide-replacements.cjs')
 const { OFFICIAL_COURSES } = require('./official-banks/decisions.cjs')
@@ -612,14 +613,17 @@ const copiesRolledBack = copiesRolledBackForTest(copies, guideCopies)
 // A test of a layer before a later import it trips on rolls that import back first: a replacement (and a revision of it),
 // whose earlier import and relinked notes then stand as they were, and a bank on a course the owner content rule emptied.
 const handoffBanks = new Set(require('./handoff-8dec-config.cjs').bankImports.map(plan => plan.migration))
-const laterRolledBack = laterRolledBackForTest(later.filter(plan => !handoffBanks.has(plan.migration) && !calc20Banks.owns(plan)))
+// The bank revisions of the calculations update of 20 Dec 2026 have rollbacks of their own (calc-20dec-tests.cjs), and the
+// GST answers of 24 Dec 2026 are rolled back with the 8 Dec handoff's banks, which they revise (handoff-8dec.cjs).
+const latestBanks = plan => calc20Banks.owns(plan) || Boolean(plan.gstAnswers)
+const laterRolledBack = laterRolledBackForTest(later.filter(plan => !handoffBanks.has(plan.migration) && !latestBanks(plan)))
 // And a test of a layer before the v2 bank revisions of 29 Nov 2026 rolls them back first of all, as the latest layer: their
 // banks and copies, and the guide notes they moved, then stand as the earlier layers left them.
 // The LAG-FIN343 bank revision of 10 Dec 2026 is not among them: every earlier layer's test rolls it back first with the
 // rest of her update (batch10.ROLLBACKS), nor are the bank revisions of the 8 Dec handoff (its own rollback) or of part A of
 // her 13 Dec update (batch12's rollbacks).
 const revisionsRolledBack = revisionsRolledBackForTest(later.filter(plan => plan.migration !== batch10.BANK.migration && !plan.handoff8Dec
-  && !batch12.owns(plan) && !calc20Banks.owns(plan)))
+  && !batch12.owns(plan) && !latestBanks(plan)))
 // Before them all, the guides that took the place of a whole guide on the site (30 Nov 2026): the notes and overview they
 // replaced, which the bank revisions relinked, then stand as those revisions left them.
 const replacementsRolledBack = replacementsRolledBackForTest(replacements)
@@ -674,7 +678,7 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
   // The copies' test undoes part A of the 13 Dec update first, so a copy and its source are read as the imports before it left them.
   // Part A's own copy, LAG-PRM109, is tested with part A (update-13dec-a-tests.cjs), and the 8 Dec handoff's banks with the handoff.
   ...(copies.length ? [[COPIES_TEST_PATH, copiesTestSql(manifest, [...copies, ...later.filter(plan => plan.copyOf && !plan.revises && !batch12.owns(plan))],
-    [...guideCopiesNow, ...laterGuideCopiesNow], [...plans, ...copies, ...later.filter(plan => !plan.handoff8Dec && !batch12.owns(plan) && !calc20Banks.owns(plan))], [...guidesNow, ...laterGuidesNow], rule,
+    [...guideCopiesNow, ...laterGuideCopiesNow], [...plans, ...copies, ...later.filter(plan => !plan.handoff8Dec && !batch12.owns(plan) && !latestBanks(plan))], [...guidesNow, ...laterGuidesNow], rule,
     beforeRule.filter(line => !finalPackRolledBack.includes(line)).join('\n'), [...guideCopies, ...laterGuideCopies],
     new Map([...theory.courses, ...theory1Dec.courses].filter(course => course.copyOf).map(course => [course.courseId, course.items.length])),
     finalPackRolledBack.join('\n'))]] : []),
@@ -757,9 +761,9 @@ const generatedBeforeHandoff = new Set(outputs.map(([filename]) => filename))
 // The 8 Dec handoff is later still: every earlier test that names its courses undoes it first; then its layers, its database
 // tests and the snapshots it changes (handoff-8dec.cjs).
 require('./handoff-8dec-pins.cjs').updateOutputs(outputs, layers, after, handoffPlan)
-// The handoff's test rolls the calculations update of 20 Dec 2026 back first, banks included: it sees part A's final state
-// without those banks.
-outputs.push(...handoff.outputs(handoffPlan, layers, calc20.withoutBanks(after13A, layers)))
+// The handoff's test rolls the calculations update of 20 Dec 2026 back first, banks included, and the GST answers of 24 Dec
+// 2026: it sees part A's final state without those banks.
+outputs.push(...handoff.outputs(handoffPlan, layers, calc20.withoutBanks(after13A, layers, latestBanks)))
 // Part A of the rest of the 13 Dec update is the latest: every earlier test that undoes the layers beneath it undoes it
 // first, above the handoff's rollback (the bank test only its guides and theory, as it tests the bank revisions itself); then
 // its catalogue, layers, Campus Bot flag, database test and the snapshots it changes (update-13dec-a.cjs).
@@ -769,6 +773,7 @@ batch12.addOutputs(outputs, update13A, layers, { testPath: TEST_PATH, calculatio
 // The calculations update of 20 Dec 2026 is the latest: every earlier test that undoes the layers beneath it undoes it first;
 // then its formats, its layers, ACC-CM201's Campus Bot flag, its database tests and the snapshots it changes.
 require('./calc-20dec-tests.cjs').addOutputs(outputs, update20, layers, { calculationOutputs, handoffPlan, update13A, replacement, after })
+gstAnswers.addOutputs(outputs, layers)
 if (process.argv[2] === '--check') {
   for (const [filename, generated] of outputs) {
     assert.ok(fs.existsSync(filename), `${path.relative(ROOT, filename)} is missing; regenerate from source`)

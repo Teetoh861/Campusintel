@@ -69,7 +69,9 @@ function rollbackSql(plan, layers, { banks = true, firstGuides = true } = {}) {
   const lines = plan.layers.slice().reverse().map(layer => `select is(private.${layer.name}('rollback'), 'rolled-back', '${layer.code}: 8 Dec guide rolled back for this earlier-layer test');`)
   if (firstGuides) for (const guide of layers.allGuides.filter(g => g.handoffFirst).reverse())
     lines.push(`select is(private.study_guide('${guide.guide}', 'rollback'), 'rolled-back', '${guide.code}: first 8 Dec guide rolled back for this earlier-layer test');`)
-  if (banks) for (const bank of layers.later.filter(p => p.handoff8Dec || config.GST.some(c => !c.previous && c.code === p.code)).reverse()) {
+  // The GST answers of 24 Dec 2026 revise two of its banks, which refuse a rollback under them.
+  if (banks) lines.push(require('./gst-answers-24dec.cjs').rollbackLine(layers))
+  if (banks) for (const bank of layers.later.filter(p => !p.gstAnswers && (p.handoff8Dec || config.GST.some(c => !c.previous && c.code === p.code))).reverse()) {
     const result = bank.v2 && bank.changed === 0 && bank.add.length === 0 ? 'unchanged' : 'rolled-back'
     lines.push(`select is(private.${bank.functionName}('rollback'), '${result}', '${bank.code}: handoff bank rolled back for this earlier-layer test');`)
   }

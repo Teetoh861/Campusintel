@@ -397,10 +397,10 @@ function guidesWithUpdate(guides, plan) {
 }
 
 /** A published state as an earlier layer's test sees it once this update is rolled back: every course a bank revision of this
- *  update changes publishes the questions of its bank before it (layers.after holds every later bank, this update's too). */
-function withoutBanks(state, layers) {
+ *  update changes publishes the questions of its bank before it (layers.after holds every later bank, this update's too).
+ *  `owns` names the revisions rolled back, when a test undoes others with this update's. */
+function withoutBanks(state, layers, owns = require('./calc-20dec-banks.cjs').owns) {
   const { publishedCbt } = require('./official-banks.cjs')
-  const { owns } = require('./calc-20dec-banks.cjs')
   const all = [...layers.plans, ...layers.copies, ...layers.later]
   const mine = new Set(all.filter(owns).map(plan => plan.courseId))
   const bySourceKey = (left, right) => left.sourceKey < right.sourceKey ? -1 : left.sourceKey > right.sourceKey ? 1 : 0
