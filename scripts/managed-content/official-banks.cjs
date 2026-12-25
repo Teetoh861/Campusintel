@@ -1838,6 +1838,11 @@ function behaviourTestSql(plans, rollbacks = [], pending = new Map()) {
     const conflict = plan.add.length ? { revision: 1, message: 'is not the same migration-owned question' }
       : { revision: 2, message: 'has another revision two' }
     const label = text => sqlText(`${plan.code}: ${text}`)
+    // A later v2 revision on the course under the same actor, rolled back before this one is tested, unpublished what it
+    // added (the bigger banks of 21 Dec 2026), so the publish history is read without that revision's questions.
+    const later = plans.filter(other => other.v2 && other.courseId === plan.courseId && other.actor === plan.actor)
+      .flatMap(other => [...other.retire, ...other.add.map(row => row.itemId)])
+    const own = later.length ? `\n  and p.item_id <> all (array[${later.map(id => `'${id}'`).join(', ')}]::uuid[])` : ''
     if (plan.shell) {
       const official = `(select id from public.institutional_courses where course_code = '${plan.code}')`
       lines.push(`-- ${plan.code}: a new course`,
@@ -1933,7 +1938,7 @@ function behaviourTestSql(plans, rollbacks = [], pending = new Map()) {
       `  and kind = 'cbt_question'), ${total}, ${label('rollback deletes nothing')});`,
       `select is((select count(*)::int from public.managed_content_publications p join public.managed_content_items i`,
       `  on i.id = p.item_id where i.course_id = '${plan.courseId}' and p.acted_by = '${plan.actor}'`,
-      `  and p.action = 'unpublish'), ${plan.counts.retired + plan.counts.added},`,
+      `  and p.action = 'unpublish'${own}), ${plan.counts.retired + plan.counts.added},`,
       `  ${label('every retirement and every rollback unpublish is in the publish history')});`,
       ...(relink ? [
         `select is(${noteCount(published(base))}, ${relink.notes.length},`,

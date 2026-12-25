@@ -4,6 +4,7 @@ const path = require('node:path')
 const { execFileSync } = require('node:child_process')
 const { COURSES, COPIES } = require('./handoff-8dec-config.cjs')
 const { rollbackSql } = require('./handoff-8dec.cjs')
+const { isParityTest } = require('./parity-files.cjs')
 const ROOT = path.resolve(__dirname, '../..')
 
 /** Keep all test/artifact changes reproducible through generate.cjs, without rewriting historical migrations. */
@@ -191,7 +192,7 @@ ${end}`
     // Part A of the rest of the 13 Dec update (20261218100000-102100) is later than the handoff: its own tests run with the
     // handoff in place, and undo none of it. So is the calculations update of 20 Dec 2026, whose tests git grep finds once
     // they are committed.
-    if (path.basename(file) === 'repository_content_parity.test.sql' || path.basename(file).startsWith('handoff_8dec')
+    if (isParityTest(file) || path.basename(file).startsWith('handoff_8dec')
       || path.basename(file).startsWith('update_13dec_a') || path.basename(file).startsWith('calc_20dec')) continue
     edit(file, source => {
       const prefix = () => rollbackSql(plan, layers, { banks: path.basename(file) !== 'official_banks.test.sql' })

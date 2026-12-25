@@ -559,6 +559,7 @@ test('verification checks whitespace in untracked files without treating a norma
 test('scope requires SQL tests and generated parity for managed-content sources', () => {
   assert.deepEqual(scope(['lib/data/courses.ts']), { db: true, content: true })
   assert.deepEqual(scope(['supabase/tests/profile_selection.test.sql']), { db: true, content: false })
+  assert.deepEqual(scope(['supabase/tests/repository_content_parity_finance.test.sql']), { db: true, content: true })
   assert.deepEqual(scope(['components/ui/button.tsx']), { db: false, content: false })
 })
 

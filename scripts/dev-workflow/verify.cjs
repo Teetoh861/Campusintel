@@ -40,7 +40,7 @@ function scope(paths) {
   const content = paths.some(file => file.startsWith('lib/data/') ||
     file.startsWith('scripts/managed-content/') ||
     file === 'supabase/migrations/20261002130000_repository_content_seed.sql' ||
-    file === 'supabase/tests/repository_content_parity.test.sql')
+    file.startsWith('supabase/tests/repository_content_parity'))
   const db = content || paths.some(file => DB_PREFIXES.some(prefix => file.startsWith(prefix)) ||
     file === 'lib/data/course-registry.ts')
   return { db, content }

@@ -67,7 +67,9 @@ make a new catalogue course visible in the current student learning routes.
 
 `scripts/managed-content/generate.cjs` derives the seed migration and database
 parity snapshots from the committed course, quiz, theory, and topic-note data.
-Run it with `--check` to detect stale generated artifacts. The seed uses
+Run it with `--check` to detect stale generated artifacts. The snapshots are one
+test a department; `scripts/managed-content/parity-files.cjs` says which holds each
+course, and a new course is added there. The seed uses
 `public.courses.id`, keeps every CBT `questionId` as `question_id`, and stores
 numeric theory identity in `source_key`. Model answers reference their theory
 item and publish against theory revision one. Source rubrics do not exist, so
