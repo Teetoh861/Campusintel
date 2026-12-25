@@ -47,8 +47,8 @@ Environment variables (names only; set values in the hosting dashboard, never in
 | `CRON_SECRET` | Bearer secret for `GET /api/payments/reconcile`, at least 32 random bytes (`openssl rand -hex 32`). Shared with the AI practice cleanup. |
 | `ENTITLEMENT_CLAIM_HASH_KEYS` | Already set for the Discovery Pass. Refund commands use it for the refund identity hash. |
 | `PAYMENTS_PROVIDER` | Local development and tests only: `fake`. Refused anywhere that is not a verified local environment. |
-| `PAYMENT_ALERTS_RESEND_KEY` | A Resend API key with sending access only, for refund alerts (see Refund alerts). Without it, or without `PAYMENT_ALERTS_TO`, nothing is sent and the alerts wait in `payments-health`. A malformed value is refused the same way and never logged. |
-| `PAYMENT_ALERTS_TO` | The team inbox for refund alerts: one address, or up to five separated by commas. |
+| `PAYMENT_ALERTS_RESEND_KEY` | A Resend API key with sending access only, for the team's alerts (see Refund alerts and Payment alerts). Without it, or without `PAYMENT_ALERTS_TO`, nothing is sent and the alerts wait in `payments-health`. A malformed value is refused the same way and never logged. |
+| `PAYMENT_ALERTS_TO` | The team inbox for those alerts: one address, or up to five separated by commas. |
 
 Without a valid key and at least one webhook secret, nothing is sold (the checkout answers "unavailable").
 
@@ -105,8 +105,10 @@ Bachs dashboard and use `payment-fulfil --project production --provider-ref` if 
 `payments-health --project production` reports `checks_overdue_6h`, the number of orders due (or failing) for more than six hours; investigate
 a nonzero count rather than assuming the schedule drained the queue.
 
-After the checks, the same run sends refund alerts (see Refund alerts): up to ten a run, in their own slot of at most
-10 seconds, starting no later than 50 seconds after the run began. A failure there never fails the run.
+After the checks, the same run queues an alert for each new payment that needs a person (see Payment alerts), then sends
+the alerts that are due (see Refund alerts): up to ten a run, in their own slot of at most 10 seconds, starting no later
+than 50 seconds after the run began. A failure there never fails the run, and a failure to queue never stops the sending.
+The run's answer has `payment_cases` with how many it queued.
 
 ## Operator commands
 
@@ -122,7 +124,7 @@ node -r ./lib/auth/test-loader.cjs scripts/entitlements/ops.cjs <command> --proj
 | Command | Does |
 | --- | --- |
 | `payment-status --project production --order <uuid>` or `--user <uuid>` | Orders, events, payments, refunds and grants. |
-| `payments-health --project production` | Orders pending over 30 minutes, orders needing support (mismatch, duplicate, unfulfilled, refund failed, any flag except `overpaid`), bank-transfer and OPay overpayments whose excess is not yet refunded (`overpaid_excess_due`), card overpayments to raise with Bachs (`card_excess_contact_bachs_support`: contact Bachs support; a payment already refunded in full is not listed), pending refunds, refunds a person must act on (`refunds_need_person`: card refunds routed by hand, and refused or failed refunds not yet renewed, with Bachs' status, code and words), refund alerts not yet sent (`alerts_unsent`), orders due or failing for more than 6 hours (`checks_overdue_6h`), orders whose checks stopped for review (`checks_stopped_for_review`), paid grants still unbound after 7 days. |
+| `payments-health --project production` | Orders pending over 30 minutes, orders needing support (mismatch, duplicate, unfulfilled, refund failed, any flag except `overpaid`), bank-transfer and OPay overpayments whose excess is not yet refunded (`overpaid_excess_due`), card overpayments to raise with Bachs (`card_excess_contact_bachs_support`: contact Bachs support; a payment already refunded in full is not listed), pending refunds, refunds a person must act on (`refunds_need_person`: card refunds routed by hand, and refused or failed refunds not yet renewed, with Bachs' status, code and words), alerts not yet sent (`alerts_unsent`), orders due or failing for more than 6 hours (`checks_overdue_6h`), orders whose checks stopped for review (`checks_stopped_for_review`), paid grants still unbound after 7 days. |
 | `payment-verify --project production --order <uuid> --actor --reason` | Asks Bachs now and fulfils if it confirms the payment. The normal fix. Asks Bachs. |
 | `payment-fulfil --project production --order <uuid> --provider-ref <checkout id> --actor --reason` | The same, for an order whose checkout id we never stored. Bachs must still confirm a payment whose checkout reference is this order. Asks Bachs. |
 | `refund --project production --order <uuid> --class standard\|our-fault\|duplicate\|excess --actor --reason [--requested-at <ISO>] [--payment <uuid>]` | Dry run: what the database would decide, with every count. For a card payment's first plan refund it also asks Bachs whether the card can take a refund (`card`: `bachs_will_refund` true, false or `unknown`, with what happens next). Nothing changes. |
@@ -459,6 +461,27 @@ Bachs' words. Each is sent with its alert id as Resend's idempotency key, so a r
 sends it twice. A failed send is tried again 5 minutes later per attempt, at most hourly. Unsent alerts are listed in
 `payments-health --project production` under `alerts_unsent`, with the last error; check that list if the settings are
 missing or an email didn't arrive.
+
+**Payment alerts.** The same run also emails the team once for each payment recorded without a plan, or for more than Bachs
+asked for (`20261225130000_payment_case_alerts.sql`):
+
+| Email | Recorded as | What to do |
+| --- | --- | --- |
+| `Paid but no plan given` | `unfulfilled` | The semester had ended or the account was deleted. Refund it (`our-fault`). |
+| `Plan paid for twice` | `paid-duplicate` | Refund it (see Duplicates). |
+| `Extra payment on a paid order` | `extra-payment` | Refund that payment, naming its id (see Duplicates). |
+| `Overpaid` | `overpaid` | The plan was given. Return the extra (see Overpayments). |
+| `Wrong amount paid` | `amount-mismatch` | Less than the price, or another currency. Refund it in full (`our-fault`). |
+
+They follow the refund alerts' rules: the payment reference and the `payment-status` command, sent once, retried the same
+way, and listed under `alerts_unsent` until sent. The run finds these payments by reading what is already recorded, so
+nothing is added where a payment is confirmed, and the email arrives at the next run (five minutes). Only payments
+recorded after the migration are emailed. Older ones are listed by `payments-health --project production` only.
+
+The app and the migration can be released, or the app rolled back, in either order. An older app is only ever given refund
+alerts; payment alerts wait in `alerts_unsent`. Until the database has the migration, or if queueing fails, the run logs
+`payments: payment cases not queued`, answers `payment_cases` as `unavailable`, and still checks orders, adds plans and
+sends refund alerts.
 
 **What to give Bachs in a dispute.** The payment reference (the order id's first ten letters and digits, in capitals),
 Bachs' own payment and refund ids from `payment-status --project production`, and the dates. Never the student's email or bank details, and never the
