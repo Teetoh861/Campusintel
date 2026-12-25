@@ -17,6 +17,7 @@ const { EXAMINABLE_LINES, GUIDE_ACTOR: IMPORT_ACTOR, OVERVIEW_TEXT, assessmentLi
 const { parseCover, parseTopic, plainInline } = require('./study-guides/parse.cjs')
 const { courseItems, loadTheoryPacks, publishedWithTheory } = require('./theory-packs.cjs')
 const { functionsSql } = require('./lag-fin343-10dec-sql.cjs')
+const { isParityTest } = require('./parity-files.cjs')
 const ROOT = path.resolve(__dirname, '../..')
 const SUPERSEDED_DIR = path.join(__dirname, 'study-guides', config.SUPERSEDED)
 const THEORY_DIR = path.join(__dirname, 'theory-packs', config.THEORY_DIR_NAME)
@@ -429,11 +430,11 @@ function layerOutputs(plan) {
  *  guide copy, ACC-CM303's and LAG-PRM109's Campus Bot flags, its database test, and the pinned snapshots it changes. */
 // `before`: what its test sees before the update, when a later layer it rolls back first changes what layers.after holds (the
 // calculations update of 20 Dec 2026's banks, calc-20dec.cjs withoutBanks).
-function addOutputs(outputs, plan, layers, { testPath, calculationOutputs, generated, before = plan.before }) {
+function addOutputs(outputs, plan, layers, { calculationOutputs, generated, before = plan.before }) {
   const batch10 = require('./lag-fin343-10dec.cjs')
   const { ROLLBACKS, LAYER_ROLLBACKS } = rollbacks(plan)
   for (const output of outputs) {
-    if (!output[0].includes('/supabase/tests/') || output[0] === testPath || output[1].includes(ROLLBACKS)) continue
+    if (!output[0].includes('/supabase/tests/') || isParityTest(output[0]) || output[1].includes(ROLLBACKS)) continue
     const undoesTenDec = output[1].includes(batch10.ROLLBACKS) || output[1].includes(batch10.LAYER_ROLLBACKS)
       || output[0].endsWith(batch10.TEST)
     if (!undoesTenDec) continue
