@@ -23,7 +23,8 @@ const preDiscoveryDatabase = { now: NOW, planned_launch_at: '2026-10-24T23:00:00
   trial_days: 7, expiry_notice_hours: 48, tier: 'free', access: null, trial, early_access: early, otp: null }
 
 // `eligible` is what the server's pass eligibility read (lib/entitlements/server.ts) decided before render, and
-// `freeMonth` its free access read: null, or the end a claim would get as the database answered it. `revision` is the
+// `freeMonth` its free access read: null, or the end a claim would get as the database answered it. `opay` is whether the
+// site offers OPay (lib/payments/server.ts, which answers false when it can't tell). `revision` is the
 // profile revision; `current` the student's course list; `usage` get_my_campus_bot_usage() as read by
 // lib/ai-practice/campus-bot-usage.ts; `reads` collects what the page asked the entitlement read for.
 const myCourses = { status: 'ok', courses: [{ isFree: true }, { isFree: false }, { isFree: false }, { isFree: false }] }
@@ -32,7 +33,7 @@ const MONTH = { endsAt: '2026-12-16T13:30:00+00:00', closesAt: '2026-11-08T12:00
 // 21 December begins there (an exclusive end; 20261128200100).
 const DECEMBER_END = '2026-12-20T23:00:00+00:00'
 async function render(wire, eligible = true, { revision = 4, current = myCourses, usage = { state: 'units' },
-  freeMonth = null, reads = [], allowance = null } = {}) {
+  freeMonth = null, reads = [], allowance = null, opay = false } = {}) {
   return withTsx(async () => {
     const original = Module._load
     function StudentAccessGate() { return null }
@@ -55,6 +56,7 @@ async function render(wire, eligible = true, { revision = 4, current = myCourses
             free_month: freeMonth } }
         } }
         if (name === '@/lib/ai-practice/supabase-env') return { readAllowance: async () => allowance }
+        if (name === '@/lib/payments/server') return { readOpayOffered: async () => opay }
         if (name === '@/lib/ai-practice/campus-bot-usage') return { readCampusBotUsage: async () => {
           if (usage === 'fails') throw new Error('read failed')
           return usage } }
@@ -281,6 +283,7 @@ test('plans show only while sales are open, with the payment, refund and terms l
   assert.match(html, /data-plans="plus_session:1100000,plus_semester:600000,standard_session:700000,standard_semester:400000"/)
   assert.match(html, /<p>Pay by bank transfer\. A 1\.5% processing fee is added at checkout\.<\/p>/)
   assert.doesNotMatch(html, /payment partner/)
+  assert.doesNotMatch(html, /exact total/, 'how to send a bank transfer is said at checkout, not here')
   assert.match(html, /Full refund of the plan price within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan\. The processing fee isn’t refunded\. <a href="\/payment-terms" class="inline-flex min-h-11 items-center font-bold text-student-primary">Payment terms<\/a>/)
   assert.equal((strip(html).match(/GST/g) || []).length, 1, 'GST is named once, in Your plan')
   assert.doesNotMatch(strip(html), /Department courses open when you subscribe/)
@@ -291,6 +294,17 @@ test('plans show only while sales are open, with the payment, refund and terms l
     assert.doesNotMatch(await render(closed, false), /plan-chooser|Choose a plan|Payment terms/)
   }
   assert.doesNotMatch(strip(html), /token|\b\d+ sets?\b|limit/i, 'no token numbers or itemised limits')
+})
+
+test('OPay is named in the payment line only while the site offers it, and nowhere else on the page', async () => {
+  const on = await render(onSale, false, { opay: true })
+  assert.match(on, /<p>Pay by bank transfer or OPay\. A 1\.5% processing fee is added at checkout\.<\/p>/)
+  assert.equal(on.match(/OPay/g).length, 1)
+  assert.equal(on.replace(' or OPay', ''), await render(onSale, false, { opay: false }), 'nothing else changes')
+  for (const wire of [onSale, subscribed, discoveryDatabase]) {
+    assert.doesNotMatch(await render(wire, false, { opay: false }), /opay/i)
+  }
+  assert.doesNotMatch(await render(subscribed, false, { opay: true }), /opay/i, 'a subscribed student has nothing to pay')
 })
 
 test('a paid plan is the access card: plan name, dates, refund line; no plans offered and no pass', async () => {

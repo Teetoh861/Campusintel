@@ -101,9 +101,10 @@ export function naira(kobo: number): string {
 export const PLAN_TIER_NAME: Record<PlanTier, string> = { standard: 'Standard', plus: 'Plus' }
 export const PLAN_PERIOD_NAME: Record<PlanPeriod, string> = { semester: 'Semester', session: 'Session' }
 export const CAMPUS_BOT_PLAN_LINE = 'Campus Bot: explains answers, helps while you read and makes practice from your notes'
-// Bank transfer only while card payments are paused (CHECKOUT_METHODS in lib/payments/bachs.ts, 18 December 2026). When
-// cards come back, this returns to 'A processing fee is added at checkout: 1.5% for bank transfer, 2% for card.' and the
-// two "by bank transfer" lines below to "by card or bank transfer".
+// Bank transfer, and OPay while the site offers it (the OPay switch, 20261223140000), while card payments are paused
+// (CHECKOUT_METHODS in lib/payments/bachs.ts, 18 December 2026); both cost 1.5%. When cards come back, this returns to 'A
+// processing fee is added at checkout: 1.5% for bank transfer or OPay, 2% for card.' and the plan line and the Paying
+// terms below name cards again.
 const PROCESSING_FEE_NOTICE = 'A 1.5% processing fee is added at checkout.'
 
 /** "Standard · Semester": a plan's name wherever the frames said Semester plan or Session plan. */
@@ -125,7 +126,8 @@ export const PLAN_COPY = {
   plusBenefit: '2× Campus Bot use',
   plusMemory: 'Longer Campus Bot chat memory',
   choose: (tier: PlanTier) => `Choose ${PLAN_TIER_NAME[tier]}`,
-  payment: `Pay by bank transfer. ${PROCESSING_FEE_NOTICE}`,
+  // OPay is named only while checkout offers it (readOpayOffered in lib/payments/server.ts).
+  payment: (opayOffered: boolean) => `Pay by bank transfer${opayOffered ? ' or OPay' : ''}. ${PROCESSING_FEE_NOTICE}`,
   refund: 'Full refund of the plan price within 48 hours of paying, as long as you haven’t made a Campus Bot question set or flashcards, or used a large part of your plan. The processing fee isn’t refunded.',
   termsLink: 'Payment terms',
   switchToSession: 'Switch to Session',
@@ -214,6 +216,8 @@ export const CONFIRM_COPY = {
   pay: (priceKobo: number) => `Pay ${naira(priceKobo)}`,
   opening: 'Please wait…',
   securePayment: `Secure payment by Bachs. ${PROCESSING_FEE_NOTICE}`,
+  // On the checkout page only (owner-approved, 22 Dec 2026): a transfer without the fee, or in parts, adds no plan.
+  exactTotal: 'If you pay by bank transfer, send the exact total Bachs shows, in one transfer.',
   notNow: 'Not now',
   free: 'Free',
   needsSelection: 'Confirm your courses for this semester to choose a plan.',
@@ -264,7 +268,7 @@ export const RETURN_COPY = {
   confirmingTitle: 'Confirming your payment',
   confirmingBody: 'This usually takes a few seconds.',
   stillTitle: 'We’re still confirming your payment',
-  stillBody: 'Bank transfers can take a few minutes.',
+  stillBody: 'This can take a few minutes.',
   // On the still-confirming screen only: the page has stopped asking, and the student need not stay.
   stillLeave: 'You can leave this page. We’ll add your plan as soon as your payment is confirmed.',
   stillWaiting: 'Paid but still waiting?',
@@ -440,8 +444,9 @@ export const CAMPUS_BOT_LIMIT_COPY = {
 } as const
 
 /** The Payment terms page, word for word as the owner approved it (2026-11-05; the Refunds line's flashcards,
- *  2026-11-23; bank transfer only in Paying while card payments are paused, 2026-12-18). Prices are the launch catalogue
- *  (20261102190000_payments.sql); a price change needs this table and the catalogue changed together.
+ *  2026-11-23), except Paying while cards are paused: bank transfer, or OPay when it's offered, true whether the OPay
+ *  switch is on or off (2026-12-23). Prices are the launch catalogue (20261102190000_payments.sql); a price change needs
+ *  this table and the catalogue changed together.
  *  Each "message us" in a body line becomes the app's message-us link. */
 export const TERMS_COPY = {
   title: 'Payment terms',
@@ -452,8 +457,8 @@ export const TERMS_COPY = {
   intro: 'Both plans include all your department courses for your level, with study guides, practice questions and Campus Bot. ' +
     'Plus gives you twice as much Campus Bot. GST courses are always free.',
   sections: [
-    { heading: 'Paying', body: `Pay once by bank transfer. ${PROCESSING_FEE_NOTICE} Your plan doesn’t renew on its own, so you’re only charged ` +
-      'when you buy. Bachs handles payments for us, and we never see your card details.' },
+    { heading: 'Paying', body: `Pay once by bank transfer, or by OPay when it’s offered at checkout. ${PROCESSING_FEE_NOTICE} ` +
+      'Your plan doesn’t renew on its own, so you’re only charged when you buy. Bachs handles payments for us, and we never see your card details.' },
     { heading: 'When your plan starts', body: 'Your plan starts as soon as your payment is confirmed. If it hasn’t started ' +
       '30 minutes after you’ve paid, message us with your payment reference.' },
     { heading: 'How long it lasts', body: 'A Semester plan lasts until the semester ends, and a Session plan until the ' +
@@ -587,12 +592,17 @@ export function accessNotice(summary: EntitlementSummary, { freeAccessDays }: { 
   const noticeWindow = summary.expiry_notice_hours * HOUR_MS
   if (access !== null) {
     const left = msUntil(summary, access.ends_at)
-    // A Session plan whose Second Semester is already set does not end with its first half (design §2.3 F).
-    const continues = access.source === 'paid' && summary.paid !== null && summary.paid.second_ends_at !== null
+    // A Session plan does not end with its first half (design §2.3 F), whether its Second Semester is set or still
+    // pending. Its Second Semester's own end is the plan's end, and is said like a Semester plan's.
+    const paid = access.source === 'paid' ? summary.paid : null
+    const continues = paid !== null && (paid.second_ends_at === null ? paid.period === 'session'
+      : Date.parse(access.ends_at) < Date.parse(paid.second_ends_at))
     const early = access.source === 'early_access' && freeAccessDays !== undefined
     if (left > 0 && left <= (early ? freeAccessDays * DAY_MS : noticeWindow) && !continues) {
-      // Free access by its name; every other full access is the student's plan.
+      // Free access by its name; every other full access is the student's plan. A paid plan ends at a Lagos midnight,
+      // so it names its last day, as Plan & Access and the plan's emails do; any other plan keeps its date and time.
       const title = access.source === 'early_access' ? freeAccessEndingTitle(summary.now, access.ends_at)
+        : access.source === 'paid' ? `Your plan’s last day is ${formatAccessLastDay(access.ends_at)}.`
         : `Your plan ends ${formatAccessDate(access.ends_at)}.`
       return { id: 'access-ending', tone: 'info', title, body: 'After that, only GST courses stay free.',
         action: early ? FREE_MONTH_COPY.viewPlans : 'View your plan' }

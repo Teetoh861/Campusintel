@@ -39,6 +39,7 @@ select is(array[private.official_bank_acs317_calc_20dec_revision('rollback'), pr
     private.official_bank_bua310_context_20dec('rollback'), private.official_bank_bua305_context_20dec('rollback'), private.official_bank_acs101_context_20dec('rollback'), private.official_bank_acs_cm205_context_20dec('rollback'),
     private.official_bank_acs_cm203_context_20dec('rollback'), private.official_bank_acc101_context_20dec('rollback'), private.official_bank_acc_cm201_context_20dec('rollback')],
   array_fill('rolled-back'::text, array[63]), 'the calculations update of 20 Dec 2026: its 63 bank revisions (20261220100000-20261220112200) rolled back for this earlier-layer test');
+select is(array[private.official_bank_gst212_answers_24dec('rollback'), private.official_bank_gst111_answers_24dec('rollback')], array_fill('rolled-back'::text, array[2]), 'the GST answers of 24 Dec 2026 rolled back for this earlier-layer test');
 create function pg_temp.protected_state() returns jsonb language sql stable as $$
  select jsonb_build_object('registry', (select md5(string_agg(to_jsonb(c)::text, ',' order by id)) from public.courses c),
   'catalogue', (select md5(string_agg(to_jsonb(c)::text, ',' order by id)) from public.institutional_courses c),

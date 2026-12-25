@@ -50,6 +50,7 @@ select is(private.handoff_8dec_fin_cm315_guide('rollback'), 'rolled-back', 'FIN-
 select is(private.handoff_8dec_fin_cm305_guide('rollback'), 'rolled-back', 'FIN-CM305: 8 Dec guide rolled back for this earlier-layer test');
 select is(private.study_guide('study_guide_gst212', 'rollback'), 'rolled-back', 'GST212: first 8 Dec guide rolled back for this earlier-layer test');
 select is(private.study_guide('study_guide_gst112', 'rollback'), 'rolled-back', 'GST112: first 8 Dec guide rolled back for this earlier-layer test');
+select is(array[private.official_bank_gst212_answers_24dec('rollback'), private.official_bank_gst111_answers_24dec('rollback')], array_fill('rolled-back'::text, array[2]), 'the GST answers of 24 Dec 2026 rolled back for this earlier-layer test');
 select is(private.official_bank_acs317_revision('rollback'), 'unchanged', 'ACS317: handoff bank rolled back for this earlier-layer test');
 select is(private.official_bank_gst212('rollback'), 'rolled-back', 'GST212: handoff bank rolled back for this earlier-layer test');
 select is(private.official_bank_gst112('rollback'), 'rolled-back', 'GST112: handoff bank rolled back for this earlier-layer test');
@@ -295,7 +296,7 @@ select throws_ok($$select pg_temp.pay(pg_temp.oid(pg_temp.buy(2,'standard_semest
 select throws_ok($$select pg_temp.pay(pg_temp.oid(pg_temp.buy(2,'standard_semester',pg_temp.req(20))),'ch_x',400000,'webhook','open')$$,
   '22023',null,'an open status is not fulfilled');
 select throws_ok($$select pg_temp.pay(pg_temp.oid(pg_temp.buy(2,'standard_semester',pg_temp.req(20))),'ch_x',400000,'webhook',
-  'succeeded','NGN','mobile_money')$$,'22023',null,'card or bank transfer only');
+  'succeeded','NGN','mobile_money')$$,'22023',null,'card, bank transfer or OPay only');
 -- Row 9: less than the order, or another currency: amount-mismatch, no grant.
 select is(pg_temp.pay(pg_temp.oid(pg_temp.buy(2,'standard_semester',pg_temp.req(20))),'ch_short',4000)->>'outcome','amount-mismatch',
   'row 9: ₦40 for a ₦4,000 order');
@@ -1240,6 +1241,32 @@ select is(pg_temp.pay((select id from fee88),'ch_fee88',400000)->>'outcome','ful
   'a call without the requested amount (the app before this change) still fulfils');
 select is((select requested_kobo from private.payment_fulfilments where order_id=(select id from fee88)),null::bigint,
   'and keeps no requested amount');
+
+-- ---------------------------------------------------------------------------
+-- Pay with OPay (20261222100000): recorded as its own method and granted like any other payment. Its refunds, paid by
+-- hand, are in refunds_stage1.test.sql.
+-- ---------------------------------------------------------------------------
+create temporary table opay92 as select pg_temp.fee_order(92) id;
+select is(pg_temp.pay_asked((select id from opay92),'ch_opay92',406000,'succeeded',406000,'opay')->>'outcome','fulfilled',
+  'OPay: exactly what Bachs asked for is granted');
+select is((select jsonb_build_array(method,amount_kobo,requested_kobo) from private.payment_fulfilments
+  where order_id=(select id from opay92)),'["opay",406000,406000]'::jsonb,'recorded as opay, with both amounts');
+select is(pg_temp.grants((select id from opay92)),1,'one grant');
+select is((pg_temp.order_row((select id from opay92))).flags,'{}'::text[],'and no flag: Bachs'' fee is no overpayment');
+select is(pg_temp.pay_asked((select id from opay92),'ch_opay92',406000,'succeeded',406000,'opay')->>'outcome','fulfilled',
+  'a replay returns the first answer');
+select is((select count(*)::int from private.payment_fulfilments where order_id=(select id from opay92)),1,'recorded once');
+select throws_ok(format($$update private.payment_fulfilments set method='mobile_money' where order_id=%L$$,
+  (select id from opay92)),'23514',null,'no other method can be stored');
+-- OPay takes the exact amount, so an excess isn't expected. If Bachs reported one, the team would return it by hand.
+create temporary table opay93 as select pg_temp.fee_order(93) id;
+select pg_temp.pay_asked((select id from opay93),'ch_opay93',450000,'overpaid',406000,'opay');
+select is((select e->>'method' from jsonb_array_elements(public.admin_payments_health()->'overpaid_excess_due') e
+  where e->>'order_id'=(select id::text from opay93)),'opay','an OPay excess is listed for the team');
+select ok(not pg_temp.listed((select id from opay93),'card_excess_contact_bachs_support'),'and never for Bachs support');
+select is((select jsonb_build_array(res->>'state',res->'amount_kobo') from
+  (select pg_temp.refund((select id from opay93),'excess',pg_temp.req(993),pg_temp.ids(93)) res) x),
+  '["refund-pending",44000]'::jsonb,'its refund returns only what was paid above what Bachs asked for');
 
 select * from finish();
 rollback;

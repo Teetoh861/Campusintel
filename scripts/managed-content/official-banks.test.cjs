@@ -451,6 +451,43 @@ test('her pack of 1 Dec 2026: ten banks reworded in place, each question keeping
   assert.ok(!all.some(plan => plan.copyOf && revisions.some(revision => revision.code === plan.copyOf)))
 })
 
+test('the GST answers of 24 Dec 2026: six questions move to the right answer, and nothing else in either bank changes', () => {
+  const { buildImports, publishedCbt } = require('./official-banks.cjs')
+  const { IMPORTS } = require('./official-banks/imports.cjs')
+  const manifest = buildManifest()
+  const identity = loadIdentityMap()
+  const { plans, copies, later } = buildImports(manifest)
+  const all = [...plans, ...copies, ...later]
+  const revisions = later.filter(plan => plan.gstAnswers)
+  const changed = []
+  for (const plan of revisions) {
+    const before = publishedCbt(all.find(entry => entry.migration === plan.revises)), after = publishedCbt(plan)
+    assert.equal(after.length, before.length, plan.code)
+    after.forEach(({ payload, revision, ...same }, index) => {
+      const { payload: was, revision: from, ...identityBefore } = before[index]
+      assert.deepEqual(same, identityBefore, `${same.sourceKey}: the same item, question id and place`)
+      const fields = Object.keys(payload).filter(field => JSON.stringify(payload[field]) !== JSON.stringify(was[field]))
+      assert.equal(revision, from + Number(fields.length > 0), same.sourceKey)
+      assert.equal(payload.options.length, was.options.length, same.sourceKey)
+      if (fields.length) changed.push([same.sourceKey, 'ABCD'[was.correctOption] + 'ABCD'[payload.correctOption], fields.join(' ')])
+    })
+  }
+  assert.deepEqual(changed, [
+    ['bank:GST111:GST111-06-008', 'CD', 'correctOption explanation'],
+    ['bank:GST111:GST111-07-006', 'DA', 'correctOption explanation'],
+    ['bank:GST111:GST111-11-136', 'CD', 'correctOption explanation'],
+    ['bank:GST111:GST111-12-012', 'AB', 'prompt options correctOption explanation'],
+    ['bank:GST111:GST111-12-153', 'AD', 'options correctOption explanation'],
+    ['bank:GST212:GST212-12-003', 'AC', 'correctOption explanation']])
+  // Both banks change in one migration, and the build stops if a question on the site is not hers before the change.
+  assert.deepEqual([...new Set(revisions.map(plan => plan.migration))], ['20261224100000_official_bank_gst_answers_24dec.sql'])
+  const entry = IMPORTS.find(row => row.code === 'GST212' && row.gstAnswers)
+  const edited = all.filter(plan => plan.migration < entry.migration).map(plan => plan.migration !== entry.revises ? plan
+    : { ...plan, add: plan.add.map(row => row.sourceKey !== 'bank:GST212:GST212-12-003' ? row
+      : { ...row, payload: { ...row.payload, explanation: 'Edited since' } }) })
+  assert.throws(() => planImport(entry, manifest, banks, identity, edited), /the question on the site is hers before the change, in full/)
+})
+
 test('ACS-CM207 is ACS207\'s bank as ACS207 publishes it now, after its two revisions, on a course of its own', () => {
   const { buildImports, publishedCbt } = require('./official-banks.cjs')
   const { IMPORTS } = require('./official-banks/imports.cjs')

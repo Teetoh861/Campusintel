@@ -1,14 +1,15 @@
 // lib/payments/checkout.ts — Start (or resume) a provider checkout for the verified session's own order.
 // The client names a plan key, the profile revision it showed, a request id, where to come back to and any promo code
 // it applied; the price, currency and allowances come from the order part 1 copied out of the catalogue, less the
-// discount of a code the database accepts. Three separate steps, each its own transaction or call:
+// discount of a code the database accepts. Whether the checkout offers OPay is the site's switch, read here for each new
+// checkout. Three separate steps, each its own transaction or call:
 // create_payment_order, the provider call, attach_payment_checkout. A double tap or a retry reuses the same order
 // (request id) and the provider's Idempotency-Key returns the same session, so it gets the same link.
 import 'server-only'
 import { z } from 'zod'
 import { ProviderRejectedError, ProviderUnavailableError } from './provider'
 import type { PaymentProvider } from './provider'
-import { call, readOrder } from './rpc'
+import { call, readOpayEnabled, readOrder } from './rpc'
 import type { PaymentRpc } from './rpc'
 
 export const PLAN_KEYS = ['standard_semester', 'standard_session', 'plus_semester', 'plus_session'] as const
@@ -62,11 +63,11 @@ export async function startCheckout(deps: CheckoutDeps, sessionId: string, input
     return { state: 'refused', reason: 'checkout-expired', orderId: order.id }
   }
 
-  const { checkoutMinutes } = await readOrder(deps.rpc, order.id)
+  const [{ checkoutMinutes }, offerOpay] = await Promise.all([readOrder(deps.rpc, order.id), readOpayEnabled(deps.rpc)])
   let checkout
   try {
     checkout = await provider.createCheckout({ orderId: order.id, amountKobo: order.amount_kobo, currency: order.currency,
-      expiresInMinutes: checkoutMinutes, returnUrl: returnUrlFor(deps.origin, order.id) })
+      expiresInMinutes: checkoutMinutes, returnUrl: returnUrlFor(deps.origin, order.id), offerOpay })
   } catch (error) {
     if (error instanceof ProviderUnavailableError || error instanceof ProviderRejectedError) {
       console.error('payments: checkout not created', error.message)

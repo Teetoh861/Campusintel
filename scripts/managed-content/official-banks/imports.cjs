@@ -437,6 +437,8 @@ const IMPORTS = [
   // The owner's calculations update of 20 Dec 2026 (calc-20dec-config.cjs): her question-context fix on 37 banks, her new
   // questions on 19, and the four copies following their sources.
   ...require('../calc-20dec-config.cjs').bankImports(),
+  // The owner's corrected answers of 24 Dec 2026 (gst-answers-24dec.cjs): five questions of GST111 and one of GST212.
+  ...require('../gst-answers-24dec.cjs').bankImports,
 ]
 
 module.exports = { IMPORTS }

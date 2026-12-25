@@ -748,6 +748,8 @@ function planCopyRevision(entry, manifest, banks, earlier) {
 /** One course's import: the audited published set, what is kept (and revised), retired and added. `earlier` are the
  *  imports before it, which a replacement and a revision read. */
 function planImport(entry, manifest, banks, identity, earlier = []) {
+  // The owner's corrected answers of 24 Dec 2026, in the banks of GST111 and GST212.
+  if (entry.gstAnswers) return require('./gst-answers-24dec.cjs').planAnswers(entry, manifest, earlier)
   // The owner's calculations update of 20 Dec 2026: her question-context fix, her new questions and the copies following them.
   if (entry.calc20Dec) return require('./calc-20dec-banks.cjs').planImport20Dec(entry, manifest, banks, earlier)
   // Her banks of 13 Dec 2026 that add new questions to a bank on the site, or revise it keeping every id.
@@ -830,7 +832,9 @@ function buildImports(manifest) {
   const all = []
   for (const entry of IMPORTS) all.push(planImport(entry, manifest, banks, identity, all))
   const migrations = new Set(all.map(plan => plan.migration))
-  assert.equal(migrations.size, all.length, 'one migration per import')
+  // But the two of the GST answers of 24 Dec 2026, which share one, so that they change together (gst-answers-24dec.cjs).
+  const shared = all.filter(plan => plan.gstAnswers)
+  assert.equal(migrations.size, all.length - shared.length + new Set(shared.map(plan => plan.migration)).size, 'one migration per import')
   // One import per course, but for a replacement or a revision of the course's last import (planReplacement and
   // planRevision check which).
   const firsts = all.filter(plan => !plan.replaces && !plan.revises)
@@ -1697,12 +1701,21 @@ function revisionV2TestLines(plan, live, rows, plans = [], pending = new Map()) 
     `  ${label('the final published count equals the bank count')});`,
     `select ok(${live(plan.courseId)} = ${jsonLiteral(final, 'final_set')},`,
     `  ${label('the published questions are exactly the bank set, each kept one at its new revision')});`,
-    `select is((select count(*)::int from public.managed_content_items i join public.managed_content_revisions a`,
-    `  on a.item_id = i.id and a.revision = i.published_revision join public.managed_content_revisions b on b.item_id = i.id`,
-    `  and b.revision = i.published_revision - 1 where i.id = any (${ids(revised.map(row => row.itemId))})`,
-    `  and a.payload->'correctOption' = b.payload->'correctOption' and jsonb_array_length(a.payload->'options')`,
-    `    = jsonb_array_length(b.payload->'options')), ${revised.length},`,
-    `  ${label('every rewritten question keeps its correct answer and its number of options')});`,
+    // The one revision that changes answers (gst-answers-24dec.cjs) names each: the option marked before, then the right one.
+    ...(plan.answers ? [
+      `select is((select jsonb_object_agg(i.source_key, jsonb_build_array(b.payload->'correctOption', a.payload->'correctOption'))`,
+      `  from public.managed_content_items i join public.managed_content_revisions a on a.item_id = i.id and a.revision = i.published_revision`,
+      `  join public.managed_content_revisions b on b.item_id = i.id and b.revision = i.published_revision - 1`,
+      `  where i.id = any (${ids(revised.map(row => row.itemId))}) and a.payload->'section' = b.payload->'section'`,
+      `  and jsonb_array_length(a.payload->'options') = jsonb_array_length(b.payload->'options')), ${jsonLiteral(plan.answers, 'answers')},`,
+      `  ${label('each corrected question moves to the approved answer, in its topic, with as many options')});`,
+    ] : [
+      `select is((select count(*)::int from public.managed_content_items i join public.managed_content_revisions a`,
+      `  on a.item_id = i.id and a.revision = i.published_revision join public.managed_content_revisions b on b.item_id = i.id`,
+      `  and b.revision = i.published_revision - 1 where i.id = any (${ids(revised.map(row => row.itemId))})`,
+      `  and a.payload->'correctOption' = b.payload->'correctOption' and jsonb_array_length(a.payload->'options')`,
+      `    = jsonb_array_length(b.payload->'options')), ${revised.length},`,
+      `  ${label('every rewritten question keeps its correct answer and its number of options')});`]),
     ...(plan.retire.length ? [
       `select is((select count(*)::int from public.managed_content_items where id = any (${ids(plan.retire)})`,
       `  and published_revision is null), ${plan.retire.length}, ${label('the hidden questions are unpublished')});`] : []),
@@ -2090,9 +2103,10 @@ revoke all on function private.official_bank_source(text, text) from public, ano
 `
 }
 
-/** Every generated bank artifact as [filename, contents]. `rollbacks` are behaviourTestSql's. */
+/** Every generated bank artifact as [filename, contents], but the migration the GST answers of 24 Dec 2026 share
+ *  (gst-answers-24dec.cjs addOutputs). `rollbacks` are behaviourTestSql's. */
 function bankOutputs(manifest, plans, { rollbacks = [], pending = new Map() } = {}) {
-  const outputs = plans.map(plan =>
+  const outputs = plans.filter(plan => !plan.gstAnswers).map(plan =>
     [path.join(ROOT, 'supabase/migrations', plan.migration), migrationSql(plan, manifest.actor)])
   outputs.push([SECTIONS_MODULE, sectionsModule(plans)], [COURSES_MODULE, coursesModule(plans)])
   if (plans.length) outputs.push([path.join(ROOT, 'supabase/migrations', ROWS_MIGRATION), rowsMigrationSql()],
@@ -2108,6 +2122,6 @@ function absentBankOutputs(plans) {
 module.exports = { BANK_ACTOR, HIDE_LIST, LENGTH_CHECK, REPLACEMENT_ACTOR, REVISION_ACTOR, givesAnswerAwayByLength, writesCbtQuestions,
   relinkNotesSql, relinkNotesV2Sql,
   absentBankOutputs, bankFor, bankOutputs,
-  buildImports, convertQuestion, loadBanks, loadHideList, loadIdentityMap, loadSourceCsv, planCopyRevision, planImport,
+  buildImports, convertQuestion, loadBanks, loadHideList, loadIdentityMap, loadSourceCsv, migrationSql, planCopyRevision, planImport,
   priorImportRedefinedSql, priorRevisionRedefinedSql, publishedBankIds, publishedCbt, questionCreators, readyMaterialsBank, slugFor,
   studyGuideStateWithLater }

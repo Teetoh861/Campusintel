@@ -67,6 +67,7 @@ select is(private.handoff_8dec_fin_cm315_guide('rollback'), 'rolled-back', 'FIN-
 select is(private.handoff_8dec_fin_cm305_guide('rollback'), 'rolled-back', 'FIN-CM305: 8 Dec guide rolled back for this earlier-layer test');
 select is(private.study_guide('study_guide_gst212', 'rollback'), 'rolled-back', 'GST212: first 8 Dec guide rolled back for this earlier-layer test');
 select is(private.study_guide('study_guide_gst112', 'rollback'), 'rolled-back', 'GST112: first 8 Dec guide rolled back for this earlier-layer test');
+select is(array[private.official_bank_gst212_answers_24dec('rollback'), private.official_bank_gst111_answers_24dec('rollback')], array_fill('rolled-back'::text, array[2]), 'the GST answers of 24 Dec 2026 rolled back for this earlier-layer test');
 select is(private.official_bank_acs317_revision('rollback'), 'unchanged', 'ACS317: handoff bank rolled back for this earlier-layer test');
 select is(private.official_bank_gst212('rollback'), 'rolled-back', 'GST212: handoff bank rolled back for this earlier-layer test');
 select is(private.official_bank_gst112('rollback'), 'rolled-back', 'GST112: handoff bank rolled back for this earlier-layer test');
@@ -617,13 +618,14 @@ select is((select count(*)::int from private.campus_bot_replies where user_id = 
 -- create_payment_order a promo code argument and has fulfil_payment record the code's use; both are recorded from the
 -- database after it (12 Dec 2026, Supabase CLI 2.109.1). 20261213100000_refunds_stage1.sql gives get_my_payment_order the
 -- student's refund and replaces record_refund_result (new arguments, same first six); both are recorded from the
--- database after it (13 Dec 2026, Supabase CLI 2.109.1).
+-- database after it (13 Dec 2026, Supabase CLI 2.109.1). 20261222100000_pay_with_opay.sql changes only the payment
+-- method lines of fulfil_payment and record_refund_result; theirs are of the text it creates (22 Dec 2026).
 select is(md5(pg_get_functiondef(x.fn::regprocedure)), x.expected, x.fn || ' is byte-identical')
   from (values
     ('public.attach_payment_checkout(uuid,text,text,text,timestamp with time zone)', '44c7b7c3838cdf311073d0546ae22ec0'),
     ('public.claim_payment_checks(integer,boolean,uuid)', 'a8c71a05c3ce0d551f3753fa9a7fbbc4'),
     ('public.create_payment_order(uuid,text,bigint,uuid,text,text,text)', '9a79a6b94e2e6698e932369932b1e2f2'),
-    ('public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamp with time zone,text,text,bigint)', '74eca8a3dc328b1a7b41a431fcd2aade'),
+    ('public.fulfil_payment(uuid,text,text,text,bigint,text,text,timestamp with time zone,text,text,bigint)', 'b503829acb9333051740d6992865e027'),
     ('public.get_my_payment_order(uuid)', '719b432c8de6f780c27a7a3bb6a1abf1'),
     ('public.plans_on_sale()', 'a92ab56296d74f046ab2d42ae74b8df0'),
     ('private.course_selection_state_for(uuid,uuid,timestamp with time zone,timestamp with time zone)', '4671132487086bb7dc04fc1d06773b88'),
@@ -636,7 +638,7 @@ select is(md5(pg_get_functiondef(x.fn::regprocedure)), x.expected, x.fn || ' is 
     ('public.record_payment_event(text,text,text,uuid,text)', '54cee0fbe9d81711d7e8824c5a17c5ef'),
     ('public.record_payment_outcome(uuid,text,text,text)', 'b17d154f162a1bc00d2a41983c16b901'),
     ('public.record_plan_use(uuid,text,uuid,text)', 'a18ddb169965f44908a681e4a95231f2'),
-    ('public.record_refund_result(uuid,text,text,text,text,text,text,text,integer,text)', '1151e9194d69b5abb86f824a2ff1e1f1'),
+    ('public.record_refund_result(uuid,text,text,text,text,text,text,text,integer,text)', '19f293e6b012fae70f0a011c3a4e503f'),
     ('public.refund_eligibility(uuid,text[],timestamp with time zone,uuid)', 'b0cd7713c12f9e2f20e358380d220259'),
     ('public.refund_order(uuid,text,uuid,text[],text,text,timestamp with time zone,uuid)', '1746c195a6ddcf68298f7b0af359bc19')) x(fn, expected);
 

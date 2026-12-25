@@ -8,7 +8,7 @@ import { getAuthOrigin, getAuthSecretKey, getSupabaseConfig, isStudentAuthEnable
 import { getStudentSessionContext } from '@/lib/auth/student-state'
 import { createClient } from '@/lib/supabase/server'
 import { readPaymentsConfig } from './config'
-import { PaymentStoreError } from './rpc'
+import { PaymentStoreError, readOpayEnabled } from './rpc'
 import { PAYMENT_DATABASE_TIMEOUT_MS, withPaymentTimeout } from './timeouts'
 import type { PaymentRpc } from './rpc'
 import type { RouteDeps, StudentSession } from './routes'
@@ -23,6 +23,17 @@ export function createServiceRpc(): PaymentRpc {
       options?.timeoutMs ?? PAYMENT_DATABASE_TIMEOUT_MS, options?.signal)
     if (error) throw new PaymentStoreError(`${fn} refused (${error.code ?? 'unknown'})`)
     return data
+  }
+}
+
+/** Whether a page may name OPay as a way to pay: the same switch, read the same way, as the next checkout. Students can't
+ *  read it, so the server does. Fails closed, like the checkout. */
+export async function readOpayOffered(): Promise<boolean> {
+  try {
+    return await readOpayEnabled(createServiceRpc())
+  } catch {
+    console.error('payments: OPay switch not read', 'configuration')
+    return false
   }
 }
 

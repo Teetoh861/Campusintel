@@ -24,13 +24,19 @@
 //       Which ENTITLEMENT_CLAIM_HASH_KEYS versions live claims still reference, so a retired key is dropped safely.
 //   node scripts/entitlements/ops.cjs selection-status --project <test|production> | selection-change | calendar | term-set | term-extend ...
 //       A student's course selection and the semester calendar: see scripts/entitlements/course-selection.cjs.
-//   node scripts/entitlements/ops.cjs payment-status --project <test|production> | payments-health | open-sales | close-sales | campus-bot-model |
-//       campus-bot-cap | campus-bot-writer | campus-bot-refill | ai-limits | payment-verify | payment-fulfil | refund | refund-retry |
+//   node scripts/entitlements/ops.cjs payment-status --project <test|production> | payments-health | open-sales | close-sales | opay-status |
+//       opay-switch | campus-bot-model | campus-bot-cap | campus-bot-writer | campus-bot-refill | ai-limits | payment-verify | payment-fulfil | refund | refund-retry |
 //       reconcile-now | promo-code | promo-uses | promo-report-to | promo-report-exclude ...
+//   node scripts/entitlements/ops.cjs opay-switch --project <test|production> --state on|off --actor <name> --reason <text>
 //   node scripts/entitlements/ops.cjs promo-report-to --project <test|production> --code LEGACY500
 //       --to <address>[,<address>] | none --actor <name> --reason <text>
 //   node scripts/entitlements/ops.cjs promo-report-exclude --project <test|production> --order <uuid> --actor <name> --reason <text>
 //       Plan payments: see scripts/entitlements/payments.cjs and docs/payments-operations.md.
+//   node scripts/entitlements/ops.cjs student-emails --project <test|production> [--order <uuid>] [--days <1-90>]
+//   node scripts/entitlements/ops.cjs student-emails-switch --project <test|production>
+//       [--kind confirmations|reminders|all --state on|off] [--daily-cap <1-1000>] --actor <name> --reason <text>
+//       Payment confirmations and plan-ending reminders: see scripts/entitlements/student-emails.cjs and
+//       docs/student-emails-operations.md.
 //   node scripts/entitlements/ops.cjs tester-grant --project <test|production> | tester-revoke | tester-status ...
 //       Owner tester access on the test site only: see scripts/entitlements/tester.cjs.
 //   node scripts/entitlements/ops.cjs orientation-purge --project <test|production> | signup-surge | signup-surge-end |
@@ -39,6 +45,7 @@
 const { courseSelectionCall } = require('./course-selection.cjs')
 const { courseAdditionCall } = require('./course-additions.cjs')
 const { authAdminReader, paymentCommand } = require('./payments.cjs')
+const { studentEmailCommand } = require('./student-emails.cjs')
 const { assertTesterProject, isTesterCommand, testerCall } = require('./tester.cjs')
 const { orientationCommand } = require('../orientation/ops.cjs')
 const { PROJECT_REFS, matchesSupabaseProject } = require('../../lib/supabase/projects.cjs')
@@ -202,6 +209,8 @@ async function run(args, env = process.env, transport = fetch, write = text => p
       const payment = paymentCommand(command, opts, { rpc, env, authAdmin: authAdminReader(env, transport),
         helpers: { required, integer, note } })
       if (payment !== null) return print(await payment())
+      const studentEmails = studentEmailCommand(command, opts, { rpc, helpers: { required, integer, note } })
+      if (studentEmails !== null) return print(await studentEmails())
       const orientation = orientationCommand(command, opts, { rpc, helpers: { required, note } })
       if (orientation !== null) return print(await orientation())
       const call = courseAdditionCall(command, opts, { required, integer, note }) ??

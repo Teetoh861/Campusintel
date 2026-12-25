@@ -4,8 +4,14 @@
 This is the current deployment contract. Dated Auth audit records describe historical
 tests; they do not prove current SMTP/DNS configuration or production delivery.
 Repository tests do not send external email. Hosted changes require a separate approved
-operations step. Supabase Auth generates and sends auth email through custom SMTP;
-there is no application Resend SDK or callback-link architecture.
+operations step. Supabase Auth generates and sends auth email through custom SMTP.
+The application also sends through Resend's HTTP API (no SDK) with the
+`PAYMENT_ALERTS_RESEND_KEY` key: refund alerts and promo reports to the team, with the
+identity below (`lib/payments/alerts.ts`, `lib/payments/promo-report.ts`), and student
+payment emails from `CampusIntell <hello@campusintell.com>` with the same Reply-To
+(EST's rule, 11 Dec 2026; `lib/student-emails/`, see `docs/student-emails-operations.md`),
+which needs `campusintell.com` verified in Resend. None of these carries a sign-in or
+callback link.
 
 ## Approved identity
 
